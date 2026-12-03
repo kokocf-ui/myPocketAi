@@ -14,8 +14,11 @@ function computingNationalRoman(grade){
  return ({'5':'V','6':'VI','7':'VII','8':'VIII','9':'IX','10':'X','11':'XI','12':'XII'})[String(grade)]||String(grade);
 }
 
-function computingNationalYearLabel(grade){
+function computingNationalYearLabel(grade,pack){
  const g=String(grade||'');
+ // Outside Romania keep the country's own year wording from the pack (e.g. DE "Klasse 11").
+ const own=pack&&pack.country!=='RO'&&Array.isArray(pack.labels)?String(pack.labels[0]||'').split(' · ').pop():'';
+ if(own)return own;
  if(/^uni-ba-[1-4]$/.test(g)){const n=Number(g.slice(-1));return computingLabel('Licență · anul '+['I','II','III','IV'][n-1],'Bachelor · Year '+n)}
  if(/^tic-\d+$/.test(g))return computingLabel('Clasa a '+computingNationalRoman(g.slice(4))+'-a · TIC','Grade '+g.slice(4)+' · ICT');
  if(['9','10','11','12'].includes(g))return computingLabel('Clasa a '+computingNationalRoman(g)+'-a · Informatică','Grade '+g+' · Computer science');
@@ -24,6 +27,7 @@ function computingNationalYearLabel(grade){
 
 function computingNationalTrackLabel(grade){
  const g=String(grade||'');
+ if(/^uni-ba-/.test(g)&&typeof educationCountrySelection!=='undefined'&&educationCountrySelection.code!=='RO')return computingLabel('Universitate · anul '+g.slice(-1),'University · year '+g.slice(-1));
  if(/^uni-ba-/.test(g))return computingNationalYearLabel(g);
  if(/^tic-/.test(g))return computingLabel('💻 TIC — Tehnologia informației și a comunicațiilor (celelalte profiluri)','💻 ICT — information and communication technology (other profiles)');
  return computingLabel('🧮 Informatică — matematică-informatică, intensiv informatică','🧮 Computer science — mathematics-informatics, intensive');
@@ -32,7 +36,12 @@ function computingNationalTrackLabel(grade){
 function computingNationalEntries(catalog){
  const country=educationCountrySelection.code,level=computingJourney.level,grade=String(computingJourney.grade||'');
  const years=(catalog?.years||[]).filter(y=>y.country===country&&y.stage===level&&Array.isArray(y.languages)&&y.languages.length);
- if(level==='advanced')return years.filter(y=>/^uni-ba-\d$/.test(y.grade));
+ if(level==='advanced'){
+  const uni=years.filter(y=>/^uni-ba-\d$/.test(y.grade)),n=(grade.match(/year-(\d)$/)||[])[1];
+  // A study year already chosen in the year picker (e.g. DE "Bachelor Jahr 2") opens its own pack.
+  const one=n&&uni.find(y=>y.grade==='uni-ba-'+n);
+  return one?[one]:uni;
+ }
  return years.filter(y=>y.grade===grade||y.grade==='tic-'+grade);
 }
 
@@ -87,13 +96,13 @@ function computingRenderNationalChapters(panel){
  const pack=COMPUTING_NATIONAL.pack;if(!pack){computingOpen('levels');return true}
  if(pack&&typeof eduYearWorkspaceButton==='function')eduYearWorkspaceButton(panel,{pack,subject:'computing'});
  const university=/^uni-/.test(String(pack.grade));
- computingParagraph(panel,educationCountrySelection.label+' · '+computingNationalYearLabel(pack.grade));
+ computingParagraph(panel,educationCountrySelection.label+' · '+computingNationalYearLabel(pack.grade,pack));
  computingParagraph(panel,university?
   computingLabel('Lecțiile urmează disciplinele fundamentale comune ale programelor de licență în Informatică (sinteză orientativă; fiecare facultate are planul propriu). Explicațiile sunt originale, pas cu pas, cu exerciții și teste cu răspunsuri.',
    'Lessons follow the core subjects shared by Computer Science bachelor programmes (advisory synthesis; each faculty has its own plan), with original step-by-step explanations, exercises and tests with answers.'):
   computingLabel('Lecțiile urmează programa școlară oficială și unitățile manualelor. Explicațiile sunt originale, pas cu pas, cu exerciții și teste cu răspunsuri.',
    'Lessons follow the official curriculum and textbook units, with original step-by-step explanations, exercises and tests with answers.'));
- if(pack.source){const link=computingEl('a',university?computingLabel('Standarde ARACIS · sursă','ARACIS standards · source'):computingLabel('Programa școlară · sursă oficială','Official curriculum source'));link.href=pack.source;link.target='_blank';link.rel='noopener noreferrer';panel.append(link)}
+ if(pack.source){const link=computingEl('a',university&&pack.country!=='RO'?computingLabel('Planul de studii · sursă oficială','Study regulations · official source'):university?computingLabel('Standarde ARACIS · sursă','ARACIS standards · source'):computingLabel('Programa școlară · sursă oficială','Official curriculum source'));link.href=pack.source;link.target='_blank';link.rel='noopener noreferrer';panel.append(link)}
  const units=Array.isArray(pack.units)&&pack.units.length?pack.units:[{title:computingLabel('Lecții','Lessons'),keys:Object.keys(pack.chapters||{})}];
  let n=0;
  for(const unit of units){

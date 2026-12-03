@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "2d4b843ad96f861a9652d1a8e7fee64c9704c13edfe518dcbce95fb0418b7719",
+ "source": "https://www.fb14.uni-frankfurt.de/76851730/Studienaufbau",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Chemie (PO 2019, Studienaufbau): 3. Studienjahr – Vertiefungsmodule (Anorganische, Organische, Physikalische Chemie, Chemische Biologie), physikalisch-chemisches Praktikum, Wahlpflichtbereich (z. B. Theoretische, Technische, Makromolekulare Chemie, Biochemie), Rechtskunde und Toxikologie, Bachelorarbeit; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Bachelor Chemie, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Chemische Biologie und Biochemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "Theoretische Chemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10"
+   ]
+  },
+  {
+   "title": "Technische und Makromolekulare Chemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15"
+   ]
+  },
+  {
+   "title": "Vertiefung: Moderne Synthese und Materialien",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20"
+   ]
+  },
+  {
+   "title": "Wissenschaftliches Arbeiten und Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24",
+    "eu-year-de-advanced-uni-ba-3-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Enzymmechanismen",
+    "theory": "Enzyme beschleunigen Reaktionen um viele Größenordnungen, indem sie den Übergangszustand stabilisieren. Mechanismen sind Säure-Base-Katalyse, kovalente Katalyse, Metallionenkatalyse und räumliche Annäherung. Serinproteasen wie Chymotrypsin nutzen eine katalytische Triade aus Serin, Histidin und Aspartat. Kinetisch beschreibt man Enzyme mit KM und kcat; die katalytische Effizienz ist kcat : KM.",
+    "sample": "Chymotrypsin spaltet Peptidbindungen nach aromatischen Aminosäuren.",
+    "worked": "Serin greift nukleophil die Carbonylgruppe an, Histidin übernimmt das Proton, Aspartat stabilisiert das Histidin. Es entsteht ein Acyl-Enzym, das hydrolysiert wird.",
+    "exercises": [
+     "Formuliere den Mechanismus der Serinprotease.",
+     "Bestimme KM und vmax aus einem Lineweaver-Burk-Diagramm.",
+     "Was bedeutet katalytische Effizienz?",
+     "Vergleiche kompetitive und nichtkompetitive Hemmung kinetisch.",
+     "Wie stabilisiert ein Enzym den Übergangszustand?"
+    ],
+    "test": [
+     "Wie beschleunigen Enzyme Reaktionen?",
+     "Welche Aminosäuren bilden die katalytische Triade?",
+     "Was beschreibt KM?",
+     "Wie berechnet man die katalytische Effizienz?",
+     "Was entsteht als Zwischenstufe bei Serinproteasen?"
+    ],
+    "steps": [
+     "Bestimme die katalytischen Gruppen.",
+     "Formuliere die Teilschritte.",
+     "Bestimme die kinetischen Parameter.",
+     "Deute die Effizienz."
+    ],
+    "answers": [
+     "sie stabilisieren den Übergangszustand",
+     "Serin, Histidin und Aspartat",
+     "die Substratkonzentration bei halbmaximaler Geschwindigkeit",
+     "kcat : KM",
+     "ein Acyl-Enzym"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Nukleinsäuren und ihre Chemie",
+    "theory": "DNA und RNA sind Polymere aus Nukleotiden: Base, Zucker (Desoxyribose oder Ribose) und Phosphat, verknüpft über 3′,5′-Phosphodiesterbindungen. In der DNA-Doppelhelix paaren A mit T (zwei Wasserstoffbrücken) und G mit C (drei). Die Stabilität hängt vom GC-Gehalt ab; die Schmelztemperatur misst man über die UV-Absorption bei 260 nm (Hyperchromie). Chemisch synthetisiert man Oligonukleotide nach der Phosphoramiditmethode.",
+    "sample": "Eine DNA mit hohem GC-Gehalt schmilzt bei höherer Temperatur.",
+    "worked": "GC-Paare bilden drei Wasserstoffbrücken und stapeln stärker. Man braucht mehr Energie, um die Stränge zu trennen.",
+    "exercises": [
+     "Zeichne ein Dinukleotid mit Phosphodiesterbindung.",
+     "Warum ist RNA leichter hydrolysierbar als DNA?",
+     "Erkläre den hyperchromen Effekt.",
+     "Beschreibe die Phosphoramiditsynthese.",
+     "Wie funktioniert die Polymerase-Kettenreaktion chemisch?"
+    ],
+    "test": [
+     "Woraus besteht ein Nukleotid?",
+     "Welche Bindung verknüpft Nukleotide?",
+     "Wie viele Wasserstoffbrücken bildet ein GC-Paar?",
+     "Bei welcher Wellenlänge misst man DNA?",
+     "Warum schmilzt GC-reiche DNA höher?"
+    ],
+    "steps": [
+     "Bestimme Basen und Zucker.",
+     "Formuliere die Verknüpfung.",
+     "Prüfe die Basenpaarung.",
+     "Leite Stabilität und Eigenschaften ab."
+    ],
+    "answers": [
+     "aus Base, Zucker und Phosphat",
+     "die Phosphodiesterbindung",
+     "drei",
+     "bei 260 nm",
+     "GC-Paare sind stabiler"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Bioenergetik und Stoffwechsel",
+    "theory": "Zellen koppeln endergone an exergone Reaktionen über ATP; die Hydrolyse zu ADP liefert unter Zellbedingungen etwa −50 kJ/mol. In der Glykolyse wird Glucose zu Pyruvat abgebaut, im Citratzyklus vollständig oxidiert; NADH und FADH₂ liefern Elektronen an die Atmungskette. Die ATP-Synthase nutzt den Protonengradienten (chemiosmotische Theorie). Redoxpotentiale bestimmen die Richtung des Elektronenflusses.",
+    "sample": "Die Oxidation von NADH durch Sauerstoff hat ΔE°′ = 1,14 V.",
+    "worked": "ΔG°′ = −2 · 96485 · 1,14 J/mol ≈ −220 kJ/mol. Diese Energie wird schrittweise für den Protonengradienten genutzt.",
+    "exercises": [
+     "Berechne ΔG°′ aus einer Redoxpotentialdifferenz.",
+     "Erkläre die Kopplung einer endergonen Reaktion an ATP.",
+     "Fasse die Glykolyse in einer Bilanz zusammen.",
+     "Beschreibe die chemiosmotische Theorie.",
+     "Warum ist ATP ein energiereiches Molekül?"
+    ],
+    "test": [
+     "Welche Energie liefert ATP-Hydrolyse unter Zellbedingungen etwa?",
+     "Was entsteht in der Glykolyse aus Glucose?",
+     "Welche Moleküle liefern Elektronen an die Atmungskette?",
+     "Was treibt die ATP-Synthase an?",
+     "Wie groß ist ΔG°′ der NADH-Oxidation etwa?"
+    ],
+    "steps": [
+     "Bestimme die beteiligten Redoxpaare.",
+     "Danach: Berechne ΔE.",
+     "Berechne ΔG = −zFΔE.",
+     "Deute die energetische Kopplung."
+    ],
+    "answers": [
+     "etwa −50 kJ/mol",
+     "Pyruvat",
+     "NADH und FADH₂",
+     "der Protonengradient",
+     "etwa −220 kJ/mol"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Peptidsynthese und Proteinchemie",
+    "theory": "Peptide synthetisiert man an fester Phase (Merrifield): Die erste Aminosäure wird an ein Harz gebunden, dann folgen wiederholte Zyklen aus Entschützen (Fmoc-Abspaltung mit Piperidin) und Kuppeln der nächsten geschützten Aminosäure mit Aktivierungsreagenzien. Am Ende spaltet man das Peptid mit Trifluoressigsäure ab. Proteine analysiert man mit SDS-PAGE, Massenspektrometrie und Sequenzierung.",
+    "sample": "Ein Tripeptid Ala-Gly-Phe soll an fester Phase hergestellt werden.",
+    "worked": "Man bindet Fmoc-Phe an das Harz, entschützt, kuppelt Fmoc-Gly, entschützt, kuppelt Fmoc-Ala, entschützt und spaltet ab. Die Synthese läuft vom C- zum N-Terminus.",
+    "exercises": [
+     "Formuliere einen Zyklus der Fmoc-Festphasensynthese.",
+     "Warum braucht man Schutzgruppen in der Peptidsynthese?",
+     "Was bewirkt ein Kupplungsreagenz?",
+     "Wie trennt die SDS-PAGE Proteine?",
+     "Warum wird die Ausbeute bei langen Peptiden klein?"
+    ],
+    "test": [
+     "Wer entwickelte die Festphasensynthese?",
+     "Womit entfernt man die Fmoc-Gruppe?",
+     "In welcher Richtung läuft die Festphasensynthese?",
+     "Womit spaltet man das Peptid vom Harz?",
+     "Wonach trennt die SDS-PAGE?"
+    ],
+    "steps": [
+     "Binde die erste Aminosäure ans Harz.",
+     "Entschütze den N-Terminus.",
+     "Kupple die nächste Aminosäure.",
+     "Wiederhole und spalte ab."
+    ],
+    "answers": [
+     "Merrifield",
+     "mit Piperidin",
+     "vom C- zum N-Terminus",
+     "mit Trifluoressigsäure",
+     "nach der Molekülgröße"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Medizinalchemie und Wirkstoffe",
+    "theory": "Wirkstoffe binden an Zielproteine wie Enzyme oder Rezeptoren. In der Medizinalchemie optimiert man Leitstrukturen über Struktur-Wirkungs-Beziehungen. Die Lipinski-Regeln beschreiben orale Verfügbarkeit (unter anderem Molmasse unter 500, höchstens 5 H-Donoren). Pharmakokinetik umfasst Aufnahme, Verteilung, Stoffwechsel und Ausscheidung. Prodrugs werden erst im Körper aktiviert.",
+    "sample": "Acetylsalicylsäure hemmt die Cyclooxygenase.",
+    "worked": "Sie überträgt ihre Acetylgruppe kovalent auf ein Serin im aktiven Zentrum. Das Enzym kann keine Prostaglandine mehr bilden.",
+    "exercises": [
+     "Prüfe Ibuprofen auf die Lipinski-Regeln.",
+     "Was ist eine Leitstruktur?",
+     "Erkläre das Prodrug-Prinzip an einem Beispiel.",
+     "Warum wirken Enantiomere unterschiedlich?",
+     "Beschreibe die Wirkung von Penicillin auf Bakterien."
+    ],
+    "test": [
+     "Wo binden Wirkstoffe?",
+     "Was beschreiben die Lipinski-Regeln?",
+     "Wie hemmt Acetylsalicylsäure die Cyclooxygenase?",
+     "Was ist ein Prodrug?",
+     "Was umfasst die Pharmakokinetik?"
+    ],
+    "steps": [
+     "Bestimme das Zielprotein.",
+     "Beschreibe die Bindung.",
+     "Optimiere über Struktur-Wirkungs-Beziehungen.",
+     "Prüfe pharmakokinetische Eigenschaften."
+    ],
+    "answers": [
+     "an Zielproteine wie Enzyme oder Rezeptoren",
+     "die orale Verfügbarkeit",
+     "durch kovalente Acetylierung eines Serins",
+     "ein Wirkstoff, der erst im Körper aktiviert wird",
+     "Aufnahme, Verteilung, Stoffwechsel, Ausscheidung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Born-Oppenheimer-Näherung und Hartree-Fock",
+    "theory": "Weil Kerne viel schwerer als Elektronen sind, trennt man ihre Bewegung (Born-Oppenheimer-Näherung); so entsteht die Potentialhyperfläche. Im Hartree-Fock-Verfahren bewegt sich jedes Elektron im gemittelten Feld der anderen; die Wellenfunktion ist eine Slater-Determinante. Die Orbitale werden selbstkonsistent iteriert (SCF). Die fehlende Elektronenkorrelation behandeln Post-HF-Methoden wie MP2 oder Coupled Cluster.",
+    "sample": "Eine HF-Rechnung unterschätzt die Bindungsenergie von F₂ stark.",
+    "worked": "Die Elektronenkorrelation ist bei F₂ besonders wichtig. Erst korrelierte Methoden liefern brauchbare Bindungsenergien.",
+    "exercises": [
+     "Erkläre die Born-Oppenheimer-Näherung.",
+     "Warum ist eine Slater-Determinante antisymmetrisch?",
+     "Beschreibe den SCF-Zyklus.",
+     "Was ist Elektronenkorrelation?",
+     "Vergleiche HF, MP2 und Coupled Cluster nach Aufwand."
+    ],
+    "test": [
+     "Was trennt die Born-Oppenheimer-Näherung?",
+     "Wie bewegt sich ein Elektron im Hartree-Fock-Modell?",
+     "Was ist SCF?",
+     "Was fehlt im Hartree-Fock-Verfahren?",
+     "Warum versagt HF bei F₂?"
+    ],
+    "steps": [
+     "Wähle Methode und Basissatz.",
+     "Führe die SCF-Rechnung durch.",
+     "Prüfe die Konvergenz.",
+     "Ergänze bei Bedarf Korrelation."
+    ],
+    "answers": [
+     "Kern- und Elektronenbewegung",
+     "im gemittelten Feld der anderen",
+     "die selbstkonsistente Iteration der Orbitale",
+     "die Elektronenkorrelation",
+     "die Korrelation ist dort besonders wichtig"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Hückel-Theorie",
+    "theory": "Die Hückel-Methode behandelt nur π-Elektronen konjugierter Systeme mit den Parametern α (Coulomb-Integral) und β (Resonanzintegral, negativ). Für Ethen ergeben sich E = α ± β, für Butadien vier Niveaus α ± 1,62β und α ± 0,62β. Die Delokalisierungsenergie von Benzol beträgt 2β. Die Methode erklärt Aromatizität, Reaktivität und Farbe qualitativ.",
+    "sample": "Butadien hat vier π-Elektronen.",
+    "worked": "Sie besetzen die beiden bindenden MOs: Eπ = 4α + 4,47β. Zwei isolierte Doppelbindungen hätten 4α + 4β; die Delokalisierungsenergie ist 0,47β.",
+    "exercises": [
+     "Stelle die Hückel-Determinante für Allyl auf.",
+     "Berechne die π-Energie von Benzol.",
+     "Erkläre die Hückel-Regel mit dem Frost-Kreis.",
+     "Bestimme das HOMO-LUMO-Abstand von Butadien.",
+     "Warum ist Cyclobutadien instabil?"
+    ],
+    "test": [
+     "Welche Elektronen behandelt die Hückel-Methode?",
+     "Welche Energien hat Ethen nach Hückel?",
+     "Wie groß ist die Delokalisierungsenergie von Benzol?",
+     "Welche π-Energie hat Butadien?",
+     "Welches Vorzeichen hat β?"
+    ],
+    "steps": [
+     "Stelle die Säkulardeterminante auf.",
+     "Löse nach den Energien.",
+     "Besetze die Niveaus.",
+     "Berechne Delokalisierungsenergie."
+    ],
+    "answers": [
+     "nur π-Elektronen",
+     "α ± β",
+     "2β",
+     "4α + 4,47β",
+     "negativ"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Symmetrie und Gruppentheorie",
+    "theory": "Molekülsymmetrie beschreibt man mit Symmetrieelementen (Drehachsen, Spiegelebenen, Inversionszentrum, Drehspiegelachsen) und ordnet Moleküle Punktgruppen zu, etwa C₂v für Wasser, D₃h für BF₃, Td für Methan. Charaktertafeln zeigen, wie Orbitale und Schwingungen transformieren. Damit bestimmt man IR- und Raman-Aktivität, erlaubte Übergänge und welche Orbitale kombinieren dürfen.",
+    "sample": "Wasser gehört zur Punktgruppe C₂v.",
+    "worked": "Es hat eine C₂-Achse und zwei Spiegelebenen. Alle drei Normalschwingungen sind IR- und Raman-aktiv.",
+    "exercises": [
+     "Bestimme die Punktgruppen von NH₃, CO₂ und Benzol.",
+     "Wende das Ausschlussprinzip für Moleküle mit Inversionszentrum an.",
+     "Bestimme die IR-aktiven Schwingungen von CO₂.",
+     "Lies aus der C₂v-Charaktertafel ab, wie ein p-Orbital transformiert.",
+     "Welche Symmetrieelemente hat Methan?"
+    ],
+    "test": [
+     "Welche Punktgruppe hat Wasser?",
+     "Welche Punktgruppe hat Methan?",
+     "Was zeigt eine Charaktertafel?",
+     "Wofür nutzt man Gruppentheorie in der Spektroskopie?",
+     "Welche Symmetrieelemente hat Wasser?"
+    ],
+    "steps": [
+     "Bestimme alle Symmetrieelemente.",
+     "Ordne die Punktgruppe zu.",
+     "Nutze die Charaktertafel.",
+     "Leite Auswahlregeln ab."
+    ],
+    "answers": [
+     "C₂v",
+     "Td",
+     "wie Orbitale und Schwingungen transformieren",
+     "zur Bestimmung von IR- und Raman-Aktivität",
+     "eine C₂-Achse und zwei Spiegelebenen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Statistische Thermodynamik",
+    "theory": "Die statistische Thermodynamik verknüpft molekulare Energieniveaus mit makroskopischen Größen. Die Boltzmann-Verteilung gibt die Besetzung an: N(i) : N(j) = e^(−ΔE : kT). Die Zustandssumme q = Σ gᵢ e^(−εᵢ : kT) enthält alle thermodynamischen Informationen; daraus folgen innere Energie, Entropie und Gleichgewichtskonstanten. Translation, Rotation, Schwingung und Elektronen tragen getrennt bei.",
+    "sample": "Eine Schwingung mit 2000 cm⁻¹ wird bei 300 K betrachtet.",
+    "worked": "ΔE : kT ≈ 2000 : 208 ≈ 9,6. Nur etwa 0,007 % der Moleküle sind im ersten angeregten Zustand.",
+    "exercises": [
+     "Berechne die Besetzung eines Niveaus mit 500 cm⁻¹ bei 300 K.",
+     "Leite die Schwingungszustandssumme her.",
+     "Wie hängt die Entropie mit der Zustandssumme zusammen?",
+     "Warum tragen Schwingungen bei Raumtemperatur wenig zur Wärmekapazität bei?",
+     "Berechne die Rotationszustandssumme eines zweiatomigen Moleküls."
+    ],
+    "test": [
+     "Was verknüpft die statistische Thermodynamik?",
+     "Wie lautet die Boltzmann-Verteilung?",
+     "Was ist die Zustandssumme?",
+     "Wie viele Moleküle sind im Beispiel angeregt?",
+     "Welche Bewegungsformen tragen zur Zustandssumme bei?"
+    ],
+    "steps": [
+     "Bestimme die Energieniveaus.",
+     "Berechne die Boltzmann-Faktoren.",
+     "Bilde die Zustandssumme.",
+     "Leite thermodynamische Größen ab."
+    ],
+    "answers": [
+     "molekulare Energieniveaus mit makroskopischen Größen",
+     "N(i) : N(j) = e^(−ΔE : kT)",
+     "die Summe aller Boltzmann-Faktoren",
+     "etwa 0,007 %",
+     "Translation, Rotation, Schwingung, Elektronen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Dichtefunktionaltheorie und Moleküldynamik",
+    "theory": "Die Dichtefunktionaltheorie berechnet die Energie aus der Elektronendichte statt aus der Wellenfunktion (Hohenberg-Kohn). Praktisch nutzt man Kohn-Sham-Orbitale und Austausch-Korrelations-Funktionale wie B3LYP. DFT ist effizient und weit verbreitet, hat aber Schwächen bei Dispersion, die man korrigiert. Moleküldynamik-Simulationen lösen Newtons Bewegungsgleichungen und beschreiben Bewegungen großer Systeme wie Proteine in Wasser.",
+    "sample": "Eine Reaktion wird mit B3LYP und mit B3LYP-D3 berechnet.",
+    "worked": "Mit Dispersionskorrektur wird ein van-der-Waals-Komplex stabiler und realistischer beschrieben. Ohne Korrektur ist er kaum gebunden.",
+    "exercises": [
+     "Erkläre das Hohenberg-Kohn-Theorem.",
+     "Warum braucht DFT Dispersionskorrekturen?",
+     "Vergleiche DFT und Hartree-Fock nach Aufwand und Genauigkeit.",
+     "Beschreibe den Ablauf einer Moleküldynamik-Simulation.",
+     "Wofür nutzt man Übergangszustandssuchen?"
+    ],
+    "test": [
+     "Woraus berechnet die DFT die Energie?",
+     "Was ist B3LYP?",
+     "Welche Schwäche hat klassische DFT?",
+     "Was lösen Moleküldynamik-Simulationen?",
+     "Was bewirkt die Dispersionskorrektur im Beispiel?"
+    ],
+    "steps": [
+     "Wähle Funktional und Basissatz.",
+     "Optimiere Strukturen.",
+     "Berechne Energien und Frequenzen.",
+     "Vergleiche mit Experimenten."
+    ],
+    "answers": [
+     "aus der Elektronendichte",
+     "ein Austausch-Korrelations-Funktional",
+     "die Beschreibung der Dispersion",
+     "Newtons Bewegungsgleichungen",
+     "der Komplex wird realistisch gebunden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Chemische Reaktionstechnik",
+    "theory": "Die Reaktionstechnik beschreibt Reaktionen im technischen Maßstab. Ideale Reaktoren sind der diskontinuierliche Rührkessel, der kontinuierliche Rührkessel (CSTR) und das Strömungsrohr (PFR). Für Reaktionen positiver Ordnung erreicht das Strömungsrohr bei gleichem Volumen einen höheren Umsatz als der CSTR. Wichtige Größen sind Umsatz, Selektivität, Ausbeute und Verweilzeit; Stoff- und Wärmebilanzen bestimmen das Design.",
+    "sample": "Eine Reaktion erster Ordnung mit k = 0,1 s⁻¹ läuft im Strömungsrohr mit 20 s Verweilzeit.",
+    "worked": "Umsatz X = 1 − e^(−kτ) = 1 − e^(−2) ≈ 86 %. Im CSTR wären es nur kτ : (1 + kτ) ≈ 67 %.",
+    "exercises": [
+     "Berechne den Umsatz eines CSTR für eine Reaktion erster Ordnung.",
+     "Unterscheide Umsatz, Selektivität und Ausbeute.",
+     "Warum ist die Wärmeabfuhr bei exothermen Reaktionen kritisch?",
+     "Wann nutzt man eine Rührkesselkaskade?",
+     "Stelle eine Stoffbilanz für einen idealen Reaktor auf."
+    ],
+    "test": [
+     "Welche idealen Reaktoren gibt es?",
+     "Welcher Reaktor erreicht bei positiver Ordnung den höheren Umsatz?",
+     "Wie groß ist der Umsatz im Strömungsrohr im Beispiel?",
+     "Was ist die Verweilzeit?",
+     "Was ist Selektivität?"
+    ],
+    "steps": [
+     "Wähle den Reaktortyp.",
+     "Stelle die Stoffbilanz auf.",
+     "Setze die Kinetik ein.",
+     "Berechne Umsatz und Ausbeute."
+    ],
+    "answers": [
+     "Rührkessel, CSTR und Strömungsrohr",
+     "das Strömungsrohr",
+     "etwa 86 %",
+     "die mittlere Aufenthaltsdauer im Reaktor",
+     "der Anteil des Umsatzes zum gewünschten Produkt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Grundoperationen der Verfahrenstechnik",
+    "theory": "Chemische Anlagen bestehen neben Reaktoren aus Trenn- und Aufbereitungsschritten: Rektifikation (Gegenstromdestillation mit Kolonnen), Absorption, Extraktion, Kristallisation, Filtration und Trocknung. Die Trennstufenzahl einer Rektifikation bestimmt man mit dem McCabe-Thiele-Verfahren aus dem Gleichgewichtsdiagramm. Wärmeintegration und Rückführungen senken Energie- und Rohstoffverbrauch.",
+    "sample": "Ein Ethanol-Wasser-Gemisch wird rektifiziert.",
+    "worked": "Über 95,6 % Ethanol kommt man nicht hinaus, weil ein Azeotrop vorliegt. Absoluten Alkohol gewinnt man durch Zusatz eines Schleppmittels oder Molekularsiebe.",
+    "exercises": [
+     "Bestimme die Trennstufenzahl mit McCabe-Thiele.",
+     "Was ist das Rücklaufverhältnis?",
+     "Wie überwindet man ein Azeotrop technisch?",
+     "Vergleiche Absorption und Extraktion.",
+     "Warum ist Wärmeintegration wirtschaftlich?"
+    ],
+    "test": [
+     "Was ist Rektifikation?",
+     "Womit bestimmt man die Trennstufenzahl?",
+     "Warum endet die Ethanolrektifikation bei 95,6 %?",
+     "Nenne zwei weitere Grundoperationen.",
+     "Was senkt den Energieverbrauch einer Anlage?"
+    ],
+    "steps": [
+     "Bestimme das Phasengleichgewicht.",
+     "Wähle das Trennverfahren.",
+     "Dimensioniere die Kolonne.",
+     "Optimiere den Energieeinsatz."
+    ],
+    "answers": [
+     "Gegenstromdestillation in Kolonnen",
+     "mit dem McCabe-Thiele-Verfahren",
+     "wegen eines Azeotrops",
+     "zum Beispiel Extraktion und Kristallisation",
+     "Wärmeintegration und Rückführungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Heterogene Katalyse in der Industrie",
+    "theory": "Die meisten Industrieprozesse nutzen heterogene Katalysatoren: Feststoffe mit großer Oberfläche, an denen Edukte adsorbieren. Der Langmuir-Hinshelwood-Mechanismus beschreibt Reaktionen zwischen zwei adsorbierten Teilchen. Beispiele: Eisen bei der Ammoniaksynthese, V₂O₅ bei der Schwefelsäure, Zeolithe beim Cracken, Platin im Abgaskatalysator. Katalysatoren werden durch Vergiftung, Sintern und Verkokung deaktiviert.",
+    "sample": "Schwefelverbindungen im Synthesegas schädigen den Eisenkatalysator der Ammoniaksynthese.",
+    "worked": "Schwefel bindet stark an aktive Zentren und blockiert sie dauerhaft (Vergiftung). Deshalb entschwefelt man das Gas vorher.",
+    "exercises": [
+     "Beschreibe den Langmuir-Hinshelwood-Mechanismus.",
+     "Leite die Langmuir-Adsorptionsisotherme her.",
+     "Warum sind Zeolithe formselektiv?",
+     "Wie funktioniert ein Drei-Wege-Katalysator?",
+     "Nenne Ursachen der Katalysatordeaktivierung."
+    ],
+    "test": [
+     "Was kennzeichnet heterogene Katalysatoren?",
+     "Welcher Katalysator wird bei der Ammoniaksynthese genutzt?",
+     "Was beschreibt der Langmuir-Hinshelwood-Mechanismus?",
+     "Wodurch werden Katalysatoren deaktiviert?",
+     "Warum schadet Schwefel dem Eisenkatalysator?"
+    ],
+    "steps": [
+     "Beschreibe Adsorption der Edukte.",
+     "Formuliere die Oberflächenreaktion.",
+     "Beschreibe die Desorption.",
+     "Prüfe Deaktivierung und Regeneration."
+    ],
+    "answers": [
+     "Feststoffe mit großer Oberfläche",
+     "Eisen",
+     "die Reaktion zweier adsorbierter Teilchen",
+     "Vergiftung, Sintern und Verkokung",
+     "er blockiert aktive Zentren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Polymerchemie: Molmassen und Kinetik",
+    "theory": "Polymere haben eine Molmassenverteilung; man unterscheidet das Zahlenmittel Mn und das Gewichtsmittel Mw, ihr Quotient ist die Dispersität. In der Stufenwachstumsreaktion (Polykondensation) entstehen hohe Molmassen erst bei sehr hohem Umsatz (Carothers-Gleichung Xn = 1 : (1 − p)). In der Kettenwachstumsreaktion entstehen sofort lange Ketten. Kontrollierte radikalische Polymerisation (ATRP, RAFT) liefert enge Verteilungen.",
+    "sample": "Eine Polykondensation erreicht 99 % Umsatz.",
+    "worked": "Nach Carothers ist der mittlere Polymerisationsgrad Xn = 1 : 0,01 = 100. Bei 95 % wären es nur 20.",
+    "exercises": [
+     "Berechne Mn und Mw aus einer Molmassenverteilung.",
+     "Wende die Carothers-Gleichung bei 99,5 % Umsatz an.",
+     "Vergleiche Stufen- und Kettenwachstum.",
+     "Wie misst man Molmassen mit Gelpermeationschromatographie?",
+     "Was ist eine lebende Polymerisation?"
+    ],
+    "test": [
+     "Was ist die Dispersität?",
+     "Wie lautet die Carothers-Gleichung?",
+     "Welcher Polymerisationsgrad ergibt sich im Beispiel?",
+     "Wann entstehen bei Kettenwachstum lange Ketten?",
+     "Was liefern kontrollierte radikalische Polymerisationen?"
+    ],
+    "steps": [
+     "Bestimme den Mechanismus.",
+     "Wende die passende Kinetik an.",
+     "Berechne Molmassenmittel.",
+     "Bewerte die Verteilung."
+    ],
+    "answers": [
+     "Mw : Mn",
+     "Xn = 1 : (1 − p)",
+     "100",
+     "sofort",
+     "enge Molmassenverteilungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Nachhaltige Prozessbewertung",
+    "theory": "Chemische Prozesse bewertet man ökonomisch und ökologisch. Kennzahlen sind Atomökonomie, E-Faktor (kg Abfall pro kg Produkt), Energiebedarf und CO₂-Fußabdruck. Ökobilanzen nach ISO 14040 erfassen den ganzen Lebensweg. Die Kreislaufwirtschaft zielt auf Wiederverwendung und Recycling. Nachwachsende Rohstoffe, erneuerbare Energie und Katalyse sind Hebel zur Defossilisierung der Chemieindustrie.",
+    "sample": "Die Pharmaindustrie hat E-Faktoren von 25 bis über 100, die Grundchemie unter 1.",
+    "worked": "Pharmasynthesen sind vielstufig und nutzen viel Lösungsmittel. Verbesserungen bei Lösungsmitteln und Katalyse senken den E-Faktor deutlich.",
+    "exercises": [
+     "Berechne Atomökonomie und E-Faktor einer Synthese.",
+     "Beschreibe die Phasen einer Ökobilanz.",
+     "Wie kann die Chemieindustrie CO₂ als Rohstoff nutzen?",
+     "Vergleiche zwei Lösungsmittel nach Nachhaltigkeitskriterien.",
+     "Was bedeutet Kreislaufwirtschaft für Kunststoffe?"
+    ],
+    "test": [
+     "Was ist der E-Faktor?",
+     "Welche Branche hat besonders hohe E-Faktoren?",
+     "Was erfasst eine Ökobilanz?",
+     "Nenne einen Hebel zur Defossilisierung.",
+     "Welche Norm regelt Ökobilanzen?"
+    ],
+    "steps": [
+     "Erfasse Stoff- und Energieströme.",
+     "Berechne Kennzahlen.",
+     "Erstelle eine Ökobilanz.",
+     "Leite Verbesserungen ab."
+    ],
+    "answers": [
+     "kg Abfall pro kg Produkt",
+     "die Pharmaindustrie",
+     "den ganzen Lebensweg",
+     "zum Beispiel nachwachsende Rohstoffe",
+     "ISO 14040"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Asymmetrische Synthese und Katalyse",
+    "theory": "Viele Wirkstoffe müssen enantiomerenrein hergestellt werden. Möglichkeiten sind Racematspaltung, der chirale Pool (Naturstoffe als Ausgangsstoffe), chirale Auxiliare und asymmetrische Katalyse. Bei Letzterer erzeugt ein chiraler Katalysator, etwa ein Rhodium-BINAP-Komplex oder ein Organokatalysator wie Prolin, bevorzugt ein Enantiomer. Den Erfolg misst man mit dem Enantiomerenüberschuss ee.",
+    "sample": "Eine Hydrierung liefert 95 % R- und 5 % S-Produkt.",
+    "worked": "Der Enantiomerenüberschuss beträgt ee = 95 % − 5 % = 90 %. Die Bestimmung erfolgt mit chiraler HPLC.",
+    "exercises": [
+     "Berechne ee für ein Verhältnis 80 : 20.",
+     "Vergleiche chirale Auxiliare und asymmetrische Katalyse.",
+     "Beschreibe die Prolin-katalysierte Aldolreaktion.",
+     "Wie bestimmt man den ee-Wert?",
+     "Warum ist Thalidomid ein warnendes Beispiel?"
+    ],
+    "test": [
+     "Was ist der Enantiomerenüberschuss?",
+     "Was nutzt der chirale Pool?",
+     "Was macht ein chiraler Katalysator?",
+     "Welcher ee ergibt sich im Beispiel?",
+     "Nenne einen Organokatalysator."
+    ],
+    "steps": [
+     "Wähle die Strategie.",
+     "Wähle Katalysator oder Auxiliar.",
+     "Führe die Reaktion durch.",
+     "Bestimme den ee-Wert."
+    ],
+    "answers": [
+     "der Überschuss eines Enantiomers",
+     "Naturstoffe als Ausgangsstoffe",
+     "er erzeugt bevorzugt ein Enantiomer",
+     "90 %",
+     "Prolin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Photochemie",
+    "theory": "Photochemische Reaktionen werden durch Lichtabsorption ausgelöst. Das Jablonski-Diagramm zeigt Anregung, Fluoreszenz, Interkombination in den Triplettzustand und Phosphoreszenz. Die Quantenausbeute gibt an, wie viele Moleküle pro absorbiertem Photon reagieren. Photoredoxkatalyse nutzt sichtbares Licht und Farbstoffe oder Metallkomplexe, um Elektronenübertragungen in der Synthese anzutreiben.",
+    "sample": "Ein Farbstoff fluoresziert bei 520 nm nach Anregung bei 490 nm.",
+    "worked": "Die Emission ist rotverschoben (Stokes-Verschiebung), weil Energie durch Schwingungsrelaxation verloren geht.",
+    "exercises": [
+     "Zeichne ein Jablonski-Diagramm.",
+     "Erkläre den Unterschied zwischen Fluoreszenz und Phosphoreszenz.",
+     "Berechne eine Quantenausbeute.",
+     "Beschreibe das Prinzip der Photoredoxkatalyse.",
+     "Was ist die Stokes-Verschiebung?"
+    ],
+    "test": [
+     "Was löst photochemische Reaktionen aus?",
+     "Was zeigt das Jablonski-Diagramm?",
+     "Was gibt die Quantenausbeute an?",
+     "Warum ist die Emission im Beispiel rotverschoben?",
+     "Was nutzt die Photoredoxkatalyse?"
+    ],
+    "steps": [
+     "Bestimme die Anregungswellenlänge.",
+     "Verfolge die Relaxationswege.",
+     "Berechne die Quantenausbeute.",
+     "Deute Produkte und Emission."
+    ],
+    "answers": [
+     "Lichtabsorption",
+     "Anregungs- und Relaxationsprozesse",
+     "Moleküle pro absorbiertem Photon",
+     "wegen Schwingungsrelaxation",
+     "sichtbares Licht und Photokatalysatoren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Funktionelle Materialien",
+    "theory": "Funktionelle Materialien haben gezielte Eigenschaften. Halbleiter wie Silicium werden durch Dotierung (n- und p-Typ) leitfähig; Bandlücken bestimmen Solarzellen und LEDs. Metallorganische Gerüstverbindungen (MOFs) haben riesige innere Oberflächen für Gasspeicherung. Perowskite sind vielversprechende Solarzellenmaterialien, Lithium-Übergangsmetalloxide Kathodenmaterialien. Synthese und Charakterisierung (Röntgenbeugung, Elektronenmikroskopie) gehören zusammen.",
+    "sample": "Silicium wird mit Phosphor dotiert.",
+    "worked": "Phosphor bringt ein zusätzliches Elektron mit, das leicht ins Leitungsband gelangt. Es entsteht ein n-Halbleiter.",
+    "exercises": [
+     "Erkläre n- und p-Dotierung im Bändermodell.",
+     "Was sind MOFs und wofür nutzt man sie?",
+     "Wie funktioniert eine Perowskit-Solarzelle?",
+     "Wie bestimmt man Kristallstrukturen mit Röntgenbeugung?",
+     "Was beschreibt die Bragg-Gleichung?"
+    ],
+    "test": [
+     "Was bewirkt Dotierung?",
+     "Welcher Halbleiter entsteht mit Phosphor in Silicium?",
+     "Was zeichnet MOFs aus?",
+     "Wofür nutzt man Perowskite?",
+     "Womit bestimmt man Kristallstrukturen?"
+    ],
+    "steps": [
+     "Bestimme die gewünschte Funktion.",
+     "Wähle Material und Synthese.",
+     "Charakterisiere die Struktur.",
+     "Prüfe die Eigenschaften."
+    ],
+    "answers": [
+     "sie macht Halbleiter leitfähig",
+     "ein n-Halbleiter",
+     "riesige innere Oberflächen",
+     "für Solarzellen",
+     "mit Röntgenbeugung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Toxikologie und Rechtskunde",
+    "theory": "Chemiker müssen Gefahren kennen und Vorschriften beachten. Die Toxikologie beschreibt Wirkungen von Stoffen: Dosis-Wirkungs-Beziehungen, LD₅₀, akute und chronische Toxizität, krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe (CMR). Rechtlich gelten in der EU REACH (Registrierung von Chemikalien), die CLP-Verordnung (Einstufung und Kennzeichnung), die Gefahrstoffverordnung und das Chemikaliengesetz. Die Sachkunde ist Voraussetzung für den Umgang mit Gefahrstoffen.",
+    "sample": "Ein Stoff hat eine orale LD₅₀ von 50 mg/kg bei Ratten.",
+    "worked": "Er gilt als sehr giftig und wird nach CLP mit Totenkopf eingestuft. Arbeiten erfordern besondere Schutzmaßnahmen und Dokumentation.",
+    "exercises": [
+     "Erkläre das Prinzip von Paracelsus „Die Dosis macht das Gift“.",
+     "Was regelt REACH?",
+     "Unterscheide akute und chronische Toxizität.",
+     "Nenne je ein Beispiel für einen krebserzeugenden und einen erbgutverändernden Stoff.",
+     "Welche Pflichten folgen aus der Gefahrstoffverordnung?"
+    ],
+    "test": [
+     "Was gibt die LD₅₀ an?",
+     "Was regelt die CLP-Verordnung?",
+     "Wofür steht REACH?",
+     "Was sind CMR-Stoffe?",
+     "Welche Einstufung erhält der Stoff im Beispiel?"
+    ],
+    "steps": [
+     "Ermittle die Gefahreneigenschaften.",
+     "Ordne Einstufung und Kennzeichnung zu.",
+     "Lege Schutzmaßnahmen fest.",
+     "Prüfe rechtliche Pflichten."
+    ],
+    "answers": [
+     "die Dosis, bei der die Hälfte der Versuchstiere stirbt",
+     "Einstufung und Kennzeichnung",
+     "Registrierung, Bewertung, Zulassung von Chemikalien",
+     "krebserzeugende, erbgutverändernde, fortpflanzungsgefährdende Stoffe",
+     "sehr giftig"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Elektrochemie in Forschung und Anwendung",
+    "theory": "Moderne Elektrochemie untersucht Redoxprozesse mit Methoden wie der Cyclovoltammetrie, die Ströme bei linear veränderter Spannung misst und Redoxpotentiale sowie Reversibilität zeigt. Elektrosynthese ersetzt chemische Oxidations- und Reduktionsmittel durch Strom. Elektrokatalysatoren für Wasserspaltung und CO₂-Reduktion sind Schlüssel für die Energiewende.",
+    "sample": "Ein Cyclovoltammogramm zeigt Oxidations- und Reduktionspeak im Abstand von 59 mV.",
+    "worked": "Das entspricht einem reversiblen Einelektronenprozess. Das Formalpotential liegt in der Mitte zwischen beiden Peaks.",
+    "exercises": [
+     "Beschreibe den Aufbau einer Dreielektrodenzelle.",
+     "Deute ein Cyclovoltammogramm.",
+     "Welche Vorteile hat die Elektrosynthese?",
+     "Welche Katalysatoren nutzt man für die Wasserelektrolyse?",
+     "Was ist Überspannung in der Elektrokatalyse?"
+    ],
+    "test": [
+     "Was misst die Cyclovoltammetrie?",
+     "Was zeigt ein Peakabstand von 59 mV?",
+     "Wo liegt das Formalpotential?",
+     "Was ersetzt die Elektrosynthese?",
+     "Wofür braucht man Elektrokatalysatoren?"
+    ],
+    "steps": [
+     "Baue die Messzelle auf.",
+     "Nimm das Cyclovoltammogramm auf.",
+     "Bestimme Peakpotentiale.",
+     "Deute Reversibilität und Potential."
+    ],
+    "answers": [
+     "Ströme bei veränderter Spannung",
+     "einen reversiblen Einelektronenprozess",
+     "in der Mitte zwischen den Peaks",
+     "chemische Oxidations- und Reduktionsmittel",
+     "für Wasserspaltung und CO₂-Reduktion"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Literaturrecherche und Datenbanken",
+    "theory": "Eine Bachelorarbeit beginnt mit gründlicher Recherche. Chemische Datenbanken wie SciFinder und Reaxys erlauben Suchen nach Strukturen, Reaktionen und Eigenschaften; Web of Science und Google Scholar finden Publikationen. Primärliteratur (Originalartikel) ist verlässlicher als Sekundärquellen. Literaturverwaltungsprogramme helfen beim korrekten Zitieren.",
+    "sample": "Für eine Synthese wird eine Vorschrift gesucht.",
+    "worked": "In Reaxys sucht man nach der Zielstruktur, filtert nach Ausbeute und Bedingungen und liest die Originalpublikation. Abweichungen werden kritisch geprüft.",
+    "exercises": [
+     "Suche eine Synthesevorschrift für ein einfaches Molekül in einer Datenbank.",
+     "Unterscheide Primär- und Sekundärliteratur.",
+     "Wie bewertet man die Qualität einer Quelle?",
+     "Richte ein Literaturverwaltungsprogramm ein.",
+     "Was ist ein Review-Artikel?"
+    ],
+    "test": [
+     "Welche Datenbanken suchen nach Strukturen und Reaktionen?",
+     "Was ist Primärliteratur?",
+     "Wozu dienen Literaturverwaltungsprogramme?",
+     "Wie findet man im Beispiel die Vorschrift?",
+     "Welche Quellen sind am verlässlichsten?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Wähle Datenbanken und Suchbegriffe.",
+     "Sichte und bewerte Quellen.",
+     "Dokumentiere und zitiere korrekt."
+    ],
+    "answers": [
+     "SciFinder und Reaxys",
+     "Originalartikel",
+     "zum korrekten Zitieren",
+     "über eine Struktursuche in Reaxys",
+     "Primärliteratur"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Versuchsplanung und statistische Versuchsplanung",
+    "theory": "Gute Experimente sind geplant: Ziel, Variablen, Kontrollen und Wiederholungen werden vorher festgelegt. Bei mehreren Einflussgrößen ist die Einzelvariation ineffizient; die statistische Versuchsplanung (Design of Experiments) variiert Faktoren systematisch, etwa in einem vollfaktoriellen 2³-Plan mit acht Versuchen, und erkennt Wechselwirkungen. Reaktionsoptimierung, Scale-up und Reproduzierbarkeit profitieren davon.",
+    "sample": "Ausbeute soll in Abhängigkeit von Temperatur, Katalysatormenge und Zeit optimiert werden.",
+    "worked": "Ein 2³-Plan mit je zwei Stufen liefert in acht Versuchen Haupteffekte und Wechselwirkungen. Einzelvariation hätte Wechselwirkungen übersehen.",
+    "exercises": [
+     "Erstelle einen 2²-Versuchsplan für eine Synthese.",
+     "Was ist eine Wechselwirkung zwischen Faktoren?",
+     "Warum braucht man Wiederholungen und Kontrollen?",
+     "Vergleiche Einzelvariation und DoE.",
+     "Was ist beim Scale-up einer Reaktion zu beachten?"
+    ],
+    "test": [
+     "Was legt man vor einem Experiment fest?",
+     "Warum ist Einzelvariation ineffizient?",
+     "Wie viele Versuche hat ein 2³-Plan?",
+     "Was erkennt DoE zusätzlich?",
+     "Wozu dienen Kontrollen?"
+    ],
+    "steps": [
+     "Definiere Ziel und Zielgröße.",
+     "Wähle Faktoren und Stufen.",
+     "Erstelle den Versuchsplan.",
+     "Werte Effekte statistisch aus."
+    ],
+    "answers": [
+     "Ziel, Variablen, Kontrollen, Wiederholungen",
+     "sie erkennt keine Wechselwirkungen",
+     "acht",
+     "Wechselwirkungen",
+     "zur Absicherung der Ergebnisse"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Wissenschaftliches Schreiben",
+    "theory": "Eine chemische Arbeit folgt einem klaren Aufbau: Zusammenfassung, Einleitung mit Stand der Forschung, Zielsetzung, Ergebnisse und Diskussion, Fazit und Ausblick, experimenteller Teil mit reproduzierbaren Vorschriften und Analysedaten, Literaturverzeichnis. Man schreibt präzise, sachlich und belegt jede Aussage. Abbildungen und Schemata werden nummeriert und im Text erläutert.",
+    "sample": "Im experimentellen Teil wird eine Synthese beschrieben.",
+    "worked": "Die Beschreibung nennt Mengen in mmol und g, Bedingungen, Aufarbeitung, Ausbeute sowie Schmelzpunkt, NMR- und MS-Daten. So kann jeder die Synthese wiederholen.",
+    "exercises": [
+     "Schreibe eine experimentelle Vorschrift für eine Veresterung.",
+     "Was gehört in die Einleitung?",
+     "Wie gestaltet man ein Reaktionsschema?",
+     "Formuliere eine Zusammenfassung in 150 Wörtern.",
+     "Wie trennt man Ergebnisse und Diskussion?"
+    ],
+    "test": [
+     "Welche Teile hat eine chemische Arbeit?",
+     "Was enthält der experimentelle Teil?",
+     "Wie schreibt man wissenschaftlich?",
+     "Wie gibt man Mengen im experimentellen Teil an?",
+     "Wie behandelt man Abbildungen?"
+    ],
+    "steps": [
+     "Gliedere die Arbeit.",
+     "Schreibe den experimentellen Teil zuerst.",
+     "Formuliere Ergebnisse und Diskussion.",
+     "Überarbeite Sprache und Belege."
+    ],
+    "answers": [
+     "Zusammenfassung, Einleitung, Ergebnisse, Experimentelles, Literatur",
+     "reproduzierbare Vorschriften und Analysedaten",
+     "präzise, sachlich, belegt",
+     "in mmol und g",
+     "nummeriert und im Text erläutert"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Präsentation und Kolloquium",
+    "theory": "Die Bachelorarbeit wird in einem Vortrag mit Diskussion verteidigt. Ein guter Vortrag hat eine klare Botschaft, wenige Folien mit großen Abbildungen und eine logische Struktur: Motivation, Ziel, Ergebnisse, Fazit. Man spricht frei, hält die Zeit ein und bereitet sich auf Fragen vor. Auch wissenschaftliche Poster folgen dem Prinzip: wenig Text, aussagekräftige Grafiken.",
+    "sample": "Ein 20-minütiger Vortrag soll vorbereitet werden.",
+    "worked": "Etwa 15 bis 20 Folien, je eine Kernaussage. Eine Probe vor Freunden zeigt, ob Zeit und Verständlichkeit passen.",
+    "exercises": [
+     "Erstelle eine Gliederung für einen 15-minütigen Vortrag.",
+     "Gestalte eine Folie mit einem Reaktionsschema.",
+     "Wie geht man mit einer Frage um, die man nicht beantworten kann?",
+     "Was macht ein gutes wissenschaftliches Poster aus?",
+     "Übe einen Vortrag und hole Rückmeldung ein."
+    ],
+    "test": [
+     "Wie ist ein guter Vortrag aufgebaut?",
+     "Wie viele Folien passen zu 20 Minuten etwa?",
+     "Wie gestaltet man Folien?",
+     "Wie bereitet man sich auf Fragen vor?",
+     "Was gilt für Poster?"
+    ],
+    "steps": [
+     "Formuliere die Kernbotschaft.",
+     "Plane Struktur und Folien.",
+     "Übe Vortrag und Zeit.",
+     "Bereite Antworten auf Fragen vor."
+    ],
+    "answers": [
+     "Motivation, Ziel, Ergebnisse, Fazit",
+     "15 bis 20",
+     "wenige Folien mit großen Abbildungen",
+     "durch Proben und Antizipation",
+     "wenig Text, aussagekräftige Grafiken"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l25": {
+   "de": {
+    "title": "Berufsfelder und Masterstudium",
+    "theory": "Mit dem Bachelor Chemie stehen Masterstudiengänge in Chemie, Biochemie, Materialwissenschaft oder Lebensmittelchemie offen; die meisten Chemikerinnen und Chemiker promovieren anschließend. Berufsfelder sind Forschung und Entwicklung in Industrie und Hochschule, Analytik und Qualitätskontrolle, Umwelt- und Behördenarbeit, Patentwesen, Vertrieb und Lehre. Praktika und Auslandsaufenthalte erleichtern die Orientierung.",
+    "sample": "Eine Studentin interessiert sich für Analytik und Umweltschutz.",
+    "worked": "Sie kann im Master Analytik vertiefen und ein Praktikum in einem Umweltlabor machen. Behörden und Untersuchungsämter suchen solche Profile.",
+    "exercises": [
+     "Recherchiere Masterstudiengänge mit Chemiebezug.",
+     "Welche Rolle spielt die Promotion in der Chemie?",
+     "Nenne fünf Berufsfelder für Chemiker.",
+     "Plane ein Industriepraktikum.",
+     "Welche Kompetenzen außer Fachwissen sind gefragt?"
+    ],
+    "test": [
+     "Welche Masterrichtungen stehen offen?",
+     "Was folgt für viele nach dem Master?",
+     "Nenne zwei Berufsfelder.",
+     "Was erleichtert die Orientierung?",
+     "Welcher Weg passt im Beispiel?"
+    ],
+    "steps": [
+     "Erkunde Interessen und Stärken.",
+     "Recherchiere Studien- und Berufswege.",
+     "Sammle Praxiserfahrung.",
+     "Plane die nächsten Schritte."
+    ],
+    "answers": [
+     "zum Beispiel Chemie, Biochemie, Materialwissenschaft",
+     "die Promotion",
+     "zum Beispiel Analytik und Patentwesen",
+     "Praktika und Auslandsaufenthalte",
+     "ein Master mit Analytik und ein Umweltpraktikum"
+    ]
+   }
+  }
+ }
+}

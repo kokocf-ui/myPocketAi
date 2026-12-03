@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "7",
+ "version": "aa35a7e8cfd43879761a1846c369282e254e2f4bacec7b704eb7c382daff6d32",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_biologie_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Biologie Gymnasium Sekundarstufe I, Jahrgangsstufe 7: Ökosysteme und ihre Veränderung – Wald, Gewässer, Wirbellose, Fotosynthese und Stoffkreisläufe, Biodiversität und Naturschutz; Basiskonzepte System, Wechselwirkung, Stoff- und Energieumwandlung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Klasse 7",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Ökosystem Wald",
+   "keys": [
+    "eu-year-de-lower-7-l01",
+    "eu-year-de-lower-7-l02",
+    "eu-year-de-lower-7-l03",
+    "eu-year-de-lower-7-l04",
+    "eu-year-de-lower-7-l05"
+   ]
+  },
+  {
+   "title": "Ökosystem Gewässer",
+   "keys": [
+    "eu-year-de-lower-7-l06",
+    "eu-year-de-lower-7-l07",
+    "eu-year-de-lower-7-l08",
+    "eu-year-de-lower-7-l09",
+    "eu-year-de-lower-7-l10"
+   ]
+  },
+  {
+   "title": "Wirbellose Tiere",
+   "keys": [
+    "eu-year-de-lower-7-l11",
+    "eu-year-de-lower-7-l12",
+    "eu-year-de-lower-7-l13",
+    "eu-year-de-lower-7-l14",
+    "eu-year-de-lower-7-l15"
+   ]
+  },
+  {
+   "title": "Fotosynthese und Stoffkreisläufe",
+   "keys": [
+    "eu-year-de-lower-7-l16",
+    "eu-year-de-lower-7-l17",
+    "eu-year-de-lower-7-l18",
+    "eu-year-de-lower-7-l19",
+    "eu-year-de-lower-7-l20"
+   ]
+  },
+  {
+   "title": "Biodiversität und Naturschutz",
+   "keys": [
+    "eu-year-de-lower-7-l21",
+    "eu-year-de-lower-7-l22",
+    "eu-year-de-lower-7-l23",
+    "eu-year-de-lower-7-l24",
+    "eu-year-de-lower-7-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-7-l01": {
+   "de": {
+    "title": "Was ist ein Ökosystem?",
+    "theory": "Ein Ökosystem besteht aus einem Lebensraum (Biotop) mit seinen unbelebten Faktoren und der Lebensgemeinschaft (Biozönose) aller dort lebenden Organismen. Abiotische Faktoren sind Licht, Temperatur, Wasser und Boden; biotische Faktoren sind die Einflüsse anderer Lebewesen wie Fressfeinde, Konkurrenten oder Bestäuber. Beide wirken ständig aufeinander ein.",
+    "sample": "In einem Buchenwald ist es im Sommer am Boden dunkel.",
+    "worked": "Licht ist ein abiotischer Faktor. Nur Pflanzen, die wenig Licht brauchen, wie Sauerklee, wachsen dort im Sommer.",
+    "exercises": [
+     "Nenne je drei abiotische und biotische Faktoren im Wald.",
+     "Erkläre den Unterschied zwischen Biotop und Biozönose.",
+     "Miss die Helligkeit am Waldrand und im Waldinneren.",
+     "Wie beeinflusst ein Specht andere Lebewesen?",
+     "Nenne drei verschiedene Ökosysteme."
+    ],
+    "test": [
+     "Woraus besteht ein Ökosystem?",
+     "Was ist ein Biotop?",
+     "Nenne einen abiotischen Faktor.",
+     "Warum wächst im Buchenwald im Sommer wenig am Boden?",
+     "Was ist ein biotischer Faktor?"
+    ],
+    "steps": [
+     "Beschreibe den Lebensraum.",
+     "Nenne die abiotischen Faktoren.",
+     "Nenne die Lebewesen und ihre Beziehungen.",
+     "Fasse das Ökosystem zusammen."
+    ],
+    "answers": [
+     "aus Biotop und Biozönose",
+     "der Lebensraum mit seinen unbelebten Faktoren",
+     "zum Beispiel Licht",
+     "es ist dort dunkel",
+     "der Einfluss anderer Lebewesen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l02": {
+   "de": {
+    "title": "Stockwerke des Waldes",
+    "theory": "Ein Mischwald ist in Stockwerke gegliedert: Moosschicht, Krautschicht, Strauchschicht und Baumschicht; darunter liegt die Wurzelschicht. Jede Schicht hat eigene Licht- und Feuchtigkeitsbedingungen und eigene Bewohner. Frühblüher wie Buschwindröschen blühen im März, bevor die Bäume Laub tragen, und nutzen das Licht. Sie speichern Nährstoffe in Zwiebeln oder Wurzelknollen.",
+    "sample": "Im März blüht der Waldboden weiß vor Buschwindröschen, im Juni ist er kahl.",
+    "worked": "Im Frühjahr fällt noch viel Licht durch die kahlen Kronen. Wenn die Bäume Blätter haben, ist es zu dunkel; die Frühblüher ziehen sich zurück.",
+    "exercises": [
+     "Zeichne die Stockwerke des Waldes.",
+     "Ordne zehn Lebewesen einem Stockwerk zu.",
+     "Erkläre, warum Frühblüher früh blühen.",
+     "Wo speichert das Scharbockskraut Nährstoffe?",
+     "Vergleiche Licht und Feuchtigkeit in Moos- und Baumschicht."
+    ],
+    "test": [
+     "Welche Stockwerke hat der Wald?",
+     "Wann blühen Frühblüher?",
+     "Warum blühen sie so früh?",
+     "Wo speichern Frühblüher Nährstoffe?",
+     "Warum ist der Waldboden im Juni kahl?"
+    ],
+    "steps": [
+     "Nenne das Stockwerk.",
+     "Beschreibe die Bedingungen.",
+     "Nenne typische Bewohner.",
+     "Erkläre ihre Angepasstheit."
+    ],
+    "answers": [
+     "Moos-, Kraut-, Strauch- und Baumschicht",
+     "im Frühjahr",
+     "sie nutzen das Licht vor dem Laubaustrieb",
+     "in Zwiebeln oder Knollen",
+     "die Bäume haben Laub und es ist dunkel"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l03": {
+   "de": {
+    "title": "Nahrungsketten und Nahrungsnetze",
+    "theory": "In einer Nahrungskette frisst jedes Glied das vorige: Pflanzen sind Erzeuger (Produzenten), Pflanzenfresser Konsumenten erster Ordnung, Fleischfresser Konsumenten höherer Ordnung. Destruenten wie Bakterien und Pilze zersetzen tote Reste. Weil die meisten Tiere mehrere Nahrungsquellen haben, sind die Ketten zu einem Nahrungsnetz verknüpft. Von Stufe zu Stufe geht viel Energie verloren.",
+    "sample": "Eichel → Eichhörnchen → Habicht.",
+    "worked": "Die Eiche ist Produzent, das Eichhörnchen Konsument erster, der Habicht zweiter Ordnung. Fällt eine Eichelmast aus, hat das Folgen für alle Glieder.",
+    "exercises": [
+     "Stelle eine Nahrungskette mit vier Gliedern aus dem Wald auf.",
+     "Verknüpfe drei Ketten zu einem Nahrungsnetz.",
+     "Welche Rolle spielen Destruenten?",
+     "Was passiert, wenn der Fuchs ausstirbt?",
+     "Warum gibt es weniger Füchse als Mäuse?"
+    ],
+    "test": [
+     "Was sind Produzenten?",
+     "Wer zersetzt tote Lebewesen?",
+     "Was ist ein Nahrungsnetz?",
+     "Welche Stufe ist der Habicht im Beispiel?",
+     "Warum geht von Stufe zu Stufe Energie verloren?"
+    ],
+    "steps": [
+     "Beginne mit einer Pflanze.",
+     "Ergänze die Fresser.",
+     "Danach: Benenne die Stufen.",
+     "Verknüpfe zu einem Netz."
+    ],
+    "answers": [
+     "Pflanzen, die Nahrung herstellen",
+     "Destruenten wie Pilze und Bakterien",
+     "verknüpfte Nahrungsketten",
+     "Konsument zweiter Ordnung",
+     "sie wird für Leben und Bewegung verbraucht"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l04": {
+   "de": {
+    "title": "Pilze und Bodenlebewesen",
+    "theory": "Pilze sind weder Pflanzen noch Tiere. Ihr eigentlicher Körper ist ein feines Fadengeflecht (Myzel) im Boden; der sichtbare Fruchtkörper bildet Sporen. Viele Pilze zersetzen Laub und Holz, andere leben in Symbiose mit Baumwurzeln (Mykorrhiza) und tauschen Mineralstoffe gegen Zucker. Bodentiere wie Regenwürmer, Asseln und Springschwänze zerkleinern das Laub; daraus entsteht Humus.",
+    "sample": "Unter einer Birke wachsen jeden Herbst Birkenpilze.",
+    "worked": "Der Pilz ist mit den Wurzeln der Birke verbunden. Er liefert Wasser und Mineralstoffe und bekommt dafür Zucker – eine Symbiose.",
+    "exercises": [
+     "Zeichne einen Pilz mit Myzel und Fruchtkörper.",
+     "Erkläre die Mykorrhiza.",
+     "Untersuche eine Laubstreuprobe mit der Lupe.",
+     "Wie entsteht Humus?",
+     "Warum sammelt man Pilze nur mit genauer Kenntnis?"
+    ],
+    "test": [
+     "Was ist das Myzel?",
+     "Was bildet der Fruchtkörper?",
+     "Was ist Mykorrhiza?",
+     "Was bekommt der Birkenpilz von der Birke?",
+     "Welche Tiere zerkleinern Laub?"
+    ],
+    "steps": [
+     "Betrachte die Probe.",
+     "Bestimme die Lebewesen.",
+     "Ordne ihnen eine Rolle zu.",
+     "Beschreibe den Abbau des Laubs."
+    ],
+    "answers": [
+     "das Fadengeflecht des Pilzes",
+     "Sporen",
+     "eine Symbiose von Pilz und Baumwurzel",
+     "Zucker",
+     "Regenwürmer und Asseln"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l05": {
+   "de": {
+    "title": "Der Wald im Wandel",
+    "theory": "Der Wald liefert Holz, speichert Kohlenstoff und Wasser, filtert Luft und bietet Erholung. Trockene Sommer, Stürme und der Borkenkäfer haben in Hessen viele Fichtenwälder geschädigt. Fichten wurden oft in Monokulturen gepflanzt und sind anfällig. Förster setzen nun auf Mischwälder mit Buche, Eiche, Douglasie und anderen Arten, die mit Wärme und Trockenheit besser zurechtkommen.",
+    "sample": "Nach drei trockenen Jahren sterben große Fichtenflächen im Taunus ab.",
+    "worked": "Geschwächte Fichten bilden wenig Harz; Borkenkäfer vermehren sich massenhaft. Ein gemischter Wald hätte das Risiko verteilt.",
+    "exercises": [
+     "Nenne fünf Leistungen des Waldes.",
+     "Warum sind Monokulturen anfällig?",
+     "Wie schädigt der Borkenkäfer Fichten?",
+     "Was ist Waldumbau?",
+     "Plane einen klimastabilen Mischwald."
+    ],
+    "test": [
+     "Was speichert der Wald?",
+     "Warum sterben viele Fichten?",
+     "Was ist eine Monokultur?",
+     "Wie wehren gesunde Fichten Käfer ab?",
+     "Welche Bäume pflanzt man im Waldumbau?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ursache.",
+     "Beschreibe die Wirkung auf den Wald.",
+     "Beschreibe die Folgen.",
+     "Zum Schluss: Leite Maßnahmen ab."
+    ],
+    "answers": [
+     "Kohlenstoff und Wasser",
+     "Trockenheit und Borkenkäfer",
+     "eine Fläche mit nur einer Baumart",
+     "mit Harz",
+     "gemischte, wärmeverträgliche Arten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l06": {
+   "de": {
+    "title": "Der See und seine Zonen",
+    "theory": "Ein See gliedert sich vom Ufer zur Mitte in Zonen: Erlenzone, Röhrichtzone mit Schilf, Schwimmblattzone mit Seerosen, Tauchblattzone und die Freiwasserzone. Am Grund liegt die Tiefenzone. Jede Zone hat typische Pflanzen und Tiere. Im Sommer erwärmt sich das Oberflächenwasser, während das Tiefenwasser kalt bleibt; im Herbst und Frühjahr wird der See durchmischt.",
+    "sample": "Die Seerose hat große Blätter auf der Wasseroberfläche und lange Stiele.",
+    "worked": "Ihre Blätter bekommen so viel Licht. Luftkanäle im Stiel versorgen die Wurzeln im sauerstoffarmen Schlamm mit Luft.",
+    "exercises": [
+     "Zeichne die Uferzonen eines Sees.",
+     "Ordne Schilf, Seerose, Wasserpest und Erle zu.",
+     "Wie ist die Seerose an ihren Standort angepasst?",
+     "Warum ist das Tiefenwasser im Sommer kalt?",
+     "Welche Tiere leben im Schilfgürtel?"
+    ],
+    "test": [
+     "Welche Zone liegt am Ufer?",
+     "Wo wachsen Seerosen?",
+     "Wie kommt Luft zu den Seerosenwurzeln?",
+     "Was passiert im Herbst im See?",
+     "Welche Pflanze bildet die Röhrichtzone?"
+    ],
+    "steps": [
+     "Gehe vom Ufer zur Mitte.",
+     "Danach: Nenne die Zone.",
+     "Nenne typische Pflanzen.",
+     "Erkläre ihre Angepasstheit."
+    ],
+    "answers": [
+     "die Erlenzone",
+     "in der Schwimmblattzone",
+     "über Luftkanäle im Stiel",
+     "er wird durchmischt",
+     "das Schilf"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l07": {
+   "de": {
+    "title": "Leben im Wasser: Plankton und Fische",
+    "theory": "Im Freiwasser schweben winzige Algen (Phytoplankton) und Kleinkrebse wie Wasserflöhe (Zooplankton). Das Phytoplankton betreibt Fotosynthese und ist die Grundlage der Nahrungskette im See. Wasserflöhe fressen Algen, Fische wie die Rotfeder fressen Wasserflöhe, der Hecht frisst andere Fische. Mit dem Planktonnetz und dem Mikroskop kann man Plankton untersuchen.",
+    "sample": "Eine Wasserprobe aus einem Teich wird unter dem Mikroskop betrachtet.",
+    "worked": "Man sieht grüne Algen und zuckende Wasserflöhe. Im Darm der Wasserflöhe erkennt man grüne Algenreste.",
+    "exercises": [
+     "Untersuche eine Teichprobe mit dem Mikroskop.",
+     "Stelle eine Nahrungskette im See auf.",
+     "Was ist der Unterschied zwischen Phyto- und Zooplankton?",
+     "Wie ist der Hecht als Lauerjäger angepasst?",
+     "Warum ist Plankton so wichtig?"
+    ],
+    "test": [
+     "Was ist Phytoplankton?",
+     "Was fressen Wasserflöhe?",
+     "Wer steht am Ende der Nahrungskette im See?",
+     "Was erkennt man im Darm der Wasserflöhe?",
+     "Womit fängt man Plankton?"
+    ],
+    "steps": [
+     "Zuerst: Nimm eine Probe.",
+     "Untersuche sie mikroskopisch.",
+     "Bestimme die Lebewesen.",
+     "Ordne sie in eine Nahrungskette ein."
+    ],
+    "answers": [
+     "winzige Algen",
+     "Algen",
+     "zum Beispiel der Hecht",
+     "grüne Algenreste",
+     "mit einem Planktonnetz"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l08": {
+   "de": {
+    "title": "Gewässergüte und Zeigerorganismen",
+    "theory": "Die Wasserqualität eines Baches kann man an Tieren erkennen, die nur bei bestimmten Bedingungen leben (Zeigerorganismen). Steinfliegenlarven brauchen sauberes, sauerstoffreiches Wasser, Rote Zuckmückenlarven und Schlammröhrenwürmer ertragen starke Verschmutzung. Aus den gefundenen Arten bestimmt man die Gewässergüteklasse. Dazu kommen Messungen von Temperatur, Sauerstoff und Nitrat.",
+    "sample": "In einer Bachprobe findet man viele Steinfliegen- und Köcherfliegenlarven.",
+    "worked": "Diese Tiere sind empfindlich gegenüber Verschmutzung. Der Bach ist sauber und sauerstoffreich.",
+    "exercises": [
+     "Bestimme Kleintiere aus einer Bachprobe.",
+     "Was sind Zeigerorganismen?",
+     "Wie verändert Abwasser einen Bach?",
+     "Warum enthält kaltes Wasser mehr Sauerstoff?",
+     "Plane eine Bachuntersuchung."
+    ],
+    "test": [
+     "Was zeigen Steinfliegenlarven an?",
+     "Welche Tiere ertragen Verschmutzung?",
+     "Was bestimmt man aus den Arten?",
+     "Wie sauber ist der Bach im Beispiel?",
+     "Welche Werte misst man zusätzlich?"
+    ],
+    "steps": [
+     "Zuerst: Sammle die Tiere.",
+     "Danach: Bestimme sie.",
+     "Ordne ihnen Gütestufen zu.",
+     "Ermittle die Gewässergüte."
+    ],
+    "answers": [
+     "sauberes, sauerstoffreiches Wasser",
+     "Zuckmückenlarven und Schlammröhrenwürmer",
+     "die Gewässergüteklasse",
+     "sauber",
+     "Temperatur, Sauerstoff und Nitrat"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l09": {
+   "de": {
+    "title": "Eutrophierung",
+    "theory": "Gelangen zu viele Nährstoffe wie Nitrat und Phosphat aus Dünger oder Abwasser in einen See, vermehren sich Algen massenhaft (Algenblüte). Sterben sie, sinken sie zu Boden und werden von Bakterien abgebaut, die dabei viel Sauerstoff verbrauchen. Am Grund fehlt dann Sauerstoff, Fische sterben, es entstehen Faulgase. Man spricht von Eutrophierung, im Extremfall vom Umkippen des Sees.",
+    "sample": "Nach starkem Regen wird Dünger von einem Feld in einen kleinen See gespült.",
+    "worked": "Wenige Wochen später ist das Wasser grün und trüb, im Spätsommer treiben tote Fische an der Oberfläche.",
+    "exercises": [
+     "Zeichne ein Fließdiagramm der Eutrophierung.",
+     "Woher stammen zu viele Nährstoffe?",
+     "Warum fehlt am Seegrund Sauerstoff?",
+     "Wie kann man Eutrophierung verhindern?",
+     "Was sind Uferrandstreifen?"
+    ],
+    "test": [
+     "Welche Nährstoffe verursachen Eutrophierung?",
+     "Was ist eine Algenblüte?",
+     "Wer verbraucht beim Abbau Sauerstoff?",
+     "Warum sterben die Fische im Beispiel?",
+     "Was bedeutet Umkippen eines Sees?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ursache.",
+     "Beschreibe die Algenvermehrung.",
+     "Beschreibe den Abbau und Sauerstoffmangel.",
+     "Zum Schluss: Nenne die Folgen."
+    ],
+    "answers": [
+     "Nitrat und Phosphat",
+     "eine Massenvermehrung von Algen",
+     "Bakterien",
+     "am Grund fehlt Sauerstoff",
+     "der See verliert seinen Sauerstoff und stirbt ab"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l10": {
+   "de": {
+    "title": "Fließgewässer schützen und renaturieren",
+    "theory": "Viele Bäche wurden begradigt und in Betonrinnen gelegt. Das Wasser fließt dann schnell, es fehlen Lebensräume, und bei Starkregen kommt es weiter unten zu Hochwasser. Bei der Renaturierung bekommen Bäche wieder Kurven, Kiesbänke, Totholz und Ufergehölze. Fischtreppen ermöglichen Wanderfischen das Überwinden von Wehren. Die Europäische Wasserrahmenrichtlinie verlangt einen guten Zustand der Gewässer.",
+    "sample": "Ein begradigter Bach in Frankfurt wird renaturiert.",
+    "worked": "Er bekommt Mäander und Kiesflächen. Nach wenigen Jahren leben dort wieder Bachforellen und Eisvögel.",
+    "exercises": [
+     "Vergleiche einen begradigten und einen natürlichen Bach.",
+     "Skizziere eine Fischtreppe neben einem Wehr.",
+     "Wie hilft Renaturierung gegen Hochwasser?",
+     "Was ist Totholz und warum ist es wichtig?",
+     "Informiere dich über ein Renaturierungsprojekt in Hessen."
+    ],
+    "test": [
+     "Was passiert bei Begradigung?",
+     "Was ist Renaturierung?",
+     "Wozu dienen Fischtreppen?",
+     "Welche Tiere kehren im Beispiel zurück?",
+     "Was verlangt die Wasserrahmenrichtlinie?"
+    ],
+    "steps": [
+     "Beschreibe den Zustand.",
+     "Danach: Nenne die Probleme.",
+     "Schlage Maßnahmen vor.",
+     "Beschreibe die erwarteten Folgen."
+    ],
+    "answers": [
+     "das Wasser fließt schnell, Lebensräume fehlen",
+     "die Rückführung in einen naturnahen Zustand",
+     "Fische können Wehre überwinden",
+     "Bachforellen und Eisvögel",
+     "einen guten Zustand der Gewässer"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l11": {
+   "de": {
+    "title": "Insekten: Bau und Vielfalt",
+    "theory": "Insekten sind die artenreichste Tiergruppe. Ihr Körper gliedert sich in Kopf, Brust und Hinterleib. Sie haben sechs Beine, meist zwei Flügelpaare und ein Außenskelett aus Chitin. Am Kopf tragen sie Fühler und Facettenaugen aus vielen Einzelaugen. Sie atmen über Tracheen, feine Röhren, die von Öffnungen am Hinterleib ausgehen. Ihre Mundwerkzeuge sind an die Nahrung angepasst.",
+    "sample": "Eine Spinne wird mit einem Käfer verglichen.",
+    "worked": "Die Spinne hat acht Beine und nur zwei Körperteile. Sie ist kein Insekt, sondern ein Spinnentier.",
+    "exercises": [
+     "Beschrifte den Körperbau einer Biene.",
+     "Vergleiche Insekten und Spinnen.",
+     "Ordne Mundwerkzeugen (beißend, saugend, leckend) Insekten zu.",
+     "Wie atmen Insekten?",
+     "Warum müssen sich Insekten häuten?"
+    ],
+    "test": [
+     "Wie viele Beine haben Insekten?",
+     "Woraus besteht das Außenskelett?",
+     "Womit atmen Insekten?",
+     "Warum ist die Spinne kein Insekt?",
+     "Woraus bestehen Facettenaugen?"
+    ],
+    "steps": [
+     "Zähle die Körperteile.",
+     "Danach: Zähle die Beine.",
+     "Prüfe Flügel und Fühler.",
+     "Zum Schluss: Ordne zu."
+    ],
+    "answers": [
+     "sechs",
+     "aus Chitin",
+     "mit Tracheen",
+     "sie hat acht Beine",
+     "aus vielen Einzelaugen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l12": {
+   "de": {
+    "title": "Entwicklung der Insekten",
+    "theory": "Insekten entwickeln sich über Metamorphose. Bei der vollständigen Verwandlung (Schmetterling, Käfer, Biene) folgen Ei, Larve, Puppe und erwachsenes Tier aufeinander; die Larve sieht ganz anders aus als das Vollinsekt. Bei der unvollständigen Verwandlung (Heuschrecke, Libelle) fehlt das Puppenstadium; die Larven ähneln den Erwachsenen und häuten sich mehrmals.",
+    "sample": "Aus der Raupe des Tagpfauenauges wird eine Puppe.",
+    "worked": "In der Puppe wird der Körper völlig umgebaut. Nach etwa zwei Wochen schlüpft der Falter – eine vollständige Verwandlung.",
+    "exercises": [
+     "Zeichne die Entwicklung eines Schmetterlings.",
+     "Vergleiche vollständige und unvollständige Verwandlung.",
+     "Züchte Mehlwürmer und beobachte ihre Entwicklung.",
+     "Was fressen Raupe und Falter?",
+     "Wo lebt die Libellenlarve?"
+    ],
+    "test": [
+     "Welche Stadien hat die vollständige Verwandlung?",
+     "Welches Stadium fehlt bei der Heuschrecke?",
+     "Was geschieht in der Puppe?",
+     "Wie heißt die Larve des Schmetterlings?",
+     "Wo leben Libellenlarven?"
+    ],
+    "steps": [
+     "Zuerst: Beschreibe das Ei.",
+     "Beschreibe die Larve.",
+     "Prüfe, ob eine Puppe vorkommt.",
+     "Ordne die Verwandlungsart zu."
+    ],
+    "answers": [
+     "Ei, Larve, Puppe, Vollinsekt",
+     "die Puppe",
+     "der Körper wird umgebaut",
+     "Raupe",
+     "im Wasser"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l13": {
+   "de": {
+    "title": "Honigbienen: ein Insektenstaat",
+    "theory": "Honigbienen leben in einem Staat aus einer Königin, einigen hundert Drohnen und Zehntausenden Arbeiterinnen. Die Königin legt Eier, Drohnen begatten sie, Arbeiterinnen übernehmen nacheinander verschiedene Aufgaben: Zellen putzen, Brut füttern, Waben bauen, Wache halten und Sammeln. Mit dem Schwänzeltanz teilen Sammlerinnen Richtung und Entfernung einer Futterquelle mit.",
+    "sample": "Eine Sammlerin tanzt auf der Wabe einen Schwänzeltanz senkrecht nach oben.",
+    "worked": "Das bedeutet: Die Futterquelle liegt in Richtung der Sonne. Die Dauer des Schwänzelns gibt die Entfernung an.",
+    "exercises": [
+     "Beschreibe die Aufgaben einer Arbeiterin im Laufe ihres Lebens.",
+     "Erkläre den Schwänzeltanz.",
+     "Vergleiche Königin, Drohne und Arbeiterin.",
+     "Warum sind Wildbienen bedroht?",
+     "Wie entsteht Honig?"
+    ],
+    "test": [
+     "Welche Aufgabe hat die Königin?",
+     "Wer sammelt Nektar?",
+     "Was teilt der Schwänzeltanz mit?",
+     "Was bedeutet der Tanz senkrecht nach oben?",
+     "Wie viele Königinnen hat ein Bienenstaat?"
+    ],
+    "steps": [
+     "Nenne die Bienenkaste.",
+     "Beschreibe ihre Aufgabe.",
+     "Erkläre die Arbeitsteilung.",
+     "Beschreibe die Verständigung."
+    ],
+    "answers": [
+     "sie legt Eier",
+     "die Arbeiterinnen",
+     "Richtung und Entfernung einer Futterquelle",
+     "die Quelle liegt in Richtung der Sonne",
+     "eine"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l14": {
+   "de": {
+    "title": "Regenwurm und Weinbergschnecke",
+    "theory": "Der Regenwurm ist ein Ringelwurm aus vielen Segmenten. Er bewegt sich mit Ring- und Längsmuskeln und Borsten fort, atmet über die feuchte Haut und frisst Erde mit Pflanzenresten. Seine Gänge lockern und belüften den Boden, sein Kot ist fruchtbarer Humus. Die Weinbergschnecke ist ein Weichtier mit Schale, Kriechfuß und Raspelzunge; sie schützt sich mit Schleim vor Austrocknung.",
+    "sample": "Nach starkem Regen liegen viele Regenwürmer auf dem Weg.",
+    "worked": "Ihre Gänge sind mit Wasser gefüllt. Sie kommen an die Oberfläche, weil es dort mehr Sauerstoff gibt.",
+    "exercises": [
+     "Beobachte die Bewegung eines Regenwurms auf Papier.",
+     "Warum ist der Regenwurm für den Boden wichtig?",
+     "Vergleiche Regenwurm und Schnecke.",
+     "Wie frisst die Schnecke?",
+     "Baue einen Regenwurmschaukasten."
+    ],
+    "test": [
+     "Wie atmet der Regenwurm?",
+     "Welche Bedeutung hat er für den Boden?",
+     "Warum kommen Regenwürmer bei Regen heraus?",
+     "Womit frisst die Schnecke?",
+     "Wovor schützt der Schleim die Schnecke?"
+    ],
+    "steps": [
+     "Zuerst: Beobachte das Tier.",
+     "Beschreibe Bau und Bewegung.",
+     "Nenne seine Lebensweise.",
+     "Erkläre seine Rolle im Ökosystem."
+    ],
+    "answers": [
+     "über die feuchte Haut",
+     "er lockert und düngt den Boden",
+     "in den gefüllten Gängen fehlt Sauerstoff",
+     "mit der Raspelzunge",
+     "vor Austrocknung"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l15": {
+   "de": {
+    "title": "Insektensterben und Artenschutz",
+    "theory": "In den letzten Jahrzehnten ist die Masse an Fluginsekten in Deutschland stark zurückgegangen. Ursachen sind der Verlust von Blühflächen und Hecken, Pestizide, Lichtverschmutzung und der Klimawandel. Insekten bestäuben Pflanzen, sind Nahrung für Vögel und zersetzen tote Stoffe. Blühstreifen, Wildblumenwiesen, weniger Pestizide und naturnahe Gärten helfen ihnen.",
+    "sample": "Eine Gemeinde mäht ihre Grünflächen nur noch zweimal im Jahr statt alle zwei Wochen.",
+    "worked": "Wildblumen kommen zur Blüte, Wildbienen und Schmetterlinge finden Nahrung. Auch Vögel profitieren von den Insekten.",
+    "exercises": [
+     "Nenne vier Ursachen des Insektensterbens.",
+     "Warum sind Insekten für Menschen wichtig?",
+     "Baue ein Insektenhotel und begründe die Bauweise.",
+     "Gestalte einen insektenfreundlichen Schulgarten.",
+     "Was ist Lichtverschmutzung?"
+    ],
+    "test": [
+     "Was zeigt die Abnahme der Insektenmasse?",
+     "Nenne eine Ursache des Insektensterbens.",
+     "Welche Leistung erbringen Insekten?",
+     "Warum hilft seltenes Mähen?",
+     "Was können Gärten tun?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ursache.",
+     "Beschreibe die Folge für Insekten.",
+     "Beschreibe die Folgen für das Ökosystem.",
+     "Schlage Maßnahmen vor."
+    ],
+    "answers": [
+     "einen starken Rückgang",
+     "zum Beispiel Pestizide",
+     "die Bestäubung",
+     "Wildblumen können blühen",
+     "naturnah gestaltet werden"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l16": {
+   "de": {
+    "title": "Fotosynthese",
+    "theory": "Grüne Pflanzen stellen in den Chloroplasten aus Kohlenstoffdioxid und Wasser mithilfe von Lichtenergie Traubenzucker her; dabei wird Sauerstoff frei. Wortgleichung: Kohlenstoffdioxid + Wasser → Traubenzucker + Sauerstoff (mit Licht und Chlorophyll). Aus Traubenzucker bildet die Pflanze Stärke, Zellulose und andere Stoffe. Die Fotosynthese ist die Grundlage fast allen Lebens.",
+    "sample": "Eine Wasserpest wird in einem Wasserglas ins helle Licht gestellt.",
+    "worked": "An den Blättern steigen Gasbläschen auf. Mit der Glimmspanprobe weist man nach, dass es Sauerstoff ist.",
+    "exercises": [
+     "Schreibe die Wortgleichung der Fotosynthese.",
+     "Zähle die Gasbläschen der Wasserpest bei unterschiedlicher Helligkeit.",
+     "Wie weist man Stärke in einem Blatt nach?",
+     "Warum braucht die Fotosynthese Chlorophyll?",
+     "Warum hängen Tiere von Pflanzen ab?"
+    ],
+    "test": [
+     "Welche Stoffe braucht die Fotosynthese?",
+     "Was entsteht dabei?",
+     "Wo findet sie statt?",
+     "Welches Gas steigt bei der Wasserpest auf?",
+     "Welche Energie wird genutzt?"
+    ],
+    "steps": [
+     "Nenne die Ausgangsstoffe.",
+     "Nenne die Bedingungen.",
+     "Danach: Nenne die Produkte.",
+     "Schreibe die Wortgleichung."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid und Wasser",
+     "Traubenzucker und Sauerstoff",
+     "in den Chloroplasten",
+     "Sauerstoff",
+     "Lichtenergie"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l17": {
+   "de": {
+    "title": "Bau des Laubblatts",
+    "theory": "Das Laubblatt ist das Organ der Fotosynthese. Im Querschnitt sieht man: obere Epidermis mit Wachsschicht, Palisadengewebe mit vielen Chloroplasten, Schwammgewebe mit Hohlräumen, untere Epidermis mit Spaltöffnungen. Durch die Spaltöffnungen gelangt Kohlenstoffdioxid hinein, Sauerstoff und Wasserdampf hinaus. Leitbündel in den Blattadern bringen Wasser und transportieren Zucker ab.",
+    "sample": "Ein Abzug der Blattunterseite wird mit Nagellack hergestellt und mikroskopiert.",
+    "worked": "Man sieht viele bohnenförmige Schließzellen mit Spalten dazwischen. Auf der Oberseite sind kaum Spaltöffnungen.",
+    "exercises": [
+     "Zeichne einen Blattquerschnitt und beschrifte ihn.",
+     "Stelle einen Nagellackabzug her.",
+     "Warum liegen die Spaltöffnungen meist unten?",
+     "Wozu dient das Palisadengewebe?",
+     "Was transportieren die Blattadern?"
+    ],
+    "test": [
+     "Wo liegen die meisten Chloroplasten?",
+     "Wo liegen die Spaltöffnungen?",
+     "Was gelangt durch die Spaltöffnungen hinein?",
+     "Was sieht man im Nagellackabzug?",
+     "Wozu dient die Wachsschicht?"
+    ],
+    "steps": [
+     "Zuerst: Beginne oben.",
+     "Danach: Nenne jede Schicht.",
+     "Danach: Nenne ihre Aufgabe.",
+     "Verbinde mit der Fotosynthese."
+    ],
+    "answers": [
+     "im Palisadengewebe",
+     "an der Blattunterseite",
+     "Kohlenstoffdioxid",
+     "Schließzellen mit Spalten",
+     "sie schützt vor Verdunstung"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l18": {
+   "de": {
+    "title": "Zellatmung",
+    "theory": "Alle Lebewesen, auch Pflanzen, brauchen Energie. Sie gewinnen sie durch Zellatmung in den Mitochondrien: Traubenzucker + Sauerstoff → Kohlenstoffdioxid + Wasser, dabei wird Energie frei. Die Zellatmung ist die Umkehrung der Fotosynthese. Pflanzen atmen Tag und Nacht; am Tag überwiegt die Fotosynthese. Tiere nehmen den Traubenzucker mit der Nahrung auf.",
+    "sample": "Keimende Erbsen stehen in einem geschlossenen Glas mit einem Thermometer.",
+    "worked": "Die Temperatur steigt, und die Luft enthält später mehr Kohlenstoffdioxid. Die Keimlinge atmen und setzen Energie frei.",
+    "exercises": [
+     "Schreibe die Wortgleichung der Zellatmung.",
+     "Vergleiche Fotosynthese und Zellatmung in einer Tabelle.",
+     "Warum atmen Pflanzen auch nachts?",
+     "Warum haben Muskelzellen besonders viele Mitochondrien?",
+     "Erkläre den Erbsenversuch."
+    ],
+    "test": [
+     "Was wird bei der Zellatmung abgebaut?",
+     "Welche Stoffe entstehen?",
+     "Wo findet die Zellatmung statt?",
+     "Warum wird es im Erbsenglas warm?",
+     "Atmen Pflanzen?"
+    ],
+    "steps": [
+     "Nenne die Ausgangsstoffe.",
+     "Danach: Nenne die Produkte.",
+     "Danach: Nenne den Ort.",
+     "Vergleiche mit der Fotosynthese."
+    ],
+    "answers": [
+     "Traubenzucker",
+     "Kohlenstoffdioxid und Wasser",
+     "in den Mitochondrien",
+     "die Keimlinge setzen Energie frei",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l19": {
+   "de": {
+    "title": "Der Kohlenstoffkreislauf",
+    "theory": "Kohlenstoff wandert zwischen Luft, Lebewesen und Boden. Pflanzen nehmen Kohlenstoffdioxid bei der Fotosynthese auf und bauen es in Zucker ein. Über die Nahrungskette gelangt der Kohlenstoff zu Tieren. Durch Atmung und Zersetzung kommt er als Kohlenstoffdioxid in die Luft zurück. Kohle, Erdöl und Erdgas sind Kohlenstoffspeicher aus urzeitlichen Lebewesen; ihre Verbrennung erhöht den CO₂-Gehalt.",
+    "sample": "Ein Baum wächst in 50 Jahren zu einem großen Stamm heran.",
+    "worked": "Der Kohlenstoff im Holz stammt aus dem Kohlenstoffdioxid der Luft. Wird das Holz verbrannt, kehrt er in die Luft zurück.",
+    "exercises": [
+     "Zeichne den Kohlenstoffkreislauf.",
+     "Woher stammt der Kohlenstoff im Holz?",
+     "Warum steigt der CO₂-Gehalt der Luft?",
+     "Welche Rolle spielen Destruenten im Kreislauf?",
+     "Wie können Wälder dem Klima helfen?"
+    ],
+    "test": [
+     "Wie nehmen Pflanzen Kohlenstoff auf?",
+     "Wie gelangt Kohlenstoff in die Luft zurück?",
+     "Was sind fossile Brennstoffe?",
+     "Woher stammt der Kohlenstoff im Baumstamm?",
+     "Was bewirkt die Verbrennung fossiler Stoffe?"
+    ],
+    "steps": [
+     "Beginne bei der Luft.",
+     "Verfolge den Weg über Pflanzen und Tiere.",
+     "Beschreibe die Rückkehr.",
+     "Nenne Eingriffe des Menschen."
+    ],
+    "answers": [
+     "durch Fotosynthese",
+     "durch Atmung und Zersetzung",
+     "Kohle, Erdöl und Erdgas",
+     "aus dem Kohlenstoffdioxid der Luft",
+     "der CO₂-Gehalt steigt"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l20": {
+   "de": {
+    "title": "Energiefluss im Ökosystem",
+    "theory": "Die Energie für fast alle Ökosysteme stammt von der Sonne. Produzenten speichern sie in Zucker. Auf jeder Stufe der Nahrungskette wird nur etwa ein Zehntel der Energie weitergegeben; der Rest wird für Bewegung, Wärme und Lebensvorgänge verbraucht. Deshalb gibt es weniger Fleischfresser als Pflanzenfresser, und Nahrungsketten haben selten mehr als vier oder fünf Glieder. Anders als Stoffe kreist Energie nicht.",
+    "sample": "Eine Wiese enthält 10000 kJ Energie in Pflanzen.",
+    "worked": "Pflanzenfresser nehmen davon etwa 1000 kJ auf, Fleischfresser nur noch etwa 100 kJ. Das erklärt die Form der Nahrungspyramide.",
+    "exercises": [
+     "Zeichne eine Energiepyramide mit vier Stufen.",
+     "Berechne die Energie auf der vierten Stufe bei 20000 kJ in Pflanzen.",
+     "Warum sind Nahrungsketten kurz?",
+     "Warum ist pflanzliche Ernährung energiesparender?",
+     "Erkläre: Stoffe kreisen, Energie fließt."
+    ],
+    "test": [
+     "Woher stammt die Energie im Ökosystem?",
+     "Wie viel Energie wird je Stufe weitergegeben?",
+     "Wohin geht die übrige Energie?",
+     "Wie viel Energie erreicht die Fleischfresser im Beispiel?",
+     "Kreist Energie im Ökosystem?"
+    ],
+    "steps": [
+     "Beginne mit der Energie der Produzenten.",
+     "Teile je Stufe durch zehn.",
+     "Trage die Werte in eine Pyramide ein.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "von der Sonne",
+     "etwa ein Zehntel",
+     "in Bewegung, Wärme und Lebensvorgänge",
+     "etwa 100 kJ",
+     "nein, sie fließt"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l21": {
+   "de": {
+    "title": "Biodiversität",
+    "theory": "Biodiversität bedeutet Vielfalt des Lebens. Sie umfasst die Vielfalt der Arten, die genetische Vielfalt innerhalb einer Art und die Vielfalt der Ökosysteme. Artenreiche Ökosysteme sind stabiler, weil Ausfälle einzelner Arten ausgeglichen werden. Weltweit sterben derzeit Arten viel schneller aus als natürlich; Hauptursachen sind Lebensraumverlust, Übernutzung, Verschmutzung, eingeschleppte Arten und der Klimawandel.",
+    "sample": "Auf einer artenreichen Wiese fällt eine Bienenart aus.",
+    "worked": "Andere Bestäuber wie Hummeln und Schwebfliegen übernehmen ihre Aufgabe. In einer Monokultur gäbe es diesen Ausgleich nicht.",
+    "exercises": [
+     "Nenne die drei Ebenen der Biodiversität.",
+     "Vergleiche die Stabilität einer Blumenwiese mit der eines Maisfelds.",
+     "Nenne fünf Ursachen des Artensterbens.",
+     "Zähle die Pflanzenarten auf einem Quadratmeter Rasen und Wiese.",
+     "Was ist die Rote Liste?"
+    ],
+    "test": [
+     "Was bedeutet Biodiversität?",
+     "Welche Ebenen umfasst sie?",
+     "Warum sind artenreiche Ökosysteme stabiler?",
+     "Wer übernimmt im Beispiel die Bestäubung?",
+     "Was ist eine Hauptursache des Artensterbens?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ebene.",
+     "Danach: Gib ein Beispiel.",
+     "Beschreibe die Bedeutung.",
+     "Zum Schluss: Nenne Gefährdungen."
+    ],
+    "answers": [
+     "Vielfalt des Lebens",
+     "Arten, Gene und Ökosysteme",
+     "Ausfälle werden ausgeglichen",
+     "Hummeln und Schwebfliegen",
+     "der Verlust von Lebensräumen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l22": {
+   "de": {
+    "title": "Eingeschleppte Arten",
+    "theory": "Neobiota sind Arten, die durch den Menschen in neue Gebiete gelangt sind. Viele sind harmlos, manche verdrängen einheimische Arten (invasive Arten). Beispiele in Hessen: das Drüsige Springkraut an Bachufern, der Waschbär, der Signalkrebs, der die Krebspest überträgt. Invasive Arten haben oft keine natürlichen Feinde. Man soll keine Tiere oder Gartenpflanzen in der Natur aussetzen.",
+    "sample": "Der Waschbär wurde 1934 am Edersee ausgesetzt.",
+    "worked": "Heute lebt er in großen Teilen Deutschlands. Er plündert Vogelnester und frisst Amphibien, weil ihn kaum Feinde begrenzen.",
+    "exercises": [
+     "Nenne drei invasive Arten in Deutschland.",
+     "Warum vermehren sich invasive Arten oft stark?",
+     "Wie verdrängt das Springkraut einheimische Pflanzen?",
+     "Warum darf man Aquarienfische nicht in Teiche setzen?",
+     "Bewerte Maßnahmen gegen den Waschbär."
+    ],
+    "test": [
+     "Was sind Neobiota?",
+     "Was macht eine Art invasiv?",
+     "Wo wurde der Waschbär ausgesetzt?",
+     "Warum breitet er sich so stark aus?",
+     "Welche Krankheit überträgt der Signalkrebs?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Art.",
+     "Beschreibe ihre Herkunft.",
+     "Beschreibe die Wirkung im Ökosystem.",
+     "Schlage Maßnahmen vor."
+    ],
+    "answers": [
+     "durch den Menschen eingeführte Arten",
+     "sie verdrängt einheimische Arten",
+     "am Edersee",
+     "er hat kaum natürliche Feinde",
+     "die Krebspest"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l23": {
+   "de": {
+    "title": "Schutzgebiete und Naturschutz",
+    "theory": "Um Arten und Lebensräume zu erhalten, gibt es Schutzgebiete: Naturschutzgebiete mit strengen Regeln, Nationalparks wie den Nationalpark Kellerwald-Edersee in Hessen, Biosphärenreservate wie die Rhön und das europäische Netz Natura 2000. Dazu kommen Artenschutzprogramme, etwa für den Feldhamster. Naturschutz bedeutet auch Rücksicht im Alltag: auf Wegen bleiben, Hunde anleinen, nichts pflücken.",
+    "sample": "Im Nationalpark Kellerwald-Edersee wird der alte Buchenwald nicht mehr bewirtschaftet.",
+    "worked": "Totholz bleibt liegen, und viele seltene Käfer, Pilze und Spechte finden Lebensraum. Der Wald ist UNESCO-Weltnaturerbe.",
+    "exercises": [
+     "Unterscheide Naturschutzgebiet, Nationalpark und Biosphärenreservat.",
+     "Informiere dich über ein Schutzgebiet in deiner Nähe.",
+     "Warum ist der Feldhamster bedroht?",
+     "Stelle Verhaltensregeln für ein Naturschutzgebiet auf.",
+     "Was ist Natura 2000?"
+    ],
+    "test": [
+     "Nenne einen Nationalpark in Hessen.",
+     "Was passiert im Nationalpark mit dem Wald?",
+     "Was ist die Rhön?",
+     "Wie verhält man sich im Naturschutzgebiet?",
+     "Welches Tier hat ein eigenes Schutzprogramm in Hessen?"
+    ],
+    "steps": [
+     "Nenne das Schutzgebiet.",
+     "Beschreibe sein Ziel.",
+     "Danach: Nenne die Regeln.",
+     "Zum Schluss: Bewerte den Nutzen."
+    ],
+    "answers": [
+     "Kellerwald-Edersee",
+     "er wird nicht bewirtschaftet",
+     "ein Biosphärenreservat",
+     "auf den Wegen bleiben und nichts pflücken",
+     "der Feldhamster"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l24": {
+   "de": {
+    "title": "Klimawandel und Lebewesen",
+    "theory": "Der Klimawandel verändert Ökosysteme. Wärmere Temperaturen verschieben Verbreitungsgebiete nach Norden und in höhere Lagen. Pflanzen blühen früher, Zugvögel kehren früher zurück. Wenn Blütezeit und Insektenflug nicht mehr zusammenpassen, leiden beide. Arten aus dem Süden wie die Gottesanbeterin breiten sich in Hessen aus, kälteliebende Arten verlieren Lebensraum.",
+    "sample": "Die Apfelblüte in Hessen beginnt heute im Mittel etwa zwei Wochen früher als vor 60 Jahren.",
+    "worked": "Das zeigt die Erwärmung. Spätfröste können die frühen Blüten schädigen und die Ernte mindern.",
+    "exercises": [
+     "Nenne drei Folgen des Klimawandels für Lebewesen.",
+     "Warum verschieben sich Verbreitungsgebiete?",
+     "Erkläre ein zeitliches Missverhältnis zwischen Blüte und Bestäubern.",
+     "Welche Arten breiten sich in Hessen aus?",
+     "Was kannst du gegen den Klimawandel tun?"
+    ],
+    "test": [
+     "Wohin verschieben sich Verbreitungsgebiete?",
+     "Was passiert mit Blühzeiten?",
+     "Welche Art aus dem Süden breitet sich aus?",
+     "Wie viel früher blüht der Apfel im Beispiel?",
+     "Welche Arten verlieren Lebensraum?"
+    ],
+    "steps": [
+     "Nenne die Veränderung des Klimas.",
+     "Beschreibe die Reaktion der Art.",
+     "Beschreibe die Folgen im Ökosystem.",
+     "Bewerte die Entwicklung."
+    ],
+    "answers": [
+     "nach Norden und in höhere Lagen",
+     "sie beginnen früher",
+     "die Gottesanbeterin",
+     "etwa zwei Wochen",
+     "kälteliebende Arten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l25": {
+   "de": {
+    "title": "Nachhaltig handeln",
+    "theory": "Nachhaltig handeln bedeutet, die Natur so zu nutzen, dass auch künftige Generationen gut leben können. Das betrifft Ernährung, Konsum, Energie und Mobilität. Regionale und saisonale Lebensmittel, weniger Fleisch, weniger Verpackung, Fahrrad statt Auto und Reparieren statt Wegwerfen schonen Ressourcen. Der ökologische Fußabdruck zeigt, wie viel Fläche der Lebensstil eines Menschen beansprucht.",
+    "sample": "Erdbeeren im Januar werden aus Südamerika eingeflogen.",
+    "worked": "Der Transport verbraucht viel Energie und erzeugt CO₂. Erdbeeren aus Hessen im Juni sind die nachhaltigere Wahl.",
+    "exercises": [
+     "Berechne deinen ökologischen Fußabdruck mit einem Online-Rechner.",
+     "Erstelle einen Saisonkalender für Obst.",
+     "Nenne fünf nachhaltige Handlungen im Alltag.",
+     "Was bedeutet Nachhaltigkeit?",
+     "Plane eine nachhaltige Klassenfahrt."
+    ],
+    "test": [
+     "Was bedeutet nachhaltig handeln?",
+     "Was zeigt der ökologische Fußabdruck?",
+     "Warum sind Erdbeeren im Januar nicht nachhaltig?",
+     "Nenne eine nachhaltige Form der Mobilität.",
+     "Was bedeutet saisonal?"
+    ],
+    "steps": [
+     "Beschreibe die Handlung.",
+     "Nenne den Ressourcenverbrauch.",
+     "Suche eine Alternative.",
+     "Vergleiche die Wirkung."
+    ],
+    "answers": [
+     "so handeln, dass künftige Generationen gut leben können",
+     "wie viel Fläche ein Lebensstil beansprucht",
+     "der Transport verbraucht viel Energie",
+     "das Fahrrad",
+     "zur passenden Jahreszeit"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "5",
+ "version": "e95a902cb974cf384ffac2def7c8479eb6f3a0b2e2aec8c7308ebc54d33850d0",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_mathematik_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Sekundarstufe I – Gymnasium (Bildungsstandards und Inhaltsfelder, Doppeljahrgangsstufe 5/6): Zahl und Operation, Raum und Form, Größen und Messen, Funktionaler Zusammenhang, Daten und Zufall; KMK-Bildungsstandards Mathematik für den Ersten und Mittleren Schulabschluss (2022). Klasse 5 (G9) in der Abfolge gängiger zugelassener Lehrwerke (natürliche Zahlen, Rechnen und Terme, Geometrische Grundbegriffe, Größen, Flächen, Quader); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 5",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Natürliche Zahlen und Daten",
+   "keys": [
+    "eu-year-de-lower-5-l01",
+    "eu-year-de-lower-5-l02",
+    "eu-year-de-lower-5-l03",
+    "eu-year-de-lower-5-l04",
+    "eu-year-de-lower-5-l05"
+   ]
+  },
+  {
+   "title": "Rechnen mit natürlichen Zahlen",
+   "keys": [
+    "eu-year-de-lower-5-l06",
+    "eu-year-de-lower-5-l07",
+    "eu-year-de-lower-5-l08",
+    "eu-year-de-lower-5-l09",
+    "eu-year-de-lower-5-l10",
+    "eu-year-de-lower-5-l11"
+   ]
+  },
+  {
+   "title": "Geometrische Grundbegriffe",
+   "keys": [
+    "eu-year-de-lower-5-l12",
+    "eu-year-de-lower-5-l13",
+    "eu-year-de-lower-5-l14",
+    "eu-year-de-lower-5-l15",
+    "eu-year-de-lower-5-l16"
+   ]
+  },
+  {
+   "title": "Größen",
+   "keys": [
+    "eu-year-de-lower-5-l17",
+    "eu-year-de-lower-5-l18"
+   ]
+  },
+  {
+   "title": "Flächen",
+   "keys": [
+    "eu-year-de-lower-5-l19",
+    "eu-year-de-lower-5-l20",
+    "eu-year-de-lower-5-l21"
+   ]
+  },
+  {
+   "title": "Körper: Quader und Würfel",
+   "keys": [
+    "eu-year-de-lower-5-l22",
+    "eu-year-de-lower-5-l23",
+    "eu-year-de-lower-5-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-5-l01": {
+   "de": {
+    "title": "Daten erfassen: Strichlisten, Häufigkeiten, Diagramme",
+    "theory": "Bei einer Erhebung sammeln wir Daten, z. B. durch eine Umfrage. Mit einer Strichliste zählen wir aus, die Anzahl heißt absolute Häufigkeit. Säulen- und Balkendiagramme machen Unterschiede sichtbar; die Achsen brauchen eine Einteilung und eine Beschriftung.",
+    "sample": "Umfrage in der 5c (28 Kinder) zum Lieblingsfach: Mathe 9, Sport 11, Deutsch 4, Kunst 4.",
+    "worked": "Die Summe der Häufigkeiten muss die Zahl der Befragten ergeben: 9 + 11 + 4 + 4 = 28. Im Säulendiagramm ist die Säule für Sport am höchsten.",
+    "exercises": [
+     "Erstelle eine Strichliste zu den Geburtsmonaten deiner Klasse.",
+     "Zeichne ein Säulendiagramm zu den Lieblingsfächern im Beispiel.",
+     "Wie viele Kinder mehr mögen Sport als Mathe?",
+     "Welche Einteilung der Achse wählst du für die Werte 150, 320, 480?",
+     "Warum kann ein Diagramm mit abgeschnittener Achse täuschen?"
+    ],
+    "test": [
+     "Wie heißt die Anzahl, wie oft ein Ergebnis vorkommt?",
+     "Wie viele Kinder wurden im Beispiel befragt?",
+     "Welches Fach ist im Beispiel am beliebtesten?",
+     "Wie viele Kinder nennen Deutsch oder Kunst?",
+     "Was muss die Summe aller Häufigkeiten ergeben?"
+    ],
+    "steps": [
+     "Lege fest, welche Frage du stellst und welche Antworten möglich sind.",
+     "Zähle die Antworten mit einer Strichliste aus.",
+     "Wähle eine passende Einteilung für die Hochachse.",
+     "Prüfe, ob die Summe der Häufigkeiten stimmt."
+    ],
+    "answers": [
+     "absolute Häufigkeit",
+     "28",
+     "Sport",
+     "8",
+     "die Anzahl der Befragten"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l02": {
+   "de": {
+    "title": "Große Zahlen und das Stellenwertsystem",
+    "theory": "Unser Zehnersystem hat die Stellenwerte Einer, Zehner, Hunderter, Tausender, ... Jede Stelle ist zehnmal so viel wert wie die rechts daneben. Große Zahlen: 1 Million = 1 000 000, 1 Milliarde = 1 000 000 000, 1 Billion = 1 000 000 000 000. Wir gliedern sie in Dreiergruppen.",
+    "sample": "Die Entfernung der Erde zur Sonne beträgt etwa 149 600 000 km, gelesen: 149 Millionen 600 Tausend Kilometer.",
+    "worked": "Von rechts in Dreiergruppen: 149 | 600 | 000. Die erste Gruppe steht für Millionen, die zweite für Tausender.",
+    "exercises": [
+     "Lies laut: 7 030 405 000.",
+     "Schreibe in Ziffern: zwölf Milliarden dreihundert Millionen.",
+     "Wie viele Nullen hat eine Billion?",
+     "Welchen Stellenwert hat die 4 in 2 405 000?",
+     "Schreibe 30 Millionen als Zahl."
+    ],
+    "test": [
+     "Wie viele Millionen sind eine Milliarde?",
+     "Welche Zahl ist 1 Million mehr als 999 000 000?",
+     "Wie viele Nullen hat eine Milliarde?",
+     "Welchen Wert hat die Ziffer 8 in 3 860 000?",
+     "Wie schreibt man fünf Millionen zwanzigtausend in Ziffern?"
+    ],
+    "steps": [
+     "Gliedere die Zahl von rechts in Dreiergruppen.",
+     "Benenne die Gruppen: Einer, Tausender, Millionen, Milliarden.",
+     "Lies jede Gruppe mit ihrem Namen.",
+     "Achte auf Nullen, die leere Stellen anzeigen."
+    ],
+    "answers": [
+     "1000",
+     "1 000 000 000",
+     "9",
+     "800 000",
+     "5 020 000"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l03": {
+   "de": {
+    "title": "Runden und Zahlenstrahl",
+    "theory": "Zahlen werden gerundet, wenn eine genaue Angabe nicht nötig ist. Rundungsregel: Ist die Ziffer rechts von der Rundungsstelle 0, 1, 2, 3 oder 4, wird abgerundet; bei 5, 6, 7, 8 oder 9 wird aufgerundet. Das Zeichen ≈ bedeutet „ungefähr gleich“. Auf dem Zahlenstrahl liegt jede Zahl an einem festen Platz.",
+    "sample": "Ein Stadion hat 51 468 Plätze. Gerundet auf Tausender: ≈ 51 000. Gerundet auf Zehntausender: ≈ 50 000.",
+    "worked": "Auf Tausender: Rechts von der Tausenderstelle steht eine 4, also abrunden. Auf Zehntausender: Rechts steht eine 1, also abrunden.",
+    "exercises": [
+     "Runde 3 487 512 auf Tausender.",
+     "Runde 3 487 512 auf Millionen.",
+     "Runde 994 auf Zehner.",
+     "Zeichne einen Zahlenstrahl von 0 bis 2000 und markiere 750 und 1 250.",
+     "Nenne die kleinste Zahl, die auf Hunderter gerundet 800 ergibt."
+    ],
+    "test": [
+     "Runde 46 501 auf Tausender.",
+     "Runde 2 349 auf Hunderter.",
+     "Runde 995 auf Zehner.",
+     "Welche Zahl liegt auf dem Zahlenstrahl genau zwischen 400 und 600?",
+     "Was bedeutet das Zeichen ≈?"
+    ],
+    "steps": [
+     "Markiere die Stelle, auf die gerundet wird.",
+     "Schau auf die Ziffer direkt rechts daneben.",
+     "Runde ab (0–4) oder auf (5–9).",
+     "Ersetze alle Ziffern rechts von der Rundungsstelle durch 0."
+    ],
+    "answers": [
+     "47 000",
+     "2 300",
+     "1 000",
+     "500",
+     "ungefähr gleich"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l04": {
+   "de": {
+    "title": "Zweiersystem und römische Zahlen",
+    "theory": "Nicht jedes Zahlsystem nutzt die Zehn. Im Zweiersystem (Dualsystem) gibt es nur die Ziffern 0 und 1; die Stellenwerte sind 1, 2, 4, 8, 16, ... Computer rechnen damit. Die Römer schrieben Zahlen mit Zeichen: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.",
+    "sample": "Die Dualzahl 1011 bedeutet 1 · 8 + 0 · 4 + 1 · 2 + 1 · 1 = 11. Die römische Zahl XIV bedeutet 10 + 4 = 14.",
+    "worked": "Im Zweiersystem multiplizieren wir jede Ziffer mit ihrem Stellenwert und addieren. Bei römischen Zahlen wird ein kleineres Zeichen vor einem größeren abgezogen: IV = 5 − 1 = 4.",
+    "exercises": [
+     "Wandle die Dualzahl 110 in eine Dezimalzahl um.",
+     "Schreibe 13 im Zweiersystem.",
+     "Schreibe 2026 in römischen Zahlen.",
+     "Welche Zahl ist MCMXC?",
+     "Warum brauchen Computer nur zwei Ziffern?"
+    ],
+    "test": [
+     "Welche Dezimalzahl ist die Dualzahl 101?",
+     "Wie schreibt man 8 im Zweiersystem?",
+     "Welche Zahl ist XLII?",
+     "Wie schreibt man 9 römisch?",
+     "Welchen Wert hat das römische Zeichen D?"
+    ],
+    "steps": [
+     "Schreibe über die Ziffern die Stellenwerte (1, 2, 4, 8, ...).",
+     "Multipliziere jede Ziffer mit ihrem Stellenwert.",
+     "Addiere alle Ergebnisse.",
+     "Bei römischen Zahlen: Kleines Zeichen vor großem wird abgezogen."
+    ],
+    "answers": [
+     "5",
+     "1000",
+     "42",
+     "IX",
+     "500"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l05": {
+   "de": {
+    "title": "Kenngrößen: Minimum, Maximum, Spannweite, Mittelwert",
+    "theory": "Daten lassen sich mit Kenngrößen beschreiben: Minimum (kleinster Wert), Maximum (größter Wert), Spannweite (Maximum − Minimum) und arithmetisches Mittel (Summe aller Werte geteilt durch ihre Anzahl). Der Mittelwert ist ein „Ausgleichswert“; er muss selbst nicht in der Liste vorkommen.",
+    "sample": "Weitsprung in Metern: 3,2; 2,8; 3,5; 3,1; 2,9.",
+    "worked": "Minimum 2,8 m, Maximum 3,5 m, Spannweite 0,7 m. Mittelwert: (3,2 + 2,8 + 3,5 + 3,1 + 2,9) : 5 = 15,5 : 5 = 3,1 m.",
+    "exercises": [
+     "Bestimme Minimum, Maximum und Spannweite: 12, 7, 15, 9, 22.",
+     "Berechne den Mittelwert von 4, 6, 8, 10 und 12.",
+     "Die Mittelwerte zweier Gruppen sind gleich. Müssen die Daten gleich sein?",
+     "Miss die Länge der Schuhe in deiner Familie und berechne den Mittelwert.",
+     "Ein Wert ist ein Ausreißer. Wie verändert er den Mittelwert?"
+    ],
+    "test": [
+     "Was ist die Spannweite von 3, 9, 14, 6?",
+     "Was ist der Mittelwert von 2, 4 und 9?",
+     "Was ist das Maximum von 17, 23, 8, 21?",
+     "Was ist der Mittelwert von 10, 20, 30 und 40?",
+     "Muss der Mittelwert in der Datenliste vorkommen?"
+    ],
+    "steps": [
+     "Ordne die Werte der Größe nach.",
+     "Lies Minimum und Maximum ab.",
+     "Berechne die Spannweite als Differenz.",
+     "Für den Mittelwert: alle Werte addieren und durch ihre Anzahl teilen."
+    ],
+    "answers": [
+     "11",
+     "5",
+     "23",
+     "25",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l06": {
+   "de": {
+    "title": "Addieren, Subtrahieren und Fachbegriffe",
+    "theory": "Fachbegriffe: Summand + Summand = Summe; Minuend − Subtrahend = Differenz. Kopfrechnen geht mit Zerlegen und Ergänzen; schriftlich rechnen wir stellengerecht mit Übertrag. Ein Überschlag mit gerundeten Zahlen deckt grobe Fehler auf.",
+    "sample": "Berechne die Differenz von 10 000 und 3 457.",
+    "worked": "Minuend 10 000, Subtrahend 3 457. Schriftlich oder durch Ergänzen: 3 457 + 6 543 = 10 000. Die Differenz ist 6 543.",
+    "exercises": [
+     "Berechne die Summe von 4 785 und 12 396.",
+     "Berechne die Differenz von 50 000 und 17 829.",
+     "Ergänze die fehlende Zahl: ☐ − 2 345 = 6 655.",
+     "Überschlage 39 875 + 60 213.",
+     "Benenne alle Teile in 900 − 350 = 550."
+    ],
+    "test": [
+     "Wie heißt das Ergebnis einer Addition?",
+     "Wie heißt die Zahl, die abgezogen wird?",
+     "Was ist die Summe von 2 500 und 7 500?",
+     "Was ist die Differenz von 1 000 und 1?",
+     "Was ist 8 765 − 4 321?"
+    ],
+    "steps": [
+     "Schreibe die Aufgabe mit den Fachbegriffen auf.",
+     "Mache zuerst einen Überschlag.",
+     "Rechne schriftlich oder geschickt im Kopf.",
+     "Vergleiche das Ergebnis mit dem Überschlag."
+    ],
+    "answers": [
+     "Summe",
+     "Subtrahend",
+     "10 000",
+     "999",
+     "4 444"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l07": {
+   "de": {
+    "title": "Multiplizieren und Dividieren",
+    "theory": "Faktor · Faktor = Produkt; Dividend : Divisor = Quotient. Durch 0 kann man nicht teilen. Multiplikation mit Stufenzahlen: 37 · 100 = 3 700; Division: 4 500 : 100 = 45. Schriftlich multiplizieren wir mit Teilprodukten und dividieren Stelle für Stelle.",
+    "sample": "Eine Schule kauft 46 Tablets zu je 237 €. Wie viel kostet das?",
+    "worked": "237 · 40 = 9 480 und 237 · 6 = 1 422. Summe: 9 480 + 1 422 = 10 902. Überschlag: 200 · 50 = 10 000.",
+    "exercises": [
+     "Berechne schriftlich 368 · 54.",
+     "Berechne schriftlich 7 812 : 9.",
+     "Berechne 4 800 : 60.",
+     "Berechne 125 · 80.",
+     "Warum ist 5 : 0 nicht erlaubt?"
+    ],
+    "test": [
+     "Wie heißt das Ergebnis einer Multiplikation?",
+     "Was ist 45 · 1 000?",
+     "Was ist 36 000 : 400?",
+     "Was ist 112 · 25?",
+     "Was ist 1 344 : 12?"
+    ],
+    "steps": [
+     "Mache einen Überschlag.",
+     "Zerlege einen Faktor in Stellenwerte.",
+     "Berechne die Teilprodukte und addiere sie.",
+     "Prüfe eine Division mit der Probe Quotient · Divisor."
+    ],
+    "answers": [
+     "Produkt",
+     "45 000",
+     "90",
+     "2 800",
+     "112"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l08": {
+   "de": {
+    "title": "Potenzen",
+    "theory": "Ein Produkt aus gleichen Faktoren schreibt man als Potenz: 2 · 2 · 2 · 2 · 2 = 2⁵. Die 2 heißt Basis, die 5 Exponent. 10³ = 1 000, 10⁶ = 1 000 000. Quadratzahlen sind Potenzen mit dem Exponenten 2: 1, 4, 9, 16, 25, ...",
+    "sample": "3⁴ = 3 · 3 · 3 · 3 = 81.",
+    "worked": "Der Exponent 4 sagt: Die Basis 3 wird viermal mit sich selbst multipliziert. 3 · 3 = 9, 9 · 3 = 27, 27 · 3 = 81.",
+    "exercises": [
+     "Schreibe als Potenz: 5 · 5 · 5.",
+     "Berechne 2⁶.",
+     "Berechne 10⁵.",
+     "Schreibe 1 000 000 000 als Zehnerpotenz.",
+     "Nenne alle Quadratzahlen bis 200."
+    ],
+    "test": [
+     "Was ist 4²?",
+     "Was ist 2⁴?",
+     "Was ist 10⁴?",
+     "Wie heißt die Zahl oben rechts in einer Potenz?",
+     "Was ist 1⁹?"
+    ],
+    "steps": [
+     "Lies die Basis und den Exponenten.",
+     "Schreibe die Basis so oft als Faktor, wie der Exponent angibt.",
+     "Multipliziere Schritt für Schritt.",
+     "Achtung: 2³ ist 2 · 2 · 2 = 8, nicht 2 · 3 = 6."
+    ],
+    "answers": [
+     "16",
+     "16",
+     "10 000",
+     "Exponent",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l09": {
+   "de": {
+    "title": "Rechengesetze und Rechenvorteile",
+    "theory": "Kommutativgesetz (Vertauschungsgesetz): a + b = b + a, a · b = b · a. Assoziativgesetz (Verbindungsgesetz): (a + b) + c = a + (b + c), ebenso bei ·. Distributivgesetz (Verteilungsgesetz): a · (b + c) = a · b + a · c. Für Minus und Geteilt gelten Kommutativ- und Assoziativgesetz nicht.",
+    "sample": "25 · 13 · 4 = 25 · 4 · 13 = 100 · 13 = 1 300. Und 7 · 98 = 7 · 100 − 7 · 2 = 686.",
+    "worked": "Durch Vertauschen entsteht das bequeme Produkt 25 · 4 = 100. Beim zweiten Beispiel zerlegen wir 98 = 100 − 2 und nutzen das Distributivgesetz.",
+    "exercises": [
+     "Rechne vorteilhaft: 50 · 17 · 2.",
+     "Rechne vorteilhaft: 186 + 79 + 14 + 21.",
+     "Rechne mit dem Distributivgesetz: 12 · 105.",
+     "Rechne vorteilhaft: 8 · 37 + 8 · 63.",
+     "Zeige an einem Beispiel, dass 20 − 5 ≠ 5 − 20."
+    ],
+    "test": [
+     "Was ist 4 · 19 · 25?",
+     "Was ist 6 · 101?",
+     "Was ist 13 · 7 + 13 · 3?",
+     "Wie heißt das Gesetz a · b = b · a?",
+     "Was ist 99 · 15?"
+    ],
+    "steps": [
+     "Suche Zahlen, die zusammen glatte Zahlen ergeben (z. B. 25 · 4).",
+     "Vertausche oder verbinde passend.",
+     "Zerlege einen Faktor in eine Summe oder Differenz.",
+     "Rechne die bequemen Teilaufgaben."
+    ],
+    "answers": [
+     "1 900",
+     "606",
+     "130",
+     "Kommutativgesetz",
+     "1 485"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l10": {
+   "de": {
+    "title": "Terme mit Klammern und Rechenreihenfolge",
+    "theory": "Ein Term ist ein Rechenausdruck. Reihenfolge: 1. Klammern, 2. Potenzen, 3. Punktrechnung (·, :), 4. Strichrechnung (+, −); sonst von links nach rechts. Mit einem Rechenbaum kann man die Struktur eines Terms darstellen.",
+    "sample": "5 + 3 · 2³ = 5 + 3 · 8 = 5 + 24 = 29.",
+    "worked": "Zuerst die Potenz 2³ = 8, dann die Punktrechnung 3 · 8 = 24, zuletzt die Strichrechnung 5 + 24 = 29.",
+    "exercises": [
+     "Berechne 48 − 6 · 7.",
+     "Berechne (48 − 6) · 7.",
+     "Berechne 2 · 5² − 10.",
+     "Zeichne einen Rechenbaum zu (12 + 8) : 4.",
+     "Schreibe als Term: Multipliziere die Summe von 6 und 9 mit 4."
+    ],
+    "test": [
+     "Was ist 20 − 2 · 3²?",
+     "Was ist (7 + 5) · (9 − 4)?",
+     "Was ist 100 : 5 : 2?",
+     "Was ist 3 + 4 · 5 − 6?",
+     "Was ist 2³ + 3²?"
+    ],
+    "steps": [
+     "Rechne zuerst die innersten Klammern.",
+     "Berechne dann die Potenzen.",
+     "Rechne Punkt vor Strich.",
+     "Gleichrangige Rechnungen von links nach rechts."
+    ],
+    "answers": [
+     "2",
+     "60",
+     "10",
+     "17",
+     "17"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l11": {
+   "de": {
+    "title": "Terme mit Variablen",
+    "theory": "In Termen können Buchstaben (Variablen) für Zahlen stehen. Der Term 3 · x + 2 hat für x = 4 den Wert 3 · 4 + 2 = 14. Mit Variablen kann man Zusammenhänge allgemein beschreiben, z. B. den Umfang eines Quadrats: u = 4 · a.",
+    "sample": "Ein Taxi kostet 4 € Grundgebühr und 2 € pro Kilometer. Term: 4 + 2 · x.",
+    "worked": "Für x = 7 km: 4 + 2 · 7 = 4 + 14 = 18 €. Für x = 12 km: 4 + 2 · 12 = 28 €.",
+    "exercises": [
+     "Berechne 5 · x − 3 für x = 2, 4 und 10.",
+     "Stelle eine Wertetabelle zu 2 · x + 1 für x = 0 bis 5 auf.",
+     "Schreibe einen Term für den Umfang eines Rechtecks mit den Seiten a und b.",
+     "Eine Kinokarte kostet 8 €. Schreibe einen Term für x Karten.",
+     "Für welches x hat 3 · x den Wert 27?"
+    ],
+    "test": [
+     "Welchen Wert hat 4 · x + 1 für x = 5?",
+     "Welchen Wert hat 20 − 2 · x für x = 6?",
+     "Welchen Wert hat x² für x = 7?",
+     "Welchen Wert hat der Taxi-Term für x = 10?",
+     "Für welches x hat x + 15 den Wert 40?"
+    ],
+    "steps": [
+     "Schreibe den Term ab.",
+     "Setze für die Variable die Zahl ein, am besten in Klammern.",
+     "Rechne nach den Vorrangregeln.",
+     "Lege bei mehreren Werten eine Tabelle an."
+    ],
+    "answers": [
+     "21",
+     "8",
+     "49",
+     "24 €",
+     "25"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l12": {
+   "de": {
+    "title": "Strecke, Strahl, Gerade",
+    "theory": "Eine Strecke hat zwei Endpunkte, z. B. die Strecke AB. Ein Strahl hat einen Anfangspunkt und ist in eine Richtung unbegrenzt. Eine Gerade ist in beide Richtungen unbegrenzt. Die Länge einer Strecke schreibt man |AB| oder einfach AB = 5 cm.",
+    "sample": "Ein Laserstrahl beginnt an der Lampe und geht immer weiter: Das ist ein Strahl.",
+    "worked": "Der Lichtstrahl hat einen Anfangspunkt (die Lampe), aber kein Ende. Deshalb ist er ein Strahl und keine Strecke.",
+    "exercises": [
+     "Zeichne eine Strecke AB mit 6,5 cm.",
+     "Zeichne einen Strahl mit dem Anfangspunkt S.",
+     "Zeichne eine Gerade g durch zwei Punkte P und Q.",
+     "Begründe, warum durch zwei Punkte nur eine Gerade passt.",
+     "Wie viele Strecken verbinden 4 Punkte, von denen keine drei auf einer Geraden liegen?"
+    ],
+    "test": [
+     "Wie viele Endpunkte hat eine Strecke?",
+     "Wie viele Anfangspunkte hat ein Strahl?",
+     "Ist eine Gerade begrenzt?",
+     "Wie viele Geraden gehen durch zwei verschiedene Punkte?",
+     "Kann man die Länge einer Geraden messen?"
+    ],
+    "steps": [
+     "Prüfe, ob die Linie Endpunkte hat.",
+     "Zwei Endpunkte: Strecke.",
+     "Ein Anfangspunkt: Strahl.",
+     "Kein Endpunkt: Gerade."
+    ],
+    "answers": [
+     "2",
+     "1",
+     "Nein",
+     "genau eine",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l13": {
+   "de": {
+    "title": "Senkrecht, parallel und Abstand",
+    "theory": "Zwei Geraden sind zueinander senkrecht (g ⊥ h), wenn sie sich im rechten Winkel schneiden. Sie sind parallel (g ∥ h), wenn sie überall denselben Abstand haben. Der Abstand eines Punktes von einer Geraden ist die Länge der kürzesten Verbindung, also des senkrechten Lots.",
+    "sample": "Der Punkt P liegt 3 cm von der Geraden g entfernt: Das Lot von P auf g ist 3 cm lang.",
+    "worked": "Mit dem Geodreieck zeichnen wir die Senkrechte zu g durch P. Die Strecke vom Punkt bis zum Lotfußpunkt ist der Abstand.",
+    "exercises": [
+     "Zeichne zu einer Geraden g eine Senkrechte durch einen Punkt P auf g.",
+     "Zeichne zu g eine Parallele im Abstand 2 cm.",
+     "Bestimme den Abstand eines Punktes zu einer Geraden.",
+     "Finde im Klassenzimmer Beispiele für parallele Kanten.",
+     "Wie viele Parallelen zu g gibt es im Abstand 1 cm?"
+    ],
+    "test": [
+     "Welches Zeichen bedeutet „parallel“?",
+     "Welches Zeichen bedeutet „senkrecht“?",
+     "Schneiden sich parallele Geraden?",
+     "Wie heißt die kürzeste Verbindung von einem Punkt zu einer Geraden?",
+     "Wie groß ist der Winkel zwischen zwei senkrechten Geraden?"
+    ],
+    "steps": [
+     "Lege das Geodreieck mit der Mittellinie auf die Gerade.",
+     "Für senkrecht: Zeichne an der Kante der Mittellinie.",
+     "Für parallel: Nutze die parallelen Hilfslinien.",
+     "Für den Abstand: Miss entlang des Lots."
+    ],
+    "answers": [
+     "∥",
+     "⊥",
+     "Nein",
+     "das Lot",
+     "90°"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l14": {
+   "de": {
+    "title": "Koordinatensystem",
+    "theory": "Im Koordinatensystem legen zwei senkrechte Achsen (x-Achse waagerecht, y-Achse senkrecht) jeden Punkt eindeutig fest. Der Punkt P(3|5) liegt 3 Einheiten nach rechts und 5 nach oben vom Ursprung O(0|0). Zuerst kommt immer die x-Koordinate.",
+    "sample": "Die Punkte A(1|1), B(5|1), C(5|4) und D(1|4) bilden ein Rechteck.",
+    "worked": "Wir tragen die Punkte ein: zuerst nach rechts, dann nach oben. Verbunden ergeben sie ein Rechteck mit 4 Einheiten Länge und 3 Einheiten Breite.",
+    "exercises": [
+     "Zeichne die Punkte A(2|3), B(6|3), C(4|7) und verbinde sie.",
+     "Lies die Koordinaten der Ecken eines Quadrats ab.",
+     "Ergänze D so, dass ABCD mit A(1|2), B(4|2), C(4|5) ein Quadrat wird.",
+     "Welche Punkte liegen auf der x-Achse?",
+     "Zeichne ein Bild aus Punkten und schreibe die Koordinaten auf."
+    ],
+    "test": [
+     "Welche Koordinaten hat der Ursprung?",
+     "Welche Koordinate steht im Punkt P(4|7) zuerst?",
+     "Wie weit nach oben liegt der Punkt Q(2|6)?",
+     "Welche y-Koordinate haben alle Punkte auf der x-Achse?",
+     "Welcher Punkt ergänzt A(0|0), B(3|0), C(3|3) zum Quadrat?"
+    ],
+    "steps": [
+     "Beginne am Ursprung.",
+     "Gehe um die x-Koordinate nach rechts.",
+     "Gehe um die y-Koordinate nach oben.",
+     "Markiere den Punkt mit einem Kreuz und beschrifte ihn."
+    ],
+    "answers": [
+     "O(0|0)",
+     "die x-Koordinate",
+     "6 Einheiten",
+     "0",
+     "D(0|3)"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l15": {
+   "de": {
+    "title": "Achsensymmetrie und Punktsymmetrie",
+    "theory": "Eine Figur ist achsensymmetrisch, wenn sie an einer Symmetrieachse gespiegelt auf sich selbst fällt. Eine Figur ist punktsymmetrisch, wenn sie nach einer halben Drehung (180°) um ein Symmetriezentrum wieder genauso aussieht. Beim Spiegeln liegt der Bildpunkt gleich weit hinter der Achse.",
+    "sample": "Der Buchstabe H ist achsensymmetrisch (zwei Achsen) und punktsymmetrisch. Der Buchstabe N ist nur punktsymmetrisch.",
+    "worked": "Klappt man H an der senkrechten oder waagerechten Mittellinie, fällt es auf sich selbst. N passt nach einer halben Drehung genau, aber an keiner Achse.",
+    "exercises": [
+     "Zeichne alle Symmetrieachsen eines Rechtecks.",
+     "Spiegele das Dreieck A(1|1), B(3|1), C(2|4) an der y-Achse.",
+     "Welche Großbuchstaben sind punktsymmetrisch?",
+     "Ergänze eine Figur zu einer punktsymmetrischen Figur.",
+     "Wie viele Symmetrieachsen hat ein regelmäßiges Sechseck?"
+    ],
+    "test": [
+     "Wie viele Symmetrieachsen hat ein Quadrat?",
+     "Ist ein Parallelogramm im Allgemeinen achsensymmetrisch?",
+     "Ist der Buchstabe S punktsymmetrisch?",
+     "Um wie viel Grad dreht man bei der Punktsymmetrie?",
+     "Wie viele Symmetrieachsen hat ein Kreis?"
+    ],
+    "steps": [
+     "Für Achsensymmetrie: Falte oder spiegele an einer Linie.",
+     "Prüfe, ob jeder Punkt einen Bildpunkt gleich weit hinter der Achse hat.",
+     "Für Punktsymmetrie: Drehe die Figur um 180°.",
+     "Sieht sie gleich aus, ist sie punktsymmetrisch."
+    ],
+    "answers": [
+     "4",
+     "Nein",
+     "Ja",
+     "180°",
+     "unendlich viele"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l16": {
+   "de": {
+    "title": "Vierecke und ihre Eigenschaften",
+    "theory": "Besondere Vierecke: Quadrat (4 gleich lange Seiten, 4 rechte Winkel), Rechteck (gegenüberliegende Seiten gleich lang, 4 rechte Winkel), Raute (4 gleich lange Seiten), Parallelogramm (gegenüberliegende Seiten parallel), Trapez (mindestens ein Paar paralleler Seiten), Drachenviereck (zwei Paare gleich langer Nachbarseiten).",
+    "sample": "Jedes Quadrat ist ein Rechteck und eine Raute, aber nicht jedes Rechteck ist ein Quadrat.",
+    "worked": "Das Quadrat hat alle Eigenschaften des Rechtecks (rechte Winkel) und der Raute (gleich lange Seiten). Ein Rechteck kann aber verschieden lange Seiten haben.",
+    "exercises": [
+     "Zeichne ein Parallelogramm mit Seiten 5 cm und 3 cm.",
+     "Zeichne eine Raute und ihre Diagonalen.",
+     "Ordne die Vierecke in ein Haus der Vierecke ein.",
+     "Welche Vierecke haben senkrecht aufeinanderstehende Diagonalen?",
+     "Ist jedes Parallelogramm ein Trapez? Begründe."
+    ],
+    "test": [
+     "Wie viele rechte Winkel hat ein Rechteck?",
+     "Welches Viereck hat 4 gleich lange Seiten, aber nicht unbedingt rechte Winkel?",
+     "Ist jedes Quadrat ein Rechteck?",
+     "Wie viele Paare paralleler Seiten hat ein Parallelogramm?",
+     "Wie heißt ein Viereck mit genau einem Paar paralleler Seiten?"
+    ],
+    "steps": [
+     "Miss alle Seiten des Vierecks.",
+     "Prüfe mit dem Geodreieck auf rechte Winkel.",
+     "Prüfe, welche Seiten parallel sind.",
+     "Vergleiche mit den Eigenschaften der besonderen Vierecke."
+    ],
+    "answers": [
+     "4",
+     "die Raute",
+     "Ja",
+     "2",
+     "Trapez"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l17": {
+   "de": {
+    "title": "Längen, Gewichte und Zeit umrechnen",
+    "theory": "Umrechnungszahlen: Länge mm–cm 10, cm–dm 10, dm–m 10, m–km 1000. Gewicht mg–g 1000, g–kg 1000, kg–t 1000. Zeit s–min 60, min–h 60, h–d 24. Beim Umrechnen in die kleinere Einheit multiplizieren wir, in die größere dividieren wir.",
+    "sample": "3,5 km in m: 3,5 · 1000 = 3 500 m. 2 h 15 min in min: 2 · 60 + 15 = 135 min.",
+    "worked": "Kilometer sind größer als Meter, also wird die Zahl größer: mal 1000. Bei der Zeit ist die Umrechnungszahl 60, nicht 100.",
+    "exercises": [
+     "Rechne 4,25 m in cm um.",
+     "Rechne 7 500 g in kg um.",
+     "Rechne 3 h 40 min in min um.",
+     "Rechne 200 s in min und s um.",
+     "Ordne: 1,2 km; 1 020 m; 12 000 cm."
+    ],
+    "test": [
+     "Wie viele Meter sind 2,7 km?",
+     "Wie viele Kilogramm sind 3 500 g?",
+     "Wie viele Minuten sind 2,5 h?",
+     "Wie viele Sekunden sind 4 min?",
+     "Wie viele Millimeter sind 8,5 cm?"
+    ],
+    "steps": [
+     "Bestimme Start- und Zieleinheit.",
+     "Suche die Umrechnungszahl (10, 60, 1000 ...).",
+     "In kleinere Einheit: multiplizieren; in größere: dividieren.",
+     "Prüfe: Kleinere Einheit bedeutet größere Maßzahl."
+    ],
+    "answers": [
+     "2 700 m",
+     "3,5 kg",
+     "150 min",
+     "240 s",
+     "85 mm"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l18": {
+   "de": {
+    "title": "Maßstab",
+    "theory": "Der Maßstab gibt an, wie stark verkleinert oder vergrößert wurde. 1 : 25 000 bedeutet: 1 cm auf der Karte entspricht 25 000 cm = 250 m in Wirklichkeit. 10 : 1 bedeutet: Die Zeichnung ist zehnmal so groß wie das Original.",
+    "sample": "Auf einer Wanderkarte 1 : 50 000 sind zwei Hütten 6 cm voneinander entfernt.",
+    "worked": "6 cm · 50 000 = 300 000 cm = 3 000 m = 3 km. Die Hütten sind in Luftlinie 3 km voneinander entfernt.",
+    "exercises": [
+     "Karte 1 : 25 000: 8 cm auf der Karte sind wie viel km?",
+     "Ein 12 m langer Bus wird im Maßstab 1 : 100 gezeichnet. Wie lang ist die Zeichnung?",
+     "Ein Floh ist 2 mm lang und wird 20-fach vergrößert. Welcher Maßstab, welche Länge?",
+     "Bestimme den Maßstab: 5 km entsprechen 10 cm.",
+     "Plane mit einer Karte einen Weg und schätze die Länge."
+    ],
+    "test": [
+     "Was bedeutet der Maßstab 1 : 1000?",
+     "Wie viele Meter sind 4 cm auf einer Karte 1 : 10 000?",
+     "Wie lang zeichnet man 30 m im Maßstab 1 : 500?",
+     "Ist der Maßstab 50 : 1 eine Vergrößerung?",
+     "Wie viele km sind 1 cm auf einer Karte 1 : 100 000?"
+    ],
+    "steps": [
+     "Lies den Maßstab ab.",
+     "Multipliziere die Kartenlänge mit der Maßstabszahl.",
+     "Rechne das Ergebnis in eine sinnvolle Einheit um.",
+     "Umgekehrt: Teile die echte Länge durch die Maßstabszahl."
+    ],
+    "answers": [
+     "1 cm entspricht 1000 cm = 10 m",
+     "400 m",
+     "6 cm",
+     "Ja",
+     "1 km"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l19": {
+   "de": {
+    "title": "Flächeninhalt und Flächeneinheiten",
+    "theory": "Der Flächeninhalt gibt an, wie viele Einheitsquadrate in eine Fläche passen. Flächeneinheiten: mm², cm², dm², m², a (Ar), ha (Hektar), km². Die Umrechnungszahl ist 100: 1 cm² = 100 mm², 1 m² = 100 dm², 1 a = 100 m², 1 ha = 100 a, 1 km² = 100 ha.",
+    "sample": "Ein Quadrat mit 1 m Seitenlänge hat 1 m² = 100 dm² = 10 000 cm².",
+    "worked": "1 m = 10 dm, also passen 10 · 10 = 100 Quadrate von 1 dm² hinein. Deshalb ist die Umrechnungszahl bei Flächen 100 und nicht 10.",
+    "exercises": [
+     "Rechne 5 m² in dm² um.",
+     "Rechne 3 400 cm² in dm² um.",
+     "Rechne 2 ha in m² um.",
+     "Ordne: 1 a; 99 m²; 10 000 dm².",
+     "Schätze den Flächeninhalt deiner Tischplatte in dm²."
+    ],
+    "test": [
+     "Wie viele mm² sind 1 cm²?",
+     "Wie viele m² sind 1 a?",
+     "Wie viele a sind 1 ha?",
+     "Wie viele dm² sind 7 m²?",
+     "Wie viele ha sind 1 km²?"
+    ],
+    "steps": [
+     "Bestimme Start- und Zieleinheit.",
+     "Zähle die Stufen zwischen den Einheiten.",
+     "Pro Stufe mit 100 multiplizieren oder durch 100 dividieren.",
+     "Prüfe, ob das Ergebnis sinnvoll ist."
+    ],
+    "answers": [
+     "100 mm²",
+     "100 m²",
+     "100 a",
+     "700 dm²",
+     "100 ha"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l20": {
+   "de": {
+    "title": "Flächeninhalt und Umfang von Rechteck und Quadrat",
+    "theory": "Rechteck: A = a · b, u = 2 · a + 2 · b. Quadrat: A = a · a = a², u = 4 · a. Beide Seiten müssen in derselben Einheit angegeben sein. Der Flächeninhalt hat eine Flächeneinheit (cm²), der Umfang eine Längeneinheit (cm).",
+    "sample": "Ein Fußballfeld ist 105 m lang und 68 m breit.",
+    "worked": "A = 105 m · 68 m = 7 140 m². u = 2 · 105 m + 2 · 68 m = 346 m. Das Feld ist also etwa 71 a groß.",
+    "exercises": [
+     "Berechne A und u eines Rechtecks mit a = 12 cm, b = 7 cm.",
+     "Ein Quadrat hat A = 64 cm². Wie lang ist eine Seite?",
+     "Ein Rechteck hat A = 48 m² und a = 8 m. Berechne b und u.",
+     "Berechne A eines Rechtecks mit a = 2 m und b = 45 cm.",
+     "Welche Rechtecke mit ganzzahligen Seiten haben u = 20 cm? Welches hat den größten Flächeninhalt?"
+    ],
+    "test": [
+     "Wie groß ist A bei einem Rechteck mit 9 cm und 4 cm?",
+     "Wie groß ist u bei einem Rechteck mit 9 cm und 4 cm?",
+     "Wie groß ist A bei einem Quadrat mit 11 m Seitenlänge?",
+     "Wie lang ist die Seite eines Quadrats mit u = 36 cm?",
+     "Wie breit ist ein Rechteck mit A = 60 cm² und a = 12 cm?"
+    ],
+    "steps": [
+     "Schreibe die Formel auf.",
+     "Rechne alle Längen in dieselbe Einheit um.",
+     "Setze ein und rechne.",
+     "Gib das Ergebnis mit der richtigen Einheit an (cm² oder cm)."
+    ],
+    "answers": [
+     "36 cm²",
+     "26 cm",
+     "121 m²",
+     "9 cm",
+     "5 cm"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l21": {
+   "de": {
+    "title": "Zusammengesetzte Flächen",
+    "theory": "Zusammengesetzte Figuren zerlegen wir in Rechtecke und Quadrate oder ergänzen sie zu einem großen Rechteck und ziehen den fehlenden Teil ab. Der Umfang ist die Länge des äußeren Randes; innere Hilfslinien zählen nicht dazu.",
+    "sample": "Eine L-förmige Wohnung: großes Rechteck 10 m × 8 m, davon fehlt eine Ecke 4 m × 3 m.",
+    "worked": "Ergänzungsmethode: A = 10 · 8 − 4 · 3 = 80 − 12 = 68 m². Der Umfang bleibt wie beim großen Rechteck: 2 · 10 + 2 · 8 = 36 m, weil die Einbuchtung den Rand nur verschiebt.",
+    "exercises": [
+     "Zerlege eine L-Figur auf zwei Arten und berechne A.",
+     "Berechne A eines Rahmens: außen 20 cm × 15 cm, innen 16 cm × 11 cm.",
+     "Berechne den Umfang einer treppenförmigen Figur auf Karopapier.",
+     "Zeichne eine Figur mit A = 24 cm² aus drei Rechtecken.",
+     "Ein Garten (30 m × 20 m) hat ein Haus (12 m × 9 m). Wie groß ist die Gartenfläche ohne Haus?"
+    ],
+    "test": [
+     "Wie groß ist A, wenn man von 6 · 5 cm² ein Quadrat von 2 · 2 cm² abschneidet?",
+     "Wie groß ist die Fläche zweier Rechtecke mit 3 · 4 m² und 5 · 2 m²?",
+     "Wie groß ist die Fläche des Rahmens außen 10 cm × 10 cm, innen 6 cm × 6 cm?",
+     "Zählen innere Hilfslinien zum Umfang?",
+     "Wie groß ist die Gartenfläche ohne Haus im Übungsbeispiel?"
+    ],
+    "steps": [
+     "Zerlege die Figur in Rechtecke oder ergänze sie zu einem Rechteck.",
+     "Berechne die Teilflächen.",
+     "Addiere oder subtrahiere passend.",
+     "Für den Umfang fahre nur den äußeren Rand ab."
+    ],
+    "answers": [
+     "26 cm²",
+     "22 m²",
+     "64 cm²",
+     "Nein",
+     "492 m²"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l22": {
+   "de": {
+    "title": "Quader und Würfel: Netze und Schrägbilder",
+    "theory": "Ein Quader hat 6 rechteckige Flächen, 12 Kanten und 8 Ecken; gegenüberliegende Flächen sind gleich. Ein Netz ist der aufgeklappte Körper. Im Schrägbild zeichnen wir nach hinten verlaufende Kanten schräg (45°) und verkürzt (halb so lang), verdeckte Kanten gestrichelt.",
+    "sample": "Schrägbild eines Würfels mit 4 cm Kantenlänge: Vorderfläche 4 cm × 4 cm, nach hinten laufende Kanten 2 cm lang unter 45°.",
+    "worked": "Die Vorderfläche wird in wahrer Größe gezeichnet. Die Tiefenkanten werden diagonal durch Kästchen und auf die Hälfte verkürzt gezeichnet, so entsteht ein räumlicher Eindruck.",
+    "exercises": [
+     "Zeichne ein Netz eines Quaders mit 4 cm, 3 cm und 2 cm.",
+     "Zeichne das Schrägbild dieses Quaders.",
+     "Prüfe, welche von drei gezeichneten Figuren Würfelnetze sind.",
+     "Welche Kanten liegen im Netz aneinander, wenn man es faltet?",
+     "Wie viele Kanten eines Quaders sind gleich lang?"
+    ],
+    "test": [
+     "Wie viele Kanten hat ein Quader?",
+     "Wie viele Ecken hat ein Würfel?",
+     "Wie zeichnet man verdeckte Kanten im Schrägbild?",
+     "Unter welchem Winkel zeichnet man die Tiefenkanten?",
+     "Wie viele verschiedene Würfelnetze gibt es?"
+    ],
+    "steps": [
+     "Zeichne zuerst die Vorderfläche in wahrer Größe.",
+     "Zeichne die Tiefenkanten schräg und halb so lang.",
+     "Verbinde die hinteren Ecken.",
+     "Zeichne verdeckte Kanten gestrichelt."
+    ],
+    "answers": [
+     "12",
+     "8",
+     "gestrichelt",
+     "45°",
+     "11"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l23": {
+   "de": {
+    "title": "Oberflächeninhalt von Quader und Würfel",
+    "theory": "Der Oberflächeninhalt O ist die Summe aller Flächen. Quader: O = 2 · (a · b + a · c + b · c). Würfel: O = 6 · a². Man kann ihn auch am Netz berechnen.",
+    "sample": "Ein Geschenkkarton ist 30 cm lang, 20 cm breit und 10 cm hoch. Wie viel Papier braucht man mindestens?",
+    "worked": "O = 2 · (30 · 20 + 30 · 10 + 20 · 10) = 2 · (600 + 300 + 200) = 2 · 1 100 = 2 200 cm². Man braucht mindestens 2 200 cm² Papier.",
+    "exercises": [
+     "Berechne O eines Würfels mit a = 5 cm.",
+     "Berechne O eines Quaders mit 8 cm, 5 cm und 3 cm.",
+     "Ein Würfel hat O = 150 cm². Wie lang ist eine Kante?",
+     "Ein Schuhkarton ohne Deckel: 32 cm × 20 cm × 12 cm. Berechne die Pappfläche.",
+     "Wie ändert sich O eines Würfels, wenn man die Kante verdoppelt?"
+    ],
+    "test": [
+     "Wie groß ist O eines Würfels mit a = 2 cm?",
+     "Wie groß ist O eines Würfels mit a = 10 cm?",
+     "Wie groß ist O eines Quaders mit 4 cm, 3 cm und 1 cm?",
+     "Aus wie vielen Flächen setzt sich die Oberfläche eines Quaders zusammen?",
+     "Wie lang ist die Kante eines Würfels mit O = 54 cm²?"
+    ],
+    "steps": [
+     "Bestimme die drei verschiedenen Flächen des Quaders.",
+     "Berechne jede Fläche.",
+     "Addiere sie und verdopple die Summe.",
+     "Gib das Ergebnis in einer Flächeneinheit an."
+    ],
+    "answers": [
+     "24 cm²",
+     "600 cm²",
+     "38 cm²",
+     "6",
+     "3 cm"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l24": {
+   "de": {
+    "title": "Volumen von Quader und Würfel",
+    "theory": "Das Volumen (Rauminhalt) gibt an, wie viele Einheitswürfel in einen Körper passen. Quader: V = a · b · c. Würfel: V = a³. Volumeneinheiten mit der Umrechnungszahl 1000: 1 cm³ = 1000 mm³, 1 dm³ = 1000 cm³, 1 m³ = 1000 dm³. Außerdem gilt 1 dm³ = 1 l und 1 cm³ = 1 ml.",
+    "sample": "Ein Aquarium ist 60 cm lang, 30 cm breit und 40 cm hoch.",
+    "worked": "V = 60 · 30 · 40 = 72 000 cm³ = 72 dm³ = 72 l. Ganz gefüllt passen 72 Liter Wasser hinein.",
+    "exercises": [
+     "Berechne V eines Quaders mit 7 cm, 4 cm und 3 cm.",
+     "Berechne V eines Würfels mit a = 6 cm.",
+     "Rechne 2,5 m³ in dm³ und in Liter um.",
+     "Ein Pool ist 8 m × 4 m × 1,5 m. Wie viele Liter fasst er?",
+     "Ein Quader hat V = 120 cm³, a = 6 cm, b = 5 cm. Berechne c."
+    ],
+    "test": [
+     "Wie groß ist V eines Würfels mit a = 3 cm?",
+     "Wie viele cm³ sind 1 dm³?",
+     "Wie viele Liter sind 1 m³?",
+     "Wie groß ist V eines Quaders mit 10 cm, 5 cm und 2 cm?",
+     "Wie viele ml sind 250 cm³?"
+    ],
+    "steps": [
+     "Schreibe die Formel V = a · b · c auf.",
+     "Rechne alle Kanten in dieselbe Einheit um.",
+     "Multipliziere die drei Kantenlängen.",
+     "Rechne bei Bedarf in Liter um: 1 dm³ = 1 l."
+    ],
+    "answers": [
+     "27 cm³",
+     "1000 cm³",
+     "1000 l",
+     "100 cm³",
+     "250 ml"
+    ]
+   }
+  }
+ }
+}

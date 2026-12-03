@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "cf1cd423f065f41fa3b6697e7e0d5204d37ccf7fbae42b004a1fd5aec11ba6c8",
+ "source": "https://www.education.gouv.fr/bo/2026/Hebdo24/MENE2611650A",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3, BO n° 24 du 11 juin 2026 (arrêté du 5-6-2026, NOR MENE2611650A), cours moyen première année, en application à la rentrée 2026 : la matière, les mouvements et les signaux ; les êtres vivants dans leur environnement ; le corps humain et la santé (le cerveau, la puberté) ; les objets techniques au cœur de la société",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Sciences et technologie · CM1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "La matière, les mouvements et les signaux",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06"
+   ]
+  },
+  {
+   "title": "Les êtres vivants dans leur environnement",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08",
+    "eu-year-fr-beginner-cm1-l09",
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12"
+   ]
+  },
+  {
+   "title": "Le corps humain et la santé",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16",
+    "eu-year-fr-beginner-cm1-l17",
+    "eu-year-fr-beginner-cm1-l18"
+   ]
+  },
+  {
+   "title": "Les objets techniques au cœur de la société",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "Mesurer une masse",
+    "theory": "La masse indique la quantité de matière d’un objet. On la mesure avec une balance, en grammes (g) ou en kilogrammes (kg) : 1 kg = 1 000 g. Pour connaître la masse d’un liquide, on pèse le récipient vide puis plein et on fait la différence, ou on utilise la fonction « tare » de la balance qui remet l’affichage à zéro avec le récipient posé dessus.",
+    "sample": "Un bol vide pèse 150 g. Rempli d’eau, il pèse 400 g. La masse de l’eau est 400 − 150 = 250 g.",
+    "worked": "On soustrait la masse du récipient vide à la masse du récipient plein : il reste seulement la masse de l’eau.",
+    "exercises": [
+     "Combien de grammes dans 2 kg ?",
+     "Un verre vide pèse 200 g, plein 450 g : masse du jus ?",
+     "À quoi sert la touche tare d’une balance ?",
+     "Range : 1 kg, 800 g, 1 200 g.",
+     "Quel instrument mesure une masse ?"
+    ],
+    "test": [
+     "Combien de grammes dans 1 kg ?",
+     "Combien de grammes dans 3 kg ?",
+     "Un seau vide de 500 g pèse 2 500 g plein : masse de l’eau ?",
+     "Quelle unité choisir pour peser une pomme ?",
+     "Quelle unité choisir pour peser un enfant ?"
+    ],
+    "steps": [
+     "Pèse le récipient vide (ou fais la tare).",
+     "Pèse le récipient rempli.",
+     "Calcule la différence pour trouver la masse du contenu."
+    ],
+    "answers": [
+     "1 000 g",
+     "3 000 g",
+     "2 000 g",
+     "le gramme",
+     "le kilogramme"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "Mélanges homogènes et hétérogènes",
+    "theory": "Un mélange contient plusieurs constituants. Dans un mélange hétérogène, on distingue à l’œil nu au moins deux constituants (eau et sable, eau et huile). Dans un mélange homogène, on ne distingue qu’une seule phase (eau sucrée, eau salée, sirop dilué). Observer attentivement permet de classer un mélange.",
+    "sample": "L’eau boueuse est hétérogène : on voit des grains de terre. L’eau sucrée est homogène : le sucre a disparu à la vue.",
+    "worked": "Le critère est simple : si on voit plusieurs parties différentes, le mélange est hétérogène.",
+    "exercises": [
+     "Classe l’eau et l’huile : homogène ou hétérogène ?",
+     "Classe le sirop d’eau mélangé : homogène ou hétérogène ?",
+     "Donne un exemple de mélange hétérogène de ta cuisine.",
+     "Donne un exemple de mélange homogène.",
+     "Quel critère utilises-tu pour classer ?"
+    ],
+    "test": [
+     "L’eau salée est-elle homogène ?",
+     "L’eau et le sable forment-ils un mélange homogène ?",
+     "Combien de phases voit-on dans un mélange homogène ?",
+     "La vinaigrette au repos est-elle homogène ?",
+     "Le lait chocolaté bien mélangé paraît-il homogène ?"
+    ],
+    "steps": [
+     "Observe le mélange à l’œil nu.",
+     "Compte les parties différentes que tu vois.",
+     "Conclus : une seule partie = homogène, plusieurs = hétérogène."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "une seule",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Séparer les constituants d’un mélange",
+    "theory": "Pour séparer un mélange de solides, on utilise des tamis, du plus large au plus fin. Pour séparer un solide d’un liquide, on peut attendre que le solide se dépose au fond (décantation), puis verser doucement le liquide, ou faire passer le mélange dans un filtre (filtration) : le solide reste dans le filtre, le liquide passe.",
+    "sample": "Pour séparer cailloux, gravier et sable : on passe d’abord le tamis à grosses mailles (garde les cailloux), puis le tamis moyen (garde le gravier).",
+    "worked": "L’ordre compte : avec le tamis le plus fin en premier, tout resterait bloqué ensemble au-dessus.",
+    "exercises": [
+     "Dans quel ordre utiliser les tamis ?",
+     "Explique la décantation.",
+     "Explique la filtration.",
+     "Quel objet de la maison peut servir de filtre ?",
+     "Comment rendre claire de l’eau boueuse ?"
+    ],
+    "test": [
+     "Comment s’appelle le dépôt du solide au fond ?",
+     "Que reste-t-il dans le filtre ?",
+     "Le liquide qui traverse le filtre s’appelle comment ?",
+     "Par quel tamis commence-t-on ?",
+     "Le filtre à café sert-il à filtrer ?"
+    ],
+    "steps": [
+     "Identifie le type de mélange (solides ou solide-liquide).",
+     "Choisis la méthode : tamisage, décantation ou filtration.",
+     "Réalise-la et schématise le protocole."
+    ],
+    "answers": [
+     "la décantation",
+     "le solide",
+     "le filtrat",
+     "le tamis aux mailles les plus larges",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "Dissolution et saturation",
+    "theory": "Certains solides se dissolvent dans l’eau : le sel, le sucre. Ils disparaissent à la vue et on ne peut pas les récupérer avec un filtre. D’autres ne se dissolvent pas : le sable. Si on ajoute toujours plus de sel dans la même quantité d’eau, il arrive un moment où il ne se dissout plus : la solution est saturée.",
+    "sample": "On ajoute du sel cuillère rase par cuillère rase dans 100 mL d’eau. Après plusieurs cuillères, des grains restent au fond malgré l’agitation.",
+    "worked": "À ce moment, l’eau est saturée en sel. Comparer avec les autres groupes vérifie que le résultat se reproduit.",
+    "exercises": [
+     "Trie : sel, sable, sucre, café moulu (dissous ou non).",
+     "Comment prouver qu’un solide est dissous ?",
+     "Qu’est-ce qu’une solution saturée ?",
+     "Pourquoi utiliser des cuillères rases ?",
+     "Pourquoi comparer avec les autres groupes ?"
+    ],
+    "test": [
+     "Le sucre se dissout-il dans l’eau ?",
+     "Le sable se dissout-il dans l’eau ?",
+     "Peut-on récupérer du sel dissous avec un filtre ?",
+     "Comment appelle-t-on l’eau qui ne dissout plus le sel ?",
+     "Que voit-on au fond d’une solution saturée ?"
+    ],
+    "steps": [
+     "Mesure la quantité d’eau.",
+     "Ajoute le solide petit à petit en agitant.",
+     "Note quand il ne se dissout plus : c’est la saturation."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "non",
+     "une solution saturée",
+     "des grains non dissous"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "Mesurer une distance et une durée",
+    "theory": "Quand un objet se déplace, on peut mesurer la distance parcourue entre un point de départ et un point d’arrivée, avec un mètre ou un décamètre. On mesure aussi la durée du déplacement avec un chronomètre : la durée est l’intervalle entre deux instants (le départ et l’arrivée).",
+    "sample": "Une petite voiture part de la ligne A et s’arrête à la ligne B, 3 m plus loin. Le chronomètre indique 4 secondes.",
+    "worked": "La distance parcourue est 3 m et la durée du déplacement 4 s.",
+    "exercises": [
+     "Quel instrument mesure une distance ?",
+     "Quel instrument mesure une durée ?",
+     "Qu’est-ce qu’une durée ?",
+     "Un élève court de 9 h 05 à 9 h 07 : durée ?",
+     "Pourquoi marquer un point de départ précis ?"
+    ],
+    "test": [
+     "Combien de centimètres dans 1 m ?",
+     "Combien de secondes dans 1 minute ?",
+     "Quelle est la durée entre 10 h 00 et 10 h 15 ?",
+     "Quelle distance entre deux lignes à 2 m et 7 m du mur ?",
+     "Le chronomètre mesure-t-il une distance ?"
+    ],
+    "steps": [
+     "Repère le point de départ et le point d’arrivée.",
+     "Mesure la distance avec un instrument adapté.",
+     "Mesure la durée avec un chronomètre."
+    ],
+    "answers": [
+     "100 cm",
+     "60 s",
+     "15 minutes",
+     "5 m",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "La lumière, les ombres et les phases de la Lune",
+    "theory": "Un matériau est transparent s’il laisse passer la lumière et qu’on voit à travers (vitre), translucide s’il laisse passer la lumière sans qu’on voie nettement (papier calque), opaque s’il l’arrête (bois). Un objet opaque éclairé a une ombre propre (sa partie non éclairée) et une ombre portée (sur le sol ou un écran), du côté opposé à la source. La Lune présente des phases : nouvelle lune, premier quartier, pleine lune, dernier quartier, sur un cycle d’environ 29 jours.",
+    "sample": "Le matin, l’ombre d’un bâton est longue et dirigée vers l’ouest ; à midi elle est courte ; le soir elle s’allonge vers l’est.",
+    "worked": "L’ombre est toujours à l’opposé du Soleil, qui se déplace dans le ciel au cours de la journée.",
+    "exercises": [
+     "Classe : vitre, carton, papier calque.",
+     "Distingue ombre propre et ombre portée.",
+     "Comment agrandir une ombre portée ?",
+     "Où est l’ombre si la lampe est à gauche de l’objet ?",
+     "Cite les quatre phases principales de la Lune."
+    ],
+    "test": [
+     "Le carton est-il opaque ?",
+     "Le papier calque est-il transparent ou translucide ?",
+     "De quel côté se forme l’ombre portée ?",
+     "Combien de jours dure environ un cycle de la Lune ?",
+     "Comment appelle-t-on la Lune entièrement éclairée ?"
+    ],
+    "steps": [
+     "Repère la source de lumière.",
+     "Place l’objet opaque et l’écran.",
+     "Repère l’ombre propre et l’ombre portée, à l’opposé de la source."
+    ],
+    "answers": [
+     "oui",
+     "translucide",
+     "à l’opposé de la source",
+     "environ 29 jours",
+     "la pleine lune"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Qu’est-ce qu’une espèce ?",
+    "theory": "Une espèce est un ensemble d’individus qui peuvent se reproduire entre eux : ils sont interféconds. Le chat, le chien, le pissenlit sont des espèces. Pour identifier une espèce de son environnement, on utilise une clé de détermination : on répond à une suite de questions sur ses caractères jusqu’à trouver son nom.",
+    "sample": "Clé simple : « A-t-il des plumes ? » oui → oiseau ; « Le bec est-il crochu ? » oui → rapace.",
+    "worked": "Chaque réponse oriente vers une branche jusqu’au nom de l’espèce observée.",
+    "exercises": [
+     "Définis une espèce.",
+     "Donne trois espèces de ton jardin.",
+     "Qu’est-ce qu’une clé de détermination ?",
+     "Écris deux questions pour reconnaître un insecte.",
+     "Pourquoi vérifier une identification faite par une application ?"
+    ],
+    "test": [
+     "Que signifie interféconds ?",
+     "Le chat et le chien sont-ils de la même espèce ?",
+     "Quel outil permet d’identifier une espèce ?",
+     "Une application d’identification est-elle toujours certaine ?",
+     "Le pissenlit est-il une espèce végétale ?"
+    ],
+    "steps": [
+     "Observe attentivement l’être vivant.",
+     "Réponds aux questions de la clé une à une.",
+     "Lis le nom de l’espèce au bout de la branche."
+    ],
+    "answers": [
+     "qu’ils peuvent se reproduire entre eux",
+     "non",
+     "une clé de détermination",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "Classer en groupes emboîtés",
+    "theory": "Classer, ce n’est pas trier au hasard : on regroupe les êtres vivants selon les attributs qu’ils possèdent (des yeux, quatre membres, des poils, des plumes). Les groupes sont emboîtés comme des boîtes : le groupe « poils » est à l’intérieur du groupe « quatre membres », lui-même à l’intérieur du groupe « squelette interne ». Plus deux espèces partagent d’attributs, plus elles sont proches parentes.",
+    "sample": "Chat, moineau, truite, escargot. Le chat et le moineau partagent quatre membres ; avec la truite, ils ont un squelette interne ; l’escargot n’en a pas.",
+    "worked": "Le chat est donc plus proche du moineau que de la truite, et plus proche de la truite que de l’escargot.",
+    "exercises": [
+     "Quel attribut ont en commun le chat et la souris ?",
+     "Classe : chat, moineau, truite.",
+     "Qui est plus proche du chat : le moineau ou l’escargot ?",
+     "Qu’est-ce qu’un attribut ?",
+     "Pourquoi parle-t-on de groupes emboîtés ?"
+    ],
+    "test": [
+     "Le moineau possède-t-il des plumes ?",
+     "L’escargot a-t-il un squelette interne ?",
+     "Quel attribut caractérise le groupe des mammifères dans l’exemple ?",
+     "Classe-t-on selon ce que les êtres vivants ont ou n’ont pas ?",
+     "La truite a-t-elle quatre membres ?"
+    ],
+    "steps": [
+     "Liste les attributs de chaque espèce.",
+     "Forme les groupes du plus large au plus petit.",
+     "Déduis qui est plus proche de qui."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "les poils",
+     "selon ce qu’ils ont",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "Naître d’un œuf ou dans le ventre de sa mère",
+    "theory": "Chez les animaux, le développement commence par la fécondation : rencontre d’une cellule mâle et d’une cellule femelle. La fécondation est externe (dans l’eau, chez la grenouille) ou interne (dans le corps de la femelle). Les ovipares pondent des œufs où l’embryon se développe (poule, tortue) ; chez les vivipares, l’embryon se développe dans le ventre de la mère (chat, humain).",
+    "sample": "La poule pond un œuf ; le poussin s’y développe pendant 21 jours avant l’éclosion. Le chaton se développe 2 mois dans le ventre de sa mère avant la naissance.",
+    "worked": "La poule est ovipare, la chatte vivipare ; toutes deux ont une fécondation interne.",
+    "exercises": [
+     "Classe : poule, chatte, grenouille, vache.",
+     "Qu’est-ce que la fécondation ?",
+     "Distingue fécondation interne et externe.",
+     "Cite les étapes du développement d’un poussin.",
+     "L’humain est-il ovipare ou vivipare ?"
+    ],
+    "test": [
+     "La tortue est-elle ovipare ?",
+     "Où se développe l’embryon d’un vivipare ?",
+     "Comment appelle-t-on la sortie du petit hors de l’œuf ?",
+     "La fécondation de la grenouille est-elle externe ?",
+     "Combien de jours dure le développement du poussin ?"
+    ],
+    "steps": [
+     "Repère le lieu de la fécondation.",
+     "Repère où se développe l’embryon.",
+     "Conclus : ovipare ou vivipare."
+    ],
+    "answers": [
+     "oui",
+     "dans le ventre de la mère",
+     "l’éclosion",
+     "oui",
+     "21 jours"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Les écosystèmes et les relations entre êtres vivants",
+    "theory": "Un écosystème est formé d’êtres vivants, de leur milieu de vie et des relations entre eux. Une mare, une forêt, une haie sont des écosystèmes. Les caractéristiques du milieu (lumière, humidité, température) expliquent quels êtres vivants y vivent. Entre espèces, il existe des relations de prédation (l’un mange l’autre) et de coopération (les deux y gagnent, comme l’abeille et la fleur).",
+    "sample": "Dans une mare : algues, têtards, libellules, grenouilles, héron. Le héron est prédateur de la grenouille.",
+    "worked": "L’abeille et la fleur coopèrent : l’abeille se nourrit de nectar et transporte le pollen.",
+    "exercises": [
+     "Définis un écosystème.",
+     "Cite trois êtres vivants d’une forêt.",
+     "Donne un exemple de prédation.",
+     "Donne un exemple de coopération.",
+     "Pourquoi les mousses poussent-elles dans les endroits humides ?"
+    ],
+    "test": [
+     "Une mare est-elle un écosystème ?",
+     "Comment appelle-t-on l’animal qui en mange un autre ?",
+     "L’abeille et la fleur sont-elles en coopération ?",
+     "Cite un caractère physique du milieu.",
+     "Le héron mange-t-il des grenouilles ?"
+    ],
+    "steps": [
+     "Décris le milieu (lumière, humidité, température).",
+     "Liste les êtres vivants présents.",
+     "Identifie les relations entre eux."
+    ],
+    "answers": [
+     "oui",
+     "un prédateur",
+     "oui",
+     "la température",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "Les réseaux alimentaires et les besoins des végétaux",
+    "theory": "Les animaux grandissent en mangeant d’autres êtres vivants. Les végétaux, eux, ne mangent pas : ils fabriquent leur matière à partir de lumière, d’eau, d’air et de sels minéraux. On représente qui mange qui par des flèches allant du mangé vers le mangeur ; l’ensemble forme un réseau alimentaire. Si une espèce disparaît ou devient trop nombreuse (surpêche, espèce invasive), tout le réseau est perturbé.",
+    "sample": "Herbe → lapin → renard. La flèche signifie « est mangé par ».",
+    "worked": "Sans herbe, les lapins diminuent, puis les renards manquent de nourriture.",
+    "exercises": [
+     "Dans quel sens tracer les flèches ?",
+     "Construis une chaîne avec : salade, limace, hérisson.",
+     "De quoi une plante a-t-elle besoin pour pousser ?",
+     "Propose une expérience pour tester le besoin de lumière.",
+     "Que se passe-t-il si les renards disparaissent ?"
+    ],
+    "test": [
+     "Que signifie la flèche dans un réseau alimentaire ?",
+     "Une plante mange-t-elle d’autres êtres vivants ?",
+     "La plante a-t-elle besoin de lumière pour produire sa matière ?",
+     "Qui est au début de la chaîne herbe-lapin-renard ?",
+     "Comment appelle-t-on une espèce introduite qui envahit un milieu ?"
+    ],
+    "steps": [
+     "Formule une hypothèse (la plante a besoin de lumière).",
+     "Prépare deux plantes identiques, une à la lumière, une dans le noir.",
+     "Pour finir : Compare et conclus."
+    ],
+    "answers": [
+     "est mangé par",
+     "non",
+     "oui",
+     "l’herbe",
+     "une espèce invasive"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Mesurer le temps qu’il fait",
+    "theory": "La météorologie étudie le temps qu’il fait chaque jour. On le mesure avec des capteurs : le thermomètre (température en degrés Celsius), le pluviomètre (pluie en millimètres), l’anémomètre (vitesse du vent) et la girouette (direction du vent). En notant les mesures dans un tableau ou un graphique, on voit les variations au cours de la journée, de la semaine et des saisons.",
+    "sample": "Relevés à 9 h : lundi 8 °C, mardi 11 °C, mercredi 6 °C, jeudi 9 °C. La plus haute est mardi.",
+    "worked": "Un graphique en barres montre d’un coup d’œil la variation de la température.",
+    "exercises": [
+     "Quel instrument mesure la pluie ?",
+     "Quel instrument mesure la vitesse du vent ?",
+     "Calcule l’écart entre 11 °C et 6 °C.",
+     "Pourquoi mesurer toujours à la même heure ?",
+     "Comment évolue la température entre l’hiver et l’été ?"
+    ],
+    "test": [
+     "Quel instrument mesure la température ?",
+     "En quelle unité mesure-t-on la pluie ?",
+     "Quel instrument indique la direction du vent ?",
+     "Quel jour était le plus froid dans l’exemple ?",
+     "Quelle est la science du temps qu’il fait ?"
+    ],
+    "steps": [
+     "Choisis le capteur adapté.",
+     "Mesure chaque jour à la même heure.",
+     "Note les résultats dans un tableau, puis trace un graphique."
+    ],
+    "answers": [
+     "le thermomètre",
+     "en millimètres",
+     "la girouette",
+     "mercredi",
+     "la météorologie"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "Le cerveau, chef d’orchestre du corps",
+    "theory": "Le cerveau est situé dans la tête, protégé par le crâne. Il reçoit les informations des sens (perception), commande les mouvements, permet de parler, d’apprendre et de mémoriser, fabrique les émotions et produit les rêves. Des zones différentes du cerveau sont spécialisées dans ces fonctions, comme le montrent les images médicales.",
+    "sample": "Quand tu attrapes un ballon, tes yeux envoient l’information au cerveau, qui commande à tes bras de bouger.",
+    "worked": "Le cerveau relie ce que l’on perçoit à ce que l’on fait, en une fraction de seconde.",
+    "exercises": [
+     "Où se trouve le cerveau ?",
+     "Qu’est-ce qui le protège ?",
+     "Cite quatre fonctions du cerveau.",
+     "Explique le rôle du cerveau quand tu attrapes un ballon.",
+     "Le cerveau travaille-t-il pendant le sommeil ?"
+    ],
+    "test": [
+     "Quel os protège le cerveau ?",
+     "Le cerveau commande-t-il les mouvements ?",
+     "Quel organe produit les rêves ?",
+     "Les émotions sont-elles élaborées par le cerveau ?",
+     "Comment voit-on l’activité du cerveau ?"
+    ],
+    "steps": [
+     "Repère l’information reçue par un sens.",
+     "Suis son trajet jusqu’au cerveau.",
+     "Repère la commande envoyée aux muscles."
+    ],
+    "answers": [
+     "le crâne",
+     "oui",
+     "le cerveau",
+     "oui",
+     "grâce à l’imagerie médicale"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "Nos perceptions et les illusions",
+    "theory": "Nos sens (vue, ouïe, toucher, goût, odorat) envoient des informations au cerveau, qui les interprète. Parfois, le cerveau se trompe : ce sont les illusions sensorielles. Deux traits de même longueur peuvent paraître différents, une eau tiède peut sembler chaude ou froide selon la main. Notre perception peut donc être différente de la réalité, d’où l’importance de mesurer.",
+    "sample": "On plonge une main dans l’eau froide et l’autre dans l’eau chaude, puis les deux dans l’eau tiède : une main la sent chaude, l’autre froide.",
+    "worked": "L’eau tiède n’a qu’une température : c’est la perception qui diffère, pas la réalité.",
+    "exercises": [
+     "Cite les cinq sens.",
+     "Qu’est-ce qu’une illusion sensorielle ?",
+     "Explique l’expérience des trois bassines.",
+     "Pourquoi utilise-t-on un thermomètre plutôt que la main ?",
+     "Dessine deux traits qui semblent de longueur différente."
+    ],
+    "test": [
+     "Quel organe interprète les informations des sens ?",
+     "Notre perception est-elle toujours exacte ?",
+     "Combien de sens a-t-on ?",
+     "Quel instrument mesure vraiment une longueur ?",
+     "Dans l’expérience, la température de l’eau tiède change-t-elle ?"
+    ],
+    "steps": [
+     "Décris ce que tu ressens.",
+     "Compare avec les autres élèves.",
+     "Vérifie par une mesure et conclus."
+    ],
+    "answers": [
+     "le cerveau",
+     "non",
+     "cinq",
+     "une règle",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "Attention et mémoire",
+    "theory": "Pour apprendre, le cerveau a besoin d’attention : se concentrer sur une seule tâche, sans distractions (écrans, bruit). La mémoire à court terme garde une information quelques secondes ; la mémoire à long terme la conserve longtemps. On mémorise mieux en répétant à intervalles réguliers, en comprenant le sens, en reliant l’information à ce que l’on sait déjà et en dormant suffisamment.",
+    "sample": "Pour apprendre une poésie : lire, comprendre, réciter le soir, puis le lendemain, puis trois jours plus tard.",
+    "worked": "Les rappels espacés font passer la poésie de la mémoire à court terme à la mémoire à long terme.",
+    "exercises": [
+     "Cite deux distractions qui gênent l’attention.",
+     "Distingue mémoire à court terme et à long terme.",
+     "Propose un plan pour apprendre une leçon.",
+     "Pourquoi le sommeil aide-t-il à mémoriser ?",
+     "Pourquoi comprendre aide-t-il à retenir ?"
+    ],
+    "test": [
+     "Faire deux choses à la fois aide-t-il l’attention ?",
+     "Combien de temps dure la mémoire à court terme ?",
+     "Répéter à intervalles réguliers aide-t-il à mémoriser ?",
+     "Le sommeil joue-t-il un rôle dans la mémoire ?",
+     "Quelle mémoire garde une poésie des années ?"
+    ],
+    "steps": [
+     "Supprime les distractions.",
+     "Comprends puis répète l’information.",
+     "Révise plusieurs fois en espaçant les rappels."
+    ],
+    "answers": [
+     "non",
+     "quelques secondes",
+     "oui",
+     "oui",
+     "la mémoire à long terme"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "La puberté, un corps qui change",
+    "theory": "La puberté est la période pendant laquelle le corps d’enfant devient un corps d’adulte capable de se reproduire. La taille et la masse augmentent rapidement, les poils se développent ; chez les filles, les seins se développent et les hanches s’élargissent ; chez les garçons, la voix mue et les organes génitaux grandissent. Elle commence à des âges différents selon chacun : ces différences sont normales.",
+    "sample": "Sur une courbe de croissance, la taille augmente d’environ 5 cm par an pendant l’enfance, puis jusqu’à 8 à 10 cm par an pendant la puberté.",
+    "worked": "L’accélération de la courbe repère le début de la puberté, qui n’arrive pas au même âge pour tous.",
+    "exercises": [
+     "Qu’est-ce que la puberté ?",
+     "Cite trois changements communs aux filles et aux garçons.",
+     "Que montre une courbe de croissance ?",
+     "Pourquoi la puberté n’arrive-t-elle pas au même âge pour tous ?",
+     "Ces changements sont-ils normaux ?"
+    ],
+    "test": [
+     "La taille augmente-t-elle vite à la puberté ?",
+     "La puberté arrive-t-elle au même âge pour tout le monde ?",
+     "Combien de centimètres par an environ pendant l’enfance ?",
+     "La voix des garçons change-t-elle ?",
+     "Après la puberté, le corps peut-il se reproduire ?"
+    ],
+    "steps": [
+     "Lis la courbe de croissance.",
+     "Repère où elle s’accélère.",
+     "Relie cette accélération à la puberté."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "environ 5 cm",
+     "oui, elle mue",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Prendre soin de son corps",
+    "theory": "Un corps en bonne santé a besoin de sommeil (environ 10 heures à ton âge), d’activité physique chaque jour, d’une alimentation variée et d’hygiène (se laver les mains, les dents). Le cerveau aussi en profite : un enfant reposé est plus attentif. Les écrans le soir retardent l’endormissement.",
+    "sample": "Léo se couche à 23 h après un jeu vidéo et se lève à 7 h : il dort 8 heures, moins que ce dont il a besoin.",
+    "worked": "En éteignant l’écran plus tôt et en se couchant à 21 h, il dormirait 10 heures.",
+    "exercises": [
+     "Combien d’heures doit dormir un enfant de ton âge ?",
+     "Pourquoi éviter les écrans le soir ?",
+     "Cite trois gestes d’hygiène.",
+     "Pourquoi bouger chaque jour ?",
+     "Calcule la durée de sommeil entre 21 h et 7 h."
+    ],
+    "test": [
+     "Combien d’heures de sommeil entre 21 h et 7 h ?",
+     "Les écrans le soir aident-ils à s’endormir ?",
+     "Se laver les mains évite-t-il des maladies ?",
+     "Un enfant fatigué est-il plus attentif ?",
+     "Faut-il bouger tous les jours ?"
+    ],
+    "steps": [
+     "Calcule ta durée de sommeil.",
+     "Compare avec le besoin d’un enfant de ton âge.",
+     "Propose une amélioration de tes habitudes."
+    ],
+    "answers": [
+     "10 heures",
+     "non",
+     "oui",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "Le cerveau et les autres organes",
+    "theory": "Le cerveau travaille avec les autres organes. Les nerfs transportent les messages des organes des sens vers le cerveau et du cerveau vers les muscles. Le cœur fait circuler le sang qui apporte au cerveau ce dont il a besoin. Protéger sa tête (casque à vélo, ceinture en voiture) protège le cerveau.",
+    "sample": "Un cycliste qui chute sans casque risque un choc au cerveau ; le casque absorbe une grande partie du choc.",
+    "worked": "Le crâne protège le cerveau, et le casque ajoute une protection supplémentaire en cas d’accident.",
+    "exercises": [
+     "Quel est le rôle des nerfs ?",
+     "Que transporte le sang jusqu’au cerveau ?",
+     "Pourquoi porter un casque à vélo ?",
+     "Cite un autre équipement qui protège la tête.",
+     "Le cerveau peut-il fonctionner sans le cœur ?"
+    ],
+    "test": [
+     "Qu’est-ce qui transporte les messages vers le cerveau ?",
+     "Quel organe fait circuler le sang ?",
+     "Le casque protège-t-il le cerveau ?",
+     "Les muscles reçoivent-ils des ordres du cerveau ?",
+     "La ceinture de sécurité protège-t-elle en voiture ?"
+    ],
+    "steps": [
+     "Repère l’organe des sens qui reçoit l’information.",
+     "Suis le message par les nerfs jusqu’au cerveau.",
+     "Repère le message envoyé aux muscles."
+    ],
+    "answers": [
+     "les nerfs",
+     "le cœur",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "Les objets techniques répondent à des besoins",
+    "theory": "Un objet technique est fabriqué par l’être humain pour répondre à un besoin : se déplacer (vélo), s’éclairer (lampe), communiquer (téléphone). On décrit un objet par sa fonction d’usage (à quoi il sert) et on peut comparer plusieurs objets qui répondent au même besoin. Au cours de l’histoire, les objets évoluent avec les matériaux et les inventions.",
+    "sample": "Pour s’éclairer : bougie, lampe à huile, ampoule à incandescence, lampe à LED. La LED consomme beaucoup moins d’énergie.",
+    "worked": "Ces objets répondent au même besoin, mais avec des solutions techniques différentes.",
+    "exercises": [
+     "Qu’est-ce qu’un objet technique ?",
+     "Donne la fonction d’usage d’un vélo.",
+     "Cite trois objets qui servent à communiquer.",
+     "Range les objets d’éclairage du plus ancien au plus récent.",
+     "Une fleur est-elle un objet technique ?"
+    ],
+    "test": [
+     "Un stylo est-il un objet technique ?",
+     "Quelle est la fonction d’usage d’une lampe ?",
+     "Quel objet d’éclairage consomme le moins ?",
+     "Une pomme est-elle un objet technique ?",
+     "Les objets évoluent-ils au cours du temps ?"
+    ],
+    "steps": [
+     "Identifie le besoin.",
+     "Décris la fonction d’usage de l’objet.",
+     "Compare avec d’autres objets qui répondent au même besoin."
+    ],
+    "answers": [
+     "oui",
+     "éclairer",
+     "la lampe à LED",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "Comment fonctionne un objet ?",
+    "theory": "Pour comprendre un objet technique, on l’observe et on le démonte si possible. On repère ses éléments (pièces), les matériaux qui les composent (bois, métal, plastique, verre) et la fonction de chaque élément. Un schéma légendé montre comment les éléments s’assemblent et se transmettent le mouvement.",
+    "sample": "Lampe de poche : boîtier en plastique, piles, interrupteur, ampoule ou LED, réflecteur, lentille.",
+    "worked": "L’interrupteur ferme le circuit, la pile fournit l’énergie électrique, la LED éclaire.",
+    "exercises": [
+     "Cite les éléments d’une lampe de poche.",
+     "Quel est le rôle de l’interrupteur ?",
+     "En quel matériau est souvent un boîtier ?",
+     "Qu’est-ce qu’un schéma légendé ?",
+     "Cite les éléments d’un vélo qui transmettent le mouvement."
+    ],
+    "test": [
+     "Quel élément fournit l’énergie à la lampe de poche ?",
+     "Le verre est-il un matériau ?",
+     "Que permet un schéma légendé ?",
+     "Quel élément du vélo relie le pédalier à la roue ?",
+     "Peut-on démonter un objet pour le comprendre ?"
+    ],
+    "steps": [
+     "Observe l’objet et repère ses éléments.",
+     "Identifie le matériau de chaque élément.",
+     "Explique la fonction de chaque élément."
+    ],
+    "answers": [
+     "les piles",
+     "oui",
+     "comprendre l’assemblage",
+     "la chaîne",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "Les matériaux et leurs propriétés",
+    "theory": "Chaque élément d’un objet est fait d’un matériau choisi pour ses propriétés : résistance, légèreté, transparence, souplesse, isolation. Le verre est transparent mais fragile, le métal est solide, le plastique est léger et facile à mouler, le bois est renouvelable. Choisir un matériau tient compte aussi de son recyclage.",
+    "sample": "Une bouteille d’eau est en plastique : légère et incassable. Une vitre est en verre : transparente et dure.",
+    "worked": "Le choix du matériau dépend de la fonction de l’objet et de son impact sur l’environnement.",
+    "exercises": [
+     "Pourquoi les vitres sont-elles en verre ?",
+     "Pourquoi les casseroles sont-elles en métal ?",
+     "Cite un matériau renouvelable.",
+     "Propose un matériau pour un gobelet réutilisable.",
+     "Pourquoi trier les matériaux à la poubelle ?"
+    ],
+    "test": [
+     "Quel matériau transparent utilise-t-on pour les fenêtres ?",
+     "Quel matériau renouvelable vient des arbres ?",
+     "Quel matériau léger se moule facilement ?",
+     "Quel matériau conduit bien la chaleur d’une casserole ?",
+     "Quel défaut a le verre ?"
+    ],
+    "steps": [
+     "Liste les propriétés attendues.",
+     "Compare les matériaux possibles.",
+     "Choisis le plus adapté et pense au recyclage."
+    ],
+    "answers": [
+     "le verre",
+     "le bois",
+     "le plastique",
+     "le métal",
+     "il est fragile"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "Programmer un robot",
+    "theory": "Un robot exécute une suite d’instructions écrite par un humain : c’est un programme. Une instruction peut être « avancer de 10 », « tourner à droite », « répéter 4 fois ». En programmant les déplacements d’un robot sur un quadrillage, on mesure la distance qu’il parcourt. Si le robot ne fait pas ce qu’on veut, on cherche l’erreur dans le programme et on la corrige (débogage).",
+    "sample": "Programme : répéter 4 fois (avancer de 2 cases, tourner à droite). Le robot dessine un carré de 2 cases de côté.",
+    "worked": "La boucle « répéter » évite d’écrire quatre fois les mêmes instructions.",
+    "exercises": [
+     "Qu’est-ce qu’un programme ?",
+     "Écris un programme pour faire un aller-retour.",
+     "Que fait l’instruction répéter ?",
+     "Combien de cases parcourt le robot dans l’exemple ?",
+     "Que fais-tu si le robot se trompe ?"
+    ],
+    "test": [
+     "Combien de côtés a la figure de l’exemple ?",
+     "Le robot décide-t-il seul de son trajet ?",
+     "Comment appelle-t-on la correction d’un programme ?",
+     "Quelle instruction évite de répéter le même code ?",
+     "Combien de virages fait le robot dans l’exemple ?"
+    ],
+    "steps": [
+     "Décompose le trajet en déplacements simples.",
+     "Écris les instructions dans l’ordre.",
+     "Teste et corrige le programme."
+    ],
+    "answers": [
+     "4",
+     "non, il suit le programme",
+     "le débogage",
+     "répéter",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Objets techniques et développement durable",
+    "theory": "Fabriquer, utiliser et jeter un objet a des conséquences sur l’environnement : matières premières, énergie, déchets. On peut réduire ces effets : choisir des objets durables et réparables, les réparer plutôt que les jeter, les réutiliser, puis recycler leurs matériaux. On parle du cycle de vie d’un objet, de sa fabrication à son recyclage.",
+    "sample": "Un téléphone réparé (écran changé) évite d’extraire de nouveaux métaux pour en fabriquer un neuf.",
+    "worked": "Réparer prolonge la vie de l’objet, économise des matières premières et réduit les déchets.",
+    "exercises": [
+     "Cite les étapes de la vie d’un objet.",
+     "Pourquoi réparer plutôt que jeter ?",
+     "Donne un exemple de réutilisation.",
+     "Que devient une bouteille en verre triée ?",
+     "Propose une action pour réduire tes déchets."
+    ],
+    "test": [
+     "Réparer un objet réduit-il les déchets ?",
+     "Le recyclage est-il la dernière étape du cycle de vie ?",
+     "Fabriquer un objet consomme-t-il de l’énergie ?",
+     "Une gourde réutilisable crée-t-elle moins de déchets ?",
+     "Faut-il trier ses déchets ?"
+    ],
+    "steps": [
+     "Repère les étapes du cycle de vie.",
+     "Identifie où l’on peut réduire l’impact.",
+     "Choisis : réparer, réutiliser ou recycler."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Bilan de CM1 : la démarche scientifique",
+    "theory": "En sciences, on part d’une question, on propose une hypothèse, on réalise une expérience ou des observations pour la tester, puis on conclut. On recommence l’expérience pour vérifier que le résultat est reproductible. En technologie, on part d’un besoin pour concevoir un objet. Cette année, tu as étudié la matière, la lumière, le vivant, ton cerveau et les objets techniques.",
+    "sample": "Question : la graine a-t-elle besoin d’eau pour germer ? Hypothèse : oui. Expérience : graines arrosées et non arrosées. Résultat : seules les graines arrosées germent.",
+    "worked": "L’hypothèse est validée ; on ne change qu’un seul facteur à la fois pour que la conclusion soit fiable.",
+    "exercises": [
+     "Cite les étapes de la démarche scientifique.",
+     "Pourquoi ne changer qu’un facteur à la fois ?",
+     "Pourquoi refaire une expérience ?",
+     "Formule une hypothèse sur la germination et la lumière.",
+     "Distingue démarche scientifique et démarche technologique."
+    ],
+    "test": [
+     "Par quoi commence la démarche scientifique ?",
+     "Comment appelle-t-on une réponse possible à tester ?",
+     "Combien de facteurs change-t-on à la fois ?",
+     "Dans l’exemple, l’hypothèse est-elle validée ?",
+     "Comment appelle-t-on un résultat qui se répète ?"
+    ],
+    "steps": [
+     "Pose la question et formule une hypothèse.",
+     "Réalise l’expérience en changeant un seul facteur.",
+     "Analyse les résultats et conclus."
+    ],
+    "answers": [
+     "une question",
+     "une hypothèse",
+     "un seul",
+     "oui",
+     "un résultat reproductible"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "8cbad0c94737e45f4d6fd5044caa3bd69a526c219a9e88ac909ecd7d7561f34b",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Geschichte (ab 2024/25), Qualifikationsphase Q3 (Die Welt nach 1945: bipolare Welt, Deutschland in Ost und West, Naher Osten) und Q4 (Geschichtskultur in der Gegenwart); Abiturvorbereitung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q3 Die bipolare Welt nach 1945",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09"
+   ]
+  },
+  {
+   "title": "Q3 Der Nahe Osten in der weltpolitischen Konfrontation",
+   "keys": [
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14"
+   ]
+  },
+  {
+   "title": "Q4 Geschichtskultur in der Gegenwart",
+   "keys": [
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18",
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21"
+   ]
+  },
+  {
+   "title": "Abiturvorbereitung",
+   "keys": [
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Entstehung des Ost-West-Konflikts",
+    "theory": "Nach 1945 zerfiel die Anti-Hitler-Koalition. Die USA verfolgten mit Truman-Doktrin und Marshallplan (1947) eine Politik der Eindämmung (Containment), die Sowjetunion sicherte ihren Einfluss in Osteuropa. Churchill sprach 1946 vom Eisernen Vorhang. Die Forschung diskutiert, wer die Hauptverantwortung trug (traditionalistisch, revisionistisch, postrevisionistisch).",
+    "sample": "Truman 1947: Die USA müssen freie Völker unterstützen, die sich der Unterwerfung durch bewaffnete Minderheiten oder Druck von außen widersetzen.",
+    "worked": "Die Truman-Doktrin begründet weltweites Eingreifen gegen kommunistische Expansion. Sie gilt als Grundsatzerklärung des Kalten Krieges.",
+    "exercises": [
+     "Erkläre die Begriffe Containment und Eiserner Vorhang.",
+     "Analysiere die Truman-Doktrin.",
+     "Vergleiche die Interessen der USA und der Sowjetunion 1945–1947.",
+     "Stelle die drei Forschungsrichtungen zur Entstehung des Kalten Krieges dar.",
+     "Beurteile die Frage nach der Verantwortung."
+    ],
+    "test": [
+     "Wann verkündete Truman seine Doktrin?",
+     "Wer sprach vom Eisernen Vorhang?",
+     "Was ist Containment?",
+     "Was war der Marshallplan?",
+     "Wann hielt Churchill seine Rede?"
+    ],
+    "steps": [
+     "Beschreibe den Zerfall der Koalition.",
+     "Analysiere Grundsatzerklärungen.",
+     "Stelle Forschungspositionen dar.",
+     "Formuliere ein begründetes Urteil."
+    ],
+    "answers": [
+     "1947",
+     "Winston Churchill",
+     "die Eindämmung des Kommunismus",
+     "ein amerikanisches Wiederaufbauprogramm",
+     "1946"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Krisen und Entspannung im Kalten Krieg",
+    "theory": "Der Kalte Krieg verlief in Phasen von Konfrontation und Entspannung: Berlin-Blockade 1948/49, Koreakrieg 1950–53, Mauerbau 1961, Kubakrise 1962, danach Entspannungspolitik (Atomteststopp, KSZE 1975). In der Dritten Welt wurden Stellvertreterkriege geführt, etwa in Vietnam und Afghanistan.",
+    "sample": "In der Kubakrise 1962 standen die Supermächte am Rand eines Atomkriegs.",
+    "worked": "Die Krise zeigte die Gefahr der Abschreckung. Danach wurde ein heißer Draht eingerichtet und Rüstungskontrolle vereinbart.",
+    "exercises": [
+     "Erstelle eine Zeitleiste von Krisen und Entspannung.",
+     "Analysiere den Verlauf der Kubakrise.",
+     "Erkläre den Begriff Stellvertreterkrieg.",
+     "Erläutere das Prinzip der atomaren Abschreckung.",
+     "Beurteile die Entspannungspolitik der 1970er-Jahre."
+    ],
+    "test": [
+     "Wann war die Kubakrise?",
+     "Wann fand der Koreakrieg statt?",
+     "Was wurde nach der Kubakrise eingerichtet?",
+     "Wann wurde die KSZE-Schlussakte unterzeichnet?",
+     "Wo führten die USA einen langen Krieg in Asien?"
+    ],
+    "steps": [
+     "Ordne Phasen des Kalten Krieges.",
+     "Analysiere eine Krise.",
+     "Erkläre Abschreckung und Rüstungskontrolle.",
+     "Beurteile die Entspannung."
+    ],
+    "answers": [
+     "1962",
+     "1950–53",
+     "ein heißer Draht zwischen Washington und Moskau",
+     "1975",
+     "in Vietnam"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Deutschland in Ost und West",
+    "theory": "Die doppelte Staatsgründung 1949 machte Deutschland zum Brennpunkt des Kalten Krieges. Die Bundesrepublik integrierte sich in den Westen (NATO 1955, EWG 1957), die DDR in den Ostblock (Warschauer Pakt 1955). Systemkonkurrenz prägte Politik, Wirtschaft und Alltag. Der Mauerbau 1961 zementierte die Teilung.",
+    "sample": "Die Hallstein-Doktrin 1955 drohte Staaten, die die DDR anerkannten, mit Abbruch der Beziehungen.",
+    "worked": "Die Doktrin sollte den Alleinvertretungsanspruch der Bundesrepublik sichern. Sie wurde durch die Neue Ostpolitik aufgegeben.",
+    "exercises": [
+     "Vergleiche Westintegration der Bundesrepublik und Ostintegration der DDR.",
+     "Erkläre die Hallstein-Doktrin.",
+     "Analysiere die Systemkonkurrenz an einem Beispiel.",
+     "Erläutere den Mauerbau aus Sicht beider Staaten.",
+     "Beurteile die Neue Ostpolitik als Wendepunkt."
+    ],
+    "test": [
+     "Wann trat die DDR dem Warschauer Pakt bei?",
+     "Was drohte die Hallstein-Doktrin an?",
+     "Wann wurde die EWG gegründet?",
+     "Wann wurde die Mauer gebaut?",
+     "Was beanspruchte die Bundesrepublik?"
+    ],
+    "steps": [
+     "Beschreibe die doppelte Integration.",
+     "Erkläre Leitlinien der Politik.",
+     "Vergleiche die Systeme.",
+     "Beurteile die Wandlungen."
+    ],
+    "answers": [
+     "1955",
+     "den Abbruch diplomatischer Beziehungen",
+     "1957",
+     "1961",
+     "die Alleinvertretung Deutschlands"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Die DDR: Herrschaft und Gesellschaft",
+    "theory": "Die DDR war eine Parteidiktatur der SED mit Planwirtschaft, Staatssicherheit und Einschränkung der Grundrechte. Zugleich gab es soziale Sicherheit, Kinderbetreuung und Frauenerwerbstätigkeit. Die Forschung diskutiert Begriffe wie Fürsorgediktatur und durchherrschte Gesellschaft.",
+    "sample": "Ein Stasi-Bericht beschreibt die Überwachung eines Pfarrers, der Umweltgruppen in seiner Kirche duldet.",
+    "worked": "Der Bericht zeigt, wie tief die Stasi in die Gesellschaft eindrang. Kirchen wurden zugleich Freiräume der Opposition.",
+    "exercises": [
+     "Beschreibe Herrschaftsinstrumente der SED.",
+     "Analysiere einen Stasi-Bericht.",
+     "Erkläre den Begriff Fürsorgediktatur.",
+     "Erläutere die Rolle der Kirchen in der DDR.",
+     "Beurteile die Debatte über Alltag und Diktatur."
+    ],
+    "test": [
+     "Welche Partei führte die DDR?",
+     "Was war die Stasi?",
+     "Was bedeutet Fürsorgediktatur?",
+     "Welche Institution bot Freiräume?",
+     "Welches Wirtschaftssystem hatte die DDR?"
+    ],
+    "steps": [
+     "Nenne Herrschaftsinstrumente.",
+     "Beschreibe den Alltag.",
+     "Analysiere eine Quelle.",
+     "Beurteile Deutungsbegriffe."
+    ],
+    "answers": [
+     "die SED",
+     "das Ministerium für Staatssicherheit",
+     "eine Diktatur, die soziale Sicherheit gegen Unterordnung bot",
+     "die evangelische Kirche",
+     "die Planwirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Europäische Integration",
+    "theory": "Aus der Erfahrung zweier Weltkriege entstand die europäische Einigung: Schuman-Plan und Montanunion (1951), Römische Verträge (1957), Binnenmarkt, Vertrag von Maastricht (1992) mit der Europäischen Union, Euro (2002), Osterweiterung (2004). Die Integration ist zugleich Friedensprojekt und wirtschaftliches Projekt.",
+    "sample": "Robert Schuman 1950: Europa wird durch konkrete Tatsachen entstehen, die eine Solidarität der Tat schaffen.",
+    "worked": "Schuman setzt auf schrittweise wirtschaftliche Verflechtung. Kriege zwischen Deutschland und Frankreich sollten materiell unmöglich werden.",
+    "exercises": [
+     "Erstelle eine Zeitleiste der europäischen Integration.",
+     "Analysiere die Schuman-Erklärung.",
+     "Erkläre die Motive der Gründerväter.",
+     "Erläutere die Bedeutung der Osterweiterung 2004.",
+     "Beurteile die EU als Friedensprojekt."
+    ],
+    "test": [
+     "Wann wurde die Montanunion gegründet?",
+     "Wer schlug sie vor?",
+     "Wann wurde die EU gegründet?",
+     "Wann wurde der Euro als Bargeld eingeführt?",
+     "Wann traten viele osteuropäische Staaten bei?"
+    ],
+    "steps": [
+     "Ordne die Etappen der Integration.",
+     "Analysiere ein Gründungsdokument.",
+     "Erkläre die Motive der Gründer.",
+     "Beurteile Erfolge und Krisen."
+    ],
+    "answers": [
+     "1951",
+     "Robert Schuman",
+     "1992/93 mit Maastricht",
+     "2002",
+     "2004"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Das Ende des Kalten Krieges",
+    "theory": "Gorbatschows Reformen (Glasnost, Perestroika) und der Verzicht auf militärisches Eingreifen ermöglichten 1989 die Revolutionen in Osteuropa. Die Mauer fiel, Deutschland wurde 1990 vereinigt, die Sowjetunion zerfiel 1991. Ursachen waren wirtschaftliche Schwäche, Rüstungslast, Bürgerbewegungen und internationale Faktoren.",
+    "sample": "Gorbatschow 1989 (sinngemäß überliefert): Wer zu spät kommt, den bestraft das Leben.",
+    "worked": "Der Satz wurde als Warnung an die DDR-Führung verstanden, Reformen nicht zu verweigern. Er zeigt den Verlust sowjetischer Rückendeckung für die SED.",
+    "exercises": [
+     "Erkläre Glasnost und Perestroika.",
+     "Nenne innere und äußere Ursachen für das Ende des Kalten Krieges.",
+     "Analysiere die Rolle der Bürgerbewegungen.",
+     "Erläutere den Zwei-plus-Vier-Vertrag.",
+     "Beurteile Gorbatschows Rolle."
+    ],
+    "test": [
+     "Was bedeutet Glasnost?",
+     "Wann zerfiel die Sowjetunion?",
+     "Wann wurde Deutschland vereinigt?",
+     "Was bedeutet Perestroika?",
+     "Wer war Generalsekretär der KPdSU 1985–1991?"
+    ],
+    "steps": [
+     "Beschreibe die Reformen.",
+     "Nenne die Ereignisse 1989–1991.",
+     "Erkläre die Ursachen.",
+     "Beurteile die Rolle der Akteure."
+    ],
+    "answers": [
+     "Offenheit",
+     "1991",
+     "1990",
+     "Umbau",
+     "Michail Gorbatschow"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Dekolonisation und Dritte Welt",
+    "theory": "Nach 1945 erlangten die meisten Kolonien in Asien und Afrika die Unabhängigkeit: Indien 1947, viele afrikanische Staaten um 1960, Algerien nach einem blutigen Krieg 1962. Die Blockfreien (Bandung 1955) suchten einen Weg zwischen den Blöcken. Grenzen, Abhängigkeit und Gewalt der Kolonialzeit wirkten fort.",
+    "sample": "Auf der Konferenz von Bandung 1955 forderten 29 asiatische und afrikanische Staaten Ende des Kolonialismus und friedliche Koexistenz.",
+    "worked": "Die Konferenz zeigt das neue Selbstbewusstsein ehemaliger Kolonien. Sie legte die Grundlage für die Bewegung der Blockfreien.",
+    "exercises": [
+     "Erstelle eine Zeitleiste der Dekolonisation.",
+     "Vergleiche den friedlichen Weg Indiens mit dem Algerienkrieg.",
+     "Analysiere die Forderungen von Bandung.",
+     "Erläutere den Zusammenhang von Dekolonisation und Kaltem Krieg.",
+     "Beurteile die Folgen des Kolonialismus für heutige Staaten."
+    ],
+    "test": [
+     "Wann wurde Indien unabhängig?",
+     "Wann wurde Algerien unabhängig?",
+     "Wo trafen sich 1955 asiatische und afrikanische Staaten?",
+     "Welches Jahr gilt als Afrikanisches Jahr?",
+     "Was wollten die Blockfreien?"
+    ],
+    "steps": [
+     "Beschreibe den Verlauf.",
+     "Vergleiche Wege in die Unabhängigkeit.",
+     "Erkläre die Verflechtung mit dem Kalten Krieg.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "1947",
+     "1962",
+     "in Bandung",
+     "1960",
+     "einen Weg zwischen den Blöcken"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Die Bundesrepublik im Wandel: 1968 und danach",
+    "theory": "Die Studentenbewegung um 1968 kritisierte autoritäre Strukturen, den Vietnamkrieg und das Schweigen über die NS-Zeit. Frankfurt mit der Universität und der Frankfurter Schule war ein Zentrum. Folgen waren Liberalisierung, neue soziale Bewegungen (Frauen-, Friedens-, Umweltbewegung), aber auch Radikalisierung bis zum Terror der RAF.",
+    "sample": "Ein Transparent 1967: Unter den Talaren der Muff von 1000 Jahren.",
+    "worked": "Der Spruch kritisiert die Ordinarienuniversität und ehemalige NS-Professoren. Er verbindet Hochschulreform mit Vergangenheitskritik.",
+    "exercises": [
+     "Nenne Ziele und Kritikpunkte der 68er-Bewegung.",
+     "Analysiere den Spruch vom Muff unter den Talaren.",
+     "Erläutere die Rolle Frankfurts in der Protestbewegung.",
+     "Beschreibe langfristige Folgen von 1968.",
+     "Beurteile die These von 1968 als zweiter Gründung der Bundesrepublik."
+    ],
+    "test": [
+     "Was kritisierte die Studentenbewegung?",
+     "Welche Stadt war ein Zentrum?",
+     "Welche Terrorgruppe entstand später?",
+     "Welche neuen Bewegungen entstanden?",
+     "Was stand auf dem Transparent von 1967?"
+    ],
+    "steps": [
+     "Nenne Ursachen des Protests.",
+     "Beschreibe die Bewegung.",
+     "Analysiere eine Quelle.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "autoritäre Strukturen, Vietnamkrieg und NS-Schweigen",
+     "Frankfurt",
+     "die RAF",
+     "Frauen-, Friedens- und Umweltbewegung",
+     "Unter den Talaren der Muff von 1000 Jahren"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Deutsche Einheit und Transformation",
+    "theory": "Nach 1990 erlebte Ostdeutschland einen tiefgreifenden Umbruch: Die Treuhandanstalt privatisierte Betriebe, Millionen verloren ihre Arbeit, viele zogen in den Westen. Zugleich wurden Infrastruktur und Städte erneuert. Unterschiede bei Löhnen, Vermögen und Erfahrungen prägen die Debatte über die innere Einheit bis heute.",
+    "sample": "Eine Statistik zeigt die Arbeitslosenquote in Ostdeutschland: 1991 rund 10 Prozent, 1997 rund 19 Prozent.",
+    "worked": "Die Zahlen belegen den Strukturbruch. Sie erklären Enttäuschung und das Gefühl vieler Ostdeutscher, Verlierer der Einheit zu sein.",
+    "exercises": [
+     "Beschreibe die Aufgaben der Treuhandanstalt.",
+     "Werte die Statistik zur Arbeitslosigkeit aus.",
+     "Erläutere Erfolge und Probleme der Transformation.",
+     "Untersuche Unterschiede zwischen Ost und West heute.",
+     "Beurteile den Stand der inneren Einheit."
+    ],
+    "test": [
+     "Was tat die Treuhandanstalt?",
+     "Wie hoch war die Arbeitslosigkeit 1997 etwa?",
+     "Wohin zogen viele Ostdeutsche?",
+     "Was wurde erneuert?",
+     "Was bedeutet innere Einheit?"
+    ],
+    "steps": [
+     "Beschreibe den Umbruch.",
+     "Werte die Arbeitslosendaten aus.",
+     "Nenne Erfolge und Probleme.",
+     "Beurteile die innere Einheit."
+    ],
+    "answers": [
+     "Sie privatisierte die DDR-Betriebe.",
+     "rund 19 Prozent",
+     "in den Westen",
+     "Infrastruktur und Städte",
+     "das Zusammenwachsen in Lebensverhältnissen und Einstellungen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Ursprünge des Nahostkonflikts",
+    "theory": "Im 19. Jahrhundert entstanden der Zionismus (Herzl) und ein arabischer Nationalismus. Großbritannien machte im Ersten Weltkrieg widersprüchliche Zusagen (Hussein-McMahon, Sykes-Picot, Balfour-Deklaration 1917) und übernahm das Mandat Palästina. Einwanderung und Landfragen führten zu wachsenden Konflikten.",
+    "sample": "Balfour-Deklaration 1917: Großbritannien betrachte die Errichtung einer nationalen Heimstätte für das jüdische Volk in Palästina mit Wohlwollen.",
+    "worked": "Die Erklärung sagte zugleich zu, die Rechte der nichtjüdischen Bevölkerung nicht zu beeinträchtigen. Der Widerspruch wurde zur Belastung des Mandats.",
+    "exercises": [
+     "Erkläre die Entstehung des Zionismus.",
+     "Vergleiche die britischen Zusagen im Ersten Weltkrieg.",
+     "Analysiere die Balfour-Deklaration.",
+     "Erläutere die Lage im Mandatsgebiet Palästina.",
+     "Beurteile die Verantwortung Großbritanniens."
+    ],
+    "test": [
+     "Wer begründete den politischen Zionismus?",
+     "Wann wurde die Balfour-Deklaration abgegeben?",
+     "Wer übernahm das Mandat Palästina?",
+     "Was regelte das Sykes-Picot-Abkommen?",
+     "Was versprach die Balfour-Deklaration?"
+    ],
+    "steps": [
+     "Nenne die Nationalbewegungen.",
+     "Analysiere die britischen Zusagen.",
+     "Beschreibe die Mandatszeit.",
+     "Beurteile die Ursachen des Konflikts."
+    ],
+    "answers": [
+     "Theodor Herzl",
+     "1917",
+     "Großbritannien",
+     "die Aufteilung arabischer Gebiete zwischen Großbritannien und Frankreich",
+     "eine nationale Heimstätte für das jüdische Volk"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Staatsgründung Israels 1948 und die Folgen",
+    "theory": "Die UNO beschloss 1947 einen Teilungsplan. Am 14. Mai 1948 rief David Ben-Gurion den Staat Israel aus; arabische Staaten griffen an. Für Israel war es der Unabhängigkeitskrieg, für Palästinenser die Nakba (Katastrophe): Rund 700 000 Menschen flohen oder wurden vertrieben. Die Flüchtlingsfrage ist bis heute ungelöst.",
+    "sample": "Die israelische Unabhängigkeitserklärung verweist auf den Holocaust als Begründung für einen jüdischen Staat.",
+    "worked": "Die Erklärung verbindet die Staatsgründung mit dem Recht auf Schutz nach der Shoah. Sie zeigt, wie die europäische Geschichte den Nahen Osten prägte.",
+    "exercises": [
+     "Beschreibe den UN-Teilungsplan von 1947.",
+     "Analysiere die israelische Unabhängigkeitserklärung.",
+     "Vergleiche israelische und palästinensische Erinnerung an 1948.",
+     "Erläutere die Entstehung der palästinensischen Flüchtlingsfrage.",
+     "Beurteile die Bedeutung von 1948 für den Konflikt."
+    ],
+    "test": [
+     "Wann wurde Israel gegründet?",
+     "Wer rief den Staat aus?",
+     "Was bedeutet Nakba?",
+     "Wie viele Palästinenser flohen etwa?",
+     "Wann beschloss die UNO den Teilungsplan?"
+    ],
+    "steps": [
+     "Beschreibe Teilungsplan und Staatsgründung.",
+     "Stelle beide Perspektiven dar.",
+     "Analysiere eine Quelle.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "am 14. Mai 1948",
+     "David Ben-Gurion",
+     "Katastrophe",
+     "rund 700 000",
+     "1947"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Nahostkriege im Kalten Krieg",
+    "theory": "Der Nahe Osten wurde Schauplatz des Kalten Krieges: Die Suezkrise 1956 zeigte den Machtverlust Großbritanniens und Frankreichs. Im Sechstagekrieg 1967 besetzte Israel Westjordanland, Gaza, Sinai und Golan. Im Jom-Kippur-Krieg 1973 nutzten arabische Staaten Öl als Waffe. USA und Sowjetunion unterstützten jeweils ihre Partner.",
+    "sample": "UN-Resolution 242 (1967) fordert den Rückzug aus besetzten Gebieten und das Recht aller Staaten, in sicheren Grenzen zu leben.",
+    "worked": "Die Resolution formuliert das Prinzip Land gegen Frieden. Ihre Auslegung ist bis heute umstritten.",
+    "exercises": [
+     "Erkläre die Suezkrise und ihre Folgen.",
+     "Beschreibe Ursachen und Ergebnisse des Sechstagekriegs.",
+     "Analysiere die UN-Resolution 242.",
+     "Erläutere die Ölkrise 1973.",
+     "Beurteile die Rolle der Supermächte im Nahen Osten."
+    ],
+    "test": [
+     "Wann fand die Suezkrise statt?",
+     "Wann war der Sechstagekrieg?",
+     "Welche Gebiete besetzte Israel 1967?",
+     "Was fordert Resolution 242?",
+     "Welche Waffe nutzten arabische Staaten 1973?"
+    ],
+    "steps": [
+     "Ordne die Kriege zeitlich.",
+     "Beschreibe ihre Folgen.",
+     "Analysiere eine Resolution.",
+     "Beurteile die Rolle der Supermächte."
+    ],
+    "answers": [
+     "1956",
+     "1967",
+     "Westjordanland, Gaza, Sinai und Golan",
+     "Rückzug und sichere Grenzen",
+     "das Öl"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Friedensbemühungen im Nahen Osten",
+    "theory": "Ägypten und Israel schlossen 1979 nach Camp David Frieden. Die Oslo-Abkommen 1993/95 brachten gegenseitige Anerkennung von Israel und PLO und eine palästinensische Selbstverwaltung. Der Friedensprozess scheiterte an Gewalt, Siedlungsbau, Terror und ungelösten Kernfragen wie Jerusalem, Grenzen und Flüchtlinge.",
+    "sample": "Der Händedruck von Rabin und Arafat 1993 vor dem Weißen Haus wurde zum Symbol der Hoffnung.",
+    "worked": "Das Bild steht für die Chance auf Frieden. Rabins Ermordung 1995 durch einen israelischen Extremisten zeigt die Gefährdung des Prozesses.",
+    "exercises": [
+     "Beschreibe den Friedensschluss von Camp David.",
+     "Erkläre die Inhalte der Oslo-Abkommen.",
+     "Analysiere das Foto des Händedrucks 1993.",
+     "Erläutere die ungelösten Kernfragen.",
+     "Beurteile Gründe für das Scheitern des Friedensprozesses."
+    ],
+    "test": [
+     "Wann schlossen Ägypten und Israel Frieden?",
+     "Wann wurde das erste Oslo-Abkommen unterzeichnet?",
+     "Wer gab sich 1993 die Hand?",
+     "Wann wurde Rabin ermordet?",
+     "Welche Kernfragen sind ungelöst?"
+    ],
+    "steps": [
+     "Nenne die Friedensschritte.",
+     "Beschreibe die Inhalte.",
+     "Analysiere ein Bild.",
+     "Beurteile Hindernisse."
+    ],
+    "answers": [
+     "1979",
+     "1993",
+     "Rabin und Arafat",
+     "1995",
+     "Jerusalem, Grenzen und Flüchtlinge"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Deutschland und Israel",
+    "theory": "Das Luxemburger Abkommen 1952 regelte Wiedergutmachungsleistungen an Israel. 1965 nahmen beide Staaten diplomatische Beziehungen auf. Bundeskanzlerin Merkel bezeichnete 2008 Israels Sicherheit als Teil der deutschen Staatsräson. Ob daraus eine besondere Verantwortung im Nahostkonflikt folgt, wird kontrovers diskutiert.",
+    "sample": "Merkel 2008 vor der Knesset: Die historische Verantwortung Deutschlands für die Sicherheit Israels ist Teil der Staatsräson meines Landes.",
+    "worked": "Die Rede begründet Politik aus der Geschichte des Holocaust. Kritiker fragen, was der Begriff Staatsräson konkret bedeutet.",
+    "exercises": [
+     "Beschreibe die Entwicklung der deutsch-israelischen Beziehungen.",
+     "Analysiere Merkels Knesset-Rede.",
+     "Erläutere das Luxemburger Abkommen und die Debatte darüber.",
+     "Diskutiere die Frage einer besonderen deutschen Verantwortung.",
+     "Beurteile den Begriff Staatsräson."
+    ],
+    "test": [
+     "Wann wurde das Luxemburger Abkommen geschlossen?",
+     "Wann nahmen beide Staaten Beziehungen auf?",
+     "Wer sprach 2008 vor der Knesset?",
+     "Was bezeichnete sie als Staatsräson?",
+     "Was ist die Knesset?"
+    ],
+    "steps": [
+     "Ordne die Etappen der Beziehungen.",
+     "Analysiere eine Rede.",
+     "Stelle die Debatte dar.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "1952",
+     "1965",
+     "Angela Merkel",
+     "die Sicherheit Israels",
+     "das israelische Parlament"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Geschichtskultur: Akteure und Medien",
+    "theory": "Geschichtskultur ist der öffentliche Umgang mit Geschichte durch Staat, Museen, Medien, Vereine und Einzelne. Jörn Rüsen unterscheidet kognitive, politische und ästhetische Dimensionen. Geschichte dient der Orientierung, Identitätsbildung und Legitimation; sie kann aber auch instrumentalisiert werden.",
+    "sample": "Das Haus der Geschichte in Bonn präsentiert die Geschichte der Bundesrepublik als Erfolgsgeschichte.",
+    "worked": "Die Ausstellung ist eine Deutung. Museen wählen aus und erzählen, was ihre Analyse als geschichtskulturelles Produkt erfordert.",
+    "exercises": [
+     "Nenne Akteure und Medien der Geschichtskultur.",
+     "Erkläre Rüsens drei Dimensionen.",
+     "Analysiere eine Museumsausstellung als Deutung.",
+     "Erläutere Funktionen von Geschichte für die Gegenwart.",
+     "Beurteile Beispiele für Instrumentalisierung von Geschichte."
+    ],
+    "test": [
+     "Wer unterschied drei Dimensionen der Geschichtskultur?",
+     "Welche Funktionen hat Geschichte?",
+     "Ist ein Museum neutral?",
+     "Welche Dimensionen gibt es?",
+     "Was bedeutet Instrumentalisierung?"
+    ],
+    "steps": [
+     "Nenne Akteure und Medien.",
+     "Erkläre die Dimensionen.",
+     "Analysiere ein Beispiel.",
+     "Beurteile Funktionen und Gefahren."
+    ],
+    "answers": [
+     "Jörn Rüsen",
+     "Orientierung, Identität und Legitimation",
+     "Nein",
+     "kognitiv, politisch, ästhetisch",
+     "Missbrauch von Geschichte für Zwecke der Gegenwart"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Gedenktage und Denkmäler heute",
+    "theory": "Gedenktage wie der 27. Januar oder der 3. Oktober stiften Erinnerung und Identität. Das Denkmal für die ermordeten Juden Europas (2005) in Berlin steht für eine negative Erinnerungskultur, die eigene Verbrechen ins Zentrum stellt. Debatten um Kolonialdenkmäler und Straßennamen zeigen den Wandel der Erinnerung.",
+    "sample": "Das Holocaust-Mahnmal besteht aus 2711 Betonstelen ohne Inschrift.",
+    "worked": "Die abstrakte Form soll Verunsicherung erzeugen und individuelles Nachdenken anregen. Sie war bei der Entstehung heftig umstritten.",
+    "exercises": [
+     "Erkläre den Begriff negative Erinnerungskultur.",
+     "Analysiere das Holocaust-Mahnmal in Berlin.",
+     "Untersuche eine Debatte um einen Straßennamen.",
+     "Vergleiche Gedenktage in Deutschland und Frankreich.",
+     "Beurteile, wie mit umstrittenen Denkmälern umgegangen werden sollte."
+    ],
+    "test": [
+     "Wann wurde das Holocaust-Mahnmal eröffnet?",
+     "Aus wie vielen Stelen besteht es?",
+     "Woran erinnert der 27. Januar?",
+     "Was ist negative Erinnerungskultur?",
+     "Was feiert der 3. Oktober?"
+    ],
+    "steps": [
+     "Beschreibe Formen des Gedenkens.",
+     "Analysiere ein Denkmal.",
+     "Stelle eine Debatte dar.",
+     "Beurteile Umgangsformen."
+    ],
+    "answers": [
+     "2005",
+     "2711",
+     "an die Befreiung von Auschwitz 1945",
+     "Erinnerung, die eigene Verbrechen ins Zentrum stellt",
+     "die Deutsche Einheit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Mythen und Legenden: Funktionen",
+    "theory": "Historische Mythen sind sinnstiftende Erzählungen, die Gemeinschaften Identität geben, etwa Arminius, Barbarossa im Kyffhäuser oder die Trümmerfrauen. Sie vereinfachen, heroisieren und blenden aus. Ihre Analyse fragt nach Entstehung, Funktion und Wandel, nicht nur nach Wahrheit.",
+    "sample": "Der Mythos der Trümmerfrauen stellt Frauen als Hauptträgerinnen des Wiederaufbaus dar.",
+    "worked": "Studien zeigen, dass im Westen nur ein kleiner Teil der Frauen enttrümmerte. Der Mythos erfüllte die Funktion, eine positive Gründungserzählung zu schaffen.",
+    "exercises": [
+     "Definiere den Begriff historischer Mythos.",
+     "Analysiere den Mythos der Trümmerfrauen.",
+     "Vergleiche Funktionen von Mythen im Kaiserreich und in der Bundesrepublik.",
+     "Erläutere, warum Mythen trotz Widerlegung weiterwirken.",
+     "Beurteile den Nutzen und die Gefahren politischer Mythen."
+    ],
+    "test": [
+     "Was sind historische Mythen?",
+     "Welcher Kaiser schläft der Sage nach im Kyffhäuser?",
+     "Was zeigen Studien zu den Trümmerfrauen?",
+     "Wonach fragt die Mythenanalyse?",
+     "Welche Funktion haben Mythen?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Analysiere Entstehung und Funktion.",
+     "Vergleiche Beispiele.",
+     "Beurteile die Wirkung."
+    ],
+    "answers": [
+     "sinnstiftende Erzählungen",
+     "Friedrich Barbarossa",
+     "Nur ein kleiner Teil der Frauen enttrümmerte.",
+     "nach Entstehung, Funktion und Wandel",
+     "Identität stiften"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Erinnerungskulturen im Vergleich",
+    "theory": "Nationen erinnern unterschiedlich: Israel begeht Yom HaShoah, Frankreich setzte sich spät mit Vichy auseinander, Polen erinnert vor allem an eigene Opfer und Widerstand, Japan streitet über Kriegsverbrechen in Asien. Erinnerung ist national geprägt, wird aber zunehmend europäisch und global.",
+    "sample": "Präsident Chirac erkannte 1995 die Mitverantwortung des französischen Staates an der Deportation der Juden an.",
+    "worked": "Die Rede brach mit der Deutung, Vichy sei nicht Frankreich gewesen. Sie zeigt den Wandel nationaler Erinnerung.",
+    "exercises": [
+     "Vergleiche die Erinnerung an den Zweiten Weltkrieg in drei Ländern.",
+     "Analysiere Chiracs Rede von 1995.",
+     "Erläutere den Streit um Erinnerung in Ostasien.",
+     "Erkläre den Begriff europäische Erinnerungskultur.",
+     "Beurteile Chancen und Grenzen einer gemeinsamen europäischen Erinnerung."
+    ],
+    "test": [
+     "Wie heißt der israelische Holocaustgedenktag?",
+     "Wann erkannte Chirac die Mitverantwortung an?",
+     "Worüber streitet Japan mit Nachbarn?",
+     "Woran erinnert Polen vor allem?",
+     "Ist Erinnerung national geprägt?"
+    ],
+    "steps": [
+     "Wähle Länder und Kriterien.",
+     "Beschreibe ihre Erinnerungsformen.",
+     "Analysiere ein Beispiel.",
+     "Beurteile Gemeinsamkeiten und Unterschiede."
+    ],
+    "answers": [
+     "Yom HaShoah",
+     "1995",
+     "über Kriegsverbrechen in Asien",
+     "an eigene Opfer und Widerstand",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Geschichte in Film und digitalen Medien",
+    "theory": "Spielfilme, Serien, Computerspiele und soziale Medien prägen Geschichtsbilder stark. Sie emotionalisieren, personalisieren und erzählen dramaturgisch. Ihre Analyse unterscheidet Fakten, Fiktion und Deutung und fragt nach Wirkung und Absicht. Auf Social Media verbreiten sich auch Fälschungen und Geschichtsrevisionismus.",
+    "sample": "Die Serie Holocaust (1979) erreichte in der Bundesrepublik rund 20 Millionen Zuschauer.",
+    "worked": "Die Serie personalisierte das Verbrechen am Schicksal einer Familie. Sie löste eine breite gesellschaftliche Auseinandersetzung aus, obwohl Historiker sie kritisierten.",
+    "exercises": [
+     "Analysiere einen historischen Spielfilm nach Fakten, Fiktion und Deutung.",
+     "Erkläre die Wirkung der Serie Holocaust 1979.",
+     "Untersuche, wie ein historisches Ereignis auf Social Media dargestellt wird.",
+     "Erläutere Merkmale geschichtsrevisionistischer Inhalte.",
+     "Beurteile Chancen und Risiken digitaler Geschichtsvermittlung."
+    ],
+    "test": [
+     "Wann lief die Serie Holocaust in der Bundesrepublik?",
+     "Wie viele Zuschauer erreichte sie etwa?",
+     "Was tun Filme mit Geschichte?",
+     "Was ist Geschichtsrevisionismus?",
+     "Wonach fragt die Filmanalyse?"
+    ],
+    "steps": [
+     "Beschreibe das Medium.",
+     "Unterscheide Fakten und Fiktion.",
+     "Erkläre die Wirkungsabsicht.",
+     "Beurteile Chancen und Risiken."
+    ],
+    "answers": [
+     "1979",
+     "rund 20 Millionen",
+     "emotionalisieren und personalisieren",
+     "die Leugnung oder Umdeutung belegter Geschichte",
+     "nach Fakten, Fiktion, Deutung und Wirkung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Vergangenheitspolitik in der frühen Bundesrepublik",
+    "theory": "In den 1950er-Jahren wurden viele NS-Belastete amnestiert und wieder eingestellt (Artikel 131); Norbert Frei nennt das Vergangenheitspolitik. Ab Ende der 1950er-Jahre änderte sich dies: Ulmer Einsatzgruppenprozess, Zentrale Stelle in Ludwigsburg (1958), Eichmann-Prozess (1961) und Frankfurter Auschwitz-Prozess (1963–65).",
+    "sample": "Fritz Bauer: Nichts gehört der Vergangenheit an, alles ist noch Gegenwart.",
+    "worked": "Der hessische Generalstaatsanwalt drängte auf Strafverfolgung, weil er die Gesellschaft mit ihrer Verantwortung konfrontieren wollte.",
+    "exercises": [
+     "Erkläre Norbert Freis Begriff Vergangenheitspolitik.",
+     "Beschreibe den Wandel Ende der 1950er-Jahre.",
+     "Analysiere ein Zitat Fritz Bauers.",
+     "Erläutere die Bedeutung des Frankfurter Auschwitz-Prozesses.",
+     "Beurteile die These vom kommunikativen Beschweigen nach Hermann Lübbe."
+    ],
+    "test": [
+     "Wer prägte den Begriff Vergangenheitspolitik?",
+     "Wann wurde die Zentrale Stelle in Ludwigsburg gegründet?",
+     "Wann fand der Eichmann-Prozess statt?",
+     "Wer war hessischer Generalstaatsanwalt?",
+     "Was regelte Artikel 131?"
+    ],
+    "steps": [
+     "Beschreibe den Umgang der 1950er-Jahre.",
+     "Nenne die Wendepunkte.",
+     "Analysiere eine Quelle.",
+     "Beurteile Forschungsthesen."
+    ],
+    "answers": [
+     "Norbert Frei",
+     "1958",
+     "1961",
+     "Fritz Bauer",
+     "die Wiedereinstellung früherer Beamter"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Aufarbeitung der SED-Diktatur",
+    "theory": "Nach 1990 wurden die Stasi-Akten geöffnet (Stasi-Unterlagen-Gesetz 1991); Bürger konnten ihre Akten einsehen. Enquete-Kommissionen des Bundestages, Gedenkstätten wie Hohenschönhausen und die Bundesstiftung Aufarbeitung prägen die Erinnerung. Strittig sind Begriffe, Täter-Opfer-Fragen und Ostalgie.",
+    "sample": "Ein Bürger erfährt aus seiner Stasi-Akte, dass ein Freund ihn jahrelang bespitzelt hat.",
+    "worked": "Die Akteneinsicht zeigt die Tiefe der Überwachung und stellt persönliche Beziehungen in Frage. Sie ist ein Kern der Aufarbeitung.",
+    "exercises": [
+     "Beschreibe Instrumente der Aufarbeitung nach 1990.",
+     "Erkläre die Bedeutung der Akteneinsicht.",
+     "Erläutere den Begriff Ostalgie.",
+     "Vergleiche die Aufarbeitung von NS- und SED-Diktatur.",
+     "Beurteile den Stand der Aufarbeitung heute."
+    ],
+    "test": [
+     "Wann trat das Stasi-Unterlagen-Gesetz in Kraft?",
+     "Was konnten Bürger einsehen?",
+     "Welche Gedenkstätte erinnert an ein Stasi-Gefängnis?",
+     "Was bedeutet Ostalgie?",
+     "Welche Stiftung fördert Aufarbeitung?"
+    ],
+    "steps": [
+     "Nenne Instrumente der Aufarbeitung.",
+     "Beschreibe die Wirkung.",
+     "Vergleiche zwei Aufarbeitungen.",
+     "Beurteile den heutigen Stand."
+    ],
+    "answers": [
+     "1991",
+     "ihre Stasi-Akten",
+     "Berlin-Hohenschönhausen",
+     "nostalgische Verklärung der DDR",
+     "die Bundesstiftung Aufarbeitung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Abitur: Quellenanalyse strukturieren",
+    "theory": "Eine Abitur-Quellenanalyse folgt drei Anforderungsbereichen: Wiedergabe (Einleitung mit Autor, Datum, Adressat, Thema; Inhalt), Analyse und Einordnung in den historischen Kontext, Beurteilung. Operatoren steuern die Erwartung. Belege mit Zeilenangaben sind Pflicht.",
+    "sample": "Aufgabe: Analysieren Sie die Rede und ordnen Sie sie in den Kontext ein. Beurteilen Sie anschließend ihre Wirkung.",
+    "worked": "Die Aufgabe deckt alle drei Anforderungsbereiche ab. Eine gute Lösung trennt die Teile klar und verbindet Analyse mit Kontextwissen.",
+    "exercises": [
+     "Nenne die drei Anforderungsbereiche mit typischen Operatoren.",
+     "Schreibe eine Einleitung zu einer Quellenanalyse.",
+     "Ordne eine Quelle in ihren historischen Kontext ein.",
+     "Formuliere ein Sach- und ein Werturteil zur selben Quelle.",
+     "Überprüfe eine Musterlösung anhand eines Erwartungshorizonts."
+    ],
+    "test": [
+     "Wie viele Anforderungsbereiche gibt es?",
+     "Was gehört in die Einleitung?",
+     "Was steuern Operatoren?",
+     "Sind Zeilenangaben notwendig?",
+     "Was folgt nach der Analyse?"
+    ],
+    "steps": [
+     "Erschließe die Aufgabenstellung.",
+     "Schreibe Einleitung und Inhaltswiedergabe.",
+     "Analysiere und ordne in den Kontext ein.",
+     "Formuliere das Urteil mit Kriterien."
+    ],
+    "answers": [
+     "drei",
+     "Autor, Datum, Adressat und Thema",
+     "die erwartete Leistung",
+     "Ja",
+     "die Einordnung und die Beurteilung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Abitur: Darstellungen und Karikaturen",
+    "theory": "Bei Darstellungen sind These, Argumentationsgang und Position des Autors herauszuarbeiten und zu prüfen. Karikaturen werden beschrieben, gedeutet und in den Kontext eingeordnet. In beiden Fällen ist zwischen Analyse und eigener Stellungnahme zu trennen.",
+    "sample": "Eine Karikatur von 1989 zeigt Honecker, der sich an einer bröckelnden Mauer festhält.",
+    "worked": "Die Karikatur deutet den drohenden Zusammenbruch der DDR und Honeckers Starrheit. Sie muss in die Lage im Herbst 1989 eingeordnet werden.",
+    "exercises": [
+     "Arbeite These und Argumente aus einem Fachtext heraus.",
+     "Analysiere eine Karikatur zum Mauerfall.",
+     "Unterscheide Analyse und Stellungnahme in einem Beispiel.",
+     "Prüfe die Argumentation eines Historikers auf Belege.",
+     "Verfasse eine Stellungnahme zu einer Darstellung."
+    ],
+    "test": [
+     "Was arbeitet man aus Darstellungen heraus?",
+     "Welche drei Schritte hat die Karikaturanalyse?",
+     "Wen zeigt die Karikatur von 1989?",
+     "Muss man Analyse und Stellungnahme trennen?",
+     "Was prüft man bei einer Argumentation?"
+    ],
+    "steps": [
+     "Bestimme Gattung und Thema.",
+     "Arbeite These oder Bildaussage heraus.",
+     "Ordne in den Kontext ein.",
+     "Formuliere eine begründete Stellungnahme."
+    ],
+    "answers": [
+     "These, Argumentation und Position",
+     "beschreiben, deuten, einordnen",
+     "Erich Honecker",
+     "Ja",
+     "ob Belege die These stützen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Bilanz: vom Längsschnitt zum Geschichtsbewusstsein",
+    "theory": "Zum Abschluss lassen sich Längsschnitte bilden: Freiheitsrechte von 1215 bis heute, Herrschaftslegitimation von der Antike bis zur Demokratie, Krieg und Frieden im 20. Jahrhundert. Geschichtsbewusstsein heißt, Vergangenheit, Gegenwart und Zukunft reflektiert zu verbinden und sich historisch begründet zu orientieren.",
+    "sample": "Längsschnitt Freiheitsrechte: Magna Carta, 1789, 1848, Weimar, Grundgesetz, Allgemeine Erklärung der Menschenrechte.",
+    "worked": "Der Längsschnitt zeigt Fortschritte und Rückschläge. Er macht deutlich, dass Rechte immer wieder verteidigt werden müssen.",
+    "exercises": [
+     "Erstelle einen Längsschnitt zur Herrschaftslegitimation.",
+     "Erkläre den Begriff Geschichtsbewusstsein.",
+     "Verbinde ein historisches Thema mit einer aktuellen Debatte.",
+     "Formuliere drei Lehren aus der Geschichte des 20. Jahrhunderts und begründe sie.",
+     "Reflektiere, wie sich dein Geschichtsbild in der Oberstufe verändert hat."
+    ],
+    "test": [
+     "Was ist ein Längsschnitt?",
+     "Was bedeutet Geschichtsbewusstsein?",
+     "Wo beginnt der Längsschnitt Freiheitsrechte?",
+     "Verlief die Entwicklung linear?",
+     "Welche Zeitebenen verbindet Geschichtsbewusstsein?"
+    ],
+    "steps": [
+     "Wähle ein Längsschnittthema.",
+     "Ordne Stationen und Brüche.",
+     "Verbinde mit der Gegenwart.",
+     "Reflektiere die eigene Orientierung."
+    ],
+    "answers": [
+     "die Betrachtung eines Themas über lange Zeit",
+     "die reflektierte Verbindung der Zeitebenen",
+     "mit der Magna Carta 1215",
+     "Nein",
+     "Vergangenheit, Gegenwart und Zukunft"
+    ]
+   }
+  }
+ }
+}

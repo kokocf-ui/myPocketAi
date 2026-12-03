@@ -1,0 +1,935 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "aa8c6e47bd4cbf966f1f6ca92dd9dce110ffdf4c358819163dacb8b77e91a941",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-deutsch.pdf",
+ "sourceTitle": "Kerncurriculum gymnasiale Oberstufe Hessen (KCGO) Deutsch, Ausgabe 2024, Qualifikationsphase Q1 „Fiktion und Wirklichkeit“ (Literatur um 1800, Sprache–Denken–Wirklichkeit, Natur, Romantik, Aufklärung) und Q2 „Sprache und Literatur in politisch-gesellschaftlichen Spannungsfeldern“ (Sprache und Öffentlichkeit, soziales Drama und politisches Theater, Exil und innere Emigration, Realismus und Naturalismus, Frauen- und Männerbilder); KMK-Bildungsstandards Allgemeine Hochschulreife Deutsch (2012). Verbindliche Themenfelder werden jährlich per Erlass festgelegt; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 12 (Q1/Q2)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q1.1 Literatur um 1800: Weimarer Klassik",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04"
+   ]
+  },
+  {
+   "title": "Q1.2 Sprache, Denken, Wirklichkeit",
+   "keys": [
+    "eu-year-de-medium-12-l05",
+    "eu-year-de-medium-12-l06"
+   ]
+  },
+  {
+   "title": "Q1.3 Natur als Imagination und Wirklichkeit",
+   "keys": [
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08"
+   ]
+  },
+  {
+   "title": "Q1.4 Romantische Spiegelungen",
+   "keys": [
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11"
+   ]
+  },
+  {
+   "title": "Q1.5 Emanzipation und Aufklärung",
+   "keys": [
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13"
+   ]
+  },
+  {
+   "title": "Q2.1 Sprache und Öffentlichkeit",
+   "keys": [
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15"
+   ]
+  },
+  {
+   "title": "Q2.2 Soziales Drama und politisches Theater",
+   "keys": [
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18"
+   ]
+  },
+  {
+   "title": "Q2.3 Widerstand, Exil, innere Emigration",
+   "keys": [
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Q2.4 und Q2.5 Realismus, Naturalismus und Geschlechterbilder",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Das Humanitätsideal der Weimarer Klassik",
+    "theory": "Die Weimarer Klassik (etwa 1786–1805; Goethe, Schiller) strebte nach Harmonie von Vernunft und Gefühl, nach Maß, Form und Humanität. Vorbild war die Antike. Schiller entwickelte in den Briefen „Über die ästhetische Erziehung des Menschen“ (1795) die Idee, dass Kunst den Menschen zur Freiheit bildet.",
+    "sample": "Goethes „Iphigenie auf Tauris“ (Versfassung 1787): Iphigenie verzichtet auf Lüge und List und vertraut auf die Menschlichkeit des Königs Thoas – und gewinnt.",
+    "worked": "Die Lösung entsteht nicht durch Gewalt, sondern durch Wahrhaftigkeit und Menschlichkeit – Kern des klassischen Humanitätsideals.",
+    "exercises": [
+     "Erkläre das Humanitätsideal der Klassik.",
+     "Untersuche Iphigenies Entscheidung gegen die Lüge.",
+     "Vergleiche Klassik und Sturm und Drang.",
+     "Erläutere Schillers Idee der ästhetischen Erziehung.",
+     "Beurteile die Aktualität des Humanitätsideals."
+    ],
+    "test": [
+     "Wann war die Weimarer Klassik?",
+     "Was war das Vorbild der Klassik?",
+     "Wie löst Iphigenie den Konflikt?",
+     "Was soll Kunst nach Schiller bewirken?",
+     "Welche Werte stehen im Zentrum?"
+    ],
+    "steps": [
+     "Kläre die Leitbegriffe der Epoche.",
+     "Untersuche einen typischen Text.",
+     "Erläutere den Bezug zwischen Text und Ideal.",
+     "Achtung: Klassik bedeutet hier eine Epoche, nicht „alte Literatur“ allgemein."
+    ],
+    "answers": [
+     "Etwa 1786–1805.",
+     "Die Antike.",
+     "Durch Wahrhaftigkeit und Vertrauen.",
+     "Den Menschen zur Freiheit bilden.",
+     "Harmonie, Maß, Humanität."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Goethe: „Faust I“ – die Gelehrtentragödie",
+    "theory": "„Faust. Der Tragödie erster Teil“ erschien 1808. Der Gelehrte Faust ist verzweifelt, weil alles Wissen ihm die Welt nicht erklärt („Habe nun, ach! Philosophie, / Juristerei und Medizin, / Und leider auch Theologie / Durchaus studiert, mit heißem Bemühn.“). Er schließt eine Wette mit Mephisto: Wird er je zum Augenblick sagen „Verweile doch! du bist so schön!“, gehört seine Seele dem Teufel.",
+    "sample": "Im „Prolog im Himmel“ wettet Mephisto mit dem Herrn, er könne Faust vom rechten Weg abbringen. Der Herr antwortet: „Es irrt der Mensch, solang er strebt.“",
+    "worked": "Zwei Wetten rahmen das Drama: im Himmel und zwischen Faust und Mephisto. Fausts unstillbares Streben ist sein Wesen.",
+    "exercises": [
+     "Untersuche Fausts Eingangsmonolog.",
+     "Vergleiche Pakt und Wette.",
+     "Erkläre den Satz „Es irrt der Mensch, solang er strebt“.",
+     "Charakterisiere Mephisto.",
+     "Deute Faust als Typus des modernen Menschen."
+    ],
+    "test": [
+     "Wann erschien „Faust I“?",
+     "Warum ist Faust verzweifelt?",
+     "Was ist der Inhalt der Wette?",
+     "Mit wem wettet Mephisto im Prolog?",
+     "Was kennzeichnet Faust?"
+    ],
+    "steps": [
+     "Kläre Aufbau und Rahmen des Dramas.",
+     "Untersuche Monologe und Wettszenen.",
+     "Deute Fausts Streben.",
+     "Achtung: Pakt und Wette genau unterscheiden."
+    ],
+    "answers": [
+     "1808.",
+     "Weil Wissen ihm die Welt nicht erklärt.",
+     "Wenn er den Augenblick festhalten will, verliert er seine Seele.",
+     "Mit dem Herrn.",
+     "Unstillbares Streben."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Goethe: „Faust I“ – die Gretchentragödie",
+    "theory": "Mit Mephistos Hilfe verführt Faust das junge Gretchen. Ihre Frage „Nun sag, wie hast du’s mit der Religion?“ wurde sprichwörtlich. Gretchen wird schwanger, ihre Mutter stirbt durch einen Schlaftrunk, ihr Bruder Valentin fällt im Duell. Gretchen tötet ihr Kind und wird zum Tod verurteilt. Am Ende ruft eine Stimme von oben: „Ist gerettet!“",
+    "sample": "Gretchen im Kerker lehnt Fausts Rettung ab und vertraut sich dem Gericht Gottes an.",
+    "worked": "Ihre Weigerung zeigt moralische Stärke; die Rettung von oben stellt Gnade über das irdische Urteil.",
+    "exercises": [
+     "Untersuche die Gretchenfrage.",
+     "Charakterisiere Gretchen.",
+     "Erkläre Fausts Schuld.",
+     "Analysiere die Kerkerszene.",
+     "Erörtere das Frauenbild in der Gretchentragödie."
+    ],
+    "test": [
+     "Wie lautet die Gretchenfrage?",
+     "Was geschieht mit Gretchens Mutter?",
+     "Wer ist Valentin?",
+     "Warum wird Gretchen verurteilt?",
+     "Was ruft die Stimme von oben?"
+    ],
+    "steps": [
+     "Fasse die Handlung der Gretchentragödie zusammen.",
+     "Untersuche Schlüsselszenen.",
+     "Deute Schuld und Erlösung.",
+     "Achtung: Gesellschaftliche Normen der Zeit einbeziehen."
+    ],
+    "answers": [
+     "Nun sag, wie hast du’s mit der Religion?",
+     "Sie stirbt durch einen Schlaftrunk.",
+     "Gretchens Bruder.",
+     "Sie hat ihr Kind getötet.",
+     "Ist gerettet!"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Heinrich von Kleist: „Das Erdbeben in Chili“",
+    "theory": "Kleists Novelle (1807) steht zwischen Klassik und Romantik. In Santiago soll Josephe wegen einer verbotenen Liebe hingerichtet werden; ihr Geliebter Jeronimo will sich im Gefängnis erhängen. Ein Erdbeben befreit beide; im Tal erleben sie eine paradiesische Gemeinschaft. Doch beim Dankgottesdienst hetzt ein Prediger die Menge auf, und sie werden erschlagen.",
+    "sample": "Nach dem Beben scheint „als ob das allgemeine Unglück alles, was ihm entronnen war, zu einer Familie gemacht hätte“.",
+    "worked": "Die Idylle ist trügerisch: Kleist zeigt eine Welt ohne verlässliche Ordnung, in der Zufall und fanatische Gewalt herrschen – ein Bruch mit dem klassischen Harmonieideal.",
+    "exercises": [
+     "Untersuche den Wechsel von Katastrophe, Idylle und Gewalt.",
+     "Erkläre Kleists Stellung zwischen den Epochen.",
+     "Analysiere die Rolle des Zufalls.",
+     "Deute die Szene in der Kirche.",
+     "Vergleiche Kleists Weltbild mit dem der Klassik."
+    ],
+    "test": [
+     "Wann erschien „Das Erdbeben in Chili“?",
+     "Wo spielt die Novelle?",
+     "Was bewirkt das Erdbeben zunächst?",
+     "Wie enden Jeronimo und Josephe?",
+     "Warum passt Kleist nicht zur Klassik?"
+    ],
+    "steps": [
+     "Kläre Handlung und Wendepunkte.",
+     "Untersuche Sprache (lange, verschachtelte Sätze) und Zufälle.",
+     "Deute das Weltbild im Epochenvergleich.",
+     "Achtung: Kleist lässt Deutungen bewusst offen."
+    ],
+    "answers": [
+     "1807.",
+     "In Santiago (Chile).",
+     "Es befreit die Liebenden.",
+     "Sie werden von der Menge erschlagen.",
+     "Er zeigt eine Welt ohne verlässliche Ordnung."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Sprachliche Relativität",
+    "theory": "Wilhelm von Humboldt sah in der Sprache das „bildende Organ des Gedankens“: Jede Sprache enthält eine eigene Weltansicht. Die Sapir-Whorf-Hypothese spitzte dies zu: Die Sprache bestimme (starke Version) oder beeinflusse (schwache Version) das Denken. Die starke Version gilt heute als widerlegt; Einflüsse in Bereichen wie Farben oder Raumorientierung sind belegt.",
+    "sample": "Manche Sprachen beschreiben Raum nicht mit links/rechts, sondern mit Himmelsrichtungen. Sprecher solcher Sprachen orientieren sich nachweislich sehr gut.",
+    "worked": "Das Beispiel stützt die schwache Version: Sprache lenkt Aufmerksamkeit, determiniert aber nicht das Denken.",
+    "exercises": [
+     "Erkläre Humboldts Sprachauffassung.",
+     "Unterscheide starke und schwache Sapir-Whorf-Hypothese.",
+     "Untersuche ein Beispiel für sprachliche Relativität.",
+     "Erörtere Kritik an der Hypothese.",
+     "Beziehe die Theorie auf Mehrsprachigkeit."
+    ],
+    "test": [
+     "Was bedeutet „bildendes Organ des Gedankens“?",
+     "Was besagt die starke Version?",
+     "Was besagt die schwache Version?",
+     "Was zeigt das Raum-Beispiel?",
+     "Welche Version gilt als widerlegt?"
+    ],
+    "steps": [
+     "Kläre die Positionen Humboldts und Whorfs.",
+     "Prüfe Belege und Gegenbelege.",
+     "Formuliere ein begründetes Urteil.",
+     "Achtung: Populäre Beispiele (z. B. Schneewörter) sind oft übertrieben."
+    ],
+    "answers": [
+     "Sprache formt das Denken mit.",
+     "Sprache bestimmt das Denken.",
+     "Sprache beeinflusst das Denken.",
+     "Sprache lenkt die Aufmerksamkeit.",
+     "Die starke Version."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Nietzsche: Wahrheit als Metapher",
+    "theory": "In „Über Wahrheit und Lüge im außermoralischen Sinne“ (1873) bezeichnet Friedrich Nietzsche Wahrheit als „ein bewegliches Heer von Metaphern, Metonymien, Anthropomorphismen“. Begriffe entstehen, indem Ungleiches gleichgesetzt wird; der Mensch vergisst, dass seine Wahrheiten Konventionen sind.",
+    "sample": "Kein Blatt gleicht dem anderen, doch der Begriff „Blatt“ fasst sie alle zusammen – und erweckt den Anschein, es gebe ein Urbild des Blattes.",
+    "worked": "Begriffsbildung lässt individuelle Unterschiede fallen; Sprache bildet Wirklichkeit also nicht ab, sondern ordnet sie.",
+    "exercises": [
+     "Erkläre Nietzsches Wahrheitsbegriff.",
+     "Untersuche das Blatt-Beispiel.",
+     "Vergleiche Nietzsche mit Saussure.",
+     "Erörtere die Folgen für Wissenschaft und Alltag.",
+     "Schreibe einen Essay zum Thema „Sagt Sprache die Wahrheit?“."
+    ],
+    "test": [
+     "Wann schrieb Nietzsche den Text?",
+     "Wie definiert er Wahrheit?",
+     "Wie entstehen Begriffe nach Nietzsche?",
+     "Was zeigt das Blatt-Beispiel?",
+     "Was vergisst der Mensch laut Nietzsche?"
+    ],
+    "steps": [
+     "Kläre zentrale Begriffe des Textes.",
+     "Rekonstruiere die Argumentation.",
+     "Beurteile die Position kritisch.",
+     "Achtung: Philosophische Texte langsam und abschnittsweise lesen."
+    ],
+    "answers": [
+     "1873.",
+     "Als bewegliches Heer von Metaphern.",
+     "Durch Gleichsetzen des Ungleichen.",
+     "Begriffe lassen Unterschiede weg.",
+     "Dass Wahrheiten Konventionen sind."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Naturlyrik von der Klassik bis zur Romantik",
+    "theory": "In der Klassik erscheint Natur als harmonische Ordnung, im Sturm und Drang als belebte Kraft, in der Romantik als Spiegel der Seele, Ort der Sehnsucht und des Unheimlichen (z. B. Wald, Nacht, Mond). Naturbilder sind also immer auch Bilder des Menschen.",
+    "sample": "Romantik: Der nächtliche Wald rauscht geheimnisvoll, das lyrische Ich fühlt sich zugleich geborgen und verloren.",
+    "worked": "Die Natur wird zur Projektionsfläche innerer Zustände – Sehnsucht und Unheimliches liegen nah beieinander.",
+    "exercises": [
+     "Vergleiche zwei Naturgedichte aus verschiedenen Epochen.",
+     "Untersuche das Motiv des Waldes in der Romantik.",
+     "Erkläre den Begriff Projektionsfläche.",
+     "Ordne Naturbilder Epochen zu.",
+     "Schreibe einen Gedichtvergleich."
+    ],
+    "test": [
+     "Wie erscheint Natur in der Klassik?",
+     "Wie erscheint Natur in der Romantik?",
+     "Welche Motive sind romantisch?",
+     "Was bedeutet Projektionsfläche?",
+     "Welche Gefühle zeigt das Beispiel?"
+    ],
+    "steps": [
+     "Bestimme das Naturbild des Gedichts.",
+     "Untersuche, was es über das lyrische Ich aussagt.",
+     "Ordne es epochenspezifisch ein.",
+     "Achtung: Naturbeschreibung ist nie nur Beschreibung."
+    ],
+    "answers": [
+     "Als harmonische Ordnung.",
+     "Als Spiegel der Seele und Ort der Sehnsucht.",
+     "Wald, Nacht, Mond.",
+     "Die Natur spiegelt innere Zustände.",
+     "Geborgenheit und Verlorenheit."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Naturlyrik im 20. und 21. Jahrhundert",
+    "theory": "Nach 1945 wird Natur in der Lyrik oft gebrochen dargestellt: Brecht fragt in „An die Nachgeborenen“ (1939): „Was sind das für Zeiten, wo / Ein Gespräch über Bäume fast ein Verbrechen ist“. Seit den 1970er-Jahren thematisiert ökologische Lyrik Umweltzerstörung; heutige Gedichte reflektieren Klimawandel und das Verhältnis von Mensch und Natur.",
+    "sample": "Ein Gegenwartsgedicht beschreibt einen Bach „in seinem Betonbett“, der „die Erinnerung an Forellen“ führt.",
+    "worked": "Das Naturbild wird zur Anklage: Statt Idylle zeigt das Gedicht Verlust und menschlichen Eingriff.",
+    "exercises": [
+     "Untersuche Brechts Verse über Bäume.",
+     "Vergleiche ein romantisches und ein ökologisches Naturgedicht.",
+     "Erkläre den Begriff ökologische Lyrik.",
+     "Analysiere ein Gedicht zum Klimawandel.",
+     "Schreibe ein eigenes Naturgedicht der Gegenwart."
+    ],
+    "test": [
+     "Was kritisiert Brecht mit dem Gespräch über Bäume?",
+     "Was ist ökologische Lyrik?",
+     "Wie wird der Bach im Beispiel dargestellt?",
+     "Was unterscheidet sie von romantischer Naturlyrik?",
+     "Welches Thema prägt Gegenwartslyrik?"
+    ],
+    "steps": [
+     "Bestimme das Naturbild und seine Brechung.",
+     "Untersuche Sprache und Bilder.",
+     "Vergleiche mit früheren Epochen.",
+     "Achtung: Den historischen Kontext jedes Gedichts beachten."
+    ],
+    "answers": [
+     "Dass Naturlyrik in Zeiten des Unrechts das Schweigen über Verbrechen bedeutet.",
+     "Lyrik über Umweltzerstörung.",
+     "Als Bach im Betonbett ohne Forellen.",
+     "Statt Idylle zeigt sie Verlust.",
+     "Klimawandel und Mensch-Natur-Verhältnis."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Merkmale der Romantik",
+    "theory": "Die Romantik (etwa 1795–1835) wandte sich gegen eine rein rationale, nützliche Welt. Friedrich Schlegel forderte im 116. Athenäums-Fragment (1798) eine „progressive Universalpoesie“, die Gattungen, Kunst und Leben verbindet. Themen: Sehnsucht, Unendlichkeit, Traum, Nacht, das Unheimliche, Mittelalter, Volkspoesie; Mittel: romantische Ironie, Fragment.",
+    "sample": "Das Symbol der blauen Blume aus Novalis’ Romanfragment „Heinrich von Ofterdingen“ steht für die unerreichbare Sehnsucht.",
+    "worked": "Die Sehnsucht ist wichtiger als die Erfüllung; das Fragment passt zur Idee des Unabgeschlossenen.",
+    "exercises": [
+     "Erkläre den Begriff progressive Universalpoesie.",
+     "Untersuche das Motiv der blauen Blume.",
+     "Erläutere romantische Ironie.",
+     "Vergleiche Romantik und Klassik.",
+     "Recherchiere Früh- und Spätromantik."
+    ],
+    "test": [
+     "Wann war die Romantik?",
+     "Was forderte Schlegel?",
+     "Wofür steht die blaue Blume?",
+     "Nenne drei romantische Themen.",
+     "Warum passt das Fragment zur Romantik?"
+    ],
+    "steps": [
+     "Kläre Zeit, Vertreter und Leitbegriffe.",
+     "Untersuche typische Motive und Formen.",
+     "Grenze die Romantik von der Klassik ab.",
+     "Achtung: Romantisch meint hier eine Epoche, nicht „kitschig“."
+    ],
+    "answers": [
+     "Etwa 1795–1835.",
+     "Eine progressive Universalpoesie.",
+     "Für unerreichbare Sehnsucht.",
+     "Sehnsucht, Nacht, das Unheimliche.",
+     "Es betont das Unabgeschlossene."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "E. T. A. Hoffmann: „Der Sandmann“",
+    "theory": "In Hoffmanns Erzählung (1816) wird der Student Nathanael von einem Kindheitstrauma verfolgt: dem unheimlichen Advokaten Coppelius, den er für den Sandmann hält. Er glaubt, ihn im Wetterglashändler Coppola wiederzuerkennen, verliebt sich in die Automate Olimpia und verfällt dem Wahnsinn. Seine Verlobte Clara steht für Vernunft.",
+    "sample": "Durch Coppolas Fernglas erscheint Nathanael die starre Olimpia lebendig; Clara dagegen beschimpft er: „Du lebloses, verdammtes Automat!“",
+    "worked": "Das Fernglas verzerrt die Wahrnehmung: Nathanael verwechselt Lebendiges und Lebloses – ein Bild für subjektive, gestörte Wahrnehmung.",
+    "exercises": [
+     "Untersuche die Erzählstruktur (Briefe, Erzählerkommentar).",
+     "Deute das Augen-Motiv.",
+     "Vergleiche Clara und Olimpia.",
+     "Erkläre, warum offen bleibt, ob Coppelius real ist.",
+     "Beziehe Freuds Begriff des Unheimlichen ein."
+    ],
+    "test": [
+     "Wann erschien „Der Sandmann“?",
+     "Wen hält Nathanael für den Sandmann?",
+     "Wer ist Olimpia?",
+     "Wofür steht Clara?",
+     "Welches Motiv durchzieht die Erzählung?"
+    ],
+    "steps": [
+     "Kläre Handlung und Erzählform.",
+     "Untersuche Motive (Augen, Fernglas, Automat).",
+     "Deute psychologisch und epochenspezifisch.",
+     "Achtung: Der Text lässt bewusst offen, was Wahn und was Wirklichkeit ist."
+    ],
+    "answers": [
+     "1816.",
+     "Den Advokaten Coppelius.",
+     "Eine Automate (Puppe).",
+     "Für Vernunft und Lebensnähe.",
+     "Das Augen-Motiv."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Eichendorff: „Aus dem Leben eines Taugenichts“",
+    "theory": "Eichendorffs Novelle (1826) erzählt von einem jungen Müllerssohn, der von seinem Vater als „Taugenichts“ in die Welt geschickt wird. Mit seiner Geige zieht er unbeschwert umher, reist bis nach Italien und findet am Ende die Liebe. Der Text verbindet Wanderlust, Musik, Lieder und Naturidylle mit Kritik am Philistertum (spießiger Nützlichkeit).",
+    "sample": "Gleich zu Beginn verlässt der Taugenichts singend das Dorf: „Wem Gott will rechte Gunst erweisen, / Den schickt er in die weite Welt.“",
+    "worked": "Das Lied zeigt romantisches Gottvertrauen und Wanderlust als Gegenentwurf zur bürgerlichen Arbeitswelt.",
+    "exercises": [
+     "Untersuche das Motiv des Wanderns.",
+     "Charakterisiere den Taugenichts.",
+     "Erkläre den Begriff Philister.",
+     "Analysiere eine eingefügte Liedstrophe.",
+     "Vergleiche den Taugenichts mit Nathanael."
+    ],
+    "test": [
+     "Wann erschien der „Taugenichts“?",
+     "Warum muss er das Elternhaus verlassen?",
+     "Welches Instrument spielt er?",
+     "Was kritisiert der Text?",
+     "Wohin reist er?"
+    ],
+    "steps": [
+     "Kläre Handlung und Hauptfigur.",
+     "Untersuche romantische Motive.",
+     "Deute den Gegensatz zur bürgerlichen Welt.",
+     "Achtung: Die heitere Oberfläche enthält auch ironische Brechungen."
+    ],
+    "answers": [
+     "1826.",
+     "Der Vater schickt ihn als Taugenichts fort.",
+     "Geige.",
+     "Spießige Nützlichkeit (Philistertum).",
+     "Bis nach Italien."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Kant: „Was ist Aufklärung?“",
+    "theory": "Immanuel Kant definierte 1784: „Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.“ Unmündig ist, wer seinen Verstand nicht ohne Leitung eines anderen gebraucht – aus Faulheit und Feigheit. Der Wahlspruch lautet „Sapere aude!“; die Voraussetzung ist die Freiheit, öffentlich von seiner Vernunft Gebrauch zu machen.",
+    "sample": "Ein Schüler übernimmt unkritisch jede Meinung aus einem Video, weil es bequem ist.",
+    "worked": "Nach Kant wäre dies selbstverschuldete Unmündigkeit: Nicht der Verstand fehlt, sondern Mut und Entschlossenheit.",
+    "exercises": [
+     "Erläutere Kants Definition der Aufklärung.",
+     "Erkläre den Unterschied zwischen öffentlichem und privatem Vernunftgebrauch.",
+     "Übertrage Kants Gedanken auf die Mediennutzung heute.",
+     "Rekonstruiere Kants Argumentation.",
+     "Schreibe einen Essay: Sind wir heute aufgeklärt?"
+    ],
+    "test": [
+     "Wie definiert Kant Aufklärung?",
+     "Was ist selbstverschuldete Unmündigkeit?",
+     "Welche Ursachen nennt Kant?",
+     "Wie lautet der Wahlspruch?",
+     "Was ist die Voraussetzung für Aufklärung?"
+    ],
+    "steps": [
+     "Kläre die Schlüsselbegriffe.",
+     "Rekonstruiere den Gedankengang.",
+     "Beziehe ihn auf die Gegenwart.",
+     "Achtung: „Selbstverschuldet“ heißt: Es liegt nicht am fehlenden Verstand."
+    ],
+    "answers": [
+     "Ausgang aus der selbstverschuldeten Unmündigkeit.",
+     "Man nutzt seinen Verstand nicht aus Mangel an Mut.",
+     "Faulheit und Feigheit.",
+     "Sapere aude!",
+     "Freiheit zum öffentlichen Vernunftgebrauch."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Kritik der Aufklärung: Dialektik der Aufklärung",
+    "theory": "Max Horkheimer und Theodor W. Adorno zeigten in der „Dialektik der Aufklärung“ (1944/1947), dass Vernunft in Herrschaft umschlagen kann: Die instrumentelle Vernunft beherrscht Natur und Menschen und schlägt in neue Mythen um. Die „Kulturindustrie“ macht Menschen zu passiven Konsumenten.",
+    "sample": "Eine Streaming-Plattform berechnet, welche Serie wir als Nächstes sehen „wollen“ – Vernunft im Dienst des Konsums.",
+    "worked": "Rationale Technik dient nicht der Mündigkeit, sondern lenkt das Verhalten – ein Beispiel für den Umschlag, den Horkheimer und Adorno beschreiben.",
+    "exercises": [
+     "Erkläre den Begriff instrumentelle Vernunft.",
+     "Erläutere den Begriff Kulturindustrie.",
+     "Vergleiche Kant und Horkheimer/Adorno.",
+     "Untersuche ein aktuelles Beispiel.",
+     "Erörtere: Ist Aufklärung gescheitert?"
+    ],
+    "test": [
+     "Wer schrieb die „Dialektik der Aufklärung“?",
+     "Was ist instrumentelle Vernunft?",
+     "Was ist Kulturindustrie?",
+     "Was zeigt das Streaming-Beispiel?",
+     "Wann erschien das Werk?"
+    ],
+    "steps": [
+     "Kläre die zentralen Begriffe.",
+     "Vergleiche mit Kants Optimismus.",
+     "Beurteile die Kritik mit eigenen Beispielen.",
+     "Achtung: Kritik an Aufklärung ist selbst ein aufklärerisches Verfahren."
+    ],
+    "answers": [
+     "Max Horkheimer und Theodor W. Adorno.",
+     "Vernunft als Mittel zur Beherrschung.",
+     "Massenproduktion von Kultur, die passiv macht.",
+     "Technik lenkt Verhalten statt Mündigkeit zu fördern.",
+     "1944/1947."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Politische Reden analysieren",
+    "theory": "Politische Reden wollen Zustimmung gewinnen und Deutungen durchsetzen. Analysiert werden Redesituation, Redeabsicht, Argumentation, Wortwahl (Fahnen- und Stigmawörter), rhetorische Mittel und Inszenierung. Richard von Weizsäckers Rede vom 8. Mai 1985 deutete das Kriegsende als „Tag der Befreiung“.",
+    "sample": "Weizsäcker: „Der 8. Mai war ein Tag der Befreiung.“ – eine Deutung, die zugleich Erinnerung an Schuld und Verantwortung einfordert.",
+    "worked": "Die Rede setzt eine Deutung des historischen Datums durch und prägt so die öffentliche Erinnerungskultur.",
+    "exercises": [
+     "Analysiere eine politische Rede nach Redesituation und Absicht.",
+     "Finde Fahnen- und Stigmawörter in Reden.",
+     "Untersuche die Inszenierung einer Rede.",
+     "Erläutere die Bedeutung der Weizsäcker-Rede.",
+     "Schreibe eine eigene Gedenkrede."
+    ],
+    "test": [
+     "Was sind Fahnenwörter?",
+     "Was sind Stigmawörter?",
+     "Wann hielt Weizsäcker seine Rede?",
+     "Wie deutete er den 8. Mai?",
+     "Was will eine politische Rede erreichen?"
+    ],
+    "steps": [
+     "Kläre die Redesituation.",
+     "Untersuche Argumentation und Wortwahl.",
+     "Beurteile Wirkung und Bedeutung.",
+     "Achtung: Analyse und eigene politische Meinung trennen."
+    ],
+    "answers": [
+     "Positiv besetzte Schlagwörter der eigenen Seite.",
+     "Abwertende Schlagwörter für Gegner.",
+     "Am 8. Mai 1985.",
+     "Als Tag der Befreiung.",
+     "Zustimmung und Durchsetzung einer Deutung."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Sprachkritik und öffentliche Sprachdebatten",
+    "theory": "Öffentliche Debatten über Sprache betreffen Anglizismen, Jugendsprache, diskriminierende Bezeichnungen oder geschlechtergerechte Formulierungen. Sprachkritik prüft, wie Sprache Wirklichkeit darstellt und bewertet. Wir analysieren Positionen sachlich, unterscheiden deskriptive (beschreibende) und präskriptive (vorschreibende) Sprachbetrachtung.",
+    "sample": "Position A: Sprache solle alle Geschlechter sichtbar machen. Position B: Sprache solle einfach und traditionell bleiben. Beide berufen sich auf Verständlichkeit.",
+    "worked": "Die Positionen teilen ein Kriterium (Verständlichkeit), gewichten aber Sichtbarkeit und Tradition unterschiedlich.",
+    "exercises": [
+     "Analysiere einen sprachkritischen Kommentar.",
+     "Unterscheide deskriptive und präskriptive Aussagen.",
+     "Stelle zwei Positionen einer Sprachdebatte gegenüber.",
+     "Erörtere eine Sprachdebatte begründet.",
+     "Untersuche das „Unwort des Jahres“."
+    ],
+    "test": [
+     "Was ist Sprachkritik?",
+     "Was bedeutet deskriptiv?",
+     "Was bedeutet präskriptiv?",
+     "Welches Kriterium teilen A und B?",
+     "Nenne ein Thema öffentlicher Sprachdebatten."
+    ],
+    "steps": [
+     "Kläre die Positionen und ihre Begründungen.",
+     "Unterscheide Beschreibung und Bewertung.",
+     "Formuliere ein begründetes Urteil.",
+     "Achtung: Gegenpositionen fair darstellen."
+    ],
+    "answers": [
+     "Die kritische Prüfung von Sprachgebrauch.",
+     "Beschreibend.",
+     "Vorschreibend.",
+     "Verständlichkeit.",
+     "Anglizismen oder geschlechtergerechte Sprache."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Naturalismus: Hauptmanns „Die Weber“",
+    "theory": "Gerhart Hauptmanns Drama (1892) gestaltet den schlesischen Weberaufstand von 1844. Es hat keinen einzelnen Helden, sondern ein Kollektiv als Hauptfigur, verwendet Dialekt und zeigt die Abhängigkeit des Menschen von Milieu und sozialen Verhältnissen – typisch für den Naturalismus.",
+    "sample": "Die Weber liefern ihre Ware beim Fabrikanten Dreißiger ab und erhalten Hungerlöhne; ein Junge bricht vor Hunger zusammen.",
+    "worked": "Die genaue Darstellung des Elends und die Dialektsprache machen soziale Wirklichkeit sichtbar; das Kollektiv ersetzt den Helden.",
+    "exercises": [
+     "Untersuche die Darstellung des Elends.",
+     "Erkläre, warum es keinen Einzelhelden gibt.",
+     "Analysiere die Funktion des Dialekts.",
+     "Erläutere den historischen Hintergrund 1844.",
+     "Vergleiche mit Büchners „Woyzeck“."
+    ],
+    "test": [
+     "Wann erschien „Die Weber“?",
+     "Welches Ereignis gestaltet das Drama?",
+     "Wer ist die Hauptfigur?",
+     "Welche Sprache verwenden die Figuren?",
+     "Wer ist Dreißiger?"
+    ],
+    "steps": [
+     "Kläre Handlung und historischen Hintergrund.",
+     "Untersuche naturalistische Merkmale.",
+     "Deute die soziale Kritik.",
+     "Achtung: Naturalismus will Wirklichkeit möglichst genau abbilden."
+    ],
+    "answers": [
+     "1892.",
+     "Den schlesischen Weberaufstand von 1844.",
+     "Das Kollektiv der Weber.",
+     "Dialekt.",
+     "Der Fabrikant, der Hungerlöhne zahlt."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Brechts episches Theater",
+    "theory": "Bertolt Brecht entwickelte das epische Theater als Gegenmodell zum aristotelischen: Das Publikum soll nicht mitfühlen, sondern kritisch nachdenken. Mittel des Verfremdungseffekts: Songs, Erzähler, Spruchbänder, Rollenwechsel, Ansprache des Publikums, offene Schlüsse. Die Verhältnisse sollen als veränderbar erkannt werden.",
+    "sample": "In „Der gute Mensch von Sezuan“ (Uraufführung 1943) kann Shen Te nur überleben, indem sie sich als hartherziger Vetter Shui Ta verkleidet. Im Epilog heißt es: „Verehrtes Publikum, los, such dir selbst den Schluß! / Es muß ein guter da sein, muß, muß, muß!“",
+    "worked": "Der offene Schluss überträgt die Lösung dem Publikum: Die Gesellschaft muss verändert werden, damit man gut sein kann.",
+    "exercises": [
+     "Vergleiche aristotelisches und episches Theater.",
+     "Erkläre den Verfremdungseffekt an Beispielen.",
+     "Untersuche die Doppelrolle Shen Te/Shui Ta.",
+     "Deute den offenen Schluss.",
+     "Inszeniere eine Szene mit V-Effekten."
+    ],
+    "test": [
+     "Was will das epische Theater?",
+     "Was ist der Verfremdungseffekt?",
+     "Wer ist Shui Ta?",
+     "Warum ist der Schluss offen?",
+     "Nenne drei Mittel des epischen Theaters."
+    ],
+    "steps": [
+     "Kläre Brechts Absicht.",
+     "Untersuche die Verfremdungsmittel.",
+     "Deute den Zusammenhang mit der Gesellschaftskritik.",
+     "Achtung: Distanz bedeutet nicht Gefühllosigkeit, sondern kritisches Mitdenken."
+    ],
+    "answers": [
+     "Kritisches Nachdenken statt Einfühlung.",
+     "Mittel, die Distanz schaffen.",
+     "Die Verkleidung Shen Tes als harter Vetter.",
+     "Das Publikum soll die Lösung finden.",
+     "Songs, Erzähler, Spruchbänder."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Das Volksstück: Ödön von Horváth",
+    "theory": "Ödön von Horváth erneuerte das Volksstück: Seine Figuren aus dem Kleinbürgertum sprechen einen „Bildungsjargon“, mit dem sie ihre Hilflosigkeit verdecken. In „Kasimir und Karoline“ (1932) zerbricht eine Liebe auf dem Münchner Oktoberfest an Arbeitslosigkeit und sozialem Aufstiegswunsch.",
+    "sample": "Karoline sagt: „Man hat halt oft so eine Sehnsucht in sich – aber dann kehrt man zurück mit gebrochenen Flügeln.“",
+    "worked": "Der Satz ist floskelhaft und zugleich wahr; die Sprache verrät das Scheitern der Figuren an den Verhältnissen der Wirtschaftskrise.",
+    "exercises": [
+     "Untersuche den Bildungsjargon der Figuren.",
+     "Erkläre den Zusammenhang von Liebe und Wirtschaftskrise.",
+     "Vergleiche Horváth mit Brecht.",
+     "Analysiere eine Szene auf dem Oktoberfest.",
+     "Deute den Titel „Kasimir und Karoline“."
+    ],
+    "test": [
+     "Was ist Bildungsjargon?",
+     "Wann erschien „Kasimir und Karoline“?",
+     "Wo spielt das Stück?",
+     "Woran zerbricht die Liebe?",
+     "Was zeigt Karolines Satz?"
+    ],
+    "steps": [
+     "Kläre Figuren und Zeitumstände.",
+     "Untersuche die Sprache der Figuren.",
+     "Deute die soziale Kritik.",
+     "Achtung: Die Floskeln sind bewusst gestaltet."
+    ],
+    "answers": [
+     "Floskelhafte Sprache, die Hilflosigkeit verdeckt.",
+     "1932.",
+     "Auf dem Münchner Oktoberfest.",
+     "An Arbeitslosigkeit und Aufstiegswunsch.",
+     "Das Scheitern an den Verhältnissen."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Exil und innere Emigration",
+    "theory": "Nach 1933 gingen viele Autoren ins Exil (Thomas Mann, Brecht, Seghers, Else Lasker-Schüler). Andere blieben und zogen sich in eine „innere Emigration“ zurück (z. B. Erich Kästner, Werner Bergengruen): Sie veröffentlichten unpolitische oder verschlüsselte Texte. Nach 1945 stritten Thomas Mann und Frank Thiess über die moralische Bewertung beider Wege.",
+    "sample": "Kästner erlebte 1933 die Verbrennung seiner eigenen Bücher in Berlin als Augenzeuge.",
+    "worked": "Das Beispiel zeigt die Ambivalenz der inneren Emigration: Bleiben bedeutete Gefahr, Zensur und Kompromisse.",
+    "exercises": [
+     "Vergleiche Exil und innere Emigration.",
+     "Recherchiere das Schicksal eines Exilautors.",
+     "Erläutere den Streit zwischen Thomas Mann und Frank Thiess.",
+     "Untersuche einen verschlüsselten Text.",
+     "Erörtere die moralische Bewertung beider Wege."
+    ],
+    "test": [
+     "Was ist innere Emigration?",
+     "Nenne zwei Exilautoren.",
+     "Was erlebte Kästner 1933?",
+     "Worüber stritten Mann und Thiess?",
+     "Warum veröffentlichten Autoren verschlüsselte Texte?"
+    ],
+    "steps": [
+     "Kläre den historischen Rahmen.",
+     "Vergleiche Lebens- und Schreibbedingungen.",
+     "Beurteile differenziert.",
+     "Achtung: Pauschalurteile vermeiden – jede Biografie ist verschieden."
+    ],
+    "answers": [
+     "Rückzug ins Unpolitische trotz Verbleib in Deutschland.",
+     "Thomas Mann und Bertolt Brecht.",
+     "Die Verbrennung seiner Bücher.",
+     "Über die moralische Bewertung von Exil und Bleiben.",
+     "Wegen der Zensur."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Brecht: „Schlechte Zeit für Lyrik“",
+    "theory": "In Brechts Exilgedicht (1939) streiten sich im lyrischen Ich „die Begeisterung über den blühenden Apfelbaum / und das Entsetzen über die Reden des Anstreichers“ (gemeint ist Hitler). Nur das Zweite drängt es zum Schreibtisch. Das Gedicht reflektiert, dass schöne Naturlyrik in Zeiten der Diktatur nicht möglich ist.",
+    "sample": "Der reimlose, nüchterne Stil widerspricht bewusst der Tradition der schönen Lyrik.",
+    "worked": "Form und Inhalt stimmen überein: In „schlechter Zeit“ wird auch die Sprache karg und politisch.",
+    "exercises": [
+     "Untersuche Form und Sprache des Gedichts.",
+     "Erkläre die Bedeutung des „Anstreichers“.",
+     "Vergleiche mit Brechts „An die Nachgeborenen“.",
+     "Deute das Gedicht als Poetik des Exils.",
+     "Schreibe eine Interpretation."
+    ],
+    "test": [
+     "Wann entstand das Gedicht?",
+     "Wer ist mit dem Anstreicher gemeint?",
+     "Was streitet im lyrischen Ich?",
+     "Warum ist das Gedicht reimlos?",
+     "Was drängt das Ich zum Schreiben?"
+    ],
+    "steps": [
+     "Kläre den historischen Kontext.",
+     "Untersuche Gegensätze und Form.",
+     "Deute das Gedicht als Aussage über Lyrik.",
+     "Achtung: Das Gedicht ist selbst politische Lyrik."
+    ],
+    "answers": [
+     "1939.",
+     "Hitler.",
+     "Begeisterung über den Apfelbaum und Entsetzen über die Reden.",
+     "Es widerspricht der Tradition schöner Lyrik.",
+     "Das Entsetzen über die Reden des Anstreichers."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Poetischer Realismus: Fontanes „Effi Briest“",
+    "theory": "Theodor Fontanes Roman (1895) erzählt von der 17-jährigen Effi, die mit dem viel älteren Baron von Innstetten verheiratet wird. In Kessin vereinsamt sie und hat eine kurze Affäre mit Major Crampas. Jahre später findet Innstetten Briefe, tötet Crampas im Duell und verstößt Effi; sie stirbt jung. Ihr Vater sagt: „Das ist ein zu weites Feld.“",
+    "sample": "Innstetten gesteht, er empfinde keinen Hass, aber das „uns tyrannisierende Gesellschafts-Etwas“ verlange das Duell.",
+    "worked": "Der Roman kritisiert gesellschaftliche Konventionen, die Menschen gegen ihr Gefühl handeln lassen – typisch für den poetischen Realismus mit seiner indirekten Kritik.",
+    "exercises": [
+     "Untersuche Innstettens Begründung für das Duell.",
+     "Charakterisiere Effi.",
+     "Erkläre den Begriff poetischer Realismus.",
+     "Deute den Satz „Das ist ein zu weites Feld“.",
+     "Erörtere die Gesellschaftskritik des Romans."
+    ],
+    "test": [
+     "Wann erschien „Effi Briest“?",
+     "Wen heiratet Effi?",
+     "Mit wem hat sie eine Affäre?",
+     "Warum fordert Innstetten das Duell?",
+     "Was sagt Effis Vater?"
+    ],
+    "steps": [
+     "Kläre Handlung und Figuren.",
+     "Untersuche Gesellschaftsbild und Erzählweise.",
+     "Deute die Kritik im Epochenkontext.",
+     "Achtung: Fontane kritisiert indirekt, oft durch Gespräche."
+    ],
+    "answers": [
+     "1895.",
+     "Den Baron von Innstetten.",
+     "Mit Major Crampas.",
+     "Wegen des Gesellschafts-Etwas, nicht aus Hass.",
+     "Das ist ein zu weites Feld."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Naturalismus in der Prosa",
+    "theory": "Der Naturalismus (etwa 1880–1900) wollte Wirklichkeit wissenschaftlich genau darstellen. Arno Holz formulierte: „Kunst = Natur – x“ (x = Mittel und Handhabung). Typisch sind Sekundenstil (Zeitdeckung), Milieu- und Vererbungsdeterminismus, Dialekt und soziales Elend. Gerhart Hauptmanns „Bahnwärter Thiel“ (1888) zeigt einen Mann, der an seinen Lebensumständen zerbricht.",
+    "sample": "Sekundenstil: Das Ticken der Uhr, das Summen einer Fliege, ein Atemzug – jede Sekunde wird festgehalten.",
+    "worked": "Erzählzeit und erzählte Zeit fallen fast zusammen; die Wirklichkeit soll lückenlos abgebildet werden.",
+    "exercises": [
+     "Erkläre Holz’ Formel „Kunst = Natur – x“.",
+     "Untersuche den Sekundenstil in einem Auszug.",
+     "Erläutere den Begriff Determinismus.",
+     "Analysiere die Figur des Bahnwärters Thiel.",
+     "Vergleiche Realismus und Naturalismus."
+    ],
+    "test": [
+     "Was bedeutet „Kunst = Natur – x“?",
+     "Was ist Sekundenstil?",
+     "Was ist Determinismus?",
+     "Wann erschien „Bahnwärter Thiel“?",
+     "Wann war der Naturalismus?"
+    ],
+    "steps": [
+     "Kläre Programm und Merkmale der Epoche.",
+     "Untersuche einen typischen Text.",
+     "Grenze vom Realismus ab.",
+     "Achtung: Realismus verklärt, Naturalismus will ungeschönt zeigen."
+    ],
+    "answers": [
+     "Kunst ist Natur minus die Mittel ihrer Darstellung.",
+     "Zeitdeckendes Erzählen kleinster Details.",
+     "Der Mensch ist durch Milieu und Vererbung bestimmt.",
+     "1888.",
+     "Etwa 1880–1900."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Frauen- und Männerbilder in der Literatur",
+    "theory": "Literatur zeigt und hinterfragt Geschlechterrollen: von Gretchen und Emilia (bürgerliche Tugend) über Effi (gesellschaftlich eingeengt) bis zu modernen Figuren, die Rollen bewusst brechen. Wir untersuchen, wie Figuren handeln dürfen, welche Erwartungen an sie gerichtet sind und wie Texte diese Bilder bewerten.",
+    "sample": "Effi wird als „Naturkind“ beschrieben, das in die Rolle der Ehefrau gepresst wird; Innstetten handelt als Mann nach dem Ehrenkodex.",
+    "worked": "Beide Figuren sind Gefangene ihrer Rollen – der Roman zeigt, wie Geschlechterbilder Lebensentwürfe beschränken.",
+    "exercises": [
+     "Vergleiche Frauenfiguren aus drei Epochen.",
+     "Untersuche Männlichkeitsbilder in einem Drama.",
+     "Analysiere Rollenerwartungen an eine Figur.",
+     "Erörtere, ob ein Text Rollenbilder kritisiert oder bestätigt.",
+     "Schreibe einen Essay über Geschlechterrollen heute."
+    ],
+    "test": [
+     "Wie wird Effi beschrieben?",
+     "Nach welchem Kodex handelt Innstetten?",
+     "Was zeigt der Vergleich beider Figuren?",
+     "Nenne zwei Frauenfiguren aus dem 18. Jahrhundert.",
+     "Was untersucht man bei Geschlechterbildern?"
+    ],
+    "steps": [
+     "Bestimme die Rollenerwartungen an die Figuren.",
+     "Untersuche Handlungsspielräume.",
+     "Beurteile die Haltung des Textes.",
+     "Achtung: Historische Normen nicht mit heutigen gleichsetzen, aber kritisch prüfen."
+    ],
+    "answers": [
+     "Als Naturkind.",
+     "Nach dem Ehrenkodex.",
+     "Beide sind Gefangene ihrer Rollen.",
+     "Emilia Galotti und Gretchen.",
+     "Rollenerwartungen, Spielräume, Bewertung."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Geschlechterrollen in Gegenwartstexten",
+    "theory": "Gegenwartsliteratur und Medien verhandeln Geschlechterrollen vielfältig: Figuren brechen mit Klischees, Rollen werden als gesellschaftlich gemacht (Gender) reflektiert, Perspektiven bisher unsichtbarer Gruppen werden erzählt. Wir analysieren Darstellungsweisen und vergleichen sie mit historischen Texten.",
+    "sample": "In einer Erzählung übernimmt der Vater die Elternzeit und erlebt Unverständnis im Kollegenkreis.",
+    "worked": "Die Rollenumkehr macht Erwartungen sichtbar, die sonst selbstverständlich erscheinen.",
+    "exercises": [
+     "Untersuche Rollenbilder in einer Gegenwartserzählung.",
+     "Vergleiche eine historische und eine moderne Figur.",
+     "Erkläre den Unterschied zwischen sex und gender.",
+     "Analysiere Rollenbilder in Werbung oder Serien.",
+     "Diskutiert, wie Literatur Rollenbilder verändert."
+    ],
+    "test": [
+     "Was bedeutet gender?",
+     "Was zeigt die Rollenumkehr im Beispiel?",
+     "Wie verhandeln Gegenwartstexte Geschlechterrollen?",
+     "Warum vergleicht man mit historischen Texten?",
+     "Welche Perspektiven werden heute stärker erzählt?"
+    ],
+    "steps": [
+     "Beschreibe die dargestellten Rollen.",
+     "Untersuche, wie der Text sie bewertet.",
+     "Vergleiche mit früheren Darstellungen.",
+     "Achtung: Sachlich und respektvoll argumentieren."
+    ],
+    "answers": [
+     "Das soziale, kulturell geprägte Geschlecht.",
+     "Selbstverständliche Erwartungen werden sichtbar.",
+     "Durch Brechen von Klischees und Reflexion.",
+     "Um Wandel sichtbar zu machen.",
+     "Perspektiven bisher unsichtbarer Gruppen."
+    ]
+   }
+  }
+ }
+}

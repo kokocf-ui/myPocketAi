@@ -32,25 +32,127 @@ export const SUBJECT=(process.argv.find(a=>a.startsWith('--subject='))||'').slic
 if(!['literature','history','geography','computing','math','physics','chemistry','biology'].includes(SUBJECT))throw Error('unknown subject '+SUBJECT);
 // Years displayed by the History/Geography selector (index.js hgYearGroups):
 // in Romania History starts in grade 4.
-const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
- geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Germany (Hessen G9): Geschichte from grade 6 (Sek I 6-10), Oberstufe E/Q1-Q4 = 11-13.
+  'DE':{lower:['6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: histoire from CM1 (cycle 3, BO n° 31 2020), collège 6e-3e, lycée 2nde/1re (BO spécial n° 1 2019) and Terminale (BO spécial n° 8 2019), Licence Histoire L1-L3 (Sorbonne).
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Storia (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): History Y1-Y13.
+  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Spain: Historia y ciencias sociales in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
+  'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: géographie from CM1 (cycle 3), collège 6e-3e, lycée 2nde/1re/Terminale, Licence Géographie et aménagement L1-L3 (Sorbonne).
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Geografia (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Geography Y1-Y13.
+  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Spain: Ciencias sociales y geografía in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Computing (Informatics): RO from grade 5 (Informatică și TIC); high school has
  // two national tracks per year: mate-info intensive Informatics (9..12) and
  // TIC for the other profiles (tic-9..tic-12); university = Licență I–III.
- computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Germany (Hessen): Informatik is only a Wahlpflichtfach in Sek I, so the course starts in the Oberstufe E/Q1-Q4 = 11-13; Bachelor Informatik years 1..3.
+  'DE':{medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: SNT in 2nde, spécialité NSI in 1re/Terminale (BO spécial 2019), Licence Informatique L1-L3 (Sorbonne).
+  'FR':{medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Spain: Informática in ESO 1-4, Bachillerato 1-2, Universidad.
+  'ES':{lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Computing Y1-Y11 (Key Stages 1-4).
+  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11']},
+  // Italy: Tecnologia e informatica across all grades — DM 221/2025 (primo ciclo P1-P5, M1 dal 2026/27), DM 254/2012 (M2-M3), DM 211/2010 (licei S1-S5), Laurea in Informatica (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Mathematics: RO primary 1-4, high school 9-12 (mathematics-informatics;
  // 9-SCI keeps its own course), university Licență I-III (selector years
  // 1..3 are mapped to uni-ba-1..3 by math_national_packs.mjs). Gimnaziu 5-8
  // (lower) follow OMEN 3393/2017; the older RO5/RO678 course is only a fallback.
- math:{'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ math:{'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Germany (Hessen): Grundschule 1-4, Sek I 5-10, Oberstufe 11-13 (G9), Bachelor Mathematik years 1..3.
+  'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: cycle 2 CP-CE2 (BO 41/2024), cycle 3 CM1-6e (BO 16/2025), cycle 4 5e-3e, lycée 2nde/1re spé/Terminale spé, Licence L1-L3 (Sorbonne).
+  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Spain: Matemáticas in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Mathematics Y1-Y13.
+  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Italy: DM 221/2025 (prima P1 e M1 dal 2026/27), DM 254/2012 (P2-P5, M2-M3), DM 211/2010 (licei S1-S5),
+  // Laurea in Matematica (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Sciences (index.js scienceYearGroups): RO Biology primary = Științe ale
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
- physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']}},
- chemistry:{'RO':{lower:['7','8'],medium:['9','10','11','12']}},
- biology:{'RO':{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']}}};
+ physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
+  // Germany (Hessen G9): Physik Sek I 7-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Physik years 1..3.
+  'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: physique-chimie cycle 4 5e-3e (BO 31/2020), 2nde, 1re spé, Terminale spé (physique part); Licence Physique L1-L3 (Sorbonne).
+  'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Spain: Ciencias (física) in Primaria P1-P6, Ciencias naturales ESO 1-4, Física Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Physics from Year 7 (Key Stage 3) to Year 13.
+  'GB-ENG':{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Italy: Fisica within Scienze della natura M1-M3, separate Fisica in licei S1-S5 (DM 211/2010), Laurea in Fisica (Sapienza) anni 1..3.
+  'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ chemistry:{'RO':{lower:['7','8'],medium:['9','10','11','12']},
+  'DE':{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: physique-chimie cycle 4 5e-3e, 2nde, 1re spé, Terminale spé (chimie part); Licence Chimie L1-L3 (Sorbonne).
+  'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Spain: Ciencias (química) in Primaria P1-P6, Ciencias naturales ESO 1-4, Química Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Chemistry from Year 7 (Key Stage 3) to Year 13.
+  'GB-ENG':{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Italy: Chimica within Scienze della natura M1-M3, separate Chimica in licei S1-S5 (DM 211/2010), Laurea in Chimica (Sapienza) anni 1..3.
+  'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+ biology:{'RO':{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
+  'DE':{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: Sciences et technologie cycle 3 CM1/CM2/6e (BO 24/2026), SVT cycle 4 5e-3e, 2nde, 1re spé, Terminale spé; Licence Sciences de la vie L1-L3 (Sorbonne).
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Spain: Ciencias naturales in Primaria P1-P6, ESO 1-4, Biología Bachillerato 1-2, Universidad.
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Moldova (MECC curricula): primar 1-4, gimnaziu 5-9, liceu 10-12, Licență anni 1..3.
+  'MD':{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // England (National Curriculum for England): Biology from Year 7 (Key Stage 3) to Year 13.
+  'GB-ENG':{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  // Italy: Scienze della natura P1-P5, Scienze M1-M3, Biologia in licei S1-S5 (DM 211/2010), Laurea in Biologia (Sapienza) anni 1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
 const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
- 'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']}};
+ // France: Français is taught from CP to Première (Terminale has no Français; EAF in 1re).
+ 'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // Germany (Hessen G9 Deutsch 1-13; Bachelor Germanistik HF, Goethe-Universitaet Frankfurt, years 1..3).
+ 'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // Italy: Italiano P1-P5, M1-M3 (Indicazioni 2012/2025), licei S1-S5 (DM 211/2010), Laurea L-10 Lettere (Sapienza) years 1..3.
+ 'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
 const KNOWN=SUBJECT==='literature'?LITERATURE_KNOWN:SUBJECT_KNOWN[SUBJECT];
 export function displayedYears(country,stage){
  return KNOWN[country]?.[stage]||worldwideSchoolYears(country,stage,SUBJECT==='literature'?'literature':'history').map(x=>String(x.id));

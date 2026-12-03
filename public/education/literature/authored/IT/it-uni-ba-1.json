@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "41d6c2e511c3b1a6bbc970fad2bc94d8a2ed7a8371ec694fcc86f5a864932bdf",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33531",
+ "sourceTitle": "Sapienza Università di Roma, corso di laurea in Lettere moderne (classe L-10), primo anno: Istituzioni di storia della lingua italiana, Linguistica generale, Letteratura italiana I (metodi, filologia, metrica), Propedeutica al latino universitario",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lettere moderne · Laurea triennale, anno 1",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Istituzioni di storia della lingua italiana",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l01",
+    "eu-year-it-advanced-uni-ba-1-l02",
+    "eu-year-it-advanced-uni-ba-1-l03",
+    "eu-year-it-advanced-uni-ba-1-l04",
+    "eu-year-it-advanced-uni-ba-1-l05",
+    "eu-year-it-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Linguistica generale",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l07",
+    "eu-year-it-advanced-uni-ba-1-l08",
+    "eu-year-it-advanced-uni-ba-1-l09",
+    "eu-year-it-advanced-uni-ba-1-l10",
+    "eu-year-it-advanced-uni-ba-1-l11",
+    "eu-year-it-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Letteratura italiana I: metodi e strumenti",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l13",
+    "eu-year-it-advanced-uni-ba-1-l14",
+    "eu-year-it-advanced-uni-ba-1-l15",
+    "eu-year-it-advanced-uni-ba-1-l16",
+    "eu-year-it-advanced-uni-ba-1-l17",
+    "eu-year-it-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Propedeutica al latino universitario",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l19",
+    "eu-year-it-advanced-uni-ba-1-l20",
+    "eu-year-it-advanced-uni-ba-1-l21",
+    "eu-year-it-advanced-uni-ba-1-l22",
+    "eu-year-it-advanced-uni-ba-1-l23",
+    "eu-year-it-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-1-l01": {
+   "it": {
+    "title": "Dal latino classico al latino volgare",
+    "theory": "Il latino parlato (volgare) differiva da quello scritto: perdeva le quantità vocaliche, sincopava le vocali atone, semplificava i casi. Una fonte preziosa è l’Appendix Probi, lista tardoantica di correzioni scolastiche che, condannando le forme «errate», documenta la pronuncia reale.",
+    "sample": "Appendix Probi: «speculum non speclum», «oculus non oclus», «auris non oricla», «calida non calda».",
+    "worked": "Le forme condannate (oclus, oricla, calda) mostrano la sincope e i diminutivi del parlato: proprio da esse derivano «occhio», «orecchia», «calda».",
+    "exercises": [
+     "Che cos’è il latino volgare?",
+     "Che cos’è l’Appendix Probi?",
+     "Spiega il passaggio «oculus» → «oclus» → «occhio».",
+     "Che cos’è la sincope?",
+     "Perché le fonti «normative» documentano il parlato?"
+    ],
+    "test": [
+     "Quale forma condanna l’Appendix Probi al posto di «oculus»?",
+     "Da quale forma deriva «orecchia»?",
+     "Che cosa si perde nel passaggio al latino parlato oltre ai casi?",
+     "Quale fenomeno elimina la vocale atona interna?",
+     "Da quale forma deriva l’italiano «calda»?"
+    ],
+    "steps": [
+     "Confronta forma corretta e forma condannata.",
+     "Individua il fenomeno fonetico.",
+     "Collega la forma volgare all’esito italiano."
+    ],
+    "answers": [
+     "oclus",
+     "oricla",
+     "le quantità vocaliche",
+     "la sincope",
+     "calda"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l02": {
+   "it": {
+    "title": "I primi documenti del volgare italiano",
+    "theory": "Tra i primi testi con tratti volgari vi sono l’Indovinello veronese (fine VIII-inizio IX secolo), ancora in bilico tra latino e volgare; i Placiti campani (960-963), prime testimonianze consapevoli del volgare in un atto giuridico; l’iscrizione della basilica di San Clemente a Roma (fine XI secolo), con battute volgari in un affresco.",
+    "sample": "Indovinello veronese: «Se pareba boves, alba pratalia araba / et albo versorio teneba, et negro semen seminaba».",
+    "worked": "I buoi sono le dita, i prati bianchi la pergamena, l’aratro bianco la penna d’oca, il seme nero l’inchiostro: l’indovinello descrive la scrittura.",
+    "exercises": [
+     "Che cosa descrive l’Indovinello veronese?",
+     "Perché i Placiti campani sono importanti?",
+     "Che cosa contiene l’iscrizione di San Clemente?",
+     "Quali tratti volgari presenta l’Indovinello?",
+     "Distingui documento consapevole e tratti volgari involontari."
+    ],
+    "test": [
+     "A che cosa corrispondono i buoi dell’Indovinello?",
+     "Che cosa rappresenta il seme nero?",
+     "In quale città si trova la basilica di San Clemente?",
+     "In quali anni furono redatti i Placiti campani?",
+     "Che cosa rappresentano i prati bianchi?"
+    ],
+    "steps": [
+     "Prima: Leggi il documento.",
+     "Individua tratti latini e volgari.",
+     "Interpreta il contenuto."
+    ],
+    "answers": [
+     "alle dita",
+     "l’inchiostro",
+     "a Roma",
+     "tra il 960 e il 963",
+     "la pergamena"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l03": {
+   "it": {
+    "title": "Il fiorentino del Trecento: tratti distintivi",
+    "theory": "Il fiorentino, base dell’italiano, presenta tratti caratteristici: il dittongamento di e e o brevi toniche in sillaba libera (pedem → piede, bonum → buono); l’anafonesi, cioè la chiusura di e e o toniche davanti a nasale velare o a nessi palatali (lingua, non lengua; famiglia, non fameglia); la chiusura di e protonica in i (decembre → dicembre).",
+    "sample": "Confronto: fiorentino «lingua», «vinco», «famiglia»; senese e altri toscani antichi «lengua», «venco», «fameglia».",
+    "worked": "L’anafonesi distingue il fiorentino dagli altri volgari toscani: la sua presenza nell’italiano dimostra la base fiorentina della lingua.",
+    "exercises": [
+     "Che cos’è il dittongamento toscano?",
+     "Che cos’è l’anafonesi?",
+     "Perché «piede» ha il dittongo e «pede» no?",
+     "Spiega la chiusura della e protonica.",
+     "Perché questi tratti dimostrano la base fiorentina dell’italiano?"
+    ],
+    "test": [
+     "Come diventa «bonum» in fiorentino?",
+     "Quale forma è fiorentina tra «lingua» e «lengua»?",
+     "Quale fenomeno spiega «famiglia»?",
+     "Come diventa «decembre» in fiorentino?",
+     "In quale tipo di sillaba avviene il dittongamento toscano?"
+    ],
+    "steps": [
+     "Parti dalla base latina.",
+     "Applica le regole fonetiche.",
+     "Confronta con le varietà non fiorentine."
+    ],
+    "answers": [
+     "buono",
+     "lingua",
+     "l’anafonesi",
+     "dicembre",
+     "in sillaba libera"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l04": {
+   "it": {
+    "title": "La norma: Bembo e la Crusca",
+    "theory": "Nel Cinquecento le «Prose della volgar lingua» di Bembo fissano il modello del fiorentino trecentesco. L’Accademia della Crusca, fondata a Firenze nel 1582-1583, pubblica nel 1612 il primo «Vocabolario degli Accademici della Crusca», basato sugli autori del Trecento: è il primo grande vocabolario di una lingua moderna europea.",
+    "sample": "Lo stemma della Crusca è un frullone, il setaccio che separa la farina dalla crusca, con il motto petrarchesco «Il più bel fior ne coglie».",
+    "worked": "L’immagine esprime il compito dell’Accademia: selezionare le parole «buone» dalle «cattive», secondo un ideale purista.",
+    "exercises": [
+     "Che cosa propose Bembo?",
+     "Quando e dove nacque l’Accademia della Crusca?",
+     "Su quali autori si basava il Vocabolario del 1612?",
+     "Spiega il simbolo del frullone.",
+     "Che cos’è il purismo linguistico?"
+    ],
+    "test": [
+     "In quale anno uscì il primo Vocabolario della Crusca?",
+     "Qual è il motto della Crusca?",
+     "Che cosa separa il frullone?",
+     "In quale città ha sede la Crusca?",
+     "Da quale poeta è tratto il motto della Crusca?"
+    ],
+    "steps": [
+     "Ricostruisci la storia della norma.",
+     "Individua i criteri di selezione.",
+     "Valuta il ruolo delle istituzioni."
+    ],
+    "answers": [
+     "1612",
+     "Il più bel fior ne coglie",
+     "la farina dalla crusca",
+     "a Firenze",
+     "da Petrarca"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l05": {
+   "it": {
+    "title": "L’italiano dopo l’Unità: Manzoni, Ascoli, De Mauro",
+    "theory": "Dopo l’Unità Manzoni, nella relazione «Dell’unità della lingua e dei mezzi di diffonderla» (1868), propone il fiorentino colto parlato da diffondere con la scuola e un vocabolario. Graziadio Isaia Ascoli, nel «Proemio» all’Archivio glottologico italiano (1873), obietta che una lingua comune nasce dalla diffusione della cultura, non da un’imposizione. Tullio De Mauro ha stimato che nel 1861 gli italofoni fossero circa il 2,5%.",
+    "sample": "Fattori di italianizzazione dopo il 1861 secondo De Mauro: scuola, servizio militare, burocrazia, emigrazione interna, stampa e poi radio e televisione.",
+    "worked": "La lingua comune si è diffusa soprattutto per cause sociali (mobilità, istituzioni, media), dando in parte ragione ad Ascoli.",
+    "exercises": [
+     "Che cosa proponeva Manzoni nel 1868?",
+     "Quale obiezione mosse Ascoli?",
+     "Che percentuale di italofoni stimò De Mauro?",
+     "Quali fattori diffusero l’italiano?",
+     "Chi aveva ragione tra Manzoni e Ascoli?"
+    ],
+    "test": [
+     "In quale anno uscì la relazione di Manzoni?",
+     "In quale anno uscì il Proemio di Ascoli?",
+     "Come si intitola l’opera di De Mauro sulla storia linguistica postunitaria?",
+     "Quale mezzo, oltre alla scuola, proponeva Manzoni?",
+     "In quale rivista uscì il Proemio di Ascoli?"
+    ],
+    "steps": [
+     "Confronta le posizioni.",
+     "Analizza i dati sociolinguistici.",
+     "Valuta le cause della diffusione dell’italiano."
+    ],
+    "answers": [
+     "1868",
+     "1873",
+     "Storia linguistica dell’Italia unita",
+     "un vocabolario",
+     "l’Archivio glottologico italiano"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l06": {
+   "it": {
+    "title": "L’italiano contemporaneo: il neostandard",
+    "theory": "Francesco Sabatini (1985) ha descritto l’«italiano dell’uso medio», Gaetano Berruto (1987) il «neostandard»: tratti un tempo considerati popolari o colloquiali sono ormai accettati anche nello scritto non formale. Tra questi: lui, lei, loro come soggetti; gli per «a loro»; che polivalente; dislocazioni a sinistra e a destra; frase scissa.",
+    "sample": "«Il libro l’ho già letto» (dislocazione a sinistra); «È Marco che ha telefonato» (frase scissa); «Gli ho detto di venire» riferito a più persone.",
+    "worked": "Queste strutture servono a mettere in rilievo il tema o il fuoco della frase: sono tipiche del parlato ma ormai diffuse nello standard medio.",
+    "exercises": [
+     "Che cos’è il neostandard?",
+     "Che cos’è la dislocazione a sinistra?",
+     "Che cos’è la frase scissa?",
+     "Che cos’è il «che» polivalente?",
+     "Perché questi tratti entrano nello standard?"
+    ],
+    "test": [
+     "Chi ha descritto l’«italiano dell’uso medio»?",
+     "Chi ha introdotto il termine «neostandard»?",
+     "Che struttura è «Il libro l’ho già letto»?",
+     "Che struttura è «È Marco che ha telefonato»?",
+     "In quale anno Berruto descrisse il neostandard?"
+    ],
+    "steps": [
+     "Individua la struttura.",
+     "Poi: Classificala con attenzione tutto il lavoro.",
+     "Valuta il registro d’uso."
+    ],
+    "answers": [
+     "Francesco Sabatini",
+     "Gaetano Berruto",
+     "dislocazione a sinistra",
+     "frase scissa",
+     "1987"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l07": {
+   "it": {
+    "title": "Saussure e il segno linguistico",
+    "theory": "Il «Corso di linguistica generale» di Ferdinand de Saussure (1916, postumo) fonda la linguistica moderna. Il segno linguistico unisce un significante (immagine acustica) e un significato (concetto) in modo arbitrario. Saussure distingue langue (sistema sociale) e parole (atto individuale), sincronia e diacronia.",
+    "sample": "Il concetto «albero» è espresso da significanti diversi: albero, arbre, tree, Baum.",
+    "worked": "Non c’è un legame naturale tra suono e concetto: la varietà dei significanti nelle lingue dimostra l’arbitrarietà del segno.",
+    "exercises": [
+     "Che cosa sono significante e significato?",
+     "Che cosa significa arbitrarietà del segno?",
+     "Distingui langue e parole.",
+     "Distingui sincronia e diacronia.",
+     "Perché le onomatopee non smentiscono l’arbitrarietà?"
+    ],
+    "test": [
+     "In quale anno fu pubblicato il «Corso»?",
+     "Come si chiama l’immagine acustica del segno?",
+     "Come si chiama il concetto del segno?",
+     "Come si chiama il sistema sociale della lingua per Saussure?",
+     "Come si chiama lo studio della lingua in un momento dato?"
+    ],
+    "steps": [
+     "Definisci i concetti chiave.",
+     "Poi: Applicali a esempi.",
+     "Discuti le implicazioni teoriche."
+    ],
+    "answers": [
+     "1916",
+     "significante",
+     "significato",
+     "langue",
+     "sincronia"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l08": {
+   "it": {
+    "title": "Fonetica e fonologia",
+    "theory": "La fonetica studia i suoni concreti (foni) e la loro articolazione; la fonologia studia i fonemi, unità minime distintive di una lingua. Due parole che differiscono per un solo fonema formano una coppia minima. I foni che non distinguono significato sono allofoni di uno stesso fonema. Per la trascrizione si usa l’alfabeto fonetico internazionale (IPA).",
+    "sample": "Coppia minima: pala / bala, caro / carro. In «anche» la n si pronuncia velare [ŋ] davanti a [k]: [ˈaŋke].",
+    "worked": "/p/ e /b/, come /r/ e /rr/, sono fonemi distinti; [n] e [ŋ] in italiano sono allofoni di /n/ perché non distinguono parole.",
+    "exercises": [
+     "Che differenza c’è tra fonetica e fonologia?",
+     "Che cos’è una coppia minima?",
+     "Che cos’è un allofono?",
+     "Trova una coppia minima con /t/ e /d/.",
+     "Trascrivi in IPA la parola «casa»."
+    ],
+    "test": [
+     "Che cosa dimostra la coppia «pala / bala»?",
+     "Come si pronuncia la n di «anche»?",
+     "Come si chiama l’unità minima distintiva?",
+     "Quale alfabeto si usa per trascrivere i suoni?",
+     "Che rapporto c’è tra [n] e [ŋ] in italiano?"
+    ],
+    "steps": [
+     "Prima: Osserva le parole.",
+     "Cerca le opposizioni distintive.",
+     "Classifica fonemi e allofoni."
+    ],
+    "answers": [
+     "che /p/ e /b/ sono fonemi distinti",
+     "velare [ŋ]",
+     "il fonema",
+     "l’IPA",
+     "sono allofoni di /n/"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l09": {
+   "it": {
+    "title": "Morfologia",
+    "theory": "La morfologia studia la struttura delle parole. Il morfema è la più piccola unità dotata di significato: lessicale (radice) o grammaticale (desinenze, affissi). La flessione produce forme della stessa parola (gatto, gatti); la derivazione crea parole nuove con prefissi e suffissi; la composizione unisce parole (capostazione).",
+    "sample": "«in-cred-ibil-e»: prefisso negativo in-, radice cred-, suffisso -ibil- (che si può), desinenza -e.",
+    "worked": "Scomponendo la parola si individuano i morfemi e il loro contributo al significato: «che non si può credere».",
+    "exercises": [
+     "Che cos’è un morfema?",
+     "Distingui flessione e derivazione.",
+     "Scomponi «riscrittura».",
+     "Che cos’è la composizione?",
+     "Che cosa sono i morfemi grammaticali?"
+    ],
+    "test": [
+     "Qual è la radice di «incredibile»?",
+     "Che funzione ha il prefisso «in-»?",
+     "Che processo produce «gatti» da «gatto»?",
+     "Che processo produce «capostazione»?",
+     "Che cosa significa il suffisso «-ibil-»?"
+    ],
+    "steps": [
+     "Prima: Scomponi la parola.",
+     "Identifica i morfemi.",
+     "Spiega i processi di formazione."
+    ],
+    "answers": [
+     "cred-",
+     "negativo",
+     "la flessione",
+     "la composizione",
+     "che si può"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l10": {
+   "it": {
+    "title": "Sintassi e valenza verbale",
+    "theory": "La sintassi studia l’organizzazione delle parole in costituenti e frasi. I costituenti si individuano con prove di sostituzione, spostamento e coordinazione. Secondo la grammatica della valenza (Lucien Tesnière, 1959) il verbo richiede un numero di argomenti: zerovalente (piove), monovalente (dormire), bivalente (mangiare qualcosa), trivalente (dare qualcosa a qualcuno).",
+    "sample": "«Luca dà un libro a Marta»: verbo trivalente con soggetto (Luca), oggetto (un libro) e complemento indiretto (a Marta).",
+    "worked": "Senza uno degli argomenti la frase è incompleta: i tre argomenti sono richiesti dal verbo, a differenza dei circostanziali facoltativi.",
+    "exercises": [
+     "Che cos’è un costituente?",
+     "Che cos’è la valenza verbale?",
+     "Classifica «piovere».",
+     "Classifica «telefonare».",
+     "Distingui argomenti e circostanziali."
+    ],
+    "test": [
+     "Quanti argomenti ha «dare»?",
+     "Chi ha elaborato la grammatica della valenza?",
+     "In quale anno uscì l’opera di Tesnière?",
+     "Che valenza ha «dormire»?",
+     "Che valenza ha «piove»?"
+    ],
+    "steps": [
+     "Prima: Individua il verbo.",
+     "Conta gli argomenti richiesti.",
+     "Distingui argomenti e circostanziali."
+    ],
+    "answers": [
+     "tre",
+     "Lucien Tesnière",
+     "1959",
+     "monovalente",
+     "zerovalente"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l11": {
+   "it": {
+    "title": "Semantica e pragmatica",
+    "theory": "La semantica studia il significato; la pragmatica l’uso della lingua nel contesto. John L. Austin (1962) mostra che parlare è agire: ogni atto linguistico ha una dimensione locutiva (dire), illocutiva (l’intenzione) e perlocutiva (l’effetto). Paul Grice (1975) formula il principio di cooperazione e le massime di quantità, qualità, relazione e modo.",
+    "sample": "«Fa freddo qui» detto vicino a una finestra aperta: atto locutivo (informazione), illocutivo (richiesta di chiuderla), perlocutivo (l’altro chiude la finestra).",
+    "worked": "Il significato inteso supera quello letterale: l’ascoltatore ricava la richiesta per implicatura, grazie al contesto e al principio di cooperazione.",
+    "exercises": [
+     "Che cos’è un atto linguistico?",
+     "Distingui atto illocutivo e perlocutivo.",
+     "Che cosa sono le massime di Grice?",
+     "Che cos’è un’implicatura?",
+     "Trova un esempio di violazione della massima di quantità."
+    ],
+    "test": [
+     "Chi ha elaborato la teoria degli atti linguistici?",
+     "In quale anno Grice formulò il principio di cooperazione?",
+     "Che cosa chiede implicitamente «Fa freddo qui»?",
+     "Quale dimensione dell’atto riguarda l’effetto?",
+     "Quante sono le massime di Grice?"
+    ],
+    "steps": [
+     "Analizza l’enunciato.",
+     "Distingui le dimensioni dell’atto.",
+     "Ricostruisci il significato implicito."
+    ],
+    "answers": [
+     "John L. Austin",
+     "1975",
+     "di chiudere la finestra",
+     "perlocutiva",
+     "quattro"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l12": {
+   "it": {
+    "title": "Famiglie linguistiche e tipologia",
+    "theory": "L’italiano appartiene alla famiglia indoeuropea, ramo romanzo (o neolatino), come francese, spagnolo, portoghese, romeno. La tipologia classifica le lingue per struttura: isolanti (cinese), agglutinanti (turco, ungherese), flessive (latino, italiano); per ordine dei costituenti: SVO (italiano, inglese), SOV (giapponese, turco), VSO (irlandese).",
+    "sample": "Turco «ev-ler-im-de» = «nelle mie case»: ev (casa) + ler (plurale) + im (mio) + de (in).",
+    "worked": "Ogni morfema ha un solo significato ed è chiaramente separabile: è il tipo agglutinante, diverso dalle desinenze flessive dell’italiano che uniscono più significati.",
+    "exercises": [
+     "A quale famiglia appartiene l’italiano?",
+     "Quali sono le lingue romanze?",
+     "Distingui lingue isolanti, agglutinanti e flessive.",
+     "Che ordine dei costituenti ha l’italiano?",
+     "Analizza la parola turca dell’esempio."
+    ],
+    "test": [
+     "Quale ordine dei costituenti ha il giapponese?",
+     "Che tipo morfologico è il turco?",
+     "Che tipo morfologico è il cinese?",
+     "Che cosa significa il morfema turco «ler»?",
+     "A quale ramo dell’indoeuropeo appartiene il romeno?"
+    ],
+    "steps": [
+     "Classifica la lingua.",
+     "Analizza la struttura delle parole.",
+     "Confronta con l’italiano."
+    ],
+    "answers": [
+     "SOV",
+     "agglutinante",
+     "isolante",
+     "plurale",
+     "al ramo romanzo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l13": {
+   "it": {
+    "title": "Strumenti dello studio letterario",
+    "theory": "Lo studio universitario della letteratura richiede strumenti precisi: edizioni critiche (testo ricostruito con apparato), commenti (note storiche, linguistiche, interpretative), repertori bibliografici, storie letterarie, dizionari storici (Grande dizionario della lingua italiana del Battaglia) e banche dati testuali.",
+    "sample": "Per citare un sonetto di Petrarca si indica il numero nel Canzoniere e l’edizione: Petrarca, Canzoniere, 35, a cura di M. Santagata, Milano, Mondadori.",
+    "worked": "La citazione precisa (testo, numero, curatore, editore) permette di verificare il testo e riconosce il lavoro filologico del curatore.",
+    "exercises": [
+     "Che cos’è un’edizione critica?",
+     "A che cosa serve un commento?",
+     "Che cos’è il Grande dizionario della lingua italiana?",
+     "Scrivi la citazione bibliografica di un libro.",
+     "Perché è importante citare l’edizione?"
+    ],
+    "test": [
+     "Chi è il curatore dell’edizione del Canzoniere citata?",
+     "Come si chiama il grande dizionario storico dell’italiano?",
+     "Che cosa contiene l’apparato di un’edizione critica?",
+     "Quale numero ha «Solo et pensoso» nel Canzoniere?",
+     "Che cosa offre un commento oltre al testo?"
+    ],
+    "steps": [
+     "Scegli l’edizione corretta.",
+     "Consulta commento e dizionari.",
+     "Cita in modo preciso."
+    ],
+    "answers": [
+     "Marco Santagata",
+     "il Battaglia",
+     "le varianti e le scelte del curatore",
+     "35",
+     "note storiche, linguistiche, interpretative"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l14": {
+   "it": {
+    "title": "La filologia: tradizione e metodo",
+    "theory": "La filologia ricostruisce il testo originale a partire dai testimoni (manoscritti, stampe). Il metodo detto di Lachmann prevede la recensio (raccolta e confronto dei testimoni), la costruzione dello stemma codicum attraverso gli errori comuni (congiuntivi e separativi) e l’emendatio. Tra due varianti si preferisce spesso la lectio difficilior.",
+    "sample": "Se due manoscritti hanno lo stesso errore evidente, derivano probabilmente da un antenato comune perduto: l’errore congiuntivo li raggruppa.",
+    "worked": "Gli errori comuni rivelano le parentele tra i testimoni e permettono di disegnare l’albero genealogico (stemma) della tradizione.",
+    "exercises": [
+     "Che cos’è un testimone?",
+     "Che cos’è lo stemma codicum?",
+     "Distingui errore congiuntivo e separativo.",
+     "Che cos’è la lectio difficilior?",
+     "Quali sono le fasi del metodo di Lachmann?"
+    ],
+    "test": [
+     "Come si chiama la raccolta dei testimoni?",
+     "Come si chiama la correzione del testo?",
+     "Che cosa indica un errore comune a due manoscritti?",
+     "Come si chiama l’albero genealogico dei testimoni?",
+     "Quale variante si preferisce spesso tra due?"
+    ],
+    "steps": [
+     "Raccogli e confronta i testimoni.",
+     "Individua gli errori significativi.",
+     "Ricostruisci lo stemma e il testo."
+    ],
+    "answers": [
+     "recensio",
+     "emendatio",
+     "un antenato comune",
+     "stemma codicum",
+     "la lectio difficilior"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l15": {
+   "it": {
+    "title": "La tradizione dei testi: Dante, Petrarca, Boccaccio",
+    "theory": "Della Commedia non esiste l’autografo: il testo critico si basa su centinaia di manoscritti; l’edizione di Giorgio Petrocchi (1966-67) ricostruisce la Commedia «secondo l’antica vulgata». Del Canzoniere si conserva il codice Vaticano latino 3195, in parte autografo. Del Decameron esiste l’autografo Hamilton 90, conservato a Berlino.",
+    "sample": "Il codice Vaticano latino 3196, detto «codice degli abbozzi», conserva le correzioni di Petrarca con note sul lavoro di revisione.",
+    "worked": "Gli autografi e le carte di lavoro permettono di studiare la genesi dei testi: è il campo della filologia d’autore o critica delle varianti.",
+    "exercises": [
+     "Perché il testo della Commedia è difficile da ricostruire?",
+     "Che cos’è l’edizione Petrocchi?",
+     "Che cos’è il codice Vaticano latino 3195?",
+     "Che cos’è la filologia d’autore?",
+     "Dove si conserva l’autografo del Decameron?"
+    ],
+    "test": [
+     "Chi curò l’edizione critica della Commedia del 1966-67?",
+     "Come si chiama l’autografo del Decameron?",
+     "Quale codice è detto «degli abbozzi»?",
+     "Esiste l’autografo della Commedia?",
+     "In quale città si trova l’Hamilton 90?"
+    ],
+    "steps": [
+     "Individua i testimoni principali.",
+     "Valuta la presenza di autografi.",
+     "Collega la tradizione al metodo filologico."
+    ],
+    "answers": [
+     "Giorgio Petrocchi",
+     "Hamilton 90",
+     "il Vaticano latino 3196",
+     "no",
+     "a Berlino"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l16": {
+   "it": {
+    "title": "Metrica: la canzone",
+    "theory": "La canzone è la forma lirica più alta della tradizione italiana. È formata da stanze uguali per schema; ogni stanza si divide in fronte (spesso due piedi) e sirma (o due volte), collegate dalla chiave. Si chiude con un congedo più breve. Dante ne teorizza la struttura nel De vulgari eloquentia.",
+    "sample": "«Chiare, fresche et dolci acque» (Rvf 126): stanze di 13 versi, fronte di due piedi (abC abC), chiave e sirma; congedo finale di 3 versi.",
+    "worked": "La struttura regolare delle stanze unisce endecasillabi e settenari: la canzone combina rigore formale e varietà ritmica.",
+    "exercises": [
+     "Da quali parti è formata una stanza di canzone?",
+     "Che cos’è il congedo?",
+     "Che cos’è la chiave?",
+     "Dove Dante teorizza la canzone?",
+     "Analizza lo schema di una stanza di canzone."
+    ],
+    "test": [
+     "Quanti versi ha la stanza di «Chiare, fresche et dolci acque»?",
+     "Come si chiama la prima parte della stanza?",
+     "Come si chiama la seconda parte della stanza?",
+     "Come si chiama la parte finale breve della canzone?",
+     "Quali versi combina la canzone petrarchesca?"
+    ],
+    "steps": [
+     "Segna lo schema delle rime.",
+     "Individua fronte, chiave e sirma.",
+     "Descrivi la struttura."
+    ],
+    "answers": [
+     "13",
+     "fronte",
+     "sirma",
+     "congedo",
+     "endecasillabi e settenari"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l17": {
+   "it": {
+    "title": "Metrica: ballata e sestina",
+    "theory": "La ballata, forma legata alla danza, ha una ripresa (ritornello iniziale) e stanze formate da mutazioni e volta, che riprende la rima della ripresa. La sestina, inventata dal trovatore Arnaut Daniel, ha sei stanze di sei versi con le stesse sei parole-rima, che ruotano secondo la retrogradatio cruciata, più un congedo di tre versi.",
+    "sample": "Dante, sestina «Al poco giorno e al gran cerchio d’ombra»: parole-rima ombra, colli, erba, verde, petra, donna.",
+    "worked": "La ripetizione ossessiva delle stesse parole-rima, in ordine sempre diverso, esprime la fissità del desiderio amoroso.",
+    "exercises": [
+     "Che cos’è la ripresa della ballata?",
+     "Chi inventò la sestina?",
+     "Che cos’è la retrogradatio cruciata?",
+     "Quante stanze ha una sestina?",
+     "Perché la sestina esprime ossessione?"
+    ],
+    "test": [
+     "Quante parole-rima ha la sestina?",
+     "Quali sono le parole-rima della sestina di Dante?",
+     "Quanti versi ha il congedo della sestina?",
+     "A quale attività era legata la ballata?",
+     "Come si chiama il ritornello della ballata?"
+    ],
+    "steps": [
+     "Individua la forma metrica.",
+     "Segna parole-rima e schema.",
+     "Interpreta la funzione della forma."
+    ],
+    "answers": [
+     "sei",
+     "ombra, colli, erba, verde, petra, donna",
+     "tre",
+     "alla danza",
+     "ripresa"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l18": {
+   "it": {
+    "title": "Retorica e analisi del testo letterario",
+    "theory": "L’analisi universitaria del testo integra più livelli: metrico, fonico, lessicale, sintattico, retorico, tematico e intertestuale. La retorica classica distingue inventio, dispositio, elocutio, memoria, actio. L’intertestualità studia i rapporti tra testi (citazioni, allusioni, riscritture).",
+    "sample": "Petrarca, «Erano i capei d’oro a l’aura sparsi» riprende Virgilio (Venere, Eneide I: «dederatque comam diffundere ventis»).",
+    "worked": "L’allusione intertestuale arricchisce il significato: Laura appare come una dea, con i capelli sciolti al vento come Venere.",
+    "exercises": [
+     "Quali sono le parti della retorica classica?",
+     "Che cos’è l’intertestualità?",
+     "Trova un’allusione intertestuale in un testo noto.",
+     "Analizza su più livelli un sonetto.",
+     "Che differenza c’è tra citazione e allusione?"
+    ],
+    "test": [
+     "Quale parte della retorica riguarda lo stile?",
+     "Quale parte riguarda l’ordine degli argomenti?",
+     "Quale testo classico riprende il sonetto di Petrarca?",
+     "A quale dea è paragonata Laura?",
+     "Quale parte della retorica riguarda la ricerca degli argomenti?"
+    ],
+    "steps": [
+     "Analizza il testo su più livelli.",
+     "Individua fonti e allusioni.",
+     "Interpreta il significato complessivo."
+    ],
+    "answers": [
+     "elocutio",
+     "dispositio",
+     "l’Eneide",
+     "Venere",
+     "inventio"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l19": {
+   "it": {
+    "title": "Pronuncia, quantità e accento latino",
+    "theory": "Il latino ha vocali lunghe e brevi: la quantità distingue parole (mălum «male», mālum «mela»). Esistono la pronuncia ecclesiastica (in Italia tradizionale) e la pronuncia restituta, ricostruita sull’uso classico (Cicero letto «Kikero»). L’accento cade sulla penultima sillaba se lunga, altrimenti sulla terzultima (legge della penultima).",
+    "sample": "«amīcus» → accento su mi (penultima lunga): amícus. «domĭnus» → penultima breve: dóminus.",
+    "worked": "La legge della penultima permette di accentare correttamente le parole latine se si conosce la quantità della penultima sillaba.",
+    "exercises": [
+     "Che cos’è la quantità vocalica?",
+     "Distingui pronuncia ecclesiastica e restituta.",
+     "Enuncia la legge della penultima.",
+     "Accenta «templum».",
+     "Accenta «fabula»."
+    ],
+    "test": [
+     "Dove cade l’accento di «amicus»?",
+     "Dove cade l’accento di «dominus»?",
+     "Che cosa significa «mālum» con a lunga?",
+     "Come si legge «Cicero» nella pronuncia restituta?",
+     "Da che cosa dipende l’accento latino?"
+    ],
+    "steps": [
+     "Individua la penultima sillaba.",
+     "Verifica la quantità.",
+     "Applica la legge della penultima."
+    ],
+    "answers": [
+     "sulla penultima (amícus)",
+     "sulla terzultima (dóminus)",
+     "mela",
+     "Kikero",
+     "dalla quantità della penultima sillaba"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l20": {
+   "it": {
+    "title": "Le cinque declinazioni e i casi",
+    "theory": "Il latino ha sei casi (nominativo, genitivo, dativo, accusativo, vocativo, ablativo) che indicano la funzione logica, e cinque declinazioni, riconoscibili dalla desinenza del genitivo singolare: -ae (rosa), -i (lupus), -is (rex), -us (manus), -ei (dies).",
+    "sample": "«Puella rosam nautae dat»: puella (nom., soggetto), rosam (acc., oggetto), nautae (dat., termine), dat (verbo).",
+    "worked": "Le desinenze indicano la funzione: l’ordine delle parole è più libero dell’italiano perché i casi esprimono i rapporti sintattici.",
+    "exercises": [
+     "Quali sono i sei casi latini?",
+     "Come si riconosce la declinazione?",
+     "Declina «rosa» al singolare.",
+     "Traduci «Lupus agnum videt».",
+     "Perché l’ordine delle parole latino è libero?"
+    ],
+    "test": [
+     "In quale caso è «puella» nella frase?",
+     "In quale caso è «rosam»?",
+     "In quale caso è «nautae»?",
+     "Qual è il genitivo singolare della terza declinazione?",
+     "Quante declinazioni ha il latino?"
+    ],
+    "steps": [
+     "Individua le desinenze.",
+     "Riconosci casi e funzioni.",
+     "Traduci rispettando la sintassi."
+    ],
+    "answers": [
+     "nominativo",
+     "accusativo",
+     "dativo",
+     "-is",
+     "cinque"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l21": {
+   "it": {
+    "title": "Il verbo latino",
+    "theory": "Il verbo latino ha quattro coniugazioni, riconoscibili dall’infinito presente: -āre (laudare), -ēre (monere), -ĕre (legere), -īre (audire). Il paradigma riporta le forme fondamentali: prima persona del presente, perfetto, supino e infinito (laudo, laudas, laudavi, laudatum, laudare). Dai temi derivano tutti i tempi.",
+    "sample": "«legi» è il perfetto di «lego»: tema del perfetto leg- con allungamento vocalico (lēgi) e desinenza -i.",
+    "worked": "Conoscere il paradigma è indispensabile: il perfetto e il supino hanno spesso temi irregolari che non si possono dedurre dal presente.",
+    "exercises": [
+     "Quali sono le quattro coniugazioni?",
+     "Che cos’è il paradigma?",
+     "Scrivi il paradigma di «moneo».",
+     "Coniuga il presente di «laudo».",
+     "Perché il paradigma va memorizzato?"
+    ],
+    "test": [
+     "A quale coniugazione appartiene «audire»?",
+     "Qual è il perfetto di «lego»?",
+     "Qual è il supino di «laudo»?",
+     "Qual è l’infinito di «moneo»?",
+     "A quale coniugazione appartiene «legere»?"
+    ],
+    "steps": [
+     "Individua l’infinito.",
+     "Riconosci la coniugazione.",
+     "Applica il paradigma."
+    ],
+    "answers": [
+     "alla quarta",
+     "legi",
+     "laudatum",
+     "monere",
+     "alla terza"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l22": {
+   "it": {
+    "title": "Sintassi: ablativo assoluto e accusativo con infinito",
+    "theory": "L’ablativo assoluto è una costruzione participiale con nome e participio in ablativo, sintatticamente indipendente: esprime tempo, causa o concessione. L’accusativo con infinito (proposizione infinitiva) dipende da verbi di dire, pensare, sapere: il soggetto va in accusativo e il verbo all’infinito.",
+    "sample": "«Caesare duce, milites vicerunt» = «Sotto la guida di Cesare (essendo Cesare comandante), i soldati vinsero». «Dico te errare» = «Dico che tu sbagli».",
+    "worked": "Nel primo caso l’ablativo assoluto è nominale (senza participio espresso); nel secondo l’infinitiva traduce una completiva introdotta da «che».",
+    "exercises": [
+     "Che cos’è l’ablativo assoluto?",
+     "Traduci «Urbe capta, hostes fugerunt».",
+     "Che cos’è l’accusativo con infinito?",
+     "Traduci «Scio terram rotundam esse».",
+     "Quali verbi reggono l’infinitiva?"
+    ],
+    "test": [
+     "Come si traduce «Caesare duce»?",
+     "Come si traduce «Dico te errare»?",
+     "In quale caso va il soggetto dell’infinitiva?",
+     "In quale caso sono nome e participio dell’ablativo assoluto?",
+     "Che cosa esprime spesso l’ablativo assoluto?"
+    ],
+    "steps": [
+     "Individua la costruzione.",
+     "Analizza casi e modi.",
+     "Traduci in italiano corretto."
+    ],
+    "answers": [
+     "sotto la guida di Cesare",
+     "dico che tu sbagli",
+     "in accusativo",
+     "in ablativo",
+     "tempo, causa o concessione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l23": {
+   "it": {
+    "title": "Dal latino all’italiano: parole popolari e parole dotte",
+    "theory": "Le parole italiane di origine latina sono popolari, se trasmesse oralmente e trasformate dall’evoluzione fonetica, o dotte (latinismi), se riprese dai testi scritti in epoche successive. Talvolta dalla stessa base latina derivano due parole diverse: gli allotropi.",
+    "sample": "Allotropi: vitium → vezzo (popolare) / vizio (dotto); plebem → pieve / plebe; causa → cosa / causa.",
+    "worked": "La forma popolare ha subito trasformazioni fonetiche e spesso un cambio di significato; la forma dotta conserva l’aspetto e il senso latino.",
+    "exercises": [
+     "Che cos’è una parola dotta?",
+     "Che cosa sono gli allotropi?",
+     "Spiega la coppia «vezzo / vizio».",
+     "Trova un allotropo di «solidum».",
+     "Perché la forma dotta resta vicina al latino?"
+    ],
+    "test": [
+     "Qual è l’allotropo popolare di «vizio»?",
+     "Qual è l’allotropo popolare di «plebe»?",
+     "Da quale parola latina derivano «cosa» e «causa»?",
+     "Come si chiama una parola ripresa dai testi scritti?",
+     "Come si chiamano due parole derivate dalla stessa base?"
+    ],
+    "steps": [
+     "Parti dalla base latina.",
+     "Distingui evoluzione popolare e recupero dotto.",
+     "Confronta forma e significato."
+    ],
+    "answers": [
+     "vezzo",
+     "pieve",
+     "causa",
+     "parola dotta o latinismo",
+     "allotropi"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l24": {
+   "it": {
+    "title": "Tradurre un testo latino: Cesare",
+    "theory": "Tradurre richiede di analizzare il periodo: individuare il verbo principale, le subordinate, i casi; poi rendere il senso in un italiano corretto e scorrevole, senza tradurre parola per parola. Il «De bello Gallico» di Cesare, prosa chiara e ordinata, è un testo ideale per esercitarsi.",
+    "sample": "«Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur».",
+    "worked": "La Gallia, nel suo complesso, è divisa in tre parti: una è abitata dai Belgi, un’altra dagli Aquitani, la terza da quelli che nella loro lingua si chiamano Celti, nella nostra Galli.",
+    "exercises": [
+     "Analizza la frase iniziale del De bello Gallico.",
+     "Traduci «quarum unam incolunt Belgae».",
+     "Che funzione ha «quarum»?",
+     "Quali popoli abitano la Gallia secondo Cesare?",
+     "Perché la traduzione letterale non basta?"
+    ],
+    "test": [
+     "In quante parti è divisa la Gallia?",
+     "Chi abita una delle tre parti oltre ad Aquitani e Celti?",
+     "Come si chiamano i Celti nella lingua dei Romani?",
+     "Chi è l’autore del De bello Gallico?",
+     "Che caso è «nostra» nella frase?"
+    ],
+    "steps": [
+     "Individua verbi e proposizioni.",
+     "Analizza casi e concordanze.",
+     "Traduci in italiano scorrevole."
+    ],
+    "answers": [
+     "in tre",
+     "i Belgi",
+     "Galli",
+     "Giulio Cesare",
+     "ablativo"
+    ]
+   }
+  }
+ }
+}

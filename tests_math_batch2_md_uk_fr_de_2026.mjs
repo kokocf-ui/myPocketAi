@@ -60,6 +60,11 @@ for (const country of BATCH2_MATH_COUNTRIES) {
   for (const stage of ['beginner', 'lower', 'medium', 'advanced']) {
     const years = mathCountryStudyYears({ country, stage, years: educationCountrySchoolYears(country, stage).years });
     assert.ok(years.length >= 3, `${country} ${stage} must expose school years`);
+    // Germany university: Bachelor Mathematik years 1..3 open the authored national
+    // packs (public/education/math/authored/DE/de-uni-ba-N.json, tests_math_national_packs.mjs).
+    if (country === 'DE' && stage === 'advanced') { assert.equal(years.length, 3); continue; }
+    // France university: Licence de mathématiques L1..L3 open the authored national packs (FR/fr-uni-ba-N.json).
+    if (country === 'FR' && stage === 'advanced') { assert.equal(years.length, 3); continue; }
     for (const y of years) {
       const grade = String(y.id);
       const profile = mathCountryGradeAreas({ country, stage, grade, years });
@@ -80,7 +85,9 @@ for (const country of BATCH2_MATH_COUNTRIES) {
     }
   }
 }
-assert.ok(slots >= 229, `Expected >=229 verified slots, got ${slots}`);
+// 229 before DE university moved to the authored Bachelor packs (12 generic slots),
+// 217 before FR university moved to the authored Licence packs (12 generic slots).
+assert.ok(slots >= 205, `Expected >=205 verified slots, got ${slots}`);
 
 // 3. Plan uses each concept once per country (no copy-paste between years).
 for (const [country, stages] of Object.entries(BATCH2_MATH_PLAN)) {

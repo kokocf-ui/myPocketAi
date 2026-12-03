@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "80565d5f07e4b72138f46d36d609442c2423fdfd99c40e2ee87440bb0c4117ed",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_mathematik_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Sekundarstufe I – Gymnasium (Bildungsstandards und Inhaltsfelder, Doppeljahrgangsstufe 9/10): Zahl und Operation (Potenzen, Logarithmus), Funktionaler Zusammenhang (Potenzfunktionen, exponentielles Wachstum, trigonometrische Funktionen), Raum und Form (Trigonometrie im rechtwinkligen und allgemeinen Dreieck), Daten und Zufall (mehrstufige Zufallsexperimente, Vierfeldertafel, bedingte Wahrscheinlichkeit); KMK-Bildungsstandards Mathematik MSA (2022). Klasse 10 (G9) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Potenzen und Potenzfunktionen",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04"
+   ]
+  },
+  {
+   "title": "Exponentialfunktionen und Wachstum",
+   "keys": [
+    "eu-year-de-lower-10-l05",
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09",
+    "eu-year-de-lower-10-l10"
+   ]
+  },
+  {
+   "title": "Trigonometrie im rechtwinkligen Dreieck",
+   "keys": [
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13",
+    "eu-year-de-lower-10-l14"
+   ]
+  },
+  {
+   "title": "Trigonometrie im allgemeinen Dreieck",
+   "keys": [
+    "eu-year-de-lower-10-l15",
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18"
+   ]
+  },
+  {
+   "title": "Trigonometrische Funktionen",
+   "keys": [
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20",
+    "eu-year-de-lower-10-l21"
+   ]
+  },
+  {
+   "title": "Daten und Zufall",
+   "keys": [
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24",
+    "eu-year-de-lower-10-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Potenzgesetze",
+    "theory": "Für Potenzen mit gleicher Basis gilt: aᵐ · aⁿ = aᵐ⁺ⁿ, aᵐ : aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐ·ⁿ. Für gleiche Exponenten: aⁿ · bⁿ = (ab)ⁿ und aⁿ : bⁿ = (a/b)ⁿ. Außerdem a⁰ = 1 und a⁻ⁿ = 1/aⁿ (a ≠ 0).",
+    "sample": "Vereinfache (2x³)² · x⁻⁴.",
+    "worked": "(2x³)² = 4x⁶. Dann 4x⁶ · x⁻⁴ = 4x⁶⁻⁴ = 4x². Die Exponenten werden bei gleicher Basis addiert.",
+    "exercises": [
+     "Vereinfache a⁵ · a³ : a⁴.",
+     "Vereinfache (3y²)³.",
+     "Berechne 2⁵ · 5⁵ geschickt.",
+     "Schreibe ohne negative Exponenten: 4x⁻³.",
+     "Vereinfache (x²y)³ : (xy²)."
+    ],
+    "test": [
+     "Was ist 2³ · 2⁴ als Potenz?",
+     "Was ist (5²)³ als Potenz?",
+     "Was ist 7⁰?",
+     "Was ist 3⁻²?",
+     "Was ist 10⁶ : 10⁴?"
+    ],
+    "steps": [
+     "Prüfe, ob gleiche Basen oder gleiche Exponenten vorliegen.",
+     "Bei gleicher Basis: Exponenten addieren oder subtrahieren.",
+     "Bei Potenzen von Potenzen: Exponenten multiplizieren.",
+     "Schreibe negative Exponenten als Bruch."
+    ],
+    "answers": [
+     "2⁷",
+     "5⁶",
+     "1",
+     "1/9",
+     "100"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Wurzeln als Potenzen",
+    "theory": "Die n-te Wurzel ⁿ√a (a ≥ 0) ist die nicht-negative Zahl, deren n-te Potenz a ergibt: ³√8 = 2. Wurzeln lassen sich als Potenzen mit Bruchexponenten schreiben: ⁿ√a = a^(1/n) und ⁿ√(aᵐ) = a^(m/n). Dann gelten die Potenzgesetze auch für Wurzeln.",
+    "sample": "Berechne die Potenz 8^(2/3) ohne Taschenrechner.",
+    "worked": "8^(2/3) = (³√8)² = 2² = 4. Man kann erst die Wurzel ziehen und dann quadrieren, das ist meist einfacher.",
+    "exercises": [
+     "Berechne ³√27, ⁴√16 und ⁵√32.",
+     "Schreibe als Potenz: √x, ³√x², 1/√x.",
+     "Berechne 16^(3/4).",
+     "Vereinfache √x · ³√x.",
+     "Löse x³ = 125."
+    ],
+    "test": [
+     "Was ist ³√64?",
+     "Wie schreibt man √a als Potenz?",
+     "Was ist 27^(1/3)?",
+     "Was ist 4^(3/2)?",
+     "Welche Lösung hat x⁴ = 81 (x > 0)?"
+    ],
+    "steps": [
+     "Schreibe die Wurzel als Potenz mit Bruchexponent.",
+     "Der Nenner des Bruchs ist der Wurzelexponent.",
+     "Der Zähler ist die Potenz unter der Wurzel.",
+     "Wende die Potenzgesetze an und vereinfache."
+    ],
+    "answers": [
+     "4",
+     "a^(1/2)",
+     "3",
+     "8",
+     "x = 3"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Potenzfunktionen",
+    "theory": "Funktionen f(x) = xⁿ heißen Potenzfunktionen. Für gerade n > 0 sind die Graphen symmetrisch zur y-Achse und verlaufen durch (−1 | 1), (0 | 0), (1 | 1). Für ungerade n sind sie punktsymmetrisch zum Ursprung und verlaufen durch (−1 | −1). Für negative n (z. B. x⁻¹ = 1/x) entstehen Hyperbeln.",
+    "sample": "Vergleiche f(x) = x² und g(x) = x³ an den Stellen x = −2 und x = 2.",
+    "worked": "f(−2) = 4 = f(2): achsensymmetrisch. g(−2) = −8, g(2) = 8: punktsymmetrisch. Beide gehen durch (0 | 0) und (1 | 1).",
+    "exercises": [
+     "Zeichne die Graphen von x², x³ und x⁴ für −1,5 ≤ x ≤ 1,5.",
+     "Bestimme Symmetrie von f(x) = x⁵ und g(x) = x⁶.",
+     "Zeichne den Graphen von f(x) = 1/x.",
+     "Für welche x gilt x³ > x²?",
+     "Beschreibe das Verhalten von f(x) = x⁻² für große x."
+    ],
+    "test": [
+     "Ist der Graph von x⁴ symmetrisch zur y-Achse?",
+     "Durch welchen Punkt gehen alle Potenzfunktionen mit n > 0 außer (1 | 1)?",
+     "Welchen Wert hat x³ bei x = −1?",
+     "Wie heißt der Graph von f(x) = 1/x?",
+     "Ist x⁷ punktsymmetrisch zum Ursprung?"
+    ],
+    "steps": [
+     "Prüfe, ob der Exponent gerade oder ungerade ist.",
+     "Gerade: Symmetrie zur y-Achse; ungerade: zum Ursprung.",
+     "Berechne Werte für x = −1, 0, 1, 2.",
+     "Zeichne und beschreibe den Verlauf."
+    ],
+    "answers": [
+     "Ja",
+     "(0 | 0)",
+     "−1",
+     "Hyperbel",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Potenzgleichungen lösen",
+    "theory": "Gleichungen der Form xⁿ = a löst man durch Wurzelziehen. Bei geradem n und a > 0 gibt es zwei Lösungen ±ⁿ√a, bei a < 0 keine. Bei ungeradem n gibt es genau eine Lösung, auch für negative a: x³ = −8 hat die Lösung x = −2.",
+    "sample": "Ein Würfel hat 343 cm³ Volumen. Wie lang ist eine Kante?",
+    "worked": "a³ = 343, also a = ³√343 = 7 cm, denn 7 · 7 · 7 = 343. Weil der Exponent ungerade ist, gibt es nur diese eine Lösung.",
+    "exercises": [
+     "Löse x⁴ = 625.",
+     "Löse x³ = −64.",
+     "Löse 2x⁵ = 64.",
+     "Löse x⁶ = −1.",
+     "Eine Kugel hat 1 000 cm³ Volumen. Berechne den Radius mit V = 4/3 π r³."
+    ],
+    "test": [
+     "Welche Lösungen hat x⁴ = 16?",
+     "Welche Lösung hat x³ = 27?",
+     "Wie viele Lösungen hat x² = −9?",
+     "Welche Lösung hat x⁵ = −1?",
+     "Wie lang ist die Kante eines Würfels mit 8 cm³ Volumen?"
+    ],
+    "steps": [
+     "Bringe die Gleichung auf die Form xⁿ = a.",
+     "Prüfe, ob n gerade oder ungerade ist.",
+     "Ziehe die n-te Wurzel und beachte bei geradem n das ±.",
+     "Prüfe die Lösungen durch Einsetzen."
+    ],
+    "answers": [
+     "x = 2 und x = −2",
+     "x = 3",
+     "keine",
+     "x = −1",
+     "2 cm"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Lineares und exponentielles Wachstum",
+    "theory": "Beim linearen Wachstum kommt pro Zeitschritt immer derselbe Betrag d hinzu: f(x) = a + d · x. Beim exponentiellen Wachstum wird pro Zeitschritt mit demselben Faktor b multipliziert: f(x) = a · bˣ. b > 1 bedeutet Zunahme, 0 < b < 1 Abnahme. Bei p % Zunahme ist b = 1 + p/100.",
+    "sample": "Eine Bakterienkultur mit 500 Bakterien verdoppelt sich jede Stunde.",
+    "worked": "f(x) = 500 · 2ˣ. Nach 3 Stunden: 500 · 8 = 4 000, nach 10 Stunden: 500 · 1 024 = 512 000. Lineares Wachstum mit +500 pro Stunde ergäbe nach 10 Stunden nur 5 500.",
+    "exercises": [
+     "Prüfe, ob linear oder exponentiell: 3, 6, 12, 24 und 3, 6, 9, 12.",
+     "Ein Kapital von 2 000 € wächst jährlich um 3 %. Funktionsgleichung?",
+     "Ein Medikament wird pro Stunde um 20 % abgebaut. Wachstumsfaktor?",
+     "Zeichne f(x) = 2ˣ und g(x) = 0,5ˣ.",
+     "Eine Stadt wächst jährlich um 1,5 %. Wie viele Einwohner hat sie in 10 Jahren, wenn heute 80 000?"
+    ],
+    "test": [
+     "Wie groß ist der Wachstumsfaktor bei 5 % Zunahme?",
+     "Wie groß ist der Faktor bei 10 % Abnahme?",
+     "Was ist f(3) für f(x) = 100 · 2ˣ?",
+     "Welche Folge ist exponentiell: 2, 4, 6, 8 oder 2, 4, 8, 16?",
+     "Wie heißt der Startwert in f(x) = a · bˣ?"
+    ],
+    "steps": [
+     "Prüfe Differenzen aufeinanderfolgender Werte (gleich: linear).",
+     "Prüfe Quotienten (gleich: exponentiell).",
+     "Bestimme Startwert a und Faktor b.",
+     "Stelle f(x) = a · bˣ auf und berechne Werte."
+    ],
+    "answers": [
+     "1,05",
+     "0,9",
+     "800",
+     "2, 4, 8, 16",
+     "a"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Exponentialfunktionen und ihre Graphen",
+    "theory": "Die Funktion f(x) = bˣ (b > 0, b ≠ 1) heißt Exponentialfunktion. Ihr Graph geht durch (0 | 1), liegt immer oberhalb der x-Achse und nähert sich ihr auf einer Seite an (Asymptote y = 0). Für b > 1 steigt der Graph, für 0 < b < 1 fällt er. Bei f(x) = a · bˣ ist a der y-Achsenabschnitt.",
+    "sample": "Untersuche die Funktion f(x) = 3 · 1,5ˣ.",
+    "worked": "f(0) = 3, f(1) = 4,5, f(2) = 6,75, f(−1) = 2. Der Graph steigt immer schneller und nähert sich links der x-Achse, ohne sie zu erreichen.",
+    "exercises": [
+     "Zeichne f(x) = 3ˣ und g(x) = (1/3)ˣ. Was fällt auf?",
+     "Bestimme a und b, wenn der Graph durch (0 | 2) und (1 | 6) geht.",
+     "Hat f(x) = 2ˣ eine Nullstelle?",
+     "Ordne Graphen den Funktionen 1,2ˣ, 2ˣ und 0,8ˣ zu.",
+     "Bestimme f(x) = a · bˣ durch (0 | 5) und (2 | 20)."
+    ],
+    "test": [
+     "Durch welchen Punkt geht der Graph von f(x) = bˣ immer?",
+     "Steigt oder fällt f(x) = 0,7ˣ?",
+     "Welche Asymptote hat f(x) = 2ˣ?",
+     "Was ist f(−1) für f(x) = 2ˣ?",
+     "Was ist der y-Achsenabschnitt von f(x) = 4 · 3ˣ?"
+    ],
+    "steps": [
+     "Lies den Startwert a bei x = 0 ab.",
+     "Bestimme b als Quotient f(1) : f(0).",
+     "Lege eine Wertetabelle mit negativen und positiven x an.",
+     "Zeichne die Kurve und markiere die Asymptote."
+    ],
+    "answers": [
+     "(0 | 1)",
+     "Sie fällt.",
+     "y = 0",
+     "1/2",
+     "4"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Zinseszins und Halbwertszeit",
+    "theory": "Werden Zinsen mitverzinst, wächst ein Kapital exponentiell: Kₙ = K₀ · (1 + p/100)ⁿ (Zinseszinsformel). Bei exponentieller Abnahme ist die Halbwertszeit die Zeit, nach der nur noch die Hälfte vorhanden ist; die Verdopplungszeit entsprechend beim Wachstum.",
+    "sample": "5 000 € werden 8 Jahre zu 2,5 % angelegt.",
+    "worked": "K₈ = 5 000 · 1,025⁸ ≈ 5 000 · 1,2184 ≈ 6 092 €. Ohne Zinseszins wären es nur 5 000 + 8 · 125 = 6 000 €.",
+    "exercises": [
+     "Berechne das Kapital nach 10 Jahren: 3 000 € zu 4 %.",
+     "Ein radioaktiver Stoff hat 8 Tage Halbwertszeit. Wie viel bleibt von 200 g nach 24 Tagen?",
+     "Nach wie vielen Jahren verdoppelt sich ein Kapital bei 7 % ungefähr (Probieren)?",
+     "Ein Auto verliert jährlich 15 % an Wert. Wert nach 5 Jahren bei 30 000 €?",
+     "Vergleiche: 1 % über 50 Jahre oder 5 % über 10 Jahre."
+    ],
+    "test": [
+     "Wie lautet die Zinseszinsformel?",
+     "Wie viel Prozent bleiben nach zwei Halbwertszeiten?",
+     "Wie viel sind 1 000 € nach 2 Jahren bei 10 % Zinseszins?",
+     "Wie viel bleibt von 80 g nach drei Halbwertszeiten?",
+     "Wie viel Prozent bleiben nach einer Halbwertszeit?"
+    ],
+    "steps": [
+     "Bestimme Startwert, Prozentsatz und Anzahl der Zeitschritte.",
+     "Bilde den Faktor 1 + p/100 bzw. 1 − p/100.",
+     "Potenziere den Faktor mit der Anzahl der Schritte.",
+     "Multipliziere mit dem Startwert und runde sinnvoll."
+    ],
+    "answers": [
+     "Kₙ = K₀ · (1 + p/100)ⁿ",
+     "25 %",
+     "1 210 €",
+     "10 g",
+     "50 %"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Logarithmus",
+    "theory": "Der Logarithmus beantwortet die Frage: Mit welcher Zahl muss man b potenzieren, um a zu erhalten? log_b(a) = x bedeutet bˣ = a. Beispiel: log₂(8) = 3, weil 2³ = 8. Exponentialgleichungen wie 2ˣ = 20 löst man so: x = log₂(20) = lg 20 : lg 2 ≈ 4,32.",
+    "sample": "Nach wie vielen Jahren verdoppelt sich ein Kapital bei 3 % Zinsen?",
+    "worked": "1,03ˣ = 2, also x = log₁,₀₃(2) = lg 2 : lg 1,03 ≈ 23,4. Nach etwa 23,4 Jahren hat sich das Kapital verdoppelt.",
+    "exercises": [
+     "Berechne log₃(81), log₁₀(1000), log₂(1/4).",
+     "Löse 5ˣ = 125.",
+     "Löse 1,04ˣ = 1,5 mit dem Taschenrechner.",
+     "Nach welcher Zeit sind von 100 g bei 12 % Abnahme pro Jahr nur noch 25 g übrig?",
+     "Erkläre, warum log_b(1) = 0 gilt."
+    ],
+    "test": [
+     "Was ist log₂(16)?",
+     "Was ist log₁₀(100)?",
+     "Was ist log₅(1)?",
+     "Welche Lösung hat 3ˣ = 9?",
+     "Was ist log₂(1/2)?"
+    ],
+    "steps": [
+     "Schreibe die Gleichung in der Form bˣ = a.",
+     "Frage: b hoch wie viel ergibt a?",
+     "Bei krummen Werten: x = lg a : lg b.",
+     "Prüfe durch Einsetzen."
+    ],
+    "answers": [
+     "4",
+     "2",
+     "0",
+     "x = 2",
+     "−1"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Wachstumsmodelle aus Daten bestimmen",
+    "theory": "Aus zwei Messwerten bestimmt man ein exponentielles Modell f(x) = a · bˣ: a ist der Wert bei x = 0, b ergibt sich aus dem Quotienten. Liegen die Werte n Schritte auseinander, gilt b = ⁿ√(Quotient). Ob ein Modell passt, prüft man an weiteren Daten.",
+    "sample": "Eine Population hatte 2020 genau 1 200 Tiere, 2024 waren es 1 750.",
+    "worked": "x = 0 für 2020, a = 1 200. Nach 4 Jahren: 1 200 · b⁴ = 1 750, b⁴ ≈ 1,458, b ≈ 1,099. Also etwa 9,9 % Wachstum pro Jahr: f(x) = 1 200 · 1,099ˣ.",
+    "exercises": [
+     "Ein Kapital wuchs in 5 Jahren von 4 000 € auf 4 600 €. Jährlicher Zinssatz?",
+     "Ein Teich ist zu 10 % mit Algen bedeckt, nach 3 Wochen zu 27 %. Wöchentlicher Faktor?",
+     "Bestimme a und b aus f(1) = 6 und f(3) = 54.",
+     "Prüfe, ob die Daten 50, 60, 72, 86,4 exponentiell sind.",
+     "Prognostiziere mit dem Modell aus dem Beispiel die Tierzahl für 2030 und beurteile die Prognose."
+    ],
+    "test": [
+     "Wie groß ist b, wenn sich ein Wert in einem Schritt von 20 auf 30 ändert?",
+     "Wie groß ist b, wenn sich ein Wert in zwei Schritten vervierfacht?",
+     "Welcher Prozentsatz gehört zu b = 1,12?",
+     "Was ist a, wenn f(0) = 250?",
+     "Welche Abnahme in Prozent gehört zu b = 0,85?"
+    ],
+    "steps": [
+     "Lege fest, welcher Zeitpunkt x = 0 ist.",
+     "Lies den Startwert a ab.",
+     "Berechne den Quotienten und ziehe die passende Wurzel für b.",
+     "Prüfe das Modell mit weiteren Daten und beurteile Grenzen."
+    ],
+    "answers": [
+     "1,5",
+     "2",
+     "12 %",
+     "250",
+     "15 %"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Funktionstypen vergleichen",
+    "theory": "Lineare, quadratische und exponentielle Funktionen wachsen unterschiedlich: Linear kommt pro Schritt dasselbe hinzu, quadratisch wachsen die Zuwächse gleichmäßig, exponentiell wächst der Wert um denselben Faktor. Auf lange Sicht übertrifft jede exponentielle Zunahme (b > 1) jede lineare und quadratische Funktion.",
+    "sample": "Vergleiche f(x) = 10x, g(x) = x² und h(x) = 2ˣ.",
+    "worked": "Bei x = 5: 50, 25, 32. Bei x = 10: 100, 100, 1 024. Bei x = 20: 200, 400, 1 048 576. Die Exponentialfunktion überholt ab etwa x = 10 alle anderen.",
+    "exercises": [
+     "Erstelle eine Tabelle für f(x) = 3x + 2, g(x) = x² und h(x) = 1,5ˣ von 0 bis 10.",
+     "Ab welchem x ist 2ˣ größer als x²?",
+     "Ordne Datenreihen einem Funktionstyp zu: 5, 8, 11, 14 / 1, 4, 9, 16 / 2, 6, 18, 54.",
+     "Welches Angebot ist besser: 100 € pro Tag oder 1 Cent am ersten Tag und täglich verdoppelt (30 Tage)?",
+     "Erkläre an einem Beispiel, warum exponentielles Wachstum unterschätzt wird."
+    ],
+    "test": [
+     "Welcher Typ hat konstante Differenzen?",
+     "Welcher Typ hat konstante Quotienten?",
+     "Welcher Typ hat gleichmäßig wachsende Differenzen?",
+     "Welche Funktion ist bei x = 10 größer: x² oder 2ˣ?",
+     "Welcher Typ ist 2, 6, 18, 54?"
+    ],
+    "steps": [
+     "Berechne die Differenzen aufeinanderfolgender Werte.",
+     "Berechne die Differenzen der Differenzen.",
+     "Berechne die Quotienten aufeinanderfolgender Werte.",
+     "Ordne zu: konstante Differenz linear, konstante zweite Differenz quadratisch, konstanter Quotient exponentiell."
+    ],
+    "answers": [
+     "linear",
+     "exponentiell",
+     "quadratisch",
+     "2ˣ",
+     "exponentiell"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Sinus, Kosinus und Tangens",
+    "theory": "Im rechtwinkligen Dreieck heißen die Seiten bezogen auf einen spitzen Winkel α: Gegenkathete, Ankathete und Hypotenuse. Es gilt: sin α = Gegenkathete : Hypotenuse, cos α = Ankathete : Hypotenuse, tan α = Gegenkathete : Ankathete. Die Werte hängen nur vom Winkel ab.",
+    "sample": "In einem rechtwinkligen Dreieck ist α = 30° und die Hypotenuse 10 cm lang.",
+    "worked": "Gegenkathete = 10 · sin 30° = 10 · 0,5 = 5 cm. Ankathete = 10 · cos 30° ≈ 10 · 0,866 = 8,66 cm.",
+    "exercises": [
+     "Benenne Gegenkathete, Ankathete und Hypotenuse zu α in einer Skizze.",
+     "Berechne sin α, cos α und tan α für a = 3, b = 4, c = 5 (γ = 90°).",
+     "Berechne die Gegenkathete für α = 40° und c = 12 cm.",
+     "Berechne die Ankathete für α = 55° und c = 8 cm.",
+     "Zeige an einem Beispiel: sin² α + cos² α = 1."
+    ],
+    "test": [
+     "Wie lautet die Definition von sin α?",
+     "Wie lautet die Definition von tan α?",
+     "Was ist sin 30°?",
+     "Was ist cos 60°?",
+     "Was ist tan 45°?"
+    ],
+    "steps": [
+     "Markiere den Winkel α und den rechten Winkel.",
+     "Bestimme die Hypotenuse (gegenüber dem rechten Winkel).",
+     "Gegenkathete liegt α gegenüber, Ankathete liegt an α.",
+     "Wähle die Funktion, die gegebene und gesuchte Seite verbindet."
+    ],
+    "answers": [
+     "Gegenkathete : Hypotenuse",
+     "Gegenkathete : Ankathete",
+     "0,5",
+     "0,5",
+     "1"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Winkel berechnen",
+    "theory": "Sind zwei Seiten bekannt, berechnet man den Winkel mit der Umkehrfunktion (sin⁻¹, cos⁻¹, tan⁻¹ auf dem Taschenrechner). Beispiel: tan α = 0,75 ergibt α = tan⁻¹(0,75) ≈ 36,9°. Der Taschenrechner muss auf Grad (DEG) stehen.",
+    "sample": "Eine Rampe steigt auf 6 m Länge um 0,5 m an. Wie groß ist der Steigungswinkel?",
+    "worked": "Gegenkathete 0,5 m, Ankathete 6 m (waagerecht): tan α = 0,5 : 6 ≈ 0,0833, α ≈ 4,8°.",
+    "exercises": [
+     "Berechne α, wenn sin α = 0,6.",
+     "Berechne α für Gegenkathete 7 cm und Hypotenuse 10 cm.",
+     "Eine Leiter (4 m) reicht 3,6 m hoch. Welchen Winkel bildet sie mit dem Boden?",
+     "Eine Straße hat 8 % Steigung. Steigungswinkel?",
+     "Berechne alle Winkel eines rechtwinkligen Dreiecks mit den Katheten 5 cm und 12 cm."
+    ],
+    "test": [
+     "Welcher Winkel hat sin α = 0,5?",
+     "Welcher Winkel hat tan α = 1?",
+     "Welcher Winkel hat cos α = 0?",
+     "Auf welchen Modus muss der Taschenrechner eingestellt sein?",
+     "Wie groß ist β, wenn α = 35° und γ = 90°?"
+    ],
+    "steps": [
+     "Bestimme, welche zwei Seiten bekannt sind.",
+     "Wähle sin, cos oder tan passend dazu.",
+     "Berechne den Quotienten der Seiten.",
+     "Nutze die Umkehrfunktion und runde den Winkel."
+    ],
+    "answers": [
+     "30°",
+     "45°",
+     "90°",
+     "Grad (DEG)",
+     "55°"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Trigonometrie in Sachaufgaben",
+    "theory": "Höhen, Entfernungen und Steigungen lassen sich mit Trigonometrie berechnen. Wichtig: eine Skizze anfertigen, ein rechtwinkliges Dreieck finden, gegebene Größen eintragen. Höhenwinkel werden von der Waagerechten nach oben gemessen, Tiefenwinkel nach unten.",
+    "sample": "Von einem Punkt 50 m vor einem Turm sieht man die Spitze unter einem Höhenwinkel von 32°. Die Augenhöhe beträgt 1,6 m.",
+    "worked": "tan 32° = h : 50, h = 50 · tan 32° ≈ 31,2 m. Turmhöhe ≈ 31,2 + 1,6 = 32,8 m.",
+    "exercises": [
+     "Ein Drachen hängt an 60 m Schnur im Winkel 50° zum Boden. Wie hoch fliegt er?",
+     "Ein Leuchtturm ist 40 m hoch; ein Schiff erscheint unter dem Tiefenwinkel 6°. Entfernung?",
+     "Ein Dach hat 35° Neigung und 8 m Breite (Giebelseite). Wie hoch ist der First?",
+     "Eine Seilbahn überwindet 900 m Höhe auf 2,5 km Seillänge. Mittlerer Steigungswinkel?",
+     "Bestimme die Höhe eines Baums auf dem Schulhof mit einem selbst gebauten Winkelmesser."
+    ],
+    "test": [
+     "Wie wird ein Höhenwinkel gemessen?",
+     "Wie hoch ist ein Punkt bei 10 m Entfernung und 45° Höhenwinkel?",
+     "Welche Funktion nutzt man bei bekannter Entfernung und gesuchter Höhe?",
+     "Was ist sin 90°?",
+     "Was gehört zur Turmhöhe neben dem berechneten Wert, wenn man im Stehen misst?"
+    ],
+    "steps": [
+     "Fertige eine beschriftete Skizze an.",
+     "Suche ein rechtwinkliges Dreieck.",
+     "Wähle die passende Winkelfunktion.",
+     "Rechne, runde und prüfe, ob das Ergebnis realistisch ist."
+    ],
+    "answers": [
+     "von der Waagerechten nach oben",
+     "10 m",
+     "Tangens",
+     "1",
+     "die Augenhöhe"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Beziehungen zwischen Sinus, Kosinus und Tangens",
+    "theory": "Für jeden spitzen Winkel α gilt: sin² α + cos² α = 1 (aus dem Satz des Pythagoras), tan α = sin α : cos α, sin α = cos(90° − α) und cos α = sin(90° − α). Mit diesen Beziehungen kann man aus einem Wert die anderen berechnen.",
+    "sample": "Es ist sin α = 0,6 (α spitz). Bestimme cos α und tan α.",
+    "worked": "cos² α = 1 − 0,36 = 0,64, also cos α = 0,8. tan α = 0,6 : 0,8 = 0,75. Das passt zum Dreieck mit den Seiten 3, 4, 5.",
+    "exercises": [
+     "Bestimme cos α und tan α für sin α = 0,8.",
+     "Zeige mit einem Dreieck: sin 30° = cos 60°.",
+     "Berechne tan α, wenn cos α = 0,5.",
+     "Bestimme die exakten Werte von sin 45° und cos 45° am halben Quadrat.",
+     "Vereinfache: sin α · tan α + cos α (Ergebnis mit cos)."
+    ],
+    "test": [
+     "Was ergibt sin² α + cos² α?",
+     "Wie lautet tan α durch sin und cos?",
+     "Was ist cos(90° − α)?",
+     "Wie groß ist cos α bei sin α = 1 (α = 90°)?",
+     "Wie groß ist sin 60° exakt?"
+    ],
+    "steps": [
+     "Schreibe die bekannte Beziehung auf.",
+     "Setze den gegebenen Wert ein.",
+     "Löse nach dem gesuchten Wert auf (bei spitzen Winkeln positiv).",
+     "Kontrolliere mit dem Taschenrechner."
+    ],
+    "answers": [
+     "1",
+     "tan α = sin α : cos α",
+     "sin α",
+     "0",
+     "√3/2"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Sinussatz",
+    "theory": "In jedem Dreieck gilt der Sinussatz: a : sin α = b : sin β = c : sin γ. Man nutzt ihn, wenn eine Seite und der gegenüberliegende Winkel sowie eine weitere Größe bekannt sind (WSW, SsW).",
+    "sample": "Gegeben: a = 8 cm, α = 50°, β = 70°. Gesucht: b.",
+    "worked": "b = a · sin β : sin α = 8 · sin 70° : sin 50° ≈ 8 · 0,940 : 0,766 ≈ 9,8 cm. γ = 180° − 50° − 70° = 60°.",
+    "exercises": [
+     "Berechne c für a = 6 cm, α = 40°, γ = 75°.",
+     "Berechne β für a = 10 cm, b = 7 cm, α = 65°.",
+     "Zwei Beobachter 500 m voneinander sehen einen Ballon unter 52° und 68°. Abstand zum ersten?",
+     "Berechne alle fehlenden Stücke: b = 12 cm, β = 80°, γ = 45°.",
+     "Warum kann es bei SsW mit dem kleineren Winkel zwei Lösungen geben?"
+    ],
+    "test": [
+     "Wie lautet der Sinussatz?",
+     "Welche Seite liegt dem Winkel β gegenüber?",
+     "Wann nutzt man den Sinussatz?",
+     "Wie groß ist γ bei α = 40° und β = 60°?",
+     "Gilt der Sinussatz auch im rechtwinkligen Dreieck?"
+    ],
+    "steps": [
+     "Fertige eine Planfigur an und markiere Gegebenes.",
+     "Suche ein Paar aus Seite und gegenüberliegendem Winkel.",
+     "Stelle den Sinussatz für die gesuchte Größe auf.",
+     "Berechne den dritten Winkel mit der Winkelsumme."
+    ],
+    "answers": [
+     "a : sin α = b : sin β = c : sin γ",
+     "b",
+     "wenn eine Seite mit Gegenwinkel und eine weitere Größe bekannt sind",
+     "80°",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Kosinussatz",
+    "theory": "Der Kosinussatz verallgemeinert den Satz des Pythagoras: c² = a² + b² − 2ab · cos γ (analog für a² und b²). Man nutzt ihn bei zwei Seiten und dem eingeschlossenen Winkel (SWS) oder drei Seiten (SSS).",
+    "sample": "Gegeben: a = 5 cm, b = 7 cm, γ = 60°. Gesucht: c.",
+    "worked": "c² = 25 + 49 − 2 · 5 · 7 · cos 60° = 74 − 70 · 0,5 = 39. c = √39 ≈ 6,2 cm.",
+    "exercises": [
+     "Berechne c für a = 4 cm, b = 6 cm, γ = 110°.",
+     "Berechne α für a = 7 cm, b = 5 cm, c = 6 cm.",
+     "Zwei Wanderer starten am selben Ort im Winkel 75°; der eine geht 3 km, der andere 4 km. Abstand?",
+     "Zeige: Für γ = 90° wird der Kosinussatz zum Satz des Pythagoras.",
+     "Berechne alle Winkel eines Dreiecks mit 8 cm, 10 cm und 12 cm."
+    ],
+    "test": [
+     "Wie lautet der Kosinussatz für c²?",
+     "Wann nutzt man den Kosinussatz?",
+     "Was ist cos 90°?",
+     "Wie groß ist c² bei a = 3, b = 4 und γ = 90°?",
+     "Ist der Winkel gegenüber der längsten Seite immer der größte?"
+    ],
+    "steps": [
+     "Prüfe, ob SWS oder SSS gegeben ist.",
+     "Setze die Werte in den Kosinussatz ein.",
+     "Für eine Seite: ausrechnen und Wurzel ziehen.",
+     "Für einen Winkel: nach cos auflösen und cos⁻¹ verwenden."
+    ],
+    "answers": [
+     "c² = a² + b² − 2ab · cos γ",
+     "bei SWS oder SSS",
+     "0",
+     "25",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Flächeninhalt mit Trigonometrie",
+    "theory": "Kennt man zwei Seiten und den eingeschlossenen Winkel, berechnet man den Flächeninhalt eines Dreiecks mit A = 1/2 · a · b · sin γ. Die Formel folgt aus A = g · h : 2, weil h = b · sin γ ist.",
+    "sample": "Ein dreieckiges Grundstück hat die Seiten 40 m und 55 m mit eingeschlossenem Winkel 72°.",
+    "worked": "Die beiden Seiten 40 m und 55 m schließen den Winkel 72° ein. A = 1/2 · 40 · 55 · sin 72° ≈ 1 100 · 0,951 ≈ 1 046 m².",
+    "exercises": [
+     "Berechne A für a = 6 cm, b = 9 cm, γ = 30°.",
+     "Berechne A eines Parallelogramms mit den Seiten 8 cm und 5 cm und dem Winkel 50°.",
+     "Berechne A eines regelmäßigen Sechsecks mit Seitenlänge 4 cm (sechs Dreiecke).",
+     "Für welchen Winkel ist A bei festen Seiten a und b am größten?",
+     "Berechne A eines Dreiecks mit 7, 8 und 9 cm (zuerst einen Winkel bestimmen)."
+    ],
+    "test": [
+     "Wie lautet die trigonometrische Flächenformel?",
+     "Wie groß ist A bei a = 4, b = 5 und γ = 90°?",
+     "Wie groß ist A bei a = 10, b = 10 und γ = 30°?",
+     "Welcher Winkel muss zwischen a und b liegen?",
+     "Was ist sin 150°?"
+    ],
+    "steps": [
+     "Bestimme zwei Seiten und den eingeschlossenen Winkel.",
+     "Fehlt der Winkel, berechne ihn mit dem Kosinussatz.",
+     "Setze in A = 1/2 · a · b · sin γ ein.",
+     "Gib das Ergebnis in Flächeneinheiten an."
+    ],
+    "answers": [
+     "A = 1/2 · a · b · sin γ",
+     "10",
+     "25",
+     "der eingeschlossene Winkel",
+     "0,5"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Vermessungsaufgaben im allgemeinen Dreieck",
+    "theory": "Bei Vermessungen bilden Messpunkte und Ziel oft kein rechtwinkliges Dreieck. Dann kombiniert man Sinussatz, Kosinussatz und Winkelsumme. Typisch: Eine Standlinie bekannter Länge und zwei gemessene Winkel bestimmen die Entfernung zu einem unzugänglichen Punkt.",
+    "sample": "Von A und B (Standlinie 200 m) sieht man einen Baum C am anderen Flussufer unter den Winkeln α = 62° und β = 54°.",
+    "worked": "γ = 180° − 62° − 54° = 64°. Sinussatz: AC = 200 · sin 54° : sin 64° ≈ 200 · 0,809 : 0,899 ≈ 180 m. Flussbreite (Abstand zur Standlinie) ≈ 180 · sin 62° ≈ 159 m.",
+    "exercises": [
+     "Bestimme die Entfernung BC im Beispiel.",
+     "Zwei Schiffe fahren vom Hafen unter 40° Abstand: 12 km und 18 km. Wie weit sind sie voneinander entfernt?",
+     "Ein Berggipfel wird von zwei Punkten im Abstand 1 km unter 20° und 28° Höhenwinkel gesehen (hintereinander). Höhe?",
+     "Ein Grundstück ist ein Viereck; zerlege es mit einer Diagonale und berechne die Fläche aus gemessenen Seiten und Winkeln.",
+     "Plane eine eigene Vermessung auf dem Schulgelände."
+    ],
+    "test": [
+     "Wie groß ist γ bei α = 62° und β = 54°?",
+     "Welchen Satz nutzt man bei Standlinie und zwei Winkeln?",
+     "Welchen Satz nutzt man bei zwei Seiten mit eingeschlossenem Winkel?",
+     "Was ist eine Standlinie?",
+     "Wie groß ist γ bei α = 45° und β = 75°?"
+    ],
+    "steps": [
+     "Fertige eine maßstäbliche Skizze an.",
+     "Berechne fehlende Winkel mit der Winkelsumme.",
+     "Wähle Sinussatz (WSW, SsW) oder Kosinussatz (SWS, SSS).",
+     "Berechne Schritt für Schritt und prüfe die Plausibilität."
+    ],
+    "answers": [
+     "64°",
+     "den Sinussatz",
+     "den Kosinussatz",
+     "eine Strecke bekannter Länge zwischen zwei Messpunkten",
+     "60°"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Sinus und Kosinus am Einheitskreis",
+    "theory": "Am Einheitskreis (Radius 1) gehört zu jedem Winkel α ein Punkt P(cos α | sin α). So lassen sich Sinus und Kosinus für alle Winkel von 0° bis 360° und darüber hinaus definieren. Im 2. Quadranten ist der Sinus positiv und der Kosinus negativ.",
+    "sample": "Bestimme sin 150° und cos 150°.",
+    "worked": "Der Punkt zu 150° liegt spiegelbildlich zu 30° an der y-Achse. sin 150° = sin 30° = 0,5; cos 150° = −cos 30° ≈ −0,866.",
+    "exercises": [
+     "Zeichne einen Einheitskreis und trage 30°, 120°, 210° und 300° ein.",
+     "Bestimme sin 210° und cos 210°.",
+     "In welchen Quadranten ist der Sinus negativ?",
+     "Finde alle Winkel zwischen 0° und 360° mit sin α = 0,5.",
+     "Begründe: sin(180° − α) = sin α."
+    ],
+    "test": [
+     "Welche Koordinaten hat der Punkt zu 90° auf dem Einheitskreis?",
+     "Was ist cos 180°?",
+     "Was ist sin 270°?",
+     "Welches Vorzeichen hat cos 120°?",
+     "Was ist sin 360°?"
+    ],
+    "steps": [
+     "Zeichne den Winkel vom positiven Teil der x-Achse aus gegen den Uhrzeigersinn.",
+     "Markiere den Punkt P auf dem Einheitskreis.",
+     "Die x-Koordinate ist cos α, die y-Koordinate sin α.",
+     "Nutze Symmetrien zu bekannten Winkeln."
+    ],
+    "answers": [
+     "(0 | 1)",
+     "−1",
+     "−1",
+     "negativ",
+     "0"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Bogenmaß und Sinusfunktion",
+    "theory": "Im Bogenmaß misst man Winkel als Länge des Bogens am Einheitskreis: 360° = 2π, 180° = π, 90° = π/2. Die Sinusfunktion f(x) = sin x ist periodisch mit der Periode 2π, ihr Wertebereich ist −1 ≤ y ≤ 1. Bei f(x) = a · sin(bx) ist |a| die Amplitude und 2π/b die Periode.",
+    "sample": "Untersuche die Funktion f(x) = 3 · sin(2x).",
+    "worked": "Amplitude 3: Die Werte liegen zwischen −3 und 3. Periode 2π : 2 = π: Der Graph wiederholt sich doppelt so schnell wie sin x.",
+    "exercises": [
+     "Rechne ins Bogenmaß um: 45°, 120°, 270°.",
+     "Rechne ins Gradmaß um: π/6, 3π/4.",
+     "Zeichne f(x) = sin x und g(x) = 2 sin x für 0 ≤ x ≤ 2π.",
+     "Bestimme Amplitude und Periode von f(x) = 0,5 sin(3x).",
+     "Beschreibe die Tageslänge im Jahresverlauf mit einer Sinusfunktion (qualitativ)."
+    ],
+    "test": [
+     "Wie viel Grad sind π im Bogenmaß?",
+     "Wie lautet 90° im Bogenmaß?",
+     "Wie groß ist die Periode von sin x?",
+     "Wie groß ist die Amplitude von 4 sin x?",
+     "Wie groß ist die Periode von sin(2x)?"
+    ],
+    "steps": [
+     "Rechne mit 180° = π um.",
+     "Lies die Amplitude als Betrag des Faktors vor sin ab.",
+     "Berechne die Periode als 2π geteilt durch den Faktor vor x.",
+     "Zeichne eine Periode mit Hoch-, Tief- und Nullpunkten."
+    ],
+    "answers": [
+     "180°",
+     "π/2",
+     "2π",
+     "4",
+     "π"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Periodische Vorgänge modellieren",
+    "theory": "Mit f(x) = a · sin(b(x − c)) + d beschreibt man periodische Vorgänge: |a| Amplitude, 2π/b bzw. Periodenlänge, c Verschiebung nach rechts, d Verschiebung nach oben (Mittellinie). Beispiele sind Gezeiten, Tageslängen oder Riesenradfahrten.",
+    "sample": "Ein Riesenrad hat 40 m Durchmesser, die Achse ist 22 m hoch, eine Umdrehung dauert 8 Minuten.",
+    "worked": "Amplitude a = 20, Mittellinie d = 22, Periode 8 min, also b = 2π/8 = π/4. Höhe h(t) = 20 · sin(π/4 · (t − 2)) + 22; bei t = 0 ist man unten bei 2 m.",
+    "exercises": [
+     "Bestimme Maximum und Minimum von f(x) = 3 sin x + 5.",
+     "Die Wassertiefe schwankt zwischen 2 m und 6 m mit 12 h Periode. Stelle eine Funktion auf.",
+     "Zeichne f(x) = sin(x − π/2) und vergleiche mit cos x.",
+     "Wann ist man im Riesenrad aus dem Beispiel ganz oben?",
+     "Beschreibe eine Tageslängenkurve mit Mittellinie 12 h und Amplitude 4 h."
+    ],
+    "test": [
+     "Was ist das Maximum von 2 sin x + 3?",
+     "Was beschreibt d in a · sin(b(x − c)) + d?",
+     "Wie groß ist die Periode, wenn b = π/6?",
+     "Was ist das Minimum von 4 sin x − 1?",
+     "In welche Richtung verschiebt c > 0 den Graphen?"
+    ],
+    "steps": [
+     "Bestimme Maximum und Minimum des Vorgangs.",
+     "Mittellinie d = (Max + Min) : 2, Amplitude a = (Max − Min) : 2.",
+     "Berechne b aus der Periodenlänge: b = 2π : Periode.",
+     "Bestimme c so, dass der Startwert passt, und prüfe."
+    ],
+    "answers": [
+     "5",
+     "die Mittellinie (Verschiebung nach oben)",
+     "12",
+     "−5",
+     "nach rechts"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Bedingte Wahrscheinlichkeit",
+    "theory": "Die bedingte Wahrscheinlichkeit P_B(A) ist die Wahrscheinlichkeit von A, wenn man schon weiß, dass B eingetreten ist: P_B(A) = P(A und B) : P(B). In einer Vierfeldertafel teilt man das passende innere Feld durch die passende Randsumme.",
+    "sample": "Von 100 Schülern treiben 60 Sport; 45 davon sind gesund geblieben, von den 40 anderen 20.",
+    "worked": "P_Sport(gesund) = 45 : 60 = 75 %. P_kein Sport(gesund) = 20 : 40 = 50 %. Die Bedingung verändert die Wahrscheinlichkeit deutlich.",
+    "exercises": [
+     "Berechne aus einer Vierfeldertafel P_B(A) und P_A(B).",
+     "Ein Test erkennt 95 % der Kranken; 2 % der Gesunden testen positiv. 1 % ist krank. P(krank | positiv)?",
+     "Zeichne zum Beispiel ein Baumdiagramm und ein umgekehrtes Baumdiagramm.",
+     "Erkläre den Unterschied zwischen P_B(A) und P(A und B).",
+     "Sind „Sport“ und „gesund“ im Beispiel unabhängig?"
+    ],
+    "test": [
+     "Wie berechnet man P_B(A)?",
+     "Was ist P_B(A), wenn P(A und B) = 0,2 und P(B) = 0,5?",
+     "Durch welche Summe teilt man in der Vierfeldertafel bei P_B(A)?",
+     "Was bedeutet P_B(A) in Worten?",
+     "Wann sind A und B unabhängig?"
+    ],
+    "steps": [
+     "Kläre, welches Ereignis die Bedingung ist.",
+     "Bestimme P(A und B) aus Tafel oder Baum.",
+     "Teile durch die Wahrscheinlichkeit der Bedingung.",
+     "Deute das Ergebnis im Sachzusammenhang."
+    ],
+    "answers": [
+     "P_B(A) = P(A und B) : P(B)",
+     "0,4",
+     "durch die Randsumme von B",
+     "die Wahrscheinlichkeit von A, wenn B eingetreten ist",
+     "wenn P_B(A) = P(A) gilt"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Erwartungswert",
+    "theory": "Ordnet man den Ergebnissen eines Zufallsexperiments Zahlen zu (z. B. Gewinne), ist der Erwartungswert E der durchschnittliche Wert bei vielen Wiederholungen: E = x₁ · P(x₁) + x₂ · P(x₂) + ... Ein Spiel ist fair, wenn der Erwartungswert des Gewinns 0 ist.",
+    "sample": "Bei einem Würfelspiel kostet der Einsatz 1 €. Bei einer 6 erhält man 5 € ausgezahlt, sonst nichts.",
+    "worked": "Gewinn bei 6: 5 − 1 = 4 €, sonst −1 €. E = 4 · 1/6 + (−1) · 5/6 = 4/6 − 5/6 = −1/6 ≈ −0,17 €. Auf Dauer verliert man pro Spiel etwa 17 Cent; das Spiel ist nicht fair.",
+    "exercises": [
+     "Berechne den Erwartungswert der Augenzahl eines Würfels.",
+     "Ein Glücksrad: 50 % 0 €, 30 % 2 €, 20 % 5 €. Erwartungswert der Auszahlung?",
+     "Wie hoch muss die Auszahlung bei einer 6 sein, damit das Spiel aus dem Beispiel fair ist?",
+     "Ein Los kostet 2 €; 1 von 100 gewinnt 100 €. Erwartungswert?",
+     "Entwirf ein faires Spiel mit zwei Münzen."
+    ],
+    "test": [
+     "Was ist der Erwartungswert der Augenzahl beim Würfel?",
+     "Wann heißt ein Spiel fair?",
+     "Was ist E bei 50 % 0 € und 50 % 10 € Auszahlung?",
+     "Was bedeutet ein negativer Erwartungswert des Gewinns?",
+     "Was ist E bei P(4 €) = 1/4 und P(0 €) = 3/4?"
+    ],
+    "steps": [
+     "Liste alle möglichen Werte (z. B. Gewinne) auf.",
+     "Bestimme ihre Wahrscheinlichkeiten.",
+     "Multipliziere jeden Wert mit seiner Wahrscheinlichkeit.",
+     "Addiere die Produkte und deute das Ergebnis."
+    ],
+    "answers": [
+     "3,5",
+     "wenn der Erwartungswert des Gewinns 0 ist",
+     "5 €",
+     "Man verliert auf Dauer.",
+     "1 €"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Baumdiagramm und Vierfeldertafel umrechnen",
+    "theory": "Baumdiagramm und Vierfeldertafel enthalten dieselben Informationen. Die inneren Felder der Tafel sind die Pfadwahrscheinlichkeiten. Aus der Tafel kann man auch das umgekehrte Baumdiagramm (zuerst das andere Merkmal) erstellen. So beantwortet man Fragen wie „Wie wahrscheinlich ist krank, wenn der Test positiv ist?“.",
+    "sample": "P(K) = 0,1; P_K(T) = 0,9; P_nicht K(T) = 0,2.",
+    "worked": "Tafel: P(K und T) = 0,09; P(K und nicht T) = 0,01; P(nicht K und T) = 0,18; P(nicht K und nicht T) = 0,72. P(T) = 0,27. Umgekehrt: P_T(K) = 0,09 : 0,27 ≈ 33 %.",
+    "exercises": [
+     "Erstelle aus dem Beispiel das umgekehrte Baumdiagramm vollständig.",
+     "Berechne P_nicht T(K) im Beispiel.",
+     "Erstelle eine Vierfeldertafel: 30 % der Schüler fahren Bus, von ihnen kommen 20 % zu spät, von den anderen 5 %.",
+     "Berechne mit der Tafel aus der vorigen Aufgabe P_zu spät(Bus).",
+     "Erkläre, warum ein positiver Test bei seltenen Krankheiten oft falschen Alarm bedeutet."
+    ],
+    "test": [
+     "Wie groß ist P(K und T) bei P(K) = 0,1 und P_K(T) = 0,9?",
+     "Was stehen in den inneren Feldern der Vierfeldertafel?",
+     "Wie groß ist P(T) im Beispiel?",
+     "Wie groß ist die Summe aller vier inneren Felder?",
+     "Mit welchem Merkmal beginnt das umgekehrte Baumdiagramm?"
+    ],
+    "steps": [
+     "Trage die Pfadwahrscheinlichkeiten als innere Felder ein.",
+     "Ergänze die Randsummen.",
+     "Für den umgekehrten Baum teile die inneren Felder durch die neuen Randsummen.",
+     "Lies die gesuchte bedingte Wahrscheinlichkeit ab."
+    ],
+    "answers": [
+     "0,09",
+     "die Wahrscheinlichkeiten der Kombinationen (Pfadwahrscheinlichkeiten)",
+     "0,27",
+     "1",
+     "mit dem anderen Merkmal"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l25": {
+   "de": {
+    "title": "Unabhängigkeit von Ereignissen",
+    "theory": "Zwei Ereignisse A und B heißen stochastisch unabhängig, wenn das Eintreten von B die Wahrscheinlichkeit von A nicht verändert: P_B(A) = P(A). Gleichwertig gilt P(A und B) = P(A) · P(B). Beim Ziehen mit Zurücklegen sind die Züge unabhängig, ohne Zurücklegen nicht.",
+    "sample": "Zweimal würfeln: A = „erster Wurf 6“, B = „zweiter Wurf gerade“.",
+    "worked": "P(A) = 1/6, P(B) = 1/2, P(A und B) = 3/36 = 1/12 = 1/6 · 1/2. Also sind A und B unabhängig, wie zu erwarten.",
+    "exercises": [
+     "Prüfe mit einer Vierfeldertafel, ob Brille und Geschlecht in einer Klasse unabhängig sind.",
+     "Einmal würfeln: A = „gerade“, B = „größer als 3“. Unabhängig?",
+     "Ziehen ohne Zurücklegen aus 3 roten und 2 blauen Kugeln: Sind „1. rot“ und „2. rot“ unabhängig?",
+     "Gib zwei Alltagsereignisse an, die abhängig sind.",
+     "Berechne P(A und B) für unabhängige Ereignisse mit P(A) = 0,4 und P(B) = 0,3."
+    ],
+    "test": [
+     "Welche Produktformel gilt für unabhängige Ereignisse A und B?",
+     "Wie groß ist P(A und B) für unabhängige A, B mit P(A) = 0,5 und P(B) = 0,2?",
+     "Sind die Züge mit Zurücklegen unabhängig?",
+     "Sind zwei Münzwürfe unabhängig?",
+     "Ist P(A und B) = 0,1 bei P(A) = 0,5 und P(B) = 0,4 ein Hinweis auf Unabhängigkeit?"
+    ],
+    "steps": [
+     "Bestimme P(A), P(B) und P(A und B).",
+     "Berechne das Produkt P(A) · P(B).",
+     "Vergleiche mit P(A und B).",
+     "Gleich: unabhängig; verschieden: abhängig."
+    ],
+    "answers": [
+     "P(A und B) = P(A) · P(B)",
+     "0,1",
+     "Ja",
+     "Ja",
+     "Nein, denn 0,5 · 0,4 = 0,2"
+    ]
+   }
+  }
+ }
+}

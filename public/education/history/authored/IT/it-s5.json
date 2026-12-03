@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S5",
+ "version": "b3cdcf5dabcace6bec2201e8bb152ad1b115bf9101d39a8fb5aa896025955df9",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per il biennio della scuola secondaria di secondo grado (D.M. 211/2010): storia, competenze temporali e spaziali, identità e cittadinanza",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe quinta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Novecento e le guerre",
+   "keys": [
+    "eu-year-it-medium-s5-l01",
+    "eu-year-it-medium-s5-l02",
+    "eu-year-it-medium-s5-l03",
+    "eu-year-it-medium-s5-l04",
+    "eu-year-it-medium-s5-l05",
+    "eu-year-it-medium-s5-l06",
+    "eu-year-it-medium-s5-l07",
+    "eu-year-it-medium-s5-l08",
+    "eu-year-it-medium-s5-l09"
+   ]
+  },
+  {
+   "title": "Società e culture",
+   "keys": [
+    "eu-year-it-medium-s5-l10",
+    "eu-year-it-medium-s5-l11",
+    "eu-year-it-medium-s5-l12",
+    "eu-year-it-medium-s5-l13",
+    "eu-year-it-medium-s5-l14",
+    "eu-year-it-medium-s5-l15",
+    "eu-year-it-medium-s5-l16",
+    "eu-year-it-medium-s5-l17",
+    "eu-year-it-medium-s5-l18"
+   ]
+  },
+  {
+   "title": "Il Novecento e il futuro",
+   "keys": [
+    "eu-year-it-medium-s5-l19",
+    "eu-year-it-medium-s5-l20",
+    "eu-year-it-medium-s5-l21",
+    "eu-year-it-medium-s5-l22",
+    "eu-year-it-medium-s5-l23",
+    "eu-year-it-medium-s5-l24",
+    "eu-year-it-medium-s5-l25",
+    "eu-year-it-medium-s5-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s5-l01": {
+   "it": {
+    "title": "L’Europa e le potenze",
+    "theory": "Si studia l’Europa e le potenze all’inizio del Novecento, gli equilibri e le competizioni.",
+    "sample": "L’Europa iniziale del Novecento era dominata da potenze in competizione per territori e influenza.",
+    "worked": "L’Europa iniziale del Novecento era dominata da potenze in competizione per territori e influenza. Si studia gli equilibri e le potenze.",
+    "exercises": [
+     "L’Europa era?",
+     "Le potenze erano?",
+     "La competizione era?",
+     "I territori erano?",
+     "L’influenza era significativa?"
+    ],
+    "test": [
+     "Quale era l’Europa del Novecento?",
+     "Quale erano le potenze?",
+     "Quale era la competizione?",
+     "Quale erano i territori?",
+     "Quale era l’influenza?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa.",
+     "Studiamo le potenze.",
+     "Verifichiamo gli equilibri."
+    ],
+    "answers": [
+     "dominata",
+     "in competizione",
+     "viva",
+     "oggetto",
+     "significativa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l02": {
+   "it": {
+    "title": "Le tensioni e i conflitti",
+    "theory": "Si studia le tensioni e i conflitti, le cause e le dinamiche della guerra.",
+    "sample": "Le tensioni e i conflitti scoppiarono per cause diverse e portarono alla guerra.",
+    "worked": "Le tensioni e i conflitti scoppiarono per cause diverse e portarono alla guerra. Si studia le cause e la dinamica.",
+    "exercises": [
+     "Le tensioni scoppiarono?",
+     "Le cause erano?",
+     "I conflitti furono?",
+     "La dinamica era?",
+     "La guerra fu?"
+    ],
+    "test": [
+     "Quale furono le tensioni?",
+     "Quali erano le cause?",
+     "Quale erano i conflitti?",
+     "Quale era la dinamica?",
+     "Quale fu la guerra?"
+    ],
+    "steps": [
+     "Ricordiamo le tensioni.",
+     "Poi: Studiamo le cause.",
+     "Verifichiamo la dinamica."
+    ],
+    "answers": [
+     "scoppiarono",
+     "diverse",
+     "gravi",
+     "complessa",
+     "devastante"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l03": {
+   "it": {
+    "title": "La prima guerra mondiale",
+    "theory": "Si studia la prima guerra mondiale, lo svolgimento, le conseguenze e il tratatto.",
+    "sample": "La prima guerra mondiale fu un conflitto globale che cambiamenti gli equilibri europei.",
+    "worked": "La prima guerra mondiale fu un conflitto globale che cambiamenti gli equilibri europei. Si studia lo svolgimento e le conseguenze.",
+    "exercises": [
+     "La prima guerra fu?",
+     "Lo svolgimento era?",
+     "Le conseguenze erano?",
+     "Gli equilibri?",
+     "Il trattato fu?"
+    ],
+    "test": [
+     "Quale fu la prima guerra mondiale?",
+     "Quale fu lo svolgimento?",
+     "Quale erano le conseguenze?",
+     "Quale furono gli equilibri?",
+     "Quale fu il trattato?"
+    ],
+    "steps": [
+     "Ricordiamo la prima guerra.",
+     "Studiamo lo svolgimento.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "globale",
+     "lungo",
+     "profonde",
+     "trasformat",
+     "difficile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l04": {
+   "it": {
+    "title": "Il dopoguerra",
+    "theory": "Si studia il dopoguerra, la ricostruzione e le nuove condizioni dei popoli.",
+    "sample": "Il dopoguerra fu un periodo di ricostruzione e di nuove condizioni per i popoli.",
+    "worked": "Il dopoguerra fu un periodo di ricostruzione e di nuove condizioni per i popoli. Si studia la ricostruzione e le condizioni.",
+    "exercises": [
+     "Il dopoguerra fu?",
+     "La ricostruzione fu?",
+     "Le nuove condizioni?",
+     "I popoli coinvolti?",
+     "Il periodo fu?"
+    ],
+    "test": [
+     "Quale fu il dopoguerra?",
+     "Quale fu la ricostruzione?",
+     "Quale erano le nuove condizioni?",
+     "Quali furono i popoli?",
+     "Quale fu il periodo?"
+    ],
+    "steps": [
+     "Ricordiamo il dopoguerra.",
+     "Studiamo la ricostruzione.",
+     "Verifichiamo le condizioni."
+    ],
+    "answers": [
+     "di ricostruzione",
+     "graduale",
+     "difficili",
+     "trasformat",
+     "turbolento"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l05": {
+   "it": {
+    "title": "Le rivoluzioni",
+    "theory": "Si studia le rivoluzioni, i movimenti e le trasformazioni del Novecento.",
+    "sample": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche profonde.",
+    "worked": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche profonde. Si studia i movimenti e le trasformazioni.",
+    "exercises": [
+     "Le rivoluzioni furono?",
+     "I movimenti erano?",
+     "Le trasformazioni furono?",
+     "La società fu?",
+     "La politica fu?"
+    ],
+    "test": [
+     "Quale furono le rivoluzioni?",
+     "Quale erano i movimenti?",
+     "Quale fu la portata delle trasformazioni?",
+     "Quale fu la società?",
+     "Quale fu la politica?"
+    ],
+    "steps": [
+     "Ricordiamo le rivoluzioni.",
+     "Studiamo i movimenti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "movimenti",
+     "popolari",
+     "profonde",
+     "trasformata",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l06": {
+   "it": {
+    "title": "I totalitarismi",
+    "theory": "Si studia i totalitarismi, il potere assoluto dello Stato e il controllo della società.",
+    "sample": "I totalitarismi concentrarono il potere assoluto dello Stato e controllarono la società.",
+    "worked": "I totalitarismi concentrarono il potere assoluto dello Stato e controllarono la società. Si studia il potere e il controllo.",
+    "exercises": [
+     "I totalitarismi concentravano?",
+     "Il potere era?",
+     "Lo Stato era?",
+     "Il controllo era?",
+     "La società era?"
+    ],
+    "test": [
+     "Quale concentravano i totalitarismi?",
+     "Quale era il potere?",
+     "Quale era lo Stato?",
+     "Quale era il controllo?",
+     "Quale era la società?"
+    ],
+    "steps": [
+     "Ricordiamo i totalitarismi.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo il controllo."
+    ],
+    "answers": [
+     "il potere assoluto",
+     "assoluto",
+     "totalitario",
+     "totale",
+     "dominata"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l07": {
+   "it": {
+    "title": "La guerra fredda",
+    "theory": "Si studia la guerra fredda, la contrapposizione e la tensione tra i due blocchi.",
+    "sample": "La guerra fredda fu una contrapposizione tra due blocchi che si scontrarono senza guerra.",
+    "worked": "La guerra fredda fu una contrapposizione tra due blocchi che si scontrarono senza guerra. Si studia la contrapposizione e la tensione.",
+    "exercises": [
+     "La guerra fredda fu?",
+     "La contrapposizione fu totale?",
+     "I blocchi erano?",
+     "La tensione era?",
+     "Lo scontro fu?"
+    ],
+    "test": [
+     "Quale fu la guerra fredda?",
+     "Quale era la contrapposizione?",
+     "Quale erano i blocchi?",
+     "Quale era la tensione?",
+     "Quale fu lo scontro?"
+    ],
+    "steps": [
+     "Ricordiamo la guerra fredda.",
+     "Studiamo la contrapposizione.",
+     "Verifichiamo la tensione."
+    ],
+    "answers": [
+     "una contrapposizione",
+     "viva",
+     "due",
+     "alte",
+     "indirecto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l08": {
+   "it": {
+    "title": "Il mondo divisa",
+    "theory": "Si studia il mondo divisa, i due blocchi e la divisione degli spazi e degli influence.",
+    "sample": "Il mondo diviso vide due blocchi contrapposti che si spartivano spazi e influenza.",
+    "worked": "Il mondo diviso vide due blocchi contrapposti che si spartivano spazi e influenza. Si studia la divisione e gli spazi.",
+    "exercises": [
+     "Il mondo era?",
+     "I due blocchi erano?",
+     "La contrapposizione fu intensa?",
+     "I spazi erano?",
+     "L’influenza era forte?"
+    ],
+    "test": [
+     "Quale era il mondo?",
+     "Quale erano i due blocchi?",
+     "Quale era la dinamica della contrapposizione?",
+     "Quale erano gli spazi?",
+     "Quale era il peso dell’influenza?"
+    ],
+    "steps": [
+     "Ricordiamo il mondo.",
+     "Poi: Studiamo i blocchi.",
+     "Verifichiamo la divisione."
+    ],
+    "answers": [
+     "diviso",
+     "contrapposti",
+     "viva",
+     "spartiti",
+     "equivali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l09": {
+   "it": {
+    "title": "Decolonizzazione e indipendenza",
+    "theory": "Si studia la decolonizzazione e l’indipendenza, le richieste e l’acquisizione.",
+    "sample": "La decolonizzazione portò i popoli colonizzati all’indipendenza e alla sovranità.",
+    "worked": "La decolonizzazione portò i popoli colonizzati all’indipendenza e alla sovranità. Si studia le richieste e l’acquisizione.",
+    "exercises": [
+     "La decolonizzazione portò?",
+     "I popoli acquistarono?",
+     "Le richieste erano?",
+     "L’indipendenza fu?",
+     "La sovranità fu?"
+    ],
+    "test": [
+     "Quale fu il effetto della decolonizzazione?",
+     "Quale acquistarono i popoli?",
+     "Quale erano le richieste?",
+     "Quale fu l’indipendenza?",
+     "Quale fu la sovranità?"
+    ],
+    "steps": [
+     "Ricordiamo la decolonizzazione.",
+     "Studiamo l’indipendenza.",
+     "Verifichiamo la sovranità."
+    ],
+    "answers": [
+     "all’indipendenza",
+     "sovranità",
+     "di dominio",
+     "conquistata",
+     "concreta"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l10": {
+   "it": {
+    "title": "La società del Novecento",
+    "theory": "Si studia la società del Novecento, le trasformazioni e la vita delle masse.",
+    "sample": "La società del Novecento si evolse con trasformazioni e una vita delle masse più attiva.",
+    "worked": "La società del Novecento si evolse con trasformazioni e una vita delle masse più attiva. Si studia le trasformazioni e la società.",
+    "exercises": [
+     "La società si evolse?",
+     "Le trasformazioni erano?",
+     "La vita delle masse?",
+     "La società fu trasformata?",
+     "La vita fu?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione della società?",
+     "Quale fu la profondità delle trasformazioni?",
+     "Quale era la vita delle masse?",
+     "Quale fu il destino della società?",
+     "Quale fu la dinamica della vita?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo le trasformazioni.",
+     "Verifichiamo la vita."
+    ],
+    "answers": [
+     "con trasformazioni",
+     "profonde",
+     "attiva",
+     "trasformata",
+     "attiva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l11": {
+   "it": {
+    "title": "Industria e lavoro",
+    "theory": "Si studia l’industria e il lavoro, le industrie e le condizioni di lavoro.",
+    "sample": "L’industria e il lavoro caratterizzarono la produzione e le condizioni di vita.",
+    "worked": "L’industria e il lavoro caratterizzarono la produzione e le condizioni di vita. Si studia l’industria e il lavoro.",
+    "exercises": [
+     "L’industria caratterizzava?",
+     "Il lavoro era?",
+     "La produzione era?",
+     "Le condizioni erano?",
+     "La vita era?"
+    ],
+    "test": [
+     "Quale ruolo aveva l’industria?",
+     "Quale era il lavoro?",
+     "Quale era la produzione?",
+     "Quale erano le condizioni di lavoro?",
+     "Quale era la vita delle persone?"
+    ],
+    "steps": [
+     "Ricordiamo l’industria.",
+     "Poi: Studiamo il lavoro.",
+     "Verifichiamo la produzione."
+    ],
+    "answers": [
+     "la produzione",
+     "vari",
+     "significativa",
+     "difficili",
+     "complessa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l12": {
+   "it": {
+    "title": "Cultura e tecnologia",
+    "theory": "Si studia la cultura e la tecnologia, le invenzioni e il loro impatto sulla vita.",
+    "sample": "La cultura e la tecnologia ebbero un impatto profondo sulla vita e sul lavoro.",
+    "worked": "La cultura e la tecnologia ebbero un impatto profondo sulla vita e sul lavoro. Si studia la cultura e l’impatto.",
+    "exercises": [
+     "La cultura ebbe?",
+     "La tecnologia ebbe?",
+     "L’impatto era?",
+     "La vita fu trasformata?",
+     "Il lavoro fu trasformato?"
+    ],
+    "test": [
+     "Quale effetto ebbe la cultura?",
+     "Quale effetto ebbe la tecnologia?",
+     "Quale era l’impatto?",
+     "Quale fu la vita quotidiana?",
+     "Quale fu il lavoro?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo la tecnologia.",
+     "Verifichiamo l’impatto."
+    ],
+    "answers": [
+     "un impatto",
+     "un impatto",
+     "profondo",
+     "trasformat",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l13": {
+   "it": {
+    "title": "Il consumo e il commercio",
+    "theory": "Si studia il consumo e il commercio, le merci e gli scambi nel Novecento.",
+    "sample": "Il consumo e il commercio si svilupparono con merci e scambi di grande portata.",
+    "worked": "Il consumo e il commercio si svilupparono con merci e scambi di grande portata. Si studia il consumo e gli scambi.",
+    "exercises": [
+     "Il consumo si?",
+     "Il commercio si?",
+     "Le merci erano?",
+     "Gli scambi furono fitti?",
+     "La portata era grande?"
+    ],
+    "test": [
+     "Quale fu il consumo?",
+     "Quale fu il commercio?",
+     "Quale erano le merci?",
+     "Quali erano gli scambi commerciali?",
+     "Quale era la portata delle merci?"
+    ],
+    "steps": [
+     "Ricordiamo il consumo.",
+     "Studiamo il commercio.",
+     "Verifichiamo le merci."
+    ],
+    "answers": [
+     "svilupparono",
+     "svilupparono",
+     "numerose",
+     "vividi",
+     "grande"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l14": {
+   "it": {
+    "title": "Media e comunicazione",
+    "theory": "Si studia i media e la comunicazione, i mezzi e la diffusione delle informazioni.",
+    "sample": "I media e la comunicazione diffusero le informazioni con mezzi sempre più efficaci.",
+    "worked": "I media e la comunicazione diffusero le informazioni con mezzi sempre più efficaci. Si studia i mezzi e la diffusione.",
+    "exercises": [
+     "I media diffusero?",
+     "La comunicazione diffuse?",
+     "I mezzi erano?",
+     "Le informazioni?",
+     "La diffusione fu rapida?"
+    ],
+    "test": [
+     "Quale effetto avevano i media?",
+     "Quale effetto aveva la comunicazione?",
+     "Quali erano i mezzi?",
+     "Quale erano le informazioni?",
+     "Quale fu la velocità della diffusione?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo i media.",
+     "Studiamo la comunicazione.",
+     "Verifichiamo la diffusione."
+    ],
+    "answers": [
+     "le informazioni",
+     "le informazioni",
+     "efficaci",
+     "diffuse",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l15": {
+   "it": {
+    "title": "Scienza e salute",
+    "theory": "Si studia la scienza e la salute, le scoperte e il benessere delle persone.",
+    "sample": "La scienza e la salute migliorarono con scoperte che favorirono il benessere.",
+    "worked": "La scienza e la salute migliorarono con scoperte che favorirono il benessere. Si studia la scienza e le scoperte.",
+    "exercises": [
+     "La scienza migliorò?",
+     "La salute migliorò?",
+     "Le scoperte furono di avanguardia?",
+     "Il benessere fu aumentato?",
+     "Le persone furono?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione della scienza?",
+     "Quale fu l’evoluzione della salute?",
+     "Quali erano le scoperte scientifiche?",
+     "Quale fu il livello del benessere?",
+     "Quale furono le persone?"
+    ],
+    "steps": [
+     "Ricordiamo la scienza.",
+     "Poi: Studiamo la salute.",
+     "Verifichiamo il benessere."
+    ],
+    "answers": [
+     "migliora",
+     "migliora",
+     "innovatrici",
+     "aumentato",
+     "migliorati"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l16": {
+   "it": {
+    "title": "Identità e cittadinanza",
+    "theory": "Si studia l’identità e la cittadinanza, l’appartenenza e i diritti dei cittadini.",
+    "sample": "L’identità e la cittadinanza si affermarono con diritti e un senso di appartenenza.",
+    "worked": "L’identità e la cittadinanza si affermarono con diritti e un senso di appartenenza. Si studia l’identità e i diritti.",
+    "exercises": [
+     "L’identità si?",
+     "La cittadinanza si?",
+     "I diritti erano?",
+     "L’appartenenza era forte?",
+     "I cittadini erano?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione dell’identità?",
+     "Quale fu l’evoluzione della cittadinanza?",
+     "Quali erano i diritti?",
+     "Quale era il senso di appartenenza?",
+     "Quale erano i cittadini coinvolti?"
+    ],
+    "steps": [
+     "Ricordiamo l’identità.",
+     "Studiamo la cittadinanza.",
+     "Verifichiamo i diritti."
+    ],
+    "answers": [
+     "si affermarono",
+     "si affermarono",
+     "fondamentali",
+     "forte",
+     "coinvolti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l17": {
+   "it": {
+    "title": "Movimenti e rivendicazioni",
+    "theory": "Si studia i movimenti e le rivendicazioni, le istanze e l’azione dei gruppi.",
+    "sample": "I movimenti e le rivendicazioni esprimevano istanze e l’azione dei gruppi sociali.",
+    "worked": "I movimenti e le rivendicazioni esprimevano istanze e l’azione dei gruppi sociali. Si studia le istanze e l’azione.",
+    "exercises": [
+     "I movimenti esprimevano?",
+     "Le rivendicazioni erano?",
+     "Le istanze erano?",
+     "L’azione era?",
+     "I gruppi erano uniti?"
+    ],
+    "test": [
+     "Quale contenuto esprimevanono i movimenti?",
+     "Quale erano le rivendicazioni?",
+     "Quale erano le istanze?",
+     "Quale era l’azione?",
+     "Quale erano i gruppi?"
+    ],
+    "steps": [
+     "Ricordiamo i movimenti.",
+     "Studiamo le rivendicazioni.",
+     "Verifichiamo l’azione."
+    ],
+    "answers": [
+     "istanze",
+     "fondamentali",
+     "di diritti",
+     "attiva",
+     "uniti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l18": {
+   "it": {
+    "title": "Mondo e globalizzazione",
+    "theory": "Si studia il mondo e la globalizzazione, gli scambi e le interdipendenze.",
+    "sample": "Il mondo globale si sviluppò con scambi e interdipendenze tra i popoli.",
+    "worked": "Il mondo globale si sviluppò con scambi e interdipendenze tra i popoli. Si studia la globalizzazione e gli scambi.",
+    "exercises": [
+     "Il mondo si?",
+     "La globalizzazione si?",
+     "Gli scambi furono vivi?",
+     "Le interdipendenze erano?",
+     "I popoli erano?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione del mondo?",
+     "Quale fu la globalizzazione?",
+     "Quali erano gli scambi?",
+     "Quali erano le interdipendenze?",
+     "Quale erano i popoli coinvolti?"
+    ],
+    "steps": [
+     "Ricordiamo il mondo.",
+     "Studiamo la globalizzazione.",
+     "Verifichiamo gli scambi."
+    ],
+    "answers": [
+     "si sviluppò",
+     "si sviluppò",
+     "vividi",
+     "forti",
+     "interconnessi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l19": {
+   "it": {
+    "title": "Le guerre e la pace",
+    "theory": "Si studia le guerre e la pace, i conflitti e la ricerca di una pace stabile.",
+    "sample": "Le guerre e la pace caratterizzarono il Novecento con conflitti e la ricerca di pace.",
+    "worked": "Le guerre e la pace caratterizzarono il Novecento con conflitti e la ricerca di pace. Si studia i conflitti e la pace.",
+    "exercises": [
+     "Le guerre caratterizzavano?",
+     "I conflitti furono gravi?",
+     "La pace fu?",
+     "La ricerca fu?",
+     "Il Novecento fu turbolento?"
+    ],
+    "test": [
+     "Quale carattere avevano le guerre?",
+     "Quale era la natura dei conflitti?",
+     "Quale fu la pace?",
+     "Quale fu la ricerca di pace?",
+     "Quale fu il secolo contemporaneo?"
+    ],
+    "steps": [
+     "Ricordiamo le guerre.",
+     "Studiamo i conflitti.",
+     "Verifichiamo la pace."
+    ],
+    "answers": [
+     "il periodo",
+     "gravi",
+     "difficile",
+     "attenta",
+     "turbolento"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l20": {
+   "it": {
+    "title": "Disarmo e sicurezza",
+    "theory": "Si studia il disarmo e la sicurezza, le riduzioni e la ricerca di sicurezza.",
+    "sample": "Il disarmo e la sicurezza furono obiettivi di riduzione e ricerca di stabilità.",
+    "worked": "Il disarmo e la sicurezza furono obiettivi di riduzione e ricerca di stabilità. Si studia il disarmo e la sicurezza.",
+    "exercises": [
+     "Il disarmo era?",
+     "La sicurezza era?",
+     "Le riduzioni erano?",
+     "La stabilità?",
+     "La ricerca fu attenta?"
+    ],
+    "test": [
+     "Quale era il disarmo?",
+     "Quale era la sicurezza?",
+     "Quali erano le riduzioni?",
+     "Quale era il valore della stabilità?",
+     "Quale fu la ricerca?"
+    ],
+    "steps": [
+     "Ricordiamo il disarmo.",
+     "Studiamo la sicurezza.",
+     "Verifichiamo la stabilità."
+    ],
+    "answers": [
+     "un obiettivo",
+     "un obiettivo",
+     "graduali",
+     "fondamentale",
+     "attiva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l21": {
+   "it": {
+    "title": "Innovazioni e futuro",
+    "theory": "Si studia le innovazioni e il futuro, le scoperte e le prospettive del progresso.",
+    "sample": "Le innovazioni e il futuro orientarono le scoperte e le prospettive del progresso.",
+    "worked": "Le innovazioni e il futuro orientarono le scoperte e le prospettive del progresso. Si studia le innovazioni e le prospettive.",
+    "exercises": [
+     "Le innovazioni orientarono?",
+     "Il futuro orientò?",
+     "Le scoperte furono innovative?",
+     "Le prospettive?",
+     "Il progresso?"
+    ],
+    "test": [
+     "Quale effetto avevano le innovazioni?",
+     "Quale effetto aveva il futuro?",
+     "Quali erano le scoperte?",
+     "Quali erano le prospettive?",
+     "Quale fu il progresso tecnologico?"
+    ],
+    "steps": [
+     "Ricordiamo le innovazioni.",
+     "Poi: Studiamo il futuro.",
+     "Verifichiamo il progresso."
+    ],
+    "answers": [
+     "le scoperte",
+     "le prospettive",
+     "innovatrici",
+     "positive",
+     "continuo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l22": {
+   "it": {
+    "title": "I grandi problemi",
+    "theory": "Si studia i grandi problemi, le sfide e le difficoltà del Novecento.",
+    "sample": "I grandi problemi del Novecento posero sfide e difficoltà alle popolazioni.",
+    "worked": "I grandi problemi del Novecento posero sfide e difficoltà alle popolazioni. Si studia le sfide e le difficoltà.",
+    "exercises": [
+     "I grandi problemi posero?",
+     "Le sfide erano?",
+     "Le difficoltà erano?",
+     "Le popolazioni?",
+     "Il Novecento fu complesso?"
+    ],
+    "test": [
+     "Quale furono i grandi problemi?",
+     "Quali erano le sfide?",
+     "Quali erano le difficoltà?",
+     "Quali erano le popolazioni coinvolte?",
+     "Quale fu il periodo contemporaneo?"
+    ],
+    "steps": [
+     "Ricordiamo i problemi.",
+     "Poi: Studiamo le sfide.",
+     "Verifichiamo le difficoltà."
+    ],
+    "answers": [
+     "sfide",
+     "gravi",
+     "gravi",
+     "trasformat",
+     "complesso"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l23": {
+   "it": {
+    "title": "La cooperazione internazionale",
+    "theory": "Si studia la cooperazione internazionale, le alleanze e le organizzazioni.",
+    "sample": "La cooperazione internazionale si sviluppò con alleanze e organizzazioni tra i popoli.",
+    "worked": "La cooperazione internazionale si sviluppò con alleanze e organizzazioni tra i popoli. Si studia la cooperazione e le organizzazioni.",
+    "exercises": [
+     "La cooperazione si?",
+     "Le alleanze erano?",
+     "Le organizzazioni erano?",
+     "I popoli partner?",
+     "La cooperazione fu duratura?"
+    ],
+    "test": [
+     "Quale fu la cooperazione?",
+     "Quale erano le alleanze?",
+     "Quali erano le organizzazioni?",
+     "Quale furono i popoli?",
+     "Quale fu lo sviluppo della cooperazione?"
+    ],
+    "steps": [
+     "Ricordiamo la cooperazione.",
+     "Studiamo le alleanze.",
+     "Verifichiamo le organizzazioni."
+    ],
+    "answers": [
+     "si sviluppò",
+     "numerose",
+     "numerose",
+     "coinvolti",
+     "efficace"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l24": {
+   "it": {
+    "title": "La società delle opportunità",
+    "theory": "Si studia la società delle opportunità, l’avanzamento e le possibilità.",
+    "sample": "La società delle opportunità offrì avanzamento e possibilità a molti.",
+    "worked": "La società delle opportunità offrì avanzamento e possibilità a molti. Si studia l’avanzamento e le opportunità.",
+    "exercises": [
+     "La società offrì?",
+     "L’avanzamento fu?",
+     "Le possibilità erano?",
+     "I molti?",
+     "La società fu attiva?"
+    ],
+    "test": [
+     "Quale offrì la società?",
+     "Quale fu l’avanzamento?",
+     "Quali erano le possibilità?",
+     "Quale erano i molti coinvolti?",
+     "Quale fu il carattere della società?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo l’avanzamento.",
+     "Verifichiamo le opportunità."
+    ],
+    "answers": [
+     "avanzamento",
+     "graduale",
+     "numerose",
+     "coinvolti",
+     "attiva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l25": {
+   "it": {
+    "title": "Il destino dei popoli",
+    "theory": "Si studia il destino dei popoli, le vicende e il loro percorso nel Novecento.",
+    "sample": "Il destino dei popoli si svolse in vicende diverse e percorsi complessi.",
+    "worked": "Il destino dei popoli si svolse in vicende diverse e percorsi complessi. Si studia le vicende e i percorsi.",
+    "exercises": [
+     "Il destino si?",
+     "Le vicende erano?",
+     "I percorsi erano?",
+     "I popoli interessati?",
+     "La storia fu complessa?"
+    ],
+    "test": [
+     "Quale fu il destino dei popoli?",
+     "Quale erano le vicende?",
+     "Quali erano i percorsi?",
+     "Quali erano i popoli?",
+     "Quale fu la storia secolare?"
+    ],
+    "steps": [
+     "Ricordiamo il destino.",
+     "Studiamo le vicende.",
+     "Verifichiamo i percorsi."
+    ],
+    "answers": [
+     "si svolse",
+     "diverse",
+     "complessi",
+     "trasformat",
+     "complessa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l26": {
+   "it": {
+    "title": "Eredità del Novecento",
+    "theory": "Si studia l’eredità del Novecento, i valori e le lezioni del secolo.",
+    "sample": "L’eredità del Novecento lasciò valori e lezioni che orientano il futuro.",
+    "worked": "L’eredità del Novecento lasciò valori e lezioni che orientano il futuro. Si studia i valori e le lezioni.",
+    "exercises": [
+     "L’eredità lasciò?",
+     "I valori erano?",
+     "Le lezioni erano?",
+     "Il futuro era?",
+     "Il secolo fu?"
+    ],
+    "test": [
+     "Quale lasciò l’eredità?",
+     "Quali erano i valori?",
+     "Quali erano le lezioni?",
+     "Quale era il futuro?",
+     "Quale fu il secolo recente?"
+    ],
+    "steps": [
+     "Ricordiamo l’eredità.",
+     "Poi: Studiamo i valori.",
+     "Verifichiamo le lezioni."
+    ],
+    "answers": [
+     "valori",
+     "di rinnovamento",
+     "di esperienza",
+     "orientato",
+     "trasformato"
+    ]
+   }
+  }
+ }
+}

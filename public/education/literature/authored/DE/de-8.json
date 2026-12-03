@@ -1,0 +1,930 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "6070009b218b24a4db00953715f7567598d5c9ca16953f97b011d4a175a0ece7",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Jahrgangsstufen 7/8) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 8 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Kurzgeschichten, Textinterpretation, lineare Erörterung, Sachtextanalyse, Werbung und Medien, Drama, Lyrik, indirekte Rede, Passiv, Sprachvarietäten, Zeichensetzung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 8",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Kurzgeschichten",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03",
+    "eu-year-de-lower-8-l04"
+   ]
+  },
+  {
+   "title": "Argumentieren und Erörtern",
+   "keys": [
+    "eu-year-de-lower-8-l05",
+    "eu-year-de-lower-8-l06",
+    "eu-year-de-lower-8-l07"
+   ]
+  },
+  {
+   "title": "Sachtexte und Medien",
+   "keys": [
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09",
+    "eu-year-de-lower-8-l10"
+   ]
+  },
+  {
+   "title": "Drama",
+   "keys": [
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12",
+    "eu-year-de-lower-8-l13"
+   ]
+  },
+  {
+   "title": "Lyrik",
+   "keys": [
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15"
+   ]
+  },
+  {
+   "title": "Ein Jugendroman",
+   "keys": [
+    "eu-year-de-lower-8-l16",
+    "eu-year-de-lower-8-l17"
+   ]
+  },
+  {
+   "title": "Grammatik und Sprache",
+   "keys": [
+    "eu-year-de-lower-8-l18",
+    "eu-year-de-lower-8-l19",
+    "eu-year-de-lower-8-l20",
+    "eu-year-de-lower-8-l21"
+   ]
+  },
+  {
+   "title": "Rechtschreibung und Zeichensetzung",
+   "keys": [
+    "eu-year-de-lower-8-l22",
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Merkmale der Kurzgeschichte",
+    "theory": "Die Kurzgeschichte entstand in Deutschland vor allem nach 1945 (Vorbild: amerikanische short story). Merkmale: geringer Umfang, unvermittelter Anfang, offenes Ende, Ausschnitt aus dem Alltag, wenige Figuren, oft ein Wendepunkt, einfache Alltagssprache und viel Unausgesprochenes.",
+    "sample": "Anfang: „Sie stand an der Bushaltestelle und zählte zum dritten Mal ihr Kleingeld.“ – Ende: „Der Bus kam. Sie stieg nicht ein.“",
+    "worked": "Der Leser wird ohne Einleitung mitten ins Geschehen versetzt; das offene Ende lässt ihn rätseln, warum sie nicht einsteigt.",
+    "exercises": [
+     "Untersuche eine Kurzgeschichte auf ihre Merkmale.",
+     "Schreibe einen unvermittelten Anfang.",
+     "Formuliere drei mögliche Fortsetzungen eines offenen Endes.",
+     "Vergleiche Kurzgeschichte und Märchen.",
+     "Bestimme den Wendepunkt einer Kurzgeschichte."
+    ],
+    "test": [
+     "Wann entstand die deutsche Kurzgeschichte vor allem?",
+     "Was ist ein unvermittelter Anfang?",
+     "Was bedeutet offenes Ende?",
+     "Welche Sprache ist typisch?",
+     "Wie endet das Beispiel?"
+    ],
+    "steps": [
+     "Prüfe Anfang und Ende des Textes.",
+     "Suche Wendepunkt, Figuren und Alltagssituation.",
+     "Ordne die Beobachtungen den Merkmalen zu.",
+     "Achtung: Nicht jede Kurzgeschichte hat alle Merkmale."
+    ],
+    "answers": [
+     "Nach 1945.",
+     "Die Handlung beginnt ohne Einleitung.",
+     "Der Ausgang bleibt ungeklärt.",
+     "Einfache Alltagssprache.",
+     "Sie steigt nicht in den Bus."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Eine Kurzgeschichte deuten",
+    "theory": "Beim Deuten erschließen wir die Bedeutung hinter der Handlung: Was erleben die Figuren, was bleibt unausgesprochen, welche Symbole (Gegenstände mit tieferer Bedeutung) gibt es? Eine Deutungshypothese wird am Text überprüft und mit Zitaten belegt.",
+    "sample": "In einer Geschichte stellt ein Vater jeden Abend einen Teller für den ausgezogenen Sohn auf den Tisch. Deutungshypothese: Der Teller ist ein Symbol für die Sehnsucht und die Unfähigkeit, den Abschied zu akzeptieren.",
+    "worked": "Der Teller wird mehrfach erwähnt (Wiederholung) und nie kommentiert – ein typisches Symbol. Die Hypothese wird mit diesen Stellen belegt.",
+    "exercises": [
+     "Formuliere eine Deutungshypothese zu einer Kurzgeschichte.",
+     "Finde ein Symbol und erkläre es.",
+     "Belege eine Aussage mit zwei Zitaten.",
+     "Schreibe einen inneren Monolog einer Figur.",
+     "Diskutiert verschiedene Deutungen."
+    ],
+    "test": [
+     "Was ist eine Deutungshypothese?",
+     "Was ist ein Symbol?",
+     "Wofür steht der Teller?",
+     "Wie belegt man eine Deutung?",
+     "Kann es mehrere Deutungen geben?"
+    ],
+    "steps": [
+     "Lies den Text mehrmals und notiere erste Eindrücke.",
+     "Formuliere eine Hypothese.",
+     "Prüfe und belege sie mit Textstellen.",
+     "Achtung: Deutungen müssen am Text begründbar sein."
+    ],
+    "answers": [
+     "Eine vorläufige Annahme über die Bedeutung des Textes.",
+     "Ein Gegenstand mit tieferer Bedeutung.",
+     "Für Sehnsucht und nicht akzeptierten Abschied.",
+     "Mit Zitaten und Zeilenangaben.",
+     "Ja, wenn sie am Text belegt sind."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Eine Textinterpretation schreiben",
+    "theory": "Eine schriftliche Interpretation hat Einleitung (Autor, Titel, Textsorte, Jahr, Thema, Deutungshypothese), Hauptteil (kurze Inhaltsangabe, Untersuchung von Figuren, Erzählweise, Sprache mit Belegen und Deutung) und Schluss (Ergebnis, Bezug zur Hypothese, eigene Wertung).",
+    "sample": "Hauptteil-Satz: Die kurzen, unvollständigen Sätze („Kalt. Still. Allein.“, Z. 14) spiegeln die Einsamkeit der Hauptfigur wider.",
+    "worked": "Beobachtung (kurze Sätze) + Beleg (Zitat, Zeile) + Deutung (Einsamkeit): Das ist der Dreischritt einer guten Interpretation.",
+    "exercises": [
+     "Schreibe eine Einleitung mit Deutungshypothese.",
+     "Bilde drei Sätze nach dem Dreischritt Beobachtung – Beleg – Deutung.",
+     "Schreibe einen Schluss mit Wertung.",
+     "Überarbeite eine Interpretation mit einer Checkliste.",
+     "Schreibe eine vollständige Interpretation."
+    ],
+    "test": [
+     "Was steht in der Einleitung?",
+     "Was ist der Dreischritt?",
+     "In welcher Zeitform schreibt man?",
+     "Was steht im Schluss?",
+     "Was spiegeln die kurzen Sätze im Beispiel?"
+    ],
+    "steps": [
+     "Formuliere Einleitung mit Hypothese.",
+     "Untersuche im Hauptteil Inhalt und Form im Dreischritt.",
+     "Schließe mit Ergebnis und Wertung.",
+     "Achtung: Nacherzählen ist keine Interpretation – immer deuten."
+    ],
+    "answers": [
+     "Autor, Titel, Textsorte, Jahr, Thema, Hypothese.",
+     "Beobachtung, Beleg, Deutung.",
+     "Im Präsens.",
+     "Ergebnis, Bezug zur Hypothese, Wertung.",
+     "Die Einsamkeit der Figur."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Kurzgeschichten produktiv: Perspektivwechsel",
+    "theory": "Produktive Verfahren helfen beim Verstehen: Wir erzählen eine Szene aus der Sicht einer anderen Figur, schreiben einen Brief oder Tagebucheintrag einer Figur oder eine Fortsetzung. Die neue Fassung muss zum Text passen (Figurenwissen, Sprache, Situation).",
+    "sample": "Tagebucheintrag der Mutter: „Heute stand sie wieder an der Haltestelle. Ich habe sie vom Fenster aus gesehen und nichts gesagt. Warum frage ich nie?“",
+    "worked": "Der Eintrag bleibt im Rahmen des Textes, macht aber Unausgesprochenes sichtbar – die Distanz zwischen Mutter und Tochter.",
+    "exercises": [
+     "Schreibe einen Tagebucheintrag einer Nebenfigur.",
+     "Erzähle den Wendepunkt aus einer anderen Perspektive.",
+     "Schreibe eine Fortsetzung zum offenen Ende.",
+     "Prüfe, ob deine Fassung zum Text passt.",
+     "Begründe deine Gestaltung in drei Sätzen."
+    ],
+    "test": [
+     "Was ist ein Perspektivwechsel?",
+     "Was muss eine produktive Fassung beachten?",
+     "Was macht der Tagebucheintrag sichtbar?",
+     "Nenne zwei produktive Verfahren.",
+     "Warum begründet man seine Gestaltung?"
+    ],
+    "steps": [
+     "Wähle eine Figur und eine Textstelle.",
+     "Schreibe aus ihrer Sicht mit passender Sprache.",
+     "Prüfe die Passung zum Originaltext.",
+     "Achtung: Die Figur weiß nur, was sie im Text wissen kann."
+    ],
+    "answers": [
+     "Die Geschichte aus Sicht einer anderen Figur erzählen.",
+     "Figurenwissen, Sprache und Situation.",
+     "Die Distanz zwischen Mutter und Tochter.",
+     "Tagebucheintrag und Fortsetzung.",
+     "Um zu zeigen, dass sie zum Text passt."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Die lineare Erörterung",
+    "theory": "In einer linearen (steigernden) Erörterung wird eine Frage aus einer Sicht untersucht (z. B. Welche Vorteile hat …?). Aufbau: Einleitung (Hinführung, Frage), Hauptteil mit Argumenten in steigender Reihenfolge, Schluss (Ergebnis, Ausblick). Eine Stoffsammlung und Gliederung gehen voraus.",
+    "sample": "Frage: Welche Vorteile hat ein Schüleraustausch? Gliederung: A Einleitung – B 1. Sprachkenntnisse, 2. neue Freundschaften, 3. Verständnis anderer Kulturen – C Schluss.",
+    "worked": "Die Gliederung ordnet die Argumente steigernd. Das wichtigste (Kulturverständnis) steht zuletzt.",
+    "exercises": [
+     "Erstelle eine Stoffsammlung zu: Warum sollte man ein Instrument lernen?",
+     "Ordne die Argumente in einer Gliederung.",
+     "Schreibe eine Einleitung mit aktuellem Anlass.",
+     "Verknüpfe Argumente mit Überleitungen.",
+     "Schreibe einen Schluss mit Ausblick."
+    ],
+    "test": [
+     "Was untersucht eine lineare Erörterung?",
+     "Wie ordnet man die Argumente?",
+     "Was steht im Schluss?",
+     "Was ist das stärkste Argument im Beispiel?",
+     "Was geht dem Schreiben voraus?"
+    ],
+    "steps": [
+     "Erstelle eine Stoffsammlung.",
+     "Gliedere und ordne steigernd.",
+     "Schreibe Einleitung, Hauptteil mit Überleitungen und Schluss.",
+     "Achtung: Jedes Argument in einem eigenen Absatz ausführen."
+    ],
+    "answers": [
+     "Eine Frage aus einer Sicht.",
+     "Steigernd.",
+     "Ergebnis und Ausblick.",
+     "Verständnis anderer Kulturen.",
+     "Stoffsammlung und Gliederung."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Argumente ausbauen: der Argumentationsdreischritt",
+    "theory": "Ein überzeugender Absatz entfaltet ein Argument vollständig: These, Begründung (Argument), Beleg oder Beispiel, Schlussfolgerung (Rückbezug zur These). Belege können Fakten, Statistiken, Expertenaussagen oder Erfahrungen sein.",
+    "sample": "Ein Austausch verbessert die Sprachkenntnisse erheblich (These), denn im Alltag muss man ständig die Fremdsprache sprechen (Begründung). So berichtete meine Schwester, dass sie nach drei Monaten in Frankreich fließend sprach (Beispiel). Deshalb lohnt sich ein Austausch sprachlich besonders (Rückbezug).",
+    "worked": "Alle vier Teile sind vorhanden; die Verknüpfungswörter denn, so, deshalb machen die Logik sichtbar.",
+    "exercises": [
+     "Baue ein Argument vollständig aus.",
+     "Ordne Belegarten zu: Statistik, Expertenaussage, Erfahrung.",
+     "Ergänze einen Rückbezug.",
+     "Bewerte die Überzeugungskraft verschiedener Belege.",
+     "Überarbeite einen schwachen Argumentationsabsatz."
+    ],
+    "test": [
+     "Welche Teile hat ein ausgebautes Argument?",
+     "Was ist ein Rückbezug?",
+     "Nenne zwei Arten von Belegen.",
+     "Welcher Beleg wird im Beispiel genutzt?",
+     "Welches Wort leitet die Begründung ein?"
+    ],
+    "steps": [
+     "Formuliere die These.",
+     "Begründe sie und stütze sie mit einem Beleg.",
+     "Führe am Ende zur These zurück.",
+     "Achtung: Ein persönliches Beispiel ist schwächer als eine Statistik."
+    ],
+    "answers": [
+     "These, Begründung, Beleg, Schlussfolgerung.",
+     "Die Rückführung zur These.",
+     "Statistik, Expertenaussage.",
+     "Eine persönliche Erfahrung.",
+     "denn."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Einen Kommentar oder Leserbrief schreiben",
+    "theory": "Ein Kommentar ist ein meinungsäußernder Zeitungstext: Er nennt den Anlass, bezieht klar Stellung, begründet mit Argumenten und endet mit einer Forderung oder Pointe. Ein Leserbrief reagiert auf einen erschienenen Artikel und nennt ihn zu Beginn.",
+    "sample": "Leserbrief: Zu Ihrem Artikel „Jugendzentrum vor dem Aus“ vom 3. Mai: Als Schülerin bin ich entsetzt. Das Jugendzentrum ist für viele von uns der einzige Treffpunkt … Ich fordere den Stadtrat auf, …",
+    "worked": "Bezug auf den Artikel, klare Position, Begründung und Forderung – Kennzeichen eines Leserbriefs.",
+    "exercises": [
+     "Schreibe einen Leserbrief zu einem Zeitungsartikel.",
+     "Formuliere eine pointierte Überschrift für einen Kommentar.",
+     "Finde Meinungssignale in einem Kommentar.",
+     "Formuliere eine Forderung als Schluss.",
+     "Vergleiche Kommentar und Bericht."
+    ],
+    "test": [
+     "Was ist ein Kommentar?",
+     "Womit beginnt ein Leserbrief?",
+     "Worauf bezieht sich der Beispielbrief?",
+     "Wie endet ein Kommentar oft?",
+     "Was unterscheidet Kommentar und Bericht?"
+    ],
+    "steps": [
+     "Nenne den Anlass oder Artikel.",
+     "Beziehe Stellung und begründe mit Argumenten.",
+     "Schließe mit Forderung oder Pointe.",
+     "Achtung: Sachlich bleiben, auch wenn man sich ärgert."
+    ],
+    "answers": [
+     "Ein meinungsäußernder Zeitungstext.",
+     "Mit dem Bezug auf den Artikel.",
+     "Auf den Artikel „Jugendzentrum vor dem Aus“.",
+     "Mit einer Forderung oder Pointe.",
+     "Der Kommentar bewertet, der Bericht informiert."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "Sachtexte analysieren",
+    "theory": "Bei der Sachtextanalyse untersuchen wir Thema, Absicht (informieren, überzeugen, appellieren), Aufbau, Argumentationsweise und sprachliche Mittel. Einleitung: Textsorte, Autor, Titel, Quelle, Jahr, Thema. Hauptteil: Inhalt und Gestaltung. Schluss: Bewertung.",
+    "sample": "Ein Zeitungsartikel über Plastikmüll beginnt mit dem Bild eines verendeten Seevogels, nennt dann Zahlen und endet mit dem Appell: „Jeder kann heute anfangen.“",
+    "worked": "Der emotionale Einstieg weckt Aufmerksamkeit, die Zahlen informieren, der Appell will zum Handeln bewegen – die Absicht ist überzeugend-appellierend.",
+    "exercises": [
+     "Bestimme die Absicht eines Sachtextes.",
+     "Gliedere einen Sachtext in Sinnabschnitte.",
+     "Finde sprachliche Mittel (Appell, Frage, Zahl).",
+     "Schreibe eine Einleitung zur Sachtextanalyse.",
+     "Bewerte die Überzeugungskraft eines Textes."
+    ],
+    "test": [
+     "Welche Absichten kann ein Sachtext haben?",
+     "Was steht in der Einleitung einer Analyse?",
+     "Wie beginnt der Artikel über Plastikmüll?",
+     "Was ist ein Appell?",
+     "Was ist die Absicht des Beispiels?"
+    ],
+    "steps": [
+     "Bestimme Thema und Absicht.",
+     "Untersuche Aufbau und sprachliche Mittel.",
+     "Erkläre ihre Wirkung und bewerte.",
+     "Achtung: Die Funktion der Mittel erklären, nicht nur aufzählen."
+    ],
+    "answers": [
+     "Informieren, überzeugen, appellieren.",
+     "Textsorte, Autor, Titel, Quelle, Jahr, Thema.",
+     "Mit dem Bild eines verendeten Seevogels.",
+     "Eine Aufforderung zum Handeln.",
+     "Überzeugen und zum Handeln auffordern."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Werbung untersuchen",
+    "theory": "Werbung will Aufmerksamkeit wecken und zum Kauf bewegen (AIDA: Attention, Interest, Desire, Action). Mittel sind Slogans, Bilder, Farben, Superlative, Neologismen, Reime, Fremdwörter und Vorbilder (Influencer). Kritische Fragen: Was wird versprochen? Was wird verschwiegen?",
+    "sample": "Slogan: „Frisch. Fruchtig. Fantastisch – Sunny Drink!“ Bild: Jugendliche am Strand.",
+    "worked": "Alliteration (F-F-F), Ellipsen, Lebensgefühl statt Produktinformation. Verschwiegen: Zuckergehalt.",
+    "exercises": [
+     "Untersuche eine Anzeige nach dem AIDA-Modell.",
+     "Finde sprachliche Mittel in fünf Slogans.",
+     "Erfinde einen Slogan für ein Schulfest.",
+     "Prüfe eine Influencer-Werbung kritisch.",
+     "Vergleiche Werbebotschaft und Produktinformation."
+    ],
+    "test": [
+     "Wofür steht AIDA?",
+     "Nenne drei sprachliche Werbemittel.",
+     "Welches Mittel nutzt „Frisch. Fruchtig. Fantastisch“?",
+     "Was verschweigt die Anzeige?",
+     "Was verkauft das Bild?"
+    ],
+    "steps": [
+     "Beschreibe Bild und Text der Anzeige.",
+     "Bestimme die Mittel und ordne sie AIDA zu.",
+     "Bewerte kritisch, was versprochen und verschwiegen wird.",
+     "Achtung: Werbung auf sozialen Medien ist oft als „Anzeige“ gekennzeichnet."
+    ],
+    "answers": [
+     "Attention, Interest, Desire, Action.",
+     "Slogan, Superlativ, Alliteration.",
+     "Alliteration und Ellipsen.",
+     "Den Zuckergehalt.",
+     "Ein Lebensgefühl."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Film: Kameraeinstellungen und ihre Wirkung",
+    "theory": "Filme erzählen mit Bildern. Einstellungsgrößen: Totale (Überblick), Halbtotale, Nahaufnahme (Gesicht, Gefühle), Detail. Perspektiven: Normalsicht, Froschperspektive (Figur wirkt mächtig), Vogelperspektive (Figur wirkt klein). Schnitt und Musik lenken die Wirkung.",
+    "sample": "Ein Junge steht allein auf einem riesigen Schulhof, von oben gefilmt (Totale, Vogelperspektive). Schnitt: Nahaufnahme seines Gesichts mit Tränen.",
+    "worked": "Die Vogelperspektive lässt ihn klein und verloren wirken, die Nahaufnahme zeigt seine Gefühle.",
+    "exercises": [
+     "Bestimme Einstellungsgrößen in einer Filmszene.",
+     "Zeichne ein Storyboard mit vier Einstellungen.",
+     "Erkläre die Wirkung der Froschperspektive.",
+     "Vergleiche Buch- und Filmfassung einer Szene.",
+     "Untersuche den Einsatz von Musik in einer Szene."
+    ],
+    "test": [
+     "Was zeigt eine Totale?",
+     "Wozu dient die Nahaufnahme?",
+     "Wie wirkt eine Figur in Froschperspektive?",
+     "Welche Perspektive nutzt das Beispiel zuerst?",
+     "Was ist ein Storyboard?"
+    ],
+    "steps": [
+     "Beschreibe Einstellungsgröße und Perspektive.",
+     "Erkläre ihre Wirkung im Zusammenhang.",
+     "Beziehe Schnitt und Musik ein.",
+     "Achtung: Wirkung immer auf die Handlung beziehen."
+    ],
+    "answers": [
+     "Den Überblick über den Ort.",
+     "Gefühle zu zeigen.",
+     "Mächtig.",
+     "Die Vogelperspektive.",
+     "Ein gezeichneter Ablaufplan der Einstellungen."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Drama: Aufbau und Fachbegriffe",
+    "theory": "Ein Drama wird für die Bühne geschrieben und besteht aus Dialogen, Monologen und Regieanweisungen. Es ist in Akte (Aufzüge) und Szenen (Auftritte) gegliedert. Das klassische Drama hat fünf Akte: Exposition, steigende Handlung, Höhepunkt/Wendepunkt, fallende Handlung, Katastrophe oder Lösung.",
+    "sample": "In einer Komödie stellt der erste Akt die verfeindeten Nachbarn vor (Exposition). Im dritten Akt verlieben sich ihre Kinder (Wendepunkt). Am Ende versöhnen sich alle (Lösung).",
+    "worked": "Die Akte folgen dem klassischen Bauplan. In der Komödie endet es glücklich, in der Tragödie mit einer Katastrophe.",
+    "exercises": [
+     "Ordne Begriffe zu: Akt, Szene, Monolog, Regieanweisung.",
+     "Bestimme die Exposition eines Dramas.",
+     "Unterscheide Komödie und Tragödie.",
+     "Zeichne den Aufbau eines Dramas als Pyramide.",
+     "Schreibe eine kurze Szene mit Monolog."
+    ],
+    "test": [
+     "Was ist eine Regieanweisung?",
+     "Was ist ein Monolog?",
+     "Wie viele Akte hat das klassische Drama?",
+     "Was passiert in der Exposition?",
+     "Wie endet eine Komödie?"
+    ],
+    "steps": [
+     "Kläre die Fachbegriffe.",
+     "Ordne die Handlung den Akten zu.",
+     "Bestimme die Dramenform (Komödie, Tragödie).",
+     "Achtung: Im Drama gibt es keinen Erzähler."
+    ],
+    "answers": [
+     "Hinweise zu Spiel, Bühne und Sprechweise.",
+     "Ein Selbstgespräch einer Figur.",
+     "Fünf.",
+     "Figuren und Konflikt werden vorgestellt.",
+     "Glücklich."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Dramenszenen untersuchen und spielen",
+    "theory": "Bei der Szenenanalyse untersuchen wir Situation, Gesprächsverlauf, Absichten und Beziehungen der Figuren und die Sprache (Redeanteile, Unterbrechungen, Fragen). Szenisches Spiel, Standbilder und Rollenbiografien helfen, Figuren zu verstehen.",
+    "sample": "Vater: Du gehst nicht! / Tochter: Aber … / Vater: Kein Aber! Schluss! / Die Tochter verlässt wortlos den Raum.",
+    "worked": "Der Vater dominiert (Ausrufe, Unterbrechung), die Tochter kommt kaum zu Wort. Ihr Schweigen und Abgang zeigen Protest.",
+    "exercises": [
+     "Untersuche die Redeanteile in einer Szene.",
+     "Baut ein Standbild zur Beziehung zweier Figuren.",
+     "Schreibe eine Rollenbiografie.",
+     "Spielt eine Szene mit unterschiedlicher Betonung.",
+     "Schreibe die Szene mit einem anderen Ausgang um."
+    ],
+    "test": [
+     "Was untersucht man in einer Szenenanalyse?",
+     "Wer dominiert im Beispiel?",
+     "Was zeigt das Schweigen der Tochter?",
+     "Was ist eine Rollenbiografie?",
+     "Wozu dient ein Standbild?"
+    ],
+    "steps": [
+     "Kläre die Situation der Szene.",
+     "Untersuche Gesprächsverlauf und Sprache.",
+     "Deute die Beziehungen der Figuren.",
+     "Achtung: Auch Pausen und Schweigen sind bedeutsam."
+    ],
+    "answers": [
+     "Situation, Gesprächsverlauf, Absichten, Sprache.",
+     "Der Vater.",
+     "Protest und Ohnmacht.",
+     "Eine Ich-Beschreibung aus Sicht der Figur.",
+     "Beziehungen sichtbar zu machen."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Eine Theaterkritik schreiben",
+    "theory": "Eine Theaterkritik (Rezension) informiert über eine Aufführung und bewertet sie. Sie nennt Stück, Autor, Theater, Regie, kurz den Inhalt, beschreibt Inszenierung (Bühnenbild, Kostüme, Schauspiel) und bewertet begründet.",
+    "sample": "Das Stadttheater zeigt Lessings Komödie „Minna von Barnhelm“ in einem modernen Bühnenbild aus Glas und Stahl. Besonders überzeugt die Darstellerin der Minna durch Witz und Tempo; der zweite Akt wirkt dagegen langatmig.",
+    "worked": "Information (Stück, Theater, Bühnenbild) und begründete Wertung (überzeugt durch …; wirkt langatmig) wechseln sich ab.",
+    "exercises": [
+     "Schreibe eine Kritik zu einer Schulaufführung.",
+     "Sammle Kriterien für eine Bewertung.",
+     "Formuliere positive und negative Urteile mit Begründung.",
+     "Vergleiche zwei Kritiken zur selben Aufführung.",
+     "Schreibe eine Überschrift für deine Kritik."
+    ],
+    "test": [
+     "Was ist eine Theaterkritik?",
+     "Welche Angaben gehören hinein?",
+     "Wer schrieb „Minna von Barnhelm“?",
+     "Was überzeugt im Beispiel?",
+     "Warum muss ein Urteil begründet sein?"
+    ],
+    "steps": [
+     "Informiere über Stück, Theater und Inhalt.",
+     "Beschreibe die Inszenierung.",
+     "Bewerte begründet und nenne Stärken und Schwächen.",
+     "Achtung: Nicht das Ende verraten."
+    ],
+    "answers": [
+     "Eine bewertende Besprechung einer Aufführung.",
+     "Stück, Autor, Theater, Regie, Inszenierung, Bewertung.",
+     "Gotthold Ephraim Lessing.",
+     "Die Darstellerin der Minna.",
+     "Damit der Leser es nachvollziehen kann."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Liebesgedichte aus verschiedenen Zeiten",
+    "theory": "Liebe ist ein zentrales Thema der Lyrik von den mittelalterlichen Minneliedern bis zur Gegenwart. Beim Vergleich betrachten wir, wie Liebe dargestellt wird (Sehnsucht, Glück, Schmerz), Sprache, Form und den historischen Hintergrund.",
+    "sample": "Mittelalter: „Dû bist mîn, ich bin dîn“ (um 1200, ein Liebesgruß). Modern: ein Gedicht in Chatsprache über eine Trennung per Nachricht.",
+    "worked": "Beide zeigen Zusammengehörigkeit bzw. ihren Verlust. Die Sprache verändert sich, das Thema bleibt.",
+    "exercises": [
+     "Vergleiche zwei Liebesgedichte.",
+     "Übertrage einen mittelhochdeutschen Vers ins Neuhochdeutsche.",
+     "Bestimme die Stimmung eines Liebesgedichts.",
+     "Schreibe ein modernes Liebesgedicht.",
+     "Finde Sprachbilder für Liebe."
+    ],
+    "test": [
+     "Was bedeutet „Dû bist mîn, ich bin dîn“?",
+     "Welche Gefühle zeigen Liebesgedichte?",
+     "Was vergleicht man?",
+     "Aus welcher Zeit stammt der erste Vers?",
+     "Was verändert sich über die Zeit?"
+    ],
+    "steps": [
+     "Lies beide Gedichte und bestimme das Liebesbild.",
+     "Untersuche Sprache und Form.",
+     "Beziehe den Entstehungszeitraum ein.",
+     "Achtung: Das lyrische Ich ist nicht der Dichter."
+    ],
+    "answers": [
+     "Du bist mein, ich bin dein.",
+     "Sehnsucht, Glück, Schmerz.",
+     "Darstellung, Sprache, Form, Zeit.",
+     "Aus dem Mittelalter (um 1200).",
+     "Sprache und Form."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Ein Gedicht schriftlich interpretieren",
+    "theory": "Eine Gedichtinterpretation nennt in der Einleitung Titel, Dichter, Jahr, Thema und Deutungshypothese. Im Hauptteil werden Inhalt (strophenweise), Form (Strophen, Reim, Metrum) und Sprache (Bilder, Klangmittel) untersucht und gedeutet. Der Schluss fasst zusammen und bewertet.",
+    "sample": "Die Personifikation „der Abend wiegt die Welt“ (V. 3) lässt die Natur fürsorglich erscheinen und unterstreicht die friedliche Stimmung.",
+    "worked": "Beobachtung (Personifikation) + Beleg (V. 3) + Deutung (fürsorglich, friedlich): Form und Inhalt werden verbunden.",
+    "exercises": [
+     "Schreibe eine Einleitung zu einem Gedicht.",
+     "Untersuche ein Gedicht strophenweise.",
+     "Verknüpfe Form und Inhalt in drei Sätzen.",
+     "Schreibe einen Schluss.",
+     "Überarbeite eine Interpretation."
+    ],
+    "test": [
+     "Was steht in der Einleitung?",
+     "Wie gibt man Verse an?",
+     "Was untersucht man im Hauptteil?",
+     "Was zeigt die Personifikation im Beispiel?",
+     "Warum verbindet man Form und Inhalt?"
+    ],
+    "steps": [
+     "Formuliere Einleitung und Hypothese.",
+     "Untersuche Inhalt, Form und Sprache mit Belegen.",
+     "Deute und schließe mit Zusammenfassung.",
+     "Achtung: Mit „V.“ für Vers zitieren, nicht mit Zeilen."
+    ],
+    "answers": [
+     "Titel, Dichter, Jahr, Thema, Hypothese.",
+     "Mit V. und Zahl.",
+     "Inhalt, Form, Sprache.",
+     "Die Natur wirkt fürsorglich.",
+     "Weil die Form die Aussage unterstützt."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Ganzschrift: Handlungsstränge und Erzählweise",
+    "theory": "In einem Roman können mehrere Handlungsstränge parallel verlaufen, sich kreuzen und zusammenführen. Wir untersuchen Erzählform, Erzählverhalten, Zeitgestaltung (Rückblenden) und wie Kapitel aufgebaut sind (Cliffhanger am Kapitelende).",
+    "sample": "Ein Roman erzählt abwechselnd aus der Sicht zweier Jugendlicher in verschiedenen Städten; erst im letzten Drittel treffen sie aufeinander. Jedes Kapitel endet mit einer offenen Frage.",
+    "worked": "Zwei Handlungsstränge mit wechselnder Perspektive erzeugen Spannung; die Cliffhanger treiben das Weiterlesen an.",
+    "exercises": [
+     "Stelle die Handlungsstränge deines Romans grafisch dar.",
+     "Bestimme die Erzählweise mit Belegen.",
+     "Finde drei Cliffhanger.",
+     "Erstelle einen Zeitstrahl mit Rückblenden.",
+     "Fasse den Roman in zehn Sätzen zusammen."
+    ],
+    "test": [
+     "Was ist ein Handlungsstrang?",
+     "Was ist ein Cliffhanger?",
+     "Wie viele Perspektiven hat der Beispielroman?",
+     "Wann treffen sich die Figuren?",
+     "Wozu dienen Rückblenden?"
+    ],
+    "steps": [
+     "Notiere beim Lesen die Handlungsstränge.",
+     "Untersuche Erzählweise und Zeitgestaltung.",
+     "Stelle die Struktur grafisch dar.",
+     "Achtung: Kapitel mit Seitenzahl notieren, um belegen zu können."
+    ],
+    "answers": [
+     "Eine zusammenhängende Handlungslinie.",
+     "Ein spannendes, offenes Kapitelende.",
+     "Zwei.",
+     "Im letzten Drittel.",
+     "Vorgeschichte zu erklären."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Eine Buchrezension schreiben",
+    "theory": "Eine Rezension stellt ein Buch vor und bewertet es. Sie enthält Angaben zum Buch, eine knappe Inhaltsangabe ohne das Ende zu verraten, die Untersuchung von Figuren, Sprache und Thema sowie eine begründete Empfehlung für eine Zielgruppe.",
+    "sample": "Fazit: Der Roman ist spannend und sprachlich einfach, behandelt aber ernste Themen wie Freundschaft und Verlust. Ich empfehle ihn Lesern ab 13 Jahren, die gern mitfühlen.",
+    "worked": "Das Fazit nennt Stärken (spannend, einfache Sprache) und Themen, begründet so die Wertung und nennt eine passende Zielgruppe.",
+    "exercises": [
+     "Schreibe eine Rezension zu deinem Jugendroman.",
+     "Formuliere einen spannenden Einstieg.",
+     "Bewerte Figuren und Sprache begründet.",
+     "Nenne eine Zielgruppe mit Begründung.",
+     "Vergleiche zwei Rezensionen zum gleichen Buch."
+    ],
+    "test": [
+     "Was ist eine Rezension?",
+     "Was darf man nicht verraten?",
+     "Für wen empfiehlt das Beispiel den Roman?",
+     "Welche Themen behandelt der Roman?",
+     "Was gehört ins Fazit?"
+    ],
+    "steps": [
+     "Gib Titel, Autor, Verlag und Jahr an.",
+     "Fasse den Inhalt knapp zusammen.",
+     "Bewerte begründet und gib eine Empfehlung.",
+     "Achtung: Das Ende nicht verraten (kein Spoiler)."
+    ],
+    "answers": [
+     "Eine bewertende Buchvorstellung.",
+     "Das Ende.",
+     "Für Leser ab 13 Jahren.",
+     "Freundschaft und Verlust.",
+     "Begründete Wertung und Empfehlung."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Indirekte Rede mit dem Konjunktiv I",
+    "theory": "Mit der indirekten Rede geben wir wieder, was jemand gesagt hat, ohne uns die Aussage zu eigen zu machen. Sie steht im Konjunktiv I (er sagt, er komme / sei / habe). Gleicht der Konjunktiv I dem Indikativ, verwenden wir den Konjunktiv II (sie sagen, sie hätten).",
+    "sample": "Direkt: Der Trainer sagt: „Wir haben hart trainiert.“ Indirekt: Der Trainer sagt, sie hätten hart trainiert.",
+    "worked": "„sie haben“ (Konj. I) gleicht dem Indikativ, daher Konjunktiv II „hätten“. Pronomen werden angepasst (wir → sie).",
+    "exercises": [
+     "Forme in indirekte Rede um: Sie sagt: „Ich bin müde.“",
+     "Bilde den Konjunktiv I von sein, haben, können.",
+     "Ersetze undeutliche Formen durch Konjunktiv II.",
+     "Gib ein Interview in indirekter Rede wieder.",
+     "Finde indirekte Rede in einem Zeitungsartikel."
+    ],
+    "test": [
+     "Wozu dient die indirekte Rede?",
+     "Bilde den Konjunktiv I: er kommt.",
+     "Wann verwendet man den Konjunktiv II?",
+     "Was passiert mit den Pronomen?",
+     "Forme um: Er sagt: „Ich habe Hunger.“"
+    ],
+    "steps": [
+     "Wandle die Pronomen um.",
+     "Setze das Verb in den Konjunktiv I.",
+     "Gleicht er dem Indikativ, nimm Konjunktiv II.",
+     "Achtung: Ein „dass“ ist möglich, aber nicht nötig."
+    ],
+    "answers": [
+     "Um Aussagen anderer neutral wiederzugeben.",
+     "er komme.",
+     "Wenn Konjunktiv I und Indikativ gleich sind.",
+     "Sie werden angepasst.",
+     "Er sagt, er habe Hunger."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Vorgangs- und Zustandspassiv",
+    "theory": "Das Vorgangspassiv beschreibt einen Vorgang (Die Tür wird geschlossen: werden + Partizip II). Das Zustandspassiv beschreibt das Ergebnis (Die Tür ist geschlossen: sein + Partizip II). In Sachtexten und Anleitungen ist das Passiv häufig.",
+    "sample": "Das Museum wird um 18 Uhr abgeschlossen. Um 19 Uhr ist es abgeschlossen.",
+    "worked": "wird abgeschlossen: Vorgang. ist abgeschlossen: Zustand danach.",
+    "exercises": [
+     "Bilde Vorgangs- und Zustandspassiv: das Fenster öffnen.",
+     "Bestimme die Passivform in fünf Sätzen.",
+     "Formuliere eine Versuchsanleitung im Passiv.",
+     "Forme Passivsätze ins Aktiv um.",
+     "Erkläre die Wirkung des Passivs in einem Sachtext."
+    ],
+    "test": [
+     "Wie bildet man das Zustandspassiv?",
+     "Was beschreibt das Vorgangspassiv?",
+     "Bestimme: Die Arbeit ist erledigt.",
+     "Warum ist Passiv in Sachtexten häufig?",
+     "Bestimme: wird abgeschlossen."
+    ],
+    "steps": [
+     "Prüfe das Hilfsverb.",
+     "werden → Vorgangspassiv; sein → Zustandspassiv.",
+     "Prüfe, ob ein Vorgang oder ein Ergebnis gemeint ist.",
+     "Achtung: „ist gegangen“ ist Perfekt Aktiv, kein Passiv."
+    ],
+    "answers": [
+     "sein + Partizip II.",
+     "Einen Vorgang.",
+     "Zustandspassiv.",
+     "Der Vorgang ist wichtiger als der Handelnde.",
+     "Vorgangspassiv."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Sprachvarietäten: Standardsprache, Dialekt, Jugendsprache",
+    "theory": "Deutsch gibt es in vielen Varietäten: Standardsprache (überregional, Schule, Medien), Dialekte (regional, z. B. Hessisch, Bairisch), Umgangssprache, Fachsprachen und Jugendsprache. Je nach Situation wählen wir die angemessene Varietät.",
+    "sample": "Hessisch: „Ei gude, wie?“ – Standard: „Hallo, wie geht es dir?“ – Jugendsprache: „Na, alles gut bei dir?“",
+    "worked": "Drei Varietäten für denselben Gruß. In einer Bewerbung wäre nur die Standardsprache angemessen.",
+    "exercises": [
+     "Übersetze einen Dialektsatz in die Standardsprache.",
+     "Sammle Wörter der Jugendsprache und erkläre sie.",
+     "Ordne Situationen passende Varietäten zu.",
+     "Erkläre, warum Fachsprache nötig ist.",
+     "Diskutiert: Gefährdet Jugendsprache die Standardsprache?"
+    ],
+    "test": [
+     "Was ist Standardsprache?",
+     "Nenne zwei deutsche Dialekte.",
+     "Was bedeutet „Ei gude, wie?“?",
+     "Wann ist Standardsprache nötig?",
+     "Was ist Fachsprache?"
+    ],
+    "steps": [
+     "Bestimme die Situation und den Adressaten.",
+     "Wähle die passende Sprachvarietät.",
+     "Prüfe die Wirkung deiner Wortwahl.",
+     "Achtung: Dialekt ist keine falsche Sprache, sondern eine regionale Varietät."
+    ],
+    "answers": [
+     "Die überregionale, genormte Sprache.",
+     "Hessisch und Bairisch.",
+     "Hallo, wie geht es dir?",
+     "In offiziellen Situationen.",
+     "Die Sprache eines Fachgebiets."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Sprachwandel und Wortherkunft",
+    "theory": "Sprache verändert sich ständig: Wörter verschwinden (Base für Cousine), ändern ihre Bedeutung (geil: früher „übermütig“) oder kommen hinzu (Anglizismen wie Handy, Download). Herkunftswörterbücher erklären Etymologie.",
+    "sample": "„Hochzeit“ bedeutete im Mittelalter „hohes Fest“ allgemein. „Maus“ bezeichnet heute auch ein Computergerät.",
+    "worked": "Bedeutungsverengung (Hochzeit) und Bedeutungserweiterung (Maus) sind typische Formen des Sprachwandels.",
+    "exercises": [
+     "Finde fünf Anglizismen und deutsche Entsprechungen.",
+     "Erkläre eine Bedeutungsveränderung.",
+     "Schlage die Herkunft von „Fenster“ nach.",
+     "Sammle veraltete Wörter.",
+     "Diskutiert über Anglizismen."
+    ],
+    "test": [
+     "Was ist ein Anglizismus?",
+     "Was bedeutete „Hochzeit“ früher?",
+     "Welche Form des Sprachwandels zeigt „Maus“?",
+     "Was untersucht die Etymologie?",
+     "Nenne ein veraltetes Wort."
+    ],
+    "steps": [
+     "Vergleiche frühere und heutige Bedeutung.",
+     "Bestimme die Art des Wandels (Erweiterung, Verengung, Entlehnung).",
+     "Prüfe im Herkunftswörterbuch.",
+     "Achtung: Sprachwandel ist normal, kein Verfall."
+    ],
+    "answers": [
+     "Ein Wort aus dem Englischen.",
+     "Ein hohes Fest allgemein.",
+     "Bedeutungserweiterung.",
+     "Die Herkunft der Wörter.",
+     "Base (für Cousine)."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Kommasetzung im Überblick",
+    "theory": "Kommas trennen: Aufzählungen, Haupt- und Nebensätze, Einschübe (Appositionen, eingeschobene Nebensätze), Anreden und Ausrufe, entgegensetzende Konjunktionen, erweiterte Infinitivgruppen mit Signalwort. Die Regeln lassen sich an der Satzstruktur prüfen.",
+    "sample": "Als wir ankamen, begrüßte uns Herr Kunz, der Hausmeister, freundlich, aber knapp, um gleich wieder zu arbeiten.",
+    "worked": "Nebensatz (Als …), Apposition (der Hausmeister), entgegensetzend (aber), Infinitivgruppe mit um.",
+    "exercises": [
+     "Begründe jedes Komma im Beispielsatz.",
+     "Setze Kommas in einem Text ohne Zeichen.",
+     "Erstelle eine Kommaregel-Übersicht.",
+     "Schreibe Sätze zu jeder Regel.",
+     "Korrigiert gegenseitig eure Texte."
+    ],
+    "test": [
+     "Nenne vier Kommaregeln.",
+     "Warum steht ein Komma nach „ankamen“?",
+     "Was ist „der Hausmeister“?",
+     "Warum steht vor „um“ ein Komma?",
+     "Steht vor „und“ in Aufzählungen ein Komma?"
+    ],
+    "steps": [
+     "Bestimme die Satzstruktur (Prädikate zählen).",
+     "Suche Nebensätze, Einschübe und Signalwörter.",
+     "Wende die passende Regel an.",
+     "Achtung: Jedes finite Verb zeigt einen Teilsatz an."
+    ],
+    "answers": [
+     "Aufzählung, Nebensatz, Einschub, Anrede.",
+     "Ein Nebensatz endet.",
+     "Eine Apposition.",
+     "Infinitivgruppe mit um.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Groß- und Kleinschreibung bei Eigennamen und Herkunftsbezeichnungen",
+    "theory": "Eigennamen schreibt man groß, auch mehrteilige mit Adjektiv (das Rote Meer, der Westfälische Friede). Ableitungen von geografischen Namen auf -er schreibt man immer groß (Frankfurter Würstchen), auf -isch klein, wenn sie kein Teil eines Namens sind (hessische Dörfer).",
+    "sample": "Wir fuhren über die Schwäbische Alb zum Berliner Fernsehturm und kauften italienisches Eis.",
+    "worked": "Schwäbische Alb: Eigenname (groß). Berliner: Ableitung auf -er (groß). italienisches: -isch, kein Name (klein).",
+    "exercises": [
+     "Schreibe richtig: der (S/s)tille Ozean.",
+     "Schreibe richtig: (W/w)iener Schnitzel.",
+     "Schreibe richtig: die (D/d)eutsche Sprache.",
+     "Finde fünf mehrteilige Eigennamen.",
+     "Korrigiere einen Reisebericht."
+    ],
+    "test": [
+     "Wie schreibt man Ableitungen auf -er?",
+     "Wie schreibt man „hessisch“ meist?",
+     "Schreibe richtig: das (R/r)ote Meer.",
+     "Warum ist „Schwäbische Alb“ groß?",
+     "Schreibe richtig: (F/f)rankfurter Würstchen."
+    ],
+    "steps": [
+     "Prüfe, ob es ein Eigenname ist.",
+     "Ableitung auf -er → immer groß.",
+     "-isch ohne Namensteil → klein.",
+     "Achtung: Im Zweifel im Wörterbuch nachschlagen."
+    ],
+    "answers": [
+     "Groß.",
+     "Klein.",
+     "das Rote Meer.",
+     "Es ist ein Eigenname.",
+     "Frankfurter Würstchen."
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Fachbegriffe und Fremdwörter: Schreibung und Bedeutung",
+    "theory": "Fachsprachen enthalten viele Fremdwörter aus dem Griechischen und Lateinischen. Kenntnisse über Wortbausteine helfen: bio- (Leben), -logie (Lehre), tele- (fern), geo- (Erde), -graf/-graph (schreiben). Für viele gilt eine eingedeutschte und eine fremde Schreibung (Grafik/Graphik).",
+    "sample": "Biologie = Lehre vom Leben. Geografie = Erdbeschreibung. Telefon = Fernstimme.",
+    "worked": "Die Zerlegung in Bausteine erklärt Bedeutung und Schreibung.",
+    "exercises": [
+     "Zerlege: Thermometer, Autobiografie.",
+     "Finde Wörter mit tele-, bio-, geo-.",
+     "Erkläre fünf Fachbegriffe aus dem Deutschunterricht.",
+     "Notiere Doppelschreibungen nach Duden.",
+     "Erstelle ein Fremdwörterquiz."
+    ],
+    "test": [
+     "Was bedeutet „bio“?",
+     "Was bedeutet „-logie“?",
+     "Was bedeutet „Geografie“?",
+     "Was bedeutet „tele“?",
+     "Nenne eine Doppelschreibung."
+    ],
+    "steps": [
+     "Zerlege das Wort in Bausteine.",
+     "Kläre die Bedeutung jedes Bausteins.",
+     "Prüfe die Schreibung im Wörterbuch.",
+     "Achtung: Bei Doppelschreibungen eine Form einheitlich verwenden."
+    ],
+    "answers": [
+     "Leben.",
+     "Lehre.",
+     "Erdbeschreibung.",
+     "Fern.",
+     "Grafik/Graphik."
+    ]
+   }
+  }
+ }
+}

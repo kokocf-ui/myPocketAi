@@ -15,17 +15,29 @@ const urls=[];
 const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','./public/education/');return {ok:true,json:async()=>JSON.parse(await read(path))}};
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'history',storage:null,fetcher});
 assert.equal(urls[0],'/education/history/authored/catalog.json');
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','ES','FR','GB-ENG','IT','MD','PL','RO']);
+// Germany (Hessen G9): Geschichte from grade 6, Oberstufe 11-13, Bachelor years 1-3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['10','11','12','13','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
+// France (BO 2020 cycles 3–4, BO 2019 lycée): Histoire from CM1 to terminale, Licence Histoire L1–L3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='FR').map(y=>y.grade).sort(),['1re','2nde','3e','4e','5e','6e','CM1','CM2','terminale','uni-ba-1','uni-ba-2','uni-ba-3']);
+// Spain: Historia y ciencias sociales P1-P6, ESO 1-4, Bachillerato 1-2.
+assert.deepEqual(loaded.years.filter(y=>y.country==='ES').map(y=>y.grade).sort(),['B1','B2','ESO1','ESO2','ESO3','ESO4','P1','P2','P3','P4','P5','P6','uni-ba-1','uni-ba-2','uni-ba-3']);
+// Poland: classes I-VIII, Liceum L1-L4.
+assert.deepEqual(loaded.years.filter(y=>y.country==='PL').map(y=>y.grade).sort(),['I','II','III','IV','L1','L2','L3','L4','V','VI','VII','VIII','uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.deepEqual(loaded.years.filter(y=>y.country==='MD').map(y=>y.grade).sort(),['1','10','11','12','2','3','4','5','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.deepEqual(loaded.years.filter(y=>y.country==='GB-ENG').map(y=>y.grade).sort(),['Y1','Y10','Y11','Y12','Y13','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9']);
+const LANG={RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'},LABEL={RO:/Istorie/,MD:/Istorie/,'GB-ENG':/History/,DE:/Geschichte/,FR:/Histoire/,IT:/Storia/,ES:/Historia/,PL:/Historia/};
 for(const entry of loaded.years){
- assert.equal(entry.country,'RO');
- if(entry.stage==='beginner')assert.equal(entry.grade,'4','RO History starts in grade 4');
- const pack=await literatureLoadNationalYear(entry,'ro',{subject:'history',storage:null,fetcher});
- assert.ok(urls.at(-1).startsWith('/education/history/authored/RO/'));
+ const RO=entry.country==='RO',lang=LANG[entry.country];
+ if(RO&&entry.stage==='beginner')assert.equal(entry.grade,'4','RO History starts in grade 4');
+ const pack=await literatureLoadNationalYear(entry,lang,{subject:'history',storage:null,fetcher});
+ assert.ok(urls.at(-1).startsWith('/education/history/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=24);
- assert.match(pack.labels[0],/Istorie/);
+ assert.match(pack.labels[0],LABEL[entry.country]);
  for(const key of Object.keys(pack.chapters)){
-  const row=pack.chapters[key].ro;
-  assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
-  const m=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
+  const row=pack.chapters[key][lang];
+  if(RO)assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
+  const m=literatureNationalYearMaterial({pack,country:entry.country,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
   assert.ok(m.text.includes(row.answers[4]),'test shows answers');
  }
 }

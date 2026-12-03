@@ -18,17 +18,31 @@ const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','.
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'computing',storage:null,fetcher});
 assert.equal(urls[0],'/education/computing/authored/catalog.json');
 const allowed={lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']};
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','ES','FR','GB-ENG','IT','MD','PL','RO']);
+// Germany (Hessen): Informatik only Wahlpflicht in Sek I → Oberstufe 11-13 + Bachelor Informatik 1-3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['11','12','13','uni-ba-1','uni-ba-2','uni-ba-3']);
+// France: SNT 2nde, NSI 1re/Terminale + Licence Informatique L1-L3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='FR').map(y=>y.grade).sort(),['1re','2nde','terminale','uni-ba-1','uni-ba-2','uni-ba-3']);
+// Spain: Informática ESO 1-4, Bachillerato 1-2.
+assert.deepEqual(loaded.years.filter(y=>y.country==='ES').map(y=>y.grade).sort(),['B1','B2','ESO1','ESO2','ESO3','ESO4','uni-ba-1','uni-ba-2','uni-ba-3']);
+// Poland: Informática I-VIII, Liceum L1-L4.
+assert.deepEqual(loaded.years.filter(y=>y.country==='PL').map(y=>y.grade).sort(),['I','II','III','IV','L1','L2','L3','L4','V','VI','VII','VIII','uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.deepEqual(loaded.years.filter(y=>y.country==='MD').map(y=>y.grade).sort(),['1','10','11','12','2','3','4','5','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.deepEqual(loaded.years.filter(y=>y.country==='GB-ENG').map(y=>y.grade).sort(),['Y1','Y10','Y11','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9']);
+// Italy: Tecnologia e informatica across all grades — P1-P5 (primo ciclo), M1-M3, S1-S5 (licei), Laurea in Informatica anni 1-3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='IT').map(y=>y.grade).sort(),['M1','M2','M3','P1','P2','P3','P4','P5','S1','S2','S3','S4','S5','uni-ba-1','uni-ba-2','uni-ba-3']);
+const LANG={RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'},LABEL={RO:/Informatic|TIC/,MD:/Informatic/,'GB-ENG':/Computing/,DE:/Informatik/,FR:/Informatique|Licence|SNT|NSI/,IT:/Informatica/,ES:/Informática/,PL:/Informatyka/};
 for(const entry of loaded.years){
- assert.equal(entry.country,'RO');
- assert.ok(allowed[entry.stage]?.includes(entry.grade),'RO Computing starts in grade 5; high school has Informatics and TIC tracks: '+entry.stage+' '+entry.grade);
- const pack=await literatureLoadNationalYear(entry,'ro',{subject:'computing',storage:null,fetcher});
- assert.ok(urls.at(-1).startsWith('/education/computing/authored/RO/'));
+ const RO=entry.country==='RO',lang=LANG[entry.country];
+ if(RO)assert.ok(allowed[entry.stage]?.includes(entry.grade),'RO Computing starts in grade 5; high school has Informatics and TIC tracks: '+entry.stage+' '+entry.grade);
+ const pack=await literatureLoadNationalYear(entry,lang,{subject:'computing',storage:null,fetcher});
+ assert.ok(urls.at(-1).startsWith('/education/computing/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=24);
- assert.match(pack.labels[0],/Informatic|TIC/);
+ assert.match(pack.labels[0],LABEL[entry.country]);
  for(const key of Object.keys(pack.chapters)){
-  const row=pack.chapters[key].ro;
-  assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
-  const m=literatureNationalYearMaterial({pack,country:'RO',stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
+  const row=pack.chapters[key][lang];
+  if(RO)assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
+  const m=literatureNationalYearMaterial({pack,country:entry.country,stage:entry.stage,grade:entry.grade,topicKey:key,mode:'test'});
   assert.ok(m.text.includes(row.answers[4]),'test shows answers');
  }
 }

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P2",
+ "version": "a68d391f957c1a4e2cf52a71c683852f12c644a87156ef609844a6968fba6c14",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il curricolo (D.M. 254/2012), ancora in vigore nel 2026/27 per la classe seconda primaria: Italiano — ascolto e parlato, lettura, scrittura, acquisizione ed espansione del lessico, elementi di grammatica e riflessione sugli usi della lingua (obiettivi al termine della classe terza); sequenza come nei libri di classe seconda",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Italiano · Classe seconda primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Suoni difficili e ortografia",
+   "keys": [
+    "eu-year-it-beginner-p2-l01",
+    "eu-year-it-beginner-p2-l02",
+    "eu-year-it-beginner-p2-l03",
+    "eu-year-it-beginner-p2-l04",
+    "eu-year-it-beginner-p2-l05",
+    "eu-year-it-beginner-p2-l06"
+   ]
+  },
+  {
+   "title": "Leggere e capire",
+   "keys": [
+    "eu-year-it-beginner-p2-l07",
+    "eu-year-it-beginner-p2-l08",
+    "eu-year-it-beginner-p2-l09",
+    "eu-year-it-beginner-p2-l10",
+    "eu-year-it-beginner-p2-l11",
+    "eu-year-it-beginner-p2-l12"
+   ]
+  },
+  {
+   "title": "Le parole e la frase",
+   "keys": [
+    "eu-year-it-beginner-p2-l13",
+    "eu-year-it-beginner-p2-l14",
+    "eu-year-it-beginner-p2-l15",
+    "eu-year-it-beginner-p2-l16",
+    "eu-year-it-beginner-p2-l17",
+    "eu-year-it-beginner-p2-l18"
+   ]
+  },
+  {
+   "title": "Scrivere e comunicare",
+   "keys": [
+    "eu-year-it-beginner-p2-l19",
+    "eu-year-it-beginner-p2-l20",
+    "eu-year-it-beginner-p2-l21",
+    "eu-year-it-beginner-p2-l22",
+    "eu-year-it-beginner-p2-l23",
+    "eu-year-it-beginner-p2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p2-l01": {
+   "it": {
+    "title": "Le sillabe e la divisione delle parole",
+    "theory": "Ogni parola è formata da sillabe, cioè gruppi di lettere che si pronunciano con una sola emissione di voce. Ogni sillaba contiene almeno una vocale. Le doppie si dividono a metà (gat-to) e i gruppi come gn, gl, sc, ch restano insieme nella stessa sillaba (ba-gno).",
+    "sample": "Ca-sa ha due sillabe. Pa-ta-ta ne ha tre. Gat-to si divide tra le due t.",
+    "worked": "Battendo le mani su far-fal-la contiamo tre colpi: la parola ha tre sillabe e le due l si separano.",
+    "exercises": [
+     "Dividi in sillabe la parola «tavolo».",
+     "Dividi in sillabe la parola «sasso».",
+     "Quante sillabe ha «cioccolato»?",
+     "Dividi in sillabe la parola «bagno».",
+     "Scrivi una parola con quattro sillabe."
+    ],
+    "test": [
+     "Quante sillabe ha «farfalla»?",
+     "Come si divide «gatto»?",
+     "Quante sillabe ha «patata»?",
+     "Come si divide «tavolo»?",
+     "Come si divide «sasso»?"
+    ],
+    "steps": [
+     "Leggi la parola lentamente ad alta voce.",
+     "Batti le mani a ogni sillaba che senti.",
+     "Controlla che ogni sillaba abbia una vocale."
+    ],
+    "answers": [
+     "tre",
+     "gat-to",
+     "tre",
+     "ta-vo-lo",
+     "sas-so"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l02": {
+   "it": {
+    "title": "CA, CO, CU, CHI, CHE e CIA, CIO, CIU, CI, CE",
+    "theory": "La lettera C ha due suoni. Il suono duro si scrive ca, co, cu, chi, che: per avere il suono duro davanti a e e i serve la lettera h. Il suono dolce si scrive ce, ci, cia, cio, ciu: davanti ad a, o, u serve la i, che non si legge da sola.",
+    "sample": "Cane, cuore, chiave, perché hanno il suono duro. Cena, ciliegia, ciao hanno il suono dolce.",
+    "worked": "Per scrivere «chiodo» con il suono duro davanti alla i aggiungo la h: c più h più i fa chi-o-do.",
+    "exercises": [
+     "Scrivi tre parole con il suono «che».",
+     "Scrivi tre parole con il suono «cia».",
+     "Completa: ...ave (oggetto per aprire la porta).",
+     "Completa: ...lo (sopra di noi, azzurro).",
+     "Trova l’errore: «ciesa, chiodo, cuoco»."
+    ],
+    "test": [
+     "Quale lettera serve per il suono duro davanti a e e i?",
+     "Come si scrive l’oggetto che apre la porta?",
+     "Il suono di «cena» è duro o dolce?",
+     "Come si scrive correttamente «ciesa»?",
+     "Quale lettera serve per il suono dolce davanti a o?"
+    ],
+    "steps": [
+     "Ascolta se il suono è duro o dolce.",
+     "Guarda la vocale che segue la C.",
+     "Aggiungi h oppure i se serve."
+    ],
+    "answers": [
+     "la h",
+     "chiave",
+     "dolce",
+     "chiesa",
+     "la i"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l03": {
+   "it": {
+    "title": "GA, GO, GU, GHI, GHE e GIA, GIO, GIU, GI, GE",
+    "theory": "Anche la lettera G ha un suono duro e un suono dolce. Il suono duro si scrive ga, go, gu, ghi, ghe. Il suono dolce si scrive ge, gi, gia, gio, giu. La regola è uguale a quella della C: la h indurisce il suono, la i lo addolcisce davanti ad a, o, u.",
+    "sample": "Gatto, gufo, ghiro, spaghetti hanno il suono duro. Gelato, giraffa, giostra hanno il suono dolce.",
+    "worked": "In «funghi» la h tiene duro il suono della g davanti alla i: senza h leggeremmo «fungi», con il suono dolce.",
+    "exercises": [
+     "Scrivi tre parole con il suono «ghe».",
+     "Scrivi tre parole con il suono «gio».",
+     "Completa: ...ro (piccolo animale che dorme in inverno).",
+     "Completa: ...ostra (al luna park).",
+     "Scrivi il plurale di «fungo»."
+    ],
+    "test": [
+     "Come si scrive il plurale di «fungo»?",
+     "Il suono di «gelato» è duro o dolce?",
+     "Come si scrive l’animale che dorme in inverno?",
+     "Come si scrive il gioco del luna park con i cavalli?",
+     "Quale lettera indurisce il suono della g davanti a i?"
+    ],
+    "steps": [
+     "Pronuncia la parola ad alta voce.",
+     "Decidi se il suono è duro o dolce.",
+     "Scegli tra gh, g e gi."
+    ],
+    "answers": [
+     "funghi",
+     "dolce",
+     "ghiro",
+     "giostra",
+     "la h"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l04": {
+   "it": {
+    "title": "GN, GL e SC",
+    "theory": "Alcuni suoni si scrivono con due o tre lettere. GN si scrive quasi sempre senza i (ragno, bagno), tranne in poche parole come «compagnia». GLI si scrive con la i (figlio, coniglio). SC ha un suono duro (scuola, schiena) e un suono dolce (scena, sciarpa).",
+    "sample": "Il ragno tesse la tela. Il coniglio mangia la carota. A scuola porto la sciarpa.",
+    "worked": "In «sciarpa» serve la i dopo sc per avere il suono dolce davanti ad a: sci-ar-pa, non «scarpa», che è un’altra parola.",
+    "exercises": [
+     "Scrivi tre parole con gn.",
+     "Scrivi tre parole con gli.",
+     "Completa: co...o (animale con le orecchie lunghe).",
+     "Completa: ...uola (dove vanno i bambini).",
+     "Trova la differenza tra «scarpa» e «sciarpa»."
+    ],
+    "test": [
+     "Come si scrive l’animale con le orecchie lunghe?",
+     "Come si scrive il luogo dove si studia?",
+     "«Ragno» si scrive con o senza i dopo gn?",
+     "Che cosa si mette al collo d’inverno?",
+     "Che cosa si mette al piede?"
+    ],
+    "steps": [
+     "Ascolta il suono speciale.",
+     "Ricorda la regola di gn, gli e sc.",
+     "Scrivi e rileggi la parola."
+    ],
+    "answers": [
+     "coniglio",
+     "scuola",
+     "senza i",
+     "la sciarpa",
+     "la scarpa"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l05": {
+   "it": {
+    "title": "Le doppie",
+    "theory": "Alcune parole hanno due consonanti uguali vicine: sono le doppie. Le doppie si sentono pronunciando la parola con più forza su quella consonante. Una doppia può cambiare il significato: «pala» e «palla» sono parole diverse.",
+    "sample": "La palla rotola. Il nonno legge il giornale. La gatta dorme sul letto.",
+    "worked": "Leggo «nono» e «nonno»: nella seconda la n si pronuncia più forte, quindi si scrive con la doppia e indica il papà della mamma o del papà.",
+    "exercises": [
+     "Scrivi la parola giusta: «pala» o «palla» per giocare?",
+     "Scrivi tre parole con la doppia t.",
+     "Completa: ga...o (animale che miagola).",
+     "Spiega la differenza tra «caro» e «carro».",
+     "Trova la doppia in «cappello»."
+    ],
+    "test": [
+     "Con quale parola si gioca a calcio, «pala» o «palla»?",
+     "Come si scrive l’animale che miagola?",
+     "Che cosa indica «nonno»?",
+     "Quale parola indica un veicolo, «caro» o «carro»?",
+     "Quale doppia c’è in «cappello»?"
+    ],
+    "steps": [
+     "Pronuncia la parola lentamente.",
+     "Ascolta se una consonante è più forte.",
+     "Scrivi la doppia e controlla il significato."
+    ],
+    "answers": [
+     "palla",
+     "gatto",
+     "il papà della mamma o del papà",
+     "carro",
+     "la doppia p e la doppia l"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l06": {
+   "it": {
+    "title": "L’accento, l’apostrofo e la lettera H",
+    "theory": "L’accento si scrive sull’ultima vocale di alcune parole: città, perché, caffè. L’apostrofo sostituisce una vocale che cade davanti a un’altra vocale: l’albero, un’ape. La h non si legge, ma distingue il verbo avere: «ho, hai, ha, hanno» da «o, ai, a, anno».",
+    "sample": "Luca ha un cane. Vado a casa. Il papà è in città. L’ape vola su un’altra rosa.",
+    "worked": "Nella frase «Marta ha fame» posso dire «Marta aveva fame»: quindi è il verbo avere e si scrive con la h.",
+    "exercises": [
+     "Metti l’accento: «citta», «perche», «caffe».",
+     "Scrivi con l’apostrofo: «lo albero».",
+     "Completa con a o ha: «Luca ... un cane».",
+     "Completa con e o è: «Il cielo ... azzurro».",
+     "Completa con o oppure ho: «... fame»."
+    ],
+    "test": [
+     "Come si scrive «lo albero» con l’apostrofo?",
+     "Nella frase «Luca ... un cane» si scrive a o ha?",
+     "Nella frase «Il cielo ... azzurro» si scrive e o è?",
+     "Come si scrive «perche» con l’accento?",
+     "Nella frase «Vado ... casa» si scrive a o ha?"
+    ],
+    "steps": [
+     "Leggi tutta la frase.",
+     "Prova a cambiare il tempo del verbo.",
+     "Scegli la forma giusta e rileggi."
+    ],
+    "answers": [
+     "l’albero",
+     "ha",
+     "è",
+     "perché",
+     "a"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l07": {
+   "it": {
+    "title": "Leggere ad alta voce con espressione",
+    "theory": "Leggere bene significa leggere in modo scorrevole, rispettando la punteggiatura. Al punto ci si ferma, alla virgola si fa una piccola pausa. Con il punto interrogativo la voce sale, con il punto esclamativo si legge con emozione.",
+    "sample": "«Che bella giornata!» disse Sara. «Andiamo al parco?» chiese il fratello.",
+    "worked": "Nella prima frase leggo con gioia per il punto esclamativo; nella seconda faccio salire la voce alla fine per il punto interrogativo.",
+    "exercises": [
+     "Leggi ad alta voce: «Attento, c’è un gradino!».",
+     "Come leggi una domanda?",
+     "Che cosa fai quando trovi una virgola?",
+     "Leggi con voce triste: «Ho perso il mio pupazzo».",
+     "Inventa una frase con il punto esclamativo."
+    ],
+    "test": [
+     "Che cosa fa la voce con il punto interrogativo?",
+     "Che cosa fai al punto?",
+     "Come leggi una frase con il punto esclamativo?",
+     "Quale segno indica una piccola pausa?",
+     "Quale segno chiude una domanda?"
+    ],
+    "steps": [
+     "Leggi prima la frase in silenzio.",
+     "Guarda i segni di punteggiatura.",
+     "Rileggi ad alta voce con l’espressione giusta."
+    ],
+    "answers": [
+     "sale",
+     "ci si ferma",
+     "con emozione",
+     "la virgola",
+     "il punto interrogativo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l08": {
+   "it": {
+    "title": "Chi, dove, quando: capire un racconto",
+    "theory": "Per capire un racconto ci facciamo domande: chi sono i personaggi? Dove si svolge la storia? Quando succede? Che cosa accade? Le risposte si trovano nel testo. Il personaggio più importante si chiama protagonista.",
+    "sample": "Una mattina d’inverno, Tommaso e il suo cane Fido andarono nel bosco. Lì trovarono un riccio ferito e lo portarono a casa.",
+    "worked": "Chi: Tommaso e Fido. Dove: nel bosco e poi a casa. Quando: una mattina d’inverno. Che cosa: trovano un riccio ferito e lo aiutano.",
+    "exercises": [
+     "Chi è il protagonista del racconto di Tommaso?",
+     "Dove trovano il riccio?",
+     "Quando si svolge la storia?",
+     "Inventa un titolo per il racconto.",
+     "Scrivi che cosa potrebbe succedere dopo."
+    ],
+    "test": [
+     "Come si chiama il cane del racconto?",
+     "Quale animale trovano nel bosco?",
+     "In quale stagione si svolge la storia?",
+     "Dove portano il riccio?",
+     "Come si chiama il personaggio più importante?"
+    ],
+    "steps": [
+     "Leggi tutto il racconto.",
+     "Sottolinea i personaggi, il luogo e il tempo.",
+     "Rispondi con parole del testo."
+    ],
+    "answers": [
+     "Fido",
+     "un riccio",
+     "in inverno",
+     "a casa",
+     "protagonista"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l09": {
+   "it": {
+    "title": "L’ordine dei fatti: inizio, svolgimento, conclusione",
+    "theory": "Un racconto ha tre parti. All’inizio si presentano personaggi, luogo e tempo. Nello svolgimento succede qualcosa: un problema o un’avventura. Nella conclusione il problema si risolve. Parole come «prima», «poi», «alla fine» aiutano a capire l’ordine.",
+    "sample": "Prima Lia piantò un seme. Poi lo annaffiò ogni giorno. Alla fine nacque un girasole altissimo.",
+    "worked": "L’inizio è la semina, lo svolgimento è la cura quotidiana, la conclusione è la nascita del girasole: le parole prima, poi, alla fine indicano la sequenza.",
+    "exercises": [
+     "Metti in ordine: «Alla fine dormì. Prima giocò. Poi cenò.»",
+     "Scrivi l’inizio di una storia.",
+     "Quali parole indicano l’ordine dei fatti?",
+     "Racconta in tre frasi la tua mattina.",
+     "Scrivi una conclusione per la storia di Lia."
+    ],
+    "test": [
+     "Che cosa fece Lia per prima cosa?",
+     "Che cosa nacque alla fine?",
+     "In quale parte si presentano i personaggi?",
+     "In quale parte si risolve il problema?",
+     "Quale parola indica l’ultimo fatto?"
+    ],
+    "steps": [
+     "Leggi tutte le frasi.",
+     "Cerca le parole che indicano il tempo.",
+     "Metti i fatti nell’ordine giusto."
+    ],
+    "answers": [
+     "piantò un seme",
+     "un girasole",
+     "all’inizio",
+     "nella conclusione",
+     "alla fine"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l10": {
+   "it": {
+    "title": "Filastrocche, rime e poesie",
+    "theory": "La poesia è scritta in versi, cioè righe brevi, raggruppati in strofe. Spesso le parole alla fine dei versi fanno rima: finiscono con gli stessi suoni. Le filastrocche hanno un ritmo allegro e si imparano facilmente a memoria.",
+    "sample": "Il gatto Pallino / dorme sul cuscino, / sogna un topolino / che balla il valzerino.",
+    "worked": "Pallino, cuscino, topolino, valzerino finiscono tutte in «-ino»: i quattro versi fanno rima tra loro.",
+    "exercises": [
+     "Trova una rima per «sole».",
+     "Trova una rima per «cuore».",
+     "Quanti versi ha la filastrocca di Pallino?",
+     "Inventa due versi che fanno rima.",
+     "Che cos’è una strofa?"
+    ],
+    "test": [
+     "Come si chiamano le righe di una poesia?",
+     "Con quali suoni finiscono i versi di Pallino?",
+     "Che cosa sogna il gatto?",
+     "Come si chiama un gruppo di versi?",
+     "Quale parola fa rima con «cuscino» nella filastrocca?"
+    ],
+    "steps": [
+     "Leggi la poesia ad alta voce.",
+     "Ascolta la fine di ogni verso.",
+     "Cerca le parole con gli stessi suoni finali."
+    ],
+    "answers": [
+     "versi",
+     "-ino",
+     "un topolino",
+     "strofa",
+     "Pallino"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l11": {
+   "it": {
+    "title": "Le fiabe e le favole",
+    "theory": "La fiaba racconta storie fantastiche con fate, maghi, animali parlanti e oggetti magici; spesso inizia con «C’era una volta» e finisce bene. La favola è un racconto breve con animali che si comportano come persone e termina con una morale, cioè un insegnamento.",
+    "sample": "La volpe non riesce a prendere l’uva e dice: «Tanto è acerba!». Morale: chi non ottiene qualcosa finge di non volerla.",
+    "worked": "È una favola perché è breve, ha un animale che parla come una persona e si chiude con un insegnamento.",
+    "exercises": [
+     "Qual è la formula iniziale di molte fiabe?",
+     "Scrivi il nome di una fiaba che conosci.",
+     "Che cos’è la morale di una favola?",
+     "Chi sono i protagonisti delle favole?",
+     "Inventa una morale per una storia sulla pigrizia."
+    ],
+    "test": [
+     "Che cosa non riesce a prendere la volpe?",
+     "Che cosa dice la volpe dell’uva?",
+     "Come si chiama l’insegnamento di una favola?",
+     "Quale genere ha fate e oggetti magici?",
+     "Come finiscono di solito le fiabe?"
+    ],
+    "steps": [
+     "Prima: Leggi il racconto.",
+     "Cerca personaggi magici o animali parlanti.",
+     "Decidi se è una fiaba o una favola."
+    ],
+    "answers": [
+     "l’uva",
+     "che è acerba",
+     "morale",
+     "la fiaba",
+     "bene"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l12": {
+   "it": {
+    "title": "Testi che descrivono",
+    "theory": "Il testo descrittivo spiega come è fatta una persona, un animale, un oggetto o un luogo. Per descrivere usiamo i cinque sensi: che cosa vediamo, sentiamo, tocchiamo, annusiamo e gustiamo. Gli aggettivi aiutano a rendere la descrizione precisa.",
+    "sample": "Il mio gatto è piccolo e grigio. Ha il pelo morbido, gli occhi verdi e fa le fusa quando lo accarezzo.",
+    "worked": "Vista: piccolo, grigio, occhi verdi. Tatto: pelo morbido. Udito: fa le fusa. La descrizione usa tre sensi.",
+    "exercises": [
+     "Descrivi la tua cartella con tre aggettivi.",
+     "Quali sensi usi per descrivere una torta?",
+     "Descrivi il tuo animale preferito.",
+     "Trova gli aggettivi nella descrizione del gatto.",
+     "Descrivi la tua aula in tre frasi."
+    ],
+    "test": [
+     "Di che colore è il gatto?",
+     "Com’è il pelo del gatto?",
+     "Di che colore sono i suoi occhi?",
+     "Che cosa fa il gatto quando lo accarezzi?",
+     "Quale senso usi per sentire le fusa?"
+    ],
+    "steps": [
+     "Osserva bene ciò che vuoi descrivere.",
+     "Poi: Usa i cinque sensi.",
+     "Scegli aggettivi precisi."
+    ],
+    "answers": [
+     "grigio",
+     "morbido",
+     "verdi",
+     "fa le fusa",
+     "l’udito"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l13": {
+   "it": {
+    "title": "I nomi: comuni e propri",
+    "theory": "I nomi indicano persone, animali, cose e luoghi. I nomi comuni indicano in modo generico (bambino, città, cane) e si scrivono con la lettera minuscola. I nomi propri indicano una persona, un animale o un luogo preciso (Marco, Roma, Fido) e si scrivono con la maiuscola.",
+    "sample": "Marco abita a Roma e ha un cane che si chiama Fido.",
+    "worked": "Marco, Roma e Fido sono nomi propri e hanno la maiuscola; cane è un nome comune e ha la minuscola.",
+    "exercises": [
+     "Trova i nomi propri: «Anna va a Milano con Lucia».",
+     "Scrivi tre nomi comuni di animali.",
+     "Scrivi il nome proprio di un fiume italiano.",
+     "Correggi: «il mio amico giorgio abita a napoli».",
+     "Scrivi un nome comune e uno proprio di città."
+    ],
+    "test": [
+     "«Roma» è un nome comune o proprio?",
+     "Con quale lettera si scrive un nome proprio?",
+     "«Cane» è un nome comune o proprio?",
+     "Come si scrive correttamente «napoli»?",
+     "Quale nome proprio c’è in «Il gatto Micio dorme»?"
+    ],
+    "steps": [
+     "Cerca le parole che indicano persone, animali, cose o luoghi.",
+     "Chiediti se indicano qualcosa di preciso.",
+     "Usa la maiuscola per i nomi propri."
+    ],
+    "answers": [
+     "proprio",
+     "maiuscola",
+     "comune",
+     "Napoli",
+     "Micio"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l14": {
+   "it": {
+    "title": "Maschile e femminile, singolare e plurale",
+    "theory": "I nomi possono essere maschili (il libro) o femminili (la sedia). Possono essere singolari, se indicano una sola cosa, o plurali, se ne indicano più di una. Di solito i nomi in -o fanno il plurale in -i, quelli in -a in -e: libro → libri, sedia → sedie.",
+    "sample": "Un gatto, due gatti. Una mela, tre mele. Il maestro, la maestra.",
+    "worked": "Gatto è maschile singolare e diventa gatti al plurale; mela è femminile singolare e diventa mele.",
+    "exercises": [
+     "Scrivi il plurale di «quaderno».",
+     "Scrivi il plurale di «penna».",
+     "Scrivi il femminile di «maestro».",
+     "Scrivi il maschile di «leonessa».",
+     "Il nome «tavoli» è singolare o plurale?"
+    ],
+    "test": [
+     "Qual è il plurale di «gatto»?",
+     "Qual è il plurale di «mela»?",
+     "Qual è il femminile di «maestro»?",
+     "«Sedia» è maschile o femminile?",
+     "Qual è il plurale di «quaderno»?"
+    ],
+    "steps": [
+     "Guarda come finisce il nome.",
+     "Decidi se è maschile o femminile.",
+     "Cambia la vocale finale per il plurale."
+    ],
+    "answers": [
+     "gatti",
+     "mele",
+     "maestra",
+     "femminile",
+     "quaderni"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l15": {
+   "it": {
+    "title": "Gli articoli",
+    "theory": "Gli articoli sono piccole parole che stanno davanti ai nomi. Gli articoli determinativi indicano qualcosa di preciso: il, lo, la, i, gli, le. Gli articoli indeterminativi indicano qualcosa di generico: un, uno, una, un’. Si usa «lo» e «uno» davanti a s più consonante e z: lo zaino, uno scoiattolo.",
+    "sample": "Il cane, lo zaino, la casa, gli alberi, le rose, un libro, uno scoiattolo, un’amica.",
+    "worked": "Davanti a «zaino» uso «lo» perché la parola inizia con z; davanti ad «amica», femminile che inizia per vocale, uso «un’» con l’apostrofo.",
+    "exercises": [
+     "Metti l’articolo determinativo: ... zaino.",
+     "Metti l’articolo determinativo: ... alberi.",
+     "Metti l’articolo indeterminativo: ... scoiattolo.",
+     "Metti l’articolo indeterminativo: ... amica.",
+     "Trova l’errore: «il studente»."
+    ],
+    "test": [
+     "Quale articolo determinativo va davanti a «zaino»?",
+     "Quale articolo va davanti ad «alberi»?",
+     "Quale articolo indeterminativo va davanti a «scoiattolo»?",
+     "Come si scrive «una amica» con l’apostrofo?",
+     "Qual è la forma corretta di «il studente»?"
+    ],
+    "steps": [
+     "Guarda se il nome è maschile o femminile.",
+     "Guarda la prima lettera del nome.",
+     "Scegli l’articolo adatto."
+    ],
+    "answers": [
+     "lo",
+     "gli",
+     "uno",
+     "un’amica",
+     "lo studente"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l16": {
+   "it": {
+    "title": "Gli aggettivi qualificativi",
+    "theory": "Gli aggettivi qualificativi dicono com’è un nome: grande, piccolo, rosso, allegro, morbido. Si accordano con il nome nel genere e nel numero: una casa bianca, due case bianche. Aiutano a descrivere meglio persone, animali e cose.",
+    "sample": "Il cielo azzurro. Le scarpe nuove. Un bambino allegro. Una torta deliziosa.",
+    "worked": "In «le scarpe nuove» l’aggettivo nuove è femminile plurale come scarpe: aggettivo e nome sono accordati.",
+    "exercises": [
+     "Trova l’aggettivo: «Ho un gatto nero».",
+     "Aggiungi un aggettivo: «Una mela ...».",
+     "Accorda: «due case (bianco)».",
+     "Scrivi il contrario di «grande».",
+     "Descrivi il mare con due aggettivi."
+    ],
+    "test": [
+     "Qual è l’aggettivo in «Ho un gatto nero»?",
+     "Come si accorda «bianco» con «case»?",
+     "Qual è il contrario di «grande»?",
+     "Che cosa indicano gli aggettivi qualificativi?",
+     "Qual è l’aggettivo in «Le scarpe nuove»?"
+    ],
+    "steps": [
+     "Prima: Trova il nome.",
+     "Chiediti com’è il nome.",
+     "Accorda l’aggettivo nel genere e nel numero."
+    ],
+    "answers": [
+     "nero",
+     "bianche",
+     "piccolo",
+     "com’è un nome",
+     "nuove"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l17": {
+   "it": {
+    "title": "I verbi: azioni nel passato, nel presente, nel futuro",
+    "theory": "Il verbo indica un’azione (correre, mangiare) o uno stato (essere, stare). Il verbo cambia secondo il tempo: passato per ciò che è già successo (ieri ho giocato), presente per ciò che succede ora (oggi gioco), futuro per ciò che succederà (domani giocherò).",
+    "sample": "Ieri Paolo ha disegnato. Oggi Paolo disegna. Domani Paolo disegnerà.",
+    "worked": "Le parole ieri, oggi, domani aiutano a capire il tempo: ha disegnato è passato, disegna è presente, disegnerà è futuro.",
+    "exercises": [
+     "Trova il verbo: «Il bambino corre nel prato».",
+     "Scrivi al passato: «Io mangio la pizza».",
+     "Scrivi al futuro: «Noi andiamo al mare».",
+     "Scrivi al presente: «Tu hai cantato».",
+     "Scrivi tre verbi che indicano azioni."
+    ],
+    "test": [
+     "Qual è il verbo in «Il bambino corre nel prato»?",
+     "In quale tempo è «ha disegnato»?",
+     "In quale tempo è «disegna»?",
+     "In quale tempo è «leggerò»?",
+     "Come si scrive al futuro «andiamo»?"
+    ],
+    "steps": [
+     "Cerca la parola che indica l’azione.",
+     "Chiediti quando avviene l’azione.",
+     "Scegli passato, presente o futuro."
+    ],
+    "answers": [
+     "corre",
+     "passato",
+     "presente",
+     "futuro",
+     "andremo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l18": {
+   "it": {
+    "title": "La frase minima e l’espansione",
+    "theory": "La frase minima ha almeno un soggetto (chi compie l’azione) e un predicato (che cosa fa). Possiamo arricchirla con espansioni che dicono dove, quando, come, con chi. Una frase ha senso compiuto, inizia con la maiuscola e termina con un segno di punteggiatura.",
+    "sample": "Il cane abbaia. Il cane abbaia forte in giardino ogni sera.",
+    "worked": "Frase minima: «Il cane abbaia» (soggetto il cane, predicato abbaia). Espansioni: forte (come), in giardino (dove), ogni sera (quando).",
+    "exercises": [
+     "Trova il soggetto: «La mamma cucina».",
+     "Trova il predicato: «Gli uccelli volano».",
+     "Espandi: «Luca legge».",
+     "Riduci a frase minima: «Ieri Sara ha giocato al parco con Marta».",
+     "Metti in ordine: «mangia – il – topo – formaggio»."
+    ],
+    "test": [
+     "Chi compie l’azione in «La mamma cucina»?",
+     "Qual è il predicato in «Gli uccelli volano»?",
+     "Qual è la frase minima di «Il cane abbaia forte in giardino»?",
+     "Che cosa indica «in giardino»?",
+     "Qual è la frase minima di «Ieri Sara ha giocato al parco con Marta»?"
+    ],
+    "steps": [
+     "Chiediti chi compie l’azione.",
+     "Chiediti che cosa fa.",
+     "Aggiungi o togli le espansioni."
+    ],
+    "answers": [
+     "la mamma",
+     "volano",
+     "Il cane abbaia",
+     "dove",
+     "Sara ha giocato"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l19": {
+   "it": {
+    "title": "La punteggiatura e il discorso diretto",
+    "theory": "I segni di punteggiatura rendono chiaro un testo: punto, virgola, punto interrogativo, punto esclamativo e due punti. Nel discorso diretto le parole dei personaggi si scrivono tra le virgolette « » o dopo una lineetta, di solito precedute dai due punti.",
+    "sample": "La maestra disse: «Oggi andiamo in biblioteca». Luca chiese: «Possiamo prendere un libro?»",
+    "worked": "Le parole della maestra e di Luca sono tra le virgolette e sono introdotte dai due punti dopo «disse» e «chiese».",
+    "exercises": [
+     "Metti la punteggiatura: «Dove vai chiese la nonna».",
+     "Scrivi una frase con il punto esclamativo.",
+     "Trova il discorso diretto nella frase della maestra.",
+     "Scrivi una frase con una virgola tra parole in elenco.",
+     "Trasforma in domanda: «Tu vieni al parco»."
+    ],
+    "test": [
+     "Quale segno introduce il discorso diretto?",
+     "Tra quali segni si scrivono le parole dei personaggi?",
+     "Che cosa chiede Luca?",
+     "Quale segno chiude una frase che esprime meraviglia?",
+     "Che cosa ha detto la maestra?"
+    ],
+    "steps": [
+     "Leggi la frase ad alta voce.",
+     "Poi: Cerca chi parla.",
+     "Metti due punti e virgolette."
+    ],
+    "answers": [
+     "i due punti",
+     "le virgolette",
+     "se può prendere un libro",
+     "il punto esclamativo",
+     "Oggi andiamo in biblioteca"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l20": {
+   "it": {
+    "title": "Scrivere un breve racconto",
+    "theory": "Per scrivere un racconto si pensa prima a chi, dove, quando e che cosa succede. Poi si scrive l’inizio, lo svolgimento e la conclusione. Si usano frasi chiare e parole come «un giorno», «all’improvviso», «alla fine». Alla fine si rilegge per correggere gli errori.",
+    "sample": "Un giorno Mia trovò una chiave dorata nel giardino. All’improvviso vide una piccola porta nell’albero. La aprì e scoprì una stanza piena di libri.",
+    "worked": "Inizio: Mia trova la chiave. Svolgimento: vede la porta nell’albero. Conclusione: scopre la stanza dei libri. Le parole-ponte legano i fatti.",
+    "exercises": [
+     "Scrivi l’inizio di un racconto ambientato al mare.",
+     "Inventa un problema per il tuo personaggio.",
+     "Scrivi una conclusione felice.",
+     "Usa «all’improvviso» in una frase.",
+     "Rileggi e correggi: «un giorno luca andò al parcho»."
+    ],
+    "test": [
+     "Che cosa trovò Mia nel giardino?",
+     "Dove vide la porta?",
+     "Che cosa scoprì dietro la porta?",
+     "Quale espressione indica un fatto inatteso?",
+     "Come si scrive correttamente «parcho»?"
+    ],
+    "steps": [
+     "Pensa a personaggi, luogo e tempo.",
+     "Scrivi inizio, svolgimento e conclusione.",
+     "Rileggi e correggi gli errori."
+    ],
+    "answers": [
+     "una chiave dorata",
+     "nell’albero",
+     "una stanza piena di libri",
+     "all’improvviso",
+     "parco"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l21": {
+   "it": {
+    "title": "Le istruzioni: il testo regolativo",
+    "theory": "Il testo regolativo spiega come fare qualcosa: una ricetta, le regole di un gioco, le istruzioni per costruire un oggetto. Elenca i materiali e le azioni in ordine, spesso con numeri e verbi che danno ordini: prendi, mescola, taglia.",
+    "sample": "Spremuta d’arancia. Materiali: due arance, uno spremiagrumi, un bicchiere. 1. Taglia le arance a metà. 2. Spremile. 3. Versa il succo nel bicchiere.",
+    "worked": "Il testo elenca prima i materiali, poi le azioni numerate con verbi come taglia, spremile, versa: è un testo regolativo.",
+    "exercises": [
+     "Scrivi le istruzioni per lavarti i denti.",
+     "Elenca i materiali per fare un disegno.",
+     "Quali verbi si usano nelle istruzioni?",
+     "Scrivi le regole del gioco nascondino.",
+     "Metti in ordine i passi della spremuta."
+    ],
+    "test": [
+     "Quante arance servono per la spremuta?",
+     "Che cosa si fa per prima cosa?",
+     "Dove si versa il succo?",
+     "A che cosa servono i numeri nelle istruzioni?",
+     "Come si chiama il testo che spiega come fare qualcosa?"
+    ],
+    "steps": [
+     "Prima: Elenca i materiali.",
+     "Scrivi le azioni in ordine.",
+     "Usa numeri e verbi chiari."
+    ],
+    "answers": [
+     "due",
+     "si tagliano le arance a metà",
+     "nel bicchiere",
+     "a indicare l’ordine",
+     "testo regolativo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l22": {
+   "it": {
+    "title": "Ascoltare e parlare: le regole della conversazione",
+    "theory": "Per parlare insieme rispettiamo alcune regole: alzare la mano, aspettare il proprio turno, ascoltare chi parla, rispondere in modo pertinente e usare un tono gentile. Quando raccontiamo un’esperienza, seguiamo l’ordine dei fatti.",
+    "sample": "Durante il cerchio del lunedì, Giulia alza la mano e racconta la sua gita in montagna: prima il viaggio, poi la passeggiata, infine il pranzo al rifugio.",
+    "worked": "Giulia rispetta il turno alzando la mano e racconta in ordine: viaggio, passeggiata, pranzo. Così i compagni capiscono bene.",
+    "exercises": [
+     "Scrivi tre regole per parlare in classe.",
+     "Racconta in ordine il tuo fine settimana.",
+     "Che cosa fai mentre un compagno parla?",
+     "Come chiedi la parola?",
+     "Fai una domanda pertinente sul racconto di Giulia."
+    ],
+    "test": [
+     "Dove è andata in gita Giulia?",
+     "Che cosa ha fatto Giulia per prima cosa?",
+     "Dove ha pranzato Giulia?",
+     "Come si chiede la parola in classe?",
+     "Che cosa si fa mentre un compagno parla?"
+    ],
+    "steps": [
+     "Ascolta con attenzione.",
+     "Aspetta il tuo turno.",
+     "Parla in modo chiaro e in ordine."
+    ],
+    "answers": [
+     "in montagna",
+     "il viaggio",
+     "al rifugio",
+     "alzando la mano",
+     "si ascolta"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l23": {
+   "it": {
+    "title": "Il lessico: sinonimi, contrari e famiglie di parole",
+    "theory": "I sinonimi sono parole con un significato simile (felice, contento). I contrari hanno un significato opposto (caldo, freddo). Le famiglie di parole nascono dalla stessa radice: fiore, fioraio, fiorire, fioriera. Conoscere molte parole aiuta a parlare e scrivere meglio.",
+    "sample": "Contento e felice sono sinonimi. Alto e basso sono contrari. Pane, panino, panettiere sono una famiglia di parole.",
+    "worked": "Pane, panino, panettiere hanno la stessa radice «pan-»: appartengono alla stessa famiglia di parole.",
+    "exercises": [
+     "Scrivi un sinonimo di «veloce».",
+     "Scrivi il contrario di «aperto».",
+     "Scrivi tre parole della famiglia di «mare».",
+     "Scrivi un sinonimo di «casa».",
+     "Trova l’intruso: «libro, libreria, libero, libraio»."
+    ],
+    "test": [
+     "Qual è un sinonimo di «contento»?",
+     "Qual è il contrario di «alto»?",
+     "Quale radice hanno «pane» e «panettiere»?",
+     "Qual è il contrario di «aperto»?",
+     "Quale parola non appartiene alla famiglia di «libro»?"
+    ],
+    "steps": [
+     "Pensa al significato della parola.",
+     "Cerca parole simili o opposte.",
+     "Controlla la radice comune."
+    ],
+    "answers": [
+     "felice",
+     "basso",
+     "pan-",
+     "chiuso",
+     "libero"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l24": {
+   "it": {
+    "title": "Il dizionario e l’ordine alfabetico",
+    "theory": "Nel dizionario le parole sono in ordine alfabetico. Si guarda la prima lettera; se è uguale, la seconda, e così via. Le parole si cercano nella loro forma base: i nomi al singolare, i verbi all’infinito (correre, non corro).",
+    "sample": "Ape, banana, cane, delfino sono in ordine alfabetico. «Mare» viene prima di «melone» perché a viene prima di e.",
+    "worked": "Per cercare «corsero» nel dizionario lo trasformo all’infinito «correre» e lo trovo nella lettera c, dopo «corpo».",
+    "exercises": [
+     "Metti in ordine alfabetico: «gatto, ape, mela».",
+     "Quale parola viene prima, «sole» o «sale»?",
+     "In che forma cerchi «bambini» nel dizionario?",
+     "In che forma cerchi «mangiavo» nel dizionario?",
+     "Scrivi l’alfabeto da a a l."
+    ],
+    "test": [
+     "Quale parola viene prima, «mare» o «melone»?",
+     "Quale parola viene prima nell’ordine «ape, banana, cane»?",
+     "In che forma cerchi «corsero»?",
+     "In che forma si cercano i nomi?",
+     "Quale parola viene prima, «pera» o «pane»?"
+    ],
+    "steps": [
+     "Guarda la prima lettera.",
+     "Se è uguale, guarda la seconda.",
+     "Cerca la forma base della parola."
+    ],
+    "answers": [
+     "mare",
+     "ape",
+     "correre",
+     "al singolare",
+     "pane"
+    ]
+   }
+  }
+ }
+}

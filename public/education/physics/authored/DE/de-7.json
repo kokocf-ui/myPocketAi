@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "7",
+ "version": "61f3de8bd1a6927202081fcc58d0ae3bdc9c631648a6c04c7425d6d7fe3acdbc",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-02/kc_physik_uesekii_201102-uea.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Physik Gymnasium Sekundarstufe I, Jahrgangsstufe 7 (Physik beginnt laut Stundentafel G9 in Klasse 7): Licht und Optik, Magnetismus, einfache elektrische Stromkreise, Temperatur und Wärme; Arbeiten mit Experimenten; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Klasse 7",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Licht und Sehen",
+   "keys": [
+    "eu-year-de-lower-7-l01",
+    "eu-year-de-lower-7-l02",
+    "eu-year-de-lower-7-l03",
+    "eu-year-de-lower-7-l04",
+    "eu-year-de-lower-7-l05",
+    "eu-year-de-lower-7-l06",
+    "eu-year-de-lower-7-l07",
+    "eu-year-de-lower-7-l08"
+   ]
+  },
+  {
+   "title": "Magnetismus",
+   "keys": [
+    "eu-year-de-lower-7-l09",
+    "eu-year-de-lower-7-l10",
+    "eu-year-de-lower-7-l11",
+    "eu-year-de-lower-7-l12"
+   ]
+  },
+  {
+   "title": "Einfache elektrische Stromkreise",
+   "keys": [
+    "eu-year-de-lower-7-l13",
+    "eu-year-de-lower-7-l14",
+    "eu-year-de-lower-7-l15",
+    "eu-year-de-lower-7-l16",
+    "eu-year-de-lower-7-l17",
+    "eu-year-de-lower-7-l18",
+    "eu-year-de-lower-7-l19"
+   ]
+  },
+  {
+   "title": "Temperatur und Wärme",
+   "keys": [
+    "eu-year-de-lower-7-l20",
+    "eu-year-de-lower-7-l21",
+    "eu-year-de-lower-7-l22",
+    "eu-year-de-lower-7-l23",
+    "eu-year-de-lower-7-l24",
+    "eu-year-de-lower-7-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-7-l01": {
+   "de": {
+    "title": "Lichtquellen und Lichtausbreitung",
+    "theory": "Selbstleuchtende Körper wie Sonne, Kerze oder Lampe erzeugen Licht. Beleuchtete Körper wie Mond oder Buch werfen nur Licht zurück. Licht breitet sich geradlinig nach allen Seiten aus; man stellt es mit Lichtstrahlen dar. Wir sehen einen Gegenstand, wenn Licht von ihm in unser Auge fällt.",
+    "sample": "Der Mond leuchtet nachts hell, obwohl er selbst kein Licht erzeugt.",
+    "worked": "Er wird von der Sonne beleuchtet und wirft dieses Licht zur Erde zurück. Deshalb ist er ein beleuchteter Körper.",
+    "exercises": [
+     "Ordne Sonne, Mond, Spiegel und Glühlampe in selbstleuchtend und beleuchtet ein.",
+     "Zeichne den Weg des Lichts von einer Lampe über ein Buch ins Auge.",
+     "Wie kannst du zeigen, dass Licht sich geradlinig ausbreitet?",
+     "Warum siehst du in einem völlig dunklen Raum nichts?",
+     "Nenne drei selbstleuchtende Körper aus deinem Alltag."
+    ],
+    "test": [
+     "Was ist ein selbstleuchtender Körper?",
+     "Wie breitet sich Licht aus?",
+     "Ist der Mond selbstleuchtend?",
+     "Wann sehen wir einen Gegenstand?",
+     "Wie stellt man Licht in Zeichnungen dar?"
+    ],
+    "steps": [
+     "Bestimme, ob der Körper selbst Licht erzeugt.",
+     "Zeichne die Lichtquelle.",
+     "Zeichne geradlinige Lichtstrahlen mit Pfeilen.",
+     "Verfolge das Licht bis ins Auge."
+    ],
+    "answers": [
+     "ein Körper, der selbst Licht erzeugt",
+     "geradlinig nach allen Seiten",
+     "nein, er wird beleuchtet",
+     "wenn Licht von ihm ins Auge fällt",
+     "mit Lichtstrahlen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l02": {
+   "de": {
+    "title": "Licht und Schatten",
+    "theory": "Fällt Licht auf einen undurchsichtigen Körper, entsteht dahinter ein Schatten. Bei einer punktförmigen Lichtquelle ist der Schatten scharf begrenzt. Bei zwei Lichtquellen entstehen Kernschatten, in den kein Licht fällt, und Halbschatten, in den Licht nur einer Quelle fällt. Je näher der Körper an der Lampe ist, desto größer ist der Schatten.",
+    "sample": "Beim Fußballspiel unter Flutlicht hat jeder Spieler vier Schatten.",
+    "worked": "Vier Scheinwerfer werfen je einen Schatten. Wo sich Schatten überlappen, ist es dunkler.",
+    "exercises": [
+     "Zeichne den Schatten eines Balls bei einer Lampe.",
+     "Erkläre, warum Spieler unter Flutlicht mehrere Schatten haben.",
+     "Wie verändert sich die Schattengröße, wenn du die Hand zur Lampe bewegst?",
+     "Unterscheide Kernschatten und Halbschatten.",
+     "Plane ein Schattentheater."
+    ],
+    "test": [
+     "Wo entsteht ein Schatten?",
+     "Was ist ein Kernschatten?",
+     "Wie viele Schatten erzeugen vier Scheinwerfer?",
+     "Wann wird ein Schatten größer?",
+     "Wann ist ein Schatten scharf begrenzt?"
+    ],
+    "steps": [
+     "Zeichne Lichtquelle und Körper.",
+     "Zeichne Randstrahlen an den Körper.",
+     "Markiere den Bereich ohne Licht.",
+     "Prüfe mit dem Experiment."
+    ],
+    "answers": [
+     "hinter einem undurchsichtigen Körper",
+     "der Bereich ohne Licht",
+     "vier",
+     "wenn der Körper näher an der Lampe ist",
+     "bei punktförmiger Lichtquelle"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l03": {
+   "de": {
+    "title": "Mondphasen und Finsternisse",
+    "theory": "Der Mond umkreist die Erde in etwa einem Monat. Je nach Stellung sehen wir einen unterschiedlich großen Teil seiner beleuchteten Hälfte: Neumond, zunehmender Mond, Vollmond, abnehmender Mond. Bei einer Mondfinsternis liegt der Mond im Erdschatten, bei einer Sonnenfinsternis fällt der Mondschatten auf die Erde.",
+    "sample": "Bei Vollmond steht die Erde zwischen Sonne und Mond.",
+    "worked": "Wir sehen dann die ganze beleuchtete Mondhälfte. Liegen alle drei genau in einer Linie, gibt es eine Mondfinsternis.",
+    "exercises": [
+     "Zeichne Sonne, Erde und Mond bei Neumond.",
+     "Erkläre die Mondphasen mit einer Lampe und einem Ball.",
+     "Warum gibt es nicht jeden Monat eine Finsternis?",
+     "Unterscheide Sonnen- und Mondfinsternis.",
+     "Beobachte den Mond eine Woche lang und zeichne ihn."
+    ],
+    "test": [
+     "Wie lange braucht der Mond für einen Umlauf?",
+     "Was steht bei Vollmond zwischen Sonne und Mond?",
+     "Wo liegt der Mond bei einer Mondfinsternis?",
+     "Was fällt bei einer Sonnenfinsternis auf die Erde?",
+     "Wie heißt die Phase, in der wir den Mond nicht sehen?"
+    ],
+    "steps": [
+     "Zeichne die Sonne als Lichtquelle.",
+     "Zeichne Erde und Mondposition.",
+     "Markiere die beleuchtete Mondhälfte.",
+     "Bestimme, was man von der Erde sieht."
+    ],
+    "answers": [
+     "etwa einen Monat",
+     "die Erde",
+     "im Erdschatten",
+     "der Mondschatten",
+     "Neumond"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l04": {
+   "de": {
+    "title": "Reflexion am Spiegel",
+    "theory": "Trifft Licht auf eine glatte Fläche, wird es reflektiert. Es gilt das Reflexionsgesetz: Einfallswinkel und Reflexionswinkel sind gleich groß, beide werden zum Lot gemessen. An rauen Flächen wird Licht in alle Richtungen gestreut. Im ebenen Spiegel erscheint das Bild gleich groß und genauso weit hinter dem Spiegel wie der Gegenstand davor.",
+    "sample": "Ein Lichtstrahl trifft unter 30° zum Lot auf einen Spiegel.",
+    "worked": "Er wird ebenfalls unter 30° zum Lot reflektiert. So kann man mit Spiegeln Licht gezielt umlenken.",
+    "exercises": [
+     "Zeichne die Reflexion eines Strahls mit 40° Einfallswinkel.",
+     "Erkläre, warum ein Blatt Papier Licht streut.",
+     "Wie funktioniert ein Periskop?",
+     "Wo erscheint dein Spiegelbild?",
+     "Lenke mit zwei Spiegeln einen Lichtstrahl um eine Ecke."
+    ],
+    "test": [
+     "Was besagt das Reflexionsgesetz?",
+     "Wozu misst man die Winkel?",
+     "Unter welchem Winkel wird der Beispielstrahl reflektiert?",
+     "Was passiert an rauen Flächen?",
+     "Wie groß ist das Bild im ebenen Spiegel?"
+    ],
+    "steps": [
+     "Zeichne den Spiegel und das Lot.",
+     "Miss den Einfallswinkel.",
+     "Trage den gleichen Winkel auf der anderen Seite ab.",
+     "Zeichne den reflektierten Strahl."
+    ],
+    "answers": [
+     "Einfallswinkel gleich Reflexionswinkel",
+     "zum Lot",
+     "30°",
+     "das Licht wird gestreut",
+     "gleich groß"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l05": {
+   "de": {
+    "title": "Brechung des Lichts",
+    "theory": "Geht Licht schräg von einem Stoff in einen anderen über, etwa von Luft in Wasser, ändert es seine Richtung. Das nennt man Brechung. Beim Übergang in das optisch dichtere Medium wird es zum Lot hin gebrochen, beim Übergang ins dünnere vom Lot weg. Ein Strohhalm im Glas sieht deshalb geknickt aus.",
+    "sample": "Ein Fisch im Teich erscheint höher, als er wirklich ist.",
+    "worked": "Das Licht vom Fisch wird an der Wasseroberfläche gebrochen. Unser Gehirn verlängert die Strahlen geradlinig zurück.",
+    "exercises": [
+     "Zeichne den Strahlengang von Luft in Glas.",
+     "Erkläre den geknickten Strohhalm.",
+     "Warum muss man beim Speerfischen tiefer zielen?",
+     "Was passiert bei senkrechtem Lichteinfall?",
+     "Untersuche die Brechung mit einem Glasquader."
+    ],
+    "test": [
+     "Was ist Brechung?",
+     "Wohin wird Licht beim Übergang ins dichtere Medium gebrochen?",
+     "Warum erscheint der Fisch höher?",
+     "Was sieht man bei einem Strohhalm im Glas?",
+     "Welches Medium ist optisch dichter, Luft oder Wasser?"
+    ],
+    "steps": [
+     "Zeichne die Grenzfläche und das Lot.",
+     "Zeichne den einfallenden Strahl.",
+     "Entscheide: zum Lot hin oder weg.",
+     "Zeichne den gebrochenen Strahl."
+    ],
+    "answers": [
+     "Richtungsänderung beim Übergang zwischen Stoffen",
+     "zum Lot hin",
+     "wegen der Brechung an der Oberfläche",
+     "er sieht geknickt aus",
+     "Wasser"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l06": {
+   "de": {
+    "title": "Linsen und Bilder",
+    "theory": "Sammellinsen sind in der Mitte dicker als am Rand und bündeln parallele Strahlen im Brennpunkt. Mit ihnen entstehen Bilder auf einem Schirm, etwa in Kamera, Projektor und Auge. Zerstreuungslinsen sind in der Mitte dünner und lassen Licht auseinanderlaufen. Brillen gleichen Kurz- und Weitsichtigkeit aus.",
+    "sample": "Mit einer Lupe kann man Sonnenlicht in einem Punkt bündeln.",
+    "worked": "Dieser Punkt ist der Brennpunkt. Dort wird es so heiß, dass Papier anbrennen kann; deshalb nur unter Aufsicht testen.",
+    "exercises": [
+     "Zeichne den Strahlengang paralleler Strahlen durch eine Sammellinse.",
+     "Erzeuge mit einer Lupe ein Bild einer Kerze auf einem Schirm.",
+     "Unterscheide Sammel- und Zerstreuungslinse.",
+     "Wie funktioniert das Auge als optisches System?",
+     "Welche Linse braucht ein Kurzsichtiger?"
+    ],
+    "test": [
+     "Wo werden parallele Strahlen gebündelt?",
+     "Woran erkennt man eine Sammellinse?",
+     "Was macht eine Zerstreuungslinse mit Licht?",
+     "Wo entstehen im Auge die Bilder?",
+     "Wofür braucht man Brillen?"
+    ],
+    "steps": [
+     "Zeichne Linse und optische Achse.",
+     "Markiere den Brennpunkt.",
+     "Zeichne parallele Strahlen.",
+     "Führe sie durch den Brennpunkt."
+    ],
+    "answers": [
+     "im Brennpunkt",
+     "sie ist in der Mitte dicker",
+     "sie lässt es auseinanderlaufen",
+     "auf der Netzhaut",
+     "um Kurz- oder Weitsichtigkeit auszugleichen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l07": {
+   "de": {
+    "title": "Die Lochkamera",
+    "theory": "Eine Lochkamera ist ein Kasten mit einem kleinen Loch auf der einen und einem durchscheinenden Schirm auf der anderen Seite. Von jedem Punkt eines Gegenstands gelangt ein schmales Lichtbündel durch das Loch auf den Schirm. So entsteht ein Bild, das auf dem Kopf steht und seitenverkehrt ist.",
+    "sample": "Eine Kerze vor der Lochkamera erscheint auf dem Schirm mit der Flamme nach unten.",
+    "worked": "Licht von der Flammenspitze geht geradlinig durch das Loch und trifft unten auf den Schirm. Das zeigt die geradlinige Ausbreitung.",
+    "exercises": [
+     "Baue eine Lochkamera aus einem Schuhkarton.",
+     "Zeichne den Strahlengang für die Spitze und den Fuß einer Kerze.",
+     "Was passiert mit dem Bild, wenn das Loch größer wird?",
+     "Wie ändert sich die Bildgröße, wenn der Schirm weiter vom Loch entfernt ist?",
+     "Warum steht das Bild auf dem Kopf?"
+    ],
+    "test": [
+     "Woraus besteht eine Lochkamera?",
+     "Wie steht das Bild auf dem Schirm?",
+     "Wo erscheint die Kerzenflamme im Beispiel?",
+     "Was zeigt die Lochkamera über das Licht?",
+     "Was passiert bei einem größeren Loch?"
+    ],
+    "steps": [
+     "Zeichne Gegenstand, Loch und Schirm.",
+     "Zeichne einen Strahl von der Spitze durch das Loch.",
+     "Zeichne einen Strahl vom Fuß durch das Loch.",
+     "Verbinde die Bildpunkte."
+    ],
+    "answers": [
+     "aus einem Kasten mit Loch und Schirm",
+     "auf dem Kopf und seitenverkehrt",
+     "unten",
+     "dass es sich geradlinig ausbreitet",
+     "das Bild wird heller, aber unschärfer"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l08": {
+   "de": {
+    "title": "Farben und weißes Licht",
+    "theory": "Weißes Licht besteht aus vielen Farben. Ein Prisma zerlegt es in ein Spektrum von Rot über Orange, Gelb, Grün und Blau bis Violett; ein Regenbogen entsteht ebenso in Wassertropfen. Gegenstände erscheinen farbig, weil sie bestimmte Farben zurückwerfen und andere verschlucken.",
+    "sample": "Eine rote Tomate wirft vom weißen Licht vor allem den roten Anteil zurück.",
+    "worked": "Die anderen Farben werden verschluckt. In blauem Licht erscheint die Tomate deshalb fast schwarz.",
+    "exercises": [
+     "Zerlege Licht mit einem Prisma.",
+     "Nenne die Farben des Spektrums in richtiger Reihenfolge.",
+     "Wie entsteht ein Regenbogen?",
+     "Warum sieht ein grünes Blatt grün aus?",
+     "Welche Farbe hat ein weißes Blatt in rotem Licht?"
+    ],
+    "test": [
+     "Woraus besteht weißes Licht?",
+     "Womit kann man Licht zerlegen?",
+     "Welche Farbe wirft eine Tomate zurück?",
+     "Wie erscheint die Tomate in blauem Licht?",
+     "Wo entsteht ein Regenbogen?"
+    ],
+    "steps": [
+     "Lass weißes Licht auf ein Prisma fallen.",
+     "Fange das Licht auf einem Schirm auf.",
+     "Danach: Benenne die Farben.",
+     "Erkläre, welche Farben ein Gegenstand zurückwirft."
+    ],
+    "answers": [
+     "aus vielen Farben",
+     "mit einem Prisma",
+     "Rot",
+     "fast schwarz",
+     "in Wassertropfen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l09": {
+   "de": {
+    "title": "Magnete und ihre Pole",
+    "theory": "Magnete ziehen Eisen, Nickel und Kobalt an. Jeder Magnet hat einen Nord- und einen Südpol. Gleichnamige Pole stoßen sich ab, ungleichnamige ziehen sich an. Zerbricht man einen Magneten, entstehen zwei neue Magnete mit je zwei Polen.",
+    "sample": "Zwei Stabmagnete werden mit den Nordpolen zueinander gehalten.",
+    "worked": "Sie stoßen sich ab, weil gleichnamige Pole sich abstoßen. Dreht man einen Magneten um, ziehen sie sich an.",
+    "exercises": [
+     "Prüfe, welche Gegenstände ein Magnet anzieht.",
+     "Was passiert, wenn man Nord- und Südpol annähert?",
+     "Warum hat ein zerbrochener Magnet wieder zwei Pole?",
+     "Wird eine Münze aus Kupfer angezogen?",
+     "Finde mit einem Magneten den Nordpol eines unbekannten Magneten."
+    ],
+    "test": [
+     "Welche Metalle zieht ein Magnet an?",
+     "Wie viele Pole hat jeder Magnet?",
+     "Was machen gleichnamige Pole?",
+     "Was entsteht beim Zerbrechen eines Magneten?",
+     "Was machen ungleichnamige Pole?"
+    ],
+    "steps": [
+     "Halte die Pole nacheinander aneinander.",
+     "Beobachte Anziehung oder Abstoßung.",
+     "Danach: Notiere die Polart.",
+     "Formuliere die Regel."
+    ],
+    "answers": [
+     "Eisen, Nickel und Kobalt",
+     "zwei",
+     "sie stoßen sich ab",
+     "zwei neue Magnete",
+     "sie ziehen sich an"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l10": {
+   "de": {
+    "title": "Magnetfelder sichtbar machen",
+    "theory": "Um einen Magneten herum wirkt ein Magnetfeld. Mit Eisenfeilspänen oder kleinen Kompassnadeln kann man Feldlinien sichtbar machen. Feldlinien verlaufen außerhalb des Magneten vom Nord- zum Südpol. Wo sie dicht liegen, ist das Feld stark.",
+    "sample": "Eisenfeilspäne auf einem Blatt über einem Stabmagneten ordnen sich in Bögen an.",
+    "worked": "Die Bögen zeigen die Feldlinien. An den Polen liegen sie am dichtesten, dort ist das Feld am stärksten.",
+    "exercises": [
+     "Zeichne das Feldlinienbild eines Stabmagneten.",
+     "Wie verläuft das Feld zwischen zwei Nordpolen?",
+     "Wo ist das Magnetfeld am stärksten?",
+     "Zeichne das Feld eines Hufeisenmagneten.",
+     "Mache das Feld mit Kompassnadeln sichtbar."
+    ],
+    "test": [
+     "Was zeigen Feldlinien?",
+     "In welche Richtung verlaufen sie außen?",
+     "Wo liegen die Feldlinien am dichtesten?",
+     "Womit kann man Feldlinien sichtbar machen?",
+     "Was bedeuten dicht liegende Feldlinien?"
+    ],
+    "steps": [
+     "Lege ein Blatt über den Magneten.",
+     "Streue Eisenfeilspäne darauf.",
+     "Klopfe leicht an das Blatt.",
+     "Zeichne das entstandene Muster."
+    ],
+    "answers": [
+     "das Magnetfeld",
+     "vom Nord- zum Südpol",
+     "an den Polen",
+     "mit Eisenfeilspänen",
+     "ein starkes Feld"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l11": {
+   "de": {
+    "title": "Das Erdmagnetfeld und der Kompass",
+    "theory": "Die Erde verhält sich wie ein riesiger Magnet. Eine Kompassnadel ist ein drehbarer kleiner Magnet, der sich im Erdmagnetfeld ausrichtet; ihr Nordpol zeigt nach Norden. Physikalisch liegt deshalb in der Nähe des geografischen Nordpols ein magnetischer Südpol. Das Erdmagnetfeld schützt uns auch vor geladenen Teilchen der Sonne.",
+    "sample": "Polarlichter entstehen, wenn Teilchen der Sonne entlang der Feldlinien in die Atmosphäre gelangen.",
+    "worked": "In der Nähe der Pole treten die Feldlinien in die Erde ein. Dort leuchtet die Luft in grünen und roten Farben.",
+    "exercises": [
+     "Baue einen einfachen Kompass aus einer magnetisierten Nadel.",
+     "Erkläre, warum die Kompassnadel nach Norden zeigt.",
+     "Warum liegt am geografischen Nordpol ein magnetischer Südpol?",
+     "Wie entstehen Polarlichter?",
+     "Bestimme mit dem Kompass die Himmelsrichtungen auf dem Schulhof."
+    ],
+    "test": [
+     "Wie verhält sich die Erde magnetisch?",
+     "Wohin zeigt der Nordpol der Kompassnadel?",
+     "Welcher Magnetpol liegt nahe dem geografischen Nordpol?",
+     "Wovor schützt das Erdmagnetfeld?",
+     "Wo treten Polarlichter vor allem auf?"
+    ],
+    "steps": [
+     "Halte den Kompass waagerecht.",
+     "Warte, bis die Nadel ruht.",
+     "Drehe die Skala auf Norden.",
+     "Lies die Richtungen ab."
+    ],
+    "answers": [
+     "wie ein großer Magnet",
+     "nach Norden",
+     "ein magnetischer Südpol",
+     "vor geladenen Teilchen der Sonne",
+     "in der Nähe der Pole"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l12": {
+   "de": {
+    "title": "Magnetisieren und Entmagnetisieren",
+    "theory": "Eisen besteht aus vielen winzigen Elementarmagneten. Im unmagnetisierten Zustand sind sie ungeordnet. Streicht man mit einem Magneten mehrmals in gleicher Richtung über einen Eisennagel, richten sie sich aus und der Nagel wird selbst magnetisch. Starke Erschütterung oder Erhitzen bringen die Ordnung wieder durcheinander.",
+    "sample": "Eine magnetisierte Stricknadel verliert ihren Magnetismus, nachdem sie mehrmals auf den Boden fällt.",
+    "worked": "Die Stöße bringen die Elementarmagnete wieder in Unordnung. Deshalb soll man Magnete nicht fallen lassen.",
+    "exercises": [
+     "Magnetisiere eine Büroklammer und prüfe sie.",
+     "Erkläre das Magnetisieren mit dem Modell der Elementarmagnete.",
+     "Wie kann man einen Magneten zerstören?",
+     "Warum zieht ein Magnet einen Nagel an, obwohl dieser nicht magnetisiert ist?",
+     "Zeichne Elementarmagnete vor und nach dem Magnetisieren."
+    ],
+    "test": [
+     "Woraus besteht Eisen im Modell?",
+     "Wie sind die Elementarmagnete im unmagnetisierten Eisen angeordnet?",
+     "Wie magnetisiert man einen Nagel?",
+     "Was zerstört die Ordnung?",
+     "Warum verliert die Stricknadel ihren Magnetismus?"
+    ],
+    "steps": [
+     "Nimm einen Magneten und einen Nagel.",
+     "Streiche in gleicher Richtung.",
+     "Prüfe mit Büroklammern.",
+     "Erkläre mit dem Modell."
+    ],
+    "answers": [
+     "aus Elementarmagneten",
+     "ungeordnet",
+     "durch Streichen in gleicher Richtung",
+     "Erschütterung oder Erhitzen",
+     "durch die Stöße"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l13": {
+   "de": {
+    "title": "Der geschlossene Stromkreis",
+    "theory": "Eine Lampe leuchtet nur, wenn ein geschlossener Stromkreis vorliegt: Batterie, Leitungen und Lampe müssen lückenlos verbunden sein. Ein Schalter öffnet oder schließt den Kreis. Stromkreise zeichnet man mit Schaltzeichen, zum Beispiel für Batterie, Lampe, Schalter und Leitung.",
+    "sample": "Eine Taschenlampe leuchtet nicht, obwohl die Batterie neu ist.",
+    "worked": "Vielleicht ist der Kreis an einer Kontaktstelle unterbrochen. Erst wenn alles verbunden ist, fließt Strom.",
+    "exercises": [
+     "Baue einen Stromkreis mit Batterie, Lampe und Schalter.",
+     "Zeichne den Schaltplan einer Taschenlampe.",
+     "Finde den Fehler in einem gezeichneten Stromkreis.",
+     "Was passiert, wenn der Schalter geöffnet wird?",
+     "Zeichne die Schaltzeichen für Batterie, Lampe und Schalter."
+    ],
+    "test": [
+     "Wann leuchtet eine Lampe?",
+     "Was macht ein Schalter?",
+     "Warum leuchtet die Beispiel-Taschenlampe nicht?",
+     "Womit zeichnet man Stromkreise?",
+     "Was gehört zu einem einfachen Stromkreis?"
+    ],
+    "steps": [
+     "Verbinde einen Pol der Batterie mit der Lampe.",
+     "Verbinde die Lampe mit dem Schalter.",
+     "Führe eine Leitung zum anderen Pol zurück.",
+     "Schließe den Schalter und prüfe."
+    ],
+    "answers": [
+     "bei einem geschlossenen Stromkreis",
+     "er öffnet oder schließt den Kreis",
+     "der Kreis ist unterbrochen",
+     "mit Schaltzeichen",
+     "Batterie, Leitungen und Lampe"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l14": {
+   "de": {
+    "title": "Leiter und Nichtleiter",
+    "theory": "Stoffe, die den elektrischen Strom gut leiten, heißen Leiter, zum Beispiel Metalle und Graphit. Nichtleiter oder Isolatoren wie Kunststoff, Glas, Gummi und trockenes Holz leiten nicht. Kabel bestehen aus einem Kupferkern mit einer Kunststoffhülle. Auch Wasser mit gelösten Salzen und der menschliche Körper leiten.",
+    "sample": "Ein Kabel hat innen Kupferdrähte und außen eine Hülle aus Kunststoff.",
+    "worked": "Kupfer leitet den Strom, der Kunststoff schützt uns vor einem Stromschlag. Beschädigte Kabel sind deshalb gefährlich.",
+    "exercises": [
+     "Prüfe mit einem Stromkreis verschiedene Stoffe auf Leitfähigkeit.",
+     "Warum ist ein Kabel aus zwei Materialien gebaut?",
+     "Warum darf man Elektrogeräte nicht mit nassen Händen berühren?",
+     "Ordne Kupfer, Glas, Bleistiftmine und Gummi ein.",
+     "Warum sind Werkzeuge für Elektriker isoliert?"
+    ],
+    "test": [
+     "Was ist ein Leiter?",
+     "Nenne einen Isolator.",
+     "Woraus besteht der Kern eines Kabels?",
+     "Wozu dient die Kunststoffhülle?",
+     "Leitet der menschliche Körper?"
+    ],
+    "steps": [
+     "Baue einen Prüfstromkreis mit Lücke.",
+     "Überbrücke die Lücke mit dem Stoff.",
+     "Beobachte die Lampe.",
+     "Ordne den Stoff ein."
+    ],
+    "answers": [
+     "ein Stoff, der Strom gut leitet",
+     "Kunststoff",
+     "aus Kupfer",
+     "zum Schutz vor Stromschlag",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l15": {
+   "de": {
+    "title": "Reihen- und Parallelschaltung",
+    "theory": "Bei der Reihenschaltung liegen Lampen hintereinander in einem einzigen Stromweg; fällt eine aus, gehen alle aus. Bei der Parallelschaltung hat jede Lampe einen eigenen Stromweg; fällt eine aus, leuchten die anderen weiter. In Wohnungen sind Geräte parallel geschaltet.",
+    "sample": "Bei einer alten Lichterkette gehen alle Lampen aus, wenn eine defekt ist.",
+    "worked": "Die Lampen sind in Reihe geschaltet. Der einzige Stromweg ist unterbrochen.",
+    "exercises": [
+     "Baue eine Reihenschaltung mit zwei Lampen.",
+     "Baue eine Parallelschaltung mit zwei Lampen.",
+     "Was passiert, wenn du in jeder Schaltung eine Lampe herausdrehst?",
+     "Warum sind Steckdosen parallel geschaltet?",
+     "Zeichne beide Schaltungen als Schaltplan."
+    ],
+    "test": [
+     "Wie liegen Lampen in einer Reihenschaltung?",
+     "Was passiert in der Reihenschaltung, wenn eine Lampe ausfällt?",
+     "Wie sind Geräte in Wohnungen geschaltet?",
+     "Warum gehen alle Lampen der alten Lichterkette aus?",
+     "Was hat jede Lampe in einer Parallelschaltung?"
+    ],
+    "steps": [
+     "Zeichne die Batterie.",
+     "Ordne die Lampen hintereinander oder nebeneinander an.",
+     "Verbinde die Leitungen.",
+     "Prüfe durch Herausdrehen einer Lampe."
+    ],
+    "answers": [
+     "hintereinander",
+     "alle gehen aus",
+     "parallel",
+     "weil sie in Reihe geschaltet sind",
+     "einen eigenen Stromweg"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l16": {
+   "de": {
+    "title": "Gefahren des elektrischen Stroms",
+    "theory": "Strom aus der Steckdose (230 Volt) ist lebensgefährlich, weil er durch den Körper fließen und das Herz stören kann. Schutzmaßnahmen sind Isolierung, Schutzleiter, Sicherungen und der Fehlerstromschutzschalter. Experimente in der Schule werden nur mit Batterien oder Netzgeräten mit kleiner Spannung durchgeführt.",
+    "sample": "Ein Fehlerstromschutzschalter schaltet in Sekundenbruchteilen ab, wenn Strom über einen Menschen abfließt.",
+    "worked": "Er vergleicht hin- und zurückfließenden Strom. Fehlt etwas, ist irgendwo ein Fehler und er trennt den Kreis.",
+    "exercises": [
+     "Nenne fünf Regeln für den sicheren Umgang mit Strom.",
+     "Warum darf man nicht auf Strommasten klettern?",
+     "Was macht eine Sicherung?",
+     "Wie schützt ein Fehlerstromschutzschalter?",
+     "Warum experimentieren wir nur mit kleinen Spannungen?"
+    ],
+    "test": [
+     "Welche Spannung hat die Steckdose?",
+     "Warum ist Netzstrom gefährlich?",
+     "Was vergleicht ein Fehlerstromschutzschalter?",
+     "Womit experimentiert man in der Schule?",
+     "Nenne eine Schutzmaßnahme."
+    ],
+    "steps": [
+     "Erkenne die Gefahrenquelle.",
+     "Halte Abstand und berühre nichts.",
+     "Schalte den Strom ab.",
+     "Zum Schluss: Hole Hilfe."
+    ],
+    "answers": [
+     "230 Volt",
+     "er kann das Herz stören",
+     "hin- und zurückfließenden Strom",
+     "mit Batterien oder kleiner Spannung",
+     "die Sicherung"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l17": {
+   "de": {
+    "title": "Wirkungen des elektrischen Stroms",
+    "theory": "Elektrischer Strom hat verschiedene Wirkungen: Wärmewirkung (Wasserkocher, Toaster), Lichtwirkung (Lampe, LED), magnetische Wirkung (Elektromagnet, Motor) und chemische Wirkung (Laden eines Akkus). Am Effekt erkennt man, dass Strom fließt, obwohl man ihn nicht sehen kann.",
+    "sample": "Ein Draht, durch den Strom fließt, lenkt eine Kompassnadel ab.",
+    "worked": "Der Strom erzeugt ein Magnetfeld. Das ist die magnetische Wirkung des Stroms.",
+    "exercises": [
+     "Ordne Geräte den Wirkungen des Stroms zu.",
+     "Baue einen Elektromagneten aus Nagel, Draht und Batterie.",
+     "Welche Wirkung nutzt ein Föhn?",
+     "Wie zeigt ein Kompass, dass Strom fließt?",
+     "Welche Wirkung tritt beim Laden eines Handys auf?"
+    ],
+    "test": [
+     "Welche Wirkung nutzt ein Toaster?",
+     "Welche Wirkung zeigt die abgelenkte Kompassnadel?",
+     "Welche Wirkung nutzt eine LED?",
+     "Welche Wirkung tritt beim Akkuladen auf?",
+     "Kann man Strom direkt sehen?"
+    ],
+    "steps": [
+     "Wähle ein Elektrogerät.",
+     "Beobachte, was es tut.",
+     "Ordne die Wirkung zu.",
+     "Begründe deine Zuordnung."
+    ],
+    "answers": [
+     "die Wärmewirkung",
+     "die magnetische Wirkung",
+     "die Lichtwirkung",
+     "die chemische Wirkung",
+     "nein, nur seine Wirkungen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l18": {
+   "de": {
+    "title": "UND- und ODER-Schaltung",
+    "theory": "Mit zwei Schaltern lassen sich logische Schaltungen bauen. Bei der UND-Schaltung liegen die Schalter in Reihe: Die Lampe leuchtet nur, wenn beide geschlossen sind. Bei der ODER-Schaltung liegen sie parallel: Es genügt, einen Schalter zu schließen. Solche Schaltungen gibt es in Maschinen, Autos und Computern.",
+    "sample": "Eine Presse in der Werkstatt startet nur, wenn der Arbeiter mit beiden Händen je einen Knopf drückt.",
+    "worked": "Das ist eine UND-Schaltung. So sind beide Hände sicher außerhalb der Presse.",
+    "exercises": [
+     "Baue eine UND-Schaltung mit zwei Schaltern.",
+     "Baue eine ODER-Schaltung mit zwei Schaltern.",
+     "Erstelle eine Tabelle für alle Schalterstellungen der UND-Schaltung.",
+     "Welche Schaltung braucht eine Klingel mit zwei Knöpfen an Vorder- und Hintertür?",
+     "Warum nutzt die Presse eine UND-Schaltung?"
+    ],
+    "test": [
+     "Wie liegen die Schalter bei der UND-Schaltung?",
+     "Wann leuchtet die Lampe bei der ODER-Schaltung?",
+     "Welche Schaltung nutzt die Presse?",
+     "Wie liegen die Schalter bei der ODER-Schaltung?",
+     "Wann leuchtet die Lampe bei der UND-Schaltung?"
+    ],
+    "steps": [
+     "Lege fest, wann die Lampe leuchten soll.",
+     "Wähle Reihe oder parallel.",
+     "Baue und zeichne die Schaltung.",
+     "Teste alle Schalterstellungen."
+    ],
+    "answers": [
+     "in Reihe",
+     "wenn mindestens ein Schalter geschlossen ist",
+     "eine UND-Schaltung",
+     "parallel",
+     "wenn beide geschlossen sind"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l19": {
+   "de": {
+    "title": "Die Wechselschaltung im Treppenhaus",
+    "theory": "In Fluren und Treppenhäusern möchte man das Licht von zwei Stellen aus ein- und ausschalten. Dafür nutzt man zwei Wechselschalter, die jeweils zwischen zwei Leitungen umschalten. Die Lampe leuchtet, wenn beide Schalter dieselbe Leitung verbinden. Jede Betätigung eines Schalters ändert den Zustand.",
+    "sample": "Unten im Flur wird das Licht eingeschaltet, oben wird es wieder ausgeschaltet.",
+    "worked": "Der obere Wechselschalter unterbricht die Verbindung, egal wie der untere steht.",
+    "exercises": [
+     "Zeichne den Schaltplan einer Wechselschaltung.",
+     "Baue die Schaltung mit zwei Umschaltern nach.",
+     "Erstelle eine Tabelle aller Schalterstellungen.",
+     "Wo gibt es Wechselschaltungen in deinem Haus?",
+     "Wie unterscheidet sich ein Wechselschalter von einem normalen Schalter?"
+    ],
+    "test": [
+     "Wofür braucht man eine Wechselschaltung?",
+     "Wie viele Wechselschalter hat sie?",
+     "Wann leuchtet die Lampe?",
+     "Was passiert oben im Beispiel?",
+     "Was macht ein Wechselschalter?"
+    ],
+    "steps": [
+     "Zeichne zwei Umschalter.",
+     "Verbinde sie mit zwei Leitungen.",
+     "Schließe Batterie und Lampe an.",
+     "Prüfe alle Kombinationen."
+    ],
+    "answers": [
+     "um Licht von zwei Stellen zu schalten",
+     "zwei",
+     "wenn beide dieselbe Leitung verbinden",
+     "das Licht geht aus",
+     "er schaltet zwischen zwei Leitungen um"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l20": {
+   "de": {
+    "title": "Temperatur messen",
+    "theory": "Die Temperatur gibt an, wie warm oder kalt ein Körper ist. Man misst sie mit einem Thermometer in Grad Celsius (°C). Die Celsius-Skala hat zwei Fixpunkte: 0 °C beim Gefrieren und 100 °C beim Sieden von Wasser unter Normaldruck. Unser Temperaturempfinden ist unzuverlässig.",
+    "sample": "Eine Hand aus warmem und eine aus kaltem Wasser werden in lauwarmes Wasser getaucht.",
+    "worked": "Die eine Hand empfindet es kalt, die andere warm. Deshalb braucht man ein Thermometer.",
+    "exercises": [
+     "Lies verschiedene Thermometer ab.",
+     "Führe den Drei-Schalen-Versuch durch.",
+     "Welche Fixpunkte hat die Celsius-Skala?",
+     "Miss eine Woche lang die Außentemperatur und zeichne ein Diagramm.",
+     "Warum ist das Temperaturempfinden unzuverlässig?"
+    ],
+    "test": [
+     "Was gibt die Temperatur an?",
+     "In welcher Einheit misst man sie bei uns?",
+     "Bei welcher Temperatur gefriert Wasser?",
+     "Bei welcher Temperatur siedet Wasser?",
+     "Was zeigt der Versuch mit den Händen?"
+    ],
+    "steps": [
+     "Halte das Thermometer in den Stoff.",
+     "Warte, bis die Anzeige ruht.",
+     "Lies auf Augenhöhe ab.",
+     "Notiere Wert und Einheit."
+    ],
+    "answers": [
+     "wie warm oder kalt ein Körper ist",
+     "in Grad Celsius",
+     "bei 0 °C",
+     "bei 100 °C",
+     "das Empfinden ist unzuverlässig"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l21": {
+   "de": {
+    "title": "Ausdehnung bei Erwärmung",
+    "theory": "Feste Körper, Flüssigkeiten und Gase dehnen sich bei Erwärmung aus und ziehen sich bei Abkühlung zusammen. Gase dehnen sich am stärksten aus, feste Körper am wenigsten. Brücken haben deshalb Dehnungsfugen, und Thermometer nutzen die Ausdehnung einer Flüssigkeit. Wasser ist eine Ausnahme: Es hat bei 4 °C die größte Dichte.",
+    "sample": "Im Sommer hängen Stromleitungen tiefer durch als im Winter.",
+    "worked": "Die Drähte dehnen sich bei Wärme aus und werden länger. Deshalb werden sie nicht straff gespannt.",
+    "exercises": [
+     "Erkläre, warum Brücken Dehnungsfugen haben.",
+     "Warum hängt eine Stromleitung im Sommer tiefer durch?",
+     "Wie funktioniert ein Flüssigkeitsthermometer?",
+     "Ein Luftballon kommt in den Kühlschrank: Was passiert?",
+     "Warum friert ein See von oben zu?"
+    ],
+    "test": [
+     "Was passiert mit Körpern bei Erwärmung?",
+     "Welcher Aggregatzustand dehnt sich am stärksten aus?",
+     "Wozu haben Brücken Dehnungsfugen?",
+     "Warum hängen Stromleitungen im Sommer tiefer?",
+     "Bei welcher Temperatur hat Wasser die größte Dichte?"
+    ],
+    "steps": [
+     "Beschreibe die Temperaturänderung.",
+     "Danach: Bestimme den Stoff.",
+     "Sage Ausdehnung oder Zusammenziehen voraus.",
+     "Erkläre die technische Folge."
+    ],
+    "answers": [
+     "sie dehnen sich aus",
+     "Gase",
+     "damit sich die Brücke ausdehnen kann",
+     "weil sich die Drähte ausdehnen",
+     "bei 4 °C"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l22": {
+   "de": {
+    "title": "Aggregatzustände und Übergänge",
+    "theory": "Stoffe kommen fest, flüssig oder gasförmig vor. Die Übergänge heißen Schmelzen, Erstarren, Verdampfen, Kondensieren, Sublimieren und Resublimieren. Im Teilchenmodell sind Teilchen im Feststoff fest angeordnet, in der Flüssigkeit beweglich und im Gas frei und weit voneinander entfernt.",
+    "sample": "An einer kalten Brille beschlägt im Winter das Glas, wenn man ins Warme kommt.",
+    "worked": "Wasserdampf aus der Luft kondensiert an der kalten Fläche zu kleinen Tröpfchen.",
+    "exercises": [
+     "Benenne alle Übergänge zwischen den Aggregatzuständen.",
+     "Erkläre das Beschlagen der Brille.",
+     "Zeichne die Teilchen in Eis, Wasser und Dampf.",
+     "Was passiert beim Trocknen von Wäsche?",
+     "Nenne ein Beispiel für Sublimieren."
+    ],
+    "test": [
+     "Welche drei Aggregatzustände gibt es?",
+     "Wie heißt der Übergang von flüssig zu gasförmig?",
+     "Was passiert an der kalten Brille?",
+     "Wie sind Teilchen im Gas angeordnet?",
+     "Wie heißt der Übergang von fest zu flüssig?"
+    ],
+    "steps": [
+     "Bestimme Anfangs- und Endzustand.",
+     "Benenne den Übergang.",
+     "Gib an, ob Wärme zugeführt oder abgegeben wird.",
+     "Erkläre mit dem Teilchenmodell."
+    ],
+    "answers": [
+     "fest, flüssig, gasförmig",
+     "Verdampfen",
+     "Wasserdampf kondensiert",
+     "frei und weit voneinander entfernt",
+     "Schmelzen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l23": {
+   "de": {
+    "title": "Wärmetransport",
+    "theory": "Wärme kann auf drei Arten übertragen werden. Bei der Wärmeleitung wird sie in einem Körper weitergegeben, Metalle leiten gut. Bei der Wärmeströmung wird sie mit strömendem Wasser oder Luft transportiert. Bei der Wärmestrahlung gelangt sie ohne Stoff, etwa von der Sonne zur Erde. Wärmedämmung verringert alle drei Arten.",
+    "sample": "Ein Metalllöffel in heißem Tee wird schnell am Griff warm, ein Holzlöffel nicht.",
+    "worked": "Metall ist ein guter Wärmeleiter, Holz ein schlechter. Deshalb haben Töpfe oft Griffe aus Kunststoff.",
+    "exercises": [
+     "Ordne Heizkörper, Sonne und Löffel den Arten des Wärmetransports zu.",
+     "Warum haben Topfgriffe Kunststoff?",
+     "Wie funktioniert eine Thermoskanne?",
+     "Warum dämmt man Häuser?",
+     "Erkläre, wie ein Heizkörper einen ganzen Raum erwärmt."
+    ],
+    "test": [
+     "Welche drei Arten des Wärmetransports gibt es?",
+     "Welche Stoffe leiten Wärme gut?",
+     "Wie gelangt Wärme von der Sonne zur Erde?",
+     "Warum wird der Metalllöffel warm?",
+     "Was verringert Wärmedämmung?"
+    ],
+    "steps": [
+     "Beschreibe die Situation.",
+     "Bestimme, ob ein Stoff beteiligt ist.",
+     "Unterscheide Leitung, Strömung und Strahlung.",
+     "Begründe deine Zuordnung."
+    ],
+    "answers": [
+     "Leitung, Strömung und Strahlung",
+     "Metalle",
+     "durch Wärmestrahlung",
+     "Metall leitet Wärme gut",
+     "alle drei Arten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l24": {
+   "de": {
+    "title": "Wärmedämmung und Energiesparen",
+    "theory": "Gut gedämmte Häuser verlieren weniger Wärme und brauchen weniger Heizenergie. Dämmstoffe wie Mineralwolle oder Styropor enthalten viel eingeschlossene Luft, die Wärme schlecht leitet. Doppelt verglaste Fenster und dichte Türen verringern Verluste. Richtiges Lüften (kurz und kräftig) spart ebenfalls Energie.",
+    "sample": "Eine Wärmebildkamera zeigt bei einem alten Haus rote Flächen an Fenstern und Dach.",
+    "worked": "Dort entweicht viel Wärme. Eine Dämmung dieser Stellen spart Heizkosten und schont das Klima.",
+    "exercises": [
+     "Untersuche, welches Material Wasser im Becher am besten warm hält.",
+     "Warum dämmt eingeschlossene Luft gut?",
+     "Wie lüftet man energiesparend?",
+     "Was zeigt eine Wärmebildkamera?",
+     "Nenne fünf Tipps zum Energiesparen in der Schule."
+    ],
+    "test": [
+     "Warum dämmen Dämmstoffe gut?",
+     "Was zeigt die Wärmebildkamera am alten Haus?",
+     "Wie sollte man lüften?",
+     "Was verringern doppelt verglaste Fenster?",
+     "Was spart eine gute Dämmung?"
+    ],
+    "steps": [
+     "Finde die Stellen mit Wärmeverlust.",
+     "Bestimme die Art des Wärmetransports.",
+     "Wähle passende Dämmung.",
+     "Schätze die Einsparung ab."
+    ],
+    "answers": [
+     "sie enthalten eingeschlossene Luft",
+     "Wärmeverluste an Fenstern und Dach",
+     "kurz und kräftig",
+     "Wärmeverluste",
+     "Heizenergie und Kosten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l25": {
+   "de": {
+    "title": "Experimentieren wie Physiker",
+    "theory": "Physikalische Erkenntnisse entstehen durch Experimente. Man formuliert eine Frage und eine Vermutung, plant einen Versuch, verändert dabei nur eine Größe, beobachtet und misst, und wertet in Tabellen und Diagrammen aus. Ein Versuchsprotokoll dokumentiert alles nachvollziehbar.",
+    "sample": "Frage: Kühlt Wasser in einem Becher mit Deckel langsamer ab?",
+    "worked": "Man vergleicht zwei gleiche Becher mit gleicher Wassermenge und Temperatur, nur einer hat einen Deckel.",
+    "exercises": [
+     "Schreibe ein Versuchsprotokoll zum Abkühlen von Wasser.",
+     "Warum darf man nur eine Größe verändern?",
+     "Zeichne ein Temperatur-Zeit-Diagramm.",
+     "Formuliere eine Vermutung zum Schattenversuch.",
+     "Überprüfe deine Vermutung mit Messwerten."
+    ],
+    "test": [
+     "Womit beginnt ein Experiment?",
+     "Wie viele Größen verändert man gleichzeitig?",
+     "Was dokumentiert ein Versuchsprotokoll?",
+     "Was vergleicht der Beispielversuch?",
+     "Wie wertet man Messwerte aus?"
+    ],
+    "steps": [
+     "Formuliere Frage und Vermutung.",
+     "Danach: Plane den Versuch.",
+     "Führe ihn durch und miss.",
+     "Werte aus und prüfe die Vermutung."
+    ],
+    "answers": [
+     "mit einer Frage",
+     "nur eine",
+     "alle Schritte nachvollziehbar",
+     "Becher mit und ohne Deckel",
+     "in Tabellen und Diagrammen"
+    ]
+   }
+  }
+ }
+}

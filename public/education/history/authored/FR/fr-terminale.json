@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "bf5fa5fa1e4d32ae58e9a18948ed69d7e0edee9e5f7e06934ef7598f7122b936",
+ "source": "https://www.education.gouv.fr/bo/19/Special8/MENE1921243A.htm",
+ "sourceTitle": "Programme d’histoire-géographie de terminale générale (BO spécial n° 8 du 25 juillet 2019), partie Histoire : Les relations entre les puissances et l’opposition des modèles politiques, des années 1930 à nos jours",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Histoire · Terminale",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Fragilités des démocraties, totalitarismes et Seconde Guerre mondiale (1929–1945)",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06"
+   ]
+  },
+  {
+   "title": "Thème 2 · La multiplication des acteurs internationaux dans un monde bipolaire (1945–début des années 1970)",
+   "keys": [
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08",
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12"
+   ]
+  },
+  {
+   "title": "Thème 3 · Les remises en cause économiques, politiques et sociales des années 1970 à 1991",
+   "keys": [
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14",
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18"
+   ]
+  },
+  {
+   "title": "Thème 4 · Le monde, l’Europe et la France depuis les années 1990",
+   "keys": [
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "L’impact de la crise de 1929",
+    "theory": "Le krach de Wall Street (24 octobre 1929) déclenche une crise économique mondiale : faillites bancaires, effondrement de la production, chômage de masse (25 % aux États-Unis en 1932). Les réponses divergent : protectionnisme, New Deal de Roosevelt aux États-Unis, Front populaire en France (1936). En Allemagne, la crise favorise l’ascension du parti nazi.",
+    "sample": "Le New Deal (1933) associe grands travaux, aides sociales et régulation de la finance.",
+    "worked": "Roosevelt rompt avec le libéralisme pur : l’État intervient pour relancer l’économie et protéger les citoyens. Le New Deal sauve la démocratie américaine.",
+    "exercises": [
+     "Raconte le krach de 1929.",
+     "Comment la crise se mondialise-t-elle ?",
+     "Qu’est-ce que le New Deal ?",
+     "Que réalise le Front populaire ?",
+     "Pourquoi la crise fragilise-t-elle les démocraties ?"
+    ],
+    "test": [
+     "Quel jour éclate le krach de Wall Street ?",
+     "Quel président lance le New Deal ?",
+     "Quel taux de chômage aux États-Unis en 1932 ?",
+     "Quel gouvernement de gauche gagne en France en 1936 ?",
+     "Qui dirige le Front populaire ?"
+    ],
+    "steps": [
+     "D’abord : Décris la crise.",
+     "Compare les réponses.",
+     "Explique ses effets politiques."
+    ],
+    "answers": [
+     "le 24 octobre 1929",
+     "Franklin D. Roosevelt",
+     "environ 25 %",
+     "le Front populaire",
+     "Léon Blum"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "Les régimes totalitaires",
+    "theory": "Dans l’entre-deux-guerres, trois régimes s’opposent aux démocraties libérales : le fascisme italien de Mussolini (1922), le stalinisme en URSS et le nazisme d’Hitler (1933). Les historiens parlent de totalitarisme pour l’URSS stalinienne et l’Allemagne nazie : parti unique, idéologie, culte du chef, terreur, encadrement des masses, volonté de créer un « homme nouveau ».",
+    "sample": "Hannah Arendt, dans Les Origines du totalitarisme (1951), compare nazisme et stalinisme.",
+    "worked": "Elle montre que ces régimes cherchent à contrôler toute la société par l’idéologie et la terreur. Le concept est discuté, car leurs idéologies diffèrent profondément.",
+    "exercises": [
+     "Définis le totalitarisme.",
+     "Compare nazisme et stalinisme.",
+     "Pourquoi le fascisme italien est-il différent ?",
+     "Quel est le rôle de la terreur ?",
+     "Discute la notion de totalitarisme."
+    ],
+    "test": [
+     "En quelle année Mussolini prend-il le pouvoir ?",
+     "Quelle philosophe théorise le totalitarisme ?",
+     "Comment s’appelle la police politique soviétique ?",
+     "Quand Hitler devient-il chancelier ?",
+     "Quel objectif commun ont ces régimes pour l’individu ?"
+    ],
+    "steps": [
+     "D’abord : Définis le concept.",
+     "Compare les régimes.",
+     "Discute ses limites."
+    ],
+    "answers": [
+     "1922",
+     "Hannah Arendt",
+     "le NKVD",
+     "en 1933",
+     "créer un homme nouveau"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "La marche à la guerre (1933–1939)",
+    "theory": "Les régimes totalitaires mènent une politique d’expansion : Japon en Mandchourie (1931), Italie en Éthiopie (1935), Allemagne en Rhénanie (1936), Autriche (Anschluss, 1938), Sudètes. Les démocraties pratiquent l’apaisement (accords de Munich, 1938). Le pacte germano-soviétique (août 1939) permet l’invasion de la Pologne.",
+    "sample": "Aux accords de Munich (septembre 1938), France et Royaume-Uni laissent Hitler annexer les Sudètes.",
+    "worked": "Cette politique d’apaisement vise à éviter la guerre. Mais Hitler continue : en mars 1939, il envahit le reste de la Tchécoslovaquie.",
+    "exercises": [
+     "Cite trois coups de force des années 1930.",
+     "Qu’est-ce que l’apaisement ?",
+     "Que décident les accords de Munich ?",
+     "Pourquoi le pacte germano-soviétique surprend-il ?",
+     "Comment commence la guerre ?"
+    ],
+    "test": [
+     "Quel pays l’Italie envahit-elle en 1935 ?",
+     "Comment appelle-t-on l’annexion de l’Autriche ?",
+     "Quels accords de 1938 cèdent les Sudètes ?",
+     "Quel pacte est signé en août 1939 ?",
+     "Quel pays est envahi le 1er septembre 1939 ?"
+    ],
+    "steps": [
+     "Repère les coups de force.",
+     "Analyse la réaction des démocraties.",
+     "Explique le déclenchement."
+    ],
+    "answers": [
+     "l’Éthiopie",
+     "l’Anschluss",
+     "les accords de Munich",
+     "le pacte germano-soviétique",
+     "la Pologne"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "La Seconde Guerre mondiale, une guerre d’anéantissement",
+    "theory": "La guerre (1939–1945) est mondiale et totale. Elle oppose l’Axe aux Alliés. C’est une guerre d’anéantissement : bombardements de villes (Coventry, Dresde, Tokyo), guerre à l’Est, crimes de masse, bombes atomiques sur Hiroshima et Nagasaki. Elle fait environ 60 millions de morts, dont une majorité de civils.",
+    "sample": "À l’Est, la guerre menée par l’Allemagne contre l’URSS à partir de juin 1941 vise l’extermination des populations jugées inférieures.",
+    "worked": "Plus de 25 millions de Soviétiques meurent. Cette guerre idéologique et raciale est au cœur de la violence du conflit.",
+    "exercises": [
+     "Pourquoi parle-t-on de guerre d’anéantissement ?",
+     "Quels sont les tournants de la guerre ?",
+     "Décris la guerre à l’Est.",
+     "Pourquoi les civils sont-ils les principales victimes ?",
+     "Quelles conséquences ont les bombes atomiques ?"
+    ],
+    "test": [
+     "Quand l’Allemagne attaque-t-elle l’URSS ?",
+     "Combien de morts fait la guerre environ ?",
+     "Quelle ville allemande est détruite en 1945 ?",
+     "Quelles villes japonaises sont frappées par la bombe ?",
+     "Combien de Soviétiques meurent ?"
+    ],
+    "steps": [
+     "Définis la guerre d’anéantissement.",
+     "Ensuite : Décris ses formes.",
+     "Pour finir : Mesure son bilan."
+    ],
+    "answers": [
+     "en juin 1941",
+     "environ 60 millions",
+     "Dresde",
+     "Hiroshima et Nagasaki",
+     "plus de 25 millions"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "La Shoah et les crimes de masse",
+    "theory": "Les nazis organisent l’extermination des Juifs d’Europe : ghettos, « Shoah par balles » par les Einsatzgruppen, centres de mise à mort (Auschwitz, Treblinka, Sobibor). La conférence de Wannsee (janvier 1942) coordonne la « solution finale ». Environ 6 millions de Juifs sont assassinés, ainsi que des Tsiganes, handicapés et opposants.",
+    "sample": "Le procès-verbal de Wannsee détaille la déportation de 11 millions de Juifs d’Europe vers l’Est.",
+    "worked": "Ce document administratif montre l’organisation bureaucratique du génocide et la participation de nombreux services de l’État nazi.",
+    "exercises": [
+     "Quelles sont les étapes de la Shoah ?",
+     "Qu’est-ce que la Shoah par balles ?",
+     "Que décide la conférence de Wannsee ?",
+     "Cite trois centres de mise à mort.",
+     "Quelles autres victimes visent les nazis ?"
+    ],
+    "test": [
+     "Quand a lieu la conférence de Wannsee ?",
+     "Quels groupes mobiles tuent à l’Est ?",
+     "Combien de Juifs sont assassinés ?",
+     "Quel centre de mise à mort se trouve près de Cracovie ?",
+     "Comment les nazis appellent-ils l’extermination ?"
+    ],
+    "steps": [
+     "D’abord : Décris les étapes.",
+     "Analyse l’organisation.",
+     "Pour finir : Mesure l’ampleur."
+    ],
+    "answers": [
+     "en janvier 1942",
+     "les Einsatzgruppen",
+     "environ 6 millions",
+     "Auschwitz-Birkenau",
+     "la solution finale"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "La France dans la guerre : Vichy, collaboration, Résistance",
+    "theory": "Après la défaite de 1940, le régime de Vichy du maréchal Pétain abolit la République et impose la « Révolution nationale ». Il collabore avec l’Allemagne et mène une politique antisémite (statuts des Juifs, rafles). La France libre de De Gaulle et la Résistance intérieure, unifiée par Jean Moulin au sein du CNR (1943), participent à la Libération.",
+    "sample": "Le premier statut des Juifs (octobre 1940) est adopté par Vichy sans demande allemande.",
+    "worked": "Il exclut les Juifs de la fonction publique et de nombreuses professions. Il montre l’antisémitisme propre au régime de Vichy.",
+    "exercises": [
+     "Qu’est-ce que la Révolution nationale ?",
+     "Définis la collaboration d’État.",
+     "Que prévoit le premier statut des Juifs ?",
+     "Comment la Résistance s’unifie-t-elle ?",
+     "Quel est le rôle de la France libre ?"
+    ],
+    "test": [
+     "Quelle devise remplace « Liberté, Égalité, Fraternité » ?",
+     "Quand est adopté le premier statut des Juifs ?",
+     "Quel conseil unifie la Résistance en 1943 ?",
+     "Qui le préside d’abord ?",
+     "Où débarquent les Alliés le 6 juin 1944 ?"
+    ],
+    "steps": [
+     "D’abord : Décris Vichy.",
+     "Explique la collaboration.",
+     "Montre l’unification de la Résistance."
+    ],
+    "answers": [
+     "Travail, Famille, Patrie",
+     "en octobre 1940",
+     "le Conseil national de la Résistance",
+     "Jean Moulin",
+     "en Normandie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "La fin de la guerre et un nouvel ordre mondial",
+    "theory": "En 1945, les vainqueurs construisent un nouvel ordre : ONU (charte de San Francisco), procès de Nuremberg et de Tokyo qui définissent le crime contre l’humanité, accords de Bretton Woods (FMI, Banque mondiale, dollar), Déclaration universelle des droits de l’homme (1948). La création de l’État d’Israël (1948) ouvre un conflit durable.",
+    "sample": "Les accords de Bretton Woods (1944) fondent un système monétaire international centré sur le dollar.",
+    "worked": "Ils créent le FMI et la Banque mondiale. Ce système confirme la puissance économique des États-Unis au cœur du monde occidental.",
+    "exercises": [
+     "Quelles institutions sont créées en 1944–1945 ?",
+     "Que définissent les procès de Nuremberg ?",
+     "Que prévoient les accords de Bretton Woods ?",
+     "Qui rédige la Déclaration universelle ?",
+     "Pourquoi la création d’Israël ouvre-t-elle un conflit ?"
+    ],
+    "test": [
+     "Quelle monnaie est au centre de Bretton Woods ?",
+     "Quel crime est défini à Nuremberg ?",
+     "Quand Israël est-il créé ?",
+     "Quel Français participe à la rédaction de la Déclaration de 1948 ?",
+     "Où est signée la charte de l’ONU ?"
+    ],
+    "steps": [
+     "Décris les institutions.",
+     "Explique les principes.",
+     "Montre les tensions."
+    ],
+    "answers": [
+     "le dollar",
+     "le crime contre l’humanité",
+     "en 1948",
+     "René Cassin",
+     "à San Francisco"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "Bipolarisation et guerre froide",
+    "theory": "Dès 1947, deux blocs s’opposent : doctrine Truman (endiguement) et plan Marshall d’un côté, doctrine Jdanov et Kominform de l’autre. Les alliances militaires (OTAN, 1949 ; pacte de Varsovie, 1955) structurent l’Europe. La guerre froide connaît des crises (Berlin, Corée, Cuba) et des phases de détente. La dissuasion nucléaire évite un affrontement direct.",
+    "sample": "Le plan Marshall (1947) offre une aide économique massive à l’Europe pour sa reconstruction.",
+    "worked": "Il vise aussi à empêcher la progression du communisme. L’URSS le refuse et l’impose à ses satellites : l’Europe se coupe en deux.",
+    "exercises": [
+     "Qu’est-ce que la doctrine Truman ?",
+     "Quel est l’objectif du plan Marshall ?",
+     "Que répond l’URSS ?",
+     "Comment l’Europe est-elle divisée ?",
+     "Pourquoi la guerre reste-t-elle « froide » ?"
+    ],
+    "test": [
+     "Quelle doctrine américaine vise à endiguer le communisme ?",
+     "Quel plan d’aide est lancé en 1947 ?",
+     "Quelle alliance soviétique naît en 1955 ?",
+     "Quelle guerre oppose les deux blocs en Asie de 1950 à 1953 ?",
+     "Comment s’appelle l’équilibre fondé sur l’arme nucléaire ?"
+    ],
+    "steps": [
+     "D’abord : Présente les blocs.",
+     "Ensuite : Décris les crises.",
+     "Explique l’équilibre."
+    ],
+    "answers": [
+     "la doctrine Truman",
+     "le plan Marshall",
+     "le pacte de Varsovie",
+     "la guerre de Corée",
+     "la dissuasion nucléaire"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "Décolonisation et émergence du tiers-monde",
+    "theory": "Après 1945, les empires coloniaux s’effondrent : Inde (1947), Indochine (1954), Afrique (1960, « année de l’Afrique »), Algérie (1962). Les nouveaux États affirment leur voix à la conférence de Bandung (1955), puis dans le mouvement des non-alignés (1961). Mais ils sont aussi un enjeu de la guerre froide.",
+    "sample": "À Bandung, 29 pays d’Asie et d’Afrique condamnent le colonialisme et refusent l’alignement sur les blocs.",
+    "worked": "Ils affirment l’existence d’un tiers-monde, qui veut peser dans les relations internationales, notamment à l’ONU.",
+    "exercises": [
+     "Repère les grandes étapes de la décolonisation.",
+     "Pourquoi 1960 est-elle « l’année de l’Afrique » ?",
+     "Que décide la conférence de Bandung ?",
+     "Qu’est-ce que le non-alignement ?",
+     "Pourquoi le tiers-monde est-il un enjeu ?"
+    ],
+    "test": [
+     "Combien de pays se réunissent à Bandung ?",
+     "Quelle année est appelée « l’année de l’Afrique » ?",
+     "Quel mouvement naît à Belgrade en 1961 ?",
+     "Qui dirige l’Égypte et nationalise le canal de Suez ?",
+     "Quel dirigeant indien défend le non-alignement ?"
+    ],
+    "steps": [
+     "Situe les indépendances.",
+     "Explique l’affirmation du tiers-monde.",
+     "Pour finir : Montre ses limites."
+    ],
+    "answers": [
+     "29",
+     "1960",
+     "le mouvement des non-alignés",
+     "Nasser",
+     "Nehru"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "Le Proche-Orient, un foyer de conflits",
+    "theory": "Après la création d’Israël en 1948, les guerres israélo-arabes se succèdent (1948–1949, 1956, 1967, 1973). La guerre des Six Jours (1967) permet à Israël d’occuper la Cisjordanie, Gaza, le Golan et le Sinaï. La question palestinienne devient centrale. La région est aussi un enjeu de la guerre froide et du pétrole.",
+    "sample": "Pendant la crise de Suez (1956), Français, Britanniques et Israéliens attaquent l’Égypte de Nasser.",
+    "worked": "Sous la pression des États-Unis et de l’URSS, ils doivent se retirer. La crise montre le déclin des puissances coloniales européennes.",
+    "exercises": [
+     "Quelles guerres israélo-arabes se succèdent de 1948 à 1973 ?",
+     "Que se passe-t-il pendant la crise de Suez ?",
+     "Quels territoires Israël occupe-t-il en 1967 ?",
+     "Pourquoi la question palestinienne est-elle centrale ?",
+     "Pourquoi la région est-elle un enjeu ?"
+    ],
+    "test": [
+     "Quelle guerre de 1967 dure six jours ?",
+     "Qui nationalise le canal de Suez ?",
+     "Quelles puissances doivent se retirer en 1956 ?",
+     "Quelle guerre éclate en 1973 ?",
+     "Quelle ressource fait l’importance de la région ?"
+    ],
+    "steps": [
+     "D’abord : Repère les guerres.",
+     "Explique les enjeux.",
+     "Montre les ingérences."
+    ],
+    "answers": [
+     "la guerre des Six Jours",
+     "Nasser",
+     "la France et le Royaume-Uni",
+     "la guerre du Kippour",
+     "le pétrole"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "La France : une nouvelle place dans le monde",
+    "theory": "Après 1945, la France affaiblie participe à la construction européenne (CECA, CEE) et à l’OTAN. Elle perd son empire colonial (Indochine, Algérie). Sous de Gaulle (1958–1969), elle cherche l’indépendance nationale : arme nucléaire (1960), sortie du commandement intégré de l’OTAN (1966), reconnaissance de la Chine populaire (1964).",
+    "sample": "En 1966, la France quitte le commandement intégré de l’OTAN tout en restant dans l’Alliance atlantique.",
+    "worked": "De Gaulle veut que la France reste maîtresse de sa défense. Cette décision illustre la politique de grandeur et d’indépendance.",
+    "exercises": [
+     "Comment la France participe-t-elle à l’Europe ?",
+     "Pourquoi perd-elle son empire ?",
+     "Qu’est-ce que la politique de grandeur ?",
+     "Pourquoi quitter le commandement intégré de l’OTAN ?",
+     "Pourquoi la France se dote-t-elle de l’arme nucléaire ?"
+    ],
+    "test": [
+     "En quelle année la France quitte-t-elle le commandement de l’OTAN ?",
+     "Quand la France a-t-elle l’arme nucléaire ?",
+     "Quel pays communiste reconnaît-elle en 1964 ?",
+     "Qui préside la France de 1959 à 1969 ?",
+     "Quel traité de 1957 crée la CEE ?"
+    ],
+    "steps": [
+     "Identifie les contraintes.",
+     "Décris la politique gaullienne.",
+     "Évalue la place de la France."
+    ],
+    "answers": [
+     "1966",
+     "1960",
+     "la Chine populaire",
+     "le général de Gaulle",
+     "le traité de Rome"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "Méthode : rédiger une dissertation en histoire",
+    "theory": "La dissertation exige d’analyser le sujet (termes, bornes, espace), de formuler une problématique, de construire un plan en deux ou trois parties (thématique ou chronologique) avec des sous-parties argumentées et illustrées, puis de rédiger une introduction (accroche, définitions, problématique, annonce du plan) et une conclusion.",
+    "sample": "Sujet : « Le monde bipolaire, 1947–1973 ». Problématique : dans quelle mesure le monde est-il dominé par l’affrontement des deux superpuissances ?",
+    "worked": "Plan : 1) la mise en place d’un monde bipolaire ; 2) des crises et une détente sous la menace nucléaire ; 3) l’affirmation de nouveaux acteurs qui contestent la bipolarité.",
+    "exercises": [
+     "Analyse les termes du sujet.",
+     "Justifie les bornes chronologiques.",
+     "Formule une problématique.",
+     "Construis un plan détaillé.",
+     "Rédige l’introduction."
+    ],
+    "test": [
+     "Que contient une introduction de dissertation ?",
+     "Quels types de plans existe-t-il ?",
+     "Combien de parties faut-il ?",
+     "Que fait la conclusion ?",
+     "Pourquoi justifier les bornes ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Ensuite : Construis un plan.",
+     "Rédige introduction et conclusion."
+    ],
+    "answers": [
+     "accroche, définitions, problématique, annonce du plan",
+     "chronologique ou thématique",
+     "deux ou trois",
+     "elle répond à la problématique",
+     "pour délimiter le sujet"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "La modification des grands équilibres économiques",
+    "theory": "Au début des années 1970, la croissance des Trente Glorieuses s’arrête. En 1971, Nixon met fin à la convertibilité du dollar en or. Les chocs pétroliers (1973, 1979) provoquent inflation et chômage : c’est la stagflation. Les politiques néolibérales de Thatcher (1979) et Reagan (1981) privilégient le marché et réduisent le rôle de l’État.",
+    "sample": "En 1973, l’OPEP quadruple le prix du pétrole après la guerre du Kippour.",
+    "worked": "Ce choc frappe les économies occidentales dépendantes du pétrole. Il révèle aussi la nouvelle puissance des pays producteurs.",
+    "exercises": [
+     "Pourquoi la croissance s’arrête-t-elle ?",
+     "Que décide Nixon en 1971 ?",
+     "Qu’est-ce qu’un choc pétrolier ?",
+     "Définis la stagflation.",
+     "Que proposent Thatcher et Reagan ?"
+    ],
+    "test": [
+     "Quelle organisation augmente le prix du pétrole en 1973 ?",
+     "Par combien le prix est-il multiplié ?",
+     "Quand a lieu le second choc pétrolier ?",
+     "Quelle Première ministre britannique incarne le néolibéralisme ?",
+     "Quel président américain met fin à la convertibilité du dollar ?"
+    ],
+    "steps": [
+     "D’abord : Décris la crise.",
+     "Explique ses causes.",
+     "Analyse les réponses."
+    ],
+    "answers": [
+     "l’OPEP",
+     "par quatre",
+     "en 1979",
+     "Margaret Thatcher",
+     "Richard Nixon"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "La modification des équilibres politiques mondiaux",
+    "theory": "Les années 1970–1980 voient de nouvelles ruptures : révolution iranienne (1979) et affirmation de l’islamisme, invasion soviétique de l’Afghanistan (1979), transition démocratique en Europe du Sud (Portugal 1974, Espagne 1975–1978, Grèce 1974). Les réformes de Gorbatchev (perestroïka, glasnost) mènent à la chute du mur de Berlin (1989) et à la fin de l’URSS (1991).",
+    "sample": "En 1979, la révolution iranienne renverse le shah et instaure une République islamique dirigée par l’ayatollah Khomeini.",
+    "worked": "Elle marque l’irruption de l’islam politique dans les relations internationales et provoque le second choc pétrolier.",
+    "exercises": [
+     "Que se passe-t-il en Iran en 1979 ?",
+     "Pourquoi l’URSS envahit-elle l’Afghanistan ?",
+     "Quels pays d’Europe du Sud deviennent démocratiques ?",
+     "Que sont la perestroïka et la glasnost ?",
+     "Pourquoi l’URSS disparaît-elle ?"
+    ],
+    "test": [
+     "Qui dirige la révolution iranienne ?",
+     "Quelle révolution met fin à la dictature au Portugal ?",
+     "Quel dirigeant soviétique lance la perestroïka ?",
+     "Quand tombe le mur de Berlin ?",
+     "En quelle année l’URSS disparaît-elle ?"
+    ],
+    "steps": [
+     "Repère les ruptures.",
+     "Explique la fin du bloc soviétique.",
+     "Montre la diffusion de la démocratie."
+    ],
+    "answers": [
+     "l’ayatollah Khomeini",
+     "la révolution des Œillets",
+     "Mikhaïl Gorbatchev",
+     "le 9 novembre 1989",
+     "1991"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "La construction européenne s’élargit et s’approfondit",
+    "theory": "De 1973 à 1991, la CEE s’élargit : Royaume-Uni, Irlande, Danemark (1973), Grèce (1981), Espagne et Portugal (1986). Elle s’approfondit : élection du Parlement européen au suffrage universel (1979), Système monétaire européen, Acte unique (1986) qui prévoit un marché unique. Elle accueille des démocraties nouvelles.",
+    "sample": "L’Acte unique européen (1986) prévoit la libre circulation des marchandises, des capitaux, des services et des personnes pour 1993.",
+    "worked": "Il approfondit l’intégration économique et prépare le traité de Maastricht, qui créera l’Union européenne.",
+    "exercises": [
+     "Quels pays rejoignent la CEE en 1973 ?",
+     "Pourquoi l’entrée de la Grèce, de l’Espagne et du Portugal est-elle importante ?",
+     "Que change l’élection du Parlement européen ?",
+     "Que prévoit l’Acte unique ?",
+     "Distingue élargissement et approfondissement."
+    ],
+    "test": [
+     "En quelle année le Royaume-Uni entre-t-il dans la CEE ?",
+     "Quand l’Espagne et le Portugal adhèrent-ils ?",
+     "Depuis quand le Parlement européen est-il élu ?",
+     "Quel traité de 1986 prévoit le marché unique ?",
+     "Quel pays adhère en 1981 ?"
+    ],
+    "steps": [
+     "Repère les élargissements.",
+     "Décris les approfondissements.",
+     "Explique leurs liens."
+    ],
+    "answers": [
+     "1973",
+     "en 1986",
+     "1979",
+     "l’Acte unique",
+     "la Grèce"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "Un tournant social, politique et culturel : la France de 1974 à 1988",
+    "theory": "Valéry Giscard d’Estaing (1974) modernise la société : majorité à 18 ans, divorce par consentement mutuel, loi Veil sur l’IVG (1975). En 1981, l’élection de François Mitterrand marque l’alternance : abolition de la peine de mort, décentralisation, nationalisations, puis « tournant de la rigueur » (1983). La cohabitation apparaît en 1986.",
+    "sample": "En 1982, les lois Defferre lancent la décentralisation : les régions deviennent des collectivités territoriales.",
+    "worked": "Le pouvoir des préfets diminue au profit des élus locaux. Cette réforme transforme profondément l’organisation de l’État.",
+    "exercises": [
+     "Quelles réformes engage Giscard d’Estaing ?",
+     "Pourquoi 1981 est-il un tournant ?",
+     "Que prévoient les lois Defferre ?",
+     "Qu’est-ce que le tournant de la rigueur ?",
+     "Qu’est-ce que la cohabitation ?"
+    ],
+    "test": [
+     "À quel âge est fixée la majorité en 1974 ?",
+     "Quand Mitterrand est-il élu ?",
+     "Quelles lois lancent la décentralisation ?",
+     "En quelle année a lieu le tournant de la rigueur ?",
+     "Qui est Premier ministre de la première cohabitation ?"
+    ],
+    "steps": [
+     "Décris les réformes de société.",
+     "Explique l’alternance.",
+     "Analyse les évolutions politiques."
+    ],
+    "answers": [
+     "18 ans",
+     "en 1981",
+     "les lois Defferre",
+     "1983",
+     "Jacques Chirac"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "Les transformations de la société française (1974–1988)",
+    "theory": "La société française change : fin du plein emploi et chômage de masse, désindustrialisation (sidérurgie lorraine), immigration de travail puis regroupement familial (1976), progression des droits des femmes, montée de nouvelles préoccupations (écologie, antiracisme avec la Marche pour l’égalité de 1983).",
+    "sample": "En 1983, la Marche pour l’égalité et contre le racisme part de Marseille et arrive à Paris avec 100 000 personnes.",
+    "worked": "Elle révèle l’engagement des enfants d’immigrés pour l’égalité des droits et la lutte contre les discriminations.",
+    "exercises": [
+     "Pourquoi le chômage augmente-t-il ?",
+     "Qu’est-ce que la désindustrialisation ?",
+     "Que change le regroupement familial ?",
+     "Qu’est-ce que la Marche pour l’égalité ?",
+     "Quelles nouvelles préoccupations apparaissent ?"
+    ],
+    "test": [
+     "Quelle industrie lorraine décline ?",
+     "En quelle année est autorisé le regroupement familial ?",
+     "Quelle marche a lieu en 1983 ?",
+     "D’où part-elle ?",
+     "Quel candidat écologiste se présente en 1974 ?"
+    ],
+    "steps": [
+     "D’abord : Décris les crises.",
+     "Repère les changements sociaux.",
+     "Explique les nouveaux engagements."
+    ],
+    "answers": [
+     "la sidérurgie",
+     "1976",
+     "la Marche pour l’égalité et contre le racisme",
+     "de Marseille",
+     "René Dumont"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "Méthode : analyser un document en terminale",
+    "theory": "En terminale, l’analyse de documents suit une consigne précise. On présente le document, on construit sa réponse autour d’axes répondant à la consigne, on cite le document et on l’explique avec ses connaissances, puis on en mesure la portée et les limites. La réponse est rédigée et organisée.",
+    "sample": "Consigne : « Montrez que ce discours de Gorbatchev révèle les difficultés de l’URSS et sa volonté de réforme. »",
+    "worked": "Deux axes répondent à la consigne : 1) un constat de crise économique et politique ; 2) un programme de réformes (perestroïka, glasnost) et ses limites.",
+    "exercises": [
+     "Analyse la consigne.",
+     "Présente le document.",
+     "Dégage deux axes.",
+     "Cite et explique le document.",
+     "Mesure sa portée."
+    ],
+    "test": [
+     "Que fait-on avant de lire le document ?",
+     "Comment organise-t-on la réponse ?",
+     "Faut-il citer le document ?",
+     "Que montre-t-on à la fin ?",
+     "La réponse doit-elle être rédigée ?"
+    ],
+    "steps": [
+     "Analyse la consigne.",
+     "Ensuite : Construis des axes.",
+     "Rédige une réponse organisée."
+    ],
+    "answers": [
+     "on analyse la consigne",
+     "autour d’axes",
+     "oui, entre guillemets",
+     "la portée et les limites",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "Nouveaux rapports de puissance et enjeux mondiaux",
+    "theory": "Après 1991, les États-Unis sont la seule superpuissance (« hyperpuissance »). Mais le monde devient multipolaire : affirmation de la Chine et des pays émergents (BRICS), retour de la Russie. Les attentats du 11 septembre 2001 ouvrent une « guerre contre le terrorisme » (Afghanistan, Irak 2003). De nouveaux enjeux apparaissent : climat, pandémies, cyberespace.",
+    "sample": "En 2003, les États-Unis envahissent l’Irak sans mandat de l’ONU, malgré l’opposition de la France.",
+    "worked": "Cette guerre montre l’unilatéralisme américain et divise les Occidentaux. Elle déstabilise durablement le Moyen-Orient.",
+    "exercises": [
+     "Pourquoi parle-t-on d’hyperpuissance américaine ?",
+     "Qui sont les puissances émergentes ?",
+     "Quelles conséquences ont les attentats du 11 septembre ?",
+     "Pourquoi la guerre d’Irak divise-t-elle ?",
+     "Cite deux enjeux mondiaux actuels."
+    ],
+    "test": [
+     "Quel pays devient la seule superpuissance en 1991 ?",
+     "Que désigne l’acronyme BRICS ?",
+     "Quand les États-Unis envahissent-ils l’Irak ?",
+     "Quel pays européen s’y oppose ?",
+     "Quel accord de 2015 porte sur le climat ?"
+    ],
+    "steps": [
+     "Décris le monde après 1991.",
+     "Repère les nouvelles puissances.",
+     "Identifie les enjeux."
+    ],
+    "answers": [
+     "les États-Unis",
+     "le Brésil, la Russie, l’Inde, la Chine et l’Afrique du Sud",
+     "en 2003",
+     "la France",
+     "l’accord de Paris"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Conflits et coopérations depuis les années 1990",
+    "theory": "Les conflits changent de nature : guerres en ex-Yougoslavie (1991–1999), génocide des Tutsi au Rwanda (1994), terrorisme, conflits en Syrie et au Sahel. La Cour pénale internationale (2002) juge les crimes contre l’humanité. En 2022, l’invasion de l’Ukraine par la Russie ramène la guerre de haute intensité en Europe.",
+    "sample": "Le massacre de Srebrenica (juillet 1995) fait environ 8 000 victimes bosniaques.",
+    "worked": "Il est qualifié de génocide par la justice internationale. Il montre l’impuissance de l’ONU face aux violences de masse en Europe.",
+    "exercises": [
+     "Pourquoi la Yougoslavie éclate-t-elle ?",
+     "Que se passe-t-il au Rwanda en 1994 ?",
+     "Quel est le rôle de la CPI ?",
+     "Que se passe-t-il à Srebrenica ?",
+     "Pourquoi l’invasion de l’Ukraine est-elle un tournant ?"
+    ],
+    "test": [
+     "Quel massacre a lieu en juillet 1995 ?",
+     "Quand naît la Cour pénale internationale ?",
+     "Quel peuple est victime de génocide au Rwanda ?",
+     "En quelle année la Russie envahit-elle l’Ukraine ?",
+     "Quel pays se disloque de 1991 à 1999 ?"
+    ],
+    "steps": [
+     "Identifie les conflits.",
+     "Décris les réponses.",
+     "Analyse leurs limites."
+    ],
+    "answers": [
+     "Srebrenica",
+     "en 2002",
+     "les Tutsi",
+     "2022",
+     "la Yougoslavie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "La construction européenne : élargissement, approfondissement, remises en question",
+    "theory": "Le traité de Maastricht (1992) crée l’Union européenne et prépare l’euro (2002). L’UE s’élargit à l’Europe de l’Est (2004, 2007, 2013). Mais elle connaît des remises en question : rejet du traité constitutionnel (2005), crise de la zone euro (2010), crise migratoire (2015), Brexit (2020). Le traité de Lisbonne (2007) réforme ses institutions.",
+    "sample": "En 2016, les Britanniques votent à 52 % pour quitter l’Union européenne ; le Brexit devient effectif en 2020.",
+    "worked": "C’est la première sortie d’un État membre. Elle montre la montée de l’euroscepticisme et les limites de l’intégration européenne.",
+    "exercises": [
+     "Que crée le traité de Maastricht ?",
+     "Pourquoi l’élargissement de 2004 est-il historique ?",
+     "Que se passe-t-il en 2005 ?",
+     "Qu’est-ce que le Brexit ?",
+     "Distingue fédéralisme et souverainisme."
+    ],
+    "test": [
+     "Quel traité crée l’Union européenne ?",
+     "Combien de pays adhèrent en 2004 ?",
+     "Quel traité de 2007 réforme les institutions ?",
+     "Quel pourcentage vote pour le Brexit ?",
+     "En quelle année le Brexit devient-il effectif ?"
+    ],
+    "steps": [
+     "D’abord : Retrace les étapes.",
+     "Ensuite : Décris les crises.",
+     "Pour finir : Analyse les débats."
+    ],
+    "answers": [
+     "le traité de Maastricht",
+     "dix",
+     "le traité de Lisbonne",
+     "52 %",
+     "2020"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "La République française depuis les années 1990",
+    "theory": "La République fait évoluer ses institutions : quinquennat (2000), inversion du calendrier électoral, réforme constitutionnelle de 2008 (question prioritaire de constitutionnalité). La parité progresse (2000). La société change : PACS (1999), mariage pour tous (2013), débats sur la laïcité (loi de 2004 sur les signes religieux à l’école). La République fait face au terrorisme (2015).",
+    "sample": "Le référendum de 2000 adopte le quinquennat : le mandat présidentiel passe de sept à cinq ans.",
+    "worked": "Associé à l’inversion du calendrier, il fait coïncider élections présidentielle et législatives et renforce le rôle du président.",
+    "exercises": [
+     "Que change le quinquennat ?",
+     "Qu’est-ce que la QPC ?",
+     "Que prévoit la loi sur la parité ?",
+     "Quelles évolutions connaît le droit de la famille ?",
+     "Comment la République répond-elle aux attentats de 2015 ?"
+    ],
+    "test": [
+     "En quelle année est adopté le quinquennat ?",
+     "Quelle réforme constitutionnelle crée la QPC ?",
+     "En quelle année est créé le PACS ?",
+     "Quand le mariage pour tous est-il adopté ?",
+     "Quelle loi de 2004 concerne l’école ?"
+    ],
+    "steps": [
+     "Décris les réformes institutionnelles.",
+     "Repère les évolutions sociales.",
+     "Pour finir : Analyse les défis."
+    ],
+    "answers": [
+     "2000",
+     "la réforme de 2008",
+     "1999",
+     "en 2013",
+     "la loi sur les signes religieux"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Histoire et mémoires : la France face à son passé",
+    "theory": "Depuis les années 1990, la France reconnaît des pages sombres de son histoire : responsabilité de l’État dans la déportation des Juifs (discours de Chirac, 1995), traite et esclavage (loi Taubira, 2001), guerre d’Algérie (reconnue officiellement en 1999). Les lois mémorielles suscitent des débats entre historiens et politiques.",
+    "sample": "La loi de 1999 reconnaît officiellement l’expression « guerre d’Algérie », remplaçant celle d’« opérations de maintien de l’ordre ».",
+    "worked": "Cette reconnaissance tardive montre la difficulté de la mémoire nationale face à la guerre coloniale et à ses violences.",
+    "exercises": [
+     "Distingue histoire et mémoire.",
+     "Que reconnaît Jacques Chirac en 1995 ?",
+     "Que prévoit la loi Taubira ?",
+     "Pourquoi la guerre d’Algérie est-elle reconnue si tard ?",
+     "Pourquoi les lois mémorielles font-elles débat ?"
+    ],
+    "test": [
+     "Quel président reconnaît la responsabilité de l’État dans la déportation ?",
+     "Quelle loi de 2001 porte sur la traite ?",
+     "En quelle année la guerre d’Algérie est-elle officiellement reconnue ?",
+     "Comment l’appelait-on auparavant ?",
+     "Qui porte la loi de 2001 ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Repère les reconnaissances.",
+     "Pour finir : Analyse les débats."
+    ],
+    "answers": [
+     "Jacques Chirac",
+     "la loi Taubira",
+     "en 1999",
+     "des opérations de maintien de l’ordre",
+     "Christiane Taubira"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Révision : préparer le baccalauréat d’histoire",
+    "theory": "Le programme de terminale couvre les relations entre puissances des années 1930 à nos jours. Repères : 1929, 1933, 1939–1945, 1945 (ONU), 1947 (doctrine Truman), 1955 (Bandung), 1962 (Cuba), 1973 (choc pétrolier), 1981, 1989, 1991, 1992, 2001, 2022. L’épreuve combine dissertation et analyse de documents ou croquis.",
+    "sample": "Exemple de liaison : de la bipolarité (1947) à la multipolarité (après 1991), le système international se recompose.",
+    "worked": "Relier les repères par des fils conducteurs (puissances, modèles politiques, place de la France) aide à construire les dissertations.",
+    "exercises": [
+     "Range quinze repères sur une frise.",
+     "Construis trois fils conducteurs.",
+     "Rédige une introduction de dissertation.",
+     "Analyse une consigne de documents.",
+     "Révise un croquis de géographie."
+    ],
+    "test": [
+     "En quelle année a lieu le krach boursier ?",
+     "Quand l’ONU est-elle créée ?",
+     "Quelle crise de 1962 menace de guerre nucléaire ?",
+     "Quand tombe l’URSS ?",
+     "Quels attentats frappent les États-Unis en 2001 ?"
+    ],
+    "steps": [
+     "Rassemble les repères.",
+     "Construis des fils conducteurs.",
+     "Entraîne-toi aux épreuves."
+    ],
+    "answers": [
+     "1929",
+     "en 1945",
+     "la crise de Cuba",
+     "en 1991",
+     "les attentats du 11 septembre"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P4",
+ "version": "599fdcd9376fe768e9bd03eca7f6e74cda458285a52551ae500ab1aca48b4391",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il curricolo (D.M. 254/2012), in vigore nel 2026/27 per la classe quarta primaria: Italiano — ascolto e parlato, lettura di testi narrativi, descrittivi, poetici, informativi e regolativi, scrittura (racconto, cronaca, sintesi), lessico, elementi di grammatica esplicita (morfologia, frase semplice) e riflessione sugli usi della lingua (obiettivi al termine della classe quinta)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Italiano · Classe quarta primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il testo narrativo",
+   "keys": [
+    "eu-year-it-beginner-p4-l01",
+    "eu-year-it-beginner-p4-l02",
+    "eu-year-it-beginner-p4-l03",
+    "eu-year-it-beginner-p4-l04",
+    "eu-year-it-beginner-p4-l05",
+    "eu-year-it-beginner-p4-l06"
+   ]
+  },
+  {
+   "title": "Poesia e testi informativi",
+   "keys": [
+    "eu-year-it-beginner-p4-l07",
+    "eu-year-it-beginner-p4-l08",
+    "eu-year-it-beginner-p4-l09",
+    "eu-year-it-beginner-p4-l10",
+    "eu-year-it-beginner-p4-l11",
+    "eu-year-it-beginner-p4-l12"
+   ]
+  },
+  {
+   "title": "Morfologia",
+   "keys": [
+    "eu-year-it-beginner-p4-l13",
+    "eu-year-it-beginner-p4-l14",
+    "eu-year-it-beginner-p4-l15",
+    "eu-year-it-beginner-p4-l16",
+    "eu-year-it-beginner-p4-l17",
+    "eu-year-it-beginner-p4-l18"
+   ]
+  },
+  {
+   "title": "La frase e il lessico",
+   "keys": [
+    "eu-year-it-beginner-p4-l19",
+    "eu-year-it-beginner-p4-l20",
+    "eu-year-it-beginner-p4-l21",
+    "eu-year-it-beginner-p4-l22",
+    "eu-year-it-beginner-p4-l23",
+    "eu-year-it-beginner-p4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p4-l01": {
+   "it": {
+    "title": "La struttura del racconto: situazione iniziale, sviluppo, conclusione",
+    "theory": "Un racconto parte da una situazione iniziale di equilibrio, che viene rotta da un fatto (esordio). Seguono le peripezie, cioè le vicende del protagonista, fino allo spannung, il momento di massima tensione. Lo scioglimento riporta un nuovo equilibrio nella situazione finale.",
+    "sample": "Nina vive tranquilla al faro. Una notte la luce si spegne e una nave rischia di urtare gli scogli. Nina sale con una lanterna, la nave si salva e il paese la festeggia.",
+    "worked": "Situazione iniziale: la vita al faro. Esordio: la luce si spegne. Spannung: la nave sta per urtare. Scioglimento: Nina accende la lanterna. Situazione finale: la festa.",
+    "exercises": [
+     "Individua l’esordio nel racconto di Nina.",
+     "Che cos’è lo spannung?",
+     "Scrivi una situazione iniziale ambientata in montagna.",
+     "Inventa un esordio per la tua storia.",
+     "Scrivi una situazione finale diversa per Nina."
+    ],
+    "test": [
+     "Dove vive Nina?",
+     "Che cosa succede una notte?",
+     "Che cosa usa Nina per salvare la nave?",
+     "Come si chiama il momento di massima tensione?",
+     "Come reagisce il paese alla fine?"
+    ],
+    "steps": [
+     "Leggi il racconto per intero.",
+     "Cerca il fatto che rompe l’equilibrio.",
+     "Segui le vicende fino al nuovo equilibrio."
+    ],
+    "answers": [
+     "al faro",
+     "la luce si spegne",
+     "una lanterna",
+     "spannung",
+     "la festeggia"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l02": {
+   "it": {
+    "title": "Narratore, personaggi e punto di vista",
+    "theory": "Il narratore è la voce che racconta. Può essere interno (un personaggio che dice «io») o esterno (racconta in terza persona). I personaggi si dividono in protagonista, antagonista (chi lo ostacola) e aiutanti. Il ritratto di un personaggio comprende aspetto fisico e carattere.",
+    "sample": "Mi chiamo Ettore e quella mattina il mio nemico, il gatto del vicino, mi rubò la merenda. Per fortuna mia sorella Bea mi aiutò a riprenderla.",
+    "worked": "Il narratore è interno (Ettore dice «mi chiamo»). Ettore è il protagonista, il gatto è l’antagonista, Bea è l’aiutante.",
+    "exercises": [
+     "Il narratore del racconto di Ettore è interno o esterno?",
+     "Chi è l’antagonista nel racconto di Ettore?",
+     "Riscrivi la prima frase con un narratore esterno.",
+     "Descrivi l’aspetto fisico di un personaggio inventato.",
+     "Descrivi il carattere di un aiutante."
+    ],
+    "test": [
+     "Come si chiama il protagonista?",
+     "Che cosa ruba il gatto?",
+     "Chi aiuta Ettore?",
+     "Quale narratore usa la terza persona?",
+     "Come si chiama il personaggio che ostacola il protagonista?"
+    ],
+    "steps": [
+     "Prima: Cerca chi racconta.",
+     "Guarda se usa la prima o la terza persona.",
+     "Classifica i personaggi secondo il loro ruolo."
+    ],
+    "answers": [
+     "Ettore",
+     "la merenda",
+     "la sorella Bea",
+     "il narratore esterno",
+     "antagonista"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l03": {
+   "it": {
+    "title": "Il racconto d’avventura e il giallo",
+    "theory": "Nel racconto d’avventura il protagonista affronta pericoli e prove in luoghi lontani o misteriosi: isole, giungle, mari. Nel giallo c’è un mistero da risolvere: un investigatore raccoglie indizi, interroga i sospettati e alla fine scopre il colpevole.",
+    "sample": "Nella scuola sparisce il trofeo. La detective Lia nota impronte di fango e una sciarpa blu: il custode, l’unico con una sciarpa blu, aveva spostato il trofeo per pulirlo.",
+    "worked": "È un giallo: c’è un mistero (il trofeo sparito), un’investigatrice (Lia), indizi (impronte, sciarpa) e una soluzione finale.",
+    "exercises": [
+     "Quali sono gli elementi di un giallo?",
+     "Elenca gli indizi trovati da Lia.",
+     "Inventa un mistero per un giallo a scuola.",
+     "Dove si svolgono spesso i racconti d’avventura?",
+     "Scrivi l’inizio di un racconto d’avventura su un’isola."
+    ],
+    "test": [
+     "Che cosa sparisce nella scuola?",
+     "Di che colore è la sciarpa?",
+     "Chi aveva spostato il trofeo?",
+     "Come si chiama la detective?",
+     "Perché il custode aveva spostato il trofeo?"
+    ],
+    "steps": [
+     "Individua il mistero.",
+     "Raccogli gli indizi nel testo.",
+     "Collega gli indizi alla soluzione."
+    ],
+    "answers": [
+     "il trofeo",
+     "blu",
+     "il custode",
+     "Lia",
+     "per pulirlo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l04": {
+   "it": {
+    "title": "Il racconto umoristico",
+    "theory": "Il racconto umoristico vuole far sorridere. Usa situazioni paradossali, equivoci, giochi di parole, personaggi buffi ed esagerazioni. Spesso il finale è a sorpresa. Leggere testi umoristici aiuta anche a capire il doppio significato delle parole.",
+    "sample": "Il signor Rossi chiede al cameriere: «C’è una mosca nella mia minestra!». Il cameriere risponde: «Non si preoccupi, non ne mangerà molta».",
+    "worked": "L’umorismo nasce dall’equivoco: il cliente si lamenta, il cameriere risponde come se il problema fosse la mosca che mangia la minestra.",
+    "exercises": [
+     "Che cosa rende divertente un racconto umoristico?",
+     "Spiega l’equivoco della barzelletta della mosca.",
+     "Inventa un breve dialogo umoristico.",
+     "Che cos’è un’esagerazione?",
+     "Scrivi un gioco di parole che conosci."
+    ],
+    "test": [
+     "Che cosa trova il signor Rossi nella minestra?",
+     "Chi risponde al signor Rossi?",
+     "Da che cosa nasce l’umorismo della barzelletta?",
+     "Come è spesso il finale dei racconti umoristici?",
+     "Quale tipo di racconto vuole far sorridere?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Cerca equivoci ed esagerazioni.",
+     "Spiega perché fa ridere."
+    ],
+    "answers": [
+     "una mosca",
+     "il cameriere",
+     "da un equivoco",
+     "a sorpresa",
+     "il racconto umoristico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l05": {
+   "it": {
+    "title": "Il tempo nel racconto: fabula e intreccio, flashback",
+    "theory": "La fabula è l’ordine cronologico dei fatti; l’intreccio è l’ordine in cui l’autore li racconta. Con il flashback (analessi) il narratore torna indietro nel passato; con l’anticipazione (prolessi) racconta in anticipo qualcosa che succederà.",
+    "sample": "Marco guarda la medaglia sulla mensola e ricorda: tre anni prima, al primo allenamento, era caduto dieci volte.",
+    "worked": "Il racconto inizia nel presente (Marco guarda la medaglia) e poi torna indietro di tre anni: è un flashback.",
+    "exercises": [
+     "Che differenza c’è tra fabula e intreccio?",
+     "Trova il flashback nel racconto di Marco.",
+     "Riordina in fabula: «vinse la gara; si allenò; si iscrisse alla squadra».",
+     "Scrivi una frase con un’anticipazione.",
+     "Inventa un racconto che inizi dalla fine."
+    ],
+    "test": [
+     "Che cosa guarda Marco?",
+     "Quanti anni prima era il primo allenamento?",
+     "Quante volte era caduto Marco?",
+     "Come si chiama il ritorno indietro nel tempo?",
+     "Come si chiama l’ordine cronologico dei fatti?"
+    ],
+    "steps": [
+     "Individua i fatti del racconto.",
+     "Mettili in ordine cronologico.",
+     "Confronta con l’ordine del testo."
+    ],
+    "answers": [
+     "la medaglia",
+     "tre",
+     "dieci",
+     "flashback",
+     "fabula"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l06": {
+   "it": {
+    "title": "La cronaca",
+    "theory": "La cronaca racconta un fatto realmente accaduto rispondendo alle cinque domande: chi, che cosa, dove, quando, perché. Ha un titolo che attira l’attenzione, un linguaggio chiaro e oggettivo e spesso una foto con didascalia. La cronaca può riguardare la scuola, lo sport, il quartiere.",
+    "sample": "Festa degli alberi alla scuola Rodari. Ieri, 21 novembre, gli alunni di quarta hanno piantato dieci querce nel cortile per celebrare la Giornata degli alberi.",
+    "worked": "Chi: gli alunni di quarta. Che cosa: hanno piantato dieci querce. Dove: nel cortile della scuola Rodari. Quando: il 21 novembre. Perché: per la Giornata degli alberi.",
+    "exercises": [
+     "Rispondi alle cinque domande sulla festa degli alberi.",
+     "Scrivi un titolo per una cronaca sportiva.",
+     "Scrivi la cronaca di una gita scolastica.",
+     "Come deve essere il linguaggio della cronaca?",
+     "Scrivi una didascalia per una foto della festa."
+    ],
+    "test": [
+     "Quanti alberi hanno piantato?",
+     "Quali alberi hanno piantato?",
+     "In quale giorno è avvenuta la festa?",
+     "In quale scuola si è svolta la festa?",
+     "A quante domande risponde una cronaca?"
+    ],
+    "steps": [
+     "Raccogli le informazioni sul fatto.",
+     "Rispondi a chi, che cosa, dove, quando, perché.",
+     "Scrivi titolo e testo in modo oggettivo."
+    ],
+    "answers": [
+     "dieci",
+     "querce",
+     "il 21 novembre",
+     "la scuola Rodari",
+     "cinque"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l07": {
+   "it": {
+    "title": "Versi, strofe e rime",
+    "theory": "Una poesia è composta da versi; i versi sono raggruppati in strofe. Una strofa di due versi è un distico, di tre una terzina, di quattro una quartina. Le rime possono essere baciate (AABB), alternate (ABAB) o incrociate (ABBA). Esistono anche poesie in versi liberi, senza rime.",
+    "sample": "Corre il ruscello tra i sassi (A) / canta la rana sul ramo (B) / il sole ferma i suoi passi (A) / e il cielo diventa un ricamo (B).",
+    "worked": "La strofa ha quattro versi: è una quartina. Sassi rima con passi, ramo con ricamo: le rime sono alternate ABAB.",
+    "exercises": [
+     "Come si chiama una strofa di tre versi?",
+     "Che schema hanno le rime incrociate?",
+     "Scrivi una quartina con rime baciate.",
+     "Che cosa sono i versi liberi?",
+     "Trova le rime della quartina del ruscello."
+    ],
+    "test": [
+     "Quanti versi ha la strofa del ruscello?",
+     "Con quale parola rima «sassi»?",
+     "Quale schema di rime ha la quartina del ruscello?",
+     "Come si chiama una strofa di due versi?",
+     "Che cosa fa la rana nella poesia?"
+    ],
+    "steps": [
+     "Conta i versi di ogni strofa.",
+     "Segna con lettere le parole finali.",
+     "Riconosci lo schema delle rime."
+    ],
+    "answers": [
+     "quattro",
+     "passi",
+     "alternate",
+     "distico",
+     "canta"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l08": {
+   "it": {
+    "title": "Le figure retoriche: metafora, onomatopea, allitterazione",
+    "theory": "La metafora è una similitudine senza «come»: «quel bambino è un fulmine». L’onomatopea imita un suono: tic tac, din don, splash. L’allitterazione ripete lo stesso suono in più parole vicine: «fresche le frasche». Queste figure rendono la poesia musicale ed espressiva.",
+    "sample": "Il temporale è un tamburo nel cielo: bum bum, rombano i tuoni tra tetti e torri.",
+    "worked": "«Il temporale è un tamburo» è una metafora; «bum bum» è un’onomatopea; «tetti e torri» ripetono il suono t: allitterazione.",
+    "exercises": [
+     "Trasforma in metafora: «Sei veloce come un fulmine».",
+     "Scrivi tre onomatopee.",
+     "Trova l’allitterazione: «sopra la panca la capra campa».",
+     "Inventa una metafora sul mare.",
+     "Che differenza c’è tra metafora e similitudine?"
+    ],
+    "test": [
+     "Che cosa è il temporale nella metafora?",
+     "Quale onomatopea imita i tuoni?",
+     "Quale suono si ripete in «tetti e torri»?",
+     "Quale figura imita un suono?",
+     "Quale figura è una similitudine senza «come»?"
+    ],
+    "steps": [
+     "Leggi la poesia ad alta voce.",
+     "Cerca confronti, suoni imitati e suoni ripetuti.",
+     "Dai il nome a ogni figura."
+    ],
+    "answers": [
+     "un tamburo",
+     "bum bum",
+     "t",
+     "l’onomatopea",
+     "la metafora"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l09": {
+   "it": {
+    "title": "Il testo espositivo e la mappa concettuale",
+    "theory": "Il testo espositivo spiega un argomento in modo ordinato: introduzione, sviluppo in paragrafi, conclusione. Per studiarlo si cercano le parole chiave e si costruisce una mappa concettuale: l’argomento al centro, collegato alle idee principali con frecce e parole-legame.",
+    "sample": "Il ciclo dell’acqua: il sole scalda l’acqua dei mari, che evapora; il vapore sale e forma le nuvole (condensazione); poi l’acqua torna a terra con la pioggia (precipitazione).",
+    "worked": "Parole chiave: evaporazione, condensazione, precipitazione. Nella mappa «ciclo dell’acqua» sta al centro, collegato alle tre fasi in ordine.",
+    "exercises": [
+     "Trova le parole chiave del testo sul ciclo dell’acqua.",
+     "Costruisci una mappa sul ciclo dell’acqua.",
+     "Da quali parti è formato un testo espositivo?",
+     "Scrivi un paragrafo espositivo sul riciclo.",
+     "A che cosa servono le parole-legame nella mappa?"
+    ],
+    "test": [
+     "Che cosa scalda l’acqua dei mari?",
+     "Come si chiama la fase in cui si formano le nuvole?",
+     "Come torna a terra l’acqua?",
+     "Che cosa si mette al centro di una mappa concettuale?",
+     "Come si chiama il passaggio da acqua a vapore?"
+    ],
+    "steps": [
+     "Leggi e sottolinea le parole chiave.",
+     "Metti l’argomento al centro.",
+     "Collega le idee con frecce."
+    ],
+    "answers": [
+     "il sole",
+     "condensazione",
+     "con la pioggia",
+     "l’argomento",
+     "evaporazione"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l10": {
+   "it": {
+    "title": "Il testo regolativo e il testo argomentativo semplice",
+    "theory": "Il testo regolativo dà istruzioni o regole (ricette, regolamenti) con verbi all’imperativo o all’infinito. Il testo argomentativo esprime un’opinione (tesi) e la sostiene con ragioni (argomenti); per convincere si usano esempi e connettivi come «perché», «infatti», «quindi».",
+    "sample": "Tesi: la ricreazione all’aperto è importante. Argomenti: infatti ci si muove, si respira aria pulita e si gioca insieme; quindi si torna in classe più attenti.",
+    "worked": "La tesi è che la ricreazione all’aperto è importante; gli argomenti sono movimento, aria pulita e gioco; «infatti» e «quindi» collegano le idee.",
+    "exercises": [
+     "Scrivi le regole per usare la biblioteca di classe.",
+     "Qual è la tesi del testo sulla ricreazione?",
+     "Scrivi un argomento a favore dei compiti per casa.",
+     "Quali connettivi si usano per argomentare?",
+     "Esprimi un’opinione sugli animali domestici con due argomenti."
+    ],
+    "test": [
+     "Qual è la tesi sulla ricreazione?",
+     "Quanti argomenti sostengono la tesi?",
+     "Quale connettivo introduce la conseguenza?",
+     "Quale tipo di testo usa verbi all’imperativo?",
+     "Come si chiama l’opinione principale di un testo argomentativo?"
+    ],
+    "steps": [
+     "Trova l’opinione principale.",
+     "Elenca le ragioni che la sostengono.",
+     "Collega le idee con i connettivi."
+    ],
+    "answers": [
+     "la ricreazione all’aperto è importante",
+     "tre",
+     "quindi",
+     "il testo regolativo",
+     "tesi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l11": {
+   "it": {
+    "title": "Leggere un libro: la scheda di lettura",
+    "theory": "Dopo aver letto un libro si compila una scheda: titolo, autore, genere, personaggi, luoghi, breve trama, parte preferita e giudizio motivato. La scheda aiuta a ricordare e a consigliare il libro ad altri. Molti libri per ragazzi sono di autori italiani come Gianni Rodari e Bianca Pitzorno.",
+    "sample": "Titolo: «Favole al telefono». Autore: Gianni Rodari. Genere: racconti fantastici. Giudizio: divertente, perché ogni storia è breve e piena di fantasia.",
+    "worked": "La scheda indica titolo, autore e genere e motiva il giudizio con una ragione precisa: le storie brevi e fantasiose.",
+    "exercises": [
+     "Compila la scheda di un libro che hai letto.",
+     "Che cosa scrivi nella trama?",
+     "Perché il giudizio deve essere motivato?",
+     "Scrivi il nome di un autore italiano per ragazzi.",
+     "Consiglia un libro a un compagno in tre frasi."
+    ],
+    "test": [
+     "Chi ha scritto «Favole al telefono»?",
+     "A quale genere appartiene «Favole al telefono»?",
+     "Quale giudizio ha la scheda di esempio?",
+     "Quale autrice italiana per ragazzi è citata?",
+     "Che cosa aiuta a ricordare la scheda di lettura?"
+    ],
+    "steps": [
+     "Leggi il libro fino in fondo.",
+     "Annota personaggi, luoghi e trama.",
+     "Scrivi un giudizio con una motivazione."
+    ],
+    "answers": [
+     "Gianni Rodari",
+     "racconti fantastici",
+     "divertente",
+     "Bianca Pitzorno",
+     "il libro letto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l12": {
+   "it": {
+    "title": "La sintesi e gli appunti",
+    "theory": "Sintetizzare significa ridurre un testo alle informazioni essenziali. Si individuano le idee principali di ogni paragrafo, si eliminano esempi e dettagli e si usano parole proprie. Gli appunti si prendono mentre si ascolta, con parole chiave, abbreviazioni e frecce.",
+    "sample": "Appunti su una lezione: Romani → acquedotti → acqua in città; strade lastricate → commerci; Colosseo → spettacoli.",
+    "worked": "Gli appunti usano frecce e parole chiave: in poche righe ricordano tre opere romane e la loro funzione.",
+    "exercises": [
+     "Sintetizza in due frasi un paragrafo del libro di scienze.",
+     "Prendi appunti mentre l’insegnante legge un testo.",
+     "Quali abbreviazioni usi negli appunti?",
+     "Che cosa si elimina in una sintesi?",
+     "Trasforma gli appunti sui Romani in un breve testo."
+    ],
+    "test": [
+     "A che cosa servivano gli acquedotti?",
+     "A che cosa servivano le strade lastricate?",
+     "A che cosa serviva il Colosseo?",
+     "Che cosa si usa negli appunti al posto delle frasi complete?",
+     "Che cosa significa sintetizzare?"
+    ],
+    "steps": [
+     "Ascolta o leggi con attenzione.",
+     "Annota solo le parole chiave.",
+     "Rielabora con parole tue."
+    ],
+    "answers": [
+     "a portare l’acqua in città",
+     "ai commerci",
+     "agli spettacoli",
+     "parole chiave, abbreviazioni e frecce",
+     "ridurre un testo all’essenziale"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l13": {
+   "it": {
+    "title": "I nomi: invariabili, difettivi, sovrabbondanti e composti",
+    "theory": "Alcuni nomi sono invariabili: hanno la stessa forma al singolare e al plurale (la città, le città; il re, i re). I difettivi mancano del singolare o del plurale (gli occhiali, il latte). I sovrabbondanti hanno due plurali con significati diversi (i bracci della gru, le braccia del corpo). I composti uniscono due parole (pescespada, capostazione).",
+    "sample": "Le città hanno molti caffè. Il nonno cerca gli occhiali. Il pescespada nuota veloce.",
+    "worked": "Città e caffè sono invariabili; occhiali è difettivo (non ha singolare); pescespada è un nome composto.",
+    "exercises": [
+     "Scrivi il plurale di «virtù».",
+     "Scrivi un nome che non ha il plurale.",
+     "Qual è il doppio plurale di «muro»?",
+     "Scrivi il plurale di «capostazione».",
+     "Forma un nome composto con «porta»."
+    ],
+    "test": [
+     "Qual è il plurale di «città»?",
+     "«Occhiali» ha il singolare?",
+     "Quale plurale di «braccio» indica il corpo umano?",
+     "«Pescespada» che tipo di nome è?",
+     "Qual è il plurale di «re»?"
+    ],
+    "steps": [
+     "Prova a volgere il nome al plurale.",
+     "Controlla se ha due forme o una sola.",
+     "Usa il dizionario nei casi dubbi."
+    ],
+    "answers": [
+     "le città",
+     "no",
+     "le braccia",
+     "composto",
+     "i re"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l14": {
+   "it": {
+    "title": "Gli aggettivi qualificativi e i gradi",
+    "theory": "L’aggettivo qualificativo ha tre gradi. Positivo: alto. Comparativo: di maggioranza (più alto di), di minoranza (meno alto di), di uguaglianza (alto come). Superlativo relativo (il più alto di tutti) e assoluto (altissimo, molto alto). Alcuni hanno forme speciali: buono, migliore, ottimo.",
+    "sample": "Luca è alto. Marco è più alto di Luca. Paolo è il più alto della classe. La torre è altissima.",
+    "worked": "«Più alto di» è comparativo di maggioranza; «il più alto della classe» è superlativo relativo; «altissima» è superlativo assoluto.",
+    "exercises": [
+     "Scrivi il comparativo di minoranza di «veloce».",
+     "Scrivi il superlativo assoluto di «bello».",
+     "Qual è il comparativo di «buono»?",
+     "Qual è il superlativo assoluto di «cattivo»?",
+     "Scrivi una frase con il comparativo di uguaglianza."
+    ],
+    "test": [
+     "In quale grado è «più alto di»?",
+     "In quale grado è «altissima»?",
+     "Qual è il superlativo assoluto di «buono»?",
+     "In quale grado è «il più alto della classe»?",
+     "Qual è il comparativo di maggioranza di «buono»?"
+    ],
+    "steps": [
+     "Prima: Trova l’aggettivo.",
+     "Guarda se c’è un confronto.",
+     "Infine: Riconosci il grado."
+    ],
+    "answers": [
+     "comparativo di maggioranza",
+     "superlativo assoluto",
+     "ottimo",
+     "superlativo relativo",
+     "migliore"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l15": {
+   "it": {
+    "title": "Aggettivi e pronomi dimostrativi, indefiniti, numerali",
+    "theory": "I dimostrativi indicano la posizione: questo (vicino a chi parla), quello (lontano). Gli indefiniti indicano una quantità non precisa: alcuni, molti, ogni, nessuno. I numerali indicano un numero preciso: cardinali (tre), ordinali (terzo). Se accompagnano un nome sono aggettivi; se lo sostituiscono sono pronomi.",
+    "sample": "Questo libro è mio, quello è tuo. Alcuni bambini arrivano presto. Il terzo giorno partiamo.",
+    "worked": "In «questo libro» questo è aggettivo; in «quello è tuo» quello è pronome perché sostituisce il nome; alcuni è indefinito, terzo è numerale ordinale.",
+    "exercises": [
+     "Trova i dimostrativi: «Questa penna e quella matita».",
+     "Scrivi tre aggettivi indefiniti.",
+     "Scrivi l’ordinale di «cinque».",
+     "In «Molti sono partiti», molti è aggettivo o pronome?",
+     "Scrivi una frase con un numerale cardinale."
+    ],
+    "test": [
+     "In «quello è tuo», quello è aggettivo o pronome?",
+     "Quale dimostrativo indica qualcosa di vicino?",
+     "Che tipo di numerale è «terzo»?",
+     "Che tipo di aggettivo è «alcuni»?",
+     "Qual è l’ordinale di «cinque»?"
+    ],
+    "steps": [
+     "Prima: Trova la parola.",
+     "Guarda se accompagna o sostituisce un nome.",
+     "Classificala per tipo."
+    ],
+    "answers": [
+     "pronome",
+     "questo",
+     "ordinale",
+     "indefinito",
+     "quinto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l16": {
+   "it": {
+    "title": "I modi del verbo",
+    "theory": "I modi finiti indicano la persona: indicativo (realtà: vado), congiuntivo (dubbio, desiderio: che io vada), condizionale (possibilità: andrei), imperativo (ordine: va’!). I modi indefiniti non indicano la persona: infinito (andare), participio (andato), gerundio (andando).",
+    "sample": "Se avessi tempo, andrei al mare. Vai a casa! Spero che tu venga. Camminando, ho visto un cervo.",
+    "worked": "Avessi è congiuntivo, andrei condizionale, vai imperativo, venga congiuntivo, camminando gerundio, ho visto indicativo.",
+    "exercises": [
+     "In quale modo è «andrei»?",
+     "In quale modo è «che tu venga»?",
+     "Scrivi un imperativo.",
+     "Scrivi il gerundio di «leggere».",
+     "Distingui i modi finiti dagli indefiniti."
+    ],
+    "test": [
+     "In quale modo è «vai!» nella frase di esempio?",
+     "Quale modo esprime una possibilità?",
+     "In quale modo è «camminando»?",
+     "Quale modo indica la realtà?",
+     "In quale modo è «avessi»?"
+    ],
+    "steps": [
+     "Prima: Trova il verbo.",
+     "Chiediti se esprime realtà, dubbio, possibilità o ordine.",
+     "Infine: Riconosci il modo."
+    ],
+    "answers": [
+     "imperativo",
+     "il condizionale",
+     "gerundio",
+     "l’indicativo",
+     "congiuntivo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l17": {
+   "it": {
+    "title": "Forma attiva e forma passiva",
+    "theory": "Nella forma attiva il soggetto compie l’azione (Il gatto mangia il topo). Nella forma passiva il soggetto la subisce (Il topo è mangiato dal gatto). Il passivo si forma con l’ausiliare essere più il participio passato; chi compie l’azione è introdotto da «da».",
+    "sample": "La maestra corregge i compiti. I compiti sono corretti dalla maestra.",
+    "worked": "Nella prima frase il soggetto (la maestra) compie l’azione; nella seconda il soggetto (i compiti) la subisce e «dalla maestra» indica chi la compie.",
+    "exercises": [
+     "Volgi al passivo: «Il vento muove le foglie».",
+     "Volgi all’attivo: «La torta è preparata dalla nonna».",
+     "Con quale ausiliare si forma il passivo?",
+     "Trova il soggetto della frase passiva sui compiti.",
+     "Scrivi una frase passiva."
+    ],
+    "test": [
+     "In «I compiti sono corretti dalla maestra», chi compie l’azione?",
+     "Qual è il soggetto della frase passiva sui compiti?",
+     "Quale preposizione introduce chi compie l’azione nel passivo?",
+     "La frase «Il gatto mangia il topo» è attiva o passiva?",
+     "Come diventa al passivo «Il vento muove le foglie»?"
+    ],
+    "steps": [
+     "Trova soggetto e complemento oggetto.",
+     "Poi: Scambia i ruoli.",
+     "Usa essere più participio e «da»."
+    ],
+    "answers": [
+     "la maestra",
+     "i compiti",
+     "da",
+     "attiva",
+     "Le foglie sono mosse dal vento"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l18": {
+   "it": {
+    "title": "Gli avverbi",
+    "theory": "L’avverbio modifica il significato di un verbo, di un aggettivo o di un altro avverbio. Ci sono avverbi di modo (lentamente, bene), di luogo (qui, lontano), di tempo (ieri, presto), di quantità (molto, poco), di affermazione, negazione e dubbio (sì, no, forse). Molti avverbi di modo finiscono in -mente.",
+    "sample": "Ieri la tartaruga camminava lentamente, ma oggi è molto stanca e resta qui.",
+    "worked": "Ieri e oggi sono avverbi di tempo, lentamente di modo, molto di quantità, qui di luogo.",
+    "exercises": [
+     "Forma l’avverbio da «veloce».",
+     "Trova l’avverbio di luogo: «Il gatto dorme lì».",
+     "Scrivi tre avverbi di tempo.",
+     "Classifica l’avverbio «forse».",
+     "Scrivi una frase con un avverbio di quantità."
+    ],
+    "test": [
+     "Che tipo di avverbio è «lentamente»?",
+     "Che tipo di avverbio è «qui»?",
+     "Che tipo di avverbio è «ieri»?",
+     "Quale avverbio si forma da «veloce»?",
+     "Che tipo di avverbio è «molto»?"
+    ],
+    "steps": [
+     "Trova la parola che modifica il verbo o l’aggettivo.",
+     "Chiediti come, dove, quando o quanto.",
+     "Classifica l’avverbio."
+    ],
+    "answers": [
+     "di modo",
+     "di luogo",
+     "di tempo",
+     "velocemente",
+     "di quantità"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l19": {
+   "it": {
+    "title": "I complementi: specificazione e termine",
+    "theory": "Il complemento di specificazione precisa il significato di un nome e risponde a «di chi? di che cosa?» (il libro di Luca). Il complemento di termine indica la persona o la cosa a cui è rivolta l’azione e risponde a «a chi? a che cosa?» (Regalo un fiore alla mamma).",
+    "sample": "Il cane di Sara porta la palla al nonno.",
+    "worked": "«di Sara» risponde a «di chi?»: specificazione. «al nonno» risponde a «a chi?»: termine. «la palla» è il complemento oggetto.",
+    "exercises": [
+     "Trova la specificazione: «La coda del gatto».",
+     "Trova il termine: «Scrivo una lettera a Paolo».",
+     "Che domanda serve per il complemento di termine?",
+     "Aggiungi un complemento di specificazione a «il quaderno».",
+     "Analizza: «Il nonno racconta una storia ai nipoti»."
+    ],
+    "test": [
+     "Qual è il complemento di specificazione in «Il cane di Sara»?",
+     "Qual è il complemento di termine in «porta la palla al nonno»?",
+     "A quale domanda risponde la specificazione?",
+     "Qual è il complemento oggetto in «porta la palla al nonno»?",
+     "Qual è il complemento di termine in «racconta una storia ai nipoti»?"
+    ],
+    "steps": [
+     "Trova soggetto e predicato.",
+     "Fai le domande «di chi?» e «a chi?».",
+     "Riconosci i complementi."
+    ],
+    "answers": [
+     "di Sara",
+     "al nonno",
+     "di chi? di che cosa?",
+     "la palla",
+     "ai nipoti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l20": {
+   "it": {
+    "title": "I complementi di luogo, tempo, mezzo e compagnia",
+    "theory": "Il complemento di luogo risponde a «dove?» (stato, moto a luogo, moto da luogo, moto per luogo). Il complemento di tempo risponde a «quando?» o «per quanto tempo?». Il complemento di mezzo risponde a «per mezzo di che cosa?». Il complemento di compagnia risponde a «con chi?».",
+    "sample": "Domenica andiamo a Firenze in treno con gli zii.",
+    "worked": "Domenica: tempo (quando?). A Firenze: moto a luogo (verso dove?). In treno: mezzo. Con gli zii: compagnia.",
+    "exercises": [
+     "Trova il complemento di tempo: «In estate andiamo al mare».",
+     "Trova il complemento di mezzo: «Scrivo con la penna».",
+     "Trova il moto da luogo: «Torno da scuola».",
+     "Trova la compagnia: «Gioco con mio fratello».",
+     "Analizza: «Stasera ceno al ristorante con i nonni»."
+    ],
+    "test": [
+     "In quale città andiamo domenica?",
+     "Con quale mezzo andiamo a Firenze?",
+     "Con chi andiamo a Firenze?",
+     "A quale domanda risponde il complemento di tempo?",
+     "Quale complemento è «in treno»?"
+    ],
+    "steps": [
+     "Trova la frase minima.",
+     "Fai le domande dove? quando? con che cosa? con chi?",
+     "Riconosci i complementi."
+    ],
+    "answers": [
+     "Firenze",
+     "in treno",
+     "con gli zii",
+     "quando?",
+     "di mezzo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l21": {
+   "it": {
+    "title": "Prefissi e suffissi",
+    "theory": "Le parole si possono formare aggiungendo alla radice un prefisso (davanti) o un suffisso (dietro). I prefissi cambiano il significato: in- e dis- indicano il contrario (felice, infelice), ri- la ripetizione (fare, rifare), pre- il prima. I suffissi formano nuove parole: -iere (giardiniere), -mente, -zione.",
+    "sample": "Rileggere, disordine, prevedere, impossibile, panettiere.",
+    "worked": "Ri- in rileggere indica ripetizione; dis- in disordine e im- in impossibile indicano il contrario; pre- in prevedere indica il prima; -iere in panettiere indica un mestiere.",
+    "exercises": [
+     "Forma il contrario di «utile» con un prefisso.",
+     "Aggiungi «ri-» a «scrivere».",
+     "Forma un mestiere da «giornale».",
+     "Che cosa indica il prefisso «pre-»?",
+     "Trova il suffisso in «gentilmente»."
+    ],
+    "test": [
+     "Che cosa indica il prefisso «ri-»?",
+     "Quale prefisso forma il contrario di «possibile»?",
+     "Quale suffisso indica il mestiere in «panettiere»?",
+     "Che cosa indica «pre-» in «prevedere»?",
+     "Qual è il contrario di «ordine» con un prefisso?"
+    ],
+    "steps": [
+     "Trova la radice della parola.",
+     "Separa prefisso e suffisso.",
+     "Spiega come cambia il significato."
+    ],
+    "answers": [
+     "la ripetizione",
+     "im-",
+     "-iere",
+     "il prima",
+     "disordine"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l22": {
+   "it": {
+    "title": "Le parole dal latino e i linguaggi settoriali",
+    "theory": "Molte parole italiane derivano dal latino: aqua → acqua, schola → scuola, mater → madre. Alcune espressioni latine si usano ancora: «curriculum», «referendum». I linguaggi settoriali sono le parole specifiche di un ambito: medicina (diagnosi), sport (rigore), informatica (file).",
+    "sample": "Il medico fa una diagnosi; l’arbitro fischia un rigore; il programmatore salva un file.",
+    "worked": "Diagnosi appartiene al linguaggio della medicina, rigore a quello dello sport, file a quello dell’informatica.",
+    "exercises": [
+     "Da quale parola latina deriva «acqua»?",
+     "Scrivi tre parole del linguaggio sportivo.",
+     "Scrivi tre parole del linguaggio della musica.",
+     "Da quale parola latina deriva «madre»?",
+     "A quale linguaggio appartiene «diagnosi»?"
+    ],
+    "test": [
+     "Da quale parola latina deriva «scuola»?",
+     "A quale ambito appartiene «rigore»?",
+     "A quale ambito appartiene «file»?",
+     "Che cosa fa il medico nell’esempio?",
+     "Come si chiamano le parole specifiche di un ambito?"
+    ],
+    "steps": [
+     "Prima: Osserva la parola.",
+     "Cerca la sua origine o il suo ambito.",
+     "Usa il dizionario per verificare."
+    ],
+    "answers": [
+     "schola",
+     "lo sport",
+     "l’informatica",
+     "una diagnosi",
+     "linguaggi settoriali"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l23": {
+   "it": {
+    "title": "Registri linguistici: formale e informale",
+    "theory": "Parliamo in modo diverso secondo la situazione e la persona. Il registro informale si usa con amici e familiari (Ciao, come va?). Il registro formale si usa con persone che non conosciamo o in situazioni ufficiali e richiede il «Lei» e formule di cortesia (Buongiorno, potrebbe aiutarmi?).",
+    "sample": "Al compagno: «Mi presti la gomma?». Al direttore della biblioteca: «Buongiorno, potrebbe indicarmi dove sono i libri di storia?».",
+    "worked": "Con il compagno si usa il registro informale e il «tu»; con il direttore il registro formale, il «Lei» e il condizionale di cortesia «potrebbe».",
+    "exercises": [
+     "Riscrivi in modo formale: «Ehi, dammi quel libro».",
+     "Riscrivi in modo informale: «Gentile signora, come sta?».",
+     "Quale registro usi con il medico?",
+     "Scrivi un saluto formale.",
+     "Quale pronome si usa nel registro formale?"
+    ],
+    "test": [
+     "Quale registro si usa con il compagno?",
+     "Quale pronome si usa con il direttore?",
+     "Quale verbo di cortesia usa la domanda al direttore?",
+     "Quale registro si usa in una situazione ufficiale?",
+     "Quale saluto è informale tra «Ciao» e «Buongiorno»?"
+    ],
+    "steps": [
+     "Pensa a chi ti ascolta.",
+     "Scegli il registro adatto.",
+     "Usa le formule di cortesia se serve."
+    ],
+    "answers": [
+     "informale",
+     "Lei",
+     "potrebbe",
+     "formale",
+     "Ciao"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l24": {
+   "it": {
+    "title": "Scrivere testi creativi: rielaborazioni e giochi linguistici",
+    "theory": "Scrivere in modo creativo significa trasformare un testo: cambiare il finale, il punto di vista o il genere, inventare filastrocche, acrostici e limerick. L’acrostico usa le lettere di una parola come iniziali dei versi. Questi giochi allenano la fantasia e la padronanza della lingua.",
+    "sample": "Acrostico di MARE: Mille onde / Azzurre e lucenti / Riposano sulla / Estate.",
+    "worked": "Le iniziali dei quattro versi, M-A-R-E, formano la parola MARE: è un acrostico.",
+    "exercises": [
+     "Scrivi un acrostico con il tuo nome.",
+     "Cambia il finale di una fiaba famosa.",
+     "Racconta Cappuccetto Rosso dal punto di vista del lupo.",
+     "Inventa una filastrocca sui giorni della settimana.",
+     "Trasforma una favola in fumetto con quattro vignette."
+    ],
+    "test": [
+     "Quale parola forma l’acrostico di esempio?",
+     "Che cosa sono le iniziali dei versi in un acrostico?",
+     "Di che colore sono le onde nell’acrostico?",
+     "Quale stagione compare nell’acrostico?",
+     "Quanti versi ha l’acrostico di esempio?"
+    ],
+    "steps": [
+     "Scegli il testo o la parola di partenza.",
+     "Applica la trasformazione.",
+     "Rileggi e migliora il testo."
+    ],
+    "answers": [
+     "MARE",
+     "le lettere della parola",
+     "azzurre",
+     "l’estate",
+     "quattro"
+    ]
+   }
+  }
+ }
+}

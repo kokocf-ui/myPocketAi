@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S3",
+ "version": "fe14a6f4d2b92699fd8d6d396c98f23418399b96671d4ffef2d25b17a78c5595",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010), in vigore nel 2026/27 per la classe terza: Lingua e letteratura italiana, secondo biennio — dalle origini (Duecento) a Dante, Petrarca, Boccaccio, Umanesimo e Rinascimento; lettura della Divina Commedia (Inferno); analisi e contestualizzazione dei testi",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lingua e letteratura italiana · Classe terza liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Medioevo e il Duecento",
+   "keys": [
+    "eu-year-it-medium-s3-l01",
+    "eu-year-it-medium-s3-l02",
+    "eu-year-it-medium-s3-l03",
+    "eu-year-it-medium-s3-l04",
+    "eu-year-it-medium-s3-l05",
+    "eu-year-it-medium-s3-l06"
+   ]
+  },
+  {
+   "title": "Dante Alighieri",
+   "keys": [
+    "eu-year-it-medium-s3-l07",
+    "eu-year-it-medium-s3-l08",
+    "eu-year-it-medium-s3-l09",
+    "eu-year-it-medium-s3-l10",
+    "eu-year-it-medium-s3-l11",
+    "eu-year-it-medium-s3-l12",
+    "eu-year-it-medium-s3-l13"
+   ]
+  },
+  {
+   "title": "Petrarca e Boccaccio",
+   "keys": [
+    "eu-year-it-medium-s3-l14",
+    "eu-year-it-medium-s3-l15",
+    "eu-year-it-medium-s3-l16",
+    "eu-year-it-medium-s3-l17",
+    "eu-year-it-medium-s3-l18",
+    "eu-year-it-medium-s3-l19",
+    "eu-year-it-medium-s3-l20"
+   ]
+  },
+  {
+   "title": "Umanesimo e Rinascimento",
+   "keys": [
+    "eu-year-it-medium-s3-l21",
+    "eu-year-it-medium-s3-l22",
+    "eu-year-it-medium-s3-l23",
+    "eu-year-it-medium-s3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s3-l01": {
+   "it": {
+    "title": "La civiltà comunale e la cultura medievale",
+    "theory": "Nel Duecento l’Italia centro-settentrionale è organizzata in Comuni, città autonome governate da mercanti e artigiani. La cultura, prima chiusa nei monasteri, si diffonde nelle università (Bologna, 1088) e tra i laici. La visione del mondo è teocentrica e simbolica: la realtà rimanda a significati religiosi (allegoria).",
+    "sample": "Nei Comuni nasce un pubblico nuovo, i mercanti, che sa leggere e scrivere in volgare per tenere i conti e la corrispondenza.",
+    "worked": "La diffusione dell’alfabetizzazione tra i laici crea le condizioni per una letteratura in volgare, rivolta a un pubblico più ampio.",
+    "exercises": [
+     "Che cos’era il Comune medievale?",
+     "Che cosa significa visione teocentrica?",
+     "Che cos’è l’allegoria?",
+     "Perché i mercanti contribuirono alla diffusione del volgare?",
+     "Quale fu la prima università europea?"
+    ],
+    "test": [
+     "In quale anno fu fondata l’Università di Bologna?",
+     "Chi governava i Comuni?",
+     "Dove era custodita la cultura nell’alto Medioevo?",
+     "Quale nuovo pubblico nasce nei Comuni?",
+     "Perché i mercanti scrivevano in volgare?"
+    ],
+    "steps": [
+     "Colloca il periodo storico.",
+     "Individua i cambiamenti sociali.",
+     "Collegali alla nascita della letteratura."
+    ],
+    "answers": [
+     "1088",
+     "mercanti e artigiani",
+     "nei monasteri",
+     "i mercanti",
+     "per tenere i conti e la corrispondenza"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l02": {
+   "it": {
+    "title": "L’amor cortese e la letteratura francese",
+    "theory": "Nel XII secolo in Francia nascono le chansons de geste (Chanson de Roland), in lingua d’oïl, e la lirica provenzale dei trovatori, in lingua d’oc. Il romanzo cortese (Chrétien de Troyes) narra i cavalieri della Tavola Rotonda. L’amor cortese è un servizio del cavaliere verso una dama irraggiungibile, che lo rende nobile.",
+    "sample": "Il cavaliere Lancillotto, per amore della regina Ginevra, accetta di salire su una carretta riservata ai condannati, umiliandosi davanti a tutti.",
+    "worked": "Il gesto mostra l’ideale cortese: l’amore per la dama è un servizio assoluto che vale più dell’onore personale.",
+    "exercises": [
+     "Che cos’è l’amor cortese?",
+     "Distingui lingua d’oc e lingua d’oïl.",
+     "Che cos’è una chanson de geste?",
+     "Chi era Chrétien de Troyes?",
+     "Racconta l’episodio della carretta."
+    ],
+    "test": [
+     "Quale chanson de geste è la più famosa?",
+     "Chi ama Lancillotto?",
+     "In quale lingua scrivevano i trovatori?",
+     "A quale ciclo appartengono i cavalieri della Tavola Rotonda?",
+     "In quale secolo nascono le chansons de geste?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua i valori cortesi.",
+     "Collega l’opera alla tradizione europea."
+    ],
+    "answers": [
+     "la Chanson de Roland",
+     "la regina Ginevra",
+     "in lingua d’oc",
+     "al ciclo bretone",
+     "nel XII secolo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l03": {
+   "it": {
+    "title": "Poesia religiosa e poesia comico-realistica",
+    "theory": "La poesia religiosa del Duecento comprende le laude, canti di lode in volgare; Iacopone da Todi scrive «Donna de Paradiso», lauda drammatica sul pianto di Maria per la morte di Cristo. La poesia comico-realistica, invece, tratta con stile basso temi quotidiani: denaro, taverna, litigi. Il più noto è Cecco Angiolieri.",
+    "sample": "Cecco Angiolieri: «S’i’ fosse foco, arderei ’l mondo; / s’i’ fosse vento, lo tempestarei».",
+    "worked": "Con una serie di ipotesi paradossali il poeta esprime una ribellione scherzosa contro tutto e tutti: è una parodia del linguaggio alto.",
+    "exercises": [
+     "Che cos’è una lauda?",
+     "Di che cosa parla «Donna de Paradiso»?",
+     "Quali temi tratta la poesia comico-realistica?",
+     "Spiega il gioco di «S’i’ fosse foco».",
+     "Confronta lo stile di Iacopone e quello di Cecco."
+    ],
+    "test": [
+     "Chi scrisse «S’i’ fosse foco»?",
+     "Chi scrisse «Donna de Paradiso»?",
+     "Che cosa farebbe Cecco se fosse fuoco?",
+     "Quale stile usa la poesia comico-realistica?",
+     "Che tipo di lauda è «Donna de Paradiso»?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Riconosci temi e registro.",
+     "Confronta le due tradizioni."
+    ],
+    "answers": [
+     "Cecco Angiolieri",
+     "Iacopone da Todi",
+     "arderebbe il mondo",
+     "basso",
+     "drammatica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l04": {
+   "it": {
+    "title": "Guinizzelli, Cavalcanti e lo Stilnovo",
+    "theory": "Guido Guinizzelli con la canzone «Al cor gentil rempaira sempre amore» fonda lo Stilnovo: l’amore abita solo nel cuore nobile e la donna è simile a un angelo. Guido Cavalcanti, amico di Dante, rappresenta invece l’amore come forza angosciosa che sconvolge l’anima, descritta attraverso gli «spiriti».",
+    "sample": "Cavalcanti: «Chi è questa che vèn, ch’ogn’om la mira, / che fa tremar di chiaritate l’âre».",
+    "worked": "La donna appare come una visione luminosa che fa vibrare l’aria: tutti la guardano, ma il poeta non riesce a descriverla pienamente.",
+    "exercises": [
+     "Qual è il tema di «Al cor gentil»?",
+     "Come rappresenta l’amore Cavalcanti?",
+     "Che cosa sono gli «spiriti»?",
+     "Fai la parafrasi dei versi di Cavalcanti.",
+     "Confronta Guinizzelli e Cavalcanti."
+    ],
+    "test": [
+     "Chi scrisse «Al cor gentil rempaira sempre amore»?",
+     "Che cosa fa tremare la donna di Cavalcanti?",
+     "Di chi era amico Cavalcanti?",
+     "Dove abita l’amore secondo Guinizzelli?",
+     "Chi guarda la donna nel sonetto di Cavalcanti?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Individua l’idea di amore.",
+     "Confronta i due poeti."
+    ],
+    "answers": [
+     "Guido Guinizzelli",
+     "l’aria",
+     "di Dante",
+     "nel cuore nobile",
+     "ogni uomo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l05": {
+   "it": {
+    "title": "La prosa del Duecento: Il Milione e il Novellino",
+    "theory": "Il Milione racconta il viaggio di Marco Polo in Asia e alla corte del Gran Khan Kubilai. Fu dettato nel 1298 nelle carceri di Genova a Rustichello da Pisa, in francese. Il Novellino è una raccolta anonima di cento brevi novelle in volgare fiorentino, con aneddoti, motti di spirito e storie esemplari.",
+    "sample": "Marco Polo descrive la carta moneta del Gran Khan: fogli di corteccia di gelso timbrati, accettati in tutto l’impero come oro.",
+    "worked": "La descrizione stupisce i lettori europei: il Milione fa conoscere un mondo lontano, ricco e organizzato.",
+    "exercises": [
+     "Che cosa racconta il Milione?",
+     "A chi fu dettato il Milione?",
+     "Che cos’è il Novellino?",
+     "Perché la carta moneta stupiva gli europei?",
+     "Quale importanza ebbe il Milione per la conoscenza dell’Asia?"
+    ],
+    "test": [
+     "In quale anno fu dettato il Milione?",
+     "In quale città era prigioniero Marco Polo?",
+     "Come si chiamava il Gran Khan?",
+     "Di che cosa era fatta la carta moneta?",
+     "Quante novelle contiene il Novellino?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua informazioni e meraviglie.",
+     "Collega l’opera al suo tempo."
+    ],
+    "answers": [
+     "1298",
+     "a Genova",
+     "Kubilai",
+     "di corteccia di gelso",
+     "cento"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l06": {
+   "it": {
+    "title": "Il volgare e la nascita della lingua letteraria",
+    "theory": "Nel Duecento coesistono più volgari: siciliano illustre, umbro, toscano, bolognese. Il toscano, e in particolare il fiorentino, si impone grazie al prestigio economico di Firenze e soprattutto alle opere di Dante, Petrarca e Boccaccio. I copisti toscani «toscanizzarono» anche le poesie siciliane, trasformandone le forme.",
+    "sample": "Nel siciliano «aviri» rimava perfettamente con «sirviri»; i copisti toscani scrissero «avere» e «servire», e la rima diventò imperfetta tra e chiusa e i.",
+    "worked": "La trascrizione toscana alterò le rime originali: nacque così la «rima siciliana» (es. «avere / servire»), poi accettata dalla tradizione.",
+    "exercises": [
+     "Perché si impose il fiorentino?",
+     "Che cos’è la «rima siciliana»?",
+     "Chi toscanizzò le poesie siciliane?",
+     "Quali volgari esistevano nel Duecento?",
+     "Quali autori diedero prestigio al fiorentino?"
+    ],
+    "test": [
+     "Quale volgare divenne la base della lingua letteraria?",
+     "Come scrissero i copisti toscani «aviri»?",
+     "Come si chiama la rima tra vocali diverse nata dalla trascrizione?",
+     "Quale città diede prestigio economico al toscano?",
+     "Quali sono le tre corone fiorentine?"
+    ],
+    "steps": [
+     "Osserva le forme dialettali.",
+     "Confronta le trascrizioni.",
+     "Spiega il fenomeno linguistico."
+    ],
+    "answers": [
+     "il fiorentino",
+     "avere",
+     "rima siciliana",
+     "Firenze",
+     "Dante, Petrarca, Boccaccio"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l07": {
+   "it": {
+    "title": "Dante: vita, impegno politico ed esilio",
+    "theory": "Dante nasce a Firenze nel 1265. Partecipa alla vita politica tra i guelfi bianchi e nel 1300 è priore. Nel 1302, mentre è a Roma, viene condannato all’esilio dai guelfi neri e non tornerà più a Firenze. Vive presso varie corti (Verona, con Cangrande della Scala) e muore a Ravenna nel 1321.",
+    "sample": "Nel Paradiso l’antenato Cacciaguida predice a Dante l’esilio: «Tu proverai sì come sa di sale / lo pane altrui».",
+    "worked": "L’esilio è descritto attraverso un’immagine concreta: il pane degli altri ha un sapore amaro (il pane toscano è senza sale) e la dipendenza è umiliante.",
+    "exercises": [
+     "A quale fazione apparteneva Dante?",
+     "Perché Dante fu esiliato?",
+     "Presso quali corti visse Dante?",
+     "Spiega l’immagine del «pane altrui».",
+     "Quale carica ricoprì Dante nel 1300?"
+    ],
+    "test": [
+     "In quale anno Dante fu condannato all’esilio?",
+     "Chi predice l’esilio a Dante nel Paradiso?",
+     "Dove morì Dante?",
+     "Chi era signore di Verona e protettore di Dante?",
+     "Dove si trovava Dante quando fu condannato?"
+    ],
+    "steps": [
+     "Ricostruisci la biografia.",
+     "Collega vita e opere.",
+     "Interpreta i versi autobiografici."
+    ],
+    "answers": [
+     "1302",
+     "Cacciaguida",
+     "a Ravenna",
+     "Cangrande della Scala",
+     "a Roma"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l08": {
+   "it": {
+    "title": "La Vita nova",
+    "theory": "La Vita nova (1292-1295 circa) è un prosimetro, cioè un’opera che alterna prosa e poesia: Dante raccoglie le sue liriche giovanili per Beatrice e le commenta. Racconta il primo incontro a nove anni, il saluto, la morte di Beatrice (1290) e la decisione di scrivere di lei «quello che mai non fue detto d’alcuna».",
+    "sample": "Dante incontra Beatrice per la prima volta a nove anni, vestita di «nobilissimo colore, umile e onesto, sanguigno».",
+    "worked": "Il numero nove, multiplo di tre, ha valore simbolico: Beatrice è un miracolo legato alla Trinità.",
+    "exercises": [
+     "Che cos’è un prosimetro?",
+     "Racconta il primo incontro tra Dante e Beatrice.",
+     "Perché il numero nove è simbolico?",
+     "Che cosa promette Dante alla fine della Vita nova?",
+     "Che importanza ha il saluto di Beatrice?"
+    ],
+    "test": [
+     "A quanti anni Dante incontra Beatrice?",
+     "In quale anno muore Beatrice?",
+     "Di che colore è vestita Beatrice?",
+     "Che cosa alterna la Vita nova?",
+     "A quale mistero rimanda il numero nove?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua i simboli.",
+     "Collega l’opera allo Stilnovo."
+    ],
+    "answers": [
+     "a nove anni",
+     "1290",
+     "di rosso (sanguigno)",
+     "prosa e poesia",
+     "la Trinità"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l09": {
+   "it": {
+    "title": "Le opere dottrinali e politiche",
+    "theory": "Nel Convivio, in volgare, Dante offre un «banchetto» di sapere a chi non conosce il latino. Nel De vulgari eloquentia, in latino, cerca un volgare illustre, cardinale, aulico e curiale. Nella Monarchia sostiene che Papa e Imperatore ricevono il potere direttamente da Dio e devono essere autonomi: la teoria dei «due soli».",
+    "sample": "Il volgare illustre deve essere «illustre» (dà gloria), «cardinale» (fa da cardine agli altri), «aulico» (degno di una reggia), «curiale» (degno di una corte di giustizia).",
+    "worked": "I quattro aggettivi definiscono una lingua letteraria superiore ai dialetti locali, adatta agli argomenti più alti.",
+    "exercises": [
+     "Che cosa significa il titolo Convivio?",
+     "Quali caratteristiche deve avere il volgare illustre?",
+     "Che cos’è la teoria dei «due soli»?",
+     "Perché il De vulgari eloquentia è scritto in latino?",
+     "A chi si rivolge il Convivio?"
+    ],
+    "test": [
+     "In quale lingua è scritto il Convivio?",
+     "In quale lingua è scritta la Monarchia?",
+     "Che cosa significa «cardinale» per il volgare?",
+     "Quali sono i «due soli» della Monarchia?",
+     "Da chi ricevono il potere Papa e Imperatore?"
+    ],
+    "steps": [
+     "Individua lo scopo dell’opera.",
+     "Analizza le idee principali.",
+     "Collega le opere al pensiero politico di Dante."
+    ],
+    "answers": [
+     "in volgare",
+     "in latino",
+     "che fa da cardine agli altri volgari",
+     "il Papa e l’Imperatore",
+     "direttamente da Dio"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l10": {
+   "it": {
+    "title": "Inferno, canti I e III",
+    "theory": "Nel canto I Dante, smarrito nella selva, cerca di salire un colle, ma tre fiere lo respingono: la lonza, il leone, la lupa (lussuria, superbia, avarizia). Appare Virgilio, mandato da Beatrice, che lo guiderà. Nel canto III Dante varca la porta dell’Inferno e incontra gli ignavi, che in vita non scelsero né il bene né il male.",
+    "sample": "Iscrizione sulla porta: «Lasciate ogne speranza, voi ch’intrate».",
+    "worked": "La scritta annuncia l’eternità della pena: chi entra all’Inferno non potrà mai uscirne né sperare di salvarsi.",
+    "exercises": [
+     "Che cosa simboleggiano le tre fiere?",
+     "Chi manda Virgilio in aiuto di Dante?",
+     "Chi sono gli ignavi?",
+     "Che punizione hanno gli ignavi?",
+     "Spiega l’iscrizione sulla porta dell’Inferno."
+    ],
+    "test": [
+     "Quale fiera simboleggia l’avarizia?",
+     "Chi appare a Dante nel canto I?",
+     "Chi sono le anime del canto III?",
+     "Quale fiera simboleggia la lussuria?",
+     "Che cosa devono lasciare quelli che entrano?"
+    ],
+    "steps": [
+     "Leggi e parafrasa i versi.",
+     "Individua allegorie e simboli.",
+     "Interpreta il significato morale."
+    ],
+    "answers": [
+     "la lupa",
+     "Virgilio",
+     "gli ignavi",
+     "la lonza",
+     "ogni speranza"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l11": {
+   "it": {
+    "title": "Inferno, canto V: Paolo e Francesca",
+    "theory": "Nel secondo cerchio sono puniti i lussuriosi, travolti da una bufera incessante (contrappasso: come in vita furono travolti dalla passione). Francesca da Rimini racconta come lei e il cognato Paolo Malatesta si innamorarono leggendo la storia di Lancillotto e Ginevra e furono uccisi dal marito di lei, Gianciotto.",
+    "sample": "«Amor, ch’a nullo amato amar perdona, / mi prese del costui piacer sì forte, / che, come vedi, ancor non m’abbandona».",
+    "worked": "Francesca usa il linguaggio stilnovista per giustificarsi: l’amore obbliga chi è amato a ricambiare. Dante, commosso, sviene per la pietà.",
+    "exercises": [
+     "Che cos’è il contrappasso?",
+     "Come sono puniti i lussuriosi?",
+     "Che cosa leggevano Paolo e Francesca?",
+     "Spiega la terzina «Amor, ch’a nullo amato…».",
+     "Perché Dante sviene alla fine del canto?"
+    ],
+    "test": [
+     "In quale cerchio sono puniti i lussuriosi?",
+     "Chi uccise Paolo e Francesca?",
+     "Quale storia leggevano i due amanti?",
+     "Che cosa travolge i lussuriosi?",
+     "Di quale città era Francesca?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Analizza il discorso di Francesca.",
+     "Valuta la reazione di Dante."
+    ],
+    "answers": [
+     "nel secondo",
+     "Gianciotto",
+     "la storia di Lancillotto e Ginevra",
+     "una bufera incessante",
+     "Rimini"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l12": {
+   "it": {
+    "title": "Inferno, canto XXVI: Ulisse",
+    "theory": "Nell’ottava bolgia sono puniti i consiglieri fraudolenti, avvolti in fiamme. Ulisse racconta il suo ultimo viaggio: spinto dal desiderio di conoscenza, oltrepassa le Colonne d’Ercole con i compagni e naviga fino a vedere una montagna altissima (il Purgatorio), ma una tempesta fa affondare la nave.",
+    "sample": "«Considerate la vostra semenza: / fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza».",
+    "worked": "Con la «orazion picciola» Ulisse convince i compagni: la dignità umana sta nella ricerca del sapere; ma il suo viaggio supera i limiti posti da Dio.",
+    "exercises": [
+     "Perché Ulisse è all’Inferno?",
+     "Che cosa sono le Colonne d’Ercole?",
+     "Spiega la «orazion picciola».",
+     "Quale montagna vede Ulisse?",
+     "Ulisse è un eroe positivo o negativo per Dante?"
+    ],
+    "test": [
+     "In quale bolgia si trova Ulisse?",
+     "Che cosa avvolge i consiglieri fraudolenti?",
+     "Per seguire che cosa sono fatti gli uomini secondo Ulisse?",
+     "Come affonda la nave di Ulisse?",
+     "Quale limite geografico oltrepassa Ulisse?"
+    ],
+    "steps": [
+     "Leggi il racconto di Ulisse.",
+     "Analizza l’orazione ai compagni.",
+     "Interpreta l’ambiguità del personaggio."
+    ],
+    "answers": [
+     "nell’ottava",
+     "le fiamme",
+     "virtute e canoscenza",
+     "per una tempesta",
+     "le Colonne d’Ercole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l13": {
+   "it": {
+    "title": "Inferno, canto XXXIII: il conte Ugolino",
+    "theory": "Nell’Antenora, zona del nono cerchio dove sono puniti i traditori della patria, il conte Ugolino della Gherardesca rode il cranio dell’arcivescovo Ruggieri. Racconta di essere stato rinchiuso con figli e nipoti nella torre della Muda a Pisa e di averli visti morire di fame.",
+    "sample": "«Poscia, più che ’l dolor, poté ’l digiuno».",
+    "worked": "Il verso è volutamente ambiguo: la fame uccise Ugolino più del dolore, oppure lo spinse a cibarsi dei figli morti. Dante lascia il dubbio.",
+    "exercises": [
+     "Dove si trova Ugolino?",
+     "Chi era l’arcivescovo Ruggieri?",
+     "Racconta la vicenda della torre della Muda.",
+     "Spiega l’ambiguità del verso finale.",
+     "Quale invettiva pronuncia Dante contro Pisa?"
+    ],
+    "test": [
+     "In quale cerchio si trova l’Antenora?",
+     "Quali traditori sono puniti nell’Antenora?",
+     "In quale città si trova la torre della Muda?",
+     "Di chi rode il cranio Ugolino?",
+     "Con chi fu rinchiuso Ugolino?"
+    ],
+    "steps": [
+     "Prima: Leggi il racconto.",
+     "Analizza il pathos e le immagini.",
+     "Interpreta il verso ambiguo."
+    ],
+    "answers": [
+     "nel nono",
+     "i traditori della patria",
+     "a Pisa",
+     "dell’arcivescovo Ruggieri",
+     "con figli e nipoti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l14": {
+   "it": {
+    "title": "Petrarca: l’intellettuale e il Secretum",
+    "theory": "Francesco Petrarca nasce ad Arezzo nel 1304, vive ad Avignone, viaggia per l’Europa e nel 1341 è incoronato poeta in Campidoglio. È il primo grande intellettuale europeo: cerca codici antichi, ammira i classici latini. Nel Secretum, dialogo latino con sant’Agostino, analizza il suo conflitto interiore tra amore terreno, gloria e fede.",
+    "sample": "Agostino rimprovera a Petrarca l’amore per Laura e il desiderio di gloria, due «catene» che lo allontanano da Dio.",
+    "worked": "Il dialogo interiore mostra il dissidio di Petrarca: vorrebbe rinunciare ai beni terreni ma non ci riesce; è una coscienza moderna e inquieta.",
+    "exercises": [
+     "Dove nacque Petrarca?",
+     "Che cosa accadde nel 1341?",
+     "Che cos’è il Secretum?",
+     "Quali sono le due «catene» di Petrarca?",
+     "Perché Petrarca è considerato un intellettuale moderno?"
+    ],
+    "test": [
+     "In quale anno nacque Petrarca?",
+     "In quale città visse a lungo Petrarca?",
+     "Con chi dialoga Petrarca nel Secretum?",
+     "In quale lingua è scritto il Secretum?",
+     "Dove fu incoronato poeta?"
+    ],
+    "steps": [
+     "Ricostruisci la biografia.",
+     "Leggi il passo del Secretum.",
+     "Individua il dissidio interiore."
+    ],
+    "answers": [
+     "1304",
+     "Avignone",
+     "con sant’Agostino",
+     "in latino",
+     "in Campidoglio"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l15": {
+   "it": {
+    "title": "Il Canzoniere: struttura e proemio",
+    "theory": "Il Canzoniere (Rerum vulgarium fragmenta) raccoglie 366 componimenti, soprattutto sonetti, ordinati come un diario dell’anima. Si divide in rime in vita e in morte di Laura, che Petrarca vede per la prima volta il 6 aprile 1327 ad Avignone. Il sonetto proemiale chiede comprensione ai lettori.",
+    "sample": "«Voi ch’ascoltate in rime sparse il suono / di quei sospiri ond’io nudriva ’l core / in sul mio primo giovenile errore».",
+    "worked": "Il poeta si rivolge ai lettori, definisce le sue poesie «rime sparse» e giudica il suo amore giovanile un «errore»: inizia un percorso di pentimento.",
+    "exercises": [
+     "Che cosa significa «Rerum vulgarium fragmenta»?",
+     "In quali parti si divide il Canzoniere?",
+     "Fai la parafrasi della prima quartina.",
+     "Perché Petrarca definisce il suo amore un «errore»?",
+     "Che cosa chiede Petrarca ai lettori?"
+    ],
+    "test": [
+     "Quanti componimenti ha il Canzoniere?",
+     "In quale giorno Petrarca vide Laura per la prima volta?",
+     "In quale città la vide?",
+     "Come definisce Petrarca le sue poesie nel proemio?",
+     "Che cosa nutriva il cuore del poeta?"
+    ],
+    "steps": [
+     "Prima: Leggi il sonetto.",
+     "Analizza lessico e struttura.",
+     "Interpreta il percorso spirituale."
+    ],
+    "answers": [
+     "366",
+     "il 6 aprile 1327",
+     "ad Avignone",
+     "rime sparse",
+     "i sospiri"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l16": {
+   "it": {
+    "title": "Il Canzoniere: «Solo et pensoso» e «Chiare, fresche et dolci acque»",
+    "theory": "In «Solo et pensoso» (sonetto 35) il poeta cerca luoghi deserti per nascondere il suo amore, ma Amore lo segue ovunque. In «Chiare, fresche et dolci acque» (canzone 126) ricorda il paesaggio di Valchiusa dove vide Laura e immagina la propria morte e il ritorno di lei. Il paesaggio riflette lo stato d’animo.",
+    "sample": "«Solo et pensoso i più deserti campi / vo mesurando a passi tardi et lenti».",
+    "worked": "Il ritmo lento dei versi riproduce il passo del poeta: la solitudine esterna rispecchia la malinconia interiore.",
+    "exercises": [
+     "Che cosa cerca Petrarca nei luoghi deserti?",
+     "Che cosa ricorda «Chiare, fresche et dolci acque»?",
+     "Come si rapporta il paesaggio ai sentimenti?",
+     "Analizza il ritmo dei primi versi di «Solo et pensoso».",
+     "Che cosa immagina il poeta nella canzone 126?"
+    ],
+    "test": [
+     "Che numero ha il sonetto «Solo et pensoso»?",
+     "In quale località si svolge la canzone 126?",
+     "Che forma metrica ha «Chiare, fresche et dolci acque»?",
+     "Come cammina il poeta in «Solo et pensoso»?",
+     "Chi segue il poeta ovunque?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Analizza paesaggio e sentimenti.",
+     "Riconosci lo stile petrarchesco."
+    ],
+    "answers": [
+     "il 35",
+     "Valchiusa",
+     "la canzone",
+     "a passi tardi et lenti",
+     "Amore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l17": {
+   "it": {
+    "title": "Boccaccio e il Decameron: la cornice",
+    "theory": "Giovanni Boccaccio (1313-1375) trascorre la giovinezza a Napoli, nell’ambiente mercantile e cortese. Il Decameron (1349-1353) si apre con la descrizione della peste di Firenze del 1348. La «lieta brigata» di sette ragazze e tre ragazzi si rifugia in campagna; ogni giornata ha un re o una regina che sceglie il tema.",
+    "sample": "Il sottotitolo è «Prencipe Galeotto»: come il libro galeotto di Paolo e Francesca, il Decameron vuole parlare d’amore e consolare le donne innamorate.",
+    "worked": "Il sottotitolo dialoga con Dante: Boccaccio dichiara un intento di svago e consolazione, rivolto a un pubblico femminile.",
+    "exercises": [
+     "Dove trascorse la giovinezza Boccaccio?",
+     "Come è composta la «lieta brigata»?",
+     "Perché la cornice si apre con la peste?",
+     "Spiega il sottotitolo «Prencipe Galeotto».",
+     "Chi sceglie il tema di ogni giornata?"
+    ],
+    "test": [
+     "Quante ragazze fanno parte della brigata?",
+     "Quanti ragazzi fanno parte della brigata?",
+     "In quali anni fu scritto il Decameron?",
+     "Qual è il sottotitolo del Decameron?",
+     "A quale pubblico si rivolge Boccaccio?"
+    ],
+    "steps": [
+     "Leggi il proemio e l’introduzione.",
+     "Analizza la funzione della cornice.",
+     "Collega l’opera al contesto."
+    ],
+    "answers": [
+     "sette",
+     "tre",
+     "tra il 1349 e il 1353",
+     "Prencipe Galeotto",
+     "alle donne innamorate"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l18": {
+   "it": {
+    "title": "Decameron: Ser Ciappelletto e Andreuccio da Perugia",
+    "theory": "Ser Ciappelletto (I, 1), notaio malvagio, in punto di morte inventa una falsa confessione così devota che viene venerato come santo. Andreuccio da Perugia (II, 5), mercante di cavalli ingenuo, a Napoli viene derubato da una finta sorella, cade in una latrina e, dopo varie peripezie, torna a casa con un prezioso anello.",
+    "sample": "Andreuccio, chiuso nella tomba dell’arcivescovo con i ladri, si prende il rubino e riesce a uscire spaventando i sacrestani.",
+    "worked": "Attraverso le disavventure Andreuccio impara a usare l’ingegno: la novella celebra la fortuna e l’intelligenza che matura con l’esperienza.",
+    "exercises": [
+     "Racconta la novella di Ser Ciappelletto.",
+     "Che cosa critica Boccaccio nella novella di Ciappelletto?",
+     "Racconta le disavventure di Andreuccio.",
+     "Come cambia Andreuccio durante la novella?",
+     "Quali sono i temi della seconda giornata?"
+    ],
+    "test": [
+     "In quale città si svolge la novella di Andreuccio?",
+     "Che mestiere fa Andreuccio?",
+     "Che cosa prende Andreuccio dalla tomba?",
+     "Che mestiere faceva Ser Ciappelletto?",
+     "Come viene considerato Ciappelletto dopo la morte?"
+    ],
+    "steps": [
+     "Prima: Leggi le novelle.",
+     "Individua personaggi e beffe.",
+     "Riconosci i temi di fortuna e ingegno."
+    ],
+    "answers": [
+     "a Napoli",
+     "il mercante di cavalli",
+     "un rubino",
+     "il notaio",
+     "un santo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l19": {
+   "it": {
+    "title": "Decameron: Lisabetta da Messina e Federigo degli Alberighi",
+    "theory": "Nella quarta giornata si raccontano amori tragici. Lisabetta da Messina (IV, 5) ama Lorenzo, ma i fratelli lo uccidono; lei ne ritrova il corpo, ne prende la testa e la seppellisce in un vaso di basilico, che bagna di lacrime. Nella quinta giornata gli amori hanno lieto fine, come quello di Federigo degli Alberighi.",
+    "sample": "I fratelli scoprono il vaso, glielo tolgono, e Lisabetta muore di dolore; nasce una canzone popolare sul suo amore.",
+    "worked": "La novella mostra la forza dell’amore contro l’ottusità dei fratelli, preoccupati dell’onore e dell’interesse familiare.",
+    "exercises": [
+     "Racconta la novella di Lisabetta.",
+     "Perché i fratelli uccidono Lorenzo?",
+     "Che significato ha il vaso di basilico?",
+     "Confronta Lisabetta e monna Giovanna.",
+     "Quali temi hanno la quarta e la quinta giornata?"
+    ],
+    "test": [
+     "Come si chiama l’amato di Lisabetta?",
+     "Dove seppellisce la testa Lisabetta?",
+     "Come muore Lisabetta?",
+     "In quale giornata si trova la novella di Lisabetta?",
+     "Di quale città era Lisabetta?"
+    ],
+    "steps": [
+     "Prima: Leggi la novella.",
+     "Individua i conflitti.",
+     "Interpreta i simboli."
+    ],
+    "answers": [
+     "Lorenzo",
+     "in un vaso di basilico",
+     "di dolore",
+     "nella quarta",
+     "Messina"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l20": {
+   "it": {
+    "title": "Il Trecento e la nascita del canone",
+    "theory": "Dante, Petrarca e Boccaccio sono detti le «tre corone» fiorentine: le loro opere diventano modelli di lingua e di stile. Boccaccio fu il primo commentatore pubblico della Commedia a Firenze e scrisse il «Trattatello in laude di Dante». Nel Cinquecento Bembo indicherà Petrarca come modello per la poesia e Boccaccio per la prosa.",
+    "sample": "Fu Boccaccio ad aggiungere l’aggettivo «Divina» alla Commedia, poi adottato nell’edizione veneziana del 1555.",
+    "worked": "Il giudizio di Boccaccio contribuì a fare di Dante un classico: il canone letterario nasce anche dall’opera dei lettori e dei commentatori.",
+    "exercises": [
+     "Chi sono le «tre corone»?",
+     "Che cosa scrisse Boccaccio su Dante?",
+     "Quali modelli propose Bembo?",
+     "Che cos’è un canone letterario?",
+     "Chi aggiunse l’aggettivo «Divina» alla Commedia?"
+    ],
+    "test": [
+     "In quale anno uscì l’edizione intitolata «Divina Commedia»?",
+     "Chi indicò Petrarca come modello per la poesia?",
+     "Quale autore fu modello per la prosa secondo Bembo?",
+     "Come si intitola l’opera di Boccaccio su Dante?",
+     "In quale città Boccaccio commentò pubblicamente la Commedia?"
+    ],
+    "steps": [
+     "Individua il ruolo dei tre autori.",
+     "Ricostruisci la fortuna delle opere.",
+     "Rifletti sulla formazione del canone."
+    ],
+    "answers": [
+     "1555",
+     "Pietro Bembo",
+     "Boccaccio",
+     "Trattatello in laude di Dante",
+     "a Firenze"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l21": {
+   "it": {
+    "title": "L’Umanesimo e la filologia",
+    "theory": "L’Umanesimo (XV secolo) mette l’uomo al centro e riscopre i classici greci e latini, cercandone i manoscritti originali. La filologia studia i testi per ricostruirne la forma autentica: Lorenzo Valla nel 1440 dimostrò che la Donazione di Costantino era un falso. Pico della Mirandola esaltò la libertà umana nell’«Oratio de hominis dignitate».",
+    "sample": "Valla notò nella Donazione parole e forme latine che non esistevano al tempo di Costantino: il documento era stato scritto secoli dopo.",
+    "worked": "L’analisi linguistica diventa uno strumento critico: la filologia permette di smascherare i falsi e di liberare la verità storica.",
+    "exercises": [
+     "Che cos’è l’Umanesimo?",
+     "Che cos’è la filologia?",
+     "Come dimostrò Valla la falsità della Donazione?",
+     "Che cosa sostiene Pico della Mirandola?",
+     "Perché gli umanisti cercavano i manoscritti originali?"
+    ],
+    "test": [
+     "In quale anno Valla dimostrò il falso della Donazione?",
+     "Quale documento si rivelò falso?",
+     "Chi scrisse l’«Oratio de hominis dignitate»?",
+     "In quale secolo fiorì l’Umanesimo?",
+     "Che cosa mette al centro l’Umanesimo?"
+    ],
+    "steps": [
+     "Colloca il movimento.",
+     "Individua il metodo filologico.",
+     "Valuta le conseguenze culturali."
+    ],
+    "answers": [
+     "1440",
+     "la Donazione di Costantino",
+     "Pico della Mirandola",
+     "nel XV secolo",
+     "l’uomo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l22": {
+   "it": {
+    "title": "Lorenzo il Magnifico e Poliziano",
+    "theory": "Alla corte di Lorenzo de’ Medici, a Firenze, fiorisce una poesia raffinata in volgare. Lorenzo scrive la «Canzona di Bacco», canto carnascialesco sul godimento della giovinezza. Angelo Poliziano, filologo e poeta, compone le «Stanze per la giostra» in ottave, celebrazione della bellezza ideale e del mito.",
+    "sample": "«Quant’è bella giovinezza, / che si fugge tuttavia! / chi vuol esser lieto, sia: / di doman non c’è certezza».",
+    "worked": "Il ritornello invita a godere il presente perché la giovinezza fugge: è il tema classico del «carpe diem», unito a una velata malinconia.",
+    "exercises": [
+     "Che cos’è un canto carnascialesco?",
+     "Spiega il ritornello della «Canzona di Bacco».",
+     "Chi era Angelo Poliziano?",
+     "Che cosa celebrano le «Stanze per la giostra»?",
+     "Collega la Canzona al «carpe diem» di Orazio."
+    ],
+    "test": [
+     "Chi scrisse la «Canzona di Bacco»?",
+     "In quale metro sono scritte le «Stanze»?",
+     "In quale città si trovava la corte di Lorenzo?",
+     "Di che cosa non c’è certezza secondo la Canzona?",
+     "Che cosa fugge secondo la Canzona?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua temi e fonti classiche.",
+     "Collega il testo alla corte medicea."
+    ],
+    "answers": [
+     "Lorenzo de’ Medici",
+     "in ottave",
+     "a Firenze",
+     "del domani",
+     "la giovinezza"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l23": {
+   "it": {
+    "title": "Machiavelli e Il Principe",
+    "theory": "Niccolò Machiavelli (1469-1527), segretario della Repubblica fiorentina, dopo il ritorno dei Medici è allontanato e scrive Il Principe (1513), dedicato a Lorenzo di Piero de’ Medici. In 26 capitoli analizza come conquistare e mantenere lo Stato, partendo dalla «verità effettuale», cioè da come gli uomini sono e non da come dovrebbero essere.",
+    "sample": "Capitolo XVIII: il principe deve saper essere «golpe» e «lione»: volpe per riconoscere le trappole, leone per spaventare i lupi.",
+    "worked": "L’immagine esprime la necessità di unire astuzia e forza: la politica ha regole proprie, distinte dalla morale tradizionale.",
+    "exercises": [
+     "Che cos’è la «verità effettuale»?",
+     "A chi è dedicato Il Principe?",
+     "Spiega l’immagine della volpe e del leone.",
+     "Che rapporto c’è tra virtù e fortuna in Machiavelli?",
+     "Perché Machiavelli separa politica e morale?"
+    ],
+    "test": [
+     "In quale anno fu scritto Il Principe?",
+     "Quanti capitoli ha Il Principe?",
+     "In quale capitolo compare l’immagine della volpe e del leone?",
+     "Che incarico ebbe Machiavelli nella Repubblica?",
+     "A che cosa serve la volpe secondo Machiavelli?"
+    ],
+    "steps": [
+     "Prima: Leggi il capitolo.",
+     "Individua tesi e immagini.",
+     "Valuta la novità del pensiero politico."
+    ],
+    "answers": [
+     "1513",
+     "26",
+     "il XVIII",
+     "segretario della Repubblica fiorentina",
+     "a riconoscere le trappole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l24": {
+   "it": {
+    "title": "Ariosto e l’Orlando furioso",
+    "theory": "Ludovico Ariosto (1474-1533), alla corte degli Este a Ferrara, pubblica l’Orlando furioso in tre edizioni (1516, 1521, 1532), l’ultima in 46 canti in ottave. Il poema intreccia la guerra tra cristiani e saraceni, l’amore e la follia di Orlando per Angelica e la storia di Ruggiero e Bradamante, mitici antenati degli Este.",
+    "sample": "Nel canto XXIII Orlando scopre che Angelica ha sposato il fante Medoro e impazzisce: sradica alberi e si spoglia delle armi.",
+    "worked": "La follia del più grande paladino mostra la forza irrazionale del desiderio: Ariosto guarda con ironia e comprensione alle passioni umane.",
+    "exercises": [
+     "Quali sono i filoni narrativi del poema?",
+     "Perché Orlando impazzisce?",
+     "Che cos’è la tecnica dell’entrelacement?",
+     "Perché Ruggiero e Bradamante sono importanti per gli Este?",
+     "Come si manifesta l’ironia di Ariosto?"
+    ],
+    "test": [
+     "In quale anno uscì l’edizione definitiva del Furioso?",
+     "Quanti canti ha l’edizione definitiva?",
+     "Chi sposa Angelica?",
+     "In quale canto impazzisce Orlando?",
+     "Per quale famiglia lavorava Ariosto?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Riconosci la tecnica narrativa.",
+     "Interpreta il tema della follia."
+    ],
+    "answers": [
+     "1532",
+     "46",
+     "Medoro",
+     "nel XXIII",
+     "gli Este"
+    ]
+   }
+  }
+ }
+}

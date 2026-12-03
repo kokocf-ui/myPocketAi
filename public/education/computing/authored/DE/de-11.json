@@ -1,0 +1,987 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "9575755b7d6b20c346a85f100f39b5479624806e51c8a1b826e9b023ff152d90",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-informatik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Informatik (ab 2024/25), Einführungsphase E1/E2: Informatiksysteme und Darstellung von Information, Algorithmen und ihre Implementierung, objektorientierte Modellierung, Informatik und Gesellschaft; Informatik ist in Hessen in der Sekundarstufe I nur Wahlpflichtfach, daher beginnt der Kurs hier; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "E1 Informatiksysteme und Information",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04"
+   ]
+  },
+  {
+   "title": "E1 Algorithmen und Programmierung",
+   "keys": [
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12"
+   ]
+  },
+  {
+   "title": "E2 Objektorientierte Modellierung",
+   "keys": [
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18"
+   ]
+  },
+  {
+   "title": "E2 Informatik, Mensch und Gesellschaft",
+   "keys": [
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20",
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22"
+   ]
+  },
+  {
+   "title": "Projekt und Wiederholung",
+   "keys": [
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24",
+    "eu-year-de-medium-11-l25",
+    "eu-year-de-medium-11-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Was ist ein Informatiksystem?",
+    "theory": "Ein Informatiksystem besteht aus Hardware, Software und meist einer Vernetzung. Es verarbeitet Daten nach dem EVA-Prinzip: Eingabe, Verarbeitung, Ausgabe; dazu kommt die Speicherung. Smartphone, Fahrkartenautomat und Navigationsgerät sind Informatiksysteme.",
+    "sample": "Ein Fahrkartenautomat nimmt Ziel und Geld entgegen, berechnet den Preis und gibt Fahrkarte und Wechselgeld aus.",
+    "worked": "Eingabe sind Ziel und Münzen, Verarbeitung ist die Preisberechnung, Ausgabe sind Ticket und Rückgeld. So lässt sich jedes System nach EVA beschreiben.",
+    "exercises": [
+     "Beschreibe ein Smartphone nach dem EVA-Prinzip.",
+     "Unterscheide Hardware und Software an einem Beispiel.",
+     "Nenne drei Informatiksysteme aus deinem Alltag.",
+     "Welche Rolle spielt die Vernetzung bei einer Wetter-App?",
+     "Zeichne ein EVA-Schema für einen Getränkeautomaten."
+    ],
+    "test": [
+     "Wofür steht EVA?",
+     "Was gehört zur Hardware?",
+     "Was gehört zur Software?",
+     "Was ist beim Fahrkartenautomaten die Ausgabe?",
+     "Welcher vierte Bereich ergänzt EVA?"
+    ],
+    "steps": [
+     "Wähle ein Gerät aus dem Alltag.",
+     "Bestimme die Eingaben des Systems.",
+     "Beschreibe die Verarbeitung im Inneren.",
+     "Nenne die Ausgaben und die Speicherung."
+    ],
+    "answers": [
+     "Eingabe, Verarbeitung, Ausgabe",
+     "die Geräte, z. B. Prozessor und Bildschirm",
+     "die Programme",
+     "Fahrkarte und Wechselgeld",
+     "die Speicherung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Zahlensysteme: Dual und Hexadezimal",
+    "theory": "Computer speichern alles mit zwei Zuständen, 0 und 1 (Bit). Im Dualsystem hat jede Stelle den Wert einer Zweierpotenz: 1, 2, 4, 8, 16 … Acht Bit sind ein Byte mit 256 möglichen Werten. Das Hexadezimalsystem mit den Ziffern 0–9 und A–F fasst je vier Bit zu einer Ziffer zusammen.",
+    "sample": "Die Dualzahl 1011 bedeutet 8 + 0 + 2 + 1 = 11.",
+    "worked": "Man addiert die Stellenwerte, an denen eine 1 steht. Umgekehrt teilt man durch 2 und liest die Reste von unten nach oben.",
+    "exercises": [
+     "Wandle 25 in eine Dualzahl um.",
+     "Wandle 110110 in eine Dezimalzahl um.",
+     "Wie viele Werte lassen sich mit 8 Bit darstellen?",
+     "Schreibe 255 hexadezimal.",
+     "Wandle die Hexzahl 2F in eine Dezimalzahl um."
+    ],
+    "test": [
+     "Was ist ein Bit?",
+     "Wie viele Bit hat ein Byte?",
+     "Welchen Dezimalwert hat 1011?",
+     "Welche Ziffer steht im Hexadezimalsystem für 15?",
+     "Wie viele Bit fasst eine Hexziffer zusammen?"
+    ],
+    "steps": [
+     "Schreibe die Stellenwerte 1, 2, 4, 8 auf.",
+     "Setze die Ziffern der Dualzahl darunter.",
+     "Addiere die Stellenwerte mit einer 1.",
+     "Prüfe das Ergebnis durch Rückrechnung."
+    ],
+    "answers": [
+     "die kleinste Informationseinheit mit 0 oder 1",
+     "acht",
+     "11",
+     "F",
+     "vier"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Codierung von Text, Bildern und Tönen",
+    "theory": "Text wird mit Zeichencodes gespeichert: ASCII nutzt 7 Bit für 128 Zeichen, Unicode (z. B. UTF-8) kann alle Schriftzeichen der Welt darstellen. Bilder bestehen aus Pixeln mit Farbwerten (RGB, je 8 Bit). Töne werden abgetastet: Je höher Abtastrate und Bittiefe, desto besser die Qualität und desto größer die Datei.",
+    "sample": "Ein Foto mit 1000 × 1000 Pixeln und 24 Bit Farbtiefe braucht unkomprimiert 3 000 000 Byte, also etwa 3 MB.",
+    "worked": "Pixelzahl mal Byte pro Pixel ergibt die Dateigröße. Komprimierung wie JPEG verkleinert die Datei deutlich.",
+    "exercises": [
+     "Welche Zahl hat der Buchstabe A im ASCII-Code?",
+     "Warum reicht ASCII für Umlaute und Emojis nicht aus?",
+     "Berechne die Größe eines Bildes mit 800 × 600 Pixeln und 24 Bit.",
+     "Was bedeutet RGB(255, 0, 0)?",
+     "Erkläre, warum eine höhere Abtastrate die Datei vergrößert."
+    ],
+    "test": [
+     "Wie viele Zeichen kann 7-Bit-ASCII darstellen?",
+     "Welcher Code stellt alle Schriftzeichen dar?",
+     "Wofür stehen die Buchstaben RGB?",
+     "Wie groß ist das Beispielbild ungefähr?",
+     "Was verkleinert Bilddateien?"
+    ],
+    "steps": [
+     "Bestimme die Art der Daten.",
+     "Wähle die passende Codierung.",
+     "Berechne den Speicherbedarf.",
+     "Bewerte Möglichkeiten der Komprimierung."
+    ],
+    "answers": [
+     "128",
+     "Unicode",
+     "Rot, Grün, Blau",
+     "etwa 3 MB",
+     "Komprimierung, z. B. JPEG"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Aufbau eines Computers: Von-Neumann-Architektur",
+    "theory": "Die Von-Neumann-Architektur besteht aus Rechenwerk, Steuerwerk, Speicher, Ein- und Ausgabeeinheiten, verbunden durch ein Bussystem. Programme und Daten liegen im selben Speicher. Der Prozessor arbeitet Befehle im Zyklus Holen, Dekodieren, Ausführen ab.",
+    "sample": "Für die Rechnung 3 + 4 holt das Steuerwerk den Befehl, das Rechenwerk addiert, das Ergebnis wird im Speicher abgelegt.",
+    "worked": "Jeder Befehl durchläuft denselben Zyklus. Die Taktfrequenz gibt an, wie viele Takte pro Sekunde ablaufen.",
+    "exercises": [
+     "Nenne die Bestandteile der Von-Neumann-Architektur.",
+     "Beschreibe den Befehlszyklus.",
+     "Was verbindet das Bussystem?",
+     "Was bedeutet eine Taktfrequenz von 3 GHz?",
+     "Was ist der Von-Neumann-Flaschenhals?"
+    ],
+    "test": [
+     "Welche Einheit rechnet?",
+     "Welche Einheit steuert den Ablauf?",
+     "Wo liegen Programme und Daten?",
+     "Wie heißen die drei Schritte des Befehlszyklus?",
+     "Was verbindet die Komponenten?"
+    ],
+    "steps": [
+     "Nenne die Komponenten.",
+     "Erkläre ihre Aufgaben.",
+     "Verfolge einen Befehl im Zyklus.",
+     "Beurteile Grenzen der Architektur."
+    ],
+    "answers": [
+     "das Rechenwerk",
+     "das Steuerwerk",
+     "im selben Speicher",
+     "Holen, Dekodieren, Ausführen",
+     "das Bussystem"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Algorithmen und ihre Eigenschaften",
+    "theory": "Ein Algorithmus ist eine eindeutige, endliche Handlungsvorschrift zur Lösung eines Problems. Wichtige Eigenschaften sind Eindeutigkeit, Endlichkeit, Ausführbarkeit und Allgemeinheit. Algorithmen lassen sich umgangssprachlich, als Struktogramm, als Programmablaufplan oder als Programm darstellen.",
+    "sample": "Ein Kochrezept ist fast ein Algorithmus, aber „eine Prise Salz“ ist nicht eindeutig.",
+    "worked": "Für einen Computer muss jeder Schritt genau festgelegt sein. Ungenaue Anweisungen kann eine Maschine nicht ausführen.",
+    "exercises": [
+     "Nenne vier Eigenschaften eines Algorithmus.",
+     "Prüfe, ob eine Wegbeschreibung ein Algorithmus ist.",
+     "Formuliere einen Algorithmus zum Zähneputzen.",
+     "Stelle einen Algorithmus als Struktogramm dar.",
+     "Warum ist ein Kochrezept nicht ganz eindeutig?"
+    ],
+    "test": [
+     "Was ist ein Algorithmus?",
+     "Was bedeutet Endlichkeit?",
+     "Welche Zutat im Rezept ist nicht eindeutig?",
+     "Nenne eine Darstellungsform für Algorithmen.",
+     "Was bedeutet Allgemeinheit?"
+    ],
+    "steps": [
+     "Beschreibe das Problem genau.",
+     "Zerlege die Lösung in Einzelschritte.",
+     "Prüfe jeden Schritt auf Eindeutigkeit.",
+     "Stelle den Algorithmus grafisch dar."
+    ],
+    "answers": [
+     "eine eindeutige, endliche Handlungsvorschrift",
+     "er endet nach endlich vielen Schritten",
+     "eine Prise Salz",
+     "das Struktogramm",
+     "er löst eine ganze Klasse von Problemen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Variablen, Datentypen und Zuweisung",
+    "theory": "Eine Variable ist ein benannter Speicherplatz für einen Wert. In Python wird mit dem Gleichheitszeichen zugewiesen: x = 5. Wichtige Datentypen sind int (ganze Zahl), float (Kommazahl), str (Text) und bool (Wahrheitswert). Der Datentyp bestimmt, welche Operationen möglich sind.",
+    "sample": "alter = 16; alter = alter + 1 ergibt danach den Wert 17.",
+    "worked": "Die rechte Seite wird zuerst berechnet, dann in die Variable geschrieben. Das Gleichheitszeichen ist also kein mathematisches Gleichsetzen.",
+    "exercises": [
+     "Welcher Datentyp passt zu 3.14?",
+     "Was gibt print(\"3\" + \"4\") aus?",
+     "Was gibt print(3 + 4) aus?",
+     "Tausche die Werte zweier Variablen a und b.",
+     "Erkläre, warum x = x + 1 sinnvoll ist."
+    ],
+    "test": [
+     "Was ist eine Variable?",
+     "Welcher Datentyp speichert Text?",
+     "Welcher Wert steht nach der Erhöhung in alter?",
+     "Welcher Datentyp hat nur True und False?",
+     "Was wird bei einer Zuweisung zuerst ausgewertet?"
+    ],
+    "steps": [
+     "Wähle einen sprechenden Variablennamen.",
+     "Bestimme den passenden Datentyp.",
+     "Weise den Startwert zu.",
+     "Verändere den Wert und gib ihn aus."
+    ],
+    "answers": [
+     "ein benannter Speicherplatz",
+     "str",
+     "17",
+     "bool",
+     "die rechte Seite"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Verzweigungen: if, elif, else",
+    "theory": "Mit einer Verzweigung trifft ein Programm Entscheidungen. In Python prüft if eine Bedingung; elif prüft weitere Fälle; else behandelt alle übrigen. Bedingungen nutzen Vergleichsoperatoren (==, !=, <, >, <=, >=) und logische Operatoren (and, or, not). Die Einrückung legt fest, was zum Block gehört.",
+    "sample": "if note <= 4: print(\"bestanden\") else: print(\"nicht bestanden\")",
+    "worked": "Je nach Wert der Variablen note wird genau einer der beiden Blöcke ausgeführt.",
+    "exercises": [
+     "Schreibe ein Programm, das prüft, ob eine Zahl gerade ist.",
+     "Ordne einer Punktzahl eine Note zu.",
+     "Was ist der Unterschied zwischen = und ==?",
+     "Verknüpfe zwei Bedingungen mit and.",
+     "Prüfe, ob ein Jahr ein Schaltjahr ist."
+    ],
+    "test": [
+     "Welches Schlüsselwort behandelt alle übrigen Fälle?",
+     "Was prüft der Operator !=?",
+     "Was legt in Python die Einrückung fest?",
+     "Wie viele Blöcke werden im Beispiel ausgeführt?",
+     "Welcher Operator verneint eine Bedingung?"
+    ],
+    "steps": [
+     "Formuliere die Bedingung.",
+     "Lege die Fälle fest.",
+     "Schreibe if, elif und else.",
+     "Teste jeden Fall mit Beispielwerten."
+    ],
+    "answers": [
+     "else",
+     "Ungleichheit",
+     "die Zugehörigkeit zum Block",
+     "genau einer",
+     "not"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Schleifen: while und for",
+    "theory": "Schleifen wiederholen Anweisungen. Die while-Schleife läuft, solange eine Bedingung wahr ist; die for-Schleife durchläuft eine Folge, z. B. for i in range(5). Wichtig ist, dass while-Schleifen eine Abbruchbedingung erreichen, sonst entsteht eine Endlosschleife.",
+    "sample": "summe = 0; for i in range(1, 11): summe = summe + i ergibt 55.",
+    "worked": "Die Schleife addiert nacheinander 1 bis 10. range(1, 11) endet vor der 11.",
+    "exercises": [
+     "Gib mit einer Schleife die Zahlen von 1 bis 20 aus.",
+     "Berechne die Summe der geraden Zahlen bis 100.",
+     "Schreibe ein Zahlenratespiel mit while.",
+     "Welche Zahlen erzeugt range(2, 10, 2)?",
+     "Wie entsteht eine Endlosschleife?"
+    ],
+    "test": [
+     "Wann läuft eine while-Schleife?",
+     "Welche Summe berechnet das Beispiel?",
+     "Wo endet range(1, 11)?",
+     "Was durchläuft eine for-Schleife?",
+     "Was fehlt bei einer Endlosschleife?"
+    ],
+    "steps": [
+     "Bestimme, was wiederholt wird.",
+     "Wähle for oder while.",
+     "Lege Start und Ende fest.",
+     "Prüfe die Abbruchbedingung."
+    ],
+    "answers": [
+     "solange die Bedingung wahr ist",
+     "55",
+     "vor der 11",
+     "eine Folge von Werten",
+     "eine erreichbare Abbruchbedingung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Funktionen mit Parametern und Rückgabe",
+    "theory": "Funktionen fassen Anweisungen unter einem Namen zusammen und machen Programme übersichtlich und wiederverwendbar. In Python definiert man sie mit def, übergibt Parameter und gibt mit return ein Ergebnis zurück. Lokale Variablen gelten nur innerhalb der Funktion.",
+    "sample": "def flaeche(a, b): return a * b; flaeche(3, 4) liefert 12.",
+    "worked": "Die Werte 3 und 4 werden an die Parameter a und b übergeben. return liefert das Ergebnis an die aufrufende Stelle.",
+    "exercises": [
+     "Schreibe eine Funktion, die das Maximum zweier Zahlen liefert.",
+     "Unterscheide print und return.",
+     "Was ist eine lokale Variable?",
+     "Schreibe eine Funktion für den BMI.",
+     "Warum machen Funktionen Programme übersichtlicher?"
+    ],
+    "test": [
+     "Mit welchem Schlüsselwort definiert man eine Funktion?",
+     "Was liefert flaeche(3, 4)?",
+     "Was macht return?",
+     "Wo gilt eine lokale Variable?",
+     "Was übergibt man einer Funktion?"
+    ],
+    "steps": [
+     "Lege Name und Parameter fest.",
+     "Schreibe den Funktionsrumpf.",
+     "Gib das Ergebnis mit return zurück.",
+     "Rufe die Funktion mit Testwerten auf."
+    ],
+    "answers": [
+     "def",
+     "12",
+     "es gibt das Ergebnis zurück",
+     "nur innerhalb der Funktion",
+     "Parameter"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Listen und Arrays",
+    "theory": "Eine Liste speichert mehrere Werte unter einem Namen. Der Zugriff erfolgt über einen Index, der bei 0 beginnt: noten[0] ist das erste Element. Mit append fügt man Elemente an, len liefert die Länge. Listen werden oft mit for-Schleifen durchlaufen.",
+    "sample": "noten = [2, 1, 3]; durchschnitt = sum(noten) / len(noten) ergibt 2.0.",
+    "worked": "sum addiert alle Elemente, len zählt sie. So lässt sich der Mittelwert berechnen.",
+    "exercises": [
+     "Erstelle eine Liste mit fünf Städten.",
+     "Gib das letzte Element einer Liste aus.",
+     "Bestimme das Maximum einer Liste ohne max().",
+     "Zähle, wie oft eine Zahl in einer Liste vorkommt.",
+     "Kehre eine Liste mit einer Schleife um."
+    ],
+    "test": [
+     "Mit welchem Index beginnt eine Liste?",
+     "Was liefert len?",
+     "Wie fügt man ein Element an?",
+     "Welchen Durchschnitt ergibt das Beispiel?",
+     "Womit durchläuft man Listen häufig?"
+    ],
+    "steps": [
+     "Zuerst: Lege die Liste an.",
+     "Greife über den Index zu.",
+     "Durchlaufe die Liste mit einer Schleife.",
+     "Verarbeite jedes Element."
+    ],
+    "answers": [
+     "0",
+     "die Länge",
+     "mit append",
+     "2.0",
+     "mit einer for-Schleife"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Fehlersuche und Testen",
+    "theory": "Man unterscheidet Syntaxfehler (Regeln der Sprache verletzt), Laufzeitfehler (z. B. Division durch null) und logische Fehler (Programm läuft, liefert aber falsche Ergebnisse). Systematisches Testen mit Normal-, Grenz- und Fehlerfällen hilft, Fehler zu finden. Ein Debugger führt das Programm schrittweise aus.",
+    "sample": "Ein Programm berechnet den Durchschnitt einer leeren Liste und stürzt mit ZeroDivisionError ab.",
+    "worked": "Das ist ein Laufzeitfehler. Ein Test mit dem Grenzfall leere Liste hätte ihn vorher gezeigt.",
+    "exercises": [
+     "Unterscheide die drei Fehlerarten.",
+     "Finde den Fehler in einem gegebenen Programm.",
+     "Lege Testfälle für eine Notenfunktion fest.",
+     "Was ist ein Grenzfall?",
+     "Nutze einen Debugger, um eine Schleife zu verfolgen."
+    ],
+    "test": [
+     "Was ist ein Syntaxfehler?",
+     "Welche Fehlerart liefert falsche Ergebnisse ohne Absturz?",
+     "Welcher Fehler tritt im Beispiel auf?",
+     "Was macht ein Debugger?",
+     "Welcher Testfall fehlte im Beispiel?"
+    ],
+    "steps": [
+     "Lies die Fehlermeldung genau.",
+     "Bestimme die Fehlerart.",
+     "Teste mit Grenzfällen.",
+     "Korrigiere und teste erneut."
+    ],
+    "answers": [
+     "ein Verstoß gegen die Regeln der Sprache",
+     "ein logischer Fehler",
+     "ein Laufzeitfehler",
+     "er führt das Programm schrittweise aus",
+     "die leere Liste"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Struktogramme und Programmablaufpläne",
+    "theory": "Struktogramme (Nassi-Shneiderman-Diagramme) stellen Algorithmen mit Blöcken für Anweisung, Verzweigung und Schleife dar. Programmablaufpläne nutzen Symbole wie Rechteck für Anweisungen, Raute für Entscheidungen und Pfeile für den Ablauf. Beide helfen, einen Algorithmus vor dem Programmieren zu planen.",
+    "sample": "Ein Struktogramm für die Notenberechnung enthält einen Verzweigungsblock mit den Fällen bestanden und nicht bestanden.",
+    "worked": "Das Diagramm zeigt die Struktur unabhängig von der Programmiersprache.",
+    "exercises": [
+     "Zeichne ein Struktogramm für die Summe von 1 bis n.",
+     "Übersetze ein Struktogramm in Python.",
+     "Welches PAP-Symbol steht für eine Entscheidung?",
+     "Stelle eine Schleife im Struktogramm dar.",
+     "Vergleiche Struktogramm und Programmablaufplan."
+    ],
+    "test": [
+     "Wie heißt das Struktogramm noch?",
+     "Welches Symbol steht im PAP für eine Anweisung?",
+     "Was zeigt ein Pfeil im PAP?",
+     "Wofür nutzt man Diagramme vor dem Programmieren?",
+     "Was zeigt das Beispiel-Struktogramm?"
+    ],
+    "steps": [
+     "Zerlege den Algorithmus.",
+     "Wähle die passenden Blöcke.",
+     "Zeichne das Diagramm.",
+     "Übersetze es in Code."
+    ],
+    "answers": [
+     "Nassi-Shneiderman-Diagramm",
+     "das Rechteck",
+     "den Ablauf",
+     "zur Planung",
+     "eine Verzweigung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Objekte, Attribute und Methoden",
+    "theory": "In der objektorientierten Sichtweise besteht die Welt aus Objekten. Jedes Objekt hat Attribute (Eigenschaften mit Werten) und Methoden (Fähigkeiten). Gleichartige Objekte werden durch eine Klasse beschrieben, die wie ein Bauplan wirkt.",
+    "sample": "Ein Objekt meinAuto hat die Attribute farbe = \"rot\" und tank = 40 sowie die Methode fahren(km).",
+    "worked": "Die Klasse Auto legt fest, welche Attribute und Methoden alle Autos haben. meinAuto ist ein konkretes Exemplar.",
+    "exercises": [
+     "Beschreibe ein Smartphone mit Attributen und Methoden.",
+     "Unterscheide Klasse und Objekt.",
+     "Finde Objekte in einem Schulverwaltungssystem.",
+     "Welche Methoden hat ein Bankkonto?",
+     "Erstelle eine Objektkarte für einen Schüler."
+    ],
+    "test": [
+     "Was beschreibt ein Attribut?",
+     "Was ist eine Methode?",
+     "Was ist eine Klasse?",
+     "Welche Farbe hat meinAuto?",
+     "Wie nennt man ein konkretes Objekt einer Klasse?"
+    ],
+    "steps": [
+     "Finde die Objekte im Problem.",
+     "Bestimme ihre Attribute.",
+     "Bestimme ihre Methoden.",
+     "Fasse Gleichartiges zu Klassen zusammen."
+    ],
+    "answers": [
+     "eine Eigenschaft eines Objekts",
+     "eine Fähigkeit eines Objekts",
+     "ein Bauplan für Objekte",
+     "rot",
+     "Instanz oder Exemplar"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Klassendiagramme in UML",
+    "theory": "Die Unified Modeling Language (UML) stellt Klassen als Rechteck mit drei Teilen dar: Name, Attribute, Methoden. Sichtbarkeiten werden mit + (öffentlich) und - (privat) markiert. Beziehungen zwischen Klassen zeigen Linien mit Pfeilen und Kardinalitäten.",
+    "sample": "Klasse Konto: - kontostand: float; + einzahlen(betrag), + auszahlen(betrag).",
+    "worked": "Der Kontostand ist privat und kann nur über Methoden verändert werden. Das schützt vor falschen Werten.",
+    "exercises": [
+     "Zeichne ein Klassendiagramm für ein Buch.",
+     "Was bedeuten + und - im Diagramm?",
+     "Modelliere eine Klasse Schüler mit drei Attributen.",
+     "Warum ist kontostand privat?",
+     "Zeichne eine Beziehung zwischen Kunde und Konto."
+    ],
+    "test": [
+     "Wofür steht UML?",
+     "Wie viele Teile hat ein Klassenrechteck?",
+     "Was bedeutet das Minuszeichen?",
+     "Wie verändert man den Kontostand?",
+     "Was zeigen Kardinalitäten?"
+    ],
+    "steps": [
+     "Zuerst: Benenne die Klasse.",
+     "Trage Attribute mit Datentypen ein.",
+     "Danach: Trage Methoden ein.",
+     "Lege Sichtbarkeiten fest."
+    ],
+    "answers": [
+     "Unified Modeling Language",
+     "drei",
+     "privat",
+     "über Methoden",
+     "wie viele Objekte beteiligt sind"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Klassen in Python implementieren",
+    "theory": "In Python definiert man eine Klasse mit class. Der Konstruktor __init__ legt beim Erzeugen die Attribute fest; self bezeichnet das jeweilige Objekt. Methoden sind Funktionen innerhalb der Klasse. Ein Objekt wird durch Aufruf des Klassennamens erzeugt.",
+    "sample": "class Konto: def __init__(self, inhaber): self.inhaber = inhaber; self.stand = 0",
+    "worked": "k = Konto(\"Lena\") erzeugt ein Konto mit Stand 0. Mit Methoden wie einzahlen verändert man den Stand.",
+    "exercises": [
+     "Implementiere die Klasse Konto mit einzahlen und auszahlen.",
+     "Was bedeutet self?",
+     "Erzeuge zwei Objekte derselben Klasse.",
+     "Verhindere negative Kontostände in auszahlen.",
+     "Schreibe eine Methode __str__ für die Ausgabe."
+    ],
+    "test": [
+     "Mit welchem Schlüsselwort beginnt eine Klasse?",
+     "Wie heißt der Konstruktor in Python?",
+     "Wofür steht self?",
+     "Welchen Startwert hat stand im Beispiel?",
+     "Wie erzeugt man ein Objekt?"
+    ],
+    "steps": [
+     "Übertrage das Klassendiagramm.",
+     "Schreibe den Konstruktor.",
+     "Implementiere die Methoden.",
+     "Teste mit erzeugten Objekten."
+    ],
+    "answers": [
+     "class",
+     "__init__",
+     "das jeweilige Objekt",
+     "0",
+     "durch Aufruf des Klassennamens"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Datenkapselung und Geheimnisprinzip",
+    "theory": "Datenkapselung bedeutet, dass Attribute nicht direkt von außen verändert werden, sondern nur über Methoden (Getter und Setter). So kann die Klasse prüfen, ob Werte gültig sind. Das Geheimnisprinzip verbirgt die innere Umsetzung; andere Programmteile nutzen nur die Schnittstelle.",
+    "sample": "Ein Setter setze_alter(wert) lehnt negative Werte ab.",
+    "worked": "Ohne Kapselung könnte jemand alter = -5 setzen. Mit Setter bleibt das Objekt in einem gültigen Zustand.",
+    "exercises": [
+     "Erkläre den Begriff Datenkapselung.",
+     "Schreibe Getter und Setter für ein Attribut.",
+     "Welche Vorteile hat das Geheimnisprinzip?",
+     "Wie kennzeichnet man private Attribute in Python?",
+     "Finde eine Klasse, in der Kapselung wichtig ist."
+    ],
+    "test": [
+     "Wie verändert man gekapselte Attribute?",
+     "Was lehnt der Beispiel-Setter ab?",
+     "Was verbirgt das Geheimnisprinzip?",
+     "Was nutzen andere Programmteile?",
+     "Was ist ein Getter?"
+    ],
+    "steps": [
+     "Mache Attribute privat.",
+     "Schreibe Zugriffsmethoden.",
+     "Baue Prüfungen in Setter ein.",
+     "Teste mit ungültigen Werten."
+    ],
+    "answers": [
+     "über Methoden",
+     "negative Werte",
+     "die innere Umsetzung",
+     "die Schnittstelle",
+     "eine Methode zum Lesen eines Attributs"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Beziehungen zwischen Klassen",
+    "theory": "Klassen können in Beziehung stehen. Bei einer Assoziation kennt ein Objekt ein anderes, z. B. ein Kunde sein Konto. Bei der Aggregation besteht ein Ganzes aus Teilen. Kardinalitäten wie 1 oder 0..* geben an, wie viele Objekte beteiligt sind.",
+    "sample": "Eine Schulklasse hat 0..* Schüler, jeder Schüler gehört zu genau einer Klasse.",
+    "worked": "In Python speichert die Schulklasse eine Liste von Schülerobjekten. So wird die Beziehung umgesetzt.",
+    "exercises": [
+     "Modelliere die Beziehung zwischen Bibliothek und Buch.",
+     "Was bedeutet die Kardinalität 0..*?",
+     "Setze eine Assoziation in Python um.",
+     "Unterscheide Assoziation und Aggregation.",
+     "Zeichne ein Diagramm mit drei Klassen."
+    ],
+    "test": [
+     "Was ist eine Assoziation?",
+     "Wie viele Schüler kann eine Klasse im Beispiel haben?",
+     "Wie wird die Beziehung in Python umgesetzt?",
+     "Was ist eine Aggregation?",
+     "Zu wie vielen Klassen gehört ein Schüler?"
+    ],
+    "steps": [
+     "Finde die beteiligten Klassen.",
+     "Bestimme die Art der Beziehung.",
+     "Lege Kardinalitäten fest.",
+     "Setze sie im Code um."
+    ],
+    "answers": [
+     "ein Objekt kennt ein anderes",
+     "beliebig viele",
+     "mit einer Liste von Objekten",
+     "ein Ganzes besteht aus Teilen",
+     "genau einer"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Vererbung",
+    "theory": "Bei der Vererbung übernimmt eine Unterklasse Attribute und Methoden einer Oberklasse und kann sie ergänzen oder überschreiben. So vermeidet man doppelten Code. In UML zeigt ein Pfeil mit hohler Spitze von der Unterklasse zur Oberklasse.",
+    "sample": "Die Klassen Girokonto und Sparkonto erben von Konto; Sparkonto ergänzt zinsen_gutschreiben().",
+    "worked": "Gemeinsames steht einmal in Konto, Besonderes in den Unterklassen. Das macht das Modell übersichtlich.",
+    "exercises": [
+     "Modelliere Fahrzeug, Auto und Fahrrad mit Vererbung.",
+     "Was bedeutet Überschreiben einer Methode?",
+     "Implementiere eine Unterklasse in Python.",
+     "Wann ist Vererbung nicht sinnvoll?",
+     "Zeichne den UML-Vererbungspfeil."
+    ],
+    "test": [
+     "Was übernimmt eine Unterklasse?",
+     "Welche Methode ergänzt Sparkonto?",
+     "Was vermeidet Vererbung?",
+     "Wie sieht der UML-Pfeil aus?",
+     "Von welcher Klasse erben die Kontoarten?"
+    ],
+    "steps": [
+     "Finde Gemeinsamkeiten.",
+     "Lege die Oberklasse an.",
+     "Leite Unterklassen ab.",
+     "Ergänze oder überschreibe Methoden."
+    ],
+    "answers": [
+     "Attribute und Methoden der Oberklasse",
+     "zinsen_gutschreiben()",
+     "doppelten Code",
+     "mit hohler Spitze",
+     "Konto"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Datenschutz und informationelle Selbstbestimmung",
+    "theory": "Das Recht auf informationelle Selbstbestimmung erlaubt jedem, grundsätzlich selbst über die Verwendung seiner Daten zu entscheiden. Die Datenschutz-Grundverordnung (DSGVO) regelt seit 2018 in der EU, wann personenbezogene Daten verarbeitet werden dürfen, und gibt Rechte wie Auskunft und Löschung.",
+    "sample": "Eine App will Zugriff auf Kontakte, obwohl sie nur eine Taschenlampe ist.",
+    "worked": "Nach dem Prinzip der Datensparsamkeit darf nur erhoben werden, was nötig ist. Hier ist der Zugriff nicht gerechtfertigt.",
+    "exercises": [
+     "Was sind personenbezogene Daten?",
+     "Nenne drei Rechte aus der DSGVO.",
+     "Erkläre das Prinzip der Datensparsamkeit.",
+     "Prüfe die Berechtigungen einer App.",
+     "Diskutiere: Ich habe doch nichts zu verbergen."
+    ],
+    "test": [
+     "Seit wann gilt die DSGVO?",
+     "Was bedeutet Datensparsamkeit?",
+     "Welche App will im Beispiel Kontakte?",
+     "Was erlaubt die informationelle Selbstbestimmung?",
+     "Nenne ein Recht aus der DSGVO."
+    ],
+    "steps": [
+     "Erkenne personenbezogene Daten.",
+     "Prüfe den Zweck der Verarbeitung.",
+     "Wende die DSGVO-Grundsätze an.",
+     "Beurteile den Umgang mit Daten."
+    ],
+    "answers": [
+     "seit 2018",
+     "nur nötige Daten erheben",
+     "eine Taschenlampen-App",
+     "selbst über die eigenen Daten zu entscheiden",
+     "das Recht auf Löschung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Urheberrecht und Lizenzen",
+    "theory": "Das Urheberrecht schützt Werke wie Texte, Bilder, Musik und Software. Wer fremde Werke nutzt, braucht eine Erlaubnis oder eine Lizenz. Creative-Commons-Lizenzen und Open-Source-Lizenzen erlauben Nutzung unter Bedingungen, z. B. Namensnennung.",
+    "sample": "Ein Bild mit der Lizenz CC BY darf verwendet werden, wenn der Urheber genannt wird.",
+    "worked": "Die Lizenz legt Bedingungen fest. Ohne Namensnennung wäre die Nutzung ein Verstoß.",
+    "exercises": [
+     "Was schützt das Urheberrecht?",
+     "Erkläre die Lizenz CC BY-SA.",
+     "Was ist Open-Source-Software?",
+     "Finde ein frei nutzbares Bild für ein Referat.",
+     "Diskutiere Vor- und Nachteile offener Lizenzen."
+    ],
+    "test": [
+     "Was verlangt CC BY?",
+     "Was ist eine Lizenz?",
+     "Nenne ein Beispiel für Open-Source-Software.",
+     "Wann ist die Nutzung des Beispielbilds erlaubt?",
+     "Was braucht man zur Nutzung fremder Werke?"
+    ],
+    "steps": [
+     "Prüfe, ob ein Werk geschützt ist.",
+     "Danach: Suche die Lizenz.",
+     "Halte die Bedingungen ein.",
+     "Nenne die Quelle korrekt."
+    ],
+    "answers": [
+     "Namensnennung",
+     "eine Nutzungserlaubnis",
+     "Linux",
+     "bei Nennung des Urhebers",
+     "eine Erlaubnis oder Lizenz"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Algorithmen in der Gesellschaft",
+    "theory": "Algorithmen entscheiden mit, welche Nachrichten wir sehen, welche Kredite vergeben werden oder welche Bewerbungen in die engere Wahl kommen. Sie können Vorurteile aus Trainingsdaten übernehmen (Bias). Transparenz, Kontrolle und Verantwortung sind daher wichtige Forderungen, etwa im EU AI Act.",
+    "sample": "Ein Empfehlungsalgorithmus zeigt immer ähnliche Videos, sodass eine Filterblase entsteht.",
+    "worked": "Der Algorithmus optimiert die Verweildauer, nicht die Vielfalt. Nutzer sehen dadurch einseitige Inhalte.",
+    "exercises": [
+     "Erkläre den Begriff Filterblase.",
+     "Wie können Algorithmen diskriminieren?",
+     "Was regelt der EU AI Act?",
+     "Analysiere einen Empfehlungsalgorithmus.",
+     "Diskutiere Verantwortung für algorithmische Entscheidungen."
+    ],
+    "test": [
+     "Was ist Bias?",
+     "Was optimiert der Beispielalgorithmus?",
+     "Welches EU-Gesetz regelt KI?",
+     "Was entsteht durch einseitige Empfehlungen?",
+     "Was fordert man für Algorithmen?"
+    ],
+    "steps": [
+     "Beschreibe den Einsatz.",
+     "Analysiere die Ziele.",
+     "Danach: Erkenne Risiken.",
+     "Beurteile Regeln und Verantwortung."
+    ],
+    "answers": [
+     "Verzerrung durch einseitige Daten",
+     "die Verweildauer",
+     "der AI Act",
+     "eine Filterblase",
+     "Transparenz und Kontrolle"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "IT-Sicherheit im Alltag",
+    "theory": "IT-Sicherheit schützt Vertraulichkeit, Integrität und Verfügbarkeit von Daten. Gefahren sind Phishing, Schadsoftware und schwache Passwörter. Schutz bieten lange Passphrasen, Passwortmanager, Zwei-Faktor-Authentifizierung und Updates.",
+    "sample": "Eine E-Mail fordert auf, über einen Link das Bankkonto zu bestätigen.",
+    "worked": "Das ist typisches Phishing. Banken fragen nie per E-Mail nach Zugangsdaten.",
+    "exercises": [
+     "Nenne die drei Schutzziele der IT-Sicherheit.",
+     "Erkenne Merkmale einer Phishing-Mail.",
+     "Was macht ein gutes Passwort aus?",
+     "Erkläre die Zwei-Faktor-Authentifizierung.",
+     "Warum sind Updates wichtig?"
+    ],
+    "test": [
+     "Was bedeutet Integrität?",
+     "Was ist Phishing?",
+     "Was ist eine Passphrase?",
+     "Worum geht es in der Beispiel-Mail?",
+     "Was fragen Banken nie per E-Mail?"
+    ],
+    "steps": [
+     "Erkenne die Bedrohung.",
+     "Bestimme das gefährdete Schutzziel.",
+     "Wähle Schutzmaßnahmen.",
+     "Wende sie im Alltag an."
+    ],
+    "answers": [
+     "Unverfälschtheit der Daten",
+     "Abfischen von Zugangsdaten",
+     "ein langes Passwort aus mehreren Wörtern",
+     "Phishing",
+     "nach Zugangsdaten"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Softwareprojekt: Planung",
+    "theory": "Größere Programme entstehen in Projekten. Zuerst wird ein Pflichtenheft mit Anforderungen erstellt, dann werden Klassen modelliert und Aufgaben verteilt. Versionsverwaltung wie Git hilft im Team. Meilensteine gliedern die Arbeit.",
+    "sample": "Ein Team plant eine Vokabeltrainer-App mit den Klassen Vokabel, Lektion und Trainer.",
+    "worked": "Das Pflichtenheft legt fest, was die App können muss. Das Klassendiagramm zeigt den Aufbau.",
+    "exercises": [
+     "Erstelle ein Pflichtenheft für einen Vokabeltrainer.",
+     "Verteile Aufgaben in einem Team von drei Personen.",
+     "Lege Meilensteine fest.",
+     "Erkläre den Nutzen von Git.",
+     "Modelliere die Klassen der App."
+    ],
+    "test": [
+     "Was steht in einem Pflichtenheft?",
+     "Welche Klassen hat die Beispiel-App?",
+     "Wofür nutzt man Git?",
+     "Was sind Meilensteine?",
+     "Was zeigt das Klassendiagramm?"
+    ],
+    "steps": [
+     "Sammle Anforderungen.",
+     "Modelliere die Klassen.",
+     "Verteile die Aufgaben.",
+     "Zum Schluss: Plane Meilensteine."
+    ],
+    "answers": [
+     "die Anforderungen",
+     "Vokabel, Lektion und Trainer",
+     "zur Versionsverwaltung",
+     "Zwischenziele",
+     "den Aufbau der App"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Softwareprojekt: Umsetzung und Präsentation",
+    "theory": "Bei der Umsetzung wird schrittweise programmiert und getestet. Dokumentation durch Kommentare und eine Beschreibung macht den Code verständlich. Am Ende wird das Produkt präsentiert und reflektiert: Was hat funktioniert, was würde man anders machen?",
+    "sample": "Das Team testet den Vokabeltrainer mit Mitschülern und verbessert die Abfrage.",
+    "worked": "Rückmeldungen echter Nutzer zeigen Schwächen, die das Team selbst nicht bemerkt hat.",
+    "exercises": [
+     "Kommentiere eine eigene Funktion sinnvoll.",
+     "Führe einen Nutzertest durch.",
+     "Erstelle eine kurze Projektdokumentation.",
+     "Präsentiere dein Projekt in fünf Minuten.",
+     "Reflektiere die Teamarbeit."
+    ],
+    "test": [
+     "Wozu dienen Kommentare?",
+     "Wer testet im Beispiel den Vokabeltrainer?",
+     "Was wird nach dem Test verbessert?",
+     "Was gehört zur Reflexion?",
+     "Was zeigen Rückmeldungen echter Nutzer?"
+    ],
+    "steps": [
+     "Programmiere in kleinen Schritten.",
+     "Teste jede Funktion.",
+     "Dokumentiere den Code.",
+     "Präsentiere und reflektiere."
+    ],
+    "answers": [
+     "zur Erklärung des Codes",
+     "Mitschüler",
+     "die Abfrage",
+     "was funktioniert hat und was nicht",
+     "Schwächen des Produkts"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l25": {
+   "de": {
+    "title": "Wiederholung: Algorithmen und Programmierung",
+    "theory": "Zentrale Bausteine sind Variablen, Verzweigungen, Schleifen, Funktionen und Listen. Mit ihnen lassen sich die meisten Probleme lösen. Vor dem Programmieren plant man mit Struktogrammen, danach testet man mit Grenzfällen.",
+    "sample": "Aufgabe: Ermittle die beste Note einer Liste.",
+    "worked": "Man startet mit dem ersten Element als Bestwert, durchläuft die Liste und ersetzt den Bestwert, wenn ein besseres Element kommt.",
+    "exercises": [
+     "Finde die schlechteste Note einer Liste.",
+     "Schreibe eine Funktion, die Vokale in einem Wort zählt.",
+     "Prüfe, ob ein Wort ein Palindrom ist.",
+     "Zeichne ein Struktogramm für die Bestwertsuche.",
+     "Teste deine Lösungen mit Grenzfällen."
+    ],
+    "test": [
+     "Welche Bausteine sind zentral?",
+     "Womit startet die Bestwertsuche?",
+     "Wann wird der Bestwert ersetzt?",
+     "Was plant man vor dem Programmieren?",
+     "Womit testet man danach?"
+    ],
+    "steps": [
+     "Lies die Aufgabe genau.",
+     "Plane mit einem Struktogramm.",
+     "Programmiere die Lösung.",
+     "Teste mit Grenzfällen."
+    ],
+    "answers": [
+     "Variablen, Verzweigungen, Schleifen, Funktionen, Listen",
+     "mit dem ersten Element",
+     "wenn ein besseres Element kommt",
+     "den Algorithmus",
+     "mit Grenzfällen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l26": {
+   "de": {
+    "title": "Wiederholung: Objektorientierung",
+    "theory": "Objektorientierte Modellierung beginnt mit dem Finden von Objekten und Klassen. Klassendiagramme zeigen Attribute, Methoden, Sichtbarkeiten und Beziehungen. In Python setzt man Klassen mit Konstruktor, Methoden und Kapselung um.",
+    "sample": "Aufgabe: Modelliere eine Bibliothek mit Büchern und Ausleihen.",
+    "worked": "Klassen sind Buch, Leser und Ausleihe. Eine Ausleihe verbindet genau ein Buch mit genau einem Leser.",
+    "exercises": [
+     "Zeichne das Klassendiagramm der Bibliothek.",
+     "Implementiere die Klasse Buch.",
+     "Ergänze eine Methode ausleihen.",
+     "Begründe die Kardinalitäten.",
+     "Erweitere das Modell um E-Books mit Vererbung."
+    ],
+    "test": [
+     "Welche Klassen hat die Bibliothek?",
+     "Was verbindet eine Ausleihe?",
+     "Womit beginnt die Modellierung?",
+     "Was zeigen Klassendiagramme?",
+     "Wie setzt man Klassen in Python um?"
+    ],
+    "steps": [
+     "Finde Objekte im Text.",
+     "Danach: Bilde Klassen.",
+     "Zeichne Beziehungen ein.",
+     "Implementiere und teste."
+    ],
+    "answers": [
+     "Buch, Leser und Ausleihe",
+     "ein Buch mit einem Leser",
+     "mit dem Finden von Objekten",
+     "Attribute, Methoden und Beziehungen",
+     "mit Konstruktor und Methoden"
+    ]
+   }
+  }
+ }
+}

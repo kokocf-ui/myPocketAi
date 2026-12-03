@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "4a6bded9439108cbadab1dadbd4b7655f92c57f4450bba293e090538ba166b9b",
+ "source": "https://www.education.gouv.fr/bo/19/Special8/MENE1921252A.htm",
+ "sourceTitle": "Programme d’enseignement de spécialité de sciences de la vie et de la Terre de terminale générale, arrêté du 19-7-2019 (BO spécial n° 8 du 25 juillet 2019, NOR MENE1921252A) : génétique et évolution ; à la recherche du passé géologique de notre planète ; les climats de la Terre ; de la plante sauvage à la plante domestiquée ; comportements, mouvement et système nerveux ; produire le mouvement ; comportements et stress",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · SVT · Terminale",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Génétique et évolution",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06"
+   ]
+  },
+  {
+   "title": "Passé géologique et climats",
+   "keys": [
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08",
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12"
+   ]
+  },
+  {
+   "title": "De la plante sauvage à la plante domestiquée",
+   "keys": [
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14",
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18"
+   ]
+  },
+  {
+   "title": "Corps humain : mouvement et stress",
+   "keys": [
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "La méiose et le brassage génétique",
+    "theory": "La méiose est une succession de deux divisions qui produit, à partir d’une cellule diploïde (2n), quatre cellules haploïdes (n). Elle est précédée d’une réplication. Le brassage interchromosomique résulte de la séparation aléatoire des chromosomes homologues en anaphase I ; le brassage intrachromosomique résulte des crossing-over entre chromatides homologues en prophase I.",
+    "sample": "Chez l’humain (n = 23), le seul brassage interchromosomique peut produire 2²³, soit plus de 8 millions de gamètes différents.",
+    "worked": "Les crossing-over multiplient encore ce nombre : chaque gamète est pratiquement unique.",
+    "exercises": [
+     "Combien de divisions comporte la méiose ?",
+     "Distingue cellule diploïde et cellule haploïde.",
+     "Explique le brassage interchromosomique.",
+     "Explique le brassage intrachromosomique.",
+     "Calcule le nombre de gamètes possibles pour n = 4."
+    ],
+    "test": [
+     "Combien de cellules haploïdes produit une méiose ?",
+     "Pendant quelle phase ont lieu les crossing-over ?",
+     "Quand se séparent les chromosomes homologues ?",
+     "Combien de combinaisons interchromosomiques chez l’humain ?",
+     "Quelle est la formule chromosomique d’un gamète humain ?"
+    ],
+    "steps": [
+     "Suis le comportement des chromosomes en méiose I.",
+     "Repère crossing-over et séparation aléatoire.",
+     "Dénombre les combinaisons possibles."
+    ],
+    "answers": [
+     "quatre",
+     "la prophase I",
+     "en anaphase I",
+     "2²³ (plus de 8 millions)",
+     "n = 23"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "Croisements et analyse des résultats",
+    "theory": "Le test-cross (croisement d’un hybride F1 avec un individu double récessif) révèle les gamètes produits par l’hybride. Si les gènes sont indépendants (sur des chromosomes différents), on obtient quatre phénotypes en proportions égales (25 % chacun). Si les gènes sont liés (sur le même chromosome), les phénotypes parentaux sont majoritaires et les recombinés, issus de crossing-over, minoritaires.",
+    "sample": "Test-cross chez la drosophile : 41,5 % [corps gris, ailes longues], 41,5 % [noir, vestigiales], 8,5 % [gris, vestigiales], 8,5 % [noir, longues].",
+    "worked": "Les phénotypes parentaux dominent : les gènes sont liés, et 17 % de recombinés résultent de crossing-over.",
+    "exercises": [
+     "Qu’est-ce qu’un test-cross ?",
+     "Quels résultats pour deux gènes indépendants ?",
+     "Quels résultats pour deux gènes liés ?",
+     "Calcule le pourcentage de recombinés de l’exemple.",
+     "D’où viennent les phénotypes recombinés chez les gènes liés ?"
+    ],
+    "test": [
+     "Avec quel individu croise-t-on l’hybride F1 dans un test-cross ?",
+     "Quelle proportion de chaque phénotype pour des gènes indépendants ?",
+     "Quel pourcentage de recombinés dans l’exemple ?",
+     "Quels gènes sont situés sur le même chromosome ?",
+     "Quel organisme modèle est utilisé dans l’exemple ?"
+    ],
+    "steps": [
+     "Classe les phénotypes en parentaux et recombinés.",
+     "Compare leurs proportions.",
+     "Conclus : gènes liés ou indépendants."
+    ],
+    "answers": [
+     "un double récessif",
+     "25 %",
+     "17 %",
+     "des gènes liés",
+     "la drosophile"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "Accidents de méiose et complexification des génomes",
+    "theory": "Des anomalies peuvent survenir lors de la méiose : une mauvaise séparation des chromosomes (non-disjonction) donne des gamètes à nombre anormal de chromosomes, comme dans la trisomie 21. Un crossing-over inégal peut dupliquer un gène ; les copies peuvent ensuite diverger par mutations et former une famille multigénique. Les transferts horizontaux de gènes, par exemple par des virus, enrichissent aussi les génomes.",
+    "sample": "Les gènes des globines (alpha, bêta, gamma…) forment une famille multigénique issue de duplications successives d’un gène ancestral.",
+    "worked": "Les fortes ressemblances de séquence entre ces gènes témoignent de leur origine commune.",
+    "exercises": [
+     "Qu’est-ce qu’une non-disjonction ?",
+     "Explique l’origine de la trisomie 21.",
+     "Comment se forme une famille multigénique ?",
+     "Qu’est-ce qu’un transfert horizontal de gènes ?",
+     "Pourquoi les globines ont-elles des séquences proches ?"
+    ],
+    "test": [
+     "Quelle anomalie chromosomique est liée au chromosome 21 ?",
+     "Comment appelle-t-on la mauvaise séparation des chromosomes ?",
+     "Quel phénomène peut dupliquer un gène ?",
+     "Quelle famille multigénique code des protéines du sang ?",
+     "Quels agents peuvent transférer des gènes entre espèces ?"
+    ],
+    "steps": [
+     "Identifie l’accident de méiose.",
+     "Décris sa conséquence sur le caryotype ou le génome.",
+     "Relie à la diversification des génomes."
+    ],
+    "answers": [
+     "la trisomie 21",
+     "une non-disjonction",
+     "un crossing-over inégal",
+     "les globines",
+     "les virus"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "L’équilibre de Hardy-Weinberg",
+    "theory": "Le modèle de Hardy-Weinberg prévoit que, dans une grande population, sans sélection, mutation, migration ni dérive, et avec des unions au hasard, les fréquences des allèles restent stables. Si p et q sont les fréquences de deux allèles, les fréquences des génotypes sont p², 2pq et q². Un écart à ce modèle révèle l’action de forces évolutives.",
+    "sample": "Si la fréquence d’un allèle récessif est q = 0,1, la fréquence des homozygotes récessifs est q² = 0,01, soit 1 %, et celle des hétérozygotes 2pq = 0,18.",
+    "worked": "Calcul : p = 1 − 0,1 = 0,9 ; 2 × 0,9 × 0,1 = 0,18, soit 18 % d’hétérozygotes.",
+    "exercises": [
+     "Énonce les conditions de l’équilibre de Hardy-Weinberg.",
+     "Donne les fréquences génotypiques attendues.",
+     "Calcule p², 2pq et q² pour q = 0,2.",
+     "Que révèle un écart au modèle ?",
+     "Pourquoi ce modèle est-il théorique ?"
+    ],
+    "test": [
+     "Quelle fréquence d’homozygotes récessifs pour q = 0,1 ?",
+     "Quelle fréquence d’hétérozygotes dans l’exemple ?",
+     "Quelle est la valeur de p si q = 0,1 ?",
+     "Quelle somme font p et q ?",
+     "Que révèle une variation des fréquences alléliques ?"
+    ],
+    "steps": [
+     "Calcule p à partir de q.",
+     "Calcule les fréquences génotypiques attendues.",
+     "Compare aux fréquences observées."
+    ],
+    "answers": [
+     "0,01",
+     "0,18",
+     "0,9",
+     "1",
+     "l’action de forces évolutives"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "L’histoire humaine lue dans son génome",
+    "theory": "Le génome humain conserve les traces de notre histoire évolutive : des séquences d’ADN néandertalien et dénisovien chez les populations non africaines témoignent de métissages anciens. Certaines mutations ont été sélectionnées en lien avec l’environnement, comme la persistance de la lactase à l’âge adulte, apparue dans des populations d’éleveurs il y a quelques milliers d’années.",
+    "sample": "La persistance de la lactase est fréquente en Europe du Nord (plus de 80 %) et rare en Asie de l’Est.",
+    "worked": "Cette répartition s’explique par la sélection de l’allèle dans des populations consommant du lait.",
+    "exercises": [
+     "Que révèle l’ADN néandertalien de nos génomes ?",
+     "Qu’est-ce que la persistance de la lactase ?",
+     "Pourquoi cet allèle a-t-il été sélectionné ?",
+     "Qui sont les Dénisoviens ?",
+     "Comment l’environnement culturel influence-t-il l’évolution ?"
+    ],
+    "test": [
+     "Quelle enzyme digère le lactose ?",
+     "Dans quelle région la persistance de la lactase est-elle fréquente ?",
+     "Quelle activité a favorisé cet allèle ?",
+     "Quelle espèce humaine disparue a laissé de l’ADN chez les Européens ?",
+     "Il y a combien de temps la persistance est-elle apparue ?"
+    ],
+    "steps": [
+     "Repère la séquence ou l’allèle étudié.",
+     "Analyse sa répartition géographique.",
+     "Relie-la à une histoire de métissage ou de sélection."
+    ],
+    "answers": [
+     "la lactase",
+     "en Europe du Nord",
+     "l’élevage laitier",
+     "Néandertal",
+     "quelques milliers d’années"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "L’évolution, grille de lecture du monde",
+    "theory": "L’évolution permet de comprendre des phénomènes très variés : résistance aux antibiotiques, anatomie imparfaite (le nerf laryngé qui fait un détour), adaptation des parasites, émergence de nouvelles maladies. Les structures anatomiques sont des compromis issus de l’histoire évolutive, pas des solutions optimales. Comprendre l’évolution aide à lutter contre les résistances et les épidémies.",
+    "sample": "Chez la girafe, le nerf laryngé récurrent descend jusqu’au thorax avant de remonter au larynx : un détour de plusieurs mètres.",
+    "worked": "Ce trajet s’explique par l’histoire évolutive des vertébrés, hérité d’ancêtres poissons sans cou.",
+    "exercises": [
+     "Pourquoi dit-on que l’évolution est une grille de lecture ?",
+     "Explique le trajet du nerf laryngé.",
+     "Pourquoi l’anatomie n’est-elle pas optimale ?",
+     "Comment l’évolution explique-t-elle les épidémies émergentes ?",
+     "Donne un exemple médical d’application."
+    ],
+    "test": [
+     "Quel nerf fait un long détour chez la girafe ?",
+     "De quels ancêtres hérite-t-on ce trajet ?",
+     "Les structures anatomiques sont-elles optimales ?",
+     "Quel phénomène médical s’explique par la sélection naturelle ?",
+     "Comment qualifier une structure anatomique résultant de l’histoire évolutive ?"
+    ],
+    "steps": [
+     "Décris la structure ou le phénomène.",
+     "Cherche son origine dans l’histoire évolutive.",
+     "Explique-le comme un compromis évolutif."
+    ],
+    "answers": [
+     "le nerf laryngé récurrent",
+     "des poissons",
+     "non",
+     "la résistance aux antibiotiques",
+     "un compromis"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "La datation relative",
+    "theory": "La datation relative ordonne les événements géologiques grâce à des principes : superposition (une couche est plus récente que celle qu’elle recouvre), recoupement (une structure qui en recoupe une autre est plus récente), inclusion (les morceaux inclus sont plus anciens que la roche qui les contient), continuité, et identité paléontologique (des couches aux mêmes fossiles ont le même âge).",
+    "sample": "Une faille recoupe trois couches, puis une quatrième couche recouvre la faille.",
+    "worked": "Ordre : couches 1 à 3, puis la faille (recoupement), puis la couche 4 (superposition).",
+    "exercises": [
+     "Énonce le principe de superposition.",
+     "Énonce le principe de recoupement.",
+     "Énonce le principe d’inclusion.",
+     "Qu’est-ce qu’un fossile stratigraphique ?",
+     "Ordonne les événements de l’exemple."
+    ],
+    "test": [
+     "Quel principe date une faille par rapport aux couches qu’elle traverse ?",
+     "Une couche est-elle plus récente que celle qu’elle recouvre ?",
+     "Les inclusions sont-elles plus anciennes que la roche hôte ?",
+     "Quel principe utilise les fossiles pour corréler les couches ?",
+     "Quel événement est le plus récent dans l’exemple ?"
+    ],
+    "steps": [
+     "Identifie les structures.",
+     "Applique les principes un par un.",
+     "Établis la chronologie relative."
+    ],
+    "answers": [
+     "le recoupement",
+     "oui",
+     "oui",
+     "l’identité paléontologique",
+     "la couche 4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "La datation absolue",
+    "theory": "La datation absolue utilise la désintégration d’isotopes radioactifs, qui se fait à vitesse constante. La demi-vie est la durée au bout de laquelle la moitié des atomes se sont désintégrés. Le carbone 14 (demi-vie 5 730 ans) date les restes organiques jusqu’à environ 50 000 ans ; le couple potassium-argon ou rubidium-strontium date les roches anciennes de millions ou milliards d’années.",
+    "sample": "Un os contient 25 % du carbone 14 initial : deux demi-vies se sont écoulées, soit 2 × 5 730 = 11 460 ans.",
+    "worked": "Après une demi-vie il reste 50 %, après deux demi-vies 25 % : l’os a environ 11 460 ans.",
+    "exercises": [
+     "Qu’est-ce que la demi-vie ?",
+     "Explique le principe de la datation au carbone 14.",
+     "Jusqu’à quel âge peut-on utiliser le carbone 14 ?",
+     "Date un objet contenant 12,5 % du ¹⁴C initial.",
+     "Quelles méthodes pour les roches anciennes ?"
+    ],
+    "test": [
+     "Quelle est la demi-vie du carbone 14 ?",
+     "Quel âge a l’os de l’exemple ?",
+     "Quelle proportion reste après une demi-vie ?",
+     "Jusqu’à quel âge environ le carbone 14 est-il utilisable ?",
+     "Quel couple d’isotopes date les roches volcaniques ?"
+    ],
+    "steps": [
+     "Détermine la proportion restante.",
+     "Déduis le nombre de demi-vies.",
+     "Multiplie par la demi-vie."
+    ],
+    "answers": [
+     "5 730 ans",
+     "environ 11 460 ans",
+     "50 %",
+     "environ 50 000 ans",
+     "potassium-argon"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "Les traces d’un océan disparu dans les chaînes de montagnes",
+    "theory": "Les chaînes de montagnes de collision, comme les Alpes, gardent la trace d’un ancien océan. Les ophiolites, fragments de lithosphère océanique (péridotites, gabbros, basaltes en coussins), y affleurent. Des roches métamorphiques de haute pression (schistes bleus, éclogites) témoignent de la subduction passée de cette lithosphère avant la collision entre plaques européenne et africaine.",
+    "sample": "Au mont Chenaillet (Hautes-Alpes), on observe des basaltes en coussins, des gabbros et des péridotites serpentinisées.",
+    "worked": "Cette ophiolite est un morceau du plancher de l’ancien océan alpin, la Téthys ligure.",
+    "exercises": [
+     "Qu’est-ce qu’une ophiolite ?",
+     "Quelles roches forment une ophiolite ?",
+     "Que révèlent les schistes bleus et éclogites ?",
+     "Quel océan a disparu lors de la formation des Alpes ?",
+     "Quelles plaques se sont affrontées ?"
+    ],
+    "test": [
+     "Quel massif alpin présente une ophiolite célèbre ?",
+     "Quelle forme ont les basaltes formés sous l’eau ?",
+     "Quelle roche métamorphique de haute pression est verte et rouge ?",
+     "Quel océan ancien a été refermé ?",
+     "Quelle plaque est entrée en collision avec la plaque européenne ?"
+    ],
+    "steps": [
+     "Identifie les roches océaniques.",
+     "Repère les indices de subduction.",
+     "Reconstitue l’histoire océan-subduction-collision."
+    ],
+    "answers": [
+     "le Chenaillet",
+     "en coussins",
+     "l’éclogite",
+     "la Téthys",
+     "la plaque africaine"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "Le climat passé : les glaciations",
+    "theory": "Le climat a beaucoup varié. Au cours du dernier million d’années, des périodes glaciaires et interglaciaires se sont succédé tous les 100 000 ans environ. Le dernier maximum glaciaire, il y a 21 000 ans, était 5 à 6 °C plus froid. Les indices : rapport isotopique de l’oxygène (δ¹⁸O) dans les glaces et les foraminifères, pollens, moraines. Ces cycles sont rythmés par les paramètres orbitaux de la Terre (cycles de Milankovitch).",
+    "sample": "Les bulles d’air piégées dans la glace de l’Antarctique montrent une teneur en CO₂ de 180 ppm en période glaciaire et de 280 ppm en interglaciaire.",
+    "worked": "Les variations de CO₂ amplifient les variations de température déclenchées par l’orbite terrestre.",
+    "exercises": [
+     "Quelle est la périodicité des glaciations récentes ?",
+     "Quand a eu lieu le dernier maximum glaciaire ?",
+     "Cite trois indices de climats passés.",
+     "Que sont les cycles de Milankovitch ?",
+     "Comment évolue le CO₂ entre glaciaire et interglaciaire ?"
+    ],
+    "test": [
+     "Il y a combien d’années a eu lieu le dernier maximum glaciaire ?",
+     "Quelle teneur en CO₂ en période glaciaire ?",
+     "Quelle périodicité des cycles glaciaires récents ?",
+     "Quel rapport isotopique est utilisé comme thermomètre ?",
+     "Quels cycles astronomiques rythment les glaciations ?"
+    ],
+    "steps": [
+     "Analyse un indice climatique.",
+     "Reconstitue les variations de température.",
+     "Relie-les aux causes astronomiques et au CO₂."
+    ],
+    "answers": [
+     "21 000 ans",
+     "180 ppm",
+     "environ 100 000 ans",
+     "le δ¹⁸O",
+     "les cycles de Milankovitch"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "Le réchauffement actuel et ses causes",
+    "theory": "Depuis 1850, la température moyenne de surface a augmenté d’environ 1,2 °C, un réchauffement d’une rapidité inédite. Le GIEC attribue ce réchauffement aux émissions humaines de gaz à effet de serre (CO₂, CH₄, N₂O). Le forçage radiatif positif modifie le bilan énergétique de la Terre. Des rétroactions l’amplifient : fonte des glaces (baisse de l’albédo), vapeur d’eau, dégel du pergélisol.",
+    "sample": "La glace réfléchit environ 80 % du rayonnement solaire, l’océan sombre moins de 10 %.",
+    "worked": "La fonte de la banquise diminue l’albédo, augmente l’absorption d’énergie et accélère le réchauffement.",
+    "exercises": [
+     "De combien la température a-t-elle augmenté depuis 1850 ?",
+     "Quel organisme évalue le climat ?",
+     "Qu’est-ce que le forçage radiatif ?",
+     "Qu’est-ce qu’une rétroaction positive ?",
+     "Explique la rétroaction albédo-glace."
+    ],
+    "test": [
+     "Quel pourcentage de rayonnement réfléchit la glace ?",
+     "Quel organisme international évalue le climat ?",
+     "Cite un gaz à effet de serre autre que le CO₂.",
+     "Comment appelle-t-on le pouvoir réfléchissant d’une surface ?",
+     "Quel sol gelé libère du méthane en dégelant ?"
+    ],
+    "steps": [
+     "Identifie la perturbation initiale.",
+     "Décris la rétroaction.",
+     "Conclus sur l’amplification du réchauffement."
+    ],
+    "answers": [
+     "environ 80 %",
+     "le GIEC",
+     "le méthane",
+     "l’albédo",
+     "le pergélisol"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "Agir face au changement climatique",
+    "theory": "Les scénarios du GIEC projettent un réchauffement de +1,5 °C à plus de +4 °C en 2100 selon les émissions futures. Limiter le réchauffement impose d’atteindre la neutralité carbone (émissions nettes nulles) vers 2050. Les leviers d’atténuation sont l’efficacité énergétique, les énergies bas-carbone, la sobriété et les puits de carbone. L’adaptation prépare les sociétés aux effets inévitables.",
+    "sample": "Pour respecter l’accord de Paris, l’empreinte carbone moyenne d’un Français (environ 9 tonnes de CO₂e par an) devrait descendre à environ 2 tonnes.",
+    "worked": "Cela suppose une baisse d’environ 78 % : (9 − 2) ÷ 9 ≈ 0,78.",
+    "exercises": [
+     "Quelles sont les projections de réchauffement en 2100 ?",
+     "Qu’est-ce que la neutralité carbone ?",
+     "Cite trois leviers d’atténuation.",
+     "Calcule la baisse nécessaire de l’empreinte carbone.",
+     "Distingue atténuation et adaptation."
+    ],
+    "test": [
+     "Quelle empreinte carbone moyenne d’un Français ?",
+     "Quel objectif d’empreinte compatible avec l’accord de Paris ?",
+     "En quelle année viser la neutralité carbone ?",
+     "Quel pourcentage de baisse est nécessaire ?",
+     "Quel levier consiste à réduire ses besoins ?"
+    ],
+    "steps": [
+     "Évalue les émissions actuelles.",
+     "Fixe un objectif compatible avec l’accord de Paris.",
+     "Propose des leviers pour l’atteindre."
+    ],
+    "answers": [
+     "environ 9 tonnes",
+     "environ 2 tonnes",
+     "2050",
+     "environ 78 %",
+     "la sobriété"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "L’organisation fonctionnelle des plantes à fleurs",
+    "theory": "La plante est fixée et doit puiser ses ressources dans deux milieux : le sol (eau, ions minéraux par les racines) et l’air (CO₂, lumière par les feuilles). Elle développe de très grandes surfaces d’échange : une plante de seigle possède des racines totalisant plusieurs centaines de km et une surface de plus de 600 m². Des tissus conducteurs (xylème, phloème) relient les organes.",
+    "sample": "Un plant de seigle de 4 mois : surface foliaire environ 5 m², surface racinaire (poils absorbants compris) environ 600 m².",
+    "worked": "Ces surfaces immenses compensent l’immobilité de la plante pour capter ses ressources.",
+    "exercises": [
+     "Pourquoi la plante a-t-elle de grandes surfaces d’échange ?",
+     "Que puise-t-elle dans le sol ?",
+     "Que capte-t-elle dans l’air ?",
+     "Distingue xylème et phloème.",
+     "Compare les surfaces foliaire et racinaire du seigle."
+    ],
+    "test": [
+     "Quelle surface racinaire environ pour le seigle ?",
+     "Quel tissu conduit la sève brute ?",
+     "Quel tissu conduit la sève élaborée ?",
+     "Par quelles structures la plante absorbe-t-elle l’eau ?",
+     "Par où entre le CO₂ dans la feuille ?"
+    ],
+    "steps": [
+     "Identifie les ressources du sol et de l’air.",
+     "Évalue les surfaces d’échange.",
+     "Relie l’organisation à la vie fixée."
+    ],
+    "answers": [
+     "environ 600 m²",
+     "le xylème",
+     "le phloème",
+     "les poils absorbants",
+     "par les stomates"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "La plante, productrice de matière organique",
+    "theory": "La photosynthèse a lieu dans les chloroplastes : elle utilise l’énergie lumineuse pour produire du glucose à partir de CO₂ et d’eau, en libérant du O₂. Les sucres produits sont transportés par la sève élaborée et transformés en molécules variées : saccharose, amidon de réserve, cellulose des parois, lignine du bois. La plante produit aussi des molécules de défense.",
+    "sample": "Équation bilan : 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, grâce à l’énergie lumineuse.",
+    "worked": "Les atomes de carbone du glucose proviennent tous du CO₂ de l’air.",
+    "exercises": [
+     "Écris l’équation bilan de la photosynthèse.",
+     "Où a lieu la photosynthèse ?",
+     "Cite quatre molécules produites par la plante.",
+     "Quel est le rôle de la cellulose ?",
+     "D’où vient le carbone de la matière végétale ?"
+    ],
+    "test": [
+     "Dans quel organite a lieu la photosynthèse ?",
+     "Quel sucre de réserve stocke la plante ?",
+     "Quelle molécule forme les parois cellulaires ?",
+     "Quelle molécule rigidifie le bois ?",
+     "D’où vient le carbone du glucose ?"
+    ],
+    "steps": [
+     "Identifie les réactifs et produits.",
+     "Suis le devenir des sucres.",
+     "Relie les molécules à leur fonction."
+    ],
+    "answers": [
+     "le chloroplaste",
+     "l’amidon",
+     "la cellulose",
+     "la lignine",
+     "du CO₂ de l’air"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "La reproduction des plantes à fleurs",
+    "theory": "La fleur porte les organes reproducteurs. La pollinisation, souvent réalisée par des animaux (insectes), repose sur une coévolution : la fleur offre nectar et pollen, l’animal transporte le pollen. Après fécondation, l’ovule devient graine et l’ovaire devient fruit. La dispersion des graines utilise le vent, l’eau ou les animaux. Beaucoup de plantes se reproduisent aussi de façon asexuée.",
+    "sample": "L’orchidée Ophrys imite la forme et l’odeur d’une abeille femelle : les mâles tentent de s’accoupler et transportent le pollen.",
+    "worked": "C’est un exemple extrême de coévolution entre plante et pollinisateur.",
+    "exercises": [
+     "Qu’est-ce que la coévolution ?",
+     "Que reçoit l’animal pollinisateur ?",
+     "Que deviennent l’ovule et l’ovaire après fécondation ?",
+     "Cite trois modes de dispersion des graines.",
+     "Explique l’exemple de l’Ophrys."
+    ],
+    "test": [
+     "Quelle orchidée imite une abeille ?",
+     "Que devient l’ovaire après fécondation ?",
+     "Quelle récompense sucrée offre la fleur ?",
+     "Comment appelle-t-on l’évolution conjointe de deux espèces ?",
+     "Quel organe de la fleur produit le pollen ?"
+    ],
+    "steps": [
+     "Décris la relation plante-pollinisateur.",
+     "Explique la fécondation et la formation du fruit.",
+     "Décris la dispersion des graines."
+    ],
+    "answers": [
+     "l’Ophrys",
+     "le fruit",
+     "le nectar",
+     "la coévolution",
+     "les étamines"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "La domestication des plantes",
+    "theory": "La domestication a commencé il y a environ 10 000 ans dans plusieurs foyers (Croissant fertile, Chine, Amérique centrale). En sélectionnant les plantes aux caractères intéressants, les premiers agriculteurs ont modifié leur génome. Le maïs dérive de la téosinte : épi plus gros, grains non dispersés. La domestication a réduit la diversité génétique des plantes cultivées.",
+    "sample": "L’épi de téosinte porte environ 10 grains durs ; un épi de maïs moderne en porte plusieurs centaines.",
+    "worked": "Des millénaires de sélection humaine ont transformé la plante sauvage en plante cultivée.",
+    "exercises": [
+     "Quand et où a commencé la domestication ?",
+     "De quelle plante dérive le maïs ?",
+     "Quels caractères ont été sélectionnés ?",
+     "Pourquoi la diversité génétique a-t-elle diminué ?",
+     "Cite trois plantes domestiquées dans le Croissant fertile."
+    ],
+    "test": [
+     "De quelle plante sauvage dérive le maïs ?",
+     "Il y a combien d’années a commencé la domestication ?",
+     "Combien de grains porte un épi de téosinte environ ?",
+     "Où le maïs a-t-il été domestiqué ?",
+     "Quel effet la domestication a-t-elle eu sur la diversité génétique ?"
+    ],
+    "steps": [
+     "Compare la plante sauvage et la plante cultivée.",
+     "Identifie les caractères sélectionnés.",
+     "Explique les conséquences génétiques."
+    ],
+    "answers": [
+     "la téosinte",
+     "environ 10 000 ans",
+     "environ 10",
+     "en Amérique centrale",
+     "elle l’a réduite"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "Les techniques d’amélioration des plantes",
+    "theory": "L’amélioration des plantes utilise la sélection, les croisements et l’hybridation (variétés F1 vigoureuses), mais aussi les biotechnologies : transgenèse (introduction d’un gène d’une autre espèce, OGM) et édition du génome (CRISPR-Cas9). Ces techniques posent des questions de biosécurité, d’éthique et de propriété des semences. Les banques de graines préservent la diversité génétique.",
+    "sample": "La réserve mondiale de semences du Svalbard conserve plus d’un million d’échantillons de graines dans le pergélisol.",
+    "worked": "Cette banque préserve la diversité génétique des plantes cultivées pour l’avenir.",
+    "exercises": [
+     "Qu’est-ce qu’une variété hybride F1 ?",
+     "Qu’est-ce que la transgenèse ?",
+     "Qu’est-ce que CRISPR-Cas9 ?",
+     "Quelles questions posent les OGM ?",
+     "Pourquoi conserver des semences ?"
+    ],
+    "test": [
+     "Où se trouve la réserve mondiale de semences ?",
+     "Combien d’échantillons y sont conservés ?",
+     "Quel outil permet d’éditer le génome ?",
+     "Comment appelle-t-on un organisme ayant reçu un gène étranger ?",
+     "Quelle technique produit des variétés F1 ?"
+    ],
+    "steps": [
+     "Identifie la technique d’amélioration.",
+     "Explique son principe.",
+     "Évalue ses avantages et ses risques."
+    ],
+    "answers": [
+     "au Svalbard",
+     "plus d’un million",
+     "CRISPR-Cas9",
+     "un OGM",
+     "l’hybridation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "Plantes, défenses et agriculture",
+    "theory": "Fixées, les plantes se défendent contre les herbivores et les pathogènes par des structures (épines, cuticule) et des molécules (alcaloïdes, tanins). Elles produisent aussi des molécules utiles à l’humain : médicaments (aspirine issue du saule, taxol de l’if), colorants, parfums. L’agriculture durable exploite ces défenses naturelles pour réduire les pesticides.",
+    "sample": "L’acide salicylique de l’écorce de saule est à l’origine de l’aspirine, commercialisée en 1899.",
+    "worked": "Une molécule de défense de la plante est devenue un médicament majeur.",
+    "exercises": [
+     "Cite deux défenses structurales des plantes.",
+     "Cite deux molécules de défense.",
+     "Quel médicament provient du saule ?",
+     "Quel anticancéreux provient de l’if ?",
+     "Comment utiliser ces défenses en agriculture ?"
+    ],
+    "test": [
+     "De quel arbre provient l’acide salicylique ?",
+     "En quelle année l’aspirine a-t-elle été commercialisée ?",
+     "Quel arbre produit le taxol ?",
+     "Quelle famille de molécules amères défend les plantes ?",
+     "Quelle couche cireuse protège les feuilles ?"
+    ],
+    "steps": [
+     "Identifie la menace pour la plante.",
+     "Décris la défense mise en place.",
+     "Relie-la à un usage humain."
+    ],
+    "answers": [
+     "du saule",
+     "1899",
+     "l’if",
+     "les alcaloïdes",
+     "la cuticule"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "Le réflexe myotatique",
+    "theory": "Le réflexe myotatique est la contraction d’un muscle en réponse à son propre étirement. Le circuit comporte un récepteur (fuseau neuromusculaire), un neurone sensoriel, un centre nerveux (moelle épinière), un motoneurone et un effecteur (le muscle). Le circuit est monosynaptique. Le message nerveux est codé en fréquence de potentiels d’action le long des fibres.",
+    "sample": "Un choc sur le tendon d’Achille étire le muscle du mollet, qui se contracte en une fraction de seconde.",
+    "worked": "Le délai très court s’explique par une seule synapse entre neurone sensoriel et motoneurone.",
+    "exercises": [
+     "Définis le réflexe myotatique.",
+     "Cite les éléments du circuit réflexe.",
+     "Pourquoi dit-on qu’il est monosynaptique ?",
+     "Comment le message nerveux est-il codé ?",
+     "Quel est l’intérêt clinique de ce réflexe ?"
+    ],
+    "test": [
+     "Quel récepteur détecte l’étirement du muscle ?",
+     "Combien de synapses dans le circuit myotatique ?",
+     "Quel neurone commande le muscle ?",
+     "Quel centre nerveux intervient dans ce réflexe ?",
+     "Comment est codé le message nerveux ?"
+    ],
+    "steps": [
+     "Identifie le stimulus et le récepteur.",
+     "Suis le message dans le circuit.",
+     "Explique la réponse musculaire."
+    ],
+    "answers": [
+     "le fuseau neuromusculaire",
+     "une",
+     "le motoneurone",
+     "la moelle épinière",
+     "en fréquence de potentiels d’action"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Le cerveau et le mouvement volontaire",
+    "theory": "Le mouvement volontaire est commandé par le cortex moteur. Chaque zone du cortex commande une partie du corps (homonculus moteur) et l’hémisphère gauche commande la moitié droite du corps. Les messages descendent par la moelle épinière jusqu’aux motoneurones. Chaque motoneurone intègre les messages excitateurs et inhibiteurs reçus. La plasticité cérébrale permet l’apprentissage et la récupération après lésion.",
+    "sample": "Un AVC dans le cortex moteur gauche entraîne une paralysie de la moitié droite du corps.",
+    "worked": "Les voies motrices croisent la ligne médiane : chaque hémisphère commande le côté opposé.",
+    "exercises": [
+     "Où est situé le cortex moteur ?",
+     "Qu’est-ce que l’homonculus moteur ?",
+     "Pourquoi la commande est-elle croisée ?",
+     "Qu’est-ce que l’intégration par le motoneurone ?",
+     "Qu’est-ce que la plasticité cérébrale ?"
+    ],
+    "test": [
+     "Quelle zone du cerveau commande le mouvement volontaire ?",
+     "Quel côté du corps commande l’hémisphère gauche ?",
+     "Comment appelle-t-on la carte du corps sur le cortex ?",
+     "Quel accident vasculaire peut léser le cortex ?",
+     "Quelle propriété permet la récupération après lésion ?"
+    ],
+    "steps": [
+     "Localise la zone corticale concernée.",
+     "Suis la voie motrice jusqu’au muscle.",
+     "Explique les effets d’une lésion."
+    ],
+    "answers": [
+     "le cortex moteur",
+     "le côté droit",
+     "l’homonculus moteur",
+     "l’AVC",
+     "la plasticité cérébrale"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "La contraction musculaire",
+    "theory": "La cellule musculaire striée est une fibre géante contenant des myofibrilles formées de sarcomères. La contraction résulte du glissement des filaments d’actine sur les filaments de myosine, qui raccourcit les sarcomères. Ce glissement nécessite des ions calcium, libérés par le réticulum sarcoplasmique après stimulation nerveuse, et de l’énergie fournie par l’ATP.",
+    "sample": "Un sarcomère de 2,5 µm se raccourcit à 2,0 µm lors de la contraction, sans changement de longueur des filaments.",
+    "worked": "Le raccourcissement est dû au chevauchement accru des filaments d’actine et de myosine.",
+    "exercises": [
+     "Qu’est-ce qu’un sarcomère ?",
+     "Explique le glissement des filaments.",
+     "Quel est le rôle du calcium ?",
+     "Quel est le rôle de l’ATP ?",
+     "Pourquoi les filaments ne changent-ils pas de longueur ?"
+    ],
+    "test": [
+     "Quels filaments glissent lors de la contraction ?",
+     "Quel ion déclenche la contraction ?",
+     "Quelle molécule fournit l’énergie de la contraction ?",
+     "Quelle unité contractile se raccourcit ?",
+     "Quel réservoir cellulaire libère le calcium ?"
+    ],
+    "steps": [
+     "Décris l’organisation de la fibre musculaire.",
+     "Explique le rôle du calcium.",
+     "Décris le glissement des filaments grâce à l’ATP."
+    ],
+    "answers": [
+     "l’actine et la myosine",
+     "le calcium",
+     "l’ATP",
+     "le sarcomère",
+     "le réticulum sarcoplasmique"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "L’origine de l’ATP nécessaire à la contraction",
+    "theory": "L’ATP musculaire est régénéré par trois voies : la respiration cellulaire dans les mitochondries (aérobie, très rentable : environ 36 ATP par glucose), la fermentation lactique (anaérobie, rapide mais peu rentable : 2 ATP par glucose) et la phosphocréatine (très rapide, quelques secondes). Le type de fibre (lente, rapide) et l’entraînement influencent l’utilisation de ces voies.",
+    "sample": "Un sprint de 100 m utilise surtout la phosphocréatine et la fermentation ; un marathon utilise la respiration.",
+    "worked": "L’intensité et la durée de l’effort déterminent la voie métabolique dominante.",
+    "exercises": [
+     "Cite les trois voies de régénération de l’ATP.",
+     "Compare le rendement de la respiration et de la fermentation.",
+     "Où a lieu la respiration cellulaire ?",
+     "Quelle voie domine lors d’un sprint ?",
+     "Comment l’entraînement modifie-t-il les muscles ?"
+    ],
+    "test": [
+     "Combien d’ATP par glucose en respiration environ ?",
+     "Combien d’ATP par glucose en fermentation ?",
+     "Dans quel organite a lieu la respiration ?",
+     "Quelle réserve fournit de l’énergie en quelques secondes ?",
+     "Quelle voie domine lors d’un marathon ?"
+    ],
+    "steps": [
+     "Caractérise l’effort (durée, intensité).",
+     "Identifie la voie métabolique dominante.",
+     "Justifie par le rendement et la rapidité."
+    ],
+    "answers": [
+     "environ 36",
+     "2",
+     "la mitochondrie",
+     "la phosphocréatine",
+     "la respiration"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Le stress aigu, une réponse adaptative",
+    "theory": "Face à un danger (agent stresseur), l’organisme déclenche une réponse rapide : le système nerveux sympathique stimule la sécrétion d’adrénaline par les glandes surrénales, puis l’axe hypothalamus-hypophyse-surrénales libère du cortisol. Le rythme cardiaque, la glycémie et la vigilance augmentent : c’est une réponse adaptative qui prépare à l’action. Le cortisol exerce ensuite un rétrocontrôle négatif qui met fin à la réponse.",
+    "sample": "Avant un oral, le cœur bat plus vite, les mains transpirent et la vigilance augmente.",
+    "worked": "L’adrénaline mobilise l’énergie et prépare l’organisme à faire face à la situation.",
+    "exercises": [
+     "Qu’est-ce qu’un agent stresseur ?",
+     "Quelle hormone est sécrétée rapidement ?",
+     "Décris l’axe hypothalamus-hypophyse-surrénales.",
+     "Quels sont les effets physiologiques du stress aigu ?",
+     "Qu’est-ce que le rétrocontrôle négatif du cortisol ?"
+    ],
+    "test": [
+     "Quelles glandes produisent l’adrénaline ?",
+     "Quelle hormone est libérée par l’axe hypothalamo-hypophysaire ?",
+     "Comment évolue la glycémie lors du stress ?",
+     "Quel système nerveux déclenche la réponse rapide ?",
+     "Quel mécanisme met fin à la réponse de stress ?"
+    ],
+    "steps": [
+     "Identifie l’agent stresseur.",
+     "Décris la réponse nerveuse et hormonale.",
+     "Explique l’arrêt de la réponse par rétrocontrôle."
+    ],
+    "answers": [
+     "les glandes surrénales",
+     "le cortisol",
+     "elle augmente",
+     "le système nerveux sympathique",
+     "le rétrocontrôle négatif"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Le stress chronique et sa gestion",
+    "theory": "Quand le stress se prolonge, le rétrocontrôle du cortisol devient inefficace : l’excès de cortisol perturbe le sommeil, affaiblit l’immunité, favorise l’anxiété et les maladies cardiovasculaires. Il peut altérer l’hippocampe, impliqué dans la mémoire. La gestion du stress repose sur l’activité physique, le sommeil, la relaxation, les relations sociales et, si nécessaire, une aide médicale.",
+    "sample": "Des études montrent que 30 minutes d’activité physique modérée réduisent le niveau de cortisol et l’anxiété.",
+    "worked": "L’activité physique est un moyen simple et efficace de gérer le stress chronique.",
+    "exercises": [
+     "Pourquoi le stress chronique est-il néfaste ?",
+     "Quels effets a l’excès de cortisol ?",
+     "Quelle structure cérébrale peut être altérée ?",
+     "Cite quatre moyens de gérer le stress.",
+     "Pourquoi l’activité physique aide-t-elle ?"
+    ],
+    "test": [
+     "Quelle hormone est en excès lors du stress chronique ?",
+     "Quelle structure cérébrale impliquée dans la mémoire peut être altérée ?",
+     "Quelle durée d’activité physique réduit le cortisol dans l’exemple ?",
+     "Quel système de défense est affaibli par le stress chronique ?",
+     "Quel mécanisme devient inefficace en stress chronique ?"
+    ],
+    "steps": [
+     "Identifie les effets du stress chronique.",
+     "Explique le rôle du cortisol.",
+     "Propose des stratégies de gestion."
+    ],
+    "answers": [
+     "le cortisol",
+     "l’hippocampe",
+     "30 minutes",
+     "le système immunitaire",
+     "le rétrocontrôle négatif"
+    ]
+   }
+  }
+ }
+}

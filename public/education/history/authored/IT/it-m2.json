@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "efd935bd3b15870c9152ab1943a44640f5dc5e98531ccfeee6dfe42002acb4ea",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il secondario di primo grado (D.M. 254/2012): storia, apertura al mondo e al tempo, identità, competenze temporali e spaziali",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "L’impero romano",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06",
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08"
+   ]
+  },
+  {
+   "title": "Cristianesimo e fine dell’Impero",
+   "keys": [
+    "eu-year-it-lower-m2-l09",
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12",
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16"
+   ]
+  },
+  {
+   "title": "Il Medioevo e la Chiesa",
+   "keys": [
+    "eu-year-it-lower-m2-l17",
+    "eu-year-it-lower-m2-l18",
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "L’Impero e il suo potere",
+    "theory": "Si studia l’Impero romano, la sua vastità, il governo e il potere di Roma su molte terre.",
+    "sample": "L’Impero romano fu uno Stato vasto che governò molte popolazioni per secoli.",
+    "worked": "L’Impero romano fu uno Stato vasto che governò molte popolazioni per secoli. Si studia la vastità e il governo dell’Impero.",
+    "exercises": [
+     "L’Impero romano fu uno Stato?",
+     "L’Impero governò?",
+     "La vastità dell’Impero era?",
+     "Il governo romano era?",
+     "L’Impero durò?"
+    ],
+    "test": [
+     "Quale Stato fu l’Impero romano?",
+     "Quali popolazioni governò l’Impero?",
+     "Quale caratteristica aveva l’Impero?",
+     "Quale era il governo romano?",
+     "Per quanto tempo durò l’Impero?"
+    ],
+    "steps": [
+     "Ricordiamo l’Impero.",
+     "Studiamo il governo.",
+     "Verifichiamo la durata."
+    ],
+    "answers": [
+     "vasto",
+     "molte popolazioni",
+     "grandissima",
+     "organizzato",
+     "molti secoli"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "Augusto e il principato",
+    "theory": "Si studia il principato di Augusto, il nuovo ordinamento politico e l’inizio dell’Impero.",
+    "sample": "Augusto istituì il principato, un ordinamento in cui il potere era concentrato nel princeps.",
+    "worked": "Augusto istituì il principato, un ordinamento in cui il potere era concentrato nel princeps. Si studia la nascita dell’Impero e il suo governo.",
+    "exercises": [
+     "Augusto istituì?",
+     "Il principato era un?",
+     "Il potere era concentrato?",
+     "Augusto divenne il?",
+     "Il principato iniziava?"
+    ],
+    "test": [
+     "Cosa istituì Augusto?",
+     "Quale ordinamento fu il principato?",
+     "In chi era concentrato il potere?",
+     "Quale titolo ebbe Augusto?",
+     "Quando iniziò il principato?"
+    ],
+    "steps": [
+     "Ricordiamo i principali fatti del principato di Augusto.",
+     "Studiamo il principato.",
+     "Verifichiamo l’ordinamento."
+    ],
+    "answers": [
+     "il principato",
+     "ordinamento politico",
+     "nel princeps",
+     "principe",
+     "con l’Impero"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "L’organizzazione dell’Impero",
+    "theory": "Si studia l’organizzazione dell’Impero romano: province, armee,mministrazione e reti stradali.",
+    "sample": "L’Impero era diviso in province, protetto da armee e collegato da strade e acquedotti.",
+    "worked": "L’Impero era diviso in province, protetto da armee e collegato da strade e acquedotti. Si studia la struttura amministrativa e militare.",
+    "exercises": [
+     "L’Impero era diviso in?",
+     "Le province erano?",
+     "Le armee proteggevano?",
+     "Le strade collegavano?",
+     "L’amministrazione era?"
+    ],
+    "test": [
+     "In quali unità era diviso l’Impero?",
+     "Quale protezione avevano le province?",
+     "Le armee servivano a?",
+     "Quali strutture collegavano i territori?",
+     "Come era l’amministrazione dell’Impero?"
+    ],
+    "steps": [
+     "Ricordiamo l’organizzazione.",
+     "Studiamo le province.",
+     "Verifichiamo l’amministrazione."
+    ],
+    "answers": [
+     "province",
+     "unità amministrative",
+     "l’Impero",
+     "i territori",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "Vita e cultura nell’Impero",
+    "theory": "Si studia la vita e la cultura nell’Impero romano: città, campagne, lavori e opere.",
+    "sample": "Nell’Impero romano la vita si svolgeva tra città, campagne, lavori e opere pubbliche.",
+    "worked": "Nell’Impero romano la vita si svolgeva tra città, campagne, lavori e opere pubbliche. Si studia la cultura e la società dell’epoca.",
+    "exercises": [
+     "La vita nell’Impero si svolgeva?",
+     "Le città romane erano?",
+     "Le campagne produvano?",
+     "I lavori erano?",
+     "La cultura romana era?"
+    ],
+    "test": [
+     "Dove si svolgeva la vita nell’Impero?",
+     "Come erano le città romane?",
+     "Cosa producevano le campagne?",
+     "Quali erano i principali lavori?",
+     "Che carattere aveva la cultura romana?"
+    ],
+    "steps": [
+     "Ricordiamo i principali aspetti della vita nell’Impero.",
+     "Studiamo la vita nelle città e i borghi medievali.",
+     "Verifichiamo la cultura."
+    ],
+    "answers": [
+     "tra città e campagne",
+     "viventi e animate",
+     "derivati agricoli",
+     "vari",
+     "ricca e mista"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "Le conquiste e i confini",
+    "theory": "Si studia le conquiste e i confini dell’Impero romano, le frontiere e le popolazioni limitrofe.",
+    "sample": "L’Impero si estendeva fino a frontiere protette da mura e armee contro i popoli esterni.",
+    "worked": "L’Impero si estendeva fino a frontiere protette da mura e armee contro i popoli esterni. Si studia i confini e i rapporti con i popoli vicini.",
+    "exercises": [
+     "L’Impero si estendeva fino?",
+     "Le frontiere erano?",
+     "Le mura proteggevano?",
+     "I popoli esterni erano?",
+     "I confini erano punti?"
+    ],
+    "test": [
+     "Fino a dove si estendeva l’Impero?",
+     "Come erano le frontiere romane?",
+     "Da cosa erano protette le frontiere?",
+     "Chi erano i popoli esterni?",
+     "Quale ruolo avevano i confini?"
+    ],
+    "steps": [
+     "Ricordiamo i confini.",
+     "Studiamo le conquiste.",
+     "Verifichiamo le frontiere."
+    ],
+    "answers": [
+     "a frontiere",
+     "difese da mura",
+     "l’Impero",
+     "di confine",
+     "di difesa"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "Pace e florenza dell’Impero",
+    "theory": "Si studia il periodo di pace e fioritura dell’Impero romano, l’economia e la cultura.",
+    "sample": "Nell’età augustea l’Impero visse un periodo di pace e fioritura economica e culturale.",
+    "worked": "Nell’età augustea l’Impero visse un periodo di pace e fioritura economica e culturale. Si studia il prosperare dell’Impero.",
+    "exercises": [
+     "L’età augustea fu un periodo?",
+     "L’economia dell’Impero era?",
+     "La cultura fiorì?",
+     "Il commercio era?",
+     "La pace favorì?"
+    ],
+    "test": [
+     "Che periodo fu l’età augustea?",
+     "Quale era la condizione economica?",
+     "Che succedeva alla cultura?",
+     "Come era il commercio?",
+     "Che vantaggio diede la pace?"
+    ],
+    "steps": [
+     "Ricordiamo l’età augustea.",
+     "Studiamo l’economia.",
+     "Verifichiamo la fioritura."
+    ],
+    "answers": [
+     "di pace e fioritura",
+     "prospera",
+     "fiorì",
+     "vivo",
+     "lo sviluppo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "La rete stradale e i commerci",
+    "theory": "Si studia la rete stradale e i commerci dell’Impero romano, le strade e le merci che circolavano.",
+    "sample": "Le strade romane collegavano l’Impero e facevano circolare merci e persone con sicurezza.",
+    "worked": "Le strade romane collegavano l’Impero e facevano circolare merci e persone con sicurezza. Si studia la rete stradale e il commercio.",
+    "exercises": [
+     "Le strade romane collegavano?",
+     "I commerci di merci erano?",
+     "Le persone si spostavano?",
+     "La rete stradale era?",
+     "I commerci servivano?"
+    ],
+    "test": [
+     "Quali strutture collegavano l’Impero romano?",
+     "Quale tipo di commerci si svolgevano?",
+     "Come si spostavano le persone?",
+     "Quale carattere aveva la rete stradale?",
+     "A cosa servivano i commerci?"
+    ],
+    "steps": [
+     "Ricordiamo le strade.",
+     "Studiamo il commercio.",
+     "Verifichiamo la rete."
+    ],
+    "answers": [
+     "l’Impero",
+     "vividi",
+     "sicure",
+     "estesa",
+     "lo scambio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "Le province e i loro ruoli",
+    "theory": "Si studia le province romane, i loro ruoli amministrativi, economici e militari.",
+    "sample": "Le province svolgevano funzioni amministrative, economiche e militari nell’Impero.",
+    "worked": "Le province svolgevano funzioni amministrative, economiche e militari nell’Impero. Si studia il ruolo delle province.",
+    "exercises": [
+     "Le province svolgevano?",
+     "Le province avevano?",
+     "La funzione amministrativa?",
+     "La funzione economica?",
+     "La funzione militare?"
+    ],
+    "test": [
+     "Quali funzioni svolgevano le province?",
+     "Quale ruolo avevano le province?",
+     "Quale era la funzione amministrativa?",
+     "Quale era la funzione economica?",
+     "Quale era la funzione militare?"
+    ],
+    "steps": [
+     "Ricordiamo le province.",
+     "Studiamo le funzioni.",
+     "Verifichiamo i ruoli."
+    ],
+    "answers": [
+     "funzioni",
+     "ruoli",
+     "amministrativa",
+     "economica",
+     "militare"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "Il cristianesimo",
+    "theory": "Si studia il cristianesimo, la sua nascita, la sua diffusione e il suo messaggio.",
+    "sample": "Il cristianesimo nacque come culto monoteista e si diffuse nel mondo romano.",
+    "worked": "Il cristianesimo nacque come culto monoteista e si diffuse nel mondo romano. Si studia il messaggio e la diffusione della nuova religione.",
+    "exercises": [
+     "Il cristianesimo nacque come?",
+     "Il cristianesimo si diffuse?",
+     "Il messaggio cristiano era?",
+     "I cristiani professavano?",
+     "La diffusione fu?"
+    ],
+    "test": [
+     "Quale culto fu il cristianesimo?",
+     "Dove si diffuse il cristianesimo?",
+     "Quale era il messaggio cristiano?",
+     "Cosa professavano i cristiani?",
+     "Come fu la diffusione della religione?"
+    ],
+    "steps": [
+     "Ricordiamo il cristianesimo.",
+     "Studiamo il messaggio.",
+     "Verifichiamo la diffusione."
+    ],
+    "answers": [
+     "culto monoteista",
+     "nel mondo romano",
+     "di amore e carità",
+     "un Dio unico",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "I cristiani e l’Impero",
+    "theory": "Si studia i rapporti tra cristiani e Impero romano, le persecuzioni e il cambiamento.",
+    "sample": "I cristiani subirono persecuzioni, poi l’Impero accettò e poi abbracciarono la nuova religione.",
+    "worked": "I cristiani subirono persecuzioni, poi l’Impero accettò e infine adottò la nuova religione. Si studia il cambiamento dei rapporti.",
+    "exercises": [
+     "I cristiani subirono?",
+     "Le persecuzioni erano?",
+     "L’Impero accettò?",
+     "Il cambiamento fu?",
+     "I rapporti cristiani-impero?"
+    ],
+    "test": [
+     "Quale sofferenza subirono i cristiani?",
+     "Quale trattamento avevano i cristiani?",
+     "Quale posizione ebbe l’Impero verso i cristiani?",
+     "Come fu il cambiamento dei rapporti?",
+     "Quale fu l’evoluzione dei rapporti?"
+    ],
+    "steps": [
+     "Ricordiamo i rapporti.",
+     "Studiamo le persecuzioni.",
+     "Verifichiamo il cambiamento."
+    ],
+    "answers": [
+     "persecuzioni",
+     "duri",
+     "i cristiani",
+     "progressivo",
+     "evolsero"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "Costantino e la Chiesa",
+    "theory": "Si studia Costantino, l’editto di Milano e il ruolo della Chiesa nell’Impero.",
+    "sample": "Costantino emanò l’editto di Milano che concesse libertà di culto ai cristiani.",
+    "worked": "Costantino emanò l’editto di Milano che concesse libertà di culto ai cristiani. Si studia il suo ruolo e l’affermazione della Chiesa.",
+    "exercises": [
+     "Costantino emanò?",
+     "L’editto di Milano concedeva?",
+     "L’editto conteneva?",
+     "Il ruolo della Chiesa?",
+     "Costantino favorì?"
+    ],
+    "test": [
+     "Cosa emanò Costantino?",
+     "Quale provvedimento prese Costantino?",
+     "Cosa concediva l’editto?",
+     "Che ruolo acquisì la Chiesa?",
+     "Che cosa favorì Costantino?"
+    ],
+    "steps": [
+     "Ricordiamo Costantino.",
+     "Studiamo il contenuto e il significato dell’editto.",
+     "Verifichiamo la Chiesa."
+    ],
+    "answers": [
+     "l’editto di Milano",
+     "concesse libertà",
+     "di culto",
+     "crescette",
+     "la Chiesa"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "La Chiesa come istituzione",
+    "theory": "Si studia la Chiesa come istituzione, la sua organizzazione, i vescovi e la sua autorità.",
+    "sample": "La Chiesa si organizzò in una struttura con vescovi e papa che guidava i fedeli.",
+    "worked": "La Chiesa si organizzò in una struttura con vescovi e papa che guidava i fedeli. Si studia l’organizzazione e l’autorità ecclesiastica.",
+    "exercises": [
+     "La Chiesa si organizzò?",
+     "I vescovi erano?",
+     "Il papa era?",
+     "L’autorità della Chiesa?",
+     "La struttura era gerarchica?"
+    ],
+    "test": [
+     "In cosa consisteva l’organizzazione della Chiesa?",
+     "Quale ruolo avevano i vescovi?",
+     "Chi era al centro della Chiesa?",
+     "Quale autorità aveva la Chiesa?",
+     "Come si articolava la struttura ecclesiastica?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Studiamo l’organizzazione.",
+     "Verifichiamo l’autorità."
+    ],
+    "answers": [
+     "in una struttura",
+     "guide delle comunità",
+     "il capo dei fedeli",
+     "morale e spirituale",
+     "gerarchica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "Le invasioni e la crisi",
+    "theory": "Si studia le invasioni barbariche, la crisi dell’Impero e i popoli che lo attaccarono.",
+    "sample": "Nel tardo Impero le invasioni di popoli barbari accelerarono la crisi delle istituzioni.",
+    "worked": "Nel tardo Impero le invasioni di popoli barbari accelerarono la crisi delle istituzioni. Si studia la crisi e gli attacchi all’Impero.",
+    "exercises": [
+     "Le invasioni riguardavano?",
+     "I popoli che attaccarono?",
+     "La crisi dell’Impero?",
+     "Le invasioni accelerarono?",
+     "La crisi fu?"
+    ],
+    "test": [
+     "Quale fenomeno fu le invasioni?",
+     "Quali popoli attaccarono l’Impero?",
+     "Quale processo avvenne nell’Impero?",
+     "Che effetto ebbero le invasioni?",
+     "Che tipo di crisi fu quella romana?"
+    ],
+    "steps": [
+     "Ricordiamo le invasioni.",
+     "Studiamo le cause della crisi dell’Impero d’Occidente.",
+     "Verifichiamo le cause."
+    ],
+    "answers": [
+     "i popoli barbari",
+     "barbari",
+     "delle istituzioni",
+     "la crisi",
+     "gravi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "La fine dell’Impero d’Occidente",
+    "theory": "Si studia la fine dell’Impero d’Occidente, la caduta di Roma e il cambiamento del mondo.",
+    "sample": "Nel 476 cadde l’Impero d’Occidente e il territorio fu diviso tra i popoli barbari.",
+    "worked": "Nel 476 cadde l’Impero d’Occidente e il territorio fu diviso tra i popoli barbari. Si studia la fine dell’Impero e il cambiamento.",
+    "exercises": [
+     "Quando cadde l’Impero d’Occidente?",
+     "L’Impero d’Occidente terminò?",
+     "Il territorio fu?",
+     "I popoli barbari?",
+     "La fine dell’Impero?"
+    ],
+    "test": [
+     "In quale anno cadde l’Impero d’Occidente?",
+     "Quale evento segnò la fine dell’Impero?",
+     "Quale destino toccò al territorio?",
+     "Chi prese il controllo del territorio?",
+     "Che effetto ebbe la fine dell’Impero?"
+    ],
+    "steps": [
+     "Ricordiamo la caduta.",
+     "Studiamo il cambiamento.",
+     "Verifichiamo la fine."
+    ],
+    "answers": [
+     "nel 476",
+     "nel 476",
+     "diviso",
+     "dominarono",
+     "cambiò"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "La diffusione del cristianesimo",
+    "theory": "Si studia la diffusione del cristianesimo, le vie e i mezzi che portarono la nuova religione.",
+    "sample": "Il cristianesimo si diffuse attraverso prediche,comunicazioni e testimonianze nel mondo romano.",
+    "worked": "Il cristianesimo si diffuse attraverso prediche,comunicazioni e testimonianze nel mondo romano. Si studia la diffusione della religione.",
+    "exercises": [
+     "Il cristianesimo si diffuse dove?",
+     "La diffusione avvenne?",
+     "I cristiani diffondevano?",
+     "La rete di diffusione?",
+     "I mezzi erano?"
+    ],
+    "test": [
+     "Quale territorio raggiunse il cristianesimo?",
+     "Quale processo fu la diffusione?",
+     "Cosa diffondevano i cristiani?",
+     "Quale era la rete di diffusione?",
+     "Quali erano i mezzi della diffusione?"
+    ],
+    "steps": [
+     "Ricordiamo la diffusione.",
+     "Studiamo la religione.",
+     "Verifichiamo i mezzi."
+    ],
+    "answers": [
+     "nel mondo romano",
+     "tramite la predicazione",
+     "il messaggio",
+     "religiosa",
+     "vari"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "La Chiesa e i fedeli",
+    "theory": "Si studia la Chiesa e i fedeli, la loro vita, le pratiche e la fede nel mondo romano tardo.",
+    "sample": "La Chiesa guidava i fedeli con pratiche religiose e con la trasmissione della fede.",
+    "worked": "La Chiesa guidava i fedeli con pratiche religiose e con la trasmissione della fede. Si studia la vita dei fedeli e delle comunità.",
+    "exercises": [
+     "La Chiesa guidava?",
+     "I fedeli partecipavano?",
+     "Le pratiche erano?",
+     "La fede era?",
+     "Le comunità erano?"
+    ],
+    "test": [
+     "Chi guidava i fedeli?",
+     "A cosa partecipavano i fedeli?",
+     "Quali erano le pratiche religiose?",
+     "Quale era la fede?",
+     "Quali erano le comunità?"
+    ],
+    "steps": [
+     "Ricordiamo i fedeli.",
+     "Studiamo le pratiche.",
+     "Verifichiamo la fede."
+    ],
+    "answers": [
+     "i fedeli",
+     "alle pratiche",
+     "religiose",
+     "tramandata",
+     "unite"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "Il Medioevo",
+    "theory": "Si studia il Medioevo, il periodo che segue la caduta dell’Impero e le sue caratteristiche.",
+    "sample": "Il Medioevo è il periodo tra la caduta dell’Impero e l’inizio dell’età moderna.",
+    "worked": "Il Medioevo è il periodo tra la caduta dell’Impero e l’inizio dell’età moderna. Si studia le caratteristiche di questo lungo periodo.",
+    "exercises": [
+     "Il Medioevo è il periodo?",
+     "Il Medioevo segue?",
+     "Il Medioevo precede?",
+     "Il Medioevo è un?",
+     "Le caratteristiche erano?"
+    ],
+    "test": [
+     "Quale periodo è il Medioevo?",
+     "Quale evento precede il Medioevo?",
+     "Quale età arriva dopo il Medioevo?",
+     "Che tipo di periodo fu il Medioevo?",
+     "Quali erano le caratteristiche?"
+    ],
+    "steps": [
+     "Ricordiamo il Medioevo.",
+     "Studiamo il periodo.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "tra due età",
+     "la caduta dell’Impero",
+     "l’età moderna",
+     "lungo periodo",
+     "di transizione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "Il feudalesimo",
+    "theory": "Si studia il feudalesimo, la struttura sociale e politica del Medioevo e i suoi rapporti.",
+    "sample": "Il feudalesimo organizzò la società medievale in rapporti tra signori e vassalli.",
+    "worked": "Il feudalesimo organizzò la società medievale in rapporti tra signori e vassalli. Si studia la struttura e i rapporti feudali.",
+    "exercises": [
+     "Il feudalesimo organizzò?",
+     "I rapporti feudali erano?",
+     "I signori erano?",
+     "I vassalli erano?",
+     "La struttura era?"
+    ],
+    "test": [
+     "Quale società organizzò il feudalesimo?",
+     "Quale tipo di rapporti c’era nel feudalesimo?",
+     "Chi erano i signori?",
+     "Chi erano i vassalli?",
+     "Che tipo di struttura fu il feudalesimo?"
+    ],
+    "steps": [
+     "Ricordiamo il feudalesimo.",
+     "Studiamo la società.",
+     "Verifichiamo i rapporti."
+    ],
+    "answers": [
+     "la società medievale",
+     "di dipendenza",
+     "i possidenti",
+     "i difensori",
+     "piramidale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "La Chiesa nel Medioevo",
+    "theory": "Si studia la Chiesa nel Medioevo, il suo potere, la sua cultura e il suo ruolo nella società.",
+    "sample": "La Chiesa fu il centro della vita culturale e il potere principale del Medioevo.",
+    "worked": "La Chiesa fu il centro della vita culturale e il potere principale del Medioevo. Si studia il suo potere e il suo ruolo.",
+    "exercises": [
+     "La Chiesa era il?",
+     "La Chiesa aveva?",
+     "Il potere della Chiesa?",
+     "La Chiesa svolse?",
+     "Il ruolo nella società?"
+    ],
+    "test": [
+     "Quale ruolo aveva la Chiesa nel Medioevo?",
+     "Quale potere aveva la Chiesa?",
+     "Quale tipo di potere era quello ecclesiastico?",
+     "Che funzione svolse la Chiesa?",
+     "Quale ruolo ebbe la Chiesa nella società?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Studiamo il potere politico e morale della Chiesa.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "centro culturale",
+     "potere politico",
+     "spirituale e morale",
+     "una funzione guida",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "I monasteri e la cultura",
+    "theory": "Si studia i monasteri e la cultura medievale, la conservazione e la trasmissione del sapere.",
+    "sample": "I monasteri conservarono i testi antichi e trasmettettero la cultura nel Medioevo.",
+    "worked": "I monasteri conservarono i testi antichi e trasmettettero la cultura nel Medioevo. Si studia il ruolo dei monasteri nella cultura.",
+    "exercises": [
+     "I monasteri conservavano?",
+     "I monasteri trasmettevano?",
+     "I monaci svolvevano?",
+     "La cultura medievale era?",
+     "I monasteri erano?"
+    ],
+    "test": [
+     "Quale opera compivano i monasteri?",
+     "Quale ruolo avevano i monasteri nella cultura?",
+     "Cosa svolgevano i monaci?",
+     "Quale carattere aveva la cultura?",
+     "Che ruolo avevano i monasteri?"
+    ],
+    "steps": [
+     "Ricordiamo i monasteri.",
+     "Studiamo la cultura.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "i testi antichi",
+     "la cultura",
+     "l’attività letteraria",
+     "tramandata",
+     "centri culturali"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "I borghi e le città medievali",
+    "theory": "Si studia i borghi e le città medievali, la loro organizzazione e la vita dei cittadini.",
+    "sample": "I borghi medievali si sviluppavano attorno a un castello o a una chiesa e formavano le città.",
+    "worked": "I borghi medievali si sviluppavano attorno a un castello o a una chiesa e formavano le città. Si studia la vita e l’organizzazione.",
+    "exercises": [
+     "I borghi si sviluppavano?",
+     "I borghi si formavano?",
+     "La vita nelle città era?",
+     "Le città medievali erano?",
+     "I borghi avevano?"
+    ],
+    "test": [
+     "Dove si sviluppavano i borghi medievali?",
+     "Che cosa formavano i borghi?",
+     "Come era la vita nelle città?",
+     "Quale tipo di centri erano le città?",
+     "Quale organizzazione avevano i borghi?"
+    ],
+    "steps": [
+     "Ricordiamo i borghi.",
+     "Studiamo la vita nelle città e i borghi medievali.",
+     "Verifichiamo la vita."
+    ],
+    "answers": [
+     "attorno al castello",
+     "le città",
+     "viva",
+     "centri animati",
+     "una organizzazione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "La fine del Medioevo",
+    "theory": "Si studia la fine del Medioevo, i cambiamenti economici, culturali e politici che prepararono l’età moderna.",
+    "sample": "La fine del Medioevo fu segnata da cambiamenti che prepararono l’età moderna.",
+    "worked": "La fine del Medioevo fu segnata da cambiamenti che prepararono l’età moderna. Si studia i cambiamenti economici e culturali.",
+    "exercises": [
+     "La fine del Medioevo fu?",
+     "I cambiamenti economici erano?",
+     "I cambiamenti culturali?",
+     "I cambiamenti prepararono?",
+     "Il periodo fu?"
+    ],
+    "test": [
+     "Quale fase fu la fine del Medioevo?",
+     "Quale tipo di cambiamenti avvennero?",
+     "Quale effetto ebbero i cambiamenti culturali?",
+     "Che cosa prepararono i cambiamenti?",
+     "Quale periodo fu quello di transizione?"
+    ],
+    "steps": [
+     "Ricordiamo i fatti che segnarono la fine del Medioevo.",
+     "Studiamo i cambiamenti.",
+     "Verifichiamo la transizione."
+    ],
+    "answers": [
+     "di transizione",
+     "economici",
+     "culturali",
+     "l’età moderna",
+     "di cambiamento"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "Il sistema feudale",
+    "theory": "Si studia il sistema feudale, i rapporti di dipendenza e gli elementi che lo componevano.",
+    "sample": "Il sistema feudale era composto da terre, signori e vassalli legati da vincoli reciproci.",
+    "worked": "Il sistema feudale era composto da terre, signori e vassalli legati da vincoli reciproci. Si studia gli elementi del sistema.",
+    "exercises": [
+     "Il sistema feudale era?",
+     "I vincoli erano?",
+     "I signori detenevano?",
+     "I vassalli prestavano?",
+     "La struttura era articolata?"
+    ],
+    "test": [
+     "Quale sistema fu il feudalesimo?",
+     "Quale tipo di vincoli c’erano?",
+     "Cosa detenevano i signori?",
+     "Cosa prestavano i vassalli?",
+     "Come era la struttura feudale?"
+    ],
+    "steps": [
+     "Ricordiamo il sistema.",
+     "Studiamo i vincoli reciproci del sistema feudale.",
+     "Verifichiamo la struttura."
+    ],
+    "answers": [
+     "composto da elementi",
+     "reciproci",
+     "le terre",
+     "servizio",
+     "articolata"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "I popoli e le loro culture",
+    "theory": "Si studia i popoli del Medioevo e le loro culture, i rapporti e gli scambi tra di loro.",
+    "sample": "I popoli del Medioevo avevano culture diverse che si confrontavano e si mescolavano.",
+    "worked": "I popoli del Medioevo avevano culture diverse che si confrontavano e si mescolavano. Si studia le culture e i rapporti.",
+    "exercises": [
+     "I popoli avevano?",
+     "Le culture si confrontavano?",
+     "I rapporti erano?",
+     "La mescola di culture?",
+     "I popoli erano?"
+    ],
+    "test": [
+     "Quale carattere avevano i popoli?",
+     "Come si confrontavano le culture?",
+     "Quale tipo di rapporti c’era?",
+     "Che effetto ebbero gli scambi culturali?",
+     "Quale erano i popoli medievali?"
+    ],
+    "steps": [
+     "Ricordiamo i popoli.",
+     "Studiamo le culture.",
+     "Verifichiamo i rapporti."
+    ],
+    "answers": [
+     "culture diverse",
+     "sì",
+     "vari",
+     "fece circolare",
+     "diversi"
+    ]
+   }
+  }
+ }
+}

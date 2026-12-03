@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "92004b7022f2fe0ff131147e431252918cf4757cf05d8eef95d0512539e30eac",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-02/kc_physik_uesekii_201102-uea.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Physik Gymnasium Sekundarstufe I, Jahrgangsstufe 10: elektromagnetische Induktion, Generator und Transformator, Energieversorgung, Schwingungen und Schall, Atom- und Kernphysik, Radioaktivität und Strahlenschutz; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Elektromagnetische Induktion",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04",
+    "eu-year-de-lower-10-l05"
+   ]
+  },
+  {
+   "title": "Energieversorgung",
+   "keys": [
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09"
+   ]
+  },
+  {
+   "title": "Schwingungen und Schall",
+   "keys": [
+    "eu-year-de-lower-10-l10",
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13"
+   ]
+  },
+  {
+   "title": "Atom- und Kernphysik",
+   "keys": [
+    "eu-year-de-lower-10-l14",
+    "eu-year-de-lower-10-l15",
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18",
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20",
+    "eu-year-de-lower-10-l21"
+   ]
+  },
+  {
+   "title": "Physik in Medizin und Alltag",
+   "keys": [
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24",
+    "eu-year-de-lower-10-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Induktionsspannung",
+    "theory": "Bewegt man einen Magneten in einer Spule oder ändert sich das Magnetfeld in einer Spule, entsteht an ihren Enden eine Spannung. Diese Erscheinung heißt elektromagnetische Induktion (Faraday 1831). Die Induktionsspannung ist umso größer, je schneller sich das Magnetfeld ändert, je stärker der Magnet ist und je mehr Windungen die Spule hat.",
+    "sample": "Ein Stabmagnet wird schnell in eine Spule hineingestoßen und wieder herausgezogen.",
+    "worked": "Das Messgerät schlägt beim Hineinstoßen in die eine, beim Herausziehen in die andere Richtung aus. Ruht der Magnet, zeigt es null.",
+    "exercises": [
+     "Untersuche die Induktionsspannung bei verschiedenen Geschwindigkeiten.",
+     "Warum zeigt das Messgerät bei ruhendem Magnet null?",
+     "Wie hängt die Spannung von der Windungszahl ab?",
+     "Wie kann man die Polung der Induktionsspannung umkehren?",
+     "Plane einen Versuch mit zwei Spulen und einem Schalter."
+    ],
+    "test": [
+     "Wann entsteht eine Induktionsspannung?",
+     "Wer entdeckte die Induktion?",
+     "Was zeigt das Messgerät bei ruhendem Magnet?",
+     "Wovon hängt die Größe der Induktionsspannung ab?",
+     "Was ändert sich beim Herausziehen des Magneten?"
+    ],
+    "steps": [
+     "Schließe die Spule an ein Messgerät an.",
+     "Bewege den Magneten.",
+     "Beobachte Ausschlag und Richtung.",
+     "Verändere Geschwindigkeit oder Windungszahl."
+    ],
+    "answers": [
+     "wenn sich das Magnetfeld in einer Spule ändert",
+     "Michael Faraday",
+     "null",
+     "von Änderungsgeschwindigkeit, Magnetstärke und Windungszahl",
+     "die Richtung des Ausschlags"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Die Lenzsche Regel",
+    "theory": "Der induzierte Strom ist stets so gerichtet, dass sein Magnetfeld der Ursache der Induktion entgegenwirkt. Nähert man einer Spule einen Nordpol, entsteht an dieser Seite ebenfalls ein Nordpol, der den Magneten abbremst. Diese Regel ist eine Folge der Energieerhaltung.",
+    "sample": "Ein Magnet fällt durch ein Kupferrohr deutlich langsamer als durch ein Kunststoffrohr.",
+    "worked": "Im Kupfer werden Ströme induziert, deren Magnetfeld den fallenden Magneten bremst. Im Kunststoff fließt kein Strom.",
+    "exercises": [
+     "Lass einen Magneten durch ein Kupferrohr fallen und miss die Zeit.",
+     "Erkläre den Thomsonschen Ringversuch.",
+     "Warum folgt die Lenzsche Regel aus der Energieerhaltung?",
+     "Wie funktioniert eine Wirbelstrombremse?",
+     "Bestimme den Pol an einer Spule, der sich ein Nordpol nähert."
+    ],
+    "test": [
+     "Was besagt die Lenzsche Regel?",
+     "Welcher Pol entsteht, wenn sich ein Nordpol nähert?",
+     "Warum fällt der Magnet im Kupferrohr langsamer?",
+     "Aus welchem Grundprinzip folgt die Regel?",
+     "Fällt der Magnet im Kunststoffrohr gebremst?"
+    ],
+    "steps": [
+     "Bestimme die Ursache der Induktion.",
+     "Lege fest, wie das Gegenfeld wirken muss.",
+     "Bestimme die Stromrichtung.",
+     "Prüfe die bremsende Wirkung."
+    ],
+    "answers": [
+     "der Induktionsstrom wirkt seiner Ursache entgegen",
+     "ebenfalls ein Nordpol",
+     "induzierte Ströme bremsen ihn",
+     "aus der Energieerhaltung",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Der Generator",
+    "theory": "Ein Generator wandelt Bewegungsenergie in elektrische Energie um. Eine Spule dreht sich in einem Magnetfeld oder ein Magnet dreht sich in Spulen. Dabei ändert sich das Magnetfeld ständig und es entsteht eine Wechselspannung. In Deutschland hat das Netz eine Frequenz von 50 Hz.",
+    "sample": "Ein Fahrraddynamo lässt die Lampe heller leuchten, je schneller man fährt.",
+    "worked": "Der Magnet im Dynamo dreht sich schneller, das Feld ändert sich schneller. Die Induktionsspannung wird größer.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Fahrraddynamos.",
+     "Warum entsteht beim Generator Wechselspannung?",
+     "Was bedeutet eine Frequenz von 50 Hz?",
+     "Vergleiche Generator und Elektromotor.",
+     "Nenne Kraftwerke, in denen Generatoren arbeiten."
+    ],
+    "test": [
+     "Welche Energieumwandlung leistet ein Generator?",
+     "Welche Spannung entsteht im Generator?",
+     "Welche Frequenz hat das deutsche Netz?",
+     "Warum leuchtet die Fahrradlampe bei schneller Fahrt heller?",
+     "Was dreht sich im Generator?"
+    ],
+    "steps": [
+     "Beschreibe die Drehbewegung.",
+     "Erkläre die Änderung des Magnetfelds.",
+     "Leite die Induktionsspannung ab.",
+     "Gib die Energieumwandlung an."
+    ],
+    "answers": [
+     "Bewegungsenergie in elektrische Energie",
+     "Wechselspannung",
+     "50 Hz",
+     "die Induktionsspannung wird größer",
+     "eine Spule oder ein Magnet"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Der Transformator",
+    "theory": "Ein Transformator besteht aus zwei Spulen auf einem gemeinsamen Eisenkern. Wechselstrom in der Primärspule erzeugt ein wechselndes Magnetfeld, das in der Sekundärspule eine Spannung induziert. Für die Spannungen gilt näherungsweise U₂ : U₁ = N₂ : N₁. Ladegeräte setzen 230 V auf wenige Volt herunter.",
+    "sample": "Ein Trafo hat 1000 Windungen primär und 50 sekundär und liegt an 230 V.",
+    "worked": "Die Sekundärspannung beträgt 230 V · 50 : 1000 = 11,5 V. Der Trafo setzt die Spannung also auf ein Zwanzigstel herab.",
+    "exercises": [
+     "Berechne die Sekundärspannung bei 500 und 2000 Windungen an 230 V.",
+     "Warum funktioniert ein Transformator nur mit Wechselspannung?",
+     "Wozu braucht ein Handy-Ladegerät einen Transformator?",
+     "Welches Windungsverhältnis braucht man für 230 V auf 6 V?",
+     "Baue einen Modelltransformator und miss die Spannungen."
+    ],
+    "test": [
+     "Woraus besteht ein Transformator?",
+     "Wie lautet das Spannungsgesetz des Trafos?",
+     "Welche Sekundärspannung ergibt sich im Beispiel?",
+     "Warum braucht ein Trafo Wechselstrom?",
+     "Wofür nutzen Ladegeräte Trafos?"
+    ],
+    "steps": [
+     "Bestimme die Windungszahlen.",
+     "Bilde das Verhältnis N₂ : N₁.",
+     "Multipliziere mit U₁.",
+     "Prüfe, ob herauf- oder heruntertransformiert wird."
+    ],
+    "answers": [
+     "aus zwei Spulen auf einem Eisenkern",
+     "U₂ : U₁ = N₂ : N₁",
+     "11,5 V",
+     "nur ein wechselndes Feld induziert",
+     "um die Spannung herabzusetzen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Hochspannung und Energieübertragung",
+    "theory": "Bei der Übertragung über lange Leitungen geht Energie als Wärme verloren; die Verluste wachsen mit dem Quadrat der Stromstärke. Deshalb transformiert man die Spannung auf 110 kV bis 380 kV herauf: Bei gleicher Leistung ist die Stromstärke dann viel kleiner. In der Nähe der Verbraucher wird die Spannung wieder heruntertransformiert.",
+    "sample": "Eine Leistung von 1 MW soll übertragen werden, einmal bei 10 kV, einmal bei 100 kV.",
+    "worked": "Bei 10 kV fließen 100 A, bei 100 kV nur 10 A. Die Wärmeverluste sinken auf ein Hundertstel.",
+    "exercises": [
+     "Berechne die Stromstärke für 2 MW bei 20 kV und bei 200 kV.",
+     "Warum nutzt man Hochspannung für Überlandleitungen?",
+     "Beschreibe die Spannungsebenen vom Kraftwerk zur Steckdose.",
+     "Warum sind Hochspannungsleitungen so hoch aufgehängt?",
+     "Wie wirken sich Verluste auf die Stromkosten aus?"
+    ],
+    "test": [
+     "Womit wachsen die Leitungsverluste?",
+     "Auf welche Spannungen transformiert man herauf?",
+     "Welche Stromstärke fließt im Beispiel bei 100 kV?",
+     "Auf welchen Bruchteil sinken die Verluste im Beispiel?",
+     "Wo wird die Spannung wieder herabgesetzt?"
+    ],
+    "steps": [
+     "Berechne die Stromstärke I = P : U.",
+     "Vergleiche die Stromstärken.",
+     "Bestimme das Verlustverhältnis über I².",
+     "Begründe die Wahl der Spannung."
+    ],
+    "answers": [
+     "mit dem Quadrat der Stromstärke",
+     "auf 110 kV bis 380 kV",
+     "10 A",
+     "auf ein Hundertstel",
+     "in der Nähe der Verbraucher"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Kraftwerke im Überblick",
+    "theory": "In Wärmekraftwerken wird Brennstoff verbrannt oder Kernenergie genutzt, um Wasser zu verdampfen; der Dampf treibt eine Turbine und einen Generator an. Wasser- und Windkraftwerke treiben den Generator direkt an, Photovoltaik wandelt Licht ohne Generator in elektrische Energie um. Wärmekraftwerke haben Wirkungsgrade von etwa 35 bis 60 Prozent.",
+    "sample": "Ein Kohlekraftwerk wandelt aus 100 Teilen chemischer Energie etwa 40 Teile elektrische Energie.",
+    "worked": "Die übrigen 60 Teile gehen als Abwärme an Kühlturm und Umgebung. Kraft-Wärme-Kopplung nutzt einen Teil davon zum Heizen.",
+    "exercises": [
+     "Zeichne ein Energieflussdiagramm eines Kohlekraftwerks.",
+     "Vergleiche Wärme-, Wasser- und Windkraftwerk.",
+     "Warum braucht ein Wärmekraftwerk einen Kühlturm?",
+     "Was ist Kraft-Wärme-Kopplung?",
+     "Wie funktioniert eine Solarzelle grundsätzlich?"
+    ],
+    "test": [
+     "Was treibt in Wärmekraftwerken die Turbine an?",
+     "Welcher Wirkungsgrad ist für Wärmekraftwerke typisch?",
+     "Wie viel Abwärme entsteht im Beispiel?",
+     "Welche Anlage braucht keinen Generator?",
+     "Was nutzt die Kraft-Wärme-Kopplung?"
+    ],
+    "steps": [
+     "Bestimme die Primärenergie.",
+     "Verfolge die Umwandlungskette.",
+     "Bestimme Nutzenergie und Verluste.",
+     "Berechne den Wirkungsgrad."
+    ],
+    "answers": [
+     "Wasserdampf",
+     "etwa 35 bis 60 Prozent",
+     "60 Teile",
+     "die Photovoltaikanlage",
+     "die Abwärme zum Heizen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Erneuerbare Energien",
+    "theory": "Erneuerbare Energien stammen aus Quellen, die sich ständig erneuern: Sonne, Wind, Wasser, Biomasse und Erdwärme. In Deutschland liefern sie inzwischen mehr als die Hälfte des Stroms. Herausforderungen sind die schwankende Erzeugung und die Speicherung, etwa in Pumpspeicherwerken, Batterien oder als Wasserstoff.",
+    "sample": "An einem windstillen Winterabend liefern Wind- und Solaranlagen wenig Strom.",
+    "worked": "Dann müssen Speicher, andere Kraftwerke oder Stromimporte einspringen. Netze und Speicher werden deshalb ausgebaut.",
+    "exercises": [
+     "Nenne fünf erneuerbare Energiequellen und ihre Kraftwerke.",
+     "Warum schwankt die Erzeugung von Wind- und Solarstrom?",
+     "Wie funktioniert ein Pumpspeicherwerk?",
+     "Diskutiere Vor- und Nachteile der Windkraft.",
+     "Recherchiere den Anteil erneuerbarer Energien in Hessen."
+    ],
+    "test": [
+     "Was sind erneuerbare Energien?",
+     "Welchen Anteil am Strom haben sie in Deutschland etwa?",
+     "Was ist die größte Herausforderung?",
+     "Was passiert an einem windstillen Winterabend?",
+     "Nenne eine Speichermöglichkeit."
+    ],
+    "steps": [
+     "Bestimme die Energiequelle.",
+     "Beschreibe die Umwandlung.",
+     "Bewerte Verfügbarkeit und Speicherbarkeit.",
+     "Wäge Vor- und Nachteile ab."
+    ],
+    "answers": [
+     "Energie aus sich erneuernden Quellen",
+     "mehr als die Hälfte",
+     "die schwankende Erzeugung",
+     "es wird wenig Strom erzeugt",
+     "das Pumpspeicherwerk"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Energie und Klima",
+    "theory": "Beim Verbrennen von Kohle, Öl und Gas entsteht Kohlenstoffdioxid. Es verstärkt den natürlichen Treibhauseffekt: Die Erdoberfläche gibt Wärmestrahlung ab, die von Treibhausgasen teilweise zurückgehalten wird. Mehr CO₂ führt zu einer Erwärmung der Erde. Energiesparen und erneuerbare Energien verringern den Ausstoß.",
+    "sample": "Eine Kilowattstunde Kohlestrom verursacht etwa 1 kg CO₂, Windstrom nur etwa 10 g.",
+    "worked": "Der Umstieg auf Windstrom spart pro kWh rund 99 Prozent der Emissionen. Bei 3000 kWh im Jahr sind das fast 3 Tonnen CO₂.",
+    "exercises": [
+     "Erkläre den natürlichen Treibhauseffekt.",
+     "Warum verstärkt CO₂ den Treibhauseffekt?",
+     "Berechne die CO₂-Einsparung bei 3000 kWh Ökostrom pro Jahr.",
+     "Nenne Maßnahmen zum Klimaschutz in deiner Schule.",
+     "Was ist der Unterschied zwischen Wetter und Klima?"
+    ],
+    "test": [
+     "Welches Gas entsteht beim Verbrennen fossiler Stoffe?",
+     "Was halten Treibhausgase zurück?",
+     "Wie viel CO₂ verursacht 1 kWh Kohlestrom etwa?",
+     "Welche Folge hat mehr CO₂ in der Atmosphäre?",
+     "Was verringert den CO₂-Ausstoß?"
+    ],
+    "steps": [
+     "Bestimme den Energieverbrauch.",
+     "Wähle den passenden CO₂-Faktor.",
+     "Berechne die Emissionen.",
+     "Vergleiche Alternativen."
+    ],
+    "answers": [
+     "Kohlenstoffdioxid",
+     "Wärmestrahlung der Erde",
+     "etwa 1 kg",
+     "eine Erwärmung der Erde",
+     "Energiesparen und erneuerbare Energien"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Elektromobilität",
+    "theory": "Elektroautos werden von Elektromotoren angetrieben und speichern Energie in Lithium-Ionen-Akkus. Elektromotoren haben einen Wirkungsgrad von über 90 Prozent, Verbrennungsmotoren nur etwa 30 Prozent. Beim Bremsen arbeitet der Motor als Generator und lädt den Akku (Rekuperation). Die Klimabilanz hängt stark davon ab, wie der Ladestrom erzeugt wird.",
+    "sample": "Ein Elektroauto braucht 15 kWh für 100 km.",
+    "worked": "Bei 35 Cent pro kWh kosten 100 km etwa 5,25 Euro. Mit Ökostrom entstehen dabei kaum CO₂-Emissionen.",
+    "exercises": [
+     "Berechne die Energiekosten für 12 000 km mit 17 kWh pro 100 km.",
+     "Erkläre die Rekuperation beim Bremsen.",
+     "Vergleiche die Wirkungsgrade von Elektro- und Verbrennungsmotor.",
+     "Warum hängt die Klimabilanz vom Strommix ab?",
+     "Diskutiere Vor- und Nachteile der Elektromobilität."
+    ],
+    "test": [
+     "Wie speichern Elektroautos Energie?",
+     "Welchen Wirkungsgrad hat ein Elektromotor?",
+     "Was kosten 100 km im Beispiel?",
+     "Was ist Rekuperation?",
+     "Wovon hängt die Klimabilanz ab?"
+    ],
+    "steps": [
+     "Bestimme den Verbrauch pro 100 km.",
+     "Rechne auf die Strecke hoch.",
+     "Multipliziere mit dem Strompreis.",
+     "Vergleiche mit einem Benziner."
+    ],
+    "answers": [
+     "in Lithium-Ionen-Akkus",
+     "über 90 Prozent",
+     "etwa 5,25 Euro",
+     "Laden des Akkus beim Bremsen",
+     "von der Erzeugung des Ladestroms"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Mechanische Schwingungen",
+    "theory": "Ein Pendel oder eine Feder mit Masse schwingt periodisch um eine Ruhelage. Die Amplitude ist die größte Auslenkung, die Periodendauer T die Zeit für eine volle Schwingung, die Frequenz f = 1 : T die Zahl der Schwingungen pro Sekunde, gemessen in Hertz. Die Periodendauer eines Fadenpendels hängt von der Länge ab, nicht von der Masse.",
+    "sample": "Ein Pendel führt 10 Schwingungen in 20 Sekunden aus.",
+    "worked": "Die Periodendauer beträgt 20 s : 10 = 2 s, die Frequenz f = 1 : 2 s = 0,5 Hz.",
+    "exercises": [
+     "Miss die Periodendauer eines Fadenpendels.",
+     "Untersuche, ob die Masse die Periodendauer beeinflusst.",
+     "Berechne die Frequenz bei T = 0,25 s.",
+     "Wie verändert eine längere Pendelschnur die Schwingung?",
+     "Nenne Schwingungen aus dem Alltag."
+    ],
+    "test": [
+     "Was ist die Amplitude?",
+     "Was ist die Periodendauer?",
+     "Welche Frequenz hat das Pendel im Beispiel?",
+     "Wovon hängt die Periodendauer des Fadenpendels ab?",
+     "In welcher Einheit misst man Frequenz?"
+    ],
+    "steps": [
+     "Lenke das Pendel aus.",
+     "Miss die Zeit für zehn Schwingungen.",
+     "Danach: Teile durch zehn.",
+     "Berechne die Frequenz."
+    ],
+    "answers": [
+     "die größte Auslenkung",
+     "die Zeit für eine volle Schwingung",
+     "0,5 Hz",
+     "von der Länge",
+     "in Hertz"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Schall: Entstehung und Ausbreitung",
+    "theory": "Schall entsteht durch schwingende Körper und breitet sich als Druckschwankung in Luft, Wasser oder festen Stoffen aus. Im Vakuum gibt es keinen Schall. In Luft beträgt die Schallgeschwindigkeit etwa 340 m/s, in Wasser etwa 1500 m/s. Die Frequenz bestimmt die Tonhöhe, die Amplitude die Lautstärke.",
+    "sample": "Nach einem Blitz hört man den Donner 6 Sekunden später.",
+    "worked": "Der Schall legt in 6 s etwa 2 km zurück. Das Gewitter ist also rund 2 km entfernt.",
+    "exercises": [
+     "Bestimme die Entfernung eines Gewitters bei 9 s Verzögerung.",
+     "Warum gibt es im Weltraum keinen Schall?",
+     "Wie verändert sich der Ton einer Gitarrensaite, wenn man sie kürzer macht?",
+     "Untersuche Schall mit einem Oszilloskop oder einer App.",
+     "Warum hört man einen Zug früher über die Schienen?"
+    ],
+    "test": [
+     "Wodurch entsteht Schall?",
+     "Wie schnell ist Schall in Luft?",
+     "Wie weit ist das Gewitter im Beispiel entfernt?",
+     "Was bestimmt die Tonhöhe?",
+     "Breitet sich Schall im Vakuum aus?"
+    ],
+    "steps": [
+     "Miss die Zeit zwischen Blitz und Donner.",
+     "Multipliziere mit 340 m/s.",
+     "Danach: Rechne in km um.",
+     "Gib die Entfernung an."
+    ],
+    "answers": [
+     "durch schwingende Körper",
+     "etwa 340 m/s",
+     "etwa 2 km",
+     "die Frequenz",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Hörbereich, Lärm und Ultraschall",
+    "theory": "Menschen hören Frequenzen von etwa 16 Hz bis 20 000 Hz; mit dem Alter sinkt die obere Grenze. Darunter liegt Infraschall, darüber Ultraschall. Der Schallpegel wird in Dezibel (dB) angegeben; ab etwa 85 dB drohen bei längerer Einwirkung Hörschäden. Ultraschall nutzt man in der Medizin und beim Echolot.",
+    "sample": "Ein Echolot sendet Ultraschall und empfängt das Echo vom Meeresboden nach 0,4 s.",
+    "worked": "Der Schall braucht für den einfachen Weg 0,2 s. Bei 1500 m/s ist das Wasser 300 m tief.",
+    "exercises": [
+     "Berechne die Meerestiefe bei 1,2 s Echolaufzeit.",
+     "Miss mit einer App Schallpegel in der Schule.",
+     "Warum sind laute Kopfhörer gefährlich?",
+     "Wie nutzen Fledermäuse Ultraschall?",
+     "Wie entsteht ein Ultraschallbild in der Medizin?"
+    ],
+    "test": [
+     "Welche Frequenzen hört der Mensch?",
+     "Wie heißt Schall oberhalb des Hörbereichs?",
+     "Wie tief ist das Wasser im Beispiel?",
+     "Ab welchem Pegel drohen Hörschäden?",
+     "In welcher Einheit gibt man den Schallpegel an?"
+    ],
+    "steps": [
+     "Miss die Laufzeit des Echos.",
+     "Danach: Halbiere die Zeit.",
+     "Multipliziere mit der Schallgeschwindigkeit.",
+     "Gib die Entfernung an."
+    ],
+    "answers": [
+     "etwa 16 Hz bis 20 000 Hz",
+     "Ultraschall",
+     "300 m",
+     "ab etwa 85 dB",
+     "in Dezibel"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Resonanz",
+    "theory": "Wird ein schwingungsfähiges System periodisch angestoßen, schwingt es besonders stark, wenn die Anregungsfrequenz mit seiner Eigenfrequenz übereinstimmt. Diese Erscheinung heißt Resonanz. Sie ist bei Musikinstrumenten erwünscht, kann aber Brücken, Maschinen und Gebäude gefährden.",
+    "sample": "Ein Kind auf einer Schaukel wird immer im richtigen Moment angeschubst.",
+    "worked": "Die Anstöße passen zur Eigenfrequenz der Schaukel. Mit kleinen Kräften wird die Schwingung immer größer.",
+    "exercises": [
+     "Erkläre Resonanz am Beispiel der Schaukel.",
+     "Warum dürfen Soldaten nicht im Gleichschritt über Brücken marschieren?",
+     "Wie nutzen Gitarren den Resonanzkörper?",
+     "Untersuche Resonanz mit zwei gleichen Stimmgabeln.",
+     "Wie verhindert man gefährliche Resonanz in Gebäuden?"
+    ],
+    "test": [
+     "Was ist Resonanz?",
+     "Wann schwingt ein System besonders stark?",
+     "Warum wird die Schaukel im Beispiel immer höher?",
+     "Wo ist Resonanz erwünscht?",
+     "Wann kann Resonanz gefährlich werden?"
+    ],
+    "steps": [
+     "Bestimme die Eigenfrequenz.",
+     "Bestimme die Anregungsfrequenz.",
+     "Danach: Vergleiche beide.",
+     "Sage die Amplitude voraus."
+    ],
+    "answers": [
+     "starkes Mitschwingen bei passender Anregung",
+     "wenn Anregung und Eigenfrequenz übereinstimmen",
+     "die Anstöße passen zur Eigenfrequenz",
+     "bei Musikinstrumenten",
+     "bei Brücken und Gebäuden"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Vom Atommodell zum Atomkern",
+    "theory": "Rutherford schoss 1911 Alphateilchen auf eine dünne Goldfolie. Fast alle flogen hindurch, wenige wurden stark abgelenkt. Daraus folgte: Das Atom besteht fast nur aus leerem Raum mit einem winzigen, positiv geladenen, sehr dichten Kern, um den Elektronen kreisen. Der Kern ist etwa 100 000-mal kleiner als das Atom.",
+    "sample": "Wäre ein Atomkern so groß wie ein Fußball im Stadionmittelpunkt, lägen die Elektronen etwa am Stadionrand.",
+    "worked": "Dazwischen ist leerer Raum. Trotzdem steckt fast die ganze Masse im Kern.",
+    "exercises": [
+     "Beschreibe den Rutherfordschen Streuversuch.",
+     "Welche Schlüsse zog Rutherford aus den Ergebnissen?",
+     "Vergleiche die Größe von Atom und Kern mit einem Modell.",
+     "Warum flogen die meisten Alphateilchen durch?",
+     "Zeichne das Kern-Hülle-Modell."
+    ],
+    "test": [
+     "Was beschoss Rutherford?",
+     "Was bewiesen die wenigen stark abgelenkten Teilchen?",
+     "Wie viel kleiner ist der Kern als das Atom?",
+     "Wo steckt fast die ganze Masse des Atoms?",
+     "Welche Ladung hat der Atomkern?"
+    ],
+    "steps": [
+     "Beschreibe den Versuchsaufbau.",
+     "Notiere die Beobachtungen.",
+     "Leite die Folgerungen ab.",
+     "Formuliere das Modell."
+    ],
+    "answers": [
+     "eine dünne Goldfolie mit Alphateilchen",
+     "einen kleinen dichten Kern",
+     "etwa 100 000-mal",
+     "im Kern",
+     "positiv"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Aufbau des Atomkerns und Isotope",
+    "theory": "Atomkerne bestehen aus Protonen und Neutronen, den Nukleonen. Die Protonenzahl (Ordnungszahl) bestimmt das Element, die Massenzahl ist die Summe aus Protonen und Neutronen. Atome eines Elements mit unterschiedlicher Neutronenzahl heißen Isotope, zum Beispiel Kohlenstoff-12 und Kohlenstoff-14.",
+    "sample": "Uran-235 hat 92 Protonen.",
+    "worked": "Seine Neutronenzahl beträgt 235 − 92 = 143. Uran-238 hat drei Neutronen mehr.",
+    "exercises": [
+     "Bestimme Protonen und Neutronen von Sauerstoff-16.",
+     "Erkläre den Begriff Isotop am Beispiel Wasserstoff.",
+     "Wie viele Neutronen hat Kohlenstoff-14?",
+     "Lies Kerndaten aus einer Nuklidkarte ab.",
+     "Warum haben Isotope gleiche chemische Eigenschaften?"
+    ],
+    "test": [
+     "Woraus bestehen Atomkerne?",
+     "Was bestimmt das Element?",
+     "Wie viele Neutronen hat Uran-235?",
+     "Was sind Isotope?",
+     "Was ist die Massenzahl?"
+    ],
+    "steps": [
+     "Lies die Ordnungszahl ab.",
+     "Lies die Massenzahl ab.",
+     "Berechne die Neutronenzahl.",
+     "Ordne das Isotop ein."
+    ],
+    "answers": [
+     "aus Protonen und Neutronen",
+     "die Protonenzahl",
+     "143",
+     "Atome mit unterschiedlicher Neutronenzahl",
+     "Summe aus Protonen und Neutronen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Radioaktive Strahlung",
+    "theory": "Instabile Atomkerne zerfallen von selbst und senden dabei Strahlung aus. Alphastrahlung besteht aus Heliumkernen und wird schon von Papier abgeschirmt. Betastrahlung besteht aus Elektronen und wird von wenigen Millimetern Aluminium gestoppt. Gammastrahlung ist energiereiche elektromagnetische Strahlung und wird erst durch dicke Bleischichten stark geschwächt.",
+    "sample": "Ein Präparat wird mit einem Zählrohr untersucht; ein Blatt Papier verringert die Zählrate kaum, eine Bleiplatte stark.",
+    "worked": "Das Präparat sendet vor allem Gammastrahlung aus. Alphastrahlung wäre schon vom Papier gestoppt worden.",
+    "exercises": [
+     "Ordne Abschirmungen den drei Strahlungsarten zu.",
+     "Wie weist man radioaktive Strahlung nach?",
+     "Warum ist Alphastrahlung im Körper besonders gefährlich?",
+     "Was ist die natürliche Strahlenbelastung?",
+     "Bestimme die Strahlungsart aus Abschirmversuchen."
+    ],
+    "test": [
+     "Was sendet ein instabiler Kern aus?",
+     "Woraus besteht Alphastrahlung?",
+     "Was stoppt Betastrahlung?",
+     "Welche Strahlung sendet das Präparat im Beispiel aus?",
+     "Was schwächt Gammastrahlung stark?"
+    ],
+    "steps": [
+     "Zuerst: Miss die Nullrate.",
+     "Miss die Zählrate ohne Abschirmung.",
+     "Miss mit Papier, Aluminium und Blei.",
+     "Schließe auf die Strahlungsart."
+    ],
+    "answers": [
+     "radioaktive Strahlung",
+     "aus Heliumkernen",
+     "wenige Millimeter Aluminium",
+     "Gammastrahlung",
+     "dicke Bleischichten"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Halbwertszeit",
+    "theory": "Radioaktiver Zerfall ist zufällig: Man kann nicht sagen, wann ein einzelner Kern zerfällt. Für viele Kerne gilt aber: Nach der Halbwertszeit ist die Hälfte zerfallen. Sie beträgt bei Iod-131 etwa 8 Tage, bei Kohlenstoff-14 etwa 5730 Jahre, bei Uran-238 etwa 4,5 Milliarden Jahre.",
+    "sample": "Ein Präparat mit Iod-131 hat anfangs eine Aktivität von 800 Bq.",
+    "worked": "Nach 8 Tagen sind es 400 Bq, nach 16 Tagen 200 Bq, nach 24 Tagen 100 Bq.",
+    "exercises": [
+     "Berechne die verbleibende Menge nach vier Halbwertszeiten.",
+     "Wie funktioniert die Altersbestimmung mit C-14?",
+     "Warum ist Atommüll so lange gefährlich?",
+     "Simuliere den Zerfall mit Würfeln.",
+     "Zeichne eine Zerfallskurve."
+    ],
+    "test": [
+     "Was ist die Halbwertszeit?",
+     "Kann man den Zerfall eines einzelnen Kerns vorhersagen?",
+     "Welche Aktivität hat das Präparat nach 16 Tagen?",
+     "Wie lang ist die Halbwertszeit von C-14?",
+     "In welcher Einheit misst man die Aktivität?"
+    ],
+    "steps": [
+     "Notiere Anfangswert und Halbwertszeit.",
+     "Bestimme die Zahl der Halbwertszeiten.",
+     "Halbiere entsprechend oft.",
+     "Gib den Restwert an."
+    ],
+    "answers": [
+     "die Zeit, nach der die Hälfte zerfallen ist",
+     "nein",
+     "200 Bq",
+     "etwa 5730 Jahre",
+     "in Becquerel"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Wirkung von Strahlung und Strahlenschutz",
+    "theory": "Radioaktive Strahlung ionisiert Atome und kann Zellen und Erbgut schädigen. Die Wirkung auf den Menschen beschreibt die effektive Dosis in Sievert (Sv). In Deutschland beträgt die natürliche Belastung etwa 2 mSv pro Jahr. Die Grundregeln des Strahlenschutzes sind Abstand, Abschirmung, kurze Aufenthaltsdauer und keine Aufnahme in den Körper.",
+    "sample": "Eine Röntgenaufnahme der Lunge bringt etwa 0,02 mSv.",
+    "worked": "Das entspricht etwa dreieinhalb Tagen natürlicher Belastung. Unnötige Aufnahmen vermeidet man trotzdem.",
+    "exercises": [
+     "Nenne die vier Regeln des Strahlenschutzes.",
+     "Vergleiche medizinische und natürliche Strahlenbelastung.",
+     "Warum ist ionisierende Strahlung gefährlich?",
+     "Wie schützen sich Beschäftigte in der Radiologie?",
+     "Was bedeutet das Strahlenwarnzeichen?"
+    ],
+    "test": [
+     "Was bewirkt ionisierende Strahlung in Zellen?",
+     "In welcher Einheit gibt man die Dosis an?",
+     "Wie hoch ist die natürliche Jahresbelastung in Deutschland?",
+     "Welche Dosis bringt eine Lungenaufnahme etwa?",
+     "Welche Regeln gelten im Strahlenschutz?"
+    ],
+    "steps": [
+     "Bestimme die Strahlungsquelle.",
+     "Schätze die Dosis ab.",
+     "Vergleiche mit der natürlichen Belastung.",
+     "Wähle Schutzmaßnahmen."
+    ],
+    "answers": [
+     "sie kann Zellen und Erbgut schädigen",
+     "in Sievert",
+     "etwa 2 mSv",
+     "etwa 0,02 mSv",
+     "Abstand, Abschirmung, kurze Dauer, keine Aufnahme"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Kernspaltung",
+    "theory": "Trifft ein Neutron einen Uran-235-Kern, kann dieser in zwei mittelschwere Kerne zerfallen; dabei werden zwei bis drei Neutronen und viel Energie frei. Die freigesetzten Neutronen können weitere Kerne spalten: eine Kettenreaktion. Im Kernkraftwerk wird sie gesteuert, in einer Atombombe läuft sie unkontrolliert ab. Deutschland hat 2023 seine letzten Kernkraftwerke abgeschaltet.",
+    "sample": "Im Reaktor fangen Steuerstäbe aus Cadmium oder Bor überschüssige Neutronen ein.",
+    "worked": "Im Mittel löst jede Spaltung genau eine weitere aus. So bleibt die Leistung konstant.",
+    "exercises": [
+     "Beschreibe die Kettenreaktion mit einer Skizze.",
+     "Welche Aufgabe haben Steuerstäbe?",
+     "Warum entsteht bei der Spaltung radioaktiver Abfall?",
+     "Diskutiere Vor- und Nachteile der Kernenergie.",
+     "Wann wurden in Deutschland die letzten Kernkraftwerke abgeschaltet?"
+    ],
+    "test": [
+     "Was löst die Spaltung von Uran-235 aus?",
+     "Was wird bei der Spaltung frei?",
+     "Was ist eine Kettenreaktion?",
+     "Was machen die Steuerstäbe im Beispiel?",
+     "Wann schaltete Deutschland seine letzten Kernkraftwerke ab?"
+    ],
+    "steps": [
+     "Beschreibe das auslösende Neutron.",
+     "Nenne die Spaltprodukte.",
+     "Zähle die freigesetzten Neutronen.",
+     "Erkläre die Steuerung."
+    ],
+    "answers": [
+     "ein Neutron",
+     "Energie und Neutronen",
+     "fortgesetzte Spaltungen durch freie Neutronen",
+     "sie fangen Neutronen ein",
+     "2023"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Kernfusion",
+    "theory": "Bei der Kernfusion verschmelzen leichte Kerne wie Wasserstoff zu schwereren Kernen wie Helium. Dabei wird sehr viel Energie frei. In der Sonne läuft die Fusion bei rund 15 Millionen Grad im Kern ab. Auf der Erde versucht man, Fusion in Anlagen wie ITER kontrolliert nutzbar zu machen; dafür braucht man Temperaturen von über 100 Millionen Grad.",
+    "sample": "Die Sonne wandelt pro Sekunde etwa 600 Millionen Tonnen Wasserstoff in Helium um.",
+    "worked": "Dabei verliert sie Masse, die als Energie abgestrahlt wird. Ein Teil davon erreicht als Licht die Erde.",
+    "exercises": [
+     "Vergleiche Kernspaltung und Kernfusion.",
+     "Warum braucht Fusion so hohe Temperaturen?",
+     "Woher bekommt die Sonne ihre Energie?",
+     "Welche Vorteile hätte ein Fusionskraftwerk?",
+     "Recherchiere den Stand des ITER-Projekts."
+    ],
+    "test": [
+     "Was passiert bei der Kernfusion?",
+     "Wie heiß ist der Sonnenkern etwa?",
+     "Wie viel Wasserstoff wandelt die Sonne pro Sekunde um?",
+     "Wie heißt ein internationales Fusionsprojekt?",
+     "Welche Temperaturen braucht Fusion auf der Erde?"
+    ],
+    "steps": [
+     "Nenne die Ausgangskerne.",
+     "Danach: Nenne das Produkt.",
+     "Beschreibe die Bedingungen.",
+     "Erkläre die Energiefreisetzung."
+    ],
+    "answers": [
+     "leichte Kerne verschmelzen",
+     "rund 15 Millionen Grad",
+     "etwa 600 Millionen Tonnen",
+     "ITER",
+     "über 100 Millionen Grad"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Radioaktive Abfälle und Endlagerung",
+    "theory": "Abgebrannte Brennelemente enthalten Spaltprodukte, die über sehr lange Zeiträume stark strahlen. Sie müssen sicher von der Umwelt abgeschirmt werden. In Deutschland sucht die Bundesgesellschaft für Endlagerung einen Standort in tiefen geologischen Schichten aus Salz, Ton oder Kristallin, der für eine Million Jahre sicher sein soll.",
+    "sample": "Plutonium-239 hat eine Halbwertszeit von etwa 24 000 Jahren.",
+    "worked": "Nach 240 000 Jahren, also zehn Halbwertszeiten, ist noch etwa ein Tausendstel übrig. Deshalb braucht man sehr langfristige Lösungen.",
+    "exercises": [
+     "Berechne den Rest von Pu-239 nach fünf Halbwertszeiten.",
+     "Welche Gesteine kommen für ein Endlager infrage?",
+     "Warum ist die Endlagersuche politisch schwierig?",
+     "Was ist ein Zwischenlager?",
+     "Diskutiere, wie man künftige Generationen warnen kann."
+    ],
+    "test": [
+     "Warum sind abgebrannte Brennelemente gefährlich?",
+     "Wer sucht in Deutschland einen Endlagerstandort?",
+     "Für welchen Zeitraum soll das Endlager sicher sein?",
+     "Wie viel Pu-239 ist nach zehn Halbwertszeiten übrig?",
+     "Welche Gesteinsarten werden untersucht?"
+    ],
+    "steps": [
+     "Bestimme die Halbwertszeit.",
+     "Bestimme den Zeitraum.",
+     "Berechne den Restanteil.",
+     "Bewerte die Anforderungen an das Lager."
+    ],
+    "answers": [
+     "sie strahlen sehr lange stark",
+     "die Bundesgesellschaft für Endlagerung",
+     "eine Million Jahre",
+     "etwa ein Tausendstel",
+     "Salz, Ton und Kristallin"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Röntgenstrahlung und bildgebende Verfahren",
+    "theory": "Röntgenstrahlung ist energiereiche elektromagnetische Strahlung. Sie durchdringt Weichteile leichter als Knochen, deshalb erscheinen Knochen auf dem Röntgenbild hell. Die Computertomografie setzt viele Aufnahmen zu Schnittbildern zusammen. Magnetresonanztomografie und Ultraschall kommen ganz ohne ionisierende Strahlung aus.",
+    "sample": "Auf einem Röntgenbild der Hand erkennt man einen Knochenbruch als dunkle Linie im hellen Knochen.",
+    "worked": "An der Bruchstelle ist kein Knochen, die Strahlung geht durch. Der Film wird dort stärker geschwärzt.",
+    "exercises": [
+     "Erkläre, warum Knochen auf Röntgenbildern hell erscheinen.",
+     "Vergleiche Röntgen, CT, MRT und Ultraschall.",
+     "Welche Verfahren nutzen keine ionisierende Strahlung?",
+     "Warum trägt man beim Röntgen eine Bleischürze?",
+     "Wer entdeckte die Röntgenstrahlung und wann?"
+    ],
+    "test": [
+     "Was ist Röntgenstrahlung?",
+     "Warum erscheinen Knochen hell?",
+     "Wie zeigt sich ein Bruch im Beispiel?",
+     "Was macht die Computertomografie?",
+     "Welches Verfahren nutzt Magnetfelder statt Strahlung?"
+    ],
+    "steps": [
+     "Bestimme das Gewebe.",
+     "Schätze die Durchlässigkeit ab.",
+     "Leite die Helligkeit im Bild ab.",
+     "Zum Schluss: Deute das Bild."
+    ],
+    "answers": [
+     "energiereiche elektromagnetische Strahlung",
+     "sie lassen weniger Strahlung durch",
+     "als dunkle Linie",
+     "sie erzeugt Schnittbilder",
+     "die Magnetresonanztomografie"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Elektromagnetische Wellen im Alltag",
+    "theory": "Radiowellen, Mikrowellen, Infrarot, sichtbares Licht, Ultraviolett, Röntgen- und Gammastrahlung bilden das elektromagnetische Spektrum. Alle breiten sich mit Lichtgeschwindigkeit aus, etwa 300 000 km/s, und unterscheiden sich in Wellenlänge und Energie. Handy, WLAN, Mikrowellenherd und Fernbedienung nutzen verschiedene Bereiche.",
+    "sample": "Ein Mikrowellenherd arbeitet mit einer Frequenz von 2,45 GHz.",
+    "worked": "Die Mikrowellen regen Wassermoleküle im Essen zu Bewegungen an. So wird das Essen von innen heraus warm.",
+    "exercises": [
+     "Ordne Alltagsgeräte den Bereichen des Spektrums zu.",
+     "Wie erwärmt ein Mikrowellenherd Speisen?",
+     "Warum ist UV-Strahlung für die Haut gefährlich?",
+     "Wie schnell breiten sich elektromagnetische Wellen aus?",
+     "Wie nutzt eine Wärmebildkamera Infrarot?"
+    ],
+    "test": [
+     "Welche Bereiche umfasst das elektromagnetische Spektrum?",
+     "Wie schnell sind elektromagnetische Wellen?",
+     "Mit welcher Frequenz arbeitet der Mikrowellenherd?",
+     "Was regen Mikrowellen im Essen an?",
+     "Worin unterscheiden sich die Bereiche?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Gerät.",
+     "Bestimme den Spektralbereich.",
+     "Beschreibe die Wirkung.",
+     "Bewerte mögliche Risiken."
+    ],
+    "answers": [
+     "von Radiowellen bis Gammastrahlung",
+     "etwa 300 000 km/s",
+     "2,45 GHz",
+     "Wassermoleküle",
+     "in Wellenlänge und Energie"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Die Solarzelle",
+    "theory": "Eine Solarzelle besteht aus zwei unterschiedlich dotierten Siliziumschichten. Trifft Licht auf die Grenzschicht, werden Elektronen frei und es entsteht eine Spannung von etwa 0,5 V. Viele Zellen werden zu Modulen verschaltet. Moderne Module wandeln etwa 20 Prozent der Sonnenenergie in elektrische Energie um.",
+    "sample": "Auf ein 2 m² großes Modul fallen bei voller Sonne etwa 2000 W Strahlungsleistung.",
+    "worked": "Bei 20 Prozent Wirkungsgrad liefert es rund 400 W elektrische Leistung.",
+    "exercises": [
+     "Berechne die Leistung eines 1,7-m²-Moduls bei 1000 W/m² und 21 Prozent.",
+     "Warum schaltet man Solarzellen in Reihe?",
+     "Wie hängt die Leistung vom Einfallswinkel ab?",
+     "Untersuche eine Solarzelle bei verschiedener Beleuchtung.",
+     "Bewerte eine Solaranlage auf dem Schuldach."
+    ],
+    "test": [
+     "Woraus besteht eine Solarzelle?",
+     "Welche Spannung liefert eine Zelle etwa?",
+     "Welche Leistung liefert das Modul im Beispiel?",
+     "Welchen Wirkungsgrad haben moderne Module?",
+     "Wozu verschaltet man viele Zellen zu Modulen?"
+    ],
+    "steps": [
+     "Bestimme Fläche und Einstrahlung.",
+     "Berechne die Strahlungsleistung.",
+     "Multipliziere mit dem Wirkungsgrad.",
+     "Gib die elektrische Leistung an."
+    ],
+    "answers": [
+     "aus zwei dotierten Siliziumschichten",
+     "etwa 0,5 V",
+     "rund 400 W",
+     "etwa 20 Prozent",
+     "um höhere Spannungen und Leistungen zu erhalten"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l25": {
+   "de": {
+    "title": "Physikalische Erkenntnis und Verantwortung",
+    "theory": "Physikalische Entdeckungen haben die Welt verändert: Elektrizität, Funk, Kernenergie, Laser und Halbleiter. Viele Erkenntnisse können zum Nutzen und zum Schaden eingesetzt werden. Physikerinnen und Physiker tragen Verantwortung, und Bürger brauchen physikalisches Wissen, um bei Fragen wie Energieversorgung oder Strahlenschutz mitzuentscheiden.",
+    "sample": "Lise Meitner erklärte 1938/39 gemeinsam mit Otto Frisch die Kernspaltung physikalisch.",
+    "worked": "Die Entdeckung ermöglichte Kernkraftwerke, aber auch Atombomben. Meitner lehnte jede Mitarbeit an Waffen ab.",
+    "exercises": [
+     "Recherchiere das Leben von Lise Meitner.",
+     "Nenne eine Entdeckung mit nützlichen und schädlichen Anwendungen.",
+     "Diskutiere: Soll Forschung Grenzen haben?",
+     "Warum brauchen Bürger physikalisches Wissen?",
+     "Bereite eine Pro-und-Contra-Debatte zur Energiewende vor."
+    ],
+    "test": [
+     "Welche Entdeckungen haben die Welt verändert?",
+     "Wer erklärte mit Otto Frisch die Kernspaltung?",
+     "Wie stand Meitner zur Waffenforschung?",
+     "Warum brauchen Bürger Physikwissen?",
+     "Können Erkenntnisse zum Schaden genutzt werden?"
+    ],
+    "steps": [
+     "Beschreibe die Entdeckung.",
+     "Nenne nützliche Anwendungen.",
+     "Danach: Nenne Risiken.",
+     "Bilde ein begründetes Urteil."
+    ],
+    "answers": [
+     "Elektrizität, Funk, Kernenergie, Laser, Halbleiter",
+     "Lise Meitner",
+     "sie lehnte sie ab",
+     "um mitentscheiden zu können",
+     "ja"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "28ead29e77a0557dd454125926ed9851a5c60aa7ddd0fc66595632a511f3e8e8",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-physik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Physik (ab 2024/25), Einführungsphase: Mechanik – Kinematik, Newtonsche Dynamik, Energie und Impuls, Kreisbewegung, Gravitation und Planetenbewegung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Kinematik",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06"
+   ]
+  },
+  {
+   "title": "Dynamik: Die Newtonschen Gesetze",
+   "keys": [
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12"
+   ]
+  },
+  {
+   "title": "Energie und Impuls",
+   "keys": [
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18"
+   ]
+  },
+  {
+   "title": "Kreisbewegung und Gravitation",
+   "keys": [
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20",
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24",
+    "eu-year-de-medium-11-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Ort, Geschwindigkeit und Beschleunigung",
+    "theory": "Die Bewegung eines Körpers beschreibt man durch seinen Ort x(t) in einem Koordinatensystem. Die Geschwindigkeit ist die Änderungsrate des Ortes, v = Δx : Δt, die Beschleunigung die Änderungsrate der Geschwindigkeit, a = Δv : Δt mit der Einheit m/s². Momentane Größen erhält man als Grenzwert für sehr kleine Zeitintervalle, also als Ableitung.",
+    "sample": "Ein Auto steigert seine Geschwindigkeit in 5 s von 10 m/s auf 25 m/s.",
+    "worked": "Die mittlere Beschleunigung beträgt a = 15 m/s : 5 s = 3 m/s². In jeder Sekunde wird das Auto um 3 m/s schneller.",
+    "exercises": [
+     "Berechne die Beschleunigung eines Zuges, der in 40 s von 0 auf 20 m/s kommt.",
+     "Erkläre den Unterschied zwischen Durchschnitts- und Momentangeschwindigkeit.",
+     "Bestimme aus einem x-t-Diagramm die Momentangeschwindigkeit über eine Tangente.",
+     "Warum ist die Geschwindigkeit eine vektorielle Größe?",
+     "Wie hängen Ort, Geschwindigkeit und Beschleunigung mathematisch zusammen?"
+    ],
+    "test": [
+     "Wie ist die Beschleunigung definiert?",
+     "Welche Einheit hat die Beschleunigung?",
+     "Welche Beschleunigung hat das Auto im Beispiel?",
+     "Wie erhält man die Momentangeschwindigkeit?",
+     "Was ist die Geschwindigkeit mathematisch bezogen auf den Ort?"
+    ],
+    "steps": [
+     "Lege ein Koordinatensystem fest.",
+     "Bestimme die Änderungen von Ort oder Geschwindigkeit.",
+     "Teile durch das Zeitintervall.",
+     "Deute das Vorzeichen des Ergebnisses."
+    ],
+    "answers": [
+     "a = Δv : Δt",
+     "m/s²",
+     "3 m/s²",
+     "als Grenzwert für kleine Zeitintervalle",
+     "die Ableitung des Ortes nach der Zeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Die gleichmäßig beschleunigte Bewegung",
+    "theory": "Bei konstanter Beschleunigung gelten die Bewegungsgesetze v(t) = a · t + v₀ und x(t) = ½ · a · t² + v₀ · t + x₀. Im v-t-Diagramm ergibt sich eine Gerade, deren Steigung die Beschleunigung ist; die Fläche unter dem Graphen ist der zurückgelegte Weg. Ohne Zeit gilt v² − v₀² = 2 · a · s.",
+    "sample": "Ein Motorrad beschleunigt aus dem Stand 4 s lang mit 5 m/s².",
+    "worked": "Es erreicht v = 20 m/s und legt s = ½ · 5 · 16 m = 40 m zurück.",
+    "exercises": [
+     "Berechne Endgeschwindigkeit und Weg bei 2 m/s² über 10 s aus dem Stand.",
+     "Bestimme den Weg als Fläche unter einem v-t-Graphen.",
+     "Wie lang ist der Bremsweg bei 30 m/s und −6 m/s²?",
+     "Leite die Formel v² = 2as für v₀ = 0 her.",
+     "Werte eine Messreihe einer Fahrbahn mit Luftkissen aus."
+    ],
+    "test": [
+     "Wie lautet das Weg-Zeit-Gesetz aus dem Stand?",
+     "Was gibt die Steigung im v-t-Diagramm an?",
+     "Welche Geschwindigkeit erreicht das Motorrad?",
+     "Welchen Weg legt es im Beispiel zurück?",
+     "Was bedeutet die Fläche unter dem v-t-Graphen?"
+    ],
+    "steps": [
+     "Notiere die gegebenen Größen.",
+     "Wähle das passende Bewegungsgesetz.",
+     "Setze ein und rechne mit Einheiten.",
+     "Prüfe das Ergebnis auf Plausibilität."
+    ],
+    "answers": [
+     "x = ½ · a · t²",
+     "die Beschleunigung",
+     "20 m/s",
+     "40 m",
+     "den zurückgelegten Weg"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Der freie Fall",
+    "theory": "Ohne Luftwiderstand fallen alle Körper gleich schnell, unabhängig von ihrer Masse. Der freie Fall ist eine gleichmäßig beschleunigte Bewegung mit der Fallbeschleunigung g ≈ 9,81 m/s². Galilei erkannte dies; im Vakuum fallen Feder und Kugel gleichzeitig. In der Luft bremst der Luftwiderstand leichte, großflächige Körper stark.",
+    "sample": "Ein Stein fällt von einer 45 m hohen Klippe.",
+    "worked": "Aus 45 = ½ · 9,81 · t² folgt t ≈ 3,0 s. Er trifft mit etwa 30 m/s auf.",
+    "exercises": [
+     "Berechne die Fallzeit aus 20 m Höhe.",
+     "Wie hoch ist ein Turm, wenn ein Stein 2,5 s fällt?",
+     "Erkläre das Fallröhrenexperiment mit Feder und Münze.",
+     "Bestimme g mit einem Fallversuch und Lichtschranken.",
+     "Warum fällt ein Fallschirmspringer mit konstanter Geschwindigkeit?"
+    ],
+    "test": [
+     "Fallen ohne Luftwiderstand schwere Körper schneller?",
+     "Wie groß ist die Fallbeschleunigung?",
+     "Wie lange fällt der Stein im Beispiel?",
+     "Mit welcher Geschwindigkeit trifft er auf?",
+     "Wer erkannte die Fallgesetze?"
+    ],
+    "steps": [
+     "Zuerst: Notiere Höhe und g.",
+     "Stelle das Weg-Zeit-Gesetz nach t um.",
+     "Danach: Berechne die Zeit.",
+     "Berechne die Aufprallgeschwindigkeit."
+    ],
+    "answers": [
+     "nein, alle fallen gleich schnell",
+     "etwa 9,81 m/s²",
+     "etwa 3 s",
+     "etwa 30 m/s",
+     "Galilei"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Waagerechter und schräger Wurf",
+    "theory": "Beim waagerechten Wurf überlagern sich eine gleichförmige Bewegung in x-Richtung und ein freier Fall in y-Richtung; beide beeinflussen sich nicht (Unabhängigkeitsprinzip). Die Bahn ist eine Parabel. Beim schrägen Wurf zerlegt man die Anfangsgeschwindigkeit in Komponenten; ohne Luftwiderstand ist die Weite bei 45° maximal.",
+    "sample": "Ein Ball wird aus 1,25 m Höhe mit 8 m/s waagerecht geworfen.",
+    "worked": "Die Fallzeit beträgt etwa 0,5 s, in dieser Zeit fliegt er 4 m weit.",
+    "exercises": [
+     "Berechne die Wurfweite bei 5 m Höhe und 10 m/s.",
+     "Zeige, dass die Bahn des waagerechten Wurfs eine Parabel ist.",
+     "Zerlege 20 m/s unter 30° in Komponenten.",
+     "Warum ist die Weite bei 45° maximal?",
+     "Untersuche Würfe mit einer Videoanalyse."
+    ],
+    "test": [
+     "Was besagt das Unabhängigkeitsprinzip?",
+     "Welche Bahnform hat ein Wurf?",
+     "Wie weit fliegt der Ball im Beispiel?",
+     "Bei welchem Winkel ist die Weite maximal?",
+     "Welche Bewegung erfolgt in x-Richtung?"
+    ],
+    "steps": [
+     "Zerlege die Bewegung in x und y.",
+     "Berechne die Flugzeit aus der y-Bewegung.",
+     "Berechne die Weite aus der x-Bewegung.",
+     "Fasse zur Bahn zusammen."
+    ],
+    "answers": [
+     "Teilbewegungen überlagern sich ungestört",
+     "eine Parabel",
+     "4 m",
+     "bei 45°",
+     "eine gleichförmige Bewegung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Messen und Auswerten mit digitalen Werkzeugen",
+    "theory": "In der Oberstufe werden Bewegungen mit Lichtschranken, Ultraschallsensoren, Smartphone-Sensoren oder Videoanalyse aufgenommen. Messwerte werden tabellarisch erfasst, in Diagrammen dargestellt und mit Regressionen ausgewertet. Messunsicherheiten gibt man an und prüft, ob das Ergebnis im Rahmen der Unsicherheit mit der Theorie übereinstimmt.",
+    "sample": "Eine Videoanalyse eines rollenden Wagens ergibt eine Parabel im x-t-Diagramm mit x = 0,6 · t².",
+    "worked": "Ein Vergleich mit x = ½ · a · t² liefert a = 1,2 m/s². Die Bewegung ist gleichmäßig beschleunigt.",
+    "exercises": [
+     "Führe eine Videoanalyse eines fallenden Balls durch.",
+     "Bestimme g aus einer quadratischen Regression.",
+     "Nenne Ursachen für systematische und zufällige Messfehler.",
+     "Wie gibt man ein Ergebnis mit Unsicherheit an?",
+     "Nutze den Beschleunigungssensor eines Smartphones im Aufzug."
+    ],
+    "test": [
+     "Womit nimmt man Bewegungen digital auf?",
+     "Welche Beschleunigung ergibt die Beispielregression?",
+     "Wozu dient eine Regression?",
+     "Was ist eine Messunsicherheit?",
+     "Wie prüft man ein Ergebnis gegen die Theorie?"
+    ],
+    "steps": [
+     "Nimm die Messwerte auf.",
+     "Stelle sie im Diagramm dar.",
+     "Wähle ein passendes Modell für die Regression.",
+     "Deute die Parameter mit Unsicherheit."
+    ],
+    "answers": [
+     "mit Sensoren und Videoanalyse",
+     "1,2 m/s²",
+     "um ein Modell an Messwerte anzupassen",
+     "der Bereich, in dem der wahre Wert liegt",
+     "im Rahmen der Unsicherheit vergleichen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Relativbewegungen und Vektoraddition",
+    "theory": "Geschwindigkeiten sind Vektoren und werden vektoriell addiert. Die Geschwindigkeit eines Körpers relativ zum Ufer ergibt sich aus seiner Geschwindigkeit relativ zum Wasser plus der Strömungsgeschwindigkeit. Bei Bewegungen in verschiedene Richtungen nutzt man Komponentenzerlegung oder den Satz des Pythagoras.",
+    "sample": "Ein Boot fährt mit 4 m/s relativ zum Wasser senkrecht zum Ufer über einen Fluss mit 3 m/s Strömung.",
+    "worked": "Relativ zum Ufer fährt es mit √(4² + 3²) m/s = 5 m/s schräg flussabwärts. Es wird abgetrieben.",
+    "exercises": [
+     "Unter welchem Winkel muss das Boot steuern, um genau gegenüber anzukommen?",
+     "Ein Flugzeug fliegt mit 250 m/s gegen 30 m/s Gegenwind: wie schnell ist es über Grund?",
+     "Zerlege eine Geschwindigkeit von 10 m/s unter 60° in Komponenten.",
+     "Warum scheinen Regentropfen im fahrenden Auto schräg zu fallen?",
+     "Zeichne die Vektoraddition für das Bootbeispiel."
+    ],
+    "test": [
+     "Wie addiert man Geschwindigkeiten?",
+     "Wie schnell ist das Boot relativ zum Ufer?",
+     "Was ergibt sich bei Gegenwind für die Geschwindigkeit über Grund?",
+     "Welches Hilfsmittel nutzt man bei senkrechten Komponenten?",
+     "Warum wird das Boot abgetrieben?"
+    ],
+    "steps": [
+     "Zeichne die beiden Geschwindigkeitsvektoren.",
+     "Setze sie aneinander.",
+     "Bestimme die Resultierende.",
+     "Berechne Betrag und Richtung."
+    ],
+    "answers": [
+     "vektoriell",
+     "5 m/s",
+     "die Differenz der Beträge",
+     "den Satz des Pythagoras",
+     "wegen der Strömungsgeschwindigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Erstes Newtonsches Gesetz: Trägheitsprinzip",
+    "theory": "Ein Körper bleibt in Ruhe oder in gleichförmig geradliniger Bewegung, solange die Summe der auf ihn wirkenden Kräfte null ist. Bezugssysteme, in denen dieses Gesetz gilt, heißen Inertialsysteme. In einem beschleunigten Bezugssystem treten Scheinkräfte auf, etwa im bremsenden Bus.",
+    "sample": "Ein Eishockeypuck gleitet auf glattem Eis sehr weit.",
+    "worked": "Weil kaum Reibung wirkt, ist die Resultierende fast null. Der Puck behält seine Geschwindigkeit fast bei.",
+    "exercises": [
+     "Erkläre das Trägheitsprinzip am Puck.",
+     "Was ist ein Inertialsystem?",
+     "Woher kommt die Kraft, die man im bremsenden Bus spürt?",
+     "Warum hielt Aristoteles Bewegung ohne Kraft für unmöglich?",
+     "Nenne ein Beispiel für Kräftegleichgewicht bei Bewegung."
+    ],
+    "test": [
+     "Was besagt das erste Newtonsche Gesetz?",
+     "Wie nennt man Bezugssysteme, in denen das Trägheitsprinzip gilt?",
+     "Warum gleitet der Puck weit?",
+     "Was tritt in beschleunigten Bezugssystemen auf?",
+     "Was gilt für die Resultierende bei gleichförmiger Bewegung?"
+    ],
+    "steps": [
+     "Bestimme alle Kräfte.",
+     "Bilde die Resultierende.",
+     "Prüfe, ob sie null ist.",
+     "Folgere auf den Bewegungszustand."
+    ],
+    "answers": [
+     "ohne resultierende Kraft bleibt der Bewegungszustand",
+     "Inertialsysteme",
+     "fast keine Reibung wirkt",
+     "Scheinkräfte",
+     "sie ist null"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Zweites Newtonsches Gesetz: Grundgleichung der Mechanik",
+    "theory": "Die resultierende Kraft auf einen Körper ist gleich dem Produkt aus Masse und Beschleunigung: F = m · a. Daraus folgt die Definition des Newton: 1 N = 1 kg · m/s². Die Beschleunigung hat stets die Richtung der resultierenden Kraft. Mit dem Gesetz lassen sich Bewegungen aus Kräften vorhersagen.",
+    "sample": "Auf einen Wagen von 2 kg wirkt eine resultierende Kraft von 6 N.",
+    "worked": "Er erfährt die Beschleunigung a = 6 N : 2 kg = 3 m/s². Ein doppelt so schwerer Wagen würde nur 1,5 m/s² erreichen.",
+    "exercises": [
+     "Berechne die Kraft, die einen 1200-kg-Wagen mit 2,5 m/s² beschleunigt.",
+     "Untersuche F = m · a mit einer Fahrbahn und Massestücken.",
+     "Ein Körper wird mit 4 N beschleunigt und erreicht 0,5 m/s²; wie groß ist seine Masse?",
+     "Wie hängt die Beschleunigung bei konstanter Kraft von der Masse ab?",
+     "Zeige, wie sich 1 N aus den Basiseinheiten ergibt."
+    ],
+    "test": [
+     "Wie lautet die Grundgleichung der Mechanik?",
+     "Wie ist 1 Newton definiert?",
+     "Welche Beschleunigung erfährt der Wagen im Beispiel?",
+     "In welche Richtung zeigt die Beschleunigung?",
+     "Was passiert bei doppelter Masse und gleicher Kraft?"
+    ],
+    "steps": [
+     "Zeichne ein Kräftediagramm.",
+     "Bestimme die resultierende Kraft.",
+     "Danach: Wende F = m · a an.",
+     "Berechne die gesuchte Größe."
+    ],
+    "answers": [
+     "F = m · a",
+     "1 kg · m/s²",
+     "3 m/s²",
+     "in Richtung der resultierenden Kraft",
+     "die Beschleunigung halbiert sich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Drittes Newtonsches Gesetz: Wechselwirkungsprinzip",
+    "theory": "Übt ein Körper A eine Kraft auf Körper B aus, so übt B eine gleich große, entgegengesetzt gerichtete Kraft auf A aus: actio = reactio. Die beiden Kräfte greifen an verschiedenen Körpern an und heben sich deshalb nicht auf. Rückstoßantriebe wie Raketen beruhen auf diesem Prinzip.",
+    "sample": "Ein Skateboarder stößt sich von einer Wand ab.",
+    "worked": "Er drückt gegen die Wand, die Wand drückt gleich stark zurück. Diese Gegenkraft beschleunigt ihn von der Wand weg.",
+    "exercises": [
+     "Erkläre den Antrieb einer Rakete im Weltraum.",
+     "Warum heben sich actio und reactio nicht auf?",
+     "Zeichne die Kräftepaare zwischen Erde und Apfel.",
+     "Wie kann ein Mensch im Boot ans Ufer springen?",
+     "Untersuche das Prinzip mit zwei Wagen und einer Feder."
+    ],
+    "test": [
+     "Was besagt das Wechselwirkungsprinzip?",
+     "Wo greifen actio und reactio an?",
+     "Was beschleunigt den Skateboarder?",
+     "Worauf beruhen Raketenantriebe?",
+     "Warum heben sich die beiden Kräfte nicht auf?"
+    ],
+    "steps": [
+     "Benenne die beiden Körper.",
+     "Zeichne die Kraft von A auf B.",
+     "Zeichne die Gegenkraft von B auf A.",
+     "Prüfe Betrag und Richtung."
+    ],
+    "answers": [
+     "zu jeder Kraft gibt es eine gleich große Gegenkraft",
+     "an verschiedenen Körpern",
+     "die Gegenkraft der Wand",
+     "auf dem Rückstoß",
+     "sie wirken auf verschiedene Körper"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Reibung und Luftwiderstand",
+    "theory": "Die Gleitreibungskraft ist proportional zur Normalkraft: F_R = μ · F_N mit der Reibungszahl μ. Der Luftwiderstand wächst etwa mit dem Quadrat der Geschwindigkeit: F_L = ½ · c_w · A · ρ · v². Ist er so groß wie die Gewichtskraft, fällt ein Körper mit konstanter Endgeschwindigkeit.",
+    "sample": "Ein Holzklotz mit 20 N Gewichtskraft gleitet auf Holz mit μ = 0,3.",
+    "worked": "Die Reibungskraft beträgt 6 N. Um ihn gleichförmig zu ziehen, braucht man 6 N.",
+    "exercises": [
+     "Bestimme μ aus einer Messung mit dem Kraftmesser.",
+     "Warum ist der Spritverbrauch bei 160 km/h viel höher als bei 100 km/h?",
+     "Berechne die Reibungskraft auf eine 50-kg-Kiste bei μ = 0,4.",
+     "Erkläre die Endgeschwindigkeit eines Fallschirmspringers.",
+     "Wie verringern Konstrukteure den c_w-Wert?"
+    ],
+    "test": [
+     "Wie berechnet man die Gleitreibungskraft?",
+     "Wie hängt der Luftwiderstand von v ab?",
+     "Wie groß ist die Reibungskraft im Beispiel?",
+     "Wann erreicht ein fallender Körper die Endgeschwindigkeit?",
+     "Was beschreibt der c_w-Wert?"
+    ],
+    "steps": [
+     "Bestimme die Normalkraft.",
+     "Wähle die Reibungszahl.",
+     "Berechne die Reibungskraft.",
+     "Bilde die Kräftebilanz."
+    ],
+    "answers": [
+     "F_R = μ · F_N",
+     "etwa quadratisch",
+     "6 N",
+     "wenn Luftwiderstand gleich Gewichtskraft ist",
+     "die Strömungsform des Körpers"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Kräfte auf der schiefen Ebene",
+    "theory": "Auf der schiefen Ebene mit Neigungswinkel α zerlegt man die Gewichtskraft in die Hangabtriebskraft F_H = F_G · sin α parallel zur Ebene und die Normalkraft F_N = F_G · cos α senkrecht zur Ebene. Ohne Reibung beschleunigt ein Körper mit a = g · sin α. Mit Reibung gleitet er nur, wenn tan α größer als die Haftreibungszahl ist.",
+    "sample": "Ein Schlitten von 10 kg steht auf einem Hang mit 30°.",
+    "worked": "Die Hangabtriebskraft ist etwa 49 N. Ohne Reibung beschleunigt er mit 4,9 m/s².",
+    "exercises": [
+     "Berechne Hangabtriebs- und Normalkraft für 20 kg bei 15°.",
+     "Bei welchem Winkel beginnt ein Klotz mit μ_H = 0,5 zu rutschen?",
+     "Leite a = g · sin α her.",
+     "Untersuche die Beschleunigung auf einer geneigten Fahrbahn.",
+     "Warum haben steile Straßen besondere Warnschilder?"
+    ],
+    "test": [
+     "Wie berechnet man die Hangabtriebskraft?",
+     "Wie groß ist die Normalkraft auf der schiefen Ebene?",
+     "Welche Hangabtriebskraft wirkt im Beispiel?",
+     "Mit welcher Beschleunigung gleitet ein Körper ohne Reibung?",
+     "Wann beginnt ein Körper zu rutschen?"
+    ],
+    "steps": [
+     "Zeichne die Gewichtskraft.",
+     "Zerlege sie parallel und senkrecht zur Ebene.",
+     "Berechne beide Komponenten.",
+     "Berücksichtige die Reibung."
+    ],
+    "answers": [
+     "F_H = F_G · sin α",
+     "F_N = F_G · cos α",
+     "etwa 49 N",
+     "a = g · sin α",
+     "wenn tan α größer als μ_H ist"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Kräfte im Aufzug: Gewicht und scheinbares Gewicht",
+    "theory": "Steht man in einem beschleunigten Aufzug auf einer Waage, zeigt diese die Normalkraft an. Beschleunigt der Aufzug nach oben, gilt F_N = m · (g + a), nach unten F_N = m · (g − a). Im freien Fall ist die Normalkraft null: Man ist schwerelos. Die Gewichtskraft m · g selbst bleibt dabei unverändert.",
+    "sample": "Eine Person mit 60 kg steht in einem Aufzug, der mit 2 m/s² nach oben anfährt.",
+    "worked": "Die Waage zeigt F_N = 60 · (9,81 + 2) N ≈ 709 N an, also scheinbar etwa 72 kg.",
+    "exercises": [
+     "Was zeigt die Waage, wenn der Aufzug mit 2 m/s² nach unten anfährt?",
+     "Erkläre die Schwerelosigkeit in einem Parabelflug.",
+     "Zeichne die Kräfte auf eine Person im Aufzug.",
+     "Was zeigt die Waage bei gleichförmiger Fahrt?",
+     "Miss mit einer Smartphone-App die Beschleunigung eines Aufzugs."
+    ],
+    "test": [
+     "Was zeigt die Waage im Aufzug an?",
+     "Wie groß ist die Normalkraft bei Beschleunigung nach oben?",
+     "Welcher Wert wird im Beispiel angezeigt?",
+     "Wann ist man schwerelos?",
+     "Ändert sich die Gewichtskraft im Aufzug?"
+    ],
+    "steps": [
+     "Zeichne Gewichtskraft und Normalkraft.",
+     "Lege die Beschleunigungsrichtung fest.",
+     "Stelle F = m · a auf.",
+     "Löse nach der Normalkraft auf."
+    ],
+    "answers": [
+     "die Normalkraft",
+     "F_N = m · (g + a)",
+     "etwa 709 N",
+     "im freien Fall",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Arbeit und Energieformen in der Mechanik",
+    "theory": "Arbeit ist das Produkt aus Kraft und Weg in Kraftrichtung, W = F · s · cos φ. Durch Arbeit wird Energie übertragen. Mechanische Energieformen sind die Höhenenergie E = m · g · h, die kinetische Energie E = ½ · m · v² und die Spannenergie E = ½ · D · s².",
+    "sample": "Eine Feder mit D = 200 N/m wird um 10 cm gespannt.",
+    "worked": "Sie speichert ½ · 200 N/m · (0,1 m)² = 1 J Spannenergie. Bei doppelter Dehnung wären es schon 4 J.",
+    "exercises": [
+     "Berechne die Arbeit beim Ziehen eines Schlittens mit 50 N unter 30° über 20 m.",
+     "Bestimme die kinetische Energie eines Fußballs von 0,45 kg bei 25 m/s.",
+     "Wie viel Spannenergie speichert eine Feder mit 500 N/m bei 4 cm?",
+     "Warum verrichtet man beim Tragen einer Tasche auf ebener Strecke keine Arbeit?",
+     "Leite die Formel für die Spannenergie aus dem F-s-Diagramm her."
+    ],
+    "test": [
+     "Wie ist die Arbeit definiert?",
+     "Wie berechnet man die kinetische Energie?",
+     "Wie viel Energie speichert die Feder im Beispiel?",
+     "Wie berechnet man die Höhenenergie?",
+     "Was wird durch Arbeit übertragen?"
+    ],
+    "steps": [
+     "Bestimme Kraft und Weg.",
+     "Berücksichtige den Winkel.",
+     "Wähle die passende Energieform.",
+     "Zum Schluss: Rechne in Joule."
+    ],
+    "answers": [
+     "W = F · s · cos φ",
+     "E = ½ · m · v²",
+     "1 J",
+     "E = m · g · h",
+     "Energie"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Energieerhaltung",
+    "theory": "In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. Ohne Reibung bleibt die Summe aus Höhen-, kinetischer und Spannenergie konstant. Mit Reibung wird ein Teil in innere Energie umgewandelt. Der Energieerhaltungssatz erlaubt Berechnungen, ohne den genauen Bewegungsverlauf zu kennen.",
+    "sample": "Ein Wagen einer Achterbahn startet aus 20 m Höhe aus der Ruhe.",
+    "worked": "Am tiefsten Punkt hat er ohne Reibung v = √(2 · 9,81 · 20) m/s ≈ 19,8 m/s, unabhängig von der Form der Bahn.",
+    "exercises": [
+     "Berechne die Geschwindigkeit eines Pendels am tiefsten Punkt bei 0,5 m Höhenunterschied.",
+     "Wie hoch steigt ein mit 15 m/s senkrecht geworfener Ball?",
+     "Erkläre, warum ein Trampolinspringer ohne Zusatzarbeit niedriger springt.",
+     "Bestimme mit dem Energiesatz die Kompression einer Feder durch einen fallenden Körper.",
+     "Berücksichtige Reibungsverluste in einer Energiebilanz."
+    ],
+    "test": [
+     "Was besagt der Energieerhaltungssatz?",
+     "Welche Geschwindigkeit hat der Wagen im Beispiel unten?",
+     "Was passiert mit Energie bei Reibung?",
+     "Hängt die Endgeschwindigkeit von der Bahnform ab?",
+     "Für welche Systeme gilt der Satz streng?"
+    ],
+    "steps": [
+     "Wähle Anfangs- und Endzustand.",
+     "Stelle die Energien in beiden Zuständen auf.",
+     "Danach: Setze sie gleich.",
+     "Löse nach der gesuchten Größe auf."
+    ],
+    "answers": [
+     "die Gesamtenergie bleibt erhalten",
+     "etwa 19,8 m/s",
+     "sie wird zu innerer Energie",
+     "nein",
+     "für abgeschlossene Systeme"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Leistung und Wirkungsgrad in der Mechanik",
+    "theory": "Die Leistung ist die pro Zeit verrichtete Arbeit, P = W : t, bei konstanter Geschwindigkeit auch P = F · v. Der Wirkungsgrad η ist das Verhältnis von nutzbarer zu aufgewendeter Energie. Maschinen haben immer einen Wirkungsgrad kleiner als 1.",
+    "sample": "Ein Aufzug hebt 800 kg in 20 s um 15 m.",
+    "worked": "Die Hubarbeit ist etwa 117 700 J, die Leistung etwa 5,9 kW. Braucht der Motor 8 kW, ist η ≈ 0,74.",
+    "exercises": [
+     "Berechne die Leistung eines Radfahrers mit 25 N Widerstand bei 8 m/s.",
+     "Bestimme deine Leistung beim Treppenlauf.",
+     "Ein Kran hat 70 % Wirkungsgrad und 10 kW; wie schnell hebt er 1 t?",
+     "Leite P = F · v aus P = W : t her.",
+     "Vergleiche die Leistung von Mensch, Pferd und Auto."
+    ],
+    "test": [
+     "Wie ist die Leistung definiert?",
+     "Wie lautet die Leistung bei konstanter Geschwindigkeit?",
+     "Welche Leistung bringt der Aufzug?",
+     "Was ist der Wirkungsgrad?",
+     "Kann ein Wirkungsgrad größer als 1 sein?"
+    ],
+    "steps": [
+     "Berechne die verrichtete Arbeit.",
+     "Teile durch die Zeit.",
+     "Vergleiche mit der aufgenommenen Leistung.",
+     "Berechne den Wirkungsgrad."
+    ],
+    "answers": [
+     "P = W : t",
+     "P = F · v",
+     "etwa 5,9 kW",
+     "Nutzenergie durch aufgewendete Energie",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Impuls und Impulserhaltung",
+    "theory": "Der Impuls eines Körpers ist das Produkt aus Masse und Geschwindigkeit, p = m · v, eine vektorielle Größe mit der Einheit kg · m/s. In einem abgeschlossenen System bleibt der Gesamtimpuls erhalten. Eine Kraft ändert den Impuls: F · Δt = Δp (Kraftstoß).",
+    "sample": "Ein Wagen mit 2 kg und 3 m/s stößt auf einen ruhenden Wagen mit 1 kg; beide koppeln.",
+    "worked": "Der Gesamtimpuls 6 kg·m/s bleibt erhalten. Die gemeinsame Geschwindigkeit ist 6 : 3 = 2 m/s.",
+    "exercises": [
+     "Berechne die Rückstoßgeschwindigkeit eines Gewehrs.",
+     "Warum haben Autos Knautschzonen?",
+     "Bestimme die Kraft bei einem Stoß mit Δp = 10 kg·m/s in 0,02 s.",
+     "Wie bewegt sich eine Rakete nach dem Impulssatz?",
+     "Untersuche Stöße auf der Luftkissenbahn."
+    ],
+    "test": [
+     "Wie ist der Impuls definiert?",
+     "Was bleibt in einem abgeschlossenen System erhalten?",
+     "Welche gemeinsame Geschwindigkeit ergibt sich im Beispiel?",
+     "Was ist ein Kraftstoß?",
+     "Welche Einheit hat der Impuls?"
+    ],
+    "steps": [
+     "Bestimme alle Impulse vorher.",
+     "Stelle den Impulserhaltungssatz auf.",
+     "Löse nach der Unbekannten.",
+     "Zum Schluss: Prüfe die Richtung."
+    ],
+    "answers": [
+     "p = m · v",
+     "der Gesamtimpuls",
+     "2 m/s",
+     "F · Δt = Δp",
+     "kg · m/s"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Elastische und unelastische Stöße",
+    "theory": "Beim vollkommen elastischen Stoß bleiben Impuls und kinetische Energie erhalten. Beim vollkommen unelastischen Stoß bewegen sich die Körper danach gemeinsam weiter; der Impuls bleibt erhalten, ein Teil der kinetischen Energie wird zu innerer Energie. Stoßen gleiche Massen elastisch zentral, tauschen sie ihre Geschwindigkeiten.",
+    "sample": "Beim Billard trifft die weiße Kugel zentral eine ruhende Kugel gleicher Masse.",
+    "worked": "Die weiße Kugel bleibt fast stehen, die getroffene rollt mit deren Geschwindigkeit weiter.",
+    "exercises": [
+     "Berechne den Energieverlust beim unelastischen Stoß im Kopplungsbeispiel.",
+     "Erkläre das Kugelstoßpendel (Newton-Wiege).",
+     "Welche Größen bleiben beim elastischen Stoß erhalten?",
+     "Untersuche Stöße mit Federn und Klettband auf der Fahrbahn.",
+     "Warum ist ein Auffahrunfall ein unelastischer Stoß?"
+    ],
+    "test": [
+     "Was bleibt beim elastischen Stoß erhalten?",
+     "Was passiert beim vollkommen unelastischen Stoß?",
+     "Was passiert mit der weißen Billardkugel?",
+     "Bleibt beim unelastischen Stoß der Impuls erhalten?",
+     "Was tauschen gleiche Massen beim elastischen Stoß?"
+    ],
+    "steps": [
+     "Bestimme den Stoßtyp.",
+     "Stelle die Erhaltungssätze auf.",
+     "Löse das Gleichungssystem.",
+     "Vergleiche die Energien vorher und nachher."
+    ],
+    "answers": [
+     "Impuls und kinetische Energie",
+     "die Körper bewegen sich gemeinsam weiter",
+     "sie bleibt fast stehen",
+     "ja",
+     "ihre Geschwindigkeiten"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Das Raketenprinzip",
+    "theory": "Eine Rakete stößt Verbrennungsgase mit hoher Geschwindigkeit nach hinten aus. Nach dem Impulserhaltungssatz erhält sie dadurch einen Impuls nach vorn. Die Schubkraft ist das Produkt aus ausgestoßener Masse pro Zeit und Ausströmgeschwindigkeit. Da die Rakete Treibstoff verbraucht, wird sie immer leichter und ihre Beschleunigung nimmt zu.",
+    "sample": "Ein Triebwerk stößt pro Sekunde 200 kg Gas mit 3000 m/s aus.",
+    "worked": "Die Schubkraft beträgt 200 kg/s · 3000 m/s = 600 000 N. Sie muss größer als die Gewichtskraft sein, damit die Rakete abhebt.",
+    "exercises": [
+     "Berechne die Schubkraft bei 50 kg/s und 2500 m/s.",
+     "Warum funktioniert eine Rakete auch im Vakuum?",
+     "Warum nimmt die Beschleunigung während des Fluges zu?",
+     "Baue eine Wasserrakete und erkläre ihren Antrieb.",
+     "Wozu nutzt man mehrstufige Raketen?"
+    ],
+    "test": [
+     "Worauf beruht der Raketenantrieb?",
+     "Wie berechnet man die Schubkraft?",
+     "Wie groß ist die Schubkraft im Beispiel?",
+     "Wann hebt eine Rakete ab?",
+     "Warum wird die Rakete immer leichter?"
+    ],
+    "steps": [
+     "Bestimme den Massenstrom.",
+     "Bestimme die Ausströmgeschwindigkeit.",
+     "Berechne die Schubkraft.",
+     "Vergleiche mit der Gewichtskraft."
+    ],
+    "answers": [
+     "auf der Impulserhaltung",
+     "Massenstrom mal Ausströmgeschwindigkeit",
+     "600 000 N",
+     "wenn der Schub größer als die Gewichtskraft ist",
+     "sie verbraucht Treibstoff"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Die gleichförmige Kreisbewegung",
+    "theory": "Bei der gleichförmigen Kreisbewegung bleibt der Betrag der Geschwindigkeit konstant, ihre Richtung ändert sich ständig. Man beschreibt sie mit Umlaufdauer T, Frequenz f = 1 : T und Winkelgeschwindigkeit ω = 2π : T. Die Bahngeschwindigkeit ist v = ω · r. Weil sich die Richtung ändert, liegt eine Beschleunigung zum Mittelpunkt vor.",
+    "sample": "Ein Kinderkarussell dreht sich in 6 s einmal; ein Kind sitzt 3 m von der Achse.",
+    "worked": "ω = 2π : 6 s ≈ 1,05 1/s, die Bahngeschwindigkeit ist etwa 3,1 m/s.",
+    "exercises": [
+     "Berechne die Bahngeschwindigkeit eines Punktes am Äquator.",
+     "Bestimme ω einer CD mit 500 Umdrehungen pro Minute.",
+     "Warum ist eine Kreisbewegung mit konstantem Tempo beschleunigt?",
+     "Vergleiche die Bahngeschwindigkeiten innen und außen auf einem Karussell.",
+     "Wie hängen T, f und ω zusammen?"
+    ],
+    "test": [
+     "Was ändert sich bei der gleichförmigen Kreisbewegung ständig?",
+     "Wie ist die Winkelgeschwindigkeit definiert?",
+     "Welche Bahngeschwindigkeit hat das Kind im Beispiel?",
+     "Wie hängen v und ω zusammen?",
+     "Wohin zeigt die Beschleunigung?"
+    ],
+    "steps": [
+     "Bestimme die Umlaufdauer.",
+     "Berechne die Winkelgeschwindigkeit.",
+     "Multipliziere mit dem Radius.",
+     "Gib die Bahngeschwindigkeit an."
+    ],
+    "answers": [
+     "die Richtung der Geschwindigkeit",
+     "ω = 2π : T",
+     "etwa 3,1 m/s",
+     "v = ω · r",
+     "zum Mittelpunkt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Die Zentripetalkraft",
+    "theory": "Damit ein Körper auf einer Kreisbahn bleibt, muss eine resultierende Kraft zum Mittelpunkt wirken, die Zentripetalkraft F_Z = m · v² : r = m · ω² · r. Sie wird von einer realen Kraft geliefert, etwa der Seilkraft, der Reibung oder der Gravitation. Fällt sie weg, bewegt sich der Körper tangential weiter.",
+    "sample": "Ein Auto mit 1000 kg fährt mit 20 m/s durch eine Kurve mit 100 m Radius.",
+    "worked": "Die nötige Zentripetalkraft ist 1000 · 400 : 100 N = 4000 N. Sie muss von der Haftreibung der Reifen aufgebracht werden.",
+    "exercises": [
+     "Berechne die Zentripetalkraft auf einen 0,2-kg-Ball am 0,8-m-Seil bei 4 m/s.",
+     "Bis zu welcher Geschwindigkeit hält ein Auto in einer Kurve mit 50 m bei μ_H = 0,8?",
+     "Warum fliegen Wassertropfen in der Schleuder nach außen?",
+     "Was liefert die Zentripetalkraft beim Mond?",
+     "Untersuche F_Z mit einem Zentralkraftgerät."
+    ],
+    "test": [
+     "Wie berechnet man die Zentripetalkraft?",
+     "Wer liefert die Zentripetalkraft in der Autokurve?",
+     "Welche Zentripetalkraft braucht das Auto im Beispiel?",
+     "Wie bewegt sich ein Körper ohne Zentripetalkraft?",
+     "Wie ändert sich F_Z bei doppelter Geschwindigkeit?"
+    ],
+    "steps": [
+     "Bestimme Masse, Geschwindigkeit und Radius.",
+     "Berechne die nötige Zentripetalkraft.",
+     "Bestimme die reale Kraft, die sie liefert.",
+     "Vergleiche und bewerte."
+    ],
+    "answers": [
+     "F_Z = m · v² : r",
+     "die Haftreibung",
+     "4000 N",
+     "tangential geradeaus",
+     "sie vervierfacht sich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Das Gravitationsgesetz",
+    "theory": "Zwei Massen ziehen sich gegenseitig an. Newtons Gravitationsgesetz lautet F = G · m₁ · m₂ : r² mit der Gravitationskonstanten G ≈ 6,67 · 10⁻¹¹ N·m²/kg². Die Kraft nimmt mit dem Quadrat des Abstands ab. Cavendish bestimmte G 1798 mit einer Drehwaage. Die Fallbeschleunigung an der Erdoberfläche folgt aus g = G · M : R².",
+    "sample": "Aus G, dem Erdradius 6370 km und g = 9,81 m/s² lässt sich die Erdmasse berechnen.",
+    "worked": "Es ergibt sich M = g · R² : G ≈ 6,0 · 10²⁴ kg. So wurde die Erde mit einer Laborwaage gewogen.",
+    "exercises": [
+     "Berechne die Anziehungskraft zwischen zwei 70-kg-Menschen in 1 m Abstand.",
+     "Wie verändert sich die Gewichtskraft in doppeltem Erdradius?",
+     "Berechne g auf dem Mond aus Masse und Radius.",
+     "Beschreibe das Prinzip der Cavendish-Drehwaage.",
+     "Warum spüren wir die Anziehung zwischen Alltagsgegenständen nicht?"
+    ],
+    "test": [
+     "Wie lautet das Gravitationsgesetz?",
+     "Wie groß ist die Gravitationskonstante?",
+     "Welche Erdmasse ergibt sich im Beispiel?",
+     "Wie hängt die Kraft vom Abstand ab?",
+     "Wer bestimmte G erstmals?"
+    ],
+    "steps": [
+     "Notiere Massen und Abstand.",
+     "Setze in das Gravitationsgesetz ein.",
+     "Rechne mit Zehnerpotenzen.",
+     "Deute die Größenordnung."
+    ],
+    "answers": [
+     "F = G · m₁ · m₂ : r²",
+     "etwa 6,67 · 10⁻¹¹ N·m²/kg²",
+     "etwa 6 · 10²⁴ kg",
+     "sie nimmt mit dem Quadrat ab",
+     "Cavendish"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Satelliten und Planetenbewegung",
+    "theory": "Bei einem Satelliten auf einer Kreisbahn liefert die Gravitation die Zentripetalkraft. Daraus folgt die Bahngeschwindigkeit v = √(G · M : r). Ein geostationärer Satellit umkreist die Erde in 24 h in etwa 36 000 km Höhe. Die Keplerschen Gesetze beschreiben die elliptischen Planetenbahnen; nach dem dritten Gesetz ist T² : a³ für alle Planeten gleich.",
+    "sample": "Die ISS kreist in etwa 400 km Höhe.",
+    "worked": "Ihre Bahngeschwindigkeit beträgt etwa 7,7 km/s, ein Umlauf dauert rund 92 Minuten.",
+    "exercises": [
+     "Leite die Bahngeschwindigkeit eines Satelliten her.",
+     "Berechne die Höhe einer geostationären Bahn.",
+     "Formuliere die drei Keplerschen Gesetze.",
+     "Bestimme mit dem dritten Keplerschen Gesetz die Umlaufzeit des Mars.",
+     "Warum sind Astronauten in der ISS schwerelos?"
+    ],
+    "test": [
+     "Welche Kraft hält einen Satelliten auf der Bahn?",
+     "Wie schnell ist die ISS?",
+     "In welcher Höhe kreisen geostationäre Satelliten?",
+     "Welche Form haben Planetenbahnen nach Kepler?",
+     "Was besagt das dritte Keplersche Gesetz?"
+    ],
+    "steps": [
+     "Setze Gravitationskraft und Zentripetalkraft gleich.",
+     "Löse nach v oder T auf.",
+     "Setze die Werte ein.",
+     "Prüfe mit bekannten Daten."
+    ],
+    "answers": [
+     "die Gravitation",
+     "etwa 7,7 km/s",
+     "in etwa 36 000 km Höhe",
+     "Ellipsen",
+     "T² : a³ ist für alle Planeten gleich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Vom geozentrischen zum heliozentrischen Weltbild",
+    "theory": "Im Altertum stand die Erde im Mittelpunkt des Weltbilds (Ptolemäus). Kopernikus stellte 1543 die Sonne in den Mittelpunkt, Kepler fand mit Tycho Brahes Messdaten die Ellipsenbahnen, Galilei beobachtete mit dem Fernrohr die Jupitermonde. Newton erklärte schließlich Fall und Planetenbewegung mit demselben Gravitationsgesetz.",
+    "sample": "Galilei sah 1610 vier Monde um den Jupiter kreisen.",
+    "worked": "Damit war gezeigt, dass sich nicht alles um die Erde dreht. Das stützte das heliozentrische Weltbild.",
+    "exercises": [
+     "Vergleiche das geozentrische und das heliozentrische Weltbild.",
+     "Welchen Beitrag leistete Kepler?",
+     "Warum waren Galileis Beobachtungen so bedeutsam?",
+     "Wie vereinheitlichte Newton Himmel und Erde?",
+     "Diskutiere, wie wissenschaftliche Weltbilder sich wandeln."
+    ],
+    "test": [
+     "Wer stellte die Sonne in den Mittelpunkt?",
+     "Wessen Messdaten nutzte Kepler?",
+     "Was beobachtete Galilei 1610?",
+     "Was erklärte Newton mit einem Gesetz?",
+     "Wer vertrat das geozentrische Weltbild im Altertum?"
+    ],
+    "steps": [
+     "Beschreibe das alte Modell.",
+     "Nenne die neuen Beobachtungen.",
+     "Erkläre, wie das Modell geändert wurde.",
+     "Bewerte die Erklärungskraft."
+    ],
+    "answers": [
+     "Kopernikus",
+     "die von Tycho Brahe",
+     "die Jupitermonde",
+     "Fall und Planetenbewegung",
+     "Ptolemäus"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Das Gravitationsfeld",
+    "theory": "Jede Masse erzeugt um sich ein Gravitationsfeld. Seine Stärke an einem Ort ist die Kraft pro Probemasse, g = F : m, und zeigt zur felderzeugenden Masse. Für einen kugelförmigen Himmelskörper gilt g = G · M : r². Feldlinien laufen radial auf ihn zu. In Erdnähe kann man das Feld als homogen betrachten.",
+    "sample": "In 400 km Höhe über der Erde beträgt die Gravitationsfeldstärke noch etwa 8,7 N/kg.",
+    "worked": "Die Astronauten der ISS sind also nicht schwerelos, weil die Gravitation fehlt. Sie fallen gemeinsam mit der Station ständig um die Erde.",
+    "exercises": [
+     "Berechne die Feldstärke der Erde in 1000 km Höhe.",
+     "Zeichne das Feldlinienbild der Erde.",
+     "Wann ist die Annahme eines homogenen Feldes gerechtfertigt?",
+     "Wo zwischen Erde und Mond heben sich die Felder auf?",
+     "Vergleiche Gravitationsfeld und elektrisches Feld."
+    ],
+    "test": [
+     "Wie ist die Gravitationsfeldstärke definiert?",
+     "Wie berechnet man sie für einen Himmelskörper?",
+     "Wie groß ist sie in ISS-Höhe?",
+     "Warum sind die Astronauten schwerelos?",
+     "Wie verlaufen die Feldlinien um die Erde?"
+    ],
+    "steps": [
+     "Bestimme Masse und Abstand.",
+     "Setze in g = G · M : r² ein.",
+     "Berechne die Feldstärke.",
+     "Vergleiche mit dem Wert an der Oberfläche."
+    ],
+    "answers": [
+     "Kraft pro Probemasse",
+     "g = G · M : r²",
+     "etwa 8,7 N/kg",
+     "sie fallen ständig mit der Station",
+     "radial zur Erde hin"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l25": {
+   "de": {
+    "title": "Energie im Gravitationsfeld und Fluchtgeschwindigkeit",
+    "theory": "Für große Höhenunterschiede gilt m · g · h nicht mehr. Die Arbeit, um eine Masse aus dem Abstand r ins Unendliche zu bringen, beträgt G · M · m : r. Ein Körper entkommt dem Schwerefeld, wenn seine kinetische Energie mindestens so groß ist. Daraus folgt die Fluchtgeschwindigkeit v = √(2 · G · M : r), für die Erde etwa 11,2 km/s.",
+    "sample": "Für den Mond mit kleinerer Masse ergibt sich eine Fluchtgeschwindigkeit von etwa 2,4 km/s.",
+    "worked": "Deshalb konnten die Apollo-Mondfähren mit kleinen Triebwerken wieder starten. Der Mond kann auch keine Atmosphäre halten.",
+    "exercises": [
+     "Leite die Fluchtgeschwindigkeit aus dem Energiesatz her.",
+     "Berechne die Fluchtgeschwindigkeit des Mars.",
+     "Warum gilt m · g · h nur für kleine Höhen?",
+     "Warum hat der Mond keine Atmosphäre?",
+     "Wie hoch steigt ein mit 5 km/s senkrecht gestarteter Körper?"
+    ],
+    "test": [
+     "Wann gilt m · g · h nicht mehr?",
+     "Wie groß ist die Fluchtgeschwindigkeit der Erde?",
+     "Welche Fluchtgeschwindigkeit hat der Mond?",
+     "Wie lautet die Formel der Fluchtgeschwindigkeit?",
+     "Welche Arbeit braucht man, um eine Masse ins Unendliche zu bringen?"
+    ],
+    "steps": [
+     "Stelle die Energie im Gravitationsfeld auf.",
+     "Setze kinetische Energie gleich der nötigen Arbeit.",
+     "Danach: Löse nach v auf.",
+     "Setze die Werte ein."
+    ],
+    "answers": [
+     "bei großen Höhenunterschieden",
+     "etwa 11,2 km/s",
+     "etwa 2,4 km/s",
+     "v = √(2 · G · M : r)",
+     "G · M · m : r"
+    ]
+   }
+  }
+ }
+}

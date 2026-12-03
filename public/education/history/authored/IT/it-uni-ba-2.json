@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "986d2fdcf5f991e9c4c7e5e29f30510f8cd27b15f5765c010511284381fea348",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33529",
+ "sourceTitle": "Corso di laurea in Storia — Sapienza Università di Roma (anno 2): società e culture del Medioevo, età moderna, istituzioni e poteri",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Laurea triennale, anno 2",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Società e culture del Medioevo",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l01",
+    "eu-year-it-advanced-uni-ba-2-l02",
+    "eu-year-it-advanced-uni-ba-2-l03",
+    "eu-year-it-advanced-uni-ba-2-l04",
+    "eu-year-it-advanced-uni-ba-2-l05",
+    "eu-year-it-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Potere e istituzioni",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l07",
+    "eu-year-it-advanced-uni-ba-2-l08",
+    "eu-year-it-advanced-uni-ba-2-l09",
+    "eu-year-it-advanced-uni-ba-2-l10",
+    "eu-year-it-advanced-uni-ba-2-l11",
+    "eu-year-it-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "L’età moderna",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l13",
+    "eu-year-it-advanced-uni-ba-2-l14",
+    "eu-year-it-advanced-uni-ba-2-l15",
+    "eu-year-it-advanced-uni-ba-2-l16",
+    "eu-year-it-advanced-uni-ba-2-l17",
+    "eu-year-it-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Culture e fonti",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l19",
+    "eu-year-it-advanced-uni-ba-2-l20",
+    "eu-year-it-advanced-uni-ba-2-l21",
+    "eu-year-it-advanced-uni-ba-2-l22",
+    "eu-year-it-advanced-uni-ba-2-l23",
+    "eu-year-it-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-2-l01": {
+   "it": {
+    "title": "L’organizzazione della società",
+    "theory": "Si studia l’organizzazione della società medievale, ordini, rapporti e strutture.",
+    "sample": "La società medievale era organizzata in ordini con rapporti di dipendenza e strutture piramidali.",
+    "worked": "La società medievale era organizzata in ordini con rapporti di dipendenza e strutture piramidali. Si studia l’organizzazione e gli ordini.",
+    "exercises": [
+     "La società era?",
+     "Gli ordini erano?",
+     "I rapporti erano?",
+     "Le strutture erano?",
+     "L’organizzazione era complessa?"
+    ],
+    "test": [
+     "Quale era la società medievale?",
+     "Quale erano gli ordini?",
+     "Quale erano i rapporti?",
+     "Quali erano le strutture?",
+     "Quale era il modello organizzativo?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli ordini.",
+     "Verifichiamo i rapporti."
+    ],
+    "answers": [
+     "organizzata",
+     "diversi",
+     "di dipendenza",
+     "piramidali",
+     "complessa"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l02": {
+   "it": {
+    "title": "I rapporti di dipendenza",
+    "theory": "Si studia i rapporti di dipendenza, signoria, vassallaggio e clientela.",
+    "sample": "I rapporti di dipendenza legavano signori e vassalli in un vincolo reciproco.",
+    "worked": "I rapporti di dipendenza legavano signori e vassalli in un vincolo reciproco. Si studia la signoria e il vassallaggio.",
+    "exercises": [
+     "I rapporti legavano?",
+     "La signoria era?",
+     "Il vassallaggio era?",
+     "Il vincolo era?",
+     "La clientela?"
+    ],
+    "test": [
+     "Quale relazione c’era tra i rapporti?",
+     "Quale era la signoria?",
+     "Quale era il vassallaggio?",
+     "Quale era il vincolo?",
+     "Quale era la clientela?"
+    ],
+    "steps": [
+     "Ricordiamo i rapporti.",
+     "Studiamo la signoria.",
+     "Verifichiamo il vassallaggio."
+    ],
+    "answers": [
+     "legavano",
+     "un rapporto",
+     "un rapporto",
+     "reciproco",
+     "di favore"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l03": {
+   "it": {
+    "title": "Il lavoro e la terra",
+    "theory": "Si studia il lavoro e la terra, le attività produttive e il regime fondiario.",
+    "sample": "Il lavoro agricolo sulle terre organizzava la produzione e la vita contadina.",
+    "worked": "Il lavoro agricolo sulle terre organizzava la produzione e la vita contadina. Si studia il lavoro e il regime fondiario.",
+    "exercises": [
+     "Il lavoro agricolo?",
+     "La terra era?",
+     "La produzione era?",
+     "La vita contadina?",
+     "Il regime era?"
+    ],
+    "test": [
+     "Quale era il lavoro agricolo?",
+     "Quale era la terra?",
+     "Quale era la produzione?",
+     "Quale era la vita contadina?",
+     "Quale era il regime fondiario?"
+    ],
+    "steps": [
+     "Ricordiamo il lavoro.",
+     "Poi: Studiamo la terra.",
+     "Verifichiamo la produzione."
+    ],
+    "answers": [
+     "organizzava",
+     "fondamentale",
+     "comuni",
+     "comuni",
+     "fondiario"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l04": {
+   "it": {
+    "title": "La Chiesa e il potere",
+    "theory": "Si studia la Chiesa e il potere, l’autorità spirituale e il suo peso politico.",
+    "sample": "La Chiesa svolse un potere spirituale e politico che influenzò la società medievale.",
+    "worked": "La Chiesa svolse un potere spirituale e politico che influenzò la società medievale. Si studia l’autorità e il potere.",
+    "exercises": [
+     "La Chiesa svolse?",
+     "Il potere era duale?",
+     "L’autorità era?",
+     "La società fu?",
+     "Il peso era?"
+    ],
+    "test": [
+     "Quale potere svolse la Chiesa?",
+     "Quale era il potere?",
+     "Quale era la natura dell’autorità?",
+     "Quale fu la società?",
+     "Quale era il peso?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo l’autorità."
+    ],
+    "answers": [
+     "spirituale e politico",
+     "dual",
+     "morale",
+     "influenzata",
+     "grande"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l05": {
+   "it": {
+    "title": "Città e borghi",
+    "theory": "Si studia città e borghi, la loro nascita, organizzazione e ruolo.",
+    "sample": "Le città e i borghi nacquero come centri di commercio e sede di potere locale.",
+    "worked": "Le città e i borghi nacquero come centri di commercio e sede di potere locale. Si studia la nascita e l’organizzazione.",
+    "exercises": [
+     "Le città nacquero?",
+     "I borghi nacquero?",
+     "La nascita fu graduale?",
+     "L’organizzazione fu?",
+     "Il ruolo era?"
+    ],
+    "test": [
+     "Quale furono le città?",
+     "Quali furono i borghi?",
+     "Quale fu la nascita?",
+     "Quale era la struttura organizzativa?",
+     "Quale era il ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Poi: Studiamo i borghi.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "come centri",
+     "come centri",
+     "graduale",
+     "comunitaria",
+     "commerciale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l06": {
+   "it": {
+    "title": "Cultura e scrittura",
+    "theory": "Si studia cultura e scrittura, il sapere, le scuole e la trasmissione.",
+    "sample": "La cultura medievale si trasmise con scrittura, scuole e istituzioni religiose.",
+    "worked": "La cultura medievale si trasmise con scrittura, scuole e istituzioni religiose. Si studia il sapere e la trasmissione.",
+    "exercises": [
+     "La cultura si?",
+     "La scrittura era?",
+     "Il sapere era?",
+     "Le scuole erano?",
+     "La trasmissione fu?"
+    ],
+    "test": [
+     "Quale era la cultura?",
+     "Quale era la scrittura?",
+     "Quale era il sapere?",
+     "Quali erano le scuole?",
+     "Quale fu la trasmissione?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo la scrittura.",
+     "Verifichiamo la trasmissione."
+    ],
+    "answers": [
+     "si trasmise",
+     "fondamentale",
+     "di base",
+     "numerose",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l07": {
+   "it": {
+    "title": "Il re e il regno",
+    "theory": "Si studia il re e il regno, l’autorità e l’organizzazione del potere regio.",
+    "sample": "Il re aveva un’autorità che si appoggia a nobili, Chiesa e consuetudini.",
+    "worked": "Il re aveva un’autorità che si appoggia a nobili, Chiesa e consuetudini. Si studia l’autorità e il potere regio.",
+    "exercises": [
+     "Il re aveva?",
+     "L’autorità era centrale?",
+     "I nobili erano?",
+     "La Chiesa?",
+     "Le consuetudini erano?"
+    ],
+    "test": [
+     "Quale aveva il re?",
+     "Quale era la portata dell’autorità?",
+     "Quali erano i nobili?",
+     "Quale era la Chiesa?",
+     "Quale erano le consuetudini?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo il re.",
+     "Studiamo l’autorità.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "un’autorità",
+     "centrale",
+     "di supporto",
+     "di supporto",
+     "fondamentali"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l08": {
+   "it": {
+    "title": "Impiego e uffici",
+    "theory": "Si studia l’impiego e gli uffici, l’apparato amministrativo e i ruoli.",
+    "sample": "L’impiego e gli uffici organizzavano l’apparato amministrativo e i ruoli di governo.",
+    "worked": "L’impiego e gli uffici organizzavano l’apparato amministrativo e i ruoli di governo. Si studia l’apparato e i ruoli.",
+    "exercises": [
+     "L’impiego organizzava?",
+     "Gli uffici erano?",
+     "L’apparato era?",
+     "I ruoli erano?",
+     "Il governo era?"
+    ],
+    "test": [
+     "Quale era l’impiego?",
+     "Quale erano gli uffici?",
+     "Quale era l’apparato?",
+     "Quale erano i ruoli?",
+     "Quale era il governo?"
+    ],
+    "steps": [
+     "Ricordiamo l’impiego.",
+     "Studiamo gli uffici.",
+     "Verifichiamo l’apparato."
+    ],
+    "answers": [
+     "organizzava",
+     "numerosi",
+     "complesso",
+     "diversi",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l09": {
+   "it": {
+    "title": "Giustizia e leggi",
+    "theory": "Si studia la giustizia e le leggi, le istituzioni e il loro esercizio.",
+    "sample": "La giustizia e le leggi erano esercitate da istituzioni che garantivano l’ordine.",
+    "worked": "La giustizia e le leggi erano esercitate da istituzioni che garantivano l’ordine. Si studia le istituzioni e l’esercizio.",
+    "exercises": [
+     "La giustizia era?",
+     "Le leggi erano?",
+     "Le istituzioni erano?",
+     "L’esercizio era?",
+     "L’ordine era?"
+    ],
+    "test": [
+     "Quale era la giustizia?",
+     "Quale erano le leggi?",
+     "Quale erano le istituzioni?",
+     "Quale era l’esercizio?",
+     "Quale era l’ordine?"
+    ],
+    "steps": [
+     "Ricordiamo la giustizia.",
+     "Poi: Studiamo le leggi.",
+     "Verifichiamo l’esercizio."
+    ],
+    "answers": [
+     "esercitate",
+     "dette",
+     "numerose",
+     "regolare",
+     "garantito"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l10": {
+   "it": {
+    "title": "Esercito e difesa",
+    "theory": "Si studia l’esercito e la difesa, l’organizzazione militare e la protezione.",
+    "sample": "L’esercito e la difesa erano organizzati per la protezione del regno e delle terre.",
+    "worked": "L’esercito e la difesa erano organizzati per la protezione del regno e delle terre. Si studia l’organizzazione e la protezione.",
+    "exercises": [
+     "L’esercito era?",
+     "La difesa era?",
+     "L’organizzazione fu militare?",
+     "La protezione?",
+     "Le terre?"
+    ],
+    "test": [
+     "Quale era l’esercito?",
+     "Quale era la difesa?",
+     "Quale era la struttura militare?",
+     "Quale era la protezione?",
+     "Quali erano le terre?"
+    ],
+    "steps": [
+     "Ricordiamo l’esercito.",
+     "Poi: Studiamo la difesa.",
+     "Verifichiamo la protezione."
+    ],
+    "answers": [
+     "organizzato",
+     "fundamentale",
+     "militare",
+     "garantita",
+     "protette"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l11": {
+   "it": {
+    "title": "Finanze e ricchezza",
+    "theory": "Si studia finanze e ricchezza, le risorse e l’economia dello Stato.",
+    "sample": "Le finanze dello Stato dipendevano da ricchezze e risorse che finanziavano il potere.",
+    "worked": "Le finanze dello Stato dipendevano da ricchezze e risorse che finanziavano il potere. Si studia le finanze e le risorse.",
+    "exercises": [
+     "Le finanze dipendevano?",
+     "Le ricchezze erano?",
+     "Le risorse erano?",
+     "Il potere era finanziato?",
+     "L’economia?"
+    ],
+    "test": [
+     "Quale erano le finanze?",
+     "Quale erano le ricchezze?",
+     "Quali erano le risorse?",
+     "Quale era il potere dello Stato?",
+     "Quale era l’economia?"
+    ],
+    "steps": [
+     "Ricordiamo le finanze.",
+     "Studiamo le ricchezze.",
+     "Verifichiamo le risorse."
+    ],
+    "answers": [
+     "da ricchezze",
+     "fondamentali",
+     "varie",
+     "finanziato",
+     "complessa"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l12": {
+   "it": {
+    "title": "Relazioni internazionali",
+    "theory": "Si studia le relazioni internazionali, i rapporti tra regni e poteri.",
+    "sample": "Le relazioni tra regni erano guidate da alleanze, conflitti e interessi.",
+    "worked": "Le relazioni tra regni erano guidate da alleanze, conflitti e interessi. Si studia i rapporti e gli interessi.",
+    "exercises": [
+     "Le relazioni erano?",
+     "I regni erano?",
+     "Le alleanze erano?",
+     "I conflitti?",
+     "Gli interessi?"
+    ],
+    "test": [
+     "Quale erano le relazioni?",
+     "Quale erano i regni?",
+     "Quale erano le alleanze?",
+     "Quali erano i conflitti?",
+     "Quale erano gli interessi?"
+    ],
+    "steps": [
+     "Ricordiamo le relazioni.",
+     "Studiamo le alleanze.",
+     "Verifichiamo gli interessi."
+    ],
+    "answers": [
+     "guidate",
+     "diversi",
+     "numerose",
+     "gravi",
+     "diversi"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l13": {
+   "it": {
+    "title": "L’assolutismo",
+    "theory": "Si studia l’assolutismo, il governo assoluto e l’organizzazione dello Stato.",
+    "sample": "L’assolutismo era un governo in cui il re concentrava il potere in un’autorità centrale.",
+    "worked": "L’assolutismo era un governo in cui il re concentrava il potere in un’autorità centrale. Si studia il governo e l’organizzazione.",
+    "exercises": [
+     "L’assolutismo era?",
+     "Il re concentrava?",
+     "Il potere era centralizzato?",
+     "L’autorità era assoluta?",
+     "L’organizzazione fu centralizzata?"
+    ],
+    "test": [
+     "Quale era l’assolutismo?",
+     "Quale concentrava il re?",
+     "Quale era la natura del potere?",
+     "Quale era il carattere dell’autorità?",
+     "Quale era il modello di organizzazione?"
+    ],
+    "steps": [
+     "Ricordiamo l’assolutismo.",
+     "Studiamo il governo.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "un governo",
+     "il potere",
+     "centralizzato",
+     "centrale",
+     "centralizzata"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l14": {
+   "it": {
+    "title": "Società e ordini moderni",
+    "theory": "Si studia la società e gli ordini moderni, la struttura e i gruppi.",
+    "sample": "La società moderna era strutturata in ordini con ruoli e privilegi definiti.",
+    "worked": "La società moderna era strutturata in ordini con ruoli e privilegi definiti. Si studia la struttura e i gruppi.",
+    "exercises": [
+     "La società era moderna?",
+     "Gli ordini erano moderni?",
+     "I ruoli erano definiti?",
+     "I privilegi erano?",
+     "La struttura era gerarchica?"
+    ],
+    "test": [
+     "Quale era la società moderna?",
+     "Quali erano gli ordini?",
+     "Quali erano i ruoli?",
+     "Quali erano i privilegi?",
+     "Quale era il modello di struttura?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli ordini.",
+     "Verifichiamo i privilegi."
+    ],
+    "answers": [
+     "strutturata",
+     "diversi",
+     "definiti",
+     "diversi",
+     "gerarchica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l15": {
+   "it": {
+    "title": "Riforma e Chiesa",
+    "theory": "Si studia la Riforma e la Chiesa, la divisione religiosa e il rinnovamento.",
+    "sample": "La Riforma divise la Chiesa e provocò un rinnovamento delle Chiese e delle pratiche.",
+    "worked": "La Riforma divise la Chiesa e provocò un rinnovamento delle Chiese e delle pratiche. Si studia la divisione e il rinnovamento.",
+    "exercises": [
+     "La Riforma divise?",
+     "La Chiesa fu?",
+     "La divisione fu?",
+     "Il rinnovamento fu?",
+     "Le pratiche?"
+    ],
+    "test": [
+     "Quale fu la Riforma?",
+     "Quale fu la Chiesa?",
+     "Quale fu la divisione?",
+     "Quale fu l’esito del rinnovamento?",
+     "Quali furono le pratiche?"
+    ],
+    "steps": [
+     "Ricordiamo la Riforma.",
+     "Studiamo la divisione.",
+     "Verifichiamo il rinnovamento."
+    ],
+    "answers": [
+     "divise",
+     "trasformata",
+     "profonda",
+     "profondo",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l16": {
+   "it": {
+    "title": "Illuminismo e idee",
+    "theory": "Si studia l’illuminismo e le idee, la ragione, la libertà e l’uguaglianza.",
+    "sample": "L’illuminismo diffuse idee di ragione, libertà e uguaglianza che rinnovarono la cultura.",
+    "worked": "L’illuminismo diffuse idee di ragione, libertà e uguaglianza che rinnovarono la cultura. Si studia le idee e il rinnovamento.",
+    "exercises": [
+     "L’illuminismo diffuse?",
+     "La ragione era?",
+     "La libertà era?",
+     "L’uguaglianza era?",
+     "Il rinnovamento fu profondo?"
+    ],
+    "test": [
+     "Quale diffuse l’illuminismo?",
+     "Quale era la ragione?",
+     "Quale era il valore della libertà?",
+     "Quale era il valore dell’uguaglianza?",
+     "Quale fu l’impatto delle idee?"
+    ],
+    "steps": [
+     "Ricordiamo l’illuminismo.",
+     "Poi: Studiamo le idee.",
+     "Verifichiamo il rinnovamento."
+    ],
+    "answers": [
+     "idee",
+     "fondamentale",
+     "un valore",
+     "un valore",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l17": {
+   "it": {
+    "title": "Rivoluzioni e trasformazioni",
+    "theory": "Si studia rivoluzioni e trasformazioni, i movimenti e i cambiamenti.",
+    "sample": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche.",
+    "worked": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche. Si studia i movimenti e le trasformazioni.",
+    "exercises": [
+     "Le rivoluzioni furono?",
+     "I movimenti erano?",
+     "Le trasformazioni furono?",
+     "La società fu trasformata?",
+     "La politica fu?"
+    ],
+    "test": [
+     "Quale furono le rivoluzioni?",
+     "Quali erano i movimenti?",
+     "Quali furono le trasformazioni?",
+     "Quale fu il destino della società?",
+     "Quale fu la politica?"
+    ],
+    "steps": [
+     "Ricordiamo le rivoluzioni.",
+     "Studiamo i movimenti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "movimenti",
+     "popolari",
+     "profonde",
+     "trasformata",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l18": {
+   "it": {
+    "title": "Commercio e mercato",
+    "theory": "Si studia commercio e mercato, gli scambi, le merci e la loro importanza.",
+    "sample": "Il commercio e il mercato si svilupparono con scambi e merci di grande portata.",
+    "worked": "Il commercio e il mercato si svilupparono con scambi e merci di grande portata. Si studia lo sviluppo e le merci.",
+    "exercises": [
+     "Il commercio si?",
+     "Il mercato si?",
+     "Gli scambi erano?",
+     "Le merci erano?",
+     "La portata era?"
+    ],
+    "test": [
+     "Quale fu il commercio?",
+     "Quale fu il mercato?",
+     "Quali erano gli scambi?",
+     "Quali erano le merci?",
+     "Quale era la portata?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Studiamo il mercato.",
+     "Verifichiamo le merci."
+    ],
+    "answers": [
+     "svilupparono",
+     "svilupparono",
+     "vividi",
+     "numerose",
+     "grande"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l19": {
+   "it": {
+    "title": "Storiografia medievale",
+    "theory": "Si studia la storiografia medievale, gli autori e le correnti.",
+    "sample": "La storiografia medievale si articolò in autori e correnti che interpretarono il passato.",
+    "worked": "La storiografia medievale si articolò in autori e correnti che interpretarono il passato. Si studia gli autori e le correnti.",
+    "exercises": [
+     "La storiografia si?",
+     "Gli autori erano?",
+     "Le correnti erano?",
+     "L’interpretazione?",
+     "Il passato?"
+    ],
+    "test": [
+     "Quale era la storiografia?",
+     "Quale erano gli autori?",
+     "Quale erano le correnti?",
+     "Quale era l’interpretazione?",
+     "Quale era il passato?"
+    ],
+    "steps": [
+     "Ricordiamo la storiografia.",
+     "Studiamo gli autori.",
+     "Verifichiamo le correnti."
+    ],
+    "answers": [
+     "si articolò",
+     "molti",
+     "diverse",
+     "interpretativa",
+     "storico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l20": {
+   "it": {
+    "title": "Fonti e documenti medievali",
+    "theory": "Si studia fonti e documenti medievali, i tipi e la loro lettura.",
+    "sample": "Le fonti medievali conservarono documenti che permettono di ricostruire il passato.",
+    "worked": "Le fonti medievali conservarono documenti che permettono di ricostruire il passato. Si studia i tipi e la lettura.",
+    "exercises": [
+     "Le fonti conservarono?",
+     "I documenti permettono?",
+     "La ricostruzione?",
+     "I tipi erano?",
+     "La lettura?"
+    ],
+    "test": [
+     "Quale conservarono le fonti?",
+     "Cosa permettono i documenti?",
+     "Quale era la ricostruzione?",
+     "Quale erano i tipi?",
+     "Quale era la lettura?"
+    ],
+    "steps": [
+     "Ricordiamo le fonti.",
+     "Studiamo i documenti.",
+     "Verifichiamo la ricostruzione."
+    ],
+    "answers": [
+     "documenti",
+     "ricostruire",
+     "fundamentale",
+     "vari",
+     "critica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l21": {
+   "it": {
+    "title": "Cultura artistica",
+    "theory": "Si studia la cultura artistica, le opere, gli stili e il loro significato.",
+    "sample": "La cultura artistica espresse opere e stili che comunicavano fede e potere.",
+    "worked": "La cultura artistica espresse opere e stili che comunicavano fede e potere. Si studia le opere e gli stili.",
+    "exercises": [
+     "La cultura espresse?",
+     "Le opere erano?",
+     "Gli stili erano?",
+     "La fede?",
+     "Il potere?"
+    ],
+    "test": [
+     "Quale espresse la cultura artistica?",
+     "Quali erano le opere?",
+     "Quale erano gli stili?",
+     "Quale era la fede?",
+     "Quale era il peso del potere?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Poi: Studiamo le opere.",
+     "Verifichiamo gli stili."
+    ],
+    "answers": [
+     "opere",
+     "grandi",
+     "caratteristici",
+     "trasmesa",
+     "presente"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l22": {
+   "it": {
+    "title": "Cultura scientifica",
+    "theory": "Si studia la cultura scientifica, il sapere, le indagini e le scoperte.",
+    "sample": "La cultura scientifica svolse indagini e scoperte che rinnovarono il sapere.",
+    "worked": "La cultura scientifica svolse indagini e scoperte che rinnovarono il sapere. Si studia il sapere e le scoperte.",
+    "exercises": [
+     "La cultura svolse?",
+     "Le indagini erano?",
+     "Le scoperte erano?",
+     "Il sapere fu?",
+     "Il rinnovamento?"
+    ],
+    "test": [
+     "Quale svolse la cultura scientifica?",
+     "Quali erano le indagini?",
+     "Quali furono le scoperte?",
+     "Quale fu il sapere?",
+     "Quale fu il rinnovamento del sapere?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo le indagini.",
+     "Verifichiamo le scoperte."
+    ],
+    "answers": [
+     "indagini",
+     "sistematiche",
+     "rivoluzionarie",
+     "trasformat",
+     "fondamentale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l23": {
+   "it": {
+    "title": "La memoria del passato",
+    "theory": "Si studia la memoria del passato, le memorie e la loro conservazione.",
+    "sample": "La memoria del passato si conservò in memorie e testimonianze trasmisero la storia.",
+    "worked": "La memoria del passato si conservò in memorie e testimonianze trasmisero la storia. Si studia la memoria e la conservazione.",
+    "exercises": [
+     "La memoria si?",
+     "Le memorie erano?",
+     "Le testimonianze?",
+     "La storia fu?",
+     "La conservazione?"
+    ],
+    "test": [
+     "Quale era la memoria?",
+     "Quale erano le memorie?",
+     "Quale erano le testimonianze?",
+     "Quale fu la storia?",
+     "Quale era la conservazione?"
+    ],
+    "steps": [
+     "Ricordiamo la memoria.",
+     "Studiamo le memorie.",
+     "Verifichiamo le testimonianze."
+    ],
+    "answers": [
+     "conservò",
+     "numerose",
+     "trasmise",
+     "trasmessa",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l24": {
+   "it": {
+    "title": "La storia e il presente",
+    "theory": "Si studia la storia e il presente, il valore e il rapporto con il nostro tempo.",
+    "sample": "La storia ha un valore per la comprensione del presente e delle istituzioni.",
+    "worked": "La storia ha un valore per la comprensione del presente e delle istituzioni. Si studia il valore e il rapporto.",
+    "exercises": [
+     "La storia ha?",
+     "Il valore era?",
+     "La comprensione?",
+     "Il presente?",
+     "Le istituzioni?"
+    ],
+    "test": [
+     "Quale ha la storia?",
+     "Quale era il valore?",
+     "Quale è la comprensione?",
+     "Quale è il presente?",
+     "Quali sono le istituzioni?"
+    ],
+    "steps": [
+     "Ricordiamo la storia.",
+     "Poi: Studiamo il valore.",
+     "Verifichiamo il presente."
+    ],
+    "answers": [
+     "un valore",
+     "fondamentale",
+     "comprensiva",
+     "trasformat",
+     "diverse"
+    ]
+   }
+  }
+ }
+}

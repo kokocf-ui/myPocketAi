@@ -1,0 +1,901 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "8b131442dc071ba50d9857563175f0855bb14681ad2c25859125afa9ae74cc40",
+ "source": "https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 3 (arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, en vigueur en CM1 depuis la rentrée 2025) : lecture et compréhension, culture littéraire, écriture, oral, étude de la langue, vocabulaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · CM1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Lire et comprendre",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06"
+   ]
+  },
+  {
+   "title": "Écrire",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08",
+    "eu-year-fr-beginner-cm1-l09",
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12"
+   ]
+  },
+  {
+   "title": "Grammaire",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16",
+    "eu-year-fr-beginner-cm1-l17",
+    "eu-year-fr-beginner-cm1-l18"
+   ]
+  },
+  {
+   "title": "Vocabulaire et orthographe",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "Lire un roman de jeunesse",
+    "theory": "Lire un roman demande de suivre une histoire longue. On repère le narrateur (qui raconte ?), les personnages principaux, les lieux et les grandes étapes. On note dans un carnet de lecteur ses impressions et ses questions.",
+    "sample": "Dans « Le Petit Prince » de Saint-Exupéry, un aviateur raconte sa rencontre avec un petit garçon venu d’une autre planète.",
+    "worked": "Le narrateur est l’aviateur, qui dit « je ». Le personnage principal est le Petit Prince. Le lieu de départ est le désert du Sahara.",
+    "exercises": [
+     "Qui raconte « Le Petit Prince » ?",
+     "Écris trois étapes d’un roman lu en classe.",
+     "Note une question que tu te poses sur un personnage.",
+     "Présente un roman en une minute.",
+     "Recopie une phrase que tu as aimée et explique pourquoi."
+    ],
+    "test": [
+     "Qu’est-ce que le narrateur ?",
+     "Où l’aviateur rencontre-t-il le Petit Prince ?",
+     "À quoi sert un carnet de lecteur ?",
+     "D’où vient le Petit Prince ?",
+     "Que repère-t-on pour suivre un roman ?"
+    ],
+    "steps": [
+     "D’abord : Lis un chapitre.",
+     "Repère narrateur, personnages et lieux.",
+     "Ensuite : Résume l’essentiel.",
+     "Note tes impressions."
+    ],
+    "answers": [
+     "celui qui raconte l’histoire",
+     "dans le désert du Sahara",
+     "à noter impressions et questions",
+     "d’une autre planète",
+     "le narrateur, les personnages, les lieux et les étapes"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "Justifier sa réponse avec le texte",
+    "theory": "Pour répondre à une question de compréhension, on cherche dans le texte la phrase qui prouve la réponse. On peut citer le texte entre guillemets ou le reformuler. Une réponse justifiée est plus solide.",
+    "sample": "Question : Le loup est-il rusé ? Texte : « Il se déguisa en grand-mère pour tromper la fillette. »",
+    "worked": "Oui, le loup est rusé : il « se déguisa en grand-mère pour tromper la fillette ». La citation prouve la réponse.",
+    "exercises": [
+     "Justifie : le héros est-il courageux ?",
+     "Trouve la phrase qui montre qu’il fait nuit.",
+     "Cite le texte entre guillemets.",
+     "Reformule une phrase du texte.",
+     "Réponds à une question en deux parties : réponse + preuve."
+    ],
+    "test": [
+     "Comment justifier une réponse ?",
+     "Comment cite-t-on un texte ?",
+     "Quelle phrase prouve que le loup est rusé ?",
+     "Qu’est-ce que reformuler ?",
+     "Pourquoi justifier ?"
+    ],
+    "steps": [
+     "D’abord : Lis la question.",
+     "Cherche le passage utile.",
+     "Ensuite : Écris ta réponse.",
+     "Ajoute la preuve du texte."
+    ],
+    "answers": [
+     "avec une phrase du texte",
+     "entre guillemets",
+     "« Il se déguisa en grand-mère pour tromper la fillette »",
+     "dire avec d’autres mots",
+     "pour rendre la réponse solide"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Les mythes grecs",
+    "theory": "Les mythes sont des récits très anciens qui expliquent le monde ou racontent les aventures de dieux et de héros. Dans la mythologie grecque, on trouve Zeus, Athéna, Hercule ou Thésée qui affronte le Minotaure.",
+    "sample": "Thésée entre dans le labyrinthe avec le fil d’Ariane et tue le Minotaure.",
+    "worked": "Le héros réussit grâce au courage et à l’aide d’Ariane : le fil lui permet de retrouver la sortie du labyrinthe.",
+    "exercises": [
+     "Raconte le mythe de Thésée.",
+     "Qui est Zeus ?",
+     "Trouve un mot français venu d’un mythe (panique, écho…).",
+     "Dessine le labyrinthe.",
+     "Compare un héros de mythe et un héros de conte."
+    ],
+    "test": [
+     "Qu’est-ce qu’un mythe ?",
+     "Quel monstre affronte Thésée ?",
+     "Qui aide Thésée ?",
+     "Qui est le roi des dieux grecs ?",
+     "À quoi sert le fil d’Ariane ?"
+    ],
+    "steps": [
+     "D’abord : Lis le mythe.",
+     "Repère le héros et l’épreuve.",
+     "Cherche ce que le mythe explique ou enseigne."
+    ],
+    "answers": [
+     "un récit ancien qui explique le monde",
+     "le Minotaure",
+     "Ariane",
+     "Zeus",
+     "à retrouver la sortie"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "Lire la poésie",
+    "theory": "La poésie joue avec la langue : rythme, rimes, sonorités et images. Une comparaison rapproche deux choses avec « comme » (« des yeux brillants comme des étoiles »). On lit un poème plusieurs fois pour en goûter la musique.",
+    "sample": "« La lune était sereine et jouait sur les flots » (Victor Hugo).",
+    "worked": "La lune « jouait » : c’est une personnification, la lune agit comme une personne. L’image rend le paysage vivant.",
+    "exercises": [
+     "Trouve une comparaison dans un poème.",
+     "Invente une comparaison avec « comme ».",
+     "Repère une personnification.",
+     "Récite une strophe en respectant le rythme.",
+     "Écris trois vers sur la pluie."
+    ],
+    "test": [
+     "Avec quel mot fait-on souvent une comparaison ?",
+     "Qu’est-ce qu’une personnification ?",
+     "Que fait la lune chez Hugo ?",
+     "Pourquoi lire un poème plusieurs fois ?",
+     "Avec quoi joue la poésie ?"
+    ],
+    "steps": [
+     "Lis le poème à voix haute.",
+     "Ensuite : Repère les images.",
+     "Explique leur effet.",
+     "Récite avec le rythme."
+    ],
+    "answers": [
+     "comme",
+     "donner des actions humaines à une chose",
+     "elle joue sur les flots",
+     "pour goûter sa musique",
+     "rythme, sons et images"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "Le théâtre",
+    "theory": "Une pièce de théâtre est écrite pour être jouée. On y trouve des répliques (les paroles), le nom du personnage qui parle et des didascalies (indications en italique pour le jeu). La pièce est découpée en actes et en scènes.",
+    "sample": "MONSIEUR JOURDAIN (étonné). — Quoi ? Je fais de la prose sans le savoir ?",
+    "worked": "« MONSIEUR JOURDAIN » indique qui parle. « (étonné) » est une didascalie qui dit comment jouer. La réplique suit le tiret.",
+    "exercises": [
+     "Trouve une didascalie dans un extrait.",
+     "Lis une réplique avec le ton indiqué.",
+     "Joue une courte scène à deux.",
+     "Écris trois répliques avec une didascalie.",
+     "Explique la différence entre acte et scène."
+    ],
+    "test": [
+     "Qu’est-ce qu’une réplique ?",
+     "Qu’est-ce qu’une didascalie ?",
+     "Comment est découpée une pièce ?",
+     "Comment doit jouer M. Jourdain ?",
+     "Pour quoi une pièce est-elle écrite ?"
+    ],
+    "steps": [
+     "Lis le nom du personnage.",
+     "Ensuite : Lis la didascalie.",
+     "Dis la réplique avec le bon ton."
+    ],
+    "answers": [
+     "les paroles d’un personnage",
+     "une indication pour le jeu",
+     "en actes et en scènes",
+     "étonné",
+     "pour être jouée"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "Lire des documents de différentes disciplines",
+    "theory": "En sciences, histoire ou géographie, on lit des textes explicatifs, des cartes, des graphiques et des frises. Il faut repérer le sujet, les mots clés et relier le texte aux images pour comprendre.",
+    "sample": "Un texte explique le cycle de l’eau, avec un schéma : évaporation, nuages, pluie, ruissellement.",
+    "worked": "Les mots clés sont « évaporation », « condensation », « précipitations ». Le schéma montre l’ordre des étapes avec des flèches.",
+    "exercises": [
+     "Trouve le sujet d’un texte documentaire.",
+     "Relève trois mots clés.",
+     "Relie un paragraphe à une image.",
+     "Lis une frise chronologique.",
+     "Résume un document en deux phrases."
+    ],
+    "test": [
+     "Que cherche-t-on d’abord ?",
+     "Qu’est-ce qu’un mot clé ?",
+     "Cite une étape du cycle de l’eau.",
+     "À quoi sert une frise ?",
+     "Pourquoi relier texte et image ?"
+    ],
+    "steps": [
+     "D’abord : Lis le titre.",
+     "Relève les mots clés.",
+     "Ensuite : Observe les images.",
+     "Pour finir : Résume."
+    ],
+    "answers": [
+     "le sujet du document",
+     "un mot important pour comprendre",
+     "l’évaporation",
+     "à situer des événements dans le temps",
+     "pour mieux comprendre"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Écrire un récit organisé",
+    "theory": "Pour écrire un récit, on prépare un plan : situation initiale, élément perturbateur, péripéties, dénouement, situation finale. On choisit un narrateur (je ou il) et un temps (passé ou présent) et on les garde tout au long du texte.",
+    "sample": "Plan : Lou vit dans un village. Un dragon vole les cloches. Lou part le chercher. Elle le convainc de les rendre. Le village fait la fête.",
+    "worked": "Chaque étape tient en une phrase. On rédige ensuite chaque étape en un paragraphe, au passé, avec « elle ».",
+    "exercises": [
+     "Fais le plan d’un récit en cinq étapes.",
+     "Rédige l’élément perturbateur.",
+     "Écris une péripétie.",
+     "Choisis un narrateur et garde-le.",
+     "Relis : les temps sont-ils les mêmes ?"
+    ],
+    "test": [
+     "Quelles sont les étapes du plan ?",
+     "Qu’est-ce qu’une péripétie ?",
+     "Que vole le dragon ?",
+     "Faut-il changer de narrateur en cours de texte ?",
+     "Pourquoi faire un plan ?"
+    ],
+    "steps": [
+     "D’abord : Fais le plan.",
+     "Rédige une étape par paragraphe.",
+     "Garde le même narrateur et le même temps.",
+     "Relis tout ton récit en vérifiant le plan."
+    ],
+    "answers": [
+     "situation initiale, élément perturbateur, péripéties, dénouement, situation finale",
+     "une action ou un obstacle qui fait avancer l’histoire",
+     "les cloches",
+     "non",
+     "pour organiser son récit"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "Les paragraphes",
+    "theory": "Un paragraphe regroupe des phrases sur une même idée ou une même étape. On va à la ligne et on laisse un retrait au début. Les paragraphes rendent le texte plus lisible.",
+    "sample": "Paragraphe 1 : le décor. Paragraphe 2 : l’arrivée du problème.",
+    "worked": "Chaque paragraphe a une idée. En allant à la ligne, on signale au lecteur qu’on passe à autre chose.",
+    "exercises": [
+     "Découpe un texte en paragraphes.",
+     "Écris un paragraphe sur ton animal préféré.",
+     "Donne un titre à chaque paragraphe d’un texte.",
+     "Ajoute un retrait au début.",
+     "Écris deux paragraphes sur tes vacances."
+    ],
+    "test": [
+     "Que regroupe un paragraphe ?",
+     "Que fait-on au début d’un paragraphe ?",
+     "Pourquoi faire des paragraphes ?",
+     "De quoi parle le paragraphe 1 de l’exemple ?",
+     "Combien d’idées par paragraphe ?"
+    ],
+    "steps": [
+     "D’abord : Cherche les idées.",
+     "Regroupe les phrases par idée.",
+     "Va à la ligne pour chaque idée."
+    ],
+    "answers": [
+     "des phrases sur une même idée",
+     "un retrait",
+     "pour rendre le texte lisible",
+     "le décor",
+     "une idée principale"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "Insérer un dialogue dans un récit",
+    "theory": "Pour faire parler les personnages, on insère un dialogue : on ouvre les guillemets, chaque changement de personnage est marqué par un tiret, et on varie les verbes de parole (murmurer, s’exclamer, répliquer).",
+    "sample": "« Où vas-tu ? demanda le renard.\n— Je cherche un ami, répondit le prince. »",
+    "worked": "Les guillemets encadrent le dialogue. Le tiret marque le changement de personnage. « demanda » et « répondit » précisent qui parle.",
+    "exercises": [
+     "Ajoute un dialogue de trois répliques à un récit.",
+     "Remplace « dit » par un verbe plus précis.",
+     "Ponctue un dialogue.",
+     "Écris une dispute entre deux personnages.",
+     "Lis un dialogue à deux voix."
+    ],
+    "test": [
+     "Que marque le tiret ?",
+     "Cite trois verbes de parole.",
+     "Qui pose la question dans l’exemple ?",
+     "Où place-t-on les guillemets ?",
+     "Pourquoi varier les verbes de parole ?"
+    ],
+    "steps": [
+     "Ouvre les guillemets.",
+     "Ensuite : Écris la réplique.",
+     "Ajoute le verbe de parole.",
+     "Marque les changements avec un tiret."
+    ],
+    "answers": [
+     "un changement de personnage",
+     "murmurer, s’exclamer, répliquer",
+     "le renard",
+     "au début et à la fin du dialogue",
+     "pour préciser le ton"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Écrire un poème",
+    "theory": "On peut écrire un poème à partir d’un modèle : un acrostiche (les premières lettres forment un mot), un poème en « Si j’étais… », ou un poème avec des comparaisons. On choisit les mots pour leurs sons et leurs images.",
+    "sample": "Acrostiche de « MER » : Matin bleu, / Écume blanche, / Rêve qui danse.",
+    "worked": "Les premières lettres des vers forment M-E-R. Chaque vers donne une image de la mer.",
+    "exercises": [
+     "Écris un acrostiche avec ton prénom.",
+     "Écris trois vers « Si j’étais… ».",
+     "Ajoute une comparaison à un vers.",
+     "Lis ton poème à voix haute.",
+     "Illustre ton poème."
+    ],
+    "test": [
+     "Qu’est-ce qu’un acrostiche ?",
+     "Quel mot forme l’exemple ?",
+     "Pourquoi choisir les mots pour leurs sons ?",
+     "Un poème doit-il toujours rimer ?",
+     "Cite un modèle de poème."
+    ],
+    "steps": [
+     "D’abord : Choisis un modèle.",
+     "Cherche des mots et des images.",
+     "Ensuite : Écris tes vers.",
+     "Pour finir : Relis à voix haute."
+    ],
+    "answers": [
+     "un poème dont les premières lettres forment un mot",
+     "MER",
+     "pour la musique du poème",
+     "non",
+     "« Si j’étais… »"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "Écrire un texte pour expliquer",
+    "theory": "Un texte explicatif répond à une question (Comment ? Pourquoi ?). Il présente les informations dans un ordre logique, utilise un vocabulaire précis et des connecteurs : d’abord, ensuite, car, donc.",
+    "sample": "« Pourquoi les feuilles tombent-elles en automne ? Car l’arbre manque d’eau et de lumière, donc il se protège. »",
+    "worked": "Le texte répond à « pourquoi » avec « car » (la cause) et « donc » (la conséquence).",
+    "exercises": [
+     "Explique comment fonctionne un parapluie.",
+     "Utilise « car » et « donc » dans une phrase.",
+     "Explique une règle de jeu.",
+     "Range des informations dans l’ordre.",
+     "Écris un texte explicatif court sur un animal."
+    ],
+    "test": [
+     "À quelles questions répond un texte explicatif ?",
+     "Que montre « car » ?",
+     "Que montre « donc » ?",
+     "Pourquoi les feuilles tombent-elles ?",
+     "Faut-il un vocabulaire précis ?"
+    ],
+    "steps": [
+     "D’abord : Pose la question.",
+     "Cherche les informations.",
+     "Range-les dans l’ordre.",
+     "Relie avec des connecteurs."
+    ],
+    "answers": [
+     "comment, pourquoi",
+     "la cause",
+     "la conséquence",
+     "l’arbre manque d’eau et de lumière",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Réécrire et améliorer",
+    "theory": "Écrire, c’est aussi réécrire. On relit son brouillon, on enrichit (adjectifs, compléments), on supprime ce qui est inutile, on remplace les mots répétés et on corrige l’orthographe avec des outils.",
+    "sample": "« Le chat mange. Le chat dort. » → « Le chat roux mange goulûment, puis il s’endort sur le canapé. »",
+    "worked": "On a ajouté un adjectif (roux), un adverbe (goulûment), un connecteur (puis), un pronom (il) et un lieu (sur le canapé).",
+    "exercises": [
+     "Enrichis : « Le garçon court. »",
+     "Supprime une répétition dans ton texte.",
+     "Remplace « faire » par un verbe précis.",
+     "Corrige trois erreurs avec le dictionnaire.",
+     "Compare ton brouillon et ton texte final."
+    ],
+    "test": [
+     "Qu’est-ce qu’un brouillon ?",
+     "Comment enrichir une phrase ?",
+     "Quel pronom remplace « le chat » ?",
+     "Pourquoi supprimer des mots ?",
+     "Quel outil pour l’orthographe ?"
+    ],
+    "steps": [
+     "D’abord : Relis le brouillon.",
+     "Enrichis ou supprime.",
+     "Remplace les répétitions.",
+     "Corrige l’orthographe."
+    ],
+    "answers": [
+     "un premier jet du texte",
+     "avec des adjectifs et des compléments",
+     "il",
+     "pour enlever ce qui est inutile",
+     "le dictionnaire"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "Les classes de mots",
+    "theory": "Chaque mot appartient à une classe : nom, déterminant, adjectif, verbe, pronom, adverbe, préposition, conjonction. Les mots variables (nom, adjectif, verbe…) changent de forme ; les invariables (adverbe, préposition) non.",
+    "sample": "« Le petit chat dort tranquillement sous la table. »",
+    "worked": "Le (déterminant), petit (adjectif), chat (nom), dort (verbe), tranquillement (adverbe), sous (préposition), la (déterminant), table (nom).",
+    "exercises": [
+     "Donne la classe de chaque mot : Elle mange vite.",
+     "Trouve deux prépositions.",
+     "Trouve un adverbe en -ment.",
+     "Classe : beau, courir, demain, ils.",
+     "Écris une phrase avec un adverbe."
+    ],
+    "test": [
+     "Cite quatre classes de mots.",
+     "Classe de « tranquillement » ?",
+     "Classe de « sous » ?",
+     "Un adverbe change-t-il de forme ?",
+     "Classe de « petit » ?"
+    ],
+    "steps": [
+     "Regarde le rôle du mot.",
+     "Ensuite : Teste s’il varie.",
+     "Pour finir : Donne sa classe."
+    ],
+    "answers": [
+     "nom, verbe, adjectif, adverbe",
+     "adverbe",
+     "préposition",
+     "non",
+     "adjectif"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "Sujet, verbe et attribut",
+    "theory": "Le sujet fait l’action ou est ce dont on parle. Avec un verbe d’état (être, sembler, devenir, paraître, rester), le groupe qui suit est un attribut du sujet : il donne une qualité au sujet et s’accorde avec lui.",
+    "sample": "« Les filles semblent fatiguées. »",
+    "worked": "Sujet : Les filles. Verbe d’état : semblent. Attribut : fatiguées, accordé au féminin pluriel avec le sujet.",
+    "exercises": [
+     "Trouve l’attribut : Le ciel devient gris.",
+     "Cite trois verbes d’état.",
+     "Accorde : Mes sœurs sont (content).",
+     "Trouve le sujet inversé : Dans le pré paissent les vaches.",
+     "Écris une phrase avec un attribut."
+    ],
+    "test": [
+     "Qu’est-ce qu’un verbe d’état ?",
+     "Attribut dans « Les filles semblent fatiguées » ?",
+     "L’attribut s’accorde-t-il ?",
+     "Sujet de « paissent » ?",
+     "Cite deux verbes d’état."
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Cherche s’il est un verbe d’état.",
+     "Trouve le sujet et l’attribut.",
+     "Pour finir : Accorde l’attribut."
+    ],
+    "answers": [
+     "un verbe qui exprime un état",
+     "fatiguées",
+     "oui, avec le sujet",
+     "les vaches",
+     "être, sembler"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "Les compléments du verbe",
+    "theory": "Certains compléments sont essentiels au verbe : ils ne peuvent être ni supprimés ni déplacés. Le complément d’objet direct (COD) suit directement le verbe ; le complément d’objet indirect (COI) est introduit par une préposition (à, de).",
+    "sample": "« Paul offre un livre à sa sœur. »",
+    "worked": "Paul offre quoi ? un livre (COD). À qui ? à sa sœur (COI, avec la préposition « à »).",
+    "exercises": [
+     "Trouve le COD : Je regarde la télévision.",
+     "Trouve le COI : Elle parle à son ami.",
+     "Trouve COD et COI : Il donne une pomme au cheval.",
+     "Remplace le COD par un pronom.",
+     "Écris une phrase avec un COI."
+    ],
+    "test": [
+     "Que sont les compléments essentiels ?",
+     "COD de « Paul offre un livre » ?",
+     "Comment est introduit un COI ?",
+     "COI de l’exemple ?",
+     "Peut-on déplacer un COD ?"
+    ],
+    "steps": [
+     "D’abord : Trouve le verbe.",
+     "Pose « quoi ? » ou « qui ? ».",
+     "Pose « à qui ? » ou « de quoi ? »."
+    ],
+    "answers": [
+     "des compléments qu’on ne peut ni supprimer ni déplacer",
+     "un livre",
+     "par une préposition",
+     "à sa sœur",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "Les compléments circonstanciels",
+    "theory": "Les compléments circonstanciels donnent des précisions de lieu (où ?), de temps (quand ?) ou de manière (comment ?). On peut souvent les déplacer ou les supprimer.",
+    "sample": "« Chaque matin, Léa court rapidement dans le parc. »",
+    "worked": "Quand ? Chaque matin (temps). Comment ? rapidement (manière). Où ? dans le parc (lieu). On peut les déplacer.",
+    "exercises": [
+     "Trouve le CC de lieu : Les poissons nagent dans la mer.",
+     "Trouve le CC de temps : Demain, nous partirons.",
+     "Ajoute un CC de manière.",
+     "Déplace un CC dans une phrase.",
+     "Écris une phrase avec trois CC."
+    ],
+    "test": [
+     "Que précisent les CC ?",
+     "CC de temps de l’exemple ?",
+     "CC de lieu de l’exemple ?",
+     "Peut-on supprimer un CC ?",
+     "À quelle question répond un CC de manière ?"
+    ],
+    "steps": [
+     "Trouve le verbe et le sujet.",
+     "Pose où, quand, comment.",
+     "Teste le déplacement."
+    ],
+    "answers": [
+     "le lieu, le temps, la manière",
+     "chaque matin",
+     "dans le parc",
+     "oui, souvent",
+     "comment ?"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Le futur et le passé simple",
+    "theory": "Le futur dit ce qui arrivera : je chanterai, nous finirons. Le passé simple est le temps des récits écrits ; on l’étudie surtout à la troisième personne : il chanta, ils chantèrent ; il finit, ils finirent ; il fut, il eut.",
+    "sample": "« Le prince monta sur son cheval et partit. Il reviendra demain. »",
+    "worked": "« monta » et « partit » sont au passé simple (actions du récit). « reviendra » est au futur.",
+    "exercises": [
+     "Conjugue « jouer » au futur.",
+     "Mets au futur : Nous allons au cinéma.",
+     "Mets au passé simple : Il marche.",
+     "Mets au passé simple : Ils finissent.",
+     "Écris deux phrases de conte au passé simple."
+    ],
+    "test": [
+     "Que dit le futur ?",
+     "Dans quels textes trouve-t-on le passé simple ?",
+     "Passé simple de « être » avec « il » ?",
+     "Futur de « finir » avec « nous » ?",
+     "Temps de « monta » ?"
+    ],
+    "steps": [
+     "D’abord : Trouve le sujet.",
+     "Ensuite : Choisis le temps.",
+     "Ensuite : Prends le radical.",
+     "Ajoute la terminaison."
+    ],
+    "answers": [
+     "ce qui arrivera",
+     "dans les récits écrits",
+     "il fut",
+     "nous finirons",
+     "passé simple"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "Les accords dans la phrase",
+    "theory": "Dans la phrase, on vérifie trois accords : dans le groupe nominal (déterminant, nom, adjectif), entre le sujet et le verbe, et entre le sujet et l’attribut. On utilise des flèches pour montrer qui commande l’accord.",
+    "sample": "« Les petites filles sont heureuses. »",
+    "worked": "« filles » commande « Les » et « petites » ; le sujet commande « sont » ; le sujet commande l’attribut « heureuses ».",
+    "exercises": [
+     "Corrige : Les grand arbre est vert.",
+     "Accorde : Mes amies (être) (gentil).",
+     "Trace les flèches d’accord dans une phrase.",
+     "Corrige : Le chien et le chat dort.",
+     "Écris une phrase au féminin pluriel."
+    ],
+    "test": [
+     "Quels sont les trois accords à vérifier ?",
+     "Qui commande l’accord du verbe ?",
+     "Accorde l’attribut : Elles sont (prêt).",
+     "Corrige : Les fleurs est belles.",
+     "À quoi servent les flèches ?"
+    ],
+    "steps": [
+     "Trouve le nom noyau.",
+     "Accorde le groupe nominal.",
+     "Trouve le sujet et accorde le verbe.",
+     "Pour finir : Accorde l’attribut."
+    ],
+    "answers": [
+     "groupe nominal, sujet-verbe, sujet-attribut",
+     "le sujet",
+     "prêtes",
+     "Les fleurs sont belles.",
+     "à montrer qui commande l’accord"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "La formation des mots",
+    "theory": "Un mot dérivé est formé d’un radical, d’un préfixe et/ou d’un suffixe. « im-possible », « lav-age », « dé-coll-age ». Les préfixes in-, im-, dé- donnent souvent le contraire ; le suffixe -eur indique souvent une personne qui agit.",
+    "sample": "« imprévisible » = im- + prévis + -ible.",
+    "worked": "Le préfixe « im- » donne le contraire, « -ible » signifie « qui peut être ». Le mot veut dire « qu’on ne peut pas prévoir ».",
+    "exercises": [
+     "Décompose « défaire ».",
+     "Forme le contraire de « patient ».",
+     "Trouve le nom de personne formé sur « nager ».",
+     "Ajoute un suffixe à « jardin ».",
+     "Trouve trois mots avec le préfixe « re- »."
+    ],
+    "test": [
+     "Qu’est-ce qu’un radical ?",
+     "Que donne souvent le préfixe « im- » ?",
+     "Que signifie « imprévisible » ?",
+     "Que signifie le suffixe « -eur » ?",
+     "Décompose « lavage »."
+    ],
+    "steps": [
+     "D’abord : Cherche le radical.",
+     "Ensuite : Repère le préfixe.",
+     "Ensuite : Repère le suffixe.",
+     "Pour finir : Déduis le sens."
+    ],
+    "answers": [
+     "la partie principale du mot",
+     "le contraire",
+     "qu’on ne peut pas prévoir",
+     "une personne qui agit",
+     "lav + -age"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "Le dictionnaire et les définitions",
+    "theory": "Une entrée de dictionnaire donne l’orthographe, la classe grammaticale (n. m., adj., v.), le genre, les différents sens numérotés, des exemples et parfois des synonymes. On choisit le sens qui convient au contexte.",
+    "sample": "« bouton n. m. 1. Petite pièce qui sert à fermer un vêtement. 2. Petite grosseur sur la peau. »",
+    "worked": "« n. m. » signifie nom masculin. Les deux sens sont numérotés ; dans « recoudre un bouton », c’est le sens 1.",
+    "exercises": [
+     "Cherche « lumière » et lis ses sens.",
+     "Que signifie « adj. » ?",
+     "Choisis le sens de « bouton » dans « J’ai un bouton sur le nez ».",
+     "Écris la définition d’un mot inventé.",
+     "Trouve un synonyme dans une entrée."
+    ],
+    "test": [
+     "Que signifie « n. m. » ?",
+     "Que donne une entrée de dictionnaire ?",
+     "Quel sens de « bouton » dans « recoudre un bouton » ?",
+     "Comment choisir le bon sens ?",
+     "Que signifie « v. » ?"
+    ],
+    "steps": [
+     "D’abord : Cherche le mot.",
+     "Lis la classe et le genre.",
+     "Ensuite : Lis les sens.",
+     "Choisis selon le contexte."
+    ],
+    "answers": [
+     "nom masculin",
+     "orthographe, classe, sens, exemples",
+     "le sens 1",
+     "avec le contexte",
+     "verbe"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "Les registres de langue",
+    "theory": "On ne parle pas de la même façon selon la situation. Le registre familier s’emploie entre amis (« une bagnole »), le courant dans la plupart des situations (« une voiture »), le soutenu dans les textes écrits très soignés (« une automobile »).",
+    "sample": "« J’ai la trouille » / « J’ai peur » / « Je suis effrayé ».",
+    "worked": "Ces trois phrases disent la même chose dans trois registres : familier, courant, soutenu.",
+    "exercises": [
+     "Donne le registre de « un bouquin ».",
+     "Transforme en courant : « Il est sympa. »",
+     "Trouve un mot soutenu pour « manger ».",
+     "Écris une phrase familière et sa version courante.",
+     "Quel registre pour écrire au maire ?"
+    ],
+    "test": [
+     "Cite les trois registres.",
+     "Registre de « J’ai la trouille » ?",
+     "Mot courant pour « bagnole » ?",
+     "Quel registre entre amis ?",
+     "Quel registre dans une lettre officielle ?"
+    ],
+    "steps": [
+     "Identifie la situation.",
+     "Choisis le registre adapté.",
+     "Pour finir : Choisis les mots."
+    ],
+    "answers": [
+     "familier, courant, soutenu",
+     "familier",
+     "voiture",
+     "familier",
+     "soutenu ou courant"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "Les homophones grammaticaux",
+    "theory": "Des mots se prononcent pareil mais n’ont pas la même classe : ces (déterminant pluriel) / ses (à lui) / c’est (cela est) ; ou (ou bien) / où (lieu) ; la / là / l’a. On vérifie en remplaçant.",
+    "sample": "« Où vas-tu ? Au parc ou à la piscine ? »",
+    "worked": "« où » indique le lieu (question). « ou » peut être remplacé par « ou bien » : c’est un choix.",
+    "exercises": [
+     "Complète : Il range ___ affaires (ses/ces/c’est).",
+     "Complète : ___ habites-tu ? (ou/où)",
+     "Complète : Pose-le ___ (la/là).",
+     "Complète : ___ un bon film (c’est/ses).",
+     "Écris une phrase avec « ou » et « où »."
+    ],
+    "test": [
+     "Par quoi remplacer « ou » ?",
+     "Que marque « où » ?",
+     "Que signifie « c’est » ?",
+     "Complète : Tu veux du thé ___ du café ?",
+     "Complète : ___ chaussures sont neuves (Ses/C’est)."
+    ],
+    "steps": [
+     "D’abord : Repère le mot.",
+     "Essaie un remplacement.",
+     "Choisis la bonne orthographe."
+    ],
+    "answers": [
+     "par « ou bien »",
+     "le lieu",
+     "cela est",
+     "ou",
+     "Ses"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Les terminaisons en [é] des verbes",
+    "theory": "Un verbe qui se termine par le son [é] peut s’écrire -er (infinitif), -é (participe passé) ou -ez (avec vous). Pour choisir, on remplace par un verbe du 3e groupe comme « vendre / vendu ».",
+    "sample": "« Il a mangé. Il va manger. Vous mangez. »",
+    "worked": "« Il a vendu » : participe passé → mangé. « Il va vendre » : infinitif → manger. « vous » → mangez.",
+    "exercises": [
+     "Complète : Elle a (chanter).",
+     "Complète : Je vais (jouer).",
+     "Complète : Vous (danser).",
+     "Complète : Il faut (ranger).",
+     "Explique ta méthode avec « vendre »."
+    ],
+    "test": [
+     "Comment s’écrit l’infinitif ?",
+     "Comment s’écrit le participe passé ?",
+     "Complète : Nous avons (gagner).",
+     "Par quel verbe remplace-t-on pour vérifier ?",
+     "Complète : Vous (parler) fort."
+    ],
+    "steps": [
+     "Repère le verbe en [é].",
+     "Remplace par « vendre ».",
+     "Écris -er, -é ou -ez."
+    ],
+    "answers": [
+     "-er",
+     "-é",
+     "gagné",
+     "vendre",
+     "parlez"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Les accents et la ponctuation expressive",
+    "theory": "L’accent aigu (é), grave (è, à, ù) et circonflexe (â, ê, î, ô, û) changent le son ou le sens : « a / à », « ou / où ». La ponctuation expressive (!, ?, …) montre l’émotion et le rythme d’un texte.",
+    "sample": "« Quoi ?! Tu as déjà fini… »",
+    "worked": "Le point d’interrogation et le point d’exclamation montrent la surprise ; les points de suspension laissent la phrase en suspens.",
+    "exercises": [
+     "Place les accents : la fete, le pere, une fenetre.",
+     "Différence entre « a » et « à » ?",
+     "Ajoute une ponctuation expressive à une phrase.",
+     "Écris une phrase avec des points de suspension.",
+     "Lis une phrase en respectant la ponctuation."
+    ],
+    "test": [
+     "Cite les trois accents.",
+     "Que montre le point d’exclamation ?",
+     "Que font les points de suspension ?",
+     "Accentue « tete ».",
+     "Différence entre « ou » et « où » ?"
+    ],
+    "steps": [
+     "D’abord : Lis le mot.",
+     "Ensuite : Écoute le son.",
+     "Ensuite : Place l’accent.",
+     "Choisis la ponctuation selon l’émotion."
+    ],
+    "answers": [
+     "aigu, grave, circonflexe",
+     "une émotion",
+     "ils laissent la phrase en suspens",
+     "tête",
+     "« où » indique le lieu"
+    ]
+   }
+  }
+ }
+}

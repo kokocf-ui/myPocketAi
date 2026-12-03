@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "5eaadea0308594e358c7afede57102b15742cc19d4c371e284a12246114c9207",
+ "source": "https://www.uni-frankfurt.de/169960708/05_BA_HF_Germanistik_mit_Unterschrift.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor of Arts Germanistik (Hauptfach), Studiengangspezifischer Anhang vom 12. Februar 2025, 1. Studienjahr: Basisphase mit GER B-1 Einführung in die Literaturwissenschaft: Ältere deutsche Literatur, GER B-2 Einführung in die Literaturwissenschaft: Neuere deutsche Literatur, GER B-3 Einführung in die Sprachwissenschaft; jede Universität hat einen eigenen Studienplan, Reihenfolge und Bezeichnungen können abweichen; eigene Materialien, kein Text aus einem Lehrbuch oder einer Vorlesung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Germanistik · Bachelor, 1. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Studienplan, keine offizielle Prüfung und kein Text aus einem Lehrbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "GER B-1: Einführung in die Ältere deutsche Literatur",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "GER B-2: Grundlagen der Textanalyse",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07",
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09",
+    "eu-year-de-advanced-uni-ba-1-l10"
+   ]
+  },
+  {
+   "title": "GER B-2: Überblick über die Literaturgeschichte",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12",
+    "eu-year-de-advanced-uni-ba-1-l13",
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15"
+   ]
+  },
+  {
+   "title": "GER B-3: Sprachwissenschaft I – Laut und Wort",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18",
+    "eu-year-de-advanced-uni-ba-1-l19",
+    "eu-year-de-advanced-uni-ba-1-l20"
+   ]
+  },
+  {
+   "title": "GER B-3: Sprachwissenschaft II – Satz und Bedeutung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24",
+    "eu-year-de-advanced-uni-ba-1-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Was ist Ältere deutsche Literatur?",
+    "theory": "Die Ältere deutsche Literatur (ÄdL) umfasst Texte in deutscher Sprache von den Anfängen um 750 bis etwa 1600. Man gliedert sie sprachgeschichtlich in Althochdeutsch (etwa 750–1050), Mittelhochdeutsch (etwa 1050–1350) und Frühneuhochdeutsch (etwa 1350–1650). Mittelalterliche Texte sind meist handschriftlich überliefert, oft anonym, und entstanden in einer Kultur, in der Vortrag und Hören wichtiger waren als stilles Lesen. Begriffe wie Autor, Werk und Originalität müssen deshalb vorsichtig verwendet werden.",
+    "sample": "Das „Hildebrandslied“ ist auf zwei Seiten einer Handschrift aus dem 9. Jahrhundert erhalten und bricht mitten im Kampf ab.",
+    "worked": "Der Text ist althochdeutsch, stabreimend und nur fragmentarisch überliefert. Wer ihn deutet, muss offenlegen, dass das Ende fehlt und Aussagen über den Ausgang Vermutungen sind.",
+    "exercises": [
+     "Ordne fünf Texte den Sprachperioden Alt-, Mittel- und Frühneuhochdeutsch zu.",
+     "Warum ist der moderne Autorbegriff für das Mittelalter problematisch?",
+     "Erkläre den Unterschied zwischen Handschrift und Edition.",
+     "Welche Rolle spielte der mündliche Vortrag mittelalterlicher Texte?",
+     "Was bedeutet fragmentarische Überlieferung für die Interpretation?"
+    ],
+    "test": [
+     "Welchen Zeitraum umfasst die Ältere deutsche Literatur?",
+     "Wann spricht man von Mittelhochdeutsch?",
+     "Wie sind mittelalterliche Texte meist überliefert?",
+     "Was fehlt beim Hildebrandslied?",
+     "Wie wurden mittelalterliche Texte oft rezipiert?"
+    ],
+    "steps": [
+     "Bestimme die Entstehungszeit des Textes.",
+     "Ordne die Sprachperiode zu.",
+     "Prüfe die Überlieferung.",
+     "Formuliere vorsichtige Aussagen."
+    ],
+    "answers": [
+     "etwa 750 bis 1600",
+     "etwa 1050 bis 1350",
+     "handschriftlich",
+     "das Ende des Kampfes",
+     "durch Vortrag und Hören"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Mittelhochdeutsch lesen: Laute und Schreibung",
+    "theory": "Mittelhochdeutsch unterscheidet sich vom heutigen Deutsch in Lauten, Formen und Wortschatz. Lange Vokale werden in normalisierten Ausgaben mit Zirkumflex markiert (â, ê, î, ô, û). Die alten Monophthonge î, û, iu wurden später zu ei, au, eu diphthongiert (mîn niuwez hûs → mein neues Haus), die alten Diphthonge ie, uo, üe wurden zu langen Monophthongen (liebe guote brüeder → liebe gute Brüder). Viele Wörter sehen vertraut aus, haben aber eine andere Bedeutung („falsche Freunde“).",
+    "sample": "Der Vers „mîn niuwez hûs“ wird ins Neuhochdeutsche übertragen.",
+    "worked": "Durch die neuhochdeutsche Diphthongierung wird î zu ei, iu zu eu und û zu au: „mein neues Haus“. Die Regel hilft, viele Wörter zu erkennen.",
+    "exercises": [
+     "Übertrage „wîp unde man“ ins Neuhochdeutsche.",
+     "Erkläre die neuhochdeutsche Diphthongierung an drei Beispielen.",
+     "Erkläre die neuhochdeutsche Monophthongierung an „guot“.",
+     "Was bedeutet der Zirkumflex in normalisierten Ausgaben?",
+     "Lies einen kurzen mittelhochdeutschen Vers laut und achte auf die Vokallängen."
+    ],
+    "test": [
+     "Was markiert der Zirkumflex?",
+     "Wozu wird mhd. î im Neuhochdeutschen?",
+     "Wie lautet „mîn niuwez hûs“ heute?",
+     "Was wurde aus mhd. uo?",
+     "Was sind falsche Freunde?"
+    ],
+    "steps": [
+     "Suche lange Vokale und Diphthonge.",
+     "Wende die Lautwandelregeln an.",
+     "Prüfe die Wortbedeutung im Wörterbuch.",
+     "Formuliere die Übertragung."
+    ],
+    "answers": [
+     "einen langen Vokal",
+     "zu ei",
+     "mein neues Haus",
+     "langes u",
+     "Wörter mit ähnlicher Form, aber anderer Bedeutung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Bedeutungswandel: falsche Freunde im Mittelhochdeutschen",
+    "theory": "Viele mittelhochdeutsche Wörter haben ihre Bedeutung verändert. „hôchgezît“ bedeutet hohes Fest, nicht nur Hochzeit; „wîp“ ist die allgemeine Bezeichnung für die Frau, „vrouwe“ die adlige Herrin; „maget“ ist das junge Mädchen; „arebeit“ bedeutet Mühsal und Not; „milte“ ist Freigebigkeit; „list“ bedeutet Klugheit oder Kunstfertigkeit. Man unterscheidet Bedeutungsverengung, -erweiterung, -verbesserung und -verschlechterung. Für die Übersetzung braucht man den Lexer oder ein mittelhochdeutsches Taschenwörterbuch.",
+    "sample": "Im Nibelungenlied heißt es, es sei von „grôzer arebeit“ erzählt worden.",
+    "worked": "Gemeint ist nicht Erwerbsarbeit, sondern große Mühsal, Kampf und Leid. Wer „Arbeit“ übersetzt, verfehlt den Sinn.",
+    "exercises": [
+     "Erkläre den Bedeutungswandel von „wîp“ und „vrouwe“.",
+     "Ordne fünf Wörter einer Art des Bedeutungswandels zu.",
+     "Übersetze „milte“ und „list“ im mittelalterlichen Sinn.",
+     "Schlage drei Wörter im mittelhochdeutschen Wörterbuch nach.",
+     "Warum ist wörtliches Übersetzen gefährlich?"
+    ],
+    "test": [
+     "Was bedeutet mhd. „arebeit“?",
+     "Was bezeichnet „vrouwe“?",
+     "Was ist „milte“?",
+     "Welches Wörterbuch nutzt man für das Mittelhochdeutsche?",
+     "Was ist Bedeutungsverschlechterung?"
+    ],
+    "steps": [
+     "Zuerst: Erkenne das Wort.",
+     "Schlage die mittelalterliche Bedeutung nach.",
+     "Vergleiche mit der heutigen Bedeutung.",
+     "Bestimme die Art des Wandels."
+    ],
+    "answers": [
+     "Mühsal und Not",
+     "die adlige Herrin",
+     "Freigebigkeit",
+     "den Lexer",
+     "ein Wort bekommt eine abwertende Bedeutung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Das Nibelungenlied",
+    "theory": "Das Nibelungenlied entstand um 1200 im Donauraum und ist anonym in vielen Handschriften überliefert (A, B, C). Es verbindet Heldensage mit höfischer Kultur: Siegfrieds Werbung um Kriemhild, sein Tod durch Hagen und Kriemhilds Rache am Hof Etzels, bei der die Burgunden untergehen. Es ist in Strophen aus vier Langversen mit Zäsur (Nibelungenstrophe) verfasst. Zentrale Themen sind Treue, Ehre, Rache und der Zusammenstoß von Heldenwelt und höfischer Ordnung.",
+    "sample": "Die erste Strophe kündigt an, man werde von Helden, Festen, Weinen und Klagen hören.",
+    "worked": "Schon der Anfang verbindet Freude und Leid. Das Werk ist auf den Untergang hin erzählt; Vorausdeutungen nehmen das Ende vorweg.",
+    "exercises": [
+     "Fasse die Handlung des Nibelungenlieds in zehn Sätzen zusammen.",
+     "Beschreibe den Bau der Nibelungenstrophe.",
+     "Erkläre die Funktion der Vorausdeutungen.",
+     "Vergleiche Hagens Treue zu Gunther mit Kriemhilds Treue zu Siegfried.",
+     "Warum ist das Werk anonym?"
+    ],
+    "test": [
+     "Wann entstand das Nibelungenlied?",
+     "Wer tötet Siegfried?",
+     "Wie heißt die Strophenform?",
+     "Was verbindet das Werk?",
+     "Wie endet die Handlung für die Burgunden?"
+    ],
+    "steps": [
+     "Bestimme die Figurenkonstellation.",
+     "Verfolge Konflikt und Steigerung.",
+     "Analysiere Vorausdeutungen.",
+     "Deute das Verhältnis von Treue und Untergang."
+    ],
+    "answers": [
+     "um 1200",
+     "Hagen",
+     "Nibelungenstrophe",
+     "Heldensage und höfische Kultur",
+     "sie gehen unter"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Minnesang und höfischer Roman",
+    "theory": "Der Minnesang ist höfische Liebeslyrik des 12. und 13. Jahrhunderts. In der Hohen Minne wirbt ein Sänger um eine unerreichbare Dame; der Dienst selbst veredelt ihn. Walther von der Vogelweide erweiterte das Spektrum, etwa in „Under der linden“, wo die Liebe erfüllt ist (Niedere Minne). Der höfische Roman nach französischem Vorbild erzählt von Rittern wie Erec, Iwein und Parzival: Der Held gerät nach einem ersten Erfolg in eine Krise und muss seine Rolle neu finden (Doppelwegstruktur).",
+    "sample": "In Hartmanns „Iwein“ vergisst der Held über Turnieren die Frist, die er seiner Frau Laudine versprochen hat.",
+    "worked": "Sie verstößt ihn, er wird wahnsinnig und muss in einem zweiten Weg durch helfende Taten seine Ehre neu erwerben. Das zeigt die Doppelwegstruktur.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Hoher und Niederer Minne.",
+     "Analysiere eine Strophe von „Under der linden“.",
+     "Erkläre die Doppelwegstruktur am Beispiel Erec oder Iwein.",
+     "Nenne Autoren des höfischen Romans.",
+     "Welche Werte vermittelt der höfische Roman?"
+    ],
+    "test": [
+     "Was ist Minnesang?",
+     "Was kennzeichnet die Hohe Minne?",
+     "Welche Minne zeigt „Under der linden“?",
+     "Was ist die Doppelwegstruktur?",
+     "Wer schrieb den „Iwein“?"
+    ],
+    "steps": [
+     "Bestimme die Gattung.",
+     "Beschreibe Sprecher und Situation.",
+     "Ordne das Minnekonzept zu.",
+     "Deute die Wertvorstellungen."
+    ],
+    "answers": [
+     "höfische Liebeslyrik",
+     "unerreichbare Dame und veredelnder Dienst",
+     "die Niedere Minne",
+     "Erfolg, Krise und zweiter Weg",
+     "Hartmann von Aue"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Was ist Literatur? Grundbegriffe der Literaturwissenschaft",
+    "theory": "Die Literaturwissenschaft untersucht literarische Texte, ihre Entstehung, Form, Wirkung und Geschichte. Ein weiter Literaturbegriff umfasst alles Geschriebene, ein enger nur ästhetisch gestaltete, fiktionale Texte. Merkmale literarischer Texte sind Fiktionalität, Poetizität (Überstrukturierung durch Rhythmus, Bilder, Wiederholung) und Mehrdeutigkeit. Man unterscheidet Textanalyse (wie ist der Text gemacht?), Interpretation (was bedeutet er?) und Wertung. Die Hauptgattungen sind Epik, Lyrik und Dramatik.",
+    "sample": "Ein Kochrezept und ein Gedicht über das Kochen werden verglichen.",
+    "worked": "Das Rezept will informieren und ist eindeutig. Das Gedicht nutzt Rhythmus, Bilder und Mehrdeutigkeit; es verweist über das Kochen hinaus, etwa auf Erinnerung oder Fürsorge.",
+    "exercises": [
+     "Vergleiche einen weiten und einen engen Literaturbegriff.",
+     "Erkläre Fiktionalität an einem Beispiel.",
+     "Unterscheide Analyse, Interpretation und Wertung.",
+     "Woran erkennt man Poetizität?",
+     "Ordne zehn Textsorten den drei Gattungen zu."
+    ],
+    "test": [
+     "Was untersucht die Literaturwissenschaft?",
+     "Was ist Fiktionalität?",
+     "Was bedeutet Poetizität?",
+     "Was sind die drei Hauptgattungen?",
+     "Warum ist das Gedicht im Beispiel mehrdeutig?"
+    ],
+    "steps": [
+     "Bestimme die Textsorte.",
+     "Prüfe Fiktionalität und Poetizität.",
+     "Beschreibe die Form.",
+     "Formuliere eine Deutungshypothese."
+    ],
+    "answers": [
+     "literarische Texte, ihre Form, Wirkung und Geschichte",
+     "das Erfinden einer erzählten Welt",
+     "Überstrukturierung durch Rhythmus und Bilder",
+     "Epik, Lyrik und Dramatik",
+     "es verweist über das Kochen hinaus"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Erzähltextanalyse",
+    "theory": "Die Erzähltextanalyse unterscheidet Autor und Erzähler. Nach Genette fragt man nach der Stimme (Wer erzählt? homodiegetisch oder heterodiegetisch), dem Modus (aus welcher Perspektive? Nullfokalisierung, interne oder externe Fokalisierung) und der Zeit (Ordnung, Dauer, Frequenz: Rückblende, Zeitraffung, Zeitdehnung). Formen der Figurenrede sind direkte und indirekte Rede, erlebte Rede und innerer Monolog. Unzuverlässiges Erzählen liegt vor, wenn die Erzählinstanz den Lesern Gründe zum Misstrauen gibt.",
+    "sample": "In Kafkas „Die Verwandlung“ wird erzählt: „Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich … zu einem ungeheueren Ungeziefer verwandelt.“",
+    "worked": "Der Erzähler ist heterodiegetisch, die Fokalisierung überwiegend intern auf Gregor. Das Ungeheuerliche wird nüchtern berichtet; dieser Kontrast prägt die Wirkung.",
+    "exercises": [
+     "Bestimme Stimme, Fokalisierung und Zeitgestaltung in einem Romananfang.",
+     "Unterscheide erlebte Rede und inneren Monolog.",
+     "Erkläre Zeitraffung und Zeitdehnung.",
+     "Was ist unzuverlässiges Erzählen?",
+     "Warum muss man Autor und Erzähler trennen?"
+    ],
+    "test": [
+     "Was ist ein homodiegetischer Erzähler?",
+     "Was ist interne Fokalisierung?",
+     "Was ist erlebte Rede?",
+     "Welche Fokalisierung herrscht im Kafka-Beispiel vor?",
+     "Wer unterschied Stimme und Modus?"
+    ],
+    "steps": [
+     "Bestimme die Erzählinstanz.",
+     "Bestimme die Fokalisierung.",
+     "Analysiere die Zeitgestaltung.",
+     "Zum Schluss: Deute die Wirkung."
+    ],
+    "answers": [
+     "ein Erzähler, der selbst in der Geschichte vorkommt",
+     "die Wahrnehmung aus der Sicht einer Figur",
+     "Figurengedanken in der dritten Person und im Präteritum",
+     "interne Fokalisierung auf Gregor",
+     "Gérard Genette"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Lyrikanalyse",
+    "theory": "Gedichte werden nach Sprechinstanz (lyrisches Ich oder Sprecher), Form und Bildlichkeit analysiert. Metrum ist die Abfolge betonter und unbetonter Silben: Jambus (xX), Trochäus (Xx), Daktylus (Xxx), Anapäst (xxX). Verse werden nach Hebungszahl beschrieben (vierhebiger Jambus). Reimschemata sind Paarreim (aabb), Kreuzreim (abab) und umarmender Reim (abba). Zum Enjambement läuft der Satz über das Versende hinaus. Bildlichkeit umfasst Metapher, Vergleich, Personifikation, Symbol und Chiffre. Feste Formen sind etwa Sonett, Ode und Volksliedstrophe.",
+    "sample": "Eichendorffs „Mondnacht“ beginnt: „Es war, als hätt’ der Himmel / Die Erde still geküsst“.",
+    "worked": "Der Vers ist jambisch, der Vergleich („als hätt’“) und die Personifikation verbinden Himmel und Erde. Der Konjunktiv macht die Einheit zur Ahnung, nicht zur Tatsache.",
+    "exercises": [
+     "Bestimme Metrum und Reimschema einer Strophe.",
+     "Unterscheide Metapher, Symbol und Chiffre.",
+     "Beschreibe den Bau eines Sonetts.",
+     "Erkläre die Wirkung eines Enjambements.",
+     "Analysiere die Bildlichkeit in Eichendorffs „Mondnacht“."
+    ],
+    "test": [
+     "Was ist ein Jambus?",
+     "Was ist ein Kreuzreim?",
+     "Was ist ein Enjambement?",
+     "Welche Wirkung hat der Konjunktiv in „Mondnacht“?",
+     "Aus wie vielen Versen besteht ein Sonett?"
+    ],
+    "steps": [
+     "Bestimme die Sprechinstanz.",
+     "Analysiere Metrum und Reim.",
+     "Untersuche die Bildlichkeit.",
+     "Verbinde Form und Inhalt in der Deutung."
+    ],
+    "answers": [
+     "unbetont, betont",
+     "abab",
+     "das Übergreifen des Satzes über das Versende",
+     "sie macht die Einheit zur Ahnung",
+     "vierzehn"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Dramenanalyse",
+    "theory": "Das Drama stellt Handlung durch Figurenrede dar; es gibt keinen Erzähler, aber Nebentext (Regieanweisungen). Gustav Freytag beschrieb das geschlossene Drama in fünf Phasen: Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit retardierendem Moment, Katastrophe. Das geschlossene Drama folgt Einheit von Ort, Zeit und Handlung; das offene Drama besteht aus lose verbundenen Szenen (Büchners „Woyzeck“). Analysiert werden Figurenkonstellation, Dialogführung, Monolog, Botenbericht und Teichoskopie.",
+    "sample": "In Schillers „Maria Stuart“ begegnen sich die beiden Königinnen im dritten Akt.",
+    "worked": "Die Begegnung ist der Höhepunkt: Maria triumphiert im Streitgespräch, besiegelt damit aber ihr Todesurteil. Danach fällt die Handlung zur Katastrophe ab.",
+    "exercises": [
+     "Beschreibe die Phasen des Freytagschen Dramas.",
+     "Vergleiche geschlossenes und offenes Drama.",
+     "Was sind Botenbericht und Teichoskopie?",
+     "Analysiere die Figurenkonstellation eines Dramas.",
+     "Welche Funktion hat der Nebentext?"
+    ],
+    "test": [
+     "Wer beschrieb die fünf Phasen des Dramas?",
+     "Was ist der Nebentext?",
+     "Was kennzeichnet das offene Drama?",
+     "Was geschieht im Höhepunkt von „Maria Stuart“?",
+     "Was ist ein retardierendes Moment?"
+    ],
+    "steps": [
+     "Gliedere das Drama in Phasen.",
+     "Erstelle die Figurenkonstellation.",
+     "Analysiere eine Schlüsselszene.",
+     "Zum Schluss: Deute den Konflikt."
+    ],
+    "answers": [
+     "Gustav Freytag",
+     "die Regieanweisungen",
+     "lose verbundene Szenen",
+     "die Königinnen begegnen sich und Maria besiegelt ihr Urteil",
+     "eine Verzögerung vor der Katastrophe"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten in der Germanistik",
+    "theory": "Germanistische Hausarbeiten folgen festen Regeln. Am Anfang steht eine präzise Fragestellung, die am Text überprüfbar ist. Man arbeitet mit zitierfähigen Ausgaben (historisch-kritische oder Studienausgaben), recherchiert Forschungsliteratur in der BDSL (Bibliographie der deutschen Sprach- und Literaturwissenschaft) und im Bibliothekskatalog und belegt jede Übernahme in Fußnoten oder nach Autor-Jahr-System. Eine Hausarbeit gliedert sich in Einleitung, Hauptteil und Schluss mit Literaturverzeichnis.",
+    "sample": "Eine Studentin will über „Liebe bei Goethe“ schreiben.",
+    "worked": "Das Thema ist zu weit. Präziser ist: „Die Funktion der Naturbilder in Goethes ‚Werther‘ für die Darstellung von Werthers Liebe“. Diese Frage lässt sich am Text beantworten.",
+    "exercises": [
+     "Formuliere aus einem weiten Thema eine präzise Fragestellung.",
+     "Was ist eine historisch-kritische Ausgabe?",
+     "Recherchiere Forschungsliteratur in der BDSL.",
+     "Zitiere einen Romanauszug korrekt mit Seitenangabe.",
+     "Beschreibe den Aufbau einer Hausarbeit."
+    ],
+    "test": [
+     "Was steht am Anfang einer Hausarbeit?",
+     "Was ist die BDSL?",
+     "Was ist an „Liebe bei Goethe“ problematisch?",
+     "Welche Ausgaben zitiert man?",
+     "Wie gliedert sich eine Hausarbeit?"
+    ],
+    "steps": [
+     "Grenze das Thema ein.",
+     "Formuliere eine Frage.",
+     "Recherchiere Quellen und Forschung.",
+     "Gliedere und belege."
+    ],
+    "answers": [
+     "eine präzise Fragestellung",
+     "die Fachbibliographie der Germanistik",
+     "das Thema ist zu weit",
+     "zitierfähige Ausgaben",
+     "Einleitung, Hauptteil, Schluss, Literaturverzeichnis"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Barock",
+    "theory": "Die Literatur des Barock (etwa 1600–1720) ist geprägt von Dreißigjährigem Krieg, Konfessionsstreit und dem Bewusstsein der Vergänglichkeit. Leitmotive sind vanitas (alles ist eitel), memento mori (bedenke, dass du sterben musst) und carpe diem. Martin Opitz legte 1624 im „Buch von der deutschen Poeterey“ Regeln fest, etwa die Übereinstimmung von Wortakzent und Versbetonung. Beliebt waren das Sonett im Alexandriner und Antithesen. Andreas Gryphius ist der bekannteste Lyriker.",
+    "sample": "Gryphius schreibt: „Du sihst / wohin du sihst nur Eitelkeit auff Erden.“",
+    "worked": "Der Alexandriner mit Zäsur in der Mitte und die Antithesen (bauen – einreißen) gestalten das vanitas-Motiv: Alles Irdische ist vergänglich.",
+    "exercises": [
+     "Erkläre vanitas, memento mori und carpe diem.",
+     "Beschreibe den Alexandriner.",
+     "Was regelte Opitz’ Poetik?",
+     "Analysiere die Antithesen in Gryphius’ „Es ist alles eitel“.",
+     "Wie prägte der Dreißigjährige Krieg die Literatur?"
+    ],
+    "test": [
+     "Wann liegt das Barock?",
+     "Was bedeutet vanitas?",
+     "Wer schrieb das „Buch von der deutschen Poeterey“?",
+     "Welches Versmaß nutzte Gryphius im Sonett?",
+     "Was zeigt die Antithese im Beispiel?"
+    ],
+    "steps": [
+     "Ordne den Text zeitlich ein.",
+     "Bestimme Form und Versmaß.",
+     "Suche barocke Motive.",
+     "Deute im historischen Kontext."
+    ],
+    "answers": [
+     "etwa 1600 bis 1720",
+     "Vergänglichkeit des Irdischen",
+     "Martin Opitz",
+     "den Alexandriner",
+     "die Vergänglichkeit alles Irdischen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Aufklärung, Empfindsamkeit und Sturm und Drang",
+    "theory": "Die Aufklärung (etwa 1720–1800) setzt auf Vernunft, Kritik und Erziehung; Kant definiert sie als „Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit“. Lessing schreibt bürgerliche Trauerspiele und das Toleranzdrama „Nathan der Weise“ mit der Ringparabel. Die Empfindsamkeit betont das Gefühl. Im Sturm und Drang (etwa 1767–1785) rebellieren junge Autoren wie der junge Goethe und Schiller gegen Regeln und Standesgrenzen; Leitbild ist das Genie. Goethes „Die Leiden des jungen Werthers“ (1774) wurde ein Skandalerfolg.",
+    "sample": "In Lessings Ringparabel kann keiner der drei Söhne beweisen, dass sein Ring der echte ist.",
+    "worked": "Der Richter rät jedem, die Echtheit durch sein Handeln zu erweisen. Die Wahrheit der Religionen zeigt sich in Menschlichkeit und Toleranz – ein Kerngedanke der Aufklärung.",
+    "exercises": [
+     "Erkläre Kants Definition der Aufklärung.",
+     "Deute die Ringparabel.",
+     "Vergleiche Aufklärung und Sturm und Drang.",
+     "Was versteht der Sturm und Drang unter einem Genie?",
+     "Warum war der „Werther“ ein Skandal?"
+    ],
+    "test": [
+     "Wie definiert Kant Aufklärung?",
+     "Welches Drama enthält die Ringparabel?",
+     "Was ist das Leitbild des Sturm und Drang?",
+     "Was rät der Richter in der Ringparabel?",
+     "Wann erschien der „Werther“?"
+    ],
+    "steps": [
+     "Ordne den Text einer Epoche zu.",
+     "Nenne Merkmale der Epoche.",
+     "Danach: Belege sie am Text.",
+     "Zum Schluss: Deute die Aussage."
+    ],
+    "answers": [
+     "als Ausgang aus selbstverschuldeter Unmündigkeit",
+     "„Nathan der Weise“",
+     "das Genie",
+     "die Echtheit durch Handeln zu erweisen",
+     "1774"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Weimarer Klassik und Romantik",
+    "theory": "Die Weimarer Klassik (etwa 1786–1805) mit Goethe und Schiller strebt nach Harmonie, Maß und Humanität nach antikem Vorbild; Schillers Idee der ästhetischen Erziehung soll den Menschen veredeln. Werke sind Goethes „Iphigenie auf Tauris“ und Schillers Balladen. Die Romantik (etwa 1795–1840) betont Sehnsucht, Unendliches, Traum, Nacht und das Wunderbare. Novalis’ „blaue Blume“ wird zum Symbol. Die Brüder Grimm sammeln Märchen, E. T. A. Hoffmann verbindet Alltag und Unheimliches.",
+    "sample": "Iphigenie belügt den König Thoas nicht, obwohl die Lüge ihre Flucht ermöglichen würde.",
+    "worked": "Sie setzt auf Wahrheit und Vertrauen und gewinnt Thoas’ Einverständnis. Das zeigt das klassische Humanitätsideal: Der Konflikt wird durch reine Menschlichkeit gelöst.",
+    "exercises": [
+     "Erkläre das Humanitätsideal der Weimarer Klassik.",
+     "Was symbolisiert die blaue Blume?",
+     "Vergleiche Klassik und Romantik in einer Tabelle.",
+     "Analysiere eine Ballade Schillers.",
+     "Was ist romantische Ironie?"
+    ],
+    "test": [
+     "Wer sind die Hauptvertreter der Weimarer Klassik?",
+     "Woran orientiert sich die Klassik?",
+     "Was ist das Symbol der Romantik?",
+     "Wie löst Iphigenie den Konflikt?",
+     "Wer sammelte Märchen?"
+    ],
+    "steps": [
+     "Bestimme Thema und Figuren.",
+     "Suche epochentypische Merkmale.",
+     "Vergleiche mit der anderen Epoche.",
+     "Formuliere die Deutung."
+    ],
+    "answers": [
+     "Goethe und Schiller",
+     "an der Antike",
+     "die blaue Blume",
+     "durch Wahrheit und Vertrauen",
+     "die Brüder Grimm"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Vom Vormärz bis zum Naturalismus",
+    "theory": "Im Vormärz (etwa 1830–1848) wird Literatur politisch: Heinrich Heine kritisiert Zensur und Kleinstaaterei, Georg Büchner ruft im „Hessischen Landboten“ (1834) „Friede den Hütten! Krieg den Palästen!“. Der Bürgerliche oder Poetische Realismus (etwa 1848–1890) stellt die Wirklichkeit verklärt dar; Novellen von Storm, Keller und Fontane prägen ihn. Der Naturalismus (etwa 1880–1900) will die Wirklichkeit genau abbilden und zeigt soziale Not; Arno Holz formuliert „Kunst = Natur – x“, Gerhart Hauptmann schreibt „Die Weber“.",
+    "sample": "Fontanes „Effi Briest“ endet mit dem Satz „Das ist ein zu weites Feld.“",
+    "worked": "Der Vater weicht der Frage nach Schuld aus. Der Realismus deutet gesellschaftliche Zwänge an, ohne sie offen anzuklagen.",
+    "exercises": [
+     "Erkläre die politische Funktion der Literatur im Vormärz.",
+     "Was bedeutet Poetischer Realismus?",
+     "Erkläre Holz’ Formel „Kunst = Natur – x“.",
+     "Vergleiche Realismus und Naturalismus.",
+     "Deute den Schlusssatz von „Effi Briest“."
+    ],
+    "test": [
+     "Wer schrieb den „Hessischen Landboten“?",
+     "Welche Gattung prägt den Realismus?",
+     "Was will der Naturalismus?",
+     "Wer schrieb „Die Weber“?",
+     "Was zeigt der Schlusssatz von „Effi Briest“?"
+    ],
+    "steps": [
+     "Zuerst: Ordne zeitlich ein.",
+     "Bestimme die Darstellungsweise.",
+     "Belege epochentypische Merkmale.",
+     "Deute im sozialen Kontext."
+    ],
+    "answers": [
+     "Georg Büchner",
+     "die Novelle",
+     "die Wirklichkeit genau abbilden",
+     "Gerhart Hauptmann",
+     "Ausweichen vor der Schuldfrage"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Moderne und Literatur nach 1945",
+    "theory": "Die Moderne um 1900 zeigt Vielfalt: Symbolismus und Ästhetizismus (George, Rilke), Wiener Moderne (Schnitzler, Hofmannsthal), Expressionismus (Heym, Trakl, Benn) mit Großstadt, Krieg und Ich-Zerfall. In der Weimarer Republik prägt die Neue Sachlichkeit. Nach 1933 gehen viele Autoren ins Exil. Nach 1945 fragt die Trümmerliteratur (Borchert, Böll) nach Schuld; die Gruppe 47 prägt die Literatur der Bundesrepublik, in der DDR gilt der Sozialistische Realismus. Gegenwartsliteratur thematisiert Erinnerung, Migration und Medien.",
+    "sample": "Paul Celans „Todesfuge“ beginnt mit „Schwarze Milch der Frühe“.",
+    "worked": "Das Oxymoron verkehrt das Lebensspendende in Tod. Das Gedicht gestaltet die Shoah in musikalischer Wiederholung und verweigert jeden Trost.",
+    "exercises": [
+     "Nenne Merkmale des Expressionismus.",
+     "Was ist Exilliteratur?",
+     "Was war die Gruppe 47?",
+     "Analysiere die Bildlichkeit in Celans „Todesfuge“.",
+     "Vergleiche Literatur in BRD und DDR."
+    ],
+    "test": [
+     "Was thematisiert der Expressionismus?",
+     "Was ist Trümmerliteratur?",
+     "Welche Gruppe prägte die BRD-Literatur?",
+     "Welche Stilfigur ist „schwarze Milch“?",
+     "Welche Doktrin galt in der DDR?"
+    ],
+    "steps": [
+     "Ordne den Text zeitlich ein.",
+     "Bestimme Form und Bildlichkeit.",
+     "Beziehe den historischen Kontext ein.",
+     "Zum Schluss: Deute die Aussage."
+    ],
+    "answers": [
+     "Großstadt, Krieg und Ich-Zerfall",
+     "Literatur, die nach 1945 nach Schuld und Zerstörung fragt",
+     "die Gruppe 47",
+     "ein Oxymoron",
+     "der Sozialistische Realismus"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Was ist Sprachwissenschaft?",
+    "theory": "Die Sprachwissenschaft (Linguistik) beschreibt Sprache wissenschaftlich: Sie ist deskriptiv, nicht präskriptiv; sie beschreibt, wie gesprochen und geschrieben wird, statt Regeln vorzuschreiben. Ferdinand de Saussure unterscheidet langue (Sprachsystem) und parole (Sprachgebrauch) sowie Synchronie (Zustand zu einem Zeitpunkt) und Diachronie (Entwicklung). Das sprachliche Zeichen besteht aus Ausdruck (signifiant) und Inhalt (signifié) und ist arbiträr. Teilgebiete sind Phonetik, Phonologie, Morphologie, Syntax, Semantik und Pragmatik.",
+    "sample": "Ein Sprecher sagt „wegen dem Regen“ statt „wegen des Regens“.",
+    "worked": "Eine präskriptive Grammatik nennt das falsch. Die Linguistik beschreibt, dass der Dativ nach „wegen“ in der gesprochenen Sprache häufig ist, und untersucht, wann und warum er vorkommt.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen deskriptiv und präskriptiv.",
+     "Erkläre langue und parole.",
+     "Was bedeutet Arbitrarität des Zeichens?",
+     "Unterscheide Synchronie und Diachronie.",
+     "Ordne Fragen den linguistischen Teilgebieten zu."
+    ],
+    "test": [
+     "Was bedeutet deskriptiv?",
+     "Was ist langue?",
+     "Woraus besteht das sprachliche Zeichen?",
+     "Wie geht die Linguistik mit „wegen dem Regen“ um?",
+     "Was untersucht die Diachronie?"
+    ],
+    "steps": [
+     "Beschreibe die sprachliche Erscheinung.",
+     "Ordne das Teilgebiet zu.",
+     "Beschreibe ohne zu werten.",
+     "Erkläre Verwendungsbedingungen."
+    ],
+    "answers": [
+     "beschreibend statt vorschreibend",
+     "das Sprachsystem",
+     "aus Ausdruck und Inhalt",
+     "sie beschreibt seine Verwendung",
+     "die Entwicklung der Sprache"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Phonetik",
+    "theory": "Die Phonetik untersucht Sprachlaute als physikalische und physiologische Ereignisse. Die artikulatorische Phonetik beschreibt Konsonanten nach Artikulationsort (bilabial, labiodental, alveolar, palatal, velar, glottal), Artikulationsart (Plosiv, Frikativ, Nasal, Lateral, Approximant) und Stimmhaftigkeit. Vokale werden nach Zungenhöhe, Zungenlage und Lippenrundung beschrieben. Das Internationale Phonetische Alphabet (IPA) gibt jedem Laut ein eigenes Zeichen; Transkriptionen stehen in eckigen Klammern.",
+    "sample": "Das Wort „Dach“ wird als [dax] transkribiert, „ich“ als [ɪç].",
+    "worked": "Nach dunklen Vokalen steht der velare Frikativ [x], nach hellen der palatale [ç]. Beide werden mit „ch“ geschrieben, klingen aber verschieden.",
+    "exercises": [
+     "Beschreibe [p], [f] und [m] nach Ort, Art und Stimmhaftigkeit.",
+     "Transkribiere „Buch“, „Licht“ und „Schule“ im IPA.",
+     "Ordne die Vokale [i], [u], [a] im Vokaltrapez ein.",
+     "Warum braucht man ein phonetisches Alphabet?",
+     "Erkläre den Unterschied zwischen [x] und [ç]."
+    ],
+    "test": [
+     "Was untersucht die Phonetik?",
+     "Was ist ein Plosiv?",
+     "Wie wird „Dach“ transkribiert?",
+     "Wonach beschreibt man Vokale?",
+     "Wofür steht IPA?"
+    ],
+    "steps": [
+     "Höre und sprich den Laut.",
+     "Bestimme Ort und Art.",
+     "Prüfe die Stimmhaftigkeit.",
+     "Wähle das IPA-Zeichen."
+    ],
+    "answers": [
+     "Sprachlaute als physische Ereignisse",
+     "ein Verschlusslaut",
+     "[dax]",
+     "nach Zungenhöhe, Zungenlage und Lippenrundung",
+     "Internationales Phonetisches Alphabet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Phonologie",
+    "theory": "Die Phonologie untersucht, welche Laute in einer Sprache Bedeutungen unterscheiden. Ein Phonem ist die kleinste bedeutungsunterscheidende Einheit; man ermittelt es mit Minimalpaaren wie „Bein – Pein“ (/b/ vs. /p/). Allophone sind Varianten eines Phonems, die keine Bedeutung unterscheiden, etwa [x] und [ç] im Deutschen (komplementäre Distribution). Die Auslautverhärtung macht stimmhafte Obstruenten am Silbenende stimmlos: „Rad“ wird [ʁaːt] gesprochen. Phonologische Darstellungen stehen in Schrägstrichen.",
+    "sample": "„Rad“ und „Rat“ werden gleich ausgesprochen, „Räder“ und „Räte“ nicht.",
+    "worked": "Im Plural zeigt sich das zugrunde liegende /d/ von „Rad“. Im Auslaut wird es durch die Auslautverhärtung zu [t].",
+    "exercises": [
+     "Finde drei Minimalpaare des Deutschen.",
+     "Erkläre den Begriff Allophon am Beispiel [x]/[ç].",
+     "Erkläre die Auslautverhärtung an drei Wörtern.",
+     "Unterscheide eckige Klammern und Schrägstriche.",
+     "Was ist komplementäre Distribution?"
+    ],
+    "test": [
+     "Was ist ein Phonem?",
+     "Wie ermittelt man Phoneme?",
+     "Was ist ein Allophon?",
+     "Warum klingen „Rad“ und „Rat“ gleich?",
+     "Wie werden Phoneme notiert?"
+    ],
+    "steps": [
+     "Suche ein Minimalpaar.",
+     "Prüfe, ob sich die Bedeutung ändert.",
+     "Bestimme Phonem oder Allophon.",
+     "Formuliere die Regel."
+    ],
+    "answers": [
+     "die kleinste bedeutungsunterscheidende Lauteinheit",
+     "mit Minimalpaaren",
+     "eine Variante ohne Bedeutungsunterschied",
+     "wegen der Auslautverhärtung",
+     "zwischen Schrägstrichen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Morphologie: Flexion",
+    "theory": "Die Morphologie untersucht den Bau von Wörtern. Ein Morphem ist die kleinste bedeutungstragende Einheit. Freie Morpheme können allein stehen (Haus), gebundene nicht (-er, ge-). Die Flexion bildet Wortformen eines Lexems: Deklination bei Nomen, Adjektiven und Pronomen (Kasus, Numerus, Genus), Konjugation bei Verben (Person, Numerus, Tempus, Modus, Genus verbi). Das Deutsche hat vier Kasus. Man unterscheidet starke, schwache und gemischte Verben.",
+    "sample": "Die Form „gesungen“ wird zerlegt.",
+    "worked": "ge- + sung + -en: Das Zirkumfix ge-…-en bildet das Partizip II, der Stammvokalwechsel (singen – sang – gesungen, Ablaut) zeigt ein starkes Verb.",
+    "exercises": [
+     "Zerlege „Kinderwagens“ in Morpheme.",
+     "Unterscheide freie und gebundene Morpheme.",
+     "Bestimme die Flexionsmerkmale von „ging“.",
+     "Erkläre den Unterschied zwischen starken und schwachen Verben.",
+     "Dekliniere „der alte Baum“ in allen Kasus."
+    ],
+    "test": [
+     "Was ist ein Morphem?",
+     "Was ist ein freies Morphem?",
+     "Wie viele Kasus hat das Deutsche?",
+     "Woran erkennt man in „gesungen“ ein starkes Verb?",
+     "Was bildet die Flexion?"
+    ],
+    "steps": [
+     "Zuerst: Zerlege das Wort.",
+     "Bestimme jedes Morphem.",
+     "Ordne grammatische Merkmale zu.",
+     "Benenne die Wortform."
+    ],
+    "answers": [
+     "die kleinste bedeutungstragende Einheit",
+     "ein Morphem, das allein stehen kann",
+     "vier",
+     "am Ablaut",
+     "Wortformen eines Lexems"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Morphologie: Wortbildung",
+    "theory": "Die Wortbildung erzeugt neue Wörter. Bei der Komposition werden Wörter zusammengesetzt; im Determinativkompositum bestimmt das Erstglied das Zweitglied näher (Haustür = eine Tür am Haus), das Zweitglied bestimmt Wortart und Genus. Fugenelemente verbinden die Glieder (Liebesbrief). Bei der Derivation werden Affixe angefügt (Freiheit, unklar); bei der Konversion wechselt die Wortart ohne Affix (laufen → das Laufen). Kurzwörter und Kontamination (Brunch) sind weitere Verfahren.",
+    "sample": "Das Wort „Donaudampfschifffahrt“ wird analysiert.",
+    "worked": "Es ist ein mehrgliedriges Determinativkompositum: [[Donau [Dampf schiff]] fahrt]. Das letzte Glied „Fahrt“ bestimmt Wortart und Genus.",
+    "exercises": [
+     "Analysiere „Haustürschlüssel“ als Strukturbaum.",
+     "Unterscheide Komposition und Derivation.",
+     "Finde fünf Beispiele für Konversion.",
+     "Was sind Fugenelemente?",
+     "Erkläre das Kopf-rechts-Prinzip."
+    ],
+    "test": [
+     "Was ist ein Determinativkompositum?",
+     "Welches Glied bestimmt das Genus?",
+     "Was ist Derivation?",
+     "Was bestimmt in „Donaudampfschifffahrt“ das Genus?",
+     "Was ist Konversion?"
+    ],
+    "steps": [
+     "Bestimme die unmittelbaren Konstituenten.",
+     "Zerlege schrittweise.",
+     "Bestimme das Wortbildungsverfahren.",
+     "Zeichne den Strukturbaum."
+    ],
+    "answers": [
+     "ein Kompositum, dessen Erstglied das Zweitglied näher bestimmt",
+     "das Zweitglied",
+     "Wortbildung mit Affixen",
+     "das Glied „Fahrt“",
+     "Wortartwechsel ohne Affix"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Syntax: Wortarten und Satzglieder",
+    "theory": "Die Syntax untersucht den Bau von Sätzen. Wortarten werden nach morphologischen, syntaktischen und semantischen Kriterien bestimmt; flektierbar sind Verb, Nomen, Adjektiv, Artikel und Pronomen. Satzglieder ermittelt man mit Proben: Die Verschiebeprobe zeigt, welche Wortgruppen gemeinsam ins Vorfeld verschoben werden können, die Ersatzprobe, was durch ein Pronomen ersetzt werden kann. Satzglieder sind Subjekt, Objekte, Adverbiale und Prädikativ; Attribute sind Teile von Satzgliedern.",
+    "sample": "Im Satz „Die alte Frau gab dem Kind gestern einen Apfel“ wird die Verschiebeprobe angewandt.",
+    "worked": "„Gestern gab die alte Frau dem Kind einen Apfel.“ „Dem Kind gab …“ So zeigen sich vier Satzglieder: Subjekt, Dativobjekt, Adverbial, Akkusativobjekt; „alte“ ist Attribut.",
+    "exercises": [
+     "Bestimme die Satzglieder in drei Sätzen mit der Verschiebeprobe.",
+     "Unterscheide Satzglied und Attribut.",
+     "Ordne zehn Wörter nach Wortarten.",
+     "Was ist ein Prädikativ?",
+     "Erkläre die Ersatzprobe."
+    ],
+    "test": [
+     "Was untersucht die Syntax?",
+     "Welche Probe ermittelt Satzglieder?",
+     "Welche Funktion hat „dem Kind“ im Beispiel?",
+     "Ist „alte“ ein Satzglied?",
+     "Welche Wortarten sind flektierbar?"
+    ],
+    "steps": [
+     "Wende die Verschiebeprobe an.",
+     "Wende die Ersatzprobe an.",
+     "Bestimme die Satzgliedfunktion.",
+     "Zum Schluss: Suche Attribute."
+    ],
+    "answers": [
+     "den Bau von Sätzen",
+     "die Verschiebeprobe",
+     "Dativobjekt",
+     "nein, ein Attribut",
+     "Verb, Nomen, Adjektiv, Artikel, Pronomen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Das topologische Feldermodell",
+    "theory": "Das Feldermodell beschreibt die Wortstellung im deutschen Satz. Die Verbteile bilden eine Satzklammer: linke Klammer (finites Verb im Hauptsatz oder Subjunktion im Nebensatz) und rechte Klammer (infinite Verbteile). Dazwischen liegen Vorfeld, Mittelfeld und Nachfeld. Nach der Stellung des finiten Verbs unterscheidet man Verb-Erst-Sätze (Fragesätze, Imperativ), Verb-Zweit-Sätze (Aussagesätze) und Verb-Letzt-Sätze (Nebensätze).",
+    "sample": "Der Satz „Gestern hat Lena ihrer Freundin das Buch geschenkt, das sie liebt.“",
+    "worked": "Vorfeld: Gestern; linke Klammer: hat; Mittelfeld: Lena ihrer Freundin das Buch; rechte Klammer: geschenkt; Nachfeld: der Relativsatz. Es ist ein Verb-Zweit-Satz.",
+    "exercises": [
+     "Trage drei Sätze in das Feldermodell ein.",
+     "Unterscheide Verb-Erst-, Verb-Zweit- und Verb-Letzt-Sätze.",
+     "Was steht in einem Nebensatz in der linken Klammer?",
+     "Welche Elemente stehen oft im Nachfeld?",
+     "Warum ist das Vorfeld nur mit einem Satzglied besetzt?"
+    ],
+    "test": [
+     "Was bildet die Satzklammer?",
+     "Was steht im Vorfeld des Beispiels?",
+     "Was ist ein Verb-Zweit-Satz?",
+     "Was steht im Nebensatz in der linken Klammer?",
+     "Was steht im Nachfeld des Beispiels?"
+    ],
+    "steps": [
+     "Suche das finite Verb.",
+     "Bestimme die rechte Klammer.",
+     "Ordne die Felder zu.",
+     "Bestimme den Satztyp."
+    ],
+    "answers": [
+     "die Verbteile",
+     "„Gestern“",
+     "ein Satz mit dem finiten Verb an zweiter Stelle",
+     "die Subjunktion",
+     "der Relativsatz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Semantik",
+    "theory": "Die Semantik untersucht Bedeutung. Die lexikalische Semantik beschreibt Wortbedeutungen und ihre Beziehungen: Synonymie (gleiche Bedeutung), Antonymie (Gegensatz), Hyponymie (Unterordnung: Rose ist Hyponym zu Blume), Polysemie (ein Wort mit verwandten Bedeutungen: Birne) und Homonymie (gleiche Form, verschiedene Wörter: Bank). Man unterscheidet Denotation (begriffliche Kernbedeutung) und Konnotation (Nebenbedeutung). Die Prototypentheorie beschreibt Kategorien über typische Vertreter.",
+    "sample": "Ist ein Pinguin ein Vogel?",
+    "worked": "Ja, aber er ist kein typischer Vogel wie die Amsel. Nach der Prototypentheorie haben Kategorien typische und randständige Mitglieder.",
+    "exercises": [
+     "Finde Beispiele für Synonymie, Antonymie und Hyponymie.",
+     "Unterscheide Polysemie und Homonymie.",
+     "Erkläre Denotation und Konnotation am Wort „Köter“.",
+     "Erkläre die Prototypentheorie.",
+     "Erstelle ein Wortfeld zum Thema „gehen“."
+    ],
+    "test": [
+     "Was untersucht die Semantik?",
+     "Was ist ein Hyponym?",
+     "Was ist Polysemie?",
+     "Warum ist der Pinguin kein prototypischer Vogel?",
+     "Was ist Konnotation?"
+    ],
+    "steps": [
+     "Bestimme die Wörter.",
+     "Vergleiche ihre Bedeutungen.",
+     "Bestimme die semantische Relation.",
+     "Begründe mit Beispielen."
+    ],
+    "answers": [
+     "die Bedeutung",
+     "ein untergeordneter Begriff",
+     "ein Wort mit mehreren verwandten Bedeutungen",
+     "er hat untypische Merkmale",
+     "eine Nebenbedeutung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Pragmatik",
+    "theory": "Die Pragmatik untersucht Sprache im Gebrauch. Nach der Sprechakttheorie (Austin, Searle) vollzieht man mit Äußerungen Handlungen: Ein Sprechakt hat einen propositionalen Gehalt und eine illokutionäre Kraft (versprechen, warnen, bitten). Indirekte Sprechakte erreichen ihr Ziel über einen anderen Satztyp. Grice beschreibt das Kooperationsprinzip mit Konversationsmaximen (Quantität, Qualität, Relation, Modalität); scheinbare Verstöße führen zu Implikaturen. Deixis (ich, hier, jetzt) bezieht sich auf die Sprechsituation.",
+    "sample": "Am Tisch fragt jemand: „Kannst du mir das Salz reichen?“",
+    "worked": "Formal ist das eine Frage nach Fähigkeit, tatsächlich eine Bitte. Es ist ein indirekter Sprechakt; niemand antwortet nur „Ja“.",
+    "exercises": [
+     "Bestimme die Illokution von fünf Äußerungen.",
+     "Erkläre indirekte Sprechakte an einem Beispiel.",
+     "Nenne die vier Griceschen Maximen.",
+     "Was ist eine konversationelle Implikatur?",
+     "Finde deiktische Ausdrücke in einem Gespräch."
+    ],
+    "test": [
+     "Was untersucht die Pragmatik?",
+     "Was ist die illokutionäre Kraft?",
+     "Was ist die Salz-Frage pragmatisch?",
+     "Wer formulierte das Kooperationsprinzip?",
+     "Was ist Deixis?"
+    ],
+    "steps": [
+     "Bestimme die Äußerung.",
+     "Bestimme den Satztyp.",
+     "Bestimme die tatsächliche Handlung.",
+     "Erkläre die Schlussfolgerung des Hörers."
+    ],
+    "answers": [
+     "Sprache im Gebrauch",
+     "die Handlungsart einer Äußerung",
+     "eine Bitte als indirekter Sprechakt",
+     "Paul Grice",
+     "Bezug auf die Sprechsituation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "Varietäten des Deutschen",
+    "theory": "Das Deutsche ist keine einheitliche Sprache, sondern ein Gefüge von Varietäten. Dialekte (diatopisch) unterscheiden sich regional, etwa Hessisch, Bairisch oder Niederdeutsch; die Benrather Linie (maken/machen) trennt Nieder- und Hochdeutsch. Soziolekte und Jugendsprache (diastratisch) sind gruppenspezifisch, Fachsprachen und Register (diaphasisch) situationsabhängig. Deutsch ist eine plurizentrische Sprache mit Standardvarietäten in Deutschland, Österreich und der Schweiz. Kiezdeutsch ist ein moderner urbaner Sprechstil.",
+    "sample": "In Frankfurt sagt jemand „Ei gude, wie?“",
+    "worked": "Das ist eine hessische Grußformel. Sie zeigt regionale Zugehörigkeit; die Linguistik beschreibt sie als Merkmal einer diatopischen Varietät, nicht als Fehler.",
+    "exercises": [
+     "Unterscheide diatopische, diastratische und diaphasische Varietäten.",
+     "Erkläre die Benrather Linie.",
+     "Erkläre an einem Beispiel, warum das Schweizer Hochdeutsch kein Dialekt ist.",
+     "Nenne Merkmale der Jugendsprache.",
+     "Vergleiche Standarddeutsch in Deutschland und Österreich an drei Wörtern."
+    ],
+    "test": [
+     "Was ist eine diatopische Varietät?",
+     "Was trennt die Benrather Linie?",
+     "Was zeigt „Ei gude, wie?“",
+     "Was bedeutet plurizentrisch?",
+     "Was ist ein Soziolekt?"
+    ],
+    "steps": [
+     "Beschreibe die Äußerung.",
+     "Bestimme die Dimension der Varietät.",
+     "Nenne typische Merkmale.",
+     "Beschreibe die Funktion."
+    ],
+    "answers": [
+     "eine regionale Varietät",
+     "Nieder- und Hochdeutsch",
+     "eine hessische Varietät",
+     "mit mehreren Standardvarietäten",
+     "eine gruppenspezifische Sprechweise"
+    ]
+   }
+  }
+ }
+}

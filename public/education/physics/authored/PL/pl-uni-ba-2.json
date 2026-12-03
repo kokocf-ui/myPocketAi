@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "1555254dfe09d0ae56af176fd86989235453e8c87f57591c1998d5a849e15d9b",
+ "source": "https://www.gov.pl/web/men/szkolnictwo-wyzsze",
+ "sourceTitle": "Plan studiów licencjackich (Polska)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Fizyka · Licencjat, rok 2",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenia oryginalne oparte na planu studiów licencjackich; nie zastępują zajęć, ćwiczeń ani egzaminów.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Mechanika i względność",
+   "keys": [
+    "eu-year-pl-advanced-uni-ba-2-l01",
+    "eu-year-pl-advanced-uni-ba-2-l02",
+    "eu-year-pl-advanced-uni-ba-2-l03",
+    "eu-year-pl-advanced-uni-ba-2-l04",
+    "eu-year-pl-advanced-uni-ba-2-l05",
+    "eu-year-pl-advanced-uni-ba-2-l06",
+    "eu-year-pl-advanced-uni-ba-2-l07",
+    "eu-year-pl-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "Termodynamika i fale",
+   "keys": [
+    "eu-year-pl-advanced-uni-ba-2-l09",
+    "eu-year-pl-advanced-uni-ba-2-l10",
+    "eu-year-pl-advanced-uni-ba-2-l11",
+    "eu-year-pl-advanced-uni-ba-2-l12",
+    "eu-year-pl-advanced-uni-ba-2-l13",
+    "eu-year-pl-advanced-uni-ba-2-l14",
+    "eu-year-pl-advanced-uni-ba-2-l15",
+    "eu-year-pl-advanced-uni-ba-2-l16"
+   ]
+  },
+  {
+   "title": "Elektrodynamika",
+   "keys": [
+    "eu-year-pl-advanced-uni-ba-2-l17",
+    "eu-year-pl-advanced-uni-ba-2-l18",
+    "eu-year-pl-advanced-uni-ba-2-l19",
+    "eu-year-pl-advanced-uni-ba-2-l20",
+    "eu-year-pl-advanced-uni-ba-2-l21",
+    "eu-year-pl-advanced-uni-ba-2-l22",
+    "eu-year-pl-advanced-uni-ba-2-l23",
+    "eu-year-pl-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-advanced-uni-ba-2-l01": {
+   "pl": {
+    "title": "Dynamiczka punktu",
+    "theory": "Przedmiot Fizyka bada dynamiczka punktu z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie dynamiczka punktu, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny dynamiczka punktu w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia dynamiczka punktu w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Dynamiczka punktu i jakie ma znaczenie w przedmiocie. (Dynamiczka punktu)",
+     "Jakie są podstawowe cechy Dynamiczka punktu które trzeba zapamiętać? (Dynamiczka punktu)",
+     "Podaj konkretny przykład Dynamiczka punktu w studiowaniu przedmiotu. (Dynamiczka punktu)",
+     "Dlaczego Dynamiczka punktu jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Dynamiczka punktu)",
+     "Wskaż kluczowe terminy, którymi można opisać Dynamiczka punktu i jego pojęcie. (Dynamiczka punktu)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Dynamiczka punktu w języku przedmiotu? (Dynamiczka punktu)",
+     "Która z podanych zdań prawidłowo definiuje Dynamiczka punktu? (Dynamiczka punktu)",
+     "Jak aplikuje się Dynamiczka punktu na konkretnym przykładzie studium? (Dynamiczka punktu)",
+     "Jaki krok jest kluczowy pracując z Dynamiczka punktu? (Dynamiczka punktu)",
+     "Opisz w dwóch zdaniach, dlaczego Dynamiczka punktu ma centralną rolę. (Dynamiczka punktu)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Dynamiczka punktu i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Dynamiczka punktu do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Dynamiczka punktu.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Dynamiczka punktu i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Dynamiczka punktu",
+     "cecha Dynamiczka punktu",
+     "przykład Dynamiczka punktu",
+     "znaczenie Dynamiczka punktu",
+     "sprawdzenie Dynamiczka punktu"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l02": {
+   "pl": {
+    "title": "Ciało sztywne",
+    "theory": "Przedmiot Fizyka bada ciało sztywne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ciało sztywne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ciało sztywne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ciało sztywne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ciało sztywne i jakie ma znaczenie w przedmiocie. (Ciało sztywne)",
+     "Jakie są podstawowe cechy Ciało sztywne które trzeba zapamiętać? (Ciało sztywne)",
+     "Podaj konkretny przykład Ciało sztywne w studiowaniu przedmiotu. (Ciało sztywne)",
+     "Dlaczego Ciało sztywne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ciało sztywne)",
+     "Wskaż kluczowe terminy, którymi można opisać Ciało sztywne i jego pojęcie. (Ciało sztywne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ciało sztywne w języku przedmiotu? (Ciało sztywne)",
+     "Która z podanych zdań prawidłowo definiuje Ciało sztywne? (Ciało sztywne)",
+     "Jak aplikuje się Ciało sztywne na konkretnym przykładzie studium? (Ciało sztywne)",
+     "Jaki krok jest kluczowy pracując z Ciało sztywne? (Ciało sztywne)",
+     "Opisz w dwóch zdaniach, dlaczego Ciało sztywne ma centralną rolę. (Ciało sztywne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ciało sztywne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ciało sztywne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ciało sztywne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ciało sztywne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ciało sztywne",
+     "cecha Ciało sztywne",
+     "przykład Ciało sztywne",
+     "znaczenie Ciało sztywne",
+     "sprawdzenie Ciało sztywne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l03": {
+   "pl": {
+    "title": "Impuls i zachowanie",
+    "theory": "Przedmiot Fizyka bada impuls i zachowanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie impuls i zachowanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny impuls i zachowanie w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia impuls i zachowanie w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Impuls i zachowanie i jakie ma znaczenie w przedmiocie. (Impuls i zachowanie)",
+     "Jakie są podstawowe cechy Impuls i zachowanie które trzeba zapamiętać? (Impuls i zachowanie)",
+     "Podaj konkretny przykład Impuls i zachowanie w studiowaniu przedmiotu. (Impuls i zachowanie)",
+     "Dlaczego Impuls i zachowanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Impuls i zachowanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Impuls i zachowanie i jego pojęcie. (Impuls i zachowanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Impuls i zachowanie w języku przedmiotu? (Impuls i zachowanie)",
+     "Która z podanych zdań prawidłowo definiuje Impuls i zachowanie? (Impuls i zachowanie)",
+     "Jak aplikuje się Impuls i zachowanie na konkretnym przykładzie studium? (Impuls i zachowanie)",
+     "Jaki krok jest kluczowy pracując z Impuls i zachowanie? (Impuls i zachowanie)",
+     "Opisz w dwóch zdaniach, dlaczego Impuls i zachowanie ma centralną rolę. (Impuls i zachowanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Impuls i zachowanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Impuls i zachowanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Impuls i zachowanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Impuls i zachowanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Impuls i zachowanie",
+     "cecha Impuls i zachowanie",
+     "przykład Impuls i zachowanie",
+     "znaczenie Impuls i zachowanie",
+     "sprawdzenie Impuls i zachowanie"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l04": {
+   "pl": {
+    "title": "Grawitacja",
+    "theory": "Przedmiot Fizyka bada grawitacja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie grawitacja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny grawitacja w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia grawitacja w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Grawitacja i jakie ma znaczenie w przedmiocie. (Grawitacja)",
+     "Jakie są podstawowe cechy Grawitacja które trzeba zapamiętać? (Grawitacja)",
+     "Podaj konkretny przykład Grawitacja w studiowaniu przedmiotu. (Grawitacja)",
+     "Dlaczego Grawitacja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Grawitacja)",
+     "Wskaż kluczowe terminy, którymi można opisać Grawitacja i jego pojęcie. (Grawitacja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Grawitacja w języku przedmiotu? (Grawitacja)",
+     "Która z podanych zdań prawidłowo definiuje Grawitacja? (Grawitacja)",
+     "Jak aplikuje się Grawitacja na konkretnym przykładzie studium? (Grawitacja)",
+     "Jaki krok jest kluczowy pracując z Grawitacja? (Grawitacja)",
+     "Opisz w dwóch zdaniach, dlaczego Grawitacja ma centralną rolę. (Grawitacja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Grawitacja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Grawitacja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Grawitacja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Grawitacja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Grawitacja",
+     "cecha Grawitacja",
+     "przykład Grawitacja",
+     "znaczenie Grawitacja",
+     "sprawdzenie Grawitacja"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l05": {
+   "pl": {
+    "title": "Względność szczególna",
+    "theory": "Przedmiot Fizyka bada względność szczególna z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie względność szczególna, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny względność szczególna w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia względność szczególna w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Względność szczególna i jakie ma znaczenie w przedmiocie. (Względność szczególna)",
+     "Jakie są podstawowe cechy Względność szczególna które trzeba zapamiętać? (Względność szczególna)",
+     "Podaj konkretny przykład Względność szczególna w studiowaniu przedmiotu. (Względność szczególna)",
+     "Dlaczego Względność szczególna jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Względność szczególna)",
+     "Wskaż kluczowe terminy, którymi można opisać Względność szczególna i jego pojęcie. (Względność szczególna)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Względność szczególna w języku przedmiotu? (Względność szczególna)",
+     "Która z podanych zdań prawidłowo definiuje Względność szczególna? (Względność szczególna)",
+     "Jak aplikuje się Względność szczególna na konkretnym przykładzie studium? (Względność szczególna)",
+     "Jaki krok jest kluczowy pracując z Względność szczególna? (Względność szczególna)",
+     "Opisz w dwóch zdaniach, dlaczego Względność szczególna ma centralną rolę. (Względność szczególna)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Względność szczególna i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Względność szczególna do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Względność szczególna.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Względność szczególna i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Względność szczególna",
+     "cecha Względność szczególna",
+     "przykład Względność szczególna",
+     "znaczenie Względność szczególna",
+     "sprawdzenie Względność szczególna"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l06": {
+   "pl": {
+    "title": "Względność ogólna",
+    "theory": "Przedmiot Fizyka bada względność ogólna z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie względność ogólna, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny względność ogólna w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia względność ogólna w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Względność ogólna i jakie ma znaczenie w przedmiocie. (Względność ogólna)",
+     "Jakie są podstawowe cechy Względność ogólna które trzeba zapamiętać? (Względność ogólna)",
+     "Podaj konkretny przykład Względność ogólna w studiowaniu przedmiotu. (Względność ogólna)",
+     "Dlaczego Względność ogólna jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Względność ogólna)",
+     "Wskaż kluczowe terminy, którymi można opisać Względność ogólna i jego pojęcie. (Względność ogólna)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Względność ogólna w języku przedmiotu? (Względność ogólna)",
+     "Która z podanych zdań prawidłowo definiuje Względność ogólna? (Względność ogólna)",
+     "Jak aplikuje się Względność ogólna na konkretnym przykładzie studium? (Względność ogólna)",
+     "Jaki krok jest kluczowy pracując z Względność ogólna? (Względność ogólna)",
+     "Opisz w dwóch zdaniach, dlaczego Względność ogólna ma centralną rolę. (Względność ogólna)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Względność ogólna i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Względność ogólna do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Względność ogólna.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Względność ogólna i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Względność ogólna",
+     "cecha Względność ogólna",
+     "przykład Względność ogólna",
+     "znaczenie Względność ogólna",
+     "sprawdzenie Względność ogólna"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l07": {
+   "pl": {
+    "title": "Mechanika względnicza",
+    "theory": "Przedmiot Fizyka bada mechanika względnicza z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie mechanika względnicza, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny mechanika względnicza w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia mechanika względnicza w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Mechanika względnicza i jakie ma znaczenie w przedmiocie. (Mechanika względnicza)",
+     "Jakie są podstawowe cechy Mechanika względnicza które trzeba zapamiętać? (Mechanika względnicza)",
+     "Podaj konkretny przykład Mechanika względnicza w studiowaniu przedmiotu. (Mechanika względnicza)",
+     "Dlaczego Mechanika względnicza jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Mechanika względnicza)",
+     "Wskaż kluczowe terminy, którymi można opisać Mechanika względnicza i jego pojęcie. (Mechanika względnicza)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Mechanika względnicza w języku przedmiotu? (Mechanika względnicza)",
+     "Która z podanych zdań prawidłowo definiuje Mechanika względnicza? (Mechanika względnicza)",
+     "Jak aplikuje się Mechanika względnicza na konkretnym przykładzie studium? (Mechanika względnicza)",
+     "Jaki krok jest kluczowy pracując z Mechanika względnicza? (Mechanika względnicza)",
+     "Opisz w dwóch zdaniach, dlaczego Mechanika względnicza ma centralną rolę. (Mechanika względnicza)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Mechanika względnicza i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Mechanika względnicza do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Mechanika względnicza.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Mechanika względnicza i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Mechanika względnicza",
+     "cecha Mechanika względnicza",
+     "przykład Mechanika względnicza",
+     "znaczenie Mechanika względnicza",
+     "sprawdzenie Mechanika względnicza"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l08": {
+   "pl": {
+    "title": "Mechanika cząstek",
+    "theory": "Przedmiot Fizyka bada mechanika cząstek z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie mechanika cząstek, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny mechanika cząstek w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia mechanika cząstek w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Mechanika cząstek i jakie ma znaczenie w przedmiocie. (Mechanika cząstek)",
+     "Jakie są podstawowe cechy Mechanika cząstek które trzeba zapamiętać? (Mechanika cząstek)",
+     "Podaj konkretny przykład Mechanika cząstek w studiowaniu przedmiotu. (Mechanika cząstek)",
+     "Dlaczego Mechanika cząstek jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Mechanika cząstek)",
+     "Wskaż kluczowe terminy, którymi można opisać Mechanika cząstek i jego pojęcie. (Mechanika cząstek)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Mechanika cząstek w języku przedmiotu? (Mechanika cząstek)",
+     "Która z podanych zdań prawidłowo definiuje Mechanika cząstek? (Mechanika cząstek)",
+     "Jak aplikuje się Mechanika cząstek na konkretnym przykładzie studium? (Mechanika cząstek)",
+     "Jaki krok jest kluczowy pracując z Mechanika cząstek? (Mechanika cząstek)",
+     "Opisz w dwóch zdaniach, dlaczego Mechanika cząstek ma centralną rolę. (Mechanika cząstek)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Mechanika cząstek i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Mechanika cząstek do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Mechanika cząstek.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Mechanika cząstek i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Mechanika cząstek",
+     "cecha Mechanika cząstek",
+     "przykład Mechanika cząstek",
+     "znaczenie Mechanika cząstek",
+     "sprawdzenie Mechanika cząstek"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l09": {
+   "pl": {
+    "title": "Termodynamika",
+    "theory": "Przedmiot Fizyka bada termodynamika z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie termodynamika, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny termodynamika w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia termodynamika w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Termodynamika i jakie ma znaczenie w przedmiocie. (Termodynamika)",
+     "Jakie są podstawowe cechy Termodynamika które trzeba zapamiętać? (Termodynamika)",
+     "Podaj konkretny przykład Termodynamika w studiowaniu przedmiotu. (Termodynamika)",
+     "Dlaczego Termodynamika jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Termodynamika)",
+     "Wskaż kluczowe terminy, którymi można opisać Termodynamika i jego pojęcie. (Termodynamika)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Termodynamika w języku przedmiotu? (Termodynamika)",
+     "Która z podanych zdań prawidłowo definiuje Termodynamika? (Termodynamika)",
+     "Jak aplikuje się Termodynamika na konkretnym przykładzie studium? (Termodynamika)",
+     "Jaki krok jest kluczowy pracując z Termodynamika? (Termodynamika)",
+     "Opisz w dwóch zdaniach, dlaczego Termodynamika ma centralną rolę. (Termodynamika)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Termodynamika i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Termodynamika do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Termodynamika.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Termodynamika i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Termodynamika",
+     "cecha Termodynamika",
+     "przykład Termodynamika",
+     "znaczenie Termodynamika",
+     "sprawdzenie Termodynamika"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l10": {
+   "pl": {
+    "title": "Pierwsza zasada",
+    "theory": "Przedmiot Fizyka bada pierwsza zasada z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pierwsza zasada, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pierwsza zasada w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pierwsza zasada w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pierwsza zasada i jakie ma znaczenie w przedmiocie. (Pierwsza zasada)",
+     "Jakie są podstawowe cechy Pierwsza zasada które trzeba zapamiętać? (Pierwsza zasada)",
+     "Podaj konkretny przykład Pierwsza zasada w studiowaniu przedmiotu. (Pierwsza zasada)",
+     "Dlaczego Pierwsza zasada jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pierwsza zasada)",
+     "Wskaż kluczowe terminy, którymi można opisać Pierwsza zasada i jego pojęcie. (Pierwsza zasada)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pierwsza zasada w języku przedmiotu? (Pierwsza zasada)",
+     "Która z podanych zdań prawidłowo definiuje Pierwsza zasada? (Pierwsza zasada)",
+     "Jak aplikuje się Pierwsza zasada na konkretnym przykładzie studium? (Pierwsza zasada)",
+     "Jaki krok jest kluczowy pracując z Pierwsza zasada? (Pierwsza zasada)",
+     "Opisz w dwóch zdaniach, dlaczego Pierwsza zasada ma centralną rolę. (Pierwsza zasada)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pierwsza zasada i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pierwsza zasada do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pierwsza zasada.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pierwsza zasada i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pierwsza zasada",
+     "cecha Pierwsza zasada",
+     "przykład Pierwsza zasada",
+     "znaczenie Pierwsza zasada",
+     "sprawdzenie Pierwsza zasada"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l11": {
+   "pl": {
+    "title": "Druga zasada",
+    "theory": "Przedmiot Fizyka bada druga zasada z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie druga zasada, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny druga zasada w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia druga zasada w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Druga zasada i jakie ma znaczenie w przedmiocie. (Druga zasada)",
+     "Jakie są podstawowe cechy Druga zasada które trzeba zapamiętać? (Druga zasada)",
+     "Podaj konkretny przykład Druga zasada w studiowaniu przedmiotu. (Druga zasada)",
+     "Dlaczego Druga zasada jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Druga zasada)",
+     "Wskaż kluczowe terminy, którymi można opisać Druga zasada i jego pojęcie. (Druga zasada)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Druga zasada w języku przedmiotu? (Druga zasada)",
+     "Która z podanych zdań prawidłowo definiuje Druga zasada? (Druga zasada)",
+     "Jak aplikuje się Druga zasada na konkretnym przykładzie studium? (Druga zasada)",
+     "Jaki krok jest kluczowy pracując z Druga zasada? (Druga zasada)",
+     "Opisz w dwóch zdaniach, dlaczego Druga zasada ma centralną rolę. (Druga zasada)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Druga zasada i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Druga zasada do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Druga zasada.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Druga zasada i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Druga zasada",
+     "cecha Druga zasada",
+     "przykład Druga zasada",
+     "znaczenie Druga zasada",
+     "sprawdzenie Druga zasada"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l12": {
+   "pl": {
+    "title": "Gazy",
+    "theory": "Przedmiot Fizyka bada gazy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie gazy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny gazy w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia gazy w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Gazy i jakie ma znaczenie w przedmiocie. (Gazy)",
+     "Jakie są podstawowe cechy Gazy które trzeba zapamiętać? (Gazy)",
+     "Podaj konkretny przykład Gazy w studiowaniu przedmiotu. (Gazy)",
+     "Dlaczego Gazy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Gazy)",
+     "Wskaż kluczowe terminy, którymi można opisać Gazy i jego pojęcie. (Gazy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Gazy w języku przedmiotu? (Gazy)",
+     "Która z podanych zdań prawidłowo definiuje Gazy? (Gazy)",
+     "Jak aplikuje się Gazy na konkretnym przykładzie studium? (Gazy)",
+     "Jaki krok jest kluczowy pracując z Gazy? (Gazy)",
+     "Opisz w dwóch zdaniach, dlaczego Gazy ma centralną rolę. (Gazy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Gazy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Gazy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Gazy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Gazy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Gazy",
+     "cecha Gazy",
+     "przykład Gazy",
+     "znaczenie Gazy",
+     "sprawdzenie Gazy"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l13": {
+   "pl": {
+    "title": "Transformacje",
+    "theory": "Przedmiot Fizyka bada transformacje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie transformacje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny transformacje w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia transformacje w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Transformacje i jakie ma znaczenie w przedmiocie. (Transformacje)",
+     "Jakie są podstawowe cechy Transformacje które trzeba zapamiętać? (Transformacje)",
+     "Podaj konkretny przykład Transformacje w studiowaniu przedmiotu. (Transformacje)",
+     "Dlaczego Transformacje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Transformacje)",
+     "Wskaż kluczowe terminy, którymi można opisać Transformacje i jego pojęcie. (Transformacje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Transformacje w języku przedmiotu? (Transformacje)",
+     "Która z podanych zdań prawidłowo definiuje Transformacje? (Transformacje)",
+     "Jak aplikuje się Transformacje na konkretnym przykładzie studium? (Transformacje)",
+     "Jaki krok jest kluczowy pracując z Transformacje? (Transformacje)",
+     "Opisz w dwóch zdaniach, dlaczego Transformacje ma centralną rolę. (Transformacje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Transformacje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Transformacje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Transformacje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Transformacje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Transformacje",
+     "cecha Transformacje",
+     "przykład Transformacje",
+     "znaczenie Transformacje",
+     "sprawdzenie Transformacje"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l14": {
+   "pl": {
+    "title": "Maszyny cieplne",
+    "theory": "Przedmiot Fizyka bada maszyny cieplne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie maszyny cieplne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny maszyny cieplne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia maszyny cieplne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Maszyny cieplne i jakie ma znaczenie w przedmiocie. (Maszyny cieplne)",
+     "Jakie są podstawowe cechy Maszyny cieplne które trzeba zapamiętać? (Maszyny cieplne)",
+     "Podaj konkretny przykład Maszyny cieplne w studiowaniu przedmiotu. (Maszyny cieplne)",
+     "Dlaczego Maszyny cieplne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Maszyny cieplne)",
+     "Wskaż kluczowe terminy, którymi można opisać Maszyny cieplne i jego pojęcie. (Maszyny cieplne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Maszyny cieplne w języku przedmiotu? (Maszyny cieplne)",
+     "Która z podanych zdań prawidłowo definiuje Maszyny cieplne? (Maszyny cieplne)",
+     "Jak aplikuje się Maszyny cieplne na konkretnym przykładzie studium? (Maszyny cieplne)",
+     "Jaki krok jest kluczowy pracując z Maszyny cieplne? (Maszyny cieplne)",
+     "Opisz w dwóch zdaniach, dlaczego Maszyny cieplne ma centralną rolę. (Maszyny cieplne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Maszyny cieplne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Maszyny cieplne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Maszyny cieplne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Maszyny cieplne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Maszyny cieplne",
+     "cecha Maszyny cieplne",
+     "przykład Maszyny cieplne",
+     "znaczenie Maszyny cieplne",
+     "sprawdzenie Maszyny cieplne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l15": {
+   "pl": {
+    "title": "Fale mechaniczne",
+    "theory": "Przedmiot Fizyka bada fale mechaniczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie fale mechaniczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny fale mechaniczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia fale mechaniczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Fale mechaniczne i jakie ma znaczenie w przedmiocie. (Fale mechaniczne)",
+     "Jakie są podstawowe cechy Fale mechaniczne które trzeba zapamiętać? (Fale mechaniczne)",
+     "Podaj konkretny przykład Fale mechaniczne w studiowaniu przedmiotu. (Fale mechaniczne)",
+     "Dlaczego Fale mechaniczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Fale mechaniczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Fale mechaniczne i jego pojęcie. (Fale mechaniczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Fale mechaniczne w języku przedmiotu? (Fale mechaniczne)",
+     "Która z podanych zdań prawidłowo definiuje Fale mechaniczne? (Fale mechaniczne)",
+     "Jak aplikuje się Fale mechaniczne na konkretnym przykładzie studium? (Fale mechaniczne)",
+     "Jaki krok jest kluczowy pracując z Fale mechaniczne? (Fale mechaniczne)",
+     "Opisz w dwóch zdaniach, dlaczego Fale mechaniczne ma centralną rolę. (Fale mechaniczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Fale mechaniczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Fale mechaniczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Fale mechaniczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Fale mechaniczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Fale mechaniczne",
+     "cecha Fale mechaniczne",
+     "przykład Fale mechaniczne",
+     "znaczenie Fale mechaniczne",
+     "sprawdzenie Fale mechaniczne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l16": {
+   "pl": {
+    "title": "Optyka falowa",
+    "theory": "Przedmiot Fizyka bada optyka falowa z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie optyka falowa, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny optyka falowa w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia optyka falowa w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Optyka falowa i jakie ma znaczenie w przedmiocie. (Optyka falowa)",
+     "Jakie są podstawowe cechy Optyka falowa które trzeba zapamiętać? (Optyka falowa)",
+     "Podaj konkretny przykład Optyka falowa w studiowaniu przedmiotu. (Optyka falowa)",
+     "Dlaczego Optyka falowa jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Optyka falowa)",
+     "Wskaż kluczowe terminy, którymi można opisać Optyka falowa i jego pojęcie. (Optyka falowa)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Optyka falowa w języku przedmiotu? (Optyka falowa)",
+     "Która z podanych zdań prawidłowo definiuje Optyka falowa? (Optyka falowa)",
+     "Jak aplikuje się Optyka falowa na konkretnym przykładzie studium? (Optyka falowa)",
+     "Jaki krok jest kluczowy pracując z Optyka falowa? (Optyka falowa)",
+     "Opisz w dwóch zdaniach, dlaczego Optyka falowa ma centralną rolę. (Optyka falowa)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Optyka falowa i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Optyka falowa do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Optyka falowa.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Optyka falowa i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Optyka falowa",
+     "cecha Optyka falowa",
+     "przykład Optyka falowa",
+     "znaczenie Optyka falowa",
+     "sprawdzenie Optyka falowa"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l17": {
+   "pl": {
+    "title": "Pole elektryczne",
+    "theory": "Przedmiot Fizyka bada pole elektryczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pole elektryczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pole elektryczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pole elektryczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pole elektryczne i jakie ma znaczenie w przedmiocie. (Pole elektryczne)",
+     "Jakie są podstawowe cechy Pole elektryczne które trzeba zapamiętać? (Pole elektryczne)",
+     "Podaj konkretny przykład Pole elektryczne w studiowaniu przedmiotu. (Pole elektryczne)",
+     "Dlaczego Pole elektryczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pole elektryczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Pole elektryczne i jego pojęcie. (Pole elektryczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pole elektryczne w języku przedmiotu? (Pole elektryczne)",
+     "Która z podanych zdań prawidłowo definiuje Pole elektryczne? (Pole elektryczne)",
+     "Jak aplikuje się Pole elektryczne na konkretnym przykładzie studium? (Pole elektryczne)",
+     "Jaki krok jest kluczowy pracując z Pole elektryczne? (Pole elektryczne)",
+     "Opisz w dwóch zdaniach, dlaczego Pole elektryczne ma centralną rolę. (Pole elektryczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pole elektryczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pole elektryczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pole elektryczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pole elektryczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pole elektryczne",
+     "cecha Pole elektryczne",
+     "przykład Pole elektryczne",
+     "znaczenie Pole elektryczne",
+     "sprawdzenie Pole elektryczne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l18": {
+   "pl": {
+    "title": "Potencjał",
+    "theory": "Przedmiot Fizyka bada potencjał z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie potencjał, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny potencjał w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia potencjał w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Potencjał i jakie ma znaczenie w przedmiocie. (Potencjał)",
+     "Jakie są podstawowe cechy Potencjał które trzeba zapamiętać? (Potencjał)",
+     "Podaj konkretny przykład Potencjał w studiowaniu przedmiotu. (Potencjał)",
+     "Dlaczego Potencjał jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Potencjał)",
+     "Wskaż kluczowe terminy, którymi można opisać Potencjał i jego pojęcie. (Potencjał)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Potencjał w języku przedmiotu? (Potencjał)",
+     "Która z podanych zdań prawidłowo definiuje Potencjał? (Potencjał)",
+     "Jak aplikuje się Potencjał na konkretnym przykładzie studium? (Potencjał)",
+     "Jaki krok jest kluczowy pracując z Potencjał? (Potencjał)",
+     "Opisz w dwóch zdaniach, dlaczego Potencjał ma centralną rolę. (Potencjał)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Potencjał i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Potencjał do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Potencjał.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Potencjał i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Potencjał",
+     "cecha Potencjał",
+     "przykład Potencjał",
+     "znaczenie Potencjał",
+     "sprawdzenie Potencjał"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l19": {
+   "pl": {
+    "title": "Pole magnetyczne",
+    "theory": "Przedmiot Fizyka bada pole magnetyczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pole magnetyczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pole magnetyczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pole magnetyczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pole magnetyczne i jakie ma znaczenie w przedmiocie. (Pole magnetyczne)",
+     "Jakie są podstawowe cechy Pole magnetyczne które trzeba zapamiętać? (Pole magnetyczne)",
+     "Podaj konkretny przykład Pole magnetyczne w studiowaniu przedmiotu. (Pole magnetyczne)",
+     "Dlaczego Pole magnetyczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pole magnetyczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Pole magnetyczne i jego pojęcie. (Pole magnetyczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pole magnetyczne w języku przedmiotu? (Pole magnetyczne)",
+     "Która z podanych zdań prawidłowo definiuje Pole magnetyczne? (Pole magnetyczne)",
+     "Jak aplikuje się Pole magnetyczne na konkretnym przykładzie studium? (Pole magnetyczne)",
+     "Jaki krok jest kluczowy pracując z Pole magnetyczne? (Pole magnetyczne)",
+     "Opisz w dwóch zdaniach, dlaczego Pole magnetyczne ma centralną rolę. (Pole magnetyczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pole magnetyczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pole magnetyczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pole magnetyczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pole magnetyczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pole magnetyczne",
+     "cecha Pole magnetyczne",
+     "przykład Pole magnetyczne",
+     "znaczenie Pole magnetyczne",
+     "sprawdzenie Pole magnetyczne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l20": {
+   "pl": {
+    "title": "Indukcja",
+    "theory": "Przedmiot Fizyka bada indukcja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie indukcja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny indukcja w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia indukcja w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Indukcja i jakie ma znaczenie w przedmiocie. (Indukcja)",
+     "Jakie są podstawowe cechy Indukcja które trzeba zapamiętać? (Indukcja)",
+     "Podaj konkretny przykład Indukcja w studiowaniu przedmiotu. (Indukcja)",
+     "Dlaczego Indukcja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Indukcja)",
+     "Wskaż kluczowe terminy, którymi można opisać Indukcja i jego pojęcie. (Indukcja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Indukcja w języku przedmiotu? (Indukcja)",
+     "Która z podanych zdań prawidłowo definiuje Indukcja? (Indukcja)",
+     "Jak aplikuje się Indukcja na konkretnym przykładzie studium? (Indukcja)",
+     "Jaki krok jest kluczowy pracując z Indukcja? (Indukcja)",
+     "Opisz w dwóch zdaniach, dlaczego Indukcja ma centralną rolę. (Indukcja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Indukcja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Indukcja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Indukcja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Indukcja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Indukcja",
+     "cecha Indukcja",
+     "przykład Indukcja",
+     "znaczenie Indukcja",
+     "sprawdzenie Indukcja"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l21": {
+   "pl": {
+    "title": "Równania Maxwella",
+    "theory": "Przedmiot Fizyka bada równania maxwella z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie równania maxwella, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny równania maxwella w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia równania maxwella w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Równania Maxwella i jakie ma znaczenie w przedmiocie. (Równania Maxwella)",
+     "Jakie są podstawowe cechy Równania Maxwella które trzeba zapamiętać? (Równania Maxwella)",
+     "Podaj konkretny przykład Równania Maxwella w studiowaniu przedmiotu. (Równania Maxwella)",
+     "Dlaczego Równania Maxwella jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Równania Maxwella)",
+     "Wskaż kluczowe terminy, którymi można opisać Równania Maxwella i jego pojęcie. (Równania Maxwella)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Równania Maxwella w języku przedmiotu? (Równania Maxwella)",
+     "Która z podanych zdań prawidłowo definiuje Równania Maxwella? (Równania Maxwella)",
+     "Jak aplikuje się Równania Maxwella na konkretnym przykładzie studium? (Równania Maxwella)",
+     "Jaki krok jest kluczowy pracując z Równania Maxwella? (Równania Maxwella)",
+     "Opisz w dwóch zdaniach, dlaczego Równania Maxwella ma centralną rolę. (Równania Maxwella)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Równania Maxwella i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Równania Maxwella do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Równania Maxwella.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Równania Maxwella i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Równania Maxwella",
+     "cecha Równania Maxwella",
+     "przykład Równania Maxwella",
+     "znaczenie Równania Maxwella",
+     "sprawdzenie Równania Maxwella"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l22": {
+   "pl": {
+    "title": "Fale elektromagnetyczne",
+    "theory": "Przedmiot Fizyka bada fale elektromagnetyczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie fale elektromagnetyczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny fale elektromagnetyczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia fale elektromagnetyczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Fale elektromagnetyczne i jakie ma znaczenie w przedmiocie. (Fale elektromagnetyczne)",
+     "Jakie są podstawowe cechy Fale elektromagnetyczne które trzeba zapamiętać? (Fale elektromagnetyczne)",
+     "Podaj konkretny przykład Fale elektromagnetyczne w studiowaniu przedmiotu. (Fale elektromagnetyczne)",
+     "Dlaczego Fale elektromagnetyczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Fale elektromagnetyczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Fale elektromagnetyczne i jego pojęcie. (Fale elektromagnetyczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Fale elektromagnetyczne w języku przedmiotu? (Fale elektromagnetyczne)",
+     "Która z podanych zdań prawidłowo definiuje Fale elektromagnetyczne? (Fale elektromagnetyczne)",
+     "Jak aplikuje się Fale elektromagnetyczne na konkretnym przykładzie studium? (Fale elektromagnetyczne)",
+     "Jaki krok jest kluczowy pracując z Fale elektromagnetyczne? (Fale elektromagnetyczne)",
+     "Opisz w dwóch zdaniach, dlaczego Fale elektromagnetyczne ma centralną rolę. (Fale elektromagnetyczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Fale elektromagnetyczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Fale elektromagnetyczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Fale elektromagnetyczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Fale elektromagnetyczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Fale elektromagnetyczne",
+     "cecha Fale elektromagnetyczne",
+     "przykład Fale elektromagnetyczne",
+     "znaczenie Fale elektromagnetyczne",
+     "sprawdzenie Fale elektromagnetyczne"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l23": {
+   "pl": {
+    "title": "Propagacja światła",
+    "theory": "Przedmiot Fizyka bada propagacja światła z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie propagacja światła, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny propagacja światła w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia propagacja światła w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Propagacja światła i jakie ma znaczenie w przedmiocie. (Propagacja światła)",
+     "Jakie są podstawowe cechy Propagacja światła które trzeba zapamiętać? (Propagacja światła)",
+     "Podaj konkretny przykład Propagacja światła w studiowaniu przedmiotu. (Propagacja światła)",
+     "Dlaczego Propagacja światła jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Propagacja światła)",
+     "Wskaż kluczowe terminy, którymi można opisać Propagacja światła i jego pojęcie. (Propagacja światła)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Propagacja światła w języku przedmiotu? (Propagacja światła)",
+     "Która z podanych zdań prawidłowo definiuje Propagacja światła? (Propagacja światła)",
+     "Jak aplikuje się Propagacja światła na konkretnym przykładzie studium? (Propagacja światła)",
+     "Jaki krok jest kluczowy pracując z Propagacja światła? (Propagacja światła)",
+     "Opisz w dwóch zdaniach, dlaczego Propagacja światła ma centralną rolę. (Propagacja światła)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Propagacja światła i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Propagacja światła do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Propagacja światła.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Propagacja światła i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Propagacja światła",
+     "cecha Propagacja światła",
+     "przykład Propagacja światła",
+     "znaczenie Propagacja światła",
+     "sprawdzenie Propagacja światła"
+    ]
+   }
+  },
+  "eu-year-pl-advanced-uni-ba-2-l24": {
+   "pl": {
+    "title": "Zastosowania",
+    "theory": "Przedmiot Fizyka bada zastosowania z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zastosowania, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zastosowania w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zastosowania w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zastosowania i jakie ma znaczenie w przedmiocie. (Zastosowania)",
+     "Jakie są podstawowe cechy Zastosowania które trzeba zapamiętać? (Zastosowania)",
+     "Podaj konkretny przykład Zastosowania w studiowaniu przedmiotu. (Zastosowania)",
+     "Dlaczego Zastosowania jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zastosowania)",
+     "Wskaż kluczowe terminy, którymi można opisać Zastosowania i jego pojęcie. (Zastosowania)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zastosowania w języku przedmiotu? (Zastosowania)",
+     "Która z podanych zdań prawidłowo definiuje Zastosowania? (Zastosowania)",
+     "Jak aplikuje się Zastosowania na konkretnym przykładzie studium? (Zastosowania)",
+     "Jaki krok jest kluczowy pracując z Zastosowania? (Zastosowania)",
+     "Opisz w dwóch zdaniach, dlaczego Zastosowania ma centralną rolę. (Zastosowania)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zastosowania i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zastosowania do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zastosowania.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zastosowania i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zastosowania",
+     "cecha Zastosowania",
+     "przykład Zastosowania",
+     "znaczenie Zastosowania",
+     "sprawdzenie Zastosowania"
+    ]
+   }
+  }
+ }
+}

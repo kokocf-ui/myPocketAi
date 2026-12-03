@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "7",
+ "version": "15e0979ae7287463a519ebfb178edbea57abfa8badc285072bfc0d3d7f8d9789",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Geschichte Gymnasium (G9, Sekundarstufe I), Inhaltsfelder Jahrgangsstufe 7: Mittelalter (Frankenreich, Lebenswelten, Kirche und Herrschaft, Stadt) und Übergang zur Frühen Neuzeit (Renaissance, Entdeckungen, Reformation, Dreißigjähriger Krieg); in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Klasse 7",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Das Frankenreich und die Herrschaft im Mittelalter",
+   "keys": [
+    "eu-year-de-lower-7-l01",
+    "eu-year-de-lower-7-l02",
+    "eu-year-de-lower-7-l03",
+    "eu-year-de-lower-7-l04",
+    "eu-year-de-lower-7-l05",
+    "eu-year-de-lower-7-l06",
+    "eu-year-de-lower-7-l07",
+    "eu-year-de-lower-7-l08"
+   ]
+  },
+  {
+   "title": "Kirche, Reich und Glaube",
+   "keys": [
+    "eu-year-de-lower-7-l09",
+    "eu-year-de-lower-7-l10",
+    "eu-year-de-lower-7-l11",
+    "eu-year-de-lower-7-l12",
+    "eu-year-de-lower-7-l13"
+   ]
+  },
+  {
+   "title": "Die mittelalterliche Stadt",
+   "keys": [
+    "eu-year-de-lower-7-l14",
+    "eu-year-de-lower-7-l15",
+    "eu-year-de-lower-7-l16",
+    "eu-year-de-lower-7-l17",
+    "eu-year-de-lower-7-l18"
+   ]
+  },
+  {
+   "title": "Aufbruch in die Neuzeit",
+   "keys": [
+    "eu-year-de-lower-7-l19",
+    "eu-year-de-lower-7-l20",
+    "eu-year-de-lower-7-l21",
+    "eu-year-de-lower-7-l22",
+    "eu-year-de-lower-7-l23",
+    "eu-year-de-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-7-l01": {
+   "de": {
+    "title": "Vom Römerreich zum Frankenreich",
+    "theory": "Nach dem Ende Westroms gründeten germanische Völker eigene Reiche. Der Frankenkönig Chlodwig (um 500) einte die Franken und ließ sich taufen. Das verband die fränkischen Herrscher mit der Kirche und der römischen Bevölkerung Galliens.",
+    "sample": "Gregor von Tours berichtet, Chlodwig habe vor einer Schlacht versprochen, sich bei einem Sieg taufen zu lassen.",
+    "worked": "Der Bericht stammt von einem Bischof, der Chlodwig als christlichen Helden zeigen wollte. Er zeigt die Bedeutung der Taufe, ist aber nicht neutral.",
+    "exercises": [
+     "Erkläre, warum Chlodwigs Taufe politisch wichtig war.",
+     "Zeichne die Ausdehnung des Frankenreichs um 511.",
+     "Prüfe, warum Gregor von Tours parteiisch sein könnte.",
+     "Nenne zwei germanische Reiche nach 476.",
+     "Was übernahmen die Franken von den Römern?"
+    ],
+    "test": [
+     "Wer einte um 500 die Franken?",
+     "Welche Religion nahm Chlodwig an?",
+     "Wer berichtet über Chlodwigs Taufe?",
+     "Welches Gebiet beherrschten die Franken zuerst?",
+     "Warum half die Taufe dem König?"
+    ],
+    "steps": [
+     "Ordne das Ereignis zeitlich ein.",
+     "Beschreibe, was geschah.",
+     "Prüfe, wer darüber berichtet und warum.",
+     "Erkläre die Folgen für Herrschaft und Kirche."
+    ],
+    "answers": [
+     "Chlodwig",
+     "das Christentum",
+     "Gregor von Tours",
+     "Gallien (Nordfrankreich)",
+     "Er gewann Kirche und römische Bevölkerung als Stütze."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l02": {
+   "de": {
+    "title": "Karl der Große und die Kaiserkrönung 800",
+    "theory": "Karl der Große (König ab 768) erweiterte das Frankenreich durch Kriege, etwa gegen die Sachsen. Am Weihnachtstag 800 krönte ihn Papst Leo III. in Rom zum Kaiser. Karl förderte Bildung und Schrift (karolingische Minuskel) und regierte von wechselnden Pfalzen aus.",
+    "sample": "Einhard, Karls Biograf, schreibt, Karl habe die Kaiserkrönung nicht gewollt.",
+    "worked": "Einhard stellt Karl bescheiden dar. Historiker vermuten, dass Karl nur die Rolle des Papstes bei der Krönung kritisch sah. Die Quelle zeigt ein gewünschtes Bild des Herrschers.",
+    "exercises": [
+     "Beschreibe Karls Eroberungen auf einer Karte.",
+     "Warum krönte der Papst Karl zum Kaiser?",
+     "Was bedeutete die Kaiserkrönung für das Verhältnis zur Kirche?",
+     "Erkläre den Begriff Pfalz.",
+     "Welche Bedeutung hat Karl für Europa heute?"
+    ],
+    "test": [
+     "Wann wurde Karl zum Kaiser gekrönt?",
+     "Wer krönte Karl?",
+     "Gegen welches Volk führte Karl lange Kriege?",
+     "Wie hieß Karls Biograf?",
+     "Was ist eine Pfalz?"
+    ],
+    "steps": [
+     "Ordne die Kaiserkrönung zeitlich ein.",
+     "Nenne die Beteiligten und ihre Interessen.",
+     "Prüfe die Darstellung in der Quelle.",
+     "Bewerte die Bedeutung des Ereignisses."
+    ],
+    "answers": [
+     "am Weihnachtstag 800",
+     "Papst Leo III.",
+     "gegen die Sachsen",
+     "Einhard",
+     "ein Herrschersitz, an dem der König mit Hof Station machte"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l03": {
+   "de": {
+    "title": "Lehnswesen: Herrschaft durch Treue",
+    "theory": "Der König konnte sein großes Reich nicht allein verwalten. Er gab Adligen Land (Lehen) und erhielt dafür Treue und Kriegsdienst. Diese Vasallen gaben Teile weiter an Untervasallen. So entstand eine Lehnspyramide aus gegenseitigen Pflichten.",
+    "sample": "Bei der Belehnung kniet der Vasall und legt seine Hände in die des Herrn.",
+    "worked": "Die Geste zeigt Unterordnung und Schutz zugleich. Der Herr verspricht Schutz und Land, der Vasall Treue und Dienst.",
+    "exercises": [
+     "Zeichne die Lehnspyramide.",
+     "Nenne die Pflichten von Lehnsherr und Vasall.",
+     "Warum brauchte der König Vasallen?",
+     "Was geschah, wenn ein Vasall untreu wurde?",
+     "Erkläre den Begriff Lehen."
+    ],
+    "test": [
+     "Was ist ein Lehen?",
+     "Was schuldete der Vasall dem Herrn?",
+     "Was schuldete der Herr dem Vasallen?",
+     "Wer stand an der Spitze der Lehnspyramide?",
+     "Durften Vasallen Land weitergeben?"
+    ],
+    "steps": [
+     "Nenne die Beteiligten.",
+     "Beschreibe ihre gegenseitigen Pflichten.",
+     "Zeichne die Beziehungen als Pyramide.",
+     "Erkläre, warum das System entstand."
+    ],
+    "answers": [
+     "geliehenes Land gegen Dienst",
+     "Treue und Kriegsdienst",
+     "Schutz und Land",
+     "der König",
+     "Ja, an Untervasallen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l04": {
+   "de": {
+    "title": "Grundherrschaft: Leben der Bauern",
+    "theory": "Rund 90 Prozent der Menschen waren Bauern. Viele waren unfrei und lebten in einer Grundherrschaft: Sie bewirtschafteten Land eines Grundherrn, leisteten Abgaben und Frondienste und standen unter seinem Schutz und Gericht. Die Dreifelderwirtschaft steigerte die Erträge.",
+    "sample": "Ein Abgabenverzeichnis nennt Hühner, Eier, Getreide und drei Tage Arbeit pro Woche.",
+    "worked": "Das Verzeichnis zeigt die Belastung der Bauern. Neben Naturalabgaben mussten sie auf dem Herrenhof arbeiten.",
+    "exercises": [
+     "Beschreibe einen Arbeitstag eines Bauern.",
+     "Erkläre die Dreifelderwirtschaft.",
+     "Was ist der Unterschied zwischen Abgaben und Frondienst?",
+     "Nenne Vorteile der Grundherrschaft für die Bauern.",
+     "Vergleiche das Leben eines Bauern mit dem eines Ritters."
+    ],
+    "test": [
+     "Wie viele Menschen waren etwa Bauern?",
+     "Was ist Frondienst?",
+     "Wem gehörte das Land?",
+     "Was bot der Grundherr den Bauern?",
+     "Welche Anbaumethode steigerte die Erträge?"
+    ],
+    "steps": [
+     "Nenne Grundherr und Bauern.",
+     "Beschreibe Pflichten und Rechte.",
+     "Werte eine Quelle zu den Abgaben aus.",
+     "Beurteile die Lage der Bauern."
+    ],
+    "answers": [
+     "rund 90 Prozent",
+     "unbezahlte Arbeit für den Grundherrn",
+     "dem Grundherrn",
+     "Schutz und Gericht",
+     "die Dreifelderwirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l05": {
+   "de": {
+    "title": "Ritter und Burgen",
+    "theory": "Ritter waren berittene, gepanzerte Krieger, meist Vasallen. Burgen dienten als Wohnsitz, Verwaltungszentrum und Schutz. Ein Knabe wurde Page, dann Knappe und schließlich durch die Schwertleite Ritter. Das höfische Ideal verlangte Tapferkeit, Treue und Schutz der Schwachen.",
+    "sample": "Die Wartburg in Thüringen und die Burg Münzenberg in Hessen.",
+    "worked": "Burgen lagen an erhöhten Stellen, um Land und Wege zu kontrollieren. Ihre Mauern zeigen, dass Schutz und Herrschaft zusammengehörten.",
+    "exercises": [
+     "Beschreibe die Teile einer Burg.",
+     "Erkläre den Weg zum Ritter.",
+     "Was war das ritterliche Ideal?",
+     "War das Leben auf der Burg bequem?",
+     "Suche eine Burg in deiner Nähe."
+    ],
+    "test": [
+     "Was war ein Ritter?",
+     "Wie hieß die Aufnahme in den Ritterstand?",
+     "Welche Stufen durchlief ein junger Adliger?",
+     "Wozu diente eine Burg?",
+     "Welche Tugenden sollte ein Ritter haben?"
+    ],
+    "steps": [
+     "Beschreibe Aufbau und Lage einer Burg.",
+     "Erkläre ihre Funktionen.",
+     "Beschreibe die Ausbildung zum Ritter.",
+     "Vergleiche Ideal und Wirklichkeit."
+    ],
+    "answers": [
+     "ein berittener gepanzerter Krieger",
+     "die Schwertleite",
+     "Page, Knappe, Ritter",
+     "als Wohnsitz, Schutz und Verwaltungszentrum",
+     "Tapferkeit, Treue, Schutz der Schwachen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l06": {
+   "de": {
+    "title": "Otto der Große und das Heilige Römische Reich",
+    "theory": "Aus dem Ostteil des Frankenreichs entstand das ostfränkische und später deutsche Reich. Otto I. besiegte 955 die Ungarn auf dem Lechfeld und wurde 962 in Rom zum Kaiser gekrönt. Seitdem waren Königtum und Kaisertum verbunden; das Reich hieß später Heiliges Römisches Reich (Deutscher Nation) und bestand bis 1806.",
+    "sample": "Otto stützte sich auf Bischöfe und Äbte, die er selbst einsetzte (Reichskirchensystem).",
+    "worked": "Geistliche konnten ihre Ämter nicht vererben. Darum waren sie für den König verlässlichere Helfer als Adlige mit eigenen Dynastien.",
+    "exercises": [
+     "Erkläre, warum Otto Bischöfe als Stützen nutzte.",
+     "Was geschah 955 auf dem Lechfeld?",
+     "Seit wann waren König und Kaiser verbunden?",
+     "Erkläre den Namen Heiliges Römisches Reich.",
+     "Wie lange bestand das Reich?"
+    ],
+    "test": [
+     "Wann wurde Otto I. Kaiser?",
+     "Gegen wen siegte Otto 955?",
+     "Bis wann bestand das Heilige Römische Reich?",
+     "Was ist das Reichskirchensystem?",
+     "Konnten Bischöfe ihre Ämter vererben?"
+    ],
+    "steps": [
+     "Ordne Ottos Herrschaft zeitlich ein.",
+     "Nenne seine wichtigsten Erfolge.",
+     "Erkläre seine Herrschaftsmethode.",
+     "Beschreibe die langfristige Bedeutung."
+    ],
+    "answers": [
+     "962",
+     "gegen die Ungarn",
+     "bis 1806",
+     "die Herrschaft mit Hilfe vom König eingesetzter Geistlicher",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l07": {
+   "de": {
+    "title": "Methode: eine mittelalterliche Urkunde lesen",
+    "theory": "Urkunden halten Rechtsgeschäfte fest, etwa Schenkungen oder Privilegien. Sie folgen einem festen Aufbau: Anrufung Gottes, Name und Titel des Ausstellers, Begründung, Inhalt, Zeugen, Datum, Siegel. Wer sie auswertet, fragt nach Aussteller, Empfänger, Inhalt und Absicht.",
+    "sample": "Eine Königsurkunde verleiht einem Kloster das Marktrecht für einen Ort.",
+    "worked": "Aussteller ist der König, Empfänger das Kloster. Die Urkunde zeigt, wie Herrscher Rechte verliehen und sich die Unterstützung der Kirche sicherten.",
+    "exercises": [
+     "Nenne die Teile einer Urkunde.",
+     "Erkläre, warum Siegel wichtig waren.",
+     "Formuliere Leitfragen zur Auswertung einer Urkunde.",
+     "Warum wurden Urkunden manchmal gefälscht?",
+     "Suche die älteste Urkunde, die deinen Wohnort nennt."
+    ],
+    "test": [
+     "Was halten Urkunden fest?",
+     "Was beglaubigte eine Urkunde?",
+     "Wer ist der Aussteller?",
+     "Wonach fragt man bei der Auswertung?",
+     "Gab es gefälschte Urkunden?"
+    ],
+    "steps": [
+     "Bestimme Aussteller und Empfänger.",
+     "Fasse den Inhalt zusammen.",
+     "Erkläre die Absicht des Ausstellers.",
+     "Ordne die Urkunde in ihre Zeit ein."
+    ],
+    "answers": [
+     "Rechtsgeschäfte wie Schenkungen oder Privilegien",
+     "das Siegel",
+     "derjenige, der das Recht verleiht",
+     "nach Aussteller, Empfänger, Inhalt und Absicht",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l08": {
+   "de": {
+    "title": "Die Goldene Bulle 1356: Kurfürsten wählen den König",
+    "theory": "Im Reich wurde der König gewählt, nicht einfach vererbt. Die Goldene Bulle Kaiser Karls IV. legte 1356 fest, dass sieben Kurfürsten den König wählen: drei geistliche (Mainz, Köln, Trier) und vier weltliche. Wahlort war Frankfurt, Krönungsort Aachen. Die Kurfürsten gewannen dadurch viel Macht.",
+    "sample": "Das Goldene Siegel gab dem Gesetz seinen Namen.",
+    "worked": "Das kostbare Siegel zeigt die Bedeutung des Gesetzes. Es war ein Grundgesetz des Reiches bis 1806.",
+    "exercises": [
+     "Nenne die sieben Kurfürsten.",
+     "Warum war die Wahlmonarchie für die Fürsten vorteilhaft?",
+     "Welche Rolle spielte Frankfurt?",
+     "Vergleiche Wahl- und Erbmonarchie.",
+     "Woher hat die Goldene Bulle ihren Namen?"
+    ],
+    "test": [
+     "Wann wurde die Goldene Bulle erlassen?",
+     "Wie viele Kurfürsten gab es?",
+     "Wo wurde der König gewählt?",
+     "Welcher Kaiser erließ die Goldene Bulle?",
+     "Welche drei Erzbischöfe waren Kurfürsten?"
+    ],
+    "steps": [
+     "Erkläre, wer den König wählte.",
+     "Nenne die Regeln der Goldenen Bulle.",
+     "Zeige die Rolle Frankfurts.",
+     "Beurteile die Folgen für die Macht des Königs."
+    ],
+    "answers": [
+     "1356",
+     "sieben",
+     "in Frankfurt",
+     "Karl IV.",
+     "Mainz, Köln und Trier"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l09": {
+   "de": {
+    "title": "Kirche und Klöster im Mittelalter",
+    "theory": "Die Kirche prägte das ganze Leben: Taufe, Messe, Feste und Begräbnis. Klöster waren Orte des Gebets und der Arbeit („ora et labora“ nach Benedikt). Mönche schrieben Bücher ab, betrieben Schulen, Landwirtschaft und Krankenpflege. Das Kloster Fulda war ein wichtiges Zentrum.",
+    "sample": "Der Klosterplan von St. Gallen (um 820).",
+    "worked": "Der Plan zeigt Kirche, Schule, Krankenhaus, Gärten und Werkstätten. Ein Kloster war eine kleine, selbstversorgende Stadt.",
+    "exercises": [
+     "Erkläre den Grundsatz ora et labora.",
+     "Beschreibe den Tagesablauf eines Mönchs.",
+     "Welche Rolle spielten Klöster für die Bildung?",
+     "Wer gründete das Kloster Fulda?",
+     "Warum traten Menschen ins Kloster ein?"
+    ],
+    "test": [
+     "Was bedeutet ora et labora?",
+     "Wer schrieb die Regel für die Mönche?",
+     "Welches hessische Kloster war bedeutend?",
+     "Wer schrieb Bücher ab?",
+     "Was zeigt der Klosterplan von St. Gallen?"
+    ],
+    "steps": [
+     "Beschreibe die Aufgaben der Klöster.",
+     "Nenne Beispiele aus Hessen.",
+     "Erkläre ihre Bedeutung für Bildung und Wirtschaft.",
+     "Fasse den Einfluss der Kirche zusammen."
+    ],
+    "answers": [
+     "bete und arbeite",
+     "Benedikt von Nursia",
+     "Fulda",
+     "Mönche in Schreibstuben",
+     "ein selbstversorgendes Kloster mit vielen Gebäuden"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l10": {
+   "de": {
+    "title": "Kaiser und Papst: der Investiturstreit",
+    "theory": "Im Investiturstreit ging es darum, wer Bischöfe einsetzen durfte. Papst Gregor VII. bannte König Heinrich IV., der 1077 nach Canossa zog, um die Lösung des Banns zu erreichen. Das Wormser Konkordat 1122 trennte geistliche und weltliche Einsetzung.",
+    "sample": "Heinrich IV. stand nach Berichten drei Tage barfuß im Schnee vor der Burg Canossa.",
+    "worked": "Die Szene zeigt die Demütigung des Königs, aber auch seine Klugheit: Mit der Buße erzwang er die Lösung des Banns und rettete seine Herrschaft.",
+    "exercises": [
+     "Erkläre den Begriff Investitur.",
+     "Warum war die Einsetzung von Bischöfen so wichtig?",
+     "Beurteile, ob Canossa eine Niederlage für Heinrich war.",
+     "Was regelte das Wormser Konkordat?",
+     "Was bedeutet heute „nach Canossa gehen“?"
+    ],
+    "test": [
+     "Worum ging es im Investiturstreit?",
+     "Welcher Papst bannte Heinrich IV.?",
+     "Wann war der Gang nach Canossa?",
+     "Wann wurde das Wormser Konkordat geschlossen?",
+     "Was ist ein Bann?"
+    ],
+    "steps": [
+     "Nenne Streitparteien und Streitfrage.",
+     "Ordne die Ereignisse zeitlich ein.",
+     "Bewerte das Ergebnis für beide Seiten.",
+     "Erkläre die langfristigen Folgen."
+    ],
+    "answers": [
+     "um die Einsetzung von Bischöfen",
+     "Gregor VII.",
+     "1077",
+     "1122",
+     "der Ausschluss aus der Kirche"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l11": {
+   "de": {
+    "title": "Kreuzzüge und Begegnung mit dem Islam",
+    "theory": "1095 rief Papst Urban II. zur Befreiung Jerusalems auf. Kreuzfahrer eroberten 1099 Jerusalem mit großer Gewalt. Es folgten weitere Kreuzzüge. Neben Krieg gab es Austausch: Europäer lernten Zahlen, Medizin, Gewürze und Wissen aus der islamischen Welt kennen. Auch Juden in Europa wurden Opfer von Pogromen.",
+    "sample": "Ein arabischer Chronist beschreibt die Kreuzfahrer als tapfer, aber ungebildet in der Medizin.",
+    "worked": "Die Quelle zeigt die Sicht der anderen Seite. Sie macht deutlich, dass die islamische Welt in Wissenschaft und Medizin damals weiter entwickelt war.",
+    "exercises": [
+     "Nenne Gründe, warum Menschen auf Kreuzzug gingen.",
+     "Beschreibe die Eroberung Jerusalems 1099.",
+     "Welche Dinge übernahmen Europäer aus dem Orient?",
+     "Warum muss man Quellen beider Seiten lesen?",
+     "Was geschah mit jüdischen Gemeinden am Rhein 1096?"
+    ],
+    "test": [
+     "Wer rief 1095 zum Kreuzzug auf?",
+     "Wann wurde Jerusalem erobert?",
+     "Welche Zahlen übernahm Europa?",
+     "Gab es nur Krieg zwischen Christen und Muslimen?",
+     "Welche Gruppe wurde in Europa verfolgt?"
+    ],
+    "steps": [
+     "Nenne Aufruf und Motive.",
+     "Beschreibe Verlauf und Gewalt.",
+     "Zeige Formen des Austauschs.",
+     "Vergleiche Sichtweisen beider Seiten."
+    ],
+    "answers": [
+     "Papst Urban II.",
+     "1099",
+     "die arabischen Zahlen",
+     "Nein, es gab auch Austausch",
+     "die jüdischen Gemeinden"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l12": {
+   "de": {
+    "title": "Juden im mittelalterlichen Reich",
+    "theory": "Jüdische Gemeinden bestanden seit der Römerzeit am Rhein, etwa in Mainz, Worms und Speyer (SchUM-Städte, heute Welterbe). Juden waren Händler, Ärzte und Gelehrte, standen unter dem Schutz des Königs, wurden aber ausgegrenzt, mussten Sonderabgaben zahlen und erlitten Verfolgungen, etwa während der Pest 1348/49.",
+    "sample": "Die Synagoge und das Ritualbad (Mikwe) in Worms.",
+    "worked": "Die Bauten zeigen ein reiches jüdisches Gemeindeleben. Sie sind zugleich Erinnerungsorte an Verfolgung und Vertreibung.",
+    "exercises": [
+     "Was bedeutet SchUM?",
+     "Welche Berufe übten Juden aus?",
+     "Warum wurden Juden während der Pest verfolgt?",
+     "Was ist eine Mikwe?",
+     "Wie erinnern wir heute an jüdisches Leben im Mittelalter?"
+    ],
+    "test": [
+     "Welche Städte bilden SchUM?",
+     "Wer schützte die Juden im Reich?",
+     "Wann wütete die Pest in Europa?",
+     "Was ist eine Synagoge?",
+     "Mussten Juden Sonderabgaben zahlen?"
+    ],
+    "steps": [
+     "Nenne Orte jüdischen Lebens.",
+     "Beschreibe Alltag und Rechte.",
+     "Erkläre Ursachen der Verfolgung.",
+     "Zeige heutige Erinnerungsorte."
+    ],
+    "answers": [
+     "Speyer, Worms und Mainz",
+     "der König",
+     "1348/49",
+     "das Gebets- und Versammlungshaus der jüdischen Gemeinde",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l13": {
+   "de": {
+    "title": "Frauen im Mittelalter",
+    "theory": "Das Leben von Frauen hing vom Stand ab. Bäuerinnen arbeiteten auf Feld und Hof, Bürgerinnen führten Haushalt und oft das Geschäft mit, adlige Frauen verwalteten Güter. Rechtlich standen Frauen meist unter der Vormundschaft eines Mannes. Klöster boten Bildung: Hildegard von Bingen schrieb über Glauben, Natur und Heilkunde.",
+    "sample": "Hildegard von Bingen (1098–1179) korrespondierte mit Päpsten und Kaisern.",
+    "worked": "Hildegard zeigt, dass gebildete Frauen im Kloster großen Einfluss haben konnten. Sie war aber eine Ausnahme.",
+    "exercises": [
+     "Vergleiche das Leben einer Bäuerin und einer Adligen.",
+     "Wer war Hildegard von Bingen?",
+     "Welche Rechte hatten Frauen?",
+     "Welche Berufe übten Frauen in Städten aus?",
+     "Warum wissen wir über Frauen weniger aus Quellen?"
+    ],
+    "test": [
+     "Wovon hing das Leben einer Frau ab?",
+     "Unter wessen Vormundschaft standen Frauen meist?",
+     "Wo konnten Frauen Bildung erhalten?",
+     "Worüber schrieb Hildegard von Bingen?",
+     "War Hildegard eine typische Frau ihrer Zeit?"
+    ],
+    "steps": [
+     "Unterscheide die Stände.",
+     "Beschreibe Arbeit und Rechte.",
+     "Nenne Beispiele bekannter Frauen.",
+     "Beurteile die Quellenlage."
+    ],
+    "answers": [
+     "vom Stand",
+     "eines Mannes",
+     "im Kloster",
+     "über Glauben, Natur und Heilkunde",
+     "Nein, eine Ausnahme"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l14": {
+   "de": {
+    "title": "Stadtgründungen und Stadtrecht",
+    "theory": "Ab dem 12. Jahrhundert entstanden viele Städte, oft an Burgen, Klöstern, Flussübergängen oder Handelswegen. Stadtherren verliehen Stadtrecht mit Markt-, Münz- und Befestigungsrecht. „Stadtluft macht frei“: Wer ein Jahr und einen Tag in der Stadt lebte, wurde frei.",
+    "sample": "Frankfurt am Main: Furt der Franken, Pfalz, Messestadt und Ort der Königswahl.",
+    "worked": "Frankfurts Lage an einer Furt und einem Handelsweg förderte Markt und Messe. Seit der Goldenen Bulle 1356 wurde dort der König gewählt.",
+    "exercises": [
+     "Nenne Gründe für die Entstehung von Städten.",
+     "Erkläre den Satz „Stadtluft macht frei“.",
+     "Welche Rechte gehörten zum Stadtrecht?",
+     "Beschreibe die Lage Frankfurts.",
+     "Suche die Gründungsgeschichte deiner Stadt."
+    ],
+    "test": [
+     "Wo entstanden Städte häufig?",
+     "Was bedeutet „Stadtluft macht frei“?",
+     "Welches Recht erlaubte einen Markt?",
+     "Wo wurde ab 1356 der König gewählt?",
+     "Wer verlieh das Stadtrecht?"
+    ],
+    "steps": [
+     "Betrachte die Lage auf der Karte.",
+     "Nenne die Rechte der Stadt.",
+     "Erkläre die Folgen für die Bewohner.",
+     "Vergleiche Stadt und Dorf."
+    ],
+    "answers": [
+     "an Burgen, Klöstern, Furten und Handelswegen",
+     "Nach einem Jahr und einem Tag in der Stadt wurde man frei.",
+     "das Marktrecht",
+     "in Frankfurt am Main",
+     "der Stadtherr"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l15": {
+   "de": {
+    "title": "Bürger, Zünfte und Stadtgesellschaft",
+    "theory": "In der Stadt lebten Patrizier (reiche Kaufleute), Handwerker in Zünften, Gesellen, Mägde, Arme und Randgruppen. Zünfte regelten Preise, Qualität und Ausbildung und sorgten für ihre Mitglieder. Später kämpften Zünfte um Sitze im Stadtrat.",
+    "sample": "Eine Zunftordnung legt fest, wie viele Gesellen ein Meister haben darf.",
+    "worked": "Die Regel sollte verhindern, dass ein Meister zu groß wird und andere verdrängt. Zünfte schützten so ihre Mitglieder, verhinderten aber auch Wettbewerb.",
+    "exercises": [
+     "Zeichne eine Pyramide der Stadtgesellschaft.",
+     "Erkläre die Aufgaben einer Zunft.",
+     "Beschreibe den Weg vom Lehrling zum Meister.",
+     "Warum kämpften Zünfte um Ratssitze?",
+     "Bewerte Vor- und Nachteile der Zünfte."
+    ],
+    "test": [
+     "Was ist eine Zunft?",
+     "Wer waren die Patrizier?",
+     "Welche Stufen gab es im Handwerk?",
+     "Was regelten Zünfte?",
+     "Wer regierte die Stadt zuerst?"
+    ],
+    "steps": [
+     "Nenne die Gruppen der Stadtgesellschaft.",
+     "Beschreibe ihre Stellung.",
+     "Erkläre die Rolle der Zünfte.",
+     "Bewerte die Ordnung."
+    ],
+    "answers": [
+     "ein Zusammenschluss der Handwerker eines Berufs",
+     "reiche Kaufmannsfamilien",
+     "Lehrling, Geselle, Meister",
+     "Preise, Qualität und Ausbildung",
+     "die Patrizier im Rat"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l16": {
+   "de": {
+    "title": "Handel und Hanse",
+    "theory": "Die Hanse war ein Bund von Kaufleuten und Städten im Nord- und Ostseeraum (Lübeck, Hamburg, Köln). Sie handelte mit Pelzen, Getreide, Fisch, Salz und Tuch. Mit der Kogge transportierte sie große Mengen. Im Süden waren Messen wie in Frankfurt und Handelshäuser wie die Fugger wichtig.",
+    "sample": "Das Holstentor in Lübeck mit der Inschrift „Eintracht innen, Friede draußen“.",
+    "worked": "Die Inschrift zeigt das Ziel der Hanse: Zusammenhalt der Städte und sicherer Handel. Das prächtige Tor zeigt Reichtum und Stolz.",
+    "exercises": [
+     "Zeichne die wichtigsten Hansestädte auf einer Karte.",
+     "Nenne Waren der Hanse.",
+     "Was war eine Kogge?",
+     "Warum verbündeten sich Städte?",
+     "Vergleiche Hanse und heutige EU."
+    ],
+    "test": [
+     "Was war die Hanse?",
+     "Welche Stadt war Hauptort der Hanse?",
+     "Welches Schiff nutzten die Hansekaufleute?",
+     "In welchen Meeren handelte die Hanse?",
+     "Welche Familie war ein großes Handelshaus im Süden?"
+    ],
+    "steps": [
+     "Verorte die Handelswege auf der Karte.",
+     "Nenne Waren und Partner.",
+     "Erkläre Vorteile des Bundes.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "ein Bund von Kaufleuten und Städten",
+     "Lübeck",
+     "die Kogge",
+     "in Nord- und Ostsee",
+     "die Fugger"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l17": {
+   "de": {
+    "title": "Die Pest 1347–1351",
+    "theory": "Ab 1347 verbreitete sich die Pest von Asien über Handelswege nach Europa. Etwa ein Drittel der Bevölkerung starb. Menschen suchten Erklärungen: Gottes Strafe, schlechte Luft oder angebliche Brunnenvergiftung durch Juden, was zu Pogromen führte. Danach stiegen Löhne, viele Dörfer wurden verlassen.",
+    "sample": "Geißlerzüge zogen durch Städte und schlugen sich zur Buße.",
+    "worked": "Die Geißler zeigen, wie Menschen die Pest als Strafe Gottes deuteten. Ihre Züge verbreiteten Angst und manchmal auch die Krankheit.",
+    "exercises": [
+     "Beschreibe den Weg der Pest nach Europa.",
+     "Welche Erklärungen hatten die Menschen?",
+     "Warum kam es zu Pogromen?",
+     "Nenne Folgen für Wirtschaft und Gesellschaft.",
+     "Vergleiche mit einer heutigen Epidemie."
+    ],
+    "test": [
+     "Wann erreichte die Pest Europa?",
+     "Wie viele Menschen starben etwa?",
+     "Welche Gruppe wurde fälschlich beschuldigt?",
+     "Wer waren die Geißler?",
+     "Was geschah nach der Pest mit den Löhnen?"
+    ],
+    "steps": [
+     "Beschreibe Verlauf und Ausmaß.",
+     "Nenne die Erklärungen der Zeitgenossen.",
+     "Erkläre die Verfolgungen.",
+     "Fasse die langfristigen Folgen zusammen."
+    ],
+    "answers": [
+     "1347",
+     "etwa ein Drittel der Bevölkerung",
+     "die Juden",
+     "Büßer, die sich öffentlich geißelten",
+     "Sie stiegen."
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l18": {
+   "de": {
+    "title": "Alltag in der Stadt",
+    "theory": "Mittelalterliche Städte waren eng: Fachwerkhäuser, enge Gassen, Marktplatz, Kirche und Rathaus. Es gab kaum Kanalisation; Abfälle landeten auf der Straße, Brände waren häufig. Brunnen versorgten mit Wasser. Feste, Märkte und Prozessionen unterbrachen den Alltag.",
+    "sample": "Eine Ratsverordnung verbietet, Schweine frei auf der Straße laufen zu lassen.",
+    "worked": "Die Verordnung zeigt, dass Tiere in der Stadt lebten und Schmutz ein Problem war. Der Rat versuchte, Ordnung und Sauberkeit durchzusetzen.",
+    "exercises": [
+     "Beschreibe einen Gang über den mittelalterlichen Markt.",
+     "Welche Gefahren gab es in der Stadt?",
+     "Warum waren Brände so gefährlich?",
+     "Was regelten Ratsverordnungen?",
+     "Vergleiche eine mittelalterliche Stadt mit deiner Stadt heute."
+    ],
+    "test": [
+     "Woraus bestanden viele Häuser?",
+     "Gab es eine Kanalisation?",
+     "Woher kam das Wasser?",
+     "Was stand meist im Zentrum der Stadt?",
+     "Wer erließ Verordnungen?"
+    ],
+    "steps": [
+     "Beschreibe die Bebauung.",
+     "Nenne die Probleme des Zusammenlebens.",
+     "Werte eine Verordnung aus.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "aus Fachwerk",
+     "kaum",
+     "aus Brunnen",
+     "Marktplatz, Kirche und Rathaus",
+     "der Rat der Stadt"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l19": {
+   "de": {
+    "title": "Renaissance und Humanismus",
+    "theory": "Ab dem 14. Jahrhundert entdeckten Gelehrte in Italien die Antike neu (Renaissance = Wiedergeburt). Der Mensch rückte in den Mittelpunkt (Humanismus). Künstler wie Leonardo da Vinci und Michelangelo beobachteten Natur und Körper genau. Gutenberg erfand um 1450 in Mainz den Buchdruck mit beweglichen Lettern.",
+    "sample": "Leonardos Zeichnung des vitruvianischen Menschen.",
+    "worked": "Die Zeichnung verbindet Kunst und Mathematik und zeigt den Menschen als Maß der Dinge. Sie steht für das neue Menschenbild.",
+    "exercises": [
+     "Erkläre die Begriffe Renaissance und Humanismus.",
+     "Warum war der Buchdruck eine Medienrevolution?",
+     "Nenne zwei Künstler der Renaissance.",
+     "Vergleiche mittelalterliche und Renaissance-Bilder.",
+     "Besuche gedanklich das Gutenberg-Museum in Mainz."
+    ],
+    "test": [
+     "Was bedeutet Renaissance?",
+     "Wer erfand den Buchdruck mit beweglichen Lettern?",
+     "In welcher Stadt geschah das?",
+     "Was steht im Mittelpunkt des Humanismus?",
+     "Nenne einen Künstler der Renaissance."
+    ],
+    "steps": [
+     "Erkläre die Begriffe.",
+     "Nenne Personen und Werke.",
+     "Beschreibe das neue Menschenbild.",
+     "Zeige die Folgen des Buchdrucks."
+    ],
+    "answers": [
+     "Wiedergeburt (der Antike)",
+     "Johannes Gutenberg",
+     "Mainz",
+     "der Mensch",
+     "Leonardo da Vinci oder Michelangelo"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l20": {
+   "de": {
+    "title": "Entdeckungen und Eroberungen",
+    "theory": "Europäer suchten Seewege nach Indien. 1492 erreichte Kolumbus Amerika, 1498 Vasco da Gama Indien. Spanier eroberten die Reiche der Azteken und Inka. Für die einheimische Bevölkerung bedeutete das Krieg, Krankheit, Zwangsarbeit und Millionen Tote. Später wurden Afrikaner versklavt und nach Amerika verschleppt.",
+    "sample": "Bartolomé de Las Casas klagte die Behandlung der Indigenen an.",
+    "worked": "Las Casas war Augenzeuge und Mönch. Seine Anklage zeigt, dass es schon damals Kritik an der Gewalt der Eroberer gab.",
+    "exercises": [
+     "Nenne Gründe für die Entdeckungsfahrten.",
+     "Welche technischen Neuerungen ermöglichten sie?",
+     "Beschreibe die Folgen für die Azteken.",
+     "Erkläre den Dreieckshandel.",
+     "Warum sprechen wir heute von Eroberung statt Entdeckung?"
+    ],
+    "test": [
+     "Wann erreichte Kolumbus Amerika?",
+     "Wer fand den Seeweg nach Indien?",
+     "Welches Reich eroberte Cortés?",
+     "Wer kritisierte die Gewalt gegen Indigene?",
+     "Welche Ursache tötete viele Indigene?"
+    ],
+    "steps": [
+     "Nenne Motive und Voraussetzungen.",
+     "Beschreibe die Fahrten.",
+     "Schildere die Folgen aus beiden Perspektiven.",
+     "Beurteile die Ereignisse."
+    ],
+    "answers": [
+     "1492",
+     "Vasco da Gama",
+     "das Aztekenreich",
+     "Bartolomé de Las Casas",
+     "eingeschleppte Krankheiten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l21": {
+   "de": {
+    "title": "Die Reformation",
+    "theory": "Martin Luther kritisierte 1517 mit 95 Thesen den Ablasshandel. Er lehrte, dass der Mensch allein durch Glauben und Gnade gerettet wird und die Bibel die Grundlage ist. Auf dem Reichstag zu Worms 1521 widerrief er nicht. Er übersetzte die Bibel ins Deutsche. Die Kirche spaltete sich in katholisch und evangelisch.",
+    "sample": "Luther soll in Worms gesagt haben: „Hier stehe ich, ich kann nicht anders.“",
+    "worked": "Der Satz ist wohl später zugespitzt worden. Er steht für Luthers Gewissensentscheidung gegen Kaiser und Papst.",
+    "exercises": [
+     "Was war der Ablass?",
+     "Fasse Luthers Kritik zusammen.",
+     "Warum half der Buchdruck der Reformation?",
+     "Was geschah auf dem Reichstag zu Worms?",
+     "Welche Rolle spielte Landgraf Philipp von Hessen?"
+    ],
+    "test": [
+     "Wann veröffentlichte Luther seine Thesen?",
+     "Wogegen richteten sie sich?",
+     "In welche Sprache übersetzte Luther die Bibel?",
+     "Wo stand Luther 1521 vor dem Kaiser?",
+     "In welche Konfessionen spaltete sich die Kirche?"
+    ],
+    "steps": [
+     "Nenne die Missstände der Kirche.",
+     "Beschreibe Luthers Lehre.",
+     "Ordne die Ereignisse zeitlich ein.",
+     "Erkläre die Folgen für Kirche und Reich."
+    ],
+    "answers": [
+     "1517",
+     "gegen den Ablasshandel",
+     "ins Deutsche",
+     "in Worms",
+     "katholisch und evangelisch"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l22": {
+   "de": {
+    "title": "Bauernkrieg und Augsburger Religionsfrieden",
+    "theory": "1524/25 erhoben sich Bauern in Süd- und Mitteldeutschland. In den Zwölf Artikeln forderten sie u. a. die Aufhebung der Leibeigenschaft. Die Fürsten schlugen den Aufstand blutig nieder. Der Augsburger Religionsfriede 1555 bestimmte: Der Landesherr legt die Konfession fest („wessen Land, dessen Religion“).",
+    "sample": "Der erste der Zwölf Artikel fordert, dass jede Gemeinde ihren Pfarrer selbst wählen darf.",
+    "worked": "Die Bauern begründeten ihre Forderungen mit der Bibel. Sie verbanden religiöse und soziale Anliegen.",
+    "exercises": [
+     "Nenne drei Forderungen der Zwölf Artikel.",
+     "Wie stand Luther zum Bauernkrieg?",
+     "Erkläre den Grundsatz „wessen Land, dessen Religion“.",
+     "Wer durfte 1555 die Religion wählen?",
+     "Beurteile den Augsburger Religionsfrieden."
+    ],
+    "test": [
+     "Wann war der Bauernkrieg?",
+     "Wie hießen die Forderungen der Bauern?",
+     "Wie endete der Aufstand?",
+     "Wann wurde der Augsburger Religionsfriede geschlossen?",
+     "Wer bestimmte danach die Konfession?"
+    ],
+    "steps": [
+     "Nenne Ursachen und Forderungen.",
+     "Beschreibe den Verlauf.",
+     "Erkläre die Regelung von 1555.",
+     "Beurteile, wem sie nützte."
+    ],
+    "answers": [
+     "1524/25",
+     "die Zwölf Artikel",
+     "Er wurde blutig niedergeschlagen.",
+     "1555",
+     "der Landesherr"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l23": {
+   "de": {
+    "title": "Der Dreißigjährige Krieg",
+    "theory": "Der Krieg begann 1618 mit dem Prager Fenstersturz als Konflikt zwischen Konfessionen und wurde ein europäischer Machtkampf. Söldnerheere plünderten, Seuchen und Hunger folgten; manche Regionen verloren die Hälfte ihrer Bevölkerung. Der Westfälische Friede 1648 brachte Gleichberechtigung der Konfessionen und stärkte die Landesherren.",
+    "sample": "Ein Kupferstich zeigt Soldaten, die ein Dorf plündern.",
+    "worked": "Das Bild zeigt Gewalt gegen Zivilisten. Es macht deutlich, dass der Krieg besonders die Landbevölkerung traf.",
+    "exercises": [
+     "Was geschah beim Prager Fenstersturz?",
+     "Warum wurde aus einem Glaubenskrieg ein Machtkampf?",
+     "Beschreibe das Leben der Bevölkerung im Krieg.",
+     "Was regelte der Westfälische Friede?",
+     "Warum gilt 1648 als Beginn einer europäischen Friedensordnung?"
+    ],
+    "test": [
+     "Wann begann der Dreißigjährige Krieg?",
+     "Wann endete er?",
+     "Wie hieß der Friedensschluss?",
+     "Wer litt besonders unter dem Krieg?",
+     "Welches Ereignis löste den Krieg aus?"
+    ],
+    "steps": [
+     "Nenne Anlass und Ursachen.",
+     "Beschreibe Verlauf und Folgen für die Menschen.",
+     "Erkläre die Friedensregelungen.",
+     "Beurteile die Bedeutung für Europa."
+    ],
+    "answers": [
+     "1618",
+     "1648",
+     "Westfälischer Friede",
+     "die Zivilbevölkerung auf dem Land",
+     "der Prager Fenstersturz"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l24": {
+   "de": {
+    "title": "Katholische Reform und Hexenverfolgung",
+    "theory": "Die katholische Kirche reagierte auf die Reformation mit dem Konzil von Trient (1545–1563) und dem Jesuitenorden, der Schulen gründete. In der Frühen Neuzeit kam es zu Hexenverfolgungen: Zehntausende Menschen, meist Frauen, wurden nach Folter hingerichtet. Krisen, Ängste und Neid spielten dabei eine Rolle.",
+    "sample": "Friedrich Spee kritisierte 1631 die Hexenprozesse: Unter Folter gestehe jeder.",
+    "worked": "Spee war Jesuit und Beichtvater Verurteilter. Seine Kritik zeigt, dass schon Zeitgenossen die Folter als ungerecht erkannten.",
+    "exercises": [
+     "Was beschloss das Konzil von Trient?",
+     "Welche Rolle spielten die Jesuiten?",
+     "Nenne Ursachen der Hexenverfolgung.",
+     "Warum war die Folter so verhängnisvoll?",
+     "Wie erinnern Städte heute an Opfer der Hexenprozesse?"
+    ],
+    "test": [
+     "Wann tagte das Konzil von Trient?",
+     "Welcher Orden gründete viele Schulen?",
+     "Wer wurde meist der Hexerei beschuldigt?",
+     "Wer kritisierte die Hexenprozesse 1631?",
+     "Waren Hexenverfolgungen typisch für das frühe Mittelalter?"
+    ],
+    "steps": [
+     "Beschreibe die Reaktion der katholischen Kirche.",
+     "Erkläre den Ablauf eines Hexenprozesses.",
+     "Nenne Ursachen und Kritiker.",
+     "Beurteile das Geschehen."
+    ],
+    "answers": [
+     "1545–1563",
+     "die Jesuiten",
+     "meist Frauen",
+     "Friedrich Spee",
+     "Nein, sie gehören vor allem in die Frühe Neuzeit"
+    ]
+   }
+  }
+ }
+}

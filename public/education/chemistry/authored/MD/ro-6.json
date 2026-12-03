@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "6",
+ "version": "3f9e0e5c5bad177e2520fdf836fd6288421ccb4f8b2f38175fff29a7f2138d5a",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Chimie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Chimie · clasa VI (gimnaziu)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Structura materiei",
+   "keys": [
+    "eu-year-md-lower-6-l01",
+    "eu-year-md-lower-6-l02",
+    "eu-year-md-lower-6-l03",
+    "eu-year-md-lower-6-l04",
+    "eu-year-md-lower-6-l05",
+    "eu-year-md-lower-6-l06",
+    "eu-year-md-lower-6-l07",
+    "eu-year-md-lower-6-l08"
+   ]
+  },
+  {
+   "title": "Legături și compoziții",
+   "keys": [
+    "eu-year-md-lower-6-l09",
+    "eu-year-md-lower-6-l10",
+    "eu-year-md-lower-6-l11",
+    "eu-year-md-lower-6-l12",
+    "eu-year-md-lower-6-l13",
+    "eu-year-md-lower-6-l14",
+    "eu-year-md-lower-6-l15",
+    "eu-year-md-lower-6-l16"
+   ]
+  },
+  {
+   "title": "Reacții și soluții",
+   "keys": [
+    "eu-year-md-lower-6-l17",
+    "eu-year-md-lower-6-l18",
+    "eu-year-md-lower-6-l19",
+    "eu-year-md-lower-6-l20",
+    "eu-year-md-lower-6-l21",
+    "eu-year-md-lower-6-l22",
+    "eu-year-md-lower-6-l23",
+    "eu-year-md-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-6-l01": {
+   "ro": {
+    "title": "Atomi și componente",
+    "theory": "Disciplina Chimie studiază atomi și componente cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de atomi și componente, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de atomi și componente în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de atomi și componente în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Atomi și componente și rolul său în disciplina. (Atomi și componente)",
+     "Ce sunt proprietățile principale ale Atomi și componente care trebuie reținute? (Atomi și componente)",
+     "Citește un exemplu concret de Atomi și componente în studiul disciplinei. (Atomi și componente)",
+     "De ce Atomi și componente este important? Răspunde într-o frază clară. (Atomi și componente)",
+     "Indică cu termenii cheie cu care se poate descrie Atomi și componente și noțiunea sa. (Atomi și componente)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Atomi și componente în limba disciplinei? (Atomi și componente)",
+     "Care dintre frazele date definiește corect Atomi și componente? (Atomi și componente)",
+     "Cum se aplică Atomi și componente într-un exemplu concret de studiu? (Atomi și componente)",
+     "Care este pasul esențial lucrând cu Atomi și componente? (Atomi și componente)",
+     "Povestește în două fraze motivele pentru care Atomi și componente are un rol central. (Atomi și componente)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Atomi și componente și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Atomi și componente la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Atomi și componente.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Atomi și componente și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Atomi și componente",
+     "proprietatea Atomi și componente",
+     "exemplu Atomi și componente",
+     "importanța Atomi și componente",
+     "verificarea Atomi și componente"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l02": {
+   "ro": {
+    "title": "Electroni și configurația",
+    "theory": "Disciplina Chimie studiază electroni și configurația cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de electroni și configurația, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de electroni și configurația în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de electroni și configurația în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Electroni și configurația și rolul său în disciplina. (Electroni și configurația)",
+     "Ce sunt proprietățile principale ale Electroni și configurația care trebuie reținute? (Electroni și configurația)",
+     "Citește un exemplu concret de Electroni și configurația în studiul disciplinei. (Electroni și configurația)",
+     "De ce Electroni și configurația este important? Răspunde într-o frază clară. (Electroni și configurația)",
+     "Indică cu termenii cheie cu care se poate descrie Electroni și configurația și noțiunea sa. (Electroni și configurația)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Electroni și configurația în limba disciplinei? (Electroni și configurația)",
+     "Care dintre frazele date definiește corect Electroni și configurația? (Electroni și configurația)",
+     "Cum se aplică Electroni și configurația într-un exemplu concret de studiu? (Electroni și configurația)",
+     "Care este pasul esențial lucrând cu Electroni și configurația? (Electroni și configurația)",
+     "Povestește în două fraze motivele pentru care Electroni și configurația are un rol central. (Electroni și configurația)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Electroni și configurația și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Electroni și configurația la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Electroni și configurația.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Electroni și configurația și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Electroni și configurația",
+     "proprietatea Electroni și configurația",
+     "exemplu Electroni și configurația",
+     "importanța Electroni și configurația",
+     "verificarea Electroni și configurația"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l03": {
+   "ro": {
+    "title": "Tabela periodică",
+    "theory": "Disciplina Chimie studiază tabela periodică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de tabela periodică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de tabela periodică în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de tabela periodică în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Tabela periodică și rolul său în disciplina. (Tabela periodică)",
+     "Ce sunt proprietățile principale ale Tabela periodică care trebuie reținute? (Tabela periodică)",
+     "Citește un exemplu concret de Tabela periodică în studiul disciplinei. (Tabela periodică)",
+     "De ce Tabela periodică este important? Răspunde într-o frază clară. (Tabela periodică)",
+     "Indică cu termenii cheie cu care se poate descrie Tabela periodică și noțiunea sa. (Tabela periodică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Tabela periodică în limba disciplinei? (Tabela periodică)",
+     "Care dintre frazele date definiește corect Tabela periodică? (Tabela periodică)",
+     "Cum se aplică Tabela periodică într-un exemplu concret de studiu? (Tabela periodică)",
+     "Care este pasul esențial lucrând cu Tabela periodică? (Tabela periodică)",
+     "Povestește în două fraze motivele pentru care Tabela periodică are un rol central. (Tabela periodică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Tabela periodică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Tabela periodică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Tabela periodică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Tabela periodică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Tabela periodică",
+     "proprietatea Tabela periodică",
+     "exemplu Tabela periodică",
+     "importanța Tabela periodică",
+     "verificarea Tabela periodică"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l04": {
+   "ro": {
+    "title": "Perioadele și proprietăți",
+    "theory": "Disciplina Chimie studiază perioadele și proprietăți cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de perioadele și proprietăți, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de perioadele și proprietăți în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de perioadele și proprietăți în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Perioadele și proprietăți și rolul său în disciplina. (Perioadele și proprietăți)",
+     "Ce sunt proprietățile principale ale Perioadele și proprietăți care trebuie reținute? (Perioadele și proprietăți)",
+     "Citește un exemplu concret de Perioadele și proprietăți în studiul disciplinei. (Perioadele și proprietăți)",
+     "De ce Perioadele și proprietăți este important? Răspunde într-o frază clară. (Perioadele și proprietăți)",
+     "Indică cu termenii cheie cu care se poate descrie Perioadele și proprietăți și noțiunea sa. (Perioadele și proprietăți)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Perioadele și proprietăți în limba disciplinei? (Perioadele și proprietăți)",
+     "Care dintre frazele date definiește corect Perioadele și proprietăți? (Perioadele și proprietăți)",
+     "Cum se aplică Perioadele și proprietăți într-un exemplu concret de studiu? (Perioadele și proprietăți)",
+     "Care este pasul esențial lucrând cu Perioadele și proprietăți? (Perioadele și proprietăți)",
+     "Povestește în două fraze motivele pentru care Perioadele și proprietăți are un rol central. (Perioadele și proprietăți)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Perioadele și proprietăți și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Perioadele și proprietăți la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Perioadele și proprietăți.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Perioadele și proprietăți și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Perioadele și proprietăți",
+     "proprietatea Perioadele și proprietăți",
+     "exemplu Perioadele și proprietăți",
+     "importanța Perioadele și proprietăți",
+     "verificarea Perioadele și proprietăți"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l05": {
+   "ro": {
+    "title": "Electronegativitate",
+    "theory": "Disciplina Chimie studiază electronegativitate cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de electronegativitate, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de electronegativitate în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de electronegativitate în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Electronegativitate și rolul său în disciplina. (Electronegativitate)",
+     "Ce sunt proprietățile principale ale Electronegativitate care trebuie reținute? (Electronegativitate)",
+     "Citește un exemplu concret de Electronegativitate în studiul disciplinei. (Electronegativitate)",
+     "De ce Electronegativitate este important? Răspunde într-o frază clară. (Electronegativitate)",
+     "Indică cu termenii cheie cu care se poate descrie Electronegativitate și noțiunea sa. (Electronegativitate)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Electronegativitate în limba disciplinei? (Electronegativitate)",
+     "Care dintre frazele date definiește corect Electronegativitate? (Electronegativitate)",
+     "Cum se aplică Electronegativitate într-un exemplu concret de studiu? (Electronegativitate)",
+     "Care este pasul esențial lucrând cu Electronegativitate? (Electronegativitate)",
+     "Povestește în două fraze motivele pentru care Electronegativitate are un rol central. (Electronegativitate)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Electronegativitate și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Electronegativitate la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Electronegativitate.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Electronegativitate și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Electronegativitate",
+     "proprietatea Electronegativitate",
+     "exemplu Electronegativitate",
+     "importanța Electronegativitate",
+     "verificarea Electronegativitate"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l06": {
+   "ro": {
+    "title": "Ioni și forme",
+    "theory": "Disciplina Chimie studiază ioni și forme cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ioni și forme, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ioni și forme în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ioni și forme în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Ioni și forme și rolul său în disciplina. (Ioni și forme)",
+     "Ce sunt proprietățile principale ale Ioni și forme care trebuie reținute? (Ioni și forme)",
+     "Citește un exemplu concret de Ioni și forme în studiul disciplinei. (Ioni și forme)",
+     "De ce Ioni și forme este important? Răspunde într-o frază clară. (Ioni și forme)",
+     "Indică cu termenii cheie cu care se poate descrie Ioni și forme și noțiunea sa. (Ioni și forme)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Ioni și forme în limba disciplinei? (Ioni și forme)",
+     "Care dintre frazele date definiește corect Ioni și forme? (Ioni și forme)",
+     "Cum se aplică Ioni și forme într-un exemplu concret de studiu? (Ioni și forme)",
+     "Care este pasul esențial lucrând cu Ioni și forme? (Ioni și forme)",
+     "Povestește în două fraze motivele pentru care Ioni și forme are un rol central. (Ioni și forme)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Ioni și forme și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Ioni și forme la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Ioni și forme.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Ioni și forme și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Ioni și forme",
+     "proprietatea Ioni și forme",
+     "exemplu Ioni și forme",
+     "importanța Ioni și forme",
+     "verificarea Ioni și forme"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l07": {
+   "ro": {
+    "title": "Izotopii și masa",
+    "theory": "Disciplina Chimie studiază izotopii și masa cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de izotopii și masa, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de izotopii și masa în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de izotopii și masa în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Izotopii și masa și rolul său în disciplina. (Izotopii și masa)",
+     "Ce sunt proprietățile principale ale Izotopii și masa care trebuie reținute? (Izotopii și masa)",
+     "Citește un exemplu concret de Izotopii și masa în studiul disciplinei. (Izotopii și masa)",
+     "De ce Izotopii și masa este important? Răspunde într-o frază clară. (Izotopii și masa)",
+     "Indică cu termenii cheie cu care se poate descrie Izotopii și masa și noțiunea sa. (Izotopii și masa)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Izotopii și masa în limba disciplinei? (Izotopii și masa)",
+     "Care dintre frazele date definiește corect Izotopii și masa? (Izotopii și masa)",
+     "Cum se aplică Izotopii și masa într-un exemplu concret de studiu? (Izotopii și masa)",
+     "Care este pasul esențial lucrând cu Izotopii și masa? (Izotopii și masa)",
+     "Povestește în două fraze motivele pentru care Izotopii și masa are un rol central. (Izotopii și masa)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Izotopii și masa și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Izotopii și masa la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Izotopii și masa.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Izotopii și masa și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Izotopii și masa",
+     "proprietatea Izotopii și masa",
+     "exemplu Izotopii și masa",
+     "importanța Izotopii și masa",
+     "verificarea Izotopii și masa"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l08": {
+   "ro": {
+    "title": "Structura și proprietăți",
+    "theory": "Disciplina Chimie studiază structura și proprietăți cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de structura și proprietăți, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de structura și proprietăți în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de structura și proprietăți în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Structura și proprietăți și rolul său în disciplina. (Structura și proprietăți)",
+     "Ce sunt proprietățile principale ale Structura și proprietăți care trebuie reținute? (Structura și proprietăți)",
+     "Citește un exemplu concret de Structura și proprietăți în studiul disciplinei. (Structura și proprietăți)",
+     "De ce Structura și proprietăți este important? Răspunde într-o frază clară. (Structura și proprietăți)",
+     "Indică cu termenii cheie cu care se poate descrie Structura și proprietăți și noțiunea sa. (Structura și proprietăți)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Structura și proprietăți în limba disciplinei? (Structura și proprietăți)",
+     "Care dintre frazele date definiește corect Structura și proprietăți? (Structura și proprietăți)",
+     "Cum se aplică Structura și proprietăți într-un exemplu concret de studiu? (Structura și proprietăți)",
+     "Care este pasul esențial lucrând cu Structura și proprietăți? (Structura și proprietăți)",
+     "Povestește în două fraze motivele pentru care Structura și proprietăți are un rol central. (Structura și proprietăți)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Structura și proprietăți și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Structura și proprietăți la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Structura și proprietăți.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Structura și proprietăți și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Structura și proprietăți",
+     "proprietatea Structura și proprietăți",
+     "exemplu Structura și proprietăți",
+     "importanța Structura și proprietăți",
+     "verificarea Structura și proprietăți"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l09": {
+   "ro": {
+    "title": "Legătura ionică",
+    "theory": "Disciplina Chimie studiază legătura ionică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de legătura ionică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de legătura ionică în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de legătura ionică în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Legătura ionică și rolul său în disciplina. (Legătura ionică)",
+     "Ce sunt proprietățile principale ale Legătura ionică care trebuie reținute? (Legătura ionică)",
+     "Citește un exemplu concret de Legătura ionică în studiul disciplinei. (Legătura ionică)",
+     "De ce Legătura ionică este important? Răspunde într-o frază clară. (Legătura ionică)",
+     "Indică cu termenii cheie cu care se poate descrie Legătura ionică și noțiunea sa. (Legătura ionică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Legătura ionică în limba disciplinei? (Legătura ionică)",
+     "Care dintre frazele date definiește corect Legătura ionică? (Legătura ionică)",
+     "Cum se aplică Legătura ionică într-un exemplu concret de studiu? (Legătura ionică)",
+     "Care este pasul esențial lucrând cu Legătura ionică? (Legătura ionică)",
+     "Povestește în două fraze motivele pentru care Legătura ionică are un rol central. (Legătura ionică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Legătura ionică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Legătura ionică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Legătura ionică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Legătura ionică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Legătura ionică",
+     "proprietatea Legătura ionică",
+     "exemplu Legătura ionică",
+     "importanța Legătura ionică",
+     "verificarea Legătura ionică"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l10": {
+   "ro": {
+    "title": "Legătura covalentă",
+    "theory": "Disciplina Chimie studiază legătura covalentă cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de legătura covalentă, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de legătura covalentă în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de legătura covalentă în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Legătura covalentă și rolul său în disciplina. (Legătura covalentă)",
+     "Ce sunt proprietățile principale ale Legătura covalentă care trebuie reținute? (Legătura covalentă)",
+     "Citește un exemplu concret de Legătura covalentă în studiul disciplinei. (Legătura covalentă)",
+     "De ce Legătura covalentă este important? Răspunde într-o frază clară. (Legătura covalentă)",
+     "Indică cu termenii cheie cu care se poate descrie Legătura covalentă și noțiunea sa. (Legătura covalentă)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Legătura covalentă în limba disciplinei? (Legătura covalentă)",
+     "Care dintre frazele date definiește corect Legătura covalentă? (Legătura covalentă)",
+     "Cum se aplică Legătura covalentă într-un exemplu concret de studiu? (Legătura covalentă)",
+     "Care este pasul esențial lucrând cu Legătura covalentă? (Legătura covalentă)",
+     "Povestește în două fraze motivele pentru care Legătura covalentă are un rol central. (Legătura covalentă)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Legătura covalentă și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Legătura covalentă la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Legătura covalentă.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Legătura covalentă și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Legătura covalentă",
+     "proprietatea Legătura covalentă",
+     "exemplu Legătura covalentă",
+     "importanța Legătura covalentă",
+     "verificarea Legătura covalentă"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l11": {
+   "ro": {
+    "title": "Legături intermoleculare",
+    "theory": "Disciplina Chimie studiază legături intermoleculare cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de legături intermoleculare, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de legături intermoleculare în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de legături intermoleculare în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Legături intermoleculare și rolul său în disciplina. (Legături intermoleculare)",
+     "Ce sunt proprietățile principale ale Legături intermoleculare care trebuie reținute? (Legături intermoleculare)",
+     "Citește un exemplu concret de Legături intermoleculare în studiul disciplinei. (Legături intermoleculare)",
+     "De ce Legături intermoleculare este important? Răspunde într-o frază clară. (Legături intermoleculare)",
+     "Indică cu termenii cheie cu care se poate descrie Legături intermoleculare și noțiunea sa. (Legături intermoleculare)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Legături intermoleculare în limba disciplinei? (Legături intermoleculare)",
+     "Care dintre frazele date definiește corect Legături intermoleculare? (Legături intermoleculare)",
+     "Cum se aplică Legături intermoleculare într-un exemplu concret de studiu? (Legături intermoleculare)",
+     "Care este pasul esențial lucrând cu Legături intermoleculare? (Legături intermoleculare)",
+     "Povestește în două fraze motivele pentru care Legături intermoleculare are un rol central. (Legături intermoleculare)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Legături intermoleculare și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Legături intermoleculare la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Legături intermoleculare.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Legături intermoleculare și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Legături intermoleculare",
+     "proprietatea Legături intermoleculare",
+     "exemplu Legături intermoleculare",
+     "importanța Legături intermoleculare",
+     "verificarea Legături intermoleculare"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l12": {
+   "ro": {
+    "title": "Geometria moleculelor",
+    "theory": "Disciplina Chimie studiază geometria moleculelor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de geometria moleculelor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de geometria moleculelor în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de geometria moleculelor în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Geometria moleculelor și rolul său în disciplina. (Geometria moleculelor)",
+     "Ce sunt proprietățile principale ale Geometria moleculelor care trebuie reținute? (Geometria moleculelor)",
+     "Citește un exemplu concret de Geometria moleculelor în studiul disciplinei. (Geometria moleculelor)",
+     "De ce Geometria moleculelor este important? Răspunde într-o frază clară. (Geometria moleculelor)",
+     "Indică cu termenii cheie cu care se poate descrie Geometria moleculelor și noțiunea sa. (Geometria moleculelor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Geometria moleculelor în limba disciplinei? (Geometria moleculelor)",
+     "Care dintre frazele date definiește corect Geometria moleculelor? (Geometria moleculelor)",
+     "Cum se aplică Geometria moleculelor într-un exemplu concret de studiu? (Geometria moleculelor)",
+     "Care este pasul esențial lucrând cu Geometria moleculelor? (Geometria moleculelor)",
+     "Povestește în două fraze motivele pentru care Geometria moleculelor are un rol central. (Geometria moleculelor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Geometria moleculelor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Geometria moleculelor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Geometria moleculelor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Geometria moleculelor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Geometria moleculelor",
+     "proprietatea Geometria moleculelor",
+     "exemplu Geometria moleculelor",
+     "importanța Geometria moleculelor",
+     "verificarea Geometria moleculelor"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l13": {
+   "ro": {
+    "title": "Compozițiile organice",
+    "theory": "Disciplina Chimie studiază compozițiile organice cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de compozițiile organice, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de compozițiile organice în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de compozițiile organice în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Compozițiile organice și rolul său în disciplina. (Compozițiile organice)",
+     "Ce sunt proprietățile principale ale Compozițiile organice care trebuie reținute? (Compozițiile organice)",
+     "Citește un exemplu concret de Compozițiile organice în studiul disciplinei. (Compozițiile organice)",
+     "De ce Compozițiile organice este important? Răspunde într-o frază clară. (Compozițiile organice)",
+     "Indică cu termenii cheie cu care se poate descrie Compozițiile organice și noțiunea sa. (Compozițiile organice)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Compozițiile organice în limba disciplinei? (Compozițiile organice)",
+     "Care dintre frazele date definiește corect Compozițiile organice? (Compozițiile organice)",
+     "Cum se aplică Compozițiile organice într-un exemplu concret de studiu? (Compozițiile organice)",
+     "Care este pasul esențial lucrând cu Compozițiile organice? (Compozițiile organice)",
+     "Povestește în două fraze motivele pentru care Compozițiile organice are un rol central. (Compozițiile organice)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Compozițiile organice și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Compozițiile organice la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Compozițiile organice.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Compozițiile organice și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Compozițiile organice",
+     "proprietatea Compozițiile organice",
+     "exemplu Compozițiile organice",
+     "importanța Compozițiile organice",
+     "verificarea Compozițiile organice"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l14": {
+   "ro": {
+    "title": "Compozițiile inorganice",
+    "theory": "Disciplina Chimie studiază compozițiile inorganice cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de compozițiile inorganice, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de compozițiile inorganice în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de compozițiile inorganice în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Compozițiile inorganice și rolul său în disciplina. (Compozițiile inorganice)",
+     "Ce sunt proprietățile principale ale Compozițiile inorganice care trebuie reținute? (Compozițiile inorganice)",
+     "Citește un exemplu concret de Compozițiile inorganice în studiul disciplinei. (Compozițiile inorganice)",
+     "De ce Compozițiile inorganice este important? Răspunde într-o frază clară. (Compozițiile inorganice)",
+     "Indică cu termenii cheie cu care se poate descrie Compozițiile inorganice și noțiunea sa. (Compozițiile inorganice)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Compozițiile inorganice în limba disciplinei? (Compozițiile inorganice)",
+     "Care dintre frazele date definiește corect Compozițiile inorganice? (Compozițiile inorganice)",
+     "Cum se aplică Compozițiile inorganice într-un exemplu concret de studiu? (Compozițiile inorganice)",
+     "Care este pasul esențial lucrând cu Compozițiile inorganice? (Compozițiile inorganice)",
+     "Povestește în două fraze motivele pentru care Compozițiile inorganice are un rol central. (Compozițiile inorganice)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Compozițiile inorganice și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Compozițiile inorganice la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Compozițiile inorganice.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Compozițiile inorganice și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Compozițiile inorganice",
+     "proprietatea Compozițiile inorganice",
+     "exemplu Compozițiile inorganice",
+     "importanța Compozițiile inorganice",
+     "verificarea Compozițiile inorganice"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l15": {
+   "ro": {
+    "title": "Polarul și proprietățile",
+    "theory": "Disciplina Chimie studiază polarul și proprietățile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de polarul și proprietățile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de polarul și proprietățile în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de polarul și proprietățile în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Polarul și proprietățile și rolul său în disciplina. (Polarul și proprietățile)",
+     "Ce sunt proprietățile principale ale Polarul și proprietățile care trebuie reținute? (Polarul și proprietățile)",
+     "Citește un exemplu concret de Polarul și proprietățile în studiul disciplinei. (Polarul și proprietățile)",
+     "De ce Polarul și proprietățile este important? Răspunde într-o frază clară. (Polarul și proprietățile)",
+     "Indică cu termenii cheie cu care se poate descrie Polarul și proprietățile și noțiunea sa. (Polarul și proprietățile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Polarul și proprietățile în limba disciplinei? (Polarul și proprietățile)",
+     "Care dintre frazele date definiește corect Polarul și proprietățile? (Polarul și proprietățile)",
+     "Cum se aplică Polarul și proprietățile într-un exemplu concret de studiu? (Polarul și proprietățile)",
+     "Care este pasul esențial lucrând cu Polarul și proprietățile? (Polarul și proprietățile)",
+     "Povestește în două fraze motivele pentru care Polarul și proprietățile are un rol central. (Polarul și proprietățile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Polarul și proprietățile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Polarul și proprietățile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Polarul și proprietățile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Polarul și proprietățile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Polarul și proprietățile",
+     "proprietatea Polarul și proprietățile",
+     "exemplu Polarul și proprietățile",
+     "importanța Polarul și proprietățile",
+     "verificarea Polarul și proprietățile"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l16": {
+   "ro": {
+    "title": "Compoziții și proprietăți",
+    "theory": "Disciplina Chimie studiază compoziții și proprietăți cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de compoziții și proprietăți, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de compoziții și proprietăți în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de compoziții și proprietăți în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Compoziții și proprietăți și rolul său în disciplina. (Compoziții și proprietăți)",
+     "Ce sunt proprietățile principale ale Compoziții și proprietăți care trebuie reținute? (Compoziții și proprietăți)",
+     "Citește un exemplu concret de Compoziții și proprietăți în studiul disciplinei. (Compoziții și proprietăți)",
+     "De ce Compoziții și proprietăți este important? Răspunde într-o frază clară. (Compoziții și proprietăți)",
+     "Indică cu termenii cheie cu care se poate descrie Compoziții și proprietăți și noțiunea sa. (Compoziții și proprietăți)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Compoziții și proprietăți în limba disciplinei? (Compoziții și proprietăți)",
+     "Care dintre frazele date definiește corect Compoziții și proprietăți? (Compoziții și proprietăți)",
+     "Cum se aplică Compoziții și proprietăți într-un exemplu concret de studiu? (Compoziții și proprietăți)",
+     "Care este pasul esențial lucrând cu Compoziții și proprietăți? (Compoziții și proprietăți)",
+     "Povestește în două fraze motivele pentru care Compoziții și proprietăți are un rol central. (Compoziții și proprietăți)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Compoziții și proprietăți și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Compoziții și proprietăți la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Compoziții și proprietăți.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Compoziții și proprietăți și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Compoziții și proprietăți",
+     "proprietatea Compoziții și proprietăți",
+     "exemplu Compoziții și proprietăți",
+     "importanța Compoziții și proprietăți",
+     "verificarea Compoziții și proprietăți"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l17": {
+   "ro": {
+    "title": "Reacția chimică",
+    "theory": "Disciplina Chimie studiază reacția chimică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de reacția chimică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de reacția chimică în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de reacția chimică în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Reacția chimică și rolul său în disciplina. (Reacția chimică)",
+     "Ce sunt proprietățile principale ale Reacția chimică care trebuie reținute? (Reacția chimică)",
+     "Citește un exemplu concret de Reacția chimică în studiul disciplinei. (Reacția chimică)",
+     "De ce Reacția chimică este important? Răspunde într-o frază clară. (Reacția chimică)",
+     "Indică cu termenii cheie cu care se poate descrie Reacția chimică și noțiunea sa. (Reacția chimică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Reacția chimică în limba disciplinei? (Reacția chimică)",
+     "Care dintre frazele date definiește corect Reacția chimică? (Reacția chimică)",
+     "Cum se aplică Reacția chimică într-un exemplu concret de studiu? (Reacția chimică)",
+     "Care este pasul esențial lucrând cu Reacția chimică? (Reacția chimică)",
+     "Povestește în două fraze motivele pentru care Reacția chimică are un rol central. (Reacția chimică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Reacția chimică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Reacția chimică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Reacția chimică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Reacția chimică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Reacția chimică",
+     "proprietatea Reacția chimică",
+     "exemplu Reacția chimică",
+     "importanța Reacția chimică",
+     "verificarea Reacția chimică"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l18": {
+   "ro": {
+    "title": "Conservarea masei",
+    "theory": "Disciplina Chimie studiază conservarea masei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de conservarea masei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de conservarea masei în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de conservarea masei în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Conservarea masei și rolul său în disciplina. (Conservarea masei)",
+     "Ce sunt proprietățile principale ale Conservarea masei care trebuie reținute? (Conservarea masei)",
+     "Citește un exemplu concret de Conservarea masei în studiul disciplinei. (Conservarea masei)",
+     "De ce Conservarea masei este important? Răspunde într-o frază clară. (Conservarea masei)",
+     "Indică cu termenii cheie cu care se poate descrie Conservarea masei și noțiunea sa. (Conservarea masei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Conservarea masei în limba disciplinei? (Conservarea masei)",
+     "Care dintre frazele date definiește corect Conservarea masei? (Conservarea masei)",
+     "Cum se aplică Conservarea masei într-un exemplu concret de studiu? (Conservarea masei)",
+     "Care este pasul esențial lucrând cu Conservarea masei? (Conservarea masei)",
+     "Povestește în două fraze motivele pentru care Conservarea masei are un rol central. (Conservarea masei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Conservarea masei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Conservarea masei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Conservarea masei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Conservarea masei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Conservarea masei",
+     "proprietatea Conservarea masei",
+     "exemplu Conservarea masei",
+     "importanța Conservarea masei",
+     "verificarea Conservarea masei"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l19": {
+   "ro": {
+    "title": "Stechiometria",
+    "theory": "Disciplina Chimie studiază stechiometria cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de stechiometria, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de stechiometria în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de stechiometria în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Stechiometria și rolul său în disciplina. (Stechiometria)",
+     "Ce sunt proprietățile principale ale Stechiometria care trebuie reținute? (Stechiometria)",
+     "Citește un exemplu concret de Stechiometria în studiul disciplinei. (Stechiometria)",
+     "De ce Stechiometria este important? Răspunde într-o frază clară. (Stechiometria)",
+     "Indică cu termenii cheie cu care se poate descrie Stechiometria și noțiunea sa. (Stechiometria)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Stechiometria în limba disciplinei? (Stechiometria)",
+     "Care dintre frazele date definiește corect Stechiometria? (Stechiometria)",
+     "Cum se aplică Stechiometria într-un exemplu concret de studiu? (Stechiometria)",
+     "Care este pasul esențial lucrând cu Stechiometria? (Stechiometria)",
+     "Povestește în două fraze motivele pentru care Stechiometria are un rol central. (Stechiometria)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Stechiometria și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Stechiometria la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Stechiometria.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Stechiometria și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Stechiometria",
+     "proprietatea Stechiometria",
+     "exemplu Stechiometria",
+     "importanța Stechiometria",
+     "verificarea Stechiometria"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l20": {
+   "ro": {
+    "title": "Soluțiile și concentrația",
+    "theory": "Disciplina Chimie studiază soluțiile și concentrația cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de soluțiile și concentrația, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de soluțiile și concentrația în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de soluțiile și concentrația în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Soluțiile și concentrația și rolul său în disciplina. (Soluțiile și concentrația)",
+     "Ce sunt proprietățile principale ale Soluțiile și concentrația care trebuie reținute? (Soluțiile și concentrația)",
+     "Citește un exemplu concret de Soluțiile și concentrația în studiul disciplinei. (Soluțiile și concentrația)",
+     "De ce Soluțiile și concentrația este important? Răspunde într-o frază clară. (Soluțiile și concentrația)",
+     "Indică cu termenii cheie cu care se poate descrie Soluțiile și concentrația și noțiunea sa. (Soluțiile și concentrația)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Soluțiile și concentrația în limba disciplinei? (Soluțiile și concentrația)",
+     "Care dintre frazele date definiește corect Soluțiile și concentrația? (Soluțiile și concentrația)",
+     "Cum se aplică Soluțiile și concentrația într-un exemplu concret de studiu? (Soluțiile și concentrația)",
+     "Care este pasul esențial lucrând cu Soluțiile și concentrația? (Soluțiile și concentrația)",
+     "Povestește în două fraze motivele pentru care Soluțiile și concentrația are un rol central. (Soluțiile și concentrația)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Soluțiile și concentrația și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Soluțiile și concentrația la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Soluțiile și concentrația.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Soluțiile și concentrația și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Soluțiile și concentrația",
+     "proprietatea Soluțiile și concentrația",
+     "exemplu Soluțiile și concentrația",
+     "importanța Soluțiile și concentrația",
+     "verificarea Soluțiile și concentrația"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l21": {
+   "ro": {
+    "title": "pH și echilibru",
+    "theory": "Disciplina Chimie studiază ph și echilibru cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ph și echilibru, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ph și echilibru în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ph și echilibru în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este pH și echilibru și rolul său în disciplina. (pH și echilibru)",
+     "Ce sunt proprietățile principale ale pH și echilibru care trebuie reținute? (pH și echilibru)",
+     "Citește un exemplu concret de pH și echilibru în studiul disciplinei. (pH și echilibru)",
+     "De ce pH și echilibru este important? Răspunde într-o frază clară. (pH și echilibru)",
+     "Indică cu termenii cheie cu care se poate descrie pH și echilibru și noțiunea sa. (pH și echilibru)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de pH și echilibru în limba disciplinei? (pH și echilibru)",
+     "Care dintre frazele date definiește corect pH și echilibru? (pH și echilibru)",
+     "Cum se aplică pH și echilibru într-un exemplu concret de studiu? (pH și echilibru)",
+     "Care este pasul esențial lucrând cu pH și echilibru? (pH și echilibru)",
+     "Povestește în două fraze motivele pentru care pH și echilibru are un rol central. (pH și echilibru)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de pH și echilibru și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de pH și echilibru la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de pH și echilibru.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de pH și echilibru și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea pH și echilibru",
+     "proprietatea pH și echilibru",
+     "exemplu pH și echilibru",
+     "importanța pH și echilibru",
+     "verificarea pH și echilibru"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l22": {
+   "ro": {
+    "title": "Reacțiile acid-bază",
+    "theory": "Disciplina Chimie studiază reacțiile acid-bază cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de reacțiile acid-bază, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de reacțiile acid-bază în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de reacțiile acid-bază în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Reacțiile acid-bază și rolul său în disciplina. (Reacțiile acid-bază)",
+     "Ce sunt proprietățile principale ale Reacțiile acid-bază care trebuie reținute? (Reacțiile acid-bază)",
+     "Citește un exemplu concret de Reacțiile acid-bază în studiul disciplinei. (Reacțiile acid-bază)",
+     "De ce Reacțiile acid-bază este important? Răspunde într-o frază clară. (Reacțiile acid-bază)",
+     "Indică cu termenii cheie cu care se poate descrie Reacțiile acid-bază și noțiunea sa. (Reacțiile acid-bază)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Reacțiile acid-bază în limba disciplinei? (Reacțiile acid-bază)",
+     "Care dintre frazele date definiește corect Reacțiile acid-bază? (Reacțiile acid-bază)",
+     "Cum se aplică Reacțiile acid-bază într-un exemplu concret de studiu? (Reacțiile acid-bază)",
+     "Care este pasul esențial lucrând cu Reacțiile acid-bază? (Reacțiile acid-bază)",
+     "Povestește în două fraze motivele pentru care Reacțiile acid-bază are un rol central. (Reacțiile acid-bază)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Reacțiile acid-bază și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Reacțiile acid-bază la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Reacțiile acid-bază.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Reacțiile acid-bază și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Reacțiile acid-bază",
+     "proprietatea Reacțiile acid-bază",
+     "exemplu Reacțiile acid-bază",
+     "importanța Reacțiile acid-bază",
+     "verificarea Reacțiile acid-bază"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l23": {
+   "ro": {
+    "title": "Reacțiile redox",
+    "theory": "Disciplina Chimie studiază reacțiile redox cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de reacțiile redox, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de reacțiile redox în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de reacțiile redox în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Reacțiile redox și rolul său în disciplina. (Reacțiile redox)",
+     "Ce sunt proprietățile principale ale Reacțiile redox care trebuie reținute? (Reacțiile redox)",
+     "Citește un exemplu concret de Reacțiile redox în studiul disciplinei. (Reacțiile redox)",
+     "De ce Reacțiile redox este important? Răspunde într-o frază clară. (Reacțiile redox)",
+     "Indică cu termenii cheie cu care se poate descrie Reacțiile redox și noțiunea sa. (Reacțiile redox)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Reacțiile redox în limba disciplinei? (Reacțiile redox)",
+     "Care dintre frazele date definiește corect Reacțiile redox? (Reacțiile redox)",
+     "Cum se aplică Reacțiile redox într-un exemplu concret de studiu? (Reacțiile redox)",
+     "Care este pasul esențial lucrând cu Reacțiile redox? (Reacțiile redox)",
+     "Povestește în două fraze motivele pentru care Reacțiile redox are un rol central. (Reacțiile redox)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Reacțiile redox și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Reacțiile redox la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Reacțiile redox.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Reacțiile redox și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Reacțiile redox",
+     "proprietatea Reacțiile redox",
+     "exemplu Reacțiile redox",
+     "importanța Reacțiile redox",
+     "verificarea Reacțiile redox"
+    ]
+   }
+  },
+  "eu-year-md-lower-6-l24": {
+   "ro": {
+    "title": "Presiunea și gazele",
+    "theory": "Disciplina Chimie studiază presiunea și gazele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de presiunea și gazele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de presiunea și gazele în Chimie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de presiunea și gazele în Chimie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Presiunea și gazele și rolul său în disciplina. (Presiunea și gazele)",
+     "Ce sunt proprietățile principale ale Presiunea și gazele care trebuie reținute? (Presiunea și gazele)",
+     "Citește un exemplu concret de Presiunea și gazele în studiul disciplinei. (Presiunea și gazele)",
+     "De ce Presiunea și gazele este important? Răspunde într-o frază clară. (Presiunea și gazele)",
+     "Indică cu termenii cheie cu care se poate descrie Presiunea și gazele și noțiunea sa. (Presiunea și gazele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Presiunea și gazele în limba disciplinei? (Presiunea și gazele)",
+     "Care dintre frazele date definiește corect Presiunea și gazele? (Presiunea și gazele)",
+     "Cum se aplică Presiunea și gazele într-un exemplu concret de studiu? (Presiunea și gazele)",
+     "Care este pasul esențial lucrând cu Presiunea și gazele? (Presiunea și gazele)",
+     "Povestește în două fraze motivele pentru care Presiunea și gazele are un rol central. (Presiunea și gazele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Presiunea și gazele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Presiunea și gazele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Presiunea și gazele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Presiunea și gazele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Presiunea și gazele",
+     "proprietatea Presiunea și gazele",
+     "exemplu Presiunea și gazele",
+     "importanța Presiunea și gazele",
+     "verificarea Presiunea și gazele"
+    ]
+   }
+  }
+ }
+}

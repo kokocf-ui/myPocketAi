@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "349c2df426d248ceac8dade8766b86c5c99f84b2111ba83b46677fb5e3afb96f",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33550",
+ "sourceTitle": "Corso di laurea in Geografia — Sapienza Università di Roma (anno 2): geografia umana, geografia regionale e metodologie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Laurea triennale, anno 2",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Geografia umana",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l01",
+    "eu-year-it-advanced-uni-ba-2-l02",
+    "eu-year-it-advanced-uni-ba-2-l03",
+    "eu-year-it-advanced-uni-ba-2-l04",
+    "eu-year-it-advanced-uni-ba-2-l05",
+    "eu-year-it-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Dinamiche territoriali",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l07",
+    "eu-year-it-advanced-uni-ba-2-l08",
+    "eu-year-it-advanced-uni-ba-2-l09",
+    "eu-year-it-advanced-uni-ba-2-l10",
+    "eu-year-it-advanced-uni-ba-2-l11",
+    "eu-year-it-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Geografia regionale",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l13",
+    "eu-year-it-advanced-uni-ba-2-l14",
+    "eu-year-it-advanced-uni-ba-2-l15",
+    "eu-year-it-advanced-uni-ba-2-l16",
+    "eu-year-it-advanced-uni-ba-2-l17",
+    "eu-year-it-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Metodi e prospettive",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l19",
+    "eu-year-it-advanced-uni-ba-2-l20",
+    "eu-year-it-advanced-uni-ba-2-l21",
+    "eu-year-it-advanced-uni-ba-2-l22",
+    "eu-year-it-advanced-uni-ba-2-l23",
+    "eu-year-it-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-2-l01": {
+   "it": {
+    "title": "Geografia umana",
+    "theory": "Si studia la geografia umana e il suo oggetto, le relazioni tra società e territorio.",
+    "sample": "La geografia umana studia le relazioni tra società e territorio.",
+    "worked": "La geografia umana studia le relazioni tra società e territorio. Si studia la geografia e il suo oggetto.",
+    "exercises": [
+     "Che cos’è la geografia umana?",
+     "Quale è l’oggetto?",
+     "Quale è la società?",
+     "Quale è il territorio?",
+     "Quale è la relazione?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia?",
+     "Quale è la descrizione dell’oggetto?",
+     "Quale è la descrizione della società?",
+     "Quale è la descrizione del territorio?",
+     "Quale è la descrizione della relazione?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia umana.",
+     "Studiiamo la società.",
+     "Verifichiamo la relazione."
+    ],
+    "answers": [
+     "la società",
+     "il territorio",
+     "le relazioni",
+     "una geografia",
+     "umana"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l02": {
+   "it": {
+    "title": "Popolazione",
+    "theory": "Si studia la popolazione e le dinamiche demografiche, il numero e la distribuzione delle persone.",
+    "sample": "La popolazione è l’insieme delle persone con dinamiche demografiche.",
+    "worked": "La popolazione è l’insieme delle persone con dinamiche demografiche. Si studia la popolazione e le dinamiche.",
+    "exercises": [
+     "Che cos’è la popolazione?",
+     "Quale è la demografia?",
+     "Quale è la dinamica?",
+     "Quale è il numero?",
+     "Quale è la distribuzione?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione?",
+     "Quale è la descrizione della demografia?",
+     "Quale è la descrizione della dinamica?",
+     "Quale è il contenuto del numero?",
+     "Quale è la descrizione della distribuzione?"
+    ],
+    "steps": [
+     "Ricordiamo la popolazione.",
+     "Studiiamo la demografia.",
+     "Verifichiamo le dinamiche."
+    ],
+    "answers": [
+     "delle persone",
+     "demografiche",
+     "un numero",
+     "una distribuzione",
+     "demografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l03": {
+   "it": {
+    "title": "Densità",
+    "theory": "Si studia la densità e la distribuzione della popolazione sul territorio geografico.",
+    "sample": "La densità è il rapporto tra popolazione e superficie.",
+    "worked": "La densità è il rapporto tra popolazione e superficie. Si studia la densità e la distribuzione.",
+    "exercises": [
+     "Che cos’è la densità?",
+     "Quale è il rapporto?",
+     "Quale è la superficie?",
+     "Quale è la distribuzione (Densità)?",
+     "Quale è la spazialità?"
+    ],
+    "test": [
+     "Quale è la descrizione della densità?",
+     "Quale è il contenuto del rapporto?",
+     "Quale è la descrizione della superficie?",
+     "Quale è la descrizione della distribuzione (Densità)?",
+     "Quale è la descrizione della spazialità?"
+    ],
+    "steps": [
+     "Ricordiamo la densità.",
+     "Studiiamo il rapporto.",
+     "Verifichiamo la distribuzione."
+    ],
+    "answers": [
+     "un rapporto",
+     "una superficie",
+     "una distribuzione",
+     "una spazialità",
+     "demografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l04": {
+   "it": {
+    "title": "Migrazioni",
+    "theory": "Si studia le migrazioni e la mobilità della popolazione tra i territori del pianeta.",
+    "sample": "Le migrazioni sono la mobilità della popolazione.",
+    "worked": "Le migrazioni sono la mobilità della popolazione. Si studia le migrazioni e la mobilità.",
+    "exercises": [
+     "Che cos’è la migrazione?",
+     "Quale è la mobilità?",
+     "Quale è il movimento?",
+     "A cosa è dovuta?",
+     "Quale è il ruolo?"
+    ],
+    "test": [
+     "Quale è la descrizione della migrazione?",
+     "Quale è la descrizione della mobilità?",
+     "Quale è la forma del movimento?",
+     "Quale è la causa?",
+     "Quale è la descrizione del ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo le migrazioni.",
+     "Studiiamo la mobilità.",
+     "Verifichiamo il movimento."
+    ],
+    "answers": [
+     "la mobilità",
+     "i movimenti",
+     "una migrazione",
+     "una causa",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l05": {
+   "it": {
+    "title": "Insediamenti",
+    "theory": "Si studia gli insediamenti e le forme di presenza umana nel territorio geografico.",
+    "sample": "Gli insediamenti sono le forme di presenza umana nel territorio.",
+    "worked": "Gli insediamenti sono le forme di presenza umana nel territorio. Si studia gli insediamenti e le forme.",
+    "exercises": [
+     "Che cos’è un insediamento?",
+     "Quale sono le forme?",
+     "Quale è la presenza?",
+     "Quale è il territorio (Insediamenti)?",
+     "Quale è la popolazione?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’insediamento?",
+     "Quale è il contenuto delle forme?",
+     "Quale è la descrizione della presenza?",
+     "Quale è la descrizione del territorio (Insediamenti)?",
+     "Quale è la descrizione della popolazione (Insediamenti)?"
+    ],
+    "steps": [
+     "Ricordiamo gli insediamenti.",
+     "Studiiamo le forme insediative.",
+     "Verifichiamo la presenza umana."
+    ],
+    "answers": [
+     "le forme",
+     "della presenza",
+     "del territorio",
+     "un insediamento",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l06": {
+   "it": {
+    "title": "Città",
+    "theory": "Si studia la città e le aree urbane, l’insediamento con funzioni urbane e centro.",
+    "sample": "La città è un insediamento con funzioni urbane.",
+    "worked": "La città è un insediamento con funzioni urbane. Si studia la città e le aree urbane.",
+    "exercises": [
+     "Che cos’è la città?",
+     "Quale è la funzione?",
+     "Quale è l’area urbana?",
+     "Quale è il centro?",
+     "Quale è la popolazione (Città)?"
+    ],
+    "test": [
+     "Quale è la descrizione della città?",
+     "Quale è la descrizione della funzione?",
+     "Quale è la descrizione dell’area urbana?",
+     "Quale è la descrizione del centro?",
+     "Quale è la descrizione della popolazione (Città)?"
+    ],
+    "steps": [
+     "Ricordiamo la città.",
+     "Studiiamo le funzioni.",
+     "Verifichiamo l’area urbana."
+    ],
+    "answers": [
+     "un insediamento",
+     "delle funzioni",
+     "un’area",
+     "urbana",
+     "della città"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l07": {
+   "it": {
+    "title": "Risorse",
+    "theory": "Si studia le risorse e la loro gestione, l’uso e il consumo dei beni da parte dell’uomo.",
+    "sample": "Le risorse sono i beni usati dall’uomo.",
+    "worked": "Le risorse sono i beni usati dall’uomo. Si studia le risorse e la gestione.",
+    "exercises": [
+     "Che cos’è una risorsa?",
+     "Quale sono le risorse?",
+     "Quale è la gestione?",
+     "Quale è l’uso?",
+     "Quale è il consumo?"
+    ],
+    "test": [
+     "Quale è la descrizione della risorsa?",
+     "Quale è il contenuto delle risorse?",
+     "Quale è la descrizione della gestione?",
+     "Quale è la descrizione dell’uso?",
+     "Quale è la descrizione del consumo?"
+    ],
+    "steps": [
+     "Ricordiamo le risorse.",
+     "Studiiamo la gestione delle risorse.",
+     "Verifichiamo l’uso delle risorse."
+    ],
+    "answers": [
+     "i beni",
+     "dell’uomo",
+     "una gestione",
+     "un consumo",
+     "delle risorse"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l08": {
+   "it": {
+    "title": "Agricoltura",
+    "theory": "Si studia l’agricoltura e la produzione, la coltivazione della terra per il cibo.",
+    "sample": "L’agricoltura coltiva la terra per produrre cibo.",
+    "worked": "L’agricoltura coltiva la terra per produrre cibo. Si studia l’agricoltura e la produzione.",
+    "exercises": [
+     "Che cos’è l’agricoltura?",
+     "Quale è la coltivazione?",
+     "Quale è la produzione?",
+     "Quale è il cibo?",
+     "Quale è la terra?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’agricoltura?",
+     "Quale è la descrizione della coltivazione?",
+     "Quale è la descrizione della produzione?",
+     "Quale è il contenuto del cibo?",
+     "Quale è la descrizione della terra?"
+    ],
+    "steps": [
+     "Ricordiamo l’agricoltura.",
+     "Studiiamo la coltivazione.",
+     "Verifichiamo la produzione."
+    ],
+    "answers": [
+     "una coltivazione",
+     "una produzione",
+     "del cibo",
+     "della terra",
+     "agricolta"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l09": {
+   "it": {
+    "title": "Industria",
+    "theory": "Si studia l’industria e la manifattura, la trasformazione delle risorse in prodotti finiti.",
+    "sample": "L’industria trasforma le risorse in prodotti.",
+    "worked": "L’industria trasforma le risorse in prodotti. Si studia l’industria e la manifattura.",
+    "exercises": [
+     "Che cos’è l’industria?",
+     "Quale è la trasformazione?",
+     "Quale è la manifattura?",
+     "Quale è il prodotto?",
+     "Quale è la risorsa?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’industria?",
+     "Quale è la descrizione della trasformazione?",
+     "Quale è la descrizione della manifattura?",
+     "Quale è il contenuto del prodotto?",
+     "Quale è la descrizione della risorsa (Industria)?"
+    ],
+    "steps": [
+     "Ricordiamo l’industria.",
+     "Studiiamo la trasformazione.",
+     "Verifichiamo i prodotti."
+    ],
+    "answers": [
+     "una trasformazione",
+     "delle risorse",
+     "dei prodotti",
+     "una manifattura",
+     "industriale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l10": {
+   "it": {
+    "title": "Servizi",
+    "theory": "Si studia il settore dei servizi e il terziario, le attività che sostengono la vita.",
+    "sample": "I servizi sono le attività del settore terziario.",
+    "worked": "I servizi sono le attività del settore terziario. Si studia i servizi e il terziario.",
+    "exercises": [
+     "Che cos’è un servizio?",
+     "Quale è il terziario?",
+     "Quale è l’attività?",
+     "Quale è la vita?",
+     "Quale è il ruolo (Servizi)?"
+    ],
+    "test": [
+     "Quale è la descrizione del servizio?",
+     "Quale è la descrizione del terziario?",
+     "Quale è il contenuto dell’attività?",
+     "Quale è la descrizione della vita?",
+     "Quale è la descrizione del ruolo (Servizi)?"
+    ],
+    "steps": [
+     "Ricordiamo i servizi.",
+     "Studiiamo il terziario.",
+     "Verifichiamo le attività."
+    ],
+    "answers": [
+     "le attività",
+     "un settore",
+     "terziario",
+     "un servizio",
+     "economico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l11": {
+   "it": {
+    "title": "Reti di trasporto",
+    "theory": "Si studia la rete di trasporto e le infrastrutture che collegano gli spazi con linee.",
+    "sample": "Le reti di trasporto collegano gli spazi con infrastrutture.",
+    "worked": "Le reti di trasporto collegano gli spazi con infrastrutture. Si studia la rete e le infrastrutture.",
+    "exercises": [
+     "Che cos’è una rete di trasporto?",
+     "Quale sono le infrastrutture?",
+     "Quale è il collegamento?",
+     "Quale è la linea?",
+     "Quale è la comunicazione?"
+    ],
+    "test": [
+     "Quale è la descrizione della rete?",
+     "Quale è la descrizione delle infrastrutture?",
+     "Quale è la descrizione del collegamento?",
+     "Quale è il contenuto delle linee?",
+     "Quale è la descrizione della comunicazione?"
+    ],
+    "steps": [
+     "Ricordiamo le reti di trasporto.",
+     "Studiiamo le infrastrutture.",
+     "Verifichiamo i collegamenti delle reti."
+    ],
+    "answers": [
+     "delle infrastrutture",
+     "delle linee",
+     "una rete",
+     "un collegamento",
+     "di trasporto"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l12": {
+   "it": {
+    "title": "Commercio",
+    "theory": "Si studia il commercio e gli scambi, il contatto tra gli spazi con beni e servizi.",
+    "sample": "Il commercio e gli scambi mettono in contatto gli spazi.",
+    "worked": "Il commercio e gli scambi mettono in contatto gli spazi. Si studia il commercio e gli scambi.",
+    "exercises": [
+     "Che cos’è il commercio?",
+     "Quale sono gli scambi?",
+     "Quale è il contatto?",
+     "Quale è il bene?",
+     "Quale è il servizio?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio?",
+     "Quale è la descrizione degli scambi?",
+     "Quale è la forma del contatto?",
+     "Quale è il contenuto del bene?",
+     "Quale è il contenuto del servizio?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Studiiamo gli scambi.",
+     "Verifichiamo il contatto."
+    ],
+    "answers": [
+     "in contatto",
+     "dei beni",
+     "dei servizi",
+     "gli scambi",
+     "commerciali"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l13": {
+   "it": {
+    "title": "Regioni",
+    "theory": "Si studia il concetto di regione geografica, territorio con caratteristiche omogenee.",
+    "sample": "La regione è un territorio con caratteristiche omogenee.",
+    "worked": "La regione è un territorio con caratteristiche omogenee. Si studia la regione e le caratteristiche.",
+    "exercises": [
+     "Che cos’è una regione geografica?",
+     "Quale è la caratteristica?",
+     "Quale è l’omogeneità?",
+     "Quale è il territorio (Regioni)?",
+     "Quale è la descrizione?"
+    ],
+    "test": [
+     "Quale è la descrizione della regione?",
+     "Quale è il contenuto della caratteristica?",
+     "Quale è la descrizione dell’omogeneità?",
+     "Quale è la descrizione del territorio (Regioni)?",
+     "Quale è la descrizione della descrizione?"
+    ],
+    "steps": [
+     "Ricordiamo il concetto di regione.",
+     "Studiiamo le caratteristiche.",
+     "Verifichiamo l’omogeneità."
+    ],
+    "answers": [
+     "un territorio",
+     "delle caratteristiche",
+     "una omogeneità",
+     "una regione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l14": {
+   "it": {
+    "title": "Regioni fisiche",
+    "theory": "Si studia le regioni fisiche, definite da rilievo, acque e clima del territorio.",
+    "sample": "Le regioni fisiche sono definite da rilievo, acque e clima.",
+    "worked": "Le regioni fisiche sono definite da rilievo, acque e clima. Si studia le regioni e gli elementi.",
+    "exercises": [
+     "Che cos’è una regione fisica?",
+     "Quale è il rilievo?",
+     "Quale sono le acque?",
+     "Quale è il clima?",
+     "Quale è l’elemento?"
+    ],
+    "test": [
+     "Quale è la descrizione della regione (Regioni fisiche)?",
+     "Quale è la descrizione del rilievo?",
+     "Quale è la descrizione delle acque?",
+     "Quale è la descrizione del clima?",
+     "Quale è il contenuto dell’elemento?"
+    ],
+    "steps": [
+     "Ricordiamo le regioni fisiche.",
+     "Studiiamo il rilievo.",
+     "Verifichiamo il clima."
+    ],
+    "answers": [
+     "rilievo, acque",
+     "il clima",
+     "delle regioni",
+     "fisiche",
+     "geografiche"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l15": {
+   "it": {
+    "title": "Regioni antropiche",
+    "theory": "Si studia le regioni antropiche, definite dall’uomo e dalle attività sul territorio.",
+    "sample": "Le regioni antropiche sono definite dall’uomo e dalle attività.",
+    "worked": "Le regioni antropiche sono definite dall’uomo e dalle attività. Si studia le regioni e le attività.",
+    "exercises": [
+     "Che cos’è una regione antropica?",
+     "Quale è l’uomo?",
+     "Quale sono le attività?",
+     "Quale è la definizione?",
+     "Quale è la regione?"
+    ],
+    "test": [
+     "Quale è la descrizione della regione antropica?",
+     "Quale è la descrizione dell’uomo?",
+     "Quale è il contenuto delle attività?",
+     "Quale è la descrizione della definizione?",
+     "Quale è la descrizione della regione (Regioni antropiche)?"
+    ],
+    "steps": [
+     "Ricordiamo le regioni antropiche.",
+     "Studiiamo le attività.",
+     "Verifichiamo la definizione."
+    ],
+    "answers": [
+     "dell’uomo",
+     "delle attività",
+     "una definizione",
+     "una regione",
+     "antropica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l16": {
+   "it": {
+    "title": "Regioni e identità",
+    "theory": "Si studia le regioni e le identità territoriali, il legame tra territorio e identità.",
+    "sample": "Le regioni sono legate a identità territoriali.",
+    "worked": "Le regioni sono legate a identità territoriali. Si studia le regioni e le identità.",
+    "exercises": [
+     "Che cos’è l’identità territoriale?",
+     "Quale è la regione (Regioni e identità)?",
+     "Quale è il legame?",
+     "Quale è la identità?",
+     "Quale è il territorio (Regioni e identità)?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’identità?",
+     "Quale è la descrizione della regione (Regioni e identità)?",
+     "Quale è la descrizione del legame?",
+     "Quale è la descrizione della identità?",
+     "Quale è la descrizione del territorio (Regioni e identità)?"
+    ],
+    "steps": [
+     "Ricordiamo le identità.",
+     "Studiiamo le regioni.",
+     "Verifichiamo il legame."
+    ],
+    "answers": [
+     "le identità",
+     "delle regioni",
+     "un legame",
+     "una identità",
+     "territoriale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l17": {
+   "it": {
+    "title": "Atlante geografico",
+    "theory": "Si studia l’atlante geografico e le carte, l’insieme di carte geografiche.",
+    "sample": "L’atlante è un insieme di carte geografiche.",
+    "worked": "L’atlante è un insieme di carte geografiche. Si studia l’atlante e le carte.",
+    "exercises": [
+     "Che cos’è un atlante?",
+     "Quale è la carta?",
+     "Quale è il sistema?",
+     "Quale è l’insieme?",
+     "Quale è la mappa?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’atlante?",
+     "Quale è la descrizione della carta?",
+     "Quale è la descrizione del sistema?",
+     "Quale è la descrizione dell’insieme?",
+     "Quale è la descrizione della mappa?"
+    ],
+    "steps": [
+     "Ricordiamo l’atlante.",
+     "Studiiamo le carte cartografiche.",
+     "Verifichiamo il sistema cartografico."
+    ],
+    "answers": [
+     "un insieme",
+     "delle carte",
+     "un sistema",
+     "una mappa",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l18": {
+   "it": {
+    "title": "Geografia regionale applicata",
+    "theory": "Si studia la geografia regionale applicata, le regioni studiate con metodi specifici.",
+    "sample": "La geografia regionale applicata studia le regioni con metodi.",
+    "worked": "La geografia regionale applicata studia le regioni con metodi. Si studia le regioni e i metodi.",
+    "exercises": [
+     "Che cos’è la geografia regionale applicata?",
+     "Quale è il metodo?",
+     "Quale è la regione (Geografia regionale applicata)?",
+     "Quale è l’applicazione?",
+     "Quale è lo studio?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia regionale applicata)?",
+     "Quale è la descrizione del metodo?",
+     "Quale è la descrizione della regione (Geografia regionale applicata)?",
+     "Quale è la descrizione dell’applicazione?",
+     "Quale è la descrizione dello studio?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia regionale.",
+     "Studiiamo i metodi regionali.",
+     "Verifichiamo le regioni studiate."
+    ],
+    "answers": [
+     "delle regioni",
+     "dei metodi",
+     "una applicazione",
+     "una geografia",
+     "regionale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l19": {
+   "it": {
+    "title": "Metodi della geografia",
+    "theory": "Si studia i metodi della geografia, le analisi e le tecniche analitiche spaziali.",
+    "sample": "I metodi della geografia sono analitici e spaziali.",
+    "worked": "I metodi della geografia sono analitici e spaziali. Si studia i metodi e le analisi.",
+    "exercises": [
+     "Che cos’è il metodo geografico?",
+     "Quale è l’analisi?",
+     "Quale è la analisi spaziale?",
+     "Quale è il metodo (Metodi della geografia)?",
+     "Quale è la tecnica?"
+    ],
+    "test": [
+     "Quale è la descrizione del metodo geografico?",
+     "Quale è la descrizione dell’analisi?",
+     "Quale è la descrizione della analisi spaziale?",
+     "Quale è la descrizione del metodo (Metodi della geografia)?",
+     "Quale è la descrizione della tecnica?"
+    ],
+    "steps": [
+     "Ricordiamo i metodi.",
+     "Studiiamo le analisi geografiche.",
+     "Verifichiamo le tecniche analitiche."
+    ],
+    "answers": [
+     "un metodo",
+     "una analisi",
+     "una tecnica",
+     "spaziale",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l20": {
+   "it": {
+    "title": "Ricerca geografica",
+    "theory": "Si studia la ricerca geografica, le fasi di studio e analisi dei dati.",
+    "sample": "La ricerca geografica segue fasi di studio.",
+    "worked": "La ricerca geografica segue fasi di studio. Si studia la ricerca e le fasi.",
+    "exercises": [
+     "Che cos’è la ricerca geografica?",
+     "Quale è la fase?",
+     "Quale è lo studio (Ricerca geografica)?",
+     "Quale è il dato?",
+     "Quale è l’analisi (Ricerca geografica)?"
+    ],
+    "test": [
+     "Quale è la descrizione della ricerca?",
+     "Quale è il contenuto delle fasi?",
+     "Quale è la descrizione dello studio (Ricerca geografica)?",
+     "Quale è la descrizione del dato?",
+     "Quale è la descrizione dell’analisi (Ricerca geografica)?"
+    ],
+    "steps": [
+     "Ricordiamo la ricerca.",
+     "Studiiamo le fasi della ricerca.",
+     "Verifichiamo i dati della ricerca."
+    ],
+    "answers": [
+     "le fasi",
+     "uno studio",
+     "dei dati",
+     "una ricerca",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l21": {
+   "it": {
+    "title": "Tecnologie geografiche",
+    "theory": "Si studia le tecnologie geografiche, gli strumenti e i dati digitali della disciplina.",
+    "sample": "Le tecnologie geografiche utilizzano strumenti digitali.",
+    "worked": "Le tecnologie geografiche utilizzano strumenti digitali. Si studia le tecnologie e gli strumenti.",
+    "exercises": [
+     "Che cos’è una tecnologia geografica?",
+     "Quale è lo strumento?",
+     "Quale è il dato (Tecnologie geografiche)?",
+     "Quale è la tecnica (Tecnologie geografiche)?",
+     "Quale è l’innovazione?"
+    ],
+    "test": [
+     "Quale è la descrizione della tecnologia?",
+     "Quale è la descrizione dello strumento?",
+     "Quale è la descrizione del dato (Tecnologie geografiche)?",
+     "Quale è la descrizione della tecnica (Tecnologie geografiche)?",
+     "Quale è la descrizione dell’innovazione?"
+    ],
+    "steps": [
+     "Ricordiamo le tecnologie.",
+     "Studiiamo gli strumenti.",
+     "Verifichiamo i dati."
+    ],
+    "answers": [
+     "degli strumenti",
+     "dei dati",
+     "una tecnica",
+     "un’innovazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l22": {
+   "it": {
+    "title": "Geografia e ambiente",
+    "theory": "Si studia il rapporto geografia-ambiente, le relazioni uomo-ambiente nello spazio.",
+    "sample": "La geografia studia le relazioni uomo-ambiente.",
+    "worked": "La geografia studia le relazioni uomo-ambiente. Si studia il rapporto e l’ambiente.",
+    "exercises": [
+     "Che cos’è il rapporto uomo-ambiente?",
+     "Quale è l’ambiente?",
+     "Quale è l’uomo (Geografia e ambiente)?",
+     "Quale è la relazione (Geografia e ambiente)?",
+     "Quale è lo studio (Geografia e ambiente)?"
+    ],
+    "test": [
+     "Quale è la descrizione del rapporto?",
+     "Quale è la descrizione dell’ambiente?",
+     "Quale è la descrizione dell’uomo (Geografia e ambiente)?",
+     "Quale è la descrizione della relazione (Geografia e ambiente)?",
+     "Quale è la descrizione dello studio (Geografia e ambiente)?"
+    ],
+    "steps": [
+     "Ricordiamo il rapporto.",
+     "Studiiamo l’ambiente.",
+     "Verifichiamo la relazione."
+    ],
+    "answers": [
+     "un rapporto",
+     "dell’ambiente",
+     "dell’uomo",
+     "una relazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l23": {
+   "it": {
+    "title": "Geografia e sviluppo",
+    "theory": "Si studia il rapporto geografia-sviluppo, lo sviluppo e le differenze tra territori.",
+    "sample": "La geografia studia lo sviluppo e le differenze.",
+    "worked": "La geografia studia lo sviluppo e le differenze. Si studia lo sviluppo e le differenze.",
+    "exercises": [
+     "Che cos’è lo sviluppo?",
+     "Quale è la differenza?",
+     "Quale è il processo?",
+     "Quale è la condizione?",
+     "Quale è il miglioramento?"
+    ],
+    "test": [
+     "Quale è la descrizione dello sviluppo?",
+     "Quale è la descrizione della differenza?",
+     "Quale è la descrizione del processo?",
+     "Quale è la descrizione della condizione?",
+     "Quale è la descrizione del miglioramento?"
+    ],
+    "steps": [
+     "Ricordiamo lo sviluppo.",
+     "Studiiamo le differenze.",
+     "Verifichiamo il processo."
+    ],
+    "answers": [
+     "un processo",
+     "delle differenze",
+     "delle condizioni",
+     "un miglioramento",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l24": {
+   "it": {
+    "title": "Prospettive geografiche",
+    "theory": "Si studia le prospettive della geografia, lo studio dello spazio rivolto al futuro.",
+    "sample": "Le prospettive della geografia sono rivolte al futuro.",
+    "worked": "Le prospettive della geografia sono rivolte al futuro. Si studia le prospettive e il futuro.",
+    "exercises": [
+     "Che cos’è la prospettiva geografica?",
+     "Quale è il futuro?",
+     "Quale è lo spazio?",
+     "Quale è la direzione?",
+     "Quale è lo studio (Prospettive geografiche)?"
+    ],
+    "test": [
+     "Quale è la descrizione della prospettiva?",
+     "Quale è la descrizione del futuro?",
+     "Quale è la descrizione dello spazio?",
+     "Quale è la descrizione della direzione?",
+     "Quale è la descrizione dello studio (Prospettive geografiche)?"
+    ],
+    "steps": [
+     "Ricordiamo le prospettive.",
+     "Studiiamo il futuro.",
+     "Verifichiamo lo spazio."
+    ],
+    "answers": [
+     "lo spazio",
+     "un futuro",
+     "una direzione",
+     "lo studio",
+     "geografico"
+    ]
+   }
+  }
+ }
+}

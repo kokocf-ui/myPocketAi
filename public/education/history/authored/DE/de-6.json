@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "6",
+ "version": "6e3b6156df0a5e98f052cb2b519446c015107caef76ef1214c0f3eb1b7135d6a",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Geschichte Gymnasium (G9, Sekundarstufe I), Inhaltsfelder Jahrgangsstufe 6: Einführung in das Fach, Ur- und Frühgeschichte, frühe Hochkulturen, griechische und römische Antike; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Klasse 6",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Was ist Geschichte?",
+   "keys": [
+    "eu-year-de-lower-6-l01",
+    "eu-year-de-lower-6-l02",
+    "eu-year-de-lower-6-l03",
+    "eu-year-de-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Ur- und Frühgeschichte",
+   "keys": [
+    "eu-year-de-lower-6-l05",
+    "eu-year-de-lower-6-l06",
+    "eu-year-de-lower-6-l07",
+    "eu-year-de-lower-6-l08",
+    "eu-year-de-lower-6-l09"
+   ]
+  },
+  {
+   "title": "Frühe Hochkulturen",
+   "keys": [
+    "eu-year-de-lower-6-l10",
+    "eu-year-de-lower-6-l11",
+    "eu-year-de-lower-6-l12",
+    "eu-year-de-lower-6-l13"
+   ]
+  },
+  {
+   "title": "Die griechische Antike",
+   "keys": [
+    "eu-year-de-lower-6-l14",
+    "eu-year-de-lower-6-l15",
+    "eu-year-de-lower-6-l16",
+    "eu-year-de-lower-6-l17",
+    "eu-year-de-lower-6-l18"
+   ]
+  },
+  {
+   "title": "Das Römische Reich",
+   "keys": [
+    "eu-year-de-lower-6-l19",
+    "eu-year-de-lower-6-l20",
+    "eu-year-de-lower-6-l21",
+    "eu-year-de-lower-6-l22",
+    "eu-year-de-lower-6-l23",
+    "eu-year-de-lower-6-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-6-l01": {
+   "de": {
+    "title": "Geschichte: Vergangenheit und Erzählung",
+    "theory": "Vergangenheit ist alles, was früher geschehen ist. Geschichte ist das, was wir mit Hilfe von Spuren darüber herausfinden und erzählen. Historikerinnen und Historiker stellen Fragen, suchen Quellen, prüfen sie und schreiben dann eine begründete Darstellung.",
+    "sample": "Ein altes Foto zeigt deine Großeltern vor ihrem ersten Auto im Jahr 1965.",
+    "worked": "Das Foto ist eine Spur der Vergangenheit. Erst wenn wir fragen, wer, wann, wo und warum, und das Foto mit anderen Informationen vergleichen, entsteht daraus eine kleine Geschichte.",
+    "exercises": [
+     "Nenne drei Spuren der Vergangenheit in deiner Familie.",
+     "Erkläre den Unterschied zwischen Vergangenheit und Geschichte.",
+     "Formuliere zwei Fragen an ein altes Familienfoto.",
+     "Schreibe eine kurze Geschichte über einen Gegenstand deiner Großeltern.",
+     "Warum können zwei Menschen dieselbe Vergangenheit unterschiedlich erzählen?"
+    ],
+    "test": [
+     "Was ist Vergangenheit?",
+     "Was machen Historiker mit Spuren?",
+     "Ist ein altes Foto eine Quelle?",
+     "Womit beginnt historisches Arbeiten?",
+     "Kann es verschiedene Darstellungen derselben Zeit geben?"
+    ],
+    "steps": [
+     "Suche eine Spur der Vergangenheit.",
+     "Stelle Fragen: wer, wann, wo, warum?",
+     "Vergleiche mit anderen Informationen.",
+     "Erzähle das Ergebnis begründet."
+    ],
+    "answers": [
+     "alles, was früher geschehen ist",
+     "Sie befragen und prüfen sie.",
+     "Ja",
+     "mit einer Frage",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l02": {
+   "de": {
+    "title": "Quellen und Darstellungen",
+    "theory": "Quellen stammen aus der untersuchten Zeit: Gegenstände (Sachquellen), Texte (Schriftquellen), Bilder (Bildquellen) und Erzählungen (mündliche Quellen). Darstellungen schreiben Menschen später über die Vergangenheit, zum Beispiel ein Schulbuchtext oder ein Film.",
+    "sample": "Eine römische Münze und ein heutiger Lexikonartikel über römisches Geld.",
+    "worked": "Die Münze ist eine Sachquelle aus der Römerzeit. Der Lexikonartikel ist eine Darstellung, die heute geschrieben wurde und Quellen auswertet.",
+    "exercises": [
+     "Ordne zu: Tagebuch 1945, Spielfilm über Rom, Steinbeil, Schulbuchtext.",
+     "Nenne zu jeder Quellenart ein Beispiel.",
+     "Erkläre, warum Darstellungen sich irren können.",
+     "Suche im Klassenzimmer eine mögliche Sachquelle für spätere Generationen.",
+     "Warum sind Schriftquellen für die Steinzeit nicht vorhanden?"
+    ],
+    "test": [
+     "Wann ist etwas eine Quelle?",
+     "Was ist eine Darstellung?",
+     "Zu welcher Quellenart gehört ein Steinbeil?",
+     "Ist ein Spielfilm über Rom eine Quelle für die Römerzeit?",
+     "Welche Quellenart ist ein Brief?"
+    ],
+    "steps": [
+     "Frage, wann das Material entstanden ist.",
+     "Stammt es aus der untersuchten Zeit, ist es eine Quelle.",
+     "Bestimme die Quellenart: Sache, Text, Bild oder Erzählung.",
+     "Wurde es später verfasst, ist es eine Darstellung."
+    ],
+    "answers": [
+     "wenn es aus der untersuchten Zeit stammt",
+     "ein später verfasster Text oder Film über die Vergangenheit",
+     "Sachquelle",
+     "Nein, eine Darstellung",
+     "Schriftquelle"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l03": {
+   "de": {
+    "title": "Zeit messen: Zeitleiste und Zeitrechnung",
+    "theory": "Wir zählen die Jahre ab Christi Geburt: vor Christus (v. Chr.) zählt man rückwärts, nach Christus (n. Chr.) vorwärts. Ein Jahrhundert umfasst 100 Jahre, ein Jahrtausend 1000. Auf einer Zeitleiste ordnet man Ereignisse maßstabsgetreu an.",
+    "sample": "Caesar wurde 44 v. Chr. ermordet, Augustus starb 14 n. Chr.",
+    "worked": "Zwischen 44 v. Chr. und 14 n. Chr. liegen 44 + 14 − 1 = 57 Jahre, weil es kein Jahr 0 gibt. Auf der Zeitleiste steht Caesar links von Christi Geburt.",
+    "exercises": [
+     "Zeichne eine Zeitleiste von 500 v. Chr. bis 500 n. Chr.",
+     "In welchem Jahrhundert liegt das Jahr 1492?",
+     "Wie viele Jahre liegen zwischen 776 v. Chr. und 2024?",
+     "Ordne: Bau der Pyramiden, Gründung Roms, Christi Geburt.",
+     "Erkläre, warum es kein Jahr 0 gibt."
+    ],
+    "test": [
+     "Wie viele Jahre hat ein Jahrhundert?",
+     "In welchem Jahrhundert liegt das Jahr 250 n. Chr.?",
+     "Liegt 300 v. Chr. vor oder nach 200 v. Chr.?",
+     "Wovon aus zählen wir die Jahre?",
+     "Gibt es ein Jahr 0?"
+    ],
+    "steps": [
+     "Lege den Nullpunkt (Christi Geburt) fest.",
+     "Wähle einen Maßstab, zum Beispiel 1 cm für 100 Jahre.",
+     "Trage die Ereignisse ein.",
+     "Prüfe die Reihenfolge v. Chr. rückwärts, n. Chr. vorwärts."
+    ],
+    "answers": [
+     "100",
+     "im 3. Jahrhundert",
+     "vorher",
+     "von Christi Geburt",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l04": {
+   "de": {
+    "title": "Epochen der Geschichte",
+    "theory": "Um die lange Zeit zu ordnen, teilt man sie in Epochen: Urgeschichte (ohne Schrift), Antike (etwa 3000 v. Chr. bis 500 n. Chr.), Mittelalter (500–1500), Neuzeit (ab 1500) und Zeitgeschichte. Die Grenzen sind Vereinbarungen und je nach Region verschieden.",
+    "sample": "Die Erfindung der Schrift um 3200 v. Chr. in Mesopotamien.",
+    "worked": "Mit der Schrift beginnen schriftliche Quellen. Darum markiert sie für viele Forschende den Übergang von der Urgeschichte zur Antike.",
+    "exercises": [
+     "Ordne die Epochen auf einer Zeitleiste an.",
+     "Nenne für jede Epoche ein typisches Ereignis.",
+     "Warum endet die Antike um 500 n. Chr.?",
+     "Erkläre, warum Epochengrenzen Vereinbarungen sind.",
+     "In welcher Epoche lebst du?"
+    ],
+    "test": [
+     "Welche Epoche kennt keine Schrift?",
+     "Wann ungefähr beginnt das Mittelalter?",
+     "Welche Erfindung markiert den Beginn der Antike?",
+     "Wann beginnt die Neuzeit ungefähr?",
+     "Sind Epochengrenzen überall gleich?"
+    ],
+    "steps": [
+     "Lerne die Reihenfolge der Epochen.",
+     "Verbinde jede Epoche mit ungefähren Jahreszahlen.",
+     "Merke dir ein Leitereignis je Epoche.",
+     "Bedenke: Grenzen sind Vereinbarungen."
+    ],
+    "answers": [
+     "die Urgeschichte",
+     "um 500 n. Chr.",
+     "die Schrift",
+     "um 1500",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l05": {
+   "de": {
+    "title": "Die ersten Menschen: Altsteinzeit",
+    "theory": "In der Altsteinzeit lebten Menschen als Jäger und Sammler. Sie zogen den Tieren nach, nutzten Werkzeuge aus Stein, Holz und Knochen und beherrschten das Feuer. Höhlenmalereien wie in Lascaux zeigen Tiere und vielleicht Jagdzauber.",
+    "sample": "Der Faustkeil, ein beidseitig bearbeiteter Stein.",
+    "worked": "Der Faustkeil war ein Allzweckwerkzeug zum Schneiden, Schaben und Hacken. Er zeigt Planung und Geschick der frühen Menschen.",
+    "exercises": [
+     "Beschreibe einen Tag im Leben einer Jäger- und Sammlergruppe.",
+     "Nenne drei Werkzeuge der Altsteinzeit.",
+     "Warum war das Feuer so wichtig?",
+     "Was könnten Höhlenmalereien bedeutet haben?",
+     "Warum lebten die Menschen nicht an einem festen Ort?"
+    ],
+    "test": [
+     "Wie lebten die Menschen in der Altsteinzeit?",
+     "Woraus waren ihre Werkzeuge?",
+     "Wo gibt es berühmte Höhlenmalereien?",
+     "Was ist ein Faustkeil?",
+     "Warum zogen die Menschen umher?"
+    ],
+    "steps": [
+     "Betrachte die Funde (Werkzeuge, Malereien).",
+     "Überlege, wofür sie genutzt wurden.",
+     "Schließe daraus auf die Lebensweise.",
+     "Bedenke, dass wir vieles nur vermuten können."
+    ],
+    "answers": [
+     "als Jäger und Sammler",
+     "aus Stein, Holz und Knochen",
+     "in Lascaux (Frankreich)",
+     "ein beidseitig bearbeitetes Steinwerkzeug",
+     "Sie folgten den Tieren und Pflanzen."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l06": {
+   "de": {
+    "title": "Der Neandertaler und der Mensch der Eiszeit",
+    "theory": "Der Neandertaler ist nach einem Fund im Neandertal bei Düsseldorf (1856) benannt. Er lebte in Europa während der Eiszeiten, war an Kälte angepasst, bestattete Tote und stellte Werkzeuge her. Vor etwa 40 000 Jahren starb er aus; der moderne Mensch (Homo sapiens) verbreitete sich.",
+    "sample": "Funde von Feuerstellen und Grabstätten der Neandertaler.",
+    "worked": "Grabstätten deuten darauf hin, dass Neandertaler sich um Verstorbene kümmerten. Das zeigt soziales Verhalten und vielleicht Vorstellungen von einem Leben nach dem Tod.",
+    "exercises": [
+     "Wo wurde der Neandertaler entdeckt?",
+     "Beschreibe, wie Menschen in der Eiszeit überlebten.",
+     "Vergleiche Neandertaler und Homo sapiens.",
+     "Erkläre, warum ein Grabfund wichtig ist.",
+     "Woher wissen wir etwas über Menschen ohne Schrift?"
+    ],
+    "test": [
+     "Wonach ist der Neandertaler benannt?",
+     "Wann starb der Neandertaler etwa aus?",
+     "Wie heißt der moderne Mensch?",
+     "In welchem Klima lebte der Neandertaler?",
+     "Bestatteten Neandertaler ihre Toten?"
+    ],
+    "steps": [
+     "Sammle die Fundorte und Funde.",
+     "Ordne sie zeitlich ein.",
+     "Ziehe Schlüsse über Lebensweise und Verhalten.",
+     "Unterscheide Befund und Vermutung."
+    ],
+    "answers": [
+     "nach dem Neandertal bei Düsseldorf",
+     "vor etwa 40 000 Jahren",
+     "Homo sapiens",
+     "im Eiszeitklima",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l07": {
+   "de": {
+    "title": "Die Jungsteinzeit: Menschen werden sesshaft",
+    "theory": "Ab etwa 10 000 v. Chr. im Vorderen Orient und ab etwa 5500 v. Chr. in Mitteleuropa begannen Menschen Ackerbau und Viehzucht. Sie wurden sesshaft, bauten Häuser und Dörfer und stellten Keramik her. Man nennt diesen Umbruch neolithische Revolution.",
+    "sample": "Ein Langhaus der Bandkeramiker in Hessen.",
+    "worked": "Das Langhaus bot Platz für Familie, Vorräte und Tiere. Es zeigt, dass Menschen dauerhaft an einem Ort blieben und Vorräte anlegten.",
+    "exercises": [
+     "Vergleiche das Leben von Jägern und Bauern.",
+     "Nenne Vor- und Nachteile der Sesshaftigkeit.",
+     "Erkläre den Begriff neolithische Revolution.",
+     "Welche neuen Berufe entstanden in der Jungsteinzeit?",
+     "Warum brauchte man nun Vorratsgefäße aus Ton?"
+    ],
+    "test": [
+     "Was bedeutet sesshaft?",
+     "Wo begann der Ackerbau zuerst?",
+     "Wie heißt der Umbruch zur bäuerlichen Lebensweise?",
+     "Welche Gefäße stellten Bauern her?",
+     "Welche Häuser bauten die Bandkeramiker?"
+    ],
+    "steps": [
+     "Beschreibe die Lebensweise vorher.",
+     "Beschreibe die Lebensweise nachher.",
+     "Nenne die wichtigsten Veränderungen.",
+     "Beurteile Vor- und Nachteile."
+    ],
+    "answers": [
+     "an einem festen Ort wohnend",
+     "im Vorderen Orient",
+     "neolithische Revolution",
+     "Keramik (Tongefäße)",
+     "Langhäuser"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l08": {
+   "de": {
+    "title": "Metallzeiten: Bronze und Eisen",
+    "theory": "Um 2200 v. Chr. lernten Menschen in Mitteleuropa, Bronze aus Kupfer und Zinn herzustellen; ab etwa 800 v. Chr. verbreitete sich Eisen. Metall ermöglichte bessere Werkzeuge und Waffen, förderte Handel über weite Strecken und Unterschiede zwischen Arm und Reich.",
+    "sample": "Die Himmelsscheibe von Nebra (um 1600 v. Chr.).",
+    "worked": "Die Bronzescheibe zeigt Sonne, Mond und Sterne. Sie zeigt astronomisches Wissen und weitreichenden Handel, denn das Gold und Zinn kamen von weit her.",
+    "exercises": [
+     "Erkläre, wie Bronze hergestellt wird.",
+     "Warum förderte Metall den Handel?",
+     "Beschreibe die Himmelsscheibe von Nebra.",
+     "Wer wurde durch Metall reich und mächtig?",
+     "Vergleiche Stein- und Eisenwerkzeuge."
+    ],
+    "test": [
+     "Woraus besteht Bronze?",
+     "Wann verbreitete sich Eisen in Mitteleuropa?",
+     "Was zeigt die Himmelsscheibe von Nebra?",
+     "Wurden Gesellschaften durch Metall gleicher oder ungleicher?",
+     "Warum war Zinn wertvoll?"
+    ],
+    "steps": [
+     "Nenne das neue Material.",
+     "Beschreibe, wie es gewonnen und verarbeitet wurde.",
+     "Nenne die Folgen für Arbeit und Handel.",
+     "Erkläre die gesellschaftlichen Veränderungen."
+    ],
+    "answers": [
+     "aus Kupfer und Zinn",
+     "ab etwa 800 v. Chr.",
+     "Sonne, Mond und Sterne",
+     "ungleicher",
+     "Es war selten und musste gehandelt werden."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l09": {
+   "de": {
+    "title": "Die Kelten in Hessen",
+    "theory": "In der Eisenzeit lebten Kelten in weiten Teilen Europas. In Hessen ist der Glauberg mit dem Fürstengrab und der Steinstatue eines Keltenfürsten berühmt. Kelten bauten befestigte Siedlungen (Oppida), trieben Handel und waren geschickte Schmiede.",
+    "sample": "Die Sandsteinfigur vom Glauberg (um 500 v. Chr.).",
+    "worked": "Die Statue zeigt einen Krieger mit Schild und auffälligem Kopfschmuck. Sie zeigt, dass es mächtige Anführer gab, die mit Prunk bestattet wurden.",
+    "exercises": [
+     "Beschreibe die Figur vom Glauberg.",
+     "Erkläre den Begriff Oppidum.",
+     "Warum wissen wir über die Kelten auch aus römischen Texten?",
+     "Nenne Handwerke der Kelten.",
+     "Plane einen Besuch im Keltenmuseum am Glauberg."
+    ],
+    "test": [
+     "Wo liegt der Glauberg?",
+     "Was ist ein Oppidum?",
+     "In welcher Zeit lebten die Kelten?",
+     "Wer schrieb über die Kelten?",
+     "Was wurde am Glauberg gefunden?"
+    ],
+    "steps": [
+     "Verorte die Fundstelle auf der Karte.",
+     "Beschreibe den Fund genau.",
+     "Erkläre, was er über die Gesellschaft verrät.",
+     "Ergänze Wissen aus anderen Quellen."
+    ],
+    "answers": [
+     "in Hessen (Wetteraukreis)",
+     "eine befestigte keltische Siedlung",
+     "in der Eisenzeit",
+     "römische Autoren wie Caesar",
+     "ein Fürstengrab mit Steinstatue"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l10": {
+   "de": {
+    "title": "Ägypten: ein Geschenk des Nils",
+    "theory": "Die jährliche Nilüberschwemmung brachte fruchtbaren Schlamm. Um das Wasser zu nutzen, mussten viele Menschen zusammenarbeiten: Kanäle, Vorräte und Verwaltung entstanden. So bildete sich um 3000 v. Chr. ein Staat mit dem Pharao an der Spitze.",
+    "sample": "Herodot nannte Ägypten „ein Geschenk des Nils“.",
+    "worked": "Der Satz bedeutet, dass Ägypten ohne den Nil Wüste wäre. Der Fluss ermöglichte Landwirtschaft, Verkehr und damit die Hochkultur.",
+    "exercises": [
+     "Erkläre die Bedeutung der Nilflut.",
+     "Warum entstand eine Verwaltung?",
+     "Zeichne eine Skizze des Niltals.",
+     "Was bedeutet „Geschenk des Nils“?",
+     "Nenne drei Merkmale einer Hochkultur."
+    ],
+    "test": [
+     "Was brachte die Nilflut?",
+     "Wer stand an der Spitze Ägyptens?",
+     "Wann entstand der ägyptische Staat etwa?",
+     "Wer nannte Ägypten ein Geschenk des Nils?",
+     "Was wäre Ägypten ohne den Nil?"
+    ],
+    "steps": [
+     "Beschreibe die natürlichen Bedingungen.",
+     "Erkläre, welche Arbeit sie erforderten.",
+     "Zeige, welche Einrichtungen daraus entstanden.",
+     "Fasse die Merkmale der Hochkultur zusammen."
+    ],
+    "answers": [
+     "fruchtbaren Schlamm",
+     "der Pharao",
+     "um 3000 v. Chr.",
+     "Herodot",
+     "Wüste"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l11": {
+   "de": {
+    "title": "Pharao, Beamte und Bauern",
+    "theory": "Die ägyptische Gesellschaft war wie eine Pyramide aufgebaut: oben der Pharao, der als Gott galt, darunter Priester und Beamte, dann Handwerker und Händler, unten die große Zahl der Bauern. Schreiber waren wichtig, weil sie Steuern, Vorräte und Arbeit verwalteten.",
+    "sample": "Eine Darstellung eines Schreibers mit Papyrusrolle.",
+    "worked": "Der Schreiber sitzt mit gekreuzten Beinen und schreibt. Wer schreiben konnte, hatte Ansehen und eine sichere Stellung im Staat.",
+    "exercises": [
+     "Zeichne die ägyptische Gesellschaftspyramide.",
+     "Warum war der Beruf des Schreibers begehrt?",
+     "Beschreibe das Leben eines Bauern.",
+     "Welche Aufgaben hatte der Pharao?",
+     "Vergleiche mit der Gesellschaft heute."
+    ],
+    "test": [
+     "Wer stand an der Spitze der Gesellschaft?",
+     "Welche Gruppe war am größten?",
+     "Warum waren Schreiber wichtig?",
+     "Als was galt der Pharao?",
+     "Worauf schrieben die Ägypter?"
+    ],
+    "steps": [
+     "Nenne die Gruppen der Gesellschaft.",
+     "Ordne sie nach Macht und Ansehen.",
+     "Beschreibe die Aufgaben jeder Gruppe.",
+     "Erkläre die Rolle der Schrift."
+    ],
+    "answers": [
+     "der Pharao",
+     "die Bauern",
+     "Sie verwalteten Steuern und Vorräte.",
+     "als Gott",
+     "auf Papyrus"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l12": {
+   "de": {
+    "title": "Pyramiden, Götter und Jenseits",
+    "theory": "Die Ägypter glaubten an viele Götter und an ein Leben nach dem Tod. Darum wurden Verstorbene mumifiziert und mit Grabbeigaben bestattet. Die Pyramiden von Gizeh waren Grabmäler der Pharaonen und zeigen die Organisationskraft des Staates.",
+    "sample": "Die Cheops-Pyramide, etwa 146 m hoch, um 2550 v. Chr.",
+    "worked": "Für den Bau brauchte man Tausende Arbeiter, Planung, Vorräte und Werkzeuge. Die Pyramide zeigt Macht des Pharaos und religiöse Vorstellungen vom Jenseits.",
+    "exercises": [
+     "Erkläre, warum Mumien hergestellt wurden.",
+     "Beschreibe den Bau einer Pyramide.",
+     "Nenne drei ägyptische Götter.",
+     "Was erzählt das Totengericht?",
+     "Warum zeigen Pyramiden die Macht des Staates?"
+    ],
+    "test": [
+     "Wozu dienten die Pyramiden?",
+     "Warum mumifizierten die Ägypter Tote?",
+     "Wo stehen die bekanntesten Pyramiden?",
+     "Glaubten die Ägypter an einen oder viele Götter?",
+     "Wer baute die Pyramiden?"
+    ],
+    "steps": [
+     "Beschreibe das Bauwerk oder die Bestattung.",
+     "Erkläre die religiöse Vorstellung dahinter.",
+     "Zeige, was der Bau vom Staat verlangte.",
+     "Beurteile, was das über die Gesellschaft sagt."
+    ],
+    "answers": [
+     "als Grabmäler der Pharaonen",
+     "für das Leben nach dem Tod",
+     "in Gizeh",
+     "an viele",
+     "Tausende Arbeiter, meist Bauern und Handwerker"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l13": {
+   "de": {
+    "title": "Schrift und Wissen: Hieroglyphen und Keilschrift",
+    "theory": "In Mesopotamien entstand um 3200 v. Chr. die Keilschrift auf Tontafeln, in Ägypten die Hieroglyphen. Schrift diente zuerst der Verwaltung, später auch Gesetzen, Religion und Literatur. Champollion entzifferte 1822 die Hieroglyphen mit dem Stein von Rosette.",
+    "sample": "Der Stein von Rosette mit demselben Text in drei Schriften.",
+    "worked": "Weil der griechische Text lesbar war, konnte Champollion die Hieroglyphen Zeichen für Zeichen vergleichen. So gelang die Entzifferung.",
+    "exercises": [
+     "Vergleiche Keilschrift und Hieroglyphen.",
+     "Wozu wurde Schrift zuerst gebraucht?",
+     "Erkläre, wie der Stein von Rosette half.",
+     "Was ist der Codex Hammurapi?",
+     "Schreibe deinen Namen mit einfachen Bildzeichen."
+    ],
+    "test": [
+     "Wo entstand die Keilschrift?",
+     "Worauf wurde Keilschrift geschrieben?",
+     "Wer entzifferte die Hieroglyphen?",
+     "Welcher Fund half dabei?",
+     "Wozu diente Schrift zuerst?"
+    ],
+    "steps": [
+     "Nenne Ort und Zeit der Schrift.",
+     "Beschreibe Material und Zeichen.",
+     "Erkläre den Zweck der Schrift.",
+     "Zeige, wie man sie entziffern konnte."
+    ],
+    "answers": [
+     "in Mesopotamien",
+     "auf Tontafeln",
+     "Champollion",
+     "der Stein von Rosette",
+     "der Verwaltung"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l14": {
+   "de": {
+    "title": "Die Welt der griechischen Poleis",
+    "theory": "Griechenland bestand nicht aus einem Staat, sondern aus vielen Stadtstaaten (Poleis), getrennt durch Gebirge und Meer. Sie gründeten Kolonien rund um das Mittelmeer. Gemeinsam waren Sprache, Götter und Feste wie die Olympischen Spiele (ab 776 v. Chr.).",
+    "sample": "Platon schrieb, die Griechen säßen um das Meer „wie Frösche um einen Teich“.",
+    "worked": "Der Vergleich zeigt, dass die Griechen an den Küsten lebten und das Meer sie verband. Kolonien entstanden überall am Mittelmeer und am Schwarzen Meer.",
+    "exercises": [
+     "Warum entstanden in Griechenland viele Stadtstaaten?",
+     "Was verband die Griechen trotzdem?",
+     "Nenne Gründe für die Kolonisation.",
+     "Erkläre Platons Vergleich.",
+     "Suche auf der Karte drei griechische Kolonien."
+    ],
+    "test": [
+     "Was ist eine Polis?",
+     "Seit wann gab es Olympische Spiele?",
+     "Was verband die Griechen?",
+     "Warum gab es keinen griechischen Gesamtstaat?",
+     "Wo gründeten Griechen Kolonien?"
+    ],
+    "steps": [
+     "Betrachte die Landschaft auf der Karte.",
+     "Erkläre ihren Einfluss auf die Staatenbildung.",
+     "Nenne Gemeinsamkeiten der Griechen.",
+     "Erkläre die Kolonisation."
+    ],
+    "answers": [
+     "ein griechischer Stadtstaat",
+     "seit 776 v. Chr.",
+     "Sprache, Götter und Feste",
+     "wegen Gebirgen und Meer",
+     "rund um das Mittelmeer und am Schwarzen Meer"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l15": {
+   "de": {
+    "title": "Götter, Mythen und Olympische Spiele",
+    "theory": "Die Griechen verehrten Götter wie Zeus, Hera, Athene und Apollon, die menschliche Eigenschaften hatten. Mythen erzählten von Göttern und Helden. In Olympia fanden zu Ehren des Zeus alle vier Jahre Wettkämpfe statt; während der Spiele herrschte Frieden.",
+    "sample": "Ein Sieger in Olympia erhielt einen Kranz aus Olivenzweigen.",
+    "worked": "Der Kranz hatte keinen Geldwert, aber großes Ansehen. Die Heimatstadt ehrte den Sieger oft mit Statuen und Geschenken.",
+    "exercises": [
+     "Nenne fünf griechische Götter und ihre Zuständigkeit.",
+     "Erzähle einen griechischen Mythos nach.",
+     "Vergleiche antike und heutige Olympische Spiele.",
+     "Warum herrschte während der Spiele Frieden?",
+     "Wer durfte an den Spielen teilnehmen?"
+    ],
+    "test": [
+     "Wer war der höchste griechische Gott?",
+     "Wie oft fanden die Spiele statt?",
+     "Was bekam ein Olympiasieger?",
+     "Was sind Mythen?",
+     "Zu wessen Ehren fanden die Spiele statt?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Götter.",
+     "Erkläre, wie Menschen sie verehrten.",
+     "Beschreibe die Feste und Spiele.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "Zeus",
+     "alle vier Jahre",
+     "einen Olivenkranz",
+     "Erzählungen von Göttern und Helden",
+     "des Zeus"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l16": {
+   "de": {
+    "title": "Athen: der Weg zur Demokratie",
+    "theory": "In Athen entwickelte sich im 5. Jahrhundert v. Chr. die Demokratie (Volksherrschaft). Die Volksversammlung entschied über Gesetze, Krieg und Frieden; Ämter wurden oft verlost. Doch nur freie, erwachsene Männer mit athenischen Eltern waren Bürger – Frauen, Fremde und Sklaven nicht.",
+    "sample": "Perikles sagte: „Unsere Verfassung heißt Demokratie, weil sie auf die Mehrheit ausgerichtet ist.“",
+    "worked": "Perikles lobt die Herrschaft der Mehrheit. Wir müssen aber prüfen, wer zur Mehrheit gehörte: Nur ein kleiner Teil der Bevölkerung durfte mitbestimmen.",
+    "exercises": [
+     "Erkläre den Begriff Demokratie.",
+     "Wer durfte in Athen mitbestimmen?",
+     "Vergleiche die athenische Demokratie mit der heutigen.",
+     "Was war das Scherbengericht?",
+     "Beurteile, ob Athen eine Demokratie für alle war."
+    ],
+    "test": [
+     "Was bedeutet Demokratie?",
+     "Wer durfte in der Volksversammlung abstimmen?",
+     "Durften Frauen mitbestimmen?",
+     "Wie wurden viele Ämter vergeben?",
+     "Welcher Politiker prägte Athen im 5. Jahrhundert?"
+    ],
+    "steps": [
+     "Beschreibe die Einrichtungen der Demokratie.",
+     "Kläre, wer Bürger war und wer nicht.",
+     "Vergleiche mit der heutigen Demokratie.",
+     "Formuliere ein begründetes Urteil."
+    ],
+    "answers": [
+     "Volksherrschaft",
+     "freie erwachsene Männer mit Bürgerrecht",
+     "Nein",
+     "durch das Los",
+     "Perikles"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l17": {
+   "de": {
+    "title": "Sparta: ein Kriegerstaat",
+    "theory": "Sparta war ganz auf das Militär ausgerichtet. Jungen wurden ab sieben Jahren in Gruppen hart erzogen. Die Spartiaten herrschten über die Heloten, unfreie Bauern, die für sie arbeiteten. Zwei Könige, ein Ältestenrat und Aufseher (Ephoren) lenkten den Staat.",
+    "sample": "Plutarch berichtet, dass schwache Neugeborene in Sparta ausgesetzt wurden.",
+    "worked": "Der Bericht stammt aus viel späterer Zeit. Er zeigt, wie man Sparta sah, muss aber kritisch geprüft werden.",
+    "exercises": [
+     "Beschreibe die Erziehung spartanischer Jungen.",
+     "Beschreibe die Lage der Heloten.",
+     "Vergleiche Athen und Sparta in einer Tabelle.",
+     "Warum muss man Plutarchs Bericht kritisch lesen?",
+     "Welche Rolle hatten Frauen in Sparta?"
+    ],
+    "test": [
+     "Worauf war Sparta ausgerichtet?",
+     "Wer waren die Heloten?",
+     "Ab welchem Alter wurden Jungen militärisch erzogen?",
+     "Wie viele Könige hatte Sparta?",
+     "Ist Plutarch ein Zeitgenosse des frühen Sparta?"
+    ],
+    "steps": [
+     "Beschreibe Staat und Erziehung Spartas.",
+     "Nenne die Gesellschaftsgruppen.",
+     "Vergleiche mit Athen.",
+     "Prüfe die Herkunft der Quellen."
+    ],
+    "answers": [
+     "auf das Militär",
+     "unfreie Bauern",
+     "ab sieben Jahren",
+     "zwei",
+     "Nein, er lebte viel später"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l18": {
+   "de": {
+    "title": "Perserkriege und griechisches Erbe",
+    "theory": "Anfang des 5. Jahrhunderts v. Chr. wehrten die Griechen die Perser bei Marathon (490 v. Chr.) und Salamis (480 v. Chr.) ab. Danach erlebte Athen eine Blütezeit: Theater, Philosophie (Sokrates, Platon), Wissenschaft und Baukunst (Akropolis) prägen Europa bis heute.",
+    "sample": "Viele Wörter wie Theater, Politik, Demokratie und Mathematik stammen aus dem Griechischen.",
+    "worked": "Die Wörter zeigen, dass griechische Ideen in unsere Sprache und Kultur eingegangen sind. Das griechische Erbe ist bis heute sichtbar.",
+    "exercises": [
+     "Erkläre die Bedeutung der Schlacht von Marathon.",
+     "Nenne drei griechische Philosophen.",
+     "Suche fünf deutsche Wörter griechischer Herkunft.",
+     "Beschreibe die Akropolis.",
+     "Was übernahmen die Römer von den Griechen?"
+    ],
+    "test": [
+     "Wann war die Schlacht von Marathon?",
+     "Gegen wen kämpften die Griechen?",
+     "Welcher Hügel in Athen trägt Tempel?",
+     "Nenne einen griechischen Philosophen.",
+     "Aus welcher Sprache stammt das Wort Theater?"
+    ],
+    "steps": [
+     "Ordne die Kriege zeitlich ein.",
+     "Nenne Gegner und Ergebnis.",
+     "Beschreibe die Blütezeit danach.",
+     "Zeige Spuren des griechischen Erbes heute."
+    ],
+    "answers": [
+     "490 v. Chr.",
+     "gegen die Perser",
+     "die Akropolis",
+     "Sokrates, Platon oder Aristoteles",
+     "aus dem Griechischen"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l19": {
+   "de": {
+    "title": "Rom: von der Gründungssage zur Republik",
+    "theory": "Der Sage nach gründeten Romulus und Remus Rom 753 v. Chr. Zuerst herrschten Könige; um 509 v. Chr. wurde Rom Republik. Zwei Konsuln, der Senat und Volksversammlungen lenkten den Staat. Patrizier und Plebejer stritten lange um Rechte.",
+    "sample": "Die Bronzestatue der Wölfin mit den Zwillingen.",
+    "worked": "Die Statue stellt die Sage dar, wie eine Wölfin Romulus und Remus säugte. Sie ist ein Mythos, keine historische Quelle für die Gründung.",
+    "exercises": [
+     "Erzähle die Gründungssage Roms nach.",
+     "Erkläre den Unterschied zwischen Sage und Geschichte.",
+     "Zeichne ein Schaubild der römischen Republik.",
+     "Was forderten die Plebejer?",
+     "Warum gab es zwei Konsuln?"
+    ],
+    "test": [
+     "Wann wurde Rom der Sage nach gegründet?",
+     "Wer waren Romulus und Remus?",
+     "Seit wann war Rom Republik?",
+     "Wie viele Konsuln gab es?",
+     "Welche Gruppen stritten um Rechte?"
+    ],
+    "steps": [
+     "Unterscheide Sage und historische Information.",
+     "Beschreibe die Ämter der Republik.",
+     "Erkläre die Machtverteilung.",
+     "Beschreibe die Ständekämpfe."
+    ],
+    "answers": [
+     "753 v. Chr.",
+     "die sagenhaften Gründer Roms",
+     "seit etwa 509 v. Chr.",
+     "zwei",
+     "Patrizier und Plebejer"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l20": {
+   "de": {
+    "title": "Rom wird Weltmacht",
+    "theory": "Rom eroberte zuerst Italien, dann in den Punischen Kriegen gegen Karthago (264–146 v. Chr.) das westliche Mittelmeer und schließlich den Osten. Die Provinzen brachten Reichtum, aber auch Probleme: Großgrundbesitz, verarmte Bauern und Bürgerkriege.",
+    "sample": "Hannibal zog 218 v. Chr. mit Elefanten über die Alpen.",
+    "worked": "Hannibal überraschte die Römer, besiegte sie mehrfach, gewann aber den Krieg nicht. Rom zeigte große Ausdauer und ging gestärkt hervor.",
+    "exercises": [
+     "Zeichne die Ausdehnung Roms auf einer Karte.",
+     "Erkläre die Folgen der Eroberungen für die Bauern.",
+     "Beschreibe Hannibals Alpenzug.",
+     "Was war eine Provinz?",
+     "Warum kam es zu Bürgerkriegen?"
+    ],
+    "test": [
+     "Gegen welche Stadt führte Rom die Punischen Kriege?",
+     "Wer zog mit Elefanten über die Alpen?",
+     "Was ist eine Provinz?",
+     "Wem schadeten die Eroberungen in Italien?",
+     "Wann wurde Karthago zerstört?"
+    ],
+    "steps": [
+     "Ordne die Eroberungen zeitlich.",
+     "Zeige sie auf der Karte.",
+     "Nenne Gewinner und Verlierer.",
+     "Erkläre die Folgen für die Republik."
+    ],
+    "answers": [
+     "gegen Karthago",
+     "Hannibal",
+     "ein erobertes Gebiet unter römischer Verwaltung",
+     "den Kleinbauern",
+     "146 v. Chr."
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l21": {
+   "de": {
+    "title": "Caesar und Augustus: vom Bürgerkrieg zum Kaiserreich",
+    "theory": "Gaius Julius Caesar eroberte Gallien und machte sich zum Diktator auf Lebenszeit. 44 v. Chr. wurde er ermordet. Sein Adoptivsohn Octavian siegte im Bürgerkrieg und erhielt 27 v. Chr. den Ehrennamen Augustus. Er wahrte äußerlich die Republik, herrschte aber allein (Prinzipat).",
+    "sample": "Augustus schrieb: „Ich übertrug den Staat in die Verfügung des Senats und des Volkes.“",
+    "worked": "Augustus stellt sich als Retter der Republik dar. Tatsächlich lag die Macht bei ihm. Der Text ist Selbstdarstellung und muss kritisch gelesen werden.",
+    "exercises": [
+     "Warum wurde Caesar ermordet?",
+     "Erkläre den Begriff Prinzipat.",
+     "Lies die Aussage des Augustus kritisch.",
+     "Was bedeutet der Name Augustus?",
+     "Woher kommt das Wort Kaiser?"
+    ],
+    "test": [
+     "Wann wurde Caesar ermordet?",
+     "Wer war Caesars Adoptivsohn?",
+     "Wann erhielt Octavian den Namen Augustus?",
+     "Was ist das Prinzipat?",
+     "Welches Gebiet eroberte Caesar?"
+    ],
+    "steps": [
+     "Ordne die Ereignisse zeitlich ein.",
+     "Beschreibe, wie die Macht verteilt war.",
+     "Prüfe die Selbstdarstellung des Herrschers.",
+     "Beurteile den Übergang zur Alleinherrschaft."
+    ],
+    "answers": [
+     "44 v. Chr.",
+     "Octavian",
+     "27 v. Chr.",
+     "die Herrschaft des ersten Bürgers, faktisch Alleinherrschaft",
+     "Gallien"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l22": {
+   "de": {
+    "title": "Leben in Rom: Familie, Stadt und Sklaven",
+    "theory": "Im Mittelpunkt der römischen Familie stand der pater familias. In Rom lebten über eine Million Menschen: Reiche in Häusern (domus), Arme in Mietshäusern (insulae). Sklaven arbeiteten im Haushalt, in Bergwerken und auf Gütern; sie hatten kaum Rechte.",
+    "sample": "Eine Inschrift berichtet von der Freilassung eines Sklaven.",
+    "worked": "Sklaven konnten freigelassen werden und wurden dann Freigelassene. Die Inschrift zeigt, dass es Aufstiegswege gab, aber auch, wie verbreitet Sklaverei war.",
+    "exercises": [
+     "Vergleiche domus und insula.",
+     "Beschreibe den Tag eines römischen Kindes.",
+     "Welche Rechte hatte der pater familias?",
+     "Wo arbeiteten Sklaven?",
+     "Was waren Thermen?"
+    ],
+    "test": [
+     "Wer stand an der Spitze der römischen Familie?",
+     "Wie hießen römische Mietshäuser?",
+     "Hatten Sklaven Rechte?",
+     "Wie viele Menschen lebten etwa in Rom?",
+     "Was ist ein Freigelassener?"
+    ],
+    "steps": [
+     "Beschreibe die Wohn- und Lebensverhältnisse.",
+     "Unterscheide Reiche, Arme und Sklaven.",
+     "Nenne Quellen, aus denen wir das wissen.",
+     "Vergleiche mit heute."
+    ],
+    "answers": [
+     "der pater familias",
+     "insulae",
+     "kaum",
+     "über eine Million",
+     "ein ehemaliger Sklave"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l23": {
+   "de": {
+    "title": "Römer und Germanen: der Limes",
+    "theory": "Die Römer sicherten ihre Grenze in Germanien mit dem Limes, einem Grenzwall mit Wachtürmen und Kastellen, der auch durch Hessen verlief. Nach der Niederlage im Teutoburger Wald (9 n. Chr.) gaben sie Pläne zur Eroberung bis zur Elbe auf. Am Limes gab es Handel und Austausch.",
+    "sample": "Das rekonstruierte Römerkastell Saalburg im Taunus.",
+    "worked": "Die Saalburg zeigt Mauern, Tore und Gebäude eines Kastells. Sie macht sichtbar, wie Soldaten an der Grenze lebten und wie streng sie kontrolliert wurde.",
+    "exercises": [
+     "Beschreibe den Aufbau des Limes.",
+     "Was geschah 9 n. Chr. im Teutoburger Wald?",
+     "Nenne Waren, die am Limes gehandelt wurden.",
+     "Plane einen Besuch der Saalburg.",
+     "Welche Spuren der Römer gibt es in Hessen?"
+    ],
+    "test": [
+     "Was ist der Limes?",
+     "Wo liegt die Saalburg?",
+     "Wann war die Varusschlacht?",
+     "Fand am Limes nur Krieg statt?",
+     "Seit wann ist der Limes Welterbe?"
+    ],
+    "steps": [
+     "Verorte den Limes auf der Karte.",
+     "Beschreibe Bauwerke und Funktion.",
+     "Nenne Konflikte und Kontakte.",
+     "Suche Spuren in deiner Region."
+    ],
+    "answers": [
+     "ein römischer Grenzwall mit Türmen und Kastellen",
+     "im Taunus bei Bad Homburg",
+     "9 n. Chr.",
+     "Nein, auch Handel und Austausch",
+     "seit 2005"
+    ]
+   }
+  },
+  "eu-year-de-lower-6-l24": {
+   "de": {
+    "title": "Christentum und Ende des Weströmischen Reiches",
+    "theory": "Das Christentum breitete sich trotz Verfolgungen im Reich aus. Kaiser Konstantin förderte es ab 313, unter Theodosius wurde es 380 Staatsreligion. 395 wurde das Reich geteilt. Das Weströmische Reich endete 476, als Odoaker den letzten Kaiser absetzte; das Oströmische bestand bis 1453.",
+    "sample": "Das Christusmonogramm auf Münzen Konstantins.",
+    "worked": "Das Zeichen zeigt, dass der Kaiser sich mit dem christlichen Gott verband. Münzen verbreiteten diese Botschaft im ganzen Reich.",
+    "exercises": [
+     "Warum wurden Christen verfolgt?",
+     "Welche Rolle spielte Konstantin?",
+     "Nenne Gründe für den Untergang Westroms.",
+     "Was geschah 395?",
+     "Was blieb von Rom bis heute erhalten?"
+    ],
+    "test": [
+     "Wann wurde das Christentum Staatsreligion?",
+     "Welcher Kaiser förderte das Christentum ab 313?",
+     "Wann endete das Weströmische Reich?",
+     "Wie lange bestand Ostrom?",
+     "Wann wurde das Reich geteilt?"
+    ],
+    "steps": [
+     "Ordne die Daten auf einer Zeitleiste.",
+     "Erkläre die Ausbreitung des Christentums.",
+     "Nenne innere und äußere Ursachen des Untergangs.",
+     "Zeige, was von Rom fortwirkt."
+    ],
+    "answers": [
+     "380",
+     "Konstantin",
+     "476",
+     "bis 1453",
+     "395"
+    ]
+   }
+  }
+ }
+}

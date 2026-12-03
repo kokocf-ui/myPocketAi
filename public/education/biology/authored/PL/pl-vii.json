@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "VII",
+ "version": "05ef3a21cf591fe96fa6f0c920935083c14809c46125e215bff4a63006d7149a",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Biologia",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Biologia · klasa VII szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Cząsteczki i organizmy",
+   "keys": [
+    "eu-year-pl-lower-vii-l01",
+    "eu-year-pl-lower-vii-l02",
+    "eu-year-pl-lower-vii-l03",
+    "eu-year-pl-lower-vii-l04",
+    "eu-year-pl-lower-vii-l05",
+    "eu-year-pl-lower-vii-l06",
+    "eu-year-pl-lower-vii-l07",
+    "eu-year-pl-lower-vii-l08"
+   ]
+  },
+  {
+   "title": "Ciało ludzkie i zdrowie",
+   "keys": [
+    "eu-year-pl-lower-vii-l09",
+    "eu-year-pl-lower-vii-l10",
+    "eu-year-pl-lower-vii-l11",
+    "eu-year-pl-lower-vii-l12",
+    "eu-year-pl-lower-vii-l13",
+    "eu-year-pl-lower-vii-l14",
+    "eu-year-pl-lower-vii-l15",
+    "eu-year-pl-lower-vii-l16"
+   ]
+  },
+  {
+   "title": "Środowisko i różnorodność",
+   "keys": [
+    "eu-year-pl-lower-vii-l17",
+    "eu-year-pl-lower-vii-l18",
+    "eu-year-pl-lower-vii-l19",
+    "eu-year-pl-lower-vii-l20",
+    "eu-year-pl-lower-vii-l21",
+    "eu-year-pl-lower-vii-l22",
+    "eu-year-pl-lower-vii-l23",
+    "eu-year-pl-lower-vii-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-vii-l01": {
+   "pl": {
+    "title": "Cząsteczka",
+    "theory": "Przedmiot Biologia bada cząsteczka z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie cząsteczka, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny cząsteczka w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia cząsteczka w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Cząsteczka i jakie ma znaczenie w przedmiocie. (Cząsteczka)",
+     "Jakie są podstawowe cechy Cząsteczka które trzeba zapamiętać? (Cząsteczka)",
+     "Podaj konkretny przykład Cząsteczka w studiowaniu przedmiotu. (Cząsteczka)",
+     "Dlaczego Cząsteczka jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Cząsteczka)",
+     "Wskaż kluczowe terminy, którymi można opisać Cząsteczka i jego pojęcie. (Cząsteczka)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Cząsteczka w języku przedmiotu? (Cząsteczka)",
+     "Która z podanych zdań prawidłowo definiuje Cząsteczka? (Cząsteczka)",
+     "Jak aplikuje się Cząsteczka na konkretnym przykładzie studium? (Cząsteczka)",
+     "Jaki krok jest kluczowy pracując z Cząsteczka? (Cząsteczka)",
+     "Opisz w dwóch zdaniach, dlaczego Cząsteczka ma centralną rolę. (Cząsteczka)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Cząsteczka i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Cząsteczka do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Cząsteczka.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Cząsteczka i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Cząsteczka",
+     "cecha Cząsteczka",
+     "przykład Cząsteczka",
+     "znaczenie Cząsteczka",
+     "sprawdzenie Cząsteczka"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l02": {
+   "pl": {
+    "title": "Jądro i DNA",
+    "theory": "Przedmiot Biologia bada jądro i dna z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie jądro i dna, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny jądro i dna w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia jądro i dna w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Jądro i DNA i jakie ma znaczenie w przedmiocie. (Jądro i DNA)",
+     "Jakie są podstawowe cechy Jądro i DNA które trzeba zapamiętać? (Jądro i DNA)",
+     "Podaj konkretny przykład Jądro i DNA w studiowaniu przedmiotu. (Jądro i DNA)",
+     "Dlaczego Jądro i DNA jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Jądro i DNA)",
+     "Wskaż kluczowe terminy, którymi można opisać Jądro i DNA i jego pojęcie. (Jądro i DNA)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Jądro i DNA w języku przedmiotu? (Jądro i DNA)",
+     "Która z podanych zdań prawidłowo definiuje Jądro i DNA? (Jądro i DNA)",
+     "Jak aplikuje się Jądro i DNA na konkretnym przykładzie studium? (Jądro i DNA)",
+     "Jaki krok jest kluczowy pracując z Jądro i DNA? (Jądro i DNA)",
+     "Opisz w dwóch zdaniach, dlaczego Jądro i DNA ma centralną rolę. (Jądro i DNA)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Jądro i DNA i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Jądro i DNA do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Jądro i DNA.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Jądro i DNA i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Jądro i DNA",
+     "cecha Jądro i DNA",
+     "przykład Jądro i DNA",
+     "znaczenie Jądro i DNA",
+     "sprawdzenie Jądro i DNA"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l03": {
+   "pl": {
+    "title": "Cząsteczki",
+    "theory": "Przedmiot Biologia bada cząsteczki z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie cząsteczki, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny cząsteczki w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia cząsteczki w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Cząsteczki i jakie ma znaczenie w przedmiocie. (Cząsteczki)",
+     "Jakie są podstawowe cechy Cząsteczki które trzeba zapamiętać? (Cząsteczki)",
+     "Podaj konkretny przykład Cząsteczki w studiowaniu przedmiotu. (Cząsteczki)",
+     "Dlaczego Cząsteczki jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Cząsteczki)",
+     "Wskaż kluczowe terminy, którymi można opisać Cząsteczki i jego pojęcie. (Cząsteczki)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Cząsteczki w języku przedmiotu? (Cząsteczki)",
+     "Która z podanych zdań prawidłowo definiuje Cząsteczki? (Cząsteczki)",
+     "Jak aplikuje się Cząsteczki na konkretnym przykładzie studium? (Cząsteczki)",
+     "Jaki krok jest kluczowy pracując z Cząsteczki? (Cząsteczki)",
+     "Opisz w dwóch zdaniach, dlaczego Cząsteczki ma centralną rolę. (Cząsteczki)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Cząsteczki i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Cząsteczki do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Cząsteczki.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Cząsteczki i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Cząsteczki",
+     "cecha Cząsteczki",
+     "przykład Cząsteczki",
+     "znaczenie Cząsteczki",
+     "sprawdzenie Cząsteczki"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l04": {
+   "pl": {
+    "title": "Tkaniny",
+    "theory": "Przedmiot Biologia bada tkaniny z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie tkaniny, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny tkaniny w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia tkaniny w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Tkaniny i jakie ma znaczenie w przedmiocie. (Tkaniny)",
+     "Jakie są podstawowe cechy Tkaniny które trzeba zapamiętać? (Tkaniny)",
+     "Podaj konkretny przykład Tkaniny w studiowaniu przedmiotu. (Tkaniny)",
+     "Dlaczego Tkaniny jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Tkaniny)",
+     "Wskaż kluczowe terminy, którymi można opisać Tkaniny i jego pojęcie. (Tkaniny)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Tkaniny w języku przedmiotu? (Tkaniny)",
+     "Która z podanych zdań prawidłowo definiuje Tkaniny? (Tkaniny)",
+     "Jak aplikuje się Tkaniny na konkretnym przykładzie studium? (Tkaniny)",
+     "Jaki krok jest kluczowy pracując z Tkaniny? (Tkaniny)",
+     "Opisz w dwóch zdaniach, dlaczego Tkaniny ma centralną rolę. (Tkaniny)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Tkaniny i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Tkaniny do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Tkaniny.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Tkaniny i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Tkaniny",
+     "cecha Tkaniny",
+     "przykład Tkaniny",
+     "znaczenie Tkaniny",
+     "sprawdzenie Tkaniny"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l05": {
+   "pl": {
+    "title": "Układ organów",
+    "theory": "Przedmiot Biologia bada układ organów z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ organów, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ organów w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ organów w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ organów i jakie ma znaczenie w przedmiocie. (Układ organów)",
+     "Jakie są podstawowe cechy Układ organów które trzeba zapamiętać? (Układ organów)",
+     "Podaj konkretny przykład Układ organów w studiowaniu przedmiotu. (Układ organów)",
+     "Dlaczego Układ organów jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ organów)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ organów i jego pojęcie. (Układ organów)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ organów w języku przedmiotu? (Układ organów)",
+     "Która z podanych zdań prawidłowo definiuje Układ organów? (Układ organów)",
+     "Jak aplikuje się Układ organów na konkretnym przykładzie studium? (Układ organów)",
+     "Jaki krok jest kluczowy pracując z Układ organów? (Układ organów)",
+     "Opisz w dwóch zdaniach, dlaczego Układ organów ma centralną rolę. (Układ organów)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ organów i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ organów do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ organów.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ organów i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ organów",
+     "cecha Układ organów",
+     "przykład Układ organów",
+     "znaczenie Układ organów",
+     "sprawdzenie Układ organów"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l06": {
+   "pl": {
+    "title": "Rozmnażanie roślin",
+    "theory": "Przedmiot Biologia bada rozmnażanie roślin z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rozmnażanie roślin, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rozmnażanie roślin w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rozmnażanie roślin w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rozmnażanie roślin i jakie ma znaczenie w przedmiocie. (Rozmnażanie roślin)",
+     "Jakie są podstawowe cechy Rozmnażanie roślin które trzeba zapamiętać? (Rozmnażanie roślin)",
+     "Podaj konkretny przykład Rozmnażanie roślin w studiowaniu przedmiotu. (Rozmnażanie roślin)",
+     "Dlaczego Rozmnażanie roślin jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rozmnażanie roślin)",
+     "Wskaż kluczowe terminy, którymi można opisać Rozmnażanie roślin i jego pojęcie. (Rozmnażanie roślin)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rozmnażanie roślin w języku przedmiotu? (Rozmnażanie roślin)",
+     "Która z podanych zdań prawidłowo definiuje Rozmnażanie roślin? (Rozmnażanie roślin)",
+     "Jak aplikuje się Rozmnażanie roślin na konkretnym przykładzie studium? (Rozmnażanie roślin)",
+     "Jaki krok jest kluczowy pracując z Rozmnażanie roślin? (Rozmnażanie roślin)",
+     "Opisz w dwóch zdaniach, dlaczego Rozmnażanie roślin ma centralną rolę. (Rozmnażanie roślin)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rozmnażanie roślin i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rozmnażanie roślin do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rozmnażanie roślin.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rozmnażanie roślin i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rozmnażanie roślin",
+     "cecha Rozmnażanie roślin",
+     "przykład Rozmnażanie roślin",
+     "znaczenie Rozmnażanie roślin",
+     "sprawdzenie Rozmnażanie roślin"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l07": {
+   "pl": {
+    "title": "Rozmnażanie zwierząt",
+    "theory": "Przedmiot Biologia bada rozmnażanie zwierząt z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rozmnażanie zwierząt, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rozmnażanie zwierząt w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rozmnażanie zwierząt w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rozmnażanie zwierząt i jakie ma znaczenie w przedmiocie. (Rozmnażanie zwierząt)",
+     "Jakie są podstawowe cechy Rozmnażanie zwierząt które trzeba zapamiętać? (Rozmnażanie zwierząt)",
+     "Podaj konkretny przykład Rozmnażanie zwierząt w studiowaniu przedmiotu. (Rozmnażanie zwierząt)",
+     "Dlaczego Rozmnażanie zwierząt jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rozmnażanie zwierząt)",
+     "Wskaż kluczowe terminy, którymi można opisać Rozmnażanie zwierząt i jego pojęcie. (Rozmnażanie zwierząt)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rozmnażanie zwierząt w języku przedmiotu? (Rozmnażanie zwierząt)",
+     "Która z podanych zdań prawidłowo definiuje Rozmnażanie zwierząt? (Rozmnażanie zwierząt)",
+     "Jak aplikuje się Rozmnażanie zwierząt na konkretnym przykładzie studium? (Rozmnażanie zwierząt)",
+     "Jaki krok jest kluczowy pracując z Rozmnażanie zwierząt? (Rozmnażanie zwierząt)",
+     "Opisz w dwóch zdaniach, dlaczego Rozmnażanie zwierząt ma centralną rolę. (Rozmnażanie zwierząt)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rozmnażanie zwierząt i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rozmnażanie zwierząt do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rozmnażanie zwierząt.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rozmnażanie zwierząt i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rozmnażanie zwierząt",
+     "cecha Rozmnażanie zwierząt",
+     "przykład Rozmnażanie zwierząt",
+     "znaczenie Rozmnażanie zwierząt",
+     "sprawdzenie Rozmnażanie zwierząt"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l08": {
+   "pl": {
+    "title": "Wzrost",
+    "theory": "Przedmiot Biologia bada wzrost z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wzrost, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wzrost w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wzrost w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wzrost i jakie ma znaczenie w przedmiocie. (Wzrost)",
+     "Jakie są podstawowe cechy Wzrost które trzeba zapamiętać? (Wzrost)",
+     "Podaj konkretny przykład Wzrost w studiowaniu przedmiotu. (Wzrost)",
+     "Dlaczego Wzrost jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wzrost)",
+     "Wskaż kluczowe terminy, którymi można opisać Wzrost i jego pojęcie. (Wzrost)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wzrost w języku przedmiotu? (Wzrost)",
+     "Która z podanych zdań prawidłowo definiuje Wzrost? (Wzrost)",
+     "Jak aplikuje się Wzrost na konkretnym przykładzie studium? (Wzrost)",
+     "Jaki krok jest kluczowy pracując z Wzrost? (Wzrost)",
+     "Opisz w dwóch zdaniach, dlaczego Wzrost ma centralną rolę. (Wzrost)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wzrost i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wzrost do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wzrost.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wzrost i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wzrost",
+     "cecha Wzrost",
+     "przykład Wzrost",
+     "znaczenie Wzrost",
+     "sprawdzenie Wzrost"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l09": {
+   "pl": {
+    "title": "Układ szkieletowy",
+    "theory": "Przedmiot Biologia bada układ szkieletowy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ szkieletowy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ szkieletowy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ szkieletowy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ szkieletowy i jakie ma znaczenie w przedmiocie. (Układ szkieletowy)",
+     "Jakie są podstawowe cechy Układ szkieletowy które trzeba zapamiętać? (Układ szkieletowy)",
+     "Podaj konkretny przykład Układ szkieletowy w studiowaniu przedmiotu. (Układ szkieletowy)",
+     "Dlaczego Układ szkieletowy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ szkieletowy)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ szkieletowy i jego pojęcie. (Układ szkieletowy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ szkieletowy w języku przedmiotu? (Układ szkieletowy)",
+     "Która z podanych zdań prawidłowo definiuje Układ szkieletowy? (Układ szkieletowy)",
+     "Jak aplikuje się Układ szkieletowy na konkretnym przykładzie studium? (Układ szkieletowy)",
+     "Jaki krok jest kluczowy pracując z Układ szkieletowy? (Układ szkieletowy)",
+     "Opisz w dwóch zdaniach, dlaczego Układ szkieletowy ma centralną rolę. (Układ szkieletowy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ szkieletowy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ szkieletowy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ szkieletowy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ szkieletowy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ szkieletowy",
+     "cecha Układ szkieletowy",
+     "przykład Układ szkieletowy",
+     "znaczenie Układ szkieletowy",
+     "sprawdzenie Układ szkieletowy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l10": {
+   "pl": {
+    "title": "Układ mięśni",
+    "theory": "Przedmiot Biologia bada układ mięśni z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ mięśni, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ mięśni w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ mięśni w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ mięśni i jakie ma znaczenie w przedmiocie. (Układ mięśni)",
+     "Jakie są podstawowe cechy Układ mięśni które trzeba zapamiętać? (Układ mięśni)",
+     "Podaj konkretny przykład Układ mięśni w studiowaniu przedmiotu. (Układ mięśni)",
+     "Dlaczego Układ mięśni jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ mięśni)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ mięśni i jego pojęcie. (Układ mięśni)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ mięśni w języku przedmiotu? (Układ mięśni)",
+     "Która z podanych zdań prawidłowo definiuje Układ mięśni? (Układ mięśni)",
+     "Jak aplikuje się Układ mięśni na konkretnym przykładzie studium? (Układ mięśni)",
+     "Jaki krok jest kluczowy pracując z Układ mięśni? (Układ mięśni)",
+     "Opisz w dwóch zdaniach, dlaczego Układ mięśni ma centralną rolę. (Układ mięśni)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ mięśni i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ mięśni do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ mięśni.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ mięśni i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ mięśni",
+     "cecha Układ mięśni",
+     "przykład Układ mięśni",
+     "znaczenie Układ mięśni",
+     "sprawdzenie Układ mięśni"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l11": {
+   "pl": {
+    "title": "Układ krążenia",
+    "theory": "Przedmiot Biologia bada układ krążenia z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ krążenia, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ krążenia w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ krążenia w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ krążenia i jakie ma znaczenie w przedmiocie. (Układ krążenia)",
+     "Jakie są podstawowe cechy Układ krążenia które trzeba zapamiętać? (Układ krążenia)",
+     "Podaj konkretny przykład Układ krążenia w studiowaniu przedmiotu. (Układ krążenia)",
+     "Dlaczego Układ krążenia jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ krążenia)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ krążenia i jego pojęcie. (Układ krążenia)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ krążenia w języku przedmiotu? (Układ krążenia)",
+     "Która z podanych zdań prawidłowo definiuje Układ krążenia? (Układ krążenia)",
+     "Jak aplikuje się Układ krążenia na konkretnym przykładzie studium? (Układ krążenia)",
+     "Jaki krok jest kluczowy pracując z Układ krążenia? (Układ krążenia)",
+     "Opisz w dwóch zdaniach, dlaczego Układ krążenia ma centralną rolę. (Układ krążenia)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ krążenia i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ krążenia do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ krążenia.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ krążenia i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ krążenia",
+     "cecha Układ krążenia",
+     "przykład Układ krążenia",
+     "znaczenie Układ krążenia",
+     "sprawdzenie Układ krążenia"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l12": {
+   "pl": {
+    "title": "Układ oddechowy",
+    "theory": "Przedmiot Biologia bada układ oddechowy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ oddechowy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ oddechowy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ oddechowy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ oddechowy i jakie ma znaczenie w przedmiocie. (Układ oddechowy)",
+     "Jakie są podstawowe cechy Układ oddechowy które trzeba zapamiętać? (Układ oddechowy)",
+     "Podaj konkretny przykład Układ oddechowy w studiowaniu przedmiotu. (Układ oddechowy)",
+     "Dlaczego Układ oddechowy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ oddechowy)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ oddechowy i jego pojęcie. (Układ oddechowy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ oddechowy w języku przedmiotu? (Układ oddechowy)",
+     "Która z podanych zdań prawidłowo definiuje Układ oddechowy? (Układ oddechowy)",
+     "Jak aplikuje się Układ oddechowy na konkretnym przykładzie studium? (Układ oddechowy)",
+     "Jaki krok jest kluczowy pracując z Układ oddechowy? (Układ oddechowy)",
+     "Opisz w dwóch zdaniach, dlaczego Układ oddechowy ma centralną rolę. (Układ oddechowy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ oddechowy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ oddechowy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ oddechowy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ oddechowy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ oddechowy",
+     "cecha Układ oddechowy",
+     "przykład Układ oddechowy",
+     "znaczenie Układ oddechowy",
+     "sprawdzenie Układ oddechowy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l13": {
+   "pl": {
+    "title": "Układ trawny",
+    "theory": "Przedmiot Biologia bada układ trawny z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ trawny, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ trawny w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ trawny w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ trawny i jakie ma znaczenie w przedmiocie. (Układ trawny)",
+     "Jakie są podstawowe cechy Układ trawny które trzeba zapamiętać? (Układ trawny)",
+     "Podaj konkretny przykład Układ trawny w studiowaniu przedmiotu. (Układ trawny)",
+     "Dlaczego Układ trawny jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ trawny)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ trawny i jego pojęcie. (Układ trawny)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ trawny w języku przedmiotu? (Układ trawny)",
+     "Która z podanych zdań prawidłowo definiuje Układ trawny? (Układ trawny)",
+     "Jak aplikuje się Układ trawny na konkretnym przykładzie studium? (Układ trawny)",
+     "Jaki krok jest kluczowy pracując z Układ trawny? (Układ trawny)",
+     "Opisz w dwóch zdaniach, dlaczego Układ trawny ma centralną rolę. (Układ trawny)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ trawny i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ trawny do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ trawny.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ trawny i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ trawny",
+     "cecha Układ trawny",
+     "przykład Układ trawny",
+     "znaczenie Układ trawny",
+     "sprawdzenie Układ trawny"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l14": {
+   "pl": {
+    "title": "Układ nerwowy",
+    "theory": "Przedmiot Biologia bada układ nerwowy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ nerwowy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ nerwowy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ nerwowy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ nerwowy i jakie ma znaczenie w przedmiocie. (Układ nerwowy)",
+     "Jakie są podstawowe cechy Układ nerwowy które trzeba zapamiętać? (Układ nerwowy)",
+     "Podaj konkretny przykład Układ nerwowy w studiowaniu przedmiotu. (Układ nerwowy)",
+     "Dlaczego Układ nerwowy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ nerwowy)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ nerwowy i jego pojęcie. (Układ nerwowy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ nerwowy w języku przedmiotu? (Układ nerwowy)",
+     "Która z podanych zdań prawidłowo definiuje Układ nerwowy? (Układ nerwowy)",
+     "Jak aplikuje się Układ nerwowy na konkretnym przykładzie studium? (Układ nerwowy)",
+     "Jaki krok jest kluczowy pracując z Układ nerwowy? (Układ nerwowy)",
+     "Opisz w dwóch zdaniach, dlaczego Układ nerwowy ma centralną rolę. (Układ nerwowy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ nerwowy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ nerwowy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ nerwowy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ nerwowy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ nerwowy",
+     "cecha Układ nerwowy",
+     "przykład Układ nerwowy",
+     "znaczenie Układ nerwowy",
+     "sprawdzenie Układ nerwowy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l15": {
+   "pl": {
+    "title": "Układ hormonalny",
+    "theory": "Przedmiot Biologia bada układ hormonalny z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie układ hormonalny, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny układ hormonalny w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia układ hormonalny w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Układ hormonalny i jakie ma znaczenie w przedmiocie. (Układ hormonalny)",
+     "Jakie są podstawowe cechy Układ hormonalny które trzeba zapamiętać? (Układ hormonalny)",
+     "Podaj konkretny przykład Układ hormonalny w studiowaniu przedmiotu. (Układ hormonalny)",
+     "Dlaczego Układ hormonalny jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Układ hormonalny)",
+     "Wskaż kluczowe terminy, którymi można opisać Układ hormonalny i jego pojęcie. (Układ hormonalny)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Układ hormonalny w języku przedmiotu? (Układ hormonalny)",
+     "Która z podanych zdań prawidłowo definiuje Układ hormonalny? (Układ hormonalny)",
+     "Jak aplikuje się Układ hormonalny na konkretnym przykładzie studium? (Układ hormonalny)",
+     "Jaki krok jest kluczowy pracując z Układ hormonalny? (Układ hormonalny)",
+     "Opisz w dwóch zdaniach, dlaczego Układ hormonalny ma centralną rolę. (Układ hormonalny)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Układ hormonalny i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Układ hormonalny do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Układ hormonalny.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Układ hormonalny i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Układ hormonalny",
+     "cecha Układ hormonalny",
+     "przykład Układ hormonalny",
+     "znaczenie Układ hormonalny",
+     "sprawdzenie Układ hormonalny"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l16": {
+   "pl": {
+    "title": "Zdrowie i higiena",
+    "theory": "Przedmiot Biologia bada zdrowie i higiena z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zdrowie i higiena, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zdrowie i higiena w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zdrowie i higiena w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zdrowie i higiena i jakie ma znaczenie w przedmiocie. (Zdrowie i higiena)",
+     "Jakie są podstawowe cechy Zdrowie i higiena które trzeba zapamiętać? (Zdrowie i higiena)",
+     "Podaj konkretny przykład Zdrowie i higiena w studiowaniu przedmiotu. (Zdrowie i higiena)",
+     "Dlaczego Zdrowie i higiena jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zdrowie i higiena)",
+     "Wskaż kluczowe terminy, którymi można opisać Zdrowie i higiena i jego pojęcie. (Zdrowie i higiena)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zdrowie i higiena w języku przedmiotu? (Zdrowie i higiena)",
+     "Która z podanych zdań prawidłowo definiuje Zdrowie i higiena? (Zdrowie i higiena)",
+     "Jak aplikuje się Zdrowie i higiena na konkretnym przykładzie studium? (Zdrowie i higiena)",
+     "Jaki krok jest kluczowy pracując z Zdrowie i higiena? (Zdrowie i higiena)",
+     "Opisz w dwóch zdaniach, dlaczego Zdrowie i higiena ma centralną rolę. (Zdrowie i higiena)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zdrowie i higiena i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zdrowie i higiena do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zdrowie i higiena.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zdrowie i higiena i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zdrowie i higiena",
+     "cecha Zdrowie i higiena",
+     "przykład Zdrowie i higiena",
+     "znaczenie Zdrowie i higiena",
+     "sprawdzenie Zdrowie i higiena"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l17": {
+   "pl": {
+    "title": "Ekosistem",
+    "theory": "Przedmiot Biologia bada ekosistem z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ekosistem, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ekosistem w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ekosistem w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ekosistem i jakie ma znaczenie w przedmiocie. (Ekosistem)",
+     "Jakie są podstawowe cechy Ekosistem które trzeba zapamiętać? (Ekosistem)",
+     "Podaj konkretny przykład Ekosistem w studiowaniu przedmiotu. (Ekosistem)",
+     "Dlaczego Ekosistem jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ekosistem)",
+     "Wskaż kluczowe terminy, którymi można opisać Ekosistem i jego pojęcie. (Ekosistem)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ekosistem w języku przedmiotu? (Ekosistem)",
+     "Która z podanych zdań prawidłowo definiuje Ekosistem? (Ekosistem)",
+     "Jak aplikuje się Ekosistem na konkretnym przykładzie studium? (Ekosistem)",
+     "Jaki krok jest kluczowy pracując z Ekosistem? (Ekosistem)",
+     "Opisz w dwóch zdaniach, dlaczego Ekosistem ma centralną rolę. (Ekosistem)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ekosistem i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ekosistem do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ekosistem.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ekosistem i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ekosistem",
+     "cecha Ekosistem",
+     "przykład Ekosistem",
+     "znaczenie Ekosistem",
+     "sprawdzenie Ekosistem"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l18": {
+   "pl": {
+    "title": "Łańcuchy",
+    "theory": "Przedmiot Biologia bada łańcuchy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie łańcuchy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny łańcuchy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia łańcuchy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Łańcuchy i jakie ma znaczenie w przedmiocie. (Łańcuchy)",
+     "Jakie są podstawowe cechy Łańcuchy które trzeba zapamiętać? (Łańcuchy)",
+     "Podaj konkretny przykład Łańcuchy w studiowaniu przedmiotu. (Łańcuchy)",
+     "Dlaczego Łańcuchy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Łańcuchy)",
+     "Wskaż kluczowe terminy, którymi można opisać Łańcuchy i jego pojęcie. (Łańcuchy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Łańcuchy w języku przedmiotu? (Łańcuchy)",
+     "Która z podanych zdań prawidłowo definiuje Łańcuchy? (Łańcuchy)",
+     "Jak aplikuje się Łańcuchy na konkretnym przykładzie studium? (Łańcuchy)",
+     "Jaki krok jest kluczowy pracując z Łańcuchy? (Łańcuchy)",
+     "Opisz w dwóch zdaniach, dlaczego Łańcuchy ma centralną rolę. (Łańcuchy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Łańcuchy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Łańcuchy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Łańcuchy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Łańcuchy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Łańcuchy",
+     "cecha Łańcuchy",
+     "przykład Łańcuchy",
+     "znaczenie Łańcuchy",
+     "sprawdzenie Łańcuchy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l19": {
+   "pl": {
+    "title": "Różnorodność",
+    "theory": "Przedmiot Biologia bada różnorodność z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie różnorodność, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny różnorodność w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia różnorodność w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Różnorodność i jakie ma znaczenie w przedmiocie. (Różnorodność)",
+     "Jakie są podstawowe cechy Różnorodność które trzeba zapamiętać? (Różnorodność)",
+     "Podaj konkretny przykład Różnorodność w studiowaniu przedmiotu. (Różnorodność)",
+     "Dlaczego Różnorodność jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Różnorodność)",
+     "Wskaż kluczowe terminy, którymi można opisać Różnorodność i jego pojęcie. (Różnorodność)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Różnorodność w języku przedmiotu? (Różnorodność)",
+     "Która z podanych zdań prawidłowo definiuje Różnorodność? (Różnorodność)",
+     "Jak aplikuje się Różnorodność na konkretnym przykładzie studium? (Różnorodność)",
+     "Jaki krok jest kluczowy pracując z Różnorodność? (Różnorodność)",
+     "Opisz w dwóch zdaniach, dlaczego Różnorodność ma centralną rolę. (Różnorodność)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Różnorodność i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Różnorodność do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Różnorodność.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Różnorodność i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Różnorodność",
+     "cecha Różnorodność",
+     "przykład Różnorodność",
+     "znaczenie Różnorodność",
+     "sprawdzenie Różnorodność"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l20": {
+   "pl": {
+    "title": "Woda i powietrze",
+    "theory": "Przedmiot Biologia bada woda i powietrze z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie woda i powietrze, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny woda i powietrze w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia woda i powietrze w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Woda i powietrze i jakie ma znaczenie w przedmiocie. (Woda i powietrze)",
+     "Jakie są podstawowe cechy Woda i powietrze które trzeba zapamiętać? (Woda i powietrze)",
+     "Podaj konkretny przykład Woda i powietrze w studiowaniu przedmiotu. (Woda i powietrze)",
+     "Dlaczego Woda i powietrze jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Woda i powietrze)",
+     "Wskaż kluczowe terminy, którymi można opisać Woda i powietrze i jego pojęcie. (Woda i powietrze)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Woda i powietrze w języku przedmiotu? (Woda i powietrze)",
+     "Która z podanych zdań prawidłowo definiuje Woda i powietrze? (Woda i powietrze)",
+     "Jak aplikuje się Woda i powietrze na konkretnym przykładzie studium? (Woda i powietrze)",
+     "Jaki krok jest kluczowy pracując z Woda i powietrze? (Woda i powietrze)",
+     "Opisz w dwóch zdaniach, dlaczego Woda i powietrze ma centralną rolę. (Woda i powietrze)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Woda i powietrze i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Woda i powietrze do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Woda i powietrze.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Woda i powietrze i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Woda i powietrze",
+     "cecha Woda i powietrze",
+     "przykład Woda i powietrze",
+     "znaczenie Woda i powietrze",
+     "sprawdzenie Woda i powietrze"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l21": {
+   "pl": {
+    "title": "Waste i recykling",
+    "theory": "Przedmiot Biologia bada waste i recykling z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie waste i recykling, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny waste i recykling w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia waste i recykling w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Waste i recykling i jakie ma znaczenie w przedmiocie. (Waste i recykling)",
+     "Jakie są podstawowe cechy Waste i recykling które trzeba zapamiętać? (Waste i recykling)",
+     "Podaj konkretny przykład Waste i recykling w studiowaniu przedmiotu. (Waste i recykling)",
+     "Dlaczego Waste i recykling jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Waste i recykling)",
+     "Wskaż kluczowe terminy, którymi można opisać Waste i recykling i jego pojęcie. (Waste i recykling)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Waste i recykling w języku przedmiotu? (Waste i recykling)",
+     "Która z podanych zdań prawidłowo definiuje Waste i recykling? (Waste i recykling)",
+     "Jak aplikuje się Waste i recykling na konkretnym przykładzie studium? (Waste i recykling)",
+     "Jaki krok jest kluczowy pracując z Waste i recykling? (Waste i recykling)",
+     "Opisz w dwóch zdaniach, dlaczego Waste i recykling ma centralną rolę. (Waste i recykling)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Waste i recykling i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Waste i recykling do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Waste i recykling.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Waste i recykling i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Waste i recykling",
+     "cecha Waste i recykling",
+     "przykład Waste i recykling",
+     "znaczenie Waste i recykling",
+     "sprawdzenie Waste i recykling"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l22": {
+   "pl": {
+    "title": "Ochrona natury",
+    "theory": "Przedmiot Biologia bada ochrona natury z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ochrona natury, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ochrona natury w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ochrona natury w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ochrona natury i jakie ma znaczenie w przedmiocie. (Ochrona natury)",
+     "Jakie są podstawowe cechy Ochrona natury które trzeba zapamiętać? (Ochrona natury)",
+     "Podaj konkretny przykład Ochrona natury w studiowaniu przedmiotu. (Ochrona natury)",
+     "Dlaczego Ochrona natury jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ochrona natury)",
+     "Wskaż kluczowe terminy, którymi można opisać Ochrona natury i jego pojęcie. (Ochrona natury)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ochrona natury w języku przedmiotu? (Ochrona natury)",
+     "Która z podanych zdań prawidłowo definiuje Ochrona natury? (Ochrona natury)",
+     "Jak aplikuje się Ochrona natury na konkretnym przykładzie studium? (Ochrona natury)",
+     "Jaki krok jest kluczowy pracując z Ochrona natury? (Ochrona natury)",
+     "Opisz w dwóch zdaniach, dlaczego Ochrona natury ma centralną rolę. (Ochrona natury)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ochrona natury i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ochrona natury do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ochrona natury.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ochrona natury i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ochrona natury",
+     "cecha Ochrona natury",
+     "przykład Ochrona natury",
+     "znaczenie Ochrona natury",
+     "sprawdzenie Ochrona natury"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l23": {
+   "pl": {
+    "title": "Klimat",
+    "theory": "Przedmiot Biologia bada klimat z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie klimat, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny klimat w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia klimat w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Klimat i jakie ma znaczenie w przedmiocie. (Klimat)",
+     "Jakie są podstawowe cechy Klimat które trzeba zapamiętać? (Klimat)",
+     "Podaj konkretny przykład Klimat w studiowaniu przedmiotu. (Klimat)",
+     "Dlaczego Klimat jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Klimat)",
+     "Wskaż kluczowe terminy, którymi można opisać Klimat i jego pojęcie. (Klimat)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Klimat w języku przedmiotu? (Klimat)",
+     "Która z podanych zdań prawidłowo definiuje Klimat? (Klimat)",
+     "Jak aplikuje się Klimat na konkretnym przykładzie studium? (Klimat)",
+     "Jaki krok jest kluczowy pracując z Klimat? (Klimat)",
+     "Opisz w dwóch zdaniach, dlaczego Klimat ma centralną rolę. (Klimat)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Klimat i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Klimat do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Klimat.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Klimat i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Klimat",
+     "cecha Klimat",
+     "przykład Klimat",
+     "znaczenie Klimat",
+     "sprawdzenie Klimat"
+    ]
+   }
+  },
+  "eu-year-pl-lower-vii-l24": {
+   "pl": {
+    "title": "Zrównoważony rozwój",
+    "theory": "Przedmiot Biologia bada zrównoważony rozwój z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zrównoważony rozwój, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zrównoważony rozwój w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zrównoważony rozwój w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zrównoważony rozwój i jakie ma znaczenie w przedmiocie. (Zrównoważony rozwój)",
+     "Jakie są podstawowe cechy Zrównoważony rozwój które trzeba zapamiętać? (Zrównoważony rozwój)",
+     "Podaj konkretny przykład Zrównoważony rozwój w studiowaniu przedmiotu. (Zrównoważony rozwój)",
+     "Dlaczego Zrównoważony rozwój jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zrównoważony rozwój)",
+     "Wskaż kluczowe terminy, którymi można opisać Zrównoważony rozwój i jego pojęcie. (Zrównoważony rozwój)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zrównoważony rozwój w języku przedmiotu? (Zrównoważony rozwój)",
+     "Która z podanych zdań prawidłowo definiuje Zrównoważony rozwój? (Zrównoważony rozwój)",
+     "Jak aplikuje się Zrównoważony rozwój na konkretnym przykładzie studium? (Zrównoważony rozwój)",
+     "Jaki krok jest kluczowy pracując z Zrównoważony rozwój? (Zrównoważony rozwój)",
+     "Opisz w dwóch zdaniach, dlaczego Zrównoważony rozwój ma centralną rolę. (Zrównoważony rozwój)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zrównoważony rozwój i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zrównoważony rozwój do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zrównoważony rozwój.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zrównoważony rozwój i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zrównoważony rozwój",
+     "cecha Zrównoważony rozwój",
+     "przykład Zrównoważony rozwój",
+     "znaczenie Zrównoważony rozwój",
+     "sprawdzenie Zrównoważony rozwój"
+    ]
+   }
+  }
+ }
+}

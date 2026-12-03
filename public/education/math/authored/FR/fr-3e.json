@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "3e",
+ "version": "e15d9d533f09ef13650b14155ebaf830e257805e7b7daea1f264bb26b3af71bc",
+ "source": "https://www.education.gouv.fr/les-programmes-du-college-470408",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 4 (BO spécial n° 11 du 26 novembre 2015, en vigueur en 3e jusqu’à l’entrée en application du nouveau programme en 2028-2029) : nombres et calculs, organisation et gestion de données, fonctions, grandeurs et mesures, espace et géométrie, algorithmique et programmation",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · 3e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres et calcul littéral",
+   "keys": [
+    "eu-year-fr-lower-3e-l01",
+    "eu-year-fr-lower-3e-l02",
+    "eu-year-fr-lower-3e-l03",
+    "eu-year-fr-lower-3e-l04",
+    "eu-year-fr-lower-3e-l05",
+    "eu-year-fr-lower-3e-l06"
+   ]
+  },
+  {
+   "title": "Fonctions et données",
+   "keys": [
+    "eu-year-fr-lower-3e-l07",
+    "eu-year-fr-lower-3e-l08",
+    "eu-year-fr-lower-3e-l09",
+    "eu-year-fr-lower-3e-l10",
+    "eu-year-fr-lower-3e-l11",
+    "eu-year-fr-lower-3e-l12"
+   ]
+  },
+  {
+   "title": "Géométrie",
+   "keys": [
+    "eu-year-fr-lower-3e-l13",
+    "eu-year-fr-lower-3e-l14",
+    "eu-year-fr-lower-3e-l15",
+    "eu-year-fr-lower-3e-l16",
+    "eu-year-fr-lower-3e-l17",
+    "eu-year-fr-lower-3e-l18"
+   ]
+  },
+  {
+   "title": "Grandeurs et problèmes",
+   "keys": [
+    "eu-year-fr-lower-3e-l19",
+    "eu-year-fr-lower-3e-l20",
+    "eu-year-fr-lower-3e-l21",
+    "eu-year-fr-lower-3e-l22",
+    "eu-year-fr-lower-3e-l23",
+    "eu-year-fr-lower-3e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-3e-l01": {
+   "fr": {
+    "title": "Arithmétique : nombres premiers et fractions irréductibles",
+    "theory": "Tout entier supérieur à 1 se décompose de façon unique en produit de facteurs premiers. Cela permet de trouver les diviseurs communs de deux nombres et de rendre une fraction irréductible en divisant par tous les facteurs communs.",
+    "sample": "La fraction 84/126 rendue irréductible donne 2/3.",
+    "worked": "84 = 2² × 3 × 7 et 126 = 2 × 3² × 7. Facteurs communs : 2 × 3 × 7 = 42. Donc 84/126 = 2/3.",
+    "exercises": [
+     "Décompose 360 en facteurs premiers.",
+     "Rends irréductible 150/225.",
+     "Trouve le plus grand diviseur commun de 48 et 72.",
+     "Un fleuriste a 84 roses et 60 tulipes : nombre maximal de bouquets identiques ?",
+     "91 est-il premier ?"
+    ],
+    "test": [
+     "Décomposition de 18 ?",
+     "Plus grand diviseur commun de 12 et 18 ?",
+     "Rends irréductible 10/15.",
+     "97 est-il premier ?",
+     "Combien de diviseurs a un nombre premier ?"
+    ],
+    "steps": [
+     "Décompose chaque nombre en facteurs premiers.",
+     "Repère les facteurs communs.",
+     "Simplifie ou conclus."
+    ],
+    "answers": [
+     "2 × 3²",
+     "6",
+     "2/3",
+     "oui",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l02": {
+   "fr": {
+    "title": "Identités remarquables",
+    "theory": "Trois égalités sont utiles : (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Elles servent à développer rapidement et à factoriser.",
+    "sample": "Le développement (x + 5)² = x² + 10x + 25.",
+    "worked": "Avec a = x et b = 5 : a² = x², 2ab = 2 × x × 5 = 10x et b² = 25.",
+    "exercises": [
+     "Développe (2x − 3)².",
+     "Développe (x + 7)(x − 7).",
+     "Factorise x² − 49.",
+     "Factorise 9x² + 12x + 4.",
+     "Calcule mentalement 101² avec une identité."
+    ],
+    "test": [
+     "Développe (x + 1)².",
+     "Développe (x − 2)².",
+     "Factorise x² − 1.",
+     "Calcule 99 × 101 avec (a − b)(a + b).",
+     "Développe (x + 3)(x − 3)."
+    ],
+    "steps": [
+     "D’abord : Reconnais la forme.",
+     "Ensuite : Identifie a et b.",
+     "Applique l’identité."
+    ],
+    "answers": [
+     "x² + 2x + 1",
+     "x² − 4x + 4",
+     "(x − 1)(x + 1)",
+     "9 999",
+     "x² − 9"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l03": {
+   "fr": {
+    "title": "Équations produit et inéquations",
+    "theory": "Un produit est nul si et seulement si l’un de ses facteurs est nul : (x − 2)(x + 5) = 0 donne x = 2 ou x = −5. Une inéquation se résout comme une équation, mais on change le sens quand on multiplie ou divise par un négatif.",
+    "sample": "L’inéquation −2x + 6 > 0 a pour solutions x < 3.",
+    "worked": "On soustrait 6 : −2x > −6. On divise par −2, nombre négatif, donc on change le sens : x < 3.",
+    "exercises": [
+     "Résous (3x − 6)(x + 4) = 0.",
+     "Résous x² = 25.",
+     "Résous 4x − 7 ≤ 9.",
+     "Résous −3x + 1 > 10.",
+     "Factorise puis résous x² − 9 = 0."
+    ],
+    "test": [
+     "Solutions de x(x − 1) = 0 ?",
+     "Solutions de x² = 16 ?",
+     "Résous 2x > 8.",
+     "Résous −x < 4.",
+     "Un produit est nul si ?"
+    ],
+    "steps": [
+     "Factorise ou isole x.",
+     "Applique la règle du produit nul ou les règles d’inégalité.",
+     "Vérifie et écris les solutions."
+    ],
+    "answers": [
+     "0 ou 1",
+     "4 ou −4",
+     "x > 4",
+     "x > −4",
+     "un de ses facteurs est nul"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l04": {
+   "fr": {
+    "title": "Puissances et racines",
+    "theory": "Les règles des puissances : aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ. Pour a et b positifs, √(a × b) = √a × √b. On utilise la notation scientifique pour comparer des ordres de grandeur.",
+    "sample": "Le calcul 10⁵ × 10⁻² = 10³.",
+    "worked": "On additionne les exposants car les bases sont égales : 5 + (−2) = 3. Donc 10⁵ × 10⁻² = 10³ = 1 000.",
+    "exercises": [
+     "Calcule 2³ × 2⁴.",
+     "Simplifie 10⁸ ÷ 10³.",
+     "Calcule (3²)³.",
+     "Simplifie √50.",
+     "Calcule (4 × 10⁵) × (2 × 10⁻⁸) en notation scientifique."
+    ],
+    "test": [
+     "Calcule 10² × 10³.",
+     "Calcule 5⁶ ÷ 5⁴.",
+     "Calcule (2²)².",
+     "√4 × √9 ?",
+     "Simplifie √12."
+    ],
+    "steps": [
+     "Vérifie que les bases sont égales.",
+     "Ensuite : Applique la règle.",
+     "Écris le résultat simplifié."
+    ],
+    "answers": [
+     "10⁵",
+     "25",
+     "16",
+     "6",
+     "2√3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l05": {
+   "fr": {
+    "title": "Programmes de calcul et preuve algébrique",
+    "theory": "Pour prouver qu’un programme de calcul donne toujours le même type de résultat, on le traduit par une expression littérale et on la transforme. Par exemple, n² − (n − 1)(n + 1) = 1 pour tout n.",
+    "sample": "Pour tout nombre n, (n + 1)² − n² = 2n + 1.",
+    "worked": "On développe : (n + 1)² = n² + 2n + 1. On soustrait n² : il reste 2n + 1, ce qui est toujours un nombre impair si n est entier.",
+    "exercises": [
+     "Prouve que la somme de trois entiers consécutifs est un multiple de 3.",
+     "Prouve que le produit de deux impairs est impair.",
+     "Traduis un programme de calcul et simplifie.",
+     "Trouve le nombre de départ donnant 0.",
+     "Montre que deux programmes donnent le même résultat."
+    ],
+    "test": [
+     "Écriture d’un nombre pair ?",
+     "Écriture d’un nombre impair ?",
+     "(n + 1)² − n² pour n = 3 ?",
+     "n + (n + 1) + (n + 2) se simplifie en ?",
+     "Un exemple suffit-il pour prouver ?"
+    ],
+    "steps": [
+     "Choisis une lettre pour le nombre de départ.",
+     "Ensuite : Écris l’expression.",
+     "Développe et conclus."
+    ],
+    "answers": [
+     "2n",
+     "2n + 1",
+     "7",
+     "3n + 3",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l06": {
+   "fr": {
+    "title": "Problèmes et mise en équation",
+    "theory": "On modélise une situation par une équation ou une inéquation, on la résout et on interprète la solution dans le contexte. On vérifie que la solution a du sens : une longueur doit être positive, un nombre de personnes entier.",
+    "sample": "Le périmètre d’un rectangle est 50 cm et sa longueur dépasse sa largeur de 7 cm. Largeur : 9 cm.",
+    "worked": "Si x est la largeur : 2(x + x + 7) = 50, donc 4x + 14 = 50, 4x = 36, x = 9. Longueur 16 cm.",
+    "exercises": [
+     "Un forfait coûte 15 € plus 0,10 € par SMS. Combien de SMS pour 22 € ?",
+     "Un nombre a un carré égal à son triple. Lesquels ?",
+     "Un abonnement est plus avantageux à partir de combien de séances ?",
+     "Un père a 3 fois l’âge de son fils ; dans 12 ans, il en aura le double. Âges ?",
+     "Mets en inéquation un budget."
+    ],
+    "test": [
+     "x + x + 7 = 23 donne x = ?",
+     "Nombre dont le double augmenté de 3 vaut 11 ?",
+     "Une longueur peut-elle être négative ?",
+     "2x ≤ 10 donne ?",
+     "Largeur si l’aire 24 cm² et la longueur 6 cm ?"
+    ],
+    "steps": [
+     "D’abord : Choisis l’inconnue.",
+     "Ensuite : Écris l’équation.",
+     "Résous et interprète."
+    ],
+    "answers": [
+     "8",
+     "4",
+     "non",
+     "x ≤ 5",
+     "4 cm"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l07": {
+   "fr": {
+    "title": "Fonctions linéaires",
+    "theory": "Une fonction linéaire s’écrit f(x) = ax. Elle modélise une situation de proportionnalité de coefficient a. Sa représentation graphique est une droite passant par l’origine.",
+    "sample": "La fonction f(x) = 1,5x donne f(4) = 6.",
+    "worked": "On multiplie 4 par le coefficient 1,5 : 1,5 × 4 = 6. Le point (4 ; 6) est sur la droite passant par l’origine.",
+    "exercises": [
+     "Trouve le coefficient de f si f(5) = 20.",
+     "Trace la droite de f(x) = −2x.",
+     "Un prix est de 2,30 €/kg : écris la fonction.",
+     "Une hausse de 5 % correspond à quelle fonction linéaire ?",
+     "Lis le coefficient sur un graphique."
+    ],
+    "test": [
+     "Image de 3 par f(x) = 2x ?",
+     "Coefficient de f(x) = −x ?",
+     "La droite passe par quel point ?",
+     "Antécédent de 12 par f(x) = 4x ?",
+     "Fonction pour une baisse de 10 % ?"
+    ],
+    "steps": [
+     "Repère le coefficient.",
+     "Ensuite : Calcule des images.",
+     "Trace la droite par l’origine."
+    ],
+    "answers": [
+     "6",
+     "−1",
+     "l’origine",
+     "3",
+     "f(x) = 0,9x"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l08": {
+   "fr": {
+    "title": "Fonctions affines",
+    "theory": "Une fonction affine s’écrit f(x) = ax + b. Sa représentation graphique est une droite ; a est le coefficient directeur et b l’ordonnée à l’origine. Les accroissements de f sont proportionnels à ceux de x.",
+    "sample": "La fonction f(x) = 3x − 2 coupe l’axe des ordonnées en −2.",
+    "worked": "Pour x = 0, f(0) = 3 × 0 − 2 = −2 : la droite passe par (0 ; −2). Le coefficient 3 indique qu’elle monte de 3 quand x augmente de 1.",
+    "exercises": [
+     "Trace la droite de g(x) = −x + 4.",
+     "Trouve la fonction affine telle que f(0) = 1 et f(2) = 7.",
+     "Compare deux tarifs avec des fonctions affines.",
+     "Résous graphiquement f(x) = g(x).",
+     "Calcule le coefficient directeur entre (1 ; 3) et (4 ; 9)."
+    ],
+    "test": [
+     "Ordonnée à l’origine de f(x) = 2x + 5 ?",
+     "Coefficient directeur de f(x) = −3x + 1 ?",
+     "f(2) pour f(x) = x − 4 ?",
+     "Une fonction linéaire est-elle affine ?",
+     "Antécédent de 0 par f(x) = 2x − 6 ?"
+    ],
+    "steps": [
+     "D’abord : Identifie a et b.",
+     "Calcule deux points.",
+     "Pour finir : Trace la droite."
+    ],
+    "answers": [
+     "5",
+     "−3",
+     "−2",
+     "oui",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l09": {
+   "fr": {
+    "title": "Lire et utiliser des fonctions",
+    "theory": "À partir d’un graphique, on lit des images, des antécédents, des maximums et le sens de variation. On résout graphiquement des équations f(x) = k en lisant les abscisses des points d’intersection.",
+    "sample": "Sur la courbe d’une hauteur de balle, on lit qu’elle atteint 5 m à 1 s.",
+    "worked": "On repère l’abscisse 1 sur l’axe horizontal, on monte jusqu’à la courbe et on lit l’ordonnée 5 sur l’axe vertical.",
+    "exercises": [
+     "Lis les antécédents de 2 sur une courbe donnée.",
+     "Repère le maximum d’une fonction sur un graphique.",
+     "Résous graphiquement f(x) = 0.",
+     "Décris les variations d’une température sur une journée.",
+     "Complète un tableau de valeurs avec un tableur."
+    ],
+    "test": [
+     "Sur quel axe lit-on une image ?",
+     "Sur quel axe lit-on un antécédent ?",
+     "Résoudre f(x) = 0, c’est trouver ?",
+     "Un nombre peut-il avoir plusieurs antécédents ?",
+     "Que donne la formule =2*A1+1 pour A1 = 3 ?"
+    ],
+    "steps": [
+     "Repère le nombre sur l’axe adapté.",
+     "Ensuite : Rejoins la courbe.",
+     "Lis la valeur sur l’autre axe."
+    ],
+    "answers": [
+     "l’axe des ordonnées",
+     "l’axe des abscisses",
+     "les abscisses des points sur l’axe horizontal",
+     "oui",
+     "7"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l10": {
+   "fr": {
+    "title": "Statistiques : indicateurs",
+    "theory": "Pour résumer une série, on utilise des indicateurs de position (moyenne, médiane) et de dispersion (étendue). On compare deux séries avec ces indicateurs et on les représente par des diagrammes.",
+    "sample": "Série : 4, 8, 9, 12, 17. Moyenne 10, médiane 9, étendue 13.",
+    "worked": "Somme 50, effectif 5, moyenne 10. Valeur centrale : 9. Étendue : 17 − 4 = 13.",
+    "exercises": [
+     "Calcule moyenne, médiane et étendue de 12, 7, 15, 9, 10, 13.",
+     "Compare les résultats de deux classes.",
+     "Calcule une moyenne à partir d’un tableau d’effectifs.",
+     "Utilise un tableur pour calculer une moyenne.",
+     "Interprète une étendue importante."
+    ],
+    "test": [
+     "Étendue de 3, 9, 20 ?",
+     "Médiane de 5, 6, 7, 8 ?",
+     "Moyenne de 10, 12, 14 ?",
+     "Quel indicateur mesure la dispersion ?",
+     "Médiane d’une série de 7 valeurs : quel rang ?"
+    ],
+    "steps": [
+     "D’abord : Range la série.",
+     "Calcule les indicateurs.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "17",
+     "6,5",
+     "12",
+     "l’étendue",
+     "la 4e"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l11": {
+   "fr": {
+    "title": "Probabilités et expériences à deux épreuves",
+    "theory": "Pour une expérience à deux épreuves, on représente les issues par un arbre ou un tableau à double entrée. En situation d’équiprobabilité, on compte les issues favorables parmi toutes les issues.",
+    "sample": "On lance deux pièces : P(deux piles) = 1/4.",
+    "worked": "Issues : PP, PF, FP, FF, soit 4 issues équiprobables. Une seule est favorable : 1/4.",
+    "exercises": [
+     "Avec deux dés, P(somme égale à 7) ?",
+     "Avec deux dés, P(double) ?",
+     "On tire deux fois avec remise dans une urne de 2 rouges et 1 bleue. P(deux rouges) ?",
+     "Construis l’arbre de trois lancers de pièce.",
+     "Compare la fréquence observée et la probabilité sur 1 000 lancers simulés."
+    ],
+    "test": [
+     "Nombre d’issues avec deux pièces ?",
+     "Nombre d’issues avec deux dés ?",
+     "P(deux faces) ?",
+     "P(somme 12 avec deux dés) ?",
+     "P(au moins un pile avec deux pièces) ?"
+    ],
+    "steps": [
+     "Construis l’arbre ou le tableau.",
+     "Ensuite : Compte les issues.",
+     "Calcule la probabilité."
+    ],
+    "answers": [
+     "4",
+     "36",
+     "1/4",
+     "1/36",
+     "3/4"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l12": {
+   "fr": {
+    "title": "Algorithmique et programmation",
+    "theory": "On écrit des programmes qui utilisent des variables, des boucles, des conditions et des blocs personnalisés avec paramètres. On programme des simulations d’expériences aléatoires et des algorithmes de calcul.",
+    "sample": "Un programme simule 1 000 lancers de dé et compte les 6 : on obtient environ 167.",
+    "worked": "La probabilité d’obtenir 6 est 1/6. Sur 1 000 lancers, on attend environ 1 000 ÷ 6 ≈ 167 succès, la fréquence observée varie un peu.",
+    "exercises": [
+     "Programme la simulation de lancers d’une pièce.",
+     "Écris un programme qui teste si un nombre est premier.",
+     "Crée un bloc avec paramètre qui trace un polygone.",
+     "Programme un algorithme de calcul du PGCD par soustractions.",
+     "Analyse un programme et prédis son affichage."
+    ],
+    "test": [
+     "Fréquence attendue de 6 sur 600 lancers ?",
+     "Qu’est-ce qu’un paramètre ?",
+     "Bloc pour un nombre aléatoire ?",
+     "Que compte une variable compteur ?",
+     "Combien de fois tourne « répéter 10 fois » ?"
+    ],
+    "steps": [
+     "Analyse le problème.",
+     "Ensuite : Écris le programme.",
+     "Pour finir : Teste et améliore."
+    ],
+    "answers": [
+     "environ 100",
+     "une valeur transmise à un bloc",
+     "nombre aléatoire entre 1 et 6",
+     "le nombre de succès",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l13": {
+   "fr": {
+    "title": "Le théorème de Thalès",
+    "theory": "Si deux droites sécantes en A sont coupées par deux droites parallèles (BC) et (MN), avec M et B sur une droite, N et C sur l’autre, alors AM/AB = AN/AC = MN/BC. Cela vaut aussi en configuration « papillon ».",
+    "sample": "Avec AM = 4, AB = 10, AC = 15 et (MN) // (BC), on obtient AN = 6.",
+    "worked": "D’après Thalès, AM/AB = AN/AC, donc 4/10 = AN/15 et AN = 15 × 4 ÷ 10 = 6.",
+    "exercises": [
+     "Calcule une longueur dans une configuration papillon.",
+     "Calcule la hauteur d’un immeuble avec un bâton et les ombres.",
+     "Écris les rapports égaux de Thalès.",
+     "Calcule MN si AM = 3, AB = 9, BC = 12.",
+     "Rédige une démonstration avec Thalès."
+    ],
+    "test": [
+     "AN si AM/AB = 1/2 et AC = 8 ?",
+     "Condition nécessaire sur les droites ?",
+     "Combien de rapports égaux ?",
+     "MN si le rapport est 2/3 et BC = 6 ?",
+     "Nom de la configuration croisée ?"
+    ],
+    "steps": [
+     "Vérifie les parallèles et les alignements.",
+     "Écris les rapports égaux.",
+     "Calcule la longueur."
+    ],
+    "answers": [
+     "4",
+     "elles sont parallèles",
+     "3",
+     "4",
+     "papillon"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l14": {
+   "fr": {
+    "title": "Réciproque de Thalès",
+    "theory": "Si A, M, B et A, N, C sont alignés dans le même ordre et si AM/AB = AN/AC, alors les droites (MN) et (BC) sont parallèles. Si les rapports sont différents, les droites ne sont pas parallèles.",
+    "sample": "Avec AM/AB = 3/5 et AN/AC = 6/10, les droites sont parallèles.",
+    "worked": "3/5 = 0,6 et 6/10 = 0,6 : les rapports sont égaux et les points sont dans le même ordre, donc (MN) // (BC).",
+    "exercises": [
+     "Les droites sont-elles parallèles si AM/AB = 2/7 et AN/AC = 3/10 ?",
+     "Démontre un parallélisme avec la réciproque.",
+     "Vérifie l’ordre des points.",
+     "Calcule les rapports sous forme décimale.",
+     "Montre que deux droites ne sont pas parallèles."
+    ],
+    "test": [
+     "Rapports égaux implique ?",
+     "3/4 et 6/8 sont-ils égaux ?",
+     "Faut-il vérifier l’ordre des points ?",
+     "2/5 et 4/9 sont-ils égaux ?",
+     "Conclusion si les rapports diffèrent ?"
+    ],
+    "steps": [
+     "Calcule les deux rapports.",
+     "Ensuite : Compare-les.",
+     "Vérifie l’alignement et conclus."
+    ],
+    "answers": [
+     "les droites sont parallèles",
+     "oui",
+     "oui",
+     "non",
+     "les droites ne sont pas parallèles"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l15": {
+   "fr": {
+    "title": "Trigonométrie",
+    "theory": "Dans un triangle rectangle, pour un angle aigu : cos = adjacent/hypoténuse, sin = opposé/hypoténuse, tan = opposé/adjacent. On les utilise pour calculer des longueurs et des angles.",
+    "sample": "Triangle rectangle en A, angle B = 35°, AB = 8 cm : AC = 8 × tan(35°) ≈ 5,6 cm.",
+    "worked": "Pour l’angle B, AC est le côté opposé et AB le côté adjacent. tan(B) = AC/AB, donc AC = 8 × tan(35°) ≈ 5,6 cm.",
+    "exercises": [
+     "Calcule l’hypoténuse si le côté adjacent vaut 6 cm et l’angle 40°.",
+     "Calcule un angle si le côté opposé vaut 3 et l’hypoténuse 5.",
+     "Hauteur d’un arbre vu sous un angle de 30° à 20 m.",
+     "Écris les trois rapports pour un angle donné.",
+     "Calcule la pente d’une route en degrés."
+    ],
+    "test": [
+     "cos(60°) ?",
+     "sin(30°) ?",
+     "tan(45°) ?",
+     "Formule du sinus ?",
+     "Formule de la tangente ?"
+    ],
+    "steps": [
+     "Repère l’angle et les côtés.",
+     "Choisis le bon rapport.",
+     "Calcule avec la calculatrice."
+    ],
+    "answers": [
+     "0,5",
+     "0,5",
+     "1",
+     "opposé/hypoténuse",
+     "opposé/adjacent"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l16": {
+   "fr": {
+    "title": "Homothéties",
+    "theory": "Une homothétie de centre O et de rapport k transforme une figure en l’agrandissant (k > 1) ou en la réduisant (0 < k < 1). Si k est négatif, l’image est de l’autre côté de O. Les longueurs sont multipliées par |k|.",
+    "sample": "L’homothétie de centre O et de rapport 2 transforme un segment de 3 cm en un segment de 6 cm.",
+    "worked": "Chaque point M a pour image M′ sur la demi-droite [OM) avec OM′ = 2 × OM. Les longueurs sont donc doublées : 3 × 2 = 6 cm.",
+    "exercises": [
+     "Construis l’image d’un triangle par une homothétie de rapport 3.",
+     "Construis l’image d’un carré par une homothétie de rapport 0,5.",
+     "Construis l’image d’un point par une homothétie de rapport −1.",
+     "Trouve le rapport d’une homothétie à partir de deux figures.",
+     "Calcule l’aire de l’image pour un rapport 3."
+    ],
+    "test": [
+     "Rapport −1 équivaut à quelle transformation ?",
+     "Longueur de l’image de 4 cm par k = 1,5 ?",
+     "Rapport d’une réduction de moitié ?",
+     "Aire multipliée par combien si k = 2 ?",
+     "Angles conservés ?"
+    ],
+    "steps": [
+     "Repère le centre et le rapport.",
+     "Place chaque image sur la droite passant par O.",
+     "Pour finir : Mesure et vérifie."
+    ],
+    "answers": [
+     "la symétrie centrale",
+     "6 cm",
+     "0,5",
+     "4",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l17": {
+   "fr": {
+    "title": "Sphère et boule",
+    "theory": "Une sphère de centre O et de rayon r est formée des points à la distance r de O ; la boule comprend aussi l’intérieur. Aire de la sphère : 4πr². Volume de la boule : 4/3 × π × r³. La section par un plan est un cercle.",
+    "sample": "Une boule de rayon 3 cm a un volume d’environ 113 cm³.",
+    "worked": "On applique la formule du volume : V = 4/3 × π × 3³ = 4/3 × π × 27 = 36π ≈ 113,1 cm³.",
+    "exercises": [
+     "Aire d’une sphère de rayon 5 cm ?",
+     "Volume d’une boule de diamètre 10 cm ?",
+     "Rayon de la section d’une sphère de rayon 5 par un plan à 3 cm du centre ?",
+     "Repère un lieu sur Terre par latitude et longitude.",
+     "Compare le volume d’une boule et d’un cylindre qui la contient."
+    ],
+    "test": [
+     "Formule de l’aire de la sphère ?",
+     "Formule du volume de la boule ?",
+     "Section d’une sphère par un plan ?",
+     "Volume d’une boule de rayon 1 (en fonction de π) ?",
+     "Aire d’une sphère de rayon 1 (en fonction de π) ?"
+    ],
+    "steps": [
+     "D’abord : Repère le rayon.",
+     "Applique la formule.",
+     "Arrondis selon la consigne."
+    ],
+    "answers": [
+     "4πr²",
+     "4/3 × π × r³",
+     "un cercle",
+     "4π/3",
+     "4π"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l18": {
+   "fr": {
+    "title": "Sections de solides",
+    "theory": "La section d’un pavé droit par un plan parallèle à une face est un rectangle de mêmes dimensions que cette face. La section d’un cylindre parallèle à sa base est un disque ; celle d’une pyramide ou d’un cône parallèle à la base est une réduction de la base.",
+    "sample": "Un cône de hauteur 12 cm est coupé à mi-hauteur : la section est un disque de rayon moitié.",
+    "worked": "Le petit cône est une réduction de rapport 6/12 = 1/2. Le rayon de la section est la moitié du rayon de la base.",
+    "exercises": [
+     "Dessine la section d’un cube par un plan parallèle à une face.",
+     "Rayon de la section d’un cône de rayon 6 cm coupé au tiers de la hauteur depuis le sommet ?",
+     "Volume du petit cône obtenu par une réduction de rapport 1/2.",
+     "Nature de la section d’un cylindre par un plan parallèle à son axe ?",
+     "Dessine la section d’une pyramide parallèle à sa base."
+    ],
+    "test": [
+     "Section d’un cube parallèle à une face ?",
+     "Section d’un cylindre parallèle à la base ?",
+     "Le petit cône est-il une réduction ?",
+     "Volume multiplié par combien si k = 1/2 ?",
+     "Section d’une pyramide à base carrée parallèle à la base ?"
+    ],
+    "steps": [
+     "Repère le plan de coupe.",
+     "Identifie la forme de la section.",
+     "Calcule les dimensions avec le rapport."
+    ],
+    "answers": [
+     "un carré",
+     "un disque",
+     "oui",
+     "1/8",
+     "un carré"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l19": {
+   "fr": {
+    "title": "Grandeurs composées et conversions",
+    "theory": "On calcule avec des grandeurs produits (kWh, passager·km) et quotients (km/h, €/kg, g/L). On convertit en écrivant les unités : 1 kWh = 1 000 W × 1 h, et 1 m/s = 3,6 km/h.",
+    "sample": "Un radiateur de 2 000 W fonctionne 3 h : il consomme 6 kWh.",
+    "worked": "Énergie = puissance × durée = 2 kW × 3 h = 6 kWh. On convertit d’abord 2 000 W en 2 kW.",
+    "exercises": [
+     "Un appareil de 1 500 W fonctionne 4 h. Énergie ?",
+     "Convertis 25 m/s en km/h.",
+     "Une solution contient 30 g de sel dans 2 L. Concentration ?",
+     "À 0,20 € le kWh, coût de 6 kWh ?",
+     "Un débit de 3 L/min en m³/h ?"
+    ],
+    "test": [
+     "1 kW en W ?",
+     "1 m/s en km/h ?",
+     "Énergie de 1 kW pendant 2 h ?",
+     "Concentration de 10 g dans 1 L ?",
+     "Coût de 10 kWh à 0,2 € le kWh ?"
+    ],
+    "steps": [
+     "Écris la formule avec les unités.",
+     "Convertis dans des unités cohérentes.",
+     "Pour finir : Calcule."
+    ],
+    "answers": [
+     "1 000 W",
+     "3,6 km/h",
+     "2 kWh",
+     "10 g/L",
+     "2 €"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l20": {
+   "fr": {
+    "title": "Volumes et capacités",
+    "theory": "On calcule les volumes des solides usuels : pavé, prisme, cylindre, pyramide, cône, boule. On convertit entre m³, dm³, cm³ et litres. On compose des solides pour modéliser des objets réels.",
+    "sample": "Un verre conique de rayon 4 cm et de hauteur 9 cm contient environ 15 cL.",
+    "worked": "V = π × 4² × 9 ÷ 3 = 48π ≈ 150,8 cm³. Comme 1 cL = 10 cm³, cela fait environ 15 cL.",
+    "exercises": [
+     "Volume d’un silo formé d’un cylindre et d’un cône.",
+     "Combien de verres de 15 cL dans une bouteille de 1,5 L ?",
+     "Volume d’une piscine en forme de pavé : 8 × 4 × 1,5 m.",
+     "Convertis 0,75 m³ en litres.",
+     "Hauteur d’eau dans un cylindre de rayon 5 cm contenant 1 L ?"
+    ],
+    "test": [
+     "1 L en cm³ ?",
+     "1 m³ en L ?",
+     "1 cL en cm³ ?",
+     "Volume d’un cube de 10 cm en L ?",
+     "Volume d’un cylindre de base 5 cm² et hauteur 4 cm ?"
+    ],
+    "steps": [
+     "Décompose l’objet en solides.",
+     "Calcule chaque volume.",
+     "Additionne et convertis."
+    ],
+    "answers": [
+     "1 000 cm³",
+     "1 000 L",
+     "10 cm³",
+     "1 L",
+     "20 cm³"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l21": {
+   "fr": {
+    "title": "Agrandissements, réductions et échelles",
+    "theory": "Dans une réduction ou un agrandissement de rapport k, les longueurs sont multipliées par k, les aires par k² et les volumes par k³. Les échelles des cartes et des maquettes sont des rapports de réduction.",
+    "sample": "Une maquette au 1/100 d’un bâtiment de 2 400 m³ a un volume de 2,4 dm³.",
+    "worked": "k = 1/100, donc les volumes sont multipliés par 1/1 000 000. 2 400 m³ ÷ 1 000 000 = 0,002 4 m³ = 2,4 dm³.",
+    "exercises": [
+     "Un plan au 1/200 : aire réelle d’une pièce de 10 cm² sur le plan ?",
+     "Un cône réduit de rapport 1/3 : volume ?",
+     "Une statue est agrandie 4 fois : surface de peinture multipliée par ?",
+     "Trouve l’échelle d’une carte.",
+     "Calcule une distance réelle sur une carte au 1/25 000."
+    ],
+    "test": [
+     "k² si k = 1/10 ?",
+     "k³ si k = 3 ?",
+     "Rapport d’un agrandissement doublant les longueurs ?",
+     "Volume multiplié par 8 : rapport k ?",
+     "Aire multipliée par 9 : rapport k ?"
+    ],
+    "steps": [
+     "D’abord : Trouve k attentivement tout ton travail.",
+     "Choisis k, k² ou k³.",
+     "Calcule et convertis."
+    ],
+    "answers": [
+     "1/100",
+     "27",
+     "2",
+     "2",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l22": {
+   "fr": {
+    "title": "Pourcentages et évolutions successives",
+    "theory": "Augmenter de t %, c’est multiplier par 1 + t/100 ; diminuer de t %, c’est multiplier par 1 − t/100. Des évolutions successives se traduisent par des multiplications successives : +10 % puis −10 % ne donne pas 0 %.",
+    "sample": "Un prix de 100 € augmente de 10 % puis baisse de 10 % : il vaut 99 €.",
+    "worked": "Après la hausse : 100 × 1,1 = 110 €. Après la baisse : 110 × 0,9 = 99 €. L’évolution globale est −1 %.",
+    "exercises": [
+     "Coefficient multiplicateur d’une hausse de 25 % ?",
+     "Un prix passe de 80 € à 92 € : pourcentage d’évolution ?",
+     "Deux hausses successives de 5 % : évolution globale ?",
+     "Prix avant une remise de 20 % si le prix soldé est 64 € ?",
+     "Une population baisse de 3 % par an pendant 2 ans."
+    ],
+    "test": [
+     "Coefficient pour +10 % ?",
+     "Coefficient pour −20 % ?",
+     "100 € après +50 % ?",
+     "Évolution de 50 à 75 en % ?",
+     "Coefficient pour +100 % ?"
+    ],
+    "steps": [
+     "Traduis chaque évolution en coefficient.",
+     "Multiplie les coefficients.",
+     "Interprète le résultat."
+    ],
+    "answers": [
+     "1,1",
+     "0,8",
+     "150 €",
+     "+50 %",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l23": {
+   "fr": {
+    "title": "Tableur et modélisation",
+    "theory": "Un tableur permet de calculer automatiquement avec des formules. On saisit =2*A2+3 dans une cellule et on recopie vers le bas pour obtenir un tableau de valeurs. On compare des offres ou on modélise une évolution.",
+    "sample": "Avec A2 = 5, la formule =2*A2+3 affiche 13.",
+    "worked": "Le tableur remplace A2 par sa valeur : 2 × 5 + 3 = 13. Recopiée vers le bas, la formule s’adapte à A3, A4…",
+    "exercises": [
+     "Construis un tableau de valeurs de f(x) = x² − 3 avec un tableur.",
+     "Compare deux forfaits avec une feuille de calcul.",
+     "Utilise la fonction MOYENNE sur une série.",
+     "Modélise un capital augmentant de 2 % par an.",
+     "Trace un graphique à partir d’un tableau."
+    ],
+    "test": [
+     "=A1*3 avec A1 = 4 ?",
+     "=A1+A2 avec 2 et 5 ?",
+     "Que fait la recopie vers le bas ?",
+     "=MOYENNE(2;4) ?",
+     "=A1^2 avec A1 = 3 ?"
+    ],
+    "steps": [
+     "D’abord : Saisis les données.",
+     "Ensuite : Écris la formule.",
+     "Pour finir : Recopie et analyse."
+    ],
+    "answers": [
+     "12",
+     "7",
+     "elle adapte la formule aux lignes suivantes",
+     "3",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l24": {
+   "fr": {
+    "title": "Résolution de problèmes complexes",
+    "theory": "Les problèmes de fin de collège mélangent géométrie, fonctions, statistiques et probabilités. On explore, on émet des hypothèses, on choisit des outils, on rédige une démarche claire même si elle est incomplète.",
+    "sample": "Un toboggan de 4 m de haut fait un angle de 30° avec le sol : la glissière mesure 8 m.",
+    "worked": "La hauteur est le côté opposé à l’angle de 30°. sin(30°) = 4/L, donc L = 4 ÷ 0,5 = 8 m.",
+    "exercises": [
+     "Choisis le meilleur abonnement de cinéma selon le nombre de séances.",
+     "Calcule la quantité de peinture pour une pièce avec fenêtres.",
+     "Estime le nombre de grains de riz dans un sac.",
+     "Détermine si un meuble passe dans un escalier.",
+     "Rédige toutes les étapes d’un problème long."
+    ],
+    "test": [
+     "Valeur de sin(30°) utilisée ici ?",
+     "4 ÷ 0,5 ?",
+     "Que faire si on bloque dans un problème ?",
+     "Une démarche incomplète a-t-elle de la valeur ?",
+     "Quel outil pour un angle dans un triangle rectangle ?"
+    ],
+    "steps": [
+     "Comprends la situation.",
+     "Choisis les outils mathématiques.",
+     "Pour finir : Rédige et vérifie."
+    ],
+    "answers": [
+     "0,5",
+     "8",
+     "tester des hypothèses ou un cas particulier",
+     "oui",
+     "la trigonométrie"
+    ]
+   }
+  }
+ }
+}

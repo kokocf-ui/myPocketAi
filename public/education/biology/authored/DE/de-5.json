@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "5",
+ "version": "2368055808436cd16a5ddb801cf2e7fa6e914f34f793c5a025917fb1ec0cd8ce",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_biologie_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Biologie Gymnasium Sekundarstufe I, Jahrgangsstufe 5: Kennzeichen des Lebendigen, Säugetiere und Haustiere, Vögel, wechselwarme Wirbeltiere, Blütenpflanzen; Basiskonzepte Struktur und Funktion, Angepasstheit, Fortpflanzung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Klasse 5",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Lebewesen und ihre Kennzeichen",
+   "keys": [
+    "eu-year-de-lower-5-l01",
+    "eu-year-de-lower-5-l02",
+    "eu-year-de-lower-5-l03",
+    "eu-year-de-lower-5-l04",
+    "eu-year-de-lower-5-l05"
+   ]
+  },
+  {
+   "title": "Säugetiere",
+   "keys": [
+    "eu-year-de-lower-5-l06",
+    "eu-year-de-lower-5-l07",
+    "eu-year-de-lower-5-l08",
+    "eu-year-de-lower-5-l09",
+    "eu-year-de-lower-5-l10"
+   ]
+  },
+  {
+   "title": "Vögel",
+   "keys": [
+    "eu-year-de-lower-5-l11",
+    "eu-year-de-lower-5-l12",
+    "eu-year-de-lower-5-l13",
+    "eu-year-de-lower-5-l14",
+    "eu-year-de-lower-5-l15"
+   ]
+  },
+  {
+   "title": "Wechselwarme Wirbeltiere",
+   "keys": [
+    "eu-year-de-lower-5-l16",
+    "eu-year-de-lower-5-l17",
+    "eu-year-de-lower-5-l18",
+    "eu-year-de-lower-5-l19",
+    "eu-year-de-lower-5-l20"
+   ]
+  },
+  {
+   "title": "Blütenpflanzen",
+   "keys": [
+    "eu-year-de-lower-5-l21",
+    "eu-year-de-lower-5-l22",
+    "eu-year-de-lower-5-l23",
+    "eu-year-de-lower-5-l24",
+    "eu-year-de-lower-5-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-5-l01": {
+   "de": {
+    "title": "Kennzeichen des Lebendigen",
+    "theory": "Lebewesen unterscheiden sich von unbelebten Dingen durch gemeinsame Kennzeichen: Sie bestehen aus Zellen, ernähren sich und haben einen Stoffwechsel, sie atmen, wachsen und entwickeln sich, pflanzen sich fort, reagieren auf Reize und bewegen sich aus eigener Kraft. Ein Ding ist nur dann lebendig, wenn alle diese Kennzeichen zutreffen. Eine Kerzenflamme wächst und braucht Sauerstoff, besteht aber nicht aus Zellen und pflanzt sich nicht fort.",
+    "sample": "Eine Bohne liegt trocken in der Tüte und scheint tot.",
+    "worked": "Legt man sie in feuchte Erde, quillt sie, keimt und wächst. Der Samen lebte die ganze Zeit, nur sein Stoffwechsel war sehr langsam.",
+    "exercises": [
+     "Prüfe für einen Hund alle Kennzeichen des Lebendigen.",
+     "Warum ist ein Auto kein Lebewesen, obwohl es sich bewegt?",
+     "Wie zeigt eine Pflanze, dass sie auf Reize reagiert?",
+     "Lege Kressesamen auf feuchte Watte und beobachte eine Woche lang.",
+     "Erkläre, warum eine Kerzenflamme nicht lebt."
+    ],
+    "test": [
+     "Woraus bestehen alle Lebewesen?",
+     "Nenne drei Kennzeichen des Lebendigen.",
+     "Warum ist die Kerzenflamme kein Lebewesen?",
+     "Was passiert mit der Bohne in feuchter Erde?",
+     "Müssen für ein Lebewesen alle Kennzeichen zutreffen?"
+    ],
+    "steps": [
+     "Wähle das Objekt aus.",
+     "Prüfe jedes Kennzeichen einzeln.",
+     "Notiere ja oder nein in einer Tabelle.",
+     "Entscheide, ob es lebt."
+    ],
+    "answers": [
+     "aus Zellen",
+     "zum Beispiel Wachstum, Fortpflanzung, Reizbarkeit",
+     "sie besteht nicht aus Zellen und pflanzt sich nicht fort",
+     "sie keimt und wächst",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l02": {
+   "de": {
+    "title": "Naturwissenschaftlich arbeiten: Beobachten und Untersuchen",
+    "theory": "Biologen gehen planvoll vor. Sie beobachten genau, stellen eine Frage und eine Vermutung (Hypothese) auf und prüfen sie mit einem Versuch. Dabei ändert man nur eine Bedingung und vergleicht mit einem Kontrollansatz. Die Ergebnisse werden in Tabellen und Diagrammen festgehalten und ausgewertet. Mit der Lupe und dem Bestimmungsschlüssel erkennt man Lebewesen genauer.",
+    "sample": "Brauchen Kressesamen Licht zum Keimen?",
+    "worked": "Man legt Samen auf feuchte Watte, eine Schale ins Helle, eine ins Dunkle. Beide keimen: Licht ist zum Keimen nicht nötig, wohl aber Wasser.",
+    "exercises": [
+     "Plane einen Versuch: Brauchen Samen Wasser zum Keimen?",
+     "Was ist ein Kontrollansatz?",
+     "Zeichne ein Säulendiagramm aus einer Messreihe.",
+     "Beobachte eine Assel mit der Lupe und beschreibe sie.",
+     "Warum ändert man in einem Versuch nur eine Bedingung?"
+    ],
+    "test": [
+     "Was ist eine Hypothese?",
+     "Wozu dient ein Kontrollansatz?",
+     "Wie viele Bedingungen ändert man in einem Versuch?",
+     "Brauchen Kressesamen Licht zum Keimen?",
+     "Womit hält man Ergebnisse fest?"
+    ],
+    "steps": [
+     "Zuerst: Stelle eine Frage.",
+     "Formuliere eine Vermutung.",
+     "Plane und führe den Versuch durch.",
+     "Werte aus und prüfe die Vermutung."
+    ],
+    "answers": [
+     "eine begründete Vermutung",
+     "zum Vergleich",
+     "nur eine",
+     "nein",
+     "mit Tabellen und Diagrammen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l03": {
+   "de": {
+    "title": "Ordnung in der Vielfalt: Wirbeltierklassen",
+    "theory": "Um die Vielfalt der Lebewesen zu überblicken, ordnet man sie nach gemeinsamen Merkmalen. Tiere mit Wirbelsäule heißen Wirbeltiere. Es gibt fünf Klassen: Fische, Amphibien (Lurche), Reptilien (Kriechtiere), Vögel und Säugetiere. Sie unterscheiden sich in Körperbedeckung, Atmung, Fortpflanzung und Körpertemperatur. Vögel und Säugetiere sind gleichwarm, die anderen wechselwarm.",
+    "sample": "Ein Wal lebt im Meer und sieht aus wie ein Fisch.",
+    "worked": "Er atmet aber mit Lungen, bringt lebende Junge zur Welt und säugt sie. Deshalb ist der Wal ein Säugetier.",
+    "exercises": [
+     "Erstelle eine Tabelle mit den Merkmalen der fünf Wirbeltierklassen.",
+     "Ordne Frosch, Eidechse, Forelle, Amsel und Igel zu.",
+     "Warum ist die Fledermaus kein Vogel?",
+     "Was bedeutet gleichwarm?",
+     "Welche Körperbedeckung haben Reptilien?"
+    ],
+    "test": [
+     "Was haben alle Wirbeltiere gemeinsam?",
+     "Wie viele Wirbeltierklassen gibt es?",
+     "Welche Wirbeltiere sind gleichwarm?",
+     "Warum ist der Wal ein Säugetier?",
+     "Wie heißen Amphibien noch?"
+    ],
+    "steps": [
+     "Betrachte Körperbedeckung und Atmung.",
+     "Prüfe Fortpflanzung.",
+     "Prüfe die Körpertemperatur.",
+     "Ordne die Klasse zu."
+    ],
+    "answers": [
+     "eine Wirbelsäule",
+     "fünf",
+     "Vögel und Säugetiere",
+     "er atmet mit Lungen und säugt seine Jungen",
+     "Lurche"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l04": {
+   "de": {
+    "title": "Die Zelle als Baustein des Lebens",
+    "theory": "Alle Lebewesen bestehen aus Zellen. Manche sind Einzeller, Menschen bestehen aus Billionen Zellen. Mit dem Mikroskop erkennt man in Tier- und Pflanzenzellen eine Zellmembran, Zellplasma und einen Zellkern. Pflanzenzellen haben zusätzlich eine feste Zellwand, Blattgrünkörner (Chloroplasten) und eine große Vakuole. Die Zellen eines Organs arbeiten zusammen.",
+    "sample": "Ein Häutchen einer Zwiebel wird unter dem Mikroskop betrachtet.",
+    "worked": "Man sieht viele rechteckige Zellen mit dicker Wand, nebeneinander wie Mauersteine. Mit Färbung wird der Zellkern sichtbar.",
+    "exercises": [
+     "Zeichne eine Pflanzenzelle und beschrifte sie.",
+     "Vergleiche Tier- und Pflanzenzelle in einer Tabelle.",
+     "Stelle ein Präparat der Zwiebelhaut her.",
+     "Warum haben Wurzelzellen keine Chloroplasten?",
+     "Nenne einen Einzeller."
+    ],
+    "test": [
+     "Wie viele Zellen hat ein Einzeller?",
+     "Was haben nur Pflanzenzellen?",
+     "Was steuert die Zelle?",
+     "Womit macht man Zellen sichtbar?",
+     "Wie sehen Zwiebelhautzellen aus?"
+    ],
+    "steps": [
+     "Stelle das Präparat her.",
+     "Beginne mit der kleinsten Vergrößerung.",
+     "Danach: Stelle scharf.",
+     "Zeichne und beschrifte."
+    ],
+    "answers": [
+     "eine einzige",
+     "Zellwand, Chloroplasten, Vakuole",
+     "der Zellkern",
+     "mit dem Mikroskop",
+     "rechteckig wie Mauersteine"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l05": {
+   "de": {
+    "title": "Das Mikroskop",
+    "theory": "Das Lichtmikroskop vergrößert kleine Objekte. Es besteht aus Okular, Objektiven am Objektivrevolver, Objekttisch, Blende, Lichtquelle sowie Grob- und Feintrieb. Die Gesamtvergrößerung ist das Produkt aus Okular- und Objektivvergrößerung. Man beginnt immer mit der kleinsten Vergrößerung, stellt scharf und wechselt dann zur stärkeren. Präparate liegen auf einem Objektträger unter einem Deckgläschen.",
+    "sample": "Das Okular vergrößert 10-fach, das Objektiv 40-fach.",
+    "worked": "Die Gesamtvergrößerung ist 10 · 40 = 400-fach. Ein Objekt von 0,05 mm erscheint dann 20 mm groß.",
+    "exercises": [
+     "Beschrifte ein Mikroskop.",
+     "Berechne die Vergrößerung bei Okular 10x und Objektiv 4x.",
+     "Warum beginnt man mit der kleinsten Vergrößerung?",
+     "Lege ein Präparat ohne Luftblasen ein.",
+     "Wozu dient die Blende?"
+    ],
+    "test": [
+     "Wie berechnet man die Gesamtvergrößerung?",
+     "Womit stellt man grob scharf?",
+     "Mit welcher Vergrößerung beginnt man?",
+     "Wie groß ist die Vergrößerung im Beispiel?",
+     "Worauf liegt das Präparat?"
+    ],
+    "steps": [
+     "Lege das Präparat auf den Tisch.",
+     "Wähle das kleinste Objektiv.",
+     "Stelle mit dem Grobtrieb scharf.",
+     "Wechsle das Objektiv und nutze den Feintrieb."
+    ],
+    "answers": [
+     "Okular mal Objektiv",
+     "mit dem Grobtrieb",
+     "mit der kleinsten",
+     "400-fach",
+     "auf einem Objektträger"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l06": {
+   "de": {
+    "title": "Der Hund: Abstammung und Verhalten",
+    "theory": "Der Hund stammt vom Wolf ab und lebt seit über 15000 Jahren mit dem Menschen. Wie Wölfe leben Hunde im Rudel mit einer Rangordnung; der Mensch ersetzt das Rudel. Hunde verständigen sich durch Körpersprache: Schwanzwedeln, Ohrenstellung, Knurren. Ihr Geruchssinn ist etwa eine Million Mal besser als unserer. Hunde sind Zehengänger und Hetzjäger mit einem Fleischfressergebiss.",
+    "sample": "Ein Hund legt sich vor einem fremden, größeren Hund auf den Rücken.",
+    "worked": "Das ist eine Demutsgeste. Er zeigt, dass er sich unterordnet, und vermeidet so einen Kampf.",
+    "exercises": [
+     "Vergleiche Wolf und Hund in einer Tabelle.",
+     "Deute drei Körpersignale des Hundes.",
+     "Warum kann man Hunde gut als Spürhunde einsetzen?",
+     "Was muss man bei der Hundehaltung beachten?",
+     "Beschreibe das Gebiss eines Hundes."
+    ],
+    "test": [
+     "Von welchem Tier stammt der Hund ab?",
+     "Wie leben Hunde und Wölfe zusammen?",
+     "Was bedeutet es, wenn ein Hund sich auf den Rücken legt?",
+     "Welcher Sinn ist beim Hund besonders gut?",
+     "Wie jagen Hunde?"
+    ],
+    "steps": [
+     "Beobachte das Verhalten.",
+     "Beschreibe das Signal genau.",
+     "Danach: Deute das Signal.",
+     "Vergleiche mit dem Wolf."
+    ],
+    "answers": [
+     "vom Wolf",
+     "im Rudel mit Rangordnung",
+     "er zeigt Demut",
+     "der Geruchssinn",
+     "als Hetzjäger"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l07": {
+   "de": {
+    "title": "Die Katze: ein Schleichjäger",
+    "theory": "Die Hauskatze stammt von der Falbkatze ab. Sie jagt als Schleichjäger: Sie lauert, schleicht sich an und packt die Beute mit einem Sprung. Krallen werden beim Laufen eingezogen, damit sie scharf bleiben. Große Augen mit einer reflektierenden Schicht lassen sie in der Dämmerung gut sehen; Tasthaare helfen im Dunkeln. Katzen sind Zehengänger und haben ein Fleischfressergebiss mit Reißzähnen.",
+    "sample": "Die Pupillen einer Katze sind am Tag schmale Schlitze, nachts kreisrund.",
+    "worked": "So reguliert sie das einfallende Licht. Nachts gelangt viel Licht ins Auge, und sie kann noch jagen.",
+    "exercises": [
+     "Vergleiche den Jagdstil von Hund und Katze.",
+     "Warum zieht die Katze ihre Krallen ein?",
+     "Wozu dienen die Tasthaare?",
+     "Warum leuchten Katzenaugen im Scheinwerferlicht?",
+     "Beschreibe die Pflege einer Hauskatze."
+    ],
+    "test": [
+     "Von welcher Wildkatze stammt die Hauskatze ab?",
+     "Wie jagt die Katze?",
+     "Warum sieht die Katze in der Dämmerung gut?",
+     "Warum verändert sich die Pupille?",
+     "Wann zieht die Katze die Krallen ein?"
+    ],
+    "steps": [
+     "Beschreibe den Körperbau.",
+     "Ordne Merkmale der Jagdweise zu.",
+     "Erkläre den Zusammenhang von Bau und Funktion.",
+     "Vergleiche mit dem Hund."
+    ],
+    "answers": [
+     "von der Falbkatze",
+     "als Schleichjäger",
+     "wegen großer Augen mit reflektierender Schicht",
+     "um das einfallende Licht zu regeln",
+     "beim Laufen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l08": {
+   "de": {
+    "title": "Das Rind: ein Wiederkäuer",
+    "theory": "Das Rind ist ein Pflanzenfresser und Wiederkäuer. Es rupft Gras mit der Zunge ab und schluckt es fast unzerkaut in den Pansen. Dort zersetzen Mikroorganismen die Zellulose. Später würgt das Rind den Nahrungsbrei hoch, kaut ihn gründlich mit den breiten Backenzähnen und schluckt ihn in Netzmagen, Blättermagen und Labmagen. Rinder liefern Milch, Fleisch und Leder.",
+    "sample": "Eine Kuh liegt auf der Weide und kaut, obwohl sie nichts frisst.",
+    "worked": "Sie käut wieder: Der Brei aus dem Pansen wird erneut gekaut. Das macht die harte Pflanzennahrung verdaulich.",
+    "exercises": [
+     "Zeichne den Weg der Nahrung durch die vier Mägen.",
+     "Vergleiche das Gebiss von Rind und Hund.",
+     "Welche Rolle spielen Mikroorganismen im Pansen?",
+     "Vergleiche Massentierhaltung und Weidehaltung.",
+     "Welche Produkte liefert das Rind?"
+    ],
+    "test": [
+     "Was ist ein Wiederkäuer?",
+     "Wie viele Mägen hat das Rind?",
+     "Was zersetzt die Zellulose im Pansen?",
+     "Was tut die liegende Kuh im Beispiel?",
+     "Welche Zähne zermahlen die Nahrung?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Nahrung.",
+     "Verfolge den Weg durch die Mägen.",
+     "Erkläre das Wiederkäuen.",
+     "Ordne Gebiss und Verdauung zu."
+    ],
+    "answers": [
+     "ein Tier, das Nahrung hochwürgt und erneut kaut",
+     "vier",
+     "Mikroorganismen",
+     "sie käut wieder",
+     "die Backenzähne"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l09": {
+   "de": {
+    "title": "Das Schwein und die Nutztierhaltung",
+    "theory": "Das Hausschwein stammt vom Wildschwein ab. Schweine sind Allesfresser mit einem Allesfressergebiss und wühlen mit ihrem Rüssel im Boden. Sie sind intelligente, soziale Tiere und suhlen sich im Schlamm, weil sie kaum schwitzen können. In der Landwirtschaft werden Schweine zur Fleischerzeugung gehalten. Artgerechte Haltung bedeutet genug Platz, Auslauf, Beschäftigung und Stroh.",
+    "sample": "Ein Schwein wälzt sich an einem heißen Tag in einer Schlammpfütze.",
+    "worked": "Der Schlamm kühlt die Haut und schützt vor Sonnenbrand und Insekten. Schweine haben kaum Schweißdrüsen.",
+    "exercises": [
+     "Vergleiche Wildschwein und Hausschwein.",
+     "Beschreibe das Allesfressergebiss.",
+     "Was gehört zu einer artgerechten Schweinehaltung?",
+     "Informiere dich über Haltungsformen auf Fleischverpackungen.",
+     "Erkläre, warum Schweine Beschäftigungsmaterial brauchen."
+    ],
+    "test": [
+     "Von welchem Tier stammt das Hausschwein ab?",
+     "Was fressen Schweine?",
+     "Warum suhlen sich Schweine?",
+     "Was bedeutet artgerechte Haltung?",
+     "Womit wühlen Schweine?"
+    ],
+    "steps": [
+     "Beschreibe die Lebensweise des Wildtiers.",
+     "Vergleiche mit dem Haustier.",
+     "Leite Bedürfnisse ab.",
+     "Bewerte Haltungsformen."
+    ],
+    "answers": [
+     "vom Wildschwein",
+     "Pflanzen und Tiere, sie sind Allesfresser",
+     "zur Kühlung und als Schutz",
+     "genug Platz, Auslauf und Beschäftigung",
+     "mit dem Rüssel"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l10": {
+   "de": {
+    "title": "Säugetiere in ihrem Lebensraum: Angepasstheit",
+    "theory": "Säugetiere haben Haare, sind gleichwarm, atmen mit Lungen, bringen lebende Junge zur Welt und säugen sie. Sie leben in fast allen Lebensräumen und sind daran angepasst. Der Maulwurf hat Grabschaufeln, die Fledermaus Flughäute und Echoortung, der Delfin eine stromlinienförmige Gestalt und Flossen. Igel halten Winterschlaf, Eichhörnchen Winterruhe, um die kalte Jahreszeit zu überstehen.",
+    "sample": "Ein Maulwurf hat winzige Augen, aber große, schaufelartige Vorderbeine.",
+    "worked": "Unter der Erde braucht er kaum Augen, wohl aber kräftige Grabwerkzeuge. Sein Körperbau ist an das Leben im Boden angepasst.",
+    "exercises": [
+     "Erkläre die Angepasstheit der Fledermaus an die Jagd im Dunkeln.",
+     "Vergleiche Winterschlaf und Winterruhe.",
+     "Wie ist der Delfin an das Wasser angepasst?",
+     "Nenne fünf Merkmale aller Säugetiere.",
+     "Wie hilft man Igeln im Herbst?"
+    ],
+    "test": [
+     "Welche Merkmale haben alle Säugetiere?",
+     "Wie ist der Maulwurf angepasst?",
+     "Wie orientiert sich die Fledermaus?",
+     "Welches Tier hält Winterschlaf?",
+     "Was ist Angepasstheit?"
+    ],
+    "steps": [
+     "Beschreibe den Lebensraum.",
+     "Nenne besondere Körpermerkmale.",
+     "Erkläre ihre Funktion.",
+     "Formuliere die Angepasstheit."
+    ],
+    "answers": [
+     "Haare, Lungen, lebende Junge, Säugen, gleichwarm",
+     "mit Grabschaufeln und kleinen Augen",
+     "mit Echoortung",
+     "der Igel",
+     "Merkmale passen zum Lebensraum"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l11": {
+   "de": {
+    "title": "Körperbau der Vögel",
+    "theory": "Vögel sind an das Fliegen angepasst. Ihr Körper ist stromlinienförmig, ihre Knochen sind hohl und mit Luft gefüllt, das spart Gewicht. Die Vorderbeine sind zu Flügeln umgebildet. Sie haben keine Zähne, sondern einen leichten Schnabel. Kräftige Brustmuskeln setzen am Brustbeinkamm an. Luftsäcke verbessern die Atmung, damit genug Sauerstoff für den Flug bereitsteht.",
+    "sample": "Der Knochen einer Taube wird mit einem gleich großen Säugetierknochen verglichen.",
+    "worked": "Der Vogelknochen ist innen hohl und durch dünne Streben verstärkt. Er ist viel leichter, aber trotzdem stabil.",
+    "exercises": [
+     "Nenne fünf Angepasstheiten der Vögel an das Fliegen.",
+     "Untersuche einen Hühnerknochen.",
+     "Wozu dient der Brustbeinkamm?",
+     "Warum haben Vögel keine Zähne?",
+     "Was bewirken die Luftsäcke?"
+    ],
+    "test": [
+     "Wie sind Vogelknochen gebaut?",
+     "Woraus sind die Flügel entstanden?",
+     "Wo setzen die Flugmuskeln an?",
+     "Warum ist der Vogelknochen leichter?",
+     "Welche Form hat der Vogelkörper?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Beschreibe seinen Bau.",
+     "Erkläre seine Funktion beim Fliegen.",
+     "Vergleiche mit Säugetieren."
+    ],
+    "answers": [
+     "hohl und luftgefüllt",
+     "aus den Vorderbeinen",
+     "am Brustbeinkamm",
+     "er ist hohl mit Streben",
+     "stromlinienförmig"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l12": {
+   "de": {
+    "title": "Federn und Fliegen",
+    "theory": "Federn bestehen aus Horn. Konturfedern geben die Körperform, Schwungfedern an Flügeln und Schwanz ermöglichen den Flug, Daunen wärmen. Eine Feder hat einen Schaft und eine Fahne aus Ästen mit Häkchen, die wie ein Klettverschluss zusammenhalten. Der Flügel ist gewölbt; die Luft strömt oben schneller, so entsteht Auftrieb. Vögel fliegen im Ruderflug, Gleitflug oder Segelflug.",
+    "sample": "Ein Bussard kreist ohne Flügelschlag immer höher.",
+    "worked": "Er nutzt aufsteigende warme Luft (Thermik) und segelt. So spart er Energie.",
+    "exercises": [
+     "Untersuche eine Schwungfeder mit der Lupe.",
+     "Vergleiche Daune und Konturfeder.",
+     "Erkläre den Auftrieb am Flügel.",
+     "Unterscheide Ruder-, Gleit- und Segelflug.",
+     "Warum putzen Vögel ihr Gefieder?"
+    ],
+    "test": [
+     "Woraus bestehen Federn?",
+     "Wozu dienen Daunen?",
+     "Was halten die Häkchen der Feder zusammen?",
+     "Welche Flugart nutzt der Bussard?",
+     "Wie entsteht Auftrieb am Flügel?"
+    ],
+    "steps": [
+     "Betrachte die Feder.",
+     "Danach: Bestimme ihren Typ.",
+     "Ordne ihr eine Aufgabe zu.",
+     "Erkläre den Beitrag zum Fliegen."
+    ],
+    "answers": [
+     "aus Horn",
+     "sie wärmen",
+     "die Äste der Fahne",
+     "den Segelflug",
+     "die Luft strömt oben schneller"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l13": {
+   "de": {
+    "title": "Fortpflanzung der Vögel",
+    "theory": "Vögel legen Eier mit einer Kalkschale. Im Ei liegt die Keimscheibe auf dem Dotter, der Nahrung liefert; das Eiklar schützt und versorgt mit Wasser; die Luftkammer liefert Sauerstoff. Die Eltern brüten die Eier warm. Nesthocker wie Amseln schlüpfen nackt und blind und werden im Nest gefüttert. Nestflüchter wie Hühner können nach dem Schlüpfen sofort laufen.",
+    "sample": "Ein Hühnerei wird vorsichtig geöffnet.",
+    "worked": "Man sieht den gelben Dotter mit der hellen Keimscheibe, das Eiklar und die Hagelschnüre, die den Dotter in der Mitte halten.",
+    "exercises": [
+     "Zeichne ein Hühnerei im Längsschnitt und beschrifte es.",
+     "Vergleiche Nesthocker und Nestflüchter.",
+     "Warum muss ein Ei gewärmt werden?",
+     "Wozu dient die Luftkammer?",
+     "Beschreibe das Balzverhalten eines Vogels."
+    ],
+    "test": [
+     "Woraus besteht die Eischale?",
+     "Was liefert dem Embryo Nahrung?",
+     "Was sind Nesthocker?",
+     "Nenne einen Nestflüchter.",
+     "Wozu dienen die Hagelschnüre?"
+    ],
+    "steps": [
+     "Beschreibe den Bau des Eies.",
+     "Ordne den Teilen Aufgaben zu.",
+     "Beschreibe die Entwicklung.",
+     "Ordne Nesthocker oder Nestflüchter zu."
+    ],
+    "answers": [
+     "aus Kalk",
+     "der Dotter",
+     "Junge, die nackt und blind schlüpfen und gefüttert werden",
+     "das Huhn",
+     "sie halten den Dotter in der Mitte"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l14": {
+   "de": {
+    "title": "Vogelzug und Überwintern",
+    "theory": "Viele Vögel verlassen im Herbst Mitteleuropa, weil sie im Winter nicht genug Insekten finden. Zugvögel wie Störche und Schwalben fliegen nach Afrika. Sie orientieren sich an Sonne, Sternen und dem Magnetfeld der Erde. Standvögel wie Meisen und Amseln bleiben hier; sie plustern ihr Gefieder auf und suchen Samen. Teilzieher ziehen nur bei Kälte weg.",
+    "sample": "Ein Storch mit Sender fliegt von Hessen bis nach Westafrika.",
+    "worked": "Er braucht dafür einige Wochen und meidet das offene Meer. Über der Meerenge von Gibraltar nutzt er die Thermik über Land.",
+    "exercises": [
+     "Warum ziehen insektenfressende Vögel im Herbst fort?",
+     "Unterscheide Zugvögel, Standvögel und Teilzieher.",
+     "Wie orientieren sich Zugvögel?",
+     "Wie überstehen Meisen den Winter?",
+     "Wie füttert man Vögel im Winter richtig?"
+    ],
+    "test": [
+     "Warum ziehen Schwalben im Herbst weg?",
+     "Wohin fliegen Störche?",
+     "Woran orientieren sich Zugvögel?",
+     "Was sind Standvögel?",
+     "Wie halten sich Meisen warm?"
+    ],
+    "steps": [
+     "Nenne die Nahrung des Vogels.",
+     "Prüfe das Nahrungsangebot im Winter.",
+     "Ordne die Überwinterungsform zu.",
+     "Zum Schluss: Begründe."
+    ],
+    "answers": [
+     "sie finden im Winter keine Insekten",
+     "nach Afrika",
+     "an Sonne, Sternen und Magnetfeld",
+     "Vögel, die hier überwintern",
+     "sie plustern ihr Gefieder auf"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l15": {
+   "de": {
+    "title": "Schnäbel und Füße: Angepasstheit an die Nahrung",
+    "theory": "Die Form von Schnabel und Füßen verrät, wie ein Vogel lebt. Greifvögel haben einen Hakenschnabel zum Zerreißen und Greiffüße mit Krallen. Finken knacken Samen mit kräftigem Kegelschnabel. Spechte meißeln mit einem Meißelschnabel und klettern mit Kletterfüßen. Enten seihen mit einem Seihschnabel und schwimmen mit Schwimmfüßen. Der Graureiher fischt mit einem langen Speerschnabel.",
+    "sample": "Ein Buntspecht hämmert an einem Baumstamm.",
+    "worked": "Mit dem Meißelschnabel legt er Insektenlarven frei und holt sie mit seiner langen Zunge heraus. Mit dem Stützschwanz hält er sich am Stamm.",
+    "exercises": [
+     "Ordne fünf Vögeln ihre Schnabeltypen zu.",
+     "Erkläre die Angepasstheit des Spechts.",
+     "Wie fängt eine Ente ihre Nahrung?",
+     "Vergleiche Greiffuß und Schwimmfuß.",
+     "Zeichne die Schnäbel von Fink und Greifvogel."
+    ],
+    "test": [
+     "Welchen Schnabel hat ein Greifvogel?",
+     "Wozu dient der Kegelschnabel?",
+     "Welche Füße hat eine Ente?",
+     "Wie holt der Specht die Larven heraus?",
+     "Welchen Schnabel hat der Graureiher?"
+    ],
+    "steps": [
+     "Betrachte Schnabel und Füße.",
+     "Danach: Bestimme ihren Typ.",
+     "Schließe auf die Nahrung.",
+     "Erkläre die Angepasstheit."
+    ],
+    "answers": [
+     "einen Hakenschnabel",
+     "zum Knacken von Samen",
+     "Schwimmfüße",
+     "mit seiner langen Zunge",
+     "einen Speerschnabel"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l16": {
+   "de": {
+    "title": "Fische: Leben im Wasser",
+    "theory": "Fische sind an das Leben im Wasser angepasst. Ihr Körper ist stromlinienförmig und mit schleimigen Schuppen bedeckt. Sie atmen mit Kiemen, die Sauerstoff aus dem Wasser aufnehmen. Mit der Schwanzflosse treiben sie sich an, mit den anderen Flossen steuern sie. Die Schwimmblase lässt sie schweben, das Seitenlinienorgan spürt Wasserbewegungen. Die meisten Fische legen Eier (Laich).",
+    "sample": "Ein Goldfisch öffnet und schließt ständig das Maul und die Kiemendeckel.",
+    "worked": "Er pumpt Wasser durch das Maul über die Kiemen. Dort wird Sauerstoff ins Blut aufgenommen.",
+    "exercises": [
+     "Beschrifte den Körperbau eines Fisches.",
+     "Wie atmen Fische?",
+     "Wozu dient die Schwimmblase?",
+     "Wie kann ein Fisch im Dunkeln Hindernisse bemerken?",
+     "Warum ist ein Fisch wechselwarm?"
+    ],
+    "test": [
+     "Womit atmen Fische?",
+     "Wozu dient die Schwanzflosse?",
+     "Was ermöglicht die Schwimmblase?",
+     "Was spürt das Seitenlinienorgan?",
+     "Wie pflanzen sich die meisten Fische fort?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Organ.",
+     "Beschreibe seinen Bau.",
+     "Erkläre seine Aufgabe.",
+     "Formuliere die Angepasstheit ans Wasser."
+    ],
+    "answers": [
+     "mit Kiemen",
+     "zum Antrieb",
+     "das Schweben",
+     "Wasserbewegungen",
+     "sie legen Eier"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l17": {
+   "de": {
+    "title": "Amphibien: Leben an Land und im Wasser",
+    "theory": "Amphibien wie Frösche, Kröten und Molche leben im Wasser und an Land. Sie haben eine feuchte, drüsenreiche Haut, über die sie zusätzlich atmen. Ihre Eier (Laich) legen sie ins Wasser. Daraus schlüpfen Kaulquappen, die mit Kiemen atmen. In der Metamorphose wachsen Beine, Lungen bilden sich, und der Schwanz verschwindet. Im Frühjahr wandern viele Amphibien zu ihren Laichgewässern.",
+    "sample": "Im März sieht man an einer Straße Schilder mit Kröten und Schutzzäune.",
+    "worked": "Kröten wandern dann zu ihrem Laichgewässer und müssen die Straße überqueren. Freiwillige tragen sie in Eimern sicher hinüber.",
+    "exercises": [
+     "Zeichne die Entwicklung vom Laich zum Frosch.",
+     "Warum brauchen Amphibien eine feuchte Haut?",
+     "Wie schützt man wandernde Kröten?",
+     "Vergleiche Frosch und Kröte.",
+     "Warum sind Amphibien bedroht?"
+    ],
+    "test": [
+     "Wo legen Amphibien ihre Eier ab?",
+     "Womit atmen Kaulquappen?",
+     "Was ist Metamorphose?",
+     "Warum stehen Krötenschutzzäune an Straßen?",
+     "Worüber atmen Amphibien zusätzlich?"
+    ],
+    "steps": [
+     "Beschreibe das Larvenstadium.",
+     "Beschreibe die Umwandlung.",
+     "Beschreibe das erwachsene Tier.",
+     "Vergleiche die Lebensräume."
+    ],
+    "answers": [
+     "im Wasser",
+     "mit Kiemen",
+     "die Umwandlung der Larve zum erwachsenen Tier",
+     "die Kröten wandern zu ihren Laichgewässern",
+     "über die Haut"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l18": {
+   "de": {
+    "title": "Reptilien: Leben an Land",
+    "theory": "Reptilien wie Eidechsen, Schlangen, Schildkröten und Krokodile sind an das Landleben angepasst. Ihre trockene Haut mit Hornschuppen schützt vor Austrocknung; beim Wachsen häuten sie sich. Sie atmen mit Lungen. Ihre Eier haben eine ledrige Schale und werden an Land abgelegt. Als wechselwarme Tiere sonnen sie sich morgens, um aktiv zu werden, und halten im Winter Winterstarre.",
+    "sample": "Eine Zauneidechse liegt am Morgen regungslos auf einem warmen Stein.",
+    "worked": "Sie wärmt sich in der Sonne auf. Erst mit höherer Körpertemperatur kann sie schnell laufen und jagen.",
+    "exercises": [
+     "Vergleiche die Haut von Amphibien und Reptilien.",
+     "Warum sonnen sich Eidechsen?",
+     "Was ist die Winterstarre?",
+     "Wie fängt eine Schlange ihre Beute?",
+     "Nenne einheimische Reptilien."
+    ],
+    "test": [
+     "Wovor schützen Hornschuppen?",
+     "Womit atmen Reptilien?",
+     "Wo legen Reptilien ihre Eier ab?",
+     "Warum liegt die Eidechse morgens in der Sonne?",
+     "Was tun Reptilien im Winter?"
+    ],
+    "steps": [
+     "Nenne den Lebensraum.",
+     "Beschreibe Haut, Atmung und Fortpflanzung.",
+     "Erkläre die Angepasstheit ans Land.",
+     "Vergleiche mit Amphibien."
+    ],
+    "answers": [
+     "vor Austrocknung",
+     "mit Lungen",
+     "an Land",
+     "sie wärmt sich auf",
+     "sie halten Winterstarre"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l19": {
+   "de": {
+    "title": "Wechselwarm und gleichwarm",
+    "theory": "Gleichwarme Tiere (Vögel, Säugetiere) halten ihre Körpertemperatur konstant, auch wenn es kalt ist. Dafür brauchen sie viel Nahrung und schützen sich mit Fell, Federn oder Fett. Wechselwarme Tiere (Fische, Amphibien, Reptilien) haben ungefähr die Temperatur der Umgebung; bei Kälte werden sie langsam und fallen in Winterstarre. Sie brauchen dafür viel weniger Nahrung.",
+    "sample": "An einem kalten Morgen sind eine Maus und eine Eidechse im Garten.",
+    "worked": "Die Maus ist sofort munter, weil ihr Körper warm ist. Die Eidechse ist steif und muss sich erst in der Sonne aufwärmen.",
+    "exercises": [
+     "Zeichne ein Diagramm der Körpertemperatur von Maus und Eidechse bei verschiedenen Außentemperaturen.",
+     "Warum braucht eine Maus mehr Nahrung als eine Eidechse gleicher Größe?",
+     "Wie überwintern gleichwarme und wechselwarme Tiere?",
+     "Ordne zehn Tiere den beiden Gruppen zu.",
+     "Welche Vorteile hat Wechselwärme?"
+    ],
+    "test": [
+     "Welche Tiere sind gleichwarm?",
+     "Welche Temperatur haben wechselwarme Tiere?",
+     "Warum brauchen gleichwarme Tiere viel Nahrung?",
+     "Warum ist die Eidechse morgens steif?",
+     "Was tun wechselwarme Tiere bei Kälte?"
+    ],
+    "steps": [
+     "Bestimme die Tierklasse.",
+     "Ordne gleichwarm oder wechselwarm zu.",
+     "Beschreibe das Verhalten bei Kälte.",
+     "Erkläre den Nahrungsbedarf."
+    ],
+    "answers": [
+     "Vögel und Säugetiere",
+     "ungefähr die Umgebungstemperatur",
+     "sie halten ihre Temperatur konstant",
+     "sie ist wechselwarm und kalt",
+     "sie fallen in Winterstarre"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l20": {
+   "de": {
+    "title": "Vom Wasser an das Land: Wirbeltiere im Vergleich",
+    "theory": "Vergleicht man die Wirbeltierklassen, sieht man eine Entwicklung vom Wasser ans Land. Fische leben ganz im Wasser, Amphibien brauchen es noch zur Fortpflanzung, Reptilien legen Eier mit Schale an Land. Vögel und Säugetiere sind zusätzlich gleichwarm. Fossilien wie der Quastenflosser und Ichthyostega zeigen Übergänge. Alle Wirbeltiere haben einen ähnlichen Grundbauplan des Skeletts.",
+    "sample": "Die Vorderbeine von Frosch, Eidechse, Vogel und Mensch werden verglichen.",
+    "worked": "Alle haben einen Oberarmknochen, zwei Unterarmknochen und Hand- oder Flügelknochen. Der gemeinsame Bauplan zeigt ihre Verwandtschaft.",
+    "exercises": [
+     "Erstelle eine Tabelle zum Übergang vom Wasser an das Land.",
+     "Vergleiche die Vordergliedmaßen von Wal, Fledermaus und Mensch.",
+     "Welche Bedeutung hat das Ei mit Schale für das Landleben?",
+     "Was zeigen Fossilien über die Entwicklung?",
+     "Warum brauchen Amphibien noch Wasser?"
+    ],
+    "test": [
+     "Welche Wirbeltiere sind ganz an das Wasser gebunden?",
+     "Wozu brauchen Amphibien Wasser?",
+     "Was ermöglicht Reptilien die Fortpflanzung an Land?",
+     "Was zeigt der gemeinsame Bauplan der Vorderbeine?",
+     "Welche Klassen sind zusätzlich gleichwarm?"
+    ],
+    "steps": [
+     "Vergleiche Atmung und Haut.",
+     "Vergleiche die Fortpflanzung.",
+     "Vergleiche Körpertemperatur.",
+     "Ordne die Klassen nach Landanpassung."
+    ],
+    "answers": [
+     "die Fische",
+     "zur Fortpflanzung",
+     "das Ei mit Schale",
+     "ihre Verwandtschaft",
+     "Vögel und Säugetiere"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l21": {
+   "de": {
+    "title": "Bau einer Blütenpflanze",
+    "theory": "Eine Blütenpflanze besteht aus Wurzel, Sprossachse, Blättern und Blüten. Die Wurzel verankert die Pflanze und nimmt Wasser und Mineralstoffe auf. Die Sprossachse (Stängel) trägt die Blätter und leitet Wasser und Nährstoffe. In den grünen Blättern stellt die Pflanze mithilfe von Sonnenlicht Zucker her (Fotosynthese). Die Blüten dienen der Fortpflanzung.",
+    "sample": "Eine weiße Tulpe wird in Wasser mit blauer Tinte gestellt.",
+    "worked": "Nach einem Tag sind die Blütenblätter bläulich. Die Sprossachse hat das gefärbte Wasser bis in die Blüte transportiert.",
+    "exercises": [
+     "Zeichne eine Blütenpflanze und beschrifte die Grundorgane.",
+     "Führe den Versuch mit gefärbtem Wasser durch.",
+     "Welche Aufgabe haben die Wurzelhaare?",
+     "Was stellt die Pflanze in den Blättern her?",
+     "Vergleiche Pfahlwurzel und Büschelwurzel."
+    ],
+    "test": [
+     "Welche Grundorgane hat eine Blütenpflanze?",
+     "Welche Aufgaben hat die Wurzel?",
+     "Was leitet die Sprossachse?",
+     "Was passiert in den Blättern?",
+     "Was zeigt der Tulpenversuch?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Organ.",
+     "Beschreibe seinen Bau.",
+     "Nenne seine Aufgabe.",
+     "Verbinde Bau und Funktion."
+    ],
+    "answers": [
+     "Wurzel, Sprossachse, Blätter, Blüten",
+     "Verankern und Wasseraufnahme",
+     "Wasser und Nährstoffe",
+     "die Fotosynthese",
+     "der Stängel transportiert Wasser bis in die Blüte"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l22": {
+   "de": {
+    "title": "Bau der Blüte",
+    "theory": "Eine typische Blüte, etwa die Kirschblüte, ist von außen nach innen aufgebaut: grüne Kelchblätter schützen die Knospe, farbige Kronblätter locken Insekten an, Staubblätter bilden Pollen (männlich), und in der Mitte steht der Stempel (weiblich) aus Narbe, Griffel und Fruchtknoten mit Samenanlagen. Ein Blütendiagramm stellt die Anordnung übersichtlich dar.",
+    "sample": "Eine Rapsblüte wird mit einer Pinzette zerlegt.",
+    "worked": "Man findet vier Kelchblätter, vier gelbe Kronblätter, sechs Staubblätter und einen Stempel. Diese Anordnung ist typisch für Kreuzblütler.",
+    "exercises": [
+     "Lege ein Blütenlegebild einer Kirschblüte.",
+     "Zeichne ein Blütendiagramm des Rapses.",
+     "Welche Teile der Blüte sind männlich, welche weiblich?",
+     "Wozu sind Kronblätter farbig?",
+     "Wo entstehen die Samen?"
+    ],
+    "test": [
+     "Was schützen die Kelchblätter?",
+     "Was bilden die Staubblätter?",
+     "Woraus besteht der Stempel?",
+     "Wie viele Kronblätter hat die Rapsblüte?",
+     "Wo liegen die Samenanlagen?"
+    ],
+    "steps": [
+     "Zerlege die Blüte von außen nach innen.",
+     "Ordne die Teile in Kreisen an.",
+     "Zähle und benenne sie.",
+     "Ordne ihnen Aufgaben zu."
+    ],
+    "answers": [
+     "die Knospe",
+     "Pollen",
+     "aus Narbe, Griffel und Fruchtknoten",
+     "vier",
+     "im Fruchtknoten"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l23": {
+   "de": {
+    "title": "Bestäubung und Befruchtung",
+    "theory": "Bei der Bestäubung gelangt Pollen auf die Narbe einer Blüte derselben Art. Insekten wie Bienen übertragen ihn, wenn sie Nektar sammeln (Insektenbestäubung); Gräser und Haselsträucher nutzen den Wind. Auf der Narbe wächst ein Pollenschlauch durch den Griffel zur Samenanlage. Verschmilzt die Spermazelle mit der Eizelle, ist die Blüte befruchtet; aus der Samenanlage entsteht der Samen.",
+    "sample": "Eine Honigbiene besucht nacheinander mehrere Apfelblüten.",
+    "worked": "An ihrem Pelz bleibt Pollen hängen, den sie zur nächsten Blüte trägt. Ohne Bienen würden viele Obstbäume kaum Früchte tragen.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Bestäubung und Befruchtung.",
+     "Vergleiche Insekten- und Windblüten.",
+     "Zeichne den Weg des Pollenschlauchs.",
+     "Warum sind Bienen für die Landwirtschaft wichtig?",
+     "Wie kann man Wildbienen helfen?"
+    ],
+    "test": [
+     "Was ist Bestäubung?",
+     "Welche Tiere bestäuben viele Blüten?",
+     "Welche Pflanzen nutzen den Wind?",
+     "Was wächst auf der Narbe zur Samenanlage?",
+     "Was entsteht aus der befruchteten Samenanlage?"
+    ],
+    "steps": [
+     "Beschreibe die Übertragung des Pollens.",
+     "Beschreibe das Wachsen des Pollenschlauchs.",
+     "Beschreibe die Verschmelzung.",
+     "Zum Schluss: Nenne das Ergebnis."
+    ],
+    "answers": [
+     "die Übertragung von Pollen auf die Narbe",
+     "Bienen und andere Insekten",
+     "zum Beispiel Gräser und Hasel",
+     "ein Pollenschlauch",
+     "der Samen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l24": {
+   "de": {
+    "title": "Früchte und Samenverbreitung",
+    "theory": "Nach der Befruchtung entwickelt sich der Fruchtknoten zur Frucht, die Samenanlagen werden zu Samen. Pflanzen verbreiten ihre Samen auf verschiedene Weise: Der Wind trägt Löwenzahnfrüchte mit Schirmchen und Ahornfrüchte mit Flügeln; Tiere fressen Beeren und scheiden die Samen aus oder tragen Klettfrüchte im Fell; manche Pflanzen schleudern ihre Samen weg. So besiedeln sie neue Standorte.",
+    "sample": "Eine Ahornfrucht wird aus der Höhe fallen gelassen.",
+    "worked": "Sie dreht sich wie ein Propeller und sinkt langsam. Der Wind kann sie dabei weit forttragen.",
+    "exercises": [
+     "Sammle Früchte und ordne sie nach Verbreitungsart.",
+     "Baue ein Modell einer Flugfrucht.",
+     "Wie verbreiten Eichhörnchen Eicheln?",
+     "Was ist eine Klettfrucht?",
+     "Warum ist Samenverbreitung für Pflanzen wichtig?"
+    ],
+    "test": [
+     "Woraus entsteht die Frucht?",
+     "Wie verbreitet sich der Löwenzahn?",
+     "Wie verbreiten Tiere Beerensamen?",
+     "Wie fliegt die Ahornfrucht?",
+     "Warum verbreiten Pflanzen ihre Samen?"
+    ],
+    "steps": [
+     "Betrachte die Frucht.",
+     "Suche besondere Merkmale.",
+     "Ordne die Verbreitungsart zu.",
+     "Begründe mit dem Bau."
+    ],
+    "answers": [
+     "aus dem Fruchtknoten",
+     "mit dem Wind über Schirmchen",
+     "sie fressen sie und scheiden die Samen aus",
+     "wie ein Propeller",
+     "um neue Standorte zu besiedeln"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l25": {
+   "de": {
+    "title": "Keimung und Wachstum",
+    "theory": "Ein Samen enthält den Keimling und Nährgewebe, geschützt von der Samenschale. Zum Keimen braucht er Wasser, Sauerstoff und eine passende Temperatur; Licht ist meist nicht nötig. Zuerst quillt der Samen, dann wächst die Keimwurzel nach unten und der Spross nach oben. Bei der Bohne liefern die Keimblätter die Nährstoffe, bis die ersten Laubblätter Fotosynthese betreiben.",
+    "sample": "Bohnensamen werden auf trockene Watte, feuchte Watte und in Wasser gelegt.",
+    "worked": "Nur auf feuchter Watte keimen sie. Ohne Wasser quellen sie nicht, unter Wasser fehlt der Sauerstoff.",
+    "exercises": [
+     "Untersuche die Keimungsbedingungen von Bohnen.",
+     "Zeichne die Entwicklung einer Bohne vom Samen zur Jungpflanze.",
+     "Öffne eine gequollene Bohne und finde den Keimling.",
+     "Warum wächst die Wurzel immer nach unten?",
+     "Miss das Wachstum einer Pflanze zwei Wochen lang."
+    ],
+    "test": [
+     "Was braucht ein Samen zum Keimen?",
+     "Was wächst zuerst aus dem Samen?",
+     "Woher bekommt der Keimling Nährstoffe?",
+     "Warum keimen Bohnen unter Wasser nicht?",
+     "Was schützt den Keimling?"
+    ],
+    "steps": [
+     "Stelle die Keimungsbedingungen her.",
+     "Danach: Beobachte täglich.",
+     "Protokolliere Länge und Aussehen.",
+     "Werte die Ergebnisse aus."
+    ],
+    "answers": [
+     "Wasser, Sauerstoff und passende Temperatur",
+     "die Keimwurzel",
+     "aus den Keimblättern",
+     "es fehlt Sauerstoff",
+     "die Samenschale"
+    ]
+   }
+  }
+ }
+}

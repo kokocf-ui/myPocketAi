@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "b06671cbb0b22d44527ccff69e0277c3581ee46f8b25695cd9f01cade7c0e649",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901641A.htm",
+ "sourceTitle": "Programme de sciences numériques et technologie (SNT) de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019) : Internet ; Le Web ; Les réseaux sociaux ; Les données structurées et leur traitement ; Localisation, cartographie et mobilité ; Informatique embarquée et objets connectés ; La photographie numérique ; programmation en Python",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique · Seconde (SNT)",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Internet et le Web",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Réseaux sociaux et données",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Localisation, cartographie et objets connectés",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Photographie numérique et programmation",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "Internet : un réseau de réseaux",
+    "theory": "Internet est un réseau mondial qui interconnecte des millions de réseaux. Les données sont découpées en paquets qui circulent indépendamment et sont réassemblés à l’arrivée. Le protocole IP achemine les paquets d’une adresse à une autre ; le protocole TCP vérifie que tous les paquets arrivent et les remet dans l’ordre. Internet n’est pas le Web : le Web n’est qu’un service d’Internet, comme le courriel.",
+    "sample": "Un fichier de 3 000 octets est découpé en 3 paquets de 1 000 octets ; le paquet 2 se perd, TCP le redemande.",
+    "worked": "Grâce à TCP, le destinataire reçoit finalement le fichier complet, même si un paquet a été perdu en route.",
+    "exercises": [
+     "Explique pourquoi on découpe les données en paquets.",
+     "Quel est le rôle du protocole IP ?",
+     "Quel est le rôle du protocole TCP ?",
+     "Distingue Internet et le Web.",
+     "Cite deux services d’Internet autres que le Web."
+    ],
+    "test": [
+     "Quel protocole achemine les paquets ?",
+     "Quel protocole remet les paquets dans l’ordre ?",
+     "Un fichier de 5 000 octets fait combien de paquets de 1 000 octets ?",
+     "Le Web est-il la même chose qu’Internet ?",
+     "Que fait TCP si un paquet est perdu ?"
+    ],
+    "steps": [
+     "Rappelle que les données voyagent en paquets.",
+     "Associe IP à l’adressage et TCP à la fiabilité.",
+     "Distingue le réseau (Internet) de ses services (Web, courriel)."
+    ],
+    "answers": [
+     "IP",
+     "TCP",
+     "5",
+     "non",
+     "il le redemande"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "Adresses IP et noms de domaine",
+    "theory": "Chaque machine connectée possède une adresse IP. En IPv4, elle s’écrit avec quatre nombres de 0 à 255 séparés par des points (exemple 192.168.1.10), soit 32 bits. IPv6 utilise 128 bits pour disposer de beaucoup plus d’adresses. Le système DNS traduit un nom de domaine lisible (education.gouv.fr) en adresse IP, comme un annuaire.",
+    "sample": "Quand on tape wikipedia.org, l’ordinateur interroge un serveur DNS qui répond par une adresse IP, puis il contacte cette adresse.",
+    "worked": "Sans DNS, il faudrait retenir les adresses IP de tous les sites visités.",
+    "exercises": [
+     "Écris une adresse IPv4 valide.",
+     "Pourquoi 256.1.1.1 n’est-elle pas une adresse IPv4 valide ?",
+     "Combien de bits compte une adresse IPv4 ?",
+     "Quel est le rôle du DNS ?",
+     "Pourquoi a-t-on créé IPv6 ?"
+    ],
+    "test": [
+     "Combien de nombres compte une adresse IPv4 ?",
+     "Quelle est la valeur maximale de chaque nombre ?",
+     "Combien de bits compte une adresse IPv6 ?",
+     "Quel système traduit un nom de domaine en adresse IP ?",
+     "Combien d’adresses différentes offre IPv4 (en puissance de 2) ?"
+    ],
+    "steps": [
+     "Vérifie que chaque nombre est entre 0 et 255.",
+     "Rappelle que le DNS fonctionne comme un annuaire.",
+     "Compare 32 bits et 128 bits."
+    ],
+    "answers": [
+     "4",
+     "255",
+     "128",
+     "le DNS",
+     "2 puissance 32"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Le routage et les réseaux pair-à-pair",
+    "theory": "Les routeurs relient les réseaux entre eux et choisissent par où envoyer chaque paquet, grâce à des tables de routage. Deux paquets d’un même message peuvent suivre des chemins différents. Dans un réseau pair-à-pair (peer-to-peer), les machines échangent directement entre elles sans serveur central, ce qui répartit la charge.",
+    "sample": "Un paquet part de Paris vers Tokyo en passant par plusieurs routeurs ; si un lien est coupé, les routeurs choisissent une autre route.",
+    "worked": "Cette redondance des chemins rend Internet robuste : aucune panne isolée ne coupe tout le réseau.",
+    "exercises": [
+     "Quel est le rôle d’un routeur ?",
+     "Qu’est-ce qu’une table de routage ?",
+     "Pourquoi deux paquets peuvent-ils suivre des chemins différents ?",
+     "Qu’est-ce qu’un réseau pair-à-pair ?",
+     "Cite un avantage du pair-à-pair."
+    ],
+    "test": [
+     "Quel appareil choisit le chemin d’un paquet ?",
+     "Internet a-t-il un centre unique ?",
+     "Dans un réseau pair-à-pair, y a-t-il un serveur central ?",
+     "Que se passe-t-il si un lien est coupé ?",
+     "Comment appelle-t-on le temps de trajet d’un paquet ?"
+    ],
+    "steps": [
+     "Identifie les routeurs sur un schéma.",
+     "Suis le chemin possible d’un paquet.",
+     "Compare modèle client-serveur et pair-à-pair."
+    ],
+    "answers": [
+     "un routeur",
+     "non",
+     "non",
+     "les routeurs choisissent une autre route",
+     "la latence"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "Le Web : URL, HTTP et navigateur",
+    "theory": "Le Web, inventé par Tim Berners-Lee au CERN en 1989, relie des pages par des liens hypertextes. Une page est identifiée par une URL (protocole, nom de domaine, chemin). Le navigateur envoie une requête HTTP au serveur, qui renvoie la page. HTTPS chiffre les échanges pour protéger les données.",
+    "sample": "Dans https://www.education.gouv.fr/bo/index.html, https est le protocole, www.education.gouv.fr le domaine, /bo/index.html le chemin.",
+    "worked": "Le navigateur utilise ces trois parties pour savoir comment et où demander la ressource.",
+    "exercises": [
+     "Qui a inventé le Web ?",
+     "Décompose une URL en trois parties.",
+     "Que fait le navigateur quand on clique sur un lien ?",
+     "Quelle différence entre HTTP et HTTPS ?",
+     "Qu’est-ce qu’un lien hypertexte ?"
+    ],
+    "test": [
+     "En quelle année le Web est-il inventé ?",
+     "Dans quel laboratoire ?",
+     "Quel protocole chiffre les échanges web ?",
+     "Quel logiciel affiche les pages web ?",
+     "Quelle partie de l’URL indique le serveur ?"
+    ],
+    "steps": [
+     "Repère le protocole au début de l’URL.",
+     "Repère le nom de domaine.",
+     "Repère le chemin vers la ressource."
+    ],
+    "answers": [
+     "1989",
+     "au CERN",
+     "HTTPS",
+     "le navigateur",
+     "le nom de domaine"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Écrire une page avec HTML et CSS",
+    "theory": "Une page web est écrite en HTML, un langage de balises qui structure le contenu : <h1> pour un titre, <p> pour un paragraphe, <a href=\"...\"> pour un lien, <img> pour une image. Le CSS décrit la présentation : couleurs, polices, marges. Séparer structure (HTML) et style (CSS) facilite la maintenance.",
+    "sample": "Code : <h1>Mon club</h1><p>Rendez-vous le <a href=\"agenda.html\">mercredi</a>.</p> ; CSS : h1 { color: navy; }",
+    "worked": "Le navigateur affiche un titre bleu marine, un paragraphe et un lien cliquable vers agenda.html.",
+    "exercises": [
+     "Quelle balise pour un titre principal ?",
+     "Quelle balise pour un paragraphe ?",
+     "Écris un lien vers la page contact.html.",
+     "À quoi sert le CSS ?",
+     "Pourquoi séparer HTML et CSS ?"
+    ],
+    "test": [
+     "Quel langage structure une page web ?",
+     "Quel langage gère la présentation ?",
+     "Quel attribut indique la cible d’un lien ?",
+     "Quelle balise insère une image ?",
+     "Comment colorer tous les titres h1 en rouge en CSS ?"
+    ],
+    "steps": [
+     "Écris d’abord la structure en HTML.",
+     "Ajoute ensuite les règles de style en CSS.",
+     "Ouvre la page dans un navigateur pour vérifier."
+    ],
+    "answers": [
+     "HTML",
+     "CSS",
+     "href",
+     "<img>",
+     "h1 { color: red; }"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Les moteurs de recherche",
+    "theory": "Un moteur de recherche parcourt le Web avec des robots (crawlers), indexe les mots des pages, puis classe les résultats selon leur pertinence et leur popularité (nombre et qualité des liens entrants, idée de l’algorithme PageRank). Les résultats dépendent aussi de la localisation et de l’historique : il faut garder un esprit critique.",
+    "sample": "Deux élèves tapent la même requête et n’obtiennent pas exactement les mêmes résultats.",
+    "worked": "Le moteur personnalise le classement selon la position et l’historique de chacun.",
+    "exercises": [
+     "Quelles sont les trois étapes d’un moteur de recherche ?",
+     "Qu’est-ce qu’un robot d’indexation ?",
+     "Sur quoi repose l’idée de PageRank ?",
+     "Pourquoi les résultats varient-ils selon les personnes ?",
+     "Comment vérifier la fiabilité d’un résultat ?"
+    ],
+    "test": [
+     "Comment appelle-t-on le programme qui parcourt le Web ?",
+     "Quel algorithme classe les pages selon les liens ?",
+     "Qui a créé PageRank ?",
+     "Les résultats sont-ils identiques pour tous ?",
+     "Que crée l’index ?"
+    ],
+    "steps": [
+     "Explore les pages (robots).",
+     "Indexe les mots trouvés.",
+     "Classe les résultats selon pertinence et popularité."
+    ],
+    "answers": [
+     "un robot d’indexation",
+     "PageRank",
+     "les fondateurs de Google",
+     "non",
+     "une liste des mots associés aux pages"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "Les réseaux sociaux et leurs modèles",
+    "theory": "Un réseau social numérique permet de publier et d’échanger avec des abonnés. Son modèle économique repose souvent sur la publicité ciblée, grâce aux données des utilisateurs. Les algorithmes de recommandation choisissent les contenus affichés, ce qui peut créer des bulles de filtre. Le cyberharcèlement est un délit puni par la loi.",
+    "sample": "Un utilisateur aime plusieurs vidéos de football ; le réseau lui propose de plus en plus de contenus sur ce thème.",
+    "worked": "L’algorithme maximise le temps passé, au risque d’enfermer l’utilisateur dans ses goûts.",
+    "exercises": [
+     "Comment un réseau social gratuit gagne-t-il de l’argent ?",
+     "Qu’est-ce qu’un algorithme de recommandation ?",
+     "Qu’est-ce qu’une bulle de filtre ?",
+     "Que faire face au cyberharcèlement ?",
+     "Comment protéger ses données personnelles ?"
+    ],
+    "test": [
+     "Quel est le principal modèle économique des réseaux sociaux ?",
+     "Comment appelle-t-on l’enfermement dans des contenus similaires ?",
+     "Quel numéro national contre le harcèlement en France ?",
+     "Le cyberharcèlement est-il puni par la loi ?",
+     "Quel règlement européen protège les données ?"
+    ],
+    "steps": [
+     "Identifie qui finance le service.",
+     "Explique le rôle des données personnelles.",
+     "Repère les risques et les recours."
+    ],
+    "answers": [
+     "la publicité ciblée",
+     "une bulle de filtre",
+     "le 3018",
+     "oui",
+     "le RGPD"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Les graphes et le phénomène du petit monde",
+    "theory": "Un réseau social se modélise par un graphe : les sommets sont les personnes, les arêtes les liens d’amitié. Le degré d’un sommet est son nombre de voisins. La distance entre deux sommets est le plus petit nombre d’arêtes pour aller de l’un à l’autre. Le diamètre est la plus grande distance. L’expérience de Milgram suggère environ six degrés de séparation.",
+    "sample": "Graphe : A-B, B-C, C-D, A-E. La distance entre A et D vaut 3 (A-B-C-D).",
+    "worked": "Le degré de A vaut 2 (B et E) ; le diamètre est 4 (entre E et D).",
+    "exercises": [
+     "Définis un sommet et une arête.",
+     "Calcule le degré de B dans le graphe A-B, B-C, C-D, A-E.",
+     "Calcule la distance entre E et C.",
+     "Définis le diamètre d’un graphe.",
+     "Qu’est-ce que le phénomène du petit monde ?"
+    ],
+    "test": [
+     "Que représente une arête dans un réseau social ?",
+     "Quel est le degré de C dans le graphe A-B, B-C, C-D, A-E ?",
+     "Quelle est la distance entre A et C dans ce graphe ?",
+     "Quel psychologue a étudié les six degrés de séparation ?",
+     "Combien de degrés de séparation environ ?"
+    ],
+    "steps": [
+     "D’abord : Dessine le graphe.",
+     "Compte les voisins pour le degré.",
+     "Cherche le plus court chemin pour la distance."
+    ],
+    "answers": [
+     "un lien entre deux personnes",
+     "2",
+     "2",
+     "Stanley Milgram",
+     "six"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Les données structurées et le format CSV",
+    "theory": "Une donnée structurée est organisée en table : chaque ligne est un objet (un élève, un film), chaque colonne un descripteur (nom, année). Le format CSV stocke une table dans un fichier texte, les valeurs séparées par des virgules ou des points-virgules. La première ligne contient souvent les noms des descripteurs.",
+    "sample": "Fichier : nom,annee,genre puis Amélie,2001,comédie puis Intouchables,2011,comédie.",
+    "worked": "La table compte 2 objets et 3 descripteurs ; on peut l’ouvrir dans un tableur ou en Python.",
+    "exercises": [
+     "Qu’est-ce qu’un descripteur ?",
+     "Qu’est-ce qu’un objet dans une table ?",
+     "Que signifie CSV ?",
+     "Combien d’objets compte le fichier exemple ?",
+     "Avec quels logiciels ouvrir un CSV ?"
+    ],
+    "test": [
+     "Quel séparateur utilise le format CSV ?",
+     "Que contient souvent la première ligne ?",
+     "Combien de descripteurs dans l’exemple ?",
+     "Un CSV est-il un fichier texte ?",
+     "Comment appelle-t-on une ligne de la table ?"
+    ],
+    "steps": [
+     "Repère la ligne d’en-tête.",
+     "Compte les lignes de données (objets).",
+     "Compte les colonnes (descripteurs)."
+    ],
+    "answers": [
+     "la virgule ou le point-virgule",
+     "les noms des descripteurs",
+     "3",
+     "oui",
+     "un objet"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Traiter des données : filtrer, trier, calculer",
+    "theory": "Traiter une table consiste à sélectionner les lignes qui vérifient un critère (filtrer), à les ordonner selon un descripteur (trier) et à calculer des valeurs (moyenne, maximum, nombre). En Python, on peut lire un CSV avec le module csv et parcourir les lignes dans une boucle.",
+    "sample": "Table de notes : on filtre les élèves de 2nde B, on trie par note décroissante et on calcule la moyenne.",
+    "worked": "Ces trois opérations répondent à la question : qui sont les meilleurs élèves de 2nde B, et quelle est la moyenne de la classe ?",
+    "exercises": [
+     "Définis l’opération de filtrage.",
+     "Définis l’opération de tri.",
+     "Calcule la moyenne de 12, 15 et 9.",
+     "Quel module Python lit les fichiers CSV ?",
+     "Propose un filtre sur une table de films."
+    ],
+    "test": [
+     "Quelle opération garde seulement certaines lignes ?",
+     "Quelle opération ordonne les lignes ?",
+     "Quelle est la moyenne de 10, 14 et 18 ?",
+     "Quel est le maximum de 7, 19 et 12 ?",
+     "Quel module Python importe-t-on pour lire un CSV ?"
+    ],
+    "steps": [
+     "Choisis le critère de filtrage.",
+     "Choisis le descripteur de tri.",
+     "Calcule la statistique demandée."
+    ],
+    "answers": [
+     "le filtrage",
+     "le tri",
+     "14",
+     "19",
+     "csv"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "Données, métadonnées et cloud",
+    "theory": "Les métadonnées sont des données qui décrivent d’autres données : date, auteur, taille, lieu de prise d’une photo. Les données sont souvent stockées dans le cloud, sur des centres de données distants. Le stockage a un coût énergétique important. Les données ouvertes (open data) sont publiées librement, comme sur data.gouv.fr.",
+    "sample": "Une photo partagée peut contenir sa date, le modèle du téléphone et les coordonnées GPS du lieu.",
+    "worked": "Ces métadonnées peuvent révéler où habite une personne : il faut savoir les supprimer avant de partager.",
+    "exercises": [
+     "Définis une métadonnée.",
+     "Cite trois métadonnées d’une photo.",
+     "Qu’est-ce que le cloud ?",
+     "Pourquoi le stockage a-t-il un coût environnemental ?",
+     "Qu’est-ce que l’open data ?"
+    ],
+    "test": [
+     "Quel site publie les données publiques françaises ?",
+     "Comment appelle-t-on les données qui décrivent des données ?",
+     "Où sont stockées les données du cloud ?",
+     "Les métadonnées peuvent-elles révéler un lieu ?",
+     "Les données ouvertes sont-elles libres d’accès ?"
+    ],
+    "steps": [
+     "Distingue la donnée de sa description.",
+     "Repère les métadonnées sensibles.",
+     "Évalue les risques avant de partager."
+    ],
+    "answers": [
+     "data.gouv.fr",
+     "des métadonnées",
+     "dans des centres de données",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "Python : listes et parcours",
+    "theory": "En Python, une liste regroupe des valeurs : notes = [12, 15, 9]. On accède à un élément par son indice, qui commence à 0 : notes[0] vaut 12. len(notes) donne la longueur. Une boucle for parcourt les éléments : for n in notes: print(n). On ajoute un élément avec notes.append(17).",
+    "sample": "Code : total = 0 puis for n in [12, 15, 9]: total = total + n ; à la fin total vaut 36.",
+    "worked": "La boucle additionne chaque élément ; en divisant par len, on obtient la moyenne 12.",
+    "exercises": [
+     "Crée une liste de trois prénoms.",
+     "Que vaut notes[1] si notes = [12, 15, 9] ?",
+     "Que renvoie len([4, 8, 1, 3]) ?",
+     "Écris une boucle qui affiche chaque élément d’une liste.",
+     "Comment ajouter 20 à la fin d’une liste ?"
+    ],
+    "test": [
+     "Quel est l’indice du premier élément ?",
+     "Que vaut [5, 7, 9][2] ?",
+     "Que renvoie len([1, 2, 3]) ?",
+     "Quelle méthode ajoute un élément ?",
+     "Que vaut la somme de [12, 15, 9] ?"
+    ],
+    "steps": [
+     "Crée la liste entre crochets.",
+     "Accède aux éléments par leur indice à partir de 0.",
+     "Parcours la liste avec une boucle for."
+    ],
+    "answers": [
+     "0",
+     "9",
+     "3",
+     "append",
+     "36"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "La géolocalisation par satellites",
+    "theory": "Un récepteur GPS (ou Galileo, le système européen) calcule sa position grâce aux signaux de plusieurs satellites. Chaque satellite envoie l’heure exacte d’émission ; le récepteur en déduit la distance (vitesse de la lumière × durée). Avec au moins quatre satellites, il calcule latitude, longitude et altitude par trilatération.",
+    "sample": "Un signal met 0,07 s pour arriver : distance = 300 000 km/s × 0,07 s = 21 000 km.",
+    "worked": "Une erreur d’un millionième de seconde fausserait la distance de 300 m : les horloges doivent être très précises.",
+    "exercises": [
+     "Quel est le système de géolocalisation européen ?",
+     "Comment le récepteur calcule-t-il la distance ?",
+     "Combien de satellites faut-il au minimum ?",
+     "Qu’est-ce que la trilatération ?",
+     "Pourquoi les horloges doivent-elles être précises ?"
+    ],
+    "test": [
+     "Quelle vitesse ont les signaux ?",
+     "Calcule la distance pour une durée de 0,08 s.",
+     "Combien de satellites minimum pour une position 3D ?",
+     "Quel est le système américain ?",
+     "Quel système européen concurrence le GPS ?"
+    ],
+    "steps": [
+     "Multiplie la vitesse par la durée.",
+     "Fais l’intersection des sphères (trilatération).",
+     "Utilise un quatrième satellite pour corriger l’horloge."
+    ],
+    "answers": [
+     "300 000 km/s",
+     "24 000 km",
+     "4",
+     "le GPS",
+     "Galileo"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "Coordonnées et trames NMEA",
+    "theory": "Une position s’exprime en latitude (nord-sud, de -90° à 90°) et longitude (est-ouest, de -180° à 180°). Les récepteurs GPS transmettent leurs données dans des trames NMEA 0183, des lignes de texte commençant par $ (par exemple $GPGGA) contenant l’heure, la latitude, la longitude et le nombre de satellites.",
+    "sample": "Trame : $GPGGA,123519,4807.038,N,01131.000,E,1,08,... indique 12 h 35 min 19 s, 48°07,038’ N, 11°31’ E, 8 satellites.",
+    "worked": "On extrait chaque information en découpant la trame selon les virgules.",
+    "exercises": [
+     "Entre quelles valeurs varie la latitude ?",
+     "Entre quelles valeurs varie la longitude ?",
+     "Par quel caractère commence une trame NMEA ?",
+     "Combien de satellites dans la trame exemple ?",
+     "Comment extraire les champs d’une trame en Python ?"
+    ],
+    "test": [
+     "Quelle coordonnée indique la position nord-sud ?",
+     "Quelle coordonnée indique la position est-ouest ?",
+     "Quelle norme définit les trames GPS ?",
+     "Quel séparateur sépare les champs ?",
+     "Quelle heure indique 123519 ?"
+    ],
+    "steps": [
+     "Repère le type de trame après le $.",
+     "Découpe la trame selon les virgules.",
+     "Interprète chaque champ dans l’ordre."
+    ],
+    "answers": [
+     "la latitude",
+     "la longitude",
+     "NMEA 0183",
+     "la virgule",
+     "12 h 35 min 19 s"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "Cartographie numérique et calcul d’itinéraire",
+    "theory": "Les cartes numériques (OpenStreetMap, collaborative et libre) superposent des couches de données. Un calcul d’itinéraire modélise les routes par un graphe pondéré : sommets = carrefours, arêtes = routes, poids = distance ou durée. Un algorithme (comme celui de Dijkstra) cherche le chemin de poids minimal.",
+    "sample": "Graphe : A-B (5 km), B-D (4 km), A-C (3 km), C-D (8 km). Chemins de A à D : A-B-D = 9 km ; A-C-D = 11 km.",
+    "worked": "Le plus court chemin est A-B-D, même si la première route A-C est plus courte.",
+    "exercises": [
+     "Qu’est-ce qu’OpenStreetMap ?",
+     "Que représentent les poids d’un graphe routier ?",
+     "Calcule la longueur du chemin A-C-D.",
+     "Quel algorithme cherche le plus court chemin ?",
+     "Pourquoi le plus court chemin n’est-il pas toujours le plus rapide ?"
+    ],
+    "test": [
+     "Quelle carte collaborative est libre ?",
+     "Que représente un sommet dans un graphe routier ?",
+     "Quel est le plus court chemin de A à D dans l’exemple ?",
+     "Quelle est sa longueur ?",
+     "Quel algorithme célèbre calcule les plus courts chemins ?"
+    ],
+    "steps": [
+     "Modélise le réseau par un graphe pondéré.",
+     "Calcule la longueur de chaque chemin.",
+     "Garde le chemin de poids minimal."
+    ],
+    "answers": [
+     "OpenStreetMap",
+     "un carrefour",
+     "A-B-D",
+     "9 km",
+     "l’algorithme de Dijkstra"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Systèmes embarqués et objets connectés",
+    "theory": "Un système informatique embarqué est intégré dans un objet (voiture, montre, robot) pour le piloter. Il reçoit des informations par des capteurs (température, lumière, distance), les traite avec un microcontrôleur et agit par des actionneurs (moteur, LED, haut-parleur). Les objets connectés communiquent en plus par réseau.",
+    "sample": "Un éclairage automatique : un capteur de luminosité mesure la lumière ; si elle est faible, le programme allume une LED.",
+    "worked": "Le programme suit la boucle : lire le capteur, décider, commander l’actionneur, recommencer.",
+    "exercises": [
+     "Définis un système embarqué.",
+     "Cite trois capteurs.",
+     "Cite trois actionneurs.",
+     "Quel composant traite les informations ?",
+     "Décris la boucle d’un système embarqué."
+    ],
+    "test": [
+     "Quel élément mesure une grandeur physique ?",
+     "Quel élément agit sur l’environnement ?",
+     "Une LED est-elle un capteur ou un actionneur ?",
+     "Quelle carte programmable est utilisée au lycée ?",
+     "Comment appelle-t-on un objet embarqué relié à Internet ?"
+    ],
+    "steps": [
+     "Identifie les capteurs.",
+     "Écris la règle de décision.",
+     "Identifie les actionneurs commandés."
+    ],
+    "answers": [
+     "un capteur",
+     "un actionneur",
+     "un actionneur",
+     "la carte micro:bit",
+     "un objet connecté"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "Interfaces homme-machine et sécurité des objets",
+    "theory": "L’interface homme-machine (IHM) permet à l’utilisateur d’interagir avec un objet : écran tactile, boutons, voix. Les objets connectés posent des questions de sécurité (mots de passe par défaut, failles) et de vie privée (données collectées). Il faut changer les mots de passe et mettre à jour les logiciels.",
+    "sample": "Une caméra connectée vendue avec le mot de passe admin peut être piratée en quelques minutes.",
+    "worked": "Changer le mot de passe et installer les mises à jour réduit fortement ce risque.",
+    "exercises": [
+     "Définis une interface homme-machine.",
+     "Cite trois types d’IHM.",
+     "Pourquoi les mots de passe par défaut sont-ils dangereux ?",
+     "Quelles données un objet connecté peut-il collecter ?",
+     "Cite deux bonnes pratiques de sécurité."
+    ],
+    "test": [
+     "Que signifie IHM ?",
+     "Une commande vocale est-elle une IHM ?",
+     "Faut-il garder le mot de passe par défaut ?",
+     "Pourquoi faire les mises à jour ?",
+     "Un assistant vocal collecte-t-il des données ?"
+    ],
+    "steps": [
+     "Identifie les moyens d’interaction.",
+     "Repère les risques de sécurité.",
+     "Applique les bonnes pratiques."
+    ],
+    "answers": [
+     "interface homme-machine",
+     "oui",
+     "non",
+     "pour corriger les failles",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "Python : conditions et boucles while",
+    "theory": "Une condition permet d’exécuter un bloc seulement si un test est vrai : if temperature > 25: print(\"chaud\") else: print(\"frais\"). La boucle while répète un bloc tant qu’une condition est vraie. L’indentation (décalage) délimite les blocs en Python. Une boucle while mal écrite peut ne jamais s’arrêter.",
+    "sample": "Code : n = 1 puis while n < 100: n = n * 2 ; à la fin n vaut 128.",
+    "worked": "La boucle double n (2, 4, 8, ..., 64, 128) et s’arrête dès que n atteint 100 ou plus.",
+    "exercises": [
+     "Écris un test qui affiche majeur si age >= 18.",
+     "Que fait le mot-clé else ?",
+     "Que vaut n après : n = 1 puis while n < 20: n = n * 3 ?",
+     "Pourquoi l’indentation est-elle importante ?",
+     "Qu’est-ce qu’une boucle infinie ?"
+    ],
+    "test": [
+     "Quel mot-clé introduit une condition ?",
+     "Quel mot-clé répète tant qu’une condition est vraie ?",
+     "Que vaut n après : n = 1 puis while n < 10: n = n + 4 ?",
+     "Que délimite l’indentation ?",
+     "Quel opérateur teste l’égalité en Python ?"
+    ],
+    "steps": [
+     "Écris le test après if.",
+     "Indente le bloc à exécuter.",
+     "Vérifie que la boucle finit par s’arrêter."
+    ],
+    "answers": [
+     "if",
+     "while",
+     "13",
+     "les blocs",
+     "=="
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "L’image numérique : pixels et couleurs",
+    "theory": "Une image numérique est une grille de pixels. Chaque pixel a une couleur codée en RVB (rouge, vert, bleu), chaque composante allant de 0 à 255 (un octet). (255, 0, 0) est rouge, (0, 0, 0) noir, (255, 255, 255) blanc. La définition est le nombre de pixels (largeur × hauteur).",
+    "sample": "Une photo de 4 000 × 3 000 pixels compte 12 millions de pixels ; en RVB non compressé, elle pèse 36 millions d’octets.",
+    "worked": "C’est pourquoi on compresse les photos (format JPEG) pour réduire leur taille.",
+    "exercises": [
+     "Qu’est-ce qu’un pixel ?",
+     "Quelle couleur code (0, 255, 0) ?",
+     "Combien d’octets pour un pixel en RVB ?",
+     "Calcule la définition d’une image de 1 920 × 1 080.",
+     "Pourquoi compresse-t-on les images ?"
+    ],
+    "test": [
+     "Quelle couleur code (255, 255, 255) ?",
+     "Quelle est la valeur maximale d’une composante ?",
+     "Combien de pixels compte une image de 100 × 50 ?",
+     "Quel format compresse les photos ?",
+     "Que signifie RVB ?"
+    ],
+    "steps": [
+     "Repère les trois composantes.",
+     "Calcule le nombre de pixels.",
+     "Multiplie par 3 octets par pixel."
+    ],
+    "answers": [
+     "blanc",
+     "255",
+     "5 000",
+     "JPEG",
+     "rouge, vert, bleu"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Du capteur à la photo : les algorithmes",
+    "theory": "Le capteur d’un appareil photo est couvert de photosites qui mesurent la lumière à travers un filtre de couleur (matrice de Bayer). Des algorithmes reconstituent les couleurs (dématriçage), corrigent l’exposition, réduisent le bruit, et les smartphones fusionnent plusieurs prises (HDR, mode nuit). La photo est le résultat de calculs.",
+    "sample": "En mode HDR, le téléphone prend trois photos (sombre, normale, claire) et les fusionne.",
+    "worked": "L’image finale montre à la fois les détails du ciel et des zones d’ombre.",
+    "exercises": [
+     "Qu’est-ce qu’un photosite ?",
+     "Qu’est-ce que la matrice de Bayer ?",
+     "Qu’est-ce que le dématriçage ?",
+     "Comment fonctionne le mode HDR ?",
+     "Pourquoi dit-on que la photo est un calcul ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la matrice de filtres colorés ?",
+     "Combien de photos fusionne l’exemple HDR ?",
+     "Quel traitement reconstitue les couleurs ?",
+     "Quel défaut réduit le traitement du bruit ?",
+     "Les smartphones utilisent-ils des algorithmes de fusion ?"
+    ],
+    "steps": [
+     "D’abord : Décris le capteur.",
+     "Identifie les traitements appliqués.",
+     "Explique la fusion d’images."
+    ],
+    "answers": [
+     "la matrice de Bayer",
+     "3",
+     "le dématriçage",
+     "le grain parasite",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Métadonnées EXIF et traitement d’image",
+    "theory": "Les fichiers photo contiennent des métadonnées EXIF : date, appareil, ouverture, temps de pose, coordonnées GPS. Un programme peut transformer une image pixel par pixel : passer en niveaux de gris (moyenne des trois composantes), inverser les couleurs (255 - valeur), modifier la luminosité.",
+    "sample": "Pixel (200, 100, 60) : niveau de gris = (200 + 100 + 60) / 3 = 120 ; négatif = (55, 155, 195).",
+    "worked": "Appliquer ce calcul à tous les pixels transforme toute l’image.",
+    "exercises": [
+     "Cite quatre métadonnées EXIF.",
+     "Calcule le niveau de gris du pixel (90, 120, 150).",
+     "Calcule le négatif du pixel (0, 128, 255).",
+     "Pourquoi supprimer le GPS avant de partager ?",
+     "Comment éclaircir une image ?"
+    ],
+    "test": [
+     "Que signifie la valeur 255 - v ?",
+     "Niveau de gris de (30, 60, 90) ?",
+     "Négatif du pixel noir (0, 0, 0) ?",
+     "Quelle norme de métadonnées utilisent les photos ?",
+     "Une photo peut-elle contenir sa position ?"
+    ],
+    "steps": [
+     "Lis les composantes du pixel.",
+     "Applique la formule à chaque composante.",
+     "Répète pour tous les pixels avec une double boucle."
+    ],
+    "answers": [
+     "le négatif de la composante",
+     "60",
+     "(255, 255, 255)",
+     "EXIF",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Python : variables, types et affectation",
+    "theory": "Une variable associe un nom à une valeur : x = 5. Les types de base sont int (entier), float (nombre à virgule), str (texte entre guillemets) et bool (True ou False). L’affectation x = x + 1 calcule la partie droite puis la range dans x. La fonction type() renvoie le type d’une valeur.",
+    "sample": "Code : a = 7 ; b = 2 ; print(a // b, a % b, a / b) affiche 3 1 3.5.",
+    "worked": "// donne le quotient entier, % le reste, / la division décimale.",
+    "exercises": [
+     "Quel type a la valeur 3.14 ?",
+     "Quel type a la valeur \"bonjour\" ?",
+     "Que vaut 17 // 5 ?",
+     "Que vaut 17 % 5 ?",
+     "Que vaut x après x = 4 puis x = x * 3 ?"
+    ],
+    "test": [
+     "Quel type a True ?",
+     "Quelle fonction renvoie le type d’une valeur ?",
+     "Que vaut 9 % 2 ?",
+     "Que vaut 10 / 4 ?",
+     "Que vaut \"ab\" + \"cd\" ?"
+    ],
+    "steps": [
+     "Identifie le type de chaque valeur.",
+     "Calcule la partie droite de l’affectation.",
+     "Range le résultat dans la variable."
+    ],
+    "answers": [
+     "bool",
+     "type()",
+     "1",
+     "2.5",
+     "\"abcd\""
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Python : définir des fonctions",
+    "theory": "Une fonction regroupe des instructions réutilisables. On la définit avec def, un nom, des paramètres et return pour renvoyer un résultat : def carre(x): return x * x. On l’appelle avec des arguments : carre(4) vaut 16. Une fonction bien nommée et documentée rend le programme plus lisible.",
+    "sample": "def moyenne(a, b): return (a + b) / 2 ; moyenne(12, 17) vaut 14.5.",
+    "worked": "La fonction peut être réutilisée pour toutes les paires de notes sans réécrire le calcul.",
+    "exercises": [
+     "Écris une fonction double(x) qui renvoie 2 * x.",
+     "Que vaut carre(5) ?",
+     "Que fait le mot-clé return ?",
+     "Écris une fonction est_pair(n).",
+     "Pourquoi utiliser des fonctions ?"
+    ],
+    "test": [
+     "Quel mot-clé définit une fonction ?",
+     "Quel mot-clé renvoie un résultat ?",
+     "Que vaut moyenne(10, 20) ?",
+     "Que vaut carre(7) ?",
+     "Comment appelle-t-on les valeurs passées à une fonction ?"
+    ],
+    "steps": [
+     "Choisis un nom et des paramètres.",
+     "Écris le calcul dans le corps indenté.",
+     "Renvoie le résultat avec return et teste la fonction."
+    ],
+    "answers": [
+     "def",
+     "return",
+     "15.0",
+     "49",
+     "des arguments"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Bilan SNT : le numérique et la société",
+    "theory": "Les sept thèmes de SNT montrent que le numérique transforme la société : communication (Internet, Web, réseaux sociaux), information (données), mobilité (géolocalisation), objets (embarqués) et images (photographie). Chaque thème soulève des enjeux : vie privée, impact environnemental, fiabilité de l’information, emplois.",
+    "sample": "Le numérique représente environ 4 % des émissions mondiales de gaz à effet de serre, surtout à cause de la fabrication des appareils.",
+    "worked": "Garder ses appareils plus longtemps est le geste le plus efficace pour réduire cet impact.",
+    "exercises": [
+     "Cite les sept thèmes de SNT.",
+     "Cite trois enjeux sociétaux du numérique.",
+     "Quelle part des émissions mondiales représente le numérique ?",
+     "Quel geste réduit le plus l’impact du numérique ?",
+     "Choisis un thème et explique un risque associé."
+    ],
+    "test": [
+     "Quelle part des émissions mondiales vient du numérique ?",
+     "Quelle étape pollue le plus : la fabrication ou l’usage ?",
+     "Quel règlement protège les données en Europe ?",
+     "Combien de thèmes compte le programme de SNT ?",
+     "Quel langage de programmation utilise-t-on en SNT ?"
+    ],
+    "steps": [
+     "Rappelle les thèmes.",
+     "Identifie les enjeux.",
+     "Propose des bonnes pratiques."
+    ],
+    "answers": [
+     "environ 4 %",
+     "la fabrication",
+     "le RGPD",
+     "7",
+     "Python"
+    ]
+   }
+  }
+ }
+}

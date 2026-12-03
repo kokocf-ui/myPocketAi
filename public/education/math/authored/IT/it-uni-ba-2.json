@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "de8532764457aeaa1344610b6b9ed856b82c85da1476417a625dafaace157b5b",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33545",
+ "sourceTitle": "Corso di laurea in Matematica — Sapienza Università di Roma (anno 2): analisi matematica II, equazioni differenziali, algebra lineare applicata, probabilità e statistica, analisi numerica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Laurea triennale, anno 2",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Analisi matematica II e equazioni differenziali",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l01",
+    "eu-year-it-advanced-uni-ba-2-l02",
+    "eu-year-it-advanced-uni-ba-2-l03",
+    "eu-year-it-advanced-uni-ba-2-l04",
+    "eu-year-it-advanced-uni-ba-2-l05",
+    "eu-year-it-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Algebra lineare applicata",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l07",
+    "eu-year-it-advanced-uni-ba-2-l08",
+    "eu-year-it-advanced-uni-ba-2-l09",
+    "eu-year-it-advanced-uni-ba-2-l10",
+    "eu-year-it-advanced-uni-ba-2-l11",
+    "eu-year-it-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Probabilità, statistica e analisi numerica",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l13",
+    "eu-year-it-advanced-uni-ba-2-l14",
+    "eu-year-it-advanced-uni-ba-2-l15",
+    "eu-year-it-advanced-uni-ba-2-l16",
+    "eu-year-it-advanced-uni-ba-2-l17",
+    "eu-year-it-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Analisi funzionale e modelli avanzati",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l19",
+    "eu-year-it-advanced-uni-ba-2-l20",
+    "eu-year-it-advanced-uni-ba-2-l21",
+    "eu-year-it-advanced-uni-ba-2-l22",
+    "eu-year-it-advanced-uni-ba-2-l23",
+    "eu-year-it-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-2-l01": {
+   "it": {
+    "title": "Serie di potenze e funzioni analitiche",
+    "theory": "Si studiano le serie di potenze, gli intervalli di convergenza e le funzioni analitiche. Si applicano i criteri di convergenza alle serie.",
+    "sample": "La serie di Maclaurin di e^x è ∑x^n/n!, converge per ogni x.",
+    "worked": "La serie di potenze ∑x^n/n! converge per ogni x reale e rappresenta e^x. Si studiano intervalli di convergenza e funzioni analitiche.",
+    "exercises": [
+     "Qual è lo intervallo di convergenza di ∑x^n?",
+     "Quale è la serie di Maclaurin di e^x?",
+     "La serie ∑n·x^n converge per?",
+     "Qual è il raggio di convergenza di ∑x^n?",
+     "La funzione e^x è analitica?"
+    ],
+    "test": [
+     "Qual è lo intervallo di convergenza di ∑x^(2n)?",
+     "Quale è la serie di Maclaurin di sin x?",
+     "La serie ∑n²·x^n converge per?",
+     "Qual è il raggio di convergenza di ∑(x/2)^n?",
+     "La funzione sin x è analitica?"
+    ],
+    "steps": [
+     "Applichiamo i criteri di convergenza.",
+     "Riconosciamo le serie di potenze.",
+     "Verifichiamo l’analisi."
+    ],
+    "answers": [
+     "|x| < 1",
+     "∑(−1)^n x^(2n+1)/(2n+1)!",
+     "|x| < 1",
+     "2",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l02": {
+   "it": {
+    "title": "Calcolo integrale avanzato",
+    "theory": "Si calcolano integrali indefinite e definite con tecniche avanzate: sostituzione, parti, scomposizione in frazioni semplici.",
+    "sample": "∫x·e^x dx = (x−1)e^x + C (integrazione per parti).",
+    "worked": "Applichiamo l’integrazione per parti: u = x, dv = e^x dx, du = dx, v = e^x, risulta (x−1)e^x + C. Si applicano sostituzione e frazioni semplici.",
+    "exercises": [
+     "Qual è ∫x·e^x dx?",
+     "Qual è ∫ln x dx?",
+     "Qual è ∫x·sin x dx?",
+     "Qual è ∫1/(x²−1) dx?",
+     "Qual è ∫e^x·cos x dx?"
+    ],
+    "test": [
+     "Qual è ∫x²·e^x dx?",
+     "Qual è ∫x·ln x dx?",
+     "Qual è ∫x·cos x dx?",
+     "Qual è ∫1/(x²−4) dx?",
+     "Qual è ∫e^x·sin x dx?"
+    ],
+    "steps": [
+     "Applichiamo le tecniche di integrazione.",
+     "Scomponiamo in frazioni semplici.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "(x²−2x+2)e^x + C",
+     "x²/2 ln x − x²/4 + C",
+     "x sin x + cos x + C",
+     "(1/4)ln|(x−2)/(x+2)| + C",
+     "(−e^x/2)(sin x − cos x) + C"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l03": {
+   "it": {
+    "title": "Calcolo integrale e applicazioni",
+    "theory": "Si applicano gli integrali a calcoli di superficie, volume e fisica. Si integrano funzioni complesse in contesti applicativi.",
+    "sample": "L’area di una superficie di rivoluzione è ∫2πy·ds.",
+    "worked": "Calcoliamo l’area della superficie di rivoluzione: ∫2πy ds. Si applicano gli integrali a calcoli di geometria e fisica.",
+    "exercises": [
+     "Qual è la formula dell’area di una superficie di rivoluzione?",
+     "Qual è il volume di un solido di rivoluzione?",
+     "Qual è la formula del lavoro di una forza?",
+     "Qual è il centro di massa di un segmento uniforme?",
+     "Qual è il momento di inerzia di una piastra?"
+    ],
+    "test": [
+     "Quale è la formula dell’area di una superficie di rivoluzione?",
+     "Quale è il volume di un solido di rotazione?",
+     "Quale è la formula del lavoro di una forza costante?",
+     "Quale è il centro di massa di un triangolo?",
+     "Quale è il momento di una piastra rettangolare?"
+    ],
+    "steps": [
+     "Ricordiamo le formule applicative.",
+     "Applichiamo gli integrali.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "∫2πy ds",
+     "∫πy² dx",
+     "F·d",
+     "centro di gravità",
+     "momento"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l04": {
+   "it": {
+    "title": "Equazioni differenziali ordinarie",
+    "theory": "Si studiano le equazioni differenziali ordinarie: separabili, lineari di primo ordine, autonome. Si trovano le soluzioni generali.",
+    "sample": "y’ = 2x ha soluzione y = x² + C (equazione separabile).",
+    "worked": "Separando le variabili: dy = 2x dx, integrando y = x² + C. Si studiano le equazioni differenziali separabili e lineari di primo ordine.",
+    "exercises": [
+     "Qual è la soluzione di y’ = 2x?",
+     "Qual è la soluzione di y’ = 3x²?",
+     "Qual è la soluzione di y’ = y?",
+     "Qual è la soluzione di y’ = 2y?",
+     "Qual è la soluzione di y’ = x?"
+    ],
+    "test": [
+     "Qual è la soluzione di y’ = 4x?",
+     "Qual è la soluzione di y’ = 6x?",
+     "Qual è la soluzione di y’ = −y?",
+     "Qual è la soluzione di y’ = 3y?",
+     "Qual è la soluzione di y’ = 2x + 1?"
+    ],
+    "steps": [
+     "Separamo le variabili.",
+     "Integriamo l’equazione.",
+     "Verifichiamo la soluzione."
+    ],
+    "answers": [
+     "2x² + C",
+     "3x² + C",
+     "Ce^(−x)",
+     "Ce^(3x)",
+     "x² + x + C"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l05": {
+   "it": {
+    "title": "Equazioni differenziali lineari",
+    "theory": "Si studiano le equazioni differenziali lineari di secondo ordine con coefficienti costanti e le loro soluzioni omogenee e particolari.",
+    "sample": "y’’ + y = 0 ha soluzione y = A cos x + B sen x.",
+    "worked": "L’equazione caratteristica r² + 1 = 0 ha radici ±i, soluzione y = A cos x + B sen x. Si studiano le equazioni lineari di secondo ordine.",
+    "exercises": [
+     "Qual è la soluzione di y’’ + y = 0?",
+     "Qual è la soluzione di y’’ − y = 0?",
+     "Qual è la soluzione di y’’ + 4y = 0?",
+     "Qual è la soluzione di y’’ − 9y = 0?",
+     "Qual è l’equazione caratteristica di y’’ + y = 0?"
+    ],
+    "test": [
+     "Qual è la soluzione di y’’ + 2y’ + y = 0?",
+     "Qual è la soluzione di y’’ − 4y = 0?",
+     "Qual è la soluzione di y’’ + 9y = 0?",
+     "Qual è la soluzione di y’’ − 16y = 0?",
+     "Qual è l’equazione caratteristica di y’’ + 4y = 0?"
+    ],
+    "steps": [
+     "Risolviamo l’equazione caratteristica.",
+     "Costruiamo la soluzione generale.",
+     "Verifichiamo la soluzione."
+    ],
+    "answers": [
+     "(A + Bx)e^(−x)",
+     "Ae^(2x) + Be^(−2x)",
+     "A cos 3x + B sen 3x",
+     "Ae^(4x) + Be^(−4x)",
+     "r² + 4 = 0"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l06": {
+   "it": {
+    "title": "Equazioni e modelli differenziali",
+    "theory": "Si applicano le equazioni differenziali a modelli: crescita e decadimento, popolazioni, circuiti. Si modellizzano e si risolve.",
+    "sample": "Il modello di crescita y’ = ky ha soluzione y = y₀·e^(kt).",
+    "worked": "Il modello di crescita esponenziale y’ = ky ha soluzione y = y₀·e^(kt). Si applicano le equazioni differenziali a modelli di crescita e decadimento.",
+    "exercises": [
+     "Il modello y’ = ky ha soluzione?",
+     "Se y’ = 2y e y₀ = 3, qual è y?",
+     "Il modello di decadimento radioattivo ha?",
+     "Se y’ = −y e y₀ = 5, qual è y?",
+     "Il modello logistico ha una?"
+    ],
+    "test": [
+     "Il modello y’ = ky ha quale soluzione?",
+     "Se y’ = 3y e y₀ = 2, calcola y.",
+     "Il modello di decadimento ha quale equazione?",
+     "Se y’ = −2y e y₀ = 4, calcola y.",
+     "Il modello esponenziale ha crescita?"
+    ],
+    "steps": [
+     "Costruiamo il modello.",
+     "Risolviamo l’equazione.",
+     "Interpretiamo la soluzione."
+    ],
+    "answers": [
+     "y = y₀·e^(kt)",
+     "2e^(3t)",
+     "y’ = −ky",
+     "4e^(−2t)",
+     "crescente"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l07": {
+   "it": {
+    "title": "Spazi vettoriali e trasformazioni",
+    "theory": "Si approfondiscono gli spazi vettoriali, i sottospazi, le trasformazioni lineari e le loro proprietà. Si studiano le nozioni avanzate.",
+    "sample": "Una trasformazione lineare preserva somma e prodotto per scalare.",
+    "worked": "Una trasformazione lineare T soddisfa T(u+v) = T(u)+T(v) e T(αu) = αT(u). Si studiano spazi vettoriali e trasformazioni lineari.",
+    "exercises": [
+     "Una trasformazione lineare preserva cosa?",
+     "T(u+v) = T(u)+T(v) è?",
+     "T(αu) = αT(u) è?",
+     "Un sottospazio è un insieme?",
+     "Qual è il valore di T(0)?"
+    ],
+    "test": [
+     "Una trasformazione lineare preserva la?",
+     "T(u+v) uguale a?",
+     "T(αu) uguale a?",
+     "Un sottospazio è chiuso per?",
+     "T(0) risulta?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le proprietà.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "struttura lineare",
+     "T(u)+T(v)",
+     "αT(u)",
+     "somma e scalare",
+     "0"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l08": {
+   "it": {
+    "title": "Valori e vettori singulari",
+    "theory": "Si studiano i valori e i vettori singolari di una matrice. Si applicano la decomposizione SVD e le proprietà.",
+    "sample": "La decomposizione SVD di A è A = UΣV^T.",
+    "worked": "La decomposizione in valori singolari scrive A = UΣV^T, con U e V orthogonali e Σ diagonale. Si studiano valori e vettori singolari.",
+    "exercises": [
+     "Qual è la decomposizione SVD di A?",
+     "I valori singolari sono le?",
+     "U e V nella SVD sono?",
+     "Σ nella SVD è?",
+     "I valori singolari sono sempre?"
+    ],
+    "test": [
+     "Qual è la forma della decomposizione SVD?",
+     "I valori singolari sono le radici?",
+     "U nella SVD è una matrice?",
+     "Σ nella SVD ha elementi?",
+     "I valori singolari sono reali?"
+    ],
+    "steps": [
+     "Ricordiamo la decomposizione SVD.",
+     "Studiamo i valori singolari.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "A = UΣV^T",
+     "di A^T A",
+     "ortogonale",
+     "non negativi",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l09": {
+   "it": {
+    "title": "Matrici speciali e proprietà",
+    "theory": "Si studiano matrici speciali: simmetriche, ortogonali, hermitiane, positive definite. Si applicano le loro proprietà.",
+    "sample": "Una matrice simmetrica soddisfa A = A^T.",
+    "worked": "Una matrice simmetrica soddisfa A = A^T. Una matrice ortogonale soddisfa A^T A = I. Si studiano le matrici speciali e le loro proprietà.",
+    "exercises": [
+     "Una matrice simmetrica soddisfa?",
+     "Una matrice ortogonale soddisfa?",
+     "Una matrice hermitiana soddisfa?",
+     "Una matrice positiva definita ha?",
+     "Una matrice di rotazione è?"
+    ],
+    "test": [
+     "Una matrice simmetrica soddisfa quale condizione?",
+     "Una matrice ortogonale soddisfa quale condizione?",
+     "Una matrice hermitiana soddisfa quale condizione?",
+     "Una matrice positiva definita ha quali valori?",
+     "Una matrice di riflessione è?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le proprietà.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "A = A^T",
+     "A^T A = I",
+     "A = A^*",
+     "valori positivi",
+     "ortogonale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l10": {
+   "it": {
+    "title": "Rango e diagonalizzazione",
+    "theory": "Si studiano il rango, la nullità e la diagonalizzazione di una matrice. Si applicano i teoremi e le proprietà.",
+    "sample": "Il rango di una matrice è la dimensione del suo spazio colonna.",
+    "worked": "Il rango di una matrice è la dimensione dello spazio generato dalle colonne. Il teorema rango-nullità: rango + nullità = numero colonne. Si studiano rango e diagonalizzazione.",
+    "exercises": [
+     "Il rango di una matrice risulta?",
+     "Il teorema rango-nullità dice?",
+     "Una matrice è diagonalizzabile se?",
+     "La nullità è la dimensione del?",
+     "Il rango è la dimensione dello?"
+    ],
+    "test": [
+     "Il rango di una matrice risulta come?",
+     "Il teorema rango-nullità enuncia?",
+     "Una matrice è diagonalizzabile se ha?",
+     "La nullità è la dimensione dello?",
+     "Il rango è la dimensione del?"
+    ],
+    "steps": [
+     "Ricordiamo la definizione di rango.",
+     "Applichiamo il teorema rango-nullità.",
+     "Verifichiamo la diagonalizzazione."
+    ],
+    "answers": [
+     "dimensione dello spazio colonna",
+     "rango + nullità = n",
+     "n autovalori indipendenti",
+     "spazio nucleo",
+     "spazio colonna"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l11": {
+   "it": {
+    "title": "Calcolo matriciale applicato",
+    "theory": "Si applica il calcolo matriciale a problemi di sistemi, interpolazione e modellizzazione. Si risolvono problemi con matrici.",
+    "sample": "La soluzione di un sistema AX = B con A invertibile è X = A⁻¹B.",
+    "worked": "Se A è invertibile, il sistema AX = B ha soluzione X = A⁻¹B. Si applica il calcolo matriciale a sistemi e problemi applicativi.",
+    "exercises": [
+     "La soluzione di AX = B con A invertibile è?",
+     "Se A è invertibile, A⁻¹A è?",
+     "Qual è la soluzione di AX = 0?",
+     "Se det A = 0, A è?",
+     "Qual è la matrice inversa di [[a,b],[c,d]]?"
+    ],
+    "test": [
+     "La soluzione di AX = B è?",
+     "Se A è invertibile, AA⁻¹ è?",
+     "Qual è il valore di AX = 0?",
+     "Se det A ≠ 0, A è?",
+     "Qual è la matrice inversa di [[2,0],[0,3]]?"
+    ],
+    "steps": [
+     "Applichiamo la matrice inversa.",
+     "Studiamo i sistemi lineari.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "A⁻¹B",
+     "I",
+     "vettore nullo",
+     "invertibile",
+     "[[1/2,0],[0,1/3]]"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l12": {
+   "it": {
+    "title": "Algebra lineare e geometria",
+    "theory": "Si applica l’algebra lineare alla geometria: rette, piani, trasformazioni e solidi. Si modellizzano figure con vettori e matrici.",
+    "sample": "Una retta nel piano è il luogo dei punti P = A + t·v.",
+    "worked": "Una retta è l’insieme dei punti P = A + t·v, dove v è il versore. Si applica l’algebra lineare alla geometria di rette, piani e solidi.",
+    "exercises": [
+     "Una retta è il luogo dei punti P = A + t·v?",
+     "Il vettore v in una retta è?",
+     "Un piano è definito da?",
+     "La distanza da un punto a una retta?",
+     "La proiezione di un punto su una retta?"
+    ],
+    "test": [
+     "Una retta è il luogo dei punti?",
+     "Il parametro t in una retta è?",
+     "Un piano è definito da un?",
+     "La distanza da un punto a un piano?",
+     "La proiezione di un punto su un piano?"
+    ],
+    "steps": [
+     "Riconosciamo le equazioni.",
+     "Studiamo le figure nello spazio.",
+     "Verifichiamo le applicazioni geometriche."
+    ],
+    "answers": [
+     "P = A + t·v",
+     "scalare",
+     "punto e vettore normale",
+     "segmento perpendicolare",
+     "punto sul piano"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l13": {
+   "it": {
+    "title": "Spazio probabilistico",
+    "theory": "Si studiano gli spazi probabilistici, gli eventi, le probabilità e le proprietà. Si apprendono le nozioni base di probabilità.",
+    "sample": "P(A) è un numero in [0,1] e P(S) = 1.",
+    "worked": "La probabilità di un evento è un numero compreso tra 0 e 1, e la probabilità dell’evento sicuro è 1. Si studiano gli spazi probabilistici e gli eventi.",
+    "exercises": [
+     "Qual è il valore di P(S)?",
+     "La probabilità di un evento è in?",
+     "Qual è il valore di P(∅)?",
+     "La somma delle probabilità è?",
+     "P(A) può essere?"
+    ],
+    "test": [
+     "Quale è il valore di P(S)?",
+     "La probabilità di un evento è compresa in?",
+     "Qual è il risultato di P(∅)?",
+     "La somma delle probabilità degli eventi?",
+     "P(A) può assumere?"
+    ],
+    "steps": [
+     "Ricordiamo le proprietà della probabilità.",
+     "Studiamo gli eventi.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "1",
+     "[0,1]",
+     "0",
+     "1",
+     "qualsiasi in [0,1]"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l14": {
+   "it": {
+    "title": "Variabili casuali e distribuzioni",
+    "theory": "Si studiano le variabili casuali, le distribuzioni discrete e continue, la media e la varianza. Si apprendono le nozioni di statistica.",
+    "sample": "La media di una variabile casuale è E[X] = ∑x·P(x).",
+    "worked": "Calcoliamo la media: E[X] = ∑x·P(x) per variabili discrete. Si studiano le distribuzioni, la media e la varianza delle variabili casuali.",
+    "exercises": [
+     "Qual è la media di una variabile casuale discreta?",
+     "Qual è la varianza di una variabile casuale?",
+     "La media di X è E[X] = ?",
+     "La varianza è E[(X−μ)²]?",
+     "Qual è la somma delle probabilità di X?"
+    ],
+    "test": [
+     "Qual è la media di una variabile casuale?",
+     "Qual è la varianza di X?",
+     "La media di X è?",
+     "La varianza è la?",
+     "Qual è il valore atteso di una costante?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le distribuzioni.",
+     "Calcoliamo media e varianza."
+    ],
+    "answers": [
+     "∑x·P(x)",
+     "E[(X−μ)²]",
+     "∑x·P(x)",
+     "dispersione",
+     "c(X)"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l15": {
+   "it": {
+    "title": "Distribuzioni notevoli",
+    "theory": "Si studiano le distribuzioni notevoli: binomiale, geometrica, esponenziale, normale. Si applicano le loro proprietà.",
+    "sample": "La distribuzione binomiale ha funzione di probabilità P(X=k) = C(n,k)p^k(1−p)^(n−k).",
+    "worked": "La distribuzione binomiale ha probabilità C(n,k)p^k(1−p)^(n−k). Si studiano le distribuzioni binomiale, geometrica, esponenziale e normale.",
+    "exercises": [
+     "Qual è la probabilità di k successi in una binomiale?",
+     "La distribuzione normale è?",
+     "La distribuzione geometrica ha?",
+     "Quale è la proprietà della distribuzione esponenziale?",
+     "Qual è la media della binomiale?"
+    ],
+    "test": [
+     "Qual è la probabilità di k successi?",
+     "La distribuzione normale ha?",
+     "La distribuzione geometrica ha memoria?",
+     "La distribuzione esponenziale ha?",
+     "Qual è la varianza della binomiale?"
+    ],
+    "steps": [
+     "Ricordiamo le formule.",
+     "Studiamo le distribuzioni.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "C(n,k)p^k(1−p)^(n−k)",
+     "una curva a campana",
+     "sì",
+     "densità λe^(−λx)",
+     "np(1−p)"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l16": {
+   "it": {
+    "title": "Statistica descrittiva",
+    "theory": "Si studiano le statistiche descrittive: medie, varianze, deviazioni standard, percentili e histogrammi. Si analizzano dati statistici.",
+    "sample": "La media di 2, 4, 6 è (2+4+6)/3 = 4.",
+    "worked": "Calcoliamo la media: (2+4+6)/3 = 4. Si studiano le medie, le varianze e le statistiche descrittive per analizzare dati.",
+    "exercises": [
+     "Qual è la media di 2, 4, 6?",
+     "Qual è la mediana di 1, 3, 5, 7?",
+     "Qual è il valore modale?",
+     "La deviazione standard è la?",
+     "Qual è la varianza di 2, 4, 6?"
+    ],
+    "test": [
+     "Qual è la media di 3, 5, 7?",
+     "Qual è la mediana di 2, 4, 6, 8?",
+     "Qual è la modalità?",
+     "La deviazione standard misura?",
+     "Qual è la varianza di 1, 3, 5?"
+    ],
+    "steps": [
+     "Calcoliamo le statistiche.",
+     "Studiamo le medie statistiche.",
+     "Verifichiamo i dati."
+    ],
+    "answers": [
+     "5",
+     "5",
+     "valore più frequente",
+     "la dispersione",
+     "8/3"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l17": {
+   "it": {
+    "title": "Stime e inferenza statistica",
+    "theory": "Si studiano le stime puntuali e gli intervalli di confidenza. Si applicano i campioni per fare inferenze sulle popolazioni.",
+    "sample": "La media campionaria stima la media della popolazione.",
+    "worked": "La media del campione è una stima puntuale della media della popolazione. Si costruiscono intervalli di confidenza per fare inferenze statistiche.",
+    "exercises": [
+     "La media campionaria stima la?",
+     "Un intervallo di confidenza è un?",
+     "La stima puntuale è un?",
+     "Il margine di errore dipende da?",
+     "Un campione rappresentativo è?"
+    ],
+    "test": [
+     "Quale è la media campionaria?",
+     "Un intervallo di confidenza è?",
+     "Quale è la stima puntuale?",
+     "Il margine di errore dipende dal?",
+     "Un campione casuale è?"
+    ],
+    "steps": [
+     "Ricordiamo le nozioni di inferenza.",
+     "Studiamo gli intervalli di confidenza.",
+     "Verifichiamo le stime."
+    ],
+    "answers": [
+     "media della popolazione",
+     "intervallo di valori",
+     "valore singolo",
+     "campione e livello",
+     "campione casuale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l18": {
+   "it": {
+    "title": "Analisi numerica base",
+    "theory": "Si studiano i metodi numerici: soluzione di equazioni, interpolazione e integrazione numerica. Si applicano i metodi numerici approssimati.",
+    "sample": "Il metodo di bisezione approssima una radice di una funzione.",
+    "worked": "Il metodo di bisezione approssima una radice di una funzione tagliando l’intervallo a metà. Si studiano i metodi numerici per equazioni, interpolazione e integrazione.",
+    "exercises": [
+     "Quale è lo scopo del metodo di bisezione?",
+     "Il metodo delle secanti approssima?",
+     "Quale funzione trova la interpolazione polinomiale?",
+     "Il método di Simpson calcola?",
+     "Qual è la divisa numerica?"
+    ],
+    "test": [
+     "Il metodo di bisezione serve a?",
+     "Il metodo di Newton approssima?",
+     "La interpolazione polinomiale trova?",
+     "Il método di Simpson calcola quale quantità?",
+     "Il metodo di Euler approssima?"
+    ],
+    "steps": [
+     "Riconosciamo i metodi numerici.",
+     "Applichiamo le formule.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "una radice",
+     "una radice",
+     "una funzione tra punti",
+     "un integrale",
+     "una equazione differenziale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l19": {
+   "it": {
+    "title": "Spazi di Banach e Hilbert",
+    "theory": "Si studiano gli spazi di Banach e Hilbert, le norme, i prodotti scalari e le proprietà di completamento. Si introducono le nozioni di analisi funzionale.",
+    "sample": "Un spazio di Hilbert è uno spazio con prodotto scalare completo.",
+    "worked": "Un spazio di Hilbert è uno spazio vettoriale con un prodotto scalare completo rispetto alla norma. Si studiano spazi di Banach, norme e prodotti scalari.",
+    "exercises": [
+     "Che cosa ha un spazio di Hilbert?",
+     "Come è definito uno spazio di Banach?",
+     "Quali proprietà soddisfa la norma?",
+     "Il prodotto scalare definisce cosa?",
+     "Qual è la caratteristica di un spazio di Hilbert?"
+    ],
+    "test": [
+     "Quale è la definizione di spazio di Hilbert?",
+     "Quale è la definizione di spazio di Banach?",
+     "La norma soddisfa quali proprietà?",
+     "Il prodotto scalare definisce?",
+     "Quale è la caratteristica del spazio di Hilbert?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli spazi vettoriali completi.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "prodotto scalare completo",
+     "norma completa",
+     "proprietà della norma",
+     "una norma",
+     "completo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l20": {
+   "it": {
+    "title": "Operatori lineari",
+    "theory": "Si studiano gli operatori lineari tra spazi di Banach e Hilbert, la norma operatore e le proprietà. Si applicano gli operatori in analisi funzionale.",
+    "sample": "La norma di un operatore T è sup{|Tx| : |x| ≤ 1}.",
+    "worked": "La norma operatoriale di T è sup{|Tx| : |x| ≤ 1}. Si studiano gli operatori lineari, la loro norma e le proprietà in spazi di Banach e Hilbert.",
+    "exercises": [
+     "Qual è la norma di un operatore T?",
+     "Un operatore lineare è?",
+     "L’operatore identità ha norma?",
+     "La norma operatore è?",
+     "Un operatore è continuo se?"
+    ],
+    "test": [
+     "Qual è la norma di un operatore?",
+     "Un operatore lineare preserva?",
+     "Qual è la norma dell’identità?",
+     "La norma operatoriale è?",
+     "Un operatore è continuo se è?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli operatori.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "sup{|Tx|:|x|≤1}",
+     "preserve somma e scalare",
+     "1",
+     "sup delle immagini",
+     "limitato"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l21": {
+   "it": {
+    "title": "Funzioni L^p e distribuzioni",
+    "theory": "Si studiano le funzioni L^p, le distribuzioni e le loro proprietà. Si introducono le nozioni di analisi avanzata.",
+    "sample": "La norma di L^p di f è (∫|f|^p dx)^(1/p).",
+    "worked": "La norma L^p di una funzione f è (∫|f|^p dx)^(1/p). Si studiano le funzioni L^p e le distribuzioni in analisi funzionale.",
+    "exercises": [
+     "Qual è la norma L^p di f?",
+     "La norma L^2 è?",
+     "Quale è la norma L^1?",
+     "In quali spazi si considerano le funzioni L^p?",
+     "Quale è la norma L^∞?"
+    ],
+    "test": [
+     "Qual è la norma L^p di una funzione?",
+     "La norma L^2 è la?",
+     "Qual è il valore della norma L^1?",
+     "Le funzioni L^p sono?",
+     "Qual è la norma L^∞?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le funzioni L^p.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "(∫|f|^p)^{1/p}",
+     "√(∫|f|²)",
+     "∫|f|",
+     "funzioni integrabili",
+     "sup essentiale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l22": {
+   "it": {
+    "title": "Calcolo delle variazioni e EDP",
+    "theory": "Si studiano il calcolo delle variazioni e le equazioni alle derivate parziali. Si introducono le equazioni del calore e delle onde.",
+    "sample": "L’equazione del calore è u_t = k·u_xx.",
+    "worked": "L’equazione del calore è u_t = k·u_xx, che modellizza la diffusione del calore. Si studiano il calcolo delle variazioni e le equazioni alle derivate parziali.",
+    "exercises": [
+     "Qual è l’equazione del calore?",
+     "Qual è l’equazione delle onde?",
+     "Qual è l’oggetto di studio del calcolo delle variazioni?",
+     "Qual è l’equazione di Laplace?",
+     "Qual è l’equazione di Poisson?"
+    ],
+    "test": [
+     "Qual è la forma dell’equazione del calore?",
+     "Qual è la forma dell’equazione delle onde?",
+     "Il calcolo delle variazioni studia?",
+     "Qual è la forma dell’equazione di Laplace?",
+     "Qual è la forma dell’equazione di Poisson?"
+    ],
+    "steps": [
+     "Ricordiamo le equazioni.",
+     "Studiamo le equazioni alle derivate parziali.",
+     "Verifichiamo i modelli."
+    ],
+    "answers": [
+     "u_t = k·u_xx",
+     "u_tt = c²·u_xx",
+     "estremi di funzionali",
+     "u_xx + u_yy = 0",
+     "u_xx + u_yy = f"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l23": {
+   "it": {
+    "title": "Modelli matematici avanzati",
+    "theory": "Si applicano i modelli matematici a problemi complessi di fisica, economia e biologia. Si modellizza, si risolve e si interpreta.",
+    "sample": "Il modello y’’ + y = 0 modellizza l’oscillatore armonico.",
+    "worked": "L’oscillatore armonico è modellizzato da y’’ + y = 0, con soluzione oscillante. Si applicano i modelli matematici a problemi di fisica, economia e biologia.",
+    "exercises": [
+     "Il modello y’’ + y = 0 modellizza?",
+     "Il modello logistico modellizza?",
+     "Il modello di diffusione modellizza?",
+     "Il modello di oscillatore armonico ha?",
+     "Il modello di crescita ha?"
+    ],
+    "test": [
+     "Il modello y’’ + y = 0 è il modello?",
+     "Quale processo modellizza il modello logistico?",
+     "Quale processo modellizza il modello di diffusione?",
+     "Quale soluzione ha il modello di oscillatore armonico?",
+     "Quale soluzione ha il modello di crescita?"
+    ],
+    "steps": [
+     "Costruiamo il modello.",
+     "Risolviamo il modello.",
+     "Interpretiamo il risultato."
+    ],
+    "answers": [
+     "l’oscillatore armonico",
+     "una popolazione con limite",
+     "la diffusione",
+     "una soluzione oscillante",
+     "una crescita esponenziale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l24": {
+   "it": {
+    "title": "Metodi numerici avanzati",
+    "theory": "Si studiano i metodi numerici avanzati: solutori di sistemi, integrazione numerica e metodi agli elementi finiti. Si applicano i metodi computazionali.",
+    "sample": "Il metodo di Gauss-Seidel risolve iterativamente un sistema lineare.",
+    "worked": "Il metodo di Gauss-Seidel risolve un sistema lineare iterativamente aggiornando le variabili. Si studiano i metodi numerici avanzati e le applicazioni computazionali.",
+    "exercises": [
+     "Il metodo di Gauss-Seidel risolve?",
+     "Il metodo di Jacobi risolve?",
+     "La regola del trapezio calcola?",
+     "Il metodo di Runge-Kutta approssima?",
+     "A cosa serve la discretizzazione numerica?"
+    ],
+    "test": [
+     "Il metodo di Gauss-Seidel serve a risolvere?",
+     "Il metodo di Jacobi serve a risolvere?",
+     "La regola del trapezio calcola quale quantità?",
+     "Il metodo di Runge-Kutta approssima cosa?",
+     "La discretizzazione serve a?"
+    ],
+    "steps": [
+     "Ricordiamo i metodi numerici.",
+     "Studiamo le iterazioni.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "un sistema lineare",
+     "un sistema lineare",
+     "un integrale",
+     "una equazione differenziale",
+     "creare un sistema discreto"
+    ]
+   }
+  }
+ }
+}

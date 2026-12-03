@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "beginner",
+ "grade": "IV",
+ "version": "4fa162c7b6ae6b61373b3cca68055ba37d547de32a84ad637741769c93b87109",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Biologia",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Biologia · klasa IV szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Ziemia i rośliny",
+   "keys": [
+    "eu-year-pl-beginner-iv-l01",
+    "eu-year-pl-beginner-iv-l02",
+    "eu-year-pl-beginner-iv-l03",
+    "eu-year-pl-beginner-iv-l04",
+    "eu-year-pl-beginner-iv-l05",
+    "eu-year-pl-beginner-iv-l06",
+    "eu-year-pl-beginner-iv-l07",
+    "eu-year-pl-beginner-iv-l08"
+   ]
+  },
+  {
+   "title": "Zwierzęta",
+   "keys": [
+    "eu-year-pl-beginner-iv-l09",
+    "eu-year-pl-beginner-iv-l10",
+    "eu-year-pl-beginner-iv-l11",
+    "eu-year-pl-beginner-iv-l12",
+    "eu-year-pl-beginner-iv-l13",
+    "eu-year-pl-beginner-iv-l14",
+    "eu-year-pl-beginner-iv-l15",
+    "eu-year-pl-beginner-iv-l16"
+   ]
+  },
+  {
+   "title": "Ciało ludzkie",
+   "keys": [
+    "eu-year-pl-beginner-iv-l17",
+    "eu-year-pl-beginner-iv-l18",
+    "eu-year-pl-beginner-iv-l19",
+    "eu-year-pl-beginner-iv-l20",
+    "eu-year-pl-beginner-iv-l21",
+    "eu-year-pl-beginner-iv-l22",
+    "eu-year-pl-beginner-iv-l23",
+    "eu-year-pl-beginner-iv-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-beginner-iv-l01": {
+   "pl": {
+    "title": "Rzeczy żywe i nieżywe",
+    "theory": "Przedmiot Biologia bada rzeczy żywe i nieżywe z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rzeczy żywe i nieżywe, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rzeczy żywe i nieżywe w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rzeczy żywe i nieżywe w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rzeczy żywe i nieżywe i jakie ma znaczenie w przedmiocie. (Rzeczy żywe i nieżywe)",
+     "Jakie są podstawowe cechy Rzeczy żywe i nieżywe które trzeba zapamiętać? (Rzeczy żywe i nieżywe)",
+     "Podaj konkretny przykład Rzeczy żywe i nieżywe w studiowaniu przedmiotu. (Rzeczy żywe i nieżywe)",
+     "Dlaczego Rzeczy żywe i nieżywe jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rzeczy żywe i nieżywe)",
+     "Wskaż kluczowe terminy, którymi można opisać Rzeczy żywe i nieżywe i jego pojęcie. (Rzeczy żywe i nieżywe)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rzeczy żywe i nieżywe w języku przedmiotu? (Rzeczy żywe i nieżywe)",
+     "Która z podanych zdań prawidłowo definiuje Rzeczy żywe i nieżywe? (Rzeczy żywe i nieżywe)",
+     "Jak aplikuje się Rzeczy żywe i nieżywe na konkretnym przykładzie studium? (Rzeczy żywe i nieżywe)",
+     "Jaki krok jest kluczowy pracując z Rzeczy żywe i nieżywe? (Rzeczy żywe i nieżywe)",
+     "Opisz w dwóch zdaniach, dlaczego Rzeczy żywe i nieżywe ma centralną rolę. (Rzeczy żywe i nieżywe)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rzeczy żywe i nieżywe i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rzeczy żywe i nieżywe do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rzeczy żywe i nieżywe.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rzeczy żywe i nieżywe i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rzeczy żywe i nieżywe",
+     "cecha Rzeczy żywe i nieżywe",
+     "przykład Rzeczy żywe i nieżywe",
+     "znaczenie Rzeczy żywe i nieżywe",
+     "sprawdzenie Rzeczy żywe i nieżywe"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l02": {
+   "pl": {
+    "title": "Rośliny",
+    "theory": "Przedmiot Biologia bada rośliny z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rośliny, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rośliny w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rośliny w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rośliny i jakie ma znaczenie w przedmiocie. (Rośliny)",
+     "Jakie są podstawowe cechy Rośliny które trzeba zapamiętać? (Rośliny)",
+     "Podaj konkretny przykład Rośliny w studiowaniu przedmiotu. (Rośliny)",
+     "Dlaczego Rośliny jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rośliny)",
+     "Wskaż kluczowe terminy, którymi można opisać Rośliny i jego pojęcie. (Rośliny)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rośliny w języku przedmiotu? (Rośliny)",
+     "Która z podanych zdań prawidłowo definiuje Rośliny? (Rośliny)",
+     "Jak aplikuje się Rośliny na konkretnym przykładzie studium? (Rośliny)",
+     "Jaki krok jest kluczowy pracując z Rośliny? (Rośliny)",
+     "Opisz w dwóch zdaniach, dlaczego Rośliny ma centralną rolę. (Rośliny)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rośliny i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rośliny do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rośliny.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rośliny i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rośliny",
+     "cecha Rośliny",
+     "przykład Rośliny",
+     "znaczenie Rośliny",
+     "sprawdzenie Rośliny"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l03": {
+   "pl": {
+    "title": "Liście i fotosynteza",
+    "theory": "Przedmiot Biologia bada liście i fotosynteza z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie liście i fotosynteza, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny liście i fotosynteza w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia liście i fotosynteza w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Liście i fotosynteza i jakie ma znaczenie w przedmiocie. (Liście i fotosynteza)",
+     "Jakie są podstawowe cechy Liście i fotosynteza które trzeba zapamiętać? (Liście i fotosynteza)",
+     "Podaj konkretny przykład Liście i fotosynteza w studiowaniu przedmiotu. (Liście i fotosynteza)",
+     "Dlaczego Liście i fotosynteza jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Liście i fotosynteza)",
+     "Wskaż kluczowe terminy, którymi można opisać Liście i fotosynteza i jego pojęcie. (Liście i fotosynteza)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Liście i fotosynteza w języku przedmiotu? (Liście i fotosynteza)",
+     "Która z podanych zdań prawidłowo definiuje Liście i fotosynteza? (Liście i fotosynteza)",
+     "Jak aplikuje się Liście i fotosynteza na konkretnym przykładzie studium? (Liście i fotosynteza)",
+     "Jaki krok jest kluczowy pracując z Liście i fotosynteza? (Liście i fotosynteza)",
+     "Opisz w dwóch zdaniach, dlaczego Liście i fotosynteza ma centralną rolę. (Liście i fotosynteza)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Liście i fotosynteza i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Liście i fotosynteza do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Liście i fotosynteza.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Liście i fotosynteza i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Liście i fotosynteza",
+     "cecha Liście i fotosynteza",
+     "przykład Liście i fotosynteza",
+     "znaczenie Liście i fotosynteza",
+     "sprawdzenie Liście i fotosynteza"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l04": {
+   "pl": {
+    "title": "Korzenie i woda",
+    "theory": "Przedmiot Biologia bada korzenie i woda z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie korzenie i woda, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny korzenie i woda w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia korzenie i woda w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Korzenie i woda i jakie ma znaczenie w przedmiocie. (Korzenie i woda)",
+     "Jakie są podstawowe cechy Korzenie i woda które trzeba zapamiętać? (Korzenie i woda)",
+     "Podaj konkretny przykład Korzenie i woda w studiowaniu przedmiotu. (Korzenie i woda)",
+     "Dlaczego Korzenie i woda jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Korzenie i woda)",
+     "Wskaż kluczowe terminy, którymi można opisać Korzenie i woda i jego pojęcie. (Korzenie i woda)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Korzenie i woda w języku przedmiotu? (Korzenie i woda)",
+     "Która z podanych zdań prawidłowo definiuje Korzenie i woda? (Korzenie i woda)",
+     "Jak aplikuje się Korzenie i woda na konkretnym przykładzie studium? (Korzenie i woda)",
+     "Jaki krok jest kluczowy pracując z Korzenie i woda? (Korzenie i woda)",
+     "Opisz w dwóch zdaniach, dlaczego Korzenie i woda ma centralną rolę. (Korzenie i woda)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Korzenie i woda i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Korzenie i woda do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Korzenie i woda.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Korzenie i woda i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Korzenie i woda",
+     "cecha Korzenie i woda",
+     "przykład Korzenie i woda",
+     "znaczenie Korzenie i woda",
+     "sprawdzenie Korzenie i woda"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l05": {
+   "pl": {
+    "title": "Kwiaty i owoce",
+    "theory": "Przedmiot Biologia bada kwiaty i owoce z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie kwiaty i owoce, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny kwiaty i owoce w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia kwiaty i owoce w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Kwiaty i owoce i jakie ma znaczenie w przedmiocie. (Kwiaty i owoce)",
+     "Jakie są podstawowe cechy Kwiaty i owoce które trzeba zapamiętać? (Kwiaty i owoce)",
+     "Podaj konkretny przykład Kwiaty i owoce w studiowaniu przedmiotu. (Kwiaty i owoce)",
+     "Dlaczego Kwiaty i owoce jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Kwiaty i owoce)",
+     "Wskaż kluczowe terminy, którymi można opisać Kwiaty i owoce i jego pojęcie. (Kwiaty i owoce)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Kwiaty i owoce w języku przedmiotu? (Kwiaty i owoce)",
+     "Która z podanych zdań prawidłowo definiuje Kwiaty i owoce? (Kwiaty i owoce)",
+     "Jak aplikuje się Kwiaty i owoce na konkretnym przykładzie studium? (Kwiaty i owoce)",
+     "Jaki krok jest kluczowy pracując z Kwiaty i owoce? (Kwiaty i owoce)",
+     "Opisz w dwóch zdaniach, dlaczego Kwiaty i owoce ma centralną rolę. (Kwiaty i owoce)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Kwiaty i owoce i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Kwiaty i owoce do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Kwiaty i owoce.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Kwiaty i owoce i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Kwiaty i owoce",
+     "cecha Kwiaty i owoce",
+     "przykład Kwiaty i owoce",
+     "znaczenie Kwiaty i owoce",
+     "sprawdzenie Kwiaty i owoce"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l06": {
+   "pl": {
+    "title": "Drzewa i pory roku",
+    "theory": "Przedmiot Biologia bada drzewa i pory roku z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie drzewa i pory roku, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny drzewa i pory roku w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia drzewa i pory roku w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Drzewa i pory roku i jakie ma znaczenie w przedmiocie. (Drzewa i pory roku)",
+     "Jakie są podstawowe cechy Drzewa i pory roku które trzeba zapamiętać? (Drzewa i pory roku)",
+     "Podaj konkretny przykład Drzewa i pory roku w studiowaniu przedmiotu. (Drzewa i pory roku)",
+     "Dlaczego Drzewa i pory roku jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Drzewa i pory roku)",
+     "Wskaż kluczowe terminy, którymi można opisać Drzewa i pory roku i jego pojęcie. (Drzewa i pory roku)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Drzewa i pory roku w języku przedmiotu? (Drzewa i pory roku)",
+     "Która z podanych zdań prawidłowo definiuje Drzewa i pory roku? (Drzewa i pory roku)",
+     "Jak aplikuje się Drzewa i pory roku na konkretnym przykładzie studium? (Drzewa i pory roku)",
+     "Jaki krok jest kluczowy pracując z Drzewa i pory roku? (Drzewa i pory roku)",
+     "Opisz w dwóch zdaniach, dlaczego Drzewa i pory roku ma centralną rolę. (Drzewa i pory roku)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Drzewa i pory roku i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Drzewa i pory roku do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Drzewa i pory roku.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Drzewa i pory roku i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Drzewa i pory roku",
+     "cecha Drzewa i pory roku",
+     "przykład Drzewa i pory roku",
+     "znaczenie Drzewa i pory roku",
+     "sprawdzenie Drzewa i pory roku"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l07": {
+   "pl": {
+    "title": "Słońce i woda",
+    "theory": "Przedmiot Biologia bada słońce i woda z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie słońce i woda, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny słońce i woda w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia słońce i woda w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Słońce i woda i jakie ma znaczenie w przedmiocie. (Słońce i woda)",
+     "Jakie są podstawowe cechy Słońce i woda które trzeba zapamiętać? (Słońce i woda)",
+     "Podaj konkretny przykład Słońce i woda w studiowaniu przedmiotu. (Słońce i woda)",
+     "Dlaczego Słońce i woda jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Słońce i woda)",
+     "Wskaż kluczowe terminy, którymi można opisać Słońce i woda i jego pojęcie. (Słońce i woda)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Słońce i woda w języku przedmiotu? (Słońce i woda)",
+     "Która z podanych zdań prawidłowo definiuje Słońce i woda? (Słońce i woda)",
+     "Jak aplikuje się Słońce i woda na konkretnym przykładzie studium? (Słońce i woda)",
+     "Jaki krok jest kluczowy pracując z Słońce i woda? (Słońce i woda)",
+     "Opisz w dwóch zdaniach, dlaczego Słońce i woda ma centralną rolę. (Słońce i woda)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Słońce i woda i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Słońce i woda do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Słońce i woda.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Słońce i woda i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Słońce i woda",
+     "cecha Słońce i woda",
+     "przykład Słońce i woda",
+     "znaczenie Słońce i woda",
+     "sprawdzenie Słońce i woda"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l08": {
+   "pl": {
+    "title": "Respektowanie roślin",
+    "theory": "Przedmiot Biologia bada respektowanie roślin z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie respektowanie roślin, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny respektowanie roślin w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia respektowanie roślin w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Respektowanie roślin i jakie ma znaczenie w przedmiocie. (Respektowanie roślin)",
+     "Jakie są podstawowe cechy Respektowanie roślin które trzeba zapamiętać? (Respektowanie roślin)",
+     "Podaj konkretny przykład Respektowanie roślin w studiowaniu przedmiotu. (Respektowanie roślin)",
+     "Dlaczego Respektowanie roślin jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Respektowanie roślin)",
+     "Wskaż kluczowe terminy, którymi można opisać Respektowanie roślin i jego pojęcie. (Respektowanie roślin)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Respektowanie roślin w języku przedmiotu? (Respektowanie roślin)",
+     "Która z podanych zdań prawidłowo definiuje Respektowanie roślin? (Respektowanie roślin)",
+     "Jak aplikuje się Respektowanie roślin na konkretnym przykładzie studium? (Respektowanie roślin)",
+     "Jaki krok jest kluczowy pracując z Respektowanie roślin? (Respektowanie roślin)",
+     "Opisz w dwóch zdaniach, dlaczego Respektowanie roślin ma centralną rolę. (Respektowanie roślin)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Respektowanie roślin i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Respektowanie roślin do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Respektowanie roślin.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Respektowanie roślin i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Respektowanie roślin",
+     "cecha Respektowanie roślin",
+     "przykład Respektowanie roślin",
+     "znaczenie Respektowanie roślin",
+     "sprawdzenie Respektowanie roślin"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l09": {
+   "pl": {
+    "title": "Cech zwierząt",
+    "theory": "Przedmiot Biologia bada cech zwierząt z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie cech zwierząt, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny cech zwierząt w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia cech zwierząt w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Cech zwierząt i jakie ma znaczenie w przedmiocie. (Cech zwierząt)",
+     "Jakie są podstawowe cechy Cech zwierząt które trzeba zapamiętać? (Cech zwierząt)",
+     "Podaj konkretny przykład Cech zwierząt w studiowaniu przedmiotu. (Cech zwierząt)",
+     "Dlaczego Cech zwierząt jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Cech zwierząt)",
+     "Wskaż kluczowe terminy, którymi można opisać Cech zwierząt i jego pojęcie. (Cech zwierząt)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Cech zwierząt w języku przedmiotu? (Cech zwierząt)",
+     "Która z podanych zdań prawidłowo definiuje Cech zwierząt? (Cech zwierząt)",
+     "Jak aplikuje się Cech zwierząt na konkretnym przykładzie studium? (Cech zwierząt)",
+     "Jaki krok jest kluczowy pracując z Cech zwierząt? (Cech zwierząt)",
+     "Opisz w dwóch zdaniach, dlaczego Cech zwierząt ma centralną rolę. (Cech zwierząt)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Cech zwierząt i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Cech zwierząt do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Cech zwierząt.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Cech zwierząt i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Cech zwierząt",
+     "cecha Cech zwierząt",
+     "przykład Cech zwierząt",
+     "znaczenie Cech zwierząt",
+     "sprawdzenie Cech zwierząt"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l10": {
+   "pl": {
+    "title": "Ssak",
+    "theory": "Przedmiot Biologia bada ssak z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ssak, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ssak w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ssak w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ssak i jakie ma znaczenie w przedmiocie. (Ssak)",
+     "Jakie są podstawowe cechy Ssak które trzeba zapamiętać? (Ssak)",
+     "Podaj konkretny przykład Ssak w studiowaniu przedmiotu. (Ssak)",
+     "Dlaczego Ssak jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ssak)",
+     "Wskaż kluczowe terminy, którymi można opisać Ssak i jego pojęcie. (Ssak)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ssak w języku przedmiotu? (Ssak)",
+     "Która z podanych zdań prawidłowo definiuje Ssak? (Ssak)",
+     "Jak aplikuje się Ssak na konkretnym przykładzie studium? (Ssak)",
+     "Jaki krok jest kluczowy pracując z Ssak? (Ssak)",
+     "Opisz w dwóch zdaniach, dlaczego Ssak ma centralną rolę. (Ssak)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ssak i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ssak do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ssak.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ssak i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ssak",
+     "cecha Ssak",
+     "przykład Ssak",
+     "znaczenie Ssak",
+     "sprawdzenie Ssak"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l11": {
+   "pl": {
+    "title": "Ptaki i gady",
+    "theory": "Przedmiot Biologia bada ptaki i gady z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ptaki i gady, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ptaki i gady w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ptaki i gady w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ptaki i gady i jakie ma znaczenie w przedmiocie. (Ptaki i gady)",
+     "Jakie są podstawowe cechy Ptaki i gady które trzeba zapamiętać? (Ptaki i gady)",
+     "Podaj konkretny przykład Ptaki i gady w studiowaniu przedmiotu. (Ptaki i gady)",
+     "Dlaczego Ptaki i gady jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ptaki i gady)",
+     "Wskaż kluczowe terminy, którymi można opisać Ptaki i gady i jego pojęcie. (Ptaki i gady)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ptaki i gady w języku przedmiotu? (Ptaki i gady)",
+     "Która z podanych zdań prawidłowo definiuje Ptaki i gady? (Ptaki i gady)",
+     "Jak aplikuje się Ptaki i gady na konkretnym przykładzie studium? (Ptaki i gady)",
+     "Jaki krok jest kluczowy pracując z Ptaki i gady? (Ptaki i gady)",
+     "Opisz w dwóch zdaniach, dlaczego Ptaki i gady ma centralną rolę. (Ptaki i gady)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ptaki i gady i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ptaki i gady do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ptaki i gady.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ptaki i gady i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ptaki i gady",
+     "cecha Ptaki i gady",
+     "przykład Ptaki i gady",
+     "znaczenie Ptaki i gady",
+     "sprawdzenie Ptaki i gady"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l12": {
+   "pl": {
+    "title": "Ryby i płazy",
+    "theory": "Przedmiot Biologia bada ryby i płazy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ryby i płazy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ryby i płazy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ryby i płazy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ryby i płazy i jakie ma znaczenie w przedmiocie. (Ryby i płazy)",
+     "Jakie są podstawowe cechy Ryby i płazy które trzeba zapamiętać? (Ryby i płazy)",
+     "Podaj konkretny przykład Ryby i płazy w studiowaniu przedmiotu. (Ryby i płazy)",
+     "Dlaczego Ryby i płazy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ryby i płazy)",
+     "Wskaż kluczowe terminy, którymi można opisać Ryby i płazy i jego pojęcie. (Ryby i płazy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ryby i płazy w języku przedmiotu? (Ryby i płazy)",
+     "Która z podanych zdań prawidłowo definiuje Ryby i płazy? (Ryby i płazy)",
+     "Jak aplikuje się Ryby i płazy na konkretnym przykładzie studium? (Ryby i płazy)",
+     "Jaki krok jest kluczowy pracując z Ryby i płazy? (Ryby i płazy)",
+     "Opisz w dwóch zdaniach, dlaczego Ryby i płazy ma centralną rolę. (Ryby i płazy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ryby i płazy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ryby i płazy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ryby i płazy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ryby i płazy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ryby i płazy",
+     "cecha Ryby i płazy",
+     "przykład Ryby i płazy",
+     "znaczenie Ryby i płazy",
+     "sprawdzenie Ryby i płazy"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l13": {
+   "pl": {
+    "title": "Owady",
+    "theory": "Przedmiot Biologia bada owady z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie owady, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny owady w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia owady w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Owady i jakie ma znaczenie w przedmiocie. (Owady)",
+     "Jakie są podstawowe cechy Owady które trzeba zapamiętać? (Owady)",
+     "Podaj konkretny przykład Owady w studiowaniu przedmiotu. (Owady)",
+     "Dlaczego Owady jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Owady)",
+     "Wskaż kluczowe terminy, którymi można opisać Owady i jego pojęcie. (Owady)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Owady w języku przedmiotu? (Owady)",
+     "Która z podanych zdań prawidłowo definiuje Owady? (Owady)",
+     "Jak aplikuje się Owady na konkretnym przykładzie studium? (Owady)",
+     "Jaki krok jest kluczowy pracując z Owady? (Owady)",
+     "Opisz w dwóch zdaniach, dlaczego Owady ma centralną rolę. (Owady)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Owady i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Owady do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Owady.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Owady i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Owady",
+     "cecha Owady",
+     "przykład Owady",
+     "znaczenie Owady",
+     "sprawdzenie Owady"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l14": {
+   "pl": {
+    "title": "Budowa ciała",
+    "theory": "Przedmiot Biologia bada budowa ciała z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie budowa ciała, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny budowa ciała w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia budowa ciała w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Budowa ciała i jakie ma znaczenie w przedmiocie. (Budowa ciała)",
+     "Jakie są podstawowe cechy Budowa ciała które trzeba zapamiętać? (Budowa ciała)",
+     "Podaj konkretny przykład Budowa ciała w studiowaniu przedmiotu. (Budowa ciała)",
+     "Dlaczego Budowa ciała jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Budowa ciała)",
+     "Wskaż kluczowe terminy, którymi można opisać Budowa ciała i jego pojęcie. (Budowa ciała)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Budowa ciała w języku przedmiotu? (Budowa ciała)",
+     "Która z podanych zdań prawidłowo definiuje Budowa ciała? (Budowa ciała)",
+     "Jak aplikuje się Budowa ciała na konkretnym przykładzie studium? (Budowa ciała)",
+     "Jaki krok jest kluczowy pracując z Budowa ciała? (Budowa ciała)",
+     "Opisz w dwóch zdaniach, dlaczego Budowa ciała ma centralną rolę. (Budowa ciała)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Budowa ciała i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Budowa ciała do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Budowa ciała.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Budowa ciała i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Budowa ciała",
+     "cecha Budowa ciała",
+     "przykład Budowa ciała",
+     "znaczenie Budowa ciała",
+     "sprawdzenie Budowa ciała"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l15": {
+   "pl": {
+    "title": "Pożywienie i siedlisko",
+    "theory": "Przedmiot Biologia bada pożywienie i siedlisko z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pożywienie i siedlisko, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pożywienie i siedlisko w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pożywienie i siedlisko w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pożywienie i siedlisko i jakie ma znaczenie w przedmiocie. (Pożywienie i siedlisko)",
+     "Jakie są podstawowe cechy Pożywienie i siedlisko które trzeba zapamiętać? (Pożywienie i siedlisko)",
+     "Podaj konkretny przykład Pożywienie i siedlisko w studiowaniu przedmiotu. (Pożywienie i siedlisko)",
+     "Dlaczego Pożywienie i siedlisko jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pożywienie i siedlisko)",
+     "Wskaż kluczowe terminy, którymi można opisać Pożywienie i siedlisko i jego pojęcie. (Pożywienie i siedlisko)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pożywienie i siedlisko w języku przedmiotu? (Pożywienie i siedlisko)",
+     "Która z podanych zdań prawidłowo definiuje Pożywienie i siedlisko? (Pożywienie i siedlisko)",
+     "Jak aplikuje się Pożywienie i siedlisko na konkretnym przykładzie studium? (Pożywienie i siedlisko)",
+     "Jaki krok jest kluczowy pracując z Pożywienie i siedlisko? (Pożywienie i siedlisko)",
+     "Opisz w dwóch zdaniach, dlaczego Pożywienie i siedlisko ma centralną rolę. (Pożywienie i siedlisko)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pożywienie i siedlisko i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pożywienie i siedlisko do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pożywienie i siedlisko.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pożywienie i siedlisko i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pożywienie i siedlisko",
+     "cecha Pożywienie i siedlisko",
+     "przykład Pożywienie i siedlisko",
+     "znaczenie Pożywienie i siedlisko",
+     "sprawdzenie Pożywienie i siedlisko"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l16": {
+   "pl": {
+    "title": "Respektowanie zwierząt",
+    "theory": "Przedmiot Biologia bada respektowanie zwierząt z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie respektowanie zwierząt, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny respektowanie zwierząt w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia respektowanie zwierząt w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Respektowanie zwierząt i jakie ma znaczenie w przedmiocie. (Respektowanie zwierząt)",
+     "Jakie są podstawowe cechy Respektowanie zwierząt które trzeba zapamiętać? (Respektowanie zwierząt)",
+     "Podaj konkretny przykład Respektowanie zwierząt w studiowaniu przedmiotu. (Respektowanie zwierząt)",
+     "Dlaczego Respektowanie zwierząt jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Respektowanie zwierząt)",
+     "Wskaż kluczowe terminy, którymi można opisać Respektowanie zwierząt i jego pojęcie. (Respektowanie zwierząt)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Respektowanie zwierząt w języku przedmiotu? (Respektowanie zwierząt)",
+     "Która z podanych zdań prawidłowo definiuje Respektowanie zwierząt? (Respektowanie zwierząt)",
+     "Jak aplikuje się Respektowanie zwierząt na konkretnym przykładzie studium? (Respektowanie zwierząt)",
+     "Jaki krok jest kluczowy pracując z Respektowanie zwierząt? (Respektowanie zwierząt)",
+     "Opisz w dwóch zdaniach, dlaczego Respektowanie zwierząt ma centralną rolę. (Respektowanie zwierząt)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Respektowanie zwierząt i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Respektowanie zwierząt do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Respektowanie zwierząt.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Respektowanie zwierząt i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Respektowanie zwierząt",
+     "cecha Respektowanie zwierząt",
+     "przykład Respektowanie zwierząt",
+     "znaczenie Respektowanie zwierząt",
+     "sprawdzenie Respektowanie zwierząt"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l17": {
+   "pl": {
+    "title": "Ciało ludzkie",
+    "theory": "Przedmiot Biologia bada ciało ludzkie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ciało ludzkie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ciało ludzkie w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ciało ludzkie w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ciało ludzkie i jakie ma znaczenie w przedmiocie. (Ciało ludzkie)",
+     "Jakie są podstawowe cechy Ciało ludzkie które trzeba zapamiętać? (Ciało ludzkie)",
+     "Podaj konkretny przykład Ciało ludzkie w studiowaniu przedmiotu. (Ciało ludzkie)",
+     "Dlaczego Ciało ludzkie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ciało ludzkie)",
+     "Wskaż kluczowe terminy, którymi można opisać Ciało ludzkie i jego pojęcie. (Ciało ludzkie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ciało ludzkie w języku przedmiotu? (Ciało ludzkie)",
+     "Która z podanych zdań prawidłowo definiuje Ciało ludzkie? (Ciało ludzkie)",
+     "Jak aplikuje się Ciało ludzkie na konkretnym przykładzie studium? (Ciało ludzkie)",
+     "Jaki krok jest kluczowy pracując z Ciało ludzkie? (Ciało ludzkie)",
+     "Opisz w dwóch zdaniach, dlaczego Ciało ludzkie ma centralną rolę. (Ciało ludzkie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ciało ludzkie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ciało ludzkie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ciało ludzkie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ciało ludzkie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ciało ludzkie",
+     "cecha Ciało ludzkie",
+     "przykład Ciało ludzkie",
+     "znaczenie Ciało ludzkie",
+     "sprawdzenie Ciało ludzkie"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l18": {
+   "pl": {
+    "title": "Głowa i oczy",
+    "theory": "Przedmiot Biologia bada głowa i oczy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie głowa i oczy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny głowa i oczy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia głowa i oczy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Głowa i oczy i jakie ma znaczenie w przedmiocie. (Głowa i oczy)",
+     "Jakie są podstawowe cechy Głowa i oczy które trzeba zapamiętać? (Głowa i oczy)",
+     "Podaj konkretny przykład Głowa i oczy w studiowaniu przedmiotu. (Głowa i oczy)",
+     "Dlaczego Głowa i oczy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Głowa i oczy)",
+     "Wskaż kluczowe terminy, którymi można opisać Głowa i oczy i jego pojęcie. (Głowa i oczy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Głowa i oczy w języku przedmiotu? (Głowa i oczy)",
+     "Która z podanych zdań prawidłowo definiuje Głowa i oczy? (Głowa i oczy)",
+     "Jak aplikuje się Głowa i oczy na konkretnym przykładzie studium? (Głowa i oczy)",
+     "Jaki krok jest kluczowy pracując z Głowa i oczy? (Głowa i oczy)",
+     "Opisz w dwóch zdaniach, dlaczego Głowa i oczy ma centralną rolę. (Głowa i oczy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Głowa i oczy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Głowa i oczy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Głowa i oczy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Głowa i oczy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Głowa i oczy",
+     "cecha Głowa i oczy",
+     "przykład Głowa i oczy",
+     "znaczenie Głowa i oczy",
+     "sprawdzenie Głowa i oczy"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l19": {
+   "pl": {
+    "title": "Ręki i stopy",
+    "theory": "Przedmiot Biologia bada ręki i stopy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ręki i stopy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ręki i stopy w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ręki i stopy w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ręki i stopy i jakie ma znaczenie w przedmiocie. (Ręki i stopy)",
+     "Jakie są podstawowe cechy Ręki i stopy które trzeba zapamiętać? (Ręki i stopy)",
+     "Podaj konkretny przykład Ręki i stopy w studiowaniu przedmiotu. (Ręki i stopy)",
+     "Dlaczego Ręki i stopy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ręki i stopy)",
+     "Wskaż kluczowe terminy, którymi można opisać Ręki i stopy i jego pojęcie. (Ręki i stopy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ręki i stopy w języku przedmiotu? (Ręki i stopy)",
+     "Która z podanych zdań prawidłowo definiuje Ręki i stopy? (Ręki i stopy)",
+     "Jak aplikuje się Ręki i stopy na konkretnym przykładzie studium? (Ręki i stopy)",
+     "Jaki krok jest kluczowy pracując z Ręki i stopy? (Ręki i stopy)",
+     "Opisz w dwóch zdaniach, dlaczego Ręki i stopy ma centralną rolę. (Ręki i stopy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ręki i stopy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ręki i stopy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ręki i stopy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ręki i stopy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ręki i stopy",
+     "cecha Ręki i stopy",
+     "przykład Ręki i stopy",
+     "znaczenie Ręki i stopy",
+     "sprawdzenie Ręki i stopy"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l20": {
+   "pl": {
+    "title": "Serce i oddychanie",
+    "theory": "Przedmiot Biologia bada serce i oddychanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie serce i oddychanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny serce i oddychanie w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia serce i oddychanie w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Serce i oddychanie i jakie ma znaczenie w przedmiocie. (Serce i oddychanie)",
+     "Jakie są podstawowe cechy Serce i oddychanie które trzeba zapamiętać? (Serce i oddychanie)",
+     "Podaj konkretny przykład Serce i oddychanie w studiowaniu przedmiotu. (Serce i oddychanie)",
+     "Dlaczego Serce i oddychanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Serce i oddychanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Serce i oddychanie i jego pojęcie. (Serce i oddychanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Serce i oddychanie w języku przedmiotu? (Serce i oddychanie)",
+     "Która z podanych zdań prawidłowo definiuje Serce i oddychanie? (Serce i oddychanie)",
+     "Jak aplikuje się Serce i oddychanie na konkretnym przykładzie studium? (Serce i oddychanie)",
+     "Jaki krok jest kluczowy pracując z Serce i oddychanie? (Serce i oddychanie)",
+     "Opisz w dwóch zdaniach, dlaczego Serce i oddychanie ma centralną rolę. (Serce i oddychanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Serce i oddychanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Serce i oddychanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Serce i oddychanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Serce i oddychanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Serce i oddychanie",
+     "cecha Serce i oddychanie",
+     "przykład Serce i oddychanie",
+     "znaczenie Serce i oddychanie",
+     "sprawdzenie Serce i oddychanie"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l21": {
+   "pl": {
+    "title": "Żywienie zdrowe",
+    "theory": "Przedmiot Biologia bada żywienie zdrowe z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie żywienie zdrowe, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny żywienie zdrowe w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia żywienie zdrowe w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Żywienie zdrowe i jakie ma znaczenie w przedmiocie. (Żywienie zdrowe)",
+     "Jakie są podstawowe cechy Żywienie zdrowe które trzeba zapamiętać? (Żywienie zdrowe)",
+     "Podaj konkretny przykład Żywienie zdrowe w studiowaniu przedmiotu. (Żywienie zdrowe)",
+     "Dlaczego Żywienie zdrowe jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Żywienie zdrowe)",
+     "Wskaż kluczowe terminy, którymi można opisać Żywienie zdrowe i jego pojęcie. (Żywienie zdrowe)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Żywienie zdrowe w języku przedmiotu? (Żywienie zdrowe)",
+     "Która z podanych zdań prawidłowo definiuje Żywienie zdrowe? (Żywienie zdrowe)",
+     "Jak aplikuje się Żywienie zdrowe na konkretnym przykładzie studium? (Żywienie zdrowe)",
+     "Jaki krok jest kluczowy pracując z Żywienie zdrowe? (Żywienie zdrowe)",
+     "Opisz w dwóch zdaniach, dlaczego Żywienie zdrowe ma centralną rolę. (Żywienie zdrowe)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Żywienie zdrowe i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Żywienie zdrowe do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Żywienie zdrowe.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Żywienie zdrowe i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Żywienie zdrowe",
+     "cecha Żywienie zdrowe",
+     "przykład Żywienie zdrowe",
+     "znaczenie Żywienie zdrowe",
+     "sprawdzenie Żywienie zdrowe"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l22": {
+   "pl": {
+    "title": "Odpoczywanie i sport",
+    "theory": "Przedmiot Biologia bada odpoczywanie i sport z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie odpoczywanie i sport, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny odpoczywanie i sport w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia odpoczywanie i sport w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Odpoczywanie i sport i jakie ma znaczenie w przedmiocie. (Odpoczywanie i sport)",
+     "Jakie są podstawowe cechy Odpoczywanie i sport które trzeba zapamiętać? (Odpoczywanie i sport)",
+     "Podaj konkretny przykład Odpoczywanie i sport w studiowaniu przedmiotu. (Odpoczywanie i sport)",
+     "Dlaczego Odpoczywanie i sport jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Odpoczywanie i sport)",
+     "Wskaż kluczowe terminy, którymi można opisać Odpoczywanie i sport i jego pojęcie. (Odpoczywanie i sport)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Odpoczywanie i sport w języku przedmiotu? (Odpoczywanie i sport)",
+     "Która z podanych zdań prawidłowo definiuje Odpoczywanie i sport? (Odpoczywanie i sport)",
+     "Jak aplikuje się Odpoczywanie i sport na konkretnym przykładzie studium? (Odpoczywanie i sport)",
+     "Jaki krok jest kluczowy pracując z Odpoczywanie i sport? (Odpoczywanie i sport)",
+     "Opisz w dwóch zdaniach, dlaczego Odpoczywanie i sport ma centralną rolę. (Odpoczywanie i sport)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Odpoczywanie i sport i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Odpoczywanie i sport do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Odpoczywanie i sport.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Odpoczywanie i sport i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Odpoczywanie i sport",
+     "cecha Odpoczywanie i sport",
+     "przykład Odpoczywanie i sport",
+     "znaczenie Odpoczywanie i sport",
+     "sprawdzenie Odpoczywanie i sport"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l23": {
+   "pl": {
+    "title": "Bezpieczeństwo ciała",
+    "theory": "Przedmiot Biologia bada bezpieczeństwo ciała z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie bezpieczeństwo ciała, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny bezpieczeństwo ciała w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia bezpieczeństwo ciała w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Bezpieczeństwo ciała i jakie ma znaczenie w przedmiocie. (Bezpieczeństwo ciała)",
+     "Jakie są podstawowe cechy Bezpieczeństwo ciała które trzeba zapamiętać? (Bezpieczeństwo ciała)",
+     "Podaj konkretny przykład Bezpieczeństwo ciała w studiowaniu przedmiotu. (Bezpieczeństwo ciała)",
+     "Dlaczego Bezpieczeństwo ciała jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Bezpieczeństwo ciała)",
+     "Wskaż kluczowe terminy, którymi można opisać Bezpieczeństwo ciała i jego pojęcie. (Bezpieczeństwo ciała)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Bezpieczeństwo ciała w języku przedmiotu? (Bezpieczeństwo ciała)",
+     "Która z podanych zdań prawidłowo definiuje Bezpieczeństwo ciała? (Bezpieczeństwo ciała)",
+     "Jak aplikuje się Bezpieczeństwo ciała na konkretnym przykładzie studium? (Bezpieczeństwo ciała)",
+     "Jaki krok jest kluczowy pracując z Bezpieczeństwo ciała? (Bezpieczeństwo ciała)",
+     "Opisz w dwóch zdaniach, dlaczego Bezpieczeństwo ciała ma centralną rolę. (Bezpieczeństwo ciała)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Bezpieczeństwo ciała i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Bezpieczeństwo ciała do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Bezpieczeństwo ciała.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Bezpieczeństwo ciała i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Bezpieczeństwo ciała",
+     "cecha Bezpieczeństwo ciała",
+     "przykład Bezpieczeństwo ciała",
+     "znaczenie Bezpieczeństwo ciała",
+     "sprawdzenie Bezpieczeństwo ciała"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-iv-l24": {
+   "pl": {
+    "title": "Respektowanie ciała",
+    "theory": "Przedmiot Biologia bada respektowanie ciała z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie respektowanie ciała, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny respektowanie ciała w Biologia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia respektowanie ciała w Biologia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Respektowanie ciała i jakie ma znaczenie w przedmiocie. (Respektowanie ciała)",
+     "Jakie są podstawowe cechy Respektowanie ciała które trzeba zapamiętać? (Respektowanie ciała)",
+     "Podaj konkretny przykład Respektowanie ciała w studiowaniu przedmiotu. (Respektowanie ciała)",
+     "Dlaczego Respektowanie ciała jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Respektowanie ciała)",
+     "Wskaż kluczowe terminy, którymi można opisać Respektowanie ciała i jego pojęcie. (Respektowanie ciała)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Respektowanie ciała w języku przedmiotu? (Respektowanie ciała)",
+     "Która z podanych zdań prawidłowo definiuje Respektowanie ciała? (Respektowanie ciała)",
+     "Jak aplikuje się Respektowanie ciała na konkretnym przykładzie studium? (Respektowanie ciała)",
+     "Jaki krok jest kluczowy pracując z Respektowanie ciała? (Respektowanie ciała)",
+     "Opisz w dwóch zdaniach, dlaczego Respektowanie ciała ma centralną rolę. (Respektowanie ciała)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Respektowanie ciała i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Respektowanie ciała do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Respektowanie ciała.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Respektowanie ciała i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Respektowanie ciała",
+     "cecha Respektowanie ciała",
+     "przykład Respektowanie ciała",
+     "znaczenie Respektowanie ciała",
+     "sprawdzenie Respektowanie ciała"
+    ]
+   }
+  }
+ }
+}

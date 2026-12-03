@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,
+import {EDUCATION_TEACHING_YEARS,EDUCATION_AUTHORED_YEARS,EDUCATION_AUTHORED_UNI_YEARS,EDUCATION_TEACHING_YEARS_SCRIPT,
  educationSubjectYearVisible,educationSubjectKey} from './education_teaching_years.mjs';
 import {EDUCATION_COUNTRY_UI_SCRIPT} from './education_country_ui.mjs';
 import {EDUCATION_EUROPE_COUNTRIES} from './education_all_country_subject_matrix.mjs';
@@ -32,10 +32,18 @@ assert.equal(educationSubjectYearVisible('RO','computing','5'),true);
 assert.equal(educationSubjectYearVisible('RO','physics','5'),false);
 assert.equal(educationSubjectYearVisible('RO','astronomy','9'),false);
 assert.equal(educationSubjectYearVisible('DE','computing','7'),false,'No German lessons yet: hidden, not invented');
-assert.equal(educationSubjectYearVisible('DE','physics','7'),false);
+assert.equal(educationSubjectYearVisible('DE','physics','7'),true,'Authored German Physik Klasse 7 (Hessen KC)');
+assert.equal(educationSubjectYearVisible('DE','physics','6'),false,'Physik is not taught in Hessen Klasse 6');
+assert.equal(educationSubjectYearVisible('DE','chemistry','8'),true,'Authored German Chemie Klasse 8 (Hessen KC)');
+assert.equal(educationSubjectYearVisible('DE','chemistry','7'),false,'Chemie starts in Hessen Klasse 8');
+assert.equal(educationSubjectYearVisible('DE','biology','5'),true,'Authored German Biologie Klasse 5 (Hessen KC)');
+assert.equal(educationSubjectYearVisible('DE','biology','8'),false,'Biologie is not taught in Hessen G9 Klasse 8');
 assert.equal(educationSubjectYearVisible('DE','math','7'),true,'Mathematics keeps per-country packs');
 assert.equal(educationSubjectYearVisible('DE','literature','1'),true,'Authored German grade-1 literature pack');
-assert.equal(educationSubjectYearVisible('DE','literature','2'),false);
+assert.equal(educationSubjectYearVisible('DE','literature','2'),true,'Authored German grade-2 literature pack (Hessen KC)');
+assert.equal(educationSubjectYearVisible('DE','literature','uni-ba-1'),false);
+// Germanistik (Goethe-Uni Frankfurt BA HF) years 1-3 are authored national packs.
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.literature.DE),['uni-ba-1','uni-ba-2','uni-ba-3']);
 assert.equal(educationSubjectYearVisible('DE','exams','8'),true,'Other modules untouched');
 assert.equal(educationSubjectKey('science','astronomy'),'astronomy');
 assert.equal(educationSubjectKey('history','geography'),'geography');
@@ -91,7 +99,9 @@ for(const row of catalog.years){
  assert.ok(lit.f(row.country,row.stage).includes(String(row.grade)),'Literature pack not reachable: '+row.country+'/'+row.stage+'/'+row.grade);
 }
 assert.deepEqual(Array.from(lit.f('RO','beginner')),span(1,4));
-assert.deepEqual(Array.from(lit.f('DE','beginner')),['1']);
+assert.deepEqual(Array.from(lit.f('DE','beginner')),span(1,4));
+assert.deepEqual(Array.from(lit.f('DE','lower')),span(5,10));
+assert.deepEqual(Array.from(lit.f('DE','medium')),span(11,13));
 assert.deepEqual(Array.from(lit.f('RO','advanced')),['Universitate / cercetare']);
 console.log('education teaching years: OK');
 
@@ -125,6 +135,6 @@ console.log('education teaching years (authored files): OK');
   }
  }
  scope.hgJourney.subject='history';
- assert.deepEqual(ids('ES','lower','history'),[]);
+ assert.deepEqual(ids('ES','lower','history'),['ESO1','ESO2','ESO3','ESO4'],'ES history ESO years are now offered');
 }
 console.log('education teaching years (history/geography): OK');

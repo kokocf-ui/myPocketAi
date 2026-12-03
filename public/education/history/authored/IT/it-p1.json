@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P1",
+ "version": "835d7b318fb2212eb3d270380968d5bcc99d9ff7427d77638bf403ed546bfb2e",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 221/2025, GU 27 gennaio 2026): storia, tempo e spazio, conoscenza di sé e degli altri, origini del paese e delle tradizioni",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe prima primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il tempo e lo spazio",
+   "keys": [
+    "eu-year-it-beginner-p1-l01",
+    "eu-year-it-beginner-p1-l02",
+    "eu-year-it-beginner-p1-l03",
+    "eu-year-it-beginner-p1-l04",
+    "eu-year-it-beginner-p1-l05",
+    "eu-year-it-beginner-p1-l06"
+   ]
+  },
+  {
+   "title": "I popoli antichi",
+   "keys": [
+    "eu-year-it-beginner-p1-l07",
+    "eu-year-it-beginner-p1-l08",
+    "eu-year-it-beginner-p1-l09",
+    "eu-year-it-beginner-p1-l10",
+    "eu-year-it-beginner-p1-l11",
+    "eu-year-it-beginner-p1-l12"
+   ]
+  },
+  {
+   "title": "La nascita di Roma",
+   "keys": [
+    "eu-year-it-beginner-p1-l13",
+    "eu-year-it-beginner-p1-l14",
+    "eu-year-it-beginner-p1-l15",
+    "eu-year-it-beginner-p1-l16",
+    "eu-year-it-beginner-p1-l17",
+    "eu-year-it-beginner-p1-l18"
+   ]
+  },
+  {
+   "title": "La civiltà romana",
+   "keys": [
+    "eu-year-it-beginner-p1-l19",
+    "eu-year-it-beginner-p1-l20",
+    "eu-year-it-beginner-p1-l21",
+    "eu-year-it-beginner-p1-l22",
+    "eu-year-it-beginner-p1-l23",
+    "eu-year-it-beginner-p1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p1-l01": {
+   "it": {
+    "title": "Il passato e il presente",
+    "theory": "Si distingue il passato, il presente e il futuro. Si comprende che il passato è ciò che è già accaduto e si studia con fonti e ricordi.",
+    "sample": "Il passato è il tempo che è già trascorso; il presente è adesso.",
+    "worked": "Il passato è il tempo già trascorso, il presente è il momento che stiamo vivendo. Si studia il passato attraverso ricordi, documenti e fonti.",
+    "exercises": [
+     "Qual è il tempo che è già trascorso?",
+     "Qual è il tempo che stiamo vivendo adesso?",
+     "Come si studia il passato?",
+     "Il futuro è il tempo?",
+     "I ricordi aiutano a conoscere?"
+    ],
+    "test": [
+     "Qual è il tempo che è già accaduto?",
+     "In quale tempo siamo adesso?",
+     "Come si conosce il passato?",
+     "Il futuro è il tempo che?",
+     "I documenti servono a conoscere?"
+    ],
+    "steps": [
+     "Ricordiamo le nozioni fondamentali di tempo e di spazio.",
+     "Studiiamo la distinzione tra passato, presente e futuro con esempi.",
+     "Verifichiamo con esempi concreti la distinzione del tempo storico."
+    ],
+    "answers": [
+     "passato",
+     "presente",
+     "con fonti e ricordi",
+     "non è ancora accaduto",
+     "il passato"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l02": {
+   "it": {
+    "title": "Il tempo lunghissimo: preistoria",
+    "theory": "Si studia la preistoria, il tempo prima della scrittura. Si conosce la vita delle popolazioni preistoriche attraverso reperti.",
+    "sample": "La preistoria è il tempo prima che gli uomini scrivessero.",
+    "worked": "La preistoria è il periodo prima della scrittura. Si conosce la vita delle popolazioni attraverso reperti come strumenti, sepolture e pitture.",
+    "exercises": [
+     "Quando è la preistoria?",
+     "Come si conosce la preistoria?",
+     "I reperti preistorici sono?",
+     "Prima della scrittura si parla di?",
+     "I pittormi preistorici sono?"
+    ],
+    "test": [
+     "Qual è il periodo della preistoria?",
+     "Come si studia la preistoria?",
+     "I reperti sono oggetti?",
+     "Prima della scrittura c’è la?",
+     "I pittormi sono opere?"
+    ],
+    "steps": [
+     "Ricordiamo la preistoria.",
+     "Poi: Studiamo i reperti.",
+     "Verifichiamo le nozioni."
+    ],
+    "answers": [
+     "prima della scrittura",
+     "con i reperti",
+     "oggetti antichi",
+     "preistoria",
+     "antiche"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l03": {
+   "it": {
+    "title": "I primi uomini",
+    "theory": "Si studiano i primi uomini, il loro modo di vivere, gli strumenti e le invenzioni. Si conosce la vita dei cacciatori-raccoglitori.",
+    "sample": "I primi uomini cacciavano, raccoglievano frutti e usavano strumenti di pietra.",
+    "worked": "I primi uomini cacciavano e raccoglievano frutti. Usava strumenti di pietra per tagliare e lavorare. Si studia il loro modo di vivere.",
+    "exercises": [
+     "I primi uomini erano?",
+     "I primi uomini usavano strumenti di?",
+     "I cacciatori-raccoglitori tenevano?",
+     "Con cosa si svolgeva la vita?",
+     "I primi strumenti erano di?"
+    ],
+    "test": [
+     "I primi uomini erano cacciatori?",
+     "I primi strumenti erano fatti di?",
+     "I cacciatori-raccoglitori si spostavano?",
+     "La vita dei primi uomini si svolgeva?",
+     "I primi strumenti di pietra si chiamavano?"
+    ],
+    "steps": [
+     "Ricordiamo i primi uomini.",
+     "Studiamo gli strumenti.",
+     "Verifichiamo la vita."
+    ],
+    "answers": [
+     "cacciatori e raccoglitori",
+     "pietra",
+     "caccia e raccolta",
+     "caccia e raccolta",
+     "pietra"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l04": {
+   "it": {
+    "title": "Il passaggio al اۋىلère",
+    "theory": "Si studia il passaggio dalla preistoria alla storia, quando gli uomini s’impararono a coltivare e a domesticare animali.",
+    "sample": "Coltivare e domesticare animali permettono di vivere stabilmente.",
+    "worked": "Quando gli uomini impararono a coltivare e a domesticare animali, vissero stabilmente in villaggi. Questo passaggio porta alla storia.",
+    "exercises": [
+     "Cosa imparò l’uomo per vivere stabilmente?",
+     "I primi villaggi nacquero con?",
+     "Domesticare un animale significa?",
+     "Coltivare serve a?",
+     "Il passaggio alla storia avvenne con?"
+    ],
+    "test": [
+     "Cosa permise di vivere stabilmente?",
+     "I villaggi nacquero quando?",
+     "Domesticare un animale significa farlo?",
+     "Coltivare serve a ottenere?",
+     "Il passaggio alla storia con la?"
+    ],
+    "steps": [
+     "Ricordiamo il passaggio.",
+     "Studiamo l’agricoltura.",
+     "Verifichiamo la sequenza."
+    ],
+    "answers": [
+     "coltivare e domesticare",
+     "l’agricoltura",
+     "vivere con sé",
+     "cibo",
+     "l’agricoltura"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l05": {
+   "it": {
+    "title": "La scrittura",
+    "theory": "Si studia la scrittura, l’invenzione che permette di registrare i fatti. Si conosce come nacquero le prime scritture.",
+    "sample": "La scrittura permette di registrare i fatti e di comunicare nel tempo.",
+    "worked": "La scrittura permette di registrare i fatti e di trasmettere il sapere nel tempo. Apparve in Mesopotamia e in Egitto. Si studia la sua invenzione.",
+    "exercises": [
+     "La scrittura permette di?",
+     "Dove nacquero le prime scritture?",
+     "La scrittura trasmette il sapere?",
+     "La scrittura apparve in?",
+     "I segni scritti registrano?"
+    ],
+    "test": [
+     "La scrittura serve a registrare?",
+     "In quali terre apparve la scrittura?",
+     "La scrittura trasmette nel?",
+     "Le prime scritture nacquero in?",
+     "I segni scritti fanno registrare?"
+    ],
+    "steps": [
+     "Ricordiamo la scrittura.",
+     "Studiamo le prime scritture.",
+     "Verifichiamo l’invenzione."
+    ],
+    "answers": [
+     "registrare i fatti",
+     "Mesopotamia e Egitto",
+     "sì",
+     "Mesopotamia e Egitto",
+     "i fatti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l06": {
+   "it": {
+    "title": "Tempo e cronologia",
+    "theory": "Si studia la cronologia, l’ordinamento degli eventi nel tempo. Si usano date, secoli e periodi per ordinare la storia.",
+    "sample": "La cronologia ordina gli eventi nel tempo con date e periodi.",
+    "worked": "La cronologia ordina gli eventi nel tempo usando date, secoli e periodi. Permette di capire la sequenza dei fatti storici.",
+    "exercises": [
+     "La cronologia ordina?",
+     "Si usano le date per?",
+     "Un secolo dura?",
+     "I periodi storici sono?",
+     "La cronologia serve a capire?"
+    ],
+    "test": [
+     "La cronologia serve a ordinare?",
+     "Si usano le date per segnare?",
+     "Un secolo ha quanti anni?",
+     "I periodi storici sono divisioni?",
+     "La cronologia aiuta a capire la?"
+    ],
+    "steps": [
+     "Ricordiamo la cronologia.",
+     "Studiamo l’ordinamento.",
+     "Verifichiamo i periodi."
+    ],
+    "answers": [
+     "gli eventi nel tempo",
+     "segnare gli eventi",
+     "100 anni",
+     "del tempo",
+     "sequenza"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l07": {
+   "it": {
+    "title": "Le popolazioni del Mediterraneo",
+    "theory": "Si studiano le popolazioni del Mediterraneo antico: Egizi, Ebrei, Fenici e Greci. Si conosce il loro modo di vivere e i loro legami.",
+    "sample": "I Fenici furono grandi navigatori e commercianti del Mediterraneo.",
+    "worked": "I Fenici furono navigatori e commercianti che si spostarono per il Mediterraneo. Si studiano Egizi, Ebrei, Fenici e Greci e i loro legami.",
+    "exercises": [
+     "I Fenici erano?",
+     "I Fenici si spostavano per il?",
+     "I Greci abitavano?",
+     "Gli Egizi vivevano lungo?",
+     "I commerci legavano i popoli?"
+    ],
+    "test": [
+     "I Fenici erano navigatori?",
+     "I Fenici commerciavano sul?",
+     "I Greci abitava in?",
+     "Gli Egizi vivevano sul?",
+     "I commerci univano i popoli?"
+    ],
+    "steps": [
+     "Ricordiamo i popoli.",
+     "Studiamo il Mediterraneo.",
+     "Verifichiamo i legami."
+    ],
+    "answers": [
+     "navigatori e commercianti",
+     "il Mediterraneo",
+     "la Grecia",
+     "il Nilo",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l08": {
+   "it": {
+    "title": "La civiltà egizia",
+    "theory": "Si studia la civiltà egizia, il fiume Nilo, i faraoni e le piramidi. Si conosce come la civiltà egizia si sviluppò.",
+    "sample": "La civiltà egizia si sviluppò lungo il fiume Nilo.",
+    "worked": "La civiltà egizia si sviluppò lungo il fiume Nilo, che regalava acqua e terra fertile. I faraoni governavano e si costruivano piramidi.",
+    "exercises": [
+     "La civiltà egizia si sviluppò lungo?",
+     "Chi governava l’Egitto?",
+     "Le piramidi erano costruite per?",
+     "Il Nilo regalava all’uomo?",
+     "I faraoni erano considerati?"
+    ],
+    "test": [
+     "In quale fiume nacque la civiltà egizia?",
+     "Qual era il titolo del sovrano egizio?",
+     "A cosa servivano le grandi piramidi?",
+     "Che risorse portava il Nilo?",
+     "Quale ruolo avevano i faraoni?"
+    ],
+    "steps": [
+     "Ricordiamo le principali nozioni della civiltà egizia.",
+     "Studiamo il ruolo vitale del fiume Nilo.",
+     "Verifichiamo il significato dei reperti egiziani."
+    ],
+    "answers": [
+     "il Nilo",
+     "i faraoni",
+     "tombe dei faraoni",
+     "acqua e terra fertile",
+     "sovrani"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l09": {
+   "it": {
+    "title": "Gli Ebrei e la loro storia",
+    "theory": "Si studia la storia degli Ebrei, la loro relazione con Dio e il libro sacro. Si conosce il loro percorso storico.",
+    "sample": "Gli Ebrei professavano un Dio unico e avevano un libro sacro.",
+    "worked": "Gli Ebrei professavano un Dio unico e avevano un libro sacro, la Bibbia. Si studia il loro percorso storico e le loro tradizioni.",
+    "exercises": [
+     "Gli Ebrei professavano quale fede?",
+     "Gli Ebrei avevano un testo?",
+     "Quale testo è sacro per gli Ebrei?",
+     "In cosa credevano gli Ebrei?",
+     "Dove è narrata la loro storia?"
+    ],
+    "test": [
+     "Quale Dio adoravano gli Ebrei?",
+     "Quale libro raccolta le loro leggi?",
+     "In quale testo si trovano le scritture?",
+     "Quale fede professavano gli Ebrei?",
+     "Quale testo narra la loro storia?"
+    ],
+    "steps": [
+     "Ricordiamo la storia e le tradizioni degli Ebrei.",
+     "Studiamo la loro fede in un Dio unico.",
+     "Verifichiamo il contenuto del libro sacro."
+    ],
+    "answers": [
+     "un Dio unico",
+     "libro sacro",
+     "la Bibbia",
+     "un Dio unico",
+     "la Bibbia"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l10": {
+   "it": {
+    "title": "I Fenici e i loro insediamenti",
+    "theory": "Si studia i Fenici, i loro insediamenti e il commercio. Si conosce come diffusero la loro civiltà nel Mediterraneo.",
+    "sample": "I Fenici fondarono colonie nel Mediterraneo per commerciare.",
+    "worked": "I Fenici fondarono colonie nel Mediterraneo per commerciare e diffondere la loro civiltà. Si studia la loro rete di insediamenti.",
+    "exercises": [
+     "I Fenici fondavano dove?",
+     "I Fenici si diffondevano per merito?",
+     "I Fenici commerciavano con?",
+     "I loro insediamenti erano?",
+     "I Fenici diffondevano la loro?"
+    ],
+    "test": [
+     "Che tipo di insediamenti fondavano i Fenici?",
+     "Con cosa si diffondevano i Fenici?",
+     "Quali merci commerciavano i Fenici?",
+     "Come erano organizzati i loro insediamenti?",
+     "Cosa diffusero i Fenici nel Mediterraneo?"
+    ],
+    "steps": [
+     "Ricordiamo i Fenici.",
+     "Studiamo le colonie.",
+     "Verifichiamo il commercio."
+    ],
+    "answers": [
+     "colonie",
+     "commerciando",
+     "spostando",
+     "colonie",
+     "cultura"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l11": {
+   "it": {
+    "title": "La Grecia antica",
+    "theory": "Si studia la Grecia antica, le città-stato e la civiltà greca. Si conosce la politica, la cultura e i legami delle poleis.",
+    "sample": "Le città-stato greche, le poleis, erano indipendenti e autogovernate.",
+    "worked": "Le poleis erano città-stato greche indipendenti e autogovernate. Si studia la civiltà greca, la politica e la cultura delle città.",
+    "exercises": [
+     "Le poleis erano città di?",
+     "Le città greche avevano un?",
+     "Le poleis erano governate?",
+     "La civiltà greca è nota per la?",
+     "Le città greche erano politicamente?"
+    ],
+    "test": [
+     "Che cosa erano le poleis nella Grecia antica?",
+     "Che tipo di organizzazione avevano le città greche?",
+     "Da chi erano governate le poleis?",
+     "In cosa è nota la civiltà greca?",
+     "Se le città greche erano autonome?"
+    ],
+    "steps": [
+     "Ricordiamo i tratti della Grecia antica.",
+     "Studiamo il governo delle poleis.",
+     "Verifichiamo le caratteristiche della cultura greca."
+    ],
+    "answers": [
+     "città-stato",
+     "città-stato",
+     "sì",
+     "la cultura e la politica",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l12": {
+   "it": {
+    "title": "I legami tra i popoli",
+    "theory": "Si studia i legami tra i popoli del Mediterraneo: commerci, scambi culturali e conflitti. Si comprende come si relazionavano.",
+    "sample": "I commerci e gli scambi univano i popoli del Mediterraneo.",
+    "worked": "I commerci e gli scambi culturali univano i popoli del Mediterraneo, creando legami e anche conflitti. Si studia la rete di relazioni.",
+    "exercises": [
+     "I commerci tra i popoli producevano?",
+     "Gli scambi culturali favorivano?",
+     "I conflitti tra popoli nascevano da?",
+     "I popoli si relazionavano attraverso?",
+     "I legami tra i popoli erano solo?"
+    ],
+    "test": [
+     "I commerci univano o dividevano i popoli?",
+     "Che effetto avevano gli scambi culturali?",
+     "Da cosa dipendevano i conflitti?",
+     "Attraverso quali forme si relazionavano i popoli?",
+     "Se i legami tra i popoli erano sempre pacifici?"
+    ],
+    "steps": [
+     "Ricordiamo i legami.",
+     "Studiamo il Mediterraneo.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "sì",
+     "idee e usanze",
+     "interessi",
+     "commerci e scambi",
+     "reciprochi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l13": {
+   "it": {
+    "title": "Le origini di Roma",
+    "theory": "Si studia le origini di Roma, la fondazione e i primi abitanti. Si conosce come nacque la città di Roma.",
+    "sample": "Roma fu fondata, secondo la tradizione, nel 753 a.C.",
+    "worked": "Secondo la tradizione, Roma fu fondata nel 753 a.C. Si studia le origini della città, i primi abitanti e le leggende sul suo inizio.",
+    "exercises": [
+     "Secondo la tradizione Roma fu fondata in?",
+     "La tradizione colloca la fondazione di Roma in?",
+     "Le origini di Roma sono descritte?",
+     "I primi abitanti di Roma erano?",
+     "Roma nacque lungo il?"
+    ],
+    "test": [
+     "La tradizione dice che Roma nacque in?",
+     "In che anno la tradizione colloca la fondazione?",
+     "Le origini di Roma sono narrate?",
+     "I primi abitanti erano?",
+     "Roma si sviluppò lungo?"
+    ],
+    "steps": [
+     "Ricordiamo le origini.",
+     "Studiamo la fondazione.",
+     "Verifichiamo la tradizione."
+    ],
+    "answers": [
+     "753 a.C.",
+     "753 a.C.",
+     "le leggende",
+     "Latini e Sabini",
+     "il fiume Tevere"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l14": {
+   "it": {
+    "title": "La vita nelle prime Roma",
+    "theory": "Si studia la vita nelle prime Rome, le attività agricole e le molte popolazioni che vivevano nella città.",
+    "sample": "Le prime Rome erano un centro agricolo dove vivevano molte popolazioni.",
+    "worked": "Le prime Rome erano un centro agricolo dove vivevano Latini, Sabini, Etruschi e altri popoli. Si studia la vita quotidiana e le attività.",
+    "exercises": [
+     "Le prime Rome erano un centro?",
+     "Nella prima Roma vivevano?",
+     "L’attività principale era?",
+     "Le popolazioni della prima Roma erano?",
+     "La vita dei primi Romani era legata a?"
+    ],
+    "test": [
+     "Che tipo di insediamento era la prima Roma?",
+     "Quali popolazioni abitavano nella prima Roma?",
+     "Qual era l’attività economica principale?",
+     "Da quali gruppi era composta la popolazione?",
+     "A cosa era legata la vita quotidiana?"
+    ],
+    "steps": [
+     "Ricordiamo la vita romana.",
+     "Studiamo le attività.",
+     "Verifichiamo le popolazioni."
+    ],
+    "answers": [
+     "centro agricolo",
+     "molte popolazioni",
+     "l’agricoltura",
+     "Latini, Sabini, Etruschi",
+     "l’agricoltura"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l15": {
+   "it": {
+    "title": "I Re di Roma",
+    "theory": "Si studia il periodo dei Re di Roma, i sette re e il loro governo. Si conosce come si evolse il potere a Roma.",
+    "sample": "I Re di Roma furono sette e governarono la città prima della Repubblica.",
+    "worked": "I Re di Roma furono sette e governarono la città prima dell’istituzione della Repubblica. Si studia il periodo regio e il passaggio al potere.",
+    "exercises": [
+     "I Re di Roma erano?",
+     "I Re governavano Roma?",
+     "Il periodo dei Re precede?",
+     "I sette re governarono?",
+     "Il potere dei re fu poi?"
+    ],
+    "test": [
+     "Quanti furono i sovrani di Roma nel periodo regio?",
+     "I re avevano autorità sulla città di Roma?",
+     "Quale forma di governo seguì il periodo regio?",
+     "I sette re si succedettero nel tempo?",
+     "Quale novità pose fine al potere regio?"
+    ],
+    "steps": [
+     "Ricordiamo il numero e il ruolo dei Re di Roma.",
+     "Studiamo le caratteristiche del periodo regio.",
+     "Verifichiamo la sequenza dei re e del potere."
+    ],
+    "answers": [
+     "sette",
+     "prima della Repubblica",
+     "la Repubblica",
+     "la città",
+     "superato"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l16": {
+   "it": {
+    "title": "La Repubblica romana",
+    "theory": "Si studia la Repubblica romana, la fine del potere regio e il nuovo sistema di governo. Si conosce come nacque la Repubblica.",
+    "sample": "La Repubblica nacque quando il potere fu espresso dal popolo e dai magistrati.",
+    "worked": "La Repubblica nacque quando il potere fu espresso dal popolo e dai magistrati eletti. Si studia l’istituzione della Repubblica e il suo governo.",
+    "exercises": [
+     "La Repubblica nacque quando il potere fu?",
+     "Il potere nella Repubblica era espresso?",
+     "I magistrati erano eletti?",
+     "La Repubblica sostituì il governo?",
+     "Il popolo esprimeva il potere?"
+    ],
+    "test": [
+     "Come nacque la Repubblica romana?",
+     "Da chi era espresso il potere nella Repubblica?",
+     "Come venivano scelti i magistrati?",
+     "Quale forma di governo sostituì il regno?",
+     "Attraverso cosa il popolo partecipava al governo?"
+    ],
+    "steps": [
+     "Ricordiamo la Repubblica.",
+     "Studiamo il governo.",
+     "Verifichiamo le istituzioni."
+    ],
+    "answers": [
+     "il popolo e i magistrati",
+     "dal popolo",
+     "sì",
+     "potere regio",
+     "potere"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l17": {
+   "it": {
+    "title": "Espansione di Roma",
+    "theory": "Si studia l’espansione di Roma nel Mediterraneo, le conquiste e le vittorie romane. Si conosce come Roma divenne potente.",
+    "sample": "Roma si espanse nel Mediterraneo con conquiste militari e vittorie.",
+    "worked": "Roma si espanse nel Mediterraneo con conquiste militari e vittorie. Si studia come divenne una potenza e i territori conquistati.",
+    "exercises": [
+     "Roma si espanse con?",
+     "Le conquiste romane furono?",
+     "Roma divenne potente per?",
+     "I territori conquistati si univano?",
+     "L’espansione avvenne per?"
+    ],
+    "test": [
+     "Roma si espanse nel?",
+     "Le vittorie romane permisero?",
+     "Roma divenne potente grazie?",
+     "I territori si univano a?",
+     "L’espansione fu dovuta?"
+    ],
+    "steps": [
+     "Ricordiamo l’espansione.",
+     "Studiamo le conquiste.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "conquiste",
+     "militari",
+     "le vittorie",
+     "a Roma",
+     "militari"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l18": {
+   "it": {
+    "title": "I legami tra Roma e i popoli",
+    "theory": "Si studia i rapporti tra Roma e i popoli conquistati, l’integrazione e i conflitti. Si comprende come Roma governava i territori.",
+    "sample": "Roma integrava i popoli conquistati concedendo diritti e facendoli parte della civiltà romana.",
+    "worked": "Roma integrava i popoli conquistati concedendo diritti e facendoli parte della civiltà romana. Si studia i rapporti e i conflitti con i popoli.",
+    "exercises": [
+     "Roma integrava i popoli conquistati?",
+     "I popoli conquistati ottenevano diritti?",
+     "I conflitti nascevano da?",
+     "Roma governava i territori con?",
+     "L’integrazione permise a Roma?"
+    ],
+    "test": [
+     "Se Roma integrava i popoli sottomessi?",
+     "Quali benefici ottenevano i popoli vinti?",
+     "Da cosa nascevano i conflitti con i popoli?",
+     "Che strategie usava Roma per governare?",
+     "Che vantaggio Roma ottenne dall’integrazione?"
+    ],
+    "steps": [
+     "Ricordiamo i rapporti.",
+     "Studiamo l’integrazione.",
+     "Verifichiamo il governo."
+    ],
+    "answers": [
+     "sì",
+     "diritti",
+     "interessi",
+     "con conquista e integrazione",
+     "di essere potente"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l19": {
+   "it": {
+    "title": "La società romana",
+    "theory": "Si studia la società romana, gli strati sociali, i patrizi e i plebei. Si conosce la struttura della società romana.",
+    "sample": "La società romana era divisa in patrizi e plebei.",
+    "worked": "La società romana era divisa in patrizi, nobili, e plebei, i cittadini comuni. Si studia la struttura sociale e le differenze.",
+    "exercises": [
+     "La società romana era divisa in?",
+     "I patrizi erano?",
+     "I plebei erano?",
+     "La società romana presentava?",
+     "I cittadini erano organizzati?"
+    ],
+    "test": [
+     "In quali gruppi era divisa la società romana?",
+     "Quali erano i patrizi in Roma?",
+     "Quali erano i plebei nella società romana?",
+     "Che caratteristiche aveva la società romana?",
+     "A cosa appartenevano i cittadini romani?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli strati.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "patrizi e plebei",
+     "i nobili",
+     "i cittadini comuni",
+     "strati sociali",
+     "alla società"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l20": {
+   "it": {
+    "title": "La cultura romana",
+    "theory": "Si studia la cultura romana, la lingua, la letteratura, l’arte e l’architettura. Si conosce l’eredità culturale di Roma.",
+    "sample": "I Romani ebbero una cultura ricca in lingua, scrittura, arte e architettura.",
+    "worked": "I Romani ebbero una cultura ricca in lingua, scrittura, arte e architettura. Si studia l’eredità culturale romana e le sue opere.",
+    "exercises": [
+     "I Romani ebbero una cultura?",
+     "La lingua romana era?",
+     "I Romani producesero opere di?",
+     "La cultura romana lascia un?",
+     "I Romani costruivano?"
+    ],
+    "test": [
+     "Che tipo di cultura ebbero i Romani?",
+     "Qual era la lingua parlata a Roma?",
+     "In quali forme si espresse la cultura romana?",
+     "Che lascio la cultura romana al mondo?",
+     "Quali opere costruivano i Romani?"
+    ],
+    "steps": [
+     "Ricordiamo i pilastri della cultura romana.",
+     "Studiamo la produzione artistica romana.",
+     "Verifichiamo l’eredità culturale lasciata."
+    ],
+    "answers": [
+     "ricca",
+     "latino",
+     "arte e architettura",
+     "patrimonio",
+     "edifici e opere"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l21": {
+   "it": {
+    "title": "La religione romana",
+    "theory": "Si studia la religione romana, gli dei, i culti e le feste. Si conosce il culto degli dei e il rapporto con le altre religioni.",
+    "sample": "I Romani adoravano molti dei e celebravano feste per loro.",
+    "worked": "I Romani adoravano molti dei e celebravano feste in loro onore. Si studia il culto degli dei, i templi e le pratique religiose.",
+    "exercises": [
+     "I Romani adoravano?",
+     "I Romani celebravano?",
+     "I templi erano dedicati?",
+     "La religione romana aveva?",
+     "Le feste romane erano?"
+    ],
+    "test": [
+     "Quali divinità adoravano i Romani?",
+     "Quando celebravano i Romani le feste?",
+     "A quali divinità erano dedicati i templi?",
+     "Quante divinità aveva la religione romana?",
+     "A cosa servivano le feste romane?"
+    ],
+    "steps": [
+     "Ricordiamo i tratti della religione romana.",
+     "Studiamo il culto degli dei romani.",
+     "Verifichiamo le pratiche e le feste religiose."
+    ],
+    "answers": [
+     "molti dei",
+     "feste",
+     "agli dei",
+     "molti dei",
+     "in onore degli dei"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l22": {
+   "it": {
+    "title": "La vita quotidiana a Roma",
+    "theory": "Si studia la vita quotidiana a Roma, le abitazioni, il cibo, il lavoro e i passatempi. Si conosce come vivevano i Romani.",
+    "sample": "La vita quotidiana a Roma riguardava case, cibo, lavoro e passatempi.",
+    "worked": "La vita quotidiana a Roma riguardava case, cibo, lavoro e passatempi. Si studia come vivevano i Romani nella città e nel territorio.",
+    "exercises": [
+     "La vita quotidiana riguardava?",
+     "Le case romane erano?",
+     "Il cibo romano includeva?",
+     "Il lavoro era?",
+     "I passatempi erano?"
+    ],
+    "test": [
+     "Quali aspetti riguardava la vita quotidiana?",
+     "Come erano strutturate le case romane?",
+     "Quali alimenti includeva la dieta romana?",
+     "Quali erano le principali occupazioni?",
+     "Quali passatempi hadvano i Romani?"
+    ],
+    "steps": [
+     "Ricordiamo i principali aspetti della vita quotidiana.",
+     "Studiamo le abitazioni e il lavoro dei Romani.",
+     "Verifichiamo i passatempi e la vita di tutti i giorni."
+    ],
+    "answers": [
+     "case, cibo, lavoro",
+     "di diversa grandezza",
+     "cereali e carne",
+     "diverso",
+     "vari"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l23": {
+   "it": {
+    "title": "Le opere pubbliche",
+    "theory": "Si studia le opere pubbliche romane, acquedotti, strade, ponti e teatri. Si conosce come Roma costruiva infrastrutture.",
+    "sample": "I Romani costruivano acquedotti, strade, ponti e teatri come opere pubbliche.",
+    "worked": "I Romani costruivano acquedotti, strade, ponti e teatri come opere pubbliche. Si studia le infrastrutture e la loro utilità.",
+    "exercises": [
+     "Quali opere pubbliche edificavano i Romani?",
+     "Gli acquedotti trasportavano qual cosa?",
+     "Le strade romane connettevano quali luoghi?",
+     "I ponti erano strutture per?",
+     "I teatri erano luoghi per?"
+    ],
+    "test": [
+     "Quali strutture pubbliche edificavano i Romani?",
+     "Che fluido portavano gli acquedotti romani?",
+     "Quali centri connettevano le strade romane?",
+     "A cosa servivano i ponti costruiti dai Romani?",
+     "Quale uso avevano i teatri nella vita romana?"
+    ],
+    "steps": [
+     "Ricordiamo le opere.",
+     "Studiamo le infrastrutture.",
+     "Verifichiamo l’utilità."
+    ],
+    "answers": [
+     "acquedotti, strade, ponti",
+     "acqua",
+     "le città",
+     "opere d’ingegneria",
+     "luoghi di spettacolo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l24": {
+   "it": {
+    "title": "L’eredità di Roma",
+    "theory": "Si studia l’eredità di Roma, l’influenza su lingua, diritto, amministrazione e cultura. Si conosce cosa lasciò Roma al mondo.",
+    "sample": "Roma lasciò un’eredità in lingua, diritto, amministrazione e cultura.",
+    "worked": "Roma lasciò un’eredità in lingua, diritto, amministrazione e cultura. Si studia l’influenza romana che dura nel tempo.",
+    "exercises": [
+     "Roma lasciò un’eredità in?",
+     "La lingua latina è alla base?",
+     "Il diritto romano è?",
+     "L’amministrazione romana?",
+     "L’eredità romana dura?"
+    ],
+    "test": [
+     "In quali ambiti Roma lasciò un’eredità?",
+     "Di quali lingue è alla base il latino?",
+     "Che cosa è il diritto romano?",
+     "Che modello lasciò l’amministrazione romana?",
+     "Se l’eredità romana dura nel tempo?"
+    ],
+    "steps": [
+     "Ricordiamo l’eredità.",
+     "Studiamo l’influenza.",
+     "Verifichiamo la durata."
+    ],
+    "answers": [
+     "lingua, diritto, amministrazione",
+     "di molte lingue",
+     "un sistema",
+     "un modello",
+     "nel tempo"
+    ]
+   }
+  }
+ }
+}

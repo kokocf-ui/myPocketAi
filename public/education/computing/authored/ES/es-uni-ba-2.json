@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "72cb2e7431c7a8dcf9a3ee959bff324dd0cf0ea84ad24a90e6d1609565d4ebf0",
+ "source": "https://www.uned.es/",
+ "sourceTitle": "Plan de estudios del grado universitario (España)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Informática · Grado, año 2",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Ejercicios originales construidos sobre el plan de estudios del grado universitario; no sustituyen clases, ejercicios ni exámenes.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "Arquitectura y sistemas",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l01",
+    "eu-year-es-advanced-uni-ba-2-l02",
+    "eu-year-es-advanced-uni-ba-2-l03",
+    "eu-year-es-advanced-uni-ba-2-l04",
+    "eu-year-es-advanced-uni-ba-2-l05",
+    "eu-year-es-advanced-uni-ba-2-l06",
+    "eu-year-es-advanced-uni-ba-2-l07",
+    "eu-year-es-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "Algoritmos y estructuras de datos",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l09",
+    "eu-year-es-advanced-uni-ba-2-l10",
+    "eu-year-es-advanced-uni-ba-2-l11",
+    "eu-year-es-advanced-uni-ba-2-l12",
+    "eu-year-es-advanced-uni-ba-2-l13",
+    "eu-year-es-advanced-uni-ba-2-l14",
+    "eu-year-es-advanced-uni-ba-2-l15",
+    "eu-year-es-advanced-uni-ba-2-l16"
+   ]
+  },
+  {
+   "title": "Bases de datos y redes",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l17",
+    "eu-year-es-advanced-uni-ba-2-l18",
+    "eu-year-es-advanced-uni-ba-2-l19",
+    "eu-year-es-advanced-uni-ba-2-l20",
+    "eu-year-es-advanced-uni-ba-2-l21",
+    "eu-year-es-advanced-uni-ba-2-l22",
+    "eu-year-es-advanced-uni-ba-2-l23",
+    "eu-year-es-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-advanced-uni-ba-2-l01": {
+   "es": {
+    "title": "La arquitectura del ordenador",
+    "theory": "La disciplina de la Informática estudia la arquitectura del ordenador con un enfoque riguroso y práctico. En esta lección se trata el concepto de la arquitectura del ordenador, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la arquitectura del ordenador en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la arquitectura del ordenador en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La arquitectura del ordenador y su papel en la disciplina. (La arquitectura del ordenador)",
+     "Cuáles son las características principales de La arquitectura del ordenador que se deben recordar? (La arquitectura del ordenador)",
+     "Cita un ejemplo concreto de La arquitectura del ordenador en el estudio de la disciplina. (La arquitectura del ordenador)",
+     "Por qué La arquitectura del ordenador es importante? Responde en una frase clara. (La arquitectura del ordenador)",
+     "Indica con qué palabras clave se puede describir La arquitectura del ordenador y su concepto. (La arquitectura del ordenador)"
+    ],
+    "test": [
+     "Qué se entiende por La arquitectura del ordenador en el lenguaje de la disciplina? (La arquitectura del ordenador)",
+     "Qué frase define correctamente La arquitectura del ordenador entre las siguientes? (La arquitectura del ordenador)",
+     "Cómo se aplica La arquitectura del ordenador en un ejemplo concreto de estudio? (La arquitectura del ordenador)",
+     "Qué paso es esencial cuando se trabaja con La arquitectura del ordenador? (La arquitectura del ordenador)",
+     "Cuéntalo en dos frases el motivo por el que La arquitectura del ordenador tiene un papel central. (La arquitectura del ordenador)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La arquitectura del ordenador e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La arquitectura del ordenador al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La arquitectura del ordenador.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La arquitectura del ordenador y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La arquitectura del ordenador",
+     "propiedad de La arquitectura del ordenador",
+     "ejemplo de La arquitectura del ordenador",
+     "importancia de La arquitectura del ordenador",
+     "verificación de La arquitectura del ordenador"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l02": {
+   "es": {
+    "title": "La memoria y la cache",
+    "theory": "La disciplina de la Informática estudia la memoria y la cache con un enfoque riguroso y práctico. En esta lección se trata el concepto de la memoria y la cache, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la memoria y la cache en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la memoria y la cache en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La memoria y la cache y su papel en la disciplina. (La memoria y la cache)",
+     "Cuáles son las características principales de La memoria y la cache que se deben recordar? (La memoria y la cache)",
+     "Cita un ejemplo concreto de La memoria y la cache en el estudio de la disciplina. (La memoria y la cache)",
+     "Por qué La memoria y la cache es importante? Responde en una frase clara. (La memoria y la cache)",
+     "Indica con qué palabras clave se puede describir La memoria y la cache y su concepto. (La memoria y la cache)"
+    ],
+    "test": [
+     "Qué se entiende por La memoria y la cache en el lenguaje de la disciplina? (La memoria y la cache)",
+     "Qué frase define correctamente La memoria y la cache entre las siguientes? (La memoria y la cache)",
+     "Cómo se aplica La memoria y la cache en un ejemplo concreto de estudio? (La memoria y la cache)",
+     "Qué paso es esencial cuando se trabaja con La memoria y la cache? (La memoria y la cache)",
+     "Cuéntalo en dos frases el motivo por el que La memoria y la cache tiene un papel central. (La memoria y la cache)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La memoria y la cache e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La memoria y la cache al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La memoria y la cache.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La memoria y la cache y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La memoria y la cache",
+     "propiedad de La memoria y la cache",
+     "ejemplo de La memoria y la cache",
+     "importancia de La memoria y la cache",
+     "verificación de La memoria y la cache"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l03": {
+   "es": {
+    "title": "El sistema operativo",
+    "theory": "La disciplina de la Informática estudia el sistema operativo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema operativo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema operativo en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema operativo en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema operativo y su papel en la disciplina. (El sistema operativo)",
+     "Cuáles son las características principales de El sistema operativo que se deben recordar? (El sistema operativo)",
+     "Cita un ejemplo concreto de El sistema operativo en el estudio de la disciplina. (El sistema operativo)",
+     "Por qué El sistema operativo es importante? Responde en una frase clara. (El sistema operativo)",
+     "Indica con qué palabras clave se puede describir El sistema operativo y su concepto. (El sistema operativo)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema operativo en el lenguaje de la disciplina? (El sistema operativo)",
+     "Qué frase define correctamente El sistema operativo entre las siguientes? (El sistema operativo)",
+     "Cómo se aplica El sistema operativo en un ejemplo concreto de estudio? (El sistema operativo)",
+     "Qué paso es esencial cuando se trabaja con El sistema operativo? (El sistema operativo)",
+     "Cuéntalo en dos frases el motivo por el que El sistema operativo tiene un papel central. (El sistema operativo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema operativo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema operativo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema operativo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema operativo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema operativo",
+     "propiedad de El sistema operativo",
+     "ejemplo de El sistema operativo",
+     "importancia de El sistema operativo",
+     "verificación de El sistema operativo"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l04": {
+   "es": {
+    "title": "La gestión de procesos",
+    "theory": "La disciplina de la Informática estudia la gestión de procesos con un enfoque riguroso y práctico. En esta lección se trata el concepto de la gestión de procesos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la gestión de procesos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la gestión de procesos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La gestión de procesos y su papel en la disciplina. (La gestión de procesos)",
+     "Cuáles son las características principales de La gestión de procesos que se deben recordar? (La gestión de procesos)",
+     "Cita un ejemplo concreto de La gestión de procesos en el estudio de la disciplina. (La gestión de procesos)",
+     "Por qué La gestión de procesos es importante? Responde en una frase clara. (La gestión de procesos)",
+     "Indica con qué palabras clave se puede describir La gestión de procesos y su concepto. (La gestión de procesos)"
+    ],
+    "test": [
+     "Qué se entiende por La gestión de procesos en el lenguaje de la disciplina? (La gestión de procesos)",
+     "Qué frase define correctamente La gestión de procesos entre las siguientes? (La gestión de procesos)",
+     "Cómo se aplica La gestión de procesos en un ejemplo concreto de estudio? (La gestión de procesos)",
+     "Qué paso es esencial cuando se trabaja con La gestión de procesos? (La gestión de procesos)",
+     "Cuéntalo en dos frases el motivo por el que La gestión de procesos tiene un papel central. (La gestión de procesos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La gestión de procesos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La gestión de procesos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La gestión de procesos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La gestión de procesos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La gestión de procesos",
+     "propiedad de La gestión de procesos",
+     "ejemplo de La gestión de procesos",
+     "importancia de La gestión de procesos",
+     "verificación de La gestión de procesos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l05": {
+   "es": {
+    "title": "Los hilos y la concurrencia",
+    "theory": "La disciplina de la Informática estudia los hilos y la concurrencia con un enfoque riguroso y práctico. En esta lección se trata el concepto de los hilos y la concurrencia, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los hilos y la concurrencia en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los hilos y la concurrencia en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los hilos y la concurrencia y su papel en la disciplina. (Los hilos y la concurrencia)",
+     "Cuáles son las características principales de Los hilos y la concurrencia que se deben recordar? (Los hilos y la concurrencia)",
+     "Cita un ejemplo concreto de Los hilos y la concurrencia en el estudio de la disciplina. (Los hilos y la concurrencia)",
+     "Por qué Los hilos y la concurrencia es importante? Responde en una frase clara. (Los hilos y la concurrencia)",
+     "Indica con qué palabras clave se puede describir Los hilos y la concurrencia y su concepto. (Los hilos y la concurrencia)"
+    ],
+    "test": [
+     "Qué se entiende por Los hilos y la concurrencia en el lenguaje de la disciplina? (Los hilos y la concurrencia)",
+     "Qué frase define correctamente Los hilos y la concurrencia entre las siguientes? (Los hilos y la concurrencia)",
+     "Cómo se aplica Los hilos y la concurrencia en un ejemplo concreto de estudio? (Los hilos y la concurrencia)",
+     "Qué paso es esencial cuando se trabaja con Los hilos y la concurrencia? (Los hilos y la concurrencia)",
+     "Cuéntalo en dos frases el motivo por el que Los hilos y la concurrencia tiene un papel central. (Los hilos y la concurrencia)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los hilos y la concurrencia e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los hilos y la concurrencia al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los hilos y la concurrencia.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los hilos y la concurrencia y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los hilos y la concurrencia",
+     "propiedad de Los hilos y la concurrencia",
+     "ejemplo de Los hilos y la concurrencia",
+     "importancia de Los hilos y la concurrencia",
+     "verificación de Los hilos y la concurrencia"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l06": {
+   "es": {
+    "title": "Los sistemas de archivos",
+    "theory": "La disciplina de la Informática estudia los sistemas de archivos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los sistemas de archivos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los sistemas de archivos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los sistemas de archivos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los sistemas de archivos y su papel en la disciplina. (Los sistemas de archivos)",
+     "Cuáles son las características principales de Los sistemas de archivos que se deben recordar? (Los sistemas de archivos)",
+     "Cita un ejemplo concreto de Los sistemas de archivos en el estudio de la disciplina. (Los sistemas de archivos)",
+     "Por qué Los sistemas de archivos es importante? Responde en una frase clara. (Los sistemas de archivos)",
+     "Indica con qué palabras clave se puede describir Los sistemas de archivos y su concepto. (Los sistemas de archivos)"
+    ],
+    "test": [
+     "Qué se entiende por Los sistemas de archivos en el lenguaje de la disciplina? (Los sistemas de archivos)",
+     "Qué frase define correctamente Los sistemas de archivos entre las siguientes? (Los sistemas de archivos)",
+     "Cómo se aplica Los sistemas de archivos en un ejemplo concreto de estudio? (Los sistemas de archivos)",
+     "Qué paso es esencial cuando se trabaja con Los sistemas de archivos? (Los sistemas de archivos)",
+     "Cuéntalo en dos frases el motivo por el que Los sistemas de archivos tiene un papel central. (Los sistemas de archivos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los sistemas de archivos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los sistemas de archivos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los sistemas de archivos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los sistemas de archivos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los sistemas de archivos",
+     "propiedad de Los sistemas de archivos",
+     "ejemplo de Los sistemas de archivos",
+     "importancia de Los sistemas de archivos",
+     "verificación de Los sistemas de archivos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l07": {
+   "es": {
+    "title": "Las bibliotecas y las API",
+    "theory": "La disciplina de la Informática estudia las bibliotecas y las api con un enfoque riguroso y práctico. En esta lección se trata el concepto de las bibliotecas y las api, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las bibliotecas y las api en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las bibliotecas y las api en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las bibliotecas y las API y su papel en la disciplina. (Las bibliotecas y las API)",
+     "Cuáles son las características principales de Las bibliotecas y las API que se deben recordar? (Las bibliotecas y las API)",
+     "Cita un ejemplo concreto de Las bibliotecas y las API en el estudio de la disciplina. (Las bibliotecas y las API)",
+     "Por qué Las bibliotecas y las API es importante? Responde en una frase clara. (Las bibliotecas y las API)",
+     "Indica con qué palabras clave se puede describir Las bibliotecas y las API y su concepto. (Las bibliotecas y las API)"
+    ],
+    "test": [
+     "Qué se entiende por Las bibliotecas y las API en el lenguaje de la disciplina? (Las bibliotecas y las API)",
+     "Qué frase define correctamente Las bibliotecas y las API entre las siguientes? (Las bibliotecas y las API)",
+     "Cómo se aplica Las bibliotecas y las API en un ejemplo concreto de estudio? (Las bibliotecas y las API)",
+     "Qué paso es esencial cuando se trabaja con Las bibliotecas y las API? (Las bibliotecas y las API)",
+     "Cuéntalo en dos frases el motivo por el que Las bibliotecas y las API tiene un papel central. (Las bibliotecas y las API)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las bibliotecas y las API e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las bibliotecas y las API al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las bibliotecas y las API.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las bibliotecas y las API y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las bibliotecas y las API",
+     "propiedad de Las bibliotecas y las API",
+     "ejemplo de Las bibliotecas y las API",
+     "importancia de Las bibliotecas y las API",
+     "verificación de Las bibliotecas y las API"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l08": {
+   "es": {
+    "title": "La virtualización",
+    "theory": "La disciplina de la Informática estudia la virtualización con un enfoque riguroso y práctico. En esta lección se trata el concepto de la virtualización, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la virtualización en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la virtualización en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La virtualización y su papel en la disciplina. (La virtualización)",
+     "Cuáles son las características principales de La virtualización que se deben recordar? (La virtualización)",
+     "Cita un ejemplo concreto de La virtualización en el estudio de la disciplina. (La virtualización)",
+     "Por qué La virtualización es importante? Responde en una frase clara. (La virtualización)",
+     "Indica con qué palabras clave se puede describir La virtualización y su concepto. (La virtualización)"
+    ],
+    "test": [
+     "Qué se entiende por La virtualización en el lenguaje de la disciplina? (La virtualización)",
+     "Qué frase define correctamente La virtualización entre las siguientes? (La virtualización)",
+     "Cómo se aplica La virtualización en un ejemplo concreto de estudio? (La virtualización)",
+     "Qué paso es esencial cuando se trabaja con La virtualización? (La virtualización)",
+     "Cuéntalo en dos frases el motivo por el que La virtualización tiene un papel central. (La virtualización)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La virtualización e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La virtualización al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La virtualización.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La virtualización y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La virtualización",
+     "propiedad de La virtualización",
+     "ejemplo de La virtualización",
+     "importancia de La virtualización",
+     "verificación de La virtualización"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l09": {
+   "es": {
+    "title": "Las estructuras de datos",
+    "theory": "La disciplina de la Informática estudia las estructuras de datos con un enfoque riguroso y práctico. En esta lección se trata el concepto de las estructuras de datos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las estructuras de datos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las estructuras de datos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las estructuras de datos y su papel en la disciplina. (Las estructuras de datos)",
+     "Cuáles son las características principales de Las estructuras de datos que se deben recordar? (Las estructuras de datos)",
+     "Cita un ejemplo concreto de Las estructuras de datos en el estudio de la disciplina. (Las estructuras de datos)",
+     "Por qué Las estructuras de datos es importante? Responde en una frase clara. (Las estructuras de datos)",
+     "Indica con qué palabras clave se puede describir Las estructuras de datos y su concepto. (Las estructuras de datos)"
+    ],
+    "test": [
+     "Qué se entiende por Las estructuras de datos en el lenguaje de la disciplina? (Las estructuras de datos)",
+     "Qué frase define correctamente Las estructuras de datos entre las siguientes? (Las estructuras de datos)",
+     "Cómo se aplica Las estructuras de datos en un ejemplo concreto de estudio? (Las estructuras de datos)",
+     "Qué paso es esencial cuando se trabaja con Las estructuras de datos? (Las estructuras de datos)",
+     "Cuéntalo en dos frases el motivo por el que Las estructuras de datos tiene un papel central. (Las estructuras de datos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las estructuras de datos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las estructuras de datos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las estructuras de datos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las estructuras de datos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las estructuras de datos",
+     "propiedad de Las estructuras de datos",
+     "ejemplo de Las estructuras de datos",
+     "importancia de Las estructuras de datos",
+     "verificación de Las estructuras de datos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l10": {
+   "es": {
+    "title": "Las listas y las pilas",
+    "theory": "La disciplina de la Informática estudia las listas y las pilas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las listas y las pilas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las listas y las pilas en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las listas y las pilas en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las listas y las pilas y su papel en la disciplina. (Las listas y las pilas)",
+     "Cuáles son las características principales de Las listas y las pilas que se deben recordar? (Las listas y las pilas)",
+     "Cita un ejemplo concreto de Las listas y las pilas en el estudio de la disciplina. (Las listas y las pilas)",
+     "Por qué Las listas y las pilas es importante? Responde en una frase clara. (Las listas y las pilas)",
+     "Indica con qué palabras clave se puede describir Las listas y las pilas y su concepto. (Las listas y las pilas)"
+    ],
+    "test": [
+     "Qué se entiende por Las listas y las pilas en el lenguaje de la disciplina? (Las listas y las pilas)",
+     "Qué frase define correctamente Las listas y las pilas entre las siguientes? (Las listas y las pilas)",
+     "Cómo se aplica Las listas y las pilas en un ejemplo concreto de estudio? (Las listas y las pilas)",
+     "Qué paso es esencial cuando se trabaja con Las listas y las pilas? (Las listas y las pilas)",
+     "Cuéntalo en dos frases el motivo por el que Las listas y las pilas tiene un papel central. (Las listas y las pilas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las listas y las pilas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las listas y las pilas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las listas y las pilas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las listas y las pilas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las listas y las pilas",
+     "propiedad de Las listas y las pilas",
+     "ejemplo de Las listas y las pilas",
+     "importancia de Las listas y las pilas",
+     "verificación de Las listas y las pilas"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l11": {
+   "es": {
+    "title": "Las colas y los árboles",
+    "theory": "La disciplina de la Informática estudia las colas y los árboles con un enfoque riguroso y práctico. En esta lección se trata el concepto de las colas y los árboles, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las colas y los árboles en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las colas y los árboles en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las colas y los árboles y su papel en la disciplina. (Las colas y los árboles)",
+     "Cuáles son las características principales de Las colas y los árboles que se deben recordar? (Las colas y los árboles)",
+     "Cita un ejemplo concreto de Las colas y los árboles en el estudio de la disciplina. (Las colas y los árboles)",
+     "Por qué Las colas y los árboles es importante? Responde en una frase clara. (Las colas y los árboles)",
+     "Indica con qué palabras clave se puede describir Las colas y los árboles y su concepto. (Las colas y los árboles)"
+    ],
+    "test": [
+     "Qué se entiende por Las colas y los árboles en el lenguaje de la disciplina? (Las colas y los árboles)",
+     "Qué frase define correctamente Las colas y los árboles entre las siguientes? (Las colas y los árboles)",
+     "Cómo se aplica Las colas y los árboles en un ejemplo concreto de estudio? (Las colas y los árboles)",
+     "Qué paso es esencial cuando se trabaja con Las colas y los árboles? (Las colas y los árboles)",
+     "Cuéntalo en dos frases el motivo por el que Las colas y los árboles tiene un papel central. (Las colas y los árboles)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las colas y los árboles e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las colas y los árboles al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las colas y los árboles.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las colas y los árboles y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las colas y los árboles",
+     "propiedad de Las colas y los árboles",
+     "ejemplo de Las colas y los árboles",
+     "importancia de Las colas y los árboles",
+     "verificación de Las colas y los árboles"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l12": {
+   "es": {
+    "title": "Los gráficos y sus algoritmos",
+    "theory": "La disciplina de la Informática estudia los gráficos y sus algoritmos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los gráficos y sus algoritmos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los gráficos y sus algoritmos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los gráficos y sus algoritmos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los gráficos y sus algoritmos y su papel en la disciplina. (Los gráficos y sus algoritmos)",
+     "Cuáles son las características principales de Los gráficos y sus algoritmos que se deben recordar? (Los gráficos y sus algoritmos)",
+     "Cita un ejemplo concreto de Los gráficos y sus algoritmos en el estudio de la disciplina. (Los gráficos y sus algoritmos)",
+     "Por qué Los gráficos y sus algoritmos es importante? Responde en una frase clara. (Los gráficos y sus algoritmos)",
+     "Indica con qué palabras clave se puede describir Los gráficos y sus algoritmos y su concepto. (Los gráficos y sus algoritmos)"
+    ],
+    "test": [
+     "Qué se entiende por Los gráficos y sus algoritmos en el lenguaje de la disciplina? (Los gráficos y sus algoritmos)",
+     "Qué frase define correctamente Los gráficos y sus algoritmos entre las siguientes? (Los gráficos y sus algoritmos)",
+     "Cómo se aplica Los gráficos y sus algoritmos en un ejemplo concreto de estudio? (Los gráficos y sus algoritmos)",
+     "Qué paso es esencial cuando se trabaja con Los gráficos y sus algoritmos? (Los gráficos y sus algoritmos)",
+     "Cuéntalo en dos frases el motivo por el que Los gráficos y sus algoritmos tiene un papel central. (Los gráficos y sus algoritmos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los gráficos y sus algoritmos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los gráficos y sus algoritmos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los gráficos y sus algoritmos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los gráficos y sus algoritmos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los gráficos y sus algoritmos",
+     "propiedad de Los gráficos y sus algoritmos",
+     "ejemplo de Los gráficos y sus algoritmos",
+     "importancia de Los gráficos y sus algoritmos",
+     "verificación de Los gráficos y sus algoritmos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l13": {
+   "es": {
+    "title": "La búsqueda y el ordenamiento",
+    "theory": "La disciplina de la Informática estudia la búsqueda y el ordenamiento con un enfoque riguroso y práctico. En esta lección se trata el concepto de la búsqueda y el ordenamiento, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la búsqueda y el ordenamiento en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la búsqueda y el ordenamiento en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La búsqueda y el ordenamiento y su papel en la disciplina. (La búsqueda y el ordenamiento)",
+     "Cuáles son las características principales de La búsqueda y el ordenamiento que se deben recordar? (La búsqueda y el ordenamiento)",
+     "Cita un ejemplo concreto de La búsqueda y el ordenamiento en el estudio de la disciplina. (La búsqueda y el ordenamiento)",
+     "Por qué La búsqueda y el ordenamiento es importante? Responde en una frase clara. (La búsqueda y el ordenamiento)",
+     "Indica con qué palabras clave se puede describir La búsqueda y el ordenamiento y su concepto. (La búsqueda y el ordenamiento)"
+    ],
+    "test": [
+     "Qué se entiende por La búsqueda y el ordenamiento en el lenguaje de la disciplina? (La búsqueda y el ordenamiento)",
+     "Qué frase define correctamente La búsqueda y el ordenamiento entre las siguientes? (La búsqueda y el ordenamiento)",
+     "Cómo se aplica La búsqueda y el ordenamiento en un ejemplo concreto de estudio? (La búsqueda y el ordenamiento)",
+     "Qué paso es esencial cuando se trabaja con La búsqueda y el ordenamiento? (La búsqueda y el ordenamiento)",
+     "Cuéntalo en dos frases el motivo por el que La búsqueda y el ordenamiento tiene un papel central. (La búsqueda y el ordenamiento)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La búsqueda y el ordenamiento e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La búsqueda y el ordenamiento al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La búsqueda y el ordenamiento.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La búsqueda y el ordenamiento y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La búsqueda y el ordenamiento",
+     "propiedad de La búsqueda y el ordenamiento",
+     "ejemplo de La búsqueda y el ordenamiento",
+     "importancia de La búsqueda y el ordenamiento",
+     "verificación de La búsqueda y el ordenamiento"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l14": {
+   "es": {
+    "title": "Las funciones recursivas",
+    "theory": "La disciplina de la Informática estudia las funciones recursivas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las funciones recursivas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las funciones recursivas en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las funciones recursivas en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las funciones recursivas y su papel en la disciplina. (Las funciones recursivas)",
+     "Cuáles son las características principales de Las funciones recursivas que se deben recordar? (Las funciones recursivas)",
+     "Cita un ejemplo concreto de Las funciones recursivas en el estudio de la disciplina. (Las funciones recursivas)",
+     "Por qué Las funciones recursivas es importante? Responde en una frase clara. (Las funciones recursivas)",
+     "Indica con qué palabras clave se puede describir Las funciones recursivas y su concepto. (Las funciones recursivas)"
+    ],
+    "test": [
+     "Qué se entiende por Las funciones recursivas en el lenguaje de la disciplina? (Las funciones recursivas)",
+     "Qué frase define correctamente Las funciones recursivas entre las siguientes? (Las funciones recursivas)",
+     "Cómo se aplica Las funciones recursivas en un ejemplo concreto de estudio? (Las funciones recursivas)",
+     "Qué paso es esencial cuando se trabaja con Las funciones recursivas? (Las funciones recursivas)",
+     "Cuéntalo en dos frases el motivo por el que Las funciones recursivas tiene un papel central. (Las funciones recursivas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las funciones recursivas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las funciones recursivas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las funciones recursivas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las funciones recursivas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las funciones recursivas",
+     "propiedad de Las funciones recursivas",
+     "ejemplo de Las funciones recursivas",
+     "importancia de Las funciones recursivas",
+     "verificación de Las funciones recursivas"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l15": {
+   "es": {
+    "title": "La complejidad de los algoritmos",
+    "theory": "La disciplina de la Informática estudia la complejidad de los algoritmos con un enfoque riguroso y práctico. En esta lección se trata el concepto de la complejidad de los algoritmos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la complejidad de los algoritmos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la complejidad de los algoritmos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La complejidad de los algoritmos y su papel en la disciplina. (La complejidad de los algoritmos)",
+     "Cuáles son las características principales de La complejidad de los algoritmos que se deben recordar? (La complejidad de los algoritmos)",
+     "Cita un ejemplo concreto de La complejidad de los algoritmos en el estudio de la disciplina. (La complejidad de los algoritmos)",
+     "Por qué La complejidad de los algoritmos es importante? Responde en una frase clara. (La complejidad de los algoritmos)",
+     "Indica con qué palabras clave se puede describir La complejidad de los algoritmos y su concepto. (La complejidad de los algoritmos)"
+    ],
+    "test": [
+     "Qué se entiende por La complejidad de los algoritmos en el lenguaje de la disciplina? (La complejidad de los algoritmos)",
+     "Qué frase define correctamente La complejidad de los algoritmos entre las siguientes? (La complejidad de los algoritmos)",
+     "Cómo se aplica La complejidad de los algoritmos en un ejemplo concreto de estudio? (La complejidad de los algoritmos)",
+     "Qué paso es esencial cuando se trabaja con La complejidad de los algoritmos? (La complejidad de los algoritmos)",
+     "Cuéntalo en dos frases el motivo por el que La complejidad de los algoritmos tiene un papel central. (La complejidad de los algoritmos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La complejidad de los algoritmos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La complejidad de los algoritmos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La complejidad de los algoritmos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La complejidad de los algoritmos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La complejidad de los algoritmos",
+     "propiedad de La complejidad de los algoritmos",
+     "ejemplo de La complejidad de los algoritmos",
+     "importancia de La complejidad de los algoritmos",
+     "verificación de La complejidad de los algoritmos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l16": {
+   "es": {
+    "title": "El diseño de algoritmos",
+    "theory": "La disciplina de la Informática estudia el diseño de algoritmos con un enfoque riguroso y práctico. En esta lección se trata el concepto de el diseño de algoritmos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el diseño de algoritmos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el diseño de algoritmos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El diseño de algoritmos y su papel en la disciplina. (El diseño de algoritmos)",
+     "Cuáles son las características principales de El diseño de algoritmos que se deben recordar? (El diseño de algoritmos)",
+     "Cita un ejemplo concreto de El diseño de algoritmos en el estudio de la disciplina. (El diseño de algoritmos)",
+     "Por qué El diseño de algoritmos es importante? Responde en una frase clara. (El diseño de algoritmos)",
+     "Indica con qué palabras clave se puede describir El diseño de algoritmos y su concepto. (El diseño de algoritmos)"
+    ],
+    "test": [
+     "Qué se entiende por El diseño de algoritmos en el lenguaje de la disciplina? (El diseño de algoritmos)",
+     "Qué frase define correctamente El diseño de algoritmos entre las siguientes? (El diseño de algoritmos)",
+     "Cómo se aplica El diseño de algoritmos en un ejemplo concreto de estudio? (El diseño de algoritmos)",
+     "Qué paso es esencial cuando se trabaja con El diseño de algoritmos? (El diseño de algoritmos)",
+     "Cuéntalo en dos frases el motivo por el que El diseño de algoritmos tiene un papel central. (El diseño de algoritmos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El diseño de algoritmos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El diseño de algoritmos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El diseño de algoritmos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El diseño de algoritmos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El diseño de algoritmos",
+     "propiedad de El diseño de algoritmos",
+     "ejemplo de El diseño de algoritmos",
+     "importancia de El diseño de algoritmos",
+     "verificación de El diseño de algoritmos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l17": {
+   "es": {
+    "title": "Las bases de datos",
+    "theory": "La disciplina de la Informática estudia las bases de datos con un enfoque riguroso y práctico. En esta lección se trata el concepto de las bases de datos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las bases de datos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las bases de datos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las bases de datos y su papel en la disciplina. (Las bases de datos)",
+     "Cuáles son las características principales de Las bases de datos que se deben recordar? (Las bases de datos)",
+     "Cita un ejemplo concreto de Las bases de datos en el estudio de la disciplina. (Las bases de datos)",
+     "Por qué Las bases de datos es importante? Responde en una frase clara. (Las bases de datos)",
+     "Indica con qué palabras clave se puede describir Las bases de datos y su concepto. (Las bases de datos)"
+    ],
+    "test": [
+     "Qué se entiende por Las bases de datos en el lenguaje de la disciplina? (Las bases de datos)",
+     "Qué frase define correctamente Las bases de datos entre las siguientes? (Las bases de datos)",
+     "Cómo se aplica Las bases de datos en un ejemplo concreto de estudio? (Las bases de datos)",
+     "Qué paso es esencial cuando se trabaja con Las bases de datos? (Las bases de datos)",
+     "Cuéntalo en dos frases el motivo por el que Las bases de datos tiene un papel central. (Las bases de datos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las bases de datos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las bases de datos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las bases de datos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las bases de datos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las bases de datos",
+     "propiedad de Las bases de datos",
+     "ejemplo de Las bases de datos",
+     "importancia de Las bases de datos",
+     "verificación de Las bases de datos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l18": {
+   "es": {
+    "title": "El modelo relacional",
+    "theory": "La disciplina de la Informática estudia el modelo relacional con un enfoque riguroso y práctico. En esta lección se trata el concepto de el modelo relacional, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el modelo relacional en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el modelo relacional en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El modelo relacional y su papel en la disciplina. (El modelo relacional)",
+     "Cuáles son las características principales de El modelo relacional que se deben recordar? (El modelo relacional)",
+     "Cita un ejemplo concreto de El modelo relacional en el estudio de la disciplina. (El modelo relacional)",
+     "Por qué El modelo relacional es importante? Responde en una frase clara. (El modelo relacional)",
+     "Indica con qué palabras clave se puede describir El modelo relacional y su concepto. (El modelo relacional)"
+    ],
+    "test": [
+     "Qué se entiende por El modelo relacional en el lenguaje de la disciplina? (El modelo relacional)",
+     "Qué frase define correctamente El modelo relacional entre las siguientes? (El modelo relacional)",
+     "Cómo se aplica El modelo relacional en un ejemplo concreto de estudio? (El modelo relacional)",
+     "Qué paso es esencial cuando se trabaja con El modelo relacional? (El modelo relacional)",
+     "Cuéntalo en dos frases el motivo por el que El modelo relacional tiene un papel central. (El modelo relacional)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El modelo relacional e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El modelo relacional al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El modelo relacional.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El modelo relacional y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El modelo relacional",
+     "propiedad de El modelo relacional",
+     "ejemplo de El modelo relacional",
+     "importancia de El modelo relacional",
+     "verificación de El modelo relacional"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l19": {
+   "es": {
+    "title": "Las consultas y SQL",
+    "theory": "La disciplina de la Informática estudia las consultas y sql con un enfoque riguroso y práctico. En esta lección se trata el concepto de las consultas y sql, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las consultas y sql en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las consultas y sql en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las consultas y SQL y su papel en la disciplina. (Las consultas y SQL)",
+     "Cuáles son las características principales de Las consultas y SQL que se deben recordar? (Las consultas y SQL)",
+     "Cita un ejemplo concreto de Las consultas y SQL en el estudio de la disciplina. (Las consultas y SQL)",
+     "Por qué Las consultas y SQL es importante? Responde en una frase clara. (Las consultas y SQL)",
+     "Indica con qué palabras clave se puede describir Las consultas y SQL y su concepto. (Las consultas y SQL)"
+    ],
+    "test": [
+     "Qué se entiende por Las consultas y SQL en el lenguaje de la disciplina? (Las consultas y SQL)",
+     "Qué frase define correctamente Las consultas y SQL entre las siguientes? (Las consultas y SQL)",
+     "Cómo se aplica Las consultas y SQL en un ejemplo concreto de estudio? (Las consultas y SQL)",
+     "Qué paso es esencial cuando se trabaja con Las consultas y SQL? (Las consultas y SQL)",
+     "Cuéntalo en dos frases el motivo por el que Las consultas y SQL tiene un papel central. (Las consultas y SQL)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las consultas y SQL e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las consultas y SQL al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las consultas y SQL.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las consultas y SQL y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las consultas y SQL",
+     "propiedad de Las consultas y SQL",
+     "ejemplo de Las consultas y SQL",
+     "importancia de Las consultas y SQL",
+     "verificación de Las consultas y SQL"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l20": {
+   "es": {
+    "title": "Las transacciones",
+    "theory": "La disciplina de la Informática estudia las transacciones con un enfoque riguroso y práctico. En esta lección se trata el concepto de las transacciones, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las transacciones en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las transacciones en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las transacciones y su papel en la disciplina. (Las transacciones)",
+     "Cuáles son las características principales de Las transacciones que se deben recordar? (Las transacciones)",
+     "Cita un ejemplo concreto de Las transacciones en el estudio de la disciplina. (Las transacciones)",
+     "Por qué Las transacciones es importante? Responde en una frase clara. (Las transacciones)",
+     "Indica con qué palabras clave se puede describir Las transacciones y su concepto. (Las transacciones)"
+    ],
+    "test": [
+     "Qué se entiende por Las transacciones en el lenguaje de la disciplina? (Las transacciones)",
+     "Qué frase define correctamente Las transacciones entre las siguientes? (Las transacciones)",
+     "Cómo se aplica Las transacciones en un ejemplo concreto de estudio? (Las transacciones)",
+     "Qué paso es esencial cuando se trabaja con Las transacciones? (Las transacciones)",
+     "Cuéntalo en dos frases el motivo por el que Las transacciones tiene un papel central. (Las transacciones)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las transacciones e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las transacciones al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las transacciones.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las transacciones y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las transacciones",
+     "propiedad de Las transacciones",
+     "ejemplo de Las transacciones",
+     "importancia de Las transacciones",
+     "verificación de Las transacciones"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l21": {
+   "es": {
+    "title": "Las redes LAN y WAN",
+    "theory": "La disciplina de la Informática estudia las redes lan y wan con un enfoque riguroso y práctico. En esta lección se trata el concepto de las redes lan y wan, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las redes lan y wan en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las redes lan y wan en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las redes LAN y WAN y su papel en la disciplina. (Las redes LAN y WAN)",
+     "Cuáles son las características principales de Las redes LAN y WAN que se deben recordar? (Las redes LAN y WAN)",
+     "Cita un ejemplo concreto de Las redes LAN y WAN en el estudio de la disciplina. (Las redes LAN y WAN)",
+     "Por qué Las redes LAN y WAN es importante? Responde en una frase clara. (Las redes LAN y WAN)",
+     "Indica con qué palabras clave se puede describir Las redes LAN y WAN y su concepto. (Las redes LAN y WAN)"
+    ],
+    "test": [
+     "Qué se entiende por Las redes LAN y WAN en el lenguaje de la disciplina? (Las redes LAN y WAN)",
+     "Qué frase define correctamente Las redes LAN y WAN entre las siguientes? (Las redes LAN y WAN)",
+     "Cómo se aplica Las redes LAN y WAN en un ejemplo concreto de estudio? (Las redes LAN y WAN)",
+     "Qué paso es esencial cuando se trabaja con Las redes LAN y WAN? (Las redes LAN y WAN)",
+     "Cuéntalo en dos frases el motivo por el que Las redes LAN y WAN tiene un papel central. (Las redes LAN y WAN)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las redes LAN y WAN e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las redes LAN y WAN al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las redes LAN y WAN.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las redes LAN y WAN y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las redes LAN y WAN",
+     "propiedad de Las redes LAN y WAN",
+     "ejemplo de Las redes LAN y WAN",
+     "importancia de Las redes LAN y WAN",
+     "verificación de Las redes LAN y WAN"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l22": {
+   "es": {
+    "title": "Los protocolos de transporte",
+    "theory": "La disciplina de la Informática estudia los protocolos de transporte con un enfoque riguroso y práctico. En esta lección se trata el concepto de los protocolos de transporte, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los protocolos de transporte en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los protocolos de transporte en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los protocolos de transporte y su papel en la disciplina. (Los protocolos de transporte)",
+     "Cuáles son las características principales de Los protocolos de transporte que se deben recordar? (Los protocolos de transporte)",
+     "Cita un ejemplo concreto de Los protocolos de transporte en el estudio de la disciplina. (Los protocolos de transporte)",
+     "Por qué Los protocolos de transporte es importante? Responde en una frase clara. (Los protocolos de transporte)",
+     "Indica con qué palabras clave se puede describir Los protocolos de transporte y su concepto. (Los protocolos de transporte)"
+    ],
+    "test": [
+     "Qué se entiende por Los protocolos de transporte en el lenguaje de la disciplina? (Los protocolos de transporte)",
+     "Qué frase define correctamente Los protocolos de transporte entre las siguientes? (Los protocolos de transporte)",
+     "Cómo se aplica Los protocolos de transporte en un ejemplo concreto de estudio? (Los protocolos de transporte)",
+     "Qué paso es esencial cuando se trabaja con Los protocolos de transporte? (Los protocolos de transporte)",
+     "Cuéntalo en dos frases el motivo por el que Los protocolos de transporte tiene un papel central. (Los protocolos de transporte)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los protocolos de transporte e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los protocolos de transporte al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los protocolos de transporte.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los protocolos de transporte y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los protocolos de transporte",
+     "propiedad de Los protocolos de transporte",
+     "ejemplo de Los protocolos de transporte",
+     "importancia de Los protocolos de transporte",
+     "verificación de Los protocolos de transporte"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l23": {
+   "es": {
+    "title": "El enrutamiento",
+    "theory": "La disciplina de la Informática estudia el enrutamiento con un enfoque riguroso y práctico. En esta lección se trata el concepto de el enrutamiento, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el enrutamiento en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el enrutamiento en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El enrutamiento y su papel en la disciplina. (El enrutamiento)",
+     "Cuáles son las características principales de El enrutamiento que se deben recordar? (El enrutamiento)",
+     "Cita un ejemplo concreto de El enrutamiento en el estudio de la disciplina. (El enrutamiento)",
+     "Por qué El enrutamiento es importante? Responde en una frase clara. (El enrutamiento)",
+     "Indica con qué palabras clave se puede describir El enrutamiento y su concepto. (El enrutamiento)"
+    ],
+    "test": [
+     "Qué se entiende por El enrutamiento en el lenguaje de la disciplina? (El enrutamiento)",
+     "Qué frase define correctamente El enrutamiento entre las siguientes? (El enrutamiento)",
+     "Cómo se aplica El enrutamiento en un ejemplo concreto de estudio? (El enrutamiento)",
+     "Qué paso es esencial cuando se trabaja con El enrutamiento? (El enrutamiento)",
+     "Cuéntalo en dos frases el motivo por el que El enrutamiento tiene un papel central. (El enrutamiento)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El enrutamiento e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El enrutamiento al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El enrutamiento.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El enrutamiento y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El enrutamiento",
+     "propiedad de El enrutamiento",
+     "ejemplo de El enrutamiento",
+     "importancia de El enrutamiento",
+     "verificación de El enrutamiento"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l24": {
+   "es": {
+    "title": "La seguridad de las redes",
+    "theory": "La disciplina de la Informática estudia la seguridad de las redes con un enfoque riguroso y práctico. En esta lección se trata el concepto de la seguridad de las redes, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la seguridad de las redes en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la seguridad de las redes en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La seguridad de las redes y su papel en la disciplina. (La seguridad de las redes)",
+     "Cuáles son las características principales de La seguridad de las redes que se deben recordar? (La seguridad de las redes)",
+     "Cita un ejemplo concreto de La seguridad de las redes en el estudio de la disciplina. (La seguridad de las redes)",
+     "Por qué La seguridad de las redes es importante? Responde en una frase clara. (La seguridad de las redes)",
+     "Indica con qué palabras clave se puede describir La seguridad de las redes y su concepto. (La seguridad de las redes)"
+    ],
+    "test": [
+     "Qué se entiende por La seguridad de las redes en el lenguaje de la disciplina? (La seguridad de las redes)",
+     "Qué frase define correctamente La seguridad de las redes entre las siguientes? (La seguridad de las redes)",
+     "Cómo se aplica La seguridad de las redes en un ejemplo concreto de estudio? (La seguridad de las redes)",
+     "Qué paso es esencial cuando se trabaja con La seguridad de las redes? (La seguridad de las redes)",
+     "Cuéntalo en dos frases el motivo por el que La seguridad de las redes tiene un papel central. (La seguridad de las redes)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La seguridad de las redes e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La seguridad de las redes al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La seguridad de las redes.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La seguridad de las redes y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La seguridad de las redes",
+     "propiedad de La seguridad de las redes",
+     "ejemplo de La seguridad de las redes",
+     "importancia de La seguridad de las redes",
+     "verificación de La seguridad de las redes"
+    ]
+   }
+  }
+ }
+}

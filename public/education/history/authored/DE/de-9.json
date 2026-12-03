@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "64c6a1e203ccd50cd2b14a8ab2ea91e309401d68a0f26d7dd4ac5bebfafe8c17",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Geschichte Gymnasium (G9, Sekundarstufe I), Inhaltsfelder Jahrgangsstufe 9: Revolution 1848/49, Reichsgründung und Kaiserreich 1871, Imperialismus und Erster Weltkrieg; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Klasse 9",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Die Revolution von 1848/49",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03"
+   ]
+  },
+  {
+   "title": "Reichsgründung und Kaiserreich",
+   "keys": [
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05",
+    "eu-year-de-lower-9-l06",
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09",
+    "eu-year-de-lower-9-l10"
+   ]
+  },
+  {
+   "title": "Imperialismus",
+   "keys": [
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12",
+    "eu-year-de-lower-9-l13",
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15"
+   ]
+  },
+  {
+   "title": "Der Erste Weltkrieg",
+   "keys": [
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17",
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19",
+    "eu-year-de-lower-9-l20",
+    "eu-year-de-lower-9-l21"
+   ]
+  },
+  {
+   "title": "Gesellschaft und Methoden um 1900",
+   "keys": [
+    "eu-year-de-lower-9-l22",
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Märzrevolution 1848",
+    "theory": "Nach der Februarrevolution in Paris kam es im März 1848 in vielen deutschen Staaten zu Unruhen. Die Fürsten gaben nach, beriefen liberale Märzminister und gewährten Presse- und Versammlungsfreiheit. In Berlin gab es Barrikadenkämpfe mit vielen Toten.",
+    "sample": "Die „Märzforderungen“: Pressefreiheit, Schwurgerichte, Volksbewaffnung, ein deutsches Parlament.",
+    "worked": "Die Forderungen verbinden Freiheit (Grundrechte) und Einheit (Parlament). Sie zeigen das Programm der Liberalen und Demokraten.",
+    "exercises": [
+     "Nenne Ursachen der Revolution 1848.",
+     "Fasse die Märzforderungen zusammen.",
+     "Wie reagierten die Fürsten?",
+     "Beschreibe die Ereignisse in Berlin im März 1848.",
+     "Unterscheide Liberale und Demokraten."
+    ],
+    "test": [
+     "Wo begann 1848 die Revolution in Europa?",
+     "Was waren Märzminister?",
+     "Welche Freiheit wurde zuerst gewährt?",
+     "In welcher Stadt gab es Barrikadenkämpfe?",
+     "Was forderten die Revolutionäre neben Freiheit?"
+    ],
+    "steps": [
+     "Nenne den Auslöser in Frankreich.",
+     "Beschreibe die Forderungen in Deutschland.",
+     "Erkläre die Reaktion der Fürsten.",
+     "Ordne die Ereignisse zeitlich."
+    ],
+    "answers": [
+     "in Paris",
+     "liberale Minister, die die Fürsten im März beriefen",
+     "die Pressefreiheit",
+     "in Berlin",
+     "die nationale Einheit"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Die Nationalversammlung in der Paulskirche",
+    "theory": "Im Mai 1848 trat in der Frankfurter Paulskirche die erste gewählte gesamtdeutsche Nationalversammlung zusammen. Sie beschloss Grundrechte und 1849 eine Reichsverfassung mit einem Kaiser an der Spitze. Umstritten war, ob Österreich dazugehören sollte (großdeutsch oder kleindeutsch).",
+    "sample": "Viele Abgeordnete waren Professoren, Juristen und Beamte („Professorenparlament“).",
+    "worked": "Die Zusammensetzung zeigt, dass das gebildete Bürgertum dominierte. Arbeiter und Bauern waren kaum vertreten.",
+    "exercises": [
+     "Warum tagte die Nationalversammlung in Frankfurt?",
+     "Wer saß im Parlament?",
+     "Erkläre groß- und kleindeutsche Lösung.",
+     "Fasse die Grundrechte von 1848 zusammen.",
+     "Besuche gedanklich die Paulskirche: Was erinnert dort an 1848?"
+    ],
+    "test": [
+     "Wo tagte die Nationalversammlung?",
+     "Wann trat sie zusammen?",
+     "Welche Lösung schloss Österreich aus?",
+     "Wer sollte Staatsoberhaupt werden?",
+     "Warum spricht man vom Professorenparlament?"
+    ],
+    "steps": [
+     "Nenne Ort und Zeit der Versammlung.",
+     "Beschreibe die Zusammensetzung.",
+     "Erkläre die Streitfragen.",
+     "Fasse die Ergebnisse zusammen."
+    ],
+    "answers": [
+     "in der Frankfurter Paulskirche",
+     "im Mai 1848",
+     "die kleindeutsche",
+     "ein Kaiser",
+     "Viele Abgeordnete waren Professoren und Akademiker."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Das Scheitern der Revolution",
+    "theory": "König Friedrich Wilhelm IV. von Preußen lehnte 1849 die Kaiserkrone ab, weil sie vom Volk kam. Die Fürsten gewannen die Macht zurück, Aufstände in Sachsen, Baden und der Pfalz wurden niedergeschlagen. Trotzdem wirkten Grundrechte und Verfassung auf spätere Verfassungen bis zum Grundgesetz.",
+    "sample": "Der König nannte die angebotene Krone einen „Reif aus Dreck und Letten“.",
+    "worked": "Der König verachtete eine Krone von der Volksvertretung. Er sah sich als König von Gottes Gnaden.",
+    "exercises": [
+     "Warum lehnte der König die Krone ab?",
+     "Nenne weitere Gründe für das Scheitern.",
+     "Was geschah mit den Revolutionären?",
+     "Welche Spuren von 1848 finden sich im Grundgesetz?",
+     "War die Revolution völlig gescheitert? Begründe."
+    ],
+    "test": [
+     "Wer lehnte die Kaiserkrone ab?",
+     "Wann geschah das?",
+     "Wo gab es 1849 noch Aufstände?",
+     "Wie nannte der König die Krone?",
+     "Wirkten die Grundrechte weiter?"
+    ],
+    "steps": [
+     "Nenne die Ablehnung der Krone.",
+     "Erkläre innere und äußere Gründe.",
+     "Beschreibe die Folgen.",
+     "Bewerte das Erbe der Revolution."
+    ],
+    "answers": [
+     "Friedrich Wilhelm IV.",
+     "1849",
+     "in Sachsen, Baden und der Pfalz",
+     "Reif aus Dreck und Letten",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Bismarck und die Einigungskriege",
+    "theory": "Otto von Bismarck, ab 1862 preußischer Ministerpräsident, setzte auf „Eisen und Blut“. In drei Kriegen gegen Dänemark (1864), Österreich (1866) und Frankreich (1870/71) schuf er die Grundlage für einen kleindeutschen Nationalstaat unter preußischer Führung.",
+    "sample": "Bismarck 1862: „Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden, sondern durch Eisen und Blut.“",
+    "worked": "Bismarck lehnt den Weg von 1848 über Parlamente ab. Er setzt auf militärische Macht, um die Einheit zu erreichen.",
+    "exercises": [
+     "Erkläre Bismarcks Satz von Eisen und Blut.",
+     "Ordne die drei Einigungskriege zeitlich.",
+     "Welche Folgen hatte der Krieg 1866 für Österreich?",
+     "Was war die Emser Depesche?",
+     "Vergleiche den Weg zur Einheit 1848 und 1871."
+    ],
+    "test": [
+     "Wann wurde Bismarck Ministerpräsident?",
+     "Gegen wen kämpfte Preußen 1866?",
+     "Gegen wen kämpfte Preußen 1864?",
+     "Wann war der Deutsch-Französische Krieg?",
+     "Welche Lösung setzte Bismarck durch?"
+    ],
+    "steps": [
+     "Nenne Bismarcks Ziel.",
+     "Ordne die Kriege und ihre Ergebnisse.",
+     "Erkläre seine Methoden.",
+     "Vergleiche mit 1848."
+    ],
+    "answers": [
+     "1862",
+     "gegen Österreich",
+     "gegen Dänemark",
+     "1870/71",
+     "die kleindeutsche"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Die Kaiserproklamation 1871",
+    "theory": "Am 18. Januar 1871 wurde im Spiegelsaal von Versailles König Wilhelm I. zum Deutschen Kaiser ausgerufen. Das Reich war ein Bund von Fürsten; Frankreich musste Elsass-Lothringen abtreten und hohe Zahlungen leisten. Das belastete das Verhältnis zu Frankreich dauerhaft.",
+    "sample": "Anton von Werners Gemälde der Kaiserproklamation.",
+    "worked": "Auf dem Bild stehen Fürsten und Offiziere, keine Abgeordneten. Bismarck steht in weißer Uniform in der Mitte. Das Bild zeigt eine Gründung „von oben“.",
+    "exercises": [
+     "Beschreibe Anton von Werners Gemälde.",
+     "Wer war bei der Proklamation anwesend und wer nicht?",
+     "Warum wurde in Versailles proklamiert?",
+     "Welche Folgen hatte die Annexion Elsass-Lothringens?",
+     "Erkläre den Ausdruck Reichsgründung von oben."
+    ],
+    "test": [
+     "Wann wurde das Kaiserreich proklamiert?",
+     "Wo fand die Proklamation statt?",
+     "Wer wurde Kaiser?",
+     "Welches Gebiet musste Frankreich abtreten?",
+     "Waren Volksvertreter dabei?"
+    ],
+    "steps": [
+     "Beschreibe Ort, Zeit und Beteiligte.",
+     "Analysiere das Gemälde.",
+     "Erkläre die Folgen für Frankreich.",
+     "Bewerte die Art der Gründung."
+    ],
+    "answers": [
+     "am 18. Januar 1871",
+     "im Spiegelsaal von Versailles",
+     "Wilhelm I.",
+     "Elsass-Lothringen",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Die Verfassung des Kaiserreichs",
+    "theory": "Der Kaiser ernannte den Reichskanzler und befehligte das Heer. Der Bundesrat vertrat die Fürsten. Der Reichstag wurde nach allgemeinem, gleichem Männerwahlrecht gewählt und beschloss Gesetze und Haushalt, konnte den Kanzler aber nicht stürzen. In Preußen galt das ungleiche Dreiklassenwahlrecht.",
+    "sample": "Ein Schaubild der Reichsverfassung von 1871.",
+    "worked": "Das Schaubild zeigt die Machtfülle von Kaiser und Kanzler. Der Reichstag war demokratisch gewählt, aber in seinen Rechten beschränkt.",
+    "exercises": [
+     "Zeichne ein Schaubild der Reichsverfassung.",
+     "Welche Rechte hatte der Reichstag?",
+     "Erkläre das Dreiklassenwahlrecht.",
+     "War das Kaiserreich eine Demokratie? Begründe.",
+     "Vergleiche mit dem Grundgesetz."
+    ],
+    "test": [
+     "Wer ernannte den Reichskanzler?",
+     "Wer durfte den Reichstag wählen?",
+     "Konnte der Reichstag den Kanzler stürzen?",
+     "Welches Wahlrecht galt in Preußen?",
+     "Wer vertrat die Fürsten?"
+    ],
+    "steps": [
+     "Nenne die Verfassungsorgane.",
+     "Beschreibe ihre Befugnisse.",
+     "Prüfe demokratische und obrigkeitsstaatliche Elemente.",
+     "Formuliere ein Urteil."
+    ],
+    "answers": [
+     "der Kaiser",
+     "Männer ab 25 Jahren",
+     "Nein",
+     "das Dreiklassenwahlrecht",
+     "der Bundesrat"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Innere Konflikte: Kulturkampf und Sozialistengesetz",
+    "theory": "Bismarck bekämpfte Gruppen, die er als „Reichsfeinde“ ansah: im Kulturkampf die katholische Kirche und die Zentrumspartei, mit dem Sozialistengesetz (1878–1890) die Sozialdemokratie. Zugleich führte er Sozialversicherungen ein (Kranken-, Unfall-, Rentenversicherung), um Arbeiter an den Staat zu binden.",
+    "sample": "Man spricht von „Zuckerbrot und Peitsche“.",
+    "worked": "Das Bild beschreibt Bismarcks doppelte Strategie: Verbote gegen die Sozialdemokratie, Sozialleistungen für die Arbeiter.",
+    "exercises": [
+     "Was war der Kulturkampf?",
+     "Erkläre „Zuckerbrot und Peitsche“.",
+     "Welche Sozialversicherungen führte Bismarck ein?",
+     "Hatte Bismarcks Politik Erfolg gegen die SPD?",
+     "Welche Versicherungen gibt es heute?"
+    ],
+    "test": [
+     "Gegen wen richtete sich der Kulturkampf?",
+     "Wann galt das Sozialistengesetz?",
+     "Welche Versicherung kam 1883?",
+     "Wen sah Bismarck als Reichsfeinde?",
+     "Wuchs die SPD trotz Verbot?"
+    ],
+    "steps": [
+     "Nenne die verfolgten Gruppen.",
+     "Beschreibe die Maßnahmen.",
+     "Erkläre die Sozialgesetze.",
+     "Bewerte Ziel und Ergebnis."
+    ],
+    "answers": [
+     "gegen die katholische Kirche",
+     "1878–1890",
+     "die Krankenversicherung",
+     "Katholiken und Sozialdemokraten",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Gesellschaft im Kaiserreich: Militarismus und Untertanengeist",
+    "theory": "Im Kaiserreich genoss das Militär höchstes Ansehen; der Reserveoffizier war ein gesellschaftliches Ideal. Gehorsam und Ordnung prägten Schule und Familie. Zugleich wuchsen Städte, Wissenschaft und Industrie; Deutschland wurde eine führende Industriemacht.",
+    "sample": "Der „Hauptmann von Köpenick“ (1906): Ein Schuster in Offiziersuniform besetzt ein Rathaus.",
+    "worked": "Nur weil er eine Uniform trug, gehorchten ihm Soldaten und Beamte. Der Vorfall zeigt, wie stark Uniform und Autorität verehrt wurden.",
+    "exercises": [
+     "Was bedeutet Militarismus?",
+     "Erzähle die Geschichte des Hauptmanns von Köpenick.",
+     "Wie wurde in Schulen erzogen?",
+     "Nenne Bereiche, in denen Deutschland führend wurde.",
+     "Vergleiche die Erziehung damals und heute."
+    ],
+    "test": [
+     "Welche Gruppe hatte höchstes Ansehen?",
+     "Was geschah 1906 in Köpenick?",
+     "Welche Werte prägten die Erziehung?",
+     "Wurde Deutschland Industriemacht?",
+     "Was war ein Reserveoffizier?"
+    ],
+    "steps": [
+     "Beschreibe die Stellung des Militärs.",
+     "Analysiere ein Beispiel.",
+     "Nenne gesellschaftliche Werte.",
+     "Bewerte die Folgen für die Gesellschaft."
+    ],
+    "answers": [
+     "das Militär",
+     "Ein Schuster in Uniform besetzte das Rathaus.",
+     "Gehorsam und Ordnung",
+     "Ja",
+     "ein Bürger mit Offiziersrang im Militär"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Minderheiten und Nationalismus im Kaiserreich",
+    "theory": "Der Nationalismus im Kaiserreich grenzte aus: Polen, Dänen und Elsässer sollten sich anpassen (Germanisierung). Juden waren seit 1871 rechtlich gleichgestellt, erlebten aber einen neuen, rassistischen Antisemitismus, der von Vereinen und Parteien verbreitet wurde.",
+    "sample": "Der Begriff „Antisemitismus“ wurde 1879 von Wilhelm Marr verbreitet.",
+    "worked": "Der Begriff sollte Judenfeindschaft „wissenschaftlich“ klingen lassen. Er zeigt den Wandel von religiöser zu rassistischer Judenfeindschaft.",
+    "exercises": [
+     "Welche Minderheiten lebten im Kaiserreich?",
+     "Was bedeutet Germanisierung?",
+     "Unterscheide religiöse und rassistische Judenfeindschaft.",
+     "Wie reagierten Juden auf den Antisemitismus?",
+     "Warum ist es wichtig, über Antisemitismus Bescheid zu wissen?"
+    ],
+    "test": [
+     "Wann wurden Juden im Reich gleichgestellt?",
+     "Wer verbreitete 1879 den Begriff Antisemitismus?",
+     "Welche Minderheit lebte im Osten Preußens?",
+     "Was wurde von Minderheiten verlangt?",
+     "War der neue Antisemitismus religiös begründet?"
+    ],
+    "steps": [
+     "Nenne die Minderheiten.",
+     "Beschreibe die Politik ihnen gegenüber.",
+     "Erkläre den modernen Antisemitismus.",
+     "Zeige die Bedeutung für spätere Zeiten."
+    ],
+    "answers": [
+     "1871",
+     "Wilhelm Marr",
+     "die Polen",
+     "Anpassung (Germanisierung)",
+     "Nein, rassistisch"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "Technik, Wissenschaft und Industrie um 1900",
+    "theory": "Um 1900 war Deutschland in Chemie, Elektrotechnik und Maschinenbau führend. Unternehmen wie Siemens, AEG, BASF und Hoechst (Frankfurt) wuchsen; in Rüsselsheim baute Opel ab 1899 Autos. Röntgen entdeckte 1895 die nach ihm benannten Strahlen. Elektrisches Licht und Straßenbahnen veränderten den Alltag in den Städten.",
+    "sample": "Die Farbwerke Hoechst bei Frankfurt stellten künstliche Farbstoffe und Medikamente her.",
+    "worked": "Das Beispiel zeigt die „zweite industrielle Revolution“: Wissenschaftliche Forschung wurde direkt in industrielle Produkte umgesetzt.",
+    "exercises": [
+     "Nenne führende Branchen der deutschen Industrie um 1900.",
+     "Welche Unternehmen gab es im Rhein-Main-Gebiet?",
+     "Wie veränderte die Elektrizität den Alltag?",
+     "Erkläre den Begriff zweite industrielle Revolution.",
+     "Welche Erfindungen von damals nutzt du heute?"
+    ],
+    "test": [
+     "Wer entdeckte 1895 neue Strahlen?",
+     "Wo lagen die Farbwerke Hoechst?",
+     "Wo baute Opel Autos?",
+     "In welchen Branchen war Deutschland führend?",
+     "Was veränderte das Stadtbild durch Elektrizität?"
+    ],
+    "steps": [
+     "Nenne die neuen Industrien.",
+     "Beschreibe Beispiele aus Hessen.",
+     "Erkläre den Zusammenhang von Forschung und Industrie.",
+     "Zeige Folgen für den Alltag."
+    ],
+    "answers": [
+     "Wilhelm Conrad Röntgen",
+     "bei Frankfurt",
+     "in Rüsselsheim",
+     "Chemie, Elektrotechnik und Maschinenbau",
+     "elektrisches Licht und Straßenbahnen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Was ist Imperialismus?",
+    "theory": "Zwischen 1880 und 1914 teilten die europäischen Großmächte fast ganz Afrika und große Teile Asiens unter sich auf. Motive waren Rohstoffe, Absatzmärkte, Prestige, strategische Stützpunkte und die rassistische Vorstellung, „überlegen“ zu sein und „zivilisieren“ zu müssen.",
+    "sample": "Eine Karte Afrikas 1914 zeigt nur noch zwei unabhängige Staaten: Liberia und Äthiopien.",
+    "worked": "Die Karte zeigt das Ausmaß der Kolonialisierung. Grenzen wurden oft ohne Rücksicht auf Völker gezogen, was bis heute Folgen hat.",
+    "exercises": [
+     "Nenne wirtschaftliche, politische und ideologische Motive.",
+     "Werte die Karte Afrikas 1914 aus.",
+     "Was war die Berliner Kongokonferenz 1884/85?",
+     "Erkläre den Begriff Sozialdarwinismus.",
+     "Welche Folgen der Grenzziehung gibt es bis heute?"
+    ],
+    "test": [
+     "In welchem Zeitraum lag der Hochimperialismus?",
+     "Welche zwei afrikanischen Staaten blieben unabhängig?",
+     "Wo wurde Afrika 1884/85 aufgeteilt?",
+     "Welche Ideologie rechtfertigte Herrschaft?",
+     "Welches Land hatte das größte Kolonialreich?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Nenne die Motive der Großmächte.",
+     "Werte eine Karte aus.",
+     "Beurteile Rechtfertigungen kritisch."
+    ],
+    "answers": [
+     "1880–1914",
+     "Liberia und Äthiopien",
+     "in Berlin",
+     "Sozialdarwinismus und Rassismus",
+     "Großbritannien"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Deutsche Kolonien",
+    "theory": "Ab 1884 erwarb das Deutsche Reich Kolonien: Deutsch-Südwestafrika (Namibia), Deutsch-Ostafrika (Tansania), Kamerun, Togo und Gebiete in der Südsee und China. Kaiser Wilhelm II. forderte einen „Platz an der Sonne“. Die Kolonien brachten wirtschaftlich wenig, aber viel Leid für die Einheimischen.",
+    "sample": "Staatssekretär Bülow 1897: „Wir wollen niemand in den Schatten stellen, aber wir verlangen auch unseren Platz an der Sonne.“",
+    "worked": "Die Rede zeigt den Anspruch auf Weltmacht und Gleichrangigkeit mit Großbritannien. Sie leitet die Weltpolitik Wilhelms II. ein.",
+    "exercises": [
+     "Zeige die deutschen Kolonien auf einer Karte.",
+     "Erkläre den Ausdruck „Platz an der Sonne“.",
+     "Brachten die Kolonien wirtschaftlichen Gewinn?",
+     "Wie lebten Einheimische unter deutscher Herrschaft?",
+     "Welche Straßennamen erinnern in deutschen Städten an die Kolonialzeit?"
+    ],
+    "test": [
+     "Ab wann erwarb Deutschland Kolonien?",
+     "Welches heutige Land war Deutsch-Südwestafrika?",
+     "Wer prägte den Ausdruck vom Platz an der Sonne?",
+     "Welche Kolonie lag in Ostafrika?",
+     "Wann verlor Deutschland seine Kolonien?"
+    ],
+    "steps": [
+     "Nenne die deutschen Kolonien.",
+     "Erkläre die Motive des Reiches.",
+     "Beschreibe die Herrschaft.",
+     "Prüfe Spuren in der Gegenwart."
+    ],
+    "answers": [
+     "ab 1884",
+     "Namibia",
+     "Bernhard von Bülow",
+     "Deutsch-Ostafrika",
+     "nach dem Ersten Weltkrieg (1919)"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Der Völkermord an Herero und Nama",
+    "theory": "In Deutsch-Südwestafrika erhoben sich 1904 Herero und Nama gegen Landraub und Unterdrückung. General von Trotha erließ einen Vernichtungsbefehl; Zehntausende starben in der Wüste und in Lagern. Die Bundesregierung erkennt dies seit 2021 als Völkermord an.",
+    "sample": "Trotha 1904: „Innerhalb der deutschen Grenze wird jeder Herero … erschossen.“",
+    "worked": "Der Befehl zeigt die Absicht, ein ganzes Volk zu vernichten. Er ist eine zentrale Quelle für die Bewertung als Völkermord.",
+    "exercises": [
+     "Nenne Ursachen des Aufstands.",
+     "Analysiere Trothas Befehl.",
+     "Was geschah in den Konzentrationslagern?",
+     "Warum erkannte Deutschland den Völkermord erst 2021 an?",
+     "Wie kann Erinnerung und Versöhnung aussehen?"
+    ],
+    "test": [
+     "Wann begann der Aufstand der Herero?",
+     "Wer erließ den Vernichtungsbefehl?",
+     "In welcher Kolonie geschah der Völkermord?",
+     "Seit wann erkennt die Bundesregierung den Völkermord an?",
+     "Welche zweite Volksgruppe war betroffen?"
+    ],
+    "steps": [
+     "Nenne Ursachen des Aufstands.",
+     "Beschreibe die Gewalt.",
+     "Analysiere die Quelle.",
+     "Diskutiere Verantwortung und Erinnerung."
+    ],
+    "answers": [
+     "1904",
+     "General von Trotha",
+     "Deutsch-Südwestafrika",
+     "seit 2021",
+     "die Nama"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Flottenbau und Bündnisse",
+    "theory": "Wilhelm II. entließ 1890 Bismarck und verfolgte eine „Weltpolitik“. Der Flottenbau unter Tirpitz führte zum Wettrüsten mit Großbritannien. Das Bündnis mit Russland wurde nicht verlängert. Es entstanden zwei Blöcke: Dreibund (Deutschland, Österreich-Ungarn, Italien) und Triple Entente (Frankreich, Russland, Großbritannien).",
+    "sample": "Die Karikatur „Der Lotse geht von Bord“ (1890).",
+    "worked": "Bismarck verlässt als Lotse das Schiff, der Kaiser schaut von oben zu. Die Karikatur fragt, ob das Reich ohne erfahrenen Steuermann sicher fährt.",
+    "exercises": [
+     "Deute die Karikatur „Der Lotse geht von Bord“.",
+     "Vergleiche Bismarcks Bündnispolitik mit der Wilhelms II.",
+     "Warum fühlte sich Großbritannien durch den Flottenbau bedroht?",
+     "Zeichne die Bündnisse 1914 auf einer Karte.",
+     "Erkläre den Begriff Einkreisung."
+    ],
+    "test": [
+     "Wann wurde Bismarck entlassen?",
+     "Wer leitete den Flottenbau?",
+     "Welche Staaten bildeten den Dreibund?",
+     "Welche Staaten bildeten die Triple Entente?",
+     "Mit welchem Land begann ein Flottenwettrüsten?"
+    ],
+    "steps": [
+     "Nenne den Kurswechsel 1890.",
+     "Beschreibe Flottenbau und Folgen.",
+     "Ordne die Bündnisse.",
+     "Beurteile die außenpolitische Lage."
+    ],
+    "answers": [
+     "1890",
+     "Alfred von Tirpitz",
+     "Deutschland, Österreich-Ungarn, Italien",
+     "Frankreich, Russland, Großbritannien",
+     "mit Großbritannien"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Imperialismus in China: der Boxeraufstand",
+    "theory": "Europäische Mächte, Japan und die USA erzwangen in China Handelsrechte und Pachtgebiete; Deutschland besetzte 1897 Kiautschou. 1900 erhob sich die Bewegung der „Boxer“ gegen die Fremden. Eine internationale Truppe schlug den Aufstand brutal nieder. Wilhelm II. hielt dazu die berüchtigte „Hunnenrede“.",
+    "sample": "Wilhelm II. 1900: „Pardon wird nicht gegeben! Gefangene werden nicht gemacht!“",
+    "worked": "Der Kaiser rief die Soldaten zu gnadenloser Gewalt auf. Die Rede zeigt die Brutalität und den Rassismus imperialistischer Politik.",
+    "exercises": [
+     "Warum wollten die Mächte Einfluss in China?",
+     "Was war Kiautschou?",
+     "Nenne Ursachen des Boxeraufstands.",
+     "Analysiere die Hunnenrede.",
+     "Wie wirkt der Imperialismus in China bis heute nach?"
+    ],
+    "test": [
+     "Welches Gebiet besetzte Deutschland 1897?",
+     "Wann begann der Boxeraufstand?",
+     "Wer hielt die Hunnenrede?",
+     "Gegen wen richtete sich der Aufstand?",
+     "Wer schlug den Aufstand nieder?"
+    ],
+    "steps": [
+     "Beschreibe die Lage Chinas.",
+     "Nenne Ursachen des Aufstands.",
+     "Analysiere die Rede des Kaisers.",
+     "Beurteile das Vorgehen der Mächte."
+    ],
+    "answers": [
+     "Kiautschou",
+     "1900",
+     "Wilhelm II.",
+     "gegen die Fremden",
+     "eine internationale Truppe"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Juli-Krise und Kriegsbeginn 1914",
+    "theory": "Am 28. Juni 1914 ermordete ein serbischer Nationalist in Sarajevo den österreichischen Thronfolger. Deutschland gab Österreich-Ungarn einen „Blankoscheck“. Durch Bündnisse und Mobilmachungen weitete sich der Konflikt im August 1914 zum Weltkrieg aus. Viele erwarteten einen kurzen Krieg.",
+    "sample": "Fotos zeigen jubelnde Menschen und geschmückte Soldatenzüge im August 1914.",
+    "worked": "Die Fotos zeigen Begeisterung vor allem in Städten und im Bürgertum. Auf dem Land und bei Arbeitern gab es auch Sorge; das „Augusterlebnis“ war nicht allgemein.",
+    "exercises": [
+     "Beschreibe die Ereignisse in Sarajevo.",
+     "Was bedeutete der Blankoscheck?",
+     "Erkläre, wie aus einem regionalen Konflikt ein Weltkrieg wurde.",
+     "Prüfe, ob alle Menschen 1914 kriegsbegeistert waren.",
+     "Diskutiere die Frage nach der Kriegsschuld."
+    ],
+    "test": [
+     "Wann wurde der Thronfolger ermordet?",
+     "In welcher Stadt geschah das?",
+     "Wer gab Österreich den Blankoscheck?",
+     "Wann begann der Krieg?",
+     "Wie lange erwarteten viele den Krieg?"
+    ],
+    "steps": [
+     "Nenne den Anlass des Krieges.",
+     "Ordne die Schritte der Juli-Krise.",
+     "Erkläre die Rolle der Bündnisse.",
+     "Unterscheide Anlass und Ursachen."
+    ],
+    "answers": [
+     "am 28. Juni 1914",
+     "in Sarajevo",
+     "das Deutsche Reich",
+     "im August 1914",
+     "kurz, bis Weihnachten"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Stellungskrieg und Materialschlacht",
+    "theory": "Der deutsche Vormarsch im Westen scheiterte 1914 an der Marne. Es entstand ein Stellungskrieg mit Schützengräben von der Nordsee bis zur Schweiz. In Materialschlachten wie Verdun und an der Somme (1916) starben Hunderttausende für wenige Kilometer. Maschinengewehre, Giftgas, Panzer und Flugzeuge machten den Krieg zum industriellen Krieg.",
+    "sample": "Ein Soldatenbrief aus Verdun beschreibt Schlamm, Ratten und ständigen Beschuss.",
+    "worked": "Der Brief zeigt den Alltag im Schützengraben aus der Sicht eines Betroffenen. Feldpost wurde aber zensiert; vieles wurde nicht geschrieben.",
+    "exercises": [
+     "Beschreibe das Leben im Schützengraben.",
+     "Warum wurde aus dem Bewegungs- ein Stellungskrieg?",
+     "Erkläre den Begriff Materialschlacht.",
+     "Welche neuen Waffen wurden eingesetzt?",
+     "Warum muss man Feldpostbriefe kritisch lesen?"
+    ],
+    "test": [
+     "Wo scheiterte der deutsche Vormarsch 1914?",
+     "Welche Schlacht 1916 steht für den Stellungskrieg?",
+     "Welche Waffe wurde 1915 erstmals in großem Maß eingesetzt?",
+     "Wurden Feldpostbriefe zensiert?",
+     "Wo verlief die Westfront?"
+    ],
+    "steps": [
+     "Beschreibe die militärische Lage.",
+     "Nenne Schlachten und Waffen.",
+     "Werte eine Quelle aus.",
+     "Beurteile die Folgen für die Soldaten."
+    ],
+    "answers": [
+     "an der Marne",
+     "Verdun",
+     "Giftgas",
+     "Ja",
+     "von der Nordsee bis zur Schweiz"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Die Heimatfront",
+    "theory": "Der Krieg betraf die ganze Gesellschaft: Frauen arbeiteten in Rüstungsfabriken, Lebensmittel wurden rationiert. Im „Steckrübenwinter“ 1916/17 hungerten viele. Propaganda sollte den Durchhaltewillen stärken. Kriegsanleihen finanzierten den Krieg.",
+    "sample": "Ein Plakat wirbt: „Helft uns siegen! Zeichnet die Kriegsanleihe.“",
+    "worked": "Das Plakat zeigt, dass Bürger den Krieg mit Ersparnissen finanzieren sollten. Es appelliert an Pflichtgefühl und Siegeszuversicht.",
+    "exercises": [
+     "Beschreibe den Alltag an der Heimatfront.",
+     "Was war der Steckrübenwinter?",
+     "Analysiere ein Propagandaplakat.",
+     "Wie veränderte sich die Rolle der Frauen?",
+     "Was waren Kriegsanleihen?"
+    ],
+    "test": [
+     "Wann war der Steckrübenwinter?",
+     "Wer arbeitete in Rüstungsfabriken?",
+     "Wie wurde der Krieg finanziert?",
+     "Wozu diente Propaganda?",
+     "Wurden Lebensmittel rationiert?"
+    ],
+    "steps": [
+     "Nenne die Belastungen der Bevölkerung.",
+     "Beschreibe die Rolle der Frauen.",
+     "Analysiere Propaganda.",
+     "Beurteile die Folgen für die Gesellschaft."
+    ],
+    "answers": [
+     "1916/17",
+     "viele Frauen",
+     "durch Kriegsanleihen",
+     "zur Stärkung des Durchhaltewillens",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "1917: Kriegseintritt der USA und Revolution in Russland",
+    "theory": "1917 war ein Wendejahr: Nach dem uneingeschränkten U-Boot-Krieg traten die USA in den Krieg ein. In Russland stürzte die Februarrevolution den Zaren, im Oktober übernahmen die Bolschewiki unter Lenin die Macht. Russland schloss 1918 mit Deutschland den Frieden von Brest-Litowsk.",
+    "sample": "Präsident Wilson verkündete 1918 vierzehn Punkte für einen gerechten Frieden.",
+    "worked": "Wilson forderte Selbstbestimmung der Völker und einen Völkerbund. Die Deutschen hofften später auf einen milden Frieden nach diesen Punkten.",
+    "exercises": [
+     "Warum traten die USA in den Krieg ein?",
+     "Beschreibe die Revolutionen in Russland 1917.",
+     "Was regelte der Frieden von Brest-Litowsk?",
+     "Fasse Wilsons 14 Punkte zusammen.",
+     "Warum gilt 1917 als Epochenjahr?"
+    ],
+    "test": [
+     "Wann traten die USA in den Krieg ein?",
+     "Wer führte die Bolschewiki?",
+     "Welcher Frieden beendete den Krieg im Osten?",
+     "Wer verkündete die 14 Punkte?",
+     "Was löste den Kriegseintritt der USA aus?"
+    ],
+    "steps": [
+     "Nenne die Ereignisse 1917.",
+     "Erkläre ihre Ursachen.",
+     "Beschreibe die Folgen.",
+     "Bewerte die Bedeutung für das 20. Jahrhundert."
+    ],
+    "answers": [
+     "1917",
+     "Lenin",
+     "der Frieden von Brest-Litowsk",
+     "Präsident Wilson",
+     "der uneingeschränkte U-Boot-Krieg"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Kriegsende 1918",
+    "theory": "Im Herbst 1918 war Deutschland militärisch am Ende. Die Oberste Heeresleitung forderte einen Waffenstillstand. Matrosen in Kiel meuterten, die Revolution erfasste das Reich. Am 9. November 1918 wurde die Republik ausgerufen, der Kaiser floh. Am 11. November wurde der Waffenstillstand unterzeichnet. Rund 17 Millionen Menschen waren gestorben.",
+    "sample": "Später verbreitete die Rechte die „Dolchstoßlegende“: Das Heer sei „im Felde unbesiegt“ von der Heimat verraten worden.",
+    "worked": "Die Legende war falsch, denn die Heeresleitung selbst hatte den Waffenstillstand verlangt. Sie belastete die junge Demokratie schwer.",
+    "exercises": [
+     "Beschreibe die militärische Lage 1918.",
+     "Was geschah beim Kieler Matrosenaufstand?",
+     "Widerlege die Dolchstoßlegende mit Fakten.",
+     "Nenne die Opferzahlen des Krieges.",
+     "Warum spricht man von der „Urkatastrophe des 20. Jahrhunderts“?"
+    ],
+    "test": [
+     "Wann wurde die Republik ausgerufen?",
+     "Wann trat der Waffenstillstand in Kraft?",
+     "Wo begann der Matrosenaufstand?",
+     "Was behauptete die Dolchstoßlegende?",
+     "Wie viele Menschen starben etwa?"
+    ],
+    "steps": [
+     "Beschreibe die Lage im Herbst 1918.",
+     "Ordne die Ereignisse im November.",
+     "Prüfe die Dolchstoßlegende an Quellen.",
+     "Beurteile die Folgen für die Republik."
+    ],
+    "answers": [
+     "am 9. November 1918",
+     "am 11. November 1918",
+     "in Kiel",
+     "Das Heer sei von der Heimat verraten worden.",
+     "rund 17 Millionen"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Der Völkermord an den Armeniern",
+    "theory": "Im Osmanischen Reich, einem Verbündeten Deutschlands, wurden ab 1915 Armenier deportiert und ermordet; schätzungsweise bis zu 1,5 Millionen Menschen starben. Deutsche Diplomaten und Offiziere wussten davon, griffen aber nicht ein. Der Bundestag bezeichnete die Verbrechen 2016 als Völkermord.",
+    "sample": "Ein deutscher Botschafter berichtete 1915, die Regierung wolle die armenische Rasse vernichten.",
+    "worked": "Der Bericht zeigt, dass die deutsche Regierung informiert war. Sie stellte das Bündnis über die Menschenrechte.",
+    "exercises": [
+     "Was geschah ab 1915 mit den Armeniern?",
+     "Welche Rolle spielte Deutschland?",
+     "Warum ist die Anerkennung als Völkermord bis heute umstritten?",
+     "Analysiere den Bericht des Botschafters.",
+     "Warum ist Erinnerung an Völkermorde wichtig?"
+    ],
+    "test": [
+     "Ab wann wurden Armenier deportiert?",
+     "In welchem Reich geschah der Völkermord?",
+     "Wie viele Menschen starben schätzungsweise?",
+     "Wann erklärte der Bundestag die Verbrechen zum Völkermord?",
+     "Griff Deutschland ein?"
+    ],
+    "steps": [
+     "Nenne Zeit und Ort der Verbrechen.",
+     "Beschreibe die Verbrechen.",
+     "Erkläre die deutsche Mitverantwortung.",
+     "Diskutiere die Erinnerung heute."
+    ],
+    "answers": [
+     "ab 1915",
+     "im Osmanischen Reich",
+     "bis zu 1,5 Millionen",
+     "2016",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Arbeiterbewegung und Sozialdemokratie",
+    "theory": "Arbeiter organisierten sich in Gewerkschaften und in der Sozialdemokratischen Partei (SPD, 1875/1890). Sie forderten bessere Löhne, kürzere Arbeitszeit und politische Mitbestimmung. 1912 wurde die SPD stärkste Partei im Reichstag.",
+    "sample": "Ein Plakat zum 1. Mai fordert den Achtstundentag.",
+    "worked": "Der 1. Mai wurde zum Kampftag der Arbeiterbewegung. Der Achtstundentag war eine zentrale Forderung, die erst 1918 erreicht wurde.",
+    "exercises": [
+     "Was forderte die Arbeiterbewegung?",
+     "Warum wurde der 1. Mai Feiertag?",
+     "Wie entwickelte sich die SPD trotz Verbot?",
+     "Was ist ein Streik?",
+     "Welche Errungenschaften der Arbeiterbewegung gibt es heute?"
+    ],
+    "test": [
+     "Wann wurde die SPD stärkste Partei?",
+     "Was forderte man am 1. Mai?",
+     "In welchen Organisationen schlossen sich Arbeiter zusammen?",
+     "Wann wurde der Achtstundentag erreicht?",
+     "Welche Partei vertrat die Arbeiter?"
+    ],
+    "steps": [
+     "Nenne Organisationen der Arbeiter.",
+     "Beschreibe ihre Forderungen.",
+     "Zeige ihre Entwicklung.",
+     "Bewerte ihre Erfolge."
+    ],
+    "answers": [
+     "1912",
+     "den Achtstundentag",
+     "in Gewerkschaften und der SPD",
+     "1918",
+     "die SPD"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Frauenbewegung",
+    "theory": "Frauen kämpften um Bildung, Berufstätigkeit und Wahlrecht. Louise Otto-Peters gründete 1865 den Allgemeinen Deutschen Frauenverein. Ab 1908 durften Frauen in Preußen studieren. Das Frauenwahlrecht kam in Deutschland 1918; 1919 wählten Frauen erstmals.",
+    "sample": "Clara Zetkin rief 1911 den ersten Internationalen Frauentag aus.",
+    "worked": "Der Frauentag machte die Forderung nach dem Wahlrecht öffentlich sichtbar. Er wird bis heute am 8. März gefeiert.",
+    "exercises": [
+     "Nenne Forderungen der Frauenbewegung.",
+     "Wer war Louise Otto-Peters?",
+     "Wann durften Frauen in Deutschland erstmals wählen?",
+     "Unterscheide bürgerliche und proletarische Frauenbewegung.",
+     "Welche Gleichberechtigungsfragen gibt es heute noch?"
+    ],
+    "test": [
+     "Wann wurde das Frauenwahlrecht eingeführt?",
+     "Wer rief den Internationalen Frauentag aus?",
+     "Ab wann durften Frauen in Preußen studieren?",
+     "Wann wählten Frauen erstmals?",
+     "Wer gründete 1865 einen Frauenverein?"
+    ],
+    "steps": [
+     "Nenne Ziele der Frauenbewegung.",
+     "Beschreibe wichtige Personen.",
+     "Ordne die Erfolge zeitlich.",
+     "Ziehe Bezüge zu heute."
+    ],
+    "answers": [
+     "1918",
+     "Clara Zetkin",
+     "ab 1908",
+     "1919",
+     "Louise Otto-Peters"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Methode: Statistiken in Geschichte auswerten",
+    "theory": "Statistiken zeigen Entwicklungen in Zahlen, etwa Bevölkerung, Löhne oder Produktion. Man prüft Thema, Zeitraum, Einheiten und Quelle, beschreibt dann Entwicklungen (steigend, fallend, Sprünge), vergleicht Werte und erklärt sie mit historischem Wissen. Grenzen: Statistiken zeigen nicht alles und können lückenhaft sein.",
+    "sample": "Bevölkerung Berlins: 1850 rund 420 000, 1900 rund 1,9 Millionen Einwohner.",
+    "worked": "Die Bevölkerung hat sich in 50 Jahren mehr als vervierfacht. Das lässt sich durch Industrialisierung und Zuwanderung vom Land erklären.",
+    "exercises": [
+     "Nenne die Schritte der Statistikauswertung.",
+     "Berechne das Wachstum Berlins 1850–1900 in Prozent.",
+     "Erstelle ein Diagramm aus einer Tabelle.",
+     "Welche Fragen beantwortet eine Statistik nicht?",
+     "Suche eine Statistik zur Industrialisierung und werte sie aus."
+    ],
+    "test": [
+     "Was prüft man zuerst bei einer Statistik?",
+     "Wie groß war Berlin um 1900 etwa?",
+     "Womit erklärt man das Wachstum Berlins?",
+     "Zeigen Statistiken alles?",
+     "Welche Diagrammart eignet sich für Entwicklungen?"
+    ],
+    "steps": [
+     "Kläre Thema, Zeitraum, Einheit und Quelle.",
+     "Beschreibe die Entwicklung.",
+     "Vergleiche Werte und berechne Veränderungen.",
+     "Erkläre die Entwicklung mit Wissen."
+    ],
+    "answers": [
+     "Thema, Zeitraum, Einheiten und Quelle",
+     "rund 1,9 Millionen Einwohner",
+     "mit Industrialisierung und Zuwanderung",
+     "Nein",
+     "das Liniendiagramm"
+    ]
+   }
+  }
+ }
+}

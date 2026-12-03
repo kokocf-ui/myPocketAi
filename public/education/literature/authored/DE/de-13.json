@@ -1,364 +1,920 @@
 {
+ "schema": "mypocket-literature-authored/v2",
  "country": "DE",
  "stage": "medium",
  "grade": "13",
+ "version": "0b59f96718917f11baf09d32f995b6b57c159d2ba4c8dc4b06b7ad17ad629b07",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-deutsch.pdf",
+ "sourceTitle": "Kerncurriculum gymnasiale Oberstufe Hessen (KCGO) Deutsch, Ausgabe 2024, Qualifikationsphase Q3 „Zäsuren, Umbrüche und Neuanfänge“ (literarische Moderne, Menschenbilder, Neuanfänge 1945 und 1989/90, Kommunikation im Wandel, Migration) und Q4 „Literatur und Rezeption“ (literarisches Leben der Gegenwart, Film und Literatur, Wirkungen und Wertungen); KMK-Bildungsstandards Allgemeine Hochschulreife Deutsch (2012). Verbindliche Themenfelder werden jährlich per Erlass festgelegt; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
- "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf",
- "sourceTitle": "Kerncurriculum gymnasiale Oberstufe Hessen (KCGO, 2024/25) — zentrale Abiturprüfung Deutsch",
- "status": "original-independent-review-pending",
  "labels": [
-  "Originaltests · Deutschland · Prüfungsvorbereitung",
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 13 (Q3/Q4)",
   "Wir lernen",
-  "Originalbeispiel",
+  "Eigenes Beispiel",
   "Erklärung",
   "Übungen",
-  "Prüfe dich",
-  "Originalübungen — keine offizielle Bewertung und kein Schulbuchtext. Lies bei Bedarf mit einer erwachsenen Person.",
-  "Falls du es nicht verstanden hast: mit eigenen Worten, Schritt für Schritt",
-  "Antworten (erst nach dem Abschluss prüfen)"
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q3.1 Literarische Moderne im frühen 20. Jahrhundert",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05"
+   ]
+  },
+  {
+   "title": "Q3.2 Menschenbilder im Wandel",
+   "keys": [
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08"
+   ]
+  },
+  {
+   "title": "Q3.3 Neuanfänge nach 1945 und 1989/90",
+   "keys": [
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12"
+   ]
+  },
+  {
+   "title": "Q3.4 Kommunikation im Wandel",
+   "keys": [
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15"
+   ]
+  },
+  {
+   "title": "Q3.5 Literatur und Sprache im Kontext von Migration",
+   "keys": [
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18"
+   ]
+  },
+  {
+   "title": "Q4 Literatur und Rezeption",
+   "keys": [
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24"
+   ]
+  }
  ],
  "chapters": {
-  "eu-year-de-medium-13-parcurs": {
+  "eu-year-de-medium-13-l01": {
    "de": {
-    "title": "Abiturfahrt Deutsch",
-    "theory": "Das hessische Abitur prüft Deutsch zentral: literarischer Text oder materialgestütztes Schreiben, drei schriftliche Prüfungen (darunter die Leistungskurse) und mündliche Formate. Der Parcours ordnet: Operatoren, Materialgrundlage, Argumentationsziel, Zeitbudget.",
-    "sample": "Schwach: sofort mit der Erörterung beginnen. Stark: Material fünf Minuten strukturieren (Thesen, Belege, Positionen sortieren), dann Gliederung fixieren und schreiben.",
-    "worked": "Methode: Prüfungslogik kennen — der Aufgabentyp diktiert die Architektur; 255 Minuten auf drei Schritte verteilen.",
+    "title": "Jahrhundertwende und Sprachkrise: Hofmannsthals Chandos-Brief",
+    "theory": "Um 1900 geraten Gewissheiten ins Wanken (Nietzsche, Freud, Großstadt, Technik). Hugo von Hofmannsthal lässt in „Ein Brief“ (1902) den fiktiven Lord Chandos schreiben, ihm sei „völlig die Fähigkeit abhanden gekommen, über irgend etwas zusammenhängend zu denken oder zu sprechen“; abstrakte Wörter „zerfielen“ ihm „im Munde wie modrige Pilze“.",
+    "sample": "Chandos kann nicht mehr über Begriffe wie „Geist“ oder „Seele“ sprechen, erlebt aber in einfachen Dingen (einer Gießkanne, einem Käfer) plötzliche Augenblicke tiefer Ergriffenheit.",
+    "worked": "Die Sprachkrise ist zugleich Erkenntniskrise: Sprache scheint die Wirklichkeit nicht mehr zu erfassen – ein Kernthema der Moderne.",
     "exercises": [
-     "Kläre für fünf Typen die geforderte Architektur.",
-     "Sortiere in einem Material Thesen und Belege.",
-     "Verteile das Zeitbudget auf drei Schritte.",
-     "Formuliere zu zwei Aufgaben Leitfragen.",
-     "Gegenlese eine Probe mit Bewertungsraster."
+     "Erläutere die Sprachkrise im Chandos-Brief.",
+     "Untersuche das Bild der „modrigen Pilze“.",
+     "Vergleiche Hofmannsthal mit Nietzsches Sprachkritik.",
+     "Erkläre den Zusammenhang von Sprach- und Erkenntniskrise.",
+     "Beziehe den Brief auf heutige Sprachskepsis."
     ],
     "test": [
-     "Wie viele Prüfungen sind schriftlich?",
-     "Was diktiert die Architektur?",
-     "Wozu dient das Material-Grundieren?",
-     "Wie verteilt man die Zeit?",
-     "Was leistet das Raster beim Gegenlesen?"
+     "Wann erschien der Chandos-Brief?",
+     "Welche Fähigkeit hat Chandos verloren?",
+     "Womit vergleicht er abstrakte Wörter?",
+     "Wann erlebt er Ergriffenheit?",
+     "Welche Gewissheiten wankten um 1900?"
     ],
     "steps": [
-     "Lies die Aufgabe und kläre die Operatoren.",
-     "Strukturiere dann das Material in der Randspalte.",
-     "Schreibe zuletzt nach fixierter Gliederung."
+     "Kläre den historischen Kontext um 1900.",
+     "Untersuche Bilder und Argumentation des Briefes.",
+     "Deute ihn als Ausdruck der Moderne.",
+     "Achtung: Chandos ist eine fiktive Figur, nicht Hofmannsthal selbst."
     ],
     "answers": [
-     "Drei (zwei Leistungskurse und das dritte Fach).",
-     "Der Aufgabentyp.",
-     "Er ordnet Belege, bevor man schreibt.",
-     "Planen, Schreiben, Gegenlesen — klar getrennt.",
-     "Ob Operatoren und Belege erfüllt sind."
+     "1902.",
+     "Zusammenhängend zu denken und zu sprechen.",
+     "Mit modrigen Pilzen.",
+     "In einfachen Dingen wie einer Gießkanne.",
+     "Religiöse, wissenschaftliche und sprachliche Gewissheiten."
     ]
    }
   },
-  "eu-year-de-medium-13-intelegere": {
+  "eu-year-de-medium-13-l02": {
    "de": {
-    "title": "Lesen auf Abiturniveau",
-    "theory": "Abiturtexte sind dicht: Mehrstimmigkeit, Ironie, Zeitbezüge. Lesen heißt: Textsorte und Kontext klären, Schlüsselstellen markieren, Widersprüche als Chance für Deutung sehen.",
-    "sample": "Schwach: „Es geht um Konflikt.“ Stark: „Die Doppelzüngigkeit des Erzählers zeigt sich im Widerspruch zwischen Bericht und Briefstelle — Zeile 8 gegen Zeile 41.“",
-    "worked": "Methode: Erstoverview (Textsorte, Entstehung, Adressat), dann Detaillese mit Randspalte, dann Deutungshypothesen.",
+    "title": "Rilke: „Der Panther“ – das Dinggedicht",
+    "theory": "Rainer Maria Rilke entwickelte das Dinggedicht: Ein Gegenstand oder Tier wird so genau betrachtet, dass sein Wesen sichtbar wird. „Der Panther“ (1902/03, „Im Jardin des Plantes, Paris“) beginnt: „Sein Blick ist vom Vorübergehn der Stäbe / so müd geworden, daß er nichts mehr hält. / Ihm ist, als ob es tausend Stäbe gäbe / und hinter tausend Stäben keine Welt.“",
+    "sample": "In der zweiten Strophe dreht sich der „Tanz von Kraft um eine Mitte, / in der betäubt ein großer Wille steht“.",
+    "worked": "Das Paradox (Tanz und Betäubung) zeigt gefangene Kraft; das Gedicht kann auch als Bild menschlicher Entfremdung gelesen werden.",
     "exercises": [
-     "Kläre zu drei Texten Sorte, Kontext, Adressat.",
-     "Markiere Schlüsselstellen und Widersprüche.",
-     "Formuliere zu jedem Text zwei Hypothesen.",
-     "Analysiere eine Ironie mit Beleg.",
-     "Verknüpfte zwei Textstellen zu einer These."
+     "Untersuche Form und Metrum des Gedichts.",
+     "Erkläre den Begriff Dinggedicht.",
+     "Deute das Bild der tausend Stäbe.",
+     "Interpretiere den Schluss.",
+     "Vergleiche mit einem expressionistischen Gedicht."
     ],
     "test": [
-     "Was gehört zum Overview?",
-     "Wie nutzt man Widersprüche?",
-     "Was ist eine Deutungshypothese?",
-     "Wozu dient die Randspalte?",
-     "Wie verknüpft man Stellen?"
+     "Was ist ein Dinggedicht?",
+     "Wo spielt „Der Panther“?",
+     "Wie wirkt der Blick des Panthers?",
+     "Was steht in der Mitte des Tanzes?",
+     "Wie kann man das Gedicht übertragen deuten?"
     ],
     "steps": [
-     "Fixiere zuerst Textsorte und Kontext.",
-     "Lese dann mit Randspalte zeilenweise.",
-     "Prüfe zuletzt die Hypothesen am Gesamttext."
+     "Beschreibe genau, was gezeigt wird.",
+     "Untersuche Bilder, Klang und Rhythmus.",
+     "Entwickle eine Deutung über das Tier hinaus.",
+     "Achtung: Die genaue Beobachtung ist schon Teil der Aussage."
     ],
     "answers": [
-     "Sorte, Entstehung, Adressat.",
-     "Als Zugang zu tieferen Deutungen.",
-     "Eine prüfbare These zum Text.",
-     "Für Belege und Fragen am Rand.",
-     "Zu einer tragenden These."
+     "Ein Gedicht, das das Wesen eines Dings durch genaue Betrachtung zeigt.",
+     "Im Jardin des Plantes in Paris.",
+     "Müde, er hält nichts mehr.",
+     "Ein betäubter großer Wille.",
+     "Als Bild menschlicher Gefangenschaft oder Entfremdung."
     ]
    }
   },
-  "eu-year-de-medium-13-narativ": {
+  "eu-year-de-medium-13-l03": {
    "de": {
-    "title": "Epik analysieren",
-    "theory": "Erzähltexte im Abitur: Erzählsituation, Zeitgestaltung (Erzählzeit vs. erzählte Zeit), Figurenzeichnung, Raum. Analyse ordnet Befunde zu einer These über das Werk.",
-    "sample": "Schwach: „Der Erzähler erzählt die Geschichte.“ Stark: „Die personale Erzählsituation begrenzt das Wissen auf den Protagonisten und treibt die Spannung durch Unaufgeklärtes.“",
-    "worked": "Methode: Erzähltheoretisches Raster (Wer sagt? Wie schnell? Wie viel weiß die Figur?) anwenden, dann These mit Belegen aufbauen.",
+    "title": "Schnitzler: „Leutnant Gustl“ und der innere Monolog",
+    "theory": "Arthur Schnitzlers Novelle (1900) gilt als erster konsequenter innerer Monolog der deutschsprachigen Literatur. Leutnant Gustl wird in der Konzertgarderobe von einem Bäckermeister beleidigt; da er ihn nicht zum Duell fordern kann, glaubt er, sich nach dem Ehrenkodex töten zu müssen. Am Morgen erfährt er, dass der Bäcker in der Nacht gestorben ist – und ist erleichtert.",
+    "sample": "Gustls Gedanken springen zwischen Angst, Selbstmitleid, Erinnerungen und Banalitäten; am Ende ist der Tod vergessen und er freut sich auf das nächste Duell.",
+    "worked": "Der innere Monolog entlarvt Gustl ohne Kommentar des Erzählers: Sein Ehrbegriff ist hohl, seine Persönlichkeit oberflächlich.",
     "exercises": [
-     "Bestimme Erzählsituationen in drei Texten.",
-     "Berechne Erzählzeit-Verhältnisse in Ausschnitten.",
-     "Zeichne Figuren mit Belegstellen.",
-     "Analysiere Raumbedeutung in einem Auszug.",
-     "Baue eine These mit drei Belegen."
+     "Untersuche Merkmale des inneren Monologs.",
+     "Charakterisiere Gustl anhand seiner Gedanken.",
+     "Erkläre die Kritik am Ehrenkodex.",
+     "Vergleiche den inneren Monolog mit erlebter Rede.",
+     "Schreibe einen inneren Monolog in Gustls Stil."
     ],
     "test": [
-     "Welche Erzählsituationen gibt es?",
-     "Wozu dient der Zeitvergleich?",
-     "Wie zeichnet man Figuren belegt?",
-     "Was kann ein Raum bedeuten?",
-     "Was trägt eine These?"
+     "Wann erschien „Leutnant Gustl“?",
+     "Was ist das Besondere an der Erzählform?",
+     "Warum will Gustl sich töten?",
+     "Was geschieht mit dem Bäcker?",
+     "Was kritisiert Schnitzler?"
     ],
     "steps": [
-     "Setze das Raster zuerst systematisch an.",
-     "Sammle Belege mit Zeilenangaben.",
-     "Formuliere die These erst nach der Sammlung."
+     "Kläre die Situation und den Ehrenkodex.",
+     "Untersuche Gedankensprünge und Sprache.",
+     "Deute die Gesellschaftskritik.",
+     "Achtung: Der Erzähler fehlt – die Kritik entsteht durch Selbstentlarvung."
     ],
     "answers": [
-     "Auktorial, personal, Ich-Erzähler.",
-     "Er zeigt Verknappung oder Dehnung.",
-     "Mit Wortwahl, Verhalten, Fremdwahrnehmung.",
-     "Stimmung, Macht, Wegmarke.",
-     "Beleg, Deutung, Verknüpfung."
+     "1900.",
+     "Konsequenter innerer Monolog.",
+     "Weil er nach dem Ehrenkodex entehrt ist.",
+     "Er stirbt in der Nacht.",
+     "Den hohlen militärischen Ehrbegriff."
     ]
    }
   },
-  "eu-year-de-medium-13-poezie": {
+  "eu-year-de-medium-13-l04": {
    "de": {
-    "title": "Lyrik im Abitur",
-    "theory": "Gedichtanalyse im Abitur: Form und Sprechsituation, Motivtradition (Natur, Stadt, Zeit), Bildlichkeit, Metrum und Klang. Die Deutung schließt an Tradition und Kontext an.",
-    "sample": "Schwach: „Das Gedicht handelt von Natur.“ Stark: „Das Stadtgedicht kehrt das idyllische Naturbild ins Unsägliche: Der Sprecher sucht den Himmel und findet Dächer — die Verschachtelung der Verse spiegelt die Verengung.“",
-    "worked": "Methode: Dreischritt Form—Bild—Kontext, dann Tradition anbinden (Motivgeschichte), dann Thesen in ganzer Prüfungskette.",
+    "title": "Expressionismus vertieft: Gottfried Benn",
+    "theory": "Gottfried Benn, Arzt, schockierte 1912 mit dem Zyklus „Morgue und andere Gedichte“: Er beschrieb Leichen im Sektionssaal in nüchterner Fachsprache und zerstörte so idealisierende Vorstellungen vom Menschen. Typisch für den Expressionismus sind die Ästhetik des Hässlichen, Ich-Dissoziation und Zivilisationskritik.",
+    "sample": "In „Kleine Aster“ steckt ein Arzt einem toten Bierfahrer bei der Sektion eine Blume in die Brusthöhle.",
+    "worked": "Der Kontrast zwischen zarter Blume und kaltem Sektionsvorgang provoziert und stellt die Würde und den Sinn des Menschen in Frage.",
     "exercises": [
-     "Bestimme Sprechsituation und Metrum zweier Gedichte.",
-     "Analysiere Bildketten mit Belegen.",
-     "Verknüpfte ein Gedicht mit seiner Tradition.",
-     "Deute Reimbruch oder Metrumwechsel.",
-     "Schreibe eine komplette Analyse in vier Absätzen."
+     "Untersuche die Ästhetik des Hässlichen bei Benn.",
+     "Analysiere „Kleine Aster“.",
+     "Vergleiche Benn mit van Hoddis.",
+     "Erkläre den Begriff Ich-Dissoziation.",
+     "Erörtere, ob Provokation ein legitimes Kunstmittel ist."
     ],
     "test": [
-     "Was gehört zur Sprechsituation?",
-     "Wie deutet man Bildketten?",
-     "Wozu dient die Motivtradition?",
-     "Was zeigt ein Reimbruch?",
-     "Wie baut man die Analyse auf?"
+     "Wann erschien „Morgue“?",
+     "Welchen Beruf hatte Benn?",
+     "Was geschieht in „Kleine Aster“?",
+     "Was ist die Ästhetik des Hässlichen?",
+     "Welche Wirkung hatte der Zyklus?"
     ],
     "steps": [
-     "Erfasse Form und Sprecher zuerst.",
-     "Deute dann Bildketten im Zusammenhang.",
-     "Binde zuletzt Kontext und Tradition ein."
+     "Kläre den biografischen und historischen Kontext.",
+     "Untersuche Kontraste und Fachsprache.",
+     "Deute die Provokation als Aussage über den Menschen.",
+     "Achtung: Sachlich bleiben, auch wenn Texte schockieren."
     ],
     "answers": [
-     "Wer spricht, zu wem, in welcher Haltung.",
-     "Als zusammenhängende Bildlogik.",
-     "Sie zeigt den Ort des Textes in der Geschichte.",
-     "Aufmerksamkeit und Deutungsvorschlag.",
-     "Form, Bilder, Tradition, These."
+     "1912.",
+     "Arzt.",
+     "Ein Arzt steckt einer Leiche eine Aster in die Brust.",
+     "Die Darstellung des Hässlichen als Kunst.",
+     "Sie schockierte das Publikum."
     ]
    }
   },
-  "eu-year-de-medium-13-dialog": {
+  "eu-year-de-medium-13-l05": {
    "de": {
-    "title": "Dramatik analysieren",
-    "theory": "Drama ist Sprache im Raum: Monolog, Dialog, Regieanweisung, Bühnenbild. Analyse fragt nach Konfliktstruktur und Sprechhandlung — wer gewinnt Wörter, wer verliert Bühne?",
-    "sample": "Schwach: „Die Figuren streiten.“ Stark: „Der Monolog am Aktende bricht den Dialog auf: Die Figur spricht das Publikum an und verliert die Bühne der anderen.“",
-    "worked": "Methode: Sprechhandlungen klassifizieren (behaupten, fragen, befehlen), Konfliktkurve zeichnen, Regieanweisungen als Deutungsangebote lesen.",
+    "title": "Döblin: „Berlin Alexanderplatz“ und die Montagetechnik",
+    "theory": "Alfred Döblins Roman (1929) erzählt von Franz Biberkopf, der nach seiner Entlassung aus dem Gefängnis Tegel „anständig“ werden will, aber in Berlins Unterwelt scheitert. Döblin nutzt die Montagetechnik: Zeitungsausschnitte, Werbung, Liedzeilen, Statistiken, Bibelzitate und Straßenbahnfahrpläne werden in die Erzählung eingefügt.",
+    "sample": "Mitten in Franz’ Weg über den Alexanderplatz erscheinen Fahrpläne der Straßenbahn und Werbetexte.",
+    "worked": "Die Montage bildet die Reizüberflutung der Großstadt formal nach; die Stadt wird selbst zur Hauptfigur.",
     "exercises": [
-     "Klassifiziere Sprechhandlungen in einer Szene.",
-     "Zeichne die Konfliktkurve eines Aktes.",
-     "Deute drei Regieanweisungen.",
-     "Vergleiche Monolog und Dialog einer Figur.",
-     "Analysiere die Bühnenbild-Signale."
+     "Untersuche eine Montagepassage.",
+     "Erkläre die Funktion der Montage.",
+     "Charakterisiere Franz Biberkopf.",
+     "Vergleiche den Großstadtroman mit expressionistischer Großstadtlyrik.",
+     "Analysiere eine Szene aus der Verfilmung."
     ],
     "test": [
-     "Was zeigt Sprechhandlung?",
-     "Was ist eine Konfliktkurve?",
-     "Wie liest man Regieanweisung?",
-     "Was trennt Monolog und Dialog?",
-     "Was kann das Bühnenbild bedeuten?"
+     "Wann erschien „Berlin Alexanderplatz“?",
+     "Wer ist Franz Biberkopf?",
+     "Was ist Montagetechnik?",
+     "Was wird montiert?",
+     "Welche Funktion hat die Montage?"
     ],
     "steps": [
-     "Markiere Sprechhandlungen mit Symbolen.",
-     "Zeichne dann die Kurve mit Punkten.",
-     "Deute zuletzt die Bühnensignale."
+     "Kläre Handlung und Hauptfigur.",
+     "Untersuche montierte Elemente.",
+     "Deute den Zusammenhang von Form und Großstadterfahrung.",
+     "Achtung: Die Montage ist kein Fehler, sondern bewusste Form."
     ],
     "answers": [
-     "Absicht und Macht im Gespräch.",
-     "Aufstieg und Fall des Konflikts.",
-     "Als Deutungsangebote der Textlage.",
-     "Öffnung zum Publikum vs. Bindung.",
-     "Ort, Macht, Stimmung, Zeit."
+     "1929.",
+     "Ein entlassener Häftling, der anständig werden will.",
+     "Das Einfügen fremder Textteile.",
+     "Zeitungen, Werbung, Lieder, Fahrpläne.",
+     "Sie bildet die Reizüberflutung der Großstadt nach."
     ]
    }
   },
-  "eu-year-de-medium-13-vocabular": {
+  "eu-year-de-medium-13-l06": {
    "de": {
-    "title": "Fachsprachlich präzis",
-    "theory": "Abiturdeutsch lebt von Fachterminologie, die den Befund präzise macht: Anapher, Chiasmus, Ironie, Erzählsituation, Sprechhandlung. Begriffe ohne Beleg sind Schmuck; Beleg ohne Begriff ist Verpasstes.",
-    "sample": "Schwach: „Wortwiederholung am Satzanfang.“ Stark: „Anapher in den Versen 3–5 verstärkt die Klage rhythmisierend.“",
-    "worked": "Methode: Terminologie-Palette pro Gattung pflegen und immer als Paar verwenden: Begriff + Zeilenbeleg.",
+    "title": "Menschenbilder: ein Überblick",
+    "theory": "Literatur verhandelt die Frage, was der Mensch ist: In der Aufklärung ein vernunftbegabtes, mündiges Wesen; im Naturalismus durch Milieu und Vererbung bestimmt; bei Freud von Unbewusstem gesteuert; im Existenzialismus (Sartre) „zur Freiheit verurteilt“ und für sich selbst verantwortlich; in der Gegenwart zunehmend im Verhältnis zu Technik und künstlicher Intelligenz.",
+    "sample": "Sartre: „Der Mensch ist nichts anderes als das, wozu er sich macht.“",
+    "worked": "Diese existenzialistische Position betont Freiheit und Verantwortung – ein Gegenentwurf zum Determinismus des Naturalismus.",
     "exercises": [
-     "Präge dir je fünf Begriffe pro Gattung ein.",
-     "Setze in zehn Sätzen Begriff und Beleg.",
-     "Ersetze Alltagsbegriffe durch Fachbegriffe.",
-     "Prüfe einen Analysentext auf Begriffsmissbrauch.",
-     "Baue eine eigene Begriffs-Palette mit Beispielen."
+     "Ordne Zitate verschiedenen Menschenbildern zu.",
+     "Vergleiche das aufklärerische und das naturalistische Menschenbild.",
+     "Erläutere Sartres Position.",
+     "Untersuche das Menschenbild in einem literarischen Text.",
+     "Erörtere, welches Menschenbild dich überzeugt."
     ],
     "test": [
-     "Warum Fachbegriffe mit Beleg?",
-     "Was ist eine Begriffs-Palette?",
-     "Was ist Begriffsmissbrauch?",
-     "Wozu dienen Gattungspaletten?",
-     "Wie vermeidet man Schmuck ohne Beleg?"
+     "Welches Menschenbild hat die Aufklärung?",
+     "Was besagt der Determinismus?",
+     "Was meint Sartre mit „zur Freiheit verurteilt“?",
+     "Welche Rolle spielt das Unbewusste bei Freud?",
+     "Welche neue Frage stellt die Gegenwart?"
     ],
     "steps": [
-     "Sammle Begriffe gattungsweise.",
-     "Übe das Paar Begriff+Beleg.",
-     "Prüfe jeden Satz: trägt der Begriff?"
+     "Kläre die Grundannahmen jedes Menschenbilds.",
+     "Untersuche, wie ein Text den Menschen darstellt.",
+     "Ordne zu und beurteile.",
+     "Achtung: Texte enthalten oft gemischte Menschenbilder."
     ],
     "answers": [
-     "Sie machen den Befund prüfbar.",
-     "Vorbereitete Liste mit Eigenbeispielen.",
-     "Begriffe, die den Befund verstellen.",
-     "Schneller Zugriff in der Prüfung.",
-     "Jeder Begriff trägt einen Zeilenbeleg."
+     "Vernunftbegabt und mündig.",
+     "Der Mensch ist durch äußere Faktoren bestimmt.",
+     "Der Mensch muss sich selbst entwerfen und verantworten.",
+     "Es steuert unser Handeln mit.",
+     "Das Verhältnis zu Technik und KI."
     ]
    }
   },
-  "eu-year-de-medium-13-exprimare": {
+  "eu-year-de-medium-13-l07": {
    "de": {
-    "title": "Wissenschaftlicher Schreibstil",
-    "theory": "Der Abiturstil ist wissenschaftlich genügsam und genau: These, Beleg, Deutung, Überleitung — ohne rhetorische Blähe. Abgestufte Verben kalibrieren: „zeigt“, „deutet an“, „lässt vermuten“.",
-    "sample": "Schwach: „Deshalb ist der Text ganz wichtig und tief.“ Stark: „Der Text deutet eine Wende an: der Konjunktiv in Vers 9 relativiert die vorige Behauptung.“",
-    "worked": "Methode: Jede Behauptung einer Prüfung unterziehen: Beleg? Grad? Funktion im Ganzen? Was nicht trägt, wird abgestuft oder gestrichen.",
+    "title": "Max Frisch: „Homo faber“",
+    "theory": "Max Frischs Roman (1957) ist der „Bericht“ des Ingenieurs Walter Faber, der an Technik und Wahrscheinlichkeit glaubt: „Ich glaube nicht an Fügung und Schicksal, als Techniker bin ich gewohnt, mit den Formeln der Wahrscheinlichkeit zu rechnen.“ Eine Kette von Zufällen führt ihn zu Sabeth, in die er sich verliebt – sie ist, ohne dass er es weiß, seine Tochter.",
+    "sample": "Faber hält Gefühle und Natur für Störungen; erst nach Sabeths Tod beginnt er, das Leben sinnlich wahrzunehmen.",
+    "worked": "Der Roman kritisiert ein rein technisches Weltbild; Fabers Selbstbild als rationaler Mensch erweist sich als Selbsttäuschung.",
     "exercises": [
-     "Kalibriere zehn Aussagen mit abgestuften Verben.",
-     "Schreibe fünf Nominalkonstruktionen um.",
-     "Prüfe die Gliederung von vier Absätzen.",
-     "Schreibe eine Überleitung zwischen zwei Belegen.",
-     "Kürze einen Text um ein Drittel ohne Verlust."
+     "Untersuche Fabers Weltbild an Zitaten.",
+     "Erkläre die Bedeutung des Zufalls.",
+     "Analysiere die Erzählform „Bericht“.",
+     "Vergleiche Faber am Anfang und am Ende.",
+     "Erörtere die Aktualität der Technikkritik."
     ],
     "test": [
-     "Was macht den Stil prüfbar?",
-     "Wie kalibriert man Aussagen?",
-     "Wozu dient die Überleitung?",
-     "Was leistet Kürzen?",
-     "Warum Verbkonstruktionen?"
+     "Wann erschien „Homo faber“?",
+     "Welchen Beruf hat Faber?",
+     "Woran glaubt er?",
+     "Wer ist Sabeth?",
+     "Was kritisiert der Roman?"
     ],
     "steps": [
-     "Prüfe zuerst Beleg und Grad.",
-     "Stufe dann Behauptungen ab oder an.",
-     "Kürze zuletzt Füllphrasen."
+     "Kläre Handlung und Erzählform.",
+     "Untersuche Fabers Selbst- und Weltbild.",
+     "Deute seine Entwicklung.",
+     "Achtung: Faber ist ein unzuverlässiger Erzähler, der sich rechtfertigt."
     ],
     "answers": [
-     "Belegte, abgestufte, funktionale Sätze.",
-     "Mit Verben, deren Kraft zum Beleg passt.",
-     "Sie hält die Argumentkette sichtbar.",
-     "Es zeigt, was wirklich trägt.",
-     "Sie tragen das Geschehen sichtbar."
+     "1957.",
+     "Ingenieur.",
+     "An Technik und Wahrscheinlichkeit.",
+     "Seine Tochter.",
+     "Ein rein technisches Weltbild."
     ]
    }
   },
-  "eu-year-de-medium-13-redactare": {
+  "eu-year-de-medium-13-l08": {
    "de": {
-    "title": "Materialgestütztes Schreiben",
-    "theory": "Materialgestütztes Schreiben (informierend oder erörtern): Material auswerten, Positionen ordnen, eigenes Urteil begründen. Die Architektur: Einleitung mit Frage, Auswertung, Erörterung, Fazit.",
-    "sample": "Schwach: Material nacherzählen. Stark: zwei Positionen aus dem Material gegenüberstellen, mit eigenen Argumenten wägen und ein begründetes Urteil fällen.",
-    "worked": "Methode: Material in der Randspalte sortieren (These / Beleg / Position), dann Erörterung mit Pro und Kontra symmetrisch aufbauen.",
+    "title": "Juli Zeh: „Corpus Delicti“",
+    "theory": "Juli Zehs Roman (2009) entwirft einen Staat in der Mitte des 21. Jahrhunderts, die „Methode“, in dem Gesundheit oberste Bürgerpflicht ist: Schlaf, Ernährung und Sport werden überwacht. Die Biologin Mia Holl gerät in Konflikt mit dem System, nachdem ihr Bruder Moritz zu Unrecht verurteilt wurde und Selbstmord begangen hat.",
+    "sample": "Der Ideologe Heinrich Kramer verteidigt die Methode als vernünftig und fürsorglich; Mia beginnt, das Recht auf Selbstbestimmung einzufordern.",
+    "worked": "Die Dystopie zeigt, wie Fürsorge in Kontrolle umschlagen kann; sie verhandelt das Verhältnis von Sicherheit und Freiheit.",
     "exercises": [
-     "Sortiere ein Material in drei Spalten.",
-     "Schreibe eine Einleitung mit Leitfrage.",
-     "Wäge zwei Positionen mit Belegen ab.",
-     "Formuliere ein begründetes Urteil.",
-     "Gegenlese die Symmetrie der Erörterung."
+     "Untersuche die Darstellung des Staates „Methode“.",
+     "Vergleiche Mia und Kramer.",
+     "Erkläre Merkmale einer Dystopie.",
+     "Stelle Bezüge zur Gegenwart her.",
+     "Erörtere: Darf der Staat Gesundheit erzwingen?"
     ],
     "test": [
-     "Was ist materialgestützt?",
-     "Wozu die Randspalte?",
-     "Wie wägt man ab?",
-     "Was macht ein Urteil begründet?",
-     "Was prüft die Symmetrie?"
+     "Wann erschien „Corpus Delicti“?",
+     "Was ist die „Methode“?",
+     "Wer ist Mia Holl?",
+     "Was geschah mit Moritz?",
+     "Welches Spannungsfeld verhandelt der Roman?"
     ],
     "steps": [
-     "Sortiere zuerst Thesen und Belege.",
-     "Wäge dann symmetrisch Pro und Kontra.",
-     "Urteile zuletzt mit dem stärksten Einwand."
+     "Kläre das Gesellschaftsmodell des Romans.",
+     "Untersuche die Figurenkonstellation.",
+     "Deute die Dystopie im Gegenwartsbezug.",
+     "Achtung: Argumente beider Seiten ernst nehmen."
     ],
     "answers": [
-     "Das Material trägt Belege, nicht Nacherzählung.",
-     "Sie ordnet Belege vor dem Schreiben.",
-     "Mit Belegen aus dem Material.",
-     "Mit stärkstem Gegenargument.",
-     "Gleiche Anzahl und Kraft der Argumente."
+     "2009.",
+     "Ein Staat, der Gesundheit überwacht.",
+     "Eine Biologin, die gegen das System kämpft.",
+     "Er wurde verurteilt und nahm sich das Leben.",
+     "Sicherheit gegen Freiheit."
     ]
    }
   },
-  "eu-year-de-medium-13-interpretare": {
+  "eu-year-de-medium-13-l09": {
    "de": {
-    "title": "Ganzheitliche Deutung",
-    "theory": "Interpretation im Abitur verbindet Analyse und Deutung zu einer These über das Ganze: Werkkontext, Formbefunde, Wirkungsanalyse, bewertendes Urteil mit Selbstkritik.",
-    "sample": "Schwach: Analyse und Deutung in zwei getrennten Häusern. Stark: jeder Formbefund trägt sofort seine Deutung — „die Personalsituation begrenzt Wissen (Befund) und erzeugt Mitgefühl (Wirkung).“",
-    "worked": "Methode: Viererbande — Kontext, Form, Wirkung, Urteil — in jedem Absatz durchlaufen, dann Fazit, das die eigene Deutung begrenzt.",
+    "title": "Nach 1945: Gruppe 47 und Kahlschlag",
+    "theory": "Nach dem Zweiten Weltkrieg suchten junge Autoren eine neue, von der NS-Propaganda unbelastete Sprache („Kahlschlag“). Die von Hans Werner Richter 1947 gegründete „Gruppe 47“ wurde zum wichtigsten Forum der westdeutschen Literatur (Heinrich Böll, Ilse Aichinger, Günter Grass, Ingeborg Bachmann).",
+    "sample": "Wolfgang Weyrauch forderte 1949 eine Literatur des Kahlschlags, die „von vorn“ anfängt.",
+    "worked": "Der Neuanfang wird als sprachliche Reinigung verstanden; die nüchterne Sprache ist zugleich moralische Haltung.",
     "exercises": [
-     "Verknüpfte in drei Absätzen Befund und Wirkung.",
-     "Schreibe ein Fazit mit Selbstbegrenzung.",
-     "Analysiere einen Werkkontext knapp.",
-     "Prüfe eine Interpretation auf Verknüpfung.",
-     "Formuliere eine Gesamtthese."
+     "Erläutere den Begriff Kahlschlag.",
+     "Recherchiere die Arbeitsweise der Gruppe 47.",
+     "Untersuche einen Text eines Mitglieds.",
+     "Vergleiche Kahlschlag- und Trümmerliteratur.",
+     "Diskutiere, ob ein völliger Neuanfang möglich war."
     ],
     "test": [
-     "Was verbindet Interpretation?",
-     "Wozu Selbstbegrenzung?",
-     "Wie knapp ist Kontext?",
-     "Was prüft die Verknüpfung?",
-     "Was trägt die Gesamtthese?"
+     "Wer gründete die Gruppe 47?",
+     "Wann wurde sie gegründet?",
+     "Was bedeutet Kahlschlag?",
+     "Nenne zwei Mitglieder.",
+     "Was forderte Weyrauch?"
     ],
     "steps": [
-     "Verbinde in jedem Absatz Befund und Wirkung.",
-     "Begrenze die Deutung im Fazit.",
-     "Halte die Gesamtthese im Blick."
+     "Kläre den historischen Kontext 1945–1950.",
+     "Untersuche Programm und Texte.",
+     "Beurteile den Anspruch eines Neuanfangs.",
+     "Achtung: Personelle Kontinuitäten nach 1945 mitbedenken."
     ],
     "answers": [
-     "Befund, Wirkung, Urteil in einem Zug.",
-     "Sie zeigt Bewusstsein von Deutungsgrenzen.",
-     "Kurz, aber tragfähig.",
-     "Ob kein Befund verwaist bleibt.",
-     "Alle Belege und Deutungen."
+     "Hans Werner Richter.",
+     "1947.",
+     "Ein sprachlicher Neuanfang ohne belastete Sprache.",
+     "Heinrich Böll und Ingeborg Bachmann.",
+     "Eine Literatur, die von vorn anfängt."
     ]
    }
   },
-  "eu-year-de-medium-13-verificare": {
+  "eu-year-de-medium-13-l10": {
    "de": {
-    "title": "Prüfungstechnik perfektionieren",
-    "theory": "Letzte Ebene: Gegenlese als Bewertungsraster — Operatoren erfüllt? Belege vorhanden? Architektur sichtbar? Sprachrichtigkeit? Zeitreserven? Abgabe erst nach dem Raster.",
-    "sample": "Schwach: nach dem Schreiben sofort abgeben. Stark: fünf Minuten Rasterlauf am Ende — Operatoren abhaken, Belege zählen, Überleitungen prüfen, Schluss gewichten.",
-    "worked": "Methode: eigenes Raster vor der Prüfung schreiben und in Probeprüfungen trainieren, bis es automatisch läuft.",
+    "title": "Paul Celan: „Todesfuge“",
+    "theory": "Paul Celans Gedicht (entstanden um 1944/45, veröffentlicht 1948) erinnert an die Vernichtung der Juden. Es ist wie eine musikalische Fuge gebaut: Motive wie „Schwarze Milch der Frühe“ und „der Tod ist ein Meister aus Deutschland“ kehren variiert wieder. Adornos Satz, nach Auschwitz ein Gedicht zu schreiben, sei barbarisch, löste eine lange Debatte aus.",
+    "sample": "Das Oxymoron „Schwarze Milch der Frühe“ verkehrt das Lebensspendende ins Tödliche.",
+    "worked": "Die Wiederholungen der Fugenform erzeugen Unentrinnbarkeit; das Gedicht verweigert Trost.",
     "exercises": [
-     "Schreibe dein persönliches Prüfungsraster.",
-     "Teste es in einer Probe unter Zeitdruck.",
-     "Prüfe drei Probeprüfungen mit dem Raster.",
-     "Zähle Belege in jedem Absatz.",
-     "Prüfe die Schlussgewichtung zweier Arbeiten."
+     "Untersuche die Fugenform.",
+     "Deute das Oxymoron „Schwarze Milch“.",
+     "Analysiere die Gegenüberstellung von Margarete und Sulamith.",
+     "Erläutere Adornos Satz und die Debatte.",
+     "Schreibe eine Interpretation."
     ],
     "test": [
-     "Was prüft das Raster zuerst?",
-     "Warum unter Zeitdruck proben?",
-     "Wozu Belege zählen?",
-     "Was ist Schlussgewichtung?",
-     "Wann wird abgegeben?"
+     "Wann wurde „Todesfuge“ veröffentlicht?",
+     "Was ist eine Fuge?",
+     "Was ist ein Oxymoron?",
+     "Wie lautet ein Leitmotiv?",
+     "Was sagte Adorno über Lyrik nach Auschwitz?"
     ],
     "steps": [
-     "Schreibe das Raster in Friedenszeiten.",
-     "Probiere es zweimal unter Zeitdruck.",
-     "Verfeinere es nach jeder Probe."
+     "Kläre den historischen Bezug.",
+     "Untersuche Form, Motive und Wiederholungen.",
+     "Deute das Gedicht als Erinnerungsarbeit.",
+     "Achtung: Mit Respekt und präziser Sprache über den Holocaust schreiben."
     ],
     "answers": [
-     "Operatoren-Erfüllung.",
-     "Training macht den Lauf automatisch.",
-     "Jeder Absatz braucht tragende Belege.",
-     "Ob das Urteil aufwiegt.",
-     "Nach dem vollständigen Rasterlauf."
+     "1948.",
+     "Ein mehrstimmiges Musikstück mit wiederkehrenden Themen.",
+     "Eine Verbindung widersprüchlicher Begriffe.",
+     "Der Tod ist ein Meister aus Deutschland.",
+     "Es sei barbarisch, nach Auschwitz ein Gedicht zu schreiben."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Wendeliteratur: Volker Braun „Das Eigentum“",
+    "theory": "Nach dem Mauerfall 1989 und der Wiedervereinigung 1990 verarbeiteten Autoren den Umbruch. Volker Brauns Gedicht „Das Eigentum“ (1990) beginnt: „Da bin ich noch: mein Land geht in den Westen.“ Es zitiert Büchners Losung „Friede den Hütten! Krieg den Palästen!“ in umgekehrter Form: „KRIEG DEN HÜTTEN FRIEDE DEN PALÄSTEN.“",
+    "sample": "Das lyrische Ich bleibt, während sein Land „geht“ – eine Umkehrung der gewohnten Bewegung von Menschen.",
+    "worked": "Das Gedicht drückt Verlust und Enttäuschung über das Ende der DDR-Utopie aus; die umgekehrte Büchner-Losung kritisiert den Sieg des Kapitalismus.",
+    "exercises": [
+     "Untersuche den ersten Vers.",
+     "Deute die umgekehrte Büchner-Losung.",
+     "Erkläre den Begriff Wendeliteratur.",
+     "Vergleiche zwei Texte über die Wende.",
+     "Erörtere, wessen Perspektive das Gedicht zeigt."
+    ],
+    "test": [
+     "Wann erschien „Das Eigentum“?",
+     "Wie lautet der erste Vers?",
+     "Welche Losung wird umgekehrt?",
+     "Von wem stammt die Originallosung?",
+     "Welche Haltung zeigt das Gedicht?"
+    ],
+    "steps": [
+     "Kläre den historischen Kontext 1989/90.",
+     "Untersuche Bilder und intertextuelle Bezüge.",
+     "Deute die Haltung des lyrischen Ichs.",
+     "Achtung: Verschiedene Sichtweisen auf die Wende anerkennen."
+    ],
+    "answers": [
+     "1990.",
+     "Da bin ich noch: mein Land geht in den Westen.",
+     "Friede den Hütten! Krieg den Palästen!",
+     "Georg Büchner.",
+     "Verlust und Enttäuschung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Thomas Brussig: „Am kürzeren Ende der Sonnenallee“",
+    "theory": "Brussigs Roman (1999) erzählt humorvoll von Micha Kuppisch und seinen Freunden, die in den 1970er-Jahren am Ostberliner Ende der Sonnenallee direkt an der Mauer leben. Rockmusik, verbotene Platten, erste Liebe und Alltagsschikanen stehen im Mittelpunkt. Der Text löste eine Debatte über „Ostalgie“ aus.",
+    "sample": "Micha schreibt Tagebücher, die er nachträglich fälscht, um seine Vergangenheit „schöner“ zu machen.",
+    "worked": "Das Motiv der gefälschten Tagebücher reflektiert, wie Erinnerung konstruiert wird – ein Schlüssel zur Ostalgie-Debatte.",
+    "exercises": [
+     "Untersuche die humorvolle Erzählweise.",
+     "Erkläre den Begriff Ostalgie.",
+     "Deute das Motiv der gefälschten Tagebücher.",
+     "Vergleiche mit Brauns „Das Eigentum“.",
+     "Vergleiche den Roman mit dem Film „Sonnenallee“ (1999)."
+    ],
+    "test": [
+     "Wann erschien der Roman?",
+     "Wo spielt er?",
+     "Wer ist Micha Kuppisch?",
+     "Was ist Ostalgie?",
+     "Was zeigen die gefälschten Tagebücher?"
+    ],
+    "steps": [
+     "Kläre Handlung und Zeitbezug.",
+     "Untersuche Humor und Erinnerungsmotive.",
+     "Beurteile die Darstellung der DDR.",
+     "Achtung: Humor kann verharmlosen oder entlarven – beides prüfen."
+    ],
+    "answers": [
+     "1999.",
+     "Am Ostberliner Ende der Sonnenallee an der Mauer.",
+     "Ein Jugendlicher in Ostberlin.",
+     "Nostalgische Verklärung der DDR.",
+     "Dass Erinnerung konstruiert wird."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Medienwandel und Kommunikation",
+    "theory": "Jeder Medienwechsel veränderte Kommunikation: Schrift, Buchdruck (Gutenberg um 1450), Zeitung, Rundfunk, Fernsehen, Internet. Marshall McLuhan formulierte 1964: „The medium is the message“ – das Medium selbst prägt, wie wir denken und kommunizieren. Heute verändern soziale Netzwerke und künstliche Intelligenz Öffentlichkeit und Sprache.",
+    "sample": "Ein Thema wird in einer Zeitung ausführlich begründet, in einem Kurzvideo in 30 Sekunden zugespitzt.",
+    "worked": "Das Medium bestimmt Länge, Tiefe und Wirkung der Botschaft – McLuhans These wird anschaulich.",
+    "exercises": [
+     "Erkläre McLuhans These an einem Beispiel.",
+     "Vergleiche Buchdruck und Internet als Medienrevolutionen.",
+     "Untersuche, wie ein Thema in verschiedenen Medien dargestellt wird.",
+     "Erörtere die Folgen kurzer Formate für die Debattenkultur.",
+     "Schreibe einen Essay zum Medienwandel."
+    ],
+    "test": [
+     "Was bedeutet „The medium is the message“?",
+     "Wann erfand Gutenberg den Buchdruck?",
+     "Wie unterscheiden sich Zeitung und Kurzvideo?",
+     "Welche neuen Medien verändern Kommunikation heute?",
+     "Wann formulierte McLuhan seine These?"
+    ],
+    "steps": [
+     "Bestimme das Medium und seine Merkmale.",
+     "Untersuche, wie es die Botschaft formt.",
+     "Beurteile Chancen und Risiken.",
+     "Achtung: Kulturpessimismus und Technikbegeisterung kritisch prüfen."
+    ],
+    "answers": [
+     "Das Medium prägt Denken und Kommunikation.",
+     "Um 1450.",
+     "Ausführlich gegenüber zugespitzt.",
+     "Soziale Netzwerke und künstliche Intelligenz.",
+     "1964."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Digitale Kommunikation analysieren",
+    "theory": "Digitale Kommunikation ist schnell, oft multimodal (Text, Bild, Emoji, Video) und öffentlich. Phänomene: Hashtags, Memes, Shitstorms, Echokammern, Algorithmen. Wir untersuchen Kommunikationsverhalten mit Modellen (Schulz von Thun, Watzlawick) und bewerten Risiken wie Hassrede und Desinformation.",
+    "sample": "Ein harmloser Beitrag wird aus dem Kontext gerissen und löst einen Shitstorm aus.",
+    "worked": "Fehlender Kontext, Geschwindigkeit und Algorithmen verstärken Missverständnisse; die Beziehungsebene eskaliert.",
+    "exercises": [
+     "Analysiere einen Online-Konflikt mit einem Kommunikationsmodell.",
+     "Erkläre den Begriff Echokammer.",
+     "Untersuche die Funktion von Memes.",
+     "Entwickle Regeln für faire Online-Kommunikation.",
+     "Erörtere die Verantwortung von Plattformen."
+    ],
+    "test": [
+     "Was bedeutet multimodal?",
+     "Was ist ein Shitstorm?",
+     "Was ist eine Echokammer?",
+     "Warum eskaliert der Konflikt im Beispiel?",
+     "Welche Risiken hat digitale Kommunikation?"
+    ],
+    "steps": [
+     "Beschreibe die Kommunikationssituation.",
+     "Wende ein Kommunikationsmodell an.",
+     "Bewerte Ursachen und Folgen.",
+     "Achtung: Keine realen Personen bloßstellen."
+    ],
+    "answers": [
+     "Mehrere Zeichensysteme zugleich.",
+     "Eine Welle öffentlicher Empörung im Netz.",
+     "Ein Raum, in dem man nur Gleichgesinnte hört.",
+     "Kontextverlust und schnelle Verbreitung.",
+     "Hassrede und Desinformation."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Sprachwandel in der Gegenwart",
+    "theory": "Die Gegenwartssprache verändert sich durch Entlehnungen (Anglizismen), neue Wortbildungen, Einfluss digitaler Kommunikation, Mehrsprachigkeit und gesellschaftliche Debatten. Sprachwandel ist normal; die Sprachwissenschaft beschreibt ihn, statt ihn pauschal als Verfall zu bewerten.",
+    "sample": "Das Verb „googeln“ wurde 2004 in den Duden aufgenommen; es zeigt, wie Markennamen zu Alltagswörtern werden.",
+    "worked": "Die Aufnahme in den Duden dokumentiert einen Sprachgebrauch, sie schreibt ihn nicht vor.",
+    "exercises": [
+     "Sammle Neologismen der letzten Jahre.",
+     "Untersuche einen sprachkritischen Text zum Sprachverfall.",
+     "Erkläre Ursachen des Sprachwandels.",
+     "Vergleiche deskriptive und präskriptive Positionen.",
+     "Erörtere: Verfällt die deutsche Sprache?"
+    ],
+    "test": [
+     "Was ist ein Neologismus?",
+     "Wann kam „googeln“ in den Duden?",
+     "Wodurch verändert sich Gegenwartssprache?",
+     "Bewertet die Sprachwissenschaft Wandel als Verfall?",
+     "Was dokumentiert der Duden?"
+    ],
+    "steps": [
+     "Sammle Beispiele für Wandel.",
+     "Erkläre Ursachen und Mechanismen.",
+     "Beurteile Positionen zum Sprachwandel.",
+     "Achtung: Beschreibung und Bewertung trennen."
+    ],
+    "answers": [
+     "Ein neu gebildetes Wort.",
+     "2004.",
+     "Durch Entlehnung, Digitalisierung, Mehrsprachigkeit.",
+     "Nein, sie beschreibt ihn.",
+     "Den tatsächlichen Sprachgebrauch."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Migrationsliteratur und interkulturelles Erzählen",
+    "theory": "Seit den 1960er-Jahren schreiben Autoren mit Migrationsgeschichte auf Deutsch und erweitern die Literatur um neue Perspektiven, Themen (Herkunft, Zugehörigkeit, Fremdheit, Sprache) und Mehrsprachigkeit. Begriffe wie „Gastarbeiterliteratur“ wurden später durch „interkulturelle“ oder einfach „deutschsprachige Literatur“ ersetzt.",
+    "sample": "Emine Sevgi Özdamar erzählt in „Die Brücke vom Goldenen Horn“ (1998) von einer jungen Türkin, die in den 1960er-Jahren in Berlin arbeitet und Deutsch lernt.",
+    "worked": "Sprache erscheint zugleich als Hindernis und als Weg zur Selbstfindung; die Perspektive bereichert die deutsche Literatur.",
+    "exercises": [
+     "Untersuche Themen der Migrationsliteratur.",
+     "Erkläre den Wandel der Begriffe.",
+     "Analysiere einen Auszug zu Fremdheit und Sprache.",
+     "Vergleiche zwei Generationen von Autoren.",
+     "Erörtere, ob der Begriff Migrationsliteratur sinnvoll ist."
+    ],
+    "test": [
+     "Seit wann gibt es Migrationsliteratur auf Deutsch?",
+     "Welche Themen sind typisch?",
+     "Wer schrieb „Die Brücke vom Goldenen Horn“?",
+     "Warum wurde „Gastarbeiterliteratur“ ersetzt?",
+     "Welche Rolle spielt Sprache?"
+    ],
+    "steps": [
+     "Kläre den historischen Hintergrund der Migration.",
+     "Untersuche Themen und Sprache der Texte.",
+     "Beurteile Begriffe und Perspektiven.",
+     "Achtung: Autoren nicht auf ihre Herkunft reduzieren."
+    ],
+    "answers": [
+     "Seit den 1960er-Jahren.",
+     "Herkunft, Zugehörigkeit, Fremdheit, Sprache.",
+     "Emine Sevgi Özdamar.",
+     "Er war einengend und abwertend.",
+     "Hindernis und Weg zur Selbstfindung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Saša Stanišić: „Herkunft“",
+    "theory": "Saša Stanišić, 1978 in Višegrad (Bosnien) geboren, floh 1992 vor dem Krieg nach Heidelberg. Sein Buch „Herkunft“ (2019, Deutscher Buchpreis) verbindet autobiografisches Erzählen mit Fiktion, Erinnerung mit dem Nachdenken über Erinnerung. Am Ende bietet es ein Spiel mit verschiedenen Enden zur Auswahl an.",
+    "sample": "Der Erzähler fragt, ob Herkunft ein Zufall sei, den man sich nicht ausgesucht hat – und warum sie trotzdem so viel zählt.",
+    "worked": "Das Buch hinterfragt die Bedeutung von Herkunft für Identität und zeigt Erinnerung als lückenhaft und gestaltbar.",
+    "exercises": [
+     "Untersuche die Verbindung von Autobiografie und Fiktion.",
+     "Erkläre die Bedeutung des Titels.",
+     "Analysiere das Spiel mit den Enden.",
+     "Vergleiche mit Özdamar.",
+     "Schreibe einen Essay über Herkunft und Identität."
+    ],
+    "test": [
+     "Wo wurde Stanišić geboren?",
+     "Wann floh er nach Deutschland?",
+     "Welchen Preis erhielt „Herkunft“?",
+     "Was ist das Besondere am Ende des Buches?",
+     "Welche Frage stellt der Erzähler?"
+    ],
+    "steps": [
+     "Kläre den biografischen Hintergrund.",
+     "Untersuche Erzählform und Erinnerungsreflexion.",
+     "Deute die Aussage über Herkunft.",
+     "Achtung: Erzähler und Autor nicht vorschnell gleichsetzen."
+    ],
+    "answers": [
+     "In Višegrad (Bosnien).",
+     "1992.",
+     "Den Deutschen Buchpreis 2019.",
+     "Man kann zwischen verschiedenen Enden wählen.",
+     "Ob Herkunft ein Zufall ist."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Mehrsprachigkeit und Kiezdeutsch",
+    "theory": "Mehrsprachigkeit ist für viele Menschen Alltag. In mehrsprachigen Stadtvierteln entstand „Kiezdeutsch“, das die Sprachwissenschaftlerin Heike Wiese als Dialekt mit eigenen Regeln beschreibt (z. B. „Lassma Kino gehen“, Wegfall von Artikeln und Präpositionen). Debatten fragen, ob es sich um Sprachverfall oder Sprachkreativität handelt.",
+    "sample": "„Lassma Kino gehen“ statt „Lass uns ins Kino gehen“: „lassma“ ist eine neue, feste Aufforderungspartikel.",
+    "worked": "Was als „falsch“ erscheint, folgt eigenen systematischen Regeln – wie bei einem Dialekt.",
+    "exercises": [
+     "Untersuche Merkmale von Kiezdeutsch.",
+     "Erläutere Wieses Position.",
+     "Vergleiche Kiezdeutsch mit einem regionalen Dialekt.",
+     "Untersuche Mehrsprachigkeit in einem literarischen Text.",
+     "Erörtere: Sprachverfall oder Bereicherung?"
+    ],
+    "test": [
+     "Was ist Kiezdeutsch?",
+     "Wer beschreibt es als Dialekt?",
+     "Was bedeutet „lassma“?",
+     "Welche Merkmale hat Kiezdeutsch?",
+     "Worum geht es in der Debatte?"
+    ],
+    "steps": [
+     "Sammle sprachliche Merkmale.",
+     "Prüfe, ob sie Regeln folgen.",
+     "Beurteile die Positionen der Debatte.",
+     "Achtung: Sprachgebrauch beschreiben, nicht Sprecher abwerten."
+    ],
+    "answers": [
+     "Eine Varietät in mehrsprachigen Stadtvierteln.",
+     "Heike Wiese.",
+     "Eine Aufforderungspartikel (lass uns).",
+     "Wegfall von Artikeln und Präpositionen, neue Partikeln.",
+     "Sprachverfall oder Sprachkreativität."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Literarisches Leben der Gegenwart",
+    "theory": "Das literarische Leben umfasst Verlage, Buchhandel, Buchmessen (Frankfurt, Leipzig), Literaturpreise (Georg-Büchner-Preis seit 1951 als Literaturpreis, Deutscher Buchpreis seit 2005), Lesungen, Festivals, Literaturkritik in Zeitungen, Rundfunk und sozialen Medien (z. B. Buchempfehlungen in Videos).",
+    "sample": "Der Deutsche Buchpreis wird jedes Jahr zum Auftakt der Frankfurter Buchmesse verliehen; Long- und Shortlist steigern die Aufmerksamkeit für die nominierten Romane.",
+    "worked": "Preise und Messen beeinflussen, welche Bücher gelesen und besprochen werden.",
+    "exercises": [
+     "Untersuche den Weg eines Buches vom Manuskript zum Leser.",
+     "Recherchiere die aktuelle Shortlist des Deutschen Buchpreises.",
+     "Vergleiche klassische Kritik und Buchempfehlungen in sozialen Medien.",
+     "Erstelle ein Porträt einer Gegenwartsautorin.",
+     "Erörtere die Macht von Literaturpreisen."
+    ],
+    "test": [
+     "Seit wann gibt es den Deutschen Buchpreis?",
+     "Wann wird er verliehen?",
+     "Nenne zwei deutsche Buchmessen.",
+     "Was gehört zum literarischen Leben?",
+     "Wie verändern soziale Medien die Kritik?"
+    ],
+    "steps": [
+     "Kläre die Akteure des Literaturbetriebs.",
+     "Untersuche ein aktuelles Beispiel.",
+     "Beurteile Einflüsse und Mechanismen.",
+     "Achtung: Marktmechanismen und literarische Qualität unterscheiden."
+    ],
+    "answers": [
+     "Seit 2005.",
+     "Zum Auftakt der Frankfurter Buchmesse.",
+     "Frankfurt und Leipzig.",
+     "Verlage, Preise, Messen, Kritik, Lesungen.",
+     "Empfehlungen werden persönlicher und schneller."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Literaturkritik verstehen und schreiben",
+    "theory": "Eine Literaturkritik (Rezension) informiert über ein neues Buch und bewertet es nach Kriterien: Inhalt, Thema, Figuren, Sprache, Komposition, Originalität, Relevanz. Gute Kritiken begründen Urteile am Text und zitieren. Kritiker können verreißen, loben oder abwägen.",
+    "sample": "Rezension: „Der Roman leidet an seinen blassen Nebenfiguren, doch die Sprache ist von einer Präzision, die lange nachhallt.“",
+    "worked": "Die Kritik wägt ab: Ein Schwachpunkt (Nebenfiguren) und eine Stärke (Sprache) werden genannt und gewichtet.",
+    "exercises": [
+     "Untersuche Kriterien in drei Rezensionen.",
+     "Vergleiche zwei Kritiken zum selben Buch.",
+     "Schreibe eine Rezension zu einem Gegenwartsroman.",
+     "Unterscheide Information und Wertung in einer Kritik.",
+     "Erörtere, ob Kritik objektiv sein kann."
+    ],
+    "test": [
+     "Nach welchen Kriterien bewertet eine Kritik?",
+     "Was ist ein Verriss?",
+     "Was lobt die Beispielkritik?",
+     "Wie begründet man Urteile?",
+     "Was unterscheidet Information und Wertung?"
+    ],
+    "steps": [
+     "Informiere über Buch und Inhalt.",
+     "Bewerte nach Kriterien mit Textbelegen.",
+     "Formuliere ein abgewogenes Urteil.",
+     "Achtung: Nicht das Ende verraten, wenn es nicht nötig ist."
+    ],
+    "answers": [
+     "Inhalt, Figuren, Sprache, Komposition, Originalität.",
+     "Eine sehr negative Kritik.",
+     "Die präzise Sprache.",
+     "Mit Textstellen und Kriterien.",
+     "Information beschreibt, Wertung urteilt."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Literaturverfilmung als Interpretation",
+    "theory": "Eine Verfilmung ist eine eigene Interpretation des literarischen Textes. Adaptionsformen reichen von werktreuer Illustration bis zur freien Transformation. Wir analysieren, wie filmische Mittel (Kamera, Montage, Ton, Schauspiel) Erzählweise, Figuren und Deutung verändern, und beurteilen die ästhetische Qualität.",
+    "sample": "Eine Verfilmung von „Homo faber“ zeigt Fabers Gefühlskälte durch statische Einstellungen und kühle Farben; nach Sabeths Tod wird das Bild wärmer.",
+    "worked": "Farben und Kameraführung übersetzen Fabers innere Entwicklung in filmische Zeichen.",
+    "exercises": [
+     "Vergleiche eine Romanszene mit ihrer Verfilmung.",
+     "Bestimme die Adaptionsform eines Films.",
+     "Analysiere filmische Mittel in einer Sequenz.",
+     "Beurteile die Verfilmung als Interpretation.",
+     "Schreibe eine Filmkritik."
+    ],
+    "test": [
+     "Was ist eine Adaption?",
+     "Welche Adaptionsformen gibt es?",
+     "Wie zeigt der Film Fabers Kälte?",
+     "Was verändert sich nach Sabeths Tod?",
+     "Warum ist eine Verfilmung eine Interpretation?"
+    ],
+    "steps": [
+     "Wähle Schlüsselszenen in Text und Film.",
+     "Analysiere Veränderungen und filmische Mittel.",
+     "Beurteile die Deutung des Films.",
+     "Achtung: Nicht nur Abweichungen aufzählen, sondern deren Funktion erklären."
+    ],
+    "answers": [
+     "Die Übertragung eines Werks in ein anderes Medium.",
+     "Von werktreu bis frei transformierend.",
+     "Durch statische Einstellungen und kühle Farben.",
+     "Das Bild wird wärmer.",
+     "Weil sie Entscheidungen über Deutung trifft."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Film und Literatur: Erzählen mit Bildern",
+    "theory": "Film und Literatur erzählen mit unterschiedlichen Mitteln: Der Roman kann Gedanken direkt wiedergeben, der Film muss sie zeigen (Mimik, Off-Stimme, Musik). Zeitgestaltung im Film entsteht durch Schnitt (Rückblende, Parallelmontage, Zeitlupe). Begriffe der Filmanalyse: Einstellung, Sequenz, Mise en Scène, Montage.",
+    "sample": "Parallelmontage: Abwechselnd sieht man eine Figur, die zur Bahn rennt, und den abfahrenden Zug.",
+    "worked": "Die Parallelmontage erzeugt Spannung, indem zwei gleichzeitige Handlungen verschränkt werden – ein Mittel, das der Roman sprachlich nachahmen muss.",
+    "exercises": [
+     "Erkläre Begriffe der Filmanalyse.",
+     "Untersuche eine Parallelmontage.",
+     "Vergleiche Gedankenwiedergabe in Roman und Film.",
+     "Erstelle ein Sequenzprotokoll.",
+     "Gestalte ein Storyboard zu einer Romanszene."
+    ],
+    "test": [
+     "Was ist Mise en Scène?",
+     "Was ist eine Parallelmontage?",
+     "Wie zeigt ein Film Gedanken?",
+     "Was ist eine Sequenz?",
+     "Welche Wirkung hat die Parallelmontage im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme die filmischen Mittel.",
+     "Erkläre ihre Funktion für Erzählung und Wirkung.",
+     "Vergleiche mit sprachlichen Mitteln.",
+     "Achtung: Fachbegriffe präzise verwenden."
+    ],
+    "answers": [
+     "Die Gestaltung des Bildinhalts (Raum, Licht, Ausstattung, Figuren).",
+     "Wechsel zwischen gleichzeitigen Handlungen.",
+     "Durch Mimik, Off-Stimme, Musik.",
+     "Eine zusammenhängende Handlungseinheit.",
+     "Sie erzeugt Spannung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Rezeptionsästhetik: Leerstellen und Erwartungshorizont",
+    "theory": "Die Rezeptionsästhetik betont die Rolle des Lesers: Wolfgang Iser beschrieb „Leerstellen“ im Text, die der Leser füllt (1970). Hans Robert Jauß sprach vom „Erwartungshorizont“ (1967): Ein Werk wird vor dem Hintergrund der Erwartungen seiner Zeit gelesen; wer sie durchbricht, kann zunächst Ablehnung, später Anerkennung finden.",
+    "sample": "Kafkas offene Schlüsse lassen Leerstellen, die Leser seit über hundert Jahren unterschiedlich füllen.",
+    "worked": "Die Bedeutung eines Textes entsteht erst im Zusammenspiel von Text und Leser; deshalb gibt es verschiedene, gut begründete Deutungen.",
+    "exercises": [
+     "Erkläre den Begriff Leerstelle an einem Beispiel.",
+     "Erläutere Jauß’ Erwartungshorizont.",
+     "Untersuche die Rezeption eines Werks im Wandel der Zeit.",
+     "Vergleiche Leserdeutungen in einer Gruppe.",
+     "Erörtere: Gibt es eine richtige Interpretation?"
+    ],
+    "test": [
+     "Was ist eine Leerstelle?",
+     "Wer prägte den Begriff Erwartungshorizont?",
+     "Was betont die Rezeptionsästhetik?",
+     "Warum gibt es mehrere Deutungen?",
+     "Was kann passieren, wenn ein Werk Erwartungen durchbricht?"
+    ],
+    "steps": [
+     "Suche Leerstellen und offene Stellen im Text.",
+     "Untersuche, wie Leser sie füllen.",
+     "Beziehe historische Erwartungen ein.",
+     "Achtung: Freiheit des Lesers heißt nicht Beliebigkeit – Deutungen brauchen Belege."
+    ],
+    "answers": [
+     "Eine Lücke, die der Leser füllt.",
+     "Hans Robert Jauß.",
+     "Die Rolle des Lesers.",
+     "Weil Bedeutung im Zusammenspiel von Text und Leser entsteht.",
+     "Erst Ablehnung, später Anerkennung."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Kanon und literarische Wertung",
+    "theory": "Der literarische Kanon ist die Auswahl von Werken, die als besonders wertvoll gelten und überliefert werden (z. B. in Schulen). Kanonbildung hängt von ästhetischen Kriterien, Wirkung, Institutionen und Machtverhältnissen ab. Kritik am Kanon fragt, wessen Stimmen fehlen (z. B. Frauen, Minderheiten).",
+    "sample": "Lange war Annette von Droste-Hülshoff eine der wenigen Frauen im Schulkanon des 19. Jahrhunderts; heute werden vergessene Autorinnen neu entdeckt.",
+    "worked": "Der Kanon ist nicht fest, sondern verändert sich mit gesellschaftlichen Werten und Forschung.",
+    "exercises": [
+     "Erkläre den Begriff Kanon.",
+     "Nenne Kriterien literarischer Wertung.",
+     "Untersuche, wer im Schulkanon fehlt.",
+     "Stelle einen eigenen Kanon von zehn Werken zusammen und begründe.",
+     "Erörtere: Brauchen wir einen Kanon?"
+    ],
+    "test": [
+     "Was ist ein Kanon?",
+     "Wovon hängt Kanonbildung ab?",
+     "Was kritisiert die Kanonkritik?",
+     "Welche Autorin des 19. Jahrhunderts nennt das Beispiel?",
+     "Ist der Kanon unveränderlich?"
+    ],
+    "steps": [
+     "Kläre Begriff und Funktion des Kanons.",
+     "Untersuche Auswahlkriterien und Lücken.",
+     "Beurteile Pro und Contra eines Kanons.",
+     "Achtung: Wertung immer mit Kriterien begründen."
+    ],
+    "answers": [
+     "Eine Auswahl als wertvoll geltender Werke.",
+     "Von Ästhetik, Wirkung, Institutionen und Macht.",
+     "Dass viele Stimmen fehlen.",
+     "Annette von Droste-Hülshoff.",
+     "Nein, er verändert sich."
     ]
    }
   }
- },
- "version": "52d5a160f4e74aa15ceb066ab654177303b9bb96f97d59a826002c958937d4c5",
- "schema": "mypocket-literature-authored/v2"
+ }
 }

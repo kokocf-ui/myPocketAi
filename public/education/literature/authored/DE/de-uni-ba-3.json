@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "ea49b7a421dc3c1c9989551b4caf0297cf44874e6093859f82e103a1c36e8b87",
+ "source": "https://www.uni-frankfurt.de/169960708/05_BA_HF_Germanistik_mit_Unterschrift.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor of Arts Germanistik (Hauptfach), Studiengangspezifischer Anhang vom 12. Februar 2025, 3. Studienjahr: Qualifizierungsphase II mit GER Q-5 Ältere deutsche Literatur II, GER Q-6 Neuere deutsche Literatur II, GER Q-7 Kinder- und Jugendliteratur II, GER Q-8 Sprachwissenschaft II: Theorien und Methoden, Abschlussphase mit Bachelorarbeit; jede Universität hat einen eigenen Studienplan, Reihenfolge und Bezeichnungen können abweichen; eigene Materialien, kein Text aus einem Lehrbuch oder einer Vorlesung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Germanistik · Bachelor, 3. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Studienplan, keine offizielle Prüfung und kein Text aus einem Lehrbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "GER Q-5: Ältere deutsche Literatur II – Spätmittelalter und Frühe Neuzeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "GER Q-6: Neuere deutsche Literatur II – Moderne und Gegenwart",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10"
+   ]
+  },
+  {
+   "title": "GER Q-7: Kinder- und Jugendliteratur II",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15"
+   ]
+  },
+  {
+   "title": "GER Q-8: Sprachwissenschaftliche Theorien und Methoden",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20"
+   ]
+  },
+  {
+   "title": "Abschlussphase: Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24",
+    "eu-year-de-advanced-uni-ba-3-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Frühneuhochdeutsch und Buchdruck",
+    "theory": "Das Frühneuhochdeutsche (etwa 1350–1650) ist die Übergangsphase zum heutigen Deutsch. Typisch sind die neuhochdeutsche Diphthongierung, die Dehnung in offener Tonsilbe und eine noch schwankende Schreibung. Um 1450 erfindet Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Lettern; Druckersprachen und Kanzleisprachen (Meißnisch, Kaiserliche Kanzlei) fördern einen überregionalen Ausgleich. Flugschriften verbreiten in der Reformationszeit Meinungen in großer Zahl.",
+    "sample": "In einem Druck von 1520 steht „vnnd“ für „und“ und „seyn“ für „sein“.",
+    "worked": "Die Schreibung ist noch nicht genormt; u und v werden nach Position gewählt, y steht oft für i. Wer frühneuhochdeutsche Texte liest, muss solche Varianten kennen.",
+    "exercises": [
+     "Nenne drei Merkmale des Frühneuhochdeutschen.",
+     "Welche Folgen hatte der Buchdruck für die Sprache?",
+     "Was sind Flugschriften?",
+     "Lies einen frühneuhochdeutschen Satz und übertrage ihn.",
+     "Was ist eine Kanzleisprache?"
+    ],
+    "test": [
+     "Wann spricht man von Frühneuhochdeutsch?",
+     "Wer erfand den Buchdruck mit beweglichen Lettern?",
+     "Warum steht „vnnd“ im Druck?",
+     "Was verbreiteten Flugschriften?",
+     "Was förderten Druckersprachen?"
+    ],
+    "steps": [
+     "Zuerst: Lies den Text laut.",
+     "Erkenne Schreibvarianten.",
+     "Übertrage ins Neuhochdeutsche.",
+     "Beziehe den Kontext ein."
+    ],
+    "answers": [
+     "etwa 1350 bis 1650",
+     "Johannes Gutenberg",
+     "die Schreibung war nicht genormt",
+     "Meinungen in der Reformationszeit",
+     "einen überregionalen Ausgleich"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Luthers Bibelübersetzung",
+    "theory": "Martin Luther übersetzte das Neue Testament 1522 („Septembertestament“) und die ganze Bibel bis 1534. In seinem „Sendbrief vom Dolmetschen“ (1530) fordert er, man müsse „der Mutter im Hause, den Kindern auf der Gassen, dem gemeinen Mann auf dem Markt“ aufs Maul schauen. Er übersetzte sinngemäß statt Wort für Wort, etwa mit dem umstrittenen „allein“ in Römer 3,28. Luthers Sprache wirkte durch Verbreitung stark auf die Entwicklung der neuhochdeutschen Schriftsprache.",
+    "sample": "Luther verteidigt, dass er „allein durch den Glauben“ übersetzt, obwohl das Wort „allein“ im Griechischen fehlt.",
+    "worked": "Er argumentiert, das Deutsche verlange diese Ausdrucksweise, um den Sinn klar zu machen. Übersetzung ist für ihn Sinnübertragung, aber auch theologische Entscheidung.",
+    "exercises": [
+     "Erkläre Luthers Übersetzungsprinzip im „Sendbrief vom Dolmetschen“.",
+     "Warum war das „allein“ umstritten?",
+     "Welche Bedeutung hatte Luther für die Schriftsprache?",
+     "Vergleiche wörtliche und sinngemäße Übersetzung.",
+     "Was ist das „Septembertestament“?"
+    ],
+    "test": [
+     "Wann erschien Luthers Neues Testament?",
+     "Wem soll man „aufs Maul schauen“?",
+     "Welches Wort fügte Luther in Römer 3,28 ein?",
+     "Wie übersetzte Luther?",
+     "In welcher Schrift verteidigt er seine Methode?"
+    ],
+    "steps": [
+     "Lies den Übersetzungstext.",
+     "Vergleiche mit einer wörtlichen Fassung.",
+     "Bestimme das Prinzip.",
+     "Beurteile die Wirkung."
+    ],
+    "answers": [
+     "1522",
+     "dem gemeinen Mann auf dem Markt",
+     "„allein“",
+     "sinngemäß",
+     "im „Sendbrief vom Dolmetschen“"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Sebastian Brant: Das Narrenschiff",
+    "theory": "Sebastian Brants „Narrenschiff“ (Basel 1494) ist eine Moralsatire in über hundert Kapiteln. Jedes Kapitel stellt einen Narrentyp vor (den Büchernarren, den Geizigen, den Modenarren) und verbindet einen Holzschnitt, einen Motto-Dreizeiler und Reimpaarverse. Alle Narren fahren auf einem Schiff nach „Narragonien“. Das Werk wurde ein europäischer Bestseller, in viele Sprachen übersetzt, und begründete die Narrenliteratur. Bild und Text wirken eng zusammen.",
+    "sample": "Der erste Narr sitzt zwischen Büchern, die er nicht liest, und verscheucht Fliegen.",
+    "worked": "Der „Büchernarr“ besitzt Bücher nur zum Schein. Brant beginnt mit Selbstkritik des Gelehrtenstandes; der Leser soll sich in den Narren wiedererkennen.",
+    "exercises": [
+     "Beschreibe den Aufbau eines Kapitels im „Narrenschiff“.",
+     "Deute den Büchernarren.",
+     "Welche Rolle spielen die Holzschnitte?",
+     "Warum wurde das Werk ein Bestseller?",
+     "Vergleiche Brants Narren mit heutigen Satiren."
+    ],
+    "test": [
+     "Wann erschien das „Narrenschiff“?",
+     "Wohin fahren die Narren?",
+     "Welcher Narr steht am Anfang?",
+     "Welche Gattung ist das Werk?",
+     "Was verbindet ein Kapitel?"
+    ],
+    "steps": [
+     "Betrachte Holzschnitt und Text.",
+     "Bestimme den Narrentyp.",
+     "Untersuche die Kritik.",
+     "Zum Schluss: Deute die Absicht."
+    ],
+    "answers": [
+     "1494",
+     "nach Narragonien",
+     "der Büchernarr",
+     "eine Moralsatire",
+     "Holzschnitt, Motto und Reimpaarverse"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Fastnachtspiel und Hans Sachs",
+    "theory": "Das Fastnachtspiel ist eine kurze, derbe Spielform des 15. und 16. Jahrhunderts, die zur Fastnacht in Städten wie Nürnberg aufgeführt wurde. Typisch sind Reihenspiele und Handlungsspiele mit Bauern, Ehepaaren und Narren. Hans Sachs (1494–1576), Nürnberger Schuhmacher und Meistersinger, schrieb Tausende Texte, darunter über 80 Fastnachtspiele wie „Der fahrende Schüler im Paradeis“. Er verband Unterhaltung mit moralischer Belehrung im Sinne der Reformation.",
+    "sample": "Im „Fahrenden Schüler im Paradeis“ hält eine Bäuerin das Wort „Paris“ für „Paradies“ und gibt einem Studenten Geld für ihren verstorbenen Mann.",
+    "worked": "Die Komik entsteht aus einem Missverständnis und der Leichtgläubigkeit. Die Schlussmoral warnt vor Torheit; Unterhaltung und Belehrung gehören zusammen.",
+    "exercises": [
+     "Was ist ein Fastnachtspiel?",
+     "Fasse „Der fahrende Schüler im Paradeis“ zusammen.",
+     "Wie entsteht die Komik?",
+     "Wer war Hans Sachs?",
+     "Was ist der Meistersang?"
+    ],
+    "test": [
+     "Wann wurden Fastnachtspiele aufgeführt?",
+     "Welchen Beruf hatte Hans Sachs?",
+     "Was verwechselt die Bäuerin?",
+     "Was verbinden Sachs’ Spiele?",
+     "In welcher Stadt wirkte Sachs?"
+    ],
+    "steps": [
+     "Bestimme die Spielform.",
+     "Untersuche Figuren und Konflikt.",
+     "Analysiere die Komik.",
+     "Zum Schluss: Deute die Moral."
+    ],
+    "answers": [
+     "zur Fastnacht",
+     "Schuhmacher",
+     "Paris und Paradies",
+     "Unterhaltung und Belehrung",
+     "in Nürnberg"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Historia von D. Johann Fausten und die Mittelalterrezeption",
+    "theory": "Die „Historia von D. Johann Fausten“ (1587, Frankfurt am Main, bei Johann Spies) erzählt von einem Gelehrten, der einen Pakt mit dem Teufel schließt und am Ende zur Hölle fährt. Das Prosawerk ist eine Warnschrift im lutherischen Sinn gegen Neugier und Hochmut. Der Stoff wurde von Marlowe, im Puppenspiel und schließlich von Goethe aufgegriffen. Auch Mittelalterstoffe wie Nibelungen, Tristan oder Parzival werden bis heute in Oper, Roman und Film neu bearbeitet (Mittelalterrezeption).",
+    "sample": "Die Historia endet mit Fausts grausigem Tod, Goethes „Faust“ mit seiner Rettung.",
+    "worked": "Der gleiche Stoff erhält eine andere Deutung: 1587 Warnung vor Wissensdrang, um 1800 Rechtfertigung des menschlichen Strebens. Stoffgeschichte zeigt Wertewandel.",
+    "exercises": [
+     "Fasse die „Historia“ zusammen.",
+     "Warum ist die Historia eine Warnschrift?",
+     "Vergleiche das Ende der Historia mit Goethes Faust.",
+     "Nenne eine moderne Bearbeitung eines Mittelalterstoffs.",
+     "Was untersucht die Stoffgeschichte?"
+    ],
+    "test": [
+     "Wann erschien die Faust-Historia?",
+     "Wo wurde sie gedruckt?",
+     "Wie endet Faust in der Historia?",
+     "Wie endet Goethes Faust?",
+     "Was zeigt der Vergleich?"
+    ],
+    "steps": [
+     "Fasse den Stoff zusammen.",
+     "Vergleiche Bearbeitungen.",
+     "Bestimme die jeweilige Deutung.",
+     "Erkläre den Wertewandel."
+    ],
+    "answers": [
+     "1587",
+     "in Frankfurt am Main",
+     "er fährt zur Hölle",
+     "mit seiner Rettung",
+     "einen Wertewandel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Rainer Maria Rilke: Dinggedichte",
+    "theory": "Rilke (1875–1926) entwickelte in den „Neuen Gedichten“ (1907/08) das Dinggedicht: Ein Gegenstand, ein Tier oder ein Kunstwerk wird so genau angeschaut, dass sein Wesen sichtbar wird; das Ich tritt zurück. Vorbild war die Arbeit des Bildhauers Rodin. „Der Panther“ beschreibt ein gefangenes Tier im Pariser Jardin des Plantes. Rilkes späte „Duineser Elegien“ und „Sonette an Orpheus“ fragen nach dem Ort des Menschen in der Welt.",
+    "sample": "„Sein Blick ist vom Vorübergehn der Stäbe / so müd geworden, daß er nichts mehr hält.“",
+    "worked": "Nicht der Panther geht an den Stäben vorbei, sondern die Stäbe scheinen vorüberzugehen. Die Umkehrung macht die Gefangenschaft aus der Innensicht erfahrbar.",
+    "exercises": [
+     "Was ist ein Dinggedicht?",
+     "Analysiere die erste Strophe von „Der Panther“.",
+     "Welche Bedeutung hatte Rodin für Rilke?",
+     "Untersuche Metrum und Reim in „Der Panther“.",
+     "Vergleiche „Der Panther“ mit einem anderen Dinggedicht."
+    ],
+    "test": [
+     "Wann erschienen die „Neuen Gedichte“?",
+     "Was beschreibt ein Dinggedicht?",
+     "Wo ist der Panther gefangen?",
+     "Welche Umkehrung zeigt der Anfang?",
+     "Welcher Bildhauer war Rilkes Vorbild?"
+    ],
+    "steps": [
+     "Bestimme den Gegenstand.",
+     "Analysiere die Wahrnehmung.",
+     "Untersuche Form und Klang.",
+     "Zum Schluss: Deute die Aussage."
+    ],
+    "answers": [
+     "1907/08",
+     "das Wesen eines Dings",
+     "im Jardin des Plantes",
+     "die Stäbe scheinen vorüberzugehen",
+     "Auguste Rodin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Franz Kafka: Der Process",
+    "theory": "Kafkas Roman „Der Process“ (1914/15, postum 1925) beginnt mit der Verhaftung Josef K.s, der nicht erfährt, was ihm vorgeworfen wird. Er gerät in eine undurchschaubare Gerichtswelt in Dachkammern und Vorstädten. Die Parabel „Vor dem Gesetz“, erzählt vom Geistlichen im Dom, zeigt einen Mann, der lebenslang vergeblich auf Einlass wartet. Kafkas Welt ist rätselhaft, aber nüchtern erzählt; das Adjektiv „kafkaesk“ bezeichnet bedrohliche, absurde Bürokratie.",
+    "sample": "„Jemand mußte Josef K. verleumdet haben, denn ohne daß er etwas Böses getan hätte, wurde er eines Morgens verhaftet.“",
+    "worked": "Der Satz übernimmt K.s Sicht und behauptet seine Unschuld, die der Roman nie bestätigt. Leser bleiben wie K. ohne Erklärung.",
+    "exercises": [
+     "Analysiere den ersten Satz des „Process“.",
+     "Deute die Parabel „Vor dem Gesetz“.",
+     "Was bedeutet „kafkaesk“?",
+     "Untersuche die Erzählperspektive im Roman.",
+     "Vergleiche drei Deutungsansätze zu Kafka."
+    ],
+    "test": [
+     "Wann erschien „Der Process“?",
+     "Was erfährt Josef K. nicht?",
+     "Worauf wartet der Mann in „Vor dem Gesetz“?",
+     "Wessen Sicht übernimmt der erste Satz?",
+     "Was bedeutet kafkaesk?"
+    ],
+    "steps": [
+     "Analysiere die Erzählsituation.",
+     "Untersuche Rätselhaftes.",
+     "Vergleiche Deutungen.",
+     "Formuliere eine begründete Lesart."
+    ],
+    "answers": [
+     "1925",
+     "was ihm vorgeworfen wird",
+     "auf Einlass in das Gesetz",
+     "die Sicht von Josef K.",
+     "bedrohlich und absurd wie undurchschaubare Bürokratie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Bertolt Brecht: Das epische Theater",
+    "theory": "Bertolt Brecht (1898–1956) entwickelte das epische Theater als Gegenmodell zum aristotelischen Einfühlungstheater. Der Zuschauer soll nicht mitleiden, sondern kritisch urteilen. Mittel des Verfremdungseffekts (V-Effekt) sind Songs, Spruchbänder, Erzähler, Durchbrechen der vierten Wand und Vorausschau auf das Ende. Werke sind „Die Dreigroschenoper“, „Mutter Courage und ihre Kinder“ und „Der gute Mensch von Sezuan“. Ziel ist die Veränderbarkeit der Gesellschaft.",
+    "sample": "In „Mutter Courage“ verliert die Händlerin alle Kinder im Krieg, zieht aber am Ende weiter mit ihrem Wagen.",
+    "worked": "Sie lernt nichts. Brecht will, dass der Zuschauer das erkennt, was die Figur nicht sieht: dass Geschäfte mit dem Krieg zerstören.",
+    "exercises": [
+     "Vergleiche aristotelisches und episches Theater.",
+     "Erkläre den Verfremdungseffekt an drei Mitteln.",
+     "Warum lernt Mutter Courage nichts?",
+     "Analysiere einen Song aus einem Brecht-Stück.",
+     "Was meint Brecht mit Veränderbarkeit?"
+    ],
+    "test": [
+     "Wer entwickelte das epische Theater?",
+     "Was soll der Zuschauer tun?",
+     "Was ist der V-Effekt?",
+     "Was erkennt der Zuschauer bei Mutter Courage?",
+     "Nenne ein Stück Brechts."
+    ],
+    "steps": [
+     "Zuerst: Bestimme die Szene.",
+     "Suche Verfremdungsmittel.",
+     "Untersuche die Wirkung auf den Zuschauer.",
+     "Deute die gesellschaftliche Aussage."
+    ],
+    "answers": [
+     "Bertolt Brecht",
+     "kritisch urteilen",
+     "der Verfremdungseffekt",
+     "dass Geschäfte mit dem Krieg zerstören",
+     "„Mutter Courage und ihre Kinder“"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Thomas Mann und der moderne Roman",
+    "theory": "Thomas Mann (1875–1955) erhielt 1929 den Nobelpreis, vor allem für „Buddenbrooks“ (1901), den Verfall einer Lübecker Kaufmannsfamilie über vier Generationen. Typisch sind ironischer Erzähler, Leitmotive und der Konflikt zwischen Bürger und Künstler (Tonio Kröger). „Der Zauberberg“ (1924) und „Doktor Faustus“ (1947) sind Zeitromane. Der moderne Roman des 20. Jahrhunderts experimentiert auch mit Montage (Döblin, „Berlin Alexanderplatz“) und Bewusstseinsstrom.",
+    "sample": "In „Buddenbrooks“ werden die Zähne des jungen Hanno immer wieder als schlecht beschrieben.",
+    "worked": "Das wiederkehrende Detail ist ein Leitmotiv für Schwäche und Verfall. Kleine körperliche Zeichen tragen die große Geschichte des Familienniedergangs.",
+    "exercises": [
+     "Was erzählt „Buddenbrooks“?",
+     "Erkläre die Leitmotivtechnik an einem Beispiel.",
+     "Was ist der Bürger-Künstler-Konflikt?",
+     "Was bedeutet Montage in „Berlin Alexanderplatz“?",
+     "Untersuche den ironischen Erzähler bei Thomas Mann."
+    ],
+    "test": [
+     "Wann erhielt Thomas Mann den Nobelpreis?",
+     "Wovon erzählt „Buddenbrooks“?",
+     "Wofür steht Hannos Zahnmotiv?",
+     "Wer schrieb „Berlin Alexanderplatz“?",
+     "Welcher Konflikt prägt „Tonio Kröger“?"
+    ],
+    "steps": [
+     "Zuerst: Suche Leitmotive.",
+     "Verfolge ihre Wiederkehr.",
+     "Untersuche Erzählhaltung.",
+     "Zum Schluss: Deute den Verfall."
+    ],
+    "answers": [
+     "1929",
+     "vom Verfall einer Kaufmannsfamilie",
+     "für Schwäche und Verfall",
+     "Alfred Döblin",
+     "der zwischen Bürger und Künstler"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Gegenwartsliteratur und Intermedialität",
+    "theory": "Die deutschsprachige Gegenwartsliteratur seit 1989 behandelt Wende und Wiedervereinigung (Wendeliteratur), Erinnerung an Nationalsozialismus und DDR, Migration und Mehrsprachigkeit (Emine Sevgi Özdamar, Saša Stanišić), Identität und Klima. Literatur steht im Austausch mit anderen Medien: Intermedialität umfasst Verfilmung, Hörbuch, Graphic Novel und digitale Literatur. Preise wie der Georg-Büchner-Preis und der Deutsche Buchpreis prägen Aufmerksamkeit und Kanon.",
+    "sample": "Saša Stanišićs „Herkunft“ (2019) verbindet Erinnerung an Bosnien mit Fragen nach Erzählbarkeit.",
+    "worked": "Der Roman spielt mit Erinnerung, Fiktion und Leserentscheidungen. Herkunft erscheint nicht als feste Größe, sondern als erzählte Konstruktion.",
+    "exercises": [
+     "Was ist Wendeliteratur?",
+     "Untersuche Mehrsprachigkeit in einem Gegenwartstext.",
+     "Erkläre an einem Hörbuch oder einer Graphic Novel, wie ein Text das Medium wechselt.",
+     "Vergleiche einen Roman mit seiner Verfilmung.",
+     "Welche Rolle spielen Literaturpreise?"
+    ],
+    "test": [
+     "Welche Themen prägen die Gegenwartsliteratur?",
+     "Wer schrieb „Herkunft“?",
+     "Was bedeutet Intermedialität?",
+     "Wie erscheint Herkunft in Stanišićs Roman?",
+     "Nenne einen deutschen Literaturpreis."
+    ],
+    "steps": [
+     "Zuerst: Ordne den Text ein.",
+     "Bestimme zentrale Themen.",
+     "Untersuche Medienbezüge.",
+     "Formuliere eine Deutung."
+    ],
+    "answers": [
+     "Wende, Erinnerung, Migration, Identität",
+     "Saša Stanišić",
+     "der Austausch zwischen Medien",
+     "als erzählte Konstruktion",
+     "der Georg-Büchner-Preis"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Erich Kästner und die Großstadtkinderliteratur",
+    "theory": "Erich Kästners „Emil und die Detektive“ (1929) machte die moderne Großstadt Berlin zum Schauplatz eines Kinderromans. Kinder handeln selbstständig und solidarisch, um einen Dieb zu fangen. Kästner verband Spannung, Humor und moralische Haltung; Vorwort und Erzählerkommentare richten sich direkt an die Leser. Weitere Werke sind „Pünktchen und Anton“ und „Das fliegende Klassenzimmer“. 1933 wurden seine Bücher für Erwachsene verbrannt.",
+    "sample": "Emil wird im Zug das Geld gestohlen, das er seiner Großmutter bringen soll.",
+    "worked": "Statt zur Polizei zu gehen, organisiert er mit Berliner Kindern eine Verfolgung. Kinder erscheinen als handlungsfähige Gemeinschaft, nicht als hilflose Figuren.",
+    "exercises": [
+     "Was ist neu an „Emil und die Detektive“?",
+     "Untersuche die Rolle der Großstadt.",
+     "Welche Funktion hat Kästners Vorwort?",
+     "Vergleiche „Emil“ mit einem heutigen Kinderkrimi.",
+     "Wie wurde Kästner im Nationalsozialismus verfolgt?"
+    ],
+    "test": [
+     "Wann erschien „Emil und die Detektive“?",
+     "Wo spielt der Roman?",
+     "Was wird Emil gestohlen?",
+     "Wie handeln die Kinder?",
+     "Nenne ein weiteres Werk Kästners."
+    ],
+    "steps": [
+     "Bestimme Schauplatz und Figuren.",
+     "Untersuche das Kindheitsbild.",
+     "Analysiere den Erzähler.",
+     "Ordne historisch ein."
+    ],
+    "answers": [
+     "1929",
+     "in Berlin",
+     "das Geld für die Großmutter",
+     "selbstständig und solidarisch",
+     "„Das fliegende Klassenzimmer“"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Phantastische Kinder- und Jugendliteratur",
+    "theory": "Phantastische KJL verbindet eine realistische Primärwelt mit einer wunderbaren Sekundärwelt. In der Zwei-Welten-Phantastik wechselt die Figur zwischen beiden (Michael Endes „Die unendliche Geschichte“, 1979), in der Ein-Welt-Phantastik bricht das Wunderbare in den Alltag ein. Die High Fantasy spielt ganz in einer anderen Welt. Typische Themen sind Bewährung, Identitätssuche und der Wert der Fantasie. Endes Roman nutzt zwei Druckfarben für die beiden Welten.",
+    "sample": "Bastian liest in einem gestohlenen Buch von Phantásien und wird selbst Teil der Geschichte.",
+    "worked": "Die Grenze zwischen Leser und Geschichte wird überschritten. Der Roman reflektiert das Lesen selbst und die Gefahr, sich in Wünschen zu verlieren.",
+    "exercises": [
+     "Unterscheide Zwei-Welten- und Ein-Welt-Phantastik.",
+     "Welche Funktion haben die zwei Druckfarben in der „Unendlichen Geschichte“?",
+     "Was ist High Fantasy?",
+     "Untersuche den Übergang zwischen den Welten in einem Roman.",
+     "Welchen Wert hat Fantasie in phantastischer KJL?"
+    ],
+    "test": [
+     "Wer schrieb „Die unendliche Geschichte“?",
+     "Wie heißt die Sekundärwelt bei Ende?",
+     "Was geschieht mit Bastian?",
+     "Was ist Ein-Welt-Phantastik?",
+     "Was reflektiert Endes Roman?"
+    ],
+    "steps": [
+     "Bestimme die Weltenstruktur.",
+     "Untersuche die Übergänge.",
+     "Analysiere die Entwicklung der Figur.",
+     "Deute die Funktion der Fantasie."
+    ],
+    "answers": [
+     "Michael Ende",
+     "Phantásien",
+     "er wird Teil der Geschichte",
+     "das Wunderbare bricht in den Alltag ein",
+     "das Lesen selbst"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Nationalsozialismus und Holocaust in der Kinder- und Jugendliteratur",
+    "theory": "Viele Kinder- und Jugendbücher erzählen von Nationalsozialismus und Holocaust: Judith Kerrs „Als Hitler das rosa Kaninchen stahl“ (Flucht einer Familie), Hans Peter Richters „Damals war es Friedrich“ (Freundschaft und Verfolgung), Mirjam Presslers Bearbeitung des Tagebuchs der Anne Frank. Sie verbinden Wissen mit Empathie, stehen aber vor der Frage, wie Gewalt altersgerecht dargestellt werden kann. Wichtig sind kindliche Perspektive, Zeitzeugenschaft und das Verhältnis von Fiktion und Dokument.",
+    "sample": "In „Damals war es Friedrich“ erzählt ein nichtjüdischer Junge, wie sein jüdischer Freund ausgegrenzt wird.",
+    "worked": "Die kindliche Ich-Perspektive zeigt schrittweise Ausgrenzung im Alltag. Leser erleben, wie Mitläufertum und Wegsehen entstehen.",
+    "exercises": [
+     "Untersuche die Erzählperspektive in einem Holocaust-Jugendbuch.",
+     "Wie kann Gewalt altersgerecht dargestellt werden?",
+     "Vergleiche Fiktion und Tagebuch.",
+     "Was leisten solche Bücher in der Erinnerungskultur?",
+     "Analysiere eine Szene der Ausgrenzung."
+    ],
+    "test": [
+     "Wer schrieb „Als Hitler das rosa Kaninchen stahl“?",
+     "Wer erzählt in „Damals war es Friedrich“?",
+     "Wessen Tagebuch bearbeitete Pressler?",
+     "Welche Frage stellt sich bei der Darstellung von Gewalt?",
+     "Was zeigt die Perspektive im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme die Erzählperspektive.",
+     "Untersuche die Darstellung der Verfolgung.",
+     "Prüfe Fiktion und Dokument.",
+     "Beurteile die Wirkung."
+    ],
+    "answers": [
+     "Judith Kerr",
+     "ein nichtjüdischer Junge",
+     "das Tagebuch der Anne Frank",
+     "wie sie altersgerecht dargestellt wird",
+     "wie Ausgrenzung im Alltag entsteht"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Comic und Graphic Novel",
+    "theory": "Comics erzählen in Panels, die durch Rinnsteine (gutter) getrennt sind; die Leser verbinden die Bilder zu einer Handlung (Closure, Scott McCloud). Sprechblasen, Gedankenblasen, Soundwords und Speedlines sind typische Mittel. Die Graphic Novel ist eine umfangreichere, oft ernsthafte Comicerzählung, etwa Art Spiegelmans „Maus“ über den Holocaust. In der KJL sind Comics und Graphic Novels wichtig für Lesemotivation und visuelle Kompetenz.",
+    "sample": "Zwischen einem Panel mit erhobener Faust und einem Panel mit einer Beule ist der Schlag nicht gezeichnet.",
+    "worked": "Die Leser ergänzen das Geschehen im Rinnstein. Diese Closure macht sie zu aktiven Mitgestaltern der Erzählung.",
+    "exercises": [
+     "Erkläre die Begriffe Panel und Rinnstein.",
+     "Was meint McCloud mit Closure?",
+     "Analysiere eine Comicseite.",
+     "Was unterscheidet Graphic Novel und Comic?",
+     "Warum ist „Maus“ ein wichtiges Werk?"
+    ],
+    "test": [
+     "Was trennt die Panels?",
+     "Was ist Closure?",
+     "Wer schrieb „Maus“?",
+     "Was ergänzen Leser im Beispiel?",
+     "Welche Mittel sind typisch für Comics?"
+    ],
+    "steps": [
+     "Betrachte die Seite.",
+     "Bestimme Panelfolge.",
+     "Untersuche Bild und Text.",
+     "Deute die Erzählweise."
+    ],
+    "answers": [
+     "der Rinnstein",
+     "das Verbinden der Bilder durch die Leser",
+     "Art Spiegelman",
+     "den Schlag",
+     "Sprechblasen und Soundwords"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Medienverbund und Literaturdidaktik",
+    "theory": "Erfolgreiche Kinderstoffe erscheinen im Medienverbund: Buch, Film, Hörspiel, Spiel und Merchandising („Die drei ???“, „Harry Potter“). Die Literaturdidaktik fragt, wie Kinder und Jugendliche zu Lesern werden. Kaspar H. Spinner nennt Aspekte literarischen Lernens, etwa Vorstellungen entwickeln, Perspektiven nachvollziehen und mit Fiktionalität umgehen. Handlungs- und produktionsorientierte Methoden (Umschreiben, szenisches Spiel) fördern das Textverstehen.",
+    "sample": "Eine Klasse schreibt einen Tagebucheintrag aus der Sicht einer Nebenfigur.",
+    "worked": "Die produktionsorientierte Aufgabe zwingt dazu, die Perspektive der Figur nachzuvollziehen. Das ist einer der Aspekte literarischen Lernens nach Spinner.",
+    "exercises": [
+     "Erkläre den Medienverbund an einem Beispiel.",
+     "Nenne drei Aspekte literarischen Lernens nach Spinner.",
+     "Entwirf eine produktionsorientierte Aufgabe.",
+     "Vergleiche Buch und Hörspiel einer Geschichte.",
+     "Wie fördert man Lesemotivation?"
+    ],
+    "test": [
+     "Was ist ein Medienverbund?",
+     "Wer formulierte Aspekte literarischen Lernens?",
+     "Was fördert der Tagebucheintrag?",
+     "Nenne eine produktionsorientierte Methode.",
+     "Nenne einen Stoff im Medienverbund."
+    ],
+    "steps": [
+     "Bestimme das Lernziel.",
+     "Danach: Wähle eine Methode.",
+     "Danach: Plane die Aufgabe.",
+     "Reflektiere den Lerneffekt."
+    ],
+    "answers": [
+     "die Verbreitung eines Stoffes in mehreren Medien",
+     "Kaspar H. Spinner",
+     "das Nachvollziehen einer Perspektive",
+     "szenisches Spiel",
+     "„Harry Potter“"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Generative Grammatik",
+    "theory": "Noam Chomsky begründete 1957 die generative Grammatik. Sie beschreibt die Sprachkompetenz als endliches Regelsystem, das unendlich viele Sätze erzeugen kann. Kompetenz (Wissen) wird von Performanz (Gebrauch) unterschieden. Mit Phrasenstrukturregeln und Baumdiagrammen werden Konstituenten dargestellt; die X-Bar-Theorie beschreibt einheitliche Phrasenstrukturen. Der Satz „Colorless green ideas sleep furiously“ zeigt, dass grammatische Wohlgeformtheit unabhängig von Sinn ist.",
+    "sample": "Der Satz „Farblose grüne Ideen schlafen wütend“ wird beurteilt.",
+    "worked": "Er ist sinnlos, aber grammatisch korrekt. Sprecher erkennen das sofort; das zeigt nach Chomsky ein eigenständiges grammatisches Wissen.",
+    "exercises": [
+     "Unterscheide Kompetenz und Performanz.",
+     "Zeichne einen Baum für einen einfachen Satz.",
+     "Was zeigt Chomskys Beispielsatz?",
+     "Erkläre Rekursion an einem Beispiel.",
+     "Nenne eine Kritik an der generativen Grammatik."
+    ],
+    "test": [
+     "Wer begründete die generative Grammatik?",
+     "Was ist Kompetenz?",
+     "Wie werden Konstituenten dargestellt?",
+     "Was zeigt der sinnlose Beispielsatz?",
+     "Was erlaubt Rekursion?"
+    ],
+    "steps": [
+     "Bestimme die Konstituenten.",
+     "Danach: Ordne Phrasen zu.",
+     "Danach: Zeichne den Baum.",
+     "Prüfe die Wohlgeformtheit."
+    ],
+    "answers": [
+     "Noam Chomsky",
+     "das Sprachwissen",
+     "in Baumdiagrammen",
+     "Grammatik ist unabhängig vom Sinn",
+     "unendlich viele Sätze aus endlichen Regeln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Korpuslinguistik und empirische Methoden",
+    "theory": "Die Korpuslinguistik untersucht Sprache anhand großer digitaler Textsammlungen (Korpora), etwa DeReKo des Leibniz-Instituts für Deutsche Sprache oder das DWDS. Man sucht Frequenzen, Kollokationen (typische Wortverbindungen) und Varianten. Weitere empirische Methoden sind Fragebögen, Experimente, Interviews und Akzeptabilitätsurteile. Wichtig sind Repräsentativität, Datenschutz und die Unterscheidung zwischen Häufigkeit und Grammatikalität.",
+    "sample": "Eine Korpusrecherche vergleicht „wegen des“ und „wegen dem“ in Zeitungstexten.",
+    "worked": "Die Treffer zeigen Häufigkeiten in einem bestimmten Register. Ein Ergebnis gilt nur für das untersuchte Korpus, nicht automatisch für die gesprochene Sprache.",
+    "exercises": [
+     "Was ist ein Korpus?",
+     "Suche Kollokationen zu einem Wort im DWDS.",
+     "Was bedeutet Repräsentativität?",
+     "Vergleiche Korpusanalyse und Fragebogen.",
+     "Warum ist Häufigkeit nicht gleich Grammatikalität?"
+    ],
+    "test": [
+     "Was untersucht die Korpuslinguistik?",
+     "Was ist eine Kollokation?",
+     "Welches Korpus bietet das IDS an?",
+     "Wofür gilt das Ergebnis im Beispiel?",
+     "Nenne eine weitere empirische Methode."
+    ],
+    "steps": [
+     "Formuliere eine Forschungsfrage.",
+     "Danach: Wähle ein Korpus.",
+     "Danach: Werte Treffer aus.",
+     "Interpretiere vorsichtig."
+    ],
+    "answers": [
+     "Sprache in großen Textsammlungen",
+     "eine typische Wortverbindung",
+     "DeReKo",
+     "nur für das untersuchte Korpus",
+     "das Experiment"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Theorien des Sprachwandels",
+    "theory": "Sprachwandel ist ständig und normal. Man unterscheidet Lautwandel, grammatischen, lexikalischen und semantischen Wandel. Die Grammatikalisierung beschreibt, wie Wörter zu grammatischen Mitteln werden (das Verb „werden“ wird Futurhilfsverb). Rudi Keller erklärt Sprachwandel mit der „unsichtbaren Hand“: Viele individuelle Handlungen führen zu einem nicht geplanten Ergebnis. Aktuelle Beispiele sind der Rückgang des Genitivs und Entlehnungen aus dem Englischen.",
+    "sample": "Immer mehr Sprecher sagen „weil er hat keine Zeit“ mit Verb-Zweit-Stellung.",
+    "worked": "Im mündlichen Gebrauch entwickelt „weil“ eine neue Satzstellung mit eigener Funktion (Begründung einer Äußerung). Das ist laufender Sprachwandel, kein bloßer Verfall.",
+    "exercises": [
+     "Nenne vier Arten des Sprachwandels.",
+     "Erkläre Grammatikalisierung an einem Beispiel.",
+     "Was meint Keller mit der „unsichtbaren Hand“?",
+     "Untersuche „weil“ mit Verb-Zweit.",
+     "Bewerte die These vom Sprachverfall."
+    ],
+    "test": [
+     "Ist Sprachwandel normal?",
+     "Was ist Grammatikalisierung?",
+     "Wer erklärte Wandel mit der „unsichtbaren Hand“?",
+     "Was zeigt „weil er hat keine Zeit“?",
+     "Welcher Kasus geht zurück?"
+    ],
+    "steps": [
+     "Beschreibe die Erscheinung.",
+     "Bestimme die Art des Wandels.",
+     "Wähle eine Erklärungstheorie.",
+     "Bewerte ohne Vorurteil."
+    ],
+    "answers": [
+     "ja, er ist ständig",
+     "Wörter werden zu grammatischen Mitteln",
+     "Rudi Keller",
+     "laufenden Sprachwandel",
+     "der Genitiv"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Textlinguistik",
+    "theory": "Die Textlinguistik untersucht, was einen Text zum Text macht. Beaugrande und Dressler nennen sieben Kriterien der Textualität, darunter Kohäsion (sprachliche Verknüpfung durch Pronomen, Konnektoren, Wiederaufnahme) und Kohärenz (inhaltlicher Zusammenhang). Die Thema-Rhema-Gliederung beschreibt, wie Bekanntes und Neues verbunden werden. Textsorten werden nach Funktion (Brinker: Information, Appell, Obligation, Kontakt, Deklaration) und Merkmalen bestimmt.",
+    "sample": "„Ein Mann betrat das Café. Er bestellte einen Kaffee. Der Kaffee war kalt.“",
+    "worked": "„Er“ nimmt „ein Mann“ wieder auf, „der Kaffee“ greift das Rhema des zweiten Satzes als neues Thema auf. Kohäsionsmittel stiften so den Textzusammenhang.",
+    "exercises": [
+     "Unterscheide Kohäsion und Kohärenz.",
+     "Suche Kohäsionsmittel in einem Zeitungsartikel.",
+     "Analysiere die Thema-Rhema-Gliederung eines kurzen Textes.",
+     "Bestimme die Textfunktion von fünf Textsorten.",
+     "Nenne die sieben Textualitätskriterien."
+    ],
+    "test": [
+     "Was untersucht die Textlinguistik?",
+     "Was ist Kohäsion?",
+     "Was ist das Rhema?",
+     "Was nimmt „er“ im Beispiel wieder auf?",
+     "Wer unterschied Textfunktionen?"
+    ],
+    "steps": [
+     "Suche Wiederaufnahmen.",
+     "Bestimme Konnektoren.",
+     "Analysiere Thema und Rhema.",
+     "Bestimme die Textfunktion."
+    ],
+    "answers": [
+     "was einen Text zum Text macht",
+     "die sprachliche Verknüpfung",
+     "die neue Information",
+     "„ein Mann“",
+     "Klaus Brinker"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Gesprächsanalyse",
+    "theory": "Die Gesprächsanalyse untersucht authentische Gespräche anhand von Aufnahmen und Transkripten (etwa nach GAT 2). Gespräche bestehen aus Redebeiträgen (Turns); der Sprecherwechsel folgt Regeln, Überlappungen und Pausen werden notiert. Paarsequenzen wie Frage – Antwort oder Gruß – Gegengruß strukturieren Gespräche. Man untersucht Eröffnung und Beendigung, Reparaturen und Gesprächsrollen, etwa im Arzt-Patienten-Gespräch oder im Unterricht.",
+    "sample": "A: „Hast du heute Zeit?“ – B: „Ich muss noch arbeiten.“",
+    "worked": "B antwortet nicht direkt mit Ja oder Nein, sondern mit einer Begründung. Die Paarsequenz wird erfüllt, die Antwort ist eine höfliche Ablehnung.",
+    "exercises": [
+     "Transkribiere ein kurzes Gespräch nach GAT 2.",
+     "Was ist ein Turn?",
+     "Erkläre Paarsequenzen an drei Beispielen.",
+     "Was ist eine Reparatur im Gespräch?",
+     "Untersuche Gesprächsrollen in einem Unterrichtsgespräch."
+    ],
+    "test": [
+     "Was untersucht die Gesprächsanalyse?",
+     "Was ist eine Paarsequenz?",
+     "Wie antwortet B im Beispiel?",
+     "Nach welchem System transkribiert man?",
+     "Was wird bei Sprecherwechseln notiert?"
+    ],
+    "steps": [
+     "Nimm ein Gespräch auf.",
+     "Danach: Transkribiere es.",
+     "Danach: Bestimme Sequenzen.",
+     "Deute die Gesprächsorganisation."
+    ],
+    "answers": [
+     "authentische Gespräche",
+     "zwei zusammengehörige Redebeiträge",
+     "mit einer höflichen Ablehnung",
+     "nach GAT 2",
+     "Überlappungen und Pausen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Thema und Fragestellung der Bachelorarbeit",
+    "theory": "Die Bachelorarbeit im Hauptfach Germanistik wird nach mindestens 90 CP angemeldet, in neun Wochen bearbeitet und mit 12 CP bewertet. Am Anfang stehen Themenfindung und Absprache mit der Betreuung. Ein gutes Thema ist begrenzt, am Material überprüfbar und an die Forschung anschlussfähig. Die Forschungsfrage leitet die ganze Arbeit; eine Arbeitshypothese gibt eine vorläufige Antwort, die geprüft wird.",
+    "sample": "Eine Studentin möchte über „Kafka und die Bürokratie“ schreiben.",
+    "worked": "Das ist zu weit für neun Wochen. Eine Eingrenzung lautet: „Räume der Macht: Die Funktion der Dachkammern in Kafkas ‚Der Process‘“. Die Frage ist am Text beantwortbar.",
+    "exercises": [
+     "Grenze ein weites Thema auf eine Bachelorarbeit ein.",
+     "Formuliere eine Forschungsfrage und eine Hypothese.",
+     "Was muss man mit der Betreuung absprechen?",
+     "Erstelle einen Zeitplan für neun Wochen.",
+     "Was macht ein Thema anschlussfähig?"
+    ],
+    "test": [
+     "Nach wie vielen CP meldet man die Bachelorarbeit an?",
+     "Wie lange ist die Bearbeitungszeit?",
+     "Wie viele CP bringt die Arbeit?",
+     "Warum ist „Kafka und die Bürokratie“ problematisch?",
+     "Was ist eine Arbeitshypothese?"
+    ],
+    "steps": [
+     "Wähle einen Gegenstand.",
+     "Grenze das Thema ein.",
+     "Formuliere die Frage.",
+     "Zum Schluss: Plane die Zeit."
+    ],
+    "answers": [
+     "nach mindestens 90 CP",
+     "neun Wochen",
+     "12 CP",
+     "das Thema ist zu weit",
+     "eine vorläufige Antwort"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Forschungsstand und Literaturrecherche",
+    "theory": "Der Forschungsstand zeigt, was über das Thema schon bekannt ist und wo die eigene Arbeit ansetzt. Man recherchiert in der BDSL, im Bibliothekskatalog, in Fachdatenbanken und Literaturverzeichnissen (Schneeballsystem). Wichtig sind die Unterscheidung von Primär- und Sekundärliteratur, kritische Quellenprüfung und Exzerpieren. Ein Literaturverwaltungsprogramm hilft beim Ordnen. Der Forschungsbericht stellt Positionen geordnet dar, statt nur zusammenzufassen.",
+    "sample": "Zu einem Roman gibt es drei gegensätzliche Deutungen.",
+    "worked": "Ein guter Forschungsbericht ordnet sie nach Ansätzen, nennt Stärken und Lücken und zeigt, welche Frage noch offen ist. Daraus begründet sich die eigene Arbeit.",
+    "exercises": [
+     "Unterscheide Primär- und Sekundärliteratur.",
+     "Recherchiere fünf Titel zu einem Thema.",
+     "Exzerpiere einen Aufsatz in eigenen Worten.",
+     "Ordne drei Forschungspositionen.",
+     "Was ist das Schneeballsystem?"
+    ],
+    "test": [
+     "Was zeigt der Forschungsstand?",
+     "Was ist Sekundärliteratur?",
+     "Wie ordnet man gegensätzliche Deutungen?",
+     "Was hilft beim Ordnen der Literatur?",
+     "Wozu dient ein Exzerpt?"
+    ],
+    "steps": [
+     "Recherchiere Literatur.",
+     "Danach: Prüfe die Quellen.",
+     "Danach: Exzerpiere die wichtigsten Thesen in eigenen Worten.",
+     "Ordne die Positionen."
+    ],
+    "answers": [
+     "was über das Thema schon bekannt ist",
+     "Forschung über den Text",
+     "nach Ansätzen, Stärken und Lücken",
+     "ein Literaturverwaltungsprogramm",
+     "zum Festhalten zentraler Inhalte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Gliederung und Argumentation",
+    "theory": "Eine wissenschaftliche Arbeit braucht eine logische Gliederung. Die Einleitung nennt Frage, Methode, Forschungsbezug und Aufbau. Der Hauptteil entwickelt die Argumentation in aufeinander aufbauenden Kapiteln: Behauptung, Begründung, Textbeleg und Deutung. Der Schluss fasst die Ergebnisse zusammen und gibt einen Ausblick. Absätze haben eine Leitidee, Übergänge verbinden Kapitel. Die Gliederung wird während des Schreibens überprüft und angepasst.",
+    "sample": "Ein Kapitel enthält nur Zitate aus der Forschung, aber keine eigene Analyse.",
+    "worked": "Es fehlt die eigene Argumentation am Primärtext. Forschung soll Positionen stützen oder abgrenzen, die eigentliche Arbeit ist die Analyse des Textes.",
+    "exercises": [
+     "Erstelle die Gliederung einer Bachelorarbeit.",
+     "Was gehört in die Einleitung?",
+     "Schreibe einen Absatz mit Behauptung, Beleg und Deutung.",
+     "Was ist ein guter Kapitelübergang?",
+     "Überarbeite eine Gliederung mit zu vielen Ebenen."
+    ],
+    "test": [
+     "Was nennt die Einleitung?",
+     "Woraus besteht ein Argument?",
+     "Was fehlt im Beispielkapitel?",
+     "Was enthält der Schluss?",
+     "Wann prüft man die Gliederung?"
+    ],
+    "steps": [
+     "Lege die Leitfrage fest.",
+     "Danach: Ordne Argumente.",
+     "Danach: Belege am Text.",
+     "Prüfe den roten Faden."
+    ],
+    "answers": [
+     "Frage, Methode, Forschungsbezug und Aufbau",
+     "Behauptung, Begründung, Beleg und Deutung",
+     "die eigene Analyse",
+     "Ergebnisse und Ausblick",
+     "während des Schreibens"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Zitieren, Belegen und gute wissenschaftliche Praxis",
+    "theory": "Gute wissenschaftliche Praxis verlangt, alle Übernahmen kenntlich zu machen. Direkte Zitate stehen in Anführungszeichen und werden genau wiedergegeben; Auslassungen werden mit […] markiert. Indirekte Zitate (Paraphrasen) werden ebenfalls belegt. Man nutzt ein einheitliches Belegsystem (Fußnoten oder Autor-Jahr). Plagiate, also die Übernahme fremder Gedanken ohne Beleg, sind Täuschung. Auch der Einsatz von KI-Werkzeugen muss nach den Regeln der Universität offengelegt werden.",
+    "sample": "Ein Student übernimmt einen Satz aus einem Aufsatz und ändert nur zwei Wörter, ohne Beleg.",
+    "worked": "Das ist ein Plagiat, auch wenn der Satz leicht verändert ist. Richtig wäre eine eigene Paraphrase mit Beleg oder ein gekennzeichnetes Zitat.",
+    "exercises": [
+     "Zitiere einen Satz direkt mit Auslassung.",
+     "Schreibe eine korrekte Paraphrase mit Beleg.",
+     "Unterscheide Fußnoten und Autor-Jahr-System.",
+     "Prüfe einen kurzen Absatz: Wo fehlen Belege, und wie ergänzt du sie?",
+     "Welche Regeln gelten für KI-Werkzeuge?"
+    ],
+    "test": [
+     "Wie markiert man Auslassungen?",
+     "Muss eine Paraphrase belegt werden?",
+     "Was ist ein Plagiat?",
+     "Warum ist das Beispiel ein Plagiat?",
+     "Was muss beim Einsatz von KI geschehen?"
+    ],
+    "steps": [
+     "Kennzeichne die Übernahme.",
+     "Wähle direktes oder indirektes Zitat.",
+     "Danach: Belege einheitlich.",
+     "Prüfe das Literaturverzeichnis."
+    ],
+    "answers": [
+     "mit […]",
+     "ja",
+     "die Übernahme fremder Gedanken ohne Beleg",
+     "die Übernahme ist nicht belegt",
+     "er muss offengelegt werden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l25": {
+   "de": {
+    "title": "Überarbeiten, Abgeben und Präsentieren",
+    "theory": "Vor der Abgabe wird die Arbeit mehrfach überarbeitet: inhaltlich (Beantwortet sie die Frage?), sprachlich (Stil, Fachbegriffe, Satzbau) und formal (Zitate, Literaturverzeichnis, Seitenränder). Fremdes Korrekturlesen hilft. Mit der Abgabe wird eine Eigenständigkeitserklärung unterschrieben. Viele Seminare verlangen außerdem die Präsentation der Ergebnisse. Eine gute Präsentation stellt Frage, Methode, zentrale Befunde und offene Fragen klar dar.",
+    "sample": "Kurz vor der Abgabe merkt eine Studentin, dass der Schluss eine andere Frage beantwortet als die Einleitung.",
+    "worked": "Einleitung und Schluss müssen übereinstimmen. Sie passt die Formulierung der Frage an die tatsächlichen Ergebnisse an oder ergänzt die fehlende Antwort.",
+    "exercises": [
+     "Erstelle eine Checkliste für die Überarbeitung.",
+     "Prüfe die Übereinstimmung von Einleitung und Schluss.",
+     "Was ist eine Eigenständigkeitserklärung?",
+     "Plane eine zehnminütige Präsentation der Ergebnisse.",
+     "Wie gibt man hilfreiches Feedback beim Korrekturlesen?"
+    ],
+    "test": [
+     "Welche drei Ebenen hat die Überarbeitung?",
+     "Was unterschreibt man bei der Abgabe?",
+     "Was ist im Beispiel das Problem?",
+     "Was enthält eine gute Präsentation?",
+     "Warum hilft fremdes Korrekturlesen?"
+    ],
+    "steps": [
+     "Überarbeite den Inhalt.",
+     "Überarbeite die Sprache.",
+     "Danach: Prüfe die Form.",
+     "Bereite die Präsentation vor."
+    ],
+    "answers": [
+     "inhaltlich, sprachlich, formal",
+     "eine Eigenständigkeitserklärung",
+     "Einleitung und Schluss passen nicht zusammen",
+     "Frage, Methode, Befunde und offene Fragen",
+     "andere bemerken Fehler, die man selbst übersieht"
+    ]
+   }
+  }
+ }
+}

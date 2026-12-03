@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S5",
+ "version": "40e0a1d3ae3364336cae8a853410f6b0f01c57c3f0acbde931dbaf89468b292f",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010), in vigore nel 2026/27 per la classe quinta: Lingua e letteratura italiana, quinto anno — da Leopardi al Verismo e al Decadentismo, la letteratura del Novecento (Pirandello, Svevo, Ungaretti, Saba, Montale) e del secondo dopoguerra; lettura della Divina Commedia (Paradiso); prima prova dell’esame di Stato (tipologie A, B, C)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lingua e letteratura italiana · Classe quinta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Leopardi e il secondo Ottocento",
+   "keys": [
+    "eu-year-it-medium-s5-l01",
+    "eu-year-it-medium-s5-l02",
+    "eu-year-it-medium-s5-l03",
+    "eu-year-it-medium-s5-l04",
+    "eu-year-it-medium-s5-l05",
+    "eu-year-it-medium-s5-l06",
+    "eu-year-it-medium-s5-l07"
+   ]
+  },
+  {
+   "title": "Il primo Novecento",
+   "keys": [
+    "eu-year-it-medium-s5-l08",
+    "eu-year-it-medium-s5-l09",
+    "eu-year-it-medium-s5-l10",
+    "eu-year-it-medium-s5-l11",
+    "eu-year-it-medium-s5-l12",
+    "eu-year-it-medium-s5-l13"
+   ]
+  },
+  {
+   "title": "Dal secondo dopoguerra a oggi",
+   "keys": [
+    "eu-year-it-medium-s5-l14",
+    "eu-year-it-medium-s5-l15",
+    "eu-year-it-medium-s5-l16",
+    "eu-year-it-medium-s5-l17",
+    "eu-year-it-medium-s5-l18"
+   ]
+  },
+  {
+   "title": "Divina Commedia: il Paradiso",
+   "keys": [
+    "eu-year-it-medium-s5-l19",
+    "eu-year-it-medium-s5-l20",
+    "eu-year-it-medium-s5-l21",
+    "eu-year-it-medium-s5-l22",
+    "eu-year-it-medium-s5-l23",
+    "eu-year-it-medium-s5-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s5-l01": {
+   "it": {
+    "title": "Leopardi: il pensiero e lo Zibaldone",
+    "theory": "Giacomo Leopardi annota per anni le sue riflessioni nello Zibaldone. Il suo pensiero evolve dal pessimismo storico (gli antichi, vicini alla natura, erano felici; la civiltà ha distrutto le illusioni) al pessimismo cosmico: la Natura è una forza indifferente che crea gli esseri per farli soffrire. Nelle «Operette morali» espone queste idee in forma di dialoghi.",
+    "sample": "Nel «Dialogo della Natura e di un Islandese» la Natura risponde all’uomo che la accusa: «Immaginavi tu forse che il mondo fosse fatto per causa vostra?».",
+    "worked": "La Natura non è madre ma «matrigna»: indifferente al destino umano, segue solo il ciclo di produzione e distruzione della materia.",
+    "exercises": [
+     "Che cos’è lo Zibaldone?",
+     "Distingui pessimismo storico e cosmico.",
+     "Come appare la Natura nel dialogo con l’Islandese?",
+     "Che cosa sono le Operette morali?",
+     "Perché la Natura è detta «matrigna»?"
+    ],
+    "test": [
+     "Come si chiama il diario di pensieri di Leopardi?",
+     "Chi accusa la Natura nel dialogo?",
+     "In quale raccolta si trova il dialogo con l’Islandese?",
+     "Secondo il pessimismo storico, chi era felice?",
+     "Per chi è fatto il mondo secondo la Natura?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Ricostruisci il pensiero dell’autore.",
+     "Collega le idee alle opere."
+    ],
+    "answers": [
+     "lo Zibaldone",
+     "un Islandese",
+     "nelle Operette morali",
+     "gli antichi",
+     "non per l’uomo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l02": {
+   "it": {
+    "title": "Leopardi: A Silvia e i grandi idilli",
+    "theory": "Dopo «L’infinito» e i primi idilli, Leopardi compone a Pisa e Recanati i «grandi idilli» (1828-1830): «A Silvia», «Le ricordanze», «La quiete dopo la tempesta», «Il sabato del villaggio», «Canto notturno di un pastore errante dell’Asia». Il ricordo della giovinezza si scontra con la delusione del «vero».",
+    "sample": "«Silvia, rimembri ancora / quel tempo della tua vita mortale, / quando beltà splendea / negli occhi tuoi ridenti e fuggitivi».",
+    "worked": "Il poeta ricorda Silvia, giovane morta presto: la sua fine simboleggia la caduta delle speranze giovanili davanti alla realtà.",
+    "exercises": [
+     "Chi era Silvia?",
+     "Che cosa simboleggia la morte di Silvia?",
+     "Che cosa sono i grandi idilli?",
+     "Fai la parafrasi della prima strofa di «A Silvia».",
+     "Qual è la domanda del pastore errante alla luna?"
+    ],
+    "test": [
+     "In quale anno fu composta «A Silvia»?",
+     "In quale città fu composta «A Silvia»?",
+     "Come sono gli occhi di Silvia?",
+     "Quale grande idillio ha come protagonista un pastore?",
+     "Quale idillio descrive la vigilia della festa?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua ricordo e delusione.",
+     "Interpreta il messaggio."
+    ],
+    "answers": [
+     "1828",
+     "a Pisa",
+     "ridenti e fuggitivi",
+     "il Canto notturno di un pastore errante dell’Asia",
+     "Il sabato del villaggio"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l03": {
+   "it": {
+    "title": "Leopardi: La ginestra",
+    "theory": "«La ginestra, o il fiore del deserto» (1836), composta presso Napoli, è il testamento poetico di Leopardi. Sulle pendici del Vesuvio, coperte di lava, cresce la ginestra, che sopporta il destino senza illusioni. Il poeta invita gli uomini a riconoscere la propria fragilità e a unirsi in una «social catena» contro la Natura.",
+    "sample": "La ginestra non si piega «codardamente» né si innalza con superbia: accetta la sua sorte con dignità.",
+    "worked": "Il fiore diventa simbolo dell’uomo saggio: consapevole dei limiti, sceglie la solidarietà invece dell’orgoglio e delle false speranze.",
+    "exercises": [
+     "Dove cresce la ginestra?",
+     "Che cosa simboleggia la ginestra?",
+     "Che cos’è la «social catena»?",
+     "Perché La ginestra è il testamento di Leopardi?",
+     "Contro chi devono unirsi gli uomini?"
+    ],
+    "test": [
+     "In quale anno fu composta La ginestra?",
+     "Su quale vulcano cresce la ginestra?",
+     "Come si chiama la solidarietà proposta da Leopardi?",
+     "In quale città morì Leopardi?",
+     "Come accetta la ginestra la sua sorte?"
+    ],
+    "steps": [
+     "Prima: Leggi i versi.",
+     "Individua il simbolo.",
+     "Interpreta il messaggio etico."
+    ],
+    "answers": [
+     "1836",
+     "il Vesuvio",
+     "social catena",
+     "a Napoli",
+     "con dignità"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l04": {
+   "it": {
+    "title": "Verga e il ciclo dei Vinti",
+    "theory": "Giovanni Verga, convertito al Verismo, progetta il «ciclo dei Vinti», sugli sconfitti dalla lotta per la vita. Ne completa due romanzi: «I Malavoglia» (1881) e «Mastro-don Gesualdo» (1889). Usa l’impersonalità, il discorso indiretto libero e la regressione del narratore nel punto di vista della comunità.",
+    "sample": "Nei Malavoglia padron ’Ntoni crede nell’«ideale dell’ostrica»: chi si allontana dallo scoglio familiare viene divorato dal mondo.",
+    "worked": "Il giovane ’Ntoni, che vuole cambiare vita, finisce in rovina: Verga mostra che il progresso travolge i più deboli.",
+    "exercises": [
+     "Che cos’è il ciclo dei Vinti?",
+     "Che cos’è l’«ideale dell’ostrica»?",
+     "Che cos’è il discorso indiretto libero?",
+     "Perché il giovane ’Ntoni è un vinto?",
+     "Che cos’è la regressione del narratore?"
+    ],
+    "test": [
+     "In quale anno uscirono I Malavoglia?",
+     "In quale anno uscì Mastro-don Gesualdo?",
+     "Quanti romanzi del ciclo completò Verga?",
+     "Chi crede nell’ideale dell’ostrica?",
+     "Di che cosa sono vittime i vinti?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua le tecniche veriste.",
+     "Interpreta la visione del progresso."
+    ],
+    "answers": [
+     "1881",
+     "1889",
+     "due",
+     "padron ’Ntoni",
+     "della lotta per la vita"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l05": {
+   "it": {
+    "title": "Giosue Carducci",
+    "theory": "Giosue Carducci (1835-1907), professore a Bologna, è il poeta vate dell’Italia unita. Recupera le forme classiche (le «Odi barbare» riproducono la metrica latina) e celebra la storia e il paesaggio. Nel 1906 è il primo italiano a ricevere il premio Nobel per la letteratura.",
+    "sample": "«Pianto antico»: «L’albero a cui tendevi / la pargoletta mano, / il verde melograno / da’ bei vermigli fior».",
+    "worked": "Il melograno rifiorisce, mentre il figlio Dante, morto bambino, non tornerà: la natura che rinasce contrasta con la morte definitiva.",
+    "exercises": [
+     "Che cosa significa poeta vate?",
+     "Che cosa sono le Odi barbare?",
+     "A chi è dedicato «Pianto antico»?",
+     "Che contrasto esprime il melograno?",
+     "Perché Carducci recupera la metrica classica?"
+    ],
+    "test": [
+     "In quale anno Carducci vinse il Nobel?",
+     "In quale città insegnava Carducci?",
+     "Quale albero compare in «Pianto antico»?",
+     "Di che colore sono i fiori del melograno?",
+     "Come si chiamava il figlio di Carducci?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua immagini e contrasti.",
+     "Collega il testo alla vita dell’autore."
+    ],
+    "answers": [
+     "1906",
+     "a Bologna",
+     "il melograno",
+     "vermigli",
+     "Dante"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l06": {
+   "it": {
+    "title": "Il Decadentismo: Pascoli",
+    "theory": "Il Decadentismo vede nel poeta un veggente che coglie, con l’intuizione, le corrispondenze misteriose del reale. Giovanni Pascoli nel saggio «Il fanciullino» (1897) descrive il poeta come un bambino che si stupisce. In Myricae e nei Canti di Castelvecchio usa simboli, fonosimbolismo e lessico preciso.",
+    "sample": "«Lavandare»: «E cadenzato dalla gora viene / lo sciabordare delle lavandare / con tonfi spessi e lunghe cantilene».",
+    "worked": "Le parole riproducono i suoni dell’acqua e dei panni: il fonosimbolismo crea un paesaggio malinconico che esprime solitudine e abbandono.",
+    "exercises": [
+     "Che cos’è il Decadentismo?",
+     "Che cosa sostiene Pascoli nel «Fanciullino»?",
+     "Che cos’è il fonosimbolismo?",
+     "Analizza i suoni di «Lavandare».",
+     "Quali temi ricorrono in Myricae?"
+    ],
+    "test": [
+     "In quale anno uscì «Il fanciullino»?",
+     "Che cosa fanno le lavandare?",
+     "Da dove viene il suono nella poesia?",
+     "Come si chiama la seconda raccolta citata?",
+     "Come si chiama la raccolta che contiene «Lavandare»?"
+    ],
+    "steps": [
+     "Leggi la poesia ad alta voce.",
+     "Individua suoni e simboli.",
+     "Interpreta il paesaggio."
+    ],
+    "answers": [
+     "1897",
+     "lavano i panni",
+     "dalla gora",
+     "Canti di Castelvecchio",
+     "Myricae"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l07": {
+   "it": {
+    "title": "Il Decadentismo: D’Annunzio",
+    "theory": "Gabriele D’Annunzio (1863-1938) fa della propria vita un’opera d’arte. Nel romanzo «Il piacere» (1889) ritrae l’esteta Andrea Sperelli; poi accoglie il mito del superuomo. In «Alcyone» (1903) fonde l’io con la natura (panismo) con una musicalità straordinaria. Nel 1919 guida l’impresa di Fiume.",
+    "sample": "«La pioggia nel pineto»: «Taci. Su le soglie / del bosco non odo / parole che dici / umane; ma odo / parole più nuove».",
+    "worked": "Il poeta invita al silenzio per ascoltare la natura: la pioggia diventa musica e l’uomo si trasforma in creatura vegetale (panismo).",
+    "exercises": [
+     "Che cos’è l’estetismo?",
+     "Chi è Andrea Sperelli?",
+     "Che cos’è il panismo?",
+     "Analizza la musicalità della «Pioggia nel pineto».",
+     "Che cos’è il superuomo dannunziano?"
+    ],
+    "test": [
+     "In quale anno uscì «Il piacere»?",
+     "In quale raccolta si trova «La pioggia nel pineto»?",
+     "Come inizia «La pioggia nel pineto»?",
+     "In quale anno D’Annunzio guidò l’impresa di Fiume?",
+     "Chi è il protagonista del «Piacere»?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua musicalità e immagini.",
+     "Collega l’opera alla poetica."
+    ],
+    "answers": [
+     "1889",
+     "in Alcyone",
+     "Taci",
+     "nel 1919",
+     "Andrea Sperelli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l08": {
+   "it": {
+    "title": "Le avanguardie: il Futurismo",
+    "theory": "Il Futurismo, fondato da Filippo Tommaso Marinetti con il Manifesto pubblicato su «Le Figaro» il 20 febbraio 1909, esalta la velocità, la macchina, la modernità e la guerra, e rifiuta il passato. In letteratura propone le «parole in libertà»: abolizione della sintassi, della punteggiatura e dell’aggettivo.",
+    "sample": "«Un automobile ruggente, che sembra correre sulla mitraglia, è più bello della Vittoria di Samotracia».",
+    "worked": "Il confronto provocatorio esalta la bellezza della macchina moderna sopra il capolavoro classico: è una rottura con la tradizione.",
+    "exercises": [
+     "Che cosa esalta il Futurismo?",
+     "Che cosa sono le «parole in libertà»?",
+     "Spiega il confronto tra automobile e Vittoria di Samotracia.",
+     "Quale rapporto ebbe il Futurismo con la guerra?",
+     "Quali altre avanguardie conosci?"
+    ],
+    "test": [
+     "Chi fondò il Futurismo?",
+     "In quale giornale fu pubblicato il Manifesto?",
+     "In quale giorno fu pubblicato il Manifesto?",
+     "Quale statua classica è citata nel Manifesto?",
+     "Che cosa aboliscono le parole in libertà?"
+    ],
+    "steps": [
+     "Prima: Leggi il manifesto.",
+     "Individua i valori proposti.",
+     "Valuta la rottura con la tradizione."
+    ],
+    "answers": [
+     "Filippo Tommaso Marinetti",
+     "Le Figaro",
+     "il 20 febbraio 1909",
+     "la Vittoria di Samotracia",
+     "la sintassi e la punteggiatura"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l09": {
+   "it": {
+    "title": "Pirandello: l’umorismo",
+    "theory": "Nel saggio «L’umorismo» (1908) Pirandello distingue il comico, «avvertimento del contrario», dall’umorismo, «sentimento del contrario». Nei romanzi e nelle «Novelle per un anno» mostra la frattura tra vita e forma, tra il flusso della vita e le maschere sociali. In «Uno, nessuno e centomila» (1926) Vitangelo Moscarda scopre di essere visto diversamente da ciascuno.",
+    "sample": "Una vecchia signora, truccata e vestita da ragazza, fa ridere (avvertimento del contrario); ma se capiamo che lo fa per trattenere il giovane marito, il riso diventa riflessione pietosa.",
+    "worked": "Il passaggio dal comico all’umorismo nasce dalla riflessione: dietro l’apparenza ridicola si scopre il dolore umano.",
+    "exercises": [
+     "Distingui avvertimento e sentimento del contrario.",
+     "Spiega l’esempio della vecchia signora.",
+     "Che cosa sono vita e forma?",
+     "Che cosa scopre Vitangelo Moscarda?",
+     "Che cosa sono le «Novelle per un anno»?"
+    ],
+    "test": [
+     "In quale anno uscì «L’umorismo»?",
+     "Come definisce Pirandello il comico?",
+     "Come definisce l’umorismo?",
+     "In quale anno uscì «Uno, nessuno e centomila»?",
+     "Come si chiama il protagonista di «Uno, nessuno e centomila»?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua la distinzione teorica.",
+     "Applicala a un testo narrativo."
+    ],
+    "answers": [
+     "1908",
+     "avvertimento del contrario",
+     "sentimento del contrario",
+     "1926",
+     "Vitangelo Moscarda"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l10": {
+   "it": {
+    "title": "Italo Svevo e La coscienza di Zeno",
+    "theory": "Italo Svevo (Aron Hector Schmitz, Trieste 1861-1928) unisce cultura italiana e mitteleuropea. «La coscienza di Zeno» (1923) è il memoriale che Zeno Cosini scrive su richiesta del suo psicoanalista, il dottor S. Zeno è un «inetto», incapace di agire con decisione, ma alla fine la malattia appare la condizione di tutta l’umanità.",
+    "sample": "Zeno decide molte volte di fumare l’«ultima sigaretta», segnando la data sui muri e sui libri, ma non riesce mai a smettere.",
+    "worked": "Il vizio del fumo rivela l’inettitudine e l’autoinganno: Zeno si concede sempre una nuova ultima sigaretta, con ironia verso sé stesso.",
+    "exercises": [
+     "Chi è Zeno Cosini?",
+     "Che cos’è un inetto?",
+     "Racconta l’episodio dell’ultima sigaretta.",
+     "Che ruolo ha la psicoanalisi nel romanzo?",
+     "Come finisce La coscienza di Zeno?"
+    ],
+    "test": [
+     "Qual era il vero nome di Svevo?",
+     "In quale anno uscì La coscienza di Zeno?",
+     "Chi chiede a Zeno di scrivere il memoriale?",
+     "In quale città visse Svevo?",
+     "Quale vizio non riesce ad abbandonare Zeno?"
+    ],
+    "steps": [
+     "Prima: Leggi il capitolo.",
+     "Individua il narratore inattendibile.",
+     "Interpreta il tema della malattia."
+    ],
+    "answers": [
+     "Aron Hector Schmitz",
+     "1923",
+     "il dottor S.",
+     "a Trieste",
+     "il fumo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l11": {
+   "it": {
+    "title": "Ungaretti: Il porto sepolto e L’allegria",
+    "theory": "Le poesie del «Porto sepolto» (1916), poi confluite nell’«Allegria», nascono in trincea. Ungaretti riduce il verso all’essenziale: parole isolate, spazi bianchi, assenza di punteggiatura. La parola diventa scavo verso il «porto sepolto», il segreto della poesia. Di fronte alla morte emerge un attaccamento profondo alla vita.",
+    "sample": "«Veglia»: «Un’intera nottata / buttato vicino / a un compagno / massacrato […] Non sono mai stato / tanto / attaccato alla vita».",
+    "worked": "Accanto al compagno morto il poeta scrive lettere d’amore: l’orrore della guerra fa nascere un intenso desiderio di vivere.",
+    "exercises": [
+     "Dove nascono le poesie del «Porto sepolto»?",
+     "Che cosa rappresenta il «porto sepolto»?",
+     "Analizza la forma di «Veglia».",
+     "Che sentimento emerge alla fine di «Veglia»?",
+     "Perché Ungaretti isola le parole?"
+    ],
+    "test": [
+     "In quale anno uscì «Il porto sepolto»?",
+     "Accanto a chi passa la notte il poeta in «Veglia»?",
+     "In quale raccolta confluirono le poesie del «Porto sepolto»?",
+     "Che cosa scrive il poeta durante la veglia?",
+     "A che cosa si sente attaccato il poeta?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Analizza forma e spazi bianchi.",
+     "Interpreta il rapporto tra guerra e vita."
+    ],
+    "answers": [
+     "1916",
+     "a un compagno massacrato",
+     "nell’Allegria",
+     "lettere piene d’amore",
+     "alla vita"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l12": {
+   "it": {
+    "title": "Umberto Saba",
+    "theory": "Umberto Saba (1883-1957), triestino, sceglie una «poesia onesta», chiara e vicina alla vita quotidiana, lontana dagli eccessi delle avanguardie. Il «Canzoniere» raccoglie tutta la sua opera come un’autobiografia in versi: Trieste, la moglie Lina, la figlia, gli animali, il dolore.",
+    "sample": "«La capra»: «Ho parlato a una capra. / Era sola sul prato, era legata. / Sazia d’erba, bagnata / dalla pioggia, belava».",
+    "worked": "Nel belato della capra il poeta riconosce il dolore universale: un’immagine umile diventa simbolo della sofferenza di tutti gli esseri.",
+    "exercises": [
+     "Che cos’è la «poesia onesta»?",
+     "Che cosa racconta il Canzoniere di Saba?",
+     "Che cosa rappresenta la capra?",
+     "Chi è Lina?",
+     "Confronta Saba e Ungaretti."
+    ],
+    "test": [
+     "In quale città visse Saba?",
+     "Dove si trova la capra?",
+     "Che cosa fa la capra?",
+     "Come si chiama la raccolta di Saba?",
+     "In quale anno nacque Saba?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua il simbolo.",
+     "Collega il testo alla poetica."
+    ],
+    "answers": [
+     "Trieste",
+     "sul prato",
+     "bela",
+     "Canzoniere",
+     "1883"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l13": {
+   "it": {
+    "title": "Eugenio Montale",
+    "theory": "Negli «Ossi di seppia» (1925) Montale rappresenta il «male di vivere» attraverso il paesaggio ligure arido. Usa il «correlativo oggettivo»: oggetti concreti esprimono stati d’animo. Rifiuta il ruolo del poeta vate. Nelle raccolte successive («Le occasioni», «La bufera», «Satura») la figura femminile è una presenza salvifica o un ricordo affettuoso.",
+    "sample": "«Non chiederci la parola»: «Codesto solo oggi possiamo dirti, / ciò che non siamo, ciò che non vogliamo».",
+    "worked": "Il poeta non offre certezze né verità assolute: può dire solo ciò che non è, esprimendo la crisi dell’uomo del Novecento.",
+    "exercises": [
+     "Che cos’è il correlativo oggettivo?",
+     "Che cosa significa che Montale rifiuta il ruolo di vate?",
+     "Spiega i versi di «Non chiederci la parola».",
+     "Quali raccolte compongono l’opera di Montale?",
+     "Che ruolo ha la donna nella poesia di Montale?"
+    ],
+    "test": [
+     "In quale anno uscirono gli «Ossi di seppia»?",
+     "Che cosa può dire il poeta secondo «Non chiederci la parola»?",
+     "Quale paesaggio domina gli «Ossi di seppia»?",
+     "In quale raccolta si trovano gli Xenia per la moglie?",
+     "Che cosa esprimono gli oggetti nel correlativo oggettivo?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua oggetti e simboli.",
+     "Interpreta la visione del mondo."
+    ],
+    "answers": [
+     "1925",
+     "ciò che non siamo, ciò che non vogliamo",
+     "quello ligure",
+     "in Satura",
+     "stati d’animo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l14": {
+   "it": {
+    "title": "Ermetismo e Quasimodo",
+    "theory": "L’Ermetismo (anni Trenta) crea una poesia essenziale, allusiva e difficile, che cerca l’assoluto nella parola. Salvatore Quasimodo, ermetico negli esordi, dopo la guerra passa a una poesia civile. Nel 1959 riceve il premio Nobel.",
+    "sample": "«Alle fronde dei salici»: «E come potevamo noi cantare / con il piede straniero sopra il cuore».",
+    "worked": "Durante l’occupazione nazista i poeti non possono cantare: come gli ebrei esuli del Salmo, appendono le cetre ai salici in segno di lutto.",
+    "exercises": [
+     "Che cos’è l’Ermetismo?",
+     "Come cambia la poesia di Quasimodo dopo la guerra?",
+     "Spiega l’immagine del «piede straniero».",
+     "Perché le cetre sono appese ai salici?",
+     "Collega la poesia alla Resistenza."
+    ],
+    "test": [
+     "In quale anno Quasimodo vinse il Nobel?",
+     "Dove sono appese le cetre?",
+     "In quali anni nasce l’Ermetismo?",
+     "Che cosa non possono fare i poeti?",
+     "Da quale testo biblico deriva l’immagine dei salici?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua le immagini.",
+     "Collega il testo al contesto storico."
+    ],
+    "answers": [
+     "1959",
+     "alle fronde dei salici",
+     "negli anni Trenta",
+     "cantare",
+     "dal Salmo 137"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l15": {
+   "it": {
+    "title": "Neorealismo e Resistenza: Pavese, Fenoglio, Levi",
+    "theory": "Il Neorealismo racconta la guerra, la Resistenza e la vita del popolo con uno stile diretto. Cesare Pavese in «La luna e i falò» (1950) narra il ritorno di Anguilla nelle Langhe. Beppe Fenoglio racconta la lotta partigiana («Il partigiano Johnny»). Primo Levi testimonia la Shoah in «Se questo è un uomo» (1947).",
+    "sample": "Pavese: «Un paese ci vuole, non fosse che per il gusto di andarsene via».",
+    "worked": "Anguilla, emigrato in America, torna alle colline dell’infanzia: il paese è radice e identità, anche per chi se ne è andato.",
+    "exercises": [
+     "Che cos’è il Neorealismo?",
+     "Chi è Anguilla?",
+     "Spiega la frase di Pavese sul paese.",
+     "Che cosa racconta Fenoglio?",
+     "Perché Levi scrisse «Se questo è un uomo»?"
+    ],
+    "test": [
+     "In quale anno uscì «La luna e i falò»?",
+     "In quale zona è ambientato il romanzo di Pavese?",
+     "Chi scrisse «Il partigiano Johnny»?",
+     "In quale anno uscì «Se questo è un uomo»?",
+     "Da quale paese torna Anguilla?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua temi e stile.",
+     "Collega l’opera alla storia."
+    ],
+    "answers": [
+     "1950",
+     "nelle Langhe",
+     "Beppe Fenoglio",
+     "1947",
+     "dall’America"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l16": {
+   "it": {
+    "title": "Calvino, Morante e il romanzo del secondo Novecento",
+    "theory": "Italo Calvino sperimenta forme sempre nuove: «Le città invisibili» (1972), «Se una notte d’inverno un viaggiatore» (1979), e nelle «Lezioni americane» propone valori per il nuovo millennio (leggerezza, rapidità, esattezza, visibilità, molteplicità). Elsa Morante in «La Storia» (1974) racconta la guerra vista dagli umili.",
+    "sample": "In «La Storia» Ida Ramundo, maestra a Roma, cresce il piccolo Useppe durante la Seconda guerra mondiale, tra bombardamenti e fame.",
+    "worked": "Morante mostra la storia ufficiale dal punto di vista delle vittime: la Storia con la maiuscola schiaccia le vite degli innocenti.",
+    "exercises": [
+     "Quali valori propone Calvino nelle «Lezioni americane»?",
+     "Che cosa racconta «Le città invisibili»?",
+     "Chi è Useppe?",
+     "Qual è il punto di vista della «Storia»?",
+     "Che cos’è la leggerezza per Calvino?"
+    ],
+    "test": [
+     "In quale anno uscì «Le città invisibili»?",
+     "In quale anno uscì «La Storia»?",
+     "Come si chiama la madre di Useppe?",
+     "In quale città è ambientata «La Storia»?",
+     "Quale romanzo di Calvino ha per protagonista il lettore?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Individua le scelte narrative.",
+     "Confronta gli autori."
+    ],
+    "answers": [
+     "1972",
+     "1974",
+     "Ida Ramundo",
+     "a Roma",
+     "Se una notte d’inverno un viaggiatore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l17": {
+   "it": {
+    "title": "La prima prova dell’esame di Stato",
+    "theory": "La prima prova scritta dell’esame di Stato propone sette tracce in tre tipologie: A, analisi e interpretazione di un testo letterario italiano (due tracce); B, analisi e produzione di un testo argomentativo (tre tracce); C, riflessione critica di carattere espositivo-argomentativo su tematiche di attualità (due tracce). La prova dura sei ore.",
+    "sample": "Tipologia A: analisi di una poesia di Montale con comprensione, analisi formale e interpretazione con collegamenti.",
+    "worked": "La traccia guida lo studente in tre fasi: comprendere il testo, analizzarne lingua e stile, interpretarlo nel contesto dell’autore e del Novecento.",
+    "exercises": [
+     "Quali sono le tre tipologie della prima prova?",
+     "Che cosa richiede la tipologia A?",
+     "Che differenza c’è tra tipologia B e C?",
+     "Pianifica un testo per una traccia di tipologia C.",
+     "Quali errori evitare nella prima prova?"
+    ],
+    "test": [
+     "Quante tracce propone la prima prova?",
+     "Quanto dura la prima prova?",
+     "Quante tracce di tipologia B ci sono?",
+     "Quale tipologia riguarda l’analisi di un testo letterario?",
+     "Quale tipologia riguarda temi di attualità?"
+    ],
+    "steps": [
+     "Leggi tutte le tracce.",
+     "Scegli quella più adatta.",
+     "Pianifica, scrivi e rivedi."
+    ],
+    "answers": [
+     "sette",
+     "sei ore",
+     "tre",
+     "la tipologia A",
+     "la tipologia C"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l18": {
+   "it": {
+    "title": "Scrivere il testo argomentativo per l’esame (tipologia B)",
+    "theory": "Nella tipologia B si analizza un testo argomentativo (individuando tesi e argomenti) e poi si produce un testo personale in cui si sostiene una propria posizione. Il testo deve avere una tesi chiara, argomenti documentati, confutazione delle obiezioni, conclusione coerente, lessico preciso e connettivi logici.",
+    "sample": "Testo di partenza: un articolo sulla responsabilità della scienza. Tesi dell’autore: la ricerca deve essere libera ma guidata da principi etici.",
+    "worked": "Lo studente individua la tesi, distingue argomenti ed esempi, poi esprime una posizione argomentata, d’accordo o in disaccordo con l’autore.",
+    "exercises": [
+     "Individua tesi e argomenti in un editoriale.",
+     "Scrivi un testo argomentativo sull’intelligenza artificiale.",
+     "Come si confuta un’obiezione?",
+     "Elenca cinque connettivi argomentativi.",
+     "Scrivi una conclusione efficace."
+    ],
+    "test": [
+     "Qual è la tesi dell’articolo sulla scienza?",
+     "Quante parti ha la tipologia B?",
+     "Che cosa si fa nella prima parte della tipologia B?",
+     "Che cosa si fa nella seconda parte?",
+     "Che cosa si fa con le obiezioni?"
+    ],
+    "steps": [
+     "Analizza il testo di partenza.",
+     "Formula la tua tesi.",
+     "Argomenta, confuta e concludi."
+    ],
+    "answers": [
+     "la ricerca deve essere libera ma guidata da principi etici",
+     "due",
+     "l’analisi del testo",
+     "la produzione di un testo argomentativo",
+     "si confutano"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l19": {
+   "it": {
+    "title": "Paradiso, canto I: la struttura e il «trasumanar»",
+    "theory": "Il Paradiso è formato da nove cieli rotanti (Luna, Mercurio, Venere, Sole, Marte, Giove, Saturno, Stelle fisse, Primo Mobile) e dall’Empireo, sede di Dio e dei beati. Nel canto I Dante, fissando Beatrice, sale verso il cielo: è il «trasumanar», superamento della condizione umana che le parole non possono esprimere.",
+    "sample": "«La gloria di colui che tutto move / per l’universo penetra, e risplende / in una parte più e meno altrove».",
+    "worked": "La luce di Dio penetra tutto l’universo, ma in misura diversa: il Paradiso è il regno della luce e dell’ordine divino.",
+    "exercises": [
+     "Quali sono i nove cieli del Paradiso?",
+     "Che cos’è l’Empireo?",
+     "Che cosa significa «trasumanar»?",
+     "Fai la parafrasi della prima terzina del Paradiso.",
+     "Perché il Paradiso è il regno della luce?"
+    ],
+    "test": [
+     "Quanti sono i cieli del Paradiso?",
+     "Quale cielo è il più vicino alla Terra?",
+     "Qual è la sede di Dio e dei beati?",
+     "Chi guarda Dante per salire al cielo?",
+     "Qual è il cielo più esterno prima dell’Empireo?"
+    ],
+    "steps": [
+     "Ricostruisci la struttura.",
+     "Leggi la terzina iniziale.",
+     "Individua il tema della luce."
+    ],
+    "answers": [
+     "nove",
+     "la Luna",
+     "l’Empireo",
+     "Beatrice",
+     "il Primo Mobile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l20": {
+   "it": {
+    "title": "Paradiso, canto III: Piccarda Donati",
+    "theory": "Nel cielo della Luna appaiono gli spiriti che mancarono ai voti. Piccarda Donati, sorella di Forese e Corso, fu rapita dal convento dal fratello Corso e costretta a sposarsi. Spiega a Dante che i beati sono felici del loro grado di beatitudine, perché la loro volontà coincide con quella di Dio.",
+    "sample": "«E ’n la sua volontade è nostra pace».",
+    "worked": "La pace dei beati nasce dall’accettazione della volontà divina: non desiderano un posto più alto perché la loro gioia è completa.",
+    "exercises": [
+     "Chi era Piccarda Donati?",
+     "Perché Piccarda è nel cielo della Luna?",
+     "Spiega il verso «E ’n la sua volontade è nostra pace».",
+     "Perché i beati non desiderano un grado più alto?",
+     "Chi costrinse Piccarda a lasciare il convento?"
+    ],
+    "test": [
+     "In quale cielo si trova Piccarda?",
+     "Quali spiriti appaiono nel cielo della Luna?",
+     "Chi era il fratello violento di Piccarda?",
+     "Dove si trova la pace dei beati?",
+     "Da quale luogo fu rapita Piccarda?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Individua il discorso di Piccarda.",
+     "Interpreta il tema della volontà divina."
+    ],
+    "answers": [
+     "nel cielo della Luna",
+     "gli spiriti che mancarono ai voti",
+     "Corso Donati",
+     "nella volontà di Dio",
+     "dal convento"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l21": {
+   "it": {
+    "title": "Paradiso, canto VI: Giustiniano",
+    "theory": "Il canto VI è interamente occupato dal discorso dell’imperatore Giustiniano, nel cielo di Mercurio. Egli ripercorre la storia dell’aquila, simbolo dell’Impero romano, da Enea a Carlo Magno, e condanna guelfi e ghibellini che ne fanno un uso di parte. Ricorda la sua opera di legislatore: il Corpus iuris civilis.",
+    "sample": "«Cesare fui e son Iustinïano».",
+    "worked": "Il verso distingue la dignità terrena (Cesare, imperatore) che è finita, dalla persona (Giustiniano) che vive eternamente: il potere passa, l’anima resta.",
+    "exercises": [
+     "Chi era Giustiniano?",
+     "Che cosa simboleggia l’aquila?",
+     "Perché Giustiniano condanna guelfi e ghibellini?",
+     "Spiega il verso «Cesare fui e son Iustinïano».",
+     "Che cos’è il Corpus iuris civilis?"
+    ],
+    "test": [
+     "In quale cielo si trova Giustiniano?",
+     "Quale animale simboleggia l’Impero?",
+     "Quale opera legislativa realizzò Giustiniano?",
+     "Da quale eroe parte la storia dell’aquila?",
+     "Quale caratteristica unica ha il canto VI?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Ricostruisci la storia dell’aquila.",
+     "Collega il canto al pensiero politico di Dante."
+    ],
+    "answers": [
+     "nel cielo di Mercurio",
+     "l’aquila",
+     "il Corpus iuris civilis",
+     "da Enea",
+     "è occupato da un solo discorso"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l22": {
+   "it": {
+    "title": "Paradiso, canto XI: san Francesco",
+    "theory": "Nel cielo del Sole, tra gli spiriti sapienti, il domenicano san Tommaso d’Aquino tesse l’elogio di san Francesco d’Assisi, fondatore dei francescani. Racconta la sua vita come un matrimonio mistico con la Povertà, rimasta vedova dopo Cristo. Alla fine critica la corruzione dei domenicani.",
+    "sample": "Francesco, giovane, si oppone al padre e sposa davanti al vescovo la Povertà, «a cui, come a la morte, / la porta del piacer nessun diserra».",
+    "worked": "Nessuno accoglie volentieri la povertà, come nessuno desidera la morte: Francesco invece la ama, scegliendo la vita evangelica.",
+    "exercises": [
+     "Chi pronuncia l’elogio di Francesco?",
+     "Perché la vita di Francesco è raccontata come un matrimonio?",
+     "Spiega la similitudine tra povertà e morte.",
+     "Perché un domenicano loda un francescano?",
+     "Che cosa critica Tommaso alla fine?"
+    ],
+    "test": [
+     "In quale cielo si trovano gli spiriti sapienti?",
+     "Chi è la sposa di Francesco?",
+     "A quale ordine apparteneva Tommaso d’Aquino?",
+     "Chi aveva sposato la Povertà prima di Francesco?",
+     "Davanti a chi Francesco sposa la Povertà?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Individua le immagini allegoriche.",
+     "Interpreta il messaggio."
+    ],
+    "answers": [
+     "nel cielo del Sole",
+     "la Povertà",
+     "ai domenicani",
+     "Cristo",
+     "davanti al vescovo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l23": {
+   "it": {
+    "title": "Paradiso, canto XVII: Cacciaguida e la missione di Dante",
+    "theory": "Nel cielo di Marte l’antenato Cacciaguida, crociato, profetizza a Dante l’esilio: dovrà lasciare ogni cosa amata e sperimentare l’umiliazione. Poi gli affida una missione: rivelare senza paura tutto ciò che ha visto nel viaggio, anche se le sue parole saranno amare per molti.",
+    "sample": "«Tu lascerai ogne cosa diletta / più caramente; e questo è quello strale / che l’arco de lo essilio pria saetta».",
+    "worked": "La prima ferita dell’esilio è la perdita degli affetti; ma Cacciaguida trasforma il dolore in missione: la Commedia deve dire la verità.",
+    "exercises": [
+     "Chi era Cacciaguida?",
+     "Che cosa profetizza a Dante?",
+     "Qual è la missione affidata a Dante?",
+     "Spiega la metafora della freccia dell’esilio.",
+     "Perché il canto è centrale per capire la Commedia?"
+    ],
+    "test": [
+     "In quale cielo si trova Cacciaguida?",
+     "Che cosa fu Cacciaguida in vita?",
+     "Quale è la prima ferita dell’esilio?",
+     "Che cosa deve rivelare Dante?",
+     "Che rapporto di parentela c’è tra Dante e Cacciaguida?"
+    ],
+    "steps": [
+     "Prima: Leggi la profezia.",
+     "Individua la missione del poeta.",
+     "Collega il canto alla vita di Dante."
+    ],
+    "answers": [
+     "nel cielo di Marte",
+     "un crociato",
+     "lasciare ogni cosa amata",
+     "tutto ciò che ha visto",
+     "è il suo antenato"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l24": {
+   "it": {
+    "title": "Paradiso, canto XXXIII: la visione di Dio",
+    "theory": "Nell’Empireo san Bernardo rivolge una preghiera alla Vergine perché conceda a Dante la visione di Dio. Dante vede tre cerchi di colori diversi ma di uguale dimensione (la Trinità) e, nel secondo, un’immagine umana (l’Incarnazione). La sua mente è colpita da un lampo di comprensione e la sua volontà si unisce all’amore divino.",
+    "sample": "«Vergine Madre, figlia del tuo figlio, / umile e alta più che creatura». Ultimo verso: «l’amor che move il sole e l’altre stelle».",
+    "worked": "La preghiera usa paradossi per esprimere il mistero di Maria; l’ultimo verso chiude il poema con la parola «stelle», come le altre due cantiche.",
+    "exercises": [
+     "Chi prega la Vergine nel canto XXXIII?",
+     "Che cosa vede Dante nella visione finale?",
+     "Spiega il paradosso «figlia del tuo figlio».",
+     "Con quale parola terminano le tre cantiche?",
+     "Che cosa muove il sole e le altre stelle?"
+    ],
+    "test": [
+     "Chi rivolge la preghiera alla Vergine?",
+     "Quanti cerchi vede Dante?",
+     "Che cosa rappresentano i tre cerchi?",
+     "Con quale parola termina la Commedia?",
+     "Che cosa vede Dante nel secondo cerchio?"
+    ],
+    "steps": [
+     "Leggi la preghiera e la visione.",
+     "Individua paradossi e simboli.",
+     "Interpreta la conclusione del poema."
+    ],
+    "answers": [
+     "san Bernardo",
+     "tre",
+     "la Trinità",
+     "stelle",
+     "un’immagine umana"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "cbc10fc245fc7666b27a9beb5c2392f85ecf162546b1ecfaf8a09626afccb963",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901634A.htm",
+ "sourceTitle": "Programme de physique-chimie de seconde générale et technologique, arrêté du 17-1-2019 (BO spécial n° 1 du 22 janvier 2019, NOR MENE1901634A), partie physique : mouvement et interactions (décrire un mouvement, modéliser une action par une force, principe d’inertie) ; ondes et signaux (émission et perception d’un son, vision et image, signaux et capteurs)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · Seconde",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Décrire un mouvement",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Émission et perception d’un son",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Vision et image",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Signaux et capteurs",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "Système, référentiel et relativité du mouvement",
+    "theory": "On étudie le mouvement d’un système, souvent modélisé par un point matériel. Le mouvement est décrit par rapport à un référentiel (objet de référence muni d’un repère et d’une horloge). Le référentiel terrestre convient aux mouvements à la surface de la Terre, le référentiel héliocentrique au mouvement des planètes. La trajectoire et la vitesse dépendent du référentiel : c’est la relativité du mouvement.",
+    "sample": "La valve d’une roue de vélo décrit un cercle dans le référentiel du vélo, mais une courbe appelée cycloïde dans le référentiel terrestre.",
+    "worked": "La trajectoire d’un même point change avec le référentiel choisi.",
+    "exercises": [
+     "Qu’est-ce qu’un système ?",
+     "Définis un référentiel.",
+     "Quel référentiel choisir pour étudier une planète ?",
+     "Explique l’exemple de la valve.",
+     "Pourquoi modélise-t-on souvent un système par un point ?"
+    ],
+    "test": [
+     "Quel référentiel pour le mouvement d’une planète autour du Soleil ?",
+     "Quelle trajectoire décrit la valve dans le référentiel du vélo ?",
+     "Comment s’appelle la courbe décrite par la valve dans le référentiel terrestre ?",
+     "Quel référentiel pour une voiture sur une route ?",
+     "Comment appelle-t-on la dépendance du mouvement au référentiel ?"
+    ],
+    "steps": [
+     "Définis le système étudié.",
+     "Choisis le référentiel adapté.",
+     "Décris la trajectoire dans ce référentiel."
+    ],
+    "answers": [
+     "le référentiel héliocentrique",
+     "un cercle",
+     "une cycloïde",
+     "le référentiel terrestre",
+     "la relativité du mouvement"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "Le vecteur déplacement et le vecteur vitesse",
+    "theory": "Entre deux positions Mᵢ et Mᵢ₊₁ séparées d’une durée Δt, le vecteur vitesse moyenne vaut v = MᵢMᵢ₊₁ ÷ Δt. Il a la direction et le sens du déplacement et une norme égale à la distance parcourue divisée par la durée. Sur une chronophotographie, on représente le vecteur vitesse au point Mᵢ à partir du déplacement Mᵢ Mᵢ₊₁, avec une échelle.",
+    "sample": "Sur une chronophotographie à intervalles de 0,04 s, deux positions sont séparées de 2,0 cm réels. Norme : v = 0,020 ÷ 0,04 = 0,50 m/s.",
+    "worked": "On convertit 2,0 cm en 0,020 m pour obtenir la vitesse en m/s.",
+    "exercises": [
+     "Définis le vecteur vitesse moyenne.",
+     "Quelles sont ses caractéristiques ?",
+     "Calcule v pour 3,0 cm en 0,05 s.",
+     "Représente un vecteur vitesse de 0,5 m/s avec 1 cm pour 0,25 m/s.",
+     "Comment évolue le vecteur vitesse dans un mouvement rectiligne accéléré ?"
+    ],
+    "test": [
+     "Quelle norme de vitesse dans l’exemple ?",
+     "Quelle durée sépare deux positions dans l’exemple ?",
+     "Le vecteur vitesse a-t-il la direction du déplacement ?",
+     "Quelle norme pour 3,0 cm en 0,05 s ?",
+     "Quelle longueur de flèche pour 0,5 m/s avec 1 cm pour 0,25 m/s ?"
+    ],
+    "steps": [
+     "Mesure le déplacement entre deux positions.",
+     "Divise par la durée.",
+     "Représente le vecteur à l’échelle."
+    ],
+    "answers": [
+     "0,50 m/s",
+     "0,04 s",
+     "oui",
+     "0,60 m/s",
+     "2 cm"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Mouvements rectilignes et circulaires",
+    "theory": "Un mouvement rectiligne uniforme a un vecteur vitesse constant (même direction, même sens, même norme). Un mouvement rectiligne accéléré a un vecteur vitesse de norme croissante, un mouvement ralenti de norme décroissante. Dans un mouvement circulaire uniforme, la norme de la vitesse est constante mais sa direction change : le vecteur vitesse n’est pas constant.",
+    "sample": "Une voiture dans un rond-point à 30 km/h constants : la norme est constante, mais la direction change à chaque instant.",
+    "worked": "Le mouvement est circulaire uniforme ; le vecteur vitesse varie car sa direction varie.",
+    "exercises": [
+     "Caractérise un mouvement rectiligne uniforme.",
+     "Comment évolue la norme de la vitesse dans un mouvement ralenti ?",
+     "Le vecteur vitesse est-il constant dans un mouvement circulaire uniforme ?",
+     "Décris le mouvement de la voiture dans le rond-point.",
+     "Donne un exemple de mouvement rectiligne accéléré."
+    ],
+    "test": [
+     "Comment est la norme de la vitesse dans un mouvement circulaire uniforme ?",
+     "Qu’est-ce qui change dans le vecteur vitesse au rond-point ?",
+     "Quel mouvement a un vecteur vitesse constant ?",
+     "Comment évolue la norme dans un mouvement accéléré ?",
+     "Quelle vitesse a la voiture de l’exemple ?"
+    ],
+    "steps": [
+     "Observe la trajectoire.",
+     "Analyse l’évolution du vecteur vitesse.",
+     "Pour finir : Nomme le mouvement."
+    ],
+    "answers": [
+     "constante",
+     "sa direction",
+     "le mouvement rectiligne uniforme",
+     "elle augmente",
+     "30 km/h"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "Variation du vecteur vitesse et forces",
+    "theory": "Le vecteur variation de vitesse Δv = vᵢ₊₁ − vᵢ renseigne sur les forces : si Δv est nul, les forces se compensent ; sinon, Δv a la même direction et le même sens que la somme des forces. Plus la masse est grande, plus la variation de vitesse est faible pour une même force et une même durée.",
+    "sample": "Un ballon lancé vers le haut : Δv est vertical et dirigé vers le bas, comme le poids.",
+    "worked": "Le poids est la seule force notable : il modifie la vitesse dans sa direction et son sens.",
+    "exercises": [
+     "Définis le vecteur variation de vitesse.",
+     "Que signifie Δv nul ?",
+     "Quel lien existe entre Δv et la somme des forces ?",
+     "Quel est l’effet de la masse ?",
+     "Analyse le mouvement d’une balle lancée verticalement."
+    ],
+    "test": [
+     "Dans quel sens est Δv pour le ballon lancé vers le haut ?",
+     "Quelle force est la seule notable pour le ballon ?",
+     "Que vaut Δv si les forces se compensent ?",
+     "Un objet plus lourd change-t-il plus ou moins vite de vitesse ?",
+     "Quelle relation de sens existe entre Δv et la somme des forces ?"
+    ],
+    "steps": [
+     "Construis les vecteurs vitesse successifs.",
+     "Construis le vecteur variation de vitesse.",
+     "Compare-le à la somme des forces."
+    ],
+    "answers": [
+     "vers le bas",
+     "le poids",
+     "zéro",
+     "moins vite",
+     "même direction et même sens"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Le principe d’inertie",
+    "theory": "Principe d’inertie : dans un référentiel galiléen (comme le référentiel terrestre pour des mouvements courts), si les forces qui s’exercent sur un système se compensent, alors le système est immobile ou en mouvement rectiligne uniforme, et réciproquement. Ce principe a été énoncé par Galilée puis Newton (1687).",
+    "sample": "Un palet glisse sur une table à coussin d’air : poids et réaction du support se compensent, les frottements sont négligeables.",
+    "worked": "Le palet est en mouvement rectiligne uniforme, conformément au principe d’inertie.",
+    "exercises": [
+     "Énonce le principe d’inertie.",
+     "Qu’est-ce qu’un référentiel galiléen ?",
+     "Énonce la réciproque.",
+     "Pourquoi le palet garde-t-il une vitesse constante ?",
+     "Pourquoi les passagers sont-ils projetés en avant quand un bus freine ?"
+    ],
+    "test": [
+     "Quel mouvement a le palet sur coussin d’air ?",
+     "Quelles forces se compensent sur le palet ?",
+     "Le référentiel terrestre est-il galiléen pour des mouvements courts ?",
+     "Quel savant a publié les lois du mouvement en 1687 ?",
+     "Que fait un système immobile soumis à des forces qui se compensent ?"
+    ],
+    "steps": [
+     "Fais l’inventaire des forces.",
+     "Vérifie si elles se compensent.",
+     "Conclus sur le mouvement avec le principe d’inertie."
+    ],
+    "answers": [
+     "rectiligne uniforme",
+     "le poids et la réaction du support",
+     "oui",
+     "Newton",
+     "il reste immobile"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Modéliser des forces usuelles",
+    "theory": "Une action mécanique se modélise par une force (vecteur). Le poids P = m × g est vertical vers le bas. La réaction d’un support est perpendiculaire au support s’il n’y a pas de frottement. La tension d’un fil est dirigée le long du fil. La force de gravitation entre deux corps vaut F = G × mA × mB ÷ d². On réalise un diagramme objet-interactions avant de représenter les forces.",
+    "sample": "Une lampe de 2 kg suspendue à un fil est immobile : la tension du fil compense le poids, T = 2 × 9,8 = 19,6 N.",
+    "worked": "Le principe d’inertie impose que la tension soit verticale vers le haut et de même valeur que le poids.",
+    "exercises": [
+     "Donne les caractéristiques du poids.",
+     "Décris la réaction d’un support sans frottement.",
+     "Décris la tension d’un fil.",
+     "Écris la loi de gravitation universelle.",
+     "Calcule la tension pour une lampe de 1,5 kg."
+    ],
+    "test": [
+     "Quelle tension du fil dans l’exemple ?",
+     "Quelle direction a la tension d’un fil ?",
+     "Comment est la réaction d’un support sans frottement ?",
+     "Quelle constante intervient dans la loi de gravitation ?",
+     "Quel outil représente les interactions avant les forces ?"
+    ],
+    "steps": [
+     "Réalise le diagramme objet-interactions.",
+     "Modélise chaque action par une force.",
+     "Applique le principe d’inertie."
+    ],
+    "answers": [
+     "19,6 N",
+     "le long du fil",
+     "perpendiculaire au support",
+     "la constante G",
+     "le diagramme objet-interactions"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "Émission et propagation d’un signal sonore",
+    "theory": "Un son est produit par la vibration d’un émetteur, souvent associée à une caisse de résonance qui amplifie le son. Il se propage de proche en proche dans un milieu matériel sous forme d’une onde mécanique, sans transport de matière. La vitesse du son est d’environ 340 m/s dans l’air à 20 °C, 1 500 m/s dans l’eau et plusieurs milliers de m/s dans les solides.",
+    "sample": "Deux micros distants de 1,70 m enregistrent un clap avec un décalage de 5,0 ms. Vitesse : v = 1,70 ÷ 0,0050 = 340 m/s.",
+    "worked": "On convertit 5,0 ms en 0,0050 s avant de diviser la distance par la durée.",
+    "exercises": [
+     "Quel est le rôle d’une caisse de résonance ?",
+     "Le son transporte-t-il de la matière ?",
+     "Calcule la vitesse du son pour 3,4 m et 10 ms.",
+     "Pourquoi le son ne se propage-t-il pas dans le vide ?",
+     "Compare la vitesse du son dans l’air et dans l’eau."
+    ],
+    "test": [
+     "Quelle vitesse du son mesurée dans l’exemple ?",
+     "Quel décalage entre les deux micros ?",
+     "Quelle vitesse du son dans l’eau ?",
+     "Comment appelle-t-on le type d’onde du son ?",
+     "Quel élément amplifie le son d’une guitare ?"
+    ],
+    "steps": [
+     "Mesure la distance entre deux récepteurs.",
+     "Mesure le décalage temporel.",
+     "Calcule la vitesse v = d ÷ Δt."
+    ],
+    "answers": [
+     "340 m/s",
+     "5,0 ms",
+     "1 500 m/s",
+     "une onde mécanique",
+     "la caisse de résonance"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Signal périodique : période et fréquence",
+    "theory": "Un signal sonore périodique se reproduit identique à lui-même. Sa période T (en s) est la durée d’un motif ; sa fréquence f (en Hz) est le nombre de motifs par seconde : f = 1 ÷ T. Sur un oscillogramme, on mesure plusieurs périodes pour plus de précision. Un son pur est sinusoïdal ; un son complexe (instrument) est périodique mais non sinusoïdal.",
+    "sample": "Sur un oscillogramme, 4 périodes occupent 9,1 ms. T = 9,1 ÷ 4 ≈ 2,27 ms ; f = 1 ÷ 0,00227 ≈ 440 Hz : c’est le la du diapason.",
+    "worked": "Mesurer plusieurs périodes puis diviser par leur nombre réduit l’incertitude sur T.",
+    "exercises": [
+     "Définis la période d’un signal.",
+     "Définis la fréquence.",
+     "Calcule f pour T = 5 ms.",
+     "Pourquoi mesurer plusieurs périodes ?",
+     "Distingue son pur et son complexe."
+    ],
+    "test": [
+     "Quelle fréquence a le la du diapason ?",
+     "Quelle relation lie f et T ?",
+     "Quelle fréquence pour T = 5 ms ?",
+     "Quelle forme a le signal d’un son pur ?",
+     "Quelle période dans l’exemple ?"
+    ],
+    "steps": [
+     "Mesure la durée de plusieurs motifs.",
+     "Ensuite : Calcule la période.",
+     "Calcule la fréquence f = 1 ÷ T."
+    ],
+    "answers": [
+     "440 Hz",
+     "f = 1 ÷ T",
+     "200 Hz",
+     "sinusoïdale",
+     "environ 2,27 ms"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Hauteur et timbre d’un son",
+    "theory": "La hauteur d’un son (aigu ou grave) est liée à sa fréquence : plus f est grande, plus le son est aigu. Deux notes séparées d’une octave ont des fréquences dans un rapport 2. Le timbre permet de distinguer deux instruments jouant la même note : il dépend de la forme du signal, c’est-à-dire des harmoniques présents dans son spectre (multiples de la fréquence fondamentale).",
+    "sample": "Le la₃ a une fréquence de 440 Hz ; le la₄, une octave au-dessus, a une fréquence de 880 Hz.",
+    "worked": "Monter d’une octave double la fréquence : 2 × 440 Hz = 880 Hz.",
+    "exercises": [
+     "Quel lien entre hauteur et fréquence ?",
+     "Qu’est-ce qu’une octave ?",
+     "Quelle fréquence a le la₂ ?",
+     "Qu’est-ce que le timbre ?",
+     "Qu’est-ce qu’un harmonique ?"
+    ],
+    "test": [
+     "Quelle fréquence pour le la₄ ?",
+     "Quel rapport de fréquences pour une octave ?",
+     "Quelle grandeur détermine la hauteur ?",
+     "Quelle caractéristique distingue une flûte d’un violon jouant la même note ?",
+     "Quelle fréquence a le 3e harmonique d’un son de 200 Hz ?"
+    ],
+    "steps": [
+     "Identifie la fréquence fondamentale.",
+     "Compare les fréquences des notes.",
+     "Analyse le spectre pour le timbre."
+    ],
+    "answers": [
+     "880 Hz",
+     "2",
+     "la fréquence",
+     "le timbre",
+     "600 Hz"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Intensité et niveau d’intensité sonore",
+    "theory": "L’intensité sonore I (en W/m²) mesure la puissance reçue par unité de surface. Le niveau d’intensité sonore L, en décibels, se mesure au sonomètre : L = 10 log(I ÷ I₀), avec I₀ = 10⁻¹² W/m² (seuil d’audibilité). Quand l’intensité double, le niveau augmente de 3 dB ; quand elle est multipliée par 10, il augmente de 10 dB. Le seuil de danger est d’environ 85 dB.",
+    "sample": "Un instrument produit 70 dB ; deux instruments identiques produisent 73 dB, et non 140 dB.",
+    "worked": "Les intensités s’additionnent, pas les niveaux : doubler l’intensité ajoute 3 dB.",
+    "exercises": [
+     "Définis l’intensité sonore.",
+     "Quel est le seuil d’audibilité ?",
+     "Que devient le niveau si l’intensité double ?",
+     "Que devient le niveau si l’intensité est multipliée par 100 ?",
+     "Pourquoi deux sources de 70 dB ne donnent-elles pas 140 dB ?"
+    ],
+    "test": [
+     "Quel niveau pour deux instruments de 70 dB ?",
+     "De combien augmente le niveau si l’intensité est multipliée par 10 ?",
+     "Quelle valeur de I₀ ?",
+     "Quel appareil mesure le niveau sonore ?",
+     "Quel niveau constitue le seuil de danger ?"
+    ],
+    "steps": [
+     "Relève l’intensité ou le niveau initial.",
+     "Applique la règle +3 dB ou +10 dB.",
+     "Évalue le risque auditif."
+    ],
+    "answers": [
+     "73 dB",
+     "de 10 dB",
+     "10⁻¹² W/m²",
+     "le sonomètre",
+     "environ 85 dB"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "La perception du son et la protection auditive",
+    "theory": "L’oreille humaine perçoit les sons entre 20 Hz et 20 kHz, avec une sensibilité maximale vers 1 à 4 kHz. Le tympan vibre, les osselets transmettent la vibration à l’oreille interne, où les cellules ciliées de la cochlée la transforment en signal nerveux. Ces cellules ne se régénèrent pas : une exposition excessive provoque une perte auditive définitive ou des acouphènes.",
+    "sample": "À 100 dB, la durée d’exposition sans risque est d’environ 15 minutes par jour ; à 85 dB, elle est de 8 heures.",
+    "worked": "Chaque augmentation de 3 dB divise par deux la durée d’exposition recommandée.",
+    "exercises": [
+     "Quel est le domaine de fréquences audibles ?",
+     "Décris le trajet du son dans l’oreille.",
+     "Quel est le rôle des cellules ciliées ?",
+     "Pourquoi les pertes auditives sont-elles définitives ?",
+     "Quelle durée d’exposition à 88 dB ?"
+    ],
+    "test": [
+     "Quelle durée d’exposition sans risque à 100 dB ?",
+     "Quelle durée à 85 dB ?",
+     "Quelles cellules transforment la vibration en signal nerveux ?",
+     "Dans quel organe se trouvent ces cellules ?",
+     "Comment appelle-t-on les sifflements persistants dans l’oreille ?"
+    ],
+    "steps": [
+     "Relève le niveau sonore.",
+     "Détermine la durée d’exposition acceptable.",
+     "Propose une protection adaptée."
+    ],
+    "answers": [
+     "environ 15 minutes",
+     "8 heures",
+     "les cellules ciliées",
+     "la cochlée",
+     "des acouphènes"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "Ultrasons et applications",
+    "theory": "Les ultrasons (f > 20 kHz) ne sont pas audibles par l’humain. Ils sont utilisés pour mesurer des distances par écho (sonar, télémètre, aide au stationnement), pour l’échographie médicale et le contrôle non destructif des matériaux. La distance se calcule par d = v × Δt ÷ 2, car l’onde fait un aller-retour.",
+    "sample": "Un capteur de recul reçoit l’écho 6,0 ms après l’émission. Distance de l’obstacle : 340 × 0,0060 ÷ 2 ≈ 1,0 m.",
+    "worked": "On divise par 2 car l’ultrason parcourt l’aller vers l’obstacle puis le retour vers le capteur.",
+    "exercises": [
+     "Qu’est-ce qu’un ultrason ?",
+     "Cite trois applications des ultrasons.",
+     "Écris la formule de la distance par écho.",
+     "Calcule la distance pour un écho après 12 ms dans l’air.",
+     "Pourquoi les chauves-souris utilisent-elles les ultrasons ?"
+    ],
+    "test": [
+     "Quelle distance de l’obstacle dans l’exemple ?",
+     "Quelle fréquence minimale pour un ultrason ?",
+     "Pourquoi divise-t-on par 2 ?",
+     "Quelle distance pour un écho après 12 ms ?",
+     "Quel examen médical utilise les ultrasons ?"
+    ],
+    "steps": [
+     "Mesure la durée de l’aller-retour.",
+     "Multiplie par la vitesse du son.",
+     "Pour finir : Divise par 2."
+    ],
+    "answers": [
+     "environ 1,0 m",
+     "20 kHz",
+     "à cause de l’aller-retour",
+     "environ 2,0 m",
+     "l’échographie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "Spectres lumineux",
+    "theory": "Une lumière est caractérisée par son spectre. Une source chaude (lampe à incandescence, Soleil) émet un spectre continu, qui s’enrichit vers le bleu quand la température augmente. Une lampe à gaz émet un spectre de raies, caractéristique de l’élément chimique. Une radiation est caractérisée par sa longueur d’onde λ dans le vide : de 400 nm (violet) à 800 nm (rouge) pour le visible.",
+    "sample": "Le spectre de la lampe à vapeur de sodium présente une raie jaune intense à 589 nm.",
+    "worked": "Cette raie est la signature du sodium, comme une empreinte digitale de l’élément.",
+    "exercises": [
+     "Distingue spectre continu et spectre de raies.",
+     "Comment évolue le spectre d’un corps chaud quand T augmente ?",
+     "Quel est le domaine de longueurs d’onde du visible ?",
+     "À quoi sert un spectre de raies ?",
+     "Pourquoi une étoile bleue est-elle plus chaude qu’une rouge ?"
+    ],
+    "test": [
+     "À quelle longueur d’onde se trouve la raie du sodium ?",
+     "Quel type de spectre émet le Soleil ?",
+     "Quelle couleur correspond à 400 nm ?",
+     "Quel type de spectre émet une lampe à gaz ?",
+     "Quelle couleur domine pour une source très chaude ?"
+    ],
+    "steps": [
+     "D’abord : Observe le spectre.",
+     "Ensuite : Identifie son type.",
+     "Relie-le à la température ou à l’élément."
+    ],
+    "answers": [
+     "589 nm",
+     "un spectre continu",
+     "le violet",
+     "un spectre de raies",
+     "le bleu"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "La réfraction et la loi de Snell-Descartes",
+    "theory": "Quand la lumière passe d’un milieu transparent à un autre, elle change de direction : c’est la réfraction. L’indice de réfraction n = c ÷ v caractérise un milieu (n = 1,00 pour l’air, 1,33 pour l’eau, 1,5 pour le verre). Loi de Snell-Descartes : n₁ × sin i₁ = n₂ × sin i₂, les angles étant mesurés par rapport à la normale. Une partie de la lumière est aussi réfléchie avec un angle égal à l’angle d’incidence.",
+    "sample": "Un rayon passe de l’air au verre (n = 1,5) avec i₁ = 30°. sin i₂ = 1,00 × sin 30° ÷ 1,5 = 0,333, donc i₂ ≈ 19,5°.",
+    "worked": "En entrant dans un milieu plus réfringent, le rayon se rapproche de la normale.",
+    "exercises": [
+     "Qu’est-ce que la réfraction ?",
+     "Définis l’indice de réfraction.",
+     "Écris la loi de Snell-Descartes.",
+     "Calcule i₂ pour un passage air-eau avec i₁ = 45°.",
+     "Pourquoi un bâton semble-t-il brisé dans l’eau ?"
+    ],
+    "test": [
+     "Quel angle de réfraction dans l’exemple ?",
+     "Quel indice pour l’eau ?",
+     "Par rapport à quoi mesure-t-on les angles ?",
+     "Le rayon se rapproche-t-il de la normale en entrant dans le verre ?",
+     "Quel indice pour l’air ?"
+    ],
+    "steps": [
+     "Repère les milieux et leurs indices.",
+     "Applique la loi de Snell-Descartes.",
+     "Calcule l’angle avec la fonction arcsinus."
+    ],
+    "answers": [
+     "environ 19,5°",
+     "1,33",
+     "par rapport à la normale",
+     "oui",
+     "1,00"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "La dispersion de la lumière",
+    "theory": "L’indice de réfraction d’un milieu dépend légèrement de la longueur d’onde : le violet est plus dévié que le rouge. C’est pourquoi un prisme décompose la lumière blanche : chaque radiation est réfractée différemment, c’est la dispersion. L’arc-en-ciel résulte de la dispersion de la lumière solaire par les gouttes d’eau.",
+    "sample": "Dans un verre, n = 1,51 pour le rouge et n = 1,53 pour le violet.",
+    "worked": "L’indice plus élevé pour le violet entraîne une déviation plus forte de cette radiation.",
+    "exercises": [
+     "Qu’est-ce que la dispersion ?",
+     "Quelle couleur est la plus déviée par un prisme ?",
+     "Pourquoi un prisme décompose-t-il la lumière blanche ?",
+     "Explique la formation d’un arc-en-ciel.",
+     "Un milieu dispersif a-t-il un indice constant ?"
+    ],
+    "test": [
+     "Quel indice pour le violet dans l’exemple ?",
+     "Quelle couleur est la moins déviée ?",
+     "Quel objet décompose la lumière par dispersion ?",
+     "Quel phénomène naturel résulte de la dispersion ?",
+     "De quoi dépend l’indice d’un milieu dispersif ?"
+    ],
+    "steps": [
+     "Compare les indices pour chaque couleur.",
+     "Applique la loi de Snell-Descartes à chaque radiation.",
+     "Explique la séparation des couleurs."
+    ],
+    "answers": [
+     "1,53",
+     "le rouge",
+     "le prisme",
+     "l’arc-en-ciel",
+     "de la longueur d’onde"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Lentilles minces convergentes",
+    "theory": "Une lentille mince convergente est caractérisée par son centre optique O, son foyer image F’ et sa distance focale f’ = OF’. Trois rayons particuliers permettent de construire l’image A’B’ d’un objet AB : le rayon passant par O n’est pas dévié ; le rayon parallèle à l’axe émerge en passant par F’ ; le rayon passant par le foyer objet F émerge parallèle à l’axe.",
+    "sample": "Un objet de 2 cm est placé à 30 cm d’une lentille de focale 10 cm : la construction donne une image réelle, renversée, à 15 cm, de taille 1 cm.",
+    "worked": "Grandissement : γ = A’B’ ÷ AB = −1 ÷ 2 = −0,5 (image renversée et deux fois plus petite).",
+    "exercises": [
+     "Qu’est-ce que la distance focale ?",
+     "Cite les trois rayons particuliers.",
+     "Construis l’image d’un objet placé à 2f’.",
+     "Définis le grandissement.",
+     "Quand l’image est-elle virtuelle ?"
+    ],
+    "test": [
+     "Quel grandissement dans l’exemple ?",
+     "Où se forme l’image dans l’exemple ?",
+     "Comment émerge un rayon parallèle à l’axe ?",
+     "Le rayon passant par le centre optique est-il dévié ?",
+     "L’image de l’exemple est-elle droite ou renversée ?"
+    ],
+    "steps": [
+     "Trace deux rayons particuliers issus de B.",
+     "Repère leur intersection B’.",
+     "Mesure la position et la taille de l’image."
+    ],
+    "answers": [
+     "−0,5",
+     "à 15 cm de la lentille",
+     "en passant par F’",
+     "non",
+     "renversée"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "L’œil et l’appareil photographique",
+    "theory": "L’œil peut être modélisé par une lentille convergente (cristallin), un diaphragme (iris) et un écran (rétine). Pour voir net des objets à différentes distances, le cristallin se bombe : c’est l’accommodation. L’appareil photographique a un fonctionnement analogue : objectif (lentille), diaphragme, capteur ; la mise au point se fait en déplaçant l’objectif.",
+    "sample": "Pour un objet très éloigné, l’image se forme dans le plan focal : la distance lentille-rétine est égale à la focale (environ 17 mm pour l’œil).",
+    "worked": "Pour un objet proche, le cristallin réduit sa focale pour garder l’image sur la rétine.",
+    "exercises": [
+     "Modélise l’œil avec trois éléments.",
+     "Qu’est-ce que l’accommodation ?",
+     "Compare l’œil et l’appareil photo.",
+     "Comment se fait la mise au point d’un appareil photo ?",
+     "Quel est le rôle du diaphragme ?"
+    ],
+    "test": [
+     "Quel élément de l’œil joue le rôle de diaphragme ?",
+     "Quel élément joue le rôle d’écran ?",
+     "Quelle focale environ pour l’œil au repos ?",
+     "Comment l’appareil photo fait-il la mise au point ?",
+     "Que fait le cristallin pour un objet proche ?"
+    ],
+    "steps": [
+     "Associe chaque élément de l’œil à son modèle.",
+     "Explique la formation de l’image.",
+     "Décris l’adaptation à la distance."
+    ],
+    "answers": [
+     "l’iris",
+     "la rétine",
+     "environ 17 mm",
+     "en déplaçant l’objectif",
+     "il se bombe"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "Défauts de la vision et corrections",
+    "theory": "Un œil myope est trop convergent : l’image d’un objet lointain se forme avant la rétine ; on le corrige avec une lentille divergente. Un œil hypermétrope n’est pas assez convergent : l’image se forme après la rétine ; on le corrige avec une lentille convergente. La presbytie, liée à l’âge, réduit l’accommodation. La vergence d’une lentille s’exprime en dioptries : C = 1 ÷ f’.",
+    "sample": "Une ordonnance indique −2,5 δ : la lentille est divergente, de focale f’ = 1 ÷ (−2,5) = −0,40 m.",
+    "worked": "Une vergence négative signale une lentille divergente, qui corrige la myopie.",
+    "exercises": [
+     "Qu’est-ce qu’un œil myope ?",
+     "Comment corrige-t-on la myopie ?",
+     "Qu’est-ce qu’un œil hypermétrope ?",
+     "Qu’est-ce que la presbytie ?",
+     "Calcule la focale d’une lentille de +4 δ."
+    ],
+    "test": [
+     "Quel type de lentille indique une vergence de −2,5 δ ?",
+     "Quelle focale correspond à −2,5 δ ?",
+     "Où se forme l’image chez un hypermétrope ?",
+     "Quel défaut est lié à l’âge ?",
+     "Quel type de lentille corrige l’hypermétropie ?"
+    ],
+    "steps": [
+     "Identifie le défaut de vision.",
+     "Choisis le type de lentille correctrice.",
+     "Calcule la focale à partir de la vergence."
+    ],
+    "answers": [
+     "divergente",
+     "−0,40 m",
+     "après la rétine",
+     "la presbytie",
+     "convergente"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Lois des circuits électriques",
+    "theory": "Dans un circuit, la loi des nœuds stipule que la somme des intensités des courants arrivant à un nœud est égale à la somme des intensités qui en repartent. La loi des mailles stipule que, dans une maille orientée, la somme algébrique des tensions est nulle. Ces lois généralisent l’additivité des intensités et des tensions.",
+    "sample": "Trois courants arrivent à un nœud : 0,20 A, 0,15 A ; un courant en repart de 0,10 A. Le second courant sortant vaut 0,35 − 0,10 = 0,25 A.",
+    "worked": "Loi des nœuds : 0,20 A + 0,15 A = 0,10 A + I, donc I = 0,25 A.",
+    "exercises": [
+     "Énonce la loi des nœuds.",
+     "Énonce la loi des mailles.",
+     "Applique la loi des nœuds à l’exemple.",
+     "Dans une maille, U(G) = 12 V, U₁ = 5 V : calcule U₂.",
+     "Qu’est-ce qu’un nœud ?"
+    ],
+    "test": [
+     "Quelle intensité inconnue dans l’exemple ?",
+     "Que vaut la somme algébrique des tensions d’une maille ?",
+     "Quelle valeur de U₂ si U(G) = 12 V et U₁ = 5 V ?",
+     "Comment appelle-t-on un point où se rejoignent au moins trois fils ?",
+     "Quelle loi concerne les intensités ?"
+    ],
+    "steps": [
+     "Repère les nœuds et les mailles.",
+     "Écris les lois correspondantes.",
+     "Résous pour la grandeur inconnue."
+    ],
+    "answers": [
+     "0,25 A",
+     "zéro",
+     "7 V",
+     "un nœud",
+     "la loi des nœuds"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Caractéristique d’un dipôle et loi d’Ohm",
+    "theory": "La caractéristique d’un dipôle est la courbe U = f(I). Pour un conducteur ohmique, c’est une droite passant par l’origine : U = R × I (loi d’Ohm). D’autres dipôles ont des caractéristiques non linéaires : la diode ne laisse passer le courant que dans un sens au-delà d’une tension seuil ; la lampe voit sa résistance augmenter quand elle chauffe.",
+    "sample": "Une résistance traversée par 25 mA présente une tension de 5,5 V. R = U ÷ I = 5,5 ÷ 0,025 = 220 Ω.",
+    "worked": "On convertit 25 mA en 0,025 A pour obtenir directement R en ohms.",
+    "exercises": [
+     "Qu’est-ce que la caractéristique d’un dipôle ?",
+     "Énonce la loi d’Ohm.",
+     "Calcule R pour U = 3,0 V et I = 15 mA.",
+     "Décris la caractéristique d’une diode.",
+     "Pourquoi la caractéristique d’une lampe n’est-elle pas une droite ?"
+    ],
+    "test": [
+     "Quelle résistance dans l’exemple ?",
+     "Quelle forme a la caractéristique d’un conducteur ohmique ?",
+     "Quel dipôle ne laisse passer le courant que dans un sens ?",
+     "Quelle résistance pour 3,0 V et 15 mA ?",
+     "La résistance d’une lampe augmente-t-elle quand elle chauffe ?"
+    ],
+    "steps": [
+     "Relève des couples (I, U).",
+     "Trace la caractéristique.",
+     "Détermine R par le coefficient directeur."
+    ],
+    "answers": [
+     "220 Ω",
+     "une droite passant par l’origine",
+     "la diode",
+     "200 Ω",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Les capteurs électriques",
+    "theory": "Un capteur convertit une grandeur physique (température, lumière, pression) en grandeur électrique. Une thermistance CTN voit sa résistance diminuer quand la température augmente ; une photorésistance (LDR) voit sa résistance diminuer quand l’éclairement augmente. Un étalonnage, réalisé en traçant la courbe d’étalonnage, permet de déduire la grandeur mesurée.",
+    "sample": "Une CTN a une résistance de 10 kΩ à 25 °C et de 3,6 kΩ à 50 °C.",
+    "worked": "Sa résistance diminue avec la température : on peut s’en servir comme thermomètre après étalonnage.",
+    "exercises": [
+     "Qu’est-ce qu’un capteur ?",
+     "Comment varie la résistance d’une CTN ?",
+     "Comment varie la résistance d’une photorésistance ?",
+     "Qu’est-ce qu’un étalonnage ?",
+     "Propose un montage pour mesurer une température."
+    ],
+    "test": [
+     "Quelle résistance de la CTN à 25 °C ?",
+     "Quelle grandeur mesure une photorésistance ?",
+     "La résistance d’une CTN augmente-t-elle avec la température ?",
+     "Quelle courbe faut-il tracer pour utiliser un capteur ?",
+     "Quelle résistance de la CTN à 50 °C ?"
+    ],
+    "steps": [
+     "Identifie la grandeur physique mesurée.",
+     "Relève la grandeur électrique du capteur.",
+     "Utilise la courbe d’étalonnage."
+    ],
+    "answers": [
+     "10 kΩ",
+     "l’éclairement",
+     "non, elle diminue",
+     "la courbe d’étalonnage",
+     "3,6 kΩ"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Microcontrôleur et acquisition",
+    "theory": "Un microcontrôleur (carte Arduino, micro:bit) peut lire la tension d’un capteur grâce à un convertisseur analogique-numérique et commander des actionneurs (DEL, moteur). Un programme répète les mesures, les convertit et les affiche. La résolution dépend du nombre de bits : un convertisseur 10 bits code 1 024 valeurs entre 0 et 5 V.",
+    "sample": "Avec un convertisseur 10 bits sur 0–5 V, la résolution est 5 ÷ 1 024 ≈ 4,9 mV.",
+    "worked": "C’est la plus petite variation de tension que la carte peut distinguer.",
+    "exercises": [
+     "Quel est le rôle d’un microcontrôleur ?",
+     "Qu’est-ce qu’un convertisseur analogique-numérique ?",
+     "Combien de valeurs code un convertisseur 8 bits ?",
+     "Calcule la résolution d’un convertisseur 12 bits sur 0–5 V.",
+     "Cite deux actionneurs."
+    ],
+    "test": [
+     "Combien de valeurs code un convertisseur 10 bits ?",
+     "Quelle résolution dans l’exemple ?",
+     "Quelle plage de tension dans l’exemple ?",
+     "Quel composant convertit la tension en nombre ?",
+     "Cite une carte microcontrôleur."
+    ],
+    "steps": [
+     "Branche le capteur sur une entrée analogique.",
+     "Programme la lecture et la conversion.",
+     "Affiche et interprète les mesures."
+    ],
+    "answers": [
+     "1 024",
+     "environ 4,9 mV",
+     "0–5 V",
+     "le convertisseur analogique-numérique",
+     "Arduino"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Puissance et énergie dans un circuit",
+    "theory": "La puissance électrique reçue par un dipôle vaut P = U × I. Pour un conducteur ohmique, P = R × I² : l’énergie est entièrement convertie en énergie thermique (effet Joule). L’énergie reçue pendant Δt vaut E = P × Δt. L’effet Joule est utile (radiateur, bouilloire) ou indésirable (pertes dans les câbles).",
+    "sample": "Une résistance de 47 Ω traversée par 0,10 A reçoit P = 47 × 0,10² = 0,47 W.",
+    "worked": "Pendant 10 minutes, l’énergie dissipée est 0,47 × 600 = 282 J.",
+    "exercises": [
+     "Écris deux expressions de la puissance pour un conducteur ohmique.",
+     "Qu’est-ce que l’effet Joule ?",
+     "Calcule P pour R = 100 Ω et I = 0,2 A.",
+     "Calcule l’énergie dissipée en 1 h par une puissance de 60 W.",
+     "Cite un effet Joule utile et un effet Joule indésirable."
+    ],
+    "test": [
+     "Quelle puissance pour la résistance de l’exemple ?",
+     "Quelle énergie dissipée en 10 minutes ?",
+     "Comment appelle-t-on la conversion en énergie thermique dans une résistance ?",
+     "Quelle puissance pour 100 Ω et 0,2 A ?",
+     "Combien de secondes dans 10 minutes ?"
+    ],
+    "steps": [
+     "Calcule la puissance reçue.",
+     "Convertis la durée en secondes.",
+     "Calcule l’énergie E = P × Δt."
+    ],
+    "answers": [
+     "0,47 W",
+     "282 J",
+     "l’effet Joule",
+     "4 W",
+     "600 s"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Mesure, incertitude et chiffres significatifs",
+    "theory": "Toute mesure est entachée d’erreurs aléatoires et systématiques. En répétant N mesures, on calcule la moyenne et l’écart-type ; l’incertitude-type sur la moyenne vaut σ ÷ √N. On écrit le résultat sous la forme x = (valeur ± incertitude) unité, avec un nombre cohérent de chiffres significatifs. On compare à une valeur de référence avec le quotient |x − x_réf| ÷ u(x).",
+    "sample": "Dix mesures de la vitesse du son donnent une moyenne de 342 m/s et un écart-type de 6 m/s. u = 6 ÷ √10 ≈ 2 m/s ; résultat : v = (342 ± 2) m/s.",
+    "worked": "Avec la référence 340 m/s : |342 − 340| ÷ 2 = 1, inférieur à 2 : la mesure est compatible.",
+    "exercises": [
+     "Distingue erreur aléatoire et systématique.",
+     "Comment calcule-t-on l’incertitude-type sur la moyenne ?",
+     "Écris correctement un résultat de mesure.",
+     "Calcule u pour σ = 0,8 et N = 16.",
+     "Comment juger de la compatibilité avec une référence ?"
+    ],
+    "test": [
+     "Quelle incertitude-type dans l’exemple ?",
+     "Quelle moyenne dans l’exemple ?",
+     "La mesure est-elle compatible avec 340 m/s ?",
+     "Quelle incertitude pour σ = 0,8 et N = 16 ?",
+     "Combien de mesures dans l’exemple ?"
+    ],
+    "steps": [
+     "Calcule la moyenne et l’écart-type.",
+     "Calcule l’incertitude-type.",
+     "Écris le résultat et compare à la référence."
+    ],
+    "answers": [
+     "environ 2 m/s",
+     "342 m/s",
+     "oui",
+     "0,2",
+     "dix"
+    ]
+   }
+  }
+ }
+}

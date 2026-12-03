@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "41f8a6a633701addf2a60d74449f7497a2bbfa4f2a45b3a0cc0e1cf76d9f69d0",
+ "source": "https://www.uni-frankfurt.de/142540073/BSC_Biowissenschaften_2023_09_13.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Biowissenschaften (Ordnung 2023), 3. Studienjahr: Vertiefungsmodule (Entwicklungsbiologie, Neurobiologie, Zell- und Molekularbiologie, Bioinformatik, Evolution und Biodiversität), Biow-19 Arbeitstechniken, Biow-20 Bachelorarbeit; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Bachelor Biowissenschaften, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Entwicklungsbiologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "Neurobiologie und Verhalten",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10"
+   ]
+  },
+  {
+   "title": "Bioinformatik und Systembiologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15"
+   ]
+  },
+  {
+   "title": "Evolution und Biodiversität",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20"
+   ]
+  },
+  {
+   "title": "Arbeitstechniken und Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24",
+    "eu-year-de-advanced-uni-ba-3-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Frühe Embryonalentwicklung",
+    "theory": "Nach der Befruchtung folgen Furchung, Blastula-Bildung und Gastrulation. Bei der Gastrulation entstehen die drei Keimblätter: Ektoderm (Haut, Nervensystem), Mesoderm (Muskeln, Skelett, Blut, Niere) und Endoderm (Darm, Lunge, Leber). Bei Wirbeltieren folgt die Neurulation, bei der aus der Neuralplatte das Neuralrohr entsteht. Die Furchungsmuster hängen von der Dottermenge ab.",
+    "sample": "Bei Folsäuremangel in der Frühschwangerschaft schließt sich das Neuralrohr manchmal nicht vollständig.",
+    "worked": "Es kann eine Spina bifida entstehen. Deshalb wird Frauen mit Kinderwunsch die Einnahme von Folsäure empfohlen.",
+    "exercises": [
+     "Beschreibe die Gastrulation am Beispiel des Amphibienkeims.",
+     "Ordne Organe den drei Keimblättern zu.",
+     "Erkläre die Neurulation.",
+     "Wie beeinflusst die Dottermenge die Furchung?",
+     "Was ist eine Spina bifida?"
+    ],
+    "test": [
+     "Was entsteht bei der Gastrulation?",
+     "Was bildet das Ektoderm?",
+     "Was entsteht bei der Neurulation?",
+     "Warum ist Folsäure in der Frühschwangerschaft wichtig?",
+     "Welches Keimblatt bildet den Darm?"
+    ],
+    "steps": [
+     "Beschreibe die Furchung.",
+     "Beschreibe die Blastula.",
+     "Beschreibe die Gastrulation.",
+     "Beschreibe die Organanlage."
+    ],
+    "answers": [
+     "die drei Keimblätter",
+     "Haut und Nervensystem",
+     "das Neuralrohr",
+     "sie unterstützt den Schluss des Neuralrohrs",
+     "das Endoderm"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Musterbildung bei Drosophila",
+    "theory": "Bei Drosophila legen maternale Gradienten die Körperachsen fest: Bicoid-mRNA am Vorderpol erzeugt einen Proteingradienten, der die Kopfregion bestimmt. Eine Kaskade von Segmentierungsgenen folgt: Gap-Gene, Paarregelgene und Segmentpolaritätsgene gliedern den Embryo in Segmente. Homöotische (Hox-)Gene legen die Identität jedes Segments fest. Christiane Nüsslein-Volhard erhielt für diese Arbeiten 1995 den Nobelpreis.",
+    "sample": "Eine Mutation im Hox-Gen Antennapedia führt dazu, dass an Stelle der Antennen Beine wachsen.",
+    "worked": "Das Gen wird fälschlich im Kopf aktiv und gibt dem Segment eine Brustidentität. Hox-Gene bestimmen also, was in einem Segment entsteht.",
+    "exercises": [
+     "Beschreibe die Wirkung des Bicoid-Gradienten.",
+     "Ordne die Segmentierungsgene in ihrer Reihenfolge.",
+     "Was sind homöotische Gene?",
+     "Erkläre die Antennapedia-Mutante.",
+     "Was bedeutet die Konservierung der Hox-Gene in allen Tieren?"
+    ],
+    "test": [
+     "Was legt Bicoid fest?",
+     "Welche Gene folgen auf die Gap-Gene?",
+     "Was bestimmen Hox-Gene?",
+     "Was geschieht bei der Antennapedia-Mutante?",
+     "Wer erhielt 1995 den Nobelpreis für diese Arbeiten?"
+    ],
+    "steps": [
+     "Nenne den maternalen Gradienten.",
+     "Beschreibe die Gap-Gen-Aktivität.",
+     "Beschreibe Paarregel- und Segmentpolaritätsgene.",
+     "Nenne die Rolle der Hox-Gene."
+    ],
+    "answers": [
+     "die Vorder-Hinter-Achse mit Kopfregion",
+     "die Paarregelgene",
+     "die Segmentidentität",
+     "an Stelle der Antennen wachsen Beine",
+     "Christiane Nüsslein-Volhard"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Induktion und Signalwege",
+    "theory": "In der Entwicklung beeinflussen Zellgruppen das Schicksal benachbarter Zellen (Induktion). Der Spemann-Organisator im Amphibienkeim induziert eine zweite Körperachse, wenn er verpflanzt wird. Konservierte Signalwege wie Wnt, Hedgehog, Notch, TGF-β und FGF steuern die Entwicklung. Morphogene wirken konzentrationsabhängig: Sonic Hedgehog bestimmt im Extremitätenknospen-Gradienten die Identität der Finger.",
+    "sample": "Spemann und Mangold verpflanzten die obere Urmundlippe eines Molchkeims in einen anderen Keim.",
+    "worked": "Es entstand ein zweiter, vollständiger Embryo aus Zellen des Wirts. Die Urmundlippe wirkt als Organisator.",
+    "exercises": [
+     "Erkläre das Organisator-Experiment.",
+     "Erkläre das French-Flag-Modell der Positionsinformation.",
+     "Beschreibe die Rolle von Sonic Hedgehog in der Extremität.",
+     "Nenne vier konservierte Signalwege.",
+     "Wie können Fehler in Signalwegen Krebs auslösen?"
+    ],
+    "test": [
+     "Was ist Induktion?",
+     "Was zeigte das Spemann-Mangold-Experiment?",
+     "Was ist ein Morphogen?",
+     "Was bestimmt Sonic Hedgehog in der Extremität?",
+     "Welche Struktur wirkt als Organisator?"
+    ],
+    "steps": [
+     "Nenne das Signalzentrum.",
+     "Nenne das Signalmolekül.",
+     "Beschreibe die Wirkung auf Nachbarzellen.",
+     "Beschreibe das Ergebnis."
+    ],
+    "answers": [
+     "die Beeinflussung des Zellschicksals durch Nachbarzellen",
+     "der Organisator induziert eine zweite Achse",
+     "ein konzentrationsabhängig wirkender Signalstoff",
+     "die Identität der Finger",
+     "die obere Urmundlippe"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Pflanzliche Entwicklung",
+    "theory": "Pflanzen entwickeln sich zeitlebens aus Meristemen. Im Sprossmeristem hält ein Regelkreis aus WUSCHEL und CLAVATA die Stammzellzahl konstant. Das ABC-Modell erklärt die Blütenorganbildung: A-Gene allein ergeben Kelchblätter, A+B Kronblätter, B+C Staubblätter, C allein Fruchtblätter. Licht steuert über Phytochrom die Keimung und Blütenbildung, die Tageslänge die Blühinduktion (Photoperiodismus).",
+    "sample": "Eine Arabidopsis-Mutante ohne funktionsfähiges C-Gen bildet gefüllte Blüten.",
+    "worked": "Ohne C breitet sich A auf die inneren Kreise aus; statt Staub- und Fruchtblättern entstehen Kron- und Kelchblätter in Wiederholung.",
+    "exercises": [
+     "Erkläre das ABC-Modell der Blütenentwicklung.",
+     "Beschreibe den WUSCHEL-CLAVATA-Regelkreis.",
+     "Wie wirkt Phytochrom?",
+     "Unterscheide Kurztag- und Langtagpflanzen.",
+     "Erkläre die gefüllte Blüte der C-Mutante."
+    ],
+    "test": [
+     "Was ergibt die Kombination von B und C?",
+     "Was hält die Stammzellzahl im Sprossmeristem konstant?",
+     "Was bewirkt Phytochrom?",
+     "Warum entstehen bei der C-Mutante gefüllte Blüten?",
+     "Was ist Photoperiodismus?"
+    ],
+    "steps": [
+     "Nenne die aktiven Gengruppen.",
+     "Ordne die Blütenkreise zu.",
+     "Bestimme die entstehenden Organe.",
+     "Zum Schluss: Erkläre Mutanten."
+    ],
+    "answers": [
+     "Staubblätter",
+     "der WUSCHEL-CLAVATA-Regelkreis",
+     "die lichtgesteuerte Entwicklung",
+     "A breitet sich auf innere Kreise aus",
+     "die Steuerung durch die Tageslänge"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Evolution und Entwicklung (Evo-Devo)",
+    "theory": "Evo-Devo untersucht, wie Veränderungen von Entwicklungsprogrammen neue Formen hervorbringen. Viele Steuergene sind in allen Tieren konserviert (genetischer Werkzeugkasten); neue Merkmale entstehen oft durch veränderte Regulation statt neuer Gene. Pax6 steuert die Augenentwicklung bei Fliege und Maus. Änderungen in cis-regulatorischen Elementen erklären etwa den Verlust der Bauchstacheln bei Süßwasserstichlingen.",
+    "sample": "Das Maus-Pax6-Gen wird in Fliegenbeinen aktiviert.",
+    "worked": "An den Beinen entstehen Fliegen-Facettenaugen. Das Steuergen ist so konserviert, dass es das fliegeneigene Augenprogramm startet.",
+    "exercises": [
+     "Erkläre den Begriff genetischer Werkzeugkasten.",
+     "Was zeigt das Pax6-Experiment?",
+     "Warum führen regulatorische Änderungen oft zu neuen Formen?",
+     "Erkläre den Verlust der Bauchstacheln bei Stichlingen.",
+     "Was sind tiefe Homologien?"
+    ],
+    "test": [
+     "Was untersucht Evo-Devo?",
+     "Welches Gen steuert die Augenentwicklung?",
+     "Was entsteht an den Fliegenbeinen im Beispiel?",
+     "Wodurch entstehen neue Merkmale oft?",
+     "Was verloren Süßwasserstichlinge?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Bestimme das Steuergen.",
+     "Beschreibe die regulatorische Änderung.",
+     "Erkläre die evolutionäre Folge."
+    ],
+    "answers": [
+     "den Zusammenhang von Entwicklung und Evolution",
+     "Pax6",
+     "Facettenaugen",
+     "durch veränderte Genregulation",
+     "die Bauchstacheln"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Ionenkanäle und Patch-Clamp",
+    "theory": "Ionenkanäle sind Membranproteine mit selektiver Durchlässigkeit. Spannungsgesteuerte Na⁺- und K⁺-Kanäle erzeugen Aktionspotentiale, ligandengesteuerte Kanäle vermitteln synaptische Übertragung. Mit der Patch-Clamp-Technik nach Neher und Sakmann misst man Ströme durch einzelne Kanäle. Das Gleichgewichtspotential eines Ions folgt der Nernst-Gleichung: E = (RT/zF) · ln([außen]/[innen]).",
+    "sample": "Für K⁺ betragen die Konzentrationen außen 5 mM und innen 140 mM bei 37 °C.",
+    "worked": "E(K⁺) = 61,5 mV · log(5/140) ≈ 61,5 · (−1,45) ≈ −89 mV. Das Ruhepotential liegt nahe diesem Wert.",
+    "exercises": [
+     "Berechne das Na⁺-Gleichgewichtspotential bei 145 mM außen und 12 mM innen.",
+     "Erkläre das Prinzip der Patch-Clamp-Technik.",
+     "Vergleiche spannungs- und ligandengesteuerte Kanäle.",
+     "Wie wirkt die Selektivität des K⁺-Kanals?",
+     "Was ist die Goldman-Gleichung?"
+    ],
+    "test": [
+     "Was beschreibt die Nernst-Gleichung?",
+     "Wie groß ist E(K⁺) im Beispiel?",
+     "Wer entwickelte die Patch-Clamp-Technik?",
+     "Welche Kanäle erzeugen Aktionspotentiale?",
+     "Was misst die Patch-Clamp-Technik?"
+    ],
+    "steps": [
+     "Notiere die Konzentrationen.",
+     "Danach: Wähle die Ladung z.",
+     "Setze in die Nernst-Gleichung ein.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "das Gleichgewichtspotential eines Ions",
+     "etwa −89 mV",
+     "Neher und Sakmann",
+     "spannungsgesteuerte Na⁺- und K⁺-Kanäle",
+     "Ströme durch einzelne Kanäle"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Synaptische Plastizität und Gedächtnis",
+    "theory": "Lernen verändert die Stärke von Synapsen. Bei der Langzeitpotenzierung (LTP) im Hippocampus öffnen sich NMDA-Rezeptoren nur, wenn Glutamat bindet und die Membran depolarisiert ist (Koinzidenzdetektor). Ca²⁺-Einstrom aktiviert Kinasen, die zusätzliche AMPA-Rezeptoren in die Membran einbauen. Langfristige Gedächtnisbildung erfordert Genexpression und Proteinsynthese. Eric Kandel untersuchte die molekularen Grundlagen an der Meeresschnecke Aplysia.",
+    "sample": "Ein NMDA-Rezeptor-Blocker wird Ratten vor einem Lernversuch im Wasserlabyrinth gegeben.",
+    "worked": "Die Tiere lernen die Position der Plattform deutlich schlechter. NMDA-Rezeptoren sind für räumliches Lernen notwendig.",
+    "exercises": [
+     "Erkläre die Funktion des NMDA-Rezeptors als Koinzidenzdetektor.",
+     "Beschreibe die Mechanismen der LTP.",
+     "Unterscheide Kurz- und Langzeitgedächtnis molekular.",
+     "Was untersuchte Eric Kandel an Aplysia?",
+     "Erkläre den Wasserlabyrinth-Versuch."
+    ],
+    "test": [
+     "Was ist LTP?",
+     "Wann öffnet sich der NMDA-Rezeptor?",
+     "Was wird bei LTP zusätzlich eingebaut?",
+     "Was zeigt der Versuch mit dem NMDA-Blocker?",
+     "Was erfordert das Langzeitgedächtnis?"
+    ],
+    "steps": [
+     "Beschreibe die präsynaptische Aktivität.",
+     "Beschreibe die Aktivierung des NMDA-Rezeptors.",
+     "Beschreibe die Signalkaskade.",
+     "Beschreibe die Verstärkung der Synapse."
+    ],
+    "answers": [
+     "eine langanhaltende Verstärkung von Synapsen",
+     "bei Glutamatbindung und Depolarisation",
+     "AMPA-Rezeptoren",
+     "NMDA-Rezeptoren sind für räumliches Lernen nötig",
+     "Genexpression und Proteinsynthese"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Sensorische Systeme",
+    "theory": "Sinnessysteme wandeln Reize in neuronale Signale um (Transduktion). Fotorezeptoren nutzen eine G-Protein-Kaskade, Haarsinneszellen mechanisch gesteuerte Kanäle, Riechzellen G-Protein-gekoppelte Rezeptoren mit cAMP. Laterale Inhibition in der Netzhaut verstärkt Kontraste. Im Kortex sind sensorische Informationen topografisch abgebildet (Somatotopie, Retinotopie, Tonotopie). Hubel und Wiesel entdeckten orientierungsselektive Neurone im Sehkortex.",
+    "sample": "An der Grenze zwischen einer hellen und einer dunklen Fläche sieht man einen hellen und einen dunklen Streifen (Machsche Bänder).",
+    "worked": "Laterale Inhibition verstärkt die Unterschiede an Kanten. Das Sehsystem betont Kontraste auf Kosten absoluter Helligkeit.",
+    "exercises": [
+     "Vergleiche die Transduktion in Fotorezeptoren und Haarsinneszellen.",
+     "Erkläre laterale Inhibition und Machsche Bänder.",
+     "Was ist Somatotopie?",
+     "Was entdeckten Hubel und Wiesel?",
+     "Wie unterscheiden Riechzellen Tausende Düfte?"
+    ],
+    "test": [
+     "Was ist Transduktion?",
+     "Was verstärkt laterale Inhibition?",
+     "Was zeigen Machsche Bänder?",
+     "Was ist Tonotopie?",
+     "Welche Neurone fanden Hubel und Wiesel?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Beschreibe die Transduktion.",
+     "Beschreibe die Verarbeitung.",
+     "Beschreibe die kortikale Repräsentation."
+    ],
+    "answers": [
+     "die Umwandlung von Reizen in neuronale Signale",
+     "Kontraste",
+     "die Kontrastverstärkung an Kanten",
+     "die geordnete Abbildung von Tonhöhen im Kortex",
+     "orientierungsselektive Neurone"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Verhaltensbiologie",
+    "theory": "Die Verhaltensbiologie fragt nach den Ursachen von Verhalten auf vier Ebenen (Tinbergen): Mechanismus, Entwicklung, Funktion und Evolution. Angeborene Verhaltensweisen werden durch Schlüsselreize ausgelöst, Lernen umfasst Prägung, klassische und operante Konditionierung. Die Verhaltensökologie erklärt Verhalten aus Kosten-Nutzen-Abwägungen, etwa beim optimalen Nahrungserwerb. Altruismus wird durch Verwandtenselektion (Hamilton-Regel r·B > C) erklärt.",
+    "sample": "Bei Honigbienen verzichten Arbeiterinnen auf eigene Fortpflanzung.",
+    "worked": "Durch die Haplodiploidie sind Schwestern zu 75 % verwandt. Sie geben mehr eigene Gene weiter, wenn sie Schwestern aufziehen – Verwandtenselektion.",
+    "exercises": [
+     "Nenne Tinbergens vier Fragen am Beispiel des Vogelgesangs.",
+     "Unterscheide klassische und operante Konditionierung.",
+     "Erkläre die Hamilton-Regel.",
+     "Was ist optimaler Nahrungserwerb?",
+     "Erkläre den Altruismus der Arbeiterinnen."
+    ],
+    "test": [
+     "Was sind Tinbergens vier Ebenen?",
+     "Was löst angeborenes Verhalten aus?",
+     "Wie lautet die Hamilton-Regel?",
+     "Wie eng sind Bienenschwestern verwandt?",
+     "Was ist Prägung?"
+    ],
+    "steps": [
+     "Beschreibe das Verhalten.",
+     "Frage nach dem Mechanismus.",
+     "Frage nach der Funktion.",
+     "Frage nach der Evolution."
+    ],
+    "answers": [
+     "Mechanismus, Entwicklung, Funktion, Evolution",
+     "Schlüsselreize",
+     "r·B > C",
+     "zu 75 %",
+     "eine frühe, schnelle Lernform in einer sensiblen Phase"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Neurodegenerative Erkrankungen",
+    "theory": "Bei neurodegenerativen Erkrankungen sterben Nervenzellen fortschreitend ab. Bei Alzheimer lagern sich Amyloid-β-Plaques außerhalb und Tau-Fibrillen innerhalb der Neurone ab; Gedächtnis und Orientierung gehen verloren. Bei Parkinson sterben dopaminerge Neurone der Substantia nigra; es kommt zu Zittern und Bewegungsarmut. L-Dopa ersetzt Dopamin teilweise. Chorea Huntington wird autosomal-dominant durch eine CAG-Wiederholung vererbt.",
+    "sample": "Ein Parkinson-Patient erhält L-Dopa.",
+    "worked": "L-Dopa passiert die Blut-Hirn-Schranke und wird im Gehirn zu Dopamin umgewandelt. Die Bewegungsstörungen bessern sich, die Krankheit schreitet aber weiter fort.",
+    "exercises": [
+     "Vergleiche Alzheimer und Parkinson.",
+     "Warum gibt man L-Dopa statt Dopamin?",
+     "Erkläre die Vererbung von Chorea Huntington.",
+     "Was sind Amyloid-Plaques?",
+     "Welche Rolle spielt Proteinfehlfaltung?"
+    ],
+    "test": [
+     "Was lagert sich bei Alzheimer ab?",
+     "Welche Neurone sterben bei Parkinson?",
+     "Warum gibt man L-Dopa?",
+     "Wie wird Chorea Huntington vererbt?",
+     "Was ist die Ursache von Chorea Huntington?"
+    ],
+    "steps": [
+     "Nenne die Erkrankung.",
+     "Nenne die betroffenen Neurone.",
+     "Beschreibe die Pathologie.",
+     "Nenne Therapieansätze."
+    ],
+    "answers": [
+     "Amyloid-β-Plaques und Tau-Fibrillen",
+     "dopaminerge Neurone der Substantia nigra",
+     "es wird im Gehirn zu Dopamin",
+     "autosomal-dominant",
+     "eine CAG-Wiederholung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Sequenzalignment",
+    "theory": "Mit Alignments vergleicht man DNA- oder Proteinsequenzen. Globale Alignments (Needleman-Wunsch) richten Sequenzen über die ganze Länge aus, lokale (Smith-Waterman) finden ähnliche Abschnitte. Bewertungsmatrizen wie BLOSUM62 geben Punkte für Übereinstimmungen und Austausche, Lücken werden bestraft. BLAST ist ein schnelles heuristisches Verfahren; der E-Wert gibt an, wie viele zufällige Treffer gleicher Güte zu erwarten sind.",
+    "sample": "Ein BLAST-Treffer hat einen E-Wert von 10⁻⁵⁰.",
+    "worked": "Die Wahrscheinlichkeit, einen so guten Treffer zufällig zu finden, ist verschwindend klein. Die Sequenzen sind höchstwahrscheinlich homolog.",
+    "exercises": [
+     "Unterscheide globales und lokales Alignment.",
+     "Erstelle ein einfaches Alignment zweier kurzer Sequenzen mit Lückenstrafe.",
+     "Was bedeutet der E-Wert?",
+     "Wozu dienen Substitutionsmatrizen?",
+     "Warum ist BLAST schneller als Smith-Waterman?"
+    ],
+    "test": [
+     "Was findet ein lokales Alignment?",
+     "Was gibt eine Bewertungsmatrix an?",
+     "Was bedeutet ein E-Wert von 10⁻⁵⁰?",
+     "Welcher Algorithmus erstellt globale Alignments?",
+     "Wie werden Lücken behandelt?"
+    ],
+    "steps": [
+     "Wähle die Alignmentart.",
+     "Wähle die Bewertungsmatrix.",
+     "Berechne das Alignment.",
+     "Bewerte die Signifikanz."
+    ],
+    "answers": [
+     "ähnliche Abschnitte",
+     "Punkte für Übereinstimmungen und Austausche",
+     "die Sequenzen sind höchstwahrscheinlich homolog",
+     "Needleman-Wunsch",
+     "sie werden bestraft"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Genomik und Transkriptomik",
+    "theory": "Hochdurchsatz-Sequenzierung erlaubt die Entschlüsselung ganzer Genome und Transkriptome. Reads werden an ein Referenzgenom kartiert oder de novo assembliert. Bei RNA-Seq zählt man Reads pro Gen, normalisiert und testet auf differenzielle Expression; wegen der vielen Tests korrigiert man für multiples Testen (False Discovery Rate). Ergebnisse werden in Volcano-Plots oder Heatmaps dargestellt.",
+    "sample": "In einer RNA-Seq-Analyse werden 20000 Gene getestet; ohne Korrektur sind bei α = 0,05 etwa 1000 falsch-positive Treffer zu erwarten.",
+    "worked": "Deshalb korrigiert man etwa mit dem Benjamini-Hochberg-Verfahren. So wird der Anteil falscher Entdeckungen unter den signifikanten Genen kontrolliert.",
+    "exercises": [
+     "Beschreibe den Ablauf einer RNA-Seq-Analyse.",
+     "Warum muss man für multiples Testen korrigieren?",
+     "Skizziere einen Volcano-Plot und markiere stark hochregulierte Gene.",
+     "Unterscheide Kartierung und de-novo-Assemblierung.",
+     "Was ist die False Discovery Rate?"
+    ],
+    "test": [
+     "Was zählt man bei RNA-Seq?",
+     "Wie viele falsch-positive Treffer sind im Beispiel ohne Korrektur zu erwarten?",
+     "Was kontrolliert das Benjamini-Hochberg-Verfahren?",
+     "Was zeigt ein Volcano-Plot?",
+     "Was ist de-novo-Assemblierung?"
+    ],
+    "steps": [
+     "Sequenziere und filtere die Reads.",
+     "Danach: Kartiere sie.",
+     "Zähle und normalisiere.",
+     "Teste und korrigiere."
+    ],
+    "answers": [
+     "Reads pro Gen",
+     "etwa 1000",
+     "die False Discovery Rate",
+     "Effektstärke gegen Signifikanz",
+     "Zusammensetzen ohne Referenzgenom"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Phylogenetische Analyse",
+    "theory": "Phylogenetische Bäume werden aus Sequenzalignments berechnet. Distanzverfahren wie Neighbor-Joining sind schnell, Maximum-Likelihood und Bayessche Verfahren nutzen explizite Substitutionsmodelle. Bootstrap-Werte geben an, wie gut ein Ast durch die Daten gestützt ist. Bäume werden mit einer Außengruppe gewurzelt. Molekulare Uhren mit Fossilkalibrierung datieren Aufspaltungen.",
+    "sample": "Ein Ast hat einen Bootstrap-Wert von 98 %.",
+    "worked": "In 98 von 100 Wiederholungen mit neu gezogenen Datenpositionen erschien dieser Ast. Er ist gut gestützt.",
+    "exercises": [
+     "Vergleiche Neighbor-Joining und Maximum-Likelihood.",
+     "Was gibt ein Bootstrap-Wert an?",
+     "Wie wurzelt man einen Baum?",
+     "Was ist ein Substitutionsmodell?",
+     "Wie kalibriert man eine molekulare Uhr?"
+    ],
+    "test": [
+     "Welches Verfahren ist distanzbasiert?",
+     "Was bedeutet ein Bootstrap-Wert von 98 %?",
+     "Womit wurzelt man einen Baum?",
+     "Was nutzen Maximum-Likelihood-Verfahren?",
+     "Wie datiert man Aufspaltungen?"
+    ],
+    "steps": [
+     "Erstelle das Alignment.",
+     "Wähle Modell und Verfahren.",
+     "Danach: Berechne den Baum.",
+     "Zum Schluss: Prüfe die Stützung."
+    ],
+    "answers": [
+     "Neighbor-Joining",
+     "der Ast ist gut gestützt",
+     "mit einer Außengruppe",
+     "explizite Substitutionsmodelle",
+     "mit molekularen Uhren und Fossilkalibrierung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Proteinstrukturvorhersage",
+    "theory": "Die dreidimensionale Struktur eines Proteins bestimmt seine Funktion. Experimentell wird sie durch Röntgenkristallografie, NMR-Spektroskopie und Kryo-Elektronenmikroskopie ermittelt. AlphaFold sagt Strukturen mit tiefen neuronalen Netzen aus der Sequenz und evolutionären Informationen mit hoher Genauigkeit voraus. Ein Konfidenzwert (pLDDT) zeigt, welche Bereiche verlässlich sind; ungeordnete Regionen haben niedrige Werte.",
+    "sample": "Eine AlphaFold-Vorhersage zeigt einen Kernbereich mit pLDDT über 90 und eine Schleife mit pLDDT unter 50.",
+    "worked": "Der Kern ist sehr zuverlässig vorhergesagt. Die Schleife ist vermutlich flexibel oder ungeordnet und sollte nicht überinterpretiert werden.",
+    "exercises": [
+     "Vergleiche drei experimentelle Methoden der Strukturaufklärung.",
+     "Was leistet AlphaFold?",
+     "Wie interpretiert man pLDDT-Werte?",
+     "Was sind intrinsisch ungeordnete Proteine?",
+     "Wofür nutzt man Strukturvorhersagen in der Medikamentenentwicklung?"
+    ],
+    "test": [
+     "Welche Methoden bestimmen Strukturen experimentell?",
+     "Was sagt AlphaFold voraus?",
+     "Was zeigt ein pLDDT unter 50?",
+     "Wie zuverlässig ist der Kernbereich im Beispiel?",
+     "Wozu nutzt man Strukturen in der Pharmazie?"
+    ],
+    "steps": [
+     "Gib die Sequenz ein.",
+     "Berechne die Vorhersage.",
+     "Prüfe die Konfidenzwerte.",
+     "Interpretiere vorsichtig."
+    ],
+    "answers": [
+     "Röntgenkristallografie, NMR und Kryo-EM",
+     "Proteinstrukturen aus der Sequenz",
+     "einen unsicheren, vermutlich ungeordneten Bereich",
+     "sehr zuverlässig",
+     "für das Design von Wirkstoffen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Systembiologie und Netzwerke",
+    "theory": "Die Systembiologie betrachtet Zellen als Netzwerke interagierender Moleküle. Genregulatorische Netzwerke, Protein-Interaktionsnetzwerke und Stoffwechselnetzwerke werden mit Graphen dargestellt. Netzwerkmotive wie negative Rückkopplung sorgen für Stabilität, positive Rückkopplung für Schalterverhalten. Mathematische Modelle mit Differentialgleichungen simulieren Dynamiken, etwa circadiane Oszillationen.",
+    "sample": "Ein Gen hemmt mit Verzögerung seine eigene Transkription.",
+    "worked": "Das Produkt reichert sich an, hemmt das Gen, wird abgebaut, und das Gen wird wieder aktiv. Es entsteht eine Oszillation – das Grundprinzip circadianer Uhren.",
+    "exercises": [
+     "Erkläre Netzwerkmotive mit positiver und negativer Rückkopplung.",
+     "Wie entsteht eine circadiane Oszillation?",
+     "Was ist ein Hub in einem Netzwerk?",
+     "Wozu dienen mathematische Modelle in der Systembiologie?",
+     "Was ist ein bistabiler Schalter?"
+    ],
+    "test": [
+     "Was betrachtet die Systembiologie?",
+     "Was bewirkt negative Rückkopplung?",
+     "Was entsteht durch verzögerte Selbsthemmung?",
+     "Was bewirkt positive Rückkopplung?",
+     "Womit simuliert man Dynamiken?"
+    ],
+    "steps": [
+     "Zeichne das Netzwerk.",
+     "Bestimme die Rückkopplungen.",
+     "Formuliere ein Modell.",
+     "Simuliere und vergleiche mit Daten."
+    ],
+    "answers": [
+     "Zellen als Netzwerke interagierender Moleküle",
+     "Stabilität",
+     "eine Oszillation",
+     "Schalterverhalten",
+     "mit Differentialgleichungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Molekulare Evolution",
+    "theory": "Auf molekularer Ebene verändern sich Sequenzen durch Mutation, Selektion und Drift. Das Verhältnis von nicht-synonymen zu synonymen Substitutionen (dN/dS) zeigt die Art der Selektion: dN/dS < 1 reinigende, ≈ 1 neutrale, > 1 positive Selektion. Genduplikationen sind eine Hauptquelle neuer Funktionen (Neofunktionalisierung). Horizontaler Gentransfer prägt besonders die Evolution von Prokaryoten.",
+    "sample": "Ein Immunrezeptor-Gen zeigt in einem Bereich dN/dS = 3.",
+    "worked": "Dort werden Aminosäureaustausche bevorzugt fixiert: positive Selektion, wahrscheinlich durch ein Wettrüsten mit Krankheitserregern.",
+    "exercises": [
+     "Erkläre die Bedeutung von dN/dS.",
+     "Was ist Neofunktionalisierung nach Genduplikation?",
+     "Wie prägt horizontaler Gentransfer Bakteriengenome?",
+     "Nenne ein Beispiel für positive Selektion beim Menschen.",
+     "Warum sind Histon-Gene stark konserviert?"
+    ],
+    "test": [
+     "Was zeigt dN/dS < 1?",
+     "Welche Selektion zeigt dN/dS = 3?",
+     "Was ist eine Genduplikation?",
+     "Bei welchen Organismen ist horizontaler Gentransfer besonders wichtig?",
+     "Was ist Neofunktionalisierung?"
+    ],
+    "steps": [
+     "Zähle synonyme und nicht-synonyme Substitutionen.",
+     "Danach: Berechne die Raten.",
+     "Bilde das Verhältnis.",
+     "Deute die Selektion."
+    ],
+    "answers": [
+     "reinigende Selektion",
+     "positive Selektion",
+     "die Verdopplung eines Gens",
+     "bei Prokaryoten",
+     "eine Kopie erhält eine neue Funktion"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Biodiversität und Biogeografie",
+    "theory": "Biodiversität ist ungleich verteilt: Die Artenzahl nimmt zu den Tropen hin zu (Breitengradient). Biodiversitäts-Hotspots wie Madagaskar oder die Anden vereinen viele endemische Arten auf kleiner Fläche. Die Biogeografie erklärt Verbreitungsmuster durch Plattentektonik, Ausbreitung und Klimageschichte. Die Wallace-Linie trennt die asiatische von der australischen Fauna. Eiszeiten haben die Verbreitung europäischer Arten stark geprägt.",
+    "sample": "Auf Bali leben Affen und Spechte, auf dem nur 35 km entfernten Lombok kaum.",
+    "worked": "Zwischen beiden Inseln verläuft die Wallace-Linie, ein tiefer Meeresgraben, der auch in Eiszeiten nicht trockenfiel. Die Faunen entwickelten sich getrennt.",
+    "exercises": [
+     "Erkläre den Breitengradienten der Artenvielfalt.",
+     "Was sind Biodiversitäts-Hotspots?",
+     "Erkläre die Wallace-Linie.",
+     "Wie prägten Eiszeiten die Verbreitung europäischer Arten?",
+     "Welche Rolle spielt die Plattentektonik für die Verbreitung der Beuteltiere?"
+    ],
+    "test": [
+     "Wo ist die Artenzahl am höchsten?",
+     "Was ist ein Hotspot?",
+     "Was trennt die Wallace-Linie?",
+     "Warum unterscheiden sich Bali und Lombok?",
+     "Was ist Endemismus?"
+    ],
+    "steps": [
+     "Beschreibe das Verbreitungsmuster.",
+     "Nenne historische Ursachen.",
+     "Nenne ökologische Ursachen.",
+     "Zum Schluss: Erkläre das Muster."
+    ],
+    "answers": [
+     "in den Tropen",
+     "ein Gebiet mit vielen endemischen Arten auf kleiner Fläche",
+     "die asiatische von der australischen Fauna",
+     "ein tiefer Meeresgraben trennte sie dauerhaft",
+     "das Vorkommen nur in einem begrenzten Gebiet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Koevolution",
+    "theory": "Koevolution ist die wechselseitige evolutionäre Anpassung von Arten. Beispiele sind Blüten und Bestäuber (Darwins Vorhersage eines Falters mit 30 cm langem Rüssel für die Orchidee Angraecum sesquipedale), Wirt und Parasit (Rote-Königin-Hypothese) sowie Räuber und Beute. Mutualistische Koevolution führt zu enger Abhängigkeit, antagonistische zu Wettrüsten. Auch Mensch und Krankheitserreger koevolvieren.",
+    "sample": "Darwin sagte 1862 einen Bestäuber mit sehr langem Rüssel für eine Orchidee aus Madagaskar voraus.",
+    "worked": "Erst 1903 wurde der Schwärmer Xanthopan morganii praedicta beschrieben, dessen Rüssel passt. Die Vorhersage bestätigte die Koevolution.",
+    "exercises": [
+     "Erkläre die Rote-Königin-Hypothese.",
+     "Beschreibe Darwins Orchideen-Vorhersage.",
+     "Unterscheide mutualistische und antagonistische Koevolution.",
+     "Nenne ein Beispiel für Koevolution von Mensch und Erreger.",
+     "Wie erklärt Koevolution die Vorteile sexueller Fortpflanzung?"
+    ],
+    "test": [
+     "Was ist Koevolution?",
+     "Was besagt die Rote-Königin-Hypothese?",
+     "Welcher Falter bestätigte Darwins Vorhersage?",
+     "Was entsteht bei antagonistischer Koevolution?",
+     "Wann wurde der Falter beschrieben?"
+    ],
+    "steps": [
+     "Nenne die beiden Partner.",
+     "Beschreibe die Wechselwirkung.",
+     "Beschreibe die gegenseitigen Anpassungen.",
+     "Ordne den Typ der Koevolution zu."
+    ],
+    "answers": [
+     "wechselseitige evolutionäre Anpassung",
+     "Arten müssen sich ständig anpassen, um nicht zurückzufallen",
+     "Xanthopan morganii praedicta",
+     "ein Wettrüsten",
+     "1903"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Artensterben und Anthropozän",
+    "theory": "Die heutige Aussterberate liegt um ein Vielfaches über der natürlichen Hintergrundrate; manche sprechen vom sechsten Massenaussterben. Hauptursachen sind Landnutzungsänderung, direkte Übernutzung, Klimawandel, Verschmutzung und invasive Arten (IPBES 2019). Etwa eine Million Arten sind vom Aussterben bedroht. Das Kunming-Montreal-Abkommen von 2022 sieht vor, bis 2030 30 % der Land- und Meeresflächen zu schützen.",
+    "sample": "Der IPBES-Bericht 2019 nennt Landnutzungsänderung als wichtigste Ursache des Artenverlusts an Land.",
+    "worked": "Wird Regenwald in Plantagen umgewandelt, verlieren spezialisierte Arten ihren Lebensraum. Schutz und nachhaltige Landnutzung sind daher zentral.",
+    "exercises": [
+     "Nenne die fünf Hauptursachen des Artenverlusts nach IPBES.",
+     "Was ist die Hintergrundaussterberate?",
+     "Erkläre das 30-by-30-Ziel.",
+     "Ist der Begriff sechstes Massenaussterben gerechtfertigt?",
+     "Wie können Konsumentscheidungen den Artenverlust beeinflussen?"
+    ],
+    "test": [
+     "Wie viele Arten sind laut IPBES bedroht?",
+     "Was ist die wichtigste Ursache an Land?",
+     "Was sieht das Kunming-Montreal-Abkommen vor?",
+     "Was passiert bei der Umwandlung von Regenwald?",
+     "Wie hoch ist die heutige Aussterberate im Vergleich?"
+    ],
+    "steps": [
+     "Nenne die Gefährdungsursache.",
+     "Beschreibe ihre Wirkung.",
+     "Danach: Bewerte ihr Ausmaß.",
+     "Nenne Gegenmaßnahmen."
+    ],
+    "answers": [
+     "etwa eine Million",
+     "die Landnutzungsänderung",
+     "30 % der Flächen bis 2030 zu schützen",
+     "spezialisierte Arten verlieren ihren Lebensraum",
+     "um ein Vielfaches höher"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Evolution des Menschen und der Genetik heutiger Populationen",
+    "theory": "Genome heutiger und alter Menschen zeigen die Geschichte unserer Art. Homo sapiens entstand in Afrika; afrikanische Populationen haben die größte genetische Vielfalt. Bei der Ausbreitung vermischte er sich mit Neandertalern und Denisovanern; manche dieser Gene sind adaptiv, etwa die Höhenanpassung der Tibeter durch ein Denisova-Allel von EPAS1. Lokale Selektion formte Hautfarbe, Laktasepersistenz und Krankheitsresistenzen.",
+    "sample": "Tibeter tragen eine Variante des Gens EPAS1, die von Denisovanern stammt.",
+    "worked": "Die Variante verhindert eine übermäßige Bildung roter Blutzellen in großer Höhe. Sie wurde durch Vermischung erworben und durch Selektion häufig.",
+    "exercises": [
+     "Warum haben afrikanische Populationen die größte genetische Vielfalt?",
+     "Erkläre adaptive Introgression am Beispiel EPAS1.",
+     "Wie entstand die Variation der Hautfarbe?",
+     "Was zeigt alte DNA über die Besiedlung Europas?",
+     "Warum ist der Begriff menschlicher Rassen biologisch nicht haltbar?"
+    ],
+    "test": [
+     "Wo entstand Homo sapiens?",
+     "Welche Populationen haben die größte Vielfalt?",
+     "Woher stammt die EPAS1-Variante der Tibeter?",
+     "Was bewirkt sie?",
+     "Welche Merkmale formte lokale Selektion?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Merkmal.",
+     "Bestimme die genetische Grundlage.",
+     "Beschreibe Herkunft und Selektion.",
+     "Ordne in die Menschheitsgeschichte ein."
+    ],
+    "answers": [
+     "in Afrika",
+     "afrikanische Populationen",
+     "von Denisovanern",
+     "sie verhindert zu viele rote Blutzellen in großer Höhe",
+     "Hautfarbe, Laktasepersistenz und Resistenzen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Versuchsplanung",
+    "theory": "Ein gutes Experiment beginnt mit einer klaren Hypothese. Unabhängige Variablen werden gezielt verändert, abhängige gemessen, Störvariablen kontrolliert. Positiv- und Negativkontrollen sichern die Aussagekraft. Biologische Replikate (verschiedene Individuen) unterscheiden sich von technischen Replikaten (Wiederholungsmessung derselben Probe). Eine Poweranalyse bestimmt die nötige Stichprobengröße. Randomisierung und Verblindung vermeiden Verzerrungen.",
+    "sample": "Eine Studentin misst die Expression eines Gens dreimal in derselben RNA-Probe einer einzigen Pflanze.",
+    "worked": "Das sind nur technische Replikate. Für eine Aussage über die Behandlung braucht sie mehrere unabhängige Pflanzen als biologische Replikate.",
+    "exercises": [
+     "Formuliere Hypothese, unabhängige und abhängige Variable für einen Düngeversuch.",
+     "Unterscheide biologische und technische Replikate.",
+     "Wozu dienen Positiv- und Negativkontrollen?",
+     "Was leistet eine Poweranalyse?",
+     "Warum verblindet man Auswertungen?"
+    ],
+    "test": [
+     "Was ist eine unabhängige Variable?",
+     "Welche Replikate fehlen im Beispiel?",
+     "Wozu dient eine Negativkontrolle?",
+     "Was bestimmt eine Poweranalyse?",
+     "Was vermeidet Randomisierung?"
+    ],
+    "steps": [
+     "Formuliere die Hypothese.",
+     "Lege Variablen und Kontrollen fest.",
+     "Bestimme die Stichprobengröße.",
+     "Plane Randomisierung und Auswertung."
+    ],
+    "answers": [
+     "die gezielt veränderte Größe",
+     "biologische Replikate",
+     "zum Ausschluss falsch-positiver Ergebnisse",
+     "die nötige Stichprobengröße",
+     "systematische Verzerrungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Datenvisualisierung und Ergebnisdarstellung",
+    "theory": "Ergebnisse müssen klar und ehrlich dargestellt werden. Die Wahl des Diagramms hängt von den Daten ab: Streudiagramme für Zusammenhänge, Boxplots oder Einzelwertdarstellungen für Gruppenvergleiche, Liniendiagramme für Zeitreihen. Achsen werden beschriftet, Fehlerbalken erklärt (Standardabweichung oder Konfidenzintervall), Einzelwerte bei kleinen Stichproben gezeigt. Farbwahl sollte auch für Menschen mit Farbsehschwäche lesbar sein.",
+    "sample": "Ein Säulendiagramm zeigt zwei Mittelwerte mit Fehlerbalken, aber n = 3 je Gruppe.",
+    "worked": "Besser zeigt man alle Einzelwerte zusammen mit Mittelwert, weil Säulen bei kleinen Stichproben die Verteilung verbergen.",
+    "exercises": [
+     "Wähle passende Diagramme für drei Datentypen.",
+     "Was muss in einer Abbildungslegende stehen?",
+     "Unterscheide Standardabweichung und Konfidenzintervall als Fehlerbalken.",
+     "Warum sind Säulendiagramme bei kleinem n problematisch?",
+     "Wie gestaltet man farbenblindenfreundliche Grafiken?"
+    ],
+    "test": [
+     "Welches Diagramm zeigt Zusammenhänge?",
+     "Was gehört an jede Achse?",
+     "Was ist am Beispiel problematisch?",
+     "Was zeigen Fehlerbalken?",
+     "Worauf achtet man bei der Farbwahl?"
+    ],
+    "steps": [
+     "Bestimme den Datentyp.",
+     "Danach: Wähle das Diagramm.",
+     "Beschrifte vollständig.",
+     "Prüfe Lesbarkeit und Ehrlichkeit."
+    ],
+    "answers": [
+     "das Streudiagramm",
+     "Beschriftung mit Einheit",
+     "Säulen verbergen bei n = 3 die Verteilung",
+     "Streuung oder Unsicherheit",
+     "auf Lesbarkeit bei Farbsehschwäche"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Wissenschaftliches Schreiben",
+    "theory": "Die Bachelorarbeit folgt dem Aufbau eines Fachartikels: Zusammenfassung, Einleitung mit Fragestellung, Material und Methoden, Ergebnisse, Diskussion, Literaturverzeichnis. Die Einleitung führt vom Allgemeinen zur konkreten Hypothese. Methoden werden so beschrieben, dass andere sie wiederholen können. Ergebnisse werden ohne Deutung berichtet; die Diskussion interpretiert, vergleicht mit Literatur und nennt Grenzen. Jede Übernahme wird zitiert.",
+    "sample": "Im Ergebnisteil schreibt ein Student: \"Die Behandlung wirkt also offensichtlich gegen Stress.\"",
+    "worked": "Das ist eine Deutung und gehört in die Diskussion. Im Ergebnisteil steht nur, was gemessen wurde, etwa: \"Die Prolinkonzentration war nach Behandlung um 40 % niedriger (p = 0,01).\"",
+    "exercises": [
+     "Beschreibe den Aufbau einer Bachelorarbeit.",
+     "Was gehört in die Einleitung?",
+     "Formuliere einen Ergebnissatz ohne Deutung.",
+     "Was gehört in die Diskussion?",
+     "Wie vermeidet man Plagiate?"
+    ],
+    "test": [
+     "Was steht im Methodenteil?",
+     "Wohin gehört die Deutung im Beispiel?",
+     "Wie ist die Einleitung aufgebaut?",
+     "Was nennt die Diskussion außer der Deutung?",
+     "Was muss zitiert werden?"
+    ],
+    "steps": [
+     "Gliedere die Arbeit.",
+     "Schreibe Methoden und Ergebnisse.",
+     "Schreibe die Diskussion.",
+     "Formuliere Einleitung und Zusammenfassung zuletzt."
+    ],
+    "answers": [
+     "eine wiederholbare Beschreibung des Vorgehens",
+     "in die Diskussion",
+     "vom Allgemeinen zur konkreten Hypothese",
+     "Grenzen und Vergleich mit Literatur",
+     "jede Übernahme fremder Gedanken"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Präsentieren und Verteidigen",
+    "theory": "Am Ende des Studiums werden Ergebnisse in Vorträgen und Postern präsentiert. Ein guter Vortrag hat eine klare Botschaft, wenige Folien mit großen Abbildungen und wenig Text. Fragestellung, Methode, Kernergebnis und Bedeutung bilden den roten Faden. Poster müssen aus zwei Metern lesbar sein. In der Diskussion beantwortet man Fragen sachlich, gibt Grenzen offen zu und unterscheidet Daten von Vermutungen.",
+    "sample": "Ein Zuhörer fragt nach einem möglichen Störfaktor, der nicht kontrolliert wurde.",
+    "worked": "Eine gute Antwort erkennt den Punkt an, schätzt seinen Einfluss ab und schlägt ein Kontrollexperiment vor, statt das Problem zu verharmlosen.",
+    "exercises": [
+     "Erstelle eine Gliederung für einen 15-minütigen Vortrag.",
+     "Was macht ein gutes wissenschaftliches Poster aus?",
+     "Wie geht man mit kritischen Fragen um?",
+     "Wie viel Text gehört auf eine Folie?",
+     "Formuliere eine Kernbotschaft deiner Arbeit in einem Satz."
+    ],
+    "test": [
+     "Was braucht ein guter Vortrag?",
+     "Aus welcher Entfernung muss ein Poster lesbar sein?",
+     "Wie antwortet man im Beispiel gut?",
+     "Was bildet den roten Faden?",
+     "Wie behandelt man Grenzen der Arbeit?"
+    ],
+    "steps": [
+     "Formuliere die Kernbotschaft.",
+     "Wähle die wichtigsten Abbildungen.",
+     "Übe den Vortrag mit Zeitmessung.",
+     "Bereite Antworten auf Fragen vor."
+    ],
+    "answers": [
+     "eine klare Botschaft",
+     "aus etwa zwei Metern",
+     "den Punkt anerkennen und ein Kontrollexperiment vorschlagen",
+     "Frage, Methode, Ergebnis, Bedeutung",
+     "offen benennen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l25": {
+   "de": {
+    "title": "Die Bachelorarbeit planen",
+    "theory": "Die Bachelorarbeit (Modul Biow-20) ist eine selbstständige wissenschaftliche Arbeit in einer Arbeitsgruppe. Zuerst wählt man Thema und Betreuung, dann folgen Literaturrecherche, Projektplan mit Zeitpuffer, Experimente, Auswertung und Schreiben. Ein Zeitplan nach Wochen mit Meilensteinen hilft. Regelmäßige Treffen mit der Betreuung, ein sorgfältiges Laborjournal und frühzeitiges Schreiben verhindern Stress am Ende.",
+    "sample": "Eine Studentin hat 12 Wochen Zeit und plant 10 Wochen Experimente und 2 Wochen Schreiben.",
+    "worked": "Der Plan ist riskant: Experimente scheitern oft, und Schreiben dauert länger. Besser sind etwa 7 Wochen Labor, 1 Woche Puffer und 4 Wochen Auswertung und Schreiben.",
+    "exercises": [
+     "Erstelle einen 12-Wochen-Zeitplan für eine Bachelorarbeit.",
+     "Wie wählt man eine passende Arbeitsgruppe?",
+     "Welche Meilensteine sind sinnvoll?",
+     "Warum sollte man früh mit dem Schreiben beginnen?",
+     "Was tun, wenn ein Experiment nicht funktioniert?"
+    ],
+    "test": [
+     "Was ist die Bachelorarbeit?",
+     "Was ist am Plan im Beispiel riskant?",
+     "Wozu dienen Meilensteine?",
+     "Was verhindert Stress am Ende?",
+     "Was gehört in jeden Projektplan?"
+    ],
+    "steps": [
+     "Wähle Thema und Betreuung.",
+     "Erstelle einen Zeitplan mit Puffer.",
+     "Führe Experimente und Journal.",
+     "Werte aus und schreibe rechtzeitig."
+    ],
+    "answers": [
+     "eine selbstständige wissenschaftliche Arbeit",
+     "zu wenig Zeit für Schreiben und keine Pufferzeit",
+     "zur Kontrolle des Fortschritts",
+     "frühes Schreiben und regelmäßige Treffen",
+     "ein Zeitpuffer"
+    ]
+   }
+  }
+ }
+}

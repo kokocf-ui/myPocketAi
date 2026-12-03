@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "0d4f408231b65d3707661e036d9c9d87b0abcf99b0aa12a54236bc1696d9b66f",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-mathematik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Mathematik (ab Schuljahr 2024/2025), Qualifikationsphase Q3 „Stochastik“ (verbindlich Q3.1 Grundlegende Begriffe und Methoden der Stochastik, Q3.2 Wahrscheinlichkeitsverteilungen, im Leistungskurs zusätzlich Q3.3 Hypothesentests) und Q4 „Funktionenscharen, Problemlösen und Argumentieren“ (verbindlich Q4.1 Funktionenscharen); KMK-Bildungsstandards Allgemeine Hochschulreife (2012). Klasse 13 (G9, Q3/Q4) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 13 (Q3/Q4)",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle im Kurs.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q3.1 Grundlegende Begriffe und Methoden der Stochastik",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06"
+   ]
+  },
+  {
+   "title": "Q3.2 Wahrscheinlichkeitsverteilungen",
+   "keys": [
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13"
+   ]
+  },
+  {
+   "title": "Q3.3 Hypothesentests",
+   "keys": [
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18"
+   ]
+  },
+  {
+   "title": "Q4.1 Funktionenscharen",
+   "keys": [
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24",
+    "eu-year-de-medium-13-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Ergebnisse, Ereignisse und Wahrscheinlichkeiten",
+    "theory": "Ein Zufallsexperiment hat eine Ergebnismenge Ω. Ein Ereignis ist eine Teilmenge von Ω. Wahrscheinlichkeiten erfüllen: 0 ≤ P(E) ≤ 1, P(Ω) = 1, und für unvereinbare Ereignisse P(A ∪ B) = P(A) + P(B). Allgemein gilt P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+    "sample": "Einmal würfeln: A = „gerade“, B = „größer als 4“. Bestimme P(A ∪ B).",
+    "worked": "A = {2, 4, 6}, B = {5, 6}, A ∩ B = {6}. P(A ∪ B) = 3/6 + 2/6 − 1/6 = 4/6 = 2/3. Probe: A ∪ B = {2, 4, 5, 6}.",
+    "exercises": [
+     "Gib die Ergebnismenge beim zweimaligen Münzwurf an.",
+     "Bestimme P(A ∩ B) und P(A ∪ B) für A = „Primzahl“ und B = „ungerade“ beim Würfeln.",
+     "Sind „gerade“ und „ungerade“ unvereinbar? Begründe.",
+     "Beschreibe das Gegenereignis von „mindestens eine 6 bei drei Würfen“.",
+     "Bestimme P(A ∪ B), wenn P(A) = 0,5, P(B) = 0,4 und P(A ∩ B) = 0,2."
+    ],
+    "test": [
+     "Was ist die Ergebnismenge beim Münzwurf?",
+     "Was bedeutet A ∩ B?",
+     "Was gilt für unvereinbare Ereignisse?",
+     "Wie groß ist P(Ω)?",
+     "Wie groß ist P(A ∪ B) bei P(A) = 0,3, P(B) = 0,4 und P(A ∩ B) = 0,1?"
+    ],
+    "steps": [
+     "Schreibe die Ergebnismenge Ω auf.",
+     "Bestimme die Ereignisse als Teilmengen.",
+     "Bilde Schnitt und Vereinigung.",
+     "Berechne mit dem Additionssatz."
+    ],
+    "answers": [
+     "{Kopf, Zahl}",
+     "A und B treten beide ein.",
+     "P(A ∩ B) = 0",
+     "1",
+     "0,6"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Mehrstufige Zufallsexperimente und Pfadregeln",
+    "theory": "Mehrstufige Zufallsexperimente werden mit Baumdiagrammen modelliert. Produktregel: Pfadwahrscheinlichkeit = Produkt der Astwahrscheinlichkeiten. Summenregel: Wahrscheinlichkeit eines Ereignisses = Summe der zugehörigen Pfade. Ohne Zurücklegen ändern sich die Wahrscheinlichkeiten von Stufe zu Stufe.",
+    "sample": "Ein Basketballspieler trifft einen Freiwurf mit 0,8. Er wirft dreimal. P(genau zwei Treffer)?",
+    "worked": "Drei Pfade mit genau zwei Treffern (TTF, TFT, FTT), jeweils 0,8² · 0,2 = 0,128. P = 3 · 0,128 = 0,384.",
+    "exercises": [
+     "Bestimme im Beispiel P(mindestens ein Treffer).",
+     "Aus einer Urne mit 4 roten und 6 weißen Kugeln werden 3 ohne Zurücklegen gezogen. P(alle rot)?",
+     "Bestimme P(genau eine rote Kugel) für die vorige Urne.",
+     "Zeichne ein reduziertes Baumdiagramm für „Treffer/kein Treffer“ bei drei Würfen.",
+     "Ein Glücksrad hat 3 gleich große Felder 1, 2, 3. Zweimal drehen: P(Summe 4)?"
+    ],
+    "test": [
+     "Was multipliziert man entlang eines Pfades?",
+     "Was addiert man für ein Ereignis?",
+     "Wie groß ist P(dreimal Treffer) im Beispiel?",
+     "Wie groß ist P(kein Treffer) im Beispiel?",
+     "Wie viele Pfade hat ein vollständiger Baum für drei Münzwürfe?"
+    ],
+    "steps": [
+     "Zeichne den Baum mit allen Stufen.",
+     "Schreibe die Wahrscheinlichkeiten an die Äste.",
+     "Multipliziere entlang der relevanten Pfade.",
+     "Addiere die Pfadwahrscheinlichkeiten."
+    ],
+    "answers": [
+     "die Astwahrscheinlichkeiten",
+     "die Pfadwahrscheinlichkeiten",
+     "0,512",
+     "0,008",
+     "acht"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Kombinatorik: Abzählverfahren",
+    "theory": "Zum Abzählen gleichwahrscheinlicher Ergebnisse dienen: Produktregel (k Stufen mit n₁, n₂, ... Möglichkeiten: n₁ · n₂ · ...), Permutationen n! (Anordnungen von n Objekten) und der Binomialkoeffizient (n über k) = n! : (k! · (n − k)!) für die Auswahl von k aus n ohne Reihenfolge.",
+    "sample": "Beim Lotto „6 aus 49“: Wie viele Tipps gibt es?",
+    "worked": "(49 über 6) = 49! : (6! · 43!) = 13 983 816. Die Wahrscheinlichkeit für sechs Richtige ist also 1 : 13 983 816.",
+    "exercises": [
+     "Wie viele Möglichkeiten gibt es, 5 Bücher nebeneinander zu stellen?",
+     "Wie viele vierstellige PINs aus den Ziffern 0–9 gibt es?",
+     "Aus 20 Schülern werden 3 Sprecher (ohne Rangfolge) gewählt. Anzahl?",
+     "Aus 20 Schülern werden Sprecher, Stellvertreter und Kassenwart gewählt. Anzahl?",
+     "Bestimme P(4 Richtige) beim Lotto 6 aus 49."
+    ],
+    "test": [
+     "Was ist 4!?",
+     "Was ist (5 über 2)?",
+     "Wie viele Möglichkeiten gibt es, 3 Personen in eine Reihe zu stellen?",
+     "Was ist (n über 0)?",
+     "Wie viele Wörter aus 2 Buchstaben (A–Z, Wiederholung erlaubt) gibt es?"
+    ],
+    "steps": [
+     "Kläre: Spielt die Reihenfolge eine Rolle? Gibt es Wiederholung?",
+     "Mit Reihenfolge und Wiederholung: nᵏ.",
+     "Mit Reihenfolge ohne Wiederholung: n · (n − 1) · ... (k Faktoren).",
+     "Ohne Reihenfolge ohne Wiederholung: Binomialkoeffizient."
+    ],
+    "answers": [
+     "24",
+     "10",
+     "6",
+     "1",
+     "676"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Bedingte Wahrscheinlichkeit und Satz von Bayes",
+    "theory": "Die bedingte Wahrscheinlichkeit ist P_B(A) = P(A ∩ B) : P(B). Mit Baumdiagramm und Vierfeldertafel lassen sich Bedingungen „umdrehen“ (Satz von Bayes): P_B(A) = P(A) · P_A(B) : P(B). Typische Anwendungen sind medizinische Tests.",
+    "sample": "Eine Krankheit hat 2 % Häufigkeit. Ein Test erkennt 95 % der Kranken und schlägt bei 4 % der Gesunden falsch an. P(krank | positiv)?",
+    "worked": "P(positiv) = 0,02 · 0,95 + 0,98 · 0,04 = 0,019 + 0,0392 = 0,0582. P_positiv(krank) = 0,019 : 0,0582 ≈ 32,6 %. Trotz guten Tests ist ein positiver Befund nur in einem Drittel der Fälle richtig.",
+    "exercises": [
+     "Erstelle zum Beispiel eine Vierfeldertafel für 10 000 Personen.",
+     "Bestimme im Beispiel P(gesund | negativ).",
+     "Wie verändert sich P(krank | positiv), wenn die Krankheit 20 % Häufigkeit hat?",
+     "Ein Spamfilter: 60 % Spam, Erkennung 98 %, Fehlalarm 1 %. P(Spam | markiert)?",
+     "Erkläre den Unterschied zwischen P_A(B) und P_B(A) an einem Alltagsbeispiel."
+    ],
+    "test": [
+     "Wie lautet die Formel für P_B(A)?",
+     "Wie groß ist P(positiv) im Beispiel?",
+     "Was nennt man eine falsch positive Diagnose?",
+     "Steigt P(krank | positiv), wenn die Krankheit häufiger wird?",
+     "Welche Darstellung hilft beim Umkehren von Bedingungen?"
+    ],
+    "steps": [
+     "Lege die Ereignisse fest und zeichne den Baum.",
+     "Berechne die Pfadwahrscheinlichkeiten.",
+     "Berechne die Wahrscheinlichkeit der Bedingung mit der Summenregel.",
+     "Teile die passende Pfadwahrscheinlichkeit durch sie."
+    ],
+    "answers": [
+     "P_B(A) = P(A ∩ B) : P(B)",
+     "0,0582",
+     "ein positiver Test bei einem Gesunden",
+     "Ja",
+     "die Vierfeldertafel oder der umgekehrte Baum"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Stochastische Unabhängigkeit",
+    "theory": "A und B sind stochastisch unabhängig, wenn P(A ∩ B) = P(A) · P(B) gilt, gleichwertig P_B(A) = P(A). Unabhängigkeit prüft man in Vierfeldertafeln. Sie ist von Unvereinbarkeit zu unterscheiden: Unvereinbare Ereignisse mit positiven Wahrscheinlichkeiten sind immer abhängig.",
+    "sample": "In einer Umfrage unter 200 Personen treiben 80 Sport, 50 rauchen, 10 treiben Sport und rauchen.",
+    "worked": "P(S) = 0,4, P(R) = 0,25, P(S) · P(R) = 0,1. P(S ∩ R) = 10/200 = 0,05 ≠ 0,1. Die Merkmale sind abhängig: Sportler rauchen seltener.",
+    "exercises": [
+     "Prüfe in einer gegebenen Vierfeldertafel die Unabhängigkeit.",
+     "Vervollständige eine Vierfeldertafel so, dass A und B unabhängig sind (P(A) = 0,3; P(B) = 0,6).",
+     "Zeige: Unvereinbare Ereignisse mit P(A), P(B) > 0 sind abhängig.",
+     "Zweimal würfeln: Sind „Augensumme 7“ und „erster Wurf 3“ unabhängig?",
+     "Warum bedeutet Abhängigkeit nicht unbedingt einen ursächlichen Zusammenhang?"
+    ],
+    "test": [
+     "Welche Produktbedingung prüft man für Unabhängigkeit?",
+     "Sind die Merkmale im Beispiel unabhängig?",
+     "Wie groß ist P(A ∩ B) bei unabhängigen A, B mit P(A) = 0,5 und P(B) = 0,6?",
+     "Können unvereinbare Ereignisse mit positiven Wahrscheinlichkeiten unabhängig sein?",
+     "Sind zwei Würfe eines fairen Würfels unabhängig?"
+    ],
+    "steps": [
+     "Bestimme P(A), P(B) und P(A ∩ B).",
+     "Berechne P(A) · P(B).",
+     "Vergleiche mit P(A ∩ B).",
+     "Formuliere das Ergebnis im Sachzusammenhang."
+    ],
+    "answers": [
+     "P(A ∩ B) = P(A) · P(B)",
+     "Nein",
+     "0,3",
+     "Nein",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Simulation und Gesetz der großen Zahlen",
+    "theory": "Bei vielen Wiederholungen eines Zufallsexperiments stabilisiert sich die relative Häufigkeit eines Ereignisses um seine Wahrscheinlichkeit (empirisches Gesetz der großen Zahlen). Wahrscheinlichkeiten, die man nicht berechnen kann, schätzt man deshalb durch Simulation, z. B. mit Zufallszahlen in einer Tabellenkalkulation.",
+    "sample": "Eine Reißzwecke wird 1 000-mal geworfen, 620-mal landet sie auf dem Rücken.",
+    "worked": "Relative Häufigkeit 620/1000 = 0,62. Als Schätzwert für die Wahrscheinlichkeit nimmt man p ≈ 0,62. Bei nur 10 Würfen könnte die relative Häufigkeit noch stark schwanken.",
+    "exercises": [
+     "Simuliere 100 Würfe eines Würfels mit Zufallszahlen und vergleiche die relativen Häufigkeiten mit 1/6.",
+     "Erkläre, warum nach 10 Kopf-Würfen „Zahl fällig“ ein Irrtum ist.",
+     "Simuliere das Geburtstagsproblem für 25 Personen.",
+     "Zeichne die relative Häufigkeit von Kopf in Abhängigkeit von der Wurfanzahl.",
+     "Schätze π mit einer Simulation zufälliger Punkte im Quadrat."
+    ],
+    "test": [
+     "Wogegen stabilisiert sich die relative Häufigkeit?",
+     "Welchen Schätzwert liefert das Beispiel für p?",
+     "Hat eine Münze ein Gedächtnis?",
+     "Werden Schätzwerte bei mehr Versuchen meist genauer?",
+     "Wie berechnet man eine relative Häufigkeit?"
+    ],
+    "steps": [
+     "Lege fest, wie das Experiment simuliert wird (z. B. Zufallszahlen).",
+     "Führe viele Wiederholungen durch.",
+     "Berechne die relative Häufigkeit.",
+     "Nutze sie als Schätzwert und beurteile die Genauigkeit."
+    ],
+    "answers": [
+     "gegen die Wahrscheinlichkeit",
+     "0,62",
+     "Nein",
+     "Ja",
+     "absolute Häufigkeit geteilt durch Anzahl der Versuche"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Zufallsgrößen und Wahrscheinlichkeitsverteilungen",
+    "theory": "Eine Zufallsgröße X ordnet jedem Ergebnis eine Zahl zu, z. B. die Augensumme oder einen Gewinn. Die Wahrscheinlichkeitsverteilung gibt zu jedem Wert xᵢ die Wahrscheinlichkeit P(X = xᵢ) an; die Summe aller Wahrscheinlichkeiten ist 1. Darstellung als Tabelle oder Histogramm.",
+    "sample": "Zwei Münzen werden geworfen, X = Anzahl Kopf.",
+    "worked": "P(X = 0) = 1/4, P(X = 1) = 2/4 = 1/2, P(X = 2) = 1/4. Summe = 1. Das Histogramm ist symmetrisch um 1.",
+    "exercises": [
+     "Bestimme die Verteilung von X = Augensumme beim Werfen zweier Würfel.",
+     "Zeichne ein Histogramm zur Verteilung aus dem Beispiel.",
+     "Ein Glücksrad: 1/2 nichts, 1/3 2 €, 1/6 5 €. Stelle die Verteilung des Gewinns bei 1 € Einsatz auf.",
+     "Prüfe, ob eine Tabelle mit 0,2; 0,5; 0,4 eine Wahrscheinlichkeitsverteilung sein kann.",
+     "Bestimme P(X ≥ 10) für die Augensumme zweier Würfel."
+    ],
+    "test": [
+     "Wie groß ist die Summe aller Wahrscheinlichkeiten einer Verteilung?",
+     "Wie groß ist P(X = 1) bei zwei Münzen, X = Anzahl Kopf?",
+     "Welche Werte kann X = Anzahl Kopf bei drei Münzwürfen annehmen?",
+     "Wie groß ist P(Augensumme 2) bei zwei Würfeln?",
+     "Was ordnet eine Zufallsgröße jedem Ergebnis zu?"
+    ],
+    "steps": [
+     "Lege fest, welche Zahl X jedem Ergebnis zuordnet.",
+     "Bestimme alle möglichen Werte von X.",
+     "Berechne zu jedem Wert die Wahrscheinlichkeit.",
+     "Prüfe, ob die Summe 1 ergibt."
+    ],
+    "answers": [
+     "1",
+     "1/2",
+     "0, 1, 2, 3",
+     "1/36",
+     "eine Zahl"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Erwartungswert, Varianz und Standardabweichung",
+    "theory": "Der Erwartungswert E(X) = μ = Σ xᵢ · P(X = xᵢ) ist der langfristige Mittelwert. Die Varianz V(X) = Σ (xᵢ − μ)² · P(X = xᵢ) misst die Streuung, die Standardabweichung ist σ = √V(X). Ein Spiel ist fair, wenn der Erwartungswert des Gewinns 0 ist.",
+    "sample": "X nimmt die Werte −1, 2, 5 mit den Wahrscheinlichkeiten 0,5; 0,3; 0,2 an.",
+    "worked": "μ = −0,5 + 0,6 + 1 = 1,1. V = (−2,1)² · 0,5 + 0,9² · 0,3 + 3,9² · 0,2 = 2,205 + 0,243 + 3,042 = 5,49. σ ≈ 2,34.",
+    "exercises": [
+     "Berechne Erwartungswert und Standardabweichung der Augenzahl eines Würfels.",
+     "Ist das Glücksrad aus der vorigen Lektion fair?",
+     "Wie hoch muss der Einsatz sein, damit ein Spiel mit E(Auszahlung) = 1,50 € fair ist?",
+     "Vergleiche zwei Verteilungen mit gleichem μ und verschiedenem σ.",
+     "Bestimme a so, dass X mit Werten 0, a und P = 0,6; 0,4 den Erwartungswert 2 hat."
+    ],
+    "test": [
+     "Wie lautet die Formel für den Erwartungswert?",
+     "Wie groß ist E(X) beim Würfel?",
+     "Wann heißt ein Spiel fair?",
+     "Wie hängen Varianz und Standardabweichung zusammen?",
+     "Was misst die Standardabweichung?"
+    ],
+    "steps": [
+     "Lege eine Tabelle mit xᵢ und P(X = xᵢ) an.",
+     "Berechne μ als Summe der Produkte.",
+     "Berechne die quadrierten Abweichungen mal Wahrscheinlichkeit und addiere.",
+     "Ziehe die Wurzel für σ und deute die Werte."
+    ],
+    "answers": [
+     "E(X) = Σ xᵢ · P(X = xᵢ)",
+     "3,5",
+     "wenn der Erwartungswert des Gewinns 0 ist",
+     "σ = √V(X)",
+     "die Streuung um den Erwartungswert"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Bernoulli-Ketten und Binomialverteilung",
+    "theory": "Ein Bernoulli-Experiment hat nur zwei Ausgänge: Treffer (Wahrscheinlichkeit p) oder Niete. Wird es n-mal unabhängig wiederholt, ist X = Anzahl der Treffer binomialverteilt: P(X = k) = (n über k) · pᵏ · (1 − p)ⁿ⁻ᵏ. Man schreibt X ~ B(n; p).",
+    "sample": "Ein Würfel wird 10-mal geworfen, X = Anzahl der Sechsen. P(X = 2)?",
+    "worked": "n = 10, p = 1/6, k = 2: P(X = 2) = (10 über 2) · (1/6)² · (5/6)⁸ = 45 · 0,0278 · 0,2326 ≈ 0,291.",
+    "exercises": [
+     "Bestimme P(X = 0) und P(X = 1) für das Beispiel.",
+     "Prüfe, ob „5 Karten aus einem Skatblatt ohne Zurücklegen ziehen“ eine Bernoulli-Kette ist.",
+     "Ein Multiple-Choice-Test hat 8 Fragen mit je 4 Antworten. Bei Raten: P(genau 4 richtig)?",
+     "Bestimme die Wahrscheinlichkeit für genau 50 Kopf bei 100 Münzwürfen.",
+     "Zeichne das Histogramm von B(5; 0,3)."
+    ],
+    "test": [
+     "Wie viele Ausgänge hat ein Bernoulli-Experiment?",
+     "Wofür steht n in B(n; p)?",
+     "Wie groß ist P(X = 3) bei B(3; 0,5)?",
+     "Muss die Trefferwahrscheinlichkeit bei jeder Stufe gleich sein?",
+     "Wie groß ist P(X = 0) bei B(2; 0,1)?"
+    ],
+    "steps": [
+     "Prüfe: zwei Ausgänge, gleiches p, unabhängige Wiederholung.",
+     "Bestimme n, p und k.",
+     "Setze in die Bernoulli-Formel ein.",
+     "Berechne und runde sinnvoll."
+    ],
+    "answers": [
+     "zwei",
+     "die Anzahl der Wiederholungen",
+     "0,125",
+     "Ja",
+     "0,81"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Kumulierte Binomialverteilung",
+    "theory": "Oft fragt man nach „höchstens“, „mindestens“ oder „zwischen“: P(X ≤ k) heißt kumulierte Wahrscheinlichkeit F(n; p; k). Es gilt P(X ≥ k) = 1 − P(X ≤ k − 1) und P(a ≤ X ≤ b) = P(X ≤ b) − P(X ≤ a − 1). Werte liefert der Taschenrechner oder eine Tabelle.",
+    "sample": "X ~ B(20; 0,3). Bestimme P(X ≥ 8).",
+    "worked": "P(X ≥ 8) = 1 − P(X ≤ 7). Mit dem Rechner: P(X ≤ 7) ≈ 0,772. Also P(X ≥ 8) ≈ 0,228.",
+    "exercises": [
+     "Bestimme P(X ≤ 4) für X ~ B(10; 0,5).",
+     "Bestimme P(3 ≤ X ≤ 6) für X ~ B(12; 0,4).",
+     "Ein Medikament wirkt bei 70 % der Patienten. Wie wahrscheinlich ist es, dass es bei mindestens 15 von 20 wirkt?",
+     "Übersetze in Formeln: „mehr als 5“, „weniger als 5“, „höchstens 5“.",
+     "Wie oft muss man würfeln, damit P(mindestens eine 6) > 0,9 ist?"
+    ],
+    "test": [
+     "Wie formt man P(X ≥ k) um?",
+     "Wie schreibt man „mehr als 5“?",
+     "Wie berechnet man P(2 ≤ X ≤ 5)?",
+     "Was bedeutet F(n; p; k)?",
+     "Wie schreibt man „weniger als 3“?"
+    ],
+    "steps": [
+     "Übersetze die Aussage in eine Ungleichung für X.",
+     "Forme bei Bedarf auf P(X ≤ k) um.",
+     "Bestimme die Werte mit Rechner oder Tabelle.",
+     "Bilde Differenzen bzw. Gegenwahrscheinlichkeiten."
+    ],
+    "answers": [
+     "P(X ≥ k) = 1 − P(X ≤ k − 1)",
+     "X > 5, also X ≥ 6",
+     "P(X ≤ 5) − P(X ≤ 1)",
+     "P(X ≤ k) bei B(n; p)",
+     "X ≤ 2"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Erwartungswert und Streuung der Binomialverteilung",
+    "theory": "Für X ~ B(n; p) gilt: μ = n · p, σ² = n · p · (1 − p), σ = √(n p (1 − p)). Die meisten Werte liegen nahe μ. Faustregel (Laplace-Bedingung σ > 3): In [μ − σ; μ + σ] liegen etwa 68 %, in [μ − 2σ; μ + 2σ] etwa 95 % der Werte.",
+    "sample": "Ein Würfel wird 600-mal geworfen. Wie viele Sechsen sind zu erwarten?",
+    "worked": "μ = 600 · 1/6 = 100, σ = √(600 · 1/6 · 5/6) ≈ 9,13. Mit etwa 95 % Wahrscheinlichkeit liegen die Sechsen zwischen 82 und 118.",
+    "exercises": [
+     "Bestimme μ und σ für B(50; 0,4).",
+     "In welchem Bereich liegen bei 1 000 Münzwürfen etwa 95 % der Kopf-Anzahlen?",
+     "Ist es auffällig, wenn bei 600 Würfen nur 75 Sechsen fallen?",
+     "Bestimme n so, dass bei p = 0,2 der Erwartungswert 30 ist.",
+     "Für welches p ist die Streuung bei festem n am größten?"
+    ],
+    "test": [
+     "Wie lautet der Erwartungswert von B(n; p)?",
+     "Wie groß ist μ bei B(100; 0,3)?",
+     "Wie lautet die Formel für σ?",
+     "Wie groß ist σ bei B(100; 0,5)?",
+     "Wie viel Prozent liegen etwa in der 2σ-Umgebung?"
+    ],
+    "steps": [
+     "Bestimme die Parameter n und p.",
+     "Berechne den Erwartungswert μ = n · p.",
+     "Berechne σ = √(n · p · (1 − p)).",
+     "Bilde σ-Umgebungen und deute Abweichungen."
+    ],
+    "answers": [
+     "μ = n · p",
+     "30",
+     "σ = √(n · p · (1 − p))",
+     "5",
+     "etwa 95 %"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Problemlösen mit der Binomialverteilung",
+    "theory": "Typische Aufgaben fragen nach einem unbekannten n oder p: „Wie oft muss man mindestens ...?“ führt meist auf 1 − (1 − p)ⁿ ≥ c und wird mit dem Logarithmus gelöst. Bei anderen Fragen probiert man systematisch mit dem Rechner (Tabellenfunktion).",
+    "sample": "Ein Lospreis gewinnt mit p = 0,05. Wie viele Lose muss man kaufen, um mit mindestens 90 % Wahrscheinlichkeit mindestens einen Gewinn zu haben?",
+    "worked": "1 − 0,95ⁿ ≥ 0,9 → 0,95ⁿ ≤ 0,1 → n ≥ ln 0,1 : ln 0,95 ≈ 44,9. Man braucht mindestens 45 Lose.",
+    "exercises": [
+     "Wie oft muss man würfeln, um mit 99 % mindestens eine 6 zu erhalten?",
+     "Wie groß muss p mindestens sein, damit bei 10 Versuchen P(mindestens ein Treffer) ≥ 0,95 ist?",
+     "Eine Airline verkauft 105 Tickets für 100 Plätze; jeder Gast erscheint mit 95 %. P(Überbuchung)?",
+     "Bestimme das kleinste k mit P(X ≤ k) ≥ 0,9 für X ~ B(30; 0,4).",
+     "Erkläre, warum man bei „mindestens einmal“ das Gegenereignis nutzt."
+    ],
+    "test": [
+     "Welches Gegenereignis hat „mindestens ein Treffer“?",
+     "Wie groß ist P(kein Treffer) bei n Versuchen mit p?",
+     "Warum wechselt das Ungleichheitszeichen beim Teilen durch ln 0,95?",
+     "Wie viele Lose braucht man im Beispiel mindestens?",
+     "Mit welchem Werkzeug löst man 0,95ⁿ ≤ 0,1 nach n?"
+    ],
+    "steps": [
+     "Formuliere die Bedingung als Ungleichung.",
+     "Nutze bei „mindestens einmal“ das Gegenereignis.",
+     "Löse mit dem Logarithmus oder durch systematisches Probieren.",
+     "Runde passend (bei n auf die nächste ganze Zahl nach oben)."
+    ],
+    "answers": [
+     "kein Treffer",
+     "(1 − p)ⁿ",
+     "weil ln 0,95 negativ ist",
+     "45",
+     "mit dem Logarithmus"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Histogramme der Binomialverteilung",
+    "theory": "Die Form des Histogramms von B(n; p) hängt von n und p ab: Für p = 0,5 ist es symmetrisch, für p < 0,5 linkssteil (Gipfel links), für p > 0,5 rechtssteil. Mit wachsendem n wird das Histogramm breiter und flacher, der Gipfel liegt bei etwa n · p, und die Form nähert sich einer Glockenkurve.",
+    "sample": "Vergleiche B(10; 0,2) und B(40; 0,2).",
+    "worked": "B(10; 0,2): Gipfel bei 2, schmal und deutlich linkssteil. B(40; 0,2): Gipfel bei 8, breiter (σ ≈ 2,53 statt 1,26), flacher und schon fast symmetrisch.",
+    "exercises": [
+     "Zeichne die Histogramme von B(8; 0,5) und B(8; 0,8).",
+     "Bestimme den wahrscheinlichsten Wert von B(20; 0,3).",
+     "Ordne Histogrammen die Parameter B(10; 0,3), B(10; 0,7), B(30; 0,5) zu.",
+     "Begründe, warum B(n; p) und B(n; 1 − p) spiegelbildlich sind.",
+     "Beschreibe, wie sich das Histogramm von B(n; 0,5) für n = 10, 50, 200 ändert."
+    ],
+    "test": [
+     "Wie sieht das Histogramm für p = 0,5 aus?",
+     "Wo liegt der Gipfel von B(n; p) ungefähr?",
+     "Wird das Histogramm mit wachsendem n schmaler oder breiter?",
+     "Wie sieht das Histogramm für p = 0,1 aus?",
+     "Welcher Wert ist bei B(10; 0,5) am wahrscheinlichsten?"
+    ],
+    "steps": [
+     "Berechne den Erwartungswert n · p als ungefähre Lage des Gipfels.",
+     "Prüfe p gegen 0,5, um die Symmetrie einzuschätzen.",
+     "Berechne σ, um die Breite abzuschätzen.",
+     "Zeichne oder vergleiche die Histogramme."
+    ],
+    "answers": [
+     "symmetrisch",
+     "bei n · p",
+     "breiter",
+     "linkssteil",
+     "5"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Grundidee des Hypothesentests",
+    "theory": "Bei einem Hypothesentest prüft man eine Vermutung (Nullhypothese H₀, z. B. p = 0,5) anhand einer Stichprobe. Man legt vorab einen Ablehnungsbereich fest: Liegt das Stichprobenergebnis darin, wird H₀ verworfen. Das Signifikanzniveau α (z. B. 5 %) ist die höchstens zulässige Wahrscheinlichkeit, H₀ fälschlich abzulehnen.",
+    "sample": "Eine Münze soll auf Fairness geprüft werden: H₀: p = 0,5, 100 Würfe, α = 5 %, zweiseitig.",
+    "worked": "Man sucht einen Bereich, in den die Kopfanzahl unter H₀ mit höchstens je 2,5 % auf jeder Seite fällt. Mit B(100; 0,5): Ablehnung für X ≤ 39 oder X ≥ 61.",
+    "exercises": [
+     "Formuliere H₀ und H₁: Ein Hersteller behauptet, höchstens 5 % seiner Teile seien defekt.",
+     "Erkläre, warum man den Ablehnungsbereich vor dem Versuch festlegt.",
+     "Bestimme, ob 58 Kopf bei 100 Würfen gegen die Fairness spricht (α = 5 %).",
+     "Unterscheide einseitige und zweiseitige Tests an einem Beispiel.",
+     "Diskutiere: Bedeutet „H₀ nicht abgelehnt“, dass H₀ wahr ist?"
+    ],
+    "test": [
+     "Wie heißt die zu prüfende Vermutung?",
+     "Was ist das Signifikanzniveau?",
+     "Wird H₀ bei 65 Kopf im Beispiel abgelehnt?",
+     "Welche Verteilung nutzt man bei Treffer-Anzahlen?",
+     "Bedeutet Nichtablehnung den Beweis von H₀?"
+    ],
+    "steps": [
+     "Formuliere H₀ und die Gegenhypothese H₁.",
+     "Lege Stichprobenumfang n und Signifikanzniveau α fest.",
+     "Bestimme den Ablehnungsbereich mit der Binomialverteilung.",
+     "Vergleiche das Stichprobenergebnis und triff eine Entscheidung."
+    ],
+    "answers": [
+     "Nullhypothese H₀",
+     "die höchstens zulässige Wahrscheinlichkeit, H₀ fälschlich abzulehnen",
+     "Ja",
+     "die Binomialverteilung",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Einseitige Tests",
+    "theory": "Beim linksseitigen Test (H₀: p ≥ p₀) liegt der Ablehnungsbereich bei kleinen Werten {0, ..., k}; man sucht das größte k mit P(X ≤ k) ≤ α. Beim rechtsseitigen Test (H₀: p ≤ p₀) liegt er bei großen Werten {k, ..., n}; man sucht das kleinste k mit P(X ≥ k) ≤ α.",
+    "sample": "Ein Saatgut-Hersteller garantiert eine Keimrate von mindestens 90 %. Test mit 50 Samen, α = 5 %.",
+    "worked": "H₀: p ≥ 0,9 (linksseitig). Mit B(50; 0,9): P(X ≤ 41) ≈ 0,0245, P(X ≤ 42) ≈ 0,058. Ablehnungsbereich {0, ..., 41}: Keimen höchstens 41 Samen, wird die Behauptung verworfen.",
+    "exercises": [
+     "Ein Würfel soll „zu viele Sechsen“ liefern. Rechtsseitiger Test mit n = 60, p₀ = 1/6, α = 5 %.",
+     "Ein neues Medikament soll besser als 60 % wirken. Formuliere H₀ und bestimme den Ablehnungsbereich bei n = 100.",
+     "Bestimme den Ablehnungsbereich im Beispiel für α = 1 %.",
+     "Beurteile 43 gekeimte Samen im Beispiel.",
+     "Erkläre, warum die Wahl der Nullhypothese von der Interessenlage abhängt."
+    ],
+    "test": [
+     "Wo liegt der Ablehnungsbereich beim linksseitigen Test?",
+     "Welche Nullhypothese prüft man im Beispiel?",
+     "Wird H₀ im Beispiel bei 40 gekeimten Samen abgelehnt?",
+     "Wie findet man k beim rechtsseitigen Test?",
+     "Wird der Ablehnungsbereich bei kleinerem α größer oder kleiner?"
+    ],
+    "steps": [
+     "Formuliere H₀ und entscheide, ob links- oder rechtsseitig.",
+     "Lege Stichprobenumfang n und Niveau α fest.",
+     "Suche mit der kumulierten Binomialverteilung das passende k.",
+     "Gib den Ablehnungsbereich an und entscheide."
+    ],
+    "answers": [
+     "bei kleinen Werten",
+     "p ≥ 0,9",
+     "Ja",
+     "kleinstes k mit P(X ≥ k) ≤ α",
+     "kleiner"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Fehler 1. und 2. Art",
+    "theory": "Beim Testen sind zwei Fehlentscheidungen möglich: Fehler 1. Art (α-Fehler): H₀ wird abgelehnt, obwohl sie wahr ist. Fehler 2. Art (β-Fehler): H₀ wird nicht abgelehnt, obwohl sie falsch ist. β hängt vom wahren p ab. Verkleinert man α, wächst bei gleichem n meist β; beide sinken nur mit größerem n.",
+    "sample": "Im Saatgut-Beispiel (Ablehnung für X ≤ 41) sei die wahre Keimrate 80 %.",
+    "worked": "Fehler 2. Art: Die Behauptung wird nicht abgelehnt, also X ≥ 42 bei p = 0,8. β = P(X ≥ 42) mit B(50; 0,8) ≈ 0,31. In etwa 31 % der Fälle wird die schlechtere Ware nicht erkannt.",
+    "exercises": [
+     "Beschreibe im Saatgut-Beispiel die Folgen beider Fehlerarten für Käufer und Hersteller.",
+     "Berechne β im Beispiel für die wahre Keimrate 75 %.",
+     "Wie verändern sich α und β, wenn man den Ablehnungsbereich vergrößert?",
+     "Erkläre, warum man bei medizinischen Tests den Fehler 2. Art besonders beachten muss.",
+     "Wie kann man beide Fehler gleichzeitig verringern?"
+    ],
+    "test": [
+     "Wie heißt der Fehler, H₀ abzulehnen, obwohl sie wahr ist?",
+     "Wie heißt der Fehler, H₀ beizubehalten, obwohl sie falsch ist?",
+     "Wovon hängt die Wahrscheinlichkeit des Fehlers 2. Art ab?",
+     "Wie kann man α und β gleichzeitig verkleinern?",
+     "Wie groß ist β im Beispiel ungefähr?"
+    ],
+    "steps": [
+     "Formuliere, was Fehler 1. und 2. Art im Sachzusammenhang bedeuten.",
+     "α: Wahrscheinlichkeit des Ablehnungsbereichs unter H₀.",
+     "β: Wahrscheinlichkeit des Annahmebereichs unter dem wahren p.",
+     "Deute die Werte und ihre Folgen."
+    ],
+    "answers": [
+     "Fehler 1. Art",
+     "Fehler 2. Art",
+     "vom wahren Wert von p",
+     "durch einen größeren Stichprobenumfang",
+     "0,31"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Zweiseitige Tests",
+    "theory": "Beim zweiseitigen Test (H₀: p = p₀) wird H₀ abgelehnt, wenn das Ergebnis zu klein oder zu groß ist. Das Signifikanzniveau wird auf beide Seiten verteilt: links P(X ≤ k₁) ≤ α/2 und rechts P(X ≥ k₂) ≤ α/2.",
+    "sample": "Ein Würfel soll auf Fairness bezüglich der Sechs geprüft werden: n = 120, H₀: p = 1/6, α = 5 %.",
+    "worked": "μ = 20. Mit B(120; 1/6): P(X ≤ 11) ≈ 0,019 ≤ 0,025, P(X ≤ 12) ≈ 0,035. P(X ≥ 29) ≈ 0,023 ≤ 0,025, P(X ≥ 28) ≈ 0,036. Ablehnungsbereich {0, ..., 11} ∪ {29, ..., 120}.",
+    "exercises": [
+     "Bestimme den Ablehnungsbereich für H₀: p = 0,5 bei n = 50 und α = 5 %.",
+     "Beurteile im Beispiel 27 Sechsen.",
+     "Warum ist ein zweiseitiger Test angebracht, wenn Abweichungen in beide Richtungen interessieren?",
+     "Vergleiche die Ablehnungsbereiche des zweiseitigen und eines rechtsseitigen Tests bei gleichem α.",
+     "Ein Biologe vermutet, dass das Geschlechterverhältnis von 50 % abweicht. Formuliere Hypothesen."
+    ],
+    "test": [
+     "Wie wird α beim zweiseitigen Test aufgeteilt?",
+     "Welche Nullhypothese hat ein zweiseitiger Test?",
+     "Wird H₀ im Beispiel bei 30 Sechsen abgelehnt?",
+     "Wird H₀ im Beispiel bei 15 Sechsen abgelehnt?",
+     "Wie viele Teile hat der Ablehnungsbereich eines zweiseitigen Tests?"
+    ],
+    "steps": [
+     "Formuliere H₀: p = p₀ und H₁: p ≠ p₀.",
+     "Teile α in zwei Hälften.",
+     "Bestimme links das größte k₁ und rechts das kleinste k₂.",
+     "Gib den zweiteiligen Ablehnungsbereich an und entscheide."
+    ],
+    "answers": [
+     "je α/2 auf beide Seiten",
+     "p = p₀",
+     "Ja",
+     "Nein",
+     "zwei"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Entscheidungsregeln im Sachzusammenhang",
+    "theory": "Eine Entscheidungsregel legt vor der Stichprobe fest, bei welchen Ergebnissen gehandelt wird. Welche Hypothese man als H₀ wählt, hängt davon ab, welcher Fehler schwerer wiegt: Der Fehler 1. Art wird mit α kontrolliert. Man formuliert die Regel in Worten und deutet beide Fehler im Kontext.",
+    "sample": "Ein Supermarkt nimmt Eier nur, wenn höchstens 4 % beschädigt sind. Prüfung von 100 Eiern.",
+    "worked": "Aus Sicht des Supermarkts: H₀: p ≤ 0,04 (rechtsseitig, α = 5 %). Mit B(100; 0,04): P(X ≥ 9) ≈ 0,026, P(X ≥ 8) ≈ 0,053. Regel: Sind 9 oder mehr Eier beschädigt, wird die Lieferung abgelehnt.",
+    "exercises": [
+     "Formuliere die Entscheidungsregel aus Sicht des Lieferanten.",
+     "Beschreibe Fehler 1. und 2. Art im Eier-Beispiel.",
+     "Ein Politiker vermutet mindestens 40 % Zustimmung. Entwirf einen Test mit 200 Befragten.",
+     "Diskutiere, wie die Wahl von α die Entscheidung beeinflusst.",
+     "Erstelle eine Entscheidungsregel für eine Qualitätskontrolle deiner Wahl."
+    ],
+    "test": [
+     "Wann wird die Regel festgelegt?",
+     "Welcher Fehler wird mit α kontrolliert?",
+     "Ab wie vielen beschädigten Eiern wird im Beispiel abgelehnt?",
+     "Wovon hängt die Wahl von H₀ ab?",
+     "Ist der Test im Beispiel links- oder rechtsseitig?"
+    ],
+    "steps": [
+     "Kläre die Interessenlage und den schwerwiegenderen Fehler.",
+     "Wähle H₀ und die Testart.",
+     "Bestimme den Ablehnungsbereich zum Niveau α.",
+     "Formuliere die Regel in Worten und deute die Fehler."
+    ],
+    "answers": [
+     "vor der Stichprobe",
+     "der Fehler 1. Art",
+     "ab 9",
+     "davon, welcher Fehler schwerer wiegt",
+     "rechtsseitig"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Funktionenscharen und Parameter",
+    "theory": "Eine Funktionenschar fₐ enthält neben x einen Parameter a: z. B. fₐ(x) = x² − ax. Für jeden Wert von a erhält man eine Funktion der Schar. Man untersucht, wie sich der Graph mit a verändert, und rechnet mit a wie mit einer Zahl. Beim Ableiten nach x bleibt a konstant.",
+    "sample": "Untersuche fₐ(x) = x² − ax (a > 0) auf Nullstellen und Scheitel.",
+    "worked": "Nullstellen: x(x − a) = 0 → x = 0 und x = a. Scheitel bei x = a/2 mit fₐ(a/2) = −a²/4. Mit wachsendem a liegt der Scheitel weiter rechts und tiefer.",
+    "exercises": [
+     "Zeichne fₐ(x) = x² − ax für a = 1, 2, 3.",
+     "Bestimme die Nullstellen von fₐ(x) = ax² − 4 (a > 0).",
+     "Bestimme die Extrempunkte von fₐ(x) = x³ − 3a²x (a > 0).",
+     "Für welches a geht der Graph von fₐ(x) = x² + ax + 1 durch (2 | 3)?",
+     "Für welche a hat fₐ(x) = x² + ax + 4 keine Nullstelle?"
+    ],
+    "test": [
+     "Was bleibt beim Ableiten nach x konstant?",
+     "Wo liegen die Nullstellen von fₐ(x) = x(x − a)?",
+     "Wo liegt der Scheitel von fₐ(x) = x² − ax (x-Wert)?",
+     "Was ist fₐ′(x) für fₐ(x) = ax³?",
+     "Welches a passt, wenn fₐ(x) = ax² durch (1 | 5) geht?"
+    ],
+    "steps": [
+     "Behandle den Parameter a wie eine feste Zahl.",
+     "Führe die Rechnung (Nullstellen, Ableitungen) wie gewohnt durch.",
+     "Gib Ergebnisse in Abhängigkeit von a an.",
+     "Prüfe mit konkreten Werten für a."
+    ],
+    "answers": [
+     "der Parameter a",
+     "x = 0 und x = a",
+     "x = a/2",
+     "3ax²",
+     "a = 5"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Ortskurven",
+    "theory": "Die Ortskurve beschreibt, auf welcher Kurve ein besonderer Punkt (z. B. Extrempunkt) einer Funktionenschar liegt, wenn a variiert. Vorgehen: Koordinaten x(a) und y(a) bestimmen, x = x(a) nach a auflösen und in y einsetzen.",
+    "sample": "Die Tiefpunkte von fₐ(x) = x² − ax liegen bei T(a/2 | −a²/4). Bestimme die Ortskurve.",
+    "worked": "x = a/2 → a = 2x. Einsetzen: y = −(2x)²/4 = −x². Alle Tiefpunkte liegen auf der Parabel y = −x².",
+    "exercises": [
+     "Bestimme die Ortskurve der Hochpunkte von fₐ(x) = −x² + 2ax.",
+     "Bestimme die Ortskurve der Extrempunkte von fₐ(x) = x³ − 3ax (a > 0).",
+     "Bestimme die Ortskurve der Wendepunkte von fₐ(x) = x³ − ax².",
+     "Zeichne mehrere Graphen einer Schar und die Ortskurve ihrer Scheitel.",
+     "Prüfe, ob alle Punkte der Ortskurve tatsächlich vorkommen."
+    ],
+    "test": [
+     "Was beschreibt eine Ortskurve?",
+     "Wie lautet a aus x = a/2?",
+     "Auf welcher Kurve liegen die Tiefpunkte von fₐ(x) = x² − ax?",
+     "Was setzt man in y(a) ein?",
+     "Wie lautet die Ortskurve von Punkten (a | 2a)?"
+    ],
+    "steps": [
+     "Bestimme die Koordinaten des besonderen Punktes in Abhängigkeit von a.",
+     "Löse die x-Koordinate nach a auf.",
+     "Setze a in die y-Koordinate ein.",
+     "Gib die Ortskurve als Funktion von x an."
+    ],
+    "answers": [
+     "die Kurve, auf der die besonderen Punkte der Schar liegen",
+     "a = 2x",
+     "y = −x²",
+     "den Ausdruck für a in Abhängigkeit von x",
+     "y = 2x"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Gemeinsame Punkte und Parameterbestimmung",
+    "theory": "Gemeinsame Punkte aller Graphen einer Schar findet man, indem man fₐ(x) = f_b(x) für a ≠ b setzt; die Lösungen dürfen nicht von a abhängen. In Anwendungsaufgaben bestimmt man den Parameter aus einer Bedingung, z. B. maximale Fläche oder ein Tangentenverhalten.",
+    "sample": "Bestimme die gemeinsamen Punkte der Schar fₐ(x) = ax² − ax + 2.",
+    "worked": "fₐ(x) = a(x² − x) + 2. Für x² − x = 0, also x = 0 oder x = 1, ist der Wert unabhängig von a: Alle Graphen gehen durch (0 | 2) und (1 | 2).",
+    "exercises": [
+     "Bestimme die gemeinsamen Punkte von fₐ(x) = x³ − ax.",
+     "Für welches a schließt fₐ(x) = −x² + a mit der x-Achse die Fläche 36 ein?",
+     "Für welches a berührt die Gerade y = 2x den Graphen von fₐ(x) = x² + a?",
+     "Für welches a hat fₐ(x) = x³ − ax² bei x = 2 einen Wendepunkt?",
+     "Ein Tunnelprofil wird durch fₐ(x) = −a x² + 5 beschrieben. Bestimme a für eine Breite von 8 m am Boden."
+    ],
+    "test": [
+     "Durch welchen Punkt gehen alle Graphen von fₐ(x) = ax²?",
+     "Wie findet man gemeinsame Punkte einer Schar?",
+     "Durch welche Punkte gehen alle Graphen im Beispiel?",
+     "Für welches a geht fₐ(x) = x² + a durch (0 | 3)?",
+     "Hängen gemeinsame Punkte vom Parameter ab?"
+    ],
+    "steps": [
+     "Fasse den Funktionsterm nach dem Parameter zusammen.",
+     "Setze den Faktor vor a gleich null.",
+     "Bestimme die zugehörigen Punkte.",
+     "Für Parameterbestimmung: Bedingung als Gleichung in a aufstellen und lösen."
+    ],
+    "answers": [
+     "(0 | 0)",
+     "Man setzt fₐ(x) = f_b(x) für a ≠ b.",
+     "(0 | 2) und (1 | 2)",
+     "a = 3",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Exponentielle Funktionenscharen in Anwendungen",
+    "theory": "Scharen wie f_k(t) = a · e^(−kt) oder f_k(t) = t · e^(−kt) modellieren z. B. Abbauprozesse oder Wirkstoffkonzentrationen. Der Parameter k steuert die Geschwindigkeit. Man untersucht, wie Maximum, Zeitpunkt des Maximums oder Halbwertszeit von k abhängen.",
+    "sample": "Die Konzentration eines Wirkstoffs ist c_k(t) = 10t · e^(−kt) (k > 0). Wann ist sie maximal?",
+    "worked": "c_k′(t) = 10e^(−kt)(1 − kt) = 0 → t = 1/k. Maximum c_k(1/k) = 10/(k · e). Je größer k, desto früher und niedriger ist das Maximum.",
+    "exercises": [
+     "Bestimme die Halbwertszeit von f_k(t) = 50 · e^(−kt) in Abhängigkeit von k.",
+     "Bestimme k im Beispiel so, dass das Maximum nach 2 h erreicht wird.",
+     "Bestimme die Ortskurve der Hochpunkte von c_k.",
+     "Für welches k ist das Maximum im Beispiel genau 5 mg/l?",
+     "Vergleiche c_1 und c_2 grafisch und deute die Unterschiede."
+    ],
+    "test": [
+     "Wann ist c_k im Beispiel maximal?",
+     "Wie groß ist das Maximum für k = 1?",
+     "Wird das Maximum mit wachsendem k früher oder später erreicht?",
+     "Wie lautet die Halbwertszeit von a · e^(−kt)?",
+     "Was steuert der Parameter k bei e^(−kt)?"
+    ],
+    "steps": [
+     "Leite nach t ab und behandle k als Konstante.",
+     "Bestimme die Nullstelle der Ableitung in Abhängigkeit von k.",
+     "Berechne den zugehörigen Funktionswert.",
+     "Deute die Abhängigkeit von k im Sachzusammenhang."
+    ],
+    "answers": [
+     "bei t = 1/k",
+     "10/e",
+     "früher",
+     "ln 2 / k",
+     "die Geschwindigkeit des Abbaus"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Extrem- und Wendepunkte ganzrationaler Scharen",
+    "theory": "Bei ganzrationalen Scharen wie fₐ(x) = x³ − 3ax² bestimmt man Extrem- und Wendepunkte in Abhängigkeit von a. Fallunterscheidungen sind nötig, wenn die Existenz vom Vorzeichen von a abhängt (z. B. bei Wurzeln aus a).",
+    "sample": "Untersuche fₐ(x) = x³ − 3ax² (a > 0).",
+    "worked": "fₐ′(x) = 3x² − 6ax = 3x(x − 2a) → Extremstellen 0 und 2a. fₐ″(x) = 6x − 6a: fₐ″(0) < 0 Hochpunkt H(0 | 0), fₐ″(2a) > 0 Tiefpunkt T(2a | −4a³). Wendepunkt bei x = a: W(a | −2a³).",
+    "exercises": [
+     "Untersuche fₐ(x) = x³ − ax auf Extrempunkte und unterscheide die Fälle a > 0, a = 0, a < 0.",
+     "Bestimme die Wendepunkte von fₐ(x) = x⁴ − 6ax² (a > 0).",
+     "Für welches a liegt der Tiefpunkt im Beispiel bei y = −32?",
+     "Zeige, dass der Wendepunkt im Beispiel immer in der Mitte der Extremstellen liegt.",
+     "Bestimme die Ortskurve der Wendepunkte im Beispiel."
+    ],
+    "test": [
+     "Wo liegt der Wendepunkt im Beispiel (x-Wert)?",
+     "Wo liegen die Extremstellen im Beispiel?",
+     "Hat f₀(x) = x³ ein Extremum?",
+     "Wie lautet der y-Wert des Tiefpunkts im Beispiel?",
+     "Warum braucht man manchmal Fallunterscheidungen?"
+    ],
+    "steps": [
+     "Leite nach x ab, a bleibt konstant.",
+     "Löse fₐ′(x) = 0 in Abhängigkeit von a.",
+     "Entscheide mit fₐ″, gegebenenfalls nach Fällen für a.",
+     "Berechne die Punkte und prüfe mit einem Beispielwert."
+    ],
+    "answers": [
+     "x = a",
+     "x = 0 und x = 2a",
+     "Nein",
+     "−4a³",
+     "weil die Existenz von Lösungen vom Vorzeichen von a abhängen kann"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Flächen und Integrale bei Funktionenscharen",
+    "theory": "Auch Integrale können vom Parameter abhängen. Man berechnet sie wie gewohnt und erhält einen Term in a. Daraus kann man a so bestimmen, dass eine Fläche einen vorgegebenen Wert hat oder minimal bzw. maximal wird.",
+    "sample": "fₐ(x) = −x² + a² (a > 0) schließt mit der x-Achse eine Fläche ein. Für welches a beträgt sie 36?",
+    "worked": "Nullstellen ±a. A(a) = ∫₋ₐᵃ (−x² + a²) dx = [−x³/3 + a²x]₋ₐᵃ = 2(−a³/3 + a³) = 4a³/3. 4a³/3 = 36 → a³ = 27 → a = 3.",
+    "exercises": [
+     "Bestimme die Fläche zwischen fₐ(x) = ax − x² und der x-Achse in Abhängigkeit von a > 0.",
+     "Für welches a beträgt die Fläche aus der vorigen Aufgabe 4,5?",
+     "Bestimme ∫₀¹ (x² + a) dx und setze es gleich 1.",
+     "Für welches a ist ∫₀² (x − a)² dx minimal?",
+     "Untersuche, wie die Fläche im Beispiel wächst, wenn a verdoppelt wird."
+    ],
+    "test": [
+     "Hängt das Ergebnis eines Integrals über fₐ meist von a ab?",
+     "Welche Fläche schließt f₃ im Beispiel ein?",
+     "Um welchen Faktor wächst A(a) = 4a³/3, wenn a verdoppelt wird?",
+     "Welche Grenzen nutzt man im Beispiel?",
+     "Wie bestimmt man a für eine vorgegebene Fläche?"
+    ],
+    "steps": [
+     "Bestimme die Grenzen, oft Nullstellen in Abhängigkeit von a.",
+     "Integriere und behandle a als Konstante.",
+     "Stelle eine Gleichung für die gewünschte Bedingung auf.",
+     "Löse nach a und prüfe die Bedingung a > 0."
+    ],
+    "answers": [
+     "Ja",
+     "36",
+     "um den Faktor 8",
+     "−a und a",
+     "Man setzt den Flächenterm gleich dem Wert und löst nach a."
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Mathematisch argumentieren: Begründen und Widerlegen",
+    "theory": "Allgemeine Aussagen beweist man durch eine Begründung, die für alle Fälle gilt (direkter Beweis, Widerspruchsbeweis). Zum Widerlegen genügt ein einziges Gegenbeispiel. In der Analysis argumentiert man oft mit Ableitungen, Symmetrie oder dem Verhalten im Unendlichen.",
+    "sample": "Behauptung: Jede ganzrationale Funktion 3. Grades hat mindestens eine Nullstelle.",
+    "worked": "Für x → ∞ und x → −∞ haben die Funktionswerte verschiedene Vorzeichen, weil der Grad ungerade ist. Da der Graph keine Sprünge hat, muss er die x-Achse mindestens einmal schneiden. Die Aussage ist wahr.",
+    "exercises": [
+     "Widerlege: Jede ganzrationale Funktion 4. Grades hat eine Nullstelle.",
+     "Begründe: Ist f′(x) > 0 für alle x, hat f höchstens eine Nullstelle.",
+     "Prüfe: Hat jede Funktion mit f′(x₀) = 0 bei x₀ ein Extremum?",
+     "Beweise: Die Summe zweier punktsymmetrischer Funktionen ist punktsymmetrisch.",
+     "Beurteile die Argumentation eines Mitschülers, der aus drei Beispielen eine allgemeine Regel ableitet."
+    ],
+    "test": [
+     "Was genügt zum Widerlegen einer Allaussage?",
+     "Ist f(x) = x³ ein Gegenbeispiel zu „f′(x₀) = 0 bedeutet Extremum“?",
+     "Hat jedes Polynom 3. Grades eine Nullstelle?",
+     "Beweisen drei Beispiele eine allgemeine Aussage?",
+     "Hat f(x) = x² + 1 eine Nullstelle?"
+    ],
+    "steps": [
+     "Formuliere die Behauptung genau.",
+     "Suche zuerst nach möglichen Gegenbeispielen.",
+     "Findest du keines, entwickle eine allgemeine Begründung.",
+     "Schreibe die Argumentation vollständig und lückenlos auf."
+    ],
+    "answers": [
+     "ein Gegenbeispiel",
+     "Ja",
+     "Ja",
+     "Nein",
+     "Nein"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S4",
+ "version": "6c7e293e6e31c754f05cd65cb7ed6afd8d18d4524d2a639e2c6bc275f7bd5141",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per il biennio della scuola secondaria di secondo grado (D.M. 211/2010): storia, competenze temporali e spaziali, identità e cittadinanza",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe quarta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Risorgimento",
+   "keys": [
+    "eu-year-it-medium-s4-l01",
+    "eu-year-it-medium-s4-l02",
+    "eu-year-it-medium-s4-l03",
+    "eu-year-it-medium-s4-l04",
+    "eu-year-it-medium-s4-l05",
+    "eu-year-it-medium-s4-l06",
+    "eu-year-it-medium-s4-l07",
+    "eu-year-it-medium-s4-l08"
+   ]
+  },
+  {
+   "title": "L’unità d’Italia",
+   "keys": [
+    "eu-year-it-medium-s4-l09",
+    "eu-year-it-medium-s4-l10",
+    "eu-year-it-medium-s4-l11",
+    "eu-year-it-medium-s4-l12",
+    "eu-year-it-medium-s4-l13",
+    "eu-year-it-medium-s4-l14",
+    "eu-year-it-medium-s4-l15",
+    "eu-year-it-medium-s4-l16"
+   ]
+  },
+  {
+   "title": "Il mondo contemporaneo",
+   "keys": [
+    "eu-year-it-medium-s4-l17",
+    "eu-year-it-medium-s4-l18",
+    "eu-year-it-medium-s4-l19",
+    "eu-year-it-medium-s4-l20",
+    "eu-year-it-medium-s4-l21",
+    "eu-year-it-medium-s4-l22",
+    "eu-year-it-medium-s4-l23",
+    "eu-year-it-medium-s4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s4-l01": {
+   "it": {
+    "title": "Le idee del Risorgimento",
+    "theory": "Si studia il Risorgimento, le idee di unità, libertà e indipendenza che animarono l’Italia.",
+    "sample": "Il Risorgimento fu un movimento che perseguì l’unità, la libertà e l’indipendenza d’Italia.",
+    "worked": "Il Risorgimento fu un movimento che perseguì l’unità, la libertà e l’indipendenza d’Italia. Si studia le idee e le prospettive.",
+    "exercises": [
+     "Il Risorgimento perseguì?",
+     "Le idee erano?",
+     "L’unità era?",
+     "La libertà era?",
+     "L’indipendenza era?"
+    ],
+    "test": [
+     "Quale fu il fine del Risorgimento?",
+     "Quale erano le idee?",
+     "Quale era il valore dell’unità?",
+     "Quale era il valore della libertà?",
+     "Quale era l’obiettivo dell’indipendenza?"
+    ],
+    "steps": [
+     "Ricordiamo il Risorgimento.",
+     "Poi: Studiamo le idee.",
+     "Verifichiamo gli obiettivi."
+    ],
+    "answers": [
+     "l’unità",
+     "di rinnovamento",
+     "un obiettivo",
+     "un valore",
+     "un obiettivo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l02": {
+   "it": {
+    "title": "La protesta e l’idea d’Italia",
+    "theory": "Si studia la protesta e l’idea d’Italia, le manifestazioni e il sentimento nazionale.",
+    "sample": "La protesta dei patrioti esprimeva il sentimento nazionale e l’idea d’Italia.",
+    "worked": "La protesta dei patrioti esprimeva il sentimento nazionale e l’idea d’Italia. Si studia la protesta e il sentimento.",
+    "exercises": [
+     "La protesta esprimeva?",
+     "I patrioti manifestavano?",
+     "Il sentimento nazionale?",
+     "L’idea d’Italia?",
+     "Le manifestazioni erano?"
+    ],
+    "test": [
+     "Quale contenuto esprimeva la protesta?",
+     "Quale erano le manifestazioni?",
+     "Quale era il sentimento nazionale?",
+     "Quale era l’idea d’Italia?",
+     "Quale erano le manifestazioni dei patrioti?"
+    ],
+    "steps": [
+     "Ricordiamo la protesta.",
+     "Studiamo il sentimento.",
+     "Verifichiamo l’idea."
+    ],
+    "answers": [
+     "il sentimento",
+     "per la libertà",
+     "nazionale",
+     "unitaria",
+     "popolari"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l03": {
+   "it": {
+    "title": "I patrioti",
+    "theory": "Si studia i patrioti, le figure e il loro impegno per l’Italia.",
+    "sample": "I patrioti si impegnarono con azione e idea per portare l’Italia verso l’unità.",
+    "worked": "I patrioti si impegnarono con azione e idea per portare l’Italia verso l’unità. Si studia le figure e l’impegno.",
+    "exercises": [
+     "I patrioti si impegnarono?",
+     "L’impegno era?",
+     "Le figure erano?",
+     "L’azione era?",
+     "L’idea era?"
+    ],
+    "test": [
+     "In cosa si impegnarono i patrioti?",
+     "Quale era l’impegno dei patrioti?",
+     "Quali erano le figure patriottiche?",
+     "Quale era la loro azione?",
+     "Quale era il loro ideale?"
+    ],
+    "steps": [
+     "Ricordiamo i patrioti.",
+     "Poi: Studiamo l’impegno.",
+     "Verifichiamo le figure."
+    ],
+    "answers": [
+     "con azione",
+     "politico",
+     "molti",
+     "diverse",
+     "unitaria"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l04": {
+   "it": {
+    "title": "I moti e le rivolte",
+    "theory": "Si studia i moti e le rivolte, le sollevazioni e le loro conseguenze.",
+    "sample": "I moti e le rivolte esprimevano il malcontento e furono seguiti da conseguenze.",
+    "worked": "I moti e le rivolte esprimevano il malcontento e furono seguiti da conseguenze. Si studia le sollevazioni e i loro esiti.",
+    "exercises": [
+     "I moti esprimevano?",
+     "Le rivolte erano?",
+     "Il malcontento era?",
+     "Le conseguenze furono?",
+     "I moti furono?"
+    ],
+    "test": [
+     "Quale contenuto esprimevano i moti?",
+     "Quale erano le rivolte?",
+     "Quale era il malcontento?",
+     "Quale fu il risultato delle conseguenze?",
+     "Quale furono i moti?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo i moti.",
+     "Studiamo le rivolte.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "malcontento",
+     "popolari",
+     "grave",
+     "notevoli",
+     "numerosi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l05": {
+   "it": {
+    "title": "Il ruolo della Chiesa",
+    "theory": "Si studia il ruolo della Chiesa, il suo atteggiamento e le sue posizioni nel Risorgimento.",
+    "sample": "La Chiesa svolse un ruolo controverso, contraria a molti cambiamenti e attenta alla sua posizione.",
+    "worked": "La Chiesa svolse un ruolo controverso, contraria a molti cambiamenti e attenta alla sua posizione. Si studia l’atteggiamento e le posizioni.",
+    "exercises": [
+     "La Chiesa svolse?",
+     "L’atteggiamento era?",
+     "Le posizioni erano?",
+     "La Chiesa era?",
+     "Il ruolo era?"
+    ],
+    "test": [
+     "Quale ruolo svolse la Chiesa?",
+     "Quale era l’atteggiamento?",
+     "Quale erano le posizioni?",
+     "Quale era la Chiesa?",
+     "Quale era il ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Studiamo l’atteggiamento.",
+     "Verifichiamo le posizioni."
+    ],
+    "answers": [
+     "controverso",
+     "contrario",
+     "difensive",
+     "attenta",
+     "particolare"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l06": {
+   "it": {
+    "title": "I poteri e l’Italia",
+    "theory": "Si studia i poteri e l’Italia, le potenze europee e il loro ruolo nel processo.",
+    "sample": "Le potenze europee influenzarono il processo italiano con interessi e interventi diversi.",
+    "worked": "Le potenze europee influenzarono il processo italiano con interessi e interventi diversi. Si studia i poteri e i loro interventi.",
+    "exercises": [
+     "Le potenze influenzavano?",
+     "I poteri erano?",
+     "I interessi erano?",
+     "Gli interventi erano?",
+     "Il processo era?"
+    ],
+    "test": [
+     "Quale effetto avevano le potenze?",
+     "Quale erano i poteri?",
+     "Quale erano gli interessi?",
+     "Quale erano gli interventi?",
+     "Quale era il processo?"
+    ],
+    "steps": [
+     "Ricordiamo i poteri.",
+     "Poi: Studiamo i poteri.",
+     "Verifichiamo gli interventi."
+    ],
+    "answers": [
+     "il processo",
+     "europee",
+     "diversi",
+     "vari",
+     "complesso"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l07": {
+   "it": {
+    "title": "La via all’unità",
+    "theory": "Si studia la via all’unità, i percorsi e le strategie per raggiungere l’unità.",
+    "sample": "La via all’unità passò attraverso strategie diverse di annessione e di guerra.",
+    "worked": "La via all’unità passò attraverso strategie diverse di annessione e di guerra. Si studia i percorsi e le strategie.",
+    "exercises": [
+     "La via passò?",
+     "Le strategie erano?",
+     "Le annession erano?",
+     "Le guerre furono efficaci?",
+     "I percorsi erano?"
+    ],
+    "test": [
+     "Quale fu la via all’unità?",
+     "Quale erano le strategie?",
+     "Quale erano le annession?",
+     "Quale furono le guerre?",
+     "Quale erano i percorsi?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la via.",
+     "Studiamo le strategie.",
+     "Verifichiamo i percorsi."
+    ],
+    "answers": [
+     "attraverso strategie",
+     "diverse",
+     "progressive",
+     "efficaci",
+     "differenti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l08": {
+   "it": {
+    "title": "Il Successo dell’idea",
+    "theory": "Si studia il successo dell’idea, la vittoria e l’affermazione dell’unità.",
+    "sample": "Il successo dell’idea d’Italia si manifestò con la vittoria e l’affermazione dell’unità.",
+    "worked": "Il successo dell’idea d’Italia si manifestò con la vittoria e l’affermazione dell’unità. Si studia il successo e l’affermazione.",
+    "exercises": [
+     "Il successo si manifestò?",
+     "La vittoria fu?",
+     "L’affermazione fu concreta?",
+     "L’idea fu?",
+     "La unità fu?"
+    ],
+    "test": [
+     "Quale fu il successo dell’idea?",
+     "Quale fu la vittoria?",
+     "Quale fu il risultato dell’affermazione?",
+     "Quale fu il destino dell’idea?",
+     "Quale fu il valore dell’unità?"
+    ],
+    "steps": [
+     "Ricordiamo il successo.",
+     "Studiamo la vittoria.",
+     "Verifichiamo l’affermazione."
+    ],
+    "answers": [
+     "con vittoria",
+     "efficace",
+     "concreta",
+     "conquistata",
+     "fondamentale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l09": {
+   "it": {
+    "title": "La proclamazione del Regno",
+    "theory": "Si studia la proclamazione del Regno d’Italia, il proclama e la nascita dello Stato.",
+    "sample": "La proclamazione del Regno d’Italia segnò la nascita dello Stato unitario.",
+    "worked": "La proclamazione del Regno d’Italia segnò la nascita dello Stato unitario. Si studia il proclama e la nascita.",
+    "exercises": [
+     "La proclamazione segnò?",
+     "Il Regno fu?",
+     "Il proclama era?",
+     "La nascita fu?",
+     "Lo Stato era?"
+    ],
+    "test": [
+     "Quale effetto ebbe la proclamazione?",
+     "Quale fu il Regno?",
+     "Quale era il proclama?",
+     "Quale fu la nascita?",
+     "Quale era lo Stato?"
+    ],
+    "steps": [
+     "Ricordiamo la proclamazione.",
+     "Studiamo il proclama.",
+     "Verifichiamo la nascita."
+    ],
+    "answers": [
+     "la nascita",
+     "unitario",
+     "ufficiale",
+     "conclusa",
+     "unitario"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l10": {
+   "it": {
+    "title": "I problemi dell’unità",
+    "theory": "Si studia i problemi dell’unità, le difficoltà e i disagi dello Stato nuovo.",
+    "sample": "Lo Stato unitario dovette affrontare problemi e difficoltà di adattamento e gestione.",
+    "worked": "Lo Stato unitario dovette affrontare problemi e difficoltà di adattamento e gestione. Si studia i problemi e le difficoltà.",
+    "exercises": [
+     "Lo Stato dovette?",
+     "I problemi erano?",
+     "Le difficoltà erano?",
+     "L’adattamento era difficile?",
+     "La gestione era?"
+    ],
+    "test": [
+     "Quale dovette affrontare lo Stato unitario?",
+     "Quale erano i problemi?",
+     "Quale erano le difficoltà?",
+     "Quale era la fase dell’adattamento?",
+     "Quale era la gestione?"
+    ],
+    "steps": [
+     "Ricordiamo i problemi.",
+     "Studiamo le difficoltà.",
+     "Verifichiamo la gestione."
+    ],
+    "answers": [
+     "affrontare",
+     "di adattamento",
+     "gravi",
+     "difficile",
+     "difficile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l11": {
+   "it": {
+    "title": "Territori e confini",
+    "theory": "Si studia i territori e i confini, le terre ancora non incluse e i nuovi confini.",
+    "sample": "Dopo l’unità restavano territori non inclusi e confini da definire con le potenze.",
+    "worked": "Dopo l’unità restavano territori non inclusi e confini da definire con le potenze. Si studia i territori e i confini.",
+    "exercises": [
+     "Dopo l’unità restavano?",
+     "I territori erano residui?",
+     "I confini erano?",
+     "Le potenze coinvolte?",
+     "La definizione fu?"
+    ],
+    "test": [
+     "Quale era la situazione dei territori?",
+     "Quale erano i territori residui?",
+     "Quale era la questione dei confini?",
+     "Quale erano le potenze coinvolte?",
+     "Quale fu la definizione?"
+    ],
+    "steps": [
+     "Ricordiamo i territori.",
+     "Poi: Studiamo i confini.",
+     "Verifichiamo la definizione."
+    ],
+    "answers": [
+     "territori",
+     "non inclusi",
+     "da definire",
+     "coinvolte",
+     "difficile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l12": {
+   "it": {
+    "title": "Istituzioni e Stato",
+    "theory": "Si studia le istituzioni e lo Stato, l’organizzazione e il governo dello Stato unitario.",
+    "sample": "Le istituzioni dello Stato unitario si organizzò su modelli e con poteri definiti.",
+    "worked": "Le istituzioni dello Stato unitario si organizzò su modelli e con poteri definiti. Si studia l’organizzazione e il governo.",
+    "exercises": [
+     "Le istituzioni si?",
+     "L’organizzazione era definita?",
+     "I modelli erano?",
+     "I poteri erano definiti?",
+     "Il governo era centrale?"
+    ],
+    "test": [
+     "Quale era l’evoluzione delle istituzioni?",
+     "Quale era la struttura delle istituzioni?",
+     "Quali erano i modelli?",
+     "Quali erano i poteri dello Stato?",
+     "Quale era il tipo di governo?"
+    ],
+    "steps": [
+     "Ricordiamo le istituzioni.",
+     "Studiamo l’organizzazione.",
+     "Verifichiamo il governo."
+    ],
+    "answers": [
+     "si organizzò",
+     "organizzata",
+     "di riferimento",
+     "definiti",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l13": {
+   "it": {
+    "title": "Società e trasformazioni",
+    "theory": "Si studia la società e le trasformazioni, i cambiamenti sociali e le nuove condizioni.",
+    "sample": "La società italiana subì trasformazioni con cambiamenti demografici e sociali.",
+    "worked": "La società italiana subì trasformazioni con cambiamenti demografici e sociali. Si studia la società e i cambiamenti.",
+    "exercises": [
+     "La società subì?",
+     "Le trasformazioni erano?",
+     "I cambiamenti erano?",
+     "La demografia in aumento?",
+     "I fattori sociali erano?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione della società?",
+     "Quale erano le trasformazioni?",
+     "Quali erano i cambiamenti?",
+     "Quale era la dinamica demografica?",
+     "Quali erano i fattori sociali?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo le trasformazioni.",
+     "Verifichiamo i cambiamenti."
+    ],
+    "answers": [
+     "trasformazioni",
+     "profonde",
+     "numerosi",
+     "in aumento",
+     "vari"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l14": {
+   "it": {
+    "title": "Economia e sviluppo",
+    "theory": "Si studia l’economia e lo sviluppo, le attività e l’avvio dell’industrializzazione.",
+    "sample": "L’economia italiana si mosse tra agricoltura e l’avvio dello sviluppo industriale.",
+    "worked": "L’economia italiana si mosse tra agricoltura e l’avvio dello sviluppo industriale. Si studia l’economia e lo sviluppo.",
+    "exercises": [
+     "L’economia si mosse?",
+     "L’agricoltura era?",
+     "Lo sviluppo era?",
+     "L’industrializzazione?",
+     "Le attività erano?"
+    ],
+    "test": [
+     "Quale era la dinamica dell’economia?",
+     "Quale era l’agricoltura?",
+     "Quale era lo sviluppo?",
+     "Quale era l’industrializzazione?",
+     "Quale erano le attività?"
+    ],
+    "steps": [
+     "Ricordiamo l’economia.",
+     "Studiamo lo sviluppo.",
+     "Verifichiamo l’industria."
+    ],
+    "answers": [
+     "tra agricoltura",
+     "fondamentale",
+     "di avvio",
+     "presente",
+     "varie"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l15": {
+   "it": {
+    "title": "Cultura e identità",
+    "theory": "Si studia la cultura e l’identità, l’affermazione dell’identità nazionale e culturale.",
+    "sample": "La La cultura contribuì all’affermazione dell’identità nazionale e culturale del nuovo Stato.",
+    "worked": "La La cultura contribuì all’affermazione dell’identità nazionale e culturale del nuovo Stato. Si studia la cultura e l’identità.",
+    "exercises": [
+     "La cultura contribuì?",
+     "L’identità era?",
+     "Il nazionale?",
+     "Il culturale?",
+     "L’affermazione fu importante?"
+    ],
+    "test": [
+     "Quale ruolo ebbe la cultura?",
+     "Quale era l’identità?",
+     "Quale era il senso nazionale?",
+     "Quale era il valore culturale?",
+     "Quale fu l’esito dell’affermazione?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo l’identità.",
+     "Verifichiamo l’affermazione."
+    ],
+    "answers": [
+     "all’affermazione",
+     "nazionale",
+     "nazionale",
+     "culturale",
+     "concreta"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l16": {
+   "it": {
+    "title": "Il consenso e la partecipazione",
+    "theory": "Si studia il consenso e la partecipazione, l’adesione e il coinvolgimento dei cittadini.",
+    "sample": "Il consenso e la partecipazione dei cittadini caratterizzarono la vita dello Stato unitario.",
+    "worked": "Il consenso e la partecipazione dei cittadini caratterizzarono la vita dello Stato unitario. Si studia l’adesione e il coinvolgimento.",
+    "exercises": [
+     "Il consenso caratterizzava?",
+     "La partecipazione era?",
+     "L’adesione era?",
+     "Il coinvolgimento?",
+     "I cittadini erano?"
+    ],
+    "test": [
+     "Quale era il consenso?",
+     "Quale era la partecipazione?",
+     "Quale era l’adesione?",
+     "Quale era il coinvolgimento?",
+     "Quali erano i cittadini?"
+    ],
+    "steps": [
+     "Ricordiamo il consenso.",
+     "Studiamo la partecipazione.",
+     "Verifichiamo l’adesione."
+    ],
+    "answers": [
+     "la vita dello Stato",
+     "viva",
+     "graduale",
+     "attiva",
+     "coinvolti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l17": {
+   "it": {
+    "title": "L’industrializzazione",
+    "theory": "Si studia l’industrializzazione, il sorgere delle industrie e le sue conseguenze.",
+    "sample": "L’industrializzazione portò industrie, nuove occupazioni e profonde conseguenze sociali.",
+    "worked": "L’industrializzazione portò industrie, nuove occupazioni e profonde conseguenze sociali. Si studia l’industria e le conseguenze.",
+    "exercises": [
+     "L’industrializzazione portò?",
+     "Le industrie erano?",
+     "Le occupazioni erano?",
+     "Le conseguenze furono sociali?",
+     "L’industria era in corso?"
+    ],
+    "test": [
+     "Quale portato avvenne con l’industrializzazione?",
+     "Quale erano le industrie?",
+     "Quale erano le occupazioni?",
+     "Quale fu l’impatto delle conseguenze?",
+     "Quale era l’industria?"
+    ],
+    "steps": [
+     "Ricordiamo l’industrializzazione.",
+     "Studiamo le industrie.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "industrie",
+     "nuove",
+     "nuove",
+     "profonde",
+     "in corso"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l18": {
+   "it": {
+    "title": "La città moderna",
+    "theory": "Si studia la città moderna, la crescita, i problemi e la vita urbana.",
+    "sample": "La città moderna si sviluppò con crescita, problemi e una vita urbana intensa.",
+    "worked": "La città moderna si sviluppò con crescita, problemi e una vita urbana intensa. Si studia la città e i suoi problemi.",
+    "exercises": [
+     "La città si sviluppò?",
+     "La crescita era?",
+     "I problemi erano gravi?",
+     "La vita urbana era intensa?",
+     "La città era?"
+    ],
+    "test": [
+     "Quale fu lo sviluppo della città?",
+     "Quale era la crescita?",
+     "Quali erano i problemi urbani?",
+     "Quale era la vita urbana?",
+     "Quale era la città?"
+    ],
+    "steps": [
+     "Ricordiamo la città.",
+     "Studiamo la crescita.",
+     "Verifichiamo i problemi."
+    ],
+    "answers": [
+     "con crescita",
+     "rapida",
+     "gravi",
+     "intensa",
+     "vivente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l19": {
+   "it": {
+    "title": "Il mondo coloniale",
+    "theory": "Si studia il mondo coloniale, le colonie e i rapporti tra potenze e popolazioni.",
+    "sample": "Le potenze colonizzatrici dominarono colonie e stabilirono rapporti di dominio.",
+    "worked": "Le potenze colonizzatrici dominarono colonie e stabilirono rapporti di dominio. Si studia il colonialismo e i rapporti.",
+    "exercises": [
+     "Le potenze dominavano?",
+     "Le colonie erano?",
+     "I rapporti erano?",
+     "Il dominio era?",
+     "Il colonialismo era?"
+    ],
+    "test": [
+     "Quale opera svolsero le potenze?",
+     "Quale erano le colonie?",
+     "Quale erano i rapporti?",
+     "Quale era il dominio?",
+     "Quale era il colonialismo?"
+    ],
+    "steps": [
+     "Ricordiamo il colonialismo.",
+     "Studiamo le colonie.",
+     "Verifichiamo i rapporti."
+    ],
+    "answers": [
+     "le colonie",
+     "di dominio",
+     "di dominazione",
+     "duraturo",
+     "espansionista"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l20": {
+   "it": {
+    "title": "Potenze e equilibrio",
+    "theory": "Si studia le potenze e l’equilibrio, la competizione e la ricerca di un nuovo equilibrio.",
+    "sample": "Le potenze si scontrarono per territori e influenza, cercando un nuovo equilibrio.",
+    "worked": "Le potenze si scontrarono per territori e influenza, cercando un nuovo equilibrio. Si studia la competizione e l’equilibrio.",
+    "exercises": [
+     "Le potenze si?",
+     "La competizione era?",
+     "I territori erano?",
+     "L’influenza era?",
+     "L’equilibrio era instabile?"
+    ],
+    "test": [
+     "Quale era la dinamica delle potenze?",
+     "Quale era la competizione?",
+     "Quale erano i territori?",
+     "Quale era l’influenza?",
+     "Quale era l’equilibrio?"
+    ],
+    "steps": [
+     "Ricordiamo le potenze.",
+     "Studiamo la competizione.",
+     "Verifichiamo l’equilibrio."
+    ],
+    "answers": [
+     "si scontrarono",
+     "viva",
+     "oggetto",
+     "significativa",
+     "instabile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l21": {
+   "it": {
+    "title": "I movimenti popolari",
+    "theory": "Si studia i movimenti popolari, le rivendicazioni e le organizzazioni delle masse.",
+    "sample": "I movimenti popolari rivendicarono diritti e si organizzarono in associazioni e partiti.",
+    "worked": "I movimenti popolari rivendicarono diritti e si organizzarono in associazioni e partiti. Si studia le rivendicazioni e l’organizzazione.",
+    "exercises": [
+     "I movimenti rivendicarono?",
+     "Le rivendicazioni erano?",
+     "L’organizzazione era?",
+     "Le associazioni erano numerose?",
+     "I partiti erano?"
+    ],
+    "test": [
+     "Quale furono le rivendicazioni dei movimenti?",
+     "Quale erano le rivendicazioni?",
+     "Quale era l’organizzazione?",
+     "Quali erano le associazioni?",
+     "Quali erano i partiti nascenti?"
+    ],
+    "steps": [
+     "Ricordiamo i movimenti.",
+     "Studiamo le rivendicazioni.",
+     "Verifichiamo l’organizzazione."
+    ],
+    "answers": [
+     "diritti",
+     "fondamentali",
+     "comunitaria",
+     "numerose",
+     "nascenti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l22": {
+   "it": {
+    "title": "Guerre e conflitti",
+    "theory": "Si studia le guerre e i conflitti, i periodi bellici e le loro conseguenze.",
+    "sample": "Le guerre e i conflitti caratterizzarono il periodo e lasciarono conseguenze profonde.",
+    "worked": "Le guerre e i conflitti caratterizzarono il periodo e lasciarono conseguenze profonde. Si studia i conflitti e le conseguenze.",
+    "exercises": [
+     "Le guerre caratterizzavano?",
+     "I conflitti erano?",
+     "Le conseguenze furono profonde?",
+     "Il periodo fu turbolento?",
+     "Le guerre furono crudeli?"
+    ],
+    "test": [
+     "Quale carattere avevano le guerre?",
+     "Quale erano i conflitti?",
+     "Quale era la portata delle conseguenze?",
+     "Quale fu il periodo bellico?",
+     "Quale fu il risultato delle guerre?"
+    ],
+    "steps": [
+     "Ricordiamo le guerre.",
+     "Studiamo i conflitti.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "il periodo",
+     "gravi",
+     "profonde",
+     "turbolento",
+     "crudeli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l23": {
+   "it": {
+    "title": "La pace e la ricostruzione",
+    "theory": "Si studia la pace e la ricostruzione, gli accordi e il rilancio dopo i conflitti.",
+    "sample": "La pace e la ricostruzione portarono accordi e un rilancio delle attività dopo i conflitti.",
+    "worked": "La pace e la ricostruzione portarono accordi e un rilancio delle attività dopo i conflitti. Si studia la pace e il rilancio.",
+    "exercises": [
+     "La pace portò?",
+     "La ricostruzione fu?",
+     "Gli accordi erano?",
+     "Il rilancio fu?",
+     "Le attività erano rivitalizzate?"
+    ],
+    "test": [
+     "Quale fu la pace?",
+     "Quale fu la ricostruzione?",
+     "Quali erano gli accordi?",
+     "Quale fu il rilancio delle attività?",
+     "Quali erano le attività?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la pace.",
+     "Studiamo la ricostruzione.",
+     "Verifichiamo il rilancio."
+    ],
+    "answers": [
+     "accordi",
+     "graduale",
+     "positivi",
+     "efficace",
+     "rivitalizzate"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l24": {
+   "it": {
+    "title": "Il Novecento e la modernità",
+    "theory": "Si studia il Novecento e la modernità, i cambiamenti e le nuove prospettive del secolo.",
+    "sample": "Il Novecento fu un secolo di cambiamenti e modernità con nuove prospettive.",
+    "worked": "Il Novecento fu un secolo di cambiamenti e modernità con nuove prospettive. Si studia il secolo e la modernità.",
+    "exercises": [
+     "Il Novecento fu?",
+     "I cambiamenti erano profondi?",
+     "La modernità era?",
+     "Le prospettive erano?",
+     "Il secolo fu moderno?"
+    ],
+    "test": [
+     "Quale fu il Novecento?",
+     "Quale fu la natura dei cambiamenti?",
+     "Quale era la modernità?",
+     "Quali erano le prospettive?",
+     "Quale fu il secolo successivo?"
+    ],
+    "steps": [
+     "Ricordiamo il Novecento.",
+     "Studiamo i cambiamenti.",
+     "Verifichiamo la modernità."
+    ],
+    "answers": [
+     "di cambiamenti",
+     "numerosi",
+     "nuova",
+     "positive",
+     "trasformato"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "b5d148a1471ed89ddca686cf1a3aa12cf02da62db41e92c5c6a4d4fe8266fb77",
+ "source": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/arts-lettres-langues-ALL/licence-lettres-lettres-modernes-LLETT1L_603.html",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Lettres modernes, L2 (semestres 3 et 4) : littérature française (XVIIe–XIXe siècle) et comparée, langue française (stylistique, ancien français), latin, histoire littéraire, théorie des genres",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Lettres modernes · Licence L2",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Littérature française : âge classique et Lumières",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l01",
+    "eu-year-fr-advanced-uni-ba-2-l02",
+    "eu-year-fr-advanced-uni-ba-2-l03",
+    "eu-year-fr-advanced-uni-ba-2-l04",
+    "eu-year-fr-advanced-uni-ba-2-l05",
+    "eu-year-fr-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Littérature française : le XIXe siècle",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l07",
+    "eu-year-fr-advanced-uni-ba-2-l08",
+    "eu-year-fr-advanced-uni-ba-2-l09",
+    "eu-year-fr-advanced-uni-ba-2-l10",
+    "eu-year-fr-advanced-uni-ba-2-l11",
+    "eu-year-fr-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Langue française : stylistique et ancien français",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l13",
+    "eu-year-fr-advanced-uni-ba-2-l14",
+    "eu-year-fr-advanced-uni-ba-2-l15",
+    "eu-year-fr-advanced-uni-ba-2-l16",
+    "eu-year-fr-advanced-uni-ba-2-l17",
+    "eu-year-fr-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Littérature comparée et latin",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l19",
+    "eu-year-fr-advanced-uni-ba-2-l20",
+    "eu-year-fr-advanced-uni-ba-2-l21",
+    "eu-year-fr-advanced-uni-ba-2-l22",
+    "eu-year-fr-advanced-uni-ba-2-l23",
+    "eu-year-fr-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-2-l01": {
+   "fr": {
+    "title": "Racine et la tragédie de la passion",
+    "theory": "Racine (1639–1699) concentre la tragédie sur la passion, la faute et la fatalité. Influencé par le jansénisme, il montre des personnages impuissants face à leurs désirs. Sa langue, au lexique restreint, atteint une grande densité poétique.",
+    "sample": "« C’est Vénus tout entière à sa proie attachée. » (Phèdre, I, 3)",
+    "worked": "La métaphore de la proie fait de Phèdre la victime d’une passion divine ; l’alexandrin concentre la fatalité dans une image.",
+    "exercises": [
+     "Analyse la métaphore de la proie.",
+     "Explique l’influence janséniste.",
+     "Commente la scène de l’aveu de Phèdre.",
+     "Étudie la lumière et l’ombre dans « Phèdre ».",
+     "Compare Racine et Corneille."
+    ],
+    "test": [
+     "Quelles dates pour Racine ?",
+     "Quelle doctrine religieuse l’influence ?",
+     "Que signifie le vers cité ?",
+     "Comment est le lexique racinien ?",
+     "Qui est la proie de Vénus ?"
+    ],
+    "steps": [
+     "D’abord : Situe la scène.",
+     "Ensuite : Analyse le vers.",
+     "Relie à la vision tragique."
+    ],
+    "answers": [
+     "1639–1699",
+     "le jansénisme",
+     "Phèdre est victime d’une passion divine",
+     "restreint mais dense",
+     "Phèdre"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l02": {
+   "fr": {
+    "title": "Molière : comédie et société",
+    "theory": "Molière (1622–1673) crée la grande comédie en cinq actes et en vers. Il peint des caractères (l’avare, le misanthrope, l’hypocrite) et des mœurs. Ses pièces suscitent des querelles (« L’École des femmes », « Tartuffe ») sur la morale et la religion.",
+    "sample": "Alceste, dans « Le Misanthrope », refuse toute flatterie mais aime la coquette Célimène.",
+    "worked": "La contradiction d’Alceste rend le personnage à la fois ridicule et touchant : la comédie devient ambiguë.",
+    "exercises": [
+     "Présente la querelle de « Tartuffe ».",
+     "Analyse le caractère d’Alceste.",
+     "Qu’est-ce que la grande comédie ?",
+     "Étudie le comique de caractère.",
+     "Discute : Alceste est-il ridicule ?"
+    ],
+    "test": [
+     "Quelles dates pour Molière ?",
+     "Qui aime Alceste ?",
+     "Que refuse Alceste ?",
+     "Quelle pièce provoque une querelle religieuse ?",
+     "Qu’est-ce qu’une comédie de caractère ?"
+    ],
+    "steps": [
+     "D’abord : Situe la pièce.",
+     "Analyse le personnage.",
+     "Discute l’ambiguïté."
+    ],
+    "answers": [
+     "1622–1673",
+     "Célimène",
+     "la flatterie",
+     "« Tartuffe »",
+     "une comédie centrée sur un type humain"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l03": {
+   "fr": {
+    "title": "La Fontaine et l’art de la fable",
+    "theory": "Les « Fables » de La Fontaine (1668–1694) renouvellent l’apologue d’Ésope et de Phèdre. Vers variés, récit vif, morale implicite ou explicite : la fable instruit en plaisant et critique la cour.",
+    "sample": "« La raison du plus fort est toujours la meilleure » (« Le Loup et l’Agneau »).",
+    "worked": "La morale ironique constate que la force l’emporte sur le droit : elle dénonce l’injustice sans la justifier.",
+    "exercises": [
+     "Analyse « Le Loup et l’Agneau ».",
+     "Étudie la variété des vers.",
+     "Compare La Fontaine et Ésope.",
+     "Montre la critique de la cour.",
+     "Analyse une morale implicite."
+    ],
+    "test": [
+     "Qui sont les modèles de La Fontaine ?",
+     "Que constate la morale citée ?",
+     "La morale est-elle toujours explicite ?",
+     "Que critique La Fontaine ?",
+     "Combien de livres de fables ?"
+    ],
+    "steps": [
+     "D’abord : Lis la fable.",
+     "Ensuite : Analyse le récit.",
+     "Interprète la morale."
+    ],
+    "answers": [
+     "Ésope et Phèdre",
+     "que la force l’emporte sur le droit",
+     "non",
+     "la cour et les puissants",
+     "douze"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l04": {
+   "fr": {
+    "title": "Le roman et le conte au XVIIIe siècle",
+    "theory": "Le XVIIIe siècle multiplie les formes narratives : conte philosophique (Voltaire), roman épistolaire (Montesquieu, Rousseau, Laclos), roman-mémoires (Marivaux, Prévost), roman expérimental (Diderot, « Jacques le fataliste »).",
+    "sample": "« Comment s’étaient-ils rencontrés ? Par hasard, comme tout le monde. » (Diderot, « Jacques le fataliste »)",
+    "worked": "Le narrateur interpelle le lecteur et refuse les conventions : Diderot joue avec les attentes romanesques.",
+    "exercises": [
+     "Analyse l’incipit de « Jacques le fataliste ».",
+     "Présente « La Nouvelle Héloïse ».",
+     "Étudie le conte voltairien.",
+     "Qu’est-ce qu’un roman-mémoires ?",
+     "Compare deux romans épistolaires."
+    ],
+    "test": [
+     "Qui a écrit « Jacques le fataliste » ?",
+     "Que fait le narrateur dans l’incipit ?",
+     "Qui a écrit « La Nouvelle Héloïse » ?",
+     "Qu’est-ce qu’un conte philosophique ?",
+     "Qui écrit des romans-mémoires ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Identifie la forme narrative.",
+     "Analyse le jeu avec le lecteur."
+    ],
+    "answers": [
+     "Diderot",
+     "il interpelle le lecteur et refuse les conventions",
+     "Rousseau",
+     "un récit qui illustre une idée",
+     "Marivaux et Prévost"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l05": {
+   "fr": {
+    "title": "Rousseau et l’écriture de soi",
+    "theory": "Rousseau (1712–1778) fonde l’autobiographie moderne avec « Les Confessions ». Il défend aussi la nature contre la civilisation (« Discours sur l’origine de l’inégalité ») et rêve d’une société juste (« Du contrat social »).",
+    "sample": "L’épisode du peigne cassé, injustement reproché à l’enfant Jean-Jacques, marque la fin de son innocence.",
+    "worked": "Le souvenir révèle la découverte de l’injustice et justifie la sensibilité de l’auteur adulte.",
+    "exercises": [
+     "Analyse l’épisode du peigne cassé.",
+     "Présente le « Contrat social ».",
+     "Explique l’opposition nature/civilisation.",
+     "Étudie le pacte des « Confessions ».",
+     "Compare Rousseau et Montaigne."
+    ],
+    "test": [
+     "Quelles dates pour Rousseau ?",
+     "Que révèle l’épisode du peigne ?",
+     "Que défend Rousseau contre la civilisation ?",
+     "Quel ouvrage politique écrit-il ?",
+     "Que fonde-t-il ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’extrait.",
+     "Analyse le souvenir.",
+     "Interprète la construction de soi."
+    ],
+    "answers": [
+     "1712–1778",
+     "la découverte de l’injustice",
+     "la nature",
+     "« Du contrat social »",
+     "l’autobiographie moderne"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l06": {
+   "fr": {
+    "title": "Le théâtre au XVIIIe siècle",
+    "theory": "Le XVIIIe siècle renouvelle le théâtre : comédies de Marivaux (marivaudage, analyse du sentiment), drame bourgeois théorisé par Diderot, comédies satiriques de Beaumarchais annonçant la Révolution.",
+    "sample": "Dans « Le Jeu de l’amour et du hasard », Silvia et Dorante échangent leurs rôles avec leurs domestiques.",
+    "worked": "Le travestissement permet d’éprouver la sincérité des sentiments : c’est le principe du marivaudage.",
+    "exercises": [
+     "Qu’est-ce que le marivaudage ?",
+     "Analyse le travestissement chez Marivaux.",
+     "Présente le drame bourgeois.",
+     "Analyse le monologue de Figaro.",
+     "Compare Marivaux et Beaumarchais."
+    ],
+    "test": [
+     "Qui théorise le drame bourgeois ?",
+     "Que font Silvia et Dorante ?",
+     "Que permet le travestissement ?",
+     "Qui a écrit « Le Mariage de Figaro » ?",
+     "Que désigne le marivaudage ?"
+    ],
+    "steps": [
+     "D’abord : Situe la pièce.",
+     "Analyse le dispositif.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Diderot",
+     "ils échangent leurs rôles avec leurs domestiques",
+     "éprouver la sincérité",
+     "Beaumarchais",
+     "l’analyse subtile du sentiment amoureux"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l07": {
+   "fr": {
+    "title": "Le romantisme",
+    "theory": "Le romantisme (1820–1850) valorise le moi, la sensibilité, la nature, l’histoire et la liberté de l’art. Hugo, Lamartine, Vigny, Musset et Nerval en sont les figures. La bataille d’« Hernani » (1830) symbolise la victoire romantique au théâtre.",
+    "sample": "« Mettons le marteau dans les théories, les poétiques et les systèmes. » (Hugo, préface de « Cromwell »)",
+    "worked": "Hugo revendique la liberté de l’art contre les règles classiques : c’est un manifeste.",
+    "exercises": [
+     "Présente la bataille d’« Hernani ».",
+     "Analyse la préface de « Cromwell ».",
+     "Étudie le lyrisme de Lamartine.",
+     "Montre le mal du siècle chez Musset.",
+     "Présente Nerval."
+    ],
+    "test": [
+     "Quelles dates pour le romantisme ?",
+     "Quand a lieu la bataille d’« Hernani » ?",
+     "Que revendique Hugo ?",
+     "Qu’est-ce que le mal du siècle ?",
+     "Cite quatre poètes romantiques."
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère les valeurs romantiques.",
+     "Pour finir : Analyse."
+    ],
+    "answers": [
+     "environ 1820–1850",
+     "1830",
+     "la liberté de l’art",
+     "la mélancolie d’une génération",
+     "Hugo, Lamartine, Vigny, Musset"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l08": {
+   "fr": {
+    "title": "Balzac et Stendhal",
+    "theory": "Balzac (« La Comédie humaine ») construit un monde romanesque cohérent avec le retour des personnages. Stendhal (« Le Rouge et le Noir », « La Chartreuse de Parme ») allie énergie, ironie et analyse psychologique.",
+    "sample": "À la fin du « Père Goriot », Rastignac lance à Paris : « À nous deux maintenant ! »",
+    "worked": "Le défi marque l’entrée du héros dans la société parisienne : le roman d’apprentissage s’achève par une ambition.",
+    "exercises": [
+     "Analyse la fin du « Père Goriot ».",
+     "Suis un personnage qui reparaît dans plusieurs romans de Balzac.",
+     "Présente Julien Sorel.",
+     "Étudie l’ironie stendhalienne.",
+     "Compare Balzac et Stendhal."
+    ],
+    "test": [
+     "Qui lance « À nous deux maintenant ! » ?",
+     "Qu’est-ce que le retour des personnages ?",
+     "Qui a écrit « La Chartreuse de Parme » ?",
+     "Quel est le cycle de Balzac ?",
+     "Comment est le style de Stendhal ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’extrait.",
+     "Analyse le personnage.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Rastignac",
+     "des personnages qui reparaissent d’un roman à l’autre",
+     "Stendhal",
+     "La Comédie humaine",
+     "énergique et ironique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l09": {
+   "fr": {
+    "title": "Flaubert et le style",
+    "theory": "Flaubert (1821–1880) recherche le « mot juste » et une prose impersonnelle. « Madame Bovary » (1857) analyse les illusions d’Emma. Le style indirect libre mêle voix du narrateur et pensée du personnage, souvent avec ironie.",
+    "sample": "« Elle aurait voulu que ce nom de Bovary, qui était le sien, fût illustre. »",
+    "worked": "Le style indirect libre fait entendre le rêve d’Emma tout en laissant percer l’ironie du narrateur.",
+    "exercises": [
+     "Repère le style indirect libre.",
+     "Analyse le bovarysme.",
+     "Étudie l’impersonnalité de Flaubert.",
+     "Présente le procès de « Madame Bovary ».",
+     "Analyse une description."
+    ],
+    "test": [
+     "Que recherche Flaubert ?",
+     "Qu’est-ce que le bovarysme ?",
+     "En quelle année paraît « Madame Bovary » ?",
+     "Que mêle le style indirect libre ?",
+     "Que perce dans l’exemple ?"
+    ],
+    "steps": [
+     "D’abord : Repère les voix.",
+     "Analyse le discours.",
+     "Interprète l’ironie."
+    ],
+    "answers": [
+     "le mot juste",
+     "la tendance à se rêver autre",
+     "1857",
+     "la voix du narrateur et la pensée du personnage",
+     "l’ironie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l10": {
+   "fr": {
+    "title": "Zola et le naturalisme",
+    "theory": "Zola (1840–1902) théorise le roman expérimental et écrit les « Rougon-Macquart », histoire d’une famille sous le Second Empire. Il étudie l’hérédité et le milieu, avec une documentation précise et une puissance épique.",
+    "sample": "Dans « Germinal », la mine, le Voreux, est décrite comme une bête qui dévore les hommes.",
+    "worked": "La métaphore de la bête donne une dimension épique et mythique à la description réaliste de la mine.",
+    "exercises": [
+     "Présente le roman expérimental.",
+     "Analyse la description du Voreux.",
+     "Étudie l’hérédité chez Zola.",
+     "Montre la dimension épique.",
+     "Compare Zola et Balzac."
+    ],
+    "test": [
+     "Que raconte le cycle des Rougon-Macquart ?",
+     "Comment s’appelle la mine de « Germinal » ?",
+     "Qu’étudie Zola ?",
+     "Quelle dimension donne la métaphore ?",
+     "Quel régime politique sert de cadre ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’extrait.",
+     "Analyse la description.",
+     "Interprète la vision."
+    ],
+    "answers": [
+     "l’histoire d’une famille sous le Second Empire",
+     "le Voreux",
+     "l’hérédité et le milieu",
+     "épique et mythique",
+     "le Second Empire"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l11": {
+   "fr": {
+    "title": "Baudelaire et la modernité",
+    "theory": "Baudelaire fait de la modernité une valeur : beauté du transitoire, de la ville et de la foule. « Les Fleurs du mal » et « Le Spleen de Paris » ouvrent la poésie moderne. Il théorise aussi la critique d’art (« Le Peintre de la vie moderne »).",
+    "sample": "« La modernité, c’est le transitoire, le fugitif, le contingent, la moitié de l’art. »",
+    "worked": "Baudelaire définit la beauté moderne comme alliance de l’éternel et du passager.",
+    "exercises": [
+     "Explique la définition de la modernité.",
+     "Analyse « À une passante ».",
+     "Présente « Le Spleen de Paris ».",
+     "Étudie la ville chez Baudelaire.",
+     "Analyse sa critique d’art."
+    ],
+    "test": [
+     "Comment Baudelaire définit-il la modernité ?",
+     "Quel recueil en prose ?",
+     "Quel texte de critique d’art ?",
+     "Qu’est-ce que le transitoire ?",
+     "Quel lieu devient poétique ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère la modernité.",
+     "Pour finir : Analyse."
+    ],
+    "answers": [
+     "le transitoire, le fugitif, le contingent",
+     "« Le Spleen de Paris »",
+     "« Le Peintre de la vie moderne »",
+     "ce qui passe",
+     "la ville"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l12": {
+   "fr": {
+    "title": "Le récit fantastique au XIXe siècle",
+    "theory": "Le fantastique s’épanouit au XIXe siècle (Nodier, Gautier, Mérimée, Maupassant). Tzvetan Todorov le définit par l’hésitation entre explication naturelle et surnaturelle. Il exprime les angoisses de l’époque.",
+    "sample": "« Le Horla » de Maupassant : le journal d’un homme persuadé qu’un être invisible le domine.",
+    "worked": "La forme du journal intime renforce l’incertitude : le lecteur ne sait si le narrateur est fou ou lucide.",
+    "exercises": [
+     "Explique la définition de Todorov.",
+     "Analyse « Le Horla ».",
+     "Présente « La Vénus d’Ille ».",
+     "Étudie les angoisses exprimées.",
+     "Compare fantastique et merveilleux."
+    ],
+    "test": [
+     "Qui définit le fantastique par l’hésitation ?",
+     "Quelle forme pour « Le Horla » ?",
+     "Qui a écrit « La Vénus d’Ille » ?",
+     "Qu’exprime le fantastique ?",
+     "Cite un auteur fantastique."
+    ],
+    "steps": [
+     "Repère l’hésitation.",
+     "Ensuite : Analyse la forme.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Tzvetan Todorov",
+     "le journal intime",
+     "Mérimée",
+     "les angoisses de l’époque",
+     "Gautier"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l13": {
+   "fr": {
+    "title": "Introduction à la stylistique",
+    "theory": "La stylistique analyse les choix d’écriture et leurs effets : lexique, syntaxe, rythme, figures, énonciation. Elle relie le fait de langue à une interprétation. On parle de « fait de style » quand un choix se distingue de l’usage attendu.",
+    "sample": "« Va, je ne te hais point. » (Corneille) : litote.",
+    "worked": "La litote dit moins pour faire entendre plus : Chimène avoue son amour en respectant la bienséance.",
+    "exercises": [
+     "Analyse un fait de style.",
+     "Étudie le rythme d’une phrase.",
+     "Repère une figure de construction.",
+     "Relie un choix lexical à une interprétation.",
+     "Commente stylistiquement un paragraphe."
+    ],
+    "test": [
+     "Que analyse la stylistique ?",
+     "Qu’est-ce qu’un fait de style ?",
+     "Figure de « je ne te hais point » ?",
+     "Que relie la stylistique ?",
+     "Cite un niveau d’analyse."
+    ],
+    "steps": [
+     "Repère le fait de style.",
+     "Ensuite : Nomme-le attentivement tout ton travail.",
+     "Ensuite : Analyse son effet.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "les choix d’écriture et leurs effets",
+     "un choix distinct de l’usage attendu",
+     "la litote",
+     "le fait de langue et l’interprétation",
+     "la syntaxe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l14": {
+   "fr": {
+    "title": "Les figures de rhétorique",
+    "theory": "La rhétorique classe les figures : figures de mots (paronomase, allitération), de sens ou tropes (métaphore, métonymie, synecdoque), de construction (chiasme, anaphore, hyperbate), de pensée (ironie, prétérition).",
+    "sample": "« Il faut manger pour vivre et non pas vivre pour manger. » (Molière)",
+    "worked": "Le chiasme (manger/vivre, vivre/manger) inverse l’ordre et souligne l’opposition morale.",
+    "exercises": [
+     "Repère un chiasme.",
+     "Distingue métaphore et métonymie.",
+     "Analyse une synecdoque.",
+     "Repère une prétérition.",
+     "Classe dix figures."
+    ],
+    "test": [
+     "Qu’est-ce qu’un chiasme ?",
+     "Qu’est-ce qu’une métonymie ?",
+     "Qu’est-ce qu’une prétérition ?",
+     "Qu’est-ce qu’une synecdoque ?",
+     "Qu’est-ce qu’une paronomase ?"
+    ],
+    "steps": [
+     "D’abord : Repère la figure.",
+     "Ensuite : Classe-la.",
+     "Pour finir : Analyse l’effet."
+    ],
+    "answers": [
+     "une structure croisée ABBA",
+     "un remplacement par un terme lié",
+     "dire qu’on ne dira pas ce qu’on dit",
+     "la partie pour le tout",
+     "le rapprochement de mots de sons proches"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l15": {
+   "fr": {
+    "title": "L’ancien français : phonétique et morphologie",
+    "theory": "L’ancien français (IXe–XIIIe siècle) conserve une déclinaison à deux cas : cas sujet et cas régime. Ses graphies sont variables. L’étude des évolutions phonétiques explique les formes modernes.",
+    "sample": "Cas sujet singulier « li murs », cas régime « le mur » ; cas sujet pluriel « li mur », cas régime « les murs ».",
+    "worked": "La forme moderne « mur / murs » vient du cas régime, qui a survécu.",
+    "exercises": [
+     "Décline « murs » en ancien français.",
+     "Explique la survie du cas régime.",
+     "Traduis un vers de « La Chanson de Roland ».",
+     "Repère une évolution phonétique.",
+     "Compare ancien et moderne."
+    ],
+    "test": [
+     "Combien de cas en ancien français ?",
+     "Quels sont-ils ?",
+     "Quelle forme a survécu ?",
+     "Les graphies sont-elles fixes ?",
+     "Quelle période pour l’ancien français ?"
+    ],
+    "steps": [
+     "D’abord : Repère la forme.",
+     "Ensuite : Identifie le cas.",
+     "Pour finir : Traduis."
+    ],
+    "answers": [
+     "deux",
+     "cas sujet et cas régime",
+     "le cas régime",
+     "non",
+     "IXe–XIIIe siècle"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l16": {
+   "fr": {
+    "title": "Traduire l’ancien français",
+    "theory": "Traduire un texte médiéval demande d’identifier les cas, les formes verbales et le lexique, puis de proposer une traduction fidèle et lisible. Les faux amis sont nombreux (« ennui » = tourment violent).",
+    "sample": "« Grant doel en ad » → « Il en a une grande douleur ».",
+    "worked": "L’ordre des mots est différent et le pronom sujet absent : la traduction réorganise la phrase.",
+    "exercises": [
+     "Traduis trois vers.",
+     "Repère des faux amis.",
+     "Identifie les formes verbales.",
+     "Justifie un choix de traduction.",
+     "Compare deux traductions."
+    ],
+    "test": [
+     "Que signifie « ennui » en ancien français ?",
+     "Le pronom sujet est-il obligatoire ?",
+     "Que faut-il identifier d’abord ?",
+     "Qu’est-ce qu’un faux ami ?",
+     "Traduis « grant doel »."
+    ],
+    "steps": [
+     "Identifie les formes.",
+     "Ensuite : Traduis mot à mot.",
+     "Reformule en français moderne."
+    ],
+    "answers": [
+     "un tourment violent",
+     "non",
+     "les cas et les formes verbales",
+     "un mot qui a changé de sens",
+     "une grande douleur"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l17": {
+   "fr": {
+    "title": "Syntaxe de la phrase complexe",
+    "theory": "La syntaxe universitaire analyse les subordonnées (relatives, complétives, circonstancielles), les constructions détachées (apposition, participiale), l’ordre des mots et la phrase périodique (longue phrase équilibrée).",
+    "sample": "« Quand il eut fini, qu’il eut rangé ses livres et qu’il se fut levé, il sortit. »",
+    "worked": "Les trois subordonnées de temps coordonnées créent une protase ample avant l’apodose brève : c’est une période.",
+    "exercises": [
+     "Analyse une phrase périodique.",
+     "Repère une construction détachée.",
+     "Classe des subordonnées.",
+     "Analyse une relative déterminative et explicative.",
+     "Réécris une phrase en période."
+    ],
+    "test": [
+     "Qu’est-ce qu’une période ?",
+     "Qu’est-ce que la protase ?",
+     "Qu’est-ce qu’une apposition ?",
+     "Différence relative déterminative/explicative ?",
+     "Qu’est-ce qu’une complétive ?"
+    ],
+    "steps": [
+     "Délimite les propositions.",
+     "Identifie les structures.",
+     "Pour finir : Analyse l’effet."
+    ],
+    "answers": [
+     "une phrase longue et équilibrée",
+     "la partie montante de la période",
+     "un groupe détaché qui caractérise un nom",
+     "la déterminative restreint, l’explicative ajoute",
+     "une subordonnée introduite par « que » complément"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l18": {
+   "fr": {
+    "title": "Théorie des genres : le roman",
+    "theory": "La théorie du roman interroge sa définition et son évolution : Bakhtine (polyphonie, dialogisme), Lukács (héros problématique), Kundera (art de l’exploration). Le roman est un genre ouvert qui absorbe les autres discours.",
+    "sample": "Bakhtine voit chez Dostoïevski un roman polyphonique : plusieurs voix autonomes coexistent.",
+    "worked": "La polyphonie montre que le roman met en dialogue des consciences sans les soumettre à l’auteur.",
+    "exercises": [
+     "Explique la polyphonie.",
+     "Présente le héros problématique.",
+     "Discute la définition du roman.",
+     "Applique le dialogisme à un roman.",
+     "Compare deux théories."
+    ],
+    "test": [
+     "Qui définit la polyphonie ?",
+     "Qu’est-ce que le dialogisme ?",
+     "Que dit Lukács ?",
+     "Le roman est-il un genre fermé ?",
+     "Chez quel romancier Bakhtine étudie-t-il la polyphonie ?"
+    ],
+    "steps": [
+     "Présente la théorie.",
+     "Ensuite : Applique-la.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "Bakhtine",
+     "le dialogue des discours dans le texte",
+     "le héros est problématique",
+     "non, il est ouvert",
+     "Dostoïevski"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l19": {
+   "fr": {
+    "title": "Le roman européen : Cervantès, Defoe, Goethe",
+    "theory": "Le roman européen moderne naît avec « Don Quichotte » (1605–1615), se développe avec Defoe et Richardson en Angleterre, puis Goethe en Allemagne (« Les Souffrances du jeune Werther », 1774). Les influences circulent entre langues.",
+    "sample": "« Werther » provoque une mode européenne : costumes, imitations, voire suicides.",
+    "worked": "La réception de « Werther » montre la puissance du roman sur les sensibilités européennes.",
+    "exercises": [
+     "Présente « Don Quichotte ».",
+     "Analyse la réception de « Werther ».",
+     "Présente « Robinson Crusoé ».",
+     "Étudie les circulations européennes.",
+     "Compare Werther et Saint-Preux."
+    ],
+    "test": [
+     "Quand paraît « Don Quichotte » ?",
+     "Qui a écrit « Werther » ?",
+     "En quelle année ?",
+     "Qui a écrit « Robinson Crusoé » ?",
+     "Que provoque « Werther » ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’œuvre.",
+     "Étudie sa réception.",
+     "Pour finir : Compare."
+    ],
+    "answers": [
+     "1605–1615",
+     "Goethe",
+     "1774",
+     "Defoe",
+     "une mode européenne"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l20": {
+   "fr": {
+    "title": "La figure de Faust",
+    "theory": "Faust, savant qui vend son âme au diable contre le savoir et le plaisir, est réécrit par Marlowe (fin XVIe), Goethe (1808–1832), Valéry, Thomas Mann. Le mythe interroge la soif de connaissance et ses limites.",
+    "sample": "Chez Goethe, Faust est finalement sauvé, contrairement à celui de Marlowe, damné.",
+    "worked": "Le salut de Faust chez Goethe valorise l’effort humain incessant : le mythe change de sens.",
+    "exercises": [
+     "Présente le mythe de Faust.",
+     "Compare Marlowe et Goethe.",
+     "Analyse le pacte.",
+     "Présente une réécriture moderne.",
+     "Discute la soif de connaissance."
+    ],
+    "test": [
+     "Que vend Faust ?",
+     "Le Faust de Goethe est-il damné ?",
+     "Qui écrit le premier grand Faust théâtral ?",
+     "Qu’interroge le mythe ?",
+     "Cite une réécriture du XXe siècle."
+    ],
+    "steps": [
+     "Repère les invariants.",
+     "Compare les versions.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "son âme",
+     "non, il est sauvé",
+     "Marlowe",
+     "la soif de connaissance",
+     "« Le Docteur Faustus » de Thomas Mann"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l21": {
+   "fr": {
+    "title": "Traduction et littérature",
+    "theory": "La traduction transmet les œuvres entre cultures. On distingue traduction « sourcière » (fidèle à la langue d’origine) et « cibliste » (adaptée au lecteur). Les « belles infidèles » du XVIIe siècle embellissaient les textes.",
+    "sample": "Baudelaire traduit Edgar Poe et le fait connaître en France.",
+    "worked": "La traduction de Baudelaire est aussi une œuvre : elle influence la poésie française.",
+    "exercises": [
+     "Distingue sourcier et cibliste.",
+     "Qu’étaient les belles infidèles ?",
+     "Compare deux traductions d’un poème.",
+     "Présente Baudelaire traducteur.",
+     "Traduis un court texte."
+    ],
+    "test": [
+     "Qu’est-ce qu’une traduction cibliste ?",
+     "Qu’est-ce qu’une belle infidèle ?",
+     "Qui traduit Edgar Poe ?",
+     "Une traduction peut-elle être une œuvre ?",
+     "Qu’est-ce qu’une traduction sourcière ?"
+    ],
+    "steps": [
+     "Compare les traductions.",
+     "Ensuite : Repère les choix.",
+     "Pour finir : Évalue."
+    ],
+    "answers": [
+     "adaptée au lecteur",
+     "une traduction embellie",
+     "Baudelaire",
+     "oui",
+     "fidèle à la langue d’origine"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l22": {
+   "fr": {
+    "title": "Latin : textes et traduction",
+    "theory": "En L2, on traduit des textes latins de prose (Cicéron, César) et de poésie (Virgile, Ovide). On maîtrise les propositions infinitives, l’ablatif absolu et les subordonnées au subjonctif.",
+    "sample": "« Caesar, his rebus cognitis, castra movit. » (César, ces choses ayant été apprises, leva le camp.)",
+    "worked": "« his rebus cognitis » est un ablatif absolu : participe et nom à l’ablatif, indépendants de la principale.",
+    "exercises": [
+     "Traduis un ablatif absolu.",
+     "Repère une proposition infinitive.",
+     "Traduis une phrase de Cicéron.",
+     "Analyse un subjonctif.",
+     "Compare une traduction et l’original."
+    ],
+    "test": [
+     "Qu’est-ce qu’un ablatif absolu ?",
+     "Traduis « his rebus cognitis ».",
+     "Qu’est-ce qu’une proposition infinitive ?",
+     "Cite un prosateur latin.",
+     "Que signifie « castra movit » ?"
+    ],
+    "steps": [
+     "D’abord : Analyse la phrase.",
+     "Repère les constructions.",
+     "Pour finir : Traduis."
+    ],
+    "answers": [
+     "un groupe participe-nom à l’ablatif indépendant",
+     "ces choses ayant été apprises",
+     "une subordonnée à l’infinitif avec sujet à l’accusatif",
+     "Cicéron",
+     "il leva le camp"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l23": {
+   "fr": {
+    "title": "La rhétorique antique",
+    "theory": "La rhétorique antique (Aristote, Cicéron, Quintilien) distingue trois genres (judiciaire, délibératif, épidictique), trois preuves (ethos, pathos, logos) et cinq parties (invention, disposition, élocution, mémoire, action).",
+    "sample": "Cicéron, « Catilinaires » : « Jusqu’à quand, Catilina, abuseras-tu de notre patience ? »",
+    "worked": "L’apostrophe et la question rhétorique créent un pathos puissant dans un discours judiciaire et politique.",
+    "exercises": [
+     "Présente les trois genres oratoires.",
+     "Définis ethos, pathos, logos.",
+     "Analyse l’ouverture des « Catilinaires ».",
+     "Explique les cinq parties de la rhétorique.",
+     "Rédige un court discours épidictique."
+    ],
+    "test": [
+     "Cite les trois genres oratoires.",
+     "Qu’est-ce que le pathos ?",
+     "Qui a écrit les « Catilinaires » ?",
+     "Qu’est-ce que l’inventio ?",
+     "Qu’est-ce que l’ethos ?"
+    ],
+    "steps": [
+     "D’abord : Repère le genre.",
+     "Ensuite : Repère les preuves.",
+     "Analyse les procédés."
+    ],
+    "answers": [
+     "judiciaire, délibératif, épidictique",
+     "l’appel aux émotions",
+     "Cicéron",
+     "la recherche des arguments",
+     "l’image de l’orateur"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l24": {
+   "fr": {
+    "title": "Le récit de voyage et l’altérité",
+    "theory": "Le récit de voyage interroge la rencontre avec l’autre : Marco Polo, Montaigne (« Des cannibales »), Bougainville et Diderot, Chateaubriand. Il oscille entre émerveillement, ethnocentrisme et critique de soi.",
+    "sample": "Diderot, dans le « Supplément au voyage de Bougainville », fait parler un vieillard tahitien contre les Européens.",
+    "worked": "Le discours du vieillard renverse le regard : ce sont les Européens qui deviennent barbares.",
+    "exercises": [
+     "Analyse le discours du vieillard.",
+     "Présente « Des cannibales ».",
+     "Repère un passage ethnocentrique dans un récit.",
+     "Compare deux récits de voyage.",
+     "Étudie le renversement du regard."
+    ],
+    "test": [
+     "Qui a écrit le « Supplément au voyage de Bougainville » ?",
+     "Qui parle contre les Européens ?",
+     "Qu’est-ce que l’ethnocentrisme ?",
+     "Qui a écrit « Des cannibales » ?",
+     "Que devient l’Européen ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Ensuite : Repère le regard.",
+     "Analyse le renversement."
+    ],
+    "answers": [
+     "Diderot",
+     "un vieillard tahitien",
+     "juger les autres selon ses propres normes",
+     "Montaigne",
+     "le barbare"
+    ]
+   }
+  }
+ }
+}

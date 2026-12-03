@@ -1,0 +1,910 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "1e010efcf70a447f6b84a755f75cdd924ae82cecbc667ff36c5477074b4655c4",
+ "source": "https://www.uni-frankfurt.de/de/fachbereich-13/studium-lehre/studium/bachelor-physik/studienordnung",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Physik (Prüfungsordnung 2020, Studienverlaufsplan): 3. Studienjahr – Theoretische Physik 4 (Thermodynamik und Statistische Physik), Festkörperphysik, Kern- und Teilchenphysik, Fortgeschrittenen-Praktikum, Wahlpflichtbereich und Bachelorarbeit; eigene Materialien nach den Modulbeschreibungen",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Bachelor Physik, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Thermodynamik und Statistische Physik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05",
+    "eu-year-de-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Festkörperphysik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09",
+    "eu-year-de-advanced-uni-ba-3-l10",
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Kern- und Teilchenphysik",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14",
+    "eu-year-de-advanced-uni-ba-3-l15",
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Fortgeschrittenen-Praktikum, Wahlpflicht und Bachelorarbeit",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l19",
+    "eu-year-de-advanced-uni-ba-3-l20",
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Thermodynamische Potentiale",
+    "theory": "Neben der inneren Energie U(S, V) nutzt man weitere Potentiale, die durch Legendre-Transformation entstehen: freie Energie F = U − TS, Enthalpie H = U + pV und freie Enthalpie G = H − TS. Jedes Potential ist für bestimmte natürliche Variablen geeignet; bei konstanter Temperatur und konstantem Druck strebt ein System das Minimum von G an. Aus gemischten zweiten Ableitungen folgen die Maxwell-Relationen.",
+    "sample": "Eine chemische Reaktion läuft bei Zimmertemperatur und Atmosphärendruck ab.",
+    "worked": "Sie verläuft freiwillig, wenn ΔG = ΔH − TΔS negativ ist. Auch endotherme Reaktionen können ablaufen, wenn die Entropie stark zunimmt.",
+    "exercises": [
+     "Leite F = U − TS durch Legendre-Transformation her.",
+     "Bestimme die natürlichen Variablen von G.",
+     "Leite eine Maxwell-Relation aus dF = −S dT − p dV her.",
+     "Warum strebt ein System bei konstantem T und p ein Minimum von G an?",
+     "Berechne ΔG für eine Reaktion mit ΔH = 40 kJ und ΔS = 150 J/K bei 300 K."
+    ],
+    "test": [
+     "Wie entstehen die thermodynamischen Potentiale?",
+     "Wie ist die freie Energie definiert?",
+     "Wann läuft eine Reaktion freiwillig ab?",
+     "Was strebt ein System bei konstantem T und p an?",
+     "Woraus folgen die Maxwell-Relationen?"
+    ],
+    "steps": [
+     "Wähle die passenden natürlichen Variablen.",
+     "Bilde das zugehörige Potential.",
+     "Schreibe sein totales Differential.",
+     "Lies Ableitungen und Relationen ab."
+    ],
+    "answers": [
+     "durch Legendre-Transformation",
+     "F = U − TS",
+     "wenn ΔG negativ ist",
+     "das Minimum der freien Enthalpie",
+     "aus gemischten zweiten Ableitungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Phasenübergänge",
+    "theory": "Phasenübergänge erster Ordnung wie Schmelzen und Verdampfen sind mit latenter Wärme und einem Volumensprung verbunden; die Clausius-Clapeyron-Gleichung dp/dT = L/(TΔV) beschreibt die Koexistenzkurve. Am kritischen Punkt verschwindet der Unterschied zwischen Flüssigkeit und Gas. Übergänge zweiter Ordnung wie beim Ferromagneten zeigen keine latente Wärme, aber Divergenzen von Suszeptibilitäten mit universellen kritischen Exponenten.",
+    "sample": "Der Schmelzpunkt von Eis sinkt bei erhöhtem Druck leicht.",
+    "worked": "Weil Wasser beim Gefrieren sein Volumen vergrößert, ist ΔV negativ und damit dp/dT negativ. Pro 100 bar sinkt der Schmelzpunkt um etwa 0,7 K.",
+    "exercises": [
+     "Berechne die Siedepunktänderung von Wasser mit der Clausius-Clapeyron-Gleichung.",
+     "Zeichne ein p-T-Phasendiagramm mit Tripelpunkt und kritischem Punkt.",
+     "Unterscheide Phasenübergänge erster und zweiter Ordnung.",
+     "Was ist ein Ordnungsparameter?",
+     "Erkläre die Van-der-Waals-Gleichung qualitativ."
+    ],
+    "test": [
+     "Was kennzeichnet einen Übergang erster Ordnung?",
+     "Wie lautet die Clausius-Clapeyron-Gleichung?",
+     "Warum sinkt der Schmelzpunkt von Eis bei Druck?",
+     "Was geschieht am kritischen Punkt?",
+     "Was zeigen Übergänge zweiter Ordnung?"
+    ],
+    "steps": [
+     "Bestimme latente Wärme und Volumenänderung.",
+     "Setze in die Clausius-Clapeyron-Gleichung ein.",
+     "Danach: Berechne dp/dT.",
+     "Deute das Vorzeichen."
+    ],
+    "answers": [
+     "latente Wärme und Volumensprung",
+     "dp/dT = L/(TΔV)",
+     "weil ΔV negativ ist",
+     "der Unterschied zwischen Flüssigkeit und Gas verschwindet",
+     "Divergenzen ohne latente Wärme"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Mikrokanonisches Ensemble und Entropie",
+    "theory": "Die statistische Physik verbindet mikroskopische Zustände mit makroskopischen Größen. Im mikrokanonischen Ensemble hat ein abgeschlossenes System feste Energie; alle zugänglichen Mikrozustände sind gleich wahrscheinlich. Die Entropie ist S = k_B ln Ω mit der Zahl Ω der Mikrozustände. Daraus folgen Temperatur 1/T = ∂S/∂E und alle thermodynamischen Größen.",
+    "sample": "Ein System aus N Spins ½ im Magnetfeld hat n Spins in der energetisch höheren Einstellung.",
+    "worked": "Die Zahl der Mikrozustände ist Ω = N!/(n!(N − n)!). Mit der Stirling-Formel erhält man S(E) und daraus die Temperatur des Spinsystems.",
+    "exercises": [
+     "Berechne Ω für 4 Spins mit 2 angeregten.",
+     "Leite S für das Spinsystem mit der Stirling-Formel her.",
+     "Zeige, dass ein Spinsystem negative Temperaturen haben kann.",
+     "Begründe das Postulat gleicher a-priori-Wahrscheinlichkeit.",
+     "Berechne die Entropie eines idealen Gases (Sackur-Tetrode) qualitativ."
+    ],
+    "test": [
+     "Was verbindet die statistische Physik?",
+     "Was gilt im mikrokanonischen Ensemble für die Mikrozustände?",
+     "Wie lautet die Boltzmannsche Entropieformel?",
+     "Wie viele Mikrozustände hat das Spinsystem?",
+     "Wie folgt die Temperatur aus der Entropie?"
+    ],
+    "steps": [
+     "Zähle die Mikrozustände.",
+     "Berechne S = k_B ln Ω.",
+     "Leite nach der Energie ab.",
+     "Bestimme die Temperatur."
+    ],
+    "answers": [
+     "mikroskopische Zustände mit makroskopischen Größen",
+     "sie sind gleich wahrscheinlich",
+     "S = k_B ln Ω",
+     "N!/(n!(N − n)!)",
+     "1/T = ∂S/∂E"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Kanonisches Ensemble und Zustandssumme",
+    "theory": "Steht ein System mit einem Wärmebad der Temperatur T im Kontakt, ist die Wahrscheinlichkeit eines Zustands mit Energie E_i proportional zum Boltzmann-Faktor e^(−E_i/k_BT). Die Normierung ist die Zustandssumme Z = Σ e^(−E_i/k_BT). Aus ihr folgen freie Energie F = −k_BT ln Z, innere Energie und Wärmekapazität. Der Gleichverteilungssatz ordnet jedem quadratischen Freiheitsgrad k_BT/2 zu.",
+    "sample": "Ein Zweiniveausystem hat die Energien 0 und ε.",
+    "worked": "Z = 1 + e^(−ε/k_BT). Bei tiefen Temperaturen ist fast nur der Grundzustand besetzt, bei hohen beide gleich. Die Wärmekapazität zeigt ein Maximum (Schottky-Anomalie).",
+    "exercises": [
+     "Berechne die mittlere Energie des Zweiniveausystems.",
+     "Bestimme Z für den quantenmechanischen Oszillator.",
+     "Leite den Gleichverteilungssatz für einen klassischen Oszillator her.",
+     "Warum frieren Freiheitsgrade bei tiefen Temperaturen ein?",
+     "Berechne die Wärmekapazität eines zweiatomigen Gases bei Zimmertemperatur."
+    ],
+    "test": [
+     "Wie groß ist die Wahrscheinlichkeit eines Zustands im kanonischen Ensemble?",
+     "Wie ist die Zustandssumme definiert?",
+     "Wie lautet Z für das Zweiniveausystem?",
+     "Wie erhält man F aus Z?",
+     "Was besagt der Gleichverteilungssatz?"
+    ],
+    "steps": [
+     "Liste die Energieniveaus auf.",
+     "Bilde die Zustandssumme.",
+     "Berechne F, U oder C aus Z.",
+     "Untersuche Grenzfälle."
+    ],
+    "answers": [
+     "proportional zu e^(−E_i/k_BT)",
+     "Z = Σ e^(−E_i/k_BT)",
+     "Z = 1 + e^(−ε/k_BT)",
+     "F = −k_BT ln Z",
+     "jedem quadratischen Freiheitsgrad k_BT/2"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Quantenstatistik: Fermionen und Bosonen",
+    "theory": "Identische Quantenteilchen sind ununterscheidbar. Fermionen mit halbzahligem Spin gehorchen dem Pauli-Prinzip und der Fermi-Dirac-Verteilung; bei T = 0 sind alle Zustände bis zur Fermienergie besetzt. Bosonen mit ganzzahligem Spin folgen der Bose-Einstein-Verteilung und können unterhalb einer kritischen Temperatur makroskopisch den Grundzustand besetzen (Bose-Einstein-Kondensation). Photonen liefern so das Plancksche Strahlungsgesetz.",
+    "sample": "Die Leitungselektronen in Kupfer haben eine Fermienergie von etwa 7 eV.",
+    "worked": "Das entspricht einer Fermitemperatur von etwa 80 000 K. Bei Zimmertemperatur kann deshalb nur ein winziger Teil der Elektronen Wärme aufnehmen.",
+    "exercises": [
+     "Schreibe Fermi-Dirac- und Bose-Einstein-Verteilung auf.",
+     "Berechne die Fermienergie eines freien Elektronengases.",
+     "Erkläre, warum Elektronen kaum zur Wärmekapazität von Metallen beitragen.",
+     "Beschreibe die Bose-Einstein-Kondensation in ultrakalten Atomgasen.",
+     "Leite das Plancksche Gesetz aus der Bose-Einstein-Statistik her."
+    ],
+    "test": [
+     "Welcher Statistik gehorchen Fermionen?",
+     "Was ist die Fermienergie?",
+     "Welche Fermitemperatur hat Kupfer etwa?",
+     "Was ist Bose-Einstein-Kondensation?",
+     "Welche Teilchen liefern das Plancksche Strahlungsgesetz?"
+    ],
+    "steps": [
+     "Bestimme den Spin der Teilchen.",
+     "Wähle die passende Verteilung.",
+     "Berechne Besetzungszahlen.",
+     "Untersuche den Grenzfall tiefer Temperatur."
+    ],
+    "answers": [
+     "der Fermi-Dirac-Statistik",
+     "die höchste besetzte Energie bei T = 0",
+     "etwa 80 000 K",
+     "makroskopische Besetzung des Grundzustands durch Bosonen",
+     "Photonen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Transportphänomene und Nichtgleichgewicht",
+    "theory": "Ist ein System nicht im Gleichgewicht, treten Transportprozesse auf: Wärmeleitung, Diffusion, Viskosität und elektrische Leitung. Sie werden durch lineare Gesetze wie das Fouriersche und das Ficksche Gesetz beschrieben. Die kinetische Gastheorie erklärt die Transportkoeffizienten über die mittlere freie Weglänge. Die Diffusionsgleichung ∂n/∂t = D Δn beschreibt auch die Brownsche Bewegung, für die ⟨x²⟩ = 2Dt gilt.",
+    "sample": "Ein Farbstofftropfen breitet sich in ruhendem Wasser aus.",
+    "worked": "Der mittlere Abstand wächst mit der Wurzel der Zeit. Für 1 cm braucht ein Molekül mit D ≈ 10⁻⁹ m²/s etwa einen Tag.",
+    "exercises": [
+     "Berechne die Diffusionszeit über 1 mm für D = 10⁻⁹ m²/s.",
+     "Erkläre die Einstein-Relation zwischen Diffusion und Beweglichkeit.",
+     "Leite die mittlere freie Weglänge eines Gases ab.",
+     "Formuliere das Fouriersche Gesetz der Wärmeleitung.",
+     "Warum ist Diffusion über große Strecken so langsam?"
+    ],
+    "test": [
+     "Welche Transportprozesse gibt es?",
+     "Wie lautet die Diffusionsgleichung?",
+     "Wie wächst der mittlere Abstand bei Diffusion?",
+     "Was erklärt die kinetische Gastheorie?",
+     "Wie lange braucht das Molekül im Beispiel für 1 cm?"
+    ],
+    "steps": [
+     "Identifiziere den Transportprozess.",
+     "Wähle das passende lineare Gesetz.",
+     "Setze Koeffizient und Gradient ein.",
+     "Schätze Zeit- oder Längenskalen ab."
+    ],
+    "answers": [
+     "Wärmeleitung, Diffusion, Viskosität, elektrische Leitung",
+     "∂n/∂t = D Δn",
+     "mit der Wurzel der Zeit",
+     "die Transportkoeffizienten",
+     "etwa einen Tag"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Kristallstrukturen und reziprokes Gitter",
+    "theory": "Kristalle sind periodische Anordnungen von Atomen, beschrieben durch ein Bravais-Gitter und eine Basis. Wichtige Strukturen sind kubisch-flächenzentriert, kubisch-raumzentriert und hexagonal dichteste Packung. Röntgenbeugung erfüllt die Bragg-Bedingung 2d sin θ = nλ; äquivalent ist die Laue-Bedingung, dass der Streuvektor ein Vektor des reziproken Gitters ist. Die Brillouin-Zone ist die Elementarzelle des reziproken Gitters.",
+    "sample": "Röntgenstrahlung mit 0,154 nm wird an Netzebenen mit d = 0,2 nm gebeugt.",
+    "worked": "Das erste Maximum liegt bei sin θ = 0,154 : 0,4 = 0,385, also θ ≈ 22,6°.",
+    "exercises": [
+     "Bestimme die Packungsdichte eines kfz-Gitters.",
+     "Berechne den Bragg-Winkel zweiter Ordnung im Beispiel.",
+     "Konstruiere das reziproke Gitter eines einfach kubischen Gitters.",
+     "Was sind Millersche Indizes?",
+     "Warum nutzt man Neutronen- und Elektronenbeugung zusätzlich zur Röntgenbeugung?"
+    ],
+    "test": [
+     "Wodurch werden Kristalle beschrieben?",
+     "Wie lautet die Bragg-Bedingung?",
+     "Unter welchem Winkel liegt das erste Maximum im Beispiel?",
+     "Was besagt die Laue-Bedingung?",
+     "Was ist die Brillouin-Zone?"
+    ],
+    "steps": [
+     "Bestimme Netzebenenabstand und Wellenlänge.",
+     "Setze in die Bragg-Bedingung ein.",
+     "Danach: Löse nach θ auf.",
+     "Ordne die Reflexe den Netzebenen zu."
+    ],
+    "answers": [
+     "durch Bravais-Gitter und Basis",
+     "2d sin θ = nλ",
+     "bei etwa 22,6°",
+     "der Streuvektor ist ein reziproker Gittervektor",
+     "die Elementarzelle des reziproken Gitters"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Gitterschwingungen und Phononen",
+    "theory": "Die Atome eines Kristalls schwingen kollektiv; die quantisierten Schwingungen heißen Phononen. Eine lineare Kette liefert die Dispersionsrelation ω(k) = 2√(C/M)|sin(ka/2)|; bei zwei Atomen pro Zelle gibt es akustische und optische Zweige. Das Debye-Modell erklärt die Wärmekapazität von Festkörpern: Bei tiefen Temperaturen gilt C ∝ T³, bei hohen nähert sie sich dem Dulong-Petit-Wert 3Nk_B.",
+    "sample": "Diamant hat eine sehr hohe Debye-Temperatur von etwa 2200 K.",
+    "worked": "Bei Zimmertemperatur sind viele Phononenmoden noch nicht angeregt. Seine Wärmekapazität liegt deshalb weit unter dem Dulong-Petit-Wert.",
+    "exercises": [
+     "Leite die Dispersionsrelation einer einatomigen linearen Kette her.",
+     "Erkläre den Unterschied zwischen akustischen und optischen Phononen.",
+     "Begründe das T³-Gesetz der Wärmekapazität.",
+     "Berechne die Schallgeschwindigkeit aus der Dispersionsrelation für kleine k.",
+     "Warum leiten Diamanten Wärme so gut?"
+    ],
+    "test": [
+     "Was sind Phononen?",
+     "Welche Zweige gibt es bei zwei Atomen pro Zelle?",
+     "Wie verhält sich C bei tiefen Temperaturen?",
+     "Welchen Grenzwert hat C bei hohen Temperaturen?",
+     "Warum liegt C von Diamant bei Zimmertemperatur tief?"
+    ],
+    "steps": [
+     "Stelle die Bewegungsgleichung der Kette auf.",
+     "Wähle einen Wellenansatz.",
+     "Danach: Bestimme ω(k).",
+     "Leite thermische Größen ab."
+    ],
+    "answers": [
+     "quantisierte Gitterschwingungen",
+     "akustische und optische",
+     "C ∝ T³",
+     "den Dulong-Petit-Wert 3Nk_B",
+     "wegen der hohen Debye-Temperatur"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Freies Elektronengas und Bändermodell",
+    "theory": "Im Modell des freien Elektronengases bewegen sich Leitungselektronen frei im Kristall; es erklärt elektrische Leitfähigkeit und Wärmekapazität der Elektronen. Berücksichtigt man das periodische Potential, entstehen nach dem Bloch-Theorem Energiebänder mit Bandlücken. Ist das oberste Band teilweise gefüllt, liegt ein Metall vor; ist es voll und die Lücke groß, ein Isolator; bei kleiner Lücke ein Halbleiter.",
+    "sample": "Silizium hat eine Bandlücke von 1,12 eV, Diamant von 5,5 eV.",
+    "worked": "Bei Zimmertemperatur werden in Silizium einige Elektronen thermisch angeregt, es ist ein Halbleiter. Diamant ist ein Isolator.",
+    "exercises": [
+     "Berechne die Fermienergie aus der Elektronendichte.",
+     "Erkläre das Bloch-Theorem.",
+     "Begründe die Unterscheidung von Metall, Halbleiter und Isolator.",
+     "Warum steigt der Widerstand von Metallen mit der Temperatur?",
+     "Wie entstehen Bandlücken am Rand der Brillouin-Zone?"
+    ],
+    "test": [
+     "Was erklärt das freie Elektronengas?",
+     "Was besagt das Bloch-Theorem?",
+     "Wann liegt ein Metall vor?",
+     "Welche Bandlücke hat Silizium?",
+     "Warum ist Diamant ein Isolator?"
+    ],
+    "steps": [
+     "Bestimme die Füllung des obersten Bandes.",
+     "Vergleiche die Bandlücke mit k_BT.",
+     "Ordne das Material ein.",
+     "Begründe die Leitfähigkeit."
+    ],
+    "answers": [
+     "Leitfähigkeit und elektronische Wärmekapazität",
+     "Wellenfunktionen sind modulierte ebene Wellen",
+     "wenn das oberste Band teilweise gefüllt ist",
+     "1,12 eV",
+     "wegen der großen Bandlücke"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Halbleiterphysik",
+    "theory": "In reinen Halbleitern entstehen Ladungsträger durch thermische Anregung von Elektronen ins Leitungsband; zurück bleiben Löcher. Dotierung mit Fremdatomen erzeugt n- oder p-leitende Bereiche mit stark erhöhter Leitfähigkeit. Am pn-Übergang bildet sich eine Raumladungszone; darauf beruhen Dioden, Solarzellen, Leuchtdioden und Transistoren.",
+    "sample": "Silizium wird mit 10¹⁶ Phosphoratomen pro cm³ dotiert.",
+    "worked": "Die Elektronendichte steigt auf etwa 10¹⁶ cm⁻³, gegenüber 10¹⁰ cm⁻³ im reinen Material. Die Leitfähigkeit wächst um rund sechs Größenordnungen.",
+    "exercises": [
+     "Erkläre n- und p-Dotierung.",
+     "Beschreibe die Entstehung der Raumladungszone.",
+     "Wie funktioniert eine Leuchtdiode?",
+     "Berechne die Leitfähigkeit eines dotierten Halbleiters.",
+     "Warum hängt die intrinsische Ladungsträgerdichte stark von der Temperatur ab?"
+    ],
+    "test": [
+     "Wie entstehen Ladungsträger in reinen Halbleitern?",
+     "Was bewirkt Dotierung?",
+     "Um wie viele Größenordnungen steigt die Leitfähigkeit im Beispiel?",
+     "Was bildet sich am pn-Übergang?",
+     "Welche Bauelemente beruhen auf pn-Übergängen?"
+    ],
+    "steps": [
+     "Bestimme die Dotierkonzentration.",
+     "Berechne die Ladungsträgerdichte.",
+     "Berechne die Leitfähigkeit.",
+     "Vergleiche mit dem reinen Material."
+    ],
+    "answers": [
+     "durch thermische Anregung",
+     "sie erzeugt n- oder p-leitende Bereiche",
+     "um rund sechs",
+     "eine Raumladungszone",
+     "Dioden, Solarzellen, LEDs, Transistoren"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "Magnetismus und Supraleitung",
+    "theory": "Ferromagnetismus entsteht durch die quantenmechanische Austauschwechselwirkung, die parallele Spins begünstigt; oberhalb der Curie-Temperatur geht er verloren. Supraleiter verlieren unterhalb einer Sprungtemperatur ihren elektrischen Widerstand vollständig und verdrängen Magnetfelder (Meißner-Ochsenfeld-Effekt). Die BCS-Theorie erklärt konventionelle Supraleitung durch Cooper-Paare, die über Phononen gekoppelt sind.",
+    "sample": "Ein Magnet schwebt über einem mit flüssigem Stickstoff gekühlten Hochtemperatursupraleiter.",
+    "worked": "Der Supraleiter verdrängt das Magnetfeld und erzeugt Abschirmströme. Die Abstoßung trägt den Magneten.",
+    "exercises": [
+     "Erkläre den Meißner-Ochsenfeld-Effekt.",
+     "Was sind Cooper-Paare?",
+     "Warum sind Hochtemperatursupraleiter technisch interessant?",
+     "Erkläre die Austauschwechselwirkung qualitativ.",
+     "Nenne Anwendungen der Supraleitung."
+    ],
+    "test": [
+     "Wodurch entsteht Ferromagnetismus?",
+     "Was passiert unterhalb der Sprungtemperatur?",
+     "Was verdrängt ein Supraleiter?",
+     "Was erklärt die BCS-Theorie?",
+     "Warum schwebt der Magnet im Beispiel?"
+    ],
+    "steps": [
+     "Bestimme die Temperatur relativ zur Sprungtemperatur.",
+     "Beschreibe Widerstand und Feldverdrängung.",
+     "Erkläre den mikroskopischen Mechanismus.",
+     "Nenne eine Anwendung."
+    ],
+    "answers": [
+     "durch die Austauschwechselwirkung",
+     "der Widerstand verschwindet",
+     "Magnetfelder",
+     "konventionelle Supraleitung durch Cooper-Paare",
+     "der Supraleiter verdrängt das Feld"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Nanostrukturen und Quantenmaterialien",
+    "theory": "Werden Festkörper auf wenige Nanometer verkleinert, bestimmen Quanteneffekte ihre Eigenschaften. In Quantentöpfen, -drähten und -punkten ist die Bewegung der Elektronen in ein, zwei oder drei Richtungen eingeschränkt; die Energieniveaus werden diskret und hängen von der Größe ab. Graphen, eine einzelne Kohlenstofflage, zeigt Elektronen mit linearer Dispersion. Topologische Isolatoren leiten nur an ihrer Oberfläche.",
+    "sample": "Quantenpunkte aus demselben Halbleiter leuchten je nach Größe blau, grün oder rot.",
+    "worked": "Kleinere Punkte schränken die Elektronen stärker ein, die Energielücke wird größer und das Licht kurzwelliger. Das nutzt man in QLED-Bildschirmen.",
+    "exercises": [
+     "Schätze die Energieverschiebung eines Quantenpunkts mit dem Potentialtopfmodell ab.",
+     "Warum ist Graphen ein besonderes Material?",
+     "Was ist ein topologischer Isolator?",
+     "Wie stellt man Quantentöpfe her?",
+     "Nenne Anwendungen von Quantenpunkten."
+    ],
+    "test": [
+     "Was bestimmt die Eigenschaften von Nanostrukturen?",
+     "Wie hängen die Niveaus eines Quantenpunkts von seiner Größe ab?",
+     "Warum leuchten kleinere Quantenpunkte blauer?",
+     "Was ist Graphen?",
+     "Wo leiten topologische Isolatoren?"
+    ],
+    "steps": [
+     "Bestimme die Abmessungen der Struktur.",
+     "Schätze die Einschränkungsenergie ab.",
+     "Vergleiche mit der Bandlücke.",
+     "Zum Schluss: Leite die Farbe ab."
+    ],
+    "answers": [
+     "Quanteneffekte",
+     "kleinere Punkte haben größere Abstände",
+     "die Energielücke wird größer",
+     "eine einzelne Kohlenstofflage",
+     "nur an der Oberfläche"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Kernmodelle und Kernreaktionen",
+    "theory": "Das Tröpfchenmodell beschreibt Bindungsenergien und Kernspaltung, das Schalenmodell erklärt besonders stabile Kerne mit magischen Zahlen 2, 8, 20, 28, 50, 82 und 126 durch eine starke Spin-Bahn-Kopplung. Kernreaktionen charakterisiert man durch Wirkungsquerschnitte und Q-Werte. In Sternen erzeugen Fusionsreaktionen wie der pp-Zyklus und der CNO-Zyklus die Energie.",
+    "sample": "Blei-208 hat 82 Protonen und 126 Neutronen.",
+    "worked": "Beide Zahlen sind magisch. Blei-208 ist deshalb doppelt magisch und besonders stabil.",
+    "exercises": [
+     "Erkläre die magischen Zahlen mit dem Schalenmodell.",
+     "Berechne den Q-Wert einer Kernreaktion aus Massentabellen.",
+     "Was ist ein Wirkungsquerschnitt?",
+     "Beschreibe den pp-Zyklus in der Sonne.",
+     "Warum spaltet Uran-235 mit langsamen Neutronen leichter?"
+    ],
+    "test": [
+     "Was beschreibt das Tröpfchenmodell?",
+     "Was erklärt das Schalenmodell?",
+     "Warum ist Blei-208 besonders stabil?",
+     "Wodurch charakterisiert man Kernreaktionen?",
+     "Welche Fusionszyklen laufen in Sternen?"
+    ],
+    "steps": [
+     "Bestimme Protonen- und Neutronenzahl.",
+     "Vergleiche mit den magischen Zahlen.",
+     "Berechne den Q-Wert.",
+     "Beurteile die Stabilität."
+    ],
+    "answers": [
+     "Bindungsenergien und Kernspaltung",
+     "magische Zahlen",
+     "es ist doppelt magisch",
+     "durch Wirkungsquerschnitte und Q-Werte",
+     "pp-Zyklus und CNO-Zyklus"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Das Standardmodell der Teilchenphysik",
+    "theory": "Das Standardmodell beschreibt die Materie durch sechs Quarks und sechs Leptonen in drei Generationen sowie drei Wechselwirkungen, die durch Austauschteilchen vermittelt werden: Photon (elektromagnetisch), W- und Z-Bosonen (schwach) und Gluonen (stark). Das Higgs-Boson, 2012 am CERN entdeckt, erklärt die Massen der Elementarteilchen. Die Gravitation ist nicht enthalten.",
+    "sample": "Ein Proton besteht aus zwei Up-Quarks und einem Down-Quark.",
+    "worked": "Die Ladungen addieren sich zu 2/3 + 2/3 − 1/3 = +1. Der Großteil der Protonmasse stammt aus der Bindungsenergie der Gluonen.",
+    "exercises": [
+     "Bestimme die Quarkzusammensetzung und Ladung des Neutrons.",
+     "Ordne die Leptonen den drei Generationen zu.",
+     "Welche Wechselwirkung vermittelt den Betazerfall?",
+     "Was bewies die Entdeckung des Higgs-Bosons?",
+     "Welche offenen Fragen beantwortet das Standardmodell nicht?"
+    ],
+    "test": [
+     "Woraus besteht die Materie im Standardmodell?",
+     "Welches Teilchen vermittelt die starke Wechselwirkung?",
+     "Woraus besteht ein Proton?",
+     "Wann wurde das Higgs-Boson entdeckt?",
+     "Welche Kraft fehlt im Standardmodell?"
+    ],
+    "steps": [
+     "Bestimme die Quarks des Hadrons.",
+     "Addiere die Ladungen.",
+     "Prüfe Baryonen- und Leptonenzahl.",
+     "Bestimme die beteiligte Wechselwirkung."
+    ],
+    "answers": [
+     "aus Quarks und Leptonen",
+     "das Gluon",
+     "aus zwei Up- und einem Down-Quark",
+     "2012",
+     "die Gravitation"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "Erhaltungssätze und Symmetrien",
+    "theory": "Nach dem Noether-Theorem gehört zu jeder kontinuierlichen Symmetrie eine Erhaltungsgröße: Zeittranslation zur Energie, Raumtranslation zum Impuls, Drehung zum Drehimpuls. In der Teilchenphysik gelten zusätzlich Erhaltung von Ladung, Baryonenzahl und Leptonenzahlen. Die schwache Wechselwirkung verletzt die Paritätssymmetrie, wie Wu 1957 am Betazerfall von Kobalt-60 zeigte.",
+    "sample": "Ist der Zerfall p → e⁺ + γ möglich?",
+    "worked": "Er erhält Ladung und Energie, verletzt aber Baryonenzahl und Leptonenzahl. Er wurde nie beobachtet; die Lebensdauer des Protons liegt über 10³⁴ Jahren.",
+    "exercises": [
+     "Formuliere das Noether-Theorem.",
+     "Prüfe die Reaktion n → p + e⁻ + ν̄_e auf alle Erhaltungssätze.",
+     "Beschreibe das Experiment von Wu.",
+     "Welche Größe ist mit der Drehsymmetrie verknüpft?",
+     "Was ist CP-Verletzung?"
+    ],
+    "test": [
+     "Was besagt das Noether-Theorem?",
+     "Welche Erhaltungsgröße gehört zur Zeittranslation?",
+     "Warum ist der Beispielzerfall verboten?",
+     "Welche Symmetrie verletzt die schwache Wechselwirkung?",
+     "Wer wies die Paritätsverletzung nach?"
+    ],
+    "steps": [
+     "Liste die Quantenzahlen vor der Reaktion.",
+     "Liste sie nach der Reaktion.",
+     "Vergleiche jede Erhaltungsgröße.",
+     "Entscheide über Erlaubtheit."
+    ],
+    "answers": [
+     "zu jeder kontinuierlichen Symmetrie gehört eine Erhaltungsgröße",
+     "die Energie",
+     "er verletzt Baryonen- und Leptonenzahl",
+     "die Parität",
+     "Chien-Shiung Wu"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "Teilchenbeschleuniger und Detektoren",
+    "theory": "Um kleine Strukturen aufzulösen und schwere Teilchen zu erzeugen, braucht man hohe Energien. Linearbeschleuniger und Synchrotrone beschleunigen Teilchen mit elektrischen Hochfrequenzfeldern und führen sie mit Magneten auf Bahnen. Detektoren bestehen aus Schichten: Spurdetektoren messen Impulse im Magnetfeld, Kalorimeter Energien, Myonkammern außen die durchdringenden Myonen. Am FAIR-Beschleunigerzentrum in Darmstadt werden Ionen und Antiprotonen erforscht.",
+    "sample": "Am LHC kollidieren Protonen mit je 6,8 TeV.",
+    "worked": "Die Schwerpunktsenergie beträgt 13,6 TeV. Ihre De-Broglie-Wellenlänge ist so klein, dass Strukturen weit unter der Protongröße aufgelöst werden.",
+    "exercises": [
+     "Erkläre den Aufbau eines Synchrotrons.",
+     "Warum sind Collider-Experimente energetisch günstiger als Fixed-Target-Experimente?",
+     "Beschreibe die Schichten eines Teilchendetektors.",
+     "Wie bestimmt man den Impuls einer Teilchenspur?",
+     "Welche Forschung wird bei FAIR in Darmstadt betrieben?"
+    ],
+    "test": [
+     "Warum braucht man hohe Energien?",
+     "Womit führt man Teilchen im Synchrotron auf Bahnen?",
+     "Wie groß ist die Schwerpunktsenergie im Beispiel?",
+     "Was messen Kalorimeter?",
+     "Wo liegt das FAIR-Zentrum?"
+    ],
+    "steps": [
+     "Bestimme die Strahlenergie.",
+     "Berechne die Schwerpunktsenergie.",
+     "Schätze die Auflösung über die Wellenlänge ab.",
+     "Ordne die Detektorkomponenten zu."
+    ],
+    "answers": [
+     "um kleine Strukturen aufzulösen und schwere Teilchen zu erzeugen",
+     "mit Magneten",
+     "13,6 TeV",
+     "Energien",
+     "in Darmstadt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "Neutrinos und offene Fragen",
+    "theory": "Neutrinos wechselwirken nur schwach und durchdringen die Erde fast ungehindert. Neutrino-Oszillationen zeigen, dass sie eine kleine Masse haben, was über das ursprüngliche Standardmodell hinausgeht. Weitere offene Fragen sind die Natur der Dunklen Materie und Dunklen Energie, die Asymmetrie von Materie und Antimaterie und die Vereinigung von Quantentheorie und Gravitation.",
+    "sample": "Von der Sonne kommen pro Sekunde etwa 6 · 10¹⁰ Neutrinos durch jeden Quadratzentimeter der Erde.",
+    "worked": "Fast alle fliegen ungestört hindurch. Nur riesige Detektoren registrieren wenige Ereignisse pro Tag; so wurde das Sonnenneutrinoproblem durch Oszillationen gelöst.",
+    "exercises": [
+     "Erkläre Neutrino-Oszillationen qualitativ.",
+     "Warum sind Neutrinodetektoren so groß?",
+     "Was war das Sonnenneutrinoproblem?",
+     "Welche Belege gibt es für Dunkle Materie?",
+     "Warum gibt es im Universum mehr Materie als Antimaterie?"
+    ],
+    "test": [
+     "Wie wechselwirken Neutrinos?",
+     "Was zeigen Neutrino-Oszillationen?",
+     "Wie viele Sonnenneutrinos treffen pro Sekunde einen Quadratzentimeter?",
+     "Wie wurde das Sonnenneutrinoproblem gelöst?",
+     "Nenne eine offene Frage der Physik."
+    ],
+    "steps": [
+     "Beschreibe die Beobachtung.",
+     "Vergleiche mit der Vorhersage.",
+     "Formuliere die Erklärung.",
+     "Nenne Konsequenzen für das Standardmodell."
+    ],
+    "answers": [
+     "nur schwach",
+     "dass Neutrinos Masse haben",
+     "etwa 6 · 10¹⁰",
+     "durch Neutrino-Oszillationen",
+     "die Natur der Dunklen Materie"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "Wechselwirkung von Strahlung mit Materie",
+    "theory": "Geladene Teilchen verlieren beim Durchgang durch Materie Energie vor allem durch Ionisation; die Bethe-Formel beschreibt den Energieverlust pro Weg, der kurz vor dem Stillstand stark ansteigt (Bragg-Peak). Photonen wechselwirken über Photoeffekt, Comptonstreuung und Paarbildung; ihre Intensität nimmt exponentiell ab, I = I₀ e^(−µx). Diese Prozesse bestimmen Detektordesign, Abschirmung und Strahlentherapie.",
+    "sample": "In der Protonentherapie wird die Energie so gewählt, dass der Bragg-Peak genau im Tumor liegt.",
+    "worked": "Davor wird wenig Energie abgegeben, dahinter fast keine. So schont man das umliegende Gewebe besser als mit Röntgenstrahlung.",
+    "exercises": [
+     "Erkläre den Bragg-Peak.",
+     "Welche Photonenwechselwirkung dominiert bei 1 MeV in Blei?",
+     "Berechne die Halbwertsdicke aus µ.",
+     "Ab welcher Energie ist Paarbildung möglich?",
+     "Warum eignen sich Protonen für die Tumortherapie?"
+    ],
+    "test": [
+     "Wie verlieren geladene Teilchen Energie in Materie?",
+     "Was ist der Bragg-Peak?",
+     "Wie wechselwirken Photonen mit Materie?",
+     "Wie nimmt die Photonenintensität ab?",
+     "Warum nutzt man in der Therapie den Bragg-Peak?"
+    ],
+    "steps": [
+     "Bestimme Teilchenart und Energie.",
+     "Wähle den dominierenden Prozess.",
+     "Berechne Reichweite oder Abschwächung.",
+     "Bewerte die Anwendung."
+    ],
+    "answers": [
+     "vor allem durch Ionisation",
+     "das Maximum des Energieverlusts kurz vor dem Stillstand",
+     "über Photoeffekt, Comptonstreuung und Paarbildung",
+     "exponentiell",
+     "um gesundes Gewebe zu schonen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "Fortgeschrittenen-Praktikum",
+    "theory": "Im Fortgeschrittenen-Praktikum führen Studierende komplexere Versuche durch, oft an Forschungsgeräten: Kernspinresonanz, Zeeman-Effekt, Mößbauer-Spektroskopie, Supraleitung, Gammaspektroskopie oder Halbleiterdetektoren. Sie bereiten sich mit Fachliteratur vor, arbeiten weitgehend selbstständig und präsentieren ihre Ergebnisse in ausführlichen Berichten und Kolloquien.",
+    "sample": "Beim Versuch zur Kernspinresonanz wird die Resonanzfrequenz von Protonen in einem Magnetfeld von 0,5 T gemessen.",
+    "worked": "Sie liegt bei etwa 21,3 MHz. Aus dem Verhältnis von Frequenz und Feld erhält man das gyromagnetische Verhältnis des Protons.",
+    "exercises": [
+     "Bereite den Versuch Kernspinresonanz mit Fachliteratur vor.",
+     "Bestimme das gyromagnetische Verhältnis aus Messwerten.",
+     "Erkläre das Prinzip der Gammaspektroskopie.",
+     "Wie misst man die Sprungtemperatur eines Supraleiters?",
+     "Gestalte ein Versuchskolloquium."
+    ],
+    "test": [
+     "Was kennzeichnet das Fortgeschrittenen-Praktikum?",
+     "Welche Resonanzfrequenz haben Protonen bei 0,5 T?",
+     "Was erhält man aus Frequenz und Feld?",
+     "Wie präsentiert man die Ergebnisse?",
+     "Nenne einen typischen Versuch."
+    ],
+    "steps": [
+     "Erarbeite die theoretischen Grundlagen.",
+     "Danach: Plane die Messung.",
+     "Führe sie selbstständig durch.",
+     "Werte aus und präsentiere."
+    ],
+    "answers": [
+     "komplexere, selbstständig durchgeführte Versuche",
+     "etwa 21,3 MHz",
+     "das gyromagnetische Verhältnis",
+     "in Berichten und Kolloquien",
+     "die Kernspinresonanz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Wahlpflicht: Astrophysik, Biophysik und Computational Physics",
+    "theory": "Im Wahlpflichtbereich vertiefen Studierende ein Gebiet nach Interesse. In Frankfurt gehören dazu unter anderem Astrophysik, Biophysik, Theoretische Physik schwerer Ionen und Computational Physics. Die Module verbinden Vorlesungen mit Seminaren und bereiten auf die Bachelorarbeit in einer Arbeitsgruppe vor.",
+    "sample": "Eine Studentin wählt Computational Physics und simuliert ein Vielteilchensystem mit Molekulardynamik.",
+    "worked": "Sie lernt numerische Integrationsverfahren, parallele Programmierung und statistische Auswertung. Das bereitet sie auf eine Bachelorarbeit in einer theoretischen Arbeitsgruppe vor.",
+    "exercises": [
+     "Vergleiche zwei Wahlpflichtgebiete und ihre Inhalte.",
+     "Was untersucht die Biophysik?",
+     "Welche Methoden lernt man in Computational Physics?",
+     "Warum ist Frankfurt für die Schwerionenphysik bedeutend?",
+     "Wie wählt man ein Gebiet für die Bachelorarbeit?"
+    ],
+    "test": [
+     "Welche Wahlpflichtgebiete gibt es in Frankfurt?",
+     "Welche Lehrformen verbinden die Module?",
+     "Was simuliert die Studentin im Beispiel?",
+     "Worauf bereitet der Wahlpflichtbereich vor?",
+     "Was lernt man in Computational Physics?"
+    ],
+    "steps": [
+     "Informiere dich über die Arbeitsgruppen.",
+     "Wähle nach Interesse und Vorwissen.",
+     "Besuche Vorlesung und Seminar.",
+     "Knüpfe Kontakt für die Bachelorarbeit."
+    ],
+    "answers": [
+     "Astrophysik, Biophysik, Schwerionenphysik, Computational Physics",
+     "Vorlesungen und Seminare",
+     "ein Vielteilchensystem mit Molekulardynamik",
+     "auf die Bachelorarbeit",
+     "numerische Verfahren und Auswertung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Astrophysik: Sternaufbau und kompakte Objekte",
+    "theory": "Sterne sind Gaskugeln im hydrostatischen Gleichgewicht: Der Gasdruck hält der Gravitation stand. Die Energie entsteht durch Kernfusion im Zentrum und wird durch Strahlung und Konvektion nach außen transportiert. Am Ende ihrer Entwicklung werden Sterne zu Weißen Zwergen, Neutronensternen oder Schwarzen Löchern; Weiße Zwerge und Neutronensterne werden durch den Entartungsdruck von Elektronen bzw. Neutronen stabilisiert.",
+    "sample": "Ein Weißer Zwerg kann höchstens etwa 1,4 Sonnenmassen haben (Chandrasekhar-Grenze).",
+    "worked": "Darüber kann der Entartungsdruck der Elektronen die Gravitation nicht mehr aufhalten. Der Stern kollabiert weiter, etwa zu einem Neutronenstern.",
+    "exercises": [
+     "Stelle die Gleichung des hydrostatischen Gleichgewichts auf.",
+     "Schätze die Zentraltemperatur der Sonne ab.",
+     "Was ist Entartungsdruck?",
+     "Erkläre die Chandrasekhar-Grenze qualitativ.",
+     "Wie entdeckt man Neutronensterne als Pulsare?"
+    ],
+    "test": [
+     "Was hält einen Stern im Gleichgewicht?",
+     "Wie wird Energie im Stern transportiert?",
+     "Wie groß ist die Chandrasekhar-Grenze?",
+     "Was stabilisiert Weiße Zwerge?",
+     "In welche Objekte enden Sterne?"
+    ],
+    "steps": [
+     "Formuliere die Gleichgewichtsbedingung.",
+     "Schätze Druck und Temperatur ab.",
+     "Bestimme den Energietransport.",
+     "Leite das Endstadium ab."
+    ],
+    "answers": [
+     "Gasdruck gegen Gravitation",
+     "durch Strahlung und Konvektion",
+     "etwa 1,4 Sonnenmassen",
+     "der Entartungsdruck der Elektronen",
+     "Weiße Zwerge, Neutronensterne, Schwarze Löcher"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Kosmologie",
+    "theory": "Die moderne Kosmologie beschreibt das Universum mit der Allgemeinen Relativitätstheorie und den Friedmann-Gleichungen. Beobachtungen der Hintergrundstrahlung, der Galaxienverteilung und entfernter Supernovae ergeben ein Universum aus etwa 5 % normaler Materie, 27 % Dunkler Materie und 68 % Dunkler Energie. Die Expansion beschleunigt sich. Die Häufigkeit leichter Elemente bestätigt die primordiale Nukleosynthese in den ersten Minuten.",
+    "sample": "Weit entfernte Supernovae vom Typ Ia erscheinen schwächer als in einem Universum mit gebremster Expansion erwartet.",
+    "worked": "Sie sind weiter entfernt, also hat sich die Expansion beschleunigt. Für diese Entdeckung gab es 2011 den Nobelpreis.",
+    "exercises": [
+     "Erkläre die Rolle von Supernovae Ia als Standardkerzen.",
+     "Welche Informationen liefert die Hintergrundstrahlung?",
+     "Was ist primordiale Nukleosynthese?",
+     "Welche Belege gibt es für Dunkle Materie in Galaxien?",
+     "Was beschreiben die Friedmann-Gleichungen?"
+    ],
+    "test": [
+     "Womit beschreibt man das Universum?",
+     "Wie setzt sich das Universum zusammen?",
+     "Was zeigten entfernte Supernovae Ia?",
+     "Was bestätigt die Häufigkeit leichter Elemente?",
+     "Wie verhält sich die Expansion heute?"
+    ],
+    "steps": [
+     "Nenne die Beobachtung.",
+     "Vergleiche mit Modellvorhersagen.",
+     "Bestimme die Modellparameter.",
+     "Deute das Ergebnis kosmologisch."
+    ],
+    "answers": [
+     "mit der Allgemeinen Relativitätstheorie und den Friedmann-Gleichungen",
+     "5 % Materie, 27 % Dunkle Materie, 68 % Dunkle Energie",
+     "eine beschleunigte Expansion",
+     "die primordiale Nukleosynthese",
+     "sie beschleunigt sich"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Biophysik und Physik schwerer Ionen",
+    "theory": "Die Biophysik untersucht biologische Systeme mit physikalischen Methoden: Strukturaufklärung von Proteinen durch Röntgenkristallographie und Kryo-Elektronenmikroskopie, Mechanik von Membranen und molekularen Motoren, elektrische Signale in Nervenzellen. Die Schwerionenphysik erzeugt in Kollisionen schwerer Kerne bei extrem hohen Temperaturen ein Quark-Gluon-Plasma, einen Zustand wie im frühen Universum; Frankfurt ist eng mit GSI und FAIR in Darmstadt verbunden.",
+    "sample": "In Kollisionen von Goldkernen werden Temperaturen von über zwei Billionen Kelvin erreicht.",
+    "worked": "Dabei lösen sich Protonen und Neutronen in freie Quarks und Gluonen auf. Das Plasma verhält sich wie eine nahezu ideale Flüssigkeit.",
+    "exercises": [
+     "Beschreibe das Prinzip der Kryo-Elektronenmikroskopie.",
+     "Wie erzeugen Nervenzellen elektrische Signale?",
+     "Was ist ein Quark-Gluon-Plasma?",
+     "Welche Rolle spielt FAIR für die Frankfurter Physik?",
+     "Wie arbeiten molekulare Motoren?"
+    ],
+    "test": [
+     "Womit beschäftigt sich die Biophysik?",
+     "Mit welchen Methoden klärt man Proteinstrukturen auf?",
+     "Welche Temperaturen erreichen Goldkern-Kollisionen?",
+     "Was entsteht dabei?",
+     "Mit welchen Forschungszentren ist Frankfurt verbunden?"
+    ],
+    "steps": [
+     "Zuerst: Wähle das System.",
+     "Wähle die physikalische Methode.",
+     "Beschreibe die Messung.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "biologische Systeme mit physikalischen Methoden",
+     "Röntgenkristallographie und Kryo-Elektronenmikroskopie",
+     "über zwei Billionen Kelvin",
+     "ein Quark-Gluon-Plasma",
+     "mit GSI und FAIR in Darmstadt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Wissenschaftliches Arbeiten und Bachelorarbeit",
+    "theory": "Die Bachelorarbeit ist eine eigenständige Forschungsarbeit in einer Arbeitsgruppe über mehrere Monate. Man recherchiert den Stand der Forschung, formuliert eine Fragestellung, führt Experimente, Rechnungen oder Simulationen durch und schreibt eine wissenschaftliche Arbeit mit Einleitung, Grundlagen, Methoden, Ergebnissen und Diskussion. Gute wissenschaftliche Praxis verlangt korrektes Zitieren, nachvollziehbare Daten und Ehrlichkeit bei Ergebnissen.",
+    "sample": "Ein Student findet nach drei Monaten, dass seine Messergebnisse nicht zur erwarteten Theorie passen.",
+    "worked": "Er dokumentiert die Abweichung, prüft systematische Fehler und diskutiert mögliche Ursachen. Auch ein unerwartetes Ergebnis ist ein wissenschaftlicher Beitrag.",
+    "exercises": [
+     "Formuliere eine präzise Forschungsfrage für eine Bachelorarbeit.",
+     "Erstelle eine Gliederung einer physikalischen Abschlussarbeit.",
+     "Wie recherchiert man Fachliteratur effizient?",
+     "Was gehört zur guten wissenschaftlichen Praxis?",
+     "Bereite einen 20-minütigen Abschlussvortrag vor."
+    ],
+    "test": [
+     "Was ist die Bachelorarbeit?",
+     "Welche Kapitel hat eine wissenschaftliche Arbeit?",
+     "Wie geht man mit unerwarteten Ergebnissen um?",
+     "Was verlangt gute wissenschaftliche Praxis?",
+     "Womit beginnt die Arbeit an der Bachelorarbeit?"
+    ],
+    "steps": [
+     "Recherchiere den Forschungsstand.",
+     "Formuliere die Fragestellung.",
+     "Führe die Untersuchung durch.",
+     "Schreibe und verteidige die Arbeit."
+    ],
+    "answers": [
+     "eine eigenständige Forschungsarbeit",
+     "Einleitung, Grundlagen, Methoden, Ergebnisse, Diskussion",
+     "dokumentieren, prüfen und diskutieren",
+     "korrektes Zitieren, nachvollziehbare Daten, Ehrlichkeit",
+     "mit der Recherche des Forschungsstands"
+    ]
+   }
+  }
+ }
+}

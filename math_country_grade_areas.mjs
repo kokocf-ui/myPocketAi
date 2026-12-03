@@ -76,6 +76,15 @@ export function mathCountryStudyYears({country,stage,years=[]}={}){
  // map these selector years 1..3 to uni-ba-1..3.
  if(code==='RO')return ['I','II','III'].map((r,i)=>({id:String(i+1),ro:'Licență Matematică · anul '+r,
   en:'Mathematics bachelor · Year '+(i+1),curriculumVerified:false,nationalYearVerified:false}));
+ // Germany: Bachelor Mathematik (6 semesters, 180 CP); selector years 1..3 -> pack grades uni-ba-1..3.
+ if(code==='DE')return [1,2,3].map(n=>({id:String(n),ro:'Bachelor Mathematik · '+n+'. Studienjahr',
+  en:'Mathematics bachelor · Year '+n,curriculumVerified:false,nationalYearVerified:false}));
+ // France: Licence de mathématiques (3 years, 180 ECTS, Sorbonne Université); selector years 1..3 -> pack grades uni-ba-1..3.
+ if(code==='FR')return [1,2,3].map(n=>({id:String(n),ro:'Licence Mathématiques · L'+n,
+  en:'Mathematics licence · L'+n,curriculumVerified:false,nationalYearVerified:false}));
+ // Italy: Laurea in Matematica (Sapienza, classe L-01, 3 years); selector years 1..3 -> pack grades uni-ba-1..3.
+ if(code==='IT')return [1,2,3].map(n=>({id:String(n),ro:'Laurea in Matematica · anno '+n,
+  en:'Mathematics bachelor · Year '+n,curriculumVerified:false,nationalYearVerified:false}));
  // University years added for History/Geography (higher-education-year-N,
  // university-year-N, universitate-anul-N) are not mathematics programmes: keep the
  // mathematics selector years 1..N, which the decoupled university packs use.

@@ -1,0 +1,889 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CP",
+ "version": "9a779a4aaa6bcfe22f345e5770595db789f704871169192d815524acedefea27",
+ "source": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 2 (arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024, annexe 4, en vigueur depuis la rentrée 2025) : nombres, calcul et résolution de problèmes ; grandeurs et mesures ; espace et géométrie ; organisation et gestion de données",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · CP",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Les nombres jusqu’à 20",
+   "keys": [
+    "eu-year-fr-beginner-cp-l01",
+    "eu-year-fr-beginner-cp-l02",
+    "eu-year-fr-beginner-cp-l03",
+    "eu-year-fr-beginner-cp-l04",
+    "eu-year-fr-beginner-cp-l05",
+    "eu-year-fr-beginner-cp-l06"
+   ]
+  },
+  {
+   "title": "Additionner et soustraire",
+   "keys": [
+    "eu-year-fr-beginner-cp-l07",
+    "eu-year-fr-beginner-cp-l08",
+    "eu-year-fr-beginner-cp-l09",
+    "eu-year-fr-beginner-cp-l10",
+    "eu-year-fr-beginner-cp-l11",
+    "eu-year-fr-beginner-cp-l12"
+   ]
+  },
+  {
+   "title": "Résoudre des problèmes",
+   "keys": [
+    "eu-year-fr-beginner-cp-l13",
+    "eu-year-fr-beginner-cp-l14",
+    "eu-year-fr-beginner-cp-l15",
+    "eu-year-fr-beginner-cp-l16",
+    "eu-year-fr-beginner-cp-l17",
+    "eu-year-fr-beginner-cp-l18"
+   ]
+  },
+  {
+   "title": "Grandeurs, géométrie et données",
+   "keys": [
+    "eu-year-fr-beginner-cp-l19",
+    "eu-year-fr-beginner-cp-l20",
+    "eu-year-fr-beginner-cp-l21",
+    "eu-year-fr-beginner-cp-l22",
+    "eu-year-fr-beginner-cp-l23",
+    "eu-year-fr-beginner-cp-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cp-l01": {
+   "fr": {
+    "title": "Compter jusqu’à 10",
+    "theory": "Pour compter des objets, on dit un nombre pour chaque objet, sans en oublier et sans compter deux fois le même. Le dernier nombre dit donne la quantité. On peut écrire les nombres de 0 à 10 en chiffres.",
+    "sample": "Il y a des pommes : une, deux, trois, quatre, cinq. Il y a 5 pommes.",
+    "worked": "On touche chaque pomme une seule fois en disant un nombre. Le dernier nombre dit est 5 : il y a donc 5 pommes.",
+    "exercises": [
+     "Compte les doigts d’une main.",
+     "Dessine 7 ronds.",
+     "Compte les crayons de ta trousse.",
+     "Écris en chiffres : huit.",
+     "Montre 4 avec tes doigts."
+    ],
+    "test": [
+     "Combien de doigts sur deux mains ?",
+     "Écris le nombre qui vient après 6.",
+     "Écris le nombre qui vient avant 3.",
+     "Combien de roues a un vélo ?",
+     "Écris en chiffres : neuf."
+    ],
+    "steps": [
+     "Touche chaque objet une seule fois.",
+     "Dis un nombre pour chaque objet.",
+     "Le dernier nombre dit est la quantité."
+    ],
+    "answers": [
+     "10",
+     "7",
+     "2",
+     "2",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l02": {
+   "fr": {
+    "title": "Les nombres jusqu’à 20",
+    "theory": "Après 10, on continue : 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. Un nombre comme 14, c’est une dizaine (10) et 4 unités. Les nombres de 11 à 16 ont des noms spéciaux : onze, douze, treize, quatorze, quinze, seize.",
+    "sample": "14 = 10 + 4 : une dizaine et quatre unités.",
+    "worked": "On fait un paquet de 10 jetons, puis on ajoute 4 jetons seuls. On a 14 jetons : 1 dizaine et 4 unités.",
+    "exercises": [
+     "Écris les nombres de 10 à 20.",
+     "Écris en chiffres : quinze.",
+     "Décompose 17 en dizaine et unités.",
+     "Quel nombre est 10 + 6 ?",
+     "Range : 18, 12, 15."
+    ],
+    "test": [
+     "Combien de dizaines dans 13 ?",
+     "Combien d’unités dans 19 ?",
+     "Écris en chiffres : douze.",
+     "Quel nombre vient après 19 ?",
+     "Quel nombre est 10 + 8 ?"
+    ],
+    "steps": [
+     "Fais un paquet de 10.",
+     "Compte les objets qui restent.",
+     "Écris dizaine puis unités."
+    ],
+    "answers": [
+     "1",
+     "9",
+     "12",
+     "20",
+     "18"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l03": {
+   "fr": {
+    "title": "Comparer et ranger des nombres",
+    "theory": "Pour comparer deux nombres, on regarde lequel est le plus grand. On utilise les signes : < (plus petit que), > (plus grand que), = (égal). Ranger, c’est mettre les nombres dans l’ordre, du plus petit au plus grand.",
+    "sample": "8 < 12 car 8 vient avant 12 quand on compte.",
+    "worked": "En comptant, on dit 8 avant 12 : 8 est plus petit. La pointe du signe < est tournée vers le plus petit nombre.",
+    "exercises": [
+     "Compare : 5 et 9.",
+     "Compare : 16 et 11.",
+     "Range du plus petit au plus grand : 7, 3, 10.",
+     "Range du plus grand au plus petit : 14, 20, 17.",
+     "Écris un nombre plus grand que 15."
+    ],
+    "test": [
+     "Complète avec < ou > : 6 … 4.",
+     "Complète avec < ou > : 13 … 18.",
+     "Quel est le plus grand : 19 ou 9 ?",
+     "Quel est le plus petit : 11 ou 14 ?",
+     "Complète : 10 … 10."
+    ],
+    "steps": [
+     "Dis les deux nombres en comptant.",
+     "Celui qui vient en premier est le plus petit.",
+     "Pour finir : Écris le bon signe."
+    ],
+    "answers": [
+     ">",
+     "<",
+     "19",
+     "11",
+     "="
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l04": {
+   "fr": {
+    "title": "La file numérique",
+    "theory": "La file numérique est une bande où les nombres sont écrits dans l’ordre. Elle aide à trouver le nombre suivant, le nombre précédent et à avancer ou reculer. Avancer de 2, c’est sauter deux cases vers la droite.",
+    "sample": "Sur la file, de 7 on avance de 3 : 8, 9, 10. On arrive à 10.",
+    "worked": "On part de la case 7 et on saute trois cases vers la droite : 8, 9, 10. Le résultat est 10.",
+    "exercises": [
+     "Trouve le nombre après 11.",
+     "Trouve le nombre avant 15.",
+     "Pars de 4 et avance de 5.",
+     "Pars de 12 et recule de 3.",
+     "Complète : 5, 6, …, 8."
+    ],
+    "test": [
+     "Après 9 vient ?",
+     "Avant 20 vient ?",
+     "De 6, avance de 4 : ?",
+     "De 10, recule de 2 : ?",
+     "Complète : 13, 14, … ?"
+    ],
+    "steps": [
+     "Pose ton doigt sur le nombre de départ.",
+     "Saute une case à la fois.",
+     "Lis le nombre d’arrivée."
+    ],
+    "answers": [
+     "10",
+     "19",
+     "10",
+     "8",
+     "15"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l05": {
+   "fr": {
+    "title": "Les nombres jusqu’à 60",
+    "theory": "On compte par dizaines : 10, 20, 30, 40, 50, 60. Un nombre comme 34, c’est 3 dizaines et 4 unités. On écrit d’abord le chiffre des dizaines, puis celui des unités.",
+    "sample": "34 = 30 + 4 : trois dizaines et quatre unités.",
+    "worked": "On fait 3 paquets de 10 et on ajoute 4 objets seuls. Le chiffre 3 est celui des dizaines, le 4 celui des unités.",
+    "exercises": [
+     "Compte de 10 en 10 jusqu’à 60.",
+     "Décompose 47.",
+     "Écris le nombre : 5 dizaines et 2 unités.",
+     "Écris en chiffres : vingt-huit.",
+     "Range : 41, 14, 40."
+    ],
+    "test": [
+     "Combien de dizaines dans 56 ?",
+     "Quel nombre est 3 dizaines et 0 unité ?",
+     "Écris en chiffres : trente-six.",
+     "Quel nombre vient après 39 ?",
+     "Quel est le chiffre des unités de 52 ?"
+    ],
+    "steps": [
+     "Compte les paquets de 10.",
+     "Compte les unités seules.",
+     "Écris dizaines puis unités."
+    ],
+    "answers": [
+     "5",
+     "30",
+     "36",
+     "40",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l06": {
+   "fr": {
+    "title": "Les nombres jusqu’à 100",
+    "theory": "Après 60, on dit soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90), puis cent (100). Par exemple, 75 se dit soixante-quinze : 60 + 15. 100, c’est 10 dizaines.",
+    "sample": "75 se dit soixante-quinze : soixante et quinze.",
+    "worked": "En français, 75 se lit 60 + 15. Mais pour l’écrire, on regarde les dizaines : 7 dizaines et 5 unités.",
+    "exercises": [
+     "Écris en chiffres : quatre-vingt-trois.",
+     "Écris en lettres : 71.",
+     "Décompose 92 en dizaines et unités.",
+     "Complète : 98, 99, …",
+     "Compte de 10 en 10 de 60 à 100."
+    ],
+    "test": [
+     "Écris en chiffres : soixante-dix-huit.",
+     "Combien de dizaines dans 100 ?",
+     "Quel nombre vient après 79 ?",
+     "Écris en chiffres : quatre-vingt-dix.",
+     "Combien d’unités dans 84 ?"
+    ],
+    "steps": [
+     "D’abord : Lis le nombre.",
+     "Cherche les dizaines.",
+     "Écris dizaines puis unités."
+    ],
+    "answers": [
+     "78",
+     "10",
+     "80",
+     "90",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l07": {
+   "fr": {
+    "title": "Le sens de l’addition",
+    "theory": "Additionner, c’est réunir ou ajouter des quantités. On utilise le signe + et le signe =. Le résultat de l’addition s’appelle la somme. On peut changer l’ordre : 3 + 5 = 5 + 3.",
+    "sample": "Léa a 3 billes, elle en gagne 4. Elle a 3 + 4 = 7 billes.",
+    "worked": "On réunit les 3 billes et les 4 billes gagnées. On compte tout : 7. La somme est 7.",
+    "exercises": [
+     "Calcule 2 + 5.",
+     "Calcule 6 + 3.",
+     "Calcule 4 + 4.",
+     "Écris une addition qui donne 9.",
+     "Dessine 5 + 2 avec des ronds."
+    ],
+    "test": [
+     "Calcule 1 + 7.",
+     "Calcule 5 + 5.",
+     "Calcule 3 + 6.",
+     "Calcule 0 + 8.",
+     "Calcule 2 + 2."
+    ],
+    "steps": [
+     "Représente la première quantité.",
+     "Ensuite : Ajoute la deuxième.",
+     "Pour finir : Compte le tout."
+    ],
+    "answers": [
+     "8",
+     "10",
+     "9",
+     "8",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l08": {
+   "fr": {
+    "title": "Les compléments à 10",
+    "theory": "Les compléments à 10 sont les paires de nombres qui font 10 : 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5. Les connaître par cœur aide à calculer vite.",
+    "sample": "7 + 3 = 10. Il manque 3 pour aller de 7 à 10.",
+    "worked": "On part de 7 et on compte jusqu’à 10 : 8, 9, 10. On a ajouté 3 : le complément de 7 à 10 est 3.",
+    "exercises": [
+     "Combien pour aller de 6 à 10 ?",
+     "Combien pour aller de 2 à 10 ?",
+     "Complète : 4 + … = 10.",
+     "Complète : … + 1 = 10.",
+     "Écris toutes les paires qui font 10."
+    ],
+    "test": [
+     "Complète : 8 + … = 10.",
+     "Complète : 5 + … = 10.",
+     "Complète : 3 + … = 10.",
+     "Complète : … + 9 = 10.",
+     "Complète : 0 + … = 10."
+    ],
+    "steps": [
+     "Pars du nombre donné.",
+     "Ensuite : Compte jusqu’à 10.",
+     "Le nombre de sauts est le complément."
+    ],
+    "answers": [
+     "2",
+     "5",
+     "7",
+     "1",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l09": {
+   "fr": {
+    "title": "Le sens de la soustraction",
+    "theory": "Soustraire, c’est enlever une quantité ou chercher un écart. On utilise le signe −. Le résultat s’appelle la différence. Avec 8 − 3, on part de 8 et on enlève 3.",
+    "sample": "Tom a 8 bonbons, il en mange 3. Il lui reste 8 − 3 = 5 bonbons.",
+    "worked": "On part de 8 bonbons et on en barre 3. On compte ceux qui restent : 5.",
+    "exercises": [
+     "Calcule 7 − 2.",
+     "Calcule 9 − 4.",
+     "Calcule 10 − 6.",
+     "Écris une soustraction qui donne 3.",
+     "Dessine 6 − 1 avec des ronds barrés."
+    ],
+    "test": [
+     "Calcule 5 − 1.",
+     "Calcule 10 − 3.",
+     "Calcule 8 − 8.",
+     "Calcule 6 − 4.",
+     "Calcule 9 − 0."
+    ],
+    "steps": [
+     "Dessine la quantité de départ.",
+     "Barre ce qu’on enlève.",
+     "Compte ce qui reste."
+    ],
+    "answers": [
+     "4",
+     "7",
+     "0",
+     "2",
+     "9"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l10": {
+   "fr": {
+    "title": "Calculer jusqu’à 20",
+    "theory": "Pour calculer 8 + 5, on peut passer par 10 : 8 + 2 = 10, puis 10 + 3 = 13. On utilise aussi les doubles : 6 + 6 = 12, donc 6 + 7 = 13.",
+    "sample": "8 + 5 = 8 + 2 + 3 = 10 + 3 = 13.",
+    "worked": "On découpe 5 en 2 et 3. Avec 2, on complète 8 jusqu’à 10. Puis on ajoute les 3 restants : 13.",
+    "exercises": [
+     "Calcule 9 + 4 en passant par 10.",
+     "Calcule 7 + 6.",
+     "Calcule 15 − 5.",
+     "Calcule 13 − 3.",
+     "Calcule 6 + 6 puis 6 + 7."
+    ],
+    "test": [
+     "Calcule 9 + 3.",
+     "Calcule 8 + 4.",
+     "Calcule 14 − 4.",
+     "Calcule 7 + 7.",
+     "Calcule 18 − 8."
+    ],
+    "steps": [
+     "Complète d’abord à 10.",
+     "Ajoute ce qui reste.",
+     "Vérifie en recomptant."
+    ],
+    "answers": [
+     "12",
+     "12",
+     "10",
+     "14",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l11": {
+   "fr": {
+    "title": "Les doubles et les moitiés",
+    "theory": "Le double d’un nombre, c’est ce nombre ajouté à lui-même : le double de 4 est 4 + 4 = 8. La moitié, c’est partager en deux parts égales : la moitié de 8 est 4.",
+    "sample": "Le double de 5 est 10. La moitié de 10 est 5.",
+    "worked": "On met 5 jetons et encore 5 jetons : 10. Pour la moitié de 10, on fait deux tas égaux : 5 et 5.",
+    "exercises": [
+     "Trouve le double de 3.",
+     "Trouve le double de 6.",
+     "Trouve la moitié de 6.",
+     "Trouve la moitié de 12.",
+     "Écris les doubles de 1 à 10."
+    ],
+    "test": [
+     "Double de 2 ?",
+     "Double de 7 ?",
+     "Moitié de 4 ?",
+     "Moitié de 20 ?",
+     "Double de 10 ?"
+    ],
+    "steps": [
+     "Pour le double, ajoute le nombre à lui-même.",
+     "Pour la moitié, fais deux parts égales.",
+     "Vérifie : moitié + moitié = le nombre."
+    ],
+    "answers": [
+     "4",
+     "14",
+     "2",
+     "10",
+     "20"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l12": {
+   "fr": {
+    "title": "Ajouter et retirer des dizaines",
+    "theory": "Pour ajouter 10 à un nombre, le chiffre des dizaines augmente de 1 : 24 + 10 = 34. Pour retirer 10, il diminue de 1 : 47 − 10 = 37. Le chiffre des unités ne change pas.",
+    "sample": "35 + 10 = 45 et 35 − 10 = 25.",
+    "worked": "Dans 35, il y a 3 dizaines. On ajoute une dizaine : 4 dizaines, toujours 5 unités : 45.",
+    "exercises": [
+     "Calcule 22 + 10.",
+     "Calcule 56 − 10.",
+     "Calcule 40 + 20.",
+     "Calcule 70 − 30.",
+     "Calcule 13 + 10 + 10."
+    ],
+    "test": [
+     "Calcule 61 + 10.",
+     "Calcule 38 − 10.",
+     "Calcule 50 + 30.",
+     "Calcule 90 − 40.",
+     "Calcule 15 + 20."
+    ],
+    "steps": [
+     "Regarde le chiffre des dizaines.",
+     "Ajoute ou retire 1 pour chaque dizaine.",
+     "Pour finir : Garde les unités."
+    ],
+    "answers": [
+     "71",
+     "28",
+     "80",
+     "50",
+     "35"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l13": {
+   "fr": {
+    "title": "Résoudre un problème d’ajout",
+    "theory": "Pour résoudre un problème, on lit l’histoire, on cherche ce qu’on demande, on fait un dessin ou un schéma, puis on calcule. On termine par une phrase réponse.",
+    "sample": "Sami a 6 images. Sa sœur lui en donne 5. Combien d’images a-t-il maintenant ?",
+    "worked": "On ajoute les images reçues : 6 + 5 = 11. Phrase réponse : Sami a maintenant 11 images.",
+    "exercises": [
+     "Il y a 4 oiseaux, 3 arrivent. Combien d’oiseaux ?",
+     "Lina a 9 perles, elle en achète 6. Combien en a-t-elle ?",
+     "Dans un bus, il y a 12 enfants, 5 montent. Combien ?",
+     "Écris une phrase réponse pour 7 + 2 = 9.",
+     "Invente un problème d’ajout."
+    ],
+    "test": [
+     "Quel calcul pour 5 pommes et 3 pommes ?",
+     "Combien font 5 et 3 pommes ?",
+     "Que faut-il écrire à la fin ?",
+     "Que fait-on avant de calculer ?",
+     "Combien font 10 et 4 billes ?"
+    ],
+    "steps": [
+     "Lis l’histoire deux fois.",
+     "Dessine la situation.",
+     "Ensuite : Calcule attentivement tout ton travail.",
+     "Écris une phrase réponse."
+    ],
+    "answers": [
+     "5 + 3",
+     "8",
+     "une phrase réponse",
+     "on dessine ou on fait un schéma",
+     "14"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l14": {
+   "fr": {
+    "title": "Résoudre un problème de retrait",
+    "theory": "Dans un problème de retrait, une quantité diminue : on perd, on donne, on mange. On utilise la soustraction. On vérifie que la réponse est plus petite que la quantité de départ.",
+    "sample": "Il y a 15 gâteaux. Les enfants en mangent 7. Combien en reste-t-il ?",
+    "worked": "On enlève 7 à 15 : 15 − 7 = 8. Il reste 8 gâteaux, c’est bien moins que 15.",
+    "exercises": [
+     "Il y a 10 ballons, 4 s’envolent. Combien restent ?",
+     "Noé a 13 euros, il dépense 3 euros. Combien lui reste-t-il ?",
+     "Il y a 18 élèves, 6 partent. Combien restent ?",
+     "Vérifie : la réponse est-elle plus petite ?",
+     "Invente un problème de retrait."
+    ],
+    "test": [
+     "Quel calcul pour 9 cerises moins 2 mangées ?",
+     "Combien reste-t-il de cerises ?",
+     "Le reste est-il plus petit que le départ ?",
+     "Quel signe pour un retrait ?",
+     "Combien font 20 moins 5 ?"
+    ],
+    "steps": [
+     "Repère la quantité de départ.",
+     "Repère ce qu’on enlève.",
+     "Ensuite : Soustrais.",
+     "Vérifie le résultat."
+    ],
+    "answers": [
+     "9 − 2",
+     "7",
+     "oui",
+     "−",
+     "15"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l15": {
+   "fr": {
+    "title": "Chercher un complément",
+    "theory": "Parfois, on connaît le départ et l’arrivée, et on cherche ce qui manque. On peut compter à partir du départ jusqu’à l’arrivée, ou faire une soustraction.",
+    "sample": "Julie a 7 timbres. Elle veut en avoir 12. Combien doit-elle en trouver ?",
+    "worked": "De 7 à 12, on compte : 8, 9, 10, 11, 12, soit 5 sauts. Elle doit trouver 5 timbres (12 − 7 = 5).",
+    "exercises": [
+     "Il a 6 billes, il en veut 10. Combien manque-t-il ?",
+     "Il faut 15 chaises, il y en a 9. Combien manque-t-il ?",
+     "De 14 à 20, combien ?",
+     "Écris le calcul pour : 8 + ? = 13.",
+     "Invente un problème de complément."
+    ],
+    "test": [
+     "De 5 à 9, combien ?",
+     "Complète : 11 + ? = 16.",
+     "De 10 à 18, combien ?",
+     "Complète : ? + 4 = 12.",
+     "Quel calcul peut aider : addition ou soustraction ?"
+    ],
+    "steps": [
+     "Repère le départ et l’arrivée.",
+     "Compte les sauts de l’un à l’autre.",
+     "Vérifie avec une addition."
+    ],
+    "answers": [
+     "4",
+     "5",
+     "8",
+     "8",
+     "les deux"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l16": {
+   "fr": {
+    "title": "Problèmes de partage et de groupements",
+    "theory": "Partager, c’est distribuer également entre plusieurs personnes. Grouper, c’est faire des paquets de même taille. Au CP, on résout ces problèmes avec des dessins et des additions répétées.",
+    "sample": "12 bonbons partagés entre 3 enfants : chacun en a 4.",
+    "worked": "On distribue un bonbon à chacun, chacun son tour, jusqu’à ce qu’il n’en reste plus. Chaque enfant reçoit 4 bonbons.",
+    "exercises": [
+     "Partage 10 cartes entre 2 enfants.",
+     "Fais des paquets de 3 avec 9 crayons.",
+     "Combien de roues pour 4 vélos ?",
+     "Partage 8 pommes entre 4 enfants.",
+     "Combien font 5 + 5 + 5 ?"
+    ],
+    "test": [
+     "6 gâteaux pour 2 enfants : combien chacun ?",
+     "Combien de paquets de 2 avec 8 billes ?",
+     "Combien de pattes pour 3 chats ?",
+     "Combien font 2 + 2 + 2 ?",
+     "15 images pour 3 enfants : combien chacun ?"
+    ],
+    "steps": [
+     "D’abord : Dessine les objets.",
+     "Distribue un par un.",
+     "Compte ce que chacun a reçu."
+    ],
+    "answers": [
+     "3",
+     "4",
+     "12",
+     "6",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l17": {
+   "fr": {
+    "title": "Les problèmes en deux étapes",
+    "theory": "Certains problèmes demandent deux calculs. On résout d’abord une première question, puis on utilise le résultat pour la seconde. Un schéma aide à ne rien oublier.",
+    "sample": "Max a 5 billes. Il en gagne 4, puis en perd 2. Combien en a-t-il ?",
+    "worked": "Première étape : 5 + 4 = 9. Deuxième étape : 9 − 2 = 7. Max a 7 billes.",
+    "exercises": [
+     "Il y a 8 enfants, 3 arrivent, puis 2 partent. Combien ?",
+     "Léo a 10 euros, il gagne 5 euros puis dépense 4 euros. Combien lui reste-t-il ?",
+     "Écris les deux calculs pour : 6 + 4 puis − 3.",
+     "Dessine un problème en deux étapes.",
+     "Invente un problème en deux étapes."
+    ],
+    "test": [
+     "Combien font 3 + 3 puis − 1 ?",
+     "Combien font 10 − 4 puis + 2 ?",
+     "Combien d’étapes dans l’exemple ?",
+     "Quel est le résultat de la première étape de l’exemple ?",
+     "Combien font 7 + 5 puis − 2 ?"
+    ],
+    "steps": [
+     "Lis tout le problème.",
+     "Fais la première étape.",
+     "Utilise son résultat pour la seconde.",
+     "Écris une phrase réponse."
+    ],
+    "answers": [
+     "5",
+     "8",
+     "2",
+     "9",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l18": {
+   "fr": {
+    "title": "Problèmes de comparaison",
+    "theory": "Comparer deux quantités, c’est chercher qui en a le plus et de combien. On peut aligner les objets deux à deux : ceux qui restent sans partenaire montrent l’écart. On calcule l’écart avec une soustraction.",
+    "sample": "Inès a 9 cartes, Hugo en a 6. Inès a 3 cartes de plus que Hugo.",
+    "worked": "On aligne les cartes deux à deux : 6 paires, et il reste 3 cartes à Inès. L’écart est 9 − 6 = 3.",
+    "exercises": [
+     "Paul a 8 billes, Zoé en a 5. Qui en a le plus ?",
+     "De combien Paul a-t-il plus de billes que Zoé ?",
+     "Une tour a 12 cubes, une autre 7. Quel écart ?",
+     "Dessine deux files de jetons et compare-les.",
+     "Invente un problème avec « de plus que »."
+    ],
+    "test": [
+     "Qui a le plus : 10 ou 4 ?",
+     "Quel est l’écart entre 10 et 4 ?",
+     "Quel calcul trouve l’écart ?",
+     "Quel est l’écart entre 15 et 11 ?",
+     "Si deux enfants ont 7 cartes chacun, quel écart ?"
+    ],
+    "steps": [
+     "D’abord : Aligne les objets deux à deux.",
+     "Ensuite : Compte ceux qui restent seuls.",
+     "Pour finir : Vérifie avec une soustraction."
+    ],
+    "answers": [
+     "10",
+     "6",
+     "une soustraction",
+     "4",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l19": {
+   "fr": {
+    "title": "Mesurer des longueurs",
+    "theory": "Pour comparer des longueurs, on peut placer les objets côte à côte. Pour mesurer, on utilise une règle graduée en centimètres (cm). On place le zéro de la règle au bout de l’objet.",
+    "sample": "Le crayon posé sur la règle mesure 12 cm.",
+    "worked": "On place le 0 de la règle au bout du crayon et on lit le nombre à l’autre bout : 12. Le crayon mesure 12 cm.",
+    "exercises": [
+     "Mesure ta gomme.",
+     "Mesure ton crayon.",
+     "Trace un trait de 8 cm.",
+     "Range trois crayons du plus court au plus long.",
+     "Compare deux bandes de papier."
+    ],
+    "test": [
+     "Avec quoi mesure-t-on une longueur ?",
+     "Où place-t-on le zéro ?",
+     "Quelle unité utilise-t-on ?",
+     "Un trait de 5 cm est-il plus long qu’un trait de 9 cm ?",
+     "Combien de cm entre 0 et 7 sur la règle ?"
+    ],
+    "steps": [
+     "Place le zéro au bout de l’objet.",
+     "Garde la règle bien droite.",
+     "Lis le nombre à l’autre bout."
+    ],
+    "answers": [
+     "une règle",
+     "au bout de l’objet",
+     "le centimètre",
+     "non",
+     "7"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l20": {
+   "fr": {
+    "title": "La monnaie",
+    "theory": "En France, on utilise l’euro (€). Il existe des pièces de 1 € et 2 € et des billets de 5 €, 10 €, 20 €. Pour payer, on peut faire une même somme de plusieurs façons.",
+    "sample": "Pour payer 7 €, on donne 5 € + 2 €.",
+    "worked": "On prend un billet de 5 € et une pièce de 2 € : 5 + 2 = 7. On a bien 7 €.",
+    "exercises": [
+     "Fais 8 € avec des pièces et des billets.",
+     "Fais 15 € de deux façons.",
+     "Combien font 10 € + 5 € ?",
+     "Un livre coûte 12 €. Tu as 10 €. Combien manque-t-il ?",
+     "Combien de pièces de 2 € pour faire 10 € ?"
+    ],
+    "test": [
+     "Quelle est la monnaie en France ?",
+     "Combien font 2 € + 2 € + 1 € ?",
+     "Combien font 20 € + 10 € ?",
+     "Combien de pièces de 1 € dans 5 € ?",
+     "Combien font 5 € + 5 € ?"
+    ],
+    "steps": [
+     "Repère la somme à payer.",
+     "Choisis les billets les plus grands possibles.",
+     "Complète avec des pièces."
+    ],
+    "answers": [
+     "l’euro",
+     "5 €",
+     "30 €",
+     "5",
+     "10 €"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l21": {
+   "fr": {
+    "title": "Se repérer dans le temps",
+    "theory": "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Une année a 12 mois. On lit l’heure sur une horloge : la petite aiguille montre les heures.",
+    "sample": "La petite aiguille est sur 3, la grande sur 12 : il est 3 heures.",
+    "worked": "Quand la grande aiguille est sur 12, c’est une heure juste. La petite aiguille indique l’heure : 3 heures.",
+    "exercises": [
+     "Récite les jours de la semaine.",
+     "Quel jour vient après jeudi ?",
+     "Cite les mois de l’année.",
+     "Dessine une horloge qui montre 8 heures.",
+     "Quel est ton jour préféré et pourquoi ?"
+    ],
+    "test": [
+     "Combien de jours dans une semaine ?",
+     "Quel jour vient avant mardi ?",
+     "Combien de mois dans une année ?",
+     "Quelle aiguille montre l’heure ?",
+     "Quel jour vient après dimanche ?"
+    ],
+    "steps": [
+     "Regarde la grande aiguille.",
+     "Si elle est sur 12, c’est une heure juste.",
+     "Lis la petite aiguille."
+    ],
+    "answers": [
+     "7",
+     "lundi",
+     "12",
+     "la petite aiguille",
+     "lundi"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l22": {
+   "fr": {
+    "title": "Se repérer dans l’espace",
+    "theory": "Pour situer un objet, on utilise des mots : devant, derrière, à gauche, à droite, au-dessus, en dessous, entre. On peut aussi suivre un chemin sur un quadrillage avec des flèches.",
+    "sample": "Le chat est sous la table, à droite de la chaise.",
+    "worked": "On regarde où est le chat par rapport à la table (sous) et par rapport à la chaise (à droite).",
+    "exercises": [
+     "Dis ce qui est à ta gauche.",
+     "Place un livre au-dessus de ta trousse.",
+     "Décris où est la porte de la classe.",
+     "Suis le chemin : → → ↑ sur un quadrillage.",
+     "Dessine une balle entre deux arbres."
+    ],
+    "test": [
+     "Quel mot pour l’opposé de « devant » ?",
+     "Quel mot pour l’opposé de « au-dessus » ?",
+     "Avec quelle main écris-tu ?",
+     "Que veut dire la flèche ↑ ?",
+     "Quel mot pour « au milieu de deux objets » ?"
+    ],
+    "steps": [
+     "Choisis un objet de repère.",
+     "Regarde la position de l’objet.",
+     "Pour finir : Dis le bon mot."
+    ],
+    "answers": [
+     "derrière",
+     "en dessous",
+     "selon l’élève (souvent la droite)",
+     "monter d’une case",
+     "entre"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l23": {
+   "fr": {
+    "title": "Les figures planes",
+    "theory": "On reconnaît des figures : le carré (4 côtés égaux et 4 coins droits), le rectangle (4 côtés et 4 coins droits), le triangle (3 côtés), le cercle (rond, sans côté). On les trace avec une règle.",
+    "sample": "Une fenêtre a souvent la forme d’un rectangle ; une part de pizza, d’un triangle.",
+    "worked": "On compte les côtés : la fenêtre a 4 côtés et des coins droits, c’est un rectangle. La part de pizza a 3 côtés : triangle.",
+    "exercises": [
+     "Dessine un carré.",
+     "Dessine un triangle.",
+     "Trouve un objet rond dans la classe.",
+     "Combien de côtés a un rectangle ?",
+     "Colorie les triangles d’un dessin."
+    ],
+    "test": [
+     "Combien de côtés a un triangle ?",
+     "Le cercle a-t-il des côtés ?",
+     "Combien de coins a un carré ?",
+     "Quelle figure a 4 côtés égaux ?",
+     "Quelle forme a une roue ?"
+    ],
+    "steps": [
+     "D’abord : Compte les côtés.",
+     "Ensuite : Regarde les coins.",
+     "Pour finir : Nomme la figure."
+    ],
+    "answers": [
+     "3",
+     "non",
+     "4",
+     "le carré",
+     "un cercle"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l24": {
+   "fr": {
+    "title": "Lire un tableau simple",
+    "theory": "Un tableau range des informations en lignes et en colonnes. Pour lire une information, on cherche la bonne ligne et la bonne colonne. On peut compter avec des bâtons dans un tableau.",
+    "sample": "Tableau : chats 3, chiens 5, poissons 2. Le plus grand nombre d’animaux, ce sont les chiens.",
+    "worked": "On lit chaque case : 3, 5, 2. Le plus grand nombre est 5, celui des chiens.",
+    "exercises": [
+     "Fais un tableau des couleurs préférées de la classe.",
+     "Lis combien il y a de poissons.",
+     "Range les animaux du plus nombreux au moins nombreux.",
+     "Calcule le total de ton propre tableau.",
+     "Ajoute une ligne au tableau."
+    ],
+    "test": [
+     "Combien de chats ?",
+     "Combien de chiens ?",
+     "Quel animal est le moins nombreux ?",
+     "Combien d’animaux en tout ?",
+     "Combien de chiens de plus que de chats ?"
+    ],
+    "steps": [
+     "Cherche la bonne ligne.",
+     "Lis le nombre dans la case.",
+     "Compare ou additionne si besoin."
+    ],
+    "answers": [
+     "3",
+     "5",
+     "les poissons",
+     "10",
+     "2"
+    ]
+   }
+  }
+ }
+}

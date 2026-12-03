@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M1",
+ "version": "07605dd723dd416ea5ecd0420f2f26741e0d77d00c277bf84d63a4500c2fe4e9",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 221/2025, dal 2026/27) e previgenti (DM 254/2012): Scienze della natura",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Biologia · Classe prima secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Cellule e tessuti",
+   "keys": [
+    "eu-year-it-lower-m1-l01",
+    "eu-year-it-lower-m1-l02",
+    "eu-year-it-lower-m1-l03",
+    "eu-year-it-lower-m1-l04",
+    "eu-year-it-lower-m1-l05",
+    "eu-year-it-lower-m1-l06",
+    "eu-year-it-lower-m1-l07",
+    "eu-year-it-lower-m1-l08"
+   ]
+  },
+  {
+   "title": "Fisiologia umana",
+   "keys": [
+    "eu-year-it-lower-m1-l09",
+    "eu-year-it-lower-m1-l10",
+    "eu-year-it-lower-m1-l11",
+    "eu-year-it-lower-m1-l12",
+    "eu-year-it-lower-m1-l13",
+    "eu-year-it-lower-m1-l14",
+    "eu-year-it-lower-m1-l15",
+    "eu-year-it-lower-m1-l16"
+   ]
+  },
+  {
+   "title": "Ecologia e biodiversità",
+   "keys": [
+    "eu-year-it-lower-m1-l17",
+    "eu-year-it-lower-m1-l18",
+    "eu-year-it-lower-m1-l19",
+    "eu-year-it-lower-m1-l20",
+    "eu-year-it-lower-m1-l21",
+    "eu-year-it-lower-m1-l22",
+    "eu-year-it-lower-m1-l23",
+    "eu-year-it-lower-m1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m1-l01": {
+   "it": {
+    "title": "La cellula e le sue strutture",
+    "theory": "La disciplina della Biologia studia la cellula e le sue strutture con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la cellula e le sue strutture, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la cellula e le sue strutture nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la cellula e le sue strutture nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La cellula e le sue strutture e il suo ruolo nella disciplina. (La cellula e le sue strutture)",
+     "Quali sono le caratteristiche principali di La cellula e le sue strutture che si devono ricordare? (La cellula e le sue strutture)",
+     "Cita un esempio concreto di La cellula e le sue strutture nello studio della disciplina. (La cellula e le sue strutture)",
+     "Perché La cellula e le sue strutture è importante? Rispondi in una frase chiara. (La cellula e le sue strutture)",
+     "Indica con quali parole chiave si può descrivere La cellula e le sue strutture e il suo concetto. (La cellula e le sue strutture)"
+    ],
+    "test": [
+     "Cosa si intende per La cellula e le sue strutture nel linguaggio della disciplina? (La cellula e le sue strutture)",
+     "Quale frase definisce correttamente La cellula e le sue strutture tra le seguenti? (La cellula e le sue strutture)",
+     "Come si applica La cellula e le sue strutture in un esempio concreto di studio? (La cellula e le sue strutture)",
+     "Quale passaggio è essenziale quando si lavora con La cellula e le sue strutture? (La cellula e le sue strutture)",
+     "Racconta in due battute il motivo per cui La cellula e le sue strutture ha un ruolo centrale. (La cellula e le sue strutture)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La cellula e le sue strutture e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La cellula e le sue strutture al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La cellula e le sue strutture.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La cellula e le sue strutture e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La cellula e le sue strutture",
+     "proprietà di La cellula e le sue strutture",
+     "esempio di La cellula e le sue strutture",
+     "importanza di La cellula e le sue strutture",
+     "verifica di La cellula e le sue strutture"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l02": {
+   "it": {
+    "title": "Il nucleo e il DNA",
+    "theory": "La disciplina della Biologia studia il nucleo e il dna con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il nucleo e il dna, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il nucleo e il dna nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il nucleo e il dna nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il nucleo e il DNA e il suo ruolo nella disciplina. (Il nucleo e il DNA)",
+     "Quali sono le caratteristiche principali di Il nucleo e il DNA che si devono ricordare? (Il nucleo e il DNA)",
+     "Cita un esempio concreto di Il nucleo e il DNA nello studio della disciplina. (Il nucleo e il DNA)",
+     "Perché Il nucleo e il DNA è importante? Rispondi in una frase chiara. (Il nucleo e il DNA)",
+     "Indica con quali parole chiave si può descrivere Il nucleo e il DNA e il suo concetto. (Il nucleo e il DNA)"
+    ],
+    "test": [
+     "Cosa si intende per Il nucleo e il DNA nel linguaggio della disciplina? (Il nucleo e il DNA)",
+     "Quale frase definisce correttamente Il nucleo e il DNA tra le seguenti? (Il nucleo e il DNA)",
+     "Come si applica Il nucleo e il DNA in un esempio concreto di studio? (Il nucleo e il DNA)",
+     "Quale passaggio è essenziale quando si lavora con Il nucleo e il DNA? (Il nucleo e il DNA)",
+     "Racconta in due battute il motivo per cui Il nucleo e il DNA ha un ruolo centrale. (Il nucleo e il DNA)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il nucleo e il DNA e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il nucleo e il DNA al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il nucleo e il DNA.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il nucleo e il DNA e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il nucleo e il DNA",
+     "proprietà di Il nucleo e il DNA",
+     "esempio di Il nucleo e il DNA",
+     "importanza di Il nucleo e il DNA",
+     "verifica di Il nucleo e il DNA"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l03": {
+   "it": {
+    "title": "Le organelle e le funzioni",
+    "theory": "La disciplina della Biologia studia le organelle e le funzioni con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le organelle e le funzioni, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le organelle e le funzioni nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le organelle e le funzioni nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le organelle e le funzioni e il suo ruolo nella disciplina. (Le organelle e le funzioni)",
+     "Quali sono le caratteristiche principali di Le organelle e le funzioni che si devono ricordare? (Le organelle e le funzioni)",
+     "Cita un esempio concreto di Le organelle e le funzioni nello studio della disciplina. (Le organelle e le funzioni)",
+     "Perché Le organelle e le funzioni è importante? Rispondi in una frase chiara. (Le organelle e le funzioni)",
+     "Indica con quali parole chiave si può descrivere Le organelle e le funzioni e il suo concetto. (Le organelle e le funzioni)"
+    ],
+    "test": [
+     "Cosa si intende per Le organelle e le funzioni nel linguaggio della disciplina? (Le organelle e le funzioni)",
+     "Quale frase definisce correttamente Le organelle e le funzioni tra le seguenti? (Le organelle e le funzioni)",
+     "Come si applica Le organelle e le funzioni in un esempio concreto di studio? (Le organelle e le funzioni)",
+     "Quale passaggio è essenziale quando si lavora con Le organelle e le funzioni? (Le organelle e le funzioni)",
+     "Racconta in due battute il motivo per cui Le organelle e le funzioni ha un ruolo centrale. (Le organelle e le funzioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le organelle e le funzioni e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le organelle e le funzioni al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le organelle e le funzioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le organelle e le funzioni e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le organelle e le funzioni",
+     "proprietà di Le organelle e le funzioni",
+     "esempio di Le organelle e le funzioni",
+     "importanza di Le organelle e le funzioni",
+     "verifica di Le organelle e le funzioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l04": {
+   "it": {
+    "title": "Le cellule specializzate",
+    "theory": "La disciplina della Biologia studia le cellule specializzate con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le cellule specializzate, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le cellule specializzate nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le cellule specializzate nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le cellule specializzate e il suo ruolo nella disciplina. (Le cellule specializzate)",
+     "Quali sono le caratteristiche principali di Le cellule specializzate che si devono ricordare? (Le cellule specializzate)",
+     "Cita un esempio concreto di Le cellule specializzate nello studio della disciplina. (Le cellule specializzate)",
+     "Perché Le cellule specializzate è importante? Rispondi in una frase chiara. (Le cellule specializzate)",
+     "Indica con quali parole chiave si può descrivere Le cellule specializzate e il suo concetto. (Le cellule specializzate)"
+    ],
+    "test": [
+     "Cosa si intende per Le cellule specializzate nel linguaggio della disciplina? (Le cellule specializzate)",
+     "Quale frase definisce correttamente Le cellule specializzate tra le seguenti? (Le cellule specializzate)",
+     "Come si applica Le cellule specializzate in un esempio concreto di studio? (Le cellule specializzate)",
+     "Quale passaggio è essenziale quando si lavora con Le cellule specializzate? (Le cellule specializzate)",
+     "Racconta in due battute il motivo per cui Le cellule specializzate ha un ruolo centrale. (Le cellule specializzate)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le cellule specializzate e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le cellule specializzate al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le cellule specializzate.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le cellule specializzate e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le cellule specializzate",
+     "proprietà di Le cellule specializzate",
+     "esempio di Le cellule specializzate",
+     "importanza di Le cellule specializzate",
+     "verifica di Le cellule specializzate"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l05": {
+   "it": {
+    "title": "I tessuti animali",
+    "theory": "La disciplina della Biologia studia i tessuti animali con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i tessuti animali, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i tessuti animali nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i tessuti animali nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I tessuti animali e il suo ruolo nella disciplina. (I tessuti animali)",
+     "Quali sono le caratteristiche principali di I tessuti animali che si devono ricordare? (I tessuti animali)",
+     "Cita un esempio concreto di I tessuti animali nello studio della disciplina. (I tessuti animali)",
+     "Perché I tessuti animali è importante? Rispondi in una frase chiara. (I tessuti animali)",
+     "Indica con quali parole chiave si può descrivere I tessuti animali e il suo concetto. (I tessuti animali)"
+    ],
+    "test": [
+     "Cosa si intende per I tessuti animali nel linguaggio della disciplina? (I tessuti animali)",
+     "Quale frase definisce correttamente I tessuti animali tra le seguenti? (I tessuti animali)",
+     "Come si applica I tessuti animali in un esempio concreto di studio? (I tessuti animali)",
+     "Quale passaggio è essenziale quando si lavora con I tessuti animali? (I tessuti animali)",
+     "Racconta in due battute il motivo per cui I tessuti animali ha un ruolo centrale. (I tessuti animali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I tessuti animali e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I tessuti animali al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I tessuti animali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I tessuti animali e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I tessuti animali",
+     "proprietà di I tessuti animali",
+     "esempio di I tessuti animali",
+     "importanza di I tessuti animali",
+     "verifica di I tessuti animali"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l06": {
+   "it": {
+    "title": "I tessuti vegetali",
+    "theory": "La disciplina della Biologia studia i tessuti vegetali con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i tessuti vegetali, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i tessuti vegetali nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i tessuti vegetali nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I tessuti vegetali e il suo ruolo nella disciplina. (I tessuti vegetali)",
+     "Quali sono le caratteristiche principali di I tessuti vegetali che si devono ricordare? (I tessuti vegetali)",
+     "Cita un esempio concreto di I tessuti vegetali nello studio della disciplina. (I tessuti vegetali)",
+     "Perché I tessuti vegetali è importante? Rispondi in una frase chiara. (I tessuti vegetali)",
+     "Indica con quali parole chiave si può descrivere I tessuti vegetali e il suo concetto. (I tessuti vegetali)"
+    ],
+    "test": [
+     "Cosa si intende per I tessuti vegetali nel linguaggio della disciplina? (I tessuti vegetali)",
+     "Quale frase definisce correttamente I tessuti vegetali tra le seguenti? (I tessuti vegetali)",
+     "Come si applica I tessuti vegetali in un esempio concreto di studio? (I tessuti vegetali)",
+     "Quale passaggio è essenziale quando si lavora con I tessuti vegetali? (I tessuti vegetali)",
+     "Racconta in due battute il motivo per cui I tessuti vegetali ha un ruolo centrale. (I tessuti vegetali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I tessuti vegetali e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I tessuti vegetali al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I tessuti vegetali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I tessuti vegetali e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I tessuti vegetali",
+     "proprietà di I tessuti vegetali",
+     "esempio di I tessuti vegetali",
+     "importanza di I tessuti vegetali",
+     "verifica di I tessuti vegetali"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l07": {
+   "it": {
+    "title": "Gli organi e i sistemi",
+    "theory": "La disciplina della Biologia studia gli organi e i sistemi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di gli organi e i sistemi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di gli organi e i sistemi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di gli organi e i sistemi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Gli organi e i sistemi e il suo ruolo nella disciplina. (Gli organi e i sistemi)",
+     "Quali sono le caratteristiche principali di Gli organi e i sistemi che si devono ricordare? (Gli organi e i sistemi)",
+     "Cita un esempio concreto di Gli organi e i sistemi nello studio della disciplina. (Gli organi e i sistemi)",
+     "Perché Gli organi e i sistemi è importante? Rispondi in una frase chiara. (Gli organi e i sistemi)",
+     "Indica con quali parole chiave si può descrivere Gli organi e i sistemi e il suo concetto. (Gli organi e i sistemi)"
+    ],
+    "test": [
+     "Cosa si intende per Gli organi e i sistemi nel linguaggio della disciplina? (Gli organi e i sistemi)",
+     "Quale frase definisce correttamente Gli organi e i sistemi tra le seguenti? (Gli organi e i sistemi)",
+     "Come si applica Gli organi e i sistemi in un esempio concreto di studio? (Gli organi e i sistemi)",
+     "Quale passaggio è essenziale quando si lavora con Gli organi e i sistemi? (Gli organi e i sistemi)",
+     "Racconta in due battute il motivo per cui Gli organi e i sistemi ha un ruolo centrale. (Gli organi e i sistemi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Gli organi e i sistemi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Gli organi e i sistemi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Gli organi e i sistemi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Gli organi e i sistemi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Gli organi e i sistemi",
+     "proprietà di Gli organi e i sistemi",
+     "esempio di Gli organi e i sistemi",
+     "importanza di Gli organi e i sistemi",
+     "verifica di Gli organi e i sistemi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l08": {
+   "it": {
+    "title": "La coordinazione delle funzioni",
+    "theory": "La disciplina della Biologia studia la coordinazione delle funzioni con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la coordinazione delle funzioni, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la coordinazione delle funzioni nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la coordinazione delle funzioni nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La coordinazione delle funzioni e il suo ruolo nella disciplina. (La coordinazione delle funzioni)",
+     "Quali sono le caratteristiche principali di La coordinazione delle funzioni che si devono ricordare? (La coordinazione delle funzioni)",
+     "Cita un esempio concreto di La coordinazione delle funzioni nello studio della disciplina. (La coordinazione delle funzioni)",
+     "Perché La coordinazione delle funzioni è importante? Rispondi in una frase chiara. (La coordinazione delle funzioni)",
+     "Indica con quali parole chiave si può descrivere La coordinazione delle funzioni e il suo concetto. (La coordinazione delle funzioni)"
+    ],
+    "test": [
+     "Cosa si intende per La coordinazione delle funzioni nel linguaggio della disciplina? (La coordinazione delle funzioni)",
+     "Quale frase definisce correttamente La coordinazione delle funzioni tra le seguenti? (La coordinazione delle funzioni)",
+     "Come si applica La coordinazione delle funzioni in un esempio concreto di studio? (La coordinazione delle funzioni)",
+     "Quale passaggio è essenziale quando si lavora con La coordinazione delle funzioni? (La coordinazione delle funzioni)",
+     "Racconta in due battute il motivo per cui La coordinazione delle funzioni ha un ruolo centrale. (La coordinazione delle funzioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La coordinazione delle funzioni e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La coordinazione delle funzioni al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La coordinazione delle funzioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La coordinazione delle funzioni e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La coordinazione delle funzioni",
+     "proprietà di La coordinazione delle funzioni",
+     "esempio di La coordinazione delle funzioni",
+     "importanza di La coordinazione delle funzioni",
+     "verifica di La coordinazione delle funzioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l09": {
+   "it": {
+    "title": "Il sistema circolatorio",
+    "theory": "La disciplina della Biologia studia il sistema circolatorio con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema circolatorio, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema circolatorio nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema circolatorio nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema circolatorio e il suo ruolo nella disciplina. (Il sistema circolatorio)",
+     "Quali sono le caratteristiche principali di Il sistema circolatorio che si devono ricordare? (Il sistema circolatorio)",
+     "Cita un esempio concreto di Il sistema circolatorio nello studio della disciplina. (Il sistema circolatorio)",
+     "Perché Il sistema circolatorio è importante? Rispondi in una frase chiara. (Il sistema circolatorio)",
+     "Indica con quali parole chiave si può descrivere Il sistema circolatorio e il suo concetto. (Il sistema circolatorio)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema circolatorio nel linguaggio della disciplina? (Il sistema circolatorio)",
+     "Quale frase definisce correttamente Il sistema circolatorio tra le seguenti? (Il sistema circolatorio)",
+     "Come si applica Il sistema circolatorio in un esempio concreto di studio? (Il sistema circolatorio)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema circolatorio? (Il sistema circolatorio)",
+     "Racconta in due battute il motivo per cui Il sistema circolatorio ha un ruolo centrale. (Il sistema circolatorio)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema circolatorio e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema circolatorio al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema circolatorio.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema circolatorio e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema circolatorio",
+     "proprietà di Il sistema circolatorio",
+     "esempio di Il sistema circolatorio",
+     "importanza di Il sistema circolatorio",
+     "verifica di Il sistema circolatorio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l10": {
+   "it": {
+    "title": "Il sistema respiratorio",
+    "theory": "La disciplina della Biologia studia il sistema respiratorio con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema respiratorio, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema respiratorio nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema respiratorio nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema respiratorio e il suo ruolo nella disciplina. (Il sistema respiratorio)",
+     "Quali sono le caratteristiche principali di Il sistema respiratorio che si devono ricordare? (Il sistema respiratorio)",
+     "Cita un esempio concreto di Il sistema respiratorio nello studio della disciplina. (Il sistema respiratorio)",
+     "Perché Il sistema respiratorio è importante? Rispondi in una frase chiara. (Il sistema respiratorio)",
+     "Indica con quali parole chiave si può descrivere Il sistema respiratorio e il suo concetto. (Il sistema respiratorio)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema respiratorio nel linguaggio della disciplina? (Il sistema respiratorio)",
+     "Quale frase definisce correttamente Il sistema respiratorio tra le seguenti? (Il sistema respiratorio)",
+     "Come si applica Il sistema respiratorio in un esempio concreto di studio? (Il sistema respiratorio)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema respiratorio? (Il sistema respiratorio)",
+     "Racconta in due battute il motivo per cui Il sistema respiratorio ha un ruolo centrale. (Il sistema respiratorio)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema respiratorio e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema respiratorio al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema respiratorio.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema respiratorio e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema respiratorio",
+     "proprietà di Il sistema respiratorio",
+     "esempio di Il sistema respiratorio",
+     "importanza di Il sistema respiratorio",
+     "verifica di Il sistema respiratorio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l11": {
+   "it": {
+    "title": "Il sistema digestivo",
+    "theory": "La disciplina della Biologia studia il sistema digestivo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema digestivo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema digestivo nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema digestivo nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema digestivo e il suo ruolo nella disciplina. (Il sistema digestivo)",
+     "Quali sono le caratteristiche principali di Il sistema digestivo che si devono ricordare? (Il sistema digestivo)",
+     "Cita un esempio concreto di Il sistema digestivo nello studio della disciplina. (Il sistema digestivo)",
+     "Perché Il sistema digestivo è importante? Rispondi in una frase chiara. (Il sistema digestivo)",
+     "Indica con quali parole chiave si può descrivere Il sistema digestivo e il suo concetto. (Il sistema digestivo)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema digestivo nel linguaggio della disciplina? (Il sistema digestivo)",
+     "Quale frase definisce correttamente Il sistema digestivo tra le seguenti? (Il sistema digestivo)",
+     "Come si applica Il sistema digestivo in un esempio concreto di studio? (Il sistema digestivo)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema digestivo? (Il sistema digestivo)",
+     "Racconta in due battute il motivo per cui Il sistema digestivo ha un ruolo centrale. (Il sistema digestivo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema digestivo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema digestivo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema digestivo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema digestivo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema digestivo",
+     "proprietà di Il sistema digestivo",
+     "esempio di Il sistema digestivo",
+     "importanza di Il sistema digestivo",
+     "verifica di Il sistema digestivo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l12": {
+   "it": {
+    "title": "Il sistema escretore",
+    "theory": "La disciplina della Biologia studia il sistema escretore con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema escretore, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema escretore nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema escretore nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema escretore e il suo ruolo nella disciplina. (Il sistema escretore)",
+     "Quali sono le caratteristiche principali di Il sistema escretore che si devono ricordare? (Il sistema escretore)",
+     "Cita un esempio concreto di Il sistema escretore nello studio della disciplina. (Il sistema escretore)",
+     "Perché Il sistema escretore è importante? Rispondi in una frase chiara. (Il sistema escretore)",
+     "Indica con quali parole chiave si può descrivere Il sistema escretore e il suo concetto. (Il sistema escretore)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema escretore nel linguaggio della disciplina? (Il sistema escretore)",
+     "Quale frase definisce correttamente Il sistema escretore tra le seguenti? (Il sistema escretore)",
+     "Come si applica Il sistema escretore in un esempio concreto di studio? (Il sistema escretore)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema escretore? (Il sistema escretore)",
+     "Racconta in due battute il motivo per cui Il sistema escretore ha un ruolo centrale. (Il sistema escretore)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema escretore e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema escretore al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema escretore.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema escretore e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema escretore",
+     "proprietà di Il sistema escretore",
+     "esempio di Il sistema escretore",
+     "importanza di Il sistema escretore",
+     "verifica di Il sistema escretore"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l13": {
+   "it": {
+    "title": "Il sistema nervoso",
+    "theory": "La disciplina della Biologia studia il sistema nervoso con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema nervoso, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema nervoso nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema nervoso nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema nervoso e il suo ruolo nella disciplina. (Il sistema nervoso)",
+     "Quali sono le caratteristiche principali di Il sistema nervoso che si devono ricordare? (Il sistema nervoso)",
+     "Cita un esempio concreto di Il sistema nervoso nello studio della disciplina. (Il sistema nervoso)",
+     "Perché Il sistema nervoso è importante? Rispondi in una frase chiara. (Il sistema nervoso)",
+     "Indica con quali parole chiave si può descrivere Il sistema nervoso e il suo concetto. (Il sistema nervoso)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema nervoso nel linguaggio della disciplina? (Il sistema nervoso)",
+     "Quale frase definisce correttamente Il sistema nervoso tra le seguenti? (Il sistema nervoso)",
+     "Come si applica Il sistema nervoso in un esempio concreto di studio? (Il sistema nervoso)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema nervoso? (Il sistema nervoso)",
+     "Racconta in due battute il motivo per cui Il sistema nervoso ha un ruolo centrale. (Il sistema nervoso)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema nervoso e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema nervoso al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema nervoso.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema nervoso e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema nervoso",
+     "proprietà di Il sistema nervoso",
+     "esempio di Il sistema nervoso",
+     "importanza di Il sistema nervoso",
+     "verifica di Il sistema nervoso"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l14": {
+   "it": {
+    "title": "Il sistema endocrinio",
+    "theory": "La disciplina della Biologia studia il sistema endocrinio con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema endocrinio, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema endocrinio nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema endocrinio nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema endocrinio e il suo ruolo nella disciplina. (Il sistema endocrinio)",
+     "Quali sono le caratteristiche principali di Il sistema endocrinio che si devono ricordare? (Il sistema endocrinio)",
+     "Cita un esempio concreto di Il sistema endocrinio nello studio della disciplina. (Il sistema endocrinio)",
+     "Perché Il sistema endocrinio è importante? Rispondi in una frase chiara. (Il sistema endocrinio)",
+     "Indica con quali parole chiave si può descrivere Il sistema endocrinio e il suo concetto. (Il sistema endocrinio)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema endocrinio nel linguaggio della disciplina? (Il sistema endocrinio)",
+     "Quale frase definisce correttamente Il sistema endocrinio tra le seguenti? (Il sistema endocrinio)",
+     "Come si applica Il sistema endocrinio in un esempio concreto di studio? (Il sistema endocrinio)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema endocrinio? (Il sistema endocrinio)",
+     "Racconta in due battute il motivo per cui Il sistema endocrinio ha un ruolo centrale. (Il sistema endocrinio)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema endocrinio e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema endocrinio al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema endocrinio.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema endocrinio e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema endocrinio",
+     "proprietà di Il sistema endocrinio",
+     "esempio di Il sistema endocrinio",
+     "importanza di Il sistema endocrinio",
+     "verifica di Il sistema endocrinio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l15": {
+   "it": {
+    "title": "Il sistema muscolare",
+    "theory": "La disciplina della Biologia studia il sistema muscolare con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sistema muscolare, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sistema muscolare nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sistema muscolare nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema muscolare e il suo ruolo nella disciplina. (Il sistema muscolare)",
+     "Quali sono le caratteristiche principali di Il sistema muscolare che si devono ricordare? (Il sistema muscolare)",
+     "Cita un esempio concreto di Il sistema muscolare nello studio della disciplina. (Il sistema muscolare)",
+     "Perché Il sistema muscolare è importante? Rispondi in una frase chiara. (Il sistema muscolare)",
+     "Indica con quali parole chiave si può descrivere Il sistema muscolare e il suo concetto. (Il sistema muscolare)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema muscolare nel linguaggio della disciplina? (Il sistema muscolare)",
+     "Quale frase definisce correttamente Il sistema muscolare tra le seguenti? (Il sistema muscolare)",
+     "Come si applica Il sistema muscolare in un esempio concreto di studio? (Il sistema muscolare)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema muscolare? (Il sistema muscolare)",
+     "Racconta in due battute il motivo per cui Il sistema muscolare ha un ruolo centrale. (Il sistema muscolare)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema muscolare e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sistema muscolare al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema muscolare.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema muscolare e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sistema muscolare",
+     "proprietà di Il sistema muscolare",
+     "esempio di Il sistema muscolare",
+     "importanza di Il sistema muscolare",
+     "verifica di Il sistema muscolare"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l16": {
+   "it": {
+    "title": "La salute e la malattia",
+    "theory": "La disciplina della Biologia studia la salute e la malattia con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la salute e la malattia, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la salute e la malattia nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la salute e la malattia nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La salute e la malattia e il suo ruolo nella disciplina. (La salute e la malattia)",
+     "Quali sono le caratteristiche principali di La salute e la malattia che si devono ricordare? (La salute e la malattia)",
+     "Cita un esempio concreto di La salute e la malattia nello studio della disciplina. (La salute e la malattia)",
+     "Perché La salute e la malattia è importante? Rispondi in una frase chiara. (La salute e la malattia)",
+     "Indica con quali parole chiave si può descrivere La salute e la malattia e il suo concetto. (La salute e la malattia)"
+    ],
+    "test": [
+     "Cosa si intende per La salute e la malattia nel linguaggio della disciplina? (La salute e la malattia)",
+     "Quale frase definisce correttamente La salute e la malattia tra le seguenti? (La salute e la malattia)",
+     "Come si applica La salute e la malattia in un esempio concreto di studio? (La salute e la malattia)",
+     "Quale passaggio è essenziale quando si lavora con La salute e la malattia? (La salute e la malattia)",
+     "Racconta in due battute il motivo per cui La salute e la malattia ha un ruolo centrale. (La salute e la malattia)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La salute e la malattia e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La salute e la malattia al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La salute e la malattia.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La salute e la malattia e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La salute e la malattia",
+     "proprietà di La salute e la malattia",
+     "esempio di La salute e la malattia",
+     "importanza di La salute e la malattia",
+     "verifica di La salute e la malattia"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l17": {
+   "it": {
+    "title": "L’ecosistema e i componenti",
+    "theory": "La disciplina della Biologia studia l’ecosistema e i componenti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’ecosistema e i componenti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’ecosistema e i componenti nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’ecosistema e i componenti nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’ecosistema e i componenti e il suo ruolo nella disciplina. (L’ecosistema e i componenti)",
+     "Quali sono le caratteristiche principali di L’ecosistema e i componenti che si devono ricordare? (L’ecosistema e i componenti)",
+     "Cita un esempio concreto di L’ecosistema e i componenti nello studio della disciplina. (L’ecosistema e i componenti)",
+     "Perché L’ecosistema e i componenti è importante? Rispondi in una frase chiara. (L’ecosistema e i componenti)",
+     "Indica con quali parole chiave si può descrivere L’ecosistema e i componenti e il suo concetto. (L’ecosistema e i componenti)"
+    ],
+    "test": [
+     "Cosa si intende per L’ecosistema e i componenti nel linguaggio della disciplina? (L’ecosistema e i componenti)",
+     "Quale frase definisce correttamente L’ecosistema e i componenti tra le seguenti? (L’ecosistema e i componenti)",
+     "Come si applica L’ecosistema e i componenti in un esempio concreto di studio? (L’ecosistema e i componenti)",
+     "Quale passaggio è essenziale quando si lavora con L’ecosistema e i componenti? (L’ecosistema e i componenti)",
+     "Racconta in due battute il motivo per cui L’ecosistema e i componenti ha un ruolo centrale. (L’ecosistema e i componenti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’ecosistema e i componenti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’ecosistema e i componenti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’ecosistema e i componenti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’ecosistema e i componenti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’ecosistema e i componenti",
+     "proprietà di L’ecosistema e i componenti",
+     "esempio di L’ecosistema e i componenti",
+     "importanza di L’ecosistema e i componenti",
+     "verifica di L’ecosistema e i componenti"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l18": {
+   "it": {
+    "title": "La catena alimentare",
+    "theory": "La disciplina della Biologia studia la catena alimentare con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la catena alimentare, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la catena alimentare nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la catena alimentare nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La catena alimentare e il suo ruolo nella disciplina. (La catena alimentare)",
+     "Quali sono le caratteristiche principali di La catena alimentare che si devono ricordare? (La catena alimentare)",
+     "Cita un esempio concreto di La catena alimentare nello studio della disciplina. (La catena alimentare)",
+     "Perché La catena alimentare è importante? Rispondi in una frase chiara. (La catena alimentare)",
+     "Indica con quali parole chiave si può descrivere La catena alimentare e il suo concetto. (La catena alimentare)"
+    ],
+    "test": [
+     "Cosa si intende per La catena alimentare nel linguaggio della disciplina? (La catena alimentare)",
+     "Quale frase definisce correttamente La catena alimentare tra le seguenti? (La catena alimentare)",
+     "Come si applica La catena alimentare in un esempio concreto di studio? (La catena alimentare)",
+     "Quale passaggio è essenziale quando si lavora con La catena alimentare? (La catena alimentare)",
+     "Racconta in due battute il motivo per cui La catena alimentare ha un ruolo centrale. (La catena alimentare)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La catena alimentare e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La catena alimentare al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La catena alimentare.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La catena alimentare e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La catena alimentare",
+     "proprietà di La catena alimentare",
+     "esempio di La catena alimentare",
+     "importanza di La catena alimentare",
+     "verifica di La catena alimentare"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l19": {
+   "it": {
+    "title": "La biodiversità e le specie",
+    "theory": "La disciplina della Biologia studia la biodiversità e le specie con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la biodiversità e le specie, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la biodiversità e le specie nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la biodiversità e le specie nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La biodiversità e le specie e il suo ruolo nella disciplina. (La biodiversità e le specie)",
+     "Quali sono le caratteristiche principali di La biodiversità e le specie che si devono ricordare? (La biodiversità e le specie)",
+     "Cita un esempio concreto di La biodiversità e le specie nello studio della disciplina. (La biodiversità e le specie)",
+     "Perché La biodiversità e le specie è importante? Rispondi in una frase chiara. (La biodiversità e le specie)",
+     "Indica con quali parole chiave si può descrivere La biodiversità e le specie e il suo concetto. (La biodiversità e le specie)"
+    ],
+    "test": [
+     "Cosa si intende per La biodiversità e le specie nel linguaggio della disciplina? (La biodiversità e le specie)",
+     "Quale frase definisce correttamente La biodiversità e le specie tra le seguenti? (La biodiversità e le specie)",
+     "Come si applica La biodiversità e le specie in un esempio concreto di studio? (La biodiversità e le specie)",
+     "Quale passaggio è essenziale quando si lavora con La biodiversità e le specie? (La biodiversità e le specie)",
+     "Racconta in due battute il motivo per cui La biodiversità e le specie ha un ruolo centrale. (La biodiversità e le specie)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La biodiversità e le specie e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La biodiversità e le specie al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La biodiversità e le specie.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La biodiversità e le specie e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La biodiversità e le specie",
+     "proprietà di La biodiversità e le specie",
+     "esempio di La biodiversità e le specie",
+     "importanza di La biodiversità e le specie",
+     "verifica di La biodiversità e le specie"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l20": {
+   "it": {
+    "title": "Le popolazioni e le comunità",
+    "theory": "La disciplina della Biologia studia le popolazioni e le comunità con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le popolazioni e le comunità, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le popolazioni e le comunità nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le popolazioni e le comunità nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le popolazioni e le comunità e il suo ruolo nella disciplina. (Le popolazioni e le comunità)",
+     "Quali sono le caratteristiche principali di Le popolazioni e le comunità che si devono ricordare? (Le popolazioni e le comunità)",
+     "Cita un esempio concreto di Le popolazioni e le comunità nello studio della disciplina. (Le popolazioni e le comunità)",
+     "Perché Le popolazioni e le comunità è importante? Rispondi in una frase chiara. (Le popolazioni e le comunità)",
+     "Indica con quali parole chiave si può descrivere Le popolazioni e le comunità e il suo concetto. (Le popolazioni e le comunità)"
+    ],
+    "test": [
+     "Cosa si intende per Le popolazioni e le comunità nel linguaggio della disciplina? (Le popolazioni e le comunità)",
+     "Quale frase definisce correttamente Le popolazioni e le comunità tra le seguenti? (Le popolazioni e le comunità)",
+     "Come si applica Le popolazioni e le comunità in un esempio concreto di studio? (Le popolazioni e le comunità)",
+     "Quale passaggio è essenziale quando si lavora con Le popolazioni e le comunità? (Le popolazioni e le comunità)",
+     "Racconta in due battute il motivo per cui Le popolazioni e le comunità ha un ruolo centrale. (Le popolazioni e le comunità)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le popolazioni e le comunità e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le popolazioni e le comunità al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le popolazioni e le comunità.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le popolazioni e le comunità e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le popolazioni e le comunità",
+     "proprietà di Le popolazioni e le comunità",
+     "esempio di Le popolazioni e le comunità",
+     "importanza di Le popolazioni e le comunità",
+     "verifica di Le popolazioni e le comunità"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l21": {
+   "it": {
+    "title": "L’energia e i cicli",
+    "theory": "La disciplina della Biologia studia l’energia e i cicli con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’energia e i cicli, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’energia e i cicli nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’energia e i cicli nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’energia e i cicli e il suo ruolo nella disciplina. (L’energia e i cicli)",
+     "Quali sono le caratteristiche principali di L’energia e i cicli che si devono ricordare? (L’energia e i cicli)",
+     "Cita un esempio concreto di L’energia e i cicli nello studio della disciplina. (L’energia e i cicli)",
+     "Perché L’energia e i cicli è importante? Rispondi in una frase chiara. (L’energia e i cicli)",
+     "Indica con quali parole chiave si può descrivere L’energia e i cicli e il suo concetto. (L’energia e i cicli)"
+    ],
+    "test": [
+     "Cosa si intende per L’energia e i cicli nel linguaggio della disciplina? (L’energia e i cicli)",
+     "Quale frase definisce correttamente L’energia e i cicli tra le seguenti? (L’energia e i cicli)",
+     "Come si applica L’energia e i cicli in un esempio concreto di studio? (L’energia e i cicli)",
+     "Quale passaggio è essenziale quando si lavora con L’energia e i cicli? (L’energia e i cicli)",
+     "Racconta in due battute il motivo per cui L’energia e i cicli ha un ruolo centrale. (L’energia e i cicli)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’energia e i cicli e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’energia e i cicli al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’energia e i cicli.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’energia e i cicli e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’energia e i cicli",
+     "proprietà di L’energia e i cicli",
+     "esempio di L’energia e i cicli",
+     "importanza di L’energia e i cicli",
+     "verifica di L’energia e i cicli"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l22": {
+   "it": {
+    "title": "L’acqua e l’aria",
+    "theory": "La disciplina della Biologia studia l’acqua e l’aria con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’acqua e l’aria, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’acqua e l’aria nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’acqua e l’aria nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’acqua e l’aria e il suo ruolo nella disciplina. (L’acqua e l’aria)",
+     "Quali sono le caratteristiche principali di L’acqua e l’aria che si devono ricordare? (L’acqua e l’aria)",
+     "Cita un esempio concreto di L’acqua e l’aria nello studio della disciplina. (L’acqua e l’aria)",
+     "Perché L’acqua e l’aria è importante? Rispondi in una frase chiara. (L’acqua e l’aria)",
+     "Indica con quali parole chiave si può descrivere L’acqua e l’aria e il suo concetto. (L’acqua e l’aria)"
+    ],
+    "test": [
+     "Cosa si intende per L’acqua e l’aria nel linguaggio della disciplina? (L’acqua e l’aria)",
+     "Quale frase definisce correttamente L’acqua e l’aria tra le seguenti? (L’acqua e l’aria)",
+     "Come si applica L’acqua e l’aria in un esempio concreto di studio? (L’acqua e l’aria)",
+     "Quale passaggio è essenziale quando si lavora con L’acqua e l’aria? (L’acqua e l’aria)",
+     "Racconta in due battute il motivo per cui L’acqua e l’aria ha un ruolo centrale. (L’acqua e l’aria)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’acqua e l’aria e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’acqua e l’aria al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’acqua e l’aria.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’acqua e l’aria e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’acqua e l’aria",
+     "proprietà di L’acqua e l’aria",
+     "esempio di L’acqua e l’aria",
+     "importanza di L’acqua e l’aria",
+     "verifica di L’acqua e l’aria"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l23": {
+   "it": {
+    "title": "La protezione della natura",
+    "theory": "La disciplina della Biologia studia la protezione della natura con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la protezione della natura, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la protezione della natura nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la protezione della natura nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La protezione della natura e il suo ruolo nella disciplina. (La protezione della natura)",
+     "Quali sono le caratteristiche principali di La protezione della natura che si devono ricordare? (La protezione della natura)",
+     "Cita un esempio concreto di La protezione della natura nello studio della disciplina. (La protezione della natura)",
+     "Perché La protezione della natura è importante? Rispondi in una frase chiara. (La protezione della natura)",
+     "Indica con quali parole chiave si può descrivere La protezione della natura e il suo concetto. (La protezione della natura)"
+    ],
+    "test": [
+     "Cosa si intende per La protezione della natura nel linguaggio della disciplina? (La protezione della natura)",
+     "Quale frase definisce correttamente La protezione della natura tra le seguenti? (La protezione della natura)",
+     "Come si applica La protezione della natura in un esempio concreto di studio? (La protezione della natura)",
+     "Quale passaggio è essenziale quando si lavora con La protezione della natura? (La protezione della natura)",
+     "Racconta in due battute il motivo per cui La protezione della natura ha un ruolo centrale. (La protezione della natura)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La protezione della natura e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La protezione della natura al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La protezione della natura.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La protezione della natura e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La protezione della natura",
+     "proprietà di La protezione della natura",
+     "esempio di La protezione della natura",
+     "importanza di La protezione della natura",
+     "verifica di La protezione della natura"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l24": {
+   "it": {
+    "title": "Il clima e l’ambiente",
+    "theory": "La disciplina della Biologia studia il clima e l’ambiente con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il clima e l’ambiente, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il clima e l’ambiente nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il clima e l’ambiente nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il clima e l’ambiente e il suo ruolo nella disciplina. (Il clima e l’ambiente)",
+     "Quali sono le caratteristiche principali di Il clima e l’ambiente che si devono ricordare? (Il clima e l’ambiente)",
+     "Cita un esempio concreto di Il clima e l’ambiente nello studio della disciplina. (Il clima e l’ambiente)",
+     "Perché Il clima e l’ambiente è importante? Rispondi in una frase chiara. (Il clima e l’ambiente)",
+     "Indica con quali parole chiave si può descrivere Il clima e l’ambiente e il suo concetto. (Il clima e l’ambiente)"
+    ],
+    "test": [
+     "Cosa si intende per Il clima e l’ambiente nel linguaggio della disciplina? (Il clima e l’ambiente)",
+     "Quale frase definisce correttamente Il clima e l’ambiente tra le seguenti? (Il clima e l’ambiente)",
+     "Come si applica Il clima e l’ambiente in un esempio concreto di studio? (Il clima e l’ambiente)",
+     "Quale passaggio è essenziale quando si lavora con Il clima e l’ambiente? (Il clima e l’ambiente)",
+     "Racconta in due battute il motivo per cui Il clima e l’ambiente ha un ruolo centrale. (Il clima e l’ambiente)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il clima e l’ambiente e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il clima e l’ambiente al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il clima e l’ambiente.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il clima e l’ambiente e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il clima e l’ambiente",
+     "proprietà di Il clima e l’ambiente",
+     "esempio di Il clima e l’ambiente",
+     "importanza di Il clima e l’ambiente",
+     "verifica di Il clima e l’ambiente"
+    ]
+   }
+  }
+ }
+}

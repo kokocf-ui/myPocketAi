@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "0731a1e8b20f1deb7dc0517528721169a145648cc57823c0df35acdc77025a39",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-geschichte.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Geschichte (ab 2024/25), Qualifikationsphase Q1 (Freiheitsrechte und ihre Durchsetzung; Revolutionen) und Q2 (Die Welt zwischen Demokratie und Diktatur 1917–1945); eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Qualifikationsphase Q1/Q2 (Klasse 12)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q1 Freiheitsrechte und ihre Durchsetzung",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05",
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07"
+   ]
+  },
+  {
+   "title": "Q2 Das Zeitalter der Extreme 1917–1945",
+   "keys": [
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10",
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14",
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16",
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Methoden und Kontroversen",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Freiheitsrechte: Begriff und Entwicklung",
+    "theory": "Individuelle Freiheitsrechte schützen den Einzelnen vor staatlicher Willkür: Meinungs-, Glaubens-, Versammlungsfreiheit, Schutz von Person und Eigentum. Sie entwickelten sich von der Magna Carta (1215) über die Bill of Rights (1689) und die Erklärungen von 1776 und 1789 bis zur Allgemeinen Erklärung der Menschenrechte 1948.",
+    "sample": "Habeas-Corpus-Akte 1679: Niemand darf ohne richterliche Prüfung in Haft gehalten werden.",
+    "worked": "Das Gesetz schützt vor willkürlicher Verhaftung. Es ist ein frühes Beispiel für ein einklagbares individuelles Freiheitsrecht.",
+    "exercises": [
+     "Definiere individuelle Freiheitsrechte.",
+     "Erstelle eine Zeitleiste der Freiheitsrechte von 1215 bis 1948.",
+     "Analysiere die Habeas-Corpus-Akte.",
+     "Unterscheide Abwehr- und Teilhaberechte.",
+     "Beurteile, ob die Entwicklung der Freiheitsrechte linear verlief."
+    ],
+    "test": [
+     "Wann wurde die Magna Carta erlassen?",
+     "Wovor schützt die Habeas-Corpus-Akte?",
+     "Wann wurde die Allgemeine Erklärung der Menschenrechte verkündet?",
+     "Wann entstand die englische Bill of Rights?",
+     "Wovor schützen Freiheitsrechte?"
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Ordne die Stationen chronologisch.",
+     "Analysiere ein Gründungsdokument.",
+     "Beurteile Kontinuität und Brüche."
+    ],
+    "answers": [
+     "1215",
+     "vor willkürlicher Verhaftung",
+     "1948",
+     "1689",
+     "vor staatlicher Willkür"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Die Grundrechte von 1848 und ihre Wirkung",
+    "theory": "Die Paulskirche verabschiedete im Dezember 1848 die Grundrechte des deutschen Volkes: Gleichheit vor dem Gesetz, Freizügigkeit, Pressefreiheit, Glaubensfreiheit, Abschaffung der Todesstrafe. Sie wurden 1851 vom Deutschen Bund aufgehoben, prägten aber die Weimarer Verfassung und das Grundgesetz.",
+    "sample": "Paragraph 143: Jeder Deutsche hat das Recht, seine Meinung frei zu äußern.",
+    "worked": "Der Paragraph formuliert die Meinungsfreiheit als Recht jedes Deutschen. Ähnliche Formulierungen stehen in Artikel 5 des Grundgesetzes.",
+    "exercises": [
+     "Fasse die Grundrechte von 1848 zusammen.",
+     "Vergleiche Paragraph 143 mit Artikel 5 Grundgesetz.",
+     "Warum wurden die Grundrechte 1851 aufgehoben?",
+     "Erläutere die Bedeutung der Abschaffung der Todesstrafe.",
+     "Beurteile die langfristige Wirkung der Grundrechte."
+    ],
+    "test": [
+     "Wann wurden die Grundrechte verabschiedet?",
+     "Wer hob sie 1851 auf?",
+     "Welcher Paragraph sicherte die Meinungsfreiheit?",
+     "Welche Strafe wurde abgeschafft?",
+     "Welcher Grundgesetzartikel entspricht Paragraph 143?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Grundrechte.",
+     "Erkläre ihr Schicksal nach 1849.",
+     "Vergleiche mit dem Grundgesetz.",
+     "Beurteile ihre Wirkung."
+    ],
+    "answers": [
+     "im Dezember 1848",
+     "der Deutsche Bund",
+     "Paragraph 143",
+     "die Todesstrafe",
+     "Artikel 5"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Soziale Bewegungen und Reformen",
+    "theory": "Freiheitsrechte wurden nicht nur durch Revolutionen, sondern auch durch soziale Bewegungen und Reformen durchgesetzt: Arbeiterbewegung, Frauenbewegung, Bürgerrechtsbewegung in den USA. Strategien reichten von Petitionen über Streiks bis zu zivilem Ungehorsam.",
+    "sample": "Martin Luther King 1963: Ich habe einen Traum, dass meine vier Kinder eines Tages nicht nach ihrer Hautfarbe beurteilt werden.",
+    "worked": "King appelliert an die Werte der amerikanischen Verfassung. Die Rede zeigt gewaltfreien Protest als Strategie zur Durchsetzung von Rechten.",
+    "exercises": [
+     "Vergleiche Strategien verschiedener sozialer Bewegungen.",
+     "Analysiere Kings Rede als Quelle.",
+     "Erläutere den Begriff ziviler Ungehorsam.",
+     "Untersuche, wie die Frauenbewegung das Wahlrecht erreichte.",
+     "Beurteile Reform und Revolution als Wege zur Freiheit."
+    ],
+    "test": [
+     "Wann hielt King seine bekannteste Rede?",
+     "Was ist ziviler Ungehorsam?",
+     "Welche Strategien nutzten Bewegungen?",
+     "Welche Bewegung kämpfte in den USA gegen Rassentrennung?",
+     "War Kings Protest gewaltfrei?"
+    ],
+    "steps": [
+     "Nenne Bewegungen und Ziele.",
+     "Beschreibe ihre Strategien.",
+     "Analysiere eine Rede.",
+     "Beurteile die Wirksamkeit."
+    ],
+    "answers": [
+     "1963",
+     "bewusster, gewaltfreier Regelverstoß aus Gewissensgründen",
+     "Petitionen, Streiks und ziviler Ungehorsam",
+     "die Bürgerrechtsbewegung",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Die Russischen Revolutionen 1917",
+    "theory": "Die Februarrevolution 1917 stürzte den Zaren; es entstand eine Doppelherrschaft von Provisorischer Regierung und Sowjets. Lenins Aprilthesen forderten Frieden, Land und alle Macht den Sowjets. Im Oktober übernahmen die Bolschewiki die Macht und lösten 1918 die gewählte Konstituierende Versammlung auf.",
+    "sample": "Lenins Aprilthesen 1917: Keine Unterstützung der Provisorischen Regierung; alle Macht den Sowjets.",
+    "worked": "Lenin lehnt die bürgerliche Demokratie ab und strebt eine Rätediktatur an. Die Thesen zeigen den Kurs auf eine zweite Revolution.",
+    "exercises": [
+     "Beschreibe die Doppelherrschaft 1917.",
+     "Analysiere Lenins Aprilthesen.",
+     "Erkläre, warum die Bolschewiki erfolgreich waren.",
+     "Bewerte die Auflösung der Konstituierenden Versammlung.",
+     "Vergleiche Februar- und Oktoberrevolution."
+    ],
+    "test": [
+     "Wann wurde der Zar gestürzt?",
+     "Wer verfasste die Aprilthesen?",
+     "Wann übernahmen die Bolschewiki die Macht?",
+     "Was wurde 1918 aufgelöst?",
+     "Was waren Sowjets?"
+    ],
+    "steps": [
+     "Ordne die Revolutionen zeitlich.",
+     "Beschreibe die Machtverhältnisse.",
+     "Analysiere Lenins Programm.",
+     "Beurteile den Weg zur Diktatur."
+    ],
+    "answers": [
+     "im Februar 1917",
+     "Lenin",
+     "im Oktober 1917",
+     "die Konstituierende Versammlung",
+     "Räte von Arbeitern und Soldaten"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Revolutionen deuten: Rezeption im Wandel",
+    "theory": "Revolutionen werden in verschiedenen Zeiten unterschiedlich gedeutet. Die Oktoberrevolution galt in der Sowjetunion als Befreiung, im Westen oft als Putsch einer Minderheit. Nach 1991 änderte sich die Erinnerung in Russland erneut. Rezeption sagt viel über die Gegenwart der Deutenden.",
+    "sample": "Das sowjetische Gemälde „Lenin auf der Tribüne“ zeigt Lenin als heroischen Volksführer.",
+    "worked": "Das Bild ist Teil des Lenin-Kults. Es dient der Legitimation der Sowjetherrschaft, nicht der Abbildung der Ereignisse.",
+    "exercises": [
+     "Vergleiche sowjetische und westliche Deutungen der Oktoberrevolution.",
+     "Analysiere ein sowjetisches Revolutionsgemälde.",
+     "Erläutere, wie sich die Deutung nach 1991 veränderte.",
+     "Untersuche den Umgang mit dem 100. Jahrestag 2017.",
+     "Beurteile, was Rezeption über die Gegenwart verrät."
+    ],
+    "test": [
+     "Wie galt die Oktoberrevolution in der Sowjetunion?",
+     "Wie deuteten westliche Historiker sie oft?",
+     "Wann zerfiel die Sowjetunion?",
+     "Was zeigt das Gemälde Lenins?",
+     "Wofür diente der Lenin-Kult?"
+    ],
+    "steps": [
+     "Stelle unterschiedliche Deutungen dar.",
+     "Analysiere ein Bild als Deutung.",
+     "Erkläre den Wandel der Rezeption.",
+     "Beurteile den Zusammenhang mit der Gegenwart."
+    ],
+    "answers": [
+     "als Befreiung",
+     "als Putsch einer Minderheit",
+     "1991",
+     "einen heroischen Volksführer",
+     "der Legitimation der Sowjetherrschaft"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Frauenwahlrecht und Gleichberechtigung",
+    "theory": "Das Frauenwahlrecht wurde in Europa ungleichzeitig durchgesetzt: Finnland 1906, Deutschland 1918, Großbritannien 1918/1928, Frankreich 1944, Schweiz 1971. In Deutschland verankerte das Grundgesetz 1949 durch Elisabeth Selbert die Gleichberechtigung (Artikel 3), doch das Familienrecht benachteiligte Frauen noch lange.",
+    "sample": "Elisabeth Selbert 1948 im Parlamentarischen Rat: Männer und Frauen sind gleichberechtigt.",
+    "worked": "Selbert setzte die knappe Formulierung gegen Widerstände durch, auch mit öffentlichem Druck. Sie zeigt, dass Rechte erkämpft werden mussten.",
+    "exercises": [
+     "Erstelle eine Zeitleiste des Frauenwahlrechts in Europa.",
+     "Erkläre die Bedeutung von Artikel 3 Absatz 2 Grundgesetz.",
+     "Analysiere Selberts Argumentation.",
+     "Erläutere, warum rechtliche und tatsächliche Gleichberechtigung auseinanderfielen.",
+     "Beurteile den heutigen Stand der Gleichberechtigung."
+    ],
+    "test": [
+     "Wann führte Deutschland das Frauenwahlrecht ein?",
+     "Wann erhielten Frauen in der Schweiz das Wahlrecht?",
+     "Wer setzte Artikel 3 Absatz 2 durch?",
+     "Welches Land war in Europa Vorreiter?",
+     "Wann wählten Französinnen erstmals?"
+    ],
+    "steps": [
+     "Ordne die Einführung zeitlich.",
+     "Beschreibe den deutschen Weg.",
+     "Analysiere eine Quelle.",
+     "Beurteile Fortschritte und Grenzen."
+    ],
+    "answers": [
+     "1918",
+     "1971",
+     "Elisabeth Selbert",
+     "Finnland",
+     "1945 (Wahlrecht seit 1944)"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Menschenrechte nach 1945",
+    "theory": "Nach den Verbrechen des Zweiten Weltkriegs verabschiedete die UNO 1948 die Allgemeine Erklärung der Menschenrechte. 1950 folgte die Europäische Menschenrechtskonvention mit einem Gerichtshof in Straßburg. Das Grundgesetz beginnt mit der Würde des Menschen. Menschenrechte wurden damit international einklagbar.",
+    "sample": "Artikel 1 Grundgesetz: Die Würde des Menschen ist unantastbar.",
+    "worked": "Der Satz ist eine direkte Antwort auf die NS-Verbrechen. Er stellt den Menschen vor den Staat und ist durch die Ewigkeitsklausel geschützt.",
+    "exercises": [
+     "Erkläre die Entstehung der Allgemeinen Erklärung der Menschenrechte.",
+     "Vergleiche die Erklärungen von 1789 und 1948.",
+     "Erläutere die Bedeutung des Europäischen Gerichtshofs für Menschenrechte.",
+     "Analysiere Artikel 1 Grundgesetz im historischen Kontext.",
+     "Beurteile Universalität und Durchsetzung der Menschenrechte heute."
+    ],
+    "test": [
+     "Wann wurde die Allgemeine Erklärung verabschiedet?",
+     "Wo sitzt der Europäische Gerichtshof für Menschenrechte?",
+     "Wann wurde die Europäische Menschenrechtskonvention unterzeichnet?",
+     "Womit beginnt das Grundgesetz?",
+     "Was schützt die Ewigkeitsklausel?"
+    ],
+    "steps": [
+     "Nenne den Entstehungskontext.",
+     "Beschreibe die Dokumente.",
+     "Vergleiche mit 1789.",
+     "Beurteile die Durchsetzung heute."
+    ],
+    "answers": [
+     "1948",
+     "in Straßburg",
+     "1950",
+     "mit der Würde des Menschen",
+     "Grundprinzipien wie die Menschenwürde"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Demokratie und Diktatur in Europa nach 1918",
+    "theory": "Nach dem Ersten Weltkrieg entstanden viele neue Demokratien. Bis 1939 waren die meisten zu Diktaturen geworden: Italien unter Mussolini (1922), die Sowjetunion unter Stalin, Deutschland 1933, autoritäre Regime in Ost- und Südeuropa. Eric Hobsbawm nannte die Epoche das Zeitalter der Extreme.",
+    "sample": "Eine Europakarte 1938 zeigt nur noch wenige Demokratien, vor allem in Nord- und Westeuropa.",
+    "worked": "Die Karte belegt die Krise der Demokratie. Ursachen waren Kriegsfolgen, Wirtschaftskrisen und fehlende demokratische Traditionen.",
+    "exercises": [
+     "Vergleiche Europakarten 1920 und 1938.",
+     "Nenne Ursachen für die Krise der Demokratien.",
+     "Erkläre Hobsbawms Begriff Zeitalter der Extreme.",
+     "Vergleiche faschistische und kommunistische Diktaturen.",
+     "Beurteile, warum einige Demokratien überlebten."
+    ],
+    "test": [
+     "Wann kam Mussolini an die Macht?",
+     "Wer prägte den Begriff Zeitalter der Extreme?",
+     "Welche Demokratien überlebten bis 1939?",
+     "Wer regierte die Sowjetunion?",
+     "Was förderte die Krise der Demokratie?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung nach 1918.",
+     "Nenne Ursachen der Krise.",
+     "Vergleiche Diktaturformen.",
+     "Beurteile Überlebensbedingungen der Demokratie."
+    ],
+    "answers": [
+     "1922",
+     "Eric Hobsbawm",
+     "vor allem in Nord- und Westeuropa",
+     "Stalin",
+     "Kriegsfolgen und Wirtschaftskrisen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Das Scheitern der Weimarer Republik: Ursachen",
+    "theory": "Die Forschung nennt ein Bündel von Ursachen: Belastungen durch Versailles und Dolchstoßlegende, Strukturschwächen der Verfassung, Wirtschaftskrisen, antidemokratische Eliten, Radikalisierung der Wähler, Entscheidungen Hindenburgs und seines Umfelds. Strittig ist die Gewichtung von Struktur und Handeln.",
+    "sample": "Karl Dietrich Bracher beschrieb die Auflösung der Republik als Machtverlust, Machtvakuum und Machtergreifung.",
+    "worked": "Bracher betont Prozesse und Strukturen. Andere Historiker heben die Verantwortung einzelner Akteure im Januar 1933 hervor.",
+    "exercises": [
+     "Ordne Ursachen in kurz-, mittel- und langfristig.",
+     "Erkläre Brachers Phasenmodell.",
+     "Vergleiche Struktur- und Akteursansätze.",
+     "Erörtere die Rolle Hindenburgs.",
+     "Beurteile, ob das Scheitern unvermeidlich war."
+    ],
+    "test": [
+     "Wer entwickelte das Phasenmodell?",
+     "Wer ernannte Hitler?",
+     "Welche Legende belastete die Republik?",
+     "Welche Verfassungsartikel gelten als Schwäche?",
+     "Ist die Gewichtung der Ursachen strittig?"
+    ],
+    "steps": [
+     "Sammle die Ursachen.",
+     "Ordne sie nach Art und Dauer.",
+     "Stelle Forschungspositionen dar.",
+     "Formuliere ein Urteil zur Vermeidbarkeit."
+    ],
+    "answers": [
+     "Karl Dietrich Bracher",
+     "Hindenburg",
+     "die Dolchstoßlegende",
+     "Artikel 48 und 25",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Der NS-Staat: Herrschaftsstruktur",
+    "theory": "Der NS-Staat war kein geordneter Führerstaat, sondern ein Nebeneinander von Staat, Partei und Sonderbehörden (Polykratie). Ernst Fraenkel sprach vom Doppelstaat aus Normenstaat und Maßnahmenstaat. Hans Mommsen beschrieb Hitler als schwachen Diktator, Ian Kershaw prägte die Formel vom Dem-Führer-entgegen-Arbeiten.",
+    "sample": "Ein Staatssekretär 1934: Jeder habe die Pflicht, im Sinne des Führers ihm entgegenzuarbeiten.",
+    "worked": "Die Aussage erklärt, wie Radikalisierung ohne detaillierte Befehle entstand. Funktionäre handelten in vorauseilender Erfüllung vermuteter Wünsche.",
+    "exercises": [
+     "Erkläre die Begriffe Polykratie und Doppelstaat.",
+     "Analysiere die Quelle zum Dem-Führer-entgegen-Arbeiten.",
+     "Vergleiche intentionalistische und strukturalistische Deutungen.",
+     "Erläutere, wie kumulative Radikalisierung entstand.",
+     "Beurteile die Rolle Hitlers im NS-Staat."
+    ],
+    "test": [
+     "Wer prägte den Begriff Doppelstaat?",
+     "Was bedeutet Polykratie?",
+     "Welcher Historiker prägte die Formel vom Entgegenarbeiten?",
+     "Wer sprach vom schwachen Diktator?",
+     "Woraus besteht der Doppelstaat?"
+    ],
+    "steps": [
+     "Beschreibe die Herrschaftsstruktur.",
+     "Erkläre Fachbegriffe.",
+     "Stelle Forschungspositionen dar.",
+     "Beurteile Hitlers Rolle."
+    ],
+    "answers": [
+     "Ernst Fraenkel",
+     "Herrschaft vieler konkurrierender Machtzentren",
+     "Ian Kershaw",
+     "Hans Mommsen",
+     "aus Normenstaat und Maßnahmenstaat"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Volksgemeinschaft: Integration und Ausgrenzung",
+    "theory": "Die Volksgemeinschaft versprach Überwindung von Klassengegensätzen und soziale Aufstiegschancen (KdF, Volkswagen). Zugleich definierte sie sich über Ausgrenzung: Juden, Sinti und Roma, politische Gegner, sogenannte Asoziale und Menschen mit Behinderung wurden ausgeschlossen, verfolgt und ermordet.",
+    "sample": "Ein KdF-Plakat wirbt für Urlaubsreisen mit dem Schiff für Arbeiter.",
+    "worked": "Das Angebot sollte Zustimmung schaffen und soziale Gleichheit suggerieren. Es diente zugleich der Kontrolle der Freizeit.",
+    "exercises": [
+     "Erkläre das Konzept der Volksgemeinschaft.",
+     "Analysiere ein KdF-Plakat.",
+     "Beschreibe Gruppen, die ausgegrenzt wurden.",
+     "Diskutiere die Forschungsdebatte über Zustimmung zur Diktatur.",
+     "Beurteile Integration und Ausgrenzung als zwei Seiten."
+    ],
+    "test": [
+     "Wofür stand KdF?",
+     "Welche Gruppen wurden ausgegrenzt?",
+     "Was versprach die Volksgemeinschaft?",
+     "Diente KdF auch der Kontrolle?",
+     "Welches Auto sollte für alle sein?"
+    ],
+    "steps": [
+     "Beschreibe das Versprechen.",
+     "Nenne Integrationsangebote.",
+     "Stelle Ausgrenzung dar.",
+     "Beurteile den Doppelcharakter."
+    ],
+    "answers": [
+     "Kraft durch Freude",
+     "Juden, Sinti und Roma, Gegner, Behinderte",
+     "die Überwindung von Klassengegensätzen",
+     "Ja",
+     "der Volkswagen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Der Holocaust: Entscheidungsprozesse und Täter",
+    "theory": "Der Holocaust entwickelte sich schrittweise: Entrechtung, Ghettoisierung, Massenerschießungen durch Einsatzgruppen ab 1941, Vernichtungslager ab 1941/42. Die Wannsee-Konferenz koordinierte die Durchführung. Täterforschung zeigt, dass ganz normale Männer aus Gruppendruck, Ideologie und Karrierestreben mordeten.",
+    "sample": "Christopher Browning untersuchte das Reserve-Polizeibataillon 101, dessen Männer 1942 Tausende Juden erschossen.",
+    "worked": "Browning zeigt, dass die meisten Täter keine fanatischen Nationalsozialisten waren. Gruppendruck und Anpassung spielten eine große Rolle.",
+    "exercises": [
+     "Beschreibe die Stufen der Judenverfolgung.",
+     "Erkläre die Funktion der Wannsee-Konferenz.",
+     "Vergleiche Browning und Goldhagen zu den Tätermotiven.",
+     "Analysiere das Protokoll der Wannsee-Konferenz.",
+     "Erörtere die Frage nach individueller Verantwortung."
+    ],
+    "test": [
+     "Wann fand die Wannsee-Konferenz statt?",
+     "Welches Bataillon untersuchte Browning?",
+     "Ab wann gab es Massenerschießungen?",
+     "Wie viele Juden wurden ermordet?",
+     "Wer ermordete in der Sowjetunion Juden?"
+    ],
+    "steps": [
+     "Ordne die Phasen der Verfolgung.",
+     "Analysiere Entscheidungsprozesse.",
+     "Stelle Täterforschung dar.",
+     "Beurteile Verantwortung."
+    ],
+    "answers": [
+     "im Januar 1942",
+     "das Reserve-Polizeibataillon 101",
+     "ab 1941",
+     "rund sechs Millionen",
+     "die Einsatzgruppen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Weltwirtschaftskrise als globale Krise",
+    "theory": "Die Weltwirtschaftskrise ab 1929 war global: Kreditabzug, Protektionismus und Deflation verschärften sie. Staaten reagierten unterschiedlich: Die USA mit dem New Deal, Deutschland unter Brüning mit Sparpolitik, später mit Aufrüstung. Die Krise destabilisierte Demokratien weltweit.",
+    "sample": "Roosevelt 1933: Das Einzige, was wir zu fürchten haben, ist die Furcht selbst.",
+    "worked": "Roosevelt will Vertrauen schaffen und kündigt aktives staatliches Handeln an. Der New Deal stärkte die Demokratie in den USA.",
+    "exercises": [
+     "Erkläre die Ausbreitung der Krise.",
+     "Vergleiche New Deal und Brünings Deflationspolitik.",
+     "Analysiere Roosevelts Antrittsrede.",
+     "Erläutere, warum Protektionismus die Krise verschärfte.",
+     "Beurteile, warum die USA demokratisch blieben und Deutschland nicht."
+    ],
+    "test": [
+     "Wann begann die Weltwirtschaftskrise?",
+     "Wie hieß Roosevelts Programm?",
+     "Welche Politik verfolgte Brüning?",
+     "Was ist Protektionismus?",
+     "Was verschärfte die Krise?"
+    ],
+    "steps": [
+     "Beschreibe Ursachen und Verlauf.",
+     "Vergleiche staatliche Reaktionen.",
+     "Analysiere eine Rede.",
+     "Beurteile die politischen Folgen."
+    ],
+    "answers": [
+     "1929",
+     "New Deal",
+     "Sparpolitik (Deflation)",
+     "Schutz der eigenen Wirtschaft durch Zölle",
+     "Kreditabzug und Protektionismus"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Stalins Sowjetunion",
+    "theory": "Stalin errichtete ab Ende der 1920er-Jahre eine totalitäre Herrschaft: Zwangskollektivierung, Industrialisierung durch Fünfjahrespläne, Hungersnot (Holodomor in der Ukraine 1932/33), Großer Terror 1937/38 und das Gulag-System. Millionen Menschen kamen ums Leben.",
+    "sample": "Ein Propagandaplakat feiert Traktoren auf den Kolchosfeldern.",
+    "worked": "Das Plakat verschleiert Hunger und Gewalt der Kollektivierung. Es zeigt die Kluft zwischen Propaganda und Wirklichkeit.",
+    "exercises": [
+     "Beschreibe die Kollektivierung und ihre Folgen.",
+     "Erkläre den Begriff Holodomor.",
+     "Analysiere ein stalinistisches Propagandaplakat.",
+     "Vergleiche Terror unter Stalin und Hitler.",
+     "Beurteile die Anwendbarkeit des Totalitarismusbegriffs."
+    ],
+    "test": [
+     "Was war der Holodomor?",
+     "Wann fand der Große Terror statt?",
+     "Was war der Gulag?",
+     "Wie wurde die Industrialisierung geplant?",
+     "Wann regierte Stalin?"
+    ],
+    "steps": [
+     "Nenne Merkmale der Herrschaft.",
+     "Beschreibe die Verbrechen.",
+     "Vergleiche mit dem NS-Staat.",
+     "Beurteile den Totalitarismusbegriff."
+    ],
+    "answers": [
+     "die Hungersnot in der Ukraine 1932/33",
+     "1937/38",
+     "das System der Straflager",
+     "durch Fünfjahrespläne",
+     "von den späten 1920er-Jahren bis 1953"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "NS und Stalinismus im Vergleich",
+    "theory": "Die Totalitarismustheorie (Arendt, Friedrich/Brzezinski) betont Gemeinsamkeiten: Einheitspartei, Ideologie, Terror, Monopol auf Medien. Kritiker verweisen auf Unterschiede in Zielen, Ideologie und Opfergruppen. Der Vergleich dient dem Verständnis, nicht der Gleichsetzung.",
+    "sample": "Hannah Arendt: Totale Herrschaft zielt darauf, den Menschen überflüssig zu machen.",
+    "worked": "Arendt sieht im Lagersystem das Wesen totaler Herrschaft. Ihre Analyse verbindet NS-Lager und Gulag.",
+    "exercises": [
+     "Nenne Merkmale totalitärer Herrschaft nach Friedrich und Brzezinski.",
+     "Vergleiche Ideologie und Ziele beider Diktaturen.",
+     "Analysiere Arendts These.",
+     "Erläutere Kritik an der Totalitarismustheorie.",
+     "Beurteile den Nutzen des Vergleichs."
+    ],
+    "test": [
+     "Wer schrieb über die Elemente totaler Herrschaft?",
+     "Welche Merkmale nannte Friedrich?",
+     "Welchen Zweck hat der Vergleich?",
+     "Unterscheiden sich die Ideologien?",
+     "Was sah Arendt als Wesen totaler Herrschaft?"
+    ],
+    "steps": [
+     "Stelle die Theorie dar.",
+     "Vergleiche nach Kriterien.",
+     "Prüfe die Kritik an der Theorie.",
+     "Beurteile den Erkenntniswert."
+    ],
+    "answers": [
+     "Hannah Arendt",
+     "Einheitspartei, Ideologie, Terror, Medienmonopol",
+     "dem Verständnis, nicht der Gleichsetzung",
+     "Ja",
+     "das Lagersystem"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Der Zweite Weltkrieg als globaler Krieg",
+    "theory": "Der Zweite Weltkrieg war ein globaler Konflikt: in Europa ab 1939, in Asien schon ab 1937 (Japan gegen China). Mit Pearl Harbor 1941 traten die USA ein. Der Krieg endete in Europa am 8. Mai, in Asien nach den Atombombenabwürfen auf Hiroshima und Nagasaki im September 1945.",
+    "sample": "Die Atlantik-Charta 1941 formulierte Kriegsziele der Alliierten: Selbstbestimmung, Gewaltverzicht, Sicherheit.",
+    "worked": "Die Charta legte Grundlagen der späteren UNO. Sie stellte den Krieg der Alliierten als Kampf für Freiheit dar.",
+    "exercises": [
+     "Beschreibe die Phasen des Krieges in Europa und Asien.",
+     "Analysiere die Atlantik-Charta.",
+     "Erläutere die Bedeutung von Pearl Harbor.",
+     "Diskutiere den Einsatz der Atombombe.",
+     "Vergleiche den Krieg im Westen und im Osten Europas."
+    ],
+    "test": [
+     "Wann begann der Krieg in Asien?",
+     "Wann griff Japan Pearl Harbor an?",
+     "Wann endete der Krieg in Asien?",
+     "Was formulierte die Atlantik-Charta?",
+     "Auf welche Städte fielen Atombomben?"
+    ],
+    "steps": [
+     "Ordne die Kriegsschauplätze.",
+     "Beschreibe die Wendepunkte.",
+     "Analysiere ein Dokument der Alliierten.",
+     "Beurteile Kriegsführung und Folgen."
+    ],
+    "answers": [
+     "1937",
+     "im Dezember 1941",
+     "im September 1945",
+     "die Kriegsziele der Alliierten",
+     "auf Hiroshima und Nagasaki"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Der italienische Faschismus",
+    "theory": "Benito Mussolini gründete 1919 die faschistische Bewegung und kam nach dem Marsch auf Rom 1922 an die Macht. Er errichtete einen Einparteienstaat mit Führerkult, Korporativismus und Expansion (Äthiopien 1935). Der Faschismus wurde Vorbild für Hitler; der Begriff wurde zum Oberbegriff für ähnliche Bewegungen.",
+    "sample": "Mussolini: Alles im Staat, nichts außerhalb des Staates, nichts gegen den Staat.",
+    "worked": "Die Formel beschreibt den totalitären Anspruch. In der Praxis blieben Monarchie und Kirche eigene Machtfaktoren.",
+    "exercises": [
+     "Beschreibe den Aufstieg Mussolinis.",
+     "Nenne Merkmale des Faschismus.",
+     "Analysiere Mussolinis Staatsformel.",
+     "Vergleiche italienischen Faschismus und Nationalsozialismus.",
+     "Erörtere die Brauchbarkeit eines allgemeinen Faschismusbegriffs."
+    ],
+    "test": [
+     "Wann fand der Marsch auf Rom statt?",
+     "Wer führte die Faschisten?",
+     "Welches Land überfiel Italien 1935?",
+     "Was ist Korporativismus?",
+     "Welche Machtfaktoren blieben neben Mussolini?"
+    ],
+    "steps": [
+     "Beschreibe den Machtaufstieg.",
+     "Nenne Merkmale der Herrschaft.",
+     "Vergleiche mit dem NS-Staat.",
+     "Beurteile den Faschismusbegriff."
+    ],
+    "answers": [
+     "1922",
+     "Benito Mussolini",
+     "Äthiopien",
+     "die Organisation der Wirtschaft in staatlich gelenkten Ständen",
+     "Monarchie und Kirche"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "NS-Außenpolitik und Appeasement",
+    "theory": "Hitlers Außenpolitik verband Revision von Versailles mit Lebensraumzielen. Großbritannien und Frankreich setzten auf Beschwichtigung (Appeasement), am deutlichsten im Münchner Abkommen 1938. Nach der Zerschlagung der Tschechoslowakei 1939 gaben sie Polen Garantien. Die Bewertung des Appeasement ist umstritten.",
+    "sample": "Chamberlain nach München 1938: Ich glaube, es ist Frieden für unsere Zeit.",
+    "worked": "Chamberlain hoffte, Hitlers Forderungen seien begrenzt. Rückblickend gilt das Abkommen oft als Versagen, zeitgenössisch hatte es breite Zustimmung.",
+    "exercises": [
+     "Erkläre die Ziele der NS-Außenpolitik.",
+     "Analysiere Chamberlains Aussage.",
+     "Stelle Argumente für und gegen das Appeasement dar.",
+     "Vergleiche Revisions- und Lebensraumpolitik.",
+     "Beurteile das Münchner Abkommen aus damaliger und heutiger Sicht."
+    ],
+    "test": [
+     "Wann wurde das Münchner Abkommen geschlossen?",
+     "Wer war britischer Premierminister?",
+     "Was ist Appeasement?",
+     "Welches Land wurde 1939 zerschlagen?",
+     "Welchem Land gaben die Westmächte Garantien?"
+    ],
+    "steps": [
+     "Nenne die Ziele Hitlers.",
+     "Beschreibe die Reaktionen der Westmächte.",
+     "Analysiere eine Quelle.",
+     "Beurteile das Appeasement."
+    ],
+    "answers": [
+     "1938",
+     "Neville Chamberlain",
+     "Beschwichtigungspolitik",
+     "die Tschechoslowakei",
+     "Polen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Exil und Emigration",
+    "theory": "Nach 1933 flohen rund 500 000 Menschen aus Deutschland und Österreich, vor allem Juden sowie politische Gegner, Künstler und Wissenschaftler wie Albert Einstein, Thomas Mann, Hannah Arendt und die Frankfurter Schule um Horkheimer und Adorno. Viele Staaten begrenzten die Aufnahme, wie die Konferenz von Évian 1938 zeigte.",
+    "sample": "Auf der Konferenz von Évian 1938 erklärten fast alle Staaten, keine weiteren jüdischen Flüchtlinge aufnehmen zu wollen.",
+    "worked": "Die Konferenz zeigt die geringe Hilfsbereitschaft der Welt. Für viele Verfolgte wurde die Flucht dadurch unmöglich.",
+    "exercises": [
+     "Nenne Gruppen und bekannte Persönlichkeiten des Exils.",
+     "Analysiere die Ergebnisse der Konferenz von Évian.",
+     "Beschreibe die Lebensbedingungen im Exil.",
+     "Erläutere den Verlust für Wissenschaft und Kultur in Deutschland.",
+     "Vergleiche mit heutigen Debatten über Flucht."
+    ],
+    "test": [
+     "Wie viele Menschen flohen etwa?",
+     "Wo fand 1938 eine Flüchtlingskonferenz statt?",
+     "Welche Frankfurter Denker gingen ins Exil?",
+     "Welcher Physiker emigrierte?",
+     "Waren die Staaten aufnahmebereit?"
+    ],
+    "steps": [
+     "Nenne die Verfolgten.",
+     "Beschreibe Fluchtwege und Hindernisse.",
+     "Analysiere eine Quelle.",
+     "Beurteile die Folgen."
+    ],
+    "answers": [
+     "rund 500 000",
+     "in Évian",
+     "Horkheimer und Adorno",
+     "Albert Einstein",
+     "Nein, kaum"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Wehrmacht und Vernichtungskrieg: eine Debatte",
+    "theory": "Lange galt die Wehrmacht als saubere Armee, die Verbrechen seien von SS und Einsatzgruppen begangen worden. Die Wehrmachtsausstellungen (1995 und 2001) zeigten die Beteiligung der Wehrmacht an Massenverbrechen. Die Debatte veränderte das öffentliche Geschichtsbild grundlegend.",
+    "sample": "Der Reichenau-Befehl 1941 forderte von Soldaten Verständnis für die harte Sühne am jüdischen Untermenschentum.",
+    "worked": "Der Befehl eines Oberbefehlshabers belegt die ideologische Ausrichtung der Wehrmachtführung und ihre Mitwirkung am Massenmord.",
+    "exercises": [
+     "Erkläre den Mythos der sauberen Wehrmacht.",
+     "Analysiere den Reichenau-Befehl.",
+     "Beschreibe die Debatte um die Wehrmachtsausstellungen.",
+     "Erläutere, warum der Mythos lange wirkte.",
+     "Beurteile die Bedeutung der Debatte für die Erinnerungskultur."
+    ],
+    "test": [
+     "Wann wurde die erste Wehrmachtsausstellung gezeigt?",
+     "Was behauptete der Mythos der sauberen Wehrmacht?",
+     "Wer erließ 1941 einen Befehl gegen Juden?",
+     "War die Wehrmacht an Verbrechen beteiligt?",
+     "Wann folgte die zweite Ausstellung?"
+    ],
+    "steps": [
+     "Stelle den Mythos dar.",
+     "Analysiere eine Quelle.",
+     "Beschreibe die Debatte.",
+     "Beurteile den Wandel des Geschichtsbildes."
+    ],
+    "answers": [
+     "1995",
+     "Die Wehrmacht habe keine Verbrechen begangen.",
+     "Walter von Reichenau",
+     "Ja",
+     "2001"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Reden und Propaganda 1917–1945 analysieren",
+    "theory": "Politische Reden sind Quellen mit Wirkungsabsicht. Analysiert werden Redner, Anlass, Publikum, Aufbau, rhetorische Mittel (Feindbild, Wiederholung, Pathos) und Funktion. Goebbels Sportpalastrede 1943 ist ein Beispiel für inszenierte Massenmobilisierung.",
+    "sample": "Goebbels 1943: Wollt ihr den totalen Krieg?",
+    "worked": "Die Frage ist rhetorisch und auf Zustimmung inszeniert. Das Publikum war ausgewählt, die Rede sollte nach Stalingrad Durchhaltewillen erzeugen.",
+    "exercises": [
+     "Analysiere die Sportpalastrede nach Anlass, Publikum und Mitteln.",
+     "Erkläre die Funktion rhetorischer Fragen.",
+     "Vergleiche eine Rede Hitlers mit einer Rede Churchills.",
+     "Erläutere Unterschiede zwischen Quelle und Inszenierung.",
+     "Beurteile die Wirkung von Propaganda auf die Bevölkerung."
+    ],
+    "test": [
+     "Wann hielt Goebbels die Sportpalastrede?",
+     "Was fragte er?",
+     "War das Publikum zufällig?",
+     "Nach welcher Niederlage fand die Rede statt?",
+     "Welche Mittel nutzt Propaganda?"
+    ],
+    "steps": [
+     "Bestimme Redner, Anlass und Publikum.",
+     "Analysiere Aufbau und rhetorische Mittel.",
+     "Erkläre die Wirkungsabsicht.",
+     "Beurteile die Wirkung kritisch."
+    ],
+    "answers": [
+     "1943",
+     "Wollt ihr den totalen Krieg?",
+     "Nein, ausgewählt",
+     "Stalingrad",
+     "Feindbilder, Wiederholung und Pathos"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Kontroverse: Kriegsausbruch 1914",
+    "theory": "Fritz Fischer vertrat 1961, Deutschland habe einen Griff nach der Weltmacht geplant und die Hauptverantwortung getragen. Christopher Clark beschrieb 2012 die europäischen Mächte als Schlafwandler mit geteilter Verantwortung. Die Debatte zeigt, wie Quellen unterschiedlich gewichtet werden.",
+    "sample": "Das Septemberprogramm 1914 des Kanzlers Bethmann Hollweg listet weitreichende Kriegsziele auf.",
+    "worked": "Fischer nutzte das Dokument als Beleg für Expansionsziele. Kritiker wenden ein, es entstand erst nach Kriegsbeginn.",
+    "exercises": [
+     "Stelle die Positionen von Fischer und Clark dar.",
+     "Analysiere das Septemberprogramm.",
+     "Erkläre, warum die Fischer-Kontroverse in den 1960ern so heftig war.",
+     "Vergleiche die verwendeten Quellen beider Historiker.",
+     "Formuliere ein eigenes Urteil zur Kriegsschuldfrage."
+    ],
+    "test": [
+     "Wer vertrat die These vom Griff nach der Weltmacht?",
+     "Wer beschrieb die Mächte als Schlafwandler?",
+     "Wann erschien Clarks Buch?",
+     "Was ist das Septemberprogramm?",
+     "Wann entstand das Septemberprogramm?"
+    ],
+    "steps": [
+     "Stelle die Kontroverse dar.",
+     "Analysiere zentrale Quellen.",
+     "Vergleiche die Argumentation.",
+     "Formuliere ein begründetes Urteil."
+    ],
+    "answers": [
+     "Fritz Fischer",
+     "Christopher Clark",
+     "2012",
+     "eine Liste deutscher Kriegsziele",
+     "nach Kriegsbeginn 1914"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Widerstand: Formen und Bewertung",
+    "theory": "Die Forschung unterscheidet Formen von Resistenz und Nonkonformität über Protest bis zum aktiven Widerstand mit dem Ziel des Sturzes. Die Bewertung des Widerstands wandelte sich: In der frühen Bundesrepublik galten die Attentäter des 20. Juli manchen als Verräter, heute als Vorbilder. Die DDR betonte den kommunistischen Widerstand.",
+    "sample": "Henning von Tresckow 1944: Das Attentat muss erfolgen, coûte que coûte.",
+    "worked": "Tresckow sah den moralischen Sinn des Attentats auch bei Misserfolg. Die Quelle zeigt das Motiv, vor der Welt ein Zeichen zu setzen.",
+    "exercises": [
+     "Unterscheide Formen des Widerstands.",
+     "Analysiere Tresckows Aussage.",
+     "Vergleiche die Erinnerung an den Widerstand in Bundesrepublik und DDR.",
+     "Erläutere Motive verschiedener Widerstandsgruppen.",
+     "Beurteile den Widerstand des 20. Juli."
+    ],
+    "test": [
+     "Wer sagte, das Attentat müsse erfolgen, koste es was es wolle?",
+     "Wie galten die Attentäter in der frühen Bundesrepublik manchen?",
+     "Welchen Widerstand betonte die DDR?",
+     "Was ist Resistenz?",
+     "Welches Ziel hatte aktiver Widerstand?"
+    ],
+    "steps": [
+     "Unterscheide Formen.",
+     "Analysiere Motive der Gruppen.",
+     "Vergleiche Erinnerungskulturen.",
+     "Beurteile den Widerstand."
+    ],
+    "answers": [
+     "Henning von Tresckow",
+     "als Verräter",
+     "den kommunistischen",
+     "Verweigerung im Alltag ohne Umsturzziel",
+     "den Sturz des Regimes"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Methode: Essay zum Zeitalter der Extreme",
+    "theory": "Ein historischer Essay entwickelt zu einer offenen Frage eine eigene These und begründet sie mit Belegen aus Quellen und Darstellungen. Wichtig sind klare Gliederung, Fachsprache, Mehrperspektivität und ein abwägendes Urteil. Der Essay verbindet Analyse und Urteilskompetenz.",
+    "sample": "Leitfrage: War der Nationalsozialismus ein Bruch oder eine Folge der deutschen Geschichte?",
+    "worked": "Eine gute Antwort prüft Kontinuitäten (Antisemitismus, Militarismus) und Brüche (Völkermord, totalitärer Anspruch) und gelangt zu einer differenzierten These.",
+    "exercises": [
+     "Formuliere eine These zur Leitfrage Bruch oder Kontinuität.",
+     "Sammle Belege für Kontinuitäten und Brüche.",
+     "Gliedere einen Essay in Einleitung, Hauptteil und Schluss.",
+     "Integriere eine Forschungsposition in deine Argumentation.",
+     "Überarbeite einen Essayabschnitt auf Mehrperspektivität."
+    ],
+    "test": [
+     "Was entwickelt ein Essay?",
+     "Womit wird die These begründet?",
+     "Was ist Mehrperspektivität?",
+     "Endet ein Essay mit einem Urteil?",
+     "Welche Kompetenzen verbindet der Essay?"
+    ],
+    "steps": [
+     "Formuliere eine klare These.",
+     "Ordne Argumente und Belege.",
+     "Berücksichtige Gegenpositionen.",
+     "Formuliere ein abwägendes Urteil."
+    ],
+    "answers": [
+     "eine eigene These",
+     "mit Belegen aus Quellen und Darstellungen",
+     "die Berücksichtigung verschiedener Sichtweisen",
+     "Ja",
+     "Analyse und Urteil"
+    ]
+   }
+  }
+ }
+}

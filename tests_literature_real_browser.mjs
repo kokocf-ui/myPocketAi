@@ -27,9 +27,12 @@ const server=createServer(async(req,res)=>{
   catch{res.writeHead(404);res.end()}
   return;
  }
- const authored=req.url.match(/^\/education\/literature\/authored\/(HU|FR)\/([A-Z0-9]+)\.json$/);
+ // FR years (fr-cp…) are national catalog packs since Dec 2026: serve the catalog too.
+ const authored=req.url.match(/^\/education\/literature\/authored\/(?:(HU|FR)\/([A-Za-z0-9-]+)|(catalog))\.json$/);
  if(authored){
-  try{const data=await readFile(new URL('./public/education/literature/authored/'+authored[1]+'/'+authored[2]+'.json',import.meta.url));res.writeHead(200,{'Content-Type':'application/json'});res.end(data)}
+  try{let data=await readFile(new URL('./public/education/literature/authored/'+(authored[3]?'catalog':authored[1]+'/'+authored[2])+'.json',import.meta.url));
+   // Only the FR entries: the other flows below exercise their own loaders.
+   if(authored[3]){const c=JSON.parse(data);c.years=c.years.filter(y=>y.country==='FR');data=JSON.stringify(c)}res.writeHead(200,{'Content-Type':'application/json'});res.end(data)}
   catch{res.writeHead(404);res.end()}
   return;
  }
@@ -177,38 +180,38 @@ try{
  await chooseCountry('France','Fran|France');
  await choice('Gimnaziu|lower secondary');
  // User decision (2 Dec 2026): only years with lessons written after the
- // national curriculum are shown; 6e–4e stay hidden until they are written.
+ // national curriculum are shown (6e–3e are all authored now).
  const frLower=await js("[...document.querySelectorAll('#moduleContent .lit-choice-card')].map(x=>x.textContent.trim())");
- assert.deepEqual(frLower,['3e'],'France lower secondary shows only its authored year: '+JSON.stringify(frLower));
+ assert.deepEqual(frLower,['6e','5e','4e','3e'],'France lower secondary shows only its authored years: '+JSON.stringify(frLower));
  // France CP: a real French authored chapter, then a separate cached visit offline.
  await backToLevels();await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');
- await choice('Înțelegerea unui text.*CP');
+ await choice('^1\\.');
  // Exercise the real frontend translation path with a deterministic mock API.
  await js("window.__litMockFetch=window.fetch.bind(window);window.fetch=async(u,o)=>{let d;try{d=JSON.parse(o?.body||'{}')}catch{}if(d?.education_translate){let p=JSON.parse(d.message.split('Input JSON: ')[1]);return new Response(JSON.stringify({status:'success',reply:JSON.stringify({text:'TRADUCERE '+p.text})}),{status:200,headers:{'Content-Type':'application/json'}})}return window.__litMockFetch(u,o)}");
  await js("[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Exerciții|Exercises)$/.test(b.textContent.trim())).click()");await sleep(400);
  let translatedFrench=await js("document.querySelector('.lit-reader-overlay')?.innerText||''");
- assert.match(translatedFrench,/TRADUCERE/);assert.match(translatedFrench,/Mila a un livre/);assert.doesNotMatch(translatedFrench,/__EDU_KEEP_/);
+ assert.match(translatedFrench,/TRADUCERE/);assert.match(translatedFrench,/on entend \[a\] puis \[i\]/);assert.doesNotMatch(translatedFrench,/__EDU_KEEP_/);
  await js("[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back/.test(b.textContent)).click();window.fetch=async()=>{throw new TypeError('offline')}");
  await js("[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Exerciții|Exercises)$/.test(b.textContent.trim())).click()");await sleep(250);
  translatedFrench=await js("document.querySelector('.lit-reader-overlay')?.innerText||''");assert.match(translatedFrench,/TRADUCERE/,'Previously translated lesson must be usable from cache offline');
  await js("[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back/.test(b.textContent)).click();window.fetch=window.__litMockFetch");
  await js("window.__literatureAcceptance.setLanguage('fr');[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Exerciții|Exercises)$/.test(b.textContent.trim())).click()");await sleep(250);
  const franceCP=await js("document.querySelector('.lit-reader-overlay')?.innerText||''");
- assert.match(franceCP,/Mila a un livre/);assert.match(franceCP,/Avec qui Mila lit-elle/);
+ assert.match(franceCP,/on entend \[a\] puis \[i\]/);assert.match(franceCP,/Entoure les voyelles/);
  assert.ok(!/NU lecția completă specifică/.test(franceCP));
  await js("window.__literatureAcceptance.setLanguage('ro');[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back|Retour/.test(b.textContent)).click()");
  await backToLevels();
  await js("window.__literatureOnlineFetch=window.fetch.bind(window);window.fetch=async()=>{throw new TypeError('Failed to fetch')}");
- await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');await choice('Compunere și revizuire.*CP');
+ await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');await choice('^18\\.');
  await js("window.__literatureAcceptance.setLanguage('fr');[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Teorie|Theory)$/.test(b.textContent.trim())).click()");await sleep(250);
- assert.match(await js("document.querySelector('.lit-reader-overlay')?.innerText||''"),/Lila lit/,'Cached original France CP lesson must remain available offline');
+ assert.match(await js("document.querySelector('.lit-reader-overlay')?.innerText||''"),/on relit son texte pour vérifier/,'Cached original France CP lesson must remain available offline');
  await js("window.__literatureAcceptance.setLanguage('ro');[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back/.test(b.textContent)).click();window.fetch=window.__literatureOnlineFetch");
  // Newly authored vocabulary chapter must also be routed from the real picker
  // and remain available in the cached French source after going offline.
- await backToLevels();await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');await choice('Vocabular în context.*CP');
+ await backToLevels();await choice('Primar|Primary');await choice('^CP$');await choice('Programa clasei|Grade syllabus');await choice('^20\\.');
  await js("window.__literatureAcceptance.setLanguage('fr');window.__literatureOnlineFetch=window.fetch.bind(window);window.fetch=async()=>{throw new TypeError('Failed to fetch')};[...document.querySelectorAll('#moduleContent .lit-activity-button')].find(b=>/^(Exerciții|Exercises)$/.test(b.textContent.trim())).click()");await sleep(250);
  const vocabulary=await js("document.querySelector('.lit-reader-overlay')?.innerText||''");
- assert.match(vocabulary,/Nora enfile son manteau/);assert.match(vocabulary,/Quel mot décrit le vent/);
+ assert.match(vocabulary,/« jardinier »/);assert.match(vocabulary,/Trouve un mot de la famille de « lait »/);
  assert.ok(!/NU lecția completă specifică/.test(vocabulary));
  await js("window.__literatureAcceptance.setLanguage('ro');[...document.querySelectorAll('.lit-reader-overlay button')].find(b=>/Înapoi|Back|Retour/.test(b.textContent)).click();window.fetch=window.__literatureOnlineFetch");
  await chooseCountry('Hungary','Ungar|Hungary');

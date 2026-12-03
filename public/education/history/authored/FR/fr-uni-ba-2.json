@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "43c5c1d88858eb6961a8ee18e8851ef95416d7bd94ae9fcf110fc0211574fe5c",
+ "source": "https://formations-lettres.sorbonne-universite.fr/plugins/odf-web/www/_content/program-lhist1l-601/main/LICENCE%20Histoire.pdf",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Histoire, L2 (semestres 3 et 4) : UE « Question Histoire » en histoire ancienne (monde hellénistique, Empire romain), médiévale (Occident féodal, XIe–XIIIe siècle), moderne (XVIIIe siècle, Lumières, monde atlantique) et contemporaine (XXe siècle) ; sciences auxiliaires et historiographie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Licence Histoire · Licence L2",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Histoire ancienne · Monde hellénistique et Empire romain",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l01",
+    "eu-year-fr-advanced-uni-ba-2-l02",
+    "eu-year-fr-advanced-uni-ba-2-l03",
+    "eu-year-fr-advanced-uni-ba-2-l04",
+    "eu-year-fr-advanced-uni-ba-2-l05",
+    "eu-year-fr-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Histoire médiévale · L’Occident féodal (XIe–XIIIe siècle)",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l07",
+    "eu-year-fr-advanced-uni-ba-2-l08",
+    "eu-year-fr-advanced-uni-ba-2-l09",
+    "eu-year-fr-advanced-uni-ba-2-l10",
+    "eu-year-fr-advanced-uni-ba-2-l11",
+    "eu-year-fr-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Histoire moderne · XVIIIe siècle, Lumières et monde atlantique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l13",
+    "eu-year-fr-advanced-uni-ba-2-l14",
+    "eu-year-fr-advanced-uni-ba-2-l15",
+    "eu-year-fr-advanced-uni-ba-2-l16",
+    "eu-year-fr-advanced-uni-ba-2-l17",
+    "eu-year-fr-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Histoire contemporaine · Le XXe siècle",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-2-l19",
+    "eu-year-fr-advanced-uni-ba-2-l20",
+    "eu-year-fr-advanced-uni-ba-2-l21",
+    "eu-year-fr-advanced-uni-ba-2-l22",
+    "eu-year-fr-advanced-uni-ba-2-l23",
+    "eu-year-fr-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-2-l01": {
+   "fr": {
+    "title": "Le monde hellénistique (323–30 av. J.-C.)",
+    "theory": "À la mort d’Alexandre (323), ses généraux, les diadoques, se partagent l’empire : royaumes lagide (Égypte), séleucide (Asie) et antigonide (Macédoine). Ces monarchies combinent traditions grecques et orientales ; le roi est souvent divinisé. Les cités grecques subsistent. Alexandrie devient un centre culturel majeur (Musée, Bibliothèque). Rome absorbe progressivement ces royaumes.",
+    "sample": "La bataille d’Actium (31 av. J.-C.) voit la défaite de Cléopâtre VII et d’Antoine face à Octavien.",
+    "worked": "La mort de Cléopâtre en 30 av. J.-C. met fin au dernier royaume hellénistique : l’Égypte devient une province romaine.",
+    "exercises": [
+     "Qui sont les diadoques ?",
+     "Présente les trois grands royaumes hellénistiques.",
+     "Quelle place occupent les cités ?",
+     "Pourquoi Alexandrie est-elle un centre culturel ?",
+     "Comment Rome absorbe-t-elle le monde hellénistique ?"
+    ],
+    "test": [
+     "Quelle dynastie règne sur l’Égypte hellénistique ?",
+     "Quelle dynastie domine l’Asie ?",
+     "Quelle institution savante est fondée à Alexandrie ?",
+     "Quelle bataille de 31 av. J.-C. scelle le sort de l’Égypte ?",
+     "Quelle reine est la dernière souveraine lagide ?"
+    ],
+    "steps": [
+     "D’abord : Décris le partage.",
+     "Caractérise les monarchies.",
+     "Explique la fin du monde hellénistique."
+    ],
+    "answers": [
+     "les Lagides",
+     "les Séleucides",
+     "le Musée",
+     "Actium",
+     "Cléopâtre VII"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l02": {
+   "fr": {
+    "title": "Le principat et le fonctionnement de l’Empire",
+    "theory": "Auguste fonde le principat (27 av. J.-C.), régime monarchique sous apparence républicaine. L’empereur concentre l’imperium proconsulaire, la puissance tribunicienne et le grand pontificat. L’administration impériale s’appuie sur les sénateurs, les chevaliers et les affranchis impériaux. L’armée, stationnée aux frontières (limes), garantit la pax romana.",
+    "sample": "La Table claudienne de Lyon conserve le discours de l’empereur Claude (48 apr. J.-C.) favorable à l’entrée des notables gaulois au Sénat.",
+    "worked": "Ce document épigraphique montre l’intégration progressive des élites provinciales dans les instances dirigeantes de l’Empire.",
+    "exercises": [
+     "Définis le principat.",
+     "Quels pouvoirs détient l’empereur ?",
+     "Quel rôle jouent sénateurs et chevaliers ?",
+     "Qu’est-ce que le limes ?",
+     "Analyse la Table claudienne."
+    ],
+    "test": [
+     "Quel empereur prononce le discours de la Table claudienne ?",
+     "Dans quelle ville est-elle conservée ?",
+     "Comment s’appelle la frontière fortifiée ?",
+     "Quel ordre fournit les procurateurs ?",
+     "Comment s’appelle la paix impériale ?"
+    ],
+    "steps": [
+     "D’abord : Définis le régime.",
+     "Décris l’administration.",
+     "Montre l’intégration des élites."
+    ],
+    "answers": [
+     "Claude",
+     "à Lyon",
+     "le limes",
+     "l’ordre équestre",
+     "la pax romana"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l03": {
+   "fr": {
+    "title": "Romanisation et sociétés provinciales",
+    "theory": "La romanisation désigne l’adoption progressive des modèles romains dans les provinces : urbanisme, langue latine, droit, citoyenneté, cultes. Les historiens discutent ce concept, jugé trop unilatéral : on parle aujourd’hui d’interactions, d’acculturations réciproques et de cultures provinciales originales. L’édit de Caracalla (212) généralise la citoyenneté.",
+    "sample": "À Nîmes, la Maison carrée, temple dédié aux petits-fils d’Auguste, reproduit les modèles architecturaux de Rome.",
+    "worked": "Elle montre l’adhésion des élites locales au culte impérial et aux formes urbaines romaines, mais ne dit rien des campagnes.",
+    "exercises": [
+     "Définis la romanisation.",
+     "Pourquoi ce concept est-il discuté ?",
+     "Quels éléments diffuse Rome ?",
+     "Qu’apporte l’édit de Caracalla ?",
+     "Analyse l’exemple de la Maison carrée."
+    ],
+    "test": [
+     "Quel édit généralise la citoyenneté ?",
+     "En quelle année est-il promulgué ?",
+     "Quel temple de Nîmes illustre l’urbanisme romain ?",
+     "Quelle langue se diffuse en Occident ?",
+     "Comment s’appelle une ville de droit romain ?"
+    ],
+    "steps": [
+     "D’abord : Définis le concept.",
+     "Ensuite : Présente le débat.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "l’édit de Caracalla",
+     "212",
+     "la Maison carrée",
+     "le latin",
+     "une colonie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l04": {
+   "fr": {
+    "title": "La crise du IIIe siècle et l’Antiquité tardive",
+    "theory": "Au IIIe siècle, l’Empire traverse une crise : pressions aux frontières (Germains, Perses sassanides), usurpations, difficultés monétaires. Dioclétien (284–305) réorganise l’Empire (tétrarchie, provinces plus petites, réforme fiscale). Constantin se convertit au christianisme et fonde Constantinople (330). Peter Brown a renouvelé l’étude de cette « Antiquité tardive ».",
+    "sample": "Peter Brown, dans The World of Late Antiquity (1971), refuse l’idée d’un simple déclin.",
+    "worked": "Il décrit une période de transformation créatrice, marquée par le christianisme, de nouvelles élites et de nouvelles formes culturelles.",
+    "exercises": [
+     "Quelles sont les causes de la crise du IIIe siècle ?",
+     "Qu’est-ce que la tétrarchie ?",
+     "Quelles réformes mène Dioclétien ?",
+     "Quel est le rôle de Constantin ?",
+     "Qu’apporte la notion d’Antiquité tardive ?"
+    ],
+    "test": [
+     "Quel empereur crée la tétrarchie ?",
+     "Quand Constantinople est-elle fondée ?",
+     "Quel empire perse menace Rome ?",
+     "Quel historien popularise la notion d’Antiquité tardive ?",
+     "Quel empereur fait du christianisme la religion officielle en 380 ?"
+    ],
+    "steps": [
+     "D’abord : Décris la crise.",
+     "Explique les réformes.",
+     "Discute la notion de déclin."
+    ],
+    "answers": [
+     "Dioclétien",
+     "en 330",
+     "l’empire sassanide",
+     "Peter Brown",
+     "Théodose"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l05": {
+   "fr": {
+    "title": "La christianisation de l’Empire romain",
+    "theory": "Né en Judée au Ier siècle, le christianisme se diffuse dans les villes de l’Empire. Il est persécuté de façon intermittente, puis de manière systématique sous Dèce et Dioclétien. L’édit de Milan (313) instaure la tolérance ; le concile de Nicée (325) fixe le credo ; Théodose fait du christianisme nicéen la religion officielle (380).",
+    "sample": "Le concile de Nicée condamne l’arianisme, qui considérait le Fils comme inférieur au Père.",
+    "worked": "L’empereur convoque et préside le concile : l’Église s’appuie désormais sur le pouvoir impérial pour définir l’orthodoxie.",
+    "exercises": [
+     "Comment le christianisme se diffuse-t-il ?",
+     "Pourquoi les chrétiens sont-ils persécutés ?",
+     "Que prévoit l’édit de Milan ?",
+     "Que décide le concile de Nicée ?",
+     "Pourquoi parle-t-on d’Empire chrétien ?"
+    ],
+    "test": [
+     "Quel édit instaure la tolérance en 313 ?",
+     "Quel concile se réunit en 325 ?",
+     "Quelle doctrine y est condamnée ?",
+     "Quel empereur lance la grande persécution de 303 ?",
+     "Qui convoque le concile de Nicée ?"
+    ],
+    "steps": [
+     "Retrace la diffusion.",
+     "Explique les persécutions.",
+     "Analyse l’institutionnalisation."
+    ],
+    "answers": [
+     "l’édit de Milan",
+     "le concile de Nicée",
+     "l’arianisme",
+     "Dioclétien",
+     "Constantin"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l06": {
+   "fr": {
+    "title": "Sciences auxiliaires : épigraphie et numismatique",
+    "theory": "L’épigraphie étudie les inscriptions : on les transcrit, développe les abréviations et les commente. Le Corpus Inscriptionum Latinarum (CIL), lancé par Theodor Mommsen, rassemble les inscriptions latines. La numismatique étudie les monnaies : légendes, types iconographiques, trésors monétaires, qui renseignent sur la propagande et l’économie.",
+    "sample": "L’abréviation « D(is) M(anibus) » ouvre de nombreuses épitaphes latines : « aux dieux Mânes ».",
+    "worked": "Connaître ces formules permet de lire rapidement les inscriptions funéraires et d’en tirer des informations sociales (âge, métier, famille).",
+    "exercises": [
+     "Qu’est-ce que l’épigraphie ?",
+     "Qu’est-ce que le CIL ?",
+     "Développe l’abréviation D M.",
+     "Qu’apprend-on d’une monnaie impériale ?",
+     "Qu’est-ce qu’un trésor monétaire ?"
+    ],
+    "test": [
+     "Quel savant allemand lance le CIL ?",
+     "Que signifie D M sur une épitaphe ?",
+     "Comment s’appelle l’inscription autour d’une monnaie ?",
+     "Quelle science étudie les monnaies ?",
+     "Quel recueil publie les inscriptions latines ?"
+    ],
+    "steps": [
+     "D’abord : Lis l’inscription.",
+     "Développe les abréviations.",
+     "Commente le document."
+    ],
+    "answers": [
+     "Theodor Mommsen",
+     "aux dieux Mânes",
+     "la légende",
+     "la numismatique",
+     "le Corpus Inscriptionum Latinarum"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l07": {
+   "fr": {
+    "title": "Seigneurie et féodalité",
+    "theory": "Il faut distinguer la féodalité (relations entre aristocrates : hommage, fief) et la seigneurie (domination d’un seigneur sur les paysans d’un territoire). Georges Duby (La Société aux XIe et XIIe siècles dans la région mâconnaise, 1953) a décrit la « mutation de l’an mil » ; ce modèle est discuté par Dominique Barthélemy, qui insiste sur les continuités.",
+    "sample": "Pour Barthélemy, la « mutation féodale » est en partie un effet de sources : les chartes changent de forme plus que la société.",
+    "worked": "Le débat montre l’importance de la critique documentaire : un changement dans les sources n’est pas forcément un changement dans la réalité.",
+    "exercises": [
+     "Distingue féodalité et seigneurie.",
+     "Qu’est-ce que la seigneurie banale ?",
+     "Présente la thèse de Duby.",
+     "Quelle critique formule Barthélemy ?",
+     "Pourquoi ce débat porte-t-il sur les sources ?"
+    ],
+    "test": [
+     "Quel historien étudie la région mâconnaise ?",
+     "Quel historien critique la mutation de l’an mil ?",
+     "Quel rite crée le lien vassalique ?",
+     "Comment s’appelle le pouvoir de commander et punir ?",
+     "Quelle région Duby étudie-t-il ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Ensuite : Présente le débat.",
+     "Explique les enjeux documentaires."
+    ],
+    "answers": [
+     "Georges Duby",
+     "Dominique Barthélemy",
+     "l’hommage",
+     "le ban",
+     "le Mâconnais"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l08": {
+   "fr": {
+    "title": "La réforme grégorienne",
+    "theory": "Aux XIe–XIIe siècles, la papauté réforme l’Église : lutte contre la simonie et le nicolaïsme, affirmation de la primauté pontificale (Dictatus papae de Grégoire VII, 1075). La querelle des Investitures oppose le pape à l’empereur Henri IV (Canossa, 1077). Le concordat de Worms (1122) sépare investiture spirituelle et temporelle.",
+    "sample": "En 1077, Henri IV attend trois jours pieds nus dans la neige à Canossa pour obtenir le pardon de Grégoire VII.",
+    "worked": "La scène symbolise la soumission du pouvoir temporel au pouvoir spirituel, même si l’empereur reprend rapidement l’offensive.",
+    "exercises": [
+     "Qu’est-ce que la simonie ?",
+     "Que proclame le Dictatus papae ?",
+     "Quel est l’enjeu de la querelle des Investitures ?",
+     "Que se passe-t-il à Canossa ?",
+     "Que prévoit le concordat de Worms ?"
+    ],
+    "test": [
+     "Quel pape rédige le Dictatus papae ?",
+     "Quel empereur s’humilie à Canossa ?",
+     "En quelle année ?",
+     "Quel concordat règle la querelle en 1122 ?",
+     "Comment appelle-t-on le mariage des prêtres condamné par la réforme ?"
+    ],
+    "steps": [
+     "D’abord : Définis la réforme.",
+     "Ensuite : Raconte le conflit.",
+     "Analyse son règlement."
+    ],
+    "answers": [
+     "Grégoire VII",
+     "Henri IV",
+     "1077",
+     "le concordat de Worms",
+     "le nicolaïsme"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l09": {
+   "fr": {
+    "title": "La croissance de l’Occident médiéval",
+    "theory": "Du XIe au XIIIe siècle, l’Occident connaît une forte croissance : population multipliée par deux ou trois, défrichements, villes neuves, essor des échanges (foires de Champagne, Hanse, cités italiennes). Robert Fossier et les historiens de l’économie médiévale ont souligné le rôle de l’encellulement des hommes autour du château et de l’église.",
+    "sample": "Les foires de Champagne, à Troyes, Provins, Lagny et Bar-sur-Aube, forment un cycle annuel de six foires.",
+    "worked": "Elles relient les marchands italiens et flamands et favorisent l’usage de la lettre de change et du crédit.",
+    "exercises": [
+     "Mesure la croissance démographique.",
+     "Qu’est-ce que l’encellulement ?",
+     "Décris les foires de Champagne.",
+     "Quel est le rôle des cités italiennes ?",
+     "Qu’est-ce que la Hanse ?"
+    ],
+    "test": [
+     "Combien de foires compte le cycle champenois ?",
+     "Quel historien parle d’encellulement ?",
+     "Quelle ligue de villes domine la mer Baltique ?",
+     "Quel instrument financier se développe ?",
+     "Quelle cité italienne contrôle les échanges avec l’Orient ?"
+    ],
+    "steps": [
+     "Mesure la croissance.",
+     "Explique ses mécanismes.",
+     "Décris les échanges."
+    ],
+    "answers": [
+     "six",
+     "Robert Fossier",
+     "la Hanse",
+     "la lettre de change",
+     "Venise"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l10": {
+   "fr": {
+    "title": "Les ordres mendiants et la vie religieuse urbaine",
+    "theory": "Au XIIIe siècle, les ordres mendiants — Franciscains (François d’Assise) et Dominicains (Dominique de Guzmán) — s’installent dans les villes. Ils prêchent, vivent de la pauvreté et combattent l’hérésie (cathares). Les Dominicains animent l’Inquisition (1231). Le IVe concile du Latran (1215) impose la confession annuelle et encadre la piété des laïcs.",
+    "sample": "Le IVe concile du Latran impose à tout fidèle de se confesser et de communier au moins une fois par an.",
+    "worked": "Ce canon renforce le contrôle de l’Église sur les consciences et le rôle du clergé paroissial.",
+    "exercises": [
+     "Qui fonde les ordres mendiants ?",
+     "Pourquoi s’installent-ils en ville ?",
+     "Qu’est-ce que le catharisme ?",
+     "Que décide le IVe concile du Latran ?",
+     "Qu’est-ce que l’Inquisition ?"
+    ],
+    "test": [
+     "Quel saint fonde les Franciscains ?",
+     "Quel concile se réunit en 1215 ?",
+     "Quelle hérésie est combattue dans le Midi ?",
+     "Quel ordre anime l’Inquisition ?",
+     "Quelle obligation annuelle impose le concile ?"
+    ],
+    "steps": [
+     "Présente les ordres.",
+     "Explique leur succès.",
+     "Montre l’encadrement des fidèles."
+    ],
+    "answers": [
+     "François d’Assise",
+     "le IVe concile du Latran",
+     "le catharisme",
+     "les Dominicains",
+     "la confession"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l11": {
+   "fr": {
+    "title": "Universités et savoirs au XIIIe siècle",
+    "theory": "Les universités naissent vers 1200 (Bologne, Paris, Oxford) comme corporations de maîtres et d’étudiants. On y enseigne les arts libéraux puis la théologie, le droit et la médecine. La méthode scolastique (lectio, quaestio, disputatio) cherche à concilier foi et raison ; Thomas d’Aquin rédige la Somme théologique. Jacques Le Goff a étudié Les Intellectuels au Moyen Âge.",
+    "sample": "La disputatio est un exercice où un maître pose une question et répond aux arguments pour et contre.",
+    "worked": "Cette méthode dialectique forme les esprits à l’argumentation rigoureuse ; elle est à l’origine de l’exercice universitaire de la dissertation.",
+    "exercises": [
+     "Comment naissent les universités ?",
+     "Quelles facultés existent ?",
+     "Qu’est-ce que la scolastique ?",
+     "Décris la disputatio.",
+     "Quel est l’apport de Jacques Le Goff ?"
+    ],
+    "test": [
+     "Quelle université est réputée pour le droit ?",
+     "Qui rédige la Somme théologique ?",
+     "Quel historien écrit Les Intellectuels au Moyen Âge ?",
+     "Quel exercice oppose arguments pour et contre ?",
+     "Quelle faculté prépare aux études supérieures ?"
+    ],
+    "steps": [
+     "Décris l’institution.",
+     "Explique la méthode.",
+     "Présente l’historiographie."
+    ],
+    "answers": [
+     "Bologne",
+     "Thomas d’Aquin",
+     "Jacques Le Goff",
+     "la disputatio",
+     "la faculté des arts"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l12": {
+   "fr": {
+    "title": "Sciences auxiliaires : paléographie et diplomatique",
+    "theory": "La paléographie étudie les écritures anciennes pour lire les documents ; la diplomatique étudie les actes (chartes) : leur forme, leur rédaction et leur authenticité. Un acte comprend un protocole (invocation, suscription, adresse), un texte (dispositif) et un eschatocole (date, souscriptions). Jean Mabillon fonde la diplomatique en 1681.",
+    "sample": "La Donation de Constantin, prétendu acte du IVe siècle, est démontrée fausse par Lorenzo Valla en 1440.",
+    "worked": "Valla prouve par l’analyse du latin que le texte est bien plus tardif : c’est un exemple fondateur de critique documentaire.",
+    "exercises": [
+     "Distingue paléographie et diplomatique.",
+     "Décris la structure d’un acte.",
+     "Qu’est-ce qu’un faux diplomatique ?",
+     "Quel est l’apport de Mabillon ?",
+     "Comment Valla démontre-t-il la fausseté de la Donation ?"
+    ],
+    "test": [
+     "Quel savant fonde la diplomatique ?",
+     "En quelle année publie-t-il son traité ?",
+     "Quel humaniste démasque la Donation de Constantin ?",
+     "Comment s’appelle la partie finale d’un acte ?",
+     "Quelle école française forme les archivistes paléographes ?"
+    ],
+    "steps": [
+     "D’abord : Lis le document.",
+     "Ensuite : Analyse sa forme.",
+     "Vérifie son authenticité."
+    ],
+    "answers": [
+     "Jean Mabillon",
+     "1681",
+     "Lorenzo Valla",
+     "l’eschatocole",
+     "l’École des chartes"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l13": {
+   "fr": {
+    "title": "Le monde atlantique au XVIIIe siècle",
+    "theory": "L’Atlantique devient au XVIIIe siècle un espace intégré d’échanges : produits coloniaux, hommes (migrants européens, captifs africains), idées. L’« histoire atlantique » (Bernard Bailyn) étudie ces circulations. Les colonies sucrières des Antilles, fondées sur l’esclavage, sont au cœur de la prospérité des ports européens.",
+    "sample": "Saint-Domingue produit vers 1789 environ 40 % du sucre et 60 % du café consommés en Europe.",
+    "worked": "Cette richesse repose sur près de 500 000 esclaves : elle montre l’articulation entre capitalisme marchand et esclavage.",
+    "exercises": [
+     "Qu’est-ce que l’histoire atlantique ?",
+     "Quels flux traversent l’Atlantique ?",
+     "Pourquoi les Antilles sont-elles centrales ?",
+     "Quelle place occupe Saint-Domingue ?",
+     "Comment l’esclavage s’articule-t-il au commerce ?"
+    ],
+    "test": [
+     "Quel historien américain promeut l’histoire atlantique ?",
+     "Quelle colonie française produit le plus de sucre ?",
+     "Quelle part du café européen fournit-elle ?",
+     "Quel port français domine le commerce colonial ?",
+     "Combien d’esclaves compte Saint-Domingue vers 1789 ?"
+    ],
+    "steps": [
+     "D’abord : Définis l’approche.",
+     "Ensuite : Décris les flux.",
+     "Analyse le système colonial."
+    ],
+    "answers": [
+     "Bernard Bailyn",
+     "Saint-Domingue",
+     "environ 60 %",
+     "Bordeaux",
+     "environ 500 000"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l14": {
+   "fr": {
+    "title": "La traite négrière : historiographie et chiffres",
+    "theory": "Entre le XVIe et le XIXe siècle, environ 12,5 millions d’Africains sont embarqués vers les Amériques ; 10,7 millions arrivent vivants. La base de données Slave Voyages permet de quantifier la traite. Les historiens (Olivier Pétré-Grenouilleau, Marcus Rediker) étudient ses acteurs, l’expérience des captifs et ses liens avec les traites internes africaines et orientales.",
+    "sample": "La base Slave Voyages recense plus de 36 000 voyages négriers transatlantiques.",
+    "worked": "Elle permet de mesurer précisément les flux, les ports, la mortalité en mer, et de restituer une partie de l’expérience des captifs.",
+    "exercises": [
+     "Combien d’Africains sont déportés ?",
+     "Qu’est-ce que la base Slave Voyages ?",
+     "Quelle est la mortalité pendant la traversée ?",
+     "Quelles autres traites existent ?",
+     "Comment étudier l’expérience des captifs ?"
+    ],
+    "test": [
+     "Combien d’Africains sont embarqués ?",
+     "Combien arrivent vivants ?",
+     "Combien de voyages recense la base ?",
+     "Quel historien français étudie les traites ?",
+     "Quel historien écrit À bord du négrier ?"
+    ],
+    "steps": [
+     "Mesure le phénomène.",
+     "Présente les sources.",
+     "Analyse l’historiographie."
+    ],
+    "answers": [
+     "environ 12,5 millions",
+     "environ 10,7 millions",
+     "plus de 36 000",
+     "Olivier Pétré-Grenouilleau",
+     "Marcus Rediker"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l15": {
+   "fr": {
+    "title": "Les Lumières : diffusion et sociabilités",
+    "theory": "Les Lumières ne se réduisent pas aux grands philosophes : elles circulent par les académies, les salons, les loges maçonniques, les cafés et la presse. Daniel Roche a étudié les académies provinciales ; Robert Darnton, les livres interdits et la « bohème littéraire ». Jürgen Habermas a forgé la notion d’« espace public ».",
+    "sample": "Robert Darnton montre que les best-sellers clandestins mêlaient philosophie, pamphlets et pornographie politique.",
+    "worked": "Ces écrits désacralisent la monarchie et contribuent autant que les grands traités à la diffusion de l’esprit critique.",
+    "exercises": [
+     "Où circulent les idées des Lumières ?",
+     "Qu’étudie Daniel Roche ?",
+     "Que montre Robert Darnton ?",
+     "Qu’est-ce que l’espace public selon Habermas ?",
+     "Pourquoi parler de « Lumières » au pluriel ?"
+    ],
+    "test": [
+     "Quel historien étudie les académies de province ?",
+     "Quel historien américain étudie les livres interdits ?",
+     "Quel philosophe forge la notion d’espace public ?",
+     "Quelles sociétés secrètes diffusent les idées ?",
+     "Quelle femme tient un salon célèbre ?"
+    ],
+    "steps": [
+     "Identifie les lieux.",
+     "Présente les historiens.",
+     "Analyse la diffusion."
+    ],
+    "answers": [
+     "Daniel Roche",
+     "Robert Darnton",
+     "Jürgen Habermas",
+     "les loges maçonniques",
+     "Madame Geoffrin"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l16": {
+   "fr": {
+    "title": "Les révolutions atlantiques",
+    "theory": "De 1770 à 1830, une vague de révolutions traverse l’Atlantique : indépendance américaine (1776–1783), Révolution française (1789), révolution haïtienne (1791–1804), indépendances latino-américaines (1810–1825). Robert Palmer et Jacques Godechot ont proposé la notion de « révolution atlantique » ; elle est aujourd’hui réévaluée en intégrant Haïti.",
+    "sample": "La révolution haïtienne, menée par Toussaint Louverture puis Dessalines, crée en 1804 le premier État noir indépendant.",
+    "worked": "Longtemps négligée, elle est aujourd’hui considérée comme la plus radicale des révolutions atlantiques, car elle abolit l’esclavage par les esclaves eux-mêmes.",
+    "exercises": [
+     "Quelles révolutions traversent l’Atlantique ?",
+     "Qu’est-ce que la notion de révolution atlantique ?",
+     "Pourquoi la révolution haïtienne est-elle radicale ?",
+     "Qui est Toussaint Louverture ?",
+     "Que libèrent les indépendances latino-américaines ?"
+    ],
+    "test": [
+     "Quels historiens proposent la notion de révolution atlantique ?",
+     "Quand Haïti devient-il indépendant ?",
+     "Qui proclame l’indépendance haïtienne ?",
+     "Quel libérateur agit en Amérique du Sud ?",
+     "Quand commence la révolution de Saint-Domingue ?"
+    ],
+    "steps": [
+     "Situe les révolutions.",
+     "Présente le concept.",
+     "Discute son évolution."
+    ],
+    "answers": [
+     "Robert Palmer et Jacques Godechot",
+     "en 1804",
+     "Jean-Jacques Dessalines",
+     "Simón Bolívar",
+     "en 1791"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l17": {
+   "fr": {
+    "title": "La crise de l’Ancien Régime en France",
+    "theory": "À la fin du XVIIIe siècle, la monarchie française est en crise : dette aggravée par la guerre d’Amérique, échec des réformes fiscales (Turgot, Calonne), opposition des parlements et des privilégiés, crise frumentaire de 1788. La convocation des états généraux ouvre la Révolution. Les historiens discutent le poids respectif des causes économiques, politiques et culturelles.",
+    "sample": "En 1787, l’assemblée des notables refuse le projet de Calonne d’un impôt payé par tous les propriétaires.",
+    "worked": "Le refus des privilégiés bloque la réforme : c’est la « révolte nobiliaire » qui précède et rend possible la Révolution.",
+    "exercises": [
+     "Pourquoi la monarchie est-elle endettée ?",
+     "Pourquoi les réformes échouent-elles ?",
+     "Qu’est-ce que la révolte nobiliaire ?",
+     "Quel rôle joue la crise de 1788 ?",
+     "Hiérarchise les causes de la Révolution."
+    ],
+    "test": [
+     "Quel ministre propose un impôt universel en 1787 ?",
+     "Quelle assemblée le refuse ?",
+     "Quelle guerre aggrave la dette ?",
+     "Quel contrôleur général réformateur est renvoyé en 1776 ?",
+     "Quand les états généraux s’ouvrent-ils ?"
+    ],
+    "steps": [
+     "Identifie les causes.",
+     "Analyse leur enchaînement.",
+     "Discute leur hiérarchie."
+    ],
+    "answers": [
+     "Calonne",
+     "l’assemblée des notables",
+     "la guerre d’Amérique",
+     "Turgot",
+     "le 5 mai 1789"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l18": {
+   "fr": {
+    "title": "Méthode : l’explication de texte historiographique",
+    "theory": "L’explication d’un texte d’historien suppose de présenter l’auteur, son école, son époque et son ouvrage ; de dégager sa thèse et ses arguments ; de situer le texte dans un débat historiographique ; enfin d’évaluer son apport et ses limites à la lumière des recherches ultérieures.",
+    "sample": "Extrait de Furet : « La Révolution française est terminée. » On présente Furet, ancien communiste devenu critique de l’historiographie marxiste.",
+    "worked": "On explique ensuite que la formule vise à sortir l’étude de la Révolution des enjeux politiques du présent, puis on évalue cette ambition.",
+    "exercises": [
+     "Présente l’auteur et son école.",
+     "Dégage la thèse du texte.",
+     "Situe-le dans un débat.",
+     "Évalue ses apports.",
+     "Indique ses limites."
+    ],
+    "test": [
+     "Que présente-t-on d’abord ?",
+     "Qu’est-ce qu’une thèse historiographique ?",
+     "Pourquoi situer le texte dans un débat ?",
+     "Comment évalue-t-on un texte d’historien ?",
+     "Un historien est-il influencé par son époque ?"
+    ],
+    "steps": [
+     "Présente l’historien.",
+     "Ensuite : Dégage la thèse.",
+     "Pour finir : Situe et évalue."
+    ],
+    "answers": [
+     "l’auteur, son école et son époque",
+     "une interprétation argumentée du passé",
+     "pour comprendre ses enjeux",
+     "à la lumière des recherches ultérieures",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l19": {
+   "fr": {
+    "title": "La Grande Guerre : historiographie",
+    "theory": "L’historiographie de 1914–1918 a connu plusieurs « configurations » (Antoine Prost, Jay Winter) : militaire et diplomatique, puis sociale, enfin culturelle. Un débat a opposé l’école du « consentement » (Stéphane Audoin-Rouzeau, Annette Becker, Historial de Péronne) à celle de la « contrainte » (Frédéric Rousseau, CRID 14-18) pour expliquer la ténacité des soldats.",
+    "sample": "Pour Audoin-Rouzeau et Becker, une « culture de guerre » explique le consentement des soldats et des sociétés.",
+    "worked": "Leurs contradicteurs insistent sur la coercition, l’encadrement et la solidarité des petits groupes. Le débat a enrichi l’histoire sociale et culturelle du conflit.",
+    "exercises": [
+     "Présente les trois configurations historiographiques.",
+     "Qu’est-ce que la culture de guerre ?",
+     "Présente la thèse du consentement.",
+     "Présente la thèse de la contrainte.",
+     "Que retenir de ce débat ?"
+    ],
+    "test": [
+     "Quels historiens défendent la thèse du consentement ?",
+     "Quel musée est associé à cette école ?",
+     "Quel collectif défend la thèse de la contrainte ?",
+     "Quels historiens distinguent trois configurations ?",
+     "Quel concept explique la ténacité selon l’école de Péronne ?"
+    ],
+    "steps": [
+     "Retrace l’historiographie.",
+     "Ensuite : Présente le débat.",
+     "Pour finir : évalue ses apports."
+    ],
+    "answers": [
+     "Stéphane Audoin-Rouzeau et Annette Becker",
+     "l’Historial de Péronne",
+     "le CRID 14-18",
+     "Antoine Prost et Jay Winter",
+     "la culture de guerre"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l20": {
+   "fr": {
+    "title": "Les totalitarismes : concepts et débats",
+    "theory": "Le concept de totalitarisme (Hannah Arendt, Carl Friedrich et Zbigniew Brzezinski) rapproche nazisme et stalinisme. Il a été critiqué par les historiens « révisionnistes » de l’URSS (Sheila Fitzpatrick), qui insistent sur la société et les marges d’autonomie. Pour le nazisme, Ian Kershaw a synthétisé le débat entre « intentionnalistes » et « fonctionnalistes ».",
+    "sample": "Ian Kershaw propose la formule « travailler en direction du Führer » pour décrire le fonctionnement du régime nazi.",
+    "worked": "Les acteurs anticipent les volontés supposées d’Hitler, ce qui explique la radicalisation cumulative du régime sans ordres explicites constants.",
+    "exercises": [
+     "Présente le modèle totalitaire.",
+     "Pourquoi est-il critiqué ?",
+     "Qu’apporte l’école révisionniste soviétique ?",
+     "Distingue intentionnalisme et fonctionnalisme.",
+     "Explique la formule de Kershaw."
+    ],
+    "test": [
+     "Quels politologues définissent six critères du totalitarisme ?",
+     "Quelle historienne étudie la société soviétique ?",
+     "Quel historien britannique écrit une biographie d’Hitler ?",
+     "Quelle école insiste sur les structures du régime nazi ?",
+     "Quelle école insiste sur le projet d’Hitler ?"
+    ],
+    "steps": [
+     "Présente le concept.",
+     "Expose les critiques.",
+     "Applique-le au nazisme."
+    ],
+    "answers": [
+     "Friedrich et Brzezinski",
+     "Sheila Fitzpatrick",
+     "Ian Kershaw",
+     "le fonctionnalisme",
+     "l’intentionnalisme"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l21": {
+   "fr": {
+    "title": "La Shoah : histoire et historiographie",
+    "theory": "L’histoire de la Shoah s’est construite par étapes : Raul Hilberg (La Destruction des Juifs d’Europe, 1961) étudie la machine bureaucratique ; Christopher Browning (Des hommes ordinaires) analyse les exécutants ; Saul Friedländer intègre la voix des victimes. Le procès Eichmann (1961) et le film Shoah de Claude Lanzmann (1985) jouent un rôle mémoriel majeur.",
+    "sample": "Browning étudie le 101e bataillon de police de réserve, composé de pères de famille de Hambourg, qui fusille des milliers de Juifs en Pologne.",
+    "worked": "Il montre que la plupart obéissent par conformisme et pression du groupe, non par fanatisme : des « hommes ordinaires » deviennent des tueurs.",
+    "exercises": [
+     "Quel est l’apport de Raul Hilberg ?",
+     "Que montre Christopher Browning ?",
+     "Qu’apporte Saul Friedländer ?",
+     "Pourquoi le procès Eichmann est-il important ?",
+     "Quel est le rôle du film Shoah ?"
+    ],
+    "test": [
+     "Quel historien écrit La Destruction des Juifs d’Europe ?",
+     "Quel bataillon étudie Browning ?",
+     "Quel historien intègre la voix des victimes ?",
+     "Quel procès a lieu à Jérusalem en 1961 ?",
+     "Qui réalise le film Shoah ?"
+    ],
+    "steps": [
+     "Présente les étapes historiographiques.",
+     "Ensuite : Analyse une étude.",
+     "Distingue histoire et mémoire."
+    ],
+    "answers": [
+     "Raul Hilberg",
+     "le 101e bataillon de police de réserve",
+     "Saul Friedländer",
+     "le procès Eichmann",
+     "Claude Lanzmann"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l22": {
+   "fr": {
+    "title": "Guerre froide : interprétations",
+    "theory": "L’historiographie de la guerre froide oppose une lecture « orthodoxe » (responsabilité soviétique), une lecture « révisionniste » (responsabilité américaine, impérialisme économique, William Appleman Williams) et une lecture « post-révisionniste » (John Lewis Gaddis), enrichie depuis 1991 par l’ouverture des archives soviétiques. L’histoire globale insiste sur le rôle du tiers-monde (Odd Arne Westad).",
+    "sample": "Odd Arne Westad, dans La Guerre froide globale (2005), montre que l’affrontement s’est surtout joué dans le tiers-monde.",
+    "worked": "Les interventions des superpuissances en Asie, en Afrique et en Amérique latine y ont provoqué des millions de morts, loin de la « paix » européenne.",
+    "exercises": [
+     "Présente la lecture orthodoxe.",
+     "Présente la lecture révisionniste.",
+     "Qu’apporte le post-révisionnisme ?",
+     "Qu’ont changé les archives soviétiques ?",
+     "Explique la thèse de Westad."
+    ],
+    "test": [
+     "Quel historien incarne le post-révisionnisme ?",
+     "Quel historien révisionniste critique l’impérialisme américain ?",
+     "Quel historien écrit La Guerre froide globale ?",
+     "Quand s’ouvrent les archives soviétiques ?",
+     "Où se joue surtout la guerre froide selon Westad ?"
+    ],
+    "steps": [
+     "Présente les écoles.",
+     "Ensuite : Compare-les.",
+     "Montre les renouvellements."
+    ],
+    "answers": [
+     "John Lewis Gaddis",
+     "William Appleman Williams",
+     "Odd Arne Westad",
+     "après 1991",
+     "dans le tiers-monde"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l23": {
+   "fr": {
+    "title": "Décolonisations : histoire et mémoires",
+    "theory": "L’histoire des décolonisations articule logiques locales, impériales et internationales. Pour la guerre d’Algérie, Benjamin Stora et Raphaëlle Branche (sur la torture) ont renouvelé l’étude ; les mémoires concurrentes (anciens combattants, pieds-noirs, harkis, Algériens) restent vives. Le rapport Stora (2021) propose des gestes de réconciliation mémorielle.",
+    "sample": "Raphaëlle Branche, dans La Torture et l’armée pendant la guerre d’Algérie (2001), montre que la torture était un système et non une dérive.",
+    "worked": "Fondée sur les archives militaires, cette thèse a contribué à la reconnaissance officielle des violences commises par l’armée française.",
+    "exercises": [
+     "Quelles logiques expliquent les décolonisations ?",
+     "Quel est l’apport de Benjamin Stora ?",
+     "Que montre Raphaëlle Branche ?",
+     "Quelles mémoires s’affrontent ?",
+     "Que propose le rapport Stora ?"
+    ],
+    "test": [
+     "Quel historien étudie les mémoires de la guerre d’Algérie ?",
+     "Quelle historienne étudie la torture ?",
+     "En quelle année paraît sa thèse ?",
+     "Quand est remis le rapport Stora ?",
+     "Quels supplétifs algériens servent dans l’armée française ?"
+    ],
+    "steps": [
+     "Présente les approches.",
+     "Ensuite : Analyse un apport.",
+     "Explique les enjeux mémoriels."
+    ],
+    "answers": [
+     "Benjamin Stora",
+     "Raphaëlle Branche",
+     "2001",
+     "en 2021",
+     "les harkis"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-2-l24": {
+   "fr": {
+    "title": "Méthode : l’exposé oral en histoire",
+    "theory": "L’exposé oral universitaire dure en général quinze à vingt minutes. Il suit la structure d’une dissertation (introduction problématisée, plan annoncé, conclusion) et s’appuie sur des notes, non sur un texte lu. On utilise des supports visuels (cartes, documents, frise) et l’on prépare la discussion en anticipant les questions.",
+    "sample": "Un diaporama d’exposé présente un titre, le plan, un document par diapositive et une bibliographie finale.",
+    "worked": "Les diapositives servent d’appui : elles ne doivent pas reproduire le discours, mais montrer les documents commentés.",
+    "exercises": [
+     "Prépare l’introduction d’un exposé.",
+     "Construis un plan en deux parties.",
+     "Choisis trois documents à montrer.",
+     "Rédige des notes, non un texte.",
+     "Anticipe trois questions."
+    ],
+    "test": [
+     "Combien de temps dure un exposé ?",
+     "Faut-il lire un texte rédigé ?",
+     "À quoi servent les diapositives ?",
+     "Que met-on à la fin du diaporama ?",
+     "Pourquoi anticiper les questions ?"
+    ],
+    "steps": [
+     "D’abord : Prépare le contenu.",
+     "Organise la présentation.",
+     "Prépare la discussion."
+    ],
+    "answers": [
+     "quinze à vingt minutes",
+     "non, on parle à partir de notes",
+     "à montrer les documents",
+     "la bibliographie",
+     "pour préparer la discussion"
+    ]
+   }
+  }
+ }
+}

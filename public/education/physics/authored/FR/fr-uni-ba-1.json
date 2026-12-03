@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "198a5ccfa3ac2bcce1ff72bf3193b3d11057ee887b41556a40c408545b4ea8fc",
+ "source": "https://fc.sorbonne-universite.fr/nos-offres/licence-physique-parcours-mono-disciplinaire/",
+ "sourceTitle": "Sorbonne Université, Faculté des Sciences et Ingénierie, Licence de Physique, programme 2025-2026, L1 (cycle d’intégration) : outils mathématiques pour la physique, Mécanique-Physique 1 et 2 (cinématique, dynamique newtonienne, énergie, oscillateurs, forces centrales), électrocinétique et optique géométrique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Outils pour la physique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05"
+   ]
+  },
+  {
+   "title": "Mécanique du point",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l06",
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12",
+    "eu-year-fr-advanced-uni-ba-1-l13"
+   ]
+  },
+  {
+   "title": "Électrocinétique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18",
+    "eu-year-fr-advanced-uni-ba-1-l19"
+   ]
+  },
+  {
+   "title": "Optique géométrique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "Grandeurs, unités et analyse dimensionnelle",
+    "theory": "Toute grandeur physique s’exprime dans le Système international à partir de sept unités de base (m, kg, s, A, K, mol, cd). L’analyse dimensionnelle vérifie l’homogénéité d’une formule : les deux membres d’une égalité doivent avoir la même dimension, notée [L], [M], [T]… Elle permet aussi de prévoir la forme d’une loi à une constante sans dimension près.",
+    "sample": "Période d’un pendule simple : on cherche T = k × ℓ^a × g^b. Avec [T] = T, [ℓ] = L, [g] = L·T⁻², on obtient a = ½ et b = −½, donc T = k √(ℓ ÷ g).",
+    "worked": "L’analyse dimensionnelle donne la forme de la loi ; la théorie fournit k = 2π.",
+    "exercises": [
+     "Cite les sept unités de base du SI.",
+     "Quelle est la dimension d’une force ?",
+     "Vérifie l’homogénéité de Ec = ½ m v².",
+     "Retrouve par analyse dimensionnelle la vitesse d’une onde sur une corde v = f(T, μ).",
+     "Pourquoi une formule non homogène est-elle forcément fausse ?"
+    ],
+    "test": [
+     "Quel exposant de ℓ dans la période du pendule ?",
+     "Quelle dimension a une accélération ?",
+     "Combien d’unités de base compte le SI ?",
+     "Quelle constante k pour le pendule simple ?",
+     "Quelle dimension a une énergie ?"
+    ],
+    "steps": [
+     "Écris la dimension de chaque grandeur.",
+     "Pose les équations aux exposants.",
+     "Résous et vérifie l’homogénéité."
+    ],
+    "answers": [
+     "½",
+     "L·T⁻²",
+     "sept",
+     "2π",
+     "M·L²·T⁻²"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "Vecteurs, produit scalaire et produit vectoriel",
+    "theory": "Un vecteur est défini par ses composantes dans une base orthonormée. Le produit scalaire u·v = ux vx + uy vy + uz vz = |u||v| cos θ est un nombre ; il sert à calculer un travail ou une projection. Le produit vectoriel u ∧ v est un vecteur perpendiculaire aux deux, de norme |u||v| sin θ ; il intervient dans le moment d’une force et la force de Lorentz.",
+    "sample": "Pour u = (1, 2, 0) et v = (3, −1, 2) : u·v = 3 − 2 + 0 = 1 ; u ∧ v = (2×2 − 0×(−1), 0×3 − 1×2, 1×(−1) − 2×3) = (4, −2, −7).",
+    "worked": "On vérifie que u ∧ v est orthogonal à u : (1)(4) + (2)(−2) + (0)(−7) = 0.",
+    "exercises": [
+     "Calcule le produit scalaire de (2, 0, 1) et (1, 3, −2).",
+     "Quand le produit scalaire est-il nul ?",
+     "Calcule (1, 0, 0) ∧ (0, 1, 0).",
+     "Où intervient le produit vectoriel en physique ?",
+     "Vérifie que u ∧ v est orthogonal à v dans l’exemple."
+    ],
+    "test": [
+     "Quel produit scalaire dans l’exemple ?",
+     "Quel produit vectoriel dans l’exemple ?",
+     "Quel produit scalaire pour (2, 0, 1) et (1, 3, −2) ?",
+     "Que vaut (1, 0, 0) ∧ (0, 1, 0) ?",
+     "Quelle norme a le produit vectoriel en fonction de θ ?"
+    ],
+    "steps": [
+     "Écris les composantes.",
+     "Applique la formule du produit.",
+     "Vérifie le résultat par une propriété."
+    ],
+    "answers": [
+     "1",
+     "(4, −2, −7)",
+     "0",
+     "(0, 0, 1)",
+     "|u||v| sin θ"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Dérivées, différentielles et développements limités",
+    "theory": "La dérivée df/dx mesure le taux de variation instantané. La différentielle df = f’(x) dx exprime une petite variation. Le développement limité au premier ordre f(x₀ + ε) ≈ f(x₀) + f’(x₀) ε permet des approximations : sin θ ≈ θ, cos θ ≈ 1 − θ²/2, (1 + ε)ⁿ ≈ 1 + nε pour ε petit. En physique, on les utilise pour linéariser des équations.",
+    "sample": "Variation de g avec l’altitude h ≪ R : g(h) = g₀ (1 + h/R)⁻² ≈ g₀ (1 − 2h/R). À h = 32 km, g diminue d’environ 2 × 32 ÷ 6 400 = 1 %.",
+    "worked": "Le développement limité évite un calcul exact et donne directement l’ordre de grandeur.",
+    "exercises": [
+     "Écris le développement limité de (1 + ε)ⁿ.",
+     "Pourquoi sin θ ≈ θ pour θ petit ?",
+     "Calcule la variation relative de g à 64 km d’altitude.",
+     "Exprime la différentielle de V = (4/3)πr³.",
+     "Linéarise l’équation du pendule pour de petits angles."
+    ],
+    "test": [
+     "De combien diminue g à 32 km d’altitude ?",
+     "Quelle approximation de sin θ pour θ petit ?",
+     "Quelle approximation de (1 + ε)ⁿ ?",
+     "Quelle diminution relative de g à 64 km ?",
+     "Quelle approximation de cos θ à l’ordre 2 ?"
+    ],
+    "steps": [
+     "Identifie le petit paramètre.",
+     "Écris le développement limité.",
+     "Conserve l’ordre utile et interprète."
+    ],
+    "answers": [
+     "environ 1 %",
+     "θ",
+     "1 + nε",
+     "environ 2 %",
+     "1 − θ²/2"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "Équations différentielles linéaires",
+    "theory": "Une équation différentielle du premier ordre dy/dt + y/τ = A/τ a pour solution y(t) = A + (y₀ − A) e^(−t/τ). Une équation du second ordre d²x/dt² + ω₀² x = 0 a pour solution x(t) = Xm cos(ω₀ t + φ). Les constantes sont fixées par les conditions initiales. Ces deux équations modèlent de nombreux systèmes : circuits RC, refroidissement, oscillateurs.",
+    "sample": "Pour d²x/dt² + 4x = 0 avec x(0) = 0,10 m et v(0) = 0 : ω₀ = 2 rad/s, x(t) = 0,10 cos(2t).",
+    "worked": "La période vaut T = 2π ÷ ω₀ ≈ 3,14 s ; la condition v(0) = 0 impose φ = 0.",
+    "exercises": [
+     "Résous dy/dt + 2y = 0 avec y(0) = 3.",
+     "Donne la solution générale de x’’ + ω₀² x = 0.",
+     "Comment fixe-t-on les constantes ?",
+     "Calcule la période pour x’’ + 9x = 0.",
+     "Cite trois systèmes décrits par ces équations."
+    ],
+    "test": [
+     "Quelle pulsation propre dans l’exemple ?",
+     "Quelle période dans l’exemple ?",
+     "Quelle phase φ dans l’exemple ?",
+     "Quelle période pour x’’ + 9x = 0 ?",
+     "Quelle solution pour dy/dt + 2y = 0 avec y(0) = 3 ?"
+    ],
+    "steps": [
+     "Identifie l’ordre et la forme de l’équation.",
+     "Écris la solution générale.",
+     "Utilise les conditions initiales."
+    ],
+    "answers": [
+     "2 rad/s",
+     "environ 3,14 s",
+     "0",
+     "environ 2,09 s",
+     "y = 3 e^(−2t)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Intégrales et grandeurs physiques",
+    "theory": "L’intégrale additionne des contributions infinitésimales : la distance parcourue est x = ∫ v dt, le travail W = ∫ F·dl, la masse d’un objet non homogène m = ∫ ρ dV. En physique, on découpe le système en éléments, on exprime la contribution de chacun puis on intègre. Les coordonnées cylindriques et sphériques simplifient les géométries symétriques.",
+    "sample": "Masse d’une tige de longueur L = 2 m de masse linéique λ(x) = 3x kg/m : m = ∫₀² 3x dx = 3 × 2²/2 = 6 kg.",
+    "worked": "La tige est plus dense à une extrémité ; l’intégrale tient compte de cette variation.",
+    "exercises": [
+     "Calcule la distance parcourue pour v(t) = 2t entre 0 et 3 s.",
+     "Calcule le travail d’une force F(x) = 4x de 0 à 2 m.",
+     "Exprime le volume d’une sphère par intégration.",
+     "Pourquoi utilise-t-on les coordonnées sphériques ?",
+     "Calcule la masse de la tige si λ(x) = 2 + x."
+    ],
+    "test": [
+     "Quelle masse de la tige de l’exemple ?",
+     "Quelle distance pour v = 2t entre 0 et 3 s ?",
+     "Quel travail pour F = 4x de 0 à 2 m ?",
+     "Quelle masse de la tige si λ(x) = 2 + x ?",
+     "Quelle masse linéique en x = 1 m dans l’exemple ?"
+    ],
+    "steps": [
+     "Découpe le système en éléments.",
+     "Exprime la contribution élémentaire.",
+     "Intègre sur tout le système."
+    ],
+    "answers": [
+     "6 kg",
+     "9 m",
+     "8 J",
+     "6 kg",
+     "3 kg/m"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Cinématique en coordonnées cartésiennes et polaires",
+    "theory": "En coordonnées polaires (r, θ), la position s’écrit OM = r u_r. La vitesse vaut v = ṙ u_r + r θ̇ u_θ et l’accélération a = (r̈ − r θ̇²) u_r + (2ṙθ̇ + r θ̈) u_θ. Pour un mouvement circulaire (r = R constant), v = R θ̇ u_θ et l’accélération a une composante centripète −R θ̇² u_r et une composante tangentielle R θ̈ u_θ.",
+    "sample": "Une roue de rayon 0,30 m tourne à θ̇ = 10 rad/s constant : v = 3,0 m/s et a = 0,30 × 100 = 30 m/s², dirigée vers le centre.",
+    "worked": "La vitesse angulaire étant constante, l’accélération tangentielle est nulle.",
+    "exercises": [
+     "Écris la vitesse en coordonnées polaires.",
+     "Écris l’accélération en coordonnées polaires.",
+     "Simplifie ces expressions pour un mouvement circulaire.",
+     "Calcule a pour R = 2 m et θ̇ = 3 rad/s.",
+     "Quand l’accélération tangentielle est-elle nulle ?"
+    ],
+    "test": [
+     "Quelle vitesse du point de la roue ?",
+     "Quelle accélération du point de la roue ?",
+     "Vers où est dirigée cette accélération ?",
+     "Quelle accélération pour R = 2 m et θ̇ = 3 rad/s ?",
+     "Quelle accélération tangentielle si θ̇ est constant ?"
+    ],
+    "steps": [
+     "Choisis le système de coordonnées adapté.",
+     "Dérive le vecteur position.",
+     "Interprète chaque composante."
+    ],
+    "answers": [
+     "3,0 m/s",
+     "30 m/s²",
+     "vers le centre",
+     "18 m/s²",
+     "zéro"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "Lois de Newton et forces usuelles",
+    "theory": "Les trois lois de Newton fondent la dynamique : principe d’inertie, principe fondamental m a = ΣF (référentiel galiléen), actions réciproques. Forces usuelles : poids m g, réaction normale N, frottement solide (|T| ≤ μs N à l’arrêt, |T| = μd N en glissement), frottement fluide −k v ou −k v² v/|v|, tension d’un ressort −k (ℓ − ℓ₀).",
+    "sample": "Un bloc sur un plan incliné de 30° avec μd = 0,20 : a = g (sin 30° − 0,20 cos 30°) ≈ 9,81 × (0,50 − 0,173) ≈ 3,2 m/s².",
+    "worked": "Sans frottement, l’accélération serait g sin 30° ≈ 4,9 m/s².",
+    "exercises": [
+     "Énonce les trois lois de Newton.",
+     "Écris la loi du frottement solide de Coulomb.",
+     "Calcule a sur un plan incliné de 20° avec μd = 0,1.",
+     "À partir de quel angle un bloc avec μs = 0,5 se met-il à glisser ?",
+     "Écris la force de rappel d’un ressort."
+    ],
+    "test": [
+     "Quelle accélération du bloc de l’exemple ?",
+     "Quelle accélération sans frottement ?",
+     "Quel coefficient de frottement dynamique dans l’exemple ?",
+     "Quel angle limite pour μs = 0,5 ?",
+     "Quelle force exerce un ressort étiré de ℓ − ℓ₀ ?"
+    ],
+    "steps": [
+     "Fais le bilan des forces.",
+     "Projette le principe fondamental sur des axes adaptés.",
+     "Résous pour l’accélération."
+    ],
+    "answers": [
+     "environ 3,2 m/s²",
+     "environ 4,9 m/s²",
+     "0,20",
+     "environ 26,6°",
+     "−k (ℓ − ℓ₀)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "Chute avec frottement fluide",
+    "theory": "Un objet qui tombe dans un fluide subit son poids et une force de frottement opposée à la vitesse. Pour un frottement linéaire −k v, l’équation m dv/dt = m g − k v donne v(t) = v_lim (1 − e^(−t/τ)) avec v_lim = m g ÷ k et τ = m ÷ k. La vitesse tend vers une vitesse limite, atteinte quand le frottement compense le poids.",
+    "sample": "Une bille de 10 g dans de la glycérine avec k = 0,050 kg/s : v_lim = 0,010 × 9,81 ÷ 0,050 ≈ 2,0 m/s ; τ = 0,20 s.",
+    "worked": "Après 1 s (5τ), la bille a atteint plus de 99 % de sa vitesse limite.",
+    "exercises": [
+     "Écris l’équation du mouvement avec frottement linéaire.",
+     "Établis la vitesse limite.",
+     "Que représente τ ?",
+     "Comment change la vitesse limite pour un frottement quadratique ?",
+     "Pourquoi un parachutiste atteint-il une vitesse limite ?"
+    ],
+    "test": [
+     "Quelle vitesse limite de la bille ?",
+     "Quelle constante de temps dans l’exemple ?",
+     "Quelle masse a la bille ?",
+     "Quelle fraction de v_lim est atteinte après 5τ ?",
+     "Que compense le frottement à la vitesse limite ?"
+    ],
+    "steps": [
+     "Écris le principe fondamental.",
+     "Résous l’équation différentielle.",
+     "Pour finir : Calcule v_lim et τ."
+    ],
+    "answers": [
+     "environ 2,0 m/s",
+     "0,20 s",
+     "10 g",
+     "plus de 99 %",
+     "le poids"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "Travail, puissance et théorèmes énergétiques",
+    "theory": "Le travail élémentaire d’une force est δW = F·dl ; sa puissance P = F·v. Théorème de l’énergie cinétique : ΔEc = ΣW. Une force est conservative si son travail ne dépend pas du chemin ; elle dérive alors d’une énergie potentielle (F = −grad Ep). Théorème de l’énergie mécanique : ΔEm = W(forces non conservatives).",
+    "sample": "Ressort de raideur 200 N/m comprimé de 0,10 m, lançant une masse de 0,50 kg sans frottement : ½ k x² = ½ m v², donc v = x √(k/m) = 0,10 × 20 = 2,0 m/s.",
+    "worked": "L’énergie potentielle élastique (1 J) est entièrement convertie en énergie cinétique.",
+    "exercises": [
+     "Définis la puissance d’une force.",
+     "Énonce le théorème de l’énergie cinétique.",
+     "Qu’est-ce qu’une force conservative ?",
+     "Écris l’énergie potentielle élastique.",
+     "Calcule la vitesse si le ressort est comprimé de 0,20 m."
+    ],
+    "test": [
+     "Quelle vitesse de la masse lancée ?",
+     "Quelle énergie potentielle élastique stockée ?",
+     "Quelle raideur du ressort de l’exemple ?",
+     "Quelle vitesse si la compression est de 0,20 m ?",
+     "Quelle relation lie une force conservative à son énergie potentielle ?"
+    ],
+    "steps": [
+     "Identifie les forces conservatives et non conservatives.",
+     "Écris la conservation ou le bilan d’énergie.",
+     "Résous pour la grandeur cherchée."
+    ],
+    "answers": [
+     "2,0 m/s",
+     "1 J",
+     "200 N/m",
+     "4,0 m/s",
+     "F = −grad Ep"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "L’oscillateur harmonique",
+    "theory": "Une masse m reliée à un ressort de raideur k obéit à m ẍ + k x = 0 : c’est un oscillateur harmonique de pulsation ω₀ = √(k/m) et de période T₀ = 2π √(m/k), indépendante de l’amplitude. L’énergie mécanique ½ k Xm² se conserve et s’échange entre formes cinétique et potentielle. Au voisinage d’un minimum d’énergie potentielle, tout système se comporte comme un oscillateur harmonique.",
+    "sample": "Une masse de 0,25 kg sur un ressort de 100 N/m : ω₀ = 20 rad/s, T₀ ≈ 0,31 s. Avec Xm = 5 cm, vitesse maximale v = ω₀ Xm = 1,0 m/s.",
+    "worked": "La vitesse est maximale au passage par la position d’équilibre, où l’énergie potentielle est nulle.",
+    "exercises": [
+     "Établis l’équation de l’oscillateur harmonique.",
+     "Écris la période propre.",
+     "La période dépend-elle de l’amplitude ?",
+     "Calcule T₀ pour m = 1 kg et k = 400 N/m.",
+     "Pourquoi un système proche d’un minimum de Ep oscille-t-il harmoniquement ?"
+    ],
+    "test": [
+     "Quelle valeur de √(k/m) pour la masse de 0,25 kg ?",
+     "Quelle période propre dans l’exemple ?",
+     "Quelle vitesse maximale dans l’exemple ?",
+     "Quelle période pour m = 1 kg et k = 400 N/m ?",
+     "Où la vitesse est-elle maximale ?"
+    ],
+    "steps": [
+     "Écris le principe fondamental.",
+     "Ensuite : Identifie ω₀.",
+     "Utilise les conditions initiales et l’énergie."
+    ],
+    "answers": [
+     "20 rad/s",
+     "environ 0,31 s",
+     "1,0 m/s",
+     "environ 0,31 s",
+     "à la position d’équilibre"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "Oscillateur amorti et oscillations forcées",
+    "theory": "Avec un frottement fluide, m ẍ + h ẋ + k x = 0. Selon le facteur de qualité Q = m ω₀ ÷ h, le régime est pseudo-périodique (Q > ½), critique (Q = ½) ou apériodique (Q < ½). Soumis à une force sinusoïdale, l’oscillateur atteint un régime forcé à la fréquence d’excitation ; son amplitude passe par un maximum près de ω₀ : c’est la résonance, d’autant plus aiguë que Q est grand.",
+    "sample": "Un oscillateur de ω₀ = 10 rad/s et Q = 20 a une bande passante Δω = ω₀ ÷ Q = 0,5 rad/s.",
+    "worked": "Un Q élevé donne une résonance étroite : c’est le principe des filtres et des horloges à quartz.",
+    "exercises": [
+     "Écris l’équation de l’oscillateur amorti.",
+     "Définis le facteur de qualité.",
+     "Cite les trois régimes d’amortissement.",
+     "Qu’est-ce que la résonance ?",
+     "Calcule la bande passante pour ω₀ = 100 rad/s et Q = 50."
+    ],
+    "test": [
+     "Quelle bande passante dans l’exemple ?",
+     "Quel facteur de qualité correspond au régime critique ?",
+     "Quel régime pour Q = 20 ?",
+     "Quelle bande passante pour ω₀ = 100 rad/s et Q = 50 ?",
+     "À quelle fréquence oscille un système en régime forcé ?"
+    ],
+    "steps": [
+     "D’abord : Identifie ω₀ et Q.",
+     "Détermine le régime.",
+     "Analyse la réponse en fréquence."
+    ],
+    "answers": [
+     "0,5 rad/s",
+     "½",
+     "pseudo-périodique",
+     "2 rad/s",
+     "la fréquence d’excitation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "Moment cinétique et forces centrales",
+    "theory": "Le moment cinétique d’un point par rapport à O est L = OM ∧ m v. Théorème du moment cinétique : dL/dt = M(F), moment des forces. Pour une force centrale (dirigée vers O), le moment est nul et L se conserve : le mouvement est plan et vérifie la loi des aires (r² θ̇ = constante). C’est le cas de la gravitation et de l’interaction coulombienne.",
+    "sample": "Une comète passe au périhélie à 0,6 ua à 50 km/s. À l’aphélie (30 ua), la conservation de L donne v = 50 × 0,6 ÷ 30 = 1 km/s.",
+    "worked": "Aux extrémités du grand axe, la vitesse est perpendiculaire au rayon, d’où r₁ v₁ = r₂ v₂.",
+    "exercises": [
+     "Définis le moment cinétique.",
+     "Énonce le théorème du moment cinétique.",
+     "Pourquoi L se conserve-t-il pour une force centrale ?",
+     "Démontre la loi des aires.",
+     "Calcule la vitesse à l’aphélie pour r = 5 ua si v = 30 km/s à 1 ua."
+    ],
+    "test": [
+     "Quelle vitesse de la comète à l’aphélie ?",
+     "Quelle vitesse au périhélie ?",
+     "Quelle relation lie r et v aux extrémités du grand axe ?",
+     "Quelle vitesse à 5 ua si v = 30 km/s à 1 ua ?",
+     "Que vaut le moment d’une force centrale par rapport à O ?"
+    ],
+    "steps": [
+     "Écris L aux deux points.",
+     "Applique la conservation du moment cinétique.",
+     "Calcule la vitesse inconnue."
+    ],
+    "answers": [
+     "1 km/s",
+     "50 km/s",
+     "r₁ v₁ = r₂ v₂",
+     "6 km/s",
+     "zéro"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "Référentiels non galiléens",
+    "theory": "Dans un référentiel en mouvement accéléré par rapport à un référentiel galiléen, il faut ajouter des forces d’inertie au principe fondamental : force d’inertie d’entraînement et force de Coriolis −2m Ω ∧ v_r. Dans un référentiel en rotation uniforme, la force d’entraînement est centrifuge, de valeur m Ω² r. La force de Coriolis explique la rotation des cyclones et la déviation des vents.",
+    "sample": "Un passager de 70 kg dans un manège tournant à Ω = 1,0 rad/s, à 5,0 m de l’axe, ressent une force centrifuge 70 × 1,0² × 5,0 = 350 N.",
+    "worked": "Dans le référentiel terrestre, cette « force » n’existe pas : c’est la réaction du siège qui crée l’accélération centripète.",
+    "exercises": [
+     "Qu’est-ce qu’un référentiel non galiléen ?",
+     "Écris la force d’inertie centrifuge.",
+     "Écris la force de Coriolis.",
+     "Pourquoi les cyclones tournent-ils en sens inverse dans les deux hémisphères ?",
+     "Calcule la force centrifuge pour 50 kg à 2 m avec Ω = 2 rad/s."
+    ],
+    "test": [
+     "Quelle force centrifuge ressentie par le passager ?",
+     "Quelle vitesse angulaire du manège ?",
+     "Quelle force centrifuge pour 50 kg à 2 m avec Ω = 2 rad/s ?",
+     "Quelle force d’inertie dépend de la vitesse relative ?",
+     "Dans quel référentiel la force centrifuge n’apparaît-elle pas ?"
+    ],
+    "steps": [
+     "Identifie le mouvement du référentiel.",
+     "Ajoute les forces d’inertie.",
+     "Applique le principe fondamental dans ce référentiel."
+    ],
+    "answers": [
+     "350 N",
+     "1,0 rad/s",
+     "400 N",
+     "la force de Coriolis",
+     "dans un référentiel galiléen"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "Lois de Kirchhoff et ponts diviseurs",
+    "theory": "Dans l’approximation des régimes quasi stationnaires, les lois de Kirchhoff s’appliquent : loi des nœuds (Σ I entrants = Σ I sortants) et loi des mailles (Σ U = 0). Deux résistances en série s’additionnent ; en parallèle, leurs conductances s’additionnent. Le diviseur de tension donne U₂ = E × R₂ ÷ (R₁ + R₂) ; le diviseur de courant I₂ = I × R₁ ÷ (R₁ + R₂).",
+    "sample": "Avec E = 12 V, R₁ = 1 kΩ et R₂ = 2 kΩ en série : U₂ = 12 × 2 ÷ 3 = 8 V.",
+    "worked": "Le diviseur de tension n’est valable que si aucun courant n’est prélevé au point milieu.",
+    "exercises": [
+     "Énonce les lois de Kirchhoff.",
+     "Calcule la résistance équivalente de 3 kΩ et 6 kΩ en parallèle.",
+     "Établis la formule du diviseur de tension.",
+     "Calcule U₂ pour E = 9 V, R₁ = R₂.",
+     "Qu’est-ce que l’approximation des régimes quasi stationnaires ?"
+    ],
+    "test": [
+     "Quelle tension U₂ dans l’exemple ?",
+     "Quelle résistance équivalente de 3 kΩ et 6 kΩ en parallèle ?",
+     "Quelle tension U₂ pour E = 9 V et R₁ = R₂ ?",
+     "Que s’additionne pour des résistances en parallèle ?",
+     "À quelle condition le diviseur de tension est-il valable ?"
+    ],
+    "steps": [
+     "Simplifie le circuit par associations.",
+     "Applique les lois de Kirchhoff ou un diviseur.",
+     "Calcule la grandeur cherchée."
+    ],
+    "answers": [
+     "8 V",
+     "2 kΩ",
+     "4,5 V",
+     "les conductances",
+     "aucun courant prélevé au point milieu"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "Générateurs : modèles de Thévenin et Norton",
+    "theory": "Tout réseau linéaire vu entre deux bornes équivaut à un générateur de Thévenin (source E_th en série avec R_th) ou de Norton (source de courant I_N en parallèle avec R_N = R_th, I_N = E_th ÷ R_th). Le théorème de superposition permet de calculer l’effet de plusieurs sources indépendamment. La puissance transférée à une charge est maximale quand R_charge = R_th.",
+    "sample": "Un pont diviseur (E = 12 V, R₁ = R₂ = 1 kΩ) vu de R₂ équivaut à E_th = 6 V et R_th = 500 Ω.",
+    "worked": "On obtient R_th en éteignant la source de tension (court-circuit) : R₁ et R₂ sont alors en parallèle.",
+    "exercises": [
+     "Énonce le théorème de Thévenin.",
+     "Comment passe-t-on du modèle de Thévenin à celui de Norton ?",
+     "Énonce le théorème de superposition.",
+     "Quand la puissance transférée est-elle maximale ?",
+     "Calcule I_N pour le générateur de l’exemple."
+    ],
+    "test": [
+     "Quelle tension de Thévenin dans l’exemple ?",
+     "Quelle résistance de Thévenin dans l’exemple ?",
+     "Quel courant de Norton dans l’exemple ?",
+     "Quelle résistance de charge maximise la puissance ?",
+     "Comment éteint-on une source de tension ?"
+    ],
+    "steps": [
+     "Calcule la tension à vide E_th.",
+     "Éteins les sources pour obtenir R_th.",
+     "Remplace le réseau par son modèle équivalent."
+    ],
+    "answers": [
+     "6 V",
+     "500 Ω",
+     "12 mA",
+     "R_charge = R_th",
+     "en la remplaçant par un court-circuit"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "Circuits RC et RL du premier ordre",
+    "theory": "La tension aux bornes d’un condensateur et le courant dans une bobine sont des grandeurs continues. Un circuit RC soumis à un échelon E vérifie τ du/dt + u = E avec τ = RC ; un circuit RL vérifie τ di/dt + i = E/R avec τ = L/R. L’énergie stockée vaut ½ C u² pour un condensateur et ½ L i² pour une bobine.",
+    "sample": "Bobine de 0,50 H et résistance 100 Ω sous 10 V : τ = 5,0 ms et i_final = 0,10 A ; énergie stockée ½ × 0,50 × 0,10² = 2,5 mJ.",
+    "worked": "Le courant ne peut pas varier brusquement dans une bobine : couper le circuit provoque une surtension.",
+    "exercises": [
+     "Quelles grandeurs sont continues dans un condensateur et une bobine ?",
+     "Établis l’équation du circuit RL.",
+     "Calcule τ pour R = 1 kΩ et C = 1 µF.",
+     "Écris l’énergie stockée dans une bobine.",
+     "Pourquoi une surtension apparaît-elle à l’ouverture d’un circuit inductif ?"
+    ],
+    "test": [
+     "Quelle constante de temps du circuit RL de l’exemple ?",
+     "Quel courant final dans l’exemple ?",
+     "Quelle énergie stockée dans la bobine ?",
+     "Quelle constante de temps pour 1 kΩ et 1 µF ?",
+     "Quelle grandeur est continue dans une bobine ?"
+    ],
+    "steps": [
+     "Écris la loi des mailles.",
+     "Établis et résous l’équation différentielle.",
+     "Exploite τ et le régime permanent."
+    ],
+    "answers": [
+     "5,0 ms",
+     "0,10 A",
+     "2,5 mJ",
+     "1 ms",
+     "le courant"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Circuit RLC série",
+    "theory": "Le circuit RLC série est un oscillateur électrique : L q̈ + R q̇ + q/C = 0. Sa pulsation propre vaut ω₀ = 1 ÷ √(LC) et son facteur de qualité Q = (1/R) √(L/C). Pour Q > ½, la charge oscille avec une amplitude décroissante (régime pseudo-périodique) ; l’énergie s’échange entre condensateur et bobine et se dissipe dans la résistance.",
+    "sample": "L = 10 mH, C = 1,0 µF : ω₀ = 1 ÷ √(10⁻⁸) = 10⁴ rad/s, f₀ ≈ 1,6 kHz ; avec R = 20 Ω, Q = (1/20) × 100 = 5.",
+    "worked": "Avec Q = 5, on observe environ 5 oscillations visibles avant l’amortissement.",
+    "exercises": [
+     "Écris l’équation du circuit RLC série.",
+     "Écris ω₀ et Q.",
+     "Fais l’analogie avec l’oscillateur mécanique.",
+     "Calcule f₀ pour L = 1 mH et C = 10 nF.",
+     "Que devient l’énergie dans un circuit RLC ?"
+    ],
+    "test": [
+     "Quelle valeur de 1/√(LC) dans l’exemple ?",
+     "Quelle fréquence propre environ ?",
+     "Quel facteur de qualité dans l’exemple ?",
+     "Quelle fréquence propre pour 1 mH et 10 nF ?",
+     "Quel composant dissipe l’énergie ?"
+    ],
+    "steps": [
+     "Écris la loi des mailles.",
+     "Ensuite : Identifie ω₀ et Q.",
+     "Détermine le régime et interprète."
+    ],
+    "answers": [
+     "10⁴ rad/s",
+     "environ 1,6 kHz",
+     "5",
+     "environ 50 kHz",
+     "la résistance"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "Régime sinusoïdal et impédances complexes",
+    "theory": "En régime sinusoïdal forcé, on associe à chaque grandeur une amplitude complexe. Les impédances valent Z_R = R, Z_L = jLω, Z_C = 1/(jCω), et la loi d’Ohm devient U = Z × I. Les associations suivent les mêmes règles que les résistances. Le module donne le rapport des amplitudes et l’argument le déphasage.",
+    "sample": "À 50 Hz, un condensateur de 10 µF a une impédance de module 1 ÷ (2π × 50 × 10⁻⁵) ≈ 318 Ω ; le courant est en avance de 90° sur la tension.",
+    "worked": "À haute fréquence, l’impédance du condensateur diminue : il se comporte comme un fil.",
+    "exercises": [
+     "Écris les impédances de R, L et C.",
+     "Calcule |Z_L| pour L = 0,1 H à 50 Hz.",
+     "Que donne l’argument de l’impédance ?",
+     "Comment se comporte une bobine à haute fréquence ?",
+     "Calcule l’impédance de R = 100 Ω en série avec L = 0,1 H à 50 Hz."
+    ],
+    "test": [
+     "Quel module d’impédance du condensateur dans l’exemple ?",
+     "Quel déphasage du courant par rapport à la tension ?",
+     "Quel module pour L = 0,1 H à 50 Hz ?",
+     "Comment se comporte un condensateur à haute fréquence ?",
+     "Quelle impédance d’une résistance ?"
+    ],
+    "steps": [
+     "Associe une impédance complexe à chaque dipôle.",
+     "Combine les impédances.",
+     "Déduis amplitudes et déphasages."
+    ],
+    "answers": [
+     "environ 318 Ω",
+     "90° d’avance",
+     "environ 31 Ω",
+     "comme un fil",
+     "R"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Filtres du premier ordre",
+    "theory": "Un filtre transmet certaines fréquences et en atténue d’autres. Sa fonction de transfert H(jω) = Us ÷ Ue caractérise son action ; le gain en décibels vaut G = 20 log|H|. Un RC avec sortie sur C est un passe-bas : H = 1 ÷ (1 + jRCω), de pulsation de coupure ωc = 1/(RC), où le gain vaut −3 dB. On représente le comportement par un diagramme de Bode.",
+    "sample": "R = 1,6 kΩ et C = 100 nF : fc = 1 ÷ (2π × 1,6 × 10³ × 10⁻⁷) ≈ 1,0 kHz.",
+    "worked": "Au-delà de fc, le gain chute de 20 dB par décade : à 10 kHz, G ≈ −20 dB.",
+    "exercises": [
+     "Qu’est-ce qu’une fonction de transfert ?",
+     "Établis H pour un RC passe-bas.",
+     "Que vaut le gain à la fréquence de coupure ?",
+     "Quelle pente a l’asymptote haute fréquence ?",
+     "Comment obtient-on un passe-haut avec R et C ?"
+    ],
+    "test": [
+     "Quelle fréquence de coupure dans l’exemple ?",
+     "Quel gain à la fréquence de coupure ?",
+     "Quel gain à 10 kHz dans l’exemple ?",
+     "Quelle pente au-delà de la coupure ?",
+     "Comment s’appelle le diagramme du gain en fonction de la fréquence ?"
+    ],
+    "steps": [
+     "Établis la fonction de transfert.",
+     "Calcule la fréquence de coupure.",
+     "Trace le diagramme de Bode asymptotique."
+    ],
+    "answers": [
+     "environ 1,0 kHz",
+     "−3 dB",
+     "environ −20 dB",
+     "−20 dB par décade",
+     "le diagramme de Bode"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "Principe de Fermat et lois de Snell-Descartes",
+    "theory": "L’optique géométrique décrit la lumière par des rayons. Le principe de Fermat stipule que la lumière suit un chemin dont la durée (ou le chemin optique ∫ n dl) est stationnaire. Il permet de retrouver les lois de la réflexion (i = r) et de la réfraction (n₁ sin i₁ = n₂ sin i₂). Si n₁ > n₂, au-delà de l’angle limite i_lim = arcsin(n₂/n₁), il y a réflexion totale.",
+    "sample": "Pour une interface verre (n = 1,50) – air, i_lim = arcsin(1/1,50) ≈ 41,8°.",
+    "worked": "La réflexion totale guide la lumière dans les fibres optiques sans perte à chaque rebond.",
+    "exercises": [
+     "Énonce le principe de Fermat.",
+     "Écris les lois de Snell-Descartes.",
+     "Qu’est-ce que la réflexion totale ?",
+     "Calcule l’angle limite pour l’interface eau-air.",
+     "Explique le fonctionnement d’une fibre optique."
+    ],
+    "test": [
+     "Quel angle limite pour l’interface verre-air ?",
+     "Quelle condition sur les indices pour une réflexion totale ?",
+     "Quel angle limite pour l’eau (n = 1,33) ?",
+     "Quelle grandeur est stationnaire selon Fermat ?",
+     "Quel dispositif exploite la réflexion totale ?"
+    ],
+    "steps": [
+     "Identifie les indices des milieux.",
+     "Applique les lois de Snell-Descartes.",
+     "Vérifie la possibilité de réflexion totale."
+    ],
+    "answers": [
+     "environ 41,8°",
+     "n₁ > n₂",
+     "environ 48,8°",
+     "le chemin optique",
+     "la fibre optique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Miroirs et dioptres",
+    "theory": "Un miroir plan donne d’un objet une image virtuelle symétrique par rapport au plan du miroir : c’est un système rigoureusement stigmatique. Un dioptre plan n’est stigmatique qu’approximativement, dans les conditions de Gauss (rayons peu inclinés et proches de l’axe). Pour un dioptre plan, l’image d’un objet à la profondeur h apparaît à h’ = h × n₂ ÷ n₁.",
+    "sample": "Un poisson à 1,33 m sous la surface de l’eau, vu de l’air presque à la verticale, paraît à 1,33 × 1,00 ÷ 1,33 = 1,00 m.",
+    "worked": "Le fond d’une piscine paraît donc moins profond qu’il n’est réellement.",
+    "exercises": [
+     "Où se forme l’image donnée par un miroir plan ?",
+     "Qu’est-ce que le stigmatisme ?",
+     "Énonce les conditions de Gauss.",
+     "Calcule la profondeur apparente d’un objet à 2 m sous l’eau.",
+     "Pourquoi une piscine paraît-elle moins profonde ?"
+    ],
+    "test": [
+     "À quelle profondeur paraît le poisson ?",
+     "Quelle nature a l’image donnée par un miroir plan ?",
+     "Quelle profondeur apparente pour un objet à 2 m sous l’eau ?",
+     "Quel système est rigoureusement stigmatique ?",
+     "Comment doivent être les rayons dans les conditions de Gauss ?"
+    ],
+    "steps": [
+     "Identifie le système optique.",
+     "Vérifie les conditions de stigmatisme.",
+     "Calcule la position de l’image."
+    ],
+    "answers": [
+     "1,00 m",
+     "virtuelle",
+     "environ 1,5 m",
+     "le miroir plan",
+     "peu inclinés et proches de l’axe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Lentilles minces : formules de conjugaison",
+    "theory": "Dans les conditions de Gauss, une lentille mince de centre O et de vergence V = 1/f’ obéit à la relation de Descartes 1/OA’ − 1/OA = 1/f’ et à la relation de Newton FA × F’A’ = −f’². Le grandissement vaut γ = OA’/OA. Une lentille divergente (f’ < 0) donne toujours d’un objet réel une image virtuelle, droite et réduite.",
+    "sample": "Lentille divergente f’ = −20 cm, objet à OA = −30 cm : 1/OA’ = 1/(−20) + 1/(−30) = −1/12, donc OA’ = −12 cm ; γ = 0,4.",
+    "worked": "L’image est virtuelle (du même côté que l’objet), droite et réduite.",
+    "exercises": [
+     "Écris la relation de Descartes.",
+     "Écris la relation de Newton.",
+     "Calcule OA’ pour une lentille convergente f’ = 10 cm et OA = −15 cm.",
+     "Quelles images donne une lentille divergente ?",
+     "Calcule la vergence d’une lentille de focale 25 cm."
+    ],
+    "test": [
+     "Quelle position de l’image dans l’exemple ?",
+     "Quel grandissement dans l’exemple ?",
+     "Quelle position de l’image pour f’ = 10 cm et OA = −15 cm ?",
+     "Quelle vergence pour une focale de 25 cm ?",
+     "Quel signe a la focale d’une lentille divergente ?"
+    ],
+    "steps": [
+     "Oriente l’axe et écris les distances algébriques.",
+     "Applique la relation de conjugaison.",
+     "Calcule le grandissement et interprète."
+    ],
+    "answers": [
+     "−12 cm",
+     "0,4",
+     "30 cm",
+     "4 δ",
+     "négatif"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "Association de lentilles et instruments",
+    "theory": "Pour une association de deux lentilles minces accolées, les vergences s’additionnent : V = V₁ + V₂. Pour des lentilles séparées, on construit l’image intermédiaire donnée par la première, qui sert d’objet à la seconde. Le microscope associe un objectif de très courte focale et un oculaire ; son grossissement commercial vaut G = |γ_obj| × (0,25 m ÷ f’_oc).",
+    "sample": "Microscope d’objectif de grandissement −40 et d’oculaire de focale 25 mm : G = 40 × 0,25 ÷ 0,025 = 400.",
+    "worked": "Un tel grossissement permet d’observer des cellules de quelques micromètres.",
+    "exercises": [
+     "Calcule la vergence de deux lentilles accolées de 5 δ et −2 δ.",
+     "Comment traite-t-on deux lentilles séparées ?",
+     "Décris la constitution d’un microscope.",
+     "Écris le grossissement commercial du microscope.",
+     "Calcule G pour un objectif ×10 et un oculaire de 12,5 mm."
+    ],
+    "test": [
+     "Quel grossissement du microscope de l’exemple ?",
+     "Quelle vergence de deux lentilles accolées de 5 δ et −2 δ ?",
+     "Quelle focale a l’oculaire de l’exemple ?",
+     "Quel grossissement pour un objectif ×10 et un oculaire de 12,5 mm ?",
+     "Quelle distance minimale de vision distincte utilise-t-on ?"
+    ],
+    "steps": [
+     "Détermine l’image intermédiaire.",
+     "Utilise-la comme objet pour la lentille suivante.",
+     "Calcule le grandissement ou le grossissement total."
+    ],
+    "answers": [
+     "400",
+     "3 δ",
+     "25 mm",
+     "200",
+     "0,25 m"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Le prisme et la dispersion",
+    "theory": "Un prisme d’angle A et d’indice n dévie un rayon d’un angle D. Les relations du prisme s’écrivent sin i = n sin r, sin i’ = n sin r’, A = r + r’ et D = i + i’ − A. La déviation passe par un minimum D_m lorsque le trajet est symétrique ; alors n = sin((A + D_m)/2) ÷ sin(A/2). Comme n dépend de λ (loi de Cauchy n = a + b/λ²), le prisme disperse la lumière blanche.",
+    "sample": "Un prisme d’angle 60° présente une déviation minimale de 38,9° pour une radiation jaune : n = sin(49,45°) ÷ sin(30°) ≈ 1,52.",
+    "worked": "La mesure de D_m au goniomètre est une méthode précise pour déterminer l’indice d’un verre.",
+    "exercises": [
+     "Écris les quatre relations du prisme.",
+     "Quand la déviation est-elle minimale ?",
+     "Établis l’expression de n au minimum de déviation.",
+     "Écris la loi de Cauchy.",
+     "Pourquoi le violet est-il plus dévié que le rouge ?"
+    ],
+    "test": [
+     "Quel indice du prisme dans l’exemple ?",
+     "Quel angle au sommet du prisme de l’exemple ?",
+     "Quelle déviation minimale dans l’exemple ?",
+     "Quel instrument mesure la déviation minimale ?",
+     "Quelle loi décrit la variation de n avec λ ?"
+    ],
+    "steps": [
+     "Mesure la déviation minimale.",
+     "Applique la formule du minimum de déviation.",
+     "Calcule l’indice et discute la dispersion."
+    ],
+    "answers": [
+     "environ 1,52",
+     "60°",
+     "38,9°",
+     "le goniomètre",
+     "la loi de Cauchy"
+    ]
+   }
+  }
+ }
+}

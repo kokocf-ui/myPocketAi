@@ -1,7 +1,1281 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "bda2dbbebd4f28580440c843423f49d1c9e35f211f90e4169ef8a50b1979a936",
+ "version": "8cf9834c438baf8048e52c6230967e34b09a4d5edc5db4b6a8600d5d27cc8e7a",
  "years": [
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "cd37d4db88874d3c3beb0ea8ea120cf1a8e1596daeb5a56a8cc7c19977342c87"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "76111d1b2c9c874c38f7bf8ac6d54cb1a49c92df3766e82fc719d274f669900c"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "88b951854afab592e803ef10c9f68f32cfd5ede5a1cbf21f0fa76363fba63521"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "5",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-5",
+     "version": "c65965ceb5838ce9600ad8f97e7b29077fb3e20a5a3d60d10b27c8442f9c5527"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "6",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-6",
+     "version": "de0e755f2539ada587e8e018af406429b24f961267115b2ff589151294a757b0"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "7",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-7",
+     "version": "24b9a7ec6c161f77fa9360f56c0b9104c577829e926eb38fdfcadddc82293de1"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-8",
+     "version": "3af4f27b8d30029f5522c6baf0ddc1b41a77cdcc753cc5640ce6804324cc8d32"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-9",
+     "version": "61e65fc56d235b36381953980d953d57e6ca204866706208926feb9ac1bdb4bd"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "lower",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-10",
+     "version": "645b2d342ecde6a1f80ec017d9c3f84bde46c5457f18b41b4affe79ccf048db6"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-11",
+     "version": "0d0664dde5f12d0748ca28ff680bf8dfec420225782fd4a1a69a44f1771e3c28"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-12",
+     "version": "d4d05e4b4fccbc1b8617546019d06786a27b10ae4d43269ac7cbc0a924f7739a"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "stage": "medium",
+   "grade": "13",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-13",
+     "version": "51bcb8fa27e1b04af31aacf6da515a0b2d95d6f003737a13d0c7cab69934cc96"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-1",
+     "version": "e4daf285bed07479a97f4af35bc659029b68d9344bafd795b712e5b8602eb3c0"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-2",
+     "version": "9722aaac58df826428502ad1a476d43c3a9c2c664ac22b50816a14eff6e2ca73"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-3",
+     "version": "ec7aa90b3d3149bae6f18a134cd2b068c093417d03f8950ad8f2e5fb752d8482"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p1",
+     "version": "41db67d6a69ddb7bea85d2abec4fd7d8bf63573925868d11d2870d10338c6b1b"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p2",
+     "version": "6618c76e7f5551c5d43af92f7ac1ec14f99202aaf01db46760979b9a42efbc29"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p3",
+     "version": "93644039df6809ec999df509e5549bfd785aab9f3a35d66385c88d80135e7543"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P4",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p4",
+     "version": "b99b08567f46ef7aded6d4d22edb7ee8182fc1e9e627969ff6bd263141f70853"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P5",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p5",
+     "version": "88e2e732499a925cab3f9b2249b3f4c10bdce068ea6853a9e34ecf0ad29053b9"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P6",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p6",
+     "version": "fab0cab73999ca57bd89466f36f38709527d81e204d83a09bfeddf55ea011ff0"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso1",
+     "version": "a9aa494dac4f6f2d86c3505945066cf8ec25e4c988737fdaf274f99419b8dd75"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso2",
+     "version": "0673c0db397c2b78170afff5f4c33bd4f6beafae473308f3de5f834252d7f2fd"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso3",
+     "version": "70df95cc246c0cd6b4f173282fcd06976cf149d781e8d1ef8bc64a4fee089023"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO4",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso4",
+     "version": "3c863bd5f1a503b81fece9a58d1fe705348eb2703069ab6037965783cf77e243"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b1",
+     "version": "e9588b98020435758f04dab455a37120afa16e69887db79e14b0484074a2f60c"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b2",
+     "version": "deee04028cb854e3413c0cf6ce669fd710a6d18b4caca3c9b3d312484f6d16a5"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-1",
+     "version": "a45309fee2e1b2dbed6f9f056d0fb561fa14f0e6426d7a0b022ac2a4da105765"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-2",
+     "version": "80374decbc317d1ad886472cf5c3218f6f20453b8c0c60ee84cc950014d22004"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-3",
+     "version": "8d2930b430a2403738ae9a2176a410e542ad7d703856b3969ee0acec391feb06"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm1",
+     "version": "2da095c4fb0103788c474f1888e744ec2e9638a593687407c6976ae41fa1ff3c"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm2",
+     "version": "d6195b01629b15174d41debbffef5e221ac93ee2143a37a3be708984bfd0c827"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "6e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-6e",
+     "version": "3028537a1165583447478e9a0a13800c654b5b255e3a4bf2ca02e0f9e0cb3609"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "5e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-5e",
+     "version": "3e3ef4035e984ca23ae4f7877858daff0bd9bd350d61bddb54a8736783d615b7"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "4e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-4e",
+     "version": "7486b255ea25bd92ee2463cc6e4fd56fce84e97364f51cbdbcb7cb9ee86be7f3"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "3e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-3e",
+     "version": "621c6c23d51c8bcfed1db0e04f2a929652bd39ee0f1bef834e3ce92de9d49c1d"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "2nde",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-2nde",
+     "version": "34bd62c3d87b529edc73dd2947c1c3e854614d97c4606ed37bf641167672fb3e"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "1re",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-1re",
+     "version": "9e81eadf7e60eb95bd89a7ad4cb80c4cb6d0380b9568a67bfcacdc83d3c7f7b9"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "terminale",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-terminale",
+     "version": "500f75b960e7c2ebc3b7f2f63daa17c15197fbda3a4b5612ac92616f5189a023"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y1",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y1",
+     "version": "428bd0e02fce6e795d00db5752c4db54182c304e532813c5e835a05db3bedd0f"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y2",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y2",
+     "version": "f0acda750cbfa1f52b904038b79d4defc7b015a51da775c5f932bfc1939a31e9"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y3",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y3",
+     "version": "5a3685bd162a7d1ad42cb73fd48ef5785933ed70017c8e7b5aab30b58e9f0606"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y4",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y4",
+     "version": "95240d39623ab1f4258d18e615cc288cf75f3889cec0d891c2d549f03fa6efde"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y5",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y5",
+     "version": "7f63ba8c715f3968a8f32a7cdc8ebaab60f688744a9b5a02561a4e7865e0b84e"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "beginner",
+   "grade": "Y6",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y6",
+     "version": "49ca3cfd230b6cd4c48a6cc89e651c388e6b6c874ac40e63a3f39585fbd9f38a"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "lower",
+   "grade": "Y7",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y7",
+     "version": "375d2e4d893fc43c4caf990381297e28d8a6b51b03b848c1391cf99edb1b0f47"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "lower",
+   "grade": "Y8",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y8",
+     "version": "a62a298dad7fd4319a52420c927d2a9e416770b957cd81741b9071b991ec19d4"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "lower",
+   "grade": "Y9",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y9",
+     "version": "200dc9133d738e46c4870541aa2fb78e26010ddc0a25f447b549057868137142"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "medium",
+   "grade": "Y10",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y10",
+     "version": "82a962080abc7e3bb7a30cfde3144ca13fc56b72da3c03947b2df49b8afc8bb3"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "medium",
+   "grade": "Y11",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y11",
+     "version": "a762588726b060d0c6ea793e2d70652952347006d904adfa93572d25c046e637"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "medium",
+   "grade": "Y12",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y12",
+     "version": "56f928357dac67529900127f89ea883187b41a50cc1837859eb7812707a881ca"
+    }
+   ]
+  },
+  {
+   "country": "GB-ENG",
+   "stage": "medium",
+   "grade": "Y13",
+   "languages": [
+    {
+     "lang": "en",
+     "name": "English",
+     "file": "en-y13",
+     "version": "6f4b30471fc74b099b53a644266b0666ffe207144ef00c0501b345e06cb70854"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-1",
+     "version": "aadb2ce58953e405542161238c0ab0a37c9b2438e2e887f7ac5453c80ab36c91"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-2",
+     "version": "349c2df426d248ceac8dade8766b86c5c99f84b2111ba83b46677fb5e3afb96f"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-3",
+     "version": "91d958ae3b2e9f6194dc47442c0d47a9a748efdd873f18d510bbe0cddf597157"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "beginner",
+   "grade": "P1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-p1",
+     "version": "d28c6aa229bbbfad2d4699cfef769cfb4400436a3eef310e0a110b8aab7eb456"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "beginner",
+   "grade": "P2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-p2",
+     "version": "cd3e65ec4db9c93a231eca34de52994e8e2273bf23f6396410ca506b23a18ee4"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "beginner",
+   "grade": "P3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-p3",
+     "version": "5afbf06e268a1626fec498cbb71d8fe6b56c406557fd77397b15093547b942f9"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "beginner",
+   "grade": "P4",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-p4",
+     "version": "e32cb61156621687a6f51a91dfabce6cb57eae2fbec55ca33efdfd89e495dc5b"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "beginner",
+   "grade": "P5",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-p5",
+     "version": "37f3653d8d38e188f7578ae7de851f4570ab6d6d3859ac4b07846636cb177945"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m1",
+     "version": "649fc9ecf6c998ed355554de1de5e1e2929bf4ca489ac846d0a355b793ed29f1"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m2",
+     "version": "0f8f4849de79c1580f35f657271f307d743723eb6f6f895486b6c163e11bb3b3"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m3",
+     "version": "38c834cbccb4281fe4f1a54bd2bf92a9dea3b76016a482a769c9aab493d643af"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s1",
+     "version": "d36be0e68efea6b6ceb2c08428a3530b47bbffa111fcd789a56bba833c473bd8"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s2",
+     "version": "9b29bf34c63d5e1901018ee2c11df7c8e6c0ab159a67a8c5ddbcc17e09b481a4"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s3",
+     "version": "82b59e5760a850dd91897fd065a98ff9d6a927c7523882c6aa9a6e3fff98b021"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S4",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s4",
+     "version": "36e57ff2bdedb53f4c0587315831fb2a4fd30277db6a7a258576e7fd5bad1a09"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S5",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s5",
+     "version": "7a698c0f03bef74bd9d4e00b8eccd56ef5ae5b821a69fd7e5e817a7433d39600"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-1",
+     "version": "3a506fe713685f23b2ffce8190a1d2626148d336424f812704c23fb1f87d27a0"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-2",
+     "version": "f9da9334d10548610136a865d97bb99d2ff4f752cdccbe33431a44dfb1b782f7"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-3",
+     "version": "9508eb406241a57df7a5b9b3ddd357ec455879f7f8a742d4285f64cfd9a5aaa0"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "1",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-1",
+     "version": "27d29251fc887ab62074c9e77d018d50d3105b76113c638427bc14077b7ba636"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "2",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-2",
+     "version": "e4a82220a16e0fd5b24bf9b9f8911ae7c11642239c0eee8edca039efe4c679f6"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "3",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-3",
+     "version": "0956c1d0c2590ad0b895a267f3a049dc27088bf48d0f33550f96b92b62c2a429"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "4",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-4",
+     "version": "94659553168956b704379a6a3c3307082a5c82212a7b0c33edb509393531b134"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "5",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-5",
+     "version": "2b6f54144f75565e3596616343d33f8a5899007e705068fe2d533240597116a8"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "6",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-6",
+     "version": "41669bfd0c2155c194dde8f73c23232bc83b83456e7acfa433160eeba0bb55b8"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "7",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-7",
+     "version": "b27c744c16d4cf8784d16ba2c109e6b90ae97d27d87559653d9582046d128601"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-8",
+     "version": "ffebf02e5be971b13ee52fdc9954ddd71817a6c95ab55dbe1e86d69deed6fcee"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-9",
+     "version": "1dd301f66179ebec70b3a9e25025896d4584691da99a95b5ca7511e01d04739b"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-10",
+     "version": "f60606edb7b16e17d711decfe8d703162d15399f94f7dabf360c94dc2a3c2af1"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-11",
+     "version": "8d966dbf28a5d175e7a0754a5a612c6f2124a28f437766ae7ee3fb804188aa18"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-12",
+     "version": "a838f2127a0255b2da7041dad84e99f1d300450459f0f2f808ebf0c83b40423b"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-1",
+     "version": "87432db8d1d5dd51ea945f1876f3c871bfaa78bbf20d1c9c893b35384d242595"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-2",
+     "version": "ed253829bdaae6b6c2c6f05e1a776036353cc660896bb03639aa69dd4fe05c3c"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-3",
+     "version": "608966964a873239cd0ee42b984abbd64d6da53c3e3f998218e356690f893a35"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "I",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-i",
+     "version": "c1ea1a3c3dac5b3ffd99ceae232a0fe57e12c5051fb5ac5f328f1fcb5257a27e"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "II",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-ii",
+     "version": "11ebd1cb45874662654a0b6f35ec81b349620a8f2a43eaaedf6f5fe2c1e2141c"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "III",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-iii",
+     "version": "fc613cec0817f4d43e662f231cdbbab9f43cd461b5b69d41dfd24ba9711ceb2c"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "IV",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-iv",
+     "version": "cf1d85987b242fd0eaee41a393e92047edbfd70cdcc3a81bdff2be9cb5082430"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "V",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-v",
+     "version": "86c04cc72c45e64ebd3a5afa3d78afd9684a515bdb5bd45adf3dec83436e727f"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VI",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-vi",
+     "version": "aef3bf0e0ff0f5d9aecd3397149454e566534cca15ed4d89b2343ec6020dcc6d"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VII",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-vii",
+     "version": "4c4b383725be4de95e1dc167a96ee9c95ff3bfefa829952bb5b9c4a7fe3a3f97"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VIII",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-viii",
+     "version": "033647f3ba6b7fcb5e988b0bdb3f60d077d5d27064edd64cc747f453d8096c84"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L1",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l1",
+     "version": "c6919901db2f128aee54fa637de155a08c694fe3ba73c7c6605081c9c2b76aca"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L2",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l2",
+     "version": "613899f8981e9d207d6e2ce574c7160b1f78427967b510624fe811f14b681e16"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L3",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l3",
+     "version": "f4829d7d61e9f9ce03019ea106844babd1eda74ce11388bf96fa62ce53800896"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L4",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l4",
+     "version": "dd676da63b88753ae6f1ea01695b1885622b4a44cd3fcb4a47b37c64eca87a7d"
+    }
+   ]
+  },
   {
    "country": "RO",
    "stage": "advanced",

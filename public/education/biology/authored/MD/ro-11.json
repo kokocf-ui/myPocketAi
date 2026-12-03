@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "medium",
+ "grade": "11",
+ "version": "b251e3df8ee762a4e999407078ab21907f9dce47697b6f5edbf60dd0b60b01fe",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Biologie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Biologie · clasa XI (liceu)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Celulă și biologie moleculară",
+   "keys": [
+    "eu-year-md-medium-11-l01",
+    "eu-year-md-medium-11-l02",
+    "eu-year-md-medium-11-l03",
+    "eu-year-md-medium-11-l04",
+    "eu-year-md-medium-11-l05",
+    "eu-year-md-medium-11-l06",
+    "eu-year-md-medium-11-l07",
+    "eu-year-md-medium-11-l08"
+   ]
+  },
+  {
+   "title": "Fiziologie și sisteme",
+   "keys": [
+    "eu-year-md-medium-11-l09",
+    "eu-year-md-medium-11-l10",
+    "eu-year-md-medium-11-l11",
+    "eu-year-md-medium-11-l12",
+    "eu-year-md-medium-11-l13",
+    "eu-year-md-medium-11-l14",
+    "eu-year-md-medium-11-l15",
+    "eu-year-md-medium-11-l16"
+   ]
+  },
+  {
+   "title": "Ecologie și evoluție",
+   "keys": [
+    "eu-year-md-medium-11-l17",
+    "eu-year-md-medium-11-l18",
+    "eu-year-md-medium-11-l19",
+    "eu-year-md-medium-11-l20",
+    "eu-year-md-medium-11-l21",
+    "eu-year-md-medium-11-l22",
+    "eu-year-md-medium-11-l23",
+    "eu-year-md-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-medium-11-l01": {
+   "ro": {
+    "title": "Celula și structura",
+    "theory": "Disciplina Biologie studiază celula și structura cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de celula și structura, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de celula și structura în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de celula și structura în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Celula și structura și rolul său în disciplina. (Celula și structura)",
+     "Ce sunt proprietățile principale ale Celula și structura care trebuie reținute? (Celula și structura)",
+     "Citește un exemplu concret de Celula și structura în studiul disciplinei. (Celula și structura)",
+     "De ce Celula și structura este important? Răspunde într-o frază clară. (Celula și structura)",
+     "Indică cu termenii cheie cu care se poate descrie Celula și structura și noțiunea sa. (Celula și structura)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Celula și structura în limba disciplinei? (Celula și structura)",
+     "Care dintre frazele date definiește corect Celula și structura? (Celula și structura)",
+     "Cum se aplică Celula și structura într-un exemplu concret de studiu? (Celula și structura)",
+     "Care este pasul esențial lucrând cu Celula și structura? (Celula și structura)",
+     "Povestește în două fraze motivele pentru care Celula și structura are un rol central. (Celula și structura)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Celula și structura și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Celula și structura la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Celula și structura.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Celula și structura și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Celula și structura",
+     "proprietatea Celula și structura",
+     "exemplu Celula și structura",
+     "importanța Celula și structura",
+     "verificarea Celula și structura"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l02": {
+   "ro": {
+    "title": "Nucleul și cromozomii",
+    "theory": "Disciplina Biologie studiază nucleul și cromozomii cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de nucleul și cromozomii, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de nucleul și cromozomii în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de nucleul și cromozomii în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Nucleul și cromozomii și rolul său în disciplina. (Nucleul și cromozomii)",
+     "Ce sunt proprietățile principale ale Nucleul și cromozomii care trebuie reținute? (Nucleul și cromozomii)",
+     "Citește un exemplu concret de Nucleul și cromozomii în studiul disciplinei. (Nucleul și cromozomii)",
+     "De ce Nucleul și cromozomii este important? Răspunde într-o frază clară. (Nucleul și cromozomii)",
+     "Indică cu termenii cheie cu care se poate descrie Nucleul și cromozomii și noțiunea sa. (Nucleul și cromozomii)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Nucleul și cromozomii în limba disciplinei? (Nucleul și cromozomii)",
+     "Care dintre frazele date definiește corect Nucleul și cromozomii? (Nucleul și cromozomii)",
+     "Cum se aplică Nucleul și cromozomii într-un exemplu concret de studiu? (Nucleul și cromozomii)",
+     "Care este pasul esențial lucrând cu Nucleul și cromozomii? (Nucleul și cromozomii)",
+     "Povestește în două fraze motivele pentru care Nucleul și cromozomii are un rol central. (Nucleul și cromozomii)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Nucleul și cromozomii și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Nucleul și cromozomii la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Nucleul și cromozomii.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Nucleul și cromozomii și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Nucleul și cromozomii",
+     "proprietatea Nucleul și cromozomii",
+     "exemplu Nucleul și cromozomii",
+     "importanța Nucleul și cromozomii",
+     "verificarea Nucleul și cromozomii"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l03": {
+   "ro": {
+    "title": "ADN și ARN",
+    "theory": "Disciplina Biologie studiază adn și arn cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de adn și arn, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de adn și arn în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de adn și arn în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este ADN și ARN și rolul său în disciplina. (ADN și ARN)",
+     "Ce sunt proprietățile principale ale ADN și ARN care trebuie reținute? (ADN și ARN)",
+     "Citește un exemplu concret de ADN și ARN în studiul disciplinei. (ADN și ARN)",
+     "De ce ADN și ARN este important? Răspunde într-o frază clară. (ADN și ARN)",
+     "Indică cu termenii cheie cu care se poate descrie ADN și ARN și noțiunea sa. (ADN și ARN)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de ADN și ARN în limba disciplinei? (ADN și ARN)",
+     "Care dintre frazele date definiește corect ADN și ARN? (ADN și ARN)",
+     "Cum se aplică ADN și ARN într-un exemplu concret de studiu? (ADN și ARN)",
+     "Care este pasul esențial lucrând cu ADN și ARN? (ADN și ARN)",
+     "Povestește în două fraze motivele pentru care ADN și ARN are un rol central. (ADN și ARN)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de ADN și ARN și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de ADN și ARN la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de ADN și ARN.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de ADN și ARN și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea ADN și ARN",
+     "proprietatea ADN și ARN",
+     "exemplu ADN și ARN",
+     "importanța ADN și ARN",
+     "verificarea ADN și ARN"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l04": {
+   "ro": {
+    "title": "Sinteza proteinelor",
+    "theory": "Disciplina Biologie studiază sinteza proteinelor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sinteza proteinelor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sinteza proteinelor în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sinteza proteinelor în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sinteza proteinelor și rolul său în disciplina. (Sinteza proteinelor)",
+     "Ce sunt proprietățile principale ale Sinteza proteinelor care trebuie reținute? (Sinteza proteinelor)",
+     "Citește un exemplu concret de Sinteza proteinelor în studiul disciplinei. (Sinteza proteinelor)",
+     "De ce Sinteza proteinelor este important? Răspunde într-o frază clară. (Sinteza proteinelor)",
+     "Indică cu termenii cheie cu care se poate descrie Sinteza proteinelor și noțiunea sa. (Sinteza proteinelor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sinteza proteinelor în limba disciplinei? (Sinteza proteinelor)",
+     "Care dintre frazele date definiește corect Sinteza proteinelor? (Sinteza proteinelor)",
+     "Cum se aplică Sinteza proteinelor într-un exemplu concret de studiu? (Sinteza proteinelor)",
+     "Care este pasul esențial lucrând cu Sinteza proteinelor? (Sinteza proteinelor)",
+     "Povestește în două fraze motivele pentru care Sinteza proteinelor are un rol central. (Sinteza proteinelor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sinteza proteinelor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sinteza proteinelor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sinteza proteinelor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sinteza proteinelor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sinteza proteinelor",
+     "proprietatea Sinteza proteinelor",
+     "exemplu Sinteza proteinelor",
+     "importanța Sinteza proteinelor",
+     "verificarea Sinteza proteinelor"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l05": {
+   "ro": {
+    "title": "Divizia celulara",
+    "theory": "Disciplina Biologie studiază divizia celulara cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de divizia celulara, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de divizia celulara în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de divizia celulara în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Divizia celulara și rolul său în disciplina. (Divizia celulara)",
+     "Ce sunt proprietățile principale ale Divizia celulara care trebuie reținute? (Divizia celulara)",
+     "Citește un exemplu concret de Divizia celulara în studiul disciplinei. (Divizia celulara)",
+     "De ce Divizia celulara este important? Răspunde într-o frază clară. (Divizia celulara)",
+     "Indică cu termenii cheie cu care se poate descrie Divizia celulara și noțiunea sa. (Divizia celulara)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Divizia celulara în limba disciplinei? (Divizia celulara)",
+     "Care dintre frazele date definiește corect Divizia celulara? (Divizia celulara)",
+     "Cum se aplică Divizia celulara într-un exemplu concret de studiu? (Divizia celulara)",
+     "Care este pasul esențial lucrând cu Divizia celulara? (Divizia celulara)",
+     "Povestește în două fraze motivele pentru care Divizia celulara are un rol central. (Divizia celulara)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Divizia celulara și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Divizia celulara la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Divizia celulara.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Divizia celulara și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Divizia celulara",
+     "proprietatea Divizia celulara",
+     "exemplu Divizia celulara",
+     "importanța Divizia celulara",
+     "verificarea Divizia celulara"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l06": {
+   "ro": {
+    "title": "Meiola",
+    "theory": "Disciplina Biologie studiază meiola cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de meiola, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de meiola în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de meiola în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Meiola și rolul său în disciplina. (Meiola)",
+     "Ce sunt proprietățile principale ale Meiola care trebuie reținute? (Meiola)",
+     "Citește un exemplu concret de Meiola în studiul disciplinei. (Meiola)",
+     "De ce Meiola este important? Răspunde într-o frază clară. (Meiola)",
+     "Indică cu termenii cheie cu care se poate descrie Meiola și noțiunea sa. (Meiola)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Meiola în limba disciplinei? (Meiola)",
+     "Care dintre frazele date definiește corect Meiola? (Meiola)",
+     "Cum se aplică Meiola într-un exemplu concret de studiu? (Meiola)",
+     "Care este pasul esențial lucrând cu Meiola? (Meiola)",
+     "Povestește în două fraze motivele pentru care Meiola are un rol central. (Meiola)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Meiola și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Meiola la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Meiola.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Meiola și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Meiola",
+     "proprietatea Meiola",
+     "exemplu Meiola",
+     "importanța Meiola",
+     "verificarea Meiola"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l07": {
+   "ro": {
+    "title": "Genetica și ereditatea",
+    "theory": "Disciplina Biologie studiază genetica și ereditatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de genetica și ereditatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de genetica și ereditatea în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de genetica și ereditatea în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Genetica și ereditatea și rolul său în disciplina. (Genetica și ereditatea)",
+     "Ce sunt proprietățile principale ale Genetica și ereditatea care trebuie reținute? (Genetica și ereditatea)",
+     "Citește un exemplu concret de Genetica și ereditatea în studiul disciplinei. (Genetica și ereditatea)",
+     "De ce Genetica și ereditatea este important? Răspunde într-o frază clară. (Genetica și ereditatea)",
+     "Indică cu termenii cheie cu care se poate descrie Genetica și ereditatea și noțiunea sa. (Genetica și ereditatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Genetica și ereditatea în limba disciplinei? (Genetica și ereditatea)",
+     "Care dintre frazele date definiește corect Genetica și ereditatea? (Genetica și ereditatea)",
+     "Cum se aplică Genetica și ereditatea într-un exemplu concret de studiu? (Genetica și ereditatea)",
+     "Care este pasul esențial lucrând cu Genetica și ereditatea? (Genetica și ereditatea)",
+     "Povestește în două fraze motivele pentru care Genetica și ereditatea are un rol central. (Genetica și ereditatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Genetica și ereditatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Genetica și ereditatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Genetica și ereditatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Genetica și ereditatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Genetica și ereditatea",
+     "proprietatea Genetica și ereditatea",
+     "exemplu Genetica și ereditatea",
+     "importanța Genetica și ereditatea",
+     "verificarea Genetica și ereditatea"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l08": {
+   "ro": {
+    "title": "Mutările și variațiile",
+    "theory": "Disciplina Biologie studiază mutările și variațiile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de mutările și variațiile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de mutările și variațiile în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de mutările și variațiile în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Mutările și variațiile și rolul său în disciplina. (Mutările și variațiile)",
+     "Ce sunt proprietățile principale ale Mutările și variațiile care trebuie reținute? (Mutările și variațiile)",
+     "Citește un exemplu concret de Mutările și variațiile în studiul disciplinei. (Mutările și variațiile)",
+     "De ce Mutările și variațiile este important? Răspunde într-o frază clară. (Mutările și variațiile)",
+     "Indică cu termenii cheie cu care se poate descrie Mutările și variațiile și noțiunea sa. (Mutările și variațiile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Mutările și variațiile în limba disciplinei? (Mutările și variațiile)",
+     "Care dintre frazele date definiește corect Mutările și variațiile? (Mutările și variațiile)",
+     "Cum se aplică Mutările și variațiile într-un exemplu concret de studiu? (Mutările și variațiile)",
+     "Care este pasul esențial lucrând cu Mutările și variațiile? (Mutările și variațiile)",
+     "Povestește în două fraze motivele pentru care Mutările și variațiile are un rol central. (Mutările și variațiile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Mutările și variațiile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Mutările și variațiile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Mutările și variațiile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Mutările și variațiile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Mutările și variațiile",
+     "proprietatea Mutările și variațiile",
+     "exemplu Mutările și variațiile",
+     "importanța Mutările și variațiile",
+     "verificarea Mutările și variațiile"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l09": {
+   "ro": {
+    "title": "Sistemul circulator",
+    "theory": "Disciplina Biologie studiază sistemul circulator cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul circulator, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul circulator în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul circulator în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul circulator și rolul său în disciplina. (Sistemul circulator)",
+     "Ce sunt proprietățile principale ale Sistemul circulator care trebuie reținute? (Sistemul circulator)",
+     "Citește un exemplu concret de Sistemul circulator în studiul disciplinei. (Sistemul circulator)",
+     "De ce Sistemul circulator este important? Răspunde într-o frază clară. (Sistemul circulator)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul circulator și noțiunea sa. (Sistemul circulator)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul circulator în limba disciplinei? (Sistemul circulator)",
+     "Care dintre frazele date definiește corect Sistemul circulator? (Sistemul circulator)",
+     "Cum se aplică Sistemul circulator într-un exemplu concret de studiu? (Sistemul circulator)",
+     "Care este pasul esențial lucrând cu Sistemul circulator? (Sistemul circulator)",
+     "Povestește în două fraze motivele pentru care Sistemul circulator are un rol central. (Sistemul circulator)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul circulator și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul circulator la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul circulator.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul circulator și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul circulator",
+     "proprietatea Sistemul circulator",
+     "exemplu Sistemul circulator",
+     "importanța Sistemul circulator",
+     "verificarea Sistemul circulator"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l10": {
+   "ro": {
+    "title": "Sistemul respirator",
+    "theory": "Disciplina Biologie studiază sistemul respirator cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul respirator, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul respirator în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul respirator în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul respirator și rolul său în disciplina. (Sistemul respirator)",
+     "Ce sunt proprietățile principale ale Sistemul respirator care trebuie reținute? (Sistemul respirator)",
+     "Citește un exemplu concret de Sistemul respirator în studiul disciplinei. (Sistemul respirator)",
+     "De ce Sistemul respirator este important? Răspunde într-o frază clară. (Sistemul respirator)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul respirator și noțiunea sa. (Sistemul respirator)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul respirator în limba disciplinei? (Sistemul respirator)",
+     "Care dintre frazele date definiește corect Sistemul respirator? (Sistemul respirator)",
+     "Cum se aplică Sistemul respirator într-un exemplu concret de studiu? (Sistemul respirator)",
+     "Care este pasul esențial lucrând cu Sistemul respirator? (Sistemul respirator)",
+     "Povestește în două fraze motivele pentru care Sistemul respirator are un rol central. (Sistemul respirator)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul respirator și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul respirator la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul respirator.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul respirator și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul respirator",
+     "proprietatea Sistemul respirator",
+     "exemplu Sistemul respirator",
+     "importanța Sistemul respirator",
+     "verificarea Sistemul respirator"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l11": {
+   "ro": {
+    "title": "Sistemul digestiv",
+    "theory": "Disciplina Biologie studiază sistemul digestiv cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul digestiv, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul digestiv în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul digestiv în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul digestiv și rolul său în disciplina. (Sistemul digestiv)",
+     "Ce sunt proprietățile principale ale Sistemul digestiv care trebuie reținute? (Sistemul digestiv)",
+     "Citește un exemplu concret de Sistemul digestiv în studiul disciplinei. (Sistemul digestiv)",
+     "De ce Sistemul digestiv este important? Răspunde într-o frază clară. (Sistemul digestiv)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul digestiv și noțiunea sa. (Sistemul digestiv)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul digestiv în limba disciplinei? (Sistemul digestiv)",
+     "Care dintre frazele date definiește corect Sistemul digestiv? (Sistemul digestiv)",
+     "Cum se aplică Sistemul digestiv într-un exemplu concret de studiu? (Sistemul digestiv)",
+     "Care este pasul esențial lucrând cu Sistemul digestiv? (Sistemul digestiv)",
+     "Povestește în două fraze motivele pentru care Sistemul digestiv are un rol central. (Sistemul digestiv)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul digestiv și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul digestiv la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul digestiv.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul digestiv și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul digestiv",
+     "proprietatea Sistemul digestiv",
+     "exemplu Sistemul digestiv",
+     "importanța Sistemul digestiv",
+     "verificarea Sistemul digestiv"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l12": {
+   "ro": {
+    "title": "Sistemul excretor",
+    "theory": "Disciplina Biologie studiază sistemul excretor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul excretor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul excretor în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul excretor în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul excretor și rolul său în disciplina. (Sistemul excretor)",
+     "Ce sunt proprietățile principale ale Sistemul excretor care trebuie reținute? (Sistemul excretor)",
+     "Citește un exemplu concret de Sistemul excretor în studiul disciplinei. (Sistemul excretor)",
+     "De ce Sistemul excretor este important? Răspunde într-o frază clară. (Sistemul excretor)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul excretor și noțiunea sa. (Sistemul excretor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul excretor în limba disciplinei? (Sistemul excretor)",
+     "Care dintre frazele date definiește corect Sistemul excretor? (Sistemul excretor)",
+     "Cum se aplică Sistemul excretor într-un exemplu concret de studiu? (Sistemul excretor)",
+     "Care este pasul esențial lucrând cu Sistemul excretor? (Sistemul excretor)",
+     "Povestește în două fraze motivele pentru care Sistemul excretor are un rol central. (Sistemul excretor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul excretor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul excretor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul excretor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul excretor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul excretor",
+     "proprietatea Sistemul excretor",
+     "exemplu Sistemul excretor",
+     "importanța Sistemul excretor",
+     "verificarea Sistemul excretor"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l13": {
+   "ro": {
+    "title": "Sistemul nervos",
+    "theory": "Disciplina Biologie studiază sistemul nervos cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul nervos, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul nervos în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul nervos în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul nervos și rolul său în disciplina. (Sistemul nervos)",
+     "Ce sunt proprietățile principale ale Sistemul nervos care trebuie reținute? (Sistemul nervos)",
+     "Citește un exemplu concret de Sistemul nervos în studiul disciplinei. (Sistemul nervos)",
+     "De ce Sistemul nervos este important? Răspunde într-o frază clară. (Sistemul nervos)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul nervos și noțiunea sa. (Sistemul nervos)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul nervos în limba disciplinei? (Sistemul nervos)",
+     "Care dintre frazele date definiește corect Sistemul nervos? (Sistemul nervos)",
+     "Cum se aplică Sistemul nervos într-un exemplu concret de studiu? (Sistemul nervos)",
+     "Care este pasul esențial lucrând cu Sistemul nervos? (Sistemul nervos)",
+     "Povestește în două fraze motivele pentru care Sistemul nervos are un rol central. (Sistemul nervos)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul nervos și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul nervos la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul nervos.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul nervos și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul nervos",
+     "proprietatea Sistemul nervos",
+     "exemplu Sistemul nervos",
+     "importanța Sistemul nervos",
+     "verificarea Sistemul nervos"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l14": {
+   "ro": {
+    "title": "Sistemul endocrin",
+    "theory": "Disciplina Biologie studiază sistemul endocrin cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul endocrin, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul endocrin în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul endocrin în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul endocrin și rolul său în disciplina. (Sistemul endocrin)",
+     "Ce sunt proprietățile principale ale Sistemul endocrin care trebuie reținute? (Sistemul endocrin)",
+     "Citește un exemplu concret de Sistemul endocrin în studiul disciplinei. (Sistemul endocrin)",
+     "De ce Sistemul endocrin este important? Răspunde într-o frază clară. (Sistemul endocrin)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul endocrin și noțiunea sa. (Sistemul endocrin)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul endocrin în limba disciplinei? (Sistemul endocrin)",
+     "Care dintre frazele date definiește corect Sistemul endocrin? (Sistemul endocrin)",
+     "Cum se aplică Sistemul endocrin într-un exemplu concret de studiu? (Sistemul endocrin)",
+     "Care este pasul esențial lucrând cu Sistemul endocrin? (Sistemul endocrin)",
+     "Povestește în două fraze motivele pentru care Sistemul endocrin are un rol central. (Sistemul endocrin)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul endocrin și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul endocrin la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul endocrin.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul endocrin și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul endocrin",
+     "proprietatea Sistemul endocrin",
+     "exemplu Sistemul endocrin",
+     "importanța Sistemul endocrin",
+     "verificarea Sistemul endocrin"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l15": {
+   "ro": {
+    "title": "Sistemul reproducator",
+    "theory": "Disciplina Biologie studiază sistemul reproducator cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul reproducator, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul reproducator în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul reproducator în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul reproducator și rolul său în disciplina. (Sistemul reproducator)",
+     "Ce sunt proprietățile principale ale Sistemul reproducator care trebuie reținute? (Sistemul reproducator)",
+     "Citește un exemplu concret de Sistemul reproducator în studiul disciplinei. (Sistemul reproducator)",
+     "De ce Sistemul reproducator este important? Răspunde într-o frază clară. (Sistemul reproducator)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul reproducator și noțiunea sa. (Sistemul reproducator)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul reproducator în limba disciplinei? (Sistemul reproducator)",
+     "Care dintre frazele date definiește corect Sistemul reproducator? (Sistemul reproducator)",
+     "Cum se aplică Sistemul reproducator într-un exemplu concret de studiu? (Sistemul reproducator)",
+     "Care este pasul esențial lucrând cu Sistemul reproducator? (Sistemul reproducator)",
+     "Povestește în două fraze motivele pentru care Sistemul reproducator are un rol central. (Sistemul reproducator)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul reproducator și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul reproducator la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul reproducator.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul reproducator și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul reproducator",
+     "proprietatea Sistemul reproducator",
+     "exemplu Sistemul reproducator",
+     "importanța Sistemul reproducator",
+     "verificarea Sistemul reproducator"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l16": {
+   "ro": {
+    "title": "Răspunsul și adaptarea",
+    "theory": "Disciplina Biologie studiază răspunsul și adaptarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de răspunsul și adaptarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de răspunsul și adaptarea în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de răspunsul și adaptarea în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Răspunsul și adaptarea și rolul său în disciplina. (Răspunsul și adaptarea)",
+     "Ce sunt proprietățile principale ale Răspunsul și adaptarea care trebuie reținute? (Răspunsul și adaptarea)",
+     "Citește un exemplu concret de Răspunsul și adaptarea în studiul disciplinei. (Răspunsul și adaptarea)",
+     "De ce Răspunsul și adaptarea este important? Răspunde într-o frază clară. (Răspunsul și adaptarea)",
+     "Indică cu termenii cheie cu care se poate descrie Răspunsul și adaptarea și noțiunea sa. (Răspunsul și adaptarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Răspunsul și adaptarea în limba disciplinei? (Răspunsul și adaptarea)",
+     "Care dintre frazele date definiește corect Răspunsul și adaptarea? (Răspunsul și adaptarea)",
+     "Cum se aplică Răspunsul și adaptarea într-un exemplu concret de studiu? (Răspunsul și adaptarea)",
+     "Care este pasul esențial lucrând cu Răspunsul și adaptarea? (Răspunsul și adaptarea)",
+     "Povestește în două fraze motivele pentru care Răspunsul și adaptarea are un rol central. (Răspunsul și adaptarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Răspunsul și adaptarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Răspunsul și adaptarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Răspunsul și adaptarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Răspunsul și adaptarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Răspunsul și adaptarea",
+     "proprietatea Răspunsul și adaptarea",
+     "exemplu Răspunsul și adaptarea",
+     "importanța Răspunsul și adaptarea",
+     "verificarea Răspunsul și adaptarea"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l17": {
+   "ro": {
+    "title": "Ecosistema și complexitatea",
+    "theory": "Disciplina Biologie studiază ecosistema și complexitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ecosistema și complexitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ecosistema și complexitatea în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ecosistema și complexitatea în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Ecosistema și complexitatea și rolul său în disciplina. (Ecosistema și complexitatea)",
+     "Ce sunt proprietățile principale ale Ecosistema și complexitatea care trebuie reținute? (Ecosistema și complexitatea)",
+     "Citește un exemplu concret de Ecosistema și complexitatea în studiul disciplinei. (Ecosistema și complexitatea)",
+     "De ce Ecosistema și complexitatea este important? Răspunde într-o frază clară. (Ecosistema și complexitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Ecosistema și complexitatea și noțiunea sa. (Ecosistema și complexitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Ecosistema și complexitatea în limba disciplinei? (Ecosistema și complexitatea)",
+     "Care dintre frazele date definiește corect Ecosistema și complexitatea? (Ecosistema și complexitatea)",
+     "Cum se aplică Ecosistema și complexitatea într-un exemplu concret de studiu? (Ecosistema și complexitatea)",
+     "Care este pasul esențial lucrând cu Ecosistema și complexitatea? (Ecosistema și complexitatea)",
+     "Povestește în două fraze motivele pentru care Ecosistema și complexitatea are un rol central. (Ecosistema și complexitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Ecosistema și complexitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Ecosistema și complexitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Ecosistema și complexitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Ecosistema și complexitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Ecosistema și complexitatea",
+     "proprietatea Ecosistema și complexitatea",
+     "exemplu Ecosistema și complexitatea",
+     "importanța Ecosistema și complexitatea",
+     "verificarea Ecosistema și complexitatea"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l18": {
+   "ro": {
+    "title": "Cânea și piramida",
+    "theory": "Disciplina Biologie studiază cânea și piramida cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de cânea și piramida, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de cânea și piramida în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de cânea și piramida în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Cânea și piramida și rolul său în disciplina. (Cânea și piramida)",
+     "Ce sunt proprietățile principale ale Cânea și piramida care trebuie reținute? (Cânea și piramida)",
+     "Citește un exemplu concret de Cânea și piramida în studiul disciplinei. (Cânea și piramida)",
+     "De ce Cânea și piramida este important? Răspunde într-o frază clară. (Cânea și piramida)",
+     "Indică cu termenii cheie cu care se poate descrie Cânea și piramida și noțiunea sa. (Cânea și piramida)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Cânea și piramida în limba disciplinei? (Cânea și piramida)",
+     "Care dintre frazele date definiește corect Cânea și piramida? (Cânea și piramida)",
+     "Cum se aplică Cânea și piramida într-un exemplu concret de studiu? (Cânea și piramida)",
+     "Care este pasul esențial lucrând cu Cânea și piramida? (Cânea și piramida)",
+     "Povestește în două fraze motivele pentru care Cânea și piramida are un rol central. (Cânea și piramida)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Cânea și piramida și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Cânea și piramida la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Cânea și piramida.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Cânea și piramida și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Cânea și piramida",
+     "proprietatea Cânea și piramida",
+     "exemplu Cânea și piramida",
+     "importanța Cânea și piramida",
+     "verificarea Cânea și piramida"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l19": {
+   "ro": {
+    "title": "Diversitatea și specii",
+    "theory": "Disciplina Biologie studiază diversitatea și specii cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de diversitatea și specii, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de diversitatea și specii în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de diversitatea și specii în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Diversitatea și specii și rolul său în disciplina. (Diversitatea și specii)",
+     "Ce sunt proprietățile principale ale Diversitatea și specii care trebuie reținute? (Diversitatea și specii)",
+     "Citește un exemplu concret de Diversitatea și specii în studiul disciplinei. (Diversitatea și specii)",
+     "De ce Diversitatea și specii este important? Răspunde într-o frază clară. (Diversitatea și specii)",
+     "Indică cu termenii cheie cu care se poate descrie Diversitatea și specii și noțiunea sa. (Diversitatea și specii)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Diversitatea și specii în limba disciplinei? (Diversitatea și specii)",
+     "Care dintre frazele date definiește corect Diversitatea și specii? (Diversitatea și specii)",
+     "Cum se aplică Diversitatea și specii într-un exemplu concret de studiu? (Diversitatea și specii)",
+     "Care este pasul esențial lucrând cu Diversitatea și specii? (Diversitatea și specii)",
+     "Povestește în două fraze motivele pentru care Diversitatea și specii are un rol central. (Diversitatea și specii)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Diversitatea și specii și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Diversitatea și specii la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Diversitatea și specii.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Diversitatea și specii și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Diversitatea și specii",
+     "proprietatea Diversitatea și specii",
+     "exemplu Diversitatea și specii",
+     "importanța Diversitatea și specii",
+     "verificarea Diversitatea și specii"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l20": {
+   "ro": {
+    "title": "Populatiile și dinamica",
+    "theory": "Disciplina Biologie studiază populatiile și dinamica cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de populatiile și dinamica, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de populatiile și dinamica în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de populatiile și dinamica în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Populatiile și dinamica și rolul său în disciplina. (Populatiile și dinamica)",
+     "Ce sunt proprietățile principale ale Populatiile și dinamica care trebuie reținute? (Populatiile și dinamica)",
+     "Citește un exemplu concret de Populatiile și dinamica în studiul disciplinei. (Populatiile și dinamica)",
+     "De ce Populatiile și dinamica este important? Răspunde într-o frază clară. (Populatiile și dinamica)",
+     "Indică cu termenii cheie cu care se poate descrie Populatiile și dinamica și noțiunea sa. (Populatiile și dinamica)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Populatiile și dinamica în limba disciplinei? (Populatiile și dinamica)",
+     "Care dintre frazele date definiește corect Populatiile și dinamica? (Populatiile și dinamica)",
+     "Cum se aplică Populatiile și dinamica într-un exemplu concret de studiu? (Populatiile și dinamica)",
+     "Care este pasul esențial lucrând cu Populatiile și dinamica? (Populatiile și dinamica)",
+     "Povestește în două fraze motivele pentru care Populatiile și dinamica are un rol central. (Populatiile și dinamica)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Populatiile și dinamica și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Populatiile și dinamica la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Populatiile și dinamica.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Populatiile și dinamica și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Populatiile și dinamica",
+     "proprietatea Populatiile și dinamica",
+     "exemplu Populatiile și dinamica",
+     "importanța Populatiile și dinamica",
+     "verificarea Populatiile și dinamica"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l21": {
+   "ro": {
+    "title": "Energia și cicluri",
+    "theory": "Disciplina Biologie studiază energia și cicluri cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de energia și cicluri, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de energia și cicluri în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de energia și cicluri în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Energia și cicluri și rolul său în disciplina. (Energia și cicluri)",
+     "Ce sunt proprietățile principale ale Energia și cicluri care trebuie reținute? (Energia și cicluri)",
+     "Citește un exemplu concret de Energia și cicluri în studiul disciplinei. (Energia și cicluri)",
+     "De ce Energia și cicluri este important? Răspunde într-o frază clară. (Energia și cicluri)",
+     "Indică cu termenii cheie cu care se poate descrie Energia și cicluri și noțiunea sa. (Energia și cicluri)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Energia și cicluri în limba disciplinei? (Energia și cicluri)",
+     "Care dintre frazele date definiește corect Energia și cicluri? (Energia și cicluri)",
+     "Cum se aplică Energia și cicluri într-un exemplu concret de studiu? (Energia și cicluri)",
+     "Care este pasul esențial lucrând cu Energia și cicluri? (Energia și cicluri)",
+     "Povestește în două fraze motivele pentru care Energia și cicluri are un rol central. (Energia și cicluri)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Energia și cicluri și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Energia și cicluri la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Energia și cicluri.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Energia și cicluri și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Energia și cicluri",
+     "proprietatea Energia și cicluri",
+     "exemplu Energia și cicluri",
+     "importanța Energia și cicluri",
+     "verificarea Energia și cicluri"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l22": {
+   "ro": {
+    "title": "Protecția diversității",
+    "theory": "Disciplina Biologie studiază protecția diversității cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de protecția diversității, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de protecția diversității în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de protecția diversității în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Protecția diversității și rolul său în disciplina. (Protecția diversității)",
+     "Ce sunt proprietățile principale ale Protecția diversității care trebuie reținute? (Protecția diversității)",
+     "Citește un exemplu concret de Protecția diversității în studiul disciplinei. (Protecția diversității)",
+     "De ce Protecția diversității este important? Răspunde într-o frază clară. (Protecția diversității)",
+     "Indică cu termenii cheie cu care se poate descrie Protecția diversității și noțiunea sa. (Protecția diversității)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Protecția diversității în limba disciplinei? (Protecția diversității)",
+     "Care dintre frazele date definiește corect Protecția diversității? (Protecția diversității)",
+     "Cum se aplică Protecția diversității într-un exemplu concret de studiu? (Protecția diversității)",
+     "Care este pasul esențial lucrând cu Protecția diversității? (Protecția diversității)",
+     "Povestește în două fraze motivele pentru care Protecția diversității are un rol central. (Protecția diversității)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Protecția diversității și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Protecția diversității la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Protecția diversității.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Protecția diversității și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Protecția diversității",
+     "proprietatea Protecția diversității",
+     "exemplu Protecția diversității",
+     "importanța Protecția diversității",
+     "verificarea Protecția diversității"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l23": {
+   "ro": {
+    "title": "Clima și schimbările",
+    "theory": "Disciplina Biologie studiază clima și schimbările cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de clima și schimbările, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de clima și schimbările în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de clima și schimbările în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Clima și schimbările și rolul său în disciplina. (Clima și schimbările)",
+     "Ce sunt proprietățile principale ale Clima și schimbările care trebuie reținute? (Clima și schimbările)",
+     "Citește un exemplu concret de Clima și schimbările în studiul disciplinei. (Clima și schimbările)",
+     "De ce Clima și schimbările este important? Răspunde într-o frază clară. (Clima și schimbările)",
+     "Indică cu termenii cheie cu care se poate descrie Clima și schimbările și noțiunea sa. (Clima și schimbările)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Clima și schimbările în limba disciplinei? (Clima și schimbările)",
+     "Care dintre frazele date definiește corect Clima și schimbările? (Clima și schimbările)",
+     "Cum se aplică Clima și schimbările într-un exemplu concret de studiu? (Clima și schimbările)",
+     "Care este pasul esențial lucrând cu Clima și schimbările? (Clima și schimbările)",
+     "Povestește în două fraze motivele pentru care Clima și schimbările are un rol central. (Clima și schimbările)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Clima și schimbările și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Clima și schimbările la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Clima și schimbările.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Clima și schimbările și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Clima și schimbările",
+     "proprietatea Clima și schimbările",
+     "exemplu Clima și schimbările",
+     "importanța Clima și schimbările",
+     "verificarea Clima și schimbările"
+    ]
+   }
+  },
+  "eu-year-md-medium-11-l24": {
+   "ro": {
+    "title": "Dezvoltarea durabilă",
+    "theory": "Disciplina Biologie studiază dezvoltarea durabilă cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de dezvoltarea durabilă, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de dezvoltarea durabilă în Biologie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de dezvoltarea durabilă în Biologie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Dezvoltarea durabilă și rolul său în disciplina. (Dezvoltarea durabilă)",
+     "Ce sunt proprietățile principale ale Dezvoltarea durabilă care trebuie reținute? (Dezvoltarea durabilă)",
+     "Citește un exemplu concret de Dezvoltarea durabilă în studiul disciplinei. (Dezvoltarea durabilă)",
+     "De ce Dezvoltarea durabilă este important? Răspunde într-o frază clară. (Dezvoltarea durabilă)",
+     "Indică cu termenii cheie cu care se poate descrie Dezvoltarea durabilă și noțiunea sa. (Dezvoltarea durabilă)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Dezvoltarea durabilă în limba disciplinei? (Dezvoltarea durabilă)",
+     "Care dintre frazele date definiește corect Dezvoltarea durabilă? (Dezvoltarea durabilă)",
+     "Cum se aplică Dezvoltarea durabilă într-un exemplu concret de studiu? (Dezvoltarea durabilă)",
+     "Care este pasul esențial lucrând cu Dezvoltarea durabilă? (Dezvoltarea durabilă)",
+     "Povestește în două fraze motivele pentru care Dezvoltarea durabilă are un rol central. (Dezvoltarea durabilă)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Dezvoltarea durabilă și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Dezvoltarea durabilă la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Dezvoltarea durabilă.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Dezvoltarea durabilă și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Dezvoltarea durabilă",
+     "proprietatea Dezvoltarea durabilă",
+     "exemplu Dezvoltarea durabilă",
+     "importanța Dezvoltarea durabilă",
+     "verificarea Dezvoltarea durabilă"
+    ]
+   }
+  }
+ }
+}

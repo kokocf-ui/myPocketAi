@@ -1,0 +1,890 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CE2",
+ "version": "208abfdac49949ea11d830da377416510e09f0a1d10de38c4ca6e985253b9282",
+ "source": "https://www.education.gouv.fr/bo/2024/Hebdo41/MENE2415135A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 2 (arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024, annexe 4, en vigueur depuis la rentrée 2025) : nombres jusqu’à 10 000, calcul posé, multiplication, fractions, monnaie, longueurs, masses, durées, solides et figures, données",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · CE2",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres jusqu’à 10 000 et fractions",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l01",
+    "eu-year-fr-beginner-ce2-l02",
+    "eu-year-fr-beginner-ce2-l03",
+    "eu-year-fr-beginner-ce2-l04",
+    "eu-year-fr-beginner-ce2-l05",
+    "eu-year-fr-beginner-ce2-l06"
+   ]
+  },
+  {
+   "title": "Calcul",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l07",
+    "eu-year-fr-beginner-ce2-l08",
+    "eu-year-fr-beginner-ce2-l09",
+    "eu-year-fr-beginner-ce2-l10",
+    "eu-year-fr-beginner-ce2-l11",
+    "eu-year-fr-beginner-ce2-l12"
+   ]
+  },
+  {
+   "title": "Résolution de problèmes",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l13",
+    "eu-year-fr-beginner-ce2-l14",
+    "eu-year-fr-beginner-ce2-l15",
+    "eu-year-fr-beginner-ce2-l16",
+    "eu-year-fr-beginner-ce2-l17",
+    "eu-year-fr-beginner-ce2-l18"
+   ]
+  },
+  {
+   "title": "Grandeurs, mesures et géométrie",
+   "keys": [
+    "eu-year-fr-beginner-ce2-l19",
+    "eu-year-fr-beginner-ce2-l20",
+    "eu-year-fr-beginner-ce2-l21",
+    "eu-year-fr-beginner-ce2-l22",
+    "eu-year-fr-beginner-ce2-l23",
+    "eu-year-fr-beginner-ce2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-ce2-l01": {
+   "fr": {
+    "title": "Les nombres jusqu’à 10 000",
+    "theory": "Après 999 vient 1 000 (mille). Un nombre à quatre chiffres a des milliers, des centaines, des dizaines et des unités. Dans 4 725, le 4 est le chiffre des milliers. On laisse un petit espace entre les milliers et les centaines.",
+    "sample": "Le nombre 4 725 = 4 000 + 700 + 20 + 5.",
+    "worked": "On lit d’abord les milliers (quatre-mille), puis le reste (sept-cent-vingt-cinq). Chaque chiffre a une valeur selon sa place.",
+    "exercises": [
+     "Décompose 3 608.",
+     "Écris en chiffres : cinq-mille-quarante.",
+     "Chiffre des centaines de 7 291 ?",
+     "Écris 6 000 + 300 + 8.",
+     "Écris en lettres : 2 500."
+    ],
+    "test": [
+     "Chiffre des milliers de 8 134 ?",
+     "Écris en chiffres : neuf-mille-neuf.",
+     "Combien de centaines dans 1 000 ?",
+     "Écris 1 000 + 200 + 30 + 4.",
+     "Quel nombre vient après 9 999 ?"
+    ],
+    "steps": [
+     "Repère les milliers.",
+     "Repère centaines, dizaines, unités.",
+     "Écris en laissant un espace après les milliers."
+    ],
+    "answers": [
+     "8",
+     "9 009",
+     "10",
+     "1 234",
+     "10 000"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l02": {
+   "fr": {
+    "title": "Comparer, ranger, encadrer",
+    "theory": "Pour comparer deux grands nombres, on regarde d’abord le nombre de chiffres, puis on compare chiffre par chiffre en partant de la gauche. On peut encadrer un nombre au millier, à la centaine ou à la dizaine.",
+    "sample": "5 382 < 5 410 car 3 centaines < 4 centaines.",
+    "worked": "Les milliers sont égaux (5). On compare les centaines : 3 < 4. Donc 5 382 < 5 410, sans regarder la suite.",
+    "exercises": [
+     "Compare 6 099 et 6 100.",
+     "Range : 3 450, 3 045, 3 504.",
+     "Encadre 7 368 au millier.",
+     "Encadre 7 368 à la centaine.",
+     "Écris un nombre entre 4 990 et 5 010."
+    ],
+    "test": [
+     "Complète : 2 780 … 2 708.",
+     "Complète : 999 … 1 001.",
+     "Encadre 4 520 au millier.",
+     "Arrondis 6 870 au millier.",
+     "Plus grand : 8 001 ou 7 999 ?"
+    ],
+    "steps": [
+     "Compte les chiffres.",
+     "Compare de gauche à droite.",
+     "Arrête-toi au premier chiffre différent."
+    ],
+    "answers": [
+     ">",
+     "<",
+     "4 000 < 4 520 < 5 000",
+     "7 000",
+     "8 001"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l03": {
+   "fr": {
+    "title": "Les fractions et l’égalité de fractions",
+    "theory": "Une fraction comme 3/4 se lit « trois quarts » : l’unité est partagée en 4 parts égales et on en prend 3. Deux fractions peuvent être égales : 5/10 = 1/2, car prendre 5 parts sur 10, c’est la moitié.",
+    "sample": "Les fractions 2/4 et 1/2 sont égales.",
+    "worked": "Sur une bande coupée en 4, deux parts couvrent la même longueur que la moitié d’une bande coupée en 2.",
+    "exercises": [
+     "Colorie 3/4 d’un rectangle.",
+     "Lis la fraction 2/5.",
+     "Montre que 5/10 = 1/2.",
+     "Écris une fraction égale à 1/2.",
+     "Combien de quarts dans 2 unités ?"
+    ],
+    "test": [
+     "Que signifie le 4 dans 3/4 ?",
+     "Lis 1/3.",
+     "Complète : 1/2 = …/4.",
+     "Complète : 5/10 = 1/…",
+     "Combien de tiers dans 1 unité ?"
+    ],
+    "steps": [
+     "Partage l’unité en parts égales.",
+     "Le dénominateur donne le nombre de parts.",
+     "Le numérateur donne les parts prises."
+    ],
+    "answers": [
+     "le nombre de parts égales",
+     "un tiers",
+     "2",
+     "2",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l04": {
+   "fr": {
+    "title": "Les fractions de l’unité de longueur",
+    "theory": "On peut utiliser les fractions pour mesurer : si une bande-unité est partagée en 4, chaque part vaut 1/4 d’unité. Une longueur peut dépasser l’unité : 5/4, c’est une unité et un quart.",
+    "sample": "Le segment mesure 5/4 de l’unité, soit 1 + 1/4.",
+    "worked": "On reporte l’unité une fois, puis il reste une part de 1/4. La longueur totale est 4/4 + 1/4 = 5/4.",
+    "exercises": [
+     "Trace un segment de 3/4 d’unité.",
+     "Trace un segment de 6/4 d’unité.",
+     "Écris 7/4 comme une unité plus une fraction.",
+     "Combien de demis dans 3 unités ?",
+     "Compare 3/4 et 5/4."
+    ],
+    "test": [
+     "5/4 est-il plus grand que 1 ?",
+     "Combien de quarts dans 1 unité ?",
+     "Écris 1 + 1/2 en demis.",
+     "Plus grand : 2/4 ou 3/4 ?",
+     "Combien vaut 4/4 ?"
+    ],
+    "steps": [
+     "Partage l’unité en parts égales.",
+     "Reporte les parts une à une.",
+     "Compare avec l’unité."
+    ],
+    "answers": [
+     "oui",
+     "4",
+     "3/2",
+     "3/4",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l05": {
+   "fr": {
+    "title": "Les nombres et la monnaie à virgule",
+    "theory": "Un euro vaut 100 centimes. On écrit les prix avec une virgule : 3,50 € signifie 3 euros et 50 centimes. Pour additionner des prix, on additionne les euros et les centimes, avec 100 centimes = 1 euro.",
+    "sample": "Un cahier coûte 2,40 € et un stylo 1,80 €. Total : 4,20 €.",
+    "worked": "Euros : 2 + 1 = 3. Centimes : 40 + 80 = 120, soit 1 € et 20 c. Total : 3 + 1 = 4 € et 20 c, soit 4,20 €.",
+    "exercises": [
+     "Écris 5 euros 30 centimes avec une virgule.",
+     "Convertis 2,75 € en centimes.",
+     "Additionne 1,50 € + 2,50 €.",
+     "Combien rendre sur 5 € pour 3,20 € ?",
+     "Range : 2,05 €, 2,50 €, 2,15 €."
+    ],
+    "test": [
+     "Combien de centimes dans 1 € ?",
+     "Écris 7 € 5 c avec une virgule.",
+     "Combien font 0,50 € + 0,50 € ?",
+     "Que signifie 4,90 € ?",
+     "Combien font 1,20 € + 2,30 € ?"
+    ],
+    "steps": [
+     "Sépare euros et centimes.",
+     "Additionne chaque partie.",
+     "Convertis 100 centimes en 1 euro."
+    ],
+    "answers": [
+     "100",
+     "7,05 €",
+     "1 €",
+     "4 euros et 90 centimes",
+     "3,50 €"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l06": {
+   "fr": {
+    "title": "Les nombres sur une droite graduée",
+    "theory": "Sur une droite graduée, les graduations sont régulières. Pour placer un nombre, on trouve d’abord la valeur d’un intervalle. Si entre 1 000 et 2 000 il y a 10 intervalles, chacun vaut 100.",
+    "sample": "Entre 3 000 et 4 000, 10 intervalles : chaque graduation vaut 100.",
+    "worked": "4 000 − 3 000 = 1 000 et 1 000 ÷ 10 = 100. Le nombre 3 400 est à la 4e graduation après 3 000.",
+    "exercises": [
+     "Place 2 500 sur une droite de 2 000 à 3 000.",
+     "Trouve la valeur d’un intervalle de 0 à 100 en 5 parts.",
+     "Quel nombre est à mi-chemin de 6 000 et 7 000 ?",
+     "Place 3/4 sur une droite de 0 à 1.",
+     "Lis un nombre sur une droite graduée."
+    ],
+    "test": [
+     "De 0 à 1 000 en 10 parts : valeur d’une part ?",
+     "Milieu de 4 000 et 5 000 ?",
+     "De 0 à 50 en 5 parts : valeur d’une part ?",
+     "Place 1/2 entre 0 et 1 : où ?",
+     "De 100 à 200 en 10 parts : valeur ?"
+    ],
+    "steps": [
+     "Calcule l’écart entre deux nombres repères.",
+     "Divise par le nombre d’intervalles.",
+     "Compte les graduations."
+    ],
+    "answers": [
+     "100",
+     "4 500",
+     "10",
+     "au milieu",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l07": {
+   "fr": {
+    "title": "Addition et soustraction posées",
+    "theory": "On pose les additions et soustractions de grands nombres en alignant les chiffres de même rang. On calcule de droite à gauche avec les retenues. On vérifie une soustraction par une addition.",
+    "sample": "On pose 3 457 + 1 286 = 4 743.",
+    "worked": "Unités 7 + 6 = 13 (retenue 1). Dizaines 1 + 5 + 8 = 14 (retenue 1). Centaines 1 + 4 + 2 = 7. Milliers 3 + 1 = 4. Résultat 4 743.",
+    "exercises": [
+     "Pose 2 368 + 1 459.",
+     "Pose 5 000 − 1 875.",
+     "Pose 4 206 − 2 318.",
+     "Pose 999 + 1 001.",
+     "Vérifie 5 000 − 1 875 par une addition."
+    ],
+    "test": [
+     "Calcule 1 250 + 750.",
+     "Calcule 3 000 − 1 500.",
+     "Calcule 2 345 + 1 111.",
+     "Calcule 4 800 − 300.",
+     "Calcule 6 789 − 1 000."
+    ],
+    "steps": [
+     "Aligne les chiffres de même rang.",
+     "Calcule de droite à gauche.",
+     "Ensuite : Gère les retenues.",
+     "Pour finir : Vérifie."
+    ],
+    "answers": [
+     "2 000",
+     "1 500",
+     "3 456",
+     "4 500",
+     "5 789"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l08": {
+   "fr": {
+    "title": "Les tables de multiplication",
+    "theory": "Les tables de multiplication jusqu’à 10 doivent être connues dans les deux sens : 7 × 8 = 56, et 56 = 7 × 8. On peut s’aider : 9 × 6 = 10 × 6 − 6 = 54 ; 4 × 7 est le double de 2 × 7.",
+    "sample": "Le résultat de 9 × 6 est 54 car 60 − 6 = 54.",
+    "worked": "9 fois 6, c’est 10 fois 6 moins une fois 6. Or 10 × 6 = 60, donc 60 − 6 = 54.",
+    "exercises": [
+     "Récite la table de 7.",
+     "Calcule 8 × 6.",
+     "Trouve deux nombres dont le produit est 36.",
+     "Calcule 9 × 8 avec l’astuce du 10.",
+     "Calcule 4 × 9 avec les doubles."
+    ],
+    "test": [
+     "Calcule 7 × 7.",
+     "Calcule 6 × 8.",
+     "Calcule 9 × 4.",
+     "Complète : … × 5 = 45.",
+     "Complète : 8 × … = 64."
+    ],
+    "steps": [
+     "D’abord : Repère la table.",
+     "Utilise une astuce si tu hésites.",
+     "Vérifie par une autre astuce."
+    ],
+    "answers": [
+     "49",
+     "48",
+     "36",
+     "9",
+     "8"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l09": {
+   "fr": {
+    "title": "Multiplier par 10 et par 100",
+    "theory": "Multiplier un nombre entier par 10, c’est le rendre dix fois plus grand : chaque chiffre glisse d’un rang vers la gauche, et on écrit 0 aux unités. Par 100, chaque chiffre glisse de deux rangs.",
+    "sample": "Le produit 34 × 10 = 340 et 34 × 100 = 3 400.",
+    "worked": "Dans 34, le 3 (dizaines) devient centaines et le 4 (unités) devient dizaines : 340. Avec 100, on glisse de deux rangs : 3 400.",
+    "exercises": [
+     "Calcule 56 × 10.",
+     "Calcule 56 × 100.",
+     "Calcule 70 × 10.",
+     "Calcule 8 × 100.",
+     "Combien de fois 10 dans 450 ?"
+    ],
+    "test": [
+     "Calcule 12 × 10.",
+     "Calcule 25 × 100.",
+     "Calcule 90 × 10.",
+     "Calcule 4 × 100.",
+     "Calcule 100 × 10."
+    ],
+    "steps": [
+     "Repère chaque chiffre.",
+     "Fais-le glisser d’un ou deux rangs.",
+     "Complète par des zéros."
+    ],
+    "answers": [
+     "120",
+     "2 500",
+     "900",
+     "400",
+     "1 000"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l10": {
+   "fr": {
+    "title": "La multiplication posée",
+    "theory": "Pour multiplier un nombre à deux ou trois chiffres par un nombre à un chiffre, on pose l’opération et on multiplie chaque chiffre de droite à gauche, en gérant les retenues.",
+    "sample": "On pose 124 × 3 = 372.",
+    "worked": "Unités : 4 × 3 = 12, j’écris 2, je retiens 1. Dizaines : 2 × 3 = 6, + 1 = 7. Centaines : 1 × 3 = 3. Résultat 372.",
+    "exercises": [
+     "Pose 213 × 3.",
+     "Pose 45 × 6.",
+     "Pose 308 × 4.",
+     "Pose 127 × 5.",
+     "Vérifie 45 × 6 par 45 + 45 + 45 + 45 + 45 + 45."
+    ],
+    "test": [
+     "Calcule 32 × 3.",
+     "Calcule 25 × 4.",
+     "Calcule 111 × 7.",
+     "Calcule 50 × 6.",
+     "Calcule 18 × 5."
+    ],
+    "steps": [
+     "D’abord : Pose l’opération.",
+     "Multiplie les unités, puis les dizaines.",
+     "Ajoute les retenues."
+    ],
+    "answers": [
+     "96",
+     "100",
+     "777",
+     "300",
+     "90"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l11": {
+   "fr": {
+    "title": "Le sens de la division",
+    "theory": "Diviser, c’est partager en parts égales ou chercher combien de fois un nombre est contenu dans un autre. On utilise les tables : 35 ÷ 5 = 7 car 5 × 7 = 35. Il peut rester un reste.",
+    "sample": "Le partage 42 ÷ 6 = 7 car 6 × 7 = 42.",
+    "worked": "On cherche dans la table de 6 le résultat 42 : c’est 6 × 7. Donc 42 partagé en 6 donne 7.",
+    "exercises": [
+     "Calcule 24 ÷ 4.",
+     "Calcule 63 ÷ 9.",
+     "Combien de fois 8 dans 50 ? Quel reste ?",
+     "Partage 45 billes entre 5 enfants.",
+     "Écris une division qui donne 6."
+    ],
+    "test": [
+     "Calcule 30 ÷ 5.",
+     "Calcule 56 ÷ 8.",
+     "Calcule 81 ÷ 9.",
+     "29 ÷ 4 : quotient ?",
+     "29 ÷ 4 : reste ?"
+    ],
+    "steps": [
+     "Cherche dans la table du diviseur.",
+     "Trouve le plus grand produit qui ne dépasse pas.",
+     "Pour finir : Calcule le reste."
+    ],
+    "answers": [
+     "6",
+     "7",
+     "9",
+     "7",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l12": {
+   "fr": {
+    "title": "Calcul mental et ordres de grandeur",
+    "theory": "Avant un calcul posé, on estime un ordre de grandeur pour vérifier le résultat. On arrondit les nombres : 398 + 205 est proche de 400 + 200 = 600. Le résultat exact doit être proche.",
+    "sample": "Pour 398 + 205, on estime 400 + 200 = 600 ; le résultat exact est 603.",
+    "worked": "L’estimation 600 est proche de 603, donc le calcul est vraisemblable. Si on trouvait 6 030, on saurait qu’il y a une erreur.",
+    "exercises": [
+     "Estime 512 + 289.",
+     "Estime 1 980 − 1 010.",
+     "Estime 49 × 4.",
+     "Calcule mentalement 250 + 250.",
+     "Calcule mentalement 1 000 − 350."
+    ],
+    "test": [
+     "Ordre de grandeur de 301 + 499 ?",
+     "Ordre de grandeur de 2 010 − 990 ?",
+     "Calcule 500 + 500.",
+     "Calcule 99 + 99.",
+     "Calcule 200 × 3."
+    ],
+    "steps": [
+     "Arrondis les nombres.",
+     "Calcule l’estimation.",
+     "Compare avec le résultat exact."
+    ],
+    "answers": [
+     "800",
+     "1 000",
+     "1 000",
+     "198",
+     "600"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l13": {
+   "fr": {
+    "title": "Fois plus, fois moins",
+    "theory": "Une quantité « 3 fois plus » qu’une autre s’obtient en multipliant par 3. Une quantité « 3 fois moins » s’obtient en divisant par 3. Il ne faut pas confondre avec « 3 de plus » (addition).",
+    "sample": "Lou a 6 billes. Tom en a 3 fois plus : 18 billes.",
+    "worked": "3 fois plus que 6, c’est 6 × 3 = 18. « 3 de plus » aurait donné 6 + 3 = 9, ce qui est différent.",
+    "exercises": [
+     "Max a 4 €, Lina 5 fois plus. Combien a Lina ?",
+     "Un arbre de 12 m, un buisson 4 fois moins haut. Hauteur du buisson ?",
+     "Compare « 2 fois plus » et « 2 de plus » pour 10.",
+     "Une classe a 25 élèves, l’école 8 fois plus. Combien ?",
+     "Invente un problème « fois moins »."
+    ],
+    "test": [
+     "3 fois plus que 7 ?",
+     "4 fois moins que 20 ?",
+     "2 de plus que 9 ?",
+     "2 fois plus que 9 ?",
+     "10 fois moins que 50 ?"
+    ],
+    "steps": [
+     "Repère l’expression.",
+     "« Fois plus » : multiplie.",
+     "« Fois moins » : divise."
+    ],
+    "answers": [
+     "21",
+     "5",
+     "11",
+     "18",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l14": {
+   "fr": {
+    "title": "Problèmes additifs et soustractifs",
+    "theory": "Avec de grands nombres, on modélise toujours le problème par un schéma (tout et parties, ou comparaison). On choisit ensuite l’opération, on calcule et on vérifie avec un ordre de grandeur.",
+    "sample": "Une ville a 4 750 habitants. 1 380 sont des enfants. Combien d’adultes ?",
+    "worked": "Le tout est 4 750, une partie est 1 380. L’autre partie : 4 750 − 1 380 = 3 370 adultes. Estimation : 4 800 − 1 400 = 3 400, cohérent.",
+    "exercises": [
+     "Un stade de 8 000 places, 6 350 occupées. Combien de libres ?",
+     "Une voiture parcourt 1 250 km puis 875 km. Total ?",
+     "Un livre de 360 pages ; il reste 145 pages. Combien lues ?",
+     "Écris le schéma d’un problème de comparaison.",
+     "Invente un problème avec des milliers."
+    ],
+    "test": [
+     "Tout 5 000, partie 2 000 : autre partie ?",
+     "Parties 1 500 et 2 500 : tout ?",
+     "Écart entre 3 200 et 3 000 ?",
+     "Que vérifie l’ordre de grandeur ?",
+     "Tout 1 000, partie 999 : autre partie ?"
+    ],
+    "steps": [
+     "D’abord : Dessine le schéma.",
+     "Choisis l’opération.",
+     "Ensuite : Calcule attentivement tout ton travail.",
+     "Vérifie avec un ordre de grandeur."
+    ],
+    "answers": [
+     "3 000",
+     "4 000",
+     "200",
+     "la vraisemblance du résultat",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l15": {
+   "fr": {
+    "title": "Problèmes multiplicatifs",
+    "theory": "Les problèmes multiplicatifs concernent des quantités répétées, des rangées (disposition rectangulaire) ou des prix unitaires. Le programme demande de résoudre régulièrement des problèmes courts, souvent à l’oral.",
+    "sample": "Une salle a 12 rangées de 8 chaises. Combien de chaises ?",
+    "worked": "Il y a 12 fois 8 chaises : 12 × 8 = 96. La salle a 96 chaises.",
+    "exercises": [
+     "Un carnet coûte 3 €. Prix de 15 carnets ?",
+     "Un car transporte 48 élèves. Combien pour 4 cars ?",
+     "Un jardin a 9 rangées de 7 salades. Combien ?",
+     "72 œufs en boîtes de 6 : combien de boîtes ?",
+     "Invente un problème de rangées."
+    ],
+    "test": [
+     "5 rangées de 6 : combien ?",
+     "Prix de 4 objets à 9 € ?",
+     "Combien de boîtes de 10 pour 80 objets ?",
+     "Combien de semaines dans 21 jours ?",
+     "3 paquets de 12 : combien ?"
+    ],
+    "steps": [
+     "Repère la quantité par groupe.",
+     "Repère le nombre de groupes.",
+     "Multiplie ou divise.",
+     "Rédige la phrase réponse."
+    ],
+    "answers": [
+     "30",
+     "36 €",
+     "8",
+     "3",
+     "36"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l16": {
+   "fr": {
+    "title": "Problèmes à étapes",
+    "theory": "Les problèmes à étapes combinent plusieurs opérations. On organise la résolution : questions intermédiaires, calculs, réponse. On peut écrire un seul calcul avec des parenthèses : (3 × 4) + 5.",
+    "sample": "Achat : 3 livres à 7 € et un sac à 12 €. Combien au total ?",
+    "worked": "Étape 1 : 3 × 7 = 21 €. Étape 2 : 21 + 12 = 33 €. Calcul en ligne : (3 × 7) + 12 = 33 €.",
+    "exercises": [
+     "4 paquets de 6 biscuits, on en mange 5. Combien restent ?",
+     "Un billet coûte 8 € ; 5 billets et 2 glaces à 3 €. Total ?",
+     "Écris en un seul calcul avec parenthèses.",
+     "Une classe de 28 élèves forme des équipes de 4, chaque équipe a 2 ballons. Combien de ballons ?",
+     "Invente un problème à trois étapes."
+    ],
+    "test": [
+     "Calcule (2 × 5) + 3.",
+     "Calcule (10 − 4) × 2.",
+     "Calcule (6 × 3) − 8.",
+     "Combien d’étapes dans l’exemple ?",
+     "Calcule 20 − (3 × 5)."
+    ],
+    "steps": [
+     "Écris les questions intermédiaires.",
+     "Calcule chaque étape.",
+     "Écris le calcul en ligne.",
+     "Pour finir : Rédige la réponse."
+    ],
+    "answers": [
+     "13",
+     "12",
+     "10",
+     "2",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l17": {
+   "fr": {
+    "title": "Problèmes de durée",
+    "theory": "Pour calculer une durée, on avance de l’heure de début jusqu’à l’heure pleine, puis jusqu’à l’heure de fin. On se rappelle que 1 h = 60 min et 1 min = 60 s.",
+    "sample": "Un trajet part à 9 h 40 et arrive à 11 h 15. Il dure 1 h 35 min.",
+    "worked": "De 9 h 40 à 10 h : 20 min. De 10 h à 11 h : 1 h. De 11 h à 11 h 15 : 15 min. Total : 1 h 35 min.",
+    "exercises": [
+     "Durée de 14 h 20 à 15 h 05 ?",
+     "Un film de 1 h 45 commence à 20 h 30. Heure de fin ?",
+     "Convertis 2 h en minutes.",
+     "Convertis 90 min en heures et minutes.",
+     "Organise ton emploi du temps du mercredi."
+    ],
+    "test": [
+     "Combien de min dans 1 h ?",
+     "Durée de 8 h 50 à 9 h 10 ?",
+     "Convertis 3 min en secondes.",
+     "Fin d’une activité de 45 min commencée à 10 h ?",
+     "Combien de min dans 1 h 30 ?"
+    ],
+    "steps": [
+     "Avance jusqu’à l’heure pleine.",
+     "Compte les heures entières.",
+     "Ajoute les minutes restantes."
+    ],
+    "answers": [
+     "60",
+     "20 min",
+     "180 s",
+     "10 h 45",
+     "90"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l18": {
+   "fr": {
+    "title": "Lire et utiliser des données",
+    "theory": "Les données sont présentées en tableaux, diagrammes en barres ou pictogrammes. On sait y lire une information, comparer, calculer un total. On peut aussi organiser soi-même des données.",
+    "sample": "Tableau des visiteurs : lundi 120, mardi 95, mercredi 210.",
+    "worked": "Le jour le plus visité est mercredi (210). Total : 120 + 95 + 210 = 425 visiteurs. Écart entre mercredi et mardi : 115.",
+    "exercises": [
+     "Construis un diagramme en barres avec ces données.",
+     "Quel jour a eu le moins de visiteurs ?",
+     "Calcule le total des visiteurs.",
+     "Calcule l’écart entre lundi et mardi.",
+     "Fais une enquête dans ta classe et présente-la."
+    ],
+    "test": [
+     "Jour le plus visité ?",
+     "Combien le lundi ?",
+     "Total sur les trois jours ?",
+     "Écart entre mercredi et lundi ?",
+     "Combien de jours dans le tableau ?"
+    ],
+    "steps": [
+     "Lis le titre et les colonnes.",
+     "Repère la donnée cherchée.",
+     "Pour finir : Compare ou calcule."
+    ],
+    "answers": [
+     "mercredi",
+     "120",
+     "425",
+     "90",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l19": {
+   "fr": {
+    "title": "Les longueurs : mm, cm, dm, m, km",
+    "theory": "Les unités de longueur sont le millimètre (mm), le centimètre (cm), le décimètre (dm), le mètre (m) et le kilomètre (km). 1 cm = 10 mm ; 1 dm = 10 cm ; 1 m = 100 cm ; 1 km = 1 000 m.",
+    "sample": "Une longueur de 2 m 35 cm vaut 235 cm.",
+    "worked": "2 m = 200 cm, auxquels on ajoute 35 cm : 235 cm. On utilise un tableau de conversion si besoin.",
+    "exercises": [
+     "Convertis 4 cm en mm.",
+     "Convertis 3 dm en cm.",
+     "Convertis 1 m 50 cm en cm.",
+     "Convertis 2 km en m.",
+     "Mesure un segment au millimètre près."
+    ],
+    "test": [
+     "Combien de mm dans 1 cm ?",
+     "Combien de cm dans 1 dm ?",
+     "Convertis 5 m en cm.",
+     "Convertis 3 000 m en km.",
+     "Unité pour l’épaisseur d’un livre ?"
+    ],
+    "steps": [
+     "Rappelle l’égalité entre les unités.",
+     "Convertis chaque partie.",
+     "Pour finir : Additionne."
+    ],
+    "answers": [
+     "10",
+     "10",
+     "500 cm",
+     "3 km",
+     "le millimètre"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l20": {
+   "fr": {
+    "title": "Les masses : g, kg, t",
+    "theory": "Les unités de masse sont le gramme (g), le kilogramme (kg) et la tonne (t). 1 kg = 1 000 g et 1 t = 1 000 kg. On choisit l’unité selon l’objet : une lettre en g, un enfant en kg, un camion en t.",
+    "sample": "Un sac de 2 kg 300 g pèse 2 300 g.",
+    "worked": "2 kg = 2 000 g, plus 300 g : 2 300 g. Une balance permet de vérifier.",
+    "exercises": [
+     "Convertis 3 kg en g.",
+     "Convertis 4 t en kg.",
+     "Convertis 1 kg 250 g en g.",
+     "Quelle unité pour un éléphant ?",
+     "Range : 1 kg, 900 g, 1 200 g."
+    ],
+    "test": [
+     "Combien de g dans 1 kg ?",
+     "Combien de kg dans 1 t ?",
+     "Convertis 5 000 g en kg.",
+     "Unité pour un paquet de beurre ?",
+     "Plus lourd : 1 t ou 999 kg ?"
+    ],
+    "steps": [
+     "D’abord : Repère les unités.",
+     "Convertis en une même unité.",
+     "Pour finir : Compare ou calcule."
+    ],
+    "answers": [
+     "1 000",
+     "1 000",
+     "5 kg",
+     "le gramme",
+     "1 t"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l21": {
+   "fr": {
+    "title": "Les solides",
+    "theory": "Un solide a des faces, des arêtes et des sommets. Le cube a 6 faces carrées, 12 arêtes et 8 sommets. Le pavé droit a 6 faces rectangulaires. On reconnaît aussi la pyramide, le cylindre et la boule.",
+    "sample": "Un dé à jouer est un cube : 6 faces, 12 arêtes, 8 sommets.",
+    "worked": "On compte les faces (les surfaces planes), les arêtes (les segments entre deux faces) et les sommets (les coins).",
+    "exercises": [
+     "Compte les faces d’une boîte à chaussures.",
+     "Nomme un objet en forme de cylindre.",
+     "Combien de sommets a une pyramide à base carrée ?",
+     "Fabrique le patron d’un cube.",
+     "Classe des solides : faces planes ou courbes."
+    ],
+    "test": [
+     "Combien de faces a un cube ?",
+     "Combien d’arêtes a un cube ?",
+     "Combien de sommets a un cube ?",
+     "Quelle forme ont les faces d’un pavé droit ?",
+     "La boule a-t-elle des arêtes ?"
+    ],
+    "steps": [
+     "D’abord : Compte les faces.",
+     "Ensuite : Compte les arêtes.",
+     "Pour finir : Compte les sommets."
+    ],
+    "answers": [
+     "6",
+     "12",
+     "8",
+     "des rectangles",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l22": {
+   "fr": {
+    "title": "Carré, rectangle, losange",
+    "theory": "Le carré a 4 côtés égaux et 4 angles droits. Le rectangle a 4 angles droits et des côtés opposés égaux. Le losange a 4 côtés égaux mais pas forcément d’angle droit. Le carré est à la fois un rectangle et un losange.",
+    "sample": "Un losange peut ressembler à un carré « penché » sans angle droit.",
+    "worked": "On mesure : les 4 côtés sont égaux. On vérifie avec l’équerre : les angles ne sont pas droits. C’est un losange, pas un carré.",
+    "exercises": [
+     "Trace un losange de 4 cm de côté.",
+     "Trace un rectangle de 7 cm sur 4 cm.",
+     "Vérifie si une figure est un carré.",
+     "Explique pourquoi un carré est un losange.",
+     "Trouve un losange dans un dessin."
+    ],
+    "test": [
+     "Le losange a-t-il 4 côtés égaux ?",
+     "Le losange a-t-il toujours des angles droits ?",
+     "Le carré est-il un rectangle ?",
+     "Combien d’angles droits a un rectangle ?",
+     "Quel outil vérifie les longueurs ?"
+    ],
+    "steps": [
+     "D’abord : Mesure les côtés.",
+     "Ensuite : Vérifie les angles.",
+     "Pour finir : Nomme la figure."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "oui",
+     "4",
+     "la règle"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l23": {
+   "fr": {
+    "title": "Tracer avec la règle, l’équerre et le compas",
+    "theory": "La règle trace des segments et mesure des longueurs. L’équerre trace et vérifie des angles droits. Le compas trace des cercles : la pointe est au centre, l’écartement est le rayon.",
+    "sample": "Pour un cercle de rayon 3 cm, on écarte le compas de 3 cm.",
+    "worked": "On place la pointe du compas sur le 0 de la règle et la mine sur 3. On pique au centre et on tourne.",
+    "exercises": [
+     "Trace un cercle de rayon 4 cm.",
+     "Trace un angle droit avec l’équerre.",
+     "Trace un segment de 7,5 cm.",
+     "Reproduis une rosace avec le compas.",
+     "Trace un carré avec règle et équerre."
+    ],
+    "test": [
+     "Quel outil trace un cercle ?",
+     "Que représente l’écartement du compas ?",
+     "Où place-t-on la pointe ?",
+     "Quel outil trace un angle droit ?",
+     "Diamètre d’un cercle de rayon 4 cm ?"
+    ],
+    "steps": [
+     "Choisis l’outil adapté.",
+     "Règle l’écartement ou place l’outil.",
+     "Pour finir : Trace avec soin."
+    ],
+    "answers": [
+     "le compas",
+     "le rayon",
+     "au centre",
+     "l’équerre",
+     "8 cm"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-ce2-l24": {
+   "fr": {
+    "title": "Se repérer sur un plan et un quadrillage",
+    "theory": "Sur un quadrillage, on repère une case par une lettre (colonne) et un nombre (ligne), par exemple C4. Sur un plan, on suit un itinéraire avec des directions et on code un déplacement par des flèches.",
+    "sample": "Le trésor est dans la case D2 du quadrillage.",
+    "worked": "On cherche la colonne D, puis la ligne 2 : la case à leur croisement est D2.",
+    "exercises": [
+     "Place un point en B3.",
+     "Code un trajet de A1 à C3 avec des flèches.",
+     "Dessine le plan de ta chambre.",
+     "Décris le chemin de la classe à la cour.",
+     "Trouve la case du trésor."
+    ],
+    "test": [
+     "Que désigne la lettre dans C4 ?",
+     "Que désigne le nombre ?",
+     "Case à droite de B2 ?",
+     "Case au-dessus de D1 (lignes croissantes vers le haut) ?",
+     "Combien de cases de A1 à A4 ?"
+    ],
+    "steps": [
+     "D’abord : Repère la colonne.",
+     "Ensuite : Repère la ligne.",
+     "Trouve le croisement."
+    ],
+    "answers": [
+     "la colonne",
+     "la ligne",
+     "C2",
+     "D2",
+     "3"
+    ]
+   }
+  }
+ }
+}

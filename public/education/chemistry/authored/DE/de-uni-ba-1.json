@@ -1,0 +1,946 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "818658dd5d765a6c9796f70299bda305d885c3a60949bd34aaf32b88ca619008",
+ "source": "https://www.fb14.uni-frankfurt.de/76851730/Studienaufbau",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Chemie (PO 2019, Studienaufbau): 1. Studienjahr – Allgemeine und Anorganische Chemie, Analytische Chemie mit Praktikum, Präparative Anorganische Chemie, Einführung in die Organische Chemie, Mathematik und Physik für Studierende der Chemie, Computerchemie, Gute wissenschaftliche Praxis; eigene Materialien, kein Text aus einem Lehrbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Chemie · Bachelor Chemie, 1. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Übung, Praktikum oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Allgemeine Chemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l01",
+    "eu-year-de-advanced-uni-ba-1-l02",
+    "eu-year-de-advanced-uni-ba-1-l03",
+    "eu-year-de-advanced-uni-ba-1-l04",
+    "eu-year-de-advanced-uni-ba-1-l05",
+    "eu-year-de-advanced-uni-ba-1-l06",
+    "eu-year-de-advanced-uni-ba-1-l07"
+   ]
+  },
+  {
+   "title": "Analytische Chemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l08",
+    "eu-year-de-advanced-uni-ba-1-l09",
+    "eu-year-de-advanced-uni-ba-1-l10",
+    "eu-year-de-advanced-uni-ba-1-l11",
+    "eu-year-de-advanced-uni-ba-1-l12",
+    "eu-year-de-advanced-uni-ba-1-l13"
+   ]
+  },
+  {
+   "title": "Anorganische Stoffchemie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l14",
+    "eu-year-de-advanced-uni-ba-1-l15",
+    "eu-year-de-advanced-uni-ba-1-l16",
+    "eu-year-de-advanced-uni-ba-1-l17",
+    "eu-year-de-advanced-uni-ba-1-l18",
+    "eu-year-de-advanced-uni-ba-1-l19"
+   ]
+  },
+  {
+   "title": "Organische Chemie und Methoden",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-1-l20",
+    "eu-year-de-advanced-uni-ba-1-l21",
+    "eu-year-de-advanced-uni-ba-1-l22",
+    "eu-year-de-advanced-uni-ba-1-l23",
+    "eu-year-de-advanced-uni-ba-1-l24",
+    "eu-year-de-advanced-uni-ba-1-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Atombau: Quantenzahlen und Orbitale",
+    "theory": "Im quantenmechanischen Atommodell beschreibt die Wellenfunktion ψ den Zustand eines Elektrons; |ψ|² ist die Aufenthaltswahrscheinlichkeitsdichte. Orbitale werden durch die Hauptquantenzahl n, die Nebenquantenzahl l (s, p, d, f), die Magnetquantenzahl m und die Spinquantenzahl s gekennzeichnet. Nach dem Pauli-Prinzip unterscheiden sich zwei Elektronen in mindestens einer Quantenzahl; die Hund-Regel besetzt entartete Orbitale zuerst einfach.",
+    "sample": "Gesucht ist die Elektronenkonfiguration von Eisen (Z = 26).",
+    "worked": "Nach dem Aufbauprinzip: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶, kurz [Ar] 4s² 3d⁶. Vier der fünf 3d-Orbitale sind einfach besetzt.",
+    "exercises": [
+     "Gib die Konfiguration von Chrom an und erkläre die Ausnahme.",
+     "Wie viele Orbitale gibt es für n = 3?",
+     "Skizziere die Form von s-, p- und d-Orbitalen.",
+     "Bestimme die Zahl ungepaarter Elektronen in N, O und Fe³⁺.",
+     "Was sagt die Heisenbergsche Unschärferelation über Elektronenbahnen aus?"
+    ],
+    "test": [
+     "Was beschreibt |ψ|²?",
+     "Welche Werte kann l für n = 2 annehmen?",
+     "Was besagt das Pauli-Prinzip?",
+     "Was besagt die Hund-Regel?",
+     "Wie lautet die Kurzkonfiguration von Eisen?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl.",
+     "Fülle die Orbitale nach dem Aufbauprinzip.",
+     "Beachte Pauli-Prinzip und Hund-Regel.",
+     "Prüfe Ausnahmen bei halb- und vollbesetzten Schalen."
+    ],
+    "answers": [
+     "die Aufenthaltswahrscheinlichkeitsdichte",
+     "0 und 1",
+     "zwei Elektronen unterscheiden sich in mindestens einer Quantenzahl",
+     "entartete Orbitale werden zuerst einfach besetzt",
+     "[Ar] 4s² 3d⁶"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Periodizität der Eigenschaften",
+    "theory": "Viele Eigenschaften ändern sich periodisch mit der Ordnungszahl. Die effektive Kernladung nimmt innerhalb einer Periode zu, deshalb sinken die Atomradien und steigen Ionisierungsenergie und Elektronegativität. In einer Gruppe nehmen die Radien nach unten zu, die Ionisierungsenergie ab. Die Elektronenaffinität ist bei Halogenen besonders groß. Diese Trends erklären metallischen und nichtmetallischen Charakter.",
+    "sample": "Die erste Ionisierungsenergie von Stickstoff ist größer als die von Sauerstoff.",
+    "worked": "Stickstoff hat eine halbbesetzte, besonders stabile 2p-Schale. Beim Sauerstoff wird ein gepaartes Elektron entfernt, die Abstoßung erleichtert das.",
+    "exercises": [
+     "Erkläre den Verlauf der Atomradien in der 3. Periode.",
+     "Warum ist die zweite Ionisierungsenergie von Natrium sehr groß?",
+     "Ordne F, Cl, Br nach der Elektronegativität.",
+     "Erkläre die Slater-Regeln an einem Beispiel.",
+     "Warum sind Kationen kleiner als ihre Atome?"
+    ],
+    "test": [
+     "Wie ändert sich der Atomradius innerhalb einer Periode?",
+     "Was ist die effektive Kernladung?",
+     "Wie ändert sich die Ionisierungsenergie in einer Gruppe?",
+     "Warum ist die Ionisierungsenergie von N größer als die von O?",
+     "Welche Elemente haben große Elektronenaffinitäten?"
+    ],
+    "steps": [
+     "Bestimme Periode und Gruppe.",
+     "Schätze die effektive Kernladung ab.",
+     "Wende die Trends an.",
+     "Erkläre Ausnahmen mit der Konfiguration."
+    ],
+    "answers": [
+     "er nimmt ab",
+     "die vom Elektron wahrgenommene Kernladung",
+     "sie nimmt nach unten ab",
+     "die halbbesetzte p-Schale ist stabil",
+     "die Halogene"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Chemische Bindung: VSEPR und Hybridisierung",
+    "theory": "Das VSEPR-Modell sagt Molekülgeometrien aus der Zahl der Elektronenpaare am Zentralatom voraus: zwei linear, drei trigonal-planar, vier tetraedrisch, fünf trigonal-bipyramidal, sechs oktaedrisch. Freie Elektronenpaare beanspruchen mehr Raum. Das Hybridisierungsmodell beschreibt die Bindungen mit sp-, sp²- und sp³-Hybridorbitalen; σ-Bindungen liegen auf der Kernverbindungsachse, π-Bindungen darüber und darunter.",
+    "sample": "Schwefelhexafluorid SF₆ hat sechs bindende Elektronenpaare am Schwefel.",
+    "worked": "Nach VSEPR ist das Molekül oktaedrisch mit 90°-Winkeln. Schwefel überschreitet hier formal das Elektronenoktett.",
+    "exercises": [
+     "Bestimme die Geometrie von PCl₅, XeF₄ und ClF₃.",
+     "Beschreibe die Bindungen in Ethen mit sp²-Hybriden.",
+     "Warum ist BF₃ trigonal-planar, NH₃ aber pyramidal?",
+     "Erkläre die Bindung im Ethin.",
+     "Was ist eine σ- und was eine π-Bindung?"
+    ],
+    "test": [
+     "Welche Geometrie haben vier Elektronenpaare?",
+     "Welche Geometrie hat SF₆?",
+     "Welche Hybridisierung hat C in Methan?",
+     "Wo liegt die Elektronendichte einer π-Bindung?",
+     "Warum brauchen freie Elektronenpaare mehr Raum?"
+    ],
+    "steps": [
+     "Zeichne die Lewis-Formel.",
+     "Zähle die Elektronenpaare am Zentralatom.",
+     "Bestimme die Geometrie nach VSEPR.",
+     "Ordne die Hybridisierung zu."
+    ],
+    "answers": [
+     "tetraedrisch",
+     "oktaedrisch",
+     "sp³",
+     "ober- und unterhalb der Kernachse",
+     "sie werden nur von einem Kern angezogen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Molekülorbitaltheorie zweiatomiger Moleküle",
+    "theory": "In der MO-Theorie kombinieren Atomorbitale zu bindenden und antibindenden Molekülorbitalen. Die Bindungsordnung ist die halbe Differenz aus bindenden und antibindenden Elektronen. Für O₂ ergibt das MO-Schema zwei ungepaarte Elektronen in entarteten π*-Orbitalen: Sauerstoff ist paramagnetisch, was die Lewis-Formel nicht erklärt. He₂ hat die Bindungsordnung null und existiert nicht.",
+    "sample": "Flüssiger Sauerstoff wird zwischen die Pole eines starken Magneten gegossen.",
+    "worked": "Er bleibt hängen, weil er paramagnetisch ist. Das bestätigt die zwei ungepaarten Elektronen aus dem MO-Schema.",
+    "exercises": [
+     "Zeichne das MO-Schema von N₂ und bestimme die Bindungsordnung.",
+     "Vergleiche die Bindungsordnungen von O₂, O₂⁺ und O₂⁻.",
+     "Warum existiert He₂ nicht?",
+     "Erkläre den Paramagnetismus von O₂.",
+     "Was unterscheidet bindende und antibindende Orbitale?"
+    ],
+    "test": [
+     "Wie berechnet man die Bindungsordnung?",
+     "Warum ist Sauerstoff paramagnetisch?",
+     "Welche Bindungsordnung hat He₂?",
+     "Welche Bindungsordnung hat N₂?",
+     "Was zeigt der Versuch mit flüssigem Sauerstoff?"
+    ],
+    "steps": [
+     "Kombiniere die Atomorbitale.",
+     "Ordne die Molekülorbitale energetisch.",
+     "Fülle die Elektronen ein.",
+     "Berechne Bindungsordnung und Magnetismus."
+    ],
+    "answers": [
+     "halbe Differenz bindender und antibindender Elektronen",
+     "zwei ungepaarte Elektronen in π*-Orbitalen",
+     "null",
+     "drei",
+     "O₂ ist paramagnetisch"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Stöchiometrie und Konzentrationsangaben",
+    "theory": "Stöchiometrische Rechnungen beruhen auf der Stoffmenge. Konzentrationen gibt man als Stoffmengenkonzentration c = n : V (mol/L), Massenkonzentration β = m : V, Massenanteil w = m(i) : m(gesamt) oder Molalität b = n : m(Lösungsmittel) an. Beim Verdünnen gilt c₁ · V₁ = c₂ · V₂. Bei unvollständigen Umsätzen bestimmt das limitierende Reagenz die Ausbeute.",
+    "sample": "Konzentrierte Salzsäure hat w = 37 % und ρ = 1,19 g/mL.",
+    "worked": "Ein Liter enthält 1190 g · 0,37 = 440 g HCl, also 440 : 36,46 ≈ 12,1 mol. Die Konzentration ist etwa 12 mol/L.",
+    "exercises": [
+     "Wie viel mL konzentrierte Salzsäure braucht man für 500 mL einer 0,1-mol/L-Lösung?",
+     "Bestimme das limitierende Reagenz bei 10 g Al und 10 g Cl₂.",
+     "Rechne 5 % (w) Natronlauge in mol/L um (ρ = 1,05 g/mL).",
+     "Was ist der Unterschied zwischen Molarität und Molalität?",
+     "Berechne die Ausbeute einer Synthese in Prozent."
+    ],
+    "test": [
+     "Wie ist die Stoffmengenkonzentration definiert?",
+     "Was gilt beim Verdünnen?",
+     "Was ist ein limitierendes Reagenz?",
+     "Welche Konzentration hat konzentrierte Salzsäure etwa?",
+     "Wie ist die Molalität definiert?"
+    ],
+    "steps": [
+     "Stelle die Reaktionsgleichung auf.",
+     "Rechne alle Angaben in Stoffmengen um.",
+     "Bestimme das limitierende Reagenz.",
+     "Berechne das gesuchte Ergebnis."
+    ],
+    "answers": [
+     "c = n : V",
+     "c₁ · V₁ = c₂ · V₂",
+     "das Reagenz, das zuerst verbraucht ist",
+     "etwa 12 mol/L",
+     "Stoffmenge pro Masse Lösungsmittel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Gase und das ideale Gasgesetz",
+    "theory": "Für ideale Gase gilt p · V = n · R · T mit R = 8,314 J/(mol·K). Bei Normbedingungen (273,15 K, 101,325 kPa) nimmt ein Mol etwa 22,4 L ein. Nach Dalton ist der Gesamtdruck eines Gemischs die Summe der Partialdrücke. Reale Gase weichen bei hohem Druck und tiefer Temperatur ab; die Van-der-Waals-Gleichung berücksichtigt Eigenvolumen und Anziehung der Teilchen.",
+    "sample": "Ein 10-L-Gefäß enthält 0,5 mol Stickstoff bei 300 K.",
+    "worked": "p = n · R · T : V = 0,5 · 8,314 · 300 : 0,010 Pa ≈ 125 kPa. Das Volumen muss dafür in Kubikmetern eingesetzt werden.",
+    "exercises": [
+     "Berechne das Volumen von 2 g Wasserstoff bei 25 °C und 1 bar.",
+     "Bestimme die molare Masse eines Gases aus Dichtemessungen.",
+     "Berechne Partialdrücke in Luft.",
+     "Erkläre die Korrekturen der Van-der-Waals-Gleichung.",
+     "Warum weicht CO₂ stärker vom idealen Verhalten ab als Helium?"
+    ],
+    "test": [
+     "Wie lautet das ideale Gasgesetz?",
+     "Welchen Wert hat R?",
+     "Welches Volumen hat ein Mol bei Normbedingungen?",
+     "Welcher Druck ergibt sich im Beispiel?",
+     "Was besagt das Dalton-Gesetz?"
+    ],
+    "steps": [
+     "Rechne alle Größen in SI-Einheiten um.",
+     "Stelle das Gasgesetz nach der gesuchten Größe um.",
+     "Setze alle Werte mit Einheiten ein.",
+     "Prüfe die Plausibilität."
+    ],
+    "answers": [
+     "p · V = n · R · T",
+     "8,314 J/(mol·K)",
+     "etwa 22,4 L",
+     "etwa 125 kPa",
+     "Gesamtdruck gleich Summe der Partialdrücke"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Chemisches Gleichgewicht quantitativ",
+    "theory": "Die Gleichgewichtskonstante wird mit Aktivitäten formuliert; in verdünnten Lösungen nähert man sie durch Konzentrationen, bei Gasen durch Partialdrücke (Kp). Es gilt Kp = Kc · (RT)^Δn. Der Reaktionsquotient Q zeigt, in welche Richtung eine Reaktion abläuft: Q < K vorwärts, Q > K rückwärts. ΔG° = −RT ln K verbindet Thermodynamik und Gleichgewichtslage.",
+    "sample": "Für eine Reaktion bei 298 K ist ΔG° = −11,4 kJ/mol.",
+    "worked": "ln K = 11400 : (8,314 · 298) ≈ 4,6, also K ≈ 100. Das Gleichgewicht liegt deutlich auf der Produktseite.",
+    "exercises": [
+     "Berechne Kp aus Kc für die Ammoniaksynthese bei 700 K.",
+     "Bestimme die Richtung einer Reaktion über Q.",
+     "Berechne Gleichgewichtskonzentrationen mit einer ICE-Tabelle.",
+     "Wie hängt K mit der Temperatur zusammen (van’t Hoff)?",
+     "Berechne ΔG° aus K = 10⁻⁵."
+    ],
+    "test": [
+     "Wie hängen Kp und Kc zusammen?",
+     "Was bedeutet Q < K?",
+     "Wie hängen ΔG° und K zusammen?",
+     "Welchen Wert hat K im Beispiel etwa?",
+     "Womit nähert man Aktivitäten in verdünnten Lösungen?"
+    ],
+    "steps": [
+     "Stelle den Ausdruck für K auf.",
+     "Lege eine ICE-Tabelle an.",
+     "Löse nach den Gleichgewichtskonzentrationen.",
+     "Zum Schluss: Prüfe mit Q und K."
+    ],
+    "answers": [
+     "Kp = Kc · (RT)^Δn",
+     "die Reaktion läuft vorwärts",
+     "ΔG° = −RT ln K",
+     "etwa 100",
+     "durch Konzentrationen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Mehrprotonige Säuren und Säure-Base-Rechnungen",
+    "theory": "Mehrprotonige Säuren wie Phosphorsäure geben ihre Protonen stufenweise ab, jede Stufe hat ein eigenes Ks (pKs1 = 2,1; pKs2 = 7,2; pKs3 = 12,3). Ampholyte wie Dihydrogenphosphat haben pH ≈ ½ (pKs1 + pKs2). Für exakte Rechnungen nutzt man Massen- und Ladungsbilanz. Verteilungsdiagramme zeigen, welche Spezies bei welchem pH überwiegt.",
+    "sample": "Eine NaH₂PO₄-Lösung wird gemessen.",
+    "worked": "Für den Ampholyten gilt pH ≈ ½ (2,1 + 7,2) ≈ 4,7. Die Lösung ist schwach sauer.",
+    "exercises": [
+     "Zeichne das Verteilungsdiagramm der Phosphorsäure.",
+     "Berechne den pH einer Na₂HPO₄-Lösung.",
+     "Stelle Massen- und Ladungsbilanz für Essigsäure auf.",
+     "Wie viele Äquivalenzpunkte zeigt die Titration von Phosphorsäure?",
+     "Berechne den pH eines Phosphatpuffers bei 1 : 1."
+    ],
+    "test": [
+     "Wie geben mehrprotonige Säuren ihre Protonen ab?",
+     "Welche pKs-Werte hat Phosphorsäure?",
+     "Wie berechnet man den pH eines Ampholyten?",
+     "Welchen pH hat NaH₂PO₄-Lösung etwa?",
+     "Was zeigt ein Verteilungsdiagramm?"
+    ],
+    "steps": [
+     "Formuliere alle Protolysestufen.",
+     "Ordne die pKs-Werte zu.",
+     "Wähle die passende Näherung.",
+     "Berechne den pH-Wert."
+    ],
+    "answers": [
+     "stufenweise",
+     "2,1; 7,2; 12,3",
+     "pH ≈ ½ (pKs1 + pKs2)",
+     "etwa 4,7",
+     "welche Spezies bei welchem pH überwiegt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Löslichkeitsprodukt und Fällungsreaktionen",
+    "theory": "Für ein schwerlösliches Salz AₘBₙ gilt im Gleichgewicht KL = c(A)ᵐ · c(B)ⁿ. Ist das Ionenprodukt größer als KL, fällt das Salz aus. Ein gleichioniger Zusatz senkt die Löslichkeit, Komplexbildung kann sie erhöhen. Fällungen nutzt man zur Trennung und für die Gravimetrie, bei der der Niederschlag gewogen wird.",
+    "sample": "Silberchlorid hat KL = 1,8 · 10⁻¹⁰ mol²/L².",
+    "worked": "Die Löslichkeit ist √(1,8 · 10⁻¹⁰) ≈ 1,3 · 10⁻⁵ mol/L. In 0,1-mol/L-NaCl sinkt sie auf 1,8 · 10⁻⁹ mol/L.",
+    "exercises": [
+     "Berechne die Löslichkeit von CaF₂ aus KL = 3,9 · 10⁻¹¹.",
+     "Fällt PbI₂ aus, wenn man gleiche Volumina 0,01-mol/L-Lösungen mischt?",
+     "Erkläre, warum AgCl in Ammoniak löslich ist.",
+     "Beschreibe eine gravimetrische Sulfatbestimmung.",
+     "Was ist fraktionierte Fällung?"
+    ],
+    "test": [
+     "Wie ist das Löslichkeitsprodukt definiert?",
+     "Wann fällt ein Salz aus?",
+     "Wie wirkt ein gleichioniger Zusatz?",
+     "Welche Löslichkeit hat AgCl in reinem Wasser?",
+     "Was ist Gravimetrie?"
+    ],
+    "steps": [
+     "Formuliere das Lösungsgleichgewicht.",
+     "Danach: Stelle KL auf.",
+     "Setze die Löslichkeit als Unbekannte ein.",
+     "Berechne und vergleiche mit dem Ionenprodukt."
+    ],
+    "answers": [
+     "KL = c(A)ᵐ · c(B)ⁿ",
+     "wenn das Ionenprodukt größer als KL ist",
+     "er senkt die Löslichkeit",
+     "etwa 1,3 · 10⁻⁵ mol/L",
+     "Wägung eines Niederschlags"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Komplexchemie und Komplexometrie",
+    "theory": "Komplexe bestehen aus einem Zentralion und Liganden, die freie Elektronenpaare zur Verfügung stellen (Lewis-Säure-Base-Reaktion). Die Koordinationszahl gibt die Zahl der gebundenen Donoratome an. Mehrzähnige Liganden (Chelatliganden) wie EDTA bilden besonders stabile Komplexe (Chelateffekt). In der Komplexometrie titriert man Metall-Ionen mit EDTA, etwa zur Bestimmung der Wasserhärte mit Erio T als Indikator.",
+    "sample": "100 mL Leitungswasser verbrauchen 12 mL EDTA-Lösung (0,01 mol/L).",
+    "worked": "n(Ca²⁺ + Mg²⁺) = 1,2 · 10⁻⁴ mol in 0,1 L, also 1,2 mmol/L. Das entspricht etwa 6,7 °dH.",
+    "exercises": [
+     "Benenne [Cu(NH₃)₄]SO₄ und [Fe(CN)₆]⁴⁻.",
+     "Erkläre den Chelateffekt thermodynamisch.",
+     "Berechne die Wasserhärte aus Titrationsdaten.",
+     "Wie funktioniert der Indikator Erio T?",
+     "Warum puffert man die Komplexometrie bei pH 10?"
+    ],
+    "test": [
+     "Was ist ein Komplex?",
+     "Was gibt die Koordinationszahl an?",
+     "Was ist der Chelateffekt?",
+     "Welcher Ligand wird in der Komplexometrie verwendet?",
+     "Welche Gesamthärte ergibt sich im Beispiel in mmol/L?"
+    ],
+    "steps": [
+     "Zuerst: Puffere die Probe.",
+     "Setze den Indikator zu.",
+     "Titriere bis zum Farbumschlag.",
+     "Berechne die Metallionenkonzentration."
+    ],
+    "answers": [
+     "ein Zentralion mit Liganden",
+     "die Zahl der Donoratome",
+     "mehrzähnige Liganden bilden stabilere Komplexe",
+     "EDTA",
+     "1,2 mmol/L"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Redoxtitrationen",
+    "theory": "Bei Redoxtitrationen reagiert die Probe mit einer Maßlösung eines Oxidations- oder Reduktionsmittels. In der Manganometrie titriert man mit Kaliumpermanganat in saurer Lösung, das als eigener Indikator dient (rosa Färbung). In der Iodometrie wird Iod mit Thiosulfat titriert, Stärke zeigt das Ende an. Mit dem Redoxpotential lässt sich der Verlauf berechnen.",
+    "sample": "Eisen(II) in einer Probe verbraucht 15 mL KMnO₄ (0,02 mol/L).",
+    "worked": "n(MnO₄⁻) = 3 · 10⁻⁴ mol; nach 1 : 5 sind das 1,5 · 10⁻³ mol Fe²⁺, also 84 mg Eisen.",
+    "exercises": [
+     "Berechne den Wasserstoffperoxidgehalt durch Manganometrie.",
+     "Beschreibe die iodometrische Bestimmung von Kupfer.",
+     "Warum ist Permanganat ein eigener Indikator?",
+     "Warum titriert man Iod erst gegen Ende mit Stärke?",
+     "Formuliere die Reaktion von Iod mit Thiosulfat."
+    ],
+    "test": [
+     "Welches Reagenz nutzt die Manganometrie?",
+     "Woran erkennt man das Ende der Manganometrie?",
+     "Womit wird Iod in der Iodometrie titriert?",
+     "Wie viel Eisen enthielt die Probe im Beispiel?",
+     "Welcher Indikator dient in der Iodometrie?"
+    ],
+    "steps": [
+     "Formuliere die Redoxgleichung.",
+     "Bestimme das Stoffmengenverhältnis.",
+     "Berechne die Stoffmenge der Maßlösung.",
+     "Berechne die Masse in der Probe."
+    ],
+    "answers": [
+     "Kaliumpermanganat",
+     "an der bleibenden Rosafärbung",
+     "mit Thiosulfat",
+     "84 mg",
+     "Stärke"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Qualitative Analyse: Trennungsgang",
+    "theory": "In der qualitativen Analyse werden Ionen eines Gemischs durch selektive Fällungen getrennt und einzeln nachgewiesen. Im klassischen Kationentrennungsgang fällt man nacheinander die Salzsäuregruppe (Ag⁺, Pb²⁺), die Schwefelwasserstoffgruppe, die Ammoniumsulfidgruppe und die Ammoniumcarbonatgruppe; Alkali-Ionen bleiben in Lösung. Vorproben wie Flammenfärbung und Nachweise für Anionen ergänzen die Analyse.",
+    "sample": "Eine Probe ergibt mit verdünnter Salzsäure einen weißen Niederschlag, der sich in Ammoniak löst.",
+    "worked": "Das spricht für Silberchlorid, denn Ag⁺ bildet mit Ammoniak den löslichen Diamminsilber-Komplex. Bleichlorid würde sich nicht in Ammoniak lösen.",
+    "exercises": [
+     "Beschreibe die Trennung der Salzsäuregruppe.",
+     "Wie weist man Fe³⁺ mit Thiocyanat nach?",
+     "Welche Vorproben macht man vor dem Trennungsgang?",
+     "Weise Sulfat- und Carbonat-Ionen nach.",
+     "Warum muss man in einer festen Reihenfolge fällen?"
+    ],
+    "test": [
+     "Welche Ionen fallen in der Salzsäuregruppe aus?",
+     "Welche Ionen bleiben am Ende in Lösung?",
+     "Warum löst sich AgCl in Ammoniak?",
+     "Was ist eine Vorprobe?",
+     "Welche Farbe zeigt Eisen(III) mit Thiocyanat?"
+    ],
+    "steps": [
+     "Führe Vorproben durch.",
+     "Fälle die Gruppen nacheinander.",
+     "Trenne Niederschlag und Lösung.",
+     "Weise jedes Ion einzeln nach."
+    ],
+    "answers": [
+     "Ag⁺ und Pb²⁺",
+     "die Alkali-Ionen",
+     "es bildet einen löslichen Komplex",
+     "ein schneller Hinweistest vor der Trennung",
+     "blutrot"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Fehlerrechnung und Statistik in der Analytik",
+    "theory": "Messergebnisse sind mit zufälligen und systematischen Fehlern behaftet. Den Mittelwert und die Standardabweichung s berechnet man aus Mehrfachmessungen; das Vertrauensintervall x̄ ± t · s : √n gibt den Bereich des wahren Wertes an. Richtigkeit beschreibt die Nähe zum wahren Wert, Präzision die Streuung. Signifikante Stellen und Ausreißertests (Grubbs) gehören zur korrekten Angabe.",
+    "sample": "Fünf Titrationen ergeben 10,12; 10,15; 10,10; 10,14; 10,13 mL.",
+    "worked": "Mittelwert 10,128 mL, s ≈ 0,019 mL. Mit t = 2,78 (95 %) ist das Vertrauensintervall 10,13 ± 0,02 mL.",
+    "exercises": [
+     "Berechne Mittelwert und Standardabweichung aus sechs Messwerten.",
+     "Unterscheide Richtigkeit und Präzision mit dem Zielscheibenbild.",
+     "Führe einen Grubbs-Test durch.",
+     "Wie pflanzen sich Fehler bei Division fort?",
+     "Nenne Quellen systematischer Fehler bei Titrationen."
+    ],
+    "test": [
+     "Was ist ein systematischer Fehler?",
+     "Was beschreibt die Präzision?",
+     "Wie berechnet man das Vertrauensintervall?",
+     "Welcher Mittelwert ergibt sich im Beispiel?",
+     "Wozu dient ein Grubbs-Test?"
+    ],
+    "steps": [
+     "Berechne den Mittelwert.",
+     "Berechne die Standardabweichung.",
+     "Bestimme das Vertrauensintervall.",
+     "Gib das Ergebnis mit sinnvollen Stellen an."
+    ],
+    "answers": [
+     "ein Fehler mit einseitiger Abweichung",
+     "die Streuung der Messwerte",
+     "x̄ ± t · s : √n",
+     "10,128 mL",
+     "zum Erkennen von Ausreißern"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Wasserstoff, Alkali- und Erdalkalimetalle",
+    "theory": "Wasserstoff bildet mit Metallen salzartige Hydride (H⁻), mit Nichtmetallen kovalente Verbindungen. Alkalimetalle sind starke Reduktionsmittel; technisch gewinnt man sie durch Schmelzflusselektrolyse. Erdalkalimetalle bilden zweifach positive Ionen; ihre Hydroxide werden nach unten löslicher, ihre Sulfate unlöslicher. Wichtige Verbindungen sind NaOH, Na₂CO₃ (Solvay-Verfahren) und CaCO₃/CaO/Ca(OH)₂ (Kalkkreislauf).",
+    "sample": "Natriumhydrid reagiert mit Wasser.",
+    "worked": "NaH + H₂O → NaOH + H₂. Das Hydrid-Ion ist eine starke Base und ein Reduktionsmittel.",
+    "exercises": [
+     "Beschreibe den technischen Kalkkreislauf.",
+     "Formuliere die Schritte des Solvay-Verfahrens.",
+     "Warum nimmt die Löslichkeit der Erdalkalisulfate nach unten ab?",
+     "Wie gewinnt man Natrium technisch?",
+     "Vergleiche die Reaktion von Mg und Ca mit Wasser."
+    ],
+    "test": [
+     "Welche Ladung hat Wasserstoff in salzartigen Hydriden?",
+     "Wie gewinnt man Alkalimetalle technisch?",
+     "Wie ändert sich die Löslichkeit der Erdalkalihydroxide?",
+     "Was entsteht aus Natriumhydrid und Wasser?",
+     "Wozu dient das Solvay-Verfahren?"
+    ],
+    "steps": [
+     "Bestimme Gruppe und Oxidationsstufe.",
+     "Formuliere typische Reaktionen.",
+     "Erkläre Trends in der Gruppe.",
+     "Nenne technische Verfahren."
+    ],
+    "answers": [
+     "negativ, als H⁻",
+     "durch Schmelzflusselektrolyse",
+     "sie nimmt nach unten zu",
+     "Natronlauge und Wasserstoff",
+     "zur Herstellung von Soda"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Bor- und Kohlenstoffgruppe",
+    "theory": "Bor bildet Elektronenmangelverbindungen wie Diboran B₂H₆ mit Drei-Zentren-Zwei-Elektronen-Bindungen; BF₃ ist eine Lewis-Säure. Aluminium ist amphoter und wird durch eine Oxidschicht passiviert. Kohlenstoff kommt als Diamant, Graphit, Fullerene und Graphen vor. Silicium bildet mit Sauerstoff SiO₄-Tetraeder, die Grundbausteine der Silicate, Gläser und Keramiken; Silicone sind Si–O-Polymere mit organischen Resten.",
+    "sample": "Aluminiumhydroxid löst sich sowohl in Salzsäure als auch in Natronlauge.",
+    "worked": "Es reagiert mit Säure zu Al³⁺ und mit Lauge zu [Al(OH)₄]⁻. Aluminium ist amphoter.",
+    "exercises": [
+     "Beschreibe die Bindung in Diboran.",
+     "Erkläre, warum Aluminium trotz unedlem Charakter beständig ist.",
+     "Vergleiche Diamant und Graphit strukturell.",
+     "Erkläre den Aufbau von Silicaten aus SiO₄-Tetraedern.",
+     "Wie stellt man Reinstsilicium für Halbleiter her?"
+    ],
+    "test": [
+     "Was ist eine Drei-Zentren-Zwei-Elektronen-Bindung?",
+     "Warum ist BF₃ eine Lewis-Säure?",
+     "Was bedeutet amphoter?",
+     "Welche Modifikationen hat Kohlenstoff?",
+     "Was sind die Bausteine der Silicate?"
+    ],
+    "steps": [
+     "Bestimme die Elektronenzahl am Zentralatom.",
+     "Erkenne Elektronenmangel oder Lewis-Acidität.",
+     "Beschreibe Struktur und Bindung.",
+     "Leite Eigenschaften und Anwendungen ab."
+    ],
+    "answers": [
+     "zwei Elektronen binden drei Atome",
+     "Bor hat eine Elektronenlücke",
+     "reagiert mit Säuren und Basen",
+     "Diamant, Graphit, Fullerene, Graphen",
+     "SiO₄-Tetraeder"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Stickstoff- und Phosphorgruppe",
+    "theory": "Stickstoff ist wegen der starken Dreifachbindung reaktionsträge. Er kommt in Oxidationsstufen von −III (NH₃) bis +V (HNO₃) vor. Salpetersäure stellt man nach dem Ostwald-Verfahren durch katalytische Oxidation von Ammoniak her. Phosphor existiert als weißer, roter und schwarzer Phosphor; weißer P₄ ist selbstentzündlich. Phosphate sind Düngemittel und Bausteine von DNA und ATP.",
+    "sample": "Im Ostwald-Verfahren wird Ammoniak an Platin-Rhodium-Netzen verbrannt.",
+    "worked": "Es entsteht NO, das mit Sauerstoff zu NO₂ und mit Wasser zu Salpetersäure weiterreagiert.",
+    "exercises": [
+     "Formuliere die Schritte des Ostwald-Verfahrens.",
+     "Ordne Stickstoffverbindungen nach der Oxidationsstufe.",
+     "Vergleiche weißen und roten Phosphor.",
+     "Warum ist N₂ so reaktionsträge?",
+     "Beschreibe den Stickstoffkreislauf in der Natur."
+    ],
+    "test": [
+     "Warum ist Stickstoff reaktionsträge?",
+     "Welche Oxidationsstufe hat N in HNO₃?",
+     "Wie stellt man Salpetersäure technisch her?",
+     "Welche Phosphormodifikation ist selbstentzündlich?",
+     "Wofür sind Phosphate in Lebewesen wichtig?"
+    ],
+    "steps": [
+     "Bestimme die Oxidationsstufe.",
+     "Formuliere die Reaktionen.",
+     "Beschreibe das technische Verfahren.",
+     "Bewerte Umweltaspekte."
+    ],
+    "answers": [
+     "wegen der starken Dreifachbindung",
+     "+V",
+     "nach dem Ostwald-Verfahren",
+     "weißer Phosphor",
+     "als Bausteine von DNA und ATP"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Sauerstoff- und Schwefelgruppe",
+    "theory": "Sauerstoff kommt als O₂ und Ozon O₃ vor; Ozon schützt in der Stratosphäre vor UV-Strahlung, ist am Boden aber ein Reizgas. Peroxide enthalten die O–O-Bindung. Schwefel bildet S₈-Ringe und Verbindungen von −II (H₂S) bis +VI (H₂SO₄). Schwefelsäure ist die wichtigste Industriechemikalie; man stellt sie im Doppelkontaktverfahren über SO₂ und SO₃ mit Vanadiumoxid-Katalysator her.",
+    "sample": "Konzentrierte Schwefelsäure wird auf Zucker gegeben.",
+    "worked": "Der Zucker wird schwarz und quillt auf. Schwefelsäure entzieht ihm Wasser; zurück bleibt Kohlenstoff.",
+    "exercises": [
+     "Formuliere die Schritte des Doppelkontaktverfahrens.",
+     "Erkläre die Bildung und den Abbau von Ozon in der Stratosphäre.",
+     "Warum wirkt konzentrierte Schwefelsäure wasserentziehend?",
+     "Ordne Schwefelverbindungen nach der Oxidationsstufe.",
+     "Was ist ein Peroxid?"
+    ],
+    "test": [
+     "Wie heißt das Verfahren zur Schwefelsäureherstellung?",
+     "Welcher Katalysator wird dabei verwendet?",
+     "Welche Oxidationsstufe hat S in H₂S?",
+     "Was zeigt der Zuckerversuch?",
+     "Welche Rolle spielt Ozon in der Stratosphäre?"
+    ],
+    "steps": [
+     "Bestimme die Oxidationsstufen.",
+     "Formuliere die Reaktionsschritte.",
+     "Begründe die technischen Bedingungen.",
+     "Zum Schluss: Nenne Anwendungen."
+    ],
+    "answers": [
+     "Doppelkontaktverfahren",
+     "Vanadiumoxid",
+     "−II",
+     "die wasserentziehende Wirkung",
+     "es schützt vor UV-Strahlung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Halogene und Edelgasverbindungen",
+    "theory": "Halogene sind starke Oxidationsmittel; ihre Oxidationskraft nimmt von Fluor zu Iod ab. Chlor wird durch Chloralkali-Elektrolyse gewonnen und für PVC, Desinfektion und Synthesen gebraucht. Halogene bilden Oxosäuren wie HClO, HClO₃, HClO₄, deren Säurestärke mit der Zahl der O-Atome steigt. Schwere Edelgase bilden mit Fluor und Sauerstoff Verbindungen wie XeF₂, XeF₄ und XeO₃.",
+    "sample": "Chlor wird in Natronlauge eingeleitet.",
+    "worked": "Es disproportioniert zu Chlorid und Hypochlorit: Cl₂ + 2 OH⁻ → Cl⁻ + OCl⁻ + H₂O. So entsteht Bleichlauge.",
+    "exercises": [
+     "Formuliere die Disproportionierung von Chlor in Lauge.",
+     "Ordne die Chlor-Oxosäuren nach der Säurestärke und begründe.",
+     "Warum ist Fluor das stärkste Oxidationsmittel?",
+     "Bestimme die Geometrie von XeF₄.",
+     "Wofür nutzt man Iod in der Medizin?"
+    ],
+    "test": [
+     "Wie ändert sich die Oxidationskraft der Halogene in der Gruppe?",
+     "Was entsteht aus Chlor und Natronlauge?",
+     "Welche Chlor-Oxosäure ist am stärksten?",
+     "Welche Edelgasverbindungen gibt es?",
+     "Was ist eine Disproportionierung?"
+    ],
+    "steps": [
+     "Bestimme die Oxidationsstufen.",
+     "Erkenne Disproportionierung oder Komproportionierung.",
+     "Formuliere die Gleichung.",
+     "Zum Schluss: Begründe Trends."
+    ],
+    "answers": [
+     "sie nimmt von Fluor zu Iod ab",
+     "Chlorid und Hypochlorit",
+     "HClO₄",
+     "zum Beispiel XeF₂ und XeF₄",
+     "ein Element wird gleichzeitig oxidiert und reduziert"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Präparative Anorganik: Arbeitstechniken",
+    "theory": "Im präparativen Praktikum stellt man anorganische Verbindungen dar und reinigt sie. Wichtige Techniken sind Fällen, Filtrieren unter Vakuum, Umkristallisieren, Trocknen im Exsikkator und Arbeiten unter Schutzgas. Ausbeute und Reinheit werden dokumentiert. Jede Synthese beginnt mit einer Gefährdungsbeurteilung nach GHS und Betriebsanweisungen; Abfälle werden getrennt entsorgt.",
+    "sample": "Kupfersulfat-Pentahydrat soll aus Kupferoxid und Schwefelsäure dargestellt werden.",
+    "worked": "Man löst CuO in warmer verdünnter Schwefelsäure, filtriert, engt ein und lässt kristallisieren. Die blauen Kristalle werden abgesaugt und gewogen.",
+    "exercises": [
+     "Plane die Darstellung von Kalialaun.",
+     "Wie funktioniert das Umkristallisieren?",
+     "Berechne die Ausbeute einer Kupfersulfat-Synthese.",
+     "Erstelle eine Gefährdungsbeurteilung für eine Synthese.",
+     "Wann arbeitet man unter Schutzgas?"
+    ],
+    "test": [
+     "Wozu dient das Umkristallisieren?",
+     "Womit beginnt jede Synthese?",
+     "Wie trocknet man empfindliche Produkte?",
+     "Welches Produkt entsteht im Beispiel?",
+     "Was dokumentiert man nach einer Synthese?"
+    ],
+    "steps": [
+     "Erstelle die Gefährdungsbeurteilung.",
+     "Berechne die Einwaagen.",
+     "Führe Synthese und Reinigung durch.",
+     "Bestimme Ausbeute und Reinheit."
+    ],
+    "answers": [
+     "zur Reinigung eines Feststoffs",
+     "mit einer Gefährdungsbeurteilung",
+     "im Exsikkator",
+     "Kupfersulfat-Pentahydrat",
+     "Ausbeute und Reinheit"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Struktur und Bindung organischer Moleküle",
+    "theory": "Organische Moleküle beschreibt man mit Lewis-, Keil-Strich- und Skelettformeln. Formalladungen und mesomere Grenzformeln zeigen Elektronenverteilungen. Induktive Effekte (−I, +I) wirken über σ-Bindungen, mesomere (−M, +M) über π-Systeme. Säure-Base-Eigenschaften organischer Moleküle hängen von der Stabilität der konjugierten Base ab: Ladungsdelokalisierung, Elektronegativität und Hybridisierung.",
+    "sample": "Ethin (pKs ≈ 25) ist viel acider als Ethan (pKs ≈ 50).",
+    "worked": "Im Acetylid-Anion sitzt das freie Elektronenpaar in einem sp-Orbital mit 50 % s-Anteil, nah am Kern. Das stabilisiert die Base.",
+    "exercises": [
+     "Zeichne die Skelettformel von Ibuprofen.",
+     "Bestimme Formalladungen im Nitromethan.",
+     "Ordne Ethanol, Phenol und Essigsäure nach Acidität und begründe.",
+     "Erkläre den Unterschied zwischen −I- und −M-Effekt.",
+     "Warum ist Ethin acider als Ethen?"
+    ],
+    "test": [
+     "Wie wirken induktive Effekte?",
+     "Wie wirken mesomere Effekte?",
+     "Was stabilisiert eine konjugierte Base?",
+     "Warum ist Ethin acider als Ethan?",
+     "Welchen s-Anteil hat ein sp-Orbital?"
+    ],
+    "steps": [
+     "Zeichne die konjugierte Base.",
+     "Prüfe Delokalisierung.",
+     "Prüfe Elektronegativität und Hybridisierung.",
+     "Vergleiche die Acidität."
+    ],
+    "answers": [
+     "über σ-Bindungen",
+     "über π-Systeme",
+     "Ladungsdelokalisierung, Elektronegativität, Hybridisierung",
+     "das Elektronenpaar sitzt in einem sp-Orbital",
+     "50 %"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Isomerie und Stereochemie",
+    "theory": "Konstitutionsisomere unterscheiden sich in der Verknüpfung der Atome, Stereoisomere nur in der räumlichen Anordnung. Bei Enantiomeren bestimmt man die Konfiguration nach den CIP-Regeln als R oder S. Moleküle mit mehreren Stereozentren können Diastereomere und meso-Formen bilden. An Doppelbindungen gibt es E/Z-Isomerie. Konformere entstehen durch Drehung um Einfachbindungen.",
+    "sample": "Weinsäure besitzt zwei Stereozentren.",
+    "worked": "Es gibt (R,R)- und (S,S)-Weinsäure als Enantiomere und die meso-Weinsäure, die trotz Stereozentren achiral ist.",
+    "exercises": [
+     "Bestimme die Konfiguration von (+)-Milchsäure nach CIP.",
+     "Wie viele Stereoisomere hat eine Verbindung mit drei Stereozentren höchstens?",
+     "Zeichne E- und Z-But-2-en.",
+     "Was ist eine meso-Verbindung?",
+     "Unterscheide Konformere und Konfigurationsisomere."
+    ],
+    "test": [
+     "Was unterscheidet Konstitutions- von Stereoisomeren?",
+     "Nach welchen Regeln bestimmt man R und S?",
+     "Wie viele Stereoisomere hat Weinsäure?",
+     "Was ist eine meso-Form?",
+     "Wodurch entstehen Konformere?"
+    ],
+    "steps": [
+     "Suche Stereozentren und Doppelbindungen.",
+     "Ordne die Prioritäten nach CIP.",
+     "Bestimme R/S oder E/Z.",
+     "Prüfe auf Symmetrie."
+    ],
+    "answers": [
+     "die Verknüpfung der Atome",
+     "nach den CIP-Regeln",
+     "drei",
+     "eine achirale Verbindung mit Stereozentren",
+     "durch Drehung um Einfachbindungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Konformationsanalyse",
+    "theory": "Die Drehung um C–C-Einfachbindungen ist nicht völlig frei. In der Newman-Projektion erkennt man gestaffelte und ekliptische Konformationen; die ekliptische ist durch Torsionsspannung energiereicher. Bei Butan ist die anti-Konformation am stabilsten. Cyclohexan liegt in der spannungsfreien Sesselkonformation vor; große Substituenten bevorzugen äquatoriale Positionen, um 1,3-diaxiale Wechselwirkungen zu vermeiden.",
+    "sample": "Methylcyclohexan liegt bei Raumtemperatur zu etwa 95 % mit äquatorialer Methylgruppe vor.",
+    "worked": "In axialer Stellung stößt die Methylgruppe mit zwei axialen H-Atomen zusammen. Die äquatoriale Form ist um etwa 7 kJ/mol stabiler.",
+    "exercises": [
+     "Zeichne die Newman-Projektionen von Ethan.",
+     "Skizziere das Energiediagramm der Drehung um die C2–C3-Bindung von Butan.",
+     "Zeichne Cyclohexan in Sessel- und Wannenform.",
+     "Welche Konformation bevorzugt tert-Butylcyclohexan?",
+     "Warum ist Cyclopropan gespannt?"
+    ],
+    "test": [
+     "Welche Konformation von Ethan ist stabiler?",
+     "Welche Konformation von Butan ist am stabilsten?",
+     "In welcher Konformation liegt Cyclohexan vor?",
+     "Welche Position bevorzugen große Substituenten?",
+     "Wie viel Prozent Methylcyclohexan liegen äquatorial vor?"
+    ],
+    "steps": [
+     "Zeichne die Newman- oder Sesselprojektion.",
+     "Bestimme Spannungen und Wechselwirkungen.",
+     "Vergleiche die Energien.",
+     "Bestimme die bevorzugte Konformation."
+    ],
+    "answers": [
+     "die gestaffelte",
+     "die anti-Konformation",
+     "in der Sesselkonformation",
+     "äquatoriale Positionen",
+     "etwa 95 %"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Mathematik für Chemiker",
+    "theory": "Chemiker nutzen Logarithmen (pH, Nernst), Exponentialfunktionen (Kinetik, Boltzmann), Differential- und Integralrechnung (Reaktionsgeschwindigkeiten, Thermodynamik), Vektoren und Matrizen (Kristallographie, Quantenchemie) sowie Statistik. Eine Reaktion erster Ordnung folgt c(t) = c₀ · e^(−kt); die Halbwertszeit ist t½ = ln 2 : k. Lineare Regression wertet Messreihen aus.",
+    "sample": "Eine Reaktion erster Ordnung hat k = 0,0231 min⁻¹.",
+    "worked": "t½ = 0,693 : 0,0231 min⁻¹ = 30 min. Nach 90 min sind noch 12,5 % übrig.",
+    "exercises": [
+     "Leite die Halbwertszeit einer Reaktion erster Ordnung her.",
+     "Linearisiere c(t) und bestimme k grafisch.",
+     "Löse die Differentialgleichung dc/dt = −k · c.",
+     "Berechne ln-Werte für einen Arrhenius-Plot.",
+     "Bestimme eine Ausgleichsgerade aus fünf Messpunkten."
+    ],
+    "test": [
+     "Wie lautet das Zeitgesetz erster Ordnung?",
+     "Wie berechnet man die Halbwertszeit erster Ordnung?",
+     "Welche Halbwertszeit ergibt sich im Beispiel?",
+     "Wo nutzt man Logarithmen in der Chemie?",
+     "Wozu dient lineare Regression?"
+    ],
+    "steps": [
+     "Formuliere die Differentialgleichung.",
+     "Löse sie durch Trennung der Variablen.",
+     "Linearisiere die Lösung.",
+     "Bestimme Parameter aus Messdaten."
+    ],
+    "answers": [
+     "c(t) = c₀ · e^(−kt)",
+     "t½ = ln 2 : k",
+     "30 min",
+     "bei pH und Nernst-Gleichung",
+     "zur Auswertung von Messreihen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Computerchemie und Datenauswertung",
+    "theory": "Computerchemische Methoden berechnen Molekülstrukturen, Energien und Spektren. Kraftfeldmethoden behandeln Atome als Kugeln mit Federn und eignen sich für große Moleküle. Quantenchemische Verfahren wie Hartree-Fock und Dichtefunktionaltheorie berechnen Elektronenstrukturen genauer, aber aufwendiger. Daneben nutzen Chemiker Datenbanken, Tabellenkalkulation und Skripte zur Auswertung von Messdaten.",
+    "sample": "Eine Geometrieoptimierung von Wasser mit DFT liefert einen Bindungswinkel von 104,5°.",
+    "worked": "Das stimmt gut mit dem Experiment überein. Das Programm hat die Energie über alle Atompositionen minimiert.",
+    "exercises": [
+     "Vergleiche Kraftfeld- und quantenchemische Methoden.",
+     "Optimiere die Geometrie von Methanol mit einem freien Programm.",
+     "Was ist ein Basissatz?",
+     "Recherchiere Stoffdaten in einer Datenbank.",
+     "Werte eine Messreihe mit einem Skript aus."
+    ],
+    "test": [
+     "Wofür eignen sich Kraftfeldmethoden?",
+     "Was berechnet die Dichtefunktionaltheorie?",
+     "Was passiert bei einer Geometrieoptimierung?",
+     "Welcher Winkel ergibt sich für Wasser?",
+     "Welche Werkzeuge nutzt man zur Datenauswertung?"
+    ],
+    "steps": [
+     "Wähle die Methode nach Größe und Genauigkeit.",
+     "Erstelle die Startstruktur.",
+     "Führe die Rechnung durch.",
+     "Vergleiche mit experimentellen Daten."
+    ],
+    "answers": [
+     "für große Moleküle",
+     "Elektronenstrukturen",
+     "die Energie wird minimiert",
+     "104,5°",
+     "Tabellenkalkulation und Skripte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "Gute wissenschaftliche Praxis und Laborsicherheit",
+    "theory": "Gute wissenschaftliche Praxis bedeutet ehrliches Arbeiten, vollständige Dokumentation im Laborjournal, korrektes Zitieren und Aufbewahrung von Primärdaten. Datenmanipulation und Plagiate sind Fehlverhalten. Im Labor gelten GHS-Kennzeichnung mit H- und P-Sätzen, Betriebsanweisungen, persönliche Schutzausrüstung und das Arbeiten im Abzug. Unfälle und Beinahe-Unfälle werden gemeldet.",
+    "sample": "Ein Versuchsergebnis passt nicht zur Erwartung.",
+    "worked": "Es wird trotzdem vollständig im Laborjournal dokumentiert. Abweichungen sind oft wissenschaftlich wertvoll; Weglassen wäre Fehlverhalten.",
+    "exercises": [
+     "Führe ein vollständiges Laborjournal für einen Versuch.",
+     "Erkläre H- und P-Sätze an einem Beispiel.",
+     "Was gilt als wissenschaftliches Fehlverhalten?",
+     "Wie zitiert man eine Quelle korrekt?",
+     "Wann muss man im Abzug arbeiten?"
+    ],
+    "test": [
+     "Was gehört zur guten wissenschaftlichen Praxis?",
+     "Was enthält ein Laborjournal?",
+     "Was bedeuten H-Sätze?",
+     "Was macht man mit unerwarteten Ergebnissen?",
+     "Was ist ein Plagiat?"
+    ],
+    "steps": [
+     "Lies Betriebsanweisung und Sicherheitsdatenblatt.",
+     "Lege die Schutzausrüstung an.",
+     "Dokumentiere alle Schritte und Daten.",
+     "Melde Abweichungen und Unfälle."
+    ],
+    "answers": [
+     "ehrliches Arbeiten und vollständige Dokumentation",
+     "alle Schritte, Beobachtungen und Daten",
+     "Gefahrenhinweise",
+     "vollständig dokumentieren",
+     "die Übernahme fremder Arbeit ohne Kennzeichnung"
+    ]
+   }
+  }
+ }
+}

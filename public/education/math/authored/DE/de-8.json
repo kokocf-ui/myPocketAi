@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "8",
+ "version": "a58fe4abca7c1e6bc99bdd5b078cf014eb4725819a77ce01dfd01ac63ec1b655",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_mathematik_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Mathematik Sekundarstufe I – Gymnasium (Bildungsstandards und Inhaltsfelder, Doppeljahrgangsstufe 7/8): Muster und Strukturen (Termumformungen, binomische Formeln, lineare Gleichungssysteme), Funktionaler Zusammenhang (lineare Funktionen), Raum und Form / Messen (Flächeninhalt von Vielecken, Kreis, Prisma und Zylinder), Daten und Zufall (mehrstufige Zufallsexperimente); KMK-Bildungsstandards Mathematik ESA/MSA (2022). Klasse 8 (G9) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 8",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle in der Klasse.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Terme und binomische Formeln",
+   "keys": [
+    "eu-year-de-lower-8-l01",
+    "eu-year-de-lower-8-l02",
+    "eu-year-de-lower-8-l03",
+    "eu-year-de-lower-8-l04"
+   ]
+  },
+  {
+   "title": "Lineare Funktionen",
+   "keys": [
+    "eu-year-de-lower-8-l05",
+    "eu-year-de-lower-8-l06",
+    "eu-year-de-lower-8-l07",
+    "eu-year-de-lower-8-l08",
+    "eu-year-de-lower-8-l09"
+   ]
+  },
+  {
+   "title": "Lineare Gleichungssysteme",
+   "keys": [
+    "eu-year-de-lower-8-l10",
+    "eu-year-de-lower-8-l11",
+    "eu-year-de-lower-8-l12",
+    "eu-year-de-lower-8-l13"
+   ]
+  },
+  {
+   "title": "Flächen und Kreis",
+   "keys": [
+    "eu-year-de-lower-8-l14",
+    "eu-year-de-lower-8-l15",
+    "eu-year-de-lower-8-l16",
+    "eu-year-de-lower-8-l17",
+    "eu-year-de-lower-8-l18"
+   ]
+  },
+  {
+   "title": "Prisma und Zylinder",
+   "keys": [
+    "eu-year-de-lower-8-l19",
+    "eu-year-de-lower-8-l20",
+    "eu-year-de-lower-8-l21",
+    "eu-year-de-lower-8-l22"
+   ]
+  },
+  {
+   "title": "Mehrstufige Zufallsexperimente",
+   "keys": [
+    "eu-year-de-lower-8-l23",
+    "eu-year-de-lower-8-l24",
+    "eu-year-de-lower-8-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-8-l01": {
+   "de": {
+    "title": "Summen multiplizieren",
+    "theory": "Zwei Summen werden multipliziert, indem man jeden Summanden der ersten Klammer mit jedem Summanden der zweiten multipliziert und die Produkte addiert: (a + b)(c + d) = ac + ad + bc + bd. Danach fasst man gleichartige Terme zusammen.",
+    "sample": "Multipliziere aus: (x + 3)(2x − 5).",
+    "worked": "x · 2x = 2x², x · (−5) = −5x, 3 · 2x = 6x, 3 · (−5) = −15. Zusammen: 2x² − 5x + 6x − 15 = 2x² + x − 15.",
+    "exercises": [
+     "Multipliziere aus: (a + 2)(a + 7).",
+     "Multipliziere aus: (3x − 1)(x + 4).",
+     "Multipliziere aus: (2y − 3)(y − 2).",
+     "Ein Rechteck hat die Seiten x + 5 und x + 2. Term für den Flächeninhalt?",
+     "Multipliziere aus: (a + b)(a − 2b)."
+    ],
+    "test": [
+     "Wie lautet (x + 1)(x + 2) ausmultipliziert?",
+     "Wie lautet (x − 3)(x + 3) ausmultipliziert?",
+     "Wie viele Produkte entstehen bei (a + b)(c + d)?",
+     "Wie lautet (2a + 1)(a − 1) ausmultipliziert?",
+     "Wie lautet (y − 4)(y − 1) ausmultipliziert?"
+    ],
+    "steps": [
+     "Nimm den ersten Summanden der ersten Klammer und multipliziere ihn mit jedem der zweiten.",
+     "Wiederhole das mit dem zweiten Summanden.",
+     "Achte bei jedem Produkt auf das Vorzeichen.",
+     "Fasse gleichartige Terme zusammen und ordne nach Potenzen."
+    ],
+    "answers": [
+     "x² + 3x + 2",
+     "x² − 9",
+     "vier",
+     "2a² − a − 1",
+     "y² − 5y + 4"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l02": {
+   "de": {
+    "title": "Binomische Formeln",
+    "theory": "Die drei binomischen Formeln sind Abkürzungen beim Ausmultiplizieren: 1. (a + b)² = a² + 2ab + b²; 2. (a − b)² = a² − 2ab + b²; 3. (a + b)(a − b) = a² − b². Sie helfen auch beim Kopfrechnen: 49 · 51 = (50 − 1)(50 + 1) = 2500 − 1 = 2499.",
+    "sample": "Berechne (3x + 4)² mit der 1. binomischen Formel.",
+    "worked": "a = 3x, b = 4: a² = 9x², 2ab = 2 · 3x · 4 = 24x, b² = 16. Ergebnis: 9x² + 24x + 16.",
+    "exercises": [
+     "Berechne (x + 6)².",
+     "Berechne (2a − 5)².",
+     "Berechne (4y + 3)(4y − 3).",
+     "Rechne geschickt: 102².",
+     "Rechne geschickt: 38 · 42."
+    ],
+    "test": [
+     "Wie lautet (a + 1)²?",
+     "Wie lautet (x − 2)²?",
+     "Wie lautet (m + 5)(m − 5)?",
+     "Wie viel ist 21² mit der binomischen Formel?",
+     "Welcher Term fehlt: (x + 3)² = x² + ☐ + 9?"
+    ],
+    "steps": [
+     "Erkenne die Formel: Plus-Quadrat, Minus-Quadrat oder Plus-mal-Minus.",
+     "Bestimme die Terme a und b in der Klammer.",
+     "Setze in die Formel ein, besonders den mittleren Term 2ab.",
+     "Vereinfache und prüfe mit einer Zahl."
+    ],
+    "answers": [
+     "a² + 2a + 1",
+     "x² − 4x + 4",
+     "m² − 25",
+     "441",
+     "6x"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l03": {
+   "de": {
+    "title": "Faktorisieren mit binomischen Formeln",
+    "theory": "Rückwärts angewendet verwandeln die binomischen Formeln Summen in Produkte (Faktorisieren): x² + 10x + 25 = (x + 5)²; 9a² − 16 = (3a + 4)(3a − 4). Vorher klammert man gemeinsame Faktoren aus. Faktorisierte Terme helfen beim Kürzen und beim Lösen von Gleichungen.",
+    "sample": "Faktorisiere 4x² − 12x + 9.",
+    "worked": "4x² = (2x)², 9 = 3², und 2 · 2x · 3 = 12x. Das Minuszeichen passt zur 2. Formel: 4x² − 12x + 9 = (2x − 3)².",
+    "exercises": [
+     "Faktorisiere x² + 8x + 16.",
+     "Faktorisiere 25 − y².",
+     "Faktorisiere 2a² − 18 (zuerst ausklammern).",
+     "Faktorisiere 9x² + 30x + 25.",
+     "Ergänze, sodass ein Quadrat entsteht: x² + 6x + ☐."
+    ],
+    "test": [
+     "Wie lautet x² − 49 faktorisiert?",
+     "Wie lautet a² − 2a + 1 faktorisiert?",
+     "Wie lautet 4m² + 4m + 1 faktorisiert?",
+     "Welche Zahl ergänzt x² + 14x zu einem Quadrat?",
+     "Wie lautet 3x² − 3 faktorisiert?"
+    ],
+    "steps": [
+     "Klammere zuerst gemeinsame Faktoren aus.",
+     "Suche zwei Quadratzahlen bzw. Quadrate.",
+     "Prüfe beim Dreiterm, ob der mittlere Term 2ab ist.",
+     "Schreibe als Produkt und kontrolliere durch Ausmultiplizieren."
+    ],
+    "answers": [
+     "(x + 7)(x − 7)",
+     "(a − 1)²",
+     "(2m + 1)²",
+     "49",
+     "3(x + 1)(x − 1)"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l04": {
+   "de": {
+    "title": "Formeln umstellen",
+    "theory": "Formeln sind Gleichungen mit mehreren Variablen, z. B. A = a · b oder u = 2a + 2b. Man stellt sie mit denselben Äquivalenzumformungen wie Gleichungen nach der gesuchten Variablen um. Dabei behandelt man die anderen Variablen wie Zahlen.",
+    "sample": "Stelle u = 2a + 2b nach b um.",
+    "worked": "| −2a: u − 2a = 2b. | :2: b = (u − 2a) : 2 = u/2 − a. Probe mit u = 20, a = 6: b = 10 − 6 = 4, und 2 · 6 + 2 · 4 = 20.",
+    "exercises": [
+     "Stelle A = g · h : 2 nach h um.",
+     "Stelle V = a · b · c nach c um.",
+     "Stelle s = v · t nach t um.",
+     "Stelle F = 1,8 · C + 32 nach C um (Temperaturumrechnung).",
+     "Stelle A = (a + c) : 2 · h nach a um."
+    ],
+    "test": [
+     "Wie lautet A = a · b nach b umgestellt?",
+     "Wie lautet u = 4a nach a umgestellt?",
+     "Wie lautet v = s : t nach s umgestellt?",
+     "Wie lautet y = mx + b nach b umgestellt?",
+     "Wie lautet P = U · I nach I umgestellt?"
+    ],
+    "steps": [
+     "Markiere die Variable, nach der umgestellt werden soll.",
+     "Bringe alle anderen Summanden auf die andere Seite.",
+     "Teile durch die Faktoren vor der gesuchten Variablen.",
+     "Prüfe die neue Formel mit Beispielzahlen."
+    ],
+    "answers": [
+     "b = A : a",
+     "a = u : 4",
+     "s = v · t",
+     "b = y − mx",
+     "I = P : U"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l05": {
+   "de": {
+    "title": "Funktionen und ihre Darstellungen",
+    "theory": "Eine Funktion ordnet jedem x-Wert genau einen y-Wert zu. Man schreibt f(x) = ... (Funktionsgleichung). Darstellen kann man Funktionen mit Wertetabelle, Graph, Gleichung oder in Worten. Die Menge der zulässigen x-Werte heißt Definitionsmenge.",
+    "sample": "f(x) = 2x − 1: f(0) = −1, f(1) = 1, f(3) = 5.",
+    "worked": "Für jeden x-Wert setzt man ein und erhält genau einen y-Wert. Die Punkte (0 | −1), (1 | 1) und (3 | 5) liegen auf dem Graphen.",
+    "exercises": [
+     "Lege eine Wertetabelle für f(x) = −x + 4 von x = −2 bis 4 an.",
+     "Zeichne den Graphen von f(x) = 0,5x.",
+     "Ist die Zuordnung Zahl → ihr Quadrat eine Funktion?",
+     "Ist die Zuordnung Quadratzahl → Zahl mit diesem Quadrat eine Funktion? Begründe.",
+     "Beschreibe den Handytarif „5 € Grundgebühr plus 10 ct pro SMS“ als Funktion."
+    ],
+    "test": [
+     "Was ist f(2) für f(x) = 3x + 1?",
+     "Was ist f(−1) für f(x) = x²?",
+     "Wie viele y-Werte gehören bei einer Funktion zu einem x-Wert?",
+     "Liegt der Punkt (2 | 5) auf dem Graphen von f(x) = 2x + 1?",
+     "Was ist f(0) für f(x) = 4 − 2x?"
+    ],
+    "steps": [
+     "Wähle mehrere x-Werte.",
+     "Setze jeden x-Wert in die Funktionsgleichung ein.",
+     "Notiere die Wertepaare in einer Tabelle.",
+     "Trage die Punkte ein und verbinde sie zum Graphen."
+    ],
+    "answers": [
+     "7",
+     "1",
+     "genau einer",
+     "Ja",
+     "4"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l06": {
+   "de": {
+    "title": "Steigung und y-Achsenabschnitt",
+    "theory": "Eine lineare Funktion hat die Gleichung f(x) = mx + b. Ihr Graph ist eine Gerade. m ist die Steigung: Geht man 1 nach rechts, geht man m nach oben (m > 0) oder unten (m < 0). b ist der y-Achsenabschnitt: Die Gerade schneidet die y-Achse in (0 | b). Mit dem Steigungsdreieck gilt m = Δy : Δx.",
+    "sample": "Zeichne f(x) = 2/3 x − 1.",
+    "worked": "Starte bei (0 | −1). Steigungsdreieck: 3 nach rechts, 2 nach oben, so erreichst du (3 | 1). Verbinde die Punkte zu einer Geraden.",
+    "exercises": [
+     "Gib Steigung und y-Achsenabschnitt an: f(x) = −3x + 2.",
+     "Zeichne f(x) = −1/2 x + 3 mit einem Steigungsdreieck.",
+     "Bestimme m aus den Punkten (1 | 2) und (4 | 8).",
+     "Welche Funktion hat eine waagerechte Gerade als Graph?",
+     "Ordne Graphen und Gleichungen einander zu."
+    ],
+    "test": [
+     "Wie groß ist die Steigung von f(x) = 5x − 2?",
+     "Wo schneidet f(x) = 3x + 4 die y-Achse?",
+     "Steigt oder fällt der Graph von f(x) = −2x + 1?",
+     "Wie groß ist m für die Punkte (0 | 1) und (2 | 7)?",
+     "Welche Steigung hat f(x) = 6?"
+    ],
+    "steps": [
+     "Lies b ab und markiere (0 | b) auf der y-Achse.",
+     "Schreibe m als Bruch: Zähler = nach oben, Nenner = nach rechts.",
+     "Zeichne das Steigungsdreieck vom Punkt aus.",
+     "Verbinde die Punkte zu einer Geraden."
+    ],
+    "answers": [
+     "5",
+     "bei (0 | 4)",
+     "Er fällt.",
+     "3",
+     "0"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l07": {
+   "de": {
+    "title": "Funktionsgleichungen aufstellen",
+    "theory": "Aus zwei Punkten P₁(x₁ | y₁) und P₂(x₂ | y₂) erhält man die Geradengleichung: Steigung m = (y₂ − y₁) : (x₂ − x₁), dann b durch Einsetzen eines Punktes in y = mx + b. Aus dem Graphen liest man b am Schnittpunkt mit der y-Achse und m am Steigungsdreieck ab.",
+    "sample": "Gerade durch A(2 | 3) und B(6 | 11).",
+    "worked": "m = (11 − 3) : (6 − 2) = 8 : 4 = 2. Einsetzen von A: 3 = 2 · 2 + b, also b = −1. Gleichung: f(x) = 2x − 1.",
+    "exercises": [
+     "Bestimme die Gerade durch (0 | 5) und (2 | 1).",
+     "Bestimme die Gerade durch (−1 | 4) und (3 | −4).",
+     "Eine Gerade hat m = 3 und geht durch (2 | 1). Gleichung?",
+     "Bestimme die Gerade, die parallel zu y = 2x + 1 durch (0 | −3) geht.",
+     "Lies an einem Graphen m und b ab und stelle die Gleichung auf."
+    ],
+    "test": [
+     "Welche Steigung hat die Gerade durch (1 | 1) und (3 | 5)?",
+     "Welches b hat die Gerade mit m = 2 durch (1 | 5)?",
+     "Welche Gleichung hat die Gerade durch (0 | 0) und (1 | 4)?",
+     "Welche Steigung haben parallele Geraden?",
+     "Welche Gleichung hat die Gerade mit m = −1 und b = 3?"
+    ],
+    "steps": [
+     "Berechne m aus den Differenzen der y- und x-Werte.",
+     "Setze m und einen Punkt in y = mx + b ein.",
+     "Löse die Gleichung nach b auf.",
+     "Schreibe die Gleichung auf und prüfe mit dem zweiten Punkt."
+    ],
+    "answers": [
+     "2",
+     "3",
+     "y = 4x",
+     "die gleiche",
+     "y = −x + 3"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l08": {
+   "de": {
+    "title": "Nullstellen und Schnittpunkte von Geraden",
+    "theory": "Die Nullstelle einer Funktion ist der x-Wert, an dem der Graph die x-Achse schneidet: f(x) = 0. Für f(x) = mx + b ist x₀ = −b : m. Den Schnittpunkt zweier Geraden findet man durch Gleichsetzen der Funktionsterme.",
+    "sample": "f(x) = 2x − 6 und g(x) = −x + 3.",
+    "worked": "Nullstelle von f: 2x − 6 = 0, x = 3. Schnittpunkt: 2x − 6 = −x + 3, 3x = 9, x = 3; y = 0. Die Geraden schneiden sich in S(3 | 0), also genau in der Nullstelle von f.",
+    "exercises": [
+     "Bestimme die Nullstelle von f(x) = 4x + 10.",
+     "Bestimme die Nullstelle von f(x) = −0,5x + 2.",
+     "Berechne den Schnittpunkt von y = x + 1 und y = 3x − 5.",
+     "Haben y = 2x + 1 und y = 2x − 3 einen Schnittpunkt?",
+     "Zwei Tarife: 10 € + 0,05 €/min und 0,15 €/min. Ab wann ist der erste günstiger?"
+    ],
+    "test": [
+     "Welche Nullstelle hat f(x) = x − 7?",
+     "Welche Nullstelle hat f(x) = 3x + 6?",
+     "Wie heißt der Schnittpunkt von y = x und y = −x?",
+     "Wie viele Schnittpunkte haben zwei verschiedene parallele Geraden?",
+     "Welche Nullstelle hat f(x) = −2x + 8?"
+    ],
+    "steps": [
+     "Setze für die Nullstelle f(x) = 0.",
+     "Löse die Gleichung nach x auf.",
+     "Für Schnittpunkte setze beide Funktionsterme gleich.",
+     "Berechne y durch Einsetzen von x in eine Gleichung."
+    ],
+    "answers": [
+     "x = 7",
+     "x = −2",
+     "(0 | 0)",
+     "keinen",
+     "x = 4"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l09": {
+   "de": {
+    "title": "Lineare Funktionen im Alltag",
+    "theory": "Viele Sachverhalte lassen sich durch lineare Funktionen beschreiben: Grundgebühr plus Preis pro Einheit, gleichmäßiges Füllen oder Leeren, Fahrten mit konstanter Geschwindigkeit. Der y-Achsenabschnitt ist der Startwert, die Steigung die Änderung pro Einheit.",
+    "sample": "Eine Kerze ist 24 cm lang und brennt pro Stunde 1,5 cm ab.",
+    "worked": "Länge h(t) = 24 − 1,5t (t in Stunden). Nach 6 Stunden: 24 − 9 = 15 cm. Abgebrannt ist sie bei 24 − 1,5t = 0, also nach t = 16 Stunden.",
+    "exercises": [
+     "Ein Taxi kostet 4 € Grundpreis und 1,80 € pro km. Stelle die Funktion auf.",
+     "Ein Pool mit 2 000 l wird mit 250 l pro Minute befüllt. Wann sind 12 000 l erreicht?",
+     "Ein Handy verliert 8 % Akku pro Stunde. Wann ist es leer?",
+     "Zeichne den Graphen zur Kerze.",
+     "Vergleiche zwei Fitnessstudio-Tarife mit Graphen."
+    ],
+    "test": [
+     "Welcher Startwert gehört zu f(x) = 30 + 2x?",
+     "Wie viel kostet die Taxifahrt aus dem Beispiel bei 10 km?",
+     "Was bedeutet die Steigung −1,5 bei der Kerze?",
+     "Wie lang ist die Kerze nach 4 Stunden?",
+     "Was beschreibt die Nullstelle bei der Kerze?"
+    ],
+    "steps": [
+     "Bestimme den Startwert als y-Achsenabschnitt b.",
+     "Bestimme die Änderung pro Einheit als Steigung m.",
+     "Stelle f(x) = mx + b auf.",
+     "Berechne gesuchte Werte und deute sie im Sachzusammenhang."
+    ],
+    "answers": [
+     "30",
+     "22 €",
+     "Sie wird pro Stunde 1,5 cm kürzer.",
+     "18 cm",
+     "den Zeitpunkt, an dem sie abgebrannt ist"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l10": {
+   "de": {
+    "title": "Gleichungssysteme grafisch lösen",
+    "theory": "Zwei lineare Gleichungen mit zwei Variablen bilden ein lineares Gleichungssystem (LGS). Jede Gleichung beschreibt eine Gerade. Die Lösung ist der Schnittpunkt. Es gibt genau eine Lösung (Geraden schneiden sich), keine Lösung (parallel) oder unendlich viele (identische Geraden).",
+    "sample": "I: y = x + 1, II: y = −2x + 7.",
+    "worked": "Beide Geraden zeichnen: Sie schneiden sich in (2 | 3). Probe: 3 = 2 + 1 und 3 = −4 + 7. Die Lösung ist x = 2, y = 3.",
+    "exercises": [
+     "Löse grafisch: y = 2x − 1 und y = −x + 5.",
+     "Löse grafisch: y = 0,5x + 2 und y = 0,5x − 1. Was fällt auf?",
+     "Forme 2x + y = 6 in die Form y = ... um.",
+     "Löse grafisch: x + y = 4 und x − y = 2.",
+     "Erfinde ein LGS mit unendlich vielen Lösungen."
+    ],
+    "test": [
+     "Wie viele Lösungen hat ein LGS mit parallelen Geraden?",
+     "Was ist die grafische Lösung eines LGS?",
+     "Ist (1 | 2) eine Lösung von y = x + 1 und y = 2x?",
+     "Wie lautet x + y = 5 nach y umgeformt?",
+     "Wie viele Lösungen hat ein LGS mit zwei identischen Geraden?"
+    ],
+    "steps": [
+     "Forme beide Gleichungen in die Form y = mx + b um.",
+     "Zeichne beide Geraden in ein Koordinatensystem.",
+     "Lies den Schnittpunkt ab.",
+     "Mache die Probe in beiden Gleichungen."
+    ],
+    "answers": [
+     "keine",
+     "der Schnittpunkt der Geraden",
+     "Ja",
+     "y = 5 − x",
+     "unendlich viele"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l11": {
+   "de": {
+    "title": "Gleichsetzungs- und Einsetzungsverfahren",
+    "theory": "Gleichsetzungsverfahren: Beide Gleichungen nach derselben Variablen auflösen und gleichsetzen. Einsetzungsverfahren: Eine Gleichung nach einer Variablen auflösen und den Term in die andere einsetzen. In beiden Fällen entsteht eine Gleichung mit nur einer Variablen.",
+    "sample": "I: y = 3x − 2, II: 2x + y = 13.",
+    "worked": "Einsetzen von I in II: 2x + (3x − 2) = 13, also 5x = 15, x = 3. Dann y = 3 · 3 − 2 = 7. Lösung (3 | 7). Probe in II: 6 + 7 = 13.",
+    "exercises": [
+     "Löse mit dem Gleichsetzungsverfahren: y = 2x + 3, y = −x + 9.",
+     "Löse mit dem Einsetzungsverfahren: x = 2y, x + y = 18.",
+     "Löse: y = 4x − 1 und 3x + 2y = 20.",
+     "Löse: x = y + 5 und 2x − 3y = 7.",
+     "Welches Verfahren bietet sich bei y = ... und y = ... an?"
+    ],
+    "test": [
+     "Welche Lösung hat y = x und y = 6 − x?",
+     "Welche Lösung hat y = 2x und x + y = 9?",
+     "Welches Verfahren nutzt man, wenn beide Gleichungen nach y aufgelöst sind?",
+     "Welche Lösung hat x = 4 und y = 2x − 1?",
+     "Welche Lösung hat y = x + 2 und y = 3x?"
+    ],
+    "steps": [
+     "Löse eine oder beide Gleichungen nach einer Variablen auf.",
+     "Setze gleich oder setze den Term in die andere Gleichung ein.",
+     "Löse die entstandene Gleichung mit einer Variablen.",
+     "Berechne die zweite Variable und mache die Probe."
+    ],
+    "answers": [
+     "(3 | 3)",
+     "(3 | 6)",
+     "das Gleichsetzungsverfahren",
+     "(4 | 7)",
+     "(1 | 3)"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l12": {
+   "de": {
+    "title": "Additionsverfahren",
+    "theory": "Beim Additionsverfahren multipliziert man die Gleichungen so, dass vor einer Variablen entgegengesetzte Zahlen stehen. Addiert man dann beide Gleichungen, fällt diese Variable weg. Das Verfahren ist günstig, wenn beide Gleichungen in der Form ax + by = c stehen.",
+    "sample": "I: 3x + 2y = 16, II: 5x − 2y = 8.",
+    "worked": "Die y-Terme sind schon entgegengesetzt. I + II: 8x = 24, x = 3. In I: 9 + 2y = 16, y = 3,5. Lösung (3 | 3,5).",
+    "exercises": [
+     "Löse: x + y = 10 und x − y = 4.",
+     "Löse: 2x + 3y = 12 und 4x − 3y = 6.",
+     "Löse: 3x + 4y = 18 und 2x + y = 7 (II mit −4 multiplizieren).",
+     "Löse: 5x − 2y = 1 und 3x + 5y = 13.",
+     "Wann führt das Additionsverfahren zu 0 = 5? Was bedeutet das?"
+    ],
+    "test": [
+     "Welche Lösung hat x + y = 8 und x − y = 2?",
+     "Was entsteht bei 2x + y = 7 plus 3x − y = 8?",
+     "Mit welcher Zahl multipliziert man x + 2y = 5, um 3x − 6y = 1 zu ergänzen?",
+     "Was bedeutet 0 = 0 am Ende der Rechnung?",
+     "Was bedeutet 0 = 3 am Ende der Rechnung?"
+    ],
+    "steps": [
+     "Ordne beide Gleichungen in die Form ax + by = c.",
+     "Multipliziere so, dass vor einer Variablen Gegenzahlen stehen.",
+     "Addiere die Gleichungen und löse nach der anderen Variablen.",
+     "Setze ein, berechne die zweite Variable und mache die Probe."
+    ],
+    "answers": [
+     "(5 | 3)",
+     "5x = 15",
+     "mit 3",
+     "unendlich viele Lösungen",
+     "keine Lösung"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l13": {
+   "de": {
+    "title": "Sachaufgaben mit Gleichungssystemen",
+    "theory": "Viele Aufgaben enthalten zwei Unbekannte: Preise, Anzahlen, Mischungen, Alter. Man legt zwei Variablen fest, übersetzt zwei Informationen in zwei Gleichungen, löst das LGS mit einem passenden Verfahren und prüft am Text.",
+    "sample": "Im Kino kosten 2 Erwachsenen- und 3 Kinderkarten 40 €, 1 Erwachsenen- und 4 Kinderkarten 35 €.",
+    "worked": "x Erwachsenenpreis, y Kinderpreis. I: 2x + 3y = 40, II: x + 4y = 35. Aus II: x = 35 − 4y. In I: 70 − 8y + 3y = 40, y = 6, x = 11. Erwachsene 11 €, Kinder 6 €.",
+    "exercises": [
+     "Zwei Zahlen haben die Summe 50 und die Differenz 14. Welche Zahlen?",
+     "Auf einem Hof gibt es Hühner und Kaninchen: 30 Köpfe, 84 Beine. Wie viele Tiere jeder Art?",
+     "3 Hefte und 2 Stifte kosten 5,10 €, 1 Heft und 4 Stifte 4,70 €. Preise?",
+     "Ein Rechteck hat 46 cm Umfang; die Länge ist 5 cm größer als die Breite. Maße?",
+     "Mutter ist heute dreimal so alt wie ihr Sohn, in 12 Jahren doppelt so alt. Alter?"
+    ],
+    "test": [
+     "Welche zwei Zahlen haben die Summe 20 und die Differenz 4?",
+     "Wie viele Hühner sind es bei 10 Köpfen und 28 Beinen (Hühner und Kaninchen)?",
+     "Wie viele Gleichungen braucht man für zwei Unbekannte?",
+     "Welche zwei Zahlen haben Summe 15 und die eine ist doppelt so groß wie die andere?",
+     "Was kostet ein Apfel, wenn 2 Äpfel und 1 Birne 1,30 € und 1 Apfel und 1 Birne 0,90 € kosten?"
+    ],
+    "steps": [
+     "Lege fest, wofür x und y stehen.",
+     "Stelle aus zwei Informationen zwei Gleichungen auf.",
+     "Löse das LGS mit einem passenden Verfahren.",
+     "Prüfe am Text und antworte in einem Satz."
+    ],
+    "answers": [
+     "12 und 8",
+     "6",
+     "zwei",
+     "10 und 5",
+     "0,40 €"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l14": {
+   "de": {
+    "title": "Flächeninhalt von Parallelogramm und Dreieck",
+    "theory": "Ein Parallelogramm lässt sich durch Abschneiden und Verschieben in ein Rechteck verwandeln: A = g · h (Grundseite mal zugehörige Höhe). Ein Dreieck ist ein halbes Parallelogramm: A = g · h : 2. Die Höhe steht immer senkrecht auf der Grundseite.",
+    "sample": "Ein Dreieck hat die Grundseite g = 8 cm und die Höhe h = 5 cm.",
+    "worked": "A = 8 cm · 5 cm : 2 = 20 cm². Das passende Parallelogramm hätte 40 cm², das Dreieck ist genau die Hälfte.",
+    "exercises": [
+     "Berechne A eines Parallelogramms mit g = 7 cm und h = 4,5 cm.",
+     "Berechne A eines Dreiecks mit g = 12 m und h = 9 m.",
+     "Ein Dreieck hat A = 30 cm² und g = 10 cm. Wie hoch ist es?",
+     "Zeichne ein stumpfwinkliges Dreieck und seine Höhe außerhalb.",
+     "Berechne A eines rechtwinkligen Dreiecks mit den Katheten 6 cm und 8 cm."
+    ],
+    "test": [
+     "Wie groß ist A bei einem Parallelogramm mit g = 5 cm und h = 3 cm?",
+     "Wie groß ist A bei einem Dreieck mit g = 6 cm und h = 4 cm?",
+     "Wie hoch ist ein Parallelogramm mit A = 24 cm² und g = 8 cm?",
+     "Welche Lage hat die Höhe zur Grundseite?",
+     "Wie groß ist A bei einem rechtwinkligen Dreieck mit Katheten 3 cm und 4 cm?"
+    ],
+    "steps": [
+     "Wähle eine Grundseite.",
+     "Zeichne oder bestimme die zugehörige Höhe (senkrecht).",
+     "Multipliziere g mit h; beim Dreieck halbiere das Ergebnis.",
+     "Gib das Ergebnis in Flächeneinheiten an."
+    ],
+    "answers": [
+     "15 cm²",
+     "12 cm²",
+     "3 cm",
+     "senkrecht",
+     "6 cm²"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l15": {
+   "de": {
+    "title": "Flächeninhalt von Trapez und Vielecken",
+    "theory": "Ein Trapez hat zwei parallele Seiten a und c. Sein Flächeninhalt ist A = (a + c) : 2 · h. Vielecke zerlegt man in Dreiecke, Rechtecke und Trapeze oder ergänzt sie zu einer größeren Figur und zieht ab.",
+    "sample": "Ein Trapez mit a = 10 cm, c = 6 cm und h = 4 cm.",
+    "worked": "Mittelwert der parallelen Seiten: (10 + 6) : 2 = 8 cm. A = 8 cm · 4 cm = 32 cm².",
+    "exercises": [
+     "Berechne A eines Trapezes mit a = 12 m, c = 8 m, h = 5 m.",
+     "Berechne A eines Drachens mit den Diagonalen 6 cm und 10 cm.",
+     "Zerlege ein L-förmiges Grundstück und berechne seinen Flächeninhalt.",
+     "Ein Trapez hat A = 45 cm², a = 11 cm und c = 7 cm. Höhe?",
+     "Berechne A eines Vielecks im Koordinatensystem mit Ecken (0|0), (6|0), (6|4), (2|6), (0|4)."
+    ],
+    "test": [
+     "Wie groß ist A bei einem Trapez mit a = 8, c = 4 und h = 3 (cm)?",
+     "Welche Seiten sind beim Trapez parallel?",
+     "Wie groß ist A bei einer Raute mit Diagonalen 4 cm und 6 cm?",
+     "Wie groß ist der Mittelwert von 9 cm und 5 cm?",
+     "Ist ein Rechteck ein besonderes Trapez?"
+    ],
+    "steps": [
+     "Erkenne die parallelen Seiten a und c.",
+     "Bilde ihren Mittelwert (a + c) : 2.",
+     "Multipliziere mit der Höhe h.",
+     "Bei Vielecken: zerlegen, Teilflächen berechnen, addieren."
+    ],
+    "answers": [
+     "18 cm²",
+     "a und c",
+     "12 cm²",
+     "7 cm",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l16": {
+   "de": {
+    "title": "Kreisumfang und Kreiszahl π",
+    "theory": "Bei jedem Kreis ist das Verhältnis von Umfang zu Durchmesser gleich: u : d = π ≈ 3,14. Daraus folgt u = π · d = 2 · π · r. Die Kreiszahl π ist eine irrationale Zahl mit unendlich vielen, nicht periodischen Nachkommastellen.",
+    "sample": "Ein Fahrradreifen hat den Durchmesser 70 cm.",
+    "worked": "u = π · 70 cm ≈ 219,9 cm. Bei einer Umdrehung rollt das Rad also etwa 2,2 m weit; für 1 km braucht es etwa 1000 : 2,2 ≈ 455 Umdrehungen.",
+    "exercises": [
+     "Berechne u für r = 5 cm.",
+     "Berechne u für d = 1,2 m.",
+     "Ein Kreis hat u = 31,4 cm. Wie groß ist d?",
+     "Miss Umfang und Durchmesser von drei runden Gegenständen und berechne u : d.",
+     "Wie weit kommt ein Rad mit d = 60 cm bei 100 Umdrehungen?"
+    ],
+    "test": [
+     "Wie lautet die Formel für den Kreisumfang mit d?",
+     "Wie groß ist u ungefähr bei d = 10 cm?",
+     "Wie groß ist d bei u ≈ 62,8 cm?",
+     "Ist π eine rationale Zahl?",
+     "Wie groß ist u bei r = 1 m ungefähr?"
+    ],
+    "steps": [
+     "Entscheide, ob r oder d gegeben ist.",
+     "Nutze u = π · d oder u = 2 · π · r.",
+     "Rechne mit π ≈ 3,14 oder der π-Taste.",
+     "Runde sinnvoll und gib die Einheit an."
+    ],
+    "answers": [
+     "u = π · d",
+     "31,4 cm",
+     "20 cm",
+     "Nein",
+     "6,28 m"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l17": {
+   "de": {
+    "title": "Flächeninhalt des Kreises",
+    "theory": "Der Flächeninhalt eines Kreises ist A = π · r². Man kann das veranschaulichen, indem man den Kreis in viele Sektoren zerlegt und sie zu einem fast-Rechteck mit den Seiten π · r und r umlegt. Für Kreisringe gilt A = π · (R² − r²).",
+    "sample": "Eine runde Pizza hat 30 cm Durchmesser.",
+    "worked": "r = 15 cm. A = π · 15² ≈ 3,14 · 225 ≈ 707 cm². Zwei Pizzen mit 21 cm Durchmesser haben zusammen nur etwa 2 · 346 = 692 cm².",
+    "exercises": [
+     "Berechne A für r = 4 cm.",
+     "Berechne A für d = 12 m.",
+     "Ein Kreis hat A = 50,24 cm². Wie groß ist r?",
+     "Berechne den Flächeninhalt eines Kreisrings mit R = 5 cm und r = 3 cm.",
+     "Wie verändert sich A, wenn man den Radius verdoppelt?"
+    ],
+    "test": [
+     "Wie lautet die Formel für den Kreisflächeninhalt?",
+     "Wie groß ist A ungefähr bei r = 10 cm?",
+     "Wie groß ist A bei r = 1 cm ungefähr?",
+     "Um welchen Faktor wächst A, wenn r verdreifacht wird?",
+     "Wie groß ist r bei A = π · 49 cm²?"
+    ],
+    "steps": [
+     "Bestimme den Radius (halber Durchmesser).",
+     "Quadriere den Radius.",
+     "Multipliziere mit π.",
+     "Gib das Ergebnis in Flächeneinheiten an."
+    ],
+    "answers": [
+     "A = π · r²",
+     "314 cm²",
+     "3,14 cm²",
+     "um den Faktor 9",
+     "7 cm"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l18": {
+   "de": {
+    "title": "Kreisausschnitt und Kreisbogen",
+    "theory": "Ein Kreisausschnitt (Sektor) mit Mittelpunktswinkel α ist der Anteil α/360° des ganzen Kreises. Fläche: A = π · r² · α/360°. Länge des zugehörigen Kreisbogens: b = 2 · π · r · α/360°.",
+    "sample": "Ein Rasensprenger mit 6 m Reichweite dreht sich um 120°.",
+    "worked": "Anteil 120°/360° = 1/3. Bewässerte Fläche: A = π · 36 · 1/3 ≈ 37,7 m². Bogenlänge am Rand: b = 2 · π · 6 · 1/3 ≈ 12,6 m.",
+    "exercises": [
+     "Berechne A eines Sektors mit r = 10 cm und α = 90°.",
+     "Berechne b für r = 5 cm und α = 72°.",
+     "Ein Pizzastück ist 1/8 einer Pizza mit d = 32 cm. Fläche?",
+     "Welcher Winkel gehört zu einem Sektor mit A = 1/6 der Kreisfläche?",
+     "Ein Scheibenwischer (Länge 50 cm) überstreicht 110°. Welche Fläche?"
+    ],
+    "test": [
+     "Welcher Anteil des Kreises ist ein Sektor mit 90°?",
+     "Welcher Anteil des Kreises ist ein Sektor mit 45°?",
+     "Wie lang ist der Bogen eines Halbkreises mit r = 1 cm ungefähr?",
+     "Welchen Winkel hat ein Viertelkreis?",
+     "Wie groß ist ein Halbkreis mit r = 10 cm ungefähr?"
+    ],
+    "steps": [
+     "Bestimme den Anteil α/360°.",
+     "Berechne die ganze Kreisfläche oder den ganzen Umfang.",
+     "Multipliziere mit dem Anteil.",
+     "Gib das Ergebnis mit der passenden Einheit an."
+    ],
+    "answers": [
+     "1/4",
+     "1/8",
+     "3,14 cm",
+     "90°",
+     "157 cm²"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l19": {
+   "de": {
+    "title": "Prismen: Netz und Oberfläche",
+    "theory": "Ein Prisma hat zwei deckungsgleiche, parallele Grundflächen (Vielecke) und rechteckige Seitenflächen. Die Seitenflächen bilden zusammen den Mantel: M = u · h (Umfang der Grundfläche mal Höhe). Oberfläche: O = 2 · G + M.",
+    "sample": "Ein dreiseitiges Prisma hat ein rechtwinkliges Dreieck mit 3 cm, 4 cm, 5 cm als Grundfläche und die Höhe 10 cm.",
+    "worked": "G = 3 · 4 : 2 = 6 cm². u = 3 + 4 + 5 = 12 cm, M = 12 · 10 = 120 cm². O = 2 · 6 + 120 = 132 cm².",
+    "exercises": [
+     "Zeichne das Netz eines dreiseitigen Prismas.",
+     "Berechne O eines Prismas mit quadratischer Grundfläche (a = 5 cm) und h = 8 cm.",
+     "Berechne O eines sechsseitigen Prismas, wenn G = 41,6 cm², a = 4 cm und h = 10 cm.",
+     "Ist ein Quader ein Prisma? Begründe.",
+     "Ein Zelt hat die Form eines dreiseitigen Prismas. Wie viel Stoff braucht man ohne Boden?"
+    ],
+    "test": [
+     "Wie viele Grundflächen hat ein Prisma?",
+     "Welche Form haben die Seitenflächen eines geraden Prismas?",
+     "Wie berechnet man den Mantel eines Prismas?",
+     "Wie viele Flächen hat ein dreiseitiges Prisma?",
+     "Wie lautet die Formel für die Oberfläche eines Prismas?"
+    ],
+    "steps": [
+     "Bestimme Form und Flächeninhalt der Grundfläche G.",
+     "Berechne den Umfang u der Grundfläche.",
+     "Berechne den Mantel M = u · h.",
+     "Addiere: O = 2 · G + M."
+    ],
+    "answers": [
+     "zwei",
+     "Rechtecke",
+     "M = u · h",
+     "fünf",
+     "O = 2 · G + M"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l20": {
+   "de": {
+    "title": "Volumen von Prismen",
+    "theory": "Das Volumen eines Prismas ist Grundfläche mal Höhe: V = G · h. Beim Quader ist das V = a · b · c. Volumen und Fassungsvermögen hängen zusammen: 1 dm³ = 1 l, 1 cm³ = 1 ml.",
+    "sample": "Ein Swimmingpool hat einen trapezförmigen Querschnitt (Tiefe 1 m bis 2 m, Länge 20 m) und ist 8 m breit.",
+    "worked": "G = (1 + 2) : 2 · 20 = 30 m². V = 30 m² · 8 m = 240 m³ = 240 000 l.",
+    "exercises": [
+     "Berechne V eines Prismas mit G = 18 cm² und h = 7 cm.",
+     "Berechne V eines dreiseitigen Prismas: Dreieck g = 6 cm, h_D = 4 cm, Prismenhöhe 15 cm.",
+     "Ein Prisma hat V = 360 cm³ und G = 45 cm². Höhe?",
+     "Wie viele Liter passen in einen Quader mit 50 cm · 30 cm · 40 cm?",
+     "Ein Dachboden hat einen dreieckigen Querschnitt (Breite 8 m, Höhe 3 m) und ist 12 m lang. Volumen?"
+    ],
+    "test": [
+     "Wie lautet die Volumenformel für ein Prisma?",
+     "Wie viele Liter sind 1 m³?",
+     "Wie groß ist V bei G = 10 cm² und h = 6 cm?",
+     "Wie viele ml sind 1 cm³?",
+     "Wie groß ist V eines Würfels mit a = 3 cm?"
+    ],
+    "steps": [
+     "Erkenne die Grundfläche (sie liegt parallel zweimal vor).",
+     "Berechne G mit der passenden Flächenformel.",
+     "Multipliziere mit der Höhe des Prismas.",
+     "Rechne bei Bedarf in Liter um."
+    ],
+    "answers": [
+     "V = G · h",
+     "1 000 l",
+     "60 cm³",
+     "1 ml",
+     "27 cm³"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l21": {
+   "de": {
+    "title": "Zylinder: Oberfläche und Volumen",
+    "theory": "Ein Zylinder ist wie ein Prisma mit Kreisen als Grundflächen. Volumen: V = π · r² · h. Der Mantel ist abgewickelt ein Rechteck mit den Seiten 2πr und h: M = 2 · π · r · h. Oberfläche: O = 2 · π · r² + 2 · π · r · h.",
+    "sample": "Eine Konservendose hat r = 4 cm und h = 11 cm.",
+    "worked": "V = π · 16 · 11 ≈ 553 cm³ ≈ 0,55 l. M = 2 · π · 4 · 11 ≈ 276 cm². O ≈ 2 · 50,3 + 276 ≈ 377 cm² Blech.",
+    "exercises": [
+     "Berechne V eines Zylinders mit r = 5 cm und h = 10 cm.",
+     "Berechne O eines Zylinders mit d = 8 cm und h = 12 cm.",
+     "Ein zylindrisches Glas mit r = 3 cm soll 250 ml fassen. Wie hoch muss es sein?",
+     "Wie viel Papier braucht man für das Etikett einer Dose mit d = 7 cm und h = 10 cm?",
+     "Ein Regenfass hat d = 60 cm und h = 90 cm. Wie viele Liter fasst es?"
+    ],
+    "test": [
+     "Wie lautet die Volumenformel für den Zylinder?",
+     "Welche Form hat der abgewickelte Mantel eines Zylinders?",
+     "Wie lang ist die eine Seite des Mantelrechtecks?",
+     "Wie groß ist V ungefähr bei r = 1 dm und h = 1 dm?",
+     "Wie viele Grundflächen hat ein Zylinder?"
+    ],
+    "steps": [
+     "Bestimme den Radius r und die Höhe h.",
+     "Berechne die Grundfläche G = π · r².",
+     "Berechne das Volumen mit V = G · h.",
+     "Oberfläche: zwei Kreise plus Mantel 2πrh."
+    ],
+    "answers": [
+     "V = π · r² · h",
+     "Rechteck",
+     "2 · π · r",
+     "3,14 l",
+     "zwei"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l22": {
+   "de": {
+    "title": "Zusammengesetzte Körper und Hohlzylinder",
+    "theory": "Zusammengesetzte Körper zerlegt man in bekannte Teilkörper (Quader, Prismen, Zylinder), berechnet deren Volumen und addiert oder subtrahiert. Ein Hohlzylinder (Rohr) ist ein großer Zylinder minus ein kleiner: V = π · (R² − r²) · h.",
+    "sample": "Ein Betonrohr ist 2 m lang, außen hat es den Radius 30 cm, innen 25 cm.",
+    "worked": "V = π · (0,3² − 0,25²) · 2 = π · (0,09 − 0,0625) · 2 = π · 0,055 ≈ 0,173 m³ Beton.",
+    "exercises": [
+     "Berechne V eines Rohrs mit R = 5 cm, r = 4 cm, h = 100 cm.",
+     "Ein Haus besteht aus einem Quader (10 m · 8 m · 6 m) und einem dreiseitigen Prisma als Dach (Höhe 3 m). Volumen?",
+     "Aus einem Würfel (a = 10 cm) wird ein Zylinder (r = 3 cm) gebohrt. Restvolumen?",
+     "Ein Silo ist ein Zylinder mit aufgesetztem Halbzylinder. Erfinde Maße und berechne.",
+     "Wie schwer ist das Betonrohr aus dem Beispiel bei 2,4 t pro m³?"
+    ],
+    "test": [
+     "Wie berechnet man das Volumen eines Hohlzylinders?",
+     "Wie viel cm³ bleiben, wenn man aus 1 000 cm³ ein Loch von 200 cm³ bohrt?",
+     "Addiert oder subtrahiert man beim Aufsetzen eines Körpers?",
+     "Wie groß ist R² − r² bei R = 5 und r = 3?",
+     "Wie viele Liter sind 0,5 m³?"
+    ],
+    "steps": [
+     "Zerlege den Körper in bekannte Teilkörper.",
+     "Berechne das Volumen jedes Teilkörpers.",
+     "Addiere angesetzte und subtrahiere ausgeschnittene Teile.",
+     "Rechne in eine sinnvolle Einheit um."
+    ],
+    "answers": [
+     "V = π · (R² − r²) · h",
+     "800 cm³",
+     "Man addiert.",
+     "16",
+     "500 l"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l23": {
+   "de": {
+    "title": "Baumdiagramme und Pfadregeln",
+    "theory": "Mehrstufige Zufallsexperimente stellt man mit Baumdiagrammen dar. An den Ästen stehen die Wahrscheinlichkeiten. 1. Pfadregel (Produktregel): Die Wahrscheinlichkeit eines Pfades ist das Produkt der Wahrscheinlichkeiten entlang des Pfades. 2. Pfadregel (Summenregel): Gehören mehrere Pfade zu einem Ereignis, addiert man ihre Wahrscheinlichkeiten.",
+    "sample": "Eine Münze wird zweimal geworfen. P(mindestens einmal Kopf)?",
+    "worked": "Pfade: KK, KZ, ZK, ZZ, jeweils 1/2 · 1/2 = 1/4. Zu „mindestens einmal Kopf“ gehören KK, KZ, ZK: 3 · 1/4 = 3/4. Schneller: 1 − P(ZZ) = 1 − 1/4 = 3/4.",
+    "exercises": [
+     "Zeichne das Baumdiagramm für zweimaliges Würfeln mit den Ergebnissen „6“ und „keine 6“.",
+     "Berechne P(zweimal 6).",
+     "Urne mit 3 roten und 2 blauen Kugeln, zweimal mit Zurücklegen: P(beide rot)?",
+     "Dieselbe Urne ohne Zurücklegen: P(beide rot)?",
+     "Berechne P(genau eine 6) bei zweimaligem Würfeln."
+    ],
+    "test": [
+     "Wie groß ist P(zweimal Kopf) bei zwei Münzwürfen?",
+     "Welche Regel nutzt man entlang eines Pfades?",
+     "Welche Regel nutzt man für mehrere Pfade?",
+     "Wie groß ist P(keine 6) bei einem Wurf?",
+     "Wie groß ist P(dreimal Zahl) bei drei Münzwürfen?"
+    ],
+    "steps": [
+     "Zeichne für jede Stufe die möglichen Ergebnisse als Äste.",
+     "Schreibe die Wahrscheinlichkeiten an die Äste.",
+     "Multipliziere entlang eines Pfades.",
+     "Addiere die Pfade, die zum gesuchten Ereignis gehören."
+    ],
+    "answers": [
+     "1/4",
+     "Produktregel",
+     "Summenregel",
+     "5/6",
+     "1/8"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l24": {
+   "de": {
+    "title": "Gegenereignis und „mindestens einmal“",
+    "theory": "Das Gegenereignis Ē tritt genau dann ein, wenn E nicht eintritt. Es gilt P(Ē) = 1 − P(E). Fragen nach „mindestens einmal“ löst man meist schneller über das Gegenereignis „kein einziges Mal“.",
+    "sample": "Dreimal würfeln: P(mindestens eine 6)?",
+    "worked": "Gegenereignis: dreimal keine 6, P = (5/6)³ = 125/216. Also P(mindestens eine 6) = 1 − 125/216 = 91/216 ≈ 42 %.",
+    "exercises": [
+     "Gib das Gegenereignis an: „Mindestens zwei Treffer bei drei Würfen“.",
+     "P(mindestens einmal Kopf) bei vier Münzwürfen?",
+     "Ein Glücksrad zeigt mit 20 % Gewinn. P(mindestens ein Gewinn bei zwei Drehungen)?",
+     "Begründe, warum P(E) + P(Ē) = 1 gilt.",
+     "Wie oft muss man würfeln, damit P(mindestens eine 6) über 50 % liegt?"
+    ],
+    "test": [
+     "Wie groß ist P(Ē), wenn P(E) = 0,3?",
+     "Was ist das Gegenereignis von „gerade Zahl“ beim Würfel?",
+     "Wie groß ist P(keine 6) bei zwei Würfen?",
+     "Wie groß ist P(mindestens einmal Kopf) bei zwei Würfen?",
+     "Wie groß ist P(E), wenn P(Ē) = 1/4?"
+    ],
+    "steps": [
+     "Formuliere das Gegenereignis in Worten.",
+     "Berechne dessen Wahrscheinlichkeit mit den Pfadregeln.",
+     "Ziehe das Ergebnis von 1 ab.",
+     "Prüfe, ob das Ergebnis zwischen 0 und 1 liegt."
+    ],
+    "answers": [
+     "0,7",
+     "ungerade Zahl",
+     "25/36",
+     "3/4",
+     "3/4"
+    ]
+   }
+  },
+  "eu-year-de-lower-8-l25": {
+   "de": {
+    "title": "Vierfeldertafel",
+    "theory": "Werden zwei Merkmale gleichzeitig untersucht (z. B. Brillenträger ja/nein und Mädchen/Junge), ordnet man die Daten in einer Vierfeldertafel. In den vier inneren Feldern stehen die Kombinationen, am Rand die Summen. Aus der Tafel lassen sich Anteile und Wahrscheinlichkeiten ablesen.",
+    "sample": "In einer Klasse mit 28 Kindern sind 15 Mädchen. 6 Mädchen und 4 Jungen tragen eine Brille.",
+    "worked": "Tafel: Mädchen mit Brille 6, ohne 9 (Summe 15); Jungen mit Brille 4, ohne 9 (Summe 13). Brille gesamt 10, ohne 18. P(zufällig gewähltes Kind trägt Brille) = 10/28 ≈ 36 %.",
+    "exercises": [
+     "Vervollständige eine Vierfeldertafel mit den fehlenden Werten.",
+     "Wie viel Prozent der Jungen im Beispiel tragen eine Brille?",
+     "Erstelle eine Vierfeldertafel zu „Haustier ja/nein“ und „Geschwister ja/nein“ in deiner Klasse.",
+     "Ein Test: 200 Personen, 30 krank; 27 Kranke und 17 Gesunde positiv getestet. Tafel?",
+     "Wie groß ist im Beispiel P(Junge ohne Brille)?"
+    ],
+    "test": [
+     "Wie viele Felder enthält eine Vierfeldertafel innen?",
+     "Wie viele Kinder im Beispiel tragen keine Brille?",
+     "Wie viele Jungen sind im Beispiel?",
+     "Welche Zahl steht unten rechts in der Tafel?",
+     "Wie viele Mädchen ohne Brille gibt es im Beispiel?"
+    ],
+    "steps": [
+     "Lege die beiden Merkmale als Zeilen und Spalten fest.",
+     "Trage die gegebenen Werte ein.",
+     "Berechne fehlende Werte über die Zeilen- und Spaltensummen.",
+     "Lies Anteile ab und teile durch die passende Gesamtzahl."
+    ],
+    "answers": [
+     "vier",
+     "18",
+     "13",
+     "die Gesamtzahl",
+     "9"
+    ]
+   }
+  }
+ }
+}

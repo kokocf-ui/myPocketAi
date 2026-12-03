@@ -1,0 +1,925 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "6bfdb4603d2d34ee3d5386e88dd3c036f3e876ab1b7570a3a83a13c9202ef090",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-deutsch.pdf",
+ "sourceTitle": "Kerncurriculum gymnasiale Oberstufe Hessen (KCGO) Deutsch, Ausgabe 2024, Einführungsphase: E1 „Norm und Positionierung“ (Sprache als Medium, Moderne Epik, Positionen und Argumente, Schreibstrategien, Grammatik) und E2 „Konfrontation und Interaktion“ (Drama und Theater, Jugend im Sturm und Drang, Liebeslyrik, Lesestrategien, Formen der Selbstdarstellung); KMK-Bildungsstandards Allgemeine Hochschulreife Deutsch (2012). Reihenfolge nach gängigen zugelassenen Oberstufen-Lehrwerken; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 11 (Einführungsphase)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "E1.1 Sprache als Medium",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03"
+   ]
+  },
+  {
+   "title": "E1.2 Moderne Epik",
+   "keys": [
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05",
+    "eu-year-de-medium-11-l06"
+   ]
+  },
+  {
+   "title": "E1.3 Positionen und Argumente",
+   "keys": [
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09"
+   ]
+  },
+  {
+   "title": "E1.4 und E1.5 Schreiben und Grammatik",
+   "keys": [
+    "eu-year-de-medium-11-l10",
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13"
+   ]
+  },
+  {
+   "title": "E2.1 Drama und Theater",
+   "keys": [
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15",
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17"
+   ]
+  },
+  {
+   "title": "E2.2 Jugend im Sturm und Drang",
+   "keys": [
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20"
+   ]
+  },
+  {
+   "title": "E2.3 bis E2.5 Lyrik, Lesen und Selbstdarstellung",
+   "keys": [
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Sprachliche Zeichen und Bedeutung",
+    "theory": "Nach Ferdinand de Saussure besteht ein sprachliches Zeichen aus Lautbild (Signifikant, Bezeichnendes) und Vorstellung (Signifikat, Bezeichnetes). Die Verbindung ist arbiträr (willkürlich) und konventionell: Baum, tree und arbre bezeichnen dasselbe. Wörter haben eine Grundbedeutung (Denotation) und Nebenbedeutungen (Konnotation).",
+    "sample": "Denotation von „Heimat“: Ort, an dem man aufgewachsen ist. Konnotationen: Geborgenheit, Kindheit, aber auch Ausgrenzung, wenn das Wort politisch verwendet wird.",
+    "worked": "Die Konnotationen hängen von Sprecher, Kontext und Geschichte ab; deshalb kann dasselbe Wort sehr unterschiedlich wirken.",
+    "exercises": [
+     "Erkläre Saussures Zeichenmodell an einem eigenen Beispiel.",
+     "Sammle Konnotationen zu „Freiheit“.",
+     "Weise die Arbitrarität an drei Sprachen nach.",
+     "Untersuche die Konnotation eines Wortes in zwei Kontexten.",
+     "Erkläre, warum Lautmalereien eine Ausnahme sind."
+    ],
+    "test": [
+     "Was ist der Signifikant?",
+     "Was bedeutet arbiträr?",
+     "Was ist der Unterschied zwischen Denotation und Konnotation?",
+     "Welche Konnotationen hat „Heimat“?",
+     "Wer entwickelte das Zeichenmodell?"
+    ],
+    "steps": [
+     "Bestimme Lautbild und Vorstellung eines Wortes.",
+     "Prüfe die Beziehung zwischen beiden (willkürlich?).",
+     "Unterscheide Grund- und Nebenbedeutung im Kontext.",
+     "Achtung: Konnotationen sind oft kulturell und historisch geprägt."
+    ],
+    "answers": [
+     "Das Lautbild, das Bezeichnende.",
+     "Willkürlich, nicht naturgegeben.",
+     "Grundbedeutung gegenüber Nebenbedeutungen.",
+     "Geborgenheit, Kindheit, Ausgrenzung.",
+     "Ferdinand de Saussure."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Das Organonmodell von Karl Bühler",
+    "theory": "Karl Bühler (1934) beschreibt Sprache als Werkzeug (griech. organon) mit drei Funktionen: Darstellung (Bezug auf Gegenstände und Sachverhalte), Ausdruck (Sender zeigt Gefühle, Haltung) und Appell (Wirkung auf den Empfänger). Je nach Text überwiegt eine Funktion.",
+    "sample": "Wetterbericht: „Morgen wird es regnerisch.“ (Darstellung). Tagebuch: „Ich bin so erleichtert!“ (Ausdruck). Schild: „Bitte Rasen nicht betreten!“ (Appell).",
+    "worked": "Alle drei Funktionen sind meist zugleich vorhanden, doch in jedem Beispiel dominiert eine.",
+    "exercises": [
+     "Bestimme die dominante Funktion in fünf Äußerungen.",
+     "Vergleiche Bühler mit Schulz von Thun.",
+     "Analysiere eine Werbeanzeige mit dem Organonmodell.",
+     "Formuliere eine Äußerung, in der alle drei Funktionen deutlich sind.",
+     "Bewerte die Grenzen des Modells."
+    ],
+    "test": [
+     "Welche drei Funktionen nennt Bühler?",
+     "Was bedeutet „organon“?",
+     "Welche Funktion dominiert im Wetterbericht?",
+     "Welche Funktion dominiert im Verbotsschild?",
+     "Wann veröffentlichte Bühler sein Modell?"
+    ],
+    "steps": [
+     "Kläre, worüber gesprochen wird (Darstellung).",
+     "Prüfe, was der Sprecher von sich zeigt (Ausdruck).",
+     "Prüfe, was beim Empfänger bewirkt werden soll (Appell).",
+     "Achtung: Meist sind alle Funktionen gleichzeitig vorhanden."
+    ],
+    "answers": [
+     "Darstellung, Ausdruck, Appell.",
+     "Werkzeug.",
+     "Darstellung.",
+     "Appell.",
+     "1934."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Nähe- und Distanzsprache",
+    "theory": "Peter Koch und Wulf Oesterreicher unterscheiden das Medium (phonisch/grafisch) von der Konzeption (mündlich/schriftlich). Nähesprache (vertraut, spontan, dialogisch) und Distanzsprache (öffentlich, geplant, monologisch) bilden die Pole eines Kontinuums. Eine Chatnachricht ist grafisch, aber konzeptionell mündlich; ein Vortrag phonisch, aber konzeptionell schriftlich.",
+    "sample": "Chat: „hey, bin gleich da, sorry!!“ – Gerichtsurteil: „Die Klage wird als unbegründet abgewiesen.“",
+    "worked": "Beide sind geschrieben, aber der Chat steht nahe am Pol der Nähesprache, das Urteil am Pol der Distanzsprache.",
+    "exercises": [
+     "Ordne zehn Textsorten im Nähe-Distanz-Kontinuum an.",
+     "Unterscheide Medium und Konzeption bei einem Podcast.",
+     "Untersuche Merkmale konzeptioneller Mündlichkeit in Chats.",
+     "Wandle einen nähesprachlichen Text in Distanzsprache um.",
+     "Erörtere die Bedeutung des Modells für digitale Kommunikation."
+    ],
+    "test": [
+     "Was ist der Unterschied zwischen Medium und Konzeption?",
+     "Nenne Merkmale der Nähesprache.",
+     "Wo steht ein Gerichtsurteil?",
+     "Wie ist eine Chatnachricht einzuordnen?",
+     "Von wem stammt das Modell?"
+    ],
+    "steps": [
+     "Bestimme das Medium (gesprochen oder geschrieben).",
+     "Bestimme die Konzeption anhand von Situation und Sprache.",
+     "Ordne den Text im Kontinuum ein.",
+     "Achtung: Medium und Konzeption können auseinanderfallen."
+    ],
+    "answers": [
+     "Medium ist die Realisierung, Konzeption die sprachliche Gestaltung.",
+     "Vertraut, spontan, dialogisch.",
+     "Am Pol der Distanzsprache.",
+     "Grafisch, aber konzeptionell mündlich.",
+     "Von Peter Koch und Wulf Oesterreicher."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Erzähltheorie: Erzählinstanz und Fokalisierung",
+    "theory": "Die Erzähltheorie unterscheidet die Erzählinstanz (homodiegetisch: Erzähler ist Teil der Geschichte; heterodiegetisch: außerhalb) und die Fokalisierung (Nullfokalisierung: Erzähler weiß mehr als die Figuren; interne: Sicht einer Figur; externe: nur Äußeres). Diese Begriffe ergänzen Stanzels Erzählsituationen (auktorial, personal, Ich).",
+    "sample": "Interne Fokalisierung: „Er wusste nicht, wer anrief. Das Klingeln wurde lauter.“ – Nullfokalisierung: „Er ahnte nicht, dass es seine Schwester war, die ihn warnen wollte.“",
+    "worked": "Im ersten Satz kennen wir nur die Wahrnehmung der Figur; im zweiten weiß der Erzähler mehr als sie.",
+    "exercises": [
+     "Bestimme Erzählinstanz und Fokalisierung in drei Auszügen.",
+     "Schreibe eine Szene in externer Fokalisierung.",
+     "Vergleiche die Begriffe mit Stanzels Erzählsituationen.",
+     "Erkläre die Wirkung interner Fokalisierung.",
+     "Untersuche einen Fokalisierungswechsel in einem Roman."
+    ],
+    "test": [
+     "Was bedeutet homodiegetisch?",
+     "Was ist Nullfokalisierung?",
+     "Welche Fokalisierung zeigt der erste Beispielsatz?",
+     "Was zeigt die externe Fokalisierung?",
+     "Welche drei Erzählsituationen nennt Stanzel?"
+    ],
+    "steps": [
+     "Prüfe, ob der Erzähler Teil der Geschichte ist.",
+     "Prüfe, wie viel er im Verhältnis zur Figur weiß.",
+     "Benenne Instanz, Fokalisierung und Wirkung.",
+     "Achtung: Die Fokalisierung kann im Text wechseln."
+    ],
+    "answers": [
+     "Der Erzähler ist Teil der erzählten Welt.",
+     "Der Erzähler weiß mehr als die Figuren.",
+     "Interne Fokalisierung.",
+     "Nur äußerlich Wahrnehmbares.",
+     "Auktorial, personal, Ich-Erzählsituation."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Franz Kafka: „Die Verwandlung“",
+    "theory": "Kafkas Erzählung (1915) beginnt mit dem Satz: „Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.“ Gregor, bisher Ernährer der Familie, wird zur Last; die Familie wendet sich ab. Nach seinem Tod blüht sie auf.",
+    "sample": "Gregors erste Sorge gilt nicht seinem Körper, sondern dem verpassten Zug zur Arbeit.",
+    "worked": "Das Unglaubliche wird nüchtern erzählt – typisch kafkaesk. Gregors Sorge zeigt seine Entfremdung durch die Arbeit.",
+    "exercises": [
+     "Untersuche den ersten Satz der „Verwandlung“.",
+     "Beschreibe die Veränderung der Familie.",
+     "Deute die Verwandlung als Bild für Entfremdung.",
+     "Untersuche die Rolle der Schwester Grete.",
+     "Stelle verschiedene Deutungsansätze gegenüber."
+    ],
+    "test": [
+     "Wann erschien „Die Verwandlung“?",
+     "Wozu wird Gregor verwandelt?",
+     "Worum sorgt sich Gregor zuerst?",
+     "Wie reagiert die Familie nach seinem Tod?",
+     "Was bedeutet „kafkaesk“?"
+    ],
+    "steps": [
+     "Kläre Handlung und Figurenkonstellation.",
+     "Untersuche Erzählweise und Sprache.",
+     "Entwickle und belege Deutungen (biografisch, sozial, psychologisch).",
+     "Achtung: Die Verwandlung wird nie erklärt – das ist Teil der Wirkung."
+    ],
+    "answers": [
+     "1915.",
+     "Zu einem ungeheuren Ungeziefer.",
+     "Um den verpassten Zug zur Arbeit.",
+     "Sie blüht auf.",
+     "Rätselhaft-bedrohlich und zugleich nüchtern geschildert."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Erzählen in der Gegenwartsliteratur",
+    "theory": "Gegenwärtige Erzähltexte arbeiten oft mit fragmentierten Erzählstrukturen, unzuverlässigen Erzählern, Perspektivwechseln, Zeitsprüngen und Bezügen zu Medien. Ein unzuverlässiger Erzähler gibt Ereignisse widersprüchlich oder verzerrt wieder; der Leser muss misstrauisch lesen.",
+    "sample": "Ein Ich-Erzähler beteuert mehrfach, er sei „völlig ruhig“, während er Türen knallt und Nachrichten löscht.",
+    "worked": "Der Widerspruch zwischen Aussage und Handlung entlarvt ihn als unzuverlässig – die eigentliche Wahrheit liegt zwischen den Zeilen.",
+    "exercises": [
+     "Finde Signale eines unzuverlässigen Erzählers.",
+     "Untersuche eine fragmentierte Erzählstruktur.",
+     "Vergleiche eine moderne und eine klassische Erzählweise.",
+     "Schreibe einen kurzen Text mit unzuverlässigem Erzähler.",
+     "Diskutiert die Wirkung von Zeitsprüngen."
+    ],
+    "test": [
+     "Was ist ein unzuverlässiger Erzähler?",
+     "Woran erkennt man ihn im Beispiel?",
+     "Nenne zwei Merkmale moderner Erzählweise.",
+     "Was verlangt ein unzuverlässiger Erzähler vom Leser?",
+     "Was ist fragmentiertes Erzählen?"
+    ],
+    "steps": [
+     "Achte auf Widersprüche zwischen Aussagen und Handlungen.",
+     "Prüfe Lücken und Zeitsprünge.",
+     "Deute, was der Text indirekt zeigt.",
+     "Achtung: Unzuverlässig heißt nicht lügend – oft täuscht sich der Erzähler selbst."
+    ],
+    "answers": [
+     "Ein Erzähler, dessen Darstellung nicht vertrauenswürdig ist.",
+     "Er behauptet Ruhe, handelt aber aufgebracht.",
+     "Perspektivwechsel und Zeitsprünge.",
+     "Kritisches, misstrauisches Lesen.",
+     "Erzählen in Bruchstücken statt linear."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Argumentationsanalyse mit dem Toulmin-Schema",
+    "theory": "Stephen Toulmin (1958) zerlegt Argumente in Behauptung (Konklusion), Daten (Begründung, Fakten), Schlussregel (allgemeine Annahme, die Daten und Behauptung verbindet) und Stützung (Beleg der Schlussregel); ergänzt durch Einschränkung (Modaloperator) und Ausnahme.",
+    "sample": "Daten: Die Klasse hat in Mathe schlecht abgeschnitten. Schlussregel: Wer mehr übt, wird besser. Behauptung: Die Klasse sollte zusätzliche Übungsstunden erhalten. Einschränkung: vermutlich.",
+    "worked": "Die Schlussregel bleibt oft unausgesprochen; ihre Prüfung zeigt, ob das Argument trägt.",
+    "exercises": [
+     "Zerlege ein Argument aus einem Kommentar nach Toulmin.",
+     "Formuliere die unausgesprochene Schlussregel.",
+     "Finde eine Ausnahme zur Schlussregel.",
+     "Bewerte ein Argument anhand der Stützung.",
+     "Baue ein eigenes Argument vollständig nach Toulmin."
+    ],
+    "test": [
+     "Was ist eine Schlussregel?",
+     "Welche Elemente hat das Toulmin-Schema?",
+     "Was ist die Behauptung im Beispiel?",
+     "Warum ist die Schlussregel wichtig?",
+     "Was ist ein Modaloperator?"
+    ],
+    "steps": [
+     "Bestimme Behauptung und Daten.",
+     "Rekonstruiere die Schlussregel.",
+     "Prüfe Stützung, Einschränkungen und Ausnahmen.",
+     "Achtung: Unplausible Schlussregeln entlarven schwache Argumente."
+    ],
+    "answers": [
+     "Die allgemeine Annahme, die Daten und Behauptung verbindet.",
+     "Behauptung, Daten, Schlussregel, Stützung, Einschränkung, Ausnahme.",
+     "Die Klasse soll Übungsstunden erhalten.",
+     "Sie zeigt, ob das Argument trägt.",
+     "Eine Einschränkung wie „vermutlich“."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Pragmatische Texte analysieren: Kommentar und Glosse",
+    "theory": "Meinungsbildende Texte (Kommentar, Glosse, Essay, Rede) werden in Bezug auf Kommunikationssituation, Position, Argumentationsstrategie und sprachliche Gestaltung untersucht. Die Glosse ist ein kurzer, ironisch-pointierter Meinungstext, oft mit überraschendem Schluss.",
+    "sample": "Glosse: „Endlich! Das neue Smartphone kann jetzt auch unsere Gedanken lesen – zum Glück hat es noch niemand bemerkt, dass wir keine mehr haben.“",
+    "worked": "Ironie und Pointe kritisieren Technikgläubigkeit, ohne die Meinung direkt zu sagen.",
+    "exercises": [
+     "Analysiere die Argumentationsstrategie eines Kommentars.",
+     "Untersuche Ironie in einer Glosse.",
+     "Schreibe eine eigene Glosse.",
+     "Vergleiche Kommentar und Glosse.",
+     "Beurteile die Überzeugungskraft eines Leitartikels."
+    ],
+    "test": [
+     "Was ist eine Glosse?",
+     "Was kritisiert das Beispiel?",
+     "Welche Aspekte untersucht man bei Meinungstexten?",
+     "Was ist eine Pointe?",
+     "Was unterscheidet Glosse und Kommentar?"
+    ],
+    "steps": [
+     "Bestimme Kommunikationssituation und Position.",
+     "Analysiere Argumente und sprachliche Mittel.",
+     "Beurteile die Wirkung.",
+     "Achtung: Ironie wörtlich zu nehmen führt zu Fehldeutungen."
+    ],
+    "answers": [
+     "Ein kurzer, ironisch-pointierter Meinungstext.",
+     "Technikgläubigkeit.",
+     "Situation, Position, Argumentation, Sprache.",
+     "Ein überraschender, zugespitzter Schluss.",
+     "Die Glosse ist ironischer und kürzer."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Debattieren",
+    "theory": "In einer formalen Debatte (z. B. nach dem Format „Jugend debattiert“) stehen sich Pro- und Contra-Seite gegenüber. Ablauf: Eröffnungsreden, freie Aussprache, Schlussreden; eine Zeitwächterin achtet auf Redezeiten. Bewertet werden Sachkenntnis, Ausdrucksvermögen, Gesprächsfähigkeit und Überzeugungskraft.",
+    "sample": "Streitfrage: „Soll das Abitur bundesweit einheitlich geprüft werden?“ Pro 1 eröffnet mit Vergleichbarkeit; Contra 1 verweist auf Bildungsföderalismus.",
+    "worked": "Eine Streitfrage braucht eine klare Maßnahme („Soll …?“), damit beide Seiten Position beziehen können.",
+    "exercises": [
+     "Formuliere drei debattierbare Streitfragen.",
+     "Bereite eine Eröffnungsrede vor.",
+     "Sammle Gegenargumente der anderen Seite.",
+     "Führt eine Debatte mit Zeitvorgaben durch.",
+     "Bewertet die Debatte nach den vier Kriterien."
+    ],
+    "test": [
+     "Wie ist eine Debatte aufgebaut?",
+     "Wie muss eine Streitfrage formuliert sein?",
+     "Welche Kriterien werden bewertet?",
+     "Welches Argument nennt Contra 1?",
+     "Was macht der Zeitwächter?"
+    ],
+    "steps": [
+     "Formuliere eine Streitfrage mit Maßnahme.",
+     "Bereite Argumente beider Seiten vor.",
+     "Debattiere fair und beziehe dich auf Vorredner.",
+     "Achtung: Redezeiten genau einhalten."
+    ],
+    "answers": [
+     "Eröffnungsreden, freie Aussprache, Schlussreden.",
+     "Als Entscheidungsfrage mit konkreter Maßnahme.",
+     "Sachkenntnis, Ausdruck, Gesprächsfähigkeit, Überzeugungskraft.",
+     "Den Bildungsföderalismus.",
+     "Er achtet auf die Redezeiten."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Den Schreibprozess steuern",
+    "theory": "Professionelles Schreiben verläuft in Phasen: Planen (Aufgabe analysieren, Material ordnen, Gliederung), Formulieren (Rohfassung), Überarbeiten (Inhalt, Struktur, Sprache, Rechtschreibung). Operatoren in Aufgaben (analysieren, erläutern, beurteilen) bestimmen, was gefordert ist.",
+    "sample": "Aufgabe: „Analysieren Sie den Text und beurteilen Sie die Position des Autors.“ Teil 1: Analyse (beschreiben und deuten). Teil 2: Beurteilung (begründetes Urteil).",
+    "worked": "Die Operatoren „analysieren“ und „beurteilen“ verlangen unterschiedliche Leistungen; wer nur zusammenfasst, verfehlt die Aufgabe.",
+    "exercises": [
+     "Erkläre zehn Operatoren aus dem Abitur.",
+     "Erstelle einen Schreibplan zu einer Analyseaufgabe.",
+     "Überarbeite eine Rohfassung mit einer Checkliste.",
+     "Dokumentiere deinen Schreibprozess.",
+     "Vergleiche „erläutern“ und „erörtern“."
+    ],
+    "test": [
+     "Welche Phasen hat der Schreibprozess?",
+     "Was ist ein Operator?",
+     "Was verlangt „beurteilen“?",
+     "Worauf achtet man beim Überarbeiten?",
+     "Was ist der Fehler, wenn man nur zusammenfasst?"
+    ],
+    "steps": [
+     "Analysiere die Aufgabe und ihre Operatoren.",
+     "Plane und formuliere eine Rohfassung.",
+     "Überarbeite gezielt nach Kriterien.",
+     "Achtung: Zeit für die Überarbeitung fest einplanen."
+    ],
+    "answers": [
+     "Planen, Formulieren, Überarbeiten.",
+     "Ein Verb, das die geforderte Leistung angibt.",
+     "Ein begründetes Urteil.",
+     "Inhalt, Struktur, Sprache, Rechtschreibung.",
+     "Die Analyse oder das Urteil fehlt."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Materialgestütztes Schreiben",
+    "theory": "Beim materialgestützten Schreiben verfassen wir einen informierenden oder argumentierenden Text (z. B. Artikel, Kommentar, Rede) auf Grundlage vorgegebener Materialien (Texte, Grafiken, Statistiken). Wir werten die Materialien aus, wählen Relevantes aus, verknüpfen es mit eigenem Wissen und schreiben adressatengerecht.",
+    "sample": "Aufgabe: Schreiben Sie für die Schülerzeitung einen Artikel über Lesegewohnheiten Jugendlicher. Material: Statistik zur Lesedauer, Interview mit einer Bibliothekarin, Studie zum E-Book-Konsum.",
+    "worked": "Die Materialien werden nicht nacheinander zusammengefasst, sondern thematisch verknüpft und für die Zielgruppe aufbereitet.",
+    "exercises": [
+     "Werte drei Materialien in einer Tabelle aus.",
+     "Formuliere eine adressatengerechte Überschrift.",
+     "Verknüpfe zwei Materialien in einem Absatz.",
+     "Schreibe einen materialgestützten Artikel.",
+     "Prüfe, ob alle Angaben korrekt belegt sind."
+    ],
+    "test": [
+     "Was ist materialgestütztes Schreiben?",
+     "Welche Materialien gibt es im Beispiel?",
+     "Warum fasst man Materialien nicht nacheinander zusammen?",
+     "Was heißt adressatengerecht?",
+     "Wie kennzeichnet man Materialangaben?"
+    ],
+    "steps": [
+     "Kläre Textsorte, Adressat und Ziel.",
+     "Werte Materialien aus und wähle aus.",
+     "Verknüpfe thematisch und schreibe adressatengerecht.",
+     "Achtung: Materialien angeben, z. B. (vgl. M2)."
+    ],
+    "answers": [
+     "Schreiben auf Grundlage vorgegebener Materialien.",
+     "Statistik, Interview, Studie.",
+     "Sie sollen thematisch verknüpft werden.",
+     "Passend für die Zielgruppe.",
+     "Mit Verweisen wie (vgl. M2)."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Das topologische Feldermodell",
+    "theory": "Das Feldermodell beschreibt den deutschen Satz: Vorfeld – linke Satzklammer (finites Verb oder Konjunktion) – Mittelfeld – rechte Satzklammer (infinite Verbteile) – Nachfeld. Verbzweitsatz: finites Verb in der linken Klammer nach einem Vorfeld; Verbletztsatz: Konjunktion links, Verb rechts.",
+    "sample": "Gestern | hat | sie den Brief endlich | abgeschickt | an ihre Großmutter.",
+    "worked": "Vorfeld: Gestern. Linke Klammer: hat. Mittelfeld: sie den Brief endlich. Rechte Klammer: abgeschickt. Nachfeld: an ihre Großmutter.",
+    "exercises": [
+     "Ordne fünf Sätze in das Feldermodell ein.",
+     "Bestimme Verbzweit-, Verberst- und Verbletztsätze.",
+     "Verschiebe Satzglieder ins Vorfeld und beschreibe die Wirkung.",
+     "Erkläre die Satzklammer an einem trennbaren Verb.",
+     "Untersuche ausgeklammerte Elemente im Nachfeld."
+    ],
+    "test": [
+     "Welche Felder hat das Modell?",
+     "Was steht in der linken Satzklammer im Hauptsatz?",
+     "Was steht in der rechten Satzklammer?",
+     "Was steht im Beispiel im Nachfeld?",
+     "Wo steht das finite Verb im Nebensatz?"
+    ],
+    "steps": [
+     "Suche das finite Verb und die infiniten Teile.",
+     "Bestimme die Satzklammer.",
+     "Ordne die übrigen Satzglieder den Feldern zu.",
+     "Achtung: Das Vorfeld enthält im Aussagesatz genau ein Satzglied."
+    ],
+    "answers": [
+     "Vorfeld, linke Klammer, Mittelfeld, rechte Klammer, Nachfeld.",
+     "Das finite Verb.",
+     "Die infiniten Verbteile.",
+     "an ihre Großmutter.",
+     "In der rechten Satzklammer."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Kohäsion und Kohärenz",
+    "theory": "Ein Text ist kohärent, wenn er inhaltlich-logisch zusammenhängt; Kohäsion bezeichnet die sprachlichen Mittel dafür: Pronomen und Wiederaufnahmen, Konnektoren (deshalb, jedoch, folglich), Wiederholungen, Synonyme, Ellipsen. Wissenschaftliche Texte brauchen deutliche Verknüpfungen.",
+    "sample": "Die Autorin kritisiert die Reform. Sie hält diese für überstürzt; folglich fordert sie eine Verschiebung.",
+    "worked": "Sie (Pronomen), diese (Wiederaufnahme), folglich (konsekutiver Konnektor) verbinden die Sätze logisch.",
+    "exercises": [
+     "Markiere Kohäsionsmittel in einem Absatz.",
+     "Verbinde unverbundene Sätze mit Konnektoren.",
+     "Ordne Konnektoren nach Funktion (kausal, adversativ, konsekutiv).",
+     "Überarbeite einen Text mit unklaren Pronomen.",
+     "Erkläre den Unterschied zwischen Kohäsion und Kohärenz."
+    ],
+    "test": [
+     "Was ist Kohärenz?",
+     "Was ist Kohäsion?",
+     "Welche Funktion hat „folglich“?",
+     "Worauf verweist „diese“ im Beispiel?",
+     "Nenne einen adversativen Konnektor."
+    ],
+    "steps": [
+     "Prüfe den logischen Zusammenhang der Sätze.",
+     "Suche Verknüpfungsmittel.",
+     "Ergänze fehlende Verknüpfungen.",
+     "Achtung: Ein Pronomen muss eindeutig auf ein Bezugswort verweisen."
+    ],
+    "answers": [
+     "Inhaltlich-logischer Zusammenhang.",
+     "Sprachliche Verknüpfungsmittel.",
+     "Eine Folge (konsekutiv).",
+     "Auf die Reform.",
+     "jedoch."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Das aristotelische Drama und die Freytag-Pyramide",
+    "theory": "Aristoteles beschrieb in der „Poetik“ die Tragödie: Nachahmung einer Handlung, die durch Furcht und Mitleid eine Reinigung (Katharsis) bewirkt. Aus späteren Deutungen entstanden die drei Einheiten (Ort, Zeit, Handlung). Gustav Freytag (1863) beschrieb den Aufbau in fünf Phasen: Exposition, steigende Handlung mit erregendem Moment, Höhepunkt/Peripetie, fallende Handlung mit retardierendem Moment, Katastrophe.",
+    "sample": "Retardierendes Moment: Kurz vor der Katastrophe scheint noch Rettung möglich – ein Brief kommt an, doch zu spät.",
+    "worked": "Das retardierende Moment verzögert und steigert die Spannung vor dem tragischen Ende.",
+    "exercises": [
+     "Erkläre den Begriff Katharsis.",
+     "Ordne die Handlung eines Dramas der Freytag-Pyramide zu.",
+     "Bestimme Peripetie und retardierendes Moment.",
+     "Vergleiche geschlossene und offene Dramenform.",
+     "Prüfe, ob ein modernes Stück dem Modell folgt."
+    ],
+    "test": [
+     "Was ist Katharsis?",
+     "Wer beschrieb die Pyramide?",
+     "Was ist die Peripetie?",
+     "Was ist ein retardierendes Moment?",
+     "Welche drei Einheiten gibt es?"
+    ],
+    "steps": [
+     "Bestimme die Phasen der Handlung.",
+     "Ordne Schlüsselszenen zu.",
+     "Erkläre die Funktion jeder Phase.",
+     "Achtung: Viele moderne Stücke brechen bewusst mit dem Modell."
+    ],
+    "answers": [
+     "Reinigung durch Furcht und Mitleid.",
+     "Gustav Freytag.",
+     "Der Umschlag der Handlung.",
+     "Eine Verzögerung vor der Katastrophe.",
+     "Ort, Zeit, Handlung."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Dramenszenen analysieren",
+    "theory": "Die Szenenanalyse ordnet die Szene in den Handlungszusammenhang ein, untersucht Gesprächsverlauf (Phasen, Wendepunkte), Gesprächsstrategien, Redeanteile, Sprache (Stilebene, rhetorische Mittel), nonverbale Hinweise und deutet die Bedeutung für das ganze Drama.",
+    "sample": "In einem Dialog stellt der Vater nur Fragen, die Tochter antwortet zunehmend einsilbig; am Ende schweigt sie.",
+    "worked": "Die Fragen zeigen Kontrolle; die verkürzten Antworten und das Schweigen deuten Rückzug und verdeckten Widerstand an.",
+    "exercises": [
+     "Gliedere eine Dramenszene in Gesprächsphasen.",
+     "Untersuche Redeanteile und Gesprächsstrategien.",
+     "Analysiere die Stilebene der Figuren.",
+     "Deute die Bedeutung der Szene für das Drama.",
+     "Schreibe eine vollständige Szenenanalyse."
+    ],
+    "test": [
+     "Was gehört in die Einordnung einer Szene?",
+     "Was untersucht man im Gesprächsverlauf?",
+     "Was zeigt das Schweigen der Tochter?",
+     "Was sind Gesprächsstrategien?",
+     "Warum ist die Stilebene wichtig?"
+    ],
+    "steps": [
+     "Ordne die Szene in den Handlungszusammenhang ein.",
+     "Untersuche Verlauf, Strategien und Sprache.",
+     "Deute die Funktion für das Ganze.",
+     "Achtung: Regieanweisungen gehören zur Analyse."
+    ],
+    "answers": [
+     "Was davor geschah und was danach folgt.",
+     "Phasen und Wendepunkte.",
+     "Rückzug und verdeckten Widerstand.",
+     "Mittel, mit denen Figuren ihre Ziele verfolgen.",
+     "Sie zeigt Stand und Haltung der Figuren."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "Das bürgerliche Trauerspiel: Lessings „Emilia Galotti“",
+    "theory": "Im bürgerlichen Trauerspiel werden erstmals Bürger zu tragischen Helden – gegen die Ständeklausel, nach der nur Adelige tragisch fallen konnten. Lessings „Emilia Galotti“ (1772): Der Prinz von Guastalla begehrt die bürgerliche Emilia; sein Kammerherr Marinelli lässt ihren Bräutigam ermorden. Um ihre Tugend zu retten, bittet Emilia ihren Vater Odoardo, sie zu töten.",
+    "sample": "Konflikt: adelige Willkür (Prinz, Marinelli) gegen bürgerliche Tugend (Odoardo, Emilia).",
+    "worked": "Das Stück kritisiert absolutistische Machtwillkür; zugleich zeigt der Tod Emilias die Grenzen eines starren bürgerlichen Tugendideals.",
+    "exercises": [
+     "Erkläre die Ständeklausel und warum Lessing sie bricht.",
+     "Stelle die Figurenkonstellation von „Emilia Galotti“ dar.",
+     "Untersuche die Rolle Marinellis.",
+     "Diskutiere Odoardos Tat.",
+     "Vergleiche Adel und Bürgertum im Stück."
+    ],
+    "test": [
+     "Was ist ein bürgerliches Trauerspiel?",
+     "Was besagt die Ständeklausel?",
+     "Wer begehrt Emilia?",
+     "Wer ist Marinelli?",
+     "Wie endet das Stück?"
+    ],
+    "steps": [
+     "Kläre den historischen Hintergrund (Absolutismus).",
+     "Untersuche Figuren und Konflikt.",
+     "Deute Kritik und Ambivalenz des Schlusses.",
+     "Achtung: Odoardos Tat nicht einfach als heldenhaft bewerten."
+    ],
+    "answers": [
+     "Ein Trauerspiel mit bürgerlichen Helden.",
+     "Nur Adelige können tragisch fallen.",
+     "Der Prinz von Guastalla.",
+     "Der Kammerherr des Prinzen, der intrigiert.",
+     "Odoardo tötet Emilia auf ihre Bitte."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Theaterinszenierungen untersuchen",
+    "theory": "Eine Inszenierung ist eine Interpretation des Dramentextes. Theaterzeichen: Bühnenbild, Requisiten, Kostüme, Licht, Musik, Sprechweise, Gestik, Mimik, Proxemik (Abstand). Regietheater verändert oft Zeit und Ort, um Aktualität zu zeigen.",
+    "sample": "Eine Inszenierung von Schillers „Räubern“ spielt in einer heutigen Großstadt; die Räuber tragen Kapuzenpullover.",
+    "worked": "Die Verlegung in die Gegenwart deutet das Stück als Geschichte von Jugendrebellion heute.",
+    "exercises": [
+     "Analysiere die Theaterzeichen einer Inszenierungsszene.",
+     "Vergleiche zwei Inszenierungen desselben Stücks.",
+     "Entwirf ein Bühnenbild für eine Szene.",
+     "Beurteile, ob eine Aktualisierung überzeugt.",
+     "Schreibe eine Theaterkritik."
+    ],
+    "test": [
+     "Was ist eine Inszenierung?",
+     "Nenne vier Theaterzeichen.",
+     "Was ist Proxemik?",
+     "Was bedeutet die Verlegung der „Räuber“ in die Gegenwart?",
+     "Was ist Regietheater?"
+    ],
+    "steps": [
+     "Beschreibe die eingesetzten Theaterzeichen.",
+     "Erkläre ihre Bedeutung für die Deutung.",
+     "Beurteile die Inszenierung im Vergleich zum Text.",
+     "Achtung: Eine Inszenierung ist nie „falsch“, aber mehr oder weniger überzeugend."
+    ],
+    "answers": [
+     "Eine Interpretation des Dramentextes auf der Bühne.",
+     "Bühnenbild, Kostüm, Licht, Gestik.",
+     "Die Gestaltung von Abständen im Raum.",
+     "Jugendrebellion heute.",
+     "Inszenierung, die den Text stark umdeutet."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Der Sturm und Drang: eine Jugendbewegung",
+    "theory": "Der Sturm und Drang (etwa 1767–1785) war eine Bewegung junger Autoren (Goethe, Schiller, Herder, Lenz), die gegen die einseitige Vernunft der Aufklärung, gegen Ständegesellschaft und Regeln aufbegehrten. Leitbegriffe: Genie, Gefühl, Natur, Freiheit, Kraft. Shakespeare galt als Vorbild.",
+    "sample": "Goethes Hymne „Prometheus“ (1774): „Hier sitz ich, forme Menschen / Nach meinem Bilde“ – der Mensch tritt selbstbewusst den Göttern entgegen.",
+    "worked": "Das lyrische Ich ist ein schöpferisches Genie, das sich von Autoritäten befreit – Kern des Sturm und Drang.",
+    "exercises": [
+     "Erkläre den Geniebegriff des Sturm und Drang.",
+     "Untersuche „Prometheus“ als Auflehnung.",
+     "Vergleiche Sturm und Drang mit der Aufklärung.",
+     "Recherchiere, warum Shakespeare Vorbild war.",
+     "Ziehe Parallelen zu heutigen Jugendbewegungen."
+    ],
+    "test": [
+     "Wann war der Sturm und Drang?",
+     "Nenne drei Leitbegriffe.",
+     "Wogegen lehnten sich die Autoren auf?",
+     "Wer spricht in „Prometheus“?",
+     "Wer war ihr literarisches Vorbild?"
+    ],
+    "steps": [
+     "Kläre den historischen Hintergrund.",
+     "Untersuche typische Texte auf Leitbegriffe.",
+     "Vergleiche mit der Aufklärung.",
+     "Achtung: Der Sturm und Drang ergänzt die Aufklärung eher, als sie zu verwerfen."
+    ],
+    "answers": [
+     "Etwa 1767–1785.",
+     "Genie, Gefühl, Freiheit.",
+     "Gegen Regeln, Ständegesellschaft, einseitige Vernunft.",
+     "Prometheus, der sich gegen Zeus auflehnt.",
+     "Shakespeare."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Goethe: „Die Leiden des jungen Werthers“",
+    "theory": "Goethes Briefroman (1774) erzählt in Briefen Werthers an seinen Freund Wilhelm von seiner leidenschaftlichen Liebe zu Lotte, die mit Albert verlobt ist. Werther scheitert an der Liebe und an der Gesellschaft und nimmt sich das Leben. Der Roman löste ein „Werther-Fieber“ aus.",
+    "sample": "Werther schreibt am 10. Mai: „Eine wunderbare Heiterkeit hat meine ganze Seele eingenommen.“ Später erscheint ihm die Natur bedrohlich.",
+    "worked": "Die Natur spiegelt Werthers Seelenzustand – erst Harmonie, später Verzweiflung. Die Briefform ermöglicht große Nähe zu seinem Inneren.",
+    "exercises": [
+     "Untersuche die Briefform und ihre Wirkung.",
+     "Vergleiche Naturdarstellung am Anfang und am Ende.",
+     "Charakterisiere Werther und Albert im Vergleich.",
+     "Erkläre Werthers Konflikt mit der Gesellschaft.",
+     "Erörtere den Begriff „Werther-Fieber“."
+    ],
+    "test": [
+     "Welche Form hat der Roman?",
+     "An wen schreibt Werther?",
+     "Wen liebt Werther?",
+     "Wie verändert sich die Naturdarstellung?",
+     "Was war das „Werther-Fieber“?"
+    ],
+    "steps": [
+     "Kläre Handlung und Figurenkonstellation.",
+     "Untersuche Briefform und Naturbilder.",
+     "Deute Werthers Scheitern im Epochenkontext.",
+     "Achtung: Werther ist eine Figur, nicht Goethe selbst."
+    ],
+    "answers": [
+     "Briefroman.",
+     "An Wilhelm.",
+     "Lotte.",
+     "Von Harmonie zu Bedrohung.",
+     "Eine Welle der Begeisterung und Nachahmung."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Schiller: „Die Räuber“",
+    "theory": "Schillers Drama (Uraufführung 1782) zeigt den Bruderkonflikt zwischen Karl Moor, dem idealistischen, freiheitsliebenden Sohn, und Franz Moor, dem benachteiligten, berechnenden Zweitgeborenen. Durch Franz’ Intrige verstoßen, wird Karl Anführer einer Räuberbande – und scheitert an der Gewalt.",
+    "sample": "Franz rechtfertigt seine Bosheit: Die Natur habe ihn hässlich und als Zweitgeborenen benachteiligt; also nehme er sich sein Recht selbst.",
+    "worked": "Franz verkörpert kalte Vernunft ohne Moral, Karl leidenschaftliches Gefühl – beide Extreme führen ins Verderben.",
+    "exercises": [
+     "Vergleiche Karl und Franz Moor.",
+     "Untersuche Franz’ Monolog.",
+     "Erkläre, warum Karl am Ende scheitert.",
+     "Stelle Bezüge zum Sturm und Drang her.",
+     "Diskutiert die Aktualität des Bruderkonflikts."
+    ],
+    "test": [
+     "Wann wurden „Die Räuber“ uraufgeführt?",
+     "Wer sind die Brüder?",
+     "Was tut Franz?",
+     "Was wird Karl?",
+     "Wofür stehen die Brüder?"
+    ],
+    "steps": [
+     "Kläre Konflikt und Figuren.",
+     "Untersuche Schlüsselszenen und Monologe.",
+     "Deute die Figuren als Gegensatz von Gefühl und Vernunft.",
+     "Achtung: Karl ist kein reiner Held – seine Gewalt wird kritisch gezeigt."
+    ],
+    "answers": [
+     "1782.",
+     "Karl und Franz Moor.",
+     "Er intrigiert gegen seinen Bruder.",
+     "Anführer einer Räuberbande.",
+     "Gefühl gegen kalte Vernunft."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Liebeslyrik aus verschiedenen Zeiten",
+    "theory": "Liebeslyrik spiegelt das Liebesverständnis ihrer Zeit: höfische Minne im Mittelalter, Vergänglichkeit im Barock, Erlebnislyrik im Sturm und Drang (Goethes „Willkommen und Abschied“, 1771/1775), Sehnsucht in der Romantik, Nüchternheit und Ironie in der Moderne und Gegenwart.",
+    "sample": "Goethe: „Es schlug mein Herz, geschwind zu Pferde!“ – ein stürmischer Aufbruch zur Geliebten, die Natur wird belebt und bedrohlich.",
+    "worked": "Das lyrische Ich drückt ein unmittelbares Erlebnis aus – Kennzeichen der Erlebnislyrik.",
+    "exercises": [
+     "Vergleiche zwei Liebesgedichte aus verschiedenen Epochen.",
+     "Untersuche „Willkommen und Abschied“.",
+     "Erkläre den Begriff Erlebnislyrik.",
+     "Ordne Gedichte Epochen zu.",
+     "Schreibe einen Gedichtvergleich."
+    ],
+    "test": [
+     "Was ist Erlebnislyrik?",
+     "Welches Liebesverständnis prägt den Barock?",
+     "Wie beginnt „Willkommen und Abschied“?",
+     "Was kennzeichnet moderne Liebeslyrik?",
+     "Was ist Minne?"
+    ],
+    "steps": [
+     "Bestimme das Liebeskonzept jedes Gedichts.",
+     "Untersuche Form und Sprache.",
+     "Vergleiche vor dem Epochenhintergrund.",
+     "Achtung: Das lyrische Ich nicht mit dem Autor gleichsetzen."
+    ],
+    "answers": [
+     "Lyrik, die ein unmittelbares Erleben ausdrückt.",
+     "Vergänglichkeit.",
+     "Mit „Es schlug mein Herz, geschwind zu Pferde!“",
+     "Nüchternheit und Ironie.",
+     "Höfische Liebe im Mittelalter."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Lesestrategien für komplexe Texte",
+    "theory": "Für anspruchsvolle Texte nutzen wir Lesestrategien: Leseziel klären, Vorwissen aktivieren, Hypothesen bilden und überprüfen, Verstehensbarrieren markieren, Kontextwissen heranziehen, Absätze zusammenfassen, Begriffe klären. Verstehen ist ein Prozess, in dem Deutungen vorläufig bleiben.",
+    "sample": "Ein philosophischer Text enthält den Begriff „Mündigkeit“. Der Leser markiert ihn, schlägt Kants Definition nach und versteht so den Kernsatz.",
+    "worked": "Die Verstehensbarriere wird durch gezieltes Kontextwissen überwunden.",
+    "exercises": [
+     "Formuliere ein Leseziel für einen Sachtext.",
+     "Markiere Verstehensbarrieren in einem schwierigen Text.",
+     "Fasse jeden Absatz in einem Satz zusammen.",
+     "Bilde vor dem Lesen eine Hypothese und überprüfe sie.",
+     "Reflektiere, welche Strategie dir am meisten hilft."
+    ],
+    "test": [
+     "Was ist eine Verstehensbarriere?",
+     "Warum klärt man das Leseziel?",
+     "Wie überwindet der Leser im Beispiel die Barriere?",
+     "Warum sind Deutungen vorläufig?",
+     "Nenne drei Lesestrategien."
+    ],
+    "steps": [
+     "Kläre Leseziel und Vorwissen.",
+     "Lies abschnittsweise und markiere Probleme.",
+     "Nutze Kontextwissen und fasse zusammen.",
+     "Achtung: Hypothesen bei Widersprüchen anpassen."
+    ],
+    "answers": [
+     "Eine Stelle, die das Verstehen behindert.",
+     "Damit man gezielt liest.",
+     "Er schlägt Kants Definition nach.",
+     "Weil neue Textstellen sie verändern können.",
+     "Hypothesen bilden, markieren, zusammenfassen."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Autobiografisches Schreiben",
+    "theory": "Autobiografien erzählen das eigene Leben aus der Rückschau. Erzähltes Ich (damals) und erzählendes Ich (heute) unterscheiden sich; Erinnerung ist auswählend und deutend. Formen: Autobiografie, Memoiren, Tagebuch, autofiktionales Erzählen (Mischung aus Erlebtem und Erfundenem).",
+    "sample": "„Damals glaubte ich, der Umzug sei das Ende der Welt. Heute weiß ich, dass er der Anfang von allem war.“",
+    "worked": "Das erzählende Ich kommentiert die Gefühle des erzählten Ichs – typische Doppelperspektive der Autobiografie.",
+    "exercises": [
+     "Unterscheide erzähltes und erzählendes Ich.",
+     "Schreibe eine autobiografische Episode.",
+     "Untersuche einen Auszug aus einer Autobiografie.",
+     "Erkläre den Begriff Autofiktion.",
+     "Diskutiert, wie verlässlich Erinnerungen sind."
+    ],
+    "test": [
+     "Was ist das erzählte Ich?",
+     "Was ist das erzählende Ich?",
+     "Was ist Autofiktion?",
+     "Was zeigt der Beispielsatz?",
+     "Warum ist Erinnerung auswählend?"
+    ],
+    "steps": [
+     "Wähle eine prägende Erinnerung.",
+     "Erzähle aus der Rückschau mit Doppelperspektive.",
+     "Reflektiere die Bedeutung für heute.",
+     "Achtung: Persönliche Daten anderer schützen."
+    ],
+    "answers": [
+     "Das Ich zur Zeit der erzählten Ereignisse.",
+     "Das Ich, das heute zurückblickt.",
+     "Eine Mischung aus Erlebtem und Erfundenem.",
+     "Den Unterschied zwischen damaliger und heutiger Sicht.",
+     "Man erinnert und deutet aus heutiger Sicht."
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Selbstdarstellung in Medien",
+    "theory": "In sozialen Medien inszenieren Menschen sich bewusst: Auswahl von Bildern, Filter, Selbstbeschreibungen, Hashtags. Erving Goffman beschrieb Alltagsleben als Theater mit Vorder- und Hinterbühne. Wir analysieren Strategien der Selbstdarstellung und reflektieren ihre Wirkung und Risiken.",
+    "sample": "Ein Profil zeigt nur Urlaubsfotos und sportliche Erfolge; Misserfolge bleiben auf der „Hinterbühne“.",
+    "worked": "Die Auswahl erzeugt ein idealisiertes Bild; Betrachter vergleichen sich mit einer inszenierten Wirklichkeit.",
+    "exercises": [
+     "Analysiere die Selbstdarstellung in einem fiktiven Profil.",
+     "Erkläre Goffmans Vorder- und Hinterbühne.",
+     "Vergleiche Selbstdarstellung in Bewerbung und Social Media.",
+     "Erörtere Chancen und Risiken medialer Selbstdarstellung.",
+     "Schreibe einen reflektierenden Essay."
+    ],
+    "test": [
+     "Was meinte Goffman mit Vorder- und Hinterbühne?",
+     "Welche Strategien der Selbstdarstellung gibt es?",
+     "Was bleibt im Beispiel auf der Hinterbühne?",
+     "Welches Risiko entsteht für Betrachter?",
+     "Warum ist Selbstdarstellung nicht nur negativ?"
+    ],
+    "steps": [
+     "Beschreibe die Mittel der Selbstdarstellung.",
+     "Deute die Wirkung mit einem theoretischen Modell.",
+     "Bewerte Chancen und Risiken.",
+     "Achtung: Keine echten Profile anderer Personen bloßstellen."
+    ],
+    "answers": [
+     "Öffentliches Auftreten und verborgener Bereich.",
+     "Bildauswahl, Filter, Texte, Hashtags.",
+     "Misserfolge.",
+     "Vergleich mit einer idealisierten Wirklichkeit.",
+     "Sie ermöglicht auch Ausdruck und Gemeinschaft."
+    ]
+   }
+  }
+ }
+}

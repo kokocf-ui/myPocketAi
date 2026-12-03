@@ -21,8 +21,8 @@ for(const {country,pack,lang} of packs){
  assert.ok(displayedYears(country,pack.stage).includes(pack.grade),'selector offers '+country+' '+pack.grade);
  for(const record of Object.values(pack.chapters))assert.deepEqual(Object.keys(record),[lang],'single source language');
 }
-// FR CP and HU legacy packs keep their own loader and are not duplicated in the catalog.
-assert.ok(!catalog.years.some(y=>y.country==='FR'&&y.grade==='CP'));
+// FR CP is now a catalog national-year pack (programme 2024); HU legacy packs keep their own loader.
+assert.ok(catalog.years.some(y=>y.country==='FR'&&y.grade==='CP'&&y.languages[0].file==='fr-cp'));
 assert.ok(!catalog.years.some(y=>y.country==='HU'&&y.stage==='beginner'));
 
 // 2. Catalog loader: validation, cache and offline.

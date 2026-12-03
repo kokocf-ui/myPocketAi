@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "beginner",
+ "grade": "Y4",
+ "version": "95240d39623ab1f4258d18e615cc288cf75f3889cec0d891c2d549f03fa6efde",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-primary-curriculum",
+ "sourceTitle": "National Curriculum for England (primary): Geography",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · Geography · Year 4",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original activity aligned with the national curriculum; not an official examination or copied textbook material.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "The Earth and mapping",
+   "keys": [
+    "eu-year-gb-eng-beginner-y4-l01",
+    "eu-year-gb-eng-beginner-y4-l02",
+    "eu-year-gb-eng-beginner-y4-l03",
+    "eu-year-gb-eng-beginner-y4-l04",
+    "eu-year-gb-eng-beginner-y4-l05",
+    "eu-year-gb-eng-beginner-y4-l06",
+    "eu-year-gb-eng-beginner-y4-l07",
+    "eu-year-gb-eng-beginner-y4-l08"
+   ]
+  },
+  {
+   "title": "The UK and the world",
+   "keys": [
+    "eu-year-gb-eng-beginner-y4-l09",
+    "eu-year-gb-eng-beginner-y4-l10",
+    "eu-year-gb-eng-beginner-y4-l11",
+    "eu-year-gb-eng-beginner-y4-l12",
+    "eu-year-gb-eng-beginner-y4-l13",
+    "eu-year-gb-eng-beginner-y4-l14",
+    "eu-year-gb-eng-beginner-y4-l15",
+    "eu-year-gb-eng-beginner-y4-l16"
+   ]
+  },
+  {
+   "title": "Geographical skills and citizenship",
+   "keys": [
+    "eu-year-gb-eng-beginner-y4-l17",
+    "eu-year-gb-eng-beginner-y4-l18",
+    "eu-year-gb-eng-beginner-y4-l19",
+    "eu-year-gb-eng-beginner-y4-l20",
+    "eu-year-gb-eng-beginner-y4-l21",
+    "eu-year-gb-eng-beginner-y4-l22",
+    "eu-year-gb-eng-beginner-y4-l23",
+    "eu-year-gb-eng-beginner-y4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-beginner-y4-l01": {
+   "en": {
+    "title": "The Earth and its place",
+    "theory": "The subject Geography studies the earth and its place with a rigorous and practical approach. This lesson covers the idea of the earth and its place, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the earth and its place in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the earth and its place in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The Earth and its place is and its role in the subject. (The Earth and its place)",
+     "What are the main properties of The Earth and its place that should be remembered? (The Earth and its place)",
+     "Read a concrete example of The Earth and its place in the study of the subject. (The Earth and its place)",
+     "Why is The Earth and its place important? Answer in one clear sentence. (The Earth and its place)",
+     "Name the key terms that can describe The Earth and its place and its idea. (The Earth and its place)"
+    ],
+    "test": [
+     "What does the idea of The Earth and its place mean in the language of the subject? (The Earth and its place)",
+     "Which of the given sentences correctly defines The Earth and its place? (The Earth and its place)",
+     "How is The Earth and its place applied in a concrete study example? (The Earth and its place)",
+     "What is the essential step when working with The Earth and its place? (The Earth and its place)",
+     "In two sentences, explain why The Earth and its place has a central role. (The Earth and its place)"
+    ],
+    "steps": [
+     "First read the idea of The Earth and its place carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The Earth and its place to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The Earth and its place.",
+     "Check each answer, making sure it is consistent with the idea of The Earth and its place and the rule applied."
+    ],
+    "answers": [
+     "the idea The Earth and its place",
+     "the property The Earth and its place",
+     "the example The Earth and its place",
+     "the importance The Earth and its place",
+     "the check The Earth and its place"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l02": {
+   "en": {
+    "title": "Maps and symbols",
+    "theory": "The subject Geography studies maps and symbols with a rigorous and practical approach. This lesson covers the idea of maps and symbols, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of maps and symbols in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of maps and symbols in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Maps and symbols is and its role in the subject. (Maps and symbols)",
+     "What are the main properties of Maps and symbols that should be remembered? (Maps and symbols)",
+     "Read a concrete example of Maps and symbols in the study of the subject. (Maps and symbols)",
+     "Why is Maps and symbols important? Answer in one clear sentence. (Maps and symbols)",
+     "Name the key terms that can describe Maps and symbols and its idea. (Maps and symbols)"
+    ],
+    "test": [
+     "What does the idea of Maps and symbols mean in the language of the subject? (Maps and symbols)",
+     "Which of the given sentences correctly defines Maps and symbols? (Maps and symbols)",
+     "How is Maps and symbols applied in a concrete study example? (Maps and symbols)",
+     "What is the essential step when working with Maps and symbols? (Maps and symbols)",
+     "In two sentences, explain why Maps and symbols has a central role. (Maps and symbols)"
+    ],
+    "steps": [
+     "First read the idea of Maps and symbols carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Maps and symbols to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Maps and symbols.",
+     "Check each answer, making sure it is consistent with the idea of Maps and symbols and the rule applied."
+    ],
+    "answers": [
+     "the idea Maps and symbols",
+     "the property Maps and symbols",
+     "the example Maps and symbols",
+     "the importance Maps and symbols",
+     "the check Maps and symbols"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l03": {
+   "en": {
+    "title": "Compass directions",
+    "theory": "The subject Geography studies compass directions with a rigorous and practical approach. This lesson covers the idea of compass directions, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of compass directions in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of compass directions in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Compass directions is and its role in the subject. (Compass directions)",
+     "What are the main properties of Compass directions that should be remembered? (Compass directions)",
+     "Read a concrete example of Compass directions in the study of the subject. (Compass directions)",
+     "Why is Compass directions important? Answer in one clear sentence. (Compass directions)",
+     "Name the key terms that can describe Compass directions and its idea. (Compass directions)"
+    ],
+    "test": [
+     "What does the idea of Compass directions mean in the language of the subject? (Compass directions)",
+     "Which of the given sentences correctly defines Compass directions? (Compass directions)",
+     "How is Compass directions applied in a concrete study example? (Compass directions)",
+     "What is the essential step when working with Compass directions? (Compass directions)",
+     "In two sentences, explain why Compass directions has a central role. (Compass directions)"
+    ],
+    "steps": [
+     "First read the idea of Compass directions carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Compass directions to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Compass directions.",
+     "Check each answer, making sure it is consistent with the idea of Compass directions and the rule applied."
+    ],
+    "answers": [
+     "the idea Compass directions",
+     "the property Compass directions",
+     "the example Compass directions",
+     "the importance Compass directions",
+     "the check Compass directions"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l04": {
+   "en": {
+    "title": "Grid references",
+    "theory": "The subject Geography studies grid references with a rigorous and practical approach. This lesson covers the idea of grid references, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of grid references in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of grid references in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Grid references is and its role in the subject. (Grid references)",
+     "What are the main properties of Grid references that should be remembered? (Grid references)",
+     "Read a concrete example of Grid references in the study of the subject. (Grid references)",
+     "Why is Grid references important? Answer in one clear sentence. (Grid references)",
+     "Name the key terms that can describe Grid references and its idea. (Grid references)"
+    ],
+    "test": [
+     "What does the idea of Grid references mean in the language of the subject? (Grid references)",
+     "Which of the given sentences correctly defines Grid references? (Grid references)",
+     "How is Grid references applied in a concrete study example? (Grid references)",
+     "What is the essential step when working with Grid references? (Grid references)",
+     "In two sentences, explain why Grid references has a central role. (Grid references)"
+    ],
+    "steps": [
+     "First read the idea of Grid references carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Grid references to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Grid references.",
+     "Check each answer, making sure it is consistent with the idea of Grid references and the rule applied."
+    ],
+    "answers": [
+     "the idea Grid references",
+     "the property Grid references",
+     "the example Grid references",
+     "the importance Grid references",
+     "the check Grid references"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l05": {
+   "en": {
+    "title": "Continents and oceans",
+    "theory": "The subject Geography studies continents and oceans with a rigorous and practical approach. This lesson covers the idea of continents and oceans, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of continents and oceans in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of continents and oceans in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Continents and oceans is and its role in the subject. (Continents and oceans)",
+     "What are the main properties of Continents and oceans that should be remembered? (Continents and oceans)",
+     "Read a concrete example of Continents and oceans in the study of the subject. (Continents and oceans)",
+     "Why is Continents and oceans important? Answer in one clear sentence. (Continents and oceans)",
+     "Name the key terms that can describe Continents and oceans and its idea. (Continents and oceans)"
+    ],
+    "test": [
+     "What does the idea of Continents and oceans mean in the language of the subject? (Continents and oceans)",
+     "Which of the given sentences correctly defines Continents and oceans? (Continents and oceans)",
+     "How is Continents and oceans applied in a concrete study example? (Continents and oceans)",
+     "What is the essential step when working with Continents and oceans? (Continents and oceans)",
+     "In two sentences, explain why Continents and oceans has a central role. (Continents and oceans)"
+    ],
+    "steps": [
+     "First read the idea of Continents and oceans carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Continents and oceans to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Continents and oceans.",
+     "Check each answer, making sure it is consistent with the idea of Continents and oceans and the rule applied."
+    ],
+    "answers": [
+     "the idea Continents and oceans",
+     "the property Continents and oceans",
+     "the example Continents and oceans",
+     "the importance Continents and oceans",
+     "the check Continents and oceans"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l06": {
+   "en": {
+    "title": "Equator and poles",
+    "theory": "The subject Geography studies equator and poles with a rigorous and practical approach. This lesson covers the idea of equator and poles, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of equator and poles in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of equator and poles in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Equator and poles is and its role in the subject. (Equator and poles)",
+     "What are the main properties of Equator and poles that should be remembered? (Equator and poles)",
+     "Read a concrete example of Equator and poles in the study of the subject. (Equator and poles)",
+     "Why is Equator and poles important? Answer in one clear sentence. (Equator and poles)",
+     "Name the key terms that can describe Equator and poles and its idea. (Equator and poles)"
+    ],
+    "test": [
+     "What does the idea of Equator and poles mean in the language of the subject? (Equator and poles)",
+     "Which of the given sentences correctly defines Equator and poles? (Equator and poles)",
+     "How is Equator and poles applied in a concrete study example? (Equator and poles)",
+     "What is the essential step when working with Equator and poles? (Equator and poles)",
+     "In two sentences, explain why Equator and poles has a central role. (Equator and poles)"
+    ],
+    "steps": [
+     "First read the idea of Equator and poles carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Equator and poles to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Equator and poles.",
+     "Check each answer, making sure it is consistent with the idea of Equator and poles and the rule applied."
+    ],
+    "answers": [
+     "the idea Equator and poles",
+     "the property Equator and poles",
+     "the example Equator and poles",
+     "the importance Equator and poles",
+     "the check Equator and poles"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l07": {
+   "en": {
+    "title": "Landforms",
+    "theory": "The subject Geography studies landforms with a rigorous and practical approach. This lesson covers the idea of landforms, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of landforms in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of landforms in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Landforms is and its role in the subject. (Landforms)",
+     "What are the main properties of Landforms that should be remembered? (Landforms)",
+     "Read a concrete example of Landforms in the study of the subject. (Landforms)",
+     "Why is Landforms important? Answer in one clear sentence. (Landforms)",
+     "Name the key terms that can describe Landforms and its idea. (Landforms)"
+    ],
+    "test": [
+     "What does the idea of Landforms mean in the language of the subject? (Landforms)",
+     "Which of the given sentences correctly defines Landforms? (Landforms)",
+     "How is Landforms applied in a concrete study example? (Landforms)",
+     "What is the essential step when working with Landforms? (Landforms)",
+     "In two sentences, explain why Landforms has a central role. (Landforms)"
+    ],
+    "steps": [
+     "First read the idea of Landforms carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Landforms to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Landforms.",
+     "Check each answer, making sure it is consistent with the idea of Landforms and the rule applied."
+    ],
+    "answers": [
+     "the idea Landforms",
+     "the property Landforms",
+     "the example Landforms",
+     "the importance Landforms",
+     "the check Landforms"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l08": {
+   "en": {
+    "title": "Weather and seasons",
+    "theory": "The subject Geography studies weather and seasons with a rigorous and practical approach. This lesson covers the idea of weather and seasons, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of weather and seasons in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of weather and seasons in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Weather and seasons is and its role in the subject. (Weather and seasons)",
+     "What are the main properties of Weather and seasons that should be remembered? (Weather and seasons)",
+     "Read a concrete example of Weather and seasons in the study of the subject. (Weather and seasons)",
+     "Why is Weather and seasons important? Answer in one clear sentence. (Weather and seasons)",
+     "Name the key terms that can describe Weather and seasons and its idea. (Weather and seasons)"
+    ],
+    "test": [
+     "What does the idea of Weather and seasons mean in the language of the subject? (Weather and seasons)",
+     "Which of the given sentences correctly defines Weather and seasons? (Weather and seasons)",
+     "How is Weather and seasons applied in a concrete study example? (Weather and seasons)",
+     "What is the essential step when working with Weather and seasons? (Weather and seasons)",
+     "In two sentences, explain why Weather and seasons has a central role. (Weather and seasons)"
+    ],
+    "steps": [
+     "First read the idea of Weather and seasons carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Weather and seasons to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Weather and seasons.",
+     "Check each answer, making sure it is consistent with the idea of Weather and seasons and the rule applied."
+    ],
+    "answers": [
+     "the idea Weather and seasons",
+     "the property Weather and seasons",
+     "the example Weather and seasons",
+     "the importance Weather and seasons",
+     "the check Weather and seasons"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l09": {
+   "en": {
+    "title": "The United Kingdom",
+    "theory": "The subject Geography studies the united kingdom with a rigorous and practical approach. This lesson covers the idea of the united kingdom, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the united kingdom in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the united kingdom in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The United Kingdom is and its role in the subject. (The United Kingdom)",
+     "What are the main properties of The United Kingdom that should be remembered? (The United Kingdom)",
+     "Read a concrete example of The United Kingdom in the study of the subject. (The United Kingdom)",
+     "Why is The United Kingdom important? Answer in one clear sentence. (The United Kingdom)",
+     "Name the key terms that can describe The United Kingdom and its idea. (The United Kingdom)"
+    ],
+    "test": [
+     "What does the idea of The United Kingdom mean in the language of the subject? (The United Kingdom)",
+     "Which of the given sentences correctly defines The United Kingdom? (The United Kingdom)",
+     "How is The United Kingdom applied in a concrete study example? (The United Kingdom)",
+     "What is the essential step when working with The United Kingdom? (The United Kingdom)",
+     "In two sentences, explain why The United Kingdom has a central role. (The United Kingdom)"
+    ],
+    "steps": [
+     "First read the idea of The United Kingdom carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The United Kingdom to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The United Kingdom.",
+     "Check each answer, making sure it is consistent with the idea of The United Kingdom and the rule applied."
+    ],
+    "answers": [
+     "the idea The United Kingdom",
+     "the property The United Kingdom",
+     "the example The United Kingdom",
+     "the importance The United Kingdom",
+     "the check The United Kingdom"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l10": {
+   "en": {
+    "title": "Countries and capitals",
+    "theory": "The subject Geography studies countries and capitals with a rigorous and practical approach. This lesson covers the idea of countries and capitals, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of countries and capitals in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of countries and capitals in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Countries and capitals is and its role in the subject. (Countries and capitals)",
+     "What are the main properties of Countries and capitals that should be remembered? (Countries and capitals)",
+     "Read a concrete example of Countries and capitals in the study of the subject. (Countries and capitals)",
+     "Why is Countries and capitals important? Answer in one clear sentence. (Countries and capitals)",
+     "Name the key terms that can describe Countries and capitals and its idea. (Countries and capitals)"
+    ],
+    "test": [
+     "What does the idea of Countries and capitals mean in the language of the subject? (Countries and capitals)",
+     "Which of the given sentences correctly defines Countries and capitals? (Countries and capitals)",
+     "How is Countries and capitals applied in a concrete study example? (Countries and capitals)",
+     "What is the essential step when working with Countries and capitals? (Countries and capitals)",
+     "In two sentences, explain why Countries and capitals has a central role. (Countries and capitals)"
+    ],
+    "steps": [
+     "First read the idea of Countries and capitals carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Countries and capitals to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Countries and capitals.",
+     "Check each answer, making sure it is consistent with the idea of Countries and capitals and the rule applied."
+    ],
+    "answers": [
+     "the idea Countries and capitals",
+     "the property Countries and capitals",
+     "the example Countries and capitals",
+     "the importance Countries and capitals",
+     "the check Countries and capitals"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l11": {
+   "en": {
+    "title": "Rivers and coasts",
+    "theory": "The subject Geography studies rivers and coasts with a rigorous and practical approach. This lesson covers the idea of rivers and coasts, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of rivers and coasts in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of rivers and coasts in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Rivers and coasts is and its role in the subject. (Rivers and coasts)",
+     "What are the main properties of Rivers and coasts that should be remembered? (Rivers and coasts)",
+     "Read a concrete example of Rivers and coasts in the study of the subject. (Rivers and coasts)",
+     "Why is Rivers and coasts important? Answer in one clear sentence. (Rivers and coasts)",
+     "Name the key terms that can describe Rivers and coasts and its idea. (Rivers and coasts)"
+    ],
+    "test": [
+     "What does the idea of Rivers and coasts mean in the language of the subject? (Rivers and coasts)",
+     "Which of the given sentences correctly defines Rivers and coasts? (Rivers and coasts)",
+     "How is Rivers and coasts applied in a concrete study example? (Rivers and coasts)",
+     "What is the essential step when working with Rivers and coasts? (Rivers and coasts)",
+     "In two sentences, explain why Rivers and coasts has a central role. (Rivers and coasts)"
+    ],
+    "steps": [
+     "First read the idea of Rivers and coasts carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Rivers and coasts to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Rivers and coasts.",
+     "Check each answer, making sure it is consistent with the idea of Rivers and coasts and the rule applied."
+    ],
+    "answers": [
+     "the idea Rivers and coasts",
+     "the property Rivers and coasts",
+     "the example Rivers and coasts",
+     "the importance Rivers and coasts",
+     "the check Rivers and coasts"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l12": {
+   "en": {
+    "title": "Mountains and plains",
+    "theory": "The subject Geography studies mountains and plains with a rigorous and practical approach. This lesson covers the idea of mountains and plains, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of mountains and plains in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of mountains and plains in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Mountains and plains is and its role in the subject. (Mountains and plains)",
+     "What are the main properties of Mountains and plains that should be remembered? (Mountains and plains)",
+     "Read a concrete example of Mountains and plains in the study of the subject. (Mountains and plains)",
+     "Why is Mountains and plains important? Answer in one clear sentence. (Mountains and plains)",
+     "Name the key terms that can describe Mountains and plains and its idea. (Mountains and plains)"
+    ],
+    "test": [
+     "What does the idea of Mountains and plains mean in the language of the subject? (Mountains and plains)",
+     "Which of the given sentences correctly defines Mountains and plains? (Mountains and plains)",
+     "How is Mountains and plains applied in a concrete study example? (Mountains and plains)",
+     "What is the essential step when working with Mountains and plains? (Mountains and plains)",
+     "In two sentences, explain why Mountains and plains has a central role. (Mountains and plains)"
+    ],
+    "steps": [
+     "First read the idea of Mountains and plains carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Mountains and plains to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Mountains and plains.",
+     "Check each answer, making sure it is consistent with the idea of Mountains and plains and the rule applied."
+    ],
+    "answers": [
+     "the idea Mountains and plains",
+     "the property Mountains and plains",
+     "the example Mountains and plains",
+     "the importance Mountains and plains",
+     "the check Mountains and plains"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l13": {
+   "en": {
+    "title": "Population",
+    "theory": "The subject Geography studies population with a rigorous and practical approach. This lesson covers the idea of population, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of population in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of population in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Population is and its role in the subject. (Population)",
+     "What are the main properties of Population that should be remembered? (Population)",
+     "Read a concrete example of Population in the study of the subject. (Population)",
+     "Why is Population important? Answer in one clear sentence. (Population)",
+     "Name the key terms that can describe Population and its idea. (Population)"
+    ],
+    "test": [
+     "What does the idea of Population mean in the language of the subject? (Population)",
+     "Which of the given sentences correctly defines Population? (Population)",
+     "How is Population applied in a concrete study example? (Population)",
+     "What is the essential step when working with Population? (Population)",
+     "In two sentences, explain why Population has a central role. (Population)"
+    ],
+    "steps": [
+     "First read the idea of Population carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Population to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Population.",
+     "Check each answer, making sure it is consistent with the idea of Population and the rule applied."
+    ],
+    "answers": [
+     "the idea Population",
+     "the property Population",
+     "the example Population",
+     "the importance Population",
+     "the check Population"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l14": {
+   "en": {
+    "title": "Settlements",
+    "theory": "The subject Geography studies settlements with a rigorous and practical approach. This lesson covers the idea of settlements, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of settlements in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of settlements in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Settlements is and its role in the subject. (Settlements)",
+     "What are the main properties of Settlements that should be remembered? (Settlements)",
+     "Read a concrete example of Settlements in the study of the subject. (Settlements)",
+     "Why is Settlements important? Answer in one clear sentence. (Settlements)",
+     "Name the key terms that can describe Settlements and its idea. (Settlements)"
+    ],
+    "test": [
+     "What does the idea of Settlements mean in the language of the subject? (Settlements)",
+     "Which of the given sentences correctly defines Settlements? (Settlements)",
+     "How is Settlements applied in a concrete study example? (Settlements)",
+     "What is the essential step when working with Settlements? (Settlements)",
+     "In two sentences, explain why Settlements has a central role. (Settlements)"
+    ],
+    "steps": [
+     "First read the idea of Settlements carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Settlements to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Settlements.",
+     "Check each answer, making sure it is consistent with the idea of Settlements and the rule applied."
+    ],
+    "answers": [
+     "the idea Settlements",
+     "the property Settlements",
+     "the example Settlements",
+     "the importance Settlements",
+     "the check Settlements"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l15": {
+   "en": {
+    "title": "Trade and transport",
+    "theory": "The subject Geography studies trade and transport with a rigorous and practical approach. This lesson covers the idea of trade and transport, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of trade and transport in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of trade and transport in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Trade and transport is and its role in the subject. (Trade and transport)",
+     "What are the main properties of Trade and transport that should be remembered? (Trade and transport)",
+     "Read a concrete example of Trade and transport in the study of the subject. (Trade and transport)",
+     "Why is Trade and transport important? Answer in one clear sentence. (Trade and transport)",
+     "Name the key terms that can describe Trade and transport and its idea. (Trade and transport)"
+    ],
+    "test": [
+     "What does the idea of Trade and transport mean in the language of the subject? (Trade and transport)",
+     "Which of the given sentences correctly defines Trade and transport? (Trade and transport)",
+     "How is Trade and transport applied in a concrete study example? (Trade and transport)",
+     "What is the essential step when working with Trade and transport? (Trade and transport)",
+     "In two sentences, explain why Trade and transport has a central role. (Trade and transport)"
+    ],
+    "steps": [
+     "First read the idea of Trade and transport carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Trade and transport to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Trade and transport.",
+     "Check each answer, making sure it is consistent with the idea of Trade and transport and the rule applied."
+    ],
+    "answers": [
+     "the idea Trade and transport",
+     "the property Trade and transport",
+     "the example Trade and transport",
+     "the importance Trade and transport",
+     "the check Trade and transport"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l16": {
+   "en": {
+    "title": "Culture and place",
+    "theory": "The subject Geography studies culture and place with a rigorous and practical approach. This lesson covers the idea of culture and place, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of culture and place in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of culture and place in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Culture and place is and its role in the subject. (Culture and place)",
+     "What are the main properties of Culture and place that should be remembered? (Culture and place)",
+     "Read a concrete example of Culture and place in the study of the subject. (Culture and place)",
+     "Why is Culture and place important? Answer in one clear sentence. (Culture and place)",
+     "Name the key terms that can describe Culture and place and its idea. (Culture and place)"
+    ],
+    "test": [
+     "What does the idea of Culture and place mean in the language of the subject? (Culture and place)",
+     "Which of the given sentences correctly defines Culture and place? (Culture and place)",
+     "How is Culture and place applied in a concrete study example? (Culture and place)",
+     "What is the essential step when working with Culture and place? (Culture and place)",
+     "In two sentences, explain why Culture and place has a central role. (Culture and place)"
+    ],
+    "steps": [
+     "First read the idea of Culture and place carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Culture and place to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Culture and place.",
+     "Check each answer, making sure it is consistent with the idea of Culture and place and the rule applied."
+    ],
+    "answers": [
+     "the idea Culture and place",
+     "the property Culture and place",
+     "the example Culture and place",
+     "the importance Culture and place",
+     "the check Culture and place"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l17": {
+   "en": {
+    "title": "Fieldwork",
+    "theory": "The subject Geography studies fieldwork with a rigorous and practical approach. This lesson covers the idea of fieldwork, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of fieldwork in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of fieldwork in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Fieldwork is and its role in the subject. (Fieldwork)",
+     "What are the main properties of Fieldwork that should be remembered? (Fieldwork)",
+     "Read a concrete example of Fieldwork in the study of the subject. (Fieldwork)",
+     "Why is Fieldwork important? Answer in one clear sentence. (Fieldwork)",
+     "Name the key terms that can describe Fieldwork and its idea. (Fieldwork)"
+    ],
+    "test": [
+     "What does the idea of Fieldwork mean in the language of the subject? (Fieldwork)",
+     "Which of the given sentences correctly defines Fieldwork? (Fieldwork)",
+     "How is Fieldwork applied in a concrete study example? (Fieldwork)",
+     "What is the essential step when working with Fieldwork? (Fieldwork)",
+     "In two sentences, explain why Fieldwork has a central role. (Fieldwork)"
+    ],
+    "steps": [
+     "First read the idea of Fieldwork carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Fieldwork to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Fieldwork.",
+     "Check each answer, making sure it is consistent with the idea of Fieldwork and the rule applied."
+    ],
+    "answers": [
+     "the idea Fieldwork",
+     "the property Fieldwork",
+     "the example Fieldwork",
+     "the importance Fieldwork",
+     "the check Fieldwork"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l18": {
+   "en": {
+    "title": "Map skills",
+    "theory": "The subject Geography studies map skills with a rigorous and practical approach. This lesson covers the idea of map skills, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of map skills in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of map skills in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Map skills is and its role in the subject. (Map skills)",
+     "What are the main properties of Map skills that should be remembered? (Map skills)",
+     "Read a concrete example of Map skills in the study of the subject. (Map skills)",
+     "Why is Map skills important? Answer in one clear sentence. (Map skills)",
+     "Name the key terms that can describe Map skills and its idea. (Map skills)"
+    ],
+    "test": [
+     "What does the idea of Map skills mean in the language of the subject? (Map skills)",
+     "Which of the given sentences correctly defines Map skills? (Map skills)",
+     "How is Map skills applied in a concrete study example? (Map skills)",
+     "What is the essential step when working with Map skills? (Map skills)",
+     "In two sentences, explain why Map skills has a central role. (Map skills)"
+    ],
+    "steps": [
+     "First read the idea of Map skills carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Map skills to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Map skills.",
+     "Check each answer, making sure it is consistent with the idea of Map skills and the rule applied."
+    ],
+    "answers": [
+     "the idea Map skills",
+     "the property Map skills",
+     "the example Map skills",
+     "the importance Map skills",
+     "the check Map skills"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l19": {
+   "en": {
+    "title": "Data and graphs",
+    "theory": "The subject Geography studies data and graphs with a rigorous and practical approach. This lesson covers the idea of data and graphs, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of data and graphs in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of data and graphs in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Data and graphs is and its role in the subject. (Data and graphs)",
+     "What are the main properties of Data and graphs that should be remembered? (Data and graphs)",
+     "Read a concrete example of Data and graphs in the study of the subject. (Data and graphs)",
+     "Why is Data and graphs important? Answer in one clear sentence. (Data and graphs)",
+     "Name the key terms that can describe Data and graphs and its idea. (Data and graphs)"
+    ],
+    "test": [
+     "What does the idea of Data and graphs mean in the language of the subject? (Data and graphs)",
+     "Which of the given sentences correctly defines Data and graphs? (Data and graphs)",
+     "How is Data and graphs applied in a concrete study example? (Data and graphs)",
+     "What is the essential step when working with Data and graphs? (Data and graphs)",
+     "In two sentences, explain why Data and graphs has a central role. (Data and graphs)"
+    ],
+    "steps": [
+     "First read the idea of Data and graphs carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Data and graphs to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Data and graphs.",
+     "Check each answer, making sure it is consistent with the idea of Data and graphs and the rule applied."
+    ],
+    "answers": [
+     "the idea Data and graphs",
+     "the property Data and graphs",
+     "the example Data and graphs",
+     "the importance Data and graphs",
+     "the check Data and graphs"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l20": {
+   "en": {
+    "title": "Weather and climate",
+    "theory": "The subject Geography studies weather and climate with a rigorous and practical approach. This lesson covers the idea of weather and climate, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of weather and climate in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of weather and climate in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Weather and climate is and its role in the subject. (Weather and climate)",
+     "What are the main properties of Weather and climate that should be remembered? (Weather and climate)",
+     "Read a concrete example of Weather and climate in the study of the subject. (Weather and climate)",
+     "Why is Weather and climate important? Answer in one clear sentence. (Weather and climate)",
+     "Name the key terms that can describe Weather and climate and its idea. (Weather and climate)"
+    ],
+    "test": [
+     "What does the idea of Weather and climate mean in the language of the subject? (Weather and climate)",
+     "Which of the given sentences correctly defines Weather and climate? (Weather and climate)",
+     "How is Weather and climate applied in a concrete study example? (Weather and climate)",
+     "What is the essential step when working with Weather and climate? (Weather and climate)",
+     "In two sentences, explain why Weather and climate has a central role. (Weather and climate)"
+    ],
+    "steps": [
+     "First read the idea of Weather and climate carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Weather and climate to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Weather and climate.",
+     "Check each answer, making sure it is consistent with the idea of Weather and climate and the rule applied."
+    ],
+    "answers": [
+     "the idea Weather and climate",
+     "the property Weather and climate",
+     "the example Weather and climate",
+     "the importance Weather and climate",
+     "the check Weather and climate"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l21": {
+   "en": {
+    "title": "Environment",
+    "theory": "The subject Geography studies environment with a rigorous and practical approach. This lesson covers the idea of environment, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of environment in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of environment in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Environment is and its role in the subject. (Environment)",
+     "What are the main properties of Environment that should be remembered? (Environment)",
+     "Read a concrete example of Environment in the study of the subject. (Environment)",
+     "Why is Environment important? Answer in one clear sentence. (Environment)",
+     "Name the key terms that can describe Environment and its idea. (Environment)"
+    ],
+    "test": [
+     "What does the idea of Environment mean in the language of the subject? (Environment)",
+     "Which of the given sentences correctly defines Environment? (Environment)",
+     "How is Environment applied in a concrete study example? (Environment)",
+     "What is the essential step when working with Environment? (Environment)",
+     "In two sentences, explain why Environment has a central role. (Environment)"
+    ],
+    "steps": [
+     "First read the idea of Environment carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Environment to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Environment.",
+     "Check each answer, making sure it is consistent with the idea of Environment and the rule applied."
+    ],
+    "answers": [
+     "the idea Environment",
+     "the property Environment",
+     "the example Environment",
+     "the importance Environment",
+     "the check Environment"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l22": {
+   "en": {
+    "title": "Diversity and place",
+    "theory": "The subject Geography studies diversity and place with a rigorous and practical approach. This lesson covers the idea of diversity and place, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of diversity and place in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of diversity and place in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Diversity and place is and its role in the subject. (Diversity and place)",
+     "What are the main properties of Diversity and place that should be remembered? (Diversity and place)",
+     "Read a concrete example of Diversity and place in the study of the subject. (Diversity and place)",
+     "Why is Diversity and place important? Answer in one clear sentence. (Diversity and place)",
+     "Name the key terms that can describe Diversity and place and its idea. (Diversity and place)"
+    ],
+    "test": [
+     "What does the idea of Diversity and place mean in the language of the subject? (Diversity and place)",
+     "Which of the given sentences correctly defines Diversity and place? (Diversity and place)",
+     "How is Diversity and place applied in a concrete study example? (Diversity and place)",
+     "What is the essential step when working with Diversity and place? (Diversity and place)",
+     "In two sentences, explain why Diversity and place has a central role. (Diversity and place)"
+    ],
+    "steps": [
+     "First read the idea of Diversity and place carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Diversity and place to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Diversity and place.",
+     "Check each answer, making sure it is consistent with the idea of Diversity and place and the rule applied."
+    ],
+    "answers": [
+     "the idea Diversity and place",
+     "the property Diversity and place",
+     "the example Diversity and place",
+     "the importance Diversity and place",
+     "the check Diversity and place"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l23": {
+   "en": {
+    "title": "Sustainability",
+    "theory": "The subject Geography studies sustainability with a rigorous and practical approach. This lesson covers the idea of sustainability, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of sustainability in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of sustainability in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Sustainability is and its role in the subject. (Sustainability)",
+     "What are the main properties of Sustainability that should be remembered? (Sustainability)",
+     "Read a concrete example of Sustainability in the study of the subject. (Sustainability)",
+     "Why is Sustainability important? Answer in one clear sentence. (Sustainability)",
+     "Name the key terms that can describe Sustainability and its idea. (Sustainability)"
+    ],
+    "test": [
+     "What does the idea of Sustainability mean in the language of the subject? (Sustainability)",
+     "Which of the given sentences correctly defines Sustainability? (Sustainability)",
+     "How is Sustainability applied in a concrete study example? (Sustainability)",
+     "What is the essential step when working with Sustainability? (Sustainability)",
+     "In two sentences, explain why Sustainability has a central role. (Sustainability)"
+    ],
+    "steps": [
+     "First read the idea of Sustainability carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Sustainability to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Sustainability.",
+     "Check each answer, making sure it is consistent with the idea of Sustainability and the rule applied."
+    ],
+    "answers": [
+     "the idea Sustainability",
+     "the property Sustainability",
+     "the example Sustainability",
+     "the importance Sustainability",
+     "the check Sustainability"
+    ]
+   }
+  },
+  "eu-year-gb-eng-beginner-y4-l24": {
+   "en": {
+    "title": "Geographical enquiry",
+    "theory": "The subject Geography studies geographical enquiry with a rigorous and practical approach. This lesson covers the idea of geographical enquiry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of geographical enquiry in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of geographical enquiry in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Geographical enquiry is and its role in the subject. (Geographical enquiry)",
+     "What are the main properties of Geographical enquiry that should be remembered? (Geographical enquiry)",
+     "Read a concrete example of Geographical enquiry in the study of the subject. (Geographical enquiry)",
+     "Why is Geographical enquiry important? Answer in one clear sentence. (Geographical enquiry)",
+     "Name the key terms that can describe Geographical enquiry and its idea. (Geographical enquiry)"
+    ],
+    "test": [
+     "What does the idea of Geographical enquiry mean in the language of the subject? (Geographical enquiry)",
+     "Which of the given sentences correctly defines Geographical enquiry? (Geographical enquiry)",
+     "How is Geographical enquiry applied in a concrete study example? (Geographical enquiry)",
+     "What is the essential step when working with Geographical enquiry? (Geographical enquiry)",
+     "In two sentences, explain why Geographical enquiry has a central role. (Geographical enquiry)"
+    ],
+    "steps": [
+     "First read the idea of Geographical enquiry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Geographical enquiry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Geographical enquiry.",
+     "Check each answer, making sure it is consistent with the idea of Geographical enquiry and the rule applied."
+    ],
+    "answers": [
+     "the idea Geographical enquiry",
+     "the property Geographical enquiry",
+     "the example Geographical enquiry",
+     "the importance Geographical enquiry",
+     "the check Geographical enquiry"
+    ]
+   }
+  }
+ }
+}

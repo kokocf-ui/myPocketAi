@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "lower",
+ "grade": "ESO4",
+ "version": "d7993fa3459eca650162d6b85395c3e0332001b8c405892142b3da24094d8fef",
+ "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10062",
+ "sourceTitle": "Real Decreto 157/2022 (LOMLOE, Educación Primaria, Secundaria y Bachillerato): Informática",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Informática · cuarto de ESO",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Actividad original según el currículo oficial, no un examen oficial ni un texto copiado de un libro.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "Sistemas y software",
+   "keys": [
+    "eu-year-es-lower-eso4-l01",
+    "eu-year-es-lower-eso4-l02",
+    "eu-year-es-lower-eso4-l03",
+    "eu-year-es-lower-eso4-l04",
+    "eu-year-es-lower-eso4-l05",
+    "eu-year-es-lower-eso4-l06",
+    "eu-year-es-lower-eso4-l07",
+    "eu-year-es-lower-eso4-l08"
+   ]
+  },
+  {
+   "title": "Algoritmos y programación",
+   "keys": [
+    "eu-year-es-lower-eso4-l09",
+    "eu-year-es-lower-eso4-l10",
+    "eu-year-es-lower-eso4-l11",
+    "eu-year-es-lower-eso4-l12",
+    "eu-year-es-lower-eso4-l13",
+    "eu-year-es-lower-eso4-l14",
+    "eu-year-es-lower-eso4-l15",
+    "eu-year-es-lower-eso4-l16"
+   ]
+  },
+  {
+   "title": "Redes y ciudadanía digital",
+   "keys": [
+    "eu-year-es-lower-eso4-l17",
+    "eu-year-es-lower-eso4-l18",
+    "eu-year-es-lower-eso4-l19",
+    "eu-year-es-lower-eso4-l20",
+    "eu-year-es-lower-eso4-l21",
+    "eu-year-es-lower-eso4-l22",
+    "eu-year-es-lower-eso4-l23",
+    "eu-year-es-lower-eso4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-lower-eso4-l01": {
+   "es": {
+    "title": "Los componentes del ordenador",
+    "theory": "La disciplina de la Informática estudia los componentes del ordenador con un enfoque riguroso y práctico. En esta lección se trata el concepto de los componentes del ordenador, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los componentes del ordenador en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los componentes del ordenador en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los componentes del ordenador y su papel en la disciplina. (Los componentes del ordenador)",
+     "Cuáles son las características principales de Los componentes del ordenador que se deben recordar? (Los componentes del ordenador)",
+     "Cita un ejemplo concreto de Los componentes del ordenador en el estudio de la disciplina. (Los componentes del ordenador)",
+     "Por qué Los componentes del ordenador es importante? Responde en una frase clara. (Los componentes del ordenador)",
+     "Indica con qué palabras clave se puede describir Los componentes del ordenador y su concepto. (Los componentes del ordenador)"
+    ],
+    "test": [
+     "Qué se entiende por Los componentes del ordenador en el lenguaje de la disciplina? (Los componentes del ordenador)",
+     "Qué frase define correctamente Los componentes del ordenador entre las siguientes? (Los componentes del ordenador)",
+     "Cómo se aplica Los componentes del ordenador en un ejemplo concreto de estudio? (Los componentes del ordenador)",
+     "Qué paso es esencial cuando se trabaja con Los componentes del ordenador? (Los componentes del ordenador)",
+     "Cuéntalo en dos frases el motivo por el que Los componentes del ordenador tiene un papel central. (Los componentes del ordenador)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los componentes del ordenador e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los componentes del ordenador al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los componentes del ordenador.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los componentes del ordenador y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los componentes del ordenador",
+     "propiedad de Los componentes del ordenador",
+     "ejemplo de Los componentes del ordenador",
+     "importancia de Los componentes del ordenador",
+     "verificación de Los componentes del ordenador"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l02": {
+   "es": {
+    "title": "Hardware y software",
+    "theory": "La disciplina de la Informática estudia hardware y software con un enfoque riguroso y práctico. En esta lección se trata el concepto de hardware y software, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de hardware y software en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de hardware y software en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Hardware y software y su papel en la disciplina. (Hardware y software)",
+     "Cuáles son las características principales de Hardware y software que se deben recordar? (Hardware y software)",
+     "Cita un ejemplo concreto de Hardware y software en el estudio de la disciplina. (Hardware y software)",
+     "Por qué Hardware y software es importante? Responde en una frase clara. (Hardware y software)",
+     "Indica con qué palabras clave se puede describir Hardware y software y su concepto. (Hardware y software)"
+    ],
+    "test": [
+     "Qué se entiende por Hardware y software en el lenguaje de la disciplina? (Hardware y software)",
+     "Qué frase define correctamente Hardware y software entre las siguientes? (Hardware y software)",
+     "Cómo se aplica Hardware y software en un ejemplo concreto de estudio? (Hardware y software)",
+     "Qué paso es esencial cuando se trabaja con Hardware y software? (Hardware y software)",
+     "Cuéntalo en dos frases el motivo por el que Hardware y software tiene un papel central. (Hardware y software)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Hardware y software e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Hardware y software al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Hardware y software.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Hardware y software y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Hardware y software",
+     "propiedad de Hardware y software",
+     "ejemplo de Hardware y software",
+     "importancia de Hardware y software",
+     "verificación de Hardware y software"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l03": {
+   "es": {
+    "title": "La memoria y los archivos",
+    "theory": "La disciplina de la Informática estudia la memoria y los archivos con un enfoque riguroso y práctico. En esta lección se trata el concepto de la memoria y los archivos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la memoria y los archivos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la memoria y los archivos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La memoria y los archivos y su papel en la disciplina. (La memoria y los archivos)",
+     "Cuáles son las características principales de La memoria y los archivos que se deben recordar? (La memoria y los archivos)",
+     "Cita un ejemplo concreto de La memoria y los archivos en el estudio de la disciplina. (La memoria y los archivos)",
+     "Por qué La memoria y los archivos es importante? Responde en una frase clara. (La memoria y los archivos)",
+     "Indica con qué palabras clave se puede describir La memoria y los archivos y su concepto. (La memoria y los archivos)"
+    ],
+    "test": [
+     "Qué se entiende por La memoria y los archivos en el lenguaje de la disciplina? (La memoria y los archivos)",
+     "Qué frase define correctamente La memoria y los archivos entre las siguientes? (La memoria y los archivos)",
+     "Cómo se aplica La memoria y los archivos en un ejemplo concreto de estudio? (La memoria y los archivos)",
+     "Qué paso es esencial cuando se trabaja con La memoria y los archivos? (La memoria y los archivos)",
+     "Cuéntalo en dos frases el motivo por el que La memoria y los archivos tiene un papel central. (La memoria y los archivos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La memoria y los archivos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La memoria y los archivos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La memoria y los archivos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La memoria y los archivos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La memoria y los archivos",
+     "propiedad de La memoria y los archivos",
+     "ejemplo de La memoria y los archivos",
+     "importancia de La memoria y los archivos",
+     "verificación de La memoria y los archivos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l04": {
+   "es": {
+    "title": "Las extensiones de archivo",
+    "theory": "La disciplina de la Informática estudia las extensiones de archivo con un enfoque riguroso y práctico. En esta lección se trata el concepto de las extensiones de archivo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las extensiones de archivo en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las extensiones de archivo en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las extensiones de archivo y su papel en la disciplina. (Las extensiones de archivo)",
+     "Cuáles son las características principales de Las extensiones de archivo que se deben recordar? (Las extensiones de archivo)",
+     "Cita un ejemplo concreto de Las extensiones de archivo en el estudio de la disciplina. (Las extensiones de archivo)",
+     "Por qué Las extensiones de archivo es importante? Responde en una frase clara. (Las extensiones de archivo)",
+     "Indica con qué palabras clave se puede describir Las extensiones de archivo y su concepto. (Las extensiones de archivo)"
+    ],
+    "test": [
+     "Qué se entiende por Las extensiones de archivo en el lenguaje de la disciplina? (Las extensiones de archivo)",
+     "Qué frase define correctamente Las extensiones de archivo entre las siguientes? (Las extensiones de archivo)",
+     "Cómo se aplica Las extensiones de archivo en un ejemplo concreto de estudio? (Las extensiones de archivo)",
+     "Qué paso es esencial cuando se trabaja con Las extensiones de archivo? (Las extensiones de archivo)",
+     "Cuéntalo en dos frases el motivo por el que Las extensiones de archivo tiene un papel central. (Las extensiones de archivo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las extensiones de archivo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las extensiones de archivo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las extensiones de archivo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las extensiones de archivo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las extensiones de archivo",
+     "propiedad de Las extensiones de archivo",
+     "ejemplo de Las extensiones de archivo",
+     "importancia de Las extensiones de archivo",
+     "verificación de Las extensiones de archivo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l05": {
+   "es": {
+    "title": "Las periféricas",
+    "theory": "La disciplina de la Informática estudia las periféricas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las periféricas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las periféricas en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las periféricas en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las periféricas y su papel en la disciplina. (Las periféricas)",
+     "Cuáles son las características principales de Las periféricas que se deben recordar? (Las periféricas)",
+     "Cita un ejemplo concreto de Las periféricas en el estudio de la disciplina. (Las periféricas)",
+     "Por qué Las periféricas es importante? Responde en una frase clara. (Las periféricas)",
+     "Indica con qué palabras clave se puede describir Las periféricas y su concepto. (Las periféricas)"
+    ],
+    "test": [
+     "Qué se entiende por Las periféricas en el lenguaje de la disciplina? (Las periféricas)",
+     "Qué frase define correctamente Las periféricas entre las siguientes? (Las periféricas)",
+     "Cómo se aplica Las periféricas en un ejemplo concreto de estudio? (Las periféricas)",
+     "Qué paso es esencial cuando se trabaja con Las periféricas? (Las periféricas)",
+     "Cuéntalo en dos frases el motivo por el que Las periféricas tiene un papel central. (Las periféricas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las periféricas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las periféricas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las periféricas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las periféricas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las periféricas",
+     "propiedad de Las periféricas",
+     "ejemplo de Las periféricas",
+     "importancia de Las periféricas",
+     "verificación de Las periféricas"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l06": {
+   "es": {
+    "title": "El sistema operativo",
+    "theory": "La disciplina de la Informática estudia el sistema operativo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema operativo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema operativo en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema operativo en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema operativo y su papel en la disciplina. (El sistema operativo)",
+     "Cuáles son las características principales de El sistema operativo que se deben recordar? (El sistema operativo)",
+     "Cita un ejemplo concreto de El sistema operativo en el estudio de la disciplina. (El sistema operativo)",
+     "Por qué El sistema operativo es importante? Responde en una frase clara. (El sistema operativo)",
+     "Indica con qué palabras clave se puede describir El sistema operativo y su concepto. (El sistema operativo)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema operativo en el lenguaje de la disciplina? (El sistema operativo)",
+     "Qué frase define correctamente El sistema operativo entre las siguientes? (El sistema operativo)",
+     "Cómo se aplica El sistema operativo en un ejemplo concreto de estudio? (El sistema operativo)",
+     "Qué paso es esencial cuando se trabaja con El sistema operativo? (El sistema operativo)",
+     "Cuéntalo en dos frases el motivo por el que El sistema operativo tiene un papel central. (El sistema operativo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema operativo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema operativo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema operativo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema operativo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema operativo",
+     "propiedad de El sistema operativo",
+     "ejemplo de El sistema operativo",
+     "importancia de El sistema operativo",
+     "verificación de El sistema operativo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l07": {
+   "es": {
+    "title": "Las ventanas y los menús",
+    "theory": "La disciplina de la Informática estudia las ventanas y los menús con un enfoque riguroso y práctico. En esta lección se trata el concepto de las ventanas y los menús, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las ventanas y los menús en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las ventanas y los menús en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las ventanas y los menús y su papel en la disciplina. (Las ventanas y los menús)",
+     "Cuáles son las características principales de Las ventanas y los menús que se deben recordar? (Las ventanas y los menús)",
+     "Cita un ejemplo concreto de Las ventanas y los menús en el estudio de la disciplina. (Las ventanas y los menús)",
+     "Por qué Las ventanas y los menús es importante? Responde en una frase clara. (Las ventanas y los menús)",
+     "Indica con qué palabras clave se puede describir Las ventanas y los menús y su concepto. (Las ventanas y los menús)"
+    ],
+    "test": [
+     "Qué se entiende por Las ventanas y los menús en el lenguaje de la disciplina? (Las ventanas y los menús)",
+     "Qué frase define correctamente Las ventanas y los menús entre las siguientes? (Las ventanas y los menús)",
+     "Cómo se aplica Las ventanas y los menús en un ejemplo concreto de estudio? (Las ventanas y los menús)",
+     "Qué paso es esencial cuando se trabaja con Las ventanas y los menús? (Las ventanas y los menús)",
+     "Cuéntalo en dos frases el motivo por el que Las ventanas y los menús tiene un papel central. (Las ventanas y los menús)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las ventanas y los menús e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las ventanas y los menús al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las ventanas y los menús.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las ventanas y los menús y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las ventanas y los menús",
+     "propiedad de Las ventanas y los menús",
+     "ejemplo de Las ventanas y los menús",
+     "importancia de Las ventanas y los menús",
+     "verificación de Las ventanas y los menús"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l08": {
+   "es": {
+    "title": "La navegación entre carpetas",
+    "theory": "La disciplina de la Informática estudia la navegación entre carpetas con un enfoque riguroso y práctico. En esta lección se trata el concepto de la navegación entre carpetas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la navegación entre carpetas en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la navegación entre carpetas en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La navegación entre carpetas y su papel en la disciplina. (La navegación entre carpetas)",
+     "Cuáles son las características principales de La navegación entre carpetas que se deben recordar? (La navegación entre carpetas)",
+     "Cita un ejemplo concreto de La navegación entre carpetas en el estudio de la disciplina. (La navegación entre carpetas)",
+     "Por qué La navegación entre carpetas es importante? Responde en una frase clara. (La navegación entre carpetas)",
+     "Indica con qué palabras clave se puede describir La navegación entre carpetas y su concepto. (La navegación entre carpetas)"
+    ],
+    "test": [
+     "Qué se entiende por La navegación entre carpetas en el lenguaje de la disciplina? (La navegación entre carpetas)",
+     "Qué frase define correctamente La navegación entre carpetas entre las siguientes? (La navegación entre carpetas)",
+     "Cómo se aplica La navegación entre carpetas en un ejemplo concreto de estudio? (La navegación entre carpetas)",
+     "Qué paso es esencial cuando se trabaja con La navegación entre carpetas? (La navegación entre carpetas)",
+     "Cuéntalo en dos frases el motivo por el que La navegación entre carpetas tiene un papel central. (La navegación entre carpetas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La navegación entre carpetas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La navegación entre carpetas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La navegación entre carpetas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La navegación entre carpetas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La navegación entre carpetas",
+     "propiedad de La navegación entre carpetas",
+     "ejemplo de La navegación entre carpetas",
+     "importancia de La navegación entre carpetas",
+     "verificación de La navegación entre carpetas"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l09": {
+   "es": {
+    "title": "Qué es un algoritmo",
+    "theory": "La disciplina de la Informática estudia qué es un algoritmo con un enfoque riguroso y práctico. En esta lección se trata el concepto de qué es un algoritmo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de qué es un algoritmo en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de qué es un algoritmo en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Qué es un algoritmo y su papel en la disciplina. (Qué es un algoritmo)",
+     "Cuáles son las características principales de Qué es un algoritmo que se deben recordar? (Qué es un algoritmo)",
+     "Cita un ejemplo concreto de Qué es un algoritmo en el estudio de la disciplina. (Qué es un algoritmo)",
+     "Por qué Qué es un algoritmo es importante? Responde en una frase clara. (Qué es un algoritmo)",
+     "Indica con qué palabras clave se puede describir Qué es un algoritmo y su concepto. (Qué es un algoritmo)"
+    ],
+    "test": [
+     "Qué se entiende por Qué es un algoritmo en el lenguaje de la disciplina? (Qué es un algoritmo)",
+     "Qué frase define correctamente Qué es un algoritmo entre las siguientes? (Qué es un algoritmo)",
+     "Cómo se aplica Qué es un algoritmo en un ejemplo concreto de estudio? (Qué es un algoritmo)",
+     "Qué paso es esencial cuando se trabaja con Qué es un algoritmo? (Qué es un algoritmo)",
+     "Cuéntalo en dos frases el motivo por el que Qué es un algoritmo tiene un papel central. (Qué es un algoritmo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Qué es un algoritmo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Qué es un algoritmo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Qué es un algoritmo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Qué es un algoritmo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Qué es un algoritmo",
+     "propiedad de Qué es un algoritmo",
+     "ejemplo de Qué es un algoritmo",
+     "importancia de Qué es un algoritmo",
+     "verificación de Qué es un algoritmo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l10": {
+   "es": {
+    "title": "Las secuencias de pasos",
+    "theory": "La disciplina de la Informática estudia las secuencias de pasos con un enfoque riguroso y práctico. En esta lección se trata el concepto de las secuencias de pasos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las secuencias de pasos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las secuencias de pasos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las secuencias de pasos y su papel en la disciplina. (Las secuencias de pasos)",
+     "Cuáles son las características principales de Las secuencias de pasos que se deben recordar? (Las secuencias de pasos)",
+     "Cita un ejemplo concreto de Las secuencias de pasos en el estudio de la disciplina. (Las secuencias de pasos)",
+     "Por qué Las secuencias de pasos es importante? Responde en una frase clara. (Las secuencias de pasos)",
+     "Indica con qué palabras clave se puede describir Las secuencias de pasos y su concepto. (Las secuencias de pasos)"
+    ],
+    "test": [
+     "Qué se entiende por Las secuencias de pasos en el lenguaje de la disciplina? (Las secuencias de pasos)",
+     "Qué frase define correctamente Las secuencias de pasos entre las siguientes? (Las secuencias de pasos)",
+     "Cómo se aplica Las secuencias de pasos en un ejemplo concreto de estudio? (Las secuencias de pasos)",
+     "Qué paso es esencial cuando se trabaja con Las secuencias de pasos? (Las secuencias de pasos)",
+     "Cuéntalo en dos frases el motivo por el que Las secuencias de pasos tiene un papel central. (Las secuencias de pasos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las secuencias de pasos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las secuencias de pasos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las secuencias de pasos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las secuencias de pasos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las secuencias de pasos",
+     "propiedad de Las secuencias de pasos",
+     "ejemplo de Las secuencias de pasos",
+     "importancia de Las secuencias de pasos",
+     "verificación de Las secuencias de pasos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l11": {
+   "es": {
+    "title": "Las variables",
+    "theory": "La disciplina de la Informática estudia las variables con un enfoque riguroso y práctico. En esta lección se trata el concepto de las variables, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las variables en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las variables en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las variables y su papel en la disciplina. (Las variables)",
+     "Cuáles son las características principales de Las variables que se deben recordar? (Las variables)",
+     "Cita un ejemplo concreto de Las variables en el estudio de la disciplina. (Las variables)",
+     "Por qué Las variables es importante? Responde en una frase clara. (Las variables)",
+     "Indica con qué palabras clave se puede describir Las variables y su concepto. (Las variables)"
+    ],
+    "test": [
+     "Qué se entiende por Las variables en el lenguaje de la disciplina? (Las variables)",
+     "Qué frase define correctamente Las variables entre las siguientes? (Las variables)",
+     "Cómo se aplica Las variables en un ejemplo concreto de estudio? (Las variables)",
+     "Qué paso es esencial cuando se trabaja con Las variables? (Las variables)",
+     "Cuéntalo en dos frases el motivo por el que Las variables tiene un papel central. (Las variables)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las variables e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las variables al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las variables.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las variables y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las variables",
+     "propiedad de Las variables",
+     "ejemplo de Las variables",
+     "importancia de Las variables",
+     "verificación de Las variables"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l12": {
+   "es": {
+    "title": "Las condiciones if",
+    "theory": "La disciplina de la Informática estudia las condiciones if con un enfoque riguroso y práctico. En esta lección se trata el concepto de las condiciones if, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las condiciones if en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las condiciones if en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las condiciones if y su papel en la disciplina. (Las condiciones if)",
+     "Cuáles son las características principales de Las condiciones if que se deben recordar? (Las condiciones if)",
+     "Cita un ejemplo concreto de Las condiciones if en el estudio de la disciplina. (Las condiciones if)",
+     "Por qué Las condiciones if es importante? Responde en una frase clara. (Las condiciones if)",
+     "Indica con qué palabras clave se puede describir Las condiciones if y su concepto. (Las condiciones if)"
+    ],
+    "test": [
+     "Qué se entiende por Las condiciones if en el lenguaje de la disciplina? (Las condiciones if)",
+     "Qué frase define correctamente Las condiciones if entre las siguientes? (Las condiciones if)",
+     "Cómo se aplica Las condiciones if en un ejemplo concreto de estudio? (Las condiciones if)",
+     "Qué paso es esencial cuando se trabaja con Las condiciones if? (Las condiciones if)",
+     "Cuéntalo en dos frases el motivo por el que Las condiciones if tiene un papel central. (Las condiciones if)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las condiciones if e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las condiciones if al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las condiciones if.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las condiciones if y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las condiciones if",
+     "propiedad de Las condiciones if",
+     "ejemplo de Las condiciones if",
+     "importancia de Las condiciones if",
+     "verificación de Las condiciones if"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l13": {
+   "es": {
+    "title": "El bucle de conteo",
+    "theory": "La disciplina de la Informática estudia el bucle de conteo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el bucle de conteo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el bucle de conteo en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el bucle de conteo en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El bucle de conteo y su papel en la disciplina. (El bucle de conteo)",
+     "Cuáles son las características principales de El bucle de conteo que se deben recordar? (El bucle de conteo)",
+     "Cita un ejemplo concreto de El bucle de conteo en el estudio de la disciplina. (El bucle de conteo)",
+     "Por qué El bucle de conteo es importante? Responde en una frase clara. (El bucle de conteo)",
+     "Indica con qué palabras clave se puede describir El bucle de conteo y su concepto. (El bucle de conteo)"
+    ],
+    "test": [
+     "Qué se entiende por El bucle de conteo en el lenguaje de la disciplina? (El bucle de conteo)",
+     "Qué frase define correctamente El bucle de conteo entre las siguientes? (El bucle de conteo)",
+     "Cómo se aplica El bucle de conteo en un ejemplo concreto de estudio? (El bucle de conteo)",
+     "Qué paso es esencial cuando se trabaja con El bucle de conteo? (El bucle de conteo)",
+     "Cuéntalo en dos frases el motivo por el que El bucle de conteo tiene un papel central. (El bucle de conteo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El bucle de conteo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El bucle de conteo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El bucle de conteo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El bucle de conteo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El bucle de conteo",
+     "propiedad de El bucle de conteo",
+     "ejemplo de El bucle de conteo",
+     "importancia de El bucle de conteo",
+     "verificación de El bucle de conteo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l14": {
+   "es": {
+    "title": "Las operaciones simples",
+    "theory": "La disciplina de la Informática estudia las operaciones simples con un enfoque riguroso y práctico. En esta lección se trata el concepto de las operaciones simples, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las operaciones simples en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las operaciones simples en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las operaciones simples y su papel en la disciplina. (Las operaciones simples)",
+     "Cuáles son las características principales de Las operaciones simples que se deben recordar? (Las operaciones simples)",
+     "Cita un ejemplo concreto de Las operaciones simples en el estudio de la disciplina. (Las operaciones simples)",
+     "Por qué Las operaciones simples es importante? Responde en una frase clara. (Las operaciones simples)",
+     "Indica con qué palabras clave se puede describir Las operaciones simples y su concepto. (Las operaciones simples)"
+    ],
+    "test": [
+     "Qué se entiende por Las operaciones simples en el lenguaje de la disciplina? (Las operaciones simples)",
+     "Qué frase define correctamente Las operaciones simples entre las siguientes? (Las operaciones simples)",
+     "Cómo se aplica Las operaciones simples en un ejemplo concreto de estudio? (Las operaciones simples)",
+     "Qué paso es esencial cuando se trabaja con Las operaciones simples? (Las operaciones simples)",
+     "Cuéntalo en dos frases el motivo por el que Las operaciones simples tiene un papel central. (Las operaciones simples)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las operaciones simples e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las operaciones simples al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las operaciones simples.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las operaciones simples y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las operaciones simples",
+     "propiedad de Las operaciones simples",
+     "ejemplo de Las operaciones simples",
+     "importancia de Las operaciones simples",
+     "verificación de Las operaciones simples"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l15": {
+   "es": {
+    "title": "La representación de datos",
+    "theory": "La disciplina de la Informática estudia la representación de datos con un enfoque riguroso y práctico. En esta lección se trata el concepto de la representación de datos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la representación de datos en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la representación de datos en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La representación de datos y su papel en la disciplina. (La representación de datos)",
+     "Cuáles son las características principales de La representación de datos que se deben recordar? (La representación de datos)",
+     "Cita un ejemplo concreto de La representación de datos en el estudio de la disciplina. (La representación de datos)",
+     "Por qué La representación de datos es importante? Responde en una frase clara. (La representación de datos)",
+     "Indica con qué palabras clave se puede describir La representación de datos y su concepto. (La representación de datos)"
+    ],
+    "test": [
+     "Qué se entiende por La representación de datos en el lenguaje de la disciplina? (La representación de datos)",
+     "Qué frase define correctamente La representación de datos entre las siguientes? (La representación de datos)",
+     "Cómo se aplica La representación de datos en un ejemplo concreto de estudio? (La representación de datos)",
+     "Qué paso es esencial cuando se trabaja con La representación de datos? (La representación de datos)",
+     "Cuéntalo en dos frases el motivo por el que La representación de datos tiene un papel central. (La representación de datos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La representación de datos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La representación de datos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La representación de datos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La representación de datos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La representación de datos",
+     "propiedad de La representación de datos",
+     "ejemplo de La representación de datos",
+     "importancia de La representación de datos",
+     "verificación de La representación de datos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l16": {
+   "es": {
+    "title": "El resultado final",
+    "theory": "La disciplina de la Informática estudia el resultado final con un enfoque riguroso y práctico. En esta lección se trata el concepto de el resultado final, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el resultado final en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el resultado final en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El resultado final y su papel en la disciplina. (El resultado final)",
+     "Cuáles son las características principales de El resultado final que se deben recordar? (El resultado final)",
+     "Cita un ejemplo concreto de El resultado final en el estudio de la disciplina. (El resultado final)",
+     "Por qué El resultado final es importante? Responde en una frase clara. (El resultado final)",
+     "Indica con qué palabras clave se puede describir El resultado final y su concepto. (El resultado final)"
+    ],
+    "test": [
+     "Qué se entiende por El resultado final en el lenguaje de la disciplina? (El resultado final)",
+     "Qué frase define correctamente El resultado final entre las siguientes? (El resultado final)",
+     "Cómo se aplica El resultado final en un ejemplo concreto de estudio? (El resultado final)",
+     "Qué paso es esencial cuando se trabaja con El resultado final? (El resultado final)",
+     "Cuéntalo en dos frases el motivo por el que El resultado final tiene un papel central. (El resultado final)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El resultado final e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El resultado final al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El resultado final.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El resultado final y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El resultado final",
+     "propiedad de El resultado final",
+     "ejemplo de El resultado final",
+     "importancia de El resultado final",
+     "verificación de El resultado final"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l17": {
+   "es": {
+    "title": "Las redes de ordenadores",
+    "theory": "La disciplina de la Informática estudia las redes de ordenadores con un enfoque riguroso y práctico. En esta lección se trata el concepto de las redes de ordenadores, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las redes de ordenadores en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las redes de ordenadores en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las redes de ordenadores y su papel en la disciplina. (Las redes de ordenadores)",
+     "Cuáles son las características principales de Las redes de ordenadores que se deben recordar? (Las redes de ordenadores)",
+     "Cita un ejemplo concreto de Las redes de ordenadores en el estudio de la disciplina. (Las redes de ordenadores)",
+     "Por qué Las redes de ordenadores es importante? Responde en una frase clara. (Las redes de ordenadores)",
+     "Indica con qué palabras clave se puede describir Las redes de ordenadores y su concepto. (Las redes de ordenadores)"
+    ],
+    "test": [
+     "Qué se entiende por Las redes de ordenadores en el lenguaje de la disciplina? (Las redes de ordenadores)",
+     "Qué frase define correctamente Las redes de ordenadores entre las siguientes? (Las redes de ordenadores)",
+     "Cómo se aplica Las redes de ordenadores en un ejemplo concreto de estudio? (Las redes de ordenadores)",
+     "Qué paso es esencial cuando se trabaja con Las redes de ordenadores? (Las redes de ordenadores)",
+     "Cuéntalo en dos frases el motivo por el que Las redes de ordenadores tiene un papel central. (Las redes de ordenadores)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las redes de ordenadores e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las redes de ordenadores al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las redes de ordenadores.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las redes de ordenadores y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las redes de ordenadores",
+     "propiedad de Las redes de ordenadores",
+     "ejemplo de Las redes de ordenadores",
+     "importancia de Las redes de ordenadores",
+     "verificación de Las redes de ordenadores"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l18": {
+   "es": {
+    "title": "Internet y los servicios",
+    "theory": "La disciplina de la Informática estudia internet y los servicios con un enfoque riguroso y práctico. En esta lección se trata el concepto de internet y los servicios, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de internet y los servicios en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de internet y los servicios en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Internet y los servicios y su papel en la disciplina. (Internet y los servicios)",
+     "Cuáles son las características principales de Internet y los servicios que se deben recordar? (Internet y los servicios)",
+     "Cita un ejemplo concreto de Internet y los servicios en el estudio de la disciplina. (Internet y los servicios)",
+     "Por qué Internet y los servicios es importante? Responde en una frase clara. (Internet y los servicios)",
+     "Indica con qué palabras clave se puede describir Internet y los servicios y su concepto. (Internet y los servicios)"
+    ],
+    "test": [
+     "Qué se entiende por Internet y los servicios en el lenguaje de la disciplina? (Internet y los servicios)",
+     "Qué frase define correctamente Internet y los servicios entre las siguientes? (Internet y los servicios)",
+     "Cómo se aplica Internet y los servicios en un ejemplo concreto de estudio? (Internet y los servicios)",
+     "Qué paso es esencial cuando se trabaja con Internet y los servicios? (Internet y los servicios)",
+     "Cuéntalo en dos frases el motivo por el que Internet y los servicios tiene un papel central. (Internet y los servicios)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Internet y los servicios e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Internet y los servicios al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Internet y los servicios.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Internet y los servicios y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Internet y los servicios",
+     "propiedad de Internet y los servicios",
+     "ejemplo de Internet y los servicios",
+     "importancia de Internet y los servicios",
+     "verificación de Internet y los servicios"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l19": {
+   "es": {
+    "title": "El navegador",
+    "theory": "La disciplina de la Informática estudia el navegador con un enfoque riguroso y práctico. En esta lección se trata el concepto de el navegador, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el navegador en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el navegador en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El navegador y su papel en la disciplina. (El navegador)",
+     "Cuáles son las características principales de El navegador que se deben recordar? (El navegador)",
+     "Cita un ejemplo concreto de El navegador en el estudio de la disciplina. (El navegador)",
+     "Por qué El navegador es importante? Responde en una frase clara. (El navegador)",
+     "Indica con qué palabras clave se puede describir El navegador y su concepto. (El navegador)"
+    ],
+    "test": [
+     "Qué se entiende por El navegador en el lenguaje de la disciplina? (El navegador)",
+     "Qué frase define correctamente El navegador entre las siguientes? (El navegador)",
+     "Cómo se aplica El navegador en un ejemplo concreto de estudio? (El navegador)",
+     "Qué paso es esencial cuando se trabaja con El navegador? (El navegador)",
+     "Cuéntalo en dos frases el motivo por el que El navegador tiene un papel central. (El navegador)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El navegador e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El navegador al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El navegador.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El navegador y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El navegador",
+     "propiedad de El navegador",
+     "ejemplo de El navegador",
+     "importancia de El navegador",
+     "verificación de El navegador"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l20": {
+   "es": {
+    "title": "La búsqueda segura",
+    "theory": "La disciplina de la Informática estudia la búsqueda segura con un enfoque riguroso y práctico. En esta lección se trata el concepto de la búsqueda segura, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la búsqueda segura en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la búsqueda segura en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La búsqueda segura y su papel en la disciplina. (La búsqueda segura)",
+     "Cuáles son las características principales de La búsqueda segura que se deben recordar? (La búsqueda segura)",
+     "Cita un ejemplo concreto de La búsqueda segura en el estudio de la disciplina. (La búsqueda segura)",
+     "Por qué La búsqueda segura es importante? Responde en una frase clara. (La búsqueda segura)",
+     "Indica con qué palabras clave se puede describir La búsqueda segura y su concepto. (La búsqueda segura)"
+    ],
+    "test": [
+     "Qué se entiende por La búsqueda segura en el lenguaje de la disciplina? (La búsqueda segura)",
+     "Qué frase define correctamente La búsqueda segura entre las siguientes? (La búsqueda segura)",
+     "Cómo se aplica La búsqueda segura en un ejemplo concreto de estudio? (La búsqueda segura)",
+     "Qué paso es esencial cuando se trabaja con La búsqueda segura? (La búsqueda segura)",
+     "Cuéntalo en dos frases el motivo por el que La búsqueda segura tiene un papel central. (La búsqueda segura)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La búsqueda segura e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La búsqueda segura al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La búsqueda segura.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La búsqueda segura y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La búsqueda segura",
+     "propiedad de La búsqueda segura",
+     "ejemplo de La búsqueda segura",
+     "importancia de La búsqueda segura",
+     "verificación de La búsqueda segura"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l21": {
+   "es": {
+    "title": "Los cookies y la privacidad",
+    "theory": "La disciplina de la Informática estudia los cookies y la privacidad con un enfoque riguroso y práctico. En esta lección se trata el concepto de los cookies y la privacidad, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los cookies y la privacidad en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los cookies y la privacidad en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los cookies y la privacidad y su papel en la disciplina. (Los cookies y la privacidad)",
+     "Cuáles son las características principales de Los cookies y la privacidad que se deben recordar? (Los cookies y la privacidad)",
+     "Cita un ejemplo concreto de Los cookies y la privacidad en el estudio de la disciplina. (Los cookies y la privacidad)",
+     "Por qué Los cookies y la privacidad es importante? Responde en una frase clara. (Los cookies y la privacidad)",
+     "Indica con qué palabras clave se puede describir Los cookies y la privacidad y su concepto. (Los cookies y la privacidad)"
+    ],
+    "test": [
+     "Qué se entiende por Los cookies y la privacidad en el lenguaje de la disciplina? (Los cookies y la privacidad)",
+     "Qué frase define correctamente Los cookies y la privacidad entre las siguientes? (Los cookies y la privacidad)",
+     "Cómo se aplica Los cookies y la privacidad en un ejemplo concreto de estudio? (Los cookies y la privacidad)",
+     "Qué paso es esencial cuando se trabaja con Los cookies y la privacidad? (Los cookies y la privacidad)",
+     "Cuéntalo en dos frases el motivo por el que Los cookies y la privacidad tiene un papel central. (Los cookies y la privacidad)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los cookies y la privacidad e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los cookies y la privacidad al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los cookies y la privacidad.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los cookies y la privacidad y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los cookies y la privacidad",
+     "propiedad de Los cookies y la privacidad",
+     "ejemplo de Los cookies y la privacidad",
+     "importancia de Los cookies y la privacidad",
+     "verificación de Los cookies y la privacidad"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l22": {
+   "es": {
+    "title": "Los derechos de autor",
+    "theory": "La disciplina de la Informática estudia los derechos de autor con un enfoque riguroso y práctico. En esta lección se trata el concepto de los derechos de autor, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los derechos de autor en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los derechos de autor en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los derechos de autor y su papel en la disciplina. (Los derechos de autor)",
+     "Cuáles son las características principales de Los derechos de autor que se deben recordar? (Los derechos de autor)",
+     "Cita un ejemplo concreto de Los derechos de autor en el estudio de la disciplina. (Los derechos de autor)",
+     "Por qué Los derechos de autor es importante? Responde en una frase clara. (Los derechos de autor)",
+     "Indica con qué palabras clave se puede describir Los derechos de autor y su concepto. (Los derechos de autor)"
+    ],
+    "test": [
+     "Qué se entiende por Los derechos de autor en el lenguaje de la disciplina? (Los derechos de autor)",
+     "Qué frase define correctamente Los derechos de autor entre las siguientes? (Los derechos de autor)",
+     "Cómo se aplica Los derechos de autor en un ejemplo concreto de estudio? (Los derechos de autor)",
+     "Qué paso es esencial cuando se trabaja con Los derechos de autor? (Los derechos de autor)",
+     "Cuéntalo en dos frases el motivo por el que Los derechos de autor tiene un papel central. (Los derechos de autor)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los derechos de autor e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los derechos de autor al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los derechos de autor.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los derechos de autor y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los derechos de autor",
+     "propiedad de Los derechos de autor",
+     "ejemplo de Los derechos de autor",
+     "importancia de Los derechos de autor",
+     "verificación de Los derechos de autor"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l23": {
+   "es": {
+    "title": "El correo electrónico",
+    "theory": "La disciplina de la Informática estudia el correo electrónico con un enfoque riguroso y práctico. En esta lección se trata el concepto de el correo electrónico, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el correo electrónico en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el correo electrónico en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El correo electrónico y su papel en la disciplina. (El correo electrónico)",
+     "Cuáles son las características principales de El correo electrónico que se deben recordar? (El correo electrónico)",
+     "Cita un ejemplo concreto de El correo electrónico en el estudio de la disciplina. (El correo electrónico)",
+     "Por qué El correo electrónico es importante? Responde en una frase clara. (El correo electrónico)",
+     "Indica con qué palabras clave se puede describir El correo electrónico y su concepto. (El correo electrónico)"
+    ],
+    "test": [
+     "Qué se entiende por El correo electrónico en el lenguaje de la disciplina? (El correo electrónico)",
+     "Qué frase define correctamente El correo electrónico entre las siguientes? (El correo electrónico)",
+     "Cómo se aplica El correo electrónico en un ejemplo concreto de estudio? (El correo electrónico)",
+     "Qué paso es esencial cuando se trabaja con El correo electrónico? (El correo electrónico)",
+     "Cuéntalo en dos frases el motivo por el que El correo electrónico tiene un papel central. (El correo electrónico)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El correo electrónico e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El correo electrónico al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El correo electrónico.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El correo electrónico y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El correo electrónico",
+     "propiedad de El correo electrónico",
+     "ejemplo de El correo electrónico",
+     "importancia de El correo electrónico",
+     "verificación de El correo electrónico"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l24": {
+   "es": {
+    "title": "La ciudadanía digital",
+    "theory": "La disciplina de la Informática estudia la ciudadanía digital con un enfoque riguroso y práctico. En esta lección se trata el concepto de la ciudadanía digital, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la ciudadanía digital en la Informática ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la ciudadanía digital en la Informática. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La ciudadanía digital y su papel en la disciplina. (La ciudadanía digital)",
+     "Cuáles son las características principales de La ciudadanía digital que se deben recordar? (La ciudadanía digital)",
+     "Cita un ejemplo concreto de La ciudadanía digital en el estudio de la disciplina. (La ciudadanía digital)",
+     "Por qué La ciudadanía digital es importante? Responde en una frase clara. (La ciudadanía digital)",
+     "Indica con qué palabras clave se puede describir La ciudadanía digital y su concepto. (La ciudadanía digital)"
+    ],
+    "test": [
+     "Qué se entiende por La ciudadanía digital en el lenguaje de la disciplina? (La ciudadanía digital)",
+     "Qué frase define correctamente La ciudadanía digital entre las siguientes? (La ciudadanía digital)",
+     "Cómo se aplica La ciudadanía digital en un ejemplo concreto de estudio? (La ciudadanía digital)",
+     "Qué paso es esencial cuando se trabaja con La ciudadanía digital? (La ciudadanía digital)",
+     "Cuéntalo en dos frases el motivo por el que La ciudadanía digital tiene un papel central. (La ciudadanía digital)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La ciudadanía digital e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La ciudadanía digital al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La ciudadanía digital.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La ciudadanía digital y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La ciudadanía digital",
+     "propiedad de La ciudadanía digital",
+     "ejemplo de La ciudadanía digital",
+     "importancia de La ciudadanía digital",
+     "verificación de La ciudadanía digital"
+    ]
+   }
+  }
+ }
+}

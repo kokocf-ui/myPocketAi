@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "78f55fc8c86c11754346f2771bfd68f163245058212d260ecf36670da763626f",
+ "source": "https://www.education.gouv.fr/bo/19/Special8/MENE1921247A.htm",
+ "sourceTitle": "Programme de l’enseignement de spécialité de numérique et sciences informatiques (NSI) de terminale générale (BO spécial n° 8 du 25 juillet 2019) : structures de données ; bases de données ; architectures matérielles, systèmes d’exploitation et réseaux ; langages et programmation ; algorithmique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique · Terminale (NSI)",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Structures de données",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06"
+   ]
+  },
+  {
+   "title": "Bases de données",
+   "keys": [
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08",
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12"
+   ]
+  },
+  {
+   "title": "Architectures, systèmes et réseaux",
+   "keys": [
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14",
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18"
+   ]
+  },
+  {
+   "title": "Langages, programmation et algorithmique",
+   "keys": [
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "Interface et implémentation ; programmation orientée objet",
+    "theory": "Une structure de données se définit par son interface (les opérations disponibles) indépendamment de son implémentation (la façon de les programmer). La programmation orientée objet regroupe données et méthodes dans des classes. Une classe définit des attributs et des méthodes ; un objet est une instance de la classe, créé par le constructeur __init__.",
+    "sample": "class Compte: def __init__(self, solde): self.solde = solde ; def deposer(self, x): self.solde = self.solde + x.",
+    "worked": "c = Compte(100) puis c.deposer(50) : l’objet c a maintenant un attribut solde égal à 150.",
+    "exercises": [
+     "Distingue interface et implémentation.",
+     "Qu’est-ce qu’une classe ?",
+     "Qu’est-ce qu’un objet ?",
+     "Écris une classe Point avec deux attributs x et y.",
+     "Ajoute une méthode deplacer(dx, dy) à la classe Point."
+    ],
+    "test": [
+     "Quelle méthode est le constructeur en Python ?",
+     "Que désigne self ?",
+     "Que vaut c.solde après Compte(100) puis deposer(50) ?",
+     "Comment appelle-t-on une fonction définie dans une classe ?",
+     "Comment appelle-t-on une variable propre à un objet ?"
+    ],
+    "steps": [
+     "Définis l’interface attendue.",
+     "Écris la classe avec son constructeur.",
+     "Ajoute les méthodes et teste-les sur un objet."
+    ],
+    "answers": [
+     "__init__",
+     "l’objet lui-même",
+     "150",
+     "une méthode",
+     "un attribut"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "Listes chaînées",
+    "theory": "Une liste chaînée est une suite de maillons : chaque maillon contient une valeur et une référence vers le maillon suivant (None pour le dernier). L’ajout en tête se fait en temps constant, mais l’accès au i-ème élément demande de parcourir i maillons. Sa définition est récursive : une liste est vide ou formée d’une tête et d’une liste.",
+    "sample": "Maillon(3, Maillon(7, Maillon(1, None))) représente la liste 3, 7, 1.",
+    "worked": "Pour lire le troisième élément, on suit deux références à partir de la tête.",
+    "exercises": [
+     "Décris la structure d’un maillon.",
+     "Représente la liste 5, 2, 8 avec des maillons.",
+     "Quel est le coût de l’ajout en tête ?",
+     "Quel est le coût de l’accès au i-ème élément ?",
+     "Écris une fonction récursive longueur(l)."
+    ],
+    "test": [
+     "Que contient le dernier maillon comme suivant ?",
+     "Combien de références suit-on pour lire le 3e élément ?",
+     "L’ajout en tête est-il en temps constant ?",
+     "Quelle est la longueur de Maillon(3, Maillon(7, None)) ?",
+     "La définition d’une liste chaînée est-elle récursive ?"
+    ],
+    "steps": [
+     "Crée les maillons de la fin vers le début.",
+     "Relie chaque maillon au suivant.",
+     "Parcours en suivant les références jusqu’à None."
+    ],
+    "answers": [
+     "None",
+     "2",
+     "oui",
+     "2",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "Piles et files",
+    "theory": "Une pile suit le principe LIFO (dernier entré, premier sorti) : on empile et on dépile au sommet. Une file suit le principe FIFO (premier entré, premier sorti) : on enfile à la fin et on défile au début. La pile sert à gérer les appels de fonctions ou le bouton retour d’un navigateur ; la file, à gérer une file d’attente d’impression.",
+    "sample": "Pile vide ; empiler 1, 2, 3 ; dépiler donne 3. File vide ; enfiler 1, 2, 3 ; défiler donne 1.",
+    "worked": "La même suite d’ajouts donne des retraits dans des ordres opposés.",
+    "exercises": [
+     "Définis une pile.",
+     "Définis une file.",
+     "Que donne dépiler après empiler 4, 8, 6 ?",
+     "Que donne défiler après enfiler 4, 8, 6 ?",
+     "Cite une utilisation de chaque structure."
+    ],
+    "test": [
+     "Que signifie LIFO ?",
+     "Que signifie FIFO ?",
+     "Quelle structure gère le bouton retour du navigateur ?",
+     "Quelle structure gère une file d’impression ?",
+     "Quelle structure gère les appels récursifs ?"
+    ],
+    "steps": [
+     "Identifie l’ordre de sortie voulu.",
+     "Choisis pile (LIFO) ou file (FIFO).",
+     "Simule les opérations une à une."
+    ],
+    "answers": [
+     "dernier entré, premier sorti",
+     "premier entré, premier sorti",
+     "une pile",
+     "une file",
+     "une pile"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "Arbres et arbres binaires",
+    "theory": "Un arbre est une structure hiérarchique : une racine, des nœuds reliés à leurs enfants, des feuilles sans enfant. Dans un arbre binaire, chaque nœud a au plus deux enfants (gauche et droit). La taille est le nombre de nœuds ; la hauteur est la profondeur maximale. Un arbre binaire de hauteur h (racine à hauteur 1) a au plus 2^h - 1 nœuds.",
+    "sample": "Arbre : racine A, enfants B et C, B a un enfant D. Taille 4, hauteur 3 (en comptant la racine à 1), feuilles D et C.",
+    "worked": "Avec la convention racine = 1, un arbre binaire de hauteur 3 a au plus 7 nœuds.",
+    "exercises": [
+     "Définis racine, nœud et feuille.",
+     "Calcule la taille de l’arbre exemple.",
+     "Calcule sa hauteur.",
+     "Combien de nœuds au plus pour un arbre binaire de hauteur 4 ?",
+     "Cite un exemple d’arbre dans la vie courante."
+    ],
+    "test": [
+     "Combien d’enfants au plus dans un arbre binaire ?",
+     "Quelles sont les feuilles de l’arbre exemple ?",
+     "Comment appelle-t-on le nœud sans parent ?",
+     "Combien de nœuds au plus pour une hauteur 3 ?",
+     "Quel arbre organise les fichiers d’un ordinateur ?"
+    ],
+    "steps": [
+     "D’abord : Repère la racine.",
+     "Compte les nœuds pour la taille.",
+     "Cherche le chemin le plus long pour la hauteur."
+    ],
+    "answers": [
+     "2",
+     "D et C",
+     "la racine",
+     "7",
+     "l’arborescence des fichiers"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "Arbres binaires de recherche",
+    "theory": "Un arbre binaire de recherche (ABR) vérifie : pour chaque nœud, les clés du sous-arbre gauche sont inférieures, celles du sous-arbre droit supérieures. La recherche descend à gauche ou à droite selon la comparaison : son coût est proportionnel à la hauteur, soit O(log n) si l’arbre est équilibré, O(n) s’il est filiforme.",
+    "sample": "Insertion de 8, 3, 10, 1, 6 dans un ABR vide : 8 racine ; 3 à gauche ; 10 à droite ; 1 à gauche de 3 ; 6 à droite de 3.",
+    "worked": "Chercher 6 : 6 < 8 → gauche, 6 > 3 → droite, trouvé en 3 comparaisons.",
+    "exercises": [
+     "Énonce la propriété d’un ABR.",
+     "Insère 5, 2, 7, 4 dans un ABR vide.",
+     "Cherche 1 dans l’ABR exemple.",
+     "Quel est le coût de la recherche dans un ABR équilibré ?",
+     "Quel parcours donne les clés dans l’ordre croissant ?"
+    ],
+    "test": [
+     "Où se trouvent les clés plus petites que la racine ?",
+     "Combien de comparaisons pour trouver 6 dans l’exemple ?",
+     "Quelle est la racine si on insère 8 en premier ?",
+     "Quel est le coût dans un ABR filiforme ?",
+     "Quel parcours trie les clés d’un ABR ?"
+    ],
+    "steps": [
+     "Compare la clé à la racine.",
+     "Descends à gauche si plus petite, à droite sinon.",
+     "Recommence jusqu’à trouver la clé ou un sous-arbre vide."
+    ],
+    "answers": [
+     "dans le sous-arbre gauche",
+     "3",
+     "8",
+     "O(n)",
+     "le parcours infixe"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "Les graphes : définitions et représentations",
+    "theory": "Un graphe est formé de sommets reliés par des arêtes (graphe non orienté) ou des arcs (graphe orienté). Il peut être pondéré. On le représente par une matrice d’adjacence (M[i][j] = 1 si i et j sont reliés) ou par des listes d’adjacence (un dictionnaire associant à chaque sommet la liste de ses voisins). Les graphes modélisent réseaux, cartes, relations.",
+    "sample": "Listes d’adjacence : {\"A\": [\"B\", \"C\"], \"B\": [\"A\"], \"C\": [\"A\", \"D\"], \"D\": [\"C\"]}.",
+    "worked": "Le degré de A vaut 2 ; il existe un chemin de B à D : B-A-C-D.",
+    "exercises": [
+     "Distingue graphe orienté et non orienté.",
+     "Écris la matrice d’adjacence du graphe exemple.",
+     "Écris ses listes d’adjacence.",
+     "Quel est le degré de C ?",
+     "Qu’est-ce qu’un graphe pondéré ?"
+    ],
+    "test": [
+     "Que vaut M[i][j] si i et j sont reliés ?",
+     "Quel est le degré de D dans l’exemple ?",
+     "Quel chemin relie B à D ?",
+     "Quelle structure Python pour des listes d’adjacence ?",
+     "Comment appelle-t-on une arête orientée ?"
+    ],
+    "steps": [
+     "D’abord : Liste les sommets.",
+     "Liste les voisins de chaque sommet.",
+     "Construis la matrice ou le dictionnaire."
+    ],
+    "answers": [
+     "1",
+     "1",
+     "B-A-C-D",
+     "un dictionnaire",
+     "un arc"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "Le modèle relationnel",
+    "theory": "Une base de données relationnelle organise les données en relations (tables). Chaque relation a un schéma : des attributs avec leur domaine. Une clé primaire identifie chaque ligne de façon unique ; une clé étrangère référence la clé primaire d’une autre relation. Ces contraintes d’intégrité garantissent la cohérence des données.",
+    "sample": "Livre(id_livre, titre, id_auteur) et Auteur(id_auteur, nom) : id_auteur est une clé étrangère dans Livre.",
+    "worked": "On ne peut pas enregistrer un livre dont l’auteur n’existe pas dans la table Auteur.",
+    "exercises": [
+     "Qu’est-ce qu’une relation ?",
+     "Définis une clé primaire.",
+     "Définis une clé étrangère.",
+     "Écris le schéma d’une relation Élève.",
+     "Pourquoi les contraintes d’intégrité sont-elles utiles ?"
+    ],
+    "test": [
+     "Quelle clé identifie chaque ligne ?",
+     "Quelle clé référence une autre table ?",
+     "Deux lignes peuvent-elles avoir la même clé primaire ?",
+     "Comment appelle-t-on une colonne d’une relation ?",
+     "Quelle est la clé étrangère dans Livre ?"
+    ],
+    "steps": [
+     "Identifie les entités et leurs attributs.",
+     "Choisis une clé primaire par relation.",
+     "Relie les relations par des clés étrangères."
+    ],
+    "answers": [
+     "la clé primaire",
+     "la clé étrangère",
+     "non",
+     "un attribut",
+     "id_auteur"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "SQL : interroger une base",
+    "theory": "Le langage SQL interroge une base : SELECT choisit les colonnes, FROM la table, WHERE filtre les lignes, ORDER BY trie. DISTINCT supprime les doublons. Les fonctions d’agrégation COUNT, SUM, AVG, MIN, MAX calculent sur un ensemble de lignes.",
+    "sample": "SELECT titre FROM Livre WHERE annee > 2000 ORDER BY titre;",
+    "worked": "La requête affiche, par ordre alphabétique, les titres des livres parus après 2000.",
+    "exercises": [
+     "Écris une requête qui affiche tous les noms d’auteurs.",
+     "Filtre les livres parus avant 1950.",
+     "Compte le nombre de livres.",
+     "Trie les livres par année décroissante.",
+     "Que fait DISTINCT ?"
+    ],
+    "test": [
+     "Quel mot-clé filtre les lignes ?",
+     "Quel mot-clé trie les résultats ?",
+     "Quelle fonction compte les lignes ?",
+     "Quelle fonction calcule une moyenne ?",
+     "Comment trier par ordre décroissant ?"
+    ],
+    "steps": [
+     "Choisis les colonnes avec SELECT.",
+     "Indique la table avec FROM.",
+     "Ajoute filtre et tri avec WHERE et ORDER BY."
+    ],
+    "answers": [
+     "WHERE",
+     "ORDER BY",
+     "COUNT",
+     "AVG",
+     "ORDER BY ... DESC"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "SQL : jointures et modifications",
+    "theory": "Une jointure combine deux tables selon une condition : SELECT titre, nom FROM Livre JOIN Auteur ON Livre.id_auteur = Auteur.id_auteur. Les requêtes de modification sont INSERT INTO (ajouter), UPDATE ... SET (modifier) et DELETE FROM (supprimer). Une modification sans WHERE s’applique à toutes les lignes.",
+    "sample": "UPDATE Livre SET annee = 1999 WHERE id_livre = 12;",
+    "worked": "Seule la ligne d’identifiant 12 est modifiée grâce à la clause WHERE.",
+    "exercises": [
+     "Écris une jointure entre Livre et Auteur.",
+     "Ajoute un auteur avec INSERT INTO.",
+     "Modifie le titre d’un livre.",
+     "Supprime les livres parus avant 1900.",
+     "Que se passe-t-il avec DELETE FROM Livre sans WHERE ?"
+    ],
+    "test": [
+     "Quel mot-clé ajoute une ligne ?",
+     "Quel mot-clé modifie des lignes ?",
+     "Quel mot-clé supprime des lignes ?",
+     "Quel mot-clé introduit la condition de jointure ?",
+     "Quelle ligne modifie l’exemple UPDATE ?"
+    ],
+    "steps": [
+     "Identifie les tables à combiner.",
+     "Écris la condition de jointure avec ON.",
+     "Restreins les modifications avec WHERE."
+    ],
+    "answers": [
+     "INSERT INTO",
+     "UPDATE",
+     "DELETE FROM",
+     "ON",
+     "celle d’identifiant 12"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "Systèmes de gestion de bases de données",
+    "theory": "Un système de gestion de bases de données (SGBD) comme SQLite, MySQL ou PostgreSQL stocke les données et exécute les requêtes. Il gère les accès concurrents de plusieurs utilisateurs, la persistance, la sécurité (droits d’accès) et l’efficacité (index). Les transactions garantissent qu’un ensemble d’opérations est fait entièrement ou pas du tout.",
+    "sample": "Un virement bancaire débite un compte et en crédite un autre dans une même transaction.",
+    "worked": "Si une panne survient au milieu, le SGBD annule tout : l’argent ne disparaît pas.",
+    "exercises": [
+     "Cite trois SGBD.",
+     "Quels services rend un SGBD ?",
+     "Qu’est-ce qu’une transaction ?",
+     "Pourquoi gérer les accès concurrents ?",
+     "À quoi sert un index ?"
+    ],
+    "test": [
+     "Quel SGBD stocke une base dans un simple fichier ?",
+     "Une transaction peut-elle être faite à moitié ?",
+     "Que fait le SGBD en cas de panne pendant une transaction ?",
+     "Quel SGBD libre est très utilisé ?",
+     "Que gère un SGBD pour plusieurs utilisateurs ?"
+    ],
+    "steps": [
+     "Identifie les besoins de l’application.",
+     "Choisis un SGBD adapté.",
+     "Regroupe les opérations liées en transactions."
+    ],
+    "answers": [
+     "SQLite",
+     "non",
+     "il annule tout",
+     "PostgreSQL",
+     "les accès concurrents"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "Concevoir une base de données",
+    "theory": "Concevoir une base consiste à identifier les entités, leurs attributs et leurs associations, puis à traduire ce modèle en relations. On évite la redondance (répéter la même information) qui crée des incohérences. Une association plusieurs-à-plusieurs se traduit par une table intermédiaire.",
+    "sample": "Des élèves s’inscrivent à plusieurs clubs et un club a plusieurs élèves : on crée Inscription(id_eleve, id_club).",
+    "worked": "La table intermédiaire relie les deux entités sans dupliquer leurs informations.",
+    "exercises": [
+     "Identifie les entités d’une médiathèque.",
+     "Qu’est-ce que la redondance ?",
+     "Pourquoi est-elle dangereuse ?",
+     "Comment traduire une association plusieurs-à-plusieurs ?",
+     "Écris le schéma d’une base pour des clubs."
+    ],
+    "test": [
+     "Quelle table relie élèves et clubs ?",
+     "Quelle est la clé primaire de Inscription ?",
+     "La redondance crée-t-elle des incohérences ?",
+     "Comment appelle-t-on une chose à modéliser ?",
+     "Une association un-à-plusieurs exige-t-elle une table intermédiaire ?"
+    ],
+    "steps": [
+     "Liste les entités et attributs.",
+     "Identifie les associations.",
+     "Traduis en relations avec clés."
+    ],
+    "answers": [
+     "Inscription",
+     "le couple (id_eleve, id_club)",
+     "oui",
+     "une entité",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "Données personnelles et bases de données",
+    "theory": "Les bases de données contiennent souvent des données personnelles. Le RGPD (2018) impose le consentement, la minimisation des données, la sécurité et le droit d’accès et d’effacement. La CNIL contrôle son application en France. Les fuites de données exposent les personnes à des escroqueries.",
+    "sample": "Un site de e-commerce ne doit collecter que les données nécessaires à la commande et les protéger.",
+    "worked": "Stocker les mots de passe chiffrés (hachés) limite les dégâts en cas de fuite.",
+    "exercises": [
+     "Que prévoit le RGPD ?",
+     "Qu’est-ce que la minimisation des données ?",
+     "Quel organisme contrôle le RGPD en France ?",
+     "Pourquoi hacher les mots de passe ?",
+     "Quels droits ont les personnes sur leurs données ?"
+    ],
+    "test": [
+     "En quelle année le RGPD s’applique-t-il ?",
+     "Que signifie CNIL ?",
+     "Faut-il stocker les mots de passe en clair ?",
+     "Peut-on demander l’effacement de ses données ?",
+     "Quel principe limite les données collectées ?"
+    ],
+    "steps": [
+     "Identifie les données personnelles.",
+     "Applique les principes du RGPD.",
+     "Sécurise le stockage."
+    ],
+    "answers": [
+     "2018",
+     "Commission nationale de l’informatique et des libertés",
+     "non",
+     "oui",
+     "la minimisation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "Systèmes sur puce",
+    "theory": "Un système sur puce (SoC) intègre sur un seul circuit le processeur (plusieurs cœurs), le processeur graphique, la mémoire, les contrôleurs réseau et radio. Il équipe les smartphones et les objets connectés. Il consomme peu d’énergie et prend peu de place, mais ses composants ne peuvent pas être remplacés séparément.",
+    "sample": "Le SoC d’un smartphone réunit CPU, GPU, modem 5G, puce d’intelligence artificielle et contrôleur mémoire.",
+    "worked": "Cette intégration explique la puissance et l’autonomie des téléphones actuels.",
+    "exercises": [
+     "Définis un système sur puce.",
+     "Quels composants intègre un SoC ?",
+     "Quels avantages présente-t-il ?",
+     "Quel inconvénient a-t-il ?",
+     "Où trouve-t-on des SoC ?"
+    ],
+    "test": [
+     "Que signifie SoC ?",
+     "Quel composant gère l’affichage graphique ?",
+     "Un SoC consomme-t-il peu d’énergie ?",
+     "Peut-on remplacer seul le processeur d’un SoC ?",
+     "Quel appareil courant contient un SoC ?"
+    ],
+    "steps": [
+     "Liste les composants intégrés.",
+     "Compare avec un ordinateur classique.",
+     "Évalue avantages et limites."
+    ],
+    "answers": [
+     "système sur puce",
+     "le GPU",
+     "oui",
+     "non",
+     "le smartphone"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "Processus et ordonnancement",
+    "theory": "Un processus est un programme en cours d’exécution. Le système d’exploitation ordonnance les processus : il partage le temps du processeur entre eux. Un processus peut être prêt, élu (en exécution) ou bloqué (en attente d’une ressource). Sous Linux, ps et top listent les processus ; kill en arrête un.",
+    "sample": "Ordonnancement circulaire (tourniquet) avec un quantum de 10 ms : chaque processus s’exécute 10 ms à tour de rôle.",
+    "worked": "L’utilisateur a l’impression que tous les programmes tournent en même temps.",
+    "exercises": [
+     "Définis un processus.",
+     "Cite les trois états d’un processus.",
+     "Qu’est-ce que l’ordonnancement ?",
+     "Décris l’algorithme du tourniquet.",
+     "Quelle commande liste les processus ?"
+    ],
+    "test": [
+     "Quel état a un processus en attente d’une ressource ?",
+     "Quel état a le processus en cours d’exécution ?",
+     "Quelle commande arrête un processus ?",
+     "Qui décide quel processus s’exécute ?",
+     "Comment appelle-t-on la tranche de temps du tourniquet ?"
+    ],
+    "steps": [
+     "Identifie l’état de chaque processus.",
+     "Applique la règle d’ordonnancement.",
+     "Construis le chronogramme d’exécution."
+    ],
+    "answers": [
+     "bloqué",
+     "élu",
+     "kill",
+     "l’ordonnanceur du système",
+     "le quantum"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "Interblocage",
+    "theory": "Un interblocage (deadlock) survient quand des processus s’attendent mutuellement : P1 détient la ressource A et attend B, P2 détient B et attend A. Aucun ne peut avancer. On peut l’éviter en imposant un ordre d’acquisition des ressources ou en libérant les ressources en cas d’attente.",
+    "sample": "P1 verrouille le fichier F puis demande l’imprimante ; P2 verrouille l’imprimante puis demande F.",
+    "worked": "Les deux restent bloqués indéfiniment : c’est un interblocage.",
+    "exercises": [
+     "Définis un interblocage.",
+     "Décris l’exemple avec deux processus.",
+     "Comment représenter la situation par un graphe ?",
+     "Propose une méthode pour l’éviter.",
+     "Cite une situation de la vie courante comparable."
+    ],
+    "test": [
+     "Comment dit-on interblocage en anglais ?",
+     "Combien de processus minimum pour un interblocage ?",
+     "Imposer un ordre d’acquisition évite-t-il l’interblocage ?",
+     "Que forme le graphe d’attente en cas d’interblocage ?",
+     "Les processus interbloqués peuvent-ils avancer ?"
+    ],
+    "steps": [
+     "Identifie qui détient quoi.",
+     "Identifie qui attend quoi.",
+     "Cherche un cycle d’attente."
+    ],
+    "answers": [
+     "deadlock",
+     "2",
+     "oui",
+     "un cycle",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "Le routage : protocoles RIP et OSPF",
+    "theory": "Les routeurs construisent leurs tables de routage grâce à des protocoles. RIP choisit la route qui passe par le moins de routeurs (nombre de sauts, limité à 15). OSPF choisit la route de coût minimal, le coût dépendant du débit des liaisons (coût = 10^8 / débit en bit/s). OSPF utilise l’algorithme de Dijkstra.",
+    "sample": "Route 1 : 2 sauts par des liaisons de 10 Mbit/s (coût 10 + 10 = 20). Route 2 : 3 sauts à 100 Mbit/s (coût 1 + 1 + 1 = 3).",
+    "worked": "RIP choisit la route 1 (moins de sauts) ; OSPF la route 2 (coût plus faible).",
+    "exercises": [
+     "Sur quel critère RIP choisit-il une route ?",
+     "Sur quel critère OSPF choisit-il une route ?",
+     "Calcule le coût OSPF d’une liaison à 1 Gbit/s.",
+     "Quel algorithme utilise OSPF ?",
+     "Pourquoi RIP limite-t-il à 15 sauts ?"
+    ],
+    "test": [
+     "Quel coût OSPF pour 100 Mbit/s ?",
+     "Quel coût OSPF pour 10 Mbit/s ?",
+     "Quelle route choisit RIP dans l’exemple ?",
+     "Quelle route choisit OSPF ?",
+     "Quel nombre de sauts est considéré comme infini dans RIP ?"
+    ],
+    "steps": [
+     "Liste les routes possibles.",
+     "Calcule le nombre de sauts (RIP) ou le coût (OSPF).",
+     "Garde la meilleure route."
+    ],
+    "answers": [
+     "1",
+     "10",
+     "la route 1",
+     "la route 2",
+     "16"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "Sécuriser les communications : chiffrement",
+    "theory": "Le chiffrement symétrique utilise la même clé pour chiffrer et déchiffrer (AES) : rapide mais il faut partager la clé. Le chiffrement asymétrique utilise une clé publique pour chiffrer et une clé privée pour déchiffrer (RSA). HTTPS combine les deux : l’asymétrique échange une clé de session, puis le symétrique chiffre les données. Les certificats garantissent l’identité des serveurs.",
+    "sample": "Chiffrement de César de décalage 3 : BONJOUR devient ERQMRXU.",
+    "worked": "C’est un chiffrement symétrique très simple, facile à casser en testant les 25 décalages.",
+    "exercises": [
+     "Distingue chiffrement symétrique et asymétrique.",
+     "Chiffre NSI avec César de décalage 3.",
+     "Quel est le problème du chiffrement symétrique ?",
+     "Comment HTTPS combine-t-il les deux ?",
+     "À quoi sert un certificat ?"
+    ],
+    "test": [
+     "Quel algorithme symétrique est très utilisé ?",
+     "Quel algorithme asymétrique est célèbre ?",
+     "Quelle clé sert à chiffrer en asymétrique ?",
+     "Combien de décalages tester pour casser César ?",
+     "Que donne A chiffré par César de décalage 3 ?"
+    ],
+    "steps": [
+     "Identifie le type de chiffrement.",
+     "Ensuite : Applique la clé.",
+     "Vérifie en déchiffrant."
+    ],
+    "answers": [
+     "AES",
+     "RSA",
+     "la clé publique",
+     "25",
+     "D"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "Les réseaux et la sécurité au quotidien",
+    "theory": "La sécurité informatique repose sur des bonnes pratiques : mots de passe longs et uniques, double authentification, mises à jour, sauvegardes, vigilance face à l’hameçonnage (phishing). Les pare-feux filtrent les connexions. Les attaques par rançongiciel chiffrent les données d’une victime et exigent une rançon.",
+    "sample": "Un courriel imite la banque et demande de saisir ses identifiants sur un faux site.",
+    "worked": "C’est de l’hameçonnage : il faut vérifier l’adresse du site et ne jamais donner ses identifiants par lien.",
+    "exercises": [
+     "Cite cinq bonnes pratiques de sécurité.",
+     "Qu’est-ce que l’hameçonnage ?",
+     "Qu’est-ce qu’un rançongiciel ?",
+     "Quel est le rôle d’un pare-feu ?",
+     "Pourquoi la double authentification est-elle efficace ?"
+    ],
+    "test": [
+     "Comment dit-on hameçonnage en anglais ?",
+     "Quel logiciel malveillant exige une rançon ?",
+     "Quel dispositif filtre les connexions réseau ?",
+     "Faut-il réutiliser le même mot de passe ?",
+     "Quelle pratique protège contre la perte de données ?"
+    ],
+    "steps": [
+     "Identifie la menace.",
+     "Applique la bonne pratique correspondante.",
+     "Vérifie les sources avant d’agir."
+    ],
+    "answers": [
+     "phishing",
+     "un rançongiciel",
+     "un pare-feu",
+     "non",
+     "la sauvegarde"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "La récursivité",
+    "theory": "Une fonction récursive s’appelle elle-même. Elle doit avoir un cas de base (qui s’arrête) et un appel récursif qui se rapproche du cas de base. Exemple : factorielle(n) = 1 si n = 0, sinon n × factorielle(n - 1). Les appels s’empilent dans la pile d’exécution ; sans cas de base, la pile déborde.",
+    "sample": "factorielle(4) = 4 × factorielle(3) = 4 × 3 × factorielle(2) = 4 × 3 × 2 × 1 × factorielle(0) = 24.",
+    "worked": "Cinq appels s’empilent puis se dépilent en calculant le résultat.",
+    "exercises": [
+     "Qu’est-ce qu’une fonction récursive ?",
+     "Écris une fonction récursive somme(n) = 1 + 2 + ... + n.",
+     "Calcule factorielle(5).",
+     "Que se passe-t-il sans cas de base ?",
+     "Écris une fonction récursive puissance(x, n)."
+    ],
+    "test": [
+     "Que vaut factorielle(3) ?",
+     "Que vaut factorielle(0) ?",
+     "Comment appelle-t-on la condition d’arrêt ?",
+     "Quelle structure stocke les appels en cours ?",
+     "Que vaut somme(4) ?"
+    ],
+    "steps": [
+     "Écris le cas de base.",
+     "Écris l’appel récursif sur un problème plus petit.",
+     "Vérifie que chaque appel se rapproche du cas de base."
+    ],
+    "answers": [
+     "6",
+     "1",
+     "le cas de base",
+     "la pile d’exécution",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Modularité et paradigmes de programmation",
+    "theory": "La modularité consiste à découper un programme en modules indépendants, avec des interfaces claires, et à utiliser des API. Les paradigmes de programmation sont des styles : impératif (suite d’instructions qui modifient l’état), objet (classes et objets), fonctionnel (fonctions sans effet de bord, fonctions passées en paramètre). Python permet de combiner les trois.",
+    "sample": "list(map(lambda x: x * 2, [1, 2, 3])) renvoie [2, 4, 6] dans un style fonctionnel.",
+    "worked": "La fonction lambda est passée en paramètre à map, sans modifier de variable.",
+    "exercises": [
+     "Qu’est-ce que la modularité ?",
+     "Cite trois paradigmes.",
+     "Qu’est-ce qu’un effet de bord ?",
+     "Que renvoie list(map(lambda x: x + 1, [5, 6])) ?",
+     "Qu’est-ce qu’une API ?"
+    ],
+    "test": [
+     "Quel paradigme utilise des classes ?",
+     "Quel paradigme évite les effets de bord ?",
+     "Que fait la fonction map ?",
+     "Que renvoie list(filter(lambda x: x > 2, [1, 3, 5])) ?",
+     "Python est-il multi-paradigme ?"
+    ],
+    "steps": [
+     "Découpe le programme en modules.",
+     "Choisis le paradigme adapté à chaque partie.",
+     "Documente les interfaces."
+    ],
+    "answers": [
+     "le paradigme objet",
+     "le paradigme fonctionnel",
+     "elle applique une fonction à chaque élément",
+     "[3, 5]",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "Calculabilité et décidabilité",
+    "theory": "Un programme est lui-même une donnée : il peut être passé à un autre programme (compilateur, interpréteur). Turing a montré qu’il existe des problèmes indécidables : aucun programme ne peut résoudre le problème de l’arrêt, c’est-à-dire dire pour tout programme et toute entrée si le programme s’arrête. Les langages de programmation usuels sont équivalents en puissance de calcul.",
+    "sample": "Supposons qu’un programme arret(p, e) existe ; on construit un programme paradoxe qui boucle si arret(paradoxe, paradoxe) répond vrai.",
+    "worked": "Cette contradiction prouve qu’un tel programme arret ne peut pas exister.",
+    "exercises": [
+     "Pourquoi un programme est-il une donnée ?",
+     "Énonce le problème de l’arrêt.",
+     "Qu’est-ce qu’un problème indécidable ?",
+     "Résume le raisonnement par l’absurde de Turing.",
+     "Que signifie que les langages sont équivalents ?"
+    ],
+    "test": [
+     "Qui a prouvé l’indécidabilité de l’arrêt ?",
+     "En quelle année ?",
+     "Le problème de l’arrêt est-il décidable ?",
+     "Quel type de raisonnement prouve l’indécidabilité ?",
+     "Un compilateur prend-il un programme en entrée ?"
+    ],
+    "steps": [
+     "Suppose qu’un programme d’arrêt existe.",
+     "Construis le programme paradoxal.",
+     "Déduis la contradiction."
+    ],
+    "answers": [
+     "Alan Turing",
+     "1936",
+     "non",
+     "un raisonnement par l’absurde",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "Parcours d’arbres et de graphes",
+    "theory": "On parcourt un arbre binaire en profondeur selon trois ordres : préfixe (racine, gauche, droite), infixe (gauche, racine, droite), suffixe (gauche, droite, racine), ou en largeur (niveau par niveau, avec une file). Un graphe se parcourt en largeur (BFS, avec une file) ou en profondeur (DFS, avec une pile ou la récursivité), en marquant les sommets visités.",
+    "sample": "Arbre : racine 5, gauche 3, droite 8. Préfixe : 5, 3, 8 ; infixe : 3, 5, 8 ; suffixe : 3, 8, 5.",
+    "worked": "Le parcours infixe d’un ABR donne les clés dans l’ordre croissant.",
+    "exercises": [
+     "Donne l’ordre préfixe de l’arbre exemple.",
+     "Donne l’ordre suffixe.",
+     "Quelle structure utilise le parcours en largeur ?",
+     "Pourquoi marquer les sommets visités ?",
+     "Écris le parcours en largeur du graphe A-B, A-C, B-D depuis A."
+    ],
+    "test": [
+     "Quel parcours visite la racine en premier ?",
+     "Quel parcours visite la racine en dernier ?",
+     "Quelle structure utilise le parcours en profondeur ?",
+     "Que donne le parcours infixe de l’arbre exemple ?",
+     "Que signifie BFS ?"
+    ],
+    "steps": [
+     "Choisis le type de parcours.",
+     "Utilise une file (largeur) ou une pile (profondeur).",
+     "Marque chaque sommet visité."
+    ],
+    "answers": [
+     "le parcours préfixe",
+     "le parcours suffixe",
+     "une pile",
+     "3, 5, 8",
+     "parcours en largeur (breadth-first search)"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Diviser pour régner : le tri fusion",
+    "theory": "La méthode diviser pour régner découpe un problème en sous-problèmes plus petits, les résout récursivement et combine les solutions. Le tri fusion coupe le tableau en deux, trie chaque moitié récursivement, puis fusionne les deux moitiés triées. Sa complexité est O(n log n), bien meilleure que O(n²) pour de grands tableaux.",
+    "sample": "Tri de [6, 2, 5, 1] : [6, 2] et [5, 1] ; puis [2, 6] et [1, 5] ; fusion : [1, 2, 5, 6].",
+    "worked": "La fusion compare les têtes des deux listes triées et prend la plus petite à chaque étape.",
+    "exercises": [
+     "Décris la méthode diviser pour régner.",
+     "Trie [4, 7, 3, 1] par tri fusion.",
+     "Fusionne [1, 4, 9] et [2, 3, 10].",
+     "Quelle est la complexité du tri fusion ?",
+     "Compare-la à celle du tri par insertion."
+    ],
+    "test": [
+     "Quelle complexité a le tri fusion ?",
+     "En combien de parties coupe-t-on le tableau ?",
+     "Que donne la fusion de [2, 6] et [1, 5] ?",
+     "Le tri fusion est-il récursif ?",
+     "Quelle opération combine les sous-solutions ?"
+    ],
+    "steps": [
+     "Divise le tableau en deux moitiés.",
+     "Trie chaque moitié récursivement.",
+     "Fusionne les deux moitiés triées."
+    ],
+    "answers": [
+     "O(n log n)",
+     "deux",
+     "[1, 2, 5, 6]",
+     "oui",
+     "la fusion"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Programmation dynamique et recherche textuelle",
+    "theory": "La programmation dynamique résout un problème en mémorisant les solutions des sous-problèmes pour ne pas les recalculer. Exemple : la suite de Fibonacci calculée avec un tableau ou un dictionnaire passe d’un coût exponentiel à un coût linéaire. Pour la recherche textuelle, l’algorithme de Boyer-Moore compare le motif de droite à gauche et saute plusieurs positions grâce à un prétraitement.",
+    "sample": "Fibonacci naïf : fib(30) fait plus d’un million d’appels ; avec mémoïsation, seulement 31 calculs.",
+    "worked": "Mémoriser évite de recalculer les mêmes valeurs fib(k) de nombreuses fois.",
+    "exercises": [
+     "Définis la programmation dynamique.",
+     "Qu’est-ce que la mémoïsation ?",
+     "Écris fib avec un dictionnaire de mémoïsation.",
+     "Comment Boyer-Moore compare-t-il le motif ?",
+     "Pourquoi Boyer-Moore est-il rapide ?"
+    ],
+    "test": [
+     "Combien de calculs pour fib(30) avec mémoïsation ?",
+     "Quel est le coût du Fibonacci naïf ?",
+     "Dans quel sens Boyer-Moore compare-t-il le motif ?",
+     "Que vaut fib(6) si fib(0) = 0 et fib(1) = 1 ?",
+     "Quelle technique mémorise les résultats d’appels ?"
+    ],
+    "steps": [
+     "Identifie les sous-problèmes répétés.",
+     "Mémorise chaque résultat calculé.",
+     "Réutilise les résultats au lieu de recalculer."
+    ],
+    "answers": [
+     "31",
+     "exponentiel",
+     "de droite à gauche",
+     "8",
+     "la mémoïsation"
+    ]
+   }
+  }
+ }
+}

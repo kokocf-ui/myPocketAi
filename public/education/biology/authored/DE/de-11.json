@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "11",
+ "version": "0d9a2f39f31386e9bcc87e762568c34f6e1c480c154827484e18c9b937853da9",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-biologie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Biologie (ab 2024/25), Einführungsphase: Zellbiologie, Biomembranen und Stofftransport, Enzymatik, Energiestoffwechsel (Zellatmung und Fotosynthese); Basiskonzepte Struktur und Funktion, Kompartimentierung, Stoff- und Energieumwandlung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Einführungsphase (Klasse 11)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Zellbiologie",
+   "keys": [
+    "eu-year-de-medium-11-l01",
+    "eu-year-de-medium-11-l02",
+    "eu-year-de-medium-11-l03",
+    "eu-year-de-medium-11-l04",
+    "eu-year-de-medium-11-l05"
+   ]
+  },
+  {
+   "title": "Biomembranen und Stofftransport",
+   "keys": [
+    "eu-year-de-medium-11-l06",
+    "eu-year-de-medium-11-l07",
+    "eu-year-de-medium-11-l08",
+    "eu-year-de-medium-11-l09",
+    "eu-year-de-medium-11-l10"
+   ]
+  },
+  {
+   "title": "Enzymatik",
+   "keys": [
+    "eu-year-de-medium-11-l11",
+    "eu-year-de-medium-11-l12",
+    "eu-year-de-medium-11-l13",
+    "eu-year-de-medium-11-l14",
+    "eu-year-de-medium-11-l15"
+   ]
+  },
+  {
+   "title": "Zellatmung",
+   "keys": [
+    "eu-year-de-medium-11-l16",
+    "eu-year-de-medium-11-l17",
+    "eu-year-de-medium-11-l18",
+    "eu-year-de-medium-11-l19",
+    "eu-year-de-medium-11-l20"
+   ]
+  },
+  {
+   "title": "Fotosynthese",
+   "keys": [
+    "eu-year-de-medium-11-l21",
+    "eu-year-de-medium-11-l22",
+    "eu-year-de-medium-11-l23",
+    "eu-year-de-medium-11-l24",
+    "eu-year-de-medium-11-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-11-l01": {
+   "de": {
+    "title": "Zelltheorie und Mikroskopie",
+    "theory": "Die Zelltheorie besagt: Alle Lebewesen bestehen aus Zellen, die Zelle ist die kleinste Einheit des Lebens, und Zellen entstehen nur aus Zellen. Das Lichtmikroskop löst bis etwa 0,2 µm auf, weil die Wellenlänge des Lichts die Auflösung begrenzt. Das Elektronenmikroskop nutzt Elektronenstrahlen und erreicht etwa 0,1 nm; damit wird die Ultrastruktur der Zellorganellen sichtbar.",
+    "sample": "Ein Ribosom hat einen Durchmesser von etwa 20 nm.",
+    "worked": "Das ist kleiner als 0,2 µm = 200 nm. Ribosomen sind im Lichtmikroskop nicht erkennbar, nur im Elektronenmikroskop.",
+    "exercises": [
+     "Formuliere die drei Aussagen der Zelltheorie.",
+     "Vergleiche Licht- und Elektronenmikroskop.",
+     "Welche Organellen sind im Lichtmikroskop sichtbar?",
+     "Rechne 0,2 µm in nm um.",
+     "Warum begrenzt die Wellenlänge die Auflösung?"
+    ],
+    "test": [
+     "Was besagt die Zelltheorie?",
+     "Wie groß ist die Auflösung des Lichtmikroskops?",
+     "Was nutzt das Elektronenmikroskop?",
+     "Warum sieht man Ribosomen nicht im Lichtmikroskop?",
+     "Woraus entstehen Zellen?"
+    ],
+    "steps": [
+     "Bestimme die Größe des Objekts.",
+     "Vergleiche mit der Auflösungsgrenze.",
+     "Wähle das geeignete Mikroskop.",
+     "Zum Schluss: Begründe die Wahl."
+    ],
+    "answers": [
+     "alle Lebewesen bestehen aus Zellen",
+     "etwa 0,2 µm",
+     "Elektronenstrahlen",
+     "sie sind kleiner als die Auflösungsgrenze",
+     "nur aus Zellen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l02": {
+   "de": {
+    "title": "Prokaryoten und Eukaryoten",
+    "theory": "Prokaryoten (Bakterien, Archaeen) haben keinen Zellkern; ihre ringförmige DNA liegt frei im Cytoplasma als Nucleoid, dazu kommen Plasmide. Sie besitzen 70S-Ribosomen, eine Zellwand und oft Geißeln. Eukaryoten (Tiere, Pflanzen, Pilze, Protisten) haben einen Zellkern und membranumhüllte Organellen. Ihre Zellen sind meist 10- bis 100-mal größer und durch Kompartimentierung in Reaktionsräume gegliedert.",
+    "sample": "Ein Bakterium ist 2 µm lang, eine Leberzelle 20 µm.",
+    "worked": "Die Leberzelle ist zehnmal länger und etwa tausendmal größer im Volumen. Ihre Kompartimente ermöglichen gleichzeitige, getrennte Reaktionen.",
+    "exercises": [
+     "Vergleiche Prokaryoten und Eukaryoten in einer Tabelle.",
+     "Was sind Plasmide?",
+     "Was bedeutet Kompartimentierung?",
+     "Berechne das Volumenverhältnis zweier Würfel mit 2 µm und 20 µm Kantenlänge.",
+     "Warum wirken manche Antibiotika nur auf Bakterien?"
+    ],
+    "test": [
+     "Haben Prokaryoten einen Zellkern?",
+     "Wo liegt die DNA der Prokaryoten?",
+     "Welche Ribosomen haben Prokaryoten?",
+     "Wie viel größer ist das Volumen der Leberzelle?",
+     "Was ermöglicht Kompartimentierung?"
+    ],
+    "steps": [
+     "Zuerst: Prüfe auf Zellkern.",
+     "Prüfe auf membranumhüllte Organellen.",
+     "Vergleiche Größe und Ribosomen.",
+     "Zum Schluss: Ordne zu."
+    ],
+    "answers": [
+     "nein",
+     "frei im Cytoplasma als Nucleoid",
+     "70S-Ribosomen",
+     "etwa tausendmal",
+     "getrennte Reaktionsräume"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l03": {
+   "de": {
+    "title": "Zellorganellen der Eukaryoten",
+    "theory": "Der Zellkern enthält die DNA und steuert die Zelle. Am rauen endoplasmatischen Retikulum bilden Ribosomen Proteine, das glatte ER synthetisiert Lipide. Der Golgi-Apparat verpackt und verschickt Stoffe in Vesikeln. Mitochondrien sind Orte der Zellatmung, Chloroplasten der Fotosynthese. Lysosomen bauen Stoffe ab. Das Cytoskelett gibt Form und ermöglicht Transport. Pflanzenzellen haben Zellwand und Vakuole.",
+    "sample": "Zellen der Bauchspeicheldrüse bilden große Mengen Verdauungsenzyme.",
+    "worked": "Sie enthalten besonders viel raues ER und einen großen Golgi-Apparat. Die Ausstattung passt zur Funktion der Proteinsekretion.",
+    "exercises": [
+     "Ordne zehn Organellen ihre Funktion zu.",
+     "Verfolge den Weg eines Verdauungsenzyms durch die Zelle.",
+     "Warum haben Muskelzellen viele Mitochondrien?",
+     "Vergleiche Tier- und Pflanzenzelle elektronenmikroskopisch.",
+     "Was ist das Cytoskelett?"
+    ],
+    "test": [
+     "Wo werden Proteine gebildet?",
+     "Was macht der Golgi-Apparat?",
+     "Wo findet die Zellatmung statt?",
+     "Warum haben Drüsenzellen viel raues ER?",
+     "Was bauen Lysosomen ab?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Organell.",
+     "Beschreibe seinen Bau.",
+     "Nenne seine Funktion.",
+     "Verbinde mit dem Zelltyp."
+    ],
+    "answers": [
+     "an den Ribosomen",
+     "er verpackt und verschickt Stoffe",
+     "in den Mitochondrien",
+     "sie bilden viele Proteine",
+     "Zellbestandteile und aufgenommene Stoffe"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l04": {
+   "de": {
+    "title": "Endosymbiontentheorie",
+    "theory": "Die Endosymbiontentheorie erklärt die Herkunft von Mitochondrien und Chloroplasten: Eine urtümliche Zelle nahm aerobe Bakterien bzw. Cyanobakterien auf, die nicht verdaut wurden, sondern als Symbionten weiterlebten. Belege: Beide Organellen haben eine Doppelmembran, eigene ringförmige DNA, 70S-Ribosomen und vermehren sich durch Teilung. Ihre innere Membran ähnelt Bakterienmembranen.",
+    "sample": "Mitochondrien werden in einer Zelle mit einem Hemmstoff für 70S-Ribosomen behandelt.",
+    "worked": "Die Proteinsynthese in den Mitochondrien wird gehemmt, die im Cytoplasma (80S) nicht. Das stützt die bakterielle Herkunft.",
+    "exercises": [
+     "Formuliere die Endosymbiontentheorie.",
+     "Nenne vier Belege.",
+     "Warum haben Chloroplasten eine Doppelmembran?",
+     "Warum entstehen Mitochondrien nicht neu, sondern nur durch Teilung?",
+     "Erkläre die Wirkung mancher Antibiotika auf Mitochondrien."
+    ],
+    "test": [
+     "Was erklärt die Endosymbiontentheorie?",
+     "Welche Organismen wurden zu Chloroplasten?",
+     "Welche Ribosomen haben Mitochondrien?",
+     "Was zeigt der Hemmstoffversuch?",
+     "Wie vermehren sich Mitochondrien?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Organell.",
+     "Nenne seine Merkmale.",
+     "Vergleiche mit Bakterien.",
+     "Zum Schluss: Bewerte als Beleg."
+    ],
+    "answers": [
+     "die Herkunft von Mitochondrien und Chloroplasten",
+     "Cyanobakterien",
+     "70S-Ribosomen",
+     "die mitochondriale Proteinsynthese ist bakterienähnlich",
+     "durch Teilung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l05": {
+   "de": {
+    "title": "Zellzyklus und Mitose",
+    "theory": "Der Zellzyklus besteht aus Interphase und Mitose. In der Interphase wächst die Zelle (G1), verdoppelt ihre DNA (S-Phase) und bereitet die Teilung vor (G2). In der Mitose werden die Chromatiden in Prophase, Metaphase, Anaphase und Telophase auf zwei Tochterkerne verteilt; die Cytokinese teilt das Plasma. Kontrollpunkte verhindern Teilungen bei Schäden; versagen sie, kann Krebs entstehen.",
+    "sample": "In einem Wurzelspitzenpräparat befinden sich 90 % der Zellen in der Interphase.",
+    "worked": "Dauert der Zellzyklus 20 Stunden, entfallen etwa 18 Stunden auf die Interphase und 2 Stunden auf die Mitose.",
+    "exercises": [
+     "Zeichne den Zellzyklus mit allen Phasen.",
+     "Beschreibe die vier Mitosephasen.",
+     "Bestimme Mitosestadien in einem Wurzelspitzenpräparat.",
+     "Was geschieht in der S-Phase?",
+     "Erkläre den Zusammenhang zwischen Zellzyklus und Krebs."
+    ],
+    "test": [
+     "Was passiert in der S-Phase?",
+     "Wann ordnen sich die Chromosomen in der Äquatorebene an?",
+     "Was trennt sich in der Anaphase?",
+     "Wie lange dauert die Mitose im Beispiel?",
+     "Was verhindern Kontrollpunkte?"
+    ],
+    "steps": [
+     "Zähle die Zellen je Phase.",
+     "Berechne den Anteil.",
+     "Multipliziere mit der Zykluslänge.",
+     "Zum Schluss: Deute das Ergebnis."
+    ],
+    "answers": [
+     "die DNA wird verdoppelt",
+     "in der Metaphase",
+     "die Schwesterchromatiden",
+     "etwa 2 Stunden",
+     "Teilungen geschädigter Zellen"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l06": {
+   "de": {
+    "title": "Bausteine der Zelle: Biomoleküle",
+    "theory": "Zellen bestehen vor allem aus Wasser und vier Gruppen von Biomolekülen. Kohlenhydrate (Glucose, Stärke, Cellulose) dienen als Energiequelle und Baustoff. Lipide (Fette, Phospholipide) bilden Membranen und Energiespeicher. Proteine aus 20 Aminosäuren übernehmen als Enzyme, Transporter und Strukturproteine viele Aufgaben; ihre Funktion hängt von ihrer räumlichen Struktur ab. Nucleinsäuren speichern die Erbinformation.",
+    "sample": "Ein Ei wird gekocht und das Eiklar wird fest und weiß.",
+    "worked": "Die Hitze zerstört die räumliche Struktur der Proteine (Denaturierung). Die Proteine verlieren ihre Form und verklumpen.",
+    "exercises": [
+     "Ordne den vier Biomolekülgruppen Beispiele und Funktionen zu.",
+     "Beschreibe die Strukturebenen eines Proteins.",
+     "Was ist Denaturierung?",
+     "Warum ist Cellulose für Menschen unverdaulich?",
+     "Zeichne ein Phospholipid schematisch."
+    ],
+    "test": [
+     "Aus wie vielen Aminosäuren bestehen Proteine?",
+     "Wovon hängt die Funktion eines Proteins ab?",
+     "Was passiert beim Kochen des Eiklars?",
+     "Wozu dienen Phospholipide?",
+     "Was speichern Nucleinsäuren?"
+    ],
+    "steps": [
+     "Nenne die Stoffgruppe.",
+     "Nenne die Bausteine.",
+     "Danach: Nenne die Funktion.",
+     "Verbinde Struktur und Funktion."
+    ],
+    "answers": [
+     "aus 20",
+     "von der räumlichen Struktur",
+     "die Proteine denaturieren",
+     "zum Aufbau von Membranen",
+     "die Erbinformation"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l07": {
+   "de": {
+    "title": "Das Flüssig-Mosaik-Modell",
+    "theory": "Biomembranen bestehen aus einer Phospholipid-Doppelschicht: Die hydrophilen Köpfe zeigen nach außen zum Wasser, die hydrophoben Schwänze nach innen. Darin schwimmen Proteine wie in einer Flüssigkeit (Flüssig-Mosaik-Modell nach Singer und Nicolson). Integrale Proteine durchspannen die Membran, periphere liegen auf. Glykoproteine dienen der Zellerkennung, Cholesterin reguliert die Fluidität.",
+    "sample": "Membranproteine einer menschlichen und einer Mauszelle werden verschieden gefärbt; die Zellen verschmelzen.",
+    "worked": "Nach etwa 40 Minuten sind die Farben gleichmäßig verteilt. Das zeigt, dass Membranproteine beweglich sind – die Membran ist flüssig.",
+    "exercises": [
+     "Zeichne einen Membranausschnitt nach dem Flüssig-Mosaik-Modell.",
+     "Warum bilden Phospholipide im Wasser eine Doppelschicht?",
+     "Erkläre den Zellfusionsversuch.",
+     "Wozu dienen Glykoproteine?",
+     "Welche Rolle spielt Cholesterin?"
+    ],
+    "test": [
+     "Woraus besteht die Grundstruktur der Membran?",
+     "Wohin zeigen die hydrophoben Schwänze?",
+     "Was zeigt der Fusionsversuch?",
+     "Was sind integrale Proteine?",
+     "Wer entwickelte das Flüssig-Mosaik-Modell?"
+    ],
+    "steps": [
+     "Beschreibe die Lipidschicht.",
+     "Ergänze die Proteine.",
+     "Erkläre die Beweglichkeit.",
+     "Nenne Funktionen der Bestandteile."
+    ],
+    "answers": [
+     "aus einer Phospholipid-Doppelschicht",
+     "nach innen",
+     "Membranproteine sind beweglich",
+     "Proteine, die die Membran durchspannen",
+     "Singer und Nicolson"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l08": {
+   "de": {
+    "title": "Diffusion und Osmose",
+    "theory": "Diffusion ist die Bewegung von Teilchen vom Ort höherer zum Ort niedrigerer Konzentration durch ihre Eigenbewegung, bis die Konzentrationen ausgeglichen sind. Osmose ist die Diffusion von Wasser durch eine selektiv permeable Membran, die nur Wasser, aber nicht die gelösten Stoffe durchlässt. Wasser strömt zur Seite mit höherer Konzentration gelöster Teilchen (hypertonisch).",
+    "sample": "Rote Zwiebelzellen werden in eine konzentrierte Salzlösung gelegt.",
+    "worked": "Wasser strömt aus der Vakuole in die hypertonische Lösung; der Protoplast löst sich von der Zellwand (Plasmolyse). In Wasser kehrt sich der Vorgang um.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Diffusion und Osmose.",
+     "Beobachte Plasmolyse an roten Zwiebelzellen.",
+     "Warum platzen rote Blutzellen in destilliertem Wasser?",
+     "Was bedeuten hypotonisch, isotonisch und hypertonisch?",
+     "Warum welken Salatblätter im Dressing?"
+    ],
+    "test": [
+     "Was ist Diffusion?",
+     "Was ist Osmose?",
+     "Was passiert bei Plasmolyse?",
+     "Wohin strömt das Wasser in der Salzlösung?",
+     "Warum platzen Blutzellen in reinem Wasser?"
+    ],
+    "steps": [
+     "Vergleiche die Konzentrationen.",
+     "Bestimme die Richtung des Wasserstroms.",
+     "Beschreibe die Folge für die Zelle.",
+     "Deute die Beobachtung."
+    ],
+    "answers": [
+     "Teilchenbewegung entlang des Konzentrationsgefälles",
+     "Diffusion von Wasser durch eine selektiv permeable Membran",
+     "der Protoplast löst sich von der Zellwand",
+     "aus der Zelle in die Lösung",
+     "Wasser strömt ein"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l09": {
+   "de": {
+    "title": "Passiver und aktiver Transport",
+    "theory": "Kleine unpolare Moleküle wie O₂ und CO₂ diffundieren frei durch die Membran. Ionen und polare Moleküle brauchen Kanal- oder Carrierproteine (erleichterte Diffusion); dieser passive Transport folgt dem Konzentrationsgefälle ohne Energieaufwand. Aktiver Transport gegen das Gefälle braucht Energie aus ATP, etwa die Natrium-Kalium-Pumpe, die 3 Na⁺ hinaus- und 2 K⁺ hineinpumpt. Große Partikel gelangen durch Endo- und Exocytose.",
+    "sample": "In einer Nervenzelle ist die K⁺-Konzentration innen 30-mal höher als außen.",
+    "worked": "Dieses Gefälle kann nur durch aktiven Transport aufrechterhalten werden. Die Natrium-Kalium-Pumpe verbraucht dafür ATP.",
+    "exercises": [
+     "Vergleiche passiven und aktiven Transport.",
+     "Erkläre die Natrium-Kalium-Pumpe.",
+     "Wie gelangt Glucose in die Zelle?",
+     "Was ist Endocytose?",
+     "Warum diffundiert O₂ frei durch die Membran?"
+    ],
+    "test": [
+     "Was braucht aktiver Transport?",
+     "Wie viele Na⁺ pumpt die Pumpe hinaus?",
+     "Was ist erleichterte Diffusion?",
+     "Warum braucht die Nervenzelle aktiven Transport?",
+     "Wie gelangen große Partikel in die Zelle?"
+    ],
+    "steps": [
+     "Prüfe Größe und Polarität des Stoffes.",
+     "Prüfe die Richtung des Gefälles.",
+     "Wähle die Transportart.",
+     "Begründe den Energiebedarf."
+    ],
+    "answers": [
+     "Energie aus ATP",
+     "drei",
+     "passiver Transport durch Proteine",
+     "um das K⁺-Gefälle zu erhalten",
+     "durch Endocytose"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l10": {
+   "de": {
+    "title": "Wasserhaushalt der Pflanze",
+    "theory": "Pflanzen nehmen Wasser über die Wurzelhaare osmotisch auf. Im Xylem steigt es durch Wurzeldruck, Kapillarkräfte und vor allem den Transpirationssog nach oben: Verdunstet Wasser aus den Spaltöffnungen, wird über Kohäsion der Wassermoleküle Wasser nachgezogen. Die Schließzellen regulieren die Spaltöffnungen über ihren Turgor. Bei Trockenheit schließen sie sich, um Wasser zu sparen.",
+    "sample": "Eine Topfpflanze wird in eine Plastiktüte gehüllt und in die Sonne gestellt.",
+    "worked": "An der Tüte bilden sich Wassertropfen. Die Pflanze gibt über die Spaltöffnungen Wasserdampf ab – das ist die Transpiration.",
+    "exercises": [
+     "Erkläre den Transpirationssog.",
+     "Wie öffnen und schließen sich Schließzellen?",
+     "Plane einen Versuch zur Transpiration bei Wind und Windstille.",
+     "Warum hat Kaktus nur wenige Spaltöffnungen?",
+     "Wie gelangt Wasser in die Wurzel?"
+    ],
+    "test": [
+     "Wie nehmen Pflanzen Wasser auf?",
+     "In welchem Gewebe steigt Wasser?",
+     "Was ist der Transpirationssog?",
+     "Woher stammen die Tropfen in der Tüte?",
+     "Was tun Spaltöffnungen bei Trockenheit?"
+    ],
+    "steps": [
+     "Beginne an der Wurzel.",
+     "Verfolge das Wasser im Xylem.",
+     "Beschreibe die Verdunstung.",
+     "Erkläre die Regulation."
+    ],
+    "answers": [
+     "osmotisch über die Wurzelhaare",
+     "im Xylem",
+     "Nachziehen von Wasser durch Verdunstung",
+     "aus der Transpiration",
+     "sie schließen sich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l11": {
+   "de": {
+    "title": "Enzyme als Biokatalysatoren",
+    "theory": "Enzyme sind Proteine, die chemische Reaktionen in Zellen beschleunigen, ohne verbraucht zu werden. Sie senken die Aktivierungsenergie. Jedes Enzym hat ein aktives Zentrum, in das nur ein bestimmtes Substrat passt (Substratspezifität), und katalysiert nur eine bestimmte Reaktion (Wirkungsspezifität). Es bildet sich ein Enzym-Substrat-Komplex; nach der Reaktion werden die Produkte freigesetzt.",
+    "sample": "Wasserstoffperoxid zerfällt langsam. Gibt man ein Stück rohe Kartoffel hinzu, schäumt es stark.",
+    "worked": "Das Enzym Katalase in der Kartoffel beschleunigt den Zerfall in Wasser und Sauerstoff. Gekochte Kartoffel wirkt nicht, weil die Katalase denaturiert ist.",
+    "exercises": [
+     "Zeichne ein Energiediagramm mit und ohne Enzym.",
+     "Erkläre Substrat- und Wirkungsspezifität.",
+     "Führe den Katalaseversuch mit roher und gekochter Kartoffel durch.",
+     "Was ist der Enzym-Substrat-Komplex?",
+     "Warum werden Enzyme nicht verbraucht?"
+    ],
+    "test": [
+     "Was senken Enzyme?",
+     "Was ist das aktive Zentrum?",
+     "Was bedeutet Substratspezifität?",
+     "Warum wirkt gekochte Kartoffel nicht?",
+     "Welches Gas entsteht beim Katalaseversuch?"
+    ],
+    "steps": [
+     "Nenne Enzym und Substrat.",
+     "Beschreibe die Bindung.",
+     "Beschreibe die Reaktion.",
+     "Zum Schluss: Nenne die Produkte."
+    ],
+    "answers": [
+     "die Aktivierungsenergie",
+     "die Bindungsstelle für das Substrat",
+     "nur ein bestimmtes Substrat passt",
+     "die Katalase ist denaturiert",
+     "Sauerstoff"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l12": {
+   "de": {
+    "title": "Einfluss von Temperatur und pH-Wert",
+    "theory": "Die Enzymaktivität hängt von den Bedingungen ab. Mit steigender Temperatur nimmt sie zunächst zu (RGT-Regel: etwa Verdopplung pro 10 °C), bis zum Temperaturoptimum. Darüber denaturiert das Enzym und wird inaktiv. Jedes Enzym hat auch ein pH-Optimum: Pepsin im Magen arbeitet bei pH 2, Trypsin im Dünndarm bei pH 8. Abweichungen verändern Ladungen im aktiven Zentrum.",
+    "sample": "Die Aktivität eines Enzyms wird bei 20, 30, 40, 50 und 60 °C gemessen.",
+    "worked": "Sie steigt bis 40 °C und fällt danach stark ab. Das Optimum liegt bei etwa 40 °C, darüber denaturiert das Protein.",
+    "exercises": [
+     "Zeichne eine Temperatur-Aktivitäts-Kurve und erkläre ihren Verlauf.",
+     "Formuliere die RGT-Regel.",
+     "Warum arbeitet Pepsin im Dünndarm nicht?",
+     "Wie wirkt Fieber auf Enzyme?",
+     "Plane einen Versuch zum pH-Optimum der Amylase."
+    ],
+    "test": [
+     "Was besagt die RGT-Regel?",
+     "Was passiert oberhalb des Temperaturoptimums?",
+     "Bei welchem pH arbeitet Pepsin?",
+     "Wo liegt das Optimum im Beispiel?",
+     "Warum beeinflusst der pH-Wert die Aktivität?"
+    ],
+    "steps": [
+     "Variiere eine Bedingung.",
+     "Halte die anderen konstant.",
+     "Danach: Miss die Aktivität.",
+     "Werte die Kurve aus."
+    ],
+    "answers": [
+     "Verdopplung pro 10 °C",
+     "das Enzym denaturiert",
+     "bei pH 2",
+     "bei etwa 40 °C",
+     "Ladungen im aktiven Zentrum ändern sich"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l13": {
+   "de": {
+    "title": "Enzymkinetik",
+    "theory": "Die Reaktionsgeschwindigkeit eines Enzyms steigt mit der Substratkonzentration, bis alle Enzyme besetzt sind; dann erreicht sie ein Maximum (vmax, Sättigung). Die Michaelis-Konstante KM ist die Substratkonzentration bei halber Maximalgeschwindigkeit. Ein kleiner KM-Wert bedeutet hohe Affinität des Enzyms zum Substrat. Die Kurve hat die Form einer Sättigungskurve.",
+    "sample": "Ein Enzym erreicht vmax = 10 µmol/min; bei 2 mmol/L Substrat beträgt v = 5 µmol/min.",
+    "worked": "Bei halber Maximalgeschwindigkeit liegt die Substratkonzentration bei 2 mmol/L. Also ist KM = 2 mmol/L.",
+    "exercises": [
+     "Zeichne eine Sättigungskurve und markiere vmax und KM.",
+     "Erkläre, warum die Geschwindigkeit bei hoher Substratkonzentration nicht mehr steigt.",
+     "Vergleiche zwei Enzyme mit KM 0,1 und 5 mmol/L.",
+     "Bestimme KM aus einer Messreihe.",
+     "Wie verändert eine Verdopplung der Enzymmenge vmax?"
+    ],
+    "test": [
+     "Was ist vmax?",
+     "Was gibt KM an?",
+     "Was bedeutet ein kleiner KM?",
+     "Wie groß ist KM im Beispiel?",
+     "Warum gibt es eine Sättigung?"
+    ],
+    "steps": [
+     "Bestimme vmax aus dem Plateau.",
+     "Danach: Halbiere vmax.",
+     "Lies die zugehörige Substratkonzentration ab.",
+     "Gib KM mit Einheit an."
+    ],
+    "answers": [
+     "die maximale Reaktionsgeschwindigkeit",
+     "die Substratkonzentration bei halber Maximalgeschwindigkeit",
+     "hohe Affinität",
+     "2 mmol/L",
+     "alle Enzyme sind besetzt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l14": {
+   "de": {
+    "title": "Hemmung von Enzymen",
+    "theory": "Bei der kompetitiven Hemmung ähnelt der Hemmstoff dem Substrat und konkurriert um das aktive Zentrum; durch viel Substrat lässt sie sich aufheben, vmax bleibt gleich, KM steigt. Bei der nicht-kompetitiven (allosterischen) Hemmung bindet der Hemmstoff an einer anderen Stelle und verändert die Form des Enzyms; vmax sinkt. Schwermetallionen hemmen irreversibel. Viele Medikamente und Gifte sind Enzymhemmer.",
+    "sample": "Ethanol wird als Gegenmittel bei Methanolvergiftung gegeben.",
+    "worked": "Beide werden von demselben Enzym abgebaut. Ethanol verdrängt Methanol kompetitiv, sodass weniger giftiges Formaldehyd entsteht.",
+    "exercises": [
+     "Vergleiche kompetitive und allosterische Hemmung.",
+     "Zeichne die Sättigungskurven mit beiden Hemmungen.",
+     "Erkläre die Wirkung von Ethanol bei Methanolvergiftung.",
+     "Warum sind Schwermetalle giftig?",
+     "Wie wirkt Penicillin als Enzymhemmer?"
+    ],
+    "test": [
+     "Wo bindet ein kompetitiver Hemmstoff?",
+     "Lässt sich kompetitive Hemmung aufheben?",
+     "Was passiert mit vmax bei allosterischer Hemmung?",
+     "Warum hilft Ethanol bei Methanolvergiftung?",
+     "Wie wirken Schwermetallionen?"
+    ],
+    "steps": [
+     "Prüfe den Bindungsort.",
+     "Prüfe die Wirkung von Substratüberschuss.",
+     "Bestimme vmax und KM.",
+     "Ordne den Hemmtyp zu."
+    ],
+    "answers": [
+     "im aktiven Zentrum",
+     "ja, durch viel Substrat",
+     "es sinkt",
+     "es verdrängt Methanol vom Enzym",
+     "irreversibel hemmend"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l15": {
+   "de": {
+    "title": "Regulation von Stoffwechselwegen",
+    "theory": "Stoffwechselwege bestehen aus Ketten enzymatischer Reaktionen. Oft hemmt das Endprodukt ein Enzym am Anfang der Kette (Endprodukthemmung, negative Rückkopplung). So wird nur so viel produziert, wie gebraucht wird. Allosterische Enzyme haben Bindungsstellen für Aktivatoren und Hemmstoffe. Auch durch Änderung der Enzymmenge (Genregulation) passt die Zelle den Stoffwechsel an.",
+    "sample": "Bakterien bilden die Aminosäure Isoleucin aus Threonin in fünf Schritten.",
+    "worked": "Ist genug Isoleucin vorhanden, hemmt es das erste Enzym der Kette allosterisch. Die Produktion stoppt, bis der Vorrat sinkt.",
+    "exercises": [
+     "Erkläre die Endprodukthemmung an einem Beispiel.",
+     "Warum wird das erste Enzym der Kette gehemmt?",
+     "Zeichne einen Regelkreis mit negativer Rückkopplung.",
+     "Vergleiche Aktivität- und Mengenregulation.",
+     "Was ist ein Aktivator?"
+    ],
+    "test": [
+     "Was ist Endprodukthemmung?",
+     "Welches Enzym wird meist gehemmt?",
+     "Wozu dient die Regulation?",
+     "Was hemmt Isoleucin im Beispiel?",
+     "Wie kann die Zelle die Enzymmenge ändern?"
+    ],
+    "steps": [
+     "Nenne den Stoffwechselweg.",
+     "Nenne das Endprodukt.",
+     "Beschreibe die Rückkopplung.",
+     "Zum Schluss: Erkläre den Nutzen."
+    ],
+    "answers": [
+     "das Endprodukt hemmt ein frühes Enzym",
+     "das erste Enzym",
+     "Verschwendung zu vermeiden",
+     "das erste Enzym der Kette",
+     "über Genregulation"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l16": {
+   "de": {
+    "title": "ATP als Energieträger",
+    "theory": "ATP (Adenosintriphosphat) ist die universelle Energiewährung der Zelle. Bei der Abspaltung einer Phosphatgruppe zu ADP wird Energie frei, die Muskelkontraktion, aktiven Transport und Synthesen antreibt. ATP wird ständig aus ADP und Phosphat neu gebildet, vor allem in der Zellatmung. Ein Mensch setzt täglich etwa seine eigene Körpermasse an ATP um, obwohl nur etwa 50 g im Körper vorhanden sind.",
+    "sample": "Ein Muskel enthält nur ATP für wenige Sekunden Arbeit.",
+    "worked": "Bei längerer Belastung muss ATP laufend nachgebildet werden – zuerst aus Kreatinphosphat, dann über Glykolyse und Zellatmung.",
+    "exercises": [
+     "Zeichne den ATP-ADP-Zyklus.",
+     "Nenne drei Prozesse, die ATP verbrauchen.",
+     "Wie viel ATP setzt ein 60-kg-Mensch täglich um?",
+     "Warum speichert die Zelle kaum ATP?",
+     "Wie wird ATP regeneriert?"
+    ],
+    "test": [
+     "Was ist ATP?",
+     "Was entsteht bei der Spaltung von ATP?",
+     "Wie lange reicht das ATP im Muskel?",
+     "Wie viel ATP ist im Körper vorhanden?",
+     "Wo wird ATP hauptsächlich gebildet?"
+    ],
+    "steps": [
+     "Nenne den Energiebedarf.",
+     "Beschreibe die ATP-Spaltung.",
+     "Beschreibe die Regeneration.",
+     "Verknüpfe mit dem Stoffwechsel."
+    ],
+    "answers": [
+     "die Energiewährung der Zelle",
+     "ADP und Phosphat",
+     "wenige Sekunden",
+     "etwa 50 g",
+     "in der Zellatmung"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l17": {
+   "de": {
+    "title": "Glykolyse und oxidative Decarboxylierung",
+    "theory": "Die Zellatmung beginnt im Cytoplasma mit der Glykolyse: Glucose (C6) wird in zwei Pyruvat (C3) gespalten; dabei entstehen netto 2 ATP und 2 NADH. Pyruvat gelangt in die Mitochondrien und wird in der oxidativen Decarboxylierung zu Acetyl-CoA (C2) umgesetzt; dabei werden CO₂ und NADH frei. NADH ist ein Elektronen- und Wasserstoffüberträger.",
+    "sample": "Aus einem Molekül Glucose entstehen in der Glykolyse zwei Pyruvat.",
+    "worked": "Die Bilanz: 2 ATP und 2 NADH. Danach entstehen aus 2 Pyruvat 2 Acetyl-CoA, 2 CO₂ und weitere 2 NADH.",
+    "exercises": [
+     "Stelle die Bilanz der Glykolyse auf.",
+     "Warum kann die Glykolyse auch in Bakterien ohne Mitochondrien ablaufen?",
+     "Beschreibe die oxidative Decarboxylierung.",
+     "Welche Rolle spielt NAD⁺?",
+     "Wie viele C-Atome hat Acetyl-CoA im Acetylrest?"
+    ],
+    "test": [
+     "Wo findet die Glykolyse statt?",
+     "Was entsteht aus Glucose in der Glykolyse?",
+     "Wie viel ATP liefert die Glykolyse netto?",
+     "Was entsteht aus Pyruvat in den Mitochondrien?",
+     "Was ist NADH?"
+    ],
+    "steps": [
+     "Beginne mit Glucose.",
+     "Bilanziere die Glykolyse.",
+     "Bilanziere die Decarboxylierung.",
+     "Fasse die Produkte zusammen."
+    ],
+    "answers": [
+     "im Cytoplasma",
+     "zwei Pyruvat",
+     "2 ATP",
+     "Acetyl-CoA",
+     "ein Wasserstoffüberträger"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l18": {
+   "de": {
+    "title": "Citratzyklus und Atmungskette",
+    "theory": "Im Citratzyklus in der Mitochondrienmatrix wird der Acetylrest vollständig zu CO₂ abgebaut; pro Glucose entstehen 6 NADH, 2 FADH₂ und 2 ATP. In der Atmungskette an der inneren Mitochondrienmembran geben NADH und FADH₂ Elektronen ab, die über Proteinkomplexe auf Sauerstoff übertragen werden; es entsteht Wasser. Dabei werden Protonen in den Intermembranraum gepumpt; die ATP-Synthase nutzt den Rückstrom zur ATP-Bildung.",
+    "sample": "Cyanid blockiert den letzten Komplex der Atmungskette.",
+    "worked": "Elektronen können nicht mehr auf Sauerstoff übertragen werden, der Protonengradient bricht zusammen, die ATP-Bildung stoppt. Das ist tödlich.",
+    "exercises": [
+     "Zeichne die Atmungskette mit Protonengradient und ATP-Synthase.",
+     "Bilanziere den Citratzyklus pro Glucose.",
+     "Warum braucht die Atmungskette Sauerstoff?",
+     "Wie viel ATP liefert die vollständige Zellatmung etwa?",
+     "Erkläre die Wirkung von Cyanid."
+    ],
+    "test": [
+     "Wo findet der Citratzyklus statt?",
+     "Was ist der letzte Elektronenempfänger?",
+     "Was treibt die ATP-Synthase an?",
+     "Warum ist Cyanid tödlich?",
+     "Wo liegt die Atmungskette?"
+    ],
+    "steps": [
+     "Beschreibe die Elektronenabgabe.",
+     "Beschreibe den Protonentransport.",
+     "Beschreibe die ATP-Synthese.",
+     "Nenne das Endprodukt Wasser."
+    ],
+    "answers": [
+     "in der Mitochondrienmatrix",
+     "Sauerstoff",
+     "der Protonenrückstrom",
+     "die Atmungskette wird blockiert",
+     "an der inneren Mitochondrienmembran"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l19": {
+   "de": {
+    "title": "Gärung",
+    "theory": "Ohne Sauerstoff kann die Atmungskette nicht arbeiten. Dann regenerieren Zellen NAD⁺ durch Gärung, damit die Glykolyse weiterläuft. Bei der Milchsäuregärung (Muskel, Milchsäurebakterien) wird Pyruvat zu Lactat reduziert; bei der alkoholischen Gärung (Hefe) entstehen Ethanol und CO₂. Die Gärung liefert nur 2 ATP pro Glucose, die Zellatmung etwa 30.",
+    "sample": "Hefe wird mit Zuckerlösung in einen verschlossenen Kolben mit Gärröhrchen gegeben.",
+    "worked": "Gasbläschen steigen auf, Kalkwasser wird trüb, und es riecht nach Alkohol. Die Hefe betreibt alkoholische Gärung.",
+    "exercises": [
+     "Vergleiche Milchsäure- und alkoholische Gärung.",
+     "Warum ist Gärung weniger ergiebig als Zellatmung?",
+     "Führe einen Gärversuch mit Hefe durch.",
+     "Wo nutzt der Mensch Gärung in Lebensmitteln?",
+     "Was passiert im Muskel bei Sauerstoffmangel?"
+    ],
+    "test": [
+     "Wozu dient die Gärung?",
+     "Was entsteht bei der Milchsäuregärung?",
+     "Welche Produkte hat die alkoholische Gärung?",
+     "Was zeigt das trübe Kalkwasser im Versuch?",
+     "Wie viel ATP liefert Gärung pro Glucose?"
+    ],
+    "steps": [
+     "Prüfe, ob Sauerstoff vorhanden ist.",
+     "Nenne den Organismus.",
+     "Bestimme den Gärungstyp.",
+     "Zum Schluss: Nenne die Produkte."
+    ],
+    "answers": [
+     "NAD⁺ zu regenerieren",
+     "Lactat",
+     "Ethanol und CO₂",
+     "es entsteht CO₂",
+     "2 ATP"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l20": {
+   "de": {
+    "title": "Energiestoffwechsel im Sport",
+    "theory": "Bei körperlicher Arbeit steigt der ATP-Bedarf stark. Für kurze Sprints liefert Kreatinphosphat einige Sekunden ATP, danach die anaerobe Glykolyse mit Milchsäuregärung, die schnell, aber ineffizient ist. Bei Ausdauerleistungen arbeitet die aerobe Zellatmung mit Glucose und Fettsäuren. Ausdauertraining vergrößert die Zahl der Mitochondrien und Kapillaren im Muskel; die Laktatschwelle steigt.",
+    "sample": "Ein 100-m-Sprinter und ein Marathonläufer werden verglichen.",
+    "worked": "Der Sprinter nutzt vor allem Kreatinphosphat und anaerobe Glykolyse. Der Marathonläufer gewinnt ATP überwiegend aerob aus Glucose und Fett.",
+    "exercises": [
+     "Ordne Sportarten den Energiebereitstellungswegen zu.",
+     "Was passiert an der Laktatschwelle?",
+     "Wie verändert Ausdauertraining die Muskelzellen?",
+     "Warum ist der Sprinter nach 400 m erschöpft?",
+     "Werte eine Laktatkurve aus."
+    ],
+    "test": [
+     "Was liefert in den ersten Sekunden ATP?",
+     "Welcher Weg ist schnell, aber ineffizient?",
+     "Woraus gewinnt der Marathonläufer ATP?",
+     "Was vergrößert Ausdauertraining?",
+     "Was ist die Laktatschwelle?"
+    ],
+    "steps": [
+     "Nenne die Belastungsdauer.",
+     "Bestimme den Energieweg.",
+     "Beschreibe die Produkte.",
+     "Bewerte die Trainingswirkung."
+    ],
+    "answers": [
+     "Kreatinphosphat",
+     "die anaerobe Glykolyse",
+     "aerob aus Glucose und Fett",
+     "die Zahl der Mitochondrien",
+     "die Belastung, ab der Laktat stark ansteigt"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l21": {
+   "de": {
+    "title": "Chloroplasten und Pigmente",
+    "theory": "Chloroplasten haben eine Doppelmembran und innen Thylakoide, die zu Grana gestapelt sind; der Raum dazwischen heißt Stroma. In den Thylakoidmembranen liegen die Pigmente Chlorophyll a und b sowie Carotinoide. Chlorophyll absorbiert vor allem blaues und rotes Licht und reflektiert Grün. Das Absorptionsspektrum zeigt die Lichtaufnahme der Pigmente, das Wirkungsspektrum die Fotosyntheserate.",
+    "sample": "Ein Blattextrakt wird mit Dünnschichtchromatografie getrennt.",
+    "worked": "Es erscheinen gelbe, orange und zwei grüne Banden: Carotinoide, Xanthophylle sowie Chlorophyll a und b. Die Pigmente wandern unterschiedlich weit.",
+    "exercises": [
+     "Zeichne einen Chloroplasten und beschrifte ihn.",
+     "Führe eine Chromatografie von Blattfarbstoffen durch.",
+     "Vergleiche Absorptions- und Wirkungsspektrum.",
+     "Warum sind Blätter grün?",
+     "Warum färben sich Blätter im Herbst gelb?"
+    ],
+    "test": [
+     "Wo liegen die Pigmente?",
+     "Welches Licht absorbiert Chlorophyll?",
+     "Was ist das Stroma?",
+     "Welche Pigmente zeigt die Chromatografie?",
+     "Was zeigt das Wirkungsspektrum?"
+    ],
+    "steps": [
+     "Extrahiere die Pigmente.",
+     "Trage sie auf die Platte auf.",
+     "Entwickle das Chromatogramm.",
+     "Bestimme die Pigmente."
+    ],
+    "answers": [
+     "in den Thylakoidmembranen",
+     "blaues und rotes",
+     "der Raum zwischen den Thylakoiden",
+     "Carotinoide und Chlorophyll a und b",
+     "die Fotosyntheserate je Wellenlänge"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l22": {
+   "de": {
+    "title": "Lichtabhängige Reaktionen",
+    "theory": "In den Thylakoidmembranen wird Lichtenergie in chemische Energie umgewandelt. Fotosystem II spaltet Wasser (Fotolyse); dabei wird Sauerstoff frei. Elektronen wandern über eine Transportkette zu Fotosystem I und auf NADP⁺, es entsteht NADPH. Dabei werden Protonen in den Thylakoidinnenraum gepumpt; ATP-Synthase bildet aus dem Gradienten ATP. Produkte sind ATP, NADPH und O₂.",
+    "sample": "Algen werden mit Wasser gezüchtet, dessen Sauerstoff markiert ist (H₂¹⁸O).",
+    "worked": "Der abgegebene Sauerstoff ist markiert. Der Sauerstoff der Fotosynthese stammt also aus dem Wasser, nicht aus dem CO₂.",
+    "exercises": [
+     "Beschreibe die Elektronentransportkette der Fotosynthese.",
+     "Woher stammt der Sauerstoff der Fotosynthese?",
+     "Vergleiche die ATP-Bildung in Chloroplast und Mitochondrium.",
+     "Was ist Fotolyse?",
+     "Welche Produkte liefern die Lichtreaktionen?"
+    ],
+    "test": [
+     "Wo laufen die Lichtreaktionen ab?",
+     "Was passiert bei der Fotolyse?",
+     "Woher stammt der Sauerstoff laut Markierungsversuch?",
+     "Welche Produkte entstehen?",
+     "Was nimmt am Ende die Elektronen auf?"
+    ],
+    "steps": [
+     "Beginne mit der Lichtabsorption.",
+     "Beschreibe die Wasserspaltung.",
+     "Verfolge die Elektronen.",
+     "Zum Schluss: Nenne die Produkte."
+    ],
+    "answers": [
+     "in den Thylakoidmembranen",
+     "Wasser wird gespalten",
+     "aus dem Wasser",
+     "ATP, NADPH und Sauerstoff",
+     "NADP⁺"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l23": {
+   "de": {
+    "title": "Calvin-Zyklus",
+    "theory": "Im Stroma wird CO₂ im Calvin-Zyklus fixiert. Das Enzym Rubisco verbindet CO₂ mit Ribulose-1,5-bisphosphat (C5); es entstehen zwei C3-Moleküle. Mit ATP und NADPH aus der Lichtreaktion werden diese zu Glycerinaldehyd-3-phosphat reduziert. Ein Teil wird zu Glucose aufgebaut, der Rest regeneriert den CO₂-Akzeptor. Für ein Glucosemolekül braucht der Zyklus 6 CO₂, 18 ATP und 12 NADPH.",
+    "sample": "Belichtete Algen erhalten radioaktiv markiertes ¹⁴CO₂.",
+    "worked": "Nach wenigen Sekunden ist die Markierung zuerst in einer C3-Verbindung zu finden. So entdeckte Melvin Calvin den Weg der CO₂-Fixierung.",
+    "exercises": [
+     "Beschreibe die drei Phasen des Calvin-Zyklus.",
+     "Welche Rolle spielt Rubisco?",
+     "Bilanziere den Bedarf für ein Glucosemolekül.",
+     "Warum stoppt der Calvin-Zyklus im Dunkeln bald?",
+     "Erkläre Calvins Markierungsversuch."
+    ],
+    "test": [
+     "Wo läuft der Calvin-Zyklus ab?",
+     "Welches Enzym fixiert CO₂?",
+     "Was liefert die Lichtreaktion für den Calvin-Zyklus?",
+     "Wie viele CO₂ braucht man für eine Glucose?",
+     "Was zeigte Calvins Versuch?"
+    ],
+    "steps": [
+     "Beschreibe die Fixierung.",
+     "Beschreibe die Reduktion.",
+     "Beschreibe die Regeneration.",
+     "Zum Schluss: Bilanziere."
+    ],
+    "answers": [
+     "im Stroma",
+     "Rubisco",
+     "ATP und NADPH",
+     "sechs",
+     "CO₂ wird zuerst in eine C3-Verbindung eingebaut"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l24": {
+   "de": {
+    "title": "Abhängigkeit der Fotosynthese von Außenfaktoren",
+    "theory": "Die Fotosyntheserate hängt von Lichtstärke, CO₂-Konzentration und Temperatur ab. Mit steigender Lichtstärke nimmt sie zu, bis ein anderer Faktor begrenzt (Minimumfaktor). Am Lichtkompensationspunkt gleichen sich Fotosynthese und Zellatmung aus. Die Temperaturkurve zeigt ein Optimum, weil Enzyme beteiligt sind. Gewächshäuser erhöhen CO₂ und Temperatur, um Erträge zu steigern.",
+    "sample": "Bei starker Beleuchtung steigt die Fotosyntheserate nicht weiter. Man erhöht die CO₂-Konzentration.",
+    "worked": "Die Rate steigt erneut. CO₂ war der begrenzende Faktor, nicht das Licht.",
+    "exercises": [
+     "Zeichne die Lichtsättigungskurve mit Kompensationspunkt.",
+     "Erkläre das Prinzip des Minimumfaktors.",
+     "Vergleiche Sonnen- und Schattenblätter.",
+     "Warum düngt man Gewächshäuser mit CO₂?",
+     "Erkläre die Temperaturabhängigkeit."
+    ],
+    "test": [
+     "Was ist der Lichtkompensationspunkt?",
+     "Was ist ein Minimumfaktor?",
+     "Welcher Faktor war im Beispiel begrenzend?",
+     "Warum gibt es ein Temperaturoptimum?",
+     "Wie steigert man Erträge im Gewächshaus?"
+    ],
+    "steps": [
+     "Variiere einen Faktor.",
+     "Danach: Miss die Rate.",
+     "Danach: Suche das Plateau.",
+     "Bestimme den begrenzenden Faktor."
+    ],
+    "answers": [
+     "Fotosynthese gleich Zellatmung",
+     "der Faktor, der die Rate begrenzt",
+     "CO₂",
+     "beteiligte Enzyme",
+     "mit mehr CO₂ und Wärme"
+    ]
+   }
+  },
+  "eu-year-de-medium-11-l25": {
+   "de": {
+    "title": "Fotosynthese und Zellatmung im Zusammenhang",
+    "theory": "Fotosynthese und Zellatmung sind gegenläufig verknüpft. Die Fotosynthese baut aus CO₂ und Wasser mit Lichtenergie Glucose auf und setzt O₂ frei (Assimilation); die Zellatmung baut Glucose mit O₂ ab und setzt Energie als ATP frei (Dissimilation). Beide nutzen Elektronentransportketten und ATP-Synthase. Gemeinsam bilden sie den Kreislauf von Kohlenstoff und Sauerstoff in der Biosphäre.",
+    "sample": "Eine Pflanze steht 12 Stunden im Licht und 12 Stunden im Dunkeln.",
+    "worked": "Tagsüber überwiegt die Fotosynthese, sie nimmt CO₂ auf. Nachts atmet sie nur und gibt CO₂ ab. Netto wächst sie, wenn die Tagesbilanz positiv ist.",
+    "exercises": [
+     "Vergleiche Fotosynthese und Zellatmung in einer Tabelle.",
+     "Stelle die Bruttogleichungen beider Prozesse gegenüber.",
+     "Was haben Chloroplasten und Mitochondrien gemeinsam?",
+     "Warum wächst eine Pflanze nur bei positiver Tagesbilanz?",
+     "Erkläre den Sauerstoffkreislauf der Erde."
+    ],
+    "test": [
+     "Was ist Assimilation?",
+     "Was ist Dissimilation?",
+     "Was gibt die Pflanze nachts ab?",
+     "Wann wächst die Pflanze netto?",
+     "Was haben beide Prozesse gemeinsam?"
+    ],
+    "steps": [
+     "Nenne Ausgangsstoffe und Produkte.",
+     "Danach: Nenne den Ort.",
+     "Vergleiche die Energieumwandlung.",
+     "Verknüpfe beide Prozesse."
+    ],
+    "answers": [
+     "der Aufbau körpereigener Stoffe",
+     "der Abbau zur Energiegewinnung",
+     "CO₂",
+     "wenn die Fotosynthese die Atmung übertrifft",
+     "Elektronentransportketten und ATP-Synthase"
+    ]
+   }
+  }
+ }
+}

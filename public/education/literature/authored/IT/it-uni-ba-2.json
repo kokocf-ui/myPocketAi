@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "73ebacc8f828600bf496ae8340115af9e3f4099d346944e1389032c90df17b7c",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33531",
+ "sourceTitle": "Sapienza Università di Roma, corso di laurea in Lettere moderne (classe L-10), secondo anno: Letteratura italiana II (dal Rinascimento all’Ottocento), Filologia della letteratura italiana, Introduzione alla critica letteraria, Lingua e letteratura latina",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lettere moderne · Laurea triennale, anno 2",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Letteratura italiana II: dal Rinascimento all’Illuminismo",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l01",
+    "eu-year-it-advanced-uni-ba-2-l02",
+    "eu-year-it-advanced-uni-ba-2-l03",
+    "eu-year-it-advanced-uni-ba-2-l04",
+    "eu-year-it-advanced-uni-ba-2-l05",
+    "eu-year-it-advanced-uni-ba-2-l06"
+   ]
+  },
+  {
+   "title": "Letteratura italiana II: l’Ottocento",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l07",
+    "eu-year-it-advanced-uni-ba-2-l08",
+    "eu-year-it-advanced-uni-ba-2-l09",
+    "eu-year-it-advanced-uni-ba-2-l10",
+    "eu-year-it-advanced-uni-ba-2-l11",
+    "eu-year-it-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "Filologia e critica letteraria",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l13",
+    "eu-year-it-advanced-uni-ba-2-l14",
+    "eu-year-it-advanced-uni-ba-2-l15",
+    "eu-year-it-advanced-uni-ba-2-l16",
+    "eu-year-it-advanced-uni-ba-2-l17",
+    "eu-year-it-advanced-uni-ba-2-l18"
+   ]
+  },
+  {
+   "title": "Lingua e letteratura latina",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-2-l19",
+    "eu-year-it-advanced-uni-ba-2-l20",
+    "eu-year-it-advanced-uni-ba-2-l21",
+    "eu-year-it-advanced-uni-ba-2-l22",
+    "eu-year-it-advanced-uni-ba-2-l23",
+    "eu-year-it-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-2-l01": {
+   "it": {
+    "title": "Machiavelli e Guicciardini",
+    "theory": "Machiavelli cerca leggi generali della politica fondate sull’imitazione degli antichi. Francesco Guicciardini, nei «Ricordi» e nella «Storia d’Italia» (1537-1540), critica questa fiducia: ogni situazione è diversa e richiede «discrezione», cioè la capacità di valutare il caso particolare. L’uomo saggio persegue il proprio «particulare».",
+    "sample": "Ricordo 6: «È grande errore parlare delle cose del mondo indistintamente e assolutamente e, per dire così, per regola».",
+    "worked": "Guicciardini rifiuta le regole universali di Machiavelli: la realtà è troppo varia, e solo l’esperienza e il giudizio concreto possono orientare l’azione.",
+    "exercises": [
+     "Che cos’è la «discrezione» per Guicciardini?",
+     "Che cos’è il «particulare»?",
+     "Confronta il metodo di Machiavelli e Guicciardini.",
+     "Che cosa narra la «Storia d’Italia»?",
+     "Spiega il Ricordo 6."
+    ],
+    "test": [
+     "In quali anni Guicciardini scrisse la «Storia d’Italia»?",
+     "Come si intitola la raccolta di massime di Guicciardini?",
+     "Che cosa critica il Ricordo 6?",
+     "Su che cosa fonda Machiavelli le sue leggi politiche?",
+     "Che cosa persegue l’uomo saggio secondo Guicciardini?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Confronta le posizioni teoriche.",
+     "Valuta la crisi del Rinascimento."
+    ],
+    "answers": [
+     "tra il 1537 e il 1540",
+     "Ricordi",
+     "parlare per regola",
+     "sull’imitazione degli antichi",
+     "il proprio particulare"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l02": {
+   "it": {
+    "title": "Ariosto: ironia, struttura e critica",
+    "theory": "Il Furioso è costruito con la tecnica dell’entrelacement: le storie si interrompono e si intrecciano. L’ironia ariostesca mette a distanza la materia cavalleresca senza distruggerla. Benedetto Croce («Ariosto, Shakespeare e Corneille», 1920) vede nel poema il dominio dell’«armonia»; la critica successiva ha sottolineato la dimensione relativistica e la riflessione sul desiderio («inchiesta»).",
+    "sample": "Canto I: tutti i cavalieri inseguono Angelica, che fugge; ognuno insegue un oggetto del desiderio che sfugge sempre.",
+    "worked": "La «quête» senza fine diventa simbolo della condizione umana: il desiderio non trova mai pace, e Ariosto lo osserva con ironia comprensiva.",
+    "exercises": [
+     "Che cos’è l’entrelacement?",
+     "Che cosa significa l’«armonia» per Croce?",
+     "Come funziona l’ironia ariostesca?",
+     "Che cosa simboleggia l’inseguimento di Angelica?",
+     "Che cos’è il relativismo nel Furioso?"
+    ],
+    "test": [
+     "Quale critico parlò di «armonia» nel Furioso?",
+     "Chi fugge nel canto I?",
+     "Come si chiama la tecnica dell’intreccio delle storie?",
+     "In quale anno uscì il volume di Croce «Ariosto, Shakespeare e Corneille»?",
+     "Che cosa inseguono i cavalieri?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Analizza la struttura.",
+     "Confronta le interpretazioni critiche."
+    ],
+    "answers": [
+     "Benedetto Croce",
+     "Angelica",
+     "entrelacement",
+     "1920",
+     "un oggetto del desiderio"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l03": {
+   "it": {
+    "title": "Tasso: poetica del poema eroico",
+    "theory": "Nei «Discorsi dell’arte poetica» e nei «Discorsi del poema eroico» (1594) Tasso teorizza un poema che unisca verità storica, verisimile e meraviglioso cristiano, varietà di episodi e unità d’azione, secondo la Poetica di Aristotele. La Liberata è attraversata da tensioni: ortodossia e sensualità, dovere e desiderio (Rinaldo e Armida).",
+    "sample": "Rinaldo, prigioniero d’amore nel giardino di Armida, si vede riflesso nello scudo di diamante e si vergogna: torna alla guerra santa.",
+    "worked": "Lo specchio fa riconoscere all’eroe la propria degradazione: il dovere religioso vince sul piacere, ma il fascino del giardino resta potente.",
+    "exercises": [
+     "Che cosa teorizza Tasso nei Discorsi?",
+     "Come si conciliano unità e varietà?",
+     "Chi sono Rinaldo e Armida?",
+     "Che significato ha lo scudo di diamante?",
+     "Quali tensioni attraversano la Liberata?"
+    ],
+    "test": [
+     "In quale anno uscirono i «Discorsi del poema eroico»?",
+     "Quale filosofo greco è il modello teorico di Tasso?",
+     "Dove è prigioniero Rinaldo?",
+     "In che cosa si specchia Rinaldo?",
+     "Dove torna Rinaldo dopo essersi visto?"
+    ],
+    "steps": [
+     "Prima: Leggi la teoria.",
+     "Applicala all’episodio.",
+     "Individua le tensioni del poema."
+    ],
+    "answers": [
+     "1594",
+     "Aristotele",
+     "nel giardino di Armida",
+     "nello scudo di diamante",
+     "alla guerra santa"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l04": {
+   "it": {
+    "title": "Galileo: la lettera a Cristina di Lorena",
+    "theory": "Nella lettera a Cristina di Lorena (1615) Galileo difende la libertà della ricerca: la Bibbia e la natura vengono entrambe da Dio, ma la Scrittura parla in modo adatto al popolo e ha uno scopo religioso, non scientifico. Le questioni naturali vanno risolte con le «sensate esperienze» e le «necessarie dimostrazioni».",
+    "sample": "Galileo cita un ecclesiastico «constituito in eminentissimo grado»: «l’intenzione dello Spirito Santo essere d’insegnarci come si vadia al cielo, e non come vadia il cielo».",
+    "worked": "La distinzione tra fede e scienza separa i campi: la Bibbia insegna la salvezza, la scienza studia il funzionamento della natura.",
+    "exercises": [
+     "Che cosa sostiene Galileo nella lettera?",
+     "Spiega la frase «come si vadia al cielo».",
+     "Perché la Bibbia usa un linguaggio popolare?",
+     "Che cosa sono le «sensate esperienze»?",
+     "Quali conseguenze ebbe questa posizione?"
+    ],
+    "test": [
+     "In quale anno fu scritta la lettera a Cristina di Lorena?",
+     "Che cosa insegna lo Spirito Santo secondo la citazione?",
+     "Da chi vengono la Bibbia e la natura per Galileo?",
+     "Che cosa non vuole insegnare la Scrittura?",
+     "Con quali strumenti si studia la natura?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Ricostruisci l’argomentazione.",
+     "Valuta il rapporto tra scienza e fede."
+    ],
+    "answers": [
+     "1615",
+     "come si va al cielo",
+     "da Dio",
+     "come va il cielo",
+     "sensate esperienze e necessarie dimostrazioni"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l05": {
+   "it": {
+    "title": "Giambattista Vico e la Scienza nuova",
+    "theory": "Nella «Scienza nuova» (1725, edizione definitiva 1744) Giambattista Vico sostiene che il mondo civile è fatto dagli uomini e quindi può essere conosciuto da loro. La storia delle nazioni attraversa tre età: degli dei, degli eroi, degli uomini; dopo la decadenza può ricominciare (corsi e ricorsi). La poesia è il linguaggio originario dell’umanità.",
+    "sample": "Per Vico i primi uomini erano «poeti» perché, privi di ragionamento astratto, pensavano per immagini e fantasie.",
+    "worked": "L’idea della poesia come forma primitiva di conoscenza anticipa il Romanticismo: la fantasia precede la ragione nella storia umana.",
+    "exercises": [
+     "Che cosa sostiene Vico sul mondo civile?",
+     "Quali sono le tre età della storia?",
+     "Che cosa sono i corsi e ricorsi?",
+     "Perché i primi uomini erano poeti?",
+     "Perché Vico anticipa il Romanticismo?"
+    ],
+    "test": [
+     "In quale anno uscì la prima «Scienza nuova»?",
+     "In quale anno uscì l’edizione definitiva?",
+     "Qual è la prima età della storia?",
+     "Qual è il linguaggio originario dell’umanità?",
+     "Chi ha fatto il mondo civile secondo Vico?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Ricostruisci la teoria.",
+     "Valuta la sua fortuna."
+    ],
+    "answers": [
+     "1725",
+     "1744",
+     "l’età degli dei",
+     "la poesia",
+     "gli uomini"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l06": {
+   "it": {
+    "title": "L’Illuminismo lombardo e la lingua",
+    "theory": "Gli illuministi del «Caffè» rifiutano il purismo e chiedono una lingua moderna, adatta a comunicare idee utili. Nel 1764 Alessandro Verri pubblica la «Rinunzia avanti notaio al Vocabolario della Crusca», dichiarando di voler usare anche parole straniere se servono a esprimere bene i concetti. Contano le cose, non le parole.",
+    "sample": "Verri: se una parola francese, inglese o tedesca è adatta a esprimere un’idea, «noi la useremo», piuttosto che cercare termini toscani antiquati.",
+    "worked": "Il testo è una provocazione contro l’autorità della Crusca: per gli illuministi la lingua è uno strumento al servizio della ragione e del progresso.",
+    "exercises": [
+     "Che cosa rifiutano gli illuministi del Caffè?",
+     "Che cos’è la «Rinunzia avanti notaio»?",
+     "Perché Verri accetta parole straniere?",
+     "Che cosa significa «contano le cose, non le parole»?",
+     "Confronta questa posizione con quella di Bembo."
+    ],
+    "test": [
+     "In quale anno uscì la «Rinunzia»?",
+     "Chi scrisse la «Rinunzia»?",
+     "A quale vocabolario rinuncia Verri?",
+     "In quale rivista uscì la «Rinunzia»?",
+     "Che funzione ha la lingua per gli illuministi?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Individua la tesi.",
+     "Collega la posizione al dibattito linguistico."
+    ],
+    "answers": [
+     "1764",
+     "Alessandro Verri",
+     "al Vocabolario della Crusca",
+     "Il Caffè",
+     "strumento al servizio della ragione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l07": {
+   "it": {
+    "title": "Foscolo: le Grazie e il mito della bellezza",
+    "theory": "Accanto all’Ortis e ai Sepolcri, Foscolo lavora per anni al carme incompiuto «Le Grazie», dedicato allo scultore Canova: le Grazie, divinità della bellezza, portano agli uomini l’armonia e incivilimento. La bellezza ha una funzione rasserenatrice e civilizzatrice di fronte alle passioni e alla violenza della storia.",
+    "sample": "Le Grazie vengono dal mare di Grecia in Italia, per placare gli animi feroci degli uomini primitivi.",
+    "worked": "Il mito esprime l’idea neoclassica: l’arte e la bellezza trasformano la barbarie in civiltà e consolano dal dolore.",
+    "exercises": [
+     "Che cosa sono «Le Grazie»?",
+     "A chi è dedicato il carme?",
+     "Che funzione ha la bellezza per Foscolo?",
+     "Perché il carme è incompiuto?",
+     "Confronta le Grazie e i Sepolcri."
+    ],
+    "test": [
+     "A quale scultore è dedicato il carme?",
+     "Da dove vengono le Grazie?",
+     "Il carme è compiuto o incompiuto?",
+     "Di che cosa sono divinità le Grazie?",
+     "Quale movimento esprime il mito delle Grazie?"
+    ],
+    "steps": [
+     "Prima: Leggi i frammenti.",
+     "Poi: Individua il mito.",
+     "Interpreta la poetica neoclassica."
+    ],
+    "answers": [
+     "Antonio Canova",
+     "dal mare di Grecia",
+     "incompiuto",
+     "della bellezza",
+     "il Neoclassicismo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l08": {
+   "it": {
+    "title": "Leopardi: la teoria del piacere",
+    "theory": "Nello Zibaldone (1820) Leopardi elabora la «teoria del piacere»: l’uomo desidera un piacere infinito, per estensione e durata, ma la realtà offre solo piaceri limitati; da qui l’insoddisfazione. L’immaginazione e le sensazioni «vaghe e indefinite» (suoni lontani, siepi che nascondono l’orizzonte) danno l’illusione dell’infinito.",
+    "sample": "Zibaldone: una veduta ristretta, un filare d’alberi che si perde, una torre di cui non si vede la fine, fanno immaginare ciò che non si vede.",
+    "worked": "La teoria spiega «L’infinito»: la siepe nasconde l’orizzonte e così stimola l’immaginazione a creare spazi illimitati.",
+    "exercises": [
+     "Che cos’è la teoria del piacere?",
+     "Perché l’uomo è sempre insoddisfatto?",
+     "Che cosa sono le sensazioni vaghe e indefinite?",
+     "Collega la teoria all’«Infinito».",
+     "Che ruolo ha l’immaginazione?"
+    ],
+    "test": [
+     "In quale anno Leopardi elabora la teoria del piacere?",
+     "Come è il piacere che l’uomo desidera?",
+     "Che cosa offre la realtà?",
+     "Che cosa nasconde la siepe dell’Infinito?",
+     "Dove è esposta la teoria del piacere?"
+    ],
+    "steps": [
+     "Leggi i passi dello Zibaldone.",
+     "Ricostruisci la teoria.",
+     "Infine: Applicala ai Canti."
+    ],
+    "answers": [
+     "1820",
+     "infinito",
+     "piaceri limitati",
+     "l’orizzonte",
+     "nello Zibaldone"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l09": {
+   "it": {
+    "title": "Leopardi: la storia dei Canti",
+    "theory": "I Canti hanno una storia editoriale complessa: la prima edizione esce a Firenze nel 1831, la seconda a Napoli nel 1835; l’edizione postuma, curata da Antonio Ranieri (1845), include le ultime poesie come «La ginestra» e «Il tramonto della luna». L’ordine dei testi costruisce un percorso: idilli, canzoni, canti pisano-recanatesi, ciclo di Aspasia.",
+    "sample": "Il «ciclo di Aspasia» («Il pensiero dominante», «Amore e Morte», «A se stesso») nasce dall’amore non corrisposto per Fanny Targioni Tozzetti.",
+    "worked": "«A se stesso» chiude il ciclo con l’amara rinuncia: «Or poserai per sempre, / stanco mio cor»; l’illusione amorosa è definitivamente caduta.",
+    "exercises": [
+     "Ricostruisci le edizioni dei Canti.",
+     "Chi era Antonio Ranieri?",
+     "Che cos’è il ciclo di Aspasia?",
+     "Analizza «A se stesso».",
+     "Perché l’ordine dei Canti è significativo?"
+    ],
+    "test": [
+     "In quale città uscì la prima edizione dei Canti?",
+     "In quale anno uscì l’edizione napoletana?",
+     "Chi curò l’edizione postuma?",
+     "Quale donna ispirò il ciclo di Aspasia?",
+     "In quale anno uscì l’edizione postuma?"
+    ],
+    "steps": [
+     "Ricostruisci la storia editoriale.",
+     "Poi: Individua i cicli.",
+     "Interpreta il percorso dell’opera."
+    ],
+    "answers": [
+     "Firenze",
+     "1835",
+     "Antonio Ranieri",
+     "Fanny Targioni Tozzetti",
+     "1845"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l10": {
+   "it": {
+    "title": "Manzoni: la lingua del romanzo e la crisi del genere",
+    "theory": "Manzoni rivede la lingua dei Promessi sposi per la «quarantana» (1840-42), sostituendo i lombardismi e le forme letterarie con il fiorentino parlato colto. Nel saggio «Del romanzo storico e, in genere, de’ componimenti misti di storia e d’invenzione» (1850) giunge però a dubitare del romanzo storico: la mescolanza di vero e inventato inganna il lettore.",
+    "sample": "Correzioni dalla «ventisettana» alla «quarantana»: «io aveva» diventa «io avevo», «dimandare» diventa «domandare», e scompaiono pronomi letterari come «eglino».",
+    "worked": "Le correzioni avvicinano la lingua al parlato fiorentino vivo, per offrire all’Italia un modello di prosa moderna e unitaria.",
+    "exercises": [
+     "Perché Manzoni rivide la lingua del romanzo?",
+     "Che cosa sostiene «Del romanzo storico»?",
+     "Fai un esempio di correzione linguistica.",
+     "Che cosa significa «componimenti misti»?",
+     "Perché Manzoni dubita del romanzo storico?"
+    ],
+    "test": [
+     "In quali anni uscì la «quarantana»?",
+     "In quale anno uscì «Del romanzo storico»?",
+     "Quale forma sostituisce «io aveva»?",
+     "Quale varietà linguistica guida la revisione?",
+     "Quali forme regionali elimina Manzoni?"
+    ],
+    "steps": [
+     "Confronta le redazioni.",
+     "Individua le correzioni.",
+     "Interpreta la riflessione teorica."
+    ],
+    "answers": [
+     "1840-1842",
+     "1850",
+     "io avevo",
+     "il fiorentino parlato colto",
+     "i lombardismi"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l11": {
+   "it": {
+    "title": "Verga e la poetica verista",
+    "theory": "Nella prefazione all’«Amante di Gramigna» (1880), lettera a Salvatore Farina, Verga espone la poetica verista: l’opera d’arte deve sembrare «essersi fatta da sé», senza che si veda la mano dell’autore. Luigi Capuana, teorico del Verismo, si ispira al Naturalismo francese di Zola, ma il Verismo italiano rinuncia all’impegno riformatore.",
+    "sample": "Verga: la mano dell’artista resterà «assolutamente invisibile», e il romanzo avrà «l’impronta dell’avvenimento reale».",
+    "worked": "L’impersonalità significa eclissi del narratore: il lettore deve trovarsi «faccia a faccia col fatto nudo e schietto».",
+    "exercises": [
+     "Che cosa sostiene la prefazione all’«Amante di Gramigna»?",
+     "Chi era Luigi Capuana?",
+     "Che differenza c’è tra Verismo e Naturalismo?",
+     "Che cosa significa impersonalità?",
+     "Che cos’è il «fatto nudo e schietto»?"
+    ],
+    "test": [
+     "In quale anno uscì «L’amante di Gramigna»?",
+     "A chi è indirizzata la prefazione?",
+     "Come deve sembrare l’opera d’arte secondo Verga?",
+     "Quale scrittore francese ispirò il Naturalismo?",
+     "Come resterà la mano dell’artista?"
+    ],
+    "steps": [
+     "Leggi la prefazione.",
+     "Individua i principi della poetica.",
+     "Confrontali con il Naturalismo."
+    ],
+    "answers": [
+     "1880",
+     "a Salvatore Farina",
+     "essersi fatta da sé",
+     "Émile Zola",
+     "assolutamente invisibile"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l12": {
+   "it": {
+    "title": "Ippolito Nievo e il romanzo del Risorgimento",
+    "theory": "Ippolito Nievo (1831-1861), garibaldino dei Mille, scrisse «Le confessioni d’un italiano», pubblicate postume nel 1867 col titolo «Le confessioni di un ottuagenario». Carlo Altoviti, ormai vecchio, racconta la sua vita dalla caduta di Venezia (1797) alle lotte risorgimentali: storia individuale e storia nazionale coincidono.",
+    "sample": "Incipit: «Io nacqui veneziano ai 18 ottobre del 1775, giorno dell’evangelista san Luca; e morrò per la grazia di Dio italiano».",
+    "worked": "La frase riassume il senso del romanzo: il protagonista nasce suddito di Venezia e muore cittadino della nazione italiana.",
+    "exercises": [
+     "Chi era Ippolito Nievo?",
+     "Chi è Carlo Altoviti?",
+     "Spiega l’incipit del romanzo.",
+     "Perché storia individuale e nazionale coincidono?",
+     "Come morì Nievo?"
+    ],
+    "test": [
+     "In quale anno uscirono le Confessioni?",
+     "In quale anno nacque Carlo Altoviti?",
+     "Con quale titolo uscirono le Confessioni?",
+     "A quale spedizione partecipò Nievo?",
+     "Con quale nazionalità morirà Carlo?"
+    ],
+    "steps": [
+     "Prima: Leggi l’incipit.",
+     "Individua il rapporto tra vita e storia.",
+     "Collega il romanzo al Risorgimento."
+    ],
+    "answers": [
+     "1867",
+     "1775",
+     "Le confessioni di un ottuagenario",
+     "alla spedizione dei Mille",
+     "italiano"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l13": {
+   "it": {
+    "title": "La critica delle varianti",
+    "theory": "La filologia d’autore studia le diverse redazioni di un testo per ricostruirne la genesi. Gianfranco Contini, nel saggio «Come lavorava l’Ariosto» (1937), mostra che le varianti rivelano il gusto e le scelte stilistiche dell’autore. Croce chiamava ironicamente questo metodo «critica degli scartafacci».",
+    "sample": "Ariosto corregge «Le donne, i cavallier, l’arme, gli amori» nelle tre edizioni del Furioso (1516, 1521, 1532), toscanizzando la lingua secondo le Prose di Bembo.",
+    "worked": "Il confronto delle edizioni mostra l’adeguamento di Ariosto alla norma bembiana: le varianti sono documenti della storia della lingua e del gusto.",
+    "exercises": [
+     "Che cos’è la critica delle varianti?",
+     "Che cosa mostra Contini su Ariosto?",
+     "Perché Croce parlava di «critica degli scartafacci»?",
+     "Perché Ariosto toscanizzò il Furioso?",
+     "A che cosa servono le varianti?"
+    ],
+    "test": [
+     "In quale anno uscì «Come lavorava l’Ariosto»?",
+     "Chi scrisse «Come lavorava l’Ariosto»?",
+     "Quante edizioni ebbe il Furioso?",
+     "Quale opera guidò la revisione linguistica di Ariosto?",
+     "Chi parlò di «critica degli scartafacci»?"
+    ],
+    "steps": [
+     "Confronta le redazioni.",
+     "Individua le varianti significative.",
+     "Interpreta le scelte dell’autore."
+    ],
+    "answers": [
+     "1937",
+     "Gianfranco Contini",
+     "tre",
+     "le Prose della volgar lingua di Bembo",
+     "Benedetto Croce"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l14": {
+   "it": {
+    "title": "De Sanctis e la storia letteraria",
+    "theory": "Francesco De Sanctis, nella «Storia della letteratura italiana» (1870-1871), interpreta la letteratura come espressione della coscienza nazionale. Legge gli autori secondo il rapporto tra forma e contenuto e il loro valore morale e civile: per lui il Rinascimento è splendido nell’arte ma moralmente vuoto, e prepara la decadenza.",
+    "sample": "De Sanctis su Guicciardini: l’«uomo del Guicciardini» è il simbolo dell’italiano che pensa solo al proprio «particulare».",
+    "worked": "Il giudizio morale e civile domina la lettura: la storia letteraria diventa una storia della nazione e dei suoi difetti.",
+    "exercises": [
+     "Come interpreta De Sanctis la letteratura?",
+     "Che giudizio dà del Rinascimento?",
+     "Che cos’è l’«uomo del Guicciardini»?",
+     "Che rapporto c’è tra forma e contenuto per De Sanctis?",
+     "Perché la sua Storia è legata al Risorgimento?"
+    ],
+    "test": [
+     "In quali anni uscì la «Storia della letteratura italiana»?",
+     "Chi scrisse la Storia della letteratura italiana nel 1870?",
+     "Che cosa esprime la letteratura secondo De Sanctis?",
+     "Quale autore simboleggia il «particulare»?",
+     "Che cosa prepara il Rinascimento secondo De Sanctis?"
+    ],
+    "steps": [
+     "Leggi il passo critico.",
+     "Individua i criteri di giudizio.",
+     "Valuta l’attualità dell’interpretazione."
+    ],
+    "answers": [
+     "1870-1871",
+     "Francesco De Sanctis",
+     "la coscienza nazionale",
+     "Guicciardini",
+     "la decadenza"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l15": {
+   "it": {
+    "title": "Benedetto Croce e l’estetica",
+    "theory": "Nell’«Estetica come scienza dell’espressione e linguistica generale» (1902) Benedetto Croce definisce l’arte come intuizione-espressione, conoscenza dell’individuale. La critica deve distinguere «poesia e non poesia»: nella Commedia, ad esempio, le parti poetiche sono separate dalla «struttura» teologica, considerata non poetica.",
+    "sample": "Nel saggio «La poesia di Dante» (1921) Croce distingue la poesia degli episodi (Francesca, Ulisse) dal «romanzo teologico» della struttura.",
+    "worked": "La distinzione fu molto influente ma anche criticata: la critica successiva ha mostrato l’unità tra struttura e poesia nella Commedia.",
+    "exercises": [
+     "Che cos’è l’arte per Croce?",
+     "Che cosa significa «poesia e non poesia»?",
+     "Come legge Croce la Commedia?",
+     "Quali critiche furono mosse a Croce?",
+     "Che cos’è l’intuizione-espressione?"
+    ],
+    "test": [
+     "In quale anno uscì l’«Estetica» di Croce?",
+     "In quale anno uscì «La poesia di Dante»?",
+     "Come definisce Croce la struttura della Commedia?",
+     "Quale conoscenza è l’arte per Croce?",
+     "Quali episodi considera poetici Croce?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua i concetti chiave.",
+     "Valuta limiti e meriti."
+    ],
+    "answers": [
+     "1902",
+     "1921",
+     "romanzo teologico",
+     "conoscenza dell’individuale",
+     "Francesca e Ulisse"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l16": {
+   "it": {
+    "title": "Formalismo e strutturalismo",
+    "theory": "I formalisti russi studiano la «letterarietà», cioè ciò che rende letterario un testo, e lo straniamento. Vladimir Propp, in «Morfologia della fiaba» (1928), individua 31 funzioni ricorrenti nelle fiabe di magia. Lo strutturalismo analizza il testo come sistema di relazioni; Jakobson definisce la funzione poetica.",
+    "sample": "Funzioni di Propp: allontanamento, divieto, infrazione, danneggiamento, partenza dell’eroe, dono del mezzo magico, lotta, vittoria, ritorno, nozze.",
+    "worked": "Le funzioni sono azioni costanti dei personaggi, indipendenti da chi le compie: permettono di confrontare racconti diversi.",
+    "exercises": [
+     "Che cos’è la letterarietà?",
+     "Che cos’è lo straniamento?",
+     "Che cosa sono le funzioni di Propp?",
+     "Applica le funzioni a una fiaba nota.",
+     "Che cos’è la funzione poetica per Jakobson?"
+    ],
+    "test": [
+     "Quante funzioni individua Propp?",
+     "In quale anno uscì «Morfologia della fiaba»?",
+     "Quale tipo di fiabe studia Propp?",
+     "Come si chiama ciò che rende letterario un testo?",
+     "Quale funzione segue il divieto?"
+    ],
+    "steps": [
+     "Prima: Leggi un racconto.",
+     "Individua le funzioni.",
+     "Analizza la struttura."
+    ],
+    "answers": [
+     "31",
+     "1928",
+     "le fiabe di magia",
+     "letterarietà",
+     "l’infrazione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l17": {
+   "it": {
+    "title": "Auerbach: Mimesis e figura",
+    "theory": "Erich Auerbach, in «Mimesis» (1946), studia la rappresentazione della realtà nella letteratura occidentale, da Omero a Virginia Woolf. Nel saggio «Figura» (1938) spiega l’interpretazione figurale: un personaggio o un evento storico prefigura un altro che lo compie. Dante applica questo modo di vedere ai personaggi della Commedia.",
+    "sample": "Catone, pagano e suicida, è il custode del Purgatorio: la sua ricerca della libertà politica è «figura» della libertà spirituale dal peccato.",
+    "worked": "La lettura figurale spiega la presenza di Catone: la sua vita storica si compie e si rivela pienamente nell’aldilà.",
+    "exercises": [
+     "Che cosa studia «Mimesis»?",
+     "Che cos’è l’interpretazione figurale?",
+     "Perché Catone è custode del Purgatorio?",
+     "Come applica Dante la lettura figurale?",
+     "Quale arco temporale copre «Mimesis»?"
+    ],
+    "test": [
+     "In quale anno uscì «Mimesis»?",
+     "In quale anno uscì il saggio «Figura»?",
+     "Chi scrisse «Mimesis»?",
+     "Di che cosa è figura la libertà politica di Catone?",
+     "Con quale autrice si chiude «Mimesis»?"
+    ],
+    "steps": [
+     "Prima: Leggi il saggio.",
+     "Individua il concetto di figura.",
+     "Applicalo a un personaggio dantesco."
+    ],
+    "answers": [
+     "1946",
+     "1938",
+     "Erich Auerbach",
+     "della libertà spirituale dal peccato",
+     "Virginia Woolf"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l18": {
+   "it": {
+    "title": "La critica tematica, sociologica e la ricezione",
+    "theory": "Accanto alla filologia e allo strutturalismo, la critica letteraria ha sviluppato approcci diversi: sociologico (il testo nel contesto sociale), psicoanalitico, tematico, femminista e postcoloniale. L’estetica della ricezione (Hans Robert Jauss, 1967) studia il ruolo del lettore e l’«orizzonte d’attesa» che cambia nel tempo.",
+    "sample": "I Promessi sposi furono letti nell’Ottocento come romanzo cattolico e patriottico; nel Novecento sono stati letti anche come romanzo sul potere e sulla giustizia.",
+    "worked": "Il significato di un’opera si arricchisce con le letture successive: l’orizzonte d’attesa dei lettori cambia con la storia.",
+    "exercises": [
+     "Che cos’è la critica sociologica?",
+     "Che cos’è l’orizzonte d’attesa?",
+     "Come è cambiata la lettura dei Promessi sposi?",
+     "Che cosa studia la critica femminista?",
+     "Confronta due approcci critici."
+    ],
+    "test": [
+     "Chi ha teorizzato l’estetica della ricezione?",
+     "In quale anno Jauss espose la sua teoria?",
+     "Come si chiama l’insieme delle aspettative del lettore?",
+     "Come fu letto il romanzo di Manzoni nell’Ottocento?",
+     "Che cosa studia la critica sociologica?"
+    ],
+    "steps": [
+     "Scegli un approccio critico.",
+     "Applicalo a un testo.",
+     "Confronta i risultati con altre letture."
+    ],
+    "answers": [
+     "Hans Robert Jauss",
+     "1967",
+     "orizzonte d’attesa",
+     "come romanzo cattolico e patriottico",
+     "il testo nel contesto sociale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l19": {
+   "it": {
+    "title": "Catullo e i poetae novi",
+    "theory": "Gaio Valerio Catullo (I secolo a.C.) appartiene ai poetae novi, che preferiscono componimenti brevi e raffinati alla poesia epica. Il suo «Liber» comprende carmi d’amore per Lesbia (Clodia), d’amicizia e di invettiva. Esprime la passione con intensità e immediatezza.",
+    "sample": "Carme 85: «Odi et amo. Quare id faciam, fortasse requiris. / Nescio, sed fieri sentio et excrucior».",
+    "worked": "In un solo distico elegiaco il poeta esprime l’amore e l’odio simultanei: la contraddizione interiore lo tormenta («excrucior»).",
+    "exercises": [
+     "Chi erano i poetae novi?",
+     "Chi era Lesbia?",
+     "Traduci il carme 85.",
+     "Che cos’è il distico elegiaco?",
+     "Che temi tratta il Liber di Catullo?"
+    ],
+    "test": [
+     "Che cosa significa «excrucior»?",
+     "Quale nome reale si nasconde dietro Lesbia?",
+     "In quale secolo visse Catullo?",
+     "Quale metro usa il carme 85?",
+     "Che cosa provano insieme il poeta: «odi et…»?"
+    ],
+    "steps": [
+     "Leggi il testo latino.",
+     "Analizza lessico e metro.",
+     "Traduci e interpreta."
+    ],
+    "answers": [
+     "sono tormentato",
+     "Clodia",
+     "nel I secolo a.C.",
+     "il distico elegiaco",
+     "amo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l20": {
+   "it": {
+    "title": "Lucrezio e il De rerum natura",
+    "theory": "Tito Lucrezio Caro espone nel «De rerum natura», poema in sei libri in esametri, la filosofia di Epicuro: tutto è composto di atomi e vuoto, gli dei non intervengono nel mondo, l’anima è mortale. Lo scopo è liberare l’uomo dalla paura degli dei e della morte. Il poema si apre con l’inno a Venere.",
+    "sample": "Lucrezio paragona la sua poesia al miele che si spalma sull’orlo del bicchiere per far bere ai bambini una medicina amara.",
+    "worked": "La poesia rende piacevole una dottrina difficile: il miele dei versi aiuta il lettore ad accettare la verità filosofica.",
+    "exercises": [
+     "Quale filosofia espone Lucrezio?",
+     "Di che cosa è composta la realtà secondo Epicuro?",
+     "Qual è lo scopo del poema?",
+     "Spiega la similitudine del miele.",
+     "Perché il poema si apre con l’inno a Venere?"
+    ],
+    "test": [
+     "Quanti libri ha il De rerum natura?",
+     "In quale metro è scritto il poema?",
+     "Di quale filosofo greco è seguace Lucrezio?",
+     "Che cosa è l’anima per Epicuro?",
+     "Con quale inno si apre il poema?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua concetti filosofici e immagini.",
+     "Valuta il rapporto tra poesia e filosofia."
+    ],
+    "answers": [
+     "sei",
+     "in esametri",
+     "Epicuro",
+     "mortale",
+     "l’inno a Venere"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l21": {
+   "it": {
+    "title": "Virgilio: Bucoliche e Georgiche",
+    "theory": "Prima dell’Eneide Virgilio scrive le «Bucoliche», dieci egloghe pastorali sul modello di Teocrito, e le «Georgiche», poema didascalico in quattro libri sull’agricoltura, l’allevamento e le api. Le Bucoliche riflettono anche le confische di terre dopo le guerre civili.",
+    "sample": "Bucoliche I: «Tityre, tu patulae recubans sub tegmine fagi / silvestrem tenui Musam meditaris avena».",
+    "worked": "Titiro, sdraiato all’ombra di un ampio faggio, suona il flauto: ha conservato la sua terra, mentre Melibeo deve andare in esilio per le confische.",
+    "exercises": [
+     "Che cosa sono le Bucoliche?",
+     "Quale poeta greco è il modello delle Bucoliche?",
+     "Di che cosa trattano le Georgiche?",
+     "Traduci i primi versi della prima egloga.",
+     "Quale realtà storica riflettono le Bucoliche?"
+    ],
+    "test": [
+     "Quante egloghe compongono le Bucoliche?",
+     "Quanti libri hanno le Georgiche?",
+     "Sotto quale albero è sdraiato Titiro?",
+     "Chi deve andare in esilio nella prima egloga?",
+     "Di quali insetti parla il IV libro delle Georgiche?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Analizza immagini e metro.",
+     "Collega il testo al contesto storico."
+    ],
+    "answers": [
+     "dieci",
+     "quattro",
+     "un faggio",
+     "Melibeo",
+     "le api"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l22": {
+   "it": {
+    "title": "Orazio: carpe diem e aurea mediocritas",
+    "theory": "Quinto Orazio Flacco (65-8 a.C.) scrive Satire, Epodi, Odi (Carmina) ed Epistole. Nelle Odi propone una saggezza ispirata a epicureismo e stoicismo: godere il presente (carpe diem), cercare la giusta misura (aurea mediocritas), accettare la brevità della vita con serenità.",
+    "sample": "Odi I, 11, a Leuconoe: «Dum loquimur, fugerit invida / aetas: carpe diem, quam minimum credula postero».",
+    "worked": "Mentre parliamo il tempo fugge: bisogna cogliere l’oggi, fidando il meno possibile nel domani. Non è invito al piacere sfrenato, ma alla saggezza.",
+    "exercises": [
+     "Che cosa significa «carpe diem»?",
+     "Che cos’è l’aurea mediocritas?",
+     "Traduci i versi a Leuconoe.",
+     "Quali filosofie influenzano Orazio?",
+     "Quali opere scrisse Orazio?"
+    ],
+    "test": [
+     "A chi è rivolta l’ode «carpe diem»?",
+     "In quali anni visse Orazio?",
+     "Che cosa fugge mentre parliamo?",
+     "In che cosa bisogna fidare il meno possibile?",
+     "Che cosa significa «aurea mediocritas»?"
+    ],
+    "steps": [
+     "Prima: Leggi l’ode con attenzione tutto il lavoro.",
+     "Analizza il messaggio.",
+     "Confronta Orazio con Lorenzo de’ Medici."
+    ],
+    "answers": [
+     "a Leuconoe",
+     "tra il 65 e l’8 a.C.",
+     "il tempo",
+     "nel domani",
+     "la giusta misura"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l23": {
+   "it": {
+    "title": "Ovidio e le Metamorfosi",
+    "theory": "Publio Ovidio Nasone (43 a.C.-17/18 d.C.) scrive le «Metamorfosi», poema in quindici libri in esametri che narra circa 250 miti di trasformazione, dal caos all’età di Augusto. Esiliato a Tomi, sul Mar Nero, compone i «Tristia». Le Metamorfosi hanno influenzato profondamente la letteratura e l’arte europea.",
+    "sample": "Dafne, inseguita da Apollo, prega il padre fiume di trasformarla: diventa un albero di alloro, che il dio sceglie come sua pianta sacra.",
+    "worked": "Il mito spiega l’origine dell’alloro, simbolo della poesia: la trasformazione salva Dafne e diventa una celebrazione dell’arte.",
+    "exercises": [
+     "Che cosa narrano le Metamorfosi?",
+     "Racconta il mito di Apollo e Dafne.",
+     "Dove fu esiliato Ovidio?",
+     "Che cosa sono i Tristia?",
+     "Perché le Metamorfosi hanno influenzato l’arte?"
+    ],
+    "test": [
+     "Quanti libri hanno le Metamorfosi?",
+     "In quale albero si trasforma Dafne?",
+     "Chi insegue Dafne?",
+     "In quale città fu esiliato Ovidio?",
+     "In quale metro sono scritte le Metamorfosi?"
+    ],
+    "steps": [
+     "Prima: Leggi il mito.",
+     "Individua la metamorfosi.",
+     "Interpreta il significato e la fortuna."
+    ],
+    "answers": [
+     "quindici",
+     "nell’alloro",
+     "Apollo",
+     "a Tomi",
+     "in esametri"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-2-l24": {
+   "it": {
+    "title": "Seneca e le Epistulae ad Lucilium",
+    "theory": "Lucio Anneo Seneca (4 a.C. circa - 65 d.C.), filosofo stoico e consigliere di Nerone, scrive le «Epistulae morales ad Lucilium», 124 lettere sulla saggezza: il valore del tempo, la libertà interiore, la morte, l’amicizia. Lo stile è breve, sentenzioso, ricco di antitesi. Costretto da Nerone, si toglie la vita.",
+    "sample": "Epistola 1: «Vindica te tibi […] Omnia, Lucili, aliena sunt, tempus tantum nostrum est».",
+    "worked": "Seneca invita Lucilio a riappropriarsi di sé stesso e del tempo, l’unico bene veramente nostro: sprecarlo significa perdere la vita.",
+    "exercises": [
+     "Chi era Seneca?",
+     "Che temi trattano le Epistulae?",
+     "Traduci «Vindica te tibi».",
+     "Che cosa è veramente nostro secondo Seneca?",
+     "Che caratteristiche ha lo stile di Seneca?"
+    ],
+    "test": [
+     "Quante lettere compongono le Epistulae ad Lucilium?",
+     "Di quale imperatore fu consigliere Seneca?",
+     "Quale bene è nostro secondo l’epistola 1?",
+     "A quale scuola filosofica apparteneva Seneca?",
+     "A chi sono indirizzate le lettere?"
+    ],
+    "steps": [
+     "Prima: Leggi l’epistola.",
+     "Poi: Analizza lo stile.",
+     "Interpreta il messaggio etico."
+    ],
+    "answers": [
+     "124",
+     "Nerone",
+     "il tempo",
+     "lo stoicismo",
+     "a Lucilio"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "V",
+ "version": "86c04cc72c45e64ebd3a5afa3d78afd9684a515bdb5bd45adf3dec83436e727f",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Geografia",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Geografia · klasa V szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Ziemia i mapa",
+   "keys": [
+    "eu-year-pl-lower-v-l01",
+    "eu-year-pl-lower-v-l02",
+    "eu-year-pl-lower-v-l03",
+    "eu-year-pl-lower-v-l04",
+    "eu-year-pl-lower-v-l05",
+    "eu-year-pl-lower-v-l06",
+    "eu-year-pl-lower-v-l07",
+    "eu-year-pl-lower-v-l08"
+   ]
+  },
+  {
+   "title": "Polska i Europa",
+   "keys": [
+    "eu-year-pl-lower-v-l09",
+    "eu-year-pl-lower-v-l10",
+    "eu-year-pl-lower-v-l11",
+    "eu-year-pl-lower-v-l12",
+    "eu-year-pl-lower-v-l13",
+    "eu-year-pl-lower-v-l14",
+    "eu-year-pl-lower-v-l15",
+    "eu-year-pl-lower-v-l16"
+   ]
+  },
+  {
+   "title": "Świat i obywatelstwo",
+   "keys": [
+    "eu-year-pl-lower-v-l17",
+    "eu-year-pl-lower-v-l18",
+    "eu-year-pl-lower-v-l19",
+    "eu-year-pl-lower-v-l20",
+    "eu-year-pl-lower-v-l21",
+    "eu-year-pl-lower-v-l22",
+    "eu-year-pl-lower-v-l23",
+    "eu-year-pl-lower-v-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-v-l01": {
+   "pl": {
+    "title": "Kształt Ziemi",
+    "theory": "Przedmiot Geografia bada kształt ziemi z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie kształt ziemi, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny kształt ziemi w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia kształt ziemi w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Kształt Ziemi i jakie ma znaczenie w przedmiocie. (Kształt Ziemi)",
+     "Jakie są podstawowe cechy Kształt Ziemi które trzeba zapamiętać? (Kształt Ziemi)",
+     "Podaj konkretny przykład Kształt Ziemi w studiowaniu przedmiotu. (Kształt Ziemi)",
+     "Dlaczego Kształt Ziemi jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Kształt Ziemi)",
+     "Wskaż kluczowe terminy, którymi można opisać Kształt Ziemi i jego pojęcie. (Kształt Ziemi)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Kształt Ziemi w języku przedmiotu? (Kształt Ziemi)",
+     "Która z podanych zdań prawidłowo definiuje Kształt Ziemi? (Kształt Ziemi)",
+     "Jak aplikuje się Kształt Ziemi na konkretnym przykładzie studium? (Kształt Ziemi)",
+     "Jaki krok jest kluczowy pracując z Kształt Ziemi? (Kształt Ziemi)",
+     "Opisz w dwóch zdaniach, dlaczego Kształt Ziemi ma centralną rolę. (Kształt Ziemi)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Kształt Ziemi i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Kształt Ziemi do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Kształt Ziemi.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Kształt Ziemi i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Kształt Ziemi",
+     "cecha Kształt Ziemi",
+     "przykład Kształt Ziemi",
+     "znaczenie Kształt Ziemi",
+     "sprawdzenie Kształt Ziemi"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l02": {
+   "pl": {
+    "title": "Sfera i współrzędne",
+    "theory": "Przedmiot Geografia bada sfera i współrzędne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie sfera i współrzędne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny sfera i współrzędne w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia sfera i współrzędne w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Sfera i współrzędne i jakie ma znaczenie w przedmiocie. (Sfera i współrzędne)",
+     "Jakie są podstawowe cechy Sfera i współrzędne które trzeba zapamiętać? (Sfera i współrzędne)",
+     "Podaj konkretny przykład Sfera i współrzędne w studiowaniu przedmiotu. (Sfera i współrzędne)",
+     "Dlaczego Sfera i współrzędne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Sfera i współrzędne)",
+     "Wskaż kluczowe terminy, którymi można opisać Sfera i współrzędne i jego pojęcie. (Sfera i współrzędne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Sfera i współrzędne w języku przedmiotu? (Sfera i współrzędne)",
+     "Która z podanych zdań prawidłowo definiuje Sfera i współrzędne? (Sfera i współrzędne)",
+     "Jak aplikuje się Sfera i współrzędne na konkretnym przykładzie studium? (Sfera i współrzędne)",
+     "Jaki krok jest kluczowy pracując z Sfera i współrzędne? (Sfera i współrzędne)",
+     "Opisz w dwóch zdaniach, dlaczego Sfera i współrzędne ma centralną rolę. (Sfera i współrzędne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Sfera i współrzędne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Sfera i współrzędne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Sfera i współrzędne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Sfera i współrzędne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Sfera i współrzędne",
+     "cecha Sfera i współrzędne",
+     "przykład Sfera i współrzędne",
+     "znaczenie Sfera i współrzędne",
+     "sprawdzenie Sfera i współrzędne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l03": {
+   "pl": {
+    "title": "Kierunki cardinalne",
+    "theory": "Przedmiot Geografia bada kierunki cardinalne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie kierunki cardinalne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny kierunki cardinalne w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia kierunki cardinalne w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Kierunki cardinalne i jakie ma znaczenie w przedmiocie. (Kierunki cardinalne)",
+     "Jakie są podstawowe cechy Kierunki cardinalne które trzeba zapamiętać? (Kierunki cardinalne)",
+     "Podaj konkretny przykład Kierunki cardinalne w studiowaniu przedmiotu. (Kierunki cardinalne)",
+     "Dlaczego Kierunki cardinalne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Kierunki cardinalne)",
+     "Wskaż kluczowe terminy, którymi można opisać Kierunki cardinalne i jego pojęcie. (Kierunki cardinalne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Kierunki cardinalne w języku przedmiotu? (Kierunki cardinalne)",
+     "Która z podanych zdań prawidłowo definiuje Kierunki cardinalne? (Kierunki cardinalne)",
+     "Jak aplikuje się Kierunki cardinalne na konkretnym przykładzie studium? (Kierunki cardinalne)",
+     "Jaki krok jest kluczowy pracując z Kierunki cardinalne? (Kierunki cardinalne)",
+     "Opisz w dwóch zdaniach, dlaczego Kierunki cardinalne ma centralną rolę. (Kierunki cardinalne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Kierunki cardinalne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Kierunki cardinalne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Kierunki cardinalne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Kierunki cardinalne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Kierunki cardinalne",
+     "cecha Kierunki cardinalne",
+     "przykład Kierunki cardinalne",
+     "znaczenie Kierunki cardinalne",
+     "sprawdzenie Kierunki cardinalne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l04": {
+   "pl": {
+    "title": "Skala i prognozowanie",
+    "theory": "Przedmiot Geografia bada skala i prognozowanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie skala i prognozowanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny skala i prognozowanie w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia skala i prognozowanie w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Skala i prognozowanie i jakie ma znaczenie w przedmiocie. (Skala i prognozowanie)",
+     "Jakie są podstawowe cechy Skala i prognozowanie które trzeba zapamiętać? (Skala i prognozowanie)",
+     "Podaj konkretny przykład Skala i prognozowanie w studiowaniu przedmiotu. (Skala i prognozowanie)",
+     "Dlaczego Skala i prognozowanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Skala i prognozowanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Skala i prognozowanie i jego pojęcie. (Skala i prognozowanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Skala i prognozowanie w języku przedmiotu? (Skala i prognozowanie)",
+     "Która z podanych zdań prawidłowo definiuje Skala i prognozowanie? (Skala i prognozowanie)",
+     "Jak aplikuje się Skala i prognozowanie na konkretnym przykładzie studium? (Skala i prognozowanie)",
+     "Jaki krok jest kluczowy pracując z Skala i prognozowanie? (Skala i prognozowanie)",
+     "Opisz w dwóch zdaniach, dlaczego Skala i prognozowanie ma centralną rolę. (Skala i prognozowanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Skala i prognozowanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Skala i prognozowanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Skala i prognozowanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Skala i prognozowanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Skala i prognozowanie",
+     "cecha Skala i prognozowanie",
+     "przykład Skala i prognozowanie",
+     "znaczenie Skala i prognozowanie",
+     "sprawdzenie Skala i prognozowanie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l05": {
+   "pl": {
+    "title": "Mapy i czytanie",
+    "theory": "Przedmiot Geografia bada mapy i czytanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie mapy i czytanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny mapy i czytanie w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia mapy i czytanie w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Mapy i czytanie i jakie ma znaczenie w przedmiocie. (Mapy i czytanie)",
+     "Jakie są podstawowe cechy Mapy i czytanie które trzeba zapamiętać? (Mapy i czytanie)",
+     "Podaj konkretny przykład Mapy i czytanie w studiowaniu przedmiotu. (Mapy i czytanie)",
+     "Dlaczego Mapy i czytanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Mapy i czytanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Mapy i czytanie i jego pojęcie. (Mapy i czytanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Mapy i czytanie w języku przedmiotu? (Mapy i czytanie)",
+     "Która z podanych zdań prawidłowo definiuje Mapy i czytanie? (Mapy i czytanie)",
+     "Jak aplikuje się Mapy i czytanie na konkretnym przykładzie studium? (Mapy i czytanie)",
+     "Jaki krok jest kluczowy pracując z Mapy i czytanie? (Mapy i czytanie)",
+     "Opisz w dwóch zdaniach, dlaczego Mapy i czytanie ma centralną rolę. (Mapy i czytanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Mapy i czytanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Mapy i czytanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Mapy i czytanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Mapy i czytanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Mapy i czytanie",
+     "cecha Mapy i czytanie",
+     "przykład Mapy i czytanie",
+     "znaczenie Mapy i czytanie",
+     "sprawdzenie Mapy i czytanie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l06": {
+   "pl": {
+    "title": "Symbole i kolory",
+    "theory": "Przedmiot Geografia bada symbole i kolory z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie symbole i kolory, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny symbole i kolory w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia symbole i kolory w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Symbole i kolory i jakie ma znaczenie w przedmiocie. (Symbole i kolory)",
+     "Jakie są podstawowe cechy Symbole i kolory które trzeba zapamiętać? (Symbole i kolory)",
+     "Podaj konkretny przykład Symbole i kolory w studiowaniu przedmiotu. (Symbole i kolory)",
+     "Dlaczego Symbole i kolory jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Symbole i kolory)",
+     "Wskaż kluczowe terminy, którymi można opisać Symbole i kolory i jego pojęcie. (Symbole i kolory)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Symbole i kolory w języku przedmiotu? (Symbole i kolory)",
+     "Która z podanych zdań prawidłowo definiuje Symbole i kolory? (Symbole i kolory)",
+     "Jak aplikuje się Symbole i kolory na konkretnym przykładzie studium? (Symbole i kolory)",
+     "Jaki krok jest kluczowy pracując z Symbole i kolory? (Symbole i kolory)",
+     "Opisz w dwóch zdaniach, dlaczego Symbole i kolory ma centralną rolę. (Symbole i kolory)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Symbole i kolory i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Symbole i kolory do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Symbole i kolory.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Symbole i kolory i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Symbole i kolory",
+     "cecha Symbole i kolory",
+     "przykład Symbole i kolory",
+     "znaczenie Symbole i kolory",
+     "sprawdzenie Symbole i kolory"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l07": {
+   "pl": {
+    "title": "Wysokość i rzeźba",
+    "theory": "Przedmiot Geografia bada wysokość i rzeźba z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wysokość i rzeźba, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wysokość i rzeźba w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wysokość i rzeźba w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wysokość i rzeźba i jakie ma znaczenie w przedmiocie. (Wysokość i rzeźba)",
+     "Jakie są podstawowe cechy Wysokość i rzeźba które trzeba zapamiętać? (Wysokość i rzeźba)",
+     "Podaj konkretny przykład Wysokość i rzeźba w studiowaniu przedmiotu. (Wysokość i rzeźba)",
+     "Dlaczego Wysokość i rzeźba jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wysokość i rzeźba)",
+     "Wskaż kluczowe terminy, którymi można opisać Wysokość i rzeźba i jego pojęcie. (Wysokość i rzeźba)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wysokość i rzeźba w języku przedmiotu? (Wysokość i rzeźba)",
+     "Która z podanych zdań prawidłowo definiuje Wysokość i rzeźba? (Wysokość i rzeźba)",
+     "Jak aplikuje się Wysokość i rzeźba na konkretnym przykładzie studium? (Wysokość i rzeźba)",
+     "Jaki krok jest kluczowy pracując z Wysokość i rzeźba? (Wysokość i rzeźba)",
+     "Opisz w dwóch zdaniach, dlaczego Wysokość i rzeźba ma centralną rolę. (Wysokość i rzeźba)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wysokość i rzeźba i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wysokość i rzeźba do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wysokość i rzeźba.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wysokość i rzeźba i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wysokość i rzeźba",
+     "cecha Wysokość i rzeźba",
+     "przykład Wysokość i rzeźba",
+     "znaczenie Wysokość i rzeźba",
+     "sprawdzenie Wysokość i rzeźba"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l08": {
+   "pl": {
+    "title": "Klimaty i strefy",
+    "theory": "Przedmiot Geografia bada klimaty i strefy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie klimaty i strefy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny klimaty i strefy w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia klimaty i strefy w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Klimaty i strefy i jakie ma znaczenie w przedmiocie. (Klimaty i strefy)",
+     "Jakie są podstawowe cechy Klimaty i strefy które trzeba zapamiętać? (Klimaty i strefy)",
+     "Podaj konkretny przykład Klimaty i strefy w studiowaniu przedmiotu. (Klimaty i strefy)",
+     "Dlaczego Klimaty i strefy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Klimaty i strefy)",
+     "Wskaż kluczowe terminy, którymi można opisać Klimaty i strefy i jego pojęcie. (Klimaty i strefy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Klimaty i strefy w języku przedmiotu? (Klimaty i strefy)",
+     "Która z podanych zdań prawidłowo definiuje Klimaty i strefy? (Klimaty i strefy)",
+     "Jak aplikuje się Klimaty i strefy na konkretnym przykładzie studium? (Klimaty i strefy)",
+     "Jaki krok jest kluczowy pracując z Klimaty i strefy? (Klimaty i strefy)",
+     "Opisz w dwóch zdaniach, dlaczego Klimaty i strefy ma centralną rolę. (Klimaty i strefy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Klimaty i strefy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Klimaty i strefy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Klimaty i strefy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Klimaty i strefy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Klimaty i strefy",
+     "cecha Klimaty i strefy",
+     "przykład Klimaty i strefy",
+     "znaczenie Klimaty i strefy",
+     "sprawdzenie Klimaty i strefy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l09": {
+   "pl": {
+    "title": "Płytwy europejskie",
+    "theory": "Przedmiot Geografia bada płytwy europejskie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie płytwy europejskie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny płytwy europejskie w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia płytwy europejskie w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Płytwy europejskie i jakie ma znaczenie w przedmiocie. (Płytwy europejskie)",
+     "Jakie są podstawowe cechy Płytwy europejskie które trzeba zapamiętać? (Płytwy europejskie)",
+     "Podaj konkretny przykład Płytwy europejskie w studiowaniu przedmiotu. (Płytwy europejskie)",
+     "Dlaczego Płytwy europejskie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Płytwy europejskie)",
+     "Wskaż kluczowe terminy, którymi można opisać Płytwy europejskie i jego pojęcie. (Płytwy europejskie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Płytwy europejskie w języku przedmiotu? (Płytwy europejskie)",
+     "Która z podanych zdań prawidłowo definiuje Płytwy europejskie? (Płytwy europejskie)",
+     "Jak aplikuje się Płytwy europejskie na konkretnym przykładzie studium? (Płytwy europejskie)",
+     "Jaki krok jest kluczowy pracując z Płytwy europejskie? (Płytwy europejskie)",
+     "Opisz w dwóch zdaniach, dlaczego Płytwy europejskie ma centralną rolę. (Płytwy europejskie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Płytwy europejskie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Płytwy europejskie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Płytwy europejskie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Płytwy europejskie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Płytwy europejskie",
+     "cecha Płytwy europejskie",
+     "przykład Płytwy europejskie",
+     "znaczenie Płytwy europejskie",
+     "sprawdzenie Płytwy europejskie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l10": {
+   "pl": {
+    "title": "Rzeźba Polski",
+    "theory": "Przedmiot Geografia bada rzeźba polski z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rzeźba polski, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rzeźba polski w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rzeźba polski w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rzeźba Polski i jakie ma znaczenie w przedmiocie. (Rzeźba Polski)",
+     "Jakie są podstawowe cechy Rzeźba Polski które trzeba zapamiętać? (Rzeźba Polski)",
+     "Podaj konkretny przykład Rzeźba Polski w studiowaniu przedmiotu. (Rzeźba Polski)",
+     "Dlaczego Rzeźba Polski jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rzeźba Polski)",
+     "Wskaż kluczowe terminy, którymi można opisać Rzeźba Polski i jego pojęcie. (Rzeźba Polski)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rzeźba Polski w języku przedmiotu? (Rzeźba Polski)",
+     "Która z podanych zdań prawidłowo definiuje Rzeźba Polski? (Rzeźba Polski)",
+     "Jak aplikuje się Rzeźba Polski na konkretnym przykładzie studium? (Rzeźba Polski)",
+     "Jaki krok jest kluczowy pracując z Rzeźba Polski? (Rzeźba Polski)",
+     "Opisz w dwóch zdaniach, dlaczego Rzeźba Polski ma centralną rolę. (Rzeźba Polski)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rzeźba Polski i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rzeźba Polski do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rzeźba Polski.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rzeźba Polski i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rzeźba Polski",
+     "cecha Rzeźba Polski",
+     "przykład Rzeźba Polski",
+     "znaczenie Rzeźba Polski",
+     "sprawdzenie Rzeźba Polski"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l11": {
+   "pl": {
+    "title": "Klimat Polski",
+    "theory": "Przedmiot Geografia bada klimat polski z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie klimat polski, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny klimat polski w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia klimat polski w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Klimat Polski i jakie ma znaczenie w przedmiocie. (Klimat Polski)",
+     "Jakie są podstawowe cechy Klimat Polski które trzeba zapamiętać? (Klimat Polski)",
+     "Podaj konkretny przykład Klimat Polski w studiowaniu przedmiotu. (Klimat Polski)",
+     "Dlaczego Klimat Polski jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Klimat Polski)",
+     "Wskaż kluczowe terminy, którymi można opisać Klimat Polski i jego pojęcie. (Klimat Polski)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Klimat Polski w języku przedmiotu? (Klimat Polski)",
+     "Która z podanych zdań prawidłowo definiuje Klimat Polski? (Klimat Polski)",
+     "Jak aplikuje się Klimat Polski na konkretnym przykładzie studium? (Klimat Polski)",
+     "Jaki krok jest kluczowy pracując z Klimat Polski? (Klimat Polski)",
+     "Opisz w dwóch zdaniach, dlaczego Klimat Polski ma centralną rolę. (Klimat Polski)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Klimat Polski i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Klimat Polski do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Klimat Polski.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Klimat Polski i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Klimat Polski",
+     "cecha Klimat Polski",
+     "przykład Klimat Polski",
+     "znaczenie Klimat Polski",
+     "sprawdzenie Klimat Polski"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l12": {
+   "pl": {
+    "title": "Rzeki i zasoby",
+    "theory": "Przedmiot Geografia bada rzeki i zasoby z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rzeki i zasoby, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rzeki i zasoby w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rzeki i zasoby w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rzeki i zasoby i jakie ma znaczenie w przedmiocie. (Rzeki i zasoby)",
+     "Jakie są podstawowe cechy Rzeki i zasoby które trzeba zapamiętać? (Rzeki i zasoby)",
+     "Podaj konkretny przykład Rzeki i zasoby w studiowaniu przedmiotu. (Rzeki i zasoby)",
+     "Dlaczego Rzeki i zasoby jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rzeki i zasoby)",
+     "Wskaż kluczowe terminy, którymi można opisać Rzeki i zasoby i jego pojęcie. (Rzeki i zasoby)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rzeki i zasoby w języku przedmiotu? (Rzeki i zasoby)",
+     "Która z podanych zdań prawidłowo definiuje Rzeki i zasoby? (Rzeki i zasoby)",
+     "Jak aplikuje się Rzeki i zasoby na konkretnym przykładzie studium? (Rzeki i zasoby)",
+     "Jaki krok jest kluczowy pracując z Rzeki i zasoby? (Rzeki i zasoby)",
+     "Opisz w dwóch zdaniach, dlaczego Rzeki i zasoby ma centralną rolę. (Rzeki i zasoby)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rzeki i zasoby i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rzeki i zasoby do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rzeki i zasoby.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rzeki i zasoby i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rzeki i zasoby",
+     "cecha Rzeki i zasoby",
+     "przykład Rzeki i zasoby",
+     "znaczenie Rzeki i zasoby",
+     "sprawdzenie Rzeki i zasoby"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l13": {
+   "pl": {
+    "title": "Ludność Polski",
+    "theory": "Przedmiot Geografia bada ludność polski z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ludność polski, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ludność polski w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ludność polski w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ludność Polski i jakie ma znaczenie w przedmiocie. (Ludność Polski)",
+     "Jakie są podstawowe cechy Ludność Polski które trzeba zapamiętać? (Ludność Polski)",
+     "Podaj konkretny przykład Ludność Polski w studiowaniu przedmiotu. (Ludność Polski)",
+     "Dlaczego Ludność Polski jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ludność Polski)",
+     "Wskaż kluczowe terminy, którymi można opisać Ludność Polski i jego pojęcie. (Ludność Polski)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ludność Polski w języku przedmiotu? (Ludność Polski)",
+     "Która z podanych zdań prawidłowo definiuje Ludność Polski? (Ludność Polski)",
+     "Jak aplikuje się Ludność Polski na konkretnym przykładzie studium? (Ludność Polski)",
+     "Jaki krok jest kluczowy pracując z Ludność Polski? (Ludność Polski)",
+     "Opisz w dwóch zdaniach, dlaczego Ludność Polski ma centralną rolę. (Ludność Polski)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ludność Polski i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ludność Polski do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ludność Polski.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ludność Polski i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ludność Polski",
+     "cecha Ludność Polski",
+     "przykład Ludność Polski",
+     "znaczenie Ludność Polski",
+     "sprawdzenie Ludność Polski"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l14": {
+   "pl": {
+    "title": "Gospodarka polska",
+    "theory": "Przedmiot Geografia bada gospodarka polska z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie gospodarka polska, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny gospodarka polska w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia gospodarka polska w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Gospodarka polska i jakie ma znaczenie w przedmiocie. (Gospodarka polska)",
+     "Jakie są podstawowe cechy Gospodarka polska które trzeba zapamiętać? (Gospodarka polska)",
+     "Podaj konkretny przykład Gospodarka polska w studiowaniu przedmiotu. (Gospodarka polska)",
+     "Dlaczego Gospodarka polska jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Gospodarka polska)",
+     "Wskaż kluczowe terminy, którymi można opisać Gospodarka polska i jego pojęcie. (Gospodarka polska)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Gospodarka polska w języku przedmiotu? (Gospodarka polska)",
+     "Która z podanych zdań prawidłowo definiuje Gospodarka polska? (Gospodarka polska)",
+     "Jak aplikuje się Gospodarka polska na konkretnym przykładzie studium? (Gospodarka polska)",
+     "Jaki krok jest kluczowy pracując z Gospodarka polska? (Gospodarka polska)",
+     "Opisz w dwóch zdaniach, dlaczego Gospodarka polska ma centralną rolę. (Gospodarka polska)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Gospodarka polska i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Gospodarka polska do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Gospodarka polska.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Gospodarka polska i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Gospodarka polska",
+     "cecha Gospodarka polska",
+     "przykład Gospodarka polska",
+     "znaczenie Gospodarka polska",
+     "sprawdzenie Gospodarka polska"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l15": {
+   "pl": {
+    "title": "Regiony Polski",
+    "theory": "Przedmiot Geografia bada regiony polski z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie regiony polski, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny regiony polski w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia regiony polski w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Regiony Polski i jakie ma znaczenie w przedmiocie. (Regiony Polski)",
+     "Jakie są podstawowe cechy Regiony Polski które trzeba zapamiętać? (Regiony Polski)",
+     "Podaj konkretny przykład Regiony Polski w studiowaniu przedmiotu. (Regiony Polski)",
+     "Dlaczego Regiony Polski jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Regiony Polski)",
+     "Wskaż kluczowe terminy, którymi można opisać Regiony Polski i jego pojęcie. (Regiony Polski)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Regiony Polski w języku przedmiotu? (Regiony Polski)",
+     "Która z podanych zdań prawidłowo definiuje Regiony Polski? (Regiony Polski)",
+     "Jak aplikuje się Regiony Polski na konkretnym przykładzie studium? (Regiony Polski)",
+     "Jaki krok jest kluczowy pracując z Regiony Polski? (Regiony Polski)",
+     "Opisz w dwóch zdaniach, dlaczego Regiony Polski ma centralną rolę. (Regiony Polski)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Regiony Polski i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Regiony Polski do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Regiony Polski.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Regiony Polski i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Regiony Polski",
+     "cecha Regiony Polski",
+     "przykład Regiony Polski",
+     "znaczenie Regiony Polski",
+     "sprawdzenie Regiony Polski"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l16": {
+   "pl": {
+    "title": "Unia Europejska",
+    "theory": "Przedmiot Geografia bada unia europejska z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie unia europejska, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny unia europejska w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia unia europejska w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Unia Europejska i jakie ma znaczenie w przedmiocie. (Unia Europejska)",
+     "Jakie są podstawowe cechy Unia Europejska które trzeba zapamiętać? (Unia Europejska)",
+     "Podaj konkretny przykład Unia Europejska w studiowaniu przedmiotu. (Unia Europejska)",
+     "Dlaczego Unia Europejska jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Unia Europejska)",
+     "Wskaż kluczowe terminy, którymi można opisać Unia Europejska i jego pojęcie. (Unia Europejska)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Unia Europejska w języku przedmiotu? (Unia Europejska)",
+     "Która z podanych zdań prawidłowo definiuje Unia Europejska? (Unia Europejska)",
+     "Jak aplikuje się Unia Europejska na konkretnym przykładzie studium? (Unia Europejska)",
+     "Jaki krok jest kluczowy pracując z Unia Europejska? (Unia Europejska)",
+     "Opisz w dwóch zdaniach, dlaczego Unia Europejska ma centralną rolę. (Unia Europejska)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Unia Europejska i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Unia Europejska do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Unia Europejska.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Unia Europejska i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Unia Europejska",
+     "cecha Unia Europejska",
+     "przykład Unia Europejska",
+     "znaczenie Unia Europejska",
+     "sprawdzenie Unia Europejska"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l17": {
+   "pl": {
+    "title": "Kontynety i cechy",
+    "theory": "Przedmiot Geografia bada kontynety i cechy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie kontynety i cechy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny kontynety i cechy w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia kontynety i cechy w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Kontynety i cechy i jakie ma znaczenie w przedmiocie. (Kontynety i cechy)",
+     "Jakie są podstawowe cechy Kontynety i cechy które trzeba zapamiętać? (Kontynety i cechy)",
+     "Podaj konkretny przykład Kontynety i cechy w studiowaniu przedmiotu. (Kontynety i cechy)",
+     "Dlaczego Kontynety i cechy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Kontynety i cechy)",
+     "Wskaż kluczowe terminy, którymi można opisać Kontynety i cechy i jego pojęcie. (Kontynety i cechy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Kontynety i cechy w języku przedmiotu? (Kontynety i cechy)",
+     "Która z podanych zdań prawidłowo definiuje Kontynety i cechy? (Kontynety i cechy)",
+     "Jak aplikuje się Kontynety i cechy na konkretnym przykładzie studium? (Kontynety i cechy)",
+     "Jaki krok jest kluczowy pracując z Kontynety i cechy? (Kontynety i cechy)",
+     "Opisz w dwóch zdaniach, dlaczego Kontynety i cechy ma centralną rolę. (Kontynety i cechy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Kontynety i cechy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Kontynety i cechy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Kontynety i cechy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Kontynety i cechy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Kontynety i cechy",
+     "cecha Kontynety i cechy",
+     "przykład Kontynety i cechy",
+     "znaczenie Kontynety i cechy",
+     "sprawdzenie Kontynety i cechy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l18": {
+   "pl": {
+    "title": "Ludność i rozmieszczenie",
+    "theory": "Przedmiot Geografia bada ludność i rozmieszczenie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ludność i rozmieszczenie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ludność i rozmieszczenie w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ludność i rozmieszczenie w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ludność i rozmieszczenie i jakie ma znaczenie w przedmiocie. (Ludność i rozmieszczenie)",
+     "Jakie są podstawowe cechy Ludność i rozmieszczenie które trzeba zapamiętać? (Ludność i rozmieszczenie)",
+     "Podaj konkretny przykład Ludność i rozmieszczenie w studiowaniu przedmiotu. (Ludność i rozmieszczenie)",
+     "Dlaczego Ludność i rozmieszczenie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ludność i rozmieszczenie)",
+     "Wskaż kluczowe terminy, którymi można opisać Ludność i rozmieszczenie i jego pojęcie. (Ludność i rozmieszczenie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ludność i rozmieszczenie w języku przedmiotu? (Ludność i rozmieszczenie)",
+     "Która z podanych zdań prawidłowo definiuje Ludność i rozmieszczenie? (Ludność i rozmieszczenie)",
+     "Jak aplikuje się Ludność i rozmieszczenie na konkretnym przykładzie studium? (Ludność i rozmieszczenie)",
+     "Jaki krok jest kluczowy pracując z Ludność i rozmieszczenie? (Ludność i rozmieszczenie)",
+     "Opisz w dwóch zdaniach, dlaczego Ludność i rozmieszczenie ma centralną rolę. (Ludność i rozmieszczenie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ludność i rozmieszczenie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ludność i rozmieszczenie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ludność i rozmieszczenie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ludność i rozmieszczenie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ludność i rozmieszczenie",
+     "cecha Ludność i rozmieszczenie",
+     "przykład Ludność i rozmieszczenie",
+     "znaczenie Ludność i rozmieszczenie",
+     "sprawdzenie Ludność i rozmieszczenie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l19": {
+   "pl": {
+    "title": "Języki i kultury",
+    "theory": "Przedmiot Geografia bada języki i kultury z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie języki i kultury, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny języki i kultury w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia języki i kultury w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Języki i kultury i jakie ma znaczenie w przedmiocie. (Języki i kultury)",
+     "Jakie są podstawowe cechy Języki i kultury które trzeba zapamiętać? (Języki i kultury)",
+     "Podaj konkretny przykład Języki i kultury w studiowaniu przedmiotu. (Języki i kultury)",
+     "Dlaczego Języki i kultury jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Języki i kultury)",
+     "Wskaż kluczowe terminy, którymi można opisać Języki i kultury i jego pojęcie. (Języki i kultury)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Języki i kultury w języku przedmiotu? (Języki i kultury)",
+     "Która z podanych zdań prawidłowo definiuje Języki i kultury? (Języki i kultury)",
+     "Jak aplikuje się Języki i kultury na konkretnym przykładzie studium? (Języki i kultury)",
+     "Jaki krok jest kluczowy pracując z Języki i kultury? (Języki i kultury)",
+     "Opisz w dwóch zdaniach, dlaczego Języki i kultury ma centralną rolę. (Języki i kultury)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Języki i kultury i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Języki i kultury do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Języki i kultury.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Języki i kultury i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Języki i kultury",
+     "cecha Języki i kultury",
+     "przykład Języki i kultury",
+     "znaczenie Języki i kultury",
+     "sprawdzenie Języki i kultury"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l20": {
+   "pl": {
+    "title": "Komunikacja i handol",
+    "theory": "Przedmiot Geografia bada komunikacja i handol z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie komunikacja i handol, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny komunikacja i handol w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia komunikacja i handol w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Komunikacja i handol i jakie ma znaczenie w przedmiocie. (Komunikacja i handol)",
+     "Jakie są podstawowe cechy Komunikacja i handol które trzeba zapamiętać? (Komunikacja i handol)",
+     "Podaj konkretny przykład Komunikacja i handol w studiowaniu przedmiotu. (Komunikacja i handol)",
+     "Dlaczego Komunikacja i handol jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Komunikacja i handol)",
+     "Wskaż kluczowe terminy, którymi można opisać Komunikacja i handol i jego pojęcie. (Komunikacja i handol)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Komunikacja i handol w języku przedmiotu? (Komunikacja i handol)",
+     "Która z podanych zdań prawidłowo definiuje Komunikacja i handol? (Komunikacja i handol)",
+     "Jak aplikuje się Komunikacja i handol na konkretnym przykładzie studium? (Komunikacja i handol)",
+     "Jaki krok jest kluczowy pracując z Komunikacja i handol? (Komunikacja i handol)",
+     "Opisz w dwóch zdaniach, dlaczego Komunikacja i handol ma centralną rolę. (Komunikacja i handol)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Komunikacja i handol i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Komunikacja i handol do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Komunikacja i handol.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Komunikacja i handol i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Komunikacja i handol",
+     "cecha Komunikacja i handol",
+     "przykład Komunikacja i handol",
+     "znaczenie Komunikacja i handol",
+     "sprawdzenie Komunikacja i handol"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l21": {
+   "pl": {
+    "title": "Globalizacja",
+    "theory": "Przedmiot Geografia bada globalizacja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie globalizacja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny globalizacja w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia globalizacja w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Globalizacja i jakie ma znaczenie w przedmiocie. (Globalizacja)",
+     "Jakie są podstawowe cechy Globalizacja które trzeba zapamiętać? (Globalizacja)",
+     "Podaj konkretny przykład Globalizacja w studiowaniu przedmiotu. (Globalizacja)",
+     "Dlaczego Globalizacja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Globalizacja)",
+     "Wskaż kluczowe terminy, którymi można opisać Globalizacja i jego pojęcie. (Globalizacja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Globalizacja w języku przedmiotu? (Globalizacja)",
+     "Która z podanych zdań prawidłowo definiuje Globalizacja? (Globalizacja)",
+     "Jak aplikuje się Globalizacja na konkretnym przykładzie studium? (Globalizacja)",
+     "Jaki krok jest kluczowy pracując z Globalizacja? (Globalizacja)",
+     "Opisz w dwóch zdaniach, dlaczego Globalizacja ma centralną rolę. (Globalizacja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Globalizacja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Globalizacja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Globalizacja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Globalizacja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Globalizacja",
+     "cecha Globalizacja",
+     "przykład Globalizacja",
+     "znaczenie Globalizacja",
+     "sprawdzenie Globalizacja"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l22": {
+   "pl": {
+    "title": "Ochrona środowiska",
+    "theory": "Przedmiot Geografia bada ochrona środowiska z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ochrona środowiska, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ochrona środowiska w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ochrona środowiska w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ochrona środowiska i jakie ma znaczenie w przedmiocie. (Ochrona środowiska)",
+     "Jakie są podstawowe cechy Ochrona środowiska które trzeba zapamiętać? (Ochrona środowiska)",
+     "Podaj konkretny przykład Ochrona środowiska w studiowaniu przedmiotu. (Ochrona środowiska)",
+     "Dlaczego Ochrona środowiska jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ochrona środowiska)",
+     "Wskaż kluczowe terminy, którymi można opisać Ochrona środowiska i jego pojęcie. (Ochrona środowiska)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ochrona środowiska w języku przedmiotu? (Ochrona środowiska)",
+     "Która z podanych zdań prawidłowo definiuje Ochrona środowiska? (Ochrona środowiska)",
+     "Jak aplikuje się Ochrona środowiska na konkretnym przykładzie studium? (Ochrona środowiska)",
+     "Jaki krok jest kluczowy pracując z Ochrona środowiska? (Ochrona środowiska)",
+     "Opisz w dwóch zdaniach, dlaczego Ochrona środowiska ma centralną rolę. (Ochrona środowiska)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ochrona środowiska i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ochrona środowiska do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ochrona środowiska.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ochrona środowiska i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ochrona środowiska",
+     "cecha Ochrona środowiska",
+     "przykład Ochrona środowiska",
+     "znaczenie Ochrona środowiska",
+     "sprawdzenie Ochrona środowiska"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l23": {
+   "pl": {
+    "title": "Zrównoważony rozwój",
+    "theory": "Przedmiot Geografia bada zrównoważony rozwój z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zrównoważony rozwój, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zrównoważony rozwój w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zrównoważony rozwój w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zrównoważony rozwój i jakie ma znaczenie w przedmiocie. (Zrównoważony rozwój)",
+     "Jakie są podstawowe cechy Zrównoważony rozwój które trzeba zapamiętać? (Zrównoważony rozwój)",
+     "Podaj konkretny przykład Zrównoważony rozwój w studiowaniu przedmiotu. (Zrównoważony rozwój)",
+     "Dlaczego Zrównoważony rozwój jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zrównoważony rozwój)",
+     "Wskaż kluczowe terminy, którymi można opisać Zrównoważony rozwój i jego pojęcie. (Zrównoważony rozwój)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zrównoważony rozwój w języku przedmiotu? (Zrównoważony rozwój)",
+     "Która z podanych zdań prawidłowo definiuje Zrównoważony rozwój? (Zrównoważony rozwój)",
+     "Jak aplikuje się Zrównoważony rozwój na konkretnym przykładzie studium? (Zrównoważony rozwój)",
+     "Jaki krok jest kluczowy pracując z Zrównoważony rozwój? (Zrównoważony rozwój)",
+     "Opisz w dwóch zdaniach, dlaczego Zrównoważony rozwój ma centralną rolę. (Zrównoważony rozwój)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zrównoważony rozwój i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zrównoważony rozwój do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zrównoważony rozwój.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zrównoważony rozwój i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zrównoważony rozwój",
+     "cecha Zrównoważony rozwój",
+     "przykład Zrównoważony rozwój",
+     "znaczenie Zrównoważony rozwój",
+     "sprawdzenie Zrównoważony rozwój"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l24": {
+   "pl": {
+    "title": "Geografia i obywatelstwo",
+    "theory": "Przedmiot Geografia bada geografia i obywatelstwo z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie geografia i obywatelstwo, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny geografia i obywatelstwo w Geografia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia geografia i obywatelstwo w Geografia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Geografia i obywatelstwo i jakie ma znaczenie w przedmiocie. (Geografia i obywatelstwo)",
+     "Jakie są podstawowe cechy Geografia i obywatelstwo które trzeba zapamiętać? (Geografia i obywatelstwo)",
+     "Podaj konkretny przykład Geografia i obywatelstwo w studiowaniu przedmiotu. (Geografia i obywatelstwo)",
+     "Dlaczego Geografia i obywatelstwo jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Geografia i obywatelstwo)",
+     "Wskaż kluczowe terminy, którymi można opisać Geografia i obywatelstwo i jego pojęcie. (Geografia i obywatelstwo)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Geografia i obywatelstwo w języku przedmiotu? (Geografia i obywatelstwo)",
+     "Która z podanych zdań prawidłowo definiuje Geografia i obywatelstwo? (Geografia i obywatelstwo)",
+     "Jak aplikuje się Geografia i obywatelstwo na konkretnym przykładzie studium? (Geografia i obywatelstwo)",
+     "Jaki krok jest kluczowy pracując z Geografia i obywatelstwo? (Geografia i obywatelstwo)",
+     "Opisz w dwóch zdaniach, dlaczego Geografia i obywatelstwo ma centralną rolę. (Geografia i obywatelstwo)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Geografia i obywatelstwo i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Geografia i obywatelstwo do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Geografia i obywatelstwo.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Geografia i obywatelstwo i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Geografia i obywatelstwo",
+     "cecha Geografia i obywatelstwo",
+     "przykład Geografia i obywatelstwo",
+     "znaczenie Geografia i obywatelstwo",
+     "sprawdzenie Geografia i obywatelstwo"
+    ]
+   }
+  }
+ }
+}

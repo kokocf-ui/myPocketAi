@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "3e",
+ "version": "621c6c23d51c8bcfed1db0e04f2a929652bd39ee0f1bef834e3ce92de9d49c1d",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de géographie du cycle 4 (BO n° 31 du 30 juillet 2020), classe de 3e : Dynamiques territoriales de la France contemporaine ; Pourquoi et comment aménager le territoire ? ; La France et l’Union européenne",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Géographie · 3e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Dynamiques territoriales de la France contemporaine",
+   "keys": [
+    "eu-year-fr-lower-3e-l01",
+    "eu-year-fr-lower-3e-l02",
+    "eu-year-fr-lower-3e-l03",
+    "eu-year-fr-lower-3e-l04",
+    "eu-year-fr-lower-3e-l05",
+    "eu-year-fr-lower-3e-l06",
+    "eu-year-fr-lower-3e-l07",
+    "eu-year-fr-lower-3e-l08"
+   ]
+  },
+  {
+   "title": "Thème 2 · Pourquoi et comment aménager le territoire ?",
+   "keys": [
+    "eu-year-fr-lower-3e-l09",
+    "eu-year-fr-lower-3e-l10",
+    "eu-year-fr-lower-3e-l11",
+    "eu-year-fr-lower-3e-l12",
+    "eu-year-fr-lower-3e-l13",
+    "eu-year-fr-lower-3e-l14",
+    "eu-year-fr-lower-3e-l15",
+    "eu-year-fr-lower-3e-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · La France et l’Union européenne",
+   "keys": [
+    "eu-year-fr-lower-3e-l17",
+    "eu-year-fr-lower-3e-l18",
+    "eu-year-fr-lower-3e-l19",
+    "eu-year-fr-lower-3e-l20",
+    "eu-year-fr-lower-3e-l21",
+    "eu-year-fr-lower-3e-l22",
+    "eu-year-fr-lower-3e-l23",
+    "eu-year-fr-lower-3e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-3e-l01": {
+   "fr": {
+    "title": "Les aires urbaines, une nouvelle géographie de la France",
+    "theory": "Plus de 80 % des Français vivent dans l’aire d’influence d’une ville. L’INSEE parle aujourd’hui d’aires d’attraction des villes : un pôle (ville-centre et banlieue) et une couronne de communes dont une partie des actifs travaille dans le pôle. La périurbanisation a étendu les villes sur les campagnes depuis les années 1970.",
+    "sample": "L’aire d’attraction de Paris compte environ 13 millions d’habitants, loin devant Lyon (2,3 millions) et Marseille (1,9 million).",
+    "worked": "Ce poids exceptionnel de Paris traduit la macrocéphalie du réseau urbain français.",
+    "exercises": [
+     "Définis une aire d’attraction des villes.",
+     "Distingue pôle et couronne.",
+     "Qu’est-ce que la périurbanisation ?",
+     "Quelle part des Français vit dans une aire urbaine ?",
+     "Pourquoi parle-t-on de macrocéphalie parisienne ?"
+    ],
+    "test": [
+     "Combien d’habitants compte l’aire d’attraction de Paris ?",
+     "Quelle est la deuxième aire urbaine de France ?",
+     "Quel institut définit les aires urbaines ?",
+     "Depuis quelle décennie la périurbanisation s’accélère-t-elle ?",
+     "Comment appelle-t-on les communes autour du pôle ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Distingue les espaces.",
+     "Analyse le réseau urbain."
+    ],
+    "answers": [
+     "environ 13 millions",
+     "Lyon",
+     "l’INSEE",
+     "les années 1970",
+     "la couronne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l02": {
+   "fr": {
+    "title": "Les espaces urbains : centres, banlieues, espaces périurbains",
+    "theory": "Une aire urbaine comprend un centre (fonctions de commandement, patrimoine, commerces), des banlieues (logements collectifs, zones d’activités) et des espaces périurbains (lotissements pavillonnaires). Les mobilités pendulaires relient domicile et travail. Les inégalités sont fortes entre quartiers.",
+    "sample": "Chaque jour, des centaines de milliers de périurbains rejoignent Toulouse en voiture pour travailler.",
+    "worked": "Ces mobilités pendulaires provoquent embouteillages et pollution ; la métropole développe tramway et RER toulousain.",
+    "exercises": [
+     "Décris le centre d’une aire urbaine.",
+     "Décris la banlieue.",
+     "Qu’est-ce que l’espace périurbain ?",
+     "Qu’est-ce qu’une mobilité pendulaire ?",
+     "Quels problèmes posent ces mobilités ?"
+    ],
+    "test": [
+     "Comment appelle-t-on le trajet quotidien domicile-travail ?",
+     "Quel type d’habitat domine dans le périurbain ?",
+     "Quel transport Toulouse développe-t-elle ?",
+     "Où se trouvent les fonctions de commandement ?",
+     "Quel moyen de transport domine chez les périurbains ?"
+    ],
+    "steps": [
+     "D’abord : Décris les espaces.",
+     "Explique les mobilités.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "une mobilité pendulaire",
+     "le pavillon individuel",
+     "le tramway",
+     "dans le centre",
+     "la voiture"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l03": {
+   "fr": {
+    "title": "Les métropoles françaises",
+    "theory": "Une métropole concentre population, emplois qualifiés, universités, sièges d’entreprises et fonctions de commandement. Paris est la seule ville mondiale française. Les métropoles régionales (Lyon, Marseille, Toulouse, Lille, Bordeaux, Nantes) se développent grâce aux TGV, aux technopôles et à leur attractivité.",
+    "sample": "Toulouse est la capitale européenne de l’aéronautique avec le siège d’Airbus.",
+    "worked": "Ce pôle attire ingénieurs et sous-traitants : il fait de Toulouse une métropole dynamique.",
+    "exercises": [
+     "Définis une métropole.",
+     "Pourquoi Paris est-elle une ville mondiale ?",
+     "Cite six métropoles régionales.",
+     "Quels facteurs expliquent leur dynamisme ?",
+     "Analyse l’exemple de Toulouse."
+    ],
+    "test": [
+     "Quelle est la seule ville mondiale française ?",
+     "Quelle entreprise a son siège à Toulouse ?",
+     "Quel train à grande vitesse relie les métropoles ?",
+     "Quelle métropole est proche de la Belgique ?",
+     "Comment appelle-t-on un pôle de recherche et d’entreprises innovantes ?"
+    ],
+    "steps": [
+     "Définis la métropole.",
+     "Identifie les facteurs.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Paris",
+     "Airbus",
+     "le TGV",
+     "Lille",
+     "un technopôle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l04": {
+   "fr": {
+    "title": "Les espaces productifs industriels",
+    "theory": "Un espace productif est un espace où l’on produit des richesses. L’industrie française a connu une désindustrialisation (fermeture des mines, de la sidérurgie, du textile). Aujourd’hui, elle se concentre sur les activités de haute technologie (aéronautique, luxe, pharmacie) dans les métropoles, les littoraux et les technopôles.",
+    "sample": "La Lorraine a perdu l’essentiel de ses mines et de sa sidérurgie entre 1960 et 2000.",
+    "worked": "Ces fermetures ont provoqué chômage et départs ; la reconversion passe par la logistique, les services et les zones transfrontalières.",
+    "exercises": [
+     "Définis un espace productif.",
+     "Qu’est-ce que la désindustrialisation ?",
+     "Quelles industries ont décliné ?",
+     "Où se concentrent les industries de pointe ?",
+     "Comment la Lorraine se reconvertit-elle ?"
+    ],
+    "test": [
+     "Quelle région a perdu ses mines de fer ?",
+     "Quel secteur industriel est fort à Toulouse ?",
+     "Comment appelle-t-on la perte d’emplois industriels ?",
+     "Quelle industrie de luxe est française ?",
+     "Quelle activité se développe dans les anciennes régions industrielles ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Explique les mutations.",
+     "Analyse une reconversion."
+    ],
+    "answers": [
+     "la Lorraine",
+     "l’aéronautique",
+     "la désindustrialisation",
+     "la maroquinerie et la mode",
+     "la logistique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l05": {
+   "fr": {
+    "title": "Les espaces productifs agricoles et de services",
+    "theory": "La France est la première puissance agricole de l’Union européenne. L’agriculture est productive et mécanisée (céréales du Bassin parisien, vigne, élevage de l’Ouest) mais emploie moins de 3 % des actifs. Les services emploient plus de trois quarts des actifs : commerce, santé, tourisme, finance. La France est l’une des premières destinations touristiques du monde.",
+    "sample": "La Beauce, au sud-ouest de Paris, est l’un des greniers à blé de l’Europe.",
+    "worked": "Ses grandes exploitations mécanisées exportent du blé dans le monde entier, notamment par le port de Rouen.",
+    "exercises": [
+     "Quel rang a l’agriculture française dans l’UE ?",
+     "Cite trois productions agricoles régionales.",
+     "Quelle part des actifs travaille dans l’agriculture ?",
+     "Quelle part dans les services ?",
+     "Pourquoi la Beauce est-elle un grenier à blé ?"
+    ],
+    "test": [
+     "Quelle région céréalière est au sud-ouest de Paris ?",
+     "Par quel port le blé est-il exporté ?",
+     "Quelle région est spécialisée dans l’élevage ?",
+     "Quel secteur emploie le plus d’actifs ?",
+     "La France est-elle une destination touristique majeure ?"
+    ],
+    "steps": [
+     "Décris l’agriculture.",
+     "Mesure les services.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "la Beauce",
+     "Rouen",
+     "l’Ouest (Bretagne)",
+     "les services",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l06": {
+   "fr": {
+    "title": "Les espaces de faible densité et leurs atouts",
+    "theory": "Les espaces de faible densité (moins de 30 habitants par km²) couvrent une grande partie du territoire : campagnes isolées, montagnes, diagonale des faibles densités des Ardennes aux Pyrénées. Ils souffrent du vieillissement et du recul des services, mais ont des atouts : tourisme vert, agriculture de qualité, cadre de vie, télétravail.",
+    "sample": "Le plateau de l’Aubrac, dans le Massif central, attire randonneurs et amateurs de produits locaux (fromage laguiole, viande).",
+    "worked": "Ses atouts naturels et ses produits de qualité permettent de maintenir une activité dans un espace peu peuplé.",
+    "exercises": [
+     "Définis un espace de faible densité.",
+     "Où se situe la diagonale des faibles densités ?",
+     "Quelles difficultés connaissent ces espaces ?",
+     "Quelles ressources peuvent-ils valoriser ?",
+     "Analyse l’exemple de l’Aubrac."
+    ],
+    "test": [
+     "Quel seuil de densité définit un espace de faible densité ?",
+     "De quel massif fait partie l’Aubrac ?",
+     "Quel fromage est produit sur l’Aubrac ?",
+     "De quelles régions part et arrive la diagonale ?",
+     "Quelle forme de travail peut attirer de nouveaux habitants ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Identifie difficultés et atouts.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "moins de 30 habitants par km²",
+     "le Massif central",
+     "le laguiole",
+     "des Ardennes aux Pyrénées",
+     "le télétravail"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l07": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis des aires urbaines",
+    "theory": "Le croquis des dynamiques des aires urbaines en France montre la hiérarchie urbaine (Paris, métropoles régionales, autres villes), les dynamiques (croissance au Sud et à l’Ouest, difficultés au Nord-Est) et les axes de transport (TGV, autoroutes). Les cercles proportionnels représentent la taille des aires urbaines.",
+    "sample": "Légende : 1. Une hiérarchie urbaine dominée par Paris ; 2. Des dynamiques contrastées ; 3. Des villes reliées.",
+    "worked": "Le croquis montre que la croissance urbaine profite surtout aux métropoles du Sud et de l’Ouest.",
+    "exercises": [
+     "Liste les éléments à représenter.",
+     "Choisis les figurés.",
+     "Classe les villes selon leur taille.",
+     "Représente les axes de transport.",
+     "Rédige un titre."
+    ],
+    "test": [
+     "Quel figuré représente la taille des villes ?",
+     "Où la croissance urbaine est-elle la plus forte ?",
+     "Quelle région connaît des difficultés ?",
+     "Quel figuré représente une ligne TGV ?",
+     "Combien de parties a la légende ?"
+    ],
+    "steps": [
+     "D’abord : Liste les éléments.",
+     "Choisis les figurés.",
+     "Organise la légende."
+    ],
+    "answers": [
+     "des cercles proportionnels",
+     "au Sud et à l’Ouest",
+     "le Nord-Est",
+     "un trait",
+     "trois"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l08": {
+   "fr": {
+    "title": "Révision : dynamiques territoriales",
+    "theory": "La France est un pays urbain organisé en aires d’attraction des villes, dominées par Paris et les métropoles. Les espaces productifs se transforment : désindustrialisation, haute technologie, agriculture performante, essor des services. Les espaces de faible densité valorisent leurs atouts.",
+    "sample": "Bilan : Toulouse, la Beauce et l’Aubrac illustrent trois types d’espaces productifs.",
+    "worked": "Ils montrent la diversité des dynamiques territoriales françaises.",
+    "exercises": [
+     "Définis l’aire urbaine.",
+     "Explique la périurbanisation.",
+     "Rappelle ce qu’est un espace productif.",
+     "Cite deux atouts des espaces de faible densité.",
+     "Rédige une synthèse."
+    ],
+    "test": [
+     "Quelle part des Français vit sous influence urbaine ?",
+     "Quelle ville française rayonne à l’échelle mondiale ?",
+     "Que désigne le terme désindustrialisation ?",
+     "Qu’est-ce que la diagonale des faibles densités ?",
+     "Quel secteur emploie le plus ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Ensuite : Classe les espaces.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "plus de 80 %",
+     "Paris",
+     "la perte d’emplois industriels",
+     "une bande peu peuplée des Ardennes aux Pyrénées",
+     "les services"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l09": {
+   "fr": {
+    "title": "Aménager le territoire : définition et acteurs",
+    "theory": "Aménager le territoire, c’est organiser l’espace pour réduire les inégalités et améliorer la vie des habitants : transports, équipements, services. Les acteurs sont l’État, les collectivités territoriales (communes, intercommunalités, départements, régions), l’Union européenne, les entreprises et les citoyens.",
+    "sample": "La DATAR, créée en 1963, a piloté l’aménagement du territoire par l’État.",
+    "worked": "Elle a développé les métropoles d’équilibre, les villes nouvelles et le tourisme littoral pour rééquilibrer le territoire face à Paris.",
+    "exercises": [
+     "Définis l’aménagement du territoire.",
+     "Cite cinq acteurs de l’aménagement.",
+     "Quel rôle joue l’État ?",
+     "Quel rôle jouent les régions ?",
+     "Qu’était la DATAR ?"
+    ],
+    "test": [
+     "En quelle année est créée la DATAR ?",
+     "Combien de régions métropolitaines compte la France ?",
+     "Comment appelle-t-on un regroupement de communes ?",
+     "Que cherche à réduire l’aménagement ?",
+     "Quelle organisation européenne finance des aménagements ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Identifie les acteurs.",
+     "Analyse un exemple historique."
+    ],
+    "answers": [
+     "en 1963",
+     "13",
+     "une intercommunalité",
+     "les inégalités",
+     "l’Union européenne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l10": {
+   "fr": {
+    "title": "Des inégalités territoriales croissantes",
+    "theory": "Les territoires français sont inégaux : les métropoles concentrent emplois et richesses, tandis que certains espaces ruraux, anciennes régions industrielles et quartiers prioritaires connaissent chômage, pauvreté et recul des services publics. Ces inégalités nourrissent un sentiment d’abandon dans certains territoires.",
+    "sample": "Les déserts médicaux : dans certains départements ruraux, il faut parfois plus de 30 minutes pour trouver un médecin.",
+    "worked": "Le manque de médecins illustre les inégalités d’accès aux services publics entre territoires.",
+    "exercises": [
+     "Quelles inégalités observe-t-on entre territoires ?",
+     "Quels territoires sont en difficulté ?",
+     "Qu’est-ce qu’un désert médical ?",
+     "Qu’est-ce qu’un quartier prioritaire ?",
+     "Pourquoi un sentiment d’abandon ?"
+    ],
+    "test": [
+     "Comment appelle-t-on un espace manquant de médecins ?",
+     "Quels espaces concentrent les richesses ?",
+     "Quel temps d’accès à un médecin dans certains territoires ?",
+     "Les services publics reculent-ils dans les campagnes ?",
+     "Comment appelle-t-on les quartiers urbains en difficulté ?"
+    ],
+    "steps": [
+     "Identifie les inégalités.",
+     "Ensuite : Analyse un exemple.",
+     "Explique leurs effets."
+    ],
+    "answers": [
+     "un désert médical",
+     "les métropoles",
+     "plus de 30 minutes",
+     "oui",
+     "les quartiers prioritaires de la politique de la ville"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l11": {
+   "fr": {
+    "title": "Aménager pour réduire les inégalités",
+    "theory": "Les politiques d’aménagement cherchent à corriger les inégalités : développement des transports (TGV, routes), maisons France services, couverture numérique (fibre), programmes de rénovation urbaine (ANRU), aides aux petites villes (Action cœur de ville, Petites villes de demain).",
+    "sample": "Les maisons France services regroupent dans un même lieu l’accès à plusieurs services publics (impôts, emploi, retraite).",
+    "worked": "Plus de 2 700 maisons ont été ouvertes pour rapprocher les services des habitants des territoires isolés.",
+    "exercises": [
+     "Cite cinq politiques d’aménagement.",
+     "Qu’est-ce qu’une maison France services ?",
+     "Pourquoi développer la fibre ?",
+     "Qu’est-ce que l’ANRU ?",
+     "Quel est le but du programme Petites villes de demain ?"
+    ],
+    "test": [
+     "Combien de maisons France services environ ?",
+     "Quel organisme rénove les quartiers ?",
+     "Quel programme aide les centres des villes moyennes ?",
+     "Quelle technologie améliore l’accès à internet ?",
+     "Quel train a rapproché les métropoles de Paris ?"
+    ],
+    "steps": [
+     "Identifie les politiques.",
+     "Ensuite : Analyse un exemple.",
+     "Évalue leur efficacité."
+    ],
+    "answers": [
+     "plus de 2 700",
+     "l’ANRU",
+     "Action cœur de ville",
+     "la fibre optique",
+     "le TGV"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l12": {
+   "fr": {
+    "title": "Étude de cas : un projet d’aménagement",
+    "theory": "Un projet d’aménagement mobilise plusieurs acteurs aux intérêts parfois opposés. On l’étudie en présentant le lieu, les objectifs, les acteurs, les débats et les conséquences. Le Grand Paris Express, nouveau métro autour de Paris, en est un exemple.",
+    "sample": "Le Grand Paris Express prévoit environ 200 km de lignes de métro automatique et 68 gares en Île-de-France.",
+    "worked": "Il doit relier les banlieues entre elles sans passer par Paris, mais son coût et ses retards font débat.",
+    "exercises": [
+     "Présente le Grand Paris Express.",
+     "Quels sont ses objectifs ?",
+     "Quels acteurs interviennent ?",
+     "Quels débats soulève-t-il ?",
+     "Quelles conséquences pour les habitants ?"
+    ],
+    "test": [
+     "Combien de kilomètres de lignes prévoit le Grand Paris Express ?",
+     "Combien de gares ?",
+     "Quelle région concerne-t-il ?",
+     "Le métro sera-t-il automatique ?",
+     "Quel est son principal objectif ?"
+    ],
+    "steps": [
+     "D’abord : Présente le projet.",
+     "Identifie les acteurs.",
+     "Pour finir : Analyse les débats."
+    ],
+    "answers": [
+     "environ 200 km",
+     "68",
+     "l’Île-de-France",
+     "oui",
+     "relier les banlieues entre elles"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l13": {
+   "fr": {
+    "title": "Les territoires ultramarins : diversité et atouts",
+    "theory": "La France d’outre-mer comprend des territoires dans les océans Atlantique (Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon), Indien (La Réunion, Mayotte) et Pacifique (Polynésie, Nouvelle-Calédonie, Wallis-et-Futuna). Ils comptent environ 2,7 millions d’habitants et apportent à la France sa vaste ZEE, une biodiversité exceptionnelle et le centre spatial de Kourou.",
+    "sample": "Le centre spatial guyanais, à Kourou, lance les fusées européennes Ariane.",
+    "worked": "Sa position proche de l’équateur facilite les lancements : c’est un atout majeur pour la puissance spatiale européenne.",
+    "exercises": [
+     "Cite les territoires ultramarins par océan.",
+     "Combien d’habitants comptent-ils ?",
+     "Quels sont leurs atouts ?",
+     "Pourquoi Kourou est-il un site stratégique ?",
+     "Qu’apportent-ils à la ZEE française ?"
+    ],
+    "test": [
+     "Dans quel territoire se trouve Kourou ?",
+     "Quelles fusées y sont lancées ?",
+     "Combien d’habitants compte l’outre-mer ?",
+     "Dans quel océan se trouve La Réunion ?",
+     "Quel territoire du Pacifique est riche en nickel ?"
+    ],
+    "steps": [
+     "Localise les territoires.",
+     "Identifie leurs atouts.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "en Guyane",
+     "Ariane",
+     "environ 2,7 millions",
+     "l’océan Indien",
+     "la Nouvelle-Calédonie"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l14": {
+   "fr": {
+    "title": "Les territoires ultramarins : contraintes et aménagements",
+    "theory": "Les territoires ultramarins font face à des contraintes : éloignement de la métropole, insularité, risques naturels (cyclones, volcans, séismes), chômage élevé, coût de la vie, dépendance aux importations. L’État et l’Union européenne (régions ultrapériphériques) financent des aménagements : routes, ports, logements.",
+    "sample": "À La Réunion, la nouvelle route du littoral, construite en partie sur la mer, coûte plus de 2 milliards d’euros.",
+    "worked": "Elle doit protéger les usagers des chutes de pierres, mais son coût et son impact environnemental font débat.",
+    "exercises": [
+     "Cite cinq contraintes des territoires ultramarins.",
+     "Qu’est-ce que l’insularité ?",
+     "Qu’est-ce qu’une région ultrapériphérique ?",
+     "Analyse la nouvelle route du littoral.",
+     "Pourquoi le coût de la vie est-il élevé ?"
+    ],
+    "test": [
+     "Combien coûte la nouvelle route du littoral ?",
+     "Sur quelle île est-elle construite ?",
+     "Comment l’UE appelle-t-elle les territoires ultramarins intégrés ?",
+     "Quel risque naturel menace les Antilles en été ?",
+     "Quel volcan actif se trouve à La Réunion ?"
+    ],
+    "steps": [
+     "Identifie les contraintes.",
+     "Présente les aménagements.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "plus de 2 milliards d’euros",
+     "La Réunion",
+     "des régions ultrapériphériques",
+     "les cyclones",
+     "le piton de la Fournaise"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l15": {
+   "fr": {
+    "title": "Méthode : analyser un document sur l’aménagement",
+    "theory": "Pour analyser un document sur un aménagement, on identifie sa nature, sa source et sa date ; on repère le lieu, l’aménagement, ses objectifs et les acteurs. On distingue les arguments favorables et opposés, puis on porte un regard critique sur le point de vue de l’auteur.",
+    "sample": "Une affiche d’une région présente une nouvelle ligne de tramway comme un progrès pour tous.",
+    "worked": "Il faut remarquer que l’auteur est un acteur intéressé : l’affiche ne mentionne pas le coût ni les travaux.",
+    "exercises": [
+     "Identifie la nature du document.",
+     "Repère la source.",
+     "Identifie l’aménagement.",
+     "Repère les acteurs.",
+     "Exerce ton esprit critique."
+    ],
+    "test": [
+     "Pourquoi identifier la source ?",
+     "Que faut-il repérer en premier ?",
+     "Pourquoi distinguer les arguments ?",
+     "Une affiche publicitaire est-elle neutre ?",
+     "Que faut-il chercher dans le document ?"
+    ],
+    "steps": [
+     "Présente le document.",
+     "Analyse son contenu.",
+     "Critique son point de vue."
+    ],
+    "answers": [
+     "pour connaître le point de vue de l’auteur",
+     "sa nature, sa source et sa date",
+     "pour comprendre le débat",
+     "non",
+     "le lieu, l’aménagement, les acteurs"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l16": {
+   "fr": {
+    "title": "Révision : aménager le territoire",
+    "theory": "L’aménagement du territoire vise à réduire les inégalités entre espaces. Il mobilise l’État, les collectivités, l’Union européenne et les citoyens. Les territoires ultramarins, riches d’atouts mais confrontés à de fortes contraintes, font l’objet d’aménagements spécifiques.",
+    "sample": "Bilan : le Grand Paris Express et la route du littoral réunionnaise sont deux grands projets aux débats comparables.",
+    "worked": "Tous deux posent la question du coût, de l’utilité et de l’impact environnemental des aménagements.",
+    "exercises": [
+     "Définis l’aménagement.",
+     "Cite trois acteurs.",
+     "Cite deux inégalités territoriales.",
+     "Présente un territoire ultramarin.",
+     "Rédige une synthèse sur l’aménagement."
+    ],
+    "test": [
+     "Qui aménage le territoire ?",
+     "Comment nomme-t-on un territoire sans assez de médecins ?",
+     "Où se trouve Kourou ?",
+     "Qu’est-ce que la DATAR ?",
+     "Qu’est-ce que le Grand Paris Express ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Compare les projets.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "l’État, les collectivités, l’UE, les entreprises et les citoyens",
+     "un espace manquant de médecins",
+     "en Guyane",
+     "l’organisme d’État chargé de l’aménagement créé en 1963",
+     "un nouveau métro autour de Paris"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l17": {
+   "fr": {
+    "title": "L’Union européenne, un territoire en construction",
+    "theory": "L’Union européenne (UE) est née de la CEE créée par le traité de Rome en 1957 par six pays, dont la France. Elle compte aujourd’hui 27 États membres et environ 450 millions d’habitants. Elle repose sur un marché unique, une monnaie commune (l’euro, dans 20 pays) et l’espace Schengen de libre circulation.",
+    "sample": "Le Royaume-Uni a quitté l’Union européenne en 2020 (Brexit).",
+    "worked": "C’est la première sortie d’un État membre : elle montre que la construction européenne n’est pas irréversible.",
+    "exercises": [
+     "Quand et par quel traité est née la CEE ?",
+     "Combien d’États compte l’UE ?",
+     "Combien d’habitants ?",
+     "Qu’est-ce que l’espace Schengen ?",
+     "Qu’est-ce que le Brexit ?"
+    ],
+    "test": [
+     "En quelle année est signé le traité de Rome ?",
+     "Combien de pays fondateurs ?",
+     "Combien de pays utilisent l’euro ?",
+     "Quel pays a quitté l’UE en 2020 ?",
+     "Combien d’habitants compte l’UE ?"
+    ],
+    "steps": [
+     "Retrace la construction.",
+     "Présente le territoire.",
+     "Pour finir : Analyse le Brexit."
+    ],
+    "answers": [
+     "1957",
+     "six",
+     "20",
+     "le Royaume-Uni",
+     "environ 450 millions"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l18": {
+   "fr": {
+    "title": "Un territoire de référence pour les Européens",
+    "theory": "L’UE est un territoire de référence : les citoyens européens peuvent circuler, travailler et étudier dans les autres pays membres. Le programme Erasmus+ permet à des millions d’étudiants de partir à l’étranger. Les institutions européennes siègent à Bruxelles, Strasbourg et Luxembourg. Les Européens élisent le Parlement européen.",
+    "sample": "Depuis 1987, plus de 13 millions de personnes ont bénéficié d’Erasmus.",
+    "worked": "Ce programme favorise le sentiment d’appartenance européenne et les échanges entre jeunes.",
+    "exercises": [
+     "Quels droits ont les citoyens européens ?",
+     "Qu’est-ce qu’Erasmus+ ?",
+     "Où siègent les institutions européennes ?",
+     "Quelle institution est élue directement ?",
+     "Pourquoi parle-t-on de territoire de référence ?"
+    ],
+    "test": [
+     "Depuis quelle année existe Erasmus ?",
+     "Combien de personnes en ont bénéficié ?",
+     "Quelle ville française accueille le Parlement européen ?",
+     "Dans quelle ville siège la Commission européenne ?",
+     "Qui élit le Parlement européen ?"
+    ],
+    "steps": [
+     "Identifie les droits.",
+     "Présente les institutions.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "1987",
+     "plus de 13 millions",
+     "Strasbourg",
+     "Bruxelles",
+     "les citoyens européens"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l19": {
+   "fr": {
+    "title": "Les inégalités et la politique régionale de l’UE",
+    "theory": "Le territoire européen est inégal : une dorsale riche (de Londres à Milan) contraste avec des périphéries moins développées à l’Est et au Sud. L’UE mène une politique régionale de cohésion : les fonds européens (FEDER, FSE) financent routes, formations et équipements dans les régions en retard.",
+    "sample": "La Pologne est le premier bénéficiaire des fonds de cohésion européens.",
+    "worked": "Ces fonds ont financé autoroutes, métros et rénovations : le niveau de vie polonais a fortement progressé depuis 2004.",
+    "exercises": [
+     "Décris les inégalités du territoire européen.",
+     "Qu’est-ce que la dorsale européenne ?",
+     "Qu’est-ce que la politique de cohésion ?",
+     "Quels fonds finance-t-elle ?",
+     "Analyse l’exemple polonais."
+    ],
+    "test": [
+     "Quelle zone riche s’étend de Londres à Milan ?",
+     "Quel pays est le premier bénéficiaire des fonds de cohésion ?",
+     "En quelle année la Pologne entre-t-elle dans l’UE ?",
+     "Quel fonds finance le développement régional ?",
+     "Où se trouvent les régions moins développées ?"
+    ],
+    "steps": [
+     "Décris les inégalités.",
+     "Présente la politique.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "la dorsale européenne",
+     "la Pologne",
+     "2004",
+     "le FEDER",
+     "à l’Est et au Sud"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l20": {
+   "fr": {
+    "title": "La France dans l’Union européenne",
+    "theory": "La France est un pays fondateur et l’un des moteurs de l’UE avec l’Allemagne. Elle bénéficie de la politique agricole commune (PAC), dont elle est le premier bénéficiaire. Ses régions frontalières coopèrent avec les pays voisins : des millions de travailleurs frontaliers traversent chaque jour la frontière, notamment vers le Luxembourg et la Suisse.",
+    "sample": "Environ 120 000 frontaliers français travaillent chaque jour au Luxembourg.",
+    "worked": "Ces flux montrent l’intégration des régions transfrontalières, comme la Grande Région autour du Luxembourg.",
+    "exercises": [
+     "Pourquoi la France est-elle un moteur de l’UE ?",
+     "Qu’est-ce que la PAC ?",
+     "Pourquoi la France en est-elle le premier bénéficiaire ?",
+     "Qu’est-ce qu’un travailleur frontalier ?",
+     "Qu’est-ce qu’une région transfrontalière ?"
+    ],
+    "test": [
+     "Avec quel pays la France forme-t-elle le moteur de l’UE ?",
+     "Quelle politique européenne aide les agriculteurs ?",
+     "Combien de frontaliers français travaillent au Luxembourg ?",
+     "Comment appelle-t-on l’espace transfrontalier autour du Luxembourg ?",
+     "La Suisse est-elle membre de l’UE ?"
+    ],
+    "steps": [
+     "Présente le rôle de la France.",
+     "Ensuite : Explique la PAC.",
+     "Analyse les espaces frontaliers."
+    ],
+    "answers": [
+     "l’Allemagne",
+     "la PAC",
+     "environ 120 000",
+     "la Grande Région",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l21": {
+   "fr": {
+    "title": "Étude de cas : l’Eurométropole Lille-Kortrijk-Tournai",
+    "theory": "L’Eurométropole Lille-Kortrijk-Tournai est le premier groupement européen de coopération territoriale (GECT), créé en 2008. Elle réunit plus de 2 millions d’habitants de part et d’autre de la frontière franco-belge et coordonne transports, emploi, tourisme et culture.",
+    "sample": "Lille est à 35 minutes de Bruxelles et à 1 h 20 de Londres en train à grande vitesse.",
+    "worked": "Sa position au carrefour de l’Europe du Nord-Ouest en fait une métropole transfrontalière dynamique.",
+    "exercises": [
+     "Présente l’Eurométropole.",
+     "Qu’est-ce qu’un GECT ?",
+     "Évalue sa population.",
+     "Quels domaines coordonne-t-elle ?",
+     "Pourquoi Lille est-elle un carrefour ?"
+    ],
+    "test": [
+     "En quelle année est créée l’Eurométropole ?",
+     "Quelle frontière traverse-t-elle ?",
+     "Combien d’habitants regroupe-t-elle ?",
+     "Combien de temps faut-il pour aller de Lille à Bruxelles ?",
+     "Quelle grande ville britannique est reliée à Lille ?"
+    ],
+    "steps": [
+     "Présente le territoire.",
+     "Explique la coopération.",
+     "Analyse sa position."
+    ],
+    "answers": [
+     "2008",
+     "la frontière franco-belge",
+     "plus de 2 millions",
+     "35 minutes",
+     "Londres"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l22": {
+   "fr": {
+    "title": "La France et l’Europe dans le monde",
+    "theory": "La France est une puissance mondiale : membre permanent du Conseil de sécurité de l’ONU, puissance nucléaire, présente sur tous les océans, elle diffuse sa langue (la francophonie, plus de 320 millions de locuteurs) et sa culture. L’UE est la première puissance commerciale du monde, mais son poids politique et militaire reste limité.",
+    "sample": "L’Organisation internationale de la francophonie réunit 88 États et gouvernements.",
+    "worked": "La langue française est un outil d’influence culturelle et diplomatique pour la France.",
+    "exercises": [
+     "Pourquoi la France est-elle une puissance mondiale ?",
+     "Qu’est-ce que la francophonie ?",
+     "Combien de locuteurs du français ?",
+     "Pourquoi l’UE est-elle une puissance commerciale ?",
+     "Quelles sont les limites de la puissance européenne ?"
+    ],
+    "test": [
+     "De quel conseil de l’ONU la France est-elle membre permanent ?",
+     "Combien d’États réunit l’OIF ?",
+     "Combien de personnes parlent français ?",
+     "L’UE est-elle la première puissance commerciale ?",
+     "Quelle arme la France possède-t-elle ?"
+    ],
+    "steps": [
+     "Identifie les formes de puissance.",
+     "Compare France et UE.",
+     "Évalue leurs limites."
+    ],
+    "answers": [
+     "le Conseil de sécurité",
+     "88",
+     "plus de 320 millions",
+     "oui",
+     "l’arme nucléaire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l23": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis de l’Union européenne",
+    "theory": "Le croquis de l’UE représente les États membres, la zone euro, l’espace Schengen, la dorsale européenne (centre), les périphéries, les capitales institutionnelles et les grandes métropoles. On utilise des aplats de couleurs pour les espaces, des points pour les villes et des hachures pour la zone euro.",
+    "sample": "Légende : 1. Un territoire de référence (États membres, euro, Schengen) ; 2. Un territoire inégal (centre et périphéries).",
+    "worked": "Le croquis montre à la fois l’unité et les inégalités du territoire européen.",
+    "exercises": [
+     "Énumère les éléments du croquis européen.",
+     "Associe un figuré à chaque élément.",
+     "Représente la zone euro.",
+     "Représente la dorsale.",
+     "Rédige un titre pour le croquis de l’UE."
+    ],
+    "test": [
+     "Quel figuré utiliser pour la zone euro ?",
+     "Quel figuré utiliser pour les capitales ?",
+     "Que représente la dorsale ?",
+     "Combien de parties a la légende de l’exemple ?",
+     "Que montre le croquis ?"
+    ],
+    "steps": [
+     "D’abord : Liste les éléments.",
+     "Choisis les figurés.",
+     "Organise la légende."
+    ],
+    "answers": [
+     "des hachures",
+     "des points",
+     "le centre riche de l’Europe",
+     "deux",
+     "l’unité et les inégalités de l’UE"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l24": {
+   "fr": {
+    "title": "Révision : la France et l’Union européenne",
+    "theory": "L’UE est un territoire de référence pour 450 millions d’Européens : libre circulation, euro, Erasmus. Son territoire est inégal, entre une dorsale riche et des périphéries aidées par la politique de cohésion. La France, pays fondateur, est intégrée à l’UE par la PAC et ses régions transfrontalières, et reste une puissance mondiale.",
+    "sample": "Bilan : l’Eurométropole de Lille illustre l’intégration européenne au quotidien.",
+    "worked": "Elle montre comment les frontières deviennent des espaces de coopération.",
+    "exercises": [
+     "Retrace la construction européenne.",
+     "Explique la politique de cohésion.",
+     "Définis une région transfrontalière.",
+     "Cite trois atouts de la puissance française.",
+     "Rédige une synthèse sur la France et l’UE."
+    ],
+    "test": [
+     "Combien de pays membres compte l’Union ?",
+     "Que permet l’espace Schengen ?",
+     "Que signifie le sigle PAC ?",
+     "Quel pays a quitté l’UE ?",
+     "Que désigne le mot francophonie ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Ensuite : Relie France et UE.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "27",
+     "la libre circulation des personnes",
+     "la politique agricole commune",
+     "le Royaume-Uni",
+     "l’ensemble des locuteurs et pays de langue française"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "734461ba1e1717bc1dd8ba0e67a4b4565322b24e0b77542eda7099ab864478a1",
+ "source": "https://www.uni-frankfurt.de/74407607/BA_Geschichte_HF_2018_08_23.pdf",
+ "sourceTitle": "Ordnung des Fachbereichs Philosophie und Geschichtswissenschaften der Goethe-Universität Frankfurt am Main für das Hauptfach Geschichte im Mehr-Fächer-Bachelorstudiengang (B.A., Fassung vom 30.05.2018): Vertiefungsphase mit VM1 Alte Geschichte, VM2 Mittelalterliche Geschichte, VM3 Neuere und Neueste Geschichte (Seminare, Hausarbeit, mündliche Prüfung) und Wahlpflicht-Profilmodul PM1 Politikgeschichte, PM2 Ideengeschichte, PM3 Sozial- und Wirtschaftsgeschichte, PM4 Wissenschaftsgeschichte, PM5 Dimensionen des Religiösen mit Bachelorarbeit. Orientierende Synthese für das 3. Studienjahr, jede Universität hat ihren eigenen Studienplan; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Bachelor Geschichte, 3. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Proseminar oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "VM1 Alte Geschichte: Seminarthemen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l01",
+    "eu-year-de-advanced-uni-ba-3-l02",
+    "eu-year-de-advanced-uni-ba-3-l03",
+    "eu-year-de-advanced-uni-ba-3-l04",
+    "eu-year-de-advanced-uni-ba-3-l05"
+   ]
+  },
+  {
+   "title": "VM2 Mittelalterliche Geschichte: Seminarthemen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l06",
+    "eu-year-de-advanced-uni-ba-3-l07",
+    "eu-year-de-advanced-uni-ba-3-l08",
+    "eu-year-de-advanced-uni-ba-3-l09"
+   ]
+  },
+  {
+   "title": "VM3 Neuere und Neueste Geschichte: Seminarthemen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l10",
+    "eu-year-de-advanced-uni-ba-3-l11",
+    "eu-year-de-advanced-uni-ba-3-l12",
+    "eu-year-de-advanced-uni-ba-3-l13",
+    "eu-year-de-advanced-uni-ba-3-l14"
+   ]
+  },
+  {
+   "title": "Profilmodule",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l15",
+    "eu-year-de-advanced-uni-ba-3-l16",
+    "eu-year-de-advanced-uni-ba-3-l17",
+    "eu-year-de-advanced-uni-ba-3-l18",
+    "eu-year-de-advanced-uni-ba-3-l19"
+   ]
+  },
+  {
+   "title": "Bachelorarbeit und Abschluss",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-3-l20",
+    "eu-year-de-advanced-uni-ba-3-l21",
+    "eu-year-de-advanced-uni-ba-3-l22",
+    "eu-year-de-advanced-uni-ba-3-l23",
+    "eu-year-de-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-3-l01": {
+   "de": {
+    "title": "Herrschaftsrepräsentation des Augustus",
+    "theory": "Augustus nutzte Bauten, Bilder und Texte, um seine Herrschaft zu legitimieren: Ara Pacis, Augustusforum, die Statue von Prima Porta und die Res Gestae. Paul Zanker zeigte in Augustus und die Macht der Bilder, wie eine neue Bildsprache Frieden, Frömmigkeit und Sieg verband.",
+    "sample": "Die Statue von Prima Porta zeigt Augustus im Panzer mit der Rückgabe der Feldzeichen durch die Parther.",
+    "worked": "Die Statue verbindet militärischen Erfolg mit diplomatischem Triumph und göttlicher Abstammung (Amor am Bein). Sie ist Programmbild, kein Porträt.",
+    "exercises": [
+     "Analysiere die Statue von Prima Porta ikonographisch.",
+     "Erkläre Zankers These von der Macht der Bilder.",
+     "Vergleiche Ara Pacis und Res Gestae als Medien.",
+     "Erläutere die Rolle der Religion in der augusteischen Herrschaft.",
+     "Beurteile, wie wirksam Bildpropaganda in der Antike war."
+    ],
+    "test": [
+     "Wer schrieb Augustus und die Macht der Bilder?",
+     "Was zeigt der Panzer der Prima-Porta-Statue?",
+     "Was ist die Ara Pacis?",
+     "Welche Werte vermittelte die Bildsprache?",
+     "Wofür steht Amor an der Statue?"
+    ],
+    "steps": [
+     "Beschreibe das Bildwerk genau.",
+     "Deute Symbole und Anspielungen.",
+     "Ordne es in das Herrschaftsprogramm ein.",
+     "Beurteile Wirkung und Adressaten."
+    ],
+    "answers": [
+     "Paul Zanker",
+     "die Rückgabe der Feldzeichen durch die Parther",
+     "der Altar des Friedens",
+     "Frieden, Frömmigkeit und Sieg",
+     "die göttliche Abstammung von Venus"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l02": {
+   "de": {
+    "title": "Epigraphik in der Praxis",
+    "theory": "Inschriften sind zentrale Quellen der römischen Sozialgeschichte. Sie werden im Corpus Inscriptionum Latinarum (CIL) und in Datenbanken (Epigraphik-Datenbank Clauss-Slaby, EDH Heidelberg) erschlossen. Typisch sind Abkürzungen (D M für Dis Manibus), feste Formeln und Ergänzungen in eckigen Klammern nach dem Leidener Klammersystem.",
+    "sample": "Grabinschrift: D M / C IVLIVS / VERECVNDVS / MIL LEG XXII / VIX AN XXXV.",
+    "worked": "Aufgelöst: Den Totengöttern. Gaius Iulius Verecundus, Soldat der 22. Legion, lebte 35 Jahre. Die 22. Legion lag in Mainz; die Inschrift belegt Militär am Rhein.",
+    "exercises": [
+     "Löse eine Grabinschrift mit Abkürzungen auf.",
+     "Erkläre das Leidener Klammersystem.",
+     "Recherchiere eine Inschrift in einer epigraphischen Datenbank.",
+     "Erläutere den Quellenwert von Soldateninschriften.",
+     "Beurteile Grenzen epigraphischer Quellen für die Sozialgeschichte."
+    ],
+    "test": [
+     "Wofür steht CIL?",
+     "Was bedeutet D M?",
+     "Wo lag die 22. Legion?",
+     "Was zeigen eckige Klammern?",
+     "Wofür steht VIX AN?"
+    ],
+    "steps": [
+     "Transkribiere die Inschrift.",
+     "Löse Abkürzungen auf.",
+     "Übersetze und datiere.",
+     "Werte den Inhalt historisch aus."
+    ],
+    "answers": [
+     "Corpus Inscriptionum Latinarum",
+     "Dis Manibus, den Totengöttern",
+     "in Mainz",
+     "Ergänzungen verlorener Buchstaben",
+     "vixit annos, er lebte Jahre"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l03": {
+   "de": {
+    "title": "Christen im Römischen Reich",
+    "theory": "Christen wurden zunächst lokal und sporadisch verfolgt, systematisch erst unter Decius (250) und Diokletian (303). Der Briefwechsel zwischen Plinius und Trajan (um 112) zeigt die Rechtsunsicherheit. Konstantins Wende und die Christianisierung veränderten Herrschaft und Gesellschaft grundlegend.",
+    "sample": "Trajan antwortet Plinius: Christen solle man nicht aufspüren; angezeigte und überführte seien zu bestrafen, anonyme Anzeigen nicht zu beachten.",
+    "worked": "Der Brief zeigt eine pragmatische Linie ohne systematische Verfolgung. Christsein war strafbar, wurde aber nicht aktiv verfolgt.",
+    "exercises": [
+     "Analysiere den Briefwechsel zwischen Plinius und Trajan.",
+     "Unterscheide lokale und reichsweite Verfolgungen.",
+     "Erkläre die Gründe für die Verfolgung unter Decius.",
+     "Erläutere die Bedeutung der Konstantinischen Wende.",
+     "Beurteile Martyrerberichte als Quellen."
+    ],
+    "test": [
+     "Wann schrieb Plinius an Trajan?",
+     "Unter welchem Kaiser gab es 250 eine reichsweite Verfolgung?",
+     "Wann begann die diokletianische Verfolgung?",
+     "Sollten Christen aktiv aufgespürt werden?",
+     "Wer leitete die Wende zugunsten der Christen ein?"
+    ],
+    "steps": [
+     "Ordne die Verfolgungsphasen.",
+     "Analysiere eine Rechtsquelle.",
+     "Erkläre Motive der Kaiser.",
+     "Beurteile Quellen der Christen."
+    ],
+    "answers": [
+     "um 112",
+     "Decius",
+     "303",
+     "Nein",
+     "Konstantin"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l04": {
+   "de": {
+    "title": "Das Ende Westroms: Forschungskontroverse",
+    "theory": "Ob Rom unterging oder sich wandelte, ist umstritten. Bryan Ward-Perkins (2005) betont Zerstörung und Rückgang des Lebensstandards anhand archäologischer Befunde; die Transformationsschule (Brown, Pohl) betont Integration der Germanen und Kontinuitäten. Alexander Demandt sammelte über 200 Erklärungen für den Untergang.",
+    "sample": "Keramikfunde in Britannien zeigen nach 400 einen drastischen Rückgang von Massenware.",
+    "worked": "Ward-Perkins deutet dies als wirtschaftlichen Zusammenbruch. Transformationsforscher verweisen auf regionale Unterschiede.",
+    "exercises": [
+     "Stelle die Positionen von Ward-Perkins und der Transformationsschule dar.",
+     "Analysiere archäologische Befunde als Argument.",
+     "Erläutere Demandts Sammlung von Untergangserklärungen.",
+     "Untersuche die Rolle der Germanen bei der Reichsbildung.",
+     "Formuliere ein eigenes Urteil zur Kontroverse."
+    ],
+    "test": [
+     "Wer schrieb The Fall of Rome and the End of Civilization?",
+     "Wie viele Erklärungen sammelte Demandt?",
+     "Was betont die Transformationsschule?",
+     "Welche Funde nutzt Ward-Perkins?",
+     "Gibt es regionale Unterschiede?"
+    ],
+    "steps": [
+     "Stelle die Kontroverse dar.",
+     "Prüfe die archäologischen Belege.",
+     "Vergleiche Regionen.",
+     "Formuliere ein begründetes Urteil."
+    ],
+    "answers": [
+     "Bryan Ward-Perkins",
+     "über 200",
+     "Integration und Kontinuität",
+     "Keramik und andere archäologische Befunde",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l05": {
+   "de": {
+    "title": "Rezeption der antiken Demokratie",
+    "theory": "Die attische Demokratie galt lange als abschreckendes Beispiel der Pöbelherrschaft. Erst im 19. Jahrhundert wurde sie, etwa von George Grote, positiv gedeutet. Die Gründerväter der USA bezogen sich eher auf die römische Republik. Rezeptionsgeschichte zeigt, wie jede Zeit die Antike für eigene Fragen nutzt.",
+    "sample": "James Madison warnte in den Federalist Papers, in Volksversammlungen wie in Athen werde die Vernunft von Leidenschaft überwältigt.",
+    "worked": "Madison begründet damit die repräsentative Demokratie. Seine Antike-Deutung dient einem politischen Ziel seiner Gegenwart.",
+    "exercises": [
+     "Beschreibe den Wandel der Bewertung der attischen Demokratie.",
+     "Analysiere Madisons Urteil über Athen.",
+     "Erkläre George Grotes Beitrag zur Neubewertung.",
+     "Erläutere Ziele der Rezeptionsgeschichte.",
+     "Beurteile, wie die Antike heute politisch genutzt wird."
+    ],
+    "test": [
+     "Wer deutete die attische Demokratie im 19. Jahrhundert positiv?",
+     "Worauf bezogen sich die Gründerväter der USA eher?",
+     "Wie bewertete Madison die Volksversammlung?",
+     "Was untersucht Rezeptionsgeschichte?",
+     "Wie galt die attische Demokratie lange?"
+    ],
+    "steps": [
+     "Ordne Phasen der Rezeption.",
+     "Analysiere eine rezipierende Quelle.",
+     "Erkläre Gegenwartsbezüge.",
+     "Beurteile die Nutzung der Antike."
+    ],
+    "answers": [
+     "George Grote",
+     "auf die römische Republik",
+     "als Herrschaft der Leidenschaft",
+     "die Aneignung der Vergangenheit in späteren Zeiten",
+     "als Pöbelherrschaft"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l06": {
+   "de": {
+    "title": "Kreuzzugsforschung",
+    "theory": "Die Kreuzzugsforschung diskutiert Motive (Frömmigkeit, Bußwesen, Abenteuer, wirtschaftliche Gründe), die Definition (traditionalistisch nur Heiliges Land, pluralistisch auch Kreuzzüge im Baltikum und gegen Häretiker) und die Wahrnehmung in der islamischen Welt. Jonathan Riley-Smith betonte religiöse Motive.",
+    "sample": "Die Berichte über die Eroberung Jerusalems 1099 schildern ein Massaker unter Muslimen und Juden.",
+    "worked": "Christliche Chronisten deuteten die Gewalt als gerechtes Gottesgericht. Arabische Quellen beklagen die Katastrophe.",
+    "exercises": [
+     "Erkläre die traditionalistische und die pluralistische Kreuzzugsdefinition.",
+     "Analysiere Berichte über die Eroberung Jerusalems.",
+     "Erläutere Riley-Smiths These zu den Motiven.",
+     "Untersuche die Wahrnehmung der Kreuzzüge in arabischen Quellen.",
+     "Beurteile die Bedeutung der Kreuzzüge für Europa."
+    ],
+    "test": [
+     "Wann wurde Jerusalem erobert?",
+     "Wer betonte religiöse Motive?",
+     "Was umfasst die pluralistische Definition?",
+     "Wie deuteten Chronisten die Gewalt?",
+     "Gab es Kreuzzüge im Baltikum?"
+    ],
+    "steps": [
+     "Stelle Definitionen dar.",
+     "Analysiere Quellen beider Seiten.",
+     "Erkläre die Motive der Teilnehmer.",
+     "Beurteile die Bedeutung."
+    ],
+    "answers": [
+     "1099",
+     "Jonathan Riley-Smith",
+     "auch Kreuzzüge in Europa",
+     "als gerechtes Gottesgericht",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l07": {
+   "de": {
+    "title": "Frauen im Mittelalter: Handlungsräume",
+    "theory": "Die Geschlechtergeschichte zeigt vielfältige Handlungsräume: Königinnen (Theophanu), Äbtissinnen, Mystikerinnen (Hildegard von Bingen, Mechthild von Magdeburg), Beginen, Kauffrauen und Handwerkerinnen in Städten. Normative Quellen (Kirchenrecht) und Praxisquellen (Urkunden, Steuerlisten) ergeben unterschiedliche Bilder.",
+    "sample": "Kaiserin Theophanu regierte 985–991 als Vormund für Otto III. das Reich.",
+    "worked": "Theophanus Regentschaft zeigt, dass Frauen höchste Macht ausüben konnten. Ihr Titel imperator augustus in einer Urkunde ist bemerkenswert.",
+    "exercises": [
+     "Beschreibe die Regentschaft Theophanus.",
+     "Vergleiche normative und praktische Quellen zur Stellung der Frau.",
+     "Erkläre die Lebensform der Beginen.",
+     "Erläutere die Bedeutung Hildegards von Bingen.",
+     "Beurteile die Handlungsspielräume mittelalterlicher Frauen."
+    ],
+    "test": [
+     "Wann regierte Theophanu?",
+     "Für wen regierte sie?",
+     "Wer waren die Beginen?",
+     "Welche Mystikerin lebte in Magdeburg?",
+     "Welche Quellen zeigen die Praxis?"
+    ],
+    "steps": [
+     "Nenne Beispiele handelnder Frauen.",
+     "Vergleiche Quellentypen.",
+     "Erkläre Lebensformen.",
+     "Beurteile Spielräume."
+    ],
+    "answers": [
+     "985–991",
+     "für Otto III.",
+     "fromme Frauengemeinschaften ohne Ordensgelübde",
+     "Mechthild von Magdeburg",
+     "Urkunden und Steuerlisten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l08": {
+   "de": {
+    "title": "Frankfurt im Mittelalter: Stadtgeschichte",
+    "theory": "Frankfurt wurde 794 erstmals erwähnt (Synode Karls des Großen). Die Stadt war königliche Pfalz, ab 1240 Messestadt, nach der Goldenen Bulle Wahlort und ab 1562 Krönungsort. Der Rat regierte die Reichsstadt; Zünfte kämpften um Teilhabe. Der Römer und der Dom zeugen von dieser Bedeutung.",
+    "sample": "Die Urkunde von 794 nennt Franconofurd als Ort einer Synode.",
+    "worked": "Die Ersterwähnung ist eine zufällige Überlieferung. Siedlung und Pfalz bestanden schon vorher.",
+    "exercises": [
+     "Ordne die wichtigsten Stationen der Frankfurter Stadtgeschichte.",
+     "Analysiere die Ersterwähnung von 794.",
+     "Erkläre die Bedeutung als Wahl- und Krönungsort.",
+     "Beschreibe die Verfassung der Reichsstadt.",
+     "Untersuche ein mittelalterliches Bauwerk Frankfurts als Quelle."
+    ],
+    "test": [
+     "Wann wurde Frankfurt erstmals erwähnt?",
+     "Seit wann war Frankfurt Krönungsort?",
+     "Wer regierte die Reichsstadt?",
+     "Seit wann war Frankfurt Messestadt?",
+     "Wie heißt das Frankfurter Rathaus?"
+    ],
+    "steps": [
+     "Ordne die Stationen.",
+     "Analysiere die Ersterwähnung.",
+     "Erkläre die Funktionen.",
+     "Untersuche bauliche Zeugnisse."
+    ],
+    "answers": [
+     "794",
+     "1562",
+     "der Rat",
+     "1240",
+     "der Römer"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l09": {
+   "de": {
+    "title": "Paläographie und Urkundenlektüre",
+    "theory": "Im Seminar werden Originale oder Digitalisate gelesen. Die Entwicklung reicht von der karolingischen Minuskel über die gotische Textura bis zur Bastarda und Kurrentschrift. Abkürzungen (Kürzungsstriche, Suspension, Kontraktion) sind typisch. Die Urkunde gliedert sich in Protokoll, Kontext und Eschatokoll.",
+    "sample": "In einer Urkunde steht dns mit Kürzungsstrich.",
+    "worked": "Es handelt sich um eine Kontraktion von dominus. Der Strich zeigt die Auslassung der mittleren Buchstaben an.",
+    "exercises": [
+     "Ordne Schriftarten chronologisch.",
+     "Löse gängige Abkürzungen auf.",
+     "Gliedere eine Urkunde in Protokoll, Kontext und Eschatokoll.",
+     "Transkribiere eine kurze Urkundenzeile.",
+     "Erläutere den Nutzen digitaler Archive für die Paläographie."
+    ],
+    "test": [
+     "Welche Schrift entstand unter Karl dem Großen?",
+     "Was bedeutet dns?",
+     "Was ist das Eschatokoll?",
+     "Was ist eine Kontraktion?",
+     "Was ist die Textura?"
+    ],
+    "steps": [
+     "Bestimme die Schrift.",
+     "Löse Abkürzungen auf.",
+     "Gliedere den Urkundentext.",
+     "Übersetze und interpretiere."
+    ],
+    "answers": [
+     "die karolingische Minuskel",
+     "dominus",
+     "der Schlussteil mit Datierung und Beglaubigung",
+     "Kürzung durch Auslassen mittlerer Buchstaben",
+     "eine gotische Buchschrift"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l10": {
+   "de": {
+    "title": "Weimar: Demokratie in der Krise neu gedeutet",
+    "theory": "Die ältere Forschung sah Weimar vom Ende her als Republik ohne Republikaner. Neuere Arbeiten (Föllmer, Graf) betonen Offenheit, Krisendiskurse als Gestaltungschance und demokratische Kräfte. Die Frage nach Vergleichen mit heutigen Demokratiekrisen wird kontrovers diskutiert.",
+    "sample": "Rüdiger Graf zeigte, dass Zeitgenossen Krise oft als Entscheidungssituation mit offener Zukunft verstanden.",
+    "worked": "Die These widerspricht teleologischen Deutungen. Weimar erscheint nicht als von Anfang an gescheitert.",
+    "exercises": [
+     "Stelle ältere und neuere Weimar-Deutungen gegenüber.",
+     "Erkläre den Begriff teleologische Deutung.",
+     "Analysiere Krisendiskurse der Weimarer Zeit.",
+     "Erläutere die Rolle demokratischer Kräfte.",
+     "Beurteile Vergleiche zwischen Weimar und der Gegenwart."
+    ],
+    "test": [
+     "Wer untersuchte Krisendiskurse?",
+     "Was bedeutet Republik ohne Republikaner?",
+     "Was ist eine teleologische Deutung?",
+     "Betont die neuere Forschung Offenheit?",
+     "Sind Weimar-Vergleiche unumstritten?"
+    ],
+    "steps": [
+     "Stelle Deutungen gegenüber.",
+     "Analysiere zeitgenössische Quellen.",
+     "Erkläre neue Thesen.",
+     "Beurteile Gegenwartsbezüge."
+    ],
+    "answers": [
+     "Rüdiger Graf",
+     "dass es kaum überzeugte Demokraten gab",
+     "eine Deutung vom Ende her",
+     "Ja",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l11": {
+   "de": {
+    "title": "DDR-Forschung nach 1990",
+    "theory": "Nach Öffnung der Archive entstand eine breite DDR-Forschung. Ansätze reichen von Totalitarismus und Diktaturforschung über Alltags- und Gesellschaftsgeschichte (Fulbrook: partizipatorische Diktatur) bis zu Transformationsgeschichte. Debatten betreffen das Verhältnis von Herrschaft und Eigen-Sinn (Lüdtke).",
+    "sample": "Mary Fulbrook beschrieb die DDR als partizipatorische Diktatur, in der viele Menschen in Massenorganisationen mitwirkten.",
+    "worked": "Der Begriff erfasst die Einbindung der Bevölkerung. Kritiker sehen darin eine Verharmlosung der Repression.",
+    "exercises": [
+     "Stelle Ansätze der DDR-Forschung dar.",
+     "Erkläre Fulbrooks Begriff partizipatorische Diktatur.",
+     "Erläutere Lüdtkes Konzept des Eigen-Sinns.",
+     "Diskutiere Kritik an alltagsgeschichtlichen Ansätzen.",
+     "Beurteile den Ertrag der DDR-Forschung seit 1990."
+    ],
+    "test": [
+     "Wer prägte den Begriff partizipatorische Diktatur?",
+     "Wer entwickelte das Konzept Eigen-Sinn?",
+     "Seit wann sind die Archive offen?",
+     "Was kritisieren Gegner alltagsgeschichtlicher Ansätze?",
+     "Welche Ansätze gibt es?"
+    ],
+    "steps": [
+     "Nenne die Forschungsansätze.",
+     "Erkläre zentrale Begriffe.",
+     "Stelle die Kritik dar.",
+     "Beurteile den Ertrag."
+    ],
+    "answers": [
+     "Mary Fulbrook",
+     "Alf Lüdtke",
+     "seit 1990",
+     "eine Verharmlosung der Repression",
+     "Diktatur-, Alltags- und Transformationsforschung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l12": {
+   "de": {
+    "title": "Migration in der deutschen Geschichte",
+    "theory": "Deutschland war Aus- und Einwanderungsland: Auswanderung nach Amerika im 19. Jahrhundert, Ruhrpolen, Zwangsarbeit im Zweiten Weltkrieg, Flucht und Vertreibung nach 1945, Gastarbeiter seit 1955, Spätaussiedler und Asylsuchende. Klaus Bade prägte die historische Migrationsforschung.",
+    "sample": "Das Anwerbeabkommen mit Italien 1955 war das erste von mehreren mit Mittelmeerländern.",
+    "worked": "Das Abkommen steht für den Arbeitskräftebedarf des Wirtschaftswunders. Die Vorstellung einer nur vorübergehenden Arbeit erwies sich als falsch.",
+    "exercises": [
+     "Erstelle einen Überblick über Migrationsbewegungen seit 1800.",
+     "Analysiere das Anwerbeabkommen von 1955.",
+     "Erläutere Klaus Bades Beitrag zur Migrationsforschung.",
+     "Vergleiche Integration der Vertriebenen und der Gastarbeiter.",
+     "Beurteile die Bezeichnung Deutschlands als Einwanderungsland."
+    ],
+    "test": [
+     "Wann wurde das erste Anwerbeabkommen geschlossen?",
+     "Mit welchem Land?",
+     "Wer prägte die historische Migrationsforschung?",
+     "Wohin wanderten Deutsche im 19. Jahrhundert aus?",
+     "Wer waren die Ruhrpolen?"
+    ],
+    "steps": [
+     "Ordne Migrationsphasen.",
+     "Analysiere ein Dokument.",
+     "Vergleiche Migrantengruppen.",
+     "Beurteile Selbstbilder."
+    ],
+    "answers": [
+     "1955",
+     "mit Italien",
+     "Klaus Bade",
+     "nach Amerika",
+     "polnischsprachige Zuwanderer im Ruhrgebiet"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l13": {
+   "de": {
+    "title": "Europäische Integration in der Forschung",
+    "theory": "Die Integrationsgeschichte erklärte die Einigung zunächst mit Ideen der Gründerväter, dann mit nationalen Interessen (Alan Milward: Die Rettung des Nationalstaats). Neuere Ansätze untersuchen Netzwerke, Institutionen, Öffentlichkeit und Krisen wie Euro- und Migrationskrise.",
+    "sample": "Alan Milward argumentierte, die Integration habe die europäischen Nationalstaaten nach 1945 gerettet.",
+    "worked": "Milward wandte sich gegen idealistische Deutungen. Er sah Integration als Mittel nationaler Wohlfahrtspolitik.",
+    "exercises": [
+     "Stelle idealistische und realistische Deutungen der Integration dar.",
+     "Analysiere Milwards These.",
+     "Erläutere neue netzwerkgeschichtliche Ansätze.",
+     "Untersuche eine Krise der europäischen Integration.",
+     "Beurteile Erklärungsmodelle für die Integration."
+    ],
+    "test": [
+     "Wer schrieb über die Rettung des Nationalstaats?",
+     "Was betonen idealistische Deutungen?",
+     "Was untersuchen neue Ansätze?",
+     "Welche Krisen erlebte die EU?",
+     "Wie sah Milward die Integration?"
+    ],
+    "steps": [
+     "Stelle Deutungen dar.",
+     "Analysiere eine These.",
+     "Erkläre neue Ansätze.",
+     "Beurteile die Erklärungsmodelle."
+    ],
+    "answers": [
+     "Alan Milward",
+     "Ideen der Gründerväter",
+     "Netzwerke, Institutionen und Öffentlichkeit",
+     "die Euro- und die Migrationskrise",
+     "als Mittel nationaler Interessen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l14": {
+   "de": {
+    "title": "Der IG-Farben-Campus: Ort der Universitäts- und NS-Geschichte",
+    "theory": "Das IG-Farben-Haus (1931) war Zentrale des Chemiekonzerns, der im Nationalsozialismus das Werk Auschwitz-Monowitz mit Zwangsarbeit betrieb und über eine Tochterfirma Zyklon B lieferte. Nach 1945 Sitz der US-Militärregierung, gehört es seit 2001 zur Goethe-Universität. Das Norbert Wollheim Memorial erinnert an die Zwangsarbeiter.",
+    "sample": "Norbert Wollheim, Überlebender von Monowitz, verklagte 1951 die IG Farben in Liquidation auf Entschädigung und gewann 1953.",
+    "worked": "Die Klage war ein Präzedenzfall für Entschädigung von Zwangsarbeit. Sie zeigt, wie ein Einzelner Verantwortung von Unternehmen einforderte.",
+    "exercises": [
+     "Beschreibe die Geschichte des IG-Farben-Hauses.",
+     "Erkläre die Rolle der IG Farben in Auschwitz-Monowitz.",
+     "Analysiere die Bedeutung der Wollheim-Klage.",
+     "Erläutere die Debatte um Namensgebung und Erinnerung auf dem Campus.",
+     "Beurteile die Verantwortung von Unternehmen im Nationalsozialismus."
+    ],
+    "test": [
+     "Wann wurde das IG-Farben-Haus gebaut?",
+     "Welches Werk betrieb die IG Farben bei Auschwitz?",
+     "Wer verklagte die IG Farben 1951?",
+     "Seit wann gehört das Gebäude der Universität?",
+     "Wer nutzte das Gebäude nach 1945?"
+    ],
+    "steps": [
+     "Beschreibe den historischen Ort.",
+     "Erkläre die Verbrechen des Konzerns.",
+     "Analysiere einen Rechtsfall.",
+     "Beurteile Erinnerung und Verantwortung."
+    ],
+    "answers": [
+     "1931",
+     "Auschwitz-Monowitz",
+     "Norbert Wollheim",
+     "seit 2001",
+     "die US-Militärregierung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l15": {
+   "de": {
+    "title": "PM1 Politikgeschichte: Neue Politikgeschichte",
+    "theory": "Die Neue Politikgeschichte (Frevert, Mergel) versteht Politik als Kommunikation: Wie werden Ordnungen hergestellt, symbolisch dargestellt und verhandelt? Untersucht werden Parlamente als Kulturräume, Wahlkämpfe, Protest und politische Sprache. Sie verbindet Kultur- und Politikgeschichte.",
+    "sample": "Thomas Mergel untersuchte die parlamentarische Kultur der Weimarer Republik mit Sitzordnung, Zwischenrufen und Ritualen.",
+    "worked": "Die Studie zeigt, dass Parlamente nicht nur Entscheidungen, sondern auch Verhaltensnormen und Verständigung erzeugten.",
+    "exercises": [
+     "Erkläre das Programm der Neuen Politikgeschichte.",
+     "Analysiere Mergels Ansatz zur parlamentarischen Kultur.",
+     "Vergleiche klassische und neue Politikgeschichte.",
+     "Untersuche einen Wahlkampf als kommunikatives Ereignis.",
+     "Beurteile den Ertrag kulturgeschichtlicher Ansätze für die Politikgeschichte."
+    ],
+    "test": [
+     "Wie versteht die Neue Politikgeschichte Politik?",
+     "Wer untersuchte die parlamentarische Kultur Weimars?",
+     "Was wird untersucht?",
+     "Welche Bereiche verbindet sie?",
+     "Wer gehört zu ihren Vertretern?"
+    ],
+    "steps": [
+     "Erkläre den methodischen Ansatz.",
+     "Analysiere ein Fallbeispiel.",
+     "Vergleiche mit älterer Forschung.",
+     "Beurteile den Ertrag."
+    ],
+    "answers": [
+     "als Kommunikation",
+     "Thomas Mergel",
+     "Parlamente, Wahlkämpfe, Protest und Sprache",
+     "Kultur- und Politikgeschichte",
+     "Ute Frevert und Thomas Mergel"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l16": {
+   "de": {
+    "title": "PM2 Ideengeschichte: Texte im Kontext",
+    "theory": "Die Ideengeschichte untersucht politische und gesellschaftliche Ideen. Die Cambridge School (Quentin Skinner, J. G. A. Pocock) liest Texte als Sprechhandlungen im Kontext ihrer Zeit. Die Begriffsgeschichte (Koselleck) verfolgt den Wandel von Grundbegriffen. Beide wenden sich gegen zeitlose Ideen.",
+    "sample": "Skinner deutet Machiavellis Il Principe als Beitrag zu Debatten seiner Zeit über Tugend und Fortuna.",
+    "worked": "Der kontextualistische Ansatz fragt, was Machiavelli mit dem Text tun wollte. So vermeidet man anachronistische Lesarten.",
+    "exercises": [
+     "Erkläre den Ansatz der Cambridge School.",
+     "Analysiere einen Abschnitt aus Il Principe im Kontext.",
+     "Vergleiche Begriffsgeschichte und Cambridge School.",
+     "Untersuche den Wandel eines politischen Grundbegriffs.",
+     "Beurteile die Gefahr anachronistischer Lektüre klassischer Texte."
+    ],
+    "test": [
+     "Wer gehört zur Cambridge School?",
+     "Was ist eine Sprechhandlung?",
+     "Wer schrieb Il Principe?",
+     "Was verfolgt die Begriffsgeschichte?",
+     "Wogegen wenden sich beide Ansätze?"
+    ],
+    "steps": [
+     "Nenne Ansätze und Vertreter.",
+     "Analysiere einen Text im Kontext.",
+     "Vergleiche Methoden.",
+     "Beurteile mögliche Lesarten."
+    ],
+    "answers": [
+     "Quentin Skinner und J. G. A. Pocock",
+     "eine Äußerung, mit der man etwas tut",
+     "Niccolò Machiavelli",
+     "den Wandel von Grundbegriffen",
+     "gegen zeitlose Ideen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l17": {
+   "de": {
+    "title": "PM3 Sozial- und Wirtschaftsgeschichte",
+    "theory": "Die Sozial- und Wirtschaftsgeschichte untersucht Strukturen wie Bevölkerung, Einkommen, Klassen, Arbeit und Konsum. Sie nutzt quantitative Methoden (historische Statistik, Preisreihen, Löhne) und Theorien. Aktuelle Themen sind Ungleichheit (Piketty), Kapitalismusgeschichte und Konsumgesellschaft.",
+    "sample": "Thomas Piketty zeigt in Kapital im 21. Jahrhundert, dass die Vermögensungleichheit nach 1914 sank und seit 1980 wieder steigt.",
+    "worked": "Die Langzeitreihen verbinden Wirtschafts- und Sozialgeschichte. Kritiker hinterfragen Daten und Erklärungen.",
+    "exercises": [
+     "Nenne zentrale Gegenstände der Sozial- und Wirtschaftsgeschichte.",
+     "Analysiere eine historische Lohnreihe.",
+     "Erläutere Pikettys These zur Ungleichheit.",
+     "Erkläre Methoden der historischen Statistik.",
+     "Beurteile Chancen und Grenzen quantitativer Methoden."
+    ],
+    "test": [
+     "Wer schrieb Kapital im 21. Jahrhundert?",
+     "Wann sank die Ungleichheit laut Piketty?",
+     "Welche Methoden nutzt das Fach?",
+     "Was ist eine Preisreihe?",
+     "Welche aktuellen Themen gibt es?"
+    ],
+    "steps": [
+     "Nenne Gegenstände und Methoden.",
+     "Analysiere eine Datenreihe.",
+     "Stelle eine These dar.",
+     "Beurteile quantitative Ansätze."
+    ],
+    "answers": [
+     "Thomas Piketty",
+     "nach 1914",
+     "quantitative Methoden und Theorien",
+     "eine Zeitreihe von Preisen",
+     "Ungleichheit, Kapitalismus und Konsum"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l18": {
+   "de": {
+    "title": "PM4 Wissenschaftsgeschichte",
+    "theory": "Die Wissenschaftsgeschichte fragt, wie Wissen entsteht, sich verbreitet und Gesellschaft prägt. Thomas Kuhn beschrieb Paradigmenwechsel, Ludwik Fleck Denkkollektive. Untersucht werden Labore, Expeditionen, Wissenschaft im Nationalsozialismus und Kolonialismus sowie das Verhältnis von Wissenschaft und Politik.",
+    "sample": "Kuhn deutete den Wechsel vom geozentrischen zum heliozentrischen Weltbild als Paradigmenwechsel.",
+    "worked": "Der Begriff erklärt, dass Wissenschaft nicht nur kumulativ wächst, sondern in Brüchen. Er wurde in viele Fächer übertragen.",
+    "exercises": [
+     "Erkläre Kuhns Begriff Paradigmenwechsel.",
+     "Erläutere Flecks Konzept des Denkkollektivs.",
+     "Analysiere ein Beispiel für Wissenschaft im Kolonialismus.",
+     "Untersuche die Rolle der Wissenschaft im Nationalsozialismus.",
+     "Beurteile die gesellschaftliche Verantwortung der Wissenschaft."
+    ],
+    "test": [
+     "Wer prägte den Begriff Paradigmenwechsel?",
+     "Wer entwickelte das Konzept Denkkollektiv?",
+     "Wächst Wissenschaft nur kumulativ?",
+     "Was untersucht die Wissenschaftsgeschichte?",
+     "Welches Beispiel nutzte Kuhn?"
+    ],
+    "steps": [
+     "Erkläre Grundbegriffe.",
+     "Analysiere ein Fallbeispiel.",
+     "Verbinde Wissenschaft und Politik.",
+     "Beurteile Verantwortung."
+    ],
+    "answers": [
+     "Thomas Kuhn",
+     "Ludwik Fleck",
+     "Nein, auch in Brüchen",
+     "Entstehung, Verbreitung und Wirkung von Wissen",
+     "den Wechsel zum heliozentrischen Weltbild"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l19": {
+   "de": {
+    "title": "PM5 Dimensionen des Religiösen",
+    "theory": "Religionsgeschichte untersucht Glauben, Praxis, Institutionen und Wechselwirkungen von Religion und Gesellschaft. Themen sind Konfessionalisierung, Säkularisierung (und deren Kritik), religiöse Pluralität, Judentum und Islam in Europa sowie Religion in der Moderne. Max Webers Protestantismus-These ist ein klassischer Bezugspunkt.",
+    "sample": "Max Weber sah in der protestantischen Ethik eine Wurzel des Geistes des Kapitalismus.",
+    "worked": "Webers These verbindet religiöse Werte mit wirtschaftlichem Handeln. Sie ist einflussreich, aber empirisch umstritten.",
+    "exercises": [
+     "Erkläre Webers Protestantismus-These.",
+     "Diskutiere die Säkularisierungsthese und ihre Kritik.",
+     "Untersuche religiöse Pluralität in einer europäischen Stadt.",
+     "Erläutere Wechselwirkungen von Religion und Politik im 19. Jahrhundert.",
+     "Beurteile die Bedeutung von Religion für moderne Gesellschaften."
+    ],
+    "test": [
+     "Wer verfasste die Studie über die protestantische Ethik?",
+     "Was behauptet die Säkularisierungsthese?",
+     "Ist Webers These unumstritten?",
+     "Was untersucht die Religionsgeschichte?",
+     "Welche Religionen werden in Europa untersucht?"
+    ],
+    "steps": [
+     "Nenne zentrale Themen.",
+     "Stelle klassische Thesen dar.",
+     "Analysiere ein Beispiel.",
+     "Beurteile Bedeutung."
+    ],
+    "answers": [
+     "Max Weber",
+     "den Bedeutungsverlust der Religion in der Moderne",
+     "Nein",
+     "Glauben, Praxis und Institutionen",
+     "Christentum, Judentum und Islam"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l20": {
+   "de": {
+    "title": "Thema finden und eingrenzen",
+    "theory": "Die Bachelorarbeit (in Frankfurt etwa neun Wochen, 48 000 bis 60 000 Zeichen) entsteht meist aus einem Seminar. Ein gutes Thema verbindet Interesse, zugängliche Quellen, überschaubaren Forschungsstand und eine klare Frage. Die Betreuerin oder der Betreuer hilft bei der Eingrenzung.",
+    "sample": "Aus dem Seminar Frankfurt im Kaiserreich entsteht die Frage: Wie berichtete die Frankfurter Zeitung über den Bergarbeiterstreik 1889?",
+    "worked": "Das Thema ist zeitlich und räumlich eingegrenzt und mit einer zugänglichen Zeitung bearbeitbar. Es erlaubt eine klare Fragestellung.",
+    "exercises": [
+     "Formuliere aus einem Seminarthema drei mögliche Fragestellungen.",
+     "Prüfe die Quellenlage für ein Wunschthema.",
+     "Erstelle ein Exposé mit Frage, Quellen und Gliederung.",
+     "Plane die neun Wochen der Bachelorarbeit in Etappen.",
+     "Bereite ein Gespräch mit der Betreuung vor."
+    ],
+    "test": [
+     "Wie lange dauert die Bachelorarbeit in Frankfurt etwa?",
+     "Wie lang soll sie sein?",
+     "Woraus entsteht das Thema meist?",
+     "Was gehört in ein Exposé?",
+     "Was macht ein gutes Thema aus?"
+    ],
+    "steps": [
+     "Sammle Themenideen aus Seminaren.",
+     "Prüfe Quellen und Forschung.",
+     "Formuliere eine klare Frage.",
+     "Stimme das Thema mit der Betreuung ab."
+    ],
+    "answers": [
+     "etwa neun Wochen",
+     "48 000 bis 60 000 Zeichen",
+     "aus einem Seminar",
+     "Frage, Quellen und Gliederung",
+     "Interesse, Quellen, Forschungsstand und klare Frage"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l21": {
+   "de": {
+    "title": "Forschungsstand und Literaturbericht",
+    "theory": "Der Forschungsstand ordnet die wichtigste Literatur nach Positionen, Ansätzen und Lücken. Er ist keine bloße Aufzählung, sondern zeigt, wo die eigene Arbeit ansetzt. Hilfreich sind Rezensionen (H-Soz-Kult, sehepunkte) und neuere Überblickswerke.",
+    "sample": "Ein Forschungsstand gliedert die Literatur zu Weimar in ältere Strukturdeutungen, neuere Kulturgeschichte und offene Fragen zur Region.",
+    "worked": "Die Gliederung macht Positionen und Lücken sichtbar. Daraus ergibt sich die Begründung der eigenen Fragestellung.",
+    "exercises": [
+     "Unterscheide Literaturliste und Forschungsstand.",
+     "Gliedere die Literatur zu einem Thema nach Positionen.",
+     "Recherchiere Rezensionen auf H-Soz-Kult.",
+     "Formuliere eine Forschungslücke.",
+     "Schreibe einen Absatz zum Forschungsstand."
+    ],
+    "test": [
+     "Was zeigt der Forschungsstand?",
+     "Wo findet man Rezensionen?",
+     "Ist ein Forschungsstand eine Aufzählung?",
+     "Was ergibt sich aus Lücken?",
+     "Wonach gliedert man die Literatur?"
+    ],
+    "steps": [
+     "Sammle die zentrale Literatur.",
+     "Ordne nach Positionen und Ansätzen.",
+     "Benenne Forschungslücken.",
+     "Begründe die eigene Frage."
+    ],
+    "answers": [
+     "Positionen, Ansätze und Lücken",
+     "auf H-Soz-Kult und sehepunkte",
+     "Nein",
+     "die Begründung der eigenen Frage",
+     "nach Positionen, Ansätzen und Lücken"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l22": {
+   "de": {
+    "title": "Archivarbeit",
+    "theory": "Archive bewahren Akten von Behörden, Firmen, Vereinen und Nachlässe. In Hessen sind das Hessische Hauptstaatsarchiv Wiesbaden, das Staatsarchiv Marburg und das Institut für Stadtgeschichte Frankfurt wichtig. Man recherchiert in Findbüchern (z. B. Arcinsys Hessen), bestellt Akten vor und zitiert mit Bestand und Signatur.",
+    "sample": "Zitierbeispiel: Institut für Stadtgeschichte Frankfurt am Main, Magistratsakten, Signatur R 1.234.",
+    "worked": "Archiv, Bestand und Signatur machen die Quelle auffindbar. Ohne diese Angaben ist eine Archivquelle nicht überprüfbar.",
+    "exercises": [
+     "Nenne wichtige Archive in Hessen.",
+     "Recherchiere in einem Online-Findbuch.",
+     "Erkläre die Bestandteile eines Archivzitats.",
+     "Beschreibe den Ablauf eines Archivbesuchs.",
+     "Erläutere Sperrfristen und Datenschutz bei Archivgut."
+    ],
+    "test": [
+     "Wie heißt das Frankfurter Stadtarchiv?",
+     "Was ist ein Findbuch?",
+     "Wie heißt das hessische Archivportal?",
+     "Was gehört in ein Archivzitat?",
+     "Wo liegt das Hessische Hauptstaatsarchiv?"
+    ],
+    "steps": [
+     "Suche Bestände im Findbuch.",
+     "Bestelle die Akten rechtzeitig vor.",
+     "Exzerpiere und fotografiere korrekt.",
+     "Zitiere mit Bestand und Signatur."
+    ],
+    "answers": [
+     "Institut für Stadtgeschichte",
+     "ein Verzeichnis der Archivbestände",
+     "Arcinsys Hessen",
+     "Archiv, Bestand und Signatur",
+     "in Wiesbaden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l23": {
+   "de": {
+    "title": "Schreiben, Überarbeiten und gute wissenschaftliche Praxis",
+    "theory": "Wissenschaftliches Schreiben folgt einer klaren Argumentation: These, Belege, Schlussfolgerung. Überarbeitung prüft Gliederung, Absätze, Sprache und Fußnoten. Gute wissenschaftliche Praxis verlangt korrekte Belege; Plagiate, auch durch ungekennzeichnete KI-Texte, sind schwere Verstöße. Eine eidesstattliche Erklärung wird beigefügt.",
+    "sample": "Ein Absatz beginnt mit einer These, führt zwei Quellenbelege an und schließt mit einer Zwischenfolgerung.",
+    "worked": "Der Aufbau macht die Argumentation nachvollziehbar. Jeder Absatz trägt einen Schritt zur Beantwortung der Frage bei.",
+    "exercises": [
+     "Schreibe einen argumentativen Absatz mit These und Belegen.",
+     "Überarbeite einen Text auf Verständlichkeit.",
+     "Erkläre, was als Plagiat gilt.",
+     "Erläutere Regeln zum Umgang mit KI-Werkzeugen.",
+     "Prüfe eine Arbeit mit einer Checkliste vor der Abgabe."
+    ],
+    "test": [
+     "Was gehört zu einem argumentativen Absatz?",
+     "Was ist ein Plagiat?",
+     "Was wird der Arbeit beigefügt?",
+     "Sind ungekennzeichnete KI-Texte erlaubt?",
+     "Was prüft die Überarbeitung?"
+    ],
+    "steps": [
+     "Gliedere die Argumentation.",
+     "Schreibe eine erste Fassung.",
+     "Überarbeite Struktur und Sprache.",
+     "Prüfe Belege und Erklärung."
+    ],
+    "answers": [
+     "These, Belege und Folgerung",
+     "die Übernahme fremder Gedanken ohne Kennzeichnung",
+     "eine eidesstattliche Erklärung",
+     "Nein",
+     "Gliederung, Sprache und Fußnoten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-3-l24": {
+   "de": {
+    "title": "Mündliche Prüfung und Berufsfelder",
+    "theory": "In einem der Vertiefungsmodule wird mündlich geprüft. Man bereitet Themen mit Literatur und Thesen vor, übt freies Sprechen und Argumentieren. Berufsfelder für Historikerinnen und Historiker sind Wissenschaft, Schule (über Lehramt), Archive, Museen, Medien, Verlage, Politik und Kulturverwaltung; ein Master ist oft der nächste Schritt.",
+    "sample": "Eine Prüfungsfrage lautet: Welche Erklärungen gibt es für das Ende der Weimarer Republik, und wie bewerten Sie sie?",
+    "worked": "Eine gute Antwort ordnet Forschungspositionen, nennt Belege und formuliert ein eigenes begründetes Urteil.",
+    "exercises": [
+     "Bereite drei Prüfungsthemen mit Thesen vor.",
+     "Übe eine fünfminütige freie Darstellung.",
+     "Formuliere Antworten auf mögliche Nachfragen.",
+     "Recherchiere Berufsfelder für Historiker.",
+     "Plane den Übergang in ein Masterstudium oder den Beruf."
+    ],
+    "test": [
+     "Wird in einem Vertiefungsmodul mündlich geprüft?",
+     "Was sollte man vorbereiten?",
+     "Nenne drei Berufsfelder.",
+     "Welcher Abschluss folgt oft?",
+     "Was macht eine gute Prüfungsantwort aus?"
+    ],
+    "steps": [
+     "Wähle und strukturiere Themen.",
+     "Formuliere Thesen mit Belegen.",
+     "Übe freies Sprechen.",
+     "Reflektiere berufliche Ziele."
+    ],
+    "answers": [
+     "Ja",
+     "Themen, Literatur und Thesen",
+     "Archive, Museen, Medien",
+     "der Master",
+     "Forschungspositionen, Belege und eigenes Urteil"
+    ]
+   }
+  }
+ }
+}

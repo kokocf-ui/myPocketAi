@@ -1,0 +1,1002 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "beginner",
+ "grade": "3",
+ "version": "a17b0043026198fc103107978988340df16ecc1bb77905134fd65c631f3ccf4c",
+ "source": "https://deutsches-schulportal.de/content/uploads/2022/06/WeBis_D_M_P-SI_Beschluss_378KMK_23062022.pdf",
+ "sourceTitle": "KMK: Bildungsstandards im Fach Deutsch für den Primarbereich (i. d. F. vom 23.06.2022) und Kerncurriculum Hessen Primarstufe Deutsch. Klasse 3 nach der Abfolge gängiger zugelassener Sprach- und Lesebücher: Wortarten und Zeitformen, Satzglieder, Wortbildung, Rechtschreibstrategien (ableiten, Dehnungs-h, ß), Erzählen und Beschreiben, Fabeln, Gedichte, Sachtexte und Medien; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 3",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Lehrplan, kein offizieller Test und kein Text aus einem Schulbuch. Lies sie, wenn nötig, mit einem Erwachsenen.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Miteinander sprechen und zuhören",
+   "keys": [
+    "eu-year-de-beginner-3-l01",
+    "eu-year-de-beginner-3-l02"
+   ]
+  },
+  {
+   "title": "Wortarten genauer kennenlernen",
+   "keys": [
+    "eu-year-de-beginner-3-l03",
+    "eu-year-de-beginner-3-l04",
+    "eu-year-de-beginner-3-l05",
+    "eu-year-de-beginner-3-l06",
+    "eu-year-de-beginner-3-l07",
+    "eu-year-de-beginner-3-l08"
+   ]
+  },
+  {
+   "title": "Sätze untersuchen",
+   "keys": [
+    "eu-year-de-beginner-3-l09",
+    "eu-year-de-beginner-3-l10",
+    "eu-year-de-beginner-3-l11"
+   ]
+  },
+  {
+   "title": "Richtig schreiben",
+   "keys": [
+    "eu-year-de-beginner-3-l12",
+    "eu-year-de-beginner-3-l13",
+    "eu-year-de-beginner-3-l14",
+    "eu-year-de-beginner-3-l15"
+   ]
+  },
+  {
+   "title": "Wörter bilden und Wortschatz",
+   "keys": [
+    "eu-year-de-beginner-3-l16",
+    "eu-year-de-beginner-3-l17",
+    "eu-year-de-beginner-3-l18"
+   ]
+  },
+  {
+   "title": "Lesen: Fabeln, Gedichte, Sachtexte, Medien",
+   "keys": [
+    "eu-year-de-beginner-3-l19",
+    "eu-year-de-beginner-3-l20",
+    "eu-year-de-beginner-3-l21",
+    "eu-year-de-beginner-3-l22"
+   ]
+  },
+  {
+   "title": "Schreiben: erzählen und beschreiben",
+   "keys": [
+    "eu-year-de-beginner-3-l23",
+    "eu-year-de-beginner-3-l24",
+    "eu-year-de-beginner-3-l25"
+   ]
+  },
+  {
+   "title": "Zum Schluss: Wiederholen",
+   "keys": [
+    "eu-year-de-beginner-3-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-beginner-3-l01": {
+   "de": {
+    "title": "Etwas vortragen und präsentieren",
+    "theory": "Wenn du vor der Klasse etwas vorstellst, bereitest du dich vor: Stichwörter auf Karten schreiben, laut üben, Bilder zeigen. Beim Vortrag stehst du ruhig, schaust die Zuhörer an und sprichst langsam und deutlich. Am Ende dürfen die anderen Fragen stellen.",
+    "sample": "Jonas stellt sein Haustier vor. Auf seinen Karten steht: Name: Flocke – Kaninchen – frisst Heu und Möhren – wohnt im Garten.",
+    "worked": "Jonas liest nicht ab, sondern erzählt frei mit Hilfe der Stichwörter. Die Zuhörer erfahren der Reihe nach das Wichtigste über Flocke.",
+    "exercises": [
+     "Schreibe drei Stichwortkarten zu deinem Hobby.",
+     "Übe deinen Vortrag vor einem Spiegel.",
+     "Was machen gute Zuhörer?",
+     "Formuliere eine Frage zu Jonas’ Vortrag.",
+     "Gib einem Mitschüler ein freundliches Feedback."
+    ],
+    "test": [
+     "Was schreibst du auf die Karten?",
+     "Wie sprichst du beim Vortrag?",
+     "Wohin schaust du?",
+     "Was passiert am Ende?",
+     "Warum liest man nicht alles ab?"
+    ],
+    "steps": [
+     "Sammle die wichtigsten Infos zu deinem Thema.",
+     "Schreibe nur Stichwörter auf Karten.",
+     "Übe laut und sprich frei.",
+     "Achtung: Ganze Sätze ablesen wirkt langweilig – nutze Stichwörter."
+    ],
+    "answers": [
+     "Stichwörter.",
+     "Langsam und deutlich.",
+     "Zu den Zuhörern.",
+     "Die anderen stellen Fragen.",
+     "Frei sprechen ist lebendiger."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l02": {
+   "de": {
+    "title": "Streit lösen mit Ich-Botschaften",
+    "theory": "Bei einem Streit hilft eine Ich-Botschaft: Ich sage, wie es mir geht, statt den anderen zu beschuldigen. „Ich bin traurig, weil du mich nicht mitspielen lässt.“ statt „Du bist gemein!“ So kann man besser zuhören und eine Lösung finden.",
+    "sample": "Ella: „Ich ärgere mich, weil du meinen Stift genommen hast, ohne zu fragen. Bitte frag mich nächstes Mal.“",
+    "worked": "Ella sagt, was sie fühlt (ich ärgere mich), warum (Stift ohne Fragen genommen) und was sie sich wünscht (fragen). Das klingt nicht wie ein Angriff.",
+    "exercises": [
+     "Verwandle in eine Ich-Botschaft: „Du nervst!“",
+     "Nenne drei Gefühlswörter.",
+     "Spiele eine Streitsituation mit einer Lösung.",
+     "Was ist eine Du-Botschaft?",
+     "Schreibe einen Wunsch für die Klasse auf."
+    ],
+    "test": [
+     "Was ist eine Ich-Botschaft?",
+     "Welche drei Teile hat Ellas Satz?",
+     "Ist „Du bist gemein!“ eine Ich-Botschaft?",
+     "Warum hilft eine Ich-Botschaft?",
+     "Nenne ein Gefühlswort."
+    ],
+    "steps": [
+     "Sage zuerst, wie du dich fühlst: Ich bin …",
+     "Sage dann den Grund: weil …",
+     "Sage am Ende, was du dir wünschst: Bitte …",
+     "Achtung: Keine Schimpfwörter und keine Vorwürfe mit „Du bist …“."
+    ],
+    "answers": [
+     "Ein Satz, in dem ich sage, wie es mir geht.",
+     "Gefühl, Grund, Wunsch.",
+     "Nein, eine Du-Botschaft.",
+     "Der andere fühlt sich nicht angegriffen.",
+     "Zum Beispiel traurig."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l03": {
+   "de": {
+    "title": "Nomen: konkret und abstrakt",
+    "theory": "Manche Nomen bezeichnen Dinge, die man anfassen kann (Tisch, Hund). Andere bezeichnen Gefühle oder Gedanken, die man nicht anfassen kann (Freude, Mut, Angst). Auch sie sind Nomen und werden großgeschrieben – man kann einen Artikel davorsetzen: die Freude.",
+    "sample": "Die Freude war groß, als der Hund zurückkam. Lena zeigte viel Mut.",
+    "worked": "Hund kann man sehen und anfassen. Freude und Mut nicht – trotzdem sind es Nomen: die Freude, der Mut.",
+    "exercises": [
+     "Finde drei Gefühls-Nomen.",
+     "Konkret oder abstrakt: Hoffnung?",
+     "Setze den Artikel: ___ Angst.",
+     "Schreibe einen Satz mit „Glück“.",
+     "Unterstreiche die Nomen: Ihre Wut verflog schnell."
+    ],
+    "test": [
+     "Sind Gefühle Nomen?",
+     "Wie erkennst du sie?",
+     "Ist „Mut“ konkret oder abstrakt?",
+     "Wie schreibt man „Freude“?",
+     "Nenne ein konkretes Nomen."
+    ],
+    "steps": [
+     "Kann ich einen Artikel davorsetzen (der, die, das)?",
+     "Wenn ja, ist es ein Nomen.",
+     "Dann schreibe es groß, auch wenn man es nicht anfassen kann.",
+     "Achtung: „Angst haben“ – Angst ist ein Nomen und wird großgeschrieben."
+    ],
+    "answers": [
+     "Ja.",
+     "Mit einem Artikel: die Freude.",
+     "Abstrakt.",
+     "Groß.",
+     "Zum Beispiel Tisch."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l04": {
+   "de": {
+    "title": "Die vier Fälle: Wer? Wessen? Wem? Wen?",
+    "theory": "Nomen verändern sich im Satz. Mit Fragen finden wir den Fall: Wer oder was? (Nominativ) – Wessen? (Genitiv) – Wem? (Dativ) – Wen oder was? (Akkusativ). Der Artikel zeigt den Fall: der Hund, des Hundes, dem Hund, den Hund.",
+    "sample": "Der Hund bellt. Das ist der Ball des Hundes. Ich gebe dem Hund Futter. Ich streichle den Hund.",
+    "worked": "Wer bellt? der Hund (Nominativ). Wessen Ball? des Hundes (Genitiv). Wem gebe ich Futter? dem Hund (Dativ). Wen streichle ich? den Hund (Akkusativ).",
+    "exercises": [
+     "Frage nach dem Nomen: Ich besuche den Opa.",
+     "Frage: Die Katze schläft.",
+     "Setze ein: Ich helfe ___ Mutter.",
+     "Setze ein: Das ist das Fahrrad ___ Bruders.",
+     "Bilde alle vier Fälle von „der Baum“."
+    ],
+    "test": [
+     "Wie fragt man nach dem Nominativ?",
+     "Wie fragt man nach dem Dativ?",
+     "Welcher Fall: den Hund?",
+     "Welcher Fall: des Hundes?",
+     "Setze ein: Ich sehe ___ Mond."
+    ],
+    "steps": [
+     "Suche das Verb und frage: Wer? Wessen? Wem? Wen?",
+     "Die Antwort zeigt dir den Fall.",
+     "Passe den Artikel an.",
+     "Achtung: „dem“ und „den“ nicht verwechseln – frage genau wem oder wen."
+    ],
+    "answers": [
+     "Wer oder was?",
+     "Wem?",
+     "Akkusativ.",
+     "Genitiv.",
+     "den."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l05": {
+   "de": {
+    "title": "Pronomen ersetzen Nomen",
+    "theory": "Pronomen (Fürwörter) stehen für ein Nomen: ich, du, er, sie, es, wir, ihr, sie. So vermeiden wir Wiederholungen. Besitzanzeigende Pronomen zeigen, wem etwas gehört: mein, dein, sein, ihr, unser, euer.",
+    "sample": "Lisa hat einen Hund. Sie geht jeden Tag mit ihm spazieren. Ihr Hund heißt Bello.",
+    "worked": "Statt „Lisa … Lisa“ steht „sie“. Statt „mit dem Hund“ steht „mit ihm“. „Ihr Hund“ zeigt: Der Hund gehört Lisa.",
+    "exercises": [
+     "Ersetze: Tom isst. Tom lacht.",
+     "Setze ein: Das ist ___ Buch (gehört mir).",
+     "Finde die Pronomen: Wir besuchen euch morgen.",
+     "Verbessere: Oma backt. Oma singt. Oma tanzt.",
+     "Setze ein: Die Kinder holen ___ Räder."
+    ],
+    "test": [
+     "Wofür stehen Pronomen?",
+     "Nenne drei Personalpronomen.",
+     "Was zeigt „mein“?",
+     "Ersetze „die Katze“ durch ein Pronomen.",
+     "Warum verwenden wir Pronomen?"
+    ],
+    "steps": [
+     "Suche ein Nomen, das sich oft wiederholt.",
+     "Ersetze es ab dem zweiten Mal durch ein Pronomen.",
+     "Prüfe, ob klar bleibt, wer gemeint ist.",
+     "Achtung: Zu viele Pronomen machen den Text unklar – nenne das Nomen ab und zu wieder."
+    ],
+    "answers": [
+     "Für ein Nomen.",
+     "ich, du, er.",
+     "Dass mir etwas gehört.",
+     "sie.",
+     "Um Wiederholungen zu vermeiden."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l06": {
+   "de": {
+    "title": "Adjektive steigern",
+    "theory": "Adjektive kann man steigern: Grundstufe (groß), Vergleichsstufe (größer), Höchststufe (am größten). Bei Vergleichen sagen wir „so groß wie“ (gleich) oder „größer als“ (verschieden). Einige Adjektive steigern unregelmäßig: gut – besser – am besten.",
+    "sample": "Der Hund ist so schnell wie die Katze. Das Pferd ist schneller als der Hund. Der Gepard ist am schnellsten.",
+    "worked": "Gleich schnell: so … wie. Verschieden: schneller als. Der Gepard ist von allen am schnellsten (Höchststufe).",
+    "exercises": [
+     "Steigere: klein.",
+     "Steigere: viel.",
+     "Setze ein: Tim ist größer ___ Ben.",
+     "Setze ein: Lea ist so alt ___ Mia.",
+     "Vergleiche drei Tiere nach ihrer Größe."
+    ],
+    "test": [
+     "Wie heißen die drei Stufen?",
+     "Steigere „gut“.",
+     "„als“ oder „wie“: größer ___ ?",
+     "„als“ oder „wie“: so groß ___ ?",
+     "Was ist die Höchststufe von „schnell“?"
+    ],
+    "steps": [
+     "Grundstufe: wie etwas ist.",
+     "Vergleichsstufe: -er + als.",
+     "Höchststufe: am …-sten.",
+     "Achtung: Nicht „größer wie“ sagen – richtig ist „größer als“."
+    ],
+    "answers": [
+     "Grundstufe, Vergleichsstufe, Höchststufe.",
+     "gut, besser, am besten.",
+     "als.",
+     "wie.",
+     "am schnellsten."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l07": {
+   "de": {
+    "title": "Zeitformen: Präsens und Präteritum",
+    "theory": "Verben zeigen, wann etwas passiert. Präsens (Gegenwart): Ich spiele jetzt. Präteritum (1. Vergangenheit): Ich spielte gestern. Das Präteritum benutzen wir vor allem beim schriftlichen Erzählen. Viele Verben ändern sich stark: gehen – ging, singen – sang.",
+    "sample": "Heute laufe ich zur Schule. Gestern lief ich zur Schule. Ich sang ein Lied.",
+    "worked": "laufe (Präsens) → lief (Präteritum). Das ist ein starkes Verb, weil sich der Selbstlaut ändert. Schwache Verben bekommen -te: spielen → spielte.",
+    "exercises": [
+     "Setze ins Präteritum: ich lache.",
+     "Setze ins Präteritum: er kommt.",
+     "Setze ins Präsens: wir schwammen.",
+     "Schreibe drei Sätze über gestern im Präteritum.",
+     "Finde das Präteritum von „sehen“."
+    ],
+    "test": [
+     "Was ist das Präsens?",
+     "Was ist das Präteritum?",
+     "Präteritum von „gehen“?",
+     "Präteritum von „spielen“?",
+     "Wann benutzen wir das Präteritum oft?"
+    ],
+    "steps": [
+     "Überlege: Passiert es jetzt oder ist es vorbei?",
+     "Für vorbei: Bilde das Präteritum (-te oder neuer Selbstlaut).",
+     "Lies den Satz laut und prüfe.",
+     "Achtung: Nicht „ich gehte“ – starke Verben musst du dir merken: ich ging."
+    ],
+    "answers": [
+     "Die Gegenwart.",
+     "Die Vergangenheit.",
+     "ging.",
+     "spielte.",
+     "Beim schriftlichen Erzählen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l08": {
+   "de": {
+    "title": "Zeitformen: Perfekt und Futur",
+    "theory": "Das Perfekt benutzen wir beim mündlichen Erzählen: Ich habe gespielt. Ich bin gelaufen. Es wird mit „haben“ oder „sein“ gebildet. Das Futur zeigt die Zukunft: Ich werde morgen spielen.",
+    "sample": "Am Wochenende habe ich einen Kuchen gebacken. Dann bin ich zu Oma gefahren. Morgen werde ich ins Kino gehen.",
+    "worked": "habe gebacken, bin gefahren: Perfekt (Bewegung oft mit „sein“). werde gehen: Futur, die Zukunft.",
+    "exercises": [
+     "Bilde das Perfekt: ich male.",
+     "Bilde das Perfekt: wir rennen.",
+     "Bilde das Futur: du liest.",
+     "Erzähle mündlich im Perfekt von gestern.",
+     "„haben“ oder „sein“: Ich ___ geschwommen."
+    ],
+    "test": [
+     "Wann benutzen wir das Perfekt?",
+     "Mit welchen Hilfsverben wird es gebildet?",
+     "Bilde das Futur von „ich spiele“.",
+     "Perfekt von „fahren“ mit ich?",
+     "Was zeigt das Futur?"
+    ],
+    "steps": [
+     "Wähle das Hilfsverb: haben oder sein.",
+     "Setze das Partizip ans Satzende (gespielt, gelaufen).",
+     "Für die Zukunft: werden + Grundform.",
+     "Achtung: Verben der Bewegung bilden das Perfekt meist mit „sein“."
+    ],
+    "answers": [
+     "Beim mündlichen Erzählen.",
+     "haben oder sein.",
+     "Ich werde spielen.",
+     "Ich bin gefahren.",
+     "Die Zukunft."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l09": {
+   "de": {
+    "title": "Subjekt und Prädikat",
+    "theory": "Das Prädikat ist das Verb im Satz. Es sagt, was geschieht. Das Subjekt finden wir mit der Frage „Wer oder was?“. Subjekt und Prädikat bilden den Satzkern. Das Prädikat passt sich dem Subjekt an.",
+    "sample": "Die Kinder bauen eine Sandburg.",
+    "worked": "Was tun sie? bauen → Prädikat. Wer baut? die Kinder → Subjekt. Weil das Subjekt Mehrzahl ist, heißt es „bauen“.",
+    "exercises": [
+     "Unterstreiche das Prädikat: Der Vogel singt.",
+     "Finde das Subjekt: Morgen kommt mein Onkel.",
+     "Bilde einen Satz mit Subjekt und Prädikat.",
+     "Passe an: Die Hunde (bellen).",
+     "Finde Subjekt und Prädikat: Im Herbst fallen die Blätter."
+    ],
+    "test": [
+     "Was ist das Prädikat?",
+     "Mit welcher Frage findest du das Subjekt?",
+     "Subjekt in: Lisa liest.",
+     "Prädikat in: Lisa liest.",
+     "Was bilden Subjekt und Prädikat?"
+    ],
+    "steps": [
+     "Suche zuerst das Verb: Das ist das Prädikat.",
+     "Frage: Wer oder was tut das?",
+     "Die Antwort ist das Subjekt.",
+     "Achtung: Das Subjekt steht nicht immer am Anfang (Morgen kommt mein Onkel)."
+    ],
+    "answers": [
+     "Das Verb, das sagt, was geschieht.",
+     "Wer oder was?",
+     "Lisa.",
+     "liest.",
+     "Den Satzkern."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l10": {
+   "de": {
+    "title": "Objekte und Ergänzungen",
+    "theory": "Viele Sätze brauchen noch eine Ergänzung (Objekt). Mit „Wen oder was?“ fragen wir nach dem Akkusativobjekt, mit „Wem?“ nach dem Dativobjekt. Mit den Fragen wann, wo, wie und warum finden wir genauere Angaben.",
+    "sample": "Oma schenkt dem Kind am Sonntag ein Buch.",
+    "worked": "Wer schenkt? Oma (Subjekt). Was tut sie? schenkt (Prädikat). Wem? dem Kind (Dativobjekt). Was? ein Buch (Akkusativobjekt). Wann? am Sonntag.",
+    "exercises": [
+     "Finde das Akkusativobjekt: Ich esse einen Apfel.",
+     "Finde das Dativobjekt: Er hilft seiner Schwester.",
+     "Frage nach „im Garten“: Wir spielen im Garten.",
+     "Erweitere: Ich lese (wann? wo?).",
+     "Bestimme alle Satzglieder: Tim gibt dem Hund einen Knochen."
+    ],
+    "test": [
+     "Wie fragst du nach dem Akkusativobjekt?",
+     "Wie fragst du nach dem Dativobjekt?",
+     "Was fragst du für eine Zeitangabe?",
+     "Finde: Ich sehe den Mond.",
+     "Wem schenkt Oma das Buch?"
+    ],
+    "steps": [
+     "Finde zuerst Prädikat und Subjekt.",
+     "Frage weiter: Wen oder was? Wem?",
+     "Frage nach wann, wo, wie, warum.",
+     "Achtung: Stelle die Frage immer mit dem Verb: Wen sehe ich?"
+    ],
+    "answers": [
+     "Wen oder was?",
+     "Wem?",
+     "Wann?",
+     "den Mond.",
+     "Dem Kind."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l11": {
+   "de": {
+    "title": "Sätze verbinden: und, oder, weil, dass",
+    "theory": "Mit Bindewörtern (Konjunktionen) verbinden wir Sätze. Bei und, oder, aber bleibt alles gleich. Bei weil, dass, wenn, als rutscht das Verb ans Ende. Vor aber, weil, dass steht ein Komma.",
+    "sample": "Ich bleibe zu Hause, weil es regnet. Ich weiß, dass du kommst. Ich spiele Fußball und mein Bruder liest.",
+    "worked": "weil es regnet: Das Verb „regnet“ steht am Ende. Vor weil und dass steht ein Komma. Bei „und“ braucht man meist kein Komma.",
+    "exercises": [
+     "Verbinde mit weil: Ich bin müde. Ich habe schlecht geschlafen.",
+     "Verbinde mit dass: Ich hoffe. Du kommst.",
+     "Verbinde mit aber: Es ist kalt. Wir gehen raus.",
+     "Setze das Komma: Ich esse Eis weil es heiß ist.",
+     "Schreibe einen Satz mit „wenn“."
+    ],
+    "test": [
+     "Wo steht das Verb nach „weil“?",
+     "Steht vor „weil“ ein Komma?",
+     "Verbinde: Ich lache. Es ist lustig. (weil)",
+     "Nenne zwei Bindewörter.",
+     "Braucht man vor „und“ meist ein Komma?"
+    ],
+    "steps": [
+     "Wähle das passende Bindewort.",
+     "Setze vor weil, dass, aber ein Komma.",
+     "Bei weil, dass, wenn schiebst du das Verb ans Ende.",
+     "Achtung: Nicht „weil es ist kalt“ – richtig ist „weil es kalt ist“."
+    ],
+    "answers": [
+     "Am Ende.",
+     "Ja.",
+     "Ich lache, weil es lustig ist.",
+     "und, weil.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l12": {
+   "de": {
+    "title": "Ableiten: ä oder e, äu oder eu",
+    "theory": "Ob man ä oder e schreibt, findest du durch Ableiten: Gibt es ein verwandtes Wort mit a, schreibst du ä. Häuser kommt von Haus, darum äu. Gibt es kein Wort mit a oder au, schreibst du e oder eu.",
+    "sample": "Die Bäume vor den Häusern tragen Äpfel. Ich freue mich.",
+    "worked": "Bäume ← Baum, Häuser ← Haus, Äpfel ← Apfel: darum ä/äu. „freuen“ hat kein verwandtes Wort mit au, darum eu.",
+    "exercises": [
+     "ä oder e: H_nde (Hand).",
+     "äu oder eu: L_te.",
+     "ä oder e: F_lder.",
+     "Leite ab: Gläser.",
+     "äu oder eu: tr_men (Traum)."
+    ],
+    "test": [
+     "Wie findest du heraus, ob man ä schreibt?",
+     "Woher kommt „Häuser“?",
+     "Schreibt man „Leute“ mit eu oder äu?",
+     "Leite ab: Wälder.",
+     "ä oder e: K_lte (kalt)."
+    ],
+    "steps": [
+     "Höre: Klingt es wie e oder eu?",
+     "Suche ein verwandtes Wort mit a oder au.",
+     "Findest du eins, schreibe ä oder äu; sonst e oder eu.",
+     "Achtung: Ein paar Wörter wie „Bär“ oder „Käse“ musst du dir merken."
+    ],
+    "answers": [
+     "Durch ein verwandtes Wort mit a.",
+     "Von Haus.",
+     "Mit eu.",
+     "Wald.",
+     "ä (Kälte)."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l13": {
+   "de": {
+    "title": "Wörter mit Dehnungs-h",
+    "theory": "Manchmal steht nach einem langen Selbstlaut ein h, das man nicht hört: fahren, Uhr, Zahn, wohnen. Es steht oft vor l, m, n, r. Diese Wörter sind Merkwörter. Das h bleibt in der ganzen Wortfamilie: fahren, Fahrer, Fahrt.",
+    "sample": "Ich fahre mit der Bahn. Der Zahnarzt wohnt in unserer Straße.",
+    "worked": "fahre, Bahn, Zahn, wohnt: langes a oder o, danach ein stummes h und dann r, n. Das h hört man nicht, man muss es sich merken.",
+    "exercises": [
+     "Finde drei Wörter mit „ah“.",
+     "Schreibe die Wortfamilie von „wohnen“.",
+     "Ergänze h oder nicht: Za_l, Ba_n.",
+     "Lege Merkwörter-Kärtchen an.",
+     "Schreibe einen Satz mit „Uhr“ und „Jahr“."
+    ],
+    "test": [
+     "Hört man das Dehnungs-h?",
+     "Vor welchen Buchstaben steht es oft?",
+     "Schreibe „Fahrt“ richtig.",
+     "Gehört „Wohnung“ zur Familie „wohnen“?",
+     "Ergänze: Hu_n (Tier)."
+    ],
+    "steps": [
+     "Sprich das Wort: Ist der Selbstlaut lang?",
+     "Folgt l, m, n oder r, kann ein h dazwischen stehen.",
+     "Prüfe im Wörterbuch und merke dir das Wort.",
+     "Achtung: Nicht jedes lange Wort hat ein h (Hose, Name)."
+    ],
+    "answers": [
+     "Nein.",
+     "Vor l, m, n, r.",
+     "Fahrt.",
+     "Ja.",
+     "Huhn."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l14": {
+   "de": {
+    "title": "s, ss oder ß",
+    "theory": "Nach einem langen Selbstlaut oder ei, au, eu schreiben wir ß, wenn das s scharf (stimmlos) klingt: Straße, groß, heißen. Nach einem kurzen Selbstlaut schreiben wir ss: Wasser, Kuss, essen. Klingt das s weich (summend), schreiben wir s: Hose, Rose.",
+    "sample": "Auf der Straße fließt Wasser. Die Rose ist groß.",
+    "worked": "Straße, groß, fließt: langer Laut vor scharfem s → ß. Wasser: kurzes a → ss. Rose: weiches, summendes s → s.",
+    "exercises": [
+     "ss oder ß: Fu_ (am Bein).",
+     "ss oder ß: Ta_e.",
+     "s oder ß: Ha_e (Tier).",
+     "Verlängere: Gruß.",
+     "Schreibe drei Wörter mit ß."
+    ],
+    "test": [
+     "Wann schreibt man ß?",
+     "Wann schreibt man ss?",
+     "Ergänze: Wa_er.",
+     "Ergänze: gro_.",
+     "Wie klingt das s in „Rose“?"
+    ],
+    "steps": [
+     "Höre, ob der Selbstlaut davor lang oder kurz ist.",
+     "Kurz → ss. Lang und scharfes s → ß.",
+     "Summendes s → einfaches s.",
+     "Achtung: Verlängere bei Unsicherheit: Gruß → grüßen (scharf) → ß."
+    ],
+    "answers": [
+     "Nach langem Selbstlaut bei scharfem s.",
+     "Nach kurzem Selbstlaut.",
+     "Wasser.",
+     "groß.",
+     "Weich, summend."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l15": {
+   "de": {
+    "title": "Großschreibung: Satzanfang, Nomen, Anrede",
+    "theory": "Groß schreiben wir: das erste Wort im Satz, alle Nomen und Namen und die höfliche Anrede Sie, Ihnen, Ihr. Auch Verben und Adjektive mit Artikel können zu Nomen werden: das Lesen, beim Spielen.",
+    "sample": "Liebe Frau Weber, vielen Dank für Ihre Hilfe beim Basteln.",
+    "worked": "Liebe (Satzanfang), Frau Weber (Name), Dank, Hilfe (Nomen), Ihre (höfliche Anrede), Basteln (mit „beim“ wird das Verb zum Nomen).",
+    "exercises": [
+     "Verbessere: am montag besucht uns herr maier.",
+     "Schreibe höflich: Haben ___ Zeit?",
+     "Finde das Nomen: Das Malen macht Spaß.",
+     "Schreibe groß oder klein: Wir gehen (S/s)chwimmen.",
+     "Schreibe einen Brief an eine Lehrerin mit „Sie“."
+    ],
+    "test": [
+     "Was schreiben wir groß?",
+     "Wie schreibt man die höfliche Anrede?",
+     "Ist „Lesen“ in „beim Lesen“ groß?",
+     "Verbessere: das schwimmen ist toll.",
+     "Werden Namen großgeschrieben?"
+    ],
+    "steps": [
+     "Prüfe: Satzanfang? Nomen? Name?",
+     "Steht ein Artikel oder beim, zum davor, wird es ein Nomen.",
+     "Höfliche Anrede an Erwachsene: Sie, Ihnen, Ihr groß.",
+     "Achtung: „wir gehen schwimmen“ – hier ist schwimmen ein Verb und klein."
+    ],
+    "answers": [
+     "Satzanfang, Nomen, Namen, höfliche Anrede.",
+     "Groß: Sie, Ihnen, Ihr.",
+     "Ja.",
+     "Das Schwimmen ist toll.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l16": {
+   "de": {
+    "title": "Wortfelder: genauer erzählen",
+    "theory": "Ein Wortfeld sind Wörter mit ähnlicher Bedeutung, zum Beispiel für „gehen“: laufen, rennen, schleichen, spazieren, stolpern. Mit passenden Wörtern wird ein Text genauer und spannender.",
+    "sample": "Der Dieb schlich durch den Flur. Plötzlich rannte er los. Der Polizist stolperte über eine Kiste.",
+    "worked": "Statt dreimal „ging“ stehen schlich, rannte, stolperte. Jetzt sieht man genau, wie sich die Figuren bewegen.",
+    "exercises": [
+     "Sammle fünf Wörter für „sagen“.",
+     "Ersetze „gehen“: Die Schnecke ___ über das Blatt.",
+     "Sammle Wörter für „schön“.",
+     "Verbessere: Er sagte. Sie sagte. Er sagte.",
+     "Male ein Wortfeld als Baum."
+    ],
+    "test": [
+     "Was ist ein Wortfeld?",
+     "Nenne zwei Wörter für „gehen“.",
+     "Warum benutzen wir Wortfelder?",
+     "Welches Wort passt: Die Maus ___ leise (schleicht/stampft)?",
+     "Nenne ein Wort für „sagen“."
+    ],
+    "steps": [
+     "Suche ein Wort, das sich oft wiederholt.",
+     "Sammle ähnliche Wörter.",
+     "Wähle das, das am genauesten passt.",
+     "Achtung: Nicht jedes Wort passt überall – ein Elefant schleicht eher nicht."
+    ],
+    "answers": [
+     "Wörter mit ähnlicher Bedeutung.",
+     "rennen, schleichen.",
+     "Damit Texte genauer werden.",
+     "schleicht.",
+     "rufen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l17": {
+   "de": {
+    "title": "Vorsilben und Nachsilben",
+    "theory": "Mit Vorsilben verändern wir die Bedeutung von Verben: fahren – abfahren, losfahren, verfahren. Mit Nachsilben bilden wir neue Wörter: -ung, -heit, -keit machen Nomen (Wohnung, Freiheit); -ig, -lich, -bar machen Adjektive (sonnig, freundlich, essbar).",
+    "sample": "Der Zug fährt ab. Unsere Wohnung ist hell. Das Wetter ist sonnig.",
+    "worked": "ab + fahren = abfahren (neue Bedeutung). wohnen + -ung = Wohnung (Nomen, groß). Sonne + -ig = sonnig (Adjektiv, klein).",
+    "exercises": [
+     "Bilde Verben mit „ver-“: ___laufen.",
+     "Bilde Nomen mit -ung: hoffen.",
+     "Bilde Adjektive mit -lich: Freund.",
+     "Bilde Nomen mit -keit: freundlich.",
+     "Finde drei Verben mit „auf-“."
+    ],
+    "test": [
+     "Was machen Vorsilben?",
+     "Welche Nachsilben bilden Nomen?",
+     "Bilde ein Adjektiv aus „Wind“.",
+     "Wird „Freiheit“ groß- oder kleingeschrieben?",
+     "Bilde: ab + schreiben."
+    ],
+    "steps": [
+     "Suche den Wortstamm.",
+     "Füge eine Vor- oder Nachsilbe an.",
+     "Prüfe die Wortart: -ung/-heit/-keit → Nomen, groß.",
+     "Achtung: -ig und -lich machen Adjektive – die schreibt man klein."
+    ],
+    "answers": [
+     "Sie verändern die Bedeutung.",
+     "-ung, -heit, -keit.",
+     "windig.",
+     "Groß.",
+     "abschreiben."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l18": {
+   "de": {
+    "title": "Redensarten und Sprichwörter",
+    "theory": "Redensarten meinen etwas anderes, als die Wörter sagen. „Tomaten auf den Augen haben“ heißt: etwas nicht sehen. Sprichwörter geben einen Rat: „Übung macht den Meister.“ Man versteht sie nur, wenn man die übertragene Bedeutung kennt.",
+    "sample": "Als Paul seine Brille suchte, die auf seinem Kopf saß, lachte Mia: „Du hast wohl Tomaten auf den Augen!“",
+    "worked": "Paul hat keine echten Tomaten auf den Augen. Mia meint: Er sieht etwas nicht, obwohl es ganz nah ist.",
+    "exercises": [
+     "Was bedeutet „jemandem einen Bären aufbinden“?",
+     "Erkläre: „Übung macht den Meister.“",
+     "Male eine Redensart wörtlich.",
+     "Was bedeutet „sich kein Bein ausreißen“?",
+     "Sammle Redensarten in deiner Familie."
+    ],
+    "test": [
+     "Was ist eine Redensart?",
+     "Was bedeutet „Tomaten auf den Augen haben“?",
+     "Was gibt ein Sprichwort?",
+     "Hat Paul echte Tomaten auf den Augen?",
+     "Was bedeutet „Daumen drücken“?"
+    ],
+    "steps": [
+     "Lies die Redensart langsam und genau.",
+     "Frage dich: Kann das wörtlich stimmen?",
+     "Suche die übertragene Bedeutung aus der Situation.",
+     "Achtung: Redensarten nicht wörtlich nehmen."
+    ],
+    "answers": [
+     "Ein Ausdruck mit übertragener Bedeutung.",
+     "Etwas nicht sehen.",
+     "Einen Rat.",
+     "Nein.",
+     "Jemandem Glück wünschen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l19": {
+   "de": {
+    "title": "Fabeln: Tiere mit einer Lehre",
+    "theory": "In Fabeln sprechen und handeln Tiere wie Menschen. Jedes Tier hat eine typische Eigenschaft: Der Fuchs ist schlau, der Löwe stark, die Ameise fleißig. Am Ende steht eine Lehre (Moral), die etwas über Menschen sagt.",
+    "sample": "Eine Grille sang den ganzen Sommer. Die Ameise sammelte Vorräte. Im Winter hatte die Grille Hunger und bat die Ameise um Essen. Lehre: Wer vorsorgt, muss später nicht leiden.",
+    "worked": "Die Tiere handeln wie Menschen: Die Ameise ist fleißig, die Grille sorglos. Die Lehre gilt auch für uns: rechtzeitig vorsorgen.",
+    "exercises": [
+     "Nenne die Tiere und ihre Eigenschaften.",
+     "Formuliere die Lehre mit eigenen Worten.",
+     "Welche Eigenschaft hat oft der Fuchs?",
+     "Erfinde eine kurze Fabel mit zwei Tieren.",
+     "Wo steht die Lehre?"
+    ],
+    "test": [
+     "Wer handelt in Fabeln?",
+     "Was steht am Ende einer Fabel?",
+     "Wie ist die Ameise?",
+     "Was passiert der Grille im Winter?",
+     "Wofür steht der Löwe oft?"
+    ],
+    "steps": [
+     "Suche die Tiere und ihre Eigenschaften.",
+     "Überlege, was passiert und warum.",
+     "Formuliere die Lehre als Rat für Menschen.",
+     "Achtung: Die Lehre betrifft Menschen, nicht nur Tiere."
+    ],
+    "answers": [
+     "Tiere wie Menschen.",
+     "Eine Lehre.",
+     "Fleißig.",
+     "Sie hat Hunger.",
+     "Für Stärke."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l20": {
+   "de": {
+    "title": "Gedichte vortragen und gestalten",
+    "theory": "Gedichte haben Verse, Strophen und oft Reime. Es gibt verschiedene Reimarten: Paarreim (aabb) und Kreuzreim (abab). Beim Vortragen achten wir auf Pausen, Betonung und Lautstärke. Wir können Gedichte auch mit Bildern oder Geräuschen gestalten.",
+    "sample": "Im Winter liegt der Schnee so weich, (a) / die Bäume tragen weiße Hauben, (b) / es knirscht und glitzert überall, (c) / gefroren ist der kleine Teich. (a)",
+    "worked": "weich und Teich reimen sich, aber nicht Zeile 2 und 3. Beim Vortrag sprechen wir ruhig und machen nach jeder Zeile eine kleine Pause.",
+    "exercises": [
+     "Finde Reimwörter zu „Schnee“.",
+     "Bestimme die Reimart eines Gedichts aus deinem Lesebuch.",
+     "Trage das Gedicht leise und dann laut vor.",
+     "Schreibe ein Elfchen über den Winter.",
+     "Gestalte das Gedicht mit einem Bild."
+    ],
+    "test": [
+     "Was ist ein Paarreim?",
+     "Was ist ein Kreuzreim?",
+     "Worauf achtest du beim Vortrag?",
+     "Was reimt sich im Beispiel?",
+     "Was ist eine Strophe?"
+    ],
+    "steps": [
+     "Lies das Gedicht und markiere die Reimwörter.",
+     "Gib gleichen Reimen gleiche Buchstaben (a, b).",
+     "Übe den Vortrag mit Pausen und Betonung.",
+     "Achtung: Nicht zu schnell lesen – Gedichte brauchen Pausen."
+    ],
+    "answers": [
+     "aabb.",
+     "abab.",
+     "Pausen, Betonung, Lautstärke.",
+     "weich und Teich.",
+     "Mehrere Verse zusammen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l21": {
+   "de": {
+    "title": "Sachtexte erschließen: Informationen finden",
+    "theory": "Bei Sachtexten helfen Lesestrategien: Überschrift lesen, Vermutungen anstellen, Schlüsselwörter markieren, unbekannte Wörter klären, Abschnitte zusammenfassen. Auch Bilder und Tabellen enthalten Informationen.",
+    "sample": "Fledermäuse jagen nachts. Sie stoßen Rufe aus, die wir nicht hören. Das Echo zeigt ihnen, wo Insekten fliegen. Tagsüber hängen sie kopfüber und schlafen.",
+    "worked": "Schlüsselwörter: nachts jagen, Rufe, Echo, kopfüber schlafen. Zusammenfassung: Fledermäuse jagen nachts mit Hilfe des Echos.",
+    "exercises": [
+     "Markiere drei Schlüsselwörter.",
+     "Fasse den Text in einem Satz zusammen.",
+     "Kläre: Was ist ein Echo?",
+     "Schreibe zwei Fragen an den Text.",
+     "Gestalte ein Plakat über Fledermäuse."
+    ],
+    "test": [
+     "Wann jagen Fledermäuse?",
+     "Wie finden sie Insekten?",
+     "Wie schlafen sie?",
+     "Was sind Schlüsselwörter?",
+     "Wozu dient eine Zusammenfassung?"
+    ],
+    "steps": [
+     "Lies die Überschrift und vermute, worum es geht.",
+     "Lies abschnittsweise und markiere Schlüsselwörter.",
+     "Fasse jeden Abschnitt in einem Satz zusammen.",
+     "Achtung: Markiere nicht alles – nur das Wichtigste."
+    ],
+    "answers": [
+     "Nachts.",
+     "Mit dem Echo ihrer Rufe.",
+     "Kopfüber.",
+     "Die wichtigsten Wörter eines Textes.",
+     "Um das Wichtigste kurz zu sagen."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l22": {
+   "de": {
+    "title": "Medien: Kinderzeitung und Internet",
+    "theory": "Nachrichten für Kinder gibt es in Kinderzeitungen, im Radio, im Fernsehen und im Internet. Eine Zeitungsmeldung beantwortet die W-Fragen: Wer? Was? Wann? Wo? Wie? Warum? Im Internet prüfen wir, wer etwas geschrieben hat, und nutzen Kindersuchmaschinen.",
+    "sample": "Meldung: Am Montag haben Kinder der Grundschule am See 200 Bäume gepflanzt. Sie wollen damit dem Klima helfen.",
+    "worked": "Wer? Kinder der Grundschule. Was? 200 Bäume gepflanzt. Wann? Am Montag. Wo? Am See. Warum? Für das Klima.",
+    "exercises": [
+     "Beantworte die W-Fragen zu einer Meldung.",
+     "Schreibe eine Meldung über ein Klassenereignis.",
+     "Nenne eine Kindersuchmaschine.",
+     "Woran erkennst du eine gute Internetseite?",
+     "Vergleiche eine Nachricht im Radio und in der Zeitung."
+    ],
+    "test": [
+     "Welche Fragen beantwortet eine Meldung?",
+     "Wann wurden die Bäume gepflanzt?",
+     "Warum pflanzten die Kinder Bäume?",
+     "Was prüfst du im Internet?",
+     "Nenne zwei Medien."
+    ],
+    "steps": [
+     "Lies die Meldung genau.",
+     "Suche die Antworten auf die W-Fragen.",
+     "Prüfe die Quelle: Wer hat es geschrieben?",
+     "Achtung: Nicht alles im Internet stimmt – vergleiche mit einer zweiten Quelle."
+    ],
+    "answers": [
+     "Wer, was, wann, wo, wie, warum.",
+     "Am Montag.",
+     "Für das Klima.",
+     "Wer es geschrieben hat.",
+     "Zeitung und Radio."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l23": {
+   "de": {
+    "title": "Eine Erlebniserzählung schreiben",
+    "theory": "Eine Erlebniserzählung berichtet spannend von etwas, das du erlebt hast. Die Einleitung sagt wer, wann, wo. Im Hauptteil steigt die Spannung bis zum Höhepunkt. Der Schluss rundet ab. Wir erzählen im Präteritum und beschreiben Gefühle.",
+    "sample": "Einleitung: Letzten Sommer war ich mit meinem Opa am See. Hauptteil: Plötzlich kippte unser Boot … Höhepunkt: Ich hielt mich am Ast fest. Schluss: Zum Glück war das Wasser flach.",
+    "worked": "Die Einleitung stellt die Situation vor. Wörter wie „plötzlich“ erzeugen Spannung. Gefühle (Angst, Erleichterung) machen die Erzählung lebendig.",
+    "exercises": [
+     "Schreibe eine Einleitung mit wer, wann, wo.",
+     "Sammle Spannungswörter.",
+     "Beschreibe ein Gefühl genau (Herzklopfen …).",
+     "Schreibe den Höhepunkt.",
+     "Finde eine passende Überschrift, die nicht alles verrät."
+    ],
+    "test": [
+     "Was gehört in die Einleitung?",
+     "Wo ist die Spannung am größten?",
+     "In welcher Zeitform erzählen wir?",
+     "Nenne ein Spannungswort.",
+     "Was macht eine Erzählung lebendig?"
+    ],
+    "steps": [
+     "Plane mit einem Erzählplan: Einleitung, Hauptteil, Schluss.",
+     "Steigere die Spannung bis zum Höhepunkt.",
+     "Schreibe im Präteritum und beschreibe Gefühle.",
+     "Achtung: Die Überschrift soll neugierig machen, nicht das Ende verraten."
+    ],
+    "answers": [
+     "Wer, wann, wo.",
+     "Am Höhepunkt.",
+     "Im Präteritum.",
+     "plötzlich.",
+     "Gefühle und genaue Wörter."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l24": {
+   "de": {
+    "title": "Eine Fantasiegeschichte erfinden",
+    "theory": "In einer Fantasiegeschichte kann alles passieren: Tiere sprechen, Gegenstände zaubern. Trotzdem braucht sie einen roten Faden: eine Figur, ein Problem und eine Lösung. Reizwörter können helfen, Ideen zu finden.",
+    "sample": "Reizwörter: Schlüssel – Wolke – Kater. Idee: Kater Moritz findet einen goldenen Schlüssel, der eine Tür in einer Wolke öffnet.",
+    "worked": "Alle drei Reizwörter kommen vor. Moritz hat ein Ziel (die Tür öffnen), dabei gibt es ein Problem, das er lösen muss.",
+    "exercises": [
+     "Erfinde eine Figur und gib ihr einen Namen.",
+     "Schreibe eine Geschichte mit den Reizwörtern: Rakete, Apfel, Oma.",
+     "Welches Problem hat deine Figur?",
+     "Wie wird es gelöst?",
+     "Lies deine Geschichte vor."
+    ],
+    "test": [
+     "Was darf in Fantasiegeschichten passieren?",
+     "Was braucht jede Geschichte trotzdem?",
+     "Was sind Reizwörter?",
+     "Wer ist die Figur im Beispiel?",
+     "Was öffnet der Schlüssel?"
+    ],
+    "steps": [
+     "Wähle eine Figur und ein Problem.",
+     "Lass die Figur etwas versuchen und scheitern.",
+     "Finde eine überraschende Lösung.",
+     "Achtung: Auch in Fantasiegeschichten muss die Handlung zusammenpassen."
+    ],
+    "answers": [
+     "Alles, auch Zauberei.",
+     "Figur, Problem, Lösung.",
+     "Wörter, die Ideen geben.",
+     "Kater Moritz.",
+     "Eine Tür in einer Wolke."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l25": {
+   "de": {
+    "title": "Einen Gegenstand oder ein Tier beschreiben",
+    "theory": "Eine Beschreibung soll so genau sein, dass jemand das Beschriebene erkennt. Wir beschreiben vom Allgemeinen zum Besonderen: Was ist es? Größe, Form, Farbe, Material, besondere Merkmale. Wir schreiben im Präsens und sachlich.",
+    "sample": "Mein Turnbeutel ist rot und aus Stoff. Er ist etwa so groß wie ein Schulheft. Vorne ist ein gelber Stern aufgenäht. Er wird mit einer weißen Kordel zugezogen.",
+    "worked": "Zuerst: was es ist und Farbe/Material, dann Größe, dann besondere Merkmale (Stern, Kordel). Präsens, keine Gefühle, keine Geschichte.",
+    "exercises": [
+     "Beschreibe dein Mäppchen.",
+     "Sammle Adjektive für Formen.",
+     "Beschreibe ein Tier so, dass andere raten.",
+     "Was ist ein besonderes Merkmal?",
+     "Verbessere: Mein Rucksack ist schön."
+    ],
+    "test": [
+     "In welcher Zeitform beschreiben wir?",
+     "Womit beginnt eine Beschreibung?",
+     "Was ist besonders am Turnbeutel?",
+     "Gehören Gefühle in eine Beschreibung?",
+     "Warum muss sie genau sein?"
+    ],
+    "steps": [
+     "Sage zuerst, was es ist.",
+     "Beschreibe Größe, Form, Farbe, Material.",
+     "Nenne zum Schluss die besonderen Merkmale.",
+     "Achtung: „schön“ hilft nicht beim Erkennen – beschreibe genau."
+    ],
+    "answers": [
+     "Im Präsens.",
+     "Damit, was es ist.",
+     "Der gelbe Stern.",
+     "Nein.",
+     "Damit man es erkennt."
+    ]
+   }
+  },
+  "eu-year-de-beginner-3-l26": {
+   "de": {
+    "title": "Rückblick auf Klasse 3",
+    "theory": "In Klasse 3 hast du die vier Fälle, Pronomen, Steigerung und die Zeitformen kennengelernt, Subjekt, Prädikat und Objekte bestimmt, Sätze mit weil und dass verbunden, Rechtschreibstrategien (ableiten, Dehnungs-h, s/ss/ß) geübt, Fabeln, Gedichte und Sachtexte gelesen und erzählt und beschrieben.",
+    "sample": "Gestern fuhr meine Schwester mit dem Fahrrad zur Schule, weil der Bus zu spät kam.",
+    "worked": "Prädikat: fuhr (Präteritum von fahren). Subjekt: meine Schwester. Nebensatz mit weil, Verb „kam“ am Ende, Komma davor. Fahrrad mit h (Wortfamilie fahren).",
+    "exercises": [
+     "Bestimme Subjekt und Prädikat im Beispiel.",
+     "Setze den Satz ins Perfekt.",
+     "Erkläre das Komma vor „weil“.",
+     "Finde ein Wort mit Dehnungs-h.",
+     "Schreibe einen eigenen Satz mit „dass“."
+    ],
+    "test": [
+     "Welche Zeitform ist „fuhr“?",
+     "Wer fuhr zur Schule?",
+     "Wo steht das Verb nach „weil“?",
+     "Warum schreibt man „Fahrrad“ mit h?",
+     "Steigere „schnell“."
+    ],
+    "steps": [
+     "Lies den Satz und suche das Verb.",
+     "Bestimme Zeitform und Satzglieder.",
+     "Prüfe Komma und Rechtschreibung.",
+     "Achtung: Wiederhole regelmäßig in kleinen Schritten."
+    ],
+    "answers": [
+     "Präteritum.",
+     "Meine Schwester.",
+     "Am Ende.",
+     "Wegen der Wortfamilie „fahren“.",
+     "schnell, schneller, am schnellsten."
+    ]
+   }
+  }
+ }
+}

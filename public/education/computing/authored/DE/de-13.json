@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "62b86180efd771746872d5b785cbcab8e6fc8ae200e9b1cdcc3cf977678ad725",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-informatik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Informatik (ab 2024/25), Qualifikationsphase Q3 (Endliche Automaten und formale Sprachen; Grenzen der Berechenbarkeit) und Q4 (Vernetzte Systeme und Kryptologie; Technische Informatik; Informatik und Gesellschaft, künstliche Intelligenz); Abiturvorbereitung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Informatik · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q3 Endliche Automaten und formale Sprachen",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05",
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08"
+   ]
+  },
+  {
+   "title": "Q3 Grenzen der Berechenbarkeit",
+   "keys": [
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10",
+    "eu-year-de-medium-13-l11"
+   ]
+  },
+  {
+   "title": "Q4 Vernetzte Systeme und Kryptologie",
+   "keys": [
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15",
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18"
+   ]
+  },
+  {
+   "title": "Q4 Technische Informatik und Gesellschaft",
+   "keys": [
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20",
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22"
+   ]
+  },
+  {
+   "title": "Abiturvorbereitung",
+   "keys": [
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24",
+    "eu-year-de-medium-13-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Endliche Automaten",
+    "theory": "Ein deterministischer endlicher Automat (DEA) besteht aus Zuständen, einem Eingabealphabet, Übergängen, einem Startzustand und Endzuständen. Er liest ein Wort Zeichen für Zeichen und wechselt dabei die Zustände. Endet er in einem Endzustand, wird das Wort akzeptiert.",
+    "sample": "Ein Getränkeautomat akzeptiert die Eingabefolge 50ct, 50ct und gibt dann ein Getränk aus.",
+    "worked": "Die Zustände merken sich den bisher eingeworfenen Betrag. Der Endzustand bedeutet: Betrag erreicht.",
+    "exercises": [
+     "Zeichne einen DEA für einen Getränkeautomaten.",
+     "Prüfe, ob der Automat das Wort aab akzeptiert.",
+     "Was ist ein Endzustand?",
+     "Erstelle eine Übergangstabelle für einen Automaten.",
+     "Entwirf einen DEA für Binärzahlen mit gerader Anzahl Einsen."
+    ],
+    "test": [
+     "Woraus besteht ein DEA?",
+     "Wann wird ein Wort akzeptiert?",
+     "Was merken sich die Zustände im Beispiel?",
+     "Wie liest ein Automat ein Wort?",
+     "Was bedeutet deterministisch?"
+    ],
+    "steps": [
+     "Lege Alphabet und Zustände fest.",
+     "Bestimme Start- und Endzustände.",
+     "Zeichne die Übergänge.",
+     "Teste mit Beispielwörtern."
+    ],
+    "answers": [
+     "Zustände, Alphabet, Übergänge, Start- und Endzuständen",
+     "wenn er in einem Endzustand endet",
+     "den eingeworfenen Betrag",
+     "Zeichen für Zeichen",
+     "jeder Übergang ist eindeutig"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Automaten simulieren und implementieren",
+    "theory": "Endliche Automaten lassen sich mit einer Übergangstabelle und einer Schleife implementieren: Für jedes Zeichen wird der neue Zustand aus der Tabelle gelesen. Fehlende Übergänge führen in einen Fehlerzustand. Solche Automaten prüfen Eingaben wie Postleitzahlen oder E-Mail-Formate.",
+    "sample": "Ein Automat prüft, ob eine Eingabe eine fünfstellige Postleitzahl ist.",
+    "worked": "Er braucht sechs Zustände: Start und je einen nach jeder gelesenen Ziffer. Ein Buchstabe führt in den Fehlerzustand.",
+    "exercises": [
+     "Implementiere einen DEA mit einem Dictionary.",
+     "Entwirf einen Automaten für Uhrzeiten im Format hh:mm.",
+     "Was ist ein Fehlerzustand?",
+     "Teste deinen Automaten mit gültigen und ungültigen Eingaben.",
+     "Erweitere den Automaten um eine Ausgabe."
+    ],
+    "test": [
+     "Wie implementiert man einen DEA?",
+     "Wohin führen fehlende Übergänge?",
+     "Wie viele Zustände braucht der Postleitzahl-Automat?",
+     "Was passiert bei einem Buchstaben in der Postleitzahl?",
+     "Wofür nutzt man solche Automaten?"
+    ],
+    "steps": [
+     "Erstelle die Übergangstabelle.",
+     "Speichere sie im Programm.",
+     "Lies die Eingabe zeichenweise.",
+     "Prüfe den Endzustand."
+    ],
+    "answers": [
+     "mit Übergangstabelle und Schleife",
+     "in einen Fehlerzustand",
+     "sechs",
+     "er geht in den Fehlerzustand",
+     "zur Prüfung von Eingaben"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Nichtdeterministische Automaten",
+    "theory": "Ein nichtdeterministischer endlicher Automat (NEA) darf für ein Zeichen mehrere Folgezustände haben. Er akzeptiert ein Wort, wenn mindestens ein Weg in einen Endzustand führt. Jeder NEA lässt sich mit der Potenzmengenkonstruktion in einen gleichwertigen DEA umwandeln.",
+    "sample": "Ein NEA erkennt Wörter, die auf ab enden, mit nur drei Zuständen.",
+    "worked": "Er rät, wann das Ende beginnt. Der gleichwertige DEA braucht ebenfalls drei Zustände, ist aber schwerer zu entwerfen.",
+    "exercises": [
+     "Entwirf einen NEA für Wörter, die mit 01 enden.",
+     "Wandle einen kleinen NEA in einen DEA um.",
+     "Wann akzeptiert ein NEA ein Wort?",
+     "Vergleiche NEA und DEA.",
+     "Warum sind NEA oft leichter zu entwerfen?"
+    ],
+    "test": [
+     "Was erlaubt ein NEA?",
+     "Wann akzeptiert ein NEA?",
+     "Wie wandelt man einen NEA in einen DEA um?",
+     "Welche Wörter erkennt der Beispiel-NEA?",
+     "Sind NEA mächtiger als DEA?"
+    ],
+    "steps": [
+     "Zuerst: Entwirf den NEA.",
+     "Bestimme die Zustandsmengen.",
+     "Konstruiere den DEA.",
+     "Vergleiche die akzeptierten Wörter."
+    ],
+    "answers": [
+     "mehrere Folgezustände",
+     "wenn ein Weg in einen Endzustand führt",
+     "mit der Potenzmengenkonstruktion",
+     "Wörter, die auf ab enden",
+     "nein, gleich mächtig"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Formale Sprachen und Grammatiken",
+    "theory": "Eine formale Sprache ist eine Menge von Wörtern über einem Alphabet. Grammatiken beschreiben sie mit Regeln aus Terminalen, Nichtterminalen und einem Startsymbol. Reguläre Grammatiken entsprechen endlichen Automaten. Die Chomsky-Hierarchie ordnet Sprachen nach ihrer Mächtigkeit.",
+    "sample": "Die Regeln S → aS | b erzeugen die Wörter b, ab, aab, aaab …",
+    "worked": "Durch wiederholtes Anwenden von S → aS und Abschluss mit S → b entstehen beliebig viele a vor einem b.",
+    "exercises": [
+     "Leite das Wort aaab mit der Beispielgrammatik ab.",
+     "Gib eine Grammatik für Binärzahlen an.",
+     "Unterscheide Terminale und Nichtterminale.",
+     "Ordne reguläre Sprachen in die Chomsky-Hierarchie ein.",
+     "Zeichne einen Automaten zur Beispielgrammatik."
+    ],
+    "test": [
+     "Was ist eine formale Sprache?",
+     "Welche Wörter erzeugt S → aS | b?",
+     "Was ist ein Startsymbol?",
+     "Welchen Automaten entsprechen reguläre Grammatiken?",
+     "Was ordnet die Chomsky-Hierarchie?"
+    ],
+    "steps": [
+     "Bestimme Alphabet und Symbole.",
+     "Formuliere die Regeln.",
+     "Leite Beispielwörter ab.",
+     "Prüfe, ob alle Wörter erzeugt werden."
+    ],
+    "answers": [
+     "eine Menge von Wörtern",
+     "beliebig viele a vor einem b",
+     "das Symbol, mit dem jede Ableitung beginnt",
+     "endlichen Automaten",
+     "Sprachen nach ihrer Mächtigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Reguläre Ausdrücke",
+    "theory": "Reguläre Ausdrücke beschreiben reguläre Sprachen kompakt. Wichtige Zeichen sind * (beliebig oft), + (mindestens einmal), ? (optional), | (oder) und Zeichenklassen wie [0-9]. Sie werden zur Suche in Texten und zur Prüfung von Eingaben verwendet.",
+    "sample": "Der Ausdruck [0-9]{5} beschreibt fünfstellige Postleitzahlen.",
+    "worked": "Er entspricht genau dem Automaten mit sechs Zuständen. Reguläre Ausdrücke und endliche Automaten sind gleich mächtig.",
+    "exercises": [
+     "Schreibe einen regulären Ausdruck für Uhrzeiten.",
+     "Was beschreibt a*b+?",
+     "Prüfe Eingaben in Python mit re.fullmatch.",
+     "Schreibe einen Ausdruck für deutsche Kfz-Kennzeichen.",
+     "Warum lassen sich korrekte Klammerungen nicht regulär beschreiben?"
+    ],
+    "test": [
+     "Was bedeutet * in regulären Ausdrücken?",
+     "Was beschreibt [0-9]{5}?",
+     "Wofür steht das Zeichen |?",
+     "Womit sind reguläre Ausdrücke gleich mächtig?",
+     "Was bedeutet + in einem regulären Ausdruck?"
+    ],
+    "steps": [
+     "Beschreibe das Muster in Worten.",
+     "Wähle Zeichenklassen und Wiederholungen.",
+     "Schreibe den Ausdruck.",
+     "Teste mit Beispielen."
+    ],
+    "answers": [
+     "beliebig oft",
+     "fünfstellige Postleitzahlen",
+     "oder",
+     "mit endlichen Automaten",
+     "mindestens einmal"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Kontextfreie Sprachen und Kellerautomaten",
+    "theory": "Manche Sprachen sind nicht regulär, z. B. aⁿbⁿ (gleich viele a wie b) oder korrekt geklammerte Ausdrücke. Sie werden durch kontextfreie Grammatiken beschrieben und von Kellerautomaten erkannt, die einen Stapel als Speicher nutzen. Programmiersprachen werden mit kontextfreien Grammatiken definiert.",
+    "sample": "Die Grammatik S → aSb | ab erzeugt ab, aabb, aaabbb …",
+    "worked": "Ein endlicher Automat kann die Anzahl der a nicht beliebig zählen. Der Kellerautomat legt für jedes a ein Symbol in den Keller und nimmt es bei jedem b heraus.",
+    "exercises": [
+     "Leite aaabbb mit S → aSb | ab ab.",
+     "Begründe, warum aⁿbⁿ nicht regulär ist.",
+     "Gib eine Grammatik für korrekte Klammerungen an.",
+     "Beschreibe die Arbeitsweise eines Kellerautomaten.",
+     "Wo werden kontextfreie Grammatiken eingesetzt?"
+    ],
+    "test": [
+     "Welche Sprache ist ein Beispiel für nicht reguläre Sprachen?",
+     "Welchen Speicher nutzt ein Kellerautomat?",
+     "Welche Wörter erzeugt S → aSb | ab?",
+     "Warum scheitert ein endlicher Automat an aⁿbⁿ?",
+     "Womit werden Programmiersprachen definiert?"
+    ],
+    "steps": [
+     "Prüfe, ob die Sprache regulär ist.",
+     "Formuliere eine kontextfreie Grammatik.",
+     "Leite Beispielwörter ab.",
+     "Beschreibe den Kellerautomaten."
+    ],
+    "answers": [
+     "aⁿbⁿ",
+     "einen Stapel",
+     "ab, aabb, aaabbb …",
+     "er kann nicht beliebig zählen",
+     "mit kontextfreien Grammatiken"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Automaten mit Ausgabe: Steuerungen",
+    "theory": "Automaten mit Ausgabe erzeugen bei Übergängen oder in Zuständen eine Ausgabe. Bei Mealy-Automaten hängt die Ausgabe vom Übergang ab, bei Moore-Automaten vom Zustand. Sie modellieren Steuerungen wie Ampeln, Aufzüge oder Waschmaschinen.",
+    "sample": "Eine Fußgängerampel hat die Zustände Rot, Rot-Grün-Anforderung und Grün; der Tastendruck löst den Wechsel aus.",
+    "worked": "Im Moore-Automaten ist jedem Zustand die Lichtfarbe als Ausgabe zugeordnet. Der Automat beschreibt die Steuerung vollständig.",
+    "exercises": [
+     "Modelliere eine Fußgängerampel als Moore-Automat.",
+     "Unterscheide Mealy- und Moore-Automaten.",
+     "Entwirf die Steuerung eines Aufzugs mit drei Stockwerken.",
+     "Implementiere die Ampelsteuerung in Python.",
+     "Welche Eingaben braucht eine Waschmaschinensteuerung?"
+    ],
+    "test": [
+     "Wovon hängt die Ausgabe beim Mealy-Automaten ab?",
+     "Wovon hängt sie beim Moore-Automaten ab?",
+     "Was löst im Ampelbeispiel den Wechsel aus?",
+     "Was ist jedem Zustand der Ampel zugeordnet?",
+     "Nenne eine Steuerung, die man so modelliert."
+    ],
+    "steps": [
+     "Bestimme die Zustände der Steuerung.",
+     "Lege Eingaben und Ausgaben fest.",
+     "Zeichne die Übergänge.",
+     "Zum Schluss: Teste mit Abläufen."
+    ],
+    "answers": [
+     "vom Übergang",
+     "vom Zustand",
+     "der Tastendruck",
+     "die Lichtfarbe",
+     "ein Aufzug"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Vom Quelltext zum Programm: Compiler",
+    "theory": "Ein Compiler übersetzt Quelltext in Maschinencode. Die lexikalische Analyse (Scanner) zerlegt den Text in Token und arbeitet wie ein endlicher Automat. Die syntaktische Analyse (Parser) prüft mit einer kontextfreien Grammatik, ob die Token einen gültigen Ausdruck bilden, und baut einen Syntaxbaum.",
+    "sample": "Der Ausdruck 3 + 4 * 2 wird in die Token 3, +, 4, *, 2 zerlegt und als Baum mit + an der Wurzel dargestellt.",
+    "worked": "Der Baum berücksichtigt Punkt vor Strich. So verbindet der Compiler Automaten und Grammatiken.",
+    "exercises": [
+     "Zerlege x = y + 12 in Token.",
+     "Zeichne den Syntaxbaum zu (3 + 4) * 2.",
+     "Welche Aufgabe hat der Scanner?",
+     "Welche Aufgabe hat der Parser?",
+     "Unterscheide Compiler und Interpreter."
+    ],
+    "test": [
+     "Was übersetzt ein Compiler?",
+     "In welche Einheiten zerlegt der Scanner den Text?",
+     "Was baut der Parser?",
+     "Welches Zeichen steht im Beispiel an der Wurzel?",
+     "Mit welchem Modell arbeitet der Scanner?"
+    ],
+    "steps": [
+     "Zerlege den Text in Token.",
+     "Prüfe die Syntax mit der Grammatik.",
+     "Baue den Syntaxbaum.",
+     "Erzeuge den Maschinencode."
+    ],
+    "answers": [
+     "Quelltext in Maschinencode",
+     "Token",
+     "einen Syntaxbaum",
+     "das Pluszeichen",
+     "wie ein endlicher Automat"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Die Turingmaschine",
+    "theory": "Die Turingmaschine ist ein mathematisches Modell eines Computers: ein unendliches Band, ein Schreib-Lese-Kopf und eine Zustandssteuerung. Nach der Church-Turing-These kann sie alles berechnen, was überhaupt algorithmisch berechenbar ist.",
+    "sample": "Eine Turingmaschine addiert 1 zu einer Binärzahl, indem sie von rechts Einsen in Nullen verwandelt, bis sie eine Null findet und diese zu Eins macht.",
+    "worked": "Mit wenigen Regeln entsteht ein vollständiger Algorithmus. Moderne Computer sind nicht mächtiger, nur schneller.",
+    "exercises": [
+     "Beschreibe die Bestandteile einer Turingmaschine.",
+     "Simuliere die Beispielmaschine für 1011.",
+     "Was besagt die Church-Turing-These?",
+     "Entwirf eine Turingmaschine, die ein Wort invertiert.",
+     "Vergleiche Turingmaschine und Kellerautomat."
+    ],
+    "test": [
+     "Woraus besteht eine Turingmaschine?",
+     "Was kann eine Turingmaschine laut Church und Turing berechnen?",
+     "Was macht die Beispielmaschine?",
+     "Wie lang ist das Band?",
+     "Sind moderne Computer mächtiger als Turingmaschinen?"
+    ],
+    "steps": [
+     "Lege Band und Startposition fest.",
+     "Notiere die Übergangsregeln.",
+     "Führe die Maschine Schritt für Schritt aus.",
+     "Lies das Ergebnis vom Band."
+    ],
+    "answers": [
+     "Band, Kopf und Zustandssteuerung",
+     "alles algorithmisch Berechenbare",
+     "sie addiert 1 zu einer Binärzahl",
+     "unendlich",
+     "nein, nur schneller"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Das Halteproblem",
+    "theory": "Das Halteproblem fragt, ob ein Programm bei einer Eingabe anhält. Alan Turing bewies 1936, dass es kein allgemeines Programm geben kann, das diese Frage für alle Programme richtig beantwortet. Das Halteproblem ist unentscheidbar.",
+    "sample": "Ein angebliches Prüfprogramm H wird auf ein Programm angewendet, das genau das Gegenteil dessen tut, was H vorhersagt.",
+    "worked": "Dieser Widerspruchsbeweis zeigt, dass H nicht existieren kann. Es gibt also Probleme, die kein Computer lösen kann.",
+    "exercises": [
+     "Formuliere das Halteproblem.",
+     "Erkläre den Widerspruchsbeweis in eigenen Worten.",
+     "Was bedeutet unentscheidbar?",
+     "Nenne Folgen für die Softwareprüfung.",
+     "Gibt es Programme, deren Anhalten man sicher erkennen kann?"
+    ],
+    "test": [
+     "Was fragt das Halteproblem?",
+     "Wer bewies die Unentscheidbarkeit?",
+     "In welchem Jahr gelang der Beweis?",
+     "Welche Beweisart wird verwendet?",
+     "Was folgt aus dem Halteproblem?"
+    ],
+    "steps": [
+     "Formuliere die Annahme.",
+     "Konstruiere das widersprüchliche Programm.",
+     "Leite den Widerspruch her.",
+     "Ziehe die Schlussfolgerung."
+    ],
+    "answers": [
+     "ob ein Programm anhält",
+     "Alan Turing",
+     "1936",
+     "ein Widerspruchsbeweis",
+     "es gibt nicht lösbare Probleme"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Praktische Grenzen: Komplexität",
+    "theory": "Auch berechenbare Probleme können praktisch unlösbar sein, wenn der Aufwand exponentiell wächst. Das Problem des Handlungsreisenden (TSP) gehört zu den NP-schweren Problemen. Für viele solcher Probleme nutzt man Näherungsverfahren und Heuristiken. Die Frage P = NP ist ungelöst.",
+    "sample": "Für 20 Städte gibt es über 10¹⁷ mögliche Rundreisen.",
+    "worked": "Selbst sehr schnelle Computer könnten nicht alle durchprobieren. Heuristiken wie Nächster-Nachbar liefern gute, aber nicht immer optimale Lösungen.",
+    "exercises": [
+     "Berechne die Zahl der Rundreisen für 5 Städte.",
+     "Erkläre die Nächster-Nachbar-Heuristik.",
+     "Was bedeutet exponentielles Wachstum?",
+     "Was ist die Frage P = NP?",
+     "Warum ist die Schwierigkeit von Problemen für Verschlüsselung nützlich?"
+    ],
+    "test": [
+     "Was ist das TSP?",
+     "Wie viele Rundreisen gibt es bei 20 Städten etwa?",
+     "Was liefert eine Heuristik?",
+     "Ist P = NP bewiesen?",
+     "Wie wächst der Aufwand beim TSP?"
+    ],
+    "steps": [
+     "Bestimme die Problemgröße.",
+     "Schätze den Aufwand ab.",
+     "Wähle exakt oder heuristisch.",
+     "Beurteile die Lösung."
+    ],
+    "answers": [
+     "das Problem des Handlungsreisenden",
+     "über 10¹⁷",
+     "eine gute, aber nicht immer optimale Lösung",
+     "nein, die Frage ist offen",
+     "exponentiell"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Rechnernetze und Schichtenmodelle",
+    "theory": "Rechnernetze verbinden Geräte zum Datenaustausch. Das TCP/IP-Modell gliedert die Kommunikation in Schichten: Netzzugang, Internet (IP), Transport (TCP/UDP) und Anwendung (z. B. HTTP). Jede Schicht nutzt die Dienste der darunterliegenden.",
+    "sample": "Beim Aufruf einer Webseite verpackt HTTP die Anfrage, TCP sichert die Übertragung, IP adressiert das Paket, und das WLAN überträgt die Signale.",
+    "worked": "Schichten machen Netze flexibel: Man kann WLAN durch Kabel ersetzen, ohne den Browser zu ändern.",
+    "exercises": [
+     "Nenne die vier Schichten des TCP/IP-Modells.",
+     "Ordne HTTP, TCP und IP den Schichten zu.",
+     "Unterscheide TCP und UDP.",
+     "Erkläre das Verpacken von Daten in Pakete.",
+     "Warum sind Schichtenmodelle vorteilhaft?"
+    ],
+    "test": [
+     "Welche Schicht adressiert Pakete?",
+     "Welches Protokoll sichert die Übertragung?",
+     "Zu welcher Schicht gehört HTTP?",
+     "Was überträgt im Beispiel die Signale?",
+     "Was erlauben Schichten?"
+    ],
+    "steps": [
+     "Bestimme die Anwendung.",
+     "Verfolge die Daten durch die Schichten.",
+     "Ordne Protokolle zu.",
+     "Erkläre den Rückweg."
+    ],
+    "answers": [
+     "die Internetschicht",
+     "TCP",
+     "zur Anwendungsschicht",
+     "das WLAN",
+     "den Austausch einzelner Schichten"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "IP-Adressen, DNS und Routing",
+    "theory": "Jedes Gerät im Internet hat eine IP-Adresse (IPv4 mit 32 Bit, IPv6 mit 128 Bit). Das Domain Name System (DNS) übersetzt Namen wie uni-frankfurt.de in IP-Adressen. Router leiten Pakete anhand von Routingtabellen über mehrere Stationen zum Ziel.",
+    "sample": "Der Befehl traceroute zeigt die Router, über die ein Paket nach Frankfurt läuft, oft auch über den Knoten DE-CIX.",
+    "worked": "Pakete können unterschiedliche Wege nehmen. Fällt ein Router aus, wird um ihn herum geleitet.",
+    "exercises": [
+     "Wie viele Adressen bietet IPv4?",
+     "Erkläre die Aufgabe des DNS.",
+     "Führe traceroute aus und deute das Ergebnis.",
+     "Warum wurde IPv6 eingeführt?",
+     "Beschreibe, was ein Router tut."
+    ],
+    "test": [
+     "Wie viele Bit hat eine IPv4-Adresse?",
+     "Was übersetzt das DNS?",
+     "Welcher Frankfurter Internetknoten wird genannt?",
+     "Was zeigt traceroute?",
+     "Was passiert, wenn ein Router ausfällt?"
+    ],
+    "steps": [
+     "Bestimme die Zieladresse.",
+     "Löse den Namen per DNS auf.",
+     "Verfolge den Weg über Router.",
+     "Erkläre Umleitungen."
+    ],
+    "answers": [
+     "32",
+     "Namen in IP-Adressen",
+     "DE-CIX",
+     "die Router auf dem Weg",
+     "es wird um ihn herum geleitet"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Klassische Verschlüsselung",
+    "theory": "Die Caesar-Verschlüsselung verschiebt jeden Buchstaben um einen festen Wert. Sie ist durch Häufigkeitsanalyse leicht zu brechen, weil E im Deutschen der häufigste Buchstabe ist. Die Vigenère-Verschlüsselung nutzt ein Schlüsselwort und mehrere Verschiebungen und ist dadurch sicherer.",
+    "sample": "Mit Schlüssel 3 wird HALLO zu KDOOR.",
+    "worked": "Jeder Buchstabe wird um drei Stellen verschoben. Mit 25 möglichen Schlüsseln lässt sich Caesar sogar durch Ausprobieren brechen.",
+    "exercises": [
+     "Verschlüssele INFORMATIK mit Caesar und Schlüssel 5.",
+     "Entschlüssele einen Text mit Häufigkeitsanalyse.",
+     "Verschlüssele ein Wort mit Vigenère und Schlüssel KEY.",
+     "Implementiere Caesar in Python.",
+     "Warum ist Vigenère schwerer zu brechen?"
+    ],
+    "test": [
+     "Wie funktioniert Caesar?",
+     "Was ergibt HALLO mit Schlüssel 3?",
+     "Welcher Buchstabe ist im Deutschen am häufigsten?",
+     "Wie viele Caesar-Schlüssel gibt es?",
+     "Was nutzt Vigenère?"
+    ],
+    "steps": [
+     "Wähle den Schlüssel.",
+     "Verschiebe jeden Buchstaben.",
+     "Übermittle den Geheimtext.",
+     "Entschlüssele durch Rückverschiebung."
+    ],
+    "answers": [
+     "durch Verschieben um einen festen Wert",
+     "KDOOR",
+     "E",
+     "25",
+     "ein Schlüsselwort"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Symmetrische und asymmetrische Verfahren",
+    "theory": "Bei symmetrischen Verfahren wie AES nutzen Sender und Empfänger denselben Schlüssel; Problem ist der sichere Schlüsselaustausch. Asymmetrische Verfahren wie RSA nutzen ein Schlüsselpaar: Mit dem öffentlichen Schlüssel wird verschlüsselt, nur der private kann entschlüsseln. In der Praxis kombiniert man beide (hybride Verfahren, z. B. HTTPS).",
+    "sample": "Beim Aufruf einer HTTPS-Seite wird mit RSA oder Diffie-Hellman ein gemeinsamer AES-Schlüssel vereinbart.",
+    "worked": "Asymmetrisch ist langsam, symmetrisch schnell. Die Kombination nutzt die Vorteile beider Verfahren.",
+    "exercises": [
+     "Erkläre das Schlüsselaustauschproblem.",
+     "Unterscheide öffentlichen und privaten Schlüssel.",
+     "Beschreibe ein hybrides Verfahren.",
+     "Was ist eine digitale Signatur?",
+     "Warum ist RSA sicher?"
+    ],
+    "test": [
+     "Wie viele Schlüssel nutzt ein symmetrisches Verfahren?",
+     "Womit entschlüsselt man bei RSA?",
+     "Was ist ein hybrides Verfahren?",
+     "Welches Verfahren ist schneller?",
+     "Was nutzt HTTPS?"
+    ],
+    "steps": [
+     "Wähle das Verfahren.",
+     "Tausche Schlüssel sicher aus.",
+     "Verschlüssele die Nachricht.",
+     "Entschlüssele beim Empfänger."
+    ],
+    "answers": [
+     "einen gemeinsamen",
+     "mit dem privaten Schlüssel",
+     "die Kombination symmetrischer und asymmetrischer Verfahren",
+     "das symmetrische",
+     "ein hybrides Verfahren"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "RSA im Detail",
+    "theory": "RSA beruht darauf, dass das Multiplizieren großer Primzahlen leicht, das Zerlegen des Produkts aber sehr schwer ist. Man wählt Primzahlen p und q, berechnet n = p · q und φ(n) = (p−1)(q−1), wählt e teilerfremd zu φ(n) und bestimmt d mit e · d ≡ 1 mod φ(n). Verschlüsselt wird mit c = mᵉ mod n.",
+    "sample": "Mit p = 5, q = 11 ist n = 55 und φ(n) = 40; mit e = 3 ist d = 27.",
+    "worked": "Denn 3 · 27 = 81 = 2 · 40 + 1. Die Nachricht m = 2 wird zu c = 8, und 8²⁷ mod 55 ergibt wieder 2.",
+    "exercises": [
+     "Berechne n und φ(n) für p = 3, q = 11.",
+     "Bestimme d für e = 7 und φ(n) = 20.",
+     "Verschlüssele m = 4 mit dem Beispielschlüssel.",
+     "Warum muss man große Primzahlen wählen?",
+     "Was ist der öffentliche, was der private Schlüssel?"
+    ],
+    "test": [
+     "Worauf beruht die Sicherheit von RSA?",
+     "Wie berechnet man n?",
+     "Welchen Wert hat φ(n) im Beispiel?",
+     "Wie lautet die Verschlüsselungsformel?",
+     "Welchen Wert hat d im Beispiel?"
+    ],
+    "steps": [
+     "Wähle zwei Primzahlen.",
+     "Berechne n und φ(n).",
+     "Danach: Bestimme e und d.",
+     "Ver- und entschlüssele."
+    ],
+    "answers": [
+     "auf der Schwierigkeit der Primfaktorzerlegung",
+     "n = p · q",
+     "40",
+     "c = mᵉ mod n",
+     "27"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Client-Server und HTTP",
+    "theory": "Im Client-Server-Modell stellt ein Client Anfragen, der Server beantwortet sie. HTTP ist das Protokoll des Webs: Der Browser sendet eine Anfrage mit Methode (GET, POST) und Pfad, der Server antwortet mit Statuscode (200 OK, 404 Not Found) und Inhalt. HTTPS verschlüsselt diese Kommunikation.",
+    "sample": "GET /index.html wird mit 200 OK und dem HTML-Text beantwortet; fehlt die Datei, kommt 404.",
+    "worked": "Statuscodes zeigen das Ergebnis der Anfrage. Entwickler nutzen sie zur Fehlersuche.",
+    "exercises": [
+     "Beschreibe das Client-Server-Modell.",
+     "Unterscheide GET und POST.",
+     "Was bedeuten die Statuscodes 200, 404 und 500?",
+     "Untersuche HTTP-Anfragen mit den Entwicklerwerkzeugen des Browsers.",
+     "Programmiere einen einfachen Webserver in Python."
+    ],
+    "test": [
+     "Wer stellt im Client-Server-Modell die Anfragen?",
+     "Was bedeutet Statuscode 404?",
+     "Welche HTTP-Methode sendet Formulardaten meist?",
+     "Was antwortet der Server im Beispiel bei Erfolg?",
+     "Was ergänzt HTTPS?"
+    ],
+    "steps": [
+     "Sende die Anfrage vom Client.",
+     "Verarbeite sie auf dem Server.",
+     "Sende Statuscode und Inhalt zurück.",
+     "Werte die Antwort aus."
+    ],
+    "answers": [
+     "der Client",
+     "Seite nicht gefunden",
+     "POST",
+     "200 OK und den HTML-Text",
+     "die Verschlüsselung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Hashfunktionen und digitale Signaturen",
+    "theory": "Eine kryptografische Hashfunktion wie SHA-256 berechnet aus beliebigen Daten einen Fingerabdruck fester Länge. Kleine Änderungen ergeben einen völlig anderen Hashwert, und man kann aus dem Hash die Daten nicht zurückgewinnen. Bei einer digitalen Signatur wird der Hash mit dem privaten Schlüssel signiert; jeder kann mit dem öffentlichen Schlüssel prüfen.",
+    "sample": "Ein Software-Download wird mit dem veröffentlichten SHA-256-Wert verglichen.",
+    "worked": "Stimmen die Werte überein, wurde die Datei nicht verändert. So erkennt man Manipulationen.",
+    "exercises": [
+     "Berechne SHA-256-Werte zweier ähnlicher Texte in Python.",
+     "Erkläre die Eigenschaften einer Hashfunktion.",
+     "Beschreibe das Erstellen einer digitalen Signatur.",
+     "Wie prüft man eine Signatur?",
+     "Wofür werden Hashwerte bei Passwörtern genutzt?"
+    ],
+    "test": [
+     "Was berechnet eine Hashfunktion?",
+     "Was passiert bei kleinen Änderungen der Daten?",
+     "Womit wird eine Signatur erstellt?",
+     "Womit prüft man eine Signatur?",
+     "Wozu vergleicht man den Hash eines Downloads?"
+    ],
+    "steps": [
+     "Berechne den Hashwert.",
+     "Signiere ihn mit dem privaten Schlüssel.",
+     "Übermittle Daten und Signatur.",
+     "Prüfe mit dem öffentlichen Schlüssel."
+    ],
+    "answers": [
+     "einen Fingerabdruck fester Länge",
+     "der Hashwert ändert sich völlig",
+     "mit dem privaten Schlüssel",
+     "mit dem öffentlichen Schlüssel",
+     "um Manipulationen zu erkennen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Logische Gatter und Schaltnetze",
+    "theory": "Computer verarbeiten Bits mit logischen Gattern: AND, OR, NOT, XOR. Ihr Verhalten beschreibt eine Wahrheitstabelle. Durch Kombination entstehen Schaltnetze, etwa der Halbaddierer: Die Summe ist A XOR B, der Übertrag A AND B.",
+    "sample": "Für A = 1 und B = 1 liefert der Halbaddierer Summe 0 und Übertrag 1, also binär 10 = 2.",
+    "worked": "Mit zwei Halbaddierern und einem OR-Gatter entsteht ein Volladdierer. Viele Volladdierer addieren ganze Zahlen.",
+    "exercises": [
+     "Stelle die Wahrheitstabelle für XOR auf.",
+     "Zeichne einen Halbaddierer.",
+     "Baue einen Volladdierer aus Halbaddierern.",
+     "Vereinfache einen logischen Ausdruck.",
+     "Simuliere ein Schaltnetz mit Python."
+    ],
+    "test": [
+     "Welche Gatter gibt es?",
+     "Wie berechnet der Halbaddierer die Summe?",
+     "Wie berechnet er den Übertrag?",
+     "Was liefert der Halbaddierer für 1 und 1?",
+     "Woraus besteht ein Volladdierer?"
+    ],
+    "steps": [
+     "Stelle die Wahrheitstabelle auf.",
+     "Leite den logischen Ausdruck ab.",
+     "Setze ihn in Gatter um.",
+     "Teste alle Eingaben."
+    ],
+    "answers": [
+     "AND, OR, NOT, XOR",
+     "A XOR B",
+     "A AND B",
+     "Summe 0, Übertrag 1",
+     "zwei Halbaddierern und einem OR-Gatter"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Künstliche Intelligenz und maschinelles Lernen",
+    "theory": "Maschinelles Lernen lässt Computer Muster aus Daten lernen, statt Regeln fest zu programmieren. Beim überwachten Lernen werden Beispiele mit bekannten Antworten genutzt. Neuronale Netze bestehen aus vielen verbundenen künstlichen Neuronen mit Gewichten, die beim Training angepasst werden. Qualität und Fairness hängen stark von den Trainingsdaten ab.",
+    "sample": "Ein Modell lernt aus tausenden beschrifteten Bildern, Katzen von Hunden zu unterscheiden.",
+    "worked": "Es verbessert seine Gewichte, bis die Fehlerrate klein ist. An Bildern, die ganz anders sind als die Trainingsdaten, kann es scheitern.",
+    "exercises": [
+     "Unterscheide klassisches Programmieren und maschinelles Lernen.",
+     "Was ist überwachtes Lernen?",
+     "Erkläre ein künstliches Neuron mit Gewichten.",
+     "Warum können Trainingsdaten zu Diskriminierung führen?",
+     "Teste ein einfaches Klassifikationsmodell."
+    ],
+    "test": [
+     "Was lernt ein Computer beim maschinellen Lernen?",
+     "Was nutzt überwachtes Lernen?",
+     "Was wird beim Training angepasst?",
+     "Woran kann das Bildmodell scheitern?",
+     "Wovon hängt die Fairness ab?"
+    ],
+    "steps": [
+     "Sammle beschriftete Daten.",
+     "Trainiere das Modell.",
+     "Teste mit neuen Daten.",
+     "Beurteile Fehler und Fairness."
+    ],
+    "answers": [
+     "Muster aus Daten",
+     "Beispiele mit bekannten Antworten",
+     "die Gewichte",
+     "an ganz anderen Bildern",
+     "von den Trainingsdaten"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Informatik und Verantwortung",
+    "theory": "Informatiksysteme verändern Arbeit, Kommunikation und Demokratie. Themen sind Überwachung, digitale Spaltung, Energieverbrauch von Rechenzentren und Verantwortung für Software-Fehler. Ethische Leitlinien der Gesellschaft für Informatik fordern, Folgen des eigenen Handelns zu bedenken.",
+    "sample": "Rechenzentren in Frankfurt verbrauchen einen großen Teil des Stroms der Stadt; ihre Abwärme kann Wohnungen heizen.",
+    "worked": "Das Beispiel zeigt Chancen und Probleme zugleich. Informatiker sollen solche Folgen mitdenken.",
+    "exercises": [
+     "Diskutiere Chancen und Risiken der Digitalisierung der Arbeit.",
+     "Was ist die digitale Spaltung?",
+     "Bewerte den Energieverbrauch von Rechenzentren.",
+     "Wer ist verantwortlich, wenn Software Schaden anrichtet?",
+     "Lies Auszüge aus den Ethischen Leitlinien der GI."
+    ],
+    "test": [
+     "Was ist digitale Spaltung?",
+     "Was kann Abwärme von Rechenzentren heizen?",
+     "Wer formulierte ethische Leitlinien für Informatiker?",
+     "Was fordern die Leitlinien?",
+     "Nenne ein gesellschaftliches Thema der Informatik."
+    ],
+    "steps": [
+     "Beschreibe den Sachverhalt.",
+     "Nenne betroffene Gruppen.",
+     "Wäge Chancen und Risiken ab.",
+     "Beziehe begründet Stellung."
+    ],
+    "answers": [
+     "ungleicher Zugang zu digitalen Möglichkeiten",
+     "Wohnungen",
+     "die Gesellschaft für Informatik",
+     "Folgen des Handelns zu bedenken",
+     "Überwachung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Speicher und Maschinensprache",
+    "theory": "Flipflops speichern ein Bit und bilden Register und Speicherzellen. Der Prozessor führt Maschinenbefehle aus, die in Assembler lesbar geschrieben werden, z. B. LOAD, ADD, STORE, JUMP. Eine Registermaschine zeigt, wie Hochsprachen auf einfache Befehle zurückgeführt werden.",
+    "sample": "Für c = a + b lautet ein Assemblerprogramm: LOAD a; ADD b; STORE c.",
+    "worked": "Der Wert von a wird in den Akkumulator geladen, b addiert und das Ergebnis in c gespeichert. Eine Zeile Python entspricht mehreren Maschinenbefehlen.",
+    "exercises": [
+     "Was speichert ein Flipflop?",
+     "Schreibe ein Assemblerprogramm für d = a + b + c.",
+     "Übersetze eine Schleife in Sprungbefehle.",
+     "Was ist ein Akkumulator?",
+     "Simuliere eine Registermaschine von Hand."
+    ],
+    "test": [
+     "Wie viel speichert ein Flipflop?",
+     "Was macht der Befehl STORE?",
+     "Wohin lädt LOAD einen Wert?",
+     "Wie viele Befehle braucht c = a + b im Beispiel?",
+     "Wofür steht JUMP?"
+    ],
+    "steps": [
+     "Zerlege die Anweisung.",
+     "Übersetze in Maschinenbefehle.",
+     "Führe sie schrittweise aus.",
+     "Prüfe den Speicherinhalt."
+    ],
+    "answers": [
+     "ein Bit",
+     "er speichert einen Wert in den Speicher",
+     "in den Akkumulator",
+     "drei",
+     "für einen Sprung im Programm"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Abitur: Operatoren und Aufgabentypen",
+    "theory": "Abituraufgaben in Informatik nutzen Operatoren wie nennen, beschreiben, erläutern, implementieren, modellieren, analysieren und beurteilen. Sie verbinden Modellierung, Implementierung und Reflexion. Anforderungsbereiche reichen von Reproduktion bis zu Transfer und Bewertung.",
+    "sample": "Aufgabe: Modellieren Sie ein Ausleihsystem, implementieren Sie eine Methode und beurteilen Sie den Datenschutz.",
+    "worked": "Die Aufgabe umfasst alle drei Anforderungsbereiche. Jeder Operator verlangt eine andere Art der Antwort.",
+    "exercises": [
+     "Ordne fünf Operatoren den Anforderungsbereichen zu.",
+     "Unterscheide beschreiben und erläutern.",
+     "Bearbeite eine Teilaufgabe mit dem Operator implementieren.",
+     "Was verlangt der Operator beurteilen?",
+     "Plane die Zeit für eine Abiturklausur."
+    ],
+    "test": [
+     "Was verlangt der Operator nennen?",
+     "Welche Bereiche verbindet eine Abituraufgabe?",
+     "Welcher Operator verlangt Programmcode?",
+     "Wie viele Anforderungsbereiche umfasst das Beispiel?",
+     "Was verlangt beurteilen?"
+    ],
+    "steps": [
+     "Lies die Aufgabe vollständig.",
+     "Markiere die Operatoren.",
+     "Plane die Antworten.",
+     "Kontrolliere am Ende."
+    ],
+    "answers": [
+     "eine Aufzählung ohne Erklärung",
+     "Modellierung, Implementierung und Reflexion",
+     "implementieren",
+     "drei",
+     "ein begründetes Urteil"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Abitur: Gemischte Übungsaufgabe",
+    "theory": "Eine typische Abituraufgabe verbindet mehrere Themen: zum Beispiel einen Automaten zur Eingabeprüfung, eine Datenbank zur Speicherung und Überlegungen zur Sicherheit. Wichtig ist, Zusammenhänge zwischen den Themen zu erkennen.",
+    "sample": "Ein Online-Ticketsystem prüft Ticketnummern mit einem Automaten, speichert Buchungen in einer Datenbank und überträgt Daten über HTTPS.",
+    "worked": "Automaten, SQL und Kryptologie greifen ineinander. So zeigt sich die Vernetzung der Themen.",
+    "exercises": [
+     "Entwirf den Automaten für Ticketnummern im Format AB-1234.",
+     "Modelliere die Datenbank für Buchungen.",
+     "Schreibe eine SQL-Abfrage für alle Buchungen eines Tages.",
+     "Erkläre, wie HTTPS die Daten schützt.",
+     "Beurteile Risiken des Systems."
+    ],
+    "test": [
+     "Welche Themen verbindet die Übungsaufgabe?",
+     "Womit werden Ticketnummern geprüft?",
+     "Wo werden Buchungen gespeichert?",
+     "Wie werden Daten übertragen?",
+     "Was ist bei der Bearbeitung wichtig?"
+    ],
+    "steps": [
+     "Zerlege die Aufgabe in Teile.",
+     "Ordne die Themen zu.",
+     "Bearbeite jeden Teil.",
+     "Verbinde die Ergebnisse."
+    ],
+    "answers": [
+     "Automaten, Datenbanken und Kryptologie",
+     "mit einem Automaten",
+     "in einer Datenbank",
+     "über HTTPS",
+     "Zusammenhänge zu erkennen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Abitur: Wiederholung Automaten und Sprachen",
+    "theory": "Für das Abitur muss man Automaten entwerfen, Übergangstabellen lesen, Wörter auf Akzeptanz prüfen, Grammatiken angeben und reguläre von nicht regulären Sprachen unterscheiden. Häufig wird ein Automat zusätzlich implementiert.",
+    "sample": "Aufgabe: Entwerfen Sie einen DEA, der Binärzahlen akzeptiert, die durch 3 teilbar sind.",
+    "worked": "Die drei Zustände entsprechen den Resten 0, 1 und 2. Beim Lesen eines Bits wird der Rest als (2 · Rest + Bit) mod 3 berechnet.",
+    "exercises": [
+     "Zeichne den DEA für durch 3 teilbare Binärzahlen.",
+     "Prüfe die Wörter 110 und 111.",
+     "Gib eine Grammatik für Wörter mit gerader Länge an.",
+     "Begründe, ob eine gegebene Sprache regulär ist.",
+     "Implementiere deinen Automaten in Python."
+    ],
+    "test": [
+     "Wofür stehen die Zustände im Teilbarkeitsautomaten?",
+     "Wie berechnet man den neuen Rest?",
+     "Wird 110 akzeptiert?",
+     "Wie viele Zustände braucht der Automat?",
+     "Was wird oft zusätzlich verlangt?"
+    ],
+    "steps": [
+     "Lies die Sprache genau.",
+     "Bestimme die nötigen Zustände.",
+     "Zeichne und teste den Automaten.",
+     "Zum Schluss: Implementiere ihn."
+    ],
+    "answers": [
+     "für die Reste 0, 1 und 2",
+     "(2 · Rest + Bit) mod 3",
+     "ja, denn 110 ist 6",
+     "drei",
+     "die Implementierung"
+    ]
+   }
+  }
+ }
+}

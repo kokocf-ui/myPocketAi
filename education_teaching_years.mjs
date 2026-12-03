@@ -97,12 +97,25 @@ export function educationSubjectYearVisible(country,subject,grade){
  return (EDUCATION_AUTHORED_YEARS[s]?.[c]||[]).includes(g);
 }
 
+// subject → country → authored university study years (uni-ba-N), e.g. DE History.
+export const EDUCATION_AUTHORED_UNI_YEARS=Object.freeze((()=>{
+ const out={};
+ for(const [subject,catalog] of Object.entries(catalogs))for(const row of catalog?.years||[]){
+  const c=String(row?.country||'').toUpperCase(),g=String(row?.grade||'');
+  if(row?.stage!=='advanced'||!c||!/^uni-ba-\d$/.test(g))continue;
+  const list=((out[subject]??={})[c]??=[]);if(!list.includes(g))list.push(g);
+ }
+ for(const s of Object.values(out))for(const list of Object.values(s))list.sort();
+ return out;
+})());
+
 const browserTeaching=Object.fromEntries(Object.entries(EDUCATION_TEACHING_YEARS).map(([c,subjects])=>
  [c,Object.fromEntries(Object.entries(subjects).map(([s,v])=>[s,[...v.school]]))]));
 
 export const EDUCATION_TEACHING_YEARS_SCRIPT=
  'const EDU_TEACHING_YEARS='+JSON.stringify(browserTeaching)+';\n'+
  'const EDU_AUTHORED_SCHOOL_YEARS='+JSON.stringify(EDUCATION_AUTHORED_YEARS)+';\n'+
+ 'const EDU_AUTHORED_UNI_YEARS='+JSON.stringify(EDUCATION_AUTHORED_UNI_YEARS)+';\n'+
  'const EDU_TEACHING_SUBJECTS='+JSON.stringify(EDUCATION_TEACHING_SUBJECTS)+';\n'+
  'var eduSubjectKey='+educationSubjectKey.toString()+';\n'+
  'var eduSubjectYearVisible='+String.raw`function eduSubjectYearVisible(country,subject,grade){

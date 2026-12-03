@@ -1,0 +1,891 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "f27a7fca60f25ae8713fe4df4d6fbc289ea42f90a0190f82e62de1a48da77c10",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de physique-chimie du cycle 4, arrêté du 9-11-2015 modifié par l’arrêté du 17-7-2020 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), classe de 5e, partie physique selon les repères annuels : mouvement et interactions (trajectoire, vitesse, référentiel), l’énergie et ses conversions (sources, chaînes d’énergie, circuits électriques), des signaux pour observer et communiquer (lumière, ombres, son), l’Univers et le système solaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Décrire un mouvement",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05"
+   ]
+  },
+  {
+   "title": "L’énergie et ses conversions",
+   "keys": [
+    "eu-year-fr-lower-5e-l06",
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08",
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11"
+   ]
+  },
+  {
+   "title": "La lumière",
+   "keys": [
+    "eu-year-fr-lower-5e-l12",
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16"
+   ]
+  },
+  {
+   "title": "Le son",
+   "keys": [
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18",
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20"
+   ]
+  },
+  {
+   "title": "L’Univers et le système solaire",
+   "keys": [
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "Trajectoire et référentiel",
+    "theory": "Pour décrire un mouvement, on choisit d’abord un objet de référence, appelé référentiel. Un objet est en mouvement s’il change de position par rapport à ce référentiel, sinon il est immobile. La trajectoire est l’ensemble des positions successives de l’objet : elle peut être rectiligne (droite), circulaire (cercle) ou curviligne (courbe quelconque).",
+    "sample": "Dans un train qui roule, un voyageur assis est immobile par rapport à son siège, mais en mouvement par rapport au quai.",
+    "worked": "Le mouvement dépend du référentiel choisi : il faut toujours le préciser avant de décrire un mouvement.",
+    "exercises": [
+     "Définis un référentiel.",
+     "Le voyageur assis est-il en mouvement par rapport au quai ?",
+     "Cite trois types de trajectoires.",
+     "Quelle est la trajectoire d’un point d’une roue de vélo par rapport au cadre ?",
+     "Pourquoi faut-il préciser le référentiel ?"
+    ],
+    "test": [
+     "Comment appelle-t-on l’objet de référence pour décrire un mouvement ?",
+     "Quelle trajectoire décrit une bille qui tombe verticalement ?",
+     "Quelle trajectoire décrit la pointe d’une aiguille de montre ?",
+     "Par rapport à quoi le voyageur assis est-il immobile ?",
+     "Comment appelle-t-on l’ensemble des positions successives d’un objet ?"
+    ],
+    "steps": [
+     "Choisis un référentiel.",
+     "Repère les positions successives de l’objet.",
+     "Décris la trajectoire obtenue."
+    ],
+    "answers": [
+     "le référentiel",
+     "rectiligne",
+     "circulaire",
+     "par rapport à son siège",
+     "la trajectoire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Vitesse constante, accélération, ralentissement",
+    "theory": "Une chronophotographie montre les positions d’un objet à intervalles de temps égaux. Si les distances entre deux positions successives sont égales, le mouvement est uniforme (vitesse constante). Si elles augmentent, le mouvement est accéléré ; si elles diminuent, il est ralenti. On combine trajectoire et vitesse : mouvement rectiligne uniforme, circulaire accéléré, etc.",
+    "sample": "Sur une chronophotographie d’une balle qui roule, les écarts entre positions valent 2 cm, 2 cm, 2 cm, 2 cm.",
+    "worked": "Les écarts sont égaux et la trajectoire est droite : c’est un mouvement rectiligne uniforme.",
+    "exercises": [
+     "Qu’est-ce qu’une chronophotographie ?",
+     "Comment reconnaître un mouvement uniforme ?",
+     "Comment reconnaître un mouvement accéléré ?",
+     "Décris le mouvement d’une voiture qui freine sur une route droite.",
+     "Décris le mouvement d’un manège qui tourne à vitesse constante."
+    ],
+    "test": [
+     "Comment sont les écarts dans un mouvement uniforme ?",
+     "Comment évoluent les écarts dans un mouvement ralenti ?",
+     "Quel mouvement a une balle dont les écarts valent 1, 2, 3, 4 cm ?",
+     "Quelle est la nature du mouvement de l’exemple ?",
+     "Comment qualifie-t-on la vitesse dans un mouvement uniforme ?"
+    ],
+    "steps": [
+     "Mesure les écarts entre positions.",
+     "Compare-les entre eux.",
+     "Conclus sur la nature du mouvement."
+    ],
+    "answers": [
+     "égaux",
+     "ils diminuent",
+     "accéléré",
+     "rectiligne uniforme",
+     "constante"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Calculer une vitesse",
+    "theory": "La vitesse moyenne se calcule en divisant la distance parcourue par la durée du parcours : v = d ÷ t. Si d est en mètres et t en secondes, v est en mètres par seconde (m/s) ; si d est en kilomètres et t en heures, v est en km/h. Pour passer de m/s à km/h, on multiplie par 3,6.",
+    "sample": "Un cycliste parcourt 30 km en 2 heures. Sa vitesse moyenne vaut 30 ÷ 2 = 15 km/h.",
+    "worked": "On divise la distance (30 km) par la durée (2 h) et on écrit l’unité km/h.",
+    "exercises": [
+     "Écris la formule de la vitesse.",
+     "Calcule la vitesse d’un coureur qui fait 100 m en 20 s.",
+     "Convertis 10 m/s en km/h.",
+     "Un train parcourt 300 km en 3 h : quelle est sa vitesse ?",
+     "Quelle distance parcourt-on en 2 h à 50 km/h ?"
+    ],
+    "test": [
+     "Quelle vitesse pour 30 km en 2 h ?",
+     "Par combien multiplie-t-on pour passer de m/s en km/h ?",
+     "Quelle unité si d est en m et t en s ?",
+     "Quelle vitesse pour 100 m en 20 s ?",
+     "Quelle distance en 2 h à 50 km/h ?"
+    ],
+    "steps": [
+     "Relève la distance et la durée.",
+     "Ensuite : Vérifie les unités.",
+     "Divise la distance par la durée."
+    ],
+    "answers": [
+     "15 km/h",
+     "3,6",
+     "m/s",
+     "5 m/s",
+     "100 km"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Actions de contact et actions à distance",
+    "theory": "Un objet peut agir sur un autre : on parle d’action mécanique. Une action peut mettre un objet en mouvement, modifier son mouvement (accélérer, ralentir, dévier) ou le déformer. Certaines actions s’exercent au contact (main qui pousse, pied qui frappe un ballon, frottements), d’autres à distance (attraction de la Terre, aimant qui attire un clou).",
+    "sample": "Un aimant approché d’une bille d’acier la met en mouvement sans la toucher.",
+    "worked": "L’aimant exerce une action à distance qui modifie le mouvement de la bille.",
+    "exercises": [
+     "Qu’est-ce qu’une action mécanique ?",
+     "Cite trois effets d’une action mécanique.",
+     "Cite deux actions de contact.",
+     "Cite deux actions à distance.",
+     "Quelle action fait tomber une pomme ?"
+    ],
+    "test": [
+     "L’action d’un aimant sur un clou est-elle de contact ou à distance ?",
+     "Quelle action à distance s’exerce sur tous les objets proches de la Terre ?",
+     "Quel effet produit le pied sur le ballon ?",
+     "Les frottements sont-ils une action de contact ou à distance ?",
+     "Que peut faire une action à un objet souple ?"
+    ],
+    "steps": [
+     "Identifie l’objet qui agit et l’objet qui subit.",
+     "Précise si l’action est de contact ou à distance.",
+     "Décris l’effet produit."
+    ],
+    "answers": [
+     "à distance",
+     "l’attraction de la Terre (le poids)",
+     "il le met en mouvement",
+     "de contact",
+     "le déformer"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Mouvement et sécurité routière",
+    "theory": "Un véhicule en mouvement ne s’arrête pas instantanément. La distance d’arrêt est la somme de la distance parcourue pendant le temps de réaction du conducteur (environ 1 seconde) et de la distance de freinage. Elle augmente fortement avec la vitesse, sur route mouillée, et quand le conducteur est fatigué, distrait par son téléphone ou sous l’effet de l’alcool.",
+    "sample": "À 50 km/h, une voiture parcourt environ 14 m pendant 1 seconde de réaction, puis environ 14 m de freinage : 28 m au total.",
+    "worked": "Distance d’arrêt = distance de réaction + distance de freinage = 14 + 14 = 28 m.",
+    "exercises": [
+     "Définis la distance d’arrêt.",
+     "Quelle est la durée moyenne du temps de réaction ?",
+     "Pourquoi la distance d’arrêt augmente-t-elle avec la vitesse ?",
+     "Cite trois facteurs qui allongent la distance d’arrêt.",
+     "Pourquoi ne faut-il pas téléphoner en roulant ?"
+    ],
+    "test": [
+     "Quelle distance d’arrêt totale à 50 km/h dans l’exemple ?",
+     "Quelle durée environ pour le temps de réaction ?",
+     "Quelle distance est parcourue pendant le temps de réaction à 50 km/h ?",
+     "La distance de freinage augmente-t-elle sur route mouillée ?",
+     "Quelles sont les deux parties de la distance d’arrêt ?"
+    ],
+    "steps": [
+     "Calcule la distance de réaction.",
+     "Ajoute la distance de freinage.",
+     "Conclus sur les règles de prudence."
+    ],
+    "answers": [
+     "28 m",
+     "environ 1 seconde",
+     "environ 14 m",
+     "oui",
+     "réaction et freinage"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Les sources d’énergie",
+    "theory": "L’énergie permet de produire un mouvement, de la chaleur, de la lumière ou de faire fonctionner des appareils. Les sources d’énergie sont renouvelables si elles se reconstituent rapidement à l’échelle humaine (Soleil, vent, eau, biomasse, géothermie) ou non renouvelables (pétrole, charbon, gaz, uranium). La combustion des énergies fossiles rejette du dioxyde de carbone.",
+    "sample": "Une éolienne utilise l’énergie du vent ; une centrale à charbon brûle une ressource qui a mis des millions d’années à se former.",
+    "worked": "L’éolienne utilise une source renouvelable, la centrale à charbon une source non renouvelable.",
+    "exercises": [
+     "Cite cinq sources d’énergie renouvelables.",
+     "Cite trois sources non renouvelables.",
+     "Pourquoi le pétrole est-il non renouvelable ?",
+     "Quel gaz rejette la combustion du charbon ?",
+     "Classe : bois, gaz naturel, Soleil, uranium."
+    ],
+    "test": [
+     "Le vent est-il une source renouvelable ou non renouvelable ?",
+     "Quelle source utilise une centrale nucléaire ?",
+     "Quel gaz rejettent les énergies fossiles ?",
+     "Quelle source d’énergie utilise un panneau solaire ?",
+     "En combien de temps se forment les énergies fossiles ?"
+    ],
+    "steps": [
+     "Identifie la source d’énergie.",
+     "Détermine si elle se reconstitue rapidement.",
+     "Classe-la : renouvelable ou non."
+    ],
+    "answers": [
+     "renouvelable",
+     "l’uranium",
+     "le dioxyde de carbone",
+     "le Soleil",
+     "en millions d’années"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Formes et chaînes d’énergie",
+    "theory": "L’énergie existe sous plusieurs formes : cinétique (liée au mouvement), électrique, thermique, lumineuse, chimique (stockée dans les aliments, les piles, les carburants), nucléaire. Un convertisseur transforme une forme d’énergie en une autre. On représente ces transferts par une chaîne d’énergie. L’énergie se conserve : elle ne se crée pas et ne disparaît pas, elle se transforme.",
+    "sample": "Une lampe de poche : la pile (énergie chimique) fournit de l’énergie électrique ; la lampe la convertit en énergie lumineuse et thermique.",
+    "worked": "Chaîne : pile (chimique) → électrique → lampe → lumineuse + thermique (perdue).",
+    "exercises": [
+     "Cite six formes d’énergie.",
+     "Qu’est-ce qu’un convertisseur ?",
+     "Dessine la chaîne d’énergie d’un ventilateur.",
+     "Explique d’où vient l’énergie fournie par une pile.",
+     "Que signifie « l’énergie se conserve » ?"
+    ],
+    "test": [
+     "Quelle forme d’énergie est liée au mouvement ?",
+     "Quelle forme d’énergie stocke une pile ?",
+     "En quelle énergie une lampe convertit-elle l’électricité ?",
+     "Quelle énergie est perdue par la lampe ?",
+     "Quelle énergie stockent les aliments ?"
+    ],
+    "steps": [
+     "Identifie le réservoir d’énergie.",
+     "Repère le convertisseur.",
+     "Indique les formes d’énergie reçues et fournies."
+    ],
+    "answers": [
+     "l’énergie cinétique",
+     "l’énergie chimique",
+     "en énergie lumineuse",
+     "l’énergie thermique",
+     "l’énergie chimique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Le circuit électrique simple",
+    "theory": "Un circuit électrique comporte un générateur (pile), des récepteurs (lampe, moteur, DEL) et des fils de connexion, reliés en boucle fermée. Le courant ne circule que si le circuit est fermé. On représente le circuit par un schéma normalisé avec des symboles. Un interrupteur ouvert empêche le passage du courant. Un court-circuit du générateur est dangereux.",
+    "sample": "Une pile, une lampe et un interrupteur forment une seule boucle : la lampe brille seulement quand l’interrupteur est fermé.",
+    "worked": "L’interrupteur ouvert coupe la boucle : le courant ne circule plus et la lampe s’éteint.",
+    "exercises": [
+     "Cite les éléments d’un circuit électrique.",
+     "Quand le courant circule-t-il ?",
+     "Dessine le symbole d’une lampe.",
+     "Pourquoi un court-circuit est-il dangereux ?",
+     "Quel est le rôle d’un interrupteur ?"
+    ],
+    "test": [
+     "Quel dipôle fournit l’énergie électrique ?",
+     "Que se passe-t-il quand l’interrupteur est ouvert ?",
+     "Comment doit être le circuit pour que le courant circule ?",
+     "Que risque-t-on avec un court-circuit de la pile ?",
+     "Dans quel sens ne s’allume pas une DEL mal branchée ?"
+    ],
+    "steps": [
+     "Repère le générateur et les récepteurs.",
+     "Vérifie que la boucle est fermée.",
+     "Conclus sur le fonctionnement."
+    ],
+    "answers": [
+     "le générateur (la pile)",
+     "le courant ne circule plus",
+     "fermé",
+     "un échauffement, un incendie",
+     "dans le sens bloquant"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "Circuits en série et en dérivation",
+    "theory": "Dans un circuit en série, les dipôles forment une seule boucle : si une lampe grille, les autres s’éteignent. Dans un circuit en dérivation, chaque dipôle est dans une boucle différente reliée au générateur : si une lampe grille, les autres continuent de briller. Les installations domestiques sont en dérivation pour que les appareils fonctionnent indépendamment.",
+    "sample": "Dans une guirlande ancienne montée en série, une ampoule grillée éteignait toute la guirlande.",
+    "worked": "En série, une coupure en un point ouvre la boucle unique et arrête le courant partout.",
+    "exercises": [
+     "Qu’est-ce qu’un circuit en série ?",
+     "Qu’est-ce qu’un circuit en dérivation ?",
+     "Que se passe-t-il si une lampe grille en série ?",
+     "Que se passe-t-il en dérivation ?",
+     "Pourquoi les maisons sont-elles câblées en dérivation ?"
+    ],
+    "test": [
+     "Combien de boucles dans un circuit en série ?",
+     "Que font les autres lampes en dérivation si une grille ?",
+     "Quel montage est utilisé dans les maisons ?",
+     "Comment était montée la guirlande ancienne ?",
+     "Que provoque une coupure dans un circuit en série ?"
+    ],
+    "steps": [
+     "Compte les boucles du circuit.",
+     "Identifie le type de montage.",
+     "Prévois l’effet d’une lampe grillée."
+    ],
+    "answers": [
+     "une",
+     "elles continuent de briller",
+     "en dérivation",
+     "en série",
+     "tout s’éteint"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "Conducteurs, isolants et sécurité",
+    "theory": "Les matériaux conducteurs laissent passer le courant électrique (métaux, graphite, eau du robinet, corps humain) ; les isolants ne le laissent pas passer (plastique, verre, bois sec, air). Le corps humain étant conducteur, le courant du secteur (230 V) peut provoquer une électrocution. Les règles de sécurité : ne jamais toucher une prise avec les mains mouillées, ne pas introduire d’objet métallique dans une prise.",
+    "sample": "Les fils électriques sont en cuivre entouré d’une gaine en plastique.",
+    "worked": "Le cuivre conduit le courant ; la gaine isolante protège l’utilisateur.",
+    "exercises": [
+     "Cite trois matériaux conducteurs.",
+     "Cite trois matériaux isolants.",
+     "Pourquoi le corps humain est-il en danger ?",
+     "Pourquoi le secteur est-il plus dangereux qu’une pile ?",
+     "Cite deux règles de sécurité électrique."
+    ],
+    "test": [
+     "Le cuivre est-il conducteur ou isolant ?",
+     "Quelle est la tension du secteur en France ?",
+     "Pourquoi les fils sont-ils entourés de plastique ?",
+     "Le bois sec est-il conducteur ou isolant ?",
+     "Quel danger présente le secteur pour le corps humain ?"
+    ],
+    "steps": [
+     "Teste le matériau dans un circuit.",
+     "Observe si la lampe s’allume.",
+     "Classe le matériau : conducteur ou isolant."
+    ],
+    "answers": [
+     "conducteur",
+     "230 V",
+     "pour isoler et protéger",
+     "isolant",
+     "l’électrocution"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "Économiser l’énergie électrique",
+    "theory": "Les appareils électriques n’ont pas tous la même puissance, exprimée en watts (W) : une lampe DEL consomme environ 8 W, un four 2 000 W. Plus un appareil est puissant et plus il fonctionne longtemps, plus il consomme d’énergie. Éteindre les appareils en veille, choisir des lampes DEL et des appareils économes réduit la consommation et la facture.",
+    "sample": "Une lampe DEL de 8 W éclaire autant qu’une ancienne lampe à incandescence de 60 W.",
+    "worked": "La DEL consomme environ 7 fois moins d’énergie pour le même éclairage.",
+    "exercises": [
+     "Quelle unité mesure la puissance ?",
+     "Compare la puissance d’une lampe DEL et d’un four.",
+     "Pourquoi éteindre les appareils en veille ?",
+     "Calcule combien de fois moins consomme la DEL de l’exemple.",
+     "Propose trois gestes pour économiser l’électricité."
+    ],
+    "test": [
+     "Quelle puissance environ pour une lampe DEL ?",
+     "Quelle unité mesure la puissance électrique ?",
+     "Quelle lampe ancienne éclaire comme une DEL de 8 W ?",
+     "Un four est-il plus ou moins puissant qu’une lampe ?",
+     "Combien de fois moins consomme la DEL dans l’exemple ?"
+    ],
+    "steps": [
+     "Relève la puissance des appareils.",
+     "Compare leurs consommations.",
+     "Propose des économies."
+    ],
+    "answers": [
+     "environ 8 W",
+     "le watt",
+     "une lampe de 60 W",
+     "plus puissant",
+     "environ 7 fois"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Sources primaires et objets diffusants",
+    "theory": "Une source primaire de lumière produit sa propre lumière (Soleil, flamme, lampe allumée). Un objet diffusant renvoie dans toutes les directions une partie de la lumière qu’il reçoit (Lune, livre, mur). Pour voir un objet, il faut que de la lumière provenant de cet objet entre dans notre œil. Dans le noir complet, on ne voit rien.",
+    "sample": "La Lune n’émet pas de lumière : elle diffuse la lumière du Soleil, ce qui nous permet de la voir la nuit.",
+    "worked": "La Lune est un objet diffusant, le Soleil une source primaire.",
+    "exercises": [
+     "Qu’est-ce qu’une source primaire ?",
+     "Qu’est-ce qu’un objet diffusant ?",
+     "La Lune est-elle une source primaire ?",
+     "Quelle condition faut-il pour voir un objet ?",
+     "Classe : écran de téléphone allumé, miroir, bougie, nuage."
+    ],
+    "test": [
+     "La flamme d’une bougie est-elle une source primaire ou un objet diffusant ?",
+     "Quelle source éclaire la Lune ?",
+     "Que doit-il entrer dans l’œil pour voir un objet ?",
+     "Voit-on un livre dans le noir complet ?",
+     "Un mur blanc est-il un objet diffusant ?"
+    ],
+    "steps": [
+     "Demande-toi si l’objet produit sa propre lumière.",
+     "Sinon, vérifie qu’il est éclairé.",
+     "Classe-le : source primaire ou objet diffusant."
+    ],
+    "answers": [
+     "une source primaire",
+     "le Soleil",
+     "de la lumière",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "Propagation rectiligne de la lumière",
+    "theory": "Dans un milieu transparent et homogène (air, eau, verre), la lumière se propage en ligne droite. On représente son trajet par un rayon lumineux : une droite fléchée dans le sens de propagation. Un faisceau lumineux est un ensemble de rayons. La lumière se propage aussi dans le vide, à environ 300 000 km/s.",
+    "sample": "Un faisceau laser qui traverse de la fumée montre un trait parfaitement droit.",
+    "worked": "La fumée diffuse un peu de lumière et rend visible le trajet rectiligne du faisceau.",
+    "exercises": [
+     "Comment se propage la lumière dans un milieu homogène ?",
+     "Comment représente-t-on un rayon lumineux ?",
+     "Qu’est-ce qu’un faisceau lumineux ?",
+     "La lumière se propage-t-elle dans le vide ?",
+     "Quelle est la vitesse de la lumière dans le vide ?"
+    ],
+    "test": [
+     "Quelle forme a le trajet de la lumière dans l’air ?",
+     "Quelle vitesse environ a la lumière dans le vide ?",
+     "Comment appelle-t-on un ensemble de rayons ?",
+     "Que montre le laser dans la fumée ?",
+     "Que représente la flèche d’un rayon ?"
+    ],
+    "steps": [
+     "Identifie la source.",
+     "Trace le rayon en ligne droite.",
+     "Indique le sens de propagation par une flèche."
+    ],
+    "answers": [
+     "une ligne droite",
+     "environ 300 000 km/s",
+     "un faisceau",
+     "un trajet rectiligne",
+     "le sens de propagation"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Ombres propres et ombres portées",
+    "theory": "Un objet opaque éclairé présente une partie éclairée et une partie sombre, l’ombre propre. Derrière lui, il empêche la lumière d’atteindre l’écran : c’est l’ombre portée. La forme de l’ombre portée s’explique par la propagation rectiligne. Plus l’objet est proche de la source, plus son ombre portée est grande.",
+    "sample": "Une main placée près d’une lampe donne une ombre portée beaucoup plus grande sur le mur que lorsqu’elle est près du mur.",
+    "worked": "Les rayons qui frôlent la main s’écartent davantage quand la main est proche de la source.",
+    "exercises": [
+     "Distingue ombre propre et ombre portée.",
+     "Pourquoi se forme une ombre portée ?",
+     "Comment varie l’ombre si on rapproche l’objet de la source ?",
+     "Trace les rayons qui délimitent une ombre portée.",
+     "Pourquoi notre ombre est-elle courte à midi en été ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la partie non éclairée de l’objet ?",
+     "Comment appelle-t-on la zone sombre sur l’écran ?",
+     "L’ombre grandit-elle quand l’objet s’approche de la source ?",
+     "Quel type d’objet produit une ombre nette ?",
+     "Quelle propriété de la lumière explique la forme de l’ombre ?"
+    ],
+    "steps": [
+     "Trace les rayons issus de la source qui frôlent l’objet.",
+     "Prolonge-les jusqu’à l’écran.",
+     "Délimite l’ombre portée."
+    ],
+    "answers": [
+     "l’ombre propre",
+     "l’ombre portée",
+     "oui",
+     "un objet opaque",
+     "la propagation rectiligne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Les phases de la Lune et les éclipses",
+    "theory": "La Lune tourne autour de la Terre en environ 29,5 jours. Une moitié de la Lune est toujours éclairée par le Soleil, mais nous en voyons une partie plus ou moins grande selon sa position : ce sont les phases (nouvelle lune, premier quartier, pleine lune, dernier quartier). Une éclipse de Lune se produit quand la Lune passe dans l’ombre de la Terre ; une éclipse de Soleil quand la Lune cache le Soleil.",
+    "sample": "À la pleine lune, la Terre se trouve entre le Soleil et la Lune : nous voyons toute la face éclairée.",
+    "worked": "À la nouvelle lune, la Lune est entre la Terre et le Soleil : nous voyons sa face non éclairée.",
+    "exercises": [
+     "Combien de temps dure un cycle de phases ?",
+     "Pourquoi la Lune a-t-elle des phases ?",
+     "Décris la position à la pleine lune.",
+     "Explique une éclipse de Lune.",
+     "Explique une éclipse de Soleil."
+    ],
+    "test": [
+     "Combien de jours dure un cycle lunaire ?",
+     "Quelle phase voit-on quand la Terre est entre le Soleil et la Lune ?",
+     "Quelle partie de la Lune est toujours éclairée ?",
+     "Dans l’ombre de quel astre passe la Lune lors d’une éclipse de Lune ?",
+     "Quel astre cache le Soleil lors d’une éclipse de Soleil ?"
+    ],
+    "steps": [
+     "Place Soleil, Terre et Lune.",
+     "Repère la moitié éclairée de la Lune.",
+     "Déduis ce que voit un observateur terrestre."
+    ],
+    "answers": [
+     "environ 29,5 jours",
+     "la pleine lune",
+     "la moitié tournée vers le Soleil",
+     "de la Terre",
+     "la Lune"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Lumière blanche et couleurs",
+    "theory": "La lumière blanche du Soleil est un mélange de lumières colorées. Un prisme ou des gouttes de pluie la décomposent en un spectre : rouge, orange, jaune, vert, bleu, indigo, violet (arc-en-ciel). Un objet nous paraît coloré car il diffuse certaines couleurs et absorbe les autres : une feuille verte diffuse surtout le vert.",
+    "sample": "Un arc-en-ciel apparaît quand le Soleil est dans notre dos et qu’il pleut devant nous.",
+    "worked": "Les gouttes de pluie décomposent la lumière blanche du Soleil comme de petits prismes.",
+    "exercises": [
+     "De quoi est composée la lumière blanche ?",
+     "Quel objet décompose la lumière ?",
+     "Cite les couleurs de l’arc-en-ciel.",
+     "Pourquoi une feuille paraît-elle verte ?",
+     "Dans quelles conditions voit-on un arc-en-ciel ?"
+    ],
+    "test": [
+     "Quel objet de verre décompose la lumière blanche ?",
+     "Quelle couleur diffuse surtout une feuille ?",
+     "Où doit se trouver le Soleil pour voir un arc-en-ciel ?",
+     "Comment appelle-t-on la bande de couleurs obtenue ?",
+     "Quelle couleur est à l’extérieur de l’arc-en-ciel ?"
+    ],
+    "steps": [
+     "Fais passer la lumière blanche à travers un prisme.",
+     "Observe le spectre obtenu.",
+     "Explique la couleur des objets."
+    ],
+    "answers": [
+     "le prisme",
+     "le vert",
+     "dans notre dos",
+     "un spectre",
+     "le rouge"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Production et propagation du son",
+    "theory": "Un son est produit par la vibration d’un objet (corde de guitare, membrane de haut-parleur, cordes vocales). Cette vibration se transmet de proche en proche à la matière environnante. Le son a donc besoin d’un milieu matériel pour se propager (air, eau, solides) : il ne se propage pas dans le vide.",
+    "sample": "Une sonnerie placée sous une cloche dont on retire l’air devient de moins en moins audible.",
+    "worked": "Sans air pour transmettre la vibration, le son ne peut plus se propager jusqu’à nous.",
+    "exercises": [
+     "Comment un son est-il produit ?",
+     "Cite trois objets qui vibrent pour produire un son.",
+     "Le son se propage-t-il dans le vide ?",
+     "Explique l’expérience de la sonnerie sous cloche.",
+     "Pourquoi n’entend-on pas les explosions dans l’espace ?"
+    ],
+    "test": [
+     "Que doit faire un objet pour produire un son ?",
+     "Le son se propage-t-il dans l’eau ?",
+     "Que devient la sonnerie quand on retire l’air ?",
+     "De quoi le son a-t-il besoin pour se propager ?",
+     "Quelles structures vibrent quand on parle ?"
+    ],
+    "steps": [
+     "Identifie l’objet qui vibre.",
+     "Identifie le milieu de propagation.",
+     "Conclus sur la possibilité d’entendre le son."
+    ],
+    "answers": [
+     "vibrer",
+     "oui",
+     "elle devient inaudible",
+     "d’un milieu matériel",
+     "les cordes vocales"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Vitesse du son et écho",
+    "theory": "Dans l’air, le son se propage à environ 340 m/s, bien moins vite que la lumière. Il est plus rapide dans l’eau (1 500 m/s) et dans les solides (5 000 m/s dans l’acier). Pendant un orage, on voit l’éclair avant d’entendre le tonnerre. L’écho est un son réfléchi par un obstacle.",
+    "sample": "On entend le tonnerre 3 secondes après avoir vu l’éclair. Distance de l’orage : 340 × 3 = 1 020 m, soit environ 1 km.",
+    "worked": "La lumière arrive presque instantanément ; le retard du son permet d’estimer la distance.",
+    "exercises": [
+     "Quelle est la vitesse du son dans l’air ?",
+     "Dans quel milieu le son est-il le plus rapide ?",
+     "Pourquoi voit-on l’éclair avant d’entendre le tonnerre ?",
+     "Calcule la distance d’un orage pour un retard de 6 s.",
+     "Qu’est-ce qu’un écho ?"
+    ],
+    "test": [
+     "Quelle vitesse du son dans l’air environ ?",
+     "Quelle vitesse du son dans l’eau ?",
+     "À quelle distance est l’orage de l’exemple ?",
+     "Lequel arrive en premier : l’éclair ou le tonnerre ?",
+     "Comment appelle-t-on un son réfléchi par un obstacle ?"
+    ],
+    "steps": [
+     "Mesure le retard entre l’éclair et le tonnerre.",
+     "Multiplie par la vitesse du son.",
+     "Exprime la distance en mètres puis en kilomètres."
+    ],
+    "answers": [
+     "environ 340 m/s",
+     "1 500 m/s",
+     "environ 1 km",
+     "l’éclair",
+     "un écho"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "Se protéger du bruit",
+    "theory": "Le niveau sonore se mesure en décibels (dB) avec un sonomètre. Une conversation est à environ 60 dB, un concert à 100 dB. À partir de 85 dB, une exposition prolongée peut abîmer l’oreille de façon irréversible ; au-delà de 120 dB, le son devient douloureux. Pour se protéger : s’éloigner des sources, limiter la durée d’exposition, porter des bouchons d’oreille, baisser le volume des écouteurs.",
+    "sample": "Un baladeur réglé à 100 dB pendant plus de 15 minutes par jour présente un risque pour l’audition.",
+    "worked": "Il vaut mieux baisser le volume et faire des pauses pour protéger les cellules de l’oreille interne.",
+    "exercises": [
+     "Quelle unité mesure le niveau sonore ?",
+     "Comment utilise-t-on un sonomètre ?",
+     "À partir de quel niveau y a-t-il un risque ?",
+     "Cite quatre moyens de se protéger du bruit.",
+     "Pourquoi les dommages sont-ils irréversibles ?"
+    ],
+    "test": [
+     "Quel niveau sonore pour une conversation ?",
+     "À partir de combien de décibels le son devient-il douloureux ?",
+     "Quel appareil mesure le niveau sonore ?",
+     "À partir de quel niveau une exposition prolongée est-elle dangereuse ?",
+     "Quel équipement protège les oreilles au concert ?"
+    ],
+    "steps": [
+     "Mesure le niveau sonore.",
+     "Compare-le aux seuils de risque.",
+     "Propose une protection adaptée."
+    ],
+    "answers": [
+     "environ 60 dB",
+     "120 dB",
+     "le sonomètre",
+     "85 dB",
+     "des bouchons d’oreille"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "Sons aigus et sons graves",
+    "theory": "Un son peut être aigu ou grave : c’est sa hauteur. Elle dépend de la fréquence de la vibration, c’est-à-dire du nombre de vibrations par seconde, exprimé en hertz (Hz). Plus la fréquence est élevée, plus le son est aigu. L’oreille humaine perçoit les sons de 20 Hz à 20 000 Hz environ. En dessous, ce sont des infrasons ; au-dessus, des ultrasons, que perçoivent les chauves-souris et les dauphins.",
+    "sample": "Sur une guitare, une corde plus courte ou plus tendue vibre plus vite et produit un son plus aigu.",
+    "worked": "La fréquence de vibration augmente : la hauteur du son augmente.",
+    "exercises": [
+     "Qu’est-ce que la hauteur d’un son ?",
+     "Quelle unité mesure la fréquence ?",
+     "Quel est le domaine audible de l’humain ?",
+     "Qu’est-ce qu’un ultrason ?",
+     "Comment rendre plus aigu le son d’une corde ?"
+    ],
+    "test": [
+     "Quelle unité mesure la fréquence d’un son ?",
+     "Un son de fréquence élevée est-il aigu ou grave ?",
+     "Quelle fréquence maximale entend l’oreille humaine ?",
+     "Comment appelle-t-on les sons inférieurs à 20 Hz ?",
+     "Quel animal utilise les ultrasons pour se repérer ?"
+    ],
+    "steps": [
+     "Mesure ou estime la fréquence.",
+     "Compare-la au domaine audible.",
+     "Conclus : aigu, grave, infrason ou ultrason."
+    ],
+    "answers": [
+     "le hertz",
+     "aigu",
+     "environ 20 000 Hz",
+     "des infrasons",
+     "la chauve-souris"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Le système solaire",
+    "theory": "Le système solaire est formé du Soleil, une étoile, et des objets qui tournent autour de lui : huit planètes (Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune), leurs satellites, des planètes naines, des astéroïdes et des comètes. Les quatre premières planètes sont rocheuses (telluriques), les quatre suivantes sont gazeuses et géantes.",
+    "sample": "La Terre est à environ 150 millions de kilomètres du Soleil ; la lumière du Soleil met environ 8 minutes pour nous parvenir.",
+    "worked": "Calcul : 150 000 000 km ÷ 300 000 km/s = 500 s, soit environ 8 minutes.",
+    "exercises": [
+     "Cite les huit planètes dans l’ordre.",
+     "Distingue planètes telluriques et gazeuses.",
+     "Qu’est-ce qu’un satellite ?",
+     "Calcule le temps de trajet de la lumière du Soleil.",
+     "Pluton est-elle une planète ?"
+    ],
+    "test": [
+     "Combien de planètes dans le système solaire ?",
+     "Quelle est la planète la plus proche du Soleil ?",
+     "Quelle est la plus grande planète ?",
+     "En combien de temps la lumière du Soleil nous parvient-elle ?",
+     "À quelle distance du Soleil se trouve la Terre ?"
+    ],
+    "steps": [
+     "Situe l’objet dans le système solaire.",
+     "Relève sa distance au Soleil.",
+     "Calcule le temps de trajet de la lumière."
+    ],
+    "answers": [
+     "huit",
+     "Mercure",
+     "Jupiter",
+     "environ 8 minutes",
+     "environ 150 millions de km"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Mouvements de la Terre : jours et saisons",
+    "theory": "La Terre tourne sur elle-même autour de l’axe des pôles en 24 heures : c’est la rotation, qui explique l’alternance des jours et des nuits. Elle tourne autour du Soleil en un an (365,25 jours) : c’est la révolution. L’axe de la Terre est incliné d’environ 23,5° : cette inclinaison explique les saisons, car la durée du jour et la hauteur du Soleil varient au cours de l’année.",
+    "sample": "En France, le 21 juin, le jour dure environ 16 heures ; le 21 décembre, environ 8 heures.",
+    "worked": "En été, l’hémisphère Nord est incliné vers le Soleil : les jours sont longs et le Soleil monte haut.",
+    "exercises": [
+     "Qu’est-ce que la rotation de la Terre ?",
+     "Qu’est-ce que la révolution ?",
+     "Pourquoi y a-t-il des jours et des nuits ?",
+     "Pourquoi y a-t-il des saisons ?",
+     "Pourquoi les saisons sont-elles inversées dans l’hémisphère Sud ?"
+    ],
+    "test": [
+     "En combien de temps la Terre tourne-t-elle sur elle-même ?",
+     "En combien de jours la Terre fait-elle le tour du Soleil ?",
+     "De combien de degrés l’axe de la Terre est-il incliné ?",
+     "Combien d’heures dure le jour le 21 juin en France ?",
+     "Quel mouvement explique l’alternance jour-nuit ?"
+    ],
+    "steps": [
+     "Identifie le mouvement concerné.",
+     "Relie-le à sa durée.",
+     "Explique le phénomène observé."
+    ],
+    "answers": [
+     "24 heures",
+     "365,25 jours",
+     "environ 23,5°",
+     "environ 16 heures",
+     "la rotation"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Distances dans l’Univers",
+    "theory": "Les distances dans l’Univers sont immenses. On utilise l’année-lumière (al), distance parcourue par la lumière en un an, environ 9 500 milliards de km. L’étoile la plus proche du Soleil, Proxima du Centaure, est à 4,2 al. Le Soleil fait partie de notre galaxie, la Voie lactée, qui contient plus de 100 milliards d’étoiles et mesure environ 100 000 al de diamètre.",
+    "sample": "La lumière de Proxima du Centaure que nous voyons aujourd’hui est partie il y a 4,2 ans.",
+    "worked": "Observer loin, c’est observer dans le passé : nous voyons l’étoile telle qu’elle était il y a 4,2 ans.",
+    "exercises": [
+     "Définis l’année-lumière.",
+     "À quelle distance est l’étoile la plus proche ?",
+     "Qu’est-ce que la Voie lactée ?",
+     "Combien d’étoiles contient-elle ?",
+     "Pourquoi dit-on que voir loin, c’est voir dans le passé ?"
+    ],
+    "test": [
+     "Combien de km environ dans une année-lumière ?",
+     "À combien d’années-lumière est Proxima du Centaure ?",
+     "Comment s’appelle notre galaxie ?",
+     "Quel diamètre environ a la Voie lactée ?",
+     "Il y a combien de temps est partie la lumière de Proxima que nous voyons ?"
+    ],
+    "steps": [
+     "Identifie l’objet observé.",
+     "Relève sa distance en années-lumière.",
+     "Déduis depuis quand sa lumière voyage."
+    ],
+    "answers": [
+     "environ 9 500 milliards de km",
+     "4,2 al",
+     "la Voie lactée",
+     "environ 100 000 al",
+     "il y a 4,2 ans"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "La gravitation",
+    "theory": "La gravitation est une action attractive à distance entre tous les objets qui ont une masse. Elle est d’autant plus forte que les masses sont grandes et que les objets sont proches. C’est la gravitation du Soleil qui maintient les planètes sur leur orbite, celle de la Terre qui retient la Lune et qui nous retient au sol. Sur la Lune, l’attraction est environ six fois plus faible que sur Terre.",
+    "sample": "Un astronaute qui saute 50 cm de haut sur Terre peut sauter environ 3 m sur la Lune.",
+    "worked": "L’attraction lunaire étant environ six fois plus faible, le saut est environ six fois plus haut.",
+    "exercises": [
+     "Qu’est-ce que la gravitation ?",
+     "De quoi dépend son intensité ?",
+     "Pourquoi les planètes tournent-elles autour du Soleil ?",
+     "Pourquoi saute-t-on plus haut sur la Lune ?",
+     "Qu’est-ce qui retient la Lune autour de la Terre ?"
+    ],
+    "test": [
+     "La gravitation est-elle attractive ou répulsive ?",
+     "Combien de fois l’attraction lunaire est-elle plus faible que celle de la Terre ?",
+     "Quel astre maintient les planètes sur leur orbite ?",
+     "Quelle hauteur de saut sur la Lune dans l’exemple ?",
+     "La gravitation s’exerce-t-elle à distance ou au contact ?"
+    ],
+    "steps": [
+     "Identifie les objets en interaction.",
+     "Évalue leurs masses et leur distance.",
+     "Explique le mouvement observé."
+    ],
+    "answers": [
+     "attractive",
+     "environ six fois",
+     "le Soleil",
+     "environ 3 m",
+     "à distance"
+    ]
+   }
+  }
+ }
+}

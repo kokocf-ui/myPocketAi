@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "785f971a8bd63928759d206fc26bb206c2b34f75e5090859275a57a82729cbe7",
+ "source": "https://formations-lettres.sorbonne-universite.fr/plugins/odf-web/www/_content/program-lhist1l-601/main/LICENCE%20Histoire.pdf",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Histoire, L1 (semestres 1 et 2) : UE « Question Histoire » en histoire ancienne (Grèce, Rome, Égypte pharaonique), médiévale, moderne et contemporaine ; méthodologie du travail universitaire (commentaire de document, dissertation, bibliographie)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Licence Histoire · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Histoire ancienne · Égypte, Grèce et Rome",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05",
+    "eu-year-fr-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Histoire médiévale · Le haut Moyen Âge (Ve–Xe siècle)",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Histoire moderne · L’Europe des XVIe et XVIIe siècles",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l13",
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Histoire contemporaine · L’Europe au XIXe siècle",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l19",
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "L’Égypte pharaonique : pouvoir et société",
+    "theory": "L’Égypte pharaonique (vers 3100–30 av. J.-C.) se divise en Ancien, Moyen et Nouvel Empire, séparés par des périodes intermédiaires. Le pharaon, garant de la Maât (ordre cosmique et justice), est à la fois roi et intermédiaire entre les dieux et les hommes. Une administration de scribes, un clergé puissant et une économie fondée sur la crue du Nil structurent la société.",
+    "sample": "La pierre de Rosette (196 av. J.-C.), déchiffrée par Champollion en 1822, porte un décret en hiéroglyphes, démotique et grec.",
+    "worked": "Le déchiffrement fonde l’égyptologie : l’historien accède enfin aux sources écrites égyptiennes, et non plus seulement aux récits grecs comme celui d’Hérodote.",
+    "exercises": [
+     "Présente la périodisation de l’Égypte pharaonique.",
+     "Définis la notion de Maât.",
+     "Quel est le rôle des scribes ?",
+     "Pourquoi la crue du Nil est-elle essentielle ?",
+     "Explique l’importance du déchiffrement de Champollion."
+    ],
+    "test": [
+     "Quel principe d’ordre le pharaon doit-il garantir ?",
+     "Qui déchiffre les hiéroglyphes ?",
+     "En quelle année a lieu ce déchiffrement ?",
+     "Quelle période voit la construction des grandes pyramides ?",
+     "Quelle dynastie grecque règne sur l’Égypte après Alexandre ?"
+    ],
+    "steps": [
+     "D’abord : Situe la période.",
+     "Analyse le pouvoir royal.",
+     "Identifie les sources."
+    ],
+    "answers": [
+     "la Maât",
+     "Jean-François Champollion",
+     "1822",
+     "l’Ancien Empire",
+     "les Lagides (Ptolémées)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "La cité grecque archaïque et classique",
+    "theory": "La polis est une communauté de citoyens autonome, dotée d’un territoire (chôra), d’un centre urbain (asty), d’institutions et de cultes propres. L’époque archaïque (VIIIe–VIe s.) voit la colonisation et l’apparition de la loi écrite ; l’époque classique (Ve–IVe s.) est dominée par Athènes et Sparte, opposées dans la guerre du Péloponnèse (431–404).",
+    "sample": "Thucydide, dans La Guerre du Péloponnèse, cherche la « cause la plus vraie » du conflit : la crainte que la puissance athénienne inspire à Sparte.",
+    "worked": "Il distingue causes profondes et prétextes. Cette exigence critique fait de lui un fondateur de la méthode historique.",
+    "exercises": [
+     "Définis la polis.",
+     "Distingue chôra et asty.",
+     "Présente la colonisation grecque.",
+     "Compare Athènes et Sparte.",
+     "Explique l’apport de Thucydide."
+    ],
+    "test": [
+     "Comment s’appelle le territoire rural de la cité ?",
+     "Quelles dates encadrent la guerre du Péloponnèse ?",
+     "Quel historien en fait le récit ?",
+     "Quel législateur réforme Athènes en 594 ?",
+     "Qui réforme les institutions athéniennes en 508/507 ?"
+    ],
+    "steps": [
+     "D’abord : Définis la cité.",
+     "Retrace son évolution.",
+     "Pour finir : Analyse une source."
+    ],
+    "answers": [
+     "la chôra",
+     "431–404 av. J.-C.",
+     "Thucydide",
+     "Solon",
+     "Clisthène"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Rome républicaine : institutions et conquêtes",
+    "theory": "La République romaine (509–27 av. J.-C.) repose sur un équilibre entre magistrats (consuls, préteurs, censeurs), Sénat et comices. Le conflit des ordres entre patriciens et plébéiens aboutit à l’égalité politique (IVe–IIIe s.). Rome conquiert l’Italie puis la Méditerranée (guerres puniques). Au Ier siècle, les guerres civiles mènent à la crise de la République.",
+    "sample": "Polybe décrit la constitution romaine comme un mélange de monarchie (consuls), d’aristocratie (Sénat) et de démocratie (peuple).",
+    "worked": "Cette analyse grecque explique la stabilité et la puissance de Rome, mais idéalise un système dominé par la nobilitas.",
+    "exercises": [
+     "Présente les magistratures romaines.",
+     "Qu’est-ce que le conflit des ordres ?",
+     "Raconte les guerres puniques.",
+     "Analyse la « constitution mixte » selon Polybe.",
+     "Pourquoi la République entre-t-elle en crise ?"
+    ],
+    "test": [
+     "Combien de consuls sont élus chaque année ?",
+     "Quel historien grec analyse la constitution mixte ?",
+     "Quelle cité Rome détruit-elle en 146 av. J.-C. ?",
+     "Quels tribuns tentent une réforme agraire ?",
+     "Quel dictateur est assassiné en 44 av. J.-C. ?"
+    ],
+    "steps": [
+     "Décris les institutions.",
+     "Explique l’expansion.",
+     "Pour finir : Analyse la crise."
+    ],
+    "answers": [
+     "deux",
+     "Polybe",
+     "Carthage",
+     "les Gracques",
+     "Jules César"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "Religions et cultes dans le monde gréco-romain",
+    "theory": "Les religions grecque et romaine sont polythéistes, civiques et ritualistes : on honore les dieux par des sacrifices pour obtenir leur bienveillance (pax deorum). Les cultes sont liés à la cité. Les cultes à mystères (Éleusis, Isis, Mithra) offrent une relation personnelle au divin. Le culte impérial se développe sous l’Empire.",
+    "sample": "À Rome, les augures interprètent le vol des oiseaux avant toute décision publique importante.",
+    "worked": "La religion est inséparable de la vie politique : un magistrat ne peut agir sans l’accord apparent des dieux.",
+    "exercises": [
+     "Définis la religion civique.",
+     "Qu’est-ce que la pax deorum ?",
+     "Présente un culte à mystères.",
+     "Pourquoi la religion est-elle politique ?",
+     "Qu’est-ce que le culte impérial ?"
+    ],
+    "test": [
+     "Quel sanctuaire grec abrite un oracle d’Apollon ?",
+     "Quels prêtres romains observent les oiseaux ?",
+     "Quels mystères célèbrent Déméter ?",
+     "Quelle déesse égyptienne a un culte à Rome ?",
+     "Comment appelle-t-on la paix avec les dieux ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Décris les pratiques.",
+     "Montre les liens avec la cité."
+    ],
+    "answers": [
+     "Delphes",
+     "les augures",
+     "les mystères d’Éleusis",
+     "Isis",
+     "la pax deorum"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Les sources de l’histoire ancienne",
+    "theory": "L’historien de l’Antiquité dispose de sources variées et lacunaires : textes littéraires (historiens, orateurs), épigraphie (inscriptions), papyrologie, numismatique (monnaies), archéologie. Chaque type de source exige des méthodes spécifiques. Les textes antiques ont été transmis par des copies médiévales qu’il faut éditer de façon critique.",
+    "sample": "Une inscription honorifique gravée sur une base de statue renseigne sur la carrière d’un notable et les institutions de sa cité.",
+    "worked": "L’épigraphie fournit des documents directs, souvent absents des textes littéraires, sur la vie municipale et sociale.",
+    "exercises": [
+     "Cite cinq types de sources de l’histoire ancienne.",
+     "Qu’est-ce que l’épigraphie ?",
+     "Qu’apprend-on des monnaies ?",
+     "Pourquoi les sources sont-elles lacunaires ?",
+     "Qu’est-ce qu’une édition critique ?"
+    ],
+    "test": [
+     "Quelle science étudie les inscriptions ?",
+     "Quelle science étudie les monnaies ?",
+     "Quelle science étudie les papyrus ?",
+     "Dans quel pays conserve-t-on le plus de papyrus ?",
+     "Comment les textes antiques nous sont-ils parvenus ?"
+    ],
+    "steps": [
+     "Identifie les sources.",
+     "Applique la bonne méthode.",
+     "Critique leur portée."
+    ],
+    "answers": [
+     "l’épigraphie",
+     "la numismatique",
+     "la papyrologie",
+     "l’Égypte",
+     "par des copies médiévales"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Méthode : le commentaire de document historique",
+    "theory": "Le commentaire de document universitaire comporte une introduction (présentation critique : nature, auteur, date, contexte, destinataire ; problématique ; plan), un développement en deux ou trois parties qui explique le texte sans le paraphraser, et une conclusion sur la portée du document. Les citations sont courtes et analysées.",
+    "sample": "Introduction type : « Ce texte est un extrait de la Guerre du Péloponnèse de Thucydide, historien athénien du Ve siècle av. J.-C., rédigé après 404… »",
+    "worked": "La présentation critique situe le document et son auteur ; la problématique annonce ce que le document permet de comprendre.",
+    "exercises": [
+     "Rédige la présentation critique d’un texte.",
+     "Formule une problématique.",
+     "Construis un plan en deux parties.",
+     "Explique une citation sans paraphraser.",
+     "Rédige une conclusion sur la portée."
+    ],
+    "test": [
+     "Que contient la présentation critique ?",
+     "Qu’est-ce que la paraphrase ?",
+     "Les citations doivent-elles être longues ?",
+     "Que contient la conclusion ?",
+     "Combien de parties comporte le développement ?"
+    ],
+    "steps": [
+     "Présente le document.",
+     "Construis l’explication.",
+     "Pour finir : Évalue la portée."
+    ],
+    "answers": [
+     "nature, auteur, date, contexte et destinataire",
+     "répéter le texte sans l’expliquer",
+     "non, courtes et analysées",
+     "la portée du document",
+     "deux ou trois"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "La fin de l’Empire romain d’Occident et les royaumes barbares",
+    "theory": "En 476, Odoacre dépose le dernier empereur d’Occident, Romulus Augustule. L’historiographie actuelle parle moins de « chute » que de « transformation » : les royaumes barbares (Wisigoths, Francs, Ostrogoths, Burgondes) reprennent des structures romaines, s’appuient sur l’Église et les élites gallo-romaines. Clovis, baptisé vers 496–508, unifie la Gaule.",
+    "sample": "Le baptême de Clovis, raconté par Grégoire de Tours un siècle plus tard, rallie au roi franc l’épiscopat gallo-romain.",
+    "worked": "Le récit de Grégoire, construit sur le modèle de Constantin, est autant une œuvre politique et religieuse qu’un témoignage.",
+    "exercises": [
+     "Que se passe-t-il en 476 ?",
+     "Distingue « chute » et « transformation » de l’Empire.",
+     "Cite quatre royaumes barbares.",
+     "Pourquoi le baptême de Clovis est-il important ?",
+     "Critique le récit de Grégoire de Tours."
+    ],
+    "test": [
+     "Qui dépose le dernier empereur d’Occident ?",
+     "Quel est son nom ?",
+     "Quel évêque raconte l’histoire des Francs ?",
+     "Quel peuple fonde un royaume en Espagne ?",
+     "Quelle dynastie fonde Clovis ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’événement.",
+     "Présente les interprétations.",
+     "Pour finir : Analyse une source."
+    ],
+    "answers": [
+     "Odoacre",
+     "Romulus Augustule",
+     "Grégoire de Tours",
+     "les Wisigoths",
+     "les Mérovingiens"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "L’Empire carolingien",
+    "theory": "Les Carolingiens remplacent les Mérovingiens en 751 avec Pépin le Bref, sacré par l’Église. Charlemagne étend le royaume et est couronné empereur à Rome en 800. Il gouverne par les comtes, les missi dominici et les capitulaires, et promeut la renaissance carolingienne (minuscule caroline, écoles). Le traité de Verdun (843) divise l’empire.",
+    "sample": "La minuscule caroline, écriture claire et régulière, est diffusée dans les scriptoria carolingiens.",
+    "worked": "Elle facilite la copie des textes antiques et chrétiens ; c’est l’ancêtre de nos caractères d’imprimerie minuscules.",
+    "exercises": [
+     "Comment les Carolingiens prennent-ils le pouvoir ?",
+     "Que signifie le couronnement de 800 ?",
+     "Que sont les capitulaires ?",
+     "Qu’est-ce que la renaissance carolingienne ?",
+     "Que décide le traité de Verdun ?"
+    ],
+    "test": [
+     "Qui devient roi des Francs en 751 ?",
+     "Quel pape couronne Charlemagne ?",
+     "Quelle écriture se diffuse au IXe siècle ?",
+     "Quel savant anglo-saxon conseille Charlemagne ?",
+     "Quel biographe écrit la Vie de Charlemagne ?"
+    ],
+    "steps": [
+     "Retrace l’ascension.",
+     "Décris le gouvernement.",
+     "Explique la renaissance culturelle."
+    ],
+    "answers": [
+     "Pépin le Bref",
+     "Léon III",
+     "la minuscule caroline",
+     "Alcuin",
+     "Éginhard"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "Byzance et l’Islam au haut Moyen Âge",
+    "theory": "L’Empire byzantin se maintient autour de Constantinople ; Justinien (527–565) tente la reconquête de l’Occident et codifie le droit romain. La querelle iconoclaste (726–843) divise l’empire. L’Islam, né au VIIe siècle, forme un empire des califes omeyyades (Damas) puis abbassides (Bagdad, 750). Ces espaces dialoguent et s’affrontent avec l’Occident.",
+    "sample": "Le Corpus iuris civilis de Justinien rassemble le droit romain en un ensemble cohérent.",
+    "worked": "Redécouvert en Occident au XIIe siècle à Bologne, il influence durablement le droit européen.",
+    "exercises": [
+     "Présente le règne de Justinien.",
+     "Qu’est-ce que la querelle iconoclaste ?",
+     "Distingue Omeyyades et Abbassides.",
+     "Pourquoi le Corpus iuris civilis est-il important ?",
+     "Montre les contacts entre ces mondes."
+    ],
+    "test": [
+     "Quel empereur codifie le droit romain ?",
+     "Quel nom porte ce recueil ?",
+     "Quand finit la querelle iconoclaste ?",
+     "Quelle dynastie fonde Bagdad ?",
+     "Dans quelle ville le droit romain est-il redécouvert ?"
+    ],
+    "steps": [
+     "Présente les deux mondes.",
+     "Analyse leurs crises.",
+     "Montre leurs héritages."
+    ],
+    "answers": [
+     "Justinien",
+     "le Corpus iuris civilis",
+     "en 843",
+     "les Abbassides",
+     "à Bologne"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "Monachisme et christianisation de l’Occident",
+    "theory": "Le monachisme se développe en Occident avec la règle de saint Benoît (VIe siècle), qui organise la vie des moines autour de la prière, du travail et de la lecture (« ora et labora »). Les monastères conservent les textes et jouent un rôle économique et missionnaire. Moines irlandais (Colomban) et anglo-saxons (Boniface) christianisent l’Europe du Nord.",
+    "sample": "La règle bénédictine prévoit sept offices quotidiens et l’obéissance à l’abbé.",
+    "worked": "Imposée à tous les monastères de l’empire par Louis le Pieux en 817, elle devient la norme du monachisme occidental.",
+    "exercises": [
+     "Qu’est-ce que la règle de saint Benoît ?",
+     "Que signifie « ora et labora » ?",
+     "Quel rôle culturel jouent les monastères ?",
+     "Qui sont Colomban et Boniface ?",
+     "Comment la règle bénédictine s’impose-t-elle ?"
+    ],
+    "test": [
+     "Quel saint rédige la règle monastique du VIe siècle ?",
+     "Quel monastère italien fonde-t-il ?",
+     "Quel empereur impose la règle en 817 ?",
+     "Quel missionnaire évangélise la Germanie ?",
+     "Comment s’appelle le chef d’un monastère ?"
+    ],
+    "steps": [
+     "Définis le monachisme.",
+     "Ensuite : Décris son rôle.",
+     "Montre son expansion."
+    ],
+    "answers": [
+     "saint Benoît",
+     "le Mont-Cassin",
+     "Louis le Pieux",
+     "Boniface",
+     "l’abbé"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "Les nouvelles invasions et la naissance de la féodalité",
+    "theory": "Aux IXe et Xe siècles, l’Occident subit les raids des Vikings, des Hongrois et des Sarrasins. Le pouvoir royal s’affaiblit au profit des grands. Les liens de vassalité se généralisent : un vassal prête hommage à un seigneur qui lui concède un fief. L’an mil voit l’essor des châteaux et la « mutation féodale », débattue par les historiens.",
+    "sample": "En 911, par le traité de Saint-Clair-sur-Epte, Charles le Simple cède aux Vikings de Rollon la future Normandie.",
+    "worked": "Le roi intègre les envahisseurs plutôt que de les combattre : les Normands se christianisent et deviennent des acteurs majeurs de l’Occident.",
+    "exercises": [
+     "Quels peuples envahissent l’Occident aux IXe–Xe siècles ?",
+     "Pourquoi le pouvoir royal s’affaiblit-il ?",
+     "Définis l’hommage et le fief.",
+     "Que décide le traité de 911 ?",
+     "Qu’est-ce que la « mutation féodale » ?"
+    ],
+    "test": [
+     "Quel chef viking reçoit la Normandie ?",
+     "En quelle année est signé ce traité ?",
+     "Quel peuple est vaincu au Lechfeld en 955 ?",
+     "Comment s’appelle la terre concédée au vassal ?",
+     "Quelle dynastie commence en 987 ?"
+    ],
+    "steps": [
+     "Décris les invasions.",
+     "Explique la féodalisation.",
+     "Pour finir : Présente le débat."
+    ],
+    "answers": [
+     "Rollon",
+     "911",
+     "les Hongrois",
+     "le fief",
+     "les Capétiens"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "Méthode : la recherche bibliographique",
+    "theory": "Toute recherche commence par une bibliographie. On distingue les manuels et synthèses, les ouvrages spécialisés, les articles de revues et les sources éditées. On utilise les catalogues (SUDOC, BnF), les portails (Cairn, Persée, OpenEdition) et l’on présente les références selon des normes précises : auteur, titre, lieu, éditeur, date.",
+    "sample": "Référence d’ouvrage : DUBY Georges, Les Trois Ordres ou l’imaginaire du féodalisme, Paris, Gallimard, 1978.",
+    "worked": "La norme permet de retrouver la référence. On classe la bibliographie par types (sources, ouvrages généraux, études) et par ordre alphabétique.",
+    "exercises": [
+     "Distingue manuel, ouvrage spécialisé et article.",
+     "Cite deux catalogues de bibliothèques.",
+     "Cite deux portails de revues en ligne.",
+     "Rédige une référence d’ouvrage.",
+     "Classe une bibliographie de dix titres."
+    ],
+    "test": [
+     "Quel catalogue recense les fonds universitaires français ?",
+     "Quel portail donne accès aux revues anciennes numérisées ?",
+     "Dans quel ordre classe-t-on les auteurs ?",
+     "Que met-on en italique dans une référence ?",
+     "Qu’est-ce qu’une source éditée ?"
+    ],
+    "steps": [
+     "Cherche les références.",
+     "Ensuite : Sélectionne-les.",
+     "Présente-les selon les normes."
+    ],
+    "answers": [
+     "le SUDOC",
+     "Persée",
+     "par ordre alphabétique",
+     "le titre de l’ouvrage",
+     "un document d’époque publié par un éditeur scientifique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "Définir l’époque moderne",
+    "theory": "L’histoire moderne, dans la tradition universitaire française, couvre la période de la fin du XVe siècle à 1789. Ses bornes sont discutées : prise de Constantinople (1453), découverte de l’Amérique (1492), Réforme (1517). Elle se caractérise par l’élargissement du monde, l’affirmation de l’État, les ruptures religieuses et l’essor de l’imprimé.",
+    "sample": "Les historiens anglo-saxons parlent d’« early modern period », souvent jusqu’à 1800.",
+    "worked": "La périodisation n’est pas naturelle : elle dépend des traditions nationales et des questions que l’historien se pose.",
+    "exercises": [
+     "Quelles sont les bornes de l’époque moderne en France ?",
+     "Pourquoi ces bornes sont-elles discutées ?",
+     "Quels phénomènes caractérisent la période ?",
+     "Compare la périodisation française et anglo-saxonne.",
+     "Pourquoi périodiser ?"
+    ],
+    "test": [
+     "Quelle date marque la fin de l’époque moderne en France ?",
+     "Quelle ville tombe en 1453 ?",
+     "Comment les Anglo-Saxons appellent-ils cette période ?",
+     "Quelle invention diffuse l’imprimé ?",
+     "Quel événement religieux commence en 1517 ?"
+    ],
+    "steps": [
+     "D’abord : Définis les bornes.",
+     "Ensuite : Discute-les.",
+     "Caractérise la période."
+    ],
+    "answers": [
+     "1789",
+     "Constantinople",
+     "early modern period",
+     "l’imprimerie",
+     "la Réforme"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "Démographie et sociétés d’Ancien Régime",
+    "theory": "La démographie d’Ancien Régime est marquée par une forte natalité et une forte mortalité, notamment infantile (un enfant sur quatre meurt avant un an). Les crises de subsistance, les épidémies et les guerres provoquent des pics de mortalité. La démographie historique, fondée sur les registres paroissiaux, a été développée par Louis Henry et Pierre Goubert.",
+    "sample": "Pierre Goubert, dans Beauvais et le Beauvaisis (1960), reconstitue la démographie d’une région grâce aux registres paroissiaux.",
+    "worked": "Cette méthode révèle les crises de mortalité liées à la cherté du grain, au cœur de l’« ancien régime démographique ».",
+    "exercises": [
+     "Décris l’ancien régime démographique.",
+     "Qu’est-ce qu’une crise de subsistance ?",
+     "Quelles sources utilise la démographie historique ?",
+     "Quel est l’apport de Pierre Goubert ?",
+     "Pourquoi la mortalité infantile est-elle si élevée ?"
+    ],
+    "test": [
+     "Quelle source tient le curé depuis 1539 ?",
+     "Quel historien étudie le Beauvaisis ?",
+     "Quelle part d’enfants meurt avant un an ?",
+     "Quel démographe invente la reconstitution des familles ?",
+     "Quelle maladie frappe encore l’Europe au XVIIe siècle ?"
+    ],
+    "steps": [
+     "Décris les structures.",
+     "Présente les sources.",
+     "Explique les crises."
+    ],
+    "answers": [
+     "les registres paroissiaux",
+     "Pierre Goubert",
+     "environ un sur quatre",
+     "Louis Henry",
+     "la peste"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "Les guerres de Religion en Europe",
+    "theory": "Les divisions religieuses provoquent des conflits : guerres de Religion en France (1562–1598), révolte des Pays-Bas contre l’Espagne (1568–1648), guerre de Trente Ans dans le Saint-Empire (1618–1648). Les traités de Westphalie (1648) fondent un ordre européen d’États souverains. Les historiens étudient la violence religieuse (Denis Crouzet).",
+    "sample": "Les traités de Westphalie reconnaissent l’indépendance des Provinces-Unies et de la Confédération suisse.",
+    "worked": "Ils posent le principe de souveraineté des États et d’équilibre européen, longtemps considéré comme fondateur du système international moderne.",
+    "exercises": [
+     "Présente les guerres de Religion en France.",
+     "Pourquoi les Pays-Bas se révoltent-ils ?",
+     "Qu’est-ce que la guerre de Trente Ans ?",
+     "Que décident les traités de Westphalie ?",
+     "Quel est l’apport de Denis Crouzet ?"
+    ],
+    "test": [
+     "Quels traités mettent fin à la guerre de Trente Ans ?",
+     "En quelle année sont-ils signés ?",
+     "Quel événement déclenche la guerre de Trente Ans ?",
+     "Quel État devient indépendant de l’Espagne en 1648 ?",
+     "Quel édit met fin aux guerres de Religion en France ?"
+    ],
+    "steps": [
+     "D’abord : Situe les conflits.",
+     "Explique leurs causes.",
+     "Analyse leur règlement."
+    ],
+    "answers": [
+     "les traités de Westphalie",
+     "1648",
+     "la défenestration de Prague",
+     "les Provinces-Unies",
+     "l’édit de Nantes"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "L’absolutisme : réalités et débats",
+    "theory": "Le modèle absolutiste culmine avec Louis XIV. Mais l’historiographie récente nuance cette image : le roi gouverne avec les élites, négocie avec les corps intermédiaires (parlements, états provinciaux) et reste limité par les coutumes, la fiscalité et la distance. William Beik parle d’un absolutisme de « collaboration sociale ».",
+    "sample": "En Languedoc, les états provinciaux négocient le montant de l’impôt avec les représentants du roi.",
+    "worked": "Ce compromis montre que l’absolutisme repose sur des accords avec les élites locales plutôt que sur une domination sans limites.",
+    "exercises": [
+     "Définis l’absolutisme.",
+     "Quelles limites rencontre le pouvoir royal ?",
+     "Que sont les corps intermédiaires ?",
+     "Explique la notion de « collaboration sociale ».",
+     "Compare l’image traditionnelle et l’historiographie récente."
+    ],
+    "test": [
+     "Quel historien américain étudie l’absolutisme en Languedoc ?",
+     "Quels corps de justice enregistrent les édits ?",
+     "Quelle assemblée négocie l’impôt en Languedoc ?",
+     "Quel roi incarne l’absolutisme ?",
+     "Quel ministre domine sous Louis XIII ?"
+    ],
+    "steps": [
+     "D’abord : Présente le modèle.",
+     "Expose les critiques.",
+     "Conclus sur la réalité du pouvoir."
+    ],
+    "answers": [
+     "William Beik",
+     "les parlements",
+     "les états provinciaux",
+     "Louis XIV",
+     "Richelieu"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Les empires coloniaux ibériques",
+    "theory": "Espagne et Portugal construisent les premiers empires mondiaux. L’Espagne organise ses possessions américaines en vice-royautés (Nouvelle-Espagne, Pérou), avec un Conseil des Indes. Le Portugal établit un empire maritime de comptoirs en Afrique et en Asie, puis colonise le Brésil. La controverse de Valladolid (1550–1551) débat du statut des Amérindiens.",
+    "sample": "À Valladolid, Las Casas défend la pleine humanité des Amérindiens contre Sepúlveda, qui justifie leur soumission.",
+    "worked": "Le débat révèle les questions morales posées par la conquête, mais n’empêche pas l’exploitation et le recours croissant à l’esclavage africain.",
+    "exercises": [
+     "Comment l’Espagne organise-t-elle son empire ?",
+     "Qu’est-ce que le Conseil des Indes ?",
+     "Décris l’empire portugais.",
+     "Qu’est-ce que la controverse de Valladolid ?",
+     "Quelles sont ses limites ?"
+    ],
+    "test": [
+     "Quels territoires forment les deux vice-royautés ?",
+     "Qui défend les Amérindiens à Valladolid ?",
+     "Qui s’oppose à lui ?",
+     "Quelle colonie portugaise produit du sucre ?",
+     "Quel comptoir portugais se trouve en Inde ?"
+    ],
+    "steps": [
+     "D’abord : Décris les empires.",
+     "Ensuite : Compare-les.",
+     "Pour finir : Analyse les débats."
+    ],
+    "answers": [
+     "la Nouvelle-Espagne et le Pérou",
+     "Bartolomé de Las Casas",
+     "Juan Ginés de Sepúlveda",
+     "le Brésil",
+     "Goa"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "L’imprimé, la lecture et la culture",
+    "theory": "L’imprimerie transforme la circulation des savoirs : 20 millions de livres sont imprimés avant 1500. Lucien Febvre et Henri-Jean Martin (L’Apparition du livre, 1958) fondent l’histoire du livre ; Roger Chartier étudie les pratiques de lecture. L’alphabétisation progresse inégalement, mesurée par les signatures au mariage.",
+    "sample": "La capacité à signer son acte de mariage sert d’indicateur pour mesurer l’alphabétisation.",
+    "worked": "Cet indicateur montre une France du Nord-Est plus alphabétisée que celle du Sud-Ouest, selon la ligne « Saint-Malo–Genève ».",
+    "exercises": [
+     "Mesure l’essor de l’imprimé.",
+     "Quel est l’apport de Febvre et Martin ?",
+     "Qu’étudie Roger Chartier ?",
+     "Comment mesure-t-on l’alphabétisation ?",
+     "Qu’est-ce que la ligne Saint-Malo–Genève ?"
+    ],
+    "test": [
+     "Combien de livres sont imprimés avant 1500 ?",
+     "Quel ouvrage fonde l’histoire du livre ?",
+     "Quel historien étudie la lecture ?",
+     "Quel indicateur mesure l’alphabétisation ?",
+     "Quelle ligne sépare les deux France ?"
+    ],
+    "steps": [
+     "Mesure le phénomène.",
+     "Présente les historiens.",
+     "Explique les méthodes."
+    ],
+    "answers": [
+     "environ 20 millions",
+     "L’Apparition du livre",
+     "Roger Chartier",
+     "la signature au mariage",
+     "la ligne Saint-Malo–Genève"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Définir l’époque contemporaine",
+    "theory": "En France, l’histoire contemporaine commence en 1789. Elle est marquée par l’âge des révolutions politiques, l’industrialisation, l’affirmation des nations et l’expansion européenne. Eric Hobsbawm a proposé de penser un « long XIXe siècle » (1789–1914), suivi d’un « court XXe siècle » (1914–1991).",
+    "sample": "Hobsbawm intitule sa trilogie : L’Ère des révolutions, L’Ère du capital, L’Ère des empires.",
+    "worked": "Ces titres résument les dynamiques du long XIXe siècle : révolutions politiques et industrielles, triomphe du capitalisme, domination impériale.",
+    "exercises": [
+     "Quand commence l’époque contemporaine en France ?",
+     "Qu’est-ce que le « long XIXe siècle » ?",
+     "Quels phénomènes la caractérisent ?",
+     "Présente la trilogie de Hobsbawm.",
+     "Discute la notion de « court XXe siècle »."
+    ],
+    "test": [
+     "Quel historien britannique propose le long XIXe siècle ?",
+     "Quelles dates bornent le long XIXe siècle ?",
+     "Quel titre porte le premier volume ?",
+     "Quelles dates bornent le court XXe siècle ?",
+     "Quelle révolution ouvre l’époque contemporaine ?"
+    ],
+    "steps": [
+     "D’abord : Définis la période.",
+     "Présente une périodisation.",
+     "Pour finir : Discute-la."
+    ],
+    "answers": [
+     "Eric Hobsbawm",
+     "1789–1914",
+     "L’Ère des révolutions",
+     "1914–1991",
+     "la Révolution française"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "Les historiographies de la Révolution française",
+    "theory": "La Révolution a suscité des lectures opposées. L’interprétation « classique » ou marxiste (Jean Jaurès, Albert Soboul) y voit une révolution bourgeoise contre la féodalité. François Furet (Penser la Révolution française, 1978) la lit comme une dynamique politique et idéologique. Les recherches récentes étudient la culture politique, les femmes, les colonies.",
+    "sample": "Pour Furet, la Terreur découle de la logique même du discours révolutionnaire sur la souveraineté du peuple.",
+    "worked": "Cette lecture politique s’oppose à l’explication par les circonstances (guerre, menaces) défendue par l’historiographie classique.",
+    "exercises": [
+     "Présente l’interprétation classique.",
+     "Qu’apporte François Furet ?",
+     "Explique le débat sur la Terreur.",
+     "Quelles nouvelles approches existent ?",
+     "Pourquoi la Révolution suscite-t-elle tant de débats ?"
+    ],
+    "test": [
+     "Quel historien marxiste occupe la chaire de la Sorbonne ?",
+     "Quel ouvrage publie Furet en 1978 ?",
+     "Quel socialiste écrit une Histoire socialiste de la Révolution ?",
+     "Quelle thèse défend l’interprétation classique ?",
+     "Quelle thèse explique la Terreur par la guerre ?"
+    ],
+    "steps": [
+     "Présente les écoles.",
+     "Compare leurs thèses.",
+     "Montre les renouvellements."
+    ],
+    "answers": [
+     "Albert Soboul",
+     "Penser la Révolution française",
+     "Jean Jaurès",
+     "une révolution bourgeoise",
+     "la thèse des circonstances"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Industrialisation et sociétés européennes",
+    "theory": "L’industrialisation commence en Grande-Bretagne vers 1780 puis gagne le continent. Les historiens nuancent la notion de « révolution industrielle » : croissance lente, rôle de la proto-industrie rurale, diversité des chemins nationaux. La France connaît une industrialisation plus progressive. Les sociétés se transforment : classes ouvrières, bourgeoisies, urbanisation.",
+    "sample": "La proto-industrie désigne le travail industriel à domicile dans les campagnes, pour le compte de marchands urbains.",
+    "worked": "Ce concept, proposé par Franklin Mendels en 1972, montre que l’industrialisation s’enracine dans des pratiques antérieures à l’usine.",
+    "exercises": [
+     "Où commence l’industrialisation ?",
+     "Pourquoi nuancer la notion de révolution industrielle ?",
+     "Qu’est-ce que la proto-industrie ?",
+     "Pourquoi la France s’industrialise-t-elle plus lentement ?",
+     "Quelles transformations sociales en résultent ?"
+    ],
+    "test": [
+     "Vers quelle date commence l’industrialisation britannique ?",
+     "Qui propose le concept de proto-industrie ?",
+     "En quelle année propose-t-il ce concept ?",
+     "Quelle machine symbolise la révolution industrielle ?",
+     "Quel historien français étudie l’industrialisation de Lyon ?"
+    ],
+    "steps": [
+     "Retrace le processus.",
+     "Discute les concepts.",
+     "Décris les effets sociaux."
+    ],
+    "answers": [
+     "vers 1780",
+     "Franklin Mendels",
+     "1972",
+     "la machine à vapeur",
+     "Yves Lequin"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Nations et nationalismes au XIXe siècle",
+    "theory": "La nation est-elle une réalité ancienne ou une construction ? Ernest Renan (Qu’est-ce qu’une nation ?, 1882) la définit par la volonté de vivre ensemble. Les historiens modernistes, comme Benedict Anderson (« communautés imaginées ») ou Anne-Marie Thiesse (La Création des identités nationales), montrent comment elles ont été construites par l’école, la presse, le folklore.",
+    "sample": "Renan affirme que l’existence d’une nation est « un plébiscite de tous les jours ».",
+    "worked": "Contre la conception allemande ethnique et linguistique, il met en avant une définition élective et politique, liée au débat sur l’Alsace-Lorraine.",
+    "exercises": [
+     "Présente la définition de Renan.",
+     "Compare les conceptions française et allemande de la nation.",
+     "Qu’est-ce qu’une « communauté imaginée » ?",
+     "Comment les identités nationales sont-elles construites ?",
+     "Discute le caractère ancien ou construit de la nation."
+    ],
+    "test": [
+     "Qui écrit Qu’est-ce qu’une nation ? en 1882 ?",
+     "Comment définit-il la nation ?",
+     "Quel historien parle de « communautés imaginées » ?",
+     "Quelle historienne étudie la création des identités nationales ?",
+     "Quel territoire est au cœur du débat de 1882 ?"
+    ],
+    "steps": [
+     "Présente les théories.",
+     "Ensuite : Compare-les.",
+     "Applique-les à un exemple."
+    ],
+    "answers": [
+     "Ernest Renan",
+     "un plébiscite de tous les jours",
+     "Benedict Anderson",
+     "Anne-Marie Thiesse",
+     "l’Alsace-Lorraine"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "L’Europe et le monde : l’impérialisme",
+    "theory": "À la fin du XIXe siècle, les puissances européennes se partagent l’Afrique et une partie de l’Asie. Les explications de l’impérialisme sont débattues : économiques (Hobson, Lénine), politiques et nationalistes, culturelles. Les études coloniales et postcoloniales s’intéressent aux sociétés colonisées, à leurs résistances et à l’impact de la colonisation sur les métropoles.",
+    "sample": "En 1916, Lénine publie L’Impérialisme, stade suprême du capitalisme.",
+    "worked": "Il explique la colonisation par la recherche de débouchés pour les capitaux. Les historiens ont depuis montré que cette explication ne suffit pas.",
+    "exercises": [
+     "Retrace le partage de l’Afrique.",
+     "Présente l’explication économique de l’impérialisme.",
+     "Quelles autres explications existent ?",
+     "Qu’apportent les études postcoloniales ?",
+     "Comment la colonisation transforme-t-elle les métropoles ?"
+    ],
+    "test": [
+     "Quel économiste britannique analyse l’impérialisme en 1902 ?",
+     "Quel ouvrage publie Lénine en 1916 ?",
+     "Quelle conférence organise le partage de l’Afrique ?",
+     "Quel intellectuel écrit L’Orientalisme ?",
+     "Quel pays possède le plus grand empire en 1914 ?"
+    ],
+    "steps": [
+     "D’abord : Décris l’expansion.",
+     "Discute ses explications.",
+     "Présente les approches récentes."
+    ],
+    "answers": [
+     "John Hobson",
+     "L’Impérialisme, stade suprême du capitalisme",
+     "la conférence de Berlin",
+     "Edward Said",
+     "le Royaume-Uni"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Méthode : la dissertation universitaire en histoire",
+    "theory": "La dissertation universitaire exige une introduction développée (accroche, définition des termes, bornes, état de la question, problématique, annonce du plan), un plan dialectique, chronologique ou thématique en deux ou trois parties équilibrées, des exemples précis et des références historiographiques, et une conclusion qui répond et ouvre.",
+    "sample": "Sujet : « Nations et nationalismes en Europe (1815–1914) ». On définit nation et nationalisme, on justifie les bornes, puis on pose la problématique.",
+    "worked": "Problématique possible : comment l’idée nationale, d’abord libérale, devient-elle un nationalisme conservateur et exclusif ?",
+    "exercises": [
+     "Définis les termes d’un sujet.",
+     "Justifie ses bornes.",
+     "Formule une problématique sur les nationalismes.",
+     "Construis un plan en trois parties.",
+     "Intègre une référence historiographique."
+    ],
+    "test": [
+     "Que contient l’introduction d’une dissertation universitaire ?",
+     "Quels types de plans peut-on utiliser ?",
+     "Faut-il citer des historiens ?",
+     "Que fait la conclusion ?",
+     "Les parties doivent-elles être équilibrées ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Ensuite : Problématise.",
+     "Construis et rédige."
+    ],
+    "answers": [
+     "accroche, définitions, bornes, problématique, plan",
+     "dialectique, chronologique ou thématique",
+     "oui",
+     "elle répond et ouvre",
+     "oui"
+    ]
+   }
+  }
+ }
+}

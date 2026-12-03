@@ -1,0 +1,920 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "76111d1b2c9c874c38f7bf8ac6d54cb1a49c92df3766e82fc719d274f669900c",
+ "source": "https://www.uni-frankfurt.de/81622621/BA_Geographie_HF_2019_09_02.pdf",
+ "sourceTitle": "Goethe-Universität Frankfurt, Bachelor Geographie, Studien- und Prüfungsordnung 2019 i. d. F. 2024, schwerpunktspezifischer Vertiefungsabschnitt (2. Studienjahr): Schwerpunkt Humangeographie (B.A.) mit BA1 Vertiefung Humangeographie I, BA2 Frankfurter Kolloquium, BA3 Projekt I Quantitative Verfahren; Schwerpunkt Physische Geographie (B.Sc.) mit BSc1 Geoinformation und Fernerkundung, BSc2 Naturwissenschaftliche Grundlagen, BSc3 Geomorphologie; eigene Materialien",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Bachelor Geographie, 2. Studienjahr",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach der Studienordnung und den Modulbeschreibungen; sie ersetzen nicht Vorlesung, Seminar, Geländeübung oder Prüfung.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "BA1 Vertiefung Humangeographie I: Sozialgeographie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l01",
+    "eu-year-de-advanced-uni-ba-2-l02",
+    "eu-year-de-advanced-uni-ba-2-l03",
+    "eu-year-de-advanced-uni-ba-2-l04"
+   ]
+  },
+  {
+   "title": "BA2 Frankfurter Kolloquium: Wirtschaftsgeographie und Metropolenforschung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l05",
+    "eu-year-de-advanced-uni-ba-2-l06",
+    "eu-year-de-advanced-uni-ba-2-l07",
+    "eu-year-de-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "BA3 Projekt I: Quantitative Verfahren",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l09",
+    "eu-year-de-advanced-uni-ba-2-l10",
+    "eu-year-de-advanced-uni-ba-2-l11",
+    "eu-year-de-advanced-uni-ba-2-l12"
+   ]
+  },
+  {
+   "title": "BSc1 Geoinformation und Fernerkundung",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l13",
+    "eu-year-de-advanced-uni-ba-2-l14",
+    "eu-year-de-advanced-uni-ba-2-l15",
+    "eu-year-de-advanced-uni-ba-2-l16"
+   ]
+  },
+  {
+   "title": "BSc2 Naturwissenschaftliche Grundlagen",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l17",
+    "eu-year-de-advanced-uni-ba-2-l18",
+    "eu-year-de-advanced-uni-ba-2-l19",
+    "eu-year-de-advanced-uni-ba-2-l20"
+   ]
+  },
+  {
+   "title": "BSc3 Geomorphologie",
+   "keys": [
+    "eu-year-de-advanced-uni-ba-2-l21",
+    "eu-year-de-advanced-uni-ba-2-l22",
+    "eu-year-de-advanced-uni-ba-2-l23",
+    "eu-year-de-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-advanced-uni-ba-2-l01": {
+   "de": {
+    "title": "Sozialgeographie: Ansätze und Begriffe",
+    "theory": "Die Sozialgeographie untersucht, wie gesellschaftliche Verhältnisse räumlich wirken und wie Räume sozial hergestellt werden. Die Münchner Schule beschrieb Daseinsgrundfunktionen (Wohnen, Arbeiten, Versorgen, Bilden, Erholen, Verkehr, Kommunikation). Benno Werlens handlungsorientierte Sozialgeographie stellt alltägliches Geographie-Machen ins Zentrum. Kritische Ansätze fragen nach Macht und Ungleichheit.",
+    "sample": "Werlen spricht von alltäglichen Regionalisierungen: Menschen schaffen durch Einkaufen, Pendeln oder Wählen eigene Räume.",
+    "worked": "Der Raum ist hier nicht Ursache, sondern Ergebnis von Handlungen. Das verschiebt den Blick vom Raum auf die Akteure.",
+    "exercises": [
+     "Erläutere die Daseinsgrundfunktionen.",
+     "Erkläre Werlens handlungsorientierten Ansatz.",
+     "Vergleiche die Münchner Schule mit kritischen Ansätzen.",
+     "Was bedeutet alltägliche Regionalisierung?",
+     "Wende einen Ansatz auf ein Frankfurter Beispiel an."
+    ],
+    "test": [
+     "Was sind Daseinsgrundfunktionen?",
+     "Wer prägte die handlungsorientierte Sozialgeographie?",
+     "Welche Schule entwickelte die Daseinsgrundfunktionen?",
+     "Wonach fragen kritische Ansätze?",
+     "Ist Raum bei Werlen Ursache oder Ergebnis?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Ansätze.",
+     "Erkläre ihre Grundannahmen.",
+     "Vergleiche Raumverständnisse.",
+     "Wende sie auf ein Beispiel an."
+    ],
+    "answers": [
+     "Grundbedürfnisse wie Wohnen und Arbeiten",
+     "Benno Werlen",
+     "die Münchner Schule",
+     "nach Macht und Ungleichheit",
+     "Ergebnis von Handlungen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l02": {
+   "de": {
+    "title": "Segregation und soziale Ungleichheit",
+    "theory": "Residentielle Segregation beschreibt die ungleiche Verteilung sozialer oder ethnischer Gruppen über Wohngebiete. Ursachen sind Wohnungsmarkt, Einkommen, Diskriminierung und Präferenzen. Gemessen wird mit dem Segregationsindex (0 = Gleichverteilung, 100 = vollständige Trennung). Folgen können Nachbarschaftseffekte auf Bildung und Gesundheit sein.",
+    "sample": "Studien zeigen, dass in deutschen Städten die soziale Segregation nach Einkommen in den letzten Jahrzehnten zugenommen hat.",
+    "worked": "Besonders Familien mit Kindern in Armut konzentrieren sich in bestimmten Quartieren. Das beeinflusst Bildungschancen.",
+    "exercises": [
+     "Definiere residentielle Segregation.",
+     "Erkläre Ursachen der Segregation.",
+     "Berechne einen Segregationsindex für ein Beispiel.",
+     "Was sind Nachbarschaftseffekte?",
+     "Beurteile Maßnahmen gegen Segregation."
+    ],
+    "test": [
+     "Was misst der Segregationsindex?",
+     "Was bedeutet ein Wert von 100?",
+     "Worauf wirkt das Wohnumfeld laut Nachbarschaftseffekten?",
+     "Nimmt soziale Segregation zu?",
+     "Nenne eine Ursache."
+    ],
+    "steps": [
+     "Definiere den Begriff.",
+     "Messe die Segregation.",
+     "Danach: Erkläre Ursachen.",
+     "Beurteile Folgen und Maßnahmen."
+    ],
+    "answers": [
+     "die ungleiche Verteilung von Gruppen",
+     "vollständige Trennung",
+     "auf Bildung und Gesundheit",
+     "ja",
+     "der Wohnungsmarkt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l03": {
+   "de": {
+    "title": "Wohnungsfrage und Finanzialisierung",
+    "theory": "Die Wohnungsfrage ist zurück: Steigende Mieten, Verkauf öffentlicher Wohnungen und der Einstieg großer Finanzinvestoren verändern städtische Wohnungsmärkte. Finanzialisierung bedeutet, dass Wohnungen zunehmend als Kapitalanlage behandelt werden. Gegenstrategien sind kommunaler und genossenschaftlicher Wohnungsbau, Mietregulierung und Bodenpolitik.",
+    "sample": "Die Frankfurter Wohnungsgesellschaft ABG ist einer der größten kommunalen Vermieter und begrenzt Mieterhöhungen.",
+    "worked": "Kommunale Bestände dämpfen den Mietanstieg. Ihr Anteil am Markt ist aber begrenzt.",
+    "exercises": [
+     "Erkläre den Begriff Finanzialisierung des Wohnens.",
+     "Analysiere Ursachen steigender Mieten in Frankfurt.",
+     "Welche Rolle spielen kommunale Wohnungsgesellschaften?",
+     "Vergleiche Mietpreisbremse und Neubau als Strategien.",
+     "Beurteile Bodenpolitik als Instrument."
+    ],
+    "test": [
+     "Was bedeutet Finanzialisierung?",
+     "Wie heißt die Frankfurter Wohnungsgesellschaft?",
+     "Nenne eine Gegenstrategie.",
+     "Wer kaufte zunehmend Wohnungen?",
+     "Was ist Bodenpolitik?"
+    ],
+    "steps": [
+     "Beschreibe die Entwicklung.",
+     "Danach: Analysiere Akteure.",
+     "Erkläre Mechanismen.",
+     "Beurteile Strategien."
+    ],
+    "answers": [
+     "Wohnungen als Kapitalanlage",
+     "ABG",
+     "genossenschaftlicher Wohnungsbau",
+     "Finanzinvestoren",
+     "Steuerung des Umgangs mit Grundstücken"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l04": {
+   "de": {
+    "title": "Seminar: Qualitative Sozialforschung im Stadtteil",
+    "theory": "Qualitative Methoden wie leitfadengestützte Interviews, teilnehmende Beobachtung und Mental Maps erfassen Bedeutungen und Erfahrungen. Die Auswertung erfolgt etwa mit qualitativer Inhaltsanalyse nach Mayring. Gütekriterien sind Transparenz, Nachvollziehbarkeit und Reflexion der eigenen Rolle.",
+    "sample": "Bewohner des Gallus zeichnen Mental Maps ihres Stadtteils; Orte der Angst und Lieblingsorte werden sichtbar.",
+    "worked": "Die Karten zeigen subjektive Raumwahrnehmung, die keine Statistik erfasst. Sie ergänzen quantitative Daten.",
+    "exercises": [
+     "Entwickle einen Interviewleitfaden zu Wohnzufriedenheit.",
+     "Was sind Mental Maps?",
+     "Erkläre die qualitative Inhaltsanalyse.",
+     "Nenne Gütekriterien qualitativer Forschung.",
+     "Reflektiere deine Rolle als Forschende im Feld."
+    ],
+    "test": [
+     "Was ist ein Leitfadeninterview?",
+     "Wer entwickelte eine qualitative Inhaltsanalyse?",
+     "Was zeigen Mental Maps?",
+     "Nenne ein Gütekriterium.",
+     "Was ergänzen qualitative Daten?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Entwickle Erhebungsinstrumente.",
+     "Führe die Erhebung durch.",
+     "Werte systematisch aus."
+    ],
+    "answers": [
+     "ein Interview entlang vorbereiteter Fragen",
+     "Philipp Mayring",
+     "subjektive Raumwahrnehmung",
+     "Transparenz",
+     "quantitative Daten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l05": {
+   "de": {
+    "title": "Finanzgeographie: Frankfurt als Finanzplatz",
+    "theory": "Die Finanzgeographie untersucht die räumliche Organisation von Finanzmärkten. Trotz Digitalisierung konzentrieren sich Finanzdienstleistungen in wenigen Zentren, weil persönliche Kontakte, spezialisierte Arbeitsmärkte und Institutionen wichtig bleiben. Frankfurt profitiert von EZB, Bundesbank, Börse und Aufsichtsbehörden, steht aber im Wettbewerb mit London, Paris und Amsterdam.",
+    "sample": "Nach dem Brexit verlagerten zahlreiche internationale Banken Teile ihres Geschäfts nach Frankfurt.",
+    "worked": "Regulatorische Gründe erzwangen einen Standort in der EU. Die Verlagerung zeigt die Bedeutung von Institutionen für Finanzplätze.",
+    "exercises": [
+     "Warum konzentrieren sich Finanzmärkte trotz Digitalisierung?",
+     "Analysiere die Standortfaktoren des Finanzplatzes Frankfurt.",
+     "Erläutere die Folgen des Brexits für Frankfurt.",
+     "Vergleiche Frankfurt mit Paris als Finanzplatz.",
+     "Diskutiere Risiken der Abhängigkeit vom Finanzsektor."
+    ],
+    "test": [
+     "Welche Institutionen prägen den Finanzplatz Frankfurt?",
+     "Warum blieben Finanzmärkte konzentriert?",
+     "Was löste Verlagerungen nach Frankfurt aus?",
+     "Nenne einen Konkurrenzplatz.",
+     "Was untersucht die Finanzgeographie?"
+    ],
+    "steps": [
+     "Beschreibe die Struktur.",
+     "Erkläre Konzentrationsfaktoren.",
+     "Analysiere Veränderungen.",
+     "Beurteile Perspektiven."
+    ],
+    "answers": [
+     "EZB, Bundesbank und Börse",
+     "wegen persönlicher Kontakte und Institutionen",
+     "der Brexit",
+     "Paris",
+     "die räumliche Organisation von Finanzmärkten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l06": {
+   "de": {
+    "title": "Lektürekurs Wirtschaftsgeographie: Cluster und Innovation",
+    "theory": "Michael Porter definierte Cluster als geographische Konzentrationen verbundener Unternehmen und Institutionen. Die Diskussion um regionale Innovationssysteme betont Lernprozesse, Vertrauen und Wissensflüsse. Kritik richtet sich gegen die unscharfe Definition und die Annahme, Cluster ließen sich politisch planen.",
+    "sample": "Viele Regionen förderten nach Porters Ideen eigene Cluster, oft mit geringem Erfolg.",
+    "worked": "Cluster entstehen meist historisch und pfadabhängig. Förderung kann bestehende Ansätze stärken, aber selten neue schaffen.",
+    "exercises": [
+     "Fasse Porters Clusterkonzept zusammen.",
+     "Was sind regionale Innovationssysteme?",
+     "Erläutere den Begriff Pfadabhängigkeit.",
+     "Diskutiere die Kritik am Clusterkonzept.",
+     "Analysiere ein Cluster in Hessen."
+    ],
+    "test": [
+     "Wer prägte den Clusterbegriff?",
+     "Was betonen regionale Innovationssysteme?",
+     "Was ist Pfadabhängigkeit?",
+     "Lassen sich Cluster leicht planen?",
+     "Was fließt in Clustern?"
+    ],
+    "steps": [
+     "Zuerst: Lies den Text.",
+     "Fasse die Kernthesen zusammen.",
+     "Diskutiere die Kritik.",
+     "Wende auf ein Beispiel an."
+    ],
+    "answers": [
+     "Michael Porter",
+     "Lernprozesse und Vertrauen",
+     "Abhängigkeit von früheren Entwicklungen",
+     "nein, eher nicht",
+     "Wissen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l07": {
+   "de": {
+    "title": "Metropolenforschung: Governance in Stadtregionen",
+    "theory": "Metropolregionen überschreiten Verwaltungsgrenzen. Metropolitan Governance beschreibt Formen der Steuerung durch Kooperation von Städten, Kreisen, Ländern, Wirtschaft und Zivilgesellschaft. Modelle reichen von freiwilligen Netzwerken bis zu Regionalverbänden mit Planungskompetenz. Konflikte entstehen um Lastenverteilung und Steuereinnahmen.",
+    "sample": "Umlandgemeinden profitieren von Frankfurts Arbeitsplätzen, während Frankfurt Kosten für Kultur und Infrastruktur trägt.",
+    "worked": "Diese Asymmetrie ist ein Kernproblem der Metropolitan Governance. Regionale Finanzausgleiche sollen sie mildern.",
+    "exercises": [
+     "Was bedeutet Metropolitan Governance?",
+     "Vergleiche verschiedene Governance-Modelle.",
+     "Erkläre die Stadt-Umland-Asymmetrie.",
+     "Analysiere den Regionalverband FrankfurtRheinMain.",
+     "Diskutiere Vor- und Nachteile einer Regionalstadt."
+    ],
+    "test": [
+     "Was ist Metropolitan Governance?",
+     "Welche Akteure kooperieren?",
+     "Was ist die Stadt-Umland-Asymmetrie?",
+     "Was mildert regionale Ungleichgewichte?",
+     "Welcher Verband plant für Rhein-Main?"
+    ],
+    "steps": [
+     "Beschreibe die Steuerungsprobleme.",
+     "Danach: Vergleiche Modelle.",
+     "Analysiere ein Beispiel.",
+     "Beurteile Reformoptionen."
+    ],
+    "answers": [
+     "Steuerung von Stadtregionen durch Kooperation",
+     "Kommunen, Wirtschaft und Zivilgesellschaft",
+     "ungleiche Verteilung von Kosten und Nutzen",
+     "regionale Finanzausgleiche",
+     "der Regionalverband FrankfurtRheinMain"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l08": {
+   "de": {
+    "title": "Lektürekurs Metropolenforschung: Global Cities",
+    "theory": "Saskia Sassen beschrieb 1991 New York, London und Tokio als Global Cities, in denen Steuerungsfunktionen der Weltwirtschaft konzentriert sind. Das GaWC-Netzwerk misst Verflechtungen über unternehmensbezogene Dienstleister. Kritiker bemängeln den Fokus auf den Globalen Norden und schlagen das Konzept der ordinary cities vor.",
+    "sample": "Im GaWC-Ranking gilt Frankfurt als Alpha-Stadt mit starker globaler Vernetzung.",
+    "worked": "Die Einstufung beruht auf Büros von Banken, Kanzleien und Beratungsfirmen. Sie misst Vernetzung, nicht Lebensqualität.",
+    "exercises": [
+     "Fasse Sassens Global-City-These zusammen.",
+     "Wie misst GaWC die Vernetzung von Städten?",
+     "Was kritisiert der Ansatz der ordinary cities?",
+     "Ordne Frankfurt im Städtesystem ein.",
+     "Diskutiere die soziale Polarisierung in Global Cities."
+    ],
+    "test": [
+     "Wer prägte den Begriff Global City?",
+     "Wann erschien das Werk?",
+     "Was misst GaWC?",
+     "Welche Einstufung hat Frankfurt?",
+     "Was kritisieren ordinary cities?"
+    ],
+    "steps": [
+     "Zuerst: Lies die Texte.",
+     "Fasse Argumente zusammen.",
+     "Vergleiche Konzepte.",
+     "Zum Schluss: Diskutiere Kritik."
+    ],
+    "answers": [
+     "Saskia Sassen",
+     "1991",
+     "Vernetzung über Dienstleistungsfirmen",
+     "Alpha-Stadt",
+     "den Fokus auf den Globalen Norden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l09": {
+   "de": {
+    "title": "Wissenschaftstheorie und Methodologie",
+    "theory": "Quantitative Forschung folgt häufig dem kritischen Rationalismus: Hypothesen werden aus Theorien abgeleitet und an Daten überprüft; sie können falsifiziert, aber nie endgültig bewiesen werden. Operationalisierung übersetzt Begriffe in messbare Variablen. Gütekriterien sind Objektivität, Reliabilität und Validität.",
+    "sample": "Hypothese: Je höher der Grünflächenanteil eines Stadtteils, desto höher die Wohnzufriedenheit.",
+    "worked": "Grünflächenanteil wird aus Geodaten gemessen, Wohnzufriedenheit über eine Skala im Fragebogen. Erst dann lässt sich testen.",
+    "exercises": [
+     "Erläutere den kritischen Rationalismus.",
+     "Formuliere eine prüfbare Hypothese.",
+     "Operationalisiere den Begriff soziale Benachteiligung.",
+     "Unterscheide Reliabilität und Validität.",
+     "Diskutiere Grenzen quantitativer Forschung."
+    ],
+    "test": [
+     "Wer begründete den kritischen Rationalismus?",
+     "Was bedeutet Falsifikation?",
+     "Was ist Operationalisierung?",
+     "Was misst Reliabilität?",
+     "Was misst Validität?"
+    ],
+    "steps": [
+     "Leite Hypothesen ab.",
+     "Operationalisiere Begriffe.",
+     "Prüfe Gütekriterien.",
+     "Reflektiere Grenzen."
+    ],
+    "answers": [
+     "Karl Popper",
+     "Widerlegung einer Hypothese",
+     "Übersetzung in messbare Variablen",
+     "die Zuverlässigkeit der Messung",
+     "ob gemessen wird, was gemessen werden soll"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l10": {
+   "de": {
+    "title": "Projektseminar: Konzeption quantitativer Forschung",
+    "theory": "Ein quantitatives Projekt durchläuft Phasen: Fragestellung, Hypothesen, Forschungsdesign (Querschnitt, Längsschnitt), Stichprobenplanung, Fragebogen- oder Datenauswahl, Pretest und Zeitplan. Sekundärdaten aus amtlicher Statistik ergänzen eigene Erhebungen. Ethik und Datenschutz werden von Beginn an berücksichtigt.",
+    "sample": "Eine Projektgruppe untersucht die Verkehrsmittelwahl von Studierenden am Campus Riedberg mit einer Online-Befragung.",
+    "worked": "Die Gruppe plant Stichprobe, Fragen zu Wohnort und Verkehrsmittel und Auswertungsverfahren schon vor der Erhebung.",
+    "exercises": [
+     "Entwirf ein Forschungsdesign für ein Mobilitätsprojekt.",
+     "Unterscheide Querschnitt- und Längsschnittdesign.",
+     "Welche Sekundärdaten bietet die amtliche Statistik?",
+     "Erstelle einen Zeitplan für ein Semesterprojekt.",
+     "Welche ethischen Fragen stellen sich?"
+    ],
+    "test": [
+     "Was ist ein Querschnittdesign?",
+     "Was sind Sekundärdaten?",
+     "Was untersucht die Beispielgruppe?",
+     "Wann plant man die Auswertung?",
+     "Was ist ein Längsschnitt?"
+    ],
+    "steps": [
+     "Formuliere die Fragestellung.",
+     "Danach: Wähle das Design.",
+     "Plane die Stichprobe.",
+     "Erstelle Instrumente und Zeitplan."
+    ],
+    "answers": [
+     "Erhebung zu einem Zeitpunkt",
+     "bereits vorhandene Daten",
+     "Verkehrsmittelwahl am Campus Riedberg",
+     "vor der Erhebung",
+     "Erhebung über mehrere Zeitpunkte"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l11": {
+   "de": {
+    "title": "Projektseminar: Analyse quantitativer Daten",
+    "theory": "Die Analyse beginnt mit Datenbereinigung und deskriptiver Statistik. Danach folgen Kreuztabellen mit Chi-Quadrat-Test, Mittelwertvergleiche (t-Test) und Regressionsanalysen. Software wie R oder SPSS wird genutzt. Ergebnisse werden in Tabellen, Diagrammen und Karten dargestellt und vorsichtig interpretiert.",
+    "sample": "Eine Kreuztabelle zeigt, dass Studierende mit Wohnort außerhalb Frankfurts häufiger mit dem Auto kommen; der Chi-Quadrat-Test ist signifikant.",
+    "worked": "Der Zusammenhang ist statistisch abgesichert. Die Erklärung muss aber Erreichbarkeit und ÖPNV-Angebot einbeziehen.",
+    "exercises": [
+     "Bereinige einen Beispieldatensatz.",
+     "Erstelle und interpretiere eine Kreuztabelle.",
+     "Wann verwendet man einen t-Test?",
+     "Führe eine einfache Regression in R durch.",
+     "Stelle Ergebnisse in einer Karte dar."
+    ],
+    "test": [
+     "Wozu dient der Chi-Quadrat-Test?",
+     "Was vergleicht ein t-Test?",
+     "Nenne eine Statistiksoftware.",
+     "Was geschieht bei der Datenbereinigung?",
+     "Was bedeutet signifikant?"
+    ],
+    "steps": [
+     "Bereinige die Daten.",
+     "Beschreibe sie deskriptiv.",
+     "Teste Zusammenhänge.",
+     "Interpretiere und visualisiere."
+    ],
+    "answers": [
+     "zur Prüfung von Zusammenhängen in Kreuztabellen",
+     "Mittelwerte zweier Gruppen",
+     "R",
+     "Fehler und Ausreißer werden geprüft",
+     "vermutlich nicht zufällig"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l12": {
+   "de": {
+    "title": "Forschungsbericht schreiben",
+    "theory": "Ein Forschungsbericht gliedert sich in Einleitung mit Fragestellung, Theorie und Forschungsstand, Methodik, Ergebnisse, Diskussion und Fazit. Ergebnisse und Interpretation werden getrennt. Abbildungen sind nummeriert, beschriftet und im Text erklärt. Limitationen der Studie werden offen benannt.",
+    "sample": "Im Diskussionsteil wird erklärt, dass die Online-Befragung Studierende ohne Interesse an Mobilität unterrepräsentieren könnte.",
+    "worked": "Solche Limitationen schwächen die Arbeit nicht, sondern machen sie glaubwürdig und nachvollziehbar.",
+    "exercises": [
+     "Gliedere einen Forschungsbericht.",
+     "Trenne Ergebnisse und Interpretation in einem Beispiel.",
+     "Beschrifte eine Abbildung korrekt.",
+     "Formuliere Limitationen einer Studie.",
+     "Schreibe ein Abstract von 200 Wörtern."
+    ],
+    "test": [
+     "Was gehört in die Methodik?",
+     "Warum trennt man Ergebnisse und Diskussion?",
+     "Was sind Limitationen?",
+     "Was ist ein Abstract?",
+     "Wie werden Abbildungen behandelt?"
+    ],
+    "steps": [
+     "Gliedere den Bericht.",
+     "Stelle Ergebnisse dar.",
+     "Diskutiere und benenne Grenzen.",
+     "Zum Schluss: Fasse zusammen."
+    ],
+    "answers": [
+     "Beschreibung von Daten und Verfahren",
+     "um Befunde und Deutung zu unterscheiden",
+     "Grenzen der Studie",
+     "eine kurze Zusammenfassung",
+     "nummeriert, beschriftet und erklärt"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l13": {
+   "de": {
+    "title": "Geoinformationssysteme: Datenmodelle und Analysen",
+    "theory": "Ein GIS speichert Geodaten in Vektor- (Punkte, Linien, Polygone) oder Rastermodellen (Zellen). Analysen umfassen Puffer, Verschneidung, Netzwerkanalyse, Interpolation und Geländeanalyse aus digitalen Höhenmodellen. Koordinatenbezugssysteme müssen einheitlich sein. Open-Source-Software wie QGIS ist weit verbreitet.",
+    "sample": "Aus einem digitalen Geländemodell werden Hangneigung, Exposition und Fließwege eines Einzugsgebiets abgeleitet.",
+    "worked": "Damit lassen sich erosionsgefährdete Flächen und Abflussbahnen bestimmen.",
+    "exercises": [
+     "Unterscheide Vektor- und Rastermodelle.",
+     "Führe eine Pufferanalyse durch.",
+     "Was ist Interpolation?",
+     "Leite aus einem DGM die Hangneigung ab.",
+     "Warum müssen Koordinatenbezugssysteme übereinstimmen?"
+    ],
+    "test": [
+     "Was ist ein Polygon?",
+     "Was ist ein DGM?",
+     "Nenne eine Open-Source-GIS-Software.",
+     "Was ist eine Verschneidung?",
+     "Was leitet man aus Höhenmodellen ab?"
+    ],
+    "steps": [
+     "Importiere die Daten.",
+     "Prüfe das Bezugssystem.",
+     "Führe Analysen durch.",
+     "Visualisiere Ergebnisse."
+    ],
+    "answers": [
+     "eine Fläche im Vektormodell",
+     "digitales Geländemodell",
+     "QGIS",
+     "Überlagerung von Flächen",
+     "Hangneigung und Fließwege"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l14": {
+   "de": {
+    "title": "Fernerkundung: physikalische Grundlagen",
+    "theory": "Fernerkundung misst von Satelliten oder Flugzeugen reflektierte oder emittierte elektromagnetische Strahlung. Jede Oberfläche hat eine typische spektrale Signatur: Vegetation reflektiert stark im nahen Infrarot, Wasser absorbiert es. Passive Sensoren nutzen Sonnenlicht, aktive wie Radar senden selbst Signale und funktionieren auch bei Wolken.",
+    "sample": "Gesunde Vegetation erscheint im Falschfarbenbild mit nahem Infrarot leuchtend rot.",
+    "worked": "Das liegt an der hohen Reflexion des Blattgewebes im Infrarot. Gestresste Pflanzen reflektieren weniger.",
+    "exercises": [
+     "Erkläre das Prinzip der Fernerkundung.",
+     "Beschreibe spektrale Signaturen von Vegetation, Wasser und Boden.",
+     "Unterscheide passive und aktive Sensoren.",
+     "Interpretiere ein Falschfarbenbild.",
+     "Nenne Vorteile von Radar."
+    ],
+    "test": [
+     "Was misst die Fernerkundung?",
+     "Wo reflektiert Vegetation stark?",
+     "Was ist ein aktiver Sensor?",
+     "Warum funktioniert Radar bei Wolken?",
+     "Wie erscheint Vegetation im Falschfarbenbild?"
+    ],
+    "steps": [
+     "Beschreibe die Strahlung.",
+     "Danach: Erkläre Signaturen.",
+     "Unterscheide Sensoren.",
+     "Interpretiere Bilder."
+    ],
+    "answers": [
+     "elektromagnetische Strahlung",
+     "im nahen Infrarot",
+     "ein Sensor, der selbst Signale sendet",
+     "weil Mikrowellen Wolken durchdringen",
+     "rot"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l15": {
+   "de": {
+    "title": "Bildverarbeitung und Klassifikation",
+    "theory": "Satellitenbilder werden radiometrisch und geometrisch korrigiert, dann ausgewertet. Indizes wie der NDVI fassen Bänder zusammen. Bei der überwachten Klassifikation trainiert man Algorithmen mit Referenzflächen, bei der unüberwachten bildet der Algorithmus Klassen selbst. Die Genauigkeit wird mit einer Konfusionsmatrix geprüft.",
+    "sample": "Mit Sentinel-2-Daten wird die Landbedeckung im Taunus in Wald, Grünland, Acker und Siedlung klassifiziert.",
+    "worked": "Die Konfusionsmatrix zeigt, dass Grünland und Acker manchmal verwechselt werden. Zusätzliche Zeitpunkte verbessern das Ergebnis.",
+    "exercises": [
+     "Berechne den NDVI aus Rot- und Infrarotwerten.",
+     "Unterscheide überwachte und unüberwachte Klassifikation.",
+     "Was ist eine Konfusionsmatrix?",
+     "Klassifiziere ein Sentinel-2-Bild in QGIS.",
+     "Warum verbessern mehrere Zeitpunkte die Klassifikation?"
+    ],
+    "test": [
+     "Wie lautet die NDVI-Formel?",
+     "Was braucht eine überwachte Klassifikation?",
+     "Was prüft die Konfusionsmatrix?",
+     "Welcher Satellit liefert die Beispieldaten?",
+     "Welche Klassen werden verwechselt?"
+    ],
+    "steps": [
+     "Korrigiere die Bilder.",
+     "Danach: Berechne Indizes.",
+     "Danach: Klassifiziere.",
+     "Prüfe die Genauigkeit."
+    ],
+    "answers": [
+     "(NIR − Rot) / (NIR + Rot)",
+     "Referenzflächen",
+     "die Genauigkeit",
+     "Sentinel-2",
+     "Grünland und Acker"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l16": {
+   "de": {
+    "title": "Anwendung: Waldschäden aus dem All",
+    "theory": "Seit den Dürrejahren ab 2018 werden Waldschäden in Deutschland mit Fernerkundung erfasst. Zeitreihen von Vegetationsindizes zeigen Vitalitätsverluste und Kahlflächen. In Hessen sind besonders Fichtenbestände betroffen. Kombiniert mit Geländedaten entstehen Karten für Forstbetriebe und Politik.",
+    "sample": "Eine Zeitreihenanalyse zeigt im Harz und in Nordhessen großflächige Rückgänge des NDVI zwischen 2018 und 2022.",
+    "worked": "Die Muster entsprechen dem Borkenkäferbefall abgestorbener Fichten. Fernerkundung liefert flächendeckende Informationen.",
+    "exercises": [
+     "Beschreibe, wie Waldschäden mit Fernerkundung erfasst werden.",
+     "Analysiere eine NDVI-Zeitreihe.",
+     "Warum sind Fichten besonders betroffen?",
+     "Welche Vorteile hat Fernerkundung gegenüber Geländeerhebung?",
+     "Diskutiere Grenzen der Methode."
+    ],
+    "test": [
+     "Seit wann gibt es verstärkt Waldschäden?",
+     "Welche Baumart ist besonders betroffen?",
+     "Was zeigt ein fallender NDVI?",
+     "Wo zeigen sich große Schäden?",
+     "Wer nutzt die Karten?"
+    ],
+    "steps": [
+     "Wähle Daten und Zeitraum.",
+     "Danach: Berechne Indizes.",
+     "Analysiere Veränderungen.",
+     "Validiere im Gelände."
+    ],
+    "answers": [
+     "seit 2018",
+     "die Fichte",
+     "abnehmende Vitalität",
+     "im Harz und in Nordhessen",
+     "Forstbetriebe und Politik"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l17": {
+   "de": {
+    "title": "Physikalische Grundlagen für Geographen",
+    "theory": "Physische Geographie braucht Grundlagen der Physik: Energie und Wärme (spezifische Wärmekapazität, latente Wärme), Strahlungsgesetze (Stefan-Boltzmann, Wien), Druck und Strömung. Die hohe Wärmekapazität des Wassers erklärt maritimes Klima, latente Wärme die Energie von Gewittern und Wirbelstürmen.",
+    "sample": "Ein tropischer Wirbelsturm bezieht seine Energie aus der latenten Wärme, die bei Kondensation über warmem Ozean frei wird.",
+    "worked": "Darum entstehen Wirbelstürme nur über Meer mit mindestens etwa 26 °C und schwächen sich über Land ab.",
+    "exercises": [
+     "Erkläre spezifische Wärmekapazität am Beispiel Land und Meer.",
+     "Was ist latente Wärme?",
+     "Wende das Wiensche Verschiebungsgesetz auf Sonne und Erde an.",
+     "Warum brauchen Wirbelstürme warmes Wasser?",
+     "Berechne die Ausstrahlung eines Körpers nach Stefan-Boltzmann."
+    ],
+    "test": [
+     "Was beschreibt das Wiensche Gesetz?",
+     "Welche Wärme wird bei Kondensation frei?",
+     "Ab welcher Wassertemperatur entstehen Wirbelstürme?",
+     "Warum hat Wasser eine ausgleichende Wirkung?",
+     "Welches Gesetz beschreibt die Gesamtausstrahlung?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Gesetz.",
+     "Danach: Erkläre die Größen.",
+     "Wende es auf Beispiele an.",
+     "Interpretiere das Ergebnis."
+    ],
+    "answers": [
+     "die Wellenlänge maximaler Strahlung",
+     "latente Wärme",
+     "ab etwa 26 °C",
+     "wegen seiner hohen Wärmekapazität",
+     "das Stefan-Boltzmann-Gesetz"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l18": {
+   "de": {
+    "title": "Chemische Grundlagen: Verwitterung und Böden",
+    "theory": "Chemische Prozesse steuern Verwitterung und Bodenbildung: Lösung, Hydrolyse, Oxidation und Kohlensäureverwitterung. Der pH-Wert beeinflusst Nährstoffverfügbarkeit; Tonminerale und Humus binden Kationen (Kationenaustauschkapazität). Saurer Regen beschleunigte in den 1980er-Jahren die Versauerung von Waldböden.",
+    "sample": "In Kalkgebieten löst kohlensäurehaltiges Wasser den Kalk und es entstehen Höhlen und Dolinen.",
+    "worked": "Diese Formen heißen Karst. Die Kohlensäureverwitterung ist ein langsamer, aber landschaftsprägender Prozess.",
+    "exercises": [
+     "Nenne vier Prozesse chemischer Verwitterung.",
+     "Erkläre die Kohlensäureverwitterung von Kalk.",
+     "Was ist die Kationenaustauschkapazität?",
+     "Wie beeinflusst der pH-Wert Böden?",
+     "Erkläre die Versauerung durch sauren Regen."
+    ],
+    "test": [
+     "Was entsteht durch Kalklösung?",
+     "Was ist Hydrolyse?",
+     "Was binden Tonminerale?",
+     "Wann war saurer Regen ein großes Problem?",
+     "Was bedeutet ein niedriger pH-Wert?"
+    ],
+    "steps": [
+     "Beschreibe die Reaktion.",
+     "Erkläre Bedingungen.",
+     "Danach: Leite Folgen ab.",
+     "Beziehe auf Landschaften."
+    ],
+    "answers": [
+     "Karst",
+     "Zersetzung von Mineralen durch Wasser",
+     "Kationen",
+     "in den 1980er-Jahren",
+     "saurer Boden"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l19": {
+   "de": {
+    "title": "Biologische Grundlagen: Ökosysteme und Stoffkreisläufe",
+    "theory": "Ökosysteme bestehen aus Produzenten, Konsumenten und Destruenten. Energie fließt durch Nahrungsketten, Stoffe zirkulieren in Kreisläufen wie Kohlenstoff-, Stickstoff- und Phosphorkreislauf. Böden und Wälder sind große Kohlenstoffspeicher; Moore speichern besonders viel. Störungen verschieben Gleichgewichte.",
+    "sample": "Entwässerte Moore setzen große Mengen CO₂ frei, weil der Torf sich zersetzt.",
+    "worked": "Die Wiedervernässung von Mooren ist daher eine wirksame Klimaschutzmaßnahme.",
+    "exercises": [
+     "Erkläre die Rollen von Produzenten, Konsumenten und Destruenten.",
+     "Beschreibe den Kohlenstoffkreislauf.",
+     "Warum sind Moore wichtige Kohlenstoffspeicher?",
+     "Erläutere den Stickstoffkreislauf.",
+     "Beurteile die Wiedervernässung von Mooren."
+    ],
+    "test": [
+     "Was sind Destruenten?",
+     "Welche Speicher binden viel Kohlenstoff?",
+     "Was passiert in entwässerten Mooren?",
+     "Was ist ein Produzent?",
+     "Welche Maßnahme schützt Moore?"
+    ],
+    "steps": [
+     "Beschreibe das Ökosystem.",
+     "Verfolge Stoff- und Energieflüsse.",
+     "Danach: Erkläre Störungen.",
+     "Beurteile Maßnahmen."
+    ],
+    "answers": [
+     "Zersetzer organischer Substanz",
+     "Böden, Wälder und Moore",
+     "Torf zersetzt sich und setzt CO₂ frei",
+     "eine Pflanze, die Biomasse aufbaut",
+     "die Wiedervernässung"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l20": {
+   "de": {
+    "title": "Mathematische Werkzeuge: Modelle und Zeitreihen",
+    "theory": "Geographische Prozesse werden mit Funktionen, Differentialgleichungen und Zeitreihenanalysen beschrieben. Exponentielles Wachstum, Abklingprozesse und Trends werden modelliert. Gleitende Mittel glätten Messreihen, lineare Trends zeigen langfristige Veränderungen. Modelle vereinfachen und müssen validiert werden.",
+    "sample": "Eine Temperaturreihe aus Frankfurt seit 1950 zeigt mit gleitendem Zehnjahresmittel einen deutlichen Erwärmungstrend.",
+    "worked": "Der Trend lässt sich linear schätzen. Die Glättung macht ihn trotz jährlicher Schwankungen sichtbar.",
+    "exercises": [
+     "Berechne ein gleitendes Mittel für eine Messreihe.",
+     "Schätze einen linearen Trend.",
+     "Modelliere exponentielles Wachstum einer Bevölkerung.",
+     "Was bedeutet Validierung eines Modells?",
+     "Interpretiere eine Klimazeitreihe."
+    ],
+    "test": [
+     "Was glättet ein gleitendes Mittel?",
+     "Was zeigt ein linearer Trend?",
+     "Was zeigt die Frankfurter Temperaturreihe?",
+     "Was ist exponentielles Wachstum?",
+     "Was bedeutet Validierung?"
+    ],
+    "steps": [
+     "Stelle die Daten dar.",
+     "Danach: Glätte die Reihe.",
+     "Danach: Schätze den Trend.",
+     "Interpretiere vorsichtig."
+    ],
+    "answers": [
+     "kurzfristige Schwankungen",
+     "langfristige Veränderung",
+     "einen Erwärmungstrend",
+     "Wachstum um einen festen Prozentsatz",
+     "Überprüfung an unabhängigen Daten"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l21": {
+   "de": {
+    "title": "Fluviale Geomorphologie",
+    "theory": "Flüsse formen Landschaften durch Erosion, Transport und Akkumulation. Die Hjulström-Kurve zeigt, bei welcher Fließgeschwindigkeit Korngrößen erodiert, transportiert oder abgelagert werden. Flusstypen sind gestreckt, verzweigt und mäandrierend. Flussterrassen und Auenablagerungen dokumentieren Klimaschwankungen.",
+    "sample": "Ton wird trotz feiner Körnung erst bei höheren Geschwindigkeiten erodiert als Sand.",
+    "worked": "Kohäsive Kräfte halten feine Tonpartikel zusammen. Das zeigt die Hjulström-Kurve als Besonderheit.",
+    "exercises": [
+     "Interpretiere die Hjulström-Kurve.",
+     "Unterscheide Flusstypen.",
+     "Erkläre die Entstehung von Mäandern.",
+     "Beschreibe Auenablagerungen am Main.",
+     "Kartiere Formen an einem Bachabschnitt."
+    ],
+    "test": [
+     "Was zeigt die Hjulström-Kurve?",
+     "Warum wird Ton schwer erodiert?",
+     "Nenne drei Flusstypen.",
+     "Was dokumentieren Flussterrassen?",
+     "Wo entstehen Auenablagerungen?"
+    ],
+    "steps": [
+     "Beschreibe die Flussform.",
+     "Danach: Erkläre Prozesse.",
+     "Ordne Ablagerungen zu.",
+     "Rekonstruiere die Geschichte."
+    ],
+    "answers": [
+     "Erosions-, Transport- und Ablagerungsbereiche",
+     "wegen Kohäsion",
+     "gestreckt, verzweigt, mäandrierend",
+     "Klimaschwankungen",
+     "in Überschwemmungsbereichen"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l22": {
+   "de": {
+    "title": "Glaziale und periglaziale Geomorphologie",
+    "theory": "Gletscher erodieren durch Detersion und Detraktion und hinterlassen Kare, Trogtäler und Moränen. Im periglazialen Raum vor dem Eis prägen Frostwechsel und Permafrost: Solifluktion, Frostmusterböden und Lössablagerung. Mitteleuropas Mittelgebirge wurden in den Kaltzeiten vor allem periglazial überprägt.",
+    "sample": "Viele Hänge im Taunus sind mit Schuttdecken überzogen, die in den Kaltzeiten durch Bodenfließen entstanden.",
+    "worked": "Diese periglazialen Deckschichten bestimmen heute Bodenbildung und Wasserhaushalt der Mittelgebirge.",
+    "exercises": [
+     "Erkläre Detersion und Detraktion.",
+     "Beschreibe Formen glazialer Erosion und Akkumulation.",
+     "Was ist Solifluktion?",
+     "Erläutere periglaziale Deckschichten im Taunus.",
+     "Vergleiche Alpen und Mittelgebirge in den Kaltzeiten."
+    ],
+    "test": [
+     "Was ist ein Kar?",
+     "Wie heißt Bodenfließen über gefrorenem Untergrund?",
+     "Was ist Permafrost?",
+     "Wie wurden Mittelgebirge in Kaltzeiten überprägt?",
+     "Was entstand vor dem Eis durch Wind?"
+    ],
+    "steps": [
+     "Unterscheide glazial und periglazial.",
+     "Danach: Beschreibe Formen.",
+     "Danach: Erkläre Prozesse.",
+     "Zum Schluss: Ordne regional ein."
+    ],
+    "answers": [
+     "eine sesselförmige Hohlform im Gebirge",
+     "Solifluktion",
+     "dauerhaft gefrorener Boden",
+     "periglazial",
+     "Löss"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l23": {
+   "de": {
+    "title": "Hangprozesse und gravitative Massenbewegungen",
+    "theory": "An Hängen wirken Schwerkraft und Widerstandskräfte. Massenbewegungen wie Steinschlag, Rutschungen, Muren und Kriechen treten auf, wenn die Scherfestigkeit überschritten wird, etwa durch Starkregen, Erdbeben oder Unterschneidung. Gefahrenkarten und Monitoring dienen dem Schutz.",
+    "sample": "Nach Starkregen rutschte im Mittelrheintal ein Hang auf die Bahnstrecke.",
+    "worked": "Wassergesättigter Boden verlor seine Festigkeit. Die Strecke ist wegen ihrer Lage besonders gefährdet.",
+    "exercises": [
+     "Nenne Arten gravitativer Massenbewegungen.",
+     "Erkläre das Verhältnis von Scherkraft und Scherfestigkeit.",
+     "Welche Auslöser gibt es?",
+     "Analysiere eine Rutschung im Mittelrheintal.",
+     "Welche Schutzmaßnahmen gibt es?"
+    ],
+    "test": [
+     "Was ist eine Mure?",
+     "Wann tritt eine Rutschung auf?",
+     "Was senkt die Scherfestigkeit?",
+     "Was ist Kriechen?",
+     "Wozu dienen Gefahrenkarten?"
+    ],
+    "steps": [
+     "Beschreibe den Hang.",
+     "Danach: Bestimme Kräfte.",
+     "Danach: Erkläre Auslöser.",
+     "Zum Schluss: Bewerte Schutz."
+    ],
+    "answers": [
+     "ein Schlammstrom mit Gestein",
+     "wenn die Scherfestigkeit überschritten wird",
+     "Wassersättigung",
+     "langsame Hangbewegung",
+     "zur Ausweisung gefährdeter Gebiete"
+    ]
+   }
+  },
+  "eu-year-de-advanced-uni-ba-2-l24": {
+   "de": {
+    "title": "Geländepraktikum Geomorphologie",
+    "theory": "Im Geländepraktikum werden Formen kartiert, Sedimente aufgenommen und Prozesse interpretiert. Werkzeuge sind geomorphologische Karten, GPS, Höhenmodelle, Bohrungen und Aufschlüsse. Eine geomorphologische Karte stellt Formen, Prozesse und Materialien mit eigenem Signaturenschlüssel dar.",
+    "sample": "Im Lahntal kartieren Studierende Terrassenniveaus, Schwemmfächer und Rutschungen und erstellen eine geomorphologische Karte.",
+    "worked": "Die Karte zeigt die Entwicklungsgeschichte des Tals und ist Grundlage für Planung und Gefahrenanalyse.",
+    "exercises": [
+     "Erstelle einen Kartierschlüssel für Landformen.",
+     "Nimm ein Sedimentprofil in einem Aufschluss auf.",
+     "Kartiere einen Talabschnitt.",
+     "Verbinde Geländebefunde mit Höhenmodellen.",
+     "Schreibe einen Praktikumsbericht."
+    ],
+    "test": [
+     "Was zeigt eine geomorphologische Karte?",
+     "Welches Tal dient als Beispiel?",
+     "Was ist ein Aufschluss?",
+     "Was ist ein Schwemmfächer?",
+     "Welche Werkzeuge nutzt man?"
+    ],
+    "steps": [
+     "Plane die Kartierung.",
+     "Erfasse Formen im Gelände.",
+     "Danach: Nimm Sedimente auf.",
+     "Erstelle Karte und Bericht."
+    ],
+    "answers": [
+     "Formen, Prozesse und Materialien",
+     "das Lahntal",
+     "eine freiliegende Gesteins- oder Sedimentwand",
+     "eine fächerförmige Ablagerung",
+     "GPS und Höhenmodelle"
+    ]
+   }
+  }
+ }
+}

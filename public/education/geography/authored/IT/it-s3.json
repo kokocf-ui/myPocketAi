@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S3",
+ "version": "82b59e5760a850dd91897fd065a98ff9d6a927c7523882c6aa9a6e3fff98b021",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per l’insegnamento delle discipline geostoriche (D.M. 211/2010, GU 15 febbraio 2010): geografia — dinamiche territoriali e ambientali in prospettiva globale",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Classe terza liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Spazi e territori",
+   "keys": [
+    "eu-year-it-medium-s3-l01",
+    "eu-year-it-medium-s3-l02",
+    "eu-year-it-medium-s3-l03",
+    "eu-year-it-medium-s3-l04",
+    "eu-year-it-medium-s3-l05",
+    "eu-year-it-medium-s3-l06",
+    "eu-year-it-medium-s3-l07",
+    "eu-year-it-medium-s3-l08"
+   ]
+  },
+  {
+   "title": "Ambiente e società",
+   "keys": [
+    "eu-year-it-medium-s3-l09",
+    "eu-year-it-medium-s3-l10",
+    "eu-year-it-medium-s3-l11",
+    "eu-year-it-medium-s3-l12",
+    "eu-year-it-medium-s3-l13",
+    "eu-year-it-medium-s3-l14",
+    "eu-year-it-medium-s3-l15",
+    "eu-year-it-medium-s3-l16"
+   ]
+  },
+  {
+   "title": "Territori globali",
+   "keys": [
+    "eu-year-it-medium-s3-l17",
+    "eu-year-it-medium-s3-l18",
+    "eu-year-it-medium-s3-l19",
+    "eu-year-it-medium-s3-l20",
+    "eu-year-it-medium-s3-l21",
+    "eu-year-it-medium-s3-l22",
+    "eu-year-it-medium-s3-l23",
+    "eu-year-it-medium-s3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s3-l01": {
+   "it": {
+    "title": "Geografia e spazialità",
+    "theory": "Si studia la geografia come studio della spazialità e delle relazioni.",
+    "sample": "La geografia studia la spazialità e le relazioni tra elementi spaziali.",
+    "worked": "La geografia studia la spazialità e le relazioni tra elementi spaziali. Si studia la spazialità e le relazioni.",
+    "exercises": [
+     "Che cos’è la spazialità?",
+     "Che cos’è la geografia?",
+     "Quale è la relazione?",
+     "Quale è lo spazio?",
+     "Quale è l’elemento spaziale?"
+    ],
+    "test": [
+     "Quale è la descrizione della spazialità?",
+     "Quale è la descrizione della scienza geografica?",
+     "Quale è la descrizione della relazione spaziale?",
+     "Quale è il contenuto dello spazio?",
+     "Quale è il contenuto dell’elemento?"
+    ],
+    "steps": [
+     "Ricordiamo la spazialità.",
+     "Studiiamo la geografia.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "la spazialità",
+     "le relazioni",
+     "lo spazio",
+     "un elemento",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l02": {
+   "it": {
+    "title": "Sistemi spaziali",
+    "theory": "Si studia i sistemi spaziali e le loro componenti complesse e articolate in elementi collegati.",
+    "sample": "I sistemi spaziali sono complessi e articolati in componenti collegate.",
+    "worked": "I sistemi spaziali sono complessi e articolati in componenti collegate. Si studia il sistema e le componenti.",
+    "exercises": [
+     "Che cos’è un sistema spaziale?",
+     "Quale è la complessità?",
+     "Quale sono le componenti?",
+     "Quale è il collegamento?",
+     "Quale è la struttura?"
+    ],
+    "test": [
+     "Quale è la descrizione del sistema spaziale?",
+     "Quale è la descrizione della complessità?",
+     "Quale è il contenuto delle componenti?",
+     "Quale è la descrizione del collegamento?",
+     "Quale è la descrizione della struttura?"
+    ],
+    "steps": [
+     "Ricordiamo i sistemi spaziali.",
+     "Studiiamo le componenti.",
+     "Verifichiamo i collegamenti."
+    ],
+    "answers": [
+     "complessi",
+     "delle componenti",
+     "dei collegamenti",
+     "una struttura",
+     "spaziale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l03": {
+   "it": {
+    "title": "Territorio",
+    "theory": "Si studia il territorio e le sue dimensioni fisiche e umane che sono connesse nello spazio.",
+    "sample": "Il territorio è lo spazio con dimensioni fisiche e umane connesse.",
+    "worked": "Il territorio è lo spazio con dimensioni fisiche e umane connesse. Si studia il territorio e le dimensioni.",
+    "exercises": [
+     "Che cos’è il territorio?",
+     "Quale è la dimensione fisica?",
+     "Quale è la dimensione umana?",
+     "Quale è la connessione?",
+     "Quale è lo spazio territoriale?"
+    ],
+    "test": [
+     "Quale è la descrizione del territorio?",
+     "Quale è la descrizione della dimensione fisica?",
+     "Quale è la descrizione della dimensione umana?",
+     "Quale è la descrizione della connessione?",
+     "Quale è la descrizione dello spazio?"
+    ],
+    "steps": [
+     "Ricordiamo il territorio.",
+     "Studiiamo le dimensioni.",
+     "Verifichiamo la connessione."
+    ],
+    "answers": [
+     "dimensioni fisiche",
+     "dimensioni umane",
+     "una connessione",
+     "lo spazio",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l04": {
+   "it": {
+    "title": "Luogo e posizione",
+    "theory": "Si studia il luogo e la posizione nello spazio geografico con caratteristiche e funzioni definite.",
+    "sample": "Il luogo è un punto dello spazio con posizione e caratteristiche.",
+    "worked": "Il luogo è un punto dello spazio con posizione e caratteristiche. Si studia il luogo e la posizione.",
+    "exercises": [
+     "Che cos’è il luogo?",
+     "Quale è la posizione?",
+     "Quale sono le caratteristiche?",
+     "Quale è la funzione?",
+     "Quale è il punto?"
+    ],
+    "test": [
+     "Quale è la descrizione del luogo?",
+     "Quale è la descrizione della posizione?",
+     "Quale è il contenuto delle caratteristiche?",
+     "Quale è la descrizione della funzione?",
+     "Quale è il contenuto del punto?"
+    ],
+    "steps": [
+     "Ricordiamo il concetto di luogo.",
+     "Studiiamo la posizione.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "un punto",
+     "una posizione",
+     "delle caratteristiche",
+     "una funzione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l05": {
+   "it": {
+    "title": "Ambiente",
+    "theory": "Si studia l’ambiente e le componenti che caratterizzano lo spazio geografico terrestre.",
+    "sample": "L’ambiente è l’insieme delle componenti che caratterizzano lo spazio.",
+    "worked": "L’ambiente è l’insieme delle componenti che caratterizzano lo spazio. Si studia l’ambiente e le componenti.",
+    "exercises": [
+     "Che cos’è l’ambiente geografico?",
+     "Quale sono le componenti ambientali?",
+     "Quale è il sistema?",
+     "Quale è lo spazio ambientale?",
+     "Quale è il ruolo dell’ambiente?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’ambiente?",
+     "Quale è il contenuto delle componenti (Ambiente)?",
+     "Quale è la descrizione del sistema ambientale?",
+     "Quale è il contenuto dello spazio (Ambiente)?",
+     "Quale è la descrizione del ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo l’ambiente.",
+     "Studiiamo le componenti.",
+     "Verifichiamo il sistema."
+    ],
+    "answers": [
+     "un insieme",
+     "delle componenti",
+     "lo spazio",
+     "un ruolo",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l06": {
+   "it": {
+    "title": "Risorse",
+    "theory": "Si studia le risorse e la loro disponibilità nell’ambiente per l’uso da parte delle popolazioni.",
+    "sample": "Le risorse sono i beni disponibili nell’ambiente per l’uso.",
+    "worked": "Le risorse sono i beni disponibili nell’ambiente per l’uso. Si studia le risorse e la disponibilità.",
+    "exercises": [
+     "Che cos’è una risorsa?",
+     "Quale sono le risorse?",
+     "Quale è la disponibilità?",
+     "Quale è l’ambiente?",
+     "Quale è l’uso delle risorse?"
+    ],
+    "test": [
+     "Quale è la descrizione della risorsa?",
+     "Quale è il contenuto delle risorse?",
+     "Quale è la descrizione della disponibilità?",
+     "Quale è la descrizione dell’ambiente (Risorse)?",
+     "Quale è la descrizione dell’uso?"
+    ],
+    "steps": [
+     "Ricordiamo le risorse.",
+     "Studiiamo la disponibilità.",
+     "Verifichiamo l’uso delle risorse."
+    ],
+    "answers": [
+     "i beni",
+     "dell’ambiente",
+     "una disponibilità",
+     "un uso",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l07": {
+   "it": {
+    "title": "Dinamiche spaziali",
+    "theory": "Si studia le dinamiche spaziali e i processi di cambiamento dello spazio geografico.",
+    "sample": "Le dinamiche spaziali sono i processi di cambiamento dello spazio.",
+    "worked": "Le dinamiche spaziali sono i processi di cambiamento dello spazio. Si studia le dinamiche e il cambiamento.",
+    "exercises": [
+     "Che cos’è una dinamica spaziale?",
+     "Quale è il cambiamento?",
+     "Quale è il processo spaziale?",
+     "Quale è lo spazio dinamico?",
+     "Quale è il cambiamento territoriale?"
+    ],
+    "test": [
+     "Quale è la descrizione della dinamica?",
+     "Quale è la descrizione del cambiamento?",
+     "Quale è la descrizione del processo?",
+     "Quale è il contenuto dello spazio (Dinamiche spaziali)?",
+     "Quale è la descrizione del cambiamento territoriale?"
+    ],
+    "steps": [
+     "Ricordiamo le dinamiche spaziali.",
+     "Studiiamo il cambiamento.",
+     "Verifichiamo i processi."
+    ],
+    "answers": [
+     "i processi",
+     "un cambiamento",
+     "lo spazio",
+     "una dinamica",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l08": {
+   "it": {
+    "title": "Rete spaziale",
+    "theory": "Si studia la rete spaziale e i suoi elementi collegati tra gli spazi del territorio.",
+    "sample": "La rete spaziale è formata da elementi collegati tra gli spazi.",
+    "worked": "La rete spaziale è formata da elementi collegati tra gli spazi. Si studia la rete e gli elementi.",
+    "exercises": [
+     "Che cos’è una rete spaziale?",
+     "Quale sono gli elementi?",
+     "Quale è il collegamento (Rete spaziale)?",
+     "Quale è la rete?",
+     "Quale è la connessione (Rete spaziale)?"
+    ],
+    "test": [
+     "Quale è la descrizione della rete?",
+     "Quale è il contenuto degli elementi?",
+     "Quale è la descrizione del collegamento (Rete spaziale)?",
+     "Quale è la descrizione della rete spaziale?",
+     "Quale è la descrizione della connessione (Rete spaziale)?"
+    ],
+    "steps": [
+     "Ricordiamo la rete spaziale.",
+     "Studiiamo gli elementi.",
+     "Verifichiamo i collegamenti."
+    ],
+    "answers": [
+     "dei collegamenti",
+     "degli elementi",
+     "una rete",
+     "una connessione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l09": {
+   "it": {
+    "title": "Rapporto ambiente-società",
+    "theory": "Si studia il rapporto tra ambiente e società, con l’uso e la modifica dell’ambiente da parte della società.",
+    "sample": "La società utilizza e modifica l’ambiente con pratiche spaziali.",
+    "worked": "La società utilizza e modifica l’ambiente con pratiche spaziali. Si studia il rapporto e le pratiche.",
+    "exercises": [
+     "Quale è il rapporto ambiente-società?",
+     "Quale è l’uso dell’ambiente?",
+     "Quale è la modifica?",
+     "Quale è la pratica sociale?",
+     "Quale è la società?"
+    ],
+    "test": [
+     "Quale è la descrizione del rapporto?",
+     "Quale è la descrizione dell’uso (Rapporto ambiente-società)?",
+     "Quale è la descrizione della modifica?",
+     "Quale è la descrizione della pratica?",
+     "Quale è la descrizione della società?"
+    ],
+    "steps": [
+     "Ricordiamo il rapporto.",
+     "Studiiamo l’uso dell’ambiente.",
+     "Verifichiamo la modifica."
+    ],
+    "answers": [
+     "un rapporto",
+     "dell’uso",
+     "una modifica",
+     "delle pratiche",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l10": {
+   "it": {
+    "title": "Popolazione",
+    "theory": "Si studia la popolazione e la demografia, le dinamiche demografiche, il numero e la distribuzione.",
+    "sample": "La popolazione è l’insieme delle persone con dinamiche demografiche.",
+    "worked": "La popolazione è l’insieme delle persone con dinamiche demografiche. Si studia la popolazione e la demografia.",
+    "exercises": [
+     "Che cos’è la popolazione?",
+     "Quale è la demografia?",
+     "Quale è la dinamica?",
+     "Quale è il numero?",
+     "Quale è la distribuzione?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione?",
+     "Quale è la descrizione della demografia?",
+     "Quale è la descrizione della dinamica (Popolazione)?",
+     "Quale è il contenuto del numero?",
+     "Quale è la descrizione della distribuzione?"
+    ],
+    "steps": [
+     "Ricordiamo la popolazione.",
+     "Studiiamo la demografia.",
+     "Verifichiamo le dinamiche."
+    ],
+    "answers": [
+     "delle persone",
+     "demografiche",
+     "un numero",
+     "una distribuzione",
+     "demografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l11": {
+   "it": {
+    "title": "Densità",
+    "theory": "Si studia la densità e la distribuzione della popolazione sul territorio geografico.",
+    "sample": "La densità è il rapporto tra popolazione e superficie.",
+    "worked": "La densità è il rapporto tra popolazione e superficie. Si studia la densità e la distribuzione.",
+    "exercises": [
+     "Che cos’è la densità?",
+     "Quale è il rapporto?",
+     "Quale è la superficie?",
+     "Quale è la distribuzione (Densità)?",
+     "Quale è la spazialità?"
+    ],
+    "test": [
+     "Quale è la descrizione della densità?",
+     "Quale è il contenuto del rapporto?",
+     "Quale è la descrizione della superficie?",
+     "Quale è la descrizione della distribuzione (Densità)?",
+     "Quale è la descrizione della spazialità (Densità)?"
+    ],
+    "steps": [
+     "Ricordiamo la densità.",
+     "Studiiamo il rapporto.",
+     "Verifichiamo la distribuzione."
+    ],
+    "answers": [
+     "un rapporto",
+     "una superficie",
+     "una distribuzione",
+     "una spazialità",
+     "demografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l12": {
+   "it": {
+    "title": "Migrazioni",
+    "theory": "Si studia la mobilità e le migrazioni della popolazione tra i vari territori del pianeta.",
+    "sample": "Le migrazioni sono la mobilità della popolazione tra territori.",
+    "worked": "Le migrazioni sono la mobilità della popolazione tra territori. Si studia la mobilità e le migrazioni.",
+    "exercises": [
+     "Che cos’è la migrazione?",
+     "Quale è la mobilità?",
+     "Quale è il movimento?",
+     "A cosa è dovuta?",
+     "Quale è il ruolo del movimento?"
+    ],
+    "test": [
+     "Quale è la descrizione della migrazione?",
+     "Quale è la descrizione della mobilità?",
+     "Quale è la forma del movimento?",
+     "Quale è la causa del movimento?",
+     "Quale è il peso del movimento?"
+    ],
+    "steps": [
+     "Ricordiamo le migrazioni.",
+     "Studiiamo la mobilità.",
+     "Verifichiamo il movimento."
+    ],
+    "answers": [
+     "la mobilità",
+     "i movimenti",
+     "tra i territori",
+     "una migrazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l13": {
+   "it": {
+    "title": "Urbanizzazione",
+    "theory": "Si studia l’urbanizzazione, il processo di ingrandimento delle città e delle aree urbane.",
+    "sample": "L’urbanizzazione è il processo di ingrandimento delle città e delle aree urbane.",
+    "worked": "L’urbanizzazione è il processo di ingrandimento delle città e delle aree urbane. Si studia l’urbanizzazione e le città.",
+    "exercises": [
+     "Che cos’è l’urbanizzazione?",
+     "Quale è il processo urbano?",
+     "Quale sono le città?",
+     "Quale è l’area urbana?",
+     "Quale è l’ingrandimento?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’urbanizzazione?",
+     "Quale è la descrizione del processo urbano?",
+     "Quale è il contenuto delle città?",
+     "Quale è la descrizione dell’area urbana?",
+     "Quale è la descrizione dell’ingrandimento?"
+    ],
+    "steps": [
+     "Ricordiamo l’urbanizzazione.",
+     "Studiiamo le città e le aree urbane.",
+     "Verifichiamo il processo urbano."
+    ],
+    "answers": [
+     "il processo",
+     "delle città",
+     "delle aree urbane",
+     "un ingrandimento",
+     "urbana"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l14": {
+   "it": {
+    "title": "Reti e infrastrutture",
+    "theory": "Si studia le reti e le infrastrutture che collegano gli spazi con strutture e linee.",
+    "sample": "Le reti e le infrastrutture collegano gli spazi con strutture e linee.",
+    "worked": "Le reti e le infrastrutture collegano gli spazi con strutture e linee. Si studia le reti e le infrastrutture.",
+    "exercises": [
+     "Che cos’è un’infrastruttura?",
+     "Quale è la rete (Reti e infrastrutture)?",
+     "Quale sono le strutture?",
+     "Quale è la linea?",
+     "Quale è il collegamento (Reti e infrastrutture)?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’infrastruttura?",
+     "Quale è la descrizione della rete (Reti e infrastrutture)?",
+     "Quale è il contenuto delle strutture?",
+     "Quale è il contenuto delle linee?",
+     "Quale è la descrizione del collegamento (Reti e infrastrutture)?"
+    ],
+    "steps": [
+     "Ricordiamo le reti spaziali.",
+     "Studiiamo le infrastrutture.",
+     "Verifichiamo i collegamenti delle reti."
+    ],
+    "answers": [
+     "delle strutture",
+     "delle linee",
+     "una rete",
+     "un collegamento",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l15": {
+   "it": {
+    "title": "Tecnologia",
+    "theory": "Si studia la tecnologia e le innovazioni che influenzano le relazioni spaziali geografiche.",
+    "sample": "La tecnologia e le innovazioni influenzano le relazioni spaziali.",
+    "worked": "La tecnologia e le innovazioni influenzano le relazioni spaziali. Si studia la tecnologia e le innovazioni.",
+    "exercises": [
+     "Che cos’è la tecnologia geografica?",
+     "Quale è l’innovazione?",
+     "Quale è l’influenza?",
+     "Quale è lo strumento?",
+     "Quale è la relazione (Tecnologia)?"
+    ],
+    "test": [
+     "Quale è la descrizione della tecnologia?",
+     "Quale è la descrizione dell’innovazione?",
+     "Quale è la descrizione dell’influenza?",
+     "Quale è la descrizione dello strumento?",
+     "Quale è la descrizione della relazione?"
+    ],
+    "steps": [
+     "Ricordiamo la tecnologia.",
+     "Studiiamo le innovazioni.",
+     "Verifichiamo l’influenza."
+    ],
+    "answers": [
+     "un’innovazione",
+     "un’influenza",
+     "degli strumenti",
+     "le relazioni",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l16": {
+   "it": {
+    "title": "Sostenibilità",
+    "theory": "Si studia la sostenibilità e la cura dell’ambiente per il futuro delle società.",
+    "sample": "La sostenibilità è la cura dell’ambiente per il futuro delle società.",
+    "worked": "La sostenibilità è la cura dell’ambiente per il futuro delle società. Si studia la sostenibilità e la cura.",
+    "exercises": [
+     "Che cos’è la sostenibilità?",
+     "Quale è la cura?",
+     "Quale è il futuro?",
+     "Quale è la società (Sostenibilità)?",
+     "Quale è il compromesso?"
+    ],
+    "test": [
+     "Quale è la descrizione della sostenibilità?",
+     "Quale è la descrizione della cura?",
+     "Quale è il contenuto del futuro?",
+     "Quale è la descrizione della società (Sostenibilità)?",
+     "Quale è la descrizione del compromesso?"
+    ],
+    "steps": [
+     "Ricordiamo la sostenibilità.",
+     "Studiiamo la cura dell’ambiente.",
+     "Verifichiamo il futuro."
+    ],
+    "answers": [
+     "una cura",
+     "del futuro",
+     "delle società",
+     "una sostenibilità",
+     "ambientale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l17": {
+   "it": {
+    "title": "Continenti e oceani",
+    "theory": "Si studia la suddivisione del pianeta in continenti e oceani che strutturano la superficie.",
+    "sample": "La Terra è divisa in continenti e oceani che la strutturano.",
+    "worked": "La Terra è divisa in continenti e oceani che la strutturano. Si studia la suddivisione e gli oceani.",
+    "exercises": [
+     "Quanti sono i continenti?",
+     "Quale sono gli oceani?",
+     "Quale è la suddivisione?",
+     "Quale è la struttura (Continenti e oceani)?",
+     "Quale è la superficie (Continenti e oceani)?"
+    ],
+    "test": [
+     "Quale è la descrizione dei continenti?",
+     "Quale è la descrizione degli oceani?",
+     "Quale è la descrizione della suddivisione?",
+     "Quale è la descrizione della struttura (Continenti e oceani)?",
+     "Quale è la descrizione della superficie (Continenti e oceani)?"
+    ],
+    "steps": [
+     "Ricordiamo i continenti.",
+     "Studiiamo gli oceani.",
+     "Verifichiamo la suddivisione."
+    ],
+    "answers": [
+     "i continenti",
+     "gli oceani",
+     "una suddivisione",
+     "una struttura",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l18": {
+   "it": {
+    "title": "Clima",
+    "theory": "Si studia il clima e le regioni climatiche con le loro caratteristiche termiche.",
+    "sample": "Il clima definisce le regioni climatiche con caratteristiche termiche.",
+    "worked": "Il clima definisce le regioni climatiche con caratteristiche termiche. Si studia il clima e le regioni climatiche.",
+    "exercises": [
+     "Che cos’è il clima?",
+     "Quale sono le regioni climatiche?",
+     "Quale è la caratteristica?",
+     "Quale è la temperatura?",
+     "Quale è il ruolo del clima?"
+    ],
+    "test": [
+     "Quale è la descrizione del clima?",
+     "Quale è la descrizione delle regioni?",
+     "Quale è il contenuto delle caratteristiche (Clima)?",
+     "Quale è la descrizione della temperatura?",
+     "Quale è la descrizione del ruolo (Clima)?"
+    ],
+    "steps": [
+     "Ricordiamo il clima.",
+     "Studiiamo le regioni.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "delle regioni",
+     "termiche",
+     "una regione",
+     "il clima",
+     "climatica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l19": {
+   "it": {
+    "title": "Commercio globale",
+    "theory": "Si studia il commercio globale e i flussi di beni e servizi tra i paesi del pianeta.",
+    "sample": "Il commercio globale organizza i flussi di beni e servizi tra i paesi.",
+    "worked": "Il commercio globale organizza i flussi di beni e servizi tra i paesi. Si studia il commercio e i flussi.",
+    "exercises": [
+     "Che cos’è il commercio globale?",
+     "Quale sono i flussi?",
+     "Quale è il bene?",
+     "Quale è il servizio?",
+     "Quale è il rapporto commerciale?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio?",
+     "Quale è la descrizione dei flussi?",
+     "Quale è il contenuto del bene?",
+     "Quale è il contenuto del servizio?",
+     "Quale è la descrizione del rapporto (Commercio globale)?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Studiiamo i flussi globali.",
+     "Verifichiamo il rapporto commerciale."
+    ],
+    "answers": [
+     "i flussi",
+     "dei beni",
+     "dei servizi",
+     "un rapporto",
+     "globale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l20": {
+   "it": {
+    "title": "Globalizzazione",
+    "theory": "Si studia la globalizzazione e il processo di relazioni globali tra gli spazi del pianeta.",
+    "sample": "La globalizzazione è il processo di relazioni globali tra gli spazi.",
+    "worked": "La globalizzazione è il processo di relazioni globali tra gli spazi. Si studia la globalizzazione e le relazioni.",
+    "exercises": [
+     "Che cos’è la globalizzazione?",
+     "Quale è il processo globale?",
+     "Quale sono le relazioni?",
+     "Quale è il rapporto (Globalizzazione)?",
+     "Quale è il ruolo?"
+    ],
+    "test": [
+     "Quale è la descrizione della globalizzazione?",
+     "Quale è la descrizione del processo (Globalizzazione)?",
+     "Quale è il contenuto delle relazioni?",
+     "Quale è la descrizione del rapporto (Globalizzazione)?",
+     "Quale è la descrizione del ruolo (Globalizzazione)?"
+    ],
+    "steps": [
+     "Ricordiamo la globalizzazione.",
+     "Studiiamo le relazioni.",
+     "Verifichiamo il processo."
+    ],
+    "answers": [
+     "un processo",
+     "delle relazioni",
+     "globali",
+     "una globalizzazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l21": {
+   "it": {
+    "title": "Sviluppo",
+    "theory": "Si studia lo sviluppo, il processo di miglioramento delle condizioni di vita delle popolazioni.",
+    "sample": "Lo sviluppo è il processo di miglioramento delle condizioni di vita.",
+    "worked": "Lo sviluppo è il processo di miglioramento delle condizioni di vita. Si studia lo sviluppo e le differenze.",
+    "exercises": [
+     "Che cos’è lo sviluppo?",
+     "Quale è il processo?",
+     "Quale è il miglioramento?",
+     "Quale è la condizione?",
+     "Quale è la differenza?"
+    ],
+    "test": [
+     "Quale è la descrizione dello sviluppo?",
+     "Quale è la descrizione del processo (Sviluppo)?",
+     "Quale è la descrizione del miglioramento?",
+     "Quale è la descrizione della condizione?",
+     "Quale è la descrizione della differenza?"
+    ],
+    "steps": [
+     "Ricordiamo lo sviluppo.",
+     "Studiiamo il processo.",
+     "Verifichiamo il miglioramento."
+    ],
+    "answers": [
+     "un processo",
+     "delle condizioni",
+     "un miglioramento",
+     "una differenza",
+     "territoriale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l22": {
+   "it": {
+    "title": "Geografia della sostenibilità",
+    "theory": "Si studia la geografia della sostenibilità e le pratiche di cura del territorio.",
+    "sample": "La geografia della sostenibilità studia le pratiche di cura del territorio.",
+    "worked": "La geografia della sostenibilità studia le pratiche di cura del territorio. Si studia la geografia e le pratiche.",
+    "exercises": [
+     "Che cos’è la geografia della sostenibilità?",
+     "Quale è la pratica?",
+     "Quale è la cura (Geografia della sostenibilità)?",
+     "Quale è il territorio?",
+     "Quale è il ruolo (Geografia della sostenibilità)?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia?",
+     "Quale è la descrizione della pratica (Geografia della sostenibilità)?",
+     "Quale è la descrizione della cura (Geografia della sostenibilità)?",
+     "Quale è la descrizione del territorio (Geografia della sostenibilità)?",
+     "Quale è la descrizione del ruolo (Geografia della sostenibilità)?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia.",
+     "Studiiamo le pratiche.",
+     "Verifichiamo la cura."
+    ],
+    "answers": [
+     "delle pratiche",
+     "una cura",
+     "del territorio",
+     "una geografia",
+     "sostenibile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l23": {
+   "it": {
+    "title": "Futuro dei territori",
+    "theory": "Si studia il futuro dei territori e le scelte sostenibili delle società.",
+    "sample": "Il futuro dei territori dipende da scelte sostenibili delle società.",
+    "worked": "Il futuro dei territori dipende da scelte sostenibili delle società. Si studia il futuro e le scelte.",
+    "exercises": [
+     "Che cos’è il futuro dei territori?",
+     "Quale è la scelta?",
+     "Quale è la sostenibilità?",
+     "Quale è la società (Futuro dei territori)?",
+     "Quale è il territorio (Futuro dei territori)?"
+    ],
+    "test": [
+     "Quale è la descrizione del futuro?",
+     "Quale è la descrizione della scelta?",
+     "Quale è la descrizione della sostenibilità (Futuro dei territori)?",
+     "Quale è la descrizione della società (Futuro dei territori)?",
+     "Quale è la descrizione del territorio (Futuro dei territori)?"
+    ],
+    "steps": [
+     "Ricordiamo il futuro.",
+     "Studiiamo le scelte.",
+     "Verifichiamo la sostenibilità."
+    ],
+    "answers": [
+     "un futuro",
+     "delle scelte",
+     "delle società",
+     "una sostenibilità",
+     "territoriale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l24": {
+   "it": {
+    "title": "Geografia e scelte",
+    "theory": "Si studia la geografia e le scelte delle società nel territorio.",
+    "sample": "La geografia orienta le scelte delle società nel territorio e nell’ambiente.",
+    "worked": "La geografia orienta le scelte delle società nel territorio e nell’ambiente. Si studia la geografia e le scelte.",
+    "exercises": [
+     "Che cos’è la geografia delle scelte?",
+     "Quale è la scelta (Geografia e scelte)?",
+     "Quale è il territorio (Geografia e scelte)?",
+     "Quale è l’ambiente (Geografia e scelte)?",
+     "Quale è il ruolo della geografia?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia e scelte)?",
+     "Quale è la descrizione della scelta (Geografia e scelte)?",
+     "Quale è la descrizione del territorio (Geografia e scelte)?",
+     "Quale è la descrizione dell’ambiente (Geografia e scelte)?",
+     "Quale è la descrizione del ruolo (Geografia e scelte)?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia delle scelte.",
+     "Studiiamo le scelte.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "delle scelte",
+     "del territorio",
+     "dell’ambiente",
+     "una geografia",
+     "geografica"
+    ]
+   }
+  }
+ }
+}

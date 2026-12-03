@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "13",
+ "version": "3687a8b3725e6b4bafca990ca2f8b97e7389c707d783c62af12cd81a61b1b813",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-biologie.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Gymnasiale Oberstufe Biologie (ab 2024/25), Qualifikationsphase Q3/Q4: Ökologie (Umweltfaktoren, Populationen, Ökosysteme, Mensch und Biosphäre) und Evolution (Mechanismen, Artbildung, Stammesgeschichte, Humanevolution); Basiskonzepte Wechselwirkung, Variabilität und Angepasstheit, Geschichte und Verwandtschaft; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Qualifikationsphase Q3/Q4 (Klasse 13)",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Umweltfaktoren und ökologische Nische",
+   "keys": [
+    "eu-year-de-medium-13-l01",
+    "eu-year-de-medium-13-l02",
+    "eu-year-de-medium-13-l03",
+    "eu-year-de-medium-13-l04",
+    "eu-year-de-medium-13-l05"
+   ]
+  },
+  {
+   "title": "Populationsökologie",
+   "keys": [
+    "eu-year-de-medium-13-l06",
+    "eu-year-de-medium-13-l07",
+    "eu-year-de-medium-13-l08",
+    "eu-year-de-medium-13-l09",
+    "eu-year-de-medium-13-l10"
+   ]
+  },
+  {
+   "title": "Ökosysteme und Mensch",
+   "keys": [
+    "eu-year-de-medium-13-l11",
+    "eu-year-de-medium-13-l12",
+    "eu-year-de-medium-13-l13",
+    "eu-year-de-medium-13-l14",
+    "eu-year-de-medium-13-l15"
+   ]
+  },
+  {
+   "title": "Evolutionsmechanismen",
+   "keys": [
+    "eu-year-de-medium-13-l16",
+    "eu-year-de-medium-13-l17",
+    "eu-year-de-medium-13-l18",
+    "eu-year-de-medium-13-l19",
+    "eu-year-de-medium-13-l20"
+   ]
+  },
+  {
+   "title": "Stammesgeschichte und Humanevolution",
+   "keys": [
+    "eu-year-de-medium-13-l21",
+    "eu-year-de-medium-13-l22",
+    "eu-year-de-medium-13-l23",
+    "eu-year-de-medium-13-l24",
+    "eu-year-de-medium-13-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-13-l01": {
+   "de": {
+    "title": "Toleranzkurven und ökologische Potenz",
+    "theory": "Jede Art kann einen Umweltfaktor wie Temperatur nur in einem bestimmten Bereich ertragen. Die Toleranzkurve zeigt die Vitalität in Abhängigkeit vom Faktor: Im Optimum ist sie am höchsten, im Pessimum gerade noch Überleben möglich, jenseits von Minimum und Maximum stirbt der Organismus. Arten mit breitem Toleranzbereich heißen euryök, mit engem stenök. Die ökologische Potenz beschreibt die Toleranz unter Konkurrenz.",
+    "sample": "Bachforellen leben nur in kaltem, sauerstoffreichem Wasser zwischen 4 und 18 °C.",
+    "worked": "Sie sind stenotherm. Karpfen tolerieren 2 bis 35 °C und sind eurytherm. Forellen sind daher gute Zeiger für kühle, saubere Bäche.",
+    "exercises": [
+     "Zeichne eine Toleranzkurve und beschrifte Optimum, Pessimum, Minimum und Maximum.",
+     "Unterscheide euryök und stenök.",
+     "Erkläre den Unterschied zwischen physiologischer und ökologischer Potenz.",
+     "Warum eignen sich stenöke Arten als Zeigerarten?",
+     "Werte eine Toleranzkurve von zwei Fischarten aus."
+    ],
+    "test": [
+     "Was zeigt eine Toleranzkurve?",
+     "Was bedeutet stenök?",
+     "Welche Art ist im Beispiel eurytherm?",
+     "Was ist das Pessimum?",
+     "Was beschreibt die ökologische Potenz?"
+    ],
+    "steps": [
+     "Lies den Toleranzbereich ab.",
+     "Bestimme das Optimum.",
+     "Vergleiche die Breite.",
+     "Ordne euryök oder stenök zu."
+    ],
+    "answers": [
+     "die Vitalität in Abhängigkeit von einem Faktor",
+     "mit engem Toleranzbereich",
+     "der Karpfen",
+     "der Bereich, in dem gerade noch Überleben möglich ist",
+     "die Toleranz unter Konkurrenz"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l02": {
+   "de": {
+    "title": "Angepasstheit an abiotische Faktoren",
+    "theory": "Lebewesen sind an Temperatur, Wasser und Licht angepasst. Bei gleichwarmen Tieren gilt die Bergmannsche Regel: Verwandte Arten sind in kalten Gebieten größer, weil ihr Verhältnis von Oberfläche zu Volumen kleiner ist. Nach der Allenschen Regel haben sie kleinere Körperanhänge. Pflanzen trockener Standorte (Xerophyten) haben dicke Kutikula, eingesenkte Spaltöffnungen und Wasserspeicher. Sonnen- und Schattenblätter unterscheiden sich im Bau.",
+    "sample": "Der Polarfuchs hat kleine Ohren, der Wüstenfuchs (Fennek) riesige Ohren.",
+    "worked": "Kleine Ohren verringern den Wärmeverlust in der Kälte. Große Ohren geben in der Wüste Wärme ab. Das ist die Allensche Regel.",
+    "exercises": [
+     "Erkläre die Bergmannsche Regel mit dem Oberfläche-Volumen-Verhältnis.",
+     "Vergleiche Polarfuchs und Fennek.",
+     "Beschreibe drei Angepasstheiten von Xerophyten.",
+     "Vergleiche Sonnen- und Schattenblätter.",
+     "Berechne das Oberfläche-Volumen-Verhältnis von Würfeln mit 1 cm und 2 cm Kante."
+    ],
+    "test": [
+     "Was besagt die Bergmannsche Regel?",
+     "Was besagt die Allensche Regel?",
+     "Warum hat der Fennek große Ohren?",
+     "Was sind Xerophyten?",
+     "Wie ist das Oberfläche-Volumen-Verhältnis großer Tiere?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Faktor.",
+     "Beschreibe das Merkmal.",
+     "Erkläre die Funktion.",
+     "Formuliere die Angepasstheit."
+    ],
+    "answers": [
+     "in kalten Gebieten sind verwandte Arten größer",
+     "in kalten Gebieten sind Körperanhänge kleiner",
+     "zur Wärmeabgabe",
+     "Pflanzen trockener Standorte",
+     "kleiner"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l03": {
+   "de": {
+    "title": "Intra- und interspezifische Konkurrenz",
+    "theory": "Konkurrenz entsteht, wenn Lebewesen dieselben begrenzten Ressourcen nutzen. Innerartliche Konkurrenz ist besonders stark, weil Artgenossen dieselben Ansprüche haben; sie führt zu Revieren und Rangordnungen. Zwischenartliche Konkurrenz kann zum Konkurrenzausschluss führen: Zwei Arten mit gleicher Nische können nicht dauerhaft koexistieren. Oft weichen Arten aus und spezialisieren sich (Konkurrenzvermeidung).",
+    "sample": "Zwei Pantoffeltierchenarten werden getrennt und gemeinsam gezüchtet (Gause).",
+    "worked": "Getrennt wachsen beide gut. Gemeinsam verdrängt eine Art die andere, weil sie dieselbe Nahrung schneller nutzt.",
+    "exercises": [
+     "Unterscheide intra- und interspezifische Konkurrenz.",
+     "Formuliere das Konkurrenzausschlussprinzip.",
+     "Erkläre Gauses Versuch.",
+     "Wie vermeiden Meisenarten Konkurrenz?",
+     "Was ist Ressourcenaufteilung?"
+    ],
+    "test": [
+     "Wann entsteht Konkurrenz?",
+     "Welche Konkurrenz ist besonders stark?",
+     "Was besagt das Konkurrenzausschlussprinzip?",
+     "Was zeigte Gauses Versuch?",
+     "Wie weichen Arten Konkurrenz aus?"
+    ],
+    "steps": [
+     "Nenne die Ressource.",
+     "Bestimme die Konkurrenten.",
+     "Beschreibe die Folgen.",
+     "Nenne Wege der Vermeidung."
+    ],
+    "answers": [
+     "wenn Ressourcen begrenzt sind",
+     "die innerartliche",
+     "Arten mit gleicher Nische koexistieren nicht dauerhaft",
+     "eine Art verdrängt die andere",
+     "durch Spezialisierung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l04": {
+   "de": {
+    "title": "Die ökologische Nische",
+    "theory": "Die ökologische Nische ist die Gesamtheit der Beziehungen einer Art zu ihrer Umwelt: welche Nahrung sie nutzt, wann und wo sie aktiv ist, welche Bedingungen sie toleriert. Sie ist kein Ort, sondern ein Beziehungsgefüge. Die fundamentale Nische umfasst alle möglichen Bedingungen, die realisierte Nische die tatsächlich genutzten unter Konkurrenz. Ähnliche Nischen in verschiedenen Kontinenten werden oft von ähnlich gebauten, nicht verwandten Arten besetzt.",
+    "sample": "Fünf Waldsängerarten fressen an derselben Fichte Insekten.",
+    "worked": "Jede Art sucht in einem anderen Bereich der Krone. So teilen sie die Ressource auf und besetzen unterschiedliche Nischen.",
+    "exercises": [
+     "Definiere die ökologische Nische.",
+     "Unterscheide fundamentale und realisierte Nische.",
+     "Erkläre die Koexistenz der Waldsänger.",
+     "Warum ist die Nische kein Ort?",
+     "Nenne Stellenäquivalente aus verschiedenen Kontinenten."
+    ],
+    "test": [
+     "Was ist eine ökologische Nische?",
+     "Was ist die realisierte Nische?",
+     "Wie koexistieren die Waldsänger?",
+     "Ist die Nische ein Ort?",
+     "Was sind Stellenäquivalente?"
+    ],
+    "steps": [
+     "Nenne die genutzten Ressourcen.",
+     "Nenne Ort und Zeit der Aktivität.",
+     "Vergleiche mit anderen Arten.",
+     "Beschreibe die Nische."
+    ],
+    "answers": [
+     "das Beziehungsgefüge einer Art zur Umwelt",
+     "die unter Konkurrenz genutzte Nische",
+     "sie nutzen verschiedene Kronenbereiche",
+     "nein",
+     "ähnliche Arten in ähnlichen Nischen auf verschiedenen Kontinenten"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l05": {
+   "de": {
+    "title": "Symbiose und Parasitismus",
+    "theory": "Zwischen Arten gibt es verschiedene Beziehungen. Bei der Symbiose profitieren beide Partner, etwa bei Flechten (Pilz und Alge), Mykorrhiza oder Knöllchenbakterien an Leguminosen, die Stickstoff fixieren. Beim Parasitismus nutzt ein Parasit seinen Wirt, ohne ihn meist zu töten: Ektoparasiten wie Zecken leben außen, Endoparasiten wie Bandwürmer innen. Viele Parasiten haben komplizierte Entwicklungszyklen mit Zwischenwirten.",
+    "sample": "Der Kleine Leberegel lebt in Schafen, Schnecken und Ameisen.",
+    "worked": "Infizierte Ameisen klettern abends auf Grashalme und beißen sich fest. So werden sie von Schafen gefressen – der Parasit manipuliert seinen Zwischenwirt.",
+    "exercises": [
+     "Unterscheide Symbiose, Parasitismus und Räuber-Beute-Beziehung.",
+     "Erkläre die Symbiose bei Flechten.",
+     "Beschreibe den Entwicklungszyklus des Kleinen Leberegels.",
+     "Welche Bedeutung haben Knöllchenbakterien für die Landwirtschaft?",
+     "Warum töten Parasiten ihren Wirt meist nicht?"
+    ],
+    "test": [
+     "Wer profitiert bei der Symbiose?",
+     "Woraus besteht eine Flechte?",
+     "Was ist ein Endoparasit?",
+     "Warum klettern infizierte Ameisen auf Grashalme?",
+     "Was leisten Knöllchenbakterien?"
+    ],
+    "steps": [
+     "Nenne die beiden Partner.",
+     "Bestimme Nutzen und Schaden.",
+     "Ordne den Beziehungstyp zu.",
+     "Beschreibe Angepasstheiten."
+    ],
+    "answers": [
+     "beide Partner",
+     "aus Pilz und Alge",
+     "ein Parasit im Inneren des Wirts",
+     "der Parasit manipuliert sie",
+     "sie fixieren Luftstickstoff"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l06": {
+   "de": {
+    "title": "Populationswachstum",
+    "theory": "Eine Population umfasst alle Individuen einer Art in einem Gebiet. Unter idealen Bedingungen wächst sie exponentiell: Die Zahl verdoppelt sich in gleichen Zeitabständen. Da Ressourcen begrenzt sind, verlangsamt sich das Wachstum; es entsteht eine logistische Kurve, die sich der Kapazitätsgrenze K nähert. Dichteabhängige Faktoren wie Nahrung und Krankheiten wirken stärker bei hoher Dichte, dichteunabhängige wie Frost unabhängig davon.",
+    "sample": "Hefezellen verdoppeln sich alle 2 Stunden; man startet mit 1000 Zellen.",
+    "worked": "Nach 10 Stunden sind es 1000 · 2⁵ = 32000 Zellen. Danach verlangsamt Nährstoffmangel das Wachstum, die Kurve flacht ab.",
+    "exercises": [
+     "Zeichne eine exponentielle und eine logistische Wachstumskurve.",
+     "Berechne die Zellzahl nach 16 Stunden bei Verdopplung alle 2 Stunden.",
+     "Unterscheide dichteabhängige und dichteunabhängige Faktoren.",
+     "Was ist die Kapazitätsgrenze?",
+     "Erkläre die Phasen der logistischen Kurve."
+    ],
+    "test": [
+     "Was ist eine Population?",
+     "Wie wächst eine Population unter idealen Bedingungen?",
+     "Wie viele Zellen sind es nach 10 Stunden?",
+     "Was bezeichnet K?",
+     "Nenne einen dichteunabhängigen Faktor."
+    ],
+    "steps": [
+     "Bestimme die Verdopplungszeit.",
+     "Berechne die Zahl der Verdopplungen.",
+     "Multipliziere mit der Startzahl.",
+     "Prüfe die Grenzen des Modells."
+    ],
+    "answers": [
+     "alle Individuen einer Art in einem Gebiet",
+     "exponentiell",
+     "32000",
+     "die Kapazitätsgrenze",
+     "zum Beispiel Frost"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l07": {
+   "de": {
+    "title": "Räuber-Beute-Beziehungen",
+    "theory": "Räuber- und Beutepopulationen beeinflussen sich gegenseitig. Nach den Lotka-Volterra-Regeln schwanken beide periodisch, wobei die Räuberkurve der Beutekurve zeitlich nachfolgt. Die Mittelwerte bleiben langfristig konstant. Werden beide gleich stark dezimiert, erholt sich die Beute schneller. In der Natur sind die Zusammenhänge komplexer, weil Räuber mehrere Beutearten haben und weitere Faktoren wirken.",
+    "sample": "Die Fellankäufe der Hudson-Bay-Company zeigen Zyklen von Schneeschuhhase und Luchs.",
+    "worked": "Etwa alle zehn Jahre gibt es viele Hasen, kurz danach viele Luchse. Neuere Studien zeigen, dass auch die Nahrung der Hasen die Zyklen beeinflusst.",
+    "exercises": [
+     "Formuliere die drei Lotka-Volterra-Regeln.",
+     "Zeichne die Populationskurven von Räuber und Beute.",
+     "Warum erholt sich die Beute nach Dezimierung schneller?",
+     "Welche Grenzen hat das Modell?",
+     "Erkläre, warum Schädlingsbekämpfung mit Insektiziden Nützlinge stark trifft."
+    ],
+    "test": [
+     "Wie verlaufen Räuber- und Beutekurven?",
+     "Welche Kurve folgt zeitlich nach?",
+     "Was passiert langfristig mit den Mittelwerten?",
+     "Welche Tiere zeigen die Hudson-Bay-Daten?",
+     "Wer erholt sich nach Dezimierung schneller?"
+    ],
+    "steps": [
+     "Beschreibe den Beutezuwachs.",
+     "Beschreibe die Reaktion der Räuber.",
+     "Beschreibe den Rückgang der Beute.",
+     "Beschreibe den Rückgang der Räuber."
+    ],
+    "answers": [
+     "periodisch schwankend",
+     "die Räuberkurve",
+     "sie bleiben konstant",
+     "Schneeschuhhase und Luchs",
+     "die Beute"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l08": {
+   "de": {
+    "title": "Fortpflanzungsstrategien",
+    "theory": "Arten unterscheiden sich in ihrer Fortpflanzungsstrategie. r-Strategen wie Mäuse oder Blattläuse haben viele Nachkommen, kurze Generationszeiten, wenig Brutpflege und hohe Sterblichkeit; sie besiedeln schnell neue oder instabile Lebensräume. K-Strategen wie Elefanten oder Menschenaffen haben wenige Nachkommen, intensive Brutpflege, lange Lebensdauer und leben in stabilen Lebensräumen nahe der Kapazitätsgrenze.",
+    "sample": "Ein Kabeljauweibchen legt Millionen Eier, ein Elefantenweibchen bekommt alle vier Jahre ein Junges.",
+    "worked": "Beim Kabeljau überleben nur wenige Eier, beim Elefanten fast jedes Junge dank langer Fürsorge. Es sind r- und K-Strategie.",
+    "exercises": [
+     "Vergleiche r- und K-Strategen in einer Tabelle.",
+     "Ordne zehn Arten einer Strategie zu.",
+     "Warum sind K-Strategen stärker vom Aussterben bedroht?",
+     "In welchen Lebensräumen sind r-Strategen im Vorteil?",
+     "Zeichne Überlebenskurven beider Strategien."
+    ],
+    "test": [
+     "Was kennzeichnet r-Strategen?",
+     "Was kennzeichnet K-Strategen?",
+     "Welche Strategie verfolgt der Elefant?",
+     "Warum überleben beim Kabeljau nur wenige Eier?",
+     "Wo sind r-Strategen im Vorteil?"
+    ],
+    "steps": [
+     "Nenne die Nachkommenzahl.",
+     "Nenne die Brutpflege.",
+     "Nenne die Lebensdauer.",
+     "Ordne die Strategie zu."
+    ],
+    "answers": [
+     "viele Nachkommen, wenig Brutpflege",
+     "wenige Nachkommen, viel Brutpflege",
+     "die K-Strategie",
+     "es gibt keine Brutpflege und viele Fressfeinde",
+     "in instabilen Lebensräumen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l09": {
+   "de": {
+    "title": "Methoden der Populationsökologie",
+    "theory": "Um die Größe einer Population zu bestimmen, zählt man in Stichprobenflächen (Quadratmethode) und rechnet hoch. Bei beweglichen Tieren nutzt man die Fang-Wiederfang-Methode: Man markiert gefangene Tiere, lässt sie frei und fängt erneut. Aus dem Anteil markierter Tiere schätzt man die Gesamtzahl (Lincoln-Index). Voraussetzung ist, dass sich die Markierten gleichmäßig verteilen und die Population geschlossen ist.",
+    "sample": "Im ersten Fang werden 40 Laufkäfer markiert. Im zweiten Fang sind von 50 Käfern 10 markiert.",
+    "worked": "N = 40 · 50 / 10 = 200. Die Population umfasst etwa 200 Laufkäfer.",
+    "exercises": [
+     "Berechne die Populationsgröße bei 60 Markierten, 80 Gefangenen und 12 Wiederfängen.",
+     "Welche Voraussetzungen hat die Fang-Wiederfang-Methode?",
+     "Beschreibe die Quadratmethode.",
+     "Warum darf die Markierung die Tiere nicht gefährden?",
+     "Plane eine Bestandsaufnahme von Löwenzahn auf einer Wiese."
+    ],
+    "test": [
+     "Wie heißt die Methode für bewegliche Tiere?",
+     "Wie groß ist die Population im Beispiel?",
+     "Wann zählt man mit der Quadratmethode?",
+     "Welche Voraussetzung muss erfüllt sein?",
+     "Wie berechnet man den Lincoln-Index?"
+    ],
+    "steps": [
+     "Markiere und lasse frei.",
+     "Danach: Fange erneut.",
+     "Zähle die Markierten.",
+     "Zum Schluss: Berechne N."
+    ],
+    "answers": [
+     "Fang-Wiederfang-Methode",
+     "etwa 200",
+     "bei Pflanzen und unbeweglichen Organismen",
+     "die Markierten verteilen sich gleichmäßig",
+     "Markierte mal Zweitfang durch Wiederfänge"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l10": {
+   "de": {
+    "title": "Die menschliche Population",
+    "theory": "Die Weltbevölkerung wuchs lange langsam und seit der Industrialisierung fast exponentiell auf über 8 Milliarden Menschen. Das Modell des demografischen Übergangs beschreibt, wie zuerst die Sterberate und später die Geburtenrate sinkt. Bevölkerungspyramiden zeigen die Altersstruktur. In vielen Industrieländern altert die Bevölkerung, in einigen Ländern Afrikas ist sie sehr jung. Der Ressourcenverbrauch pro Kopf ist sehr ungleich verteilt.",
+    "sample": "Eine Bevölkerungspyramide hat eine breite Basis und eine schmale Spitze.",
+    "worked": "Es gibt viele Kinder und wenige alte Menschen: Die Bevölkerung wächst. Deutschland hat dagegen eine Urnenform mit schmaler Basis.",
+    "exercises": [
+     "Beschreibe die Phasen des demografischen Übergangs.",
+     "Vergleiche die Bevölkerungspyramiden von Deutschland und Niger.",
+     "Ist die Erde eine Population mit Kapazitätsgrenze?",
+     "Welche Folgen hat die Alterung für Deutschland?",
+     "Erkläre den Zusammenhang zwischen Bildung und Geburtenrate."
+    ],
+    "test": [
+     "Wie viele Menschen leben auf der Erde?",
+     "Was beschreibt der demografische Übergang?",
+     "Was zeigt eine breite Pyramidenbasis?",
+     "Welche Form hat die deutsche Bevölkerungspyramide?",
+     "Ist der Ressourcenverbrauch gleich verteilt?"
+    ],
+    "steps": [
+     "Beschreibe die Form der Pyramide.",
+     "Lies die Altersgruppen ab.",
+     "Deute die Entwicklung.",
+     "Zum Schluss: Nenne Folgen."
+    ],
+    "answers": [
+     "über 8 Milliarden",
+     "das Sinken von Sterbe- und Geburtenrate",
+     "eine wachsende Bevölkerung",
+     "eine Urnenform",
+     "nein"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l11": {
+   "de": {
+    "title": "Stoffkreisläufe: Stickstoff",
+    "theory": "Stickstoff ist Bestandteil von Proteinen und Nucleinsäuren. Pflanzen können Luftstickstoff nicht nutzen; Knöllchenbakterien und Cyanobakterien fixieren ihn zu Ammonium. Nitrifizierende Bakterien oxidieren Ammonium über Nitrit zu Nitrat, das Pflanzen aufnehmen. Destruenten setzen aus toten Lebewesen wieder Ammonium frei, denitrifizierende Bakterien geben Stickstoff an die Luft zurück. Kunstdünger greift stark in den Kreislauf ein.",
+    "sample": "Ein Landwirt baut nach Weizen Klee an und pflügt ihn unter.",
+    "worked": "Die Knöllchenbakterien des Klees haben Luftstickstoff gebunden. Der Boden wird mit Stickstoff angereichert, und der nächste Weizen braucht weniger Dünger.",
+    "exercises": [
+     "Zeichne den Stickstoffkreislauf.",
+     "Erkläre Nitrifikation und Denitrifikation.",
+     "Warum baut man in der Fruchtfolge Leguminosen an?",
+     "Welche Folgen hat Überdüngung für Grundwasser und Gewässer?",
+     "Was leistet das Haber-Bosch-Verfahren?"
+    ],
+    "test": [
+     "Wer fixiert Luftstickstoff?",
+     "Was entsteht bei der Nitrifikation?",
+     "Was tun denitrifizierende Bakterien?",
+     "Warum hilft Klee dem nächsten Weizen?",
+     "Welche Form von Stickstoff nehmen Pflanzen bevorzugt auf?"
+    ],
+    "steps": [
+     "Beginne beim Luftstickstoff.",
+     "Beschreibe die Fixierung.",
+     "Verfolge den Stickstoff durch Pflanzen und Tiere.",
+     "Beschreibe die Rückführung."
+    ],
+    "answers": [
+     "Knöllchenbakterien und Cyanobakterien",
+     "Nitrat",
+     "sie geben Stickstoff an die Luft ab",
+     "seine Bakterien haben Stickstoff gebunden",
+     "Nitrat"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l12": {
+   "de": {
+    "title": "Sukzession",
+    "theory": "Sukzession ist die zeitliche Abfolge von Lebensgemeinschaften an einem Ort. Bei der Primärsukzession beginnt das Leben auf unbesiedeltem Boden, etwa auf Fels oder Vulkanasche: Flechten und Moose bilden Boden, dann folgen Gräser, Sträucher und Bäume. Die Sekundärsukzession verläuft auf schon vorhandenem Boden, etwa nach einem Waldbrand oder auf einer Brachfläche, schneller. Am Ende steht oft ein Klimaxstadium, in Mitteleuropa meist ein Buchenwald.",
+    "sample": "Ein Acker wird nicht mehr bewirtschaftet.",
+    "worked": "Zuerst wachsen Ackerkräuter, dann Gräser und Stauden, nach einigen Jahren Birken und Sträucher, nach Jahrzehnten ein Wald.",
+    "exercises": [
+     "Unterscheide Primär- und Sekundärsukzession.",
+     "Beschreibe die Sukzession auf einer Brache.",
+     "Welche Rolle spielen Flechten als Pionierarten?",
+     "Was ist ein Klimaxstadium?",
+     "Warum muss man Magerwiesen mähen, um sie zu erhalten?"
+    ],
+    "test": [
+     "Was ist Sukzession?",
+     "Wo beginnt eine Primärsukzession?",
+     "Welche Pflanzen besiedeln die Brache zuerst?",
+     "Was ist das Klimaxstadium in Mitteleuropa?",
+     "Warum verläuft die Sekundärsukzession schneller?"
+    ],
+    "steps": [
+     "Beschreibe den Ausgangszustand.",
+     "Nenne die Pionierarten.",
+     "Beschreibe die Folgestadien.",
+     "Nenne das Endstadium."
+    ],
+    "answers": [
+     "die zeitliche Abfolge von Lebensgemeinschaften",
+     "auf unbesiedeltem Boden",
+     "Ackerkräuter",
+     "meist ein Buchenwald",
+     "weil schon Boden vorhanden ist"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l13": {
+   "de": {
+    "title": "Biodiversität und Ökosystemleistungen",
+    "theory": "Ökosysteme erbringen Leistungen für den Menschen: Versorgung (Nahrung, Holz, Wasser), Regulierung (Bestäubung, Klimaregulation, Hochwasserschutz), kulturelle Leistungen (Erholung) und Basisleistungen (Bodenbildung, Fotosynthese). Biodiversität erhöht die Stabilität und Leistungsfähigkeit. Die Bestäubung durch Insekten hat weltweit einen Wert von mehreren hundert Milliarden Euro jährlich.",
+    "sample": "Ein Moor wird entwässert und als Weide genutzt.",
+    "worked": "Der Torf zersetzt sich und setzt große Mengen CO₂ frei. Mit der Wiedervernässung kann das Moor wieder Kohlenstoff speichern.",
+    "exercises": [
+     "Ordne zehn Beispiele den vier Kategorien von Ökosystemleistungen zu.",
+     "Warum sind Moore wichtig für den Klimaschutz?",
+     "Wie hängen Biodiversität und Stabilität zusammen?",
+     "Diskutiere, ob man Natur in Geld bewerten sollte.",
+     "Welche Leistungen erbringt ein Stadtpark?"
+    ],
+    "test": [
+     "Nenne eine Versorgungsleistung.",
+     "Was ist eine Regulierungsleistung?",
+     "Was passiert bei Entwässerung eines Moores?",
+     "Wie wirkt Biodiversität auf Stabilität?",
+     "Was hilft entwässerten Mooren?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Leistung.",
+     "Ordne die Kategorie zu.",
+     "Beschreibe den Nutzen.",
+     "Beschreibe Gefährdungen."
+    ],
+    "answers": [
+     "zum Beispiel Nahrung",
+     "zum Beispiel Bestäubung",
+     "es setzt CO₂ frei",
+     "sie erhöht sie",
+     "die Wiedervernässung"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l14": {
+   "de": {
+    "title": "Klimawandel und Ökosysteme",
+    "theory": "Der vom Menschen verursachte Anstieg von Treibhausgasen erwärmt die Erde. Folgen für Ökosysteme sind Arealverschiebungen, veränderte Phänologie, Korallenbleiche durch Meereserwärmung und Versauerung der Ozeane durch gelöstes CO₂. Rückkopplungen wie tauender Permafrost können die Erwärmung verstärken. Klimaschutz (Emissionsminderung) und Anpassung (etwa Waldumbau) sind notwendig.",
+    "sample": "Bei einer Meereserwärmung um 1 bis 2 °C über das Sommermittel bleichen Korallen aus.",
+    "worked": "Die Korallen stoßen ihre symbiotischen Algen ab und verlieren ihre Farbe. Hält die Hitze an, sterben sie.",
+    "exercises": [
+     "Erkläre den natürlichen und den menschengemachten Treibhauseffekt.",
+     "Erkläre die Korallenbleiche.",
+     "Was ist Ozeanversauerung?",
+     "Nenne eine positive Rückkopplung im Klimasystem.",
+     "Unterscheide Klimaschutz und Anpassung."
+    ],
+    "test": [
+     "Was verursacht den aktuellen Klimawandel?",
+     "Was ist Korallenbleiche?",
+     "Was bewirkt gelöstes CO₂ im Meer?",
+     "Warum ist tauender Permafrost gefährlich?",
+     "Was ist Anpassung an den Klimawandel?"
+    ],
+    "steps": [
+     "Nenne die Klimaveränderung.",
+     "Beschreibe die Wirkung auf das Ökosystem.",
+     "Nenne Rückkopplungen.",
+     "Zum Schluss: Leite Maßnahmen ab."
+    ],
+    "answers": [
+     "der Anstieg von Treibhausgasen durch den Menschen",
+     "das Abstoßen der Algen durch Korallen",
+     "Versauerung",
+     "er setzt Treibhausgase frei",
+     "Maßnahmen zum Umgang mit den Folgen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l15": {
+   "de": {
+    "title": "Nachhaltige Nutzung",
+    "theory": "Nachhaltige Nutzung entnimmt nicht mehr, als nachwächst. In der Fischerei bedeutet das, den höchstmöglichen Dauerertrag nicht zu überschreiten; Überfischung hat viele Bestände zusammenbrechen lassen. In der Landwirtschaft verbinden Fruchtfolge, Ökolandbau und Blühstreifen Ertrag mit Artenvielfalt. Die planetaren Grenzen beschreiben Belastungsgrenzen der Erde, von denen mehrere überschritten sind.",
+    "sample": "Der Kabeljaubestand vor Neufundland brach 1992 nach Jahrzehnten intensiver Fischerei zusammen.",
+    "worked": "Trotz Fangverbot hat er sich jahrzehntelang kaum erholt. Die Entnahme lag dauerhaft über der Nachwachsrate.",
+    "exercises": [
+     "Erkläre das Prinzip der nachhaltigen Nutzung.",
+     "Was ist der höchstmögliche Dauerertrag?",
+     "Erkläre den Zusammenbruch des Kabeljaubestands.",
+     "Nenne Maßnahmen nachhaltiger Landwirtschaft.",
+     "Was sind planetare Grenzen?"
+    ],
+    "test": [
+     "Was bedeutet nachhaltige Nutzung?",
+     "Was passierte 1992 vor Neufundland?",
+     "Warum erholte sich der Bestand kaum?",
+     "Nenne eine Maßnahme nachhaltiger Landwirtschaft.",
+     "Was beschreiben planetare Grenzen?"
+    ],
+    "steps": [
+     "Bestimme die Nachwachsrate.",
+     "Vergleiche mit der Entnahme.",
+     "Bewerte die Nutzung.",
+     "Schlage Maßnahmen vor."
+    ],
+    "answers": [
+     "nicht mehr entnehmen als nachwächst",
+     "der Kabeljaubestand brach zusammen",
+     "die Entnahme lag über der Nachwachsrate",
+     "zum Beispiel Fruchtfolge",
+     "Belastungsgrenzen der Erde"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l16": {
+   "de": {
+    "title": "Synthetische Evolutionstheorie",
+    "theory": "Die Synthetische Evolutionstheorie verbindet Darwins Selektionstheorie mit Genetik und Populationsbiologie. Evolution ist die Veränderung der Allelhäufigkeiten im Genpool einer Population über Generationen. Evolutionsfaktoren sind Mutation und Rekombination (erzeugen Variation), Selektion (wählt aus), Gendrift (zufällige Veränderungen in kleinen Populationen), Genfluss (Ein- und Auswanderung) und Isolation.",
+    "sample": "In einer Population steigt der Anteil eines Allels über 100 Generationen von 10 % auf 60 %.",
+    "worked": "Die Allelhäufigkeit im Genpool hat sich verändert: Das ist Evolution. Ursache kann Selektion, in einer kleinen Population auch Gendrift sein.",
+    "exercises": [
+     "Nenne die Evolutionsfaktoren und ihre Wirkung.",
+     "Was ist ein Genpool?",
+     "Wie erzeugt Rekombination Variation?",
+     "Vergleiche Darwins Theorie mit der Synthetischen Theorie.",
+     "Definiere Evolution populationsgenetisch."
+    ],
+    "test": [
+     "Was ist Evolution populationsgenetisch?",
+     "Welche Faktoren erzeugen Variation?",
+     "Was ist Gendrift?",
+     "Was ist Genfluss?",
+     "Was zeigt das Beispiel?"
+    ],
+    "steps": [
+     "Nenne den Evolutionsfaktor.",
+     "Beschreibe seine Wirkung auf den Genpool.",
+     "Danach: Nenne ein Beispiel.",
+     "Ordne in die Theorie ein."
+    ],
+    "answers": [
+     "Veränderung der Allelhäufigkeiten im Genpool",
+     "Mutation und Rekombination",
+     "zufällige Veränderung in kleinen Populationen",
+     "Ein- und Auswanderung von Allelen",
+     "eine Veränderung der Allelhäufigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l17": {
+   "de": {
+    "title": "Das Hardy-Weinberg-Gleichgewicht",
+    "theory": "In einer idealen Population ohne Evolutionsfaktoren bleiben Allelhäufigkeiten konstant. Für zwei Allele mit den Häufigkeiten p und q gilt p + q = 1, und die Genotypen treten im Verhältnis p² : 2pq : q² auf. Weicht eine reale Population davon ab, wirken Evolutionsfaktoren. Mit der Formel lässt sich aus der Häufigkeit rezessiv Kranker der Anteil der Überträger schätzen.",
+    "sample": "Eine rezessive Erbkrankheit tritt bei 1 von 2500 Menschen auf.",
+    "worked": "q² = 1/2500, also q = 0,02 und p = 0,98. Der Anteil der Überträger beträgt 2pq ≈ 0,039, also etwa 4 %.",
+    "exercises": [
+     "Berechne den Überträgeranteil bei einer Häufigkeit von 1 zu 10000.",
+     "Nenne die Bedingungen einer idealen Population.",
+     "Warum gibt es in der Natur keine ideale Population?",
+     "Prüfe, ob eine Population im Gleichgewicht ist.",
+     "Was bedeuten p², 2pq und q²?"
+    ],
+    "test": [
+     "Was gilt für p und q?",
+     "Wie häufig sind Mischerbige?",
+     "Wie groß ist q im Beispiel?",
+     "Wie viele Überträger gibt es im Beispiel?",
+     "Was zeigt eine Abweichung vom Gleichgewicht?"
+    ],
+    "steps": [
+     "Bestimme q² aus der Häufigkeit Kranker.",
+     "Danach: Ziehe die Wurzel.",
+     "Berechne p als 1 minus q.",
+     "Zum Schluss: Berechne 2pq."
+    ],
+    "answers": [
+     "p + q = 1",
+     "mit 2pq",
+     "0,02",
+     "etwa 4 %",
+     "es wirken Evolutionsfaktoren"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l18": {
+   "de": {
+    "title": "Selektionsformen",
+    "theory": "Selektion wirkt in verschiedenen Formen. Stabilisierende Selektion begünstigt mittlere Merkmalsausprägungen, etwa ein mittleres Geburtsgewicht. Gerichtete Selektion verschiebt das Merkmal in eine Richtung, etwa Resistenzen. Disruptive Selektion begünstigt beide Extreme und kann zur Artbildung führen. Sexuelle Selektion durch Partnerwahl erklärt auffällige Merkmale wie das Pfauenrad, die das Überleben eigentlich erschweren.",
+    "sample": "Bei Menschen haben Babys mit sehr niedrigem und sehr hohem Geburtsgewicht eine geringere Überlebensrate.",
+    "worked": "Mittlere Gewichte werden begünstigt: stabilisierende Selektion. Die moderne Medizin schwächt diesen Selektionsdruck ab.",
+    "exercises": [
+     "Zeichne Häufigkeitsverteilungen für die drei Selektionsformen.",
+     "Erkläre die Entstehung von Antibiotikaresistenzen als gerichtete Selektion.",
+     "Was ist disruptive Selektion?",
+     "Erkläre das Pfauenrad durch sexuelle Selektion.",
+     "Nenne Selektionsfaktoren."
+    ],
+    "test": [
+     "Was begünstigt stabilisierende Selektion?",
+     "Welche Selektionsform verschiebt ein Merkmal?",
+     "Was kann disruptive Selektion bewirken?",
+     "Welche Selektion zeigt das Beispiel?",
+     "Was erklärt sexuelle Selektion?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangsverteilung.",
+     "Bestimme die begünstigten Ausprägungen.",
+     "Beschreibe die neue Verteilung.",
+     "Ordne die Selektionsform zu."
+    ],
+    "answers": [
+     "mittlere Ausprägungen",
+     "die gerichtete Selektion",
+     "Artbildung",
+     "stabilisierende Selektion",
+     "auffällige Merkmale durch Partnerwahl"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l19": {
+   "de": {
+    "title": "Gendrift und Gründereffekt",
+    "theory": "In kleinen Populationen verändern Zufälle die Allelhäufigkeiten stark (Gendrift). Beim Flaschenhalseffekt überlebt nach einer Katastrophe nur ein kleiner Teil der Population; die genetische Vielfalt sinkt. Beim Gründereffekt besiedeln wenige Individuen ein neues Gebiet; ihr zufälliger Genpool prägt die neue Population. Deshalb sind manche Erbkrankheiten in isolierten Bevölkerungsgruppen besonders häufig.",
+    "sample": "Nördliche See-Elefanten wurden im 19. Jahrhundert auf etwa 20 Tiere dezimiert.",
+    "worked": "Heute gibt es wieder über 100000 Tiere, aber mit sehr geringer genetischer Vielfalt. Das ist eine Folge des Flaschenhalses.",
+    "exercises": [
+     "Erkläre Gendrift mit einem Modellversuch mit Perlen.",
+     "Unterscheide Flaschenhals- und Gründereffekt.",
+     "Warum sind kleine Populationen besonders gefährdet?",
+     "Erkläre die geringe Vielfalt der See-Elefanten.",
+     "Warum sind manche Erbkrankheiten in isolierten Gruppen häufig?"
+    ],
+    "test": [
+     "Wodurch verändern sich Allelhäufigkeiten bei Gendrift?",
+     "Wo wirkt Gendrift besonders stark?",
+     "Was ist der Flaschenhalseffekt?",
+     "Warum haben See-Elefanten wenig genetische Vielfalt?",
+     "Was ist der Gründereffekt?"
+    ],
+    "steps": [
+     "Nenne die Populationsgröße.",
+     "Beschreibe das zufällige Ereignis.",
+     "Beschreibe die Änderung im Genpool.",
+     "Zum Schluss: Bewerte die Folgen."
+    ],
+    "answers": [
+     "zufällige Änderung der Allelhäufigkeiten",
+     "in kleinen Populationen",
+     "starke Verkleinerung einer Population",
+     "sie gingen durch einen Flaschenhals",
+     "Besiedlung durch wenige Individuen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l20": {
+   "de": {
+    "title": "Isolationsmechanismen und Artbildung",
+    "theory": "Neue Arten entstehen, wenn der Genfluss zwischen Populationen unterbrochen wird. Bei allopatrischer Artbildung trennt eine geografische Barriere die Populationen. Bei sympatrischer Artbildung entstehen Arten im selben Gebiet, etwa durch Polyploidie bei Pflanzen oder Nutzung verschiedener Wirte. Präzygotische Isolationsmechanismen (unterschiedliche Balz, Paarungszeit, Ökologie) und postzygotische (unfruchtbare Hybriden) halten Arten getrennt.",
+    "sample": "Zwei Grillenarten sehen gleich aus, leben im selben Gebiet, singen aber unterschiedliche Lieder.",
+    "worked": "Weibchen reagieren nur auf den Gesang ihrer Art. Das ist ein präzygotischer, ethologischer Isolationsmechanismus.",
+    "exercises": [
+     "Unterscheide allopatrische und sympatrische Artbildung.",
+     "Nenne vier präzygotische Isolationsmechanismen.",
+     "Was ist postzygotische Isolation?",
+     "Erkläre Artbildung durch Polyploidie.",
+     "Erkläre die adaptive Radiation der Buntbarsche im Viktoriasee."
+    ],
+    "test": [
+     "Was unterbricht bei allopatrischer Artbildung den Genfluss?",
+     "Was ist sympatrische Artbildung?",
+     "Welcher Mechanismus trennt die Grillen?",
+     "Was sind postzygotische Mechanismen?",
+     "Wie entstehen Arten durch Polyploidie?"
+    ],
+    "steps": [
+     "Beschreibe die Ausgangspopulation.",
+     "Beschreibe die Trennung.",
+     "Beschreibe die Isolationsmechanismen.",
+     "Formuliere das Ergebnis."
+    ],
+    "answers": [
+     "eine geografische Barriere",
+     "Artbildung im selben Gebiet",
+     "ethologische Isolation durch Gesang",
+     "Mechanismen nach der Befruchtung, etwa unfruchtbare Hybriden",
+     "durch Vervielfachung des Chromosomensatzes"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l21": {
+   "de": {
+    "title": "Homologie und Analogie",
+    "theory": "Homologe Merkmale gehen auf einen gemeinsamen Vorfahren zurück, auch wenn ihre Funktion verschieden ist. Homologiekriterien sind das Kriterium der Lage, der spezifischen Qualität und der Stetigkeit (Zwischenformen). Analoge Merkmale haben ähnliche Funktion, sind aber unabhängig entstanden (konvergente Evolution), etwa die Flügel von Vögeln und Insekten. Nur Homologien zeigen Verwandtschaft.",
+    "sample": "Der Maulwurf und die Maulwurfsgrille haben beide schaufelartige Grabbeine.",
+    "worked": "Die Grabbeine sind unabhängig entstanden und unterschiedlich gebaut (Knochen gegen Chitin). Sie sind analog – Folge gleicher Lebensweise, nicht Verwandtschaft.",
+    "exercises": [
+     "Nenne die drei Homologiekriterien.",
+     "Unterscheide Homologie und Analogie an Beispielen.",
+     "Erkläre konvergente Evolution.",
+     "Ordne zehn Merkmalspaare zu.",
+     "Warum zeigen nur Homologien Verwandtschaft?"
+    ],
+    "test": [
+     "Was sind homologe Merkmale?",
+     "Was sind analoge Merkmale?",
+     "Was ist konvergente Evolution?",
+     "Wie sind die Grabbeine im Beispiel zu bewerten?",
+     "Welches Kriterium betrachtet Zwischenformen?"
+    ],
+    "steps": [
+     "Zuerst: Vergleiche den Bau.",
+     "Prüfe die Homologiekriterien.",
+     "Ordne Homologie oder Analogie zu.",
+     "Ziehe Schlüsse zur Verwandtschaft."
+    ],
+    "answers": [
+     "Merkmale mit gemeinsamem Ursprung",
+     "Merkmale mit ähnlicher Funktion ohne gemeinsamen Ursprung",
+     "unabhängige Entstehung ähnlicher Merkmale",
+     "analog",
+     "das Kriterium der Stetigkeit"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l22": {
+   "de": {
+    "title": "Molekulare Verwandtschaftsanalyse",
+    "theory": "Verwandtschaft lässt sich molekular bestimmen. Man vergleicht DNA- oder Aminosäuresequenzen; je weniger Unterschiede, desto näher verwandt. Mit der molekularen Uhr schätzt man aus der Zahl der Unterschiede und der Mutationsrate, wann sich Linien getrennt haben. Aus den Daten werden Stammbäume (Kladogramme) erstellt, die gemeinsame abgeleitete Merkmale berücksichtigen.",
+    "sample": "Das Cytochrom c von Mensch und Schimpanse ist identisch, das von Mensch und Pferd unterscheidet sich in 12 Aminosäuren.",
+    "worked": "Schimpanse und Mensch sind viel näher verwandt als Mensch und Pferd. Ihre Linien haben sich später getrennt.",
+    "exercises": [
+     "Erstelle aus einer Distanzmatrix einen einfachen Stammbaum.",
+     "Erkläre das Prinzip der molekularen Uhr.",
+     "Zeichne ein Kladogramm für Hai, Frosch, Eidechse und Maus.",
+     "Welche Grenzen hat die molekulare Uhr?",
+     "Vergleiche morphologische und molekulare Stammbäume."
+    ],
+    "test": [
+     "Was zeigt eine geringe Zahl von Sequenzunterschieden?",
+     "Was schätzt die molekulare Uhr?",
+     "Wie viele Unterschiede gibt es zwischen Mensch und Pferd im Beispiel?",
+     "Was ist ein Kladogramm?",
+     "Welche Sequenzen vergleicht man?"
+    ],
+    "steps": [
+     "Vergleiche die Sequenzen.",
+     "Zähle die Unterschiede.",
+     "Ordne nach Ähnlichkeit.",
+     "Zeichne den Stammbaum."
+    ],
+    "answers": [
+     "eine nahe Verwandtschaft",
+     "den Zeitpunkt der Trennung von Linien",
+     "12",
+     "ein Stammbaum nach abgeleiteten Merkmalen",
+     "DNA- oder Aminosäuresequenzen"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l23": {
+   "de": {
+    "title": "Großschritte der Evolution",
+    "theory": "Das Leben entstand vor etwa 3,8 Milliarden Jahren. Erste Zellen waren Prokaryoten; Cyanobakterien reicherten die Atmosphäre mit Sauerstoff an. Vor etwa 2 Milliarden Jahren entstanden Eukaryoten, später Vielzeller. In der kambrischen Explosion vor 540 Millionen Jahren entstanden fast alle Tierstämme. Es folgten Landgang, Reptilien, Säugetiere und Vögel. Fünf Massenaussterben, zuletzt das der Dinosaurier vor 66 Millionen Jahren, prägten die Geschichte.",
+    "sample": "Vor 66 Millionen Jahren schlug ein Asteroid auf der Halbinsel Yucatán ein.",
+    "worked": "Die Nicht-Vogel-Dinosaurier starben aus. Säugetiere besetzten danach viele frei gewordene Nischen (adaptive Radiation).",
+    "exercises": [
+     "Erstelle eine Zeitleiste der Erdgeschichte mit zehn Ereignissen.",
+     "Welche Bedeutung hatten Cyanobakterien?",
+     "Was war die kambrische Explosion?",
+     "Erkläre die adaptive Radiation der Säugetiere.",
+     "Nenne Ursachen von Massenaussterben."
+    ],
+    "test": [
+     "Wann entstand das Leben?",
+     "Wer reicherte die Atmosphäre mit Sauerstoff an?",
+     "Wann entstanden fast alle Tierstämme?",
+     "Was geschah vor 66 Millionen Jahren?",
+     "Was folgte auf das Aussterben der Dinosaurier?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Ereignis.",
+     "Danach: Ordne das Alter zu.",
+     "Beschreibe die Bedeutung.",
+     "Verbinde mit späteren Entwicklungen."
+    ],
+    "answers": [
+     "vor etwa 3,8 Milliarden Jahren",
+     "Cyanobakterien",
+     "vor etwa 540 Millionen Jahren",
+     "ein Asteroideneinschlag",
+     "die adaptive Radiation der Säugetiere"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l24": {
+   "de": {
+    "title": "Humanevolution",
+    "theory": "Die Linie zum Menschen trennte sich vor etwa 6 bis 7 Millionen Jahren von der der Schimpansen. Frühe Homininen wie Australopithecus gingen aufrecht, hatten aber kleine Gehirne. Homo habilis nutzte Steinwerkzeuge, Homo erectus verließ Afrika und nutzte Feuer. Homo sapiens entstand vor etwa 300000 Jahren in Afrika (Out-of-Africa-Modell) und vermischte sich teilweise mit Neandertalern und Denisova-Menschen.",
+    "sample": "Das Erbgut heutiger Europäer enthält etwa 2 % Neandertaler-DNA.",
+    "worked": "Homo sapiens und Neandertaler hatten gemeinsame Nachkommen. Svante Pääbo erhielt für die Entschlüsselung alter Genome 2022 den Nobelpreis.",
+    "exercises": [
+     "Erstelle einen Stammbaum der Gattung Homo.",
+     "Erkläre das Out-of-Africa-Modell.",
+     "Welche Merkmale zeigen den aufrechten Gang am Skelett?",
+     "Was zeigt Neandertaler-DNA im heutigen Erbgut?",
+     "Warum sind Stammbäume des Menschen umstritten?"
+    ],
+    "test": [
+     "Wann trennten sich Mensch- und Schimpansenlinie?",
+     "Welche Art verließ als erste Afrika?",
+     "Wo entstand Homo sapiens?",
+     "Wie viel Neandertaler-DNA haben Europäer etwa?",
+     "Wer erhielt 2022 den Nobelpreis für alte Genome?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Art.",
+     "Nenne Alter und Fundort.",
+     "Nenne kennzeichnende Merkmale.",
+     "Ordne in den Stammbaum ein."
+    ],
+    "answers": [
+     "vor etwa 6 bis 7 Millionen Jahren",
+     "Homo erectus",
+     "in Afrika",
+     "etwa 2 %",
+     "Svante Pääbo"
+    ]
+   }
+  },
+  "eu-year-de-medium-13-l25": {
+   "de": {
+    "title": "Kulturelle Evolution",
+    "theory": "Neben der biologischen gibt es beim Menschen eine kulturelle Evolution: Wissen, Werkzeuge und Verhaltensweisen werden durch Lernen und Sprache weitergegeben. Sie verläuft viel schneller als die biologische, weil Neuerungen sofort an viele weitergegeben werden können. Kultur wirkt auf die biologische Evolution zurück: Die Laktosetoleranz bei Erwachsenen verbreitete sich in Viehzüchterkulturen. Auch manche Tiere zeigen einfache Traditionen.",
+    "sample": "In Nordeuropa vertragen über 90 % der Erwachsenen Milch, in Ostasien nur wenige.",
+    "worked": "Mit der Milchwirtschaft wurden Menschen mit Laktasepersistenz begünstigt. Eine kulturelle Neuerung hat die Allelhäufigkeiten verändert.",
+    "exercises": [
+     "Vergleiche biologische und kulturelle Evolution.",
+     "Erkläre die Verbreitung der Laktosetoleranz.",
+     "Nenne Beispiele für Traditionen bei Tieren.",
+     "Warum verläuft kulturelle Evolution schneller?",
+     "Diskutiere, ob die biologische Evolution des Menschen beendet ist."
+    ],
+    "test": [
+     "Wie wird Kultur weitergegeben?",
+     "Warum ist kulturelle Evolution schneller?",
+     "Was zeigt die Verbreitung der Laktosetoleranz?",
+     "Wo vertragen die meisten Erwachsenen Milch?",
+     "Zeigen auch Tiere Traditionen?"
+    ],
+    "steps": [
+     "Nenne die kulturelle Neuerung.",
+     "Beschreibe ihre Weitergabe.",
+     "Beschreibe die Rückwirkung auf die Biologie.",
+     "Bewerte die Bedeutung."
+    ],
+    "answers": [
+     "durch Lernen und Sprache",
+     "Neuerungen werden sofort weitergegeben",
+     "Kultur verändert Allelhäufigkeiten",
+     "in Nordeuropa",
+     "ja, einfache"
+    ]
+   }
+  }
+ }
+}

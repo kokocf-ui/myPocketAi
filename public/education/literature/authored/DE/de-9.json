@@ -1,0 +1,930 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "9970d77db153dec6536fe0be7167e5c27b5118b4d2080796720ec3ab8ad19d61",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Jahrgangsstufen 9/10) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 9 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Bewerbung und Praktikum, dialektische Erörterung, Reden und Rhetorik, Novelle, Parabel, Lyrik des Expressionismus, klassisches Drama, Sprachreflexion, Zitiertechnik; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 9",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Bewerbung und Praktikum",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03"
+   ]
+  },
+  {
+   "title": "Dialektisch erörtern",
+   "keys": [
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05",
+    "eu-year-de-lower-9-l06"
+   ]
+  },
+  {
+   "title": "Reden und Rhetorik",
+   "keys": [
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09"
+   ]
+  },
+  {
+   "title": "Die Novelle",
+   "keys": [
+    "eu-year-de-lower-9-l10",
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12"
+   ]
+  },
+  {
+   "title": "Parabeln",
+   "keys": [
+    "eu-year-de-lower-9-l13",
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15"
+   ]
+  },
+  {
+   "title": "Lyrik",
+   "keys": [
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17"
+   ]
+  },
+  {
+   "title": "Klassisches Drama",
+   "keys": [
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19"
+   ]
+  },
+  {
+   "title": "Sprache und Arbeitstechniken",
+   "keys": [
+    "eu-year-de-lower-9-l20",
+    "eu-year-de-lower-9-l21",
+    "eu-year-de-lower-9-l22",
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Das Bewerbungsschreiben",
+    "theory": "Ein Bewerbungsschreiben (Anschreiben) ist ein formeller Brief: Absender, Empfänger, Ort und Datum, Betreffzeile, persönliche Anrede, Einleitung (Bezug auf die Stelle), Hauptteil (Motivation, Fähigkeiten mit Belegen), Schluss (Wunsch nach Gespräch), Grußformel, Unterschrift, Anlagen. Es umfasst höchstens eine Seite.",
+    "sample": "Betreff: Bewerbung um einen Praktikumsplatz vom 3. bis 14. Februar / Sehr geehrte Frau Krämer, auf Ihrer Internetseite habe ich gelesen, dass Sie Schülerpraktika anbieten. Da ich mich sehr für Tiermedizin interessiere …",
+    "worked": "Der Betreff nennt Zweck und Zeitraum; die persönliche Anrede zeigt, dass man sich informiert hat; die Einleitung nennt die Quelle der Stellenanzeige.",
+    "exercises": [
+     "Schreibe ein Anschreiben für ein Praktikum.",
+     "Formuliere drei Einleitungssätze ohne „Hiermit bewerbe ich mich“.",
+     "Belege eine Fähigkeit mit einem Beispiel.",
+     "Prüfe ein Anschreiben mit einer Checkliste.",
+     "Ordne die Bestandteile eines Anschreibens."
+    ],
+    "test": [
+     "Was steht in der Betreffzeile?",
+     "Wie lang darf ein Anschreiben sein?",
+     "Was gehört in den Hauptteil?",
+     "Wofür interessiert sich der Bewerber im Beispiel?",
+     "Was steht am Ende unter der Unterschrift?"
+    ],
+    "steps": [
+     "Informiere dich über den Betrieb und die Ansprechperson.",
+     "Schreibe Einleitung, Hauptteil mit belegten Stärken und Schluss.",
+     "Prüfe Form, Rechtschreibung und Länge.",
+     "Achtung: Stärken immer mit Beispielen belegen, nicht nur behaupten."
+    ],
+    "answers": [
+     "Zweck und Zeitraum der Bewerbung.",
+     "Höchstens eine Seite.",
+     "Motivation und Fähigkeiten mit Belegen.",
+     "Für Tiermedizin.",
+     "Die Anlagen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Lebenslauf und Vorstellungsgespräch",
+    "theory": "Der tabellarische Lebenslauf enthält persönliche Daten, Schulbildung, praktische Erfahrungen, Kenntnisse (Sprachen, Computer), Interessen sowie Ort, Datum und Unterschrift; er ist meist umgekehrt chronologisch. Im Vorstellungsgespräch sind Vorbereitung, angemessene Kleidung, Blickkontakt und eigene Fragen wichtig.",
+    "sample": "Frage im Gespräch: „Warum haben Sie sich bei uns beworben?“ Gute Antwort: „Ich möchte wissen, wie der Alltag in einer Tierarztpraxis aussieht, und ich habe gelesen, dass Sie auch Pferde behandeln.“",
+    "worked": "Die Antwort zeigt Motivation und Informiertheit über den Betrieb – beides überzeugt.",
+    "exercises": [
+     "Erstelle einen tabellarischen Lebenslauf.",
+     "Sammle typische Fragen im Vorstellungsgespräch.",
+     "Formuliere Antworten auf drei Fragen.",
+     "Spielt ein Vorstellungsgespräch.",
+     "Notiere zwei eigene Fragen an den Betrieb."
+    ],
+    "test": [
+     "Was bedeutet umgekehrt chronologisch?",
+     "Was gehört in einen Lebenslauf?",
+     "Warum stellt man eigene Fragen?",
+     "Was zeigt die Beispielantwort?",
+     "Was ist bei der Körpersprache wichtig?"
+    ],
+    "steps": [
+     "Sammle alle Daten für den Lebenslauf.",
+     "Ordne sie übersichtlich und umgekehrt chronologisch.",
+     "Bereite Antworten und eigene Fragen für das Gespräch vor.",
+     "Achtung: Ehrlich bleiben – Angaben können überprüft werden."
+    ],
+    "answers": [
+     "Das Neueste steht zuerst.",
+     "Daten, Schulbildung, Erfahrungen, Kenntnisse, Interessen.",
+     "Um Interesse zu zeigen.",
+     "Motivation und Informiertheit.",
+     "Blickkontakt und offene Haltung."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Der Praktikumsbericht",
+    "theory": "Ein Praktikumsbericht dokumentiert das Praktikum: Vorstellung des Betriebs, Beschreibung der Tätigkeiten (Tagesbericht, Tätigkeitsbericht), Beschreibung eines Arbeitsplatzes oder Berufs und eine persönliche Auswertung. Berichtende Teile sind sachlich im Präteritum, beschreibende im Präsens.",
+    "sample": "Tagesbericht Montag: Um 8 Uhr begann mein Dienst. Zuerst half ich bei der Fütterung der Tiere. Anschließend durfte ich bei einer Impfung zusehen … Auswertung: Mir wurde klar, dass der Beruf körperlich anstrengender ist, als ich dachte.",
+    "worked": "Der Tagesbericht ist sachlich, chronologisch und im Präteritum. Die Auswertung enthält persönliche Erkenntnisse.",
+    "exercises": [
+     "Schreibe einen Tagesbericht.",
+     "Stelle einen Betrieb in einem Steckbrief vor.",
+     "Beschreibe einen Beruf (Ausbildung, Tätigkeiten).",
+     "Formuliere eine persönliche Auswertung.",
+     "Gliedere einen Praktikumsbericht."
+    ],
+    "test": [
+     "Welche Teile hat ein Praktikumsbericht?",
+     "In welcher Zeitform steht der Tagesbericht?",
+     "Was steht in der Auswertung?",
+     "Was erkannte der Praktikant im Beispiel?",
+     "Welche Zeitform hat eine Berufsbeschreibung?"
+    ],
+    "steps": [
+     "Notiere täglich Stichwörter zu deinen Tätigkeiten.",
+     "Schreibe sachlich und chronologisch.",
+     "Werte am Ende persönlich aus.",
+     "Achtung: Betriebsgeheimnisse und Namen von Kunden nicht nennen."
+    ],
+    "answers": [
+     "Betrieb, Tätigkeiten, Berufsbeschreibung, Auswertung.",
+     "Im Präteritum.",
+     "Persönliche Erfahrungen und Erkenntnisse.",
+     "Der Beruf ist anstrengender als gedacht.",
+     "Im Präsens."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Die dialektische Erörterung: Aufbau",
+    "theory": "Die dialektische (Pro-Contra-)Erörterung untersucht eine Entscheidungsfrage von zwei Seiten (Sollte …?). Aufbau: Einleitung mit Hinführung und Frage, Hauptteil mit Argumenten der Gegenposition und der eigenen Position, Schluss mit begründetem Urteil.",
+    "sample": "Frage: Sollte das Wahlalter auf 16 Jahre gesenkt werden? Contra: mangelnde politische Erfahrung … Pro: Jugendliche sind von politischen Entscheidungen besonders lange betroffen … Fazit: eher dafür, verbunden mit mehr politischer Bildung.",
+    "worked": "Beide Seiten werden fair dargestellt; das Urteil ergibt sich aus der Abwägung.",
+    "exercises": [
+     "Sammle Pro- und Contra-Argumente zu einer Streitfrage.",
+     "Formuliere eine Entscheidungsfrage.",
+     "Schreibe eine Einleitung mit aktuellem Bezug.",
+     "Wäge im Schluss ab und urteile.",
+     "Schreibe eine vollständige dialektische Erörterung."
+    ],
+    "test": [
+     "Was unterscheidet die dialektische von der linearen Erörterung?",
+     "Was ist eine Entscheidungsfrage?",
+     "Was steht im Schluss?",
+     "Welches Pro-Argument nennt das Beispiel?",
+     "Was ist das Fazit im Beispiel?"
+    ],
+    "steps": [
+     "Formuliere die Entscheidungsfrage.",
+     "Sammle und gewichte Argumente beider Seiten.",
+     "Schreibe Einleitung, Hauptteil und abwägenden Schluss.",
+     "Achtung: Die eigene Position wird erst am Ende begründet entschieden."
+    ],
+    "answers": [
+     "Sie betrachtet beide Seiten.",
+     "Eine Frage, die man mit Ja oder Nein beantworten kann.",
+     "Ein begründetes Urteil.",
+     "Jugendliche sind lange von Entscheidungen betroffen.",
+     "Eher dafür, mit mehr politischer Bildung."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Sanduhr- und Pingpong-Prinzip",
+    "theory": "Für den Hauptteil gibt es zwei Gliederungsprinzipien: Beim Sanduhrprinzip werden erst alle Gegenargumente (vom stärksten zum schwächsten), dann alle eigenen Argumente (vom schwächsten zum stärksten) dargestellt. Beim Pingpongprinzip wechseln Pro und Contra einander ab.",
+    "sample": "Sanduhr: Contra 1 (stark), Contra 2, Contra 3 (schwach) | Pro 1 (schwach), Pro 2, Pro 3 (stark) → Schluss.",
+    "worked": "Die Form einer Sanduhr entsteht durch die Gewichtung: stark – schwach – schwach – stark. Das stärkste eigene Argument steht direkt vor dem Schluss.",
+    "exercises": [
+     "Gliedere sechs Argumente nach dem Sanduhrprinzip.",
+     "Gliedere dieselben nach dem Pingpongprinzip.",
+     "Formuliere Überleitungen zwischen den Seiten.",
+     "Bewerte, welches Prinzip besser passt.",
+     "Schreibe einen Hauptteil nach dem Sanduhrprinzip."
+    ],
+    "test": [
+     "Was ist das Sanduhrprinzip?",
+     "Was ist das Pingpongprinzip?",
+     "Wo steht das stärkste eigene Argument?",
+     "Womit beginnt die Sanduhr?",
+     "Nenne eine Überleitung zwischen den Seiten."
+    ],
+    "steps": [
+     "Sortiere Argumente nach Seite und Stärke.",
+     "Wähle das Gliederungsprinzip.",
+     "Verbinde die Teile mit Überleitungen.",
+     "Achtung: Beim Pingpongprinzip sich direkt aufeinander beziehende Argumente gegenüberstellen."
+    ],
+    "answers": [
+     "Erst alle Gegenargumente, dann alle eigenen, gewichtet.",
+     "Pro und Contra wechseln sich ab.",
+     "Am Ende, vor dem Schluss.",
+     "Mit dem stärksten Gegenargument.",
+     "Andererseits muss man bedenken, dass …"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Einleitung, Schluss und Sprache der Erörterung",
+    "theory": "Einleitungen führen zum Thema hin, z. B. über einen aktuellen Anlass, ein Zitat, eine Statistik oder eine Begriffsklärung, und münden in die Frage. Der Schluss fasst zusammen, urteilt begründet und kann einen Ausblick geben. Die Sprache ist sachlich; Konjunktionen zeigen logische Beziehungen.",
+    "sample": "Einleitung: Laut einer Umfrage nutzen 95 Prozent der Jugendlichen täglich soziale Netzwerke. Daher stellt sich die Frage, ob soziale Medien im Unterricht eingesetzt werden sollten.",
+    "worked": "Die Statistik weckt Interesse und führt direkt zur Frage. Schluss und Einleitung bilden einen Rahmen.",
+    "exercises": [
+     "Schreibe drei Einleitungen mit verschiedenen Einstiegen.",
+     "Formuliere einen Schluss mit Ausblick.",
+     "Ersetze umgangssprachliche Wendungen sachlich.",
+     "Ordne Konjunktionen ihrer Funktion zu (Grund, Gegensatz, Folge).",
+     "Überarbeite eine Erörterung sprachlich."
+    ],
+    "test": [
+     "Nenne drei Einstiegsmöglichkeiten.",
+     "Was leistet der Schluss?",
+     "Welcher Einstieg wird im Beispiel genutzt?",
+     "Nenne eine Konjunktion für einen Gegensatz.",
+     "Warum soll die Sprache sachlich sein?"
+    ],
+    "steps": [
+     "Wähle einen passenden Einstieg.",
+     "Führe Schritt für Schritt zur Frage hin.",
+     "Formuliere einen abwägenden Schluss, der den Rahmen schließt.",
+     "Achtung: Im Schluss keine neuen Argumente einführen."
+    ],
+    "answers": [
+     "Aktueller Anlass, Zitat, Statistik.",
+     "Zusammenfassung, Urteil, Ausblick.",
+     "Eine Statistik.",
+     "jedoch.",
+     "Weil sie überzeugen soll, nicht emotional reizen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Rhetorische Mittel erkennen",
+    "theory": "Reden wollen überzeugen. Rhetorische Mittel: rhetorische Frage (Wollen wir das wirklich?), Anapher, Klimax (Steigerung), Antithese (Gegensatz), Trikolon (Dreierfigur), Hyperbel (Übertreibung), Metapher, direkte Ansprache, Wir-Form. Sie emotionalisieren und strukturieren.",
+    "sample": "„Wir haben gekämpft, wir haben gehofft, wir haben gewonnen! Sollen wir jetzt aufgeben? Niemals!“",
+    "worked": "Anapher und Trikolon (wir haben … ×3), Klimax (gekämpft → gewonnen), rhetorische Frage und Wir-Form schaffen Gemeinschaft und Begeisterung.",
+    "exercises": [
+     "Finde rhetorische Mittel in einer Rede.",
+     "Bilde je ein Beispiel für Antithese und Klimax.",
+     "Erkläre die Wirkung der Wir-Form.",
+     "Schreibe einen Redeanfang mit rhetorischer Frage.",
+     "Erstelle eine Übersicht rhetorischer Mittel."
+    ],
+    "test": [
+     "Was ist eine rhetorische Frage?",
+     "Was ist eine Klimax?",
+     "Was ist eine Antithese?",
+     "Welche Mittel enthält das Beispiel?",
+     "Was bewirkt die Wir-Form?"
+    ],
+    "steps": [
+     "Lies die Rede laut und aufmerksam.",
+     "Suche Wiederholungen, Steigerungen, Fragen und Gegensätze.",
+     "Benenne die Mittel und erkläre ihre Wirkung.",
+     "Achtung: Wirkung im Zusammenhang der Redeabsicht erklären."
+    ],
+    "answers": [
+     "Eine Frage, auf die keine Antwort erwartet wird.",
+     "Eine Steigerung.",
+     "Ein Gegensatz.",
+     "Anapher, Trikolon, Klimax, rhetorische Frage.",
+     "Sie schafft Gemeinschaft."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Eine politische Rede analysieren",
+    "theory": "Eine Redeanalyse untersucht Redesituation (Redner, Anlass, Publikum, Zeit), Redeabsicht, Aufbau, Argumentation und rhetorische Mittel. Einleitung: Redner, Titel, Anlass, Datum, Thema. Hauptteil: Inhalt und Gestaltung. Schluss: Bewertung der Wirkung.",
+    "sample": "John F. Kennedy sagte am 26. Juni 1963 vor dem Schöneberger Rathaus in West-Berlin: „Ich bin ein Berliner.“ Absicht: Solidarität der USA mit dem geteilten Berlin.",
+    "worked": "Die Redesituation (Kalter Krieg, geteilte Stadt, begeistertes Publikum) erklärt die Wirkung des deutschen Satzes als Zeichen der Verbundenheit.",
+    "exercises": [
+     "Beschreibe die Redesituation einer bekannten Rede.",
+     "Gliedere eine Rede in Abschnitte.",
+     "Untersuche drei rhetorische Mittel und ihre Funktion.",
+     "Schreibe eine Einleitung zur Redeanalyse.",
+     "Bewerte die Wirkung einer Rede."
+    ],
+    "test": [
+     "Was gehört zur Redesituation?",
+     "Wann hielt Kennedy seine Berlin-Rede?",
+     "Welche Absicht hatte sie?",
+     "Was steht im Schluss einer Analyse?",
+     "Warum ist der historische Kontext wichtig?"
+    ],
+    "steps": [
+     "Kläre Redner, Anlass, Publikum und Zeit.",
+     "Untersuche Absicht, Aufbau und Mittel.",
+     "Bewerte die Wirkung im Zusammenhang.",
+     "Achtung: Indirekte Rede beim Wiedergeben von Aussagen verwenden."
+    ],
+    "answers": [
+     "Redner, Anlass, Publikum, Zeit.",
+     "Am 26. Juni 1963.",
+     "Solidarität mit West-Berlin zu zeigen.",
+     "Eine Bewertung der Wirkung.",
+     "Er erklärt, warum die Rede so wirkte."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Eine eigene Rede halten",
+    "theory": "Eine wirksame Rede hat einen packenden Einstieg, eine klare Gliederung mit wenigen Kernaussagen und einen einprägsamen Schluss (Appell). Beim Vortrag zählen freies Sprechen mit Stichwortkarten, Pausen, Betonung, Blickkontakt und Körpersprache.",
+    "sample": "Einstieg einer Schülerrede zur Abschlussfeier: „Erinnert ihr euch an unseren ersten Schultag? Wir waren klein, aufgeregt – und hatten keine Ahnung, wo die Mensa ist.“",
+    "worked": "Die Frage und die humorvolle Erinnerung schaffen Gemeinsamkeit und wecken Aufmerksamkeit.",
+    "exercises": [
+     "Schreibe eine kurze Rede zu einem Schulthema.",
+     "Formuliere einen packenden Einstieg.",
+     "Erstelle Stichwortkarten für deine Rede.",
+     "Halte die Rede vor der Klasse.",
+     "Gib Feedback mit einem Beobachtungsbogen."
+    ],
+    "test": [
+     "Was macht einen guten Einstieg aus?",
+     "Wie endet eine Rede wirksam?",
+     "Warum sind Pausen wichtig?",
+     "Womit beginnt die Beispielrede?",
+     "Wozu dienen Stichwortkarten?"
+    ],
+    "steps": [
+     "Kläre Anlass, Publikum und Ziel.",
+     "Gliedere in Einstieg, Kernaussagen, Schluss.",
+     "Übe den freien Vortrag mehrmals.",
+     "Achtung: Langsam sprechen und Pausen zur Wirkung nutzen."
+    ],
+    "answers": [
+     "Er weckt Aufmerksamkeit und Interesse.",
+     "Mit einem Appell oder einprägsamen Satz.",
+     "Damit das Gesagte wirken kann.",
+     "Mit einer Frage nach dem ersten Schultag.",
+     "Als Gedächtnisstütze für freies Sprechen."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "Merkmale der Novelle",
+    "theory": "Die Novelle ist eine Erzählung mittlerer Länge über eine „sich ereignete unerhörte Begebenheit“ (Goethe, 1827). Merkmale: zentraler Konflikt, straffe Handlung, Wendepunkt, oft ein Dingsymbol (Leitmotiv, nach Paul Heyse „Falke“), häufig eine Rahmenhandlung.",
+    "sample": "In einer Novelle verliebt sich ein armer Musiker in eine Adelige; ein geerbter Ring (Dingsymbol) taucht an Schlüsselstellen auf, bis er am Wendepunkt verloren geht.",
+    "worked": "Unerhörte Begebenheit, ein zentraler Konflikt und das wiederkehrende Dingsymbol kennzeichnen die Novelle.",
+    "exercises": [
+     "Prüfe einen Text auf Novellenmerkmale.",
+     "Bestimme das Dingsymbol einer Novelle.",
+     "Finde den Wendepunkt.",
+     "Vergleiche Novelle und Kurzgeschichte.",
+     "Erkläre Goethes Definition mit eigenen Worten."
+    ],
+    "test": [
+     "Wie definierte Goethe die Novelle?",
+     "Was ist ein Dingsymbol?",
+     "Was ist eine Rahmenhandlung?",
+     "Was ist das Dingsymbol im Beispiel?",
+     "Wie lang ist eine Novelle?"
+    ],
+    "steps": [
+     "Bestimme den zentralen Konflikt.",
+     "Suche Wendepunkt und Dingsymbol.",
+     "Prüfe, ob es eine Rahmenhandlung gibt.",
+     "Achtung: Belege jedes Merkmal mit Textstellen."
+    ],
+    "answers": [
+     "Eine sich ereignete unerhörte Begebenheit.",
+     "Ein Gegenstand, der leitmotivisch wiederkehrt.",
+     "Eine äußere Erzählung, die die Haupthandlung umschließt.",
+     "Der geerbte Ring.",
+     "Mittlere Länge."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Theodor Storm: „Der Schimmelreiter“",
+    "theory": "Storms Novelle (1888) spielt an der nordfriesischen Küste. Hauke Haien steigt zum Deichgrafen auf und baut einen neuen, flacheren Deich. Die abergläubischen Dorfbewohner misstrauen ihm und seinem Schimmel. In einer Sturmflut bricht der alte Deich; Hauke stürzt sich mit seinem Pferd in die Fluten.",
+    "sample": "Konflikt: Fortschritt und Vernunft (Hauke, neues Deichprofil) gegen Tradition und Aberglauben (Dorfgemeinschaft).",
+    "worked": "Der Konflikt zwischen dem Einzelnen und der Gemeinschaft treibt die Handlung an; der Schimmel ist Dingsymbol.",
+    "exercises": [
+     "Fasse die Handlung des „Schimmelreiters“ zusammen.",
+     "Charakterisiere Hauke Haien.",
+     "Erkläre die Rolle des Aberglaubens.",
+     "Untersuche die Naturdarstellung.",
+     "Erörtere: Ist Hauke ein Held?"
+    ],
+    "test": [
+     "Wann erschien „Der Schimmelreiter“?",
+     "Wo spielt die Novelle?",
+     "Welches Amt hat Hauke Haien?",
+     "Was ist der zentrale Konflikt?",
+     "Was ist das Dingsymbol?"
+    ],
+    "steps": [
+     "Lies die Novelle kapitelweise.",
+     "Untersuche Figuren, Konflikt und Symbole.",
+     "Deute die Bedeutung des Schlusses.",
+     "Achtung: Rahmen- und Binnenerzählung auseinanderhalten."
+    ],
+    "answers": [
+     "1888.",
+     "An der nordfriesischen Küste.",
+     "Deichgraf.",
+     "Fortschritt gegen Tradition und Aberglauben.",
+     "Der Schimmel."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Rahmen- und Binnenerzählung",
+    "theory": "Viele Novellen haben eine Rahmenerzählung, in der ein Erzähler die eigentliche Geschichte (Binnenerzählung) berichtet. Der Rahmen schafft Distanz, lässt Zweifel an der Wahrheit zu und verbindet Vergangenheit und Gegenwart. Im „Schimmelreiter“ gibt es sogar mehrere Rahmen.",
+    "sample": "Ein Reisender sucht in einer Sturmnacht Schutz im Wirtshaus; dort erzählt ihm ein Schulmeister die Geschichte von Hauke Haien.",
+    "worked": "Der Schulmeister ist Erzähler der Binnenerzählung; der Reisende gehört zum Rahmen. Durch diese Schichtung bleibt offen, was Sage und was Wirklichkeit ist.",
+    "exercises": [
+     "Bestimme Rahmen und Binnenerzählung in einer Novelle.",
+     "Stelle die Erzählebenen grafisch dar.",
+     "Erkläre die Funktion des Rahmens.",
+     "Schreibe einen Rahmen zu einer eigenen Geschichte.",
+     "Vergleiche Anfang und Ende des Rahmens."
+    ],
+    "test": [
+     "Was ist eine Binnenerzählung?",
+     "Welche Funktion hat der Rahmen?",
+     "Wer erzählt im Beispiel die Binnengeschichte?",
+     "Wo spielt der Rahmen im Beispiel?",
+     "Warum bleibt die Wahrheit offen?"
+    ],
+    "steps": [
+     "Suche den Erzähleinstieg und den Wechsel der Erzähler.",
+     "Ordne die Erzählebenen von außen nach innen.",
+     "Erkläre, welche Wirkung die Schichtung hat.",
+     "Achtung: Jede Erzählebene hat ihren eigenen Erzähler."
+    ],
+    "answers": [
+     "Die eingebettete Haupterzählung.",
+     "Distanz schaffen und Zweifel ermöglichen.",
+     "Ein Schulmeister.",
+     "In einem Wirtshaus.",
+     "Weil sie aus zweiter Hand erzählt wird."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Merkmale der Parabel",
+    "theory": "Eine Parabel ist ein kurzer, gleichnishafter Text. Auf der Bildebene wird eine konkrete Geschichte erzählt; der Leser überträgt sie auf eine Sachebene (allgemeine Lehre). Anders als bei der Fabel ist die Lehre nicht ausgesprochen. Bekannte Autoren: Lessing (Ringparabel), Kafka, Brecht.",
+    "sample": "Brecht, „Wenn die Haifische Menschen wären“: Herr K. beschreibt, wie Haifische die kleinen Fische erziehen würden, damit sie sich freiwillig fressen lassen.",
+    "worked": "Bildebene: Haifische und Fische. Sachebene: Kritik an Herrschaft, die Menschen durch Erziehung, Religion und Propaganda gefügig macht.",
+    "exercises": [
+     "Bestimme Bild- und Sachebene einer Parabel.",
+     "Vergleiche Parabel und Fabel.",
+     "Formuliere die Lehre einer Parabel.",
+     "Schreibe eine eigene Parabel.",
+     "Diskutiert verschiedene Deutungen einer Parabel."
+    ],
+    "test": [
+     "Was ist die Bildebene?",
+     "Was ist die Sachebene?",
+     "Wird die Lehre in der Parabel genannt?",
+     "Was kritisiert Brecht im Beispiel?",
+     "Nenne einen Autor von Parabeln."
+    ],
+    "steps": [
+     "Fasse die Bildebene zusammen.",
+     "Suche Übertragungssignale (Vergleichspunkte).",
+     "Formuliere die Sachebene.",
+     "Achtung: Oft sind mehrere Deutungen möglich."
+    ],
+    "answers": [
+     "Die konkret erzählte Geschichte.",
+     "Die allgemeine Bedeutung.",
+     "Nein.",
+     "Herrschaft, die Menschen gefügig macht.",
+     "Kafka oder Brecht."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Lessing: Die Ringparabel",
+    "theory": "In Lessings Drama „Nathan der Weise“ (1779) fragt Sultan Saladin den Juden Nathan, welche Religion die wahre sei. Nathan antwortet mit einer Parabel: Ein Vater lässt für seine drei Söhne zwei Kopien seines Wunderrings anfertigen. Der Richter rät, jeder solle die Kraft seines Rings durch gutes Handeln beweisen.",
+    "sample": "Bildebene: drei gleich aussehende Ringe, drei Söhne, ein Richter. Sachebene: Judentum, Christentum, Islam; die Wahrheit zeigt sich nicht im Besitz, sondern in Menschlichkeit und Toleranz.",
+    "worked": "Die Parabel weicht der gefährlichen Frage geschickt aus und vermittelt die Idee der Aufklärung: religiöse Toleranz.",
+    "exercises": [
+     "Fasse die Ringparabel zusammen.",
+     "Ordne Bild- und Sachebene in einer Tabelle zu.",
+     "Erkläre den Rat des Richters.",
+     "Erläutere den Bezug zur Aufklärung.",
+     "Diskutiert die Aktualität der Parabel."
+    ],
+    "test": [
+     "In welchem Drama steht die Ringparabel?",
+     "Welche Frage stellt Saladin?",
+     "Wofür stehen die drei Ringe?",
+     "Was rät der Richter?",
+     "Welche Idee der Aufklärung vermittelt sie?"
+    ],
+    "steps": [
+     "Fasse die Handlung der Parabel zusammen.",
+     "Übertrage jedes Bildelement auf die Sachebene.",
+     "Formuliere die Lehre und ihren Zeitbezug.",
+     "Achtung: Die Situation Nathans (gefährliche Frage) mitbedenken."
+    ],
+    "answers": [
+     "In „Nathan der Weise“.",
+     "Welche Religion die wahre sei.",
+     "Für Judentum, Christentum und Islam.",
+     "Jeder soll seinen Ring durch gutes Handeln beweisen.",
+     "Religiöse Toleranz."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Franz Kafka: „Vor dem Gesetz“",
+    "theory": "In Kafkas Parabel (veröffentlicht 1915) bittet ein Mann vom Lande einen Türhüter um Einlass in das Gesetz. Er wartet sein Leben lang. Kurz vor seinem Tod erfährt er: „Dieser Eingang war nur für dich bestimmt. Ich gehe jetzt und schließe ihn.“",
+    "sample": "Mögliche Deutungen: Der Mann scheitert an seiner eigenen Passivität; oder: Der Einzelne ist Institutionen ohnmächtig ausgeliefert; oder: Der Weg zur Wahrheit ist für jeden individuell.",
+    "worked": "Kafkas Parabeln lassen sich nicht eindeutig auflösen; mehrere Deutungen sind am Text begründbar.",
+    "exercises": [
+     "Fasse die Parabel zusammen.",
+     "Charakterisiere den Mann vom Lande.",
+     "Erkläre die Rolle des Türhüters.",
+     "Stelle drei Deutungen gegenüber.",
+     "Schreibe einen inneren Monolog des Mannes."
+    ],
+    "test": [
+     "Wer will in das Gesetz?",
+     "Wer versperrt den Eingang?",
+     "Was erfährt der Mann am Ende?",
+     "Nenne eine Deutung.",
+     "Warum gilt Kafka als schwer deutbar?"
+    ],
+    "steps": [
+     "Kläre Figuren und Handlung.",
+     "Suche Widersprüche und offene Stellen.",
+     "Formuliere und belege mehrere Deutungen.",
+     "Achtung: Keine Deutung als einzig richtige ausgeben."
+    ],
+    "answers": [
+     "Ein Mann vom Lande.",
+     "Ein Türhüter.",
+     "Der Eingang war nur für ihn bestimmt.",
+     "Er scheitert an seiner Passivität.",
+     "Seine Texte sind vieldeutig."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Expressionismus: Großstadtlyrik",
+    "theory": "Der Expressionismus (etwa 1910–1925) reagierte auf Industrialisierung, Großstadt und Krieg. Typisch sind Reihungsstil (zusammenhanglose Bilder), Weltuntergangsstimmung, grelle Farben und Hässliches. Jakob van Hoddis’ „Weltende“ (1911) gilt als Beginn.",
+    "sample": "„Dem Bürger fliegt vom spitzen Kopf der Hut, / In allen Lüften hallt es wie Geschrei.“ (van Hoddis, „Weltende“)",
+    "worked": "Die Bilder stehen unverbunden nebeneinander (Reihungsstil); der Untergang wird beiläufig, fast grotesk dargestellt.",
+    "exercises": [
+     "Untersuche Merkmale des Expressionismus in einem Gedicht.",
+     "Erkläre den Reihungsstil.",
+     "Vergleiche ein expressionistisches mit einem romantischen Gedicht.",
+     "Recherchiere den historischen Hintergrund.",
+     "Schreibe ein Gedicht im Reihungsstil."
+    ],
+    "test": [
+     "Wann war der Expressionismus?",
+     "Was ist der Reihungsstil?",
+     "Wer schrieb „Weltende“?",
+     "Worauf reagierte der Expressionismus?",
+     "Welche Stimmung ist typisch?"
+    ],
+    "steps": [
+     "Bestimme Thema und Stimmung.",
+     "Untersuche Bilder, Satzbau und Farben.",
+     "Beziehe den historischen Hintergrund ein.",
+     "Achtung: Epochenmerkmale am Text belegen."
+    ],
+    "answers": [
+     "Etwa 1910–1925.",
+     "Unverbundene Aneinanderreihung von Bildern.",
+     "Jakob van Hoddis.",
+     "Großstadt, Industrialisierung, Krieg.",
+     "Weltuntergangsstimmung."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Die Gedichtform Sonett",
+    "theory": "Das Sonett ist eine feste Gedichtform aus 14 Versen: zwei Quartette (je vier Verse) und zwei Terzette (je drei Verse). Häufig stellen die Quartette eine These oder Situation dar, die Terzette eine Antithese oder Folgerung. Im Barock und Expressionismus war es beliebt.",
+    "sample": "Quartette: Beschreibung der glänzenden Großstadt bei Nacht. Terzette: Wendung – das Elend der Menschen hinter den Fassaden.",
+    "worked": "Die Wendung zwischen Quartetten und Terzetten ist typisch für den gedanklichen Aufbau des Sonetts.",
+    "exercises": [
+     "Prüfe ein Gedicht auf die Sonettform.",
+     "Bestimme das Reimschema eines Sonetts.",
+     "Erkläre die Wendung zwischen Quartetten und Terzetten.",
+     "Vergleiche ein Barock- und ein Expressionismus-Sonett.",
+     "Schreibe ein eigenes Sonett."
+    ],
+    "test": [
+     "Wie viele Verse hat ein Sonett?",
+     "Was ist ein Quartett?",
+     "Was ist ein Terzett?",
+     "Wo liegt oft die Wendung?",
+     "In welchen Epochen war das Sonett beliebt?"
+    ],
+    "steps": [
+     "Zähle Verse und Strophen.",
+     "Bestimme Reimschema und Metrum.",
+     "Untersuche die gedankliche Gliederung.",
+     "Achtung: Form und Inhalt immer aufeinander beziehen."
+    ],
+    "answers": [
+     "14.",
+     "Eine Strophe mit vier Versen.",
+     "Eine Strophe mit drei Versen.",
+     "Zwischen Quartetten und Terzetten.",
+     "Im Barock und Expressionismus."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Friedrich Schiller: „Wilhelm Tell“",
+    "theory": "Schillers Schauspiel (1804) spielt in der Schweiz unter habsburgischer Herrschaft. Der Landvogt Gessler unterdrückt die Bevölkerung; Tell verweigert den Gruß vor dem Hut auf der Stange und muss einen Apfel vom Kopf seines Sohnes schießen. Später tötet er Gessler; die Eidgenossen befreien sich.",
+    "sample": "Rütli-Schwur: Vertreter dreier Kantone verbünden sich gegen die Fremdherrschaft. Tell handelt dagegen allein.",
+    "worked": "Zwei Handlungsstränge: der gemeinsame Aufstand und Tells persönlicher Weg – sie laufen am Ende zusammen.",
+    "exercises": [
+     "Fasse die Handlung zusammen.",
+     "Erkläre die Apfelschuss-Szene.",
+     "Vergleiche Tell und die Rütli-Verschworenen.",
+     "Erörtere: Ist Tells Tat gerechtfertigt?",
+     "Untersuche Tells Monolog vor dem Mord."
+    ],
+    "test": [
+     "Wann erschien „Wilhelm Tell“?",
+     "Wer ist Gessler?",
+     "Was muss Tell schießen?",
+     "Was ist der Rütli-Schwur?",
+     "Welche zwei Handlungsstränge gibt es?"
+    ],
+    "steps": [
+     "Kläre Figuren und historischen Hintergrund.",
+     "Untersuche die Handlungsstränge.",
+     "Diskutiere die moralischen Fragen.",
+     "Achtung: Schiller verarbeitet eine Sage, kein historisches Protokoll."
+    ],
+    "answers": [
+     "1804.",
+     "Der habsburgische Landvogt.",
+     "Einen Apfel vom Kopf seines Sohnes.",
+     "Das Bündnis der Kantone gegen die Fremdherrschaft.",
+     "Der gemeinsame Aufstand und Tells Weg."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "Figurenkonstellation und Konflikt im Drama",
+    "theory": "Im Drama zeigen sich Konflikte in den Beziehungen der Figuren: Protagonist und Antagonist, Verbündete, Vermittler. Eine Figurenkonstellation stellt diese Beziehungen grafisch dar. Monologe offenbaren innere Konflikte, Dialoge äußere.",
+    "sample": "Konstellation in „Wilhelm Tell“: Tell (Protagonist) ↔ Gessler (Antagonist); Stauffacher, Fürst, Melchthal (Verschworene); Attinghausen (alter Adeliger, für die Freiheit) ↔ Rudenz (zunächst auf Habsburgs Seite).",
+    "worked": "Die Konstellation macht Lager und Wandel sichtbar: Rudenz wechselt am Ende zu den Eidgenossen.",
+    "exercises": [
+     "Erstelle eine Figurenkonstellation zu einem Drama.",
+     "Unterscheide inneren und äußeren Konflikt.",
+     "Untersuche einen Monolog.",
+     "Stelle eine Figur im Wandel dar.",
+     "Baut Standbilder zu Schlüsselszenen."
+    ],
+    "test": [
+     "Was ist ein Antagonist?",
+     "Was zeigt eine Figurenkonstellation?",
+     "Was offenbart ein Monolog?",
+     "Welche Figur wechselt die Seite?",
+     "Wer ist Tells Gegenspieler?"
+    ],
+    "steps": [
+     "Sammle alle Figuren und ihre Beziehungen.",
+     "Ordne sie Lagern zu.",
+     "Markiere Konflikte und Veränderungen.",
+     "Achtung: Beziehungen können sich im Verlauf ändern."
+    ],
+    "answers": [
+     "Der Gegenspieler des Protagonisten.",
+     "Die Beziehungen der Figuren.",
+     "Innere Konflikte.",
+     "Rudenz.",
+     "Gessler."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Nominalstil und Verbalstil",
+    "theory": "Im Nominalstil werden viele Nomen (oft auf -ung, -heit, -keit) verwendet: Nach Beendigung der Durchführung erfolgt die Auswertung. Im Verbalstil stehen Verben im Mittelpunkt: Wenn wir den Versuch durchgeführt haben, werten wir ihn aus. Verbalstil ist lebendiger, Nominalstil knapper und typisch für Fach- und Amtssprache.",
+    "sample": "Nominal: Die Schließung der Bibliothek erfolgt wegen Renovierung. Verbal: Die Bibliothek wird geschlossen, weil sie renoviert wird.",
+    "worked": "Der Verbalstil ist verständlicher; der Nominalstil wirkt amtlich und kompakt.",
+    "exercises": [
+     "Wandle drei Sätze in den Verbalstil um.",
+     "Wandle drei Sätze in den Nominalstil um.",
+     "Finde Nominalstil in einem Amtstext.",
+     "Bewerte, wann welcher Stil passt.",
+     "Überarbeite einen schwerfälligen Text."
+    ],
+    "test": [
+     "Was ist Nominalstil?",
+     "Welche Endungen sind typisch?",
+     "Wo kommt Nominalstil häufig vor?",
+     "Was ist der Vorteil des Verbalstils?",
+     "Forme verbal um: Nach dem Essen …"
+    ],
+    "steps": [
+     "Suche Nomen auf -ung, -heit, -keit.",
+     "Wandle sie in Verben um und bilde Nebensätze.",
+     "Prüfe die Verständlichkeit.",
+     "Achtung: Nicht jeder Nominalstil ist schlecht – Fachtexte brauchen ihn."
+    ],
+    "answers": [
+     "Ein Stil mit vielen Nomen statt Verben.",
+     "-ung, -heit, -keit.",
+     "In Fach- und Amtssprache.",
+     "Er ist lebendiger und verständlicher.",
+     "Nachdem wir gegessen haben …"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Ein Protokoll schreiben",
+    "theory": "Ein Ergebnisprotokoll hält nur die Ergebnisse fest; ein Verlaufsprotokoll gibt den Ablauf einer Sitzung wieder. Kopf: Anlass, Datum, Zeit, Ort, Anwesende, Protokollant, Tagesordnung. Sprache: sachlich, Präsens, Aussagen in indirekter Rede.",
+    "sample": "TOP 2: Klassenfahrt. Frau Lenz berichtet, die Jugendherberge in Bonn sei verfügbar. Die Klasse beschließt mit 22 zu 4 Stimmen, nach Bonn zu fahren.",
+    "worked": "Indirekte Rede (sei verfügbar), Präsens, Beschluss mit Abstimmungsergebnis – typisch für ein Protokoll.",
+    "exercises": [
+     "Schreibe ein Ergebnisprotokoll einer Klassenratssitzung.",
+     "Erstelle einen Protokollkopf.",
+     "Forme Aussagen in indirekte Rede um.",
+     "Vergleiche Ergebnis- und Verlaufsprotokoll.",
+     "Schreibe ein Stundenprotokoll."
+    ],
+    "test": [
+     "Was hält ein Ergebnisprotokoll fest?",
+     "Was gehört in den Protokollkopf?",
+     "In welcher Zeitform schreibt man?",
+     "Wie gibt man Aussagen wieder?",
+     "Wohin fährt die Klasse?"
+    ],
+    "steps": [
+     "Notiere während der Sitzung Stichwörter.",
+     "Ordne nach Tagesordnungspunkten.",
+     "Formuliere sachlich, im Präsens und in indirekter Rede.",
+     "Achtung: Keine eigenen Kommentare ins Protokoll schreiben."
+    ],
+    "answers": [
+     "Nur die Ergebnisse.",
+     "Anlass, Datum, Zeit, Ort, Anwesende, Protokollant, Tagesordnung.",
+     "Im Präsens.",
+     "In indirekter Rede.",
+     "Nach Bonn."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Sprache und Manipulation",
+    "theory": "Sprache kann beeinflussen: Euphemismen beschönigen (Kollateralschaden statt getötete Zivilisten), Dysphemismen werten ab, Schlagwörter vereinfachen, Framing rahmt Themen (Steuerlast vs. Steuerbeitrag). Kritisches Lesen deckt solche Strategien auf.",
+    "sample": "Schlagzeile A: „Flüchtlingswelle überrollt Grenzstadt“. Schlagzeile B: „Grenzstadt nimmt 300 Geflüchtete auf“.",
+    "worked": "A nutzt eine Naturkatastrophen-Metapher (Welle, überrollen) und erzeugt Bedrohung; B informiert neutral über dieselbe Tatsache.",
+    "exercises": [
+     "Finde Euphemismen in Nachrichten.",
+     "Formuliere eine Schlagzeile neutral um.",
+     "Erkläre Framing an einem Beispiel.",
+     "Sammle Schlagwörter aus Wahlplakaten.",
+     "Diskutiert über Verantwortung von Medien."
+    ],
+    "test": [
+     "Was ist ein Euphemismus?",
+     "Was ist Framing?",
+     "Welches Bild nutzt Schlagzeile A?",
+     "Wie wirkt Schlagzeile B?",
+     "Was ist ein Schlagwort?"
+    ],
+    "steps": [
+     "Suche wertende Wörter und Bilder.",
+     "Prüfe, welche Gefühle sie auslösen.",
+     "Formuliere neutral und vergleiche.",
+     "Achtung: Auch scheinbar neutrale Wörter können werten."
+    ],
+    "answers": [
+     "Ein beschönigender Ausdruck.",
+     "Die Einbettung eines Themas in einen deutenden Rahmen.",
+     "Eine Naturkatastrophe (Welle).",
+     "Neutral und sachlich.",
+     "Ein vereinfachendes, emotional aufgeladenes Wort."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Rechtschreibung: das eigene Fehlerprofil",
+    "theory": "Wer seine typischen Fehler kennt, kann gezielt üben. Ein Fehlerprofil ordnet Fehler nach Bereichen: Groß- und Kleinschreibung, Dehnung und Schärfung, s-Laute, das/dass, Getrennt- und Zusammenschreibung, Zeichensetzung. Zu jedem Bereich gehören eine Regel und eine Prüfstrategie.",
+    "sample": "Fehlerauswertung: 6 Fehler bei Nominalisierungen, 4 bei Kommas vor Infinitivgruppen, 1 bei ss/ß. Schwerpunkt: Nominalisierungen – Strategie: nach Begleitern suchen.",
+    "worked": "Die Auswertung zeigt den Schwerpunkt; die passende Strategie wird gezielt trainiert.",
+    "exercises": [
+     "Werte deine letzte Arbeit nach Fehlerbereichen aus.",
+     "Erstelle eine Fehlertabelle.",
+     "Ordne jedem Bereich eine Prüfstrategie zu.",
+     "Übe deinen Schwerpunkt mit zehn Sätzen.",
+     "Korrigiere einen fremden Text mit deinem Profil."
+    ],
+    "test": [
+     "Was ist ein Fehlerprofil?",
+     "Nenne vier Fehlerbereiche.",
+     "Welcher Schwerpunkt zeigt sich im Beispiel?",
+     "Welche Strategie hilft bei Nominalisierungen?",
+     "Warum ist gezieltes Üben sinnvoll?"
+    ],
+    "steps": [
+     "Sammle alle Fehler einer Arbeit.",
+     "Ordne sie den Bereichen zu und zähle.",
+     "Übe gezielt mit Regel und Strategie.",
+     "Achtung: Rechtschreibprüfung am Computer findet nicht alle Fehler (z. B. das/dass)."
+    ],
+    "answers": [
+     "Eine Übersicht über die eigenen typischen Fehler.",
+     "Großschreibung, s-Laute, das/dass, Kommas.",
+     "Die Nominalisierungen.",
+     "Nach Begleitern suchen.",
+     "Man übt, was man wirklich braucht."
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Zitieren und Paraphrasieren",
+    "theory": "In Analysen und Facharbeiten werden fremde Gedanken gekennzeichnet. Direktes Zitat: wörtlich in Anführungszeichen mit Beleg (Z. 4 oder S. 12). Auslassungen werden mit […] markiert. Paraphrase: sinngemäße Wiedergabe in eigenen Worten, oft im Konjunktiv I, ebenfalls mit Beleg (vgl. Z. 4).",
+    "sample": "Direkt: Der Erzähler beschreibt die Stadt als „grau […] und laut“ (Z. 7). Paraphrase: Der Erzähler betont, die Stadt sei trist und lärmend (vgl. Z. 7).",
+    "worked": "Das direkte Zitat ist wörtlich mit Auslassungszeichen; die Paraphrase gibt den Sinn wieder und wird mit „vgl.“ belegt.",
+    "exercises": [
+     "Baue drei Zitate grammatisch korrekt in Sätze ein.",
+     "Kürze ein Zitat mit […].",
+     "Paraphrasiere einen Textabschnitt.",
+     "Belege eine Paraphrase mit „vgl.“.",
+     "Korrigiere fehlerhafte Zitate."
+    ],
+    "test": [
+     "Wie kennzeichnet man eine Auslassung?",
+     "Was ist eine Paraphrase?",
+     "Wie belegt man eine Paraphrase?",
+     "Wo stehen Anführungszeichen beim direkten Zitat?",
+     "Welcher Modus wird beim Paraphrasieren oft verwendet?"
+    ],
+    "steps": [
+     "Wähle eine aussagekräftige Stelle.",
+     "Zitiere wörtlich oder gib den Sinn wieder.",
+     "Belege mit Zeile oder Seite.",
+     "Achtung: Ein Zitat darf durch Kürzen nicht den Sinn verändern."
+    ],
+    "answers": [
+     "Mit […].",
+     "Eine sinngemäße Wiedergabe in eigenen Worten.",
+     "Mit vgl. und Zeilenangabe.",
+     "Am Anfang und Ende des wörtlichen Textes.",
+     "Konjunktiv I."
+    ]
+   }
+  }
+ }
+}

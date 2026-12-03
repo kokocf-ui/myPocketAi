@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "medium",
+ "grade": "10",
+ "version": "213c428102b135ddbdf8eaea7ffe4fd9eb7148d531358a0402b0796c71ea91ee",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Informatică",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Informatică · clasa X (liceu)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Arhitectura și sisteme",
+   "keys": [
+    "eu-year-md-medium-10-l01",
+    "eu-year-md-medium-10-l02",
+    "eu-year-md-medium-10-l03",
+    "eu-year-md-medium-10-l04",
+    "eu-year-md-medium-10-l05",
+    "eu-year-md-medium-10-l06",
+    "eu-year-md-medium-10-l07",
+    "eu-year-md-medium-10-l08"
+   ]
+  },
+  {
+   "title": "Algoritmi și programare",
+   "keys": [
+    "eu-year-md-medium-10-l09",
+    "eu-year-md-medium-10-l10",
+    "eu-year-md-medium-10-l11",
+    "eu-year-md-medium-10-l12",
+    "eu-year-md-medium-10-l13",
+    "eu-year-md-medium-10-l14",
+    "eu-year-md-medium-10-l15",
+    "eu-year-md-medium-10-l16"
+   ]
+  },
+  {
+   "title": "Date, rețele și securitate",
+   "keys": [
+    "eu-year-md-medium-10-l17",
+    "eu-year-md-medium-10-l18",
+    "eu-year-md-medium-10-l19",
+    "eu-year-md-medium-10-l20",
+    "eu-year-md-medium-10-l21",
+    "eu-year-md-medium-10-l22",
+    "eu-year-md-medium-10-l23",
+    "eu-year-md-medium-10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-medium-10-l01": {
+   "ro": {
+    "title": "Arhitectura calculatorului",
+    "theory": "Disciplina Informatică studiază arhitectura calculatorului cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de arhitectura calculatorului, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de arhitectura calculatorului în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de arhitectura calculatorului în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Arhitectura calculatorului și rolul său în disciplina. (Arhitectura calculatorului)",
+     "Ce sunt proprietățile principale ale Arhitectura calculatorului care trebuie reținute? (Arhitectura calculatorului)",
+     "Citește un exemplu concret de Arhitectura calculatorului în studiul disciplinei. (Arhitectura calculatorului)",
+     "De ce Arhitectura calculatorului este important? Răspunde într-o frază clară. (Arhitectura calculatorului)",
+     "Indică cu termenii cheie cu care se poate descrie Arhitectura calculatorului și noțiunea sa. (Arhitectura calculatorului)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Arhitectura calculatorului în limba disciplinei? (Arhitectura calculatorului)",
+     "Care dintre frazele date definiește corect Arhitectura calculatorului? (Arhitectura calculatorului)",
+     "Cum se aplică Arhitectura calculatorului într-un exemplu concret de studiu? (Arhitectura calculatorului)",
+     "Care este pasul esențial lucrând cu Arhitectura calculatorului? (Arhitectura calculatorului)",
+     "Povestește în două fraze motivele pentru care Arhitectura calculatorului are un rol central. (Arhitectura calculatorului)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Arhitectura calculatorului și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Arhitectura calculatorului la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Arhitectura calculatorului.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Arhitectura calculatorului și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Arhitectura calculatorului",
+     "proprietatea Arhitectura calculatorului",
+     "exemplu Arhitectura calculatorului",
+     "importanța Arhitectura calculatorului",
+     "verificarea Arhitectura calculatorului"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l02": {
+   "ro": {
+    "title": "Procesor și memorie",
+    "theory": "Disciplina Informatică studiază procesor și memorie cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de procesor și memorie, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de procesor și memorie în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de procesor și memorie în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Procesor și memorie și rolul său în disciplina. (Procesor și memorie)",
+     "Ce sunt proprietățile principale ale Procesor și memorie care trebuie reținute? (Procesor și memorie)",
+     "Citește un exemplu concret de Procesor și memorie în studiul disciplinei. (Procesor și memorie)",
+     "De ce Procesor și memorie este important? Răspunde într-o frază clară. (Procesor și memorie)",
+     "Indică cu termenii cheie cu care se poate descrie Procesor și memorie și noțiunea sa. (Procesor și memorie)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Procesor și memorie în limba disciplinei? (Procesor și memorie)",
+     "Care dintre frazele date definiește corect Procesor și memorie? (Procesor și memorie)",
+     "Cum se aplică Procesor și memorie într-un exemplu concret de studiu? (Procesor și memorie)",
+     "Care este pasul esențial lucrând cu Procesor și memorie? (Procesor și memorie)",
+     "Povestește în două fraze motivele pentru care Procesor și memorie are un rol central. (Procesor și memorie)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Procesor și memorie și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Procesor și memorie la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Procesor și memorie.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Procesor și memorie și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Procesor și memorie",
+     "proprietatea Procesor și memorie",
+     "exemplu Procesor și memorie",
+     "importanța Procesor și memorie",
+     "verificarea Procesor și memorie"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l03": {
+   "ro": {
+    "title": "Sistemul de operare",
+    "theory": "Disciplina Informatică studiază sistemul de operare cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sistemul de operare, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sistemul de operare în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sistemul de operare în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sistemul de operare și rolul său în disciplina. (Sistemul de operare)",
+     "Ce sunt proprietățile principale ale Sistemul de operare care trebuie reținute? (Sistemul de operare)",
+     "Citește un exemplu concret de Sistemul de operare în studiul disciplinei. (Sistemul de operare)",
+     "De ce Sistemul de operare este important? Răspunde într-o frază clară. (Sistemul de operare)",
+     "Indică cu termenii cheie cu care se poate descrie Sistemul de operare și noțiunea sa. (Sistemul de operare)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sistemul de operare în limba disciplinei? (Sistemul de operare)",
+     "Care dintre frazele date definiește corect Sistemul de operare? (Sistemul de operare)",
+     "Cum se aplică Sistemul de operare într-un exemplu concret de studiu? (Sistemul de operare)",
+     "Care este pasul esențial lucrând cu Sistemul de operare? (Sistemul de operare)",
+     "Povestește în două fraze motivele pentru care Sistemul de operare are un rol central. (Sistemul de operare)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sistemul de operare și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sistemul de operare la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sistemul de operare.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sistemul de operare și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sistemul de operare",
+     "proprietatea Sistemul de operare",
+     "exemplu Sistemul de operare",
+     "importanța Sistemul de operare",
+     "verificarea Sistemul de operare"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l04": {
+   "ro": {
+    "title": "Procese și fire",
+    "theory": "Disciplina Informatică studiază procese și fire cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de procese și fire, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de procese și fire în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de procese și fire în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Procese și fire și rolul său în disciplina. (Procese și fire)",
+     "Ce sunt proprietățile principale ale Procese și fire care trebuie reținute? (Procese și fire)",
+     "Citește un exemplu concret de Procese și fire în studiul disciplinei. (Procese și fire)",
+     "De ce Procese și fire este important? Răspunde într-o frază clară. (Procese și fire)",
+     "Indică cu termenii cheie cu care se poate descrie Procese și fire și noțiunea sa. (Procese și fire)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Procese și fire în limba disciplinei? (Procese și fire)",
+     "Care dintre frazele date definiește corect Procese și fire? (Procese și fire)",
+     "Cum se aplică Procese și fire într-un exemplu concret de studiu? (Procese și fire)",
+     "Care este pasul esențial lucrând cu Procese și fire? (Procese și fire)",
+     "Povestește în două fraze motivele pentru care Procese și fire are un rol central. (Procese și fire)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Procese și fire și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Procese și fire la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Procese și fire.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Procese și fire și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Procese și fire",
+     "proprietatea Procese și fire",
+     "exemplu Procese și fire",
+     "importanța Procese și fire",
+     "verificarea Procese și fire"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l05": {
+   "ro": {
+    "title": "Peripherice",
+    "theory": "Disciplina Informatică studiază peripherice cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de peripherice, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de peripherice în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de peripherice în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Peripherice și rolul său în disciplina. (Peripherice)",
+     "Ce sunt proprietățile principale ale Peripherice care trebuie reținute? (Peripherice)",
+     "Citește un exemplu concret de Peripherice în studiul disciplinei. (Peripherice)",
+     "De ce Peripherice este important? Răspunde într-o frază clară. (Peripherice)",
+     "Indică cu termenii cheie cu care se poate descrie Peripherice și noțiunea sa. (Peripherice)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Peripherice în limba disciplinei? (Peripherice)",
+     "Care dintre frazele date definiește corect Peripherice? (Peripherice)",
+     "Cum se aplică Peripherice într-un exemplu concret de studiu? (Peripherice)",
+     "Care este pasul esențial lucrând cu Peripherice? (Peripherice)",
+     "Povestește în două fraze motivele pentru care Peripherice are un rol central. (Peripherice)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Peripherice și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Peripherice la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Peripherice.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Peripherice și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Peripherice",
+     "proprietatea Peripherice",
+     "exemplu Peripherice",
+     "importanța Peripherice",
+     "verificarea Peripherice"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l06": {
+   "ro": {
+    "title": "Software și aplicații",
+    "theory": "Disciplina Informatică studiază software și aplicații cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de software și aplicații, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de software și aplicații în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de software și aplicații în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Software și aplicații și rolul său în disciplina. (Software și aplicații)",
+     "Ce sunt proprietățile principale ale Software și aplicații care trebuie reținute? (Software și aplicații)",
+     "Citește un exemplu concret de Software și aplicații în studiul disciplinei. (Software și aplicații)",
+     "De ce Software și aplicații este important? Răspunde într-o frază clară. (Software și aplicații)",
+     "Indică cu termenii cheie cu care se poate descrie Software și aplicații și noțiunea sa. (Software și aplicații)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Software și aplicații în limba disciplinei? (Software și aplicații)",
+     "Care dintre frazele date definiește corect Software și aplicații? (Software și aplicații)",
+     "Cum se aplică Software și aplicații într-un exemplu concret de studiu? (Software și aplicații)",
+     "Care este pasul esențial lucrând cu Software și aplicații? (Software și aplicații)",
+     "Povestește în două fraze motivele pentru care Software și aplicații are un rol central. (Software și aplicații)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Software și aplicații și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Software și aplicații la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Software și aplicații.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Software și aplicații și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Software și aplicații",
+     "proprietatea Software și aplicații",
+     "exemplu Software și aplicații",
+     "importanța Software și aplicații",
+     "verificarea Software și aplicații"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l07": {
+   "ro": {
+    "title": "Limbij de programare",
+    "theory": "Disciplina Informatică studiază limbij de programare cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de limbij de programare, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de limbij de programare în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de limbij de programare în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Limbij de programare și rolul său în disciplina. (Limbij de programare)",
+     "Ce sunt proprietățile principale ale Limbij de programare care trebuie reținute? (Limbij de programare)",
+     "Citește un exemplu concret de Limbij de programare în studiul disciplinei. (Limbij de programare)",
+     "De ce Limbij de programare este important? Răspunde într-o frază clară. (Limbij de programare)",
+     "Indică cu termenii cheie cu care se poate descrie Limbij de programare și noțiunea sa. (Limbij de programare)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Limbij de programare în limba disciplinei? (Limbij de programare)",
+     "Care dintre frazele date definiește corect Limbij de programare? (Limbij de programare)",
+     "Cum se aplică Limbij de programare într-un exemplu concret de studiu? (Limbij de programare)",
+     "Care este pasul esențial lucrând cu Limbij de programare? (Limbij de programare)",
+     "Povestește în două fraze motivele pentru care Limbij de programare are un rol central. (Limbij de programare)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Limbij de programare și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Limbij de programare la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Limbij de programare.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Limbij de programare și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Limbij de programare",
+     "proprietatea Limbij de programare",
+     "exemplu Limbij de programare",
+     "importanța Limbij de programare",
+     "verificarea Limbij de programare"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l08": {
+   "ro": {
+    "title": "Compilarea și interpretarea",
+    "theory": "Disciplina Informatică studiază compilarea și interpretarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de compilarea și interpretarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de compilarea și interpretarea în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de compilarea și interpretarea în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Compilarea și interpretarea și rolul său în disciplina. (Compilarea și interpretarea)",
+     "Ce sunt proprietățile principale ale Compilarea și interpretarea care trebuie reținute? (Compilarea și interpretarea)",
+     "Citește un exemplu concret de Compilarea și interpretarea în studiul disciplinei. (Compilarea și interpretarea)",
+     "De ce Compilarea și interpretarea este important? Răspunde într-o frază clară. (Compilarea și interpretarea)",
+     "Indică cu termenii cheie cu care se poate descrie Compilarea și interpretarea și noțiunea sa. (Compilarea și interpretarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Compilarea și interpretarea în limba disciplinei? (Compilarea și interpretarea)",
+     "Care dintre frazele date definiește corect Compilarea și interpretarea? (Compilarea și interpretarea)",
+     "Cum se aplică Compilarea și interpretarea într-un exemplu concret de studiu? (Compilarea și interpretarea)",
+     "Care este pasul esențial lucrând cu Compilarea și interpretarea? (Compilarea și interpretarea)",
+     "Povestește în două fraze motivele pentru care Compilarea și interpretarea are un rol central. (Compilarea și interpretarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Compilarea și interpretarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Compilarea și interpretarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Compilarea și interpretarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Compilarea și interpretarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Compilarea și interpretarea",
+     "proprietatea Compilarea și interpretarea",
+     "exemplu Compilarea și interpretarea",
+     "importanța Compilarea și interpretarea",
+     "verificarea Compilarea și interpretarea"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l09": {
+   "ro": {
+    "title": "Complectatea algoritmilor",
+    "theory": "Disciplina Informatică studiază complectatea algoritmilor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de complectatea algoritmilor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de complectatea algoritmilor în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de complectatea algoritmilor în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Complectatea algoritmilor și rolul său în disciplina. (Complectatea algoritmilor)",
+     "Ce sunt proprietățile principale ale Complectatea algoritmilor care trebuie reținute? (Complectatea algoritmilor)",
+     "Citește un exemplu concret de Complectatea algoritmilor în studiul disciplinei. (Complectatea algoritmilor)",
+     "De ce Complectatea algoritmilor este important? Răspunde într-o frază clară. (Complectatea algoritmilor)",
+     "Indică cu termenii cheie cu care se poate descrie Complectatea algoritmilor și noțiunea sa. (Complectatea algoritmilor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Complectatea algoritmilor în limba disciplinei? (Complectatea algoritmilor)",
+     "Care dintre frazele date definiește corect Complectatea algoritmilor? (Complectatea algoritmilor)",
+     "Cum se aplică Complectatea algoritmilor într-un exemplu concret de studiu? (Complectatea algoritmilor)",
+     "Care este pasul esențial lucrând cu Complectatea algoritmilor? (Complectatea algoritmilor)",
+     "Povestește în două fraze motivele pentru care Complectatea algoritmilor are un rol central. (Complectatea algoritmilor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Complectatea algoritmilor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Complectatea algoritmilor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Complectatea algoritmilor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Complectatea algoritmilor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Complectatea algoritmilor",
+     "proprietatea Complectatea algoritmilor",
+     "exemplu Complectatea algoritmilor",
+     "importanța Complectatea algoritmilor",
+     "verificarea Complectatea algoritmilor"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l10": {
+   "ro": {
+    "title": "Variabile și tipuri",
+    "theory": "Disciplina Informatică studiază variabile și tipuri cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de variabile și tipuri, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de variabile și tipuri în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de variabile și tipuri în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Variabile și tipuri și rolul său în disciplina. (Variabile și tipuri)",
+     "Ce sunt proprietățile principale ale Variabile și tipuri care trebuie reținute? (Variabile și tipuri)",
+     "Citește un exemplu concret de Variabile și tipuri în studiul disciplinei. (Variabile și tipuri)",
+     "De ce Variabile și tipuri este important? Răspunde într-o frază clară. (Variabile și tipuri)",
+     "Indică cu termenii cheie cu care se poate descrie Variabile și tipuri și noțiunea sa. (Variabile și tipuri)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Variabile și tipuri în limba disciplinei? (Variabile și tipuri)",
+     "Care dintre frazele date definiește corect Variabile și tipuri? (Variabile și tipuri)",
+     "Cum se aplică Variabile și tipuri într-un exemplu concret de studiu? (Variabile și tipuri)",
+     "Care este pasul esențial lucrând cu Variabile și tipuri? (Variabile și tipuri)",
+     "Povestește în două fraze motivele pentru care Variabile și tipuri are un rol central. (Variabile și tipuri)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Variabile și tipuri și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Variabile și tipuri la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Variabile și tipuri.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Variabile și tipuri și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Variabile și tipuri",
+     "proprietatea Variabile și tipuri",
+     "exemplu Variabile și tipuri",
+     "importanța Variabile și tipuri",
+     "verificarea Variabile și tipuri"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l11": {
+   "ro": {
+    "title": "Condiții",
+    "theory": "Disciplina Informatică studiază condiții cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de condiții, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de condiții în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de condiții în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Condiții și rolul său în disciplina. (Condiții)",
+     "Ce sunt proprietățile principale ale Condiții care trebuie reținute? (Condiții)",
+     "Citește un exemplu concret de Condiții în studiul disciplinei. (Condiții)",
+     "De ce Condiții este important? Răspunde într-o frază clară. (Condiții)",
+     "Indică cu termenii cheie cu care se poate descrie Condiții și noțiunea sa. (Condiții)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Condiții în limba disciplinei? (Condiții)",
+     "Care dintre frazele date definiește corect Condiții? (Condiții)",
+     "Cum se aplică Condiții într-un exemplu concret de studiu? (Condiții)",
+     "Care este pasul esențial lucrând cu Condiții? (Condiții)",
+     "Povestește în două fraze motivele pentru care Condiții are un rol central. (Condiții)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Condiții și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Condiții la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Condiții.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Condiții și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Condiții",
+     "proprietatea Condiții",
+     "exemplu Condiții",
+     "importanța Condiții",
+     "verificarea Condiții"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l12": {
+   "ro": {
+    "title": "Cicluri",
+    "theory": "Disciplina Informatică studiază cicluri cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de cicluri, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de cicluri în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de cicluri în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Cicluri și rolul său în disciplina. (Cicluri)",
+     "Ce sunt proprietățile principale ale Cicluri care trebuie reținute? (Cicluri)",
+     "Citește un exemplu concret de Cicluri în studiul disciplinei. (Cicluri)",
+     "De ce Cicluri este important? Răspunde într-o frază clară. (Cicluri)",
+     "Indică cu termenii cheie cu care se poate descrie Cicluri și noțiunea sa. (Cicluri)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Cicluri în limba disciplinei? (Cicluri)",
+     "Care dintre frazele date definiește corect Cicluri? (Cicluri)",
+     "Cum se aplică Cicluri într-un exemplu concret de studiu? (Cicluri)",
+     "Care este pasul esențial lucrând cu Cicluri? (Cicluri)",
+     "Povestește în două fraze motivele pentru care Cicluri are un rol central. (Cicluri)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Cicluri și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Cicluri la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Cicluri.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Cicluri și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Cicluri",
+     "proprietatea Cicluri",
+     "exemplu Cicluri",
+     "importanța Cicluri",
+     "verificarea Cicluri"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l13": {
+   "ro": {
+    "title": "Funcții și modularitate",
+    "theory": "Disciplina Informatică studiază funcții și modularitate cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de funcții și modularitate, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de funcții și modularitate în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de funcții și modularitate în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Funcții și modularitate și rolul său în disciplina. (Funcții și modularitate)",
+     "Ce sunt proprietățile principale ale Funcții și modularitate care trebuie reținute? (Funcții și modularitate)",
+     "Citește un exemplu concret de Funcții și modularitate în studiul disciplinei. (Funcții și modularitate)",
+     "De ce Funcții și modularitate este important? Răspunde într-o frază clară. (Funcții și modularitate)",
+     "Indică cu termenii cheie cu care se poate descrie Funcții și modularitate și noțiunea sa. (Funcții și modularitate)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Funcții și modularitate în limba disciplinei? (Funcții și modularitate)",
+     "Care dintre frazele date definiește corect Funcții și modularitate? (Funcții și modularitate)",
+     "Cum se aplică Funcții și modularitate într-un exemplu concret de studiu? (Funcții și modularitate)",
+     "Care este pasul esențial lucrând cu Funcții și modularitate? (Funcții și modularitate)",
+     "Povestește în două fraze motivele pentru care Funcții și modularitate are un rol central. (Funcții și modularitate)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Funcții și modularitate și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Funcții și modularitate la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Funcții și modularitate.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Funcții și modularitate și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Funcții și modularitate",
+     "proprietatea Funcții și modularitate",
+     "exemplu Funcții și modularitate",
+     "importanța Funcții și modularitate",
+     "verificarea Funcții și modularitate"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l14": {
+   "ro": {
+    "title": "Structuri de date",
+    "theory": "Disciplina Informatică studiază structuri de date cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de structuri de date, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de structuri de date în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de structuri de date în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Structuri de date și rolul său în disciplina. (Structuri de date)",
+     "Ce sunt proprietățile principale ale Structuri de date care trebuie reținute? (Structuri de date)",
+     "Citește un exemplu concret de Structuri de date în studiul disciplinei. (Structuri de date)",
+     "De ce Structuri de date este important? Răspunde într-o frază clară. (Structuri de date)",
+     "Indică cu termenii cheie cu care se poate descrie Structuri de date și noțiunea sa. (Structuri de date)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Structuri de date în limba disciplinei? (Structuri de date)",
+     "Care dintre frazele date definiește corect Structuri de date? (Structuri de date)",
+     "Cum se aplică Structuri de date într-un exemplu concret de studiu? (Structuri de date)",
+     "Care este pasul esențial lucrând cu Structuri de date? (Structuri de date)",
+     "Povestește în două fraze motivele pentru care Structuri de date are un rol central. (Structuri de date)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Structuri de date și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Structuri de date la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Structuri de date.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Structuri de date și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Structuri de date",
+     "proprietatea Structuri de date",
+     "exemplu Structuri de date",
+     "importanța Structuri de date",
+     "verificarea Structuri de date"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l15": {
+   "ro": {
+    "title": "Scrierea și testarea",
+    "theory": "Disciplina Informatică studiază scrierea și testarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de scrierea și testarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de scrierea și testarea în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de scrierea și testarea în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Scrierea și testarea și rolul său în disciplina. (Scrierea și testarea)",
+     "Ce sunt proprietățile principale ale Scrierea și testarea care trebuie reținute? (Scrierea și testarea)",
+     "Citește un exemplu concret de Scrierea și testarea în studiul disciplinei. (Scrierea și testarea)",
+     "De ce Scrierea și testarea este important? Răspunde într-o frază clară. (Scrierea și testarea)",
+     "Indică cu termenii cheie cu care se poate descrie Scrierea și testarea și noțiunea sa. (Scrierea și testarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Scrierea și testarea în limba disciplinei? (Scrierea și testarea)",
+     "Care dintre frazele date definiește corect Scrierea și testarea? (Scrierea și testarea)",
+     "Cum se aplică Scrierea și testarea într-un exemplu concret de studiu? (Scrierea și testarea)",
+     "Care este pasul esențial lucrând cu Scrierea și testarea? (Scrierea și testarea)",
+     "Povestește în două fraze motivele pentru care Scrierea și testarea are un rol central. (Scrierea și testarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Scrierea și testarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Scrierea și testarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Scrierea și testarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Scrierea și testarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Scrierea și testarea",
+     "proprietatea Scrierea și testarea",
+     "exemplu Scrierea și testarea",
+     "importanța Scrierea și testarea",
+     "verificarea Scrierea și testarea"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l16": {
+   "ro": {
+    "title": "Debugarea",
+    "theory": "Disciplina Informatică studiază debugarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de debugarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de debugarea în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de debugarea în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Debugarea și rolul său în disciplina. (Debugarea)",
+     "Ce sunt proprietățile principale ale Debugarea care trebuie reținute? (Debugarea)",
+     "Citește un exemplu concret de Debugarea în studiul disciplinei. (Debugarea)",
+     "De ce Debugarea este important? Răspunde într-o frază clară. (Debugarea)",
+     "Indică cu termenii cheie cu care se poate descrie Debugarea și noțiunea sa. (Debugarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Debugarea în limba disciplinei? (Debugarea)",
+     "Care dintre frazele date definiește corect Debugarea? (Debugarea)",
+     "Cum se aplică Debugarea într-un exemplu concret de studiu? (Debugarea)",
+     "Care este pasul esențial lucrând cu Debugarea? (Debugarea)",
+     "Povestește în două fraze motivele pentru care Debugarea are un rol central. (Debugarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Debugarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Debugarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Debugarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Debugarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Debugarea",
+     "proprietatea Debugarea",
+     "exemplu Debugarea",
+     "importanța Debugarea",
+     "verificarea Debugarea"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l17": {
+   "ro": {
+    "title": "Date și structuri",
+    "theory": "Disciplina Informatică studiază date și structuri cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de date și structuri, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de date și structuri în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de date și structuri în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Date și structuri și rolul său în disciplina. (Date și structuri)",
+     "Ce sunt proprietățile principale ale Date și structuri care trebuie reținute? (Date și structuri)",
+     "Citește un exemplu concret de Date și structuri în studiul disciplinei. (Date și structuri)",
+     "De ce Date și structuri este important? Răspunde într-o frază clară. (Date și structuri)",
+     "Indică cu termenii cheie cu care se poate descrie Date și structuri și noțiunea sa. (Date și structuri)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Date și structuri în limba disciplinei? (Date și structuri)",
+     "Care dintre frazele date definiește corect Date și structuri? (Date și structuri)",
+     "Cum se aplică Date și structuri într-un exemplu concret de studiu? (Date și structuri)",
+     "Care este pasul esențial lucrând cu Date și structuri? (Date și structuri)",
+     "Povestește în două fraze motivele pentru care Date și structuri are un rol central. (Date și structuri)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Date și structuri și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Date și structuri la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Date și structuri.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Date și structuri și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Date și structuri",
+     "proprietatea Date și structuri",
+     "exemplu Date și structuri",
+     "importanța Date și structuri",
+     "verificarea Date și structuri"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l18": {
+   "ro": {
+    "title": "Rețelele de calculatoare",
+    "theory": "Disciplina Informatică studiază rețelele de calculatoare cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de rețelele de calculatoare, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de rețelele de calculatoare în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de rețelele de calculatoare în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Rețelele de calculatoare și rolul său în disciplina. (Rețelele de calculatoare)",
+     "Ce sunt proprietățile principale ale Rețelele de calculatoare care trebuie reținute? (Rețelele de calculatoare)",
+     "Citește un exemplu concret de Rețelele de calculatoare în studiul disciplinei. (Rețelele de calculatoare)",
+     "De ce Rețelele de calculatoare este important? Răspunde într-o frază clară. (Rețelele de calculatoare)",
+     "Indică cu termenii cheie cu care se poate descrie Rețelele de calculatoare și noțiunea sa. (Rețelele de calculatoare)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Rețelele de calculatoare în limba disciplinei? (Rețelele de calculatoare)",
+     "Care dintre frazele date definiește corect Rețelele de calculatoare? (Rețelele de calculatoare)",
+     "Cum se aplică Rețelele de calculatoare într-un exemplu concret de studiu? (Rețelele de calculatoare)",
+     "Care este pasul esențial lucrând cu Rețelele de calculatoare? (Rețelele de calculatoare)",
+     "Povestește în două fraze motivele pentru care Rețelele de calculatoare are un rol central. (Rețelele de calculatoare)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Rețelele de calculatoare și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Rețelele de calculatoare la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Rețelele de calculatoare.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Rețelele de calculatoare și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Rețelele de calculatoare",
+     "proprietatea Rețelele de calculatoare",
+     "exemplu Rețelele de calculatoare",
+     "importanța Rețelele de calculatoare",
+     "verificarea Rețelele de calculatoare"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l19": {
+   "ro": {
+    "title": "Modelul OSI",
+    "theory": "Disciplina Informatică studiază modelul osi cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de modelul osi, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de modelul osi în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de modelul osi în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Modelul OSI și rolul său în disciplina. (Modelul OSI)",
+     "Ce sunt proprietățile principale ale Modelul OSI care trebuie reținute? (Modelul OSI)",
+     "Citește un exemplu concret de Modelul OSI în studiul disciplinei. (Modelul OSI)",
+     "De ce Modelul OSI este important? Răspunde într-o frază clară. (Modelul OSI)",
+     "Indică cu termenii cheie cu care se poate descrie Modelul OSI și noțiunea sa. (Modelul OSI)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Modelul OSI în limba disciplinei? (Modelul OSI)",
+     "Care dintre frazele date definiește corect Modelul OSI? (Modelul OSI)",
+     "Cum se aplică Modelul OSI într-un exemplu concret de studiu? (Modelul OSI)",
+     "Care este pasul esențial lucrând cu Modelul OSI? (Modelul OSI)",
+     "Povestește în două fraze motivele pentru care Modelul OSI are un rol central. (Modelul OSI)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Modelul OSI și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Modelul OSI la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Modelul OSI.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Modelul OSI și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Modelul OSI",
+     "proprietatea Modelul OSI",
+     "exemplu Modelul OSI",
+     "importanța Modelul OSI",
+     "verificarea Modelul OSI"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l20": {
+   "ro": {
+    "title": "Protocoalele de rețea",
+    "theory": "Disciplina Informatică studiază protocoalele de rețea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de protocoalele de rețea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de protocoalele de rețea în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de protocoalele de rețea în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Protocoalele de rețea și rolul său în disciplina. (Protocoalele de rețea)",
+     "Ce sunt proprietățile principale ale Protocoalele de rețea care trebuie reținute? (Protocoalele de rețea)",
+     "Citește un exemplu concret de Protocoalele de rețea în studiul disciplinei. (Protocoalele de rețea)",
+     "De ce Protocoalele de rețea este important? Răspunde într-o frază clară. (Protocoalele de rețea)",
+     "Indică cu termenii cheie cu care se poate descrie Protocoalele de rețea și noțiunea sa. (Protocoalele de rețea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Protocoalele de rețea în limba disciplinei? (Protocoalele de rețea)",
+     "Care dintre frazele date definiește corect Protocoalele de rețea? (Protocoalele de rețea)",
+     "Cum se aplică Protocoalele de rețea într-un exemplu concret de studiu? (Protocoalele de rețea)",
+     "Care este pasul esențial lucrând cu Protocoalele de rețea? (Protocoalele de rețea)",
+     "Povestește în două fraze motivele pentru care Protocoalele de rețea are un rol central. (Protocoalele de rețea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Protocoalele de rețea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Protocoalele de rețea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Protocoalele de rețea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Protocoalele de rețea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Protocoalele de rețea",
+     "proprietatea Protocoalele de rețea",
+     "exemplu Protocoalele de rețea",
+     "importanța Protocoalele de rețea",
+     "verificarea Protocoalele de rețea"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l21": {
+   "ro": {
+    "title": "Internet și web",
+    "theory": "Disciplina Informatică studiază internet și web cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de internet și web, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de internet și web în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de internet și web în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Internet și web și rolul său în disciplina. (Internet și web)",
+     "Ce sunt proprietățile principale ale Internet și web care trebuie reținute? (Internet și web)",
+     "Citește un exemplu concret de Internet și web în studiul disciplinei. (Internet și web)",
+     "De ce Internet și web este important? Răspunde într-o frază clară. (Internet și web)",
+     "Indică cu termenii cheie cu care se poate descrie Internet și web și noțiunea sa. (Internet și web)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Internet și web în limba disciplinei? (Internet și web)",
+     "Care dintre frazele date definiește corect Internet și web? (Internet și web)",
+     "Cum se aplică Internet și web într-un exemplu concret de studiu? (Internet și web)",
+     "Care este pasul esențial lucrând cu Internet și web? (Internet și web)",
+     "Povestește în două fraze motivele pentru care Internet și web are un rol central. (Internet și web)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Internet și web și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Internet și web la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Internet și web.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Internet și web și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Internet și web",
+     "proprietatea Internet și web",
+     "exemplu Internet și web",
+     "importanța Internet și web",
+     "verificarea Internet și web"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l22": {
+   "ro": {
+    "title": "Securitatea informațiilor",
+    "theory": "Disciplina Informatică studiază securitatea informațiilor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de securitatea informațiilor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de securitatea informațiilor în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de securitatea informațiilor în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Securitatea informațiilor și rolul său în disciplina. (Securitatea informațiilor)",
+     "Ce sunt proprietățile principale ale Securitatea informațiilor care trebuie reținute? (Securitatea informațiilor)",
+     "Citește un exemplu concret de Securitatea informațiilor în studiul disciplinei. (Securitatea informațiilor)",
+     "De ce Securitatea informațiilor este important? Răspunde într-o frază clară. (Securitatea informațiilor)",
+     "Indică cu termenii cheie cu care se poate descrie Securitatea informațiilor și noțiunea sa. (Securitatea informațiilor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Securitatea informațiilor în limba disciplinei? (Securitatea informațiilor)",
+     "Care dintre frazele date definiește corect Securitatea informațiilor? (Securitatea informațiilor)",
+     "Cum se aplică Securitatea informațiilor într-un exemplu concret de studiu? (Securitatea informațiilor)",
+     "Care este pasul esențial lucrând cu Securitatea informațiilor? (Securitatea informațiilor)",
+     "Povestește în două fraze motivele pentru care Securitatea informațiilor are un rol central. (Securitatea informațiilor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Securitatea informațiilor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Securitatea informațiilor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Securitatea informațiilor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Securitatea informațiilor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Securitatea informațiilor",
+     "proprietatea Securitatea informațiilor",
+     "exemplu Securitatea informațiilor",
+     "importanța Securitatea informațiilor",
+     "verificarea Securitatea informațiilor"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l23": {
+   "ro": {
+    "title": "Criptografia",
+    "theory": "Disciplina Informatică studiază criptografia cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de criptografia, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de criptografia în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de criptografia în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Criptografia și rolul său în disciplina. (Criptografia)",
+     "Ce sunt proprietățile principale ale Criptografia care trebuie reținute? (Criptografia)",
+     "Citește un exemplu concret de Criptografia în studiul disciplinei. (Criptografia)",
+     "De ce Criptografia este important? Răspunde într-o frază clară. (Criptografia)",
+     "Indică cu termenii cheie cu care se poate descrie Criptografia și noțiunea sa. (Criptografia)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Criptografia în limba disciplinei? (Criptografia)",
+     "Care dintre frazele date definiește corect Criptografia? (Criptografia)",
+     "Cum se aplică Criptografia într-un exemplu concret de studiu? (Criptografia)",
+     "Care este pasul esențial lucrând cu Criptografia? (Criptografia)",
+     "Povestește în două fraze motivele pentru care Criptografia are un rol central. (Criptografia)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Criptografia și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Criptografia la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Criptografia.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Criptografia și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Criptografia",
+     "proprietatea Criptografia",
+     "exemplu Criptografia",
+     "importanța Criptografia",
+     "verificarea Criptografia"
+    ]
+   }
+  },
+  "eu-year-md-medium-10-l24": {
+   "ro": {
+    "title": "Confidențialitatea",
+    "theory": "Disciplina Informatică studiază confidențialitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de confidențialitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de confidențialitatea în Informatică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de confidențialitatea în Informatică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Confidențialitatea și rolul său în disciplina. (Confidențialitatea)",
+     "Ce sunt proprietățile principale ale Confidențialitatea care trebuie reținute? (Confidențialitatea)",
+     "Citește un exemplu concret de Confidențialitatea în studiul disciplinei. (Confidențialitatea)",
+     "De ce Confidențialitatea este important? Răspunde într-o frază clară. (Confidențialitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Confidențialitatea și noțiunea sa. (Confidențialitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Confidențialitatea în limba disciplinei? (Confidențialitatea)",
+     "Care dintre frazele date definiește corect Confidențialitatea? (Confidențialitatea)",
+     "Cum se aplică Confidențialitatea într-un exemplu concret de studiu? (Confidențialitatea)",
+     "Care este pasul esențial lucrând cu Confidențialitatea? (Confidențialitatea)",
+     "Povestește în două fraze motivele pentru care Confidențialitatea are un rol central. (Confidențialitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Confidențialitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Confidențialitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Confidențialitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Confidențialitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Confidențialitatea",
+     "proprietatea Confidențialitatea",
+     "exemplu Confidențialitatea",
+     "importanța Confidențialitatea",
+     "verificarea Confidențialitatea"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "49e864c84c5d9c42793c09af43966f1cfbc702f048931f08377b2077b49a93e7",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm",
+ "sourceTitle": "Programme d’histoire-géographie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019), partie Histoire : Grandes étapes de la formation du monde moderne — Méditerranée antique et médiévale ; XVe–XVIe siècles, un nouveau rapport au monde ; l’État à l’époque moderne (France, Angleterre) ; dynamiques et ruptures des sociétés des XVIIe–XVIIIe siècles",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Histoire · Seconde",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Le monde méditerranéen : empreintes de l’Antiquité et du Moyen Âge",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Thème 2 · XVe–XVIe siècles : un nouveau rapport au monde",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Thème 3 · L’État à l’époque moderne : France et Angleterre",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Thème 4 · Dynamiques et ruptures dans les sociétés des XVIIe et XVIIIe siècles",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "La Méditerranée antique, un espace d’échanges",
+    "theory": "Dans l’Antiquité, la Méditerranée est un espace de circulation où se rencontrent Grecs, Phéniciens, Étrusques et Romains. La Grèce et Rome y laissent un héritage durable : la démocratie, la citoyenneté, le droit, la philosophie, l’urbanisme. Les Romains l’appellent « Mare nostrum » lorsqu’ils en contrôlent toutes les rives au Ier siècle.",
+    "sample": "L’expression « Mare nostrum » (notre mer) montre la domination romaine sur l’ensemble du bassin méditerranéen.",
+    "worked": "Cette unité politique facilite le commerce, la diffusion du latin et du grec et, plus tard, celle du christianisme.",
+    "exercises": [
+     "Cite trois peuples de la Méditerranée antique.",
+     "Pourquoi la Méditerranée est-elle un espace d’échanges ?",
+     "Que signifie « Mare nostrum » ?",
+     "Quels héritages la Grèce et Rome laissent-elles ?",
+     "Comment le christianisme se diffuse-t-il ?"
+    ],
+    "test": [
+     "Comment les Romains appellent-ils la Méditerranée ?",
+     "Quel peuple de commerçants fonde Carthage ?",
+     "Quelles langues dominent l’Empire romain ?",
+     "Quelle religion se diffuse dans l’Empire à partir du Ier siècle ?",
+     "Quelle notion politique naît à Athènes ?"
+    ],
+    "steps": [
+     "D’abord : Situe les peuples.",
+     "Décris les échanges.",
+     "Identifie les héritages."
+    ],
+    "answers": [
+     "Mare nostrum",
+     "les Phéniciens",
+     "le latin et le grec",
+     "le christianisme",
+     "la démocratie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "Périclès et la démocratie athénienne",
+    "theory": "Au Ve siècle av. J.-C., Athènes est une cité puissante. Sous Périclès, la démocratie fonctionne grâce à l’Ecclésia (assemblée des citoyens), à la Boulè et aux tribunaux populaires ; le misthos permet aux citoyens pauvres de participer. Mais la citoyenneté est réservée aux hommes nés de parents athéniens : femmes, métèques et esclaves en sont exclus.",
+    "sample": "Le misthos est une indemnité versée aux citoyens qui siègent dans les tribunaux ou au Conseil.",
+    "worked": "Cette mesure permet aux citoyens modestes de quitter leur travail pour participer à la vie politique : elle renforce la démocratie.",
+    "exercises": [
+     "Décris les institutions de la démocratie athénienne.",
+     "Qu’est-ce que le misthos ?",
+     "Qui est exclu de la citoyenneté ?",
+     "Quel est le rôle de Périclès ?",
+     "Compare la démocratie athénienne et la nôtre."
+    ],
+    "test": [
+     "Comment s’appelle l’assemblée des citoyens ?",
+     "Quel stratège domine Athènes au Ve siècle ?",
+     "Comment s’appelle l’indemnité des citoyens ?",
+     "Les métèques sont-ils citoyens ?",
+     "Quel conseil prépare les lois ?"
+    ],
+    "steps": [
+     "Décris les institutions.",
+     "Explique la participation.",
+     "Pour finir : Montre les limites."
+    ],
+    "answers": [
+     "l’Ecclésia",
+     "Périclès",
+     "le misthos",
+     "non",
+     "la Boulè"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Auguste et l’Empire romain",
+    "theory": "En 27 av. J.-C., Octave reçoit le titre d’Auguste : il fonde l’Empire tout en conservant les apparences de la République. Il concentre les pouvoirs (imperium, puissance tribunicienne, grand pontife) et instaure le culte impérial. La paix romaine favorise l’intégration des provinces ; en 212, l’édit de Caracalla accorde la citoyenneté à tous les hommes libres de l’Empire.",
+    "sample": "Dans ses Res Gestae, Auguste affirme avoir « rendu la République au Sénat et au peuple romain ».",
+    "worked": "En réalité, il détient l’essentiel des pouvoirs. Ce texte de propagande montre comment il légitime un pouvoir personnel derrière une façade républicaine.",
+    "exercises": [
+     "Comment Auguste fonde-t-il l’Empire ?",
+     "Quels pouvoirs concentre-t-il ?",
+     "Qu’est-ce que le culte impérial ?",
+     "Que sont les Res Gestae ?",
+     "Que prévoit l’édit de Caracalla ?"
+    ],
+    "test": [
+     "En quelle année Octave devient-il Auguste ?",
+     "Quel texte raconte ses actions ?",
+     "Quelle assemblée garde un rôle symbolique ?",
+     "Quel édit étend la citoyenneté en 212 ?",
+     "Comment appelle-t-on la paix établie par Rome ?"
+    ],
+    "steps": [
+     "Explique la fondation.",
+     "Analyse la propagande.",
+     "Montre l’intégration."
+    ],
+    "answers": [
+     "27 av. J.-C.",
+     "les Res Gestae",
+     "le Sénat",
+     "l’édit de Caracalla",
+     "la pax romana"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "La Méditerranée médiévale : trois civilisations",
+    "theory": "Au Moyen Âge, la Méditerranée est partagée entre trois civilisations : l’Occident chrétien latin, l’Empire byzantin grec et orthodoxe, et le monde musulman. Ces espaces s’affrontent (croisades, Reconquista) mais échangent aussi des marchandises et des savoirs, notamment par les cités italiennes comme Venise et Gênes.",
+    "sample": "Venise commerce avec Constantinople et Alexandrie, important épices et soie qu’elle revend en Europe.",
+    "worked": "La cité tire sa richesse de ces échanges. Elle montre que les contacts entre civilisations ne se limitent pas aux guerres.",
+    "exercises": [
+     "Nomme les trois civilisations de la Méditerranée médiévale.",
+     "Cite deux affrontements.",
+     "Quel est le rôle de Venise ?",
+     "Quels produits circulent ?",
+     "Montre que les échanges sont aussi culturels."
+    ],
+    "test": [
+     "Quelle cité italienne domine le commerce avec l’Orient ?",
+     "Quelle est la langue de l’Empire byzantin ?",
+     "Quelle Église domine en Occident ?",
+     "Quelles marchandises viennent d’Orient ?",
+     "Quelle reconquête chrétienne a lieu en Espagne ?"
+    ],
+    "steps": [
+     "Identifie les civilisations.",
+     "Décris les conflits.",
+     "Montre les échanges."
+    ],
+    "answers": [
+     "Venise",
+     "le grec",
+     "l’Église catholique",
+     "les épices et la soie",
+     "la Reconquista"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Les transferts de savoirs en Méditerranée médiévale",
+    "theory": "Les savants du monde musulman traduisent et enrichissent les savoirs grecs (Aristote, Ptolémée) et indiens (chiffres, zéro). Aux XIIe–XIIIe siècles, à Tolède, en Sicile ou en Italie, ces textes sont traduits en latin. Ils nourrissent les universités occidentales et des penseurs comme Thomas d’Aquin. Averroès, à Cordoue, commente Aristote.",
+    "sample": "À Tolède, après la reconquête de 1085, des traducteurs chrétiens, juifs et musulmans traduisent des ouvrages arabes en latin.",
+    "worked": "Cette collaboration permet à l’Occident de redécouvrir Aristote et d’accéder aux progrès arabes en médecine et en astronomie.",
+    "exercises": [
+     "Quels savoirs les Arabes transmettent-ils ?",
+     "Quel est le rôle de Tolède ?",
+     "Qui est Averroès ?",
+     "D’où viennent les chiffres dits « arabes » ?",
+     "Comment ces savoirs influencent-ils les universités ?"
+    ],
+    "test": [
+     "Dans quelle ville espagnole traduit-on de l’arabe au latin ?",
+     "Quel philosophe de Cordoue commente Aristote ?",
+     "Quel théologien utilise Aristote au XIIIe siècle ?",
+     "D’où vient le zéro ?",
+     "Quelle île est un lieu de traduction ?"
+    ],
+    "steps": [
+     "Identifie les savoirs.",
+     "Ensuite : Repère les lieux.",
+     "Explique leur diffusion."
+    ],
+    "answers": [
+     "Tolède",
+     "Averroès",
+     "Thomas d’Aquin",
+     "de l’Inde",
+     "la Sicile"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Méthode : analyser un document en histoire au lycée",
+    "theory": "Au lycée, l’analyse de document suit une démarche : présenter le document (nature, auteur, date, destinataire, contexte), dégager l’idée générale, expliquer les passages importants en les reliant aux connaissances, puis porter un regard critique sur sa portée et ses limites.",
+    "sample": "Les Res Gestae d’Auguste sont une source précieuse, mais elles présentent la vision officielle du pouvoir.",
+    "worked": "L’historien doit donc les croiser avec d’autres sources (historiens antiques, monnaies, inscriptions) pour comprendre la réalité du pouvoir impérial.",
+    "exercises": [
+     "Présente un document complet.",
+     "Dégage son idée générale.",
+     "Explique un passage avec tes connaissances.",
+     "Évalue la portée du document.",
+     "Indique ses limites."
+    ],
+    "test": [
+     "Que comprend la présentation d’un document ?",
+     "Qu’est-ce que l’idée générale ?",
+     "Pourquoi croiser les sources ?",
+     "Qu’est-ce que la portée d’un document ?",
+     "Un texte officiel est-il neutre ?"
+    ],
+    "steps": [
+     "Présente le document.",
+     "Ensuite : Explique-le.",
+     "Pour finir : Critique-le."
+    ],
+    "answers": [
+     "la nature, l’auteur, la date et le contexte",
+     "le message principal",
+     "pour vérifier et compléter",
+     "son importance et son influence",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "L’élargissement du monde",
+    "theory": "Aux XVe et XVIe siècles, les Portugais et les Espagnols explorent les océans : Bartolomeu Dias double le cap de Bonne-Espérance (1488), Colomb atteint l’Amérique (1492), Vasco de Gama arrive en Inde (1498), l’expédition de Magellan fait le tour du monde. Le traité de Tordesillas (1494) partage le monde entre Espagne et Portugal.",
+    "sample": "Le traité de Tordesillas fixe une ligne à 370 lieues à l’ouest du Cap-Vert : l’ouest à l’Espagne, l’est au Portugal.",
+    "worked": "Ce partage explique pourquoi le Brésil est devenu portugais. Il montre aussi que les Européens s’approprient le monde sans tenir compte des peuples.",
+    "exercises": [
+     "Trace les grandes expéditions.",
+     "Pourquoi les Ibériques explorent-ils les océans ?",
+     "Que prévoit le traité de Tordesillas ?",
+     "Pourquoi le Brésil parle-t-il portugais ?",
+     "Quelles techniques permettent ces voyages ?"
+    ],
+    "test": [
+     "Qui double le cap de Bonne-Espérance ?",
+     "Quel traité partage le monde en 1494 ?",
+     "Quand Vasco de Gama arrive-t-il en Inde ?",
+     "Quel pays reçoit le Brésil ?",
+     "Quel navigateur lance le premier tour du monde ?"
+    ],
+    "steps": [
+     "Situe les explorations.",
+     "Explique leurs causes.",
+     "Pour finir : Analyse le partage."
+    ],
+    "answers": [
+     "Bartolomeu Dias",
+     "le traité de Tordesillas",
+     "en 1498",
+     "le Portugal",
+     "Magellan"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Mexico-Tenochtitlan et la conquête espagnole",
+    "theory": "Tenochtitlan, capitale aztèque, est une immense ville lacustre de 200 000 habitants. En 1519–1521, Hernán Cortés la conquiert grâce aux alliés indigènes, aux armes européennes et aux épidémies. Elle devient Mexico, capitale de la Nouvelle-Espagne. La société coloniale associe Espagnols, Indiens et métis, sous domination espagnole.",
+    "sample": "En 1521, après un siège de plusieurs mois, Cortés prend Tenochtitlan, ravagée par la variole.",
+    "worked": "La conquête n’est pas seulement militaire : les alliances avec les ennemis des Aztèques et le choc microbien sont décisifs.",
+    "exercises": [
+     "Décris Tenochtitlan.",
+     "Comment Cortés conquiert-il la ville ?",
+     "Pourquoi les épidémies sont-elles décisives ?",
+     "Que devient Tenochtitlan ?",
+     "Décris la société coloniale."
+    ],
+    "test": [
+     "Quelle est la capitale aztèque ?",
+     "Quel conquistador la prend ?",
+     "En quelle année tombe-t-elle ?",
+     "Quel nom prend la colonie espagnole ?",
+     "Comment appelle-t-on les enfants d’Espagnols et d’Indiens ?"
+    ],
+    "steps": [
+     "D’abord : Décris la ville.",
+     "Explique la conquête.",
+     "Montre la naissance d’une société coloniale."
+    ],
+    "answers": [
+     "Tenochtitlan",
+     "Hernán Cortés",
+     "1521",
+     "la Nouvelle-Espagne",
+     "les métis"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "L’économie-monde et la circulation des richesses",
+    "theory": "Au XVIe siècle, l’argent des mines américaines, comme Potosí, afflue en Europe par Séville. Les épices d’Asie arrivent par Lisbonne puis Anvers. Une première mondialisation relie l’Europe, l’Amérique, l’Afrique et l’Asie. L’arrivée massive de métaux précieux provoque une hausse des prix en Europe.",
+    "sample": "La mine d’argent de Potosí, dans les Andes, devient l’une des plus riches du monde au XVIe siècle.",
+    "worked": "Elle est exploitée par des Indiens soumis au travail forcé (la mita). Son argent finance l’Espagne et circule jusqu’en Chine.",
+    "exercises": [
+     "Quel est le rôle de Potosí ?",
+     "Pourquoi Séville est-elle importante ?",
+     "Quelles routes relient les continents ?",
+     "Qu’est-ce que la mita ?",
+     "Quelles conséquences en Europe ?"
+    ],
+    "test": [
+     "Quelle mine des Andes produit de l’argent ?",
+     "Par quel port espagnol arrive l’argent ?",
+     "Quel port flamand redistribue les marchandises ?",
+     "Comment s’appelle le travail forcé des Indiens ?",
+     "Quel phénomène touche les prix en Europe ?"
+    ],
+    "steps": [
+     "D’abord : Identifie les flux.",
+     "Ensuite : Repère les lieux.",
+     "Explique les conséquences."
+    ],
+    "answers": [
+     "Potosí",
+     "Séville",
+     "Anvers",
+     "la mita",
+     "une hausse des prix"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Humanisme et renouveau artistique",
+    "theory": "L’humanisme, né en Italie, place l’homme au centre et retourne aux sources antiques. Érasme, Thomas More et Rabelais diffusent ces idées grâce à l’imprimerie. La Renaissance artistique, de Florence à Rome, renouvelle la peinture (perspective, portrait) et l’architecture. François Ier fait venir Léonard de Vinci en France.",
+    "sample": "Dans L’Utopie (1516), Thomas More imagine une société idéale pour critiquer celle de son temps.",
+    "worked": "Ce texte humaniste montre une réflexion nouvelle sur le pouvoir, la justice et l’éducation.",
+    "exercises": [
+     "Définis l’humanisme.",
+     "Cite trois humanistes.",
+     "Pourquoi Florence est-elle un centre de la Renaissance ?",
+     "Quelles nouveautés artistiques apparaissent ?",
+     "Que fait François Ier pour les arts ?"
+    ],
+    "test": [
+     "Quel humaniste écrit L’Utopie ?",
+     "Quelle ville italienne est le berceau de la Renaissance ?",
+     "Quel artiste meurt à Amboise en 1519 ?",
+     "Quelle technique donne de la profondeur ?",
+     "Quelle famille de mécènes domine Florence ?"
+    ],
+    "steps": [
+     "Définis le mouvement.",
+     "Présente les acteurs.",
+     "Pour finir : Analyse les œuvres."
+    ],
+    "answers": [
+     "Thomas More",
+     "Florence",
+     "Léonard de Vinci",
+     "la perspective",
+     "les Médicis"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "Les réformes et la rupture de l’unité chrétienne",
+    "theory": "La Réforme protestante, lancée par Luther (1517) puis Calvin, rompt l’unité de la chrétienté occidentale. En Angleterre, Henri VIII crée l’Église anglicane (1534). Le concile de Trente (1545–1563) organise la Réforme catholique. L’Europe se divise ; la paix d’Augsbourg (1555) impose aux sujets la religion de leur prince.",
+    "sample": "La paix d’Augsbourg pose le principe « cujus regio, ejus religio » : tel prince, telle religion.",
+    "worked": "Dans le Saint-Empire, chaque prince choisit entre catholicisme et luthéranisme. La religion devient une affaire d’État.",
+    "exercises": [
+     "Que conteste Luther ?",
+     "Pourquoi Henri VIII rompt-il avec Rome ?",
+     "Que décide le concile de Trente ?",
+     "Que signifie « cujus regio, ejus religio » ?",
+     "Dessine la carte religieuse de l’Europe vers 1560."
+    ],
+    "test": [
+     "Quel roi crée l’Église anglicane ?",
+     "En quelle année ?",
+     "Quelle paix de 1555 règle la question religieuse dans l’Empire ?",
+     "Quel réformateur s’installe à Genève ?",
+     "Quel concile réforme l’Église catholique ?"
+    ],
+    "steps": [
+     "Explique la rupture.",
+     "Décris les nouvelles Églises.",
+     "Montre les conséquences politiques."
+    ],
+    "answers": [
+     "Henri VIII",
+     "1534",
+     "la paix d’Augsbourg",
+     "Calvin",
+     "le concile de Trente"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "Copernic, Galilée et la révolution scientifique",
+    "theory": "Copernic propose en 1543 l’héliocentrisme : la Terre tourne autour du Soleil. Au début du XVIIe siècle, Galilée observe le ciel avec une lunette et confirme cette théorie. Il est condamné par l’Église en 1633. Cette démarche fondée sur l’observation et l’expérience annonce la révolution scientifique.",
+    "sample": "En 1610, Galilée découvre les satellites de Jupiter avec sa lunette.",
+    "worked": "Cette observation prouve que tous les astres ne tournent pas autour de la Terre et renforce l’héliocentrisme de Copernic.",
+    "exercises": [
+     "Qu’est-ce que l’héliocentrisme ?",
+     "Quelle théorie remplace-t-il ?",
+     "Que découvre Galilée ?",
+     "Pourquoi est-il condamné ?",
+     "Qu’est-ce que la démarche expérimentale ?"
+    ],
+    "test": [
+     "Qui propose l’héliocentrisme ?",
+     "En quelle année publie-t-il sa théorie ?",
+     "Quel instrument utilise Galilée ?",
+     "En quelle année Galilée est-il condamné ?",
+     "Quelle planète a des satellites découverts en 1610 ?"
+    ],
+    "steps": [
+     "Présente la théorie.",
+     "Ensuite : Décris les preuves.",
+     "Explique les résistances."
+    ],
+    "answers": [
+     "Copernic",
+     "1543",
+     "une lunette",
+     "1633",
+     "Jupiter"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "L’affirmation de l’État en France",
+    "theory": "Du XVIe au XVIIe siècle, l’État royal se renforce en France : extension du territoire, administration (secrétaires d’État, intendants), fiscalité (taille, gabelle), armée permanente. L’ordonnance de Villers-Cotterêts (1539) impose le français dans les actes officiels. Les rois s’appuient sur la noblesse et les officiers.",
+    "sample": "L’ordonnance de Villers-Cotterêts (1539) impose la rédaction des actes de justice en français.",
+    "worked": "Cette mesure renforce l’unité du royaume et l’autorité de l’État. Elle crée aussi l’obligation de tenir des registres de baptêmes.",
+    "exercises": [
+     "Comment l’État royal se renforce-t-il ?",
+     "Qui sont les intendants ?",
+     "Cite deux impôts royaux.",
+     "Que prévoit l’ordonnance de Villers-Cotterêts ?",
+     "Pourquoi le roi a-t-il besoin d’une armée permanente ?"
+    ],
+    "test": [
+     "Quel roi signe l’ordonnance de Villers-Cotterêts ?",
+     "En quelle année cette ordonnance est-elle signée ?",
+     "Quel impôt pèse sur le sel ?",
+     "Quels agents du roi administrent les provinces ?",
+     "Quelle langue devient officielle dans les actes ?"
+    ],
+    "steps": [
+     "Décris les moyens de l’État.",
+     "Explique la centralisation.",
+     "Montre l’unification."
+    ],
+    "answers": [
+     "François Ier",
+     "1539",
+     "la gabelle",
+     "les intendants",
+     "le français"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "Louis XIV et la monarchie absolue",
+    "theory": "Louis XIV (1643–1715) incarne la monarchie absolue de droit divin. Après la Fronde, il gouverne seul à partir de 1661. Il domestique la noblesse à Versailles, s’appuie sur des ministres comme Colbert, mène de nombreuses guerres et révoque l’édit de Nantes (1685). Bossuet théorise son pouvoir. Mais l’absolutisme rencontre des limites : coût des guerres, résistances locales.",
+    "sample": "Bossuet écrit que le roi est « l’image de Dieu » et ne doit rendre compte qu’à lui.",
+    "worked": "Le roi est sacré et concentre tous les pouvoirs. Toutefois, il doit respecter les lois fondamentales du royaume et la religion.",
+    "exercises": [
+     "Qu’est-ce que la Fronde ?",
+     "Comment Louis XIV contrôle-t-il la noblesse ?",
+     "Quel est le rôle de Colbert ?",
+     "Que théorise Bossuet ?",
+     "Quelles sont les limites de l’absolutisme ?"
+    ],
+    "test": [
+     "Quelle révolte marque l’enfance de Louis XIV ?",
+     "Quel ministre développe les manufactures ?",
+     "Quel évêque théorise le pouvoir absolu ?",
+     "Quand l’édit de Nantes est-il révoqué ?",
+     "Où Louis XIV installe-t-il la cour en 1682 ?"
+    ],
+    "steps": [
+     "Définis l’absolutisme.",
+     "Décris son fonctionnement.",
+     "Pour finir : Montre ses limites."
+    ],
+    "answers": [
+     "la Fronde",
+     "Colbert",
+     "Bossuet",
+     "en 1685",
+     "à Versailles"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "Le modèle britannique : vers une monarchie parlementaire",
+    "theory": "En Angleterre, le Parlement limite le pouvoir royal. Au XVIIe siècle, les conflits entre le roi et le Parlement mènent à la guerre civile ; Charles Ier est exécuté en 1649. Après la « Glorieuse Révolution » de 1688, Guillaume III accepte le Bill of Rights (1689), qui garantit les droits du Parlement. Le philosophe Locke justifie ce modèle.",
+    "sample": "Le Bill of Rights (1689) interdit au roi de lever des impôts ou une armée sans l’accord du Parlement.",
+    "worked": "Le pouvoir royal est désormais limité par la loi. Ce modèle de monarchie parlementaire inspire les philosophes des Lumières.",
+    "exercises": [
+     "Pourquoi le roi et le Parlement s’opposent-ils ?",
+     "Que se passe-t-il en 1649 ?",
+     "Qu’est-ce que la Glorieuse Révolution ?",
+     "Que garantit le Bill of Rights ?",
+     "Quel est le rôle de Locke ?"
+    ],
+    "test": [
+     "Quel roi anglais est exécuté en 1649 ?",
+     "En quelle année a lieu la Glorieuse Révolution ?",
+     "Quel texte limite le pouvoir royal en 1689 ?",
+     "Quel roi l’accepte ?",
+     "Quel philosophe justifie ce modèle ?"
+    ],
+    "steps": [
+     "Raconte les conflits.",
+     "Analyse le Bill of Rights.",
+     "Compare avec la France."
+    ],
+    "answers": [
+     "Charles Ier",
+     "1688",
+     "le Bill of Rights",
+     "Guillaume III",
+     "John Locke"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Comparer absolutisme et monarchie parlementaire",
+    "theory": "France et Angleterre suivent des chemins différents. En France, le roi absolu concentre les pouvoirs et ne réunit plus les états généraux après 1614. En Angleterre, le roi partage le pouvoir avec un Parlement régulièrement réuni. Les deux États se renforcent pourtant : administration, fiscalité, armée et puissance maritime.",
+    "sample": "Après 1614, les états généraux ne sont plus réunis en France avant 1789.",
+    "worked": "Le roi gouverne sans consulter les représentants des ordres, alors qu’en Angleterre le Parlement vote l’impôt chaque année.",
+    "exercises": [
+     "Compare le rôle du roi dans les deux pays.",
+     "Compare le rôle des assemblées.",
+     "Quels points communs ont les deux États ?",
+     "Pourquoi les Lumières admirent-elles l’Angleterre ?",
+     "Construis un tableau comparatif."
+    ],
+    "test": [
+     "Quand les états généraux sont-ils réunis pour la dernière fois avant 1789 ?",
+     "Qui vote l’impôt en Angleterre ?",
+     "Quel régime existe en France sous Louis XIV ?",
+     "Quel régime s’établit en Angleterre après 1689 ?",
+     "Les deux États ont-ils une armée permanente ?"
+    ],
+    "steps": [
+     "Choisis des critères.",
+     "Ensuite : Compare attentivement tout ton travail.",
+     "Conclus sur les différences."
+    ],
+    "answers": [
+     "en 1614",
+     "le Parlement",
+     "la monarchie absolue",
+     "la monarchie parlementaire",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "Méthode : construire un tableau comparatif",
+    "theory": "Un tableau comparatif organise des informations selon des critères communs. On choisit les éléments à comparer (colonnes) et les critères (lignes). On remplit chaque case avec des informations courtes et précises. On termine en dégageant les ressemblances et les différences.",
+    "sample": "Critères pour comparer la France et l’Angleterre : nature du pouvoir, rôle des assemblées, religion, textes fondamentaux.",
+    "worked": "En remplissant chaque ligne, on voit clairement que les deux monarchies se renforcent mais que l’équilibre des pouvoirs y est très différent.",
+    "exercises": [
+     "Choisis quatre critères de comparaison.",
+     "Remplis la colonne France.",
+     "Remplis la colonne Angleterre.",
+     "Repère les ressemblances.",
+     "Rédige une conclusion."
+    ],
+    "test": [
+     "Que met-on dans les lignes d’un tableau comparatif ?",
+     "Que met-on dans les colonnes ?",
+     "Les informations doivent-elles être longues ?",
+     "Que fait-on à la fin ?",
+     "Pourquoi utiliser des critères communs ?"
+    ],
+    "steps": [
+     "Choisis les critères.",
+     "Ensuite : Remplis le tableau.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "les critères",
+     "les éléments comparés",
+     "non, courtes et précises",
+     "on dégage ressemblances et différences",
+     "pour comparer de façon rigoureuse"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "L’État moderne et la guerre",
+    "theory": "Les guerres sont au cœur de l’affirmation des États modernes. Elles exigent des armées de plus en plus nombreuses, des impôts accrus et une administration efficace. Sous Louis XIV, l’armée atteint près de 400 000 hommes ; Vauban fortifie les frontières. En Angleterre, la puissance repose sur la flotte et le crédit public.",
+    "sample": "Vauban construit une « ceinture de fer » de forteresses le long des frontières du royaume.",
+    "worked": "Ces fortifications protègent le territoire et matérialisent les frontières. Elles montrent l’importance militaire de l’État.",
+    "exercises": [
+     "Pourquoi la guerre renforce-t-elle l’État ?",
+     "Comment l’armée se développe-t-elle ?",
+     "Quel est le rôle de Vauban ?",
+     "Sur quoi repose la puissance anglaise ?",
+     "Quelles conséquences fiscales ?"
+    ],
+    "test": [
+     "Combien de soldats compte l’armée de Louis XIV ?",
+     "Quel ingénieur fortifie les frontières ?",
+     "Sur quelle force repose la puissance anglaise ?",
+     "Les guerres augmentent-elles les impôts ?",
+     "Comment appelle-t-on la ligne de forteresses de Vauban ?"
+    ],
+    "steps": [
+     "Relie guerre et État.",
+     "Ensuite : Décris les moyens.",
+     "Compare les modèles."
+    ],
+    "answers": [
+     "près de 400 000",
+     "Vauban",
+     "la flotte",
+     "oui",
+     "la ceinture de fer"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Les Lumières et le développement des sciences",
+    "theory": "Au XVIIIe siècle, les Lumières soumettent tout à l’examen de la raison. Les sciences progressent : Newton formule la gravitation universelle, Lavoisier fonde la chimie moderne, Buffon étudie la nature. L’Encyclopédie de Diderot et d’Alembert (1751–1772) diffuse ces savoirs. Les académies et les salons favorisent les échanges.",
+    "sample": "L’Encyclopédie rassemble 72 000 articles rédigés par plus de 150 auteurs.",
+    "worked": "Elle veut rassembler toutes les connaissances et diffuser l’esprit critique. Elle est plusieurs fois interdite par la censure.",
+    "exercises": [
+     "Qu’est-ce que l’esprit des Lumières ?",
+     "Quelle découverte fait Newton ?",
+     "Quel est l’apport de Lavoisier ?",
+     "Qu’est-ce que l’Encyclopédie ?",
+     "Où circulent les idées nouvelles ?"
+    ],
+    "test": [
+     "Qui formule la gravitation universelle ?",
+     "Qui fonde la chimie moderne ?",
+     "Qui dirige l’Encyclopédie ?",
+     "Combien d’articles contient-elle environ ?",
+     "Quel naturaliste écrit l’Histoire naturelle ?"
+    ],
+    "steps": [
+     "Définis les Lumières.",
+     "Présente les progrès scientifiques.",
+     "Explique leur diffusion."
+    ],
+    "answers": [
+     "Newton",
+     "Lavoisier",
+     "Diderot et d’Alembert",
+     "72 000",
+     "Buffon"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Les Lumières critiquent l’ordre établi",
+    "theory": "Les philosophes critiquent l’absolutisme, l’intolérance et les privilèges. Montesquieu propose la séparation des pouvoirs ; Voltaire défend la tolérance (affaire Calas) ; Rousseau fonde la légitimité sur le contrat social et la souveraineté du peuple. Certains monarques, comme Frédéric II de Prusse, se présentent en « despotes éclairés ».",
+    "sample": "Lors de l’affaire Calas (1762), Voltaire obtient la réhabilitation d’un protestant injustement exécuté.",
+    "worked": "Il mobilise l’opinion publique contre le fanatisme religieux et l’arbitraire de la justice : c’est un combat pour la tolérance.",
+    "exercises": [
+     "Que critiquent les philosophes ?",
+     "Qu’est-ce que l’affaire Calas ?",
+     "Que propose Rousseau dans Du contrat social ?",
+     "Qu’est-ce qu’un despote éclairé ?",
+     "Quel rôle joue l’opinion publique ?"
+    ],
+    "test": [
+     "Quel philosophe défend Calas ?",
+     "En quelle année Calas est-il exécuté ?",
+     "Qui écrit Du contrat social ?",
+     "Quel roi de Prusse est un despote éclairé ?",
+     "Qui propose la séparation des pouvoirs ?"
+    ],
+    "steps": [
+     "Identifie les critiques.",
+     "Ensuite : Analyse un combat.",
+     "Montre les limites du despotisme éclairé."
+    ],
+    "answers": [
+     "Voltaire",
+     "1762",
+     "Rousseau",
+     "Frédéric II",
+     "Montesquieu"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Tensions et mutations de la société d’ordres",
+    "theory": "La société d’Ancien Régime est divisée en trois ordres : clergé, noblesse et tiers état. Mais elle évolue : la bourgeoisie s’enrichit et conteste les privilèges ; la noblesse se crispe sur ses droits ; les paysans subissent les impôts et les droits seigneuriaux. Les tensions sociales s’accroissent à la fin du XVIIIe siècle.",
+    "sample": "Dans Qu’est-ce que le tiers état ? (1789), Sieyès affirme que le tiers état est « tout » mais n’est « rien » politiquement.",
+    "worked": "Ce pamphlet exprime la frustration d’une bourgeoisie riche et instruite, exclue du pouvoir par les privilèges de la naissance.",
+    "exercises": [
+     "Quels sont les trois ordres ?",
+     "Qu’est-ce qu’un privilège ?",
+     "Pourquoi la bourgeoisie conteste-t-elle l’ordre social ?",
+     "Que dit Sieyès ?",
+     "Quelles charges pèsent sur les paysans ?"
+    ],
+    "test": [
+     "Combien d’ordres compte la société d’Ancien Régime ?",
+     "Quel ordre paie l’essentiel des impôts ?",
+     "Qui écrit Qu’est-ce que le tiers état ?",
+     "En quelle année paraît ce pamphlet ?",
+     "Quel ordre est le premier ?"
+    ],
+    "steps": [
+     "D’abord : Décris la société.",
+     "Repère les tensions.",
+     "Explique les contestations."
+    ],
+    "answers": [
+     "trois",
+     "le tiers état",
+     "Sieyès",
+     "1789",
+     "le clergé"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Le commerce atlantique et l’esclavage au XVIIIe siècle",
+    "theory": "Au XVIIIe siècle, la traite atlantique atteint son apogée : plus de six millions d’Africains sont déportés vers les Amériques. Saint-Domingue devient la plus riche colonie du monde grâce au sucre produit par des esclaves. Les ports atlantiques s’enrichissent. Les premiers abolitionnistes, comme la Société des amis des Noirs (1788), dénoncent ce système.",
+    "sample": "En 1789, Saint-Domingue compte environ 500 000 esclaves pour 30 000 Blancs.",
+    "worked": "Cette disproportion montre la violence du système esclavagiste. En 1791, une grande révolte d’esclaves y éclate.",
+    "exercises": [
+     "Décris l’apogée de la traite.",
+     "Pourquoi Saint-Domingue est-elle si riche ?",
+     "Qui profite de ce commerce ?",
+     "Qui sont les abolitionnistes ?",
+     "Que se passe-t-il en 1791 ?"
+    ],
+    "test": [
+     "Quelle colonie française est la plus riche ?",
+     "Combien d’esclaves compte-t-elle en 1789 ?",
+     "Quelle société abolitionniste naît en 1788 ?",
+     "Quand éclate la révolte de Saint-Domingue ?",
+     "Quel produit fait sa richesse ?"
+    ],
+    "steps": [
+     "D’abord : Décris le système.",
+     "Ensuite : Mesure son ampleur.",
+     "Présente les critiques."
+    ],
+    "answers": [
+     "Saint-Domingue",
+     "environ 500 000",
+     "la Société des amis des Noirs",
+     "en 1791",
+     "le sucre"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Révision : grandes étapes de la formation du monde moderne",
+    "theory": "Le programme de seconde va de l’Antiquité méditerranéenne au XVIIIe siècle. Repères : Périclès (Ve s. av. J.-C.), Auguste (27 av. J.-C.), Tolède (XIIe s.), Colomb (1492), Luther (1517), Copernic (1543), Bill of Rights (1689), Louis XIV (1661–1715), Encyclopédie (1751), Sieyès (1789).",
+    "sample": "Chaque repère illustre un thème : Antiquité, nouveau rapport au monde, État moderne, Lumières.",
+    "worked": "Mettre en relation ces repères permet de voir comment se forment, sur la longue durée, les fondements du monde moderne.",
+    "exercises": [
+     "Associe chaque repère à un thème.",
+     "Range les repères dans l’ordre.",
+     "Explique un lien entre Auguste et Louis XIV.",
+     "Montre ce qui change entre 1492 et 1751.",
+     "Rédige une synthèse de dix lignes."
+    ],
+    "test": [
+     "Quel stratège domine Athènes au Ve siècle av. J.-C. ?",
+     "Quel texte anglais date de 1689 ?",
+     "En quelle année Copernic publie-t-il sa théorie ?",
+     "Quand l’Encyclopédie commence-t-elle à paraître ?",
+     "Quel roi règne de 1661 à 1715 ?"
+    ],
+    "steps": [
+     "Rassemble les repères.",
+     "Ensuite : Classe-les.",
+     "Pour finir : Relie-les."
+    ],
+    "answers": [
+     "Périclès",
+     "le Bill of Rights",
+     "1543",
+     "en 1751",
+     "Louis XIV"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Méthode : la réponse à une question problématisée",
+    "theory": "La réponse à une question problématisée demande de construire une argumentation. On analyse les termes et les bornes du sujet, on reformule la problématique, on organise la réponse en deux ou trois parties argumentées avec des exemples précis, puis on conclut en répondant clairement.",
+    "sample": "Sujet : « En quoi l’État s’affirme-t-il en France et en Angleterre à l’époque moderne ? »",
+    "worked": "Plan possible : 1) un renforcement commun des moyens de l’État ; 2) deux modèles politiques différents : absolutisme et monarchie parlementaire.",
+    "exercises": [
+     "Analyse les termes du sujet.",
+     "Délimite les bornes chronologiques.",
+     "Formule la problématique.",
+     "Construis un plan en deux parties.",
+     "Rédige la conclusion."
+    ],
+    "test": [
+     "Que doit-on analyser d’abord ?",
+     "Combien de parties faut-il ?",
+     "Que contient chaque partie ?",
+     "Que fait-on dans la conclusion ?",
+     "Pourquoi reformuler la problématique ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Ensuite : Construis un plan.",
+     "Pour finir : Rédige et conclus."
+    ],
+    "answers": [
+     "les termes et les bornes du sujet",
+     "deux ou trois",
+     "des arguments et des exemples",
+     "on répond clairement",
+     "pour guider la réponse"
+    ]
+   }
+  }
+ }
+}

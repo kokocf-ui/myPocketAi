@@ -1,0 +1,951 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "befa1c90c8e3329cc936b3f0d0fd340a048751f94a2d269f8322c3f422bd3e05",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_biologie_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Biologie Gymnasium Sekundarstufe I, Jahrgangsstufe 10: Informationsverarbeitung (Sinnesorgane, Nervensystem, Hormone), Vererbung und Genetik, Evolution; Basiskonzepte Information und Kommunikation, Steuerung und Regelung, Reproduktion, Entwicklung; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Biologie · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Sinnesorgane",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04",
+    "eu-year-de-lower-10-l05"
+   ]
+  },
+  {
+   "title": "Nervensystem",
+   "keys": [
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09",
+    "eu-year-de-lower-10-l10"
+   ]
+  },
+  {
+   "title": "Hormone",
+   "keys": [
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13",
+    "eu-year-de-lower-10-l14",
+    "eu-year-de-lower-10-l15"
+   ]
+  },
+  {
+   "title": "Vererbung",
+   "keys": [
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18",
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20"
+   ]
+  },
+  {
+   "title": "Evolution",
+   "keys": [
+    "eu-year-de-lower-10-l21",
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24",
+    "eu-year-de-lower-10-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Reiz, Sinneszelle, Wahrnehmung",
+    "theory": "Sinnesorgane nehmen Reize aus der Umwelt auf: Licht, Schall, Druck, Temperatur oder chemische Stoffe. Jede Sinneszelle ist auf eine Reizart spezialisiert (adäquater Reiz). Sie wandelt den Reiz in elektrische Signale um, die über Nerven zum Gehirn laufen. Erst im Gehirn entsteht die Wahrnehmung. Deshalb kann das Gehirn auch getäuscht werden, wie optische Täuschungen zeigen.",
+    "sample": "Ein Schlag auf das geschlossene Auge erzeugt Lichtblitze.",
+    "worked": "Die Lichtsinneszellen werden durch Druck erregt. Das Gehirn deutet jedes Signal aus dem Auge als Licht.",
+    "exercises": [
+     "Ordne fünf Sinnesorganen ihre adäquaten Reize zu.",
+     "Beschreibe den Weg vom Reiz zur Wahrnehmung.",
+     "Erkläre eine optische Täuschung.",
+     "Warum hört man mit dem Auge keine Töne?",
+     "Warum entsteht die Wahrnehmung im Gehirn?"
+    ],
+    "test": [
+     "Was ist ein adäquater Reiz?",
+     "Was macht eine Sinneszelle mit dem Reiz?",
+     "Wo entsteht die Wahrnehmung?",
+     "Warum sieht man bei Druck aufs Auge Licht?",
+     "Was zeigen optische Täuschungen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Nenne das Sinnesorgan.",
+     "Beschreibe die Umwandlung.",
+     "Beschreibe die Verarbeitung im Gehirn."
+    ],
+    "answers": [
+     "die Reizart, für die eine Sinneszelle spezialisiert ist",
+     "sie wandelt ihn in elektrische Signale um",
+     "im Gehirn",
+     "das Gehirn deutet Signale aus dem Auge als Licht",
+     "dass das Gehirn getäuscht werden kann"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Das Auge",
+    "theory": "Licht fällt durch Hornhaut, Pupille und Linse auf die Netzhaut. Die Linse erzeugt ein verkleinertes, umgekehrtes Bild. Auf der Netzhaut liegen Stäbchen für Hell-Dunkel-Sehen und Zapfen für Farbsehen, besonders dicht im gelben Fleck. Am blinden Fleck verlässt der Sehnerv das Auge, dort gibt es keine Sinneszellen. Die Iris regelt die Pupillenweite (Adaptation), der Ziliarmuskel die Linsenwölbung (Akkommodation).",
+    "sample": "Man kommt aus der hellen Sonne in einen dunklen Raum.",
+    "worked": "Zuerst sieht man fast nichts. Die Pupillen erweitern sich, und die Stäbchen werden empfindlicher – nach einigen Minuten sieht man wieder.",
+    "exercises": [
+     "Beschrifte einen Querschnitt durch das Auge.",
+     "Finde deinen blinden Fleck mit einem Testbild.",
+     "Unterscheide Adaptation und Akkommodation.",
+     "Warum sieht man nachts keine Farben?",
+     "Wie korrigiert eine Brille Kurzsichtigkeit?"
+    ],
+    "test": [
+     "Wo entsteht das Bild im Auge?",
+     "Welche Sinneszellen sehen Farben?",
+     "Was ist der blinde Fleck?",
+     "Was passiert beim Betreten eines dunklen Raums?",
+     "Was regelt die Iris?"
+    ],
+    "steps": [
+     "Verfolge den Lichtweg.",
+     "Beschreibe die Bildentstehung.",
+     "Nenne die Sinneszellen.",
+     "Beschreibe die Anpassung."
+    ],
+    "answers": [
+     "auf der Netzhaut",
+     "die Zapfen",
+     "die Austrittsstelle des Sehnervs ohne Sinneszellen",
+     "die Pupillen erweitern sich",
+     "die Pupillenweite"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Das Ohr",
+    "theory": "Schallwellen gelangen durch den Gehörgang zum Trommelfell und versetzen es in Schwingung. Die Gehörknöchelchen Hammer, Amboss und Steigbügel verstärken die Schwingung und übertragen sie auf das ovale Fenster der Schnecke. In der flüssigkeitsgefüllten Schnecke reizen die Schwingungen Haarsinneszellen. Im Innenohr liegt auch das Gleichgewichtsorgan. Laute Musik kann Haarsinneszellen dauerhaft zerstören.",
+    "sample": "Nach einem lauten Konzert pfeift es im Ohr.",
+    "worked": "Die Haarsinneszellen wurden überlastet. Häufiger Lärm kann sie dauerhaft schädigen; Gehörschutz beugt vor.",
+    "exercises": [
+     "Beschrifte das Ohr in Außen-, Mittel- und Innenohr.",
+     "Beschreibe den Weg des Schalls.",
+     "Wozu dienen die Gehörknöchelchen?",
+     "Ab welcher Lautstärke wird Lärm schädlich?",
+     "Warum wird einem beim Karussellfahren schwindelig?"
+    ],
+    "test": [
+     "Was schwingt zuerst im Ohr?",
+     "Wie heißen die Gehörknöchelchen?",
+     "Wo liegen die Haarsinneszellen?",
+     "Warum pfeift es nach dem Konzert?",
+     "Wo liegt das Gleichgewichtsorgan?"
+    ],
+    "steps": [
+     "Beginne beim Gehörgang.",
+     "Verfolge die Schwingung.",
+     "Beschreibe die Reizung der Sinneszellen.",
+     "Zum Schluss: Nenne Gefährdungen."
+    ],
+    "answers": [
+     "das Trommelfell",
+     "Hammer, Amboss und Steigbügel",
+     "in der Schnecke",
+     "die Haarsinneszellen wurden überlastet",
+     "im Innenohr"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Haut, Nase und Zunge",
+    "theory": "Die Haut enthält Sinneskörperchen für Druck, Berührung, Wärme, Kälte und Schmerz; in den Fingerspitzen liegen sie besonders dicht. Riechsinneszellen in der Nasenschleimhaut erkennen Tausende Duftstoffe. Die Zunge schmeckt süß, sauer, salzig, bitter und umami. Viel von dem, was wir als Geschmack empfinden, ist eigentlich Geruch – bei Schnupfen schmeckt das Essen fade.",
+    "sample": "Mit zugehaltener Nase kann man Apfel und Kartoffel kaum unterscheiden.",
+    "worked": "Die Zunge meldet bei beiden nur leicht süß. Erst der Geruch macht den Unterschied.",
+    "exercises": [
+     "Prüfe die Zweipunktschwelle an Fingerspitze und Rücken.",
+     "Führe den Apfel-Kartoffel-Versuch durch.",
+     "Nenne die fünf Geschmacksqualitäten.",
+     "Warum schmeckt Essen bei Schnupfen fade?",
+     "Wozu dient der Schmerzsinn?"
+    ],
+    "test": [
+     "Wo liegen besonders viele Tastkörperchen?",
+     "Welche Geschmacksqualitäten gibt es?",
+     "Wo liegen die Riechsinneszellen?",
+     "Warum kann man Apfel und Kartoffel nicht unterscheiden?",
+     "Wozu dient der Schmerz?"
+    ],
+    "steps": [
+     "Zuerst: Plane den Versuch.",
+     "Führe ihn blind durch.",
+     "Notiere die Ergebnisse.",
+     "Zum Schluss: Deute sie."
+    ],
+    "answers": [
+     "in den Fingerspitzen",
+     "süß, sauer, salzig, bitter, umami",
+     "in der Nasenschleimhaut",
+     "der Geruch fehlt",
+     "er warnt vor Verletzungen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Sinnesleistungen bei Tieren",
+    "theory": "Tiere haben Sinne, die an ihre Lebensweise angepasst sind. Fledermäuse orientieren sich mit Ultraschall-Echoortung, Bienen sehen UV-Licht, Klapperschlangen spüren Infrarotstrahlung, Haie elektrische Felder und Zugvögel das Magnetfeld der Erde. Hunde riechen viel besser als Menschen. So nehmen verschiedene Arten dieselbe Umwelt ganz unterschiedlich wahr.",
+    "sample": "Eine Blüte sieht für uns einfarbig gelb aus.",
+    "worked": "Im UV-Licht zeigt sie ein Muster, das zum Nektar führt. Bienen sehen dieses Saftmal, wir nicht.",
+    "exercises": [
+     "Ordne fünf Tieren besondere Sinnesleistungen zu.",
+     "Erkläre die Echoortung der Fledermaus.",
+     "Warum sehen Bienen Saftmale?",
+     "Wie findet eine Klapperschlange Mäuse im Dunkeln?",
+     "Vergleiche die Sinne von Mensch und Hund."
+    ],
+    "test": [
+     "Welches Licht sehen Bienen?",
+     "Wie orientieren sich Fledermäuse?",
+     "Was spüren Klapperschlangen?",
+     "Was sehen Bienen auf der gelben Blüte?",
+     "Woran orientieren sich Zugvögel?"
+    ],
+    "steps": [
+     "Zuerst: Nenne das Tier.",
+     "Nenne seinen besonderen Sinn.",
+     "Beschreibe den Nutzen.",
+     "Erkläre die Angepasstheit."
+    ],
+    "answers": [
+     "UV-Licht",
+     "mit Ultraschall",
+     "Infrarotstrahlung",
+     "ein Saftmal",
+     "am Magnetfeld"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Bau des Nervensystems",
+    "theory": "Das Nervensystem besteht aus dem Zentralnervensystem (Gehirn und Rückenmark) und dem peripheren Nervensystem (Nerven im Körper). Sensorische Nerven leiten Informationen zum Zentralnervensystem, motorische Nerven Befehle zu den Muskeln. Das vegetative Nervensystem steuert unbewusst Herz, Atmung und Verdauung; Sympathikus und Parasympathikus wirken dabei als Gegenspieler.",
+    "sample": "Vor einem Referat schlägt das Herz schnell und der Mund ist trocken.",
+    "worked": "Der Sympathikus bereitet den Körper auf Leistung vor. Nach dem Referat beruhigt der Parasympathikus Herz und Atmung.",
+    "exercises": [
+     "Zeichne eine Übersicht über das Nervensystem.",
+     "Unterscheide sensorische und motorische Nerven.",
+     "Vergleiche Sympathikus und Parasympathikus.",
+     "Nenne drei Organe, die unbewusst gesteuert werden.",
+     "Warum ist eine Rückenmarksverletzung so gefährlich?"
+    ],
+    "test": [
+     "Was gehört zum Zentralnervensystem?",
+     "Wohin leiten motorische Nerven?",
+     "Was steuert das vegetative Nervensystem?",
+     "Welcher Teil wirkt vor dem Referat?",
+     "Was macht der Parasympathikus?"
+    ],
+    "steps": [
+     "Nenne den Teil des Nervensystems.",
+     "Beschreibe seine Lage.",
+     "Nenne seine Aufgabe.",
+     "Ordne ein Beispiel zu."
+    ],
+    "answers": [
+     "Gehirn und Rückenmark",
+     "zu den Muskeln",
+     "Herz, Atmung und Verdauung unbewusst",
+     "der Sympathikus",
+     "er beruhigt den Körper"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Die Nervenzelle",
+    "theory": "Nervenzellen (Neuronen) leiten Informationen als elektrische Impulse. Eine Nervenzelle hat einen Zellkörper, kurze Dendriten, die Signale empfangen, und einen langen Fortsatz, das Axon, das Signale weiterleitet. Eine Myelinscheide isoliert viele Axone und beschleunigt die Leitung. An den Endknöpfchen werden Signale an Synapsen mit Botenstoffen (Transmittern) auf die nächste Zelle übertragen.",
+    "sample": "Ein Signal läuft vom Rückenmark bis zum großen Zeh.",
+    "worked": "Ein einziges Axon kann über einen Meter lang sein. Dank Myelinscheide erreicht das Signal bis zu 100 m pro Sekunde.",
+    "exercises": [
+     "Zeichne eine Nervenzelle und beschrifte sie.",
+     "Wozu dient die Myelinscheide?",
+     "Was passiert an einer Synapse?",
+     "Wie lange braucht ein Signal für 1 m bei 100 m/s?",
+     "Wie wirken manche Drogen an Synapsen?"
+    ],
+    "test": [
+     "Was empfängt Signale an der Nervenzelle?",
+     "Was leitet Signale weiter?",
+     "Was beschleunigt die Leitung?",
+     "Wie schnell kann das Signal im Beispiel sein?",
+     "Womit wird ein Signal an der Synapse übertragen?"
+    ],
+    "steps": [
+     "Beginne an den Dendriten.",
+     "Verfolge das Signal durch den Zellkörper.",
+     "Verfolge es entlang des Axons.",
+     "Beschreibe die Übertragung an der Synapse."
+    ],
+    "answers": [
+     "die Dendriten",
+     "das Axon",
+     "die Myelinscheide",
+     "bis zu 100 m pro Sekunde",
+     "mit Botenstoffen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Reflexe",
+    "theory": "Ein Reflex ist eine schnelle, unbewusste Reaktion auf einen Reiz. Beim Kniesehnenreflex wird ein Dehnungsrezeptor im Oberschenkelmuskel gereizt; das Signal läuft über einen sensorischen Nerv zum Rückenmark und dort direkt auf einen motorischen Nerv zurück zum Muskel, der sich zusammenzieht. Dieser Reflexbogen läuft ohne Gehirn ab und schützt den Körper.",
+    "sample": "Man greift versehentlich auf eine heiße Herdplatte.",
+    "worked": "Die Hand zuckt zurück, bevor man den Schmerz bewusst spürt. Der Reflex läuft über das Rückenmark und spart Zeit.",
+    "exercises": [
+     "Zeichne den Reflexbogen des Kniesehnenreflexes.",
+     "Teste den Lidschlussreflex bei einem Partner.",
+     "Warum ist ein Reflex schneller als eine bewusste Reaktion?",
+     "Nenne drei Schutzreflexe.",
+     "Miss deine Reaktionszeit mit dem Linealtest."
+    ],
+    "test": [
+     "Was ist ein Reflex?",
+     "Über welches Organ läuft der Kniesehnenreflex?",
+     "Warum zuckt die Hand von der Herdplatte zurück?",
+     "Ist das Gehirn am Reflexbogen beteiligt?",
+     "Was ist der Nutzen von Reflexen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Reiz.",
+     "Beschreibe den sensorischen Weg.",
+     "Beschreibe die Umschaltung im Rückenmark.",
+     "Beschreibe die Reaktion des Muskels."
+    ],
+    "answers": [
+     "eine schnelle, unbewusste Reaktion",
+     "über das Rückenmark",
+     "durch einen Schutzreflex",
+     "nein",
+     "sie schützen den Körper"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Das Gehirn",
+    "theory": "Das Gehirn besteht aus Großhirn, Zwischenhirn, Kleinhirn und Hirnstamm. Das Großhirn ist Sitz von Denken, Lernen, Gedächtnis und bewusster Wahrnehmung; seine Rinde ist in Felder für Sehen, Hören, Sprache und Bewegung gegliedert. Das Kleinhirn koordiniert Bewegungen und Gleichgewicht. Der Hirnstamm steuert Atmung und Herzschlag. Beim Lernen werden Verbindungen zwischen Nervenzellen verstärkt.",
+    "sample": "Ein Patient kann nach einem Schlaganfall Wörter verstehen, aber nicht mehr sprechen.",
+    "worked": "Das Sprachzentrum für das Sprechen in der Großhirnrinde wurde geschädigt. Das Verstehen liegt in einem anderen Feld.",
+    "exercises": [
+     "Beschrifte die Teile des Gehirns.",
+     "Ordne Aufgaben den Hirnteilen zu.",
+     "Wie funktioniert Lernen im Gehirn?",
+     "Warum schützt ein Fahrradhelm?",
+     "Welche Lernstrategien helfen dem Gedächtnis?"
+    ],
+    "test": [
+     "Welcher Hirnteil ist Sitz des Denkens?",
+     "Was koordiniert das Kleinhirn?",
+     "Was steuert der Hirnstamm?",
+     "Warum kann der Patient nicht mehr sprechen?",
+     "Was passiert beim Lernen?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Hirnteil.",
+     "Nenne seine Aufgabe.",
+     "Danach: Ordne Ausfälle zu.",
+     "Leite Schutzmaßnahmen ab."
+    ],
+    "answers": [
+     "das Großhirn",
+     "Bewegungen und Gleichgewicht",
+     "Atmung und Herzschlag",
+     "das Sprechzentrum ist geschädigt",
+     "Verbindungen zwischen Nervenzellen werden verstärkt"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Drogen und Nervensystem",
+    "theory": "Drogen wie Alkohol, Nikotin, Cannabis oder Medikamente beeinflussen die Signalübertragung an den Synapsen. Viele wirken auf das Belohnungssystem im Gehirn, das den Botenstoff Dopamin ausschüttet. Daraus kann eine Abhängigkeit entstehen. Alkohol verlangsamt Reaktionen und schädigt bei Jugendlichen das noch reifende Gehirn. Das Gehirn ist erst mit etwa 25 Jahren vollständig ausgereift.",
+    "sample": "Nach zwei Gläsern Bier reagiert ein Fahrer beim Linealtest deutlich langsamer.",
+    "worked": "Alkohol hemmt die Signalübertragung im Nervensystem. Der Bremsweg verlängert sich, das Unfallrisiko steigt.",
+    "exercises": [
+     "Erkläre, wie Drogen an Synapsen wirken.",
+     "Was ist das Belohnungssystem?",
+     "Warum ist Alkohol für Jugendliche besonders schädlich?",
+     "Nenne Warnzeichen einer Abhängigkeit.",
+     "Gestalte eine Präventionskampagne."
+    ],
+    "test": [
+     "Wo wirken Drogen im Nervensystem?",
+     "Welcher Botenstoff gehört zum Belohnungssystem?",
+     "Wie wirkt Alkohol auf die Reaktionszeit?",
+     "Warum reagiert der Fahrer langsamer?",
+     "Wann ist das Gehirn ausgereift?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Droge.",
+     "Beschreibe den Wirkort.",
+     "Beschreibe die Wirkung.",
+     "Zum Schluss: Nenne Risiken."
+    ],
+    "answers": [
+     "an den Synapsen",
+     "Dopamin",
+     "sie verlängert sich",
+     "Alkohol hemmt die Signalübertragung",
+     "mit etwa 25 Jahren"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Hormone als Botenstoffe",
+    "theory": "Hormone sind Botenstoffe, die von Hormondrüsen ins Blut abgegeben werden und an bestimmten Zielzellen wirken. Sie passen wie ein Schlüssel ins Schloss zu Rezeptoren dieser Zellen. Hormone wirken langsamer, aber länger als Nervensignale. Wichtige Drüsen sind Hypophyse, Schilddrüse, Bauchspeicheldrüse, Nebennieren und Geschlechtsdrüsen. Die Hypophyse steuert viele andere Drüsen.",
+    "sample": "In einer Schrecksituation schütten die Nebennieren Adrenalin aus.",
+    "worked": "Herzschlag und Atmung beschleunigen sich, Zucker wird ins Blut freigesetzt. Der Körper ist bereit zu Flucht oder Kampf.",
+    "exercises": [
+     "Vergleiche Nerven- und Hormonsystem.",
+     "Ordne fünf Hormone ihren Drüsen zu.",
+     "Erkläre das Schlüssel-Schloss-Prinzip bei Hormonen.",
+     "Welche Wirkungen hat Adrenalin?",
+     "Warum heißt die Hypophyse Steuerzentrale?"
+    ],
+    "test": [
+     "Wohin geben Hormondrüsen ihre Hormone ab?",
+     "Wo wirken Hormone?",
+     "Welches Hormon wirkt bei Schreck?",
+     "Wie wirkt Adrenalin auf das Herz?",
+     "Welche Drüse steuert viele andere?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Drüse.",
+     "Danach: Nenne das Hormon.",
+     "Nenne die Zielzellen.",
+     "Beschreibe die Wirkung."
+    ],
+    "answers": [
+     "ins Blut",
+     "an Zielzellen mit passenden Rezeptoren",
+     "Adrenalin",
+     "es schlägt schneller",
+     "die Hypophyse"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Regulation des Blutzuckers",
+    "theory": "Der Blutzuckerspiegel wird in engen Grenzen gehalten. Nach einer Mahlzeit steigt er; die Bauchspeicheldrüse schüttet Insulin aus, das Zellen zur Aufnahme von Zucker veranlasst und Leber und Muskeln Glykogen speichern lässt. Sinkt der Spiegel, schüttet sie Glukagon aus, das Zucker aus der Leber freisetzt. Insulin und Glukagon sind Gegenspieler in einem Regelkreis.",
+    "sample": "Nach einem Teller Nudeln steigt der Blutzucker deutlich an.",
+    "worked": "Insulin wird ausgeschüttet, Zellen nehmen Zucker auf, der Spiegel sinkt nach etwa zwei Stunden wieder auf den Normalwert.",
+    "exercises": [
+     "Zeichne den Regelkreis des Blutzuckers.",
+     "Vergleiche Insulin und Glukagon.",
+     "Werte eine Blutzuckerkurve nach einer Mahlzeit aus.",
+     "Was ist Glykogen?",
+     "Warum ist ein konstanter Blutzucker wichtig?"
+    ],
+    "test": [
+     "Wo werden Insulin und Glukagon gebildet?",
+     "Was bewirkt Insulin?",
+     "Was bewirkt Glukagon?",
+     "Warum sinkt der Blutzucker nach den Nudeln wieder?",
+     "Wo wird Glykogen gespeichert?"
+    ],
+    "steps": [
+     "Beschreibe die Abweichung vom Sollwert.",
+     "Nenne das ausgeschüttete Hormon.",
+     "Beschreibe seine Wirkung.",
+     "Beschreibe die Rückkehr zum Sollwert."
+    ],
+    "answers": [
+     "in der Bauchspeicheldrüse",
+     "Zellen nehmen Zucker auf",
+     "Zucker wird aus der Leber freigesetzt",
+     "Insulin lässt Zellen Zucker aufnehmen",
+     "in Leber und Muskeln"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Diabetes mellitus",
+    "theory": "Bei Diabetes ist die Regulation des Blutzuckers gestört. Bei Typ-1-Diabetes zerstört das Immunsystem die insulinbildenden Zellen; Betroffene müssen Insulin spritzen. Bei Typ-2-Diabetes reagieren die Zellen schlecht auf Insulin; Übergewicht und Bewegungsmangel sind Risikofaktoren. Dauerhaft hoher Blutzucker schädigt Gefäße, Augen, Nieren und Nerven. Ernährung, Bewegung und Medikamente helfen.",
+    "sample": "Ein Jugendlicher mit Typ-1-Diabetes misst vor dem Sport seinen Blutzucker.",
+    "worked": "Weil Sport Zucker verbraucht, isst er vorher etwas oder spritzt weniger Insulin. So vermeidet er eine Unterzuckerung.",
+    "exercises": [
+     "Vergleiche Typ-1- und Typ-2-Diabetes.",
+     "Welche Folgen hat dauerhaft hoher Blutzucker?",
+     "Wie kann man Typ-2-Diabetes vorbeugen?",
+     "Was ist eine Unterzuckerung?",
+     "Wie hilft eine Insulinpumpe?"
+    ],
+    "test": [
+     "Was fehlt bei Typ-1-Diabetes?",
+     "Was ist bei Typ-2-Diabetes gestört?",
+     "Nenne einen Risikofaktor für Typ 2.",
+     "Warum isst der Jugendliche vor dem Sport etwas?",
+     "Welche Organe schädigt hoher Blutzucker?"
+    ],
+    "steps": [
+     "Nenne den Diabetestyp.",
+     "Beschreibe die Ursache.",
+     "Beschreibe die Folgen.",
+     "Nenne Behandlung und Vorbeugung."
+    ],
+    "answers": [
+     "Insulin",
+     "die Zellen reagieren schlecht auf Insulin",
+     "Übergewicht",
+     "um eine Unterzuckerung zu vermeiden",
+     "Gefäße, Augen, Nieren und Nerven"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Hormone und Pubertät",
+    "theory": "Die Pubertät wird durch Hormone ausgelöst. Der Hypothalamus regt die Hypophyse an, die Hormone FSH und LH auszuschütten. Diese bringen Eierstöcke und Hoden dazu, Östrogen, Progesteron und Testosteron zu bilden. Diese Geschlechtshormone bewirken die körperlichen Veränderungen und steuern den Menstruationszyklus. Ein Regelkreis mit negativer Rückkopplung hält die Hormonspiegel im Gleichgewicht.",
+    "sample": "Im Zyklus steigt der Östrogenspiegel kurz vor der Mitte stark an.",
+    "worked": "Das löst eine LH-Ausschüttung aus, die den Eisprung bewirkt. Danach bereitet Progesteron die Gebärmutter auf eine Einnistung vor.",
+    "exercises": [
+     "Zeichne die Hormonkette Hypothalamus–Hypophyse–Keimdrüse.",
+     "Welche Wirkungen hat Testosteron?",
+     "Erkläre die Rolle von LH beim Eisprung.",
+     "Was ist negative Rückkopplung?",
+     "Wie wirkt die Pille als Verhütungsmittel?"
+    ],
+    "test": [
+     "Was löst die Pubertät aus?",
+     "Welche Drüse bildet FSH und LH?",
+     "Welche Hormone bilden die Eierstöcke?",
+     "Was löst den Eisprung aus?",
+     "Was bewirkt Progesteron?"
+    ],
+    "steps": [
+     "Beginne beim Hypothalamus.",
+     "Nenne die Hypophysenhormone.",
+     "Nenne die Geschlechtshormone.",
+     "Beschreibe ihre Wirkungen."
+    ],
+    "answers": [
+     "Hormone",
+     "die Hypophyse",
+     "Östrogen und Progesteron",
+     "eine LH-Ausschüttung",
+     "es bereitet die Gebärmutter auf eine Einnistung vor"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Stress",
+    "theory": "Stress ist eine Reaktion des Körpers auf Belastungen. Kurzfristig schütten die Nebennieren Adrenalin aus, längerfristig Cortisol; der Körper wird leistungsbereit. Positiver Stress kann anspornen. Dauerstress ohne Erholung schwächt jedoch das Immunsystem und kann zu Schlafstörungen, Kopfschmerzen und Erschöpfung führen. Bewegung, Pausen, Planung und soziale Kontakte helfen beim Abbau.",
+    "sample": "Eine Schülerin hat in einer Woche vier Klassenarbeiten und schläft schlecht.",
+    "worked": "Der Cortisolspiegel bleibt hoch, sie wird anfälliger für Erkältungen. Ein Lernplan und Sport verringern die Belastung.",
+    "exercises": [
+     "Beschreibe die körperliche Stressreaktion.",
+     "Unterscheide positiven und negativen Stress.",
+     "Erstelle einen Lernplan für eine Prüfungswoche.",
+     "Nenne fünf Methoden zum Stressabbau.",
+     "Warum schwächt Dauerstress die Abwehr?"
+    ],
+    "test": [
+     "Welche Hormone werden bei Stress ausgeschüttet?",
+     "Was bewirkt Stress kurzfristig?",
+     "Welche Folgen hat Dauerstress?",
+     "Warum wird die Schülerin häufiger krank?",
+     "Was hilft beim Stressabbau?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Stressor.",
+     "Beschreibe die Reaktion des Körpers.",
+     "Danach: Bewerte die Dauer.",
+     "Wähle Bewältigungsstrategien."
+    ],
+    "answers": [
+     "Adrenalin und Cortisol",
+     "Leistungsbereitschaft",
+     "geschwächtes Immunsystem und Erschöpfung",
+     "ihr Cortisolspiegel bleibt hoch",
+     "Bewegung, Pausen und Planung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Chromosomen und DNA",
+    "theory": "Die Erbinformation liegt im Zellkern auf Chromosomen. Sie bestehen aus DNA, einem langen Molekül in Form einer Doppelhelix. Abschnitte der DNA, die Information für ein Merkmal tragen, heißen Gene. Der Mensch hat 46 Chromosomen, 23 Paare; je ein Chromosom jedes Paares stammt von Mutter und Vater. Das 23. Paar bestimmt das Geschlecht: XX bei Frauen, XY bei Männern.",
+    "sample": "Ein Karyogramm zeigt 22 Chromosomenpaare und ein X- und ein Y-Chromosom.",
+    "worked": "Es sind insgesamt 46 Chromosomen, darunter XY. Das Karyogramm stammt von einem Mann.",
+    "exercises": [
+     "Erkläre die Begriffe Chromosom, DNA und Gen.",
+     "Werte ein Karyogramm aus.",
+     "Warum hat man von jedem Chromosom zwei?",
+     "Wie wird das Geschlecht vererbt?",
+     "Isoliere DNA aus einer Tomate."
+    ],
+    "test": [
+     "Wo liegt die Erbinformation?",
+     "Woraus bestehen Chromosomen?",
+     "Was ist ein Gen?",
+     "Von wem stammt das Karyogramm im Beispiel?",
+     "Wie viele Chromosomen hat der Mensch?"
+    ],
+    "steps": [
+     "Zähle die Chromosomen.",
+     "Ordne sie zu Paaren.",
+     "Prüfe die Geschlechtschromosomen.",
+     "Ziehe eine Schlussfolgerung."
+    ],
+    "answers": [
+     "auf den Chromosomen im Zellkern",
+     "aus DNA",
+     "ein DNA-Abschnitt für ein Merkmal",
+     "von einem Mann",
+     "46"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Mitose und Meiose",
+    "theory": "Bei der Mitose teilt sich eine Körperzelle in zwei erbgleiche Tochterzellen mit je 46 Chromosomen; so wachsen wir und heilen Wunden. Vorher wird die DNA verdoppelt. Bei der Meiose entstehen Keimzellen (Eizellen, Spermien) mit nur 23 Chromosomen. Bei der Befruchtung verschmelzen zwei Keimzellen, und die Zygote hat wieder 46. Durch die Meiose wird das Erbgut neu kombiniert.",
+    "sample": "Geschwister derselben Eltern sehen unterschiedlich aus.",
+    "worked": "Bei der Meiose werden die Chromosomen zufällig verteilt. Jede Keimzelle hat eine andere Kombination, deshalb sind Geschwister verschieden (außer eineiigen Zwillingen).",
+    "exercises": [
+     "Vergleiche Mitose und Meiose in einer Tabelle.",
+     "Warum haben Keimzellen nur 23 Chromosomen?",
+     "Warum heilt eine Schürfwunde in wenigen Tagen?",
+     "Warum sind Geschwister verschieden?",
+     "Was passiert vor der Mitose mit der DNA?"
+    ],
+    "test": [
+     "Wie viele Chromosomen hat eine Tochterzelle nach der Mitose?",
+     "Was entsteht bei der Meiose?",
+     "Wie viele Chromosomen hat eine Keimzelle?",
+     "Warum sehen Geschwister unterschiedlich aus?",
+     "Wozu dient die Mitose?"
+    ],
+    "steps": [
+     "Nenne die Ausgangszelle.",
+     "Nenne die Art der Teilung.",
+     "Nenne die Chromosomenzahl danach.",
+     "Zum Schluss: Nenne die Aufgabe."
+    ],
+    "answers": [
+     "46",
+     "Keimzellen",
+     "23",
+     "das Erbgut wird neu kombiniert",
+     "Wachstum und Wundheilung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Die Mendelschen Regeln",
+    "theory": "Gregor Mendel kreuzte Erbsen und fand Regeln der Vererbung. Jedes Merkmal wird von zwei Erbanlagen (Allelen) bestimmt. Ein dominantes Allel setzt sich gegen ein rezessives durch. Kreuzt man reinerbige Eltern, sind alle Nachkommen der ersten Generation gleich (Uniformitätsregel). In der zweiten Generation spalten die Merkmale im Verhältnis 3:1 auf (Spaltungsregel). Ein Kreuzungsschema veranschaulicht das.",
+    "sample": "Rot blühende (RR) und weiß blühende (rr) Erbsen werden gekreuzt; Rot ist dominant.",
+    "worked": "Alle Nachkommen sind Rr und rot. Kreuzt man diese untereinander, entstehen RR, Rr, Rr, rr: drei rote und eine weiße Pflanze.",
+    "exercises": [
+     "Zeichne das Kreuzungsschema für die zweite Generation.",
+     "Was bedeutet dominant und rezessiv?",
+     "Was bedeutet reinerbig und mischerbig?",
+     "Wie viele weiße Pflanzen erwartest du unter 400 Nachkommen der zweiten Generation?",
+     "Formuliere die Uniformitätsregel."
+    ],
+    "test": [
+     "Wer entdeckte die Vererbungsregeln?",
+     "Was ist ein Allel?",
+     "Wie sehen die Nachkommen der ersten Generation aus?",
+     "In welchem Verhältnis spaltet die zweite Generation auf?",
+     "Welcher Genotyp ist weiß?"
+    ],
+    "steps": [
+     "Notiere die Genotypen der Eltern.",
+     "Bilde die Keimzellen.",
+     "Kombiniere im Kreuzungsschema.",
+     "Bestimme die Verhältnisse."
+    ],
+    "answers": [
+     "Gregor Mendel",
+     "eine Variante einer Erbanlage",
+     "alle gleich",
+     "3:1",
+     "rr"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Vererbung beim Menschen",
+    "theory": "Auch beim Menschen werden Merkmale nach Regeln vererbt, etwa die Blutgruppen oder die Fähigkeit, die Zunge zu rollen. Mit Stammbäumen untersucht man, wie ein Merkmal in Familien auftritt. Viele Merkmale wie Körpergröße hängen von mehreren Genen und von der Umwelt ab. Bei den Blutgruppen sind A und B dominant über 0 und untereinander gleichwertig (kodominant).",
+    "sample": "Eine Mutter hat Blutgruppe A (Genotyp A0), der Vater B (B0).",
+    "worked": "Ihre Kinder können A0, B0, AB oder 00 sein. Alle vier Blutgruppen sind möglich.",
+    "exercises": [
+     "Zeichne einen Stammbaum deiner Familie für ein Merkmal.",
+     "Welche Blutgruppen können Kinder von 00 und AB haben?",
+     "Warum hängt Körpergröße auch von der Umwelt ab?",
+     "Erkläre Kodominanz bei den Blutgruppen.",
+     "Werte einen Stammbaum aus."
+    ],
+    "test": [
+     "Wozu dienen Stammbäume?",
+     "Welche Blutgruppen sind dominant über 0?",
+     "Welche Blutgruppen sind im Beispiel möglich?",
+     "Was bedeutet kodominant?",
+     "Wovon hängt Körpergröße ab?"
+    ],
+    "steps": [
+     "Notiere die Genotypen der Eltern.",
+     "Bilde die möglichen Keimzellen.",
+     "Kombiniere die Keimzellen in einem Schema.",
+     "Nenne die möglichen Blutgruppen."
+    ],
+    "answers": [
+     "um Vererbung in Familien zu untersuchen",
+     "A und B",
+     "A, B, AB und 0",
+     "beide Allele zeigen sich gleichzeitig",
+     "von Genen und Umwelt"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Mutationen und Erbkrankheiten",
+    "theory": "Eine Mutation ist eine Veränderung der Erbinformation. Sie kann einzelne Gene, ganze Chromosomen oder die Chromosomenzahl betreffen. Ursachen sind Fehler beim Kopieren oder UV-Strahlung und Chemikalien. Manche Mutationen verursachen Krankheiten, etwa Mukoviszidose (rezessiv vererbt) oder das Down-Syndrom (Trisomie 21: das Chromosom 21 liegt dreifach vor). Mutationen sind auch die Grundlage der Vielfalt.",
+    "sample": "Zwei gesunde Eltern bekommen ein Kind mit Mukoviszidose.",
+    "worked": "Beide sind mischerbig (Aa) und tragen das rezessive Allel. Das Kind hat aa; die Wahrscheinlichkeit dafür betrug 25 %.",
+    "exercises": [
+     "Unterscheide Gen-, Chromosomen- und Genommutation.",
+     "Erkläre die Vererbung der Mukoviszidose mit einem Kreuzungsschema.",
+     "Was ist Trisomie 21?",
+     "Nenne Ursachen für Mutationen.",
+     "Warum sind Mutationen auch nützlich?"
+    ],
+    "test": [
+     "Was ist eine Mutation?",
+     "Wie wird Mukoviszidose vererbt?",
+     "Welche Genotypen haben die Eltern im Beispiel?",
+     "Was liegt bei Trisomie 21 vor?",
+     "Nenne eine Ursache für Mutationen."
+    ],
+    "steps": [
+     "Bestimme die Genotypen der Eltern.",
+     "Bilde die Keimzellen.",
+     "Kombiniere im Schema.",
+     "Berechne die Wahrscheinlichkeit."
+    ],
+    "answers": [
+     "eine Veränderung der Erbinformation",
+     "rezessiv",
+     "beide Aa",
+     "Chromosom 21 dreifach",
+     "zum Beispiel UV-Strahlung"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Belege für die Evolution",
+    "theory": "Evolution ist die Entwicklung der Lebewesen über lange Zeiträume. Belege sind Fossilien, die zeigen, dass früher andere Arten lebten; homologe Organe, die trotz unterschiedlicher Funktion den gleichen Grundbauplan haben, etwa Arm, Flügel und Flosse; Rudimente wie das Steißbein; sowie Ähnlichkeiten in der DNA. Je ähnlicher die DNA zweier Arten, desto näher sind sie verwandt.",
+    "sample": "Der Urvogel Archaeopteryx hatte Federn, aber auch Zähne und eine Schwanzwirbelsäule.",
+    "worked": "Er vereint Merkmale von Reptilien und Vögeln. Er ist ein Brückentier und zeigt, dass Vögel von Reptilien abstammen.",
+    "exercises": [
+     "Nenne vier Belege für die Evolution.",
+     "Erkläre homologe Organe an einem Beispiel.",
+     "Was ist ein Rudiment?",
+     "Was zeigt der Archaeopteryx?",
+     "Wie entstehen Fossilien?"
+    ],
+    "test": [
+     "Was ist Evolution?",
+     "Was sind homologe Organe?",
+     "Nenne ein Rudiment beim Menschen.",
+     "Welche Merkmale hatte der Archaeopteryx?",
+     "Was zeigt eine große Ähnlichkeit der DNA?"
+    ],
+    "steps": [
+     "Zuerst: Nenne den Beleg.",
+     "Beschreibe ein Beispiel.",
+     "Erkläre, was es zeigt.",
+     "Ordne es in die Evolution ein."
+    ],
+    "answers": [
+     "die Entwicklung der Lebewesen über lange Zeit",
+     "Organe mit gleichem Grundbauplan",
+     "das Steißbein",
+     "Federn, Zähne und Schwanzwirbelsäule",
+     "eine nahe Verwandtschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Darwins Evolutionstheorie",
+    "theory": "Charles Darwin erklärte 1859 die Evolution durch natürliche Selektion. Lebewesen erzeugen mehr Nachkommen als überleben können. Die Nachkommen unterscheiden sich (Variation), und diese Unterschiede sind teilweise erblich. Individuen, die besser an die Umwelt angepasst sind, überleben häufiger und haben mehr Nachkommen. So verändern sich Arten über viele Generationen.",
+    "sample": "In Industriegebieten Englands wurden helle Birkenspanner im 19. Jahrhundert selten, dunkle häufig.",
+    "worked": "Auf rußgeschwärzten Stämmen fielen helle Falter Vögeln eher auf. Dunkle überlebten häufiger und vermehrten sich.",
+    "exercises": [
+     "Erkläre die Evolution nach Darwin in vier Schritten.",
+     "Erkläre den Industriemelanismus beim Birkenspanner.",
+     "Warum ist Variation wichtig?",
+     "Wie entstehen antibiotikaresistente Bakterien?",
+     "Vergleiche Darwins Erklärung mit der Lamarcks."
+    ],
+    "test": [
+     "Wann veröffentlichte Darwin seine Theorie?",
+     "Was ist natürliche Selektion?",
+     "Was bedeutet Variation?",
+     "Warum wurden dunkle Birkenspanner häufiger?",
+     "Was müssen Unterschiede sein, damit Selektion wirkt?"
+    ],
+    "steps": [
+     "Beschreibe die Überproduktion.",
+     "Beschreibe die Variation.",
+     "Beschreibe die Selektion.",
+     "Beschreibe die Veränderung über Generationen."
+    ],
+    "answers": [
+     "1859",
+     "besser angepasste Individuen überleben häufiger",
+     "Unterschiede zwischen Individuen",
+     "sie waren auf Ruß getarnt",
+     "erblich"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Artbildung",
+    "theory": "Eine Art umfasst Lebewesen, die sich miteinander fortpflanzen und fruchtbare Nachkommen haben. Neue Arten entstehen oft, wenn Populationen räumlich getrennt werden, etwa durch Gebirge, Meere oder Flüsse. In jeder Teilpopulation verändern Mutationen und Selektion das Erbgut unterschiedlich. Nach langer Zeit können sich die Populationen nicht mehr fortpflanzen: Es sind zwei Arten entstanden.",
+    "sample": "Auf den Galapagos-Inseln leben verschiedene Finkenarten mit unterschiedlichen Schnäbeln.",
+    "worked": "Sie stammen von einer Vorfahrenart vom Festland ab. Auf den Inseln passten sie sich an verschiedene Nahrung an und bildeten neue Arten.",
+    "exercises": [
+     "Definiere den Begriff Art.",
+     "Erkläre die Entstehung neuer Arten durch räumliche Trennung.",
+     "Erkläre die Vielfalt der Darwinfinken.",
+     "Sind Pferd und Esel eine Art?",
+     "Was ist eine Population?"
+    ],
+    "test": [
+     "Was ist eine Art?",
+     "Wodurch entstehen neue Arten oft?",
+     "Woher stammen die Darwinfinken?",
+     "Woran sind ihre Schnäbel angepasst?",
+     "Warum sind Pferd und Esel verschiedene Arten?"
+    ],
+    "steps": [
+     "Beschreibe die Trennung.",
+     "Beschreibe unterschiedliche Veränderungen.",
+     "Beschreibe die Fortpflanzungsbarriere.",
+     "Formuliere das Ergebnis."
+    ],
+    "answers": [
+     "Lebewesen mit fruchtbaren gemeinsamen Nachkommen",
+     "durch räumliche Trennung",
+     "von einer Festlandart",
+     "an verschiedene Nahrung",
+     "ihre Nachkommen sind unfruchtbar"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Evolution des Menschen",
+    "theory": "Der Mensch und die heutigen Menschenaffen haben gemeinsame Vorfahren, die vor etwa 6 bis 7 Millionen Jahren in Afrika lebten. Wichtige Schritte waren der aufrechte Gang (Australopithecus), die Herstellung von Werkzeugen und die Vergrößerung des Gehirns (Homo erectus) und schließlich der moderne Mensch Homo sapiens vor etwa 300000 Jahren. Er breitete sich von Afrika über die Welt aus und traf auf den Neandertaler.",
+    "sample": "Das Skelett \"Lucy\" ist etwa 3,2 Millionen Jahre alt.",
+    "worked": "Ihr Becken zeigt den aufrechten Gang, ihr Gehirn war aber noch klein wie das eines Schimpansen. Der aufrechte Gang kam vor dem großen Gehirn.",
+    "exercises": [
+     "Erstelle eine Zeitleiste der Menschwerdung.",
+     "Vergleiche Skelett von Schimpanse und Mensch.",
+     "Was zeigt das Skelett Lucy?",
+     "Wo entstand der moderne Mensch?",
+     "Wer war der Neandertaler?"
+    ],
+    "test": [
+     "Wo lebten die gemeinsamen Vorfahren von Mensch und Menschenaffen?",
+     "Was zeigt Lucys Becken?",
+     "Wann entstand Homo sapiens?",
+     "Welche Art hatte schon Werkzeuge und ein größeres Gehirn?",
+     "Welche Menschenart traf Homo sapiens in Europa?"
+    ],
+    "steps": [
+     "Zuerst: Nenne die Art.",
+     "Danach: Nenne ihr Alter.",
+     "Nenne neue Merkmale.",
+     "Ordne sie in die Zeitleiste ein."
+    ],
+    "answers": [
+     "in Afrika",
+     "den aufrechten Gang",
+     "vor etwa 300000 Jahren",
+     "Homo erectus",
+     "den Neandertaler"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l25": {
+   "de": {
+    "title": "Evolution heute",
+    "theory": "Evolution findet auch heute statt und lässt sich beobachten. Bakterien werden gegen Antibiotika resistent, Insekten gegen Pestizide. Durch Züchtung hat der Mensch aus Wildformen Haustiere und Kulturpflanzen geformt (künstliche Selektion). Auch der Klimawandel wirkt als Selektionsfaktor. Die Evolutionstheorie ist eine gut belegte wissenschaftliche Theorie, die die Vielfalt des Lebens erklärt.",
+    "sample": "Ein Patient nimmt ein Antibiotikum nur drei statt sieben Tage.",
+    "worked": "Die empfindlichen Bakterien sterben, die widerstandsfähigsten überleben und vermehren sich. So können resistente Stämme entstehen.",
+    "exercises": [
+     "Erkläre die Entstehung von Antibiotikaresistenzen.",
+     "Vergleiche natürliche und künstliche Selektion.",
+     "Wie entstanden verschiedene Kohlsorten aus dem Wildkohl?",
+     "Warum soll man Antibiotika vollständig einnehmen?",
+     "Nenne ein Beispiel für Evolution in der Gegenwart."
+    ],
+    "test": [
+     "Wie entstehen resistente Bakterien?",
+     "Was ist künstliche Selektion?",
+     "Warum ist der kurze Antibiotikagebrauch gefährlich?",
+     "Welcher Umweltfaktor wirkt heute als Selektionsfaktor?",
+     "Ist die Evolutionstheorie gut belegt?"
+    ],
+    "steps": [
+     "Nenne die Ausgangspopulation.",
+     "Nenne den Selektionsfaktor.",
+     "Beschreibe, wer überlebt.",
+     "Beschreibe die Veränderung."
+    ],
+    "answers": [
+     "durch Selektion widerstandsfähiger Bakterien",
+     "Auswahl durch den Menschen bei der Zucht",
+     "die widerstandsfähigsten Bakterien überleben",
+     "der Klimawandel",
+     "ja"
+    ]
+   }
+  }
+ }
+}

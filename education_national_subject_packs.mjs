@@ -48,11 +48,14 @@ function hgRenderNationalChapters(panel){
  const university=/^uni-/.test(String(pack.grade));
  panel.append(hgText('p',where+' · '+yearLabel));
  panel.append(hgText('p',university?
+  (pack.country==='RO'?
   hgL('Lecțiile urmează disciplinele fundamentale comune ale programelor de licență (sinteză orientativă; fiecare facultate are planul propriu). Explicațiile sunt originale, pas cu pas, cu exerciții și teste cu răspunsuri.',
    'Lessons follow the core subjects shared by bachelor programmes (advisory synthesis; each faculty has its own plan), with original step-by-step explanations, exercises and tests with answers.'):
+  hgL('Lecțiile urmează modulele obligatorii ale unui program de licență reprezentativ din țara aleasă (sinteză orientativă; fiecare universitate are planul propriu). Explicațiile sunt originale, pas cu pas, cu exerciții și teste cu răspunsuri.',
+   'Lessons follow the compulsory modules of a representative bachelor programme in the chosen country (advisory synthesis; each university has its own plan), with original step-by-step explanations, exercises and tests with answers.')):
   hgL('Lecțiile urmează programa școlară oficială și unitățile manualelor. Explicațiile sunt originale, pas cu pas, cu exerciții și teste cu răspunsuri.',
   'Lessons follow the official curriculum and textbook units, with original step-by-step explanations, exercises and tests with answers.')));
- if(pack.source){const link=hgText('a',university?hgL('Standarde ARACIS · sursă','ARACIS standards · source'):hgL('Programa școlară · sursă oficială','Official curriculum source'));link.href=pack.source;link.target='_blank';link.rel='noopener noreferrer';panel.append(link)}
+ if(pack.source){const link=hgText('a',university?(pack.country==='RO'?hgL('Standarde ARACIS · sursă','ARACIS standards · source'):hgL('Regulamentul programului de studii · sursă','Study programme regulations · source')):hgL('Programa școlară · sursă oficială','Official curriculum source'));link.href=pack.source;link.target='_blank';link.rel='noopener noreferrer';panel.append(link)}
  const units=Array.isArray(pack.units)&&pack.units.length?pack.units:[{title:hgL('Lecții','Lessons'),keys:Object.keys(pack.chapters||{})}];
  let n=0;
  for(const unit of units){

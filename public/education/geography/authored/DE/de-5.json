@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "5",
+ "version": "c65965ceb5838ce9600ad8f97e7b29077fb3e20a5a3d60d10b27c8442f9c5527",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 5/6: Orientierung auf der Erde, Umgang mit Karten und Atlas, Deutschland und Hessen im Überblick, Leben in Stadt und Land, Wetter; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 5",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Orientierung auf der Erde",
+   "keys": [
+    "eu-year-de-lower-5-l01",
+    "eu-year-de-lower-5-l02",
+    "eu-year-de-lower-5-l03",
+    "eu-year-de-lower-5-l04"
+   ]
+  },
+  {
+   "title": "Karten lesen",
+   "keys": [
+    "eu-year-de-lower-5-l05",
+    "eu-year-de-lower-5-l06",
+    "eu-year-de-lower-5-l07",
+    "eu-year-de-lower-5-l08",
+    "eu-year-de-lower-5-l09"
+   ]
+  },
+  {
+   "title": "Deutschland und Hessen",
+   "keys": [
+    "eu-year-de-lower-5-l10",
+    "eu-year-de-lower-5-l11",
+    "eu-year-de-lower-5-l12",
+    "eu-year-de-lower-5-l13",
+    "eu-year-de-lower-5-l14",
+    "eu-year-de-lower-5-l15",
+    "eu-year-de-lower-5-l16",
+    "eu-year-de-lower-5-l17"
+   ]
+  },
+  {
+   "title": "Leben in Stadt und Land",
+   "keys": [
+    "eu-year-de-lower-5-l18",
+    "eu-year-de-lower-5-l19",
+    "eu-year-de-lower-5-l20",
+    "eu-year-de-lower-5-l21"
+   ]
+  },
+  {
+   "title": "Wetter",
+   "keys": [
+    "eu-year-de-lower-5-l22",
+    "eu-year-de-lower-5-l23",
+    "eu-year-de-lower-5-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-5-l01": {
+   "de": {
+    "title": "Der Globus: ein Modell der Erde",
+    "theory": "Der Globus ist ein verkleinertes Modell der Erde. Er zeigt Formen, Größen und Lagen von Kontinenten und Ozeanen ohne Verzerrung. Die Erde dreht sich um ihre Achse, die durch Nord- und Südpol geht. Der Äquator teilt die Erde in Nord- und Südhalbkugel. Etwa 71 Prozent der Erdoberfläche sind mit Wasser bedeckt.",
+    "sample": "Dreht man den Globus, sieht man auf einer Seite fast nur den Pazifischen Ozean.",
+    "worked": "Das zeigt, wie groß der Pazifik ist: Er ist größer als alle Kontinente zusammen. Ein Globus macht solche Größenverhältnisse sichtbar.",
+    "exercises": [
+     "Erkläre, warum ein Globus die Erde besser darstellt als eine Karte.",
+     "Zeige am Globus Nordpol, Südpol und Äquator.",
+     "Wie viel Prozent der Erde sind Wasser?",
+     "Was ist die Erdachse?",
+     "Nenne einen Nachteil des Globus gegenüber einer Karte."
+    ],
+    "test": [
+     "Was ist ein Globus?",
+     "Welche Linie teilt die Erde in zwei Halbkugeln?",
+     "Durch welche Punkte verläuft die Erdachse?",
+     "Welcher Ozean ist der größte?",
+     "Ist ein Globus verzerrt?"
+    ],
+    "steps": [
+     "Beschreibe, was ein Modell ist.",
+     "Zeige Pole und Äquator am Globus.",
+     "Vergleiche Land- und Wasserflächen.",
+     "Nenne Vor- und Nachteile des Globus."
+    ],
+    "answers": [
+     "ein verkleinertes Modell der Erde",
+     "der Äquator",
+     "durch Nord- und Südpol",
+     "der Pazifische Ozean",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l02": {
+   "de": {
+    "title": "Kontinente und Ozeane",
+    "theory": "Die Erde hat sieben Kontinente: Asien, Afrika, Nordamerika, Südamerika, Antarktika, Europa und Australien (mit Ozeanien). Asien ist der größte. Die drei großen Ozeane sind Pazifik, Atlantik und Indischer Ozean. Europa und Asien bilden zusammen die Landmasse Eurasien; die Grenze verläuft am Ural.",
+    "sample": "Ein Merksatz hilft: Asiens Affen naschen süße Ananas, essen Äpfel.",
+    "worked": "Die Anfangsbuchstaben stehen für Asien, Afrika, Nordamerika, Südamerika, Antarktika, Europa und Australien, geordnet nach Größe.",
+    "exercises": [
+     "Nenne die sieben Kontinente nach ihrer Größe.",
+     "Zeichne eine einfache Weltkarte mit Kontinenten und Ozeanen.",
+     "Wo verläuft die Grenze zwischen Europa und Asien?",
+     "Welche Kontinente grenzen an den Atlantik?",
+     "Auf welchem Kontinent liegt Deutschland?"
+    ],
+    "test": [
+     "Wie viele Kontinente gibt es?",
+     "Welcher Kontinent ist der größte?",
+     "Nenne die drei großen Ozeane.",
+     "Was ist Eurasien?",
+     "Welcher Kontinent liegt am Südpol?"
+    ],
+    "steps": [
+     "Zähle die Kontinente auf.",
+     "Ordne sie nach Größe.",
+     "Ordne die Ozeane zu.",
+     "Zeige Grenzen auf der Karte."
+    ],
+    "answers": [
+     "sieben",
+     "Asien",
+     "Pazifik, Atlantik und Indischer Ozean",
+     "die gemeinsame Landmasse von Europa und Asien",
+     "Antarktika"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l03": {
+   "de": {
+    "title": "Das Gradnetz der Erde",
+    "theory": "Damit man jeden Ort finden kann, ist die Erde mit einem Gradnetz überzogen. Breitenkreise verlaufen parallel zum Äquator (0°) bis zu den Polen (90° N und 90° S). Längenhalbkreise (Meridiane) verlaufen von Pol zu Pol; der Nullmeridian geht durch Greenwich bei London. Jeder Ort hat eine geographische Breite und Länge.",
+    "sample": "Frankfurt am Main liegt bei etwa 50° nördlicher Breite und 9° östlicher Länge.",
+    "worked": "Mit diesen beiden Angaben lässt sich Frankfurt auf jedem Globus und in jedem Atlas eindeutig finden.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Breitenkreisen und Längenhalbkreisen.",
+     "Bestimme die Lage von Berlin im Gradnetz mit dem Atlas.",
+     "Welche Stadt liegt bei 0° Länge?",
+     "Finde einen Ort auf 0° Breite.",
+     "Warum braucht man zwei Angaben, um einen Ort zu finden?"
+    ],
+    "test": [
+     "Welcher Breitenkreis ist der Äquator?",
+     "Durch welchen Ort verläuft der Nullmeridian?",
+     "Bei welcher Breite liegen die Pole?",
+     "Wie verlaufen Längenhalbkreise?",
+     "Auf welcher Breite liegt Frankfurt etwa?"
+    ],
+    "steps": [
+     "Suche den Ort auf der Karte.",
+     "Lies die Breite am Rand ab.",
+     "Lies die Länge oben oder unten ab.",
+     "Notiere beide Angaben mit Himmelsrichtung."
+    ],
+    "answers": [
+     "der Breitenkreis 0°",
+     "durch Greenwich bei London",
+     "bei 90°",
+     "von Pol zu Pol",
+     "bei etwa 50° Nord"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l04": {
+   "de": {
+    "title": "Himmelsrichtungen und Kompass",
+    "theory": "Die vier Haupthimmelsrichtungen sind Norden, Osten, Süden und Westen. Dazwischen liegen Nordosten, Südosten, Südwesten und Nordwesten. Der Kompass zeigt mit seiner Magnetnadel nach Norden. Ohne Kompass hilft die Sonne: Sie steht mittags im Süden. Auf Karten ist Norden meist oben.",
+    "sample": "Die Sonne geht im Osten auf und im Westen unter.",
+    "worked": "Wer morgens zur aufgehenden Sonne schaut, blickt nach Osten. Rechts ist dann Süden, links Norden.",
+    "exercises": [
+     "Zeichne eine Windrose mit acht Himmelsrichtungen.",
+     "Bestimme mit der Sonne die Himmelsrichtungen auf dem Schulhof.",
+     "In welche Richtung zeigt die Kompassnadel?",
+     "Wo steht die Sonne am Mittag?",
+     "Beschreibe den Weg von deiner Schule zum Bahnhof mit Himmelsrichtungen."
+    ],
+    "test": [
+     "Nenne die vier Haupthimmelsrichtungen.",
+     "Wo geht die Sonne auf?",
+     "Wohin zeigt die Kompassnadel?",
+     "Wo ist auf Karten meist Norden?",
+     "Wo geht die Sonne unter?"
+    ],
+    "steps": [
+     "Suche einen festen Bezugspunkt.",
+     "Bestimme Norden mit dem Kompass.",
+     "Leite die anderen Richtungen ab.",
+     "Beschreibe Wege mit Himmelsrichtungen."
+    ],
+    "answers": [
+     "Norden, Osten, Süden, Westen",
+     "im Osten",
+     "nach Norden",
+     "oben",
+     "im Westen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l05": {
+   "de": {
+    "title": "Was eine Karte zeigt",
+    "theory": "Eine Karte ist eine verkleinerte, vereinfachte und verebnete Darstellung eines Raumes von oben. Physische Karten zeigen Höhen, Gewässer und Landschaften, thematische Karten ein bestimmtes Thema wie Bevölkerung oder Klima. Jede Karte hat einen Titel, eine Legende und einen Maßstab.",
+    "sample": "Ein Luftbild und ein Stadtplan zeigen denselben Stadtteil.",
+    "worked": "Das Luftbild zeigt alles, auch Autos und Bäume. Der Stadtplan wählt aus, vereinfacht und benennt Straßen. Darum ist er zur Orientierung besser geeignet.",
+    "exercises": [
+     "Vergleiche ein Luftbild mit einer Karte desselben Ortes.",
+     "Unterscheide physische und thematische Karten.",
+     "Nenne drei Teile, die jede Karte haben sollte.",
+     "Warum vereinfachen Karten die Wirklichkeit?",
+     "Finde im Atlas eine thematische Karte und beschreibe ihr Thema."
+    ],
+    "test": [
+     "Was ist eine Karte?",
+     "Was zeigt eine physische Karte?",
+     "Was zeigt eine thematische Karte?",
+     "Woraus besteht jede Karte?",
+     "Zeigt ein Stadtplan alles?"
+    ],
+    "steps": [
+     "Lies den Titel der Karte.",
+     "Erkläre die Zeichen der Legende.",
+     "Prüfe den Maßstab der Karte.",
+     "Beschreibe den Inhalt der Karte."
+    ],
+    "answers": [
+     "eine verkleinerte, vereinfachte Darstellung von oben",
+     "Höhen, Gewässer und Landschaften",
+     "ein bestimmtes Thema",
+     "aus Titel, Legende und Maßstab",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l06": {
+   "de": {
+    "title": "Der Maßstab",
+    "theory": "Der Maßstab gibt an, wie stark die Wirklichkeit verkleinert wurde. Bei 1 : 100 000 entspricht 1 cm auf der Karte 100 000 cm, also 1 km in der Wirklichkeit. Großer Maßstab (z. B. 1 : 5 000) zeigt kleine Räume genau, kleiner Maßstab (z. B. 1 : 10 000 000) große Räume grob. Mit Lineal oder Maßstabsleiste misst man Entfernungen.",
+    "sample": "Auf einer Karte 1 : 50 000 messen zwei Orte 4 cm auseinander.",
+    "worked": "4 cm mal 50 000 ergibt 200 000 cm, das sind 2 km. Die Orte liegen in Luftlinie 2 km voneinander entfernt.",
+    "exercises": [
+     "Rechne: 3 cm auf einer Karte 1 : 100 000 sind wie viele km?",
+     "Erkläre den Unterschied zwischen großem und kleinem Maßstab.",
+     "Miss im Atlas die Luftlinie von Frankfurt nach Kassel.",
+     "Welche Karte eignet sich für eine Wanderung: 1 : 25 000 oder 1 : 1 000 000?",
+     "Warum ist die Straße meist länger als die Luftlinie?"
+    ],
+    "test": [
+     "Was gibt der Maßstab an?",
+     "Wie viel sind 1 cm bei 1 : 100 000?",
+     "Zeigt 1 : 5 000 einen großen oder kleinen Maßstab?",
+     "Wie viele km sind 4 cm bei 1 : 50 000?",
+     "Womit misst man Entfernungen auf Karten?"
+    ],
+    "steps": [
+     "Miss die Strecke auf der Karte in cm.",
+     "Multipliziere mit der Maßstabszahl.",
+     "Rechne Zentimeter in Kilometer um.",
+     "Gib das Ergebnis als Luftlinie an."
+    ],
+    "answers": [
+     "wie stark die Wirklichkeit verkleinert ist",
+     "1 km",
+     "einen großen Maßstab",
+     "2 km",
+     "mit Lineal oder Maßstabsleiste"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l07": {
+   "de": {
+    "title": "Höhen auf der Karte",
+    "theory": "Höhen werden in Metern über dem Meeresspiegel (m ü. NN) angegeben. Höhenlinien verbinden Punkte gleicher Höhe; liegen sie eng beieinander, ist das Gelände steil. In physischen Karten zeigen Höhenschichtfarben die Höhe: Grün für Tiefland, Gelb und Braun für Bergland, Weiß oft für Gletscher. Blau steht für Gewässer.",
+    "sample": "Der Große Feldberg im Taunus ist 879 m hoch und auf der Karte braun gefärbt.",
+    "worked": "Braun zeigt Mittelgebirge über etwa 500 m. Die Mainebene bei Frankfurt ist dagegen grün, weil sie nur rund 100 m hoch liegt.",
+    "exercises": [
+     "Erkläre, was Höhenlinien zeigen.",
+     "Woran erkennst du auf einer Karte ein steiles Gelände?",
+     "Bestimme mit dem Atlas die Höhe des Großen Feldbergs.",
+     "Welche Farbe hat Tiefland in physischen Karten?",
+     "Zeichne ein Profil von der Mainebene zum Feldberg."
+    ],
+    "test": [
+     "Worauf beziehen sich Höhenangaben?",
+     "Was verbinden Höhenlinien?",
+     "Was bedeuten eng liegende Höhenlinien?",
+     "Wie hoch ist der Große Feldberg?",
+     "Welche Farbe zeigt Gewässer?"
+    ],
+    "steps": [
+     "Suche die Höhenlinien oder Farben.",
+     "Lies die Legende der Höhenschichten.",
+     "Bestimme die Höhe des Ortes.",
+     "Beschreibe die Geländeform."
+    ],
+    "answers": [
+     "auf den Meeresspiegel",
+     "Punkte gleicher Höhe",
+     "steiles Gelände",
+     "879 m",
+     "Blau"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l08": {
+   "de": {
+    "title": "Mit dem Atlas arbeiten",
+    "theory": "Der Atlas ist eine Sammlung von Karten. Über das Inhaltsverzeichnis findet man Karten zu Räumen und Themen, über das Register (alphabetisches Namensverzeichnis) einzelne Orte. Hinter jedem Namen stehen Seitenzahl und ein Planquadrat aus Buchstabe und Zahl, zum Beispiel 34 C3.",
+    "sample": "Im Register steht: Marburg 28 C4.",
+    "worked": "Man schlägt Seite 28 auf und sucht das Feld, in dem Spalte C und Zeile 4 sich kreuzen. Dort findet man Marburg.",
+    "exercises": [
+     "Suche mit dem Register fünf hessische Städte.",
+     "Erkläre den Unterschied zwischen Inhaltsverzeichnis und Register.",
+     "Was bedeutet die Angabe C4?",
+     "Finde im Atlas eine Karte zum Klima Europas.",
+     "Schreibe eine Atlas-Suchaufgabe für deinen Nachbarn."
+    ],
+    "test": [
+     "Was ist ein Atlas?",
+     "Wofür nutzt man das Register?",
+     "Was bedeutet ein Planquadrat?",
+     "Wie ist das Register geordnet?",
+     "Was steht hinter einem Namen im Register?"
+    ],
+    "steps": [
+     "Suche den Namen im Register.",
+     "Schlage die Seite auf.",
+     "Suche das Planquadrat.",
+     "Finde den Ort und lies die Umgebung ab."
+    ],
+    "answers": [
+     "eine Sammlung von Karten",
+     "um einzelne Orte zu finden",
+     "ein Feld aus Buchstabe und Zahl",
+     "alphabetisch",
+     "Seitenzahl und Planquadrat"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l09": {
+   "de": {
+    "title": "Methode: eine Skizzenkarte zeichnen",
+    "theory": "Eine Skizzenkarte zeigt nur das Wichtigste eines Raumes, etwa den Schulweg oder die Lage einer Stadt. Man zeichnet einen Rahmen, trägt Nordpfeil, Gewässer, Straßen, Orte und Grenzen mit einfachen Zeichen ein und erstellt eine Legende. Eine Skizze ist ungenauer als eine Karte, hilft aber beim Einprägen.",
+    "sample": "Eine Skizze Hessens zeigt nur Main, Rhein, Lahn, Fulda, die Städte Frankfurt, Wiesbaden, Kassel und die Landesgrenze.",
+    "worked": "Die Auswahl macht die Lage der wichtigsten Städte und Flüsse klar. Details wie Dörfer oder kleine Straßen lässt man weg.",
+    "exercises": [
+     "Zeichne eine Skizzenkarte deines Schulwegs.",
+     "Zeichne eine Skizze Hessens mit Flüssen und Städten.",
+     "Erstelle eine passende Legende.",
+     "Warum lässt man in einer Skizze Details weg?",
+     "Vergleiche deine Skizze mit einer Atlaskarte."
+    ],
+    "test": [
+     "Was zeigt eine Skizzenkarte?",
+     "Was gehört immer in eine Skizze?",
+     "Ist eine Skizze genauer als eine Karte?",
+     "Wozu hilft eine Skizze?",
+     "Welche Flüsse prägen Hessen?"
+    ],
+    "steps": [
+     "Zeichne Rahmen und Nordpfeil.",
+     "Trage Gewässer und Grenzen ein.",
+     "Ergänze Orte und Verkehrswege.",
+     "Erstelle eine Legende."
+    ],
+    "answers": [
+     "nur das Wichtigste eines Raumes",
+     "Nordpfeil und Legende",
+     "Nein",
+     "beim Einprägen von Lagen",
+     "Main, Rhein, Lahn und Fulda"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l10": {
+   "de": {
+    "title": "Deutschland in Europa",
+    "theory": "Deutschland liegt in der Mitte Europas und hat neun Nachbarstaaten: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande. Im Norden grenzt es an Nord- und Ostsee, im Süden an die Alpen. Rund 84 Millionen Menschen leben hier; Hauptstadt ist Berlin.",
+    "sample": "Von Flensburg im Norden bis zur Zugspitze im Süden sind es rund 880 km Luftlinie.",
+    "worked": "Die Nord-Süd-Ausdehnung zeigt, wie unterschiedlich Deutschland ist: von der Küste über Mittelgebirge bis zu den Alpen.",
+    "exercises": [
+     "Nenne die neun Nachbarstaaten Deutschlands.",
+     "Welche Meere grenzen an Deutschland?",
+     "Miss die Nord-Süd-Ausdehnung Deutschlands im Atlas.",
+     "Welches Nachbarland hat die längste Grenze mit Deutschland?",
+     "Nenne die Hauptstädte von drei Nachbarländern."
+    ],
+    "test": [
+     "Wie viele Nachbarstaaten hat Deutschland?",
+     "Welche Hauptstadt hat Deutschland?",
+     "Welches Gebirge liegt im Süden?",
+     "Wie viele Menschen leben etwa in Deutschland?",
+     "An welche Meere grenzt Deutschland?"
+    ],
+    "steps": [
+     "Suche Deutschland auf der Europakarte.",
+     "Benenne die Nachbarstaaten im Uhrzeigersinn.",
+     "Ordne Meere und Gebirge zu.",
+     "Beschreibe die Lage in Europa."
+    ],
+    "answers": [
+     "neun",
+     "Berlin",
+     "die Alpen",
+     "rund 84 Millionen",
+     "an Nord- und Ostsee"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l11": {
+   "de": {
+    "title": "Die 16 Bundesländer",
+    "theory": "Deutschland ist ein Bundesstaat mit 16 Ländern. Jedes Land hat eine Landeshauptstadt und eine eigene Regierung, etwa für Schulen und Polizei. Berlin, Hamburg und Bremen sind Stadtstaaten. Das größte Land ist Bayern, das bevölkerungsreichste Nordrhein-Westfalen. Hessen hat die Hauptstadt Wiesbaden.",
+    "sample": "Frankfurt ist die größte Stadt Hessens, Landeshauptstadt ist aber Wiesbaden.",
+    "worked": "Die Landeshauptstadt ist der Sitz von Regierung und Landtag. Sie muss nicht die größte Stadt sein.",
+    "exercises": [
+     "Nenne die 16 Bundesländer mit Hauptstädten.",
+     "Welche Bundesländer sind Stadtstaaten?",
+     "Nenne die Nachbarländer Hessens.",
+     "Warum ist Wiesbaden Hauptstadt, obwohl Frankfurt größer ist?",
+     "Welche Aufgaben haben die Bundesländer?"
+    ],
+    "test": [
+     "Wie viele Bundesländer gibt es?",
+     "Wie heißt die Hauptstadt Hessens?",
+     "Welches ist das größte Bundesland?",
+     "Welche drei Länder sind Stadtstaaten?",
+     "Welches Land hat die meisten Einwohner?"
+    ],
+    "steps": [
+     "Suche die Länder auf der Karte.",
+     "Ordne Hauptstädte zu.",
+     "Bestimme die Nachbarländer Hessens.",
+     "Erkläre die Aufgaben der Länder."
+    ],
+    "answers": [
+     "16",
+     "Wiesbaden",
+     "Bayern",
+     "Berlin, Hamburg und Bremen",
+     "Nordrhein-Westfalen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l12": {
+   "de": {
+    "title": "Großlandschaften Deutschlands",
+    "theory": "Deutschland gliedert sich von Nord nach Süd in vier Großlandschaften: das Norddeutsche Tiefland mit Küste, die Mittelgebirge (z. B. Harz, Taunus, Vogelsberg, Schwarzwald), das Alpenvorland und die Alpen. Die Zugspitze ist mit 2962 m der höchste Berg. Hessen liegt fast ganz im Mittelgebirgsland.",
+    "sample": "Ein Profil von Hamburg bis München steigt von wenigen Metern bis auf über 500 m an.",
+    "worked": "Das Profil zeigt den Übergang vom flachen Tiefland über die Mittelgebirge zum höher gelegenen Alpenvorland.",
+    "exercises": [
+     "Nenne die vier Großlandschaften von Nord nach Süd.",
+     "Ordne Harz, Taunus und Schwarzwald einer Großlandschaft zu.",
+     "Wie hoch ist die Zugspitze?",
+     "Zu welcher Großlandschaft gehört Hessen?",
+     "Zeichne ein einfaches Profil durch Deutschland."
+    ],
+    "test": [
+     "Welche Großlandschaft liegt im Norden?",
+     "Wie heißt der höchste Berg Deutschlands?",
+     "Zu welcher Großlandschaft gehört der Vogelsberg?",
+     "Welche Großlandschaft liegt vor den Alpen?",
+     "In welcher Großlandschaft liegt Hessen?"
+    ],
+    "steps": [
+     "Suche die Großlandschaften im Atlas.",
+     "Ordne sie von Nord nach Süd.",
+     "Nenne Beispiele für Gebirge.",
+     "Beschreibe die Höhenunterschiede."
+    ],
+    "answers": [
+     "das Norddeutsche Tiefland",
+     "die Zugspitze",
+     "zu den Mittelgebirgen",
+     "das Alpenvorland",
+     "im Mittelgebirgsland"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l13": {
+   "de": {
+    "title": "Flüsse in Deutschland und Hessen",
+    "theory": "Die großen Flüsse Deutschlands sind Rhein, Elbe, Donau, Weser, Oder und Main. Die meisten fließen in Nord- oder Ostsee, die Donau ins Schwarze Meer. In Hessen fließen Main, Lahn, Fulda, Werra und Kinzig; der Main mündet bei Mainz in den Rhein. Flüsse sind Verkehrswege, Wasserquellen und Lebensräume.",
+    "sample": "Bei Hann. Münden fließen Fulda und Werra zusammen und bilden die Weser.",
+    "worked": "Daher stammt der Spruch: Wo Werra sich und Fulda küssen, sie ihre Namen büßen müssen. Hessen liegt so an zwei großen Flusssystemen, Rhein und Weser.",
+    "exercises": [
+     "Nenne sechs große Flüsse Deutschlands.",
+     "In welches Meer fließt die Donau?",
+     "Wo mündet der Main in den Rhein?",
+     "Welche Flüsse bilden die Weser?",
+     "Wofür nutzen Menschen Flüsse?"
+    ],
+    "test": [
+     "Welcher Fluss fließt durch Frankfurt?",
+     "Wo mündet der Main?",
+     "Welcher Fluss fließt ins Schwarze Meer?",
+     "Welche Flüsse vereinigen sich zur Weser?",
+     "Welcher Fluss fließt durch Marburg?"
+    ],
+    "steps": [
+     "Suche den Fluss im Atlas.",
+     "Verfolge ihn von der Quelle zur Mündung.",
+     "Nenne Städte am Fluss.",
+     "Beschreibe seine Bedeutung."
+    ],
+    "answers": [
+     "der Main",
+     "bei Mainz in den Rhein",
+     "die Donau",
+     "Fulda und Werra",
+     "die Lahn"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l14": {
+   "de": {
+    "title": "Hessen im Überblick",
+    "theory": "Hessen liegt in der Mitte Deutschlands und hat rund 6,3 Millionen Einwohner. Der Süden mit dem Rhein-Main-Gebiet ist dicht besiedelt, der Norden ländlicher mit Kassel als Zentrum. Landschaften sind Taunus, Odenwald, Vogelsberg, Rhön und Westerwald. Frankfurt ist ein wichtiges Finanz- und Verkehrszentrum.",
+    "sample": "Der Frankfurter Flughafen gehört zu den größten Flughäfen Europas.",
+    "worked": "Der Flughafen zeigt die zentrale Lage Hessens im Verkehr. Er ist zugleich einer der größten Arbeitgeber des Landes.",
+    "exercises": [
+     "Beschreibe die Lage Hessens in Deutschland.",
+     "Nenne fünf Mittelgebirge in Hessen.",
+     "Vergleiche Nord- und Südhessen.",
+     "Warum ist Frankfurt ein Verkehrszentrum?",
+     "Stelle deinen Wohnort mit Lage und Besonderheiten vor."
+    ],
+    "test": [
+     "Wie viele Einwohner hat Hessen etwa?",
+     "Wie heißt das dicht besiedelte Gebiet im Süden?",
+     "Welche Stadt ist Zentrum Nordhessens?",
+     "Welches Mittelgebirge liegt südlich von Frankfurt?",
+     "Wofür ist Frankfurt bekannt?"
+    ],
+    "steps": [
+     "Beschreibe die Lage.",
+     "Nenne typische Landschaften.",
+     "Vergleiche Regionen.",
+     "Stelle Besonderheiten dar."
+    ],
+    "answers": [
+     "rund 6,3 Millionen",
+     "das Rhein-Main-Gebiet",
+     "Kassel",
+     "der Odenwald",
+     "als Finanz- und Verkehrszentrum"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l15": {
+   "de": {
+    "title": "An der Küste: Wattenmeer und Gezeiten",
+    "theory": "An der Nordsee steigt und fällt der Meeresspiegel zweimal am Tag: Flut und Ebbe (Gezeiten). Bei Ebbe fällt das Watt trocken, ein Lebensraum für Würmer, Muscheln, Vögel und Seehunde. Das Wattenmeer ist Nationalpark und UNESCO-Weltnaturerbe. Deiche schützen das Land vor Sturmfluten; die Ostsee hat kaum Gezeiten.",
+    "sample": "Zwischen Hochwasser und Niedrigwasser liegen etwa sechs Stunden.",
+    "worked": "Darum muss man bei Wattwanderungen die Zeiten genau kennen. Die Flut kann schnell zurückkehren und gefährlich werden.",
+    "exercises": [
+     "Erkläre Ebbe und Flut.",
+     "Warum ist das Wattenmeer ein Nationalpark?",
+     "Welche Tiere leben im Watt?",
+     "Wozu dienen Deiche?",
+     "Vergleiche Nord- und Ostseeküste."
+    ],
+    "test": [
+     "Wie oft am Tag gibt es Flut an der Nordsee?",
+     "Was ist das Watt?",
+     "Wie viele Stunden liegen zwischen Hoch- und Niedrigwasser?",
+     "Welche Auszeichnung hat das Wattenmeer?",
+     "Hat die Ostsee starke Gezeiten?"
+    ],
+    "steps": [
+     "Beschreibe den Wechsel der Gezeiten.",
+     "Erkläre das Watt als Lebensraum.",
+     "Nenne Schutzmaßnahmen.",
+     "Vergleiche die Küsten."
+    ],
+    "answers": [
+     "zweimal",
+     "Meeresboden, der bei Ebbe trocken fällt",
+     "etwa sechs Stunden",
+     "UNESCO-Weltnaturerbe",
+     "Nein, kaum"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l16": {
+   "de": {
+    "title": "Die Alpen: Hochgebirge im Süden",
+    "theory": "Die Alpen sind ein Hochgebirge mit spitzen Gipfeln, Gletschern und tiefen Tälern. Nur ein schmaler Teil liegt in Deutschland, mit der Zugspitze als höchstem Gipfel. Mit der Höhe sinkt die Temperatur um etwa 0,5 °C je 100 m; die Vegetation wechselt von Wald über Almen zu Fels und Eis. Tourismus ist eine wichtige Einnahmequelle.",
+    "sample": "Unten im Tal sind es 20 °C, auf 2000 m Höhe etwa 10 °C kälter.",
+    "worked": "Die Temperaturabnahme mit der Höhe erklärt Höhenstufen der Vegetation und warum Gipfel auch im Sommer schneebedeckt sein können.",
+    "exercises": [
+     "Beschreibe Merkmale eines Hochgebirges.",
+     "Erkläre die Höhenstufen der Vegetation.",
+     "Berechne die Temperatur auf 1500 m, wenn es im Tal (500 m) 18 °C hat.",
+     "Welche Bedeutung hat der Tourismus in den Alpen?",
+     "Welche Probleme bringt der Massentourismus?"
+    ],
+    "test": [
+     "Wie heißt der höchste Gipfel der deutschen Alpen?",
+     "Um wie viel sinkt die Temperatur je 100 m etwa?",
+     "Was sind Almen?",
+     "Was gibt es in großen Höhen auch im Sommer?",
+     "Welche Wirtschaft ist in den Alpen wichtig?"
+    ],
+    "steps": [
+     "Beschreibe die Landschaft.",
+     "Erkläre die Temperaturabnahme.",
+     "Ordne die Höhenstufen.",
+     "Bewerte den Tourismus."
+    ],
+    "answers": [
+     "die Zugspitze",
+     "um etwa 0,5 °C",
+     "Bergweiden",
+     "Schnee und Gletscher",
+     "der Tourismus"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l17": {
+   "de": {
+    "title": "Europa: unser Kontinent",
+    "theory": "Europa reicht vom Atlantik bis zum Ural und vom Nordkap bis zum Mittelmeer. Es ist ein kleiner, aber dicht besiedelter Kontinent mit rund 45 Staaten. Man gliedert ihn in Nord-, West-, Mittel-, Süd-, Südost- und Osteuropa. Viele Staaten arbeiten in der Europäischen Union zusammen.",
+    "sample": "Russland ist das größte Land Europas, der Vatikan das kleinste.",
+    "worked": "Die Unterschiede in der Größe sind enorm. Russland liegt zudem auf zwei Kontinenten, Europa und Asien.",
+    "exercises": [
+     "Beschreibe die Grenzen Europas.",
+     "Nenne je zwei Staaten aus Nord-, Süd- und Osteuropa.",
+     "Welches ist das größte und welches das kleinste Land Europas?",
+     "Welche Meere umgeben Europa?",
+     "Nenne fünf europäische Hauptstädte."
+    ],
+    "test": [
+     "Wo liegt die Ostgrenze Europas?",
+     "Wie viele Staaten hat Europa etwa?",
+     "Welches ist das kleinste Land Europas?",
+     "Wie heißt der Zusammenschluss vieler Staaten?",
+     "Welches Meer liegt im Süden Europas?"
+    ],
+    "steps": [
+     "Suche die Grenzen Europas.",
+     "Gliedere Europa in Teilräume.",
+     "Ordne Staaten und Hauptstädte zu.",
+     "Beschreibe die Lage Deutschlands."
+    ],
+    "answers": [
+     "am Ural",
+     "rund 45",
+     "der Vatikan",
+     "die Europäische Union",
+     "das Mittelmeer"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l18": {
+   "de": {
+    "title": "Dorf, Kleinstadt, Großstadt",
+    "theory": "Siedlungen unterscheiden sich nach Größe und Aufgaben. Ein Dorf hat wenige Einwohner und oft Landwirtschaft, eine Kleinstadt bietet Schulen, Geschäfte und Ärzte für das Umland, eine Großstadt (ab 100 000 Einwohnern) hat Universitäten, Kliniken, Theater und viele Arbeitsplätze. Großstädte sind Zentren für ihre Region.",
+    "sample": "Viele Menschen aus dem Umland pendeln täglich zur Arbeit nach Frankfurt.",
+    "worked": "Pendler zeigen, dass die Großstadt Arbeitsplätze für eine ganze Region bietet. Morgens und abends sind Straßen und Bahnen voll.",
+    "exercises": [
+     "Vergleiche Dorf, Kleinstadt und Großstadt in einer Tabelle.",
+     "Ab wie vielen Einwohnern spricht man von einer Großstadt?",
+     "Was sind Pendler?",
+     "Nenne Einrichtungen, die es nur in Großstädten gibt.",
+     "Wo würdest du lieber leben? Begründe."
+    ],
+    "test": [
+     "Ab wann ist eine Stadt eine Großstadt?",
+     "Was ist ein Pendler?",
+     "Was bietet eine Kleinstadt für das Umland?",
+     "Welche Einrichtungen gibt es in Großstädten?",
+     "Welche Wirtschaft prägt viele Dörfer?"
+    ],
+    "steps": [
+     "Nenne Merkmale jeder Siedlung.",
+     "Vergleiche Größe und Aufgaben.",
+     "Erkläre Pendlerbeziehungen.",
+     "Begründe deine eigene Meinung."
+    ],
+    "answers": [
+     "ab 100 000 Einwohnern",
+     "jemand, der regelmäßig zur Arbeit fährt",
+     "Schulen, Geschäfte und Ärzte",
+     "Universitäten, Kliniken, Theater",
+     "die Landwirtschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l19": {
+   "de": {
+    "title": "Stadtviertel und ihre Funktionen",
+    "theory": "Städte bestehen aus Vierteln mit unterschiedlichen Aufgaben: In der Innenstadt (City) liegen Geschäfte, Banken und Verwaltung, in Wohnvierteln leben Menschen, in Gewerbe- und Industriegebieten wird gearbeitet. Grünflächen dienen der Erholung. Frankfurt hat mit dem Bankenviertel eine typische City mit Hochhäusern.",
+    "sample": "Im Frankfurter Bankenviertel arbeiten tagsüber Zehntausende, nachts wohnen dort nur wenige.",
+    "worked": "Die City hat vor allem Arbeits- und Einkaufsfunktion. Darum ist sie tagsüber voll und abends ruhiger.",
+    "exercises": [
+     "Nenne vier Funktionen von Stadtvierteln.",
+     "Beschreibe die Innenstadt deiner nächstgelegenen Stadt.",
+     "Warum liegen Industriegebiete oft am Stadtrand?",
+     "Zeichne eine Skizze einer Stadt mit ihren Vierteln.",
+     "Warum sind Grünflächen in Städten wichtig?"
+    ],
+    "test": [
+     "Was liegt in der City?",
+     "Wozu dienen Grünflächen?",
+     "Wo liegen Industriegebiete oft?",
+     "Wofür ist das Frankfurter Bankenviertel bekannt?",
+     "Wo wohnen die meisten Menschen?"
+    ],
+    "steps": [
+     "Unterscheide Viertel nach Funktionen.",
+     "Ordne Gebäude den Vierteln zu.",
+     "Erkläre die Lage der Viertel.",
+     "Bewerte die Gestaltung."
+    ],
+    "answers": [
+     "Geschäfte, Banken und Verwaltung",
+     "der Erholung",
+     "am Stadtrand",
+     "für Hochhäuser und Banken",
+     "in Wohnvierteln"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l20": {
+   "de": {
+    "title": "Ein Bauernhof heute",
+    "theory": "Landwirtschaft liefert Nahrungsmittel und Rohstoffe. Heutige Höfe sind oft spezialisiert: Ackerbau (Weizen, Raps, Zuckerrüben), Milchviehhaltung, Obst- oder Weinbau. Maschinen ersetzen viel Handarbeit. In der Wetterau mit fruchtbaren Lössböden wird viel Ackerbau betrieben, im Vogelsberg eher Grünlandwirtschaft.",
+    "sample": "Ein Milchviehbetrieb mit 120 Kühen wird mit einem Melkroboter von einer Familie geführt.",
+    "worked": "Technik ermöglicht große Betriebe mit wenigen Arbeitskräften. Die Zahl der Höfe sinkt, die Betriebe werden größer.",
+    "exercises": [
+     "Nenne verschiedene Arten von landwirtschaftlichen Betrieben.",
+     "Warum ist die Wetterau gut für den Ackerbau?",
+     "Wie hat Technik die Landwirtschaft verändert?",
+     "Was ist ökologischer Landbau?",
+     "Erkunde, woher Lebensmittel in deinem Kühlschrank kommen."
+    ],
+    "test": [
+     "Was liefert die Landwirtschaft?",
+     "Welcher Boden ist in der Wetterau verbreitet?",
+     "Was wird im Vogelsberg betrieben?",
+     "Steigt oder sinkt die Zahl der Höfe?",
+     "Nenne ein Ackerbauprodukt."
+    ],
+    "steps": [
+     "Nenne Betriebsarten.",
+     "Erkläre natürliche Voraussetzungen.",
+     "Beschreibe den Wandel.",
+     "Bewerte die Folgen des Wandels."
+    ],
+    "answers": [
+     "Nahrungsmittel und Rohstoffe",
+     "fruchtbarer Lössboden",
+     "Grünlandwirtschaft",
+     "sie sinkt",
+     "Weizen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l21": {
+   "de": {
+    "title": "Wasser für die Stadt",
+    "theory": "Trinkwasser stammt in Hessen überwiegend aus Grundwasser. Frankfurt bezieht einen großen Teil seines Wassers aus dem Hessischen Ried und dem Vogelsberg. Wasser wird in Wasserwerken aufbereitet und über Leitungen verteilt; Abwasser wird in Kläranlagen gereinigt. Sparsamer Umgang schützt das Grundwasser.",
+    "sample": "Ein Mensch in Deutschland verbraucht pro Tag rund 125 Liter Wasser.",
+    "worked": "Der größte Teil wird für Toilette, Duschen und Waschen genutzt, nur wenige Liter zum Trinken und Kochen.",
+    "exercises": [
+     "Beschreibe den Weg des Wassers vom Brunnen bis zum Wasserhahn.",
+     "Woher bezieht Frankfurt sein Trinkwasser?",
+     "Was geschieht in einer Kläranlage?",
+     "Wie viel Wasser verbrauchst du am Tag? Schätze und begründe.",
+     "Nenne drei Tipps zum Wassersparen."
+    ],
+    "test": [
+     "Woher stammt das meiste Trinkwasser in Hessen?",
+     "Wie viel Wasser verbraucht ein Mensch täglich?",
+     "Wo wird Abwasser gereinigt?",
+     "Aus welchen Gebieten kommt Frankfurts Wasser?",
+     "Wofür wird das meiste Wasser genutzt?"
+    ],
+    "steps": [
+     "Beschreibe die Wassergewinnung.",
+     "Erkläre Aufbereitung und Verteilung.",
+     "Beschreibe die Abwasserreinigung.",
+     "Nenne Möglichkeiten zum Sparen."
+    ],
+    "answers": [
+     "aus Grundwasser",
+     "rund 125 Liter",
+     "in der Kläranlage",
+     "aus dem Hessischen Ried und dem Vogelsberg",
+     "für Toilette, Duschen und Waschen"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l22": {
+   "de": {
+    "title": "Wetterelemente",
+    "theory": "Wetter ist der Zustand der Luft an einem Ort zu einem bestimmten Zeitpunkt. Es wird durch Wetterelemente beschrieben: Temperatur, Niederschlag, Wind, Bewölkung, Luftdruck und Luftfeuchtigkeit. Gemessen wird mit Thermometer, Regenmesser, Windmesser und Barometer.",
+    "sample": "Der Wetterbericht meldet: 18 °C, leichter Westwind, wolkig, 2 mm Regen.",
+    "worked": "Die Meldung nennt mehrere Wetterelemente. Zusammen beschreiben sie das Wetter eines Tages.",
+    "exercises": [
+     "Nenne sechs Wetterelemente.",
+     "Ordne die Messgeräte den Wetterelementen zu.",
+     "Beschreibe das heutige Wetter mit Wetterelementen.",
+     "Wozu braucht man ein Barometer?",
+     "Warum ist der Wetterbericht für Landwirte wichtig?"
+    ],
+    "test": [
+     "Was ist Wetter?",
+     "Womit misst man die Temperatur?",
+     "Was misst ein Regenmesser?",
+     "Was misst ein Barometer?",
+     "Nenne ein Wetterelement."
+    ],
+    "steps": [
+     "Nenne die Wetterelemente.",
+     "Ordne Messgeräte zu.",
+     "Miss und notiere Werte.",
+     "Beschreibe das Wetter."
+    ],
+    "answers": [
+     "der Zustand der Luft zu einer Zeit an einem Ort",
+     "mit dem Thermometer",
+     "den Niederschlag",
+     "den Luftdruck",
+     "die Temperatur"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l23": {
+   "de": {
+    "title": "Methode: das Wetter beobachten und aufzeichnen",
+    "theory": "Für eine Wetterbeobachtung misst man eine Woche lang zur gleichen Zeit Temperatur, Niederschlag, Wind und Bewölkung und trägt die Werte in eine Tabelle ein. Aus den Werten zeichnet man eine Temperaturkurve (Liniendiagramm) und Niederschlagssäulen. So erkennt man Veränderungen.",
+    "sample": "Die Temperaturen einer Woche: 12, 14, 15, 11, 9, 10, 13 °C.",
+    "worked": "Die Kurve steigt zunächst, fällt in der Mitte der Woche und steigt wieder. Vielleicht ist eine Kaltfront durchgezogen.",
+    "exercises": [
+     "Lege eine Tabelle für eine einwöchige Wetterbeobachtung an.",
+     "Zeichne aus den Beispielwerten eine Temperaturkurve.",
+     "Berechne die Durchschnittstemperatur der Woche.",
+     "Warum misst man immer zur gleichen Uhrzeit?",
+     "Vergleiche deine Messung mit dem Wetterbericht."
+    ],
+    "test": [
+     "Warum misst man zur gleichen Uhrzeit?",
+     "Welches Diagramm passt zur Temperatur?",
+     "Wie stellt man Niederschlag dar?",
+     "Wie lange sollte man beobachten?",
+     "Wie hoch ist der Durchschnitt der Beispielwoche?"
+    ],
+    "steps": [
+     "Lege eine Tabelle an.",
+     "Miss täglich zur gleichen Zeit.",
+     "Zeichne passende Diagramme.",
+     "Beschreibe und deute die Werte."
+    ],
+    "answers": [
+     "damit die Werte vergleichbar sind",
+     "ein Liniendiagramm",
+     "mit Säulen",
+     "mindestens eine Woche",
+     "12 °C"
+    ]
+   }
+  },
+  "eu-year-de-lower-5-l24": {
+   "de": {
+    "title": "Wolken und Niederschlag",
+    "theory": "Warme Luft kann mehr Wasserdampf aufnehmen als kalte. Steigt Luft auf, kühlt sie ab; der Wasserdampf kondensiert zu winzigen Tröpfchen, es bilden sich Wolken. Werden die Tropfen schwer genug, fallen sie als Niederschlag: Regen, Schnee, Hagel oder Graupel. Diesen Kreislauf nennt man Wasserkreislauf.",
+    "sample": "An einem Sommernachmittag türmen sich Quellwolken auf und es gibt ein Gewitter.",
+    "worked": "Die Sonne erwärmt den Boden, warme Luft steigt schnell auf, kühlt ab und bildet hohe Wolken. Darin entstehen Regen, Hagel und Blitze.",
+    "exercises": [
+     "Erkläre, wie Wolken entstehen.",
+     "Nenne vier Formen von Niederschlag.",
+     "Zeichne den Wasserkreislauf.",
+     "Warum entstehen Gewitter oft am Nachmittag?",
+     "Beobachte eine Woche lang die Wolken und beschreibe sie."
+    ],
+    "test": [
+     "Was passiert mit aufsteigender Luft?",
+     "Was ist Kondensation?",
+     "Nenne eine Niederschlagsform.",
+     "Wie heißt der Kreislauf des Wassers?",
+     "Kann warme Luft mehr Wasserdampf aufnehmen?"
+    ],
+    "steps": [
+     "Beschreibe das Aufsteigen der Luft.",
+     "Erkläre Abkühlung und Kondensation.",
+     "Nenne Niederschlagsformen.",
+     "Verbinde alles zum Wasserkreislauf."
+    ],
+    "answers": [
+     "Sie kühlt ab.",
+     "Wasserdampf wird zu Tröpfchen",
+     "Schnee",
+     "Wasserkreislauf",
+     "Ja"
+    ]
+   }
+  }
+ }
+}

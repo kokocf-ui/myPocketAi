@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "10",
+ "version": "d7c5f57d41134a3ac232e0a238fbb53d10b1088a217fcd6098f204143e3fee8b",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-07/kerncurriculum_geschichte_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Geschichte Gymnasium (G9, Sekundarstufe I), Inhaltsfelder Jahrgangsstufe 10: Weimarer Republik, Nationalsozialismus und Zweiter Weltkrieg, Holocaust, Deutschland nach 1945 im Ost-West-Konflikt; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Geschichte · Klasse 10",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Die Weimarer Republik",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02",
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04",
+    "eu-year-de-lower-10-l05"
+   ]
+  },
+  {
+   "title": "Die nationalsozialistische Diktatur",
+   "keys": [
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08",
+    "eu-year-de-lower-10-l09",
+    "eu-year-de-lower-10-l10"
+   ]
+  },
+  {
+   "title": "Zweiter Weltkrieg und Holocaust",
+   "keys": [
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13",
+    "eu-year-de-lower-10-l14",
+    "eu-year-de-lower-10-l15"
+   ]
+  },
+  {
+   "title": "Deutschland nach 1945 im Ost-West-Konflikt",
+   "keys": [
+    "eu-year-de-lower-10-l16",
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18",
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20",
+    "eu-year-de-lower-10-l21"
+   ]
+  },
+  {
+   "title": "Erinnerung und Methoden",
+   "keys": [
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-10-l01": {
+   "de": {
+    "title": "Revolution 1918/19 und Weimarer Verfassung",
+    "theory": "Am 9. November 1918 rief Philipp Scheidemann die Republik aus. Im Januar 1919 wählten erstmals auch Frauen die Nationalversammlung, die in Weimar tagte. Die Verfassung schuf eine parlamentarische Demokratie mit Grundrechten, aber auch einem starken Reichspräsidenten (Artikel 48: Notverordnungen).",
+    "sample": "Artikel 48 erlaubte dem Reichspräsidenten, bei Gefahr Notverordnungen zu erlassen und Grundrechte außer Kraft zu setzen.",
+    "worked": "Der Artikel sollte die Republik schützen. Später wurde er genutzt, um am Parlament vorbei zu regieren, was die Demokratie aushöhlte.",
+    "exercises": [
+     "Beschreibe die Ausrufung der Republik.",
+     "Zeichne ein Schaubild der Weimarer Verfassung.",
+     "Erkläre die Bedeutung von Artikel 48.",
+     "Warum tagte die Nationalversammlung in Weimar?",
+     "Vergleiche den Reichspräsidenten mit dem Bundespräsidenten."
+    ],
+    "test": [
+     "Wer rief am 9. November 1918 die Republik aus?",
+     "Wann wählten Frauen erstmals?",
+     "Wo tagte die Nationalversammlung?",
+     "Was erlaubte Artikel 48?",
+     "Wer wurde erster Reichspräsident?"
+    ],
+    "steps": [
+     "Nenne den Weg zur Republik.",
+     "Beschreibe die Verfassungsorgane.",
+     "Erkläre Stärken und Schwächen.",
+     "Vergleiche mit dem Grundgesetz."
+    ],
+    "answers": [
+     "Philipp Scheidemann",
+     "im Januar 1919",
+     "in Weimar",
+     "Notverordnungen des Reichspräsidenten",
+     "Friedrich Ebert"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l02": {
+   "de": {
+    "title": "Der Versailler Vertrag",
+    "theory": "Der Friedensvertrag von 1919 wurde ohne Verhandlungen mit Deutschland festgelegt. Deutschland verlor etwa ein Siebtel seines Gebiets und alle Kolonien, musste das Heer auf 100 000 Mann verkleinern und Reparationen zahlen. Artikel 231 wies Deutschland die Kriegsschuld zu. Viele sprachen vom „Diktatfrieden“.",
+    "sample": "Artikel 231 erklärte Deutschland und seine Verbündeten als Urheber aller Verluste und Schäden.",
+    "worked": "Der Artikel begründete die Reparationen. In Deutschland löste er Empörung aus und wurde von Gegnern der Republik als Waffe genutzt.",
+    "exercises": [
+     "Nenne territoriale, militärische und wirtschaftliche Bestimmungen.",
+     "Erkläre den Begriff Diktatfrieden.",
+     "Warum war Artikel 231 so umstritten?",
+     "Wie nutzten Republikfeinde den Vertrag?",
+     "War der Vertrag zu hart? Wäge ab."
+    ],
+    "test": [
+     "Wann wurde der Vertrag unterzeichnet?",
+     "Wie groß durfte das Heer sein?",
+     "Was regelte Artikel 231?",
+     "Welches Gebiet ging an Frankreich?",
+     "Verlor Deutschland seine Kolonien?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Bestimmungen.",
+     "Erkläre die Reaktionen in Deutschland.",
+     "Zeige Folgen für die Republik.",
+     "Formuliere ein abgewogenes Urteil."
+    ],
+    "answers": [
+     "1919",
+     "100 000 Mann",
+     "die Kriegsschuld Deutschlands",
+     "Elsass-Lothringen",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l03": {
+   "de": {
+    "title": "Krisenjahr 1923: Inflation, Ruhrbesetzung, Hitlerputsch",
+    "theory": "Weil Deutschland mit Reparationen im Rückstand war, besetzten Frankreich und Belgien 1923 das Ruhrgebiet. Die Regierung rief zum passiven Widerstand auf und druckte Geld. Es kam zur Hyperinflation: Im November kostete ein Brot Milliarden Mark. Im selben Monat scheiterte Hitlers Putschversuch in München.",
+    "sample": "Ein Brot kostete in Berlin im Januar 1923 rund 250 Mark, im November rund 200 Milliarden Mark.",
+    "worked": "Die Zahlen zeigen den völligen Wertverlust des Geldes. Ersparnisse des Mittelstands wurden vernichtet; viele verloren das Vertrauen in die Republik.",
+    "exercises": [
+     "Erkläre, wie es zur Hyperinflation kam.",
+     "Werte die Brotpreise 1923 aus.",
+     "Wer verlor, wer gewann durch die Inflation?",
+     "Was geschah beim Hitlerputsch?",
+     "Wie wurde die Inflation beendet?"
+    ],
+    "test": [
+     "Wer besetzte 1923 das Ruhrgebiet?",
+     "Was kostete ein Brot im November 1923 etwa?",
+     "Wo putschte Hitler?",
+     "Welche neue Währung beendete die Inflation?",
+     "Wozu rief die Regierung auf?"
+    ],
+    "steps": [
+     "Nenne die Ursachen der Krise.",
+     "Beschreibe die Inflation.",
+     "Erkläre die politischen Folgen.",
+     "Beschreibe die Lösung."
+    ],
+    "answers": [
+     "Frankreich und Belgien",
+     "rund 200 Milliarden Mark",
+     "in München",
+     "die Rentenmark",
+     "zum passiven Widerstand"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l04": {
+   "de": {
+    "title": "Die „Goldenen Zwanziger“",
+    "theory": "Ab 1924 stabilisierte sich die Republik: Die Rentenmark, der Dawes-Plan und amerikanische Kredite belebten die Wirtschaft. Außenminister Stresemann verständigte sich mit Frankreich (Locarno 1925, Völkerbund 1926). Kultur blühte: Bauhaus, Film, Kabarett, neue Rollenbilder der Frau.",
+    "sample": "Das Bauhaus in Weimar und Dessau verband Kunst, Handwerk und Technik.",
+    "worked": "Das Bauhaus steht für moderne, sachliche Gestaltung. Es zeigt die kulturelle Offenheit der Weimarer Zeit.",
+    "exercises": [
+     "Nenne Gründe für die Stabilisierung ab 1924.",
+     "Was erreichte Stresemann?",
+     "Beschreibe die Kultur der zwanziger Jahre.",
+     "Waren die Zwanziger für alle golden?",
+     "Wie abhängig war der Aufschwung von amerikanischen Krediten?"
+    ],
+    "test": [
+     "Welcher Außenminister prägte die Verständigung?",
+     "Wann trat Deutschland dem Völkerbund bei?",
+     "Welche Kunstschule steht für die Zeit?",
+     "Welcher Plan regelte die Reparationen 1924?",
+     "Woher kamen Kredite?"
+    ],
+    "steps": [
+     "Nenne wirtschaftliche Maßnahmen.",
+     "Beschreibe die Außenpolitik.",
+     "Stelle die Kultur dar.",
+     "Prüfe die Grenzen der Stabilität."
+    ],
+    "answers": [
+     "Gustav Stresemann",
+     "1926",
+     "das Bauhaus",
+     "der Dawes-Plan",
+     "aus den USA"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l05": {
+   "de": {
+    "title": "Weltwirtschaftskrise und Ende der Republik",
+    "theory": "Der Börsenkrach in New York 1929 löste eine Weltwirtschaftskrise aus. In Deutschland stieg die Arbeitslosigkeit auf über sechs Millionen (1932). Ab 1930 regierten Präsidialkabinette mit Notverordnungen. Radikale Parteien wie NSDAP und KPD gewannen stark. Am 30. Januar 1933 ernannte Hindenburg Hitler zum Reichskanzler.",
+    "sample": "Wahlergebnisse der NSDAP: 1928 2,6 %, Juli 1932 37,3 %.",
+    "worked": "Der Anstieg zeigt, wie die Krise radikale Parteien stärkte. Die NSDAP hatte aber nie eine absolute Mehrheit in freien Wahlen.",
+    "exercises": [
+     "Erkläre, wie die Krise nach Deutschland kam.",
+     "Werte die Wahlergebnisse der NSDAP aus.",
+     "Was waren Präsidialkabinette?",
+     "Nenne Gründe für das Scheitern der Republik.",
+     "Wer trug Verantwortung für die Ernennung Hitlers?"
+    ],
+    "test": [
+     "Wann war der Börsenkrach?",
+     "Wie viele Arbeitslose gab es 1932?",
+     "Wann wurde Hitler Reichskanzler?",
+     "Wer ernannte ihn?",
+     "Wie stark war die NSDAP im Juli 1932?"
+    ],
+    "steps": [
+     "Nenne den Auslöser der Krise.",
+     "Beschreibe die Folgen in Deutschland.",
+     "Erkläre den Weg zu den Präsidialkabinetten.",
+     "Bewerte die Gründe des Scheiterns."
+    ],
+    "answers": [
+     "1929",
+     "über sechs Millionen",
+     "am 30. Januar 1933",
+     "Reichspräsident Hindenburg",
+     "37,3 Prozent"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l06": {
+   "de": {
+    "title": "Machtübernahme und Gleichschaltung",
+    "theory": "Innerhalb weniger Monate errichteten die Nationalsozialisten eine Diktatur: Nach dem Reichstagsbrand setzte eine Notverordnung Grundrechte außer Kraft. Das Ermächtigungsgesetz (März 1933) erlaubte der Regierung, Gesetze ohne Parlament zu erlassen. Parteien, Gewerkschaften und Länder wurden aufgelöst oder gleichgeschaltet.",
+    "sample": "Otto Wels (SPD) im Reichstag am 23. März 1933: „Freiheit und Leben kann man uns nehmen, die Ehre nicht.“",
+    "worked": "Die SPD stimmte als einzige Partei gegen das Ermächtigungsgesetz. Die Rede ist ein mutiges Bekenntnis zur Demokratie.",
+    "exercises": [
+     "Ordne die Schritte der Machtübernahme 1933/34.",
+     "Erkläre das Ermächtigungsgesetz.",
+     "Was bedeutet Gleichschaltung?",
+     "Analysiere die Rede von Otto Wels.",
+     "Warum leisteten so wenige Widerstand?"
+    ],
+    "test": [
+     "Wann wurde das Ermächtigungsgesetz beschlossen?",
+     "Welche Partei stimmte dagegen?",
+     "Was setzte die Reichstagsbrandverordnung außer Kraft?",
+     "Was geschah mit den Gewerkschaften?",
+     "Wer wurde 1934 Führer und Reichskanzler?"
+    ],
+    "steps": [
+     "Ordne die Ereignisse zeitlich.",
+     "Erkläre die rechtlichen Schritte.",
+     "Beschreibe die Gleichschaltung.",
+     "Beurteile Widerstand und Anpassung."
+    ],
+    "answers": [
+     "im März 1933",
+     "die SPD",
+     "die Grundrechte",
+     "Sie wurden aufgelöst.",
+     "Adolf Hitler"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l07": {
+   "de": {
+    "title": "Ideologie des Nationalsozialismus",
+    "theory": "Grundlage war ein rassistisches Weltbild: Menschen wurden in „Rassen“ eingeteilt, Juden zu Feinden erklärt. Die „Volksgemeinschaft“ schloss Andersdenkende und Minderheiten aus. Das Führerprinzip verlangte Gehorsam. Ziel war „Lebensraum im Osten“ durch Krieg.",
+    "sample": "Ein Plakat zeigt eine idealisierte „arische“ Familie.",
+    "worked": "Das Plakat stellt das Ideal der Volksgemeinschaft dar. Wer nicht dazu passte, wurde ausgegrenzt und verfolgt.",
+    "exercises": [
+     "Erkläre die Begriffe Volksgemeinschaft und Führerprinzip.",
+     "Was bedeutete die Lebensraum-Ideologie?",
+     "Analysiere ein NS-Plakat.",
+     "Wer gehörte nach NS-Ideologie nicht zur Volksgemeinschaft?",
+     "Erkenne Merkmale rassistischen Denkens heute."
+    ],
+    "test": [
+     "Was ist das Führerprinzip?",
+     "Wo suchten die Nationalsozialisten Lebensraum?",
+     "Wen erklärten sie zu Hauptfeinden?",
+     "Wer wurde aus der Volksgemeinschaft ausgeschlossen?",
+     "Hatte die Rassenlehre eine wissenschaftliche Grundlage?"
+    ],
+    "steps": [
+     "Nenne die Grundbegriffe.",
+     "Erkläre ihre Bedeutung.",
+     "Zeige die Folgen für Minderheiten.",
+     "Grenze Ideologie von Wissenschaft ab."
+    ],
+    "answers": [
+     "unbedingter Gehorsam gegenüber dem Führer",
+     "im Osten",
+     "die Juden",
+     "Juden, Sinti und Roma, Andersdenkende",
+     "Nein"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l08": {
+   "de": {
+    "title": "Jugend im Nationalsozialismus",
+    "theory": "Die Nationalsozialisten wollten die Jugend für sich gewinnen. Hitlerjugend und Bund Deutscher Mädel boten Fahrten und Gemeinschaft, verlangten aber Gehorsam; ab 1936 war die Mitgliedschaft praktisch Pflicht. Schulen vermittelten Rassenkunde. Einige Jugendliche widersetzten sich, etwa die Edelweißpiraten.",
+    "sample": "Hitler 1938: „Und sie werden nicht mehr frei ihr ganzes Leben.“",
+    "worked": "Hitler beschreibt, dass Menschen von klein auf in NS-Organisationen erfasst werden sollten. Die Quelle zeigt den totalen Anspruch auf den Menschen.",
+    "exercises": [
+     "Warum war die HJ für viele Jugendliche attraktiv?",
+     "Was lernten Schüler in der NS-Schule?",
+     "Analysiere das Hitler-Zitat.",
+     "Wer waren die Edelweißpiraten?",
+     "Vergleiche Jugendorganisationen in Diktatur und Demokratie."
+    ],
+    "test": [
+     "Wie hieß die NS-Organisation für Mädchen?",
+     "Ab wann war die HJ praktisch Pflicht?",
+     "Welches Fach wurde eingeführt?",
+     "Welche Jugendgruppe widersetzte sich?",
+     "Was boten HJ und BDM?"
+    ],
+    "steps": [
+     "Nenne die Organisationen.",
+     "Beschreibe Angebote und Zwang.",
+     "Analysiere eine Quelle.",
+     "Stelle Beispiele für Verweigerung dar."
+    ],
+    "answers": [
+     "Bund Deutscher Mädel",
+     "ab 1936",
+     "Rassenkunde",
+     "die Edelweißpiraten",
+     "Fahrten und Gemeinschaft"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l09": {
+   "de": {
+    "title": "Verfolgung der Juden 1933–1939",
+    "theory": "Die Ausgrenzung begann sofort: Boykott jüdischer Geschäfte (April 1933), Entlassung jüdischer Beamter, die Nürnberger Gesetze (1935) nahmen Juden die Bürgerrechte. In der Pogromnacht am 9./10. November 1938 brannten Synagogen, auch in Frankfurt; Tausende wurden in KZs verschleppt.",
+    "sample": "Ein Foto zeigt die brennende Synagoge am Börneplatz in Frankfurt im November 1938.",
+    "worked": "Das Foto belegt die öffentliche Gewalt gegen Juden. Viele Menschen schauten zu, nur wenige halfen.",
+    "exercises": [
+     "Ordne die Schritte der Judenverfolgung bis 1939.",
+     "Was regelten die Nürnberger Gesetze?",
+     "Was geschah in der Pogromnacht?",
+     "Wie reagierte die Bevölkerung?",
+     "Suche Stolpersteine in deiner Umgebung."
+    ],
+    "test": [
+     "Wann fand der Boykott jüdischer Geschäfte statt?",
+     "Wann wurden die Nürnberger Gesetze erlassen?",
+     "Wann war die Pogromnacht?",
+     "Welche Frankfurter Synagoge brannte?",
+     "Was erinnert heute vor Häusern an Opfer?"
+    ],
+    "steps": [
+     "Ordne die Maßnahmen zeitlich.",
+     "Beschreibe die Stufen der Entrechtung.",
+     "Werte ein Foto als Quelle aus.",
+     "Erkläre Formen der Erinnerung."
+    ],
+    "answers": [
+     "im April 1933",
+     "1935",
+     "am 9./10. November 1938",
+     "die Synagoge am Börneplatz",
+     "Stolpersteine"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l10": {
+   "de": {
+    "title": "Alltag zwischen Zustimmung und Terror",
+    "theory": "Viele Deutsche stimmten dem Regime zu, weil Arbeitslosigkeit sank (auch durch Aufrüstung) und außenpolitische Erfolge gefeiert wurden. Zugleich drohten Gestapo, Denunziation und Konzentrationslager. Propaganda unter Goebbels kontrollierte Presse, Radio und Film.",
+    "sample": "Der Volksempfänger war ein billiges Radio, mit dem Propaganda in jedes Haus kam.",
+    "worked": "Das Gerät zeigt, wie moderne Medien gezielt eingesetzt wurden. Ausländische Sender zu hören war später verboten.",
+    "exercises": [
+     "Warum stimmten viele dem Regime zu?",
+     "Wie wurde die Arbeitslosigkeit gesenkt?",
+     "Welche Rolle spielte Propaganda?",
+     "Wie arbeitete die Gestapo?",
+     "Diskutiere: Konnte man von der Verfolgung nichts wissen?"
+    ],
+    "test": [
+     "Wer leitete die Propaganda?",
+     "Was war der Volksempfänger?",
+     "Was war die Gestapo?",
+     "Wodurch sank die Arbeitslosigkeit?",
+     "Wohin wurden Gegner gebracht?"
+    ],
+    "steps": [
+     "Nenne Gründe für Zustimmung.",
+     "Beschreibe Formen des Terrors.",
+     "Erkläre die Rolle der Medien.",
+     "Beurteile das Verhalten der Bevölkerung."
+    ],
+    "answers": [
+     "Joseph Goebbels",
+     "ein billiges Radio",
+     "die Geheime Staatspolizei",
+     "durch Aufrüstung und Arbeitsdienst",
+     "in Konzentrationslager"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Der Weg in den Krieg",
+    "theory": "Hitler brach den Versailler Vertrag: Wehrpflicht (1935), Rheinlandbesetzung (1936), „Anschluss“ Österreichs und Sudetenland (1938). Großbritannien und Frankreich verfolgten eine Beschwichtigungspolitik (Appeasement). Nach dem Hitler-Stalin-Pakt überfiel Deutschland am 1. September 1939 Polen.",
+    "sample": "Der Hitler-Stalin-Pakt enthielt ein geheimes Zusatzprotokoll zur Aufteilung Osteuropas.",
+    "worked": "Das Protokoll zeigt, dass beide Diktatoren Polen unter sich aufteilen wollten. Es ermöglichte Hitler den Angriff ohne Zweifrontenkrieg.",
+    "exercises": [
+     "Ordne Hitlers Vertragsbrüche zeitlich.",
+     "Erkläre den Begriff Appeasement.",
+     "Was regelte der Hitler-Stalin-Pakt?",
+     "Warum griff Großbritannien 1939 ein?",
+     "War Appeasement ein Fehler? Wäge ab."
+    ],
+    "test": [
+     "Wann führte Hitler die Wehrpflicht ein?",
+     "Welches Land wurde 1938 angeschlossen?",
+     "Wann begann der Zweite Weltkrieg?",
+     "Welches Land wurde zuerst überfallen?",
+     "Mit wem schloss Hitler 1939 einen Pakt?"
+    ],
+    "steps": [
+     "Nenne die Schritte der Expansion.",
+     "Erkläre die Reaktion der Westmächte.",
+     "Beschreibe den Kriegsbeginn.",
+     "Beurteile die Verantwortung."
+    ],
+    "answers": [
+     "1935",
+     "Österreich",
+     "am 1. September 1939",
+     "Polen",
+     "mit Stalin"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Vernichtungskrieg im Osten",
+    "theory": "Am 22. Juni 1941 überfiel Deutschland die Sowjetunion. Der Krieg war von Anfang an als Vernichtungskrieg geplant: Millionen sowjetischer Kriegsgefangener starben, Einsatzgruppen ermordeten Juden. Die Niederlage bei Stalingrad 1942/43 wurde zum Wendepunkt.",
+    "sample": "Der „Kommissarbefehl“ ordnete die sofortige Erschießung sowjetischer Politkommissare an.",
+    "worked": "Der Befehl brach das Kriegsrecht. Er zeigt, dass auch die Wehrmacht an Verbrechen beteiligt war.",
+    "exercises": [
+     "Was unterscheidet einen Vernichtungskrieg von anderen Kriegen?",
+     "Was geschah mit sowjetischen Kriegsgefangenen?",
+     "Welche Rolle spielte die Wehrmacht bei Verbrechen?",
+     "Warum gilt Stalingrad als Wendepunkt?",
+     "Wie wird heute an die Opfer erinnert?"
+    ],
+    "test": [
+     "Wann überfiel Deutschland die Sowjetunion?",
+     "Welche Schlacht gilt als Wendepunkt?",
+     "Was ordnete der Kommissarbefehl an?",
+     "Wer ermordete hinter der Front Juden?",
+     "War die Wehrmacht an Verbrechen beteiligt?"
+    ],
+    "steps": [
+     "Nenne den Beginn des Ostkriegs.",
+     "Beschreibe die Verbrechen.",
+     "Erkläre die Rolle der Wehrmacht.",
+     "Nenne den Wendepunkt."
+    ],
+    "answers": [
+     "am 22. Juni 1941",
+     "Stalingrad",
+     "die Erschießung sowjetischer Politkommissare",
+     "die Einsatzgruppen",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Der Holocaust",
+    "theory": "Die Nationalsozialisten ermordeten rund sechs Millionen europäische Juden. Auf der Wannsee-Konferenz (Januar 1942) wurde die Deportation organisiert. In Vernichtungslagern wie Auschwitz-Birkenau wurden Menschen in Gaskammern getötet. Auch Sinti und Roma, Menschen mit Behinderung und andere Gruppen wurden ermordet.",
+    "sample": "Das Tagebuch der Anne Frank beschreibt das Leben im Versteck in Amsterdam.",
+    "worked": "Anne Frank wurde in Frankfurt geboren. Ihr Tagebuch macht das Schicksal eines einzelnen Menschen sichtbar; sie starb 1945 in Bergen-Belsen.",
+    "exercises": [
+     "Was geschah auf der Wannsee-Konferenz?",
+     "Beschreibe das Vernichtungslager Auschwitz.",
+     "Welche Gruppen wurden noch verfolgt und ermordet?",
+     "Was erfahren wir aus dem Tagebuch der Anne Frank?",
+     "Warum sagen wir: Nie wieder?"
+    ],
+    "test": [
+     "Wie viele Juden wurden ermordet?",
+     "Wann fand die Wannsee-Konferenz statt?",
+     "Welches war das größte Vernichtungslager?",
+     "In welcher Stadt wurde Anne Frank geboren?",
+     "Wo starb Anne Frank?"
+    ],
+    "steps": [
+     "Nenne die Dimension des Verbrechens.",
+     "Beschreibe die Organisation.",
+     "Erzähle ein Einzelschicksal.",
+     "Erkläre die Bedeutung der Erinnerung."
+    ],
+    "answers": [
+     "rund sechs Millionen",
+     "im Januar 1942",
+     "Auschwitz-Birkenau",
+     "in Frankfurt am Main",
+     "in Bergen-Belsen"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Widerstand gegen den Nationalsozialismus",
+    "theory": "Nur wenige leisteten Widerstand: Arbeiter aus SPD und KPD, Christen wie Dietrich Bonhoeffer, die Studenten der Weißen Rose um Sophie und Hans Scholl, Einzelne wie Georg Elser (Attentat 1939) und Offiziere um Stauffenberg (20. Juli 1944). Viele bezahlten mit dem Leben.",
+    "sample": "Ein Flugblatt der Weißen Rose: „Wir schweigen nicht, wir sind euer böses Gewissen.“",
+    "worked": "Die Studenten wollten die Menschen aufrütteln. Sie wurden 1943 verhaftet und hingerichtet.",
+    "exercises": [
+     "Nenne verschiedene Gruppen des Widerstands.",
+     "Was wollte die Weiße Rose erreichen?",
+     "Beschreibe das Attentat vom 20. Juli 1944.",
+     "Wer war Georg Elser?",
+     "Was bedeutet Zivilcourage heute?"
+    ],
+    "test": [
+     "Wer gehörte zur Weißen Rose?",
+     "Wann war das Attentat Stauffenbergs?",
+     "Wer verübte 1939 ein Bombenattentat?",
+     "Welcher Pfarrer leistete Widerstand?",
+     "Was geschah mit den Geschwistern Scholl?"
+    ],
+    "steps": [
+     "Nenne Gruppen und Personen.",
+     "Beschreibe ihre Motive.",
+     "Erkläre die Risiken.",
+     "Ziehe Lehren für heute."
+    ],
+    "answers": [
+     "Sophie und Hans Scholl",
+     "am 20. Juli 1944",
+     "Georg Elser",
+     "Dietrich Bonhoeffer",
+     "Sie wurden 1943 hingerichtet."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Kriegsende 1945",
+    "theory": "Nach der Landung der Alliierten in der Normandie (Juni 1944) und dem Vorrücken der Roten Armee kapitulierte die Wehrmacht am 8. Mai 1945 bedingungslos. Hitler hatte sich am 30. April das Leben genommen. Der Krieg forderte weltweit über 60 Millionen Tote. Städte wie Frankfurt waren zerstört.",
+    "sample": "Richard von Weizsäcker 1985: „Der 8. Mai war ein Tag der Befreiung.“",
+    "worked": "Der Bundespräsident deutete das Kriegsende nicht als Niederlage, sondern als Befreiung von der NS-Diktatur. Die Rede prägte die Erinnerungskultur.",
+    "exercises": [
+     "Beschreibe die letzten Kriegsmonate.",
+     "Warum ist der 8. Mai ein Tag der Befreiung?",
+     "Nenne Opferzahlen des Zweiten Weltkriegs.",
+     "Wie sah Frankfurt 1945 aus?",
+     "War der 8. Mai für alle Deutschen eine Befreiung?"
+    ],
+    "test": [
+     "Wann kapitulierte die Wehrmacht?",
+     "Wann landeten die Alliierten in der Normandie?",
+     "Wie viele Tote forderte der Krieg?",
+     "Wer nannte den 8. Mai einen Tag der Befreiung?",
+     "Wann starb Hitler?"
+    ],
+    "steps": [
+     "Nenne die militärischen Etappen.",
+     "Beschreibe die Kapitulation.",
+     "Zeige die Folgen des Krieges.",
+     "Deute das Kriegsende."
+    ],
+    "answers": [
+     "am 8. Mai 1945",
+     "im Juni 1944",
+     "über 60 Millionen",
+     "Richard von Weizsäcker",
+     "am 30. April 1945"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Besatzungszeit und Potsdamer Konferenz",
+    "theory": "Die Siegermächte teilten Deutschland in vier Besatzungszonen; Frankfurt lag in der amerikanischen Zone. Die Potsdamer Konferenz (1945) beschloss Entnazifizierung, Entmilitarisierung, Demokratisierung und Dezentralisierung. Millionen Deutsche wurden aus den Ostgebieten vertrieben. In Nürnberg wurden Hauptkriegsverbrecher verurteilt.",
+    "sample": "Eine Karte zeigt die vier Besatzungszonen und das geteilte Berlin.",
+    "worked": "Die Karte zeigt die Teilung, die später zur Spaltung Deutschlands führte. Berlin lag mitten in der sowjetischen Zone.",
+    "exercises": [
+     "Zeichne die vier Besatzungszonen.",
+     "Fasse die Beschlüsse von Potsdam zusammen.",
+     "Was waren die Nürnberger Prozesse?",
+     "Beschreibe Flucht und Vertreibung.",
+     "Wie war der Alltag in der Trümmerzeit?"
+    ],
+    "test": [
+     "In welcher Zone lag Frankfurt?",
+     "Wann fand die Potsdamer Konferenz statt?",
+     "Wo wurden Hauptkriegsverbrecher verurteilt?",
+     "Wie viele Besatzungszonen gab es?",
+     "Was bedeutet Entnazifizierung?"
+    ],
+    "steps": [
+     "Nenne die vier Besatzungszonen.",
+     "Beschreibe die Beschlüsse.",
+     "Erkläre Entnazifizierung und Prozesse.",
+     "Schildere den Alltag."
+    ],
+    "answers": [
+     "in der amerikanischen",
+     "1945",
+     "in Nürnberg",
+     "vier",
+     "die Entfernung von Nationalsozialisten aus Ämtern"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Kalter Krieg und doppelte Staatsgründung 1949",
+    "theory": "Die Verbündeten zerstritten sich: Die USA standen für Demokratie und Marktwirtschaft, die Sowjetunion für kommunistische Diktatur. Nach Währungsreform und Berlin-Blockade (1948/49) entstanden 1949 die Bundesrepublik mit dem Grundgesetz und die DDR. Frankfurt bewarb sich als Hauptstadt, doch Bonn wurde gewählt.",
+    "sample": "Während der Berlin-Blockade versorgten „Rosinenbomber“ West-Berlin aus der Luft, auch von Frankfurt aus.",
+    "worked": "Die Luftbrücke zeigte den Willen der Westmächte, West-Berlin zu halten. Aus Besatzern wurden Schutzmächte.",
+    "exercises": [
+     "Erkläre den Begriff Kalter Krieg.",
+     "Beschreibe die Berlin-Blockade und die Luftbrücke.",
+     "Vergleiche die Gründung von Bundesrepublik und DDR.",
+     "Warum wurde nicht Frankfurt Hauptstadt?",
+     "Welche Rolle spielt das Luftbrückendenkmal in Frankfurt?"
+    ],
+    "test": [
+     "Wann wurde die Bundesrepublik gegründet?",
+     "Wie hieß die Verfassung der Bundesrepublik?",
+     "Wann dauerte die Berlin-Blockade?",
+     "Welche Stadt wurde Bundeshauptstadt?",
+     "Wie wurde West-Berlin versorgt?"
+    ],
+    "steps": [
+     "Erkläre den Ost-West-Gegensatz.",
+     "Beschreibe die Berlin-Krise.",
+     "Vergleiche die beiden Staatsgründungen.",
+     "Beurteile die Folgen der Teilung."
+    ],
+    "answers": [
+     "1949",
+     "Grundgesetz",
+     "1948/49",
+     "Bonn",
+     "über eine Luftbrücke"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Bundesrepublik und DDR im Vergleich",
+    "theory": "Die Bundesrepublik wurde eine parlamentarische Demokratie mit sozialer Marktwirtschaft; das „Wirtschaftswunder“ brachte Wohlstand. Die DDR war eine Diktatur der SED mit Planwirtschaft und Stasi-Überwachung. Der Volksaufstand am 17. Juni 1953 wurde niedergeschlagen. 1961 wurde die Mauer gebaut.",
+    "sample": "Ein Plakat der DDR verkündet den „antifaschistischen Schutzwall“.",
+    "worked": "Die DDR deutete die Mauer als Schutz vor dem Westen. Tatsächlich sollte sie die Flucht der eigenen Bevölkerung verhindern.",
+    "exercises": [
+     "Vergleiche Politik und Wirtschaft beider Staaten.",
+     "Was geschah am 17. Juni 1953?",
+     "Warum wurde 1961 die Mauer gebaut?",
+     "Was war die Stasi?",
+     "Deute die DDR-Bezeichnung „antifaschistischer Schutzwall“."
+    ],
+    "test": [
+     "Welche Partei herrschte in der DDR?",
+     "Wann wurde die Mauer gebaut?",
+     "Wann war der Volksaufstand in der DDR?",
+     "Welches Wirtschaftssystem hatte die Bundesrepublik?",
+     "Wie hieß der Geheimdienst der DDR?"
+    ],
+    "steps": [
+     "Vergleiche Staatsform und Wirtschaft.",
+     "Nenne Krisen in der DDR.",
+     "Erkläre den Mauerbau.",
+     "Beurteile die Propaganda."
+    ],
+    "answers": [
+     "die SED",
+     "1961",
+     "am 17. Juni 1953",
+     "die soziale Marktwirtschaft",
+     "die Stasi"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Friedliche Revolution und Einheit 1989/90",
+    "theory": "Reformen in der Sowjetunion (Gorbatschow), Massenflucht über Ungarn und Montagsdemonstrationen („Wir sind das Volk“) erschütterten die DDR. Am 9. November 1989 fiel die Mauer. Nach den ersten freien Wahlen in der DDR und dem Zwei-plus-Vier-Vertrag trat die DDR am 3. Oktober 1990 der Bundesrepublik bei.",
+    "sample": "Der Ruf änderte sich von „Wir sind das Volk“ zu „Wir sind ein Volk“.",
+    "worked": "Zuerst forderten die Menschen Demokratie in der DDR, dann die Einheit mit der Bundesrepublik. Der Wandel zeigt die Dynamik der Revolution.",
+    "exercises": [
+     "Nenne Ursachen der Friedlichen Revolution.",
+     "Beschreibe die Montagsdemonstrationen in Leipzig.",
+     "Was geschah am 9. November 1989?",
+     "Was regelte der Zwei-plus-Vier-Vertrag?",
+     "Erkläre den Wandel der Losung „Wir sind das Volk“."
+    ],
+    "test": [
+     "Wann fiel die Mauer?",
+     "Wann ist der Tag der Deutschen Einheit?",
+     "In welcher Stadt fanden die Montagsdemonstrationen statt?",
+     "Welcher sowjetische Politiker leitete Reformen ein?",
+     "Welcher Vertrag regelte die Außenfragen der Einheit?"
+    ],
+    "steps": [
+     "Nenne innere und äußere Ursachen.",
+     "Ordne die Ereignisse zeitlich.",
+     "Erkläre den Weg zur Einheit.",
+     "Bewerte die Bedeutung des Jahres 1989."
+    ],
+    "answers": [
+     "am 9. November 1989",
+     "am 3. Oktober",
+     "in Leipzig",
+     "Michail Gorbatschow",
+     "der Zwei-plus-Vier-Vertrag"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Westintegration und Wirtschaftswunder",
+    "theory": "Bundeskanzler Konrad Adenauer band die Bundesrepublik fest an den Westen: Marshallplan, Montanunion (1951), NATO-Beitritt (1955), Römische Verträge (1957). Ludwig Erhard stand für die soziale Marktwirtschaft. Hohe Wachstumsraten brachten Vollbeschäftigung; Gastarbeiter aus Italien, der Türkei und anderen Ländern kamen.",
+    "sample": "Ein Werbeplakat der 1950er-Jahre zeigt einen VW Käfer vor einem neuen Einfamilienhaus.",
+    "worked": "Das Plakat steht für den neuen Wohlstand des Wirtschaftswunders. Auto und Eigenheim wurden zu Symbolen des Aufstiegs.",
+    "exercises": [
+     "Nenne Schritte der Westintegration.",
+     "Erkläre die soziale Marktwirtschaft.",
+     "Nenne Gründe für das Wirtschaftswunder.",
+     "Welche Rolle spielten Gastarbeiter?",
+     "Warum lehnte Adenauer Stalins Angebot eines neutralen Deutschlands ab?"
+    ],
+    "test": [
+     "Wer war erster Bundeskanzler?",
+     "Wann trat die Bundesrepublik der NATO bei?",
+     "Wer stand für die soziale Marktwirtschaft?",
+     "Welches Hilfsprogramm unterstützte Westeuropa?",
+     "Aus welchen Ländern kamen Gastarbeiter?"
+    ],
+    "steps": [
+     "Nenne die Etappen der Westbindung.",
+     "Beschreibe das Wirtschaftssystem.",
+     "Erkläre die Gründe des Aufschwungs.",
+     "Beurteile die Folgen für die Gesellschaft."
+    ],
+    "answers": [
+     "Konrad Adenauer",
+     "1955",
+     "Ludwig Erhard",
+     "der Marshallplan",
+     "aus Italien, der Türkei und anderen Ländern"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Entspannungspolitik: Neue Ostpolitik",
+    "theory": "Bundeskanzler Willy Brandt suchte ab 1969 mit „Wandel durch Annäherung“ Verständigung mit dem Osten. Die Ostverträge erkannten bestehende Grenzen an, der Grundlagenvertrag (1972) regelte die Beziehungen zur DDR. 1973 wurden beide deutschen Staaten UNO-Mitglieder. Die KSZE-Schlussakte (1975) stärkte Menschenrechte.",
+    "sample": "Willy Brandt kniete 1970 vor dem Denkmal für die Helden des Warschauer Ghettos nieder.",
+    "worked": "Die Geste drückte Bitte um Vergebung für deutsche Verbrechen aus. Sie war in Deutschland umstritten, wurde aber weltweit als Zeichen der Versöhnung verstanden.",
+    "exercises": [
+     "Erkläre den Grundsatz „Wandel durch Annäherung“.",
+     "Deute den Kniefall von Warschau.",
+     "Was regelte der Grundlagenvertrag?",
+     "Warum war die Ostpolitik umstritten?",
+     "Welche Wirkung hatte die KSZE auf Bürgerrechtler im Osten?"
+    ],
+    "test": [
+     "Welcher Kanzler leitete die Neue Ostpolitik ein?",
+     "Wann kniete Brandt in Warschau?",
+     "Wann wurde der Grundlagenvertrag geschlossen?",
+     "Wann wurden beide deutschen Staaten UNO-Mitglieder?",
+     "Wann wurde die KSZE-Schlussakte unterzeichnet?"
+    ],
+    "steps": [
+     "Nenne Ziele der Ostpolitik.",
+     "Beschreibe die Verträge.",
+     "Deute symbolische Gesten.",
+     "Bewerte die langfristige Wirkung."
+    ],
+    "answers": [
+     "Willy Brandt",
+     "1970",
+     "1972",
+     "1973",
+     "1975"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Methode: Zeitzeugen befragen",
+    "theory": "Zeitzeugen berichten aus eigenem Erleben. Ihre Erzählungen sind wertvoll, aber subjektiv: Erinnerungen verändern sich, werden durch spätere Erfahrungen geprägt. Ein Interview wird vorbereitet (Fragen), durchgeführt (aufnehmen, nachfragen) und ausgewertet (mit anderen Quellen vergleichen).",
+    "sample": "Eine Großmutter erzählt von der Flucht 1945 aus Schlesien.",
+    "worked": "Der Bericht macht das Schicksal einer Person lebendig. Er muss mit Fakten über Flucht und Vertreibung verglichen und eingeordnet werden.",
+    "exercises": [
+     "Bereite fünf Fragen für ein Zeitzeugeninterview vor.",
+     "Warum sind Zeitzeugenberichte subjektiv?",
+     "Wie kann man einen Bericht überprüfen?",
+     "Führe ein Gespräch mit einem älteren Menschen über seine Jugend.",
+     "Was geht verloren, wenn es keine Zeitzeugen mehr gibt?"
+    ],
+    "test": [
+     "Was ist ein Zeitzeuge?",
+     "Sind Zeitzeugenberichte objektiv?",
+     "Womit vergleicht man ihre Aussagen?",
+     "Was gehört zur Vorbereitung eines Interviews?",
+     "Verändern sich Erinnerungen?"
+    ],
+    "steps": [
+     "Bereite offene Fragen vor.",
+     "Führe das Gespräch und dokumentiere es.",
+     "Vergleiche mit anderen Quellen.",
+     "Beurteile Wert und Grenzen."
+    ],
+    "answers": [
+     "jemand, der ein Ereignis selbst erlebt hat",
+     "Nein, subjektiv",
+     "mit anderen Quellen",
+     "das Formulieren von Fragen",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Erinnerungskultur in Deutschland",
+    "theory": "Deutschland erinnert an die NS-Verbrechen mit Gedenkstätten, Denkmälern und Gedenktagen: 27. Januar (Befreiung von Auschwitz), 9. November. In Frankfurt erinnern die Gedenkstätte Neuer Börneplatz und das Fritz-Bauer-Institut daran. Fritz Bauer brachte die Frankfurter Auschwitz-Prozesse (1963–1965) in Gang.",
+    "sample": "Die Frankfurter Auschwitz-Prozesse brachten das Verbrechen ins öffentliche Bewusstsein.",
+    "worked": "Erstmals mussten sich Täter vor einem deutschen Gericht verantworten. Die Prozesse veränderten den Umgang der Gesellschaft mit der NS-Zeit.",
+    "exercises": [
+     "Nenne Gedenktage und ihre Bedeutung.",
+     "Wer war Fritz Bauer?",
+     "Warum waren die Auschwitz-Prozesse so wichtig?",
+     "Besuche (virtuell) eine Gedenkstätte und berichte.",
+     "Wie sollte Erinnerung in Zukunft aussehen?"
+    ],
+    "test": [
+     "Woran erinnert der 27. Januar?",
+     "Wann fanden die Frankfurter Auschwitz-Prozesse statt?",
+     "Wer brachte sie in Gang?",
+     "Welche Frankfurter Gedenkstätte erinnert an Juden?",
+     "Wofür steht das Fritz-Bauer-Institut?"
+    ],
+    "steps": [
+     "Nenne Formen der Erinnerung.",
+     "Beschreibe Beispiele aus Frankfurt.",
+     "Erkläre die Bedeutung der Prozesse.",
+     "Formuliere eigene Gedanken zur Erinnerung."
+    ],
+    "answers": [
+     "an die Befreiung von Auschwitz",
+     "1963–1965",
+     "Fritz Bauer",
+     "die Gedenkstätte Neuer Börneplatz",
+     "für die Erforschung des Holocaust"
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Methode: Propaganda erkennen",
+    "theory": "Propaganda will Meinungen gezielt beeinflussen. Typische Mittel: Feindbilder, Vereinfachung, Wiederholung, Gefühle statt Argumente, Symbole und Personenkult. Bei der Analyse fragt man: Wer spricht? Zu wem? Mit welchen Mitteln? Mit welchem Ziel? Die Methode hilft auch bei heutigen Medien.",
+    "sample": "Ein NS-Plakat zeigt einen übermächtigen Arbeiter mit Hammer und den Slogan „Ein Volk, ein Reich, ein Führer“.",
+    "worked": "Das Plakat arbeitet mit Kraft, Einheit und Wiederholung. Es soll Zustimmung erzeugen und Zweifel ausschalten.",
+    "exercises": [
+     "Nenne typische Mittel von Propaganda.",
+     "Analysiere ein Propagandaplakat in vier Schritten.",
+     "Vergleiche NS-Propaganda und DDR-Propaganda.",
+     "Finde Beispiele für Manipulation in sozialen Medien.",
+     "Wie kann man sich gegen Propaganda schützen?"
+    ],
+    "test": [
+     "Was will Propaganda?",
+     "Nenne ein typisches Mittel.",
+     "Welche Fragen stellt man bei der Analyse?",
+     "Gibt es Propaganda auch heute?",
+     "Arbeitet Propaganda mit Argumenten oder Gefühlen?"
+    ],
+    "steps": [
+     "Bestimme Urheber und Adressaten.",
+     "Beschreibe die eingesetzten Mittel.",
+     "Formuliere das Ziel.",
+     "Ziehe Vergleiche zu heutigen Medien."
+    ],
+    "answers": [
+     "Meinungen gezielt beeinflussen",
+     "Feindbilder",
+     "Wer spricht, zu wem, mit welchen Mitteln, mit welchem Ziel?",
+     "Ja",
+     "vor allem mit Gefühlen"
+    ]
+   }
+  }
+ }
+}

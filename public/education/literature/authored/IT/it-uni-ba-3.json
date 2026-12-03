@@ -1,0 +1,921 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "909cc50c550637044e7680ac4fe9741051ff15b0bd7bfde2f1c14d2d124bc898",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33531",
+ "sourceTitle": "Sapienza Università di Roma, corso di laurea in Lettere moderne (classe L-10), terzo anno: Letteratura italiana III e Letteratura contemporanea, Filologia e linguistica romanza, Grammatica avanzata dell’italiano, metodo e prove finali",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lettere moderne · Laurea triennale, anno 3",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Letteratura italiana III: il Novecento classico",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l01",
+    "eu-year-it-advanced-uni-ba-3-l02",
+    "eu-year-it-advanced-uni-ba-3-l03",
+    "eu-year-it-advanced-uni-ba-3-l04",
+    "eu-year-it-advanced-uni-ba-3-l05",
+    "eu-year-it-advanced-uni-ba-3-l06",
+    "eu-year-it-advanced-uni-ba-3-l07"
+   ]
+  },
+  {
+   "title": "Letteratura contemporanea e la critica",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l08",
+    "eu-year-it-advanced-uni-ba-3-l09",
+    "eu-year-it-advanced-uni-ba-3-l10",
+    "eu-year-it-advanced-uni-ba-3-l11",
+    "eu-year-it-advanced-uni-ba-3-l12",
+    "eu-year-it-advanced-uni-ba-3-l13"
+   ]
+  },
+  {
+   "title": "Filologia e linguistica romanza",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l14",
+    "eu-year-it-advanced-uni-ba-3-l15",
+    "eu-year-it-advanced-uni-ba-3-l16",
+    "eu-year-it-advanced-uni-ba-3-l17",
+    "eu-year-it-advanced-uni-ba-3-l18",
+    "eu-year-it-advanced-uni-ba-3-l19"
+   ]
+  },
+  {
+   "title": "Grammatica avanzata e metodo della ricerca",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l20",
+    "eu-year-it-advanced-uni-ba-3-l21",
+    "eu-year-it-advanced-uni-ba-3-l22",
+    "eu-year-it-advanced-uni-ba-3-l23",
+    "eu-year-it-advanced-uni-ba-3-l24",
+    "eu-year-it-advanced-uni-ba-3-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-3-l01": {
+   "it": {
+    "title": "Giovanni Pascoli e il bimestre di San Clemente",
+    "theory": "Giovanni Pascoli (1855-1912), nato a San Mauro di Romagna, perse il padre assassinato nel 1857 e visse tra poesia e insegnamento. Le due raccolte più celebri della sua maturità sono i «Poemi condaini», cioè il «bimestre di San Clemente» (1906) e il «bimestre di Castelvecchio». Qui la poesia recupera la religiosità familiare e il linguaggio del popolino.",
+    "sample": "Nell’omonimo poemetto Pascoli canta la vita di famiglia del padre e dei padri, con un tono pacato, che annuncia una poesia «che non ha brama e non ha scusa».",
+    "worked": "Il bimestre di San Clemente unisce biografia e fiaba: la saggezza del passato e il dolore del presente si compongono in un linguaggio frammentato, pacato, carico di simboli.",
+    "exercises": [
+     "Che cos’è il bimestre di San Clemente?",
+     "Quali sono i due bimestri di Pascoli?",
+     "Qual è il tema principale dei Poemi condaini?",
+     "Quale linguaggio usa Pascoli?",
+     "Che cos’è la religiosità familiare?"
+    ],
+    "test": [
+     "In che anno nacque Pascoli?",
+     "In che anno morì Pascoli?",
+     "In che anno avvenne l’assassinio del padre?",
+     "In che anno uscì il bimestre di San Clemente?",
+     "A che cosa è ispirata l’immagine del padre?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Analizza i simboli.",
+     "Interpreta la poetica di Pascoli."
+    ],
+    "answers": [
+     "1855",
+     "a San Mauro di Romagna",
+     "il 1857",
+     "il 1906",
+     "alla saggezza del passato"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l02": {
+   "it": {
+    "title": "Gabriele D’Annunzio: il disincanto e l’estetismo",
+    "theory": "Gabriele D’Annunzio (1863-1938), nato a Pescara, esordì con «Le canzoni» (1884) e si rivelò con «Alcyone» (1903), per diventare uno dei grandi dell’Otto/Novecento. La sua poesia è un culto della bellezza e del linguaggio: l’estetismo rende il mondo un’apparenza da godere senza risoluzione.",
+    "sample": "In «La canzone di San Ranieri» il poeta celebra la città che non tradirà la sua bellezza e invoca un’arte che resista al tempo.",
+    "worked": "D’Annunzio non cerca una pace interiore; il linguaggio-ornamento sposta il moto al piano del desiderio e del sogno, producendo un disincanto accompagnato da una potente forza compositiva.",
+    "exercises": [
+     "Qual è il culto di D’Annunzio?",
+     "Racconta la «Canzone di San Ranieri».",
+     "Qual è il senso del disincanto d’annunziano?",
+     "Che rapporto ha con la bellezza?",
+     "Qual è la sua origine?"
+    ],
+    "test": [
+     "In che anni visse D’Annunzio?",
+     "Quali furono le sue due raccolte principali?",
+     "In che tempo compone la «Canzone di San Ranieri»?",
+     "Quale città celebra il poeta?",
+     "Che cosa invoca l’arte in D’Annunzia?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Analizza lo stile.",
+     "Interpreta la poetica estetista."
+    ],
+    "answers": [
+     "tra il 1863 e il 1938",
+     "a Pescara",
+     "nella raccolta «Le canzoni»",
+     "la città di San Ranieri",
+     "di resistere al tempo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l03": {
+   "it": {
+    "title": "Giuseppe Ungaretti e la poesia del tempo",
+    "theory": "Giuseppe Ungaretti (1888-1970), nato a Mogadiscio e vissuto in Francia e in America, fu chiamato a combattere nel 1916; in quegli anni compose i versi che raccolse in «Allegria di naufragi» (1919), che include «Soldati». La sua poesia è un’indagine sul tempo e sul linguaggio: la vita non ha confini, ma il tempo limita e consuma.",
+    "sample": "«Soldati»: i soldati («dolorosi ammalati di un male unico») sono i «prigionieri» del tempo, in attesa di un solo «pasto» e di un «fuggir».",
+    "worked": "La poesia ungarettana unisce esperienza personale e ridimensionamento linguistico: i versi sono brevi, asciutti, ma capaci di accompagnare il dolore e la riflessione sul tempo.",
+    "exercises": [
+     "Qual è il tema di Ungaretti?",
+     "Racconta il quadro di «Soldati».",
+     "Qual è il significato del «male unico»?",
+     "Qual è la lingua di Ungaretti?",
+     "Quali due momenti sono decisivi per la sua poesia?"
+    ],
+    "test": [
+     "In che anni visse Ungaretti?",
+     "In che anno uscì Allegria di naufragi?",
+     "In che anno fu chiamato alle armi?",
+     "Quale fu la prima raccolta di Ungaretti?",
+     "Che cosa cerca Ungaretti nel tempo?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Analizza il ritmo.",
+     "Interpreta la tematica del tempo."
+    ],
+    "answers": [
+     "1888-1970",
+     "a Mogadiscio",
+     "il 1916",
+     "il 1919",
+     "comprendere il tempo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l04": {
+   "it": {
+    "title": "Eugenio Montale e la poesia del male di vivere",
+    "theory": "Eugenio Montale (1896-1981), nato a Genova e legato alla Liguria, esordì con «Ossi di seppia» (1925). La sua poesia soffre il «male di vivere», ma soffre anche il male sociale e politico. Non cerca una solazione, ma fa del reale un ostacolo; la poesia è un tentativo di «capire» con la mente e con il tono dell’oscuro.",
+    "sample": "«Spesso il male di vivere ho incontrato: / era il rivo strozzato che gorgoglia, / era l’incartocciarsi della foglia riarsa.",
+    "worked": "Il male non è metafisico ma concreto: il male di vivere è il negativo del mondo, e la poesia cerca invano di muoverlo, per portarlo «alle acque» (a una sorta di sepoltura simbolica).",
+    "exercises": [
+     "Qual è il tema della poesia di Montale?",
+     "Traduci «Spesso il male di vivere…».",
+     "Qual è il male di vivere?",
+     "Che tipo di soluzione offre la poesia?",
+     "Qual è la poetica di Montale?"
+    ],
+    "test": [
+     "In che anni visse Montale?",
+     "In che anno uscì Ossi di seppia?",
+     "In che anno nacque Montale?",
+     "Che cosa accompagna la poesia di Montale?",
+     "Quale regione è legata a Montale?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Analizza le immagini.",
+     "Interpreta la poetica."
+    ],
+    "answers": [
+     "1896-1981",
+     "a Genova",
+     "il 1925",
+     "il male di vivere",
+     "la Liguria"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l05": {
+   "it": {
+    "title": "Umberto Saba e il Canzoniere",
+    "theory": "Umberto Saba (1886-1967), nato a Trieste, ha una poesia di vita privata, stilisticamente sobria e arcaizzante. «Il Canzoniere» (1906-1962) raccoglie l’opera in una raccolta che conta una vita in poesia; ne «Il bivio» il poeta si interroga su se stesso e sulla sua arte.",
+    "sample": "In «Preghiera» il poeta domanda a Dio la forza di essere «quale non ho mai saputo», di essere come gli altri uomini.",
+    "worked": "La poesia di Saba è una «fame» d’arte e di vita: l’umiltà non è renienza, ma un modo per toccare la vita e la sua poesia.",
+    "exercises": [
+     "Che tipo di poesia fa Saba?",
+     "Qual è il «Canzoniere»?",
+     "Racconta «Preghiera».",
+     "Che cos’è «Il bivio»?",
+     "Qual è la poetica di Saba?"
+    ],
+    "test": [
+     "In che anni visse Saba?",
+     "A chi è rivolta la «Preghiera»?",
+     "In che anno nacque Saba?",
+     "In che anni fu composto il Canzoniere?",
+     "Che cosa chiede Saba a Dio?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Analizza la semplicità.",
+     "Interpreta la poetica."
+    ],
+    "answers": [
+     "1886-1967",
+     "a Trieste",
+     "a Dio",
+     "tra il 1906 e il 1962",
+     "di essere come gli altri uomini"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l06": {
+   "it": {
+    "title": "Luigi Pirandello: romanzo e teoria",
+    "theory": "Luigi Pirandello (1861-1947), nato a Girgenti, è romanziere, drammaturgo e teorico. La sua riflessione, esposta in «L’umorismo» (1908), distingue tra il comune ragionamento e l’umorismo, che consiste nel presentare la ritrazione, cioè l’immagine che l’uomo fa di sé, che non coincide con la vita. La vita non è immediatamente accessibile: persona e idea di sé sono duali, e l’umorismo è la coscienza di questa duplicità.",
+    "sample": "Nel romanzo «Uno, nessuno e centomila» (1926) il protagonista Sigifredo, per non essere «nulla», si separa da se stesso.",
+    "worked": "La teoria di Pirandello sposta l’attenzione sulla vita interiora, non deducibile né codificabile: la scrittura romanza, dunque, deve mostrare il conflitto tra uomo e l’idea di sé.",
+    "exercises": [
+     "Che cos’è l’umorismo per Pirandello?",
+     "Racconta «Uno, nessuno e centomila».",
+     "Quale è la differenza tra vita e immagine di sé?",
+     "Quale è la sua riflessione teorica?",
+     "Quale è il suo genere letterario?"
+    ],
+    "test": [
+     "In che anni visse Pirandello?",
+     "In che anno uscì L’umorismo?",
+     "In che anno nacque Pirandello?",
+     "Quale romanzo scrisse nel 1926?",
+     "Come si comporta Sigifredo?"
+    ],
+    "steps": [
+     "Prima: Leggi la teoria.",
+     "Individua i concetti.",
+     "Applicali al romanzo."
+    ],
+    "answers": [
+     "1861-1947",
+     "a Girgenti",
+     "il 1908",
+     "Uno, nessuno e centomila",
+     "Sigifredo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l07": {
+   "it": {
+    "title": "Alberto Moravia: il realismo critico",
+    "theory": "Alberto Moravia (1907-1990), nato a Roma, esordì con «Gli indifferenti» (1929), romanzo di una classe sociale a-morale e disillusa. La sua narrazione tende a un realismo critico: la scrittura si nutre dell’attualità sociale, del potere, dell’amore, della religione, della cronaca.",
+    "sample": "In «Gli indifferenti» le tre figure (Mariagrazia, Tommy e Carla) sono indifferenti a ogni combinazione di amore e sesso.",
+    "worked": "Il realismo moraviano non descrive la vita come un godere, ma come una prova da percorrere: la critica sociale emerge dal sistema narrativo, non dal moralismo astratto.",
+    "exercises": [
+     "Qual è la poetica di Moravia?",
+     "Racconta «Gli indifferenti».",
+     "Quali sono i temi moraviani?",
+     "Che rapporto c’è tra scrittura e società?",
+     "Quale stile ha Moravia?"
+    ],
+    "test": [
+     "In che anni visse Moravia?",
+     "In che anno uscì Gli indifferenti?",
+     "In che anno esordì?",
+     "Quale è il soggetto di Gli indifferenti?",
+     "Che cosa descrive il realismo critico?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la critica sociale.",
+     "Infine: Analizza lo stile."
+    ],
+    "answers": [
+     "1907-1990",
+     "a Roma",
+     "il 1929",
+     "una classe sociale disillusa",
+     "il potere e la religione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l08": {
+   "it": {
+    "title": "Primo Levi e la scrittura della testimonianza",
+    "theory": "Primo Levi (1919-1987), nato a Torino, chimico e narratore, pubblicò «Se questo è un uomo» (1947), resoconto del suo anno di deportazione al campo di Auschwitz. La sua scrittura è testimonianza e analisi: descrive il «mundo» dei Lager con precisione scientifica e umanità, distinguendo tra il responsabile e l’impotente.",
+    "sample": "In «Se questo è un uomo» Levi parla del «Grey Zone», «zona grigia», dove colui che sceglie e colui che subisce si confondono, e descrive l’«azione nazista» come un sistema che ha declassato l’uomo.",
+    "worked": "La scrittura di Levi è un tentativo di fare una «prova» di vita: il testimone deve tradurre l’esperienza in lingua e in analisi, non può accusare senza capire.",
+    "exercises": [
+     "Qual è il tema della scrittura di Levi?",
+     "Racconta «Se questo è un uomo».",
+     "Che cos’è la «zona grigia»?",
+     "Qual è il tono della scrittura di Levi?",
+     "Qual è la sua professione?"
+    ],
+    "test": [
+     "In che anni visse Levi?",
+     "In che anno uscì Se questo è un uomo?",
+     "In che anno uscì il libro?",
+     "Dove fu deportato Levi?",
+     "Che ruolo ha la prova per Levi?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la testimonianza.",
+     "Interpreta la scrittura morale."
+    ],
+    "answers": [
+     "1919-1987",
+     "a Torino",
+     "il 1947",
+     "ad Auschwitz",
+     "un tentativo di analisi"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l09": {
+   "it": {
+    "title": "Giorgio Bassani e la narrazione storico-morale",
+    "theory": "Giorgio Bassani (1916-2000), nato a Bologna e legato a Ferrara, è il narratore della comunità ebraica e del fascismo. La sua narrazione è pacata, analitica, precisa: «Le memorie del signor Giacomino» (1958) raccontano una vita di scelte e di rinunce.",
+    "sample": "In «Le memorie del signor Giacomino» il protagonista, un professore ebraico, deve rinunciare alla vita aperta e a una segretaria per non compromettere la sua integrità morale.",
+    "worked": "La scrittura bassaniana è un insieme di attenzione morale e precisione storica: la forma narrativa sposta il racconto sul piano della coscienza e della responsabilità.",
+    "exercises": [
+     "Qual è la tematica di Bassani?",
+     "Racconta «Le memorie del signor Giacomino».",
+     "Qual è lo stile di Bassani?",
+     "Quale è il rapporto tra storia e morale in Bassani?",
+     "Quale comunità narra Bassani?"
+    ],
+    "test": [
+     "In che anni visse Bassani?",
+     "A quale città è legata la sua narrazione?",
+     "Dove è legato la sua narrazione?",
+     "In che anno uscì il romanzo?",
+     "Chi è il protagonista?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la coscienza morale.",
+     "Interpreta lo stile."
+    ],
+    "answers": [
+     "1916-2000",
+     "a Bologna",
+     "a Ferrara",
+     "il 1958",
+     "un professore ebraico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l10": {
+   "it": {
+    "title": "Pier Paolo Pasolini: narrazione e critica",
+    "theory": "Pier Paolo Pasolini (1922-1975), poeta, romanziere, regista e critico, ha una produzione vasta e multiforme. Nella narrazione («Ragazzi di vita», 1955) descrive il sottobosco romano; in teoria («La lunga via del metodo», 1942) dà una versione critica del Novecento, che ha visto il declino del proletariato e l’emersione del «suburbo».",
+    "sample": "In «Ragazzi di vita» i giovani del Suburbo romano vivono la «vita» in una permanenza tra la crisi morale e l’apparenza.",
+    "worked": "La scrittura pasoliniana non ha un unico criterio: mescola narrazione e critica, divertimento e rivolta, e interroga il rapporto tra letteratura e potere.",
+    "exercises": [
+     "Quale è la scrittura di Pasolini?",
+     "Racconta «Ragazzi di vita».",
+     "Qual è la «lunga via»?",
+     "Che cosa è il Suburbo?",
+     "Quale rapporto con il potere?"
+    ],
+    "test": [
+     "In che anni visse Pasolini?",
+     "In che anno uscì Ragazzi di vita?",
+     "In che anno nacque Pasolini?",
+     "Che cosa descrive il romanzo?",
+     "Quale opera teorica scrisse Pasolini?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura il Suburbo.",
+     "Interpreta la critica."
+    ],
+    "answers": [
+     "1922-1975",
+     "a Bologna",
+     "il 1955",
+     "il sottobosco romano",
+     "La lunga via del metodo, 1942"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l11": {
+   "it": {
+    "title": "Italo Calvino e la narrazione intelligente",
+    "theory": "Italo Calvino (1923-1985), nato a Sanremo, esordì come narratore neorealista («Il sentiero dei nidi di ragno», 1947), poi si avvicinò al realismo fantastico e alla «narrazione per intelligenza», ossia una scrittura che si fonda sul ludismo e la matematica delle forme. Nei «Cosmicomitici» e nelle «Storie incredibili» esplora la logica e la geometria del racconto.",
+    "sample": "In «Il sentiero dei nidi di ragno» (1947) un bambino ritrova la via che porta al monte, in un disegno geometrico.",
+    "worked": "La poetica calviniana è il «senso» e l’intelligenza del testo: il racconto deve apparire come un gioco ben calibrato, dove la forma non divora il senso.",
+    "exercises": [
+     "Quale è la poetica di Calvino?",
+     "Racconta «Il sentiero dei nidi di ragno».",
+     "Quali sono i generi calviniani?",
+     "Che rapporto tra forma e senso in Calvino?",
+     "Che è la «narrazione per intelligenza»?"
+    ],
+    "test": [
+     "In che anni visse Calvino?",
+     "In che anno uscì il romanzo d’esordio?",
+     "In che anno nacque Calvino?",
+     "Dove è ambientato il primo romanzo?",
+     "Quale raccolta ha Calvino?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la forma.",
+     "Interpreta la poetica."
+    ],
+    "answers": [
+     "1923-1985",
+     "a Sanremo",
+     "il 1947",
+     "sul monte",
+     "i Cosmicomitici"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l12": {
+   "it": {
+    "title": "Natalia Ginzburg e la narrazione morale",
+    "theory": "Natalia Ginzburg (1916-1979), nata a Palermo e vissuta a Torino, ha una narrazione legata al privato, alle relazioni familiari e alla resistenza. Le opere «Borghi e altri labirinti» e «Vita e opinioni di Mafioso Ignazio Buttiglione» mostrano il suo umorismo e la sua attenzione morale.",
+    "sample": "In «Borghi e altri labirinti» la narratrice descrive la vita di paese, i labirinti della memoria e l’osservazione dei gesti.",
+    "worked": "La narrazione ginzburgiana è pacata e acuta: l’umorismo e la precisione della sintassi costruiscono una poesia della vita quotidiana.",
+    "exercises": [
+     "Quale è la narrazione di Ginzburg?",
+     "Racconta «Borghi e altri labirinti».",
+     "Qual è lo stile di Ginzburg?",
+     "Quale è la sua attenzione morale?",
+     "Quali temi tratta?"
+    ],
+    "test": [
+     "In che anni visse Ginzburg?",
+     "A quale città è legata?",
+     "In che anno è il libro?",
+     "Quale città è legata?",
+     "Quale è il suo tono?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura l’umorismo.",
+     "Interpreta lo stile."
+    ],
+    "answers": [
+     "1916-1979",
+     "a Palermo",
+     "a Torino",
+     "il rispetto della vita",
+     "l’umorismo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l13": {
+   "it": {
+    "title": "La scrittura femminile e il Novecento",
+    "theory": "La scrittura femminile del Novecento italiano ha prodotto una linea autonoma: Elsa Morante, Anna Maria Ortese, Natalia Ginzburg, Alda Merini. La loro poesia e narrazione interrogano il corpo, il tempo, la relazione e il dolore, dando una voce a esperienze spesso esclude.",
+    "sample": "Elsa Morante ha scritto «Passare la notte» (1941) e «La Storia» (1949), narrando il dolore e il riscatto femminile.",
+    "worked": "La scrittura femminile ha recuperato il punto di vista del corpo e della relazione, contribuendo a un rinnovamento della poesia e della narrazione italiana.",
+    "exercises": [
+     "Quale è la scrittura femminile?",
+     "Racconta l’opera di Elsa Morante.",
+     "Quali sono i temi della scrittura femminile?",
+     "Che voce ha aggiunto?",
+     "Quale è il rinnovamento prodotto?"
+    ],
+    "test": [
+     "Quale scrittrice scrisse Passare la notte?",
+     "In che anno uscì Passare la notte?",
+     "Quale è La Historia?",
+     "Quale scrittrice è legata al Novecento?",
+     "Che cosa ha recuperato la scrittura femminile?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Individura i temi.",
+     "Interpreta il rinnovamento."
+    ],
+    "answers": [
+     "Elsa Morante",
+     "il 1941",
+     "La Historia",
+     "il punto di vista del corpo",
+     "una voce autonoma"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l14": {
+   "it": {
+    "title": "La divisione delle lingue romanza",
+    "theory": "Le lingue romanza (o neolatine) discendono dal latino volgare, la varietà parlata del latino. Si ripartono in aree: italo-romanze (italiano, siciliano, napoletano, rumeno), gallorromanze (francese, occitano, catalano, provenzale), iberorromanze (spagnolo, portoghese), dalmatoromanze e retoromanze.",
+    "sample": "Le lingue romanza si differenziano per il trattamento delle vocali («caballo» spagnolo, «cavalo» portoghese, «cavallo» italiano, «cheval» francese).",
+    "worked": "La diversità romanza si è venuto realizzando con la caduta delle vocali finali e le diverse tendenze vocalizze e sintattiche, sia per l’influenza delle popolazioni.",
+    "exercises": [
+     "Che cos’è una lingua romanza?",
+     "Quale è l’area italo-romanza?",
+     "Quale è l’area gallorromanza?",
+     "Quale è l’area iberorromanza?",
+     "Quale è l’origine romanza?"
+    ],
+    "test": [
+     "Che lingua discende dal latino volgare?",
+     "Quale gruppo contiene il francese?",
+     "Quale gruppo contiene il spagnolo?",
+     "Quale vocabolo si spiega con la caduta delle finali?",
+     "Quale lingua è il rumeno?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Individura le aree.",
+     "Confronta due romanza."
+    ],
+    "answers": [
+     "le lingue romanza",
+     "il gallorromano",
+     "l’iberorromano",
+     "il latino volgare",
+     "il rumeno"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l15": {
+   "it": {
+    "title": "La caduta delle vocali finali",
+    "theory": "Il passaggio dal latino alle romanza ha visto la caduta delle vocali finali, ma non simmetrica: il latino conservava -a, -e, -o, -u finali, e le romanze l’hanno perse a diversa velocità. Il portoghese e il francese hanno perso il -o, mentre lo spagnolo e l’italiano lo hanno conservato in forme come «casa».",
+    "sample": "lat. «casa» → it. «casa», sp. «casa», pt. «casa», fr. «maison». L’italiano e lo spagnolo condividono il -a finale; il francese «maison» non mostra quella vocale.",
+    "worked": "La differenza tra «casa» e «maison» spiega una delle divisioni areali: l’italiano è uno dei gruppi che ha conservato la vocale finale del latino.",
+    "exercises": [
+     "Che cos’è la caduta delle vocali finali?",
+     "Quali lingue hanno conservato il -a finale?",
+     "Spiega la differenza tra «casa» e «maison».",
+     "Quale lingua ha perso il -o finale?",
+     "Quale processo ha accompagnato la romanza?"
+    ],
+    "test": [
+     "Che cosa è la caduta delle vocali finali?",
+     "Quale vocabolo italico conserva il -a?",
+     "Quale vocabolo francese non ha la vocale finale?",
+     "Quale lingua perse il -o?",
+     "Quale gruppo romanza condivide il -a?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura il processo.",
+     "Confronta due lingue."
+    ],
+    "answers": [
+     "la perdita delle vocali finali",
+     "l’italiano e lo spagnolo",
+     "maison",
+     "il portoghese",
+     "il latino"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l16": {
+   "it": {
+    "title": "Filologia romanza: testi e edizione",
+    "theory": "La filologia romanza studia le fonti scritte romanza. La sua prassi è l’edizione critica: si identificano le testimonianze (manoscritti e incunaboli), si confrontano per stabilire la lezione ottima. Il metodo filologico è ispirato alla critica testuale di Lachmann, già applicata al testo alto-tedesco.",
+    "sample": "L’editore deve riportare il testo originale, separato dalle varianti (lezioni) e da un apparato.",
+    "worked": "La filologia romanza si occupa anche della «storia dei testi»: come un testo è stato trasmesso, mutato e letto nel tempo.",
+    "exercises": [
+     "Che cos’è la filologia romanza?",
+     "Che cos’è l’edizione critica?",
+     "Quale è l’oggetto della critica testuale?",
+     "Che cosa mostra l’apparato?",
+     "Quale è la storia dei testi?"
+    ],
+    "test": [
+     "Quale disciplina studia le fonti romanza?",
+     "Quale metodo ispirò l’edizione filologica?",
+     "Quale strumenti sono le testimonianze?",
+     "Quale figura presenta le varianti?",
+     "Che cosa studia la storia dei testi?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la prassi.",
+     "Infine: Valuta il metodo."
+    ],
+    "answers": [
+     "la filologia romanza",
+     "l’edizione critica",
+     "i manoscritti",
+     "le varianti",
+     "la trasmissione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l17": {
+   "it": {
+    "title": "La linguistica romanza",
+    "theory": "La linguistica romanza studia le lingue romanza in una prospettiva sia storica (neofilologia) che sincronica. Studia l’evoluzione dei fonemi e dei morphemi, la formazione delle varianti e gli sviluppi dialettali. La linguistica romanza ha una forte tradizione italiana (Ascoli, Grassini, Ivanov).",
+    "sample": "Ascoli (1875) compilò uno studio sul dialetto milanese; la linguistica romanza ha poi applicato la grammatica storica e la fonologia.",
+    "worked": "La linguistica romanza non studia i vocaboli isolatamente, ma il loro sistema e la loro evoluzione nel tempo.",
+    "exercises": [
+     "Che cos’è la linguistica romanza?",
+     "Quale è la prospettiva storica?",
+     "Che cosa studia la fonologia romanza?",
+     "Quali lingue romanza studia?",
+     "Quale è la tradizione italiana?"
+    ],
+    "test": [
+     "Quale disciplina studia le romanza?",
+     "Che prospettiva ha la neofilologia?",
+     "Che cosa studia la grammatica storica?",
+     "Quale linguista milanese?",
+     "Che cosa studia la linguistica?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la disciplina.",
+     "Confronta con la filologia."
+    ],
+    "answers": [
+     "la linguistica romanza",
+     "la neofilologia",
+     "la grammatica storica",
+     "Ascoli",
+     "il sistema e l’evoluzione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l18": {
+   "it": {
+    "title": "Le romanze d’Italia e il dialetto",
+    "theory": "Le romanze d’italia sono: l’italiano (standard), il siciliano, il napoletano, il veneto, il sardo, il friulano. Ciascuna ha una sua storia: il siciliano e il napoletano derivano dal latino volgare con influenze greche e arabe.",
+    "sample": "Il siciliano «carrubbi» e il napoletano «carrubbo» derivano dal latino «carrubus», vocabolo entrato in uso in Sicilia e a Napoli.",
+    "worked": "Le romanze d’Italia mostrano come la cultura e la scrittura abbiano formatò le lingue, e come il dialetto sia un elemento di originalità.",
+    "exercises": [
+     "Quale sono le romanze d’Italia?",
+     "Quale è il siciliano?",
+     "Quale è il napoletano?",
+     "Quale è il sardo?",
+     "Quale influenza è greco-arabo?"
+    ],
+    "test": [
+     "Quale lingua standard d’Italia?",
+     "Quale dialetto deriva dal latino volgare?",
+     "Quale vocabolo siciliano?",
+     "Quale dialetto deriva dal latino carrubus?",
+     "Quale isola ha una romanza?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura le romanze.",
+     "Confronta due dialetti."
+    ],
+    "answers": [
+     "l’italiano",
+     "il siciliano",
+     "il napoletano",
+     "il sardo",
+     "le influenze greche e arabe"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l19": {
+   "it": {
+    "title": "Il latino e la struttura romanza",
+    "theory": "Il latino ha una morfologia di desinenze; le romanze l’hanno semplificata (sostantivo e aggettivo, verbi coniugati). La struttura romanza deriva dalla evoluzione fonologica: la sillabazione, la palatalizzazione e la sillaba finale si sono modificate.",
+    "sample": "lat. «finire» → it. «finire», fr. «finir», sp. «finir». La desinenza si è dimezzata.",
+    "worked": "La struttura romanza mostra una «semplificazione» morfologica accompagnata da un rinnovamento sintattico e fonologico.",
+    "exercises": [
+     "Che cosa è la morfologia romanza?",
+     "Quale è la semplificazione romanza?",
+     "Spiega il passaggio da finire.",
+     "Quale è la palatalizzazione?",
+     "Che cos’è la sillabazione?"
+    ],
+    "test": [
+     "Che cosa ha il latino?",
+     "Che cosa hanno le romanze?",
+     "Quale vocabolo francese?",
+     "Quale mutamento fonologico?",
+     "Quale forma ha la sillaba?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura la struttura.",
+     "Confronta latino e romanza."
+    ],
+    "answers": [
+     "desinenze",
+     "semplificazione",
+     "finir",
+     "palatalizzazione",
+     "la sillabazione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l20": {
+   "it": {
+    "title": "Morfologia: il verbo",
+    "theory": "La morfologia studia le forme delle parole. Il verbo italiano ha tre coniugazioni: -are, -ere, -ire. Offre forme personali (presente, passato prossimo, futuro, imperfetto, etc.) e forme impersonali e pronominali. La coniugazione segue radicale + desinenza.",
+    "sample": "Coniugazione di «finire»: presente «finisco, finisci, finisce, finiamo, finite, finiscono»; futuro «finirò».",
+    "worked": "Il verbo è una classe di parole al centro della morfologia: la sua struttura di desinenze caratterizza la sintassi e la flessione romanza.",
+    "exercises": [
+     "Che cos’è la morfologia?",
+     "Quali sono le tre coniugazioni?",
+     "Racconta la coniugazione di finire.",
+     "Quale è la forma pronominale del verbo?",
+     "Quale è la desinenza?"
+    ],
+    "test": [
+     "Quale disciplina studia le forme delle parole?",
+     "Quale verbo ha desinenza -ire?",
+     "Quale è il futuro di finire?",
+     "Quale è la coniugazione di amare?",
+     "Quale è la desinenza di terminare?"
+    ],
+    "steps": [
+     "Ricostruisci la coniugazione.",
+     "Individura le forme.",
+     "Confronta tre verbi."
+    ],
+    "answers": [
+     "tre coniugazioni",
+     "-ire",
+     "finirò",
+     "-are",
+     "desinenza"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l21": {
+   "it": {
+    "title": "Sintassi: coordinazione e sottoordinazione",
+    "theory": "La sintassi studia i rapporti tra proposizioni. Una proposizione è una frase con verbo. Le proposizioni sono coordinate (giunte da coordinative) e subordinate (introdotte da subordinative). La coordinata è indipendente; la subordinata dipende da una principale.",
+    "sample": "«Io sarò contento se mi aiuti»: la subordinata avverbiale «se mi aiuti» dipende da «Io sarò contento», che è la principale.",
+    "worked": "La coordinazione e la sottoordinazione orientano la sintassi: coordinata e subordinata si distinguono per il grado di autonomia grammaticale.",
+    "exercises": [
+     "Che cos’è la sintassi?",
+     "Che cos’è una proposizione?",
+     "Quale è la coordinazione?",
+     "Quale è la sottoordinazione?",
+     "Identifica la subordinata in «se mi aiuti»."
+    ],
+    "test": [
+     "Quale è una frase con verbo?",
+     "Quale è la principale in «se mi aiuti»?",
+     "Quale è la coordinata?",
+     "Quale è la subordinata?",
+     "Quale è l’accordo della principale?"
+    ],
+    "steps": [
+     "Prima: Leggi la frase.",
+     "Individura le proposizioni.",
+     "Classifica le subordinate."
+    ],
+    "answers": [
+     "i rapporti tra proposizioni",
+     "una frase con verbo",
+     "la coordinazione",
+     "la sottoordinazione",
+     "se mi aiuti"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l22": {
+   "it": {
+    "title": "Sintassi: l’accordo e la concordanza",
+    "theory": "La concordanza è un principio sinttico: il verbo concorda in persona e numero con il soggetto. Il soggetto può essere invertito, anticipato o rinviato; la concordanza si realizza anche quando il soggetto è lontano dal verbo.",
+    "sample": "«Il libro che ho letto è molto interessante»: «è» concorda con «libro», che è il soggetto anticipato da «che ho letto».",
+    "worked": "La concordanza mostra come la sintassi segua il soggetto, non la posizione delle parole: il verbo si accorda con il nome con cui ha un rapporto di dipendenza.",
+    "exercises": [
+     "Che cos’è la concordanza?",
+     "In che modo il verbo si accorda con il soggetto?",
+     "Quale è il soggetto in «Il libro che ho letto»?",
+     "Quale proposizione contiene il verbo «è»?",
+     "Quale è il principio che regola l’accordo?"
+    ],
+    "test": [
+     "Quale verbo concorda?",
+     "In che modo concorda il verbo?",
+     "Quale elemento fa da soggetto?",
+     "Quale è la proposizione relativa?",
+     "Quale è la conseguenza della concordanza?"
+    ],
+    "steps": [
+     "Prima: Leggi la frase.",
+     "Individura la concordanza.",
+     "Valuta il distacco del soggetto."
+    ],
+    "answers": [
+     "il verbo concorda",
+     "in persona e numero",
+     "il libro",
+     "che ho letto",
+     "l’accordo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l23": {
+   "it": {
+    "title": "Grammatica descrittiva e normativa",
+    "theory": "La grammatica ha due funzioni: descrivere la lingua usata (grammatica descrittiva) e indicare le regole di una lingua standard (grammatica normativa). La norma ha valore sociale e può cambiare: la descrizione ha valore scientifico.",
+    "sample": "Un esempio normativo: l’uso di «dare» come verbo, con forma pronominale «dargli»; un esempio descrittivo: l’uso di «farla» nei locutori.",
+    "worked": "La grammatica non è un catalogo arbitrario: descrive un sistema di relazioni linguistiche, che ha un utilizzo sociale e una storia.",
+    "exercises": [
+     "Che cos’è la grammatica descrittiva?",
+     "Che cos’è la grammatica normativa?",
+     "Quale è il valore della norma?",
+     "Quale funzione ha la grammatica?",
+     "Che esempio illustra?"
+    ],
+    "test": [
+     "Quale funzione ha la grammatica descrittiva?",
+     "Quale verbo illustra la norma?",
+     "Quale è la forma pronominale?",
+     "Quale è il valore scientifico?",
+     "Quale è il sistema?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individura le funzioni.",
+     "Confronta descrittiva e normativa."
+    ],
+    "answers": [
+     "descrive",
+     "indica",
+     "la norma",
+     "dargli",
+     "un sistema"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l24": {
+   "it": {
+    "title": "La sintassi italiana e l’esercizio",
+    "theory": "Un esercizio di sintassi: si presenta una frase e si devono individuare la principale, le subordinate e le coordinate, il soggetto e il predicato. Esempi: «La lettera che ho scritto è partita» e «Mi ha scritto perché vuole aiutarmi».",
+    "sample": "In «La lettera che ho scritto è partita»: principale «è partita», subordinata relativa «che ho scritto», soggetto «la lettera».",
+    "worked": "L’esercizio ha lo scopo di capire le strutture della frase: ogni proposizione ha un suo ruolo, e la sintassi ne descrive la dipendenza.",
+    "exercises": [
+     "In cosa consiste l’esercizio di sintassi?",
+     "Quale è la principale in «La lettera…»?",
+     "Quale proposizione è relativa?",
+     "Quale termine fa da soggetto?",
+     "Quale è lo scopo dell’esercizio?"
+    ],
+    "test": [
+     "Quale è la proposizione principale?",
+     "Quale è la subordinata relativa?",
+     "Quale è il predicato?",
+     "Quale è il soggetto?",
+     "Quale è la relazione tra le proposizioni?"
+    ],
+    "steps": [
+     "Prima: Leggi le frasi.",
+     "Individura le proposizioni.",
+     "Classifica le strutture."
+    ],
+    "answers": [
+     "una frase",
+     "è partita",
+     "che ho scritto",
+     "la lettera",
+     "capire la struttura"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l25": {
+   "it": {
+    "title": "Metodologia della ricerca e la tesi",
+    "theory": "La tesi di laurea in Lettere moderne si scrive con una metodologia precisa: definire l’oggetto (autore, opera o concetto), formulare una questione critica, consultare le fonti primarie e la bibliografia critica, impostare un piano (introduzione, capitoli, conclusione), citare in nota con autore, titolo, editore, anno e pagina.",
+    "sample": "Schema: introduzione (oggetto e questione), capitoli per problemi, conclusione, bibliografia, indici.",
+    "worked": "Il lavoro di laurea è una ricerca personale: deve essere chiara la tesi (l’argomento da sostenere) e il lettore deve poter seguire la dimostrazione e verificare le fonti.",
+    "exercises": [
+     "Quali sono i passaggi della metodologia?",
+     "Quale è l’oggetto della tesi?",
+     "Quali sono le due bibliografie?",
+     "Quale è la struttura?",
+     "Quale è la citazione in nota?"
+    ],
+    "test": [
+     "Quale è la prima fase?",
+     "Quale è la questione critica?",
+     "Quale bibliografia consultare?",
+     "Quali parti ha la tesi?",
+     "Quale elemento deve avere il lettore?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Poi: Individura le fasi.",
+     "Infine: Progetta un piano."
+    ],
+    "answers": [
+     "l’oggetto",
+     "la questione critica",
+     "primaria e critica",
+     "introduzione, capitoli, conclusione",
+     "autore, titolo, editore, anno, pagina"
+    ]
+   }
+  }
+ }
+}

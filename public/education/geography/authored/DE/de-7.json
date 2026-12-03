@@ -1,0 +1,915 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "7",
+ "version": "24b9a7ec6c161f77fa9360f56c0b9104c577829e926eb38fdfcadddc82293de1",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_erdkunde_gymnasium.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Erdkunde Gymnasium (G9, Sekundarstufe I), Jahrgangsstufe 7/8: Deutschland als Lebens- und Wirtschaftsraum, Bevölkerung und Siedlung, Landwirtschaft, Industrie und Dienstleistungen, Energie und Verkehr, Schutz natürlicher Ressourcen; in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Erdkunde · Klasse 7",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder den Unterricht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Bevölkerung und Siedlung in Deutschland",
+   "keys": [
+    "eu-year-de-lower-7-l01",
+    "eu-year-de-lower-7-l02",
+    "eu-year-de-lower-7-l03",
+    "eu-year-de-lower-7-l04",
+    "eu-year-de-lower-7-l05"
+   ]
+  },
+  {
+   "title": "Landwirtschaft in Deutschland",
+   "keys": [
+    "eu-year-de-lower-7-l06",
+    "eu-year-de-lower-7-l07",
+    "eu-year-de-lower-7-l08",
+    "eu-year-de-lower-7-l09",
+    "eu-year-de-lower-7-l10"
+   ]
+  },
+  {
+   "title": "Industrie und Dienstleistungen",
+   "keys": [
+    "eu-year-de-lower-7-l11",
+    "eu-year-de-lower-7-l12",
+    "eu-year-de-lower-7-l13",
+    "eu-year-de-lower-7-l14",
+    "eu-year-de-lower-7-l15"
+   ]
+  },
+  {
+   "title": "Energie und Verkehr",
+   "keys": [
+    "eu-year-de-lower-7-l16",
+    "eu-year-de-lower-7-l17",
+    "eu-year-de-lower-7-l18",
+    "eu-year-de-lower-7-l19",
+    "eu-year-de-lower-7-l20"
+   ]
+  },
+  {
+   "title": "Natürliche Ressourcen schützen",
+   "keys": [
+    "eu-year-de-lower-7-l21",
+    "eu-year-de-lower-7-l22",
+    "eu-year-de-lower-7-l23",
+    "eu-year-de-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-7-l01": {
+   "de": {
+    "title": "Bevölkerungsverteilung in Deutschland",
+    "theory": "Rund 84 Millionen Menschen leben in Deutschland, im Durchschnitt etwa 235 pro Quadratkilometer. Die Verteilung ist ungleich: Ballungsräume wie Rhein-Ruhr, Rhein-Main, Berlin, Hamburg oder München sind dicht besiedelt, ländliche Räume etwa in Mecklenburg-Vorpommern dünn. Die Bevölkerungsdichte gibt Einwohner je Fläche an.",
+    "sample": "Frankfurt hat rund 3000 Einwohner je km², der Vogelsbergkreis unter 100.",
+    "worked": "Der Unterschied zeigt den Gegensatz von Verdichtungsraum und ländlichem Raum innerhalb Hessens. Arbeitsplätze und Verkehr ziehen Menschen in die Städte.",
+    "exercises": [
+     "Berechne die Bevölkerungsdichte eines Landkreises aus Einwohnerzahl und Fläche.",
+     "Nenne fünf Ballungsräume Deutschlands.",
+     "Beschreibe eine Karte der Bevölkerungsdichte.",
+     "Warum leben in manchen Regionen wenige Menschen?",
+     "Vergleiche Frankfurt und den Vogelsbergkreis."
+    ],
+    "test": [
+     "Wie viele Menschen leben in Deutschland?",
+     "Was gibt die Bevölkerungsdichte an?",
+     "Nenne einen Ballungsraum in Hessen.",
+     "Wie dicht ist Deutschland im Durchschnitt besiedelt?",
+     "Welches Bundesland ist eher dünn besiedelt?"
+    ],
+    "steps": [
+     "Lies die Legende der Dichtekarte.",
+     "Suche dicht und dünn besiedelte Räume.",
+     "Berechne die Dichte mit Einwohnern durch Fläche.",
+     "Erkläre die Unterschiede mit Wirtschaft und Verkehr."
+    ],
+    "answers": [
+     "rund 84 Millionen",
+     "Einwohner je Quadratkilometer",
+     "das Rhein-Main-Gebiet",
+     "etwa 235 Einwohner je km²",
+     "Mecklenburg-Vorpommern"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l02": {
+   "de": {
+    "title": "Der demographische Wandel",
+    "theory": "Die Bevölkerung Deutschlands altert: Es werden weniger Kinder geboren, und die Menschen leben länger. Ohne Zuwanderung würde die Bevölkerung schrumpfen. Bevölkerungsdiagramme (Alterspyramiden) zeigen den Altersaufbau; die deutsche Pyramide ähnelt heute eher einer Urne. Folgen betreffen Rente, Pflege, Schulen und Arbeitsmarkt.",
+    "sample": "Im Jahr 1950 war die Alterspyramide unten breit, heute ist sie in der Mitte am breitesten.",
+    "worked": "Die geburtenstarken Jahrgänge der 1960er-Jahre sind jetzt im mittleren Alter. Wenn sie in Rente gehen, fehlen viele Arbeitskräfte.",
+    "exercises": [
+     "Beschreibe den Altersaufbau einer Alterspyramide.",
+     "Nenne zwei Ursachen des demographischen Wandels.",
+     "Welche Folgen hat die Alterung für die Rente?",
+     "Warum ist Zuwanderung für Deutschland wichtig?",
+     "Vergleiche die Alterspyramide von 1950 mit heute."
+    ],
+    "test": [
+     "Was bedeutet demographischer Wandel?",
+     "Welche Form hat die deutsche Alterspyramide heute?",
+     "Steigt oder sinkt die Lebenserwartung?",
+     "Was würde ohne Zuwanderung passieren?",
+     "Welche Bereiche sind von der Alterung betroffen?"
+    ],
+    "steps": [
+     "Lies Achsen und Geschlechter der Pyramide ab.",
+     "Beschreibe die Form des Diagramms.",
+     "Erkläre Ursachen der Veränderungen.",
+     "Leite Folgen für die Gesellschaft ab."
+    ],
+    "answers": [
+     "die Alterung und Veränderung der Bevölkerung",
+     "eher eine Urnenform",
+     "sie steigt",
+     "die Bevölkerung würde schrumpfen",
+     "Rente, Pflege, Schulen und Arbeitsmarkt"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l03": {
+   "de": {
+    "title": "Zuwanderung nach Deutschland",
+    "theory": "Rund ein Viertel der Menschen in Deutschland hat eine Einwanderungsgeschichte. Gastarbeiter kamen ab den 1950er-Jahren aus Italien, Spanien, Griechenland und der Türkei; später kamen Spätaussiedler, EU-Bürger und Geflüchtete. Gründe sind Arbeit, Familie, Studium oder Flucht vor Krieg und Verfolgung (Push- und Pull-Faktoren).",
+    "sample": "In Frankfurt haben mehr als die Hälfte der Einwohner eine Einwanderungsgeschichte.",
+    "worked": "Die Stadt zieht wegen Flughafen, Banken und Universitäten Menschen aus aller Welt an. Das prägt Sprache, Kultur und Stadtteile.",
+    "exercises": [
+     "Erkläre Push- und Pull-Faktoren an einem Beispiel.",
+     "Nenne Herkunftsländer der Gastarbeiter.",
+     "Warum ist Frankfurt besonders international?",
+     "Welche Chancen und Herausforderungen bringt Zuwanderung?",
+     "Befrage eine Person über die Geschichte ihrer Zuwanderung."
+    ],
+    "test": [
+     "Wie viele Menschen haben eine Einwanderungsgeschichte etwa?",
+     "Was sind Pull-Faktoren?",
+     "Seit wann kamen Gastarbeiter?",
+     "Nenne einen Grund für Flucht.",
+     "Welche Stadt hat besonders viele Zugewanderte?"
+    ],
+    "steps": [
+     "Unterscheide Push- und Pull-Faktoren.",
+     "Ordne Gruppen von Zuwanderern zeitlich ein.",
+     "Erkläre Gründe der Wanderung.",
+     "Beurteile Chancen und Herausforderungen."
+    ],
+    "answers": [
+     "rund ein Viertel",
+     "Faktoren, die Menschen anziehen",
+     "ab den 1950er-Jahren",
+     "Krieg",
+     "Frankfurt"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l04": {
+   "de": {
+    "title": "Stadt und Umland: Suburbanisierung",
+    "theory": "Viele Familien ziehen aus der Stadt ins Umland, weil Wohnen dort günstiger und grüner ist (Suburbanisierung). Die Arbeitsplätze bleiben oft in der Stadt, so entstehen Pendlerströme. Gleichzeitig wachsen Städte wie Frankfurt wieder, weil junge Menschen zuziehen. Wohnraum wird knapp, Mieten steigen.",
+    "sample": "Aus dem Main-Taunus-Kreis pendeln jeden Morgen Zehntausende nach Frankfurt.",
+    "worked": "Die Pendler belasten Straßen und Bahnen. Die Region versucht, mit S-Bahn-Ausbau und Radwegen gegenzusteuern.",
+    "exercises": [
+     "Erkläre den Begriff Suburbanisierung.",
+     "Warum ziehen Familien ins Umland?",
+     "Welche Probleme entstehen durch Pendlerverkehr?",
+     "Warum steigen die Mieten in Frankfurt?",
+     "Entwickle Vorschläge für weniger Pendlerverkehr."
+    ],
+    "test": [
+     "Was bedeutet Suburbanisierung?",
+     "Warum ist Wohnen im Umland beliebt?",
+     "Was entsteht, wenn Wohn- und Arbeitsort getrennt sind?",
+     "Wachsen oder schrumpfen Städte wie Frankfurt?",
+     "Nenne eine Folge knappen Wohnraums."
+    ],
+    "steps": [
+     "Beschreibe die Wanderung ins Umland.",
+     "Erkläre die Gründe der Familien.",
+     "Nenne Folgen für Verkehr und Umwelt.",
+     "Entwickle Lösungsvorschläge für die Region."
+    ],
+    "answers": [
+     "der Wegzug aus der Stadt ins Umland",
+     "es ist günstiger und grüner",
+     "Pendlerströme",
+     "sie wachsen",
+     "steigende Mieten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l05": {
+   "de": {
+    "title": "Ländliche Räume im Wandel",
+    "theory": "Ländliche Räume verlieren mancherorts Einwohner: Junge Menschen ziehen für Ausbildung und Arbeit weg, Geschäfte, Schulen und Arztpraxen schließen. Andere ländliche Räume nahe Städten wachsen. Gegenmaßnahmen sind schnelles Internet, Dorfläden, Bürgerbusse und neue Arbeitsformen wie Homeoffice.",
+    "sample": "Ein Dorf im Vogelsberg richtet einen genossenschaftlichen Dorfladen ein.",
+    "worked": "Die Einwohner sichern so die Nahversorgung selbst. Solche Initiativen machen ländliche Räume wieder attraktiver.",
+    "exercises": [
+     "Nenne Ursachen der Abwanderung aus ländlichen Räumen.",
+     "Welche Folgen hat die Abwanderung?",
+     "Nenne vier Maßnahmen, um Dörfer attraktiv zu machen.",
+     "Warum wachsen ländliche Räume nahe Städten?",
+     "Bewerte die Rolle des Internets für ländliche Räume."
+    ],
+    "test": [
+     "Warum ziehen junge Menschen weg?",
+     "Was schließt in schrumpfenden Dörfern?",
+     "Was ist ein Dorfladen?",
+     "Welche ländlichen Räume wachsen?",
+     "Wie kann Homeoffice helfen?"
+    ],
+    "steps": [
+     "Beschreibe die Bevölkerungsentwicklung.",
+     "Erkläre die Ursachen der Abwanderung.",
+     "Nenne Folgen für die Versorgung.",
+     "Bewerte mögliche Gegenmaßnahmen."
+    ],
+    "answers": [
+     "für Ausbildung und Arbeit",
+     "Geschäfte, Schulen und Arztpraxen",
+     "ein Laden zur Nahversorgung im Ort",
+     "die nahe Städten",
+     "man kann auf dem Land wohnen und arbeiten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l06": {
+   "de": {
+    "title": "Natürliche Voraussetzungen der Landwirtschaft",
+    "theory": "Ob und wie Landwirtschaft betrieben wird, hängt von Boden, Klima und Relief ab. Fruchtbare Lössböden in Börden eignen sich für Weizen und Zuckerrüben; feuchte, kühle Mittelgebirge eher für Grünland und Viehhaltung; warme Lagen für Wein und Obst. Gunst- und Ungunsträume unterscheiden sich stark.",
+    "sample": "Die Magdeburger Börde gehört zu den fruchtbarsten Gebieten Deutschlands, der Hochtaunus ist dagegen Grünland und Wald.",
+    "worked": "Die Börde hat tiefgründigen Löss und mildes Klima. Im Taunus sind die Böden flach, steinig und das Klima rauer.",
+    "exercises": [
+     "Nenne drei natürliche Voraussetzungen der Landwirtschaft.",
+     "Was ist eine Börde?",
+     "Unterscheide Gunst- und Ungunstraum.",
+     "Ordne Wein, Weizen und Milchvieh geeigneten Räumen zu.",
+     "Beschreibe eine Karte der Bodennutzung in Deutschland."
+    ],
+    "test": [
+     "Welche Böden sind besonders fruchtbar?",
+     "Was wächst in Börden?",
+     "Welche Nutzung ist im Mittelgebirge verbreitet?",
+     "Was ist ein Gunstraum?",
+     "Wo wächst Wein?"
+    ],
+    "steps": [
+     "Nenne die natürlichen Faktoren.",
+     "Beschreibe ihre Ausprägung im Raum.",
+     "Ordne die Nutzung zu.",
+     "Erkläre Gunst- und Ungunsträume."
+    ],
+    "answers": [
+     "Lössböden",
+     "Weizen und Zuckerrüben",
+     "Grünland und Viehhaltung",
+     "ein Raum mit günstigen Bedingungen",
+     "in warmen Lagen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l07": {
+   "de": {
+    "title": "Strukturwandel in der Landwirtschaft",
+    "theory": "Vor 70 Jahren arbeitete noch fast jeder vierte Erwerbstätige in der Landwirtschaft, heute etwa jeder hundertste. Höfe wurden größer, spezialisierter und stärker mechanisiert. Die Erträge pro Hektar haben sich vervielfacht. Kleine Betriebe gaben auf; viele Landwirte haben Nebeneinkünfte wie Ferienwohnungen oder Solaranlagen.",
+    "sample": "Ein Landwirt ernährte 1950 rund 10 Menschen, heute über 130.",
+    "worked": "Die Steigerung kommt von Maschinen, Dünger, Züchtung und Pflanzenschutz. Sie hat aber auch Folgen für Umwelt und Artenvielfalt.",
+    "exercises": [
+     "Beschreibe den Strukturwandel der Landwirtschaft.",
+     "Wie viele Menschen ernährt ein Landwirt heute?",
+     "Warum gaben viele kleine Betriebe auf?",
+     "Nenne Folgen der Intensivierung für die Umwelt.",
+     "Welche Nebeneinkünfte haben Landwirte?"
+    ],
+    "test": [
+     "Wie viele Erwerbstätige arbeiten heute in der Landwirtschaft?",
+     "Wie viele Menschen ernährte ein Landwirt 1950?",
+     "Werden Höfe größer oder kleiner?",
+     "Was bedeutet Mechanisierung?",
+     "Nenne eine Nebeneinkunft."
+    ],
+    "steps": [
+     "Vergleiche Zahlen von früher und heute.",
+     "Beschreibe die Veränderungen der Höfe.",
+     "Erkläre die Ursachen des Wandels.",
+     "Bewerte die Folgen für die Umwelt."
+    ],
+    "answers": [
+     "etwa ein Prozent",
+     "rund 10",
+     "größer",
+     "der Einsatz von Maschinen",
+     "Ferienwohnungen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l08": {
+   "de": {
+    "title": "Konventionelle und ökologische Landwirtschaft",
+    "theory": "Konventionelle Betriebe setzen auf hohe Erträge mit mineralischem Dünger und chemischem Pflanzenschutz. Ökologische Betriebe verzichten darauf, nutzen Fruchtfolgen, Mist und Kompost und halten Tiere artgerechter. Bio-Produkte sind teurer, weil die Erträge geringer sind. Der Anteil des Ökolandbaus wächst.",
+    "sample": "Ein Biohof in der Wetterau baut im Wechsel Kleegras, Weizen, Kartoffeln und Hafer an.",
+    "worked": "Die Fruchtfolge hält den Boden fruchtbar: Klee bindet Stickstoff aus der Luft und ersetzt Kunstdünger.",
+    "exercises": [
+     "Vergleiche konventionelle und ökologische Landwirtschaft in einer Tabelle.",
+     "Warum sind Bio-Produkte teurer?",
+     "Was ist eine Fruchtfolge?",
+     "Erkläre die Aufgabe von Klee im Ökolandbau.",
+     "Untersuche im Supermarkt Siegel für Bio-Produkte."
+    ],
+    "test": [
+     "Was nutzt die konventionelle Landwirtschaft?",
+     "Worauf verzichtet der Ökolandbau?",
+     "Welche Pflanze bindet Stickstoff?",
+     "Warum sind die Erträge im Ökolandbau geringer?",
+     "Wächst der Anteil des Ökolandbaus?"
+    ],
+    "steps": [
+     "Nenne Merkmale beider Formen.",
+     "Vergleiche Erträge und Preise.",
+     "Erkläre die Rolle der Fruchtfolge.",
+     "Beurteile Vor- und Nachteile beider Wege."
+    ],
+    "answers": [
+     "Mineraldünger und Pflanzenschutzmittel",
+     "auf chemischen Dünger und Pflanzenschutz",
+     "Klee",
+     "wegen des Verzichts auf Chemie",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l09": {
+   "de": {
+    "title": "Sonderkulturen: Wein und Obst",
+    "theory": "Sonderkulturen wie Wein, Obst, Hopfen oder Spargel brauchen besondere Bedingungen und viel Handarbeit. Weinbau gedeiht an sonnigen Südhängen in warmen Flusstälern, etwa im Rheingau. Die Bergstraße ist für Obst und Mandelblüte bekannt. Sonderkulturen bringen auf kleiner Fläche hohe Erträge.",
+    "sample": "Im Rheingau zwischen Wiesbaden und Rüdesheim wachsen die Reben an steilen Südhängen.",
+    "worked": "Südhänge erhalten mehr Sonnenstrahlung, der Rhein speichert Wärme, der Taunus schützt vor kalten Nordwinden. So entsteht ein Gunstraum für Wein.",
+    "exercises": [
+     "Was sind Sonderkulturen?",
+     "Erkläre, warum im Rheingau Wein wächst.",
+     "Warum brauchen Sonderkulturen viel Handarbeit?",
+     "Nenne Sonderkulturen in Deutschland.",
+     "Zeichne einen Hang mit Sonneneinstrahlung."
+    ],
+    "test": [
+     "Nenne eine Sonderkultur.",
+     "Wo liegt der Rheingau?",
+     "Warum eignen sich Südhänge?",
+     "Welches Gebirge schützt den Rheingau?",
+     "Wofür ist die Bergstraße bekannt?"
+    ],
+    "steps": [
+     "Definiere Sonderkulturen.",
+     "Nenne die Standortfaktoren.",
+     "Erkläre den Einfluss von Hang und Fluss.",
+     "Beurteile die wirtschaftliche Bedeutung."
+    ],
+    "answers": [
+     "Wein",
+     "zwischen Wiesbaden und Rüdesheim",
+     "sie erhalten mehr Sonne",
+     "der Taunus",
+     "für Obst und Mandelblüte"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l10": {
+   "de": {
+    "title": "Unsere Ernährung: regional und global",
+    "theory": "Lebensmittel im Supermarkt stammen aus der Region, aus Europa und aus aller Welt. Bananen, Kaffee und Kakao wachsen nur in den Tropen, Erdbeeren im Winter kommen aus Spanien oder Marokko. Lange Transportwege und Gewächshäuser verbrauchen Energie. Regionale und saisonale Produkte sparen oft CO₂.",
+    "sample": "Ein Apfel aus dem hessischen Obstanbau hat im Herbst eine bessere Klimabilanz als ein Apfel aus Neuseeland.",
+    "worked": "Im Frühsommer kann sich das umkehren, weil heimische Äpfel monatelang gekühlt gelagert werden müssen. Saisonalität ist also ebenso wichtig wie Regionalität.",
+    "exercises": [
+     "Untersuche, woher fünf Lebensmittel aus deinem Kühlschrank stammen.",
+     "Was bedeutet regional und saisonal?",
+     "Warum wachsen Bananen nicht in Deutschland?",
+     "Erstelle einen Saisonkalender für heimisches Obst.",
+     "Vergleiche die Klimabilanz zweier Äpfel."
+    ],
+    "test": [
+     "Wo wachsen Kakao und Kaffee?",
+     "Was sind saisonale Produkte?",
+     "Woher kommen Erdbeeren im Winter oft?",
+     "Warum kann ein gelagerter Apfel eine schlechtere Bilanz haben?",
+     "Was verbraucht Gewächshausanbau?"
+    ],
+    "steps": [
+     "Ermittle die Herkunft der Produkte.",
+     "Ordne sie auf einer Weltkarte ein.",
+     "Vergleiche Transport und Lagerung.",
+     "Beurteile dein eigenes Einkaufsverhalten."
+    ],
+    "answers": [
+     "in den Tropen",
+     "Produkte, die gerade bei uns reifen",
+     "aus Spanien oder Marokko",
+     "wegen der langen Kühlung",
+     "viel Energie"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l11": {
+   "de": {
+    "title": "Standortfaktoren der Industrie",
+    "theory": "Unternehmen wählen ihren Standort nach Standortfaktoren. Harte Faktoren sind z. B. Verkehrsanbindung, Flächen, Rohstoffe, Arbeitskräfte und Steuern; weiche Faktoren sind Image, Freizeitangebot und Lebensqualität. Früher waren Rohstoffe entscheidend, heute zählen Verkehr, Fachkräfte und Nähe zu Kunden.",
+    "sample": "Opel baute sein Werk in Rüsselsheim am Main, nahe Frankfurt und mit Bahn- und Straßenanschluss.",
+    "worked": "Die Lage bietet Fachkräfte, Zulieferer und Verkehrswege. Für ein großes Werk sind diese harten Standortfaktoren entscheidend.",
+    "exercises": [
+     "Unterscheide harte und weiche Standortfaktoren.",
+     "Nenne fünf Standortfaktoren für ein Autowerk.",
+     "Warum waren früher Rohstoffe wichtiger?",
+     "Erkläre die Standortwahl von Opel in Rüsselsheim.",
+     "Welche Standortfaktoren sind für dich als künftige Fachkraft wichtig?"
+    ],
+    "test": [
+     "Was ist ein Standortfaktor?",
+     "Nenne einen harten Standortfaktor.",
+     "Nenne einen weichen Standortfaktor.",
+     "Wo liegt das Opel-Stammwerk?",
+     "Was zählt heute besonders?"
+    ],
+    "steps": [
+     "Nenne die Anforderungen des Unternehmens.",
+     "Ordne harte und weiche Faktoren.",
+     "Prüfe den Standort mit der Karte.",
+     "Begründe die Standortwahl."
+    ],
+    "answers": [
+     "ein Grund für die Wahl eines Standorts",
+     "die Verkehrsanbindung",
+     "das Image",
+     "in Rüsselsheim",
+     "Verkehr, Fachkräfte und Kundennähe"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l12": {
+   "de": {
+    "title": "Das Ruhrgebiet im Strukturwandel",
+    "theory": "Das Ruhrgebiet war mit Kohle und Stahl das größte Industriegebiet Europas. Ab den 1960er-Jahren wurde Kohle billiger importiert, Zechen und Hütten schlossen; 2018 endete der Steinkohlenbergbau. Heute prägen Dienstleistungen, Hochschulen, Logistik und Kultur die Region. Alte Industrieanlagen wurden zu Museen und Parks.",
+    "sample": "Die Zeche Zollverein in Essen ist heute UNESCO-Welterbe und Kulturzentrum.",
+    "worked": "Aus der früher größten Zeche der Welt wurde ein Ort für Museen, Design und Veranstaltungen. Das steht für den Wandel der Region.",
+    "exercises": [
+     "Beschreibe die Entwicklung des Ruhrgebiets.",
+     "Warum schlossen die Zechen?",
+     "Was bedeutet Strukturwandel?",
+     "Nenne neue Wirtschaftszweige im Ruhrgebiet.",
+     "Erkläre das Beispiel Zeche Zollverein."
+    ],
+    "test": [
+     "Wofür war das Ruhrgebiet bekannt?",
+     "Wann endete der Steinkohlenbergbau?",
+     "Was ist die Zeche Zollverein heute?",
+     "Warum wurde Kohle importiert?",
+     "Was prägt das Ruhrgebiet heute?"
+    ],
+    "steps": [
+     "Beschreibe die frühere Wirtschaft.",
+     "Erkläre die Ursachen des Niedergangs.",
+     "Nenne neue Wirtschaftszweige.",
+     "Bewerte den Erfolg des Wandels."
+    ],
+    "answers": [
+     "Kohle und Stahl",
+     "2018",
+     "UNESCO-Welterbe und Kulturzentrum",
+     "weil sie billiger war",
+     "Dienstleistungen, Hochschulen und Kultur"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l13": {
+   "de": {
+    "title": "Wirtschaftssektoren",
+    "theory": "Die Wirtschaft wird in drei Sektoren eingeteilt: den primären Sektor (Land- und Forstwirtschaft, Fischerei, Bergbau), den sekundären Sektor (Industrie und Handwerk) und den tertiären Sektor (Dienstleistungen wie Handel, Banken, Bildung, Gesundheit). In Deutschland arbeiten heute rund drei Viertel im tertiären Sektor.",
+    "sample": "In Frankfurt arbeiten besonders viele Menschen bei Banken, Versicherungen und am Flughafen.",
+    "worked": "Das sind Dienstleistungen. Frankfurt ist darum ein typisches Zentrum des tertiären Sektors.",
+    "exercises": [
+     "Ordne zehn Berufe den drei Sektoren zu.",
+     "Beschreibe die Entwicklung der Sektoren seit 1950.",
+     "Warum wächst der tertiäre Sektor?",
+     "Erkläre die Wirtschaft Frankfurts mit dem Sektorenmodell.",
+     "Zeichne ein Diagramm zur Verteilung der Erwerbstätigen."
+    ],
+    "test": [
+     "Welche Bereiche gehören zum primären Sektor?",
+     "Was umfasst der sekundäre Sektor?",
+     "Wie viele arbeiten im tertiären Sektor etwa?",
+     "Zu welchem Sektor gehören Banken?",
+     "Zu welchem Sektor gehört der Bergbau?"
+    ],
+    "steps": [
+     "Nenne die drei Sektoren.",
+     "Ordne Beispiele den Sektoren zu.",
+     "Beschreibe die Entwicklung der Anteile.",
+     "Erkläre die Gründe des Wandels."
+    ],
+    "answers": [
+     "Land- und Forstwirtschaft, Fischerei, Bergbau",
+     "Industrie und Handwerk",
+     "rund drei Viertel",
+     "zum tertiären Sektor",
+     "zum primären Sektor"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l14": {
+   "de": {
+    "title": "Rhein-Main: ein Dienstleistungszentrum",
+    "theory": "Das Rhein-Main-Gebiet mit Frankfurt, Wiesbaden, Darmstadt, Offenbach und Mainz ist eine der wirtschaftsstärksten Regionen Europas. Frankfurt ist Sitz der Europäischen Zentralbank und der Börse, der Flughafen ist ein internationales Drehkreuz, und mit dem DE-CIX liegt hier einer der größten Internetknoten der Welt.",
+    "sample": "Am Frankfurter Flughafen arbeiten über 80 000 Menschen.",
+    "worked": "Der Flughafen ist ein eigener Wirtschaftsraum mit Logistik, Handel und Dienstleistungen. Viele Firmen siedeln sich wegen der Nähe an.",
+    "exercises": [
+     "Nenne die wichtigsten Städte des Rhein-Main-Gebiets.",
+     "Welche Institutionen machen Frankfurt zum Finanzzentrum?",
+     "Erkläre die Bedeutung des Flughafens.",
+     "Was ist der DE-CIX?",
+     "Nenne Probleme einer stark wachsenden Region."
+    ],
+    "test": [
+     "Welche Bank hat ihren Sitz in Frankfurt?",
+     "Wie viele Menschen arbeiten am Flughafen?",
+     "Was ist ein Drehkreuz?",
+     "Nenne eine Stadt im Rhein-Main-Gebiet außer Frankfurt.",
+     "Wofür steht der DE-CIX?"
+    ],
+    "steps": [
+     "Beschreibe die Lage der Region.",
+     "Nenne die wichtigsten Wirtschaftszweige.",
+     "Erkläre die Bedeutung der Infrastruktur.",
+     "Bewerte Chancen und Probleme des Wachstums."
+    ],
+    "answers": [
+     "die Europäische Zentralbank",
+     "über 80 000",
+     "ein zentraler Umsteigeknoten",
+     "Darmstadt",
+     "einen großen Internetknoten"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l15": {
+   "de": {
+    "title": "Logistik: Waren in Bewegung",
+    "theory": "Logistik plant und organisiert den Transport und die Lagerung von Waren. Durch den Onlinehandel wachsen große Logistikzentren an Autobahnen und Flughäfen, etwa im Rhein-Main-Gebiet und um Bad Hersfeld in Osthessen. Die zentrale Lage in Deutschland ist ein Standortvorteil, große Hallen verbrauchen aber viel Fläche.",
+    "sample": "Bad Hersfeld liegt an der Kreuzung von A4 und A7 und ist ein großer Logistikstandort.",
+    "worked": "Von hier erreicht man einen großen Teil der deutschen Bevölkerung innerhalb weniger Stunden. Darum bauen Versandhändler dort Lager.",
+    "exercises": [
+     "Was versteht man unter Logistik?",
+     "Warum ist Bad Hersfeld ein Logistikstandort?",
+     "Welche Rolle spielt der Onlinehandel?",
+     "Nenne Vor- und Nachteile großer Logistikzentren.",
+     "Verfolge den Weg eines online bestellten Pakets."
+    ],
+    "test": [
+     "Welche Autobahnen kreuzen sich bei Bad Hersfeld?",
+     "Was organisiert die Logistik?",
+     "Was lässt Logistikzentren wachsen?",
+     "Welcher Nachteil entsteht durch große Hallen?",
+     "Warum ist die zentrale Lage ein Vorteil?"
+    ],
+    "steps": [
+     "Beschreibe die Aufgaben der Logistik.",
+     "Erkläre die Standortwahl an Autobahnen.",
+     "Nenne Folgen für Fläche und Verkehr.",
+     "Bewerte die Entwicklung für die Region."
+    ],
+    "answers": [
+     "A4 und A7",
+     "Transport und Lagerung von Waren",
+     "der Onlinehandel",
+     "hoher Flächenverbrauch",
+     "viele Kunden sind schnell erreichbar"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l16": {
+   "de": {
+    "title": "Energiequellen in Deutschland",
+    "theory": "Energie stammt aus fossilen Trägern (Kohle, Erdöl, Erdgas), aus Kernenergie und aus erneuerbaren Quellen (Wind, Sonne, Wasser, Biomasse, Erdwärme). Fossile Energie setzt bei der Verbrennung CO₂ frei und verstärkt den Klimawandel. Deutschland hat 2023 seine letzten Kernkraftwerke abgeschaltet; über die Hälfte des Stroms kommt inzwischen aus erneuerbaren Quellen.",
+    "sample": "An einem windigen Tag kann der gesamte Strombedarf Deutschlands zeitweise aus Erneuerbaren gedeckt werden.",
+    "worked": "An windstillen, dunklen Tagen ist das nicht möglich. Darum braucht es Speicher, Netze und Reservekraftwerke.",
+    "exercises": [
+     "Unterscheide fossile und erneuerbare Energieträger.",
+     "Nenne fünf erneuerbare Energiequellen.",
+     "Warum verstärkt fossile Energie den Klimawandel?",
+     "Welche Probleme haben Wind- und Solarstrom?",
+     "Beschreibe ein Diagramm zum Strommix Deutschlands."
+    ],
+    "test": [
+     "Nenne einen fossilen Energieträger.",
+     "Was setzt die Verbrennung fossiler Energie frei?",
+     "Wann wurden die letzten Kernkraftwerke abgeschaltet?",
+     "Woher kommt über die Hälfte des Stroms?",
+     "Warum braucht man Stromspeicher?"
+    ],
+    "steps": [
+     "Nenne die Energieträger.",
+     "Ordne sie in fossil und erneuerbar.",
+     "Erkläre Folgen für das Klima.",
+     "Bewerte Probleme der Versorgungssicherheit."
+    ],
+    "answers": [
+     "Kohle",
+     "CO₂",
+     "2023",
+     "aus erneuerbaren Quellen",
+     "weil Wind und Sonne schwanken"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l17": {
+   "de": {
+    "title": "Die Energiewende",
+    "theory": "Mit der Energiewende will Deutschland bis 2045 klimaneutral werden. Dafür werden Windräder und Solaranlagen ausgebaut, Kohlekraftwerke abgeschaltet, Gebäude gedämmt und der Verkehr elektrifiziert. Herausforderungen sind Stromleitungen von Nord nach Süd, Speicher, Kosten und Akzeptanz vor Ort.",
+    "sample": "Im Norden weht viel Wind, im Süden ist der Strombedarf der Industrie hoch.",
+    "worked": "Darum werden große Stromtrassen wie SuedLink gebaut. Sie sollen Windstrom von der Küste nach Süddeutschland bringen.",
+    "exercises": [
+     "Was ist das Ziel der Energiewende?",
+     "Nenne vier Maßnahmen der Energiewende.",
+     "Warum braucht man neue Stromtrassen?",
+     "Warum gibt es Widerstand gegen Windräder?",
+     "Was kannst du selbst zum Energiesparen tun?"
+    ],
+    "test": [
+     "Bis wann will Deutschland klimaneutral sein?",
+     "Was ist SuedLink?",
+     "Wo weht in Deutschland viel Wind?",
+     "Warum dämmt man Gebäude?",
+     "Nenne eine Herausforderung der Energiewende."
+    ],
+    "steps": [
+     "Nenne das Ziel der Energiewende.",
+     "Beschreibe zentrale Maßnahmen.",
+     "Erkläre räumliche Probleme der Netze.",
+     "Beurteile Chancen und Konflikte."
+    ],
+    "answers": [
+     "bis 2045",
+     "eine große Stromtrasse",
+     "im Norden und an der Küste",
+     "um Energie zu sparen",
+     "der Netzausbau"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l18": {
+   "de": {
+    "title": "Windkraft in Hessen",
+    "theory": "Auch Hessen baut Windkraft aus, vor allem auf den Höhen von Vogelsberg, Rhön, Taunus und Odenwald. Das Land hat zwei Prozent seiner Fläche als Vorranggebiete für Windenergie ausgewiesen. Konflikte entstehen um Landschaftsbild, Vogelschutz und Abstand zu Wohnhäusern; Gemeinden können durch Beteiligung profitieren.",
+    "sample": "Eine Gemeinde im Vogelsberg betreibt einen Bürgerwindpark und senkt damit die Strompreise vor Ort.",
+    "worked": "Wenn Einwohner beteiligt sind, steigt die Akzeptanz. Die Erträge bleiben in der Region.",
+    "exercises": [
+     "Wo stehen in Hessen viele Windräder?",
+     "Was sind Vorranggebiete?",
+     "Nenne Argumente für und gegen Windräder.",
+     "Was ist ein Bürgerwindpark?",
+     "Führe eine Pro-und-Kontra-Diskussion zu einem Windpark."
+    ],
+    "test": [
+     "Welcher Flächenanteil ist in Hessen für Windkraft vorgesehen?",
+     "Nenne ein hessisches Mittelgebirge mit Windrädern.",
+     "Wem gehört ein Bürgerwindpark?",
+     "Nenne einen Konflikt um Windräder.",
+     "Wie kann eine Gemeinde profitieren?"
+    ],
+    "steps": [
+     "Beschreibe die Standorte auf der Karte.",
+     "Nenne Argumente der Befürworter.",
+     "Nenne Argumente der Gegner.",
+     "Begründe dein eigenes Urteil."
+    ],
+    "answers": [
+     "zwei Prozent",
+     "der Vogelsberg",
+     "den Bürgern vor Ort",
+     "der Vogelschutz",
+     "durch Beteiligung und Einnahmen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l19": {
+   "de": {
+    "title": "Verkehrsnetze und Mobilität",
+    "theory": "Deutschland liegt im Zentrum Europas und ist ein Transitland. Autobahnen, Schienenwege, Wasserstraßen und Flughäfen bilden ein dichtes Netz. Der Güterverkehr wird überwiegend auf der Straße abgewickelt, was Staus und Emissionen verursacht. Verlagerung auf Schiene und Schiff, ÖPNV und Radverkehr sollen helfen.",
+    "sample": "Das Frankfurter Kreuz ist eines der meistbefahrenen Autobahnkreuze Europas.",
+    "worked": "Hier treffen A3 und A5 aufeinander, in der Nähe liegen Flughafen und ICE-Bahnhof. Frankfurt ist so ein Verkehrsknoten.",
+    "exercises": [
+     "Beschreibe die Verkehrsnetze Deutschlands.",
+     "Warum ist Deutschland ein Transitland?",
+     "Vergleiche Lkw, Bahn und Schiff im Güterverkehr.",
+     "Erkläre, warum Frankfurt ein Verkehrsknoten ist.",
+     "Entwickle Ideen für einen klimafreundlichen Schulweg."
+    ],
+    "test": [
+     "Was ist ein Transitland?",
+     "Auf welchem Verkehrsträger läuft der meiste Güterverkehr?",
+     "Welche Autobahnen kreuzen sich am Frankfurter Kreuz?",
+     "Was bedeutet ÖPNV?",
+     "Warum verlagert man Verkehr auf die Schiene?"
+    ],
+    "steps": [
+     "Beschreibe die Verkehrsträger.",
+     "Vergleiche ihre Vor- und Nachteile.",
+     "Erkläre die Lage von Verkehrsknoten.",
+     "Bewerte Maßnahmen für nachhaltige Mobilität."
+    ],
+    "answers": [
+     "ein Land, durch das viel Verkehr hindurchführt",
+     "die Straße",
+     "A3 und A5",
+     "öffentlicher Personennahverkehr",
+     "wegen geringerer Emissionen"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l20": {
+   "de": {
+    "title": "Methode: thematische Karten auswerten",
+    "theory": "Thematische Karten stellen ein Thema räumlich dar, etwa Bevölkerungsdichte, Arbeitslosigkeit oder Windkraftstandorte. Flächenfarben, Punkte, Diagramme oder Pfeile zeigen Werte. Zur Auswertung liest man Titel und Legende, beschreibt räumliche Verteilungsmuster, erklärt sie mit Vorwissen und beurteilt die Aussagekraft.",
+    "sample": "Eine Karte zeigt, dass im Norden mehr Windstrom erzeugt wird als im Süden.",
+    "worked": "Das Muster lässt sich mit Windverhältnissen und Flächen erklären. Die Karte zeigt aber nicht den Strombedarf, das schränkt die Aussage ein.",
+    "exercises": [
+     "Nenne vier Darstellungsmittel thematischer Karten.",
+     "Werte eine Karte der Arbeitslosenquote in Deutschland aus.",
+     "Was ist ein Verteilungsmuster?",
+     "Warum muss man die Aussagekraft einer Karte prüfen?",
+     "Erstelle selbst eine einfache thematische Karte Hessens."
+    ],
+    "test": [
+     "Was zeigt eine thematische Karte?",
+     "Womit beginnt jede Kartenauswertung?",
+     "Nenne ein Darstellungsmittel.",
+     "Was beschreibt man nach der Legende?",
+     "Was zeigt die Windstromkarte nicht?"
+    ],
+    "steps": [
+     "Lies Titel, Quelle und Legende.",
+     "Beschreibe die räumliche Verteilung.",
+     "Erkläre das Muster mit Vorwissen.",
+     "Beurteile die Aussagekraft der Karte."
+    ],
+    "answers": [
+     "ein bestimmtes Thema im Raum",
+     "mit Titel und Legende",
+     "Flächenfarben",
+     "das räumliche Verteilungsmuster",
+     "den Strombedarf"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l21": {
+   "de": {
+    "title": "Gewässer und Hochwasser",
+    "theory": "Deutschlands Flüsse wurden für Schifffahrt und Landgewinnung begradigt und eingedeicht. Dadurch fließt Hochwasser schneller ab und steigt flussabwärts höher. Natürliche Überschwemmungsflächen (Auen) gingen verloren. Hochwasserschutz setzt heute auf Deiche, Rückhaltebecken und mehr Raum für Flüsse.",
+    "sample": "Am Rhein wurden Polder angelegt, die bei Hochwasser gezielt geflutet werden.",
+    "worked": "Die Polder nehmen Wasser auf und senken so den Pegel flussabwärts, etwa in Städten wie Köln.",
+    "exercises": [
+     "Erkläre, warum begradigte Flüsse Hochwasser verstärken.",
+     "Was sind Auen?",
+     "Nenne drei Maßnahmen des Hochwasserschutzes.",
+     "Was ist ein Polder?",
+     "Warum gibt man Flüssen wieder mehr Raum?"
+    ],
+    "test": [
+     "Warum wurden Flüsse begradigt?",
+     "Welche Flächen gingen durch Deiche verloren?",
+     "Was geschieht mit einem Polder bei Hochwasser?",
+     "Was passiert flussabwärts bei begradigten Flüssen?",
+     "Nenne einen Fluss mit Poldern."
+    ],
+    "steps": [
+     "Beschreibe die Veränderung der Flüsse.",
+     "Erkläre die Folgen für Hochwasser.",
+     "Nenne technische und natürliche Maßnahmen.",
+     "Bewerte die Strategien des Schutzes."
+    ],
+    "answers": [
+     "für Schifffahrt und Landgewinnung",
+     "die Auen als natürliche Überschwemmungsflächen",
+     "er wird gezielt geflutet",
+     "das Hochwasser steigt höher",
+     "der Rhein"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l22": {
+   "de": {
+    "title": "Der Wald in Deutschland",
+    "theory": "Rund ein Drittel Deutschlands ist bewaldet. Wälder speichern CO₂, liefern Holz, filtern Wasser und dienen der Erholung. Durch Trockenheit, Hitze und Borkenkäfer sind seit 2018 große Fichtenbestände abgestorben. Förster setzen auf Mischwälder mit klimaresistenteren Baumarten.",
+    "sample": "Im Harz sind ganze Hänge mit abgestorbenen Fichten zu sehen.",
+    "worked": "Fichten wurden früher in Monokulturen gepflanzt. Sie sind flachwurzelnd und leiden besonders unter Trockenheit und Käferbefall.",
+    "exercises": [
+     "Nenne vier Funktionen des Waldes.",
+     "Warum sterben viele Fichten ab?",
+     "Was ist eine Monokultur?",
+     "Warum pflanzt man Mischwälder?",
+     "Untersuche den Zustand eines Waldes in deiner Nähe."
+    ],
+    "test": [
+     "Wie viel Deutschlands ist bewaldet?",
+     "Welcher Käfer schädigt Fichten?",
+     "Was speichern Wälder?",
+     "Was ist ein Mischwald?",
+     "Wo sieht man viele abgestorbene Fichten?"
+    ],
+    "steps": [
+     "Nenne die Funktionen des Waldes.",
+     "Beschreibe die Schäden seit 2018.",
+     "Erkläre die Ursachen des Waldsterbens.",
+     "Bewerte den Umbau zu Mischwäldern."
+    ],
+    "answers": [
+     "rund ein Drittel",
+     "der Borkenkäfer",
+     "CO₂",
+     "ein Wald aus verschiedenen Baumarten",
+     "im Harz"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l23": {
+   "de": {
+    "title": "Schutzgebiete in Deutschland",
+    "theory": "Zum Schutz von Natur und Landschaft gibt es verschiedene Schutzgebiete: Nationalparks (z. B. Kellerwald-Edersee in Hessen), Biosphärenreservate (z. B. Rhön), Naturparks und Naturschutzgebiete. In Nationalparks soll sich die Natur weitgehend ungestört entwickeln, in Biosphärenreservaten werden Schutz und nachhaltige Nutzung verbunden.",
+    "sample": "Der Nationalpark Kellerwald-Edersee schützt alte Buchenwälder, die zum UNESCO-Welterbe gehören.",
+    "worked": "Hier dürfen Bäume alt werden und zerfallen. So entstehen Lebensräume für seltene Pilze, Käfer und Vögel.",
+    "exercises": [
+     "Unterscheide Nationalpark und Biosphärenreservat.",
+     "Nenne Schutzgebiete in Hessen.",
+     "Warum schützt man alte Buchenwälder?",
+     "Welche Konflikte gibt es in Schutzgebieten?",
+     "Plane einen Besuch im Nationalpark Kellerwald-Edersee."
+    ],
+    "test": [
+     "Wie heißt der Nationalpark in Hessen?",
+     "Welches Biosphärenreservat liegt in Hessen?",
+     "Was ist das Ziel eines Nationalparks?",
+     "Was verbindet ein Biosphärenreservat?",
+     "Welche Wälder sind im Kellerwald Welterbe?"
+    ],
+    "steps": [
+     "Nenne die Arten von Schutzgebieten.",
+     "Vergleiche ihre Ziele.",
+     "Ordne Beispiele aus Hessen zu.",
+     "Beurteile Konflikte um Nutzung und Schutz."
+    ],
+    "answers": [
+     "Kellerwald-Edersee",
+     "die Rhön",
+     "ungestörte Entwicklung der Natur",
+     "Schutz und nachhaltige Nutzung",
+     "alte Buchenwälder"
+    ]
+   }
+  },
+  "eu-year-de-lower-7-l24": {
+   "de": {
+    "title": "Regionalstudie: Hessen als Wirtschaftsraum",
+    "theory": "Hessen ist wirtschaftlich stark, aber regional unterschiedlich. Südhessen mit dem Rhein-Main-Gebiet hat Banken, Flughafen, Chemie und Pharma (z. B. Industriepark Höchst, Merck in Darmstadt). Mittelhessen ist geprägt von Optik und Feinmechanik (Wetzlar), Nordhessen von Fahrzeugbau und Logistik (Kassel, Baunatal).",
+    "sample": "In Wetzlar entstanden weltbekannte Kameras und Mikroskope.",
+    "worked": "Firmen wie Leica haben dort Tradition. Sie zeigen, dass Wirtschaftsräume oft durch historische Spezialisierung geprägt sind.",
+    "exercises": [
+     "Vergleiche Nord-, Mittel- und Südhessen wirtschaftlich.",
+     "Nenne drei bekannte Unternehmen in Hessen und ihre Standorte.",
+     "Warum ist Wetzlar für Optik bekannt?",
+     "Welche Rolle spielt Kassel?",
+     "Erstelle eine Wirtschaftskarte Hessens."
+    ],
+    "test": [
+     "Wofür ist Wetzlar bekannt?",
+     "Wo liegt der Industriepark Höchst?",
+     "Welches Unternehmen sitzt in Darmstadt?",
+     "Was prägt Nordhessen?",
+     "Welche Region ist am wirtschaftsstärksten?"
+    ],
+    "steps": [
+     "Gliedere Hessen in Regionen.",
+     "Ordne Wirtschaftszweige den Regionen zu.",
+     "Erkläre die Unterschiede historisch.",
+     "Bewerte die regionale Entwicklung."
+    ],
+    "answers": [
+     "für Optik und Feinmechanik",
+     "in Frankfurt",
+     "Merck",
+     "Fahrzeugbau und Logistik",
+     "Südhessen mit Rhein-Main"
+    ]
+   }
+  }
+ }
+}

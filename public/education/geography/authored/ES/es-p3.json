@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "beginner",
+ "grade": "P3",
+ "version": "93644039df6809ec999df509e5549bfd785aab9f3a35d66385c88d80135e7543",
+ "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10062",
+ "sourceTitle": "Real Decreto 157/2022 (LOMLOE, Educación Primaria, Secundaria y Bachillerato): Geografía",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Geografía · tercera de Primaria",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Actividad original según el currículo oficial, no un examen oficial ni un texto copiado de un libro.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "El planeta y el mapa",
+   "keys": [
+    "eu-year-es-beginner-p3-l01",
+    "eu-year-es-beginner-p3-l02",
+    "eu-year-es-beginner-p3-l03",
+    "eu-year-es-beginner-p3-l04",
+    "eu-year-es-beginner-p3-l05",
+    "eu-year-es-beginner-p3-l06",
+    "eu-year-es-beginner-p3-l07",
+    "eu-year-es-beginner-p3-l08"
+   ]
+  },
+  {
+   "title": "España y su entorno",
+   "keys": [
+    "eu-year-es-beginner-p3-l09",
+    "eu-year-es-beginner-p3-l10",
+    "eu-year-es-beginner-p3-l11",
+    "eu-year-es-beginner-p3-l12",
+    "eu-year-es-beginner-p3-l13",
+    "eu-year-es-beginner-p3-l14",
+    "eu-year-es-beginner-p3-l15",
+    "eu-year-es-beginner-p3-l16"
+   ]
+  },
+  {
+   "title": "El mundo y la ciudadanía",
+   "keys": [
+    "eu-year-es-beginner-p3-l17",
+    "eu-year-es-beginner-p3-l18",
+    "eu-year-es-beginner-p3-l19",
+    "eu-year-es-beginner-p3-l20",
+    "eu-year-es-beginner-p3-l21",
+    "eu-year-es-beginner-p3-l22",
+    "eu-year-es-beginner-p3-l23",
+    "eu-year-es-beginner-p3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-beginner-p3-l01": {
+   "es": {
+    "title": "La Tierra y su forma",
+    "theory": "La disciplina de la Geografía estudia la tierra y su forma con un enfoque riguroso y práctico. En esta lección se trata el concepto de la tierra y su forma, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la tierra y su forma en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la tierra y su forma en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La Tierra y su forma y su papel en la disciplina. (La Tierra y su forma)",
+     "Cuáles son las características principales de La Tierra y su forma que se deben recordar? (La Tierra y su forma)",
+     "Cita un ejemplo concreto de La Tierra y su forma en el estudio de la disciplina. (La Tierra y su forma)",
+     "Por qué La Tierra y su forma es importante? Responde en una frase clara. (La Tierra y su forma)",
+     "Indica con qué palabras clave se puede describir La Tierra y su forma y su concepto. (La Tierra y su forma)"
+    ],
+    "test": [
+     "Qué se entiende por La Tierra y su forma en el lenguaje de la disciplina? (La Tierra y su forma)",
+     "Qué frase define correctamente La Tierra y su forma entre las siguientes? (La Tierra y su forma)",
+     "Cómo se aplica La Tierra y su forma en un ejemplo concreto de estudio? (La Tierra y su forma)",
+     "Qué paso es esencial cuando se trabaja con La Tierra y su forma? (La Tierra y su forma)",
+     "Cuéntalo en dos frases el motivo por el que La Tierra y su forma tiene un papel central. (La Tierra y su forma)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La Tierra y su forma e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La Tierra y su forma al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La Tierra y su forma.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La Tierra y su forma y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La Tierra y su forma",
+     "propiedad de La Tierra y su forma",
+     "ejemplo de La Tierra y su forma",
+     "importancia de La Tierra y su forma",
+     "verificación de La Tierra y su forma"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l02": {
+   "es": {
+    "title": "El mapa y sus partes",
+    "theory": "La disciplina de la Geografía estudia el mapa y sus partes con un enfoque riguroso y práctico. En esta lección se trata el concepto de el mapa y sus partes, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el mapa y sus partes en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el mapa y sus partes en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El mapa y sus partes y su papel en la disciplina. (El mapa y sus partes)",
+     "Cuáles son las características principales de El mapa y sus partes que se deben recordar? (El mapa y sus partes)",
+     "Cita un ejemplo concreto de El mapa y sus partes en el estudio de la disciplina. (El mapa y sus partes)",
+     "Por qué El mapa y sus partes es importante? Responde en una frase clara. (El mapa y sus partes)",
+     "Indica con qué palabras clave se puede describir El mapa y sus partes y su concepto. (El mapa y sus partes)"
+    ],
+    "test": [
+     "Qué se entiende por El mapa y sus partes en el lenguaje de la disciplina? (El mapa y sus partes)",
+     "Qué frase define correctamente El mapa y sus partes entre las siguientes? (El mapa y sus partes)",
+     "Cómo se aplica El mapa y sus partes en un ejemplo concreto de estudio? (El mapa y sus partes)",
+     "Qué paso es esencial cuando se trabaja con El mapa y sus partes? (El mapa y sus partes)",
+     "Cuéntalo en dos frases el motivo por el que El mapa y sus partes tiene un papel central. (El mapa y sus partes)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El mapa y sus partes e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El mapa y sus partes al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El mapa y sus partes.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El mapa y sus partes y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El mapa y sus partes",
+     "propiedad de El mapa y sus partes",
+     "ejemplo de El mapa y sus partes",
+     "importancia de El mapa y sus partes",
+     "verificación de El mapa y sus partes"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l03": {
+   "es": {
+    "title": "Los puntos cardinales",
+    "theory": "La disciplina de la Geografía estudia los puntos cardinales con un enfoque riguroso y práctico. En esta lección se trata el concepto de los puntos cardinales, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los puntos cardinales en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los puntos cardinales en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los puntos cardinales y su papel en la disciplina. (Los puntos cardinales)",
+     "Cuáles son las características principales de Los puntos cardinales que se deben recordar? (Los puntos cardinales)",
+     "Cita un ejemplo concreto de Los puntos cardinales en el estudio de la disciplina. (Los puntos cardinales)",
+     "Por qué Los puntos cardinales es importante? Responde en una frase clara. (Los puntos cardinales)",
+     "Indica con qué palabras clave se puede describir Los puntos cardinales y su concepto. (Los puntos cardinales)"
+    ],
+    "test": [
+     "Qué se entiende por Los puntos cardinales en el lenguaje de la disciplina? (Los puntos cardinales)",
+     "Qué frase define correctamente Los puntos cardinales entre las siguientes? (Los puntos cardinales)",
+     "Cómo se aplica Los puntos cardinales en un ejemplo concreto de estudio? (Los puntos cardinales)",
+     "Qué paso es esencial cuando se trabaja con Los puntos cardinales? (Los puntos cardinales)",
+     "Cuéntalo en dos frases el motivo por el que Los puntos cardinales tiene un papel central. (Los puntos cardinales)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los puntos cardinales e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los puntos cardinales al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los puntos cardinales.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los puntos cardinales y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los puntos cardinales",
+     "propiedad de Los puntos cardinales",
+     "ejemplo de Los puntos cardinales",
+     "importancia de Los puntos cardinales",
+     "verificación de Los puntos cardinales"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l04": {
+   "es": {
+    "title": "La escala y la lectura",
+    "theory": "La disciplina de la Geografía estudia la escala y la lectura con un enfoque riguroso y práctico. En esta lección se trata el concepto de la escala y la lectura, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la escala y la lectura en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la escala y la lectura en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La escala y la lectura y su papel en la disciplina. (La escala y la lectura)",
+     "Cuáles son las características principales de La escala y la lectura que se deben recordar? (La escala y la lectura)",
+     "Cita un ejemplo concreto de La escala y la lectura en el estudio de la disciplina. (La escala y la lectura)",
+     "Por qué La escala y la lectura es importante? Responde en una frase clara. (La escala y la lectura)",
+     "Indica con qué palabras clave se puede describir La escala y la lectura y su concepto. (La escala y la lectura)"
+    ],
+    "test": [
+     "Qué se entiende por La escala y la lectura en el lenguaje de la disciplina? (La escala y la lectura)",
+     "Qué frase define correctamente La escala y la lectura entre las siguientes? (La escala y la lectura)",
+     "Cómo se aplica La escala y la lectura en un ejemplo concreto de estudio? (La escala y la lectura)",
+     "Qué paso es esencial cuando se trabaja con La escala y la lectura? (La escala y la lectura)",
+     "Cuéntalo en dos frases el motivo por el que La escala y la lectura tiene un papel central. (La escala y la lectura)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La escala y la lectura e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La escala y la lectura al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La escala y la lectura.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La escala y la lectura y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La escala y la lectura",
+     "propiedad de La escala y la lectura",
+     "ejemplo de La escala y la lectura",
+     "importancia de La escala y la lectura",
+     "verificación de La escala y la lectura"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l05": {
+   "es": {
+    "title": "Los continentes y los mares",
+    "theory": "La disciplina de la Geografía estudia los continentes y los mares con un enfoque riguroso y práctico. En esta lección se trata el concepto de los continentes y los mares, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los continentes y los mares en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los continentes y los mares en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los continentes y los mares y su papel en la disciplina. (Los continentes y los mares)",
+     "Cuáles son las características principales de Los continentes y los mares que se deben recordar? (Los continentes y los mares)",
+     "Cita un ejemplo concreto de Los continentes y los mares en el estudio de la disciplina. (Los continentes y los mares)",
+     "Por qué Los continentes y los mares es importante? Responde en una frase clara. (Los continentes y los mares)",
+     "Indica con qué palabras clave se puede describir Los continentes y los mares y su concepto. (Los continentes y los mares)"
+    ],
+    "test": [
+     "Qué se entiende por Los continentes y los mares en el lenguaje de la disciplina? (Los continentes y los mares)",
+     "Qué frase define correctamente Los continentes y los mares entre las siguientes? (Los continentes y los mares)",
+     "Cómo se aplica Los continentes y los mares en un ejemplo concreto de estudio? (Los continentes y los mares)",
+     "Qué paso es esencial cuando se trabaja con Los continentes y los mares? (Los continentes y los mares)",
+     "Cuéntalo en dos frases el motivo por el que Los continentes y los mares tiene un papel central. (Los continentes y los mares)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los continentes y los mares e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los continentes y los mares al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los continentes y los mares.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los continentes y los mares y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los continentes y los mares",
+     "propiedad de Los continentes y los mares",
+     "ejemplo de Los continentes y los mares",
+     "importancia de Los continentes y los mares",
+     "verificación de Los continentes y los mares"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l06": {
+   "es": {
+    "title": "La línea del ecuador",
+    "theory": "La disciplina de la Geografía estudia la línea del ecuador con un enfoque riguroso y práctico. En esta lección se trata el concepto de la línea del ecuador, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la línea del ecuador en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la línea del ecuador en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La línea del ecuador y su papel en la disciplina. (La línea del ecuador)",
+     "Cuáles son las características principales de La línea del ecuador que se deben recordar? (La línea del ecuador)",
+     "Cita un ejemplo concreto de La línea del ecuador en el estudio de la disciplina. (La línea del ecuador)",
+     "Por qué La línea del ecuador es importante? Responde en una frase clara. (La línea del ecuador)",
+     "Indica con qué palabras clave se puede describir La línea del ecuador y su concepto. (La línea del ecuador)"
+    ],
+    "test": [
+     "Qué se entiende por La línea del ecuador en el lenguaje de la disciplina? (La línea del ecuador)",
+     "Qué frase define correctamente La línea del ecuador entre las siguientes? (La línea del ecuador)",
+     "Cómo se aplica La línea del ecuador en un ejemplo concreto de estudio? (La línea del ecuador)",
+     "Qué paso es esencial cuando se trabaja con La línea del ecuador? (La línea del ecuador)",
+     "Cuéntalo en dos frases el motivo por el que La línea del ecuador tiene un papel central. (La línea del ecuador)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La línea del ecuador e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La línea del ecuador al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La línea del ecuador.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La línea del ecuador y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La línea del ecuador",
+     "propiedad de La línea del ecuador",
+     "ejemplo de La línea del ecuador",
+     "importancia de La línea del ecuador",
+     "verificación de La línea del ecuador"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l07": {
+   "es": {
+    "title": "Els hemisferios",
+    "theory": "La disciplina de la Geografía estudia els hemisferios con un enfoque riguroso y práctico. En esta lección se trata el concepto de els hemisferios, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de els hemisferios en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de els hemisferios en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Els hemisferios y su papel en la disciplina. (Els hemisferios)",
+     "Cuáles son las características principales de Els hemisferios que se deben recordar? (Els hemisferios)",
+     "Cita un ejemplo concreto de Els hemisferios en el estudio de la disciplina. (Els hemisferios)",
+     "Por qué Els hemisferios es importante? Responde en una frase clara. (Els hemisferios)",
+     "Indica con qué palabras clave se puede describir Els hemisferios y su concepto. (Els hemisferios)"
+    ],
+    "test": [
+     "Qué se entiende por Els hemisferios en el lenguaje de la disciplina? (Els hemisferios)",
+     "Qué frase define correctamente Els hemisferios entre las siguientes? (Els hemisferios)",
+     "Cómo se aplica Els hemisferios en un ejemplo concreto de estudio? (Els hemisferios)",
+     "Qué paso es esencial cuando se trabaja con Els hemisferios? (Els hemisferios)",
+     "Cuéntalo en dos frases el motivo por el que Els hemisferios tiene un papel central. (Els hemisferios)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Els hemisferios e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Els hemisferios al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Els hemisferios.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Els hemisferios y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Els hemisferios",
+     "propiedad de Els hemisferios",
+     "ejemplo de Els hemisferios",
+     "importancia de Els hemisferios",
+     "verificación de Els hemisferios"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l08": {
+   "es": {
+    "title": "El relieve y las formas",
+    "theory": "La disciplina de la Geografía estudia el relieve y las formas con un enfoque riguroso y práctico. En esta lección se trata el concepto de el relieve y las formas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el relieve y las formas en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el relieve y las formas en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El relieve y las formas y su papel en la disciplina. (El relieve y las formas)",
+     "Cuáles son las características principales de El relieve y las formas que se deben recordar? (El relieve y las formas)",
+     "Cita un ejemplo concreto de El relieve y las formas en el estudio de la disciplina. (El relieve y las formas)",
+     "Por qué El relieve y las formas es importante? Responde en una frase clara. (El relieve y las formas)",
+     "Indica con qué palabras clave se puede describir El relieve y las formas y su concepto. (El relieve y las formas)"
+    ],
+    "test": [
+     "Qué se entiende por El relieve y las formas en el lenguaje de la disciplina? (El relieve y las formas)",
+     "Qué frase define correctamente El relieve y las formas entre las siguientes? (El relieve y las formas)",
+     "Cómo se aplica El relieve y las formas en un ejemplo concreto de estudio? (El relieve y las formas)",
+     "Qué paso es esencial cuando se trabaja con El relieve y las formas? (El relieve y las formas)",
+     "Cuéntalo en dos frases el motivo por el que El relieve y las formas tiene un papel central. (El relieve y las formas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El relieve y las formas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El relieve y las formas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El relieve y las formas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El relieve y las formas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El relieve y las formas",
+     "propiedad de El relieve y las formas",
+     "ejemplo de El relieve y las formas",
+     "importancia de El relieve y las formas",
+     "verificación de El relieve y las formas"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l09": {
+   "es": {
+    "title": "La península Ibérica",
+    "theory": "La disciplina de la Geografía estudia la península ibérica con un enfoque riguroso y práctico. En esta lección se trata el concepto de la península ibérica, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la península ibérica en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la península ibérica en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La península Ibérica y su papel en la disciplina. (La península Ibérica)",
+     "Cuáles son las características principales de La península Ibérica que se deben recordar? (La península Ibérica)",
+     "Cita un ejemplo concreto de La península Ibérica en el estudio de la disciplina. (La península Ibérica)",
+     "Por qué La península Ibérica es importante? Responde en una frase clara. (La península Ibérica)",
+     "Indica con qué palabras clave se puede describir La península Ibérica y su concepto. (La península Ibérica)"
+    ],
+    "test": [
+     "Qué se entiende por La península Ibérica en el lenguaje de la disciplina? (La península Ibérica)",
+     "Qué frase define correctamente La península Ibérica entre las siguientes? (La península Ibérica)",
+     "Cómo se aplica La península Ibérica en un ejemplo concreto de estudio? (La península Ibérica)",
+     "Qué paso es esencial cuando se trabaja con La península Ibérica? (La península Ibérica)",
+     "Cuéntalo en dos frases el motivo por el que La península Ibérica tiene un papel central. (La península Ibérica)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La península Ibérica e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La península Ibérica al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La península Ibérica.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La península Ibérica y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La península Ibérica",
+     "propiedad de La península Ibérica",
+     "ejemplo de La península Ibérica",
+     "importancia de La península Ibérica",
+     "verificación de La península Ibérica"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l10": {
+   "es": {
+    "title": "La comunidad y el pueblo",
+    "theory": "La disciplina de la Geografía estudia la comunidad y el pueblo con un enfoque riguroso y práctico. En esta lección se trata el concepto de la comunidad y el pueblo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la comunidad y el pueblo en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la comunidad y el pueblo en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La comunidad y el pueblo y su papel en la disciplina. (La comunidad y el pueblo)",
+     "Cuáles son las características principales de La comunidad y el pueblo que se deben recordar? (La comunidad y el pueblo)",
+     "Cita un ejemplo concreto de La comunidad y el pueblo en el estudio de la disciplina. (La comunidad y el pueblo)",
+     "Por qué La comunidad y el pueblo es importante? Responde en una frase clara. (La comunidad y el pueblo)",
+     "Indica con qué palabras clave se puede describir La comunidad y el pueblo y su concepto. (La comunidad y el pueblo)"
+    ],
+    "test": [
+     "Qué se entiende por La comunidad y el pueblo en el lenguaje de la disciplina? (La comunidad y el pueblo)",
+     "Qué frase define correctamente La comunidad y el pueblo entre las siguientes? (La comunidad y el pueblo)",
+     "Cómo se aplica La comunidad y el pueblo en un ejemplo concreto de estudio? (La comunidad y el pueblo)",
+     "Qué paso es esencial cuando se trabaja con La comunidad y el pueblo? (La comunidad y el pueblo)",
+     "Cuéntalo en dos frases el motivo por el que La comunidad y el pueblo tiene un papel central. (La comunidad y el pueblo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La comunidad y el pueblo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La comunidad y el pueblo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La comunidad y el pueblo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La comunidad y el pueblo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La comunidad y el pueblo",
+     "propiedad de La comunidad y el pueblo",
+     "ejemplo de La comunidad y el pueblo",
+     "importancia de La comunidad y el pueblo",
+     "verificación de La comunidad y el pueblo"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l11": {
+   "es": {
+    "title": "Las provincias y las regiones",
+    "theory": "La disciplina de la Geografía estudia las provincias y las regiones con un enfoque riguroso y práctico. En esta lección se trata el concepto de las provincias y las regiones, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las provincias y las regiones en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las provincias y las regiones en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las provincias y las regiones y su papel en la disciplina. (Las provincias y las regiones)",
+     "Cuáles son las características principales de Las provincias y las regiones que se deben recordar? (Las provincias y las regiones)",
+     "Cita un ejemplo concreto de Las provincias y las regiones en el estudio de la disciplina. (Las provincias y las regiones)",
+     "Por qué Las provincias y las regiones es importante? Responde en una frase clara. (Las provincias y las regiones)",
+     "Indica con qué palabras clave se puede describir Las provincias y las regiones y su concepto. (Las provincias y las regiones)"
+    ],
+    "test": [
+     "Qué se entiende por Las provincias y las regiones en el lenguaje de la disciplina? (Las provincias y las regiones)",
+     "Qué frase define correctamente Las provincias y las regiones entre las siguientes? (Las provincias y las regiones)",
+     "Cómo se aplica Las provincias y las regiones en un ejemplo concreto de estudio? (Las provincias y las regiones)",
+     "Qué paso es esencial cuando se trabaja con Las provincias y las regiones? (Las provincias y las regiones)",
+     "Cuéntalo en dos frases el motivo por el que Las provincias y las regiones tiene un papel central. (Las provincias y las regiones)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las provincias y las regiones e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las provincias y las regiones al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las provincias y las regiones.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las provincias y las regiones y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las provincias y las regiones",
+     "propiedad de Las provincias y las regiones",
+     "ejemplo de Las provincias y las regiones",
+     "importancia de Las provincias y las regiones",
+     "verificación de Las provincias y las regiones"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l12": {
+   "es": {
+    "title": "El relieve de España",
+    "theory": "La disciplina de la Geografía estudia el relieve de españa con un enfoque riguroso y práctico. En esta lección se trata el concepto de el relieve de españa, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el relieve de españa en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el relieve de españa en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El relieve de España y su papel en la disciplina. (El relieve de España)",
+     "Cuáles son las características principales de El relieve de España que se deben recordar? (El relieve de España)",
+     "Cita un ejemplo concreto de El relieve de España en el estudio de la disciplina. (El relieve de España)",
+     "Por qué El relieve de España es importante? Responde en una frase clara. (El relieve de España)",
+     "Indica con qué palabras clave se puede describir El relieve de España y su concepto. (El relieve de España)"
+    ],
+    "test": [
+     "Qué se entiende por El relieve de España en el lenguaje de la disciplina? (El relieve de España)",
+     "Qué frase define correctamente El relieve de España entre las siguientes? (El relieve de España)",
+     "Cómo se aplica El relieve de España en un ejemplo concreto de estudio? (El relieve de España)",
+     "Qué paso es esencial cuando se trabaja con El relieve de España? (El relieve de España)",
+     "Cuéntalo en dos frases el motivo por el que El relieve de España tiene un papel central. (El relieve de España)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El relieve de España e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El relieve de España al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El relieve de España.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El relieve de España y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El relieve de España",
+     "propiedad de El relieve de España",
+     "ejemplo de El relieve de España",
+     "importancia de El relieve de España",
+     "verificación de El relieve de España"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l13": {
+   "es": {
+    "title": "El clima de España",
+    "theory": "La disciplina de la Geografía estudia el clima de españa con un enfoque riguroso y práctico. En esta lección se trata el concepto de el clima de españa, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el clima de españa en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el clima de españa en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El clima de España y su papel en la disciplina. (El clima de España)",
+     "Cuáles son las características principales de El clima de España que se deben recordar? (El clima de España)",
+     "Cita un ejemplo concreto de El clima de España en el estudio de la disciplina. (El clima de España)",
+     "Por qué El clima de España es importante? Responde en una frase clara. (El clima de España)",
+     "Indica con qué palabras clave se puede describir El clima de España y su concepto. (El clima de España)"
+    ],
+    "test": [
+     "Qué se entiende por El clima de España en el lenguaje de la disciplina? (El clima de España)",
+     "Qué frase define correctamente El clima de España entre las siguientes? (El clima de España)",
+     "Cómo se aplica El clima de España en un ejemplo concreto de estudio? (El clima de España)",
+     "Qué paso es esencial cuando se trabaja con El clima de España? (El clima de España)",
+     "Cuéntalo en dos frases el motivo por el que El clima de España tiene un papel central. (El clima de España)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El clima de España e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El clima de España al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El clima de España.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El clima de España y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El clima de España",
+     "propiedad de El clima de España",
+     "ejemplo de El clima de España",
+     "importancia de El clima de España",
+     "verificación de El clima de España"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l14": {
+   "es": {
+    "title": "Los ríos y los mares",
+    "theory": "La disciplina de la Geografía estudia los ríos y los mares con un enfoque riguroso y práctico. En esta lección se trata el concepto de los ríos y los mares, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los ríos y los mares en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los ríos y los mares en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los ríos y los mares y su papel en la disciplina. (Los ríos y los mares)",
+     "Cuáles son las características principales de Los ríos y los mares que se deben recordar? (Los ríos y los mares)",
+     "Cita un ejemplo concreto de Los ríos y los mares en el estudio de la disciplina. (Los ríos y los mares)",
+     "Por qué Los ríos y los mares es importante? Responde en una frase clara. (Los ríos y los mares)",
+     "Indica con qué palabras clave se puede describir Los ríos y los mares y su concepto. (Los ríos y los mares)"
+    ],
+    "test": [
+     "Qué se entiende por Los ríos y los mares en el lenguaje de la disciplina? (Los ríos y los mares)",
+     "Qué frase define correctamente Los ríos y los mares entre las siguientes? (Los ríos y los mares)",
+     "Cómo se aplica Los ríos y los mares en un ejemplo concreto de estudio? (Los ríos y los mares)",
+     "Qué paso es esencial cuando se trabaja con Los ríos y los mares? (Los ríos y los mares)",
+     "Cuéntalo en dos frases el motivo por el que Los ríos y los mares tiene un papel central. (Los ríos y los mares)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los ríos y los mares e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los ríos y los mares al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los ríos y los mares.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los ríos y los mares y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los ríos y los mares",
+     "propiedad de Los ríos y los mares",
+     "ejemplo de Los ríos y los mares",
+     "importancia de Los ríos y los mares",
+     "verificación de Los ríos y los mares"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l15": {
+   "es": {
+    "title": "La población española",
+    "theory": "La disciplina de la Geografía estudia la población española con un enfoque riguroso y práctico. En esta lección se trata el concepto de la población española, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la población española en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la población española en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La población española y su papel en la disciplina. (La población española)",
+     "Cuáles son las características principales de La población española que se deben recordar? (La población española)",
+     "Cita un ejemplo concreto de La población española en el estudio de la disciplina. (La población española)",
+     "Por qué La población española es importante? Responde en una frase clara. (La población española)",
+     "Indica con qué palabras clave se puede describir La población española y su concepto. (La población española)"
+    ],
+    "test": [
+     "Qué se entiende por La población española en el lenguaje de la disciplina? (La población española)",
+     "Qué frase define correctamente La población española entre las siguientes? (La población española)",
+     "Cómo se aplica La población española en un ejemplo concreto de estudio? (La población española)",
+     "Qué paso es esencial cuando se trabaja con La población española? (La población española)",
+     "Cuéntalo en dos frases el motivo por el que La población española tiene un papel central. (La población española)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La población española e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La población española al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La población española.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La población española y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La población española",
+     "propiedad de La población española",
+     "ejemplo de La población española",
+     "importancia de La población española",
+     "verificación de La población española"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l16": {
+   "es": {
+    "title": "La cultura española",
+    "theory": "La disciplina de la Geografía estudia la cultura española con un enfoque riguroso y práctico. En esta lección se trata el concepto de la cultura española, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la cultura española en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la cultura española en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La cultura española y su papel en la disciplina. (La cultura española)",
+     "Cuáles son las características principales de La cultura española que se deben recordar? (La cultura española)",
+     "Cita un ejemplo concreto de La cultura española en el estudio de la disciplina. (La cultura española)",
+     "Por qué La cultura española es importante? Responde en una frase clara. (La cultura española)",
+     "Indica con qué palabras clave se puede describir La cultura española y su concepto. (La cultura española)"
+    ],
+    "test": [
+     "Qué se entiende por La cultura española en el lenguaje de la disciplina? (La cultura española)",
+     "Qué frase define correctamente La cultura española entre las siguientes? (La cultura española)",
+     "Cómo se aplica La cultura española en un ejemplo concreto de estudio? (La cultura española)",
+     "Qué paso es esencial cuando se trabaja con La cultura española? (La cultura española)",
+     "Cuéntalo en dos frases el motivo por el que La cultura española tiene un papel central. (La cultura española)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La cultura española e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La cultura española al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La cultura española.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La cultura española y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La cultura española",
+     "propiedad de La cultura española",
+     "ejemplo de La cultura española",
+     "importancia de La cultura española",
+     "verificación de La cultura española"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l17": {
+   "es": {
+    "title": "Los continentes y sus rasgos",
+    "theory": "La disciplina de la Geografía estudia los continentes y sus rasgos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los continentes y sus rasgos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los continentes y sus rasgos en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los continentes y sus rasgos en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los continentes y sus rasgos y su papel en la disciplina. (Los continentes y sus rasgos)",
+     "Cuáles son las características principales de Los continentes y sus rasgos que se deben recordar? (Los continentes y sus rasgos)",
+     "Cita un ejemplo concreto de Los continentes y sus rasgos en el estudio de la disciplina. (Los continentes y sus rasgos)",
+     "Por qué Los continentes y sus rasgos es importante? Responde en una frase clara. (Los continentes y sus rasgos)",
+     "Indica con qué palabras clave se puede describir Los continentes y sus rasgos y su concepto. (Los continentes y sus rasgos)"
+    ],
+    "test": [
+     "Qué se entiende por Los continentes y sus rasgos en el lenguaje de la disciplina? (Los continentes y sus rasgos)",
+     "Qué frase define correctamente Los continentes y sus rasgos entre las siguientes? (Los continentes y sus rasgos)",
+     "Cómo se aplica Los continentes y sus rasgos en un ejemplo concreto de estudio? (Los continentes y sus rasgos)",
+     "Qué paso es esencial cuando se trabaja con Los continentes y sus rasgos? (Los continentes y sus rasgos)",
+     "Cuéntalo en dos frases el motivo por el que Los continentes y sus rasgos tiene un papel central. (Los continentes y sus rasgos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los continentes y sus rasgos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los continentes y sus rasgos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los continentes y sus rasgos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los continentes y sus rasgos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los continentes y sus rasgos",
+     "propiedad de Los continentes y sus rasgos",
+     "ejemplo de Los continentes y sus rasgos",
+     "importancia de Los continentes y sus rasgos",
+     "verificación de Los continentes y sus rasgos"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l18": {
+   "es": {
+    "title": "La población mundial",
+    "theory": "La disciplina de la Geografía estudia la población mundial con un enfoque riguroso y práctico. En esta lección se trata el concepto de la población mundial, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la población mundial en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la población mundial en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La población mundial y su papel en la disciplina. (La población mundial)",
+     "Cuáles son las características principales de La población mundial que se deben recordar? (La población mundial)",
+     "Cita un ejemplo concreto de La población mundial en el estudio de la disciplina. (La población mundial)",
+     "Por qué La población mundial es importante? Responde en una frase clara. (La población mundial)",
+     "Indica con qué palabras clave se puede describir La población mundial y su concepto. (La población mundial)"
+    ],
+    "test": [
+     "Qué se entiende por La población mundial en el lenguaje de la disciplina? (La población mundial)",
+     "Qué frase define correctamente La población mundial entre las siguientes? (La población mundial)",
+     "Cómo se aplica La población mundial en un ejemplo concreto de estudio? (La población mundial)",
+     "Qué paso es esencial cuando se trabaja con La población mundial? (La población mundial)",
+     "Cuéntalo en dos frases el motivo por el que La población mundial tiene un papel central. (La población mundial)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La población mundial e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La población mundial al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La población mundial.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La población mundial y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La población mundial",
+     "propiedad de La población mundial",
+     "ejemplo de La población mundial",
+     "importancia de La población mundial",
+     "verificación de La población mundial"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l19": {
+   "es": {
+    "title": "Las lenguas y las culturas",
+    "theory": "La disciplina de la Geografía estudia las lenguas y las culturas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las lenguas y las culturas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las lenguas y las culturas en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las lenguas y las culturas en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las lenguas y las culturas y su papel en la disciplina. (Las lenguas y las culturas)",
+     "Cuáles son las características principales de Las lenguas y las culturas que se deben recordar? (Las lenguas y las culturas)",
+     "Cita un ejemplo concreto de Las lenguas y las culturas en el estudio de la disciplina. (Las lenguas y las culturas)",
+     "Por qué Las lenguas y las culturas es importante? Responde en una frase clara. (Las lenguas y las culturas)",
+     "Indica con qué palabras clave se puede describir Las lenguas y las culturas y su concepto. (Las lenguas y las culturas)"
+    ],
+    "test": [
+     "Qué se entiende por Las lenguas y las culturas en el lenguaje de la disciplina? (Las lenguas y las culturas)",
+     "Qué frase define correctamente Las lenguas y las culturas entre las siguientes? (Las lenguas y las culturas)",
+     "Cómo se aplica Las lenguas y las culturas en un ejemplo concreto de estudio? (Las lenguas y las culturas)",
+     "Qué paso es esencial cuando se trabaja con Las lenguas y las culturas? (Las lenguas y las culturas)",
+     "Cuéntalo en dos frases el motivo por el que Las lenguas y las culturas tiene un papel central. (Las lenguas y las culturas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las lenguas y las culturas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las lenguas y las culturas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las lenguas y las culturas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las lenguas y las culturas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las lenguas y las culturas",
+     "propiedad de Las lenguas y las culturas",
+     "ejemplo de Las lenguas y las culturas",
+     "importancia de Las lenguas y las culturas",
+     "verificación de Las lenguas y las culturas"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l20": {
+   "es": {
+    "title": "La comunicación y el comercio",
+    "theory": "La disciplina de la Geografía estudia la comunicación y el comercio con un enfoque riguroso y práctico. En esta lección se trata el concepto de la comunicación y el comercio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la comunicación y el comercio en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la comunicación y el comercio en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La comunicación y el comercio y su papel en la disciplina. (La comunicación y el comercio)",
+     "Cuáles son las características principales de La comunicación y el comercio que se deben recordar? (La comunicación y el comercio)",
+     "Cita un ejemplo concreto de La comunicación y el comercio en el estudio de la disciplina. (La comunicación y el comercio)",
+     "Por qué La comunicación y el comercio es importante? Responde en una frase clara. (La comunicación y el comercio)",
+     "Indica con qué palabras clave se puede describir La comunicación y el comercio y su concepto. (La comunicación y el comercio)"
+    ],
+    "test": [
+     "Qué se entiende por La comunicación y el comercio en el lenguaje de la disciplina? (La comunicación y el comercio)",
+     "Qué frase define correctamente La comunicación y el comercio entre las siguientes? (La comunicación y el comercio)",
+     "Cómo se aplica La comunicación y el comercio en un ejemplo concreto de estudio? (La comunicación y el comercio)",
+     "Qué paso es esencial cuando se trabaja con La comunicación y el comercio? (La comunicación y el comercio)",
+     "Cuéntalo en dos frases el motivo por el que La comunicación y el comercio tiene un papel central. (La comunicación y el comercio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La comunicación y el comercio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La comunicación y el comercio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La comunicación y el comercio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La comunicación y el comercio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La comunicación y el comercio",
+     "propiedad de La comunicación y el comercio",
+     "ejemplo de La comunicación y el comercio",
+     "importancia de La comunicación y el comercio",
+     "verificación de La comunicación y el comercio"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l21": {
+   "es": {
+    "title": "La conservación del medio",
+    "theory": "La disciplina de la Geografía estudia la conservación del medio con un enfoque riguroso y práctico. En esta lección se trata el concepto de la conservación del medio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la conservación del medio en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la conservación del medio en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La conservación del medio y su papel en la disciplina. (La conservación del medio)",
+     "Cuáles son las características principales de La conservación del medio que se deben recordar? (La conservación del medio)",
+     "Cita un ejemplo concreto de La conservación del medio en el estudio de la disciplina. (La conservación del medio)",
+     "Por qué La conservación del medio es importante? Responde en una frase clara. (La conservación del medio)",
+     "Indica con qué palabras clave se puede describir La conservación del medio y su concepto. (La conservación del medio)"
+    ],
+    "test": [
+     "Qué se entiende por La conservación del medio en el lenguaje de la disciplina? (La conservación del medio)",
+     "Qué frase define correctamente La conservación del medio entre las siguientes? (La conservación del medio)",
+     "Cómo se aplica La conservación del medio en un ejemplo concreto de estudio? (La conservación del medio)",
+     "Qué paso es esencial cuando se trabaja con La conservación del medio? (La conservación del medio)",
+     "Cuéntalo en dos frases el motivo por el que La conservación del medio tiene un papel central. (La conservación del medio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La conservación del medio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La conservación del medio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La conservación del medio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La conservación del medio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La conservación del medio",
+     "propiedad de La conservación del medio",
+     "ejemplo de La conservación del medio",
+     "importancia de La conservación del medio",
+     "verificación de La conservación del medio"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l22": {
+   "es": {
+    "title": "El respeto a la diversidad",
+    "theory": "La disciplina de la Geografía estudia el respeto a la diversidad con un enfoque riguroso y práctico. En esta lección se trata el concepto de el respeto a la diversidad, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el respeto a la diversidad en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el respeto a la diversidad en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El respeto a la diversidad y su papel en la disciplina. (El respeto a la diversidad)",
+     "Cuáles son las características principales de El respeto a la diversidad que se deben recordar? (El respeto a la diversidad)",
+     "Cita un ejemplo concreto de El respeto a la diversidad en el estudio de la disciplina. (El respeto a la diversidad)",
+     "Por qué El respeto a la diversidad es importante? Responde en una frase clara. (El respeto a la diversidad)",
+     "Indica con qué palabras clave se puede describir El respeto a la diversidad y su concepto. (El respeto a la diversidad)"
+    ],
+    "test": [
+     "Qué se entiende por El respeto a la diversidad en el lenguaje de la disciplina? (El respeto a la diversidad)",
+     "Qué frase define correctamente El respeto a la diversidad entre las siguientes? (El respeto a la diversidad)",
+     "Cómo se aplica El respeto a la diversidad en un ejemplo concreto de estudio? (El respeto a la diversidad)",
+     "Qué paso es esencial cuando se trabaja con El respeto a la diversidad? (El respeto a la diversidad)",
+     "Cuéntalo en dos frases el motivo por el que El respeto a la diversidad tiene un papel central. (El respeto a la diversidad)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El respeto a la diversidad e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El respeto a la diversidad al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El respeto a la diversidad.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El respeto a la diversidad y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El respeto a la diversidad",
+     "propiedad de El respeto a la diversidad",
+     "ejemplo de El respeto a la diversidad",
+     "importancia de El respeto a la diversidad",
+     "verificación de El respeto a la diversidad"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l23": {
+   "es": {
+    "title": "La participación ciudadana",
+    "theory": "La disciplina de la Geografía estudia la participación ciudadana con un enfoque riguroso y práctico. En esta lección se trata el concepto de la participación ciudadana, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la participación ciudadana en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la participación ciudadana en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La participación ciudadana y su papel en la disciplina. (La participación ciudadana)",
+     "Cuáles son las características principales de La participación ciudadana que se deben recordar? (La participación ciudadana)",
+     "Cita un ejemplo concreto de La participación ciudadana en el estudio de la disciplina. (La participación ciudadana)",
+     "Por qué La participación ciudadana es importante? Responde en una frase clara. (La participación ciudadana)",
+     "Indica con qué palabras clave se puede describir La participación ciudadana y su concepto. (La participación ciudadana)"
+    ],
+    "test": [
+     "Qué se entiende por La participación ciudadana en el lenguaje de la disciplina? (La participación ciudadana)",
+     "Qué frase define correctamente La participación ciudadana entre las siguientes? (La participación ciudadana)",
+     "Cómo se aplica La participación ciudadana en un ejemplo concreto de estudio? (La participación ciudadana)",
+     "Qué paso es esencial cuando se trabaja con La participación ciudadana? (La participación ciudadana)",
+     "Cuéntalo en dos frases el motivo por el que La participación ciudadana tiene un papel central. (La participación ciudadana)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La participación ciudadana e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La participación ciudadana al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La participación ciudadana.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La participación ciudadana y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La participación ciudadana",
+     "propiedad de La participación ciudadana",
+     "ejemplo de La participación ciudadana",
+     "importancia de La participación ciudadana",
+     "verificación de La participación ciudadana"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p3-l24": {
+   "es": {
+    "title": "La geografía como patrimonio",
+    "theory": "La disciplina de la Geografía estudia la geografía como patrimonio con un enfoque riguroso y práctico. En esta lección se trata el concepto de la geografía como patrimonio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la geografía como patrimonio en la Geografía ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la geografía como patrimonio en la Geografía. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La geografía como patrimonio y su papel en la disciplina. (La geografía como patrimonio)",
+     "Cuáles son las características principales de La geografía como patrimonio que se deben recordar? (La geografía como patrimonio)",
+     "Cita un ejemplo concreto de La geografía como patrimonio en el estudio de la disciplina. (La geografía como patrimonio)",
+     "Por qué La geografía como patrimonio es importante? Responde en una frase clara. (La geografía como patrimonio)",
+     "Indica con qué palabras clave se puede describir La geografía como patrimonio y su concepto. (La geografía como patrimonio)"
+    ],
+    "test": [
+     "Qué se entiende por La geografía como patrimonio en el lenguaje de la disciplina? (La geografía como patrimonio)",
+     "Qué frase define correctamente La geografía como patrimonio entre las siguientes? (La geografía como patrimonio)",
+     "Cómo se aplica La geografía como patrimonio en un ejemplo concreto de estudio? (La geografía como patrimonio)",
+     "Qué paso es esencial cuando se trabaja con La geografía como patrimonio? (La geografía como patrimonio)",
+     "Cuéntalo en dos frases el motivo por el que La geografía como patrimonio tiene un papel central. (La geografía como patrimonio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La geografía como patrimonio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La geografía como patrimonio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La geografía como patrimonio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La geografía como patrimonio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La geografía como patrimonio",
+     "propiedad de La geografía como patrimonio",
+     "ejemplo de La geografía como patrimonio",
+     "importancia de La geografía como patrimonio",
+     "verificación de La geografía como patrimonio"
+    ]
+   }
+  }
+ }
+}

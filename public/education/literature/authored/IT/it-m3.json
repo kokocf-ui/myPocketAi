@@ -3,362 +3,884 @@
  "country": "IT",
  "stage": "lower",
  "grade": "M3",
+ "version": "3395ee657ba752f3c46efa98c884153b977112b5940cc4acfbbdd9c10ce4b7b0",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il curricolo (D.M. 254/2012), in vigore nel 2026/27 per la classe terza della secondaria di primo grado: Italiano — traguardi al termine del primo ciclo; letteratura dell’Ottocento e del Novecento, testo argomentativo e prove dell’esame di Stato (D.M. 741/2017: testo narrativo o descrittivo, argomentativo, comprensione e sintesi), sintassi del periodo, lessico",
+ "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "it",
- "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
- "sourceTitle": "Indicazioni nazionali per il curricolo del primo ciclo (D.M. 221/2025) — competenze al termine della classe terza",
- "status": "original-independent-review-pending",
  "labels": [
-  "Teste originale · Italia · esame di primo ciclo",
+  "Attività originale · Italia · Italiano · Classe terza secondaria di primo grado",
   "Impariamo",
   "Esempio originale",
   "Spiegazione",
   "Esercizi",
-  "Verificati",
-  "Esercizi originali, non una valutazione ufficiale e nemmeno testo da un libro di testo. Leggili con un adulto, se serve.",
-  "Se non hai capito: a parole tue, passo a passo",
-  "Risposte (controlla dopo che hai finito)"
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "L’Ottocento",
+   "keys": [
+    "eu-year-it-lower-m3-l01",
+    "eu-year-it-lower-m3-l02",
+    "eu-year-it-lower-m3-l03",
+    "eu-year-it-lower-m3-l04",
+    "eu-year-it-lower-m3-l05",
+    "eu-year-it-lower-m3-l06"
+   ]
+  },
+  {
+   "title": "Il Novecento",
+   "keys": [
+    "eu-year-it-lower-m3-l07",
+    "eu-year-it-lower-m3-l08",
+    "eu-year-it-lower-m3-l09",
+    "eu-year-it-lower-m3-l10",
+    "eu-year-it-lower-m3-l11",
+    "eu-year-it-lower-m3-l12"
+   ]
+  },
+  {
+   "title": "L’analisi del periodo",
+   "keys": [
+    "eu-year-it-lower-m3-l13",
+    "eu-year-it-lower-m3-l14",
+    "eu-year-it-lower-m3-l15",
+    "eu-year-it-lower-m3-l16",
+    "eu-year-it-lower-m3-l17",
+    "eu-year-it-lower-m3-l18"
+   ]
+  },
+  {
+   "title": "Verso l’esame di Stato",
+   "keys": [
+    "eu-year-it-lower-m3-l19",
+    "eu-year-it-lower-m3-l20",
+    "eu-year-it-lower-m3-l21",
+    "eu-year-it-lower-m3-l22",
+    "eu-year-it-lower-m3-l23",
+    "eu-year-it-lower-m3-l24"
+   ]
+  }
  ],
  "chapters": {
-  "eu-year-it-lower-m3-parcurs": {
+  "eu-year-it-lower-m3-l01": {
    "it": {
-    "title": "Il percorso della prova d'italiano",
-    "theory": "La prova scritta di italiano dell'esame di Stato del primo ciclo valuta la comprensione e l'analisi di un testo e la produzione scritta. Le competenze attese sono quelle delle Indicazioni nazionali al termine della classe terza: leggere e comprendere testi di vario tipo, analizzarli criticamente e scrivere testi chiari, organizzati e corretti. L'ordine del lavoro consigliato è sempre lo stesso: prima la lettura completa, poi le domande, infine la riscrittura con revisione.",
-    "sample": "Esempio di percorso: prima lettura integrale (6-8 minuti), sottolineatura delle parole chiave, lettura delle domande, ricerca delle risposte con riferimento preciso al testo, stesura, revisione finale dell'ortografia e della punteggiatura.",
-    "worked": "Passo 1: leggi il titolo e immagina il tema. Passo 2: prima lettura senza fermarti. Passo 3: seconda lettura con sottolineature. Passo 4: rispondi citando il testo. Passo 5: rileggi e correggi.",
+    "title": "Ugo Foscolo e il Neoclassicismo",
+    "theory": "Ugo Foscolo (1778-1827), nato a Zante, unisce l’amore per la bellezza classica alle passioni romantiche. Nei sonetti «A Zacinto» e «Alla sera» e nel carme «Dei Sepolcri» riflette sull’esilio, sulla morte e sul valore della memoria e della poesia, capace di rendere eterni gli uomini.",
+    "sample": "«Né più mai toccherò le sacre sponde / ove il mio corpo fanciulletto giacque, / Zacinto mia».",
+    "worked": "Il poeta, esule, sa che non tornerà più nella sua isola natale, Zante (Zacinto), dove ha trascorso l’infanzia: il tema è la nostalgia e l’esilio.",
     "exercises": [
-     "Descrivi con parole tue, in 4-5 frasi, il tuo metodo personale di lavoro su una prova di comprensione.",
-     "Perché è utile una seconda lettura prima di rispondere alle domande? Spiega con un esempio.",
-     "Elenca tre errori tipici che puoi evitare nella revisione finale.",
-     "Costruisci il tuo schema di lavoro in cinque passi e applicalo a un testo breve.",
-     "Spiega a un compagno perché conviene leggere prima le domande solo dopo la prima lettura."
+     "Dove nacque Foscolo?",
+     "Qual è il tema di «A Zacinto»?",
+     "Che cosa sostiene Foscolo nei «Sepolcri» sul valore della poesia?",
+     "Fai la parafrasi dei tre versi citati.",
+     "Che cosa unisce Foscolo tra classicismo e romanticismo?"
     ],
     "test": [
-     "Quali sono le due componenti principali della prova scritta di italiano?",
-     "Quali competenze delle Indicazioni nazionali valuta la prova?",
-     "Perché la revisione finale è una fase indispensabile?",
-     "In che ordine conviene lavorare su una prova di comprensione?",
-     "Cosa significa rispondere citando il testo?"
+     "Come viene chiamata l’isola natale di Foscolo nel sonetto?",
+     "Che forma metrica ha «A Zacinto»?",
+     "Qual è il titolo del carme sulla memoria dei morti?",
+     "In quale anno nacque Foscolo?",
+     "Toccherà ancora il poeta le sponde della sua isola?"
     ],
     "steps": [
-     "Leggi la spiegazione e l'esempio originale, poi ripeti ad alta voce le cinque fasi del percorso.",
-     "Rileggi la spiegazione passo a passo: prova con un testo facile, senza misurare il tempo.",
-     "Confronta le tue cinque fasi con quelle della spiegazione e correggi l'ordine se serve."
+     "Prima: Colloca l’autore.",
+     "Leggi e parafrasa i versi.",
+     "Individua tema e sentimenti."
     ],
     "answers": [
-     "La prova valuta la comprensione e l'analisi di un testo e la produzione scritta.",
-     "Le competenze attese al termine della classe terza: leggere, comprendere, analizzare criticamente e scrivere testi chiari e corretti.",
-     "Permette di correggere ortografia, punteggiatura e frasi poco chiare: senza revisione gli errori restano nel testo finale.",
-     "Prima lettura completa, poi sottolineature, poi domande con riferimenti al testo, infine revisione.",
-     "Significa sostenere ogni affermazione con elementi precisi presenti nel testo, non con supposizioni."
+     "Zacinto",
+     "il sonetto",
+     "Dei Sepolcri",
+     "1778",
+     "no, mai più"
     ]
    }
   },
-  "eu-year-it-lower-m3-intelegere": {
+  "eu-year-it-lower-m3-l02": {
    "it": {
-    "title": "Comprensione del testo: informazioni esplicite e implicite",
-    "theory": "La comprensione richiede di separare ciò che il testo dice esplicitamente da ciò che si deduce dagli indizi. Le informazioni esplicite sono scritte nel testo; le informazioni implicite si ricavano collegando indizi, esempi e conoscenze. Ogni risposta deve essere sostenuta da elementi precisi del testo, non da supposizioni.",
-    "sample": "Frammento: «Dopo la pioggia, il sentiero era diventato un ruscello fangoso; Marco tolse le scarpe e continuò a piedi nudi.» Informazione esplicita: dopo la pioggia il sentiero era fangoso. Informazione implicita: Marco preferisce continuare il cammino anche in condizioni scomode.",
-    "worked": "Domanda: «Perché Marco si toglie le scarpe?» Risposta sviluppata: il testo dice che il sentiero era diventato un ruscello fangoso; la conseguenza logica è che le scarpe si sarebbero bagnate o impantanate, quindi Marco le toglie per continuare più comodamente. La risposta cita il testo e aggiunge la deduzione spiegata.",
+    "title": "Giacomo Leopardi",
+    "theory": "Giacomo Leopardi (Recanati 1798 – Napoli 1837) è uno dei massimi poeti italiani. Nei Canti riflette sull’infelicità umana, sulla natura indifferente e sul valore dell’immaginazione. «L’infinito» (1819) descrive come una siepe che impedisce la vista spinga la mente a immaginare spazi infiniti.",
+    "sample": "«Sempre caro mi fu quest’ermo colle, / e questa siepe, che da tanta parte / dell’ultimo orizzonte il guardo esclude».",
+    "worked": "La siepe nasconde l’orizzonte; proprio questo limite stimola l’immaginazione del poeta, che pensa a spazi senza fine.",
     "exercises": [
-     "Evidenzia in un testo a tua scelta tre informazioni esplicite e due implicite, giustificando la differenza.",
-     "Riscrivi una frase complessa con parole più semplici, mantenendo lo stesso significato.",
-     "Formula tre domande di comprensione su un testo breve e rispondi citando il testo.",
-     "Trova in un articolo di giornale un indizio che permette una deduzione e spiega il collegamento.",
-     "Spiega la differenza tra supposizione e deduzione con un esempio dal testo scelto."
+     "Dove nacque Leopardi?",
+     "Qual è il ruolo della siepe nell’«Infinito»?",
+     "Come vede la natura Leopardi?",
+     "Fai la parafrasi dei primi tre versi dell’«Infinito».",
+     "Che cosa sono i Canti?"
     ],
     "test": [
-     "Qual è la differenza tra informazione esplicita e informazione implicita?",
-     "Perché una risposta corretta deve citare il testo?",
-     "Come si riconosce un indizio utile alla deduzione?",
-     "Cosa rischia chi risponde senza rileggere il testo?",
-     "Come si controlla se una deduzione è ragionevole?"
+     "In quale anno fu scritto «L’infinito»?",
+     "Che cosa esclude la siepe?",
+     "Dove morì Leopardi?",
+     "Che cosa significa «guardo» nei versi?",
+     "Su quale altura si trova il poeta?"
     ],
     "steps": [
-     "Rileggi la spiegazione e i due frammenti: sottolinea le parole che distinguono esplicito da implicito.",
-     "Prendi un testo facilissimo: prima trova solo informazioni esplicite, poi prova una deduzione.",
-     "Rifai l'esempio originale coprendo la risposta scritta e confronta la tua deduzione con quella scritta."
+     "Leggi la poesia ad alta voce.",
+     "Individua le immagini principali.",
+     "Spiega il rapporto tra limite e immaginazione."
     ],
     "answers": [
-     "Le informazioni esplicite sono scritte; quelle implicite si deducono dagli indizi.",
-     "La citazione rende la risposta verificabile e evita risposte basate su supposizioni.",
-     "Un indizio è un dettaglio del testo che, collegato ad altri, permette di dedurre ciò che non è detto direttamente.",
-     "Può scrivere cose non presenti nel testo o contraddire le informazioni scritte.",
-     "Si controlla che ogni passaggio sia sostenuto da indizi precisi e che non esistano spiegazioni alternative più semplici."
+     "1819",
+     "l’orizzonte",
+     "a Napoli",
+     "lo sguardo",
+     "sul colle"
     ]
    }
   },
-  "eu-year-it-lower-m3-narativ": {
+  "eu-year-it-lower-m3-l03": {
    "it": {
-    "title": "Il testo narrativo: trama, personaggi, narratore",
-    "theory": "Nel testo narrativo riconosci la struttura (situazione iniziale, elemento disturbante, vicende, scioglimento), i personaggi e le loro relazioni, la voce narrante e il tempo della storia. La analisi corretta distingue la storia (ciò che accade) dal testo (come viene raccontata): il narratore può essere interno o esterno e può usare il presente o il passato.",
-    "sample": "Esempio di schema per un racconto breve: situazione iniziale (chi, dove, quando), problema (cosa rompe l'equilibrio), tentativi (come i personaggi reagiscono), scioglimento (come termina) e messaggio (ciò che il racconto suggerisce).",
-    "worked": "Domanda: «Chi racconta la storia e da quale punto di vista?» Risposta sviluppata: il racconto è narrato in terza persona da un narratore esterno che conosce i pensieri del protagonista (narratore onnisciente); lo si deduce da frasi come «pensò che...», che mostrano l'accesso alla sua interiorità. La risposta formula l'osservazione e la prova con un esempio preciso.",
+    "title": "Alessandro Manzoni e I promessi sposi",
+    "theory": "Alessandro Manzoni (1785-1873) scrisse I promessi sposi, romanzo storico ambientato in Lombardia tra il 1628 e il 1630. Renzo e Lucia vogliono sposarsi, ma don Rodrigo lo impedisce minacciando don Abbondio. Tra peste, carestia e rivolte, la Provvidenza guida le vicende verso il lieto fine.",
+    "sample": "I bravi fermano don Abbondio: «Questo matrimonio non s’ha da fare, né domani, né mai».",
+    "worked": "La minaccia dei bravi è l’esordio del romanzo: il curato, pauroso, rinuncia a celebrare le nozze e la vicenda ha inizio.",
     "exercises": [
-     "Costruisci lo schema narrativo (5 fasi) di un racconto conosciuto.",
-     "Riscrivi un episodio al presente, cambiando poi il narratore da esterno a interno.",
-     "Descrivi un personaggio con tre tratti concreti, ciascuno provato da un elemento del testo.",
-     "Trova in un racconto la frase che segna l'elemento disturbante e motiva la scelta.",
-     "Racconta la stessa storia in cinque frasi, prima dal protagonista poi da un testimone."
+     "Che cos’è un romanzo storico?",
+     "Dove e quando è ambientato il romanzo?",
+     "Chi impedisce il matrimonio di Renzo e Lucia?",
+     "Descrivi il carattere di don Abbondio.",
+     "Che ruolo ha la Provvidenza nel romanzo?"
     ],
     "test": [
-     "Quali sono le cinque fasi della struttura narrativa?",
-     "Come distingui un narratore interno da uno esterno?",
-     "Qual è la differenza tra storia e testo narrativo?",
-     "A cosa serve riconoscere l'elemento disturbante?",
-     "Cosa cambia tra due narrazioni della stessa storia con narratori diversi?"
+     "Chi pronuncia la minaccia a don Abbondio?",
+     "Come si chiamano i due promessi sposi?",
+     "Quale epidemia colpisce Milano nel romanzo?",
+     "In quale regione è ambientato il romanzo?",
+     "Chi è il signorotto prepotente?"
     ],
     "steps": [
-     "Rileggi la spiegazione e disegna lo schema delle cinque fasi su un foglio, poi riempilo con l'esempio.",
-     "Prendi un racconto cortissimo: cerchia i pronomi per capire chi parla e chi vede la scena.",
-     "Confronta le tue cinque fasi con l'esempio originale e correggi quelle mancanti."
+     "Colloca il romanzo nel tempo.",
+     "Individua personaggi e conflitto.",
+     "Riconosci temi e valori."
     ],
     "answers": [
-     "Situazione iniziale, elemento disturbante, vicende, scioglimento, messaggio.",
-     "Il narratore interno usa la prima persona o conosce dall'interno i pensieri di un personaggio; quello esterno osserva dall'esterno.",
-     "La storia è l'insieme degli eventi; il testo è il modo in cui vengono raccontati (ordine, voce, tempo).",
-     "Segna il momento esatto in cui l'equilibrio si rompe e la storia inizia a muoversi.",
-     "Cambia ciò che il lettore sa e sente: lo stesso evento appare diverso se raccontato da dentro o da fuori."
+     "i bravi",
+     "Renzo e Lucia",
+     "la peste",
+     "in Lombardia",
+     "don Rodrigo"
     ]
    }
   },
-  "eu-year-it-lower-m3-poezie": {
+  "eu-year-it-lower-m3-l04": {
    "it": {
-    "title": "Il testo poetico: versi, immagini, figure retoriche",
-    "theory": "Nel testo poetico osservi la disposizione sui versi e sulle strofe, le immagini che evoca e le figure retoriche che costruiscono il senso: similitudine (comparazione con come/quale), metafora (identificazione senza comparante), personificazione, iperbole. Ogni osservazione deve essere collegata al significato: la figura conta per ciò che fa sentire e capire, non da sola.",
-    "sample": "Versi di esempio: «La luna era un'isola di argento / sospesa nel mare della notte.» La metafora «isola di argento» presenta la luna come oggetto luminoso e isolato; «mare della notte» amplia il cielo in un'immagine unica. Il senso complessivo è di distanza luminosa e silenzio.",
-    "worked": "Domanda: «Quale effetto crea la metafora nella prima strofa?» Risposta sviluppata: la metafora trasforma la luna in un'«isola di argento», cioè le attribuisce valore, colore e isolamento; l'effetto è rendere visiva e preziosa un'immagine quotidiana, accentuando la solitudine luminosa della scena notturna. La risposta nomina la figura, la spiega e indica l'effetto sul significato.",
+    "title": "Giovanni Verga e il Verismo",
+    "theory": "Il Verismo, nella seconda metà dell’Ottocento, rappresenta la realtà in modo oggettivo, soprattutto la vita dura dei poveri. Giovanni Verga (1840-1922) applica l’impersonalità: il narratore si «eclissa» e lascia parlare i personaggi. Nei Malavoglia racconta una famiglia di pescatori di Aci Trezza; tra le novelle, «Rosso Malpelo» e «La roba».",
+    "sample": "Rosso Malpelo, ragazzo che lavora in una cava di rena, è considerato cattivo da tutti solo perché ha i capelli rossi.",
+    "worked": "La novella denuncia il lavoro minorile e i pregiudizi: Verga mostra la realtà senza commentarla, con lo sguardo della comunità.",
     "exercises": [
-     "Trova in una poesia due figure retoriche, nominali e spiega l'effetto di ciascuna.",
-     "Trasforma una similitudine in metafora e viceversa, mantenendo il senso.",
-     "Riscrivi un verso in prosa e confronta l'effetto dei due linguaggi.",
-     "Leggi una strofa ad alta voce e segna dove le pause dei versi cambiano il ritmo.",
-     "Scegli un'immagine poetica e spiega quale sensazione fisica evoca in te."
+     "Che cos’è il Verismo?",
+     "Che cosa significa impersonalità?",
+     "Chi sono i Malavoglia?",
+     "Perché Rosso Malpelo è giudicato cattivo?",
+     "Quale problema sociale denuncia «Rosso Malpelo»?"
     ],
     "test": [
-     "Che differenza c'è tra similitudine e metafora?",
-     "Perché la figura retorica va collegata al significato?",
-     "Cosa aggiunge la disposizione in versi rispetto alla prosa?",
-     "Come si riconosce una personificazione?",
-     "Perché leggere ad alta voce aiuta l'analisi?"
+     "In quale paese vivono i Malavoglia?",
+     "Che lavoro fa Rosso Malpelo?",
+     "Di che colore sono i capelli di Malpelo?",
+     "In quale anno nacque Verga?",
+     "Che mestiere fanno i Malavoglia?"
     ],
     "steps": [
-     "Rileggi la spiegazione e l'esempio dei versi: cerchia le parole che creano le immagini.",
-     "Prendi una poesia facilissima: trova prima le immagini, poi prova a nominare la figura.",
-     "Riscrivi tu la trasformazione similitudine-metafora e confronta con l'esempio della spiegazione."
+     "Prima: Leggi la novella.",
+     "Osserva il punto di vista del narratore.",
+     "Individua la denuncia sociale."
     ],
     "answers": [
-     "La similitudine confronta tramite un comparante (come, quale); la metafora identifica direttamente senza comparante.",
-     "La figura produce un effetto sul lettore: senza indicare l'effetto l'osservazione resta un'etichetta senza analisi.",
-     "I versi creano ritmo, pause e sorprese che la prosa distribuisce in modo più regolare.",
-     "Quando un oggetto o un'idea astratta compie azioni umane (il vento che sussurra).",
-     "Perché il ritmo e le pause sono parte del significato e si sentono meglio pronunciati."
+     "Aci Trezza",
+     "lavora in una cava di rena",
+     "rossi",
+     "1840",
+     "pescatori"
     ]
    }
   },
-  "eu-year-it-lower-m3-dialog": {
+  "eu-year-it-lower-m3-l05": {
    "it": {
-    "title": "Dialogo, teatro e oralità",
-    "theory": "Nel dialogo (narrativo o teatrale) riconosci le battute, le indicazioni sceniche e la caratterizzazione dei personaggi attraverso il modo di parlare. Il dialogo rivela relazioni (chi comanda, chi chiede, chi scherza) e deve essere scritto con punteggiatura corretta: le battute si aprono alla riga con la trattina, oppure restano tra virgolette se dentro la narrazione.",
-    "sample": "Esempio di battute: «Dove sei stato finora? — chiese la madre. — È caduto un albero sulla strada — rispose Luca, senza guardarla.» Osservazione: la domanda della madre è diretta e preoccupata; la risposta di Luca evita lo sguardo: il dialogo suggerisce una scusa o un imbarazzo senza dirlo esplicitamente.",
-    "worked": "Domanda: «Cosa rivela il dialogo dei due personaggi?» Risposta sviluppata: la madre parla con una domanda diretta che mostra attesa; Luca risponde con una spiegazione oggettiva ma evita lo sguardo, dettaglio che tradisce l'imbarazzo. Il dialogo, quindi, costruisce la relazione tra i due senza dichiararla: le parole dicono i fatti, i gesti suggeriscono le emozioni.",
+    "title": "Giovanni Pascoli",
+    "theory": "Giovanni Pascoli (1855-1912) segnato dalla morte violenta del padre, ucciso nel 1867, canta il «nido» familiare, la natura e le piccole cose. Nella poetica del «fanciullino» il poeta conserva lo sguardo stupito del bambino. Usa onomatopee, simboli e un linguaggio preciso (nomi di piante e uccelli). Opere: Myricae, Canti di Castelvecchio.",
+    "sample": "«X Agosto»: «San Lorenzo, io lo so perché tanto / di stelle per l’aria tranquilla / arde e cade».",
+    "worked": "Le stelle cadenti del 10 agosto diventano il pianto del cielo per il male del mondo: è il giorno in cui fu ucciso il padre del poeta.",
     "exercises": [
-     "Scrivi sei battute tra due personaggi che hanno opinioni opposte, senza dire esplicitamente chi ha ragione.",
-     "Trasforma una narrazione breve in un dialogo teatrale con indicazioni sceniche tra parentesi.",
-     "Rileggi un dialogo e sottolinea gli elementi che caratterizzano ciascun personaggio.",
-     "Inserisci in un dialogo una battuta interrotta con la punteggiatura corretta.",
-     "Osserva una conversazione reale e nota due gesti che dicono più delle parole."
+     "Che cos’è la poetica del fanciullino?",
+     "Che cosa rappresenta il «nido» in Pascoli?",
+     "Perché il 10 agosto è importante per Pascoli?",
+     "Trova un’onomatopea in una poesia di Pascoli.",
+     "Che cosa simboleggiano le stelle cadenti in «X Agosto»?"
     ],
     "test": [
-     "Come si punteggiatura le battute di un dialogo?",
-     "Cosa può rivelare il modo di parlare di un personaggio?",
-     "Che differenza c'è tra il dialogo in narrazione e la battuta teatrale?",
-     "A cosa servono le indicazioni sceniche?",
-     "Perché i gesti contano quanto le parole nel dialogo?"
+     "In quale anno morì il padre di Pascoli?",
+     "Come si intitola la prima raccolta di Pascoli?",
+     "A quale santo è dedicato il 10 agosto?",
+     "Che cosa cade dal cielo in «X Agosto»?",
+     "Quale sguardo conserva il poeta-fanciullino?"
     ],
     "steps": [
-     "Rileggi la spiegazione e l'esempio di battute: segna dove stanno trattina e virgolette.",
-     "Prendi uno scambio di battute facilissimo: prima marca chi parla, poi aggiungi i gesti.",
-     "Riscrivi tu le sei battute e confronta la punteggiatura con la regola della spiegazione."
+     "Prima: Leggi la poesia.",
+     "Individua simboli e suoni.",
+     "Collega la poesia alla vita dell’autore."
     ],
     "answers": [
-     "In narrazione la battuta si apre con la trattina a capo; dentro il discorso si usano le virgolette.",
-     "Il lessico, il registro e i gesti rivelano carattere, relazioni ed emozioni.",
-     "La battuta teatrale è preceduta dal nome del personaggio e accompagnata dalle indicazioni sceniche.",
-     "Dicono cosa fanno i personaggi sulla scena: movimenti, oggetti, tono della voce.",
-     "Perché costruiscono la relazione e le emozioni anche quando le parole restano neutre."
+     "1867",
+     "Myricae",
+     "san Lorenzo",
+     "le stelle",
+     "lo sguardo stupito del bambino"
     ]
    }
   },
-  "eu-year-it-lower-m3-vocabular": {
+  "eu-year-it-lower-m3-l06": {
    "it": {
-    "title": "Lessico: senso proprio e figurato, sinonimi e famiglie",
-    "theory": "Il significato di una parola dipende dal contesto: nel senso proprio designa la realtà abituale; nel senso figurato un'immagine o un'idea collegata (una «strada difficile» non è ripida ma complessa). Arricchiscono il lessico i sinonimi (scelti secondo registro e contesto), gli antonimi, le famiglie di parole derivate e i termini tecnici del settore trattato.",
-    "sample": "Esempi: «testa» (proprio: parte del corpo; figurato: capo di una fila). Sinonimi di «felice»: contento (registro quotidiano), lieto (più formale). Famiglia di «terra»: terreno, terrestre, terrazzo, seppellire.",
-    "worked": "Domanda: «Sostituisci felice con un sinonimo adatto in una frase formale.» Risposta sviluppata: in una frase formale «lieto» suona più adatto («Siamo lieti di comunicare...»), mentre «contento» resta colloquiale. La scelta del sinonimo quindi non è meccanica: si controlla registro, contesto e accordo con la frase.",
+    "title": "Il Risorgimento e la letteratura civile",
+    "theory": "Nel Risorgimento la letteratura sostiene l’idea di un’Italia unita e libera. Silvio Pellico racconta la prigionia nello Spielberg in «Le mie prigioni»; Goffredo Mameli scrive il «Canto degli Italiani», oggi inno nazionale; Ippolito Nievo racconta l’epoca nelle «Confessioni d’un Italiano». Edmondo De Amicis con «Cuore» (1886) educa ai valori civili.",
+    "sample": "«Fratelli d’Italia, / l’Italia s’è desta, / dell’elmo di Scipio / s’è cinta la testa».",
+    "worked": "L’Italia si è risvegliata e indossa l’elmo di Scipione, il generale romano: l’immagine richiama la gloria antica per incoraggiare la lotta per l’indipendenza.",
     "exercises": [
-     "Costruisci tre frasi in cui la stessa parola abbia sensi diversi, indicando proprio o figurato.",
-     "Trova tre sinonimi di una parola a tua scelta e spiega in quale frase si adatta ciascuno.",
-     "Forma la famiglia di parole di un aggettivo e usa quattro derivati in frasi.",
-     "Cerca in un testo tre termini tecnici e spiega perché appartengono a quel settore.",
-     "Sostituisci in una frase un termine colloquiale con uno formale e confronta l'effetto."
+     "Chi scrisse il «Canto degli Italiani»?",
+     "Che cosa racconta «Le mie prigioni»?",
+     "Chi era Scipione?",
+     "Qual è il messaggio di «Cuore»?",
+     "Fai la parafrasi della prima strofa dell’inno."
     ],
     "test": [
-     "Come si scelgono sinonimi di significato simile?",
-     "Che cos'è una famiglia di parole?",
-     "Quando una parola assume senso figurato?",
-     "Perché il registro conta nella scelta delle parole?",
-     "A cosa servono i termini tecnici?"
+     "In quale anno fu pubblicato «Cuore»?",
+     "In quale carcere fu rinchiuso Pellico?",
+     "Chi scrisse «Cuore»?",
+     "Che cosa indossa l’Italia nell’inno?",
+     "Chi scrisse le «Confessioni d’un Italiano»?"
     ],
     "steps": [
-     "Rileggi la spiegazione e l'esempio di «testa»: prova tu un'altra parola con senso proprio e figurato.",
-     "Prendi tre parole facilissime: costruisci per ognuna la famiglia prima di cercare sinonimi.",
-     "Riscrivi la frase formale con il tuo sinonimo e confronta il registro con l'esempio."
+     "Colloca il testo nel Risorgimento.",
+     "Individua il messaggio civile.",
+     "Spiega i riferimenti storici."
     ],
     "answers": [
-     "Si controlla il registro (quotidiano, formale), il contesto e la collocazione nella frase.",
-     "È l'insieme delle parole derivate dalla stessa radice (terra, terreno, terrestre).",
-     "Quando il contesto indica un'immagine o un'idea collegata, non la realtà abituale della parola.",
-     "Perché la stessa idea va detta in modo diverso a un amico o in una comunicazione ufficiale.",
-     "Nominalmente con precisione i concetti di un settore e vengono capiti da chi lo studia."
+     "1886",
+     "nello Spielberg",
+     "Edmondo De Amicis",
+     "l’elmo di Scipione",
+     "Ippolito Nievo"
     ]
    }
   },
-  "eu-year-it-lower-m3-exprimare": {
+  "eu-year-it-lower-m3-l07": {
    "it": {
-    "title": "Grammatica e sintassi: parti del discorso e analisi",
-    "theory": "L'analisi parte dalla frase e dalle relazioni tra le parole: prima si riconoscono le parti del discorso (nome, verbo, aggettivo, avverbio, pronome, preposizione, congiunzione), poi le funzioni sintattiche (soggetto, predicato, complementi). La forma o la funzione si giustificano con domande precise (chi? che cosa? come? dove?) e con il contesto.",
-    "sample": "Esempio: «Il vento freddo spingeva le nubi verso la valle.» Il vento = soggetto (chi compie l'azione); spingeva = predicato verbale; le nubi = complemento oggetto (che cosa?); verso la valle = complemento di moto a luogo; freddo = attributo del soggetto.",
-    "worked": "Domanda: «Analizza «verso la valle».» Risposta sviluppata: «verso» è preposizione che funge da elemento di collegamento, «la valle» è gruppo nominale; l'insieme funge da complemento di moto a luogo perché risponde alla domanda «verso dove?». La risposta dà prima la forma (parti del discorso) e poi la funzione (analisi logica), come richiede l'analisi completa.",
+    "title": "Giuseppe Ungaretti e la poesia della guerra",
+    "theory": "Giuseppe Ungaretti (1888-1970) combatté nella Prima guerra mondiale sul Carso. Nell’«Allegria» scrive poesie brevissime, senza punteggiatura, in cui ogni parola ha un grande peso. Esprime il dolore della guerra, la fragilità dell’uomo e la fratellanza.",
+    "sample": "«Soldati»: «Si sta come / d’autunno / sugli alberi / le foglie».",
+    "worked": "La similitudine paragona i soldati alle foglie d’autunno, che possono cadere da un momento all’altro: esprime la precarietà della vita in guerra.",
     "exercises": [
-     "Analizza gramaticalmente una frase a tua scelta: parti del discorso e funzioni.",
-     "Trasforma una frase attiva in passiva e spiega come cambiano le funzioni.",
-     "Riconosci in un paragrafo due proposizioni e il loro legame.",
-     "Trova in un testo tre avverbi e spiega quale parola precisano.",
-     "Costruisci una frase con complemento di mezzo e sottolineane la domanda giusta."
+     "Dove combatté Ungaretti?",
+     "Che caratteristiche hanno le poesie dell’«Allegria»?",
+     "Spiega la similitudine di «Soldati».",
+     "Leggi «Fratelli» e individua il tema.",
+     "Perché Ungaretti elimina la punteggiatura?"
     ],
     "test": [
-     "Come si distingue la parte del discorso dalla funzione sintattica?",
-     "Quali domande riconoscono il complemento oggetto?",
-     "Perché l'analisi parte dal contesto della frase?",
-     "Cambia qualcosa tra attivo e passivo per il significato?",
-     "Come si riconosce un attributo?"
+     "A che cosa sono paragonati i soldati?",
+     "In quale stagione cadono le foglie nella poesia?",
+     "Come si intitola la raccolta delle poesie di guerra?",
+     "In quale guerra combatté Ungaretti?",
+     "In quale anno nacque Ungaretti?"
     ],
     "steps": [
-     "Rileggi la spiegazione e l'esempio: copia la frase e scrivi sopra ogni parola la sua parte del discorso.",
-     "Prendi una frase facilissima di cinque parole: prima le parti, poi le funzioni, piano per piano.",
-     "Confronta la tua analisi con quella dell'esempio e verifica ogni funzione con la domanda giusta."
+     "Leggi la poesia lentamente.",
+     "Individua la figura retorica.",
+     "Collegala all’esperienza della guerra."
     ],
     "answers": [
-     "La parte del discorso è la classe grammaticale della parola; la funzione è il ruolo che svolge nella frase.",
-     "Con le domande «chi/che cosa?» rivolte al verbo.",
-     "Perché la stessa parola può avere funzioni diverse in frasi diverse.",
-     "Il significato resta; cambiano la costruzione e il rilievo dato a chi subisce l'azione.",
-     "È l'aggettivo (o participio) che si riferisce a un nome e precisa una sua qualità."
+     "alle foglie d’autunno",
+     "in autunno",
+     "L’allegria",
+     "la Prima guerra mondiale",
+     "1888"
     ]
    }
   },
-  "eu-year-it-lower-m3-redactare": {
+  "eu-year-it-lower-m3-l08": {
    "it": {
-    "title": "Produzione scritta: tipologie testuali e piano",
-    "theory": "La produzione scritta parte da un piano: idea centrale, introduzione, sviluppo con argomenti o momenti, conclusione. Ogni tipologia ha regole: il testo narrativo ordina gli eventi nel tempo; il testo descrittivo organizza qualità e dettagli; il testo argomentativo espone una tesi, la sostiene con argomenti ed esempi e risponde alle obiezioni; il testo espositivo informa con chiarezza e ordine.",
-    "sample": "Esempio di piano argomentativo: tesi («la città andrebbe attraversata di più in bicicletta»), argomento 1 (salute), argomento 2 (traffico e ambiente), esempio concreto (una pista ciclabile reale), obiezione (pioggia, sicurezza) con risposta, conclusione.",
-    "worked": "Domanda: «Scrivi l'introduzione di un testo argomentativo sulla tesi data.» Risposta sviluppata: l'introduzione presenta il tema con una frase di contesto, formula la tesi in modo esplicito e annuncia gli argomenti. La risposta mostra i tre elementi (contesto, tesi, annuncio) e resta breve, riservando lo sviluppo ai paragrafi successivi.",
+    "title": "Eugenio Montale e Umberto Saba",
+    "theory": "Eugenio Montale (1896-1981), premio Nobel nel 1975, esprime il «male di vivere» con oggetti e paesaggi liguri («Ossi di seppia»). Umberto Saba (1883-1957), triestino, nel «Canzoniere» racconta con parole semplici la vita quotidiana, gli affetti e la sua città («Trieste», «La capra»).",
+    "sample": "Montale: «Spesso il male di vivere ho incontrato: / era il rivo strozzato che gorgoglia».",
+    "worked": "Il dolore dell’esistenza è rappresentato da immagini concrete, come un ruscello soffocato: Montale usa gli oggetti come simboli.",
     "exercises": [
-     "Scrivi il piano completo (tesi, tre argomenti, esempio, obiezione, conclusione) di un tema a tua scelta.",
-     "Trasforma un paragrafo narrativo in descrizione, mantenendo gli stessi elementi.",
-     "Rileggi una tua redazione e correggi ripetizioni, accordi e punteggiatura.",
-     "Scrivi la conclusione di un testo argomentativo richiamando la tesi senza ripeterla identica.",
-     "Riduci in cinque frasi un testo espositivo lungo, mantenendo l'ordine delle informazioni."
+     "Che cosa significa «male di vivere»?",
+     "Quale premio vinse Montale?",
+     "Di quale città era Saba?",
+     "Che caratteristiche ha la poesia di Saba?",
+     "Spiega l’immagine del «rivo strozzato»."
     ],
     "test": [
-     "Quali elementi deve avere l'introduzione di un testo argomentativo?",
-     "Che differenza c'è tra testo descrittivo e testo espositivo?",
-     "Come si risponde a un'obiezione?",
-     "Perché il piano si scrive prima della redazione?",
-     "Cosa rende efficace una conclusione?"
+     "In quale anno Montale vinse il Nobel?",
+     "Come si intitola la prima raccolta di Montale?",
+     "Come si intitola la raccolta di Saba?",
+     "Quale animale dà il titolo a una poesia di Saba?",
+     "Quale regione fa da sfondo agli «Ossi di seppia»?"
     ],
     "steps": [
-     "Rileggi la spiegazione e il piano di esempio: riscrivi i sei elementi in colonna e riempili con la tua tesi.",
-     "Prendi la tipologia più facile per te: scrivi prima solo l'introduzione, senza sviluppare.",
-     "Confronta la tua introduzione con i tre elementi richiesti e completa quello mancante."
+     "Prima: Leggi i versi.",
+     "Individua immagini e simboli.",
+     "Confronta i due poeti."
     ],
     "answers": [
-     "Contesto del tema, tesi esplicita e annuncio degli argomenti che seguiranno.",
-     "La descrizione organizza qualità e dettagli di un oggetto; l'esposizione informa con ordine su un argomento.",
-     "Accettando ciò che è vero nell'obiezione e mostrando con argomenti perché la tesi resta valida.",
-     "Perché organizza le idee e evita ripetizioni e salti durante la stesura.",
-     "Richiama la tesi in modo nuovo e chiude senza introdurre argomenti nuovi."
+     "1975",
+     "Ossi di seppia",
+     "Canzoniere",
+     "la capra",
+     "la Liguria"
     ]
    }
   },
-  "eu-year-it-lower-m3-interpretare": {
+  "eu-year-it-lower-m3-l09": {
    "it": {
-    "title": "Analisi e commento: collegare osservazioni e senso",
-    "theory": "L'analisi osserva (lessico, figure, struttura, ritmo); il commento spiega come le osservazioni costruiscono il significato. La sequenza corretta di ogni osservazione è: elemento del testo → spiegazione → effetto sul significato. Il commento non riassume la trama: spiega come funziona il messaggio.",
-    "sample": "Esempio di osservazione completa: l'autore ripete tre volte l'aggettivo «vuoto» (osservazione) per insistere sull'assenza dei personaggi (spiegazione) e rendere il paesaggio protagonista del silenzio (effetto sul significato).",
-    "worked": "Domanda: «Commenta l'uso del tempo verbale in un frammento al presente storico.» Risposta sviluppata: il presente storico rende gli avvenimenti passati come se accadessero davanti ai nostri occhi (osservazione); questo avvicina il lettore agli eventi e dà intensità alla scena (spiegazione ed effetto). La risposta segue la sequenza richiesta e non si limita a nominare il tempo verbale.",
+    "title": "Luigi Pirandello e Italo Svevo",
+    "theory": "Luigi Pirandello (1867-1936), premio Nobel 1934, indaga la crisi dell’identità: ogni persona porta delle «maschere» e la realtà cambia secondo il punto di vista. Opere: «Il fu Mattia Pascal», «Uno, nessuno e centomila», le novelle e il teatro. Italo Svevo, triestino, nella «Coscienza di Zeno» racconta un uomo che analizza le proprie debolezze.",
+    "sample": "Mattia Pascal, creduto morto, inizia una nuova vita con un altro nome, ma scopre di non poter vivere senza un’identità riconosciuta.",
+    "worked": "Il romanzo mostra che l’identità dipende anche dagli altri e dalla società: liberarsi della propria «maschera» non è così semplice.",
     "exercises": [
-     "Analizza un paragrafo breve: due osservazioni, ciascuna con la sequenza elemento-spiegazione-effetto.",
-     "Trasforma un riassunto in un commento di un paragrafo, eliminando le frasi di trama.",
-     "Scegli un titolo a un testo non titolato e motivalo con elementi del testo.",
-     "Trova in un testo una ripetizione e spiega che effetto produce.",
-     "Spiega la differenza tra analisi e commento con parole tue e un esempio."
+     "Che cosa sono le «maschere» per Pirandello?",
+     "Racconta la vicenda di Mattia Pascal.",
+     "Chi scrisse «La coscienza di Zeno»?",
+     "Che cosa indaga Pirandello?",
+     "Spiega il titolo «Uno, nessuno e centomila»."
     ],
     "test": [
-     "Perché il commento non deve riassumere la trama?",
-     "Quali sono i tre passi di un'osservazione completa?",
-     "Che effetto ha il presente storico nel racconto?",
-     "Quando la ripetizione diventa un elemento espressivo?",
-     "Come si sceglie un titolo adatto?"
+     "In quale anno Pirandello vinse il Nobel?",
+     "Che cosa credono di Mattia Pascal?",
+     "Di quale città era Svevo?",
+     "Quale personaggio analizza le proprie debolezze?",
+     "In quale anno nacque Pirandello?"
     ],
     "steps": [
-     "Rileggi la spiegazione e l'esempio dell'aggettivo ripetuto: separa osservazione, spiegazione ed effetto.",
-     "Prendi un paragrafo facilissimo: trova un solo elemento e completa i tre passi.",
-     "Confronta la tua sequenza a tre passi con quella dell'esempio e completa il passo mancante."
+     "Prima: Leggi un passo.",
+     "Individua il tema dell’identità.",
+     "Collega il testo alla crisi del Novecento."
     ],
     "answers": [
-     "Perché il riassunto ripete i contenuti, mentre il commento spiega come funzionano.",
-     "Elemento del testo, spiegazione, effetto sul significato.",
-     "Rende gli eventi presenti e vicini, con intensità teatrale.",
-     "Quando il testo la usa di proposito, per insistere su un'immagine o un'idea.",
-     "Quando è motivato da elementi precisi del testo, non da una impressione generale."
+     "1934",
+     "che sia morto",
+     "Trieste",
+     "Zeno",
+     "1867"
     ]
    }
   },
-  "eu-year-it-lower-m3-verificare": {
+  "eu-year-it-lower-m3-l10": {
    "it": {
-    "title": "Autoverifica e ripasso",
-    "theory": "La verifica efficace confronta ogni risposta con criteri precisi: comprensione corretta, riferimento al testo, chiarezza, ortografia e punteggiatura. Dopo ogni esercizio si rilegge la parte sbagliata e si rifà la domanda senza guardare la soluzione. Il punteggio di una simulazione è orientativo: misura il percorso, non una valutazione ufficiale.",
-    "sample": "Esempio di scheda di ripasso: (1) rileggi la risposta; (2) segna gli errori di ortografia e punteggiatura; (3) controlla se ogni affermazione cita il testo; (4) riscrivi le frasi poco chiare; (5) rifai la domanda più difficile dopo un giorno.",
-    "worked": "Domanda: «Come usi una simulazione per migliorare?» Risposta sviluppata: prima si risolve in condizioni realistiche (tempo misurato, senza aiuti); poi si confronta ogni risposta con i criteri; infine si ripete l'esercizio sbagliato senza guardare la soluzione. La sequenza trasforma l'errore in informazione su cosa ripassare.",
+    "title": "La memoria della Shoah: Primo Levi",
+    "theory": "Primo Levi (1919-1987), chimico torinese di origine ebraica, fu deportato ad Auschwitz nel 1944. In «Se questo è un uomo» racconta l’esperienza del campo di sterminio con lucidità, per testimoniare e far capire. La poesia iniziale invita il lettore a meditare e a non dimenticare.",
+    "sample": "«Considerate se questo è un uomo / che lavora nel fango / che non conosce pace».",
+    "worked": "Levi chiede al lettore di riflettere sulla disumanizzazione dei deportati, privati di dignità e identità: la memoria è un dovere.",
     "exercises": [
-     "Costruisci la tua scheda di ripasso in cinque passi e applicala a un esercizio già svolto.",
-     "Rileggi una risposta tua e correggi tre tipi di errori (ortografia, chiarezza, riferimento al testo).",
-     "Spiega a un compagno il metodo di verifica: formula le regole con parole tue.",
-     "Prepara tre domande per te stesso su un testo e rispondile il giorno dopo senza rileggere prima.",
-     "Tieni un quaderno degli errori: annota tipo di errore e correzione per una settimana."
+     "Dove fu deportato Primo Levi?",
+     "Perché Levi scrisse «Se questo è un uomo»?",
+     "Che cosa chiede la poesia iniziale al lettore?",
+     "Che cos’è la Shoah?",
+     "Perché il 27 gennaio è il Giorno della Memoria?"
     ],
     "test": [
-     "Perché il punteggio di una simulazione resta orientativo?",
-     "Quali criteri servono per correggere una risposta scritta?",
-     "Perché rifare la domanda sbagliata dopo un giorno?",
-     "A cosa serve un quaderno degli errori?",
-     "Come si crea una condizione realistica di prova?"
+     "In quale anno fu deportato Levi?",
+     "Che mestiere faceva Levi?",
+     "Di quale città era Levi?",
+     "Che cosa chiede al lettore il verbo «considerate»?",
+     "In quale campo fu deportato Levi?"
     ],
     "steps": [
-     "Rileggi la spiegazione e la scheda di ripasso: copia i cinque passi e applicali a una risposta tua.",
-     "Prendi un solo esercizio: correggi prima l'ortografia, poi la chiarezza, un criterio per volta.",
-     "Confronta la tua scheda con quella di esempio e aggiungi il passo che ti manca."
+     "Leggi il testo con attenzione.",
+     "Individua il messaggio di testimonianza.",
+     "Rifletti sul dovere della memoria."
     ],
     "answers": [
-     "Perché non è calibrata su un barem ufficiale: misura l'esercizio, non una valutazione reale.",
-     "Comprensione, riferimento al testo, chiarezza, ortografia, punteggiatura.",
-     "La ripetizione dopo un intervallo consolida il ricordo e mostra se l'errore è davvero corretto.",
-     "Mostra i tipi di errore che si ripetono e guida su cosa ripassare.",
-     "Con tempo misurato, senza aiuti e senza rileggere le soluzioni prima di finire."
+     "1944",
+     "il chimico",
+     "Torino",
+     "di riflettere e non dimenticare",
+     "Auschwitz"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l11": {
+   "it": {
+    "title": "Italo Calvino e la narrativa del secondo Novecento",
+    "theory": "Italo Calvino (1923-1985) passa dal neorealismo («Il sentiero dei nidi di ragno», sulla Resistenza) al fantastico della trilogia «I nostri antenati» («Il visconte dimezzato», «Il barone rampante», «Il cavaliere inesistente»). In «Marcovaldo» racconta con ironia un operaio che cerca la natura nella città industriale.",
+    "sample": "Cosimo, il barone rampante, a dodici anni sale su un albero dopo un litigio a tavola e decide di non scendere mai più.",
+    "worked": "La scelta di Cosimo è un gesto di ribellione e libertà: vivere sugli alberi gli permette di guardare il mondo da un altro punto di vista.",
+    "exercises": [
+     "Quali romanzi compongono «I nostri antenati»?",
+     "Racconta la scelta di Cosimo.",
+     "Chi è Marcovaldo?",
+     "Di che cosa parla «Il sentiero dei nidi di ragno»?",
+     "Che cosa simboleggia la vita sugli alberi?"
+    ],
+    "test": [
+     "A quanti anni Cosimo sale sull’albero?",
+     "Perché Cosimo sale sull’albero?",
+     "Che lavoro fa Marcovaldo?",
+     "In quale anno nacque Calvino?",
+     "Che cosa cerca Marcovaldo in città?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua elementi realistici e fantastici.",
+     "Interpreta il significato simbolico."
+    ],
+    "answers": [
+     "a dodici anni",
+     "dopo un litigio a tavola",
+     "l’operaio",
+     "1923",
+     "la natura"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l12": {
+   "it": {
+    "title": "Temi di attualità: legalità, ambiente, cittadinanza",
+    "theory": "In terza si leggono testi su temi di attualità: la legalità e la lotta alle mafie (i giudici Falcone e Borsellino), l’ambiente e lo sviluppo sostenibile (Agenda 2030), la Costituzione e i diritti. Leggere e discutere questi testi aiuta a formare cittadini consapevoli.",
+    "sample": "L’articolo 3 della Costituzione afferma: «Tutti i cittadini hanno pari dignità sociale e sono eguali davanti alla legge».",
+    "worked": "L’articolo sancisce l’uguaglianza: nessuno può essere discriminato per sesso, razza, lingua, religione, opinioni politiche, condizioni personali e sociali.",
+    "exercises": [
+     "Chi erano Falcone e Borsellino?",
+     "Che cos’è l’Agenda 2030?",
+     "Che cosa afferma l’articolo 3 della Costituzione?",
+     "Scrivi un breve testo sull’importanza della legalità.",
+     "Proponi un’azione per l’ambiente nella tua scuola."
+    ],
+    "test": [
+     "Quale articolo della Costituzione sancisce l’uguaglianza?",
+     "In quale anno entrò in vigore la Costituzione?",
+     "Che cosa hanno tutti i cittadini secondo l’articolo 3?",
+     "Contro che cosa lottavano Falcone e Borsellino?",
+     "Di quale documento ONU fanno parte gli obiettivi di sviluppo sostenibile?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua il tema e le idee principali.",
+     "Esprimi una tua opinione motivata."
+    ],
+    "answers": [
+     "l’articolo 3",
+     "1948",
+     "pari dignità sociale",
+     "contro le mafie",
+     "l’Agenda 2030"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l13": {
+   "it": {
+    "title": "Il periodo: proposizione principale e coordinate",
+    "theory": "Il periodo è formato da più proposizioni, tante quanti sono i predicati. La proposizione principale (o indipendente) ha senso compiuto da sola. Le coordinate sono legate alla principale o tra loro da congiunzioni coordinanti: copulative (e, né), avversative (ma, però), disgiuntive (o), conclusive (quindi), dichiarative (infatti).",
+    "sample": "Studio molto, ma non sempre ottengo buoni voti, quindi chiedo aiuto.",
+    "worked": "Tre predicati, tre proposizioni: «Studio molto» è principale; «ma non sempre ottengo buoni voti» è coordinata avversativa; «quindi chiedo aiuto» è coordinata conclusiva.",
+    "exercises": [
+     "Quante proposizioni ci sono in «Leggo, scrivo e disegno»?",
+     "Trova la coordinata avversativa: «Volevo uscire, ma pioveva».",
+     "Classifica «quindi resto a casa».",
+     "Unisci con una coordinata disgiuntiva due frasi.",
+     "Classifica «infatti»."
+    ],
+    "test": [
+     "Quante proposizioni ha il periodo sullo studio?",
+     "Che tipo di coordinata è «ma non sempre ottengo buoni voti»?",
+     "Che tipo di coordinata è «quindi chiedo aiuto»?",
+     "Che cosa determina il numero delle proposizioni?",
+     "Che tipo di congiunzione è «o»?"
+    ],
+    "steps": [
+     "Sottolinea i predicati.",
+     "Trova la principale.",
+     "Classifica le coordinate."
+    ],
+    "answers": [
+     "tre",
+     "avversativa",
+     "conclusiva",
+     "il numero dei predicati",
+     "disgiuntiva"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l14": {
+   "it": {
+    "title": "Le subordinate esplicite e implicite",
+    "theory": "Le subordinate dipendono da un’altra proposizione. Sono esplicite se hanno il verbo di modo finito (indicativo, congiuntivo, condizionale): «Esco perché ho finito». Sono implicite se hanno il verbo di modo indefinito (infinito, participio, gerundio): «Esco dopo aver finito». Il grado indica la distanza dalla principale.",
+    "sample": "Sono contento (principale) di essere venuto (subordinata implicita di primo grado) perché ho rivisto gli amici che non vedevo da anni (esplicite).",
+    "worked": "«Di essere venuto» è implicita (infinito); «perché ho rivisto gli amici» è esplicita di primo grado; «che non vedevo da anni» è esplicita di secondo grado perché dipende dalla precedente.",
+    "exercises": [
+     "Trasforma in implicita: «Dopo che ebbe mangiato, uscì».",
+     "Trasforma in esplicita: «Studiando, imparerai».",
+     "Distingui esplicita e implicita in «Penso di partire».",
+     "Trova una subordinata di secondo grado in un periodo a scelta.",
+     "Quali modi verbali hanno le implicite?"
+    ],
+    "test": [
+     "La subordinata «di essere venuto» è esplicita o implicita?",
+     "Di quale grado è «che non vedevo da anni»?",
+     "Quali modi ha una subordinata esplicita?",
+     "In quale modo è il verbo di «Studiando, imparerai»?",
+     "Da che cosa dipende una subordinata?"
+    ],
+    "steps": [
+     "Prima: Individua i verbi.",
+     "Distingui modi finiti e indefiniti.",
+     "Stabilisci il grado di dipendenza."
+    ],
+    "answers": [
+     "implicita",
+     "di secondo grado",
+     "indicativo, congiuntivo, condizionale",
+     "gerundio",
+     "da un’altra proposizione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l15": {
+   "it": {
+    "title": "Subordinate soggettive, oggettive, dichiarative, interrogative indirette",
+    "theory": "Le subordinate completive completano il senso della reggente. La soggettiva fa da soggetto («È importante che tu studi»); l’oggettiva da complemento oggetto («Penso che tu abbia ragione»); la dichiarativa spiega un nome o un pronome («Ho la speranza che venga»); l’interrogativa indiretta contiene una domanda («Mi chiedo se verrà»).",
+    "sample": "Sembra che domani piova. Credo che Luca arriverà tardi. Non so se partiremo.",
+    "worked": "Che domani piova: soggettiva (soggetto di «sembra»). Che Luca arriverà tardi: oggettiva. Se partiremo: interrogativa indiretta.",
+    "exercises": [
+     "Classifica «che tu venga» in «Spero che tu venga».",
+     "Classifica «se hai capito» in «Dimmi se hai capito».",
+     "Classifica «che tu sia sincero» in «È necessario che tu sia sincero».",
+     "Scrivi una dichiarativa.",
+     "Trasforma in interrogativa indiretta: «Dove vai?»."
+    ],
+    "test": [
+     "Che subordinata è «che domani piova»?",
+     "Che subordinata è «che Luca arriverà tardi»?",
+     "Che subordinata è «se partiremo»?",
+     "Che subordinata spiega un nome?",
+     "Che subordinata è «che tu studi» in «È importante che tu studi»?"
+    ],
+    "steps": [
+     "Prima: Trova la reggente.",
+     "Chiediti quale funzione svolge la subordinata.",
+     "Infine: Classificala."
+    ],
+    "answers": [
+     "soggettiva",
+     "oggettiva",
+     "interrogativa indiretta",
+     "la dichiarativa",
+     "soggettiva"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l16": {
+   "it": {
+    "title": "Subordinate causali, finali, temporali, consecutive",
+    "theory": "Le subordinate circostanziali indicano circostanze dell’azione. La causale esprime la causa (perché, poiché, siccome); la finale lo scopo (affinché, perché + congiuntivo, per + infinito); la temporale il tempo (quando, mentre, dopo che); la consecutiva la conseguenza (così… che, tanto… che).",
+    "sample": "Siccome era stanco, Marco andò a letto presto per riposare; dormì così profondamente che non sentì la sveglia.",
+    "worked": "Siccome era stanco: causale. Per riposare: finale implicita. Che non sentì la sveglia: consecutiva (con «così» nella reggente).",
+    "exercises": [
+     "Classifica «quando arrivò» in «Quando arrivò, tutti lo salutarono».",
+     "Classifica «affinché tu capisca».",
+     "Scrivi una subordinata consecutiva.",
+     "Trasforma in implicita la finale «affinché impari».",
+     "Distingui «perché» causale e finale in due frasi."
+    ],
+    "test": [
+     "Che subordinata è «siccome era stanco»?",
+     "Che subordinata è «per riposare»?",
+     "Che subordinata è «che non sentì la sveglia»?",
+     "Quale parola nella reggente annuncia la consecutiva?",
+     "Che subordinata introduce «mentre»?"
+    ],
+    "steps": [
+     "Trova la congiunzione subordinante.",
+     "Chiediti che circostanza esprime.",
+     "Classifica la subordinata."
+    ],
+    "answers": [
+     "causale",
+     "finale",
+     "consecutiva",
+     "così",
+     "temporale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l17": {
+   "it": {
+    "title": "Subordinate relative, ipotetiche, concessive",
+    "theory": "La relativa è introdotta da un pronome relativo (che, cui, il quale) e si riferisce a un nome della reggente. L’ipotetica pone una condizione (se, qualora) e forma con la reggente il periodo ipotetico (della realtà, della possibilità, dell’irrealtà). La concessiva esprime un ostacolo che non impedisce l’azione (benché, sebbene, anche se).",
+    "sample": "Se avessi studiato, avresti superato la verifica. Benché fosse tardi, continuò a leggere il libro che gli avevi regalato.",
+    "worked": "Se avessi studiato: ipotetica dell’irrealtà. Benché fosse tardi: concessiva. Che gli avevi regalato: relativa riferita a «libro».",
+    "exercises": [
+     "Classifica «che abita qui».",
+     "Scrivi un periodo ipotetico della possibilità.",
+     "Classifica «sebbene piovesse».",
+     "Correggi: «Se lo sapevo, te lo dicevo» (registro formale).",
+     "Scrivi una frase con una relativa introdotta da «cui»."
+    ],
+    "test": [
+     "Che tipo di periodo ipotetico è «Se avessi studiato, avresti superato la verifica»?",
+     "Che subordinata è «benché fosse tardi»?",
+     "A quale nome si riferisce la relativa «che gli avevi regalato»?",
+     "Quale congiunzione introduce l’ipotetica?",
+     "Come si corregge «Se lo sapevo, te lo dicevo» in registro formale?"
+    ],
+    "steps": [
+     "Individua l’introduttore.",
+     "Classifica la subordinata.",
+     "Per l’ipotetica, controlla tempi e modi."
+    ],
+    "answers": [
+     "dell’irrealtà",
+     "concessiva",
+     "libro",
+     "se",
+     "Se lo avessi saputo, te lo avrei detto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l18": {
+   "it": {
+    "title": "Discorso diretto e indiretto",
+    "theory": "Nel discorso diretto le parole sono riportate esattamente, tra virgolette. Nel discorso indiretto sono riferite dal narratore con una subordinata introdotta da un verbo di dire (disse che…, chiese se…): cambiano persone, tempi verbali, avverbi di tempo e di luogo (oggi → quel giorno, qui → lì).",
+    "sample": "Diretto: Anna disse: «Domani verrò qui». Indiretto: Anna disse che il giorno dopo sarebbe andata lì.",
+    "worked": "Domani diventa «il giorno dopo», verrò diventa «sarebbe andata» (condizionale passato per il futuro nel passato), qui diventa «lì».",
+    "exercises": [
+     "Trasforma in indiretto: Luca disse: «Sono stanco».",
+     "Trasforma in indiretto: La maestra chiese: «Avete finito?».",
+     "Trasforma in diretto: Marta disse che quel giorno era felice.",
+     "Come cambia «oggi» nel discorso indiretto?",
+     "Come cambia «questo» nel discorso indiretto?"
+    ],
+    "test": [
+     "Come diventa «domani» nel discorso indiretto?",
+     "Come diventa «verrò» nel discorso indiretto al passato?",
+     "Come diventa «qui» nel discorso indiretto?",
+     "Quale congiunzione introduce una domanda indiretta?",
+     "Come diventa «Sono stanco» nel discorso indiretto con «disse»?"
+    ],
+    "steps": [
+     "Individua il verbo di dire.",
+     "Cambia persone, tempi e avverbi.",
+     "Rileggi controllando la coerenza."
+    ],
+    "answers": [
+     "il giorno dopo",
+     "sarebbe andata",
+     "lì",
+     "se",
+     "che era stanco"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l19": {
+   "it": {
+    "title": "La prova scritta: tipologie di tracce",
+    "theory": "La prova scritta di italiano dell’esame conclusivo del primo ciclo (D.M. 741/2017) propone tre tipologie: A, testo narrativo o descrittivo; B, testo argomentativo; C, comprensione e sintesi di un testo letterario, divulgativo o scientifico. La prova può combinare più tipologie; la durata, di solito quattro ore, è stabilita dalla commissione.",
+    "sample": "Traccia B: «Lo sport unisce o divide? Esprimi la tua opinione con argomenti ed esempi».",
+    "worked": "È una traccia di tipologia B perché chiede di esprimere e sostenere un’opinione con argomenti: richiede tesi, argomenti, antitesi e conclusione.",
+    "exercises": [
+     "Quali sono le tre tipologie della prova scritta?",
+     "Quanto dura la prova scritta?",
+     "Scrivi una traccia di tipologia A.",
+     "Che cosa richiede la tipologia C?",
+     "Progetta una scaletta per la traccia sullo sport."
+    ],
+    "test": [
+     "Quale decreto regola l’esame del primo ciclo?",
+     "Quale tipologia è il testo argomentativo?",
+     "Quale tipologia riguarda comprensione e sintesi?",
+     "Quale tipologia è la traccia sullo sport?",
+     "Quale tipologia è il testo narrativo o descrittivo?"
+    ],
+    "steps": [
+     "Leggi attentamente la traccia.",
+     "Riconosci la tipologia.",
+     "Pianifica il testo prima di scrivere."
+    ],
+    "answers": [
+     "il D.M. 741/2017",
+     "la B",
+     "la C",
+     "la B",
+     "la A"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l20": {
+   "it": {
+    "title": "Pianificare, scrivere, rivedere",
+    "theory": "Un buon testo nasce da tre fasi. Pianificazione: analisi della traccia, raccolta delle idee (brainstorming), scaletta. Stesura: introduzione, sviluppo in paragrafi, conclusione. Revisione: controllo di aderenza alla traccia, coerenza, coesione, correttezza ortografica e sintattica, lessico preciso.",
+    "sample": "Brainstorming sul tema «amicizia»: fiducia, aiuto, litigi, distanza, social. Scaletta: introduzione (che cos’è), sviluppo (esperienze, difficoltà), conclusione (perché è importante).",
+    "worked": "Dalle idee sparse del brainstorming si passa a una scaletta ordinata: ogni punto diventa un paragrafo del tema.",
+    "exercises": [
+     "Fai un brainstorming sul tema «la scuola del futuro».",
+     "Prepara una scaletta in tre parti.",
+     "Scrivi un’introduzione che presenti il tema.",
+     "Elenca cinque controlli da fare nella revisione.",
+     "Riscrivi un paragrafo migliorando il lessico."
+    ],
+    "test": [
+     "Quali sono le tre fasi della scrittura?",
+     "Come si chiama la raccolta libera delle idee?",
+     "Quali parti ha la scaletta sull’amicizia?",
+     "Che cosa si controlla per primo nella revisione?",
+     "Che cosa diventa ogni punto della scaletta?"
+    ],
+    "steps": [
+     "Analizza la traccia e raccogli idee.",
+     "Organizza la scaletta.",
+     "Scrivi e rivedi con attenzione."
+    ],
+    "answers": [
+     "pianificazione, stesura, revisione",
+     "brainstorming",
+     "introduzione, sviluppo, conclusione",
+     "l’aderenza alla traccia",
+     "un paragrafo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l21": {
+   "it": {
+    "title": "Comprensione e sintesi di un testo",
+    "theory": "Nella tipologia C si legge un testo, si risponde a domande di comprensione e se ne fa una sintesi. Per comprendere si sottolineano le parole chiave e si individua l’idea centrale di ogni paragrafo. La sintesi riporta le informazioni essenziali con parole proprie, in modo oggettivo e coerente, rispettando la lunghezza richiesta.",
+    "sample": "Testo divulgativo sulle api (300 parole). Sintesi richiesta: 80 parole. Idee centrali: ruolo nell’impollinazione, minacce (pesticidi, clima), soluzioni (aree fiorite, agricoltura sostenibile).",
+    "worked": "La sintesi conserva tre nuclei: funzione, minacce, soluzioni; elimina esempi e dettagli e rispetta il limite di 80 parole.",
+    "exercises": [
+     "Sintetizza in 60 parole un articolo di giornale.",
+     "Individua le parole chiave di un paragrafo.",
+     "Che cosa si elimina nella sintesi?",
+     "Scrivi tre domande di comprensione per un testo.",
+     "Qual è la differenza tra riassunto e sintesi?"
+    ],
+    "test": [
+     "Quante parole aveva il testo sulle api?",
+     "Quante parole deve avere la sintesi?",
+     "Quali minacce corrono le api?",
+     "Quale ruolo hanno le api?",
+     "Quali soluzioni propone il testo?"
+    ],
+    "steps": [
+     "Leggi e sottolinea le parole chiave.",
+     "Individua l’idea centrale di ogni paragrafo.",
+     "Scrivi la sintesi nei limiti richiesti."
+    ],
+    "answers": [
+     "300",
+     "80",
+     "pesticidi e clima",
+     "l’impollinazione",
+     "aree fiorite e agricoltura sostenibile"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l22": {
+   "it": {
+    "title": "Il colloquio orale e i collegamenti",
+    "theory": "Il colloquio dell’esame valuta la capacità di argomentare, risolvere problemi, collegare conoscenze tra discipline ed esprimere un pensiero critico. Si può partire da un elaborato, un’immagine o un testo. I collegamenti devono essere motivati e non forzati: un tema comune unisce le materie.",
+    "sample": "Tema «la guerra»: italiano (Ungaretti, «Soldati»), storia (Prima guerra mondiale), geografia (il Carso), arte (Picasso, «Guernica»), musica (canzoni contro la guerra).",
+    "worked": "Il tema comune collega naturalmente le materie: ogni disciplina offre un punto di vista sulla guerra.",
+    "exercises": [
+     "Costruisci un percorso multidisciplinare sul tema «il viaggio».",
+     "Che cosa valuta il colloquio?",
+     "Perché i collegamenti non devono essere forzati?",
+     "Prepara un’introduzione di un minuto al tuo percorso.",
+     "Collega Primo Levi alla storia del Novecento."
+    ],
+    "test": [
+     "Quale poesia di Ungaretti si collega al tema della guerra?",
+     "Quale opera di Picasso è citata?",
+     "Quale guerra si collega a Ungaretti?",
+     "Quale luogo geografico è collegato?",
+     "Che cosa unisce le materie in un percorso?"
+    ],
+    "steps": [
+     "Scegli un tema comune.",
+     "Individua i collegamenti motivati.",
+     "Prepara un’esposizione ordinata."
+    ],
+    "answers": [
+     "Soldati",
+     "Guernica",
+     "la Prima guerra mondiale",
+     "il Carso",
+     "un tema comune"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l23": {
+   "it": {
+    "title": "Il lessico astratto e specialistico",
+    "theory": "Nei testi di terza si incontrano molte parole astratte (libertà, giustizia, responsabilità) e termini specialistici delle discipline (democrazia, fotosintesi, metafora). Per capirli si usa il contesto, la scomposizione della parola e il dizionario. Usarli bene rende i testi più maturi.",
+    "sample": "Democrazia viene dal greco «démos» (popolo) e «krátos» (potere): significa «potere del popolo».",
+    "worked": "Scomponendo la parola nelle radici greche si ricava il significato: è un modo efficace per capire termini specialistici.",
+    "exercises": [
+     "Scomponi la parola «biografia».",
+     "Spiega il significato di «responsabilità».",
+     "Trova tre termini specialistici della storia.",
+     "Che cosa significa «autonomia»?",
+     "Usa in una frase la parola «giustizia»."
+    ],
+    "test": [
+     "Che cosa significa «démos»?",
+     "Che cosa significa «krátos»?",
+     "Che cosa significa «democrazia»?",
+     "Quale strumento si usa per verificare un significato?",
+     "«Libertà» è una parola concreta o astratta?"
+    ],
+    "steps": [
+     "Leggi la parola nel contesto.",
+     "Scomponila se possibile.",
+     "Verifica sul dizionario."
+    ],
+    "answers": [
+     "popolo",
+     "potere",
+     "potere del popolo",
+     "il dizionario",
+     "astratta"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l24": {
+   "it": {
+    "title": "Leggere un romanzo per ragazzi del Novecento e di oggi",
+    "theory": "In terza si consiglia la lettura integrale di romanzi: «Il giovane Holden» di Salinger, «Il buio oltre la siepe» di Harper Lee, «Io non ho paura» di Niccolò Ammaniti, «Wonder» di R.J. Palacio. Il romanzo di formazione racconta la crescita di un giovane protagonista che, attraverso esperienze difficili, diventa più consapevole.",
+    "sample": "In «Io non ho paura» Michele, nove anni, scopre in una buca un bambino rapito e trova il coraggio di aiutarlo, anche contro gli adulti del paese.",
+    "worked": "È un romanzo di formazione: Michele affronta una scoperta terribile e cresce, scegliendo il bene anche quando è difficile.",
+    "exercises": [
+     "Che cos’è un romanzo di formazione?",
+     "Chi ha scritto «Io non ho paura»?",
+     "Racconta la scelta di Michele.",
+     "Consiglia un romanzo a un compagno motivando la scelta.",
+     "Scrivi una recensione di un libro letto quest’anno."
+    ],
+    "test": [
+     "Quanti anni ha Michele?",
+     "Chi trova Michele nella buca?",
+     "Chi ha scritto «Il buio oltre la siepe»?",
+     "Chi ha scritto «Wonder»?",
+     "Che cosa racconta il romanzo di formazione?"
+    ],
+    "steps": [
+     "Leggi il romanzo per intero.",
+     "Segui la crescita del protagonista.",
+     "Esprimi un giudizio motivato."
+    ],
+    "answers": [
+     "nove",
+     "un bambino rapito",
+     "Harper Lee",
+     "R.J. Palacio",
+     "la crescita di un giovane protagonista"
     ]
    }
   }
- },
- "version": "5eef0b6637bdee3c8f34a158d124d132d1e8cc7e2b2c250f1e33e1fddfb05cde"
+ }
 }

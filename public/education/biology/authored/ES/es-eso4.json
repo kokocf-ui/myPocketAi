@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "lower",
+ "grade": "ESO4",
+ "version": "a1e1c6409b2f0b5a436009832982b249e09b010423f20a7bdcb1fc64adf06472",
+ "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10062",
+ "sourceTitle": "Real Decreto 157/2022 (LOMLOE, Educación Primaria, Secundaria y Bachillerato): Biología",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Biología · cuarto de ESO",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Actividad original según el currículo oficial, no un examen oficial ni un texto copiado de un libro.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "Células y organismos",
+   "keys": [
+    "eu-year-es-lower-eso4-l01",
+    "eu-year-es-lower-eso4-l02",
+    "eu-year-es-lower-eso4-l03",
+    "eu-year-es-lower-eso4-l04",
+    "eu-year-es-lower-eso4-l05",
+    "eu-year-es-lower-eso4-l06",
+    "eu-year-es-lower-eso4-l07",
+    "eu-year-es-lower-eso4-l08"
+   ]
+  },
+  {
+   "title": "Cuerpo humano y salud",
+   "keys": [
+    "eu-year-es-lower-eso4-l09",
+    "eu-year-es-lower-eso4-l10",
+    "eu-year-es-lower-eso4-l11",
+    "eu-year-es-lower-eso4-l12",
+    "eu-year-es-lower-eso4-l13",
+    "eu-year-es-lower-eso4-l14",
+    "eu-year-es-lower-eso4-l15",
+    "eu-year-es-lower-eso4-l16"
+   ]
+  },
+  {
+   "title": "Ambiente y biodiversidad",
+   "keys": [
+    "eu-year-es-lower-eso4-l17",
+    "eu-year-es-lower-eso4-l18",
+    "eu-year-es-lower-eso4-l19",
+    "eu-year-es-lower-eso4-l20",
+    "eu-year-es-lower-eso4-l21",
+    "eu-year-es-lower-eso4-l22",
+    "eu-year-es-lower-eso4-l23",
+    "eu-year-es-lower-eso4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-lower-eso4-l01": {
+   "es": {
+    "title": "La célula y sus partes",
+    "theory": "La disciplina de la Biología estudia la célula y sus partes con un enfoque riguroso y práctico. En esta lección se trata el concepto de la célula y sus partes, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la célula y sus partes en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la célula y sus partes en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La célula y sus partes y su papel en la disciplina. (La célula y sus partes)",
+     "Cuáles son las características principales de La célula y sus partes que se deben recordar? (La célula y sus partes)",
+     "Cita un ejemplo concreto de La célula y sus partes en el estudio de la disciplina. (La célula y sus partes)",
+     "Por qué La célula y sus partes es importante? Responde en una frase clara. (La célula y sus partes)",
+     "Indica con qué palabras clave se puede describir La célula y sus partes y su concepto. (La célula y sus partes)"
+    ],
+    "test": [
+     "Qué se entiende por La célula y sus partes en el lenguaje de la disciplina? (La célula y sus partes)",
+     "Qué frase define correctamente La célula y sus partes entre las siguientes? (La célula y sus partes)",
+     "Cómo se aplica La célula y sus partes en un ejemplo concreto de estudio? (La célula y sus partes)",
+     "Qué paso es esencial cuando se trabaja con La célula y sus partes? (La célula y sus partes)",
+     "Cuéntalo en dos frases el motivo por el que La célula y sus partes tiene un papel central. (La célula y sus partes)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La célula y sus partes e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La célula y sus partes al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La célula y sus partes.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La célula y sus partes y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La célula y sus partes",
+     "propiedad de La célula y sus partes",
+     "ejemplo de La célula y sus partes",
+     "importancia de La célula y sus partes",
+     "verificación de La célula y sus partes"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l02": {
+   "es": {
+    "title": "Las células animales",
+    "theory": "La disciplina de la Biología estudia las células animales con un enfoque riguroso y práctico. En esta lección se trata el concepto de las células animales, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las células animales en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las células animales en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las células animales y su papel en la disciplina. (Las células animales)",
+     "Cuáles son las características principales de Las células animales que se deben recordar? (Las células animales)",
+     "Cita un ejemplo concreto de Las células animales en el estudio de la disciplina. (Las células animales)",
+     "Por qué Las células animales es importante? Responde en una frase clara. (Las células animales)",
+     "Indica con qué palabras clave se puede describir Las células animales y su concepto. (Las células animales)"
+    ],
+    "test": [
+     "Qué se entiende por Las células animales en el lenguaje de la disciplina? (Las células animales)",
+     "Qué frase define correctamente Las células animales entre las siguientes? (Las células animales)",
+     "Cómo se aplica Las células animales en un ejemplo concreto de estudio? (Las células animales)",
+     "Qué paso es esencial cuando se trabaja con Las células animales? (Las células animales)",
+     "Cuéntalo en dos frases el motivo por el que Las células animales tiene un papel central. (Las células animales)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las células animales e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las células animales al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las células animales.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las células animales y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las células animales",
+     "propiedad de Las células animales",
+     "ejemplo de Las células animales",
+     "importancia de Las células animales",
+     "verificación de Las células animales"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l03": {
+   "es": {
+    "title": "Las células vegetales",
+    "theory": "La disciplina de la Biología estudia las células vegetales con un enfoque riguroso y práctico. En esta lección se trata el concepto de las células vegetales, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las células vegetales en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las células vegetales en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las células vegetales y su papel en la disciplina. (Las células vegetales)",
+     "Cuáles son las características principales de Las células vegetales que se deben recordar? (Las células vegetales)",
+     "Cita un ejemplo concreto de Las células vegetales en el estudio de la disciplina. (Las células vegetales)",
+     "Por qué Las células vegetales es importante? Responde en una frase clara. (Las células vegetales)",
+     "Indica con qué palabras clave se puede describir Las células vegetales y su concepto. (Las células vegetales)"
+    ],
+    "test": [
+     "Qué se entiende por Las células vegetales en el lenguaje de la disciplina? (Las células vegetales)",
+     "Qué frase define correctamente Las células vegetales entre las siguientes? (Las células vegetales)",
+     "Cómo se aplica Las células vegetales en un ejemplo concreto de estudio? (Las células vegetales)",
+     "Qué paso es esencial cuando se trabaja con Las células vegetales? (Las células vegetales)",
+     "Cuéntalo en dos frases el motivo por el que Las células vegetales tiene un papel central. (Las células vegetales)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las células vegetales e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las células vegetales al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las células vegetales.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las células vegetales y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las células vegetales",
+     "propiedad de Las células vegetales",
+     "ejemplo de Las células vegetales",
+     "importancia de Las células vegetales",
+     "verificación de Las células vegetales"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l04": {
+   "es": {
+    "title": "Los tejidos y los órganos",
+    "theory": "La disciplina de la Biología estudia los tejidos y los órganos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los tejidos y los órganos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los tejidos y los órganos en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los tejidos y los órganos en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los tejidos y los órganos y su papel en la disciplina. (Los tejidos y los órganos)",
+     "Cuáles son las características principales de Los tejidos y los órganos que se deben recordar? (Los tejidos y los órganos)",
+     "Cita un ejemplo concreto de Los tejidos y los órganos en el estudio de la disciplina. (Los tejidos y los órganos)",
+     "Por qué Los tejidos y los órganos es importante? Responde en una frase clara. (Los tejidos y los órganos)",
+     "Indica con qué palabras clave se puede describir Los tejidos y los órganos y su concepto. (Los tejidos y los órganos)"
+    ],
+    "test": [
+     "Qué se entiende por Los tejidos y los órganos en el lenguaje de la disciplina? (Los tejidos y los órganos)",
+     "Qué frase define correctamente Los tejidos y los órganos entre las siguientes? (Los tejidos y los órganos)",
+     "Cómo se aplica Los tejidos y los órganos en un ejemplo concreto de estudio? (Los tejidos y los órganos)",
+     "Qué paso es esencial cuando se trabaja con Los tejidos y los órganos? (Los tejidos y los órganos)",
+     "Cuéntalo en dos frases el motivo por el que Los tejidos y los órganos tiene un papel central. (Los tejidos y los órganos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los tejidos y los órganos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los tejidos y los órganos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los tejidos y los órganos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los tejidos y los órganos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los tejidos y los órganos",
+     "propiedad de Los tejidos y los órganos",
+     "ejemplo de Los tejidos y los órganos",
+     "importancia de Los tejidos y los órganos",
+     "verificación de Los tejidos y los órganos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l05": {
+   "es": {
+    "title": "Los sistemas de órganos",
+    "theory": "La disciplina de la Biología estudia los sistemas de órganos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los sistemas de órganos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los sistemas de órganos en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los sistemas de órganos en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los sistemas de órganos y su papel en la disciplina. (Los sistemas de órganos)",
+     "Cuáles son las características principales de Los sistemas de órganos que se deben recordar? (Los sistemas de órganos)",
+     "Cita un ejemplo concreto de Los sistemas de órganos en el estudio de la disciplina. (Los sistemas de órganos)",
+     "Por qué Los sistemas de órganos es importante? Responde en una frase clara. (Los sistemas de órganos)",
+     "Indica con qué palabras clave se puede describir Los sistemas de órganos y su concepto. (Los sistemas de órganos)"
+    ],
+    "test": [
+     "Qué se entiende por Los sistemas de órganos en el lenguaje de la disciplina? (Los sistemas de órganos)",
+     "Qué frase define correctamente Los sistemas de órganos entre las siguientes? (Los sistemas de órganos)",
+     "Cómo se aplica Los sistemas de órganos en un ejemplo concreto de estudio? (Los sistemas de órganos)",
+     "Qué paso es esencial cuando se trabaja con Los sistemas de órganos? (Los sistemas de órganos)",
+     "Cuéntalo en dos frases el motivo por el que Los sistemas de órganos tiene un papel central. (Los sistemas de órganos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los sistemas de órganos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los sistemas de órganos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los sistemas de órganos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los sistemas de órganos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los sistemas de órganos",
+     "propiedad de Los sistemas de órganos",
+     "ejemplo de Los sistemas de órganos",
+     "importancia de Los sistemas de órganos",
+     "verificación de Los sistemas de órganos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l06": {
+   "es": {
+    "title": "La reproducción de las plantas",
+    "theory": "La disciplina de la Biología estudia la reproducción de las plantas con un enfoque riguroso y práctico. En esta lección se trata el concepto de la reproducción de las plantas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la reproducción de las plantas en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la reproducción de las plantas en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La reproducción de las plantas y su papel en la disciplina. (La reproducción de las plantas)",
+     "Cuáles son las características principales de La reproducción de las plantas que se deben recordar? (La reproducción de las plantas)",
+     "Cita un ejemplo concreto de La reproducción de las plantas en el estudio de la disciplina. (La reproducción de las plantas)",
+     "Por qué La reproducción de las plantas es importante? Responde en una frase clara. (La reproducción de las plantas)",
+     "Indica con qué palabras clave se puede describir La reproducción de las plantas y su concepto. (La reproducción de las plantas)"
+    ],
+    "test": [
+     "Qué se entiende por La reproducción de las plantas en el lenguaje de la disciplina? (La reproducción de las plantas)",
+     "Qué frase define correctamente La reproducción de las plantas entre las siguientes? (La reproducción de las plantas)",
+     "Cómo se aplica La reproducción de las plantas en un ejemplo concreto de estudio? (La reproducción de las plantas)",
+     "Qué paso es esencial cuando se trabaja con La reproducción de las plantas? (La reproducción de las plantas)",
+     "Cuéntalo en dos frases el motivo por el que La reproducción de las plantas tiene un papel central. (La reproducción de las plantas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La reproducción de las plantas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La reproducción de las plantas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La reproducción de las plantas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La reproducción de las plantas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La reproducción de las plantas",
+     "propiedad de La reproducción de las plantas",
+     "ejemplo de La reproducción de las plantas",
+     "importancia de La reproducción de las plantas",
+     "verificación de La reproducción de las plantas"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l07": {
+   "es": {
+    "title": "La reproducción de los animales",
+    "theory": "La disciplina de la Biología estudia la reproducción de los animales con un enfoque riguroso y práctico. En esta lección se trata el concepto de la reproducción de los animales, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la reproducción de los animales en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la reproducción de los animales en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La reproducción de los animales y su papel en la disciplina. (La reproducción de los animales)",
+     "Cuáles son las características principales de La reproducción de los animales que se deben recordar? (La reproducción de los animales)",
+     "Cita un ejemplo concreto de La reproducción de los animales en el estudio de la disciplina. (La reproducción de los animales)",
+     "Por qué La reproducción de los animales es importante? Responde en una frase clara. (La reproducción de los animales)",
+     "Indica con qué palabras clave se puede describir La reproducción de los animales y su concepto. (La reproducción de los animales)"
+    ],
+    "test": [
+     "Qué se entiende por La reproducción de los animales en el lenguaje de la disciplina? (La reproducción de los animales)",
+     "Qué frase define correctamente La reproducción de los animales entre las siguientes? (La reproducción de los animales)",
+     "Cómo se aplica La reproducción de los animales en un ejemplo concreto de estudio? (La reproducción de los animales)",
+     "Qué paso es esencial cuando se trabaja con La reproducción de los animales? (La reproducción de los animales)",
+     "Cuéntalo en dos frases el motivo por el que La reproducción de los animales tiene un papel central. (La reproducción de los animales)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La reproducción de los animales e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La reproducción de los animales al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La reproducción de los animales.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La reproducción de los animales y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La reproducción de los animales",
+     "propiedad de La reproducción de los animales",
+     "ejemplo de La reproducción de los animales",
+     "importancia de La reproducción de los animales",
+     "verificación de La reproducción de los animales"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l08": {
+   "es": {
+    "title": "El crecimiento y el desarrollo",
+    "theory": "La disciplina de la Biología estudia el crecimiento y el desarrollo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el crecimiento y el desarrollo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el crecimiento y el desarrollo en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el crecimiento y el desarrollo en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El crecimiento y el desarrollo y su papel en la disciplina. (El crecimiento y el desarrollo)",
+     "Cuáles son las características principales de El crecimiento y el desarrollo que se deben recordar? (El crecimiento y el desarrollo)",
+     "Cita un ejemplo concreto de El crecimiento y el desarrollo en el estudio de la disciplina. (El crecimiento y el desarrollo)",
+     "Por qué El crecimiento y el desarrollo es importante? Responde en una frase clara. (El crecimiento y el desarrollo)",
+     "Indica con qué palabras clave se puede describir El crecimiento y el desarrollo y su concepto. (El crecimiento y el desarrollo)"
+    ],
+    "test": [
+     "Qué se entiende por El crecimiento y el desarrollo en el lenguaje de la disciplina? (El crecimiento y el desarrollo)",
+     "Qué frase define correctamente El crecimiento y el desarrollo entre las siguientes? (El crecimiento y el desarrollo)",
+     "Cómo se aplica El crecimiento y el desarrollo en un ejemplo concreto de estudio? (El crecimiento y el desarrollo)",
+     "Qué paso es esencial cuando se trabaja con El crecimiento y el desarrollo? (El crecimiento y el desarrollo)",
+     "Cuéntalo en dos frases el motivo por el que El crecimiento y el desarrollo tiene un papel central. (El crecimiento y el desarrollo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El crecimiento y el desarrollo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El crecimiento y el desarrollo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El crecimiento y el desarrollo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El crecimiento y el desarrollo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El crecimiento y el desarrollo",
+     "propiedad de El crecimiento y el desarrollo",
+     "ejemplo de El crecimiento y el desarrollo",
+     "importancia de El crecimiento y el desarrollo",
+     "verificación de El crecimiento y el desarrollo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l09": {
+   "es": {
+    "title": "El sistema esquelético",
+    "theory": "La disciplina de la Biología estudia el sistema esquelético con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema esquelético, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema esquelético en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema esquelético en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema esquelético y su papel en la disciplina. (El sistema esquelético)",
+     "Cuáles son las características principales de El sistema esquelético que se deben recordar? (El sistema esquelético)",
+     "Cita un ejemplo concreto de El sistema esquelético en el estudio de la disciplina. (El sistema esquelético)",
+     "Por qué El sistema esquelético es importante? Responde en una frase clara. (El sistema esquelético)",
+     "Indica con qué palabras clave se puede describir El sistema esquelético y su concepto. (El sistema esquelético)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema esquelético en el lenguaje de la disciplina? (El sistema esquelético)",
+     "Qué frase define correctamente El sistema esquelético entre las siguientes? (El sistema esquelético)",
+     "Cómo se aplica El sistema esquelético en un ejemplo concreto de estudio? (El sistema esquelético)",
+     "Qué paso es esencial cuando se trabaja con El sistema esquelético? (El sistema esquelético)",
+     "Cuéntalo en dos frases el motivo por el que El sistema esquelético tiene un papel central. (El sistema esquelético)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema esquelético e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema esquelético al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema esquelético.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema esquelético y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema esquelético",
+     "propiedad de El sistema esquelético",
+     "ejemplo de El sistema esquelético",
+     "importancia de El sistema esquelético",
+     "verificación de El sistema esquelético"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l10": {
+   "es": {
+    "title": "El sistema muscular",
+    "theory": "La disciplina de la Biología estudia el sistema muscular con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema muscular, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema muscular en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema muscular en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema muscular y su papel en la disciplina. (El sistema muscular)",
+     "Cuáles son las características principales de El sistema muscular que se deben recordar? (El sistema muscular)",
+     "Cita un ejemplo concreto de El sistema muscular en el estudio de la disciplina. (El sistema muscular)",
+     "Por qué El sistema muscular es importante? Responde en una frase clara. (El sistema muscular)",
+     "Indica con qué palabras clave se puede describir El sistema muscular y su concepto. (El sistema muscular)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema muscular en el lenguaje de la disciplina? (El sistema muscular)",
+     "Qué frase define correctamente El sistema muscular entre las siguientes? (El sistema muscular)",
+     "Cómo se aplica El sistema muscular en un ejemplo concreto de estudio? (El sistema muscular)",
+     "Qué paso es esencial cuando se trabaja con El sistema muscular? (El sistema muscular)",
+     "Cuéntalo en dos frases el motivo por el que El sistema muscular tiene un papel central. (El sistema muscular)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema muscular e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema muscular al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema muscular.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema muscular y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema muscular",
+     "propiedad de El sistema muscular",
+     "ejemplo de El sistema muscular",
+     "importancia de El sistema muscular",
+     "verificación de El sistema muscular"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l11": {
+   "es": {
+    "title": "El sistema circulatorio",
+    "theory": "La disciplina de la Biología estudia el sistema circulatorio con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema circulatorio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema circulatorio en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema circulatorio en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema circulatorio y su papel en la disciplina. (El sistema circulatorio)",
+     "Cuáles son las características principales de El sistema circulatorio que se deben recordar? (El sistema circulatorio)",
+     "Cita un ejemplo concreto de El sistema circulatorio en el estudio de la disciplina. (El sistema circulatorio)",
+     "Por qué El sistema circulatorio es importante? Responde en una frase clara. (El sistema circulatorio)",
+     "Indica con qué palabras clave se puede describir El sistema circulatorio y su concepto. (El sistema circulatorio)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema circulatorio en el lenguaje de la disciplina? (El sistema circulatorio)",
+     "Qué frase define correctamente El sistema circulatorio entre las siguientes? (El sistema circulatorio)",
+     "Cómo se aplica El sistema circulatorio en un ejemplo concreto de estudio? (El sistema circulatorio)",
+     "Qué paso es esencial cuando se trabaja con El sistema circulatorio? (El sistema circulatorio)",
+     "Cuéntalo en dos frases el motivo por el que El sistema circulatorio tiene un papel central. (El sistema circulatorio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema circulatorio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema circulatorio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema circulatorio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema circulatorio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema circulatorio",
+     "propiedad de El sistema circulatorio",
+     "ejemplo de El sistema circulatorio",
+     "importancia de El sistema circulatorio",
+     "verificación de El sistema circulatorio"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l12": {
+   "es": {
+    "title": "El sistema respiratorio",
+    "theory": "La disciplina de la Biología estudia el sistema respiratorio con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema respiratorio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema respiratorio en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema respiratorio en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema respiratorio y su papel en la disciplina. (El sistema respiratorio)",
+     "Cuáles son las características principales de El sistema respiratorio que se deben recordar? (El sistema respiratorio)",
+     "Cita un ejemplo concreto de El sistema respiratorio en el estudio de la disciplina. (El sistema respiratorio)",
+     "Por qué El sistema respiratorio es importante? Responde en una frase clara. (El sistema respiratorio)",
+     "Indica con qué palabras clave se puede describir El sistema respiratorio y su concepto. (El sistema respiratorio)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema respiratorio en el lenguaje de la disciplina? (El sistema respiratorio)",
+     "Qué frase define correctamente El sistema respiratorio entre las siguientes? (El sistema respiratorio)",
+     "Cómo se aplica El sistema respiratorio en un ejemplo concreto de estudio? (El sistema respiratorio)",
+     "Qué paso es esencial cuando se trabaja con El sistema respiratorio? (El sistema respiratorio)",
+     "Cuéntalo en dos frases el motivo por el que El sistema respiratorio tiene un papel central. (El sistema respiratorio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema respiratorio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema respiratorio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema respiratorio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema respiratorio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema respiratorio",
+     "propiedad de El sistema respiratorio",
+     "ejemplo de El sistema respiratorio",
+     "importancia de El sistema respiratorio",
+     "verificación de El sistema respiratorio"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l13": {
+   "es": {
+    "title": "El sistema digestivo",
+    "theory": "La disciplina de la Biología estudia el sistema digestivo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema digestivo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema digestivo en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema digestivo en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema digestivo y su papel en la disciplina. (El sistema digestivo)",
+     "Cuáles son las características principales de El sistema digestivo que se deben recordar? (El sistema digestivo)",
+     "Cita un ejemplo concreto de El sistema digestivo en el estudio de la disciplina. (El sistema digestivo)",
+     "Por qué El sistema digestivo es importante? Responde en una frase clara. (El sistema digestivo)",
+     "Indica con qué palabras clave se puede describir El sistema digestivo y su concepto. (El sistema digestivo)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema digestivo en el lenguaje de la disciplina? (El sistema digestivo)",
+     "Qué frase define correctamente El sistema digestivo entre las siguientes? (El sistema digestivo)",
+     "Cómo se aplica El sistema digestivo en un ejemplo concreto de estudio? (El sistema digestivo)",
+     "Qué paso es esencial cuando se trabaja con El sistema digestivo? (El sistema digestivo)",
+     "Cuéntalo en dos frases el motivo por el que El sistema digestivo tiene un papel central. (El sistema digestivo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema digestivo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema digestivo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema digestivo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema digestivo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema digestivo",
+     "propiedad de El sistema digestivo",
+     "ejemplo de El sistema digestivo",
+     "importancia de El sistema digestivo",
+     "verificación de El sistema digestivo"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l14": {
+   "es": {
+    "title": "El sistema nervioso",
+    "theory": "La disciplina de la Biología estudia el sistema nervioso con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema nervioso, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema nervioso en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema nervioso en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema nervioso y su papel en la disciplina. (El sistema nervioso)",
+     "Cuáles son las características principales de El sistema nervioso que se deben recordar? (El sistema nervioso)",
+     "Cita un ejemplo concreto de El sistema nervioso en el estudio de la disciplina. (El sistema nervioso)",
+     "Por qué El sistema nervioso es importante? Responde en una frase clara. (El sistema nervioso)",
+     "Indica con qué palabras clave se puede describir El sistema nervioso y su concepto. (El sistema nervioso)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema nervioso en el lenguaje de la disciplina? (El sistema nervioso)",
+     "Qué frase define correctamente El sistema nervioso entre las siguientes? (El sistema nervioso)",
+     "Cómo se aplica El sistema nervioso en un ejemplo concreto de estudio? (El sistema nervioso)",
+     "Qué paso es esencial cuando se trabaja con El sistema nervioso? (El sistema nervioso)",
+     "Cuéntalo en dos frases el motivo por el que El sistema nervioso tiene un papel central. (El sistema nervioso)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema nervioso e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema nervioso al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema nervioso.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema nervioso y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema nervioso",
+     "propiedad de El sistema nervioso",
+     "ejemplo de El sistema nervioso",
+     "importancia de El sistema nervioso",
+     "verificación de El sistema nervioso"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l15": {
+   "es": {
+    "title": "El sistema endocrino",
+    "theory": "La disciplina de la Biología estudia el sistema endocrino con un enfoque riguroso y práctico. En esta lección se trata el concepto de el sistema endocrino, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el sistema endocrino en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el sistema endocrino en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El sistema endocrino y su papel en la disciplina. (El sistema endocrino)",
+     "Cuáles son las características principales de El sistema endocrino que se deben recordar? (El sistema endocrino)",
+     "Cita un ejemplo concreto de El sistema endocrino en el estudio de la disciplina. (El sistema endocrino)",
+     "Por qué El sistema endocrino es importante? Responde en una frase clara. (El sistema endocrino)",
+     "Indica con qué palabras clave se puede describir El sistema endocrino y su concepto. (El sistema endocrino)"
+    ],
+    "test": [
+     "Qué se entiende por El sistema endocrino en el lenguaje de la disciplina? (El sistema endocrino)",
+     "Qué frase define correctamente El sistema endocrino entre las siguientes? (El sistema endocrino)",
+     "Cómo se aplica El sistema endocrino en un ejemplo concreto de estudio? (El sistema endocrino)",
+     "Qué paso es esencial cuando se trabaja con El sistema endocrino? (El sistema endocrino)",
+     "Cuéntalo en dos frases el motivo por el que El sistema endocrino tiene un papel central. (El sistema endocrino)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El sistema endocrino e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El sistema endocrino al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El sistema endocrino.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El sistema endocrino y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El sistema endocrino",
+     "propiedad de El sistema endocrino",
+     "ejemplo de El sistema endocrino",
+     "importancia de El sistema endocrino",
+     "verificación de El sistema endocrino"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l16": {
+   "es": {
+    "title": "La salud y la higiene",
+    "theory": "La disciplina de la Biología estudia la salud y la higiene con un enfoque riguroso y práctico. En esta lección se trata el concepto de la salud y la higiene, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la salud y la higiene en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la salud y la higiene en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La salud y la higiene y su papel en la disciplina. (La salud y la higiene)",
+     "Cuáles son las características principales de La salud y la higiene que se deben recordar? (La salud y la higiene)",
+     "Cita un ejemplo concreto de La salud y la higiene en el estudio de la disciplina. (La salud y la higiene)",
+     "Por qué La salud y la higiene es importante? Responde en una frase clara. (La salud y la higiene)",
+     "Indica con qué palabras clave se puede describir La salud y la higiene y su concepto. (La salud y la higiene)"
+    ],
+    "test": [
+     "Qué se entiende por La salud y la higiene en el lenguaje de la disciplina? (La salud y la higiene)",
+     "Qué frase define correctamente La salud y la higiene entre las siguientes? (La salud y la higiene)",
+     "Cómo se aplica La salud y la higiene en un ejemplo concreto de estudio? (La salud y la higiene)",
+     "Qué paso es esencial cuando se trabaja con La salud y la higiene? (La salud y la higiene)",
+     "Cuéntalo en dos frases el motivo por el que La salud y la higiene tiene un papel central. (La salud y la higiene)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La salud y la higiene e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La salud y la higiene al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La salud y la higiene.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La salud y la higiene y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La salud y la higiene",
+     "propiedad de La salud y la higiene",
+     "ejemplo de La salud y la higiene",
+     "importancia de La salud y la higiene",
+     "verificación de La salud y la higiene"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l17": {
+   "es": {
+    "title": "El ecosistema y sus elementos",
+    "theory": "La disciplina de la Biología estudia el ecosistema y sus elementos con un enfoque riguroso y práctico. En esta lección se trata el concepto de el ecosistema y sus elementos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el ecosistema y sus elementos en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el ecosistema y sus elementos en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El ecosistema y sus elementos y su papel en la disciplina. (El ecosistema y sus elementos)",
+     "Cuáles son las características principales de El ecosistema y sus elementos que se deben recordar? (El ecosistema y sus elementos)",
+     "Cita un ejemplo concreto de El ecosistema y sus elementos en el estudio de la disciplina. (El ecosistema y sus elementos)",
+     "Por qué El ecosistema y sus elementos es importante? Responde en una frase clara. (El ecosistema y sus elementos)",
+     "Indica con qué palabras clave se puede describir El ecosistema y sus elementos y su concepto. (El ecosistema y sus elementos)"
+    ],
+    "test": [
+     "Qué se entiende por El ecosistema y sus elementos en el lenguaje de la disciplina? (El ecosistema y sus elementos)",
+     "Qué frase define correctamente El ecosistema y sus elementos entre las siguientes? (El ecosistema y sus elementos)",
+     "Cómo se aplica El ecosistema y sus elementos en un ejemplo concreto de estudio? (El ecosistema y sus elementos)",
+     "Qué paso es esencial cuando se trabaja con El ecosistema y sus elementos? (El ecosistema y sus elementos)",
+     "Cuéntalo en dos frases el motivo por el que El ecosistema y sus elementos tiene un papel central. (El ecosistema y sus elementos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El ecosistema y sus elementos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El ecosistema y sus elementos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El ecosistema y sus elementos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El ecosistema y sus elementos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El ecosistema y sus elementos",
+     "propiedad de El ecosistema y sus elementos",
+     "ejemplo de El ecosistema y sus elementos",
+     "importancia de El ecosistema y sus elementos",
+     "verificación de El ecosistema y sus elementos"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l18": {
+   "es": {
+    "title": "Las cadenas alimentarias",
+    "theory": "La disciplina de la Biología estudia las cadenas alimentarias con un enfoque riguroso y práctico. En esta lección se trata el concepto de las cadenas alimentarias, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las cadenas alimentarias en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las cadenas alimentarias en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las cadenas alimentarias y su papel en la disciplina. (Las cadenas alimentarias)",
+     "Cuáles son las características principales de Las cadenas alimentarias que se deben recordar? (Las cadenas alimentarias)",
+     "Cita un ejemplo concreto de Las cadenas alimentarias en el estudio de la disciplina. (Las cadenas alimentarias)",
+     "Por qué Las cadenas alimentarias es importante? Responde en una frase clara. (Las cadenas alimentarias)",
+     "Indica con qué palabras clave se puede describir Las cadenas alimentarias y su concepto. (Las cadenas alimentarias)"
+    ],
+    "test": [
+     "Qué se entiende por Las cadenas alimentarias en el lenguaje de la disciplina? (Las cadenas alimentarias)",
+     "Qué frase define correctamente Las cadenas alimentarias entre las siguientes? (Las cadenas alimentarias)",
+     "Cómo se aplica Las cadenas alimentarias en un ejemplo concreto de estudio? (Las cadenas alimentarias)",
+     "Qué paso es esencial cuando se trabaja con Las cadenas alimentarias? (Las cadenas alimentarias)",
+     "Cuéntalo en dos frases el motivo por el que Las cadenas alimentarias tiene un papel central. (Las cadenas alimentarias)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las cadenas alimentarias e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las cadenas alimentarias al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las cadenas alimentarias.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las cadenas alimentarias y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las cadenas alimentarias",
+     "propiedad de Las cadenas alimentarias",
+     "ejemplo de Las cadenas alimentarias",
+     "importancia de Las cadenas alimentarias",
+     "verificación de Las cadenas alimentarias"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l19": {
+   "es": {
+    "title": "La biodiversidad",
+    "theory": "La disciplina de la Biología estudia la biodiversidad con un enfoque riguroso y práctico. En esta lección se trata el concepto de la biodiversidad, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la biodiversidad en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la biodiversidad en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La biodiversidad y su papel en la disciplina. (La biodiversidad)",
+     "Cuáles son las características principales de La biodiversidad que se deben recordar? (La biodiversidad)",
+     "Cita un ejemplo concreto de La biodiversidad en el estudio de la disciplina. (La biodiversidad)",
+     "Por qué La biodiversidad es importante? Responde en una frase clara. (La biodiversidad)",
+     "Indica con qué palabras clave se puede describir La biodiversidad y su concepto. (La biodiversidad)"
+    ],
+    "test": [
+     "Qué se entiende por La biodiversidad en el lenguaje de la disciplina? (La biodiversidad)",
+     "Qué frase define correctamente La biodiversidad entre las siguientes? (La biodiversidad)",
+     "Cómo se aplica La biodiversidad en un ejemplo concreto de estudio? (La biodiversidad)",
+     "Qué paso es esencial cuando se trabaja con La biodiversidad? (La biodiversidad)",
+     "Cuéntalo en dos frases el motivo por el que La biodiversidad tiene un papel central. (La biodiversidad)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La biodiversidad e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La biodiversidad al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La biodiversidad.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La biodiversidad y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La biodiversidad",
+     "propiedad de La biodiversidad",
+     "ejemplo de La biodiversidad",
+     "importancia de La biodiversidad",
+     "verificación de La biodiversidad"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l20": {
+   "es": {
+    "title": "El agua y el aire",
+    "theory": "La disciplina de la Biología estudia el agua y el aire con un enfoque riguroso y práctico. En esta lección se trata el concepto de el agua y el aire, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el agua y el aire en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el agua y el aire en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El agua y el aire y su papel en la disciplina. (El agua y el aire)",
+     "Cuáles son las características principales de El agua y el aire que se deben recordar? (El agua y el aire)",
+     "Cita un ejemplo concreto de El agua y el aire en el estudio de la disciplina. (El agua y el aire)",
+     "Por qué El agua y el aire es importante? Responde en una frase clara. (El agua y el aire)",
+     "Indica con qué palabras clave se puede describir El agua y el aire y su concepto. (El agua y el aire)"
+    ],
+    "test": [
+     "Qué se entiende por El agua y el aire en el lenguaje de la disciplina? (El agua y el aire)",
+     "Qué frase define correctamente El agua y el aire entre las siguientes? (El agua y el aire)",
+     "Cómo se aplica El agua y el aire en un ejemplo concreto de estudio? (El agua y el aire)",
+     "Qué paso es esencial cuando se trabaja con El agua y el aire? (El agua y el aire)",
+     "Cuéntalo en dos frases el motivo por el que El agua y el aire tiene un papel central. (El agua y el aire)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El agua y el aire e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El agua y el aire al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El agua y el aire.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El agua y el aire y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El agua y el aire",
+     "propiedad de El agua y el aire",
+     "ejemplo de El agua y el aire",
+     "importancia de El agua y el aire",
+     "verificación de El agua y el aire"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l21": {
+   "es": {
+    "title": "Los residuos y el reciclaje",
+    "theory": "La disciplina de la Biología estudia los residuos y el reciclaje con un enfoque riguroso y práctico. En esta lección se trata el concepto de los residuos y el reciclaje, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los residuos y el reciclaje en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los residuos y el reciclaje en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los residuos y el reciclaje y su papel en la disciplina. (Los residuos y el reciclaje)",
+     "Cuáles son las características principales de Los residuos y el reciclaje que se deben recordar? (Los residuos y el reciclaje)",
+     "Cita un ejemplo concreto de Los residuos y el reciclaje en el estudio de la disciplina. (Los residuos y el reciclaje)",
+     "Por qué Los residuos y el reciclaje es importante? Responde en una frase clara. (Los residuos y el reciclaje)",
+     "Indica con qué palabras clave se puede describir Los residuos y el reciclaje y su concepto. (Los residuos y el reciclaje)"
+    ],
+    "test": [
+     "Qué se entiende por Los residuos y el reciclaje en el lenguaje de la disciplina? (Los residuos y el reciclaje)",
+     "Qué frase define correctamente Los residuos y el reciclaje entre las siguientes? (Los residuos y el reciclaje)",
+     "Cómo se aplica Los residuos y el reciclaje en un ejemplo concreto de estudio? (Los residuos y el reciclaje)",
+     "Qué paso es esencial cuando se trabaja con Los residuos y el reciclaje? (Los residuos y el reciclaje)",
+     "Cuéntalo en dos frases el motivo por el que Los residuos y el reciclaje tiene un papel central. (Los residuos y el reciclaje)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los residuos y el reciclaje e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los residuos y el reciclaje al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los residuos y el reciclaje.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los residuos y el reciclaje y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los residuos y el reciclaje",
+     "propiedad de Los residuos y el reciclaje",
+     "ejemplo de Los residuos y el reciclaje",
+     "importancia de Los residuos y el reciclaje",
+     "verificación de Los residuos y el reciclaje"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l22": {
+   "es": {
+    "title": "La protección de la naturaleza",
+    "theory": "La disciplina de la Biología estudia la protección de la naturaleza con un enfoque riguroso y práctico. En esta lección se trata el concepto de la protección de la naturaleza, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la protección de la naturaleza en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la protección de la naturaleza en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La protección de la naturaleza y su papel en la disciplina. (La protección de la naturaleza)",
+     "Cuáles son las características principales de La protección de la naturaleza que se deben recordar? (La protección de la naturaleza)",
+     "Cita un ejemplo concreto de La protección de la naturaleza en el estudio de la disciplina. (La protección de la naturaleza)",
+     "Por qué La protección de la naturaleza es importante? Responde en una frase clara. (La protección de la naturaleza)",
+     "Indica con qué palabras clave se puede describir La protección de la naturaleza y su concepto. (La protección de la naturaleza)"
+    ],
+    "test": [
+     "Qué se entiende por La protección de la naturaleza en el lenguaje de la disciplina? (La protección de la naturaleza)",
+     "Qué frase define correctamente La protección de la naturaleza entre las siguientes? (La protección de la naturaleza)",
+     "Cómo se aplica La protección de la naturaleza en un ejemplo concreto de estudio? (La protección de la naturaleza)",
+     "Qué paso es esencial cuando se trabaja con La protección de la naturaleza? (La protección de la naturaleza)",
+     "Cuéntalo en dos frases el motivo por el que La protección de la naturaleza tiene un papel central. (La protección de la naturaleza)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La protección de la naturaleza e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La protección de la naturaleza al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La protección de la naturaleza.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La protección de la naturaleza y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La protección de la naturaleza",
+     "propiedad de La protección de la naturaleza",
+     "ejemplo de La protección de la naturaleza",
+     "importancia de La protección de la naturaleza",
+     "verificación de La protección de la naturaleza"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l23": {
+   "es": {
+    "title": "El clima y el medio",
+    "theory": "La disciplina de la Biología estudia el clima y el medio con un enfoque riguroso y práctico. En esta lección se trata el concepto de el clima y el medio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el clima y el medio en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el clima y el medio en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El clima y el medio y su papel en la disciplina. (El clima y el medio)",
+     "Cuáles son las características principales de El clima y el medio que se deben recordar? (El clima y el medio)",
+     "Cita un ejemplo concreto de El clima y el medio en el estudio de la disciplina. (El clima y el medio)",
+     "Por qué El clima y el medio es importante? Responde en una frase clara. (El clima y el medio)",
+     "Indica con qué palabras clave se puede describir El clima y el medio y su concepto. (El clima y el medio)"
+    ],
+    "test": [
+     "Qué se entiende por El clima y el medio en el lenguaje de la disciplina? (El clima y el medio)",
+     "Qué frase define correctamente El clima y el medio entre las siguientes? (El clima y el medio)",
+     "Cómo se aplica El clima y el medio en un ejemplo concreto de estudio? (El clima y el medio)",
+     "Qué paso es esencial cuando se trabaja con El clima y el medio? (El clima y el medio)",
+     "Cuéntalo en dos frases el motivo por el que El clima y el medio tiene un papel central. (El clima y el medio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El clima y el medio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El clima y el medio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El clima y el medio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El clima y el medio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El clima y el medio",
+     "propiedad de El clima y el medio",
+     "ejemplo de El clima y el medio",
+     "importancia de El clima y el medio",
+     "verificación de El clima y el medio"
+    ]
+   }
+  },
+  "eu-year-es-lower-eso4-l24": {
+   "es": {
+    "title": "La sostenibilidad",
+    "theory": "La disciplina de la Biología estudia la sostenibilidad con un enfoque riguroso y práctico. En esta lección se trata el concepto de la sostenibilidad, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la sostenibilidad en la Biología ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la sostenibilidad en la Biología. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La sostenibilidad y su papel en la disciplina. (La sostenibilidad)",
+     "Cuáles son las características principales de La sostenibilidad que se deben recordar? (La sostenibilidad)",
+     "Cita un ejemplo concreto de La sostenibilidad en el estudio de la disciplina. (La sostenibilidad)",
+     "Por qué La sostenibilidad es importante? Responde en una frase clara. (La sostenibilidad)",
+     "Indica con qué palabras clave se puede describir La sostenibilidad y su concepto. (La sostenibilidad)"
+    ],
+    "test": [
+     "Qué se entiende por La sostenibilidad en el lenguaje de la disciplina? (La sostenibilidad)",
+     "Qué frase define correctamente La sostenibilidad entre las siguientes? (La sostenibilidad)",
+     "Cómo se aplica La sostenibilidad en un ejemplo concreto de estudio? (La sostenibilidad)",
+     "Qué paso es esencial cuando se trabaja con La sostenibilidad? (La sostenibilidad)",
+     "Cuéntalo en dos frases el motivo por el que La sostenibilidad tiene un papel central. (La sostenibilidad)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La sostenibilidad e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La sostenibilidad al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La sostenibilidad.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La sostenibilidad y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La sostenibilidad",
+     "propiedad de La sostenibilidad",
+     "ejemplo de La sostenibilidad",
+     "importancia de La sostenibilidad",
+     "verificación de La sostenibilidad"
+    ]
+   }
+  }
+ }
+}

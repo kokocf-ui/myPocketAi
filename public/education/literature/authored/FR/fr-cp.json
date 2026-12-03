@@ -1,0 +1,895 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CP",
+ "version": "b5657a6a2b21c3e6c3a97edf95aa60e757a69c115b684483064af0d063641d1c",
+ "source": "https://www.education.gouv.fr/sites/default/files/document/Annexe%203%20%E2%80%93%20Programme%20de%20fran%C3%A7ais%20du%20cycle%202-403818.pdf",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français du cycle 2 (BO n° 41 du 31 octobre 2024, en vigueur depuis la rentrée 2025), attendus de fin de CP : code alphabétique, lecture, compréhension, écriture, oral, vocabulaire et grammaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Français · CP",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Les sons et les lettres",
+   "keys": [
+    "eu-year-fr-beginner-cp-l01",
+    "eu-year-fr-beginner-cp-l02",
+    "eu-year-fr-beginner-cp-l03",
+    "eu-year-fr-beginner-cp-l04",
+    "eu-year-fr-beginner-cp-l05",
+    "eu-year-fr-beginner-cp-l06"
+   ]
+  },
+  {
+   "title": "Lire et comprendre",
+   "keys": [
+    "eu-year-fr-beginner-cp-l07",
+    "eu-year-fr-beginner-cp-l08",
+    "eu-year-fr-beginner-cp-l09",
+    "eu-year-fr-beginner-cp-l10",
+    "eu-year-fr-beginner-cp-l11",
+    "eu-year-fr-beginner-cp-l12"
+   ]
+  },
+  {
+   "title": "Écrire",
+   "keys": [
+    "eu-year-fr-beginner-cp-l13",
+    "eu-year-fr-beginner-cp-l14",
+    "eu-year-fr-beginner-cp-l15",
+    "eu-year-fr-beginner-cp-l16",
+    "eu-year-fr-beginner-cp-l17",
+    "eu-year-fr-beginner-cp-l18"
+   ]
+  },
+  {
+   "title": "Parler, vocabulaire et grammaire",
+   "keys": [
+    "eu-year-fr-beginner-cp-l19",
+    "eu-year-fr-beginner-cp-l20",
+    "eu-year-fr-beginner-cp-l21",
+    "eu-year-fr-beginner-cp-l22",
+    "eu-year-fr-beginner-cp-l23",
+    "eu-year-fr-beginner-cp-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cp-l01": {
+   "fr": {
+    "title": "Les voyelles a, e, i, o, u, y",
+    "theory": "Les voyelles sont des lettres qui chantent toutes seules : a, e, i, o, u et y. On les entend clairement quand on dit un mot lentement. Chaque mot contient au moins une voyelle.",
+    "sample": "Dans « ami », on entend [a] puis [i].",
+    "worked": "On dit le mot très lentement : a – mi. On entend deux voyelles, a et i. On les montre avec le doigt sous le mot.",
+    "exercises": [
+     "Entoure les voyelles dans « moto ».",
+     "Dis un mot qui commence par [a].",
+     "Combien de voyelles dans « lune » ?",
+     "Écris la voyelle qui manque : v_lo.",
+     "Trouve un prénom qui commence par une voyelle."
+    ],
+    "test": [
+     "Cite les six voyelles.",
+     "Quelle voyelle entends-tu au début de « île » ?",
+     "Quelle voyelle entends-tu à la fin de « vélo » ?",
+     "« b » est-il une voyelle ?",
+     "Combien de voyelles dans « papa » ?"
+    ],
+    "steps": [
+     "Dis le mot lentement.",
+     "Écoute chaque morceau du mot.",
+     "Cherche la lettre qui chante seule."
+    ],
+    "answers": [
+     "a, e, i, o, u, y",
+     "i",
+     "o",
+     "non, c’est une consonne",
+     "deux (a et a)"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l02": {
+   "fr": {
+    "title": "Les consonnes qui glissent : l, m, r, s, f",
+    "theory": "Certaines consonnes peuvent durer longtemps quand on les prononce : lll, mmm, rrr, sss, fff. On les assemble avec une voyelle pour former une syllabe : l et a font « la ».",
+    "sample": "m + a donne « ma », comme dans « maman ».",
+    "worked": "On fait durer le son [m], puis on glisse vers [a] : mmmaaa. On entend la syllabe « ma ».",
+    "exercises": [
+     "Lis : la, li, lo, lu.",
+     "Lis : ma, mi, mo, mu.",
+     "Assemble r et i.",
+     "Assemble s et o.",
+     "Lis le mot « sofa »."
+    ],
+    "test": [
+     "Que donnent f et a ensemble ?",
+     "Que donnent l et u ensemble ?",
+     "Lis « rame ».",
+     "Quelle consonne entends-tu au début de « salade » ?",
+     "Lis « mur »."
+    ],
+    "steps": [
+     "Fais durer la consonne.",
+     "Glisse vers la voyelle.",
+     "Dis la syllabe en entier."
+    ],
+    "answers": [
+     "fa",
+     "lu",
+     "rame",
+     "s",
+     "mur"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l03": {
+   "fr": {
+    "title": "Les consonnes qui claquent : p, t, b, d",
+    "theory": "Les consonnes p, t, b, d sont courtes : elles claquent et on ne peut pas les faire durer. On les lit tout de suite avec la voyelle qui suit : p et a font « pa ». Attention à ne pas confondre b et d, qui se ressemblent.",
+    "sample": "Dans « tapis », on lit ta – pis.",
+    "worked": "On lit la première syllabe « ta », puis « pi » et le s final ne se prononce pas. On obtient « tapis ».",
+    "exercises": [
+     "Lis : pa, pi, po, pu.",
+     "Lis : ta, ti, to, tu.",
+     "Entoure les b dans « bébé ».",
+     "Lis « domino ».",
+     "Lis « bateau »."
+    ],
+    "test": [
+     "Que donnent p et o ?",
+     "Que donnent d et i ?",
+     "Quelle lettre commence « table » ?",
+     "Lis « pomme ».",
+     "Quelle lettre commence « dé » : b ou d ?"
+    ],
+    "steps": [
+     "Regarde bien la consonne.",
+     "Lis-la tout de suite avec la voyelle.",
+     "Lis la syllabe suivante.",
+     "Relis le mot entier."
+    ],
+    "answers": [
+     "po",
+     "di",
+     "t",
+     "pomme",
+     "d"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l04": {
+   "fr": {
+    "title": "Les sons ou, on, an",
+    "theory": "Deux lettres peuvent faire un seul son. « o » et « u » ensemble font [ou] comme dans « loup ». « o » et « n » font [on] comme dans « pont ». « a » et « n » font [an] comme dans « maman ».",
+    "sample": "Dans « mouton », on entend [ou] puis [on].",
+    "worked": "On découpe : mou – ton. Dans la première syllabe, ou fait un seul son ; dans la seconde, on fait un seul son.",
+    "exercises": [
+     "Lis : fou, mou, sou.",
+     "Lis : bon, ton, son.",
+     "Lis : ban, dan, man.",
+     "Entoure « ou » dans « poule ».",
+     "Lis « bonbon »."
+    ],
+    "test": [
+     "Combien de lettres pour écrire le son [ou] ?",
+     "Lis « roue ».",
+     "Quel son entends-tu dans « lion » ?",
+     "Lis « tante ».",
+     "Quel son entends-tu au début de « ours » ?"
+    ],
+    "steps": [
+     "Repère les deux lettres ensemble.",
+     "Dis le son qu’elles font.",
+     "Ensuite : Lis la syllabe.",
+     "Pour finir : Lis le mot."
+    ],
+    "answers": [
+     "deux lettres",
+     "roue",
+     "[on]",
+     "tante",
+     "[ou]"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l05": {
+   "fr": {
+    "title": "Les sons ch, oi, in",
+    "theory": "Le son [ch] s’écrit avec c et h, comme dans « chat ». Le son [oi] s’écrit o et i, comme dans « roi ». Le son [in] s’écrit souvent i et n, comme dans « lapin ».",
+    "sample": "« chemin » se lit che – min.",
+    "worked": "Les lettres c et h font [ch]. Les lettres i et n font [in]. On obtient « chemin ».",
+    "exercises": [
+     "Lis : cha, chi, cho.",
+     "Lis : moi, toi, loi.",
+     "Lis : vin, pin, fin.",
+     "Entoure « ch » dans « vache ».",
+     "Lis « voiture »."
+    ],
+    "test": [
+     "Quelles lettres font [ch] ?",
+     "Lis « poisson ».",
+     "Quel son entends-tu à la fin de « sapin » ?",
+     "Lis « chapeau ».",
+     "Quel son entends-tu dans « étoile » ?"
+    ],
+    "steps": [
+     "Cherche les lettres qui vont ensemble.",
+     "Ensuite : Dis le son.",
+     "Ensuite : Lis chaque syllabe.",
+     "Pour finir : Relis le mot."
+    ],
+    "answers": [
+     "c et h",
+     "poisson",
+     "[in]",
+     "chapeau",
+     "[oi]"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l06": {
+   "fr": {
+    "title": "Les lettres muettes",
+    "theory": "Certaines lettres s’écrivent mais ne se prononcent pas : ce sont des lettres muettes. Souvent, elles sont à la fin du mot, comme le t de « chat » ou le d de « bavard ». On peut parfois les trouver avec un mot de la même famille.",
+    "sample": "Le t de « chat » s’entend dans « chaton ».",
+    "worked": "On ne prononce pas le t dans « chat », mais dans « chaton » il s’entend. Le mot de la famille aide à écrire.",
+    "exercises": [
+     "Entoure la lettre muette dans « lit ».",
+     "Trouve la lettre muette de « grand » avec « grande ».",
+     "Lis « souris ».",
+     "Écris la fin de « petit » : peti_.",
+     "Trouve un mot avec un s muet à la fin."
+    ],
+    "test": [
+     "Qu’est-ce qu’une lettre muette ?",
+     "Quelle est la lettre muette de « loup » ?",
+     "Quel mot aide à écrire « lait » ?",
+     "Le s de « souris » s’entend-il ?",
+     "Quelle lettre est muette dans « dent » ?"
+    ],
+    "steps": [
+     "Lis le mot à voix haute.",
+     "Compare ce que tu entends et ce que tu vois.",
+     "Cherche un mot de la même famille."
+    ],
+    "answers": [
+     "une lettre qu’on écrit mais qu’on n’entend pas",
+     "le p",
+     "laitier",
+     "non",
+     "le t"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l07": {
+   "fr": {
+    "title": "Lire des mots outils",
+    "theory": "Les mots outils sont des petits mots très fréquents : le, la, les, un, une, et, est, il, elle, dans, sur. On apprend à les reconnaître tout de suite pour lire plus vite et mieux comprendre les phrases.",
+    "sample": "« Le chat est sur le lit. »",
+    "worked": "Les mots outils « le », « est » et « sur » se lisent d’un coup d’œil. On peut alors se concentrer sur les mots « chat » et « lit ».",
+    "exercises": [
+     "Entoure les mots outils dans « Il est dans la cour. »",
+     "Lis vite : un, une, le, la, les.",
+     "Complète : Le chien ___ noir.",
+     "Lis : « Elle a une robe. »",
+     "Écris trois mots outils."
+    ],
+    "test": [
+     "Pourquoi apprendre les mots outils par cœur ?",
+     "Lis « et ».",
+     "Quel mot outil manque : « Je vais ___ l’école. »",
+     "« chat » est-il un mot outil ?",
+     "Lis « Il a un vélo. »"
+    ],
+    "steps": [
+     "Regarde le mot en entier.",
+     "Dis-le sans le déchiffrer.",
+     "Pour finir : Relis la phrase."
+    ],
+    "answers": [
+     "pour lire plus vite et mieux comprendre",
+     "et",
+     "à",
+     "non",
+     "Il a un vélo."
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l08": {
+   "fr": {
+    "title": "Lire une phrase",
+    "theory": "Une phrase commence par une majuscule et finit par un point. Elle veut dire quelque chose. Pour bien lire une phrase, on lit les mots dans l’ordre puis on se demande : qui ? fait quoi ?",
+    "sample": "« Léo mange une pomme. »",
+    "worked": "Qui ? Léo. Fait quoi ? Il mange une pomme. La majuscule de « Léo » commence la phrase et le point la termine.",
+    "exercises": [
+     "Lis : « Lili joue au ballon. »",
+     "Qui joue au ballon ?",
+     "Remets dans l’ordre : chante / Tom / .",
+     "Montre la majuscule et le point.",
+     "Lis : « Le bébé dort. »"
+    ],
+    "test": [
+     "Par quoi commence une phrase ?",
+     "Par quoi finit une phrase ?",
+     "Dans « Le bébé dort. », qui dort ?",
+     "« chat le dort » est-elle une phrase ?",
+     "Que fait Léo dans l’exemple ?"
+    ],
+    "steps": [
+     "Lis chaque mot dans l’ordre.",
+     "Demande-toi qui fait l’action.",
+     "Demande-toi ce qu’il fait."
+    ],
+    "answers": [
+     "par une majuscule",
+     "par un point",
+     "le bébé",
+     "non, les mots sont en désordre",
+     "il mange une pomme"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l09": {
+   "fr": {
+    "title": "Comprendre une petite histoire",
+    "theory": "Pour comprendre une histoire, on cherche les personnages (qui ?), le lieu (où ?) et ce qui se passe (quoi ?). On peut raconter l’histoire avec ses propres mots et dessiner ce qu’on a compris.",
+    "sample": "Petit Ours cherche son ballon dans la forêt. Il le trouve sous un arbre.",
+    "worked": "Personnage : Petit Ours. Lieu : la forêt. Ce qui se passe : il cherche son ballon et le trouve sous un arbre.",
+    "exercises": [
+     "Qui est le personnage ?",
+     "Où se passe l’histoire ?",
+     "Que cherche Petit Ours ?",
+     "Où trouve-t-il le ballon ?",
+     "Dessine la fin de l’histoire."
+    ],
+    "test": [
+     "Que cherche-t-on avec la question « qui ? » ?",
+     "Que cherche-t-on avec « où ? » ?",
+     "L’ours trouve-t-il son ballon ?",
+     "Raconte l’histoire en une phrase.",
+     "Pourquoi dessiner l’histoire ?"
+    ],
+    "steps": [
+     "Lis l’histoire en entier.",
+     "Cherche qui, où, quoi.",
+     "Raconte avec tes mots."
+    ],
+    "answers": [
+     "le personnage",
+     "le lieu",
+     "oui, sous un arbre",
+     "Petit Ours retrouve son ballon dans la forêt.",
+     "pour montrer ce qu’on a compris"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l10": {
+   "fr": {
+    "title": "Les albums et les contes",
+    "theory": "Un album est un livre avec des images et un texte. Un conte commence souvent par « Il était une fois » et a des personnages comme un loup, une princesse ou un ogre. Il finit souvent bien.",
+    "sample": "« Il était une fois trois petits cochons… »",
+    "worked": "La formule « Il était une fois » montre qu’on entre dans un conte. Les trois cochons construisent des maisons et le loup veut les manger.",
+    "exercises": [
+     "Cite un conte que tu connais.",
+     "Quelle phrase commence souvent les contes ?",
+     "Nomme un personnage méchant de conte.",
+     "Raconte le début des « Trois petits cochons ».",
+     "Qu’est-ce qu’un album ?"
+    ],
+    "test": [
+     "Comment commence souvent un conte ?",
+     "Un conte finit-il souvent bien ou mal ?",
+     "Quel animal veut manger les trois cochons ?",
+     "Qu’y a-t-il dans un album ?",
+     "Cite un personnage de conte."
+    ],
+    "steps": [
+     "Regarde la couverture.",
+     "Ensuite : Lis le titre.",
+     "Cherche la formule du début.",
+     "Repère les personnages."
+    ],
+    "answers": [
+     "par exemple « Le Petit Chaperon rouge »",
+     "« Il était une fois »",
+     "bien",
+     "le loup",
+     "des images et un texte"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l11": {
+   "fr": {
+    "title": "Lire à voix haute",
+    "theory": "Lire à voix haute, c’est lire pour que les autres entendent et comprennent. On lit les mots sans se tromper, pas trop vite, on fait une petite pause au point et on met le ton quand il y a un point d’exclamation ou d’interrogation.",
+    "sample": "« Oh ! Le loup arrive ! »",
+    "worked": "Le point d’exclamation montre qu’on est surpris ou qu’on a peur. On lit avec une voix forte et inquiète.",
+    "exercises": [
+     "Lis : « Tu viens ? » avec le ton de la question.",
+     "Lis : « Bravo ! » avec joie.",
+     "Lis une phrase en faisant une pause au point.",
+     "Relis une phrase plus lentement.",
+     "Lis à un camarade deux phrases."
+    ],
+    "test": [
+     "Pourquoi fait-on une pause au point ?",
+     "Que montre le point d’interrogation ?",
+     "Comment lire « Bravo ! » ?",
+     "Faut-il lire très vite ?",
+     "À quoi sert la lecture à voix haute ?"
+    ],
+    "steps": [
+     "Lis d’abord le texte dans ta tête.",
+     "Ensuite : Repère les points.",
+     "Lis à voix haute avec le ton."
+    ],
+    "answers": [
+     "pour marquer la fin de la phrase",
+     "une question",
+     "avec joie",
+     "non, à bonne vitesse",
+     "à faire comprendre le texte aux autres"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l12": {
+   "fr": {
+    "title": "Ce que je ressens en lisant",
+    "theory": "Une histoire peut nous rendre joyeux, triste, nous faire rire ou avoir peur. Dire ce qu’on ressent et expliquer pourquoi aide à mieux comprendre le texte. On peut ne pas être d’accord avec un camarade.",
+    "sample": "J’ai eu peur quand le loup a soufflé sur la maison.",
+    "worked": "L’élève dit son émotion (la peur) et explique à quel moment de l’histoire elle est apparue.",
+    "exercises": [
+     "Dis ce que tu as ressenti à la fin d’une histoire.",
+     "Explique pourquoi un passage t’a fait rire.",
+     "Quel personnage préfères-tu ? Pourquoi ?",
+     "Trouve un mot pour dire la joie.",
+     "Dessine ton passage préféré."
+    ],
+    "test": [
+     "Cite deux émotions.",
+     "Faut-il expliquer pourquoi on ressent une émotion ?",
+     "Peut-on ne pas être d’accord avec un camarade ?",
+     "Quand l’élève a-t-il eu peur ?",
+     "Pourquoi parler de ses émotions ?"
+    ],
+    "steps": [
+     "D’abord : Pense au passage.",
+     "Choisis un mot pour l’émotion.",
+     "Explique avec « parce que »."
+    ],
+    "answers": [
+     "la joie et la peur",
+     "oui",
+     "oui",
+     "quand le loup a soufflé sur la maison",
+     "pour mieux comprendre le texte"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l13": {
+   "fr": {
+    "title": "Bien tenir son crayon et former les lettres",
+    "theory": "Pour bien écrire, on s’assoit droit, on tient le crayon entre le pouce et l’index, posé sur le majeur, et on forme les lettres en écriture cursive en respectant les lignes. Les lettres sont attachées.",
+    "sample": "Le mot « lune » s’écrit sans lever le crayon.",
+    "worked": "On commence le l en haut, on redescend, on enchaîne le u, le n et le e sans lever le crayon. Les lettres restent sur la ligne.",
+    "exercises": [
+     "Écris ton prénom en cursive.",
+     "Écris une ligne de « l ».",
+     "Écris le mot « ami ».",
+     "Copie « le chat » sans lever le crayon.",
+     "Vérifie que tes lettres touchent la ligne."
+    ],
+    "test": [
+     "Avec quels doigts tient-on le crayon ?",
+     "Les lettres cursives sont-elles attachées ?",
+     "Comment doit-on s’asseoir ?",
+     "Où se posent les lettres ?",
+     "Lève-t-on le crayon dans « lune » ?"
+    ],
+    "steps": [
+     "D’abord : Assieds-toi droit.",
+     "Tiens bien ton crayon.",
+     "Forme la lettre sur la ligne."
+    ],
+    "answers": [
+     "le pouce et l’index, posé sur le majeur",
+     "oui",
+     "droit",
+     "sur la ligne",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l14": {
+   "fr": {
+    "title": "Copier un mot et une phrase",
+    "theory": "Copier, c’est écrire exactement le même texte qu’un modèle. On regarde le mot, on le lit, on le cache dans sa tête par syllabes, on l’écrit, puis on vérifie lettre par lettre.",
+    "sample": "Copier « Le lapin saute. »",
+    "worked": "On lit la phrase, on retient « Le lapin », on l’écrit, puis « saute » et le point. On compare avec le modèle et on corrige.",
+    "exercises": [
+     "Copie « une moto ».",
+     "Copie « Papa lit. »",
+     "Copie ta date du jour.",
+     "Vérifie ta copie avec le modèle.",
+     "Copie « Le chat dort. » avec la majuscule."
+    ],
+    "test": [
+     "Que veut dire copier ?",
+     "Par quoi commence une phrase copiée ?",
+     "Que fait-on après avoir copié ?",
+     "Copie-t-on lettre par lettre ou par syllabes ?",
+     "Qu’oublie-t-on souvent à la fin ?"
+    ],
+    "steps": [
+     "D’abord : Lis le modèle.",
+     "Retiens une syllabe ou un mot.",
+     "Écris le mot retenu sur ta feuille.",
+     "Vérifie avec le modèle."
+    ],
+    "answers": [
+     "écrire exactement comme le modèle",
+     "par une majuscule",
+     "on vérifie",
+     "par syllabes ou par mots",
+     "le point"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l15": {
+   "fr": {
+    "title": "Écrire des mots en encodant",
+    "theory": "Pour écrire un mot nouveau, on dit le mot lentement, on écoute chaque son et on écrit la lettre ou les lettres qui font ce son. C’est l’encodage. Ensuite on relit pour vérifier.",
+    "sample": "Écrire « moto » : m – o – t – o.",
+    "worked": "On entend [m], [o], [t], [o]. On écrit m, o, t, o. On relit : « moto ».",
+    "exercises": [
+     "Écris « lapin ».",
+     "Écris « mardi ».",
+     "Écris « salade ».",
+     "Écris « bonbon ».",
+     "Écris « chapeau » avec l’aide des sons."
+    ],
+    "test": [
+     "Qu’est-ce qu’encoder ?",
+     "Quelles lettres pour le son [on] ?",
+     "Écris le son [ou].",
+     "Que fait-on après avoir écrit ?",
+     "Écris « rame »."
+    ],
+    "steps": [
+     "Dis le mot lentement.",
+     "Ensuite : Écoute chaque son.",
+     "Écris la lettre du son.",
+     "Pour finir : Relis le mot."
+    ],
+    "answers": [
+     "écrire les sons qu’on entend",
+     "o et n",
+     "ou",
+     "on relit",
+     "rame"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l16": {
+   "fr": {
+    "title": "Écrire une phrase",
+    "theory": "Pour écrire une phrase, on pense d’abord à ce qu’on veut dire. On commence par une majuscule, on laisse un espace entre les mots et on termine par un point.",
+    "sample": "« Mon chien court vite. »",
+    "worked": "Majuscule à « Mon », un espace entre chaque mot, un point à la fin. La phrase dit qui (mon chien) et fait quoi (court vite).",
+    "exercises": [
+     "Écris une phrase sur ton animal préféré.",
+     "Ajoute la majuscule : « le soleil brille. »",
+     "Ajoute le point : « Mila danse »",
+     "Sépare les mots : « Lechatdort ».",
+     "Écris une phrase avec « école »."
+    ],
+    "test": [
+     "Que met-on au début d’une phrase ?",
+     "Que met-on entre les mots ?",
+     "Que met-on à la fin ?",
+     "Corrige : « tom joue ».",
+     "Qui court vite dans l’exemple ?"
+    ],
+    "steps": [
+     "D’abord : Pense à ta phrase.",
+     "Commence par une majuscule.",
+     "Ensuite : Laisse des espaces.",
+     "Termine par un point."
+    ],
+    "answers": [
+     "une majuscule",
+     "un espace",
+     "un point",
+     "Tom joue.",
+     "mon chien"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l17": {
+   "fr": {
+    "title": "Raconter en dessin et en phrases",
+    "theory": "On peut raconter un moment vécu en faisant un dessin puis en écrivant une ou deux phrases. On dit qui, où et ce qui s’est passé. Un adulte peut aider pour les mots difficiles.",
+    "sample": "Dessin d’une plage + « Je suis allé à la mer. J’ai fait un château. »",
+    "worked": "Le dessin montre le lieu. Les phrases disent qui (je), où (la mer) et quoi (un château).",
+    "exercises": [
+     "Dessine ton week-end.",
+     "Écris une phrase pour ton dessin.",
+     "Dis où tu étais.",
+     "Écris ce que tu as fait.",
+     "Relis tes phrases à un camarade."
+    ],
+    "test": [
+     "Que montre le dessin ?",
+     "Que doivent dire les phrases ?",
+     "Où était l’enfant de l’exemple ?",
+     "Qu’a-t-il construit ?",
+     "Peut-on demander de l’aide ?"
+    ],
+    "steps": [
+     "D’abord : Dessine le moment.",
+     "Dis-le à voix haute.",
+     "Ensuite : Écris une phrase.",
+     "Relis tes phrases à voix basse."
+    ],
+    "answers": [
+     "le lieu et le moment",
+     "qui, où et ce qui s’est passé",
+     "à la mer",
+     "un château",
+     "oui, pour les mots difficiles"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l18": {
+   "fr": {
+    "title": "Relire et corriger",
+    "theory": "Quand on a écrit, on relit son texte pour vérifier. On regarde la majuscule, le point, les espaces et si chaque son est bien écrit. On corrige avec soin.",
+    "sample": "« le chat mange » devient « Le chat mange. »",
+    "worked": "On a ajouté la majuscule à « Le » et le point à la fin. La phrase est maintenant correcte.",
+    "exercises": [
+     "Corrige : « papa lit »",
+     "Corrige : « Le lapinsaute. »",
+     "Relis ta dernière phrase.",
+     "Corrige : « Le bato flotte. »",
+     "Échange ta phrase avec un camarade et vérifie."
+    ],
+    "test": [
+     "Pourquoi relire ?",
+     "Que vérifie-t-on d’abord ?",
+     "Corrige « mamie chante ».",
+     "Que manque-t-il dans « Le lapinsaute. » ?",
+     "Comment s’écrit « bateau » ?"
+    ],
+    "steps": [
+     "D’abord : Relis lentement.",
+     "Vérifie la majuscule et le point.",
+     "Vérifie les espaces.",
+     "Pour finir : Vérifie les sons."
+    ],
+    "answers": [
+     "pour trouver et corriger les erreurs",
+     "la majuscule et le point",
+     "Mamie chante.",
+     "un espace",
+     "bateau"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l19": {
+   "fr": {
+    "title": "Écouter et parler en classe",
+    "theory": "Pour bien parler en classe, on lève la main, on attend son tour, on parle assez fort et on fait des phrases. Pour bien écouter, on regarde celui qui parle et on ne coupe pas la parole.",
+    "sample": "Pendant le « Quoi de neuf ? », Lina raconte sa sortie au zoo.",
+    "worked": "Lina parle fort et fait des phrases. Les autres l’écoutent et posent ensuite une question.",
+    "exercises": [
+     "Raconte en trois phrases ce que tu as fait hier.",
+     "Pose une question à un camarade.",
+     "Écoute une consigne et répète-la.",
+     "Récite une comptine.",
+     "Explique un jeu à un camarade."
+    ],
+    "test": [
+     "Que fait-on avant de parler ?",
+     "Doit-on couper la parole ?",
+     "Qui regarde-t-on quand quelqu’un parle ?",
+     "Que raconte Lina ?",
+     "Comment parler en classe ?"
+    ],
+    "steps": [
+     "D’abord : Lève la main.",
+     "Ensuite : Attends ton tour.",
+     "Parle fort avec des phrases."
+    ],
+    "answers": [
+     "on lève la main",
+     "non",
+     "celui qui parle",
+     "sa sortie au zoo",
+     "assez fort et avec des phrases"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l20": {
+   "fr": {
+    "title": "Les mots de la même famille",
+    "theory": "Des mots de la même famille se ressemblent et ont un sens proche : « dent », « dentiste », « dentifrice ». Connaître la famille d’un mot aide à le comprendre et à l’écrire.",
+    "sample": "« jardin », « jardinier », « jardiner ».",
+    "worked": "Ces trois mots contiennent « jardin ». Le jardinier est la personne qui jardine dans le jardin.",
+    "exercises": [
+     "Trouve un mot de la famille de « lait ».",
+     "Trouve un mot de la famille de « fleur ».",
+     "Entoure l’intrus : chat, chaton, chapeau.",
+     "Que fait un boulanger ?",
+     "Trouve deux mots de la famille de « dent »."
+    ],
+    "test": [
+     "Que veut dire « même famille » ?",
+     "Quel mot de la famille de « jardin » désigne une personne ?",
+     "« chapeau » est-il de la famille de « chat » ?",
+     "Trouve un mot de la famille de « mer ».",
+     "Pourquoi connaître les familles de mots ?"
+    ],
+    "steps": [
+     "Cherche le mot de base.",
+     "Trouve des mots qui le contiennent.",
+     "Vérifie que le sens est proche."
+    ],
+    "answers": [
+     "des mots qui se ressemblent et ont un sens proche",
+     "jardinier",
+     "non",
+     "marin ou marée",
+     "pour comprendre et écrire les mots"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l21": {
+   "fr": {
+    "title": "Ranger des mots par catégories",
+    "theory": "On peut ranger des mots dans des catégories : les fruits, les animaux, les vêtements, les couleurs. Le mot « fruit » est plus général que « pomme ». Ranger les mots aide à les retenir.",
+    "sample": "pomme, banane, poire → des fruits.",
+    "worked": "Ces trois mots désignent des fruits. « fruit » est le mot général qui les regroupe tous.",
+    "exercises": [
+     "Range : chat, robe, chien, pull.",
+     "Trouve trois animaux de la ferme.",
+     "Trouve le mot général : rouge, bleu, vert.",
+     "Trouve l’intrus : lion, tigre, table.",
+     "Cite trois vêtements."
+    ],
+    "test": [
+     "Quel est le mot général pour pomme et banane ?",
+     "Dans quelle catégorie va « pull » ?",
+     "Quel est l’intrus dans : lion, tigre, table ?",
+     "Cite deux couleurs.",
+     "Pourquoi ranger les mots ?"
+    ],
+    "steps": [
+     "D’abord : Lis les mots.",
+     "Cherche ce qu’ils ont en commun.",
+     "Trouve le mot général."
+    ],
+    "answers": [
+     "fruits",
+     "les vêtements",
+     "table",
+     "rouge et bleu",
+     "pour mieux les retenir"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l22": {
+   "fr": {
+    "title": "Les mots contraires",
+    "theory": "Deux mots contraires ont des sens opposés : grand / petit, chaud / froid, ouvrir / fermer. Les contraires aident à décrire et à comparer.",
+    "sample": "L’éléphant est grand, la souris est petite.",
+    "worked": "« grand » et « petit » sont contraires. On les utilise pour comparer la taille des deux animaux.",
+    "exercises": [
+     "Trouve le contraire de « jour ».",
+     "Trouve le contraire de « rapide ».",
+     "Trouve le contraire de « monter ».",
+     "Complète : L’eau est chaude, la glace est ___.",
+     "Fais une phrase avec deux contraires."
+    ],
+    "test": [
+     "Que sont des mots contraires ?",
+     "Contraire de « ouvrir » ?",
+     "Contraire de « plein » ?",
+     "Contraire de « content » ?",
+     "À quoi servent les contraires ?"
+    ],
+    "steps": [
+     "D’abord : Lis le mot.",
+     "Ensuite : Pense à son sens.",
+     "Cherche le mot qui dit l’opposé."
+    ],
+    "answers": [
+     "des mots de sens opposés",
+     "fermer",
+     "vide",
+     "triste",
+     "à décrire et comparer"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l23": {
+   "fr": {
+    "title": "Le nom et le déterminant",
+    "theory": "Le nom désigne une personne, un animal ou une chose : « fille », « chat », « table ». Devant le nom, on trouve souvent un petit mot appelé déterminant : le, la, les, un, une, des.",
+    "sample": "« un vélo », « la maison », « les chats ».",
+    "worked": "« vélo », « maison » et « chats » sont des noms. « un », « la » et « les » sont des déterminants placés devant.",
+    "exercises": [
+     "Entoure les noms : le lapin mange une carotte.",
+     "Ajoute un déterminant : ___ école.",
+     "Trouve trois noms d’animaux.",
+     "Souligne les déterminants : des fleurs, un arbre.",
+     "Écris un nom de chose avec « une »."
+    ],
+    "test": [
+     "Que désigne un nom ?",
+     "Quel petit mot se trouve devant le nom ?",
+     "Dans « la maison », quel est le nom ?",
+     "« mange » est-il un nom ?",
+     "Cite trois déterminants."
+    ],
+    "steps": [
+     "Cherche ce qui désigne une personne, un animal ou une chose.",
+     "Regarde le petit mot devant.",
+     "Vérifie avec « un » ou « une »."
+    ],
+    "answers": [
+     "une personne, un animal ou une chose",
+     "un déterminant",
+     "maison",
+     "non, c’est un verbe",
+     "le, une, des"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cp-l24": {
+   "fr": {
+    "title": "Le verbe : le mot de l’action",
+    "theory": "Dans une phrase, le verbe dit ce que l’on fait : courir, manger, chanter. Il change quand on change le moment : aujourd’hui je chante, hier j’ai chanté, demain je chanterai.",
+    "sample": "« Le chien aboie dans le jardin. »",
+    "worked": "« aboie » dit ce que fait le chien : c’est le verbe. Si on dit « hier », il devient « a aboyé ».",
+    "exercises": [
+     "Souligne le verbe : Lou saute.",
+     "Souligne le verbe : Le bébé pleure.",
+     "Trouve trois verbes d’action.",
+     "Complète avec un verbe : Le poisson ___.",
+     "Change le moment : Je mange → Hier, j’ai…"
+    ],
+    "test": [
+     "Que dit le verbe ?",
+     "Quel est le verbe dans « Le chien aboie » ?",
+     "« table » est-il un verbe ?",
+     "Cite deux verbes.",
+     "Le verbe change-t-il avec le moment ?"
+    ],
+    "steps": [
+     "Demande-toi ce que l’on fait.",
+     "Trouve le mot de l’action.",
+     "Change le moment pour vérifier."
+    ],
+    "answers": [
+     "ce que l’on fait",
+     "aboie",
+     "non",
+     "courir et manger",
+     "oui"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "lower",
+ "grade": "9",
+ "version": "e03b70feee631811b5b0a731a6ef8872c165a246b9774dafdc5371af5bcb1957",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-02/kc_physik_uesekii_201102-uea.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum Physik Gymnasium Sekundarstufe I, Jahrgangsstufe 9: Elektrizitätslehre – Ladung, Stromstärke, Spannung, Widerstand, Ohmsches Gesetz, Schaltungen, elektrische Energie und Leistung, Elektromagnetismus; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Physik · Klasse 9",
+  "Wir lernen",
+  "Beispiel",
+  "Was das Beispiel zeigt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch, den Unterricht oder die Experimente unter Aufsicht.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Elektrische Ladung",
+   "keys": [
+    "eu-year-de-lower-9-l01",
+    "eu-year-de-lower-9-l02",
+    "eu-year-de-lower-9-l03"
+   ]
+  },
+  {
+   "title": "Stromstärke, Spannung und Widerstand",
+   "keys": [
+    "eu-year-de-lower-9-l04",
+    "eu-year-de-lower-9-l05",
+    "eu-year-de-lower-9-l06",
+    "eu-year-de-lower-9-l07",
+    "eu-year-de-lower-9-l08",
+    "eu-year-de-lower-9-l09"
+   ]
+  },
+  {
+   "title": "Schaltungen berechnen",
+   "keys": [
+    "eu-year-de-lower-9-l10",
+    "eu-year-de-lower-9-l11",
+    "eu-year-de-lower-9-l12",
+    "eu-year-de-lower-9-l13"
+   ]
+  },
+  {
+   "title": "Elektrische Energie und Leistung",
+   "keys": [
+    "eu-year-de-lower-9-l14",
+    "eu-year-de-lower-9-l15",
+    "eu-year-de-lower-9-l16",
+    "eu-year-de-lower-9-l17"
+   ]
+  },
+  {
+   "title": "Elektromagnetismus",
+   "keys": [
+    "eu-year-de-lower-9-l18",
+    "eu-year-de-lower-9-l19",
+    "eu-year-de-lower-9-l20",
+    "eu-year-de-lower-9-l21",
+    "eu-year-de-lower-9-l22"
+   ]
+  },
+  {
+   "title": "Elektrizität in Natur und Technik",
+   "keys": [
+    "eu-year-de-lower-9-l23",
+    "eu-year-de-lower-9-l24",
+    "eu-year-de-lower-9-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-lower-9-l01": {
+   "de": {
+    "title": "Positive und negative Ladung",
+    "theory": "Es gibt zwei Arten elektrischer Ladung: positive und negative. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Atome bestehen aus einem positiv geladenen Kern und negativ geladenen Elektronen. Reibt man zwei Stoffe aneinander, können Elektronen übergehen; ein Körper wird negativ, der andere positiv.",
+    "sample": "Ein an einem Pullover geriebener Luftballon bleibt an der Wand haften.",
+    "worked": "Elektronen sind vom Pullover auf den Ballon übergegangen. Der negativ geladene Ballon zieht Ladungen in der Wand an.",
+    "exercises": [
+     "Reibe einen Kunststoffstab und nähere ihn kleinen Papierschnipseln.",
+     "Erkläre, warum sich zwei geriebene Ballons abstoßen.",
+     "Warum bekommt man manchmal an einer Türklinke einen Schlag?",
+     "Zeichne ein Atom mit Kern und Elektronen.",
+     "Was passiert beim Reiben mit den Elektronen?"
+    ],
+    "test": [
+     "Welche zwei Ladungsarten gibt es?",
+     "Was machen ungleichnamige Ladungen?",
+     "Woraus besteht ein Atom?",
+     "Welche Ladung haben Elektronen?",
+     "Warum haftet der Ballon an der Wand?"
+    ],
+    "steps": [
+     "Reibe die beiden Stoffe aneinander.",
+     "Bestimme, wohin die Elektronen wandern.",
+     "Gib die Ladung beider Körper an.",
+     "Erkläre Anziehung oder Abstoßung."
+    ],
+    "answers": [
+     "positive und negative",
+     "sie ziehen sich an",
+     "aus Kern und Elektronen",
+     "negativ",
+     "er ist geladen und zieht Ladungen an"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l02": {
+   "de": {
+    "title": "Das Elektroskop und Influenz",
+    "theory": "Mit einem Elektroskop weist man Ladungen nach: Zwei leichte Metallteile spreizen sich, wenn sie gleich geladen sind. Nähert man einem Leiter einen geladenen Körper, verschieben sich darin die Elektronen; dieses Trennen von Ladungen heißt Influenz. Blitze entstehen durch große Ladungstrennung in Gewitterwolken.",
+    "sample": "Ein geladener Stab wird dem Teller eines Elektroskops genähert, ohne ihn zu berühren.",
+    "worked": "Der Zeiger schlägt aus. Durch Influenz wandern Elektronen im Elektroskop, sodass Zeiger und Stange gleich geladen sind.",
+    "exercises": [
+     "Lade ein Elektroskop durch Berühren.",
+     "Erkläre den Ausschlag ohne Berührung.",
+     "Wie entlädt man ein Elektroskop?",
+     "Wie entsteht ein Blitz?",
+     "Warum ist man im Auto vor Blitzen geschützt?"
+    ],
+    "test": [
+     "Wozu dient ein Elektroskop?",
+     "Was ist Influenz?",
+     "Warum schlägt der Zeiger ohne Berührung aus?",
+     "Wodurch entstehen Blitze?",
+     "Was passiert beim Erden eines geladenen Elektroskops?"
+    ],
+    "steps": [
+     "Nähere den geladenen Körper.",
+     "Beobachte den Ausschlag.",
+     "Erkläre die Elektronenverschiebung.",
+     "Zum Schluss: Prüfe durch Erden."
+    ],
+    "answers": [
+     "zum Nachweis von Ladungen",
+     "Ladungstrennung in einem Leiter durch einen geladenen Körper",
+     "wegen der Influenz",
+     "durch Ladungstrennung in Gewitterwolken",
+     "die Ladung fließt ab"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l03": {
+   "de": {
+    "title": "Strom als fließende Ladung",
+    "theory": "Elektrischer Strom ist die gerichtete Bewegung von Ladungsträgern. In Metallen bewegen sich freie Elektronen vom Minuspol zum Pluspol der Quelle. Die technische Stromrichtung wurde früher festgelegt und verläuft von Plus nach Minus. Eine Spannungsquelle hält die Ladungstrennung aufrecht und treibt den Strom an.",
+    "sample": "In einem Draht stoßen Elektronen ständig an Atomrümpfe, wandern aber insgesamt langsam vorwärts.",
+    "worked": "Trotzdem leuchtet die Lampe sofort, weil sich alle Elektronen im Draht gleichzeitig in Bewegung setzen.",
+    "exercises": [
+     "Erkläre den Strom mit dem Wassermodell.",
+     "Unterscheide Elektronenrichtung und technische Stromrichtung.",
+     "Warum leuchtet die Lampe sofort?",
+     "Welche Aufgabe hat die Batterie?",
+     "Zeichne die Elektronenbewegung in einem Stromkreis."
+    ],
+    "test": [
+     "Was ist elektrischer Strom?",
+     "Welche Ladungsträger bewegen sich in Metallen?",
+     "Wie verläuft die technische Stromrichtung?",
+     "Was macht eine Spannungsquelle?",
+     "Warum geht das Licht beim Einschalten ohne Verzögerung an?"
+    ],
+    "steps": [
+     "Zeichne Quelle mit Plus- und Minuspol.",
+     "Zeichne den geschlossenen Kreis.",
+     "Markiere die Elektronenrichtung.",
+     "Markiere die technische Stromrichtung."
+    ],
+    "answers": [
+     "gerichtete Bewegung von Ladungsträgern",
+     "freie Elektronen",
+     "von Plus nach Minus",
+     "sie treibt den Strom an",
+     "alle Elektronen bewegen sich gleichzeitig"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l04": {
+   "de": {
+    "title": "Die elektrische Stromstärke",
+    "theory": "Die Stromstärke I gibt an, wie viel Ladung pro Sekunde durch einen Leiterquerschnitt fließt. Ihre Einheit ist das Ampere (A). Man misst sie mit einem Amperemeter, das in Reihe in den Stromkreis geschaltet wird. In einem unverzweigten Stromkreis ist die Stromstärke überall gleich.",
+    "sample": "Vor und hinter einer Lampe wird jeweils 0,3 A gemessen.",
+    "worked": "Die Stromstärke ist überall gleich; in der Lampe wird kein Strom verbraucht, sondern Energie umgewandelt.",
+    "exercises": [
+     "Miss die Stromstärke an verschiedenen Stellen eines Stromkreises.",
+     "Wie schaltet man ein Amperemeter?",
+     "Rechne 250 mA in A um.",
+     "Warum wird Strom in der Lampe nicht verbraucht?",
+     "Wie groß ist die Stromstärke in einer Parallelschaltung im Hauptzweig?"
+    ],
+    "test": [
+     "Was gibt die Stromstärke an?",
+     "Welche Einheit hat die Stromstärke?",
+     "Wie wird ein Amperemeter geschaltet?",
+     "Wie groß ist die Stromstärke hinter der Lampe im Beispiel?",
+     "Wird Strom in einer Lampe verbraucht?"
+    ],
+    "steps": [
+     "Öffne den Stromkreis an der Messstelle.",
+     "Schalte das Amperemeter in Reihe.",
+     "Wähle den größten Messbereich zuerst.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "die Ladung pro Sekunde",
+     "Ampere",
+     "in Reihe",
+     "0,3 A",
+     "nein, Energie wird umgewandelt"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l05": {
+   "de": {
+    "title": "Die elektrische Spannung",
+    "theory": "Die Spannung U ist der Antrieb des Stroms; sie gibt an, wie viel Energie die Ladung von der Quelle erhält. Ihre Einheit ist das Volt (V). Man misst sie mit einem Voltmeter, das parallel zum Bauteil geschaltet wird. Batterien haben 1,5 V oder 9 V, die Steckdose 230 V.",
+    "sample": "An einer Batterie misst man 1,5 V, an zwei hintereinander geschalteten 3 V.",
+    "worked": "In Reihe geschaltete Quellen addieren ihre Spannungen. So erreichen Geräte die nötige Spannung.",
+    "exercises": [
+     "Miss die Spannung verschiedener Batterien.",
+     "Wie schaltet man ein Voltmeter?",
+     "Welche Spannung haben drei in Reihe geschaltete 1,5-V-Batterien?",
+     "Warum ist die Steckdose gefährlich?",
+     "Vergleiche Spannung und Stromstärke mit dem Wassermodell."
+    ],
+    "test": [
+     "Was gibt die Spannung an?",
+     "Welche Einheit hat die Spannung?",
+     "Wie wird ein Voltmeter geschaltet?",
+     "Welche Spannung haben zwei Batterien in Reihe im Beispiel?",
+     "Welche Spannung hat die Steckdose?"
+    ],
+    "steps": [
+     "Lasse den Stromkreis geschlossen.",
+     "Schalte das Voltmeter parallel zum Bauteil.",
+     "Danach: Beachte die Polung.",
+     "Zum Schluss: Lies den Wert ab."
+    ],
+    "answers": [
+     "den Antrieb des Stroms",
+     "Volt",
+     "parallel",
+     "3 V",
+     "230 V"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l06": {
+   "de": {
+    "title": "Der elektrische Widerstand",
+    "theory": "Der elektrische Widerstand R gibt an, wie stark ein Bauteil den Strom hemmt: R = U : I. Die Einheit ist das Ohm (Ω). Der Widerstand eines Drahtes ist größer, je länger und dünner er ist, und hängt vom Material ab. Kupfer hat einen kleinen, Konstantan einen großen spezifischen Widerstand.",
+    "sample": "An einem Bauteil liegen 12 V, es fließen 0,5 A.",
+    "worked": "Sein Widerstand ist R = 12 V : 0,5 A = 24 Ω. Bei 6 V würden dann nur noch 0,25 A fließen.",
+    "exercises": [
+     "Berechne den Widerstand bei 6 V und 0,2 A.",
+     "Wie hängt der Widerstand von Länge und Querschnitt ab?",
+     "Warum bestehen Kabel aus Kupfer?",
+     "Wofür braucht man große Widerstände?",
+     "Untersuche den Widerstand verschieden langer Drähte."
+    ],
+    "test": [
+     "Wie berechnet man den Widerstand?",
+     "Welche Einheit hat der Widerstand?",
+     "Wie groß ist der Widerstand im Beispiel?",
+     "Wie verändert ein längerer Draht den Widerstand?",
+     "Warum nutzt man Kupfer für Kabel?"
+    ],
+    "steps": [
+     "Miss die Spannung am Bauteil.",
+     "Miss die Stromstärke.",
+     "Danach: Teile U durch I.",
+     "Zum Schluss: Gib R in Ohm an."
+    ],
+    "answers": [
+     "R = U : I",
+     "Ohm",
+     "24 Ω",
+     "er wird größer",
+     "weil es einen kleinen Widerstand hat"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l07": {
+   "de": {
+    "title": "Das Ohmsche Gesetz",
+    "theory": "Bei vielen metallischen Leitern ist die Stromstärke proportional zur Spannung, wenn die Temperatur konstant bleibt. Das ist das Ohmsche Gesetz: U = R · I mit konstantem R. Im I-U-Diagramm ergibt sich eine Ursprungsgerade. Eine Glühlampe gehorcht dem Gesetz nicht, weil ihr Draht heiß wird.",
+    "sample": "Messwerte: 2 V – 0,1 A, 4 V – 0,2 A, 6 V – 0,3 A.",
+    "worked": "Der Quotient U : I ist immer 20 Ω. Es gilt das Ohmsche Gesetz.",
+    "exercises": [
+     "Prüfe Messwerte auf Proportionalität.",
+     "Zeichne die I-U-Kennlinie eines Widerstands.",
+     "Warum gilt das Ohmsche Gesetz bei einer Glühlampe nicht?",
+     "Berechne die Stromstärke bei 9 V und 45 Ω.",
+     "Berechne die Spannung bei 2 A und 110 Ω."
+    ],
+    "test": [
+     "Was besagt das Ohmsche Gesetz?",
+     "Welche Form hat die Kennlinie?",
+     "Welcher Widerstand ergibt sich aus den Beispielwerten?",
+     "Unter welcher Bedingung gilt das Gesetz?",
+     "Warum gilt es bei der Glühlampe nicht?"
+    ],
+    "steps": [
+     "Nimm eine Messreihe auf.",
+     "Berechne jeweils U : I.",
+     "Zeichne das I-U-Diagramm.",
+     "Prüfe auf eine Ursprungsgerade."
+    ],
+    "answers": [
+     "I ist proportional zu U",
+     "eine Ursprungsgerade",
+     "20 Ω",
+     "bei konstanter Temperatur",
+     "ihr Draht wird heiß"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l08": {
+   "de": {
+    "title": "Kennlinien von Bauteilen",
+    "theory": "Die Kennlinie zeigt, wie die Stromstärke von der Spannung abhängt. Ein ohmscher Widerstand hat eine Gerade, eine Glühlampe eine nach rechts abflachende Kurve. Eine Diode lässt Strom nur in eine Richtung durch; ein Heißleiter leitet bei Wärme besser, ein Fotowiderstand bei Licht.",
+    "sample": "Eine LED leuchtet nur, wenn sie richtig herum eingebaut ist.",
+    "worked": "Die LED ist eine Diode. In Sperrrichtung fließt praktisch kein Strom.",
+    "exercises": [
+     "Nimm die Kennlinie einer Glühlampe auf.",
+     "Untersuche eine LED in Durchlass- und Sperrrichtung.",
+     "Wofür nutzt man einen Heißleiter?",
+     "Wie funktioniert ein Dämmerungsschalter?",
+     "Vergleiche die Kennlinien verschiedener Bauteile."
+    ],
+    "test": [
+     "Was zeigt eine Kennlinie?",
+     "Wie sieht die Kennlinie einer Glühlampe aus?",
+     "Was macht eine Diode?",
+     "Warum leuchtet die LED nur richtig herum?",
+     "Wann leitet ein Fotowiderstand besser?"
+    ],
+    "steps": [
+     "Baue die Messschaltung auf.",
+     "Erhöhe die Spannung schrittweise.",
+     "Miss jeweils die Stromstärke.",
+     "Zeichne und deute die Kennlinie."
+    ],
+    "answers": [
+     "den Zusammenhang von I und U",
+     "eine abflachende Kurve",
+     "sie lässt Strom nur in eine Richtung durch",
+     "sie ist eine Diode",
+     "bei Licht"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l09": {
+   "de": {
+    "title": "Spannung und Stromstärke messen in der Praxis",
+    "theory": "Mit einem Vielfachmessgerät (Multimeter) misst man Spannung, Stromstärke und Widerstand. Man wählt Messgröße und Messbereich, beginnt beim größten Bereich und schaltet dann herunter. Für Strommessung wird das Gerät in Reihe, für Spannungsmessung parallel angeschlossen; falsches Anschließen kann die Sicherung des Geräts zerstören.",
+    "sample": "Beim Messen der Spannung einer Batterie zeigt das Multimeter -1,52 V.",
+    "worked": "Die Messleitungen sind vertauscht. Der Betrag stimmt; vertauscht man die Leitungen, erscheint +1,52 V.",
+    "exercises": [
+     "Miss mit einem Multimeter die Spannung einer Flachbatterie.",
+     "Warum beginnt man mit dem größten Messbereich?",
+     "Was bedeutet ein Minuszeichen in der Anzeige?",
+     "Was passiert, wenn man im Strommessbereich parallel misst?",
+     "Erstelle eine Anleitung zum sicheren Messen."
+    ],
+    "test": [
+     "Was misst ein Multimeter?",
+     "Mit welchem Messbereich beginnt man?",
+     "Was zeigt das Minuszeichen im Beispiel?",
+     "Wie misst man mit dem Multimeter die Stromstärke?",
+     "Was kann bei falschem Anschließen passieren?"
+    ],
+    "steps": [
+     "Wähle die Messgröße.",
+     "Stelle den größten Messbereich ein.",
+     "Schließe das Gerät richtig an.",
+     "Schalte den Bereich herunter und lies ab."
+    ],
+    "answers": [
+     "Spannung, Stromstärke und Widerstand",
+     "mit dem größten",
+     "die Leitungen sind vertauscht",
+     "in Reihe",
+     "die Gerätesicherung wird zerstört"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l10": {
+   "de": {
+    "title": "Reihenschaltung von Widerständen",
+    "theory": "In der Reihenschaltung fließt durch alle Widerstände derselbe Strom. Die Teilspannungen addieren sich zur Gesamtspannung: U = U₁ + U₂. Der Gesamtwiderstand ist die Summe der Einzelwiderstände: R = R₁ + R₂. Am größeren Widerstand liegt die größere Teilspannung.",
+    "sample": "Zwei Widerstände mit 10 Ω und 20 Ω liegen in Reihe an 6 V.",
+    "worked": "Der Gesamtwiderstand ist 30 Ω, die Stromstärke 0,2 A. An R₁ liegen 2 V, an R₂ 4 V.",
+    "exercises": [
+     "Berechne Gesamtwiderstand und Stromstärke für 15 Ω und 45 Ω an 12 V.",
+     "Bestimme die Teilspannungen in einer Reihenschaltung.",
+     "Warum liegt am größeren Widerstand mehr Spannung?",
+     "Baue einen Spannungsteiler.",
+     "Was passiert, wenn ein Widerstand ausfällt?"
+    ],
+    "test": [
+     "Wie groß ist der Strom in einer Reihenschaltung?",
+     "Wie addieren sich die Spannungen?",
+     "Wie berechnet man den Gesamtwiderstand?",
+     "Welche Teilspannung liegt an R₂ im Beispiel?",
+     "Wie groß ist die Stromstärke im Beispiel?"
+    ],
+    "steps": [
+     "Addiere die Widerstände.",
+     "Danach: Berechne I = U : R.",
+     "Berechne jede Teilspannung U = R · I.",
+     "Prüfe, ob die Summe stimmt."
+    ],
+    "answers": [
+     "überall gleich",
+     "sie addieren sich zur Gesamtspannung",
+     "R = R₁ + R₂",
+     "4 V",
+     "0,2 A"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l11": {
+   "de": {
+    "title": "Parallelschaltung von Widerständen",
+    "theory": "In der Parallelschaltung liegt an allen Zweigen dieselbe Spannung. Die Teilströme addieren sich zum Gesamtstrom: I = I₁ + I₂. Der Gesamtwiderstand ist kleiner als jeder Einzelwiderstand: 1/R = 1/R₁ + 1/R₂. Je mehr Geräte parallel laufen, desto größer wird der Gesamtstrom.",
+    "sample": "Zwei Widerstände mit je 20 Ω liegen parallel an 10 V.",
+    "worked": "Durch jeden fließen 0,5 A, insgesamt 1 A. Der Gesamtwiderstand ist 10 Ω.",
+    "exercises": [
+     "Berechne den Gesamtwiderstand von 30 Ω und 60 Ω parallel.",
+     "Bestimme die Teilströme in einer Parallelschaltung.",
+     "Warum springt die Sicherung, wenn zu viele Geräte laufen?",
+     "Vergleiche Reihen- und Parallelschaltung in einer Tabelle.",
+     "Miss die Ströme in einer Parallelschaltung."
+    ],
+    "test": [
+     "Wie groß ist die Spannung in allen Zweigen?",
+     "Wie addieren sich die Ströme?",
+     "Ist der Gesamtwiderstand größer oder kleiner als die Einzelwiderstände?",
+     "Wie groß ist der Gesamtstrom im Beispiel?",
+     "Welcher Gesamtwiderstand ergibt sich im Beispiel?"
+    ],
+    "steps": [
+     "Berechne jeden Teilstrom I = U : R.",
+     "Addiere die Teilströme.",
+     "Berechne den Gesamtwiderstand.",
+     "Prüfe mit 1/R = 1/R₁ + 1/R₂."
+    ],
+    "answers": [
+     "überall gleich",
+     "sie addieren sich",
+     "kleiner",
+     "1 A",
+     "10 Ω"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l12": {
+   "de": {
+    "title": "Gemischte Schaltungen und Fehlersuche",
+    "theory": "Viele Schaltungen kombinieren Reihen- und Parallelschaltung. Man fasst zuerst parallele Gruppen zu einem Ersatzwiderstand zusammen und rechnet dann wie bei einer Reihenschaltung. Bei der Fehlersuche hilft systematisches Messen von Spannung und Strom an einzelnen Bauteilen.",
+    "sample": "Ein 10-Ω-Widerstand liegt in Reihe mit zwei parallelen 20-Ω-Widerständen an 12 V.",
+    "worked": "Die parallele Gruppe hat 10 Ω, insgesamt 20 Ω. Es fließen 0,6 A.",
+    "exercises": [
+     "Berechne eine gemischte Schaltung mit drei Widerständen.",
+     "Finde den Ersatzwiderstand einer Parallelgruppe.",
+     "Eine Lampe leuchtet nicht: Wie gehst du bei der Fehlersuche vor?",
+     "Zeichne eine gemischte Schaltung und beschrifte die Ströme.",
+     "Bestimme die Spannung an der Parallelgruppe im Beispiel."
+    ],
+    "test": [
+     "Was fasst man zuerst zusammen?",
+     "Welchen Widerstand hat die Parallelgruppe im Beispiel?",
+     "Welcher Strom fließt im Beispiel?",
+     "Wie geht man bei der Fehlersuche vor?",
+     "Wie groß ist der Gesamtwiderstand im Beispiel?"
+    ],
+    "steps": [
+     "Erkenne Parallelgruppen.",
+     "Ersetze sie durch Ersatzwiderstände.",
+     "Berechne den Gesamtwiderstand.",
+     "Berechne Ströme und Spannungen."
+    ],
+    "answers": [
+     "parallele Gruppen",
+     "10 Ω",
+     "0,6 A",
+     "systematisch messen",
+     "20 Ω"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l13": {
+   "de": {
+    "title": "Der Spannungsteiler und das Potentiometer",
+    "theory": "Zwei in Reihe geschaltete Widerstände teilen die Gesamtspannung im Verhältnis ihrer Widerstände auf. Ein Potentiometer ist ein verstellbarer Spannungsteiler mit Schleifkontakt. Mit ihm lassen sich Lautstärke, Helligkeit oder Drehzahl stufenlos einstellen.",
+    "sample": "Ein Potentiometer mit 1 kΩ liegt an 9 V; der Schleifer steht in der Mitte.",
+    "worked": "Zwischen Anfang und Schleifer liegen 500 Ω und damit 4,5 V. Verschiebt man den Schleifer, ändert sich diese Spannung stufenlos.",
+    "exercises": [
+     "Berechne die Teilspannungen bei 3 kΩ und 1 kΩ an 12 V.",
+     "Wie funktioniert ein Lautstärkeregler?",
+     "Baue einen Dimmer für eine LED mit einem Potentiometer.",
+     "Zeichne das Schaltzeichen eines Potentiometers.",
+     "Warum teilt sich die Spannung im Verhältnis der Widerstände?"
+    ],
+    "test": [
+     "Wie teilen zwei Widerstände in Reihe die Spannung auf?",
+     "Was ist ein Potentiometer?",
+     "Welche Spannung liegt im Beispiel am Schleifer?",
+     "Wofür nutzt man Potentiometer?",
+     "Was passiert beim Verschieben des Schleifers?"
+    ],
+    "steps": [
+     "Bestimme die beiden Teilwiderstände.",
+     "Berechne den Strom durch die Reihe.",
+     "Berechne die Teilspannungen.",
+     "Zum Schluss: Prüfe die Summe."
+    ],
+    "answers": [
+     "im Verhältnis ihrer Widerstände",
+     "ein verstellbarer Spannungsteiler",
+     "4,5 V",
+     "zum stufenlosen Einstellen",
+     "die Teilspannung ändert sich stufenlos"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l14": {
+   "de": {
+    "title": "Elektrische Leistung",
+    "theory": "Die elektrische Leistung gibt an, wie viel Energie ein Gerät pro Sekunde umwandelt: P = U · I. Die Einheit ist das Watt (W). Auf jedem Gerät steht die Nennleistung, zum Beispiel 2000 W beim Wasserkocher oder 8 W bei einer LED-Lampe.",
+    "sample": "Ein Föhn an 230 V nimmt 8 A auf.",
+    "worked": "Seine Leistung beträgt P = 230 V · 8 A = 1840 W. In einer Minute wandelt er also rund 110 000 J um.",
+    "exercises": [
+     "Berechne die Leistung einer Lampe bei 12 V und 2 A.",
+     "Welche Stromstärke nimmt ein 2300-W-Wasserkocher an 230 V auf?",
+     "Vergleiche die Leistung von Geräten im Haushalt.",
+     "Warum haben Elektroherde besondere Anschlüsse?",
+     "Lies das Typenschild eines Geräts ab."
+    ],
+    "test": [
+     "Wie berechnet man die elektrische Leistung?",
+     "Welche Einheit hat die Leistung?",
+     "Welche Leistung hat der Föhn im Beispiel?",
+     "Wo steht die Nennleistung?",
+     "Welche Leistung hat eine typische LED-Lampe?"
+    ],
+    "steps": [
+     "Notiere Spannung und Stromstärke.",
+     "Multipliziere U und I.",
+     "Gib die Leistung in Watt an.",
+     "Vergleiche mit dem Typenschild."
+    ],
+    "answers": [
+     "P = U · I",
+     "Watt",
+     "1840 W",
+     "auf dem Typenschild",
+     "etwa 8 W"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l15": {
+   "de": {
+    "title": "Elektrische Energie und Stromkosten",
+    "theory": "Die umgewandelte elektrische Energie ist Leistung mal Zeit: E = P · t. Im Haushalt misst man sie in Kilowattstunden (kWh); 1 kWh ist die Energie, die ein 1000-W-Gerät in einer Stunde umwandelt. Der Stromzähler zählt die kWh, der Preis pro kWh bestimmt die Kosten.",
+    "sample": "Ein Fernseher mit 100 W läuft täglich 4 Stunden.",
+    "worked": "Pro Tag sind das 0,4 kWh, im Jahr 146 kWh. Bei 35 Cent pro kWh kostet das etwa 51 Euro.",
+    "exercises": [
+     "Berechne die Jahreskosten einer 10-W-Lampe, die täglich 5 h brennt.",
+     "Wie viel Energie wandelt ein 2-kW-Heizlüfter in 3 h um?",
+     "Lies einen Stromzähler ab.",
+     "Vergleiche Glühlampe und LED über ein Jahr.",
+     "Wie viel kostet der Standby-Betrieb eines Geräts mit 5 W pro Jahr?"
+    ],
+    "test": [
+     "Wie berechnet man elektrische Energie?",
+     "Was ist eine Kilowattstunde?",
+     "Wie viel Energie braucht der Fernseher pro Tag?",
+     "Was misst der Stromzähler?",
+     "Was kostet der Fernseher im Jahr ungefähr?"
+    ],
+    "steps": [
+     "Rechne die Leistung in kW um.",
+     "Bestimme die Betriebszeit in h.",
+     "Multipliziere zu kWh.",
+     "Multipliziere mit dem Preis."
+    ],
+    "answers": [
+     "E = P · t",
+     "die Energie eines 1000-W-Geräts in einer Stunde",
+     "0,4 kWh",
+     "die kWh",
+     "etwa 51 Euro"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l16": {
+   "de": {
+    "title": "Sicherungen und Schutzmaßnahmen",
+    "theory": "Ein Kurzschluss entsteht, wenn der Strom unter Umgehung des Verbrauchers fließt; der Widerstand ist sehr klein, die Stromstärke riesig. Leitungen können sich dann gefährlich erhitzen. Sicherungen unterbrechen den Stromkreis bei zu großer Stromstärke. Schutzleiter und Fehlerstromschutzschalter schützen Menschen.",
+    "sample": "In einem Stromkreis mit 16-A-Sicherung laufen ein Wasserkocher (2300 W) und ein Heizlüfter (2000 W).",
+    "worked": "Zusammen fließen etwa 18,7 A. Die Sicherung löst aus und verhindert eine Überhitzung der Leitung.",
+    "exercises": [
+     "Erkläre, was bei einem Kurzschluss passiert.",
+     "Berechne, ob drei Geräte an einer 16-A-Sicherung laufen dürfen.",
+     "Wie funktioniert eine Schmelzsicherung?",
+     "Wozu dient der Schutzleiter?",
+     "Warum darf man Sicherungen nicht überbrücken?"
+    ],
+    "test": [
+     "Was ist ein Kurzschluss?",
+     "Was macht eine Sicherung?",
+     "Welche Stromstärke ergibt sich im Beispiel?",
+     "Was verbindet der Schutzleiter mit der Erde?",
+     "Warum löst die Sicherung im Beispiel aus?"
+    ],
+    "steps": [
+     "Berechne die Leistungen aller Geräte.",
+     "Berechne die Gesamtstromstärke.",
+     "Vergleiche mit dem Sicherungswert.",
+     "Ziehe eine Folgerung."
+    ],
+    "answers": [
+     "Strom fließt unter Umgehung des Verbrauchers",
+     "sie unterbricht bei zu großem Strom",
+     "etwa 18,7 A",
+     "das Metallgehäuse eines Geräts",
+     "die Stromstärke ist zu groß"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l17": {
+   "de": {
+    "title": "Energiesparen im Haushalt",
+    "theory": "Ein großer Teil des Stroms im Haushalt entfällt auf Kühlen, Waschen, Kochen, Licht und Unterhaltungselektronik. Energieeffizienzklassen auf dem EU-Label zeigen, wie sparsam ein Gerät ist. Geräte im Standby verbrauchen weiter Energie; abschaltbare Steckerleisten helfen. LED-Lampen sparen gegenüber Glühlampen etwa 85 Prozent.",
+    "sample": "Ein alter Kühlschrank braucht 400 kWh im Jahr, ein neuer 150 kWh.",
+    "worked": "Die Ersparnis beträgt 250 kWh, bei 35 Cent pro kWh etwa 87 Euro im Jahr.",
+    "exercises": [
+     "Ermittle mit einem Messgerät den Standby-Verbrauch eines Geräts.",
+     "Vergleiche zwei Kühlschränke anhand des EU-Labels.",
+     "Berechne die Ersparnis beim Wechsel auf LED.",
+     "Erstelle zehn Spartipps für deine Familie.",
+     "Welche Geräte verbrauchen im Haushalt am meisten?"
+    ],
+    "test": [
+     "Was zeigt das EU-Energielabel?",
+     "Verbrauchen Geräte im Standby Energie?",
+     "Wie viel spart der neue Kühlschrank im Beispiel jährlich?",
+     "Wie viel Energie sparen LED-Lampen etwa?",
+     "Was hilft gegen Standby-Verbrauch?"
+    ],
+    "steps": [
+     "Ermittle den Jahresverbrauch beider Geräte.",
+     "Bilde die Differenz.",
+     "Multipliziere mit dem Strompreis.",
+     "Bewerte die Anschaffung."
+    ],
+    "answers": [
+     "die Energieeffizienz des Geräts",
+     "ja",
+     "etwa 87 Euro",
+     "etwa 85 Prozent",
+     "abschaltbare Steckerleisten"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l18": {
+   "de": {
+    "title": "Das Magnetfeld eines stromdurchflossenen Leiters",
+    "theory": "Fließt Strom durch einen Leiter, entsteht um ihn ein Magnetfeld (Oersted 1820). Die Feldlinien bilden konzentrische Kreise um den Draht. Ihre Richtung bestimmt man mit der Rechte-Faust-Regel: Zeigt der Daumen in technische Stromrichtung, zeigen die Finger die Feldrichtung.",
+    "sample": "Eine Kompassnadel unter einem Draht schlägt aus, sobald der Strom eingeschaltet wird.",
+    "worked": "Das Magnetfeld des Stroms überlagert das Erdmagnetfeld. Kehrt man die Stromrichtung um, schlägt die Nadel anders herum aus.",
+    "exercises": [
+     "Wiederhole den Oersted-Versuch.",
+     "Zeichne die Feldlinien um einen geraden Leiter.",
+     "Bestimme die Feldrichtung mit der Rechte-Faust-Regel.",
+     "Was ändert sich bei umgekehrter Stromrichtung?",
+     "Wie verändert eine größere Stromstärke das Feld?"
+    ],
+    "test": [
+     "Wer entdeckte das Magnetfeld des Stroms?",
+     "Welche Form haben die Feldlinien um einen Draht?",
+     "Womit bestimmt man die Feldrichtung?",
+     "Was passiert mit der Kompassnadel beim Einschalten?",
+     "Was bewirkt eine Umkehr der Stromrichtung?"
+    ],
+    "steps": [
+     "Lege die Stromrichtung fest.",
+     "Umfasse den Leiter gedanklich mit der rechten Hand.",
+     "Lies die Feldrichtung an den Fingern ab.",
+     "Zeichne die Feldlinien."
+    ],
+    "answers": [
+     "Oersted",
+     "konzentrische Kreise",
+     "mit der Rechte-Faust-Regel",
+     "sie schlägt aus",
+     "die Nadel schlägt anders herum aus"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l19": {
+   "de": {
+    "title": "Spulen und Elektromagnete",
+    "theory": "Wickelt man einen Draht zu einer Spule, verstärkt sich das Magnetfeld; es ähnelt dem eines Stabmagneten. Ein Eisenkern verstärkt es noch einmal stark. Die Feldstärke wächst mit der Stromstärke und der Windungszahl. Elektromagnete lassen sich ein- und ausschalten und finden sich in Klingeln, Relais und Kränen auf Schrottplätzen.",
+    "sample": "Ein Kran auf dem Schrottplatz hebt ein Auto und lässt es an anderer Stelle fallen.",
+    "worked": "Sein Elektromagnet wird eingeschaltet, um das Eisen anzuziehen, und ausgeschaltet, um es loszulassen.",
+    "exercises": [
+     "Baue einen Elektromagneten und teste seine Stärke.",
+     "Wie kann man einen Elektromagneten stärker machen?",
+     "Wie funktioniert eine elektrische Klingel?",
+     "Wie stark ist dein Elektromagnet mit und ohne Eisenkern?",
+     "Vergleiche Dauermagnet und Elektromagnet."
+    ],
+    "test": [
+     "Was verstärkt das Magnetfeld einer Spule stark?",
+     "Wovon hängt die Feldstärke einer Spule ab?",
+     "Welchen Vorteil hat ein Elektromagnet?",
+     "Wem ähnelt das Feld einer Spule?",
+     "Wie lässt der Kran das Auto los?"
+    ],
+    "steps": [
+     "Wickle Draht um einen Eisennagel.",
+     "Schließe eine Batterie an.",
+     "Zähle die angehobenen Büroklammern.",
+     "Verändere Windungszahl oder Strom."
+    ],
+    "answers": [
+     "ein Eisenkern",
+     "von Stromstärke und Windungszahl",
+     "er ist schaltbar",
+     "dem eines Stabmagneten",
+     "er schaltet den Strom aus"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l20": {
+   "de": {
+    "title": "Der Elektromotor",
+    "theory": "Auf einen stromdurchflossenen Leiter im Magnetfeld wirkt eine Kraft, die Lorentzkraft. Im Elektromotor dreht sich deshalb eine Spule im Feld eines Magneten. Ein Kommutator polt die Stromrichtung nach jeder halben Drehung um, damit sich die Spule weiterdreht. Elektromotoren wandeln elektrische in mechanische Energie um.",
+    "sample": "Eine Leiterschaukel im Hufeisenmagneten bewegt sich beim Einschalten des Stroms.",
+    "worked": "Die Lorentzkraft wirkt auf den Leiter. Bei umgekehrter Stromrichtung schwingt sie in die andere Richtung.",
+    "exercises": [
+     "Untersuche die Bewegung einer Leiterschaukel.",
+     "Erkläre die Aufgabe des Kommutators.",
+     "Baue einen einfachen Elektromotor.",
+     "Nenne fünf Geräte mit Elektromotor.",
+     "Wie kann man die Drehrichtung umkehren?"
+    ],
+    "test": [
+     "Wie heißt die Kraft auf einen Leiter im Magnetfeld?",
+     "Was dreht sich im Elektromotor?",
+     "Welche Aufgabe hat der Kommutator?",
+     "Welche Energieumwandlung findet statt?",
+     "Was passiert bei umgekehrter Stromrichtung?"
+    ],
+    "steps": [
+     "Beschreibe Magnetfeld und Leiter.",
+     "Bestimme die Stromrichtung.",
+     "Bestimme die Kraftrichtung.",
+     "Erkläre die entstehende Bewegung."
+    ],
+    "answers": [
+     "die Lorentzkraft",
+     "eine Spule",
+     "er polt den Strom um",
+     "elektrische in mechanische Energie",
+     "die Bewegung kehrt sich um"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l21": {
+   "de": {
+    "title": "Lautsprecher und Messgeräte",
+    "theory": "Viele Geräte nutzen die Kraft auf stromdurchflossene Leiter. Im Lautsprecher bewegt sich eine Schwingspule im Feld eines Dauermagneten im Takt des Wechselstroms und lässt eine Membran schwingen. Drehspulmessgeräte zeigen den Ausschlag einer Spule gegen eine Feder an.",
+    "sample": "Ein Lautsprecher gibt einen Ton von 440 Hz wieder.",
+    "worked": "Der Strom wechselt 440-mal pro Sekunde seine Richtung. Die Membran schwingt ebenso oft hin und her.",
+    "exercises": [
+     "Erkläre den Aufbau eines Lautsprechers.",
+     "Warum schwingt die Membran?",
+     "Wie funktioniert ein Drehspulinstrument?",
+     "Was hat ein Lautsprecher mit einem Elektromotor gemeinsam?",
+     "Nimm einen alten Lautsprecher auseinander und benenne die Teile."
+    ],
+    "test": [
+     "Was bewegt sich im Lautsprecher?",
+     "Wie oft schwingt die Membran bei 440 Hz?",
+     "Was enthält ein Lautsprecher außer der Spule?",
+     "Wie zeigt ein Drehspulgerät den Strom an?",
+     "Welche Kraft nutzt der Lautsprecher?"
+    ],
+    "steps": [
+     "Beschreibe das Magnetfeld.",
+     "Beschreibe den Wechselstrom in der Spule.",
+     "Erkläre die Kraft auf die Spule.",
+     "Folge der Bewegung der Membran."
+    ],
+    "answers": [
+     "eine Schwingspule",
+     "440-mal pro Sekunde",
+     "einen Dauermagneten",
+     "durch den Ausschlag gegen eine Feder",
+     "die Lorentzkraft"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l22": {
+   "de": {
+    "title": "Das Relais und elektrische Steuerungen",
+    "theory": "Ein Relais ist ein elektromagnetischer Schalter: Ein kleiner Steuerstrom durch eine Spule zieht einen Anker an und schließt dadurch einen zweiten, getrennten Stromkreis. So kann man mit kleiner Spannung große Ströme sicher schalten. Relais findet man in Autos, Alarmanlagen und Ampelsteuerungen.",
+    "sample": "Beim Drehen des Zündschlüssels schaltet ein kleiner Strom ein Relais, das den Anlasser mit sehr großem Strom versorgt.",
+    "worked": "Der Schlüsselschalter muss nur den kleinen Steuerstrom aushalten. Der große Strom fließt im getrennten Arbeitsstromkreis.",
+    "exercises": [
+     "Zeichne den Schaltplan eines Relais mit Steuer- und Arbeitsstromkreis.",
+     "Baue eine Alarmanlage mit Relais.",
+     "Warum schaltet man große Ströme mit Relais?",
+     "Wie funktioniert das Relais beim Anlasser?",
+     "Vergleiche Relais und einfachen Schalter."
+    ],
+    "test": [
+     "Was ist ein Relais?",
+     "Welche zwei Stromkreise hat ein Relais?",
+     "Wozu nutzt man im Auto ein Relais?",
+     "Was zieht die Spule im Relais an?",
+     "Welchen Vorteil bietet ein Relais?"
+    ],
+    "steps": [
+     "Zeichne den Steuerstromkreis mit Spule.",
+     "Zeichne den Arbeitsstromkreis mit Kontakt.",
+     "Erkläre die Wirkung des Ankers.",
+     "Prüfe, welche Stromkreise getrennt sind."
+    ],
+    "answers": [
+     "ein elektromagnetischer Schalter",
+     "Steuer- und Arbeitsstromkreis",
+     "zum Schalten des Anlassers",
+     "einen Anker",
+     "große Ströme mit kleiner Spannung schalten"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l23": {
+   "de": {
+    "title": "Batterien und Akkus",
+    "theory": "Batterien wandeln chemische Energie in elektrische Energie um. Akkus lassen sich wieder aufladen, weil die chemische Reaktion umkehrbar ist. Die Kapazität in mAh gibt an, wie lange ein Akku einen bestimmten Strom liefern kann. Alte Batterien gehören in spezielle Sammelbehälter.",
+    "sample": "Ein Handy-Akku hat 4000 mAh und das Handy braucht im Mittel 200 mA.",
+    "worked": "Der Akku reicht etwa 20 Stunden. Bei intensiver Nutzung ist der Strom größer und die Laufzeit kürzer.",
+    "exercises": [
+     "Berechne die Laufzeit eines 2000-mAh-Akkus bei 100 mA.",
+     "Unterscheide Batterie und Akku.",
+     "Warum dürfen Batterien nicht in den Hausmüll?",
+     "Baue eine Zitronenbatterie.",
+     "Welche Energieumwandlung findet beim Laden statt?"
+    ],
+    "test": [
+     "Welche Energieumwandlung findet in Batterien statt?",
+     "Warum kann man Akkus aufladen?",
+     "Wie lange reicht der Akku im Beispiel?",
+     "Was gibt die Kapazität an?",
+     "Wohin gehören alte Batterien?"
+    ],
+    "steps": [
+     "Lies die Kapazität ab.",
+     "Bestimme den mittleren Strom.",
+     "Teile Kapazität durch Strom.",
+     "Gib die Laufzeit in Stunden an."
+    ],
+    "answers": [
+     "chemische in elektrische Energie",
+     "die Reaktion ist umkehrbar",
+     "etwa 20 Stunden",
+     "wie lange ein Strom geliefert werden kann",
+     "in Sammelbehälter"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l24": {
+   "de": {
+    "title": "Strom im menschlichen Körper",
+    "theory": "Auch im Körper spielen elektrische Vorgänge eine Rolle: Nerven leiten Signale als elektrische Impulse, das Herz wird durch elektrische Signale gesteuert. Mit einem EKG misst man diese Spannungen. Fließt Strom von außen durch den Körper, kann er Muskeln verkrampfen und das Herz stören; schon wenige Milliampere sind spürbar.",
+    "sample": "Ein Defibrillator gibt einen kurzen starken Stromstoß an das Herz ab.",
+    "worked": "Er kann ein unkontrolliert flimmerndes Herz wieder in den normalen Takt bringen. Laien können ihn nach Ansage benutzen.",
+    "exercises": [
+     "Was misst ein EKG?",
+     "Warum ist Netzstrom für das Herz gefährlich?",
+     "Wie wird ein Defibrillator benutzt?",
+     "Wie leiten Nerven Signale?",
+     "Ab welcher Stromstärke wird Strom gefährlich?"
+    ],
+    "test": [
+     "Welche Rolle spielen Nervenzellen bei der Signalübertragung?",
+     "Was misst man mit einem EKG?",
+     "Was macht ein Defibrillator?",
+     "Was kann Strom von außen im Körper bewirken?",
+     "Sind wenige Milliampere spürbar?"
+    ],
+    "steps": [
+     "Zuerst: Erkenne die Gefahr.",
+     "Unterbrich den Strom.",
+     "Rufe den Notruf 112.",
+     "Beginne Erste Hilfe."
+    ],
+    "answers": [
+     "sie leiten elektrische Impulse weiter",
+     "die elektrischen Signale des Herzens",
+     "er bringt das Herz in den Takt",
+     "Muskelkrämpfe und Herzstörungen",
+     "ja"
+    ]
+   }
+  },
+  "eu-year-de-lower-9-l25": {
+   "de": {
+    "title": "Der Weg des Stroms ins Haus",
+    "theory": "Der Strom kommt vom Kraftwerk über Hochspannungsleitungen, Umspannwerke und Ortsnetze in die Häuser. Im Haus verteilt der Sicherungskasten ihn auf verschiedene Stromkreise. Am Hausanschluss misst der Zähler die bezogene Energie. Steckdosen haben Außenleiter, Neutralleiter und Schutzleiter.",
+    "sample": "In einem Altbau springt die Sicherung, sobald Wasserkocher und Mikrowelle gleichzeitig laufen.",
+    "worked": "Beide hängen am selben Stromkreis. Ein Elektriker kann einen zusätzlichen Stromkreis einrichten.",
+    "exercises": [
+     "Beschreibe den Weg des Stroms vom Kraftwerk zur Steckdose.",
+     "Welche Leiter hat eine Steckdose?",
+     "Was befindet sich im Sicherungskasten?",
+     "Warum gibt es mehrere Stromkreise im Haus?",
+     "Zeichne einen vereinfachten Hausanschluss."
+    ],
+    "test": [
+     "Wie gelangt der Strom über weite Strecken?",
+     "Was verteilt den Strom im Haus?",
+     "Welche drei Leiter hat eine Steckdose?",
+     "Was misst der Zähler?",
+     "Warum springt die Sicherung im Altbau?"
+    ],
+    "steps": [
+     "Beginne beim Kraftwerk.",
+     "Folge den Leitungen und Umspannwerken.",
+     "Gehe über den Hausanschluss zum Zähler.",
+     "Ende an der Steckdose."
+    ],
+    "answers": [
+     "über Hochspannungsleitungen",
+     "der Sicherungskasten",
+     "Außen-, Neutral- und Schutzleiter",
+     "die bezogene Energie",
+     "beide Geräte hängen am selben Stromkreis"
+    ]
+   }
+  }
+ }
+}

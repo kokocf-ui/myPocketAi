@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M3",
+ "version": "c8cae6ba9dd53fd09424a811f5ad17963587fb5c8d1c16d4e95eb699001584a2",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il secondario di primo grado (D.M. 254/2012): storia, apertura al mondo e al tempo, identità, competenze temporali e spaziali",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe terza secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Dal tardo Medioevo al Rinascimento",
+   "keys": [
+    "eu-year-it-lower-m3-l01",
+    "eu-year-it-lower-m3-l02",
+    "eu-year-it-lower-m3-l03",
+    "eu-year-it-lower-m3-l04",
+    "eu-year-it-lower-m3-l05",
+    "eu-year-it-lower-m3-l06",
+    "eu-year-it-lower-m3-l07",
+    "eu-year-it-lower-m3-l08"
+   ]
+  },
+  {
+   "title": "La Riforma e il mondo nuovo",
+   "keys": [
+    "eu-year-it-lower-m3-l09",
+    "eu-year-it-lower-m3-l10",
+    "eu-year-it-lower-m3-l11",
+    "eu-year-it-lower-m3-l12",
+    "eu-year-it-lower-m3-l13",
+    "eu-year-it-lower-m3-l14",
+    "eu-year-it-lower-m3-l15",
+    "eu-year-it-lower-m3-l16"
+   ]
+  },
+  {
+   "title": "L’età moderna",
+   "keys": [
+    "eu-year-it-lower-m3-l17",
+    "eu-year-it-lower-m3-l18",
+    "eu-year-it-lower-m3-l19",
+    "eu-year-it-lower-m3-l20",
+    "eu-year-it-lower-m3-l21",
+    "eu-year-it-lower-m3-l22",
+    "eu-year-it-lower-m3-l23",
+    "eu-year-it-lower-m3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m3-l01": {
+   "it": {
+    "title": "La crisi del Medioevo",
+    "theory": "Si studia la crisi del tardo Medioevo, le cause economiche, sociali e le difficoltà dell’epoca.",
+    "sample": "La crisi del tardo Medioevo fu segnata da difficoltà economiche, carestie e conflitti.",
+    "worked": "La crisi del tardo Medioevo fu segnata da difficoltà economiche, carestie e conflitti. Si studia le cause e le conseguenze della crisi.",
+    "exercises": [
+     "La crisi fu segnata da?",
+     "Le cause economiche erano?",
+     "Le carestie provocavano?",
+     "I conflitti erano?",
+     "La crisi era?"
+    ],
+    "test": [
+     "Quali difficoltà segnarono la crisi?",
+     "Quale tipo di cause furono quelle economiche?",
+     "Quale effetto avevano le carestie?",
+     "Quale tipo di conflitti c’erano?",
+     "Che carattere aveva la crisi?"
+    ],
+    "steps": [
+     "Ricordiamo la crisi.",
+     "Poi: Studiamo le cause.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "difficoltà",
+     "economiche",
+     "carestia",
+     "militari",
+     "grave"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l02": {
+   "it": {
+    "title": "Il dibattito e il rinnovamento",
+    "theory": "Si studia il dibattito culturale e il rinnovamento che prepararono il Rinascimento.",
+    "sample": "Il dibattito culturale e il rinnovamento prepararono il Rinascimento in Italia e in Europa.",
+    "worked": "Il dibattito culturale e il rinnovamento prepararono il Rinascimento in Italia e in Europa. Si studia le idee e le opere che rinnovarono la cultura.",
+    "exercises": [
+     "Il dibattito culturale era?",
+     "Il rinnovamento avvenne?",
+     "Le idee circolavano?",
+     "La cultura si rinnovava?",
+     "Il rinnovamento preparava?"
+    ],
+    "test": [
+     "Quale dibattito si svolse nell’epoca?",
+     "Dove avvenne il rinnovamento?",
+     "Come circolavano le idee?",
+     "Come si rinnovava la cultura?",
+     "Che periodo preparò il rinnovamento?"
+    ],
+    "steps": [
+     "Ricordiamo il dibattito.",
+     "Studiamo il rinnovamento.",
+     "Verifichiamo le idee."
+    ],
+    "answers": [
+     "culturale",
+     "in Italia e in Europa",
+     "nelle città",
+     "nelle opere",
+     "il Rinascimento"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l03": {
+   "it": {
+    "title": "Il Rinascimento",
+    "theory": "Si studia il Rinascimento, il periodo di rinnovamento culturale e artistico in Europa.",
+    "sample": "Il Rinascimento fu un periodo di rinnovamento culturale, artistico e scientifico.",
+    "worked": "Il Rinascimento fu un periodo di rinnovamento culturale, artistico e scientifico. Si studia le caratteristiche e i protagonisti.",
+    "exercises": [
+     "Il Rinascimento fu un?",
+     "Il rinnovamento toccò?",
+     "I protagonisti erano?",
+     "Il periodo si diffuse?",
+     "La cultura rinascimentale era?"
+    ],
+    "test": [
+     "Che periodo fu il Rinascimento?",
+     "Quali ambiti toccò il rinnovamento?",
+     "Chi erano i protagonisti dell’epoca?",
+     "Dove si diffuse il Rinascimento?",
+     "Quale carattere aveva la cultura?"
+    ],
+    "steps": [
+     "Ricordiamo il Rinascimento.",
+     "Studiamo il periodo.",
+     "Verifichiamo la cultura."
+    ],
+    "answers": [
+     "periodo di rinnovamento",
+     "arte e scienza",
+     "artisti e intellettuali",
+     "in Europa",
+     "ricca e originale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l04": {
+   "it": {
+    "title": "Umanismo e arte",
+    "theory": "Si studia l’umanesimo e l’arte rinascimentale, il valore dell’uomo e le opere d’arte.",
+    "sample": "L’umanesimo mise al centro l’uomo e l’arte rinascimentale esaltò la bellezza e la realtà.",
+    "worked": "L’umanesimo mise al centro l’uomo e l’arte rinascimentale esaltò la bellezza e la realtà. Si studia l’arte e i temi umanistici.",
+    "exercises": [
+     "L’umanesimo metteva al centro?",
+     "L’arte rinascimentale esaltava?",
+     "I temi dell’arte erano?",
+     "L’uomo era visto?",
+     "Le opere erano?"
+    ],
+    "test": [
+     "Cosa metteva al centro l’umanesimo?",
+     "Quale valore esaltava l’arte rinascimentale?",
+     "Quali erano i temi delle opere?",
+     "Come era visto l’uomo?",
+     "Quale carattere avevano le opere?"
+    ],
+    "steps": [
+     "Ricordiamo l’umanesimo.",
+     "Poi: Studiamo l’arte.",
+     "Verifichiamo le opere."
+    ],
+    "answers": [
+     "l’uomo",
+     "la bellezza",
+     "l’uomo e la realtà",
+     "come centro",
+     "belle e mirabili"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l05": {
+   "it": {
+    "title": "Le città italiane",
+    "theory": "Si studia le città italiane del Rinascimento, il loro prosperare e il ruolo culturale.",
+    "sample": "Le città italiane prosperarono e furono il centro del rinnovamento culturale rinascimentale.",
+    "worked": "Le città italiane prosperarono e furono il centro del rinnovamento culturale rinascimentale. Si studia la vita e il ruolo delle città.",
+    "exercises": [
+     "Le città italiane prosperarono?",
+     "Il prosperare era legato?",
+     "Il ruolo culturale delle città?",
+     "Le città finanziarono?",
+     "Le città erano?"
+    ],
+    "test": [
+     "Come prosperarono le città italiane?",
+     "A cosa era legato il prosperare?",
+     "Quale ruolo avevano le città?",
+     "Cosa finanziavano le città?",
+     "Quale carattere avevano le città?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Studiamo il prosperare.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "sì",
+     "all’economia",
+     "culturale",
+     "opere d’arte",
+     "viventi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l06": {
+   "it": {
+    "title": "Il sapere e la scienza",
+    "theory": "Si studia il sapere e la scienza del Rinascimento, le nuove indagini e le scoperte.",
+    "sample": "La scienza rinascimentale avviò indagini nuove che cambiarono il modo di vedere il mondo.",
+    "worked": "La scienza rinascimentale avviò indagini nuove che cambiarono il modo di vedere il mondo. Si studia il sapere e le scoperte dell’epoca.",
+    "exercises": [
+     "La scienza avviò?",
+     "Le indagini erano?",
+     "Il modo di vedere il mondo?",
+     "Le scoperte erano?",
+     "Il sapere era?"
+    ],
+    "test": [
+     "Quale opera svolse la scienza rinascimentale?",
+     "Quale tipo di indagini svolsero i sapienti?",
+     "Come cambiava il modo di vedere il mondo?",
+     "Quale effetto avevano le scoperte?",
+     "Quale era il sapere dell’epoca?"
+    ],
+    "steps": [
+     "Ricordiamo la scienza.",
+     "Studiamo le indagini.",
+     "Verifichiamo le scoperte."
+    ],
+    "answers": [
+     "indagini nuove",
+     "nuove",
+     "cambiò",
+     "la conoscenza",
+     "ricco"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l07": {
+   "it": {
+    "title": "La fine del periodo",
+    "theory": "Si studia la fine del Rinascimento, i limiti e i cambiamenti che portarono alla storia moderna.",
+    "sample": "Il Rinascimento si concluse con limiti e cambiamenti che prepararono l’età moderna.",
+    "worked": "Il Rinascimento si concluse con limiti e cambiamenti che prepararono l’età moderna. Si studia la conclusione e le trasformazioni.",
+    "exercises": [
+     "Il Rinascimento si concluse?",
+     "I limiti erano?",
+     "I cambiamenti preparavano?",
+     "La conclusione fu?",
+     "Le trasformazioni furono?"
+    ],
+    "test": [
+     "Come si concluse il Rinascimento?",
+     "Quali erano i limiti dell’epoca?",
+     "Che cosa preparavano i cambiamenti?",
+     "Quale fu la conclusione del periodo?",
+     "Quali furono le trasformazioni?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la fine.",
+     "Poi: Studiamo i limiti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "con limiti",
+     "culturali",
+     "l’età moderna",
+     "graduale",
+     "profonde"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l08": {
+   "it": {
+    "title": "Il caso italiano",
+    "theory": "Si studia il caso italiano, le ragioni del protagonismo italiano nel Rinascimento.",
+    "sample": "Il protagonismo italiano nel Rinascimento fu dovuto alla ricchezza delle città e alla cultura.",
+    "worked": "Il protagonismo italiano nel Rinascimento fu dovuto alla ricchezza delle città e alla cultura. Si studia le ragioni del protagonismo italiano.",
+    "exercises": [
+     "Il protagonismo italiano fu?",
+     "Le ragioni erano?",
+     "La ricchezza delle città?",
+     "La cultura italiana?",
+     "Il caso italiano fu?"
+    ],
+    "test": [
+     "Quale fu il protagonismo italiano?",
+     "Quali erano le ragioni del protagonismo?",
+     "Quale ruolo aveva la ricchezza?",
+     "Quale era la cultura italiana?",
+     "Quale fu il caso italiano?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo il caso.",
+     "Studiamo le ragioni.",
+     "Verifichiamo il protagonismo."
+    ],
+    "answers": [
+     "importante",
+     "economiche e culturali",
+     "fondamentale",
+     "viva",
+     "caratteristico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l09": {
+   "it": {
+    "title": "La Chiesa e la critica",
+    "theory": "Si studia la Chiesa e la critica, le accuse e la richiesta di rinnovamento religioso.",
+    "sample": "La critica alla Chiesa denunciò abusi e chiese un rinnovamento della vita religiosa.",
+    "worked": "La critica alla Chiesa denunciò abusi e chiese un rinnovamento della vita religiosa. Si studia le accuse e la richiesta di rinnovamento.",
+    "exercises": [
+     "La critica denunciò?",
+     "I chiesa aveva?",
+     "La richiesta era?",
+     "I fedeli chiedono?",
+     "La critica era?"
+    ],
+    "test": [
+     "Cosa denunciò la critica alla Chiesa?",
+     "Quale tipo di problemi aveva la Chiesa?",
+     "Quale era la richiesta dei critici?",
+     "Cosa chiedevano i fedeli?",
+     "Quale carattere aveva la critica?"
+    ],
+    "steps": [
+     "Ricordiamo la critica.",
+     "Studiamo i problemi.",
+     "Verifichiamo la richiesta."
+    ],
+    "answers": [
+     "abusi",
+     "problemi",
+     "rinnovamento",
+     "un rinnovamento",
+     "fervida"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l10": {
+   "it": {
+    "title": "Lutero e la Riforma",
+    "theory": "Si studia Lutero e la Riforma protestante, la protesta e la divisione della Chiesa.",
+    "sample": "Lutero sfidò la Chiesa con una protesta che diede inizio alla Riforma protestante.",
+    "worked": "Lutero sfidò la Chiesa con una protesta che diede inizio alla Riforma protestante. Si studia la protesta e la divisione religiosa.",
+    "exercises": [
+     "Lutero sfidò?",
+     "La protesta di Lutero?",
+     "La Riforma protestante?",
+     "La Chiesa si divise?",
+     "La protesta era?"
+    ],
+    "test": [
+     "Chi sfidò Lutero?",
+     "Quale effetto ebbe la protesta?",
+     "Quale processo fu la Riforma?",
+     "Come reagì la Chiesa?",
+     "Quale tipo di protesta fu quella di Lutero?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo Lutero.",
+     "Studiamo la protesta.",
+     "Verifichiamo la Riforma."
+    ],
+    "answers": [
+     "la Chiesa",
+     "diede inizio",
+     "protesta",
+     "sì",
+     "ferma"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l11": {
+   "it": {
+    "title": "Le Chiese protestanti",
+    "theory": "Si studia le Chiese protestanti, la loro organizzazione e la loro fede dopo la Riforma.",
+    "sample": "Le Chiese protestanti si organizzarono in comunità fedeli alla Bibbia e indipendenti da Roma.",
+    "worked": "Le Chiese protestanti si organizzarono in comunità fedeli alla Bibbia e indipendenti da Roma. Si studia la loro organizzazione e fede.",
+    "exercises": [
+     "Le Chiese protestanti si organizzarono?",
+     "Le comunità erano?",
+     "La fede era basata?",
+     "Le Chiese erano?",
+     "La loro organizzazione?"
+    ],
+    "test": [
+     "Come si organizzarono le Chiese protestanti?",
+     "Quale tipo di comunità erano?",
+     "Sulla cosa era basata la fede?",
+     "Quale rapporto avevano con Roma?",
+     "Quale era la loro organizzazione?"
+    ],
+    "steps": [
+     "Ricordiamo le Chiese.",
+     "Poi: Studiamo la fede.",
+     "Verifichiamo l’organizzazione."
+    ],
+    "answers": [
+     "in comunità",
+     "fedeli",
+     "sulla Bibbia",
+     "indipendenti",
+     "comunitaria"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l12": {
+   "it": {
+    "title": "Controriforma e Chiesa cattolica",
+    "theory": "Si studia la Controriforma e la Chiesa cattolica, il rinnovamento e la difesa della fede.",
+    "sample": "La Controriforma fu la risposta della Chiesa cattolica con rinnovamento e difesa della fede.",
+    "worked": "La Controriforma fu la risposta della Chiesa cattolica con rinnovamento e difesa della fede. Si studia le misure e il rinnovamento.",
+    "exercises": [
+     "La Controriforma fu?",
+     "La Chiesa cattolica?",
+     "Il rinnovamento mirava?",
+     "La difesa era?",
+     "Le misure furono?"
+    ],
+    "test": [
+     "Quale processo fu la Controriforma?",
+     "Quale opera svolse la Chiesa cattolica?",
+     "A cosa mirava il rinnovamento?",
+     "Quale tipo di difesa fu quella?",
+     "Quali furono le misure prese?"
+    ],
+    "steps": [
+     "Ricordiamo la Controriforma.",
+     "Studiamo il rinnovamento.",
+     "Verifichiamo le misure."
+    ],
+    "answers": [
+     "la risposta",
+     "rinnovò",
+     "a correggere",
+     "alla fede",
+     "efficaci"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l13": {
+   "it": {
+    "title": "Le esplorazioni",
+    "theory": "Si studia le esplorazioni, i viaggi nel mare e la scoperta di nuove terre.",
+    "sample": "Le esplorazioni marittime condussero alla scoperta di nuove terre e di nuove rotte.",
+    "worked": "Le esplorazioni marittime condussero alla scoperta di nuove terre e di nuove rotte. Si studia i viaggi e le scoperte.",
+    "exercises": [
+     "Le esplorazioni erano?",
+     "I viaggi avvenivano?",
+     "Le nuove terre furono?",
+     "Le rotte furono?",
+     "Le esplorazioni cambiarono?"
+    ],
+    "test": [
+     "Quale tipo di esplorazioni furono quelle marittime?",
+     "Dove avvenivano i viaggi?",
+     "Quale destino ebbero le terre scoperte?",
+     "Quale effetto ebbero le nuove rotte?",
+     "Che cambiamento portarono le esplorazioni?"
+    ],
+    "steps": [
+     "Ricordiamo le esplorazioni.",
+     "Poi: Studiamo i viaggi.",
+     "Verifichiamo le scoperte."
+    ],
+    "answers": [
+     "marittime",
+     "nel mare",
+     "scoperte",
+     "apre",
+     "il mondo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l14": {
+   "it": {
+    "title": "Il commercio mondiale",
+    "theory": "Si studia il commercio mondiale, le merci, le rotte e gli scambi tra i continenti.",
+    "sample": "Il commercio mondiale uni i continenti con nuove merci e rotte d’ogni genere.",
+    "worked": "Il commercio mondiale uni i continenti con nuove merci e rotte d’ogni genere. Si studia la rete commerciale e gli scambi.",
+    "exercises": [
+     "Il commercio mondiale uni?",
+     "Le merci erano?",
+     "Le rotte erano?",
+     "Gli scambi avvennero?",
+     "Il commercio fu?"
+    ],
+    "test": [
+     "Quali continenti uni il commercio mondiale?",
+     "Quale tipo di merci circolavano?",
+     "Quale era la rete delle rotte?",
+     "Dove avvennero gli scambi?",
+     "Quale fu il commercio mondiale?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Poi: Studiamo le merci.",
+     "Verifichiamo gli scambi."
+    ],
+    "answers": [
+     "i continenti",
+     "varie",
+     "multiple",
+     "tra i continenti",
+     "vitale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l15": {
+   "it": {
+    "title": "Impatto delle scoperte",
+    "theory": "Si studia l’impatto delle scoperte, le conseguenze per le popolazioni e le nuove culture.",
+    "sample": "Le scoperte cambiarono la vita delle popolazioni e crearono nuove relazioni tra le culture.",
+    "worked": "Le scoperte cambiarono la vita delle popolazioni e crearono nuove relazioni tra le culture. Si studia l’impatto e le conseguenze.",
+    "exercises": [
+     "Cosa cambiava l’impatto delle scoperte?",
+     "Le popolazioni furono?",
+     "Le relazioni furono?",
+     "Le culture si incontrarono?",
+     "L’impatto fu?"
+    ],
+    "test": [
+     "Cosa cambiavano le scoperte?",
+     "Quale destino ebbero le popolazioni?",
+     "Quale tipo di relazioni si crearono?",
+     "Come si incontrarono le culture?",
+     "Quale fu l’impatto?"
+    ],
+    "steps": [
+     "Ricordiamo l’impatto.",
+     "Studiamo le conseguenze.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "la vita",
+     "trasformate",
+     "nuove",
+     "sì",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l16": {
+   "it": {
+    "title": "Il mondo scoperto",
+    "theory": "Si studia il mondo scoperto, i continenti, le popolazioni e le nuove conoscenze.",
+    "sample": "Il mondo scoperto compose nuovi continenti e popolazioni incognite alle culture europee.",
+    "worked": "Il mondo scoperto compose nuovi continenti e popolazioni incognite alle culture europee. Si studia i continenti e le popolazioni.",
+    "exercises": [
+     "Il mondo scoperto compose?",
+     "I continenti erano?",
+     "Le popolazioni erano?",
+     "Le conoscenze?",
+     "Il mondo era?"
+    ],
+    "test": [
+     "Quale mondo compose la scoperta?",
+     "Quale erano i nuovi continenti?",
+     "Quale erano le popolazioni?",
+     "Quale effetto ebbero le conoscenze?",
+     "Quale era il mondo?"
+    ],
+    "steps": [
+     "Ricordiamo il mondo.",
+     "Studiamo i continenti.",
+     "Verifichiamo le popolazioni."
+    ],
+    "answers": [
+     "nuovi continenti",
+     "nuovi",
+     "diverse",
+     "si ampliarono",
+     "vasto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l17": {
+   "it": {
+    "title": "Gli Stati moderni",
+    "theory": "Si studia gli Stati moderni, la formazione delle monarchie e il potere centrale.",
+    "sample": "Le monarchie moderni concentrarono il potere e formarono Stati centralizzati.",
+    "worked": "Le monarchie moderne concentrarono il potere e formarono Stati centralizzati. Si studia la formazione degli Stati moderni.",
+    "exercises": [
+     "Gli Stati moderni furono?",
+     "Le monarchie erano?",
+     "Il potere era?",
+     "La formazione avvenne?",
+     "Gli Stati erano?"
+    ],
+    "test": [
+     "Quale tipo di Stati furono quelli moderni?",
+     "Quale tipo di regni furono le monarchie?",
+     "Come era il potere?",
+     "Come avvenne la formazione?",
+     "Quale carattere avevano gli Stati?"
+    ],
+    "steps": [
+     "Ricordiamo gli Stati.",
+     "Studiamo le monarchie.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "centralizzati",
+     "monarchi",
+     "concentrato",
+     "tramite conquiste",
+     "organizzati"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l18": {
+   "it": {
+    "title": "Il potere e la religione",
+    "theory": "Si studia il rapporto tra potere e religione, le guerre di religione e l’autorità dello Stato.",
+    "sample": "Nell’età moderna il potere si scontrò con la religione in guerre e conflitti per l’autorità.",
+    "worked": "Nell’età moderna il potere si scontrò con la religione in guerre e conflitti per l’autorità. Si studia i rapporti e le guerre.",
+    "exercises": [
+     "Il potere si scontrò?",
+     "Le guerre erano?",
+     "L’autorità era contesa?",
+     "I conflitti riguardavano?",
+     "Il rapporto era?"
+    ],
+    "test": [
+     "Con cosa si scontrò il potere?",
+     "Quale tipo di guerre avvennero?",
+     "Tra chi era contesa l’autorità?",
+     "Quali problemi riguardavano i conflitti?",
+     "Quale era il rapporto?"
+    ],
+    "steps": [
+     "Ricordiamo il potere.",
+     "Poi: Studiamo le guerre.",
+     "Verifichiamo l’autorità."
+    ],
+    "answers": [
+     "con la religione",
+     "di religione",
+     "tra Stato e Chiesa",
+     "le risorse",
+     "tensione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l19": {
+   "it": {
+    "title": "Società e popolo",
+    "theory": "Si studia la società e il popolo, gli strati sociali e il ruolo dei cittadini nell’età moderna.",
+    "sample": "La società moderna era divisa in strati sociali con ruoli diversi per i cittadini.",
+    "worked": "La società moderna era divisa in strati sociali con ruoli diversi per i cittadini. Si studia la struttura e il ruolo del popolo.",
+    "exercises": [
+     "La società era?",
+     "Gli strati sociali erano?",
+     "I ruoli erano?",
+     "I cittadini erano?",
+     "Il popolo era?"
+    ],
+    "test": [
+     "Quale carattere aveva la società moderna?",
+     "Quale erano gli strati sociali?",
+     "Come erano i ruoli?",
+     "Quale ruolo avevano i cittadini?",
+     "Quale era il popolo?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli strati.",
+     "Verifichiamo i ruoli."
+    ],
+    "answers": [
+     "divisa",
+     "diversi",
+     "diversi",
+     "diversi",
+     "importante"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l20": {
+   "it": {
+    "title": "Cultura e scienza moderna",
+    "theory": "Si studia la cultura e la scienza moderna, il rinnovamento del sapere e le nuove idee.",
+    "sample": "La cultura moderna avviò un rinnovamento del sapere con idee nuove e scoperte.",
+    "worked": "La cultura moderna avviò un rinnovamento del sapere con idee nuove e scoperte. Si studia il rinnovamento e le idee.",
+    "exercises": [
+     "La cultura moderna avviò?",
+     "Il rinnovamento del sapere?",
+     "Le idee erano?",
+     "Le scoperte furono?",
+     "Il sapere fu ricco?"
+    ],
+    "test": [
+     "Quale opera svolse la cultura moderna?",
+     "Quale tipo di rinnovamento avvenne?",
+     "Quale erano le nuove idee?",
+     "Quale effetto ebbero le scoperte?",
+     "Quale era il sapere?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Poi: Studiamo il sapere.",
+     "Verifichiamo le idee."
+    ],
+    "answers": [
+     "un rinnovamento",
+     "principale",
+     "nuove",
+     "profonde",
+     "ricco"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l21": {
+   "it": {
+    "title": "La vita quotidiana",
+    "theory": "Si studia la vita quotidiana dell’età moderna, il lavoro, la casa e le abitudini.",
+    "sample": "La vita quotidiana dell’età moderna si svolgeva tra lavoro, casa e abitudini comuni.",
+    "worked": "La vita quotidiana dell’età moderna si svolgeva tra lavoro, casa e abitudini comuni. Si studia la vita di ogni giorno.",
+    "exercises": [
+     "La vita quotidiana si svolgeva?",
+     "Il lavoro era?",
+     "La casa era?",
+     "Le abitudini erano?",
+     "La vita era?"
+    ],
+    "test": [
+     "Dove si svolgeva la vita quotidiana?",
+     "Quale era il lavoro?",
+     "Quale era la casa?",
+     "Quale erano le abitudini?",
+     "Quale era la vita?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la vita.",
+     "Poi: Studiamo il lavoro.",
+     "Verifichiamo la casa."
+    ],
+    "answers": [
+     "tra lavoro e casa",
+     "diverso",
+     "di diversa grandezza",
+     "simili",
+     "comuni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l22": {
+   "it": {
+    "title": "Il secolo dei lumi",
+    "theory": "Si studia il secolo dei lumi, le idee di ragione, libertà e uguaglianza.",
+    "sample": "Il secolo dei lumi diffuse idee di ragione, libertà e uguaglianza.",
+    "worked": "Il secolo dei lumi diffuse idee di ragione, libertà e uguaglianza. Si studia le idee e il loro impatto.",
+    "exercises": [
+     "Il secolo dei lumi diffuse?",
+     "Le idee riguardavano?",
+     "La ragione era?",
+     "La libertà era?",
+     "L’uguaglianza era?"
+    ],
+    "test": [
+     "Cosa diffuse il secolo dei lumi?",
+     "Quali valori riguardavano le idee?",
+     "Quale ruolo aveva la ragione?",
+     "Quale valore era la libertà?",
+     "Quale valore era l’uguaglianza?"
+    ],
+    "steps": [
+     "Ricordiamo il secolo.",
+     "Poi: Studiamo le idee.",
+     "Verifichiamo i valori."
+    ],
+    "answers": [
+     "idee",
+     "ragione e libertà",
+     "fondamentale",
+     "un valore",
+     "un valore"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l23": {
+   "it": {
+    "title": "La transizione moderna",
+    "theory": "Si studia la transizione verso l’età contemporanea, i cambiamenti e le rivoluzioni.",
+    "sample": "La transizione verso l’età contemporanea fu segnata da cambiamenti e rivoluzioni.",
+    "worked": "La transizione verso l’età contemporanea fu segnata da cambiamenti e rivoluzioni. Si studia la transizione e gli avvenimenti.",
+    "exercises": [
+     "La transizione fu?",
+     "I cambiamenti erano?",
+     "Le rivoluzioni furono?",
+     "Gli avvenimenti?",
+     "La transizione portava?"
+    ],
+    "test": [
+     "Quale fase fu la transizione?",
+     "Quale tipo di cambiamenti avvennero?",
+     "Quale erano le rivoluzioni?",
+     "Quale erano gli avvenimenti?",
+     "Che periodo portò la transizione?"
+    ],
+    "steps": [
+     "Ricordiamo la transizione.",
+     "Studiamo i cambiamenti.",
+     "Verifichiamo le rivoluzioni."
+    ],
+    "answers": [
+     "di cambiamento",
+     "politici",
+     "popolari",
+     "trasformanti",
+     "l’età contemporanea"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l24": {
+   "it": {
+    "title": "L’identità nazionale",
+    "theory": "Si studia l’identità nazionale, la formazione delle nazioni e il senso di appartenenza.",
+    "sample": "L’identità nazionale si formò con la coscienza di appartenenza a una comunità di storia e cultura.",
+    "worked": "L’identità nazionale si formò con la coscienza di appartenenza a una comunità di storia e cultura. Si studia la formazione delle nazioni.",
+    "exercises": [
+     "L’identità nazionale si formò?",
+     "La coscienza di appartenenza?",
+     "La comunità era?",
+     "Le nazioni si formarono?",
+     "L’identità era?"
+    ],
+    "test": [
+     "Come si formò l’identità nazionale?",
+     "A cosa era legata la coscienza?",
+     "Quale comunità era quella nazionale?",
+     "Come si formarono le nazioni?",
+     "Quale era l’identità?"
+    ],
+    "steps": [
+     "Ricordiamo l’identità.",
+     "Studiamo le nazioni.",
+     "Verifichiamo l’appartenenza."
+    ],
+    "answers": [
+     "con la coscienza",
+     "a una comunità",
+     "di storia e cultura",
+     "progressivamente",
+     "fortissima"
+    ]
+   }
+  }
+ }
+}

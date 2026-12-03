@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S1",
+ "version": "b44c7e1b94bf5de70aaa8aaedc891e61b57625aaf45818962f156ae71ba1f46c",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per il biennio della scuola secondaria di secondo grado (D.M. 211/2010): storia, competenze temporali e spaziali, identità e cittadinanza",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe prima liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Medioevo in Europa",
+   "keys": [
+    "eu-year-it-medium-s1-l01",
+    "eu-year-it-medium-s1-l02",
+    "eu-year-it-medium-s1-l03",
+    "eu-year-it-medium-s1-l04",
+    "eu-year-it-medium-s1-l05",
+    "eu-year-it-medium-s1-l06",
+    "eu-year-it-medium-s1-l07",
+    "eu-year-it-medium-s1-l08"
+   ]
+  },
+  {
+   "title": "Società e culture",
+   "keys": [
+    "eu-year-it-medium-s1-l09",
+    "eu-year-it-medium-s1-l10",
+    "eu-year-it-medium-s1-l11",
+    "eu-year-it-medium-s1-l12",
+    "eu-year-it-medium-s1-l13",
+    "eu-year-it-medium-s1-l14",
+    "eu-year-it-medium-s1-l15",
+    "eu-year-it-medium-s1-l16"
+   ]
+  },
+  {
+   "title": "Le trasformazioni",
+   "keys": [
+    "eu-year-it-medium-s1-l17",
+    "eu-year-it-medium-s1-l18",
+    "eu-year-it-medium-s1-l19",
+    "eu-year-it-medium-s1-l20",
+    "eu-year-it-medium-s1-l21",
+    "eu-year-it-medium-s1-l22",
+    "eu-year-it-medium-s1-l23",
+    "eu-year-it-medium-s1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s1-l01": {
+   "it": {
+    "title": "L’Europa del Medioevo",
+    "theory": "Si studia l’Europa del Medioevo, le sue caratteristiche, le popolazioni e le trasformazioni.",
+    "sample": "L’Europa medievale era un continente di società contadine e di poteri scossi da cambiamenti.",
+    "worked": "L’Europa medievale era un continente di società contadine e di poteri scossi da cambiamenti. Si studia le caratteristiche e la popolazione.",
+    "exercises": [
+     "L’Europa medievale era?",
+     "Le società erano?",
+     "I poteri erano?",
+     "I mutamenti erano?",
+     "La popolazione era?"
+    ],
+    "test": [
+     "Quale continente fu l’Europa medievale?",
+     "Quale tipo di società erano quelle medievali?",
+     "Quale carattere avevano i poteri?",
+     "Quale tipo di cambiamenti avvennero?",
+     "Quale era la popolazione?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa.",
+     "Studiamo le società.",
+     "Verifichiamo i poteri."
+    ],
+    "answers": [
+     "un continente",
+     "contadine",
+     "scossi",
+     "continui",
+     "diversa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l02": {
+   "it": {
+    "title": "La signoria e il feudalesimo",
+    "theory": "Si studia la signoria e il feudalesimo, la struttura del potere e i rapporti di dipendenza.",
+    "sample": "La signoria era l’ambito in cui il signore deteneva potere su terre e uomini nel feudalesimo.",
+    "worked": "La signoria era l’ambito in cui il signore deteneva potere su terre e uomini nel feudalesimo. Si studia la struttura e i rapporti.",
+    "exercises": [
+     "La signoria era?",
+     "Il signore deteneva?",
+     "Il feudalesimo riguardava?",
+     "I rapporti erano di dipendenza?",
+     "La struttura era?"
+    ],
+    "test": [
+     "Che cosa era la signoria?",
+     "Cosa deteneva il signore nella signoria?",
+     "Quale sistema riguarda il feudalesimo?",
+     "Quale tipo di rapporti c’erano?",
+     "Quale era la struttura feudale?"
+    ],
+    "steps": [
+     "Ricordiamo la signoria.",
+     "Studiamo il feudalesimo.",
+     "Verifichiamo i rapporti."
+    ],
+    "answers": [
+     "un ambito di potere",
+     "potere su terre e uomini",
+     "dipendenza",
+     "di dipendenza",
+     "piramidale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l03": {
+   "it": {
+    "title": "Il re e il suo potere",
+    "theory": "Si studia il re e il suo potere, le limitazioni e l’autorità centrale nel Medioevo.",
+    "sample": "Il re aveva un potere che si appoggia a nobili e Chiesa e si limita da usi e consuetudini.",
+    "worked": "Il re aveva un potere che si appoggia a nobili e Chiesa e si limita da usi e consuetudini. Si studia l’autorità e i limiti.",
+    "exercises": [
+     "Il re aveva?",
+     "Il potere si appoggia?",
+     "Le limitazioni erano?",
+     "L’autorità era?",
+     "I limiti erano?"
+    ],
+    "test": [
+     "Quale potere aveva il re?",
+     "A cosa si appoggia il potere regio?",
+     "Quali erano le limitazioni?",
+     "Quale carattere aveva l’autorità?",
+     "Quali erano i limiti del potere?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo il re.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo i limiti."
+    ],
+    "answers": [
+     "un potere",
+     "a nobili e Chiesa",
+     "da consuetudini",
+     "centrale",
+     "complessi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l04": {
+   "it": {
+    "title": "La Chiesa e il potere spirituale",
+    "theory": "Si studia la Chiesa e il potere spirituale, l’autorità morale e la sua influenza sulla società.",
+    "sample": "La Chiesa aveva un potere spirituale che influenzava la vita morale e sociale di tutti.",
+    "worked": "La Chiesa aveva un potere spirituale che influenzava la vita morale e sociale di tutti. Si studia l’autorità e l’influenza.",
+    "exercises": [
+     "La Chiesa aveva?",
+     "Il potere spirituale riguardava?",
+     "La Chiesa influenzava?",
+     "L’autorità era centrale?",
+     "L’influenza era?"
+    ],
+    "test": [
+     "Quale potere aveva la Chiesa?",
+     "Quale tipo di potere era quello spirituale?",
+     "Cosa influenzava la Chiesa?",
+     "Quale era la natura dell’autorità?",
+     "Quale era l’influenza?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo l’influenza."
+    ],
+    "answers": [
+     "spirituale",
+     "la vita morale",
+     "la vita sociale",
+     "morale",
+     "grande"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l05": {
+   "it": {
+    "title": "I contadini e la lavoro",
+    "theory": "Si studia i contadini e il loro lavoro, la vita nei villaggi e il sistema delle campagne.",
+    "sample": "I contadini lavoravano la terra a beneficio del signore e della loro comunità.",
+    "worked": "I contadini lavoravano la terra a beneficio del signore e della loro comunità. Si studia la vita e il lavoro contadino.",
+    "exercises": [
+     "I contadini lavoravano?",
+     "Il lavoro era?",
+     "La vita nei villaggi era?",
+     "La terra era?",
+     "Il sistema delle campagne?"
+    ],
+    "test": [
+     "Sulla cosa lavoravano i contadini?",
+     "Quale tipo di lavoro era quello contadino?",
+     "Come era la vita nei villaggi?",
+     "A chi apparteneva la terra?",
+     "Quale era il sistema delle campagne?"
+    ],
+    "steps": [
+     "Ricordiamo i contadini.",
+     "Poi: Studiamo il lavoro.",
+     "Verifichiamo la vita."
+    ],
+    "answers": [
+     "la terra",
+     "pesante",
+     "comuni",
+     "del signore",
+     "corporativo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l06": {
+   "it": {
+    "title": "I villaggi e le campagne",
+    "theory": "Si studia i villaggi e le campagne, l’organizzazione e le attività del mondo contadino.",
+    "sample": "I villaggi erano centri di vita contadina con campagne lavorate secondo usi comuni.",
+    "worked": "I villaggi erano centri di vita contadina con campagne lavorate secondo usi comuni. Si studia l’organizzazione e le attività.",
+    "exercises": [
+     "I villaggi erano?",
+     "Le campagne erano?",
+     "L’organizzazione era?",
+     "Le attività erano?",
+     "Gli usi erano?"
+    ],
+    "test": [
+     "Quale erano i villaggi?",
+     "Quale erano le campagne?",
+     "Quale era l’organizzazione?",
+     "Quali erano le attività?",
+     "Quali erano gli usi?"
+    ],
+    "steps": [
+     "Ricordiamo i villaggi.",
+     "Studiamo le campagne.",
+     "Verifichiamo l’organizzazione."
+    ],
+    "answers": [
+     "centri di vita",
+     "lavorate",
+     "comunitaria",
+     "agricole",
+     "comuni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l07": {
+   "it": {
+    "title": "Le città medievali",
+    "theory": "Si studia le città medievali, la loro nascita, l’organizzazione e il ruolo politico.",
+    "sample": "Le città medievali nacquero come centri di commerci e acquistarono autonomia politica.",
+    "worked": "Le città medievali nacquero come centri di commerci e acquistarono autonomia politica. Si studia la nascita e l’autonomia.",
+    "exercises": [
+     "Le città nacquero?",
+     "Le città erano?",
+     "L’autonomia politica?",
+     "I commerci erano?",
+     "Il ruolo delle città?"
+    ],
+    "test": [
+     "Come nacquero le città medievali?",
+     "Quale carattere avevano le città?",
+     "Quale novità fu l’autonomia?",
+     "Quale tipo di commerci c’erano?",
+     "Quale ruolo avevano le città?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Studiamo i commerci.",
+     "Verifichiamo l’autonomia."
+    ],
+    "answers": [
+     "come centri",
+     "viventi",
+     "l’autonomia",
+     "vitali",
+     "politica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l08": {
+   "it": {
+    "title": "Commercio e artigiani",
+    "theory": "Si studia il commercio e gli artigiani, le attività produttive e la vita delle città.",
+    "sample": "I commerci e gli artigiani animavano la vita delle città e favorivano lo sviluppo.",
+    "worked": "I commerci e gli artigiani animavano la vita delle città e favorivano lo sviluppo. Si studia le attività e il lavoro cittadino.",
+    "exercises": [
+     "I commerci animavano?",
+     "Gli artigiani svolgevano?",
+     "La vita delle città?",
+     "Lo sviluppo era?",
+     "Le attività produttive?"
+    ],
+    "test": [
+     "Quale effetto avevano i commerci?",
+     "Cosa svolgevano gli artigiani?",
+     "Come era la vita delle città?",
+     "Quale tipo di sviluppo avvenne?",
+     "Quali erano le attività produttive?"
+    ],
+    "steps": [
+     "Ricordiamo i commerci.",
+     "Studiamo gli artigiani.",
+     "Verifichiamo lo sviluppo."
+    ],
+    "answers": [
+     "la vita cittadina",
+     "produzioni",
+     "animata",
+     "rapida",
+     "varie"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l09": {
+   "it": {
+    "title": "I ceti sociali",
+    "theory": "Si studia i ceti sociali, la loro organizzazione e le differenze nella società medievale.",
+    "sample": "La società medievale era divisa in ceti con ruoli e diritti diversi per ogni gruppo.",
+    "worked": "La società medievale era divisa in ceti con ruoli e diritti diversi per ogni gruppo. Si studia l’organizzazione e le differenze.",
+    "exercises": [
+     "La società era?",
+     "I ceti erano?",
+     "I ruoli erano?",
+     "I diritti erano diversi?",
+     "Le differenze erano?"
+    ],
+    "test": [
+     "Quale carattere aveva la società medievale?",
+     "Quale erano i ceti sociali?",
+     "Come erano i ruoli?",
+     "Come erano i diritti?",
+     "Quale erano le differenze?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo i ceti.",
+     "Studiamo la società.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "divisa",
+     "diversi",
+     "diversi",
+     "diversi",
+     "notevoli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l10": {
+   "it": {
+    "title": "La cultura scolastica",
+    "theory": "Si studia la cultura scolastica, le scuole, il sapere e la sua trasmissione nel Medioevo.",
+    "sample": "La cultura scolastica si trasmise in scuole e monasteri il sapere di base e teologico.",
+    "worked": "La cultura scolastica si trasmise in scuole e monasteri il sapere di base e teologico. Si studia la trasmissione e le istituzioni.",
+    "exercises": [
+     "La cultura si trasmise?",
+     "Le scuole erano?",
+     "Il sapere era?",
+     "La trasmissione era?",
+     "Le istituzioni erano?"
+    ],
+    "test": [
+     "Dove si trasmise la cultura scolastica?",
+     "Quale erano le scuole?",
+     "Quale saputo era trasmesso?",
+     "Quale era la trasmissione?",
+     "Quale erano le istituzioni?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Poi: Studiamo le scuole.",
+     "Verifichiamo il sapere."
+    ],
+    "answers": [
+     "nelle scuole",
+     "di base",
+     "di base",
+     "graduale",
+     "numerose"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l11": {
+   "it": {
+    "title": "La scrittura e i libri",
+    "theory": "Si studia la scrittura e i libri, la produzione e il loro ruolo nella cultura medievale.",
+    "sample": "La scrittura e i libri diffondevano il sapere e conservavano il sapere della Chiesa e delle scuole.",
+    "worked": "La scrittura e i libri diffondevano il sapere e conservavano il sapere della Chiesa e delle scuole. Si studia la produzione e il ruolo.",
+    "exercises": [
+     "La scrittura diffonde?",
+     "I libri erano?",
+     "Il sapere era di base?",
+     "La produzione era artigianale?",
+     "Il ruolo era?"
+    ],
+    "test": [
+     "Quale effetto aveva la scrittura?",
+     "Quale erano i libri medievali?",
+     "Quale saputo si conservava?",
+     "Quale era il lavoro di produzione?",
+     "Quale era il ruolo dei libri?"
+    ],
+    "steps": [
+     "Ricordiamo la scrittura.",
+     "Poi: Studiamo i libri.",
+     "Verifichiamo il sapere."
+    ],
+    "answers": [
+     "il sapere",
+     "oggetti preziosi",
+     "della Chiesa",
+     "artigianale",
+     "fondamentale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l12": {
+   "it": {
+    "title": "L’arte e l’architettura",
+    "theory": "Si studia l’arte e l’architettura medievali, gli stili, le opere e il loro significato.",
+    "sample": "L’arte e l’architettura medievali esprimevano la fede e il potere con opere grandi.",
+    "worked": "L’arte e l’architettura medievali esprimevano la fede e il potere con opere grandi. Si studia gli stili e il significato.",
+    "exercises": [
+     "L’arte esprimeva?",
+     "L’architettura mostrava?",
+     "Gli stili erano?",
+     "Le opere erano?",
+     "Il significato era?"
+    ],
+    "test": [
+     "Quale contenuto esprimeva l’arte?",
+     "Cosa mostrava l’architettura?",
+     "Quali erano gli stili?",
+     "Quale erano le opere?",
+     "Quale era il significato?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo l’arte.",
+     "Studiamo l’architettura.",
+     "Verifichiamo gli stili."
+    ],
+    "answers": [
+     "la fede",
+     "il potere",
+     "religiosi",
+     "grandi",
+     "religioso"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l13": {
+   "it": {
+    "title": "La cultura popolare",
+    "theory": "Si studia la cultura popolare, le tradizioni, i canti e le pratiche della popolazione.",
+    "sample": "La cultura popolare trasmise tradizioni, canti e pratiche della vita della popolazione.",
+    "worked": "La cultura popolare trasmise tradizioni, canti e pratiche della vita della popolazione. Si studia le tradizioni e le pratiche.",
+    "exercises": [
+     "La cultura popolare trasmise?",
+     "Le tradizioni erano?",
+     "I canti erano?",
+     "Le pratiche erano?",
+     "La cultura era?"
+    ],
+    "test": [
+     "Quale cosa trasmise la cultura popolare?",
+     "Quale erano le tradizioni?",
+     "Quale erano i canti?",
+     "Quale era la pratica?",
+     "Quale carattere aveva la cultura?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo le tradizioni.",
+     "Verifichiamo le pratiche."
+    ],
+    "answers": [
+     "tradizioni",
+     "comuni",
+     "popolari",
+     "della vita",
+     "viva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l14": {
+   "it": {
+    "title": "I contatti tra culture",
+    "theory": "Si studia i contatti tra culture, gli scambi e le influenze nel Mediterraneo e in Europa.",
+    "sample": "I contatti tra culture spostarono idee, merci e influenze tra i popoli del Mediterraneo.",
+    "worked": "I contatti tra culture spostarono idee, merci e influenze tra i popoli del Mediterraneo. Si studia gli scambi e le influenze.",
+    "exercises": [
+     "I contatti spostarono?",
+     "Le idee erano?",
+     "Le merci erano?",
+     "Le influenze erano?",
+     "I contatti erano?"
+    ],
+    "test": [
+     "Cosa spostarono i contatti tra culture?",
+     "Quale erano le idee?",
+     "Quale erano le merci?",
+     "Quale erano le influenze?",
+     "Quale erano i contatti?"
+    ],
+    "steps": [
+     "Ricordiamo i contatti.",
+     "Studiamo gli scambi.",
+     "Verifichiamo le influenze."
+    ],
+    "answers": [
+     "idee e merci",
+     "diffuse",
+     "varie",
+     "culturali",
+     "frequenti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l15": {
+   "it": {
+    "title": "Il sapere e la tecnica",
+    "theory": "Si studia il sapere e la tecnica, le invenzioni e l’evoluzione della produzione.",
+    "sample": "Il sapere e la tecnica avanzarono con invenzioni che migliorarono la vita e la produzione.",
+    "worked": "Il sapere e la tecnica avanzarono con invenzioni che migliorarono la vita e la produzione. Si studia le innovazioni e l’evoluzione.",
+    "exercises": [
+     "Il sapere era quotidiano?",
+     "La tecnica era?",
+     "Le invenzioni erano?",
+     "La produzione era diffusa?",
+     "L’evoluzione era?"
+    ],
+    "test": [
+     "Quale carattere aveva il sapere?",
+     "Quale era la tecnica?",
+     "Quale erano le invenzioni?",
+     "Quale era lo sviluppo produttivo?",
+     "Quale era l’evoluzione?"
+    ],
+    "steps": [
+     "Ricordiamo il sapere.",
+     "Studiamo la tecnica.",
+     "Verifichiamo le invenzioni."
+    ],
+    "answers": [
+     "quotidiano",
+     "in continua evoluzione",
+     "innovatrici",
+     "migliora",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l16": {
+   "it": {
+    "title": "La vita delle comunità",
+    "theory": "Si studia la vita delle comunità, i rapporti e le attività che univano le persone.",
+    "sample": "La vita delle comunità si svolgeva in rapporti di collaborazione e dipendenza tra persone.",
+    "worked": "La vita delle comunità si svolgeva in rapporti di collaborazione e dipendenza tra persone. Si studia i rapporti e le attività.",
+    "exercises": [
+     "La vita si svolgeva in rapporti?",
+     "I rapporti erano?",
+     "La collaborazione era?",
+     "La dipendenza era?",
+     "Le attività erano comuni?"
+    ],
+    "test": [
+     "Dove si svolgeva la vita delle comunità?",
+     "Quale erano i rapporti?",
+     "Quale era la collaborazione?",
+     "Quale era la dipendenza?",
+     "Quali erano le attività collettive?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la vita.",
+     "Studiamo i rapporti.",
+     "Verifichiamo le attività."
+    ],
+    "answers": [
+     "in rapporti",
+     "vari",
+     "comuni",
+     "comune",
+     "comuni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l17": {
+   "it": {
+    "title": "La crisi e le tendenze",
+    "theory": "Si studia la crisi e le tendenze del tardo Medioevo, le difficoltà e le prospettive.",
+    "sample": "La crisi del tardo Medioevo si accompagnò a tendenze di rinnovamento e di cambiamento.",
+    "worked": "La crisi del tardo Medioevo si accompagnò a tendenze di rinnovamento e di cambiamento. Si studia le cause e le prospettive.",
+    "exercises": [
+     "La crisi era grave?",
+     "Le tendenze erano?",
+     "Il rinnovamento era?",
+     "I cambiamenti erano?",
+     "Le prospettive erano positive?"
+    ],
+    "test": [
+     "Quale carattere aveva la crisi?",
+     "Quale erano le tendenze?",
+     "Quale era il rinnovamento?",
+     "Quale erano i mutamenti?",
+     "Quale erano le prospettive?"
+    ],
+    "steps": [
+     "Ricordiamo la crisi.",
+     "Studiamo le tendenze.",
+     "Verifichiamo il rinnovamento."
+    ],
+    "answers": [
+     "grave",
+     "di rinnovamento",
+     "in corso",
+     "continui",
+     "positive"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l18": {
+   "it": {
+    "title": "I movimenti religiosi",
+    "theory": "Si studia i movimenti religiosi, le rivendicazioni e il rinnovamento morale.",
+    "sample": "I movimenti religiosi rivendicano un rinnovamento morale e una vita più pura.",
+    "worked": "I movimenti religiosi rivendicano un rinnovamento morale e una vita più pura. Si studia le rivendicazioni e le proposte.",
+    "exercises": [
+     "I movimenti religiosi rivendicano?",
+     "Il rinnovamento morale?",
+     "La vita pura?",
+     "Le rivendicazioni erano?",
+     "Le proposte erano?"
+    ],
+    "test": [
+     "Quale rivendicazione avevano i movimenti religiosi?",
+     "Quale era il rinnovamento morale?",
+     "Quale vita proponevano?",
+     "Quale erano le rivendicazioni?",
+     "Quale erano le proposte?"
+    ],
+    "steps": [
+     "Ricordiamo i movimenti.",
+     "Studiamo le rivendicazioni.",
+     "Verifichiamo le proposte."
+    ],
+    "answers": [
+     "rinnovamento",
+     "fondamentale",
+     "pura",
+     "morali",
+     "rilevanti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l19": {
+   "it": {
+    "title": "La sede di potere",
+    "theory": "Si studia la sede di potere, le sedi vescovili e il loro ruolo nel governo e nella cultura.",
+    "sample": "Le sedi vescovili concentravano potere religioso e civile e sedevano come centri culturali.",
+    "worked": "Le sedi vescovili concentravano potere religioso e civile e sedevano come centri culturali. Si studia il potere e il ruolo.",
+    "exercises": [
+     "Le sedi vescovili concentravano?",
+     "Il potere era?",
+     "Le sedi erano?",
+     "Il ruolo era centrale?",
+     "I centri erano importanti?"
+    ],
+    "test": [
+     "Quale potere concentravano le sedi vescovili?",
+     "Quale tipo di potere era?",
+     "Quale erano le sedi?",
+     "Quale era il ruolo delle sedi?",
+     "Quali erano i centri culturali?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo le sedi.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "religioso e civile",
+     "dual",
+     "sedi",
+     "culturale",
+     "importanti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l20": {
+   "it": {
+    "title": "Le città e l’autonomia",
+    "theory": "Si studia le città e l’autonomia, l’acquisizione di diritti e l’autogoverno cittadino.",
+    "sample": "Le città ottennero autonomia con diritti e un governo proprio, liberandosi dai signori.",
+    "worked": "Le città ottennero autonomia con diritti e un governo proprio, liberandosi dai signori. Si studia l’acquisizione e l’autogoverno.",
+    "exercises": [
+     "Le città ottennero?",
+     "L’autonomia conce?",
+     "I diritti erano?",
+     "Il governo era?",
+     "L’autogoverno era autonomo?"
+    ],
+    "test": [
+     "Quale novità ottennero le città?",
+     "Che cosa conce l’autonomia?",
+     "Quali erano i diritti delle città?",
+     "Quale era il governo cittadino?",
+     "Quale era l’esercizio dell’autogoverno?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Poi: Studiamo i diritti.",
+     "Verifichiamo l’autogoverno."
+    ],
+    "answers": [
+     "autonomia",
+     "potere",
+     "vari",
+     "proprio",
+     "efficace"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l21": {
+   "it": {
+    "title": "Commercio e mercato",
+    "theory": "Si studia il commercio e il mercato, le fiere, le merci e la loro importanza economica.",
+    "sample": "Il commercio e i mercati svolsero un ruolo centrale con fiere e merci di ogni genere.",
+    "worked": "Il commercio e i mercati svolsero un ruolo centrale con fiere e merci di ogni genere. Si studia l’importanza e le merci.",
+    "exercises": [
+     "Il commercio svolse?",
+     "I mercati erano?",
+     "Le fiere erano?",
+     "Le merci erano varie?",
+     "L’importanza era grande?"
+    ],
+    "test": [
+     "Quale ruolo svolse il commercio?",
+     "Quale erano i mercati?",
+     "Quale erano le fiere?",
+     "Quale era la merce?",
+     "Quale era l’importanza?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Poi: Studiamo le fiere.",
+     "Verifichiamo le merci."
+    ],
+    "answers": [
+     "centrale",
+     "viventi",
+     "periodiche",
+     "varie",
+     "grande"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l22": {
+   "it": {
+    "title": "La cultura umanistica",
+    "theory": "Si studia la cultura umanistica, il valore dell’uomo e la rinnovata attenzione al classico.",
+    "sample": "La cultura umanistica riprese i classici e mise al centro l’uomo e la sua ragione.",
+    "worked": "La cultura umanistica riprese i classici e mise al centro l’uomo e la sua ragione. Si studia il valore e le idee.",
+    "exercises": [
+     "La cultura riprese?",
+     "Il valore era?",
+     "L’uomo era?",
+     "La ragione era?",
+     "Le idee erano nuove?"
+    ],
+    "test": [
+     "Quale contenuto riprese la cultura umanistica?",
+     "Quale era il valore centrale?",
+     "Quale ruolo aveva l’uomo?",
+     "Quale era la ragioni?",
+     "Quale erano le idee umanistiche?"
+    ],
+    "steps": [
+     "Ricordiamo la cultura.",
+     "Studiamo i classici.",
+     "Verifichiamo l’uomo."
+    ],
+    "answers": [
+     "i classici",
+     "centrale",
+     "al centro",
+     "fondamentale",
+     "nuove"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l23": {
+   "it": {
+    "title": "La fine del Medioevo",
+    "theory": "Si studia la fine del Medioevo, i segni e i processi che prepararono l’età moderna.",
+    "sample": "La fine del Medioevo fu segnata da processi che prepararono l’età moderna in Europa.",
+    "worked": "La fine del Medioevo fu segnata da processi che prepararono l’età moderna in Europa. Si studia i segni e i processi.",
+    "exercises": [
+     "La fine fu?",
+     "I segni erano?",
+     "I processi erano?",
+     "L’età moderna?",
+     "I cambiamenti furono?"
+    ],
+    "test": [
+     "Quale fase fu la fine del Medioevo?",
+     "Quali erano i segni della fine?",
+     "Quali erano i processi?",
+     "Quale era l’età moderna?",
+     "Quali furono i cambiamenti?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la fine.",
+     "Studiamo i processi.",
+     "Verifichiamo i segni."
+    ],
+    "answers": [
+     "di transizione",
+     "chiari",
+     "trasformanti",
+     "nuova",
+     "profonda"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l24": {
+   "it": {
+    "title": "La fede e la pratica",
+    "theory": "Si studia la fede e la pratica religiosa, le pratiche e il loro senso nella vita medievale.",
+    "sample": "La fede si esprimeva in pratiche religiose che ordinavano la vita della comunità.",
+    "worked": "La fede si esprimeva in pratiche religiose che ordinavano la vita della comunità. Si studia le pratiche e il loro senso.",
+    "exercises": [
+     "La fede si esprimeva?",
+     "Le pratiche erano religiose?",
+     "La vita era?",
+     "Il senso era?",
+     "Le pratiche ordinavano?"
+    ],
+    "test": [
+     "In cosa si esprimeva la fede?",
+     "Quale erano le pratiche?",
+     "Come era la vita delle persone?",
+     "Quale era il senso delle pratiche?",
+     "A cosa ordinavano le pratiche?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la fede.",
+     "Studiamo le pratiche.",
+     "Verifichiamo il senso."
+    ],
+    "answers": [
+     "nelle pratiche",
+     "religiose",
+     "ordinata",
+     "religioso",
+     "la vita"
+    ]
+   }
+  }
+ }
+}

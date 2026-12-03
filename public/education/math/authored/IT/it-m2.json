@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "952cb3edbe9a8fd1937d89bfa302b94e58185952890244d9da9a4785c35f5e51",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 254/2012) per il secondo anno della scuola secondaria di primo grado: numeri razionali, rapporti e proporzioni, aree e quadrilateri, dati e probabilità",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Numeri razionali, rapporti e proporzioni",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06",
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08",
+    "eu-year-it-lower-m2-l09"
+   ]
+  },
+  {
+   "title": "Aree e quadrilateri",
+   "keys": [
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12",
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16",
+    "eu-year-it-lower-m2-l17"
+   ]
+  },
+  {
+   "title": "Dati, medie e probabilità",
+   "keys": [
+    "eu-year-it-lower-m2-l18",
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "Frazioni: concetto e rappresentazione",
+    "theory": "Le frazioni esprimono una parte di un tutto. Si leggono numeratore e denominatore: il denominatore dice in quante parti uguali è diviso il tutto, il numeratore dice quante di quelle parti si prendono.",
+    "sample": "3/4 significa 3 parti di 4: il tutto diviso in 4, prendo 3.",
+    "worked": "Dividiamo una figura in 4 parti uguali e ne coloriamo 3: la frazione è 3/4. Il denominatore 4 è il numero delle parti, il numeratore 3 è quante ne prendiamo.",
+    "exercises": [
+     "Quanto è il denominatore della frazione 3/4?",
+     "Quanto è il numeratore della frazione 5/8?",
+     "In 5/8 il tutto è diviso in quante parti?",
+     "Quante parti si prendono in 2/6?",
+     "Come si legge la frazione 1/3?"
+    ],
+    "test": [
+     "Quanto è il denominatore della frazione 2/5?",
+     "Quanto è il numeratore della frazione 4/7?",
+     "In 4/7 il tutto è diviso in quante parti?",
+     "Quante parti si prendono in 3/9?",
+     "Come si legge la frazione 1/4?"
+    ],
+    "steps": [
+     "Leggo numeratore e denominatore.",
+     "Il denominatore indica le parti totali.",
+     "Il numeratore indica le parti prese."
+    ],
+    "answers": [
+     "5",
+     "4",
+     "7",
+     "3",
+     "uno quarto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "Frazioni equivalenti",
+    "theory": "Due frazioni sono equivalenti se rappresentano la stessa quantità. Si ottengono frazioni equivalenti moltiplicando o dividendo numeratore e denominatore per lo stesso numero. Si semplificano le frazioni.",
+    "sample": "1/2 è equivalente a 2/4 e a 3/6.",
+    "worked": "Moltiplichiamo numeratore e denominatore di 1/2 per 2: 1×2 / 2×2 = 2/4. Invece 2/4 dividiamo per 2: 1/2. La frazione simplificata di 4/8 è 1/2.",
+    "exercises": [
+     "Quale frazione è equivalente a 1/2: 2/4 o 3/8?",
+     "Semplifichiamo 4/8.",
+     "Quale è equivalente a 2/3: 4/6 o 3/5?",
+     "Semplifichiamo 6/9.",
+     "Quale è equivalente a 3/4: 6/8 o 4/6?"
+    ],
+    "test": [
+     "Quale frazione è equivalente a 1/3: 2/6 o 3/7?",
+     "Semplifichiamo 6/12.",
+     "Quale è equivalente a 2/5: 4/10 o 3/7?",
+     "Semplifichiamo 8/12.",
+     "Quale è equivalente a 5/6: 10/12 o 6/7?"
+    ],
+    "steps": [
+     "Moltiplichiamo o dividiamo per lo stesso numero.",
+     "Semplifichiamo con il massimo comun divisore.",
+     "Confrontiamo le quantità."
+    ],
+    "answers": [
+     "2/6",
+     "1/2",
+     "4/10",
+     "2/3",
+     "10/12"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "Somme e differenze di frazioni",
+    "theory": "Si sommano e sottraggono frazioni con lo stesso denominatore: si sommano o sottraggono i numeratori e si mantiene il denominatore. Per denominatori diversi si portano a denominatore comune.",
+    "sample": "1/5 + 2/5 = 3/5: somme i numeratori, mantieniamo il denominatore.",
+    "worked": "Sommiamo 1/5 + 2/5: i denominatori sono uguali, sommiamo 1 + 2 = 3 e scriviamo 3/5. Per 3/7 − 1/7: 3 − 1 = 2, quindi 2/7.",
+    "exercises": [
+     "Quanto fa 1/5 + 2/5?",
+     "Quanto fa 3/7 − 1/7?",
+     "Quanto fa 2/6 + 3/6?",
+     "Quanto fa 5/9 − 2/9?",
+     "Quanto fa 1/4 + 3/4?"
+    ],
+    "test": [
+     "Quanto fa 2/8 + 3/8?",
+     "Quanto fa 4/10 − 1/10?",
+     "Quanto fa 1/9 + 4/9?",
+     "Quanto fa 6/11 − 3/11?",
+     "Quanto fa 2/7 + 5/7?"
+    ],
+    "steps": [
+     "Verifichiamo i denominatori uguali.",
+     "Somme o sottraiamo i numeratori.",
+     "Mantieniamo il denominatore comune."
+    ],
+    "answers": [
+     "5/8",
+     "3/10",
+     "5/9",
+     "3/11",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "Moltiplicazione e divisione di frazioni",
+    "theory": "Si moltiplicano frazioni moltiplicando numeratore per numeratore e denominatore per denominatore. Si divide una frazione per un’altra moltiplicando per la frazione reciproca.",
+    "sample": "2/3 × 4/5 = 8/15: 2×4 / 3×5.",
+    "worked": "Moltiplichiamo 2/3 × 4/5: numeratori 2×4=8, denominatori 3×5=15, risulta 8/15. Per la divisione 2/3 ÷ 4/5 si moltiplica per 5/4: 2/3 × 5/4 = 10/12 = 5/6.",
+    "exercises": [
+     "Quanto fa 2/3 × 4/5?",
+     "Quanto fa 1/2 × 3/4?",
+     "Quanto fa 3/4 ÷ 1/2?",
+     "Quanto fa 5/6 ÷ 2/3?",
+     "Quanto fa 2/7 × 3/5?"
+    ],
+    "test": [
+     "Quanto fa 1/3 × 2/5?",
+     "Quanto fa 2/5 × 3/7?",
+     "Quanto fa 4/5 ÷ 2/3?",
+     "Quanto fa 3/8 ÷ 1/4?",
+     "Quanto fa 1/6 × 4/9?"
+    ],
+    "steps": [
+     "Moltiplichiamo fra numeratori e fra denominatori.",
+     "Per dividere usiamo il reciproco.",
+     "Semplifichiamo il risultato."
+    ],
+    "answers": [
+     "2/15",
+     "6/35",
+     "6/5",
+     "3/2",
+     "4/54"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "Rapporti e proporzionalità",
+    "theory": "Il rapporto è il rapporto tra due quantità omogenee. Due quantità sono proporcionali se il loro rapporto è costante. Si risolve il terzo termine di una proporzione.",
+    "sample": "Se 2 mele costano 3 euro, 4 mele costano 6 euro: rapporto costante.",
+    "worked": "Se 2 mele costano 3 euro, per 4 mele: 4 ÷ 2 = 2, quindi 3 × 2 = 6 euro. Il rapporto costi/mele è sempre 3/2.",
+    "exercises": [
+     "Se 3 libri costano 6 euro, quanto costano 6 libri?",
+     "Se 4 matite costano 2 euro, quanto costano 8 matite?",
+     "Se 2 metri di stoffa costano 8 euro, quanto costa 5 metri?",
+     "Qual è il rapporto tra 4 e 6?",
+     "Se 5 arancioni costano 10 euro, quanto costano 15 arancioni?"
+    ],
+    "test": [
+     "Se 2 penne costano 4 euro, quanto costano 6 penne?",
+     "Se 3 fogli costano 3 euro, quanto costano 9 fogli?",
+     "Se 4 metri di nastro costano 6 euro, quanto costa 8 metri?",
+     "Qual è il rapporto tra 3 e 9?",
+     "Se 6 mele costano 12 euro, quanto costano 9 mele?"
+    ],
+    "steps": [
+     "Calcoliamo il fattore di proporzionalità.",
+     "Moltiplichiamo o dividiamo per lo stesso fattore.",
+     "Verifichiamo il rapporto costante."
+    ],
+    "answers": [
+     "12",
+     "9",
+     "12",
+     "1:3",
+     "18"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "Numeri decimali: lettura e ordinamento",
+    "theory": "Si leggono e si ordinano i numeri decimali. La parte intera è a sinistra della virgola, la parte decimale a destra. Si confrontano decimali guardando la parte intera prima e le decimanze dopo.",
+    "sample": "3,25 è letto tre con venticinque centesimi, maggiore di 3,1.",
+    "worked": "Confrontiamo 3,25 e 3,1: la parte intera 3 è uguale, la prima decimanza 2 è maggiore di 1, quindi 3,25 > 3,1. Ordiniamo 1,5, 0,9, 2,1: 0,9, 1,5, 2,1.",
+    "exercises": [
+     "Confronta 3,25 e 3,1.",
+     "Quale è il più grande: 4,7 o 4,65?",
+     "Ordina crescente: 1,5, 0,9, 2,1.",
+     "Confronta 0,4 e 0,45.",
+     "Quale è il più piccolo: 2,3 o 2,35?"
+    ],
+    "test": [
+     "Confronta 2,5 e 2,15.",
+     "Quale è il più grande: 5,8 o 5,75?",
+     "Ordina crescente: 0,7, 1,2, 0,9.",
+     "Confronta 0,6 e 0,62.",
+     "Quale è il più piccolo: 3,4 o 3,41?"
+    ],
+    "steps": [
+     "Confrontiamo parte intera e decimanze.",
+     "Ordinaiamo in fila crescente.",
+     "Scriviamo il segno di confronto."
+    ],
+    "answers": [
+     "2,5>2,15",
+     "5,8",
+     "0,7 0,9 1,2",
+     "0,6<0,62",
+     "3,4"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "Rapporti e proportionalità diretta",
+    "theory": "Si applica la proporzionalità diretta: due quantità aumentano o diminuiscono con lo stesso fattore. Si calcola il quarto termine di una proporzione e si risolve problemi di proporzionalità.",
+    "sample": "Se 3 metri di filo pesano 150 g, 5 metri pesano 250 g.",
+    "worked": "Calcoliamo il fattore: 5 ÷ 3 non è intero, usiamo il rapporto: 150 ÷ 3 = 50 g al metro. Quindi 5 metri: 50 × 5 = 250 g. La quantità aumenta con lo stesso fattore.",
+    "exercises": [
+     "Se 3 metri pesano 150 g, quanto pesano 5 metri?",
+     "Se 4 libri costano 20 euro, quanto costano 6 libri?",
+     "Se 2 kg di frutta costano 6 euro, quanto costano 5 kg?",
+     "Se 6 metri di nastro pesano 180 g, quanto pesano 10 metri?",
+     "Se 5 confetti pesano 25 g, quanto pesano 8 confetti?"
+    ],
+    "test": [
+     "Se 3 metri pesano 90 g, quanto pesano 7 metri?",
+     "Se 5 penne costano 15 euro, quanto costano 8 penne?",
+     "Se 3 kg di frutta costano 9 euro, quanto costano 7 kg?",
+     "Se 4 metri di nastro pesano 120 g, quanto pesano 9 metri?",
+     "Se 6 confetti pesano 30 g, quanto pesano 10 confetti?"
+    ],
+    "steps": [
+     "Calcoliamo il rapporto unitario.",
+     "Moltiplichiamo per il fattore.",
+     "Verifichiamo il rapporto costante."
+    ],
+    "answers": [
+     "210",
+     "24",
+     "21",
+     "270",
+     "50"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "Operazioni con decimali",
+    "theory": "Si eseguiscono somma, sottrazione, moltiplicazione e divisione con numeri decimali. Si allineano le virgole per somma e sottrazione; si calcolano le moltiplicazioni come con interi e poi si pongono le virgole.",
+    "sample": "2,5 × 3 = 7,5: si moltiplica e si pongono le virgole.",
+    "worked": "Moltiplichiamo 2,5 × 3: 25 × 3 = 75, poi una virgola: 7,5. Per 4,8 ÷ 2: 48 ÷ 2 = 24, una virgola: 2,4. Per 1,2 + 0,8: 12 + 8 = 20, virgola: 2,0.",
+    "exercises": [
+     "Quanto fa 2,5 × 3?",
+     "Quanto fa 4,8 ÷ 2?",
+     "Quanto fa 1,2 + 0,8?",
+     "Quanto fa 3,6 − 1,4?",
+     "Quanto fa 0,5 × 4?"
+    ],
+    "test": [
+     "Quanto fa 1,5 × 4?",
+     "Quanto fa 6,4 ÷ 2?",
+     "Quanto fa 2,3 + 0,7?",
+     "Quanto fa 5,8 − 2,5?",
+     "Quanto fa 0,25 × 4?"
+    ],
+    "steps": [
+     "Moltiplichiamo e pongiamo la virgola.",
+     "Allineiamo le virgole.",
+     "Divisioni con la virgola."
+    ],
+    "answers": [
+     "6",
+     "3,2",
+     "3",
+     "3,3",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "Convertimenti tra frazioni e decimali",
+    "theory": "Si convertono frazioni in decimali e decimali in frazioni. Si scrivono le frazioni con denominatore 10, 100, 1000 e si passano al decimale; si convertono i decimali in frazioni.",
+    "sample": "3/10 = 0,3; 7/20 = 0,35.",
+    "worked": "Scriviamo 3/10 in decimale: 3 ÷ 10 = 0,3. Per 0,35: 35/100 = 7/20. Per 0,75: 75/100 = 3/4. Convertiamo 1/4: 1 ÷ 4 = 0,25.",
+    "exercises": [
+     "Quanto è 3/10 in decimale?",
+     "Quanto è 0,35 in frazione?",
+     "Quanto è 0,75 in frazione?",
+     "Quanto è 1/4 in decimale?",
+     "Quanto è 7/10 in decimale?"
+    ],
+    "test": [
+     "Quanto è 5/10 in decimale?",
+     "Quanto è 0,6 in frazione?",
+     "Quanto è 0,2 in frazione?",
+     "Quanto è 2/5 in decimale?",
+     "Quanto è 9/10 in decimale?"
+    ],
+    "steps": [
+     "Dividiamo per il denominatore.",
+     "Scriviamo il decimale come frazione.",
+     "Semplifichiamo la frazione."
+    ],
+    "answers": [
+     "0,5",
+     "3/5",
+     "1/5",
+     "0,4",
+     "0,9"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "Perimetro e area del rettangolo",
+    "theory": "Il perimetro è la somma dei lati, l’area è la superficie. Per il rettangolo perimetro = (base + altezza) × 2, area = base × altezza. Si differenziano le due quantità.",
+    "sample": "Rettangolo 6 cm × 4 cm: perimetro 20 cm, area 24 cm².",
+    "worked": "Perimetro = (6 + 4) × 2 = 20 cm. Area = 6 × 4 = 24 cm². Il perimetro si misura in cm, l’area in cm².",
+    "exercises": [
+     "Quanto fa il perimetro di un rettangolo 6 cm × 4 cm?",
+     "Quanto fa l’area di un rettangolo 6 cm × 4 cm?",
+     "Quanto fa il perimetro di un rettangolo 8 cm × 5 cm?",
+     "Quanto fa l’area di un rettangolo 8 cm × 5 cm?",
+     "Qual è la differenza tra perimetro e area?"
+    ],
+    "test": [
+     "Quanto fa il perimetro di un rettangolo 7 cm × 3 cm?",
+     "Quanto fa l’area di un rettangolo 7 cm × 3 cm?",
+     "Quanto fa il perimetro di un rettangolo 9 cm × 6 cm?",
+     "Quanto fa l’area di un rettangolo 9 cm × 6 cm?",
+     "In quali unità si misura l’area?"
+    ],
+    "steps": [
+     "Sommiamo i lati per il perimetro.",
+     "Moltiplichiamo base per altezza.",
+     "Distinguiamo unità di misura."
+    ],
+    "answers": [
+     "20",
+     "21",
+     "30",
+     "54",
+     "cm²"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "Aree del quadrato e del triangolo",
+    "theory": "Si calcolano le aree del quadrato e del triangolo. Area quadrato = lato × lato; area triangolo = base × altezza ÷ 2. Si decompone il triangolo in due parti per capire la formula.",
+    "sample": "Triangolo base 8 cm, altezza 6 cm: area 8 × 6 ÷ 2 = 24 cm².",
+    "worked": "Calcoliamo l’area del triangolo base 8 e altezza 6: 8 × 6 = 48, dividiamo per 2: 24 cm². Il quadrato di lato 5 ha area 5 × 5 = 25 cm².",
+    "exercises": [
+     "Quanto fa l’area di un triangolo base 8 cm, altezza 6 cm?",
+     "Quanto fa l’area di un quadrato di lato 5 cm?",
+     "Quanto fa l’area di un triangolo base 10 cm, altezza 4 cm?",
+     "Quanto fa l’area di un quadrato di lato 7 cm?",
+     "Quanto fa l’area di un triangolo base 6 cm, altezza 8 cm?"
+    ],
+    "test": [
+     "Quanto fa l’area di un triangolo base 12 cm, altezza 5 cm?",
+     "Quanto fa l’area di un quadrato di lato 4 cm?",
+     "Quanto fa l’area di un triangolo base 9 cm, altezza 6 cm?",
+     "Quanto fa l’area di un quadrato di lato 8 cm?",
+     "Quanto fa l’area di un triangolo base 5 cm, altezza 6 cm?"
+    ],
+    "steps": [
+     "Moltiplichiamo base per altezza.",
+     "Per il triangolo dividiamo per 2.",
+     "Moltiplichiamo lato per lato."
+    ],
+    "answers": [
+     "30",
+     "16",
+     "27",
+     "64",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "Aree di figure composte",
+    "theory": "Si calcola l’area di figure composte da più parti. Si scomposte la figura in rettangoli e triangoli, si calcolano le aree delle parti e si sommano.",
+    "sample": "Due rettangoli 3×2 e 4×2: area totale 6 + 8 = 14.",
+    "worked": "Scomponiamo la figura in due rettangoli: il primo 3 × 2 = 6, il secondo 4 × 2 = 8. L’area totale è 6 + 8 = 14 cm².",
+    "exercises": [
+     "Due rettangoli 3×2 e 4×2: area totale?",
+     "Un rettangolo 5×2 e un triangolo base 4, altezza 3: area totale?",
+     "Un rettangolo 4×3 e un rettangolo 2×3: area totale?",
+     "Quanto fa l’area di un rettangolo 3×4?",
+     "Due rettangoli 2×5 e 3×5: area totale?"
+    ],
+    "test": [
+     "Due rettangoli 2×3 e 3×3: area totale?",
+     "Un rettangolo 6×2 e un triangolo base 4, altezza 4: area totale?",
+     "Un rettangolo 5×4 e un rettangolo 2×4: area totale?",
+     "Quanto fa l’area di un rettangolo 5×5?",
+     "Due rettangoli 4×2 e 2×2: area totale?"
+    ],
+    "steps": [
+     "Scomponiamo in figure semplici.",
+     "Calcoliamo le aree delle parti.",
+     "Sommiamo le aree delle parti."
+    ],
+    "answers": [
+     "15",
+     "16",
+     "28",
+     "25",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "Perimetri di figure composite",
+    "theory": "Si calcolano i perimetri di figure composte. Si segna il perimetro della figura completa, si sommano i lati esterni e si escludono i lati interni.",
+    "sample": "L di lati 2, 3, 2, 3: perimetro 2+3+2+3 = 10.",
+    "worked": "Per il perimetro della figura a L contiamo solo i lati esterni: 2 + 3 + 2 + 3 = 10 cm. I lati interni non contano nel perimetro.",
+    "exercises": [
+     "Quanto fa il perimetro di una figura lati 2, 3, 2, 3?",
+     "Quanto fa il perimetro di un rettangolo 5×3?",
+     "Quanto fa il perimetro di una figura lati 4, 2, 4, 2?",
+     "Quanto fa il perimetro di un quadrato di lato 6?",
+     "Quanto fa il perimetro di una figura lati 3, 3, 2, 3, 3, 2?"
+    ],
+    "test": [
+     "Quanto fa il perimetro di una figura lati 2, 2, 2, 2?",
+     "Quanto fa il perimetro di un rettangolo 7×4?",
+     "Quanto fa il perimetro di una figura lati 5, 1, 5, 1?",
+     "Quanto fa il perimetro di un quadrato di lato 8?",
+     "Quanto fa il perimetro di una figura lati 4, 2, 4, 2, 4, 2?"
+    ],
+    "steps": [
+     "Sommiamo solo i lati esterni.",
+     "Usiamo la×4 o (b+h)×2.",
+     "Escludemos i lati interni."
+    ],
+    "answers": [
+     "8",
+     "22",
+     "12",
+     "32",
+     "18"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "Parallelogrammi e rombi",
+    "theory": "Il parallelogrammo ha i lati opposti paralleli e uguali, il rombo ha quattro lati uguali. L’area del parallelogrammo è base × altezza, come il rettangolo.",
+    "sample": "Parallelogrammo base 6, altezza 4: area 6 × 4 = 24.",
+    "worked": "Calcoliamo l’area del parallelogrammo base 6 e altezza 4: 6 × 4 = 24. Il rombo è un parallelogrammo con quattro lati uguali; il suo area si calcola con base × altezza.",
+    "exercises": [
+     "Quanto fa l’area di un parallelogrammo base 6, altezza 4?",
+     "Il rombo ha quanti lati uguali?",
+     "Quanto fa l’area di un parallelogrammo base 8, altezza 3?",
+     "I lati opposti di un parallelogrammo sono?",
+     "Quanto fa l’area di un rombo base 5, altezza 4?"
+    ],
+    "test": [
+     "Quanto fa l’area di un parallelogrammo base 7, altezza 2?",
+     "Il rombo è un parallelogrammo con quanti lati uguali?",
+     "Quanto fa l’area di un parallelogrammo base 5, altezza 6?",
+     "I lati opposti di un parallelogrammo sono uguali?",
+     "Quanto fa l’area di un rombo base 6, altezza 3?"
+    ],
+    "steps": [
+     "Moltiplichiamo base per altezza.",
+     "Riconosciamo i lati uguali del rombo.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "14",
+     "4",
+     "30",
+     "sì",
+     "18"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "Trapezi e loro aree",
+    "theory": "Il trapezio ha due lati paralleli, le basi, e due lati non paralleli. L’area del trapezio è (base maggiore + base minore) × altezza ÷ 2.",
+    "sample": "Trapezio basi 8 e 4, altezza 3: area (8+4)×3÷2 = 18.",
+    "worked": "Calcoliamo l’area del trapezio basi 8 e 4, altezza 3: (8 + 4) × 3 = 36, dividiamo per 2: 18. Le due basi sono le parti parallele.",
+    "exercises": [
+     "Quali lati del trapezio sono paralleli?",
+     "Quanto fa l’area di un trapezio basi 8 e 4, altezza 3?",
+     "Quanto fa l’area di un trapezio basi 10 e 6, altezza 4?",
+     "Il trapezio ha due lati paralleli: cosa sono?",
+     "Quanto fa l’area di un trapezio basi 7 e 3, altezza 2?"
+    ],
+    "test": [
+     "Quale lato del trapezio non è parallelo?",
+     "Quanto fa l’area di un trapezio basi 9 e 5, altezza 4?",
+     "Quanto fa l’area di un trapezio basi 12 e 8, altezza 5?",
+     "Le due basi del trapezio sono parallele?",
+     "Quanto fa l’area di un trapezio basi 6 e 4, altezza 3?"
+    ],
+    "steps": [
+     "Le due basi sono parallele.",
+     "Somme le basi e moltiplichiamo per l’altezza.",
+     "Dividiamo per 2 il prodotto."
+    ],
+    "answers": [
+     "18",
+     "28",
+     "50",
+     "parallele",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "Simmetrie delle figure",
+    "theory": "Si studiano le simmetrie delle figure piane. Il quadrato ha quattro assi di simmetria, il rettangolo due, il triangolo isoscele uno, il cerchio infiniti.",
+    "sample": "Il quadrato ha quattro assi di simmetria.",
+    "worked": "Disegnamo il quadrato e troviamo gli assi: due rette per metà dei lati e due diagonali, quattro in totale. Il rettangolo ha solo due assi, le rette per metà dei lati.",
+    "exercises": [
+     "Il quadrato ha quanti assi di simmetria?",
+     "Il rettangolo ha quanti assi di simmetria?",
+     "Il triangolo isoscele ha quanti assi di simmetria?",
+     "Il cerchio ha quanti assi di simmetria?",
+     "Una figura senza simmetria ha quanti assi?"
+    ],
+    "test": [
+     "Quanti assi di simmetria ha il quadrato?",
+     "Quanti assi di simmetria ha il rettangolo?",
+     "Quanti assi di simmetria ha il triangolo scaleno?",
+     "Il cerchio ha infiniti assi di simmetria?",
+     "Cosa ha una figura con un asse di simmetria?"
+    ],
+    "steps": [
+     "Riconosciamo gli assi di simmetria.",
+     "Conteggi gli assi della figura.",
+     "Confrontiamo le figure."
+    ],
+    "answers": [
+     "4",
+     "2",
+     "0",
+     "sì",
+     "un asse"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "Misure di perimetro e area: problemi",
+    "theory": "Si risolve problemi che coinvolgono perimetro e area. Si distingue quando serve il perimetro e quando l’area, si eseguono i calcoli e si controlla la risposta in contesto.",
+    "sample": "Un campo 20 m × 15 m: area 300 m², perimetro 70 m.",
+    "worked": "Calcoliamo l’area: 20 × 15 = 300 m². Il perimetro: (20 + 15) × 2 = 70 m. Se chiudiamo un recinto serve il perimetro; se paviamo serve l’area.",
+    "exercises": [
+     "Un campo 20 m × 15 m: area?",
+     "Un campo 20 m × 15 m: perimetro?",
+     "Un muro lungo 12 m e alto 3 m: area?",
+     "Un rettangolo 50 cm × 30 cm: perimetro?",
+     "Un quadrato di lato 10 cm: area?"
+    ],
+    "test": [
+     "Un campo 18 m × 12 m: area?",
+     "Un campo 18 m × 12 m: perimetro?",
+     "Un muro lungo 15 m e alto 4 m: area?",
+     "Un rettangolo 60 cm × 20 cm: perimetro?",
+     "Un quadrato di lato 8 cm: area?"
+    ],
+    "steps": [
+     "Leggo se serve perimetro o area.",
+     "Applichiamo la formula corretta.",
+     "Controllo le unità e la risposta."
+    ],
+    "answers": [
+     "216",
+     "60",
+     "60",
+     "160",
+     "64"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "Raccolta e classificazione dei dati",
+    "theory": "Si raccolgono i dati e si classificano per categorie. Si costruiscono tabelle di frequenza, si raggruppano in classi e si descrivono le caratteristiche dell’insieme.",
+    "sample": "Dati 3, 1, 3, 2, 3: la frequenza di 3 è 3.",
+    "worked": "Dal elenco 3, 1, 3, 2, 3 il numero 3 appare tre volte: frequenza 3. Costruiamo una tabella con le categorie 1, 2, 3 e le relative frequenze.",
+    "exercises": [
+     "Quante volte appare 3 in 3, 1, 3, 2, 3?",
+     "Qual è la frequenza di 2 in 2, 4, 2, 1?",
+     "In una tabella di frequenza si elencano?",
+     "Qual è il numero totale dei dati 4, 2, 4, 1?",
+     "Si classificano i dati in cosa?"
+    ],
+    "test": [
+     "Quante volte appare 5 in 5, 2, 5, 5?",
+     "Qual è la frequenza di 1 in 1, 3, 1, 4?",
+     "In una tabella di frequenza si contano?",
+     "Qual è il numero totale dei dati 3, 3, 1, 3?",
+     "I dati si raccolgono in cosa?"
+    ],
+    "steps": [
+     "Contiamo le apparizioni di ogni dato.",
+     "Costruiamo la tabella con le frequenze.",
+     "Sommiamo per il totale dei dati."
+    ],
+    "answers": [
+     "3",
+     "2",
+     "le frequenze",
+     "3",
+     "classi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "Diagrammi a barre e a sectori",
+    "theory": "Si rappresentano i dati con diagrammi a barre e a settore. Il diagramma a settore mostra le percentuali, l’ampiezza di ogni settore è proporzionale alla frequenza.",
+    "sample": "Un diagramma a settore con 4 settori di 90°: ogni settore è un quarto.",
+    "worked": "Se l’insieme ha 4 dati uguali, ogni settore ha ampiezza 360 ÷ 4 = 90 gradi. Il settore più grande corrisponde alla categoria con più dati.",
+    "exercises": [
+     "In un diagramma a settore, l’ampiezza è proporzionale a cosa?",
+     "Un diagramma a settore ha 4 settori uguali: quanti gradi ciascun settore?",
+     "In un diagramma a barre l’altezza indica?",
+     "Se una categoria ha la metà dei dati, il settore ha?",
+     "Quanti gradi ha un settore che racchiude un quarto dei dati?"
+    ],
+    "test": [
+     "In un diagramma a settore l’ampiezza risulta proporzionale a?",
+     "Un diagramma a settore ha 2 settori uguali: quanti gradi per settore?",
+     "In un diagramma a barre si osserva cosa?",
+     "Se una categoria ha un terzo dei dati, quanto è il settore?",
+     "Quanti gradi ha un settore che racchiude metà dei dati?"
+    ],
+    "steps": [
+     "Leggo l’ampiezza come proporzione.",
+     "Calcolo 360 diviso il numero di settori.",
+     "Confrontiamo le ampiezze dei settori."
+    ],
+    "answers": [
+     "alla frequenza della categoria",
+     "180°",
+     "il numero di dati",
+     "120°",
+     "180°"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "Medie aritmetiche",
+    "theory": "Si calcola la media aritmetica di un insieme di dati: somma di tutti i valori diviso per il numero di dati. Si confrontano media, minimo e massimo.",
+    "sample": "Dati 4, 8, 12: media (4+8+12)÷3 = 8.",
+    "worked": "Sommiamo 4 + 8 + 12 = 24. Dividiamo per 3: 24 ÷ 3 = 8. La media è 8, tra il minimo 4 e il massimo 12.",
+    "exercises": [
+     "Calcola la media di 4, 8, 12.",
+     "Calcola la media di 5, 10, 15.",
+     "Qual è la media di 2, 4, 6, 8?",
+     "Calcola la media di 10, 20, 30.",
+     "Qual è la media di 3, 3, 6?"
+    ],
+    "test": [
+     "Calcola la media di 2, 6, 10.",
+     "Calcola la media di 3, 7, 11.",
+     "Qual è la media di 1, 3, 5, 7?",
+     "Calcola la media di 15, 25, 35.",
+     "Qual è la media di 4, 4, 8?"
+    ],
+    "steps": [
+     "Sommiamo tutti i dati.",
+     "Dividemo per il numero di dati.",
+     "Controlliamo tra minimo e massimo."
+    ],
+    "answers": [
+     "6",
+     "7",
+     "4",
+     "25",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "Range, minimo e massimo",
+    "theory": "Il range è la differenza tra il valore massimo e il valore minimo. Si descrivono l’insieme con minimo, massimo e range per capire la dispersione dei dati.",
+    "sample": "Dati 4, 9, 2, 11: massimo 11, minimo 2, range 9.",
+    "worked": "Troviamo il massimo 11 e il minimo 2. Il range è 11 − 2 = 9. L’insieme ha dati più dispersi se il range è grande.",
+    "exercises": [
+     "Qual è il massimo dei dati 4, 9, 2, 11?",
+     "Qual è il minimo dei dati 4, 9, 2, 11?",
+     "Qual è il range dei dati 4, 9, 2, 11?",
+     "Qual è il range dei dati 5, 5, 5?",
+     "Qual è il massimo dei dati 7, 3, 12?"
+    ],
+    "test": [
+     "Qual è il massimo dei dati 6, 1, 8, 3?",
+     "Qual è il minimo dei dati 6, 1, 8, 3?",
+     "Qual è il range dei dati 6, 1, 8, 3?",
+     "Qual è il range dei dati 10, 10, 10?",
+     "Qual è il minimo dei dati 9, 14, 2?"
+    ],
+    "steps": [
+     "Troviamo il valore più grande.",
+     "Sottraiamo il minimo dal massimo.",
+     "Calcoliamo la differenza."
+    ],
+    "answers": [
+     "8",
+     "1",
+     "7",
+     "0",
+     "2"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "Probabilità semplice",
+    "theory": "La probabilità è il rapporto tra il numero di casi favorevoli e il numero di casi possibili. Si calcolano probabilità con dadi, biglie e oggetti equivalenti.",
+    "sample": "Una biglia rossa in 5 biglie: probabilità 1/5.",
+    "worked": "Cinque biglie uguali, una sola rossa. Il numero di casi favorevoli è 1, i casi possibili sono 5: probabilità 1/5. Con un dado il caso favorevole di ottenere 3 è 1 su 6.",
+    "exercises": [
+     "Qual è la probabilità di estrarre una biglia rossa tra 5 biglie, una rossa?",
+     "Qual è la probabilità di ottenere 3 con un dado?",
+     "Qual è la probabilità di estrarre un figura tra 4 carte, una figura?",
+     "Due biglie blu e due bianche: probabilità di blu?",
+     "Qual è la probabilità di ottenere un numero pari con un dado?"
+    ],
+    "test": [
+     "Qual è la probabilità di estrarre una biglia rossa tra 4 biglie, una rossa?",
+     "Qual è la probabilità di ottenere 5 con un dado?",
+     "Qual è la probabilità di estrarre un figura tra 6 carte, una figura?",
+     "Tre biglie blu e una bianca: probabilità di bianca?",
+     "Qual è la probabilità di un numero pari con un dado?"
+    ],
+    "steps": [
+     "Conteggio casi favorevoli e possibili.",
+     "Moltiplichiamo il rapporto.",
+     "Verifichiamo l’uguaglianza dei casi."
+    ],
+    "answers": [
+     "1/4",
+     "1/6",
+     "1/6",
+     "1/4",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "Eventi certo, possibile, impossibile",
+    "theory": "Si classificano gli eventi in certo, possibile e impossibile. Un evento è certo se accade sempre, impossibile se non accade mai, possibile se può avvenire ma non sempre.",
+    "sample": "Estrarre un numero da 1 a 6: l’evento «ottenere un numero tra 1 e 6» è certo.",
+    "worked": "Estraiamo un numero da 1 a 6: ogni risultato è tra 1 e 6, quindi è certo. Estrare il numero 7 è impossibile. Estrare il numero 3 è possibile.",
+    "exercises": [
+     "Estrare un numero da 1 a 6: l’evento «numero tra 1 e 6» è?",
+     "Estrare il numero 7 da un dado: è?",
+     "Estrare il numero 3 da un dado: è?",
+     "Estrare una carta da un mazzo senza figure: il «figura» è?",
+     "Lanciare un dado: «ottener un numero pari» è?"
+    ],
+    "test": [
+     "Estrarre un numero da 1 a 6: l’evento «numero tra 1 e 6» è?",
+     "Estrare il numero 9 da un dado: è?",
+     "Estrare il numero 4 da un dado: è?",
+     "Estrare una carta rossa da un mazzo solo nero: è?",
+     "Lanciare un dado: l’evento «numero pari» è?"
+    ],
+    "steps": [
+     "Riconosciamo l’evento certo.",
+     "Verifichiamo se può avvenire.",
+     "Classifichiamo in certo, possibile, impossibile."
+    ],
+    "answers": [
+     "certo",
+     "impossibile",
+     "possibile",
+     "impossibile",
+     "possibile"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "Problemi con medie e dati",
+    "theory": "Si risolve problemi che usano medie, range e frequenze. Si legge la situazione, si individuano i dati utili, si esegue il calcolo e si controlla la risposta.",
+    "sample": "Quattro studenti con voti 7, 8, 9, 8: media (7+8+9+8)÷4 = 8.",
+    "worked": "Sommiamo 7 + 8 + 9 + 8 = 32. Dividiamo per 4: 32 ÷ 4 = 8. La media è 8, il range è 9 − 7 = 2.",
+    "exercises": [
+     "Quattro studenti con voti 7, 8, 9, 8: media?",
+     "Qual è il range dei voti 7, 8, 9, 8?",
+     "Cinque dati 2, 4, 6, 8, 10: media?",
+     "Qual è il massimo dei voti 6, 7, 9, 8?",
+     "Tre dati 5, 5, 10: media?"
+    ],
+    "test": [
+     "Cinque studenti con voti 6, 7, 8, 9, 10: media?",
+     "Qual è il range dei voti 6, 7, 8, 9, 10?",
+     "Quattro dati 3, 5, 7, 9: media?",
+     "Qual è il minimo dei voti 4, 8, 6, 9?",
+     "Cinque dati 2, 2, 4, 6, 8: media?"
+    ],
+    "steps": [
+     "Sommiamo i dati e dividiamo.",
+     "Calcoliamo max − min per il range.",
+     "Identifichiamo i dati utili."
+    ],
+    "answers": [
+     "8",
+     "4",
+     "5",
+     "4",
+     "22/5"
+    ]
+   }
+  }
+ }
+}

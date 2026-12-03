@@ -2,6 +2,57 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-03 — Educație „7 țări”: ES, PL, MD, GB-ENG complet (pachete naționale non-literatură, fără APK)
+
+- **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale, în limba națională de școlarizare, pentru fiecare materie non-literatură (Matematică, Istorie, Geografie, Informatică, Fizică, Chimie, Biologie) și an; un singur APK la final.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), commituri `bab574c` (ES), `9f0d561` (PL), `6a9a5bf` (MD), `8123ac4` (GB-ENG), toate push-uite pe ramura activă.
+- **Cod / conținut:**
+  - **Spania (ES) — 7 materii, 113 packs / 2712 lecții** (commit `bab574c`): Math, History, Geography, Computing, Physics, Chemistry, Biology; gradii P1–P6, ESO1–ESO4, B1–B2, uni-ba-1..3; surse RD 157/2022 LOMLOE + UNED. Wiring: math 77, history 62, geography 67, computing 52, physics 49, chemistry 48, biology 59.
+  - **Polonia (PL) — 7 materii, 105 packs / 2520 lecții** (commit `9f0d561`): gradii I–IV, V–VIII, L1–L4, uni-ba-1..3 (Licencjat); surse MEN podstawa programowa 2026 (Dz.U. 2026 poz. 378) + MEN szkolnictwo wyższe. Wiring: math 92, history 77, geography 82, computing 67, physics 64, chemistry 63, biology 74.
+  - **Moldova (MD) — 7 materii, 105 packs / 2520 lecții** (commit `6a9a5bf`), limba română: gradii primar 1–4, gimnaziu 5–9, liceu 10–12, Licență uni-ba-1..3; surse MECC/MEC curricula (edu.gov.md). Wiring: math 107, history 92, geography 97, computing 82, physics 79, chemistry 78, biology 89.
+  - **Marea Britanie / Anglia (GB-ENG) — 7 materii, 71 packs / 1704 lecții** (commit `8123ac4`), limba engleză: gradii Y1–Y13 (Math/History/Geography), Y1–Y11 (Computing, Key Stage 1–4), Y7–Y13 (Physics/Chemistry/Biology, de la Key Stage 3); surse National Curriculum for England (gov.uk) + QAA Subject Benchmark Statements. Wiring: math 120, history 105, geography 110, computing 93, physics 86, chemistry 85, biology 96.
+  - **Motor comun:** schema `mypocket-literature-authored/v2`, loader `{subject}`, renderer `education_national_subject_packs.mjs`, cititor comun `eduNationalShowMaterial`. Adăugat `GB-ENG`/`MD` în `SUBJECT_KNOWN` pentru toate 7 subiectele (GB-ENG deja în `LITERATURE_KNOWN`). Sursele se acordă în `scripts/national_pack_authoring/au/{cc}_{subject}_*.py`.
+  - **Reguli de build:** titluri unice per pack (wiring refuză duplicate); titluri <4 caractere refuzate (`pH`→`pH and equilibrium` etc.); lint CLEAN = doar `lessons 24`.
+- **Verificare:** toate 6 suite naționale PASS (`tests_{math,history,geography,computing,science}_national_packs.mjs` + `tests_education_teaching_years.mjs`); patch-urile adăugă MD și GB-ENG în `allowedByCountry`, `LANG`, `LABEL` regexurile și assertările de grade.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953). **Următorul pas:** AGENTS.md + jurnal, apoi merge, un singur APK, discuția Pregătire examene.
+
+## 2026-12-03 — Educație „7 țări”: Franța completă (toate materiile), fără APK
+
+- **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale franceze, în franceză, pentru fiecare materie și an; un singur APK la final.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), commituri `9061a86` … `1c21ecf` + catalog UI/jurnal.
+- **Cod / conținut (Franța, 2136 lecții):**
+  - Français 336, Mathématiques 360 (intrarea din 2026-12-02).
+  - **Histoire 288 și Géographie 288:** CM1–CM2, 6e–3e, 2nde, 1re, Terminale + Licence L1–L3 (Sorbonne).
+  - **Informatique 144:** SNT 2nde, NSI 1re/Terminale + Licence informatique L1–L3.
+  - **Biologie (SVT) 288:** CM1–CM2, 6e–3e, 2nde, 1re, Terminale + Licence SV L1–L3.
+  - **Physique 216 și Chimie 216:** 5e–3e (cycle 4, BO 31/2020), 2nde, 1re, Terminale (programmes 2019) + Licence physique / chimie L1–L3 (Sorbonne).
+  - FR adăugat în `SUBJECT_KNOWN` pentru computing, physics, chemistry, biology; teste extinse (`tests_science_national_packs` FR, teste naționale ist./geo./informatică); catalog UI regenerat.
+  - Surse și unelte în `scripts/national_pack_authoring/`.
+- **Verificare:** poarta 107 PASS / 4 FAIL preexistente (`tests_education_ui_locales`, `tests_math_whisper_pilot`, `tests_recipe_pagination_relevance`, `tests_victoria_underground_and_colors`); `tests_education_teaching_years` OK.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953).
+- **Deschise:** DE matematică — 3 lecții „bulk” în română (nerezolvat). **Următorul pas:** Italia, apoi ES, PL, MD, GB-ENG.
+
+## 2026-12-02 — Educație „7 țări”: Germania completă, Franța Français + Mathématiques (oprire de seară, fără APK)
+
+- **Cerere:** lecții după programele oficiale pentru 7 țări (DE, FR, IT, ES, PL, MD, GB-ENG), materie cu materie; un singur APK la final. Utilizatorul: „Salvează totul, ne oprim astăzi, continuăm mâine”.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), ultimul commit de conținut `3a7b38b`; nimic necomis.
+- **Cod / conținut:**
+  - **Germania (Hessen KC + Goethe-Universität), 2235 lecții:** Deutsch 1–13 + uni (412), Mathematik 1–13 + uni (397), Geschichte 6–13 + uni (264), Erdkunde 5–13 + uni (288), Informatik 11–13 + uni (150), Physik 7–13 + uni (249), Chemie 8–13 + uni (225), Biologie 5–7, 10–13 + uni (250).
+  - **Franța Français (`609eca7`):** CP–CM2, 6e–3e, 2nde, 1re + Licence Lettres modernes L1–L3; fără Terminale (nu există Français); 14 × 24 = 336 lecții.
+  - **Franța Mathématiques (`0bb3421`, `f842470`, commit 2nde/1re/Tle, `3a7b38b`):** CP–CM2 (cycle 2/3), 6e–3e (cycle 3/4), 2nde + 1re spé (BO 14/2026), Terminale spé (BO spécial 8/2019), Licence L1–L3 (Sorbonne); 15 × 24 = 360 lecții. FR adăugat în `SUBJECT_KNOWN.math`; selectorul universitar FR arată „Licence Mathématiques · L1–L3” (nu 4 ani orientativi) → pachetele `uni-ba-N` (`math_country_grade_areas.mjs`, `eduAuthoredNationalYear` acceptă anii 1–4 la matematică universitară).
+  - **Teste actualizate:** `tests_math_national_packs` (FR), `tests_math_batch2_md_uk_fr_de_2026` (FR universitar pe pachete, prag 205), `tests_math_ro_textbook_correlation_2026` (797 pachete decuplate: DE și FR au 3 ani universitari).
+  - **Surse de lucru salvate** în `scripts/national_pack_authoring/` (unelte fix/lint/mk + surse FR; README cu restaurarea în /tmp).
+- **Verificare:** poarta 107/107; browser headless: Franța → Matematică → CE2 și Licence L2/L3 deschid lecțiile franceze. Preexistente în afara porții: `tests_math_real_browser`, `tests_math_ro9_browser_2026` (timeout, pică și pe bază), `tests_math_whisper_pilot`.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953).
+- **Deschise:** DE matematică — 3 lecții „bulk” în română după cele germane (`supplements/DE.json`, `math_depth_courses.mjs`); FR nu e afectată (suplimentul FR e gol). **Următorul pas:** FR histoire, géographie, informatique (SNT/NSI), physique-chimie, SVT; apoi IT, ES, PL, MD, GB-ENG; apoi AGENTS.md, merge, un singur APK, discuția Pregătire examene.
+
+## 2026-12-02 — Confirmări utilizator după 1.0.173 (fără cod nou)
+
+- **1.0.172 confirmat** pe telefon (captură 14:08): cardurile Sudoku/Integrame „arată bine”.
+- **Regulă nouă Educație:** doar lecții după manual; fișele de lucru și opționalele fără manual nu interesează → Astronomie RO rămâne doar Universitate (nu se scriu lecții pentru opționalul IX–XII).
+- **Structura gimnaziu RO confirmată:** Fizică din a VI-a, Chimie din a VII-a (Biologie V–VIII) — exact ce afișează 1.0.173; nicio modificare.
+- **Ramură:** `arena/436a0587-mypocketai`, după `e64de7e`; doar AGENTS.md + jurnal, fără APK nou.
+
 ## 2026-12-02 — Educație: fiecare materie arată doar clasele în care se predă (programă + manual) + UI 1.0.173
 
 - **Cerere:** Informatică (RO) oferea clasele I–IV cu lecții despre RAM/SSD/HDD. Structura pe ani trebuie corectă pentru fiecare țară și materie: doar anii în care materia se predă oficial, plus Universitate; fără teorie inventată pentru ani fără manual. Decizii utilizator (ask_user): anii predați dar nescriși se ASCUND (fără „în pregătire”); întâi RO, apoi țară cu țară din surse oficiale; materiile integrate la clasele mici apar doar cu manual aprobat.
@@ -9,7 +60,8 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - **Remediu:** `education_teaching_years.mjs` nou (ani oficiali RO verificați + ani cu lecții naționale scrise, din cataloage, fișiere literatură FR/CP și HU/1–4, lecții ist./geo. DE/ENG/FR/IT/MD/PL). Filtrul se aplică selectorului de ani, nu conținutului: `eduYearOptions`, Informatică (`taughtLevels`), Științe (`scienceGroups`), Istorie/Geografie (`hgGroups`), Literatură (`litGradeIdsFor`; niveluri fără ani ascunse). Notă scurtă când rămâne doar Universitatea. Cosmetic: Literatură RO „Clasa I … Clasa a XII-a”, Examene RO „Evaluare Națională · clasa a VIII-a”.
 - **Rezultat live RO:** Informatică V–XII + Universitate (I–IV dispărute); Fizică 6–12; Chimie 7–12; Biologie 3–4 (Științe ale naturii), 5–12; Istorie/Geografie 4–12; Astronomie doar Universitate (opționalul de liceu OMEC 4414/2026 nu are încă lecții). Alte țări: doar anii cu lecții naționale scrise (ex. DE Informatică/Fizică doar Universitate). Matematica nefiltrată pentru alte țări.
 - **Teste:** nou `tests_education_teaching_years.mjs` (poarta APK + deploy). Actualizate după decizia utilizatorului: `tests_literature_real_browser` (FR gimnaziu doar 3e), `tests_literature_national_browser` (BE primar doar anul 1), `tests_literature_navigation_viewport` (etichete „Clasa a V-a”). Poarta APK 107/107, deploy 82/82 + 47/47, bundle 23/23 + wrangler OK. Preexistente (eșuează și pe bază): `tests_education_compact_workspace_browser`, `tests_education_ui_locales`, `tests_entertainment_mobile_browser`; `tests_translation_engine_litflow` e script local.
-- **Merge/deploy/APK:** completat după PR.
+- **Astronomie:** `tests_astronomy_real_browser.mjs` actualizat — RO oferă doar anii universitari (fără manual național I–XII); întrebare deschisă către utilizator pentru opționalul de liceu IX–XII (OMEC 4414/2026).
+- **Merge/deploy/APK:** PR #568 → deploy `46897507722` SUCCESS; APK run `46897927380` SUCCESS, versionCode **501953**, UI **1.0.173**, aceeași cheie: https://github.com/kokocf-ui/myPocketAi/releases/download/education-test-46897927380/myPocketAI-signed-education-test.apk. Eșecuri CI preexistente (identice la PR #567): registry, school-matrix, chimie chromium, engine, math-whisper, mathematics, mobile-review, mobile-safety, smoke, SIGNED release la push.
 
 ## 2026-12-02 — Integrame și Sudoku: casete până la dock + ‹ vișiniu în ferestrele jocurilor + UI 1.0.172
 

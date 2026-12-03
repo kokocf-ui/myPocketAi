@@ -1,364 +1,930 @@
 {
+ "schema": "mypocket-literature-authored/v2",
  "country": "DE",
  "stage": "lower",
  "grade": "10",
+ "version": "d7b6a1cbd7cfbcd789e8284beea10d411b52c587d72027147dfaaeb423407242",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_deutsch_gymnasium.pdf",
+ "sourceTitle": "Kerncurriculum Hessen Sekundarstufe I – Gymnasium, Deutsch (Jahrgangsstufen 9/10, Ende der Sekundarstufe I) und KMK-Bildungsstandards Deutsch ESA/MSA (i. d. F. vom 23.06.2022). Klasse 10 nach der Abfolge gängiger zugelassener Deutschbücher für das Gymnasium: Kommunikation, textgebundene Erörterung, Drama des 19./20. Jahrhunderts, Nachkriegsliteratur und Erzähltechniken, Literaturverfilmung, Lyrik nach 1945, Epochenüberblick, Sprachreflexion, wissenschaftliches Arbeiten; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
- "source": "https://kultus.hessen.de/schulsystem/schulformen-und-bildungsgaenge/realschule/realschulabschluss",
- "sourceTitle": "Mittlerer Abschluss (Hessen) — Zentrale Abschlussprüfung Deutsch, Kultusministerium Hessen",
- "status": "original-independent-review-pending",
  "labels": [
-  "Originaltests · Deutschland · Prüfungsvorbereitung",
+  "Eigene Übungsaktivität · Deutschland · Deutsch · Klasse 10",
   "Wir lernen",
-  "Originalbeispiel",
+  "Eigenes Beispiel",
   "Erklärung",
   "Übungen",
-  "Prüfe dich",
-  "Originalübungen — keine offizielle Bewertung und kein Schulbuchtext. Lies bei Bedarf mit einer erwachsenen Person.",
-  "Falls du es nicht verstanden hast: mit eigenen Worten, Schritt für Schritt",
-  "Antworten (erst nach dem Abschluss prüfen)"
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum, kein offizieller Test und kein Text aus einem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Kommunikation untersuchen",
+   "keys": [
+    "eu-year-de-lower-10-l01",
+    "eu-year-de-lower-10-l02"
+   ]
+  },
+  {
+   "title": "Textgebundene Erörterung",
+   "keys": [
+    "eu-year-de-lower-10-l03",
+    "eu-year-de-lower-10-l04",
+    "eu-year-de-lower-10-l05"
+   ]
+  },
+  {
+   "title": "Drama",
+   "keys": [
+    "eu-year-de-lower-10-l06",
+    "eu-year-de-lower-10-l07",
+    "eu-year-de-lower-10-l08"
+   ]
+  },
+  {
+   "title": "Erzählende Literatur",
+   "keys": [
+    "eu-year-de-lower-10-l09",
+    "eu-year-de-lower-10-l10",
+    "eu-year-de-lower-10-l11",
+    "eu-year-de-lower-10-l12",
+    "eu-year-de-lower-10-l13"
+   ]
+  },
+  {
+   "title": "Lyrik nach 1945",
+   "keys": [
+    "eu-year-de-lower-10-l14",
+    "eu-year-de-lower-10-l15",
+    "eu-year-de-lower-10-l16"
+   ]
+  },
+  {
+   "title": "Literaturgeschichte im Überblick",
+   "keys": [
+    "eu-year-de-lower-10-l17",
+    "eu-year-de-lower-10-l18"
+   ]
+  },
+  {
+   "title": "Sprache reflektieren",
+   "keys": [
+    "eu-year-de-lower-10-l19",
+    "eu-year-de-lower-10-l20",
+    "eu-year-de-lower-10-l21"
+   ]
+  },
+  {
+   "title": "Wissenschaftliches Arbeiten",
+   "keys": [
+    "eu-year-de-lower-10-l22",
+    "eu-year-de-lower-10-l23",
+    "eu-year-de-lower-10-l24"
+   ]
+  }
  ],
  "chapters": {
-  "eu-year-de-lower-10-parcurs": {
+  "eu-year-de-lower-10-l01": {
    "de": {
-    "title": "Prüfungsfahrt Klasse 10",
-    "theory": "Die Zentrale Abschlussprüfung Deutsch (Hessen) verbindet Lesen, Sprachrichtigkeit und Schreiben. Der Parcours zeigt den Weg: erst Aufgabenstellung und Material ruhig lesen, dann Arbeitsaufträge unterstreichen, dann eigene Texte planen, schreiben und gegenlesen.",
-    "sample": "Schwach: einfach loszuschreiben. Stark: Aufgabe klären — Was soll das Produkt leisten? Adressat, Textsorte, Umfang notieren, drei Stichpunkte als Fahrplan.",
-    "worked": "Methode: vor jedem Schrittdurchgang die Operatoren klären (nennen, erläutern, erörtern) und die Zeit verteilen: 150 Minuten sind ein Budget, kein Luftschloss.",
+    "title": "Das Vier-Seiten-Modell nach Schulz von Thun",
+    "theory": "Nach Friedemann Schulz von Thun hat jede Nachricht vier Seiten: Sachinhalt (worüber ich informiere), Selbstoffenbarung (was ich von mir zeige), Beziehung (was ich von dir halte), Appell (wozu ich dich bringen will). Der Empfänger hört mit „vier Ohren“; Missverständnisse entstehen, wenn er ein anderes Ohr betont als gemeint.",
+    "sample": "Beifahrerin: „Die Ampel ist grün.“ Sachinhalt: Die Ampel zeigt Grün. Selbstoffenbarung: Ich habe es eilig. Beziehung: Du brauchst meine Hilfe. Appell: Fahr los! Der Fahrer hört das Beziehungsohr: „Fährst du oder fahre ich?“",
+    "worked": "Der Fahrer reagiert auf die Beziehungsseite und fühlt sich bevormundet – so entsteht ein Konflikt aus einer sachlichen Aussage.",
     "exercises": [
-     "Lege für eine Probeaufgabe einen Zeitplan in Minuten fest.",
-     "Unterstreiche in drei Arbeitsaufträgen die Operatoren.",
-     "Entwirf zu einem Thema drei Stichpunkte als Fahrplan.",
-     "Notiere für zwei Textsorten je zwei Merkmale.",
-     "Prüfe eine Probearbeit gegen die Arbeitsaufträge."
+     "Analysiere eine Alltagsäußerung nach den vier Seiten.",
+     "Formuliere eine Nachricht mit deutlichem Appell.",
+     "Erkläre ein Missverständnis mit dem Modell.",
+     "Spielt eine Szene, in der verschiedene Ohren reagieren.",
+     "Bewerte die Grenzen des Modells."
     ],
     "test": [
-     "Welche drei Teile hat die Prüfung?",
-     "Warum klärt man Operatoren zuerst?",
-     "Was bedeutet Budget beim Zeitplan?",
-     "Welche Information steckt im Arbeitsauftrag?",
-     "Was prüft der Schlussdurchgang?"
+     "Welche vier Seiten hat eine Nachricht?",
+     "Was bedeutet Selbstoffenbarung?",
+     "Welches Ohr betont der Fahrer?",
+     "Wie entstehen Missverständnisse?",
+     "Wer entwickelte das Modell?"
     ],
     "steps": [
-     "Lies das Beispiel schwach-stark und benenne den Unterschied.",
-     "Setze den Fahrplan einmal an einem Text um.",
-     "Vergleiche deine Reihenfolge mit dem Beispiel."
+     "Bestimme den Sachinhalt der Äußerung.",
+     "Ergänze Selbstoffenbarung, Beziehung und Appell.",
+     "Prüfe, mit welchem Ohr der Empfänger hört.",
+     "Achtung: Alle vier Seiten sind gleichzeitig vorhanden."
     ],
     "answers": [
-     "Lesen, Sprachrichtigkeit, Schreiben.",
-     "Sie zeigen, welche Handlung verlangt wird.",
-     "Zeit ist begrenzt und wird verteilt.",
-     "Textsorte, Adressat, Umfang.",
-     "Ob alle Arbeitsaufträge erfüllt sind."
+     "Sachinhalt, Selbstoffenbarung, Beziehung, Appell.",
+     "Was der Sprecher von sich zeigt.",
+     "Das Beziehungsohr.",
+     "Wenn der Empfänger eine andere Seite betont.",
+     "Friedemann Schulz von Thun."
     ]
    }
   },
-  "eu-year-de-lower-10-intelegere": {
+  "eu-year-de-lower-10-l02": {
    "de": {
-    "title": "Lesen mit Plan",
-    "theory": "Lesen in der Prüfung ist gezieltes Auswerten: Überschrift und Aufbau erfassen, dann Stellen markieren, die die Aufgabe beantworten. Jede Antwort bleibt am Text belegbar, nicht an Vermutungen.",
-    "sample": "Schwach: „Der Text handelt von einem Jungen.“ Stark: „Der Text zeigt, wie Jonas die Umzugsaufregung durch sein Tagebuch bändigt — Absatz 2, Zeile 12.“",
-    "worked": "Methode: Aufgabentyp bestimmen (Informationsentnahme, Schlussfolgerung, Wertung), dann die passende Leseweise wählen: überfliegend, selektiv, vertiefend.",
+    "title": "Watzlawicks Axiome und Gesprächsanalyse",
+    "theory": "Paul Watzlawick formulierte Grundregeln der Kommunikation, z. B.: „Man kann nicht nicht kommunizieren.“ Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt. Bei der Gesprächsanalyse untersuchen wir Gesprächsverlauf, Redeanteile, Sprechakte, Körpersprache und Störungen.",
+    "sample": "Im Lehrerzimmer schweigt ein Kollege demonstrativ und schaut aus dem Fenster, als eine Kollegin ihn anspricht.",
+    "worked": "Auch das Schweigen ist eine Botschaft (man kann nicht nicht kommunizieren): Es signalisiert Ablehnung auf der Beziehungsebene.",
     "exercises": [
-     "Bestimme für fünf Aufgaben die Typen.",
-     "Markiere zu zwei Aufgaben die Belegstellen.",
-     "Fasse den Inhalt eines Textes in drei Sätzen.",
-     "Trenne in einer Textstelle Aussage und Meinung.",
-     "Formuliere zu einem Absatz eine Überschrift."
+     "Erkläre ein Axiom an einem Beispiel.",
+     "Analysiere einen Dialog aus einem Drama.",
+     "Untersuche Redeanteile und Unterbrechungen.",
+     "Beschreibe nonverbale Signale in einer Szene.",
+     "Schlage Wege zur Lösung einer Gesprächsstörung vor."
     ],
     "test": [
-     "Was heißt selektives Lesen?",
-     "Warum braucht jede Antwort einen Beleg?",
-     "Welche Leseweise nutzt man beim Überfliegen?",
-     "Wie erkennt man Meinung im Text?",
-     "Wozu dient die Überschrift?"
+     "Was bedeutet „Man kann nicht nicht kommunizieren“?",
+     "Welche zwei Aspekte hat jede Kommunikation?",
+     "Was signalisiert das Schweigen im Beispiel?",
+     "Was untersucht eine Gesprächsanalyse?",
+     "Was ist nonverbale Kommunikation?"
     ],
     "steps": [
-     "Bestimme zuerst den Aufgabentyp.",
-     "Suche dann nur die Stellen, die die Aufgabe verlangen.",
-     "Prüfe am Ende: Beleg, Ort im Text, eigene Worte."
+     "Beschreibe die Gesprächssituation.",
+     "Untersuche Inhalts- und Beziehungsebene.",
+     "Benenne Störungen und deren Ursachen.",
+     "Achtung: Körpersprache und Tonfall einbeziehen."
     ],
     "answers": [
-     "Gezieltes Auswählen passender Stellen.",
-     "Damit die Antwort prüfbar am Text bleibt.",
-     "Überfliegendes Lesen für Aufbau und Kernaussagen.",
-     "Als Wertung, wenn Wortwahl bewertet.",
-     "Sie bündelt den Absatzkern."
+     "Jedes Verhalten ist eine Botschaft.",
+     "Inhalts- und Beziehungsaspekt.",
+     "Ablehnung.",
+     "Verlauf, Redeanteile, Sprechakte, Störungen.",
+     "Kommunikation ohne Worte."
     ]
    }
   },
-  "eu-year-de-lower-10-narativ": {
+  "eu-year-de-lower-10-l03": {
    "de": {
-    "title": "Erzählen mit Spannung",
-    "theory": "Erzähltexte leben von Perspektive und Aufbau: Einstieg in die Szene, Steigerung, Höhepunkt, Ausklang. Die Prüfung verlangt einen geordneten Handlungsbogen mit treffenden Verben.",
-    "sample": "Schwach: „Es war spannend.“ Stark: „Als der Zug pfeifend in den Nebel glitt, schrieb Lena zum ersten Mal an ihren Bruder.“",
-    "worked": "Methode: Bauplan vorbereiten — Ort, Zeit, Figuren, Auslöser, Höhepunkt, Wendung, Ende — und erst dann schreiben.",
+    "title": "Textgebundene Erörterung: Aufbau",
+    "theory": "Bei der textgebundenen Erörterung setzt man sich mit einem Sachtext auseinander. Aufgabe 1: Einleitung und Wiedergabe der Argumentation des Textes (Thema, These, Argumente, Absicht). Aufgabe 2: eigene Auseinandersetzung – zustimmend, ablehnend oder abwägend – mit begründetem Fazit.",
+    "sample": "Ein Zeitungskommentar fordert ein Verbot von Smartphones an Schulen. Analyse: These, drei Argumente (Konzentration, Mobbing, Bewegung). Erörterung: Die Verfasserin übersieht, dass Smartphones auch Lernwerkzeuge sein können …",
+    "worked": "Erst wird der Text neutral analysiert, dann wird kritisch Stellung genommen – mit Bezug auf die Argumente des Textes.",
     "exercises": [
-     "Entwirf zu drei Themen einen Erzählbauplan.",
-     "Ersetze in fünf Sätzen schwache Verben.",
-     "Schreibe zwei Einstiege in die Szene.",
-     "Setze in einer Erzählung Tempo- und Ruhestellen.",
-     "Variiere eine Erzählung in zwei Perspektiven."
+     "Gib die Argumentation eines Kommentars wieder.",
+     "Bestimme These und Absicht eines Textes.",
+     "Formuliere ein Gegenargument zu einem Textargument.",
+     "Schreibe eine abwägende Stellungnahme.",
+     "Gliedere eine textgebundene Erörterung."
     ],
     "test": [
-     "Welche Teile hat der Bogen?",
-     "Warum sind starke Verben wirksam?",
-     "Was macht einen Szeneneinstieg lebendig?",
-     "Wozu dient eine Ruhestelle?",
-     "Was ändert die Perspektive?"
+     "Welche zwei Teile hat die Aufgabe?",
+     "Was gibt man im ersten Teil wieder?",
+     "Welche Positionen sind im zweiten Teil möglich?",
+     "Was fordert der Beispieltext?",
+     "Was übersieht die Verfasserin laut Erörterung?"
     ],
     "steps": [
-     "Notiere zuerst den Bauplan in Stichpunkten.",
-     "Schreibe den Höhepunkt zuerst als Kernszene.",
-     "Vergleiche deine Fassung mit dem Beispiel."
+     "Lies den Text und markiere These und Argumente.",
+     "Gib die Argumentation sachlich wieder.",
+     "Setze dich begründet mit ihr auseinander.",
+     "Achtung: Im zweiten Teil immer auf den Text Bezug nehmen."
     ],
     "answers": [
-     "Einstieg, Steigerung, Höhepunkt, Ausklang.",
-     "Sie zeigen Handlung statt nur Bewerten.",
-     "Ein konkreter Moment mit Sinnen.",
-     "Sie gibt Kontrast vor dem Höhepunkt.",
-     "Blickwinkel, Nähe und Wissen der Figur."
+     "Analyse und eigene Auseinandersetzung.",
+     "Thema, These, Argumente, Absicht.",
+     "Zustimmend, ablehnend, abwägend.",
+     "Ein Smartphone-Verbot an Schulen.",
+     "Smartphones als Lernwerkzeuge."
     ]
    }
   },
-  "eu-year-de-lower-10-poezie": {
+  "eu-year-de-lower-10-l04": {
    "de": {
-    "title": "Gedichte verstehen",
-    "theory": "Gedichte verdichten: Sprecher, Motive, Bilder und Klangform tragen die Aussage. Erst die Form lesen (Strophen, Reim), dann Bilder deuten, dann Thesen formulieren.",
-    "sample": "Schwach: „Das Gedicht ist schön.“ Stark: „Der Sprecher vergleicht den Abschied mit Herbstwind — das Naturbild trägt die Trauer.“",
-    "worked": "Methode: dreischrittig — Befund (Was steht?), Deutung (Wie wirkt es?), Thesen (Was will der Text?).",
+    "title": "Argumentationsstrukturen analysieren",
+    "theory": "Argumente können unterschiedlich gestützt sein: Faktenargument (Statistik), Autoritätsargument (Experte), normatives Argument (Werte), Analogieargument (Vergleich), indirektes Argument (Widerlegung der Gegenseite). Wir prüfen, ob Argumente stichhaltig sind oder Scheinargumente (Verallgemeinerung, Polemik).",
+    "sample": "„Alle Jugendlichen sind handysüchtig, das weiß doch jeder.“ – „Laut einer Studie von 2024 nutzen 92 % der 12- bis 19-Jährigen täglich ihr Smartphone.“",
+    "worked": "Satz 1 ist ein Scheinargument (Verallgemeinerung, „das weiß jeder“). Satz 2 ist ein Faktenargument, allerdings belegt tägliche Nutzung noch keine Sucht.",
     "exercises": [
-     "Bestimme Strophen und Reimschema zweier Gedichte.",
-     "Benenne in fünf Versen die Kernbilder.",
-     "Formuliere zu drei Gedichten je eine These.",
-     "Vergleiche zwei Naturbilder in ihrer Wirkung.",
-     "Paraphrasiere ein Gedicht in Prosa."
+     "Bestimme die Argumenttypen in einem Kommentar.",
+     "Entlarve drei Scheinargumente.",
+     "Prüfe, ob eine Statistik die These wirklich stützt.",
+     "Formuliere zu einer These je ein Fakten- und ein normatives Argument.",
+     "Bewerte die Überzeugungskraft eines Textes."
     ],
     "test": [
-     "Was gehört zur Struktur?",
-     "Wie deutet man ein Bild?",
-     "Was ist eine These zum Gedicht?",
-     "Wozu dient der Vergleich zweier Bilder?",
-     "Was leistet die Paraphrase?"
+     "Was ist ein Autoritätsargument?",
+     "Was ist ein normatives Argument?",
+     "Warum ist Satz 1 ein Scheinargument?",
+     "Was belegt die Statistik nicht?",
+     "Was ist ein Analogieargument?"
     ],
     "steps": [
-     "Erfasse zuerst Form: Strophen, Verse, Reim.",
-     "Deute dann zentrale Bilder mit Beleg.",
-     "Formuliere zuletzt die These in einem Satz."
+     "Bestimme These und Argumente.",
+     "Ordne jedem Argument einen Typ zu.",
+     "Prüfe Stichhaltigkeit und Logik.",
+     "Achtung: Eine Statistik muss genau zur Behauptung passen."
     ],
     "answers": [
-     "Sprecher, Motive, Bilder, Klangform.",
-     "Vom Beleg zur Wirkung — nicht raten.",
-     "Eine straffe Aussage über den Text.",
-     "Sie zeigt unterschiedliche Wirkweisen.",
-     "Sie trennt Inhalt von Gestalt."
+     "Ein Argument, das sich auf Experten stützt.",
+     "Ein Argument, das sich auf Werte beruft.",
+     "Es verallgemeinert ohne Beleg.",
+     "Eine Sucht.",
+     "Ein Argument mit einem Vergleich."
     ]
    }
   },
-  "eu-year-de-lower-10-dialog": {
+  "eu-year-de-lower-10-l05": {
    "de": {
-    "title": "Dialoge und Gesprächsregeln",
-    "theory": "Dialoge zeigen Figuren durch Sprache: Tempo, Anrede, Unterbrechungen. In Prüfungen gilt: direkte Rede korrekt setzen und Gesprächsbeiträge sachlich auswerten.",
-    "sample": "Schwach: „Sie reden miteinander.“ Stark: „Ihr Absatzbruch zeigt Missmut: „Ich habe gesagt: nein“, wirft sie dazwischen.“",
-    "worked": "Methode: Gesprächsausschnitt markieren, Sprecherwechsel ordnen, dann Rede und Verhalten vergleichen.",
+    "title": "Einen Essay oder Kommentar verfassen",
+    "theory": "Ein Kommentar bezieht pointiert Stellung; ein Essay ist eine freiere, gedanklich offene Auseinandersetzung mit einem Thema, oft mit persönlichem Einstieg, Gedankensprüngen, Beispielen und einem nachdenklichen Schluss. Beide verlangen Argumentation und bewusste sprachliche Gestaltung.",
+    "sample": "Essay-Anfang: „Neulich saß ich im Zug, und niemand sprach. Zwanzig Menschen, zwanzig Bildschirme. Sind wir einsamer geworden – oder nur anders verbunden?“",
+    "worked": "Der persönliche Einstieg, die Antithese und die offene Frage eröffnen ein Nachdenken statt einer fertigen These.",
     "exercises": [
-     "Setze in fünf Beispielen direkte Rede korrekt.",
-     "Ordne einen Gesprächsausschnitt nach Sprechern.",
-     "Deute in drei Dialogen die Unterbrechungen.",
-     "Formuliere Gesprächsregeln für die Diskussion.",
-     "Schreibe einen Kurzdialog zu einer Kausalität."
+     "Schreibe einen Kommentar zu einer Schulfrage.",
+     "Formuliere einen persönlichen Essay-Einstieg.",
+     "Vergleiche Kommentar und Essay.",
+     "Schreibe einen nachdenklichen Schluss.",
+     "Verfasse einen kurzen Essay."
     ],
     "test": [
-     "Was zeigen Dialoge über Figuren?",
-     "Wie setzt man direkte Rede?",
-     "Was signalisiert eine Unterbrechung?",
-     "Wozu dienen Gesprächsregeln?",
-     "Was macht einen Dialog echt?"
+     "Was unterscheidet Essay und Kommentar?",
+     "Wie beginnt ein Essay oft?",
+     "Welche Frage stellt der Beispielessay?",
+     "Welches Stilmittel enthält „zwanzig Menschen, zwanzig Bildschirme“?",
+     "Wie endet ein Essay oft?"
     ],
     "steps": [
-     "Markiere zuerst Sprecherwechsel farbig.",
-     "Analysiere dann Wortwahl und Tempo.",
-     "Deute zuletzt die Beziehung der Sprecher."
+     "Wähle ein Thema und einen Einstieg.",
+     "Entfalte Gedanken mit Beispielen und Argumenten.",
+     "Gestalte bewusst Sprache und Schluss.",
+     "Achtung: Auch ein Essay braucht einen roten Faden."
     ],
     "answers": [
-     "Sprache, Tempo, Anrede, Verhalten.",
-     "Anführungszeichen, Doppelschreibung, Komma.",
-     "Zwang, Emotion, Macht.",
-     "Sie halten die Diskussion fair.",
-     "Konkrete Konflikte und Eigenart."
+     "Der Essay ist freier und offener.",
+     "Mit einer persönlichen Beobachtung.",
+     "Ob wir einsamer oder anders verbunden sind.",
+     "Parallelismus.",
+     "Nachdenklich oder offen."
     ]
    }
   },
-  "eu-year-de-lower-10-vocabular": {
+  "eu-year-de-lower-10-l06": {
    "de": {
-    "title": "Wortschatz gezielt aufbauen",
-    "theory": "Sprachliche Mittel sind Werkzeuge: Konnektoren ordnen Gedanken, präzise Verben ersetzen Macher-Wörter, Fachbegriffe der Textsorten zeigen Können. Die Prüfung lobt Präzision, nicht Aufblähung.",
-    "sample": "Schwach: „sehr gut, toll, richtig cool.“ Stark: „überzeugend, treffend, schlüssig — jeder Satz tritt begründet auf.“",
-    "worked": "Methode: Wortfelder pflegen — für Ursache, Vergleich, Bewertung je drei starke Konnektoren bereithalten.",
+    "title": "Dürrenmatt: „Der Besuch der alten Dame“",
+    "theory": "In Friedrich Dürrenmatts „tragischer Komödie“ (1956) kehrt die Milliardärin Claire Zachanassian in die verarmte Kleinstadt Güllen zurück. Sie bietet eine Milliarde für den Tod Alfred Ills, der sie einst verraten hat. Die Bürger lehnen empört ab – kaufen aber zunehmend auf Kredit ein.",
+    "sample": "Die neuen gelben Schuhe der Bürger zeigen: Sie rechnen bereits mit dem Geld und damit mit Ills Tod.",
+    "worked": "Das Requisit (gelbe Schuhe) entlarvt die Käuflichkeit der Moral, ohne dass es ausgesprochen wird.",
     "exercises": [
-     "Ersetze in zehn Sätzen schwache Verben.",
-     "Sortiere fünfzehn Konnektoren nach Funktion.",
-     "Tausche in einem Text vier Füllwörter aus.",
-     "Präge dir drei Synonyme für „wichtig“ ein.",
-     "Prüfe einen Text auf Wiederholungen."
+     "Fasse die Handlung des Dramas zusammen.",
+     "Charakterisiere Claire Zachanassian.",
+     "Untersuche die Wandlung Alfred Ills.",
+     "Erkläre die Bedeutung der gelben Schuhe.",
+     "Erörtere: Wer trägt Schuld an Ills Tod?"
     ],
     "test": [
-     "Was leisten Konnektoren?",
-     "Warum sind genaue Verben stärker?",
-     "Wie vermeidet man Wiederholung?",
-     "Was sind Füllwörter?",
-     "Wozu dient ein Wortfeld?"
+     "Wann erschien das Drama?",
+     "Was bietet Claire den Güllenern?",
+     "Warum will sie Ills Tod?",
+     "Was zeigen die gelben Schuhe?",
+     "Wie nennt Dürrenmatt sein Stück?"
     ],
     "steps": [
-     "Sammle Konnektoren in drei Funktionen.",
-     "Ersetze dann Wortwiederholungen gezielt.",
-     "Lies laut: das Ohr findet Stockungen."
+     "Kläre Figuren und Ausgangslage.",
+     "Verfolge, wie sich das Verhalten der Bürger ändert.",
+     "Deute Symbole und Requisiten.",
+     "Achtung: Dürrenmatt zeigt die Gemeinschaft, nicht nur Einzelne, als schuldig."
     ],
     "answers": [
-     "Sie verbinden Gedanken sichtbar.",
-     "Sie zeigen Handlung und Grad genau.",
-     "Durch Synonyme und Umformulierungen.",
-     "Wörter ohne Information.",
-     "Er hält Alternativen bereit."
+     "1956.",
+     "Eine Milliarde für Ills Tod.",
+     "Er hat sie einst verraten.",
+     "Die Bürger rechnen mit dem Geld.",
+     "Eine tragische Komödie."
     ]
    }
   },
-  "eu-year-de-lower-10-exprimare": {
+  "eu-year-de-lower-10-l07": {
    "de": {
-    "title": "Academischer Schreibstil",
-    "theory": "Prüfungsdeutsch ist akademisch ohne Blähe: genaue Begriffe, belegte Aussagen, Sätze, deren Gliederung die Argumentlogik zeigt. Jeder Satz erfüllt eine Funktion: behaupten, belegen, überleiten.",
-    "sample": "Schwach: „Der Autor macht irgendwie alles traurig.“ Stark: „Die Wiederholung des Abschiedsmotivs in den Strophen 2 und 4 trägt die Trauer des Sprechers — belegt durch die Parallelverse.“",
-    "worked": "Methode: vage Formulierung ersetzen durch benanntes Mittel, Beleg anfügen, Wirkung als Aussage über die Wirkung auf die Lesenden formulieren.",
+    "title": "Tragikomödie und Groteske",
+    "theory": "Dürrenmatt meinte, unsere Welt lasse sich nur noch mit der Komödie fassen. Die Groteske verbindet Komisches und Grauenhaftes, Übertreibung und Verzerrung, sodass das Lachen im Hals stecken bleibt. Typisch: groteske Figuren (Claires Prothesen, ihr Gefolge), Verfremdung, schlimmstmögliche Wendung.",
+    "sample": "Claire reist mit einem Sarg, einem schwarzen Panther und zwei blinden Eunuchen an – eine absurde, lächerliche und zugleich bedrohliche Szene.",
+    "worked": "Die Übertreibung wirkt komisch, kündigt aber das tödliche Ende an – typisch grotesk.",
     "exercises": [
-     "Schreibe fünf vage Analysesätze um.",
-     "Kalibriere fünf Aussagen mit abgestuften Verben.",
-     "Verwandle drei Nominalkonstruktionen zurück.",
-     "Prüfe die Nebensatzstruktur von vier Sätzen.",
-     "Kennzeichne die Funktion jedes Satzes."
+     "Finde groteske Elemente im Drama.",
+     "Erkläre den Begriff „schlimmstmögliche Wendung“.",
+     "Vergleiche Tragödie, Komödie und Tragikomödie.",
+     "Untersuche die Wirkung einer grotesken Szene.",
+     "Schreibe eine eigene groteske Szene."
     ],
     "test": [
-     "Was macht den Stil prüfbar?",
-     "Warum präferieren wir Verbkonstruktionen?",
-     "Wie kalibriert man Aussagen?",
-     "Was muss jeder Satz leisten?",
-     "Wie spiegelt der Nebensatz die Logik?"
+     "Was ist eine Groteske?",
+     "Was ist eine Tragikomödie?",
+     "Womit reist Claire an?",
+     "Warum bleibt das Lachen im Hals stecken?",
+     "Was meinte Dürrenmatt über die Komödie?"
     ],
     "steps": [
-     "Lies Theorie und Beispiel schwach-stark.",
-     "Schreibe einen Satz um und halte den Beleg fest.",
-     "Vergleiche mit dem starken Beispiel."
+     "Suche Übertreibungen und Verzerrungen.",
+     "Prüfe die Verbindung von Komik und Schrecken.",
+     "Erkläre die Wirkung auf das Publikum.",
+     "Achtung: Groteske ist mehr als nur lustig."
     ],
     "answers": [
-     "Jeder Satz behauptet, belegt oder überleitet.",
-     "Verben tragen Handlung; Nominalisierung versteckt.",
-     "Mit Verben, deren Kraft zum Beleg passt.",
-     "Thema, These, Beleg, Überleitung, Schluss.",
-     "Gliedersätze stellen Ursache und Wirkung dorthin."
+     "Verbindung von Komischem und Grauenhaftem.",
+     "Ein Stück mit tragischen und komischen Elementen.",
+     "Mit Sarg, Panther und Gefolge.",
+     "Weil das Komische zugleich bedrohlich ist.",
+     "Nur sie könne unsere Welt fassen."
     ]
    }
   },
-  "eu-year-de-lower-10-redactare": {
+  "eu-year-de-lower-10-l08": {
    "de": {
-    "title": "Aufsätze planen und schreiben",
-    "theory": "Der Aufsatz hat Architektur: Einleitung mit Begriff und These, Hauptteil mit Belegen, Schluss mit Gewicht. Planung halbiert die Schreibzeit, weil die Gedanken schon geordnet sind.",
-    "sample": "Schwach: lose Sätze hintereinander. Stark: These — Beleg — Deutung — Überleitung, viermal wiederholt, dann Schluss, der die These aufhebt.",
-    "worked": "Methode: Dreispaltiger Entwurf (Behauptung, Beleg, Deutung) als Tabelle, dann fließend ausformulieren.",
+    "title": "Offenes und geschlossenes Drama: Büchners „Woyzeck“",
+    "theory": "Das geschlossene Drama (klassisch) hat fünf Akte, Einheit von Ort, Zeit und Handlung und eine gehobene Sprache. Das offene Drama besteht aus lose verbundenen Szenen, wechselnden Orten und Alltagssprache. Georg Büchners Fragment „Woyzeck“ (1836/37) gilt als Musterbeispiel: Ein armer Soldat wird ausgebeutet, gedemütigt und tötet seine Geliebte Marie.",
+    "sample": "Der Doktor setzt Woyzeck auf eine Erbsendiät für ein Experiment; der Hauptmann belehrt ihn über Moral – beide behandeln ihn als Objekt.",
+    "worked": "Büchner zeigt die sozialen Ursachen von Woyzecks Tat: Armut, Ausbeutung und Demütigung.",
     "exercises": [
-     "Entwirf zwei Tabellenentwürfe zu Themen.",
-     "Schreibe eine Einleitung mit These.",
-     "Verbinde zwei Belege mit Deutungen.",
-     "Schreibe einen Schluss, der aufwiegt.",
-     "Gegenlese einen Text auf Architektur."
+     "Vergleiche offenes und geschlossenes Drama in einer Tabelle.",
+     "Untersuche eine Szene aus „Woyzeck“.",
+     "Erkläre, warum Woyzeck ein Fragment ist.",
+     "Diskutiere die Schuldfrage.",
+     "Charakterisiere den Doktor."
     ],
     "test": [
-     "Welche Teile hat der Aufsatz?",
-     "Warum zuerst planen?",
-     "Was trägt ein Hauptteil?",
-     "Was leistet der Schluss?",
-     "Was prüft die Gegenlese?"
+     "Was kennzeichnet das geschlossene Drama?",
+     "Was kennzeichnet das offene Drama?",
+     "Wer schrieb „Woyzeck“?",
+     "Wen tötet Woyzeck?",
+     "Was macht der Doktor mit Woyzeck?"
     ],
     "steps": [
-     "Skizziere die Tabelle mit drei Spalten.",
-     "Fülle zuerst Belege, dann Behauptungen.",
-     "Formuliere zuletzt den Schluss."
+     "Prüfe Aufbau, Ort, Zeit und Sprache.",
+     "Ordne das Drama der offenen oder geschlossenen Form zu.",
+     "Deute den Zusammenhang von Form und Inhalt.",
+     "Achtung: Die Szenenfolge von „Woyzeck“ ist nicht eindeutig überliefert."
     ],
     "answers": [
-     "Einleitung, Hauptteil, Schluss.",
-     "Sie ordnet die Gedanken vor dem Schreiben.",
-     "Beleg und Deutung im Wechsel.",
-     "Er hebt die These und öffnet den Blick.",
-     "Ob Architektur und Belege stimmen."
+     "Fünf Akte, Einheit von Ort, Zeit und Handlung.",
+     "Lose Szenen, wechselnde Orte, Alltagssprache.",
+     "Georg Büchner.",
+     "Marie.",
+     "Er benutzt ihn für ein Experiment."
     ]
    }
   },
-  "eu-year-de-lower-10-interpretare": {
+  "eu-year-de-lower-10-l09": {
    "de": {
-    "title": "Texte interpretieren",
-    "theory": "Interpretation verbindet Befund und Deutung: Ausgang vom Text, genau benannte Mittel, Wirkung an der Lesenden geprüft, Thesen im Schluss gewogen.",
-    "sample": "Schwach: „Ich finde den Text traurig.“ Stark: „Die kurzen Sätze des Beginns verlangsamen das Tempo und tragen die Schwere des Abschieds.“",
-    "worked": "Methode: vier Schritte — Textüberblick, Analyse der Gestaltungsmittel, Deutung der Wirkung, bewertendes Fazit.",
+    "title": "Trümmerliteratur: Wolfgang Borchert",
+    "theory": "Nach 1945 schrieben junge Autoren über Krieg, Zerstörung und Neuanfang („Trümmerliteratur“, „Kahlschlag“). Kennzeichen: knappe, schmucklose Sprache, Alltagsgeschehen, Kurzgeschichten. Wolfgang Borchert schrieb z. B. „Das Brot“ (1946) und „Nachts schlafen die Ratten doch“ (1947).",
+    "sample": "„Das Brot“: Eine Frau ertappt ihren Mann nachts in der Küche, wo er heimlich Brot gegessen hat. Er lügt. Am nächsten Abend schiebt sie ihm eine Scheibe ihres Brotes zu.",
+    "worked": "Hunger der Nachkriegszeit und eine stille Geste der Liebe: Die Frau schont den Mann, statt ihn bloßzustellen.",
     "exercises": [
-     "Analysiere den Aufbau zweier Texte.",
-     "Benenne in jedem Absatz ein Gestaltungsmittel.",
-     "Deute die Wirkung dreier Mittel.",
-     "Schreibe zu einem Text ein Fazit.",
-     "Vergleiche zwei Interpretationen."
+     "Untersuche Merkmale der Trümmerliteratur in einer Kurzgeschichte.",
+     "Deute die Geste der Frau in „Das Brot“.",
+     "Erkläre den Begriff „Kahlschlag“.",
+     "Recherchiere die Lebenssituation 1946.",
+     "Schreibe einen inneren Monolog der Frau."
     ],
     "test": [
-     "Was trennt Zusammenfassung und Interpretation?",
-     "Wozu benennt man Mittel?",
-     "Wie prüft man Wirkung?",
-     "Was trägt das Fazit?",
-     "Wozu dient der Vergleich?"
+     "Was ist Trümmerliteratur?",
+     "Wer schrieb „Das Brot“?",
+     "Was tut der Mann nachts?",
+     "Wie reagiert die Frau am nächsten Abend?",
+     "Welche Sprache ist typisch?"
     ],
     "steps": [
-     "Lies zuerst ganz, dann absatzweise.",
-     "Sammle Mittel mit Belegstelle.",
-     "Formuliere Wirkungen in ganzen Sätzen."
+     "Kläre den historischen Hintergrund.",
+     "Untersuche Sprache und Handlung.",
+     "Deute die Botschaft der Geschichte.",
+     "Achtung: Das Unausgesprochene ist oft das Wichtigste."
     ],
     "answers": [
-     "Interpretation deutet die Gestaltung.",
-     "Sie machen Deutung prüfbar.",
-     "Am Beleg und am Lesereffekt.",
-     "Gewichtung der Befunde.",
-     "Er zeigt Stärken und Grenzen."
+     "Literatur über Krieg, Zerstörung und Neuanfang nach 1945.",
+     "Wolfgang Borchert.",
+     "Er isst heimlich Brot.",
+     "Sie schiebt ihm eine Scheibe ihres Brotes zu.",
+     "Knapp und schmucklos."
     ]
    }
   },
-  "eu-year-de-lower-10-verificare": {
+  "eu-year-de-lower-10-l10": {
    "de": {
-    "title": "Gegenlesen wie Korrektor",
-    "theory": "Gegenlesen ist Technik: erst Inhalt gegen die Arbeitsaufträge, dann Sprachrichtigkeit (Satzbau, Zeiten, Rechtschreibung), dann Form (Absätze, Lesbarkeit). Ein letzter Blick rettet Punkte.",
-    "sample": "Schwach: abgeben, sobald fertig. Stark: drei Durchgänge — Aufgabencheck, Sprachcheck, Formcheck — mit luftiger Handschrift und klaren Absätzen.",
-    "worked": "Methode: Checkliste von sieben Punkten laut abarbeiten; laut lesen zeigt Brüche, das Auge übersieht sie.",
+    "title": "Erzähltechniken: innerer Monolog und erlebte Rede",
+    "theory": "Moderne Erzählungen geben Gedanken auf verschiedene Weise wieder: Gedankenbericht (Er dachte, dass …), erlebte Rede (3. Person, Präteritum: Morgen würde er es ihr sagen. Würde sie lachen?), innerer Monolog (1. Person, Präsens: Morgen sag ich es ihr. Lacht sie?), Bewusstseinsstrom (assoziativ, ohne Ordnung).",
+    "sample": "Erlebte Rede: Sie stand am Fenster. Warum rief er nicht an? Hatte sie etwas Falsches gesagt?",
+    "worked": "Dritte Person und Präteritum, aber die Fragen geben die Gedanken der Figur unmittelbar wieder – erlebte Rede.",
     "exercises": [
-     "Prüfe drei Probeaufgaben gegen Arbeitsaufträge.",
-     "Suche in zehn Sätzen Zeitformfehler.",
-     "Setze fehlende Kommas in fünf Sätzen.",
-     "Prüfe Absätze auf Einheit und Übergang.",
-     "Lies einen Text laut und markiere Brüche."
+     "Bestimme die Technik in drei Textauszügen.",
+     "Wandle erlebte Rede in einen inneren Monolog um.",
+     "Schreibe einen Bewusstseinsstrom.",
+     "Erkläre die Wirkung der erlebten Rede.",
+     "Vergleiche Gedankenbericht und innerer Monolog."
     ],
     "test": [
-     "Welche drei Durchgänge gibt es?",
-     "Warum laut lesen?",
-     "Was prüft der Sprachcheck?",
-     "Was gehört zum Formcheck?",
-     "Was rettet im letzten Blick Punkte?"
+     "Was ist erlebte Rede?",
+     "Was ist ein innerer Monolog?",
+     "Welche Technik zeigt das Beispiel?",
+     "Was ist ein Bewusstseinsstrom?",
+     "Welche Wirkung hat der innere Monolog?"
     ],
     "steps": [
-     "Prüfe zuerst die Arbeitsaufträge.",
-     "Lies dann laut und behebe Sprachfehler.",
-     "Prüfe zuletzt Form und Lesbarkeit."
+     "Prüfe Person und Tempus.",
+     "Prüfe, ob Gedanken unmittelbar wiedergegeben werden.",
+     "Bestimme die Technik und ihre Wirkung.",
+     "Achtung: Erlebte Rede hat keine Anführungszeichen."
     ],
     "answers": [
-     "Aufgaben, Sprache, Form.",
-     "Das Ohr entdeckt Brüche, das Auge übersieht sie.",
-     "Satzbau, Zeiten, Rechtschreibung, Zeichensetzung.",
-     "Absätze, Handschrift, Lesbarkeit.",
-     "Erfüllte Arbeitsaufträge und klare Gliederung."
+     "Gedanken in 3. Person und Präteritum.",
+     "Gedanken in 1. Person und Präsens.",
+     "Erlebte Rede.",
+     "Assoziative, ungeordnete Gedankenwiedergabe.",
+     "Große Nähe zur Figur."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l11": {
+   "de": {
+    "title": "Einen Roman analysieren",
+    "theory": "Bei einem Roman untersuchen wir Handlungsaufbau, Figuren und Figurenkonstellation, Erzählinstanz, Zeitgestaltung, Raum, Leitmotive und Sprache. Wir verbinden die Analyse mit dem historischen Kontext und Deutungsfragen. Ein Lesetagebuch und Kapitelübersichten helfen.",
+    "sample": "Ein Gegenwartsroman erzählt die Geschichte eines Jugendlichen in zwei Zeitebenen: heute (Präsens) und in Rückblenden (Präteritum). Ein wiederkehrendes Motiv ist ein zerbrochener Kompass.",
+    "worked": "Zwei Zeitebenen verbinden Gegenwart und Vergangenheit; das Leitmotiv Kompass steht für Orientierungslosigkeit.",
+    "exercises": [
+     "Erstelle eine Kapitelübersicht.",
+     "Untersuche die Zeitebenen eines Romans.",
+     "Deute ein Leitmotiv.",
+     "Analysiere eine Schlüsselstelle.",
+     "Verfasse eine Rezension."
+    ],
+    "test": [
+     "Was untersucht man bei einem Roman?",
+     "Was ist ein Leitmotiv?",
+     "Wofür steht der Kompass?",
+     "Wie viele Zeitebenen hat der Beispielroman?",
+     "Warum ist der Kontext wichtig?"
+    ],
+    "steps": [
+     "Verschaffe dir einen Überblick über Handlung und Aufbau.",
+     "Untersuche Figuren, Erzähler, Zeit und Motive.",
+     "Deute im Zusammenhang und mit Belegen.",
+     "Achtung: Schlüsselstellen genau mit Seitenangaben zitieren."
+    ],
+    "answers": [
+     "Aufbau, Figuren, Erzähler, Zeit, Raum, Motive, Sprache.",
+     "Ein wiederkehrendes bedeutungsvolles Element.",
+     "Für Orientierungslosigkeit.",
+     "Zwei.",
+     "Er erklärt Hintergründe der Handlung."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l12": {
+   "de": {
+    "title": "Exilliteratur",
+    "theory": "Nach 1933 mussten viele Autoren Deutschland verlassen, weil sie verfolgt wurden (z. B. Thomas Mann, Bertolt Brecht, Anna Seghers). Im Exil schrieben sie über Heimatverlust, Verfolgung und Widerstand. Anna Seghers’ Roman „Das siebte Kreuz“ (1942) erzählt von sieben Häftlingen, die aus einem KZ fliehen.",
+    "sample": "Von sieben Geflohenen wird nur einer nicht gefasst; das siebte Kreuz, an dem er hängen sollte, bleibt leer – ein Zeichen der Hoffnung.",
+    "worked": "Das leere Kreuz ist Symbol dafür, dass das System nicht allmächtig ist.",
+    "exercises": [
+     "Recherchiere drei Exilautoren und ihre Fluchtorte.",
+     "Deute das Symbol des siebten Kreuzes.",
+     "Untersuche ein Exilgedicht.",
+     "Erkläre, warum Autoren fliehen mussten.",
+     "Vergleiche Exil- und Trümmerliteratur."
+    ],
+    "test": [
+     "Was ist Exilliteratur?",
+     "Nenne zwei Exilautoren.",
+     "Wer schrieb „Das siebte Kreuz“?",
+     "Wofür steht das leere Kreuz?",
+     "Seit wann flohen viele Autoren?"
+    ],
+    "steps": [
+     "Kläre den historischen Hintergrund (ab 1933).",
+     "Untersuche Themen wie Heimatverlust und Widerstand.",
+     "Deute Symbole im Zusammenhang.",
+     "Achtung: Biografie und Werk verbinden, aber nicht gleichsetzen."
+    ],
+    "answers": [
+     "Literatur verfolgter Autoren im Ausland.",
+     "Thomas Mann, Bertolt Brecht.",
+     "Anna Seghers.",
+     "Für Hoffnung und die Grenzen der Macht.",
+     "Seit 1933."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l13": {
+   "de": {
+    "title": "Literaturverfilmungen analysieren",
+    "theory": "Bei einer Literaturverfilmung vergleichen wir Buch und Film: Handlung (Kürzungen, Ergänzungen), Figuren, Erzählweise (Off-Stimme statt Erzähler), filmische Mittel (Einstellungsgröße, Perspektive, Schnitt, Licht, Musik). Wir bewerten, ob die Umsetzung angemessen ist.",
+    "sample": "Im Roman wird der innere Konflikt der Figur in langen Gedankenpassagen geschildert; der Film zeigt ihn durch eine Nahaufnahme, Stille und ein langsames Zoomen.",
+    "worked": "Filmische Mittel ersetzen den Erzähler: Bilder und Ton übernehmen die Funktion der Gedankenwiedergabe.",
+    "exercises": [
+     "Vergleiche eine Schlüsselszene in Buch und Film.",
+     "Bestimme filmische Mittel in einer Sequenz.",
+     "Erstelle ein Sequenzprotokoll.",
+     "Bewerte eine Kürzung im Film.",
+     "Schreibe eine Filmkritik."
+    ],
+    "test": [
+     "Was vergleicht man bei einer Verfilmung?",
+     "Was ersetzt im Film den Erzähler?",
+     "Wie zeigt der Film den inneren Konflikt?",
+     "Was ist ein Sequenzprotokoll?",
+     "Was ist eine Off-Stimme?"
+    ],
+    "steps": [
+     "Wähle eine Szene in Buch und Film.",
+     "Vergleiche Handlung, Figuren und Erzählweise.",
+     "Analysiere filmische Mittel und bewerte.",
+     "Achtung: Ein Film ist eine eigene Deutung, keine bloße Kopie."
+    ],
+    "answers": [
+     "Handlung, Figuren, Erzählweise, filmische Mittel.",
+     "Bilder, Ton, Off-Stimme.",
+     "Mit Nahaufnahme, Stille und Zoom.",
+     "Eine Übersicht über Abschnitte und Mittel eines Films.",
+     "Eine Erzählstimme aus dem Hintergrund."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l14": {
+   "de": {
+    "title": "Nachkriegslyrik: Günter Eichs „Inventur“",
+    "theory": "In „Inventur“ (1945/47) zählt ein lyrisches Ich, offenbar ein Kriegsgefangener, seinen wenigen Besitz auf: „Dies ist meine Mütze, / dies ist mein Mantel …“. Die karge Sprache ohne Schmuck ist typisch für die „Kahlschlag“-Lyrik nach 1945.",
+    "sample": "Die Bleistiftmine liebt das Ich am meisten: „Tags schreibt sie mir Verse, / die nachts ich erdacht.“",
+    "worked": "Die Anaphern („dies ist …“) und die nüchterne Aufzählung zeigen Verlust und Neuanfang; die Mine steht für die Kraft der Sprache.",
+    "exercises": [
+     "Untersuche Sprache und Form von „Inventur“.",
+     "Erkläre die Bedeutung der Bleistiftmine.",
+     "Schreibe eine eigene Inventur deiner wichtigsten Dinge.",
+     "Vergleiche mit einem Gedicht vor 1945.",
+     "Erkläre, warum man von „Kahlschlag-Lyrik“ spricht."
+    ],
+    "test": [
+     "Wer schrieb „Inventur“?",
+     "Wer spricht im Gedicht?",
+     "Welches rhetorische Mittel prägt das Gedicht?",
+     "Was liebt das Ich am meisten?",
+     "Warum ist die Sprache so karg?"
+    ],
+    "steps": [
+     "Lies das Gedicht und erfasse die Situation.",
+     "Untersuche Wiederholungen und Wortwahl.",
+     "Deute die Gegenstände im historischen Kontext.",
+     "Achtung: Form und Aussage zusammendenken."
+    ],
+    "answers": [
+     "Günter Eich.",
+     "Ein Kriegsgefangener.",
+     "Die Anapher.",
+     "Die Bleistiftmine.",
+     "Sie spiegelt Verlust und Neuanfang."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l15": {
+   "de": {
+    "title": "Politische Lyrik",
+    "theory": "Politische Gedichte kritisieren gesellschaftliche Zustände, mahnen oder rufen zum Handeln auf. Beispiele reichen von Heinrich Heine über Bertolt Brecht bis zur Gegenwart (Poetry Slam). Wir untersuchen Anlass, Kritik, Adressat und sprachliche Mittel wie Ironie, Appell und Kontrast.",
+    "sample": "Brecht, „Fragen eines lesenden Arbeiters“: „Wer baute das siebentorige Theben? / In den Büchern stehen die Namen von Königen.“",
+    "worked": "Die Fragen entlarven, dass Geschichte nur von Herrschern erzählt wird, obwohl die einfachen Menschen sie getragen haben.",
+    "exercises": [
+     "Untersuche Anlass und Kritik eines politischen Gedichts.",
+     "Erkläre die Funktion der Fragen bei Brecht.",
+     "Finde Ironie in einem politischen Gedicht.",
+     "Vergleiche ein historisches und ein aktuelles Gedicht.",
+     "Schreibe einen eigenen Slam-Text."
+    ],
+    "test": [
+     "Was will politische Lyrik?",
+     "Wer schrieb „Fragen eines lesenden Arbeiters“?",
+     "Was kritisieren die Fragen?",
+     "Was ist Ironie?",
+     "Nenne eine moderne Form politischer Lyrik."
+    ],
+    "steps": [
+     "Kläre den Anlass und den Adressaten.",
+     "Untersuche, was kritisiert wird und wie.",
+     "Bewerte die Wirkung heute.",
+     "Achtung: Ironie meint das Gegenteil des Gesagten."
+    ],
+    "answers": [
+     "Kritisieren, mahnen, aufrufen.",
+     "Bertolt Brecht.",
+     "Dass Geschichte nur von Herrschern erzählt wird.",
+     "Man sagt das Gegenteil des Gemeinten.",
+     "Poetry Slam."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l16": {
+   "de": {
+    "title": "Gedichtvergleich",
+    "theory": "Beim Gedichtvergleich werden zwei Gedichte zu einem gemeinsamen Thema (z. B. Natur, Stadt, Liebe) untersucht. Man analysiert zuerst das erste Gedicht ausführlich, dann das zweite im Vergleich (Gemeinsamkeiten, Unterschiede) und berücksichtigt Epochen. Ein Fazit fasst zusammen.",
+    "sample": "Ein romantisches Mondgedicht zeigt Natur als Ort der Sehnsucht; ein modernes Gedicht beschreibt den Mond neben Leuchtreklamen als bedeutungslos.",
+    "worked": "Gleiches Motiv, unterschiedliche Haltung: Sehnsucht (Romantik) vs. Entzauberung (Moderne).",
+    "exercises": [
+     "Vergleiche zwei Gedichte zum Thema Stadt.",
+     "Erstelle eine Vergleichstabelle.",
+     "Formuliere Überleitungen für den Vergleich.",
+     "Beziehe Epochenmerkmale ein.",
+     "Schreibe ein Fazit."
+    ],
+    "test": [
+     "Wie geht man beim Gedichtvergleich vor?",
+     "Was steht im Fazit?",
+     "Welche Haltung zeigt das romantische Gedicht?",
+     "Wie wirkt der Mond im modernen Gedicht?",
+     "Warum bezieht man Epochen ein?"
+    ],
+    "steps": [
+     "Analysiere das erste Gedicht.",
+     "Untersuche das zweite im Vergleich.",
+     "Fasse Gemeinsamkeiten und Unterschiede zusammen.",
+     "Achtung: Vergleichskriterien klar benennen."
+    ],
+    "answers": [
+     "Erst ein Gedicht analysieren, dann vergleichen.",
+     "Gemeinsamkeiten, Unterschiede, Ergebnis.",
+     "Sehnsucht.",
+     "Bedeutungslos, entzaubert.",
+     "Sie erklären Unterschiede."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l17": {
+   "de": {
+    "title": "Aufklärung und Sturm und Drang",
+    "theory": "Die Aufklärung (etwa 1720–1800) setzte auf Vernunft, Toleranz und Mündigkeit („Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen!“ – Kant, 1784). Der Sturm und Drang (etwa 1767–1785) betonte dagegen Gefühl, Genie und Freiheit (Goethes „Werther“, Schillers „Die Räuber“).",
+    "sample": "Lessings „Nathan der Weise“ (Toleranz) steht für die Aufklärung; Goethes „Die Leiden des jungen Werthers“ (1774) für die Gefühlsbetonung des Sturm und Drang.",
+    "worked": "Die Epochen reagieren aufeinander: Der Sturm und Drang ergänzt die Vernunft um Gefühl und Leidenschaft.",
+    "exercises": [
+     "Ordne Werke den Epochen zu.",
+     "Erkläre Kants Definition der Aufklärung.",
+     "Vergleiche Aufklärung und Sturm und Drang.",
+     "Recherchiere zu Goethes „Werther“.",
+     "Gestalte einen Zeitstrahl."
+    ],
+    "test": [
+     "Was stand im Zentrum der Aufklärung?",
+     "Wer formulierte „Sapere aude“?",
+     "Was betonte der Sturm und Drang?",
+     "Wann erschien der „Werther“?",
+     "Nenne ein Werk der Aufklärung."
+    ],
+    "steps": [
+     "Kläre Zeitraum und Leitbegriffe.",
+     "Ordne typische Werke zu.",
+     "Vergleiche die Weltbilder.",
+     "Achtung: Epochengrenzen sind nur ungefähre Angaben."
+    ],
+    "answers": [
+     "Vernunft, Toleranz, Mündigkeit.",
+     "Immanuel Kant.",
+     "Gefühl, Genie, Freiheit.",
+     "1774.",
+     "„Nathan der Weise“."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l18": {
+   "de": {
+    "title": "Klassik und Romantik",
+    "theory": "Die Weimarer Klassik (etwa 1786–1805) strebte nach Harmonie, Humanität und Maß (Goethe, Schiller). Die Romantik (etwa 1795–1835) wandte sich dem Gefühl, dem Unbewussten, der Natur, dem Mittelalter und der Sehnsucht zu (Eichendorff, Novalis, Brüder Grimm). Symbol: die blaue Blume.",
+    "sample": "Eichendorff, „Mondnacht“: „Es war, als hätt’ der Himmel / Die Erde still geküsst“ – Natur als Einheit und Ort der Sehnsucht.",
+    "worked": "Personifikation und Konjunktiv („als hätt’“) zeigen die romantische Verklärung der Natur.",
+    "exercises": [
+     "Vergleiche Klassik und Romantik in einer Tabelle.",
+     "Untersuche ein romantisches Gedicht.",
+     "Erkläre das Symbol der blauen Blume.",
+     "Ordne Autoren den Epochen zu.",
+     "Recherchiere die Märchensammlung der Brüder Grimm."
+    ],
+    "test": [
+     "Was war das Ideal der Klassik?",
+     "Wofür steht die blaue Blume?",
+     "Wer schrieb „Mondnacht“?",
+     "Welche Themen prägen die Romantik?",
+     "Welche Autoren gehören zur Weimarer Klassik?"
+    ],
+    "steps": [
+     "Kläre Zeitraum und Ideale.",
+     "Untersuche typische Texte.",
+     "Vergleiche die Epochen.",
+     "Achtung: Klassik und Romantik überschneiden sich zeitlich."
+    ],
+    "answers": [
+     "Harmonie, Humanität und Maß.",
+     "Für Sehnsucht und das Unendliche.",
+     "Joseph von Eichendorff.",
+     "Gefühl, Natur, Sehnsucht, Mittelalter.",
+     "Goethe und Schiller."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l19": {
+   "de": {
+    "title": "Sprache im Nationalsozialismus",
+    "theory": "Die Nationalsozialisten nutzten Sprache zur Manipulation: Euphemismen („Endlösung“ für Völkermord), Superlative („einmalig“, „total“), religiöses Vokabular, Abwertung von Menschen mit Tier- und Krankheitsmetaphern. Victor Klemperer dokumentierte dies in „LTI“ (1947).",
+    "sample": "Der Euphemismus „Sonderbehandlung“ verschleierte die Ermordung von Menschen.",
+    "worked": "Beschönigende Wörter sollten Verbrechen verharmlosen und Widerstand verhindern.",
+    "exercises": [
+     "Erkläre drei Mittel der NS-Propagandasprache.",
+     "Recherchiere Klemperers „LTI“.",
+     "Untersuche ein Propagandaplakat.",
+     "Erkläre, warum Euphemismen gefährlich sind.",
+     "Finde heutige Beispiele manipulativer Sprache."
+    ],
+    "test": [
+     "Was ist „LTI“?",
+     "Was verschleierte „Sonderbehandlung“?",
+     "Welche Metaphern wurden zur Abwertung genutzt?",
+     "Warum nutzte man Superlative?",
+     "Wer schrieb „LTI“?"
+    ],
+    "steps": [
+     "Sammle typische Wörter und Mittel.",
+     "Erkläre ihre Funktion.",
+     "Übertrage die Erkenntnisse auf heute.",
+     "Achtung: Begriffe immer mit Anführungszeichen und Distanz verwenden."
+    ],
+    "answers": [
+     "Klemperers Buch über die Sprache des Dritten Reichs.",
+     "Die Ermordung von Menschen.",
+     "Tier- und Krankheitsmetaphern.",
+     "Um zu überwältigen und zu emotionalisieren.",
+     "Victor Klemperer."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l20": {
+   "de": {
+    "title": "Kommunikation in digitalen Medien",
+    "theory": "In Chats und sozialen Netzwerken mischen sich Merkmale gesprochener und geschriebener Sprache: Abkürzungen (lol, vllt), Emojis, Kleinschreibung, Ellipsen. Probleme sind Missverständnisse ohne Tonfall, Hassrede und Filterblasen. Angemessenheit hängt von Situation und Adressat ab.",
+    "sample": "Nachricht an Freund: „kommst du heute? 😊“ – E-Mail an Lehrerin: „Sehr geehrte Frau Wolf, darf ich die Hausaufgabe am Montag abgeben?“",
+    "worked": "Die Chatnachricht ist konzeptionell mündlich, die E-Mail konzeptionell schriftlich – beides ist in seinem Kontext angemessen.",
+    "exercises": [
+     "Untersuche Merkmale der Chatsprache.",
+     "Formuliere eine Chatnachricht als formelle E-Mail.",
+     "Erkläre, was eine Filterblase ist.",
+     "Sammle Regeln gegen Hassrede.",
+     "Diskutiert: Verdirbt Chatsprache die Rechtschreibung?"
+    ],
+    "test": [
+     "Nenne drei Merkmale der Chatsprache.",
+     "Was bedeutet konzeptionell mündlich?",
+     "Was ist eine Filterblase?",
+     "Was ersetzt Emojis?",
+     "Warum entstehen online leicht Missverständnisse?"
+    ],
+    "steps": [
+     "Bestimme Situation und Adressaten.",
+     "Untersuche Merkmale gesprochener und geschriebener Sprache.",
+     "Bewerte die Angemessenheit.",
+     "Achtung: Was im Netz steht, ist schwer zu löschen."
+    ],
+    "answers": [
+     "Abkürzungen, Emojis, Kleinschreibung.",
+     "Geschrieben, aber wie gesprochen gestaltet.",
+     "Man sieht nur Inhalte, die die eigene Meinung bestätigen.",
+     "Mimik und Tonfall.",
+     "Tonfall und Mimik fehlen."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l21": {
+   "de": {
+    "title": "Wissenschaftssprache und Fachsprache",
+    "theory": "Wissenschaftliche Texte verwenden Fachbegriffe, Nominalstil, Passiv, unpersönliche Formulierungen (man, es zeigt sich), Konjunktiv bei fremden Aussagen und genaue Quellenangaben. Diese Sprache ist präzise und überprüfbar, aber für Laien schwer verständlich.",
+    "sample": "Alltag: „Ich glaube, der Text will uns sagen …“ – Wissenschaftlich: „Der Text lässt sich als Kritik an … deuten (vgl. S. 12).“",
+    "worked": "Die wissenschaftliche Fassung ist unpersönlich, präzise und belegt.",
+    "exercises": [
+     "Formuliere fünf Alltagssätze wissenschaftlich um.",
+     "Finde Merkmale der Fachsprache in einem Lexikonartikel.",
+     "Erkläre einen Fachtext für Laien.",
+     "Sammle Formulierungshilfen für Analysen.",
+     "Überarbeite einen umgangssprachlichen Aufsatz."
+    ],
+    "test": [
+     "Nenne drei Merkmale der Wissenschaftssprache.",
+     "Warum verwendet sie Quellenangaben?",
+     "Was ist der Nachteil für Laien?",
+     "Wie lautet der wissenschaftliche Satz im Beispiel?",
+     "Wann verwendet man den Konjunktiv?"
+    ],
+    "steps": [
+     "Ersetze persönliche Formulierungen.",
+     "Verwende Fachbegriffe und belege.",
+     "Prüfe Präzision und Verständlichkeit.",
+     "Achtung: Nicht künstlich kompliziert schreiben – Klarheit bleibt wichtig."
+    ],
+    "answers": [
+     "Fachbegriffe, Nominalstil, Passiv.",
+     "Damit Aussagen überprüfbar sind.",
+     "Sie ist schwer verständlich.",
+     "Der Text lässt sich als Kritik deuten.",
+     "Bei der Wiedergabe fremder Aussagen."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l22": {
+   "de": {
+    "title": "Recherche und Quellenkritik",
+    "theory": "Für eine Facharbeit oder Präsentation recherchieren wir in Bibliothekskatalogen, Fachbüchern, wissenschaftlichen Datenbanken und seriösen Internetquellen. Quellenkritik fragt: Wer ist der Urheber? Wann entstand die Quelle? Welche Absicht hat sie? Ist sie belegt?",
+    "sample": "Für das Thema „Borcherts Kurzgeschichten“ nutzt eine Schülerin eine Werkausgabe, eine Literaturgeschichte und die Seite eines Literaturarchivs, nicht aber ein anonymes Forum.",
+    "worked": "Gedruckte Fachliteratur und institutionelle Seiten sind überprüfbar; anonyme Foren nicht.",
+    "exercises": [
+     "Recherchiere drei Quellen zu einem Autor.",
+     "Bewerte die Zuverlässigkeit von fünf Quellen.",
+     "Nutze einen Bibliothekskatalog.",
+     "Unterscheide Primär- und Sekundärliteratur.",
+     "Erstelle einen Rechercheplan."
+    ],
+    "test": [
+     "Nenne drei Recherchemöglichkeiten.",
+     "Welche Fragen stellt die Quellenkritik?",
+     "Warum meidet die Schülerin das Forum?",
+     "Was ist Primärliteratur?",
+     "Was ist Sekundärliteratur?"
+    ],
+    "steps": [
+     "Grenze das Thema ein.",
+     "Suche in Katalogen, Datenbanken und seriösen Seiten.",
+     "Prüfe jede Quelle kritisch.",
+     "Achtung: Wikipedia höchstens als Einstieg, nicht als Hauptquelle."
+    ],
+    "answers": [
+     "Bibliothek, Datenbanken, seriöse Internetseiten.",
+     "Urheber, Zeit, Absicht, Belege.",
+     "Es ist anonym und nicht überprüfbar.",
+     "Der literarische Text selbst.",
+     "Literatur über den Text."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l23": {
+   "de": {
+    "title": "Literaturverzeichnis und Belegen",
+    "theory": "Alle verwendeten Quellen stehen im Literaturverzeichnis, alphabetisch nach Nachnamen: Nachname, Vorname: Titel. Ort: Verlag Jahr. Internetquellen erhalten URL und Abrufdatum. Im Text werden Zitate mit Kurzbeleg oder Fußnote nachgewiesen. Wer nicht belegt, begeht ein Plagiat.",
+    "sample": "Borchert, Wolfgang: Das Gesamtwerk. Hamburg: Rowohlt 2007. – Im Text: (Borchert 2007, S. 312).",
+    "worked": "Vollständige Angabe im Verzeichnis, kurzer Verweis im Text – so ist jede Stelle auffindbar.",
+    "exercises": [
+     "Erstelle ein Literaturverzeichnis mit fünf Quellen.",
+     "Formuliere eine Internetquelle mit Abrufdatum.",
+     "Füge Kurzbelege in einen Text ein.",
+     "Erkläre, was ein Plagiat ist.",
+     "Prüfe ein Verzeichnis auf Fehler."
+    ],
+    "test": [
+     "Wie wird ein Literaturverzeichnis geordnet?",
+     "Was gehört zu einer Internetquelle?",
+     "Was ist ein Plagiat?",
+     "Wie lautet der Kurzbeleg im Beispiel?",
+     "Wozu dienen Fußnoten?"
+    ],
+    "steps": [
+     "Notiere bei der Recherche sofort alle Angaben.",
+     "Ordne alphabetisch und einheitlich.",
+     "Belege jedes Zitat im Text.",
+     "Achtung: Ein einheitliches Belegsystem verwenden."
+    ],
+    "answers": [
+     "Alphabetisch nach Nachnamen.",
+     "URL und Abrufdatum.",
+     "Übernahme fremder Gedanken ohne Beleg.",
+     "(Borchert 2007, S. 312).",
+     "Zum Nachweis von Quellen."
+    ]
+   }
+  },
+  "eu-year-de-lower-10-l24": {
+   "de": {
+    "title": "Ergebnisse präsentieren",
+    "theory": "Eine Präsentation verbindet freien Vortrag und Visualisierung. Gute Folien sind übersichtlich (wenige Stichpunkte, große Schrift, aussagekräftige Bilder). Der Vortrag hat einen Einstieg, eine klare Gliederung und ein Fazit. Ein Handout fasst zusammen; Rückfragen werden souverän beantwortet.",
+    "sample": "Präsentation „Trümmerliteratur“: Einstieg mit einem Foto des zerstörten Hamburg, drei Folien zu Merkmalen, Autoren und Beispieltext, Fazit mit Leitfrage, Handout mit Quellen.",
+    "worked": "Das Bild weckt Interesse, die Gliederung ist klar, das Handout sichert die Ergebnisse.",
+    "exercises": [
+     "Gestalte eine Präsentation mit fünf Folien.",
+     "Erstelle ein Handout auf einer Seite.",
+     "Übe den Vortrag mit Zeitmessung.",
+     "Formuliere Antworten auf mögliche Rückfragen.",
+     "Gib Feedback nach Kriterien."
+    ],
+    "test": [
+     "Was kennzeichnet gute Folien?",
+     "Was gehört auf ein Handout?",
+     "Womit beginnt die Beispielpräsentation?",
+     "Wie geht man mit Rückfragen um?",
+     "Was steht im Fazit einer Präsentation?"
+    ],
+    "steps": [
+     "Plane Gliederung und Kernaussagen.",
+     "Gestalte Folien und Handout.",
+     "Übe frei und mit Zeitvorgabe.",
+     "Achtung: Folien unterstützen den Vortrag, sie ersetzen ihn nicht."
+    ],
+    "answers": [
+     "Wenige Stichpunkte, große Schrift, gute Bilder.",
+     "Zusammenfassung und Quellen.",
+     "Mit einem Foto des zerstörten Hamburg.",
+     "Ruhig, sachlich und ehrlich.",
+     "Die wichtigsten Ergebnisse und eine Leitfrage."
     ]
    }
   }
- },
- "version": "2ab1156125f292cf3698871bec5d2f5236979cee2dc0e79415f8ec5f5c3079c9",
- "schema": "mypocket-literature-authored/v2"
+ }
 }

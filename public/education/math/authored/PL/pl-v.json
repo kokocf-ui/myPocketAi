@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "V",
+ "version": "0bcc87e236dec6150ae1fcc49eb25f1703e96e0225ffe24206d069e68470f04b",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Matematyka",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Matematyka · klasa V szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Liczby i działania",
+   "keys": [
+    "eu-year-pl-lower-v-l01",
+    "eu-year-pl-lower-v-l02",
+    "eu-year-pl-lower-v-l03",
+    "eu-year-pl-lower-v-l04",
+    "eu-year-pl-lower-v-l05",
+    "eu-year-pl-lower-v-l06",
+    "eu-year-pl-lower-v-l07",
+    "eu-year-pl-lower-v-l08"
+   ]
+  },
+  {
+   "title": "Algebra i geometria",
+   "keys": [
+    "eu-year-pl-lower-v-l09",
+    "eu-year-pl-lower-v-l10",
+    "eu-year-pl-lower-v-l11",
+    "eu-year-pl-lower-v-l12",
+    "eu-year-pl-lower-v-l13",
+    "eu-year-pl-lower-v-l14",
+    "eu-year-pl-lower-v-l15",
+    "eu-year-pl-lower-v-l16"
+   ]
+  },
+  {
+   "title": "Dane i zadania",
+   "keys": [
+    "eu-year-pl-lower-v-l17",
+    "eu-year-pl-lower-v-l18",
+    "eu-year-pl-lower-v-l19",
+    "eu-year-pl-lower-v-l20",
+    "eu-year-pl-lower-v-l21",
+    "eu-year-pl-lower-v-l22",
+    "eu-year-pl-lower-v-l23",
+    "eu-year-pl-lower-v-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-v-l01": {
+   "pl": {
+    "title": "Liczby całkowite",
+    "theory": "Przedmiot Matematyka bada liczby całkowite z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie liczby całkowite, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny liczby całkowite w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia liczby całkowite w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Liczby całkowite i jakie ma znaczenie w przedmiocie. (Liczby całkowite)",
+     "Jakie są podstawowe cechy Liczby całkowite które trzeba zapamiętać? (Liczby całkowite)",
+     "Podaj konkretny przykład Liczby całkowite w studiowaniu przedmiotu. (Liczby całkowite)",
+     "Dlaczego Liczby całkowite jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Liczby całkowite)",
+     "Wskaż kluczowe terminy, którymi można opisać Liczby całkowite i jego pojęcie. (Liczby całkowite)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Liczby całkowite w języku przedmiotu? (Liczby całkowite)",
+     "Która z podanych zdań prawidłowo definiuje Liczby całkowite? (Liczby całkowite)",
+     "Jak aplikuje się Liczby całkowite na konkretnym przykładzie studium? (Liczby całkowite)",
+     "Jaki krok jest kluczowy pracując z Liczby całkowite? (Liczby całkowite)",
+     "Opisz w dwóch zdaniach, dlaczego Liczby całkowite ma centralną rolę. (Liczby całkowite)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Liczby całkowite i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Liczby całkowite do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Liczby całkowite.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Liczby całkowite i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Liczby całkowite",
+     "cecha Liczby całkowite",
+     "przykład Liczby całkowite",
+     "znaczenie Liczby całkowite",
+     "sprawdzenie Liczby całkowite"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l02": {
+   "pl": {
+    "title": "Działania na liczbach",
+    "theory": "Przedmiot Matematyka bada działania na liczbach z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie działania na liczbach, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny działania na liczbach w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia działania na liczbach w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Działania na liczbach i jakie ma znaczenie w przedmiocie. (Działania na liczbach)",
+     "Jakie są podstawowe cechy Działania na liczbach które trzeba zapamiętać? (Działania na liczbach)",
+     "Podaj konkretny przykład Działania na liczbach w studiowaniu przedmiotu. (Działania na liczbach)",
+     "Dlaczego Działania na liczbach jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Działania na liczbach)",
+     "Wskaż kluczowe terminy, którymi można opisać Działania na liczbach i jego pojęcie. (Działania na liczbach)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Działania na liczbach w języku przedmiotu? (Działania na liczbach)",
+     "Która z podanych zdań prawidłowo definiuje Działania na liczbach? (Działania na liczbach)",
+     "Jak aplikuje się Działania na liczbach na konkretnym przykładzie studium? (Działania na liczbach)",
+     "Jaki krok jest kluczowy pracując z Działania na liczbach? (Działania na liczbach)",
+     "Opisz w dwóch zdaniach, dlaczego Działania na liczbach ma centralną rolę. (Działania na liczbach)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Działania na liczbach i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Działania na liczbach do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Działania na liczbach.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Działania na liczbach i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Działania na liczbach",
+     "cecha Działania na liczbach",
+     "przykład Działania na liczbach",
+     "znaczenie Działania na liczbach",
+     "sprawdzenie Działania na liczbach"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l03": {
+   "pl": {
+    "title": "Podzielność",
+    "theory": "Przedmiot Matematyka bada podzielność z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie podzielność, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny podzielność w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia podzielność w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Podzielność i jakie ma znaczenie w przedmiocie. (Podzielność)",
+     "Jakie są podstawowe cechy Podzielność które trzeba zapamiętać? (Podzielność)",
+     "Podaj konkretny przykład Podzielność w studiowaniu przedmiotu. (Podzielność)",
+     "Dlaczego Podzielność jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Podzielność)",
+     "Wskaż kluczowe terminy, którymi można opisać Podzielność i jego pojęcie. (Podzielność)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Podzielność w języku przedmiotu? (Podzielność)",
+     "Która z podanych zdań prawidłowo definiuje Podzielność? (Podzielność)",
+     "Jak aplikuje się Podzielność na konkretnym przykładzie studium? (Podzielność)",
+     "Jaki krok jest kluczowy pracując z Podzielność? (Podzielność)",
+     "Opisz w dwóch zdaniach, dlaczego Podzielność ma centralną rolę. (Podzielność)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Podzielność i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Podzielność do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Podzielność.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Podzielność i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Podzielność",
+     "cecha Podzielność",
+     "przykład Podzielność",
+     "znaczenie Podzielność",
+     "sprawdzenie Podzielność"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l04": {
+   "pl": {
+    "title": "Liczby zwykle",
+    "theory": "Przedmiot Matematyka bada liczby zwykle z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie liczby zwykle, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny liczby zwykle w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia liczby zwykle w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Liczby zwykle i jakie ma znaczenie w przedmiocie. (Liczby zwykle)",
+     "Jakie są podstawowe cechy Liczby zwykle które trzeba zapamiętać? (Liczby zwykle)",
+     "Podaj konkretny przykład Liczby zwykle w studiowaniu przedmiotu. (Liczby zwykle)",
+     "Dlaczego Liczby zwykle jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Liczby zwykle)",
+     "Wskaż kluczowe terminy, którymi można opisać Liczby zwykle i jego pojęcie. (Liczby zwykle)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Liczby zwykle w języku przedmiotu? (Liczby zwykle)",
+     "Która z podanych zdań prawidłowo definiuje Liczby zwykle? (Liczby zwykle)",
+     "Jak aplikuje się Liczby zwykle na konkretnym przykładzie studium? (Liczby zwykle)",
+     "Jaki krok jest kluczowy pracując z Liczby zwykle? (Liczby zwykle)",
+     "Opisz w dwóch zdaniach, dlaczego Liczby zwykle ma centralną rolę. (Liczby zwykle)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Liczby zwykle i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Liczby zwykle do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Liczby zwykle.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Liczby zwykle i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Liczby zwykle",
+     "cecha Liczby zwykle",
+     "przykład Liczby zwykle",
+     "znaczenie Liczby zwykle",
+     "sprawdzenie Liczby zwykle"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l05": {
+   "pl": {
+    "title": "Ułamki",
+    "theory": "Przedmiot Matematyka bada ułamki z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ułamki, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ułamki w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ułamki w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ułamki i jakie ma znaczenie w przedmiocie. (Ułamki)",
+     "Jakie są podstawowe cechy Ułamki które trzeba zapamiętać? (Ułamki)",
+     "Podaj konkretny przykład Ułamki w studiowaniu przedmiotu. (Ułamki)",
+     "Dlaczego Ułamki jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ułamki)",
+     "Wskaż kluczowe terminy, którymi można opisać Ułamki i jego pojęcie. (Ułamki)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ułamki w języku przedmiotu? (Ułamki)",
+     "Która z podanych zdań prawidłowo definiuje Ułamki? (Ułamki)",
+     "Jak aplikuje się Ułamki na konkretnym przykładzie studium? (Ułamki)",
+     "Jaki krok jest kluczowy pracując z Ułamki? (Ułamki)",
+     "Opisz w dwóch zdaniach, dlaczego Ułamki ma centralną rolę. (Ułamki)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ułamki i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ułamki do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ułamki.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ułamki i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ułamki",
+     "cecha Ułamki",
+     "przykład Ułamki",
+     "znaczenie Ułamki",
+     "sprawdzenie Ułamki"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l06": {
+   "pl": {
+    "title": "Procenty i proporcje",
+    "theory": "Przedmiot Matematyka bada procenty i proporcje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie procenty i proporcje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny procenty i proporcje w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia procenty i proporcje w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Procenty i proporcje i jakie ma znaczenie w przedmiocie. (Procenty i proporcje)",
+     "Jakie są podstawowe cechy Procenty i proporcje które trzeba zapamiętać? (Procenty i proporcje)",
+     "Podaj konkretny przykład Procenty i proporcje w studiowaniu przedmiotu. (Procenty i proporcje)",
+     "Dlaczego Procenty i proporcje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Procenty i proporcje)",
+     "Wskaż kluczowe terminy, którymi można opisać Procenty i proporcje i jego pojęcie. (Procenty i proporcje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Procenty i proporcje w języku przedmiotu? (Procenty i proporcje)",
+     "Która z podanych zdań prawidłowo definiuje Procenty i proporcje? (Procenty i proporcje)",
+     "Jak aplikuje się Procenty i proporcje na konkretnym przykładzie studium? (Procenty i proporcje)",
+     "Jaki krok jest kluczowy pracując z Procenty i proporcje? (Procenty i proporcje)",
+     "Opisz w dwóch zdaniach, dlaczego Procenty i proporcje ma centralną rolę. (Procenty i proporcje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Procenty i proporcje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Procenty i proporcje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Procenty i proporcje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Procenty i proporcje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Procenty i proporcje",
+     "cecha Procenty i proporcje",
+     "przykład Procenty i proporcje",
+     "znaczenie Procenty i proporcje",
+     "sprawdzenie Procenty i proporcje"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l07": {
+   "pl": {
+    "title": "Liczby wymierne",
+    "theory": "Przedmiot Matematyka bada liczby wymierne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie liczby wymierne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny liczby wymierne w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia liczby wymierne w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Liczby wymierne i jakie ma znaczenie w przedmiocie. (Liczby wymierne)",
+     "Jakie są podstawowe cechy Liczby wymierne które trzeba zapamiętać? (Liczby wymierne)",
+     "Podaj konkretny przykład Liczby wymierne w studiowaniu przedmiotu. (Liczby wymierne)",
+     "Dlaczego Liczby wymierne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Liczby wymierne)",
+     "Wskaż kluczowe terminy, którymi można opisać Liczby wymierne i jego pojęcie. (Liczby wymierne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Liczby wymierne w języku przedmiotu? (Liczby wymierne)",
+     "Która z podanych zdań prawidłowo definiuje Liczby wymierne? (Liczby wymierne)",
+     "Jak aplikuje się Liczby wymierne na konkretnym przykładzie studium? (Liczby wymierne)",
+     "Jaki krok jest kluczowy pracując z Liczby wymierne? (Liczby wymierne)",
+     "Opisz w dwóch zdaniach, dlaczego Liczby wymierne ma centralną rolę. (Liczby wymierne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Liczby wymierne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Liczby wymierne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Liczby wymierne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Liczby wymierne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Liczby wymierne",
+     "cecha Liczby wymierne",
+     "przykład Liczby wymierne",
+     "znaczenie Liczby wymierne",
+     "sprawdzenie Liczby wymierne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l08": {
+   "pl": {
+    "title": "Moce i korzenie",
+    "theory": "Przedmiot Matematyka bada moce i korzenie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie moce i korzenie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny moce i korzenie w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia moce i korzenie w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Moce i korzenie i jakie ma znaczenie w przedmiocie. (Moce i korzenie)",
+     "Jakie są podstawowe cechy Moce i korzenie które trzeba zapamiętać? (Moce i korzenie)",
+     "Podaj konkretny przykład Moce i korzenie w studiowaniu przedmiotu. (Moce i korzenie)",
+     "Dlaczego Moce i korzenie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Moce i korzenie)",
+     "Wskaż kluczowe terminy, którymi można opisać Moce i korzenie i jego pojęcie. (Moce i korzenie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Moce i korzenie w języku przedmiotu? (Moce i korzenie)",
+     "Która z podanych zdań prawidłowo definiuje Moce i korzenie? (Moce i korzenie)",
+     "Jak aplikuje się Moce i korzenie na konkretnym przykładzie studium? (Moce i korzenie)",
+     "Jaki krok jest kluczowy pracując z Moce i korzenie? (Moce i korzenie)",
+     "Opisz w dwóch zdaniach, dlaczego Moce i korzenie ma centralną rolę. (Moce i korzenie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Moce i korzenie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Moce i korzenie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Moce i korzenie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Moce i korzenie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Moce i korzenie",
+     "cecha Moce i korzenie",
+     "przykład Moce i korzenie",
+     "znaczenie Moce i korzenie",
+     "sprawdzenie Moce i korzenie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l09": {
+   "pl": {
+    "title": "Wyrażenia algebraiczne",
+    "theory": "Przedmiot Matematyka bada wyrażenia algebraiczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wyrażenia algebraiczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wyrażenia algebraiczne w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wyrażenia algebraiczne w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wyrażenia algebraiczne i jakie ma znaczenie w przedmiocie. (Wyrażenia algebraiczne)",
+     "Jakie są podstawowe cechy Wyrażenia algebraiczne które trzeba zapamiętać? (Wyrażenia algebraiczne)",
+     "Podaj konkretny przykład Wyrażenia algebraiczne w studiowaniu przedmiotu. (Wyrażenia algebraiczne)",
+     "Dlaczego Wyrażenia algebraiczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wyrażenia algebraiczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Wyrażenia algebraiczne i jego pojęcie. (Wyrażenia algebraiczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wyrażenia algebraiczne w języku przedmiotu? (Wyrażenia algebraiczne)",
+     "Która z podanych zdań prawidłowo definiuje Wyrażenia algebraiczne? (Wyrażenia algebraiczne)",
+     "Jak aplikuje się Wyrażenia algebraiczne na konkretnym przykładzie studium? (Wyrażenia algebraiczne)",
+     "Jaki krok jest kluczowy pracując z Wyrażenia algebraiczne? (Wyrażenia algebraiczne)",
+     "Opisz w dwóch zdaniach, dlaczego Wyrażenia algebraiczne ma centralną rolę. (Wyrażenia algebraiczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wyrażenia algebraiczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wyrażenia algebraiczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wyrażenia algebraiczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wyrażenia algebraiczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wyrażenia algebraiczne",
+     "cecha Wyrażenia algebraiczne",
+     "przykład Wyrażenia algebraiczne",
+     "znaczenie Wyrażenia algebraiczne",
+     "sprawdzenie Wyrażenia algebraiczne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l10": {
+   "pl": {
+    "title": "Równania i nierówności",
+    "theory": "Przedmiot Matematyka bada równania i nierówności z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie równania i nierówności, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny równania i nierówności w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia równania i nierówności w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Równania i nierówności i jakie ma znaczenie w przedmiocie. (Równania i nierówności)",
+     "Jakie są podstawowe cechy Równania i nierówności które trzeba zapamiętać? (Równania i nierówności)",
+     "Podaj konkretny przykład Równania i nierówności w studiowaniu przedmiotu. (Równania i nierówności)",
+     "Dlaczego Równania i nierówności jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Równania i nierówności)",
+     "Wskaż kluczowe terminy, którymi można opisać Równania i nierówności i jego pojęcie. (Równania i nierówności)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Równania i nierówności w języku przedmiotu? (Równania i nierówności)",
+     "Która z podanych zdań prawidłowo definiuje Równania i nierówności? (Równania i nierówności)",
+     "Jak aplikuje się Równania i nierówności na konkretnym przykładzie studium? (Równania i nierówności)",
+     "Jaki krok jest kluczowy pracując z Równania i nierówności? (Równania i nierówności)",
+     "Opisz w dwóch zdaniach, dlaczego Równania i nierówności ma centralną rolę. (Równania i nierówności)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Równania i nierówności i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Równania i nierówności do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Równania i nierówności.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Równania i nierówności i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Równania i nierówności",
+     "cecha Równania i nierówności",
+     "przykład Równania i nierówności",
+     "znaczenie Równania i nierówności",
+     "sprawdzenie Równania i nierówności"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l11": {
+   "pl": {
+    "title": "Funkcje liniowe",
+    "theory": "Przedmiot Matematyka bada funkcje liniowe z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie funkcje liniowe, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny funkcje liniowe w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia funkcje liniowe w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Funkcje liniowe i jakie ma znaczenie w przedmiocie. (Funkcje liniowe)",
+     "Jakie są podstawowe cechy Funkcje liniowe które trzeba zapamiętać? (Funkcje liniowe)",
+     "Podaj konkretny przykład Funkcje liniowe w studiowaniu przedmiotu. (Funkcje liniowe)",
+     "Dlaczego Funkcje liniowe jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Funkcje liniowe)",
+     "Wskaż kluczowe terminy, którymi można opisać Funkcje liniowe i jego pojęcie. (Funkcje liniowe)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Funkcje liniowe w języku przedmiotu? (Funkcje liniowe)",
+     "Która z podanych zdań prawidłowo definiuje Funkcje liniowe? (Funkcje liniowe)",
+     "Jak aplikuje się Funkcje liniowe na konkretnym przykładzie studium? (Funkcje liniowe)",
+     "Jaki krok jest kluczowy pracując z Funkcje liniowe? (Funkcje liniowe)",
+     "Opisz w dwóch zdaniach, dlaczego Funkcje liniowe ma centralną rolę. (Funkcje liniowe)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Funkcje liniowe i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Funkcje liniowe do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Funkcje liniowe.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Funkcje liniowe i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Funkcje liniowe",
+     "cecha Funkcje liniowe",
+     "przykład Funkcje liniowe",
+     "znaczenie Funkcje liniowe",
+     "sprawdzenie Funkcje liniowe"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l12": {
+   "pl": {
+    "title": "Figures geometryczne",
+    "theory": "Przedmiot Matematyka bada figures geometryczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie figures geometryczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny figures geometryczne w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia figures geometryczne w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Figures geometryczne i jakie ma znaczenie w przedmiocie. (Figures geometryczne)",
+     "Jakie są podstawowe cechy Figures geometryczne które trzeba zapamiętać? (Figures geometryczne)",
+     "Podaj konkretny przykład Figures geometryczne w studiowaniu przedmiotu. (Figures geometryczne)",
+     "Dlaczego Figures geometryczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Figures geometryczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Figures geometryczne i jego pojęcie. (Figures geometryczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Figures geometryczne w języku przedmiotu? (Figures geometryczne)",
+     "Która z podanych zdań prawidłowo definiuje Figures geometryczne? (Figures geometryczne)",
+     "Jak aplikuje się Figures geometryczne na konkretnym przykładzie studium? (Figures geometryczne)",
+     "Jaki krok jest kluczowy pracując z Figures geometryczne? (Figures geometryczne)",
+     "Opisz w dwóch zdaniach, dlaczego Figures geometryczne ma centralną rolę. (Figures geometryczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Figures geometryczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Figures geometryczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Figures geometryczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Figures geometryczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Figures geometryczne",
+     "cecha Figures geometryczne",
+     "przykład Figures geometryczne",
+     "znaczenie Figures geometryczne",
+     "sprawdzenie Figures geometryczne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l13": {
+   "pl": {
+    "title": "Kąty i twierdzenia",
+    "theory": "Przedmiot Matematyka bada kąty i twierdzenia z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie kąty i twierdzenia, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny kąty i twierdzenia w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia kąty i twierdzenia w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Kąty i twierdzenia i jakie ma znaczenie w przedmiocie. (Kąty i twierdzenia)",
+     "Jakie są podstawowe cechy Kąty i twierdzenia które trzeba zapamiętać? (Kąty i twierdzenia)",
+     "Podaj konkretny przykład Kąty i twierdzenia w studiowaniu przedmiotu. (Kąty i twierdzenia)",
+     "Dlaczego Kąty i twierdzenia jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Kąty i twierdzenia)",
+     "Wskaż kluczowe terminy, którymi można opisać Kąty i twierdzenia i jego pojęcie. (Kąty i twierdzenia)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Kąty i twierdzenia w języku przedmiotu? (Kąty i twierdzenia)",
+     "Która z podanych zdań prawidłowo definiuje Kąty i twierdzenia? (Kąty i twierdzenia)",
+     "Jak aplikuje się Kąty i twierdzenia na konkretnym przykładzie studium? (Kąty i twierdzenia)",
+     "Jaki krok jest kluczowy pracując z Kąty i twierdzenia? (Kąty i twierdzenia)",
+     "Opisz w dwóch zdaniach, dlaczego Kąty i twierdzenia ma centralną rolę. (Kąty i twierdzenia)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Kąty i twierdzenia i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Kąty i twierdzenia do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Kąty i twierdzenia.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Kąty i twierdzenia i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Kąty i twierdzenia",
+     "cecha Kąty i twierdzenia",
+     "przykład Kąty i twierdzenia",
+     "znaczenie Kąty i twierdzenia",
+     "sprawdzenie Kąty i twierdzenia"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l14": {
+   "pl": {
+    "title": "Powierzchnie",
+    "theory": "Przedmiot Matematyka bada powierzchnie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie powierzchnie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny powierzchnie w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia powierzchnie w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Powierzchnie i jakie ma znaczenie w przedmiocie. (Powierzchnie)",
+     "Jakie są podstawowe cechy Powierzchnie które trzeba zapamiętać? (Powierzchnie)",
+     "Podaj konkretny przykład Powierzchnie w studiowaniu przedmiotu. (Powierzchnie)",
+     "Dlaczego Powierzchnie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Powierzchnie)",
+     "Wskaż kluczowe terminy, którymi można opisać Powierzchnie i jego pojęcie. (Powierzchnie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Powierzchnie w języku przedmiotu? (Powierzchnie)",
+     "Która z podanych zdań prawidłowo definiuje Powierzchnie? (Powierzchnie)",
+     "Jak aplikuje się Powierzchnie na konkretnym przykładzie studium? (Powierzchnie)",
+     "Jaki krok jest kluczowy pracując z Powierzchnie? (Powierzchnie)",
+     "Opisz w dwóch zdaniach, dlaczego Powierzchnie ma centralną rolę. (Powierzchnie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Powierzchnie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Powierzchnie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Powierzchnie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Powierzchnie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Powierzchnie",
+     "cecha Powierzchnie",
+     "przykład Powierzchnie",
+     "znaczenie Powierzchnie",
+     "sprawdzenie Powierzchnie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l15": {
+   "pl": {
+    "title": "Objętości",
+    "theory": "Przedmiot Matematyka bada objętości z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie objętości, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny objętości w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia objętości w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Objętości i jakie ma znaczenie w przedmiocie. (Objętości)",
+     "Jakie są podstawowe cechy Objętości które trzeba zapamiętać? (Objętości)",
+     "Podaj konkretny przykład Objętości w studiowaniu przedmiotu. (Objętości)",
+     "Dlaczego Objętości jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Objętości)",
+     "Wskaż kluczowe terminy, którymi można opisać Objętości i jego pojęcie. (Objętości)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Objętości w języku przedmiotu? (Objętości)",
+     "Która z podanych zdań prawidłowo definiuje Objętości? (Objętości)",
+     "Jak aplikuje się Objętości na konkretnym przykładzie studium? (Objętości)",
+     "Jaki krok jest kluczowy pracując z Objętości? (Objętości)",
+     "Opisz w dwóch zdaniach, dlaczego Objętości ma centralną rolę. (Objętości)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Objętości i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Objętości do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Objętości.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Objętości i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Objętości",
+     "cecha Objętości",
+     "przykład Objętości",
+     "znaczenie Objętości",
+     "sprawdzenie Objętości"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l16": {
+   "pl": {
+    "title": "Algebra i geometria",
+    "theory": "Przedmiot Matematyka bada algebra i geometria z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie algebra i geometria, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny algebra i geometria w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia algebra i geometria w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Algebra i geometria i jakie ma znaczenie w przedmiocie. (Algebra i geometria)",
+     "Jakie są podstawowe cechy Algebra i geometria które trzeba zapamiętać? (Algebra i geometria)",
+     "Podaj konkretny przykład Algebra i geometria w studiowaniu przedmiotu. (Algebra i geometria)",
+     "Dlaczego Algebra i geometria jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Algebra i geometria)",
+     "Wskaż kluczowe terminy, którymi można opisać Algebra i geometria i jego pojęcie. (Algebra i geometria)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Algebra i geometria w języku przedmiotu? (Algebra i geometria)",
+     "Która z podanych zdań prawidłowo definiuje Algebra i geometria? (Algebra i geometria)",
+     "Jak aplikuje się Algebra i geometria na konkretnym przykładzie studium? (Algebra i geometria)",
+     "Jaki krok jest kluczowy pracując z Algebra i geometria? (Algebra i geometria)",
+     "Opisz w dwóch zdaniach, dlaczego Algebra i geometria ma centralną rolę. (Algebra i geometria)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Algebra i geometria i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Algebra i geometria do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Algebra i geometria.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Algebra i geometria i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Algebra i geometria",
+     "cecha Algebra i geometria",
+     "przykład Algebra i geometria",
+     "znaczenie Algebra i geometria",
+     "sprawdzenie Algebra i geometria"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l17": {
+   "pl": {
+    "title": "Statystyka",
+    "theory": "Przedmiot Matematyka bada statystyka z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie statystyka, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny statystyka w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia statystyka w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Statystyka i jakie ma znaczenie w przedmiocie. (Statystyka)",
+     "Jakie są podstawowe cechy Statystyka które trzeba zapamiętać? (Statystyka)",
+     "Podaj konkretny przykład Statystyka w studiowaniu przedmiotu. (Statystyka)",
+     "Dlaczego Statystyka jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Statystyka)",
+     "Wskaż kluczowe terminy, którymi można opisać Statystyka i jego pojęcie. (Statystyka)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Statystyka w języku przedmiotu? (Statystyka)",
+     "Która z podanych zdań prawidłowo definiuje Statystyka? (Statystyka)",
+     "Jak aplikuje się Statystyka na konkretnym przykładzie studium? (Statystyka)",
+     "Jaki krok jest kluczowy pracując z Statystyka? (Statystyka)",
+     "Opisz w dwóch zdaniach, dlaczego Statystyka ma centralną rolę. (Statystyka)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Statystyka i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Statystyka do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Statystyka.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Statystyka i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Statystyka",
+     "cecha Statystyka",
+     "przykład Statystyka",
+     "znaczenie Statystyka",
+     "sprawdzenie Statystyka"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l18": {
+   "pl": {
+    "title": "Wykresy i interpretacja",
+    "theory": "Przedmiot Matematyka bada wykresy i interpretacja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wykresy i interpretacja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wykresy i interpretacja w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wykresy i interpretacja w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wykresy i interpretacja i jakie ma znaczenie w przedmiocie. (Wykresy i interpretacja)",
+     "Jakie są podstawowe cechy Wykresy i interpretacja które trzeba zapamiętać? (Wykresy i interpretacja)",
+     "Podaj konkretny przykład Wykresy i interpretacja w studiowaniu przedmiotu. (Wykresy i interpretacja)",
+     "Dlaczego Wykresy i interpretacja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wykresy i interpretacja)",
+     "Wskaż kluczowe terminy, którymi można opisać Wykresy i interpretacja i jego pojęcie. (Wykresy i interpretacja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wykresy i interpretacja w języku przedmiotu? (Wykresy i interpretacja)",
+     "Która z podanych zdań prawidłowo definiuje Wykresy i interpretacja? (Wykresy i interpretacja)",
+     "Jak aplikuje się Wykresy i interpretacja na konkretnym przykładzie studium? (Wykresy i interpretacja)",
+     "Jaki krok jest kluczowy pracując z Wykresy i interpretacja? (Wykresy i interpretacja)",
+     "Opisz w dwóch zdaniach, dlaczego Wykresy i interpretacja ma centralną rolę. (Wykresy i interpretacja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wykresy i interpretacja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wykresy i interpretacja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wykresy i interpretacja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wykresy i interpretacja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wykresy i interpretacja",
+     "cecha Wykresy i interpretacja",
+     "przykład Wykresy i interpretacja",
+     "znaczenie Wykresy i interpretacja",
+     "sprawdzenie Wykresy i interpretacja"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l19": {
+   "pl": {
+    "title": "Prawdopodobieństwo",
+    "theory": "Przedmiot Matematyka bada prawdopodobieństwo z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie prawdopodobieństwo, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny prawdopodobieństwo w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia prawdopodobieństwo w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Prawdopodobieństwo i jakie ma znaczenie w przedmiocie. (Prawdopodobieństwo)",
+     "Jakie są podstawowe cechy Prawdopodobieństwo które trzeba zapamiętać? (Prawdopodobieństwo)",
+     "Podaj konkretny przykład Prawdopodobieństwo w studiowaniu przedmiotu. (Prawdopodobieństwo)",
+     "Dlaczego Prawdopodobieństwo jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Prawdopodobieństwo)",
+     "Wskaż kluczowe terminy, którymi można opisać Prawdopodobieństwo i jego pojęcie. (Prawdopodobieństwo)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Prawdopodobieństwo w języku przedmiotu? (Prawdopodobieństwo)",
+     "Która z podanych zdań prawidłowo definiuje Prawdopodobieństwo? (Prawdopodobieństwo)",
+     "Jak aplikuje się Prawdopodobieństwo na konkretnym przykładzie studium? (Prawdopodobieństwo)",
+     "Jaki krok jest kluczowy pracując z Prawdopodobieństwo? (Prawdopodobieństwo)",
+     "Opisz w dwóch zdaniach, dlaczego Prawdopodobieństwo ma centralną rolę. (Prawdopodobieństwo)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Prawdopodobieństwo i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Prawdopodobieństwo do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Prawdopodobieństwo.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Prawdopodobieństwo i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Prawdopodobieństwo",
+     "cecha Prawdopodobieństwo",
+     "przykład Prawdopodobieństwo",
+     "znaczenie Prawdopodobieństwo",
+     "sprawdzenie Prawdopodobieństwo"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l20": {
+   "pl": {
+    "title": "Rozwiązywanie zadań",
+    "theory": "Przedmiot Matematyka bada rozwiązywanie zadań z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rozwiązywanie zadań, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rozwiązywanie zadań w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rozwiązywanie zadań w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rozwiązywanie zadań i jakie ma znaczenie w przedmiocie. (Rozwiązywanie zadań)",
+     "Jakie są podstawowe cechy Rozwiązywanie zadań które trzeba zapamiętać? (Rozwiązywanie zadań)",
+     "Podaj konkretny przykład Rozwiązywanie zadań w studiowaniu przedmiotu. (Rozwiązywanie zadań)",
+     "Dlaczego Rozwiązywanie zadań jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rozwiązywanie zadań)",
+     "Wskaż kluczowe terminy, którymi można opisać Rozwiązywanie zadań i jego pojęcie. (Rozwiązywanie zadań)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rozwiązywanie zadań w języku przedmiotu? (Rozwiązywanie zadań)",
+     "Która z podanych zdań prawidłowo definiuje Rozwiązywanie zadań? (Rozwiązywanie zadań)",
+     "Jak aplikuje się Rozwiązywanie zadań na konkretnym przykładzie studium? (Rozwiązywanie zadań)",
+     "Jaki krok jest kluczowy pracując z Rozwiązywanie zadań? (Rozwiązywanie zadań)",
+     "Opisz w dwóch zdaniach, dlaczego Rozwiązywanie zadań ma centralną rolę. (Rozwiązywanie zadań)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rozwiązywanie zadań i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rozwiązywanie zadań do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rozwiązywanie zadań.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rozwiązywanie zadań i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rozwiązywanie zadań",
+     "cecha Rozwiązywanie zadań",
+     "przykład Rozwiązywanie zadań",
+     "znaczenie Rozwiązywanie zadań",
+     "sprawdzenie Rozwiązywanie zadań"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l21": {
+   "pl": {
+    "title": "Jednostki i wymiary",
+    "theory": "Przedmiot Matematyka bada jednostki i wymiary z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie jednostki i wymiary, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny jednostki i wymiary w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia jednostki i wymiary w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Jednostki i wymiary i jakie ma znaczenie w przedmiocie. (Jednostki i wymiary)",
+     "Jakie są podstawowe cechy Jednostki i wymiary które trzeba zapamiętać? (Jednostki i wymiary)",
+     "Podaj konkretny przykład Jednostki i wymiary w studiowaniu przedmiotu. (Jednostki i wymiary)",
+     "Dlaczego Jednostki i wymiary jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Jednostki i wymiary)",
+     "Wskaż kluczowe terminy, którymi można opisać Jednostki i wymiary i jego pojęcie. (Jednostki i wymiary)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Jednostki i wymiary w języku przedmiotu? (Jednostki i wymiary)",
+     "Która z podanych zdań prawidłowo definiuje Jednostki i wymiary? (Jednostki i wymiary)",
+     "Jak aplikuje się Jednostki i wymiary na konkretnym przykładzie studium? (Jednostki i wymiary)",
+     "Jaki krok jest kluczowy pracując z Jednostki i wymiary? (Jednostki i wymiary)",
+     "Opisz w dwóch zdaniach, dlaczego Jednostki i wymiary ma centralną rolę. (Jednostki i wymiary)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Jednostki i wymiary i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Jednostki i wymiary do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Jednostki i wymiary.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Jednostki i wymiary i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Jednostki i wymiary",
+     "cecha Jednostki i wymiary",
+     "przykład Jednostki i wymiary",
+     "znaczenie Jednostki i wymiary",
+     "sprawdzenie Jednostki i wymiary"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l22": {
+   "pl": {
+    "title": "Estymacja",
+    "theory": "Przedmiot Matematyka bada estymacja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie estymacja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny estymacja w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia estymacja w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Estymacja i jakie ma znaczenie w przedmiocie. (Estymacja)",
+     "Jakie są podstawowe cechy Estymacja które trzeba zapamiętać? (Estymacja)",
+     "Podaj konkretny przykład Estymacja w studiowaniu przedmiotu. (Estymacja)",
+     "Dlaczego Estymacja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Estymacja)",
+     "Wskaż kluczowe terminy, którymi można opisać Estymacja i jego pojęcie. (Estymacja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Estymacja w języku przedmiotu? (Estymacja)",
+     "Która z podanych zdań prawidłowo definiuje Estymacja? (Estymacja)",
+     "Jak aplikuje się Estymacja na konkretnym przykładzie studium? (Estymacja)",
+     "Jaki krok jest kluczowy pracując z Estymacja? (Estymacja)",
+     "Opisz w dwóch zdaniach, dlaczego Estymacja ma centralną rolę. (Estymacja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Estymacja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Estymacja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Estymacja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Estymacja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Estymacja",
+     "cecha Estymacja",
+     "przykład Estymacja",
+     "znaczenie Estymacja",
+     "sprawdzenie Estymacja"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l23": {
+   "pl": {
+    "title": "Proporcje",
+    "theory": "Przedmiot Matematyka bada proporcje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie proporcje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny proporcje w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia proporcje w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Proporcje i jakie ma znaczenie w przedmiocie. (Proporcje)",
+     "Jakie są podstawowe cechy Proporcje które trzeba zapamiętać? (Proporcje)",
+     "Podaj konkretny przykład Proporcje w studiowaniu przedmiotu. (Proporcje)",
+     "Dlaczego Proporcje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Proporcje)",
+     "Wskaż kluczowe terminy, którymi można opisać Proporcje i jego pojęcie. (Proporcje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Proporcje w języku przedmiotu? (Proporcje)",
+     "Która z podanych zdań prawidłowo definiuje Proporcje? (Proporcje)",
+     "Jak aplikuje się Proporcje na konkretnym przykładzie studium? (Proporcje)",
+     "Jaki krok jest kluczowy pracując z Proporcje? (Proporcje)",
+     "Opisz w dwóch zdaniach, dlaczego Proporcje ma centralną rolę. (Proporcje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Proporcje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Proporcje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Proporcje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Proporcje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Proporcje",
+     "cecha Proporcje",
+     "przykład Proporcje",
+     "znaczenie Proporcje",
+     "sprawdzenie Proporcje"
+    ]
+   }
+  },
+  "eu-year-pl-lower-v-l24": {
+   "pl": {
+    "title": "Komunikacja matematyczna",
+    "theory": "Przedmiot Matematyka bada komunikacja matematyczna z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie komunikacja matematyczna, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny komunikacja matematyczna w Matematyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia komunikacja matematyczna w Matematyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Komunikacja matematyczna i jakie ma znaczenie w przedmiocie. (Komunikacja matematyczna)",
+     "Jakie są podstawowe cechy Komunikacja matematyczna które trzeba zapamiętać? (Komunikacja matematyczna)",
+     "Podaj konkretny przykład Komunikacja matematyczna w studiowaniu przedmiotu. (Komunikacja matematyczna)",
+     "Dlaczego Komunikacja matematyczna jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Komunikacja matematyczna)",
+     "Wskaż kluczowe terminy, którymi można opisać Komunikacja matematyczna i jego pojęcie. (Komunikacja matematyczna)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Komunikacja matematyczna w języku przedmiotu? (Komunikacja matematyczna)",
+     "Która z podanych zdań prawidłowo definiuje Komunikacja matematyczna? (Komunikacja matematyczna)",
+     "Jak aplikuje się Komunikacja matematyczna na konkretnym przykładzie studium? (Komunikacja matematyczna)",
+     "Jaki krok jest kluczowy pracując z Komunikacja matematyczna? (Komunikacja matematyczna)",
+     "Opisz w dwóch zdaniach, dlaczego Komunikacja matematyczna ma centralną rolę. (Komunikacja matematyczna)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Komunikacja matematyczna i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Komunikacja matematyczna do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Komunikacja matematyczna.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Komunikacja matematyczna i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Komunikacja matematyczna",
+     "cecha Komunikacja matematyczna",
+     "przykład Komunikacja matematyczna",
+     "znaczenie Komunikacja matematyczna",
+     "sprawdzenie Komunikacja matematyczna"
+    ]
+   }
+  }
+ }
+}

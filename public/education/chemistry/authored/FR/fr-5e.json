@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "0f821faf957cab9d55e5550f273de063fecf5c176b07197d02bba608c1ac1b8e",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme du cycle 4 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), physique-chimie, thème « Organisation et transformations de la matière » : décrire la constitution et les états de la matière, caractériser les différents changements d’état, masse et volume, mélanges et corps purs, solubilité et miscibilité, séparation des constituants, composition de l’air et de l’eau",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Les états de la matière",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06"
+   ]
+  },
+  {
+   "title": "Masse volumique et identification",
+   "keys": [
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08",
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12"
+   ]
+  },
+  {
+   "title": "Mélanges et solutions",
+   "keys": [
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16",
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18"
+   ]
+  },
+  {
+   "title": "L’eau et l’environnement",
+   "keys": [
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "Les trois états de la matière",
+    "theory": "La matière existe sous trois états principaux : solide, liquide et gazeux. Un solide a une forme propre et un volume propre. Un liquide a un volume propre mais prend la forme du récipient ; sa surface libre au repos est plane et horizontale. Un gaz n’a ni forme ni volume propres : il occupe tout l’espace disponible et peut être comprimé.",
+    "sample": "Le glaçon (solide), l’eau du verre (liquide) et la vapeur d’eau invisible de l’air (gaz) sont trois états de la même substance, l’eau.",
+    "worked": "On classe chaque échantillon en vérifiant s’il possède une forme propre et un volume propre.",
+    "exercises": [
+     "Cite les trois états de la matière.",
+     "Quelles propriétés a un solide ?",
+     "Pourquoi la surface d’un liquide est-elle horizontale au repos ?",
+     "Peut-on comprimer un liquide facilement ?",
+     "Dans quel état est le sable sec, et pourquoi peut-on le verser ?"
+    ],
+    "test": [
+     "Quel état n’a ni forme ni volume propres ?",
+     "Quel état a une forme propre ?",
+     "Comment est la surface libre d’un liquide au repos ?",
+     "Quel état de l’eau est invisible dans l’air ?",
+     "Quel état peut être facilement comprimé ?"
+    ],
+    "steps": [
+     "Observe si l’échantillon a une forme propre.",
+     "Vérifie s’il a un volume propre.",
+     "Conclus sur son état physique."
+    ],
+    "answers": [
+     "l’état gazeux",
+     "l’état solide",
+     "plane et horizontale",
+     "la vapeur d’eau",
+     "l’état gazeux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Description microscopique des états",
+    "theory": "La matière est constituée de particules très petites, les molécules. Dans un solide, elles sont proches, ordonnées (cristal) ou non, et liées entre elles. Dans un liquide, elles sont proches mais désordonnées et peuvent glisser les unes sur les autres. Dans un gaz, elles sont éloignées, désordonnées et en mouvement rapide : c’est ce qui explique la compressibilité.",
+    "sample": "Quand on comprime l’air d’une seringue bouchée, les molécules se rapprochent : il y a beaucoup d’espace vide entre elles.",
+    "worked": "Avec de l’eau liquide, la seringue ne se comprime presque pas : les molécules sont déjà au contact.",
+    "exercises": [
+     "Comment sont les molécules dans un solide ?",
+     "Pourquoi un liquide peut-il couler ?",
+     "Pourquoi un gaz est-il compressible ?",
+     "Dessine un modèle de l’eau liquide.",
+     "Pourquoi un parfum se répand-il dans toute une pièce ?"
+    ],
+    "test": [
+     "Dans quel état les molécules sont-elles éloignées et désordonnées ?",
+     "Comment appelle-t-on un solide aux molécules ordonnées ?",
+     "Que font les molécules d’un liquide les unes par rapport aux autres ?",
+     "Pourquoi l’eau liquide se comprime-t-elle très peu ?",
+     "Qu’y a-t-il entre les molécules d’un gaz ?"
+    ],
+    "steps": [
+     "Rappelle la disposition des molécules dans chaque état.",
+     "Relie cette disposition à la propriété observée.",
+     "Explique le phénomène."
+    ],
+    "answers": [
+     "l’état gazeux",
+     "un cristal",
+     "elles glissent",
+     "les molécules sont au contact",
+     "du vide"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Les changements d’état",
+    "theory": "Un corps peut changer d’état : la fusion (solide → liquide), la solidification (liquide → solide), la vaporisation (liquide → gaz), la liquéfaction (gaz → liquide), la sublimation (solide → gaz) et la condensation (gaz → solide). Un changement d’état est une transformation physique : la substance reste la même, seule l’organisation des molécules change.",
+    "sample": "La buée sur un miroir de salle de bains est une liquéfaction de la vapeur d’eau au contact de la surface froide.",
+    "worked": "La vapeur d’eau devient de l’eau liquide : c’est la même substance, sous un autre état.",
+    "exercises": [
+     "Nomme le passage de l’état solide à l’état liquide.",
+     "Nomme le passage de l’état gazeux à l’état liquide.",
+     "Qu’est-ce que la sublimation ?",
+     "Pourquoi un changement d’état est-il une transformation physique ?",
+     "Quel changement d’état se produit quand le linge sèche ?"
+    ],
+    "test": [
+     "Quel changement d’état produit la buée sur un miroir ?",
+     "Comment appelle-t-on le passage liquide → solide ?",
+     "Quel changement d’état fait fondre un glaçon ?",
+     "Comment appelle-t-on le passage solide → gaz ?",
+     "La substance change-t-elle lors d’un changement d’état ?"
+    ],
+    "steps": [
+     "Identifie l’état initial.",
+     "Identifie l’état final.",
+     "Nomme le changement d’état."
+    ],
+    "answers": [
+     "une liquéfaction",
+     "la solidification",
+     "la fusion",
+     "la sublimation",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Température de changement d’état",
+    "theory": "Pour un corps pur, la température reste constante pendant tout le changement d’état : on observe un palier sur la courbe de température. Sous la pression atmosphérique normale, l’eau pure fond à 0 °C et bout à 100 °C. Pour un mélange, il n’y a pas de palier : la température varie pendant le changement d’état.",
+    "sample": "On chauffe de la glace pilée : la température monte jusqu’à 0 °C, reste à 0 °C tant qu’il reste de la glace, puis remonte.",
+    "worked": "Le palier à 0 °C prouve que l’échantillon est de l’eau pure.",
+    "exercises": [
+     "Qu’est-ce qu’un palier de température ?",
+     "À quelle température l’eau pure bout-elle ?",
+     "Comment distinguer un corps pur d’un mélange grâce à une courbe ?",
+     "Trace l’allure de la courbe de fusion de la glace.",
+     "Pourquoi l’eau salée gèle-t-elle sous 0 °C ?"
+    ],
+    "test": [
+     "À quelle température fond la glace pure ?",
+     "À quelle température bout l’eau pure ?",
+     "Observe-t-on un palier pour un mélange ?",
+     "Que fait la température pendant le changement d’état d’un corps pur ?",
+     "Que prouve le palier à 0 °C ?"
+    ],
+    "steps": [
+     "Trace la courbe de température en fonction du temps.",
+     "Repère un éventuel palier.",
+     "Conclus sur la nature de l’échantillon."
+    ],
+    "answers": [
+     "0 °C",
+     "100 °C",
+     "non",
+     "elle reste constante",
+     "que l’échantillon est de l’eau pure"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Masse et volume lors d’un changement d’état",
+    "theory": "Lors d’un changement d’état, la masse se conserve car le nombre de molécules ne change pas. En revanche, le volume peut varier : l’eau est une exception, car son volume augmente d’environ 9 % quand elle gèle. C’est pourquoi une bouteille pleine d’eau peut éclater au congélateur et pourquoi la glace flotte.",
+    "sample": "Une bouteille contient 500 g d’eau. Après congélation, la glace pèse toujours 500 g, mais occupe environ 545 cm³ au lieu de 500 cm³.",
+    "worked": "La masse est conservée ; le volume augmente d’environ 9 %, ce qui peut déformer ou casser la bouteille.",
+    "exercises": [
+     "La masse change-t-elle lors d’une fusion ?",
+     "Pourquoi la masse se conserve-t-elle ?",
+     "Comment varie le volume de l’eau quand elle gèle ?",
+     "Pourquoi une bouteille pleine d’eau éclate-t-elle au congélateur ?",
+     "Pourquoi les icebergs flottent-ils ?"
+    ],
+    "test": [
+     "Quelle masse de glace obtient-on avec 500 g d’eau ?",
+     "De combien le volume de l’eau augmente-t-il en gelant ?",
+     "Quel volume occupe la glace de l’exemple ?",
+     "Quelle grandeur se conserve lors d’un changement d’état ?",
+     "La glace flotte-t-elle sur l’eau ?"
+    ],
+    "steps": [
+     "Mesure la masse avant et après.",
+     "Mesure le volume avant et après.",
+     "Pour finir : Compare et conclus."
+    ],
+    "answers": [
+     "500 g",
+     "d’environ 9 %",
+     "environ 545 cm³",
+     "la masse",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Mesurer masse et volume",
+    "theory": "La masse se mesure avec une balance, en grammes (g) ou kilogrammes (kg). Le volume d’un liquide se mesure avec une éprouvette graduée, en millilitres (mL) ou litres (L) ; on lit au bas du ménisque, l’œil à hauteur de la surface. Le volume d’un solide irrégulier se mesure par déplacement d’eau. On retient : 1 L = 1 dm³ = 1 000 mL et 1 mL = 1 cm³.",
+    "sample": "Une éprouvette contient 50 mL d’eau. On y plonge un caillou : le niveau monte à 62 mL. Volume du caillou : 62 − 50 = 12 mL = 12 cm³.",
+    "worked": "Le volume d’eau déplacée est égal au volume du solide immergé.",
+    "exercises": [
+     "Avec quel instrument mesure-t-on une masse ?",
+     "Comment lit-on correctement une éprouvette ?",
+     "Convertis 2,5 L en mL.",
+     "Explique la méthode par déplacement d’eau.",
+     "Calcule le volume d’un objet qui fait passer l’eau de 40 mL à 55 mL."
+    ],
+    "test": [
+     "Quel volume a le caillou de l’exemple ?",
+     "Combien de mL dans 1 L ?",
+     "À quoi correspond 1 mL en cm³ ?",
+     "Où lit-on le niveau dans une éprouvette ?",
+     "Quel volume pour un niveau passant de 40 mL à 55 mL ?"
+    ],
+    "steps": [
+     "Note le volume initial.",
+     "Note le volume final après immersion.",
+     "Calcule la différence."
+    ],
+    "answers": [
+     "12 cm³",
+     "1 000 mL",
+     "1 cm³",
+     "au bas du ménisque",
+     "15 mL"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "La masse volumique",
+    "theory": "La masse volumique ρ d’une substance est la masse d’un volume unité : ρ = m ÷ V. Elle s’exprime en g/cm³, g/L ou kg/m³. Celle de l’eau liquide vaut 1,0 g/cm³ (1 000 kg/m³). Un objet plus dense que l’eau coule, un objet moins dense flotte. La masse volumique permet d’identifier une substance.",
+    "sample": "Un cube de 10 cm³ a une masse de 27 g : ρ = 27 ÷ 10 = 2,7 g/cm³. C’est la masse volumique de l’aluminium.",
+    "worked": "On compare la valeur calculée à un tableau de masses volumiques pour identifier le matériau.",
+    "exercises": [
+     "Écris la formule de la masse volumique.",
+     "Quelle est la masse volumique de l’eau ?",
+     "Calcule ρ pour 78 g et 10 cm³.",
+     "Pourquoi un bouchon de liège flotte-t-il ?",
+     "Convertis 1,0 g/cm³ en kg/m³."
+    ],
+    "test": [
+     "Quelle masse volumique dans l’exemple ?",
+     "Quel métal a une masse volumique de 2,7 g/cm³ ?",
+     "Quelle masse volumique pour 78 g et 10 cm³ ?",
+     "Un objet de masse volumique 0,8 g/cm³ flotte-t-il sur l’eau ?",
+     "Combien de kg/m³ pour 1,0 g/cm³ ?"
+    ],
+    "steps": [
+     "D’abord : Mesure la masse.",
+     "Ensuite : Mesure le volume.",
+     "Calcule ρ = m ÷ V et compare à un tableau."
+    ],
+    "answers": [
+     "2,7 g/cm³",
+     "l’aluminium",
+     "7,8 g/cm³ (fer)",
+     "oui",
+     "1 000 kg/m³"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Masse d’un litre d’air",
+    "theory": "Un gaz a une masse, même s’il est invisible. Un litre d’air a une masse d’environ 1,2 g dans les conditions usuelles. On peut le montrer en pesant un ballon avant et après l’avoir gonflé, ou en pesant une bouteille dans laquelle on a comprimé de l’air. L’air est donc de la matière.",
+    "sample": "Une bouteille pèse 520,0 g. On y injecte 2,0 L d’air supplémentaires avec une pompe : elle pèse 522,4 g.",
+    "worked": "La masse de 2,0 L d’air est 522,4 − 520,0 = 2,4 g, soit 1,2 g par litre.",
+    "exercises": [
+     "L’air a-t-il une masse ?",
+     "Quelle est la masse d’un litre d’air ?",
+     "Propose une expérience pour peser de l’air.",
+     "Calcule la masse de 10 L d’air.",
+     "Calcule la masse d’air dans une salle de 150 m³."
+    ],
+    "test": [
+     "Quelle masse de 2,0 L d’air dans l’exemple ?",
+     "Quelle masse d’un litre d’air ?",
+     "Quelle masse de 10 L d’air ?",
+     "Combien de litres dans 1 m³ ?",
+     "Quelle masse d’air dans une salle de 150 m³ ?"
+    ],
+    "steps": [
+     "Pèse le récipient avant.",
+     "Ajoute un volume d’air connu et pèse.",
+     "Calcule la masse par litre."
+    ],
+    "answers": [
+     "2,4 g",
+     "environ 1,2 g",
+     "12 g",
+     "1 000 L",
+     "environ 180 kg"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "Corps purs et mélanges",
+    "theory": "Un corps pur est constitué d’une seule espèce chimique (eau distillée, sel pur, dioxygène). Un mélange contient plusieurs espèces chimiques. Il est homogène si l’on ne distingue pas ses constituants à l’œil nu (eau salée, air), hétérogène sinon (eau boueuse, vinaigrette). Les caractéristiques physiques d’un corps pur (températures de changement d’état, masse volumique) sont fixes.",
+    "sample": "L’eau minérale est un mélange homogène : l’étiquette indique des ions dissous (calcium, magnésium…).",
+    "worked": "Bien qu’elle paraisse limpide, elle n’est pas un corps pur, contrairement à l’eau distillée.",
+    "exercises": [
+     "Définis un corps pur.",
+     "Distingue mélange homogène et hétérogène.",
+     "L’eau minérale est-elle un corps pur ?",
+     "Classe : air, lait, sucre, jus d’orange avec pulpe.",
+     "Comment vérifier qu’un liquide est un corps pur ?"
+    ],
+    "test": [
+     "Quelle eau est un corps pur ?",
+     "Quel type de mélange est l’eau boueuse ?",
+     "Quel type de mélange est l’air ?",
+     "Quel type de mélange est l’eau minérale ?",
+     "Quel type de mélange est la vinaigrette ?"
+    ],
+    "steps": [
+     "Observe l’échantillon.",
+     "Distingue un ou plusieurs constituants.",
+     "Classe en corps pur, mélange homogène ou hétérogène."
+    ],
+    "answers": [
+     "l’eau distillée",
+     "hétérogène",
+     "homogène",
+     "homogène",
+     "hétérogène"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "Identifier l’eau et les gaz",
+    "theory": "Des tests chimiques permettent d’identifier des substances. Le sulfate de cuivre anhydre, blanc, devient bleu en présence d’eau. L’eau de chaux se trouble en présence de dioxyde de carbone. Une bûchette incandescente se rallume dans le dioxygène. Le dihydrogène produit une petite détonation au contact d’une flamme.",
+    "sample": "On souffle à la paille dans de l’eau de chaux : elle se trouble. L’air expiré contient du dioxyde de carbone.",
+    "worked": "Le trouble de l’eau de chaux est le test caractéristique du dioxyde de carbone.",
+    "exercises": [
+     "Quel test met en évidence l’eau ?",
+     "Quel test met en évidence le dioxyde de carbone ?",
+     "Comment identifier le dioxygène ?",
+     "Comment identifier le dihydrogène ?",
+     "Comment montrer que la sueur contient de l’eau ?"
+    ],
+    "test": [
+     "Quelle couleur prend le sulfate de cuivre anhydre avec l’eau ?",
+     "Quel gaz trouble l’eau de chaux ?",
+     "Quel gaz rallume une bûchette incandescente ?",
+     "Quel gaz produit une détonation à la flamme ?",
+     "Quelle couleur a le sulfate de cuivre anhydre sec ?"
+    ],
+    "steps": [
+     "Choisis le test adapté.",
+     "Ensuite : Réalise le test.",
+     "Interprète l’observation."
+    ],
+    "answers": [
+     "bleue",
+     "le dioxyde de carbone",
+     "le dioxygène",
+     "le dihydrogène",
+     "blanche"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "La composition de l’air",
+    "theory": "L’air est un mélange homogène de gaz : environ 78 % de diazote et 21 % de dioxygène en volume, plus 1 % d’autres gaz (argon, dioxyde de carbone à 0,04 %, vapeur d’eau). Le dioxygène est indispensable à la respiration et aux combustions. La teneur en dioxyde de carbone augmente à cause des activités humaines.",
+    "sample": "Dans une salle de 100 m³, il y a environ 78 m³ de diazote et 21 m³ de dioxygène.",
+    "worked": "On applique les pourcentages en volume au volume total de la salle.",
+    "exercises": [
+     "Cite les deux principaux gaz de l’air.",
+     "Quel pourcentage de dioxygène contient l’air ?",
+     "Calcule le volume de dioxygène dans 500 L d’air.",
+     "Pourquoi la teneur en CO₂ augmente-t-elle ?",
+     "Quel gaz de l’air est indispensable aux combustions ?"
+    ],
+    "test": [
+     "Quel pourcentage de diazote dans l’air ?",
+     "Quel volume de dioxygène dans la salle de 100 m³ ?",
+     "Quel volume de dioxygène dans 500 L d’air ?",
+     "Quelle teneur en dioxyde de carbone dans l’air ?",
+     "Quel gaz est indispensable à la respiration ?"
+    ],
+    "steps": [
+     "Relève le volume total d’air.",
+     "Applique le pourcentage du gaz.",
+     "Calcule le volume du gaz."
+    ],
+    "answers": [
+     "78 %",
+     "21 m³",
+     "105 L",
+     "0,04 %",
+     "le dioxygène"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Pictogrammes de sécurité",
+    "theory": "Les produits chimiques portent des pictogrammes de danger normalisés (système SGH) : inflammable (flamme), corrosif (main et surface rongées), toxique (tête de mort), dangereux pour l’environnement (arbre et poisson), nocif ou irritant (point d’exclamation). Au laboratoire, on porte une blouse et des lunettes, et on lit toujours l’étiquette.",
+    "sample": "Un flacon d’acétone porte le pictogramme flamme : il faut le tenir éloigné de toute source de chaleur.",
+    "worked": "Le pictogramme indique le danger principal et les précautions à prendre.",
+    "exercises": [
+     "Que signifie le pictogramme flamme ?",
+     "Que signifie le pictogramme main rongée ?",
+     "Cite deux équipements de protection au laboratoire.",
+     "Que faire en cas de projection dans l’œil ?",
+     "Où trouve-t-on les pictogrammes de danger à la maison ?"
+    ],
+    "test": [
+     "Quel pictogramme porte l’acétone ?",
+     "Quel danger signale la tête de mort ?",
+     "Quel pictogramme signale un danger pour l’environnement ?",
+     "Quel équipement protège les yeux ?",
+     "Quel système normalise les pictogrammes ?"
+    ],
+    "steps": [
+     "Repère le pictogramme.",
+     "Identifie le danger.",
+     "Adopte les précautions adaptées."
+    ],
+    "answers": [
+     "la flamme",
+     "toxique",
+     "l’arbre et le poisson",
+     "les lunettes de protection",
+     "le SGH"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "La dissolution",
+    "theory": "Quand on dissout un solide (soluté) dans un liquide (solvant), on obtient une solution. Le soluté n’a pas disparu : ses particules se sont dispersées entre celles du solvant. La masse se conserve : masse de la solution = masse du solvant + masse du soluté. Le volume de la solution, lui, n’est pas forcément la somme des volumes.",
+    "sample": "On dissout 10 g de sel dans 200 g d’eau : la solution pèse 210 g.",
+    "worked": "La masse totale est conservée lors de la dissolution, même si le sel n’est plus visible.",
+    "exercises": [
+     "Définis soluté, solvant et solution.",
+     "Le sucre disparaît-il quand il se dissout ?",
+     "Calcule la masse d’une solution de 25 g de sucre dans 250 g d’eau.",
+     "Comment prouver que le sel est toujours présent ?",
+     "La dissolution est-elle une transformation chimique ?"
+    ],
+    "test": [
+     "Quelle masse de solution dans l’exemple ?",
+     "Comment appelle-t-on la substance dissoute ?",
+     "Comment appelle-t-on le liquide qui dissout ?",
+     "Quelle masse de solution avec 25 g de sucre et 250 g d’eau ?",
+     "Quelle grandeur se conserve lors d’une dissolution ?"
+    ],
+    "steps": [
+     "Pèse le solvant et le soluté.",
+     "Réalise la dissolution.",
+     "Vérifie la conservation de la masse."
+    ],
+    "answers": [
+     "210 g",
+     "le soluté",
+     "le solvant",
+     "275 g",
+     "la masse"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Solubilité et saturation",
+    "theory": "La solubilité est la masse maximale de soluté que l’on peut dissoudre dans un litre de solvant à une température donnée. Au-delà, la solution est saturée et le solide en excès se dépose. La solubilité du sel dans l’eau vaut environ 360 g/L à 20 °C ; celle du sucre est beaucoup plus élevée (environ 2 000 g/L). En général, la solubilité d’un solide augmente avec la température.",
+    "sample": "On verse 200 g de sel dans 0,5 L d’eau à 20 °C : on peut dissoudre au maximum 180 g, il reste 20 g de sel au fond.",
+    "worked": "La solution est saturée ; chauffer permettrait de dissoudre un peu plus de sel.",
+    "exercises": [
+     "Définis la solubilité.",
+     "Qu’est-ce qu’une solution saturée ?",
+     "Calcule la masse maximale de sel dissoute dans 2 L d’eau.",
+     "Comment varie la solubilité d’un solide avec la température ?",
+     "Pourquoi le sucre se dissout-il mieux dans le thé chaud ?"
+    ],
+    "test": [
+     "Quelle masse de sel reste au fond dans l’exemple ?",
+     "Quelle solubilité du sel dans l’eau à 20 °C ?",
+     "Quelle masse maximale de sel dans 0,5 L ?",
+     "Quelle masse maximale de sel dans 2 L d’eau ?",
+     "Quelle solubilité approximative du sucre ?"
+    ],
+    "steps": [
+     "Relève la solubilité et le volume de solvant.",
+     "Calcule la masse maximale dissoute.",
+     "Compare à la masse introduite."
+    ],
+    "answers": [
+     "20 g",
+     "environ 360 g/L",
+     "180 g",
+     "720 g",
+     "environ 2 000 g/L"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Miscibilité des liquides",
+    "theory": "Deux liquides sont miscibles s’ils forment un mélange homogène (eau et alcool, eau et vinaigre). Ils sont non miscibles s’ils forment un mélange hétérogène en deux phases (eau et huile). Le liquide le moins dense se place au-dessus. On peut séparer deux liquides non miscibles avec une ampoule à décanter.",
+    "sample": "On verse de l’huile (0,92 g/cm³) dans de l’eau (1,0 g/cm³) : deux phases apparaissent, l’huile au-dessus.",
+    "worked": "L’huile, moins dense que l’eau et non miscible, forme la phase supérieure.",
+    "exercises": [
+     "Qu’est-ce que deux liquides miscibles ?",
+     "Cite deux liquides non miscibles.",
+     "Quel liquide se place au-dessus dans un mélange hétérogène ?",
+     "Quel instrument sépare deux liquides non miscibles ?",
+     "Pourquoi faut-il agiter une vinaigrette avant de la servir ?"
+    ],
+    "test": [
+     "Quel liquide est au-dessus dans le mélange eau-huile ?",
+     "Quelle masse volumique a l’huile de l’exemple ?",
+     "L’eau et l’alcool sont-ils miscibles ?",
+     "Combien de phases forme un mélange eau-huile ?",
+     "Quel instrument permet de séparer l’eau et l’huile ?"
+    ],
+    "steps": [
+     "Mélange les deux liquides.",
+     "Observe le nombre de phases.",
+     "Conclus sur la miscibilité."
+    ],
+    "answers": [
+     "l’huile",
+     "0,92 g/cm³",
+     "oui",
+     "deux",
+     "l’ampoule à décanter"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Séparer les constituants : décantation et filtration",
+    "theory": "Pour séparer un mélange hétérogène solide-liquide, on peut laisser décanter : les particules solides, plus denses, se déposent au fond. La filtration retient les particules solides dans un filtre ; le liquide recueilli s’appelle le filtrat. Ces deux techniques sont utilisées dans les stations de traitement de l’eau potable.",
+    "sample": "On filtre une eau boueuse avec un filtre en papier : la terre reste dans le filtre, le filtrat est limpide.",
+    "worked": "Le filtrat est limpide mais peut encore contenir des substances dissoutes : il n’est pas forcément potable.",
+    "exercises": [
+     "Qu’est-ce que la décantation ?",
+     "Qu’est-ce qu’un filtrat ?",
+     "Pourquoi le filtrat n’est-il pas forcément potable ?",
+     "Dans quel ordre réalise-t-on décantation et filtration ?",
+     "Où ces techniques sont-elles utilisées ?"
+    ],
+    "test": [
+     "Comment s’appelle le liquide recueilli après filtration ?",
+     "Où reste la terre lors de la filtration ?",
+     "Quelle technique laisse les solides se déposer au fond ?",
+     "Le filtrat est-il forcément potable ?",
+     "Quel type de mélange sépare-t-on par filtration ?"
+    ],
+    "steps": [
+     "Laisse décanter le mélange.",
+     "Filtre le liquide surnageant.",
+     "Pour finir : Observe le filtrat."
+    ],
+    "answers": [
+     "le filtrat",
+     "dans le filtre",
+     "la décantation",
+     "non",
+     "un mélange hétérogène solide-liquide"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "La distillation",
+    "theory": "La distillation sépare les constituants d’un mélange homogène grâce à leurs températures d’ébullition différentes. On chauffe le mélange ; le constituant le plus volatil se vaporise le premier, puis se liquéfie dans un réfrigérant ; on recueille le distillat. Elle permet d’obtenir de l’eau distillée à partir d’eau salée ou d’extraire des parfums.",
+    "sample": "On distille de l’eau salée : la vapeur d’eau se liquéfie dans le réfrigérant, le sel reste dans le ballon.",
+    "worked": "Le distillat est de l’eau pure : on peut le vérifier par son palier d’ébullition à 100 °C.",
+    "exercises": [
+     "Sur quelle propriété repose la distillation ?",
+     "Décris le montage de distillation.",
+     "Quel est le rôle du réfrigérant ?",
+     "Qu’obtient-on en distillant de l’eau salée ?",
+     "Comment vérifier que le distillat est de l’eau pure ?"
+    ],
+    "test": [
+     "Où reste le sel lors de la distillation ?",
+     "Comment s’appelle le liquide recueilli ?",
+     "Quel élément du montage liquéfie la vapeur ?",
+     "Quel type de mélange sépare-t-on par distillation ?",
+     "À quelle température bout le distillat d’eau pure ?"
+    ],
+    "steps": [
+     "D’abord : Chauffe le mélange.",
+     "Liquéfie les vapeurs dans le réfrigérant.",
+     "Recueille et caractérise le distillat."
+    ],
+    "answers": [
+     "dans le ballon",
+     "le distillat",
+     "le réfrigérant",
+     "un mélange homogène",
+     "100 °C"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "La chromatographie",
+    "theory": "La chromatographie sur papier sépare les espèces colorées d’un mélange. On dépose une goutte du mélange sur une ligne de départ, puis on trempe le bas du papier dans un éluant. En montant, l’éluant entraîne chaque espèce à une vitesse différente. On compare les taches obtenues à celles d’espèces de référence pour les identifier.",
+    "sample": "L’encre noire d’un feutre donne trois taches : bleue, jaune et rouge. Elle est donc un mélange de trois colorants.",
+    "worked": "Une espèce pure ne donne qu’une seule tache ; deux taches à la même hauteur correspondent à la même espèce.",
+    "exercises": [
+     "À quoi sert la chromatographie ?",
+     "Qu’est-ce que l’éluant ?",
+     "Combien de taches donne une espèce pure ?",
+     "Comment identifier une espèce sur un chromatogramme ?",
+     "Pourquoi la ligne de départ doit-elle être au-dessus de l’éluant ?"
+    ],
+    "test": [
+     "Combien de colorants contient l’encre noire de l’exemple ?",
+     "Que révèle une tache unique sur le chromatogramme ?",
+     "Comment s’appelle le liquide qui monte dans le papier ?",
+     "Que signifient deux taches à la même hauteur ?",
+     "Quelles couleurs apparaissent pour l’encre noire de l’exemple ?"
+    ],
+    "steps": [
+     "Dépose les échantillons sur la ligne de départ.",
+     "Laisse migrer l’éluant.",
+     "Compare les taches aux références."
+    ],
+    "answers": [
+     "trois",
+     "une espèce pure",
+     "l’éluant",
+     "la même espèce",
+     "bleue, jaune et rouge"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "Le cycle de l’eau",
+    "theory": "L’eau circule en permanence entre les océans, l’atmosphère et les continents. Elle s’évapore sous l’action du Soleil, se liquéfie en fines gouttelettes formant les nuages, retombe en précipitations (pluie, neige), ruisselle ou s’infiltre dans les nappes souterraines, puis rejoint les océans. Ce cycle fait intervenir plusieurs changements d’état.",
+    "sample": "Les nuages ne sont pas de la vapeur d’eau : ce sont de minuscules gouttelettes d’eau liquide ou des cristaux de glace.",
+    "worked": "La vapeur d’eau, gaz invisible, s’est liquéfiée en refroidissant en altitude.",
+    "exercises": [
+     "Décris les étapes du cycle de l’eau.",
+     "Quelle source d’énergie fait fonctionner le cycle ?",
+     "De quoi sont formés les nuages ?",
+     "Quel changement d’état forme la neige ?",
+     "Qu’est-ce qu’une nappe phréatique ?"
+    ],
+    "test": [
+     "De quoi sont constitués les nuages ?",
+     "Quel changement d’état fait monter l’eau des océans ?",
+     "Quelle énergie fait fonctionner le cycle de l’eau ?",
+     "Comment s’appelle l’eau qui pénètre dans le sol ?",
+     "Où l’eau stockée sous terre se trouve-t-elle ?"
+    ],
+    "steps": [
+     "Identifie chaque étape du cycle.",
+     "Nomme les changements d’état.",
+     "Relie chaque étape à sa cause."
+    ],
+    "answers": [
+     "de gouttelettes d’eau liquide ou de glace",
+     "l’évaporation",
+     "l’énergie solaire",
+     "l’infiltration",
+     "dans les nappes souterraines"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "Eau potable et traitement",
+    "theory": "L’eau potable doit être limpide, sans microbes dangereux, et respecter des teneurs limites en substances dissoutes (nitrates < 50 mg/L, par exemple). Dans une usine de traitement, l’eau est dégrillée, décantée, filtrée sur sable puis sur charbon actif, et désinfectée (chlore ou ozone). Les eaux usées sont épurées avant leur retour dans la nature.",
+    "sample": "Une analyse indique 62 mg/L de nitrates dans l’eau d’un puits : cette eau n’est pas potable.",
+    "worked": "La teneur mesurée (62 mg/L) dépasse la limite réglementaire de 50 mg/L.",
+    "exercises": [
+     "Quelles conditions doit remplir une eau potable ?",
+     "Décris les étapes du traitement de l’eau.",
+     "À quoi sert le charbon actif ?",
+     "Pourquoi désinfecte-t-on l’eau ?",
+     "D’où viennent les nitrates dans les eaux ?"
+    ],
+    "test": [
+     "L’eau du puits de l’exemple est-elle potable ?",
+     "Quelle limite pour les nitrates dans l’eau potable ?",
+     "Quel matériau retient les goûts et les odeurs ?",
+     "Quel produit désinfecte l’eau ?",
+     "Comment appelle-t-on l’usine qui nettoie les eaux usées ?"
+    ],
+    "steps": [
+     "Compare la teneur mesurée à la limite.",
+     "Identifie les traitements nécessaires.",
+     "Conclus sur la potabilité."
+    ],
+    "answers": [
+     "non",
+     "50 mg/L",
+     "le charbon actif",
+     "le chlore ou l’ozone",
+     "la station d’épuration"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Préserver la ressource en eau",
+    "theory": "Seulement 2,5 % de l’eau de la Terre est douce, et moins de 1 % est facilement accessible. Un Français consomme environ 150 litres d’eau par jour à domicile. Les pollutions (pesticides, rejets industriels, plastiques) et les sécheresses menacent la ressource. Des gestes simples (douche courte, réparation des fuites) permettent de l’économiser.",
+    "sample": "Une fuite de robinet goutte-à-goutte gaspille environ 100 L par jour, soit 36 500 L par an.",
+    "worked": "Réparer une fuite économise autant d’eau que plusieurs mois de consommation d’une personne.",
+    "exercises": [
+     "Quelle part de l’eau terrestre est douce ?",
+     "Combien d’eau un Français consomme-t-il par jour ?",
+     "Cite trois sources de pollution de l’eau.",
+     "Calcule l’eau perdue en un mois par la fuite de l’exemple.",
+     "Propose trois gestes pour économiser l’eau."
+    ],
+    "test": [
+     "Quel pourcentage de l’eau terrestre est douce ?",
+     "Combien de litres par jour consomme un Français à domicile ?",
+     "Combien d’eau gaspille la fuite en un an ?",
+     "Combien d’eau gaspille la fuite en un mois ?",
+     "Combien de litres par jour gaspille un goutte-à-goutte ?"
+    ],
+    "steps": [
+     "Évalue la consommation.",
+     "Identifie les gaspillages.",
+     "Propose des actions correctrices."
+    ],
+    "answers": [
+     "2,5 %",
+     "environ 150 L",
+     "36 500 L",
+     "environ 3 000 L",
+     "environ 100 L"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Atomes et molécules : premiers modèles",
+    "theory": "Les molécules sont formées d’atomes liés entre eux. Chaque type d’atome est représenté par un symbole : H (hydrogène), O (oxygène), C (carbone), N (azote). Une formule chimique indique la nature et le nombre d’atomes : H₂O contient 2 atomes d’hydrogène et 1 atome d’oxygène ; O₂ contient 2 atomes d’oxygène. On représente les molécules par des modèles moléculaires.",
+    "sample": "La molécule de dioxyde de carbone CO₂ contient 1 atome de carbone et 2 atomes d’oxygène, soit 3 atomes au total.",
+    "worked": "L’indice placé en bas à droite d’un symbole indique le nombre d’atomes de ce type.",
+    "exercises": [
+     "Qu’est-ce qu’une molécule ?",
+     "Donne le symbole de l’atome de carbone.",
+     "Combien d’atomes contient la molécule d’eau ?",
+     "Écris la formule du dioxygène.",
+     "Décompose la formule du méthane CH₄."
+    ],
+    "test": [
+     "Combien d’atomes au total dans CO₂ ?",
+     "Combien d’atomes d’hydrogène dans H₂O ?",
+     "Quel symbole représente l’azote ?",
+     "Combien d’atomes dans la molécule de méthane CH₄ ?",
+     "Que signifie l’indice 2 dans O₂ ?"
+    ],
+    "steps": [
+     "Lis les symboles de la formule.",
+     "Ensuite : Lis les indices.",
+     "Compte les atomes de chaque type."
+    ],
+    "answers": [
+     "3",
+     "2",
+     "N",
+     "5",
+     "deux atomes d’oxygène"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Transformation physique ou chimique ?",
+    "theory": "Lors d’une transformation physique (changement d’état, dissolution, mélange), les espèces chimiques restent les mêmes. Lors d’une transformation chimique, des espèces disparaissent (les réactifs) et de nouvelles apparaissent (les produits). Indices d’une transformation chimique : changement de couleur, dégagement de gaz, apparition d’un solide, dégagement de chaleur ou de lumière.",
+    "sample": "Le fer rouille : une substance brun-orangé, la rouille, apparaît à la place du fer gris. C’est une transformation chimique.",
+    "worked": "Une nouvelle espèce chimique s’est formée, alors que la fonte d’un glaçon ne produit que de l’eau.",
+    "exercises": [
+     "Donne deux exemples de transformations physiques.",
+     "Qu’est-ce qu’un réactif ?",
+     "Cite trois indices d’une transformation chimique.",
+     "La cuisson d’un œuf est-elle une transformation chimique ?",
+     "Classe : fonte du beurre, combustion du bois, dissolution du sucre."
+    ],
+    "test": [
+     "Quelle substance apparaît quand le fer rouille ?",
+     "Comment appelle-t-on les espèces qui apparaissent ?",
+     "La dissolution du sucre est-elle une transformation chimique ?",
+     "Quel type de transformation est la combustion du bois ?",
+     "Comment appelle-t-on les espèces qui disparaissent ?"
+    ],
+    "steps": [
+     "Identifie les espèces avant et après.",
+     "Cherche les indices d’une transformation chimique.",
+     "Classe la transformation."
+    ],
+    "answers": [
+     "la rouille",
+     "les produits",
+     "non",
+     "une transformation chimique",
+     "les réactifs"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "Les gaz dissous dans l’eau",
+    "theory": "Des gaz peuvent se dissoudre dans l’eau. Le dioxygène dissous permet aux poissons de respirer. Le dioxyde de carbone dissous sous pression rend une boisson gazeuse : à l’ouverture, la pression diminue et le gaz s’échappe sous forme de bulles. Contrairement aux solides, la solubilité d’un gaz diminue quand la température augmente.",
+    "sample": "Une bouteille de soda ouverte perd plus vite ses bulles à 30 °C qu’au réfrigérateur à 5 °C.",
+    "worked": "Le dioxyde de carbone est moins soluble dans l’eau chaude : il s’échappe plus rapidement.",
+    "exercises": [
+     "Cite deux gaz qui se dissolvent dans l’eau.",
+     "Pourquoi des bulles apparaissent-elles à l’ouverture d’un soda ?",
+     "Comment varie la solubilité d’un gaz avec la température ?",
+     "Pourquoi les poissons souffrent-ils lors des canicules ?",
+     "Propose un test pour identifier le gaz d’un soda."
+    ],
+    "test": [
+     "Quel gaz rend une boisson gazeuse ?",
+     "Quel gaz dissous permet aux poissons de respirer ?",
+     "Le soda perd-il ses bulles plus vite à 30 °C ou à 5 °C ?",
+     "Que fait la solubilité d’un gaz quand la température augmente ?",
+     "Que se passe-t-il pour la pression à l’ouverture de la bouteille ?"
+    ],
+    "steps": [
+     "Identifie le gaz dissous.",
+     "Analyse l’effet de la température et de la pression.",
+     "Explique l’observation."
+    ],
+    "answers": [
+     "le dioxyde de carbone",
+     "le dioxygène",
+     "à 30 °C",
+     "elle diminue",
+     "elle diminue"
+    ]
+   }
+  }
+ }
+}

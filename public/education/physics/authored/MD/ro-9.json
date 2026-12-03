@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "9",
+ "version": "a9a3486d7738809ca99bbbdf45addd3be4f350507b5cb7c478ba85258e8494a5",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Fizica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Fizica · clasa IX (gimnaziu)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Mecanică și energie",
+   "keys": [
+    "eu-year-md-lower-9-l01",
+    "eu-year-md-lower-9-l02",
+    "eu-year-md-lower-9-l03",
+    "eu-year-md-lower-9-l04",
+    "eu-year-md-lower-9-l05",
+    "eu-year-md-lower-9-l06",
+    "eu-year-md-lower-9-l07",
+    "eu-year-md-lower-9-l08"
+   ]
+  },
+  {
+   "title": "Lichele și calor",
+   "keys": [
+    "eu-year-md-lower-9-l09",
+    "eu-year-md-lower-9-l10",
+    "eu-year-md-lower-9-l11",
+    "eu-year-md-lower-9-l12",
+    "eu-year-md-lower-9-l13",
+    "eu-year-md-lower-9-l14",
+    "eu-year-md-lower-9-l15",
+    "eu-year-md-lower-9-l16"
+   ]
+  },
+  {
+   "title": "Electric și experimentare",
+   "keys": [
+    "eu-year-md-lower-9-l17",
+    "eu-year-md-lower-9-l18",
+    "eu-year-md-lower-9-l19",
+    "eu-year-md-lower-9-l20",
+    "eu-year-md-lower-9-l21",
+    "eu-year-md-lower-9-l22",
+    "eu-year-md-lower-9-l23",
+    "eu-year-md-lower-9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-9-l01": {
+   "ro": {
+    "title": "Mișcarea și viteza",
+    "theory": "Disciplina Fizica studiază mișcarea și viteza cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de mișcarea și viteza, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de mișcarea și viteza în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de mișcarea și viteza în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Mișcarea și viteza și rolul său în disciplina. (Mișcarea și viteza)",
+     "Ce sunt proprietățile principale ale Mișcarea și viteza care trebuie reținute? (Mișcarea și viteza)",
+     "Citește un exemplu concret de Mișcarea și viteza în studiul disciplinei. (Mișcarea și viteza)",
+     "De ce Mișcarea și viteza este important? Răspunde într-o frază clară. (Mișcarea și viteza)",
+     "Indică cu termenii cheie cu care se poate descrie Mișcarea și viteza și noțiunea sa. (Mișcarea și viteza)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Mișcarea și viteza în limba disciplinei? (Mișcarea și viteza)",
+     "Care dintre frazele date definiește corect Mișcarea și viteza? (Mișcarea și viteza)",
+     "Cum se aplică Mișcarea și viteza într-un exemplu concret de studiu? (Mișcarea și viteza)",
+     "Care este pasul esențial lucrând cu Mișcarea și viteza? (Mișcarea și viteza)",
+     "Povestește în două fraze motivele pentru care Mișcarea și viteza are un rol central. (Mișcarea și viteza)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Mișcarea și viteza și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Mișcarea și viteza la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Mișcarea și viteza.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Mișcarea și viteza și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Mișcarea și viteza",
+     "proprietatea Mișcarea și viteza",
+     "exemplu Mișcarea și viteza",
+     "importanța Mișcarea și viteza",
+     "verificarea Mișcarea și viteza"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l02": {
+   "ro": {
+    "title": "Forțele și efectele",
+    "theory": "Disciplina Fizica studiază forțele și efectele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de forțele și efectele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de forțele și efectele în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de forțele și efectele în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Forțele și efectele și rolul său în disciplina. (Forțele și efectele)",
+     "Ce sunt proprietățile principale ale Forțele și efectele care trebuie reținute? (Forțele și efectele)",
+     "Citește un exemplu concret de Forțele și efectele în studiul disciplinei. (Forțele și efectele)",
+     "De ce Forțele și efectele este important? Răspunde într-o frază clară. (Forțele și efectele)",
+     "Indică cu termenii cheie cu care se poate descrie Forțele și efectele și noțiunea sa. (Forțele și efectele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Forțele și efectele în limba disciplinei? (Forțele și efectele)",
+     "Care dintre frazele date definiește corect Forțele și efectele? (Forțele și efectele)",
+     "Cum se aplică Forțele și efectele într-un exemplu concret de studiu? (Forțele și efectele)",
+     "Care este pasul esențial lucrând cu Forțele și efectele? (Forțele și efectele)",
+     "Povestește în două fraze motivele pentru care Forțele și efectele are un rol central. (Forțele și efectele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Forțele și efectele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Forțele și efectele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Forțele și efectele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Forțele și efectele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Forțele și efectele",
+     "proprietatea Forțele și efectele",
+     "exemplu Forțele și efectele",
+     "importanța Forțele și efectele",
+     "verificarea Forțele și efectele"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l03": {
+   "ro": {
+    "title": "Gravitația și greutatea",
+    "theory": "Disciplina Fizica studiază gravitația și greutatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de gravitația și greutatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de gravitația și greutatea în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de gravitația și greutatea în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Gravitația și greutatea și rolul său în disciplina. (Gravitația și greutatea)",
+     "Ce sunt proprietățile principale ale Gravitația și greutatea care trebuie reținute? (Gravitația și greutatea)",
+     "Citește un exemplu concret de Gravitația și greutatea în studiul disciplinei. (Gravitația și greutatea)",
+     "De ce Gravitația și greutatea este important? Răspunde într-o frază clară. (Gravitația și greutatea)",
+     "Indică cu termenii cheie cu care se poate descrie Gravitația și greutatea și noțiunea sa. (Gravitația și greutatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Gravitația și greutatea în limba disciplinei? (Gravitația și greutatea)",
+     "Care dintre frazele date definiește corect Gravitația și greutatea? (Gravitația și greutatea)",
+     "Cum se aplică Gravitația și greutatea într-un exemplu concret de studiu? (Gravitația și greutatea)",
+     "Care este pasul esențial lucrând cu Gravitația și greutatea? (Gravitația și greutatea)",
+     "Povestește în două fraze motivele pentru care Gravitația și greutatea are un rol central. (Gravitația și greutatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Gravitația și greutatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Gravitația și greutatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Gravitația și greutatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Gravitația și greutatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Gravitația și greutatea",
+     "proprietatea Gravitația și greutatea",
+     "exemplu Gravitația și greutatea",
+     "importanța Gravitația și greutatea",
+     "verificarea Gravitația și greutatea"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l04": {
+   "ro": {
+    "title": "Masa și densitatea",
+    "theory": "Disciplina Fizica studiază masa și densitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de masa și densitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de masa și densitatea în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de masa și densitatea în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Masa și densitatea și rolul său în disciplina. (Masa și densitatea)",
+     "Ce sunt proprietățile principale ale Masa și densitatea care trebuie reținute? (Masa și densitatea)",
+     "Citește un exemplu concret de Masa și densitatea în studiul disciplinei. (Masa și densitatea)",
+     "De ce Masa și densitatea este important? Răspunde într-o frază clară. (Masa și densitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Masa și densitatea și noțiunea sa. (Masa și densitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Masa și densitatea în limba disciplinei? (Masa și densitatea)",
+     "Care dintre frazele date definiește corect Masa și densitatea? (Masa și densitatea)",
+     "Cum se aplică Masa și densitatea într-un exemplu concret de studiu? (Masa și densitatea)",
+     "Care este pasul esențial lucrând cu Masa și densitatea? (Masa și densitatea)",
+     "Povestește în două fraze motivele pentru care Masa și densitatea are un rol central. (Masa și densitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Masa și densitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Masa și densitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Masa și densitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Masa și densitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Masa și densitatea",
+     "proprietatea Masa și densitatea",
+     "exemplu Masa și densitatea",
+     "importanța Masa și densitatea",
+     "verificarea Masa și densitatea"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l05": {
+   "ro": {
+    "title": "Lucrul și energia",
+    "theory": "Disciplina Fizica studiază lucrul și energia cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de lucrul și energia, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de lucrul și energia în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de lucrul și energia în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Lucrul și energia și rolul său în disciplina. (Lucrul și energia)",
+     "Ce sunt proprietățile principale ale Lucrul și energia care trebuie reținute? (Lucrul și energia)",
+     "Citește un exemplu concret de Lucrul și energia în studiul disciplinei. (Lucrul și energia)",
+     "De ce Lucrul și energia este important? Răspunde într-o frază clară. (Lucrul și energia)",
+     "Indică cu termenii cheie cu care se poate descrie Lucrul și energia și noțiunea sa. (Lucrul și energia)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Lucrul și energia în limba disciplinei? (Lucrul și energia)",
+     "Care dintre frazele date definiește corect Lucrul și energia? (Lucrul și energia)",
+     "Cum se aplică Lucrul și energia într-un exemplu concret de studiu? (Lucrul și energia)",
+     "Care este pasul esențial lucrând cu Lucrul și energia? (Lucrul și energia)",
+     "Povestește în două fraze motivele pentru care Lucrul și energia are un rol central. (Lucrul și energia)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Lucrul și energia și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Lucrul și energia la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Lucrul și energia.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Lucrul și energia și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Lucrul și energia",
+     "proprietatea Lucrul și energia",
+     "exemplu Lucrul și energia",
+     "importanța Lucrul și energia",
+     "verificarea Lucrul și energia"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l06": {
+   "ro": {
+    "title": "Energia cinetica și potenziala",
+    "theory": "Disciplina Fizica studiază energia cinetica și potenziala cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de energia cinetica și potenziala, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de energia cinetica și potenziala în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de energia cinetica și potenziala în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Energia cinetica și potenziala și rolul său în disciplina. (Energia cinetica și potenziala)",
+     "Ce sunt proprietățile principale ale Energia cinetica și potenziala care trebuie reținute? (Energia cinetica și potenziala)",
+     "Citește un exemplu concret de Energia cinetica și potenziala în studiul disciplinei. (Energia cinetica și potenziala)",
+     "De ce Energia cinetica și potenziala este important? Răspunde într-o frază clară. (Energia cinetica și potenziala)",
+     "Indică cu termenii cheie cu care se poate descrie Energia cinetica și potenziala și noțiunea sa. (Energia cinetica și potenziala)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Energia cinetica și potenziala în limba disciplinei? (Energia cinetica și potenziala)",
+     "Care dintre frazele date definiește corect Energia cinetica și potenziala? (Energia cinetica și potenziala)",
+     "Cum se aplică Energia cinetica și potenziala într-un exemplu concret de studiu? (Energia cinetica și potenziala)",
+     "Care este pasul esențial lucrând cu Energia cinetica și potenziala? (Energia cinetica și potenziala)",
+     "Povestește în două fraze motivele pentru care Energia cinetica și potenziala are un rol central. (Energia cinetica și potenziala)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Energia cinetica și potenziala și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Energia cinetica și potenziala la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Energia cinetica și potenziala.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Energia cinetica și potenziala și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Energia cinetica și potenziala",
+     "proprietatea Energia cinetica și potenziala",
+     "exemplu Energia cinetica și potenziala",
+     "importanța Energia cinetica și potenziala",
+     "verificarea Energia cinetica și potenziala"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l07": {
+   "ro": {
+    "title": "Conservarea energiei",
+    "theory": "Disciplina Fizica studiază conservarea energiei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de conservarea energiei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de conservarea energiei în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de conservarea energiei în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Conservarea energiei și rolul său în disciplina. (Conservarea energiei)",
+     "Ce sunt proprietățile principale ale Conservarea energiei care trebuie reținute? (Conservarea energiei)",
+     "Citește un exemplu concret de Conservarea energiei în studiul disciplinei. (Conservarea energiei)",
+     "De ce Conservarea energiei este important? Răspunde într-o frază clară. (Conservarea energiei)",
+     "Indică cu termenii cheie cu care se poate descrie Conservarea energiei și noțiunea sa. (Conservarea energiei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Conservarea energiei în limba disciplinei? (Conservarea energiei)",
+     "Care dintre frazele date definiește corect Conservarea energiei? (Conservarea energiei)",
+     "Cum se aplică Conservarea energiei într-un exemplu concret de studiu? (Conservarea energiei)",
+     "Care este pasul esențial lucrând cu Conservarea energiei? (Conservarea energiei)",
+     "Povestește în două fraze motivele pentru care Conservarea energiei are un rol central. (Conservarea energiei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Conservarea energiei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Conservarea energiei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Conservarea energiei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Conservarea energiei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Conservarea energiei",
+     "proprietatea Conservarea energiei",
+     "exemplu Conservarea energiei",
+     "importanța Conservarea energiei",
+     "verificarea Conservarea energiei"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l08": {
+   "ro": {
+    "title": "Viu și mediu",
+    "theory": "Disciplina Fizica studiază viu și mediu cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de viu și mediu, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de viu și mediu în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de viu și mediu în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Viu și mediu și rolul său în disciplina. (Viu și mediu)",
+     "Ce sunt proprietățile principale ale Viu și mediu care trebuie reținute? (Viu și mediu)",
+     "Citește un exemplu concret de Viu și mediu în studiul disciplinei. (Viu și mediu)",
+     "De ce Viu și mediu este important? Răspunde într-o frază clară. (Viu și mediu)",
+     "Indică cu termenii cheie cu care se poate descrie Viu și mediu și noțiunea sa. (Viu și mediu)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Viu și mediu în limba disciplinei? (Viu și mediu)",
+     "Care dintre frazele date definiește corect Viu și mediu? (Viu și mediu)",
+     "Cum se aplică Viu și mediu într-un exemplu concret de studiu? (Viu și mediu)",
+     "Care este pasul esențial lucrând cu Viu și mediu? (Viu și mediu)",
+     "Povestește în două fraze motivele pentru care Viu și mediu are un rol central. (Viu și mediu)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Viu și mediu și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Viu și mediu la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Viu și mediu.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Viu și mediu și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Viu și mediu",
+     "proprietatea Viu și mediu",
+     "exemplu Viu și mediu",
+     "importanța Viu și mediu",
+     "verificarea Viu și mediu"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l09": {
+   "ro": {
+    "title": "Presiunea și lichidele",
+    "theory": "Disciplina Fizica studiază presiunea și lichidele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de presiunea și lichidele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de presiunea și lichidele în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de presiunea și lichidele în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Presiunea și lichidele și rolul său în disciplina. (Presiunea și lichidele)",
+     "Ce sunt proprietățile principale ale Presiunea și lichidele care trebuie reținute? (Presiunea și lichidele)",
+     "Citește un exemplu concret de Presiunea și lichidele în studiul disciplinei. (Presiunea și lichidele)",
+     "De ce Presiunea și lichidele este important? Răspunde într-o frază clară. (Presiunea și lichidele)",
+     "Indică cu termenii cheie cu care se poate descrie Presiunea și lichidele și noțiunea sa. (Presiunea și lichidele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Presiunea și lichidele în limba disciplinei? (Presiunea și lichidele)",
+     "Care dintre frazele date definiește corect Presiunea și lichidele? (Presiunea și lichidele)",
+     "Cum se aplică Presiunea și lichidele într-un exemplu concret de studiu? (Presiunea și lichidele)",
+     "Care este pasul esențial lucrând cu Presiunea și lichidele? (Presiunea și lichidele)",
+     "Povestește în două fraze motivele pentru care Presiunea și lichidele are un rol central. (Presiunea și lichidele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Presiunea și lichidele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Presiunea și lichidele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Presiunea și lichidele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Presiunea și lichidele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Presiunea și lichidele",
+     "proprietatea Presiunea și lichidele",
+     "exemplu Presiunea și lichidele",
+     "importanța Presiunea și lichidele",
+     "verificarea Presiunea și lichidele"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l10": {
+   "ro": {
+    "title": "Presiunea atmosferică",
+    "theory": "Disciplina Fizica studiază presiunea atmosferică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de presiunea atmosferică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de presiunea atmosferică în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de presiunea atmosferică în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Presiunea atmosferică și rolul său în disciplina. (Presiunea atmosferică)",
+     "Ce sunt proprietățile principale ale Presiunea atmosferică care trebuie reținute? (Presiunea atmosferică)",
+     "Citește un exemplu concret de Presiunea atmosferică în studiul disciplinei. (Presiunea atmosferică)",
+     "De ce Presiunea atmosferică este important? Răspunde într-o frază clară. (Presiunea atmosferică)",
+     "Indică cu termenii cheie cu care se poate descrie Presiunea atmosferică și noțiunea sa. (Presiunea atmosferică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Presiunea atmosferică în limba disciplinei? (Presiunea atmosferică)",
+     "Care dintre frazele date definiește corect Presiunea atmosferică? (Presiunea atmosferică)",
+     "Cum se aplică Presiunea atmosferică într-un exemplu concret de studiu? (Presiunea atmosferică)",
+     "Care este pasul esențial lucrând cu Presiunea atmosferică? (Presiunea atmosferică)",
+     "Povestește în două fraze motivele pentru care Presiunea atmosferică are un rol central. (Presiunea atmosferică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Presiunea atmosferică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Presiunea atmosferică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Presiunea atmosferică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Presiunea atmosferică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Presiunea atmosferică",
+     "proprietatea Presiunea atmosferică",
+     "exemplu Presiunea atmosferică",
+     "importanța Presiunea atmosferică",
+     "verificarea Presiunea atmosferică"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l11": {
+   "ro": {
+    "title": "Calorul și temperatura",
+    "theory": "Disciplina Fizica studiază calorul și temperatura cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de calorul și temperatura, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de calorul și temperatura în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de calorul și temperatura în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Calorul și temperatura și rolul său în disciplina. (Calorul și temperatura)",
+     "Ce sunt proprietățile principale ale Calorul și temperatura care trebuie reținute? (Calorul și temperatura)",
+     "Citește un exemplu concret de Calorul și temperatura în studiul disciplinei. (Calorul și temperatura)",
+     "De ce Calorul și temperatura este important? Răspunde într-o frază clară. (Calorul și temperatura)",
+     "Indică cu termenii cheie cu care se poate descrie Calorul și temperatura și noțiunea sa. (Calorul și temperatura)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Calorul și temperatura în limba disciplinei? (Calorul și temperatura)",
+     "Care dintre frazele date definiește corect Calorul și temperatura? (Calorul și temperatura)",
+     "Cum se aplică Calorul și temperatura într-un exemplu concret de studiu? (Calorul și temperatura)",
+     "Care este pasul esențial lucrând cu Calorul și temperatura? (Calorul și temperatura)",
+     "Povestește în două fraze motivele pentru care Calorul și temperatura are un rol central. (Calorul și temperatura)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Calorul și temperatura și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Calorul și temperatura la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Calorul și temperatura.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Calorul și temperatura și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Calorul și temperatura",
+     "proprietatea Calorul și temperatura",
+     "exemplu Calorul și temperatura",
+     "importanța Calorul și temperatura",
+     "verificarea Calorul și temperatura"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l12": {
+   "ro": {
+    "title": "Dilatarea",
+    "theory": "Disciplina Fizica studiază dilatarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de dilatarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de dilatarea în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de dilatarea în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Dilatarea și rolul său în disciplina. (Dilatarea)",
+     "Ce sunt proprietățile principale ale Dilatarea care trebuie reținute? (Dilatarea)",
+     "Citește un exemplu concret de Dilatarea în studiul disciplinei. (Dilatarea)",
+     "De ce Dilatarea este important? Răspunde într-o frază clară. (Dilatarea)",
+     "Indică cu termenii cheie cu care se poate descrie Dilatarea și noțiunea sa. (Dilatarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Dilatarea în limba disciplinei? (Dilatarea)",
+     "Care dintre frazele date definiește corect Dilatarea? (Dilatarea)",
+     "Cum se aplică Dilatarea într-un exemplu concret de studiu? (Dilatarea)",
+     "Care este pasul esențial lucrând cu Dilatarea? (Dilatarea)",
+     "Povestește în două fraze motivele pentru care Dilatarea are un rol central. (Dilatarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Dilatarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Dilatarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Dilatarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Dilatarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Dilatarea",
+     "proprietatea Dilatarea",
+     "exemplu Dilatarea",
+     "importanța Dilatarea",
+     "verificarea Dilatarea"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l13": {
+   "ro": {
+    "title": "Transferul de calor",
+    "theory": "Disciplina Fizica studiază transferul de calor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de transferul de calor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de transferul de calor în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de transferul de calor în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Transferul de calor și rolul său în disciplina. (Transferul de calor)",
+     "Ce sunt proprietățile principale ale Transferul de calor care trebuie reținute? (Transferul de calor)",
+     "Citește un exemplu concret de Transferul de calor în studiul disciplinei. (Transferul de calor)",
+     "De ce Transferul de calor este important? Răspunde într-o frază clară. (Transferul de calor)",
+     "Indică cu termenii cheie cu care se poate descrie Transferul de calor și noțiunea sa. (Transferul de calor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Transferul de calor în limba disciplinei? (Transferul de calor)",
+     "Care dintre frazele date definiește corect Transferul de calor? (Transferul de calor)",
+     "Cum se aplică Transferul de calor într-un exemplu concret de studiu? (Transferul de calor)",
+     "Care este pasul esențial lucrând cu Transferul de calor? (Transferul de calor)",
+     "Povestește în două fraze motivele pentru care Transferul de calor are un rol central. (Transferul de calor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Transferul de calor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Transferul de calor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Transferul de calor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Transferul de calor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Transferul de calor",
+     "proprietatea Transferul de calor",
+     "exemplu Transferul de calor",
+     "importanța Transferul de calor",
+     "verificarea Transferul de calor"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l14": {
+   "ro": {
+    "title": "Gazele",
+    "theory": "Disciplina Fizica studiază gazele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de gazele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de gazele în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de gazele în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Gazele și rolul său în disciplina. (Gazele)",
+     "Ce sunt proprietățile principale ale Gazele care trebuie reținute? (Gazele)",
+     "Citește un exemplu concret de Gazele în studiul disciplinei. (Gazele)",
+     "De ce Gazele este important? Răspunde într-o frază clară. (Gazele)",
+     "Indică cu termenii cheie cu care se poate descrie Gazele și noțiunea sa. (Gazele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Gazele în limba disciplinei? (Gazele)",
+     "Care dintre frazele date definiește corect Gazele? (Gazele)",
+     "Cum se aplică Gazele într-un exemplu concret de studiu? (Gazele)",
+     "Care este pasul esențial lucrând cu Gazele? (Gazele)",
+     "Povestește în două fraze motivele pentru care Gazele are un rol central. (Gazele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Gazele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Gazele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Gazele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Gazele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Gazele",
+     "proprietatea Gazele",
+     "exemplu Gazele",
+     "importanța Gazele",
+     "verificarea Gazele"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l15": {
+   "ro": {
+    "title": "Suntul",
+    "theory": "Disciplina Fizica studiază suntul cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de suntul, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de suntul în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de suntul în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Suntul și rolul său în disciplina. (Suntul)",
+     "Ce sunt proprietățile principale ale Suntul care trebuie reținute? (Suntul)",
+     "Citește un exemplu concret de Suntul în studiul disciplinei. (Suntul)",
+     "De ce Suntul este important? Răspunde într-o frază clară. (Suntul)",
+     "Indică cu termenii cheie cu care se poate descrie Suntul și noțiunea sa. (Suntul)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Suntul în limba disciplinei? (Suntul)",
+     "Care dintre frazele date definiește corect Suntul? (Suntul)",
+     "Cum se aplică Suntul într-un exemplu concret de studiu? (Suntul)",
+     "Care este pasul esențial lucrând cu Suntul? (Suntul)",
+     "Povestește în două fraze motivele pentru care Suntul are un rol central. (Suntul)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Suntul și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Suntul la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Suntul.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Suntul și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Suntul",
+     "proprietatea Suntul",
+     "exemplu Suntul",
+     "importanța Suntul",
+     "verificarea Suntul"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l16": {
+   "ro": {
+    "title": "Lumina",
+    "theory": "Disciplina Fizica studiază lumina cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de lumina, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de lumina în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de lumina în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Lumina și rolul său în disciplina. (Lumina)",
+     "Ce sunt proprietățile principale ale Lumina care trebuie reținute? (Lumina)",
+     "Citește un exemplu concret de Lumina în studiul disciplinei. (Lumina)",
+     "De ce Lumina este important? Răspunde într-o frază clară. (Lumina)",
+     "Indică cu termenii cheie cu care se poate descrie Lumina și noțiunea sa. (Lumina)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Lumina în limba disciplinei? (Lumina)",
+     "Care dintre frazele date definiește corect Lumina? (Lumina)",
+     "Cum se aplică Lumina într-un exemplu concret de studiu? (Lumina)",
+     "Care este pasul esențial lucrând cu Lumina? (Lumina)",
+     "Povestește în două fraze motivele pentru care Lumina are un rol central. (Lumina)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Lumina și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Lumina la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Lumina.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Lumina și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Lumina",
+     "proprietatea Lumina",
+     "exemplu Lumina",
+     "importanța Lumina",
+     "verificarea Lumina"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l17": {
+   "ro": {
+    "title": "Sarcinile și electricitatea",
+    "theory": "Disciplina Fizica studiază sarcinile și electricitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de sarcinile și electricitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de sarcinile și electricitatea în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de sarcinile și electricitatea în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Sarcinile și electricitatea și rolul său în disciplina. (Sarcinile și electricitatea)",
+     "Ce sunt proprietățile principale ale Sarcinile și electricitatea care trebuie reținute? (Sarcinile și electricitatea)",
+     "Citește un exemplu concret de Sarcinile și electricitatea în studiul disciplinei. (Sarcinile și electricitatea)",
+     "De ce Sarcinile și electricitatea este important? Răspunde într-o frază clară. (Sarcinile și electricitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Sarcinile și electricitatea și noțiunea sa. (Sarcinile și electricitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Sarcinile și electricitatea în limba disciplinei? (Sarcinile și electricitatea)",
+     "Care dintre frazele date definiește corect Sarcinile și electricitatea? (Sarcinile și electricitatea)",
+     "Cum se aplică Sarcinile și electricitatea într-un exemplu concret de studiu? (Sarcinile și electricitatea)",
+     "Care este pasul esențial lucrând cu Sarcinile și electricitatea? (Sarcinile și electricitatea)",
+     "Povestește în două fraze motivele pentru care Sarcinile și electricitatea are un rol central. (Sarcinile și electricitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Sarcinile și electricitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Sarcinile și electricitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Sarcinile și electricitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Sarcinile și electricitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Sarcinile și electricitatea",
+     "proprietatea Sarcinile și electricitatea",
+     "exemplu Sarcinile și electricitatea",
+     "importanța Sarcinile și electricitatea",
+     "verificarea Sarcinile și electricitatea"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l18": {
+   "ro": {
+    "title": "Curentul electric",
+    "theory": "Disciplina Fizica studiază curentul electric cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de curentul electric, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de curentul electric în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de curentul electric în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Curentul electric și rolul său în disciplina. (Curentul electric)",
+     "Ce sunt proprietățile principale ale Curentul electric care trebuie reținute? (Curentul electric)",
+     "Citește un exemplu concret de Curentul electric în studiul disciplinei. (Curentul electric)",
+     "De ce Curentul electric este important? Răspunde într-o frază clară. (Curentul electric)",
+     "Indică cu termenii cheie cu care se poate descrie Curentul electric și noțiunea sa. (Curentul electric)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Curentul electric în limba disciplinei? (Curentul electric)",
+     "Care dintre frazele date definiește corect Curentul electric? (Curentul electric)",
+     "Cum se aplică Curentul electric într-un exemplu concret de studiu? (Curentul electric)",
+     "Care este pasul esențial lucrând cu Curentul electric? (Curentul electric)",
+     "Povestește în două fraze motivele pentru care Curentul electric are un rol central. (Curentul electric)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Curentul electric și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Curentul electric la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Curentul electric.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Curentul electric și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Curentul electric",
+     "proprietatea Curentul electric",
+     "exemplu Curentul electric",
+     "importanța Curentul electric",
+     "verificarea Curentul electric"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l19": {
+   "ro": {
+    "title": "Circuite simple",
+    "theory": "Disciplina Fizica studiază circuite simple cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de circuite simple, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de circuite simple în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de circuite simple în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Circuite simple și rolul său în disciplina. (Circuite simple)",
+     "Ce sunt proprietățile principale ale Circuite simple care trebuie reținute? (Circuite simple)",
+     "Citește un exemplu concret de Circuite simple în studiul disciplinei. (Circuite simple)",
+     "De ce Circuite simple este important? Răspunde într-o frază clară. (Circuite simple)",
+     "Indică cu termenii cheie cu care se poate descrie Circuite simple și noțiunea sa. (Circuite simple)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Circuite simple în limba disciplinei? (Circuite simple)",
+     "Care dintre frazele date definiește corect Circuite simple? (Circuite simple)",
+     "Cum se aplică Circuite simple într-un exemplu concret de studiu? (Circuite simple)",
+     "Care este pasul esențial lucrând cu Circuite simple? (Circuite simple)",
+     "Povestește în două fraze motivele pentru care Circuite simple are un rol central. (Circuite simple)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Circuite simple și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Circuite simple la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Circuite simple.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Circuite simple și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Circuite simple",
+     "proprietatea Circuite simple",
+     "exemplu Circuite simple",
+     "importanța Circuite simple",
+     "verificarea Circuite simple"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l20": {
+   "ro": {
+    "title": "Magnetismul",
+    "theory": "Disciplina Fizica studiază magnetismul cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de magnetismul, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de magnetismul în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de magnetismul în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Magnetismul și rolul său în disciplina. (Magnetismul)",
+     "Ce sunt proprietățile principale ale Magnetismul care trebuie reținute? (Magnetismul)",
+     "Citește un exemplu concret de Magnetismul în studiul disciplinei. (Magnetismul)",
+     "De ce Magnetismul este important? Răspunde într-o frază clară. (Magnetismul)",
+     "Indică cu termenii cheie cu care se poate descrie Magnetismul și noțiunea sa. (Magnetismul)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Magnetismul în limba disciplinei? (Magnetismul)",
+     "Care dintre frazele date definiește corect Magnetismul? (Magnetismul)",
+     "Cum se aplică Magnetismul într-un exemplu concret de studiu? (Magnetismul)",
+     "Care este pasul esențial lucrând cu Magnetismul? (Magnetismul)",
+     "Povestește în două fraze motivele pentru care Magnetismul are un rol central. (Magnetismul)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Magnetismul și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Magnetismul la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Magnetismul.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Magnetismul și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Magnetismul",
+     "proprietatea Magnetismul",
+     "exemplu Magnetismul",
+     "importanța Magnetismul",
+     "verificarea Magnetismul"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l21": {
+   "ro": {
+    "title": "Siguranța electrica",
+    "theory": "Disciplina Fizica studiază siguranța electrica cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de siguranța electrica, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de siguranța electrica în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de siguranța electrica în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Siguranța electrica și rolul său în disciplina. (Siguranța electrica)",
+     "Ce sunt proprietățile principale ale Siguranța electrica care trebuie reținute? (Siguranța electrica)",
+     "Citește un exemplu concret de Siguranța electrica în studiul disciplinei. (Siguranța electrica)",
+     "De ce Siguranța electrica este important? Răspunde într-o frază clară. (Siguranța electrica)",
+     "Indică cu termenii cheie cu care se poate descrie Siguranța electrica și noțiunea sa. (Siguranța electrica)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Siguranța electrica în limba disciplinei? (Siguranța electrica)",
+     "Care dintre frazele date definiește corect Siguranța electrica? (Siguranța electrica)",
+     "Cum se aplică Siguranța electrica într-un exemplu concret de studiu? (Siguranța electrica)",
+     "Care este pasul esențial lucrând cu Siguranța electrica? (Siguranța electrica)",
+     "Povestește în două fraze motivele pentru care Siguranța electrica are un rol central. (Siguranța electrica)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Siguranța electrica și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Siguranța electrica la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Siguranța electrica.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Siguranța electrica și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Siguranța electrica",
+     "proprietatea Siguranța electrica",
+     "exemplu Siguranța electrica",
+     "importanța Siguranța electrica",
+     "verificarea Siguranța electrica"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l22": {
+   "ro": {
+    "title": "Experimentarea",
+    "theory": "Disciplina Fizica studiază experimentarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de experimentarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de experimentarea în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de experimentarea în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Experimentarea și rolul său în disciplina. (Experimentarea)",
+     "Ce sunt proprietățile principale ale Experimentarea care trebuie reținute? (Experimentarea)",
+     "Citește un exemplu concret de Experimentarea în studiul disciplinei. (Experimentarea)",
+     "De ce Experimentarea este important? Răspunde într-o frază clară. (Experimentarea)",
+     "Indică cu termenii cheie cu care se poate descrie Experimentarea și noțiunea sa. (Experimentarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Experimentarea în limba disciplinei? (Experimentarea)",
+     "Care dintre frazele date definiește corect Experimentarea? (Experimentarea)",
+     "Cum se aplică Experimentarea într-un exemplu concret de studiu? (Experimentarea)",
+     "Care este pasul esențial lucrând cu Experimentarea? (Experimentarea)",
+     "Povestește în două fraze motivele pentru care Experimentarea are un rol central. (Experimentarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Experimentarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Experimentarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Experimentarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Experimentarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Experimentarea",
+     "proprietatea Experimentarea",
+     "exemplu Experimentarea",
+     "importanța Experimentarea",
+     "verificarea Experimentarea"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l23": {
+   "ro": {
+    "title": "Măsurarea și date",
+    "theory": "Disciplina Fizica studiază măsurarea și date cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de măsurarea și date, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de măsurarea și date în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de măsurarea și date în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Măsurarea și date și rolul său în disciplina. (Măsurarea și date)",
+     "Ce sunt proprietățile principale ale Măsurarea și date care trebuie reținute? (Măsurarea și date)",
+     "Citește un exemplu concret de Măsurarea și date în studiul disciplinei. (Măsurarea și date)",
+     "De ce Măsurarea și date este important? Răspunde într-o frază clară. (Măsurarea și date)",
+     "Indică cu termenii cheie cu care se poate descrie Măsurarea și date și noțiunea sa. (Măsurarea și date)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Măsurarea și date în limba disciplinei? (Măsurarea și date)",
+     "Care dintre frazele date definiește corect Măsurarea și date? (Măsurarea și date)",
+     "Cum se aplică Măsurarea și date într-un exemplu concret de studiu? (Măsurarea și date)",
+     "Care este pasul esențial lucrând cu Măsurarea și date? (Măsurarea și date)",
+     "Povestește în două fraze motivele pentru care Măsurarea și date are un rol central. (Măsurarea și date)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Măsurarea și date și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Măsurarea și date la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Măsurarea și date.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Măsurarea și date și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Măsurarea și date",
+     "proprietatea Măsurarea și date",
+     "exemplu Măsurarea și date",
+     "importanța Măsurarea și date",
+     "verificarea Măsurarea și date"
+    ]
+   }
+  },
+  "eu-year-md-lower-9-l24": {
+   "ro": {
+    "title": "Comunicarea rezultatelor",
+    "theory": "Disciplina Fizica studiază comunicarea rezultatelor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de comunicarea rezultatelor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de comunicarea rezultatelor în Fizica ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de comunicarea rezultatelor în Fizica. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Comunicarea rezultatelor și rolul său în disciplina. (Comunicarea rezultatelor)",
+     "Ce sunt proprietățile principale ale Comunicarea rezultatelor care trebuie reținute? (Comunicarea rezultatelor)",
+     "Citește un exemplu concret de Comunicarea rezultatelor în studiul disciplinei. (Comunicarea rezultatelor)",
+     "De ce Comunicarea rezultatelor este important? Răspunde într-o frază clară. (Comunicarea rezultatelor)",
+     "Indică cu termenii cheie cu care se poate descrie Comunicarea rezultatelor și noțiunea sa. (Comunicarea rezultatelor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Comunicarea rezultatelor în limba disciplinei? (Comunicarea rezultatelor)",
+     "Care dintre frazele date definiește corect Comunicarea rezultatelor? (Comunicarea rezultatelor)",
+     "Cum se aplică Comunicarea rezultatelor într-un exemplu concret de studiu? (Comunicarea rezultatelor)",
+     "Care este pasul esențial lucrând cu Comunicarea rezultatelor? (Comunicarea rezultatelor)",
+     "Povestește în două fraze motivele pentru care Comunicarea rezultatelor are un rol central. (Comunicarea rezultatelor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Comunicarea rezultatelor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Comunicarea rezultatelor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Comunicarea rezultatelor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Comunicarea rezultatelor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Comunicarea rezultatelor",
+     "proprietatea Comunicarea rezultatelor",
+     "exemplu Comunicarea rezultatelor",
+     "importanța Comunicarea rezultatelor",
+     "verificarea Comunicarea rezultatelor"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,888 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "dfbfeea7d5c0a6636018e50740c24dde90b4c68d63dfb0aecd54e48a22ba66d0",
+ "source": "https://formations-lettres.sorbonne-universite.fr/fr/index/licence-XA/arts-lettres-langues-ALL/licence-lettres-lettres-modernes-LLETT1L_603.html",
+ "sourceTitle": "Sorbonne Université, Faculté des Lettres, Licence Lettres modernes, L3 (semestres 5 et 6) : littérature française des XXe et XXIe siècles, littérature comparée, langue française (grammaire et stylistique avancées, histoire de la langue), théorie et critique littéraires",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Lettres modernes · Licence L3",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Littérature française des XXe et XXIe siècles",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l01",
+    "eu-year-fr-advanced-uni-ba-3-l02",
+    "eu-year-fr-advanced-uni-ba-3-l03",
+    "eu-year-fr-advanced-uni-ba-3-l04",
+    "eu-year-fr-advanced-uni-ba-3-l05",
+    "eu-year-fr-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Théorie et critique littéraires",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l07",
+    "eu-year-fr-advanced-uni-ba-3-l08",
+    "eu-year-fr-advanced-uni-ba-3-l09",
+    "eu-year-fr-advanced-uni-ba-3-l10",
+    "eu-year-fr-advanced-uni-ba-3-l11",
+    "eu-year-fr-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Langue française : grammaire et stylistique avancées",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l13",
+    "eu-year-fr-advanced-uni-ba-3-l14",
+    "eu-year-fr-advanced-uni-ba-3-l15",
+    "eu-year-fr-advanced-uni-ba-3-l16",
+    "eu-year-fr-advanced-uni-ba-3-l17",
+    "eu-year-fr-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Littérature comparée et monde",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l19",
+    "eu-year-fr-advanced-uni-ba-3-l20",
+    "eu-year-fr-advanced-uni-ba-3-l21",
+    "eu-year-fr-advanced-uni-ba-3-l22",
+    "eu-year-fr-advanced-uni-ba-3-l23",
+    "eu-year-fr-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-3-l01": {
+   "fr": {
+    "title": "Proust et « À la recherche du temps perdu »",
+    "theory": "« À la recherche du temps perdu » (1913–1927) de Marcel Proust explore la mémoire, le temps, l’amour, la société mondaine et la vocation d’écrivain. La mémoire involontaire (la madeleine) ressuscite le passé ; la phrase longue suit les méandres de la conscience.",
+    "sample": "Le goût de la madeleine trempée dans le thé fait surgir tout Combray.",
+    "worked": "La sensation présente déclenche un souvenir total : la mémoire involontaire révèle un temps retrouvé que l’art peut fixer.",
+    "exercises": [
+     "Analyse l’épisode de la madeleine.",
+     "Explique la mémoire involontaire.",
+     "Étudie la phrase proustienne.",
+     "Présente « Le Temps retrouvé ».",
+     "Analyse un portrait mondain."
+    ],
+    "test": [
+     "Quelles dates pour la « Recherche » ?",
+     "Que fait surgir la madeleine ?",
+     "Qu’est-ce que la mémoire involontaire ?",
+     "Comment est la phrase de Proust ?",
+     "Quel est le dernier volume ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’extrait.",
+     "Analyse le mécanisme de mémoire.",
+     "Interprète le rôle de l’art."
+    ],
+    "answers": [
+     "1913–1927",
+     "Combray",
+     "un souvenir déclenché par une sensation",
+     "longue et sinueuse",
+     "« Le Temps retrouvé »"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l02": {
+   "fr": {
+    "title": "Le surréalisme",
+    "theory": "Le surréalisme (Breton, « Manifeste » de 1924) veut libérer l’esprit par l’écriture automatique, le rêve et le hasard objectif. Il se lie à la psychanalyse et à l’engagement révolutionnaire. « Nadja » (1928) mêle récit, photographies et réflexion.",
+    "sample": "« La beauté sera CONVULSIVE ou ne sera pas. » (Breton, fin de « Nadja »)",
+    "worked": "La formule définit une beauté de choc et de bouleversement, opposée à l’harmonie classique.",
+    "exercises": [
+     "Présente le « Manifeste du surréalisme ».",
+     "Analyse la fin de « Nadja ».",
+     "Qu’est-ce que le hasard objectif ?",
+     "Étudie une image surréaliste.",
+     "Présente le rapport à la psychanalyse."
+    ],
+    "test": [
+     "En quelle année paraît le premier « Manifeste » ?",
+     "Qui a écrit « Nadja » ?",
+     "Que définit la formule finale ?",
+     "Que veut libérer le surréalisme ?",
+     "Quelle science l’influence ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère les principes surréalistes.",
+     "Pour finir : Analyse."
+    ],
+    "answers": [
+     "1924",
+     "André Breton",
+     "une beauté de choc",
+     "l’esprit",
+     "la psychanalyse"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l03": {
+   "fr": {
+    "title": "Céline, Camus, Sartre : roman et vision du monde",
+    "theory": "Le roman de l’entre-deux-guerres et de l’après-guerre exprime des visions du monde : la noirceur et l’oralité de Céline (« Voyage au bout de la nuit »), l’absurde de Camus, l’existentialisme de Sartre (« La Nausée »).",
+    "sample": "Roquentin, dans « La Nausée », découvre la contingence face à la racine d’un marronnier.",
+    "worked": "La scène illustre une intuition philosophique : l’existence est sans raison, « de trop ».",
+    "exercises": [
+     "Analyse la scène du marronnier.",
+     "Présente l’oralité de Céline.",
+     "Compare absurde et existentialisme.",
+     "Étudie « L’Étranger ».",
+     "Discute le roman à thèse."
+    ],
+    "test": [
+     "Qui a écrit « La Nausée » ?",
+     "Que découvre Roquentin ?",
+     "Qui a écrit « Voyage au bout de la nuit » ?",
+     "Qu’est-ce que la contingence ?",
+     "Quel philosophe de l’absurde ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’extrait.",
+     "Repère l’idée philosophique.",
+     "Pour finir : Analyse l’écriture."
+    ],
+    "answers": [
+     "Sartre",
+     "la contingence",
+     "Céline",
+     "le fait que l’existence est sans nécessité",
+     "Camus"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l04": {
+   "fr": {
+    "title": "Le Nouveau Roman",
+    "theory": "Dans les années 1950, le Nouveau Roman (Robbe-Grillet, Sarraute, Butor, Simon, Duras) refuse le personnage traditionnel, l’intrigue linéaire et l’analyse psychologique. Il explore les objets, les « tropismes », la mémoire et la forme.",
+    "sample": "« La Modification » de Butor est écrite à la deuxième personne : « Vous avez mis le pied gauche sur la rainure de cuivre. »",
+    "worked": "Le « vous » implique le lecteur et met en scène une conscience en train de changer pendant un voyage.",
+    "exercises": [
+     "Présente le Nouveau Roman.",
+     "Analyse le « vous » de Butor.",
+     "Repère un tropisme chez Nathalie Sarraute.",
+     "Étudie la description chez Robbe-Grillet.",
+     "Discute le refus du personnage."
+    ],
+    "test": [
+     "Quand naît le Nouveau Roman ?",
+     "Qui a écrit « La Modification » ?",
+     "Qu’est-ce qu’un tropisme ?",
+     "Que refuse le Nouveau Roman ?",
+     "Quelle personne utilise Butor ?"
+    ],
+    "steps": [
+     "Repère les ruptures.",
+     "Analyse le dispositif.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "dans les années 1950",
+     "Michel Butor",
+     "un mouvement intérieur infime (Sarraute)",
+     "le personnage et l’intrigue traditionnels",
+     "la deuxième personne"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l05": {
+   "fr": {
+    "title": "Écritures de soi contemporaines",
+    "theory": "Depuis les années 1970, les écritures de soi se renouvellent : autofiction (Doubrovsky), autobiographie fragmentaire (Perec, « W ou le souvenir d’enfance »), auto-socio-biographie (Ernaux). Elles interrogent la mémoire, l’identité et la société.",
+    "sample": "« Je n’ai pas de souvenirs d’enfance. » (Perec, « W »)",
+    "worked": "L’affirmation paradoxale ouvre une autobiographie hantée par la disparition des parents pendant la guerre.",
+    "exercises": [
+     "Présente l’autofiction.",
+     "Analyse l’incipit de « W ».",
+     "Étudie l’auto-socio-biographie.",
+     "Compare Ernaux et Perec.",
+     "Discute la vérité en autobiographie."
+    ],
+    "test": [
+     "Qui a créé le mot « autofiction » ?",
+     "Que dit Perec au début de « W » ?",
+     "Qu’est-ce que l’auto-socio-biographie ?",
+     "Qu’interrogent ces écritures ?",
+     "Pourquoi Perec n’a-t-il pas de souvenirs ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’œuvre.",
+     "Repère le dispositif.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Serge Doubrovsky",
+     "« Je n’ai pas de souvenirs d’enfance »",
+     "une écriture de soi qui analyse la position sociale",
+     "la mémoire et l’identité",
+     "la disparition de ses parents pendant la guerre"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l06": {
+   "fr": {
+    "title": "Littérature contemporaine : enjeux du XXIe siècle",
+    "theory": "La littérature du XXIe siècle explore l’écologie, le témoignage, les violences, les migrations, le numérique. Elle mêle fiction, document et enquête (Carrère, Vuillard, Ndiaye). Le récit de non-fiction prend une place majeure.",
+    "sample": "« L’Ordre du jour » de Vuillard raconte l’Anschluss à travers des scènes documentées et commentées.",
+    "worked": "Le récit documentaire mêle histoire et regard littéraire : il montre les coulisses du pouvoir.",
+    "exercises": [
+     "Présente un récit de non-fiction.",
+     "Analyse le rapport au document.",
+     "Étudie l’écopoétique.",
+     "Présente Marie Ndiaye.",
+     "Discute fiction et réel."
+    ],
+    "test": [
+     "Qui a écrit « L’Ordre du jour » ?",
+     "Quel événement raconte-t-il ?",
+     "Qu’est-ce que la non-fiction ?",
+     "Cite un thème contemporain.",
+     "Que mêle le récit documentaire ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère le rapport au réel.",
+     "Pour finir : Analyse."
+    ],
+    "answers": [
+     "Éric Vuillard",
+     "l’Anschluss",
+     "un récit fondé sur des faits réels",
+     "l’écologie",
+     "histoire et regard littéraire"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l07": {
+   "fr": {
+    "title": "Le formalisme et le structuralisme",
+    "theory": "Les formalistes russes (Chklovski, Jakobson) étudient la « littérarité ». Le structuralisme (Barthes, Genette, Todorov) analyse les structures du texte. Jakobson définit six fonctions du langage, dont la fonction poétique.",
+    "sample": "La fonction poétique met l’accent sur le message lui-même : « I like Ike ».",
+    "worked": "Le slogan repose sur la répétition sonore : la forme du message produit l’effet, indépendamment du contenu.",
+    "exercises": [
+     "Présente les six fonctions de Jakobson.",
+     "Montre la littérarité d’un slogan ou d’un proverbe.",
+     "Analyse un texte en structuraliste.",
+     "Présente l’apport de Barthes.",
+     "Discute les limites du structuralisme."
+    ],
+    "test": [
+     "Qui définit les fonctions du langage ?",
+     "Combien de fonctions ?",
+     "Que met en avant la fonction poétique ?",
+     "Qu’est-ce que la littérarité ?",
+     "Cite un structuraliste."
+    ],
+    "steps": [
+     "Présente la théorie.",
+     "Ensuite : Applique-la.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "Jakobson",
+     "six",
+     "le message lui-même",
+     "ce qui fait qu’un texte est littéraire",
+     "Genette"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l08": {
+   "fr": {
+    "title": "La narratologie de Genette",
+    "theory": "Gérard Genette (« Figures III », 1972) analyse le récit : ordre (analepse, prolepse), durée (scène, sommaire, ellipse, pause), fréquence, mode (focalisation) et voix (narrateur homodiégétique, hétérodiégétique).",
+    "sample": "Un narrateur absent de l’histoire qu’il raconte est hétérodiégétique ; un narrateur personnage est homodiégétique.",
+    "worked": "Ces catégories précisent la description du récit et remplacent des notions trop vagues comme « point de vue ».",
+    "exercises": [
+     "Définis analepse et prolepse.",
+     "Distingue homodiégétique et hétérodiégétique.",
+     "Analyse la fréquence d’un récit.",
+     "Applique les catégories à un incipit.",
+     "Qu’est-ce qu’un récit enchâssé ?"
+    ],
+    "test": [
+     "Quel ouvrage fonde la narratologie de Genette ?",
+     "Qu’est-ce qu’une prolepse ?",
+     "Qu’est-ce qu’un narrateur homodiégétique ?",
+     "Qu’est-ce que la fréquence ?",
+     "Cite les trois focalisations."
+    ],
+    "steps": [
+     "Repère le narrateur.",
+     "Analyse l’ordre et la durée.",
+     "Identifie la focalisation."
+    ],
+    "answers": [
+     "« Figures III »",
+     "une anticipation",
+     "un narrateur personnage",
+     "le nombre de fois qu’un événement est raconté",
+     "zéro, interne, externe"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l09": {
+   "fr": {
+    "title": "L’intertextualité",
+    "theory": "Julia Kristeva définit l’intertextualité : tout texte est un tissu de citations. Genette (« Palimpsestes ») classe les relations transtextuelles : citation, allusion, parodie, pastiche, paratexte, hypertextualité.",
+    "sample": "« Ulysse » de Joyce est un hypertexte de « L’Odyssée » d’Homère.",
+    "worked": "Le roman transpose le modèle antique dans une journée à Dublin : la relation est hypertextuelle.",
+    "exercises": [
+     "Définis l’intertextualité.",
+     "Distingue parodie et pastiche.",
+     "Analyse le paratexte d’un roman (titre, préface).",
+     "Analyse une allusion.",
+     "Présente un hypertexte."
+    ],
+    "test": [
+     "Qui crée le mot intertextualité ?",
+     "Quel livre de Genette classe les relations ?",
+     "Hypotexte d’« Ulysse » ?",
+     "Qu’est-ce que le paratexte ?",
+     "Qu’est-ce qu’une parodie ?"
+    ],
+    "steps": [
+     "D’abord : Repère la relation.",
+     "Ensuite : Classe-la.",
+     "Pour finir : Analyse l’effet."
+    ],
+    "answers": [
+     "Julia Kristeva",
+     "« Palimpsestes »",
+     "« L’Odyssée »",
+     "ce qui entoure le texte (titre, préface)",
+     "une imitation qui transforme pour se moquer"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l10": {
+   "fr": {
+    "title": "Sociologie de la littérature",
+    "theory": "La sociologie de la littérature étudie les conditions sociales de production et de réception. Bourdieu (« Les Règles de l’art ») analyse le champ littéraire comme espace de luttes pour la légitimité. L’histoire du livre étudie éditeurs, lecteurs et marchés.",
+    "sample": "Selon Bourdieu, Flaubert conquiert l’autonomie de l’art contre le marché et le pouvoir.",
+    "worked": "Le champ littéraire se constitue comme espace autonome au XIXe siècle, avec ses propres valeurs.",
+    "exercises": [
+     "Définis le champ littéraire.",
+     "Présente « Les Règles de l’art ».",
+     "Étudie un éditeur et son rôle.",
+     "Analyse la réception d’une œuvre.",
+     "Discute l’autonomie de l’art."
+    ],
+    "test": [
+     "Qui a écrit « Les Règles de l’art » ?",
+     "Qu’est-ce que le champ littéraire ?",
+     "Quel écrivain étudie Bourdieu ?",
+     "Qu’étudie l’histoire du livre ?",
+     "Que conquiert Flaubert ?"
+    ],
+    "steps": [
+     "Présente le concept.",
+     "Ensuite : Applique-le.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "Pierre Bourdieu",
+     "un espace de luttes pour la légitimité",
+     "Flaubert",
+     "éditeurs, lecteurs, marchés",
+     "l’autonomie de l’art"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l11": {
+   "fr": {
+    "title": "Les théories de la lecture et de la réception",
+    "theory": "L’esthétique de la réception (Jauss, Iser) déplace l’attention vers le lecteur. Jauss parle d’« horizon d’attente » ; Iser de « lecteur implicite ». Umberto Eco étudie la coopération interprétative et les limites de l’interprétation.",
+    "sample": "« Madame Bovary » choque l’horizon d’attente de 1857 par son impersonnalité et sa morale ambiguë.",
+    "worked": "L’écart avec l’horizon d’attente explique le scandale initial et la valeur novatrice de l’œuvre.",
+    "exercises": [
+     "Définis l’horizon d’attente.",
+     "Qu’est-ce que le lecteur implicite ?",
+     "Présente « Lector in fabula ».",
+     "Analyse un scandale de réception.",
+     "Discute les limites de l’interprétation."
+    ],
+    "test": [
+     "Qui parle d’horizon d’attente ?",
+     "Qui parle de lecteur implicite ?",
+     "Qui a écrit « Lector in fabula » ?",
+     "Pourquoi « Madame Bovary » choque-t-elle ?",
+     "Vers qui se déplace l’attention ?"
+    ],
+    "steps": [
+     "Présente la théorie.",
+     "Applique-la à une œuvre.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "Jauss",
+     "Iser",
+     "Umberto Eco",
+     "par son impersonnalité et sa morale ambiguë",
+     "le lecteur"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l12": {
+   "fr": {
+    "title": "Genre, postcolonialisme et nouvelles approches",
+    "theory": "Les approches contemporaines lisent les œuvres à partir du genre (gender studies), du postcolonialisme (Said, Glissant, Césaire), de l’écocritique. Elles interrogent les représentations et les voix minorées.",
+    "sample": "Aimé Césaire, dans « Cahier d’un retour au pays natal », invente la négritude comme affirmation poétique.",
+    "worked": "Le poème transforme l’expérience coloniale en parole de libération : la littérature devient affirmation identitaire.",
+    "exercises": [
+     "Présente la négritude.",
+     "Qu’est-ce que l’orientalisme selon Said ?",
+     "Analyse un texte avec l’écocritique.",
+     "Présente une lecture féministe d’une œuvre.",
+     "Discute l’apport de ces approches."
+    ],
+    "test": [
+     "Qui a écrit « Cahier d’un retour au pays natal » ?",
+     "Qu’invente Césaire ?",
+     "Qui a écrit « L’Orientalisme » ?",
+     "Qu’est-ce que l’écocritique ?",
+     "Qu’interrogent ces approches ?"
+    ],
+    "steps": [
+     "D’abord : Choisis l’approche.",
+     "Ensuite : Applique-la.",
+     "Pour finir : Évalue l’apport."
+    ],
+    "answers": [
+     "Aimé Césaire",
+     "la négritude",
+     "Edward Said",
+     "une lecture attentive à la nature et à l’environnement",
+     "les représentations et les voix minorées"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l13": {
+   "fr": {
+    "title": "Grammaire du texte et cohérence",
+    "theory": "La grammaire du texte étudie la cohésion (anaphores, connecteurs, progression thématique) et la cohérence. On distingue progression à thème constant, linéaire et à thème éclaté.",
+    "sample": "« Emma ouvrit la fenêtre. Elle vit le jardin. Celui-ci était couvert de givre. »",
+    "worked": "« Elle » reprend Emma (thème constant) ; « celui-ci » reprend « le jardin » (progression linéaire).",
+    "exercises": [
+     "Identifie la progression thématique.",
+     "Repère les reprises anaphoriques.",
+     "Classe les connecteurs.",
+     "Corrige un texte incohérent.",
+     "Analyse la cohésion d’un paragraphe."
+    ],
+    "test": [
+     "Qu’est-ce que la cohésion ?",
+     "Qu’est-ce qu’une anaphore grammaticale ?",
+     "Cite trois progressions thématiques.",
+     "Que reprend « celui-ci » ?",
+     "Qu’est-ce que la cohérence ?"
+    ],
+    "steps": [
+     "Repère les reprises.",
+     "Identifie la progression.",
+     "Pour finir : Analyse l’effet."
+    ],
+    "answers": [
+     "les liens formels entre les phrases",
+     "une reprise d’un élément déjà cité",
+     "constant, linéaire, éclaté",
+     "le jardin",
+     "l’unité logique du texte"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l14": {
+   "fr": {
+    "title": "Stylistique de la poésie moderne",
+    "theory": "La poésie moderne (vers libre, verset, prose poétique) se libère des formes fixes. La stylistique étudie alors le rythme, la typographie, les blancs, les répétitions et les images. Le verset de Claudel ou de Saint-John Perse a une ampleur respiratoire.",
+    "sample": "Un poème d’Apollinaire supprime toute ponctuation (« Alcools », 1913).",
+    "worked": "L’absence de ponctuation laisse le rythme et la mise en page organiser le sens : le lecteur construit la lecture.",
+    "exercises": [
+     "Analyse un vers libre.",
+     "Étudie un verset de Claudel.",
+     "Analyse l’usage des blancs.",
+     "Commente l’absence de ponctuation.",
+     "Compare vers libéré et vers libre."
+    ],
+    "test": [
+     "Qu’est-ce qu’un verset ?",
+     "Quel recueil sans ponctuation ?",
+     "Qu’analyse-t-on en poésie moderne ?",
+     "Qui écrit des versets ?",
+     "Que construit le lecteur ?"
+    ],
+    "steps": [
+     "D’abord : Observe la forme.",
+     "Ensuite : Analyse le rythme.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "un long vers proche de la prose",
+     "« Alcools »",
+     "rythme, typographie, blancs, images",
+     "Claudel",
+     "la lecture"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l15": {
+   "fr": {
+    "title": "Stylistique du récit",
+    "theory": "La stylistique du récit analyse les discours rapportés, la focalisation, l’usage des temps, la description et les effets de rythme. Le style indirect libre et le monologue intérieur rendent la conscience des personnages.",
+    "sample": "Monologue intérieur : « Les Lauriers sont coupés » de Dujardin (1887), puis Joyce et Woolf.",
+    "worked": "Le monologue intérieur reproduit le flux de pensée sans narrateur intermédiaire.",
+    "exercises": [
+     "Analyse un monologue intérieur.",
+     "Étudie un passage au style indirect libre.",
+     "Analyse le rythme d’une description.",
+     "Commente l’usage du présent dans un récit.",
+     "Compare deux techniques de représentation de la conscience."
+    ],
+    "test": [
+     "Qui invente le monologue intérieur ?",
+     "Que reproduit-il ?",
+     "Que rend le style indirect libre ?",
+     "Qu’analyse la stylistique du récit ?",
+     "Cite deux romanciers du flux de conscience."
+    ],
+    "steps": [
+     "Repère la technique.",
+     "Analyse ses marques.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Édouard Dujardin",
+     "le flux de pensée",
+     "la conscience du personnage mêlée à la narration",
+     "discours, focalisation, temps, rythme",
+     "Joyce et Woolf"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l16": {
+   "fr": {
+    "title": "Histoire de la langue : moyen français et français classique",
+    "theory": "Le moyen français (XIVe–XVIe siècle) perd la déclinaison et fixe l’ordre sujet-verbe-objet. Le français classique (XVIIe) est codifié par Malherbe, Vaugelas (« Remarques », 1647) et l’Académie. L’orthographe se normalise au XVIIIe et au XIXe siècle.",
+    "sample": "Vaugelas définit le bon usage comme « la façon de parler de la plus saine partie de la Cour ».",
+    "worked": "La norme est sociale : le « bon usage » s’appuie sur l’élite, ce qui exclut les parlers populaires et régionaux.",
+    "exercises": [
+     "Présente le moyen français.",
+     "Explique la définition du bon usage.",
+     "Quel rôle joue Malherbe ?",
+     "Étudie l’évolution de l’orthographe.",
+     "Compare un texte du XVIe et du XVIIe."
+    ],
+    "test": [
+     "Que perd le moyen français ?",
+     "Qui a écrit les « Remarques » ?",
+     "En quelle année ?",
+     "Sur qui repose le bon usage ?",
+     "Quand se normalise l’orthographe ?"
+    ],
+    "steps": [
+     "D’abord : Situe le texte.",
+     "Repère les traits de langue.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "la déclinaison",
+     "Vaugelas",
+     "1647",
+     "la plus saine partie de la Cour",
+     "aux XVIIIe et XIXe siècles"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l17": {
+   "fr": {
+    "title": "Pragmatique et argumentation",
+    "theory": "La pragmatique étudie le langage en action : actes de langage (Austin, Searle), implicites (présupposés, sous-entendus), polyphonie énonciative (Ducrot). Elle éclaire les dialogues de théâtre et les textes argumentatifs.",
+    "sample": "« Pierre a cessé de fumer. » présuppose que Pierre fumait.",
+    "worked": "Le présupposé reste vrai même si l’on nie la phrase : c’est un implicite inscrit dans la langue.",
+    "exercises": [
+     "Distingue présupposé et sous-entendu.",
+     "Identifie un acte de langage.",
+     "Analyse les implicites d’un dialogue.",
+     "Présente la polyphonie selon Ducrot.",
+     "Analyse une réplique de théâtre."
+    ],
+    "test": [
+     "Qui théorise les actes de langage ?",
+     "Qu’est-ce qu’un présupposé ?",
+     "Qu’est-ce qu’un sous-entendu ?",
+     "Que présuppose « Pierre a cessé de fumer » ?",
+     "Qui parle de polyphonie énonciative ?"
+    ],
+    "steps": [
+     "D’abord : Repère l’implicite.",
+     "Ensuite : Classe-le.",
+     "Pour finir : Analyse son effet."
+    ],
+    "answers": [
+     "Austin et Searle",
+     "une information implicite inscrite dans la langue",
+     "un implicite qui dépend du contexte",
+     "que Pierre fumait",
+     "Ducrot"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l18": {
+   "fr": {
+    "title": "Le commentaire stylistique",
+    "theory": "Le commentaire stylistique, exercice de L3, analyse un texte selon une problématique de style : genre, registre, énonciation, syntaxe, lexique, rythme, figures. Il exige précision terminologique et interprétation.",
+    "sample": "Problématique : « Comment la syntaxe de Proust traduit-elle le mouvement de la mémoire ? »",
+    "worked": "La problématique relie un fait de langue (syntaxe) à un enjeu littéraire (mémoire).",
+    "exercises": [
+     "Formule une problématique stylistique.",
+     "Analyse la syntaxe d’un paragraphe.",
+     "Analyse le lexique.",
+     "Analyse le rythme.",
+     "Rédige un commentaire stylistique."
+    ],
+    "test": [
+     "Que relie la problématique ?",
+     "Que exige le commentaire stylistique ?",
+     "Cite trois niveaux d’analyse.",
+     "Pourquoi la précision terminologique ?",
+     "Quel est l’enjeu de l’exemple ?"
+    ],
+    "steps": [
+     "D’abord : Problématise.",
+     "Analyse par niveaux.",
+     "Ensuite : Interprète.",
+     "Pour finir : Rédige."
+    ],
+    "answers": [
+     "un fait de langue et un enjeu littéraire",
+     "précision et interprétation",
+     "syntaxe, lexique, rythme",
+     "pour analyser rigoureusement",
+     "la mémoire"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l19": {
+   "fr": {
+    "title": "Les littératures francophones",
+    "theory": "Les littératures francophones (Afrique, Antilles, Québec, Maghreb, Belgique, Suisse) renouvellent la langue et les formes. Glissant pense la « relation » et la créolisation ; Kourouma africanise le français.",
+    "sample": "« Les Soleils des indépendances » de Kourouma (1968) transpose des tournures malinké en français.",
+    "worked": "Ce métissage linguistique exprime une vision du monde africaine dans la langue française.",
+    "exercises": [
+     "Présente la poétique de la relation.",
+     "Analyse le style de Kourouma.",
+     "Présente un auteur québécois.",
+     "Montre la créolisation dans un texte antillais.",
+     "Discute la notion de « francophonie »."
+    ],
+    "test": [
+     "Qui a écrit « Les Soleils des indépendances » ?",
+     "Que transpose-t-il ?",
+     "Qui pense la relation ?",
+     "Cite une aire francophone.",
+     "Qu’est-ce que la créolisation ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’œuvre.",
+     "Repère le travail de la langue.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Ahmadou Kourouma",
+     "des tournures malinké",
+     "Édouard Glissant",
+     "les Antilles",
+     "un mélange culturel imprévisible"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l20": {
+   "fr": {
+    "title": "Le modernisme européen",
+    "theory": "Le modernisme (1910–1940) renouvelle le roman et la poésie : Joyce, Woolf, Kafka, Proust, Eliot. Il explore le flux de conscience, la fragmentation, le mythe et l’angoisse moderne.",
+    "sample": "« La Métamorphose » de Kafka : Gregor Samsa se réveille transformé en insecte.",
+    "worked": "L’événement absurde, raconté de façon neutre, exprime l’aliénation de l’individu moderne.",
+    "exercises": [
+     "Présente le modernisme.",
+     "Analyse l’incipit de « La Métamorphose ».",
+     "Compare Joyce et Woolf.",
+     "Étudie la fragmentation chez Eliot.",
+     "Discute la notion d’aliénation."
+    ],
+    "test": [
+     "Quelles dates pour le modernisme ?",
+     "En quoi est transformé Gregor ?",
+     "Qui a écrit « Mrs Dalloway » ?",
+     "Qu’explore le modernisme ?",
+     "Qu’exprime la métamorphose ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’œuvre.",
+     "Repère les traits modernistes.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "environ 1910–1940",
+     "en insecte",
+     "Virginia Woolf",
+     "le flux de conscience et la fragmentation",
+     "l’aliénation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l21": {
+   "fr": {
+    "title": "Littérature et autres arts",
+    "theory": "La littérature dialogue avec la peinture, la musique, le cinéma (intermédialité). L’ekphrasis décrit une œuvre d’art ; l’adaptation transpose un texte ; certains écrivains sont aussi critiques d’art (Diderot, Baudelaire, Zola).",
+    "sample": "Zola défend Manet contre l’Académie dans ses critiques d’art.",
+    "worked": "L’écrivain soutient une peinture nouvelle, en écho à son propre combat naturaliste.",
+    "exercises": [
+     "Définis l’ekphrasis.",
+     "Analyse une adaptation filmique.",
+     "Présente Diderot critique d’art.",
+     "Étudie la musique dans un poème.",
+     "Compare un tableau et sa description."
+    ],
+    "test": [
+     "Qu’est-ce que l’ekphrasis ?",
+     "Quel peintre défend Zola ?",
+     "Qu’est-ce que l’intermédialité ?",
+     "Cite un écrivain critique d’art.",
+     "Qu’est-ce qu’une adaptation ?"
+    ],
+    "steps": [
+     "Repère la relation entre arts.",
+     "Analyse la transposition.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "la description d’une œuvre d’art",
+     "Manet",
+     "le dialogue entre médias",
+     "Baudelaire",
+     "la transposition dans un autre art"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l22": {
+   "fr": {
+    "title": "Mythes modernes : Don Juan",
+    "theory": "Don Juan, séducteur impie, est un mythe moderne : Tirso de Molina (1630), Molière (1665), Mozart et Da Ponte (1787), Pouchkine, Montherlant. Il interroge le désir, la liberté et la transgression.",
+    "sample": "Chez Molière, Dom Juan refuse jusqu’au bout de se repentir et est englouti.",
+    "worked": "Le refus final fait de Dom Juan une figure de la liberté absolue et de la révolte contre Dieu.",
+    "exercises": [
+     "Présente l’origine du mythe.",
+     "Analyse la fin de « Dom Juan ».",
+     "Compare Molière et Mozart.",
+     "Étudie Sganarelle.",
+     "Présente une réécriture moderne."
+    ],
+    "test": [
+     "Qui crée le mythe de Don Juan ?",
+     "En quelle année Molière écrit-il « Dom Juan » ?",
+     "Qui compose « Don Giovanni » ?",
+     "Que refuse Dom Juan ?",
+     "Qu’interroge le mythe ?"
+    ],
+    "steps": [
+     "Repère les invariants.",
+     "Compare les versions.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Tirso de Molina",
+     "1665",
+     "Mozart",
+     "de se repentir",
+     "le désir et la transgression"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l23": {
+   "fr": {
+    "title": "Littérature mondiale et circulation des œuvres",
+    "theory": "Goethe parle de « Weltliteratur » (littérature mondiale) dès 1827. Aujourd’hui, Pascale Casanova (« La République mondiale des lettres ») et David Damrosch étudient la circulation, la traduction et les hiérarchies entre littératures.",
+    "sample": "Paris a longtemps été un centre de consécration littéraire mondiale.",
+    "worked": "La notion de centre et de périphérie montre que la reconnaissance littéraire dépend de lieux et d’institutions.",
+    "exercises": [
+     "Présente la Weltliteratur.",
+     "Présente la thèse de Casanova.",
+     "Étudie la circulation d’une œuvre.",
+     "Discute le rôle des prix littéraires.",
+     "Analyse le rôle de la traduction."
+    ],
+    "test": [
+     "Qui parle de Weltliteratur ?",
+     "En quelle année Goethe emploie-t-il ce mot ?",
+     "Qui a écrit « La République mondiale des lettres » ?",
+     "Quelle ville fut un centre de consécration ?",
+     "Que montre l’opposition centre/périphérie ?"
+    ],
+    "steps": [
+     "Présente le concept.",
+     "Ensuite : Applique-le.",
+     "Pour finir : Discute."
+    ],
+    "answers": [
+     "Goethe",
+     "1827",
+     "Pascale Casanova",
+     "Paris",
+     "que la reconnaissance dépend de lieux et d’institutions"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l24": {
+   "fr": {
+    "title": "Le mémoire de recherche en lettres",
+    "theory": "En L3, on s’initie à la recherche : choisir un sujet, constituer un corpus, établir une bibliographie, formuler une problématique, rédiger un état de l’art et présenter des résultats argumentés, en respectant les normes de citation.",
+    "sample": "Sujet : « La figure du train dans le roman français du XIXe siècle » (corpus : Zola, Maupassant, Huysmans).",
+    "worked": "Le sujet est délimité par un motif, une période et un corpus précis, ce qui rend la recherche faisable.",
+    "exercises": [
+     "Formule un sujet de recherche.",
+     "Constitue un corpus.",
+     "Rédige un état de l’art.",
+     "Établis une bibliographie normée.",
+     "Présente un plan de mémoire."
+    ],
+    "test": [
+     "Que faut-il choisir d’abord ?",
+     "Qu’est-ce qu’un corpus ?",
+     "Qu’est-ce qu’un état de l’art ?",
+     "Pourquoi délimiter le sujet ?",
+     "Que respecte-t-on pour les citations ?"
+    ],
+    "steps": [
+     "D’abord : Délimite le sujet.",
+     "Constitue le corpus.",
+     "Ensuite : Lis la critique.",
+     "Problématise et rédige."
+    ],
+    "answers": [
+     "un sujet",
+     "l’ensemble des textes étudiés",
+     "une synthèse des travaux existants",
+     "pour rendre la recherche faisable",
+     "les normes de citation"
+    ]
+   }
+  }
+ }
+}

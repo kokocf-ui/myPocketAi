@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "beginner",
+ "grade": "P5",
+ "version": "4b2da6d71422286b591fdb3830920aec9c8d7d0e3affebd17ec68e6ca6e0d59b",
+ "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10062",
+ "sourceTitle": "Real Decreto 157/2022 (LOMLOE, Educación Primaria, Secundaria y Bachillerato): Matemáticas",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Matemáticas · quinta de Primaria",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Actividad original según el currículo oficial, no un examen oficial ni un texto copiado de un libro.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "Números y operaciones",
+   "keys": [
+    "eu-year-es-beginner-p5-l01",
+    "eu-year-es-beginner-p5-l02",
+    "eu-year-es-beginner-p5-l03",
+    "eu-year-es-beginner-p5-l04",
+    "eu-year-es-beginner-p5-l05",
+    "eu-year-es-beginner-p5-l06",
+    "eu-year-es-beginner-p5-l07",
+    "eu-year-es-beginner-p5-l08"
+   ]
+  },
+  {
+   "title": "Espacio y formas",
+   "keys": [
+    "eu-year-es-beginner-p5-l09",
+    "eu-year-es-beginner-p5-l10",
+    "eu-year-es-beginner-p5-l11",
+    "eu-year-es-beginner-p5-l12",
+    "eu-year-es-beginner-p5-l13",
+    "eu-year-es-beginner-p5-l14",
+    "eu-year-es-beginner-p5-l15",
+    "eu-year-es-beginner-p5-l16"
+   ]
+  },
+  {
+   "title": "Datos y experiencia",
+   "keys": [
+    "eu-year-es-beginner-p5-l17",
+    "eu-year-es-beginner-p5-l18",
+    "eu-year-es-beginner-p5-l19",
+    "eu-year-es-beginner-p5-l20",
+    "eu-year-es-beginner-p5-l21",
+    "eu-year-es-beginner-p5-l22",
+    "eu-year-es-beginner-p5-l23",
+    "eu-year-es-beginner-p5-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-beginner-p5-l01": {
+   "es": {
+    "title": "Contar y numerar",
+    "theory": "La disciplina de la Matemáticas estudia contar y numerar con un enfoque riguroso y práctico. En esta lección se trata el concepto de contar y numerar, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de contar y numerar en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de contar y numerar en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Contar y numerar y su papel en la disciplina. (Contar y numerar)",
+     "Cuáles son las características principales de Contar y numerar que se deben recordar? (Contar y numerar)",
+     "Cita un ejemplo concreto de Contar y numerar en el estudio de la disciplina. (Contar y numerar)",
+     "Por qué Contar y numerar es importante? Responde en una frase clara. (Contar y numerar)",
+     "Indica con qué palabras clave se puede describir Contar y numerar y su concepto. (Contar y numerar)"
+    ],
+    "test": [
+     "Qué se entiende por Contar y numerar en el lenguaje de la disciplina? (Contar y numerar)",
+     "Qué frase define correctamente Contar y numerar entre las siguientes? (Contar y numerar)",
+     "Cómo se aplica Contar y numerar en un ejemplo concreto de estudio? (Contar y numerar)",
+     "Qué paso es esencial cuando se trabaja con Contar y numerar? (Contar y numerar)",
+     "Cuéntalo en dos frases el motivo por el que Contar y numerar tiene un papel central. (Contar y numerar)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Contar y numerar e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Contar y numerar al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Contar y numerar.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Contar y numerar y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Contar y numerar",
+     "propiedad de Contar y numerar",
+     "ejemplo de Contar y numerar",
+     "importancia de Contar y numerar",
+     "verificación de Contar y numerar"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l02": {
+   "es": {
+    "title": "Las cifras del 0 al 9",
+    "theory": "La disciplina de la Matemáticas estudia las cifras del 0 al 9 con un enfoque riguroso y práctico. En esta lección se trata el concepto de las cifras del 0 al 9, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las cifras del 0 al 9 en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las cifras del 0 al 9 en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las cifras del 0 al 9 y su papel en la disciplina. (Las cifras del 0 al 9)",
+     "Cuáles son las características principales de Las cifras del 0 al 9 que se deben recordar? (Las cifras del 0 al 9)",
+     "Cita un ejemplo concreto de Las cifras del 0 al 9 en el estudio de la disciplina. (Las cifras del 0 al 9)",
+     "Por qué Las cifras del 0 al 9 es importante? Responde en una frase clara. (Las cifras del 0 al 9)",
+     "Indica con qué palabras clave se puede describir Las cifras del 0 al 9 y su concepto. (Las cifras del 0 al 9)"
+    ],
+    "test": [
+     "Qué se entiende por Las cifras del 0 al 9 en el lenguaje de la disciplina? (Las cifras del 0 al 9)",
+     "Qué frase define correctamente Las cifras del 0 al 9 entre las siguientes? (Las cifras del 0 al 9)",
+     "Cómo se aplica Las cifras del 0 al 9 en un ejemplo concreto de estudio? (Las cifras del 0 al 9)",
+     "Qué paso es esencial cuando se trabaja con Las cifras del 0 al 9? (Las cifras del 0 al 9)",
+     "Cuéntalo en dos frases el motivo por el que Las cifras del 0 al 9 tiene un papel central. (Las cifras del 0 al 9)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las cifras del 0 al 9 e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las cifras del 0 al 9 al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las cifras del 0 al 9.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las cifras del 0 al 9 y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las cifras del 0 al 9",
+     "propiedad de Las cifras del 0 al 9",
+     "ejemplo de Las cifras del 0 al 9",
+     "importancia de Las cifras del 0 al 9",
+     "verificación de Las cifras del 0 al 9"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l03": {
+   "es": {
+    "title": "La posición de las cifras",
+    "theory": "La disciplina de la Matemáticas estudia la posición de las cifras con un enfoque riguroso y práctico. En esta lección se trata el concepto de la posición de las cifras, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la posición de las cifras en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la posición de las cifras en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La posición de las cifras y su papel en la disciplina. (La posición de las cifras)",
+     "Cuáles son las características principales de La posición de las cifras que se deben recordar? (La posición de las cifras)",
+     "Cita un ejemplo concreto de La posición de las cifras en el estudio de la disciplina. (La posición de las cifras)",
+     "Por qué La posición de las cifras es importante? Responde en una frase clara. (La posición de las cifras)",
+     "Indica con qué palabras clave se puede describir La posición de las cifras y su concepto. (La posición de las cifras)"
+    ],
+    "test": [
+     "Qué se entiende por La posición de las cifras en el lenguaje de la disciplina? (La posición de las cifras)",
+     "Qué frase define correctamente La posición de las cifras entre las siguientes? (La posición de las cifras)",
+     "Cómo se aplica La posición de las cifras en un ejemplo concreto de estudio? (La posición de las cifras)",
+     "Qué paso es esencial cuando se trabaja con La posición de las cifras? (La posición de las cifras)",
+     "Cuéntalo en dos frases el motivo por el que La posición de las cifras tiene un papel central. (La posición de las cifras)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La posición de las cifras e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La posición de las cifras al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La posición de las cifras.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La posición de las cifras y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La posición de las cifras",
+     "propiedad de La posición de las cifras",
+     "ejemplo de La posición de las cifras",
+     "importancia de La posición de las cifras",
+     "verificación de La posición de las cifras"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l04": {
+   "es": {
+    "title": "Las operaciones básicas",
+    "theory": "La disciplina de la Matemáticas estudia las operaciones básicas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las operaciones básicas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las operaciones básicas en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las operaciones básicas en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las operaciones básicas y su papel en la disciplina. (Las operaciones básicas)",
+     "Cuáles son las características principales de Las operaciones básicas que se deben recordar? (Las operaciones básicas)",
+     "Cita un ejemplo concreto de Las operaciones básicas en el estudio de la disciplina. (Las operaciones básicas)",
+     "Por qué Las operaciones básicas es importante? Responde en una frase clara. (Las operaciones básicas)",
+     "Indica con qué palabras clave se puede describir Las operaciones básicas y su concepto. (Las operaciones básicas)"
+    ],
+    "test": [
+     "Qué se entiende por Las operaciones básicas en el lenguaje de la disciplina? (Las operaciones básicas)",
+     "Qué frase define correctamente Las operaciones básicas entre las siguientes? (Las operaciones básicas)",
+     "Cómo se aplica Las operaciones básicas en un ejemplo concreto de estudio? (Las operaciones básicas)",
+     "Qué paso es esencial cuando se trabaja con Las operaciones básicas? (Las operaciones básicas)",
+     "Cuéntalo en dos frases el motivo por el que Las operaciones básicas tiene un papel central. (Las operaciones básicas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las operaciones básicas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las operaciones básicas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las operaciones básicas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las operaciones básicas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las operaciones básicas",
+     "propiedad de Las operaciones básicas",
+     "ejemplo de Las operaciones básicas",
+     "importancia de Las operaciones básicas",
+     "verificación de Las operaciones básicas"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l05": {
+   "es": {
+    "title": "La suma",
+    "theory": "La disciplina de la Matemáticas estudia la suma con un enfoque riguroso y práctico. En esta lección se trata el concepto de la suma, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la suma en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la suma en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La suma y su papel en la disciplina. (La suma)",
+     "Cuáles son las características principales de La suma que se deben recordar? (La suma)",
+     "Cita un ejemplo concreto de La suma en el estudio de la disciplina. (La suma)",
+     "Por qué La suma es importante? Responde en una frase clara. (La suma)",
+     "Indica con qué palabras clave se puede describir La suma y su concepto. (La suma)"
+    ],
+    "test": [
+     "Qué se entiende por La suma en el lenguaje de la disciplina? (La suma)",
+     "Qué frase define correctamente La suma entre las siguientes? (La suma)",
+     "Cómo se aplica La suma en un ejemplo concreto de estudio? (La suma)",
+     "Qué paso es esencial cuando se trabaja con La suma? (La suma)",
+     "Cuéntalo en dos frases el motivo por el que La suma tiene un papel central. (La suma)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La suma e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La suma al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La suma.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La suma y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La suma",
+     "propiedad de La suma",
+     "ejemplo de La suma",
+     "importancia de La suma",
+     "verificación de La suma"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l06": {
+   "es": {
+    "title": "La resta",
+    "theory": "La disciplina de la Matemáticas estudia la resta con un enfoque riguroso y práctico. En esta lección se trata el concepto de la resta, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la resta en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la resta en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La resta y su papel en la disciplina. (La resta)",
+     "Cuáles son las características principales de La resta que se deben recordar? (La resta)",
+     "Cita un ejemplo concreto de La resta en el estudio de la disciplina. (La resta)",
+     "Por qué La resta es importante? Responde en una frase clara. (La resta)",
+     "Indica con qué palabras clave se puede describir La resta y su concepto. (La resta)"
+    ],
+    "test": [
+     "Qué se entiende por La resta en el lenguaje de la disciplina? (La resta)",
+     "Qué frase define correctamente La resta entre las siguientes? (La resta)",
+     "Cómo se aplica La resta en un ejemplo concreto de estudio? (La resta)",
+     "Qué paso es esencial cuando se trabaja con La resta? (La resta)",
+     "Cuéntalo en dos frases el motivo por el que La resta tiene un papel central. (La resta)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La resta e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La resta al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La resta.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La resta y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La resta",
+     "propiedad de La resta",
+     "ejemplo de La resta",
+     "importancia de La resta",
+     "verificación de La resta"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l07": {
+   "es": {
+    "title": "La multiplicación",
+    "theory": "La disciplina de la Matemáticas estudia la multiplicación con un enfoque riguroso y práctico. En esta lección se trata el concepto de la multiplicación, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la multiplicación en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la multiplicación en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La multiplicación y su papel en la disciplina. (La multiplicación)",
+     "Cuáles son las características principales de La multiplicación que se deben recordar? (La multiplicación)",
+     "Cita un ejemplo concreto de La multiplicación en el estudio de la disciplina. (La multiplicación)",
+     "Por qué La multiplicación es importante? Responde en una frase clara. (La multiplicación)",
+     "Indica con qué palabras clave se puede describir La multiplicación y su concepto. (La multiplicación)"
+    ],
+    "test": [
+     "Qué se entiende por La multiplicación en el lenguaje de la disciplina? (La multiplicación)",
+     "Qué frase define correctamente La multiplicación entre las siguientes? (La multiplicación)",
+     "Cómo se aplica La multiplicación en un ejemplo concreto de estudio? (La multiplicación)",
+     "Qué paso es esencial cuando se trabaja con La multiplicación? (La multiplicación)",
+     "Cuéntalo en dos frases el motivo por el que La multiplicación tiene un papel central. (La multiplicación)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La multiplicación e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La multiplicación al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La multiplicación.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La multiplicación y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La multiplicación",
+     "propiedad de La multiplicación",
+     "ejemplo de La multiplicación",
+     "importancia de La multiplicación",
+     "verificación de La multiplicación"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l08": {
+   "es": {
+    "title": "La división",
+    "theory": "La disciplina de la Matemáticas estudia la división con un enfoque riguroso y práctico. En esta lección se trata el concepto de la división, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la división en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la división en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La división y su papel en la disciplina. (La división)",
+     "Cuáles son las características principales de La división que se deben recordar? (La división)",
+     "Cita un ejemplo concreto de La división en el estudio de la disciplina. (La división)",
+     "Por qué La división es importante? Responde en una frase clara. (La división)",
+     "Indica con qué palabras clave se puede describir La división y su concepto. (La división)"
+    ],
+    "test": [
+     "Qué se entiende por La división en el lenguaje de la disciplina? (La división)",
+     "Qué frase define correctamente La división entre las siguientes? (La división)",
+     "Cómo se aplica La división en un ejemplo concreto de estudio? (La división)",
+     "Qué paso es esencial cuando se trabaja con La división? (La división)",
+     "Cuéntalo en dos frases el motivo por el que La división tiene un papel central. (La división)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La división e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La división al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La división.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La división y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La división",
+     "propiedad de La división",
+     "ejemplo de La división",
+     "importancia de La división",
+     "verificación de La división"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l09": {
+   "es": {
+    "title": "Las figuras geométricas",
+    "theory": "La disciplina de la Matemáticas estudia las figuras geométricas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las figuras geométricas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las figuras geométricas en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las figuras geométricas en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las figuras geométricas y su papel en la disciplina. (Las figuras geométricas)",
+     "Cuáles son las características principales de Las figuras geométricas que se deben recordar? (Las figuras geométricas)",
+     "Cita un ejemplo concreto de Las figuras geométricas en el estudio de la disciplina. (Las figuras geométricas)",
+     "Por qué Las figuras geométricas es importante? Responde en una frase clara. (Las figuras geométricas)",
+     "Indica con qué palabras clave se puede describir Las figuras geométricas y su concepto. (Las figuras geométricas)"
+    ],
+    "test": [
+     "Qué se entiende por Las figuras geométricas en el lenguaje de la disciplina? (Las figuras geométricas)",
+     "Qué frase define correctamente Las figuras geométricas entre las siguientes? (Las figuras geométricas)",
+     "Cómo se aplica Las figuras geométricas en un ejemplo concreto de estudio? (Las figuras geométricas)",
+     "Qué paso es esencial cuando se trabaja con Las figuras geométricas? (Las figuras geométricas)",
+     "Cuéntalo en dos frases el motivo por el que Las figuras geométricas tiene un papel central. (Las figuras geométricas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las figuras geométricas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las figuras geométricas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las figuras geométricas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las figuras geométricas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las figuras geométricas",
+     "propiedad de Las figuras geométricas",
+     "ejemplo de Las figuras geométricas",
+     "importancia de Las figuras geométricas",
+     "verificación de Las figuras geométricas"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l10": {
+   "es": {
+    "title": "El círculo y el cuadrado",
+    "theory": "La disciplina de la Matemáticas estudia el círculo y el cuadrado con un enfoque riguroso y práctico. En esta lección se trata el concepto de el círculo y el cuadrado, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el círculo y el cuadrado en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el círculo y el cuadrado en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El círculo y el cuadrado y su papel en la disciplina. (El círculo y el cuadrado)",
+     "Cuáles son las características principales de El círculo y el cuadrado que se deben recordar? (El círculo y el cuadrado)",
+     "Cita un ejemplo concreto de El círculo y el cuadrado en el estudio de la disciplina. (El círculo y el cuadrado)",
+     "Por qué El círculo y el cuadrado es importante? Responde en una frase clara. (El círculo y el cuadrado)",
+     "Indica con qué palabras clave se puede describir El círculo y el cuadrado y su concepto. (El círculo y el cuadrado)"
+    ],
+    "test": [
+     "Qué se entiende por El círculo y el cuadrado en el lenguaje de la disciplina? (El círculo y el cuadrado)",
+     "Qué frase define correctamente El círculo y el cuadrado entre las siguientes? (El círculo y el cuadrado)",
+     "Cómo se aplica El círculo y el cuadrado en un ejemplo concreto de estudio? (El círculo y el cuadrado)",
+     "Qué paso es esencial cuando se trabaja con El círculo y el cuadrado? (El círculo y el cuadrado)",
+     "Cuéntalo en dos frases el motivo por el que El círculo y el cuadrado tiene un papel central. (El círculo y el cuadrado)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El círculo y el cuadrado e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El círculo y el cuadrado al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El círculo y el cuadrado.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El círculo y el cuadrado y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El círculo y el cuadrado",
+     "propiedad de El círculo y el cuadrado",
+     "ejemplo de El círculo y el cuadrado",
+     "importancia de El círculo y el cuadrado",
+     "verificación de El círculo y el cuadrado"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l11": {
+   "es": {
+    "title": "El triángulo y el rectángulo",
+    "theory": "La disciplina de la Matemáticas estudia el triángulo y el rectángulo con un enfoque riguroso y práctico. En esta lección se trata el concepto de el triángulo y el rectángulo, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el triángulo y el rectángulo en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el triángulo y el rectángulo en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El triángulo y el rectángulo y su papel en la disciplina. (El triángulo y el rectángulo)",
+     "Cuáles son las características principales de El triángulo y el rectángulo que se deben recordar? (El triángulo y el rectángulo)",
+     "Cita un ejemplo concreto de El triángulo y el rectángulo en el estudio de la disciplina. (El triángulo y el rectángulo)",
+     "Por qué El triángulo y el rectángulo es importante? Responde en una frase clara. (El triángulo y el rectángulo)",
+     "Indica con qué palabras clave se puede describir El triángulo y el rectángulo y su concepto. (El triángulo y el rectángulo)"
+    ],
+    "test": [
+     "Qué se entiende por El triángulo y el rectángulo en el lenguaje de la disciplina? (El triángulo y el rectángulo)",
+     "Qué frase define correctamente El triángulo y el rectángulo entre las siguientes? (El triángulo y el rectángulo)",
+     "Cómo se aplica El triángulo y el rectángulo en un ejemplo concreto de estudio? (El triángulo y el rectángulo)",
+     "Qué paso es esencial cuando se trabaja con El triángulo y el rectángulo? (El triángulo y el rectángulo)",
+     "Cuéntalo en dos frases el motivo por el que El triángulo y el rectángulo tiene un papel central. (El triángulo y el rectángulo)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El triángulo y el rectángulo e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El triángulo y el rectángulo al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El triángulo y el rectángulo.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El triángulo y el rectángulo y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El triángulo y el rectángulo",
+     "propiedad de El triángulo y el rectángulo",
+     "ejemplo de El triángulo y el rectángulo",
+     "importancia de El triángulo y el rectángulo",
+     "verificación de El triángulo y el rectángulo"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l12": {
+   "es": {
+    "title": "Los cuerpos geométricos",
+    "theory": "La disciplina de la Matemáticas estudia los cuerpos geométricos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los cuerpos geométricos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los cuerpos geométricos en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los cuerpos geométricos en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los cuerpos geométricos y su papel en la disciplina. (Los cuerpos geométricos)",
+     "Cuáles son las características principales de Los cuerpos geométricos que se deben recordar? (Los cuerpos geométricos)",
+     "Cita un ejemplo concreto de Los cuerpos geométricos en el estudio de la disciplina. (Los cuerpos geométricos)",
+     "Por qué Los cuerpos geométricos es importante? Responde en una frase clara. (Los cuerpos geométricos)",
+     "Indica con qué palabras clave se puede describir Los cuerpos geométricos y su concepto. (Los cuerpos geométricos)"
+    ],
+    "test": [
+     "Qué se entiende por Los cuerpos geométricos en el lenguaje de la disciplina? (Los cuerpos geométricos)",
+     "Qué frase define correctamente Los cuerpos geométricos entre las siguientes? (Los cuerpos geométricos)",
+     "Cómo se aplica Los cuerpos geométricos en un ejemplo concreto de estudio? (Los cuerpos geométricos)",
+     "Qué paso es esencial cuando se trabaja con Los cuerpos geométricos? (Los cuerpos geométricos)",
+     "Cuéntalo en dos frases el motivo por el que Los cuerpos geométricos tiene un papel central. (Los cuerpos geométricos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los cuerpos geométricos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los cuerpos geométricos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los cuerpos geométricos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los cuerpos geométricos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los cuerpos geométricos",
+     "propiedad de Los cuerpos geométricos",
+     "ejemplo de Los cuerpos geométricos",
+     "importancia de Los cuerpos geométricos",
+     "verificación de Los cuerpos geométricos"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l13": {
+   "es": {
+    "title": "La medida de longitud",
+    "theory": "La disciplina de la Matemáticas estudia la medida de longitud con un enfoque riguroso y práctico. En esta lección se trata el concepto de la medida de longitud, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la medida de longitud en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la medida de longitud en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La medida de longitud y su papel en la disciplina. (La medida de longitud)",
+     "Cuáles son las características principales de La medida de longitud que se deben recordar? (La medida de longitud)",
+     "Cita un ejemplo concreto de La medida de longitud en el estudio de la disciplina. (La medida de longitud)",
+     "Por qué La medida de longitud es importante? Responde en una frase clara. (La medida de longitud)",
+     "Indica con qué palabras clave se puede describir La medida de longitud y su concepto. (La medida de longitud)"
+    ],
+    "test": [
+     "Qué se entiende por La medida de longitud en el lenguaje de la disciplina? (La medida de longitud)",
+     "Qué frase define correctamente La medida de longitud entre las siguientes? (La medida de longitud)",
+     "Cómo se aplica La medida de longitud en un ejemplo concreto de estudio? (La medida de longitud)",
+     "Qué paso es esencial cuando se trabaja con La medida de longitud? (La medida de longitud)",
+     "Cuéntalo en dos frases el motivo por el que La medida de longitud tiene un papel central. (La medida de longitud)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La medida de longitud e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La medida de longitud al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La medida de longitud.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La medida de longitud y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La medida de longitud",
+     "propiedad de La medida de longitud",
+     "ejemplo de La medida de longitud",
+     "importancia de La medida de longitud",
+     "verificación de La medida de longitud"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l14": {
+   "es": {
+    "title": "La medida de masa",
+    "theory": "La disciplina de la Matemáticas estudia la medida de masa con un enfoque riguroso y práctico. En esta lección se trata el concepto de la medida de masa, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la medida de masa en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la medida de masa en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La medida de masa y su papel en la disciplina. (La medida de masa)",
+     "Cuáles son las características principales de La medida de masa que se deben recordar? (La medida de masa)",
+     "Cita un ejemplo concreto de La medida de masa en el estudio de la disciplina. (La medida de masa)",
+     "Por qué La medida de masa es importante? Responde en una frase clara. (La medida de masa)",
+     "Indica con qué palabras clave se puede describir La medida de masa y su concepto. (La medida de masa)"
+    ],
+    "test": [
+     "Qué se entiende por La medida de masa en el lenguaje de la disciplina? (La medida de masa)",
+     "Qué frase define correctamente La medida de masa entre las siguientes? (La medida de masa)",
+     "Cómo se aplica La medida de masa en un ejemplo concreto de estudio? (La medida de masa)",
+     "Qué paso es esencial cuando se trabaja con La medida de masa? (La medida de masa)",
+     "Cuéntalo en dos frases el motivo por el que La medida de masa tiene un papel central. (La medida de masa)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La medida de masa e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La medida de masa al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La medida de masa.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La medida de masa y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La medida de masa",
+     "propiedad de La medida de masa",
+     "ejemplo de La medida de masa",
+     "importancia de La medida de masa",
+     "verificación de La medida de masa"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l15": {
+   "es": {
+    "title": "El tiempo y el calendario",
+    "theory": "La disciplina de la Matemáticas estudia el tiempo y el calendario con un enfoque riguroso y práctico. En esta lección se trata el concepto de el tiempo y el calendario, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el tiempo y el calendario en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el tiempo y el calendario en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El tiempo y el calendario y su papel en la disciplina. (El tiempo y el calendario)",
+     "Cuáles son las características principales de El tiempo y el calendario que se deben recordar? (El tiempo y el calendario)",
+     "Cita un ejemplo concreto de El tiempo y el calendario en el estudio de la disciplina. (El tiempo y el calendario)",
+     "Por qué El tiempo y el calendario es importante? Responde en una frase clara. (El tiempo y el calendario)",
+     "Indica con qué palabras clave se puede describir El tiempo y el calendario y su concepto. (El tiempo y el calendario)"
+    ],
+    "test": [
+     "Qué se entiende por El tiempo y el calendario en el lenguaje de la disciplina? (El tiempo y el calendario)",
+     "Qué frase define correctamente El tiempo y el calendario entre las siguientes? (El tiempo y el calendario)",
+     "Cómo se aplica El tiempo y el calendario en un ejemplo concreto de estudio? (El tiempo y el calendario)",
+     "Qué paso es esencial cuando se trabaja con El tiempo y el calendario? (El tiempo y el calendario)",
+     "Cuéntalo en dos frases el motivo por el que El tiempo y el calendario tiene un papel central. (El tiempo y el calendario)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El tiempo y el calendario e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El tiempo y el calendario al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El tiempo y el calendario.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El tiempo y el calendario y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El tiempo y el calendario",
+     "propiedad de El tiempo y el calendario",
+     "ejemplo de El tiempo y el calendario",
+     "importancia de El tiempo y el calendario",
+     "verificación de El tiempo y el calendario"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l16": {
+   "es": {
+    "title": "La money y el valor",
+    "theory": "La disciplina de la Matemáticas estudia la money y el valor con un enfoque riguroso y práctico. En esta lección se trata el concepto de la money y el valor, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la money y el valor en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la money y el valor en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La money y el valor y su papel en la disciplina. (La money y el valor)",
+     "Cuáles son las características principales de La money y el valor que se deben recordar? (La money y el valor)",
+     "Cita un ejemplo concreto de La money y el valor en el estudio de la disciplina. (La money y el valor)",
+     "Por qué La money y el valor es importante? Responde en una frase clara. (La money y el valor)",
+     "Indica con qué palabras clave se puede describir La money y el valor y su concepto. (La money y el valor)"
+    ],
+    "test": [
+     "Qué se entiende por La money y el valor en el lenguaje de la disciplina? (La money y el valor)",
+     "Qué frase define correctamente La money y el valor entre las siguientes? (La money y el valor)",
+     "Cómo se aplica La money y el valor en un ejemplo concreto de estudio? (La money y el valor)",
+     "Qué paso es esencial cuando se trabaja con La money y el valor? (La money y el valor)",
+     "Cuéntalo en dos frases el motivo por el que La money y el valor tiene un papel central. (La money y el valor)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La money y el valor e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La money y el valor al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La money y el valor.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La money y el valor y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La money y el valor",
+     "propiedad de La money y el valor",
+     "ejemplo de La money y el valor",
+     "importancia de La money y el valor",
+     "verificación de La money y el valor"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l17": {
+   "es": {
+    "title": "La clasificación de objetos",
+    "theory": "La disciplina de la Matemáticas estudia la clasificación de objetos con un enfoque riguroso y práctico. En esta lección se trata el concepto de la clasificación de objetos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la clasificación de objetos en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la clasificación de objetos en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La clasificación de objetos y su papel en la disciplina. (La clasificación de objetos)",
+     "Cuáles son las características principales de La clasificación de objetos que se deben recordar? (La clasificación de objetos)",
+     "Cita un ejemplo concreto de La clasificación de objetos en el estudio de la disciplina. (La clasificación de objetos)",
+     "Por qué La clasificación de objetos es importante? Responde en una frase clara. (La clasificación de objetos)",
+     "Indica con qué palabras clave se puede describir La clasificación de objetos y su concepto. (La clasificación de objetos)"
+    ],
+    "test": [
+     "Qué se entiende por La clasificación de objetos en el lenguaje de la disciplina? (La clasificación de objetos)",
+     "Qué frase define correctamente La clasificación de objetos entre las siguientes? (La clasificación de objetos)",
+     "Cómo se aplica La clasificación de objetos en un ejemplo concreto de estudio? (La clasificación de objetos)",
+     "Qué paso es esencial cuando se trabaja con La clasificación de objetos? (La clasificación de objetos)",
+     "Cuéntalo en dos frases el motivo por el que La clasificación de objetos tiene un papel central. (La clasificación de objetos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La clasificación de objetos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La clasificación de objetos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La clasificación de objetos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La clasificación de objetos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La clasificación de objetos",
+     "propiedad de La clasificación de objetos",
+     "ejemplo de La clasificación de objetos",
+     "importancia de La clasificación de objetos",
+     "verificación de La clasificación de objetos"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l18": {
+   "es": {
+    "title": "El conteo y el recuento",
+    "theory": "La disciplina de la Matemáticas estudia el conteo y el recuento con un enfoque riguroso y práctico. En esta lección se trata el concepto de el conteo y el recuento, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el conteo y el recuento en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el conteo y el recuento en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El conteo y el recuento y su papel en la disciplina. (El conteo y el recuento)",
+     "Cuáles son las características principales de El conteo y el recuento que se deben recordar? (El conteo y el recuento)",
+     "Cita un ejemplo concreto de El conteo y el recuento en el estudio de la disciplina. (El conteo y el recuento)",
+     "Por qué El conteo y el recuento es importante? Responde en una frase clara. (El conteo y el recuento)",
+     "Indica con qué palabras clave se puede describir El conteo y el recuento y su concepto. (El conteo y el recuento)"
+    ],
+    "test": [
+     "Qué se entiende por El conteo y el recuento en el lenguaje de la disciplina? (El conteo y el recuento)",
+     "Qué frase define correctamente El conteo y el recuento entre las siguientes? (El conteo y el recuento)",
+     "Cómo se aplica El conteo y el recuento en un ejemplo concreto de estudio? (El conteo y el recuento)",
+     "Qué paso es esencial cuando se trabaja con El conteo y el recuento? (El conteo y el recuento)",
+     "Cuéntalo en dos frases el motivo por el que El conteo y el recuento tiene un papel central. (El conteo y el recuento)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El conteo y el recuento e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El conteo y el recuento al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El conteo y el recuento.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El conteo y el recuento y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El conteo y el recuento",
+     "propiedad de El conteo y el recuento",
+     "ejemplo de El conteo y el recuento",
+     "importancia de El conteo y el recuento",
+     "verificación de El conteo y el recuento"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l19": {
+   "es": {
+    "title": "Los gráficos simples",
+    "theory": "La disciplina de la Matemáticas estudia los gráficos simples con un enfoque riguroso y práctico. En esta lección se trata el concepto de los gráficos simples, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los gráficos simples en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los gráficos simples en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los gráficos simples y su papel en la disciplina. (Los gráficos simples)",
+     "Cuáles son las características principales de Los gráficos simples que se deben recordar? (Los gráficos simples)",
+     "Cita un ejemplo concreto de Los gráficos simples en el estudio de la disciplina. (Los gráficos simples)",
+     "Por qué Los gráficos simples es importante? Responde en una frase clara. (Los gráficos simples)",
+     "Indica con qué palabras clave se puede describir Los gráficos simples y su concepto. (Los gráficos simples)"
+    ],
+    "test": [
+     "Qué se entiende por Los gráficos simples en el lenguaje de la disciplina? (Los gráficos simples)",
+     "Qué frase define correctamente Los gráficos simples entre las siguientes? (Los gráficos simples)",
+     "Cómo se aplica Los gráficos simples en un ejemplo concreto de estudio? (Los gráficos simples)",
+     "Qué paso es esencial cuando se trabaja con Los gráficos simples? (Los gráficos simples)",
+     "Cuéntalo en dos frases el motivo por el que Los gráficos simples tiene un papel central. (Los gráficos simples)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los gráficos simples e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los gráficos simples al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los gráficos simples.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los gráficos simples y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los gráficos simples",
+     "propiedad de Los gráficos simples",
+     "ejemplo de Los gráficos simples",
+     "importancia de Los gráficos simples",
+     "verificación de Los gráficos simples"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l20": {
+   "es": {
+    "title": "Los datos y su organización",
+    "theory": "La disciplina de la Matemáticas estudia los datos y su organización con un enfoque riguroso y práctico. En esta lección se trata el concepto de los datos y su organización, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los datos y su organización en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los datos y su organización en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los datos y su organización y su papel en la disciplina. (Los datos y su organización)",
+     "Cuáles son las características principales de Los datos y su organización que se deben recordar? (Los datos y su organización)",
+     "Cita un ejemplo concreto de Los datos y su organización en el estudio de la disciplina. (Los datos y su organización)",
+     "Por qué Los datos y su organización es importante? Responde en una frase clara. (Los datos y su organización)",
+     "Indica con qué palabras clave se puede describir Los datos y su organización y su concepto. (Los datos y su organización)"
+    ],
+    "test": [
+     "Qué se entiende por Los datos y su organización en el lenguaje de la disciplina? (Los datos y su organización)",
+     "Qué frase define correctamente Los datos y su organización entre las siguientes? (Los datos y su organización)",
+     "Cómo se aplica Los datos y su organización en un ejemplo concreto de estudio? (Los datos y su organización)",
+     "Qué paso es esencial cuando se trabaja con Los datos y su organización? (Los datos y su organización)",
+     "Cuéntalo en dos frases el motivo por el que Los datos y su organización tiene un papel central. (Los datos y su organización)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los datos y su organización e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los datos y su organización al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los datos y su organización.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los datos y su organización y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los datos y su organización",
+     "propiedad de Los datos y su organización",
+     "ejemplo de Los datos y su organización",
+     "importancia de Los datos y su organización",
+     "verificación de Los datos y su organización"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l21": {
+   "es": {
+    "title": "Las fracciones simples",
+    "theory": "La disciplina de la Matemáticas estudia las fracciones simples con un enfoque riguroso y práctico. En esta lección se trata el concepto de las fracciones simples, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las fracciones simples en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las fracciones simples en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las fracciones simples y su papel en la disciplina. (Las fracciones simples)",
+     "Cuáles son las características principales de Las fracciones simples que se deben recordar? (Las fracciones simples)",
+     "Cita un ejemplo concreto de Las fracciones simples en el estudio de la disciplina. (Las fracciones simples)",
+     "Por qué Las fracciones simples es importante? Responde en una frase clara. (Las fracciones simples)",
+     "Indica con qué palabras clave se puede describir Las fracciones simples y su concepto. (Las fracciones simples)"
+    ],
+    "test": [
+     "Qué se entiende por Las fracciones simples en el lenguaje de la disciplina? (Las fracciones simples)",
+     "Qué frase define correctamente Las fracciones simples entre las siguientes? (Las fracciones simples)",
+     "Cómo se aplica Las fracciones simples en un ejemplo concreto de estudio? (Las fracciones simples)",
+     "Qué paso es esencial cuando se trabaja con Las fracciones simples? (Las fracciones simples)",
+     "Cuéntalo en dos frases el motivo por el que Las fracciones simples tiene un papel central. (Las fracciones simples)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las fracciones simples e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las fracciones simples al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las fracciones simples.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las fracciones simples y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las fracciones simples",
+     "propiedad de Las fracciones simples",
+     "ejemplo de Las fracciones simples",
+     "importancia de Las fracciones simples",
+     "verificación de Las fracciones simples"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l22": {
+   "es": {
+    "title": "Las cifras y la estimación",
+    "theory": "La disciplina de la Matemáticas estudia las cifras y la estimación con un enfoque riguroso y práctico. En esta lección se trata el concepto de las cifras y la estimación, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las cifras y la estimación en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las cifras y la estimación en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las cifras y la estimación y su papel en la disciplina. (Las cifras y la estimación)",
+     "Cuáles son las características principales de Las cifras y la estimación que se deben recordar? (Las cifras y la estimación)",
+     "Cita un ejemplo concreto de Las cifras y la estimación en el estudio de la disciplina. (Las cifras y la estimación)",
+     "Por qué Las cifras y la estimación es importante? Responde en una frase clara. (Las cifras y la estimación)",
+     "Indica con qué palabras clave se puede describir Las cifras y la estimación y su concepto. (Las cifras y la estimación)"
+    ],
+    "test": [
+     "Qué se entiende por Las cifras y la estimación en el lenguaje de la disciplina? (Las cifras y la estimación)",
+     "Qué frase define correctamente Las cifras y la estimación entre las siguientes? (Las cifras y la estimación)",
+     "Cómo se aplica Las cifras y la estimación en un ejemplo concreto de estudio? (Las cifras y la estimación)",
+     "Qué paso es esencial cuando se trabaja con Las cifras y la estimación? (Las cifras y la estimación)",
+     "Cuéntalo en dos frases el motivo por el que Las cifras y la estimación tiene un papel central. (Las cifras y la estimación)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las cifras y la estimación e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las cifras y la estimación al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las cifras y la estimación.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las cifras y la estimación y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las cifras y la estimación",
+     "propiedad de Las cifras y la estimación",
+     "ejemplo de Las cifras y la estimación",
+     "importancia de Las cifras y la estimación",
+     "verificación de Las cifras y la estimación"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l23": {
+   "es": {
+    "title": "La resolución de problemas",
+    "theory": "La disciplina de la Matemáticas estudia la resolución de problemas con un enfoque riguroso y práctico. En esta lección se trata el concepto de la resolución de problemas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la resolución de problemas en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la resolución de problemas en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La resolución de problemas y su papel en la disciplina. (La resolución de problemas)",
+     "Cuáles son las características principales de La resolución de problemas que se deben recordar? (La resolución de problemas)",
+     "Cita un ejemplo concreto de La resolución de problemas en el estudio de la disciplina. (La resolución de problemas)",
+     "Por qué La resolución de problemas es importante? Responde en una frase clara. (La resolución de problemas)",
+     "Indica con qué palabras clave se puede describir La resolución de problemas y su concepto. (La resolución de problemas)"
+    ],
+    "test": [
+     "Qué se entiende por La resolución de problemas en el lenguaje de la disciplina? (La resolución de problemas)",
+     "Qué frase define correctamente La resolución de problemas entre las siguientes? (La resolución de problemas)",
+     "Cómo se aplica La resolución de problemas en un ejemplo concreto de estudio? (La resolución de problemas)",
+     "Qué paso es esencial cuando se trabaja con La resolución de problemas? (La resolución de problemas)",
+     "Cuéntalo en dos frases el motivo por el que La resolución de problemas tiene un papel central. (La resolución de problemas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La resolución de problemas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La resolución de problemas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La resolución de problemas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La resolución de problemas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La resolución de problemas",
+     "propiedad de La resolución de problemas",
+     "ejemplo de La resolución de problemas",
+     "importancia de La resolución de problemas",
+     "verificación de La resolución de problemas"
+    ]
+   }
+  },
+  "eu-year-es-beginner-p5-l24": {
+   "es": {
+    "title": "La comunicación matemática",
+    "theory": "La disciplina de la Matemáticas estudia la comunicación matemática con un enfoque riguroso y práctico. En esta lección se trata el concepto de la comunicación matemática, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la comunicación matemática en la Matemáticas ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la comunicación matemática en la Matemáticas. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La comunicación matemática y su papel en la disciplina. (La comunicación matemática)",
+     "Cuáles son las características principales de La comunicación matemática que se deben recordar? (La comunicación matemática)",
+     "Cita un ejemplo concreto de La comunicación matemática en el estudio de la disciplina. (La comunicación matemática)",
+     "Por qué La comunicación matemática es importante? Responde en una frase clara. (La comunicación matemática)",
+     "Indica con qué palabras clave se puede describir La comunicación matemática y su concepto. (La comunicación matemática)"
+    ],
+    "test": [
+     "Qué se entiende por La comunicación matemática en el lenguaje de la disciplina? (La comunicación matemática)",
+     "Qué frase define correctamente La comunicación matemática entre las siguientes? (La comunicación matemática)",
+     "Cómo se aplica La comunicación matemática en un ejemplo concreto de estudio? (La comunicación matemática)",
+     "Qué paso es esencial cuando se trabaja con La comunicación matemática? (La comunicación matemática)",
+     "Cuéntalo en dos frases el motivo por el que La comunicación matemática tiene un papel central. (La comunicación matemática)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La comunicación matemática e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La comunicación matemática al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La comunicación matemática.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La comunicación matemática y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La comunicación matemática",
+     "propiedad de La comunicación matemática",
+     "ejemplo de La comunicación matemática",
+     "importancia de La comunicación matemática",
+     "verificación de La comunicación matemática"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "928f222de24d9b5fc4116149adde8472ff688e65fbfa913a23b7421aff27888f",
+ "source": "https://formations-sciences.sorbonne-universite.fr/dl/UE%20licences/UE_licence_cycle_integration/UL1MA003.pdf",
+ "sourceTitle": "Sorbonne Université, Licence de mathématiques, première année (cycle d’intégration) : UE LU1MA003 et UE de mathématiques de L1 — raisonnement et écriture mathématiques, analyse réelle (suites, fonctions continues, dérivation, intégration), algèbre linéaire (espaces vectoriels, matrices, applications linéaires)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Raisonnement et fondements",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05",
+    "eu-year-fr-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Analyse : suites et fonctions",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Intégration et séries",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l13",
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Algèbre linéaire",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l19",
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "Logique et quantificateurs",
+    "theory": "Une assertion mathématique est vraie ou fausse. On utilise les connecteurs « et », « ou », « non », l’implication ⇒ et l’équivalence ⇔, ainsi que les quantificateurs ∀ (pour tout) et ∃ (il existe). La négation de « ∀x, P(x) » est « ∃x, non P(x) ».",
+    "sample": "La négation de « ∀ε > 0, ∃N, ∀n ≥ N, |uₙ| < ε » est « ∃ε > 0, ∀N, ∃n ≥ N, |uₙ| ≥ ε ».",
+    "worked": "On échange chaque quantificateur (∀ devient ∃ et inversement) et on nie la propriété finale : |uₙ| < ε devient |uₙ| ≥ ε.",
+    "exercises": [
+     "Écris la contraposée de « si n² est pair alors n est pair ».",
+     "Nie « ∃x ∈ ℝ, ∀y ∈ ℝ, x ≤ y ».",
+     "Montre que « ∀x ∃y, y > x » est vrai mais « ∃y ∀x, y > x » faux.",
+     "Écris la table de vérité de P ⇒ Q.",
+     "Traduis « f est croissante » avec des quantificateurs."
+    ],
+    "test": [
+     "Négation de « P et Q » ?",
+     "P ⇒ Q est-il équivalent à sa contraposée ?",
+     "Négation de « ∃x, P(x) » ?",
+     "P ⇒ Q est faux quand ?",
+     "Réciproque de P ⇒ Q ?"
+    ],
+    "steps": [
+     "Identifie la structure logique.",
+     "Applique les règles de négation.",
+     "Vérifie le sens obtenu."
+    ],
+    "answers": [
+     "non P ou non Q",
+     "oui",
+     "∀x, non P(x)",
+     "P vrai et Q faux",
+     "Q ⇒ P"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "Méthodes de démonstration",
+    "theory": "On démontre par raisonnement direct, par contraposée, par l’absurde, par disjonction de cas ou par récurrence. Pour une équivalence, on démontre les deux implications. Un contre-exemple réfute un énoncé universel.",
+    "sample": "√2 est irrationnel : démonstration par l’absurde.",
+    "worked": "Si √2 = p/q irréductible, alors p² = 2q², donc p est pair, p = 2k, puis q² = 2k², donc q est pair : contradiction avec l’irréductibilité.",
+    "exercises": [
+     "Démontre par contraposée : si n² est impair, n est impair.",
+     "Démontre par récurrence que 2ⁿ ≥ n + 1.",
+     "Démontre par l’absurde qu’il existe une infinité de nombres premiers.",
+     "Démontre par disjonction de cas que n(n + 1) est pair.",
+     "Trouve un contre-exemple à « tout réel a une racine carrée réelle »."
+    ],
+    "test": [
+     "Méthode pour une infinité de premiers ?",
+     "Contre-exemple suffisant pour réfuter ∀ ?",
+     "Une récurrence a combien d’étapes ?",
+     "Équivalence : combien d’implications ?",
+     "√4 est-il rationnel ?"
+    ],
+    "steps": [
+     "Choisis la méthode adaptée.",
+     "Rédige chaque étape avec ses justifications.",
+     "Pour finir : Conclus clairement."
+    ],
+    "answers": [
+     "par l’absurde",
+     "un seul",
+     "deux : initialisation et hérédité",
+     "deux",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Ensembles et applications",
+    "theory": "On manipule les ensembles avec ∪, ∩, complémentaire, produit cartésien et parties. Une application f : E → F est injective si deux éléments distincts ont des images distinctes, surjective si tout élément de F a un antécédent, bijective si elle est les deux.",
+    "sample": "L’application f : ℝ → ℝ, x ↦ 2x + 3 est bijective.",
+    "worked": "Pour tout y réel, l’équation 2x + 3 = y a une unique solution x = (y − 3)/2. Donc f est bijective, de réciproque y ↦ (y − 3)/2.",
+    "exercises": [
+     "x ↦ x² de ℝ dans ℝ est-elle injective ?",
+     "x ↦ x² de ℝ₊ dans ℝ₊ est-elle bijective ?",
+     "Montre que la composée de deux injections est injective.",
+     "Calcule l’image directe de [0 ; 2] par x ↦ x².",
+     "Calcule l’image réciproque de [1 ; 4] par x ↦ x²."
+    ],
+    "test": [
+     "Cardinal de l’ensemble des parties d’un ensemble à 3 éléments ?",
+     "Que vaut A ∩ ∅ ?",
+     "exp : ℝ → ℝ est-elle surjective ?",
+     "Bijective = ?",
+     "Réciproque de x ↦ x + 1 ?"
+    ],
+    "steps": [
+     "Écris la définition.",
+     "Résous l’équation f(x) = y.",
+     "Conclus sur l’injectivité et la surjectivité."
+    ],
+    "answers": [
+     "8",
+     "∅",
+     "non",
+     "injective et surjective",
+     "x ↦ x − 1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "Nombres réels et complexes",
+    "theory": "ℝ est un corps ordonné vérifiant la propriété de la borne supérieure : toute partie non vide majorée a une borne supérieure. Les nombres complexes z = a + ib s’écrivent aussi z = r e^(iθ) ; on utilise le module, l’argument et les racines n-ièmes.",
+    "sample": "Les racines cubiques de l’unité sont 1, e^(2iπ/3) et e^(4iπ/3).",
+    "worked": "On cherche z = e^(iθ) avec z³ = 1, soit 3θ ≡ 0 modulo 2π, donc θ ∈ {0, 2π/3, 4π/3}.",
+    "exercises": [
+     "Détermine la borne supérieure de {1 − 1/n, n ≥ 1}.",
+     "Écris 1 + i sous forme exponentielle.",
+     "Résous z² + 2z + 5 = 0 dans ℂ.",
+     "Calcule (1 + i)⁸.",
+     "Linéarise cos³ x avec les formules d’Euler."
+    ],
+    "test": [
+     "Module de 3 + 4i ?",
+     "Argument de i ?",
+     "Conjugué de 2 − 3i ?",
+     "e^(iπ) ?",
+     "Sup de ]0 ; 1[ ?"
+    ],
+    "steps": [
+     "Choisis la forme adaptée.",
+     "Calcule module et argument.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "5",
+     "π/2",
+     "2 + 3i",
+     "−1",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Arithmétique des entiers",
+    "theory": "Dans ℤ, la division euclidienne a = bq + r avec 0 ≤ r < |b| fonde l’algorithme d’Euclide pour le PGCD. Le théorème de Bézout affirme que a et b sont premiers entre eux si et seulement s’il existe u, v avec au + bv = 1. On utilise les congruences.",
+    "sample": "Le PGCD de 252 et 198 vaut 18.",
+    "worked": "Algorithme d’Euclide : 252 = 198 × 1 + 54 ; 198 = 54 × 3 + 36 ; 54 = 36 × 1 + 18 ; 36 = 18 × 2 + 0. Dernier reste non nul : 18.",
+    "exercises": [
+     "Calcule PGCD(1 071, 462).",
+     "Trouve u et v tels que 17u + 5v = 1.",
+     "Résous 7x ≡ 3 modulo 10.",
+     "Démontre le lemme de Gauss.",
+     "Écris l’algorithme d’Euclide en Python."
+    ],
+    "test": [
+     "PGCD(12, 18) ?",
+     "Reste de 17 par 5 ?",
+     "17 et 5 sont-ils premiers entre eux ?",
+     "2¹⁰ modulo 3 ?",
+     "PPCM(4, 6) ?"
+    ],
+    "steps": [
+     "Effectue les divisions euclidiennes successives.",
+     "Remonte les calculs pour Bézout.",
+     "Vérifie le résultat."
+    ],
+    "answers": [
+     "6",
+     "2",
+     "oui",
+     "1",
+     "12"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Polynômes",
+    "theory": "Un polynôme à coefficients réels ou complexes a un degré, des racines et se factorise. La division euclidienne des polynômes et le théorème de d’Alembert-Gauss (tout polynôme complexe non constant a une racine) permettent la factorisation en facteurs irréductibles.",
+    "sample": "Le polynôme X³ − 1 = (X − 1)(X² + X + 1).",
+    "worked": "On remarque que 1 est racine, puis on divise X³ − 1 par X − 1 : le quotient est X² + X + 1, dont le discriminant −3 est négatif sur ℝ.",
+    "exercises": [
+     "Effectue la division euclidienne de X⁴ + 1 par X² + 1.",
+     "Factorise X⁴ − 1 dans ℝ puis dans ℂ.",
+     "Trouve la multiplicité de 1 comme racine de X³ − 3X + 2.",
+     "Relie coefficients et racines d’un polynôme de degré 2.",
+     "Montre qu’un polynôme de degré n a au plus n racines."
+    ],
+    "test": [
+     "Degré de (X² + 1)(X − 3) ?",
+     "Racines de X² + 1 dans ℂ ?",
+     "1 est-il racine de X³ − 1 ?",
+     "Somme des racines de X² − 5X + 6 ?",
+     "Produit des racines de X² − 5X + 6 ?"
+    ],
+    "steps": [
+     "Cherche des racines évidentes.",
+     "Divise par les facteurs trouvés.",
+     "Factorise complètement."
+    ],
+    "answers": [
+     "3",
+     "i et −i",
+     "oui",
+     "5",
+     "6"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "Suites réelles : convergence",
+    "theory": "Une suite (uₙ) converge vers ℓ si ∀ε > 0, ∃N, ∀n ≥ N, |uₙ − ℓ| < ε. Toute suite convergente est bornée. Théorèmes : opérations, encadrement, limite monotone, suites adjacentes, théorème de Bolzano-Weierstrass.",
+    "sample": "La suite 1/n converge vers 0.",
+    "worked": "Soit ε > 0. On choisit N entier avec N > 1/ε. Pour n ≥ N, on a |1/n − 0| = 1/n ≤ 1/N < ε.",
+    "exercises": [
+     "Démontre avec ε que (n + 1)/n converge vers 1.",
+     "Montre que uₙ = Σ 1/k² (k de 1 à n) est majorée.",
+     "Montre que deux suites sont adjacentes.",
+     "Montre que (−1)ⁿ diverge.",
+     "Extrais une sous-suite convergente d’une suite bornée."
+    ],
+    "test": [
+     "Une suite convergente est-elle bornée ?",
+     "Une suite bornée converge-t-elle toujours ?",
+     "Limite de (1 + 1/n)ⁿ ?",
+     "Croissante et majorée implique ?",
+     "Limite de n/(n + 1) ?"
+    ],
+    "steps": [
+     "Écris la définition avec ε.",
+     "Trouve un N convenable.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "e",
+     "convergente",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "Comparaison asymptotique de suites",
+    "theory": "On note uₙ = o(vₙ) si uₙ/vₙ → 0, et uₙ ∼ vₙ si uₙ/vₙ → 1. Les équivalents simplifient le calcul de limites de produits et de quotients, mais pas de sommes. Croissances comparées : ln n = o(n^a), n^a = o(qⁿ) pour q > 1.",
+    "sample": "La suite (n² + 3n)/(2n² − 1) est équivalente à 1/2.",
+    "worked": "Le numérateur est équivalent à n², le dénominateur à 2n². Le quotient est donc équivalent à n²/(2n²) = 1/2.",
+    "exercises": [
+     "Donne un équivalent de √(n + 1) − √n.",
+     "Montre que ln n = o(n).",
+     "Donne un équivalent de sin(1/n).",
+     "Calcule la limite de n(e^(1/n) − 1).",
+     "Trouve l’erreur : n + 1 ∼ n et −n ∼ −n + 1, donc 1 ∼ 1 ?"
+    ],
+    "test": [
+     "Équivalent de 3n² + n ?",
+     "n = o(n²) ?",
+     "Équivalent de ln(1 + 1/n) ?",
+     "Peut-on additionner des équivalents ?",
+     "2ⁿ = o(n¹⁰⁰) ?"
+    ],
+    "steps": [
+     "Repère les termes dominants.",
+     "Écris l’équivalent ou le petit o.",
+     "Pour finir : Calcule la limite."
+    ],
+    "answers": [
+     "3n²",
+     "oui",
+     "1/n",
+     "non",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "Suites récurrentes",
+    "theory": "Pour uₙ₊₁ = f(uₙ), on étudie l’intervalle stable par f, la monotonie (selon le signe de f(x) − x ou la monotonie de f) et les points fixes. Si f est continue et uₙ converge vers ℓ, alors f(ℓ) = ℓ.",
+    "sample": "La suite u₀ = 1, uₙ₊₁ = √(2 + uₙ) converge vers 2.",
+    "worked": "L’intervalle [0 ; 2] est stable, la suite est croissante (récurrence) et majorée par 2, donc convergente. Sa limite vérifie ℓ = √(2 + ℓ), soit ℓ = 2.",
+    "exercises": [
+     "Étudie uₙ₊₁ = uₙ² + 1/4.",
+     "Étudie uₙ₊₁ = cos(uₙ).",
+     "Étudie la suite de Newton pour √3.",
+     "Montre qu’une suite contractante converge.",
+     "Programme les termes d’une suite récurrente."
+    ],
+    "test": [
+     "Point fixe de f(x) = 2x − 1 ?",
+     "Si f est croissante, la suite est ?",
+     "Point fixe de √(2 + x) ?",
+     "Si uₙ converge et f continue ?",
+     "Un intervalle stable signifie ?"
+    ],
+    "steps": [
+     "Trouve un intervalle stable.",
+     "Étudie la monotonie.",
+     "Détermine la limite par le point fixe."
+    ],
+    "answers": [
+     "1",
+     "monotone",
+     "2",
+     "f(ℓ) = ℓ",
+     "f(I) ⊂ I"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "Fonctions continues",
+    "theory": "Une fonction f est continue en a si f(x) → f(a) quand x → a. Sur un segment, une fonction continue est bornée et atteint ses bornes. Le théorème des valeurs intermédiaires assure qu’une fonction continue sur un intervalle prend toutes les valeurs intermédiaires.",
+    "sample": "Tout polynôme de degré impair a au moins une racine réelle.",
+    "worked": "Un tel polynôme tend vers −∞ d’un côté et +∞ de l’autre. Par continuité et le TVI, il s’annule au moins une fois.",
+    "exercises": [
+     "Montre que x⁵ + x − 1 a une racine réelle.",
+     "Montre qu’une fonction continue de [0 ; 1] dans [0 ; 1] a un point fixe.",
+     "Étudie la continuité de x ↦ x sin(1/x) prolongée en 0.",
+     "Montre qu’une fonction continue injective sur un intervalle est strictement monotone.",
+     "Donne un exemple de fonction bornée n’atteignant pas ses bornes sur un intervalle ouvert."
+    ],
+    "test": [
+     "Une fonction continue sur [a ; b] est-elle bornée ?",
+     "L’image d’un intervalle par une fonction continue est ?",
+     "x ↦ 1/x est-elle continue sur ℝ* ?",
+     "Partie entière continue en 1 ?",
+     "Le TVI exige-t-il la continuité ?"
+    ],
+    "steps": [
+     "Vérifie les hypothèses.",
+     "Applique le théorème.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "oui",
+     "un intervalle",
+     "oui",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "Dérivabilité",
+    "theory": "f est dérivable en a si le taux d’accroissement a une limite finie f′(a). Théorèmes : Rolle, accroissements finis (|f(b) − f(a)| ≤ M|b − a| si |f′| ≤ M), lien entre signe de la dérivée et monotonie, formule de Taylor.",
+    "sample": "Pour tout x ≥ 0, sin x ≤ x.",
+    "worked": "La fonction g(x) = x − sin x a pour dérivée 1 − cos x ≥ 0. Elle est croissante et g(0) = 0, donc g(x) ≥ 0 pour x ≥ 0.",
+    "exercises": [
+     "Montre que |sin a − sin b| ≤ |a − b|.",
+     "Applique le théorème de Rolle à un polynôme.",
+     "Montre que ln(1 + x) ≤ x pour x > −1.",
+     "Étudie la dérivabilité de |x| en 0.",
+     "Calcule la dérivée n-ième de x eˣ."
+    ],
+    "test": [
+     "Dérivable implique continue ?",
+     "|x| est-elle dérivable en 0 ?",
+     "Hypothèse de Rolle sur f(a) et f(b) ?",
+     "f′ ≥ 0 sur un intervalle implique ?",
+     "Dérivée de arctan ?"
+    ],
+    "steps": [
+     "Vérifie les hypothèses du théorème.",
+     "Ensuite : Applique-le.",
+     "Déduis l’inégalité ou la propriété."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "f(a) = f(b)",
+     "f croissante",
+     "1/(1 + x²)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "Développements limités",
+    "theory": "Un développement limité à l’ordre n en 0 écrit f(x) = a₀ + a₁x + … + aₙxⁿ + o(xⁿ). DL usuels : eˣ = 1 + x + x²/2 + o(x²), ln(1 + x) = x − x²/2 + o(x²), sin x = x − x³/6 + o(x³). Ils servent aux limites et aux positions de tangentes.",
+    "sample": "La limite de (eˣ − 1 − x)/x² en 0 vaut 1/2.",
+    "worked": "eˣ − 1 − x = x²/2 + o(x²), donc le quotient vaut 1/2 + o(1), qui tend vers 1/2.",
+    "exercises": [
+     "DL à l’ordre 3 de cos x en 0.",
+     "DL à l’ordre 2 de eˣ sin x.",
+     "Limite de (sin x − x)/x³ en 0.",
+     "Position de la courbe de ln(1 + x) par rapport à sa tangente en 0.",
+     "DL à l’ordre 2 de 1/(1 − x)."
+    ],
+    "test": [
+     "DL d’ordre 1 de eˣ ?",
+     "DL d’ordre 1 de sin x ?",
+     "DL d’ordre 2 de cos x ?",
+     "Limite de sin x / x en 0 ?",
+     "DL d’ordre 1 de ln(1 + x) ?"
+    ],
+    "steps": [
+     "Écris les DL usuels.",
+     "Combine-les (somme, produit, composition).",
+     "Conclus sur la limite ou la position."
+    ],
+    "answers": [
+     "1 + x",
+     "x",
+     "1 − x²/2",
+     "1",
+     "x"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "Intégrale de Riemann des fonctions continues",
+    "theory": "Pour f continue sur [a ; b], l’intégrale est la limite des sommes de Riemann (b − a)/n × Σ f(a + k(b − a)/n). Elle est linéaire, positive, croissante, et vérifie Chasles. Le théorème fondamental relie intégrale et primitive.",
+    "sample": "La limite de (1/n) Σ k/n (k de 1 à n) est 1/2.",
+    "worked": "C’est une somme de Riemann de f(x) = x sur [0 ; 1]. Sa limite est l’intégrale de 0 à 1 de x, qui vaut 1/2.",
+    "exercises": [
+     "Calcule la limite de Σ n/(n² + k²) par sommes de Riemann.",
+     "Calcule l’intégrale de 0 à π/2 de cos² x.",
+     "Intègre par parties x² eˣ entre 0 et 1.",
+     "Change de variable pour intégrer x/(1 + x²).",
+     "Montre que F(x) = intégrale de a à x de f est une primitive."
+    ],
+    "test": [
+     "Intégrale de 0 à 1 de x² ?",
+     "Intégrale de 0 à 1 de eˣ ?",
+     "Primitive de 1/(1 + x²) ?",
+     "Intégrale de −1 à 1 d’une fonction impaire ?",
+     "f ≥ 0 continue et intégrale nulle implique ?"
+    ],
+    "steps": [
+     "Identifie la méthode.",
+     "Calcule la primitive ou la somme.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "1/3",
+     "e − 1",
+     "arctan x",
+     "0",
+     "f = 0"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "Séries numériques",
+    "theory": "Une série Σuₙ converge si la suite des sommes partielles converge. Si elle converge, uₙ → 0 (la réciproque est fausse). Séries de référence : géométrique Σqⁿ (converge si |q| < 1), Riemann Σ1/n^α (converge si α > 1).",
+    "sample": "La série harmonique Σ 1/n diverge.",
+    "worked": "On compare à l’intégrale : Σ 1/k (k de 1 à n) ≥ intégrale de 1 à n + 1 de dx/x = ln(n + 1), qui tend vers +∞.",
+    "exercises": [
+     "Calcule Σ (1/2)ⁿ de n = 0 à +∞.",
+     "Montre que Σ 1/(n(n + 1)) converge et calcule sa somme.",
+     "Étudie Σ 1/n² par comparaison.",
+     "Étudie Σ n/2ⁿ par le critère de d’Alembert.",
+     "Montre que Σ (−1)ⁿ/n converge."
+    ],
+    "test": [
+     "Σ 1/n converge-t-elle ?",
+     "Σ 1/n² converge-t-elle ?",
+     "Σ qⁿ pour |q| < 1 vaut ?",
+     "uₙ → 0 suffit-il pour converger ?",
+     "Σ 1/√n converge-t-elle ?"
+    ],
+    "steps": [
+     "Identifie le type de série.",
+     "Ensuite : Choisis un critère.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "1/(1 − q)",
+     "non",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "Comparaison série-intégrale",
+    "theory": "Si f est positive, continue et décroissante sur [1 ; +∞[, la série Σ f(n) et l’intégrale de 1 à +∞ de f ont même nature. L’encadrement intégrale de n à n + 1 de f ≤ f(n) ≤ intégrale de n − 1 à n de f fournit des équivalents des sommes partielles.",
+    "sample": "On a Σ 1/k (k de 1 à n) ∼ ln n.",
+    "worked": "Par encadrement : ln(n + 1) ≤ Hₙ ≤ 1 + ln n. En divisant par ln n, les deux bornes tendent vers 1, donc Hₙ ∼ ln n.",
+    "exercises": [
+     "Étudie la nature de Σ 1/(n ln n).",
+     "Donne un équivalent de Σ 1/√k (k de 1 à n).",
+     "Montre que Σ 1/n^α converge si α > 1 par intégrale.",
+     "Encadre le reste d’une série de Riemann.",
+     "Montre que Hₙ − ln n converge (constante d’Euler)."
+    ],
+    "test": [
+     "Nature de l’intégrale de 1 à +∞ de 1/x ?",
+     "Nature de l’intégrale de 1 à +∞ de 1/x² ?",
+     "Équivalent de Hₙ ?",
+     "Hypothèse sur f ?",
+     "Σ 1/(n ln n) converge-t-elle ?"
+    ],
+    "steps": [
+     "Vérifie que f est positive et décroissante.",
+     "Encadre par des intégrales.",
+     "Conclus sur la nature ou l’équivalent."
+    ],
+    "answers": [
+     "divergente",
+     "convergente",
+     "ln n",
+     "positive, continue, décroissante",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "Équations différentielles linéaires",
+    "theory": "L’équation y′ + a(x)y = b(x) se résout par la solution homogène y = C e^(−A(x)) et une solution particulière (variation de la constante). Pour y″ + ay′ + by = 0 à coefficients constants, on utilise l’équation caractéristique r² + ar + b = 0.",
+    "sample": "Les solutions de y″ + y = 0 sont y = A cos x + B sin x.",
+    "worked": "L’équation caractéristique r² + 1 = 0 a pour racines ±i. Les solutions réelles sont donc A cos x + B sin x.",
+    "exercises": [
+     "Résous y′ + 2y = eˣ.",
+     "Résous y′ − y/x = x sur ]0 ; +∞[.",
+     "Résous y″ − 3y′ + 2y = 0.",
+     "Résous y″ + 2y′ + y = 0 avec y(0) = 1, y′(0) = 0.",
+     "Modélise un circuit RC par une équation différentielle."
+    ],
+    "test": [
+     "Solutions de y′ = 3y ?",
+     "Racines de r² − 1 = 0 ?",
+     "Solutions de y″ − y = 0 ?",
+     "Équation caractéristique de y″ + 4y = 0 ?",
+     "Dimension de l’espace des solutions d’ordre 2 ?"
+    ],
+    "steps": [
+     "Résous l’équation homogène.",
+     "Cherche une solution particulière.",
+     "Utilise les conditions initiales."
+    ],
+    "answers": [
+     "Ce^(3x)",
+     "1 et −1",
+     "Aeˣ + Be^(−x)",
+     "r² + 4 = 0",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Fonctions usuelles et réciproques",
+    "theory": "Les fonctions logarithme, exponentielle, puissances, trigonométriques réciproques (arcsin, arccos, arctan) et hyperboliques (ch, sh, th) ont des domaines, dérivées et propriétés à connaître. Une bijection continue strictement monotone a une réciproque de même nature.",
+    "sample": "La dérivée de arcsin est 1/√(1 − x²) sur ]−1 ; 1[.",
+    "worked": "Si y = arcsin x, alors sin y = x et cos y y′ = 1. Comme cos y = √(1 − x²) > 0, on obtient y′ = 1/√(1 − x²).",
+    "exercises": [
+     "Simplifie arctan x + arctan(1/x) pour x > 0.",
+     "Calcule ch² x − sh² x.",
+     "Dérive arccos(2x).",
+     "Résous ch x = 2.",
+     "Trace la courbe de arctan."
+    ],
+    "test": [
+     "arctan 1 ?",
+     "arcsin 0 ?",
+     "Que vaut ch 0 ?",
+     "Dérivée de sh ?",
+     "Que vaut th 0 ?"
+    ],
+    "steps": [
+     "Rappelle la définition de la fonction.",
+     "Utilise ses propriétés ou sa dérivée.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "π/4",
+     "0",
+     "1",
+     "ch",
+     "0"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "Intégrales généralisées (introduction)",
+    "theory": "L’intégrale de a à +∞ de f converge si la limite de l’intégrale de a à X quand X → +∞ existe. Références : l’intégrale de 1 à +∞ de 1/x^α converge si α > 1 ; l’intégrale de 0 à 1 de 1/x^α converge si α < 1.",
+    "sample": "L’intégrale de 0 à +∞ de e^(−x) converge et vaut 1.",
+    "worked": "L’intégrale de 0 à X de e^(−x) vaut 1 − e^(−X), qui tend vers 1 quand X tend vers +∞.",
+    "exercises": [
+     "Étudie l’intégrale de 1 à +∞ de 1/x².",
+     "Étudie l’intégrale de 0 à 1 de 1/√x.",
+     "Étudie l’intégrale de 0 à +∞ de x e^(−x).",
+     "Étudie l’intégrale de 1 à +∞ de ln x/x².",
+     "Compare deux intégrales par équivalents."
+    ],
+    "test": [
+     "L’intégrale de 1 à +∞ de 1/x converge-t-elle ?",
+     "L’intégrale de 0 à 1 de 1/x converge-t-elle ?",
+     "Valeur de l’intégrale de 0 à +∞ de e^(−x) ?",
+     "Seuil α pour 1/x^α en +∞ ?",
+     "Seuil α pour 1/x^α en 0 ?"
+    ],
+    "steps": [
+     "Écris l’intégrale partielle.",
+     "Calcule sa limite ou compare.",
+     "Conclus sur la convergence."
+    ],
+    "answers": [
+     "non",
+     "non",
+     "1",
+     "α > 1",
+     "α < 1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Systèmes linéaires et pivot de Gauss",
+    "theory": "Un système linéaire se résout par la méthode du pivot de Gauss : on échelonne par des opérations élémentaires sur les lignes (échange, multiplication par un scalaire non nul, ajout d’un multiple d’une autre ligne). Le rang donne le nombre d’équations indépendantes.",
+    "sample": "Le système x + y + z = 6, x − y = −1, y − z = −1 a pour unique solution (1 ; 2 ; 3).",
+    "worked": "Des deux dernières équations : y = x + 1 et z = y + 1 = x + 2. La première donne x + (x + 1) + (x + 2) = 6, soit 3x = 3 et x = 1. Donc (1 ; 2 ; 3), le système est de rang 3.",
+    "exercises": [
+     "Résous x + 2y = 5, 3x − y = 1 par pivot.",
+     "Échelonne un système 3 × 3.",
+     "Détermine le rang d’un système.",
+     "Paramètre l’ensemble des solutions d’un système de rang 2 à 3 inconnues.",
+     "Discute selon m l’existence de solutions."
+    ],
+    "test": [
+     "Opérations élémentaires conservent-elles les solutions ?",
+     "Système incompatible : combien de solutions ?",
+     "Rang maximal d’un système 2 × 3 ?",
+     "Solutions d’un système homogène : contient-il 0 ?",
+     "Inconnues libres pour rang 2 et 3 inconnues ?"
+    ],
+    "steps": [
+     "D’abord : Choisis un pivot.",
+     "Élimine sous le pivot.",
+     "Remonte pour résoudre."
+    ],
+    "answers": [
+     "oui",
+     "aucune",
+     "2",
+     "oui",
+     "1"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "Espaces vectoriels et sous-espaces",
+    "theory": "Un espace vectoriel est un ensemble muni d’une addition et d’une multiplication par un scalaire vérifiant des axiomes. Un sous-espace vectoriel est une partie non vide stable par combinaisons linéaires. L’espace engendré Vect(u₁, …, uₙ) est le plus petit sous-espace contenant ces vecteurs.",
+    "sample": "L’ensemble F = {(x ; y ; z) : x + y + z = 0} est un sous-espace de ℝ³.",
+    "worked": "F contient 0 et, si u et v sont dans F, λu + μv vérifie encore la somme nulle des coordonnées par linéarité.",
+    "exercises": [
+     "Montre que les solutions de y″ + y = 0 forment un espace vectoriel.",
+     "{(x ; y) : x² = y} est-il un sous-espace de ℝ² ?",
+     "Écris F = {x + y + z = 0} comme Vect de deux vecteurs.",
+     "Montre que l’intersection de deux sous-espaces est un sous-espace.",
+     "La réunion de deux sous-espaces est-elle un sous-espace ?"
+    ],
+    "test": [
+     "Un sous-espace contient-il toujours 0 ?",
+     "{(x ; y) : x + y = 1} est-il un sous-espace ?",
+     "Vect(u) pour u ≠ 0 est ?",
+     "ℝ est-il un ℝ-espace vectoriel ?",
+     "{0} est-il un sous-espace ?"
+    ],
+    "steps": [
+     "Vérifie que 0 appartient à F.",
+     "Vérifie la stabilité par combinaison linéaire.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "une droite vectorielle",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Familles libres, génératrices, bases",
+    "theory": "Une famille est libre si la seule combinaison linéaire nulle est triviale, génératrice si elle engendre l’espace, et une base si elle est les deux. En dimension finie n, toute base a n éléments et toute famille libre de n vecteurs est une base.",
+    "sample": "Les vecteurs (1 ; 1) et (1 ; −1) forment une base de ℝ².",
+    "worked": "Si a(1 ; 1) + b(1 ; −1) = 0, alors a + b = 0 et a − b = 0, d’où a = b = 0 : famille libre de 2 vecteurs en dimension 2, donc base.",
+    "exercises": [
+     "(1 ; 2 ; 3), (2 ; 4 ; 6) est-elle libre ?",
+     "Complète (1 ; 0 ; 1) en une base de ℝ³.",
+     "Trouve une base et la dimension de {x + y + z = 0}.",
+     "Montre que (1, X, X²) est une base de ℝ₂[X].",
+     "Extrais une base d’une famille génératrice."
+    ],
+    "test": [
+     "dim ℝ³ ?",
+     "dim ℝₙ[X] ?",
+     "Une famille contenant 0 est-elle libre ?",
+     "Deux vecteurs colinéaires non nuls sont-ils libres ?",
+     "Nombre de vecteurs d’une base de ℝ⁴ ?"
+    ],
+    "steps": [
+     "Écris une combinaison linéaire nulle.",
+     "Ensuite : Résous le système.",
+     "Conclus et compare à la dimension."
+    ],
+    "answers": [
+     "3",
+     "n + 1",
+     "non",
+     "non",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Applications linéaires",
+    "theory": "Une application f : E → F est linéaire si f(λu + μv) = λf(u) + μf(v). Son noyau Ker f et son image Im f sont des sous-espaces. f est injective si et seulement si Ker f = {0}. Théorème du rang : dim E = dim Ker f + rg f.",
+    "sample": "L’application f(x ; y) = (x + y ; 2x + 2y) a un noyau de dimension 1.",
+    "worked": "Ker f : x + y = 0, c’est la droite Vect(1 ; −1). D’après le théorème du rang, rg f = 2 − 1 = 1.",
+    "exercises": [
+     "Montre que la dérivation est linéaire sur ℝ[X].",
+     "Détermine Ker f et Im f pour f(x ; y ; z) = (x − y ; y − z).",
+     "Vérifie le théorème du rang sur un exemple.",
+     "Montre qu’un endomorphisme injectif en dimension finie est bijectif.",
+     "Détermine une base de Im f."
+    ],
+    "test": [
+     "f(0) pour f linéaire ?",
+     "Ker f = {0} équivaut à ?",
+     "dim E = ?",
+     "x ↦ x + 1 est-elle linéaire ?",
+     "rg f ≤ ?"
+    ],
+    "steps": [
+     "Vérifie la linéarité.",
+     "Ensuite : Calcule le noyau.",
+     "Utilise le théorème du rang."
+    ],
+    "answers": [
+     "0",
+     "f injective",
+     "dim Ker f + rg f",
+     "non",
+     "min(dim E, dim F)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "Matrices et calcul matriciel",
+    "theory": "Une matrice représente une application linéaire dans des bases données. On calcule produits, puissances et inverses de matrices. Une matrice carrée est inversible si et seulement si son déterminant est non nul ; on obtient l’inverse par le pivot de Gauss.",
+    "sample": "La matrice A = [[2, 1], [5, 3]] est inversible d’inverse [[3, −1], [−5, 2]].",
+    "worked": "det A = 2 × 3 − 1 × 5 = 1 ≠ 0. L’inverse vaut (1/det) × [[3, −1], [−5, 2]], et on vérifie A × A⁻¹ = I.",
+    "exercises": [
+     "Calcule le produit de deux matrices 2 × 2.",
+     "Calcule Aⁿ pour A = [[1, 1], [0, 1]].",
+     "Inverse une matrice 3 × 3 par pivot.",
+     "Écris la matrice de la rotation d’angle θ.",
+     "Calcule le déterminant d’une matrice 3 × 3."
+    ],
+    "test": [
+     "Produit AB = BA en général ?",
+     "det de I₂ ?",
+     "det de [[1, 2], [2, 4]] ?",
+     "Matrice inversible si det = ?",
+     "Taille de AB si A est 2 × 3 et B est 3 × 4 ?"
+    ],
+    "steps": [
+     "Vérifie les tailles.",
+     "Calcule ligne par colonne.",
+     "Vérifie l’inversibilité par le déterminant."
+    ],
+    "answers": [
+     "non",
+     "1",
+     "0",
+     "non nul",
+     "2 × 4"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Changement de base et diagonalisation",
+    "theory": "Si P est la matrice de passage d’une base à une autre, la matrice d’un endomorphisme devient P⁻¹AP. Diagonaliser, c’est trouver une base de vecteurs propres : Au = λu. Les valeurs propres sont les racines du polynôme caractéristique det(A − λI).",
+    "sample": "La matrice A = [[2, 0], [1, 3]] a pour valeurs propres 2 et 3.",
+    "worked": "det(A − λI) = (2 − λ)(3 − λ) − 0 × 1 = (2 − λ)(3 − λ). Les racines sont 2 et 3, distinctes, donc A est diagonalisable.",
+    "exercises": [
+     "Diagonalise A = [[4, 1], [2, 3]].",
+     "Calcule Aⁿ à l’aide de la diagonalisation.",
+     "Montre que [[1, 1], [0, 1]] n’est pas diagonalisable.",
+     "Écris la matrice de passage vers une base de vecteurs propres.",
+     "Applique la diagonalisation à une suite récurrente linéaire."
+    ],
+    "test": [
+     "Valeurs propres d’une matrice diagonale ?",
+     "n valeurs propres distinctes en dimension n implique ?",
+     "Définition d’un vecteur propre ?",
+     "Trace de [[2, 0], [1, 3]] ?",
+     "det de [[2, 0], [1, 3]] ?"
+    ],
+    "steps": [
+     "Calcule le polynôme caractéristique.",
+     "Trouve les valeurs et vecteurs propres.",
+     "Écris P et D, puis A = PDP⁻¹."
+    ],
+    "answers": [
+     "les coefficients diagonaux",
+     "diagonalisable",
+     "u ≠ 0 avec Au = λu",
+     "5",
+     "6"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,956 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "DE",
+ "stage": "medium",
+ "grade": "12",
+ "version": "1f930d1e06df007131bc83bc98f450465162edf7b4adba1115a666ccfc4b3cea",
+ "source": "https://kultus.hessen.de/sites/kultus.hessen.de/files/2024-11/kerncurriculum_gymnasiale_oberstufe-mathematik.pdf",
+ "sourceTitle": "Hessisches Kerncurriculum gymnasiale Oberstufe Mathematik (ab Schuljahr 2024/2025), Qualifikationsphase Q1 „Analysis“ (verbindlich Q1.1 Einführung in die Integralrechnung, Q1.2 Anwendungen der Integralrechnung, Q1.3 Vertiefung der Differenzial- und Integralrechnung) und Q2 „Analytische Geometrie, Lineare Algebra und Vertiefung der Analysis“ (verbindlich Q2.1 Vertiefung der Analysis, Q2.2 Orientieren und Bewegen im Raum, Q2.3 Geraden und Ebenen im Raum); KMK-Bildungsstandards Allgemeine Hochschulreife (2012). Klasse 12 (G9, Q1/Q2) in der Abfolge gängiger zugelassener Lehrwerke; eigene Materialien, kein Text aus einem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Deutschland · Mathematik · Klasse 12 (Q1/Q2)",
+  "Wir lernen",
+  "Beispiel",
+  "Lösung erklärt",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Kerncurriculum; sie ersetzen nicht das Schulbuch oder die Lernkontrolle im Kurs.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Q1.1 Einführung in die Integralrechnung",
+   "keys": [
+    "eu-year-de-medium-12-l01",
+    "eu-year-de-medium-12-l02",
+    "eu-year-de-medium-12-l03",
+    "eu-year-de-medium-12-l04",
+    "eu-year-de-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Q1.2 Anwendungen der Integralrechnung",
+   "keys": [
+    "eu-year-de-medium-12-l06",
+    "eu-year-de-medium-12-l07",
+    "eu-year-de-medium-12-l08",
+    "eu-year-de-medium-12-l09",
+    "eu-year-de-medium-12-l10"
+   ]
+  },
+  {
+   "title": "Q1.3 Vertiefung der Differenzial- und Integralrechnung",
+   "keys": [
+    "eu-year-de-medium-12-l11",
+    "eu-year-de-medium-12-l12",
+    "eu-year-de-medium-12-l13",
+    "eu-year-de-medium-12-l14"
+   ]
+  },
+  {
+   "title": "Q2.1 Vertiefung der Analysis",
+   "keys": [
+    "eu-year-de-medium-12-l15",
+    "eu-year-de-medium-12-l16"
+   ]
+  },
+  {
+   "title": "Q2.2 Orientieren und Bewegen im Raum",
+   "keys": [
+    "eu-year-de-medium-12-l17",
+    "eu-year-de-medium-12-l18",
+    "eu-year-de-medium-12-l19",
+    "eu-year-de-medium-12-l20"
+   ]
+  },
+  {
+   "title": "Q2.3 Geraden und Ebenen im Raum",
+   "keys": [
+    "eu-year-de-medium-12-l21",
+    "eu-year-de-medium-12-l22",
+    "eu-year-de-medium-12-l23",
+    "eu-year-de-medium-12-l24",
+    "eu-year-de-medium-12-l25"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-de-medium-12-l01": {
+   "de": {
+    "title": "Rekonstruktion von Beständen aus Änderungsraten",
+    "theory": "Kennt man die Änderungsrate einer Größe (z. B. Zuflussrate in l/min), erhält man die Gesamtänderung als Fläche unter dem Graphen der Rate. Bei konstanter Rate ist das ein Rechteck (Rate · Zeit), sonst nähert man die Fläche durch Rechtecke an. Flächen unterhalb der x-Achse zählen als Abnahme.",
+    "sample": "Ein Tank wird 4 min lang mit 3 l/min und danach 2 min lang mit 5 l/min gefüllt.",
+    "worked": "Gesamtänderung = 3 · 4 + 5 · 2 = 12 + 10 = 22 Liter. Das sind die Flächen zweier Rechtecke unter dem Graphen der Zuflussrate.",
+    "exercises": [
+     "Ein Radfahrer fährt 0,5 h mit 20 km/h und 1,5 h mit 16 km/h. Gesamtstrecke?",
+     "Eine Zuflussrate steigt linear von 0 auf 6 l/min in 3 min. Wie viel Wasser fließt zu?",
+     "Deute eine Fläche unterhalb der t-Achse bei einer Zuflussrate.",
+     "Schätze die Fläche unter f(x) = x² in [0; 2] mit vier Rechtecken ab.",
+     "Skizziere den Bestand, wenn die Änderungsrate zuerst positiv, dann negativ ist."
+    ],
+    "test": [
+     "Was entspricht der Gesamtänderung im Graphen der Änderungsrate?",
+     "Wie viel Wasser fließt bei 4 l/min in 5 min zu?",
+     "Was bedeutet eine negative Änderungsrate für den Bestand?",
+     "Welche Einheit hat die Fläche unter einer Geschwindigkeit in km/h über der Zeit in h?",
+     "Wie groß ist die Fläche unter f(x) = 2 in [0; 3]?"
+    ],
+    "steps": [
+     "Zeichne den Graphen der Änderungsrate.",
+     "Zerlege die Fläche unter dem Graphen in Rechtecke oder Dreiecke.",
+     "Berechne die Teilflächen mit Einheiten.",
+     "Addiere Zunahmen und subtrahiere Abnahmen."
+    ],
+    "answers": [
+     "die Fläche unter dem Graphen",
+     "20 l",
+     "Der Bestand nimmt ab.",
+     "km",
+     "6"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l02": {
+   "de": {
+    "title": "Ober- und Untersummen, das bestimmte Integral",
+    "theory": "Die Fläche unter einem Graphen nähert man durch Untersummen (Rechtecke unter dem Graphen) und Obersummen (Rechtecke über dem Graphen). Werden die Rechtecke immer schmaler, haben beide denselben Grenzwert: das bestimmte Integral ∫ₐᵇ f(x) dx. Es ist eine orientierte Fläche (unterhalb der x-Achse negativ).",
+    "sample": "Schätze ∫₀¹ x² dx mit vier Rechtecken.",
+    "worked": "Breite 0,25. Untersumme: 0,25 · (0 + 0,0625 + 0,25 + 0,5625) ≈ 0,219. Obersumme: 0,25 · (0,0625 + 0,25 + 0,5625 + 1) ≈ 0,469. Der genaue Wert 1/3 liegt dazwischen.",
+    "exercises": [
+     "Berechne Unter- und Obersumme von f(x) = x in [0; 2] mit vier Rechtecken.",
+     "Wie ändert sich der Unterschied zwischen Ober- und Untersumme bei acht Rechtecken?",
+     "Bestimme ∫₀³ 2 dx geometrisch.",
+     "Bestimme ∫₋₁¹ x dx geometrisch und deute das Ergebnis.",
+     "Bestimme ∫₀⁴ (x − 1) dx mit Dreiecksflächen."
+    ],
+    "test": [
+     "Wie heißt der gemeinsame Grenzwert von Ober- und Untersumme?",
+     "Welches Vorzeichen hat ein Integral über einer Fläche unter der x-Achse?",
+     "Wie groß ist ∫₀² x dx?",
+     "Wie groß ist ∫₂⁵ 3 dx?",
+     "Liegt der Integralwert zwischen Unter- und Obersumme?"
+    ],
+    "steps": [
+     "Teile das Intervall in n gleich breite Streifen.",
+     "Bestimme für jeden Streifen den kleinsten und größten Funktionswert.",
+     "Berechne Unter- und Obersumme.",
+     "Erhöhe n und beobachte den Grenzwert."
+    ],
+    "answers": [
+     "das bestimmte Integral",
+     "negativ",
+     "2",
+     "9",
+     "Ja"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l03": {
+   "de": {
+    "title": "Stammfunktionen",
+    "theory": "Eine Funktion F heißt Stammfunktion von f, wenn F′ = f gilt. Stammfunktionen unterscheiden sich nur um eine Konstante C. Regeln: xⁿ → xⁿ⁺¹/(n + 1) (n ≠ −1), eˣ → eˣ, sin x → −cos x, cos x → sin x, 1/x → ln|x|. Faktor- und Summenregel gelten wie beim Ableiten.",
+    "sample": "Bestimme eine Stammfunktion von f(x) = 6x² − 4x + 3.",
+    "worked": "F(x) = 6 · x³/3 − 4 · x²/2 + 3x = 2x³ − 2x² + 3x (+ C). Probe: F′(x) = 6x² − 4x + 3.",
+    "exercises": [
+     "Bestimme eine Stammfunktion von f(x) = x⁴ + 2x.",
+     "Bestimme eine Stammfunktion von f(x) = 1/x².",
+     "Bestimme eine Stammfunktion von f(x) = 3eˣ − cos x.",
+     "Bestimme die Stammfunktion von f(x) = 2x, deren Graph durch (1 | 5) geht.",
+     "Bestimme eine Stammfunktion von f(x) = e^(2x)."
+    ],
+    "test": [
+     "Was ist eine Stammfunktion von x³?",
+     "Was ist eine Stammfunktion von 5?",
+     "Was ist eine Stammfunktion von cos x?",
+     "Wie unterscheiden sich zwei Stammfunktionen derselben Funktion?",
+     "Was ist eine Stammfunktion von eˣ?"
+    ],
+    "steps": [
+     "Zerlege f in Summanden.",
+     "Erhöhe bei jeder Potenz den Exponenten um 1 und teile durch den neuen Exponenten.",
+     "Nutze die bekannten Stammfunktionen für eˣ, sin und cos.",
+     "Prüfe durch Ableiten und ergänze bei Bedarf + C."
+    ],
+    "answers": [
+     "x⁴/4",
+     "5x",
+     "sin x",
+     "um eine Konstante",
+     "eˣ"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l04": {
+   "de": {
+    "title": "Hauptsatz der Differenzial- und Integralrechnung",
+    "theory": "Der Hauptsatz verbindet Ableiten und Integrieren: Ist F eine Stammfunktion von f, dann gilt ∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ. Die Integralfunktion Iₐ(x) = ∫ₐˣ f(t) dt ist eine Stammfunktion von f.",
+    "sample": "Berechne ∫₁³ (x² + 1) dx.",
+    "worked": "F(x) = x³/3 + x. F(3) − F(1) = (9 + 3) − (1/3 + 1) = 12 − 4/3 = 32/3 ≈ 10,67.",
+    "exercises": [
+     "Berechne ∫₀² (3x² − 2x) dx.",
+     "Berechne ∫₀^π sin x dx.",
+     "Berechne ∫₁ᵉ 1/x dx.",
+     "Berechne ∫₋₁¹ x³ dx und begründe das Ergebnis mit Symmetrie.",
+     "Bestimme b > 0 so, dass ∫₀ᵇ 2x dx = 9."
+    ],
+    "test": [
+     "Wie lautet der Hauptsatz in Kurzform?",
+     "Wie groß ist ∫₀¹ x² dx?",
+     "Wie groß ist ∫₀² 4 dx?",
+     "Wie groß ist ∫₀¹ eˣ dx (exakt)?",
+     "Wie groß ist ∫ₐᵃ f(x) dx?"
+    ],
+    "steps": [
+     "Bestimme eine Stammfunktion F von f.",
+     "Setze die obere Grenze in F ein.",
+     "Setze die untere Grenze in F ein.",
+     "Bilde die Differenz F(b) − F(a)."
+    ],
+    "answers": [
+     "∫ₐᵇ f(x) dx = F(b) − F(a)",
+     "1/3",
+     "8",
+     "e − 1",
+     "0"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l05": {
+   "de": {
+    "title": "Integralregeln",
+    "theory": "Für bestimmte Integrale gelten: Faktorregel ∫ c · f = c · ∫ f; Summenregel ∫ (f + g) = ∫ f + ∫ g; Intervalladditivität ∫ₐᵇ f + ∫ᵇᶜ f = ∫ₐᶜ f; Vertauschen der Grenzen ändert das Vorzeichen: ∫ᵇₐ f = −∫ₐᵇ f. Bei Symmetrie: Punktsymmetrische Funktionen haben über [−a; a] das Integral 0.",
+    "sample": "Es ist ∫₀² f(x) dx = 5 und ∫₂⁶ f(x) dx = −3. Bestimme ∫₀⁶ 2f(x) dx.",
+    "worked": "Intervalladditivität: ∫₀⁶ f(x) dx = 5 + (−3) = 2. Faktorregel: ∫₀⁶ 2f(x) dx = 2 · 2 = 4.",
+    "exercises": [
+     "Bestimme ∫₆² f(x) dx mit den Werten aus dem Beispiel.",
+     "Berechne ∫₋₂² (x³ − x) dx ohne Stammfunktion.",
+     "Zeige: ∫₋₂² x² dx = 2 · ∫₀² x² dx.",
+     "Bestimme ∫₀³ (f(x) + 1) dx, wenn ∫₀³ f(x) dx = 4.",
+     "Erkläre, warum ∫₋π^π sin x dx = 0 ist."
+    ],
+    "test": [
+     "Was passiert beim Vertauschen der Grenzen?",
+     "Wie groß ist ∫₋₁¹ x⁵ dx?",
+     "Wie groß ist ∫₀³ 5f(x) dx, wenn ∫₀³ f(x) dx = 2?",
+     "Wie groß ist ∫₀⁵ f, wenn ∫₀² f = 3 und ∫₂⁵ f = 4?",
+     "Wie groß ist ∫₀² (f + g), wenn ∫₀² f = 1 und ∫₀² g = 6?"
+    ],
+    "steps": [
+     "Schreibe die gegebenen Integrale übersichtlich auf.",
+     "Wähle die passende Regel (Faktor, Summe, Intervall, Grenzen).",
+     "Nutze Symmetrien, um Rechnungen zu sparen.",
+     "Berechne und prüfe das Vorzeichen."
+    ],
+    "answers": [
+     "Das Vorzeichen ändert sich.",
+     "0",
+     "10",
+     "7",
+     "7"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l06": {
+   "de": {
+    "title": "Flächen zwischen Graph und x-Achse",
+    "theory": "Für den Flächeninhalt zwischen Graph und x-Achse muss man Flächen unterhalb der x-Achse positiv zählen. Vorgehen: Nullstellen im Intervall bestimmen, getrennt integrieren, Beträge addieren: A = |∫ₐˣ¹ f| + |∫ₓ₁ᵇ f|.",
+    "sample": "Bestimme die Fläche zwischen f(x) = x² − 4 und der x-Achse in [0; 3].",
+    "worked": "Nullstelle bei x = 2. ∫₀² (x² − 4) dx = 8/3 − 8 = −16/3; ∫₂³ (x² − 4) dx = (9 − 12) − (8/3 − 8) = 7/3. A = 16/3 + 7/3 = 23/3 ≈ 7,67.",
+    "exercises": [
+     "Bestimme die Fläche zwischen f(x) = x³ und der x-Achse in [−1; 2].",
+     "Bestimme die Fläche, die f(x) = −x² + 4 mit der x-Achse einschließt.",
+     "Bestimme die Fläche zwischen f(x) = sin x und der x-Achse in [0; 2π].",
+     "Warum ist ∫₀³ (x² − 4) dx nicht gleich dem Flächeninhalt aus dem Beispiel?",
+     "Bestimme die Fläche, die f(x) = x(x − 3) mit der x-Achse einschließt."
+    ],
+    "test": [
+     "Warum muss man bei Flächen die Nullstellen beachten?",
+     "Wie groß ist die Fläche zwischen f(x) = x und der x-Achse in [−1; 1]?",
+     "Wie groß ist ∫₋₁¹ x dx?",
+     "Welche Fläche schließt f(x) = −x² + 1 mit der x-Achse ein?",
+     "Wie groß ist die Fläche unter sin x in [0; π]?"
+    ],
+    "steps": [
+     "Bestimme die Nullstellen von f im Intervall.",
+     "Teile das Intervall an den Nullstellen.",
+     "Integriere jeden Teil einzeln.",
+     "Addiere die Beträge der Teilintegrale."
+    ],
+    "answers": [
+     "weil Flächen unter der x-Achse negativ gezählt werden",
+     "1",
+     "0",
+     "4/3",
+     "2"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l07": {
+   "de": {
+    "title": "Flächen zwischen zwei Graphen",
+    "theory": "Die Fläche zwischen den Graphen von f und g berechnet man mit A = ∫ |f(x) − g(x)| dx. Integrationsgrenzen sind die Schnittstellen. Liegt f im ganzen Intervall oberhalb von g, gilt einfach A = ∫ₐᵇ (f(x) − g(x)) dx.",
+    "sample": "Bestimme die Fläche zwischen f(x) = x + 2 und g(x) = x².",
+    "worked": "Schnittstellen: x² = x + 2 → x = −1, x = 2. Im Intervall liegt f oben. A = ∫₋₁² (x + 2 − x²) dx = [x²/2 + 2x − x³/3]₋₁² = 10/3 − (−7/6) = 4,5.",
+    "exercises": [
+     "Bestimme die Fläche zwischen f(x) = 4 − x² und g(x) = 0.",
+     "Bestimme die Fläche zwischen f(x) = x³ und g(x) = x.",
+     "Bestimme die Fläche zwischen f(x) = eˣ, g(x) = 1 und x = 1.",
+     "Bestimme die Fläche zwischen f(x) = x² und g(x) = 2x.",
+     "Ein Logo wird von y = 2 − x² und y = x² begrenzt. Fläche?"
+    ],
+    "test": [
+     "Welche Grenzen nutzt man für die Fläche zwischen zwei Graphen?",
+     "Welche Fläche liegt zwischen f(x) = x und g(x) = x² in [0; 1]?",
+     "Wie lautet die Formel, wenn f oberhalb von g liegt?",
+     "Welche Schnittstellen haben y = x² und y = 1?",
+     "Was tut man, wenn sich die Graphen im Intervall mehrfach schneiden?"
+    ],
+    "steps": [
+     "Bestimme die Schnittstellen durch Gleichsetzen.",
+     "Prüfe, welcher Graph in jedem Teilintervall oben liegt.",
+     "Integriere die Differenzfunktion obere minus untere.",
+     "Addiere die Teilflächen."
+    ],
+    "answers": [
+     "die Schnittstellen",
+     "1/6",
+     "A = ∫ₐᵇ (f(x) − g(x)) dx",
+     "x = −1 und x = 1",
+     "Man integriert stückweise und addiert die Beträge."
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l08": {
+   "de": {
+    "title": "Rekonstruktion und Gesamtänderung mit Integralen",
+    "theory": "Ist f eine Änderungsrate, dann ist ∫ₐᵇ f(t) dt die Gesamtänderung des Bestands zwischen a und b. Bestand zum Zeitpunkt t: B(t) = B(a) + ∫ₐᵗ f(s) ds. So bestimmt man zurückgelegte Wege aus Geschwindigkeiten oder Wassermengen aus Zuflussraten.",
+    "sample": "Die Zuflussrate in einen Teich ist z(t) = −0,5t² + 2t (m³/h, 0 ≤ t ≤ 4). Am Anfang sind 100 m³ im Teich.",
+    "worked": "Zufluss in 4 h: ∫₀⁴ (−0,5t² + 2t) dt = [−t³/6 + t²]₀⁴ = −64/6 + 16 ≈ 5,33 m³. Am Ende sind etwa 105,33 m³ im Teich.",
+    "exercises": [
+     "Ein Auto beschleunigt mit v(t) = 3t (m/s). Weg in den ersten 10 s?",
+     "Bestimme den Bestand im Beispiel nach 2 h.",
+     "Die Abflussrate eines Beckens ist a(t) = 0,2t (m³/min). Wie viel fließt in 10 min ab?",
+     "Wann ist im Beispiel die Zuflussrate am größten?",
+     "Deute ∫₀⁸ v(t) dt bei einem Läufer."
+    ],
+    "test": [
+     "Was beschreibt ∫ₐᵇ f(t) dt, wenn f eine Änderungsrate ist?",
+     "Wie lautet der Bestand B(t) mit Anfangsbestand?",
+     "Wie groß ist der Weg bei v(t) = 2 m/s in 5 s?",
+     "Welche Einheit hat ∫ z(t) dt bei z in m³/h und t in h?",
+     "Wie groß ist ∫₀² 3t dt?"
+    ],
+    "steps": [
+     "Erkenne die Funktion als Änderungsrate.",
+     "Integriere über das gefragte Zeitintervall.",
+     "Addiere den Anfangsbestand, falls gesucht.",
+     "Deute das Ergebnis mit Einheit."
+    ],
+    "answers": [
+     "die Gesamtänderung des Bestands",
+     "B(t) = B(a) + ∫ₐᵗ f(s) ds",
+     "10 m",
+     "m³",
+     "6"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l09": {
+   "de": {
+    "title": "Mittelwert einer Funktion",
+    "theory": "Der Mittelwert einer Funktion f auf [a; b] ist m = 1/(b − a) · ∫ₐᵇ f(x) dx. Geometrisch: Das Rechteck mit Breite b − a und Höhe m hat dieselbe Fläche wie die Fläche unter dem Graphen. Anwendungen: mittlere Temperatur, mittlere Geschwindigkeit.",
+    "sample": "Die Temperatur zwischen 6 und 18 Uhr ist T(t) = −0,2(t − 12)² + 22 (°C). Mittlere Temperatur?",
+    "worked": "∫₆¹⁸ T(t) dt = [−0,2(t − 12)³/3 + 22t]₆¹⁸ = (−14,4 + 396) − (14,4 + 132) = 235,2. m = 235,2 : 12 = 19,6 °C.",
+    "exercises": [
+     "Bestimme den Mittelwert von f(x) = x² auf [0; 3].",
+     "Bestimme den Mittelwert von f(x) = sin x auf [0; π].",
+     "Ein Auto fährt mit v(t) = 20 + 2t (m/s) für 10 s. Mittlere Geschwindigkeit?",
+     "Zeichne das flächengleiche Rechteck zum Mittelwert von f(x) = x auf [0; 4].",
+     "Bestimme den Mittelwert von f(x) = eˣ auf [0; 1]."
+    ],
+    "test": [
+     "Wie lautet die Formel für den Mittelwert einer Funktion?",
+     "Wie groß ist der Mittelwert von f(x) = 5 auf [0; 10]?",
+     "Wie groß ist der Mittelwert von f(x) = x auf [0; 2]?",
+     "Wie groß ist der Mittelwert von f(x) = 2x auf [0; 3]?",
+     "Was ist der Mittelwert geometrisch?"
+    ],
+    "steps": [
+     "Berechne das Integral über das Intervall.",
+     "Bestimme die Intervallbreite b − a.",
+     "Teile das Integral durch die Breite.",
+     "Deute den Wert als durchschnittliche Größe."
+    ],
+    "answers": [
+     "m = 1/(b − a) · ∫ₐᵇ f(x) dx",
+     "5",
+     "1",
+     "3",
+     "die Höhe eines flächengleichen Rechtecks"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l10": {
+   "de": {
+    "title": "Rotationskörper",
+    "theory": "Rotiert der Graph von f über [a; b] um die x-Achse, entsteht ein Rotationskörper mit dem Volumen V = π · ∫ₐᵇ (f(x))² dx. Die Formel entsteht aus vielen dünnen Zylinderscheiben mit Radius f(x).",
+    "sample": "Der Graph von f(x) = √x über [0; 4] rotiert um die x-Achse.",
+    "worked": "V = π · ∫₀⁴ x dx = π · [x²/2]₀⁴ = 8π ≈ 25,1 Volumeneinheiten. Der Körper ist ein Paraboloid.",
+    "exercises": [
+     "Bestätige die Kegelformel: f(x) = (r/h)x rotiert über [0; h].",
+     "Bestimme das Volumen, wenn f(x) = x² über [0; 1] rotiert.",
+     "Ein Glas hat die Randkurve f(x) = 0,5x + 2 über [0; 10] (cm). Volumen?",
+     "Bestimme das Volumen einer Kugel durch Rotation von f(x) = √(r² − x²).",
+     "Bestimme das Volumen, wenn f(x) = eˣ über [0; 1] rotiert."
+    ],
+    "test": [
+     "Wie lautet die Formel für das Volumen eines Rotationskörpers?",
+     "Welcher Körper entsteht, wenn f(x) = 3 über [0; 2] rotiert?",
+     "Wie groß ist dieses Volumen?",
+     "Was steht unter dem Integral beim Rotationsvolumen?",
+     "Welcher Körper entsteht bei Rotation einer Ursprungsgeraden?"
+    ],
+    "steps": [
+     "Skizziere den Graphen und den entstehenden Körper.",
+     "Quadriere den Funktionsterm.",
+     "Integriere über das Intervall.",
+     "Multipliziere mit π und gib die Volumeneinheit an."
+    ],
+    "answers": [
+     "V = π · ∫ₐᵇ (f(x))² dx",
+     "ein Zylinder",
+     "18π",
+     "das Quadrat der Funktion",
+     "ein Kegel"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l11": {
+   "de": {
+    "title": "Produktregel",
+    "theory": "Für das Produkt zweier Funktionen gilt die Produktregel: (u · v)′ = u′ · v + u · v′. Sie wird z. B. für f(x) = x · eˣ oder x² · sin x gebraucht.",
+    "sample": "Leite f(x) = x² · eˣ ab.",
+    "worked": "u = x², u′ = 2x; v = eˣ, v′ = eˣ. f′(x) = 2x · eˣ + x² · eˣ = (x² + 2x) · eˣ. Extremstellen: x² + 2x = 0, also x = 0 und x = −2.",
+    "exercises": [
+     "Leite ab: f(x) = x · eˣ.",
+     "Leite ab: f(x) = x · sin x.",
+     "Leite ab: f(x) = (2x + 1) · e^(−x).",
+     "Bestimme die Extremstellen von f(x) = x · e^(−x).",
+     "Leite ab: f(x) = x³ · cos x."
+    ],
+    "test": [
+     "Wie lautet die Produktregel?",
+     "Was ist die Ableitung von x · eˣ?",
+     "Was ist u′, wenn u = 3x²?",
+     "Was ist die Ableitung von x · cos x?",
+     "Wo hat f(x) = x · eˣ eine waagerechte Tangente?"
+    ],
+    "steps": [
+     "Zerlege f in zwei Faktoren u und v.",
+     "Bestimme die Ableitungen u′ und v′.",
+     "Setze in u′ · v + u · v′ ein.",
+     "Klammere gemeinsame Faktoren wie eˣ aus."
+    ],
+    "answers": [
+     "(u · v)′ = u′ · v + u · v′",
+     "(x + 1) · eˣ",
+     "6x",
+     "cos x − x · sin x",
+     "bei x = −1"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l12": {
+   "de": {
+    "title": "Kettenregel und verkettete Funktionen",
+    "theory": "Bei verketteten Funktionen f(x) = u(v(x)) gilt die Kettenregel: f′(x) = u′(v(x)) · v′(x). Beispiele: (e^(−x²))′ = −2x · e^(−x²), ((3x + 1)⁵)′ = 15(3x + 1)⁴, (ln(x² + 1))′ = 2x/(x² + 1).",
+    "sample": "Leite f(x) = (x² − 3)⁴ ab.",
+    "worked": "Äußere Funktion u(z) = z⁴, u′(z) = 4z³; innere v(x) = x² − 3, v′(x) = 2x. f′(x) = 4(x² − 3)³ · 2x = 8x(x² − 3)³.",
+    "exercises": [
+     "Leite ab: f(x) = (2x − 1)³.",
+     "Leite ab: f(x) = e^(x² + x).",
+     "Leite ab: f(x) = √(4x + 1).",
+     "Leite ab: f(x) = sin(3x − π).",
+     "Leite ab: f(x) = ln(2x)."
+    ],
+    "test": [
+     "Wie lautet die Kettenregel?",
+     "Was ist die Ableitung von (x + 1)²?",
+     "Was ist die Ableitung von e^(3x)?",
+     "Was ist die Ableitung von ln(x)?",
+     "Was ist die innere Funktion von sin(x²)?"
+    ],
+    "steps": [
+     "Erkenne innere und äußere Funktion.",
+     "Leite die äußere Funktion ab und setze die innere ein.",
+     "Multipliziere mit der Ableitung der inneren Funktion.",
+     "Vereinfache das Ergebnis."
+    ],
+    "answers": [
+     "f′(x) = u′(v(x)) · v′(x)",
+     "2(x + 1)",
+     "3e^(3x)",
+     "1/x",
+     "x²"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l13": {
+   "de": {
+    "title": "Untersuchung von Exponentialfunktionen",
+    "theory": "Funktionen wie f(x) = x · e^(−x) oder f(x) = (x − 1) · eˣ untersucht man mit Produkt- und Kettenregel. Wichtig ist das Verhalten im Unendlichen: Die e-Funktion dominiert jede Potenz, z. B. x · e^(−x) → 0 für x → ∞.",
+    "sample": "Untersuche f(x) = x · e^(−x).",
+    "worked": "Nullstelle x = 0. f′(x) = (1 − x)e^(−x) → Hochpunkt H(1 | 1/e). f″(x) = (x − 2)e^(−x) → Wendepunkt W(2 | 2/e²). Für x → ∞ geht f → 0, für x → −∞ geht f → −∞.",
+    "exercises": [
+     "Untersuche f(x) = (x + 1) · eˣ auf Extrem- und Wendepunkte.",
+     "Untersuche f(x) = x² · e^(−x).",
+     "Bestimme das Verhalten von f(x) = x³ · e^(−x) für x → ∞.",
+     "Ein Medikamentenspiegel: c(t) = 10t · e^(−0,5t). Wann ist er maximal?",
+     "Bestimme die Fläche unter f(x) = x · e^(−x) in [0; 1] mit der Stammfunktion F(x) = −(x + 1)e^(−x)."
+    ],
+    "test": [
+     "Wohin geht x · e^(−x) für x → ∞?",
+     "Wo liegt der Hochpunkt von x · e^(−x) (x-Wert)?",
+     "Hat eˣ · (x − 1) eine Nullstelle? Wenn ja, wo?",
+     "Was dominiert für große x: x¹⁰ oder eˣ?",
+     "Welches Vorzeichen hat e^(−x) immer?"
+    ],
+    "steps": [
+     "Bestimme Nullstellen: e-Faktoren sind nie null.",
+     "Leite mit Produkt- und Kettenregel ab.",
+     "Bestimme Extrem- und Wendepunkte.",
+     "Untersuche das Verhalten im Unendlichen."
+    ],
+    "answers": [
+     "gegen 0",
+     "x = 1",
+     "Ja, bei x = 1",
+     "eˣ",
+     "positiv"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l14": {
+   "de": {
+    "title": "Logarithmusfunktion",
+    "theory": "Die natürliche Logarithmusfunktion f(x) = ln x ist die Umkehrfunktion von eˣ, definiert für x > 0. Ihr Graph ist die Spiegelung von eˣ an y = x, geht durch (1 | 0) und hat die y-Achse als Asymptote. Es gilt (ln x)′ = 1/x und damit ist ln|x| eine Stammfunktion von 1/x.",
+    "sample": "Bestimme die Tangente an f(x) = ln x bei x = e.",
+    "worked": "f(e) = 1, f′(e) = 1/e. t(x) = (1/e)(x − e) + 1 = x/e. Die Tangente geht durch den Ursprung.",
+    "exercises": [
+     "Zeichne ln x und eˣ in ein Koordinatensystem mit der Geraden y = x.",
+     "Leite ab: f(x) = x · ln x.",
+     "Bestimme den Tiefpunkt von f(x) = x · ln x.",
+     "Berechne ∫₁² 1/x dx.",
+     "Bestimme die Definitionsmenge von f(x) = ln(x − 3)."
+    ],
+    "test": [
+     "Was ist die Ableitung von ln x?",
+     "Wo hat ln x seine Nullstelle?",
+     "Welche Definitionsmenge hat ln x?",
+     "Was ist eine Stammfunktion von 1/x für x > 0?",
+     "Was ist ln(e²)?"
+    ],
+    "steps": [
+     "Beachte die Definitionsmenge x > 0.",
+     "Nutze (ln x)′ = 1/x und gegebenenfalls Produkt- oder Kettenregel.",
+     "Löse Gleichungen mit ln durch Anwenden von e.",
+     "Prüfe Ergebnisse am Graphen."
+    ],
+    "answers": [
+     "1/x",
+     "x = 1",
+     "x > 0",
+     "ln x",
+     "2"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l15": {
+   "de": {
+    "title": "Funktionen aus Bedingungen bestimmen",
+    "theory": "Bei Steckbriefaufgaben (Rekonstruktion) sucht man eine Funktion mit vorgegebenen Eigenschaften. Jede Eigenschaft liefert eine Gleichung: Punkt P(2 | 3) → f(2) = 3; Extremum bei x = 1 → f′(1) = 0; Wendepunkt bei x = 0 → f″(0) = 0. Für ein Polynom vom Grad n braucht man n + 1 Bedingungen.",
+    "sample": "Gesucht ist eine Parabel f(x) = ax² + bx + c durch (0 | 1) mit Tiefpunkt T(2 | −3).",
+    "worked": "f(0) = 1 → c = 1. f(2) = −3 → 4a + 2b + 1 = −3. f′(2) = 0 → 4a + b = 0. Daraus b = −4a, 4a − 8a = −4 → a = 1, b = −4. f(x) = x² − 4x + 1.",
+    "exercises": [
+     "Bestimme eine Funktion 3. Grades, punktsymmetrisch zum Ursprung, mit Hochpunkt H(1 | 2).",
+     "Bestimme eine Parabel durch (−1 | 0), (1 | 4) und (2 | 3).",
+     "Eine Straße soll knickfrei von y = 0 (für x ≤ 0) zu y = 2 (für x ≥ 4) führen. Bestimme ein Polynom 3. Grades.",
+     "Formuliere die Bedingungen für einen Wendepunkt mit waagerechter Tangente bei x = 1.",
+     "Löse ein entstandenes lineares Gleichungssystem mit dem Gauß-Verfahren."
+    ],
+    "test": [
+     "Welche Bedingung liefert ein Punkt P(1 | 4)?",
+     "Welche Bedingung liefert ein Extremum bei x = 3?",
+     "Wie viele Bedingungen braucht man für ein Polynom 3. Grades?",
+     "Welche Bedingung liefert ein Wendepunkt bei x = 2?",
+     "Welche Koeffizienten sind bei Achsensymmetrie zur y-Achse null?"
+    ],
+    "steps": [
+     "Wähle den passenden Funktionsansatz.",
+     "Übersetze jede Eigenschaft in eine Gleichung.",
+     "Löse das lineare Gleichungssystem.",
+     "Prüfe alle Bedingungen an der gefundenen Funktion."
+    ],
+    "answers": [
+     "f(1) = 4",
+     "f′(3) = 0",
+     "vier",
+     "f″(2) = 0",
+     "die Koeffizienten der ungeraden Potenzen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l16": {
+   "de": {
+    "title": "Lineare Gleichungssysteme mit dem Gauß-Verfahren",
+    "theory": "Beim Gauß-Verfahren bringt man ein LGS durch Zeilenumformungen (Vielfache einer Gleichung addieren, Gleichungen tauschen) in Stufenform. Dann löst man von unten nach oben. Ein LGS kann genau eine, keine oder unendlich viele Lösungen haben.",
+    "sample": "Löse: I: x + y + z = 6; II: 2x − y + z = 3; III: x + 2y − z = 2.",
+    "worked": "II − 2·I: −3y − z = −9. III − I: y − 2z = −4. Neue III mal 3 plus neue II: −7z = −21, z = 3. Dann y = 2, x = 1. Lösung (1 | 2 | 3).",
+    "exercises": [
+     "Löse: x + y = 5; y + z = 7; x + z = 6.",
+     "Löse: x + 2y − z = 3; 2x + y + z = 6; x − y + 2z = 3.",
+     "Untersuche, ob das LGS x + y + z = 1; 2x + 2y + 2z = 3; x − y = 0 lösbar ist.",
+     "Schreibe das LGS aus dem Beispiel in Matrixform.",
+     "Löse ein LGS aus einer Steckbriefaufgabe deiner Wahl."
+    ],
+    "test": [
+     "Welche Form strebt man beim Gauß-Verfahren an?",
+     "Was bedeutet eine Zeile 0 = 5 am Ende?",
+     "Was bedeutet eine Zeile 0 = 0 bei drei Unbekannten und zwei übrigen Gleichungen?",
+     "Darf man eine Gleichung mit einer Zahl ungleich 0 multiplizieren?",
+     "Wie löst man ein LGS in Stufenform?"
+    ],
+    "steps": [
+     "Wähle eine Gleichung mit einfacher erster Variable als Startzeile.",
+     "Eliminiere diese Variable aus den anderen Gleichungen.",
+     "Eliminiere die nächste Variable, bis Stufenform entsteht.",
+     "Löse von unten nach oben und mache die Probe."
+    ],
+    "answers": [
+     "die Stufenform",
+     "keine Lösung",
+     "unendlich viele Lösungen",
+     "Ja",
+     "von unten nach oben"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l17": {
+   "de": {
+    "title": "Punkte und Vektoren im Raum",
+    "theory": "Im dreidimensionalen Koordinatensystem hat ein Punkt drei Koordinaten P(x | y | z). Ein Vektor beschreibt eine Verschiebung: Der Vektor von A nach B ist AB = (b₁ − a₁; b₂ − a₂; b₃ − a₃). Der Ortsvektor eines Punktes geht vom Ursprung zu ihm.",
+    "sample": "A(1 | 2 | 0), B(4 | −1 | 3). Bestimme AB.",
+    "worked": "AB = (4 − 1; −1 − 2; 3 − 0) = (3; −3; 3). Wer von A aus um 3 in x-, −3 in y- und 3 in z-Richtung geht, kommt bei B an.",
+    "exercises": [
+     "Zeichne die Punkte A(2 | 0 | 0), B(0 | 3 | 0), C(0 | 0 | 4) in ein Schrägbild.",
+     "Bestimme den Vektor von P(−1 | 2 | 5) nach Q(3 | 2 | 1).",
+     "Verschiebe den Punkt R(1 | 1 | 1) um den Vektor (2; −1; 4).",
+     "Bestimme den vierten Eckpunkt D eines Parallelogramms ABCD mit A(0 | 0 | 0), B(2 | 1 | 0), C(3 | 4 | 1).",
+     "Gib die Koordinaten der Ecken eines Würfels mit Kantenlänge 2 im Ursprung an."
+    ],
+    "test": [
+     "Wie viele Koordinaten hat ein Punkt im Raum?",
+     "Wie lautet der Vektor von A(0 | 0 | 0) nach B(1 | 2 | 3)?",
+     "Was beschreibt ein Vektor?",
+     "Wie lautet der Gegenvektor zu (1; −2; 4)?",
+     "Was ist der Ortsvektor eines Punktes?"
+    ],
+    "steps": [
+     "Schreibe die Koordinaten beider Punkte auf.",
+     "Rechne Endpunkt minus Anfangspunkt, koordinatenweise.",
+     "Notiere den Vektor als Spalte bzw. Tripel.",
+     "Kontrolliere durch Verschieben des Anfangspunkts."
+    ],
+    "answers": [
+     "drei",
+     "(1; 2; 3)",
+     "eine Verschiebung",
+     "(−1; 2; −4)",
+     "der Vektor vom Ursprung zum Punkt"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l18": {
+   "de": {
+    "title": "Rechnen mit Vektoren",
+    "theory": "Vektoren addiert man koordinatenweise; geometrisch hängt man sie aneinander. Die Multiplikation mit einer Zahl (Skalar) streckt den Vektor. Zwei Vektoren sind kollinear (parallel), wenn einer ein Vielfaches des anderen ist. Der Mittelpunkt M von AB hat den Ortsvektor (OA + OB) : 2.",
+    "sample": "a = (2; −1; 3), b = (1; 4; −2). Berechne 2a − b.",
+    "worked": "2a = (4; −2; 6). 2a − b = (4 − 1; −2 − 4; 6 + 2) = (3; −6; 8).",
+    "exercises": [
+     "Berechne a + b und 3a für die Vektoren aus dem Beispiel.",
+     "Bestimme den Mittelpunkt von A(2 | 4 | −2) und B(6 | 0 | 4).",
+     "Prüfe, ob (2; −4; 6) und (−1; 2; −3) kollinear sind.",
+     "Zeige mit Vektoren, dass sich die Diagonalen eines Parallelogramms halbieren.",
+     "Stelle (5; 1; 4) als Linearkombination von (1; 1; 0) und (2; 0; 2) dar."
+    ],
+    "test": [
+     "Wie addiert man zwei Vektoren?",
+     "Was ist 3 · (1; 0; −2)?",
+     "Sind (1; 2; 3) und (2; 4; 6) kollinear?",
+     "Wo liegt der Mittelpunkt von A(0 | 0 | 0) und B(2 | 4 | 6)?",
+     "Was ist (1; 2; 3) − (1; 2; 3)?"
+    ],
+    "steps": [
+     "Schreibe die Vektoren koordinatenweise untereinander.",
+     "Addiere oder subtrahiere Koordinate für Koordinate.",
+     "Multipliziere bei Skalaren jede Koordinate.",
+     "Prüfe Kollinearität durch einen gemeinsamen Faktor."
+    ],
+    "answers": [
+     "koordinatenweise",
+     "(3; 0; −6)",
+     "Ja",
+     "M(1 | 2 | 3)",
+     "der Nullvektor"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l19": {
+   "de": {
+    "title": "Betrag eines Vektors und Abstände",
+    "theory": "Der Betrag (die Länge) eines Vektors v = (v₁; v₂; v₃) ist |v| = √(v₁² + v₂² + v₃²). Der Abstand zweier Punkte A und B ist |AB|. Ein Einheitsvektor hat die Länge 1: v₀ = v : |v|.",
+    "sample": "Bestimme den Abstand von A(1 | 2 | 3) und B(3 | −2 | 7).",
+    "worked": "Verbindungsvektor AB = (3 − 1; −2 − 2; 7 − 3) = (2; −4; 4). Betrag |AB| = √(4 + 16 + 16) = √36 = 6.",
+    "exercises": [
+     "Berechne die Länge von (3; 4; 12).",
+     "Prüfe, ob das Dreieck A(0 | 0 | 0), B(2 | 1 | 2), C(1 | −2 | 2) gleichschenklig ist.",
+     "Bestimme den Einheitsvektor zu (2; 1; 2).",
+     "Berechne die Länge der Raumdiagonale eines Quaders mit 2, 3, 6.",
+     "Bestimme alle Punkte auf der x-Achse mit Abstand 5 von P(0 | 3 | 0)."
+    ],
+    "test": [
+     "Wie lang ist (1; 2; 2)?",
+     "Wie lang ist (0; 0; 5)?",
+     "Wie lang ist ein Einheitsvektor?",
+     "Wie groß ist der Abstand von (0 | 0 | 0) und (2 | 3 | 6)?",
+     "Wie lautet die Betragsformel im Raum?"
+    ],
+    "steps": [
+     "Bestimme den Verbindungsvektor.",
+     "Quadriere die Koordinaten.",
+     "Addiere die Quadrate.",
+     "Ziehe die Wurzel aus der Summe."
+    ],
+    "answers": [
+     "3",
+     "5",
+     "1",
+     "7",
+     "|v| = √(v₁² + v₂² + v₃²)"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l20": {
+   "de": {
+    "title": "Skalarprodukt und Winkel",
+    "theory": "Das Skalarprodukt a · b = a₁b₁ + a₂b₂ + a₃b₃ ist eine Zahl. Es gilt a · b = |a| · |b| · cos φ, wobei φ der Winkel zwischen den Vektoren ist. Zwei Vektoren (≠ 0) sind orthogonal genau dann, wenn a · b = 0.",
+    "sample": "Bestimme den Winkel zwischen a = (1; 2; 2) und b = (2; 0; −1).",
+    "worked": "a · b = 2 + 0 − 2 = 0. Also cos φ = 0 und φ = 90°: Die Vektoren sind orthogonal.",
+    "exercises": [
+     "Berechne das Skalarprodukt von (3; −1; 2) und (1; 4; 0).",
+     "Bestimme den Winkel zwischen (1; 0; 0) und (1; 1; 0).",
+     "Bestimme t so, dass (2; t; 1) und (1; 3; −2) orthogonal sind.",
+     "Bestimme die Innenwinkel des Dreiecks A(0 | 0 | 0), B(4 | 0 | 0), C(0 | 3 | 0).",
+     "Finde einen Vektor, der zu (1; 1; 1) orthogonal ist."
+    ],
+    "test": [
+     "Wann sind zwei Vektoren orthogonal?",
+     "Was ist (1; 2; 3) · (1; 1; 1)?",
+     "Welcher Winkel gehört zu cos φ = 1?",
+     "Was ist das Skalarprodukt eines Vektors mit sich selbst?",
+     "Wie groß ist der Winkel zwischen (1; 0; 0) und (0; 1; 0)?"
+    ],
+    "steps": [
+     "Berechne das Skalarprodukt koordinatenweise.",
+     "Berechne die Beträge beider Vektoren.",
+     "Bestimme cos φ = (a · b) : (|a| · |b|).",
+     "Berechne φ mit cos⁻¹."
+    ],
+    "answers": [
+     "wenn ihr Skalarprodukt 0 ist",
+     "6",
+     "0°",
+     "das Quadrat seines Betrags",
+     "90°"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l21": {
+   "de": {
+    "title": "Geradengleichungen",
+    "theory": "Eine Gerade im Raum beschreibt man in Parameterform: g: x = p + t · u (t ∈ ℝ) mit Stützvektor p und Richtungsvektor u. Durch zwei Punkte A, B: g: x = OA + t · AB. Ein Punkt liegt auf g, wenn es ein t gibt, das alle drei Koordinatengleichungen erfüllt (Punktprobe).",
+    "sample": "Bestimme die Gerade durch A(1 | 0 | 2) und B(3 | 4 | 0) und prüfe, ob C(5 | 8 | −2) darauf liegt.",
+    "worked": "g: x = (1; 0; 2) + t · (2; 4; −2). Punktprobe: 1 + 2t = 5 → t = 2; 4t = 8 → t = 2; 2 − 2t = −2 → t = 2. Alle drei passen, also liegt C auf g.",
+    "exercises": [
+     "Bestimme die Gerade durch P(0 | 1 | 1) und Q(2 | 3 | 5).",
+     "Prüfe, ob R(2 | 2 | 2) auf g: x = (0; 0; 0) + t(1; 1; 1) liegt.",
+     "Bestimme die Spurpunkte von g: x = (1; 2; 3) + t(1; −1; 1) mit den Koordinatenebenen.",
+     "Ein Flugzeug startet in (0 | 0 | 0) und steigt pro Minute um (4; 3; 0,5) km. Wo ist es nach 10 min?",
+     "Gib drei verschiedene Gleichungen derselben Geraden an."
+    ],
+    "test": [
+     "Wie heißt der Vektor p in x = p + t · u?",
+     "Wie heißt der Vektor u in x = p + t · u?",
+     "Liegt (1 | 1 | 1) auf x = t · (1; 1; 1)?",
+     "Welcher Punkt der Geraden gehört zu t = 0?",
+     "Wie viele Punkte braucht man, um eine Gerade festzulegen?"
+    ],
+    "steps": [
+     "Wähle einen Punkt als Stützvektor.",
+     "Bilde den Richtungsvektor aus zwei Punkten.",
+     "Schreibe die Parameterform auf.",
+     "Für die Punktprobe löse jede Koordinatengleichung nach t und vergleiche."
+    ],
+    "answers": [
+     "Stützvektor",
+     "Richtungsvektor",
+     "Ja",
+     "der Stützpunkt",
+     "zwei"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l22": {
+   "de": {
+    "title": "Lagebeziehungen von Geraden",
+    "theory": "Zwei Geraden im Raum sind identisch, parallel, schneiden sich oder sind windschief (weder parallel noch schneidend). Vorgehen: Sind die Richtungsvektoren kollinear? Dann identisch oder parallel (Punktprobe). Sonst gleichsetzen: Hat das LGS eine Lösung, schneiden sie sich, sonst windschief.",
+    "sample": "g: x = (1; 0; 0) + s(1; 1; 0), h: x = (0; 1; 1) + t(0; 0; 1).",
+    "worked": "Richtungsvektoren nicht kollinear. Gleichsetzen: 1 + s = 0, s = 1, 0 = 1 + t → s = −1 und s = 1 widersprechen sich. Keine Lösung: g und h sind windschief.",
+    "exercises": [
+     "Untersuche g: x = (0; 0; 0) + s(1; 2; 3) und h: x = (2; 4; 6) + t(−1; −2; −3).",
+     "Bestimme den Schnittpunkt von g: x = (1; 1; 0) + s(1; 0; 1) und h: x = (3; 1; 0) + t(−1; 0; 1).",
+     "Untersuche g: x = (1; 0; 0) + s(2; 1; 0) und h: x = (0; 0; 1) + t(4; 2; 0).",
+     "Gib eine Gerade an, die zu g: x = t(1; 1; 1) windschief ist.",
+     "Prüfe, ob sich zwei Flugbahnen kreuzen (eigene Daten)."
+    ],
+    "test": [
+     "Welche Lage ist im Raum, aber nicht in der Ebene möglich?",
+     "Was gilt für die Richtungsvektoren paralleler Geraden?",
+     "Was bedeutet ein LGS ohne Lösung bei nicht kollinearen Richtungsvektoren?",
+     "Wie viele gemeinsame Punkte haben identische Geraden?",
+     "Wie viele gemeinsame Punkte haben sich schneidende Geraden?"
+    ],
+    "steps": [
+     "Prüfe, ob die Richtungsvektoren kollinear sind.",
+     "Wenn ja: Punktprobe entscheidet identisch oder parallel.",
+     "Wenn nein: Setze die Geraden gleich und löse das LGS.",
+     "Lösung: Schnittpunkt; keine Lösung: windschief."
+    ],
+    "answers": [
+     "windschief",
+     "Sie sind kollinear.",
+     "Die Geraden sind windschief.",
+     "unendlich viele",
+     "einen"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l23": {
+   "de": {
+    "title": "Ebenen in Parameter- und Koordinatenform",
+    "theory": "Eine Ebene beschreibt man in Parameterform E: x = p + r · u + s · v (u, v nicht kollinear) oder in Koordinatenform E: ax + by + cz = d. Der Vektor n = (a; b; c) ist ein Normalenvektor, er steht senkrecht auf der Ebene. Ebene durch drei Punkte: Stützvektor OA, Spannvektoren AB und AC.",
+    "sample": "Bestimme die Koordinatenform der Ebene durch A(1 | 0 | 0), B(0 | 2 | 0), C(0 | 0 | 3).",
+    "worked": "Achsenabschnittsform: x/1 + y/2 + z/3 = 1. Mal 6: 6x + 3y + 2z = 6. Normalenvektor n = (6; 3; 2). Probe mit A: 6 = 6.",
+    "exercises": [
+     "Bestimme eine Parameterform der Ebene durch A(1 | 1 | 1), B(2 | 0 | 1), C(1 | 3 | 2).",
+     "Bestimme einen Normalenvektor der Ebene aus der vorigen Aufgabe mit dem Skalarprodukt.",
+     "Prüfe, ob P(1 | 2 | 0) in E: 2x − y + 3z = 0 liegt.",
+     "Bestimme die Spurpunkte von E: 2x + 4y + z = 8.",
+     "Gib die Koordinatenform der xy-Ebene an."
+    ],
+    "test": [
+     "Welcher Vektor steht senkrecht auf der Ebene 3x − y + 2z = 5?",
+     "Liegt (0 | 0 | 0) in 2x + y − z = 0?",
+     "Wie viele Punkte, die nicht auf einer Geraden liegen, legen eine Ebene fest?",
+     "Wie lautet die Koordinatenform der xz-Ebene?",
+     "Wo schneidet x + y + z = 4 die x-Achse?"
+    ],
+    "steps": [
+     "Bestimme Stützvektor und zwei Spannvektoren.",
+     "Berechne einen Normalenvektor n mit n · u = 0 und n · v = 0.",
+     "Setze n in ax + by + cz = d ein.",
+     "Bestimme d durch Einsetzen eines Punktes."
+    ],
+    "answers": [
+     "(3; −1; 2)",
+     "Ja",
+     "drei",
+     "y = 0",
+     "im Punkt (4 | 0 | 0)"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l24": {
+   "de": {
+    "title": "Lagebeziehungen von Gerade und Ebene, Abstände",
+    "theory": "Eine Gerade kann eine Ebene schneiden, parallel zu ihr sein oder in ihr liegen. Man setzt die Geradengleichung in die Koordinatenform ein: eine Lösung → Schnittpunkt; keine Lösung → parallel; unendlich viele → Gerade liegt in E. Der Abstand eines Punktes P von E: ax + by + cz = d ist |a·p₁ + b·p₂ + c·p₃ − d| : |n|.",
+    "sample": "g: x = (1; 2; 0) + t(1; 0; 1), E: x + y + z = 7.",
+    "worked": "Einsetzen: (1 + t) + 2 + t = 7 → 2t = 4 → t = 2. Schnittpunkt S(3 | 2 | 2). Abstand von P(0 | 0 | 0) zu E: |0 − 7| : √3 ≈ 4,04.",
+    "exercises": [
+     "Bestimme den Schnittpunkt von g: x = (0; 0; 1) + t(1; 1; 1) mit E: 2x − y + z = 5.",
+     "Untersuche die Lage von g: x = (1; 1; 1) + t(1; −1; 0) zu E: x + y + z = 3.",
+     "Berechne den Abstand von P(2 | 1 | 3) zur Ebene 2x + 2y − z = 1.",
+     "Bestimme den Lotfußpunkt von P(1 | 1 | 5) auf E: z = 0.",
+     "Bestimme den Schnittwinkel zwischen g und E aus dem Beispiel."
+    ],
+    "test": [
+     "Was bedeutet eine wahre Aussage ohne t beim Einsetzen?",
+     "Was bedeutet eine falsche Aussage ohne t beim Einsetzen?",
+     "Wie groß ist der Abstand von (0 | 0 | 5) zur xy-Ebene?",
+     "Wie lautet der Normalenvektor von E: x + y + z = 7?",
+     "Welcher Punkt ergibt sich im Beispiel für t = 2?"
+    ],
+    "steps": [
+     "Setze die Koordinaten der Geraden in die Ebenengleichung ein.",
+     "Löse die entstandene Gleichung nach t.",
+     "Deute: eine Lösung, keine Lösung oder unendlich viele.",
+     "Für Abstände nutze die Formel mit dem Normalenvektor."
+    ],
+    "answers": [
+     "Die Gerade liegt in der Ebene.",
+     "Die Gerade ist parallel zur Ebene.",
+     "5",
+     "(1; 1; 1)",
+     "S(3 | 2 | 2)"
+    ]
+   }
+  },
+  "eu-year-de-medium-12-l25": {
+   "de": {
+    "title": "Lagebeziehungen zweier Ebenen",
+    "theory": "Zwei Ebenen im Raum sind parallel, identisch oder schneiden sich in einer Geraden. Sind die Normalenvektoren kollinear, sind die Ebenen parallel oder identisch (Vergleich der Gleichungen). Sonst schneiden sie sich; die Schnittgerade erhält man, indem man das LGS aus beiden Koordinatengleichungen mit einem Parameter löst.",
+    "sample": "E₁: x + y + z = 4, E₂: x − y = 0.",
+    "worked": "Normalenvektoren (1; 1; 1) und (1; −1; 0) sind nicht kollinear: Schnitt. Setze x = t, dann y = t und z = 4 − 2t. Schnittgerade g: x = (0; 0; 4) + t(1; 1; −2).",
+    "exercises": [
+     "Untersuche E₁: 2x − y + z = 3 und E₂: 4x − 2y + 2z = 6.",
+     "Untersuche E₁: x + 2y = 1 und E₂: 2x + 4y = 5.",
+     "Bestimme die Schnittgerade von E₁: x + z = 2 und E₂: y + z = 3.",
+     "Berechne den Schnittwinkel der Ebenen aus dem Beispiel über die Normalenvektoren.",
+     "Gib eine Ebene an, die parallel zu 3x − y + z = 1 durch den Ursprung verläuft."
+    ],
+    "test": [
+     "Was gilt für die Normalenvektoren paralleler Ebenen?",
+     "Was ist die Schnittmenge zweier sich schneidender Ebenen?",
+     "Sind x + y = 1 und 2x + 2y = 2 identisch?",
+     "Sind x + y = 1 und x + y = 3 parallel?",
+     "Welchen Winkel schließen die Ebenen x = 0 und y = 0 ein?"
+    ],
+    "steps": [
+     "Vergleiche die Normalenvektoren auf Kollinearität.",
+     "Kollinear: Vergleiche die Gleichungen auf Vielfache (identisch oder parallel).",
+     "Nicht kollinear: Löse das LGS mit einem frei gewählten Parameter.",
+     "Schreibe die Lösung als Schnittgerade in Parameterform."
+    ],
+    "answers": [
+     "Sie sind kollinear.",
+     "eine Gerade",
+     "Ja",
+     "Ja",
+     "90°"
+    ]
+   }
+  }
+ }
+}

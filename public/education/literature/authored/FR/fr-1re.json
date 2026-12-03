@@ -3,362 +3,891 @@
  "country": "FR",
  "stage": "medium",
  "grade": "1re",
+ "version": "3510e4435ea1746df38b91e7a171f30868f71ea1f66f9ae7b1c56c03ccc11134",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901575A.htm",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de français de première générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, annexe 2, modifié en 2020) : la poésie du XIXe au XXIe siècle ; la littérature d’idées du XVIe au XVIIIe siècle ; le roman et le récit du Moyen Âge au XXIe siècle ; le théâtre du XVIIe au XXIe siècle ; œuvres intégrales et parcours associés",
+ "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "fr",
- "source": "https://cache.media.education.gouv.fr/file/Special_9/46/8/ma_10_special_9_244468.pdf",
- "sourceTitle": "Programme de première — épreuve anticipée de français (commentaire, contraction et essai)",
- "status": "original-independent-review-pending",
  "labels": [
-  "Testes originaux · France · préparation à l'examen",
-  "J'apprends",
+  "Activité originale · France · Français · Première",
+  "Nous apprenons",
   "Exemple original",
   "Explication",
   "Exercices",
-  "Vérifie-toi",
-  "Exercices originaux, ni évaluation officielle ni texte d'un manuel. Lis-les avec un adulte si nécessaire.",
-  "Si tu n'as pas compris: avec tes mots, pas à pas",
-  "Réponses (vérifie après avoir terminé)"
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "La poésie du XIXe au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-1re-l01",
+    "eu-year-fr-medium-1re-l02",
+    "eu-year-fr-medium-1re-l03",
+    "eu-year-fr-medium-1re-l04",
+    "eu-year-fr-medium-1re-l05",
+    "eu-year-fr-medium-1re-l06"
+   ]
+  },
+  {
+   "title": "La littérature d’idées du XVIe au XVIIIe siècle",
+   "keys": [
+    "eu-year-fr-medium-1re-l07",
+    "eu-year-fr-medium-1re-l08",
+    "eu-year-fr-medium-1re-l09",
+    "eu-year-fr-medium-1re-l10",
+    "eu-year-fr-medium-1re-l11",
+    "eu-year-fr-medium-1re-l12"
+   ]
+  },
+  {
+   "title": "Le roman et le récit du Moyen Âge au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-1re-l13",
+    "eu-year-fr-medium-1re-l14",
+    "eu-year-fr-medium-1re-l15",
+    "eu-year-fr-medium-1re-l16",
+    "eu-year-fr-medium-1re-l17",
+    "eu-year-fr-medium-1re-l18"
+   ]
+  },
+  {
+   "title": "Le théâtre du XVIIe au XXIe siècle",
+   "keys": [
+    "eu-year-fr-medium-1re-l19",
+    "eu-year-fr-medium-1re-l20",
+    "eu-year-fr-medium-1re-l21",
+    "eu-year-fr-medium-1re-l22",
+    "eu-year-fr-medium-1re-l23",
+    "eu-year-fr-medium-1re-l24"
+   ]
+  }
  ],
  "chapters": {
-  "eu-year-fr-medium-1re-parcurs": {
+  "eu-year-fr-medium-1re-l01": {
    "fr": {
-    "title": "L'épreuve anticipée de français en première",
-    "theory": "L'épreuve anticipée de français (bac général) propose le commentaire littéraire ou, selon la voie, la contraction de texte suivie d'un essai. Elle évalue la lecture méthodique, l'organisation d'une argumentation littéraire et la maîtrise de la langue. La préparation repose sur la méthode: délimitation, mouvement du texte, problématique, plan.",
-    "sample": "Exemple de parcours d'épreuve: lecture du texte et de la consigne (40 minutes), délimitation du texte et axes de lecture (40 minutes), brouillon: problématique et plan détaillé (60 minutes), rédaction (100 minutes), relecture (15 minutes).",
-    "worked": "Passo 1: lis le texte deux fois. Passo 2: délimite les mouvements. Passo 3: formule une problématique. Passo 4: construis deux-trois axes argumentés. Passo 5: rédige avec citations intégrées, puis relis.",
+    "title": "Baudelaire et « Les Fleurs du mal »",
+    "theory": "« Les Fleurs du mal » (1857) de Baudelaire opposent le Spleen (ennui, angoisse, mort) et l’Idéal (beauté, amour, élévation). Le poète veut « extraire la beauté du Mal » et transforme la laideur du réel en poésie. Le recueil fut condamné pour immoralité.",
+    "sample": "« Tu m’as donné ta boue et j’en ai fait de l’or. » (projet d’épilogue)",
+    "worked": "La métaphore alchimique résume le projet : transformer la réalité la plus basse (boue) en beauté (or) par la poésie.",
     "exercises": [
-     "Écris ton propre déroulé d'épreuve en cinq étapes adapté à ta voie.",
-     "Explique la différence entre commentaire et contraction-essai.",
-     "Prépare une grille de relecture (citations, transitions, langue).",
-     "Formule deux problématiques possibles pour un texte court.",
-     "Explique à un camarade ce qu'évalue chaque partie de l'épreuve."
+     "Explique l’opposition Spleen et Idéal.",
+     "Analyse la métaphore de l’alchimie.",
+     "Commente « L’Albatros ».",
+     "Pourquoi le recueil a-t-il été condamné ?",
+     "Analyse une « correspondance » baudelairienne."
     ],
     "test": [
-     "Quelles sont les deux formes de l'épreuve anticipée?",
-     "Quelles compétences l'épreuve évalue-t-elle?",
-     "Pourquoi délimiter le texte en mouvements?",
-     "Quel temps consacrer au brouillon?",
-     "Que doit montrer la relecture finale?"
+     "En quelle année paraissent « Les Fleurs du mal » ?",
+     "Quelles forces s’opposent dans le recueil ?",
+     "Que veut extraire Baudelaire ?",
+     "Que symbolise l’albatros ?",
+     "Pourquoi le recueil est-il poursuivi ?"
     ],
     "steps": [
-     "Lis la théorie et l'exemple de parcours, puis adapte les cinq étapes à ta voie.",
-     "Entraîne-toi sur un texte court avec un temps réduit, sans pression.",
-     "Compare ton déroulé avec celui de l'exemple et complète l'étape manquante."
+     "Situe le poème dans le recueil.",
+     "Repère Spleen ou Idéal.",
+     "Ensuite : Analyse les images.",
+     "Formule une interprétation."
     ],
     "answers": [
-     "Le commentaire littéraire ou la contraction suivie d'un essai (selon la voie).",
-     "Lecture méthodique, argumentation littéraire organisée et maîtrise de la langue.",
-     "Elle révèle la construction du texte et prépare les axes du plan.",
-     "Assez pour formuler problématique et plan détaillé avant de rédiger.",
-     "Citations intégrées, transitions, orthographe et cohérence du raisonnement."
+     "1857",
+     "le Spleen et l’Idéal",
+     "la beauté du Mal",
+     "le poète incompris",
+     "pour immoralité"
     ]
    }
   },
-  "eu-year-fr-medium-1re-intelegere": {
+  "eu-year-fr-medium-1re-l02": {
    "fr": {
-    "title": "Lecture méthodique: comprendre et délimiter",
-    "theory": "La première phase de tout commentaire est la lecture méthodique: identifier le genre, la situation d'énonciation, les champs lexicaux dominants, puis délimiter le texte en mouvements (segments cohérents d'un progrès du sens). La délimitation n'est jamais décorative: chaque mouvement doit pouvoir être résumé par une phrase.",
-    "sample": "Exemple: un texte de trois paragraphes qui passe de la description d'un lieu (mouvement 1) à l'irruption d'un souvenir (mouvement 2) puis à une réflexion du narrateur (mouvement 3): le progrès va du dehors vers l'intériorité.",
-    "worked": "Question: «Délimitez le texte.» Réponse développée: le premier mouvement (lignes 1-8) décrit le lieu au présent de narration; le deuxième (lignes 9-15) bascule au passé avec l'irruption du souvenir; le troisième (lignes 16-20) commente ce souvenir. La progression va du décor à l'intériorité, ce qui oriente la problématique sur la mémoire.",
+    "title": "Rimbaud et la révolte poétique",
+    "theory": "Arthur Rimbaud écrit très jeune des poèmes révoltés et libres. Il veut « se faire voyant » par « un long, immense et raisonné dérèglement de tous les sens ». Ses « Cahiers de Douai » (1870) disent la fugue, la nature et la liberté.",
+    "sample": "« Je m’en allais, les poings dans mes poches crevées » (« Ma Bohème »).",
+    "worked": "Le poète vagabond, pauvre mais libre, transforme la fugue en aventure poétique : la misère devient richesse imaginaire.",
     "exercises": [
-     "Délimite trois textes courts en mouvements, avec une phrase-résumé par mouvement.",
-     "Identifie genre, énonciation et champs lexicaux d'un extrait.",
-     "Explique comment la progression des mouvements oriente la problématique.",
-     "Compare deux délimitations possibles du même texte et choisis la meilleure.",
-     "Relie chaque mouvement à un axe de lecture potentiel."
+     "Analyse « Ma Bohème ».",
+     "Explique la lettre du Voyant.",
+     "Commente « Le Dormeur du val ».",
+     "Montre la révolte de Rimbaud.",
+     "Compare Rimbaud et Baudelaire."
     ],
     "test": [
-     "Comment délimiter un texte en mouvements?",
-     "Qu'est-ce qu'une situation d'énonciation?",
-     "Pourquoi chaque mouvement doit-il être résumable?",
-     "Comment choisir entre deux délimitations?",
-     "Qu'est-ce qu'un champ lexical dominant?"
+     "À quel âge Rimbaud écrit-il ses premiers poèmes ?",
+     "Que veut-il devenir ?",
+     "Que dénonce « Le Dormeur du val » ?",
+     "Comment est le poète de « Ma Bohème » ?",
+     "Que sont les « Cahiers de Douai » ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: recopie la phrase-résumé de chaque mouvement.",
-     "Prends un texte bref: segmente d'abord en paragraphes, puis en mouvements réels.",
-     "Compare ta délimitation avec celle de l'exemple et justifie ta frontière."
+     "D’abord : Repère le « je ».",
+     "Relève les images de liberté.",
+     "Interprète la révolte."
     ],
     "answers": [
-     "En regroupant les lignes qui partagent un même progrès du sens, résumable en une phrase.",
-     "C'est qui parle, à qui, quand et dans quelle situation le texte est produit.",
-     "Parce que le mouvement est une unité de sens, pas une coupe décorative.",
-     "Celle qui révèle une progression cohérente et prépare une problématique claire.",
-     "C'est le domaine de sens qui revient le plus et structure le texte."
+     "vers seize ans",
+     "voyant",
+     "la guerre",
+     "pauvre mais libre",
+     "un ensemble de poèmes de 1870"
     ]
    }
   },
-  "eu-year-fr-medium-1re-narativ": {
+  "eu-year-fr-medium-1re-l03": {
    "fr": {
-    "title": "Analyser la narration au lycée",
-    "theory": "Au lycée, l'analyse du récit porte sur le temps narratif (analepse, prolepse, ellipse), le point de vue (focalisation zéro, interne, externe) et la voix (narrateur = auteur ou non). Chaque observation est reliée à un effet: suspense, intimité, distance ironique.",
-    "sample": "Exemple: «Je revivais cette soirée où, hélas, tout avait commencé.» L'analepse ramène au passé; la focalisation interne donne accès aux pensées du narrateur; le jugement «hélas» colore le récit d'une tristesse rétrospective.",
-    "worked": "Question: «Identifiez la focalisation et son effet.» Réponse développée: le texte est en focalisation interne: le narrateur rapporte ses propres souvenirs et sensations («je revivais»); l'effet est une intimité confessionnelle qui rapproche le lecteur du personnage et prépare l'aveu. La réponse nomme l'outil, cite et conclut sur l'effet.",
+    "title": "Le symbolisme et Verlaine",
+    "theory": "Le symbolisme (fin du XIXe siècle) suggère plutôt qu’il ne décrit. Verlaine recherche la musicalité (« De la musique avant toute chose ») et préfère le vers impair. Mallarmé pousse la poésie vers l’hermétisme.",
+    "sample": "« Les sanglots longs / Des violons / De l’automne » (Verlaine, « Chanson d’automne »).",
+    "worked": "Les sonorités nasales et le rythme court créent une mélancolie musicale : le poème suggère la tristesse plus qu’il ne la dit.",
     "exercises": [
-     "Identifie la focalisation de trois extraits et nomme l'effet de chacun.",
-     "Repère une analepse et une ellipse dans un récit court et explique leur rôle.",
-     "Analyse la voix narrative d'un extrait (narrateur personnage ou non).",
-     "Réécris un paragraphe en changeant la focalisation et compare l'effet.",
-     "Relie les temps verbaux d'un extrait à la construction du temps du récit."
+     "Analyse les sonorités de « Chanson d’automne ».",
+     "Explique « De la musique avant toute chose ».",
+     "Qu’est-ce que le vers impair ?",
+     "Qu’est-ce que suggérer en poésie ?",
+     "Présente Mallarmé."
     ],
     "test": [
-     "Qu'est-ce que la focalisation interne?",
-     "À quoi sert une analepse?",
-     "Comment distinguer narrateur et auteur?",
-     "Quel effet produit la focalisation externe?",
-     "Comment le temps du récit se construit-il?"
+     "Que préfère le symbolisme ?",
+     "Qui a écrit « Chanson d’automne » ?",
+     "Quel vers préfère Verlaine ?",
+     "Qui pousse vers l’hermétisme ?",
+     "Quel sentiment crée le poème cité ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: sépare l'outil (focalisation), la citation et l'effet.",
-     "Prends un extrait simple: cherche d'abord les pronoms et les pensées rapportées.",
-     "Compare ta réponse à celle de l'exemple et complète la conclusion sur l'effet."
+     "D’abord : Lis à voix haute.",
+     "Repère les sonorités.",
+     "Ensuite : Analyse le rythme.",
+     "Pour finir : Dis l’effet."
     ],
     "answers": [
-     "Le narrateur rapporte ses propres pensées et sensations: le lecteur voit de l'intérieur.",
-     "Elle remonte dans le passé du récit et explique le présent de la narration.",
-     "Par les indices de narrateur personnage («je») et par la cohérence de l'œuvre.",
-     "Il montre les actions de l'extérieur: le lecteur devine, effet de réserve.",
-     "Par l'ordre des événements racontés (analepses, ellipses) et les temps verbaux."
+     "suggérer",
+     "Verlaine",
+     "le vers impair",
+     "Mallarmé",
+     "la mélancolie"
     ]
    }
   },
-  "eu-year-fr-medium-1re-poezie": {
+  "eu-year-fr-medium-1re-l04": {
    "fr": {
-    "title": "Lire la poésie: formes, images, rythmes",
-    "theory": "Le commentaire d'un poème observe la forme (vers, strophes, rimes, vers libre), les images et figures, le rythme et les sonorités, puis relie tout au sens et au registre (lyrique, épique, élégiaque). La question du bac demande de montrer comment le poème dit quelque chose, pas seulement de lister des figures.",
-    "sample": "Exemple: un poème en vers libres où les images de nuit et de silence construisent un registre élégiaque; l'absence de rime allonge le souffle et imite la contemplation.",
-    "worked": "Question: «Montrez le registre du poème.» Réponse développée: les images nocturnes («nuit», «silence», «ombre») et la lenteur du vers libre créent un registre élégiaque: le poème pleure une absence plutôt qu'il ne raconte; la sonorité des voyelles prolongées imite le souffle du deuil. La réponse part de la forme et des images pour conclure au registre.",
+    "title": "La poésie du XXe siècle : surréalisme et engagement",
+    "theory": "Le surréalisme (Breton, Éluard, Desnos) libère l’imagination par l’écriture automatique et les images inattendues. Pendant la guerre, la poésie s’engage (Aragon, Char). Après 1945, Ponge et Bonnefoy explorent le rapport aux choses et au monde.",
+    "sample": "« La Terre est bleue comme une orange » (Éluard) : rapprochement surréaliste.",
+    "worked": "L’image associe des réalités éloignées : elle ne décrit pas, elle crée un choc poétique.",
     "exercises": [
-     "Identifie forme, images et registre d'un poème court en une séquence ordonnée.",
-     "Analyse l'effet du vers libre sur le rythme et le sens.",
-     "Explique une métaphore filée sur un quatrain.",
-     "Compare deux poèmes sur le même thème: formes et registres.",
-     "Repère les sonorités (allitérations, assonances) et leur effet."
+     "Qu’est-ce que l’écriture automatique ?",
+     "Analyse une image surréaliste.",
+     "Présente un poème de la Résistance.",
+     "Présente Francis Ponge.",
+     "Écris un poème surréaliste."
     ],
     "test": [
-     "Comment conclure au registre d'un poème?",
-     "Qu'apporte le vers libre?",
-     "Qu'est-ce qu'une métaphore filée?",
-     "Comment comparer deux poèmes?",
-     "À quoi servent les sonorités?"
+     "Qui a fondé le surréalisme ?",
+     "Que libère le surréalisme ?",
+     "Cite un poète résistant.",
+     "Qu’explore Ponge ?",
+     "Que crée l’image surréaliste ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: ordonne forme → images → registre.",
-     "Prends un poème simple: compte d'abord les vers, ensuite cherche les images.",
-     "Compare ta séquence avec celle de l'exemple et complète la conclusion."
+     "D’abord : Situe le poème.",
+     "Repère le mouvement.",
+     "Pour finir : Analyse les images."
     ],
     "answers": [
-     "Par le croisement des images, du rythme et du thème dominant.",
-     "Il libère le souffle et les pauses: le rythme suit le sens, non la règle.",
-     "C'est une image prolongée sur plusieurs phrases ou vers, avec un même comparant.",
-     "Par la forme, le registre et le traitement du thème commun.",
-     "Elles créent une musique qui soutient le sens et l'émotion."
+     "André Breton",
+     "l’imagination",
+     "Aragon",
+     "les choses",
+     "un choc poétique"
     ]
    }
   },
-  "eu-year-fr-medium-1re-dialog": {
+  "eu-year-fr-medium-1re-l05": {
    "fr": {
-    "title": "Le texte théâtral: double énonciation et conflit",
-    "theory": "Au lycée, l'analyse théâtrale porte sur la double énonciation, les conventions du genre (actes, scènes, didascalies), les registres (comique, tragique) et le conflit qui fait avancer l'intrigue. La double énonciation crée l'ironie dramatique: le public sait ce que les personnages ignorent.",
-    "sample": "Exemple: un personnage ment à un autre («Je pars pour affaires») pendant que le public, informé par une réplique précédente, sait qu'il fuit un scandale: l'ironie dramatique naît de cet écart entre la parole et la vérité connue.",
-    "worked": "Question: «Montrez l'ironie dramatique de la scène.» Réponse développée: le personnage affirme un départ d'affaires, mais le public sait par la réplique précédente qu'il fuit un scandale; l'écart entre la parole trompeuse et la vérité du spectateur crée l'ironie dramatique et rend la scène tendue. La réponse relie réplique, savoir du public et effet.",
+    "title": "La poésie contemporaine",
+    "theory": "Au XXIe siècle, la poésie prend des formes variées : vers libre, prose poétique, poésie sonore ou visuelle. Des poètes comme Hélène Dorion ou Yves Bonnefoy interrogent la présence au monde, le temps et la nature.",
+    "sample": "Un poème contemporain sans ponctuation fait se succéder des images de la mer et du corps.",
+    "worked": "L’absence de ponctuation crée un flux continu : le lecteur suit le mouvement des images comme celui des vagues.",
     "exercises": [
-     "Identifie la double énonciation dans deux scènes et explique l'effet produit.",
-     "Classe une scène dans le registre comique ou tragique avec preuves.",
-     "Analyse le conflit d'une scène: qui s'oppose, pourquoi, quels enjeux.",
-     "Écris une courte scène où le public seul détient une information.",
-     "Compare une réplique dans le texte et son effet à la représentation."
+     "Analyse un poème en vers libres.",
+     "Explique l’effet de l’absence de ponctuation.",
+     "Présente un poète contemporain.",
+     "Compare un poème du XIXe et du XXIe.",
+     "Écris un poème sans ponctuation."
     ],
     "test": [
-     "Qu'est-ce que la double énonciation?",
-     "Qu'est-ce que l'ironie dramatique?",
-     "Comment reconnaître le registre tragique?",
-     "À quoi servent les didascalies au lycée?",
-     "Comment le conflit structure-t-il la scène?"
+     "Cite une forme de la poésie contemporaine.",
+     "Que crée l’absence de ponctuation ?",
+     "Qu’interroge Bonnefoy ?",
+     "La rime est-elle obligatoire ?",
+     "Qu’est-ce que la poésie sonore ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: sépare la réplique, le savoir du public et l'effet.",
-     "Prends une scène simple: repère d'abord qui sait quoi, ensuite le conflit.",
-     "Compare ta réponse avec celle de l'exemple et ajoute l'effet sur le spectateur."
+     "D’abord : Lis le poème.",
+     "Ensuite : Repère la forme.",
+     "Ensuite : Analyse les effets.",
+     "Pour finir : Interprète."
     ],
     "answers": [
-     "Le personnage parle simultanément aux autres personnages et au public.",
-     "C'est l'écart entre ce que dit un personnage et ce que le public sait être vrai.",
-     "Par le sort des personnages, la gravité du conflit et l'issue fatale.",
-     "Elles précisent le jeu, le décor et le ton; elles comptent dans l'analyse.",
-     "Il organise les répliques, les tension et le progrès de l'intrigue."
+     "le vers libre",
+     "un flux continu",
+     "la présence au monde",
+     "non",
+     "une poésie fondée sur la voix et les sons"
     ]
    }
   },
-  "eu-year-fr-medium-1re-vocabular": {
+  "eu-year-fr-medium-1re-l06": {
    "fr": {
-    "title": "Langue au lycée: registres, valeurs, connecteurs",
-    "theory": "L'analyse de langue au lycée porte sur les registres de langue, les valeurs des temps et des modes, la modalisation (indices de jugement) et les connecteurs logiques qui organisent l'argumentation. La réponse cite et explique la valeur en contexte.",
-    "sample": "Exemple: «Sans doute ce projet était-il nécessaire» — «sans doute» modérise l'affirmation; l'inversion «était-il» marque le registre soutenu; le passé simple de narration situe le propos dans un récit.",
-    "worked": "Question: «Analysez la valeur du temps.» Réponse développée: le passé simple de «éclata» rapporte une action ponctuelle du récit; il l'insère dans la chronologie et la distingue de l'imparfait d'arrière-plan. La réponse nomme le temps, sa valeur narrative et l'effet sur la scène.",
+    "title": "Le commentaire littéraire",
+    "theory": "Le commentaire organise une lecture analytique d’un texte. Introduction : présentation, situation, problématique, plan. Développement : deux ou trois parties avec sous-parties, citations analysées. Conclusion : bilan et ouverture.",
+    "sample": "Problématique sur « L’Albatros » : « Comment Baudelaire fait-il de l’oiseau une allégorie du poète ? »",
+    "worked": "La problématique cible l’enjeu principal du texte et oriente un plan analytique.",
     "exercises": [
-     "Analyse la valeur de quatre temps verbaux dans un extrait narratif.",
-     "Repère trois indices de modalisation et explique le jugement qu'ils portent.",
-     "Classe les connecteurs d'un texte argumentatif (addition, cause, concession).",
-     "Explique le registre de trois expressions et propose un équivalent neutre.",
-     "Transforme trois phrases pour passer du registre familier au registre soutenu."
+     "Rédige l’introduction d’un commentaire.",
+     "Construis un plan en deux parties.",
+     "Analyse trois citations.",
+     "Rédige une transition.",
+     "Rédige une conclusion avec ouverture."
     ],
     "test": [
-     "Qu'est-ce que la modalisation?",
-     "Quelle est la valeur narrative du passé simple?",
-     "Comment classer les connecteurs logiques?",
-     "Comment reconnaître un registre soutenu?",
-     "Pourquoi analyser la langue du texte?"
+     "Que contient l’introduction ?",
+     "Combien de parties ?",
+     "Que fait-on avec une citation ?",
+     "Que contient la conclusion ?",
+     "Qu’est-ce qu’une allégorie ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: sépare l'outil linguistique, la citation et la valeur.",
-     "Prends une phrase simple: identifie d'abord le temps, ensuite sa valeur.",
-     "Compare ta réponse avec celle de l'exemple et précise la valeur en contexte."
+     "Lis et annote le texte.",
+     "Formule la problématique.",
+     "Ensuite : Construis le plan.",
+     "Pour finir : Rédige."
     ],
     "answers": [
-     "C'est l'expression d'un jugement ou d'un degré de certitude du locuteur.",
-     "Il rapporte une action ponctuelle et la situe dans la chronologie du récit.",
-     "Par leur fonction: addition, opposition, cause, conséquence, conclusion.",
-     "Par les inversions, le lexique rare et l'absence de familiérismes.",
-     "Parce que la valeur des mots et des temps construit le sens argumenté."
+     "présentation, problématique, plan",
+     "deux ou trois",
+     "on l’analyse",
+     "bilan et ouverture",
+     "une idée abstraite représentée par une image concrète"
     ]
    }
   },
-  "eu-year-fr-medium-1re-exprimare": {
+  "eu-year-fr-medium-1re-l07": {
    "fr": {
-    "title": "Contraction et essai: la méthode",
-    "theory": "Dans la voie technologique, l'épreuve demande de contracter un texte (généralement à 160-200 mots selon les textes) puis d'analyser ses thèses dans un essai. La contraction garde tous les arguments, supprime exemples et répétitions, et respecte la progression du texte.",
-    "sample": "Exemple de contraction: pour un texte de 500 mots à contracter à 160, on garde: thèse 1 (une phrase), thèse 2 (une phrase), thèse 3 (une phrase), connecteurs d'origine; on supprime les exemples concrets et les redites.",
-    "worked": "Question: «Comment choisir ce qu'on garde?» Réponse développée: on garde tout ce qui porte l'argumentation (thèses, renversements, conclusion) et on supprime ce qui l'illustre seulement (exemples, citations d'autorité, chiffres isolés); le test: si la suppression casse le raisonnement, l'élément se garde. La réponse donne le critère opérationnel.",
+    "title": "L’humanisme : Rabelais et Montaigne",
+    "theory": "L’humanisme (XVIe siècle) place l’homme au centre, valorise l’éducation et le savoir antique. Rabelais propose un idéal d’éducation dans « Gargantua » ; Montaigne réfléchit librement dans les « Essais » sur l’éducation, l’amitié et la tolérance.",
+    "sample": "« Mieux vaut une tête bien faite que bien pleine. » (Montaigne)",
+    "worked": "Montaigne préfère le jugement à l’accumulation de connaissances : l’éducation doit former l’esprit.",
     "exercises": [
-     "Contracte un paragraphe argumentatif en respectant le mot-limite donné.",
-     "Liste ce qui se garde et ce qui se supprime dans un texte donné.",
-     "Rédige les trois premières lignes d'une contraction propre.",
-     "Écris le plan d'un essai analysant deux thèses d'un texte.",
-     "Vérifie une contraction: progression, liens, absence d'opinion personnelle."
+     "Explique la formule de Montaigne.",
+     "Présente l’éducation de Gargantua.",
+     "Analyse « Des cannibales ».",
+     "Qu’est-ce que l’humanisme ?",
+     "Compare Rabelais et Montaigne."
     ],
     "test": [
-     "Qu'est-ce que la contraction de texte?",
-     "Que garde-t-on dans une contraction?",
-     "Quel critère teste une suppression?",
-     "Que doit éviter la contraction?",
-     "Comment s'organise l'essai?"
+     "Que place l’humanisme au centre ?",
+     "Qui a écrit les « Essais » ?",
+     "Que préfère Montaigne ?",
+     "Qui a écrit « Gargantua » ?",
+     "Que critique « Des cannibales » ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: applique le test (le raisonnement casse-t-il?).",
-     "Entraîne-toi sur un paragraphe: surligne les thèses, raye les exemples.",
-     "Compare ta contraction avec celle de l'exemple et vérifie les liens logiques."
+     "D’abord : Situe le texte.",
+     "Ensuite : Repère la thèse.",
+     "Analyse l’argumentation."
     ],
     "answers": [
-     "Une restitution fidèle du texte en un nombre de mots imposé, sans opinion.",
-     "Les thèses, les renversements, les connecteurs et la conclusion.",
-     "Si sa suppression casse le raisonnement, l'élément se garde.",
-     "Toute opinion personnelle et tout changement de l'ordre du texte.",
-     "Intro posant le texte, analyse des thèses, conclusion sur la portée."
+     "l’homme",
+     "Montaigne",
+     "une tête bien faite",
+     "Rabelais",
+     "l’ethnocentrisme européen"
     ]
    }
   },
-  "eu-year-fr-medium-1re-redactare": {
+  "eu-year-fr-medium-1re-l08": {
    "fr": {
-    "title": "Le commentaire littéraire: intro, développement, conclusion",
-    "theory": "Le commentaire suit une structure stricte: introduction (présentation du texte, situation, question, mouvement, annonce du plan), développement en deux-trois axes avec citations intégrées et transitions, conclusion (bilan + élargissement). Chaque paragraphe argumente: observation, citation, analyse, lien à la problématique.",
-    "sample": "Exemple d'introduction en quatre temps: «Texte extrait de... (auteur, œuvre); il s'inscrit dans... (situation); le passage va de... à... (mouvement); on se demandera comment... (problématique).»",
-    "worked": "Question: «Comment intégrer une citation?» Réponse développée: la citation courte s'insère dans la phrase d'analyse entre guillemets et suit d'une explication: «le verbe «surgir» montre que...». Elle ne se juxtapose jamais: elle prouve l'observation en cours. La réponse montre la mécanique citation-analyse.",
+    "title": "Les moralistes du XVIIe siècle",
+    "theory": "Au XVIIe siècle, les moralistes observent les comportements humains : La Fontaine (Fables), La Rochefoucauld (Maximes), La Bruyère (« Les Caractères »). Ils utilisent des formes brèves (maxime, portrait, fable) pour instruire et plaire.",
+    "sample": "« Nos vertus ne sont, le plus souvent, que des vices déguisés. » (La Rochefoucauld)",
+    "worked": "La maxime, brève et frappante, dévoile l’amour-propre caché derrière les vertus apparentes.",
     "exercises": [
-     "Rédige une introduction complète pour un texte court connu.",
-     "Écris un paragraphe d'axe: observation, citation, analyse, lien.",
-     "Formule une problématique pour deux textes différents.",
-     "Rédige des transitions entre deux axes d'un plan donné.",
-     "Écris une conclusion avec bilan et élargissement pertinent."
+     "Qu’est-ce qu’une maxime ?",
+     "Analyse un portrait de La Bruyère.",
+     "Explique la maxime citée.",
+     "Pourquoi « instruire et plaire » ?",
+     "Écris un portrait satirique."
     ],
     "test": [
-     "Que contient l'introduction du commentaire?",
-     "Comment intégrer une citation dans l'analyse?",
-     "Quelle structure suit un paragraphe d'axe?",
-     "À quoi sert une transition?",
-     "Que fait la conclusion?"
+     "Qui a écrit les Maximes ?",
+     "Qui a écrit « Les Caractères » ?",
+     "Que dévoile la maxime citée ?",
+     "Quel est le but des moralistes ?",
+     "Cite une forme brève."
     ],
     "steps": [
-     "Relis la théorie et l'exemple d'introduction: écris les quatre temps à partir d'un texte.",
-     "Rédige un seul paragraphe d'axe avant de tenter le commentaire entier.",
-     "Compare ton paragraphe avec la mécanique de l'exemple et corrige l'ordre."
+     "D’abord : Repère la forme.",
+     "Ensuite : Repère la critique.",
+     "Pour finir : Analyse le style."
     ],
     "answers": [
-     "Présentation du texte, situation, mouvement, problématique, annonce du plan.",
-     "Entre guillemets, dans la phrase d'analyse, suivie de son explication.",
-     "Observation, citation, analyse, retour à la problématique.",
-     "Elle relie les axes et montre le progrès du raisonnement.",
-     "Elle fait le bilan du raisonnement et ouvre un élargissement mesuré."
+     "La Rochefoucauld",
+     "La Bruyère",
+     "l’amour-propre",
+     "instruire et plaire",
+     "la maxime"
     ]
    }
   },
-  "eu-year-fr-medium-1re-interpretare": {
+  "eu-year-fr-medium-1re-l09": {
    "fr": {
-    "title": "Histoire littéraire: mouvements et contextes",
-    "theory": "L'épreuve attend des repères d'histoire littéraire: mouvements (humanisme, romantisme, réalisme, symbolisme, surréalisme), genres et contextes. Ces repères s'utilisent comme des outils de lecture, jamais comme des étiquettes: chaque rapprochement se prouve par le texte.",
-    "sample": "Exemple: un texte où le moi s'exprime avec des passions et une nature animée rappelle le romantisme; mais la preuve vient du texte: «je», lexique des sentiments, nature personnifiée.",
-    "worked": "Question: «Reliez le texte à un mouvement.» Réponse développée: la première personne lyrique, le lexique de l'émotion et la nature personnifiée rapprochent le texte du romantisme; on reste prudent: le texte en partage des traits sans être réductible à une étiquette. La réponse propose le rapprochement, le prouve et le nuance.",
+    "title": "Les Lumières",
+    "theory": "Au XVIIIe siècle, les philosophes des Lumières (Voltaire, Montesquieu, Diderot, Rousseau) défendent la raison, la tolérance, la liberté et combattent les préjugés. L’« Encyclopédie » diffuse le savoir.",
+    "sample": "Montesquieu, dans « De l’esclavage des nègres », feint de défendre l’esclavage pour en montrer l’absurdité.",
+    "worked": "L’ironie fait parler un défenseur absurde : les arguments ridicules condamnent l’esclavage.",
     "exercises": [
-     "Relie trois extraits à des mouvements littéraires, avec preuves textuelles.",
-     "Explique deux caractéristiques du réalisme présentes dans un extrait.",
-     "Situe un genre (apologue, élégie, tragédie) et ses conventions.",
-     "Nuance un rapprochement: ce que le texte partage et ce qui dépasse l'étiquette.",
-     "Compare le traitement d'un thème dans deux époques."
+     "Explique l’ironie de Montesquieu.",
+     "Présente l’« Encyclopédie ».",
+     "Quelles valeurs défendent les Lumières ?",
+     "Analyse un extrait du « Traité sur la tolérance ».",
+     "Compare Voltaire et Rousseau."
     ],
     "test": [
-     "Comment relier un texte à un mouvement?",
-     "Pourquoi nuancer le rapprochement?",
-     "Quelles sont les conventions de l'apologue?",
-     "Que définit le romantisme?",
-     "Comment un thème traverse-t-il les époques?"
+     "Cite trois philosophes des Lumières.",
+     "Que diffuse l’« Encyclopédie » ?",
+     "Quel procédé utilise Montesquieu ?",
+     "Que combattent les Lumières ?",
+     "Qui dirige l’« Encyclopédie » ?"
     ],
     "steps": [
-     "Relis la théorie et l'exemple: ordonne indice → rapprochement → preuve → nuance.",
-     "Prends un extrait simple: cherche d'abord les traits de forme, ensuite le mouvement.",
-     "Compare ta séquence avec celle de l'exemple et ajoute la nuance finale."
+     "D’abord : Situe le texte.",
+     "Repère la stratégie argumentative.",
+     "Analyse les procédés."
     ],
     "answers": [
-     "Par des traits de forme et de thème prouvés dans le texte, jamais par intuition.",
-     "Parce qu'un texte dépasse toujours l'étiquette et peut combiner des traits.",
-     "Un récit argumentatif indirect (fable) qui délivre une morale.",
-     "L'expression du moi, des passions et une nature miroir des sentiments.",
-     "Chaque époque le retravaille selon ses formes et ses préoccupations."
+     "Voltaire, Montesquieu, Diderot",
+     "le savoir",
+     "l’ironie",
+     "les préjugés",
+     "Diderot et d’Alembert"
     ]
    }
   },
-  "eu-year-fr-medium-1re-verificare": {
+  "eu-year-fr-medium-1re-l10": {
    "fr": {
-    "title": "Vérifier une copie d'épreuve anticipée",
-    "theory": "La relecture d'une copie de français contrôle: la réponse à la question posée, l'ordre du plan annoncé, l'intégration des citations, les transitions, la langue (accords, ponctuation, lexique). Une simulation en conditions réelles mesure la méthode, jamais une note officielle.",
-    "sample": "Exemple de contrôle en cinq points: (1) la problématique est-elle réellement traitée dans chaque axe? (2) chaque citation est-elle suivie d'une analyse? (3) les transitions relient-elles les axes? (4) l'introduction annonce-t-elle le plan réellement suivi? (5) langue: accords, ponctuation, répétitions.",
-    "worked": "Question: «Comment vérifier sa copie?» Réponse développée: on relit d'abord le plan (l'annonce correspond-elle aux parties?), puis chaque paragraphe (citation + analyse?), enfin la langue; on corrige avec des symboles rapides plutôt qu'en réécrivant. La méthode rend la relecture efficace dans les minutes disponibles.",
+    "title": "Les formes de l’argumentation indirecte",
+    "theory": "L’argumentation peut être indirecte : apologue (fable, conte philosophique, utopie), dialogue, lettre fictive. Elle instruit en divertissant et contourne la censure. « Les Lettres persanes » de Montesquieu font critiquer la France par des Persans.",
+    "sample": "Usbek, voyageur persan, s’étonne des mœurs parisiennes.",
+    "worked": "Le regard étranger fait apparaître l’étrangeté de ce qui semble normal : c’est une critique indirecte.",
     "exercises": [
-     "Construis ta fiche de relecture en cinq points et applique-la à une copie test.",
-     "Vérifie une copie: l'annonce du plan correspond-elle aux parties?",
-     "Corrige un paragraphe où la citation n'est pas analysée.",
-     "Mesure le temps de relecture sur une simulation chronométrée.",
-     "Tiens un carnet d'erreurs de langue sur trois copies."
+     "Qu’est-ce qu’un apologue ?",
+     "Présente « Les Lettres persanes ».",
+     "Analyse le regard étranger.",
+     "Pourquoi argumenter indirectement ?",
+     "Écris une lettre d’un voyageur étranger."
     ],
     "test": [
-     "Que contrôle-t-on en priorité dans une copie de commentaire?",
-     "Pourquoi vérifier l'annonce du plan?",
-     "Que faire d'une citation non analysée?",
-     "Comment relire efficacement en peu de temps?",
-     "À quoi sert le carnet d'erreurs?"
+     "Qui a écrit « Les Lettres persanes » ?",
+     "Qui est Usbek ?",
+     "Que fait apparaître le regard étranger ?",
+     "Que contourne l’argumentation indirecte ?",
+     "Cite un apologue."
     ],
     "steps": [
-     "Relis la théorie et l'exemple de contrôle: copie les cinq points.",
-     "Vérifie d'abord le plan, ensuite chaque paragraphe, enfin la langue.",
-     "Compare ta fiche avec celle de l'exemple et ajoute le point manquant."
+     "D’abord : Repère la forme.",
+     "Repère la critique cachée.",
+     "Analyse l’efficacité."
     ],
     "answers": [
-     "La réponse à la question, l'ordre du plan, les citations analysées, la langue.",
-     "Parce qu'une annonce non suivie casse la cohérence de la copie.",
-     "On ajoute immédiatement l'explication qui relie la citation à l'observation.",
-     "Avec des symboles rapides, critère par critère, sans tout réécrire.",
-     "Il repère les fautes récurrentes et oriente les révisions."
+     "Montesquieu",
+     "un voyageur persan",
+     "l’étrangeté de ce qui semble normal",
+     "la censure",
+     "le conte philosophique"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l11": {
+   "fr": {
+    "title": "L’utopie",
+    "theory": "L’utopie décrit une société idéale, souvent sur une île inaccessible, pour critiquer la société réelle. Thomas More invente le mot (« Utopia », 1516). Voltaire décrit l’Eldorado dans « Candide ».",
+    "sample": "Dans l’Eldorado, il n’y a ni prisons ni procès, et l’or est sans valeur.",
+    "worked": "L’absence de prisons et de cupidité critique implicitement la société européenne.",
+    "exercises": [
+     "Qu’est-ce qu’une utopie ?",
+     "Présente l’Eldorado.",
+     "Que critique l’utopie ?",
+     "Qui a inventé le mot ?",
+     "Compare utopie et dystopie."
+    ],
+    "test": [
+     "Que décrit une utopie ?",
+     "Où se situe souvent l’utopie ?",
+     "Qui a écrit « Utopia » ?",
+     "Que vaut l’or dans l’Eldorado ?",
+     "Que critique l’Eldorado ?"
+    ],
+    "steps": [
+     "Décris la société idéale.",
+     "Compare avec la société réelle.",
+     "Pour finir : Dégage la critique."
+    ],
+    "answers": [
+     "une société idéale",
+     "sur une île inaccessible",
+     "Thomas More",
+     "rien",
+     "la cupidité européenne"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l12": {
+   "fr": {
+    "title": "La dissertation littéraire",
+    "theory": "La dissertation discute une question littéraire en s’appuyant sur les œuvres. On analyse le sujet, on formule une problématique et on construit un plan dialectique (thèse, antithèse, synthèse) ou thématique. Les exemples sont précis et analysés.",
+    "sample": "Sujet : « La littérature d’idées doit-elle divertir pour convaincre ? »",
+    "worked": "Plan : I. Le divertissement sert la persuasion (apologue). II. Certaines œuvres convainquent par la rigueur. III. Le plaisir et la réflexion se conjuguent.",
+    "exercises": [
+     "Analyse les mots-clés d’un sujet.",
+     "Formule une problématique.",
+     "Construis un plan dialectique.",
+     "Trouve deux exemples précis.",
+     "Rédige un paragraphe argumenté."
+    ],
+    "test": [
+     "Sur quoi s’appuie la dissertation ?",
+     "Qu’est-ce qu’un plan dialectique ?",
+     "Que faut-il analyser d’abord ?",
+     "Comment doivent être les exemples ?",
+     "Qu’est-ce qu’une synthèse ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Formule la problématique.",
+     "Ensuite : Construis le plan.",
+     "Choisis les exemples."
+    ],
+    "answers": [
+     "sur les œuvres",
+     "thèse, antithèse, synthèse",
+     "le sujet",
+     "précis et analysés",
+     "un dépassement des deux positions"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l13": {
+   "fr": {
+    "title": "Le récit médiéval et la naissance du roman",
+    "theory": "Le mot « roman » désigne d’abord un récit en langue romane (et non en latin). Les romans de chevalerie (Chrétien de Troyes) et « Tristan et Iseut » racontent l’amour et les aventures. La prose remplace progressivement le vers.",
+    "sample": "« Tristan et Iseut » boivent par erreur un philtre d’amour.",
+    "worked": "Le philtre symbolise une passion fatale, plus forte que la loi et la raison.",
+    "exercises": [
+     "D’où vient le mot « roman » ?",
+     "Résume « Tristan et Iseut ».",
+     "Explique pourquoi la passion de Tristan est fatale.",
+     "Compare vers et prose médiévaux.",
+     "Présente un roman de Chrétien de Troyes."
+    ],
+    "test": [
+     "Que signifie d’abord « roman » ?",
+     "Que boivent Tristan et Iseut ?",
+     "Que symbolise le philtre ?",
+     "Qui écrit des romans de chevalerie ?",
+     "Que remplace la prose ?"
+    ],
+    "steps": [
+     "D’abord : Situe le récit.",
+     "Ensuite : Repère les thèmes.",
+     "Analyse les symboles."
+    ],
+    "answers": [
+     "un récit en langue romane",
+     "un philtre d’amour",
+     "une passion fatale",
+     "Chrétien de Troyes",
+     "le vers"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l14": {
+   "fr": {
+    "title": "Le roman et la société : Madame de La Fayette à Balzac",
+    "theory": "« La Princesse de Clèves » (1678) de Madame de La Fayette ouvre le roman d’analyse psychologique. Au XIXe siècle, Balzac fait du roman un tableau de la société. Le roman montre l’individu face aux codes sociaux.",
+    "sample": "La princesse de Clèves avoue à son mari qu’elle aime un autre homme, sans jamais céder à cette passion.",
+    "worked": "L’aveu montre le conflit entre la passion et la vertu : c’est le cœur du roman d’analyse.",
+    "exercises": [
+     "Présente « La Princesse de Clèves ».",
+     "Qu’est-ce qu’un roman d’analyse ?",
+     "Analyse la scène de l’aveu.",
+     "Présente un roman de Balzac.",
+     "Compare les deux approches."
+    ],
+    "test": [
+     "Qui a écrit « La Princesse de Clèves » ?",
+     "En quelle année ?",
+     "Qu’avoue la princesse ?",
+     "Quel conflit montre l’aveu ?",
+     "Que fait Balzac du roman ?"
+    ],
+    "steps": [
+     "D’abord : Situe le roman.",
+     "Ensuite : Repère le conflit.",
+     "Analyse le personnage."
+    ],
+    "answers": [
+     "Madame de La Fayette",
+     "1678",
+     "qu’elle aime un autre homme",
+     "la passion contre la vertu",
+     "un tableau de la société"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l15": {
+   "fr": {
+    "title": "Le récit de soi et le récit d’enquête",
+    "theory": "Au XXe et au XXIe siècle, le récit explore l’identité et la mémoire : autobiographie (Sarraute, « Enfance »), autofiction, récit d’enquête familial (Ernaux, Modiano). La frontière entre fiction et réel devient floue.",
+    "sample": "Annie Ernaux, dans « La Place », raconte la vie de son père avec une « écriture plate ».",
+    "worked": "L’écriture sans effets refuse de juger : elle restitue la condition sociale du père avec exactitude.",
+    "exercises": [
+     "Présente « Enfance » de Sarraute.",
+     "Qu’est-ce que l’écriture plate ?",
+     "Qu’est-ce qu’un récit d’enquête ?",
+     "Présente un roman de Modiano.",
+     "Compare autobiographie et autofiction."
+    ],
+    "test": [
+     "Qui a écrit « La Place » ?",
+     "De qui raconte-t-elle la vie ?",
+     "Qu’est-ce que l’« écriture plate » ?",
+     "Qui a écrit « Enfance » ?",
+     "Que devient la frontière fiction/réel ?"
+    ],
+    "steps": [
+     "D’abord : Repère la forme.",
+     "Ensuite : Repère le projet.",
+     "Pour finir : Analyse l’écriture."
+    ],
+    "answers": [
+     "Annie Ernaux",
+     "de son père",
+     "une écriture sans effets",
+     "Nathalie Sarraute",
+     "floue"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l16": {
+   "fr": {
+    "title": "Le personnage et ses représentations",
+    "theory": "Le personnage romanesque peut être héroïque, ordinaire, monstrueux ou absent. Le roman interroge l’identité, la liberté et la place dans la société. Les parcours associés croisent les œuvres pour étudier une figure (le personnage en marge, la jeunesse…).",
+    "sample": "Manon Lescaut fascine et trouble : est-elle victime ou coupable ?",
+    "worked": "L’ambiguïté du personnage nourrit l’interprétation et invite le lecteur à juger par lui-même.",
+    "exercises": [
+     "Analyse un personnage ambigu.",
+     "Présente un personnage en marge.",
+     "Compare deux héros de siècles différents.",
+     "Analyse le regard du narrateur sur un personnage.",
+     "Écris le portrait d’un personnage ambigu."
+    ],
+    "test": [
+     "Cite un type de personnage.",
+     "Que pose l’ambiguïté de Manon ?",
+     "Qu’interroge le roman ?",
+     "Qu’est-ce qu’un parcours associé ?",
+     "À qui revient le jugement ?"
+    ],
+    "steps": [
+     "Repère les caractéristiques.",
+     "Analyse le regard porté.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "le personnage ordinaire",
+     "victime ou coupable",
+     "l’identité et la liberté",
+     "un groupement de textes autour d’une œuvre",
+     "au lecteur"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l17": {
+   "fr": {
+    "title": "L’explication linéaire",
+    "theory": "L’explication linéaire suit le texte de près, mouvement par mouvement. On présente le texte, on le lit, on formule un projet de lecture, puis on analyse chaque passage en reliant procédés et sens. On conclut sur la réponse au projet.",
+    "sample": "Mouvement 1 : l’incipit présente le personnage. Mouvement 2 : l’élément perturbateur. Mouvement 3 : la réaction.",
+    "worked": "Découper en mouvements aide à suivre la progression du texte et à éviter la paraphrase.",
+    "exercises": [
+     "Découpe un texte en mouvements.",
+     "Formule un projet de lecture.",
+     "Analyse une phrase en détail.",
+     "Relie procédé et interprétation.",
+     "Rédige une conclusion d’explication."
+    ],
+    "test": [
+     "Comment suit-on le texte ?",
+     "Qu’est-ce qu’un mouvement ?",
+     "Que formule-t-on avant l’analyse ?",
+     "Que relie-t-on ?",
+     "Pourquoi découper ?"
+    ],
+    "steps": [
+     "D’abord : Présente le texte.",
+     "Découpe en mouvements.",
+     "Analyse chaque mouvement.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "ligne à ligne, mouvement par mouvement",
+     "une étape de la progression du texte",
+     "un projet de lecture",
+     "procédés et sens",
+     "pour suivre la progression"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l18": {
+   "fr": {
+    "title": "Le roman contemporain",
+    "theory": "Le roman du XXIe siècle aborde des sujets actuels : l’écologie, les migrations, le numérique, la mémoire des violences. Il mélange les genres et les formes (fragments, documents, récits croisés).",
+    "sample": "Un roman alterne les voix de trois personnages et des extraits d’articles de presse.",
+    "worked": "Les voix croisées et les documents multiplient les points de vue et brouillent la frontière entre fiction et réel.",
+    "exercises": [
+     "Présente un roman contemporain.",
+     "Analyse une structure en voix croisées.",
+     "Pourquoi insérer des documents ?",
+     "Quels thèmes aborde le roman actuel ?",
+     "Écris un fragment de récit à deux voix."
+    ],
+    "test": [
+     "Cite un thème du roman contemporain.",
+     "Que mélange-t-il ?",
+     "Que multiplient les voix croisées ?",
+     "Pourquoi insérer des articles ?",
+     "Qu’est-ce qu’un fragment ?"
+    ],
+    "steps": [
+     "Repère la structure.",
+     "Ensuite : Repère les voix.",
+     "Interprète le choix formel."
+    ],
+    "answers": [
+     "l’écologie",
+     "les genres et les formes",
+     "les points de vue",
+     "pour brouiller fiction et réel",
+     "un court passage discontinu"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l19": {
+   "fr": {
+    "title": "La crise du personnage et du langage au théâtre",
+    "theory": "Au XXe siècle, Ionesco, Beckett et Koltès remettent en cause le personnage et le langage. Les dialogues tournent à vide, les personnages perdent leur identité. Le théâtre exprime l’absurde ou la difficulté de communiquer.",
+    "sample": "« La Cantatrice chauve » : les Smith et les Martin échangent des phrases de manuel de conversation.",
+    "worked": "Les répliques absurdes montrent l’usure du langage et la vacuité des relations sociales.",
+    "exercises": [
+     "Analyse un dialogue absurde.",
+     "Qu’est-ce que l’antithéâtre ?",
+     "Présente Koltès.",
+     "Montre la crise du personnage.",
+     "Écris une scène où le langage dérape."
+    ],
+    "test": [
+     "Qui a écrit « La Cantatrice chauve » ?",
+     "Que montrent les répliques absurdes ?",
+     "Que remettent en cause ces auteurs ?",
+     "Cite un dramaturge contemporain.",
+     "Qu’exprime le théâtre de l’absurde ?"
+    ],
+    "steps": [
+     "Repère le dysfonctionnement.",
+     "Ensuite : Analyse le langage.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Ionesco",
+     "l’usure du langage",
+     "le personnage et le langage",
+     "Koltès",
+     "l’absurdité de l’existence"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l20": {
+   "fr": {
+    "title": "Le monologue et la délibération",
+    "theory": "Le monologue fait entendre les pensées d’un personnage seul. Il exprime souvent une délibération : le personnage hésite entre deux choix. Les stances de Rodrigue (« Le Cid ») en sont un modèle.",
+    "sample": "« Percé jusques au fond du cœur / D’une atteinte imprévue aussi bien que mortelle » (Rodrigue).",
+    "worked": "Rodrigue exprime sa douleur et pèse amour et honneur : le monologue rend visible le conflit intérieur.",
+    "exercises": [
+     "Analyse les stances de Rodrigue.",
+     "Qu’est-ce qu’une délibération ?",
+     "Montre la double énonciation du monologue.",
+     "Compare un monologue tragique et comique.",
+     "Écris un monologue de délibération."
+    ],
+    "test": [
+     "Qu’exprime le monologue ?",
+     "Qui prononce les stances du « Cid » ?",
+     "Entre quoi hésite Rodrigue ?",
+     "Qu’est-ce que la délibération ?",
+     "Pourquoi le monologue est-il théâtral ?"
+    ],
+    "steps": [
+     "Repère les deux options.",
+     "Ensuite : Suis l’hésitation.",
+     "Analyse la décision."
+    ],
+    "answers": [
+     "les pensées d’un personnage seul",
+     "Rodrigue",
+     "l’amour et l’honneur",
+     "l’hésitation entre deux choix",
+     "il rend visible le conflit intérieur"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l21": {
+   "fr": {
+    "title": "Le pouvoir et la parole au théâtre",
+    "theory": "Le théâtre met en scène le pouvoir : rois, tyrans, manipulateurs. La parole est une arme : elle séduit, manipule, ordonne. Tartuffe manipule Orgon ; Lorenzo, chez Musset, se perd dans le mensonge.",
+    "sample": "Tartuffe convainc Orgon de chasser son propre fils.",
+    "worked": "La parole hypocrite de Tartuffe renverse l’ordre familial : le manipulateur prend le pouvoir.",
+    "exercises": [
+     "Analyse une scène de manipulation.",
+     "Présente « Lorenzaccio ».",
+     "Montre la parole comme arme.",
+     "Compare deux figures de pouvoir.",
+     "Écris un dialogue de manipulation."
+    ],
+    "test": [
+     "Qui manipule Orgon ?",
+     "Qui a écrit « Lorenzaccio » ?",
+     "Que fait la parole au théâtre ?",
+     "Que provoque Tartuffe dans la famille ?",
+     "Cite une figure de pouvoir."
+    ],
+    "steps": [
+     "Repère le rapport de force.",
+     "Ensuite : Analyse la parole.",
+     "Pour finir : Interprète."
+    ],
+    "answers": [
+     "Tartuffe",
+     "Musset",
+     "elle séduit, manipule, ordonne",
+     "il renverse l’ordre familial",
+     "le tyran"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l22": {
+   "fr": {
+    "title": "Le comique et ses fonctions",
+    "theory": "Le comique peut divertir, critiquer, ou être grinçant. La farce, la comédie de mœurs, la comédie de caractère et le théâtre contemporain utilisent le rire pour révéler des vérités. Le rire peut aussi être mêlé de malaise.",
+    "sample": "Dans « Le Malade imaginaire », Argan veut marier sa fille à un médecin pour être soigné gratuitement.",
+    "worked": "Le comique de caractère révèle l’égoïsme d’Argan et critique la médecine de l’époque.",
+    "exercises": [
+     "Classe les types de comique.",
+     "Analyse une scène du « Malade imaginaire ».",
+     "Qu’est-ce qu’un rire grinçant ?",
+     "Compare farce et comédie de mœurs.",
+     "Écris une scène comique critique."
+    ],
+    "test": [
+     "Qui a écrit « Le Malade imaginaire » ?",
+     "Que veut Argan ?",
+     "Que révèle ce comique ?",
+     "Que critique Molière ici ?",
+     "Le rire peut-il gêner ?"
+    ],
+    "steps": [
+     "D’abord : Repère le comique.",
+     "Ensuite : Classe-le.",
+     "Pour finir : Dis sa fonction."
+    ],
+    "answers": [
+     "Molière",
+     "marier sa fille à un médecin",
+     "l’égoïsme d’Argan",
+     "la médecine",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l23": {
+   "fr": {
+    "title": "L’œuvre intégrale et son parcours",
+    "theory": "En première, on étudie des œuvres intégrales et un parcours associé (groupement de textes). On construit une lecture d’ensemble : structure, personnages, thèmes, enjeux. Le carnet de lecture garde une trace des analyses.",
+    "sample": "Œuvre : « Le Malade imaginaire ». Parcours : « Spectacle et comédie ».",
+    "worked": "Le parcours relie la pièce à d’autres textes sur le spectacle : il éclaire la place de la musique et du ballet.",
+    "exercises": [
+     "Fais le plan d’une œuvre intégrale.",
+     "Résume chaque acte.",
+     "Choisis trois textes pour un parcours.",
+     "Tiens un carnet de lecture.",
+     "Présente l’œuvre à l’oral."
+    ],
+    "test": [
+     "Qu’étudie-t-on en première en plus de l’œuvre ?",
+     "Que contient une lecture d’ensemble ?",
+     "À quoi sert le carnet ?",
+     "Quel parcours pour l’exemple ?",
+     "Pourquoi relier les textes ?"
+    ],
+    "steps": [
+     "D’abord : Lis l’œuvre.",
+     "Repère la structure.",
+     "Construis le parcours.",
+     "Pour finir : Note les analyses."
+    ],
+    "answers": [
+     "un parcours associé",
+     "structure, personnages, thèmes, enjeux",
+     "à garder une trace",
+     "« Spectacle et comédie »",
+     "pour éclairer l’œuvre"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l24": {
+   "fr": {
+    "title": "La langue au service de l’analyse",
+    "theory": "L’analyse littéraire s’appuie sur la grammaire : valeurs des temps, modes, types de phrases, subordination, négation, interrogation. Expliquer un fait de langue permet de justifier une interprétation.",
+    "sample": "« Je ne vous hais point. » (Chimène) : la litote dit l’amour par une négation.",
+    "worked": "La négation « ne… point » appliquée à « haïr » suggère le contraire : Chimène avoue son amour sans le dire.",
+    "exercises": [
+     "Analyse une négation.",
+     "Analyse la valeur d’un temps.",
+     "Analyse une interrogation.",
+     "Analyse une subordonnée dans un poème.",
+     "Relie un fait de langue à une interprétation."
+    ],
+    "test": [
+     "Sur quoi s’appuie l’analyse ?",
+     "Figure de « Je ne vous hais point » ?",
+     "Que suggère la négation ?",
+     "Qui prononce cette réplique ?",
+     "Pourquoi analyser un fait de langue ?"
+    ],
+    "steps": [
+     "Repère le fait de langue.",
+     "Ensuite : Nomme-le attentivement tout ton travail.",
+     "Pour finir : Explique son effet."
+    ],
+    "answers": [
+     "sur la grammaire",
+     "une litote",
+     "le contraire, l’amour",
+     "Chimène",
+     "pour justifier une interprétation"
     ]
    }
   }
- },
- "version": "8b33d55aa30698bdf3ce4bbf3c66e5e87928182cf5e0343ee5651ad1131bf8f3"
+ }
 }

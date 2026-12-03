@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S1",
+ "version": "0e2c7e44d3dd5349527cc964ff94bb73e6566af8479daa87f588e352aea07b19",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010): Chimica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Chimica · Classe prima liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Struttura della materia",
+   "keys": [
+    "eu-year-it-medium-s1-l01",
+    "eu-year-it-medium-s1-l02",
+    "eu-year-it-medium-s1-l03",
+    "eu-year-it-medium-s1-l04",
+    "eu-year-it-medium-s1-l05",
+    "eu-year-it-medium-s1-l06",
+    "eu-year-it-medium-s1-l07",
+    "eu-year-it-medium-s1-l08"
+   ]
+  },
+  {
+   "title": "Sostanze e reazioni",
+   "keys": [
+    "eu-year-it-medium-s1-l09",
+    "eu-year-it-medium-s1-l10",
+    "eu-year-it-medium-s1-l11",
+    "eu-year-it-medium-s1-l12",
+    "eu-year-it-medium-s1-l13",
+    "eu-year-it-medium-s1-l14",
+    "eu-year-it-medium-s1-l15",
+    "eu-year-it-medium-s1-l16"
+   ]
+  },
+  {
+   "title": "Gas e energetica",
+   "keys": [
+    "eu-year-it-medium-s1-l17",
+    "eu-year-it-medium-s1-l18",
+    "eu-year-it-medium-s1-l19",
+    "eu-year-it-medium-s1-l20",
+    "eu-year-it-medium-s1-l21",
+    "eu-year-it-medium-s1-l22",
+    "eu-year-it-medium-s1-l23",
+    "eu-year-it-medium-s1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s1-l01": {
+   "it": {
+    "title": "L’atomo e le sue componenti",
+    "theory": "La disciplina della Chimica studia l’atomo e le sue componenti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’atomo e le sue componenti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’atomo e le sue componenti nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’atomo e le sue componenti nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’atomo e le sue componenti e il suo ruolo nella disciplina. (L’atomo e le sue componenti)",
+     "Quali sono le caratteristiche principali di L’atomo e le sue componenti che si devono ricordare? (L’atomo e le sue componenti)",
+     "Cita un esempio concreto di L’atomo e le sue componenti nello studio della disciplina. (L’atomo e le sue componenti)",
+     "Perché L’atomo e le sue componenti è importante? Rispondi in una frase chiara. (L’atomo e le sue componenti)",
+     "Indica con quali parole chiave si può descrivere L’atomo e le sue componenti e il suo concetto. (L’atomo e le sue componenti)"
+    ],
+    "test": [
+     "Cosa si intende per L’atomo e le sue componenti nel linguaggio della disciplina? (L’atomo e le sue componenti)",
+     "Quale frase definisce correttamente L’atomo e le sue componenti tra le seguenti? (L’atomo e le sue componenti)",
+     "Come si applica L’atomo e le sue componenti in un esempio concreto di studio? (L’atomo e le sue componenti)",
+     "Quale passaggio è essenziale quando si lavora con L’atomo e le sue componenti? (L’atomo e le sue componenti)",
+     "Racconta in due battute il motivo per cui L’atomo e le sue componenti ha un ruolo centrale. (L’atomo e le sue componenti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’atomo e le sue componenti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’atomo e le sue componenti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’atomo e le sue componenti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’atomo e le sue componenti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’atomo e le sue componenti",
+     "proprietà di L’atomo e le sue componenti",
+     "esempio di L’atomo e le sue componenti",
+     "importanza di L’atomo e le sue componenti",
+     "verifica di L’atomo e le sue componenti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l02": {
+   "it": {
+    "title": "La configurazione elettronica",
+    "theory": "La disciplina della Chimica studia la configurazione elettronica con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la configurazione elettronica, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la configurazione elettronica nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la configurazione elettronica nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La configurazione elettronica e il suo ruolo nella disciplina. (La configurazione elettronica)",
+     "Quali sono le caratteristiche principali di La configurazione elettronica che si devono ricordare? (La configurazione elettronica)",
+     "Cita un esempio concreto di La configurazione elettronica nello studio della disciplina. (La configurazione elettronica)",
+     "Perché La configurazione elettronica è importante? Rispondi in una frase chiara. (La configurazione elettronica)",
+     "Indica con quali parole chiave si può descrivere La configurazione elettronica e il suo concetto. (La configurazione elettronica)"
+    ],
+    "test": [
+     "Cosa si intende per La configurazione elettronica nel linguaggio della disciplina? (La configurazione elettronica)",
+     "Quale frase definisce correttamente La configurazione elettronica tra le seguenti? (La configurazione elettronica)",
+     "Come si applica La configurazione elettronica in un esempio concreto di studio? (La configurazione elettronica)",
+     "Quale passaggio è essenziale quando si lavora con La configurazione elettronica? (La configurazione elettronica)",
+     "Racconta in due battute il motivo per cui La configurazione elettronica ha un ruolo centrale. (La configurazione elettronica)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La configurazione elettronica e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La configurazione elettronica al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La configurazione elettronica.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La configurazione elettronica e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La configurazione elettronica",
+     "proprietà di La configurazione elettronica",
+     "esempio di La configurazione elettronica",
+     "importanza di La configurazione elettronica",
+     "verifica di La configurazione elettronica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l03": {
+   "it": {
+    "title": "La tavola periodica",
+    "theory": "La disciplina della Chimica studia la tavola periodica con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la tavola periodica, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la tavola periodica nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la tavola periodica nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La tavola periodica e il suo ruolo nella disciplina. (La tavola periodica)",
+     "Quali sono le caratteristiche principali di La tavola periodica che si devono ricordare? (La tavola periodica)",
+     "Cita un esempio concreto di La tavola periodica nello studio della disciplina. (La tavola periodica)",
+     "Perché La tavola periodica è importante? Rispondi in una frase chiara. (La tavola periodica)",
+     "Indica con quali parole chiave si può descrivere La tavola periodica e il suo concetto. (La tavola periodica)"
+    ],
+    "test": [
+     "Cosa si intende per La tavola periodica nel linguaggio della disciplina? (La tavola periodica)",
+     "Quale frase definisce correttamente La tavola periodica tra le seguenti? (La tavola periodica)",
+     "Come si applica La tavola periodica in un esempio concreto di studio? (La tavola periodica)",
+     "Quale passaggio è essenziale quando si lavora con La tavola periodica? (La tavola periodica)",
+     "Racconta in due battute il motivo per cui La tavola periodica ha un ruolo centrale. (La tavola periodica)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La tavola periodica e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La tavola periodica al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La tavola periodica.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La tavola periodica e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La tavola periodica",
+     "proprietà di La tavola periodica",
+     "esempio di La tavola periodica",
+     "importanza di La tavola periodica",
+     "verifica di La tavola periodica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l04": {
+   "it": {
+    "title": "I periodi e le proprietà",
+    "theory": "La disciplina della Chimica studia i periodi e le proprietà con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i periodi e le proprietà, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i periodi e le proprietà nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i periodi e le proprietà nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I periodi e le proprietà e il suo ruolo nella disciplina. (I periodi e le proprietà)",
+     "Quali sono le caratteristiche principali di I periodi e le proprietà che si devono ricordare? (I periodi e le proprietà)",
+     "Cita un esempio concreto di I periodi e le proprietà nello studio della disciplina. (I periodi e le proprietà)",
+     "Perché I periodi e le proprietà è importante? Rispondi in una frase chiara. (I periodi e le proprietà)",
+     "Indica con quali parole chiave si può descrivere I periodi e le proprietà e il suo concetto. (I periodi e le proprietà)"
+    ],
+    "test": [
+     "Cosa si intende per I periodi e le proprietà nel linguaggio della disciplina? (I periodi e le proprietà)",
+     "Quale frase definisce correttamente I periodi e le proprietà tra le seguenti? (I periodi e le proprietà)",
+     "Come si applica I periodi e le proprietà in un esempio concreto di studio? (I periodi e le proprietà)",
+     "Quale passaggio è essenziale quando si lavora con I periodi e le proprietà? (I periodi e le proprietà)",
+     "Racconta in due battute il motivo per cui I periodi e le proprietà ha un ruolo centrale. (I periodi e le proprietà)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I periodi e le proprietà e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I periodi e le proprietà al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I periodi e le proprietà.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I periodi e le proprietà e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I periodi e le proprietà",
+     "proprietà di I periodi e le proprietà",
+     "esempio di I periodi e le proprietà",
+     "importanza di I periodi e le proprietà",
+     "verifica di I periodi e le proprietà"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l05": {
+   "it": {
+    "title": "L’elettronegativitas",
+    "theory": "La disciplina della Chimica studia l’elettronegativitas con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’elettronegativitas, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’elettronegativitas nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’elettronegativitas nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’elettronegativitas e il suo ruolo nella disciplina. (L’elettronegativitas)",
+     "Quali sono le caratteristiche principali di L’elettronegativitas che si devono ricordare? (L’elettronegativitas)",
+     "Cita un esempio concreto di L’elettronegativitas nello studio della disciplina. (L’elettronegativitas)",
+     "Perché L’elettronegativitas è importante? Rispondi in una frase chiara. (L’elettronegativitas)",
+     "Indica con quali parole chiave si può descrivere L’elettronegativitas e il suo concetto. (L’elettronegativitas)"
+    ],
+    "test": [
+     "Cosa si intende per L’elettronegativitas nel linguaggio della disciplina? (L’elettronegativitas)",
+     "Quale frase definisce correttamente L’elettronegativitas tra le seguenti? (L’elettronegativitas)",
+     "Come si applica L’elettronegativitas in un esempio concreto di studio? (L’elettronegativitas)",
+     "Quale passaggio è essenziale quando si lavora con L’elettronegativitas? (L’elettronegativitas)",
+     "Racconta in due battute il motivo per cui L’elettronegativitas ha un ruolo centrale. (L’elettronegativitas)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’elettronegativitas e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’elettronegativitas al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’elettronegativitas.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’elettronegativitas e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’elettronegativitas",
+     "proprietà di L’elettronegativitas",
+     "esempio di L’elettronegativitas",
+     "importanza di L’elettronegativitas",
+     "verifica di L’elettronegativitas"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l06": {
+   "it": {
+    "title": "I legami chimici",
+    "theory": "La disciplina della Chimica studia i legami chimici con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i legami chimici, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i legami chimici nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i legami chimici nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I legami chimici e il suo ruolo nella disciplina. (I legami chimici)",
+     "Quali sono le caratteristiche principali di I legami chimici che si devono ricordare? (I legami chimici)",
+     "Cita un esempio concreto di I legami chimici nello studio della disciplina. (I legami chimici)",
+     "Perché I legami chimici è importante? Rispondi in una frase chiara. (I legami chimici)",
+     "Indica con quali parole chiave si può descrivere I legami chimici e il suo concetto. (I legami chimici)"
+    ],
+    "test": [
+     "Cosa si intende per I legami chimici nel linguaggio della disciplina? (I legami chimici)",
+     "Quale frase definisce correttamente I legami chimici tra le seguenti? (I legami chimici)",
+     "Come si applica I legami chimici in un esempio concreto di studio? (I legami chimici)",
+     "Quale passaggio è essenziale quando si lavora con I legami chimici? (I legami chimici)",
+     "Racconta in due battute il motivo per cui I legami chimici ha un ruolo centrale. (I legami chimici)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I legami chimici e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I legami chimici al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I legami chimici.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I legami chimici e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I legami chimici",
+     "proprietà di I legami chimici",
+     "esempio di I legami chimici",
+     "importanza di I legami chimici",
+     "verifica di I legami chimici"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l07": {
+   "it": {
+    "title": "La geometria delle molecole",
+    "theory": "La disciplina della Chimica studia la geometria delle molecole con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la geometria delle molecole, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la geometria delle molecole nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la geometria delle molecole nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La geometria delle molecole e il suo ruolo nella disciplina. (La geometria delle molecole)",
+     "Quali sono le caratteristiche principali di La geometria delle molecole che si devono ricordare? (La geometria delle molecole)",
+     "Cita un esempio concreto di La geometria delle molecole nello studio della disciplina. (La geometria delle molecole)",
+     "Perché La geometria delle molecole è importante? Rispondi in una frase chiara. (La geometria delle molecole)",
+     "Indica con quali parole chiave si può descrivere La geometria delle molecole e il suo concetto. (La geometria delle molecole)"
+    ],
+    "test": [
+     "Cosa si intende per La geometria delle molecole nel linguaggio della disciplina? (La geometria delle molecole)",
+     "Quale frase definisce correttamente La geometria delle molecole tra le seguenti? (La geometria delle molecole)",
+     "Come si applica La geometria delle molecole in un esempio concreto di studio? (La geometria delle molecole)",
+     "Quale passaggio è essenziale quando si lavora con La geometria delle molecole? (La geometria delle molecole)",
+     "Racconta in due battute il motivo per cui La geometria delle molecole ha un ruolo centrale. (La geometria delle molecole)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La geometria delle molecole e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La geometria delle molecole al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La geometria delle molecole.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La geometria delle molecole e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La geometria delle molecole",
+     "proprietà di La geometria delle molecole",
+     "esempio di La geometria delle molecole",
+     "importanza di La geometria delle molecole",
+     "verifica di La geometria delle molecole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l08": {
+   "it": {
+    "title": "La stechiometria e la massa",
+    "theory": "La disciplina della Chimica studia la stechiometria e la massa con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la stechiometria e la massa, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la stechiometria e la massa nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la stechiometria e la massa nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La stechiometria e la massa e il suo ruolo nella disciplina. (La stechiometria e la massa)",
+     "Quali sono le caratteristiche principali di La stechiometria e la massa che si devono ricordare? (La stechiometria e la massa)",
+     "Cita un esempio concreto di La stechiometria e la massa nello studio della disciplina. (La stechiometria e la massa)",
+     "Perché La stechiometria e la massa è importante? Rispondi in una frase chiara. (La stechiometria e la massa)",
+     "Indica con quali parole chiave si può descrivere La stechiometria e la massa e il suo concetto. (La stechiometria e la massa)"
+    ],
+    "test": [
+     "Cosa si intende per La stechiometria e la massa nel linguaggio della disciplina? (La stechiometria e la massa)",
+     "Quale frase definisce correttamente La stechiometria e la massa tra le seguenti? (La stechiometria e la massa)",
+     "Come si applica La stechiometria e la massa in un esempio concreto di studio? (La stechiometria e la massa)",
+     "Quale passaggio è essenziale quando si lavora con La stechiometria e la massa? (La stechiometria e la massa)",
+     "Racconta in due battute il motivo per cui La stechiometria e la massa ha un ruolo centrale. (La stechiometria e la massa)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La stechiometria e la massa e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La stechiometria e la massa al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La stechiometria e la massa.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La stechiometria e la massa e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La stechiometria e la massa",
+     "proprietà di La stechiometria e la massa",
+     "esempio di La stechiometria e la massa",
+     "importanza di La stechiometria e la massa",
+     "verifica di La stechiometria e la massa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l09": {
+   "it": {
+    "title": "Le sostanze e le loro proprietà",
+    "theory": "La disciplina della Chimica studia le sostanze e le loro proprietà con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le sostanze e le loro proprietà, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le sostanze e le loro proprietà nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le sostanze e le loro proprietà nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le sostanze e le loro proprietà e il suo ruolo nella disciplina. (Le sostanze e le loro proprietà)",
+     "Quali sono le caratteristiche principali di Le sostanze e le loro proprietà che si devono ricordare? (Le sostanze e le loro proprietà)",
+     "Cita un esempio concreto di Le sostanze e le loro proprietà nello studio della disciplina. (Le sostanze e le loro proprietà)",
+     "Perché Le sostanze e le loro proprietà è importante? Rispondi in una frase chiara. (Le sostanze e le loro proprietà)",
+     "Indica con quali parole chiave si può descrivere Le sostanze e le loro proprietà e il suo concetto. (Le sostanze e le loro proprietà)"
+    ],
+    "test": [
+     "Cosa si intende per Le sostanze e le loro proprietà nel linguaggio della disciplina? (Le sostanze e le loro proprietà)",
+     "Quale frase definisce correttamente Le sostanze e le loro proprietà tra le seguenti? (Le sostanze e le loro proprietà)",
+     "Come si applica Le sostanze e le loro proprietà in un esempio concreto di studio? (Le sostanze e le loro proprietà)",
+     "Quale passaggio è essenziale quando si lavora con Le sostanze e le loro proprietà? (Le sostanze e le loro proprietà)",
+     "Racconta in due battute il motivo per cui Le sostanze e le loro proprietà ha un ruolo centrale. (Le sostanze e le loro proprietà)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le sostanze e le loro proprietà e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le sostanze e le loro proprietà al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le sostanze e le loro proprietà.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le sostanze e le loro proprietà e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le sostanze e le loro proprietà",
+     "proprietà di Le sostanze e le loro proprietà",
+     "esempio di Le sostanze e le loro proprietà",
+     "importanza di Le sostanze e le loro proprietà",
+     "verifica di Le sostanze e le loro proprietà"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l10": {
+   "it": {
+    "title": "La reazione chimica",
+    "theory": "La disciplina della Chimica studia la reazione chimica con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la reazione chimica, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la reazione chimica nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la reazione chimica nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La reazione chimica e il suo ruolo nella disciplina. (La reazione chimica)",
+     "Quali sono le caratteristiche principali di La reazione chimica che si devono ricordare? (La reazione chimica)",
+     "Cita un esempio concreto di La reazione chimica nello studio della disciplina. (La reazione chimica)",
+     "Perché La reazione chimica è importante? Rispondi in una frase chiara. (La reazione chimica)",
+     "Indica con quali parole chiave si può descrivere La reazione chimica e il suo concetto. (La reazione chimica)"
+    ],
+    "test": [
+     "Cosa si intende per La reazione chimica nel linguaggio della disciplina? (La reazione chimica)",
+     "Quale frase definisce correttamente La reazione chimica tra le seguenti? (La reazione chimica)",
+     "Come si applica La reazione chimica in un esempio concreto di studio? (La reazione chimica)",
+     "Quale passaggio è essenziale quando si lavora con La reazione chimica? (La reazione chimica)",
+     "Racconta in due battute il motivo per cui La reazione chimica ha un ruolo centrale. (La reazione chimica)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La reazione chimica e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La reazione chimica al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La reazione chimica.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La reazione chimica e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La reazione chimica",
+     "proprietà di La reazione chimica",
+     "esempio di La reazione chimica",
+     "importanza di La reazione chimica",
+     "verifica di La reazione chimica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l11": {
+   "it": {
+    "title": "La conservazione della massa",
+    "theory": "La disciplina della Chimica studia la conservazione della massa con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la conservazione della massa, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la conservazione della massa nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la conservazione della massa nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La conservazione della massa e il suo ruolo nella disciplina. (La conservazione della massa)",
+     "Quali sono le caratteristiche principali di La conservazione della massa che si devono ricordare? (La conservazione della massa)",
+     "Cita un esempio concreto di La conservazione della massa nello studio della disciplina. (La conservazione della massa)",
+     "Perché La conservazione della massa è importante? Rispondi in una frase chiara. (La conservazione della massa)",
+     "Indica con quali parole chiave si può descrivere La conservazione della massa e il suo concetto. (La conservazione della massa)"
+    ],
+    "test": [
+     "Cosa si intende per La conservazione della massa nel linguaggio della disciplina? (La conservazione della massa)",
+     "Quale frase definisce correttamente La conservazione della massa tra le seguenti? (La conservazione della massa)",
+     "Come si applica La conservazione della massa in un esempio concreto di studio? (La conservazione della massa)",
+     "Quale passaggio è essenziale quando si lavora con La conservazione della massa? (La conservazione della massa)",
+     "Racconta in due battute il motivo per cui La conservazione della massa ha un ruolo centrale. (La conservazione della massa)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La conservazione della massa e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La conservazione della massa al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La conservazione della massa.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La conservazione della massa e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La conservazione della massa",
+     "proprietà di La conservazione della massa",
+     "esempio di La conservazione della massa",
+     "importanza di La conservazione della massa",
+     "verifica di La conservazione della massa"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l12": {
+   "it": {
+    "title": "Le equazioni di reazione",
+    "theory": "La disciplina della Chimica studia le equazioni di reazione con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le equazioni di reazione, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le equazioni di reazione nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le equazioni di reazione nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le equazioni di reazione e il suo ruolo nella disciplina. (Le equazioni di reazione)",
+     "Quali sono le caratteristiche principali di Le equazioni di reazione che si devono ricordare? (Le equazioni di reazione)",
+     "Cita un esempio concreto di Le equazioni di reazione nello studio della disciplina. (Le equazioni di reazione)",
+     "Perché Le equazioni di reazione è importante? Rispondi in una frase chiara. (Le equazioni di reazione)",
+     "Indica con quali parole chiave si può descrivere Le equazioni di reazione e il suo concetto. (Le equazioni di reazione)"
+    ],
+    "test": [
+     "Cosa si intende per Le equazioni di reazione nel linguaggio della disciplina? (Le equazioni di reazione)",
+     "Quale frase definisce correttamente Le equazioni di reazione tra le seguenti? (Le equazioni di reazione)",
+     "Come si applica Le equazioni di reazione in un esempio concreto di studio? (Le equazioni di reazione)",
+     "Quale passaggio è essenziale quando si lavora con Le equazioni di reazione? (Le equazioni di reazione)",
+     "Racconta in due battute il motivo per cui Le equazioni di reazione ha un ruolo centrale. (Le equazioni di reazione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le equazioni di reazione e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le equazioni di reazione al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le equazioni di reazione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le equazioni di reazione e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le equazioni di reazione",
+     "proprietà di Le equazioni di reazione",
+     "esempio di Le equazioni di reazione",
+     "importanza di Le equazioni di reazione",
+     "verifica di Le equazioni di reazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l13": {
+   "it": {
+    "title": "La stechiometria e le proporzioni",
+    "theory": "La disciplina della Chimica studia la stechiometria e le proporzioni con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la stechiometria e le proporzioni, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la stechiometria e le proporzioni nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la stechiometria e le proporzioni nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La stechiometria e le proporzioni e il suo ruolo nella disciplina. (La stechiometria e le proporzioni)",
+     "Quali sono le caratteristiche principali di La stechiometria e le proporzioni che si devono ricordare? (La stechiometria e le proporzioni)",
+     "Cita un esempio concreto di La stechiometria e le proporzioni nello studio della disciplina. (La stechiometria e le proporzioni)",
+     "Perché La stechiometria e le proporzioni è importante? Rispondi in una frase chiara. (La stechiometria e le proporzioni)",
+     "Indica con quali parole chiave si può descrivere La stechiometria e le proporzioni e il suo concetto. (La stechiometria e le proporzioni)"
+    ],
+    "test": [
+     "Cosa si intende per La stechiometria e le proporzioni nel linguaggio della disciplina? (La stechiometria e le proporzioni)",
+     "Quale frase definisce correttamente La stechiometria e le proporzioni tra le seguenti? (La stechiometria e le proporzioni)",
+     "Come si applica La stechiometria e le proporzioni in un esempio concreto di studio? (La stechiometria e le proporzioni)",
+     "Quale passaggio è essenziale quando si lavora con La stechiometria e le proporzioni? (La stechiometria e le proporzioni)",
+     "Racconta in due battute il motivo per cui La stechiometria e le proporzioni ha un ruolo centrale. (La stechiometria e le proporzioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La stechiometria e le proporzioni e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La stechiometria e le proporzioni al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La stechiometria e le proporzioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La stechiometria e le proporzioni e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La stechiometria e le proporzioni",
+     "proprietà di La stechiometria e le proporzioni",
+     "esempio di La stechiometria e le proporzioni",
+     "importanza di La stechiometria e le proporzioni",
+     "verifica di La stechiometria e le proporzioni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l14": {
+   "it": {
+    "title": "Le soluzioni e la concentrazione",
+    "theory": "La disciplina della Chimica studia le soluzioni e la concentrazione con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le soluzioni e la concentrazione, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le soluzioni e la concentrazione nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le soluzioni e la concentrazione nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le soluzioni e la concentrazione e il suo ruolo nella disciplina. (Le soluzioni e la concentrazione)",
+     "Quali sono le caratteristiche principali di Le soluzioni e la concentrazione che si devono ricordare? (Le soluzioni e la concentrazione)",
+     "Cita un esempio concreto di Le soluzioni e la concentrazione nello studio della disciplina. (Le soluzioni e la concentrazione)",
+     "Perché Le soluzioni e la concentrazione è importante? Rispondi in una frase chiara. (Le soluzioni e la concentrazione)",
+     "Indica con quali parole chiave si può descrivere Le soluzioni e la concentrazione e il suo concetto. (Le soluzioni e la concentrazione)"
+    ],
+    "test": [
+     "Cosa si intende per Le soluzioni e la concentrazione nel linguaggio della disciplina? (Le soluzioni e la concentrazione)",
+     "Quale frase definisce correttamente Le soluzioni e la concentrazione tra le seguenti? (Le soluzioni e la concentrazione)",
+     "Come si applica Le soluzioni e la concentrazione in un esempio concreto di studio? (Le soluzioni e la concentrazione)",
+     "Quale passaggio è essenziale quando si lavora con Le soluzioni e la concentrazione? (Le soluzioni e la concentrazione)",
+     "Racconta in due battute il motivo per cui Le soluzioni e la concentrazione ha un ruolo centrale. (Le soluzioni e la concentrazione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le soluzioni e la concentrazione e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le soluzioni e la concentrazione al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le soluzioni e la concentrazione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le soluzioni e la concentrazione e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le soluzioni e la concentrazione",
+     "proprietà di Le soluzioni e la concentrazione",
+     "esempio di Le soluzioni e la concentrazione",
+     "importanza di Le soluzioni e la concentrazione",
+     "verifica di Le soluzioni e la concentrazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l15": {
+   "it": {
+    "title": "Il pH e l’acidità",
+    "theory": "La disciplina della Chimica studia il ph e l’acidità con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il ph e l’acidità, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il ph e l’acidità nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il ph e l’acidità nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il pH e l’acidità e il suo ruolo nella disciplina. (Il pH e l’acidità)",
+     "Quali sono le caratteristiche principali di Il pH e l’acidità che si devono ricordare? (Il pH e l’acidità)",
+     "Cita un esempio concreto di Il pH e l’acidità nello studio della disciplina. (Il pH e l’acidità)",
+     "Perché Il pH e l’acidità è importante? Rispondi in una frase chiara. (Il pH e l’acidità)",
+     "Indica con quali parole chiave si può descrivere Il pH e l’acidità e il suo concetto. (Il pH e l’acidità)"
+    ],
+    "test": [
+     "Cosa si intende per Il pH e l’acidità nel linguaggio della disciplina? (Il pH e l’acidità)",
+     "Quale frase definisce correttamente Il pH e l’acidità tra le seguenti? (Il pH e l’acidità)",
+     "Come si applica Il pH e l’acidità in un esempio concreto di studio? (Il pH e l’acidità)",
+     "Quale passaggio è essenziale quando si lavora con Il pH e l’acidità? (Il pH e l’acidità)",
+     "Racconta in due battute il motivo per cui Il pH e l’acidità ha un ruolo centrale. (Il pH e l’acidità)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il pH e l’acidità e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il pH e l’acidità al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il pH e l’acidità.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il pH e l’acidità e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il pH e l’acidità",
+     "proprietà di Il pH e l’acidità",
+     "esempio di Il pH e l’acidità",
+     "importanza di Il pH e l’acidità",
+     "verifica di Il pH e l’acidità"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l16": {
+   "it": {
+    "title": "Le reazioni acido-base",
+    "theory": "La disciplina della Chimica studia le reazioni acido-base con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le reazioni acido-base, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le reazioni acido-base nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le reazioni acido-base nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le reazioni acido-base e il suo ruolo nella disciplina. (Le reazioni acido-base)",
+     "Quali sono le caratteristiche principali di Le reazioni acido-base che si devono ricordare? (Le reazioni acido-base)",
+     "Cita un esempio concreto di Le reazioni acido-base nello studio della disciplina. (Le reazioni acido-base)",
+     "Perché Le reazioni acido-base è importante? Rispondi in una frase chiara. (Le reazioni acido-base)",
+     "Indica con quali parole chiave si può descrivere Le reazioni acido-base e il suo concetto. (Le reazioni acido-base)"
+    ],
+    "test": [
+     "Cosa si intende per Le reazioni acido-base nel linguaggio della disciplina? (Le reazioni acido-base)",
+     "Quale frase definisce correttamente Le reazioni acido-base tra le seguenti? (Le reazioni acido-base)",
+     "Come si applica Le reazioni acido-base in un esempio concreto di studio? (Le reazioni acido-base)",
+     "Quale passaggio è essenziale quando si lavora con Le reazioni acido-base? (Le reazioni acido-base)",
+     "Racconta in due battute il motivo per cui Le reazioni acido-base ha un ruolo centrale. (Le reazioni acido-base)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le reazioni acido-base e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le reazioni acido-base al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le reazioni acido-base.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le reazioni acido-base e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le reazioni acido-base",
+     "proprietà di Le reazioni acido-base",
+     "esempio di Le reazioni acido-base",
+     "importanza di Le reazioni acido-base",
+     "verifica di Le reazioni acido-base"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l17": {
+   "it": {
+    "title": "I gas e le loro leggi",
+    "theory": "La disciplina della Chimica studia i gas e le loro leggi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i gas e le loro leggi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i gas e le loro leggi nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i gas e le loro leggi nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I gas e le loro leggi e il suo ruolo nella disciplina. (I gas e le loro leggi)",
+     "Quali sono le caratteristiche principali di I gas e le loro leggi che si devono ricordare? (I gas e le loro leggi)",
+     "Cita un esempio concreto di I gas e le loro leggi nello studio della disciplina. (I gas e le loro leggi)",
+     "Perché I gas e le loro leggi è importante? Rispondi in una frase chiara. (I gas e le loro leggi)",
+     "Indica con quali parole chiave si può descrivere I gas e le loro leggi e il suo concetto. (I gas e le loro leggi)"
+    ],
+    "test": [
+     "Cosa si intende per I gas e le loro leggi nel linguaggio della disciplina? (I gas e le loro leggi)",
+     "Quale frase definisce correttamente I gas e le loro leggi tra le seguenti? (I gas e le loro leggi)",
+     "Come si applica I gas e le loro leggi in un esempio concreto di studio? (I gas e le loro leggi)",
+     "Quale passaggio è essenziale quando si lavora con I gas e le loro leggi? (I gas e le loro leggi)",
+     "Racconta in due battute il motivo per cui I gas e le loro leggi ha un ruolo centrale. (I gas e le loro leggi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I gas e le loro leggi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I gas e le loro leggi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I gas e le loro leggi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I gas e le loro leggi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I gas e le loro leggi",
+     "proprietà di I gas e le loro leggi",
+     "esempio di I gas e le loro leggi",
+     "importanza di I gas e le loro leggi",
+     "verifica di I gas e le loro leggi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l18": {
+   "it": {
+    "title": "La pressione e il volume",
+    "theory": "La disciplina della Chimica studia la pressione e il volume con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la pressione e il volume, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la pressione e il volume nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la pressione e il volume nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La pressione e il volume e il suo ruolo nella disciplina. (La pressione e il volume)",
+     "Quali sono le caratteristiche principali di La pressione e il volume che si devono ricordare? (La pressione e il volume)",
+     "Cita un esempio concreto di La pressione e il volume nello studio della disciplina. (La pressione e il volume)",
+     "Perché La pressione e il volume è importante? Rispondi in una frase chiara. (La pressione e il volume)",
+     "Indica con quali parole chiave si può descrivere La pressione e il volume e il suo concetto. (La pressione e il volume)"
+    ],
+    "test": [
+     "Cosa si intende per La pressione e il volume nel linguaggio della disciplina? (La pressione e il volume)",
+     "Quale frase definisce correttamente La pressione e il volume tra le seguenti? (La pressione e il volume)",
+     "Come si applica La pressione e il volume in un esempio concreto di studio? (La pressione e il volume)",
+     "Quale passaggio è essenziale quando si lavora con La pressione e il volume? (La pressione e il volume)",
+     "Racconta in due battute il motivo per cui La pressione e il volume ha un ruolo centrale. (La pressione e il volume)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La pressione e il volume e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La pressione e il volume al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La pressione e il volume.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La pressione e il volume e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La pressione e il volume",
+     "proprietà di La pressione e il volume",
+     "esempio di La pressione e il volume",
+     "importanza di La pressione e il volume",
+     "verifica di La pressione e il volume"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l19": {
+   "it": {
+    "title": "La temperatura e i gas",
+    "theory": "La disciplina della Chimica studia la temperatura e i gas con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la temperatura e i gas, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la temperatura e i gas nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la temperatura e i gas nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La temperatura e i gas e il suo ruolo nella disciplina. (La temperatura e i gas)",
+     "Quali sono le caratteristiche principali di La temperatura e i gas che si devono ricordare? (La temperatura e i gas)",
+     "Cita un esempio concreto di La temperatura e i gas nello studio della disciplina. (La temperatura e i gas)",
+     "Perché La temperatura e i gas è importante? Rispondi in una frase chiara. (La temperatura e i gas)",
+     "Indica con quali parole chiave si può descrivere La temperatura e i gas e il suo concetto. (La temperatura e i gas)"
+    ],
+    "test": [
+     "Cosa si intende per La temperatura e i gas nel linguaggio della disciplina? (La temperatura e i gas)",
+     "Quale frase definisce correttamente La temperatura e i gas tra le seguenti? (La temperatura e i gas)",
+     "Come si applica La temperatura e i gas in un esempio concreto di studio? (La temperatura e i gas)",
+     "Quale passaggio è essenziale quando si lavora con La temperatura e i gas? (La temperatura e i gas)",
+     "Racconta in due battute il motivo per cui La temperatura e i gas ha un ruolo centrale. (La temperatura e i gas)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La temperatura e i gas e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La temperatura e i gas al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La temperatura e i gas.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La temperatura e i gas e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La temperatura e i gas",
+     "proprietà di La temperatura e i gas",
+     "esempio di La temperatura e i gas",
+     "importanza di La temperatura e i gas",
+     "verifica di La temperatura e i gas"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l20": {
+   "it": {
+    "title": "Le soluzioni e i gas",
+    "theory": "La disciplina della Chimica studia le soluzioni e i gas con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le soluzioni e i gas, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le soluzioni e i gas nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le soluzioni e i gas nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le soluzioni e i gas e il suo ruolo nella disciplina. (Le soluzioni e i gas)",
+     "Quali sono le caratteristiche principali di Le soluzioni e i gas che si devono ricordare? (Le soluzioni e i gas)",
+     "Cita un esempio concreto di Le soluzioni e i gas nello studio della disciplina. (Le soluzioni e i gas)",
+     "Perché Le soluzioni e i gas è importante? Rispondi in una frase chiara. (Le soluzioni e i gas)",
+     "Indica con quali parole chiave si può descrivere Le soluzioni e i gas e il suo concetto. (Le soluzioni e i gas)"
+    ],
+    "test": [
+     "Cosa si intende per Le soluzioni e i gas nel linguaggio della disciplina? (Le soluzioni e i gas)",
+     "Quale frase definisce correttamente Le soluzioni e i gas tra le seguenti? (Le soluzioni e i gas)",
+     "Come si applica Le soluzioni e i gas in un esempio concreto di studio? (Le soluzioni e i gas)",
+     "Quale passaggio è essenziale quando si lavora con Le soluzioni e i gas? (Le soluzioni e i gas)",
+     "Racconta in due battute il motivo per cui Le soluzioni e i gas ha un ruolo centrale. (Le soluzioni e i gas)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le soluzioni e i gas e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le soluzioni e i gas al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le soluzioni e i gas.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le soluzioni e i gas e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le soluzioni e i gas",
+     "proprietà di Le soluzioni e i gas",
+     "esempio di Le soluzioni e i gas",
+     "importanza di Le soluzioni e i gas",
+     "verifica di Le soluzioni e i gas"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l21": {
+   "it": {
+    "title": "L’energia nelle reazioni",
+    "theory": "La disciplina della Chimica studia l’energia nelle reazioni con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’energia nelle reazioni, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’energia nelle reazioni nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’energia nelle reazioni nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’energia nelle reazioni e il suo ruolo nella disciplina. (L’energia nelle reazioni)",
+     "Quali sono le caratteristiche principali di L’energia nelle reazioni che si devono ricordare? (L’energia nelle reazioni)",
+     "Cita un esempio concreto di L’energia nelle reazioni nello studio della disciplina. (L’energia nelle reazioni)",
+     "Perché L’energia nelle reazioni è importante? Rispondi in una frase chiara. (L’energia nelle reazioni)",
+     "Indica con quali parole chiave si può descrivere L’energia nelle reazioni e il suo concetto. (L’energia nelle reazioni)"
+    ],
+    "test": [
+     "Cosa si intende per L’energia nelle reazioni nel linguaggio della disciplina? (L’energia nelle reazioni)",
+     "Quale frase definisce correttamente L’energia nelle reazioni tra le seguenti? (L’energia nelle reazioni)",
+     "Come si applica L’energia nelle reazioni in un esempio concreto di studio? (L’energia nelle reazioni)",
+     "Quale passaggio è essenziale quando si lavora con L’energia nelle reazioni? (L’energia nelle reazioni)",
+     "Racconta in due battute il motivo per cui L’energia nelle reazioni ha un ruolo centrale. (L’energia nelle reazioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’energia nelle reazioni e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’energia nelle reazioni al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’energia nelle reazioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’energia nelle reazioni e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’energia nelle reazioni",
+     "proprietà di L’energia nelle reazioni",
+     "esempio di L’energia nelle reazioni",
+     "importanza di L’energia nelle reazioni",
+     "verifica di L’energia nelle reazioni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l22": {
+   "it": {
+    "title": "Il calore e la temperatura",
+    "theory": "La disciplina della Chimica studia il calore e la temperatura con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il calore e la temperatura, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il calore e la temperatura nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il calore e la temperatura nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il calore e la temperatura e il suo ruolo nella disciplina. (Il calore e la temperatura)",
+     "Quali sono le caratteristiche principali di Il calore e la temperatura che si devono ricordare? (Il calore e la temperatura)",
+     "Cita un esempio concreto di Il calore e la temperatura nello studio della disciplina. (Il calore e la temperatura)",
+     "Perché Il calore e la temperatura è importante? Rispondi in una frase chiara. (Il calore e la temperatura)",
+     "Indica con quali parole chiave si può descrivere Il calore e la temperatura e il suo concetto. (Il calore e la temperatura)"
+    ],
+    "test": [
+     "Cosa si intende per Il calore e la temperatura nel linguaggio della disciplina? (Il calore e la temperatura)",
+     "Quale frase definisce correttamente Il calore e la temperatura tra le seguenti? (Il calore e la temperatura)",
+     "Come si applica Il calore e la temperatura in un esempio concreto di studio? (Il calore e la temperatura)",
+     "Quale passaggio è essenziale quando si lavora con Il calore e la temperatura? (Il calore e la temperatura)",
+     "Racconta in due battute il motivo per cui Il calore e la temperatura ha un ruolo centrale. (Il calore e la temperatura)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il calore e la temperatura e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il calore e la temperatura al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il calore e la temperatura.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il calore e la temperatura e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il calore e la temperatura",
+     "proprietà di Il calore e la temperatura",
+     "esempio di Il calore e la temperatura",
+     "importanza di Il calore e la temperatura",
+     "verifica di Il calore e la temperatura"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l23": {
+   "it": {
+    "title": "Le reazioni esotermiche",
+    "theory": "La disciplina della Chimica studia le reazioni esotermiche con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le reazioni esotermiche, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le reazioni esotermiche nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le reazioni esotermiche nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le reazioni esotermiche e il suo ruolo nella disciplina. (Le reazioni esotermiche)",
+     "Quali sono le caratteristiche principali di Le reazioni esotermiche che si devono ricordare? (Le reazioni esotermiche)",
+     "Cita un esempio concreto di Le reazioni esotermiche nello studio della disciplina. (Le reazioni esotermiche)",
+     "Perché Le reazioni esotermiche è importante? Rispondi in una frase chiara. (Le reazioni esotermiche)",
+     "Indica con quali parole chiave si può descrivere Le reazioni esotermiche e il suo concetto. (Le reazioni esotermiche)"
+    ],
+    "test": [
+     "Cosa si intende per Le reazioni esotermiche nel linguaggio della disciplina? (Le reazioni esotermiche)",
+     "Quale frase definisce correttamente Le reazioni esotermiche tra le seguenti? (Le reazioni esotermiche)",
+     "Come si applica Le reazioni esotermiche in un esempio concreto di studio? (Le reazioni esotermiche)",
+     "Quale passaggio è essenziale quando si lavora con Le reazioni esotermiche? (Le reazioni esotermiche)",
+     "Racconta in due battute il motivo per cui Le reazioni esotermiche ha un ruolo centrale. (Le reazioni esotermiche)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le reazioni esotermiche e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le reazioni esotermiche al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le reazioni esotermiche.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le reazioni esotermiche e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le reazioni esotermiche",
+     "proprietà di Le reazioni esotermiche",
+     "esempio di Le reazioni esotermiche",
+     "importanza di Le reazioni esotermiche",
+     "verifica di Le reazioni esotermiche"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l24": {
+   "it": {
+    "title": "Le reazioni endothermiche",
+    "theory": "La disciplina della Chimica studia le reazioni endothermiche con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le reazioni endothermiche, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le reazioni endothermiche nella Chimica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le reazioni endothermiche nella Chimica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le reazioni endothermiche e il suo ruolo nella disciplina. (Le reazioni endothermiche)",
+     "Quali sono le caratteristiche principali di Le reazioni endothermiche che si devono ricordare? (Le reazioni endothermiche)",
+     "Cita un esempio concreto di Le reazioni endothermiche nello studio della disciplina. (Le reazioni endothermiche)",
+     "Perché Le reazioni endothermiche è importante? Rispondi in una frase chiara. (Le reazioni endothermiche)",
+     "Indica con quali parole chiave si può descrivere Le reazioni endothermiche e il suo concetto. (Le reazioni endothermiche)"
+    ],
+    "test": [
+     "Cosa si intende per Le reazioni endothermiche nel linguaggio della disciplina? (Le reazioni endothermiche)",
+     "Quale frase definisce correttamente Le reazioni endothermiche tra le seguenti? (Le reazioni endothermiche)",
+     "Come si applica Le reazioni endothermiche in un esempio concreto di studio? (Le reazioni endothermiche)",
+     "Quale passaggio è essenziale quando si lavora con Le reazioni endothermiche? (Le reazioni endothermiche)",
+     "Racconta in due battute il motivo per cui Le reazioni endothermiche ha un ruolo centrale. (Le reazioni endothermiche)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le reazioni endothermiche e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le reazioni endothermiche al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le reazioni endothermiche.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le reazioni endothermiche e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le reazioni endothermiche",
+     "proprietà di Le reazioni endothermiche",
+     "esempio di Le reazioni endothermiche",
+     "importanza di Le reazioni endothermiche",
+     "verifica di Le reazioni endothermiche"
+    ]
+   }
+  }
+ }
+}

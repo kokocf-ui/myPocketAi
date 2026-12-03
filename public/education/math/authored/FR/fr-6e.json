@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "6e",
+ "version": "1c3fa35318ad0b9a3063b85a1fe425999575045bf809469e582dca0b31134b2f",
+ "source": "https://www.education.gouv.fr/bo/2025/Hebdo16/MENE2504620A",
+ "sourceTitle": "Ministère de l’Éducation nationale, programme de mathématiques du cycle 3 (arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, en vigueur en 6e depuis la rentrée 2025) : nombres et calculs, fractions et décimaux, proportionnalité, grandeurs et mesures, espace et géométrie, données et probabilités, pensée informatique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Mathématiques · 6e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Nombres et calculs",
+   "keys": [
+    "eu-year-fr-lower-6e-l01",
+    "eu-year-fr-lower-6e-l02",
+    "eu-year-fr-lower-6e-l03",
+    "eu-year-fr-lower-6e-l04",
+    "eu-year-fr-lower-6e-l05",
+    "eu-year-fr-lower-6e-l06"
+   ]
+  },
+  {
+   "title": "Proportionnalité et données",
+   "keys": [
+    "eu-year-fr-lower-6e-l07",
+    "eu-year-fr-lower-6e-l08",
+    "eu-year-fr-lower-6e-l09",
+    "eu-year-fr-lower-6e-l10",
+    "eu-year-fr-lower-6e-l11",
+    "eu-year-fr-lower-6e-l12"
+   ]
+  },
+  {
+   "title": "Grandeurs et mesures",
+   "keys": [
+    "eu-year-fr-lower-6e-l13",
+    "eu-year-fr-lower-6e-l14",
+    "eu-year-fr-lower-6e-l15",
+    "eu-year-fr-lower-6e-l16",
+    "eu-year-fr-lower-6e-l17",
+    "eu-year-fr-lower-6e-l18"
+   ]
+  },
+  {
+   "title": "Espace, géométrie et pensée informatique",
+   "keys": [
+    "eu-year-fr-lower-6e-l19",
+    "eu-year-fr-lower-6e-l20",
+    "eu-year-fr-lower-6e-l21",
+    "eu-year-fr-lower-6e-l22",
+    "eu-year-fr-lower-6e-l23",
+    "eu-year-fr-lower-6e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-6e-l01": {
+   "fr": {
+    "title": "Nombres décimaux et repérage",
+    "theory": "Un nombre décimal peut s’écrire sous forme de fraction décimale ou avec une virgule : 2,35 = 235/100. Sur une demi-droite graduée, chaque point est repéré par son abscisse. On compare, encadre, intercale et arrondit les décimaux.",
+    "sample": "Le point d’abscisse 2,35 est entre 2,3 et 2,4.",
+    "worked": "2,35 = 2,350 est plus grand que 2,300 et plus petit que 2,400. Il est même au milieu de ces deux graduations.",
+    "exercises": [
+     "Place 0,7 ; 1,25 et 1,8 sur une demi-droite graduée.",
+     "Encadre 13,047 au centième.",
+     "Intercale un nombre entre 4,19 et 4,2.",
+     "Arrondis 7,962 au dixième.",
+     "Écris 3,08 sous forme de fraction décimale."
+    ],
+    "test": [
+     "Abscisse du milieu de 2 et 3 ?",
+     "Arrondi de 5,46 au dixième ?",
+     "Écris 41/10 avec une virgule.",
+     "Plus petit : 0,9 ou 0,89 ?",
+     "Encadrement de 6,7 à l’unité ?"
+    ],
+    "steps": [
+     "Repère l’unité de la graduation.",
+     "Compte les subdivisions.",
+     "Place ou lis l’abscisse."
+    ],
+    "answers": [
+     "2,5",
+     "5,5",
+     "4,1",
+     "0,89",
+     "6 < 6,7 < 7"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l02": {
+   "fr": {
+    "title": "La fraction quotient",
+    "theory": "La fraction a/b est le nombre qui, multiplié par b, donne a : b × (a/b) = a. Ainsi 7/3 est le quotient de 7 par 3. Une fraction peut avoir une écriture décimale (3/4 = 0,75) ou non (1/3).",
+    "sample": "Le nombre 3 × (5/3) = 5.",
+    "worked": "Par définition, 5/3 est le nombre qui multiplié par 3 donne 5. Donc 3 × 5/3 = 5.",
+    "exercises": [
+     "Complète : 4 × … = 9.",
+     "Écris 9/4 en écriture décimale.",
+     "Écris 0,6 sous forme de fraction.",
+     "1/3 a-t-il une écriture décimale exacte ?",
+     "Calcule 7 × (2/7)."
+    ],
+    "test": [
+     "Complète : 6 × … = 1.",
+     "Écriture décimale de 1/2 ?",
+     "Écriture décimale de 3/5 ?",
+     "Calcule 8 × (3/8).",
+     "Fraction égale à 0,25 ?"
+    ],
+    "steps": [
+     "Écris l’égalité de définition.",
+     "Ensuite : Divise si besoin.",
+     "Vérifie par la multiplication."
+    ],
+    "answers": [
+     "1/6",
+     "0,5",
+     "0,6",
+     "3",
+     "1/4"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l03": {
+   "fr": {
+    "title": "Fractions égales et comparaison",
+    "theory": "On ne change pas une fraction en multipliant ou en divisant numérateur et dénominateur par un même nombre non nul : 2/3 = 8/12. Pour comparer des fractions, on les écrit avec le même dénominateur.",
+    "sample": "Les fractions 3/4 et 5/8 se comparent : 3/4 = 6/8 > 5/8.",
+    "worked": "On multiplie numérateur et dénominateur de 3/4 par 2 : 6/8. Avec le même dénominateur, on compare les numérateurs : 6 > 5.",
+    "exercises": [
+     "Simplifie 18/24.",
+     "Écris 5/6 avec le dénominateur 30.",
+     "Compare 7/10 et 3/5.",
+     "Range : 1/2 ; 3/8 ; 5/4.",
+     "Trouve trois fractions égales à 2/5."
+    ],
+    "test": [
+     "Simplifie 10/20.",
+     "Écris 1/3 en douzièmes.",
+     "Plus grand : 2/5 ou 3/10 ?",
+     "Fraction égale à 6/9 en tiers ?",
+     "Une fraction > 1 : 4/3 ou 3/4 ?"
+    ],
+    "steps": [
+     "Choisis un dénominateur commun.",
+     "Transforme les fractions.",
+     "Compare les numérateurs."
+    ],
+    "answers": [
+     "1/2",
+     "4/12",
+     "2/5",
+     "2/3",
+     "4/3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l04": {
+   "fr": {
+    "title": "Multiplier des nombres décimaux",
+    "theory": "Pour multiplier deux décimaux, on effectue le produit sans virgule, puis on place la virgule : le résultat a autant de chiffres après la virgule que les deux facteurs réunis. On contrôle par un ordre de grandeur.",
+    "sample": "Le produit 2,4 × 1,5 = 3,6.",
+    "worked": "24 × 15 = 360. Les facteurs ont en tout 2 chiffres après la virgule : 3,60 = 3,6. Ordre de grandeur : 2 × 2 = 4.",
+    "exercises": [
+     "Pose 3,7 × 2,4.",
+     "Pose 0,35 × 1,2.",
+     "Calcule 12,5 × 0,8.",
+     "Estime 19,6 × 4,9.",
+     "Calcule 0,1 × 0,1."
+    ],
+    "test": [
+     "Calcule 0,5 × 0,4.",
+     "Calcule 1,2 × 3.",
+     "Calcule 2,5 × 0,2.",
+     "Calcule 0,3 × 0,3.",
+     "Calcule 1,1 × 1,1."
+    ],
+    "steps": [
+     "Calcule sans virgule.",
+     "Compte les décimales des facteurs.",
+     "Place la virgule et contrôle."
+    ],
+    "answers": [
+     "0,2",
+     "3,6",
+     "0,5",
+     "0,09",
+     "1,21"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l05": {
+   "fr": {
+    "title": "Division décimale",
+    "theory": "Pour diviser un décimal par un entier, on pose la division et on place la virgule au quotient en abaissant le chiffre des dixièmes. On peut obtenir un quotient décimal ou une valeur approchée au dixième, au centième.",
+    "sample": "La division 17 ÷ 4 = 4,25.",
+    "worked": "17 ÷ 4 = 4 reste 1. On écrit 17,00 : 10 dixièmes ÷ 4 = 2 reste 2 ; 20 centièmes ÷ 4 = 5. Quotient 4,25.",
+    "exercises": [
+     "Pose 23,4 ÷ 6.",
+     "Pose 5 ÷ 8.",
+     "Donne une valeur approchée au centième de 10 ÷ 3.",
+     "Partage 47,5 kg en 5 sacs égaux.",
+     "Vérifie 17 ÷ 4 par une multiplication."
+    ],
+    "test": [
+     "Calcule 9 ÷ 2.",
+     "Calcule 4,8 ÷ 4.",
+     "Calcule 1 ÷ 4.",
+     "Calcule 0,6 ÷ 3.",
+     "Valeur approchée au dixième de 2 ÷ 3 ?"
+    ],
+    "steps": [
+     "D’abord : Pose la division.",
+     "Place la virgule au quotient.",
+     "Continue jusqu’à la précision voulue."
+    ],
+    "answers": [
+     "4,5",
+     "1,2",
+     "0,25",
+     "0,2",
+     "0,7"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l06": {
+   "fr": {
+    "title": "Priorités et calcul littéral simple",
+    "theory": "On respecte les priorités : parenthèses, puis multiplications et divisions, puis additions et soustractions. Une lettre peut désigner un nombre : si n = 4, alors 3 × n + 2 = 14. On commence à produire des formules.",
+    "sample": "Le périmètre d’un carré de côté c est 4 × c.",
+    "worked": "Un carré a 4 côtés égaux de longueur c. Le périmètre est c + c + c + c = 4 × c. Pour c = 5 cm, on obtient 20 cm.",
+    "exercises": [
+     "Calcule 3 + 4 × (5 − 2).",
+     "Calcule 2 × n + 1 pour n = 7.",
+     "Écris une formule du périmètre d’un rectangle de longueur L et largeur l.",
+     "Teste l’égalité 3 × x = x + 6 pour x = 3.",
+     "Calcule 18 ÷ (2 + 4) × 3."
+    ],
+    "test": [
+     "Calcule 6 + 2 × 5.",
+     "Calcule 4 × n pour n = 2,5.",
+     "Calcule (8 − 3) × 2.",
+     "Calcule n + n pour n = 9.",
+     "Formule du périmètre d’un triangle équilatéral de côté a ?"
+    ],
+    "steps": [
+     "Repère les parenthèses.",
+     "Respecte l’ordre des opérations.",
+     "Remplace la lettre par sa valeur."
+    ],
+    "answers": [
+     "16",
+     "10",
+     "10",
+     "18",
+     "3 × a"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l07": {
+   "fr": {
+    "title": "Reconnaître et utiliser la proportionnalité",
+    "theory": "Deux grandeurs sont proportionnelles si on obtient les valeurs de l’une en multipliant celles de l’autre par un même nombre, le coefficient de proportionnalité. On utilise la linéarité, le passage par l’unité ou le coefficient.",
+    "sample": "Tableau : 3 kg → 7,50 € ; 5 kg → 12,50 €. Coefficient : 2,5.",
+    "worked": "7,50 ÷ 3 = 2,5 et 12,50 ÷ 5 = 2,5. Le quotient est le même : le prix est proportionnel à la masse, à 2,50 € le kg.",
+    "exercises": [
+     "Le tableau 2 → 5, 6 → 15 est-il proportionnel ?",
+     "Complète : 4 → 10, 6 → ?, 10 → ?",
+     "8 croissants coûtent 9,60 €. Prix de 5 ?",
+     "Le périmètre d’un carré est-il proportionnel à son côté ?",
+     "L’aire d’un carré est-elle proportionnelle à son côté ?"
+    ],
+    "test": [
+     "Coefficient de 4 → 6 ?",
+     "3 → 9, 7 → ?",
+     "Si 2 → 1, alors 10 → ?",
+     "Le tableau 1 → 2, 3 → 7 est-il proportionnel ?",
+     "5 L = 7,50 €. 1 L = ?"
+    ],
+    "steps": [
+     "Calcule les quotients.",
+     "Vérifie qu’ils sont égaux.",
+     "Utilise le coefficient."
+    ],
+    "answers": [
+     "1,5",
+     "21",
+     "5",
+     "non",
+     "1,50 €"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l08": {
+   "fr": {
+    "title": "Pourcentages",
+    "theory": "Appliquer un taux de pourcentage t %, c’est multiplier par t/100. 15 % de 80 = 80 × 15/100 = 12. On utilise les pourcentages pour les réductions, les augmentations et les proportions dans une population.",
+    "sample": "Une réduction de 15 % sur 80 € vaut 12 €.",
+    "worked": "15 % de 80 = 80 × 15 ÷ 100 = 1 200 ÷ 100 = 12. Le nouveau prix est 80 − 12 = 68 €.",
+    "exercises": [
+     "Calcule 30 % de 250.",
+     "Un pull à 45 € est soldé à −20 %. Nouveau prix ?",
+     "Dans un collège de 600 élèves, 45 % sont demi-pensionnaires. Combien ?",
+     "Exprime 18 sur 24 en pourcentage.",
+     "Calcule 5 % de 1 200."
+    ],
+    "test": [
+     "10 % de 90 ?",
+     "25 % de 80 ?",
+     "50 % de 46 ?",
+     "1 % de 300 ?",
+     "Écris 12/100 en pourcentage."
+    ],
+    "steps": [
+     "Écris le taux sous forme t/100.",
+     "Multiplie par la quantité.",
+     "Interprète le résultat."
+    ],
+    "answers": [
+     "9",
+     "20",
+     "23",
+     "3",
+     "12 %"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l09": {
+   "fr": {
+    "title": "Échelles",
+    "theory": "Une échelle est un coefficient de proportionnalité entre les longueurs du plan et les longueurs réelles, exprimées dans la même unité. À l’échelle 1/25 000, 1 cm sur la carte représente 25 000 cm, soit 250 m.",
+    "sample": "Sur une carte au 1/25 000, 4 cm représentent 1 km.",
+    "worked": "On multiplie par l’échelle : 4 × 25 000 = 100 000 cm. On convertit : 100 000 cm = 1 000 m = 1 km.",
+    "exercises": [
+     "Au 1/200, une longueur de 6 cm représente ?",
+     "Au 1/50 000, 3 cm représentent ?",
+     "Une salle de 8 m est dessinée au 1/100. Longueur sur le plan ?",
+     "Trouve l’échelle : 2 cm pour 1 km.",
+     "Mesure une distance sur une carte et calcule la distance réelle."
+    ],
+    "test": [
+     "Au 1/100, 5 cm représentent ?",
+     "Au 1/1 000, 1 cm représente ?",
+     "Au 1/10, 3 cm représentent ?",
+     "Une échelle utilise-t-elle la même unité ?",
+     "Au 1/100 000, 1 cm représente ?"
+    ],
+    "steps": [
+     "Écris l’échelle comme coefficient.",
+     "Multiplie ou divise.",
+     "Convertis dans une unité adaptée."
+    ],
+    "answers": [
+     "5 m",
+     "10 m",
+     "30 cm",
+     "oui",
+     "1 km"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l10": {
+   "fr": {
+    "title": "Tableaux et graphiques",
+    "theory": "On lit, on interprète et on produit des tableaux, des diagrammes en barres, des diagrammes circulaires et des graphiques cartésiens. On choisit la représentation adaptée selon que l’on compare des catégories ou que l’on suit une évolution.",
+    "sample": "Un diagramme circulaire montre que 1/4 des élèves viennent à vélo : l’angle mesure 90°.",
+    "worked": "Le disque entier représente 360°. Un quart de 360° fait 90°.",
+    "exercises": [
+     "Construis un diagramme circulaire pour 1/2, 1/4, 1/4.",
+     "Trace le graphique des températures d’une journée.",
+     "Lis la valeur maximale d’un graphique.",
+     "Choisis entre barres et courbe pour une évolution.",
+     "Calcule l’angle pour 1/3 d’une population."
+    ],
+    "test": [
+     "Angle d’un disque entier ?",
+     "Angle pour la moitié ?",
+     "Angle pour 1/10 ?",
+     "Quel graphique pour une évolution ?",
+     "Quel graphique pour des parts d’un tout ?"
+    ],
+    "steps": [
+     "Lis le titre et les axes.",
+     "Repère les valeurs utiles.",
+     "Rédige une interprétation."
+    ],
+    "answers": [
+     "360°",
+     "180°",
+     "36°",
+     "la courbe",
+     "le diagramme circulaire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l11": {
+   "fr": {
+    "title": "Moyenne d’une série",
+    "theory": "La moyenne d’une série de valeurs est la somme des valeurs divisée par l’effectif total. Elle résume la série par un seul nombre, mais ne dit rien sur la dispersion des valeurs.",
+    "sample": "Les notes 9, 12, 13 et 14 ont pour moyenne 12.",
+    "worked": "Somme : 9 + 12 + 13 + 14 = 48. Effectif : 4. Moyenne : 48 ÷ 4 = 12.",
+    "exercises": [
+     "Moyenne de 15, 8, 11, 18, 13 ?",
+     "Moyenne des températures 4°, 6°, 9°, 5° ?",
+     "Quelle note obtenir pour avoir 12 de moyenne après 10 et 11 ?",
+     "Deux séries de même moyenne sont-elles identiques ?",
+     "Calcule la moyenne de ta semaine de sommeil."
+    ],
+    "test": [
+     "Moyenne de 6 et 10 ?",
+     "Moyenne de 1, 2, 3, 4, 5 ?",
+     "Moyenne de 12, 12, 12 ?",
+     "Somme si la moyenne de 4 valeurs est 5 ?",
+     "Moyenne de 0 et 20 ?"
+    ],
+    "steps": [
+     "Additionne toutes les valeurs.",
+     "Ensuite : Compte l’effectif.",
+     "Pour finir : Divise."
+    ],
+    "answers": [
+     "8",
+     "3",
+     "12",
+     "20",
+     "10"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l12": {
+   "fr": {
+    "title": "Probabilités",
+    "theory": "Une expérience aléatoire a des issues que l’on ne peut prévoir. Quand les issues sont équiprobables, la probabilité d’un évènement est le nombre d’issues favorables divisé par le nombre d’issues possibles : un nombre entre 0 et 1.",
+    "sample": "Avec un dé équilibré, la probabilité d’obtenir un multiple de 3 est 2/6 = 1/3.",
+    "worked": "Issues possibles : 1 à 6, soit 6. Issues favorables : 3 et 6, soit 2. Probabilité : 2/6 = 1/3.",
+    "exercises": [
+     "Probabilité de tirer un as dans un jeu de 32 cartes ?",
+     "Probabilité d’obtenir un nombre premier avec un dé ?",
+     "Sac de 3 rouges et 7 bleues : probabilité de rouge ?",
+     "Cite un évènement de probabilité 0.",
+     "Simule 50 lancers de pièce et compare avec 1/2."
+    ],
+    "test": [
+     "Probabilité d’un évènement certain ?",
+     "Probabilité d’obtenir pile ?",
+     "Probabilité d’obtenir 5 avec un dé ?",
+     "Une probabilité peut-elle valoir 1,5 ?",
+     "Probabilité d’un nombre pair avec un dé ?"
+    ],
+    "steps": [
+     "Liste les issues possibles.",
+     "Compte les issues favorables.",
+     "Pour finir : Fais le quotient."
+    ],
+    "answers": [
+     "1",
+     "1/2",
+     "1/6",
+     "non",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l13": {
+   "fr": {
+    "title": "Périmètres et longueur du cercle",
+    "theory": "Le périmètre d’une figure est la longueur de son contour. La longueur d’un cercle est proportionnelle à son diamètre : L = π × d, avec π ≈ 3,14. On convertit les unités de longueur (km, hm, dam, m, dm, cm, mm).",
+    "sample": "Un cercle de diamètre 10 cm a une longueur d’environ 31,4 cm.",
+    "worked": "L = π × d ≈ 3,14 × 10 = 31,4 cm. Le résultat est une valeur approchée car π n’est pas un décimal.",
+    "exercises": [
+     "Longueur d’un cercle de rayon 5 cm ?",
+     "Périmètre d’un rectangle de 3,5 m sur 2,2 m ?",
+     "Convertis 4,2 km en m.",
+     "Périmètre d’un demi-disque de diamètre 8 cm ?",
+     "Une roue de 60 cm de diamètre fait 100 tours. Distance ?"
+    ],
+    "test": [
+     "Longueur d’un cercle de diamètre 1 m ?",
+     "Convertis 250 cm en m.",
+     "Périmètre d’un carré de 2,5 cm ?",
+     "Diamètre d’un cercle de rayon 7 cm ?",
+     "Formule de la longueur du cercle ?"
+    ],
+    "steps": [
+     "D’abord : Repère le contour.",
+     "Ensuite : Choisis la formule.",
+     "Calcule et donne l’unité."
+    ],
+    "answers": [
+     "environ 3,14 m",
+     "2,5 m",
+     "10 cm",
+     "14 cm",
+     "π × d"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l14": {
+   "fr": {
+    "title": "Aires : rectangle, triangle, disque",
+    "theory": "Aire du rectangle : L × l. Aire du triangle : base × hauteur ÷ 2. Aire du disque : π × r × r. On convertit les unités d’aire : 1 m² = 100 dm² = 10 000 cm².",
+    "sample": "Un triangle de base 6 cm et de hauteur 4 cm a une aire de 12 cm².",
+    "worked": "On applique la formule : aire = base × hauteur ÷ 2 = 6 × 4 ÷ 2 = 24 ÷ 2 = 12 cm².",
+    "exercises": [
+     "Aire d’un triangle de base 9 cm et hauteur 5 cm ?",
+     "Aire d’un disque de rayon 3 cm ?",
+     "Convertis 3 m² en cm².",
+     "Aire d’un rectangle de 7,5 m sur 4 m ?",
+     "Aire d’une figure composée d’un carré et d’un demi-disque."
+    ],
+    "test": [
+     "Aire d’un carré de 6 cm ?",
+     "Aire d’un triangle base 10, hauteur 3 ?",
+     "Combien de dm² dans 1 m² ?",
+     "Aire d’un disque de rayon 1 m (environ) ?",
+     "Aire d’un rectangle 4 × 0,5 m ?"
+    ],
+    "steps": [
+     "Identifie la figure.",
+     "Applique la formule.",
+     "Écris l’unité d’aire."
+    ],
+    "answers": [
+     "36 cm²",
+     "15",
+     "100",
+     "3,14 m²",
+     "2 m²"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l15": {
+   "fr": {
+    "title": "Volumes",
+    "theory": "Le volume d’un pavé droit est longueur × largeur × hauteur ; celui d’un cube est c × c × c. On l’exprime en cm³, dm³, m³. 1 dm³ = 1 L et 1 cm³ = 1 mL.",
+    "sample": "Un aquarium de 50 cm × 30 cm × 40 cm contient 60 L.",
+    "worked": "Volume : 50 × 30 × 40 = 60 000 cm³. Or 1 000 cm³ = 1 L, donc 60 000 cm³ = 60 L.",
+    "exercises": [
+     "Volume d’un cube de 4 cm d’arête ?",
+     "Volume d’un pavé de 2 m × 1,5 m × 3 m ?",
+     "Convertis 2,5 L en cm³.",
+     "Convertis 4 000 cm³ en L.",
+     "Combien de cubes de 1 cm³ dans un pavé de 5 × 4 × 3 cm ?"
+    ],
+    "test": [
+     "Volume d’un cube de 2 cm ?",
+     "Combien de mL dans 1 L ?",
+     "1 dm³ vaut combien de litres ?",
+     "Volume d’un pavé 10 × 10 × 10 cm ?",
+     "Combien de cm³ dans 1 dm³ ?"
+    ],
+    "steps": [
+     "Repère les trois dimensions.",
+     "Multiplie-les dans la même unité.",
+     "Convertis si besoin."
+    ],
+    "answers": [
+     "8 cm³",
+     "1 000",
+     "1",
+     "1 000 cm³",
+     "1 000"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l16": {
+   "fr": {
+    "title": "Angles",
+    "theory": "Un angle se mesure en degrés avec un rapporteur. On distingue angles aigus, droits, obtus et plats. On construit un angle de mesure donnée et on reporte un angle. La bissectrice partage un angle en deux angles égaux.",
+    "sample": "La bissectrice d’un angle de 70° forme deux angles de 35°.",
+    "worked": "La bissectrice coupe l’angle en deux parties égales : 70 ÷ 2 = 35°.",
+    "exercises": [
+     "Construis un angle de 65°.",
+     "Construis la bissectrice d’un angle de 110°.",
+     "Mesure les angles d’un triangle.",
+     "Nomme un angle avec trois lettres.",
+     "Classe : 15°, 90°, 170°, 180°."
+    ],
+    "test": [
+     "Un angle de 89° est ?",
+     "Un angle de 91° est ?",
+     "Moitié d’un angle droit ?",
+     "Mesure d’un angle plat ?",
+     "Que fait la bissectrice ?"
+    ],
+    "steps": [
+     "Place le centre du rapporteur.",
+     "Aligne le zéro sur un côté.",
+     "Pour finir : Lis la mesure."
+    ],
+    "answers": [
+     "aigu",
+     "obtus",
+     "45°",
+     "180°",
+     "elle partage l’angle en deux angles égaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l17": {
+   "fr": {
+    "title": "Durées et vitesse",
+    "theory": "On calcule des durées et des horaires avec des conversions en base 60. Une vitesse constante relie distance et durée par proportionnalité : à 80 km/h, on parcourt 80 km en 1 h et 20 km en 15 min.",
+    "sample": "Un train part à 10 h 48 et arrive à 13 h 15. Durée : 2 h 27 min.",
+    "worked": "De 10 h 48 à 11 h : 12 min. De 11 h à 13 h 15 : 2 h 15 min. Total : 2 h 27 min.",
+    "exercises": [
+     "Durée de 7 h 35 à 11 h 10 ?",
+     "Convertis 2,25 h en heures et minutes.",
+     "À 90 km/h, distance en 40 min ?",
+     "Un coureur fait 12 km en 1 h. En 2 h 30 ?",
+     "Convertis 135 min en heures et minutes."
+    ],
+    "test": [
+     "Combien de min dans 0,5 h ?",
+     "À 60 km/h, distance en 15 min ?",
+     "Durée de 9 h 40 à 10 h 05 ?",
+     "Combien de s dans 1 h ?",
+     "À 100 km/h, distance en 3 h ?"
+    ],
+    "steps": [
+     "Décompose en étapes.",
+     "Convertis en base 60.",
+     "Utilise la proportionnalité pour la vitesse."
+    ],
+    "answers": [
+     "30",
+     "15 km",
+     "25 min",
+     "3 600",
+     "300 km"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l18": {
+   "fr": {
+    "title": "Problèmes de grandeurs",
+    "theory": "Les problèmes de grandeurs mélangent longueurs, aires, volumes, masses, durées et prix. On convertit dans des unités cohérentes, on choisit les formules et on vérifie la vraisemblance du résultat.",
+    "sample": "Peindre un mur de 4 m × 2,5 m : il faut 1 L pour 5 m². Il faut 2 L.",
+    "worked": "On calcule l’aire du mur : 4 × 2,5 = 10 m². Puis la quantité de peinture : 10 ÷ 5 = 2 L.",
+    "exercises": [
+     "Carreler un sol de 5 m × 4 m avec des carreaux de 0,25 m². Combien ?",
+     "Un réservoir de 1,2 m³ : combien de litres ?",
+     "Clôturer un jardin rectangulaire de 15 m × 8 m. Longueur ?",
+     "Une piscine de 10 × 5 × 1,5 m se remplit à 2 m³/h. Durée ?",
+     "Invente un problème mêlant aire et prix."
+    ],
+    "test": [
+     "Aire d’un sol 3 × 4 m ?",
+     "1 m³ = combien de L ?",
+     "Périmètre d’un jardin 10 × 5 m ?",
+     "Nombre de pots de 1 L pour 15 m² à 5 m²/L ?",
+     "Volume d’une boîte 1 × 1 × 2 m ?"
+    ],
+    "steps": [
+     "Identifie les grandeurs.",
+     "Convertis dans la même unité.",
+     "Pour finir : Calcule et vérifie."
+    ],
+    "answers": [
+     "12 m²",
+     "1 000",
+     "30 m",
+     "3",
+     "2 m³"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l19": {
+   "fr": {
+    "title": "Droites, segments et cercles",
+    "theory": "On utilise le vocabulaire et les notations : droite (AB), demi-droite [AB), segment [AB], longueur AB. Un cercle de centre O et de rayon r est formé des points situés à la distance r de O.",
+    "sample": "Le point M est sur le cercle de centre O et de rayon 3 cm si OM = 3 cm.",
+    "worked": "Par définition, tous les points du cercle sont à 3 cm du centre. On vérifie au compas ou à la règle que OM = 3 cm.",
+    "exercises": [
+     "Trace la droite (AB) et le segment [CD].",
+     "Trace un cercle de centre O de rayon 4 cm et place un point sur le cercle.",
+     "Place un point à l’intérieur du cercle.",
+     "Construis un triangle de côtés 5, 4 et 3 cm.",
+     "Écris avec les notations : la demi-droite d’origine A passant par B."
+    ],
+    "test": [
+     "Notation du segment d’extrémités A et B ?",
+     "Notation de la longueur du segment AB ?",
+     "Un diamètre vaut combien de rayons ?",
+     "Distance au centre d’un point du cercle ?",
+     "Une droite a-t-elle une longueur ?"
+    ],
+    "steps": [
+     "D’abord : Lis l’énoncé.",
+     "Choisis les instruments.",
+     "Construis et code la figure."
+    ],
+    "answers": [
+     "[AB]",
+     "AB",
+     "2",
+     "le rayon",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l20": {
+   "fr": {
+    "title": "Parallèles et perpendiculaires",
+    "theory": "Deux droites perpendiculaires forment un angle droit. Deux droites parallèles ne sont pas sécantes. Si deux droites sont perpendiculaires à une même troisième, elles sont parallèles entre elles.",
+    "sample": "Si (d1) ⊥ (d) et (d2) ⊥ (d), alors (d1) // (d2).",
+    "worked": "On applique la propriété : deux droites perpendiculaires à une même droite sont parallèles entre elles.",
+    "exercises": [
+     "Trace la perpendiculaire à (d) passant par A.",
+     "Trace la parallèle à (d) passant par B.",
+     "Démontre que deux droites sont parallèles avec la propriété.",
+     "Construis un rectangle avec l’équerre.",
+     "Trouve la distance d’un point à une droite."
+    ],
+    "test": [
+     "Symbole de parallèle ?",
+     "Deux parallèles sont-elles sécantes ?",
+     "(a) // (b) et (b) // (c) : que dire de (a) et (c) ?",
+     "Angle formé par deux perpendiculaires ?",
+     "Outil pour tracer une perpendiculaire ?"
+    ],
+    "steps": [
+     "D’abord : Repère les données.",
+     "Ensuite : Cite la propriété.",
+     "Pour finir : Conclus."
+    ],
+    "answers": [
+     "//",
+     "non",
+     "elles sont parallèles",
+     "90°",
+     "l’équerre"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l21": {
+   "fr": {
+    "title": "Médiatrice et symétrie axiale",
+    "theory": "La médiatrice d’un segment est la droite perpendiculaire à ce segment en son milieu. Tout point de la médiatrice est à égale distance des extrémités. La symétrie axiale conserve les longueurs, les angles et les aires.",
+    "sample": "Si M est sur la médiatrice de [AB], alors MA = MB.",
+    "worked": "La médiatrice est l’ensemble des points équidistants de A et B. Donc pour tout point M de la médiatrice, MA = MB.",
+    "exercises": [
+     "Construis la médiatrice d’un segment de 6 cm au compas.",
+     "Construis le symétrique d’un triangle par rapport à une droite.",
+     "Trouve les axes de symétrie d’un triangle isocèle.",
+     "Vérifie que la symétrie conserve un angle.",
+     "Place le centre d’un cercle passant par trois points."
+    ],
+    "test": [
+     "La médiatrice coupe le segment en quel point ?",
+     "Angle entre la médiatrice et le segment ?",
+     "La symétrie conserve-t-elle les aires ?",
+     "Axes de symétrie d’un triangle équilatéral ?",
+     "Si MA = MB, où est M ?"
+    ],
+    "steps": [
+     "Trace deux arcs de même rayon depuis A et B.",
+     "Relie les points d’intersection.",
+     "Vérifie l’angle droit."
+    ],
+    "answers": [
+     "en son milieu",
+     "90°",
+     "oui",
+     "3",
+     "sur la médiatrice de [AB]"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l22": {
+   "fr": {
+    "title": "Triangles et quadrilatères particuliers",
+    "theory": "Un triangle peut être isocèle, équilatéral ou rectangle. Les quadrilatères particuliers sont le rectangle, le losange et le carré, définis par leurs côtés et leurs angles. On les construit à partir de leurs propriétés.",
+    "sample": "Un losange a quatre côtés de même longueur.",
+    "worked": "Pour construire un losange de côté 4 cm, on trace un côté puis on reporte 4 cm au compas depuis les extrémités.",
+    "exercises": [
+     "Construis un losange de côté 5 cm.",
+     "Construis un rectangle de diagonales 6 cm.",
+     "Construis un triangle isocèle de base 4 cm et côtés 6 cm.",
+     "Un carré est-il un losange ? Justifie.",
+     "Classe des quadrilatères selon leurs propriétés."
+    ],
+    "test": [
+     "Nombre d’angles droits d’un rectangle ?",
+     "Un losange a-t-il quatre côtés égaux ?",
+     "Un carré est-il un rectangle ?",
+     "Côtés égaux d’un triangle isocèle ?",
+     "Angles d’un triangle équilatéral ?"
+    ],
+    "steps": [
+     "Lis les propriétés de la figure.",
+     "Fais une figure à main levée.",
+     "Construis avec les instruments."
+    ],
+    "answers": [
+     "4",
+     "oui",
+     "oui",
+     "2",
+     "60° chacun"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l23": {
+   "fr": {
+    "title": "Solides et représentations",
+    "theory": "Le pavé droit, le cube, le prisme droit, le cylindre, la pyramide, le cône et la boule sont des solides usuels. On les représente en perspective cavalière et on construit des patrons du cube et du pavé droit.",
+    "sample": "Un prisme droit à base triangulaire a 5 faces, 9 arêtes et 6 sommets.",
+    "worked": "Il a 2 bases triangulaires et 3 faces latérales rectangulaires : 5 faces. Arêtes : 3 + 3 + 3 = 9. Sommets : 3 + 3 = 6.",
+    "exercises": [
+     "Dessine un pavé en perspective cavalière.",
+     "Construis un patron de cube.",
+     "Compte faces, arêtes et sommets d’une pyramide à base carrée.",
+     "Identifie des solides dans la vie courante.",
+     "Trouve les patrons de cube parmi six dessins."
+    ],
+    "test": [
+     "Nombre de faces d’un pavé ?",
+     "Nombre de sommets d’une pyramide à base carrée ?",
+     "Un cylindre a-t-il des arêtes droites ?",
+     "Combien de faces latérales pour un prisme à base triangulaire ?",
+     "Nombre de faces d’un cube ?"
+    ],
+    "steps": [
+     "D’abord : Observe le solide.",
+     "Compte méthodiquement.",
+     "Vérifie sur un patron."
+    ],
+    "answers": [
+     "6",
+     "5",
+     "non",
+     "3",
+     "6"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l24": {
+   "fr": {
+    "title": "Programmer avec un logiciel par blocs",
+    "theory": "On écrit des programmes avec des séquences, des boucles et des conditions. Une variable stocke une valeur qui peut changer. On programme des figures, des déplacements et des calculs, on teste et on corrige les erreurs.",
+    "sample": "Programme : mettre côté à 30 ; répéter 6 fois (avancer de côté ; tourner de 60°). Le lutin trace un hexagone régulier.",
+    "worked": "Le lutin trace 6 côtés égaux et tourne 6 fois de 60°, soit 360° au total : il trace un hexagone régulier et revient au départ.",
+    "exercises": [
+     "Écris un programme qui trace un triangle équilatéral.",
+     "Utilise une variable pour la longueur du côté.",
+     "Écris un programme qui demande un nombre et affiche son double.",
+     "Ajoute une condition « si nombre > 10 alors ».",
+     "Trouve et corrige un bug dans un programme."
+    ],
+    "test": [
+     "Angle de rotation pour un triangle équilatéral ?",
+     "Que stocke une variable ?",
+     "Combien de répétitions pour un hexagone ?",
+     "Que fait une boucle « répéter 5 fois » ?",
+     "Angle de rotation pour un carré ?"
+    ],
+    "steps": [
+     "Décompose le problème.",
+     "Ensuite : Écris les blocs.",
+     "Pour finir : Teste et corrige."
+    ],
+    "answers": [
+     "120°",
+     "une valeur",
+     "6",
+     "elle répète 5 fois des instructions",
+     "90°"
+    ]
+   }
+  }
+ }
+}

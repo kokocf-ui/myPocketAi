@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "4e",
+ "version": "7486b255ea25bd92ee2463cc6e4fd56fce84e97364f51cbdbcb7cb9ee86be7f3",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de géographie du cycle 4 (BO n° 31 du 30 juillet 2020), classe de 4e : L’urbanisation du monde ; Les mobilités humaines transnationales ; Des espaces transformés par la mondialisation (mers et océans, États-Unis, Afrique de l’Ouest)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Géographie · 4e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · L’urbanisation du monde",
+   "keys": [
+    "eu-year-fr-lower-4e-l01",
+    "eu-year-fr-lower-4e-l02",
+    "eu-year-fr-lower-4e-l03",
+    "eu-year-fr-lower-4e-l04",
+    "eu-year-fr-lower-4e-l05",
+    "eu-year-fr-lower-4e-l06",
+    "eu-year-fr-lower-4e-l07",
+    "eu-year-fr-lower-4e-l08"
+   ]
+  },
+  {
+   "title": "Thème 2 · Les mobilités humaines transnationales",
+   "keys": [
+    "eu-year-fr-lower-4e-l09",
+    "eu-year-fr-lower-4e-l10",
+    "eu-year-fr-lower-4e-l11",
+    "eu-year-fr-lower-4e-l12",
+    "eu-year-fr-lower-4e-l13",
+    "eu-year-fr-lower-4e-l14",
+    "eu-year-fr-lower-4e-l15",
+    "eu-year-fr-lower-4e-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · Des espaces transformés par la mondialisation",
+   "keys": [
+    "eu-year-fr-lower-4e-l17",
+    "eu-year-fr-lower-4e-l18",
+    "eu-year-fr-lower-4e-l19",
+    "eu-year-fr-lower-4e-l20",
+    "eu-year-fr-lower-4e-l21",
+    "eu-year-fr-lower-4e-l22",
+    "eu-year-fr-lower-4e-l23",
+    "eu-year-fr-lower-4e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-4e-l01": {
+   "fr": {
+    "title": "Un monde de plus en plus urbanisé",
+    "theory": "L’urbanisation est l’augmentation de la part de la population qui vit en ville. Elle atteint environ 57 % de l’humanité et pourrait dépasser 68 % en 2050. Elle est ancienne et forte dans les pays développés (plus de 80 %), récente et rapide en Afrique et en Asie, où les villes accueillent l’exode rural et une forte croissance naturelle.",
+    "sample": "La population urbaine de l’Afrique pourrait doubler d’ici 2050, passant d’environ 700 millions à 1,4 milliard.",
+    "worked": "Cette croissance très rapide pose d’immenses défis de logement, d’emploi, de transport et d’accès à l’eau.",
+    "exercises": [
+     "Définis l’urbanisation.",
+     "Quelle part de l’humanité est urbaine ?",
+     "Compare l’urbanisation des pays développés et en développement.",
+     "Quelles sont les causes de la croissance urbaine ?",
+     "Quels défis pose la croissance des villes africaines ?"
+    ],
+    "test": [
+     "Quelle part de l’humanité vivra en ville en 2050 ?",
+     "Quel continent a l’urbanisation la plus rapide ?",
+     "Comment appelle-t-on le départ des campagnes vers les villes ?",
+     "Quel taux d’urbanisation dans les pays développés ?",
+     "Quelle population urbaine pour l’Afrique en 2050 ?"
+    ],
+    "steps": [
+     "Mesure l’urbanisation.",
+     "Compare les régions.",
+     "Explique ses causes."
+    ],
+    "answers": [
+     "plus de 68 %",
+     "l’Afrique",
+     "l’exode rural",
+     "plus de 80 %",
+     "environ 1,4 milliard"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l02": {
+   "fr": {
+    "title": "Centres et périphéries des villes",
+    "theory": "Les villes s’organisent entre centres et périphéries. Dans les pays développés, le centre concentre les fonctions de commandement ; les périphéries accueillent logements, zones commerciales et industrielles. L’étalement urbain gagne sur les terres agricoles. Dans les pays en développement, les périphéries comptent souvent de vastes quartiers informels.",
+    "sample": "À Los Angeles, l’agglomération s’étend sur plus de 100 km, avec des banlieues pavillonnaires reliées par des autoroutes.",
+    "worked": "Cet étalement urbain rend les habitants dépendants de la voiture et consomme beaucoup d’espace et d’énergie.",
+    "exercises": [
+     "Distingue centre et périphérie.",
+     "Qu’est-ce que l’étalement urbain ?",
+     "Décris l’organisation de Los Angeles.",
+     "Qu’est-ce qu’un quartier informel ?",
+     "Quels problèmes pose l’étalement urbain ?"
+    ],
+    "test": [
+     "Comment appelle-t-on l’extension de la ville sur la campagne ?",
+     "Quelle ville américaine illustre l’étalement ?",
+     "Où se trouvent les fonctions de commandement ?",
+     "Quel moyen de transport domine dans une ville étalée ?",
+     "Comment appelle-t-on un quartier construit sans autorisation ?"
+    ],
+    "steps": [
+     "Distingue les espaces.",
+     "Analyse l’étalement.",
+     "Compare les modèles."
+    ],
+    "answers": [
+     "l’étalement urbain",
+     "Los Angeles",
+     "dans le centre",
+     "la voiture",
+     "un quartier informel"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l03": {
+   "fr": {
+    "title": "Les inégalités dans les villes : ségrégation et bidonvilles",
+    "theory": "Dans les villes, les populations sont souvent séparées selon leurs revenus : c’est la ségrégation socio-spatiale. Les plus riches vivent parfois dans des quartiers fermés (gated communities), les plus pauvres dans des bidonvilles. Environ un milliard de personnes vivent dans des bidonvilles dans le monde.",
+    "sample": "À Mumbai, le bidonville de Dharavi abrite près d’un million de personnes au cœur de la ville.",
+    "worked": "Malgré la pauvreté, Dharavi est un lieu d’activité intense (recyclage, artisanat) : un bidonville n’est pas seulement un lieu de misère.",
+    "exercises": [
+     "Définis la ségrégation socio-spatiale.",
+     "Qu’est-ce qu’une gated community ?",
+     "Estime la population des bidonvilles du monde.",
+     "Décris Dharavi.",
+     "Pourquoi Dharavi est-il aussi un lieu d’activité ?"
+    ],
+    "test": [
+     "Combien de personnes vivent dans des bidonvilles ?",
+     "Dans quelle ville se trouve Dharavi ?",
+     "Combien d’habitants compte-t-il environ ?",
+     "Comment appelle-t-on un quartier résidentiel fermé et gardé ?",
+     "Quelle activité est importante à Dharavi ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Ensuite : Analyse un exemple.",
+     "Nuance l’image du bidonville."
+    ],
+    "answers": [
+     "environ un milliard",
+     "à Mumbai",
+     "près d’un million",
+     "une gated community",
+     "le recyclage"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l04": {
+   "fr": {
+    "title": "Les villes mondiales et la mondialisation",
+    "theory": "Certaines villes sont des nœuds de la mondialisation : les villes mondiales (New York, Londres, Tokyo, Paris, Shanghai). Elles concentrent les sièges des firmes multinationales, les bourses, les grands aéroports et ports. D’autres villes sont peu connectées. La mondialisation renforce la hiérarchie urbaine.",
+    "sample": "Londres concentre l’une des plus grandes places financières du monde et l’aéroport d’Heathrow, très fréquenté.",
+    "worked": "Ses fonctions financières, culturelles et ses connexions aériennes en font l’une des principales villes mondiales.",
+    "exercises": [
+     "Qu’est-ce qu’une ville mondiale ?",
+     "Cite quatre villes mondiales.",
+     "Quelles fonctions concentrent-elles ?",
+     "Pourquoi certaines villes sont-elles peu connectées ?",
+     "Comment la mondialisation renforce-t-elle la hiérarchie urbaine ?"
+    ],
+    "test": [
+     "Quel aéroport londonien est très fréquenté ?",
+     "Quelle ville américaine est une ville mondiale majeure ?",
+     "Que concentrent les villes mondiales ?",
+     "Quelle ville chinoise est devenue une ville mondiale ?",
+     "Comment appelle-t-on une entreprise présente dans plusieurs pays ?"
+    ],
+    "steps": [
+     "Définis la ville mondiale.",
+     "Identifie ses fonctions.",
+     "Explique la hiérarchie."
+    ],
+    "answers": [
+     "Heathrow",
+     "New York",
+     "les sièges de firmes, les bourses, les grands aéroports",
+     "Shanghai",
+     "une firme multinationale"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l05": {
+   "fr": {
+    "title": "Étude de cas : une mégapole du Sud, São Paulo",
+    "theory": "São Paulo, au Brésil, compte plus de 22 millions d’habitants. C’est le cœur économique du pays, avec un quartier d’affaires sur l’avenue Paulista. Mais la ville est très inégalitaire : les favelas côtoient des quartiers riches et des copropriétés fermées. Les embouteillages sont tels que les riches utilisent des hélicoptères.",
+    "sample": "São Paulo compte l’une des plus grandes flottes d’hélicoptères privés au monde.",
+    "worked": "Cette image résume les inégalités : les plus riches survolent une ville congestionnée où les plus pauvres passent des heures dans les transports.",
+    "exercises": [
+     "Situe São Paulo.",
+     "Pourquoi est-ce le cœur économique du Brésil ?",
+     "Qu’est-ce que l’avenue Paulista ?",
+     "Décris les inégalités de la ville.",
+     "Que révèle l’usage des hélicoptères ?"
+    ],
+    "test": [
+     "Dans quel pays se trouve São Paulo ?",
+     "Combien d’habitants compte la ville environ ?",
+     "Quelle avenue concentre les affaires ?",
+     "Comment appelle-t-on les bidonvilles brésiliens ?",
+     "Quel moyen de transport utilisent les plus riches ?"
+    ],
+    "steps": [
+     "D’abord : Situe la mégapole.",
+     "Décris ses fonctions.",
+     "Analyse ses inégalités."
+    ],
+    "answers": [
+     "au Brésil",
+     "plus de 22 millions",
+     "l’avenue Paulista",
+     "les favelas",
+     "l’hélicoptère"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l06": {
+   "fr": {
+    "title": "Méthode : comparer deux villes",
+    "theory": "Pour comparer deux villes, on choisit des critères communs : population, fonctions, organisation spatiale, inégalités, connexion à la mondialisation, défis. On peut utiliser un tableau comparatif, puis rédiger une synthèse qui montre les ressemblances et les différences.",
+    "sample": "Comparaison New York / Lagos : deux métropoles très peuplées, mais l’une est une ville mondiale riche, l’autre une ville du Sud en croissance rapide.",
+    "worked": "Le tableau fait apparaître des points communs (densité, inégalités) et des différences (richesse, connexions, services).",
+    "exercises": [
+     "Choisis deux villes.",
+     "Définis cinq critères.",
+     "Remplis un tableau comparatif.",
+     "Repère deux ressemblances.",
+     "Rédige une synthèse."
+    ],
+    "test": [
+     "Pourquoi choisir des critères communs ?",
+     "Quel outil facilite la comparaison ?",
+     "Que montre la synthèse ?",
+     "New York est-elle une ville mondiale ?",
+     "Lagos croît-elle rapidement ?"
+    ],
+    "steps": [
+     "Choisis les critères.",
+     "Ensuite : Compare attentivement tout ton travail.",
+     "Pour finir : Rédige la synthèse."
+    ],
+    "answers": [
+     "pour comparer rigoureusement",
+     "un tableau comparatif",
+     "ressemblances et différences",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l07": {
+   "fr": {
+    "title": "La ville durable",
+    "theory": "Une ville durable cherche à réduire son impact sur l’environnement tout en améliorant la vie des habitants : transports en commun, énergies renouvelables, bâtiments économes, espaces verts, mixité sociale. Des villes comme Fribourg-en-Brisgau (Allemagne) ou Medellín (Colombie) sont citées en exemple.",
+    "sample": "À Medellín, des téléphériques relient les quartiers pauvres des collines au métro de la ville.",
+    "worked": "Ce transport réduit les temps de trajet et désenclave les habitants : il associe progrès social et environnemental.",
+    "exercises": [
+     "Définis une ville durable.",
+     "Cite cinq aménagements durables.",
+     "Analyse l’exemple de Medellín.",
+     "Pourquoi Fribourg est-elle un modèle ?",
+     "Propose un aménagement durable pour ta ville."
+    ],
+    "test": [
+     "Quel transport relie les collines au métro de Medellín ?",
+     "Dans quel pays se trouve Medellín ?",
+     "Quelle ville allemande est un modèle de ville durable ?",
+     "Que réduit une ville durable ?",
+     "Qu’est-ce que la mixité sociale ?"
+    ],
+    "steps": [
+     "Définis la ville durable.",
+     "Analyse des exemples.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "le téléphérique",
+     "en Colombie",
+     "Fribourg-en-Brisgau",
+     "son impact sur l’environnement",
+     "la cohabitation de populations aux revenus différents"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l08": {
+   "fr": {
+    "title": "Révision : l’urbanisation du monde",
+    "theory": "L’urbanisation progresse partout, rapidement en Afrique et en Asie. Les villes s’organisent entre centres et périphéries et sont marquées par des inégalités. Les villes mondiales dominent la mondialisation. Les villes cherchent à devenir plus durables face aux défis du logement, des transports et de l’environnement.",
+    "sample": "Bilan : Tokyo, Lagos et São Paulo sont trois mégapoles aux situations très différentes.",
+    "worked": "La comparaison montre que l’urbanisation prend des formes variées selon le niveau de développement.",
+    "exercises": [
+     "Rappelle ce qu’est l’urbanisation.",
+     "Explique l’étalement urbain.",
+     "Définis une ville mondiale.",
+     "Cite deux formes d’inégalités urbaines.",
+     "Rédige une synthèse sur les villes."
+    ],
+    "test": [
+     "Quel taux d’urbanisation mondial aujourd’hui ?",
+     "Qu’est-ce qu’une mégapole ?",
+     "Qu’est-ce que la ségrégation socio-spatiale ?",
+     "Cite une ville mondiale.",
+     "Qu’est-ce qu’une ville durable ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Ensuite : Compare les villes.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "environ 57 %",
+     "une ville de plus de 10 millions d’habitants",
+     "la séparation des populations selon leurs revenus",
+     "Londres",
+     "une ville qui réduit son impact environnemental"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l09": {
+   "fr": {
+    "title": "Un monde de migrants",
+    "theory": "Un migrant est une personne qui quitte son pays pour s’installer dans un autre. Il y a environ 280 millions de migrants internationaux, soit 3,6 % de la population mondiale. Les migrations Sud-Nord sont importantes, mais les migrations Sud-Sud le sont autant. Les principaux pays d’accueil sont les États-Unis, l’Allemagne et l’Arabie saoudite.",
+    "sample": "Les États-Unis accueillent environ 50 millions d’immigrés, le plus grand nombre au monde.",
+    "worked": "Ils attirent par leurs emplois et leurs salaires ; la frontière avec le Mexique est l’un des passages migratoires les plus importants.",
+    "exercises": [
+     "Définis un migrant.",
+     "Combien y a-t-il de migrants dans le monde ?",
+     "Distingue migrations Sud-Nord et Sud-Sud.",
+     "Quels sont les principaux pays d’accueil ?",
+     "Pourquoi les États-Unis attirent-ils ?"
+    ],
+    "test": [
+     "Combien de migrants internationaux y a-t-il ?",
+     "Quelle part de la population mondiale représentent-ils ?",
+     "Quel pays accueille le plus d’immigrés ?",
+     "Avec quel pays les États-Unis partagent-ils une frontière migratoire ?",
+     "Les migrations Sud-Sud sont-elles importantes ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Mesure le phénomène.",
+     "Pour finir : Localise les flux."
+    ],
+    "answers": [
+     "environ 280 millions",
+     "environ 3,6 %",
+     "les États-Unis",
+     "le Mexique",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l10": {
+   "fr": {
+    "title": "Les causes des migrations",
+    "theory": "On migre pour des raisons économiques (trouver un emploi, de meilleurs salaires), politiques (fuir une guerre, des persécutions), familiales (rejoindre sa famille), climatiques ou pour étudier. Les réfugiés fuient les guerres et les persécutions et sont protégés par la convention de Genève (1951).",
+    "sample": "Depuis 2011, la guerre en Syrie a poussé plus de 6 millions de Syriens à fuir leur pays.",
+    "worked": "La plupart ont trouvé refuge dans les pays voisins (Turquie, Liban, Jordanie), une minorité en Europe.",
+    "exercises": [
+     "Cite cinq causes de migration.",
+     "Qu’est-ce qu’un réfugié ?",
+     "Que prévoit la convention de Genève ?",
+     "Analyse l’exemple syrien.",
+     "Où vont la plupart des réfugiés ?"
+    ],
+    "test": [
+     "Quel texte protège les réfugiés ?",
+     "En quelle année est-il signé ?",
+     "Combien de Syriens ont fui leur pays ?",
+     "Quel pays voisin en accueille le plus ?",
+     "Comment appelle-t-on une personne qui fuit une guerre ?"
+    ],
+    "steps": [
+     "Identifie les causes.",
+     "Distingue migrant et réfugié.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "la convention de Genève",
+     "1951",
+     "plus de 6 millions",
+     "la Turquie",
+     "un réfugié"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l11": {
+   "fr": {
+    "title": "Les routes migratoires vers l’Europe",
+    "theory": "L’Europe attire de nombreux migrants venus d’Afrique, du Moyen-Orient et d’Asie. Ils empruntent des routes dangereuses : traversée de la Méditerranée, route des Balkans. Des milliers de personnes meurent chaque année en mer. L’Union européenne contrôle ses frontières extérieures avec l’agence Frontex.",
+    "sample": "Depuis 2014, plus de 28 000 migrants sont morts ou ont disparu en tentant de traverser la Méditerranée.",
+    "worked": "Ce chiffre fait de la Méditerranée la route migratoire la plus meurtrière du monde.",
+    "exercises": [
+     "D’où viennent les migrants vers l’Europe ?",
+     "Quelles routes empruntent-ils ?",
+     "Pourquoi ces routes sont-elles dangereuses ?",
+     "Qu’est-ce que Frontex ?",
+     "Quelle île italienne est un point d’arrivée ?"
+    ],
+    "test": [
+     "Quelle mer est la route migratoire la plus meurtrière ?",
+     "Combien de morts ou disparus depuis 2014 ?",
+     "Quelle agence surveille les frontières de l’UE ?",
+     "Quelle route traverse l’Europe du Sud-Est ?",
+     "Quelle île italienne accueille de nombreux migrants ?"
+    ],
+    "steps": [
+     "Localise les routes.",
+     "Ensuite : Décris les dangers.",
+     "Présente les politiques."
+    ],
+    "answers": [
+     "la Méditerranée",
+     "plus de 28 000",
+     "Frontex",
+     "la route des Balkans",
+     "Lampedusa"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l12": {
+   "fr": {
+    "title": "Les effets des migrations",
+    "theory": "Les migrations ont des effets sur les pays de départ et d’accueil. Les migrants envoient de l’argent à leur famille (remises), ce qui aide les pays de départ. Dans les pays d’accueil, ils occupent des emplois et enrichissent la culture, mais leur intégration suscite parfois des débats. Le départ des diplômés (fuite des cerveaux) peut appauvrir les pays d’origine.",
+    "sample": "Les migrants envoient chaque année plus de 650 milliards de dollars vers leurs pays d’origine.",
+    "worked": "Ces remises dépassent l’aide publique au développement : elles font vivre des millions de familles.",
+    "exercises": [
+     "Qu’est-ce qu’une remise ?",
+     "Quels effets pour les pays de départ ?",
+     "Quels effets pour les pays d’accueil ?",
+     "Qu’est-ce que la fuite des cerveaux ?",
+     "Pourquoi l’intégration fait-elle débat ?"
+    ],
+    "test": [
+     "Combien d’argent les migrants envoient-ils chaque année ?",
+     "Comment appelle-t-on cet argent ?",
+     "Comment appelle-t-on le départ des diplômés ?",
+     "Les remises dépassent-elles l’aide au développement ?",
+     "Les migrants occupent-ils des emplois ?"
+    ],
+    "steps": [
+     "Identifie les effets.",
+     "Distingue départ et accueil.",
+     "Pour finir : Évalue le bilan."
+    ],
+    "answers": [
+     "plus de 650 milliards de dollars",
+     "des remises",
+     "la fuite des cerveaux",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l13": {
+   "fr": {
+    "title": "Le tourisme, une mobilité mondiale",
+    "theory": "Le tourisme est un déplacement d’au moins une nuit pour les loisirs. Environ 1,4 milliard d’arrivées de touristes internationaux sont enregistrées chaque année. La France, l’Espagne et les États-Unis sont les premières destinations. Le tourisme se développe avec la hausse des revenus, notamment en Chine.",
+    "sample": "La Chine est devenue le premier pays émetteur de touristes en dépenses.",
+    "worked": "L’enrichissement des classes moyennes chinoises transforme le tourisme mondial : de nouvelles destinations s’adaptent à cette clientèle.",
+    "exercises": [
+     "Définis le tourisme.",
+     "Combien de touristes internationaux y a-t-il ?",
+     "Quelles sont les premières destinations ?",
+     "Pourquoi le tourisme se développe-t-il ?",
+     "Quel rôle jouent les touristes chinois ?"
+    ],
+    "test": [
+     "Combien d’arrivées internationales par an environ ?",
+     "Quel pays est la première destination mondiale ?",
+     "Quel pays est le premier émetteur en dépenses ?",
+     "Combien de nuits minimum pour parler de tourisme ?",
+     "Quel pays méditerranéen est une grande destination ?"
+    ],
+    "steps": [
+     "Définis le tourisme.",
+     "Ensuite : Mesure les flux.",
+     "Explique leur croissance."
+    ],
+    "answers": [
+     "environ 1,4 milliard",
+     "la France",
+     "la Chine",
+     "une",
+     "l’Espagne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l14": {
+   "fr": {
+    "title": "Les espaces du tourisme et leurs effets",
+    "theory": "Le tourisme transforme des espaces : littoraux (stations balnéaires), montagnes (stations de ski), villes historiques, parcs naturels. Il crée des emplois et des revenus, mais peut provoquer le surtourisme, la hausse des prix, la pollution et la dégradation des milieux. Le tourisme durable cherche à limiter ces effets.",
+    "sample": "À Venise, environ 25 millions de visiteurs par an pour 50 000 habitants dans le centre historique.",
+    "worked": "Le surtourisme chasse les habitants et fragilise la ville : Venise a instauré un droit d’entrée pour les visiteurs à la journée.",
+    "exercises": [
+     "Cite quatre espaces touristiques.",
+     "Quels avantages apporte le tourisme ?",
+     "Qu’est-ce que le surtourisme ?",
+     "Analyse l’exemple de Venise.",
+     "Qu’est-ce que le tourisme durable ?"
+    ],
+    "test": [
+     "Combien de visiteurs reçoit Venise par an ?",
+     "Combien d’habitants dans son centre historique ?",
+     "Quelle mesure Venise a-t-elle prise ?",
+     "Comment appelle-t-on l’excès de touristes ?",
+     "Le tourisme crée-t-il des emplois ?"
+    ],
+    "steps": [
+     "Identifie les espaces.",
+     "Ensuite : Évalue les effets.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "environ 25 millions",
+     "environ 50 000",
+     "un droit d’entrée",
+     "le surtourisme",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l15": {
+   "fr": {
+    "title": "Méthode : lire une carte de flux",
+    "theory": "Une carte de flux représente des déplacements par des flèches. L’épaisseur de la flèche indique l’importance du flux, sa direction indique le sens. On repère les principaux espaces de départ et d’arrivée, puis on explique les flux par les causes des migrations ou du tourisme.",
+    "sample": "Sur une carte des migrations, une flèche épaisse relie l’Amérique centrale aux États-Unis.",
+    "worked": "Elle montre un flux migratoire majeur, expliqué par l’écart de richesse et la proximité géographique.",
+    "exercises": [
+     "Lis la légende d’une carte de flux.",
+     "Repère le flux le plus important.",
+     "Identifie les espaces de départ.",
+     "Identifie les espaces d’arrivée.",
+     "Explique un flux."
+    ],
+    "test": [
+     "Quel figuré représente un flux ?",
+     "Que signifie l’épaisseur d’une flèche ?",
+     "Qu’indique la direction de la flèche ?",
+     "Faut-il expliquer les flux ?",
+     "Quel grand flux relie l’Amérique centrale aux États-Unis ?"
+    ],
+    "steps": [
+     "D’abord : Lis la légende.",
+     "Ensuite : Repère les flux.",
+     "Pour finir : Explique-les."
+    ],
+    "answers": [
+     "par une flèche",
+     "l’importance du flux",
+     "le sens du déplacement",
+     "oui",
+     "un flux migratoire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l16": {
+   "fr": {
+    "title": "Révision : mobilités humaines",
+    "theory": "Les mobilités transnationales comprennent les migrations et le tourisme. Les migrants partent pour des raisons économiques, politiques ou climatiques ; leurs effets sont nombreux pour les pays de départ et d’accueil. Le tourisme est une mobilité de loisir en forte croissance qui transforme les espaces.",
+    "sample": "Distinction : un touriste revient chez lui après son séjour ; un migrant s’installe durablement ailleurs.",
+    "worked": "Les deux sont des mobilités internationales, mais leur durée et leurs motifs diffèrent.",
+    "exercises": [
+     "Distingue migrant et touriste.",
+     "Cite trois causes de migration.",
+     "Cite deux effets des migrations.",
+     "Explique le surtourisme.",
+     "Rédige une synthèse sur les mobilités."
+    ],
+    "test": [
+     "Quel est le nombre de migrants internationaux ?",
+     "Que définit le statut de réfugié ?",
+     "Quelle est la première destination touristique ?",
+     "Que désigne le mot remise en géographie ?",
+     "Quelle route migratoire est la plus meurtrière ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Compare les mobilités.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "environ 280 millions",
+     "une personne qui fuit une guerre ou des persécutions",
+     "la France",
+     "l’argent envoyé par un migrant à sa famille",
+     "la Méditerranée"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l17": {
+   "fr": {
+    "title": "Mers et océans : un monde maritimisé",
+    "theory": "La mondialisation s’appuie sur le transport maritime : environ 80 % du commerce mondial en volume passe par la mer. Les porte-conteneurs relient les grands ports (Shanghai, Singapour, Rotterdam). Les routes maritimes empruntent des passages stratégiques : canaux de Suez et de Panama, détroits de Malacca et d’Ormuz.",
+    "sample": "Le canal de Suez permet d’éviter le contournement de l’Afrique : environ 12 % du commerce mondial y passe.",
+    "worked": "En 2021, le blocage du canal par un porte-conteneurs a désorganisé le commerce mondial pendant plusieurs jours.",
+    "exercises": [
+     "Quelle part du commerce passe par la mer ?",
+     "Qu’est-ce qu’un porte-conteneurs ?",
+     "Cite trois grands ports.",
+     "Cite quatre passages stratégiques.",
+     "Que s’est-il passé en 2021 à Suez ?"
+    ],
+    "test": [
+     "Quelle part du commerce mondial passe par la mer ?",
+     "Quel est le premier port du monde ?",
+     "Quel canal relie la Méditerranée à la mer Rouge ?",
+     "Quel canal relie l’Atlantique au Pacifique ?",
+     "Quel détroit relie l’océan Indien au Pacifique ?"
+    ],
+    "steps": [
+     "Mesure la maritimisation.",
+     "Localise les routes.",
+     "Explique les enjeux."
+    ],
+    "answers": [
+     "environ 80 %",
+     "Shanghai",
+     "le canal de Suez",
+     "le canal de Panama",
+     "le détroit de Malacca"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l18": {
+   "fr": {
+    "title": "Les mers et océans, des espaces convoités",
+    "theory": "Les mers sont riches en ressources : poissons, pétrole et gaz offshore, minerais des fonds marins. Les États contrôlent une zone économique exclusive (ZEE) de 200 milles marins. La France possède la deuxième ZEE du monde grâce à ses territoires d’outre-mer. Les océans sont menacés par la surpêche et la pollution plastique.",
+    "sample": "La ZEE française couvre environ 10,2 millions de km², surtout grâce à la Polynésie et à la Nouvelle-Calédonie.",
+    "worked": "Cette immense surface donne à la France des ressources et une présence dans tous les océans.",
+    "exercises": [
+     "Quelles ressources trouve-t-on dans les mers ?",
+     "Qu’est-ce qu’une ZEE ?",
+     "Pourquoi la France a-t-elle une grande ZEE ?",
+     "Qu’est-ce que la surpêche ?",
+     "Quelles pollutions menacent les océans ?"
+    ],
+    "test": [
+     "Quelle largeur a une ZEE ?",
+     "Quel rang a la ZEE française ?",
+     "Quelle est sa superficie ?",
+     "Quel territoire français du Pacifique y contribue beaucoup ?",
+     "Comment appelle-t-on une pêche excessive ?"
+    ],
+    "steps": [
+     "Identifie les ressources.",
+     "Explique le contrôle des États.",
+     "Pour finir : Repère les menaces."
+    ],
+    "answers": [
+     "200 milles marins",
+     "la deuxième",
+     "environ 10,2 millions de km²",
+     "la Polynésie française",
+     "la surpêche"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l19": {
+   "fr": {
+    "title": "Les États-Unis, une puissance mondiale",
+    "theory": "Les États-Unis sont la première puissance économique mondiale. Ils dominent par leurs firmes multinationales (Apple, Google, Amazon), leur monnaie (le dollar), leur armée, leur culture (cinéma, musique) et leurs universités. Leur territoire, de 9,8 millions de km², est riche en ressources et ouvert sur deux océans.",
+    "sample": "Hollywood produit des films vus dans le monde entier : c’est un instrument du soft power américain.",
+    "worked": "La puissance culturelle diffuse le mode de vie américain et renforce l’influence des États-Unis sans recourir à la force.",
+    "exercises": [
+     "Pourquoi les États-Unis sont-ils une puissance mondiale ?",
+     "Cite trois firmes américaines.",
+     "Qu’est-ce que le soft power ?",
+     "Quel est le rôle de Hollywood ?",
+     "Décris le territoire américain."
+    ],
+    "test": [
+     "Quelle est la monnaie des États-Unis ?",
+     "Quel quartier de Los Angeles produit des films ?",
+     "Quelle superficie ont les États-Unis ?",
+     "Sur quels océans s’ouvrent-ils ?",
+     "Comment appelle-t-on la puissance d’influence culturelle ?"
+    ],
+    "steps": [
+     "Identifie les formes de puissance.",
+     "Ensuite : Analyse un exemple.",
+     "Décris le territoire."
+    ],
+    "answers": [
+     "le dollar",
+     "Hollywood",
+     "9,8 millions de km²",
+     "l’Atlantique et le Pacifique",
+     "le soft power"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l20": {
+   "fr": {
+    "title": "L’adaptation du territoire américain à la mondialisation",
+    "theory": "Le territoire américain se recompose avec la mondialisation. Le Nord-Est (Megalopolis, de Boston à Washington) reste un centre de commandement. La Sun Belt (Sud et Ouest) attire population et industries de pointe (Silicon Valley). L’ancienne Manufacturing Belt (Rust Belt) a souffert de la désindustrialisation. Les façades maritimes et la frontière mexicaine sont des interfaces.",
+    "sample": "La Silicon Valley, près de San Francisco, concentre les géants du numérique (Apple, Google, Meta).",
+    "worked": "Universités, capitaux et entreprises innovantes s’y concentrent : c’est un technopôle de rang mondial tourné vers le Pacifique.",
+    "exercises": [
+     "Qu’est-ce que la Megalopolis ?",
+     "Qu’est-ce que la Sun Belt ?",
+     "Pourquoi parle-t-on de Rust Belt ?",
+     "Décris la Silicon Valley.",
+     "Pourquoi la frontière mexicaine est-elle une interface ?"
+    ],
+    "test": [
+     "Quelles villes bornent la Megalopolis ?",
+     "Quel technopôle se trouve près de San Francisco ?",
+     "Comment appelle-t-on l’ancienne région industrielle en crise ?",
+     "Quelle région du Sud attire population et industries ?",
+     "Comment appelle-t-on les usines mexicaines près de la frontière ?"
+    ],
+    "steps": [
+     "D’abord : Repère les régions.",
+     "Explique les dynamiques.",
+     "Analyse les interfaces."
+    ],
+    "answers": [
+     "Boston et Washington",
+     "la Silicon Valley",
+     "la Rust Belt",
+     "la Sun Belt",
+     "les maquiladoras"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l21": {
+   "fr": {
+    "title": "L’Afrique de l’Ouest, un ensemble géographique en mutation",
+    "theory": "L’Afrique de l’Ouest regroupe 16 pays et plus de 400 millions d’habitants, dont le Nigeria, pays le plus peuplé d’Afrique. Elle connaît une forte croissance démographique et urbaine (Lagos, Abidjan, Dakar). Elle exporte des matières premières (pétrole, cacao, or) et s’insère de façon inégale dans la mondialisation.",
+    "sample": "La Côte d’Ivoire et le Ghana produisent environ 60 % du cacao mondial.",
+    "worked": "Ce cacao est exporté vers l’Europe pour fabriquer du chocolat : la région dépend fortement de quelques matières premières.",
+    "exercises": [
+     "Combien de pays compte l’Afrique de l’Ouest ?",
+     "Quel est le pays le plus peuplé ?",
+     "Quelles matières premières la région exporte-t-elle ?",
+     "Quels pays produisent le plus de cacao ?",
+     "Pourquoi parle-t-on d’insertion inégale ?"
+    ],
+    "test": [
+     "Combien d’habitants compte l’Afrique de l’Ouest ?",
+     "Quel pays est le plus peuplé d’Afrique ?",
+     "Quelle part du cacao mondial produisent la Côte d’Ivoire et le Ghana ?",
+     "Quelle grande ville est la capitale économique de la Côte d’Ivoire ?",
+     "Quelle matière première le Nigeria exporte-t-il ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’ensemble.",
+     "Décris ses dynamiques.",
+     "Explique son insertion."
+    ],
+    "answers": [
+     "plus de 400 millions",
+     "le Nigeria",
+     "environ 60 %",
+     "Abidjan",
+     "le pétrole"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l22": {
+   "fr": {
+    "title": "Les défis de l’Afrique de l’Ouest",
+    "theory": "L’Afrique de l’Ouest doit relever de nombreux défis : emploi des jeunes, croissance rapide des villes, accès à l’eau et à l’électricité, insécurité au Sahel (groupes armés), effets du changement climatique (sécheresses, désertification). Des organisations régionales comme la CEDEAO favorisent la coopération.",
+    "sample": "Le projet de Grande Muraille verte vise à planter une bande de végétation de 8 000 km à travers le Sahel.",
+    "worked": "Il doit lutter contre la désertification, restaurer les terres et créer des emplois ; sa réalisation reste toutefois incomplète.",
+    "exercises": [
+     "Cite cinq défis de l’Afrique de l’Ouest.",
+     "Pourquoi l’emploi des jeunes est-il un défi ?",
+     "Qu’est-ce que la désertification ?",
+     "Qu’est-ce que la Grande Muraille verte ?",
+     "Quel est le rôle de la CEDEAO ?"
+    ],
+    "test": [
+     "Quelle longueur doit avoir la Grande Muraille verte ?",
+     "Contre quoi lutte-t-elle ?",
+     "Quelle organisation régionale regroupe les pays ouest-africains ?",
+     "Quelle région connaît l’insécurité liée aux groupes armés ?",
+     "Comment appelle-t-on l’avancée du désert ?"
+    ],
+    "steps": [
+     "Identifie les défis.",
+     "Ensuite : Analyse un projet.",
+     "Présente la coopération."
+    ],
+    "answers": [
+     "8 000 km",
+     "la désertification",
+     "la CEDEAO",
+     "le Sahel",
+     "la désertification"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l23": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis des États-Unis",
+    "theory": "Le croquis de l’organisation du territoire des États-Unis représente les centres d’impulsion (Megalopolis, Californie, Texas), les espaces dynamiques (Sun Belt), les espaces en reconversion (Rust Belt), les interfaces (façades maritimes, frontière mexicaine) et les flux. La légende est organisée en parties.",
+    "sample": "Légende : 1. Des centres de commandement ; 2. Des dynamiques régionales contrastées ; 3. Un territoire ouvert sur le monde.",
+    "worked": "Cette organisation montre que le territoire américain est hiérarchisé et tourné vers la mondialisation.",
+    "exercises": [
+     "Liste les éléments à représenter.",
+     "Choisis les figurés.",
+     "Organise la légende en trois parties.",
+     "Réalise le croquis.",
+     "Donne un titre."
+    ],
+    "test": [
+     "Comment représente-t-on un centre d’impulsion ?",
+     "Comment représente-t-on une interface ?",
+     "Comment représente-t-on un flux ?",
+     "Combien de parties a la légende ?",
+     "Que montre le titre ?"
+    ],
+    "steps": [
+     "D’abord : Liste les éléments.",
+     "Choisis les figurés.",
+     "Organise la légende."
+    ],
+    "answers": [
+     "par un cercle ou un aplat foncé",
+     "par un trait épais le long de la côte ou de la frontière",
+     "par une flèche",
+     "trois",
+     "l’idée principale du croquis"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l24": {
+   "fr": {
+    "title": "Révision : espaces transformés par la mondialisation",
+    "theory": "La mondialisation transforme les espaces : les mers et océans deviennent des espaces de circulation et de convoitise ; le territoire des États-Unis se recompose entre régions dynamiques et en crise ; l’Afrique de l’Ouest s’insère inégalement, entre exportations de matières premières et croissance urbaine.",
+    "sample": "Comparaison : les États-Unis organisent la mondialisation, l’Afrique de l’Ouest la subit davantage.",
+    "worked": "La mondialisation profite inégalement aux territoires selon leur niveau de développement et leur position.",
+    "exercises": [
+     "Explique la maritimisation.",
+     "Rappelle la définition de la ZEE.",
+     "Décris l’organisation du territoire américain.",
+     "Décris l’insertion de l’Afrique de l’Ouest.",
+     "Rédige une synthèse sur la mondialisation."
+    ],
+    "test": [
+     "Quel moyen de transport domine le commerce mondial ?",
+     "Quelle région des États-Unis concentre le numérique ?",
+     "Quel pays est le plus peuplé d’Afrique de l’Ouest ?",
+     "Quel canal a été bloqué en 2021 ?",
+     "Quelle est la ZEE de la France ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Compare les espaces.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "le transport maritime",
+     "la Silicon Valley",
+     "le Nigeria",
+     "le canal de Suez",
+     "la deuxième du monde"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "5bc49616963c71d9d04281a0b35aee17bb41f18ac10d39d2f2dc0c5e7e3f3870",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il curricolo (D.M. 254/2012), in vigore nel 2026/27 per la classe seconda della secondaria di primo grado: Italiano — lettura di testi letterari (dalle origini al Settecento), generi narrativi (lettera, diario, autobiografia, giallo, umoristico), scrittura, lessico, sintassi della frase semplice (analisi logica)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Italiano · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Letteratura dalle origini al Cinquecento",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06"
+   ]
+  },
+  {
+   "title": "Dal Seicento al Settecento e i generi",
+   "keys": [
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08",
+    "eu-year-it-lower-m2-l09",
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12"
+   ]
+  },
+  {
+   "title": "L’analisi logica",
+   "keys": [
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16",
+    "eu-year-it-lower-m2-l17",
+    "eu-year-it-lower-m2-l18"
+   ]
+  },
+  {
+   "title": "Lessico e scrittura",
+   "keys": [
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "Le origini: dal latino al volgare",
+    "theory": "Nel Medioevo il latino resta la lingua della cultura, ma la gente parla i volgari, lingue nate dal latino parlato. Uno dei primi documenti in volgare italiano è il Placito capuano (960), una testimonianza in tribunale. Nel Duecento nascono le prime opere letterarie in volgare.",
+    "sample": "«Sao ko kelle terre, per kelle fini que ki contene, trenta anni le possette parte Sancti Benedicti» (Placito capuano, 960).",
+    "worked": "La frase, in un volgare campano, afferma che quelle terre appartengono da trent’anni al monastero di San Benedetto: è uno dei primi testi in lingua italiana.",
+    "exercises": [
+     "Che cos’è il volgare?",
+     "In quale anno fu scritto il Placito capuano?",
+     "Perché il latino restava la lingua della cultura?",
+     "Traduci in italiano moderno «trenta anni».",
+     "Quale lingua è madre dell’italiano?"
+    ],
+    "test": [
+     "Come si chiama il primo documento in volgare citato?",
+     "In quale secolo nascono le prime opere letterarie in volgare?",
+     "Quale monastero è nominato nel Placito?",
+     "Da quale lingua derivano i volgari?",
+     "Da quanti anni le terre appartengono al monastero?"
+    ],
+    "steps": [
+     "Leggi il testo antico.",
+     "Riconosci le parole simili all’italiano.",
+     "Ricostruisci il significato."
+    ],
+    "answers": [
+     "il Placito capuano",
+     "nel Duecento",
+     "San Benedetto",
+     "dal latino",
+     "trenta"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "San Francesco e il Cantico delle creature",
+    "theory": "Il Cantico delle creature (1224 circa) di san Francesco d’Assisi è uno dei primi testi poetici della letteratura italiana, scritto in volgare umbro. È una lode a Dio attraverso le sue creature: frate Sole, sora Luna, frate Vento, sora Acqua, frate Focu, sora nostra matre Terra e infine sora Morte.",
+    "sample": "«Laudato si’, mi’ Signore, per sora Luna e le stelle: / in celu l’ài formate clarite et pretiose et belle».",
+    "worked": "Francesco loda Dio per la Luna e le stelle, chiamate sorelle, che Dio ha creato luminose, preziose e belle: tutte le creature sono parte di una famiglia.",
+    "exercises": [
+     "In quale volgare è scritto il Cantico?",
+     "Elenca le creature lodate da Francesco.",
+     "Perché Francesco chiama «fratelli» e «sorelle» le creature?",
+     "Fai la parafrasi dei due versi sulla Luna.",
+     "Quale messaggio esprime il Cantico?"
+    ],
+    "test": [
+     "Chi ha scritto il Cantico delle creature?",
+     "In quale anno circa fu composto il Cantico?",
+     "Come viene chiamata la Luna?",
+     "Come vengono descritte le stelle?",
+     "Quale creatura viene nominata alla fine del Cantico?"
+    ],
+    "steps": [
+     "Leggi il testo ad alta voce.",
+     "Individua le creature e gli aggettivi.",
+     "Rifletti sul messaggio di fraternità."
+    ],
+    "answers": [
+     "san Francesco d’Assisi",
+     "nel 1224",
+     "sora Luna",
+     "clarite, pretiose et belle",
+     "sora Morte"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "Dante Alighieri e la Divina Commedia",
+    "theory": "Dante Alighieri (Firenze 1265 – Ravenna 1321) è il padre della lingua italiana. La Divina Commedia narra il viaggio di Dante nei tre regni dell’aldilà: Inferno, Purgatorio, Paradiso. È composta da 100 canti in terzine di endecasillabi a rima incatenata (ABA BCB). Le guide sono Virgilio e Beatrice.",
+    "sample": "«Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura, / ché la diritta via era smarrita».",
+    "worked": "A trentacinque anni (metà della vita) Dante si perde in un bosco buio, simbolo del peccato, perché ha abbandonato la strada del bene.",
+    "exercises": [
+     "Dove nacque Dante?",
+     "Quanti canti ha la Divina Commedia?",
+     "Chi sono le guide di Dante?",
+     "Che cosa rappresenta la selva oscura?",
+     "Che cos’è la rima incatenata?"
+    ],
+    "test": [
+     "In quale anno nacque Dante?",
+     "Quali sono i tre regni dell’aldilà?",
+     "Chi guida Dante nell’Inferno?",
+     "Come si chiama la strofa usata nella Commedia?",
+     "Dove morì Dante?"
+    ],
+    "steps": [
+     "Colloca l’autore nel tempo.",
+     "Leggi i versi e trova le parole chiave.",
+     "Interpreta il significato simbolico."
+    ],
+    "answers": [
+     "1265",
+     "Inferno, Purgatorio, Paradiso",
+     "Virgilio",
+     "la terzina",
+     "a Ravenna"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "Francesco Petrarca e il Canzoniere",
+    "theory": "Francesco Petrarca (1304-1374) scrisse il Canzoniere, raccolta di 366 componimenti in volgare, dedicati soprattutto a Laura, la donna amata. La forma più usata è il sonetto: 14 endecasillabi divisi in due quartine e due terzine. Petrarca analizza i propri sentimenti con introspezione.",
+    "sample": "«Erano i capei d’oro a l’aura sparsi» (Canzoniere, 90): Petrarca ricorda i capelli biondi di Laura mossi dal vento.",
+    "worked": "Il gioco di parole «l’aura / Laura» unisce il vento e il nome dell’amata; il ricordo idealizza la bellezza della donna.",
+    "exercises": [
+     "Quanti componimenti contiene il Canzoniere?",
+     "Chi è Laura?",
+     "Descrivi la struttura del sonetto.",
+     "Spiega il gioco di parole «l’aura / Laura».",
+     "Che cos’è l’introspezione?"
+    ],
+    "test": [
+     "In quale anno nacque Petrarca?",
+     "Quanti versi ha un sonetto?",
+     "Da quante quartine è formato il sonetto?",
+     "Di che colore sono i capelli di Laura?",
+     "Quale forma poetica usa più spesso Petrarca?"
+    ],
+    "steps": [
+     "Leggi il componimento.",
+     "Riconosci la struttura metrica.",
+     "Interpreta immagini e sentimenti."
+    ],
+    "answers": [
+     "366",
+     "la donna amata da Petrarca",
+     "due quartine e due terzine di endecasillabi",
+     "il vento e il nome dell’amata",
+     "l’analisi dei propri sentimenti"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "Giovanni Boccaccio e il Decameron",
+    "theory": "Giovanni Boccaccio (1313-1375) scrisse il Decameron: durante la peste di Firenze del 1348 dieci giovani si rifugiano in campagna e per dieci giorni raccontano ciascuno una novella al giorno, per un totale di 100 novelle. I temi sono l’amore, l’intelligenza, la fortuna e la beffa.",
+    "sample": "Nella novella di Chichibio il cuoco, che ha dato una coscia di gru alla fidanzata, sostiene che le gru hanno una zampa sola; con una battuta pronta si salva dalla punizione.",
+    "worked": "La novella celebra l’intelligenza e la prontezza di spirito: la parola giusta al momento giusto salva il protagonista.",
+    "exercises": [
+     "Perché i giovani del Decameron si rifugiano in campagna?",
+     "Quante novelle contiene il Decameron?",
+     "Racconta la novella di Chichibio.",
+     "Quali sono i temi del Decameron?",
+     "Che cos’è una cornice narrativa?"
+    ],
+    "test": [
+     "Quanti giovani raccontano le novelle?",
+     "In quale anno scoppiò la peste a Firenze?",
+     "Che mestiere fa Chichibio?",
+     "Che cosa sostiene Chichibio sulle gru?",
+     "Per quanti giorni raccontano le novelle?"
+    ],
+    "steps": [
+     "Prima: Leggi la novella.",
+     "Individua personaggi e beffa.",
+     "Infine: Riconosci il tema."
+    ],
+    "answers": [
+     "dieci",
+     "1348",
+     "il cuoco",
+     "che hanno una zampa sola",
+     "dieci"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "Il Rinascimento: Ariosto e Machiavelli",
+    "theory": "Nel Cinquecento Ludovico Ariosto scrive l’Orlando furioso, poema cavalleresco in ottave, che narra le avventure dei paladini di Carlo Magno e la follia d’amore di Orlando per Angelica. Niccolò Machiavelli scrive Il Principe (1513), trattato politico sul modo di conquistare e mantenere il potere.",
+    "sample": "Astolfo vola sulla Luna con l’ippogrifo per recuperare il senno perduto di Orlando, conservato in un’ampolla.",
+    "worked": "L’episodio, fantastico e ironico, mostra lo stile di Ariosto: sulla Luna si trova tutto ciò che gli uomini perdono sulla Terra.",
+    "exercises": [
+     "Che cos’è un poema cavalleresco?",
+     "Di chi è innamorato Orlando?",
+     "Racconta il viaggio di Astolfo sulla Luna.",
+     "Di che cosa parla Il Principe?",
+     "Che cos’è un’ottava?"
+    ],
+    "test": [
+     "Chi ha scritto l’Orlando furioso?",
+     "Su quale animale vola Astolfo?",
+     "Dove si trova il senno di Orlando?",
+     "In quale anno fu scritto Il Principe?",
+     "Di quale re sono paladini i cavalieri?"
+    ],
+    "steps": [
+     "Colloca l’opera nel Cinquecento.",
+     "Poi: Leggi l’episodio.",
+     "Riconosci ironia e fantasia."
+    ],
+    "answers": [
+     "Ludovico Ariosto",
+     "l’ippogrifo",
+     "sulla Luna, in un’ampolla",
+     "1513",
+     "Carlo Magno"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "Galileo e la prosa scientifica",
+    "theory": "Nel Seicento Galileo Galilei scrive in italiano, e non in latino, per farsi capire da un pubblico più ampio. Il Dialogo sopra i due massimi sistemi del mondo (1632) mette a confronto il sistema tolemaico e quello copernicano attraverso un dialogo fra tre personaggi: Salviati, Sagredo e Simplicio.",
+    "sample": "Salviati sostiene Copernico, Simplicio difende Tolomeo e Aristotele, Sagredo è la persona colta e aperta che ascolta e giudica.",
+    "worked": "La forma del dialogo permette di presentare idee diverse in modo vivace e di rendere comprensibile un argomento scientifico.",
+    "exercises": [
+     "Perché Galileo scrive in italiano?",
+     "Quali sistemi confronta il Dialogo?",
+     "Chi sono i tre personaggi del Dialogo?",
+     "Quale personaggio difende Tolomeo?",
+     "Perché la forma del dialogo è efficace?"
+    ],
+    "test": [
+     "In quale anno fu pubblicato il Dialogo?",
+     "Chi sostiene Copernico nel Dialogo?",
+     "Chi difende Aristotele?",
+     "Quale personaggio ascolta e giudica?",
+     "In quale lingua scrive Galileo il Dialogo?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua le posizioni dei personaggi.",
+     "Valuta gli argomenti."
+    ],
+    "answers": [
+     "1632",
+     "Salviati",
+     "Simplicio",
+     "Sagredo",
+     "in italiano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "Carlo Goldoni e la riforma del teatro",
+    "theory": "Carlo Goldoni (1707-1793) riformò il teatro italiano: sostituì le maschere della Commedia dell’arte, che improvvisavano, con personaggi realistici e copioni scritti. Le sue commedie, come La locandiera e Il servitore di due padroni, rappresentano con ironia la società veneziana del Settecento.",
+    "sample": "Nella Locandiera Mirandolina, abile proprietaria di una locanda, fa innamorare il Cavaliere che disprezza le donne, ma alla fine sposa il cameriere Fabrizio.",
+    "worked": "Mirandolina è un personaggio realistico e intelligente: Goldoni ritrae con ironia la società e i rapporti tra classi sociali.",
+    "exercises": [
+     "Che cosa cambiò Goldoni nel teatro?",
+     "Che cos’era la Commedia dell’arte?",
+     "Chi è Mirandolina?",
+     "Chi sposa Mirandolina alla fine?",
+     "Cita due commedie di Goldoni."
+    ],
+    "test": [
+     "In quale città è ambientato il teatro di Goldoni?",
+     "Che lavoro fa Mirandolina?",
+     "Chi disprezza le donne nella Locandiera?",
+     "Come si chiama il cameriere?",
+     "In quale secolo visse Goldoni?"
+    ],
+    "steps": [
+     "Prima: Leggi la scena.",
+     "Individua i personaggi e i loro rapporti.",
+     "Riconosci l’ironia e la critica sociale."
+    ],
+    "answers": [
+     "Venezia",
+     "la locandiera",
+     "il Cavaliere",
+     "Fabrizio",
+     "nel Settecento"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "La lettera e il diario",
+    "theory": "La lettera personale si rivolge a una persona cara, con registro informale, e contiene data, saluto, messaggio, congedo e firma. Il diario è una scrittura intima in cui si annotano esperienze, emozioni e riflessioni. Un diario celebre è quello di Anna Frank, scritto durante la Seconda guerra mondiale.",
+    "sample": "Anna Frank scrive al suo diario chiamandolo «Kitty» e racconta la vita nascosta nell’alloggio segreto ad Amsterdam.",
+    "worked": "Il diario diventa un’amica a cui confidare paure e speranze: per questo Anna gli dà un nome e scrive come in una lettera.",
+    "exercises": [
+     "Quali sono le parti di una lettera personale?",
+     "Come chiama il suo diario Anna Frank?",
+     "Scrivi una pagina di diario su una giornata importante.",
+     "Scrivi una lettera a un amico che hai conosciuto in vacanza.",
+     "Che differenza c’è tra lettera e diario?"
+    ],
+    "test": [
+     "In quale città si nascose Anna Frank?",
+     "Durante quale guerra scrisse il diario?",
+     "Dove viveva nascosta Anna?",
+     "Quale registro usa la lettera personale?",
+     "Che cosa si annota in un diario?"
+    ],
+    "steps": [
+     "Scegli il destinatario o il diario.",
+     "Racconta fatti ed emozioni.",
+     "Rispetta la struttura del testo."
+    ],
+    "answers": [
+     "Amsterdam",
+     "la Seconda guerra mondiale",
+     "nell’alloggio segreto",
+     "informale",
+     "esperienze, emozioni e riflessioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "L’autobiografia",
+    "theory": "L’autobiografia racconta la propria vita: l’autore coincide con il narratore e con il protagonista. Segue di solito l’ordine cronologico e alterna fatti e riflessioni. Esempi celebri: le Confessioni di sant’Agostino, la Vita di Vittorio Alfieri, e nel Novecento «Lessico famigliare» di Natalia Ginzburg.",
+    "sample": "In «Lessico famigliare» Natalia Ginzburg ricostruisce la sua famiglia attraverso le espressioni e i modi di dire usati in casa.",
+    "worked": "Le parole della famiglia diventano il filo della memoria: ogni frase tipica riporta alla mente persone ed episodi.",
+    "exercises": [
+     "Che cosa caratterizza un’autobiografia?",
+     "Chi ha scritto «Lessico famigliare»?",
+     "Scrivi un episodio autobiografico della tua infanzia.",
+     "Elenca tre espressioni tipiche della tua famiglia.",
+     "Cita un’autobiografia classica."
+    ],
+    "test": [
+     "Chi coincide con il narratore in un’autobiografia?",
+     "Che cosa usa Ginzburg per ricostruire la famiglia?",
+     "Chi scrisse le Confessioni?",
+     "Chi scrisse la Vita nel Settecento?",
+     "In quale ordine si raccontano di solito i fatti?"
+    ],
+    "steps": [
+     "Scegli i ricordi importanti.",
+     "Poi: Mettili in ordine.",
+     "Alterna fatti e riflessioni."
+    ],
+    "answers": [
+     "l’autore",
+     "le espressioni e i modi di dire della famiglia",
+     "sant’Agostino",
+     "Vittorio Alfieri",
+     "cronologico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "Il giallo e il racconto umoristico",
+    "theory": "Il giallo ruota intorno a un delitto o un mistero: un investigatore raccoglie indizi, interroga i sospettati e arriva alla soluzione con il ragionamento. Il racconto umoristico fa sorridere con equivoci, paradossi ed esagerazioni. In Italia è famoso il commissario Montalbano di Andrea Camilleri; Achille Campanile è un maestro dell’umorismo.",
+    "sample": "Il detective nota che il testimone dice di aver visto il ladro «alla luce della luna piena», ma quella notte il calendario segnava luna nuova: il testimone mente.",
+    "worked": "L’indizio (la fase lunare) smaschera la falsa testimonianza: il ragionamento logico porta alla soluzione.",
+    "exercises": [
+     "Quali sono gli elementi del giallo?",
+     "Spiega l’indizio della luna.",
+     "Chi ha creato il commissario Montalbano?",
+     "Inventa un breve giallo ambientato a scuola.",
+     "Quali tecniche usa il racconto umoristico?"
+    ],
+    "test": [
+     "Perché il testimone mente?",
+     "Quale fase lunare c’era quella notte?",
+     "Come arriva l’investigatore alla soluzione?",
+     "Chi è un maestro italiano dell’umorismo?",
+     "Come si chiama il commissario di Camilleri?"
+    ],
+    "steps": [
+     "Raccogli gli indizi.",
+     "Confronta le testimonianze.",
+     "Ragiona fino alla soluzione."
+    ],
+    "answers": [
+     "perché quella notte c’era luna nuova",
+     "luna nuova",
+     "con il ragionamento",
+     "Achille Campanile",
+     "Montalbano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "Il testo espositivo e la relazione",
+    "theory": "Il testo espositivo presenta informazioni in modo ordinato e oggettivo. La relazione racconta un’esperienza (una gita, un esperimento) in modo preciso: introduzione (che cosa, dove, quando), sviluppo (fasi in ordine), conclusione (risultati e valutazione). Si usano un lessico specifico e un registro formale.",
+    "sample": "Relazione: «Il 12 marzo la classe 2ª B ha visitato il Museo Egizio di Torino. Abbiamo osservato sarcofagi e papiri. La visita è stata utile per capire la scrittura geroglifica».",
+    "worked": "Introduzione: data, classe, luogo. Sviluppo: che cosa si è osservato. Conclusione: valutazione dell’esperienza.",
+    "exercises": [
+     "Scrivi la relazione di una gita scolastica.",
+     "Quali sono le parti di una relazione?",
+     "Che registro si usa in una relazione?",
+     "Scrivi la relazione di un esperimento di scienze.",
+     "Che differenza c’è tra relazione e diario?"
+    ],
+    "test": [
+     "Quale museo ha visitato la classe?",
+     "In quale città si trova il museo?",
+     "In quale data è avvenuta la visita?",
+     "Quale scrittura hanno studiato?",
+     "Quale classe ha fatto la visita?"
+    ],
+    "steps": [
+     "Raccogli dati e appunti.",
+     "Organizza introduzione, sviluppo e conclusione.",
+     "Usa un registro formale."
+    ],
+    "answers": [
+     "il Museo Egizio",
+     "Torino",
+     "il 12 marzo",
+     "la scrittura geroglifica",
+     "la 2ª B"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "Soggetto e predicato",
+    "theory": "Il soggetto è l’elemento di cui si parla; può essere espresso, sottinteso o partitivo («Arrivano dei turisti»). Il predicato verbale indica un’azione o uno stato; il predicato nominale è formato da copula (essere) più nome del predicato. Alcuni verbi copulativi (sembrare, diventare, essere eletto) si comportano come la copula.",
+    "sample": "Marco è diventato capitano. Sono arrivati degli amici.",
+    "worked": "«È diventato capitano»: verbo copulativo più predicativo del soggetto. «Degli amici»: soggetto partitivo del predicato verbale «sono arrivati».",
+    "exercises": [
+     "Trova il soggetto: «Domani verranno i nonni».",
+     "Trova il predicato nominale: «Il cielo è sereno».",
+     "Trova il soggetto partitivo: «Cadono delle foglie».",
+     "Distingui copula e nome del predicato in «Sara è medico».",
+     "Trova il predicativo del soggetto: «Luca sembra stanco»."
+    ],
+    "test": [
+     "Qual è il soggetto di «Domani verranno i nonni»?",
+     "Qual è la copula in «Il cielo è sereno»?",
+     "Qual è il soggetto di «Sono arrivati degli amici»?",
+     "Qual è il predicativo del soggetto in «Luca sembra stanco»?",
+     "Qual è il nome del predicato in «Sara è medico»?"
+    ],
+    "steps": [
+     "Prima: Trova il verbo.",
+     "Chiediti di chi o di che cosa si parla.",
+     "Distingui predicato verbale e nominale."
+    ],
+    "answers": [
+     "i nonni",
+     "è",
+     "degli amici",
+     "stanco",
+     "medico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "Attributo e apposizione",
+    "theory": "L’attributo è un aggettivo che si riferisce a un nome e ne precisa una qualità (una casa grande). L’apposizione è un nome che si affianca a un altro nome per spiegarlo meglio (il fiume Po, la scrittrice Elsa Morante). Possono riferirsi al soggetto o a qualsiasi complemento.",
+    "sample": "Il poeta Leopardi nacque a Recanati, piccolo paese delle Marche.",
+    "worked": "«Poeta» è apposizione di Leopardi; «piccolo paese» è apposizione di Recanati, con l’attributo «piccolo».",
+    "exercises": [
+     "Trova l’apposizione: «Il dottor Rossi è gentile».",
+     "Trova gli attributi: «Una vecchia casa abbandonata».",
+     "Aggiungi un’apposizione a «Firenze».",
+     "Trova attributi e apposizioni: «Mia sorella Giulia, studentessa brillante, vive a Milano».",
+     "Che differenza c’è tra attributo e apposizione?"
+    ],
+    "test": [
+     "Qual è l’apposizione di «Leopardi»?",
+     "Qual è l’attributo in «piccolo paese»?",
+     "Qual è l’apposizione in «il dottor Rossi»?",
+     "Quali attributi ci sono in «una vecchia casa abbandonata»?",
+     "A quale nome si riferisce «piccolo paese delle Marche»?"
+    ],
+    "steps": [
+     "Prima: Individua i nomi.",
+     "Cerca aggettivi e nomi che li accompagnano.",
+     "Distingui attributo e apposizione."
+    ],
+    "answers": [
+     "poeta",
+     "piccolo",
+     "dottor",
+     "vecchia e abbandonata",
+     "Recanati"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "Complemento oggetto e complemento di termine",
+    "theory": "Il complemento oggetto completa un verbo transitivo attivo e risponde a «chi? che cosa?»; può essere partitivo («Mangio del pane»). Il complemento di termine indica su chi termina l’azione e risponde a «a chi? a che cosa?»; può essere espresso da pronomi atoni (mi, ti, gli, le, ci, vi).",
+    "sample": "Ho regalato un libro a Paolo. Gli ho anche scritto un biglietto.",
+    "worked": "«Un libro» e «un biglietto»: complementi oggetto. «A Paolo» e «gli» (= a lui): complementi di termine.",
+    "exercises": [
+     "Trova il complemento oggetto: «Leggo il giornale».",
+     "Trova il complemento di termine: «Telefono alla nonna».",
+     "Trova il complemento oggetto partitivo: «Compro delle mele».",
+     "Analizza «ti» in «Ti do un consiglio».",
+     "Analizza «lo» in «Lo vedo spesso»."
+    ],
+    "test": [
+     "Qual è il complemento oggetto in «Ho regalato un libro a Paolo»?",
+     "Qual è il complemento di termine in «Ho regalato un libro a Paolo»?",
+     "Che complemento è «gli» in «Gli ho scritto un biglietto»?",
+     "Che complemento è «delle mele» in «Compro delle mele»?",
+     "Che complemento è «lo» in «Lo vedo spesso»?"
+    ],
+    "steps": [
+     "Prima: Trova il predicato.",
+     "Fai le domande che cosa? e a chi?",
+     "Analizza anche i pronomi."
+    ],
+    "answers": [
+     "un libro",
+     "a Paolo",
+     "di termine",
+     "oggetto partitivo",
+     "oggetto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "Complementi di specificazione, agente, causa, fine",
+    "theory": "Il complemento di specificazione risponde a «di chi? di che cosa?». Il complemento d’agente (persona) o di causa efficiente (cosa) indica chi compie l’azione nella frase passiva, introdotto da «da». Il complemento di causa risponde a «perché?»; quello di fine o scopo a «per quale scopo?».",
+    "sample": "La città fu distrutta da un terremoto. Il ponte fu costruito dagli ingegneri della regione per i pendolari.",
+    "worked": "Da un terremoto: causa efficiente. Dagli ingegneri: agente. Della regione: specificazione. Per i pendolari: fine.",
+    "exercises": [
+     "Trova l’agente: «Il quadro fu dipinto da Raffaello».",
+     "Trova la causa efficiente: «Gli alberi furono abbattuti dal vento».",
+     "Trova la causa: «Tremava per la paura».",
+     "Trova il fine: «Studio per l’esame».",
+     "Analizza «della scuola» in «Il cortile della scuola»."
+    ],
+    "test": [
+     "Da che cosa fu distrutta la città?",
+     "Da chi fu costruito il ponte?",
+     "Per chi fu costruito il ponte?",
+     "Che complemento è «della regione»?",
+     "Che complemento è «dal vento» nella frase sugli alberi?"
+    ],
+    "steps": [
+     "Controlla se la frase è passiva.",
+     "Distingui persone e cose dopo «da».",
+     "Fai le domande di chi? perché? per quale scopo?"
+    ],
+    "answers": [
+     "da un terremoto",
+     "dagli ingegneri",
+     "per i pendolari",
+     "di specificazione",
+     "di causa efficiente"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "Complementi di luogo e di tempo",
+    "theory": "Il complemento di luogo si divide in stato in luogo (dove? Sono a casa), moto a luogo (verso dove? Vado a Roma), moto da luogo (da dove? Torno da Napoli) e moto per luogo (per dove? Passo per il bosco). Il complemento di tempo può essere determinato (quando? Partirò lunedì) o continuato (per quanto tempo? Ho dormito per otto ore).",
+    "sample": "Ieri sono partito da Torino e, passando per Genova, sono arrivato a Pisa dopo tre ore di viaggio.",
+    "worked": "Ieri: tempo determinato. Da Torino: moto da luogo. Per Genova: moto per luogo. A Pisa: moto a luogo. Dopo tre ore: tempo determinato.",
+    "exercises": [
+     "Trova lo stato in luogo: «Vivo in campagna».",
+     "Trova il moto per luogo: «Il treno passa per Bologna».",
+     "Trova il tempo continuato: «Ho studiato per due ore».",
+     "Trova il moto da luogo: «Esco dalla scuola».",
+     "Analizza: «In estate andiamo al mare»."
+    ],
+    "test": [
+     "Che complemento è «da Torino»?",
+     "Che complemento è «per Genova»?",
+     "Che complemento è «a Pisa»?",
+     "Che complemento è «per otto ore» in «Ho dormito per otto ore»?",
+     "Che complemento è «ieri»?"
+    ],
+    "steps": [
+     "Fai le domande dove? da dove? verso dove? per dove?",
+     "Fai le domande quando? per quanto tempo?",
+     "Classifica i complementi."
+    ],
+    "answers": [
+     "moto da luogo",
+     "moto per luogo",
+     "moto a luogo",
+     "tempo continuato",
+     "tempo determinato"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "Complementi di mezzo, modo, compagnia, unione, argomento, materia",
+    "theory": "Il complemento di mezzo risponde a «per mezzo di che cosa?» (in treno, con la penna); di modo a «come?» (con gioia); di compagnia (persone o animali) e di unione (cose) a «con chi? con che cosa?»; di argomento a «di che cosa si parla?» (un libro sulla Luna); di materia a «di che cosa è fatto?» (un anello d’oro).",
+    "sample": "Con la sua amica Sara, Giulia ha letto con passione un libro sui castelli, seduta su una panca di legno.",
+    "worked": "Con la sua amica: compagnia. Con passione: modo. Sui castelli: argomento. Di legno: materia.",
+    "exercises": [
+     "Trova il mezzo: «Scrivo con la matita».",
+     "Trova l’unione: «Esco con l’ombrello».",
+     "Trova il modo: «Parla a voce bassa».",
+     "Trova la materia: «Una statua di bronzo».",
+     "Analizza: «Abbiamo discusso di politica con il professore»."
+    ],
+    "test": [
+     "Che complemento è «con la sua amica»?",
+     "Che complemento è «con passione»?",
+     "Che complemento è «sui castelli»?",
+     "Che complemento è «di legno»?",
+     "Che complemento è «con l’ombrello»?"
+    ],
+    "steps": [
+     "Individua i gruppi con preposizione.",
+     "Fai la domanda adatta.",
+     "Distingui compagnia e unione, mezzo e modo."
+    ],
+    "answers": [
+     "di compagnia",
+     "di modo",
+     "di argomento",
+     "di materia",
+     "di unione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "Il testo argomentativo semplice",
+    "theory": "Per argomentare si presenta il problema, si espone la propria tesi, la si sostiene con argomenti (dati, esempi, esperienze, autorità) e si conclude. Un testo più convincente considera anche l’antitesi e la confuta. I connettivi (in primo luogo, inoltre, d’altra parte, quindi) rendono chiaro il ragionamento.",
+    "sample": "Problema: lo smartphone a scuola. Tesi: va usato solo per attività didattiche. Argomento: può distrarre, ma è utile per ricerche guidate. Antitesi: «Serve per le emergenze»; confutazione: la scuola ha già un telefono e la segreteria.",
+    "worked": "Il testo presenta problema, tesi, argomento, antitesi e confutazione: è un’argomentazione completa e logica.",
+    "exercises": [
+     "Scrivi un testo argomentativo sulla mensa scolastica.",
+     "Quali tipi di argomenti conosci?",
+     "Trova la confutazione nel testo sullo smartphone.",
+     "Scrivi tre connettivi argomentativi.",
+     "Che cos’è un argomento d’autorità?"
+    ],
+    "test": [
+     "Qual è la tesi sullo smartphone?",
+     "Qual è l’antitesi?",
+     "Come viene confutata l’antitesi?",
+     "Quale problema affronta il testo?",
+     "Quale uso dello smartphone viene ammesso?"
+    ],
+    "steps": [
+     "Definisci problema e tesi.",
+     "Raccogli argomenti e antitesi.",
+     "Scrivi e collega con i connettivi."
+    ],
+    "answers": [
+     "va usato solo per attività didattiche",
+     "serve per le emergenze",
+     "la scuola ha già un telefono e la segreteria",
+     "lo smartphone a scuola",
+     "le ricerche guidate"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "Il lessico della letteratura",
+    "theory": "Per parlare di testi letterari servono termini specifici: autore e narratore, protagonista e antagonista, fabula e intreccio, verso e strofa, rima e metrica, tema e messaggio, genere letterario. Usarli correttamente rende le analisi precise e chiare.",
+    "sample": "Nella novella di Chichibio il narratore è esterno, il protagonista è il cuoco, il tema è l’intelligenza che salva nei momenti difficili.",
+    "worked": "Il commento usa termini letterari precisi (narratore esterno, protagonista, tema) per analizzare in modo chiaro la novella.",
+    "exercises": [
+     "Che differenza c’è tra autore e narratore?",
+     "Definisci il tema di un testo.",
+     "Che cos’è un genere letterario?",
+     "Analizza un racconto con almeno cinque termini letterari.",
+     "Che cos’è la metrica?"
+    ],
+    "test": [
+     "Che tipo di narratore c’è nella novella di Chichibio?",
+     "Chi è il protagonista della novella?",
+     "Qual è il tema della novella?",
+     "Come si chiama l’insieme delle regole dei versi?",
+     "Come si chiama il personaggio che ostacola il protagonista?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Scegli i termini adatti.",
+     "Scrivi un’analisi precisa."
+    ],
+    "answers": [
+     "esterno",
+     "il cuoco Chichibio",
+     "l’intelligenza che salva nei momenti difficili",
+     "metrica",
+     "antagonista"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "L’evoluzione della lingua italiana",
+    "theory": "L’italiano deriva dal fiorentino del Trecento, reso prestigioso da Dante, Petrarca e Boccaccio. Nel Cinquecento Pietro Bembo propose come modello la lingua di Petrarca e Boccaccio. Nell’Ottocento Manzoni «sciacquò i panni in Arno» per rendere più moderna la lingua dei Promessi sposi. Dopo l’Unità la scuola e poi la televisione diffusero l’italiano.",
+    "sample": "Nel 1861, all’Unità d’Italia, solo una piccola parte della popolazione parlava abitualmente italiano; la maggioranza usava i dialetti.",
+    "worked": "Il dato mostra che l’italiano si diffuse lentamente: la scuola obbligatoria e i mezzi di comunicazione furono decisivi.",
+    "exercises": [
+     "Da quale volgare deriva l’italiano?",
+     "Chi propose il modello di Petrarca e Boccaccio?",
+     "Che cosa significa «sciacquare i panni in Arno»?",
+     "Perché la televisione contribuì a diffondere l’italiano?",
+     "Che cosa parlava la maggioranza degli italiani nel 1861?"
+    ],
+    "test": [
+     "Da quale città viene il volgare alla base dell’italiano?",
+     "In quale secolo visse Pietro Bembo?",
+     "Quale romanzo revisionò Manzoni?",
+     "In quale anno avvenne l’Unità d’Italia?",
+     "In quale fiume Manzoni «sciacquò i panni»?"
+    ],
+    "steps": [
+     "Segui le tappe storiche.",
+     "Individua i protagonisti.",
+     "Collega la storia della lingua alla società."
+    ],
+    "answers": [
+     "Firenze",
+     "nel Cinquecento",
+     "I promessi sposi",
+     "1861",
+     "l’Arno"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "Dialetti e varietà dell’italiano",
+    "theory": "In Italia convivono l’italiano standard, gli italiani regionali (con pronunce e parole locali) e i dialetti, lingue nate anch’esse dal latino. Esistono anche minoranze linguistiche tutelate dalla legge (sardo, friulano, ladino, tedesco in Alto Adige). Il dialetto è una ricchezza culturale.",
+    "sample": "Il ragazzo si dice «guaglione» a Napoli, «bocia» in Veneto, «picciotto» in Sicilia, «fieu» a Milano.",
+    "worked": "La stessa idea ha nomi diversi nei dialetti: le varietà linguistiche riflettono storia e culture locali.",
+    "exercises": [
+     "Che differenza c’è tra italiano regionale e dialetto?",
+     "Cita due minoranze linguistiche italiane.",
+     "Scrivi una parola del dialetto della tua zona.",
+     "Perché il dialetto è una ricchezza?",
+     "Da quale lingua derivano i dialetti?"
+    ],
+    "test": [
+     "Come si dice «ragazzo» in napoletano?",
+     "Come si dice «ragazzo» in veneto?",
+     "Quale lingua si parla in Alto Adige oltre all’italiano?",
+     "Da quale lingua derivano i dialetti italiani?",
+     "Come si dice «ragazzo» in siciliano?"
+    ],
+    "steps": [
+     "Osserva le parole locali.",
+     "Confrontale con l’italiano standard.",
+     "Rifletti sulla varietà linguistica."
+    ],
+    "answers": [
+     "guaglione",
+     "bocia",
+     "il tedesco",
+     "dal latino",
+     "picciotto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "Scrivere un racconto con sequenze di vario tipo",
+    "theory": "Un racconto ben costruito alterna sequenze narrative (azioni), descrittive (luoghi e personaggi), dialogiche (dialoghi) e riflessive (pensieri ed emozioni). Si progetta con una scaletta, si cura l’incipit per catturare l’attenzione e si sceglie un finale chiuso o aperto.",
+    "sample": "Incipit: «Quella mattina il silenzio della casa era troppo profondo per essere normale». Finale aperto: «Aprì la porta e restò senza fiato».",
+    "worked": "L’incipit crea curiosità e tensione; il finale aperto lascia al lettore il compito di immaginare il seguito.",
+    "exercises": [
+     "Scrivi un incipit che catturi l’attenzione.",
+     "Scrivi una sequenza riflessiva.",
+     "Scrivi un finale aperto per una storia.",
+     "Prepara la scaletta di un racconto d’avventura.",
+     "Che differenza c’è tra finale chiuso e aperto?"
+    ],
+    "test": [
+     "Che cosa crea l’incipit dell’esempio?",
+     "Come si chiama il finale che lascia immaginare il seguito?",
+     "Quale sequenza contiene pensieri ed emozioni?",
+     "Quale sequenza contiene i dialoghi?",
+     "Che cosa si prepara prima di scrivere?"
+    ],
+    "steps": [
+     "Progetta con una scaletta.",
+     "Alterna sequenze diverse.",
+     "Cura incipit e finale."
+    ],
+    "answers": [
+     "curiosità e tensione",
+     "finale aperto",
+     "riflessiva",
+     "dialogica",
+     "una scaletta"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "Comprensione del testo e prove INVALSI",
+    "theory": "Le prove INVALSI di italiano verificano la comprensione di testi narrativi ed espositivi e la riflessione sulla lingua. Le domande possono chiedere di individuare informazioni esplicite, fare inferenze (ricavare ciò che non è detto apertamente), capire il significato di parole nel contesto e riconoscere la struttura del testo.",
+    "sample": "Testo: «Luca rientrò fradicio e lasciò l’ombrello chiuso vicino alla porta». Inferenza: fuori pioveva e Luca non aveva usato l’ombrello.",
+    "worked": "Il testo non dice «pioveva», ma «fradicio» e «ombrello chiuso» permettono di ricavare l’informazione: è un’inferenza.",
+    "exercises": [
+     "Che cos’è un’inferenza?",
+     "Fai un’inferenza da: «Sara sbadigliò e guardò l’orologio».",
+     "Trova il significato di una parola dal contesto.",
+     "Quali testi compaiono nelle prove INVALSI?",
+     "Distingui informazione esplicita e implicita."
+    ],
+    "test": [
+     "Che cosa si può inferire dal rientro di Luca?",
+     "Che cosa significa «fradicio»?",
+     "Dove lascia l’ombrello Luca?",
+     "Come si chiama un’informazione ricavata ma non detta?",
+     "Che cosa verificano le prove INVALSI di italiano?"
+    ],
+    "steps": [
+     "Leggi tutto il testo.",
+     "Cerca indizi e parole chiave.",
+     "Ricava le informazioni implicite."
+    ],
+    "answers": [
+     "che pioveva e non aveva usato l’ombrello",
+     "completamente bagnato",
+     "vicino alla porta",
+     "inferenza",
+     "comprensione e riflessione sulla lingua"
+    ]
+   }
+  }
+ }
+}

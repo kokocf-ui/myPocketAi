@@ -8368,6 +8368,26 @@ function scienceVoiceStop(){
  scienceVoiceActive=false;
  $('scienceDictation')?.setAttribute('aria-pressed','false');
 }
+// Outside Romania, a science subject with authored Bachelor packs shows exactly
+// those study years (no generic 3/4-year route picker, no specialties).
+function scienceNationalUniYears(country){
+ const c=String(country||'').toUpperCase(),subject=scienceJourney.subject;
+ if(c==='RO'||!['physics','chemistry','biology'].includes(subject)||typeof EDU_AUTHORED_UNI_YEARS!=='object')return [];
+ return (EDU_AUTHORED_UNI_YEARS?.[subject]?.[c]||[]).map(id=>Number(String(id).replace('uni-ba-',''))).filter(n=>n>=1&&n<=4)
+  .sort((a,b)=>a-b).map(n=>{
+   // Keep the country's own wording (DE "Universität · Bachelor Jahr N"), as in History/Geography.
+   const base=(typeof eduYearOptions==='function'?eduYearOptions(c,'advanced',subject):[])[0],num=/1(?!.*\d)/;
+   const own=base&&num.test(String(base.ro||''));
+   return {id:'univ-'+n,ro:own?String(base.ro).replace(num,n):'Anul universitar '+n,
+    en:own?String(base.en||base.ro).replace(num,n):'University year '+n,universityYear:n,routeId:'national'};
+  });
+}
+function scienceUniAuthoredYear(){
+ const subject=String(scienceJourney?.subject||''),raw=String(scienceJourney?.grade||'');
+ if(!['physics','chemistry','biology'].includes(subject)||scienceJourney?.schoolStage!=='advanced'||!/^univ-[1-4]$/.test(raw))return false;
+ const country=String(educationCountrySelection?.code||'').toUpperCase();
+ return typeof EDU_AUTHORED_UNI_YEARS==='object'&&(EDU_AUTHORED_UNI_YEARS?.[subject]?.[country]||[]).includes('uni-ba-'+raw.slice(-1));
+}
 function scienceBack(){
  const current=scienceJourney.stage;
  scienceVoiceStop();scienceStopRequest();
@@ -8378,7 +8398,7 @@ function scienceBack(){
  else if(current==='chemistry-lessons'||current==='chemistry-lab')scienceJourney.stage='chemistry-menu';
  else if(current==='chemistry-menu')scienceJourney.stage='topics';
  else if(current==='national-lesson')scienceJourney.stage='topics';
- else if(current==='topics')scienceJourney.stage=scienceJourney.level==='advanced'?'specialties':'years';
+ else if(current==='topics')scienceJourney.stage=scienceJourney.level==='advanced'&&!scienceUniAuthoredYear()?'specialties':'years';
  else if(current==='specialties')scienceJourney.stage='years';
  else if(current==='years')scienceJourney.stage='subjects';
  else {renderLearningSubjects();return}
@@ -8484,7 +8504,9 @@ function scienceYearGroups(){
   }
   if(country==='RO'&&band.schoolStage==='upper')
    years=years.filter(entry=>Number.isInteger(Number(entry.id))&&Number(entry.id)>=9&&Number(entry.id)<=12);
-  if(band.schoolStage==='advanced')years=scienceJourney.subject==='physics'?
+  const nationalUni=band.schoolStage==='advanced'&&typeof scienceNationalUniYears==='function'?scienceNationalUniYears(country):[];
+  if(nationalUni.length)years=nationalUni;
+  else if(band.schoolStage==='advanced')years=scienceJourney.subject==='physics'?
    physicsUniversityYears(country,scienceJourney.universityRoute):
    scienceJourney.subject==='chemistry'&&typeof chemistryUniversityYears==='function'?chemistryUniversityYears(country,scienceJourney.universityRoute):
    scienceJourney.subject==='biology'&&typeof biologyUniversityYears==='function'?biologyUniversityYears(country,scienceJourney.universityRoute):
@@ -8495,6 +8517,7 @@ function scienceYearGroups(){
    if(seen.has(key))return false;
    seen.add(key);return true;
   });
+  if(nationalUni.length)return {...band,ro:'Universitate · licență',en:'University · Bachelor',years};
   return {...band,years};
  }).filter(group=>group.years.length);
 }
@@ -8883,7 +8906,8 @@ function scienceJourneyShowChoices(stage){
      tile.onclick=()=>{
       scienceJourney.level=group.level;scienceJourney.schoolStage=group.schoolStage;scienceJourney.grade=year.id;scienceJourney.gradePosition=position;
       scienceJourney.topic=null;scienceJourney.specialty=null;
-      const nextStage=group.level==='advanced'?'specialties':'topics';
+      // An authored national Bachelor year (e.g. DE Physik uni-ba-1) opens its lessons directly.
+      const nextStage=group.level==='advanced'&&!scienceUniAuthoredYear()?'specialties':'topics';
       if(typeof eduRunWithCurriculumPack==='function'){
        eduRunWithCurriculumPack(scienceJourney.subject,educationCountrySelection.code,year.id,()=>scienceJourneyShowChoices(nextStage),group.level);
       }else scienceJourneyShowChoices(nextStage);
@@ -8892,7 +8916,7 @@ function scienceJourneyShowChoices(stage){
     }
    };
    renderYearTiles(group.years);
-   if(group.schoolStage==='advanced'&&['physics','chemistry','biology','astronomy'].includes(scienceJourney.subject)&&
+   if(group.schoolStage==='advanced'&&!(typeof scienceNationalUniYears==='function'&&scienceNationalUniYears(educationCountrySelection.code).length)&&['physics','chemistry','biology','astronomy'].includes(scienceJourney.subject)&&
     (scienceJourney.subject!=='chemistry'||typeof chemistryUniversityRoutes==='function')&&
     (scienceJourney.subject!=='biology'||typeof biologyUniversityRoutes==='function')){
     const chem=scienceJourney.subject==='chemistry',bio=scienceJourney.subject==='biology',
@@ -14802,8 +14826,16 @@ function hgYearGroups(){
   }
   // Romania: University = Bachelor years I–III (ARACIS synthesis), each with
   // its own national pack, like Literature. Elsewhere keep the single entry.
+  // Other countries: Bachelor years only where authored packs exist (DE History).
+  const uniAuthored=(typeof EDU_AUTHORED_UNI_YEARS==='object'&&EDU_AUTHORED_UNI_YEARS?.[hgJourney.subject||'history']?.[country])||[];
   if(band.level==='advanced')years=country==='RO'?
-   [1,2,3].map(n=>({id:'uni-ba-'+n,ro:'Licență · anul '+['I','II','III'][n-1],en:'Bachelor · Year '+n})):years.slice(0,1);
+   [1,2,3].map(n=>({id:'uni-ba-'+n,ro:'Licență · anul '+['I','II','III'][n-1],en:'Bachelor · Year '+n})):
+   uniAuthored.length?uniAuthored.map(id=>{
+    // Keep the country's own wording (e.g. DE "Universität · Bachelor Jahr 1"), only the year changes.
+    const n=Number(id.slice(-1)),base=years[0],num=/1(?!.*\d)/;
+    return base&&num.test(String(base.ro||''))?{id,ro:String(base.ro).replace(num,n),en:String(base.en||base.ro).replace(num,n)}:
+     {id,ro:'Licență · anul '+['I','II','III','IV'][n-1],en:'Bachelor · Year '+n};
+   }):years.slice(0,1);
   years=years.filter(x=>{
    const key=String(x.id);if(seen.has(key))return false;
    seen.add(key);return true;
@@ -15490,7 +15522,9 @@ function litStartCountryProfile(){
 function litWithAuthoredYear(proceed){
  const country=litJourney.country,stage=litJourney.level,grade=String(litJourney.grade||'');
  const hungary=country==='HU'&&stage==='beginner'&&['1','2','3','4'].includes(grade);
- const france=country==='FR'&&stage==='beginner'&&grade==='CP';
+ // FR CP now ships as a catalog national-year pack (programme cycle 2, 2024);
+ // the legacy FR/CP.json loader stays for old caches only.
+ const france=false;
  if(!hungary&&!france){litWithNationalYear(proceed);return}
  litJourney.stage='loading-authored-year';
  const host=$('moduleContent');host.replaceChildren();
@@ -15660,7 +15694,7 @@ function litGradeIdsFor(country,stage){
  const known={
   'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
   'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
-  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale']}
+  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re']}
  };
  if(stage==='advanced')return ['Universitate / cercetare'];
  const globalGrades=worldwideSchoolYears(country,stage,'literature');

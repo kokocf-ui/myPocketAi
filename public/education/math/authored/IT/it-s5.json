@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S5",
+ "version": "871f8a745a546e9ceacf1b6b689c1aa469b5c239812e32accf6e41d651b0a395",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per le competenze terminali dei percorsi per le scuole secondarie superiori (D.M. 211/2010): derivate, integrali e applicazioni, algebra e modelli, probabilità e inferenza, studio di funzioni e grafici, equazioni trigonometriche, geometria e spazio",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe quinta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Derivate, integrali e applicazioni",
+   "keys": [
+    "eu-year-it-medium-s5-l01",
+    "eu-year-it-medium-s5-l02",
+    "eu-year-it-medium-s5-l03",
+    "eu-year-it-medium-s5-l04",
+    "eu-year-it-medium-s5-l05",
+    "eu-year-it-medium-s5-l06"
+   ]
+  },
+  {
+   "title": "Algebra e modelli",
+   "keys": [
+    "eu-year-it-medium-s5-l07",
+    "eu-year-it-medium-s5-l08",
+    "eu-year-it-medium-s5-l09",
+    "eu-year-it-medium-s5-l10",
+    "eu-year-it-medium-s5-l11",
+    "eu-year-it-medium-s5-l12"
+   ]
+  },
+  {
+   "title": "Probabilità e inferenza",
+   "keys": [
+    "eu-year-it-medium-s5-l13",
+    "eu-year-it-medium-s5-l14",
+    "eu-year-it-medium-s5-l15",
+    "eu-year-it-medium-s5-l16",
+    "eu-year-it-medium-s5-l17",
+    "eu-year-it-medium-s5-l18"
+   ]
+  },
+  {
+   "title": "Studio di funzioni e geometria",
+   "keys": [
+    "eu-year-it-medium-s5-l19",
+    "eu-year-it-medium-s5-l20",
+    "eu-year-it-medium-s5-l21",
+    "eu-year-it-medium-s5-l22",
+    "eu-year-it-medium-s5-l23",
+    "eu-year-it-medium-s5-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s5-l01": {
+   "it": {
+    "title": "Derivata: definizione e calcolo",
+    "theory": "Si studia la derivata come limite del rapporto incrementale. Si calcolano le derivate delle funzioni polinomiali e si applicano le regole di derivazione.",
+    "sample": "f’(x) = 2x se f(x) = x², perché la derivata di x^n è n·x^(n−1).",
+    "worked": "Calcoliamo la derivata di x²: n = 2, quindi 2·x^(2−1) = 2x. La derivata è il limite del rapporto [f(x+h)−f(x)]/h quando h tende a 0.",
+    "exercises": [
+     "Qual è la derivata di x²?",
+     "Qual è la derivata di x³?",
+     "Qual è la derivata di 3x²?",
+     "Qual è la derivata di 2x³?",
+     "Qual è la derivata di x⁴?"
+    ],
+    "test": [
+     "Qual è la derivata di x⁵?",
+     "Qual è la derivata di 4x²?",
+     "Qual è la derivata di 5x³?",
+     "Qual è la derivata di 3x⁴?",
+     "Qual è la derivata di 2x⁵?"
+    ],
+    "steps": [
+     "Applichiamo la regola n·x^(n−1).",
+     "Riconosciamo le funzioni polinomiali.",
+     "Verifichiamo il calcolo."
+    ],
+    "answers": [
+     "5x⁴",
+     "8x",
+     "15x²",
+     "12x³",
+     "10x⁴"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l02": {
+   "it": {
+    "title": "Regole di derivazione",
+    "theory": "Si applicano le regole di derivazione: derivata di una somma, di un prodotto, di un quoziente e della funzione composta.",
+    "sample": "Se f(x) = g(x)·h(x), f’(x) = g’·h + g·h’.",
+    "worked": "La derivata di un prodotto è la derivata del primo per il secondo più il primo per la derivata del secondo. Si applicano le regole per le funzioni composte.",
+    "exercises": [
+     "Qual è la derivata di x·x²?",
+     "Qual è la derivata di 2x·x?",
+     "Qual è la derivata di (x²)(x³)?",
+     "Qual è la derivata di x·x³?",
+     "Qual è la derivata di 3x·x²?"
+    ],
+    "test": [
+     "Qual è la derivata di x·x⁴?",
+     "Qual è la derivata di 2x·x²?",
+     "Qual è la derivata di (x³)(x²)?",
+     "Qual è la derivata di x²·x²?",
+     "Qual è la derivata di 4x·x³?"
+    ],
+    "steps": [
+     "Applichiamo la regola del prodotto.",
+     "Moltiplichiamo e sommiamo.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "5x⁴",
+     "4x",
+     "5x⁴",
+     "4x³",
+     "16x³"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l03": {
+   "it": {
+    "title": "Derivata e tangente",
+    "theory": "Si usa la derivata per tracciare la retta tangente al grafico di una funzione. La derivata in un punto è la pendenza della tangente.",
+    "sample": "f(x) = x², tangente in x = 1: pendenza f’(1) = 2.",
+    "worked": "Calcoliamo f’(x) = 2x. In x = 1 la pendenza è 2. La tangente in (1,1) ha pendenza 2. Si traccia la retta tangente al grafico.",
+    "exercises": [
+     "Quale è la pendenza della tangente a x² in x = 1?",
+     "Quale è la pendenza della tangente a x² in x = 2?",
+     "Dove si trova la tangente a x³ in x = 1?",
+     "Quale è la pendenza della tangente a x² in x = 3?",
+     "Quale è la derivata di x² in x = 0?"
+    ],
+    "test": [
+     "Qual è la pendenza della tangente a x² in x = 3?",
+     "Qual è la pendenza della tangente a x³ in x = 2?",
+     "Qual è la derivata di x³ in x = 1?",
+     "Qual è la pendenza della tangente a x² in x = 4?",
+     "Qual è la derivata di x² in x = 1?"
+    ],
+    "steps": [
+     "Calcoliamo la derivata nel punto.",
+     "La derivata è la pendenza della tangente.",
+     "Verifichiamo il punto di tangenza."
+    ],
+    "answers": [
+     "6",
+     "12",
+     "3",
+     "8",
+     "2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l04": {
+   "it": {
+    "title": "Integrale: concetto",
+    "theory": "Si studia il concetto di integrale come area sotto il grafico. Si calcolano le integrali indefiniti delle funzioni polinomiali.",
+    "sample": "Calcoliamo l’integrale indefinito di x dx: risulta x²/2 + C, con C la costante di integrazione.",
+    "worked": "L’integrale di x dx è x²/2 + C, dove C è la costante di integrazione. L’integrale calcola l’area sotto il grafico della funzione.",
+    "exercises": [
+     "Qual è l’integrale di x dx?",
+     "Qual è l’integrale di 2x dx?",
+     "Qual è l’integrale di x² dx?",
+     "Qual è l’integrale di 3x dx?",
+     "Qual è l’integrale di x³ dx?"
+    ],
+    "test": [
+     "Qual è l’integrale di 4x dx?",
+     "Qual è l’integrale di x⁴ dx?",
+     "Qual è l’integrale di 5x dx?",
+     "Qual è l’integrale di 2x² dx?",
+     "Qual è l’integrale di x⁵ dx?"
+    ],
+    "steps": [
+     "Applichiamo la regola dell’integrale.",
+     "Aggiungiamo la costante C.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "2x² + C",
+     "x⁵/5 + C",
+     "5x²/2 + C",
+     "2x³/3 + C",
+     "x⁶/6 + C"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l05": {
+   "it": {
+    "title": "Integrale definito e area",
+    "theory": "Si calcolano le integrali definite e si interpretano come aree. Si applica il teorema fondamentale del calcolo integrale.",
+    "sample": "∫₀² 2x dx = [x²]₀² = 4.",
+    "worked": "Calcoliamo l’integrale definito da 0 a 2 di 2x: l’integrale indefinito è x². Valorizziamo in 2 e 0: 4 − 0 = 4. È l’area sotto il grafico.",
+    "exercises": [
+     "Quanto è ∫₀² 2x dx?",
+     "Quanto è ∫₀³ x dx?",
+     "Quanto è ∫₀² x² dx?",
+     "Quanto è ∫₁² 2x dx?",
+     "Quanto è ∫₀² 3x dx?"
+    ],
+    "test": [
+     "Quanto è ∫₀³ 2x dx?",
+     "Quanto è ∫₀² x dx?",
+     "Quanto è ∫₀¹ x² dx?",
+     "Quanto è ∫₁³ 2x dx?",
+     "Quanto è ∫₀² 4x dx?"
+    ],
+    "steps": [
+     "Calcoliamo l’integrale indefinito.",
+     "Valorizziamo nei limiti.",
+     "Interpretiamo come area."
+    ],
+    "answers": [
+     "9",
+     "2",
+     "1/3",
+     "8",
+     "8"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l06": {
+   "it": {
+    "title": "Applicazioni di derivata e integrale",
+    "theory": "Si applicano la derivata e l’integrale a problemi di velocità, aree e volumi. Si traduce la situazione, si esegue il calcolo e si interpreta.",
+    "sample": "La velocità è derivata della posizione; la distanza è integrale della velocità.",
+    "worked": "Se la posizione è s(t) = t², la velocità è v(t) = 2t. La distanza percorsa è l’integrale della velocità. Si applicano in contesto.",
+    "exercises": [
+     "Se s(t) = t², calcola la velocità v(t).",
+     "Se v(t) = 3t, calcola la distanza da 0 a 2.",
+     "Se s(t) = t³, calcola v(t).",
+     "Se v(t) = 2t, calcola ∫₀² v(t) dt.",
+     "Se s(t) = 2t, calcola v(t)."
+    ],
+    "test": [
+     "Se s(t) = t³, qual è v(t)?",
+     "Se v(t) = 4t, quanto è ∫₀³ v(t) dt?",
+     "Se s(t) = 2t², qual è v(t)?",
+     "Se v(t) = 3t, quanto è ∫₀² v(t) dt?",
+     "Se s(t) = t² + t, qual è v(t)?"
+    ],
+    "steps": [
+     "Deriviamo la posizione.",
+     "Integriamo la velocità.",
+     "Interpretiamo il risultato."
+    ],
+    "answers": [
+     "3t²",
+     "18",
+     "4t",
+     "6",
+     "2t+1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l07": {
+   "it": {
+    "title": "Equazioni di secondo grado risolute",
+    "theory": "Si risolvono le equazioni di secondo grado con la formula risolutiva. Si calcola il discriminante, si trovano le radici e si interpretano.",
+    "sample": "x² − 5x + 6 = 0: Δ = 1, radici 2 e 3.",
+    "worked": "Calcoliamo Δ = 25 − 24 = 1. Radici (5 ± 1)/2, cioè 3 e 2. Si verificano le radici e si interpretano le soluzioni.",
+    "exercises": [
+     "Quali sono le radici di x² − 5x + 6 = 0?",
+     "Qual è il discriminante di x² − 4x + 4 = 0?",
+     "Quali sono le radici di x² − 9 = 0?",
+     "Quali sono le radici di x² − 7x + 10 = 0?",
+     "Quali sono le radici di x² − 3x + 2 = 0?"
+    ],
+    "test": [
+     "Quali sono le radici di x² − 8x + 12 = 0?",
+     "Qual è il discriminante di x² − 6x + 9 = 0?",
+     "Quali sono le radici di x² − 16 = 0?",
+     "Quali sono le radici di x² − 11x + 18 = 0?",
+     "Quali sono le radici di x² − 4x + 3 = 0?"
+    ],
+    "steps": [
+     "Calcoliamo il discriminante.",
+     "Applichiamo la formula risolutiva.",
+     "Verifichiamo le radici."
+    ],
+    "answers": [
+     "2 e 6",
+     "0",
+     "4 e -4",
+     "2 e 9",
+     "1 e 3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l08": {
+   "it": {
+    "title": "Fattorizzazioni e equazioni",
+    "theory": "Si fattorizzano i polinomi e si risolvono le equazioni. Si riconoscono le forme fattoriali e si applicano per risolvere equazioni di secondo grado.",
+    "sample": "x² − 9 = (x−3)(x+3), radici ±3.",
+    "worked": "Riscriviamo x² − 9 come (x−3)(x+3). Le radici sono 3 e −3. Si fattorizzano i trinomii per risolvere le equazioni.",
+    "exercises": [
+     "Fattorizza x² − 9.",
+     "Quali sono le radici di x² − 4 = 0?",
+     "Fattorizza x² − 16.",
+     "Quali sono le radici di x² − 25 = 0?",
+     "Fattorizza x² + 6x + 9."
+    ],
+    "test": [
+     "Fattorizza x² − 36.",
+     "Quali sono le radici di x² − 1 = 0?",
+     "Fattorizza x² − 49.",
+     "Quali sono le radici di x² − 64 = 0?",
+     "Fattorizza x² + 10x + 25."
+    ],
+    "steps": [
+     "Riconosciamo la differenza di quadrati.",
+     "Applichiamo il trinomio quadrato.",
+     "Verifichiamo le radici."
+    ],
+    "answers": [
+     "(x-6)(x+6)",
+     "±1",
+     "(x-7)(x+7)",
+     "±8",
+     "(x+5)²"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l09": {
+   "it": {
+    "title": "Disequazioni quadratiche",
+    "theory": "Si risolvono le disequazioni di secondo grado. Si studia il segno del trinomio e si determinano le soluzioni tramite il grafico della parabola.",
+    "sample": "x² − 5x + 6 > 0: soluzioni x < 2 o x > 3.",
+    "worked": "Fattorizziamo: (x−2)(x−3) > 0. Il prodotto è positivo quando entrambi i fattori sono positivi (x > 3) o entrambi negativi (x < 2).",
+    "exercises": [
+     "Quali sono le soluzioni di x² − 5x + 6 > 0?",
+     "Quali sono le soluzioni di x² − 9 > 0?",
+     "Risolvi x² − 4 < 0.",
+     "Quali sono le soluzioni di x² − 7x + 10 < 0?",
+     "Risolvi x² − 16 > 0."
+    ],
+    "test": [
+     "Quali sono le soluzioni di x² − 8x + 12 > 0?",
+     "Quali sono le soluzioni di x² − 25 > 0?",
+     "Risolvi x² − 9 < 0.",
+     "Quali sono le soluzioni di x² − 11x + 18 < 0?",
+     "Risolvi x² − 36 > 0."
+    ],
+    "steps": [
+     "Fattorizziamo il trinomio.",
+     "Verifichiamo il segno dei fattori.",
+     "Rappresentiamo le soluzioni."
+    ],
+    "answers": [
+     "x<2 o x>6",
+     "x<-5 o x>5",
+     "-3<x<3",
+     "2<x<9",
+     "x<-6 o x>6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l10": {
+   "it": {
+    "title": "Modelli matematici",
+    "theory": "Si costruiscono modelli matematici per fenomeni. Si traduce la situazione in una relazione, si risolve e si interpreta il modello.",
+    "sample": "Modello di crescita: y = 2x modellizza una crescita lineare.",
+    "worked": "Se una quantità cresce di 2 unità per passo, il modello è y = 2x. Si costruiscono modelli lineari e quadratici per descrivere fenomeni.",
+    "exercises": [
+     "Quale forma ha un modello di crescita lineare?",
+     "Se y = 3x, calcola y quando x = 4.",
+     "Quale forma ha un modello quadratico?",
+     "Se y = x², calcola y quando x = 3.",
+     "Quale forma ha un modello di decadimento lineare?"
+    ],
+    "test": [
+     "Un modello di crescita lineare ha forma?",
+     "Se y = 5x, quanto è y quando x = 2?",
+     "Un modello quadratico ha forma?",
+     "Se y = 2x², quanto è y quando x = 2?",
+     "Un modello di decadimento lineare ha?"
+    ],
+    "steps": [
+     "Costruiamo il modello dalla situazione.",
+     "Calcoliamo il valore della funzione.",
+     "Interpretiamo il modello."
+    ],
+    "answers": [
+     "y = mx + q",
+     "10",
+     "y = ax² + bx + c",
+     "8",
+     "una retta discendente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l11": {
+   "it": {
+    "title": "Relazioni di proporzionalità",
+    "theory": "Si studiano le relazioni di proporzionalità diretta e inversa. Si costruiscono modelli proporzionali e si risolve problemi.",
+    "sample": "Se y è proporzionale a x con costante 3, y = 3x.",
+    "worked": "Se y è diretto proporzionale a x, y = kx. Se k = 3, y = 3x. Per y inverso proporzionale a x, y = k/x. Si applicano i modelli proporzionali.",
+    "exercises": [
+     "Se y è proporzionale a x con costante 3, calcola la relazione.",
+     "Se y = 4x, calcola la costante di proporzionalità.",
+     "Se y è inverso proporzionale a x, calcola la relazione.",
+     "Se y = 6/x, calcola la costante.",
+     "Se y è proporzionale a x e y = 10 quando x = 2, calcola k."
+    ],
+    "test": [
+     "Se y è proporzionale a x con costante 5, quale relazione?",
+     "Se y = 2x, qual è la costante di proporzionalità?",
+     "Se y è inverso proporzionale a x, quale relazione?",
+     "Se y = 8/x, qual è la costante?",
+     "Se y è proporzionale a x e y = 12 quando x = 3, qual è k?"
+    ],
+    "steps": [
+     "Riconosciamo la proporzionalità.",
+     "Calcoliamo la costante.",
+     "Verifichiamo il modello."
+    ],
+    "answers": [
+     "y = 5x",
+     "2",
+     "y = k/x",
+     "8",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l12": {
+   "it": {
+    "title": "Problemi di algebra e modelli",
+    "theory": "Si risolve problemi che integrano equazioni, disequazioni e modelli. Si traduce la situazione, si eseguono i calcoli e si controlla.",
+    "sample": "Il doppio di un numero più il numero fa 12: 3x = 12, x = 4.",
+    "worked": "Chiamiamo x il numero: 2x + x = 3x = 12, x = 4. Si traducono le frasi in equazioni, si risolvono e si controllano le soluzioni.",
+    "exercises": [
+     "Il doppio di un numero più il numero fa 12: il numero?",
+     "Il triplo di un numero è 18: il numero?",
+     "Il doppio di un numero aumentato di 3 fa 11: il numero?",
+     "Un numero al quadrato è 25 e è positivo: il numero?",
+     "La somma di un numero e il suo doppio fa 18: il numero?"
+    ],
+    "test": [
+     "Il doppio di un numero più il numero fa 15: il numero?",
+     "Il triplo di un numero è 24: il numero?",
+     "Il doppio di un numero aumentato di 5 fa 15: il numero?",
+     "Un numero al quadrato è 49 e è positivo: il numero?",
+     "La somma di un numero e il suo triplo fa 24: il numero?"
+    ],
+    "steps": [
+     "Traduciamo la frase in equazione.",
+     "Risolviamo l’equazione.",
+     "Verifichiamo la risposta."
+    ],
+    "answers": [
+     "5",
+     "8",
+     "5",
+     "7",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l13": {
+   "it": {
+    "title": "Probabilità e conteggi",
+    "theory": "Si calcolano probabilità usando conteggi combinatori. Si usano combinazioni e disposizioni per determinare casi favorevoli e possibili.",
+    "sample": "Estrarre 2 biglie da 5: casi 5C2 = 10.",
+    "worked": "Le combinazioni di 2 oggetti da 5 sono 5!/(2!·3!) = 10. Si usano le combinazioni per calcolare probabilità con conteggi.",
+    "exercises": [
+     "Quante combinazioni di 2 biglie da 5?",
+     "Quante combinazioni di 3 oggetti da 5?",
+     "Quale è la formula delle combinazioni?",
+     "Quante combinazioni di 2 carte da 6?",
+     "Qual è il numero di casi estraendo 2 biglie da 5?"
+    ],
+    "test": [
+     "Quante combinazioni di 2 biglie da 6?",
+     "Quante combinazioni di 4 oggetti da 6?",
+     "Qual è la formula delle combinazioni?",
+     "Quante combinazioni di 2 carte da 7?",
+     "Qual è il numero di casi estraendo 2 biglie da 6?"
+    ],
+    "steps": [
+     "Applichiamo la formula nCk.",
+     "Calcoliamo i casi possibili.",
+     "Verifichiamo il conteggio."
+    ],
+    "answers": [
+     "15",
+     "15",
+     "n!/(k!(n−k)!)",
+     "21",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l14": {
+   "it": {
+    "title": "Probabilità condizionata",
+    "theory": "Si studia la probabilità condizionata. La probabilità di A dato B è il rapporto tra i casi in cui A e B avvengono e i casi di B.",
+    "sample": "P(A|B) = P(A e B)/P(B).",
+    "worked": "La probabilità condizionata di A dato B è P(A e B) diviso P(B). Si calcolano probabilità che dipendono da un evento già avvenuto.",
+    "exercises": [
+     "Quale è la formula della probabilità condizionata?",
+     "Se P(A e B) = 0,2 e P(B) = 0,5, calcola P(A|B).",
+     "Qual è la probabilità di testa dato che la prima è testa?",
+     "Se P(A e B) = 0,3 e P(B) = 0,6, calcola P(A|B).",
+     "Qual è la probabilità di 3 dato che il primo dado è 2?"
+    ],
+    "test": [
+     "Qual è la formula della probabilità condizionata?",
+     "Se P(A e B) = 0,15 e P(B) = 0,5, quanto è P(A|B)?",
+     "Qual è la probabilità di testa dato che la prima è croce?",
+     "Se P(A e B) = 0,4 e P(B) = 0,8, quanto è P(A|B)?",
+     "Qual è la probabilità di 4 dato che il primo dado è 3?"
+    ],
+    "steps": [
+     "Applichiamo la formula.",
+     "Dividiamo le probabilità.",
+     "Verifichiamo i casi."
+    ],
+    "answers": [
+     "P(A e B)/P(B)",
+     "0,3",
+     "1/2",
+     "0,5",
+     "1/6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l15": {
+   "it": {
+    "title": "Variabilità e distribuzioni",
+    "theory": "Si studiano la variabilità e le distribuzioni di probabilità. Si calcolano media e varianza di una distribuzione e si interpretano.",
+    "sample": "Distribuzione con probabilità 0,2, 0,3, 0,5 e valori 1, 2, 3: media 2,1.",
+    "worked": "Calcoliamo la media: 0,2×1 + 0,3×2 + 0,5×3 = 0,2 + 0,6 + 1,5 = 2,3. Si calcola la media ponderata della distribuzione.",
+    "exercises": [
+     "Calcola la media della distribuzione 0,2·1 + 0,3·2 + 0,5·3.",
+     "Quale è la somma delle probabilità in una distribuzione?",
+     "Se P(x=1)=0,4 e P(x=2)=0,6, calcola la media.",
+     "Una distribuzione ha probabilità che sommano a?",
+     "Calcola la media di 0,5·1 + 0,5·3."
+    ],
+    "test": [
+     "Calcola la media della distribuzione 0,2·2 + 0,3·4 + 0,5·6.",
+     "Qual è la somma delle probabilità in una distribuzione?",
+     "Se P(x=1)=0,3 e P(x=3)=0,7, qual è la media?",
+     "Una distribuzione ha probabilità che sommano a qual numero?",
+     "Calcola la media di 0,5·2 + 0,5·4."
+    ],
+    "steps": [
+     "Calcoliamo la media ponderata.",
+     "Verifichiamo la somma delle probabilità.",
+     "Interpretiamo la distribuzione."
+    ],
+    "answers": [
+     "4,4",
+     "1",
+     "2,4",
+     "1",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l16": {
+   "it": {
+    "title": "Inferenza introduttiva",
+    "theory": "Si studia l’inferenza introduttiva: si usanno campioni per fare inferenze su una popolazione. Si calcolano medie campionarie e si interpretano.",
+    "sample": "La media campionaria stima la media della popolazione.",
+    "worked": "Si calcola la media di un campione di dati e la usiamo come stima della media della popolazione. Si interpretano i dati campionari per fare inferenze.",
+    "exercises": [
+     "La media campionaria stima cosa?",
+     "Si usa il campione per fare inferenze su?",
+     "Una media campionaria è una stima di?",
+     "Si usanno i dati del campione per?",
+     "La media di un campione rappresenta?"
+    ],
+    "test": [
+     "Quale è la media campionaria?",
+     "Si usa il campione per fare inferenze su cosa?",
+     "Una media campionaria risulta una stima di?",
+     "Si usano i dati del campione per calcolare?",
+     "La media di un campione risulta?"
+    ],
+    "steps": [
+     "Riconosciamo il campione e la popolazione.",
+     "Interpretiamo la media campionaria.",
+     "Verifichiamo il concetto di stima."
+    ],
+    "answers": [
+     "la media della popolazione",
+     "la popolazione",
+     "la media della popolazione",
+     "fare inferenze",
+     "la media della popolazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l17": {
+   "it": {
+    "title": "Modelli di probabilità",
+    "theory": "Si costruiscono modelli di probabilità: uniformi, binomiali. Si calcolano probabilità di eventi in modelli complessi.",
+    "sample": "Modello uniforme su 6 esiti: ogni esito ha probabilità 1/6.",
+    "worked": "In un modello uniforme su 6 esiti, ogni esito ha probabilità 1/6. Si costruiscono modelli per calcolare probabilità di eventi complessi.",
+    "exercises": [
+     "In un modello uniforme su 6 esiti, qual è la probabilità di ogni esito?",
+     "In un modello uniforme su 4 esiti, qual è la probabilità di ogni esito?",
+     "Un modello binomiale ha due esiti: quali?",
+     "In un dado, la probabilità di 3 è?",
+     "In una moneta, la probabilità di testa è?"
+    ],
+    "test": [
+     "In un modello uniforme su 8 esiti, qual è la probabilità di ogni esito?",
+     "In un modello uniforme su 5 esiti, qual è la probabilità di ogni esito?",
+     "Quali sono i due esiti di un modello binomiale?",
+     "In un dado, calcola la probabilità di 5.",
+     "In una moneta, calcola la probabilità di croce."
+    ],
+    "steps": [
+     "Riconosciamo il modello uniforme.",
+     "Calcoliamo la probabilità.",
+     "Verifichiamo i due esiti."
+    ],
+    "answers": [
+     "1/8",
+     "1/5",
+     "successo e insuccesso",
+     "1/6",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l18": {
+   "it": {
+    "title": "Problemi di probabilità e inferenza",
+    "theory": "Si risolve problemi che integrano probabilità e inferenza. Si legge la situazione, si esegue il calcolo e si interpreta il risultato.",
+    "sample": "Estrarre una biglia rossa da 5, 2 rosse: probabilità 2/5.",
+    "worked": "Cinque biglie, due rosse. Casì favorevoli: 2, casi possibili: 5. Probabilità 2/5. Si integrano conteggi e probabilità in problemi.",
+    "exercises": [
+     "Quale è la probabilità di estrarre una biglia rossa da 5 con 2 rosse?",
+     "Quale è la probabilità di estrarre una figura da 6 carte con 2 figure?",
+     "Quale è la probabilità di doppio 6 con due dadi?",
+     "Quale è la media della distribuzione 0,5·1 + 0,5·3?",
+     "Qual è il numero di combinazioni di 3 biglie da 7?"
+    ],
+    "test": [
+     "Qual è la probabilità di estrarre una biglia rossa da 6 con 3 rosse?",
+     "Qual è la probabilità di estrarre una figura da 8 carte con 3 figure?",
+     "Qual è la probabilità di doppio 3 con due dadi?",
+     "Qual è la media della distribuzione 0,5·2 + 0,5·4?",
+     "Qual è il numero di combinazioni di 3 biglie da 8?"
+    ],
+    "steps": [
+     "Conteggio casi favorevoli e possibili.",
+     "Calcoliamo la media ponderata.",
+     "Verifichiamo i modelli."
+    ],
+    "answers": [
+     "1/2",
+     "3/8",
+     "1/36",
+     "3",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l19": {
+   "it": {
+    "title": "Studio delle funzioni",
+    "theory": "Si studiano le funzioni: dominio, image, crescita, decrescita e punti critici. Si analizzano le proprietà delle funzioni.",
+    "sample": "f(x) = x² ha minimo in x = 0, dominio R.",
+    "worked": "La funzione x² ha dominio R, image [0,+∞), un minimo in x = 0. Si studiano dominio, image e monotonia delle funzioni.",
+    "exercises": [
+     "Qual è il dominio di f(x) = x²?",
+     "Qual è il minimo di f(x) = x²?",
+     "f(x) = x² ha dominio?",
+     "Qual è il valore minimo di f(x) = x²?",
+     "f(x) = −x² ha un?"
+    ],
+    "test": [
+     "Qual è il dominio di f(x) = x³?",
+     "f(x) = x³ ha un punto critico in?",
+     "f(x) = x³ ha dominio?",
+     "Qual è il punto critico di f(x) = x² + 2x?",
+     "f(x) = −x² + 4 ha un?"
+    ],
+    "steps": [
+     "Ricordiamo il dominio delle funzioni.",
+     "Troviamo i punti critici.",
+     "Classifichiamo i punti."
+    ],
+    "answers": [
+     "R",
+     "0",
+     "R",
+     "x = -1",
+     "massimo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l20": {
+   "it": {
+    "title": "Grafici delle funzioni",
+    "theory": "Si tracciano e interpretano i grafici delle funzioni. Si riconoscono le trasformazioni, gli asilli e l’andamento.",
+    "sample": "y = x² + 2 è la parabola y = x² spostata in alto.",
+    "worked": "La funzione x² + 2 è la parabola x² spostata di 2 in alto. Il vertice è in (0,2). Si interpretano le trasformazioni dei grafici.",
+    "exercises": [
+     "Qual è il vertice di y = x² + 2?",
+     "y = x² − 3 è la parabola spostata come?",
+     "y = (x−1)² è la parabola spostata come?",
+     "Qual è il vertice di y = −x²?",
+     "y = 2x² ha ampiezza?"
+    ],
+    "test": [
+     "Qual è il vertice di y = x² + 4?",
+     "y = x² − 1 è la parabola spostata come?",
+     "y = (x−2)² è la parabola spostata come?",
+     "Qual è il vertice di y = −2x²?",
+     "y = 3x² ha ampiezza?"
+    ],
+    "steps": [
+     "Riconosciamo le traslazioni.",
+     "Leggo il vertice del grafico.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "(0,4)",
+     "di 1 in basso",
+     "di 2 a destra",
+     "(0,0)",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l21": {
+   "it": {
+    "title": "Equazioni trigonometriche",
+    "theory": "Si risolvono le equazioni trigonometriche semplici. Si applicano le proprietà del seno e del coseno e si trovano le soluzioni.",
+    "sample": "sen(x) = 1/2 ha soluzioni x = 30° + k·360° o x = 150° + k·360°.",
+    "worked": "La equazione sen(x) = 1/2 ha soluzioni 30° + k·360° e 150° + k·360°. Si applicano le soluzioni generali delle equazioni trigonometriche.",
+    "exercises": [
+     "Quali sono le soluzioni di sen(x) = 1/2?",
+     "Quali sono le soluzioni di cos(x) = 1/2?",
+     "Quali sono le soluzioni di sen(x) = 0?",
+     "Quali sono le soluzioni di cos(x) = 1?",
+     "Quali sono le soluzioni di sen(x) = 1?"
+    ],
+    "test": [
+     "Quali sono le soluzioni di sen(x) = √2/2?",
+     "Quali sono le soluzioni di cos(x) = √2/2?",
+     "Quali sono le soluzioni di sen(x) = −1/2?",
+     "Quali sono le soluzioni di cos(x) = 0?",
+     "Quali sono le soluzioni di sen(x) = −1?"
+    ],
+    "steps": [
+     "Applichiamo le soluzioni generali.",
+     "Ricordiamo i valori notevoli.",
+     "Verifichiamo le soluzioni."
+    ],
+    "answers": [
+     "45°+k360° o 135°+k360°",
+     "45°+k360° o 315°+k360°",
+     "210°+k360° o 330°+k360°",
+     "90°+k360° o 270°+k360°",
+     "270°+k360°"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l22": {
+   "it": {
+    "title": "Geometria e spazio",
+    "theory": "Si studiano le figure nello spazio: piramidi, prismi, calotte. Si calcolano volumi e superfici e si interpretano i modelli spaziali.",
+    "sample": "Volume della piramide: V = base × altezza ÷ 3.",
+    "worked": "Calcoliamo il volume della piramide: base × altezza ÷ 3. Se la base è 9 e l’altezza 6: 9 × 6 ÷ 3 = 18. Si applicano le formule dei solidi.",
+    "exercises": [
+     "Qual è la formula del volume della piramide?",
+     "Calcola il volume di una piramide base 9, altezza 6.",
+     "Qual è il volume di una piramide base 12, altezza 5?",
+     "Qual è la formula del volume del prisma?",
+     "Calcola il volume di un cubo lato 4."
+    ],
+    "test": [
+     "Quale è la formula del volume della piramide?",
+     "Calcola il volume di una piramide base 8, altezza 6.",
+     "Qual è il volume di una piramide base 10, altezza 6?",
+     "Quale è la formula del volume del parallelepipedo?",
+     "Calcola il volume di un cubo lato 5."
+    ],
+    "steps": [
+     "Ricordiamo le formule dei solidi.",
+     "Moltiplichiamo e dividiamo.",
+     "Verifichiamo le unità."
+    ],
+    "answers": [
+     "base × altezza ÷ 3",
+     "16",
+     "20",
+     "base × altezza × profondità",
+     "125"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l23": {
+   "it": {
+    "title": "Problemi di funzioni e geometria",
+    "theory": "Si risolve problemi che integrano funzioni, grafici e geometria. Si traduce la situazione, si esegue il calcolo e si controlla.",
+    "sample": "Area di un triangolo con base x e altezza 2x: area = x².",
+    "worked": "Calcoliamo l’area: base x × altezza 2x ÷ 2 = x². Si integrano calcoli di funzione e geometria in problemi.",
+    "exercises": [
+     "Calcola l’area di un triangolo base x, altezza 2x.",
+     "Quale è il vertice di y = x² + 1?",
+     "Calcola il volume di una piramide base 6, altezza 3.",
+     "Quale è la derivata di x²?",
+     "Calcola l’area di un triangolo base 5, altezza 8."
+    ],
+    "test": [
+     "Calcola l’area di un triangolo base x, altezza 4x.",
+     "Qual è il vertice di y = x² − 2?",
+     "Calcola il volume di una piramide base 8, altezza 4.",
+     "Quale è la derivata di x³?",
+     "Calcola l’area di un triangolo base 6, altezza 7."
+    ],
+    "steps": [
+     "Applichiamo le formule.",
+     "Leggo i dati del problema.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "2x²",
+     "(0,-2)",
+     "10,67",
+     "3x²",
+     "21"
+    ]
+   }
+  },
+  "eu-year-it-medium-s5-l24": {
+   "it": {
+    "title": "Proprietà delle funzioni",
+    "theory": "Si riassume lo studio delle funzioni: dominio, image, monotonia, punti critici e trasformazioni. Si integrano le proprietà per analizzare modelli complessi.",
+    "sample": "La derivata positiva indica un aumento; negativa indica un calo.",
+    "worked": "Se f’(x) > 0 la funzione è crescente, se f’(x) < 0 è decrescente. I punti dove la derivata è nulla sono punti critici. Si analizzano dominio, image e monotonia delle funzioni.",
+    "exercises": [
+     "Qual indica la derivata positiva?",
+     "Qual indica la derivata negativa?",
+     "I punti dove la derivata è nulla sono?",
+     "Il dominio di f(x) = x² è?",
+     "L’image di f(x) = x² è?"
+    ],
+    "test": [
+     "Quale indica la derivata positiva?",
+     "Quale indica la derivata negativa?",
+     "I punti dove f’(x) = 0 sono?",
+     "Il dominio di f(x) = x² + 1 è?",
+     "L’image di f(x) = x² + 1 è?"
+    ],
+    "steps": [
+     "Ricordiamo il significato della derivata.",
+     "Classifichiamo la monotonia.",
+     "Verifichiamo dominio e image."
+    ],
+    "answers": [
+     "crescente",
+     "decrescente",
+     "punti critici",
+     "R",
+     "[1,+∞)"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P3",
+ "version": "f133f9fa7927c77f2594945b32b19ccf88bb55b34798f7620c197d977e1a11da",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il curricolo (D.M. 254/2012), in vigore nel 2026/27 per la classe terza primaria: Italiano — ascolto e parlato, lettura (testi narrativi, descrittivi, poetici, informativi, regolativi), scrittura, lessico, elementi di grammatica esplicita e riflessione sugli usi della lingua (obiettivi al termine della classe terza)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Italiano · Classe terza primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Ortografia sicura",
+   "keys": [
+    "eu-year-it-beginner-p3-l01",
+    "eu-year-it-beginner-p3-l02",
+    "eu-year-it-beginner-p3-l03",
+    "eu-year-it-beginner-p3-l04",
+    "eu-year-it-beginner-p3-l05",
+    "eu-year-it-beginner-p3-l06"
+   ]
+  },
+  {
+   "title": "Leggere testi diversi",
+   "keys": [
+    "eu-year-it-beginner-p3-l07",
+    "eu-year-it-beginner-p3-l08",
+    "eu-year-it-beginner-p3-l09",
+    "eu-year-it-beginner-p3-l10",
+    "eu-year-it-beginner-p3-l11",
+    "eu-year-it-beginner-p3-l12"
+   ]
+  },
+  {
+   "title": "Le parti del discorso",
+   "keys": [
+    "eu-year-it-beginner-p3-l13",
+    "eu-year-it-beginner-p3-l14",
+    "eu-year-it-beginner-p3-l15",
+    "eu-year-it-beginner-p3-l16",
+    "eu-year-it-beginner-p3-l17",
+    "eu-year-it-beginner-p3-l18"
+   ]
+  },
+  {
+   "title": "La frase e la scrittura",
+   "keys": [
+    "eu-year-it-beginner-p3-l19",
+    "eu-year-it-beginner-p3-l20",
+    "eu-year-it-beginner-p3-l21",
+    "eu-year-it-beginner-p3-l22",
+    "eu-year-it-beginner-p3-l23",
+    "eu-year-it-beginner-p3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p3-l01": {
+   "it": {
+    "title": "CU, QU, CQU",
+    "theory": "Il suono «cu» seguito da vocale si scrive in tre modi. Di solito si scrive QU: quaderno, quadro, quindici. Si scrive CU in poche parole: cuore, cuoco, scuola, cuoio, innocuo. Si scrive CQU in acqua, acquario, acquisto e nelle forme del verbo «nascere» e «piacere» al passato: nacque, piacque. Fa eccezione «soqquadro».",
+    "sample": "Il cuoco versa l’acqua nella pentola e prende un quaderno per scrivere la ricetta.",
+    "worked": "Cuoco va con cu perché è una delle parole da ricordare; acqua va con cqu; quaderno, la regola generale, va con qu.",
+    "exercises": [
+     "Completa: ...aderno, ...ore, a...a.",
+     "Scrivi tre parole con qu.",
+     "Scrivi tre parole con cqu.",
+     "Scrivi le parole con cu che ricordi.",
+     "Quale parola si scrive con qqu?"
+    ],
+    "test": [
+     "Come si scrive il liquido che beviamo?",
+     "Come si scrive chi cucina al ristorante?",
+     "Come si scrive il numero dopo quattordici?",
+     "Come si scrive il passato remoto di «nascere» (lui)?",
+     "Quale parola si scrive con la doppia q?"
+    ],
+    "steps": [
+     "Pronuncia la parola.",
+     "Ricorda le parole speciali con cu e cqu.",
+     "Negli altri casi usa qu."
+    ],
+    "answers": [
+     "acqua",
+     "cuoco",
+     "quindici",
+     "nacque",
+     "soqquadro"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l02": {
+   "it": {
+    "title": "GLI e LI, CIE e CE, SCIE e SCE",
+    "theory": "Il suono «gli» si scrive con gl davanti a i (figlio, foglia); quando si sente la l separata, come in «olio» o «Italia», si scrive li. Dopo c, g e sc la e di solito non vuole la i (cena, gelato, scena), ma alcune parole la richiedono: cielo, cieco, specie, superficie, scienza, coscienza.",
+    "sample": "La foglia cade sull’olio. Il cielo è sereno e la scena è bellissima. La scienza studia la natura.",
+    "worked": "Foglia ha il suono gli e si scrive con gl; olio ha la l separata e si scrive con li; cielo e scienza sono tra le parole che vogliono la i.",
+    "exercises": [
+     "Completa: fo...a, o...o, co...o.",
+     "Scrivi tre parole con gli.",
+     "Completa: ...lo, ...na, ...nza.",
+     "Scrivi il plurale di «ciliegia».",
+     "Trova l’errore: «sciena, cielo, cena»."
+    ],
+    "test": [
+     "Come si scrive la parte verde dell’albero?",
+     "Come si scrive il condimento delle insalate?",
+     "Come si scrive la materia che studia la natura?",
+     "Come si scrive correttamente «sciena»?",
+     "Quale parola sta sopra di noi ed è azzurra?"
+    ],
+    "steps": [
+     "Ascolta bene il suono.",
+     "Ricorda le parole con la i.",
+     "Scrivi e controlla sul dizionario."
+    ],
+    "answers": [
+     "foglia",
+     "olio",
+     "scienza",
+     "scena",
+     "cielo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l03": {
+   "it": {
+    "title": "L’apostrofo e il troncamento",
+    "theory": "L’elisione è la caduta della vocale finale davanti a una parola che inizia per vocale: si segna con l’apostrofo (l’albero, un’amica, c’è). Il troncamento è la caduta della vocale finale senza apostrofo: un amico, buon giorno, qual è. «Qual è» si scrive sempre senza apostrofo; «un» davanti a un nome maschile non vuole l’apostrofo.",
+    "sample": "L’amica di Luca ha un amico simpatico. Qual è il tuo nome?",
+    "worked": "Amica è femminile e si dice «un’amica» con l’apostrofo; amico è maschile e si dice «un amico» senza apostrofo.",
+    "exercises": [
+     "Scrivi con l’apostrofo: la isola, lo elefante.",
+     "Scegli: «un amico» o «un’amico»?",
+     "Scegli: «un ape» o «un’ape»?",
+     "Correggi: «Qual’è la tua casa?»",
+     "Scrivi con l’apostrofo: ci è."
+    ],
+    "test": [
+     "Come si scrive «la isola» con l’apostrofo?",
+     "È corretto «un amico» o «un’amico»?",
+     "È corretto «qual è» o «qual’è»?",
+     "Come si scrive «un ape» corretto?",
+     "Come si scrive «ci è» con l’apostrofo?"
+    ],
+    "steps": [
+     "Guarda se la parola dopo inizia per vocale.",
+     "Controlla se il nome è maschile o femminile.",
+     "Ricorda che «qual è» non ha mai l’apostrofo."
+    ],
+    "answers": [
+     "l’isola",
+     "un amico",
+     "qual è",
+     "un’ape",
+     "c’è"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l04": {
+   "it": {
+    "title": "L’uso dell’H e dell’accento",
+    "theory": "Le forme del verbo avere ho, hai, ha, hanno si scrivono con la h; senza h abbiamo o (congiunzione), ai (preposizione), a (preposizione), anno (periodo di tempo). L’accento si scrive sulle parole tronche (città, virtù) e su alcuni monosillabi: è (verbo), sì (affermazione), là, lì, dà, né, sé.",
+    "sample": "Ho regalato un libro ai miei amici. Sì, è vero: là c’è il mare.",
+    "worked": "Ho è il verbo avere (posso dire «avevo»); ai è preposizione; sì è affermazione; è è il verbo essere; là indica un luogo.",
+    "exercises": [
+     "Completa con hanno o anno: «Quest’... compio nove anni».",
+     "Completa con ai o hai: «... finito i compiti?».",
+     "Completa con si o sì: «..., vengo anch’io».",
+     "Completa con la o là: «Metti il libro ...».",
+     "Completa con da o dà: «Il nonno mi ... un bacio»."
+    ],
+    "test": [
+     "Nella frase «... finito i compiti?» si scrive ai o hai?",
+     "Come si scrive l’affermazione, si o sì?",
+     "Come si scrive il verbo dare (lui), da o dà?",
+     "Nella frase «Quest’... compio nove anni» si scrive anno o hanno?",
+     "In «Ho regalato un libro ai miei amici», «ai» è verbo o preposizione?"
+    ],
+    "steps": [
+     "Leggi la frase intera.",
+     "Prova a cambiare il tempo del verbo.",
+     "Scegli con o senza h, con o senza accento."
+    ],
+    "answers": [
+     "hai",
+     "sì",
+     "dà",
+     "anno",
+     "preposizione"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l05": {
+   "it": {
+    "title": "Le parole con -ZIONE e le doppie difficili",
+    "theory": "Le parole che finiscono in -zione si scrivono con una sola z: lezione, stazione, attenzione. Anche -zia e -zio vogliono una z sola: grazie, ozio, polizia. Altre doppie si imparano con l’uso e il dizionario: pizza, mezzo, azzurro; aereo, invece, ha una sola r.",
+    "sample": "Alla stazione la maestra chiede attenzione: la lezione di oggi è all’aperto, sotto il cielo azzurro.",
+    "worked": "Stazione, attenzione e lezione finiscono in -zione e hanno una z sola; azzurro ha la doppia z e la doppia r.",
+    "exercises": [
+     "Completa: le...ione, sta...ione, atten...ione.",
+     "Scrivi tre parole che finiscono in -zione.",
+     "Completa: pi...a, me...o, a...urro.",
+     "Correggi: «la pollizzia arriva».",
+     "Quante r ha la parola «aereo»?"
+    ],
+    "test": [
+     "Quante z ha la parola «lezione»?",
+     "Come si scrive correttamente «pollizzia»?",
+     "Quante z ha la parola «pizza»?",
+     "Come si scrive il colore del cielo sereno?",
+     "Come si scrive la parola di ringraziamento?"
+    ],
+    "steps": [
+     "Prima: Ascolta la parola.",
+     "Ricorda la regola di -zione, -zia, -zio.",
+     "Controlla le doppie sul dizionario."
+    ],
+    "answers": [
+     "una",
+     "polizia",
+     "due",
+     "azzurro",
+     "grazie"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l06": {
+   "it": {
+    "title": "Le maiuscole e la punteggiatura",
+    "theory": "La lettera maiuscola si usa all’inizio di una frase, dopo il punto, per i nomi propri di persona, animale, luogo e per i titoli. La virgola separa gli elementi di un elenco e indica brevi pause; il punto chiude una frase; i due punti introducono un elenco o un discorso diretto.",
+    "sample": "Al mercato di Bologna ho comprato: mele, pere, uva e fragole. Poi sono tornato a casa.",
+    "worked": "Al e Poi hanno la maiuscola perché iniziano la frase; Bologna perché è un nome proprio; i due punti introducono l’elenco separato da virgole.",
+    "exercises": [
+     "Correggi le maiuscole: «ieri sono andato a torino con paolo».",
+     "Metti le virgole: «Ho comprato pane latte uova e burro».",
+     "Quando si usano i due punti?",
+     "Scrivi un elenco di tre animali con le virgole.",
+     "Correggi: «il fiume po attraversa la pianura»."
+    ],
+    "test": [
+     "Perché «Bologna» ha la maiuscola?",
+     "Che cosa introducono i due punti nella frase del mercato?",
+     "Quale segno separa gli elementi di un elenco?",
+     "Come si scrive correttamente il fiume «po»?",
+     "Che cosa si usa dopo il punto?"
+    ],
+    "steps": [
+     "Prima: Rileggi la frase.",
+     "Metti la maiuscola all’inizio e ai nomi propri.",
+     "Aggiungi virgole, punti e due punti."
+    ],
+    "answers": [
+     "perché è un nome proprio",
+     "un elenco",
+     "la virgola",
+     "Po",
+     "la maiuscola"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l07": {
+   "it": {
+    "title": "Il testo narrativo realistico e fantastico",
+    "theory": "Il racconto realistico narra fatti che potrebbero accadere davvero, in luoghi reali e con personaggi verosimili. Il racconto fantastico contiene elementi impossibili nella realtà: magie, creature inventate, viaggi straordinari. In entrambi riconosciamo personaggi, luoghi, tempi e sequenze.",
+    "sample": "Elena perde il treno e aspetta il successivo leggendo un libro. Intanto, in un altro racconto, un drago timido impara a sputare fuoco per scaldare il villaggio.",
+    "worked": "La storia di Elena è realistica perché può accadere davvero; quella del drago è fantastica perché i draghi non esistono.",
+    "exercises": [
+     "Il racconto di Elena è realistico o fantastico?",
+     "Scrivi un elemento fantastico che conosci.",
+     "Inventa un inizio realistico.",
+     "Inventa un inizio fantastico.",
+     "Trova i personaggi del racconto del drago."
+    ],
+    "test": [
+     "Che cosa perde Elena?",
+     "Che cosa fa Elena mentre aspetta?",
+     "Perché il drago impara a sputare fuoco?",
+     "Quale racconto contiene elementi impossibili?",
+     "Come si chiama un racconto che potrebbe accadere davvero?"
+    ],
+    "steps": [
+     "Prima: Leggi il racconto.",
+     "Chiediti se i fatti possono accadere davvero.",
+     "Classifica il racconto."
+    ],
+    "answers": [
+     "il treno",
+     "legge un libro",
+     "per scaldare il villaggio",
+     "quello fantastico",
+     "realistico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l08": {
+   "it": {
+    "title": "Il mito e la leggenda",
+    "theory": "Il mito è un racconto antico che spiega l’origine del mondo, dei fenomeni naturali o degli esseri umani attraverso dei ed eroi. La leggenda nasce da un fatto o da un luogo reale, ma lo arricchisce di elementi fantastici; spesso spiega il nome di un luogo o l’origine di un’usanza.",
+    "sample": "Secondo il mito greco, Persefone passa una parte dell’anno sotto terra: allora la madre Demetra è triste e arriva l’inverno.",
+    "worked": "È un mito perché spiega un fenomeno naturale, l’alternarsi delle stagioni, con la storia di due divinità.",
+    "exercises": [
+     "Che cosa spiega il mito di Persefone?",
+     "Chi sono i protagonisti dei miti?",
+     "Da che cosa nasce una leggenda?",
+     "Inventa una leggenda sul nome della tua città.",
+     "Scrivi una differenza tra mito e leggenda."
+    ],
+    "test": [
+     "Come si chiama la madre di Persefone?",
+     "Quale stagione arriva quando Demetra è triste?",
+     "Che cosa spiega spesso una leggenda?",
+     "Il mito di Persefone è greco o romano?",
+     "Quale racconto antico spiega l’origine del mondo?"
+    ],
+    "steps": [
+     "Prima: Leggi il racconto.",
+     "Cerca dei, eroi o luoghi reali.",
+     "Riconosci mito o leggenda."
+    ],
+    "answers": [
+     "Demetra",
+     "l’inverno",
+     "il nome di un luogo o un’usanza",
+     "greco",
+     "il mito"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l09": {
+   "it": {
+    "title": "Il testo descrittivo: oggettivo e soggettivo",
+    "theory": "Una descrizione oggettiva presenta le caratteristiche come sono, in modo preciso, senza emozioni. Una descrizione soggettiva esprime anche ciò che chi scrive pensa e prova. Per descrivere un luogo si segue un ordine: da vicino a lontano, dall’alto al basso, da sinistra a destra.",
+    "sample": "Oggettiva: la stanza è quadrata, con una finestra e un letto. Soggettiva: la mia stanza è il posto più accogliente del mondo.",
+    "worked": "La prima frase dà solo informazioni misurabili; la seconda esprime un sentimento con «più accogliente del mondo».",
+    "exercises": [
+     "Descrivi la tua cucina in modo oggettivo.",
+     "Descrivi la tua cucina in modo soggettivo.",
+     "Quale ordine puoi seguire per descrivere un paesaggio?",
+     "Trova le parole soggettive: «Il mio cane è bellissimo».",
+     "Descrivi un compagno senza dire il nome."
+    ],
+    "test": [
+     "Che forma ha la stanza della descrizione oggettiva?",
+     "Quale descrizione esprime sentimenti?",
+     "Quale parola rende soggettiva «Il mio cane è bellissimo»?",
+     "Quale descrizione dà solo informazioni precise?",
+     "Quale ordine va dall’alto verso il basso?"
+    ],
+    "steps": [
+     "Osserva con attenzione.",
+     "Scegli un ordine per descrivere.",
+     "Decidi se esprimere anche le tue emozioni."
+    ],
+    "answers": [
+     "quadrata",
+     "quella soggettiva",
+     "bellissimo",
+     "quella oggettiva",
+     "dall’alto al basso"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l10": {
+   "it": {
+    "title": "Il testo poetico: rima, similitudine, personificazione",
+    "theory": "In poesia si usano figure che rendono il linguaggio speciale. La similitudine confronta due cose con «come»: «occhi blu come il mare». La personificazione dà caratteristiche umane a cose o animali: «il vento canta». Le rime possono essere baciate (AABB) o alternate (ABAB).",
+    "sample": "La luna sorride al bosco addormentato, / bianca come latte nel cielo stellato.",
+    "worked": "«La luna sorride» e «bosco addormentato» sono personificazioni; «bianca come latte» è una similitudine; addormentato e stellato fanno rima baciata.",
+    "exercises": [
+     "Trova la similitudine: «Il prato è verde come uno smeraldo».",
+     "Inventa una personificazione per il sole.",
+     "Che cosa sono le rime baciate?",
+     "Inventa una similitudine per la neve.",
+     "Trova la personificazione: «Gli alberi danzano nel vento»."
+    ],
+    "test": [
+     "Quale parola introduce la similitudine?",
+     "Che cosa fa la luna nei versi?",
+     "Com’è la luna secondo la similitudine?",
+     "Quale schema hanno le rime alternate?",
+     "Quale figura dà caratteristiche umane alle cose?"
+    ],
+    "steps": [
+     "Leggi la poesia lentamente.",
+     "Cerca «come» e azioni umane attribuite a cose.",
+     "Segna le rime con le lettere."
+    ],
+    "answers": [
+     "come",
+     "sorride",
+     "bianca come latte",
+     "ABAB",
+     "la personificazione"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l11": {
+   "it": {
+    "title": "Il testo informativo",
+    "theory": "Il testo informativo dà notizie e spiegazioni su un argomento reale: animali, luoghi, invenzioni. Usa un linguaggio preciso, è diviso in paragrafi con titoli e può avere immagini, didascalie e tabelle. Per studiarlo si sottolineano le informazioni principali.",
+    "sample": "Le api vivono in alveari. In ogni alveare c’è una regina che depone le uova. Le operaie raccolgono il nettare e producono il miele.",
+    "worked": "Le informazioni principali sono: dove vivono (alveari), chi depone le uova (la regina), che cosa fanno le operaie (raccolgono nettare, producono miele).",
+    "exercises": [
+     "Sottolinea le informazioni principali sulle api.",
+     "Inventa un titolo per il testo sulle api.",
+     "A che cosa servono le didascalie?",
+     "Scrivi tre informazioni su un animale che conosci.",
+     "Dividi in paragrafi un testo sul gatto."
+    ],
+    "test": [
+     "Dove vivono le api?",
+     "Chi depone le uova nell’alveare?",
+     "Che cosa raccolgono le operaie?",
+     "Che cosa producono le api?",
+     "Come si chiama il testo che dà notizie su argomenti reali?"
+    ],
+    "steps": [
+     "Leggi il testo con attenzione.",
+     "Sottolinea le parole chiave.",
+     "Riassumi le informazioni principali."
+    ],
+    "answers": [
+     "in alveari",
+     "la regina",
+     "il nettare",
+     "il miele",
+     "testo informativo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l12": {
+   "it": {
+    "title": "Il riassunto",
+    "theory": "Riassumere significa raccontare un testo in modo più breve, con le proprie parole, conservando le informazioni importanti. Si divide il testo in sequenze, si dà un titolo a ogni sequenza e si scrive una frase per ciascuna. Si eliminano i dettagli e il discorso diretto.",
+    "sample": "Testo: «Pietro, che aveva otto anni, uscì di casa con la bici rossa. Al parco incontrò Anna e insieme fecero una gara: vinse Anna.» Riassunto: Pietro va al parco in bici, gareggia con Anna e perde.",
+    "worked": "Ho tolto i dettagli (l’età, il colore della bici) e ho tenuto i fatti principali: andare al parco, la gara, il vincitore.",
+    "exercises": [
+     "Riassumi in una frase la fiaba di Cappuccetto Rosso.",
+     "Che cosa si elimina in un riassunto?",
+     "Dividi in sequenze il racconto di Pietro.",
+     "Riassumi la tua giornata in tre frasi.",
+     "Dai un titolo a ogni sequenza del racconto."
+    ],
+    "test": [
+     "Chi vince la gara?",
+     "Dove va Pietro?",
+     "Che cosa si conserva in un riassunto?",
+     "Quale dettaglio è stato tolto dal racconto di Pietro?",
+     "Che cosa si toglie del discorso diretto?"
+    ],
+    "steps": [
+     "Leggi e dividi il testo in sequenze.",
+     "Scrivi una frase per ogni sequenza.",
+     "Collega le frasi e togli i dettagli."
+    ],
+    "answers": [
+     "Anna",
+     "al parco",
+     "le informazioni importanti",
+     "l’età o il colore della bici",
+     "si trasforma o si elimina"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l13": {
+   "it": {
+    "title": "Nomi concreti e astratti, primitivi e derivati",
+    "theory": "I nomi concreti indicano cose che si possono percepire con i sensi (tavolo, profumo); i nomi astratti indicano sentimenti, idee, qualità (amicizia, coraggio). I nomi primitivi non derivano da altre parole (fiore); i nomi derivati si formano da un primitivo aggiungendo un suffisso (fioraio, fioriera).",
+    "sample": "La gioia di Lucia era grande quando il giardiniere le regalò un fiore.",
+    "worked": "Gioia è un nome astratto (un sentimento); fiore è concreto e primitivo; giardiniere è derivato da giardino.",
+    "exercises": [
+     "Trova i nomi astratti: «Il coraggio e la paura».",
+     "Scrivi tre nomi derivati da «pane».",
+     "Il nome «tavolo» è concreto o astratto?",
+     "Trova il primitivo di «libreria».",
+     "Scrivi tre nomi astratti."
+    ],
+    "test": [
+     "«Gioia» è un nome concreto o astratto?",
+     "Da quale nome deriva «giardiniere»?",
+     "«Fiore» è primitivo o derivato?",
+     "Qual è il primitivo di «libreria»?",
+     "«Amicizia» è concreto o astratto?"
+    ],
+    "steps": [
+     "Chiediti se si può percepire con i sensi.",
+     "Cerca la radice del nome.",
+     "Decidi se è primitivo o derivato."
+    ],
+    "answers": [
+     "astratto",
+     "giardino",
+     "primitivo",
+     "libro",
+     "astratto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l14": {
+   "it": {
+    "title": "Nomi alterati e collettivi",
+    "theory": "I nomi alterati cambiano il significato aggiungendo un suffisso: diminutivi (gattino), accrescitivi (gattone), vezzeggiativi (gattuccio), dispregiativi (gattaccio). I nomi collettivi sono al singolare ma indicano un gruppo: gregge, sciame, flotta, folla, mandria.",
+    "sample": "Un gattino giocava vicino al gregge, mentre uno sciame di api ronzava.",
+    "worked": "Gattino è un diminutivo di gatto; gregge (di pecore) e sciame (di api) sono nomi collettivi.",
+    "exercises": [
+     "Scrivi il diminutivo di «casa».",
+     "Scrivi l’accrescitivo di «libro».",
+     "Scrivi il dispregiativo di «tempo».",
+     "Qual è il collettivo delle navi?",
+     "Qual è il collettivo delle pecore?"
+    ],
+    "test": [
+     "Che tipo di alterato è «gattino»?",
+     "Come si chiama un gruppo di api?",
+     "Qual è l’accrescitivo di «libro»?",
+     "Come si chiama un gruppo di navi?",
+     "Che tipo di alterato è «tempaccio»?"
+    ],
+    "steps": [
+     "Cerca il suffisso del nome.",
+     "Chiediti come cambia il significato.",
+     "Per i collettivi, pensa al gruppo indicato."
+    ],
+    "answers": [
+     "diminutivo",
+     "sciame",
+     "librone",
+     "flotta",
+     "dispregiativo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l15": {
+   "it": {
+    "title": "Gli aggettivi possessivi e i pronomi personali",
+    "theory": "Gli aggettivi possessivi indicano a chi appartiene qualcosa: mio, tuo, suo, nostro, vostro, loro. I pronomi personali sostituiscono un nome di persona: io, tu, lui, lei, noi, voi, loro. I pronomi evitano di ripetere sempre lo stesso nome.",
+    "sample": "Marco ha perso la sua penna. Lui la cerca nel suo astuccio, ma non la trova.",
+    "worked": "Sua e suo sono aggettivi possessivi; lui è un pronome personale che sostituisce Marco ed evita di ripeterne il nome.",
+    "exercises": [
+     "Trova i possessivi: «Il mio cane e la tua gatta».",
+     "Sostituisci con un pronome: «Anna canta».",
+     "Completa: «Noi portiamo i ... libri».",
+     "Trova il pronome: «Tu sei simpatico».",
+     "Riscrivi senza ripetere: «Luca gioca. Luca ride»."
+    ],
+    "test": [
+     "Quale pronome sostituisce «Marco»?",
+     "Quale possessivo si usa per «noi»?",
+     "Quale pronome sostituisce «Anna»?",
+     "Quale possessivo c’è in «la sua penna»?",
+     "Quale pronome personale c’è in «Tu sei simpatico»?"
+    ],
+    "steps": [
+     "Trova il nome da sostituire.",
+     "Scegli il pronome o il possessivo adatto.",
+     "Rileggi la frase per controllare."
+    ],
+    "answers": [
+     "lui",
+     "nostro",
+     "lei",
+     "sua",
+     "tu"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l16": {
+   "it": {
+    "title": "Il verbo: coniugazioni e tempi dell’indicativo",
+    "theory": "I verbi hanno tre coniugazioni secondo la desinenza dell’infinito: prima in -are (cantare), seconda in -ere (leggere), terza in -ire (dormire). Il modo indicativo racconta fatti reali e ha tempi semplici (presente, imperfetto, passato remoto, futuro semplice) e composti (passato prossimo, trapassato…).",
+    "sample": "Io canto (presente), io cantavo (imperfetto), io ho cantato (passato prossimo), io canterò (futuro).",
+    "worked": "Cantare finisce in -are ed è della prima coniugazione; «ho cantato» è un tempo composto perché usa l’ausiliare avere.",
+    "exercises": [
+     "A quale coniugazione appartiene «correre»?",
+     "A quale coniugazione appartiene «partire»?",
+     "Coniuga «parlare» al presente.",
+     "Scrivi «io mangio» all’imperfetto.",
+     "Scrivi «noi dormiamo» al futuro."
+    ],
+    "test": [
+     "A quale coniugazione appartiene «cantare»?",
+     "In quale tempo è «cantavo»?",
+     "Che ausiliare usa «ho cantato»?",
+     "In quale tempo è «canterò»?",
+     "A quale coniugazione appartiene «dormire»?"
+    ],
+    "steps": [
+     "Trova l’infinito del verbo.",
+     "Guarda la desinenza -are, -ere o -ire.",
+     "Riconosci il tempo dalla forma."
+    ],
+    "answers": [
+     "prima",
+     "imperfetto",
+     "avere",
+     "futuro semplice",
+     "terza"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l17": {
+   "it": {
+    "title": "I verbi essere e avere",
+    "theory": "Essere e avere sono verbi speciali. Possono avere un significato proprio (essere = esistere, trovarsi; avere = possedere) oppure fare da ausiliari, cioè aiutare gli altri verbi a formare i tempi composti: sono andato, ho mangiato.",
+    "sample": "Io ho un cane (possedere). Io ho giocato (ausiliare). Marta è a scuola (trovarsi). Marta è uscita (ausiliare).",
+    "worked": "In «ho un cane» avere significa possedere; in «ho giocato» aiuta il verbo giocare a formare il passato prossimo.",
+    "exercises": [
+     "Coniuga il verbo essere al presente.",
+     "Coniuga il verbo avere al presente.",
+     "In «Ho una bici» avere è ausiliare?",
+     "In «Sono partito» essere è ausiliare?",
+     "Scrivi una frase con avere come ausiliare."
+    ],
+    "test": [
+     "Che cosa significa «avere» in «Io ho un cane»?",
+     "In «Io ho giocato» avere è ausiliare o con significato proprio?",
+     "In «Marta è a scuola» che cosa significa essere?",
+     "Quale ausiliare usa «Marta è uscita»?",
+     "Come si coniuga avere alla prima persona plurale?"
+    ],
+    "steps": [
+     "Prima: Leggi la frase.",
+     "Guarda se essere o avere sono seguiti da un altro verbo.",
+     "Decidi se sono ausiliari."
+    ],
+    "answers": [
+     "possedere",
+     "ausiliare",
+     "trovarsi",
+     "essere",
+     "abbiamo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l18": {
+   "it": {
+    "title": "Preposizioni e congiunzioni",
+    "theory": "Le preposizioni collegano le parole: semplici (di, a, da, in, con, su, per, tra, fra) e articolate, unite all’articolo (del, alla, dai, nel, sulla). Le congiunzioni collegano parole o frasi: e, o, ma, perché, quando, se.",
+    "sample": "Vado al mare con la nonna, ma prima passo dal panettiere perché ho fame.",
+    "worked": "Al e dal sono preposizioni articolate; con è semplice; ma e perché sono congiunzioni che uniscono le frasi.",
+    "exercises": [
+     "Elenca le preposizioni semplici.",
+     "Unisci «su» e «il».",
+     "Trova le congiunzioni: «Leggo e scrivo, ma non disegno».",
+     "Completa: «Esco ... piove» (con se o ma).",
+     "Trova la preposizione articolata in «Il libro è nella cartella»."
+    ],
+    "test": [
+     "«Al» è una preposizione semplice o articolata?",
+     "Quale congiunzione indica una causa nella frase sul mare?",
+     "Come si scrive «su» più «il»?",
+     "Quale preposizione semplice c’è in «con la nonna»?",
+     "Quale preposizione articolata c’è in «nella cartella»?"
+    ],
+    "steps": [
+     "Cerca le parole che collegano.",
+     "Distingui preposizioni e congiunzioni.",
+     "Controlla se la preposizione contiene un articolo."
+    ],
+    "answers": [
+     "articolata",
+     "perché",
+     "sul",
+     "con",
+     "nella"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l19": {
+   "it": {
+    "title": "Soggetto, predicato verbale e predicato nominale",
+    "theory": "Il soggetto è chi compie l’azione o di cui si parla. Il predicato verbale indica un’azione (Il gatto dorme). Il predicato nominale è formato dal verbo essere più un nome o un aggettivo che descrive il soggetto (Il gatto è bianco). Il soggetto può essere sottinteso: «Mangio» (io).",
+    "sample": "Il gatto dorme. Il gatto è bianco. Corriamo nel prato.",
+    "worked": "Dorme è predicato verbale; «è bianco» è predicato nominale; in «Corriamo» il soggetto «noi» è sottinteso.",
+    "exercises": [
+     "Trova il soggetto: «I bambini giocano».",
+     "Trova il predicato nominale: «La torta è buona».",
+     "Trova il soggetto sottinteso: «Andiamo al cinema».",
+     "Il predicato in «Il sole splende» è verbale o nominale?",
+     "Scrivi una frase con il predicato nominale."
+    ],
+    "test": [
+     "Qual è il soggetto di «I bambini giocano»?",
+     "Qual è il predicato in «La torta è buona»?",
+     "Qual è il soggetto sottinteso di «Andiamo al cinema»?",
+     "«Dorme» è predicato verbale o nominale?",
+     "Qual è il soggetto sottinteso di «Mangio»?"
+    ],
+    "steps": [
+     "Prima: Trova il verbo.",
+     "Chiediti chi compie l’azione.",
+     "Guarda se il verbo essere è seguito da nome o aggettivo."
+    ],
+    "answers": [
+     "i bambini",
+     "è buona",
+     "noi",
+     "verbale",
+     "io"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l20": {
+   "it": {
+    "title": "Le espansioni: complemento oggetto e altri complementi",
+    "theory": "Le espansioni arricchiscono la frase minima. Il complemento oggetto risponde a «chi? che cosa?» e si unisce al verbo senza preposizione (Leggo un libro). Altre espansioni rispondono a «dove? quando? con chi? come?» e spesso sono introdotte da preposizioni.",
+    "sample": "Sara mangia una mela in giardino con la sorella dopo pranzo.",
+    "worked": "Una mela risponde a «che cosa?» (complemento oggetto); in giardino a «dove?»; con la sorella a «con chi?»; dopo pranzo a «quando?».",
+    "exercises": [
+     "Trova il complemento oggetto: «Luca disegna una casa».",
+     "Trova l’espansione di luogo: «Dormo nel letto».",
+     "Trova l’espansione di tempo: «Domani parto».",
+     "Espandi la frase «Il cane mangia».",
+     "Che domanda fai per trovare il complemento oggetto?"
+    ],
+    "test": [
+     "Che cosa mangia Sara?",
+     "Dove mangia Sara?",
+     "Con chi mangia Sara?",
+     "Quando mangia Sara?",
+     "Qual è il complemento oggetto in «Luca disegna una casa»?"
+    ],
+    "steps": [
+     "Trova la frase minima.",
+     "Fai le domande chi? che cosa? dove? quando?",
+     "Riconosci le espansioni."
+    ],
+    "answers": [
+     "una mela",
+     "in giardino",
+     "con la sorella",
+     "dopo pranzo",
+     "una casa"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l21": {
+   "it": {
+    "title": "Scrivere un racconto con sequenze e descrizioni",
+    "theory": "Un buon racconto alterna sequenze narrative (le azioni), descrittive (come sono persone e luoghi) e dialogiche (i personaggi parlano). Prima di scrivere si prepara una scaletta: introduzione, problema, tentativi di soluzione, conclusione.",
+    "sample": "Scaletta: 1. Leo arriva in una nuova città. 2. Non conosce nessuno. 3. Al parco aiuta un bambino a riparare un aquilone. 4. Diventano amici.",
+    "worked": "La scaletta ha introduzione (arrivo), problema (solitudine), soluzione (l’aquilone) e conclusione (amicizia): ogni punto diventa un paragrafo.",
+    "exercises": [
+     "Prepara una scaletta per un racconto sulla neve.",
+     "Scrivi una sequenza descrittiva del parco.",
+     "Scrivi un breve dialogo tra Leo e il bambino.",
+     "Che cos’è una sequenza narrativa?",
+     "Scrivi una conclusione diversa per la storia di Leo."
+    ],
+    "test": [
+     "Qual è il problema di Leo?",
+     "Che cosa ripara Leo al parco?",
+     "Come finisce la storia di Leo?",
+     "Come si chiama la sequenza in cui i personaggi parlano?",
+     "Che cosa si prepara prima di scrivere?"
+    ],
+    "steps": [
+     "Prepara la scaletta.",
+     "Scrivi un paragrafo per ogni punto.",
+     "Infine: Rileggi e correggi."
+    ],
+    "answers": [
+     "non conosce nessuno",
+     "un aquilone",
+     "diventano amici",
+     "dialogica",
+     "una scaletta"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l22": {
+   "it": {
+    "title": "Scrivere una lettera e un diario",
+    "theory": "La lettera ha una struttura: luogo e data, saluto iniziale (Cara nonna,), messaggio, saluto finale e firma. Il diario racconta in prima persona fatti ed emozioni della giornata e inizia con la data e spesso con «Caro diario».",
+    "sample": "Milano, 10 ottobre. Cara nonna, oggi ho imparato a nuotare! Ti abbraccio forte. Tuo Andrea.",
+    "worked": "La lettera ha luogo e data (Milano, 10 ottobre), saluto (Cara nonna), messaggio, saluto finale (Ti abbraccio forte) e firma (Andrea).",
+    "exercises": [
+     "Scrivi una lettera a un amico lontano.",
+     "Scrivi una pagina di diario sulla tua giornata.",
+     "Quali sono le parti di una lettera?",
+     "Che persona si usa nel diario?",
+     "Scrivi un saluto finale per una lettera."
+    ],
+    "test": [
+     "Da quale città scrive Andrea?",
+     "Che cosa ha imparato Andrea?",
+     "A chi scrive Andrea?",
+     "Con quale espressione inizia spesso un diario?",
+     "Quale parte della lettera viene per ultima?"
+    ],
+    "steps": [
+     "Scrivi luogo e data.",
+     "Saluta e racconta il messaggio.",
+     "Concludi con saluto e firma."
+    ],
+    "answers": [
+     "Milano",
+     "a nuotare",
+     "alla nonna",
+     "Caro diario",
+     "la firma"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l23": {
+   "it": {
+    "title": "Il lessico: significato delle parole e polisemia",
+    "theory": "Una parola può avere più significati: si chiama polisemia. Il significato giusto si capisce dal contesto: «la pianta del piede» e «la pianta del giardino». Per conoscere i significati si usa il dizionario, che indica anche la categoria della parola.",
+    "sample": "Il riccio vive nel bosco. Marta ha un riccio di capelli sulla fronte. In autunno cade il riccio delle castagne.",
+    "worked": "Riccio ha tre significati: l’animale, una ciocca di capelli arricciata, l’involucro spinoso della castagna. Il contesto ci aiuta a scegliere.",
+    "exercises": [
+     "Scrivi due significati di «penna».",
+     "Scrivi due significati di «calcio».",
+     "Usa «riso» in due frasi diverse.",
+     "Cerca sul dizionario la parola «lente».",
+     "Quale significato ha «pianta» in «la pianta della città»?"
+    ],
+    "test": [
+     "Quanti significati di «riccio» ci sono nell’esempio?",
+     "Che cosa ci aiuta a capire il significato giusto?",
+     "Come si chiama una parola con più significati?",
+     "Quale significato ha «riccio» nel bosco?",
+     "Dove si cercano i significati delle parole?"
+    ],
+    "steps": [
+     "Leggi la frase intera.",
+     "Poi: Guarda il contesto.",
+     "Scegli il significato adatto."
+    ],
+    "answers": [
+     "tre",
+     "il contesto",
+     "polisemica",
+     "l’animale",
+     "nel dizionario"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p3-l24": {
+   "it": {
+    "title": "Ascoltare e riferire: l’esposizione orale",
+    "theory": "Per riferire un argomento si prepara una scaletta con le informazioni principali, si parla con voce chiara e si segue un ordine logico. Si usano parole precise e si guarda chi ascolta. Alla fine si rispondono alle domande dei compagni.",
+    "sample": "Scaletta sull’ape: 1. Dove vive. 2. Com’è fatta. 3. Che cosa mangia. 4. Perché è utile all’uomo.",
+    "worked": "La scaletta parte dall’ambiente, passa al corpo e all’alimentazione e termina con l’utilità: un ordine logico dal generale al particolare.",
+    "exercises": [
+     "Prepara una scaletta sul tuo animale preferito.",
+     "Esponi in un minuto un libro che hai letto.",
+     "Come deve essere la voce durante l’esposizione?",
+     "Che cosa fai alla fine dell’esposizione?",
+     "Scrivi una domanda da fare a un compagno."
+    ],
+    "test": [
+     "Qual è il primo punto della scaletta sull’ape?",
+     "Perché l’ape è utile all’uomo?",
+     "Che cosa si prepara prima di esporre?",
+     "Dove si guarda mentre si parla?",
+     "Che cosa si fa alla fine dell’esposizione?"
+    ],
+    "steps": [
+     "Prepara una scaletta.",
+     "Esponi seguendo l’ordine.",
+     "Rispondi alle domande."
+    ],
+    "answers": [
+     "dove vive",
+     "impollina i fiori e produce miele",
+     "una scaletta",
+     "chi ascolta",
+     "si risponde alle domande"
+    ]
+   }
+  }
+ }
+}

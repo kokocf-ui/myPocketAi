@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "3d1bd2ce1f3c39349cc5ab59c1dada2a0e945c0c23a5205e261bfe4cca594958",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33545",
+ "sourceTitle": "Corso di laurea in Matematica — Sapienza Università di Roma (anno 3): teoria della misura, topologia, algebra avanzata, analisi complessa, calcolo delle variazioni, geometria algebraica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Laurea triennale, anno 3",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Misura e integrazione",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l01",
+    "eu-year-it-advanced-uni-ba-3-l02",
+    "eu-year-it-advanced-uni-ba-3-l03",
+    "eu-year-it-advanced-uni-ba-3-l04",
+    "eu-year-it-advanced-uni-ba-3-l05",
+    "eu-year-it-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Topologia e strutture algebraiche",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l07",
+    "eu-year-it-advanced-uni-ba-3-l08",
+    "eu-year-it-advanced-uni-ba-3-l09",
+    "eu-year-it-advanced-uni-ba-3-l10",
+    "eu-year-it-advanced-uni-ba-3-l11",
+    "eu-year-it-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Analisi complessa e calcolo delle variazioni",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l13",
+    "eu-year-it-advanced-uni-ba-3-l14",
+    "eu-year-it-advanced-uni-ba-3-l15",
+    "eu-year-it-advanced-uni-ba-3-l16",
+    "eu-year-it-advanced-uni-ba-3-l17",
+    "eu-year-it-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Geometria algebraica e numeri",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l19",
+    "eu-year-it-advanced-uni-ba-3-l20",
+    "eu-year-it-advanced-uni-ba-3-l21",
+    "eu-year-it-advanced-uni-ba-3-l22",
+    "eu-year-it-advanced-uni-ba-3-l23",
+    "eu-year-it-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-3-l01": {
+   "it": {
+    "title": "Misura di Lebesgue",
+    "theory": "Si studia la misura di Lebesgue su ℝ, le proprietà di aggiuntività e gli insiemi misurabili. Si introducono le nozioni di teoria della misura.",
+    "sample": "La misura di un intervallo [a,b] è b−a.",
+    "worked": "La misura di Lebesgue dell’intervallo [a,b] è b−a. Si studiano gli insiemi misurabili, la aggiuntività e le proprietà della misura.",
+    "exercises": [
+     "Qual è la misura di Lebesgue dell’intervallo [2,5]?",
+     "Qual è la misura di [0,1]?",
+     "L’insieme dei razionali ha misura?",
+     "La misura di ℝ è?",
+     "La misura di un insieme finito è?"
+    ],
+    "test": [
+     "Qual è la misura di Lebesgue di [1,3]?",
+     "Qual è la misura di [0,2]?",
+     "Qual è la misura dell’insieme dei razionali in [0,1]?",
+     "Qual è la misura dell’intera retta?",
+     "Qual è la misura di un insieme di un solo punto?"
+    ],
+    "steps": [
+     "Ricordiamo la definizione di misura.",
+     "Studiamo gli insiemi misurabili.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "2",
+     "2",
+     "0",
+     "infinita",
+     "0"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l02": {
+   "it": {
+    "title": "Integrale di Lebesgue",
+    "theory": "Si studia l’integrale di Lebesgue, le proprietà e il teorema di convergence dominata. Si applica l’integrazione di Lebesgue.",
+    "sample": "∫₀¹ 1 dx = 1, e ∫ f dμ è il limite delle somme.",
+    "worked": "Calcoliamo l’integrale di 1 su [0,1], che è 1. Si studia l’integrale di Lebesgue e il teorema di convergence dominata e monotona.",
+    "exercises": [
+     "Qual è l’integrale di 1 su [0,1]?",
+     "Qual è l’integrale di 2 su [0,3]?",
+     "Il teorema di convergence dominata?",
+     "L’integrale di Lebesgue è?",
+     "Qual è l’integrale di x su [0,1]?"
+    ],
+    "test": [
+     "Qual è l’integrale di 3 su [0,2]?",
+     "Qual è l’integrale di 1 su [1,4]?",
+     "Qual è il teorema di convergence monotona?",
+     "L’integrale di Lebesgue estende?",
+     "Qual è l’integrale di x su [0,2]?"
+    ],
+    "steps": [
+     "Calcoliamo gli integrali.",
+     "Studiamo i teoremi di convergence.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "6",
+     "3",
+     "convergence monotona",
+     "l’integrale di Riemann",
+     "2"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l03": {
+   "it": {
+    "title": "Spazi misurati e probabilità",
+    "theory": "Si studiano gli spazi misurati, le funzioni misurabili e la misura di probabilità. Si applicano le nozioni a spazi probabilistici.",
+    "sample": "Una funzione è misurabile se l’immagine inversa di un insieme misurabile è misurabile.",
+    "worked": "Una funzione è misurabile se per ogni insieme misurabile E l’immagine inversa f⁻¹(E) è misurabile. Si studiano spazi misurati e misure di probabilità.",
+    "exercises": [
+     "Una funzione è misurabile se?",
+     "Un spazio probabilistico ha?",
+     "La misura di probabilità di Ω è?",
+     "La probabilità è una misura?",
+     "Una funzione misurabile è?"
+    ],
+    "test": [
+     "Una funzione è misurabile se l’immagine inversa di un insieme misurabile è?",
+     "Un spazio probabilistico ha una misura?",
+     "Qual è la misura di probabilità dell’evento sicuro?",
+     "La probabilità è un caso particolare di?",
+     "Una funzione misurabile è una funzione?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli spazi misurati.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "f⁻¹(E) misurabile",
+     "misura totale 1",
+     "1",
+     "misura",
+     "misurabile"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l04": {
+   "it": {
+    "title": "Convergenza in misura",
+    "theory": "Si studiano le nozioni di convergenza in misura, quasi ovunque e in media. Si confrontano i tipi di convergenza.",
+    "sample": "La convergenza quasi ovunque significa convergenza ad esclusione di un insieme di misura zero.",
+    "worked": "La convergenza quasi ovunque è la convergenza in tutti i punti tranne un insieme di misura zero. Si studiano i tipi di convergenza in misura.",
+    "exercises": [
+     "La convergenza quasi ovunque esclude?",
+     "La convergenza in misura è?",
+     "La convergenza in media è?",
+     "Quasi ovunque significa?",
+     "La convergenza L^p è?"
+    ],
+    "test": [
+     "La convergenza quasi ovunque è la convergenza?",
+     "La convergenza in misura è definita?",
+     "La convergenza in media è definita?",
+     "Quasi ovunque significa convergenza?",
+     "La convergenza in L^p è definita?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo i tipi di convergenza.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "insieme misura zero",
+     "sulla misura",
+     "sulla norma",
+     "in tutti i punti tranne un insieme",
+     "sulla norma L^p"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l05": {
+   "it": {
+    "title": "Teoremi di integrazione",
+    "theory": "Si studiano i teoremi di Fubini, Tonelli e cambio di variabile. Si applicano i teoremi per calcolare integrali multipli.",
+    "sample": "Il teorema di Fubini consente di calcolare integrali doppi come integrali successivi.",
+    "worked": "Il teorema di Fubini scrive l’integrale doppio come integrali successivi. Si studiano i teoremi di Fubini, Tonelli e cambio di variabile.",
+    "exercises": [
+     "Il teorema di Fubini consente?",
+     "Il teorema di Tonelli riguarda?",
+     "Il cambio di variabile è?",
+     "Il teorema di Fubini è utile per?",
+     "I teoremi di integrazione sono?"
+    ],
+    "test": [
+     "Il teorema di Fubini consente di calcolare?",
+     "Il teorema di Tonelli riguarda le?",
+     "Il cambio di variabile serve a?",
+     "Il teorema di Fubini è utile per calcolare?",
+     "I teoremi di integrazione sono teoremi?"
+    ],
+    "steps": [
+     "Ricordiamo i teoremi.",
+     "Studiamo gli integrali multipli.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "integrali successivi",
+     "integrali di funzioni positive",
+     "cambiare variabile",
+     "integrali doppi",
+     "fondamentali"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l06": {
+   "it": {
+    "title": "Misura e applicazioni",
+    "theory": "Si applica la teoria della misura a problemi di probabilità e analisi. Si modellizza e si risolve con la misura.",
+    "sample": "La probabilità di un evento è la misura del suo insieme.",
+    "worked": "La probabilità di un evento è la misura dell’insieme che rappresenta l’evento. Si applicano la misura e l’integrale a problemi di probabilità e analisi.",
+    "exercises": [
+     "La probabilità di un evento è la?",
+     "L’integrale di una funzione è?",
+     "La misura di un insieme è?",
+     "In probabilità la misura è?",
+     "La densità di probabilità è?"
+    ],
+    "test": [
+     "La probabilità di un evento è la misura del?",
+     "L’integrale di una funzione è una?",
+     "La misura di un insieme è un?",
+     "In probabilità la misura ha?",
+     "La densità di probabilità è una?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Applichiamo la teoria della misura.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "misura del suo insieme",
+     "una somma di valori",
+     "numero non negativo",
+     "valore totale 1",
+     "funzione misurabile"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l07": {
+   "it": {
+    "title": "Spazi topologici",
+    "theory": "Si studiano gli spazi topologici, l’aperto, il chiuso, la continuità e la connessione. Si introducono le nozioni di topologia.",
+    "sample": "Un spazio topologico è un insieme con una collezione di aperti.",
+    "worked": "Un spazio topologico è un insieme con una famiglia di aperti chiusa per unioni e intersectioni finite. Si studiano aperti, chiusi, continuità e connessione.",
+    "exercises": [
+     "Un spazio topologico è un?",
+     "Gli aperti in una topologia sono?",
+     "Un insieme chiuso è?",
+     "La continuità è definita con?",
+     "La connessione è?"
+    ],
+    "test": [
+     "Un spazio topologico è un insieme con?",
+     "Gli aperti in una topologia sono chiusi per?",
+     "Un insieme chiuso è il complementare di?",
+     "La continuità è definita tramite?",
+     "La connessione è una?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli spazi topologici.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "insieme con una topologia",
+     "unioni e intersectioni",
+     "un aperto",
+     "gli aperti",
+     "proprietà topologica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l08": {
+   "it": {
+    "title": "Costituenti e proprietà topologiche",
+    "theory": "Si studiano i componenti connesse, le coperture, la compacità e le proprietà topologiche. Si applicano i teoremi topologici.",
+    "sample": "Un insieme è compatto se ogni copertura aperta ha una sottocopertura finita.",
+    "worked": "Un insieme è compatto se ogni copertura aperta ammette una sottocopertura finita. Si studiano compacità, connessione e le proprietà topologiche.",
+    "exercises": [
+     "Un insieme compatto è?",
+     "Un componente connesso è?",
+     "Quale è la natura della compacità?",
+     "Una copertura è?",
+     "Il teorema di Heine-Borel riguarda?"
+    ],
+    "test": [
+     "Un insieme compatto è un insieme?",
+     "Un componente connesso è un?",
+     "La compacità è una?",
+     "Una copertura è una?",
+     "Il teorema di Heine-Borel riguarda gli?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le proprietà topologiche.",
+     "Verifichiamo i teoremi."
+    ],
+    "answers": [
+     "ogni copertura ha sottocopertura finita",
+     "massimale connesso",
+     "proprietà topologica",
+     "famiglia di aperti",
+     "insiemi chiusi e limitati"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l09": {
+   "it": {
+    "title": "Gruppi e anelli",
+    "theory": "Si studiano gruppi, sottogruppi, anelli e campi. Si apprendono le nozioni di algebra astratta.",
+    "sample": "Un gruppo è un insieme con un’operazione associativa, neutro e inversi.",
+    "worked": "Un gruppo è un insieme con un’operazione binaria associativa, elemento neutro e inversi. Si studiano gruppi, anelli e campi.",
+    "exercises": [
+     "Un gruppo è un insieme con?",
+     "Il elemento neutro di un gruppo è?",
+     "Un sottogruppo è?",
+     "Un anello è un?",
+     "Un campo è un anello con?"
+    ],
+    "test": [
+     "Un gruppo è un insieme con un’operazione?",
+     "Qual è il elemento neutro di un gruppo?",
+     "Un sottogruppo è un?",
+     "Un anello è un gruppo?",
+     "Un campo è un anello con moltiplicazione?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le strutture algebraiche.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "operazione associativa con neutro e inversi",
+     "un elemento neutro",
+     "sottoinsieme chiuso per l’operazione",
+     "gruppo con una seconda operazione",
+     "multiplicazione invertibile"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l10": {
+   "it": {
+    "title": "Spazi vettoriali e campi di vettori",
+    "theory": "Si studiano gli spazi vettoriali su campi, le basi, le dimensioni e i campi di vettori. Si applicano le nozioni di algebra e geometria.",
+    "sample": "Una base è un insieme indipendente che genera lo spazio.",
+    "worked": "Una base è un insieme linearmente indipendente che genera tutto lo spazio. La dimensione è il numero di vettori della base. Si studiano spazi vettoriali e campi di vettori.",
+    "exercises": [
+     "Una base è un insieme?",
+     "La dimensione è il?",
+     "Due vettori in ℝ² formano?",
+     "Un campo di vettori è?",
+     "Quale è lo span di una base?"
+    ],
+    "test": [
+     "Una base è un insieme linearmente?",
+     "La dimensione è il numero di?",
+     "Quali vettori formano una base in ℝ²?",
+     "Un campo di vettori è un?",
+     "Lo span di una base è?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli spazi vettoriali.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "indipendente che genera",
+     "numero di vettori della base",
+     "due vettori indipendenti",
+     "assegnamento di vettori ai punti",
+     "lo spazio"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l11": {
+   "it": {
+    "title": "Ordini e strutture ordinali",
+    "theory": "Si studiano i gruppi ordinati, gli ordini lineari e le proprietà. Si applicano le nozioni di algebra ordinale.",
+    "sample": "Un ordine lineare è un relatione riflessiva, antisimmetrica e transitiva totalitaria.",
+    "worked": "Un ordine lineare è una relazione riflessiva, antisimmetrica e transitiva che soddisfa la totalità. Si studiano ordini e gruppi ordinati.",
+    "exercises": [
+     "Un ordine lineare è una?",
+     "Quale significato ha la totalità?",
+     "Un gruppo ordinato ha?",
+     "Un massimo è?",
+     "Un infimo è?"
+    ],
+    "test": [
+     "Un ordine lineare è una relazione?",
+     "La totalità significa?",
+     "Un gruppo ordinato ha un?",
+     "Un massimo è un?",
+     "Un infimo è un?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo gli ordini.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "relazione riflessiva, antisimmetrica e transitiva",
+     "qualsiasi due elementi sono confrontabili",
+     "ordine compatibile",
+     "elemento maggiore di tutti",
+     "elemento minore di tutti"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l12": {
+   "it": {
+    "title": "Algebra lineare avanzata",
+    "theory": "Si applica l’algebra lineare a problemi avanzati: diagonalizzazione, forma canonica, teoria spettrale. Si studiano le proprietà avanzate.",
+    "sample": "La forma canonica di Jordan descrive una matrice a blocchi.",
+    "worked": "La forma canonica di Jordan rappresenta una matrice a blocchi di Jordan. Si applicano diagonalizzazione, forma canonica e teoria spettrale.",
+    "exercises": [
+     "La forma di Jordan descrive?",
+     "Una matrice è diagonalizzabile se?",
+     "La teoria spettrale studia?",
+     "Un blocco di Jordan è?",
+     "La diagonalizzazione riguarda?"
+    ],
+    "test": [
+     "La forma di Jordan descrive una?",
+     "Una matrice è diagonalizzabile se ha?",
+     "La teoria spettrale studia gli?",
+     "Qual è un blocco di Jordan?",
+     "La diagonalizzazione riguarda le?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le forme canoniche.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "una matrice a blocchi",
+     "autovalori indipendenti",
+     "autovalori",
+     "una matrice triangolare",
+     "matrici diagonalizzabili"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l13": {
+   "it": {
+    "title": "Numeri complessi",
+    "theory": "Si studiano i numeri complessi, le operazioni, il modulo e l’argomento. Si introducono le nozioni di analisi complessa.",
+    "sample": "z = a + bi ha modulo √(a² + b²) e argomento arctan(b/a).",
+    "worked": "Calcoliamo il modulo di z = a + bi: √(a² + b²). L’argomento è l’angolo arctan(b/a). Si studiano numeri complessi e operazioni.",
+    "exercises": [
+     "Qual è il modulo di z = 3 + 4i?",
+     "Qual è il modulo di z = 1 + i?",
+     "Qual è l’argomento di z = 1 + i?",
+     "La somma di due complessi è?",
+     "Il conugato di 3 − 2i è?"
+    ],
+    "test": [
+     "Qual è il modulo di z = 5 + 12i?",
+     "Qual è il modulo di z = 2 − 2i?",
+     "Qual è l’argomento di z = −1 + i?",
+     "La moltiplicazione di due complessi è?",
+     "Il conugato di 4 + 7i è?"
+    ],
+    "steps": [
+     "Calcoliamo modulo e argomento.",
+     "Studiamo le operazioni.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "13",
+     "2√2",
+     "3π/4",
+     "(ac−bd) + (ad+bc)i",
+     "4 − 7i"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l14": {
+   "it": {
+    "title": "Funzioni analitiche",
+    "theory": "Si studiano le funzioni analitiche (olomorfe), le loro proprietà, le derivate e il teorema di Cauchy. Si introducono le funzioni di variable complessa.",
+    "sample": "Una funzione è analitica se è derivabile in un intorno di ogni punto.",
+    "worked": "Una funzione è analitica (olomorfa) se è derivabile in un intorno di ogni punto del suo dominio. Si studiano funzioni analitiche e il teorema di Cauchy.",
+    "exercises": [
+     "Una funzione analitica è?",
+     "Il teorema di Cauchy riguarda?",
+     "La derivata di una funzione olomorfa?",
+     "Una funzione olomorfa è?",
+     "Il principio del massimo riguarda?"
+    ],
+    "test": [
+     "Una funzione analitica è una funzione?",
+     "Il teorema di Cauchy riguarda gli?",
+     "Qual è la derivata di una funzione olomorfa?",
+     "Una funzione olomorfa è una funzione?",
+     "Il principio del massimo riguarda il?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le funzioni analitiche.",
+     "Verifichiamo i teoremi."
+    ],
+    "answers": [
+     "derivabile in un intorno",
+     "integrali lungo curve",
+     "esiste in ogni punto",
+     "derivabile in un dominio",
+     "valore massimo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l15": {
+   "it": {
+    "title": "Integrali complesse",
+    "theory": "Si calcolano le integrali lungo curve nel piano complesso. Si applica il teorema di Cauchy e la formula degli integrali.",
+    "sample": "La formula di Cauchy rende l’integrale di f/(z−a) lungo una curva chiusa 2πi·f(a).",
+    "worked": "La formula degli integrali di Cauchy rende l’integrale di f(z)/(z−a) lungo una curva chiusa 2πi·f(a). Si calcolano le integrali complesse.",
+    "exercises": [
+     "Quale è il teorema di Cauchy?",
+     "La formula di Cauchy rende l’integrale di f/(z−a)?",
+     "Il teorema di Cauchy riguarda gli integrali?",
+     "L’integrale lungo una curva chiusa di una funzione analitica è?",
+     "L’integrale complesso si calcola?"
+    ],
+    "test": [
+     "Il teorema di Cauchy concerne?",
+     "La formula di Cauchy fornisce l’integrale di f/(z−a)?",
+     "Il teorema di Cauchy concerne gli integrali?",
+     "L’integrale lungo una curva chiusa di una funzione olomorfa è?",
+     "L’integrale complesso si calcola lungo?"
+    ],
+    "steps": [
+     "Ricordiamo la formula.",
+     "Studiamo gli integrali complessi.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "2πi·f(a)",
+     "integrali lungo curve chiuse",
+     "zero",
+     "2πi·f(a)",
+     "lungo una curva"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l16": {
+   "it": {
+    "title": "Calcolo delle variazioni",
+    "theory": "Si studia il calcolo delle variazioni, i funzionali e le condizioni di Euler-Lagrange. Si introducono le equazioni alle derivate variazionali.",
+    "sample": "La condizione di Euler-Lagrange è d/dx(∂L/∂y’) − ∂L/∂y = 0.",
+    "worked": "La condizione di Euler-Lagrange è d/dx(∂L/∂y’) − ∂L/∂y = 0. Si studiano i funzionali e il calcolo delle variazioni per ottimizzare funzionali.",
+    "exercises": [
+     "La condizione di Euler-Lagrange è?",
+     "Il calcolo delle variazioni studia?",
+     "Un funzionale è?",
+     "La condizione di Euler-Lagrange serve a?",
+     "Il calcolo delle variazioni è un?"
+    ],
+    "test": [
+     "La condizione di Euler-Lagrange è una?",
+     "Il calcolo delle variazioni studia i?",
+     "Un funzionale è una?",
+     "A cosa serve la condizione di Euler-Lagrange?",
+     "Il calcolo delle variazioni è una?"
+    ],
+    "steps": [
+     "Ricordiamo la condizione.",
+     "Studiamo i funzionali.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "d/dx(∂L/∂y’) − ∂L/∂y = 0",
+     "funzioni di funzioni",
+     "una funzione di funzioni",
+     "trovare estremi di funzionali",
+     "generalizzazione del calcolo differenziale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l17": {
+   "it": {
+    "title": "Equazioni ellittiche e paraboliche",
+    "theory": "Si studiano le equazioni alle derivate parziali ellittiche e paraboliche: Poisson, Laplace, del calore. Si applicano le equazioni.",
+    "sample": "L’equazione di Poisson è u_xx + u_yy = f.",
+    "worked": "L’equazione di Poisson è u_xx + u_yy = f. Si studiano le equazioni ellittiche (Laplace, Poisson) e paraboliche (calore).",
+    "exercises": [
+     "Qual è l’equazione di Poisson?",
+     "L’equazione di Laplace è?",
+     "L’equazione del calore è?",
+     "Le equazioni ellittiche hanno?",
+     "Le equazioni paraboliche hanno?"
+    ],
+    "test": [
+     "Qual è la forma dell’equazione di Poisson?",
+     "Qual è la forma dell’equazione di Laplace?",
+     "Qual è la forma dell’equazione del calore?",
+     "Quali sono le equazioni ellittiche?",
+     "Quali sono le equazioni paraboliche?"
+    ],
+    "steps": [
+     "Ricordiamo le equazioni.",
+     "Studiamo le equazioni alle derivate parziali.",
+     "Verifichiamo i modelli."
+    ],
+    "answers": [
+     "u_xx + u_yy = f",
+     "u_xx + u_yy = 0",
+     "u_t = k·u_xx",
+     "una parte ellittica",
+     "una parte parabolica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l18": {
+   "it": {
+    "title": "Metodi variazionali avanzati",
+    "theory": "Si applicano i metodi variazionali a problemi ellittici e di ottimizzazione. Si studiano i principi di minima azione e le soluzioni.",
+    "sample": "Il principio di minima azione stabilisce che l’azione è minima per la traiettoria fisica.",
+    "worked": "Il principio di minima azione stabilisce che l’azione è minima per la traiettoria fisica. Si applicano i metodi variazionali a problemi di ottimizzazione.",
+    "exercises": [
+     "Il principio di minima azione stabilisce?",
+     "I metodi variazionali applicati a?",
+     "Il funzionale azione è?",
+     "La soluzione variazionale è?",
+     "I metodi variazionali sono?"
+    ],
+    "test": [
+     "Il principio di minima azione stabilisce che?",
+     "I metodi variazionali applicati a problemi?",
+     "Qual è il funzionale azione?",
+     "Qual è la soluzione variazionale?",
+     "I metodi variazionali sono metodi?"
+    ],
+    "steps": [
+     "Ricordiamo il principio.",
+     "Studiamo i metodi variazionali.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "l’azione è minima",
+     "problemi ellittici",
+     "una integrale lungo la traiettoria",
+     "una soluzione che ottimizza il funzionale",
+     "di ottimizzazione"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l19": {
+   "it": {
+    "title": "Geometria algebraica base",
+    "theory": "Si studiano le curve e superfici algebratiche, le loro equazioni e proprietà. Si introducono le nozioni di geometria algebraica.",
+    "sample": "Una curva algebrica è l’insieme dei punti che soddisfano un’equazione polinomiale.",
+    "worked": "Una curva algebrica è l’insieme dei punti che soddisfano un’equazione polinomiale. Si studiano curve e superfici algebratiche e le loro proprietà.",
+    "exercises": [
+     "Una curva algebrica è?",
+     "Una superficie algebraica è?",
+     "La geometria algebraica studia?",
+     "Un punto singolare è?",
+     "Un polo di un’equazione è?"
+    ],
+    "test": [
+     "Una curva algebrica è un insieme?",
+     "Una superficie algebraica è un?",
+     "Quale è l’oggetto della geometria algebraica?",
+     "Qual è un punto singolare?",
+     "Qual è un polo di un’equazione?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le varietà algebraiche.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "insieme di punti di un polinomio",
+     "superficie di una equazione",
+     "curve e superfici algebraiche",
+     "punto di non regolarità",
+     "punto dove il polinomio si annulla"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l20": {
+   "it": {
+    "title": "Curve ellittiche",
+    "theory": "Si studiano le curve ellittiche, la loro equazione e le proprietà. Si applicano le curve ellittiche in teoria dei numeri.",
+    "sample": "Una curva ellittica ha equazione y² = x³ + ax + b.",
+    "worked": "Una curva ellittica ha equazione y² = x³ + ax + b. Si studiano le curve ellittiche e le loro proprietà in geometria algebraica e teoria dei numeri.",
+    "exercises": [
+     "Qual è l’equazione di una curva ellittica?",
+     "Le curve ellittiche sono?",
+     "Una curva ellittica è?",
+     "Le curve ellittiche hanno?",
+     "La geometria delle curve ellittiche è?"
+    ],
+    "test": [
+     "Qual è la forma di un’equazione di curva ellittica?",
+     "Quali sono le curve ellittiche?",
+     "Qual è la forma di una curva ellittica?",
+     "Quale gruppo hanno le curve ellittiche?",
+     "Qual è la geometria delle curve ellittiche?"
+    ],
+    "steps": [
+     "Ricordiamo la definizione.",
+     "Studiamo le curve ellittiche.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "y² = x³ + ax + b",
+     "varietà algebrica",
+     "una curva algebraica",
+     "un gruppo abeliano",
+     "fondamentale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l21": {
+   "it": {
+    "title": "Teoria dei numeri",
+    "theory": "Si studiano i numeri interi, la divisibilità, i numeri primi e le congruenze. Si introducono le nozioni di teoria dei numeri.",
+    "sample": "Due numeri sono congrui se la loro differenza è divisibile per il modulo.",
+    "worked": "Due numeri sono congrui modulo m se la loro differenza è divisibile per m. Si studiano divisibilità, numeri primi e congruenze.",
+    "exercises": [
+     "Due numeri sono congrui se?",
+     "Un numero primo è?",
+     "Il teorema fondamentale dell’aritmetica dice?",
+     "La divisibilità è?",
+     "Il modulo di una congruenza è?"
+    ],
+    "test": [
+     "Due numeri sono congrui se la loro differenza è?",
+     "Qual è un numero primo?",
+     "Qual è il teorema fondamentale dell’aritmetica?",
+     "Qual è la divisibilità?",
+     "Qual è il modulo di una congruenza?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo le proprietà aritmetiche.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "differenza divisibile per il modulo",
+     "numero >1 con solo divisori 1 e se stesso",
+     "ogni numero ha una unica scomposizione",
+     "relazione di divisibilità",
+     "il numero di una congruenza"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l22": {
+   "it": {
+    "title": "Numeri algebraici",
+    "theory": "Si studiano i numeri algebraici, gli anelli di numeri interi e le proprietà. Si applicano le nozioni di teoria dei numeri algebraica.",
+    "sample": "Un numero algebraico è una radice di un polinomio a coefficienti interi.",
+    "worked": "Un numero algebraico è una radice di un polinomio a coefficienti interi. Si studiano numeri algebraici e anelli di interi algebrici.",
+    "exercises": [
+     "Un numero algebraico è?",
+     "Un anello di interi algebrici è?",
+     "Il grado di un numero algebraico è?",
+     "I numeri razionali sono?",
+     "Un polinomio minimale è?"
+    ],
+    "test": [
+     "Un numero algebraico è un numero?",
+     "Qual è un anello di interi algebrici?",
+     "Qual è il grado di un numero algebraico?",
+     "I numeri razionali sono numeri?",
+     "Qual è un polinomio minimale?"
+    ],
+    "steps": [
+     "Ricordiamo le definizioni.",
+     "Studiamo i numeri algebraici.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "una radice di un polinomio intero",
+     "un anello di numeri algebraici",
+     "il grado del polinomio minimale",
+     "numeri algebraici",
+     "polinomio minimale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l23": {
+   "it": {
+    "title": "Geometria algebraica applicata",
+    "theory": "Si applica la geometria algebraica a problemi di criptografia e codici. Si modellizzano le curve ellittiche in applicazioni.",
+    "sample": "Le curve ellittiche sono usate in critografia per la crittografia a chiave pubblica.",
+    "worked": "Le curve ellittiche sono usate in criptografia per la crittografia a chiave pubblica (ECC). Si applicano la geometria algebraica a critografia e codici.",
+    "exercises": [
+     "Le curve ellittiche sono usate in?",
+     "La crittografia a chiave pubblica usa?",
+     "La geometria algebraica applicata a?",
+     "Le curve ellittiche in critografia sono?",
+     "Il ECC è un?"
+    ],
+    "test": [
+     "Le curve ellittiche sono usate in quale campo?",
+     "Quale crittografia usa le curve ellittiche?",
+     "A cosa applica la geometria algebraica?",
+     "Quali curve usa la crittografia a chiave pubblica?",
+     "Qual è il ECC?"
+    ],
+    "steps": [
+     "Ricordiamo le applicazioni.",
+     "Studiamo le curve ellittiche.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "crittografia",
+     "le curve ellittiche",
+     "crittografia e codici",
+     "un metodo di crittografia",
+     "crittografia a chiave pubblica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l24": {
+   "it": {
+    "title": "Metodi e modelli avanzati",
+    "theory": "Si riassume l’analisi avanzata applicando derivata, integrale e modelli a problemi complessi. Si integrano le conoscenze del corso.",
+    "sample": "La derivata e l’integrale sono gli strumenti dell’analisi matematica.",
+    "worked": "La derivata e l’integrale sono gli strumenti fondamentali dell’analisi matematica. Si applicano derivata, integrale e modelli a problemi complessi di analisi e geometria.",
+    "exercises": [
+     "La derivata e l’integrale sono gli strumenti?",
+     "L’analisi matematica studia?",
+     "La misura è uno strumento?",
+     "La topologia studia?",
+     "Qual è l’oggetto della geometria algebraica?"
+    ],
+    "test": [
+     "I quali sono gli strumenti dell’analisi?",
+     "Quale è l’oggetto dell’analisi matematica?",
+     "La misura è uno strumento di?",
+     "Quale è l’oggetto della topologia?",
+     "Quale campo studia la geometria algebraica?"
+    ],
+    "steps": [
+     "Ricordiamo gli strumenti.",
+     "Studiamo i modelli avanzati.",
+     "Verifichiamo le applicazioni."
+    ],
+    "answers": [
+     "strumenti dell’analisi",
+     "funzioni e loro proprietà",
+     "misura e integrazione",
+     "spazi e continuità",
+     "curve e superfici algebraiche"
+    ]
+   }
+  }
+ }
+}
