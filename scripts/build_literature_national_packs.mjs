@@ -47,7 +47,9 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // TIC for the other profiles (tic-9..tic-12); university = Licență I–III.
  computing:{'RO':{lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen): Informatik is only a Wahlpflichtfach in Sek I, so the course starts in the Oberstufe E/Q1-Q4 = 11-13; Bachelor Informatik years 1..3.
-  'DE':{medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'DE':{medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: SNT in 2nde, spécialité NSI in 1re/Terminale (BO spécial 2019), Licence Informatique L1-L3 (Sorbonne).
+  'FR':{medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Mathematics: RO primary 1-4, high school 9-12 (mathematics-informatics;
  // 9-SCI keeps its own course), university Licență I-III (selector years
  // 1..3 are mapped to uni-ba-1..3 by math_national_packs.mjs). Gimnaziu 5-8

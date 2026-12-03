@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "3a6fc53fe1a5841a2b3b78347ac109aa2c0b9e646687a1ec8ba37431419964b2",
+ "version": "383c215ed06fe680a77f9b1130a2157529b8245c4beec264807fa6e82222415b",
  "years": [
   {
    "country": "DE",
@@ -77,6 +77,84 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "62b86180efd771746872d5b785cbcab8e6fc8ae200e9b1cdcc3cf977678ad725"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-1",
+     "version": "64b9abc0594d92410fbf5c6a2dab09f2f89f1aefe0b4f4ca38bd2231e94708f7"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-2",
+     "version": "c59e00a7acbae5f0f2ac3e5de85bee13986704e4f0f75030aec40feced7aef50"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-uni-ba-3",
+     "version": "a48e998c3fc17d589abe40c326d9e3deaecb44b061cc78c47d620fc4027531cf"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "2nde",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-2nde",
+     "version": "b06671cbb0b22d44527ccff69e0277c3581ee46f8b25695cd9f01cade7c0e649"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "1re",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-1re",
+     "version": "d770ac5edf9e7872faf4bff9cdf1582663d5823f9d4d7bbc2b3a927d8c6d6151"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "medium",
+   "grade": "terminale",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-terminale",
+     "version": "78f55fc8c86c11754346f2771bfd68f163245058212d260ecf36670da763626f"
     }
    ]
   },

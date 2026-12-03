@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "64b9abc0594d92410fbf5c6a2dab09f2f89f1aefe0b4f4ca38bd2231e94708f7",
+ "source": "https://www-licence.ufr-info-p6.jussieu.fr/lmd/licence/public/espace_etudiant/sites/sites.php",
+ "sourceTitle": "Sorbonne Université, Faculté des Sciences et Ingénierie, Licence Informatique, L1 : LU1IN001 Éléments de programmation 1 et LU1IN002 Éléments de programmation 2 (programmation en Python : expressions, fonctions, alternatives, boucles, listes, n-uplets, ensembles, dictionnaires, récursion, spécification et tests), avec les bases mathématiques de l’informatique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique · Licence L1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Éléments de programmation 1 · Fonctions et calcul",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l01",
+    "eu-year-fr-advanced-uni-ba-1-l02",
+    "eu-year-fr-advanced-uni-ba-1-l03",
+    "eu-year-fr-advanced-uni-ba-1-l04",
+    "eu-year-fr-advanced-uni-ba-1-l05",
+    "eu-year-fr-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "Éléments de programmation 1 · Chaînes et listes",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l07",
+    "eu-year-fr-advanced-uni-ba-1-l08",
+    "eu-year-fr-advanced-uni-ba-1-l09",
+    "eu-year-fr-advanced-uni-ba-1-l10",
+    "eu-year-fr-advanced-uni-ba-1-l11",
+    "eu-year-fr-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "Éléments de programmation 2 · Récursion et structures",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l13",
+    "eu-year-fr-advanced-uni-ba-1-l14",
+    "eu-year-fr-advanced-uni-ba-1-l15",
+    "eu-year-fr-advanced-uni-ba-1-l16",
+    "eu-year-fr-advanced-uni-ba-1-l17",
+    "eu-year-fr-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Bases de l’informatique · Données et machine",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-1-l19",
+    "eu-year-fr-advanced-uni-ba-1-l20",
+    "eu-year-fr-advanced-uni-ba-1-l21",
+    "eu-year-fr-advanced-uni-ba-1-l22",
+    "eu-year-fr-advanced-uni-ba-1-l23",
+    "eu-year-fr-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-1-l01": {
+   "fr": {
+    "title": "Expressions, types et évaluation",
+    "theory": "Un programme manipule des expressions qui s’évaluent en valeurs d’un type : int, float, bool, str. L’évaluation suit les priorités des opérateurs (puissance, puis multiplication et division, puis addition). Python est typé dynamiquement : le type est porté par la valeur, pas par la variable. Mélanger des types incompatibles provoque une erreur TypeError.",
+    "sample": "L’expression 2 + 3 * 4 ** 2 s’évalue en 2 + 3 * 16 = 2 + 48 = 50.",
+    "worked": "La puissance est évaluée en premier, puis la multiplication, enfin l’addition.",
+    "exercises": [
+     "Évalue 7 - 2 * 3.",
+     "Évalue (7 - 2) * 3.",
+     "Évalue 2 ** 3 ** 2.",
+     "Quel type a 7 / 2 ?",
+     "Que provoque \"a\" + 1 ?"
+    ],
+    "test": [
+     "Que vaut 2 + 3 * 4 ?",
+     "Que vaut 10 // 3 ?",
+     "Que vaut 10 % 3 ?",
+     "Quel type a 3 > 2 ?",
+     "Quelle erreur provoque \"a\" + 1 ?"
+    ],
+    "steps": [
+     "Repère les opérateurs de plus haute priorité.",
+     "Évalue les sous-expressions de l’intérieur vers l’extérieur.",
+     "Vérifie le type du résultat."
+    ],
+    "answers": [
+     "14",
+     "3",
+     "1",
+     "bool",
+     "TypeError"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l02": {
+   "fr": {
+    "title": "Définir et spécifier une fonction",
+    "theory": "Une fonction se définit avec def, une signature (paramètres et types attendus), une docstring qui décrit ce qu’elle calcule, et return. On distingue la spécification (ce que fait la fonction, ses hypothèses) de l’implémentation. Les jeux de tests (assert) vérifient le comportement sur des exemples choisis.",
+    "sample": "def aire_rectangle(l: float, h: float) -> float: \"\"\"Hypothèse : l, h >= 0. Renvoie l’aire.\"\"\" return l * h ; assert aire_rectangle(3, 4) == 12.",
+    "worked": "Les annotations de type documentent la signature ; l’assertion valide un cas.",
+    "exercises": [
+     "Écris la signature d’une fonction perimetre_cercle.",
+     "Écris sa docstring avec hypothèse.",
+     "Implémente-la avec math.pi.",
+     "Écris deux tests avec assert.",
+     "Distingue spécification et implémentation."
+    ],
+    "test": [
+     "Quel mot-clé définit une fonction ?",
+     "Que contient une docstring ?",
+     "Que vaut aire_rectangle(2.5, 4) ?",
+     "Comment noter le type de retour float ?",
+     "Que vérifie un assert ?"
+    ],
+    "steps": [
+     "Écris la signature et la docstring.",
+     "Implémente le corps.",
+     "Pour finir : Ajoute les tests."
+    ],
+    "answers": [
+     "def",
+     "la description de ce que calcule la fonction",
+     "10.0",
+     "-> float",
+     "qu’une condition est vraie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l03": {
+   "fr": {
+    "title": "Alternatives et expressions booléennes",
+    "theory": "L’alternative if/elif/else exécute un bloc selon des conditions. Les expressions booléennes combinent comparaisons et opérateurs and, or, not, évalués de façon paresseuse (le second opérande n’est évalué que si nécessaire). Une fonction booléenne renvoie directement la condition plutôt que d’écrire if c: return True else: return False.",
+    "sample": "def mention(n): if n >= 16: return \"TB\" elif n >= 14: return \"B\" elif n >= 12: return \"AB\" else: return \"sans\".",
+    "worked": "mention(15) renvoie \"B\" : les conditions sont testées dans l’ordre et seule la première vraie compte.",
+    "exercises": [
+     "Que renvoie mention(12) ?",
+     "Que renvoie mention(17) ?",
+     "Écris est_pair(n) en une ligne.",
+     "Écris une fonction max2(a, b) avec une alternative.",
+     "Pourquoi l’ordre des elif est-il important ?"
+    ],
+    "test": [
+     "Que renvoie mention(10) ?",
+     "Que vaut True or (1 / 0 > 0) ?",
+     "Que vaut not (3 < 2) ?",
+     "Que vaut (5 > 2) and (2 > 5) ?",
+     "Comment écrire est_pair sans if ?"
+    ],
+    "steps": [
+     "Liste les cas dans l’ordre.",
+     "Écris la condition de chaque cas.",
+     "Termine par un else pour les autres cas."
+    ],
+    "answers": [
+     "\"sans\"",
+     "True",
+     "True",
+     "False",
+     "return n % 2 == 0"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l04": {
+   "fr": {
+    "title": "Répétitions : boucles while et invariants",
+    "theory": "La boucle while répète un bloc tant qu’une condition est vraie. On raisonne sur une boucle avec un invariant (propriété vraie à chaque tour) et un variant (quantité entière qui décroît, garantissant la terminaison). La simulation de boucle, tour par tour dans un tableau, aide à comprendre et à vérifier le calcul.",
+    "sample": "def somme_entiers(n): s = 0 ; i = 1 ; while i <= n: s = s + i ; i = i + 1 ; return s. Pour n = 4 : s = 1, 3, 6, 10.",
+    "worked": "Invariant : au début de chaque tour, s vaut 1 + ... + (i - 1). Variant : n - i + 1.",
+    "exercises": [
+     "Simule somme_entiers(3) tour par tour.",
+     "Énonce l’invariant de somme_entiers.",
+     "Énonce un variant.",
+     "Écris une boucle while qui calcule 2 puissance n.",
+     "Écris une fonction qui compte les chiffres d’un entier."
+    ],
+    "test": [
+     "Que renvoie somme_entiers(5) ?",
+     "Que garantit le variant ?",
+     "Que garantit l’invariant ?",
+     "Combien de tours fait la boucle pour n = 4 ?",
+     "Que vaut i à la sortie pour n = 4 ?"
+    ],
+    "steps": [
+     "Initialise les variables.",
+     "Écris la condition et le corps.",
+     "Vérifie invariant et variant."
+    ],
+    "answers": [
+     "15",
+     "la terminaison",
+     "la correction",
+     "4",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l05": {
+   "fr": {
+    "title": "Boucles for et intervalles",
+    "theory": "La boucle for parcourt une séquence : for i in range(a, b) donne a, a + 1, ..., b - 1. range(n) donne 0 à n - 1, range(a, b, p) avance de p. On l’utilise quand le nombre de tours est connu. Les boucles imbriquées permettent par exemple de parcourir toutes les paires (i, j).",
+    "sample": "Nombre de paires (i, j) avec 1 <= i < j <= 4 : for i in range(1, 5): for j in range(i + 1, 5): compte += 1 donne 6.",
+    "worked": "Il y a bien 6 paires : (1,2), (1,3), (1,4), (2,3), (2,4), (3,4).",
+    "exercises": [
+     "Liste les valeurs de range(2, 7).",
+     "Liste les valeurs de range(0, 10, 3).",
+     "Calcule la somme des carrés de 1 à 5 avec for.",
+     "Écris une fonction qui affiche une table de multiplication.",
+     "Compte les paires i < j pour n = 5."
+    ],
+    "test": [
+     "Combien de valeurs donne range(10) ?",
+     "Que donne list(range(1, 10, 4)) ?",
+     "Quelle est la dernière valeur de range(3, 8) ?",
+     "Combien de paires i < j pour n = 4 ?",
+     "Que vaut la somme des carrés de 1 à 3 ?"
+    ],
+    "steps": [
+     "Détermine l’intervalle parcouru.",
+     "Écris le corps de la boucle.",
+     "Accumule le résultat."
+    ],
+    "answers": [
+     "10",
+     "[1, 5, 9]",
+     "7",
+     "6",
+     "14"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l06": {
+   "fr": {
+    "title": "Bases mathématiques : arithmétique et logique",
+    "theory": "L’informatique s’appuie sur l’arithmétique : division euclidienne (a = b × q + r avec 0 <= r < b), PGCD calculé par l’algorithme d’Euclide (pgcd(a, b) = pgcd(b, a mod b)), nombres premiers. La logique propositionnelle (et, ou, non, implication) et le raisonnement par récurrence servent à prouver les programmes.",
+    "sample": "pgcd(84, 36) : 84 = 36 × 2 + 12, puis pgcd(36, 12) : 36 = 12 × 3 + 0, donc pgcd = 12.",
+    "worked": "L’algorithme termine car le reste diminue strictement à chaque étape.",
+    "exercises": [
+     "Effectue la division euclidienne de 47 par 5.",
+     "Calcule pgcd(48, 18) par Euclide.",
+     "Écris la fonction pgcd en Python.",
+     "Écris une fonction est_premier(n).",
+     "Pourquoi l’algorithme d’Euclide termine-t-il ?"
+    ],
+    "test": [
+     "Que vaut pgcd(84, 36) ?",
+     "Quel est le reste de 47 divisé par 5 ?",
+     "Quel est le plus petit nombre premier ?",
+     "Que vaut pgcd(17, 5) ?",
+     "Quel raisonnement prouve une propriété pour tout entier n ?"
+    ],
+    "steps": [
+     "Écris la division euclidienne.",
+     "Remplace (a, b) par (b, r).",
+     "Arrête quand le reste est nul."
+    ],
+    "answers": [
+     "12",
+     "2",
+     "2",
+     "1",
+     "le raisonnement par récurrence"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l07": {
+   "fr": {
+    "title": "Chaînes de caractères",
+    "theory": "Une chaîne (str) est une séquence non modifiable de caractères. On accède à un caractère par indice (s[0]), à une tranche par s[a:b], et on la parcourt avec for c in s. Les méthodes upper, lower, split, replace et la concaténation + produisent de nouvelles chaînes. len(s) donne la longueur.",
+    "sample": "def nb_voyelles(s): n = 0 ; for c in s: if c in \"aeiouy\": n = n + 1 ; return n ; nb_voyelles(\"informatique\") vaut 6.",
+    "worked": "Le parcours examine chaque caractère et teste son appartenance à la chaîne des voyelles.",
+    "exercises": [
+     "Que vaut \"python\"[1:4] ?",
+     "Que vaut \"abc\" * 2 ?",
+     "Écris une fonction inverse(s).",
+     "Écris une fonction est_palindrome(s).",
+     "Que renvoie \"a,b,c\".split(\",\") ?"
+    ],
+    "test": [
+     "Que vaut len(\"bonjour\") ?",
+     "Que vaut \"bonjour\"[-1] ?",
+     "Une chaîne est-elle modifiable ?",
+     "Que vaut \"Paris\".upper() ?",
+     "Que vaut nb_voyelles(\"python\") ?"
+    ],
+    "steps": [
+     "Parcours la chaîne caractère par caractère.",
+     "Construis une nouvelle chaîne si nécessaire.",
+     "Renvoie le résultat."
+    ],
+    "answers": [
+     "7",
+     "\"r\"",
+     "non",
+     "\"PARIS\"",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l08": {
+   "fr": {
+    "title": "Listes : construction et parcours",
+    "theory": "Une liste (list) est une séquence modifiable. On la construit par ajouts successifs (append) ou par compréhension. Les schémas classiques sont : le parcours avec accumulateur (somme, maximum), le filtrage (garder certains éléments) et la transformation (appliquer une fonction à chaque élément).",
+    "sample": "def positifs(L): R = [] ; for x in L: if x > 0: R.append(x) ; return R ; positifs([3, -1, 0, 5]) vaut [3, 5].",
+    "worked": "Ce schéma de filtrage s’écrit aussi [x for x in L if x > 0].",
+    "exercises": [
+     "Écris une fonction somme(L) par accumulateur.",
+     "Écris une fonction maximum(L).",
+     "Écris un filtrage des nombres pairs.",
+     "Écris une transformation qui double chaque élément.",
+     "Réécris positifs par compréhension."
+    ],
+    "test": [
+     "Que vaut positifs([-2, 4, -6, 8]) ?",
+     "Que vaut [x * x for x in [1, 2, 3]] ?",
+     "Que vaut [x for x in range(10) if x % 3 == 0] ?",
+     "Que vaut sum([4, 5, 6]) ?",
+     "Une liste est-elle modifiable ?"
+    ],
+    "steps": [
+     "Identifie le schéma (accumulation, filtrage, transformation).",
+     "Initialise le résultat.",
+     "Parcours et mets à jour le résultat."
+    ],
+    "answers": [
+     "[4, 8]",
+     "[1, 4, 9]",
+     "[0, 3, 6, 9]",
+     "15",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l09": {
+   "fr": {
+    "title": "Listes : alias et mutabilité",
+    "theory": "Une variable contient une référence vers la liste. Après L2 = L1, les deux noms désignent la même liste (alias) : modifier L2 modifie L1. Pour copier, on écrit L2 = L1[:] ou list(L1). Une fonction qui reçoit une liste peut la modifier en place : c’est un effet de bord, à documenter.",
+    "sample": "L1 = [1, 2] ; L2 = L1 ; L2.append(3) ; print(L1) affiche [1, 2, 3].",
+    "worked": "L1 et L2 sont deux noms pour le même objet ; une copie aurait évité la modification.",
+    "exercises": [
+     "Qu’est-ce qu’un alias ?",
+     "Que contient L1 après L2 = L1 puis L2[0] = 9 avec L1 = [1, 2] ?",
+     "Comment copier une liste ?",
+     "Qu’est-ce qu’un effet de bord ?",
+     "Écris une fonction qui vide une liste en place."
+    ],
+    "test": [
+     "Que contient L1 dans l’exemple après append ?",
+     "L1[:] crée-t-il une copie ?",
+     "Que renvoie L1 is L2 après L2 = L1 ?",
+     "Une fonction peut-elle modifier une liste reçue ?",
+     "Que renvoie [1, 2] == [1, 2] ?"
+    ],
+    "steps": [
+     "Repère les affectations entre listes.",
+     "Détermine si c’est un alias ou une copie.",
+     "Suis les modifications sur l’objet partagé."
+    ],
+    "answers": [
+     "[1, 2, 3]",
+     "oui",
+     "True",
+     "oui",
+     "True"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l10": {
+   "fr": {
+    "title": "N-uplets et décomposition",
+    "theory": "Un n-uplet (tuple) regroupe des valeurs de types éventuellement différents : (nom, age). Il est non modifiable. La décomposition permet d’affecter ses composantes : nom, age = p. Une fonction peut renvoyer un n-uplet pour renvoyer plusieurs résultats, comme divmod(17, 5) qui renvoie (3, 2).",
+    "sample": "def min_max(L): return (min(L), max(L)) ; a, b = min_max([4, 9, 1]) donne a = 1 et b = 9.",
+    "worked": "Le n-uplet permet de renvoyer deux résultats en un seul return, que l’appelant décompose aussitôt.",
+    "exercises": [
+     "Crée un n-uplet représentant un point (x, y).",
+     "Décompose p = (\"Léa\", 19).",
+     "Que renvoie divmod(23, 4) ?",
+     "Écris une fonction qui renvoie (somme, moyenne).",
+     "Un n-uplet est-il modifiable ?"
+    ],
+    "test": [
+     "Que renvoie divmod(17, 5) ?",
+     "Que vaut b après a, b = (3, 8) ?",
+     "Comment échanger x et y en une ligne ?",
+     "Que renvoie min_max([7, 2, 5]) ?",
+     "Que vaut len((1, 2, 3)) ?"
+    ],
+    "steps": [
+     "Regroupe les valeurs dans un n-uplet.",
+     "Ensuite : Renvoie le n-uplet.",
+     "Décompose-le à l’appel."
+    ],
+    "answers": [
+     "(3, 2)",
+     "8",
+     "x, y = y, x",
+     "(2, 7)",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l11": {
+   "fr": {
+    "title": "Problèmes sur les listes : recherche et tri simple",
+    "theory": "La recherche d’un élément dans une liste non triée se fait par parcours (coût linéaire). On peut renvoyer l’indice de la première occurrence ou -1 si l’élément est absent. Pour trier, le tri par sélection ou par insertion constitue un premier algorithme, de coût quadratique.",
+    "sample": "def indice(L, x): for i in range(len(L)): if L[i] == x: return i ; return -1 ; indice([5, 8, 8], 8) vaut 1.",
+    "worked": "La fonction s’arrête dès la première occurrence trouvée : les éléments suivants ne sont pas examinés.",
+    "exercises": [
+     "Écris la fonction indice(L, x).",
+     "Que vaut indice([5, 8, 8], 3) ?",
+     "Écris une fonction qui compte les occurrences.",
+     "Écris un tri par sélection.",
+     "Quel est le coût du tri par sélection ?"
+    ],
+    "test": [
+     "Que vaut indice([4, 6, 4], 4) ?",
+     "Quel est le coût de la recherche séquentielle ?",
+     "Que renvoie indice si x est absent ?",
+     "Combien de comparaisons pour un tableau de 100 éléments au pire ?",
+     "Quel est le coût d’un tri par sélection ?"
+    ],
+    "steps": [
+     "Parcours avec les indices.",
+     "Renvoie dès que l’élément est trouvé.",
+     "Renvoie -1 à la fin si rien n’est trouvé."
+    ],
+    "answers": [
+     "0",
+     "linéaire, O(n)",
+     "-1",
+     "100",
+     "quadratique, O(n²)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l12": {
+   "fr": {
+    "title": "Bases mathématiques : ensembles et dénombrement",
+    "theory": "Les ensembles et le dénombrement sont utiles pour analyser les algorithmes. Le nombre de sous-ensembles d’un ensemble à n éléments est 2^n. Le nombre de façons d’ordonner n objets est n! (factorielle). Le nombre de façons de choisir k objets parmi n est le coefficient binomial C(n, k) = n! / (k! (n - k)!).",
+    "sample": "Nombre de mots de passe de 4 chiffres : 10 × 10 × 10 × 10 = 10 000.",
+    "worked": "Ce dénombrement montre qu’un code à 4 chiffres se casse en 10 000 essais au plus.",
+    "exercises": [
+     "Combien de sous-ensembles a un ensemble à 3 éléments ?",
+     "Calcule 5!.",
+     "Calcule C(5, 2).",
+     "Combien de mots binaires de longueur 8 ?",
+     "Combien de façons de ranger 4 livres ?"
+    ],
+    "test": [
+     "Combien vaut 4! ?",
+     "Combien vaut C(4, 2) ?",
+     "Combien de sous-ensembles pour 4 éléments ?",
+     "Combien de codes de 3 chiffres ?",
+     "Combien de mots binaires de longueur 3 ?"
+    ],
+    "steps": [
+     "Identifie s’il s’agit d’ordonner, de choisir ou de construire.",
+     "Applique la formule adaptée.",
+     "Vérifie sur un petit exemple."
+    ],
+    "answers": [
+     "24",
+     "6",
+     "16",
+     "1 000",
+     "8"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l13": {
+   "fr": {
+    "title": "Fonctions récursives",
+    "theory": "Une fonction récursive s’appelle elle-même sur un problème plus petit. Elle comporte un ou plusieurs cas de base et des cas récursifs. On prouve sa correction par récurrence et sa terminaison par une mesure qui décroît. La récursion est naturelle pour les structures récursives (listes, arbres) et les définitions mathématiques.",
+    "sample": "def puissance(x, n): if n == 0: return 1 ; return x * puissance(x, n - 1). puissance(2, 5) vaut 32.",
+    "worked": "Version rapide : si n est pair, x^n = (x^(n/2))², ce qui réduit le nombre d’appels à environ log₂(n).",
+    "exercises": [
+     "Écris une fonction récursive factorielle.",
+     "Écris une fonction récursive somme_liste(L).",
+     "Prouve la terminaison de puissance.",
+     "Écris l’exponentiation rapide.",
+     "Combien d’appels fait puissance(2, 10) naïve ?"
+    ],
+    "test": [
+     "Que vaut puissance(3, 3) ?",
+     "Combien d’appels fait puissance(2, 5) naïve ?",
+     "Que faut-il toujours dans une fonction récursive ?",
+     "Quel raisonnement prouve la correction ?",
+     "Combien d’appels environ pour l’exponentiation rapide avec n = 1 024 ?"
+    ],
+    "steps": [
+     "Écris le cas de base.",
+     "Écris le cas récursif sur une donnée plus petite.",
+     "Prouve la terminaison et la correction."
+    ],
+    "answers": [
+     "27",
+     "6",
+     "un cas de base",
+     "le raisonnement par récurrence",
+     "environ 11"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l14": {
+   "fr": {
+    "title": "Ensembles en Python",
+    "theory": "Un ensemble (set) est une collection non ordonnée sans doublons : {1, 2, 3}. Le test d’appartenance x in E est très rapide. On calcule l’union (|), l’intersection (&), la différence (-). set(L) supprime les doublons d’une liste. L’ensemble vide s’écrit set() et non {}.",
+    "sample": "A = {1, 2, 3} ; B = {2, 3, 4} ; A | B = {1, 2, 3, 4} ; A & B = {2, 3} ; A - B = {1}.",
+    "worked": "Les opérations ensemblistes de Python suivent exactement celles des mathématiques.",
+    "exercises": [
+     "Crée l’ensemble des voyelles.",
+     "Calcule {1, 2} | {2, 5}.",
+     "Calcule {1, 2, 3} & {3, 4}.",
+     "Supprime les doublons de [3, 1, 3, 2, 1].",
+     "Pourquoi le test d’appartenance est-il rapide ?"
+    ],
+    "test": [
+     "Que vaut len({1, 1, 2}) ?",
+     "Comment écrire l’ensemble vide ?",
+     "Que vaut {1, 2, 3} - {2} ?",
+     "Un ensemble est-il ordonné ?",
+     "Que vaut 3 in {1, 2, 3} ?"
+    ],
+    "steps": [
+     "Identifie les éléments sans doublons.",
+     "Choisis l’opération ensembliste.",
+     "Calcule le résultat."
+    ],
+    "answers": [
+     "2",
+     "set()",
+     "{1, 3}",
+     "non",
+     "True"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l15": {
+   "fr": {
+    "title": "Dictionnaires : associations et comptages",
+    "theory": "Un dictionnaire (dict) associe des clés (non modifiables : int, str, tuple) à des valeurs. On l’utilise pour indexer des données (annuaire), compter des occurrences ou regrouper des éléments. Le parcours se fait sur les clés, les valeurs ou les couples (items). L’accès et la mise à jour sont en temps quasi constant.",
+    "sample": "def frequences(s): d = {} ; for c in s: d[c] = d.get(c, 0) + 1 ; return d ; frequences(\"abca\") = {\"a\": 2, \"b\": 1, \"c\": 1}.",
+    "worked": "get(c, 0) renvoie 0 si la clé n’existe pas encore, ce qui évite une erreur KeyError.",
+    "exercises": [
+     "Crée un annuaire nom vers numéro.",
+     "Écris frequences(s).",
+     "Écris une fonction qui renvoie la clé de valeur maximale.",
+     "Regroupe des mots par première lettre.",
+     "Pourquoi une liste ne peut-elle pas être une clé ?"
+    ],
+    "test": [
+     "Que vaut frequences(\"aab\")[\"a\"] ?",
+     "Quelle erreur provoque l’accès à une clé absente ?",
+     "Que renvoie d.get(\"z\", 0) pour une clé absente ?",
+     "Quelle méthode renvoie les couples clé-valeur ?",
+     "Un tuple peut-il être une clé ?"
+    ],
+    "steps": [
+     "Choisis les clés et les valeurs.",
+     "Mets à jour le dictionnaire dans une boucle.",
+     "Parcours les couples avec items()."
+    ],
+    "answers": [
+     "2",
+     "KeyError",
+     "0",
+     "items()",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l16": {
+   "fr": {
+    "title": "Compréhensions et fonctions d’ordre supérieur",
+    "theory": "Les compréhensions construisent des listes, ensembles ou dictionnaires en une expression : {x: x * x for x in range(4)}. Une fonction d’ordre supérieur prend une fonction en paramètre ou en renvoie une : map, filter, sorted avec key. Les fonctions anonymes s’écrivent avec lambda.",
+    "sample": "sorted([\"pomme\", \"kiwi\", \"banane\"], key=len) renvoie [\"kiwi\", \"pomme\", \"banane\"].",
+    "worked": "La fonction len est passée en paramètre pour définir le critère de tri.",
+    "exercises": [
+     "Écris un dictionnaire des carrés de 1 à 5 par compréhension.",
+     "Écris l’ensemble des longueurs des mots d’une liste.",
+     "Trie des mots par leur dernière lettre.",
+     "Que renvoie list(map(str, [1, 2])) ?",
+     "Écris une fonction compose(f, g)."
+    ],
+    "test": [
+     "Que renvoie sorted([3, 1, 2], reverse=True) ?",
+     "Que vaut {x % 3 for x in range(6)} ?",
+     "Que renvoie list(filter(lambda x: x % 2, [1, 2, 3])) ?",
+     "Quel mot-clé crée une fonction anonyme ?",
+     "Que renvoie sorted([\"bb\", \"a\"], key=len) ?"
+    ],
+    "steps": [
+     "Identifie l’ensemble de départ.",
+     "Écris l’expression et le filtre éventuel.",
+     "Choisis le type de compréhension."
+    ],
+    "answers": [
+     "[3, 2, 1]",
+     "{0, 1, 2}",
+     "[1, 3]",
+     "lambda",
+     "[\"a\", \"bb\"]"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l17": {
+   "fr": {
+    "title": "Tests, débogage et qualité du code",
+    "theory": "Un programme de qualité est testé, lisible et documenté. Les tests unitaires couvrent les cas normaux, les cas limites et les cas d’erreur. Le débogage consiste à localiser une erreur (affichages, débogueur, lecture de la trace d’erreur) et à la corriger. On distingue erreurs de syntaxe, erreurs d’exécution et erreurs de logique.",
+    "sample": "Une fonction moyenne(L) plante sur une liste vide : ZeroDivisionError.",
+    "worked": "On ajoute la précondition « L non vide » dans la docstring et un test du cas limite.",
+    "exercises": [
+     "Distingue trois types d’erreurs.",
+     "Écris trois tests pour moyenne(L).",
+     "Que signifie IndexError ?",
+     "Comment lire une trace d’erreur ?",
+     "Pourquoi tester les cas limites ?"
+    ],
+    "test": [
+     "Quelle erreur provoque une division par zéro ?",
+     "Quelle erreur provoque L[10] sur une liste de 3 éléments ?",
+     "Une erreur de logique plante-t-elle le programme ?",
+     "Quel outil exécute un programme pas à pas ?",
+     "Quelle erreur signale une parenthèse oubliée ?"
+    ],
+    "steps": [
+     "Reproduis l’erreur avec un test.",
+     "Localise la ligne fautive.",
+     "Corrige puis relance tous les tests."
+    ],
+    "answers": [
+     "ZeroDivisionError",
+     "IndexError",
+     "non, il donne un résultat faux",
+     "un débogueur",
+     "SyntaxError"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l18": {
+   "fr": {
+    "title": "Bilan L1 : résoudre un problème par programme",
+    "theory": "Résoudre un problème par programme suit une démarche : comprendre et spécifier, choisir les structures de données (liste, ensemble, dictionnaire), décomposer en fonctions, écrire les tests, implémenter, vérifier la complexité. Cette méthode, apprise en L1, prépare l’algorithmique et la programmation objet de L2.",
+    "sample": "Problème : trouver les mots en double dans un texte. On découpe le texte (split), on parcourt avec un ensemble des mots déjà vus.",
+    "worked": "L’ensemble rend le test « déjà vu » rapide : coût linéaire au lieu de quadratique.",
+    "exercises": [
+     "Liste les étapes de la démarche.",
+     "Choisis une structure pour détecter des doublons.",
+     "Écris la fonction doublons(texte).",
+     "Écris ses tests.",
+     "Évalue sa complexité."
+    ],
+    "test": [
+     "Quelle structure rend le test d’appartenance rapide ?",
+     "Quelle méthode découpe un texte en mots ?",
+     "Quel coût a la détection avec un ensemble ?",
+     "Quel coût avec deux boucles imbriquées ?",
+     "Par quelle étape commence la démarche ?"
+    ],
+    "steps": [
+     "Spécifie le problème.",
+     "Choisis les structures et décompose.",
+     "Teste, implémente, évalue la complexité."
+    ],
+    "answers": [
+     "un ensemble",
+     "split",
+     "linéaire",
+     "quadratique",
+     "comprendre et spécifier"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l19": {
+   "fr": {
+    "title": "Représentation des entiers en machine",
+    "theory": "Les entiers sont représentés en binaire. Sur n bits, les entiers naturels vont de 0 à 2^n - 1 et les entiers relatifs en complément à deux de -2^(n-1) à 2^(n-1) - 1. En Python, les entiers ont une précision arbitraire, mais dans la plupart des langages (C, Java) ils sont limités et peuvent déborder.",
+    "sample": "En complément à deux sur 8 bits, 127 + 1 donne -128 : c’est un dépassement de capacité.",
+    "worked": "Python évite ce problème avec ses entiers de taille illimitée, au prix d’une moindre performance.",
+    "exercises": [
+     "Convertis 100 en binaire.",
+     "Code -100 sur 8 bits en complément à deux.",
+     "Quel intervalle sur 16 bits signés ?",
+     "Qu’est-ce qu’un dépassement de capacité ?",
+     "Pourquoi Python n’a-t-il pas ce problème ?"
+    ],
+    "test": [
+     "Quel est le plus grand entier signé sur 8 bits ?",
+     "Que donne 127 + 1 sur 8 bits signés ?",
+     "Combien d’entiers naturels sur 10 bits ?",
+     "Les entiers Python sont-ils limités ?",
+     "Que vaut 1111 en binaire non signé ?"
+    ],
+    "steps": [
+     "Écris le nombre en binaire.",
+     "Applique le complément à deux si négatif.",
+     "Vérifie l’intervalle autorisé."
+    ],
+    "answers": [
+     "127",
+     "-128",
+     "1 024",
+     "non",
+     "15"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l20": {
+   "fr": {
+    "title": "Représentation des réels et du texte",
+    "theory": "Les réels sont approchés par des flottants IEEE 754 double précision (64 bits : 1 bit de signe, 11 d’exposant, 52 de mantisse), soit environ 15 à 17 chiffres significatifs. Les calculs flottants accumulent des erreurs d’arrondi. Le texte est codé en Unicode ; UTF-8 code chaque caractère sur 1 à 4 octets, compatible avec l’ASCII.",
+    "sample": "En UTF-8, \"a\" occupe 1 octet, \"é\" 2 octets, \"€\" 3 octets et un emoji 4 octets.",
+    "worked": "C’est pourquoi len(s.encode(\"utf-8\")) peut différer de len(s).",
+    "exercises": [
+     "Combien de bits compte un flottant double précision ?",
+     "Combien de chiffres significatifs environ ?",
+     "Pourquoi les erreurs d’arrondi s’accumulent-elles ?",
+     "Combien d’octets pour \"é\" en UTF-8 ?",
+     "Pourquoi UTF-8 est-il compatible avec l’ASCII ?"
+    ],
+    "test": [
+     "Combien de bits de mantisse en double précision ?",
+     "Combien d’octets pour \"€\" en UTF-8 ?",
+     "Quelle norme définit les flottants ?",
+     "Que vaut len(\"é\") en Python ?",
+     "Que vaut len(\"é\".encode(\"utf-8\")) ?"
+    ],
+    "steps": [
+     "Identifie le format de représentation.",
+     "Évalue la précision ou la taille.",
+     "Tiens compte des arrondis dans les comparaisons."
+    ],
+    "answers": [
+     "52",
+     "3",
+     "IEEE 754",
+     "1",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l21": {
+   "fr": {
+    "title": "Fichiers et entrées-sorties",
+    "theory": "Un programme lit et écrit des fichiers. En Python, with open(\"f.txt\", \"r\", encoding=\"utf-8\") as f: ouvre un fichier en lecture et le ferme automatiquement. On lit ligne par ligne avec for ligne in f, on écrit avec f.write en mode \"w\" (écrasement) ou \"a\" (ajout). Les fichiers CSV se traitent avec le module csv.",
+    "sample": "with open(\"notes.txt\", encoding=\"utf-8\") as f: total = sum(float(l) for l in f) calcule la somme des notes, une par ligne.",
+    "worked": "Le bloc with garantit la fermeture du fichier, même en cas d’erreur.",
+    "exercises": [
+     "Ouvre un fichier en lecture avec with.",
+     "Compte les lignes d’un fichier.",
+     "Écris une liste de mots dans un fichier, un par ligne.",
+     "Distingue les modes \"w\" et \"a\".",
+     "Pourquoi préciser l’encodage ?"
+    ],
+    "test": [
+     "Quel mode ouvre un fichier en écriture en l’écrasant ?",
+     "Quel mode ajoute à la fin ?",
+     "Quel mot-clé garantit la fermeture du fichier ?",
+     "Quelle méthode écrit une chaîne ?",
+     "Quel module traite les fichiers CSV ?"
+    ],
+    "steps": [
+     "Ouvre le fichier avec le bon mode.",
+     "Lis ou écris ligne par ligne.",
+     "Laisse with fermer le fichier."
+    ],
+    "answers": [
+     "\"w\"",
+     "\"a\"",
+     "with",
+     "write",
+     "csv"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l22": {
+   "fr": {
+    "title": "Notions d’architecture et de système",
+    "theory": "Un ordinateur exécute des instructions en langage machine sur un processeur, avec une mémoire hiérarchisée (registres, caches, mémoire vive, disque) du plus rapide au plus lent. Le système d’exploitation gère les processus, la mémoire et les fichiers. Un interpréteur comme Python traduit et exécute le programme au fur et à mesure.",
+    "sample": "Accès à un registre : moins d’une nanoseconde ; mémoire vive : environ 100 ns ; disque SSD : environ 100 000 ns.",
+    "worked": "Ces écarts expliquent l’importance des caches et de la localité des accès mémoire.",
+    "exercises": [
+     "Cite les niveaux de la hiérarchie mémoire.",
+     "Quel est le niveau le plus rapide ?",
+     "Quel est le rôle du système d’exploitation ?",
+     "Distingue compilateur et interpréteur.",
+     "Pourquoi les caches améliorent-ils les performances ?"
+    ],
+    "test": [
+     "Quel niveau de mémoire est le plus lent ?",
+     "Combien de temps environ pour accéder à la mémoire vive ?",
+     "Python est-il interprété ?",
+     "Quel logiciel gère les processus ?",
+     "Quelle mémoire se trouve dans le processeur ?"
+    ],
+    "steps": [
+     "Classe les mémoires par vitesse.",
+     "Identifie le rôle de chaque logiciel.",
+     "Relie performances et accès mémoire."
+    ],
+    "answers": [
+     "le disque",
+     "environ 100 ns",
+     "oui",
+     "le système d’exploitation",
+     "les registres et les caches"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l23": {
+   "fr": {
+    "title": "Introduction à la complexité",
+    "theory": "La complexité d’un algorithme estime le nombre d’opérations élémentaires en fonction de la taille n des données, dans le pire cas. On utilise la notation O : O(1), O(log n), O(n), O(n log n), O(n²), O(2^n). Pour n = 10^6, un algorithme en O(n²) demande 10^12 opérations, irréaliste, alors que O(n log n) en demande environ 2 × 10^7.",
+    "sample": "Deux boucles imbriquées de 1 à n font n² tours ; une boucle qui divise n par 2 fait log₂(n) tours.",
+    "worked": "Compter les tours de boucles donne directement l’ordre de grandeur de la complexité.",
+    "exercises": [
+     "Classe O(n²), O(1), O(n log n), O(log n), O(n).",
+     "Quelle complexité pour deux boucles imbriquées ?",
+     "Quelle complexité pour une boucle qui divise n par 2 ?",
+     "Combien d’opérations pour O(n²) avec n = 1 000 ?",
+     "Pourquoi O(2^n) est-il impraticable ?"
+    ],
+    "test": [
+     "Quelle complexité a la recherche dichotomique ?",
+     "Quelle complexité a le tri fusion ?",
+     "Quelle complexité a un parcours simple ?",
+     "Combien de tours pour diviser 1 024 par 2 jusqu’à 1 ?",
+     "Quelle complexité a l’accès à un élément de liste par indice ?"
+    ],
+    "steps": [
+     "Compte les tours de chaque boucle.",
+     "Multiplie pour les boucles imbriquées.",
+     "Garde le terme dominant."
+    ],
+    "answers": [
+     "O(log n)",
+     "O(n log n)",
+     "O(n)",
+     "10",
+     "O(1)"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-1-l24": {
+   "fr": {
+    "title": "Projet de programmation de L1",
+    "theory": "Le projet de fin de L1 mobilise toutes les notions : décomposition fonctionnelle, structures de données, tests, fichiers. Il se mène en binôme, avec un rapport qui explique les choix et une soutenance. Un jeu (morpion, pendu), un traitement de données (statistiques sur un fichier) ou une simulation sont des sujets classiques.",
+    "sample": "Projet morpion : grille en liste de listes, fonction coup_valide, fonction gagnant qui teste lignes, colonnes et diagonales.",
+    "worked": "Chaque fonction est spécifiée et testée avant l’assemblage du jeu complet.",
+    "exercises": [
+     "Propose une représentation de la grille du morpion.",
+     "Spécifie la fonction gagnant(grille).",
+     "Écris trois tests pour coup_valide.",
+     "Que doit contenir le rapport ?",
+     "Comment répartir le travail en binôme ?"
+    ],
+    "test": [
+     "Quelle structure représente la grille ?",
+     "Combien d’alignements gagnants au morpion ?",
+     "Faut-il tester chaque fonction séparément ?",
+     "Le projet se fait-il en binôme ?",
+     "Que présente-t-on à la soutenance ?"
+    ],
+    "steps": [
+     "Analyse le sujet et choisis les structures.",
+     "Décompose en fonctions spécifiées et testées.",
+     "Assemble, rédige le rapport et prépare la soutenance."
+    ],
+    "answers": [
+     "une liste de listes",
+     "8",
+     "oui",
+     "oui",
+     "le programme et ses choix de conception"
+    ]
+   }
+  }
+ }
+}

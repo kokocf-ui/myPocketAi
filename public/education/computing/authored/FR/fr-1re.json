@@ -3,7 +3,7 @@
  "country": "FR",
  "stage": "medium",
  "grade": "1re",
- "version": "",
+ "version": "d770ac5edf9e7872faf4bff9cdf1582663d5823f9d4d7bbc2b3a927d8c6d6151",
  "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm",
  "sourceTitle": "Programme de l’enseignement de spécialité de numérique et sciences informatiques (NSI) de première générale (BO spécial n° 1 du 22 janvier 2019) : histoire de l’informatique ; représentation des données (types de base et types construits) ; traitement de données en tables ; interactions homme-machine sur le Web ; architectures matérielles et systèmes d’exploitation ; langages et programmation ; algorithmique",
  "status": "partial-original-material-independent-review-pending",

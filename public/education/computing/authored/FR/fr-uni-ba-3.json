@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "a48e998c3fc17d589abe40c326d9e3deaecb44b061cc78c47d620fc4027531cf",
+ "source": "https://www-licence.ufr-info-p6.jussieu.fr/lmd/licence/public/espace_etudiant/sites/sites.php",
+ "sourceTitle": "Sorbonne Université, Faculté des Sciences et Ingénierie, Licence Informatique monodisciplinaire, L3 : LU3IN029 Architecture des ordinateurs, LU3IN033 Réseaux, LU3IN001 Programmation concurrente, LU3IN002 Programmation objet avancée, LU3IN003 Algorithmique 2, LU3IN005 Statistique et informatique, LU3IN009 Systèmes de gestion de bases de données ; ouverture vers les masters",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique · Licence L3",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Architecture des ordinateurs",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l01",
+    "eu-year-fr-advanced-uni-ba-3-l02",
+    "eu-year-fr-advanced-uni-ba-3-l03",
+    "eu-year-fr-advanced-uni-ba-3-l04",
+    "eu-year-fr-advanced-uni-ba-3-l05",
+    "eu-year-fr-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Réseaux et programmation concurrente",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l07",
+    "eu-year-fr-advanced-uni-ba-3-l08",
+    "eu-year-fr-advanced-uni-ba-3-l09",
+    "eu-year-fr-advanced-uni-ba-3-l10",
+    "eu-year-fr-advanced-uni-ba-3-l11",
+    "eu-year-fr-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Algorithmique 2 et objet avancé",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l13",
+    "eu-year-fr-advanced-uni-ba-3-l14",
+    "eu-year-fr-advanced-uni-ba-3-l15",
+    "eu-year-fr-advanced-uni-ba-3-l16",
+    "eu-year-fr-advanced-uni-ba-3-l17",
+    "eu-year-fr-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Données : SGBD et statistique",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l19",
+    "eu-year-fr-advanced-uni-ba-3-l20",
+    "eu-year-fr-advanced-uni-ba-3-l21",
+    "eu-year-fr-advanced-uni-ba-3-l22",
+    "eu-year-fr-advanced-uni-ba-3-l23",
+    "eu-year-fr-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-3-l01": {
+   "fr": {
+    "title": "Du transistor aux circuits logiques",
+    "theory": "Les circuits numériques sont construits à partir de transistors qui forment des portes logiques (NON, ET, OU, NAND). La porte NAND est universelle : toutes les fonctions booléennes peuvent être réalisées avec des NAND. Les circuits combinatoires (additionneurs, multiplexeurs, décodeurs) calculent une sortie à partir des entrées ; les circuits séquentiels (bascules, registres) mémorisent un état.",
+    "sample": "Un additionneur complet calcule S = A xor B xor Cin et Cout = (A and B) or (Cin and (A xor B)).",
+    "worked": "En chaînant 32 additionneurs complets, on obtient un additionneur 32 bits (propagation de retenue).",
+    "exercises": [
+     "Pourquoi la porte NAND est-elle universelle ?",
+     "Réalise NON avec une porte NAND.",
+     "Calcule S et Cout pour A = 1, B = 1, Cin = 1.",
+     "Distingue circuit combinatoire et séquentiel.",
+     "Qu’est-ce qu’une bascule ?"
+    ],
+    "test": [
+     "Quelle porte est universelle ?",
+     "Que vaut S pour A = 1, B = 0, Cin = 1 ?",
+     "Quel circuit mémorise un bit ?",
+     "Que fait un multiplexeur ?",
+     "Combien d’additionneurs complets pour un additionneur 8 bits ?"
+    ],
+    "steps": [
+     "Écris la table de vérité.",
+     "Simplifie l’expression booléenne.",
+     "Réalise le circuit avec des portes."
+    ],
+    "answers": [
+     "la porte NAND",
+     "0",
+     "une bascule",
+     "il sélectionne une entrée parmi plusieurs",
+     "8"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l02": {
+   "fr": {
+    "title": "Jeu d’instructions et langage assembleur",
+    "theory": "Le processeur exécute un jeu d’instructions (ISA) : instructions arithmétiques, logiques, accès mémoire (load, store), branchements. Les architectures RISC (MIPS, ARM, RISC-V) ont des instructions simples et régulières. L’assembleur est la représentation textuelle des instructions machine ; un compilateur traduit le C en assembleur.",
+    "sample": "MIPS : lw $t0, 0($a0) ; addi $t0, $t0, 1 ; sw $t0, 0($a0) incrémente l’entier pointé par $a0.",
+    "worked": "Les opérations se font entre registres ; la mémoire n’est accédée que par lw et sw (architecture load-store).",
+    "exercises": [
+     "Qu’est-ce qu’un jeu d’instructions ?",
+     "Distingue RISC et CISC.",
+     "Que fait l’instruction lw ?",
+     "Traduis a = b + c en assembleur MIPS.",
+     "Qu’est-ce qu’un branchement conditionnel ?"
+    ],
+    "test": [
+     "Quelle instruction MIPS charge un mot depuis la mémoire ?",
+     "Quelle instruction range un mot en mémoire ?",
+     "Quelle architecture libre de type RISC est récente ?",
+     "Que signifie RISC ?",
+     "Quel programme traduit le C en assembleur ?"
+    ],
+    "steps": [
+     "Identifie les registres utilisés.",
+     "Traduis chaque opération en instruction.",
+     "Gère les accès mémoire avec load et store."
+    ],
+    "answers": [
+     "lw",
+     "sw",
+     "RISC-V",
+     "reduced instruction set computer",
+     "le compilateur"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l03": {
+   "fr": {
+    "title": "Pipeline et performances du processeur",
+    "theory": "Le pipeline découpe l’exécution d’une instruction en étapes (lecture, décodage, exécution, mémoire, écriture) pour traiter plusieurs instructions en parallèle. Les aléas (dépendances de données, branchements) ralentissent le pipeline ; on les réduit par l’envoi anticipé (forwarding) et la prédiction de branchement. Les processeurs modernes sont superscalaires et multicœurs.",
+    "sample": "Pipeline à 5 étages : 100 instructions s’exécutent en 5 + 99 = 104 cycles au lieu de 500 sans pipeline.",
+    "worked": "Le gain approche le nombre d’étages quand il n’y a pas d’aléas.",
+    "exercises": [
+     "Explique le principe du pipeline.",
+     "Cite les cinq étages classiques.",
+     "Qu’est-ce qu’un aléa de données ?",
+     "Qu’est-ce que la prédiction de branchement ?",
+     "Calcule le nombre de cycles pour 20 instructions sur 5 étages."
+    ],
+    "test": [
+     "Combien de cycles pour 100 instructions sur un pipeline à 5 étages ?",
+     "Combien sans pipeline ?",
+     "Quelle technique réduit les aléas de données ?",
+     "Quel aléa provoque un saut conditionnel ?",
+     "Comment appelle-t-on un processeur avec plusieurs unités de calcul indépendantes sur une puce ?"
+    ],
+    "steps": [
+     "Découpe l’instruction en étages.",
+     "Superpose l’exécution des instructions.",
+     "Repère et traite les aléas."
+    ],
+    "answers": [
+     "104",
+     "500",
+     "l’envoi anticipé (forwarding)",
+     "un aléa de contrôle",
+     "un processeur multicœur"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l04": {
+   "fr": {
+    "title": "Hiérarchie mémoire et caches",
+    "theory": "La mémoire est hiérarchisée : registres, caches L1, L2, L3, mémoire vive, stockage. Les caches exploitent la localité temporelle (une donnée utilisée le sera de nouveau) et spatiale (les données voisines seront utilisées). Un cache est caractérisé par sa taille, la taille de ses lignes, son associativité et sa politique de remplacement (LRU).",
+    "sample": "Parcourir une matrice ligne par ligne en C est beaucoup plus rapide que colonne par colonne.",
+    "worked": "En C, les lignes sont contiguës en mémoire : le parcours par ligne exploite la localité spatiale du cache.",
+    "exercises": [
+     "Décris la hiérarchie mémoire.",
+     "Définis la localité temporelle.",
+     "Définis la localité spatiale.",
+     "Qu’est-ce que la politique LRU ?",
+     "Pourquoi le parcours par lignes est-il plus rapide ?"
+    ],
+    "test": [
+     "Quel cache est le plus proche du cœur ?",
+     "Comment appelle-t-on l’absence d’une donnée dans le cache ?",
+     "Que signifie LRU ?",
+     "Les éléments d’une ligne de matrice C sont-ils contigus ?",
+     "Quelle localité exploite un parcours séquentiel ?"
+    ],
+    "steps": [
+     "Identifie le motif d’accès mémoire.",
+     "Ensuite : Évalue la localité.",
+     "Réorganise les accès pour profiter du cache."
+    ],
+    "answers": [
+     "le cache L1",
+     "un défaut de cache (cache miss)",
+     "least recently used",
+     "oui",
+     "la localité spatiale"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l05": {
+   "fr": {
+    "title": "Mémoire virtuelle et entrées-sorties",
+    "theory": "La mémoire virtuelle donne à chaque processus un espace d’adressage propre. Les adresses virtuelles sont traduites en adresses physiques par la MMU grâce aux tables de pages ; un TLB accélère la traduction. Un défaut de page charge la page depuis le disque. Les périphériques communiquent par interruptions et DMA.",
+    "sample": "Avec des pages de 4 Kio, l’adresse virtuelle 8 200 se trouve dans la page 2 (8 200 // 4 096) au décalage 8.",
+    "worked": "La MMU remplace le numéro de page virtuelle par le numéro de cadre physique et garde le décalage.",
+    "exercises": [
+     "Quel est le rôle de la mémoire virtuelle ?",
+     "Que fait la MMU ?",
+     "Qu’est-ce qu’un défaut de page ?",
+     "À quoi sert le TLB ?",
+     "Calcule la page et le décalage de l’adresse 5 000 avec des pages de 4 096 octets."
+    ],
+    "test": [
+     "Quelle unité traduit les adresses virtuelles ?",
+     "Quel cache accélère la traduction ?",
+     "Dans quelle page est l’adresse 8 200 avec des pages de 4 096 ?",
+     "Que signifie DMA ?",
+     "Quel mécanisme signale un événement d’un périphérique au processeur ?"
+    ],
+    "steps": [
+     "Découpe l’adresse en numéro de page et décalage.",
+     "Consulte la table des pages.",
+     "Forme l’adresse physique."
+    ],
+    "answers": [
+     "la MMU",
+     "le TLB",
+     "la page 2",
+     "accès direct à la mémoire",
+     "une interruption"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l06": {
+   "fr": {
+    "title": "Représentation et arithmétique en machine",
+    "theory": "Le processeur calcule sur des entiers en complément à deux et sur des flottants IEEE 754. Les dépassements de capacité, les arrondis et les cas spéciaux (infini, NaN, zéro signé) doivent être compris pour écrire des programmes fiables. Les opérations de décalage et les masques de bits permettent des calculs rapides.",
+    "sample": "x << 3 multiplie x par 8 ; x & 1 vaut 1 si x est impair ; x & (x - 1) == 0 teste si x est une puissance de 2.",
+    "worked": "Ces astuces bit à bit sont utilisées dans les systèmes et la programmation embarquée.",
+    "exercises": [
+     "Que fait x << 2 ?",
+     "Que vaut 13 & 6 ?",
+     "Teste si un entier est une puissance de 2.",
+     "Qu’est-ce que NaN ?",
+     "Que donne 1.0 / 0.0 en IEEE 754 ?"
+    ],
+    "test": [
+     "Que vaut 5 << 1 ?",
+     "Que vaut 12 >> 2 ?",
+     "Que vaut 6 | 1 ?",
+     "Que vaut 7 & 1 ?",
+     "Que donne 0.0 / 0.0 en IEEE 754 ?"
+    ],
+    "steps": [
+     "Écris les nombres en binaire.",
+     "Applique l’opération bit à bit.",
+     "Reconvertis le résultat en décimal."
+    ],
+    "answers": [
+     "10",
+     "3",
+     "7",
+     "1",
+     "NaN"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l07": {
+   "fr": {
+    "title": "Architecture des réseaux et modèle en couches",
+    "theory": "Les réseaux sont organisés en couches (modèle OSI à 7 couches, modèle TCP/IP à 4 couches). La couche liaison (Ethernet, adresses MAC) transmet entre voisins ; la couche réseau (IP) achemine de bout en bout ; la couche transport (TCP, UDP) assure la communication entre processus ; la couche application fournit les services (HTTP, DNS, SMTP).",
+    "sample": "Une requête HTTP est encapsulée dans un segment TCP, lui-même dans un paquet IP, lui-même dans une trame Ethernet.",
+    "worked": "Chaque couche ajoute son en-tête ; le récepteur les retire dans l’ordre inverse.",
+    "exercises": [
+     "Cite les couches du modèle TCP/IP.",
+     "Qu’est-ce qu’une adresse MAC ?",
+     "Distingue TCP et UDP.",
+     "Décris l’encapsulation d’une requête HTTP.",
+     "Combien de couches compte le modèle OSI ?"
+    ],
+    "test": [
+     "À quelle couche appartient Ethernet ?",
+     "Quel protocole de transport est sans connexion ?",
+     "Combien de bits compte une adresse MAC ?",
+     "Quel protocole traduit les noms de domaine ?",
+     "Quel protocole envoie les courriels ?"
+    ],
+    "steps": [
+     "Identifie la couche de chaque protocole.",
+     "Suis l’encapsulation de haut en bas.",
+     "Retire les en-têtes à la réception."
+    ],
+    "answers": [
+     "la couche liaison",
+     "UDP",
+     "48",
+     "DNS",
+     "SMTP"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l08": {
+   "fr": {
+    "title": "IP, adressage et routage",
+    "theory": "Une adresse IPv4 de 32 bits se divise en partie réseau et partie hôte, selon un masque (notation CIDR /24). Les routeurs acheminent les paquets grâce à leurs tables de routage, construites par des protocoles (RIP à vecteur de distance, OSPF à état de liens, BGP entre opérateurs). NAT permet de partager une adresse publique.",
+    "sample": "Le réseau 192.168.1.0/24 contient 256 adresses, dont 254 utilisables pour des hôtes.",
+    "worked": "L’adresse 192.168.1.0 désigne le réseau et 192.168.1.255 la diffusion.",
+    "exercises": [
+     "Combien d’adresses dans un réseau /26 ?",
+     "Donne l’adresse de diffusion de 10.0.0.0/24.",
+     "Distingue RIP et OSPF.",
+     "Qu’est-ce que BGP ?",
+     "À quoi sert le NAT ?"
+    ],
+    "test": [
+     "Combien d’adresses utilisables dans un /24 ?",
+     "Combien de bits pour la partie réseau d’un /16 ?",
+     "Quel protocole relie les opérateurs d’Internet ?",
+     "Quel protocole utilise l’algorithme de Dijkstra ?",
+     "Quelle technique partage une adresse publique ?"
+    ],
+    "steps": [
+     "Écris le masque en binaire.",
+     "Sépare partie réseau et partie hôte.",
+     "Déduis les adresses de réseau et de diffusion."
+    ],
+    "answers": [
+     "254",
+     "16",
+     "BGP",
+     "OSPF",
+     "le NAT"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l09": {
+   "fr": {
+    "title": "TCP : fiabilité et contrôle de congestion",
+    "theory": "TCP établit une connexion par une poignée de main en trois temps (SYN, SYN-ACK, ACK). Il numérote les octets, acquitte les données reçues et retransmet les segments perdus. La fenêtre glissante règle le débit (contrôle de flux) ; le contrôle de congestion (démarrage lent, évitement de congestion) adapte l’envoi à l’état du réseau.",
+    "sample": "Démarrage lent : la fenêtre de congestion double à chaque aller-retour (1, 2, 4, 8 segments) jusqu’à un seuil.",
+    "worked": "Au-delà du seuil, elle augmente d’un segment par aller-retour ; une perte la fait diminuer.",
+    "exercises": [
+     "Décris la poignée de main TCP.",
+     "Qu’est-ce qu’un acquittement ?",
+     "Qu’est-ce que la fenêtre glissante ?",
+     "Explique le démarrage lent.",
+     "Pourquoi contrôler la congestion ?"
+    ],
+    "test": [
+     "Quels sont les trois messages de la poignée de main ?",
+     "Que fait TCP en cas de segment perdu ?",
+     "Que vaut la fenêtre après 3 allers-retours en démarrage lent depuis 1 ?",
+     "Que se passe-t-il pour la fenêtre après une perte ?",
+     "UDP garantit-il la livraison ?"
+    ],
+    "steps": [
+     "Établis la connexion.",
+     "Envoie, acquitte et retransmets.",
+     "Adapte la fenêtre à la congestion."
+    ],
+    "answers": [
+     "SYN, SYN-ACK, ACK",
+     "il le retransmet",
+     "8 segments",
+     "elle diminue",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l10": {
+   "fr": {
+    "title": "Threads et concurrence",
+    "theory": "Un thread est un fil d’exécution au sein d’un processus ; les threads partagent la mémoire du processus. La programmation concurrente permet d’exploiter plusieurs cœurs, mais crée des risques : accès simultanés à une donnée partagée (condition de course), résultats non déterministes. En Java, on crée des threads avec la classe Thread ou un ExecutorService.",
+    "sample": "Deux threads exécutent 1 000 fois compteur++ sur une variable partagée ; le résultat peut être inférieur à 2 000.",
+    "worked": "compteur++ n’est pas atomique (lecture, ajout, écriture) : des mises à jour se perdent.",
+    "exercises": [
+     "Distingue processus et thread.",
+     "Qu’est-ce qu’une condition de course ?",
+     "Pourquoi compteur++ n’est-il pas atomique ?",
+     "Pourquoi le résultat est-il non déterministe ?",
+     "Cite un intérêt de la concurrence."
+    ],
+    "test": [
+     "Les threads d’un processus partagent-ils la mémoire ?",
+     "Le résultat attendu de l’exemple est-il garanti ?",
+     "Combien d’étapes contient compteur++ ?",
+     "Quelle classe Java représente un fil d’exécution ?",
+     "Comment appelle-t-on un accès concurrent non protégé ?"
+    ],
+    "steps": [
+     "Identifie les données partagées.",
+     "Repère les opérations non atomiques.",
+     "Protège les sections critiques."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "3 (lecture, ajout, écriture)",
+     "Thread",
+     "une condition de course"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l11": {
+   "fr": {
+    "title": "Synchronisation : verrous, moniteurs, sémaphores",
+    "theory": "Pour éviter les conditions de course, on protège les sections critiques par exclusion mutuelle : verrous (locks), moniteurs (synchronized en Java), sémaphores. Les variables de condition (wait, notify) permettent d’attendre un événement. Une mauvaise synchronisation peut provoquer un interblocage ou une famine.",
+    "sample": "Problème producteur-consommateur : un tampon borné partagé ; le producteur attend si le tampon est plein, le consommateur s’il est vide.",
+    "worked": "Un moniteur avec wait et notifyAll garantit des accès cohérents au tampon.",
+    "exercises": [
+     "Qu’est-ce qu’une section critique ?",
+     "Que garantit synchronized en Java ?",
+     "Qu’est-ce qu’un sémaphore ?",
+     "Décris le problème producteur-consommateur.",
+     "Qu’est-ce qu’une famine ?"
+    ],
+    "test": [
+     "Quel mot-clé Java protège une méthode ?",
+     "Quelle méthode met un thread en attente dans un moniteur ?",
+     "Quelle méthode réveille tous les threads en attente ?",
+     "Combien de threads peuvent être dans une section critique ?",
+     "Comment appelle-t-on l’attente mutuelle infinie ?"
+    ],
+    "steps": [
+     "Délimite la section critique.",
+     "Choisis le mécanisme de synchronisation.",
+     "Vérifie l’absence d’interblocage."
+    ],
+    "answers": [
+     "synchronized",
+     "wait",
+     "notifyAll",
+     "un seul",
+     "un interblocage"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l12": {
+   "fr": {
+    "title": "Programmation réseau avec les sockets",
+    "theory": "Les sockets permettent à des programmes de communiquer par le réseau. Un serveur TCP crée une socket, l’attache à un port (bind), écoute (listen) et accepte les connexions (accept) ; le client se connecte (connect). Pour servir plusieurs clients simultanément, le serveur crée un thread par client ou utilise un pool de threads.",
+    "sample": "ServerSocket s = new ServerSocket(5000); while (true) { Socket c = s.accept(); new Thread(() -> traiter(c)).start(); }",
+    "worked": "Chaque client est traité dans son propre thread : le serveur continue d’accepter de nouveaux clients.",
+    "exercises": [
+     "Liste les étapes d’un serveur TCP.",
+     "Liste les étapes d’un client TCP.",
+     "Pourquoi un thread par client ?",
+     "Qu’est-ce qu’un pool de threads ?",
+     "Écris un protocole d’écho simple."
+    ],
+    "test": [
+     "Quelle fonction attache une socket à un port ?",
+     "Quelle fonction accepte une connexion ?",
+     "Quelle fonction utilise le client pour se connecter ?",
+     "Quel port écoute le serveur de l’exemple ?",
+     "Quelle classe Java crée une socket serveur ?"
+    ],
+    "steps": [
+     "Crée et attache la socket serveur.",
+     "Accepte les connexions.",
+     "Traite chaque client dans un thread."
+    ],
+    "answers": [
+     "bind",
+     "accept",
+     "connect",
+     "5000",
+     "ServerSocket"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l13": {
+   "fr": {
+    "title": "Programmation dynamique",
+    "theory": "La programmation dynamique résout des problèmes d’optimisation en combinant les solutions de sous-problèmes qui se chevauchent, stockées dans un tableau. On définit une équation de récurrence, on choisit l’ordre de calcul, puis on reconstruit la solution. Exemples : sac à dos, plus longue sous-suite commune, distance d’édition.",
+    "sample": "Distance d’édition entre CHAT et CHIEN : on remplit un tableau 5 × 6 avec d[i][j] = min(suppression, insertion, substitution).",
+    "worked": "La distance vaut 3 : substituer A en I, substituer T en E, puis insérer N à la fin.",
+    "exercises": [
+     "Quand utiliser la programmation dynamique ?",
+     "Écris la récurrence de la distance d’édition.",
+     "Écris la récurrence du sac à dos.",
+     "Quelle est la complexité de la plus longue sous-suite commune ?",
+     "Distingue programmation dynamique et diviser pour régner."
+    ],
+    "test": [
+     "Quelle est la distance d’édition entre CHAT et CHIEN ?",
+     "Quelle est la distance d’édition entre ABC et ABC ?",
+     "Quelle est la complexité de la distance d’édition pour des mots de longueur n et m ?",
+     "Les sous-problèmes se chevauchent-ils en programmation dynamique ?",
+     "Quel problème optimise la valeur d’objets sous une contrainte de poids ?"
+    ],
+    "steps": [
+     "Définis les sous-problèmes.",
+     "Écris la récurrence et les cas de base.",
+     "Remplis le tableau dans le bon ordre."
+    ],
+    "answers": [
+     "3",
+     "0",
+     "O(n m)",
+     "oui",
+     "le sac à dos"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l14": {
+   "fr": {
+    "title": "Algorithmes gloutons et arbres couvrants",
+    "theory": "Un algorithme glouton construit une solution par choix localement optimaux. Il est optimal pour certains problèmes, démontrés par un argument d’échange : arbre couvrant de poids minimal (algorithmes de Kruskal et Prim), ordonnancement d’intervalles, codage de Huffman. Kruskal trie les arêtes et utilise une structure union-find pour éviter les cycles.",
+    "sample": "Kruskal sur les arêtes AB(1), BC(2), AC(3), CD(4) : on prend AB, BC, on rejette AC (cycle), on prend CD. Poids total 7.",
+    "worked": "L’arbre obtenu relie les 4 sommets avec 3 arêtes de poids minimal.",
+    "exercises": [
+     "Décris l’algorithme de Kruskal.",
+     "Décris l’algorithme de Prim.",
+     "À quoi sert la structure union-find ?",
+     "Applique Kruskal à un petit graphe.",
+     "Qu’est-ce que le codage de Huffman ?"
+    ],
+    "test": [
+     "Quel est le poids de l’arbre couvrant de l’exemple ?",
+     "Pourquoi rejette-t-on AC ?",
+     "Combien d’arêtes a un arbre couvrant de 4 sommets ?",
+     "Quelle structure détecte les cycles dans Kruskal ?",
+     "Quel codage glouton compresse les données ?"
+    ],
+    "steps": [
+     "Trie les arêtes par poids croissant.",
+     "Ajoute chaque arête qui ne crée pas de cycle.",
+     "Arrête-toi à n - 1 arêtes."
+    ],
+    "answers": [
+     "7",
+     "elle créerait un cycle",
+     "3",
+     "union-find",
+     "le codage de Huffman"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l15": {
+   "fr": {
+    "title": "Complexité : classes P et NP",
+    "theory": "La classe P regroupe les problèmes de décision résolubles en temps polynomial ; la classe NP ceux dont une solution se vérifie en temps polynomial. Un problème NP-complet (SAT, voyageur de commerce en version décision, coloration de graphe) est aussi difficile que tout problème de NP. La question P = NP est ouverte. Face à un problème NP-difficile, on utilise heuristiques et approximations.",
+    "sample": "Vérifier qu’un trajet donné visite toutes les villes avec une longueur inférieure à L est rapide ; trouver un tel trajet semble exiger d’essayer un nombre exponentiel de trajets.",
+    "worked": "C’est l’écart entre vérifier (NP) et trouver (pas connu en temps polynomial).",
+    "exercises": [
+     "Définis la classe P.",
+     "Définis la classe NP.",
+     "Qu’est-ce qu’un problème NP-complet ?",
+     "Cite trois problèmes NP-complets.",
+     "Que faire face à un problème NP-difficile ?"
+    ],
+    "test": [
+     "Quel fut le premier problème prouvé NP-complet ?",
+     "Qui a démontré ce résultat en 1971 ?",
+     "La question P = NP est-elle résolue ?",
+     "Un problème de P est-il dans NP ?",
+     "Comment appelle-t-on une méthode rapide mais non garantie ?"
+    ],
+    "steps": [
+     "Formule le problème de décision.",
+     "Montre qu’une solution se vérifie en temps polynomial.",
+     "Réduis un problème NP-complet connu au problème étudié."
+    ],
+    "answers": [
+     "SAT",
+     "Stephen Cook",
+     "non",
+     "oui",
+     "une heuristique"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l16": {
+   "fr": {
+    "title": "Flots et couplages",
+    "theory": "Un réseau de flot est un graphe orienté avec des capacités. Le problème du flot maximum (algorithme de Ford-Fulkerson, chemins augmentants) cherche le plus grand flot d’une source à un puits. Le théorème flot-max/coupe-min affirme que ce flot égale la capacité d’une coupe minimale. Les couplages dans les graphes bipartis s’y ramènent.",
+    "sample": "Affecter des étudiants à des projets (graphe biparti) se ramène à un flot maximum avec des capacités 1.",
+    "worked": "Le flot maximum donne le nombre maximal d’affectations possibles.",
+    "exercises": [
+     "Qu’est-ce qu’un réseau de flot ?",
+     "Décris l’algorithme de Ford-Fulkerson.",
+     "Énonce le théorème flot-max/coupe-min.",
+     "Qu’est-ce qu’un couplage ?",
+     "Ramène un problème d’affectation à un flot."
+    ],
+    "test": [
+     "Quel algorithme utilise des chemins augmentants ?",
+     "À quoi est égal le flot maximum ?",
+     "Quel type de graphe modélise une affectation ?",
+     "Quelle capacité donne-t-on aux arêtes d’affectation ?",
+     "D’où part le flot ?"
+    ],
+    "steps": [
+     "Modélise le problème en réseau de flot.",
+     "Cherche des chemins augmentants.",
+     "Arrête quand il n’en existe plus."
+    ],
+    "answers": [
+     "Ford-Fulkerson",
+     "la capacité d’une coupe minimale",
+     "un graphe biparti",
+     "1",
+     "de la source"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l17": {
+   "fr": {
+    "title": "Programmation objet avancée : généricité et patrons de conception",
+    "theory": "La programmation objet avancée utilise la généricité (classes paramétrées par des types, List<T>), les classes internes et les lambdas, ainsi que les patrons de conception : Singleton, Fabrique, Observateur, Stratégie, Composite. Les principes SOLID guident une conception maintenable (responsabilité unique, ouverture-fermeture...).",
+    "sample": "Patron Observateur : un sujet tient une liste d’observateurs et les notifie à chaque changement (interface graphique, événements).",
+    "worked": "Il découple l’émetteur des événements de ceux qui y réagissent.",
+    "exercises": [
+     "Qu’est-ce que la généricité ?",
+     "Décris le patron Observateur.",
+     "Décris le patron Stratégie.",
+     "Énonce le principe de responsabilité unique.",
+     "Quand utiliser le patron Composite ?"
+    ],
+    "test": [
+     "Quel patron garantit une instance unique ?",
+     "Quel patron notifie des abonnés ?",
+     "Quel patron encapsule des algorithmes interchangeables ?",
+     "Que signifie le S de SOLID ?",
+     "Comment déclare-t-on une classe générique Boite en Java ?"
+    ],
+    "steps": [
+     "Identifie le problème de conception récurrent.",
+     "Choisis le patron adapté.",
+     "Implémente-le avec des interfaces."
+    ],
+    "answers": [
+     "le Singleton",
+     "l’Observateur",
+     "la Stratégie",
+     "responsabilité unique (single responsibility)",
+     "class Boite<T>"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l18": {
+   "fr": {
+    "title": "Tests, qualité et génie logiciel",
+    "theory": "Le génie logiciel organise le développement de logiciels fiables : tests unitaires (JUnit), tests d’intégration, couverture de code, intégration continue, revues de code, refactorisation. Le développement piloté par les tests (TDD) écrit les tests avant le code. La documentation et les conventions de codage facilitent la maintenance.",
+    "sample": "Cycle TDD : écrire un test qui échoue (rouge), écrire le code minimal qui le fait passer (vert), refactoriser.",
+    "worked": "Ce cycle court garantit que chaque fonctionnalité est testée dès sa création.",
+    "exercises": [
+     "Distingue test unitaire et test d’intégration.",
+     "Décris le cycle TDD.",
+     "Qu’est-ce que la couverture de code ?",
+     "Qu’est-ce que l’intégration continue ?",
+     "Pourquoi refactoriser ?"
+    ],
+    "test": [
+     "Quel framework de tests est utilisé en Java ?",
+     "Quelle est la première étape du TDD ?",
+     "Que mesure la couverture de code ?",
+     "Comment appelle-t-on la restructuration du code sans changer son comportement ?",
+     "Quelle couleur symbolise un test qui échoue ?"
+    ],
+    "steps": [
+     "D’abord : Écris le test.",
+     "Écris le code minimal.",
+     "Refactorise en gardant les tests verts."
+    ],
+    "answers": [
+     "JUnit",
+     "écrire un test qui échoue",
+     "la part du code exécutée par les tests",
+     "la refactorisation",
+     "le rouge"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l19": {
+   "fr": {
+    "title": "SGBD : stockage, index et requêtes",
+    "theory": "Un système de gestion de bases de données stocke les tables sur disque en pages. Les index (arbres B+, tables de hachage) accélèrent la recherche : un arbre B+ permet une recherche en O(log n) et des parcours d’intervalles. L’optimiseur choisit un plan d’exécution pour chaque requête SQL (ordre des jointures, utilisation des index).",
+    "sample": "Sans index, chercher un étudiant par numéro dans 1 million de lignes demande de lire toute la table ; avec un arbre B+, quelques pages suffisent.",
+    "worked": "L’index rend la recherche logarithmique au prix d’un coût de mise à jour et d’espace.",
+    "exercises": [
+     "Qu’est-ce qu’un index ?",
+     "Pourquoi l’arbre B+ est-il adapté aux disques ?",
+     "Quel est le rôle de l’optimiseur ?",
+     "Quand un index est-il inutile ?",
+     "Quel est le coût d’un index ?"
+    ],
+    "test": [
+     "Quelle structure d’index est la plus courante ?",
+     "Quelle est la complexité d’une recherche dans un arbre B+ ?",
+     "Quel composant choisit le plan d’exécution ?",
+     "Quelle commande SQL affiche le plan d’une requête ?",
+     "Un index accélère-t-il les insertions ?"
+    ],
+    "steps": [
+     "Analyse les requêtes fréquentes.",
+     "Crée les index utiles.",
+     "Vérifie le plan d’exécution."
+    ],
+    "answers": [
+     "l’arbre B+",
+     "O(log n)",
+     "l’optimiseur",
+     "EXPLAIN",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l20": {
+   "fr": {
+    "title": "Transactions et propriétés ACID",
+    "theory": "Une transaction est une suite d’opérations qui forme une unité logique. Les propriétés ACID la garantissent : atomicité (tout ou rien), cohérence (contraintes respectées), isolation (les transactions concurrentes ne s’influencent pas), durabilité (les résultats validés persistent). Le contrôle de concurrence utilise des verrous ou des versions multiples ; la journalisation permet la reprise après panne.",
+    "sample": "BEGIN; UPDATE Compte SET solde = solde - 100 WHERE id = 1; UPDATE Compte SET solde = solde + 100 WHERE id = 2; COMMIT;",
+    "worked": "Si une panne survient avant COMMIT, le SGBD annule tout grâce au journal.",
+    "exercises": [
+     "Que signifie ACID ?",
+     "Définis l’atomicité.",
+     "Définis l’isolation.",
+     "À quoi sert le journal ?",
+     "Que fait ROLLBACK ?"
+    ],
+    "test": [
+     "Quelle commande valide une transaction ?",
+     "Quelle commande annule une transaction ?",
+     "Quelle propriété garantit le tout ou rien ?",
+     "Quelle propriété garantit la persistance après validation ?",
+     "Quel mécanisme permet la reprise après panne ?"
+    ],
+    "steps": [
+     "Ouvre la transaction.",
+     "Exécute les opérations.",
+     "Valide avec COMMIT ou annule avec ROLLBACK."
+    ],
+    "answers": [
+     "COMMIT",
+     "ROLLBACK",
+     "l’atomicité",
+     "la durabilité",
+     "la journalisation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l21": {
+   "fr": {
+    "title": "Statistique descriptive pour l’informatique",
+    "theory": "La statistique descriptive résume des données : moyenne, médiane, variance, écart-type, quantiles, histogrammes. En informatique, elle sert à analyser des performances (temps d’exécution), des journaux, des données d’utilisateurs. La corrélation mesure la liaison linéaire entre deux variables, sans prouver une causalité.",
+    "sample": "Temps d’exécution (ms) : 10, 12, 11, 50, 12. Moyenne 19, médiane 12.",
+    "worked": "La valeur aberrante 50 tire la moyenne vers le haut ; la médiane est plus robuste.",
+    "exercises": [
+     "Calcule la moyenne de 4, 8, 6.",
+     "Calcule la médiane de 3, 9, 1, 7, 5.",
+     "Calcule la variance de 2, 4, 6.",
+     "Pourquoi la médiane est-elle robuste ?",
+     "Corrélation implique-t-elle causalité ?"
+    ],
+    "test": [
+     "Quelle est la médiane de 10, 12, 11, 50, 12 ?",
+     "Quelle est la moyenne de 1, 2, 3, 4 ?",
+     "Quelle mesure est la racine carrée de la variance ?",
+     "Entre quelles valeurs varie le coefficient de corrélation ?",
+     "Quel graphique montre la distribution d’une variable ?"
+    ],
+    "steps": [
+     "D’abord : Range les données.",
+     "Calcule les indicateurs de position.",
+     "Calcule les indicateurs de dispersion."
+    ],
+    "answers": [
+     "12",
+     "2,5",
+     "l’écart-type",
+     "entre -1 et 1",
+     "un histogramme"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l22": {
+   "fr": {
+    "title": "Probabilités et inférence statistique",
+    "theory": "Les probabilités modélisent l’incertitude : variables aléatoires, lois (Bernoulli, binomiale, normale), espérance, variance. La loi des grands nombres et le théorème central limite justifient l’estimation par échantillonnage. L’inférence construit des intervalles de confiance et des tests d’hypothèse, utiles pour comparer deux versions d’un logiciel (test A/B).",
+    "sample": "Sur 1 000 visiteurs, 120 cliquent sur la version A et 150 sur la version B.",
+    "worked": "Un test d’hypothèse indique si cet écart est significatif ou peut s’expliquer par le hasard.",
+    "exercises": [
+     "Définis l’espérance d’une variable aléatoire.",
+     "Calcule l’espérance d’un dé équilibré.",
+     "Énonce la loi des grands nombres.",
+     "Qu’est-ce qu’un intervalle de confiance ?",
+     "Qu’est-ce qu’un test A/B ?"
+    ],
+    "test": [
+     "Quelle est l’espérance d’un dé à six faces ?",
+     "Quelle loi compte les succès de n épreuves indépendantes ?",
+     "Quel théorème justifie l’approximation par la loi normale ?",
+     "Quelle est l’espérance d’une loi binomiale B(10, 0,5) ?",
+     "Comment appelle-t-on le risque de rejeter à tort une hypothèse vraie ?"
+    ],
+    "steps": [
+     "Formule les hypothèses.",
+     "Calcule la statistique de test.",
+     "Conclus au seuil choisi."
+    ],
+    "answers": [
+     "3,5",
+     "la loi binomiale",
+     "le théorème central limite",
+     "5",
+     "le risque de première espèce"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l23": {
+   "fr": {
+    "title": "Introduction à l’apprentissage automatique",
+    "theory": "L’apprentissage automatique construit des modèles à partir de données. En apprentissage supervisé, on apprend à prédire une étiquette (classification, régression) à partir d’exemples étiquetés ; en non supervisé, on cherche des structures (regroupement par k-moyennes). On évalue un modèle sur des données de test distinctes pour éviter le surapprentissage.",
+    "sample": "Régression linéaire : on ajuste y = a x + b aux données en minimisant la somme des carrés des erreurs.",
+    "worked": "Le modèle obtenu prédit y pour de nouvelles valeurs de x, jamais vues pendant l’entraînement.",
+    "exercises": [
+     "Distingue apprentissage supervisé et non supervisé.",
+     "Qu’est-ce que la régression linéaire ?",
+     "Décris l’algorithme des k-moyennes.",
+     "Qu’est-ce que le surapprentissage ?",
+     "Pourquoi séparer données d’entraînement et de test ?"
+    ],
+    "test": [
+     "Quelle méthode minimise la somme des carrés des erreurs ?",
+     "Quel algorithme regroupe des données en k groupes ?",
+     "Comment appelle-t-on un modèle trop collé aux données d’entraînement ?",
+     "La classification prédit-elle une étiquette discrète ?",
+     "Sur quelles données évalue-t-on un modèle ?"
+    ],
+    "steps": [
+     "Prépare et sépare les données.",
+     "Ensuite : Entraîne le modèle.",
+     "Évalue sur les données de test."
+    ],
+    "answers": [
+     "les moindres carrés",
+     "les k-moyennes",
+     "le surapprentissage",
+     "oui",
+     "sur des données de test"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l24": {
+   "fr": {
+    "title": "Bilan de la licence et poursuite d’études",
+    "theory": "La licence d’informatique donne un socle complet : programmation (Python, Java, C, OCaml), algorithmique et complexité, mathématiques discrètes et logique, architecture, systèmes, réseaux, bases de données, statistique. Le second semestre de L3 ouvre vers les masters (intelligence artificielle, sécurité, réseaux, données, systèmes) ou l’insertion professionnelle à bac + 3.",
+    "sample": "Un étudiant attiré par la sécurité approfondit réseaux, systèmes et cryptographie ; un autre, attiré par les données, la statistique et l’apprentissage automatique.",
+    "worked": "Les choix d’options de L3 préparent la spécialisation en master.",
+    "exercises": [
+     "Cite cinq domaines du socle de licence.",
+     "Cite trois spécialités de master.",
+     "Quel domaine prépare à la cybersécurité ?",
+     "Quel domaine prépare à la science des données ?",
+     "Construis ton projet de poursuite d’études."
+    ],
+    "test": [
+     "Combien d’années dure une licence ?",
+     "Quel diplôme suit la licence ?",
+     "Combien de crédits ECTS valide une licence ?",
+     "Quel domaine traite de la protection des systèmes ?",
+     "Quel domaine traite des modèles appris à partir de données ?"
+    ],
+    "steps": [
+     "Fais le bilan de tes compétences.",
+     "Identifie tes centres d’intérêt.",
+     "Choisis les options et le master adaptés."
+    ],
+    "answers": [
+     "3 ans",
+     "le master",
+     "180",
+     "la cybersécurité",
+     "l’apprentissage automatique"
+    ]
+   }
+  }
+ }
+}

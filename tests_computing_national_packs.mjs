@@ -18,16 +18,19 @@ const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','.
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'computing',storage:null,fetcher});
 assert.equal(urls[0],'/education/computing/authored/catalog.json');
 const allowed={lower:['5','6','7','8'],medium:['9','10','11','12','tic-9','tic-10','tic-11','tic-12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']};
-assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','RO']);
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','FR','RO']);
 // Germany (Hessen): Informatik only Wahlpflicht in Sek I → Oberstufe 11-13 + Bachelor Informatik 1-3.
 assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['11','12','13','uni-ba-1','uni-ba-2','uni-ba-3']);
+// France: SNT 2nde, NSI 1re/Terminale + Licence Informatique L1-L3.
+assert.deepEqual(loaded.years.filter(y=>y.country==='FR').map(y=>y.grade).sort(),['1re','2nde','terminale','uni-ba-1','uni-ba-2','uni-ba-3']);
+const LANG={RO:'ro',DE:'de',FR:'fr'},LABEL={RO:/Informatic|TIC/,DE:/Informatik/,FR:/Informatique|Licence|SNT|NSI/};
 for(const entry of loaded.years){
- const RO=entry.country==='RO',lang=RO?'ro':'de';
+ const RO=entry.country==='RO',lang=LANG[entry.country];
  if(RO)assert.ok(allowed[entry.stage]?.includes(entry.grade),'RO Computing starts in grade 5; high school has Informatics and TIC tracks: '+entry.stage+' '+entry.grade);
  const pack=await literatureLoadNationalYear(entry,lang,{subject:'computing',storage:null,fetcher});
  assert.ok(urls.at(-1).startsWith('/education/computing/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=24);
- assert.match(pack.labels[0],RO?/Informatic|TIC/:/Informatik/);
+ assert.match(pack.labels[0],LABEL[entry.country]);
  for(const key of Object.keys(pack.chapters)){
   const row=pack.chapters[key][lang];
   if(RO)assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'));
