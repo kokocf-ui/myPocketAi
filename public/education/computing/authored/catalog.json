@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "5e83f9a6b4eeafe553a1a1103b2d58a6d299db8b8bca6da40613068c064ed23d",
+ "version": "38fc16d2a270d1533b1634c1085fc1650b383226e842614d14a261c2cb97b48b",
  "years": [
   {
    "country": "DE",
@@ -480,6 +480,201 @@
      "name": "Italiano",
      "file": "it-s5",
      "version": "5eac6a7d180725d70e36952483df199f28f0242eb4a1b280f8e8e9a6494a9dc1"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-1",
+     "version": "59ca640d3eb0000228fef43297959a31fe0f7648339abbba810b7d402d300b6e"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-2",
+     "version": "9c30e688c3029a98323d934442cff6db22f9d1332e1d8680d3416eda8051e1e1"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-uni-ba-3",
+     "version": "7f55d6e07f7153f611517862abe63b7d4bd7bef87627d50428784cd0a829cc04"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "I",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-i",
+     "version": "b4b9d61da7a24235092de51d72e2a0763c4fb2c1c71e6e33df3038f05bb7a118"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "II",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-ii",
+     "version": "00b5e78f0994be7bcd31273c4c508e9956fa838045d5c3facfc6740a5c01a84b"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "III",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-iii",
+     "version": "b6e43179cda0066a9eb07fb97479ea9a4655971ace1e82db2fc4564a6c1f6ccc"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "beginner",
+   "grade": "IV",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-iv",
+     "version": "d457f3164ce9c9d86855c728c2a8930d9286da5ff646847a0232f54d73bab456"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "V",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-v",
+     "version": "926675023d329adb31cbd59fc05ca3849954a154d1f593b081bd04a343b9602e"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VI",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-vi",
+     "version": "20fad60b3aceef23c21d57203d7a00955bf8cd54b4d9d5efbb8bf306c606c1b8"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VII",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-vii",
+     "version": "a16b63aef99c5a0d4d90f63be7e13f2c41b73b12c84cd48403c766929fbf4851"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "lower",
+   "grade": "VIII",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-viii",
+     "version": "eca10b3afab5673820436046c62938c149bceb26c21d24b7f91bb376affb84bc"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L1",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l1",
+     "version": "916c98fb8fe63038e2a37d117e827183a9653ae635609b3e6f13547e571ac08e"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L2",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l2",
+     "version": "3a44a2b22abeb5ae27b42da923ad534ffd228424c62d50cec00d8a9edac7a523"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L3",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l3",
+     "version": "2b8834906c0a7f291891437ccbb9da620df3c3afbfa4300afb4c0b4f6d7e484e"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "stage": "medium",
+   "grade": "L4",
+   "languages": [
+    {
+     "lang": "pl",
+     "name": "Polski",
+     "file": "pl-l4",
+     "version": "a5a4b5dc6ae7b9dd69de80dff9b5d4885f9dcf3cc872e566e0a818c861fdaf98"
     }
    ]
   },

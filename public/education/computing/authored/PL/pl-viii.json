@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "lower",
+ "grade": "VIII",
+ "version": "eca10b3afab5673820436046c62938c149bceb26c21d24b7f91bb376affb84bc",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Informatyka",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Informatyka · klasa VIII szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Systemy i oprogramowanie",
+   "keys": [
+    "eu-year-pl-lower-viii-l01",
+    "eu-year-pl-lower-viii-l02",
+    "eu-year-pl-lower-viii-l03",
+    "eu-year-pl-lower-viii-l04",
+    "eu-year-pl-lower-viii-l05",
+    "eu-year-pl-lower-viii-l06",
+    "eu-year-pl-lower-viii-l07",
+    "eu-year-pl-lower-viii-l08"
+   ]
+  },
+  {
+   "title": "Algorytmy i programowanie",
+   "keys": [
+    "eu-year-pl-lower-viii-l09",
+    "eu-year-pl-lower-viii-l10",
+    "eu-year-pl-lower-viii-l11",
+    "eu-year-pl-lower-viii-l12",
+    "eu-year-pl-lower-viii-l13",
+    "eu-year-pl-lower-viii-l14",
+    "eu-year-pl-lower-viii-l15",
+    "eu-year-pl-lower-viii-l16"
+   ]
+  },
+  {
+   "title": "Sieci i obywatelstwo",
+   "keys": [
+    "eu-year-pl-lower-viii-l17",
+    "eu-year-pl-lower-viii-l18",
+    "eu-year-pl-lower-viii-l19",
+    "eu-year-pl-lower-viii-l20",
+    "eu-year-pl-lower-viii-l21",
+    "eu-year-pl-lower-viii-l22",
+    "eu-year-pl-lower-viii-l23",
+    "eu-year-pl-lower-viii-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-lower-viii-l01": {
+   "pl": {
+    "title": "Części komputera",
+    "theory": "Przedmiot Informatyka bada części komputera z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie części komputera, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny części komputera w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia części komputera w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Części komputera i jakie ma znaczenie w przedmiocie. (Części komputera)",
+     "Jakie są podstawowe cechy Części komputera które trzeba zapamiętać? (Części komputera)",
+     "Podaj konkretny przykład Części komputera w studiowaniu przedmiotu. (Części komputera)",
+     "Dlaczego Części komputera jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Części komputera)",
+     "Wskaż kluczowe terminy, którymi można opisać Części komputera i jego pojęcie. (Części komputera)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Części komputera w języku przedmiotu? (Części komputera)",
+     "Która z podanych zdań prawidłowo definiuje Części komputera? (Części komputera)",
+     "Jak aplikuje się Części komputera na konkretnym przykładzie studium? (Części komputera)",
+     "Jaki krok jest kluczowy pracując z Części komputera? (Części komputera)",
+     "Opisz w dwóch zdaniach, dlaczego Części komputera ma centralną rolę. (Części komputera)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Części komputera i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Części komputera do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Części komputera.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Części komputera i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Części komputera",
+     "cecha Części komputera",
+     "przykład Części komputera",
+     "znaczenie Części komputera",
+     "sprawdzenie Części komputera"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l02": {
+   "pl": {
+    "title": "Hardware i software",
+    "theory": "Przedmiot Informatyka bada hardware i software z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie hardware i software, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny hardware i software w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia hardware i software w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Hardware i software i jakie ma znaczenie w przedmiocie. (Hardware i software)",
+     "Jakie są podstawowe cechy Hardware i software które trzeba zapamiętać? (Hardware i software)",
+     "Podaj konkretny przykład Hardware i software w studiowaniu przedmiotu. (Hardware i software)",
+     "Dlaczego Hardware i software jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Hardware i software)",
+     "Wskaż kluczowe terminy, którymi można opisać Hardware i software i jego pojęcie. (Hardware i software)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Hardware i software w języku przedmiotu? (Hardware i software)",
+     "Która z podanych zdań prawidłowo definiuje Hardware i software? (Hardware i software)",
+     "Jak aplikuje się Hardware i software na konkretnym przykładzie studium? (Hardware i software)",
+     "Jaki krok jest kluczowy pracując z Hardware i software? (Hardware i software)",
+     "Opisz w dwóch zdaniach, dlaczego Hardware i software ma centralną rolę. (Hardware i software)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Hardware i software i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Hardware i software do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Hardware i software.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Hardware i software i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Hardware i software",
+     "cecha Hardware i software",
+     "przykład Hardware i software",
+     "znaczenie Hardware i software",
+     "sprawdzenie Hardware i software"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l03": {
+   "pl": {
+    "title": "Pamięć i pliki",
+    "theory": "Przedmiot Informatyka bada pamięć i pliki z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pamięć i pliki, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pamięć i pliki w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pamięć i pliki w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pamięć i pliki i jakie ma znaczenie w przedmiocie. (Pamięć i pliki)",
+     "Jakie są podstawowe cechy Pamięć i pliki które trzeba zapamiętać? (Pamięć i pliki)",
+     "Podaj konkretny przykład Pamięć i pliki w studiowaniu przedmiotu. (Pamięć i pliki)",
+     "Dlaczego Pamięć i pliki jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pamięć i pliki)",
+     "Wskaż kluczowe terminy, którymi można opisać Pamięć i pliki i jego pojęcie. (Pamięć i pliki)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pamięć i pliki w języku przedmiotu? (Pamięć i pliki)",
+     "Która z podanych zdań prawidłowo definiuje Pamięć i pliki? (Pamięć i pliki)",
+     "Jak aplikuje się Pamięć i pliki na konkretnym przykładzie studium? (Pamięć i pliki)",
+     "Jaki krok jest kluczowy pracując z Pamięć i pliki? (Pamięć i pliki)",
+     "Opisz w dwóch zdaniach, dlaczego Pamięć i pliki ma centralną rolę. (Pamięć i pliki)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pamięć i pliki i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pamięć i pliki do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pamięć i pliki.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pamięć i pliki i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pamięć i pliki",
+     "cecha Pamięć i pliki",
+     "przykład Pamięć i pliki",
+     "znaczenie Pamięć i pliki",
+     "sprawdzenie Pamięć i pliki"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l04": {
+   "pl": {
+    "title": "Rozszerzenia plików",
+    "theory": "Przedmiot Informatyka bada rozszerzenia plików z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie rozszerzenia plików, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny rozszerzenia plików w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia rozszerzenia plików w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Rozszerzenia plików i jakie ma znaczenie w przedmiocie. (Rozszerzenia plików)",
+     "Jakie są podstawowe cechy Rozszerzenia plików które trzeba zapamiętać? (Rozszerzenia plików)",
+     "Podaj konkretny przykład Rozszerzenia plików w studiowaniu przedmiotu. (Rozszerzenia plików)",
+     "Dlaczego Rozszerzenia plików jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Rozszerzenia plików)",
+     "Wskaż kluczowe terminy, którymi można opisać Rozszerzenia plików i jego pojęcie. (Rozszerzenia plików)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Rozszerzenia plików w języku przedmiotu? (Rozszerzenia plików)",
+     "Która z podanych zdań prawidłowo definiuje Rozszerzenia plików? (Rozszerzenia plików)",
+     "Jak aplikuje się Rozszerzenia plików na konkretnym przykładzie studium? (Rozszerzenia plików)",
+     "Jaki krok jest kluczowy pracując z Rozszerzenia plików? (Rozszerzenia plików)",
+     "Opisz w dwóch zdaniach, dlaczego Rozszerzenia plików ma centralną rolę. (Rozszerzenia plików)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Rozszerzenia plików i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Rozszerzenia plików do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Rozszerzenia plików.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Rozszerzenia plików i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Rozszerzenia plików",
+     "cecha Rozszerzenia plików",
+     "przykład Rozszerzenia plików",
+     "znaczenie Rozszerzenia plików",
+     "sprawdzenie Rozszerzenia plików"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l05": {
+   "pl": {
+    "title": "Peryferia",
+    "theory": "Przedmiot Informatyka bada peryferia z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie peryferia, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny peryferia w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia peryferia w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Peryferia i jakie ma znaczenie w przedmiocie. (Peryferia)",
+     "Jakie są podstawowe cechy Peryferia które trzeba zapamiętać? (Peryferia)",
+     "Podaj konkretny przykład Peryferia w studiowaniu przedmiotu. (Peryferia)",
+     "Dlaczego Peryferia jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Peryferia)",
+     "Wskaż kluczowe terminy, którymi można opisać Peryferia i jego pojęcie. (Peryferia)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Peryferia w języku przedmiotu? (Peryferia)",
+     "Która z podanych zdań prawidłowo definiuje Peryferia? (Peryferia)",
+     "Jak aplikuje się Peryferia na konkretnym przykładzie studium? (Peryferia)",
+     "Jaki krok jest kluczowy pracując z Peryferia? (Peryferia)",
+     "Opisz w dwóch zdaniach, dlaczego Peryferia ma centralną rolę. (Peryferia)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Peryferia i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Peryferia do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Peryferia.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Peryferia i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Peryferia",
+     "cecha Peryferia",
+     "przykład Peryferia",
+     "znaczenie Peryferia",
+     "sprawdzenie Peryferia"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l06": {
+   "pl": {
+    "title": "System operacyjny",
+    "theory": "Przedmiot Informatyka bada system operacyjny z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie system operacyjny, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny system operacyjny w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia system operacyjny w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest System operacyjny i jakie ma znaczenie w przedmiocie. (System operacyjny)",
+     "Jakie są podstawowe cechy System operacyjny które trzeba zapamiętać? (System operacyjny)",
+     "Podaj konkretny przykład System operacyjny w studiowaniu przedmiotu. (System operacyjny)",
+     "Dlaczego System operacyjny jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (System operacyjny)",
+     "Wskaż kluczowe terminy, którymi można opisać System operacyjny i jego pojęcie. (System operacyjny)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie System operacyjny w języku przedmiotu? (System operacyjny)",
+     "Która z podanych zdań prawidłowo definiuje System operacyjny? (System operacyjny)",
+     "Jak aplikuje się System operacyjny na konkretnym przykładzie studium? (System operacyjny)",
+     "Jaki krok jest kluczowy pracując z System operacyjny? (System operacyjny)",
+     "Opisz w dwóch zdaniach, dlaczego System operacyjny ma centralną rolę. (System operacyjny)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie System operacyjny i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę System operacyjny do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie System operacyjny.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem System operacyjny i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie System operacyjny",
+     "cecha System operacyjny",
+     "przykład System operacyjny",
+     "znaczenie System operacyjny",
+     "sprawdzenie System operacyjny"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l07": {
+   "pl": {
+    "title": "Okna i menu",
+    "theory": "Przedmiot Informatyka bada okna i menu z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie okna i menu, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny okna i menu w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia okna i menu w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Okna i menu i jakie ma znaczenie w przedmiocie. (Okna i menu)",
+     "Jakie są podstawowe cechy Okna i menu które trzeba zapamiętać? (Okna i menu)",
+     "Podaj konkretny przykład Okna i menu w studiowaniu przedmiotu. (Okna i menu)",
+     "Dlaczego Okna i menu jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Okna i menu)",
+     "Wskaż kluczowe terminy, którymi można opisać Okna i menu i jego pojęcie. (Okna i menu)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Okna i menu w języku przedmiotu? (Okna i menu)",
+     "Która z podanych zdań prawidłowo definiuje Okna i menu? (Okna i menu)",
+     "Jak aplikuje się Okna i menu na konkretnym przykładzie studium? (Okna i menu)",
+     "Jaki krok jest kluczowy pracując z Okna i menu? (Okna i menu)",
+     "Opisz w dwóch zdaniach, dlaczego Okna i menu ma centralną rolę. (Okna i menu)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Okna i menu i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Okna i menu do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Okna i menu.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Okna i menu i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Okna i menu",
+     "cecha Okna i menu",
+     "przykład Okna i menu",
+     "znaczenie Okna i menu",
+     "sprawdzenie Okna i menu"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l08": {
+   "pl": {
+    "title": "Przeglądanie folderów",
+    "theory": "Przedmiot Informatyka bada przeglądanie folderów z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie przeglądanie folderów, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny przeglądanie folderów w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia przeglądanie folderów w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Przeglądanie folderów i jakie ma znaczenie w przedmiocie. (Przeglądanie folderów)",
+     "Jakie są podstawowe cechy Przeglądanie folderów które trzeba zapamiętać? (Przeglądanie folderów)",
+     "Podaj konkretny przykład Przeglądanie folderów w studiowaniu przedmiotu. (Przeglądanie folderów)",
+     "Dlaczego Przeglądanie folderów jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Przeglądanie folderów)",
+     "Wskaż kluczowe terminy, którymi można opisać Przeglądanie folderów i jego pojęcie. (Przeglądanie folderów)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Przeglądanie folderów w języku przedmiotu? (Przeglądanie folderów)",
+     "Która z podanych zdań prawidłowo definiuje Przeglądanie folderów? (Przeglądanie folderów)",
+     "Jak aplikuje się Przeglądanie folderów na konkretnym przykładzie studium? (Przeglądanie folderów)",
+     "Jaki krok jest kluczowy pracując z Przeglądanie folderów? (Przeglądanie folderów)",
+     "Opisz w dwóch zdaniach, dlaczego Przeglądanie folderów ma centralną rolę. (Przeglądanie folderów)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Przeglądanie folderów i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Przeglądanie folderów do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Przeglądanie folderów.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Przeglądanie folderów i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Przeglądanie folderów",
+     "cecha Przeglądanie folderów",
+     "przykład Przeglądanie folderów",
+     "znaczenie Przeglądanie folderów",
+     "sprawdzenie Przeglądanie folderów"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l09": {
+   "pl": {
+    "title": "Czym jest algorytm",
+    "theory": "Przedmiot Informatyka bada czym jest algorytm z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie czym jest algorytm, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny czym jest algorytm w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia czym jest algorytm w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Czym jest algorytm i jakie ma znaczenie w przedmiocie. (Czym jest algorytm)",
+     "Jakie są podstawowe cechy Czym jest algorytm które trzeba zapamiętać? (Czym jest algorytm)",
+     "Podaj konkretny przykład Czym jest algorytm w studiowaniu przedmiotu. (Czym jest algorytm)",
+     "Dlaczego Czym jest algorytm jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Czym jest algorytm)",
+     "Wskaż kluczowe terminy, którymi można opisać Czym jest algorytm i jego pojęcie. (Czym jest algorytm)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Czym jest algorytm w języku przedmiotu? (Czym jest algorytm)",
+     "Która z podanych zdań prawidłowo definiuje Czym jest algorytm? (Czym jest algorytm)",
+     "Jak aplikuje się Czym jest algorytm na konkretnym przykładzie studium? (Czym jest algorytm)",
+     "Jaki krok jest kluczowy pracując z Czym jest algorytm? (Czym jest algorytm)",
+     "Opisz w dwóch zdaniach, dlaczego Czym jest algorytm ma centralną rolę. (Czym jest algorytm)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Czym jest algorytm i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Czym jest algorytm do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Czym jest algorytm.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Czym jest algorytm i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Czym jest algorytm",
+     "cecha Czym jest algorytm",
+     "przykład Czym jest algorytm",
+     "znaczenie Czym jest algorytm",
+     "sprawdzenie Czym jest algorytm"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l10": {
+   "pl": {
+    "title": "Krótkie sekwencje",
+    "theory": "Przedmiot Informatyka bada krótkie sekwencje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie krótkie sekwencje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny krótkie sekwencje w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia krótkie sekwencje w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Krótkie sekwencje i jakie ma znaczenie w przedmiocie. (Krótkie sekwencje)",
+     "Jakie są podstawowe cechy Krótkie sekwencje które trzeba zapamiętać? (Krótkie sekwencje)",
+     "Podaj konkretny przykład Krótkie sekwencje w studiowaniu przedmiotu. (Krótkie sekwencje)",
+     "Dlaczego Krótkie sekwencje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Krótkie sekwencje)",
+     "Wskaż kluczowe terminy, którymi można opisać Krótkie sekwencje i jego pojęcie. (Krótkie sekwencje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Krótkie sekwencje w języku przedmiotu? (Krótkie sekwencje)",
+     "Która z podanych zdań prawidłowo definiuje Krótkie sekwencje? (Krótkie sekwencje)",
+     "Jak aplikuje się Krótkie sekwencje na konkretnym przykładzie studium? (Krótkie sekwencje)",
+     "Jaki krok jest kluczowy pracując z Krótkie sekwencje? (Krótkie sekwencje)",
+     "Opisz w dwóch zdaniach, dlaczego Krótkie sekwencje ma centralną rolę. (Krótkie sekwencje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Krótkie sekwencje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Krótkie sekwencje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Krótkie sekwencje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Krótkie sekwencje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Krótkie sekwencje",
+     "cecha Krótkie sekwencje",
+     "przykład Krótkie sekwencje",
+     "znaczenie Krótkie sekwencje",
+     "sprawdzenie Krótkie sekwencje"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l11": {
+   "pl": {
+    "title": "Zmienne",
+    "theory": "Przedmiot Informatyka bada zmienne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zmienne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zmienne w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zmienne w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zmienne i jakie ma znaczenie w przedmiocie. (Zmienne)",
+     "Jakie są podstawowe cechy Zmienne które trzeba zapamiętać? (Zmienne)",
+     "Podaj konkretny przykład Zmienne w studiowaniu przedmiotu. (Zmienne)",
+     "Dlaczego Zmienne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zmienne)",
+     "Wskaż kluczowe terminy, którymi można opisać Zmienne i jego pojęcie. (Zmienne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zmienne w języku przedmiotu? (Zmienne)",
+     "Która z podanych zdań prawidłowo definiuje Zmienne? (Zmienne)",
+     "Jak aplikuje się Zmienne na konkretnym przykładzie studium? (Zmienne)",
+     "Jaki krok jest kluczowy pracując z Zmienne? (Zmienne)",
+     "Opisz w dwóch zdaniach, dlaczego Zmienne ma centralną rolę. (Zmienne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zmienne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zmienne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zmienne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zmienne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zmienne",
+     "cecha Zmienne",
+     "przykład Zmienne",
+     "znaczenie Zmienne",
+     "sprawdzenie Zmienne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l12": {
+   "pl": {
+    "title": "Warunki if",
+    "theory": "Przedmiot Informatyka bada warunki if z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie warunki if, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny warunki if w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia warunki if w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Warunki if i jakie ma znaczenie w przedmiocie. (Warunki if)",
+     "Jakie są podstawowe cechy Warunki if które trzeba zapamiętać? (Warunki if)",
+     "Podaj konkretny przykład Warunki if w studiowaniu przedmiotu. (Warunki if)",
+     "Dlaczego Warunki if jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Warunki if)",
+     "Wskaż kluczowe terminy, którymi można opisać Warunki if i jego pojęcie. (Warunki if)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Warunki if w języku przedmiotu? (Warunki if)",
+     "Która z podanych zdań prawidłowo definiuje Warunki if? (Warunki if)",
+     "Jak aplikuje się Warunki if na konkretnym przykładzie studium? (Warunki if)",
+     "Jaki krok jest kluczowy pracując z Warunki if? (Warunki if)",
+     "Opisz w dwóch zdaniach, dlaczego Warunki if ma centralną rolę. (Warunki if)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Warunki if i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Warunki if do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Warunki if.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Warunki if i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Warunki if",
+     "cecha Warunki if",
+     "przykład Warunki if",
+     "znaczenie Warunki if",
+     "sprawdzenie Warunki if"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l13": {
+   "pl": {
+    "title": "Pętla licznika",
+    "theory": "Przedmiot Informatyka bada pętla licznika z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pętla licznika, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pętla licznika w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pętla licznika w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pętla licznika i jakie ma znaczenie w przedmiocie. (Pętla licznika)",
+     "Jakie są podstawowe cechy Pętla licznika które trzeba zapamiętać? (Pętla licznika)",
+     "Podaj konkretny przykład Pętla licznika w studiowaniu przedmiotu. (Pętla licznika)",
+     "Dlaczego Pętla licznika jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pętla licznika)",
+     "Wskaż kluczowe terminy, którymi można opisać Pętla licznika i jego pojęcie. (Pętla licznika)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pętla licznika w języku przedmiotu? (Pętla licznika)",
+     "Która z podanych zdań prawidłowo definiuje Pętla licznika? (Pętla licznika)",
+     "Jak aplikuje się Pętla licznika na konkretnym przykładzie studium? (Pętla licznika)",
+     "Jaki krok jest kluczowy pracując z Pętla licznika? (Pętla licznika)",
+     "Opisz w dwóch zdaniach, dlaczego Pętla licznika ma centralną rolę. (Pętla licznika)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pętla licznika i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pętla licznika do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pętla licznika.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pętla licznika i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pętla licznika",
+     "cecha Pętla licznika",
+     "przykład Pętla licznika",
+     "znaczenie Pętla licznika",
+     "sprawdzenie Pętla licznika"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l14": {
+   "pl": {
+    "title": "Działania proste",
+    "theory": "Przedmiot Informatyka bada działania proste z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie działania proste, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny działania proste w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia działania proste w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Działania proste i jakie ma znaczenie w przedmiocie. (Działania proste)",
+     "Jakie są podstawowe cechy Działania proste które trzeba zapamiętać? (Działania proste)",
+     "Podaj konkretny przykład Działania proste w studiowaniu przedmiotu. (Działania proste)",
+     "Dlaczego Działania proste jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Działania proste)",
+     "Wskaż kluczowe terminy, którymi można opisać Działania proste i jego pojęcie. (Działania proste)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Działania proste w języku przedmiotu? (Działania proste)",
+     "Która z podanych zdań prawidłowo definiuje Działania proste? (Działania proste)",
+     "Jak aplikuje się Działania proste na konkretnym przykładzie studium? (Działania proste)",
+     "Jaki krok jest kluczowy pracując z Działania proste? (Działania proste)",
+     "Opisz w dwóch zdaniach, dlaczego Działania proste ma centralną rolę. (Działania proste)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Działania proste i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Działania proste do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Działania proste.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Działania proste i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Działania proste",
+     "cecha Działania proste",
+     "przykład Działania proste",
+     "znaczenie Działania proste",
+     "sprawdzenie Działania proste"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l15": {
+   "pl": {
+    "title": "Przedstawianie danych",
+    "theory": "Przedmiot Informatyka bada przedstawianie danych z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie przedstawianie danych, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny przedstawianie danych w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia przedstawianie danych w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Przedstawianie danych i jakie ma znaczenie w przedmiocie. (Przedstawianie danych)",
+     "Jakie są podstawowe cechy Przedstawianie danych które trzeba zapamiętać? (Przedstawianie danych)",
+     "Podaj konkretny przykład Przedstawianie danych w studiowaniu przedmiotu. (Przedstawianie danych)",
+     "Dlaczego Przedstawianie danych jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Przedstawianie danych)",
+     "Wskaż kluczowe terminy, którymi można opisać Przedstawianie danych i jego pojęcie. (Przedstawianie danych)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Przedstawianie danych w języku przedmiotu? (Przedstawianie danych)",
+     "Która z podanych zdań prawidłowo definiuje Przedstawianie danych? (Przedstawianie danych)",
+     "Jak aplikuje się Przedstawianie danych na konkretnym przykładzie studium? (Przedstawianie danych)",
+     "Jaki krok jest kluczowy pracując z Przedstawianie danych? (Przedstawianie danych)",
+     "Opisz w dwóch zdaniach, dlaczego Przedstawianie danych ma centralną rolę. (Przedstawianie danych)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Przedstawianie danych i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Przedstawianie danych do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Przedstawianie danych.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Przedstawianie danych i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Przedstawianie danych",
+     "cecha Przedstawianie danych",
+     "przykład Przedstawianie danych",
+     "znaczenie Przedstawianie danych",
+     "sprawdzenie Przedstawianie danych"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l16": {
+   "pl": {
+    "title": "Wynik końcowy",
+    "theory": "Przedmiot Informatyka bada wynik końcowy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wynik końcowy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wynik końcowy w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wynik końcowy w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wynik końcowy i jakie ma znaczenie w przedmiocie. (Wynik końcowy)",
+     "Jakie są podstawowe cechy Wynik końcowy które trzeba zapamiętać? (Wynik końcowy)",
+     "Podaj konkretny przykład Wynik końcowy w studiowaniu przedmiotu. (Wynik końcowy)",
+     "Dlaczego Wynik końcowy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wynik końcowy)",
+     "Wskaż kluczowe terminy, którymi można opisać Wynik końcowy i jego pojęcie. (Wynik końcowy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wynik końcowy w języku przedmiotu? (Wynik końcowy)",
+     "Która z podanych zdań prawidłowo definiuje Wynik końcowy? (Wynik końcowy)",
+     "Jak aplikuje się Wynik końcowy na konkretnym przykładzie studium? (Wynik końcowy)",
+     "Jaki krok jest kluczowy pracując z Wynik końcowy? (Wynik końcowy)",
+     "Opisz w dwóch zdaniach, dlaczego Wynik końcowy ma centralną rolę. (Wynik końcowy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wynik końcowy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wynik końcowy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wynik końcowy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wynik końcowy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wynik końcowy",
+     "cecha Wynik końcowy",
+     "przykład Wynik końcowy",
+     "znaczenie Wynik końcowy",
+     "sprawdzenie Wynik końcowy"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l17": {
+   "pl": {
+    "title": "Sieci komputerowe",
+    "theory": "Przedmiot Informatyka bada sieci komputerowe z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie sieci komputerowe, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny sieci komputerowe w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia sieci komputerowe w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Sieci komputerowe i jakie ma znaczenie w przedmiocie. (Sieci komputerowe)",
+     "Jakie są podstawowe cechy Sieci komputerowe które trzeba zapamiętać? (Sieci komputerowe)",
+     "Podaj konkretny przykład Sieci komputerowe w studiowaniu przedmiotu. (Sieci komputerowe)",
+     "Dlaczego Sieci komputerowe jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Sieci komputerowe)",
+     "Wskaż kluczowe terminy, którymi można opisać Sieci komputerowe i jego pojęcie. (Sieci komputerowe)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Sieci komputerowe w języku przedmiotu? (Sieci komputerowe)",
+     "Która z podanych zdań prawidłowo definiuje Sieci komputerowe? (Sieci komputerowe)",
+     "Jak aplikuje się Sieci komputerowe na konkretnym przykładzie studium? (Sieci komputerowe)",
+     "Jaki krok jest kluczowy pracując z Sieci komputerowe? (Sieci komputerowe)",
+     "Opisz w dwóch zdaniach, dlaczego Sieci komputerowe ma centralną rolę. (Sieci komputerowe)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Sieci komputerowe i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Sieci komputerowe do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Sieci komputerowe.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Sieci komputerowe i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Sieci komputerowe",
+     "cecha Sieci komputerowe",
+     "przykład Sieci komputerowe",
+     "znaczenie Sieci komputerowe",
+     "sprawdzenie Sieci komputerowe"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l18": {
+   "pl": {
+    "title": "Internet i usługi",
+    "theory": "Przedmiot Informatyka bada internet i usługi z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie internet i usługi, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny internet i usługi w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia internet i usługi w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Internet i usługi i jakie ma znaczenie w przedmiocie. (Internet i usługi)",
+     "Jakie są podstawowe cechy Internet i usługi które trzeba zapamiętać? (Internet i usługi)",
+     "Podaj konkretny przykład Internet i usługi w studiowaniu przedmiotu. (Internet i usługi)",
+     "Dlaczego Internet i usługi jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Internet i usługi)",
+     "Wskaż kluczowe terminy, którymi można opisać Internet i usługi i jego pojęcie. (Internet i usługi)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Internet i usługi w języku przedmiotu? (Internet i usługi)",
+     "Która z podanych zdań prawidłowo definiuje Internet i usługi? (Internet i usługi)",
+     "Jak aplikuje się Internet i usługi na konkretnym przykładzie studium? (Internet i usługi)",
+     "Jaki krok jest kluczowy pracując z Internet i usługi? (Internet i usługi)",
+     "Opisz w dwóch zdaniach, dlaczego Internet i usługi ma centralną rolę. (Internet i usługi)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Internet i usługi i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Internet i usługi do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Internet i usługi.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Internet i usługi i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Internet i usługi",
+     "cecha Internet i usługi",
+     "przykład Internet i usługi",
+     "znaczenie Internet i usługi",
+     "sprawdzenie Internet i usługi"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l19": {
+   "pl": {
+    "title": "Przeglądarka",
+    "theory": "Przedmiot Informatyka bada przeglądarka z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie przeglądarka, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny przeglądarka w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia przeglądarka w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Przeglądarka i jakie ma znaczenie w przedmiocie. (Przeglądarka)",
+     "Jakie są podstawowe cechy Przeglądarka które trzeba zapamiętać? (Przeglądarka)",
+     "Podaj konkretny przykład Przeglądarka w studiowaniu przedmiotu. (Przeglądarka)",
+     "Dlaczego Przeglądarka jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Przeglądarka)",
+     "Wskaż kluczowe terminy, którymi można opisać Przeglądarka i jego pojęcie. (Przeglądarka)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Przeglądarka w języku przedmiotu? (Przeglądarka)",
+     "Która z podanych zdań prawidłowo definiuje Przeglądarka? (Przeglądarka)",
+     "Jak aplikuje się Przeglądarka na konkretnym przykładzie studium? (Przeglądarka)",
+     "Jaki krok jest kluczowy pracując z Przeglądarka? (Przeglądarka)",
+     "Opisz w dwóch zdaniach, dlaczego Przeglądarka ma centralną rolę. (Przeglądarka)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Przeglądarka i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Przeglądarka do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Przeglądarka.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Przeglądarka i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Przeglądarka",
+     "cecha Przeglądarka",
+     "przykład Przeglądarka",
+     "znaczenie Przeglądarka",
+     "sprawdzenie Przeglądarka"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l20": {
+   "pl": {
+    "title": "Wyszukiwanie bezpieczne",
+    "theory": "Przedmiot Informatyka bada wyszukiwanie bezpieczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wyszukiwanie bezpieczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wyszukiwanie bezpieczne w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wyszukiwanie bezpieczne w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wyszukiwanie bezpieczne i jakie ma znaczenie w przedmiocie. (Wyszukiwanie bezpieczne)",
+     "Jakie są podstawowe cechy Wyszukiwanie bezpieczne które trzeba zapamiętać? (Wyszukiwanie bezpieczne)",
+     "Podaj konkretny przykład Wyszukiwanie bezpieczne w studiowaniu przedmiotu. (Wyszukiwanie bezpieczne)",
+     "Dlaczego Wyszukiwanie bezpieczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wyszukiwanie bezpieczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Wyszukiwanie bezpieczne i jego pojęcie. (Wyszukiwanie bezpieczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wyszukiwanie bezpieczne w języku przedmiotu? (Wyszukiwanie bezpieczne)",
+     "Która z podanych zdań prawidłowo definiuje Wyszukiwanie bezpieczne? (Wyszukiwanie bezpieczne)",
+     "Jak aplikuje się Wyszukiwanie bezpieczne na konkretnym przykładzie studium? (Wyszukiwanie bezpieczne)",
+     "Jaki krok jest kluczowy pracując z Wyszukiwanie bezpieczne? (Wyszukiwanie bezpieczne)",
+     "Opisz w dwóch zdaniach, dlaczego Wyszukiwanie bezpieczne ma centralną rolę. (Wyszukiwanie bezpieczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wyszukiwanie bezpieczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wyszukiwanie bezpieczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wyszukiwanie bezpieczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wyszukiwanie bezpieczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wyszukiwanie bezpieczne",
+     "cecha Wyszukiwanie bezpieczne",
+     "przykład Wyszukiwanie bezpieczne",
+     "znaczenie Wyszukiwanie bezpieczne",
+     "sprawdzenie Wyszukiwanie bezpieczne"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l21": {
+   "pl": {
+    "title": "Cookies i prywatność",
+    "theory": "Przedmiot Informatyka bada cookies i prywatność z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie cookies i prywatność, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny cookies i prywatność w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia cookies i prywatność w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Cookies i prywatność i jakie ma znaczenie w przedmiocie. (Cookies i prywatność)",
+     "Jakie są podstawowe cechy Cookies i prywatność które trzeba zapamiętać? (Cookies i prywatność)",
+     "Podaj konkretny przykład Cookies i prywatność w studiowaniu przedmiotu. (Cookies i prywatność)",
+     "Dlaczego Cookies i prywatność jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Cookies i prywatność)",
+     "Wskaż kluczowe terminy, którymi można opisać Cookies i prywatność i jego pojęcie. (Cookies i prywatność)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Cookies i prywatność w języku przedmiotu? (Cookies i prywatność)",
+     "Która z podanych zdań prawidłowo definiuje Cookies i prywatność? (Cookies i prywatność)",
+     "Jak aplikuje się Cookies i prywatność na konkretnym przykładzie studium? (Cookies i prywatność)",
+     "Jaki krok jest kluczowy pracując z Cookies i prywatność? (Cookies i prywatność)",
+     "Opisz w dwóch zdaniach, dlaczego Cookies i prywatność ma centralną rolę. (Cookies i prywatność)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Cookies i prywatność i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Cookies i prywatność do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Cookies i prywatność.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Cookies i prywatność i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Cookies i prywatność",
+     "cecha Cookies i prywatność",
+     "przykład Cookies i prywatność",
+     "znaczenie Cookies i prywatność",
+     "sprawdzenie Cookies i prywatność"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l22": {
+   "pl": {
+    "title": "Prawa autorskie",
+    "theory": "Przedmiot Informatyka bada prawa autorskie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie prawa autorskie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny prawa autorskie w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia prawa autorskie w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Prawa autorskie i jakie ma znaczenie w przedmiocie. (Prawa autorskie)",
+     "Jakie są podstawowe cechy Prawa autorskie które trzeba zapamiętać? (Prawa autorskie)",
+     "Podaj konkretny przykład Prawa autorskie w studiowaniu przedmiotu. (Prawa autorskie)",
+     "Dlaczego Prawa autorskie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Prawa autorskie)",
+     "Wskaż kluczowe terminy, którymi można opisać Prawa autorskie i jego pojęcie. (Prawa autorskie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Prawa autorskie w języku przedmiotu? (Prawa autorskie)",
+     "Która z podanych zdań prawidłowo definiuje Prawa autorskie? (Prawa autorskie)",
+     "Jak aplikuje się Prawa autorskie na konkretnym przykładzie studium? (Prawa autorskie)",
+     "Jaki krok jest kluczowy pracując z Prawa autorskie? (Prawa autorskie)",
+     "Opisz w dwóch zdaniach, dlaczego Prawa autorskie ma centralną rolę. (Prawa autorskie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Prawa autorskie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Prawa autorskie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Prawa autorskie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Prawa autorskie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Prawa autorskie",
+     "cecha Prawa autorskie",
+     "przykład Prawa autorskie",
+     "znaczenie Prawa autorskie",
+     "sprawdzenie Prawa autorskie"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l23": {
+   "pl": {
+    "title": "E-mail",
+    "theory": "Przedmiot Informatyka bada e-mail z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie e-mail, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny e-mail w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia e-mail w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest E-mail i jakie ma znaczenie w przedmiocie. (E-mail)",
+     "Jakie są podstawowe cechy E-mail które trzeba zapamiętać? (E-mail)",
+     "Podaj konkretny przykład E-mail w studiowaniu przedmiotu. (E-mail)",
+     "Dlaczego E-mail jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (E-mail)",
+     "Wskaż kluczowe terminy, którymi można opisać E-mail i jego pojęcie. (E-mail)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie E-mail w języku przedmiotu? (E-mail)",
+     "Która z podanych zdań prawidłowo definiuje E-mail? (E-mail)",
+     "Jak aplikuje się E-mail na konkretnym przykładzie studium? (E-mail)",
+     "Jaki krok jest kluczowy pracując z E-mail? (E-mail)",
+     "Opisz w dwóch zdaniach, dlaczego E-mail ma centralną rolę. (E-mail)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie E-mail i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę E-mail do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie E-mail.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem E-mail i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie E-mail",
+     "cecha E-mail",
+     "przykład E-mail",
+     "znaczenie E-mail",
+     "sprawdzenie E-mail"
+    ]
+   }
+  },
+  "eu-year-pl-lower-viii-l24": {
+   "pl": {
+    "title": "Obronność cyfrowa",
+    "theory": "Przedmiot Informatyka bada obronność cyfrowa z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie obronność cyfrowa, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny obronność cyfrowa w Informatyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia obronność cyfrowa w Informatyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Obronność cyfrowa i jakie ma znaczenie w przedmiocie. (Obronność cyfrowa)",
+     "Jakie są podstawowe cechy Obronność cyfrowa które trzeba zapamiętać? (Obronność cyfrowa)",
+     "Podaj konkretny przykład Obronność cyfrowa w studiowaniu przedmiotu. (Obronność cyfrowa)",
+     "Dlaczego Obronność cyfrowa jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Obronność cyfrowa)",
+     "Wskaż kluczowe terminy, którymi można opisać Obronność cyfrowa i jego pojęcie. (Obronność cyfrowa)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Obronność cyfrowa w języku przedmiotu? (Obronność cyfrowa)",
+     "Która z podanych zdań prawidłowo definiuje Obronność cyfrowa? (Obronność cyfrowa)",
+     "Jak aplikuje się Obronność cyfrowa na konkretnym przykładzie studium? (Obronność cyfrowa)",
+     "Jaki krok jest kluczowy pracując z Obronność cyfrowa? (Obronność cyfrowa)",
+     "Opisz w dwóch zdaniach, dlaczego Obronność cyfrowa ma centralną rolę. (Obronność cyfrowa)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Obronność cyfrowa i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Obronność cyfrowa do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Obronność cyfrowa.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Obronność cyfrowa i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Obronność cyfrowa",
+     "cecha Obronność cyfrowa",
+     "przykład Obronność cyfrowa",
+     "znaczenie Obronność cyfrowa",
+     "sprawdzenie Obronność cyfrowa"
+    ]
+   }
+  }
+ }
+}

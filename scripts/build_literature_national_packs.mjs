@@ -39,6 +39,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Storia (Sapienza) anni 1..3 -> uni-ba-1..3.
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Historia y ciencias sociales in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
@@ -48,6 +50,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Geografia (Sapienza) anni 1..3 -> uni-ba-1..3.
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Ciencias sociales y geografía in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Computing (Informatics): RO from grade 5 (Informatică și TIC); high school has
@@ -60,6 +64,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Informática in ESO 1-4, Bachillerato 1-2, Universidad.
   'ES':{lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: Tecnologia e informatica across all grades — DM 221/2025 (primo ciclo P1-P5, M1 dal 2026/27), DM 254/2012 (M2-M3), DM 211/2010 (licei S1-S5), Laurea in Informatica (Sapienza) anni 1..3 -> uni-ba-1..3.
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Mathematics: RO primary 1-4, high school 9-12 (mathematics-informatics;
@@ -73,6 +79,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Matemáticas in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: DM 221/2025 (prima P1 e M1 dal 2026/27), DM 254/2012 (P2-P5, M2-M3), DM 211/2010 (licei S1-S5),
   // Laurea in Matematica (Sapienza) anni 1..3 -> uni-ba-1..3.
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
@@ -85,6 +93,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Ciencias (física) in Primaria P1-P6, Ciencias naturales ESO 1-4, Física Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: Fisica within Scienze della natura M1-M3, separate Fisica in licei S1-S5 (DM 211/2010), Laurea in Fisica (Sapienza) anni 1..3.
   'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  chemistry:{'RO':{lower:['7','8'],medium:['9','10','11','12']},
@@ -93,6 +103,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Ciencias (química) in Primaria P1-P6, Ciencias naturales ESO 1-4, Química Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: Chimica within Scienze della natura M1-M3, separate Chimica in licei S1-S5 (DM 211/2010), Laurea in Chimica (Sapienza) anni 1..3.
   'IT':{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  biology:{'RO':{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
@@ -101,6 +113,8 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Spain: Ciencias naturales in Primaria P1-P6, ESO 1-4, Biología Bachillerato 1-2, Universidad.
   'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Poland (MEN podstawa programowa 2026): classes I-VIII (primary+gymnasium), Liceum L1-L4, Licencjat years 1..3.
+  'PL':{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Italy: Scienze della natura P1-P5, Scienze M1-M3, Biologia in licei S1-S5 (DM 211/2010), Laurea in Biologia (Sapienza) anni 1..3.
   'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
 const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},

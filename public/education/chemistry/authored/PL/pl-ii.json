@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "beginner",
+ "grade": "II",
+ "version": "6b68a7b000dd26c518eafd53ce6466b496a9f4898116e02a71605f6734f02a1d",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Chemia",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Chemia · klasa II szkoły podstawowej",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Materia i materiały",
+   "keys": [
+    "eu-year-pl-beginner-ii-l01",
+    "eu-year-pl-beginner-ii-l02",
+    "eu-year-pl-beginner-ii-l03",
+    "eu-year-pl-beginner-ii-l04",
+    "eu-year-pl-beginner-ii-l05",
+    "eu-year-pl-beginner-ii-l06",
+    "eu-year-pl-beginner-ii-l07",
+    "eu-year-pl-beginner-ii-l08"
+   ]
+  },
+  {
+   "title": "Substancje i zmiany",
+   "keys": [
+    "eu-year-pl-beginner-ii-l09",
+    "eu-year-pl-beginner-ii-l10",
+    "eu-year-pl-beginner-ii-l11",
+    "eu-year-pl-beginner-ii-l12",
+    "eu-year-pl-beginner-ii-l13",
+    "eu-year-pl-beginner-ii-l14",
+    "eu-year-pl-beginner-ii-l15",
+    "eu-year-pl-beginner-ii-l16"
+   ]
+  },
+  {
+   "title": "Energia i środowisko",
+   "keys": [
+    "eu-year-pl-beginner-ii-l17",
+    "eu-year-pl-beginner-ii-l18",
+    "eu-year-pl-beginner-ii-l19",
+    "eu-year-pl-beginner-ii-l20",
+    "eu-year-pl-beginner-ii-l21",
+    "eu-year-pl-beginner-ii-l22",
+    "eu-year-pl-beginner-ii-l23",
+    "eu-year-pl-beginner-ii-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-beginner-ii-l01": {
+   "pl": {
+    "title": "Stany materii",
+    "theory": "Przedmiot Chemia bada stany materii z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie stany materii, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny stany materii w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia stany materii w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Stany materii i jakie ma znaczenie w przedmiocie. (Stany materii)",
+     "Jakie są podstawowe cechy Stany materii które trzeba zapamiętać? (Stany materii)",
+     "Podaj konkretny przykład Stany materii w studiowaniu przedmiotu. (Stany materii)",
+     "Dlaczego Stany materii jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Stany materii)",
+     "Wskaż kluczowe terminy, którymi można opisać Stany materii i jego pojęcie. (Stany materii)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Stany materii w języku przedmiotu? (Stany materii)",
+     "Która z podanych zdań prawidłowo definiuje Stany materii? (Stany materii)",
+     "Jak aplikuje się Stany materii na konkretnym przykładzie studium? (Stany materii)",
+     "Jaki krok jest kluczowy pracując z Stany materii? (Stany materii)",
+     "Opisz w dwóch zdaniach, dlaczego Stany materii ma centralną rolę. (Stany materii)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Stany materii i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Stany materii do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Stany materii.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Stany materii i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Stany materii",
+     "cecha Stany materii",
+     "przykład Stany materii",
+     "znaczenie Stany materii",
+     "sprawdzenie Stany materii"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l02": {
+   "pl": {
+    "title": "Mieszaniny i roztwory",
+    "theory": "Przedmiot Chemia bada mieszaniny i roztwory z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie mieszaniny i roztwory, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny mieszaniny i roztwory w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia mieszaniny i roztwory w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Mieszaniny i roztwory i jakie ma znaczenie w przedmiocie. (Mieszaniny i roztwory)",
+     "Jakie są podstawowe cechy Mieszaniny i roztwory które trzeba zapamiętać? (Mieszaniny i roztwory)",
+     "Podaj konkretny przykład Mieszaniny i roztwory w studiowaniu przedmiotu. (Mieszaniny i roztwory)",
+     "Dlaczego Mieszaniny i roztwory jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Mieszaniny i roztwory)",
+     "Wskaż kluczowe terminy, którymi można opisać Mieszaniny i roztwory i jego pojęcie. (Mieszaniny i roztwory)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Mieszaniny i roztwory w języku przedmiotu? (Mieszaniny i roztwory)",
+     "Która z podanych zdań prawidłowo definiuje Mieszaniny i roztwory? (Mieszaniny i roztwory)",
+     "Jak aplikuje się Mieszaniny i roztwory na konkretnym przykładzie studium? (Mieszaniny i roztwory)",
+     "Jaki krok jest kluczowy pracując z Mieszaniny i roztwory? (Mieszaniny i roztwory)",
+     "Opisz w dwóch zdaniach, dlaczego Mieszaniny i roztwory ma centralną rolę. (Mieszaniny i roztwory)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Mieszaniny i roztwory i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Mieszaniny i roztwory do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Mieszaniny i roztwory.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Mieszaniny i roztwory i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Mieszaniny i roztwory",
+     "cecha Mieszaniny i roztwory",
+     "przykład Mieszaniny i roztwory",
+     "znaczenie Mieszaniny i roztwory",
+     "sprawdzenie Mieszaniny i roztwory"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l03": {
+   "pl": {
+    "title": "Materiały i cechy",
+    "theory": "Przedmiot Chemia bada materiały i cechy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie materiały i cechy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny materiały i cechy w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia materiały i cechy w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Materiały i cechy i jakie ma znaczenie w przedmiocie. (Materiały i cechy)",
+     "Jakie są podstawowe cechy Materiały i cechy które trzeba zapamiętać? (Materiały i cechy)",
+     "Podaj konkretny przykład Materiały i cechy w studiowaniu przedmiotu. (Materiały i cechy)",
+     "Dlaczego Materiały i cechy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Materiały i cechy)",
+     "Wskaż kluczowe terminy, którymi można opisać Materiały i cechy i jego pojęcie. (Materiały i cechy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Materiały i cechy w języku przedmiotu? (Materiały i cechy)",
+     "Która z podanych zdań prawidłowo definiuje Materiały i cechy? (Materiały i cechy)",
+     "Jak aplikuje się Materiały i cechy na konkretnym przykładzie studium? (Materiały i cechy)",
+     "Jaki krok jest kluczowy pracując z Materiały i cechy? (Materiały i cechy)",
+     "Opisz w dwóch zdaniach, dlaczego Materiały i cechy ma centralną rolę. (Materiały i cechy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Materiały i cechy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Materiały i cechy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Materiały i cechy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Materiały i cechy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Materiały i cechy",
+     "cecha Materiały i cechy",
+     "przykład Materiały i cechy",
+     "znaczenie Materiały i cechy",
+     "sprawdzenie Materiały i cechy"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l04": {
+   "pl": {
+    "title": "Zmiany stanu",
+    "theory": "Przedmiot Chemia bada zmiany stanu z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zmiany stanu, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zmiany stanu w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zmiany stanu w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zmiany stanu i jakie ma znaczenie w przedmiocie. (Zmiany stanu)",
+     "Jakie są podstawowe cechy Zmiany stanu które trzeba zapamiętać? (Zmiany stanu)",
+     "Podaj konkretny przykład Zmiany stanu w studiowaniu przedmiotu. (Zmiany stanu)",
+     "Dlaczego Zmiany stanu jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zmiany stanu)",
+     "Wskaż kluczowe terminy, którymi można opisać Zmiany stanu i jego pojęcie. (Zmiany stanu)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zmiany stanu w języku przedmiotu? (Zmiany stanu)",
+     "Która z podanych zdań prawidłowo definiuje Zmiany stanu? (Zmiany stanu)",
+     "Jak aplikuje się Zmiany stanu na konkretnym przykładzie studium? (Zmiany stanu)",
+     "Jaki krok jest kluczowy pracując z Zmiany stanu? (Zmiany stanu)",
+     "Opisz w dwóch zdaniach, dlaczego Zmiany stanu ma centralną rolę. (Zmiany stanu)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zmiany stanu i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zmiany stanu do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zmiany stanu.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zmiany stanu i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zmiany stanu",
+     "cecha Zmiany stanu",
+     "przykład Zmiany stanu",
+     "znaczenie Zmiany stanu",
+     "sprawdzenie Zmiany stanu"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l05": {
+   "pl": {
+    "title": "Materiały naturalne",
+    "theory": "Przedmiot Chemia bada materiały naturalne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie materiały naturalne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny materiały naturalne w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia materiały naturalne w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Materiały naturalne i jakie ma znaczenie w przedmiocie. (Materiały naturalne)",
+     "Jakie są podstawowe cechy Materiały naturalne które trzeba zapamiętać? (Materiały naturalne)",
+     "Podaj konkretny przykład Materiały naturalne w studiowaniu przedmiotu. (Materiały naturalne)",
+     "Dlaczego Materiały naturalne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Materiały naturalne)",
+     "Wskaż kluczowe terminy, którymi można opisać Materiały naturalne i jego pojęcie. (Materiały naturalne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Materiały naturalne w języku przedmiotu? (Materiały naturalne)",
+     "Która z podanych zdań prawidłowo definiuje Materiały naturalne? (Materiały naturalne)",
+     "Jak aplikuje się Materiały naturalne na konkretnym przykładzie studium? (Materiały naturalne)",
+     "Jaki krok jest kluczowy pracując z Materiały naturalne? (Materiały naturalne)",
+     "Opisz w dwóch zdaniach, dlaczego Materiały naturalne ma centralną rolę. (Materiały naturalne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Materiały naturalne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Materiały naturalne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Materiały naturalne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Materiały naturalne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Materiały naturalne",
+     "cecha Materiały naturalne",
+     "przykład Materiały naturalne",
+     "znaczenie Materiały naturalne",
+     "sprawdzenie Materiały naturalne"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l06": {
+   "pl": {
+    "title": "Materiały sztuczne",
+    "theory": "Przedmiot Chemia bada materiały sztuczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie materiały sztuczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny materiały sztuczne w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia materiały sztuczne w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Materiały sztuczne i jakie ma znaczenie w przedmiocie. (Materiały sztuczne)",
+     "Jakie są podstawowe cechy Materiały sztuczne które trzeba zapamiętać? (Materiały sztuczne)",
+     "Podaj konkretny przykład Materiały sztuczne w studiowaniu przedmiotu. (Materiały sztuczne)",
+     "Dlaczego Materiały sztuczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Materiały sztuczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Materiały sztuczne i jego pojęcie. (Materiały sztuczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Materiały sztuczne w języku przedmiotu? (Materiały sztuczne)",
+     "Która z podanych zdań prawidłowo definiuje Materiały sztuczne? (Materiały sztuczne)",
+     "Jak aplikuje się Materiały sztuczne na konkretnym przykładzie studium? (Materiały sztuczne)",
+     "Jaki krok jest kluczowy pracując z Materiały sztuczne? (Materiały sztuczne)",
+     "Opisz w dwóch zdaniach, dlaczego Materiały sztuczne ma centralną rolę. (Materiały sztuczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Materiały sztuczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Materiały sztuczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Materiały sztuczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Materiały sztuczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Materiały sztuczne",
+     "cecha Materiały sztuczne",
+     "przykład Materiały sztuczne",
+     "znaczenie Materiały sztuczne",
+     "sprawdzenie Materiały sztuczne"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l07": {
+   "pl": {
+    "title": "Zachowanie materii",
+    "theory": "Przedmiot Chemia bada zachowanie materii z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zachowanie materii, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zachowanie materii w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zachowanie materii w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zachowanie materii i jakie ma znaczenie w przedmiocie. (Zachowanie materii)",
+     "Jakie są podstawowe cechy Zachowanie materii które trzeba zapamiętać? (Zachowanie materii)",
+     "Podaj konkretny przykład Zachowanie materii w studiowaniu przedmiotu. (Zachowanie materii)",
+     "Dlaczego Zachowanie materii jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zachowanie materii)",
+     "Wskaż kluczowe terminy, którymi można opisać Zachowanie materii i jego pojęcie. (Zachowanie materii)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zachowanie materii w języku przedmiotu? (Zachowanie materii)",
+     "Która z podanych zdań prawidłowo definiuje Zachowanie materii? (Zachowanie materii)",
+     "Jak aplikuje się Zachowanie materii na konkretnym przykładzie studium? (Zachowanie materii)",
+     "Jaki krok jest kluczowy pracując z Zachowanie materii? (Zachowanie materii)",
+     "Opisz w dwóch zdaniach, dlaczego Zachowanie materii ma centralną rolę. (Zachowanie materii)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zachowanie materii i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zachowanie materii do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zachowanie materii.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zachowanie materii i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zachowanie materii",
+     "cecha Zachowanie materii",
+     "przykład Zachowanie materii",
+     "znaczenie Zachowanie materii",
+     "sprawdzenie Zachowanie materii"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l08": {
+   "pl": {
+    "title": "Recykling",
+    "theory": "Przedmiot Chemia bada recykling z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie recykling, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny recykling w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia recykling w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Recykling i jakie ma znaczenie w przedmiocie. (Recykling)",
+     "Jakie są podstawowe cechy Recykling które trzeba zapamiętać? (Recykling)",
+     "Podaj konkretny przykład Recykling w studiowaniu przedmiotu. (Recykling)",
+     "Dlaczego Recykling jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Recykling)",
+     "Wskaż kluczowe terminy, którymi można opisać Recykling i jego pojęcie. (Recykling)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Recykling w języku przedmiotu? (Recykling)",
+     "Która z podanych zdań prawidłowo definiuje Recykling? (Recykling)",
+     "Jak aplikuje się Recykling na konkretnym przykładzie studium? (Recykling)",
+     "Jaki krok jest kluczowy pracując z Recykling? (Recykling)",
+     "Opisz w dwóch zdaniach, dlaczego Recykling ma centralną rolę. (Recykling)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Recykling i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Recykling do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Recykling.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Recykling i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Recykling",
+     "cecha Recykling",
+     "przykład Recykling",
+     "znaczenie Recykling",
+     "sprawdzenie Recykling"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l09": {
+   "pl": {
+    "title": "Substancje i cechy",
+    "theory": "Przedmiot Chemia bada substancje i cechy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie substancje i cechy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny substancje i cechy w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia substancje i cechy w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Substancje i cechy i jakie ma znaczenie w przedmiocie. (Substancje i cechy)",
+     "Jakie są podstawowe cechy Substancje i cechy które trzeba zapamiętać? (Substancje i cechy)",
+     "Podaj konkretny przykład Substancje i cechy w studiowaniu przedmiotu. (Substancje i cechy)",
+     "Dlaczego Substancje i cechy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Substancje i cechy)",
+     "Wskaż kluczowe terminy, którymi można opisać Substancje i cechy i jego pojęcie. (Substancje i cechy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Substancje i cechy w języku przedmiotu? (Substancje i cechy)",
+     "Która z podanych zdań prawidłowo definiuje Substancje i cechy? (Substancje i cechy)",
+     "Jak aplikuje się Substancje i cechy na konkretnym przykładzie studium? (Substancje i cechy)",
+     "Jaki krok jest kluczowy pracując z Substancje i cechy? (Substancje i cechy)",
+     "Opisz w dwóch zdaniach, dlaczego Substancje i cechy ma centralną rolę. (Substancje i cechy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Substancje i cechy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Substancje i cechy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Substancje i cechy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Substancje i cechy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Substancje i cechy",
+     "cecha Substancje i cechy",
+     "przykład Substancje i cechy",
+     "znaczenie Substancje i cechy",
+     "sprawdzenie Substancje i cechy"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l10": {
+   "pl": {
+    "title": "Zmiany substancji",
+    "theory": "Przedmiot Chemia bada zmiany substancji z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zmiany substancji, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zmiany substancji w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zmiany substancji w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zmiany substancji i jakie ma znaczenie w przedmiocie. (Zmiany substancji)",
+     "Jakie są podstawowe cechy Zmiany substancji które trzeba zapamiętać? (Zmiany substancji)",
+     "Podaj konkretny przykład Zmiany substancji w studiowaniu przedmiotu. (Zmiany substancji)",
+     "Dlaczego Zmiany substancji jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zmiany substancji)",
+     "Wskaż kluczowe terminy, którymi można opisać Zmiany substancji i jego pojęcie. (Zmiany substancji)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zmiany substancji w języku przedmiotu? (Zmiany substancji)",
+     "Która z podanych zdań prawidłowo definiuje Zmiany substancji? (Zmiany substancji)",
+     "Jak aplikuje się Zmiany substancji na konkretnym przykładzie studium? (Zmiany substancji)",
+     "Jaki krok jest kluczowy pracując z Zmiany substancji? (Zmiany substancji)",
+     "Opisz w dwóch zdaniach, dlaczego Zmiany substancji ma centralną rolę. (Zmiany substancji)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zmiany substancji i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zmiany substancji do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zmiany substancji.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zmiany substancji i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zmiany substancji",
+     "cecha Zmiany substancji",
+     "przykład Zmiany substancji",
+     "znaczenie Zmiany substancji",
+     "sprawdzenie Zmiany substancji"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l11": {
+   "pl": {
+    "title": "Spalanie",
+    "theory": "Przedmiot Chemia bada spalanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie spalanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny spalanie w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia spalanie w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Spalanie i jakie ma znaczenie w przedmiocie. (Spalanie)",
+     "Jakie są podstawowe cechy Spalanie które trzeba zapamiętać? (Spalanie)",
+     "Podaj konkretny przykład Spalanie w studiowaniu przedmiotu. (Spalanie)",
+     "Dlaczego Spalanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Spalanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Spalanie i jego pojęcie. (Spalanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Spalanie w języku przedmiotu? (Spalanie)",
+     "Która z podanych zdań prawidłowo definiuje Spalanie? (Spalanie)",
+     "Jak aplikuje się Spalanie na konkretnym przykładzie studium? (Spalanie)",
+     "Jaki krok jest kluczowy pracując z Spalanie? (Spalanie)",
+     "Opisz w dwóch zdaniach, dlaczego Spalanie ma centralną rolę. (Spalanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Spalanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Spalanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Spalanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Spalanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Spalanie",
+     "cecha Spalanie",
+     "przykład Spalanie",
+     "znaczenie Spalanie",
+     "sprawdzenie Spalanie"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l12": {
+   "pl": {
+    "title": "Powietrze i skład",
+    "theory": "Przedmiot Chemia bada powietrze i skład z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie powietrze i skład, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny powietrze i skład w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia powietrze i skład w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Powietrze i skład i jakie ma znaczenie w przedmiocie. (Powietrze i skład)",
+     "Jakie są podstawowe cechy Powietrze i skład które trzeba zapamiętać? (Powietrze i skład)",
+     "Podaj konkretny przykład Powietrze i skład w studiowaniu przedmiotu. (Powietrze i skład)",
+     "Dlaczego Powietrze i skład jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Powietrze i skład)",
+     "Wskaż kluczowe terminy, którymi można opisać Powietrze i skład i jego pojęcie. (Powietrze i skład)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Powietrze i skład w języku przedmiotu? (Powietrze i skład)",
+     "Która z podanych zdań prawidłowo definiuje Powietrze i skład? (Powietrze i skład)",
+     "Jak aplikuje się Powietrze i skład na konkretnym przykładzie studium? (Powietrze i skład)",
+     "Jaki krok jest kluczowy pracując z Powietrze i skład? (Powietrze i skład)",
+     "Opisz w dwóch zdaniach, dlaczego Powietrze i skład ma centralną rolę. (Powietrze i skład)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Powietrze i skład i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Powietrze i skład do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Powietrze i skład.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Powietrze i skład i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Powietrze i skład",
+     "cecha Powietrze i skład",
+     "przykład Powietrze i skład",
+     "znaczenie Powietrze i skład",
+     "sprawdzenie Powietrze i skład"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l13": {
+   "pl": {
+    "title": "Woda",
+    "theory": "Przedmiot Chemia bada woda z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie woda, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny woda w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia woda w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Woda i jakie ma znaczenie w przedmiocie. (Woda)",
+     "Jakie są podstawowe cechy Woda które trzeba zapamiętać? (Woda)",
+     "Podaj konkretny przykład Woda w studiowaniu przedmiotu. (Woda)",
+     "Dlaczego Woda jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Woda)",
+     "Wskaż kluczowe terminy, którymi można opisać Woda i jego pojęcie. (Woda)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Woda w języku przedmiotu? (Woda)",
+     "Która z podanych zdań prawidłowo definiuje Woda? (Woda)",
+     "Jak aplikuje się Woda na konkretnym przykładzie studium? (Woda)",
+     "Jaki krok jest kluczowy pracując z Woda? (Woda)",
+     "Opisz w dwóch zdaniach, dlaczego Woda ma centralną rolę. (Woda)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Woda i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Woda do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Woda.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Woda i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Woda",
+     "cecha Woda",
+     "przykład Woda",
+     "znaczenie Woda",
+     "sprawdzenie Woda"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l14": {
+   "pl": {
+    "title": "Minerały i skały",
+    "theory": "Przedmiot Chemia bada minerały i skały z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie minerały i skały, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny minerały i skały w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia minerały i skały w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Minerały i skały i jakie ma znaczenie w przedmiocie. (Minerały i skały)",
+     "Jakie są podstawowe cechy Minerały i skały które trzeba zapamiętać? (Minerały i skały)",
+     "Podaj konkretny przykład Minerały i skały w studiowaniu przedmiotu. (Minerały i skały)",
+     "Dlaczego Minerały i skały jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Minerały i skały)",
+     "Wskaż kluczowe terminy, którymi można opisać Minerały i skały i jego pojęcie. (Minerały i skały)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Minerały i skały w języku przedmiotu? (Minerały i skały)",
+     "Która z podanych zdań prawidłowo definiuje Minerały i skały? (Minerały i skały)",
+     "Jak aplikuje się Minerały i skały na konkretnym przykładzie studium? (Minerały i skały)",
+     "Jaki krok jest kluczowy pracując z Minerały i skały? (Minerały i skały)",
+     "Opisz w dwóch zdaniach, dlaczego Minerały i skały ma centralną rolę. (Minerały i skały)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Minerały i skały i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Minerały i skały do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Minerały i skały.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Minerały i skały i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Minerały i skały",
+     "cecha Minerały i skały",
+     "przykład Minerały i skały",
+     "znaczenie Minerały i skały",
+     "sprawdzenie Minerały i skały"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l15": {
+   "pl": {
+    "title": "Żywe i substancje",
+    "theory": "Przedmiot Chemia bada żywe i substancje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie żywe i substancje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny żywe i substancje w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia żywe i substancje w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Żywe i substancje i jakie ma znaczenie w przedmiocie. (Żywe i substancje)",
+     "Jakie są podstawowe cechy Żywe i substancje które trzeba zapamiętać? (Żywe i substancje)",
+     "Podaj konkretny przykład Żywe i substancje w studiowaniu przedmiotu. (Żywe i substancje)",
+     "Dlaczego Żywe i substancje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Żywe i substancje)",
+     "Wskaż kluczowe terminy, którymi można opisać Żywe i substancje i jego pojęcie. (Żywe i substancje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Żywe i substancje w języku przedmiotu? (Żywe i substancje)",
+     "Która z podanych zdań prawidłowo definiuje Żywe i substancje? (Żywe i substancje)",
+     "Jak aplikuje się Żywe i substancje na konkretnym przykładzie studium? (Żywe i substancje)",
+     "Jaki krok jest kluczowy pracując z Żywe i substancje? (Żywe i substancje)",
+     "Opisz w dwóch zdaniach, dlaczego Żywe i substancje ma centralną rolę. (Żywe i substancje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Żywe i substancje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Żywe i substancje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Żywe i substancje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Żywe i substancje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Żywe i substancje",
+     "cecha Żywe i substancje",
+     "przykład Żywe i substancje",
+     "znaczenie Żywe i substancje",
+     "sprawdzenie Żywe i substancje"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l16": {
+   "pl": {
+    "title": "Bezpieczeństwo w lab",
+    "theory": "Przedmiot Chemia bada bezpieczeństwo w lab z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie bezpieczeństwo w lab, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny bezpieczeństwo w lab w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia bezpieczeństwo w lab w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Bezpieczeństwo w lab i jakie ma znaczenie w przedmiocie. (Bezpieczeństwo w lab)",
+     "Jakie są podstawowe cechy Bezpieczeństwo w lab które trzeba zapamiętać? (Bezpieczeństwo w lab)",
+     "Podaj konkretny przykład Bezpieczeństwo w lab w studiowaniu przedmiotu. (Bezpieczeństwo w lab)",
+     "Dlaczego Bezpieczeństwo w lab jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Bezpieczeństwo w lab)",
+     "Wskaż kluczowe terminy, którymi można opisać Bezpieczeństwo w lab i jego pojęcie. (Bezpieczeństwo w lab)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Bezpieczeństwo w lab w języku przedmiotu? (Bezpieczeństwo w lab)",
+     "Która z podanych zdań prawidłowo definiuje Bezpieczeństwo w lab? (Bezpieczeństwo w lab)",
+     "Jak aplikuje się Bezpieczeństwo w lab na konkretnym przykładzie studium? (Bezpieczeństwo w lab)",
+     "Jaki krok jest kluczowy pracując z Bezpieczeństwo w lab? (Bezpieczeństwo w lab)",
+     "Opisz w dwóch zdaniach, dlaczego Bezpieczeństwo w lab ma centralną rolę. (Bezpieczeństwo w lab)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Bezpieczeństwo w lab i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Bezpieczeństwo w lab do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Bezpieczeństwo w lab.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Bezpieczeństwo w lab i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Bezpieczeństwo w lab",
+     "cecha Bezpieczeństwo w lab",
+     "przykład Bezpieczeństwo w lab",
+     "znaczenie Bezpieczeństwo w lab",
+     "sprawdzenie Bezpieczeństwo w lab"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l17": {
+   "pl": {
+    "title": "Energia i transformacje",
+    "theory": "Przedmiot Chemia bada energia i transformacje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie energia i transformacje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny energia i transformacje w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia energia i transformacje w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Energia i transformacje i jakie ma znaczenie w przedmiocie. (Energia i transformacje)",
+     "Jakie są podstawowe cechy Energia i transformacje które trzeba zapamiętać? (Energia i transformacje)",
+     "Podaj konkretny przykład Energia i transformacje w studiowaniu przedmiotu. (Energia i transformacje)",
+     "Dlaczego Energia i transformacje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Energia i transformacje)",
+     "Wskaż kluczowe terminy, którymi można opisać Energia i transformacje i jego pojęcie. (Energia i transformacje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Energia i transformacje w języku przedmiotu? (Energia i transformacje)",
+     "Która z podanych zdań prawidłowo definiuje Energia i transformacje? (Energia i transformacje)",
+     "Jak aplikuje się Energia i transformacje na konkretnym przykładzie studium? (Energia i transformacje)",
+     "Jaki krok jest kluczowy pracując z Energia i transformacje? (Energia i transformacje)",
+     "Opisz w dwóch zdaniach, dlaczego Energia i transformacje ma centralną rolę. (Energia i transformacje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Energia i transformacje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Energia i transformacje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Energia i transformacje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Energia i transformacje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Energia i transformacje",
+     "cecha Energia i transformacje",
+     "przykład Energia i transformacje",
+     "znaczenie Energia i transformacje",
+     "sprawdzenie Energia i transformacje"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l18": {
+   "pl": {
+    "title": "Ciepło i temperatura",
+    "theory": "Przedmiot Chemia bada ciepło i temperatura z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ciepło i temperatura, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ciepło i temperatura w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ciepło i temperatura w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ciepło i temperatura i jakie ma znaczenie w przedmiocie. (Ciepło i temperatura)",
+     "Jakie są podstawowe cechy Ciepło i temperatura które trzeba zapamiętać? (Ciepło i temperatura)",
+     "Podaj konkretny przykład Ciepło i temperatura w studiowaniu przedmiotu. (Ciepło i temperatura)",
+     "Dlaczego Ciepło i temperatura jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ciepło i temperatura)",
+     "Wskaż kluczowe terminy, którymi można opisać Ciepło i temperatura i jego pojęcie. (Ciepło i temperatura)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ciepło i temperatura w języku przedmiotu? (Ciepło i temperatura)",
+     "Która z podanych zdań prawidłowo definiuje Ciepło i temperatura? (Ciepło i temperatura)",
+     "Jak aplikuje się Ciepło i temperatura na konkretnym przykładzie studium? (Ciepło i temperatura)",
+     "Jaki krok jest kluczowy pracując z Ciepło i temperatura? (Ciepło i temperatura)",
+     "Opisz w dwóch zdaniach, dlaczego Ciepło i temperatura ma centralną rolę. (Ciepło i temperatura)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ciepło i temperatura i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ciepło i temperatura do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ciepło i temperatura.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ciepło i temperatura i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ciepło i temperatura",
+     "cecha Ciepło i temperatura",
+     "przykład Ciepło i temperatura",
+     "znaczenie Ciepło i temperatura",
+     "sprawdzenie Ciepło i temperatura"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l19": {
+   "pl": {
+    "title": "Światło i kolory",
+    "theory": "Przedmiot Chemia bada światło i kolory z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie światło i kolory, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny światło i kolory w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia światło i kolory w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Światło i kolory i jakie ma znaczenie w przedmiocie. (Światło i kolory)",
+     "Jakie są podstawowe cechy Światło i kolory które trzeba zapamiętać? (Światło i kolory)",
+     "Podaj konkretny przykład Światło i kolory w studiowaniu przedmiotu. (Światło i kolory)",
+     "Dlaczego Światło i kolory jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Światło i kolory)",
+     "Wskaż kluczowe terminy, którymi można opisać Światło i kolory i jego pojęcie. (Światło i kolory)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Światło i kolory w języku przedmiotu? (Światło i kolory)",
+     "Która z podanych zdań prawidłowo definiuje Światło i kolory? (Światło i kolory)",
+     "Jak aplikuje się Światło i kolory na konkretnym przykładzie studium? (Światło i kolory)",
+     "Jaki krok jest kluczowy pracując z Światło i kolory? (Światło i kolory)",
+     "Opisz w dwóch zdaniach, dlaczego Światło i kolory ma centralną rolę. (Światło i kolory)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Światło i kolory i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Światło i kolory do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Światło i kolory.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Światło i kolory i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Światło i kolory",
+     "cecha Światło i kolory",
+     "przykład Światło i kolory",
+     "znaczenie Światło i kolory",
+     "sprawdzenie Światło i kolory"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l20": {
+   "pl": {
+    "title": "Dźwięk i fale",
+    "theory": "Przedmiot Chemia bada dźwięk i fale z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie dźwięk i fale, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny dźwięk i fale w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia dźwięk i fale w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Dźwięk i fale i jakie ma znaczenie w przedmiocie. (Dźwięk i fale)",
+     "Jakie są podstawowe cechy Dźwięk i fale które trzeba zapamiętać? (Dźwięk i fale)",
+     "Podaj konkretny przykład Dźwięk i fale w studiowaniu przedmiotu. (Dźwięk i fale)",
+     "Dlaczego Dźwięk i fale jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Dźwięk i fale)",
+     "Wskaż kluczowe terminy, którymi można opisać Dźwięk i fale i jego pojęcie. (Dźwięk i fale)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Dźwięk i fale w języku przedmiotu? (Dźwięk i fale)",
+     "Która z podanych zdań prawidłowo definiuje Dźwięk i fale? (Dźwięk i fale)",
+     "Jak aplikuje się Dźwięk i fale na konkretnym przykładzie studium? (Dźwięk i fale)",
+     "Jaki krok jest kluczowy pracując z Dźwięk i fale? (Dźwięk i fale)",
+     "Opisz w dwóch zdaniach, dlaczego Dźwięk i fale ma centralną rolę. (Dźwięk i fale)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Dźwięk i fale i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Dźwięk i fale do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Dźwięk i fale.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Dźwięk i fale i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Dźwięk i fale",
+     "cecha Dźwięk i fale",
+     "przykład Dźwięk i fale",
+     "znaczenie Dźwięk i fale",
+     "sprawdzenie Dźwięk i fale"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l21": {
+   "pl": {
+    "title": "Zmiany chemiczne",
+    "theory": "Przedmiot Chemia bada zmiany chemiczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie zmiany chemiczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny zmiany chemiczne w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia zmiany chemiczne w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Zmiany chemiczne i jakie ma znaczenie w przedmiocie. (Zmiany chemiczne)",
+     "Jakie są podstawowe cechy Zmiany chemiczne które trzeba zapamiętać? (Zmiany chemiczne)",
+     "Podaj konkretny przykład Zmiany chemiczne w studiowaniu przedmiotu. (Zmiany chemiczne)",
+     "Dlaczego Zmiany chemiczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Zmiany chemiczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Zmiany chemiczne i jego pojęcie. (Zmiany chemiczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Zmiany chemiczne w języku przedmiotu? (Zmiany chemiczne)",
+     "Która z podanych zdań prawidłowo definiuje Zmiany chemiczne? (Zmiany chemiczne)",
+     "Jak aplikuje się Zmiany chemiczne na konkretnym przykładzie studium? (Zmiany chemiczne)",
+     "Jaki krok jest kluczowy pracując z Zmiany chemiczne? (Zmiany chemiczne)",
+     "Opisz w dwóch zdaniach, dlaczego Zmiany chemiczne ma centralną rolę. (Zmiany chemiczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Zmiany chemiczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Zmiany chemiczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Zmiany chemiczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Zmiany chemiczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Zmiany chemiczne",
+     "cecha Zmiany chemiczne",
+     "przykład Zmiany chemiczne",
+     "znaczenie Zmiany chemiczne",
+     "sprawdzenie Zmiany chemiczne"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l22": {
+   "pl": {
+    "title": "Ochrona środowiska",
+    "theory": "Przedmiot Chemia bada ochrona środowiska z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ochrona środowiska, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ochrona środowiska w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ochrona środowiska w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ochrona środowiska i jakie ma znaczenie w przedmiocie. (Ochrona środowiska)",
+     "Jakie są podstawowe cechy Ochrona środowiska które trzeba zapamiętać? (Ochrona środowiska)",
+     "Podaj konkretny przykład Ochrona środowiska w studiowaniu przedmiotu. (Ochrona środowiska)",
+     "Dlaczego Ochrona środowiska jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ochrona środowiska)",
+     "Wskaż kluczowe terminy, którymi można opisać Ochrona środowiska i jego pojęcie. (Ochrona środowiska)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ochrona środowiska w języku przedmiotu? (Ochrona środowiska)",
+     "Która z podanych zdań prawidłowo definiuje Ochrona środowiska? (Ochrona środowiska)",
+     "Jak aplikuje się Ochrona środowiska na konkretnym przykładzie studium? (Ochrona środowiska)",
+     "Jaki krok jest kluczowy pracując z Ochrona środowiska? (Ochrona środowiska)",
+     "Opisz w dwóch zdaniach, dlaczego Ochrona środowiska ma centralną rolę. (Ochrona środowiska)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ochrona środowiska i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ochrona środowiska do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ochrona środowiska.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ochrona środowiska i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ochrona środowiska",
+     "cecha Ochrona środowiska",
+     "przykład Ochrona środowiska",
+     "znaczenie Ochrona środowiska",
+     "sprawdzenie Ochrona środowiska"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l23": {
+   "pl": {
+    "title": "Respektowanie",
+    "theory": "Przedmiot Chemia bada respektowanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie respektowanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny respektowanie w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia respektowanie w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Respektowanie i jakie ma znaczenie w przedmiocie. (Respektowanie)",
+     "Jakie są podstawowe cechy Respektowanie które trzeba zapamiętać? (Respektowanie)",
+     "Podaj konkretny przykład Respektowanie w studiowaniu przedmiotu. (Respektowanie)",
+     "Dlaczego Respektowanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Respektowanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Respektowanie i jego pojęcie. (Respektowanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Respektowanie w języku przedmiotu? (Respektowanie)",
+     "Która z podanych zdań prawidłowo definiuje Respektowanie? (Respektowanie)",
+     "Jak aplikuje się Respektowanie na konkretnym przykładzie studium? (Respektowanie)",
+     "Jaki krok jest kluczowy pracując z Respektowanie? (Respektowanie)",
+     "Opisz w dwóch zdaniach, dlaczego Respektowanie ma centralną rolę. (Respektowanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Respektowanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Respektowanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Respektowanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Respektowanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Respektowanie",
+     "cecha Respektowanie",
+     "przykład Respektowanie",
+     "znaczenie Respektowanie",
+     "sprawdzenie Respektowanie"
+    ]
+   }
+  },
+  "eu-year-pl-beginner-ii-l24": {
+   "pl": {
+    "title": "Badanie proste",
+    "theory": "Przedmiot Chemia bada badanie proste z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie badanie proste, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny badanie proste w Chemia pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia badanie proste w Chemia. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Badanie proste i jakie ma znaczenie w przedmiocie. (Badanie proste)",
+     "Jakie są podstawowe cechy Badanie proste które trzeba zapamiętać? (Badanie proste)",
+     "Podaj konkretny przykład Badanie proste w studiowaniu przedmiotu. (Badanie proste)",
+     "Dlaczego Badanie proste jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Badanie proste)",
+     "Wskaż kluczowe terminy, którymi można opisać Badanie proste i jego pojęcie. (Badanie proste)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Badanie proste w języku przedmiotu? (Badanie proste)",
+     "Która z podanych zdań prawidłowo definiuje Badanie proste? (Badanie proste)",
+     "Jak aplikuje się Badanie proste na konkretnym przykładzie studium? (Badanie proste)",
+     "Jaki krok jest kluczowy pracując z Badanie proste? (Badanie proste)",
+     "Opisz w dwóch zdaniach, dlaczego Badanie proste ma centralną rolę. (Badanie proste)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Badanie proste i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Badanie proste do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Badanie proste.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Badanie proste i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Badanie proste",
+     "cecha Badanie proste",
+     "przykład Badanie proste",
+     "znaczenie Badanie proste",
+     "sprawdzenie Badanie proste"
+    ]
+   }
+  }
+ }
+}

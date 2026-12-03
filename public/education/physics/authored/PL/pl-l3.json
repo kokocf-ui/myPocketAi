@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "PL",
+ "stage": "medium",
+ "grade": "L3",
+ "version": "086d04abc6c5cac0e5f26f04bed81700f2a0e25e7ac2a6e3ae568d87da9a3955",
+ "source": "https://www.gov.pl/web/men/podstawa-programowa",
+ "sourceTitle": "MEN podstawa programowa kształcenia ogólnego (2026): Fizyka",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "pl",
+ "labels": [
+  "Ćwiczenie oryginalne · Polska · Fizyka · rok liceum 3",
+  "Uczmy się",
+  "Przykład oryginalny",
+  "Wyjaśnienie",
+  "Ćwiczenia",
+  "Sprawdzenie",
+  "Ćwiczenie oryginalne według podstawy programowej, nie jest egzamin urzędowy ani tekst skopiowany z książki.",
+  "Jeśli nie zrozumiałeś: krok po kroku",
+  "Rozwiązania (sprawdź tylko po zakończeniu)"
+ ],
+ "units": [
+  {
+   "title": "Mechanika",
+   "keys": [
+    "eu-year-pl-medium-l3-l01",
+    "eu-year-pl-medium-l3-l02",
+    "eu-year-pl-medium-l3-l03",
+    "eu-year-pl-medium-l3-l04",
+    "eu-year-pl-medium-l3-l05",
+    "eu-year-pl-medium-l3-l06",
+    "eu-year-pl-medium-l3-l07",
+    "eu-year-pl-medium-l3-l08"
+   ]
+  },
+  {
+   "title": "Płyny i ciepło",
+   "keys": [
+    "eu-year-pl-medium-l3-l09",
+    "eu-year-pl-medium-l3-l10",
+    "eu-year-pl-medium-l3-l11",
+    "eu-year-pl-medium-l3-l12",
+    "eu-year-pl-medium-l3-l13",
+    "eu-year-pl-medium-l3-l14",
+    "eu-year-pl-medium-l3-l15",
+    "eu-year-pl-medium-l3-l16"
+   ]
+  },
+  {
+   "title": "Elektryczność i magnetyzm",
+   "keys": [
+    "eu-year-pl-medium-l3-l17",
+    "eu-year-pl-medium-l3-l18",
+    "eu-year-pl-medium-l3-l19",
+    "eu-year-pl-medium-l3-l20",
+    "eu-year-pl-medium-l3-l21",
+    "eu-year-pl-medium-l3-l22",
+    "eu-year-pl-medium-l3-l23",
+    "eu-year-pl-medium-l3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-pl-medium-l3-l01": {
+   "pl": {
+    "title": "Wielkości fizyczne",
+    "theory": "Przedmiot Fizyka bada wielkości fizyczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie wielkości fizyczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny wielkości fizyczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia wielkości fizyczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Wielkości fizyczne i jakie ma znaczenie w przedmiocie. (Wielkości fizyczne)",
+     "Jakie są podstawowe cechy Wielkości fizyczne które trzeba zapamiętać? (Wielkości fizyczne)",
+     "Podaj konkretny przykład Wielkości fizyczne w studiowaniu przedmiotu. (Wielkości fizyczne)",
+     "Dlaczego Wielkości fizyczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Wielkości fizyczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Wielkości fizyczne i jego pojęcie. (Wielkości fizyczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Wielkości fizyczne w języku przedmiotu? (Wielkości fizyczne)",
+     "Która z podanych zdań prawidłowo definiuje Wielkości fizyczne? (Wielkości fizyczne)",
+     "Jak aplikuje się Wielkości fizyczne na konkretnym przykładzie studium? (Wielkości fizyczne)",
+     "Jaki krok jest kluczowy pracując z Wielkości fizyczne? (Wielkości fizyczne)",
+     "Opisz w dwóch zdaniach, dlaczego Wielkości fizyczne ma centralną rolę. (Wielkości fizyczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Wielkości fizyczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Wielkości fizyczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Wielkości fizyczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Wielkości fizyczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Wielkości fizyczne",
+     "cecha Wielkości fizyczne",
+     "przykład Wielkości fizyczne",
+     "znaczenie Wielkości fizyczne",
+     "sprawdzenie Wielkości fizyczne"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l02": {
+   "pl": {
+    "title": "Ruch i prędkość",
+    "theory": "Przedmiot Fizyka bada ruch i prędkość z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ruch i prędkość, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ruch i prędkość w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ruch i prędkość w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ruch i prędkość i jakie ma znaczenie w przedmiocie. (Ruch i prędkość)",
+     "Jakie są podstawowe cechy Ruch i prędkość które trzeba zapamiętać? (Ruch i prędkość)",
+     "Podaj konkretny przykład Ruch i prędkość w studiowaniu przedmiotu. (Ruch i prędkość)",
+     "Dlaczego Ruch i prędkość jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ruch i prędkość)",
+     "Wskaż kluczowe terminy, którymi można opisać Ruch i prędkość i jego pojęcie. (Ruch i prędkość)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ruch i prędkość w języku przedmiotu? (Ruch i prędkość)",
+     "Która z podanych zdań prawidłowo definiuje Ruch i prędkość? (Ruch i prędkość)",
+     "Jak aplikuje się Ruch i prędkość na konkretnym przykładzie studium? (Ruch i prędkość)",
+     "Jaki krok jest kluczowy pracując z Ruch i prędkość? (Ruch i prędkość)",
+     "Opisz w dwóch zdaniach, dlaczego Ruch i prędkość ma centralną rolę. (Ruch i prędkość)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ruch i prędkość i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ruch i prędkość do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ruch i prędkość.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ruch i prędkość i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ruch i prędkość",
+     "cecha Ruch i prędkość",
+     "przykład Ruch i prędkość",
+     "znaczenie Ruch i prędkość",
+     "sprawdzenie Ruch i prędkość"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l03": {
+   "pl": {
+    "title": "Siły i dynamika",
+    "theory": "Przedmiot Fizyka bada siły i dynamika z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie siły i dynamika, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny siły i dynamika w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia siły i dynamika w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Siły i dynamika i jakie ma znaczenie w przedmiocie. (Siły i dynamika)",
+     "Jakie są podstawowe cechy Siły i dynamika które trzeba zapamiętać? (Siły i dynamika)",
+     "Podaj konkretny przykład Siły i dynamika w studiowaniu przedmiotu. (Siły i dynamika)",
+     "Dlaczego Siły i dynamika jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Siły i dynamika)",
+     "Wskaż kluczowe terminy, którymi można opisać Siły i dynamika i jego pojęcie. (Siły i dynamika)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Siły i dynamika w języku przedmiotu? (Siły i dynamika)",
+     "Która z podanych zdań prawidłowo definiuje Siły i dynamika? (Siły i dynamika)",
+     "Jak aplikuje się Siły i dynamika na konkretnym przykładzie studium? (Siły i dynamika)",
+     "Jaki krok jest kluczowy pracując z Siły i dynamika? (Siły i dynamika)",
+     "Opisz w dwóch zdaniach, dlaczego Siły i dynamika ma centralną rolę. (Siły i dynamika)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Siły i dynamika i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Siły i dynamika do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Siły i dynamika.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Siły i dynamika i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Siły i dynamika",
+     "cecha Siły i dynamika",
+     "przykład Siły i dynamika",
+     "znaczenie Siły i dynamika",
+     "sprawdzenie Siły i dynamika"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l04": {
+   "pl": {
+    "title": "Grawitacja uniwersalna",
+    "theory": "Przedmiot Fizyka bada grawitacja uniwersalna z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie grawitacja uniwersalna, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny grawitacja uniwersalna w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia grawitacja uniwersalna w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Grawitacja uniwersalna i jakie ma znaczenie w przedmiocie. (Grawitacja uniwersalna)",
+     "Jakie są podstawowe cechy Grawitacja uniwersalna które trzeba zapamiętać? (Grawitacja uniwersalna)",
+     "Podaj konkretny przykład Grawitacja uniwersalna w studiowaniu przedmiotu. (Grawitacja uniwersalna)",
+     "Dlaczego Grawitacja uniwersalna jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Grawitacja uniwersalna)",
+     "Wskaż kluczowe terminy, którymi można opisać Grawitacja uniwersalna i jego pojęcie. (Grawitacja uniwersalna)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Grawitacja uniwersalna w języku przedmiotu? (Grawitacja uniwersalna)",
+     "Która z podanych zdań prawidłowo definiuje Grawitacja uniwersalna? (Grawitacja uniwersalna)",
+     "Jak aplikuje się Grawitacja uniwersalna na konkretnym przykładzie studium? (Grawitacja uniwersalna)",
+     "Jaki krok jest kluczowy pracując z Grawitacja uniwersalna? (Grawitacja uniwersalna)",
+     "Opisz w dwóch zdaniach, dlaczego Grawitacja uniwersalna ma centralną rolę. (Grawitacja uniwersalna)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Grawitacja uniwersalna i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Grawitacja uniwersalna do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Grawitacja uniwersalna.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Grawitacja uniwersalna i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Grawitacja uniwersalna",
+     "cecha Grawitacja uniwersalna",
+     "przykład Grawitacja uniwersalna",
+     "znaczenie Grawitacja uniwersalna",
+     "sprawdzenie Grawitacja uniwersalna"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l05": {
+   "pl": {
+    "title": "Impuls i zachowanie",
+    "theory": "Przedmiot Fizyka bada impuls i zachowanie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie impuls i zachowanie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny impuls i zachowanie w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia impuls i zachowanie w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Impuls i zachowanie i jakie ma znaczenie w przedmiocie. (Impuls i zachowanie)",
+     "Jakie są podstawowe cechy Impuls i zachowanie które trzeba zapamiętać? (Impuls i zachowanie)",
+     "Podaj konkretny przykład Impuls i zachowanie w studiowaniu przedmiotu. (Impuls i zachowanie)",
+     "Dlaczego Impuls i zachowanie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Impuls i zachowanie)",
+     "Wskaż kluczowe terminy, którymi można opisać Impuls i zachowanie i jego pojęcie. (Impuls i zachowanie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Impuls i zachowanie w języku przedmiotu? (Impuls i zachowanie)",
+     "Która z podanych zdań prawidłowo definiuje Impuls i zachowanie? (Impuls i zachowanie)",
+     "Jak aplikuje się Impuls i zachowanie na konkretnym przykładzie studium? (Impuls i zachowanie)",
+     "Jaki krok jest kluczowy pracując z Impuls i zachowanie? (Impuls i zachowanie)",
+     "Opisz w dwóch zdaniach, dlaczego Impuls i zachowanie ma centralną rolę. (Impuls i zachowanie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Impuls i zachowanie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Impuls i zachowanie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Impuls i zachowanie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Impuls i zachowanie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Impuls i zachowanie",
+     "cecha Impuls i zachowanie",
+     "przykład Impuls i zachowanie",
+     "znaczenie Impuls i zachowanie",
+     "sprawdzenie Impuls i zachowanie"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l06": {
+   "pl": {
+    "title": "Praca i energia",
+    "theory": "Przedmiot Fizyka bada praca i energia z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie praca i energia, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny praca i energia w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia praca i energia w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Praca i energia i jakie ma znaczenie w przedmiocie. (Praca i energia)",
+     "Jakie są podstawowe cechy Praca i energia które trzeba zapamiętać? (Praca i energia)",
+     "Podaj konkretny przykład Praca i energia w studiowaniu przedmiotu. (Praca i energia)",
+     "Dlaczego Praca i energia jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Praca i energia)",
+     "Wskaż kluczowe terminy, którymi można opisać Praca i energia i jego pojęcie. (Praca i energia)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Praca i energia w języku przedmiotu? (Praca i energia)",
+     "Która z podanych zdań prawidłowo definiuje Praca i energia? (Praca i energia)",
+     "Jak aplikuje się Praca i energia na konkretnym przykładzie studium? (Praca i energia)",
+     "Jaki krok jest kluczowy pracując z Praca i energia? (Praca i energia)",
+     "Opisz w dwóch zdaniach, dlaczego Praca i energia ma centralną rolę. (Praca i energia)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Praca i energia i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Praca i energia do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Praca i energia.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Praca i energia i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Praca i energia",
+     "cecha Praca i energia",
+     "przykład Praca i energia",
+     "znaczenie Praca i energia",
+     "sprawdzenie Praca i energia"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l07": {
+   "pl": {
+    "title": "Ruch obrotowy",
+    "theory": "Przedmiot Fizyka bada ruch obrotowy z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ruch obrotowy, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ruch obrotowy w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ruch obrotowy w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ruch obrotowy i jakie ma znaczenie w przedmiocie. (Ruch obrotowy)",
+     "Jakie są podstawowe cechy Ruch obrotowy które trzeba zapamiętać? (Ruch obrotowy)",
+     "Podaj konkretny przykład Ruch obrotowy w studiowaniu przedmiotu. (Ruch obrotowy)",
+     "Dlaczego Ruch obrotowy jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ruch obrotowy)",
+     "Wskaż kluczowe terminy, którymi można opisać Ruch obrotowy i jego pojęcie. (Ruch obrotowy)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ruch obrotowy w języku przedmiotu? (Ruch obrotowy)",
+     "Która z podanych zdań prawidłowo definiuje Ruch obrotowy? (Ruch obrotowy)",
+     "Jak aplikuje się Ruch obrotowy na konkretnym przykładzie studium? (Ruch obrotowy)",
+     "Jaki krok jest kluczowy pracując z Ruch obrotowy? (Ruch obrotowy)",
+     "Opisz w dwóch zdaniach, dlaczego Ruch obrotowy ma centralną rolę. (Ruch obrotowy)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ruch obrotowy i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ruch obrotowy do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ruch obrotowy.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ruch obrotowy i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ruch obrotowy",
+     "cecha Ruch obrotowy",
+     "przykład Ruch obrotowy",
+     "znaczenie Ruch obrotowy",
+     "sprawdzenie Ruch obrotowy"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l08": {
+   "pl": {
+    "title": "Mechanika cząsteczki",
+    "theory": "Przedmiot Fizyka bada mechanika cząsteczki z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie mechanika cząsteczki, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny mechanika cząsteczki w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia mechanika cząsteczki w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Mechanika cząsteczki i jakie ma znaczenie w przedmiocie. (Mechanika cząsteczki)",
+     "Jakie są podstawowe cechy Mechanika cząsteczki które trzeba zapamiętać? (Mechanika cząsteczki)",
+     "Podaj konkretny przykład Mechanika cząsteczki w studiowaniu przedmiotu. (Mechanika cząsteczki)",
+     "Dlaczego Mechanika cząsteczki jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Mechanika cząsteczki)",
+     "Wskaż kluczowe terminy, którymi można opisać Mechanika cząsteczki i jego pojęcie. (Mechanika cząsteczki)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Mechanika cząsteczki w języku przedmiotu? (Mechanika cząsteczki)",
+     "Która z podanych zdań prawidłowo definiuje Mechanika cząsteczki? (Mechanika cząsteczki)",
+     "Jak aplikuje się Mechanika cząsteczki na konkretnym przykładzie studium? (Mechanika cząsteczki)",
+     "Jaki krok jest kluczowy pracując z Mechanika cząsteczki? (Mechanika cząsteczki)",
+     "Opisz w dwóch zdaniach, dlaczego Mechanika cząsteczki ma centralną rolę. (Mechanika cząsteczki)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Mechanika cząsteczki i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Mechanika cząsteczki do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Mechanika cząsteczki.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Mechanika cząsteczki i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Mechanika cząsteczki",
+     "cecha Mechanika cząsteczki",
+     "przykład Mechanika cząsteczki",
+     "znaczenie Mechanika cząsteczki",
+     "sprawdzenie Mechanika cząsteczki"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l09": {
+   "pl": {
+    "title": "Płyny i ciśnienie",
+    "theory": "Przedmiot Fizyka bada płyny i ciśnienie z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie płyny i ciśnienie, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny płyny i ciśnienie w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia płyny i ciśnienie w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Płyny i ciśnienie i jakie ma znaczenie w przedmiocie. (Płyny i ciśnienie)",
+     "Jakie są podstawowe cechy Płyny i ciśnienie które trzeba zapamiętać? (Płyny i ciśnienie)",
+     "Podaj konkretny przykład Płyny i ciśnienie w studiowaniu przedmiotu. (Płyny i ciśnienie)",
+     "Dlaczego Płyny i ciśnienie jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Płyny i ciśnienie)",
+     "Wskaż kluczowe terminy, którymi można opisać Płyny i ciśnienie i jego pojęcie. (Płyny i ciśnienie)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Płyny i ciśnienie w języku przedmiotu? (Płyny i ciśnienie)",
+     "Która z podanych zdań prawidłowo definiuje Płyny i ciśnienie? (Płyny i ciśnienie)",
+     "Jak aplikuje się Płyny i ciśnienie na konkretnym przykładzie studium? (Płyny i ciśnienie)",
+     "Jaki krok jest kluczowy pracując z Płyny i ciśnienie? (Płyny i ciśnienie)",
+     "Opisz w dwóch zdaniach, dlaczego Płyny i ciśnienie ma centralną rolę. (Płyny i ciśnienie)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Płyny i ciśnienie i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Płyny i ciśnienie do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Płyny i ciśnienie.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Płyny i ciśnienie i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Płyny i ciśnienie",
+     "cecha Płyny i ciśnienie",
+     "przykład Płyny i ciśnienie",
+     "znaczenie Płyny i ciśnienie",
+     "sprawdzenie Płyny i ciśnienie"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l10": {
+   "pl": {
+    "title": "Hydrostatyka",
+    "theory": "Przedmiot Fizyka bada hydrostatyka z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie hydrostatyka, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny hydrostatyka w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia hydrostatyka w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Hydrostatyka i jakie ma znaczenie w przedmiocie. (Hydrostatyka)",
+     "Jakie są podstawowe cechy Hydrostatyka które trzeba zapamiętać? (Hydrostatyka)",
+     "Podaj konkretny przykład Hydrostatyka w studiowaniu przedmiotu. (Hydrostatyka)",
+     "Dlaczego Hydrostatyka jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Hydrostatyka)",
+     "Wskaż kluczowe terminy, którymi można opisać Hydrostatyka i jego pojęcie. (Hydrostatyka)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Hydrostatyka w języku przedmiotu? (Hydrostatyka)",
+     "Która z podanych zdań prawidłowo definiuje Hydrostatyka? (Hydrostatyka)",
+     "Jak aplikuje się Hydrostatyka na konkretnym przykładzie studium? (Hydrostatyka)",
+     "Jaki krok jest kluczowy pracując z Hydrostatyka? (Hydrostatyka)",
+     "Opisz w dwóch zdaniach, dlaczego Hydrostatyka ma centralną rolę. (Hydrostatyka)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Hydrostatyka i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Hydrostatyka do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Hydrostatyka.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Hydrostatyka i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Hydrostatyka",
+     "cecha Hydrostatyka",
+     "przykład Hydrostatyka",
+     "znaczenie Hydrostatyka",
+     "sprawdzenie Hydrostatyka"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l11": {
+   "pl": {
+    "title": "Ciepło i temperatura",
+    "theory": "Przedmiot Fizyka bada ciepło i temperatura z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie ciepło i temperatura, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny ciepło i temperatura w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia ciepło i temperatura w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Ciepło i temperatura i jakie ma znaczenie w przedmiocie. (Ciepło i temperatura)",
+     "Jakie są podstawowe cechy Ciepło i temperatura które trzeba zapamiętać? (Ciepło i temperatura)",
+     "Podaj konkretny przykład Ciepło i temperatura w studiowaniu przedmiotu. (Ciepło i temperatura)",
+     "Dlaczego Ciepło i temperatura jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Ciepło i temperatura)",
+     "Wskaż kluczowe terminy, którymi można opisać Ciepło i temperatura i jego pojęcie. (Ciepło i temperatura)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Ciepło i temperatura w języku przedmiotu? (Ciepło i temperatura)",
+     "Która z podanych zdań prawidłowo definiuje Ciepło i temperatura? (Ciepło i temperatura)",
+     "Jak aplikuje się Ciepło i temperatura na konkretnym przykładzie studium? (Ciepło i temperatura)",
+     "Jaki krok jest kluczowy pracując z Ciepło i temperatura? (Ciepło i temperatura)",
+     "Opisz w dwóch zdaniach, dlaczego Ciepło i temperatura ma centralną rolę. (Ciepło i temperatura)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Ciepło i temperatura i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Ciepło i temperatura do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Ciepło i temperatura.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Ciepło i temperatura i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Ciepło i temperatura",
+     "cecha Ciepło i temperatura",
+     "przykład Ciepło i temperatura",
+     "znaczenie Ciepło i temperatura",
+     "sprawdzenie Ciepło i temperatura"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l12": {
+   "pl": {
+    "title": "Termodynamika",
+    "theory": "Przedmiot Fizyka bada termodynamika z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie termodynamika, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny termodynamika w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia termodynamika w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Termodynamika i jakie ma znaczenie w przedmiocie. (Termodynamika)",
+     "Jakie są podstawowe cechy Termodynamika które trzeba zapamiętać? (Termodynamika)",
+     "Podaj konkretny przykład Termodynamika w studiowaniu przedmiotu. (Termodynamika)",
+     "Dlaczego Termodynamika jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Termodynamika)",
+     "Wskaż kluczowe terminy, którymi można opisać Termodynamika i jego pojęcie. (Termodynamika)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Termodynamika w języku przedmiotu? (Termodynamika)",
+     "Która z podanych zdań prawidłowo definiuje Termodynamika? (Termodynamika)",
+     "Jak aplikuje się Termodynamika na konkretnym przykładzie studium? (Termodynamika)",
+     "Jaki krok jest kluczowy pracując z Termodynamika? (Termodynamika)",
+     "Opisz w dwóch zdaniach, dlaczego Termodynamika ma centralną rolę. (Termodynamika)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Termodynamika i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Termodynamika do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Termodynamika.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Termodynamika i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Termodynamika",
+     "cecha Termodynamika",
+     "przykład Termodynamika",
+     "znaczenie Termodynamika",
+     "sprawdzenie Termodynamika"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l13": {
+   "pl": {
+    "title": "Gazy idealne",
+    "theory": "Przedmiot Fizyka bada gazy idealne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie gazy idealne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny gazy idealne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia gazy idealne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Gazy idealne i jakie ma znaczenie w przedmiocie. (Gazy idealne)",
+     "Jakie są podstawowe cechy Gazy idealne które trzeba zapamiętać? (Gazy idealne)",
+     "Podaj konkretny przykład Gazy idealne w studiowaniu przedmiotu. (Gazy idealne)",
+     "Dlaczego Gazy idealne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Gazy idealne)",
+     "Wskaż kluczowe terminy, którymi można opisać Gazy idealne i jego pojęcie. (Gazy idealne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Gazy idealne w języku przedmiotu? (Gazy idealne)",
+     "Która z podanych zdań prawidłowo definiuje Gazy idealne? (Gazy idealne)",
+     "Jak aplikuje się Gazy idealne na konkretnym przykładzie studium? (Gazy idealne)",
+     "Jaki krok jest kluczowy pracując z Gazy idealne? (Gazy idealne)",
+     "Opisz w dwóch zdaniach, dlaczego Gazy idealne ma centralną rolę. (Gazy idealne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Gazy idealne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Gazy idealne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Gazy idealne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Gazy idealne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Gazy idealne",
+     "cecha Gazy idealne",
+     "przykład Gazy idealne",
+     "znaczenie Gazy idealne",
+     "sprawdzenie Gazy idealne"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l14": {
+   "pl": {
+    "title": "Przenoszenie ciepła",
+    "theory": "Przedmiot Fizyka bada przenoszenie ciepła z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie przenoszenie ciepła, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny przenoszenie ciepła w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia przenoszenie ciepła w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Przenoszenie ciepła i jakie ma znaczenie w przedmiocie. (Przenoszenie ciepła)",
+     "Jakie są podstawowe cechy Przenoszenie ciepła które trzeba zapamiętać? (Przenoszenie ciepła)",
+     "Podaj konkretny przykład Przenoszenie ciepła w studiowaniu przedmiotu. (Przenoszenie ciepła)",
+     "Dlaczego Przenoszenie ciepła jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Przenoszenie ciepła)",
+     "Wskaż kluczowe terminy, którymi można opisać Przenoszenie ciepła i jego pojęcie. (Przenoszenie ciepła)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Przenoszenie ciepła w języku przedmiotu? (Przenoszenie ciepła)",
+     "Która z podanych zdań prawidłowo definiuje Przenoszenie ciepła? (Przenoszenie ciepła)",
+     "Jak aplikuje się Przenoszenie ciepła na konkretnym przykładzie studium? (Przenoszenie ciepła)",
+     "Jaki krok jest kluczowy pracując z Przenoszenie ciepła? (Przenoszenie ciepła)",
+     "Opisz w dwóch zdaniach, dlaczego Przenoszenie ciepła ma centralną rolę. (Przenoszenie ciepła)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Przenoszenie ciepła i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Przenoszenie ciepła do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Przenoszenie ciepła.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Przenoszenie ciepła i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Przenoszenie ciepła",
+     "cecha Przenoszenie ciepła",
+     "przykład Przenoszenie ciepła",
+     "znaczenie Przenoszenie ciepła",
+     "sprawdzenie Przenoszenie ciepła"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l15": {
+   "pl": {
+    "title": "Transformacje",
+    "theory": "Przedmiot Fizyka bada transformacje z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie transformacje, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny transformacje w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia transformacje w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Transformacje i jakie ma znaczenie w przedmiocie. (Transformacje)",
+     "Jakie są podstawowe cechy Transformacje które trzeba zapamiętać? (Transformacje)",
+     "Podaj konkretny przykład Transformacje w studiowaniu przedmiotu. (Transformacje)",
+     "Dlaczego Transformacje jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Transformacje)",
+     "Wskaż kluczowe terminy, którymi można opisać Transformacje i jego pojęcie. (Transformacje)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Transformacje w języku przedmiotu? (Transformacje)",
+     "Która z podanych zdań prawidłowo definiuje Transformacje? (Transformacje)",
+     "Jak aplikuje się Transformacje na konkretnym przykładzie studium? (Transformacje)",
+     "Jaki krok jest kluczowy pracując z Transformacje? (Transformacje)",
+     "Opisz w dwóch zdaniach, dlaczego Transformacje ma centralną rolę. (Transformacje)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Transformacje i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Transformacje do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Transformacje.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Transformacje i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Transformacje",
+     "cecha Transformacje",
+     "przykład Transformacje",
+     "znaczenie Transformacje",
+     "sprawdzenie Transformacje"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l16": {
+   "pl": {
+    "title": "Termodynamika zastosowana",
+    "theory": "Przedmiot Fizyka bada termodynamika zastosowana z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie termodynamika zastosowana, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny termodynamika zastosowana w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia termodynamika zastosowana w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Termodynamika zastosowana i jakie ma znaczenie w przedmiocie. (Termodynamika zastosowana)",
+     "Jakie są podstawowe cechy Termodynamika zastosowana które trzeba zapamiętać? (Termodynamika zastosowana)",
+     "Podaj konkretny przykład Termodynamika zastosowana w studiowaniu przedmiotu. (Termodynamika zastosowana)",
+     "Dlaczego Termodynamika zastosowana jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Termodynamika zastosowana)",
+     "Wskaż kluczowe terminy, którymi można opisać Termodynamika zastosowana i jego pojęcie. (Termodynamika zastosowana)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Termodynamika zastosowana w języku przedmiotu? (Termodynamika zastosowana)",
+     "Która z podanych zdań prawidłowo definiuje Termodynamika zastosowana? (Termodynamika zastosowana)",
+     "Jak aplikuje się Termodynamika zastosowana na konkretnym przykładzie studium? (Termodynamika zastosowana)",
+     "Jaki krok jest kluczowy pracując z Termodynamika zastosowana? (Termodynamika zastosowana)",
+     "Opisz w dwóch zdaniach, dlaczego Termodynamika zastosowana ma centralną rolę. (Termodynamika zastosowana)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Termodynamika zastosowana i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Termodynamika zastosowana do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Termodynamika zastosowana.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Termodynamika zastosowana i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Termodynamika zastosowana",
+     "cecha Termodynamika zastosowana",
+     "przykład Termodynamika zastosowana",
+     "znaczenie Termodynamika zastosowana",
+     "sprawdzenie Termodynamika zastosowana"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l17": {
+   "pl": {
+    "title": "Pole elektryczne",
+    "theory": "Przedmiot Fizyka bada pole elektryczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pole elektryczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pole elektryczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pole elektryczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pole elektryczne i jakie ma znaczenie w przedmiocie. (Pole elektryczne)",
+     "Jakie są podstawowe cechy Pole elektryczne które trzeba zapamiętać? (Pole elektryczne)",
+     "Podaj konkretny przykład Pole elektryczne w studiowaniu przedmiotu. (Pole elektryczne)",
+     "Dlaczego Pole elektryczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pole elektryczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Pole elektryczne i jego pojęcie. (Pole elektryczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pole elektryczne w języku przedmiotu? (Pole elektryczne)",
+     "Która z podanych zdań prawidłowo definiuje Pole elektryczne? (Pole elektryczne)",
+     "Jak aplikuje się Pole elektryczne na konkretnym przykładzie studium? (Pole elektryczne)",
+     "Jaki krok jest kluczowy pracując z Pole elektryczne? (Pole elektryczne)",
+     "Opisz w dwóch zdaniach, dlaczego Pole elektryczne ma centralną rolę. (Pole elektryczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pole elektryczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pole elektryczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pole elektryczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pole elektryczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pole elektryczne",
+     "cecha Pole elektryczne",
+     "przykład Pole elektryczne",
+     "znaczenie Pole elektryczne",
+     "sprawdzenie Pole elektryczne"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l18": {
+   "pl": {
+    "title": "Potencjał i pojemność",
+    "theory": "Przedmiot Fizyka bada potencjał i pojemność z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie potencjał i pojemność, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny potencjał i pojemność w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia potencjał i pojemność w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Potencjał i pojemność i jakie ma znaczenie w przedmiocie. (Potencjał i pojemność)",
+     "Jakie są podstawowe cechy Potencjał i pojemność które trzeba zapamiętać? (Potencjał i pojemność)",
+     "Podaj konkretny przykład Potencjał i pojemność w studiowaniu przedmiotu. (Potencjał i pojemność)",
+     "Dlaczego Potencjał i pojemność jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Potencjał i pojemność)",
+     "Wskaż kluczowe terminy, którymi można opisać Potencjał i pojemność i jego pojęcie. (Potencjał i pojemność)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Potencjał i pojemność w języku przedmiotu? (Potencjał i pojemność)",
+     "Która z podanych zdań prawidłowo definiuje Potencjał i pojemność? (Potencjał i pojemność)",
+     "Jak aplikuje się Potencjał i pojemność na konkretnym przykładzie studium? (Potencjał i pojemność)",
+     "Jaki krok jest kluczowy pracując z Potencjał i pojemność? (Potencjał i pojemność)",
+     "Opisz w dwóch zdaniach, dlaczego Potencjał i pojemność ma centralną rolę. (Potencjał i pojemność)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Potencjał i pojemność i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Potencjał i pojemność do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Potencjał i pojemność.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Potencjał i pojemność i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Potencjał i pojemność",
+     "cecha Potencjał i pojemność",
+     "przykład Potencjał i pojemność",
+     "znaczenie Potencjał i pojemność",
+     "sprawdzenie Potencjał i pojemność"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l19": {
+   "pl": {
+    "title": "Prąd i rezystancja",
+    "theory": "Przedmiot Fizyka bada prąd i rezystancja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie prąd i rezystancja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny prąd i rezystancja w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia prąd i rezystancja w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Prąd i rezystancja i jakie ma znaczenie w przedmiocie. (Prąd i rezystancja)",
+     "Jakie są podstawowe cechy Prąd i rezystancja które trzeba zapamiętać? (Prąd i rezystancja)",
+     "Podaj konkretny przykład Prąd i rezystancja w studiowaniu przedmiotu. (Prąd i rezystancja)",
+     "Dlaczego Prąd i rezystancja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Prąd i rezystancja)",
+     "Wskaż kluczowe terminy, którymi można opisać Prąd i rezystancja i jego pojęcie. (Prąd i rezystancja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Prąd i rezystancja w języku przedmiotu? (Prąd i rezystancja)",
+     "Która z podanych zdań prawidłowo definiuje Prąd i rezystancja? (Prąd i rezystancja)",
+     "Jak aplikuje się Prąd i rezystancja na konkretnym przykładzie studium? (Prąd i rezystancja)",
+     "Jaki krok jest kluczowy pracując z Prąd i rezystancja? (Prąd i rezystancja)",
+     "Opisz w dwóch zdaniach, dlaczego Prąd i rezystancja ma centralną rolę. (Prąd i rezystancja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Prąd i rezystancja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Prąd i rezystancja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Prąd i rezystancja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Prąd i rezystancja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Prąd i rezystancja",
+     "cecha Prąd i rezystancja",
+     "przykład Prąd i rezystancja",
+     "znaczenie Prąd i rezystancja",
+     "sprawdzenie Prąd i rezystancja"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l20": {
+   "pl": {
+    "title": "Pole magnetyczne",
+    "theory": "Przedmiot Fizyka bada pole magnetyczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie pole magnetyczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny pole magnetyczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia pole magnetyczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Pole magnetyczne i jakie ma znaczenie w przedmiocie. (Pole magnetyczne)",
+     "Jakie są podstawowe cechy Pole magnetyczne które trzeba zapamiętać? (Pole magnetyczne)",
+     "Podaj konkretny przykład Pole magnetyczne w studiowaniu przedmiotu. (Pole magnetyczne)",
+     "Dlaczego Pole magnetyczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Pole magnetyczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Pole magnetyczne i jego pojęcie. (Pole magnetyczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Pole magnetyczne w języku przedmiotu? (Pole magnetyczne)",
+     "Która z podanych zdań prawidłowo definiuje Pole magnetyczne? (Pole magnetyczne)",
+     "Jak aplikuje się Pole magnetyczne na konkretnym przykładzie studium? (Pole magnetyczne)",
+     "Jaki krok jest kluczowy pracując z Pole magnetyczne? (Pole magnetyczne)",
+     "Opisz w dwóch zdaniach, dlaczego Pole magnetyczne ma centralną rolę. (Pole magnetyczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Pole magnetyczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Pole magnetyczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Pole magnetyczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Pole magnetyczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Pole magnetyczne",
+     "cecha Pole magnetyczne",
+     "przykład Pole magnetyczne",
+     "znaczenie Pole magnetyczne",
+     "sprawdzenie Pole magnetyczne"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l21": {
+   "pl": {
+    "title": "Siła Lorentza",
+    "theory": "Przedmiot Fizyka bada siła lorentza z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie siła lorentza, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny siła lorentza w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia siła lorentza w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Siła Lorentza i jakie ma znaczenie w przedmiocie. (Siła Lorentza)",
+     "Jakie są podstawowe cechy Siła Lorentza które trzeba zapamiętać? (Siła Lorentza)",
+     "Podaj konkretny przykład Siła Lorentza w studiowaniu przedmiotu. (Siła Lorentza)",
+     "Dlaczego Siła Lorentza jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Siła Lorentza)",
+     "Wskaż kluczowe terminy, którymi można opisać Siła Lorentza i jego pojęcie. (Siła Lorentza)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Siła Lorentza w języku przedmiotu? (Siła Lorentza)",
+     "Która z podanych zdań prawidłowo definiuje Siła Lorentza? (Siła Lorentza)",
+     "Jak aplikuje się Siła Lorentza na konkretnym przykładzie studium? (Siła Lorentza)",
+     "Jaki krok jest kluczowy pracując z Siła Lorentza? (Siła Lorentza)",
+     "Opisz w dwóch zdaniach, dlaczego Siła Lorentza ma centralną rolę. (Siła Lorentza)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Siła Lorentza i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Siła Lorentza do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Siła Lorentza.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Siła Lorentza i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Siła Lorentza",
+     "cecha Siła Lorentza",
+     "przykład Siła Lorentza",
+     "znaczenie Siła Lorentza",
+     "sprawdzenie Siła Lorentza"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l22": {
+   "pl": {
+    "title": "Indukcja",
+    "theory": "Przedmiot Fizyka bada indukcja z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie indukcja, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny indukcja w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia indukcja w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Indukcja i jakie ma znaczenie w przedmiocie. (Indukcja)",
+     "Jakie są podstawowe cechy Indukcja które trzeba zapamiętać? (Indukcja)",
+     "Podaj konkretny przykład Indukcja w studiowaniu przedmiotu. (Indukcja)",
+     "Dlaczego Indukcja jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Indukcja)",
+     "Wskaż kluczowe terminy, którymi można opisać Indukcja i jego pojęcie. (Indukcja)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Indukcja w języku przedmiotu? (Indukcja)",
+     "Która z podanych zdań prawidłowo definiuje Indukcja? (Indukcja)",
+     "Jak aplikuje się Indukcja na konkretnym przykładzie studium? (Indukcja)",
+     "Jaki krok jest kluczowy pracując z Indukcja? (Indukcja)",
+     "Opisz w dwóch zdaniach, dlaczego Indukcja ma centralną rolę. (Indukcja)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Indukcja i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Indukcja do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Indukcja.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Indukcja i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Indukcja",
+     "cecha Indukcja",
+     "przykład Indukcja",
+     "znaczenie Indukcja",
+     "sprawdzenie Indukcja"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l23": {
+   "pl": {
+    "title": "Falowy elektromagnetyczne",
+    "theory": "Przedmiot Fizyka bada falowy elektromagnetyczne z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie falowy elektromagnetyczne, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny falowy elektromagnetyczne w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia falowy elektromagnetyczne w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Falowy elektromagnetyczne i jakie ma znaczenie w przedmiocie. (Falowy elektromagnetyczne)",
+     "Jakie są podstawowe cechy Falowy elektromagnetyczne które trzeba zapamiętać? (Falowy elektromagnetyczne)",
+     "Podaj konkretny przykład Falowy elektromagnetyczne w studiowaniu przedmiotu. (Falowy elektromagnetyczne)",
+     "Dlaczego Falowy elektromagnetyczne jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Falowy elektromagnetyczne)",
+     "Wskaż kluczowe terminy, którymi można opisać Falowy elektromagnetyczne i jego pojęcie. (Falowy elektromagnetyczne)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Falowy elektromagnetyczne w języku przedmiotu? (Falowy elektromagnetyczne)",
+     "Która z podanych zdań prawidłowo definiuje Falowy elektromagnetyczne? (Falowy elektromagnetyczne)",
+     "Jak aplikuje się Falowy elektromagnetyczne na konkretnym przykładzie studium? (Falowy elektromagnetyczne)",
+     "Jaki krok jest kluczowy pracując z Falowy elektromagnetyczne? (Falowy elektromagnetyczne)",
+     "Opisz w dwóch zdaniach, dlaczego Falowy elektromagnetyczne ma centralną rolę. (Falowy elektromagnetyczne)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Falowy elektromagnetyczne i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Falowy elektromagnetyczne do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Falowy elektromagnetyczne.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Falowy elektromagnetyczne i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Falowy elektromagnetyczne",
+     "cecha Falowy elektromagnetyczne",
+     "przykład Falowy elektromagnetyczne",
+     "znaczenie Falowy elektromagnetyczne",
+     "sprawdzenie Falowy elektromagnetyczne"
+    ]
+   }
+  },
+  "eu-year-pl-medium-l3-l24": {
+   "pl": {
+    "title": "Optyka i światło",
+    "theory": "Przedmiot Fizyka bada optyka i światło z użyciem merytorycznego i praktycznego ujęcia. W tej lekcji omawiamy pojęcie optyka i światło, analizujemy jego podstawowe cechy i aplikujemy te same zasady na przykładach i ćwiczeniach, zawiązując wiedzę krok po kroku.",
+    "sample": "Przykład konkretny optyka i światło w Fizyka pomaga zawiązać pojęcie i zrozumieć jego zastosowanie w praktyce.",
+    "worked": "Zaczynam od pojęcia optyka i światło w Fizyka. Analizowany jest przykład krok po kroku: najpierw wskazujemy istotne elementy zjawiska lub struktury, potem aplikujemy odpowiednią zasadę lub prawo i sprawdzamy wynik kontrolą końcową, zawiązując wiedzę z lekcji.",
+    "exercises": [
+     "Wyjaśnij prosto, czym jest Optyka i światło i jakie ma znaczenie w przedmiocie. (Optyka i światło)",
+     "Jakie są podstawowe cechy Optyka i światło które trzeba zapamiętać? (Optyka i światło)",
+     "Podaj konkretny przykład Optyka i światło w studiowaniu przedmiotu. (Optyka i światło)",
+     "Dlaczego Optyka i światło jest ważne? ODPOWIEDŹ W JEDNEJ FRAZIE. (Optyka i światło)",
+     "Wskaż kluczowe terminy, którymi można opisać Optyka i światło i jego pojęcie. (Optyka i światło)"
+    ],
+    "test": [
+     "Jak rozumieć pojęcie Optyka i światło w języku przedmiotu? (Optyka i światło)",
+     "Która z podanych zdań prawidłowo definiuje Optyka i światło? (Optyka i światło)",
+     "Jak aplikuje się Optyka i światło na konkretnym przykładzie studium? (Optyka i światło)",
+     "Jaki krok jest kluczowy pracując z Optyka i światło? (Optyka i światło)",
+     "Opisz w dwóch zdaniach, dlaczego Optyka i światło ma centralną rolę. (Optyka i światło)"
+    ],
+    "steps": [
+     "Najpierw czytamy z uwagą pojęcie Optyka i światło i wskazujemy kluczowe terminy i podstawowe definicje.",
+     "Potem analizowany jest przykład krok po kroku, aplikując zasadę Optyka i światło do konkretnego przypadku z lekcji.",
+     "Następnie rozwiązujemy ćwiczenia jedno po jednym, stosując ten sam racjonalny proces jak w przykładzie Optyka i światło.",
+     "Sprawdzamy każdą odpowiedź, sprawdzając, czy jest spójna z pojęciem Optyka i światło i aplikowaną zasadą."
+    ],
+    "answers": [
+     "pojęcie Optyka i światło",
+     "cecha Optyka i światło",
+     "przykład Optyka i światło",
+     "znaczenie Optyka i światło",
+     "sprawdzenie Optyka i światło"
+    ]
+   }
+  }
+ }
+}
