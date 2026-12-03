@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "ES",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "cd9cd842df54d26b0e87feb6e8a960f4bdcd1727ec73d3c4f0250780611af7f8",
+ "source": "https://www.uned.es/",
+ "sourceTitle": "Plan de estudios del grado universitario (España)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "es",
+ "labels": [
+  "Actividad original · España · Química · Grado, año 2",
+  "Aprendamos",
+  "Ejemplo original",
+  "Explicación",
+  "Ejercicios",
+  "Verificación",
+  "Ejercicios originales construidos sobre el plan de estudios del grado universitario; no sustituyen clases, ejercicios ni exámenes.",
+  "Si no entendiste: paso a paso",
+  "Soluciones (comprueba solo después de terminar)"
+ ],
+ "units": [
+  {
+   "title": "Estructura y enlace",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l01",
+    "eu-year-es-advanced-uni-ba-2-l02",
+    "eu-year-es-advanced-uni-ba-2-l03",
+    "eu-year-es-advanced-uni-ba-2-l04",
+    "eu-year-es-advanced-uni-ba-2-l05",
+    "eu-year-es-advanced-uni-ba-2-l06",
+    "eu-year-es-advanced-uni-ba-2-l07",
+    "eu-year-es-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "Química orgánica y biológica",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l09",
+    "eu-year-es-advanced-uni-ba-2-l10",
+    "eu-year-es-advanced-uni-ba-2-l11",
+    "eu-year-es-advanced-uni-ba-2-l12",
+    "eu-year-es-advanced-uni-ba-2-l13",
+    "eu-year-es-advanced-uni-ba-2-l14",
+    "eu-year-es-advanced-uni-ba-2-l15",
+    "eu-year-es-advanced-uni-ba-2-l16"
+   ]
+  },
+  {
+   "title": "Equilibrios y reacciones avanzadas",
+   "keys": [
+    "eu-year-es-advanced-uni-ba-2-l17",
+    "eu-year-es-advanced-uni-ba-2-l18",
+    "eu-year-es-advanced-uni-ba-2-l19",
+    "eu-year-es-advanced-uni-ba-2-l20",
+    "eu-year-es-advanced-uni-ba-2-l21",
+    "eu-year-es-advanced-uni-ba-2-l22",
+    "eu-year-es-advanced-uni-ba-2-l23",
+    "eu-year-es-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-es-advanced-uni-ba-2-l01": {
+   "es": {
+    "title": "El átomo y su estructura",
+    "theory": "La disciplina de la Química estudia el átomo y su estructura con un enfoque riguroso y práctico. En esta lección se trata el concepto de el átomo y su estructura, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el átomo y su estructura en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el átomo y su estructura en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El átomo y su estructura y su papel en la disciplina. (El átomo y su estructura)",
+     "Cuáles son las características principales de El átomo y su estructura que se deben recordar? (El átomo y su estructura)",
+     "Cita un ejemplo concreto de El átomo y su estructura en el estudio de la disciplina. (El átomo y su estructura)",
+     "Por qué El átomo y su estructura es importante? Responde en una frase clara. (El átomo y su estructura)",
+     "Indica con qué palabras clave se puede describir El átomo y su estructura y su concepto. (El átomo y su estructura)"
+    ],
+    "test": [
+     "Qué se entiende por El átomo y su estructura en el lenguaje de la disciplina? (El átomo y su estructura)",
+     "Qué frase define correctamente El átomo y su estructura entre las siguientes? (El átomo y su estructura)",
+     "Cómo se aplica El átomo y su estructura en un ejemplo concreto de estudio? (El átomo y su estructura)",
+     "Qué paso es esencial cuando se trabaja con El átomo y su estructura? (El átomo y su estructura)",
+     "Cuéntalo en dos frases el motivo por el que El átomo y su estructura tiene un papel central. (El átomo y su estructura)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El átomo y su estructura e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El átomo y su estructura al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El átomo y su estructura.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El átomo y su estructura y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El átomo y su estructura",
+     "propiedad de El átomo y su estructura",
+     "ejemplo de El átomo y su estructura",
+     "importancia de El átomo y su estructura",
+     "verificación de El átomo y su estructura"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l02": {
+   "es": {
+    "title": "La configuración electrónica",
+    "theory": "La disciplina de la Química estudia la configuración electrónica con un enfoque riguroso y práctico. En esta lección se trata el concepto de la configuración electrónica, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la configuración electrónica en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la configuración electrónica en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La configuración electrónica y su papel en la disciplina. (La configuración electrónica)",
+     "Cuáles son las características principales de La configuración electrónica que se deben recordar? (La configuración electrónica)",
+     "Cita un ejemplo concreto de La configuración electrónica en el estudio de la disciplina. (La configuración electrónica)",
+     "Por qué La configuración electrónica es importante? Responde en una frase clara. (La configuración electrónica)",
+     "Indica con qué palabras clave se puede describir La configuración electrónica y su concepto. (La configuración electrónica)"
+    ],
+    "test": [
+     "Qué se entiende por La configuración electrónica en el lenguaje de la disciplina? (La configuración electrónica)",
+     "Qué frase define correctamente La configuración electrónica entre las siguientes? (La configuración electrónica)",
+     "Cómo se aplica La configuración electrónica en un ejemplo concreto de estudio? (La configuración electrónica)",
+     "Qué paso es esencial cuando se trabaja con La configuración electrónica? (La configuración electrónica)",
+     "Cuéntalo en dos frases el motivo por el que La configuración electrónica tiene un papel central. (La configuración electrónica)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La configuración electrónica e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La configuración electrónica al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La configuración electrónica.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La configuración electrónica y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La configuración electrónica",
+     "propiedad de La configuración electrónica",
+     "ejemplo de La configuración electrónica",
+     "importancia de La configuración electrónica",
+     "verificación de La configuración electrónica"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l03": {
+   "es": {
+    "title": "La tabla periódica y las tendencias",
+    "theory": "La disciplina de la Química estudia la tabla periódica y las tendencias con un enfoque riguroso y práctico. En esta lección se trata el concepto de la tabla periódica y las tendencias, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la tabla periódica y las tendencias en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la tabla periódica y las tendencias en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La tabla periódica y las tendencias y su papel en la disciplina. (La tabla periódica y las tendencias)",
+     "Cuáles son las características principales de La tabla periódica y las tendencias que se deben recordar? (La tabla periódica y las tendencias)",
+     "Cita un ejemplo concreto de La tabla periódica y las tendencias en el estudio de la disciplina. (La tabla periódica y las tendencias)",
+     "Por qué La tabla periódica y las tendencias es importante? Responde en una frase clara. (La tabla periódica y las tendencias)",
+     "Indica con qué palabras clave se puede describir La tabla periódica y las tendencias y su concepto. (La tabla periódica y las tendencias)"
+    ],
+    "test": [
+     "Qué se entiende por La tabla periódica y las tendencias en el lenguaje de la disciplina? (La tabla periódica y las tendencias)",
+     "Qué frase define correctamente La tabla periódica y las tendencias entre las siguientes? (La tabla periódica y las tendencias)",
+     "Cómo se aplica La tabla periódica y las tendencias en un ejemplo concreto de estudio? (La tabla periódica y las tendencias)",
+     "Qué paso es esencial cuando se trabaja con La tabla periódica y las tendencias? (La tabla periódica y las tendencias)",
+     "Cuéntalo en dos frases el motivo por el que La tabla periódica y las tendencias tiene un papel central. (La tabla periódica y las tendencias)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La tabla periódica y las tendencias e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La tabla periódica y las tendencias al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La tabla periódica y las tendencias.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La tabla periódica y las tendencias y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La tabla periódica y las tendencias",
+     "propiedad de La tabla periódica y las tendencias",
+     "ejemplo de La tabla periódica y las tendencias",
+     "importancia de La tabla periódica y las tendencias",
+     "verificación de La tabla periódica y las tendencias"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l04": {
+   "es": {
+    "title": "Los períodos y las propiedades",
+    "theory": "La disciplina de la Química estudia los períodos y las propiedades con un enfoque riguroso y práctico. En esta lección se trata el concepto de los períodos y las propiedades, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los períodos y las propiedades en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los períodos y las propiedades en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los períodos y las propiedades y su papel en la disciplina. (Los períodos y las propiedades)",
+     "Cuáles son las características principales de Los períodos y las propiedades que se deben recordar? (Los períodos y las propiedades)",
+     "Cita un ejemplo concreto de Los períodos y las propiedades en el estudio de la disciplina. (Los períodos y las propiedades)",
+     "Por qué Los períodos y las propiedades es importante? Responde en una frase clara. (Los períodos y las propiedades)",
+     "Indica con qué palabras clave se puede describir Los períodos y las propiedades y su concepto. (Los períodos y las propiedades)"
+    ],
+    "test": [
+     "Qué se entiende por Los períodos y las propiedades en el lenguaje de la disciplina? (Los períodos y las propiedades)",
+     "Qué frase define correctamente Los períodos y las propiedades entre las siguientes? (Los períodos y las propiedades)",
+     "Cómo se aplica Los períodos y las propiedades en un ejemplo concreto de estudio? (Los períodos y las propiedades)",
+     "Qué paso es esencial cuando se trabaja con Los períodos y las propiedades? (Los períodos y las propiedades)",
+     "Cuéntalo en dos frases el motivo por el que Los períodos y las propiedades tiene un papel central. (Los períodos y las propiedades)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los períodos y las propiedades e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los períodos y las propiedades al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los períodos y las propiedades.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los períodos y las propiedades y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los períodos y las propiedades",
+     "propiedad de Los períodos y las propiedades",
+     "ejemplo de Los períodos y las propiedades",
+     "importancia de Los períodos y las propiedades",
+     "verificación de Los períodos y las propiedades"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l05": {
+   "es": {
+    "title": "La electronegatividad",
+    "theory": "La disciplina de la Química estudia la electronegatividad con un enfoque riguroso y práctico. En esta lección se trata el concepto de la electronegatividad, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la electronegatividad en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la electronegatividad en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La electronegatividad y su papel en la disciplina. (La electronegatividad)",
+     "Cuáles son las características principales de La electronegatividad que se deben recordar? (La electronegatividad)",
+     "Cita un ejemplo concreto de La electronegatividad en el estudio de la disciplina. (La electronegatividad)",
+     "Por qué La electronegatividad es importante? Responde en una frase clara. (La electronegatividad)",
+     "Indica con qué palabras clave se puede describir La electronegatividad y su concepto. (La electronegatividad)"
+    ],
+    "test": [
+     "Qué se entiende por La electronegatividad en el lenguaje de la disciplina? (La electronegatividad)",
+     "Qué frase define correctamente La electronegatividad entre las siguientes? (La electronegatividad)",
+     "Cómo se aplica La electronegatividad en un ejemplo concreto de estudio? (La electronegatividad)",
+     "Qué paso es esencial cuando se trabaja con La electronegatividad? (La electronegatividad)",
+     "Cuéntalo en dos frases el motivo por el que La electronegatividad tiene un papel central. (La electronegatividad)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La electronegatividad e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La electronegatividad al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La electronegatividad.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La electronegatividad y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La electronegatividad",
+     "propiedad de La electronegatividad",
+     "ejemplo de La electronegatividad",
+     "importancia de La electronegatividad",
+     "verificación de La electronegatividad"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l06": {
+   "es": {
+    "title": "Los enlaces químicos",
+    "theory": "La disciplina de la Química estudia los enlaces químicos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los enlaces químicos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los enlaces químicos en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los enlaces químicos en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los enlaces químicos y su papel en la disciplina. (Los enlaces químicos)",
+     "Cuáles son las características principales de Los enlaces químicos que se deben recordar? (Los enlaces químicos)",
+     "Cita un ejemplo concreto de Los enlaces químicos en el estudio de la disciplina. (Los enlaces químicos)",
+     "Por qué Los enlaces químicos es importante? Responde en una frase clara. (Los enlaces químicos)",
+     "Indica con qué palabras clave se puede describir Los enlaces químicos y su concepto. (Los enlaces químicos)"
+    ],
+    "test": [
+     "Qué se entiende por Los enlaces químicos en el lenguaje de la disciplina? (Los enlaces químicos)",
+     "Qué frase define correctamente Los enlaces químicos entre las siguientes? (Los enlaces químicos)",
+     "Cómo se aplica Los enlaces químicos en un ejemplo concreto de estudio? (Los enlaces químicos)",
+     "Qué paso es esencial cuando se trabaja con Los enlaces químicos? (Los enlaces químicos)",
+     "Cuéntalo en dos frases el motivo por el que Los enlaces químicos tiene un papel central. (Los enlaces químicos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los enlaces químicos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los enlaces químicos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los enlaces químicos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los enlaces químicos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los enlaces químicos",
+     "propiedad de Los enlaces químicos",
+     "ejemplo de Los enlaces químicos",
+     "importancia de Los enlaces químicos",
+     "verificación de Los enlaces químicos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l07": {
+   "es": {
+    "title": "La geometría de las moléculas",
+    "theory": "La disciplina de la Química estudia la geometría de las moléculas con un enfoque riguroso y práctico. En esta lección se trata el concepto de la geometría de las moléculas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la geometría de las moléculas en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la geometría de las moléculas en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La geometría de las moléculas y su papel en la disciplina. (La geometría de las moléculas)",
+     "Cuáles son las características principales de La geometría de las moléculas que se deben recordar? (La geometría de las moléculas)",
+     "Cita un ejemplo concreto de La geometría de las moléculas en el estudio de la disciplina. (La geometría de las moléculas)",
+     "Por qué La geometría de las moléculas es importante? Responde en una frase clara. (La geometría de las moléculas)",
+     "Indica con qué palabras clave se puede describir La geometría de las moléculas y su concepto. (La geometría de las moléculas)"
+    ],
+    "test": [
+     "Qué se entiende por La geometría de las moléculas en el lenguaje de la disciplina? (La geometría de las moléculas)",
+     "Qué frase define correctamente La geometría de las moléculas entre las siguientes? (La geometría de las moléculas)",
+     "Cómo se aplica La geometría de las moléculas en un ejemplo concreto de estudio? (La geometría de las moléculas)",
+     "Qué paso es esencial cuando se trabaja con La geometría de las moléculas? (La geometría de las moléculas)",
+     "Cuéntalo en dos frases el motivo por el que La geometría de las moléculas tiene un papel central. (La geometría de las moléculas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La geometría de las moléculas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La geometría de las moléculas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La geometría de las moléculas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La geometría de las moléculas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La geometría de las moléculas",
+     "propiedad de La geometría de las moléculas",
+     "ejemplo de La geometría de las moléculas",
+     "importancia de La geometría de las moléculas",
+     "verificación de La geometría de las moléculas"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l08": {
+   "es": {
+    "title": "Los enlaces intermoleculares",
+    "theory": "La disciplina de la Química estudia los enlaces intermoleculares con un enfoque riguroso y práctico. En esta lección se trata el concepto de los enlaces intermoleculares, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los enlaces intermoleculares en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los enlaces intermoleculares en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los enlaces intermoleculares y su papel en la disciplina. (Los enlaces intermoleculares)",
+     "Cuáles son las características principales de Los enlaces intermoleculares que se deben recordar? (Los enlaces intermoleculares)",
+     "Cita un ejemplo concreto de Los enlaces intermoleculares en el estudio de la disciplina. (Los enlaces intermoleculares)",
+     "Por qué Los enlaces intermoleculares es importante? Responde en una frase clara. (Los enlaces intermoleculares)",
+     "Indica con qué palabras clave se puede describir Los enlaces intermoleculares y su concepto. (Los enlaces intermoleculares)"
+    ],
+    "test": [
+     "Qué se entiende por Los enlaces intermoleculares en el lenguaje de la disciplina? (Los enlaces intermoleculares)",
+     "Qué frase define correctamente Los enlaces intermoleculares entre las siguientes? (Los enlaces intermoleculares)",
+     "Cómo se aplica Los enlaces intermoleculares en un ejemplo concreto de estudio? (Los enlaces intermoleculares)",
+     "Qué paso es esencial cuando se trabaja con Los enlaces intermoleculares? (Los enlaces intermoleculares)",
+     "Cuéntalo en dos frases el motivo por el que Los enlaces intermoleculares tiene un papel central. (Los enlaces intermoleculares)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los enlaces intermoleculares e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los enlaces intermoleculares al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los enlaces intermoleculares.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los enlaces intermoleculares y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los enlaces intermoleculares",
+     "propiedad de Los enlaces intermoleculares",
+     "ejemplo de Los enlaces intermoleculares",
+     "importancia de Los enlaces intermoleculares",
+     "verificación de Los enlaces intermoleculares"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l09": {
+   "es": {
+    "title": "Los compuestos orgánicos",
+    "theory": "La disciplina de la Química estudia los compuestos orgánicos con un enfoque riguroso y práctico. En esta lección se trata el concepto de los compuestos orgánicos, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los compuestos orgánicos en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los compuestos orgánicos en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los compuestos orgánicos y su papel en la disciplina. (Los compuestos orgánicos)",
+     "Cuáles son las características principales de Los compuestos orgánicos que se deben recordar? (Los compuestos orgánicos)",
+     "Cita un ejemplo concreto de Los compuestos orgánicos en el estudio de la disciplina. (Los compuestos orgánicos)",
+     "Por qué Los compuestos orgánicos es importante? Responde en una frase clara. (Los compuestos orgánicos)",
+     "Indica con qué palabras clave se puede describir Los compuestos orgánicos y su concepto. (Los compuestos orgánicos)"
+    ],
+    "test": [
+     "Qué se entiende por Los compuestos orgánicos en el lenguaje de la disciplina? (Los compuestos orgánicos)",
+     "Qué frase define correctamente Los compuestos orgánicos entre las siguientes? (Los compuestos orgánicos)",
+     "Cómo se aplica Los compuestos orgánicos en un ejemplo concreto de estudio? (Los compuestos orgánicos)",
+     "Qué paso es esencial cuando se trabaja con Los compuestos orgánicos? (Los compuestos orgánicos)",
+     "Cuéntalo en dos frases el motivo por el que Los compuestos orgánicos tiene un papel central. (Los compuestos orgánicos)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los compuestos orgánicos e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los compuestos orgánicos al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los compuestos orgánicos.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los compuestos orgánicos y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los compuestos orgánicos",
+     "propiedad de Los compuestos orgánicos",
+     "ejemplo de Los compuestos orgánicos",
+     "importancia de Los compuestos orgánicos",
+     "verificación de Los compuestos orgánicos"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l10": {
+   "es": {
+    "title": "La cadena carbonada",
+    "theory": "La disciplina de la Química estudia la cadena carbonada con un enfoque riguroso y práctico. En esta lección se trata el concepto de la cadena carbonada, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la cadena carbonada en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la cadena carbonada en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La cadena carbonada y su papel en la disciplina. (La cadena carbonada)",
+     "Cuáles son las características principales de La cadena carbonada que se deben recordar? (La cadena carbonada)",
+     "Cita un ejemplo concreto de La cadena carbonada en el estudio de la disciplina. (La cadena carbonada)",
+     "Por qué La cadena carbonada es importante? Responde en una frase clara. (La cadena carbonada)",
+     "Indica con qué palabras clave se puede describir La cadena carbonada y su concepto. (La cadena carbonada)"
+    ],
+    "test": [
+     "Qué se entiende por La cadena carbonada en el lenguaje de la disciplina? (La cadena carbonada)",
+     "Qué frase define correctamente La cadena carbonada entre las siguientes? (La cadena carbonada)",
+     "Cómo se aplica La cadena carbonada en un ejemplo concreto de estudio? (La cadena carbonada)",
+     "Qué paso es esencial cuando se trabaja con La cadena carbonada? (La cadena carbonada)",
+     "Cuéntalo en dos frases el motivo por el que La cadena carbonada tiene un papel central. (La cadena carbonada)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La cadena carbonada e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La cadena carbonada al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La cadena carbonada.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La cadena carbonada y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La cadena carbonada",
+     "propiedad de La cadena carbonada",
+     "ejemplo de La cadena carbonada",
+     "importancia de La cadena carbonada",
+     "verificación de La cadena carbonada"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l11": {
+   "es": {
+    "title": "Los grupos funcionales",
+    "theory": "La disciplina de la Química estudia los grupos funcionales con un enfoque riguroso y práctico. En esta lección se trata el concepto de los grupos funcionales, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los grupos funcionales en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los grupos funcionales en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los grupos funcionales y su papel en la disciplina. (Los grupos funcionales)",
+     "Cuáles son las características principales de Los grupos funcionales que se deben recordar? (Los grupos funcionales)",
+     "Cita un ejemplo concreto de Los grupos funcionales en el estudio de la disciplina. (Los grupos funcionales)",
+     "Por qué Los grupos funcionales es importante? Responde en una frase clara. (Los grupos funcionales)",
+     "Indica con qué palabras clave se puede describir Los grupos funcionales y su concepto. (Los grupos funcionales)"
+    ],
+    "test": [
+     "Qué se entiende por Los grupos funcionales en el lenguaje de la disciplina? (Los grupos funcionales)",
+     "Qué frase define correctamente Los grupos funcionales entre las siguientes? (Los grupos funcionales)",
+     "Cómo se aplica Los grupos funcionales en un ejemplo concreto de estudio? (Los grupos funcionales)",
+     "Qué paso es esencial cuando se trabaja con Los grupos funcionales? (Los grupos funcionales)",
+     "Cuéntalo en dos frases el motivo por el que Los grupos funcionales tiene un papel central. (Los grupos funcionales)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los grupos funcionales e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los grupos funcionales al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los grupos funcionales.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los grupos funcionales y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los grupos funcionales",
+     "propiedad de Los grupos funcionales",
+     "ejemplo de Los grupos funcionales",
+     "importancia de Los grupos funcionales",
+     "verificación de Los grupos funcionales"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l12": {
+   "es": {
+    "title": "Las reacciones orgánicas",
+    "theory": "La disciplina de la Química estudia las reacciones orgánicas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las reacciones orgánicas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las reacciones orgánicas en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las reacciones orgánicas en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las reacciones orgánicas y su papel en la disciplina. (Las reacciones orgánicas)",
+     "Cuáles son las características principales de Las reacciones orgánicas que se deben recordar? (Las reacciones orgánicas)",
+     "Cita un ejemplo concreto de Las reacciones orgánicas en el estudio de la disciplina. (Las reacciones orgánicas)",
+     "Por qué Las reacciones orgánicas es importante? Responde en una frase clara. (Las reacciones orgánicas)",
+     "Indica con qué palabras clave se puede describir Las reacciones orgánicas y su concepto. (Las reacciones orgánicas)"
+    ],
+    "test": [
+     "Qué se entiende por Las reacciones orgánicas en el lenguaje de la disciplina? (Las reacciones orgánicas)",
+     "Qué frase define correctamente Las reacciones orgánicas entre las siguientes? (Las reacciones orgánicas)",
+     "Cómo se aplica Las reacciones orgánicas en un ejemplo concreto de estudio? (Las reacciones orgánicas)",
+     "Qué paso es esencial cuando se trabaja con Las reacciones orgánicas? (Las reacciones orgánicas)",
+     "Cuéntalo en dos frases el motivo por el que Las reacciones orgánicas tiene un papel central. (Las reacciones orgánicas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las reacciones orgánicas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las reacciones orgánicas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las reacciones orgánicas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las reacciones orgánicas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las reacciones orgánicas",
+     "propiedad de Las reacciones orgánicas",
+     "ejemplo de Las reacciones orgánicas",
+     "importancia de Las reacciones orgánicas",
+     "verificación de Las reacciones orgánicas"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l13": {
+   "es": {
+    "title": "La estereoquímica",
+    "theory": "La disciplina de la Química estudia la estereoquímica con un enfoque riguroso y práctico. En esta lección se trata el concepto de la estereoquímica, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la estereoquímica en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la estereoquímica en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La estereoquímica y su papel en la disciplina. (La estereoquímica)",
+     "Cuáles son las características principales de La estereoquímica que se deben recordar? (La estereoquímica)",
+     "Cita un ejemplo concreto de La estereoquímica en el estudio de la disciplina. (La estereoquímica)",
+     "Por qué La estereoquímica es importante? Responde en una frase clara. (La estereoquímica)",
+     "Indica con qué palabras clave se puede describir La estereoquímica y su concepto. (La estereoquímica)"
+    ],
+    "test": [
+     "Qué se entiende por La estereoquímica en el lenguaje de la disciplina? (La estereoquímica)",
+     "Qué frase define correctamente La estereoquímica entre las siguientes? (La estereoquímica)",
+     "Cómo se aplica La estereoquímica en un ejemplo concreto de estudio? (La estereoquímica)",
+     "Qué paso es esencial cuando se trabaja con La estereoquímica? (La estereoquímica)",
+     "Cuéntalo en dos frases el motivo por el que La estereoquímica tiene un papel central. (La estereoquímica)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La estereoquímica e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La estereoquímica al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La estereoquímica.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La estereoquímica y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La estereoquímica",
+     "propiedad de La estereoquímica",
+     "ejemplo de La estereoquímica",
+     "importancia de La estereoquímica",
+     "verificación de La estereoquímica"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l14": {
+   "es": {
+    "title": "Las macromoléculas",
+    "theory": "La disciplina de la Química estudia las macromoléculas con un enfoque riguroso y práctico. En esta lección se trata el concepto de las macromoléculas, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las macromoléculas en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las macromoléculas en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las macromoléculas y su papel en la disciplina. (Las macromoléculas)",
+     "Cuáles son las características principales de Las macromoléculas que se deben recordar? (Las macromoléculas)",
+     "Cita un ejemplo concreto de Las macromoléculas en el estudio de la disciplina. (Las macromoléculas)",
+     "Por qué Las macromoléculas es importante? Responde en una frase clara. (Las macromoléculas)",
+     "Indica con qué palabras clave se puede describir Las macromoléculas y su concepto. (Las macromoléculas)"
+    ],
+    "test": [
+     "Qué se entiende por Las macromoléculas en el lenguaje de la disciplina? (Las macromoléculas)",
+     "Qué frase define correctamente Las macromoléculas entre las siguientes? (Las macromoléculas)",
+     "Cómo se aplica Las macromoléculas en un ejemplo concreto de estudio? (Las macromoléculas)",
+     "Qué paso es esencial cuando se trabaja con Las macromoléculas? (Las macromoléculas)",
+     "Cuéntalo en dos frases el motivo por el que Las macromoléculas tiene un papel central. (Las macromoléculas)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las macromoléculas e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las macromoléculas al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las macromoléculas.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las macromoléculas y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las macromoléculas",
+     "propiedad de Las macromoléculas",
+     "ejemplo de Las macromoléculas",
+     "importancia de Las macromoléculas",
+     "verificación de Las macromoléculas"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l15": {
+   "es": {
+    "title": "Los polímeros y sus propiedades",
+    "theory": "La disciplina de la Química estudia los polímeros y sus propiedades con un enfoque riguroso y práctico. En esta lección se trata el concepto de los polímeros y sus propiedades, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de los polímeros y sus propiedades en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de los polímeros y sus propiedades en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Los polímeros y sus propiedades y su papel en la disciplina. (Los polímeros y sus propiedades)",
+     "Cuáles son las características principales de Los polímeros y sus propiedades que se deben recordar? (Los polímeros y sus propiedades)",
+     "Cita un ejemplo concreto de Los polímeros y sus propiedades en el estudio de la disciplina. (Los polímeros y sus propiedades)",
+     "Por qué Los polímeros y sus propiedades es importante? Responde en una frase clara. (Los polímeros y sus propiedades)",
+     "Indica con qué palabras clave se puede describir Los polímeros y sus propiedades y su concepto. (Los polímeros y sus propiedades)"
+    ],
+    "test": [
+     "Qué se entiende por Los polímeros y sus propiedades en el lenguaje de la disciplina? (Los polímeros y sus propiedades)",
+     "Qué frase define correctamente Los polímeros y sus propiedades entre las siguientes? (Los polímeros y sus propiedades)",
+     "Cómo se aplica Los polímeros y sus propiedades en un ejemplo concreto de estudio? (Los polímeros y sus propiedades)",
+     "Qué paso es esencial cuando se trabaja con Los polímeros y sus propiedades? (Los polímeros y sus propiedades)",
+     "Cuéntalo en dos frases el motivo por el que Los polímeros y sus propiedades tiene un papel central. (Los polímeros y sus propiedades)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Los polímeros y sus propiedades e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Los polímeros y sus propiedades al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Los polímeros y sus propiedades.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Los polímeros y sus propiedades y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Los polímeros y sus propiedades",
+     "propiedad de Los polímeros y sus propiedades",
+     "ejemplo de Los polímeros y sus propiedades",
+     "importancia de Los polímeros y sus propiedades",
+     "verificación de Los polímeros y sus propiedades"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l16": {
+   "es": {
+    "title": "La química biológica",
+    "theory": "La disciplina de la Química estudia la química biológica con un enfoque riguroso y práctico. En esta lección se trata el concepto de la química biológica, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la química biológica en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la química biológica en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La química biológica y su papel en la disciplina. (La química biológica)",
+     "Cuáles son las características principales de La química biológica que se deben recordar? (La química biológica)",
+     "Cita un ejemplo concreto de La química biológica en el estudio de la disciplina. (La química biológica)",
+     "Por qué La química biológica es importante? Responde en una frase clara. (La química biológica)",
+     "Indica con qué palabras clave se puede describir La química biológica y su concepto. (La química biológica)"
+    ],
+    "test": [
+     "Qué se entiende por La química biológica en el lenguaje de la disciplina? (La química biológica)",
+     "Qué frase define correctamente La química biológica entre las siguientes? (La química biológica)",
+     "Cómo se aplica La química biológica en un ejemplo concreto de estudio? (La química biológica)",
+     "Qué paso es esencial cuando se trabaja con La química biológica? (La química biológica)",
+     "Cuéntalo en dos frases el motivo por el que La química biológica tiene un papel central. (La química biológica)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La química biológica e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La química biológica al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La química biológica.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La química biológica y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La química biológica",
+     "propiedad de La química biológica",
+     "ejemplo de La química biológica",
+     "importancia de La química biológica",
+     "verificación de La química biológica"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l17": {
+   "es": {
+    "title": "La reacción química",
+    "theory": "La disciplina de la Química estudia la reacción química con un enfoque riguroso y práctico. En esta lección se trata el concepto de la reacción química, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la reacción química en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la reacción química en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La reacción química y su papel en la disciplina. (La reacción química)",
+     "Cuáles son las características principales de La reacción química que se deben recordar? (La reacción química)",
+     "Cita un ejemplo concreto de La reacción química en el estudio de la disciplina. (La reacción química)",
+     "Por qué La reacción química es importante? Responde en una frase clara. (La reacción química)",
+     "Indica con qué palabras clave se puede describir La reacción química y su concepto. (La reacción química)"
+    ],
+    "test": [
+     "Qué se entiende por La reacción química en el lenguaje de la disciplina? (La reacción química)",
+     "Qué frase define correctamente La reacción química entre las siguientes? (La reacción química)",
+     "Cómo se aplica La reacción química en un ejemplo concreto de estudio? (La reacción química)",
+     "Qué paso es esencial cuando se trabaja con La reacción química? (La reacción química)",
+     "Cuéntalo en dos frases el motivo por el que La reacción química tiene un papel central. (La reacción química)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La reacción química e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La reacción química al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La reacción química.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La reacción química y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La reacción química",
+     "propiedad de La reacción química",
+     "ejemplo de La reacción química",
+     "importancia de La reacción química",
+     "verificación de La reacción química"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l18": {
+   "es": {
+    "title": "La conservación de la masa",
+    "theory": "La disciplina de la Química estudia la conservación de la masa con un enfoque riguroso y práctico. En esta lección se trata el concepto de la conservación de la masa, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la conservación de la masa en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la conservación de la masa en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La conservación de la masa y su papel en la disciplina. (La conservación de la masa)",
+     "Cuáles son las características principales de La conservación de la masa que se deben recordar? (La conservación de la masa)",
+     "Cita un ejemplo concreto de La conservación de la masa en el estudio de la disciplina. (La conservación de la masa)",
+     "Por qué La conservación de la masa es importante? Responde en una frase clara. (La conservación de la masa)",
+     "Indica con qué palabras clave se puede describir La conservación de la masa y su concepto. (La conservación de la masa)"
+    ],
+    "test": [
+     "Qué se entiende por La conservación de la masa en el lenguaje de la disciplina? (La conservación de la masa)",
+     "Qué frase define correctamente La conservación de la masa entre las siguientes? (La conservación de la masa)",
+     "Cómo se aplica La conservación de la masa en un ejemplo concreto de estudio? (La conservación de la masa)",
+     "Qué paso es esencial cuando se trabaja con La conservación de la masa? (La conservación de la masa)",
+     "Cuéntalo en dos frases el motivo por el que La conservación de la masa tiene un papel central. (La conservación de la masa)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La conservación de la masa e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La conservación de la masa al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La conservación de la masa.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La conservación de la masa y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La conservación de la masa",
+     "propiedad de La conservación de la masa",
+     "ejemplo de La conservación de la masa",
+     "importancia de La conservación de la masa",
+     "verificación de La conservación de la masa"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l19": {
+   "es": {
+    "title": "La estequiometría y las proporciones",
+    "theory": "La disciplina de la Química estudia la estequiometría y las proporciones con un enfoque riguroso y práctico. En esta lección se trata el concepto de la estequiometría y las proporciones, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de la estequiometría y las proporciones en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de la estequiometría y las proporciones en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es La estequiometría y las proporciones y su papel en la disciplina. (La estequiometría y las proporciones)",
+     "Cuáles son las características principales de La estequiometría y las proporciones que se deben recordar? (La estequiometría y las proporciones)",
+     "Cita un ejemplo concreto de La estequiometría y las proporciones en el estudio de la disciplina. (La estequiometría y las proporciones)",
+     "Por qué La estequiometría y las proporciones es importante? Responde en una frase clara. (La estequiometría y las proporciones)",
+     "Indica con qué palabras clave se puede describir La estequiometría y las proporciones y su concepto. (La estequiometría y las proporciones)"
+    ],
+    "test": [
+     "Qué se entiende por La estequiometría y las proporciones en el lenguaje de la disciplina? (La estequiometría y las proporciones)",
+     "Qué frase define correctamente La estequiometría y las proporciones entre las siguientes? (La estequiometría y las proporciones)",
+     "Cómo se aplica La estequiometría y las proporciones en un ejemplo concreto de estudio? (La estequiometría y las proporciones)",
+     "Qué paso es esencial cuando se trabaja con La estequiometría y las proporciones? (La estequiometría y las proporciones)",
+     "Cuéntalo en dos frases el motivo por el que La estequiometría y las proporciones tiene un papel central. (La estequiometría y las proporciones)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de La estequiometría y las proporciones e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de La estequiometría y las proporciones al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de La estequiometría y las proporciones.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de La estequiometría y las proporciones y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de La estequiometría y las proporciones",
+     "propiedad de La estequiometría y las proporciones",
+     "ejemplo de La estequiometría y las proporciones",
+     "importancia de La estequiometría y las proporciones",
+     "verificación de La estequiometría y las proporciones"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l20": {
+   "es": {
+    "title": "Las soluciones y la concentración",
+    "theory": "La disciplina de la Química estudia las soluciones y la concentración con un enfoque riguroso y práctico. En esta lección se trata el concepto de las soluciones y la concentración, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las soluciones y la concentración en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las soluciones y la concentración en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las soluciones y la concentración y su papel en la disciplina. (Las soluciones y la concentración)",
+     "Cuáles son las características principales de Las soluciones y la concentración que se deben recordar? (Las soluciones y la concentración)",
+     "Cita un ejemplo concreto de Las soluciones y la concentración en el estudio de la disciplina. (Las soluciones y la concentración)",
+     "Por qué Las soluciones y la concentración es importante? Responde en una frase clara. (Las soluciones y la concentración)",
+     "Indica con qué palabras clave se puede describir Las soluciones y la concentración y su concepto. (Las soluciones y la concentración)"
+    ],
+    "test": [
+     "Qué se entiende por Las soluciones y la concentración en el lenguaje de la disciplina? (Las soluciones y la concentración)",
+     "Qué frase define correctamente Las soluciones y la concentración entre las siguientes? (Las soluciones y la concentración)",
+     "Cómo se aplica Las soluciones y la concentración en un ejemplo concreto de estudio? (Las soluciones y la concentración)",
+     "Qué paso es esencial cuando se trabaja con Las soluciones y la concentración? (Las soluciones y la concentración)",
+     "Cuéntalo en dos frases el motivo por el que Las soluciones y la concentración tiene un papel central. (Las soluciones y la concentración)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las soluciones y la concentración e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las soluciones y la concentración al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las soluciones y la concentración.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las soluciones y la concentración y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las soluciones y la concentración",
+     "propiedad de Las soluciones y la concentración",
+     "ejemplo de Las soluciones y la concentración",
+     "importancia de Las soluciones y la concentración",
+     "verificación de Las soluciones y la concentración"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l21": {
+   "es": {
+    "title": "El pH y el equilibrio",
+    "theory": "La disciplina de la Química estudia el ph y el equilibrio con un enfoque riguroso y práctico. En esta lección se trata el concepto de el ph y el equilibrio, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el ph y el equilibrio en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el ph y el equilibrio en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El pH y el equilibrio y su papel en la disciplina. (El pH y el equilibrio)",
+     "Cuáles son las características principales de El pH y el equilibrio que se deben recordar? (El pH y el equilibrio)",
+     "Cita un ejemplo concreto de El pH y el equilibrio en el estudio de la disciplina. (El pH y el equilibrio)",
+     "Por qué El pH y el equilibrio es importante? Responde en una frase clara. (El pH y el equilibrio)",
+     "Indica con qué palabras clave se puede describir El pH y el equilibrio y su concepto. (El pH y el equilibrio)"
+    ],
+    "test": [
+     "Qué se entiende por El pH y el equilibrio en el lenguaje de la disciplina? (El pH y el equilibrio)",
+     "Qué frase define correctamente El pH y el equilibrio entre las siguientes? (El pH y el equilibrio)",
+     "Cómo se aplica El pH y el equilibrio en un ejemplo concreto de estudio? (El pH y el equilibrio)",
+     "Qué paso es esencial cuando se trabaja con El pH y el equilibrio? (El pH y el equilibrio)",
+     "Cuéntalo en dos frases el motivo por el que El pH y el equilibrio tiene un papel central. (El pH y el equilibrio)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El pH y el equilibrio e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El pH y el equilibrio al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El pH y el equilibrio.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El pH y el equilibrio y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El pH y el equilibrio",
+     "propiedad de El pH y el equilibrio",
+     "ejemplo de El pH y el equilibrio",
+     "importancia de El pH y el equilibrio",
+     "verificación de El pH y el equilibrio"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l22": {
+   "es": {
+    "title": "Las reacciones redox",
+    "theory": "La disciplina de la Química estudia las reacciones redox con un enfoque riguroso y práctico. En esta lección se trata el concepto de las reacciones redox, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las reacciones redox en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las reacciones redox en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las reacciones redox y su papel en la disciplina. (Las reacciones redox)",
+     "Cuáles son las características principales de Las reacciones redox que se deben recordar? (Las reacciones redox)",
+     "Cita un ejemplo concreto de Las reacciones redox en el estudio de la disciplina. (Las reacciones redox)",
+     "Por qué Las reacciones redox es importante? Responde en una frase clara. (Las reacciones redox)",
+     "Indica con qué palabras clave se puede describir Las reacciones redox y su concepto. (Las reacciones redox)"
+    ],
+    "test": [
+     "Qué se entiende por Las reacciones redox en el lenguaje de la disciplina? (Las reacciones redox)",
+     "Qué frase define correctamente Las reacciones redox entre las siguientes? (Las reacciones redox)",
+     "Cómo se aplica Las reacciones redox en un ejemplo concreto de estudio? (Las reacciones redox)",
+     "Qué paso es esencial cuando se trabaja con Las reacciones redox? (Las reacciones redox)",
+     "Cuéntalo en dos frases el motivo por el que Las reacciones redox tiene un papel central. (Las reacciones redox)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las reacciones redox e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las reacciones redox al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las reacciones redox.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las reacciones redox y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las reacciones redox",
+     "propiedad de Las reacciones redox",
+     "ejemplo de Las reacciones redox",
+     "importancia de Las reacciones redox",
+     "verificación de Las reacciones redox"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l23": {
+   "es": {
+    "title": "El equilibrio y la presión",
+    "theory": "La disciplina de la Química estudia el equilibrio y la presión con un enfoque riguroso y práctico. En esta lección se trata el concepto de el equilibrio y la presión, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de el equilibrio y la presión en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de el equilibrio y la presión en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es El equilibrio y la presión y su papel en la disciplina. (El equilibrio y la presión)",
+     "Cuáles son las características principales de El equilibrio y la presión que se deben recordar? (El equilibrio y la presión)",
+     "Cita un ejemplo concreto de El equilibrio y la presión en el estudio de la disciplina. (El equilibrio y la presión)",
+     "Por qué El equilibrio y la presión es importante? Responde en una frase clara. (El equilibrio y la presión)",
+     "Indica con qué palabras clave se puede describir El equilibrio y la presión y su concepto. (El equilibrio y la presión)"
+    ],
+    "test": [
+     "Qué se entiende por El equilibrio y la presión en el lenguaje de la disciplina? (El equilibrio y la presión)",
+     "Qué frase define correctamente El equilibrio y la presión entre las siguientes? (El equilibrio y la presión)",
+     "Cómo se aplica El equilibrio y la presión en un ejemplo concreto de estudio? (El equilibrio y la presión)",
+     "Qué paso es esencial cuando se trabaja con El equilibrio y la presión? (El equilibrio y la presión)",
+     "Cuéntalo en dos frases el motivo por el que El equilibrio y la presión tiene un papel central. (El equilibrio y la presión)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de El equilibrio y la presión e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de El equilibrio y la presión al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de El equilibrio y la presión.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de El equilibrio y la presión y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de El equilibrio y la presión",
+     "propiedad de El equilibrio y la presión",
+     "ejemplo de El equilibrio y la presión",
+     "importancia de El equilibrio y la presión",
+     "verificación de El equilibrio y la presión"
+    ]
+   }
+  },
+  "eu-year-es-advanced-uni-ba-2-l24": {
+   "es": {
+    "title": "Las reacciones en solución",
+    "theory": "La disciplina de la Química estudia las reacciones en solución con un enfoque riguroso y práctico. En esta lección se trata el concepto de las reacciones en solución, se analizan sus propiedades fundamentales y se aplican los mismos principios en ejemplos y ejercicios, para consolidar el aprendizaje paso a paso.",
+    "sample": "Un ejemplo concreto de las reacciones en solución en la Química ayuda a fijar el concepto y a comprender cómo se aplica en la práctica.",
+    "worked": "Partimos del concepto de las reacciones en solución en la Química. Analizamos el ejemplo paso a paso: primero identificamos los elementos esenciales del fenómeno o la estructura, luego aplicamos la regla o el principio correspondiente y verificamos el resultado con un control final, consolidando así el aprendizaje de la lección.",
+    "exercises": [
+     "Explica con palabras sencillas qué es Las reacciones en solución y su papel en la disciplina. (Las reacciones en solución)",
+     "Cuáles son las características principales de Las reacciones en solución que se deben recordar? (Las reacciones en solución)",
+     "Cita un ejemplo concreto de Las reacciones en solución en el estudio de la disciplina. (Las reacciones en solución)",
+     "Por qué Las reacciones en solución es importante? Responde en una frase clara. (Las reacciones en solución)",
+     "Indica con qué palabras clave se puede describir Las reacciones en solución y su concepto. (Las reacciones en solución)"
+    ],
+    "test": [
+     "Qué se entiende por Las reacciones en solución en el lenguaje de la disciplina? (Las reacciones en solución)",
+     "Qué frase define correctamente Las reacciones en solución entre las siguientes? (Las reacciones en solución)",
+     "Cómo se aplica Las reacciones en solución en un ejemplo concreto de estudio? (Las reacciones en solución)",
+     "Qué paso es esencial cuando se trabaja con Las reacciones en solución? (Las reacciones en solución)",
+     "Cuéntalo en dos frases el motivo por el que Las reacciones en solución tiene un papel central. (Las reacciones en solución)"
+    ],
+    "steps": [
+     "Primero lee con atención el concepto de Las reacciones en solución e identifica los términos clave y las definiciones fundamentales.",
+     "Luego analiza el ejemplo paso a paso, aplicando el principio de Las reacciones en solución al caso concreto propuesto en la lección.",
+     "Después resuelve los ejercicios uno por uno, usando el mismo razonamiento visto en el ejemplo de Las reacciones en solución.",
+     "Verifica cada respuesta comprobando que es coherente con el concepto de Las reacciones en solución y con la regla aplicada."
+    ],
+    "answers": [
+     "concepto de Las reacciones en solución",
+     "propiedad de Las reacciones en solución",
+     "ejemplo de Las reacciones en solución",
+     "importancia de Las reacciones en solución",
+     "verificación de Las reacciones en solución"
+    ]
+   }
+  }
+ }
+}

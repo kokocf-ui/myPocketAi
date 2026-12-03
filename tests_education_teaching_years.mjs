@@ -135,6 +135,6 @@ console.log('education teaching years (authored files): OK');
   }
  }
  scope.hgJourney.subject='history';
- assert.deepEqual(ids('ES','lower','history'),[]);
+ assert.deepEqual(ids('ES','lower','history'),['ESO1','ESO2','ESO3','ESO4'],'ES history ESO years are now offered');
 }
 console.log('education teaching years (history/geography): OK');

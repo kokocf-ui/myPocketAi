@@ -24,17 +24,19 @@ const allowedBy={RO:{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:[
  // France (BO cycles 2/3/4, lycée 2nde/1re spé/Terminale spé, Licence Sorbonne), written in French.
  FR:{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // Italy (Indicazioni nazionali DM 221/2025, DM 254/2012, DM 211/2010, Sapienza Matematica), written in Italian.
- IT:{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
+ IT:{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // Spain (RD 157/2022 LOMLOE), written in Spanish.
+ ES:{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
 let lessons=0;
 for(const entry of loaded.years){
  const allowed=allowedBy[entry.country];
  assert.ok(allowed,'national Math pack country: '+entry.country);
  assert.ok(allowed[entry.stage]?.includes(entry.grade),entry.country+' Math pack year: '+entry.stage+' '+entry.grade);
- const lang=entry.country==='RO'?'ro':entry.country==='FR'?'fr':entry.country==='IT'?'it':'de';
+ const lang=entry.country==='RO'?'ro':entry.country==='FR'?'fr':entry.country==='IT'?'it':entry.country==='ES'?'es':'de';
  const pack=await literatureLoadNationalYear(entry,lang,{subject:'math',storage:null,fetcher});
  assert.ok(urls.at(-1).startsWith('/education/math/authored/'+entry.country+'/'));
  assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(entry.country==='RO'?30:24),'lessons per year: '+entry.grade);
- assert.match(pack.labels[0],entry.country==='RO'?/Matematic/:entry.country==='FR'?/Mathématiques/:entry.country==='IT'?/Matematica/:/Mathematik/);
+ assert.match(pack.labels[0],entry.country==='RO'?/Matematic/:entry.country==='FR'?/Mathématiques/:entry.country==='IT'?/Matematica/:entry.country==='ES'?/Matemáticas/:/Mathematik/);
  for(const key of Object.keys(pack.chapters)){
   const row=pack.chapters[key][lang];lessons++;
   if(entry.country==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);

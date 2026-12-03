@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "8cc9f4919d8ed08b41914c8d428e44d35dee735b9e19ced33ad6592d4288fd4c",
+ "version": "a275ec46e8e1da1f643610e9cfe40ed79c79662a659b965211f46f68a1458dc7",
  "years": [
   {
    "country": "DE",
@@ -129,6 +129,201 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "66ebc0a9eb9e244f68db703ef97bdd72e5f370c1e245c4827ba7cdd2e6e812a6"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-1",
+     "version": "7c48f57ad165412500c9992cd1b636f5562fb5bd4ec234aa6f61539c8e148301"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-2",
+     "version": "e563e6aba136fedcf2af9c19fb6d7bded654f9c506f84624e97369ee77f72a15"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-3",
+     "version": "3613c10e84a4158935b530744c75f96c1af9e0d17080f2420bda548d9e8b5bbf"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p1",
+     "version": "4df446aab6395a059b0c672feca49bc8244256d8a2ccab3b665e9ff4cae26301"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p2",
+     "version": "929fb68937f3439c37ad3831d4697a206e294b412e7f9313f1781460939d7579"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p3",
+     "version": "ea307fbe33792be9939da4d7e67cf869d490411c15d5e8ef53cb2e3e29e56ee6"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P4",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p4",
+     "version": "746663b3b05bc54cb96163616743ccb10f6358db599c9226338dd8310c78d2dd"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P5",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p5",
+     "version": "3f2584f7505ab1eb27b989c01bf5f3f0495ed2217b60ed961f4818ce37aecb43"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "beginner",
+   "grade": "P6",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-p6",
+     "version": "e2d1791747c04deec50994e8a636ef1ef1e6efc63017c4875fd56b15d0ba5c6b"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso1",
+     "version": "a1d04054ac980dc2f5f4b4b8627d00f691e8a8b0b6119cc7923332ebf8fffd1e"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso2",
+     "version": "636439cf1f23837d58609d3d9c76d16c2d1d86bc030cce51a002fc9e00b9cad9"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso3",
+     "version": "8c106dfbbe0ec052502ab17573f572c43c46be2efa11f305d14f8f72f8ff7b8d"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO4",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso4",
+     "version": "34ea9972ae001fb3e2bf09d02eb13a8c9cc01632e1e6626e19531d930e52994a"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b1",
+     "version": "68c0e953b7c22ae62a3da7fe751372ff404e9f89c4a1e58c1b0b27547465a923"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b2",
+     "version": "81d3c1226fd8e0629c0e040e3367c217da2986df76ddd07375162be04c1405be"
     }
    ]
   },

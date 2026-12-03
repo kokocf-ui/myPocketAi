@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "1a2bd87a1fde5be99047ec39b62a235371f0297caa10dd47c8e8a8c2e98e2e4a",
+ "version": "5e83f9a6b4eeafe553a1a1103b2d58a6d299db8b8bca6da40613068c064ed23d",
  "years": [
   {
    "country": "DE",
@@ -77,6 +77,123 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "62b86180efd771746872d5b785cbcab8e6fc8ae200e9b1cdcc3cf977678ad725"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-1",
+     "version": "c17d6522035e18405269e5d2fc23e1d64c6452714eec937d6e9cd1a5a2b84698"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-2",
+     "version": "72cb2e7431c7a8dcf9a3ee959bff324dd0cf0ea84ad24a90e6d1609565d4ebf0"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-uni-ba-3",
+     "version": "9f0191d0a5e57ec2d7d2d6b96524ad6e489c2207546bcf863baade5d9a459ebb"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso1",
+     "version": "f64da9363ee2caf4a35b673c4c3cc0751f4b0f263d7a75362d3e20a51b70b419"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso2",
+     "version": "7996fd3c2258c8de2de5163c3b5876a91cdaeea96e0068d1e6659cd856c2938f"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO3",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso3",
+     "version": "2e5e0b7f3a7d6ff47bc7931b39a307caa2f738d01d7f1cc96b528ade5693b40d"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "lower",
+   "grade": "ESO4",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-eso4",
+     "version": "d7993fa3459eca650162d6b85395c3e0332001b8c405892142b3da24094d8fef"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B1",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b1",
+     "version": "19492817c5f7444937255296ca7faffee0aeb636bbebf33b2c6b6b50821e403e"
+    }
+   ]
+  },
+  {
+   "country": "ES",
+   "stage": "medium",
+   "grade": "B2",
+   "languages": [
+    {
+     "lang": "es",
+     "name": "Español",
+     "file": "es-b2",
+     "version": "67e4797317808d64b98f4c998eba342dfc40d9c0964b6704d9e2f75b49b44d78"
     }
    ]
   },
