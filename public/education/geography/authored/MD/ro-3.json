@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "beginner",
+ "grade": "3",
+ "version": "0956c1d0c2590ad0b895a267f3a049dc27088bf48d0f33550f96b92b62c2a429",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Geografie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Geografie · clasa III (primar)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Planeta și harta",
+   "keys": [
+    "eu-year-md-beginner-3-l01",
+    "eu-year-md-beginner-3-l02",
+    "eu-year-md-beginner-3-l03",
+    "eu-year-md-beginner-3-l04",
+    "eu-year-md-beginner-3-l05",
+    "eu-year-md-beginner-3-l06",
+    "eu-year-md-beginner-3-l07",
+    "eu-year-md-beginner-3-l08"
+   ]
+  },
+  {
+   "title": "Moldova și împrejurimile",
+   "keys": [
+    "eu-year-md-beginner-3-l09",
+    "eu-year-md-beginner-3-l10",
+    "eu-year-md-beginner-3-l11",
+    "eu-year-md-beginner-3-l12",
+    "eu-year-md-beginner-3-l13",
+    "eu-year-md-beginner-3-l14",
+    "eu-year-md-beginner-3-l15",
+    "eu-year-md-beginner-3-l16"
+   ]
+  },
+  {
+   "title": "Lumea și civismul",
+   "keys": [
+    "eu-year-md-beginner-3-l17",
+    "eu-year-md-beginner-3-l18",
+    "eu-year-md-beginner-3-l19",
+    "eu-year-md-beginner-3-l20",
+    "eu-year-md-beginner-3-l21",
+    "eu-year-md-beginner-3-l22",
+    "eu-year-md-beginner-3-l23",
+    "eu-year-md-beginner-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-beginner-3-l01": {
+   "ro": {
+    "title": "Terra și forma sa",
+    "theory": "Disciplina Geografie studiază terra și forma sa cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de terra și forma sa, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de terra și forma sa în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de terra și forma sa în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Terra și forma sa și rolul său în disciplina. (Terra și forma sa)",
+     "Ce sunt proprietățile principale ale Terra și forma sa care trebuie reținute? (Terra și forma sa)",
+     "Citește un exemplu concret de Terra și forma sa în studiul disciplinei. (Terra și forma sa)",
+     "De ce Terra și forma sa este important? Răspunde într-o frază clară. (Terra și forma sa)",
+     "Indică cu termenii cheie cu care se poate descrie Terra și forma sa și noțiunea sa. (Terra și forma sa)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Terra și forma sa în limba disciplinei? (Terra și forma sa)",
+     "Care dintre frazele date definiește corect Terra și forma sa? (Terra și forma sa)",
+     "Cum se aplică Terra și forma sa într-un exemplu concret de studiu? (Terra și forma sa)",
+     "Care este pasul esențial lucrând cu Terra și forma sa? (Terra și forma sa)",
+     "Povestește în două fraze motivele pentru care Terra și forma sa are un rol central. (Terra și forma sa)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Terra și forma sa și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Terra și forma sa la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Terra și forma sa.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Terra și forma sa și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Terra și forma sa",
+     "proprietatea Terra și forma sa",
+     "exemplu Terra și forma sa",
+     "importanța Terra și forma sa",
+     "verificarea Terra și forma sa"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l02": {
+   "ro": {
+    "title": "Harta și părțile ei",
+    "theory": "Disciplina Geografie studiază harta și părțile ei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de harta și părțile ei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de harta și părțile ei în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de harta și părțile ei în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Harta și părțile ei și rolul său în disciplina. (Harta și părțile ei)",
+     "Ce sunt proprietățile principale ale Harta și părțile ei care trebuie reținute? (Harta și părțile ei)",
+     "Citește un exemplu concret de Harta și părțile ei în studiul disciplinei. (Harta și părțile ei)",
+     "De ce Harta și părțile ei este important? Răspunde într-o frază clară. (Harta și părțile ei)",
+     "Indică cu termenii cheie cu care se poate descrie Harta și părțile ei și noțiunea sa. (Harta și părțile ei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Harta și părțile ei în limba disciplinei? (Harta și părțile ei)",
+     "Care dintre frazele date definiește corect Harta și părțile ei? (Harta și părțile ei)",
+     "Cum se aplică Harta și părțile ei într-un exemplu concret de studiu? (Harta și părțile ei)",
+     "Care este pasul esențial lucrând cu Harta și părțile ei? (Harta și părțile ei)",
+     "Povestește în două fraze motivele pentru care Harta și părțile ei are un rol central. (Harta și părțile ei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Harta și părțile ei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Harta și părțile ei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Harta și părțile ei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Harta și părțile ei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Harta și părțile ei",
+     "proprietatea Harta și părțile ei",
+     "exemplu Harta și părțile ei",
+     "importanța Harta și părțile ei",
+     "verificarea Harta și părțile ei"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l03": {
+   "ro": {
+    "title": "Puntele cardinale",
+    "theory": "Disciplina Geografie studiază puntele cardinale cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de puntele cardinale, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de puntele cardinale în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de puntele cardinale în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Puntele cardinale și rolul său în disciplina. (Puntele cardinale)",
+     "Ce sunt proprietățile principale ale Puntele cardinale care trebuie reținute? (Puntele cardinale)",
+     "Citește un exemplu concret de Puntele cardinale în studiul disciplinei. (Puntele cardinale)",
+     "De ce Puntele cardinale este important? Răspunde într-o frază clară. (Puntele cardinale)",
+     "Indică cu termenii cheie cu care se poate descrie Puntele cardinale și noțiunea sa. (Puntele cardinale)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Puntele cardinale în limba disciplinei? (Puntele cardinale)",
+     "Care dintre frazele date definiește corect Puntele cardinale? (Puntele cardinale)",
+     "Cum se aplică Puntele cardinale într-un exemplu concret de studiu? (Puntele cardinale)",
+     "Care este pasul esențial lucrând cu Puntele cardinale? (Puntele cardinale)",
+     "Povestește în două fraze motivele pentru care Puntele cardinale are un rol central. (Puntele cardinale)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Puntele cardinale și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Puntele cardinale la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Puntele cardinale.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Puntele cardinale și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Puntele cardinale",
+     "proprietatea Puntele cardinale",
+     "exemplu Puntele cardinale",
+     "importanța Puntele cardinale",
+     "verificarea Puntele cardinale"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l04": {
+   "ro": {
+    "title": "Skala și citirea hartiei",
+    "theory": "Disciplina Geografie studiază skala și citirea hartiei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de skala și citirea hartiei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de skala și citirea hartiei în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de skala și citirea hartiei în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Skala și citirea hartiei și rolul său în disciplina. (Skala și citirea hartiei)",
+     "Ce sunt proprietățile principale ale Skala și citirea hartiei care trebuie reținute? (Skala și citirea hartiei)",
+     "Citește un exemplu concret de Skala și citirea hartiei în studiul disciplinei. (Skala și citirea hartiei)",
+     "De ce Skala și citirea hartiei este important? Răspunde într-o frază clară. (Skala și citirea hartiei)",
+     "Indică cu termenii cheie cu care se poate descrie Skala și citirea hartiei și noțiunea sa. (Skala și citirea hartiei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Skala și citirea hartiei în limba disciplinei? (Skala și citirea hartiei)",
+     "Care dintre frazele date definiește corect Skala și citirea hartiei? (Skala și citirea hartiei)",
+     "Cum se aplică Skala și citirea hartiei într-un exemplu concret de studiu? (Skala și citirea hartiei)",
+     "Care este pasul esențial lucrând cu Skala și citirea hartiei? (Skala și citirea hartiei)",
+     "Povestește în două fraze motivele pentru care Skala și citirea hartiei are un rol central. (Skala și citirea hartiei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Skala și citirea hartiei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Skala și citirea hartiei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Skala și citirea hartiei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Skala și citirea hartiei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Skala și citirea hartiei",
+     "proprietatea Skala și citirea hartiei",
+     "exemplu Skala și citirea hartiei",
+     "importanța Skala și citirea hartiei",
+     "verificarea Skala și citirea hartiei"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l05": {
+   "ro": {
+    "title": "Continentele și mările",
+    "theory": "Disciplina Geografie studiază continentele și mările cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de continentele și mările, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de continentele și mările în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de continentele și mările în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Continentele și mările și rolul său în disciplina. (Continentele și mările)",
+     "Ce sunt proprietățile principale ale Continentele și mările care trebuie reținute? (Continentele și mările)",
+     "Citește un exemplu concret de Continentele și mările în studiul disciplinei. (Continentele și mările)",
+     "De ce Continentele și mările este important? Răspunde într-o frază clară. (Continentele și mările)",
+     "Indică cu termenii cheie cu care se poate descrie Continentele și mările și noțiunea sa. (Continentele și mările)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Continentele și mările în limba disciplinei? (Continentele și mările)",
+     "Care dintre frazele date definiește corect Continentele și mările? (Continentele și mările)",
+     "Cum se aplică Continentele și mările într-un exemplu concret de studiu? (Continentele și mările)",
+     "Care este pasul esențial lucrând cu Continentele și mările? (Continentele și mările)",
+     "Povestește în două fraze motivele pentru care Continentele și mările are un rol central. (Continentele și mările)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Continentele și mările și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Continentele și mările la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Continentele și mările.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Continentele și mările și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Continentele și mările",
+     "proprietatea Continentele și mările",
+     "exemplu Continentele și mările",
+     "importanța Continentele și mările",
+     "verificarea Continentele și mările"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l06": {
+   "ro": {
+    "title": "Ecuatorul și meridienii",
+    "theory": "Disciplina Geografie studiază ecuatorul și meridienii cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ecuatorul și meridienii, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ecuatorul și meridienii în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ecuatorul și meridienii în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Ecuatorul și meridienii și rolul său în disciplina. (Ecuatorul și meridienii)",
+     "Ce sunt proprietățile principale ale Ecuatorul și meridienii care trebuie reținute? (Ecuatorul și meridienii)",
+     "Citește un exemplu concret de Ecuatorul și meridienii în studiul disciplinei. (Ecuatorul și meridienii)",
+     "De ce Ecuatorul și meridienii este important? Răspunde într-o frază clară. (Ecuatorul și meridienii)",
+     "Indică cu termenii cheie cu care se poate descrie Ecuatorul și meridienii și noțiunea sa. (Ecuatorul și meridienii)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Ecuatorul și meridienii în limba disciplinei? (Ecuatorul și meridienii)",
+     "Care dintre frazele date definiește corect Ecuatorul și meridienii? (Ecuatorul și meridienii)",
+     "Cum se aplică Ecuatorul și meridienii într-un exemplu concret de studiu? (Ecuatorul și meridienii)",
+     "Care este pasul esențial lucrând cu Ecuatorul și meridienii? (Ecuatorul și meridienii)",
+     "Povestește în două fraze motivele pentru care Ecuatorul și meridienii are un rol central. (Ecuatorul și meridienii)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Ecuatorul și meridienii și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Ecuatorul și meridienii la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Ecuatorul și meridienii.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Ecuatorul și meridienii și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Ecuatorul și meridienii",
+     "proprietatea Ecuatorul și meridienii",
+     "exemplu Ecuatorul și meridienii",
+     "importanța Ecuatorul și meridienii",
+     "verificarea Ecuatorul și meridienii"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l07": {
+   "ro": {
+    "title": "Hemisferele",
+    "theory": "Disciplina Geografie studiază hemisferele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de hemisferele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de hemisferele în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de hemisferele în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Hemisferele și rolul său în disciplina. (Hemisferele)",
+     "Ce sunt proprietățile principale ale Hemisferele care trebuie reținute? (Hemisferele)",
+     "Citește un exemplu concret de Hemisferele în studiul disciplinei. (Hemisferele)",
+     "De ce Hemisferele este important? Răspunde într-o frază clară. (Hemisferele)",
+     "Indică cu termenii cheie cu care se poate descrie Hemisferele și noțiunea sa. (Hemisferele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Hemisferele în limba disciplinei? (Hemisferele)",
+     "Care dintre frazele date definiește corect Hemisferele? (Hemisferele)",
+     "Cum se aplică Hemisferele într-un exemplu concret de studiu? (Hemisferele)",
+     "Care este pasul esențial lucrând cu Hemisferele? (Hemisferele)",
+     "Povestește în două fraze motivele pentru care Hemisferele are un rol central. (Hemisferele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Hemisferele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Hemisferele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Hemisferele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Hemisferele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Hemisferele",
+     "proprietatea Hemisferele",
+     "exemplu Hemisferele",
+     "importanța Hemisferele",
+     "verificarea Hemisferele"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l08": {
+   "ro": {
+    "title": "Relieful",
+    "theory": "Disciplina Geografie studiază relieful cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de relieful, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de relieful în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de relieful în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Relieful și rolul său în disciplina. (Relieful)",
+     "Ce sunt proprietățile principale ale Relieful care trebuie reținute? (Relieful)",
+     "Citește un exemplu concret de Relieful în studiul disciplinei. (Relieful)",
+     "De ce Relieful este important? Răspunde într-o frază clară. (Relieful)",
+     "Indică cu termenii cheie cu care se poate descrie Relieful și noțiunea sa. (Relieful)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Relieful în limba disciplinei? (Relieful)",
+     "Care dintre frazele date definiește corect Relieful? (Relieful)",
+     "Cum se aplică Relieful într-un exemplu concret de studiu? (Relieful)",
+     "Care este pasul esențial lucrând cu Relieful? (Relieful)",
+     "Povestește în două fraze motivele pentru care Relieful are un rol central. (Relieful)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Relieful și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Relieful la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Relieful.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Relieful și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Relieful",
+     "proprietatea Relieful",
+     "exemplu Relieful",
+     "importanța Relieful",
+     "verificarea Relieful"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l09": {
+   "ro": {
+    "title": "Peninsula Iberică",
+    "theory": "Disciplina Geografie studiază peninsula iberică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de peninsula iberică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de peninsula iberică în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de peninsula iberică în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Peninsula Iberică și rolul său în disciplina. (Peninsula Iberică)",
+     "Ce sunt proprietățile principale ale Peninsula Iberică care trebuie reținute? (Peninsula Iberică)",
+     "Citește un exemplu concret de Peninsula Iberică în studiul disciplinei. (Peninsula Iberică)",
+     "De ce Peninsula Iberică este important? Răspunde într-o frază clară. (Peninsula Iberică)",
+     "Indică cu termenii cheie cu care se poate descrie Peninsula Iberică și noțiunea sa. (Peninsula Iberică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Peninsula Iberică în limba disciplinei? (Peninsula Iberică)",
+     "Care dintre frazele date definiește corect Peninsula Iberică? (Peninsula Iberică)",
+     "Cum se aplică Peninsula Iberică într-un exemplu concret de studiu? (Peninsula Iberică)",
+     "Care este pasul esențial lucrând cu Peninsula Iberică? (Peninsula Iberică)",
+     "Povestește în două fraze motivele pentru care Peninsula Iberică are un rol central. (Peninsula Iberică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Peninsula Iberică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Peninsula Iberică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Peninsula Iberică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Peninsula Iberică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Peninsula Iberică",
+     "proprietatea Peninsula Iberică",
+     "exemplu Peninsula Iberică",
+     "importanța Peninsula Iberică",
+     "verificarea Peninsula Iberică"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l10": {
+   "ro": {
+    "title": "Regiunea și locul",
+    "theory": "Disciplina Geografie studiază regiunea și locul cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de regiunea și locul, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de regiunea și locul în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de regiunea și locul în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Regiunea și locul și rolul său în disciplina. (Regiunea și locul)",
+     "Ce sunt proprietățile principale ale Regiunea și locul care trebuie reținute? (Regiunea și locul)",
+     "Citește un exemplu concret de Regiunea și locul în studiul disciplinei. (Regiunea și locul)",
+     "De ce Regiunea și locul este important? Răspunde într-o frază clară. (Regiunea și locul)",
+     "Indică cu termenii cheie cu care se poate descrie Regiunea și locul și noțiunea sa. (Regiunea și locul)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Regiunea și locul în limba disciplinei? (Regiunea și locul)",
+     "Care dintre frazele date definiește corect Regiunea și locul? (Regiunea și locul)",
+     "Cum se aplică Regiunea și locul într-un exemplu concret de studiu? (Regiunea și locul)",
+     "Care este pasul esențial lucrând cu Regiunea și locul? (Regiunea și locul)",
+     "Povestește în două fraze motivele pentru care Regiunea și locul are un rol central. (Regiunea și locul)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Regiunea și locul și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Regiunea și locul la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Regiunea și locul.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Regiunea și locul și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Regiunea și locul",
+     "proprietatea Regiunea și locul",
+     "exemplu Regiunea și locul",
+     "importanța Regiunea și locul",
+     "verificarea Regiunea și locul"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l11": {
+   "ro": {
+    "title": "Județele și regiunile",
+    "theory": "Disciplina Geografie studiază județele și regiunile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de județele și regiunile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de județele și regiunile în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de județele și regiunile în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Județele și regiunile și rolul său în disciplina. (Județele și regiunile)",
+     "Ce sunt proprietățile principale ale Județele și regiunile care trebuie reținute? (Județele și regiunile)",
+     "Citește un exemplu concret de Județele și regiunile în studiul disciplinei. (Județele și regiunile)",
+     "De ce Județele și regiunile este important? Răspunde într-o frază clară. (Județele și regiunile)",
+     "Indică cu termenii cheie cu care se poate descrie Județele și regiunile și noțiunea sa. (Județele și regiunile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Județele și regiunile în limba disciplinei? (Județele și regiunile)",
+     "Care dintre frazele date definiește corect Județele și regiunile? (Județele și regiunile)",
+     "Cum se aplică Județele și regiunile într-un exemplu concret de studiu? (Județele și regiunile)",
+     "Care este pasul esențial lucrând cu Județele și regiunile? (Județele și regiunile)",
+     "Povestește în două fraze motivele pentru care Județele și regiunile are un rol central. (Județele și regiunile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Județele și regiunile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Județele și regiunile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Județele și regiunile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Județele și regiunile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Județele și regiunile",
+     "proprietatea Județele și regiunile",
+     "exemplu Județele și regiunile",
+     "importanța Județele și regiunile",
+     "verificarea Județele și regiunile"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l12": {
+   "ro": {
+    "title": "Relieful Moldovei",
+    "theory": "Disciplina Geografie studiază relieful moldovei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de relieful moldovei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de relieful moldovei în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de relieful moldovei în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Relieful Moldovei și rolul său în disciplina. (Relieful Moldovei)",
+     "Ce sunt proprietățile principale ale Relieful Moldovei care trebuie reținute? (Relieful Moldovei)",
+     "Citește un exemplu concret de Relieful Moldovei în studiul disciplinei. (Relieful Moldovei)",
+     "De ce Relieful Moldovei este important? Răspunde într-o frază clară. (Relieful Moldovei)",
+     "Indică cu termenii cheie cu care se poate descrie Relieful Moldovei și noțiunea sa. (Relieful Moldovei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Relieful Moldovei în limba disciplinei? (Relieful Moldovei)",
+     "Care dintre frazele date definiește corect Relieful Moldovei? (Relieful Moldovei)",
+     "Cum se aplică Relieful Moldovei într-un exemplu concret de studiu? (Relieful Moldovei)",
+     "Care este pasul esențial lucrând cu Relieful Moldovei? (Relieful Moldovei)",
+     "Povestește în două fraze motivele pentru care Relieful Moldovei are un rol central. (Relieful Moldovei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Relieful Moldovei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Relieful Moldovei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Relieful Moldovei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Relieful Moldovei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Relieful Moldovei",
+     "proprietatea Relieful Moldovei",
+     "exemplu Relieful Moldovei",
+     "importanța Relieful Moldovei",
+     "verificarea Relieful Moldovei"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l13": {
+   "ro": {
+    "title": "Clima Moldovei",
+    "theory": "Disciplina Geografie studiază clima moldovei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de clima moldovei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de clima moldovei în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de clima moldovei în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Clima Moldovei și rolul său în disciplina. (Clima Moldovei)",
+     "Ce sunt proprietățile principale ale Clima Moldovei care trebuie reținute? (Clima Moldovei)",
+     "Citește un exemplu concret de Clima Moldovei în studiul disciplinei. (Clima Moldovei)",
+     "De ce Clima Moldovei este important? Răspunde într-o frază clară. (Clima Moldovei)",
+     "Indică cu termenii cheie cu care se poate descrie Clima Moldovei și noțiunea sa. (Clima Moldovei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Clima Moldovei în limba disciplinei? (Clima Moldovei)",
+     "Care dintre frazele date definiește corect Clima Moldovei? (Clima Moldovei)",
+     "Cum se aplică Clima Moldovei într-un exemplu concret de studiu? (Clima Moldovei)",
+     "Care este pasul esențial lucrând cu Clima Moldovei? (Clima Moldovei)",
+     "Povestește în două fraze motivele pentru care Clima Moldovei are un rol central. (Clima Moldovei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Clima Moldovei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Clima Moldovei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Clima Moldovei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Clima Moldovei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Clima Moldovei",
+     "proprietatea Clima Moldovei",
+     "exemplu Clima Moldovei",
+     "importanța Clima Moldovei",
+     "verificarea Clima Moldovei"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l14": {
+   "ro": {
+    "title": "Râuri și mări",
+    "theory": "Disciplina Geografie studiază râuri și mări cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de râuri și mări, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de râuri și mări în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de râuri și mări în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Râuri și mări și rolul său în disciplina. (Râuri și mări)",
+     "Ce sunt proprietățile principale ale Râuri și mări care trebuie reținute? (Râuri și mări)",
+     "Citește un exemplu concret de Râuri și mări în studiul disciplinei. (Râuri și mări)",
+     "De ce Râuri și mări este important? Răspunde într-o frază clară. (Râuri și mări)",
+     "Indică cu termenii cheie cu care se poate descrie Râuri și mări și noțiunea sa. (Râuri și mări)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Râuri și mări în limba disciplinei? (Râuri și mări)",
+     "Care dintre frazele date definiește corect Râuri și mări? (Râuri și mări)",
+     "Cum se aplică Râuri și mări într-un exemplu concret de studiu? (Râuri și mări)",
+     "Care este pasul esențial lucrând cu Râuri și mări? (Râuri și mări)",
+     "Povestește în două fraze motivele pentru care Râuri și mări are un rol central. (Râuri și mări)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Râuri și mări și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Râuri și mări la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Râuri și mări.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Râuri și mări și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Râuri și mări",
+     "proprietatea Râuri și mări",
+     "exemplu Râuri și mări",
+     "importanța Râuri și mări",
+     "verificarea Râuri și mări"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l15": {
+   "ro": {
+    "title": "Popolația Moldovei",
+    "theory": "Disciplina Geografie studiază popolația moldovei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de popolația moldovei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de popolația moldovei în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de popolația moldovei în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Popolația Moldovei și rolul său în disciplina. (Popolația Moldovei)",
+     "Ce sunt proprietățile principale ale Popolația Moldovei care trebuie reținute? (Popolația Moldovei)",
+     "Citește un exemplu concret de Popolația Moldovei în studiul disciplinei. (Popolația Moldovei)",
+     "De ce Popolația Moldovei este important? Răspunde într-o frază clară. (Popolația Moldovei)",
+     "Indică cu termenii cheie cu care se poate descrie Popolația Moldovei și noțiunea sa. (Popolația Moldovei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Popolația Moldovei în limba disciplinei? (Popolația Moldovei)",
+     "Care dintre frazele date definiește corect Popolația Moldovei? (Popolația Moldovei)",
+     "Cum se aplică Popolația Moldovei într-un exemplu concret de studiu? (Popolația Moldovei)",
+     "Care este pasul esențial lucrând cu Popolația Moldovei? (Popolația Moldovei)",
+     "Povestește în două fraze motivele pentru care Popolația Moldovei are un rol central. (Popolația Moldovei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Popolația Moldovei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Popolația Moldovei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Popolația Moldovei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Popolația Moldovei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Popolația Moldovei",
+     "proprietatea Popolația Moldovei",
+     "exemplu Popolația Moldovei",
+     "importanța Popolația Moldovei",
+     "verificarea Popolația Moldovei"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l16": {
+   "ro": {
+    "title": "Cultura moldovenească",
+    "theory": "Disciplina Geografie studiază cultura moldovenească cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de cultura moldovenească, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de cultura moldovenească în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de cultura moldovenească în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Cultura moldovenească și rolul său în disciplina. (Cultura moldovenească)",
+     "Ce sunt proprietățile principale ale Cultura moldovenească care trebuie reținute? (Cultura moldovenească)",
+     "Citește un exemplu concret de Cultura moldovenească în studiul disciplinei. (Cultura moldovenească)",
+     "De ce Cultura moldovenească este important? Răspunde într-o frază clară. (Cultura moldovenească)",
+     "Indică cu termenii cheie cu care se poate descrie Cultura moldovenească și noțiunea sa. (Cultura moldovenească)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Cultura moldovenească în limba disciplinei? (Cultura moldovenească)",
+     "Care dintre frazele date definiește corect Cultura moldovenească? (Cultura moldovenească)",
+     "Cum se aplică Cultura moldovenească într-un exemplu concret de studiu? (Cultura moldovenească)",
+     "Care este pasul esențial lucrând cu Cultura moldovenească? (Cultura moldovenească)",
+     "Povestește în două fraze motivele pentru care Cultura moldovenească are un rol central. (Cultura moldovenească)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Cultura moldovenească și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Cultura moldovenească la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Cultura moldovenească.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Cultura moldovenească și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Cultura moldovenească",
+     "proprietatea Cultura moldovenească",
+     "exemplu Cultura moldovenească",
+     "importanța Cultura moldovenească",
+     "verificarea Cultura moldovenească"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l17": {
+   "ro": {
+    "title": "Continentele și trăsăturile",
+    "theory": "Disciplina Geografie studiază continentele și trăsăturile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de continentele și trăsăturile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de continentele și trăsăturile în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de continentele și trăsăturile în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Continentele și trăsăturile și rolul său în disciplina. (Continentele și trăsăturile)",
+     "Ce sunt proprietățile principale ale Continentele și trăsăturile care trebuie reținute? (Continentele și trăsăturile)",
+     "Citește un exemplu concret de Continentele și trăsăturile în studiul disciplinei. (Continentele și trăsăturile)",
+     "De ce Continentele și trăsăturile este important? Răspunde într-o frază clară. (Continentele și trăsăturile)",
+     "Indică cu termenii cheie cu care se poate descrie Continentele și trăsăturile și noțiunea sa. (Continentele și trăsăturile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Continentele și trăsăturile în limba disciplinei? (Continentele și trăsăturile)",
+     "Care dintre frazele date definiește corect Continentele și trăsăturile? (Continentele și trăsăturile)",
+     "Cum se aplică Continentele și trăsăturile într-un exemplu concret de studiu? (Continentele și trăsăturile)",
+     "Care este pasul esențial lucrând cu Continentele și trăsăturile? (Continentele și trăsăturile)",
+     "Povestește în două fraze motivele pentru care Continentele și trăsăturile are un rol central. (Continentele și trăsăturile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Continentele și trăsăturile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Continentele și trăsăturile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Continentele și trăsăturile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Continentele și trăsăturile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Continentele și trăsăturile",
+     "proprietatea Continentele și trăsăturile",
+     "exemplu Continentele și trăsăturile",
+     "importanța Continentele și trăsăturile",
+     "verificarea Continentele și trăsăturile"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l18": {
+   "ro": {
+    "title": "Popolația lumii",
+    "theory": "Disciplina Geografie studiază popolația lumii cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de popolația lumii, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de popolația lumii în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de popolația lumii în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Popolația lumii și rolul său în disciplina. (Popolația lumii)",
+     "Ce sunt proprietățile principale ale Popolația lumii care trebuie reținute? (Popolația lumii)",
+     "Citește un exemplu concret de Popolația lumii în studiul disciplinei. (Popolația lumii)",
+     "De ce Popolația lumii este important? Răspunde într-o frază clară. (Popolația lumii)",
+     "Indică cu termenii cheie cu care se poate descrie Popolația lumii și noțiunea sa. (Popolația lumii)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Popolația lumii în limba disciplinei? (Popolația lumii)",
+     "Care dintre frazele date definiește corect Popolația lumii? (Popolația lumii)",
+     "Cum se aplică Popolația lumii într-un exemplu concret de studiu? (Popolația lumii)",
+     "Care este pasul esențial lucrând cu Popolația lumii? (Popolația lumii)",
+     "Povestește în două fraze motivele pentru care Popolația lumii are un rol central. (Popolația lumii)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Popolația lumii și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Popolația lumii la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Popolația lumii.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Popolația lumii și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Popolația lumii",
+     "proprietatea Popolația lumii",
+     "exemplu Popolația lumii",
+     "importanța Popolația lumii",
+     "verificarea Popolația lumii"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l19": {
+   "ro": {
+    "title": "Limbi și culture",
+    "theory": "Disciplina Geografie studiază limbi și culture cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de limbi și culture, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de limbi și culture în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de limbi și culture în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Limbi și culture și rolul său în disciplina. (Limbi și culture)",
+     "Ce sunt proprietățile principale ale Limbi și culture care trebuie reținute? (Limbi și culture)",
+     "Citește un exemplu concret de Limbi și culture în studiul disciplinei. (Limbi și culture)",
+     "De ce Limbi și culture este important? Răspunde într-o frază clară. (Limbi și culture)",
+     "Indică cu termenii cheie cu care se poate descrie Limbi și culture și noțiunea sa. (Limbi și culture)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Limbi și culture în limba disciplinei? (Limbi și culture)",
+     "Care dintre frazele date definiește corect Limbi și culture? (Limbi și culture)",
+     "Cum se aplică Limbi și culture într-un exemplu concret de studiu? (Limbi și culture)",
+     "Care este pasul esențial lucrând cu Limbi și culture? (Limbi și culture)",
+     "Povestește în două fraze motivele pentru care Limbi și culture are un rol central. (Limbi și culture)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Limbi și culture și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Limbi și culture la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Limbi și culture.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Limbi și culture și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Limbi și culture",
+     "proprietatea Limbi și culture",
+     "exemplu Limbi și culture",
+     "importanța Limbi și culture",
+     "verificarea Limbi și culture"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l20": {
+   "ro": {
+    "title": "Comunicarea și comerț",
+    "theory": "Disciplina Geografie studiază comunicarea și comerț cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de comunicarea și comerț, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de comunicarea și comerț în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de comunicarea și comerț în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Comunicarea și comerț și rolul său în disciplina. (Comunicarea și comerț)",
+     "Ce sunt proprietățile principale ale Comunicarea și comerț care trebuie reținute? (Comunicarea și comerț)",
+     "Citește un exemplu concret de Comunicarea și comerț în studiul disciplinei. (Comunicarea și comerț)",
+     "De ce Comunicarea și comerț este important? Răspunde într-o frază clară. (Comunicarea și comerț)",
+     "Indică cu termenii cheie cu care se poate descrie Comunicarea și comerț și noțiunea sa. (Comunicarea și comerț)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Comunicarea și comerț în limba disciplinei? (Comunicarea și comerț)",
+     "Care dintre frazele date definiește corect Comunicarea și comerț? (Comunicarea și comerț)",
+     "Cum se aplică Comunicarea și comerț într-un exemplu concret de studiu? (Comunicarea și comerț)",
+     "Care este pasul esențial lucrând cu Comunicarea și comerț? (Comunicarea și comerț)",
+     "Povestește în două fraze motivele pentru care Comunicarea și comerț are un rol central. (Comunicarea și comerț)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Comunicarea și comerț și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Comunicarea și comerț la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Comunicarea și comerț.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Comunicarea și comerț și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Comunicarea și comerț",
+     "proprietatea Comunicarea și comerț",
+     "exemplu Comunicarea și comerț",
+     "importanța Comunicarea și comerț",
+     "verificarea Comunicarea și comerț"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l21": {
+   "ro": {
+    "title": "Protecția mediului",
+    "theory": "Disciplina Geografie studiază protecția mediului cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de protecția mediului, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de protecția mediului în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de protecția mediului în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Protecția mediului și rolul său în disciplina. (Protecția mediului)",
+     "Ce sunt proprietățile principale ale Protecția mediului care trebuie reținute? (Protecția mediului)",
+     "Citește un exemplu concret de Protecția mediului în studiul disciplinei. (Protecția mediului)",
+     "De ce Protecția mediului este important? Răspunde într-o frază clară. (Protecția mediului)",
+     "Indică cu termenii cheie cu care se poate descrie Protecția mediului și noțiunea sa. (Protecția mediului)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Protecția mediului în limba disciplinei? (Protecția mediului)",
+     "Care dintre frazele date definiește corect Protecția mediului? (Protecția mediului)",
+     "Cum se aplică Protecția mediului într-un exemplu concret de studiu? (Protecția mediului)",
+     "Care este pasul esențial lucrând cu Protecția mediului? (Protecția mediului)",
+     "Povestește în două fraze motivele pentru care Protecția mediului are un rol central. (Protecția mediului)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Protecția mediului și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Protecția mediului la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Protecția mediului.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Protecția mediului și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Protecția mediului",
+     "proprietatea Protecția mediului",
+     "exemplu Protecția mediului",
+     "importanța Protecția mediului",
+     "verificarea Protecția mediului"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l22": {
+   "ro": {
+    "title": "Respectarea diversității",
+    "theory": "Disciplina Geografie studiază respectarea diversității cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de respectarea diversității, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de respectarea diversității în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de respectarea diversității în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Respectarea diversității și rolul său în disciplina. (Respectarea diversității)",
+     "Ce sunt proprietățile principale ale Respectarea diversității care trebuie reținute? (Respectarea diversității)",
+     "Citește un exemplu concret de Respectarea diversității în studiul disciplinei. (Respectarea diversității)",
+     "De ce Respectarea diversității este important? Răspunde într-o frază clară. (Respectarea diversității)",
+     "Indică cu termenii cheie cu care se poate descrie Respectarea diversității și noțiunea sa. (Respectarea diversității)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Respectarea diversității în limba disciplinei? (Respectarea diversității)",
+     "Care dintre frazele date definiește corect Respectarea diversității? (Respectarea diversității)",
+     "Cum se aplică Respectarea diversității într-un exemplu concret de studiu? (Respectarea diversității)",
+     "Care este pasul esențial lucrând cu Respectarea diversității? (Respectarea diversității)",
+     "Povestește în două fraze motivele pentru care Respectarea diversității are un rol central. (Respectarea diversității)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Respectarea diversității și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Respectarea diversității la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Respectarea diversității.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Respectarea diversității și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Respectarea diversității",
+     "proprietatea Respectarea diversității",
+     "exemplu Respectarea diversității",
+     "importanța Respectarea diversității",
+     "verificarea Respectarea diversității"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l23": {
+   "ro": {
+    "title": "Participarea civică",
+    "theory": "Disciplina Geografie studiază participarea civică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de participarea civică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de participarea civică în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de participarea civică în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Participarea civică și rolul său în disciplina. (Participarea civică)",
+     "Ce sunt proprietățile principale ale Participarea civică care trebuie reținute? (Participarea civică)",
+     "Citește un exemplu concret de Participarea civică în studiul disciplinei. (Participarea civică)",
+     "De ce Participarea civică este important? Răspunde într-o frază clară. (Participarea civică)",
+     "Indică cu termenii cheie cu care se poate descrie Participarea civică și noțiunea sa. (Participarea civică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Participarea civică în limba disciplinei? (Participarea civică)",
+     "Care dintre frazele date definiește corect Participarea civică? (Participarea civică)",
+     "Cum se aplică Participarea civică într-un exemplu concret de studiu? (Participarea civică)",
+     "Care este pasul esențial lucrând cu Participarea civică? (Participarea civică)",
+     "Povestește în două fraze motivele pentru care Participarea civică are un rol central. (Participarea civică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Participarea civică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Participarea civică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Participarea civică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Participarea civică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Participarea civică",
+     "proprietatea Participarea civică",
+     "exemplu Participarea civică",
+     "importanța Participarea civică",
+     "verificarea Participarea civică"
+    ]
+   }
+  },
+  "eu-year-md-beginner-3-l24": {
+   "ro": {
+    "title": "Geografie ca patrimoniu",
+    "theory": "Disciplina Geografie studiază geografie ca patrimoniu cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de geografie ca patrimoniu, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de geografie ca patrimoniu în Geografie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de geografie ca patrimoniu în Geografie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Geografie ca patrimoniu și rolul său în disciplina. (Geografie ca patrimoniu)",
+     "Ce sunt proprietățile principale ale Geografie ca patrimoniu care trebuie reținute? (Geografie ca patrimoniu)",
+     "Citește un exemplu concret de Geografie ca patrimoniu în studiul disciplinei. (Geografie ca patrimoniu)",
+     "De ce Geografie ca patrimoniu este important? Răspunde într-o frază clară. (Geografie ca patrimoniu)",
+     "Indică cu termenii cheie cu care se poate descrie Geografie ca patrimoniu și noțiunea sa. (Geografie ca patrimoniu)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Geografie ca patrimoniu în limba disciplinei? (Geografie ca patrimoniu)",
+     "Care dintre frazele date definiește corect Geografie ca patrimoniu? (Geografie ca patrimoniu)",
+     "Cum se aplică Geografie ca patrimoniu într-un exemplu concret de studiu? (Geografie ca patrimoniu)",
+     "Care este pasul esențial lucrând cu Geografie ca patrimoniu? (Geografie ca patrimoniu)",
+     "Povestește în două fraze motivele pentru care Geografie ca patrimoniu are un rol central. (Geografie ca patrimoniu)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Geografie ca patrimoniu și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Geografie ca patrimoniu la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Geografie ca patrimoniu.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Geografie ca patrimoniu și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Geografie ca patrimoniu",
+     "proprietatea Geografie ca patrimoniu",
+     "exemplu Geografie ca patrimoniu",
+     "importanța Geografie ca patrimoniu",
+     "verificarea Geografie ca patrimoniu"
+    ]
+   }
+  }
+ }
+}

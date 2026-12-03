@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "advanced",
+ "grade": "uni-ba-2",
+ "version": "07300d3ec5dc6e0aef43c204a4bf5b94127203f9848bc4737cbf08ea2700b5c3",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-superior",
+ "sourceTitle": "Planul de studii al licenței (Republica Moldova)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Matematică · Licență, anul 2",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Exerciții originale construite pe planul de studii al licenței; nu înlocuiesc cursuri, exerciții sau examene.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Analiza și algebră",
+   "keys": [
+    "eu-year-md-advanced-uni-ba-2-l01",
+    "eu-year-md-advanced-uni-ba-2-l02",
+    "eu-year-md-advanced-uni-ba-2-l03",
+    "eu-year-md-advanced-uni-ba-2-l04",
+    "eu-year-md-advanced-uni-ba-2-l05",
+    "eu-year-md-advanced-uni-ba-2-l06",
+    "eu-year-md-advanced-uni-ba-2-l07",
+    "eu-year-md-advanced-uni-ba-2-l08"
+   ]
+  },
+  {
+   "title": "Geometrie și probabilitate",
+   "keys": [
+    "eu-year-md-advanced-uni-ba-2-l09",
+    "eu-year-md-advanced-uni-ba-2-l10",
+    "eu-year-md-advanced-uni-ba-2-l11",
+    "eu-year-md-advanced-uni-ba-2-l12",
+    "eu-year-md-advanced-uni-ba-2-l13",
+    "eu-year-md-advanced-uni-ba-2-l14",
+    "eu-year-md-advanced-uni-ba-2-l15",
+    "eu-year-md-advanced-uni-ba-2-l16"
+   ]
+  },
+  {
+   "title": "Metodă și aplicații",
+   "keys": [
+    "eu-year-md-advanced-uni-ba-2-l17",
+    "eu-year-md-advanced-uni-ba-2-l18",
+    "eu-year-md-advanced-uni-ba-2-l19",
+    "eu-year-md-advanced-uni-ba-2-l20",
+    "eu-year-md-advanced-uni-ba-2-l21",
+    "eu-year-md-advanced-uni-ba-2-l22",
+    "eu-year-md-advanced-uni-ba-2-l23",
+    "eu-year-md-advanced-uni-ba-2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-advanced-uni-ba-2-l01": {
+   "ro": {
+    "title": "Numerele reale și complexe",
+    "theory": "Disciplina Matematică studiază numerele reale și complexe cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de numerele reale și complexe, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de numerele reale și complexe în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de numerele reale și complexe în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Numerele reale și complexe și rolul său în disciplina. (Numerele reale și complexe)",
+     "Ce sunt proprietățile principale ale Numerele reale și complexe care trebuie reținute? (Numerele reale și complexe)",
+     "Citește un exemplu concret de Numerele reale și complexe în studiul disciplinei. (Numerele reale și complexe)",
+     "De ce Numerele reale și complexe este important? Răspunde într-o frază clară. (Numerele reale și complexe)",
+     "Indică cu termenii cheie cu care se poate descrie Numerele reale și complexe și noțiunea sa. (Numerele reale și complexe)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Numerele reale și complexe în limba disciplinei? (Numerele reale și complexe)",
+     "Care dintre frazele date definiește corect Numerele reale și complexe? (Numerele reale și complexe)",
+     "Cum se aplică Numerele reale și complexe într-un exemplu concret de studiu? (Numerele reale și complexe)",
+     "Care este pasul esențial lucrând cu Numerele reale și complexe? (Numerele reale și complexe)",
+     "Povestește în două fraze motivele pentru care Numerele reale și complexe are un rol central. (Numerele reale și complexe)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Numerele reale și complexe și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Numerele reale și complexe la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Numerele reale și complexe.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Numerele reale și complexe și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Numerele reale și complexe",
+     "proprietatea Numerele reale și complexe",
+     "exemplu Numerele reale și complexe",
+     "importanța Numerele reale și complexe",
+     "verificarea Numerele reale și complexe"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l02": {
+   "ro": {
+    "title": "Succesiuni și serii",
+    "theory": "Disciplina Matematică studiază succesiuni și serii cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de succesiuni și serii, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de succesiuni și serii în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de succesiuni și serii în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Succesiuni și serii și rolul său în disciplina. (Succesiuni și serii)",
+     "Ce sunt proprietățile principale ale Succesiuni și serii care trebuie reținute? (Succesiuni și serii)",
+     "Citește un exemplu concret de Succesiuni și serii în studiul disciplinei. (Succesiuni și serii)",
+     "De ce Succesiuni și serii este important? Răspunde într-o frază clară. (Succesiuni și serii)",
+     "Indică cu termenii cheie cu care se poate descrie Succesiuni și serii și noțiunea sa. (Succesiuni și serii)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Succesiuni și serii în limba disciplinei? (Succesiuni și serii)",
+     "Care dintre frazele date definiește corect Succesiuni și serii? (Succesiuni și serii)",
+     "Cum se aplică Succesiuni și serii într-un exemplu concret de studiu? (Succesiuni și serii)",
+     "Care este pasul esențial lucrând cu Succesiuni și serii? (Succesiuni și serii)",
+     "Povestește în două fraze motivele pentru care Succesiuni și serii are un rol central. (Succesiuni și serii)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Succesiuni și serii și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Succesiuni și serii la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Succesiuni și serii.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Succesiuni și serii și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Succesiuni și serii",
+     "proprietatea Succesiuni și serii",
+     "exemplu Succesiuni și serii",
+     "importanța Succesiuni și serii",
+     "verificarea Succesiuni și serii"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l03": {
+   "ro": {
+    "title": "Funcții și continuitate",
+    "theory": "Disciplina Matematică studiază funcții și continuitate cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de funcții și continuitate, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de funcții și continuitate în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de funcții și continuitate în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Funcții și continuitate și rolul său în disciplina. (Funcții și continuitate)",
+     "Ce sunt proprietățile principale ale Funcții și continuitate care trebuie reținute? (Funcții și continuitate)",
+     "Citește un exemplu concret de Funcții și continuitate în studiul disciplinei. (Funcții și continuitate)",
+     "De ce Funcții și continuitate este important? Răspunde într-o frază clară. (Funcții și continuitate)",
+     "Indică cu termenii cheie cu care se poate descrie Funcții și continuitate și noțiunea sa. (Funcții și continuitate)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Funcții și continuitate în limba disciplinei? (Funcții și continuitate)",
+     "Care dintre frazele date definiește corect Funcții și continuitate? (Funcții și continuitate)",
+     "Cum se aplică Funcții și continuitate într-un exemplu concret de studiu? (Funcții și continuitate)",
+     "Care este pasul esențial lucrând cu Funcții și continuitate? (Funcții și continuitate)",
+     "Povestește în două fraze motivele pentru care Funcții și continuitate are un rol central. (Funcții și continuitate)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Funcții și continuitate și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Funcții și continuitate la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Funcții și continuitate.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Funcții și continuitate și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Funcții și continuitate",
+     "proprietatea Funcții și continuitate",
+     "exemplu Funcții și continuitate",
+     "importanța Funcții și continuitate",
+     "verificarea Funcții și continuitate"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l04": {
+   "ro": {
+    "title": "Derivația",
+    "theory": "Disciplina Matematică studiază derivația cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de derivația, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de derivația în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de derivația în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Derivația și rolul său în disciplina. (Derivația)",
+     "Ce sunt proprietățile principale ale Derivația care trebuie reținute? (Derivația)",
+     "Citește un exemplu concret de Derivația în studiul disciplinei. (Derivația)",
+     "De ce Derivația este important? Răspunde într-o frază clară. (Derivația)",
+     "Indică cu termenii cheie cu care se poate descrie Derivația și noțiunea sa. (Derivația)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Derivația în limba disciplinei? (Derivația)",
+     "Care dintre frazele date definiește corect Derivația? (Derivația)",
+     "Cum se aplică Derivația într-un exemplu concret de studiu? (Derivația)",
+     "Care este pasul esențial lucrând cu Derivația? (Derivația)",
+     "Povestește în două fraze motivele pentru care Derivația are un rol central. (Derivația)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Derivația și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Derivația la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Derivația.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Derivația și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Derivația",
+     "proprietatea Derivația",
+     "exemplu Derivația",
+     "importanța Derivația",
+     "verificarea Derivația"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l05": {
+   "ro": {
+    "title": "Integrala",
+    "theory": "Disciplina Matematică studiază integrala cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de integrala, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de integrala în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de integrala în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Integrala și rolul său în disciplina. (Integrala)",
+     "Ce sunt proprietățile principale ale Integrala care trebuie reținute? (Integrala)",
+     "Citește un exemplu concret de Integrala în studiul disciplinei. (Integrala)",
+     "De ce Integrala este important? Răspunde într-o frază clară. (Integrala)",
+     "Indică cu termenii cheie cu care se poate descrie Integrala și noțiunea sa. (Integrala)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Integrala în limba disciplinei? (Integrala)",
+     "Care dintre frazele date definiește corect Integrala? (Integrala)",
+     "Cum se aplică Integrala într-un exemplu concret de studiu? (Integrala)",
+     "Care este pasul esențial lucrând cu Integrala? (Integrala)",
+     "Povestește în două fraze motivele pentru care Integrala are un rol central. (Integrala)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Integrala și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Integrala la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Integrala.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Integrala și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Integrala",
+     "proprietatea Integrala",
+     "exemplu Integrala",
+     "importanța Integrala",
+     "verificarea Integrala"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l06": {
+   "ro": {
+    "title": "Ecuații diferențiale",
+    "theory": "Disciplina Matematică studiază ecuații diferențiale cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ecuații diferențiale, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ecuații diferențiale în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ecuații diferențiale în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Ecuații diferențiale și rolul său în disciplina. (Ecuații diferențiale)",
+     "Ce sunt proprietățile principale ale Ecuații diferențiale care trebuie reținute? (Ecuații diferențiale)",
+     "Citește un exemplu concret de Ecuații diferențiale în studiul disciplinei. (Ecuații diferențiale)",
+     "De ce Ecuații diferențiale este important? Răspunde într-o frază clară. (Ecuații diferențiale)",
+     "Indică cu termenii cheie cu care se poate descrie Ecuații diferențiale și noțiunea sa. (Ecuații diferențiale)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Ecuații diferențiale în limba disciplinei? (Ecuații diferențiale)",
+     "Care dintre frazele date definiește corect Ecuații diferențiale? (Ecuații diferențiale)",
+     "Cum se aplică Ecuații diferențiale într-un exemplu concret de studiu? (Ecuații diferențiale)",
+     "Care este pasul esențial lucrând cu Ecuații diferențiale? (Ecuații diferențiale)",
+     "Povestește în două fraze motivele pentru care Ecuații diferențiale are un rol central. (Ecuații diferențiale)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Ecuații diferențiale și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Ecuații diferențiale la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Ecuații diferențiale.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Ecuații diferențiale și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Ecuații diferențiale",
+     "proprietatea Ecuații diferențiale",
+     "exemplu Ecuații diferențiale",
+     "importanța Ecuații diferențiale",
+     "verificarea Ecuații diferențiale"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l07": {
+   "ro": {
+    "title": "Algebră liniară",
+    "theory": "Disciplina Matematică studiază algebră liniară cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de algebră liniară, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de algebră liniară în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de algebră liniară în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Algebră liniară și rolul său în disciplina. (Algebră liniară)",
+     "Ce sunt proprietățile principale ale Algebră liniară care trebuie reținute? (Algebră liniară)",
+     "Citește un exemplu concret de Algebră liniară în studiul disciplinei. (Algebră liniară)",
+     "De ce Algebră liniară este important? Răspunde într-o frază clară. (Algebră liniară)",
+     "Indică cu termenii cheie cu care se poate descrie Algebră liniară și noțiunea sa. (Algebră liniară)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Algebră liniară în limba disciplinei? (Algebră liniară)",
+     "Care dintre frazele date definiește corect Algebră liniară? (Algebră liniară)",
+     "Cum se aplică Algebră liniară într-un exemplu concret de studiu? (Algebră liniară)",
+     "Care este pasul esențial lucrând cu Algebră liniară? (Algebră liniară)",
+     "Povestește în două fraze motivele pentru care Algebră liniară are un rol central. (Algebră liniară)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Algebră liniară și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Algebră liniară la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Algebră liniară.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Algebră liniară și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Algebră liniară",
+     "proprietatea Algebră liniară",
+     "exemplu Algebră liniară",
+     "importanța Algebră liniară",
+     "verificarea Algebră liniară"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l08": {
+   "ro": {
+    "title": "Operații algebrice",
+    "theory": "Disciplina Matematică studiază operații algebrice cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de operații algebrice, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de operații algebrice în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de operații algebrice în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Operații algebrice și rolul său în disciplina. (Operații algebrice)",
+     "Ce sunt proprietățile principale ale Operații algebrice care trebuie reținute? (Operații algebrice)",
+     "Citește un exemplu concret de Operații algebrice în studiul disciplinei. (Operații algebrice)",
+     "De ce Operații algebrice este important? Răspunde într-o frază clară. (Operații algebrice)",
+     "Indică cu termenii cheie cu care se poate descrie Operații algebrice și noțiunea sa. (Operații algebrice)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Operații algebrice în limba disciplinei? (Operații algebrice)",
+     "Care dintre frazele date definiește corect Operații algebrice? (Operații algebrice)",
+     "Cum se aplică Operații algebrice într-un exemplu concret de studiu? (Operații algebrice)",
+     "Care este pasul esențial lucrând cu Operații algebrice? (Operații algebrice)",
+     "Povestește în două fraze motivele pentru care Operații algebrice are un rol central. (Operații algebrice)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Operații algebrice și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Operații algebrice la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Operații algebrice.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Operații algebrice și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Operații algebrice",
+     "proprietatea Operații algebrice",
+     "exemplu Operații algebrice",
+     "importanța Operații algebrice",
+     "verificarea Operații algebrice"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l09": {
+   "ro": {
+    "title": "Geometrie analitică",
+    "theory": "Disciplina Matematică studiază geometrie analitică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de geometrie analitică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de geometrie analitică în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de geometrie analitică în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Geometrie analitică și rolul său în disciplina. (Geometrie analitică)",
+     "Ce sunt proprietățile principale ale Geometrie analitică care trebuie reținute? (Geometrie analitică)",
+     "Citește un exemplu concret de Geometrie analitică în studiul disciplinei. (Geometrie analitică)",
+     "De ce Geometrie analitică este important? Răspunde într-o frază clară. (Geometrie analitică)",
+     "Indică cu termenii cheie cu care se poate descrie Geometrie analitică și noțiunea sa. (Geometrie analitică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Geometrie analitică în limba disciplinei? (Geometrie analitică)",
+     "Care dintre frazele date definiește corect Geometrie analitică? (Geometrie analitică)",
+     "Cum se aplică Geometrie analitică într-un exemplu concret de studiu? (Geometrie analitică)",
+     "Care este pasul esențial lucrând cu Geometrie analitică? (Geometrie analitică)",
+     "Povestește în două fraze motivele pentru care Geometrie analitică are un rol central. (Geometrie analitică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Geometrie analitică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Geometrie analitică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Geometrie analitică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Geometrie analitică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Geometrie analitică",
+     "proprietatea Geometrie analitică",
+     "exemplu Geometrie analitică",
+     "importanța Geometrie analitică",
+     "verificarea Geometrie analitică"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l10": {
+   "ro": {
+    "title": "Geometrie diferențială",
+    "theory": "Disciplina Matematică studiază geometrie diferențială cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de geometrie diferențială, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de geometrie diferențială în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de geometrie diferențială în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Geometrie diferențială și rolul său în disciplina. (Geometrie diferențială)",
+     "Ce sunt proprietățile principale ale Geometrie diferențială care trebuie reținute? (Geometrie diferențială)",
+     "Citește un exemplu concret de Geometrie diferențială în studiul disciplinei. (Geometrie diferențială)",
+     "De ce Geometrie diferențială este important? Răspunde într-o frază clară. (Geometrie diferențială)",
+     "Indică cu termenii cheie cu care se poate descrie Geometrie diferențială și noțiunea sa. (Geometrie diferențială)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Geometrie diferențială în limba disciplinei? (Geometrie diferențială)",
+     "Care dintre frazele date definiește corect Geometrie diferențială? (Geometrie diferențială)",
+     "Cum se aplică Geometrie diferențială într-un exemplu concret de studiu? (Geometrie diferențială)",
+     "Care este pasul esențial lucrând cu Geometrie diferențială? (Geometrie diferențială)",
+     "Povestește în două fraze motivele pentru care Geometrie diferențială are un rol central. (Geometrie diferențială)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Geometrie diferențială și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Geometrie diferențială la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Geometrie diferențială.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Geometrie diferențială și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Geometrie diferențială",
+     "proprietatea Geometrie diferențială",
+     "exemplu Geometrie diferențială",
+     "importanța Geometrie diferențială",
+     "verificarea Geometrie diferențială"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l11": {
+   "ro": {
+    "title": "Trigonometria",
+    "theory": "Disciplina Matematică studiază trigonometria cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de trigonometria, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de trigonometria în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de trigonometria în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Trigonometria și rolul său în disciplina. (Trigonometria)",
+     "Ce sunt proprietățile principale ale Trigonometria care trebuie reținute? (Trigonometria)",
+     "Citește un exemplu concret de Trigonometria în studiul disciplinei. (Trigonometria)",
+     "De ce Trigonometria este important? Răspunde într-o frază clară. (Trigonometria)",
+     "Indică cu termenii cheie cu care se poate descrie Trigonometria și noțiunea sa. (Trigonometria)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Trigonometria în limba disciplinei? (Trigonometria)",
+     "Care dintre frazele date definiește corect Trigonometria? (Trigonometria)",
+     "Cum se aplică Trigonometria într-un exemplu concret de studiu? (Trigonometria)",
+     "Care este pasul esențial lucrând cu Trigonometria? (Trigonometria)",
+     "Povestește în două fraze motivele pentru care Trigonometria are un rol central. (Trigonometria)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Trigonometria și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Trigonometria la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Trigonometria.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Trigonometria și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Trigonometria",
+     "proprietatea Trigonometria",
+     "exemplu Trigonometria",
+     "importanța Trigonometria",
+     "verificarea Trigonometria"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l12": {
+   "ro": {
+    "title": "Conicele",
+    "theory": "Disciplina Matematică studiază conicele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de conicele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de conicele în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de conicele în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Conicele și rolul său în disciplina. (Conicele)",
+     "Ce sunt proprietățile principale ale Conicele care trebuie reținute? (Conicele)",
+     "Citește un exemplu concret de Conicele în studiul disciplinei. (Conicele)",
+     "De ce Conicele este important? Răspunde într-o frază clară. (Conicele)",
+     "Indică cu termenii cheie cu care se poate descrie Conicele și noțiunea sa. (Conicele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Conicele în limba disciplinei? (Conicele)",
+     "Care dintre frazele date definiește corect Conicele? (Conicele)",
+     "Cum se aplică Conicele într-un exemplu concret de studiu? (Conicele)",
+     "Care este pasul esențial lucrând cu Conicele? (Conicele)",
+     "Povestește în două fraze motivele pentru care Conicele are un rol central. (Conicele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Conicele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Conicele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Conicele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Conicele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Conicele",
+     "proprietatea Conicele",
+     "exemplu Conicele",
+     "importanța Conicele",
+     "verificarea Conicele"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l13": {
+   "ro": {
+    "title": "Statistica",
+    "theory": "Disciplina Matematică studiază statistica cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de statistica, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de statistica în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de statistica în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Statistica și rolul său în disciplina. (Statistica)",
+     "Ce sunt proprietățile principale ale Statistica care trebuie reținute? (Statistica)",
+     "Citește un exemplu concret de Statistica în studiul disciplinei. (Statistica)",
+     "De ce Statistica este important? Răspunde într-o frază clară. (Statistica)",
+     "Indică cu termenii cheie cu care se poate descrie Statistica și noțiunea sa. (Statistica)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Statistica în limba disciplinei? (Statistica)",
+     "Care dintre frazele date definiește corect Statistica? (Statistica)",
+     "Cum se aplică Statistica într-un exemplu concret de studiu? (Statistica)",
+     "Care este pasul esențial lucrând cu Statistica? (Statistica)",
+     "Povestește în două fraze motivele pentru care Statistica are un rol central. (Statistica)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Statistica și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Statistica la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Statistica.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Statistica și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Statistica",
+     "proprietatea Statistica",
+     "exemplu Statistica",
+     "importanța Statistica",
+     "verificarea Statistica"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l14": {
+   "ro": {
+    "title": "Probabilitatea",
+    "theory": "Disciplina Matematică studiază probabilitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de probabilitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de probabilitatea în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de probabilitatea în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Probabilitatea și rolul său în disciplina. (Probabilitatea)",
+     "Ce sunt proprietățile principale ale Probabilitatea care trebuie reținute? (Probabilitatea)",
+     "Citește un exemplu concret de Probabilitatea în studiul disciplinei. (Probabilitatea)",
+     "De ce Probabilitatea este important? Răspunde într-o frază clară. (Probabilitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Probabilitatea și noțiunea sa. (Probabilitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Probabilitatea în limba disciplinei? (Probabilitatea)",
+     "Care dintre frazele date definiește corect Probabilitatea? (Probabilitatea)",
+     "Cum se aplică Probabilitatea într-un exemplu concret de studiu? (Probabilitatea)",
+     "Care este pasul esențial lucrând cu Probabilitatea? (Probabilitatea)",
+     "Povestește în două fraze motivele pentru care Probabilitatea are un rol central. (Probabilitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Probabilitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Probabilitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Probabilitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Probabilitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Probabilitatea",
+     "proprietatea Probabilitatea",
+     "exemplu Probabilitatea",
+     "importanța Probabilitatea",
+     "verificarea Probabilitatea"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l15": {
+   "ro": {
+    "title": "Combinatorica",
+    "theory": "Disciplina Matematică studiază combinatorica cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de combinatorica, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de combinatorica în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de combinatorica în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Combinatorica și rolul său în disciplina. (Combinatorica)",
+     "Ce sunt proprietățile principale ale Combinatorica care trebuie reținute? (Combinatorica)",
+     "Citește un exemplu concret de Combinatorica în studiul disciplinei. (Combinatorica)",
+     "De ce Combinatorica este important? Răspunde într-o frază clară. (Combinatorica)",
+     "Indică cu termenii cheie cu care se poate descrie Combinatorica și noțiunea sa. (Combinatorica)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Combinatorica în limba disciplinei? (Combinatorica)",
+     "Care dintre frazele date definiește corect Combinatorica? (Combinatorica)",
+     "Cum se aplică Combinatorica într-un exemplu concret de studiu? (Combinatorica)",
+     "Care este pasul esențial lucrând cu Combinatorica? (Combinatorica)",
+     "Povestește în două fraze motivele pentru care Combinatorica are un rol central. (Combinatorica)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Combinatorica și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Combinatorica la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Combinatorica.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Combinatorica și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Combinatorica",
+     "proprietatea Combinatorica",
+     "exemplu Combinatorica",
+     "importanța Combinatorica",
+     "verificarea Combinatorica"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l16": {
+   "ro": {
+    "title": "Analiza datelor",
+    "theory": "Disciplina Matematică studiază analiza datelor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de analiza datelor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de analiza datelor în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de analiza datelor în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Analiza datelor și rolul său în disciplina. (Analiza datelor)",
+     "Ce sunt proprietățile principale ale Analiza datelor care trebuie reținute? (Analiza datelor)",
+     "Citește un exemplu concret de Analiza datelor în studiul disciplinei. (Analiza datelor)",
+     "De ce Analiza datelor este important? Răspunde într-o frază clară. (Analiza datelor)",
+     "Indică cu termenii cheie cu care se poate descrie Analiza datelor și noțiunea sa. (Analiza datelor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Analiza datelor în limba disciplinei? (Analiza datelor)",
+     "Care dintre frazele date definiește corect Analiza datelor? (Analiza datelor)",
+     "Cum se aplică Analiza datelor într-un exemplu concret de studiu? (Analiza datelor)",
+     "Care este pasul esențial lucrând cu Analiza datelor? (Analiza datelor)",
+     "Povestește în două fraze motivele pentru care Analiza datelor are un rol central. (Analiza datelor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Analiza datelor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Analiza datelor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Analiza datelor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Analiza datelor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Analiza datelor",
+     "proprietatea Analiza datelor",
+     "exemplu Analiza datelor",
+     "importanța Analiza datelor",
+     "verificarea Analiza datelor"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l17": {
+   "ro": {
+    "title": "Limita și continuitatea",
+    "theory": "Disciplina Matematică studiază limita și continuitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de limita și continuitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de limita și continuitatea în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de limita și continuitatea în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Limita și continuitatea și rolul său în disciplina. (Limita și continuitatea)",
+     "Ce sunt proprietățile principale ale Limita și continuitatea care trebuie reținute? (Limita și continuitatea)",
+     "Citește un exemplu concret de Limita și continuitatea în studiul disciplinei. (Limita și continuitatea)",
+     "De ce Limita și continuitatea este important? Răspunde într-o frază clară. (Limita și continuitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Limita și continuitatea și noțiunea sa. (Limita și continuitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Limita și continuitatea în limba disciplinei? (Limita și continuitatea)",
+     "Care dintre frazele date definiește corect Limita și continuitatea? (Limita și continuitatea)",
+     "Cum se aplică Limita și continuitatea într-un exemplu concret de studiu? (Limita și continuitatea)",
+     "Care este pasul esențial lucrând cu Limita și continuitatea? (Limita și continuitatea)",
+     "Povestește în două fraze motivele pentru care Limita și continuitatea are un rol central. (Limita și continuitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Limita și continuitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Limita și continuitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Limita și continuitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Limita și continuitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Limita și continuitatea",
+     "proprietatea Limita și continuitatea",
+     "exemplu Limita și continuitatea",
+     "importanța Limita și continuitatea",
+     "verificarea Limita și continuitatea"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l18": {
+   "ro": {
+    "title": "Derivația și aplicațiile sale",
+    "theory": "Disciplina Matematică studiază derivația și aplicațiile sale cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de derivația și aplicațiile sale, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de derivația și aplicațiile sale în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de derivația și aplicațiile sale în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Derivația și aplicațiile sale și rolul său în disciplina. (Derivația și aplicațiile sale)",
+     "Ce sunt proprietățile principale ale Derivația și aplicațiile sale care trebuie reținute? (Derivația și aplicațiile sale)",
+     "Citește un exemplu concret de Derivația și aplicațiile sale în studiul disciplinei. (Derivația și aplicațiile sale)",
+     "De ce Derivația și aplicațiile sale este important? Răspunde într-o frază clară. (Derivația și aplicațiile sale)",
+     "Indică cu termenii cheie cu care se poate descrie Derivația și aplicațiile sale și noțiunea sa. (Derivația și aplicațiile sale)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Derivația și aplicațiile sale în limba disciplinei? (Derivația și aplicațiile sale)",
+     "Care dintre frazele date definiește corect Derivația și aplicațiile sale? (Derivația și aplicațiile sale)",
+     "Cum se aplică Derivația și aplicațiile sale într-un exemplu concret de studiu? (Derivația și aplicațiile sale)",
+     "Care este pasul esențial lucrând cu Derivația și aplicațiile sale? (Derivația și aplicațiile sale)",
+     "Povestește în două fraze motivele pentru care Derivația și aplicațiile sale are un rol central. (Derivația și aplicațiile sale)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Derivația și aplicațiile sale și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Derivația și aplicațiile sale la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Derivația și aplicațiile sale.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Derivația și aplicațiile sale și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Derivația și aplicațiile sale",
+     "proprietatea Derivația și aplicațiile sale",
+     "exemplu Derivația și aplicațiile sale",
+     "importanța Derivația și aplicațiile sale",
+     "verificarea Derivația și aplicațiile sale"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l19": {
+   "ro": {
+    "title": "Integrala și aplicațiile sale",
+    "theory": "Disciplina Matematică studiază integrala și aplicațiile sale cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de integrala și aplicațiile sale, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de integrala și aplicațiile sale în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de integrala și aplicațiile sale în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Integrala și aplicațiile sale și rolul său în disciplina. (Integrala și aplicațiile sale)",
+     "Ce sunt proprietățile principale ale Integrala și aplicațiile sale care trebuie reținute? (Integrala și aplicațiile sale)",
+     "Citește un exemplu concret de Integrala și aplicațiile sale în studiul disciplinei. (Integrala și aplicațiile sale)",
+     "De ce Integrala și aplicațiile sale este important? Răspunde într-o frază clară. (Integrala și aplicațiile sale)",
+     "Indică cu termenii cheie cu care se poate descrie Integrala și aplicațiile sale și noțiunea sa. (Integrala și aplicațiile sale)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Integrala și aplicațiile sale în limba disciplinei? (Integrala și aplicațiile sale)",
+     "Care dintre frazele date definiește corect Integrala și aplicațiile sale? (Integrala și aplicațiile sale)",
+     "Cum se aplică Integrala și aplicațiile sale într-un exemplu concret de studiu? (Integrala și aplicațiile sale)",
+     "Care este pasul esențial lucrând cu Integrala și aplicațiile sale? (Integrala și aplicațiile sale)",
+     "Povestește în două fraze motivele pentru care Integrala și aplicațiile sale are un rol central. (Integrala și aplicațiile sale)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Integrala și aplicațiile sale și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Integrala și aplicațiile sale la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Integrala și aplicațiile sale.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Integrala și aplicațiile sale și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Integrala și aplicațiile sale",
+     "proprietatea Integrala și aplicațiile sale",
+     "exemplu Integrala și aplicațiile sale",
+     "importanța Integrala și aplicațiile sale",
+     "verificarea Integrala și aplicațiile sale"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l20": {
+   "ro": {
+    "title": "Ecuații",
+    "theory": "Disciplina Matematică studiază ecuații cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de ecuații, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de ecuații în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de ecuații în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Ecuații și rolul său în disciplina. (Ecuații)",
+     "Ce sunt proprietățile principale ale Ecuații care trebuie reținute? (Ecuații)",
+     "Citește un exemplu concret de Ecuații în studiul disciplinei. (Ecuații)",
+     "De ce Ecuații este important? Răspunde într-o frază clară. (Ecuații)",
+     "Indică cu termenii cheie cu care se poate descrie Ecuații și noțiunea sa. (Ecuații)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Ecuații în limba disciplinei? (Ecuații)",
+     "Care dintre frazele date definiește corect Ecuații? (Ecuații)",
+     "Cum se aplică Ecuații într-un exemplu concret de studiu? (Ecuații)",
+     "Care este pasul esențial lucrând cu Ecuații? (Ecuații)",
+     "Povestește în două fraze motivele pentru care Ecuații are un rol central. (Ecuații)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Ecuații și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Ecuații la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Ecuații.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Ecuații și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Ecuații",
+     "proprietatea Ecuații",
+     "exemplu Ecuații",
+     "importanța Ecuații",
+     "verificarea Ecuații"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l21": {
+   "ro": {
+    "title": "Rezolvarea problemelor",
+    "theory": "Disciplina Matematică studiază rezolvarea problemelor cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de rezolvarea problemelor, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de rezolvarea problemelor în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de rezolvarea problemelor în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Rezolvarea problemelor și rolul său în disciplina. (Rezolvarea problemelor)",
+     "Ce sunt proprietățile principale ale Rezolvarea problemelor care trebuie reținute? (Rezolvarea problemelor)",
+     "Citește un exemplu concret de Rezolvarea problemelor în studiul disciplinei. (Rezolvarea problemelor)",
+     "De ce Rezolvarea problemelor este important? Răspunde într-o frază clară. (Rezolvarea problemelor)",
+     "Indică cu termenii cheie cu care se poate descrie Rezolvarea problemelor și noțiunea sa. (Rezolvarea problemelor)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Rezolvarea problemelor în limba disciplinei? (Rezolvarea problemelor)",
+     "Care dintre frazele date definiește corect Rezolvarea problemelor? (Rezolvarea problemelor)",
+     "Cum se aplică Rezolvarea problemelor într-un exemplu concret de studiu? (Rezolvarea problemelor)",
+     "Care este pasul esențial lucrând cu Rezolvarea problemelor? (Rezolvarea problemelor)",
+     "Povestește în două fraze motivele pentru care Rezolvarea problemelor are un rol central. (Rezolvarea problemelor)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Rezolvarea problemelor și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Rezolvarea problemelor la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Rezolvarea problemelor.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Rezolvarea problemelor și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Rezolvarea problemelor",
+     "proprietatea Rezolvarea problemelor",
+     "exemplu Rezolvarea problemelor",
+     "importanța Rezolvarea problemelor",
+     "verificarea Rezolvarea problemelor"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l22": {
+   "ro": {
+    "title": "Estimări",
+    "theory": "Disciplina Matematică studiază estimări cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de estimări, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de estimări în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de estimări în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Estimări și rolul său în disciplina. (Estimări)",
+     "Ce sunt proprietățile principale ale Estimări care trebuie reținute? (Estimări)",
+     "Citește un exemplu concret de Estimări în studiul disciplinei. (Estimări)",
+     "De ce Estimări este important? Răspunde într-o frază clară. (Estimări)",
+     "Indică cu termenii cheie cu care se poate descrie Estimări și noțiunea sa. (Estimări)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Estimări în limba disciplinei? (Estimări)",
+     "Care dintre frazele date definiește corect Estimări? (Estimări)",
+     "Cum se aplică Estimări într-un exemplu concret de studiu? (Estimări)",
+     "Care este pasul esențial lucrând cu Estimări? (Estimări)",
+     "Povestește în două fraze motivele pentru care Estimări are un rol central. (Estimări)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Estimări și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Estimări la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Estimări.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Estimări și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Estimări",
+     "proprietatea Estimări",
+     "exemplu Estimări",
+     "importanța Estimări",
+     "verificarea Estimări"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l23": {
+   "ro": {
+    "title": "Comunicarea matematică",
+    "theory": "Disciplina Matematică studiază comunicarea matematică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de comunicarea matematică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de comunicarea matematică în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de comunicarea matematică în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Comunicarea matematică și rolul său în disciplina. (Comunicarea matematică)",
+     "Ce sunt proprietățile principale ale Comunicarea matematică care trebuie reținute? (Comunicarea matematică)",
+     "Citește un exemplu concret de Comunicarea matematică în studiul disciplinei. (Comunicarea matematică)",
+     "De ce Comunicarea matematică este important? Răspunde într-o frază clară. (Comunicarea matematică)",
+     "Indică cu termenii cheie cu care se poate descrie Comunicarea matematică și noțiunea sa. (Comunicarea matematică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Comunicarea matematică în limba disciplinei? (Comunicarea matematică)",
+     "Care dintre frazele date definiește corect Comunicarea matematică? (Comunicarea matematică)",
+     "Cum se aplică Comunicarea matematică într-un exemplu concret de studiu? (Comunicarea matematică)",
+     "Care este pasul esențial lucrând cu Comunicarea matematică? (Comunicarea matematică)",
+     "Povestește în două fraze motivele pentru care Comunicarea matematică are un rol central. (Comunicarea matematică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Comunicarea matematică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Comunicarea matematică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Comunicarea matematică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Comunicarea matematică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Comunicarea matematică",
+     "proprietatea Comunicarea matematică",
+     "exemplu Comunicarea matematică",
+     "importanța Comunicarea matematică",
+     "verificarea Comunicarea matematică"
+    ]
+   }
+  },
+  "eu-year-md-advanced-uni-ba-2-l24": {
+   "ro": {
+    "title": "Cercetarea matematică",
+    "theory": "Disciplina Matematică studiază cercetarea matematică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de cercetarea matematică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de cercetarea matematică în Matematică ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de cercetarea matematică în Matematică. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Cercetarea matematică și rolul său în disciplina. (Cercetarea matematică)",
+     "Ce sunt proprietățile principale ale Cercetarea matematică care trebuie reținute? (Cercetarea matematică)",
+     "Citește un exemplu concret de Cercetarea matematică în studiul disciplinei. (Cercetarea matematică)",
+     "De ce Cercetarea matematică este important? Răspunde într-o frază clară. (Cercetarea matematică)",
+     "Indică cu termenii cheie cu care se poate descrie Cercetarea matematică și noțiunea sa. (Cercetarea matematică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Cercetarea matematică în limba disciplinei? (Cercetarea matematică)",
+     "Care dintre frazele date definiește corect Cercetarea matematică? (Cercetarea matematică)",
+     "Cum se aplică Cercetarea matematică într-un exemplu concret de studiu? (Cercetarea matematică)",
+     "Care este pasul esențial lucrând cu Cercetarea matematică? (Cercetarea matematică)",
+     "Povestește în două fraze motivele pentru care Cercetarea matematică are un rol central. (Cercetarea matematică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Cercetarea matematică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Cercetarea matematică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Cercetarea matematică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Cercetarea matematică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Cercetarea matematică",
+     "proprietatea Cercetarea matematică",
+     "exemplu Cercetarea matematică",
+     "importanța Cercetarea matematică",
+     "verificarea Cercetarea matematică"
+    ]
+   }
+  }
+ }
+}

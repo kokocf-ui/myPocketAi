@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "fe5567c45066b3ba085b033e5d987036b4c2d6f98be606dfe7bc5d82eb6f7fa9",
+ "version": "748421e42dc03c6df408393c10d2b4bbcc1e5ca8663330f9da081af497a7b3c5",
  "years": [
   {
    "country": "DE",
@@ -688,6 +688,201 @@
      "name": "Italiano",
      "file": "it-s5",
      "version": "74354ce26cb1c9d943b570e71aa32c4c43115f100090b769a954db655fcfab69"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-1",
+     "version": "03020e1ac724ee095495946bc755c8140821073a215da6b1670175fe9a23b276"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-2",
+     "version": "38f88ba3673867e0ad6b40c700082e3c1c5f1337029fc68d65fe36dee2ad5df5"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-uni-ba-3",
+     "version": "fbf1a67dd8f761832692ac5cfe727f2ef41365d6fc718ea4dbc4849c938a3529"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "1",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-1",
+     "version": "104615e43a441ab9987218e3db33492b37caed16b178511621854732d24f436b"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "2",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-2",
+     "version": "70ee5635c2983e708903687464e2ab8fae177b407ab0421e5a10ada5d93ac7b8"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "3",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-3",
+     "version": "10798b7efcddbb70023d06dafb9cd28ba8e20891fc35da286e29e55695a574be"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "beginner",
+   "grade": "4",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-4",
+     "version": "857511d048afc1ab985affa8715c29bdf9eda18948d42adcc812844aefb8a7f1"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "5",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-5",
+     "version": "49b7418bd296a23f068bed38217072bbf4bb1619d76f95d8659a5e600aea3363"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "6",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-6",
+     "version": "b049f027acbd04f0024c3d698a976121cfbe5bce1ff54aaef7592c8950814f8d"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "7",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-7",
+     "version": "968ec788e00a204f58e3c540b67ef5ca7cd7a24ebc6b18822414a0d3a9eb85a0"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "8",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-8",
+     "version": "2d8669e78484c5b270419f294031e65f27a0ccb1bf90c96841a5b9361a754468"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "lower",
+   "grade": "9",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-9",
+     "version": "3a35015a7012ecf13987d3cde3cf82bec068000c2985b90889edd67003912b65"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "10",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-10",
+     "version": "30392eab3a8f01e60b9f4bdee23e6f4b9aff0053b7498e7b0ad9f7d5d345ea7a"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "11",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-11",
+     "version": "b251e3df8ee762a4e999407078ab21907f9dce47697b6f5edbf60dd0b60b01fe"
+    }
+   ]
+  },
+  {
+   "country": "MD",
+   "stage": "medium",
+   "grade": "12",
+   "languages": [
+    {
+     "lang": "ro",
+     "name": "Română",
+     "file": "ro-12",
+     "version": "139a8427f40099d9ed3d40cb1ebc283f3fe5a22932f40ea825248b6e432d0518"
     }
    ]
   },

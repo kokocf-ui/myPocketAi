@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "MD",
+ "stage": "lower",
+ "grade": "7",
+ "version": "9a2e947ad28854b74af9998b55182092a48ddd04bc034ac18d1d65636e94e016",
+ "source": "https://www.edu.gov.md/ro/content/invatamint-general",
+ "sourceTitle": "Curricula naționale MECC (Republica Moldova): Istorie",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "ro",
+ "labels": [
+  "Activitate originală · Republica Moldova · Istorie · clasa VII (gimnaziu)",
+  "Învățăm",
+  "Exemplu original",
+  "Explicație",
+  "Exerciții",
+  "Verificare",
+  "Activitate originală conform curriculei naționale, nu este examen oficial sau text copiat dintr-un manual.",
+  "Dacă nu ai înțeles: pas cu pas",
+  "Soluri (verifică doar după ce ai terminat)"
+ ],
+ "units": [
+  {
+   "title": "Istorie și spațiu",
+   "keys": [
+    "eu-year-md-lower-7-l01",
+    "eu-year-md-lower-7-l02",
+    "eu-year-md-lower-7-l03",
+    "eu-year-md-lower-7-l04",
+    "eu-year-md-lower-7-l05",
+    "eu-year-md-lower-7-l06",
+    "eu-year-md-lower-7-l07",
+    "eu-year-md-lower-7-l08"
+   ]
+  },
+  {
+   "title": "Geografie și societate",
+   "keys": [
+    "eu-year-md-lower-7-l09",
+    "eu-year-md-lower-7-l10",
+    "eu-year-md-lower-7-l11",
+    "eu-year-md-lower-7-l12",
+    "eu-year-md-lower-7-l13",
+    "eu-year-md-lower-7-l14",
+    "eu-year-md-lower-7-l15",
+    "eu-year-md-lower-7-l16"
+   ]
+  },
+  {
+   "title": "Civic și cultural",
+   "keys": [
+    "eu-year-md-lower-7-l17",
+    "eu-year-md-lower-7-l18",
+    "eu-year-md-lower-7-l19",
+    "eu-year-md-lower-7-l20",
+    "eu-year-md-lower-7-l21",
+    "eu-year-md-lower-7-l22",
+    "eu-year-md-lower-7-l23",
+    "eu-year-md-lower-7-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-md-lower-7-l01": {
+   "ro": {
+    "title": "Preistoria",
+    "theory": "Disciplina Istorie studiază preistoria cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de preistoria, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de preistoria în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de preistoria în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Preistoria și rolul său în disciplina. (Preistoria)",
+     "Ce sunt proprietățile principale ale Preistoria care trebuie reținute? (Preistoria)",
+     "Citește un exemplu concret de Preistoria în studiul disciplinei. (Preistoria)",
+     "De ce Preistoria este important? Răspunde într-o frază clară. (Preistoria)",
+     "Indică cu termenii cheie cu care se poate descrie Preistoria și noțiunea sa. (Preistoria)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Preistoria în limba disciplinei? (Preistoria)",
+     "Care dintre frazele date definiește corect Preistoria? (Preistoria)",
+     "Cum se aplică Preistoria într-un exemplu concret de studiu? (Preistoria)",
+     "Care este pasul esențial lucrând cu Preistoria? (Preistoria)",
+     "Povestește în două fraze motivele pentru care Preistoria are un rol central. (Preistoria)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Preistoria și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Preistoria la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Preistoria.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Preistoria și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Preistoria",
+     "proprietatea Preistoria",
+     "exemplu Preistoria",
+     "importanța Preistoria",
+     "verificarea Preistoria"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l02": {
+   "ro": {
+    "title": "Primele civilizații",
+    "theory": "Disciplina Istorie studiază primele civilizații cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de primele civilizații, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de primele civilizații în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de primele civilizații în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Primele civilizații și rolul său în disciplina. (Primele civilizații)",
+     "Ce sunt proprietățile principale ale Primele civilizații care trebuie reținute? (Primele civilizații)",
+     "Citește un exemplu concret de Primele civilizații în studiul disciplinei. (Primele civilizații)",
+     "De ce Primele civilizații este important? Răspunde într-o frază clară. (Primele civilizații)",
+     "Indică cu termenii cheie cu care se poate descrie Primele civilizații și noțiunea sa. (Primele civilizații)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Primele civilizații în limba disciplinei? (Primele civilizații)",
+     "Care dintre frazele date definiește corect Primele civilizații? (Primele civilizații)",
+     "Cum se aplică Primele civilizații într-un exemplu concret de studiu? (Primele civilizații)",
+     "Care este pasul esențial lucrând cu Primele civilizații? (Primele civilizații)",
+     "Povestește în două fraze motivele pentru care Primele civilizații are un rol central. (Primele civilizații)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Primele civilizații și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Primele civilizații la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Primele civilizații.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Primele civilizații și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Primele civilizații",
+     "proprietatea Primele civilizații",
+     "exemplu Primele civilizații",
+     "importanța Primele civilizații",
+     "verificarea Primele civilizații"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l03": {
+   "ro": {
+    "title": "Antichitatea",
+    "theory": "Disciplina Istorie studiază antichitatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de antichitatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de antichitatea în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de antichitatea în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Antichitatea și rolul său în disciplina. (Antichitatea)",
+     "Ce sunt proprietățile principale ale Antichitatea care trebuie reținute? (Antichitatea)",
+     "Citește un exemplu concret de Antichitatea în studiul disciplinei. (Antichitatea)",
+     "De ce Antichitatea este important? Răspunde într-o frază clară. (Antichitatea)",
+     "Indică cu termenii cheie cu care se poate descrie Antichitatea și noțiunea sa. (Antichitatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Antichitatea în limba disciplinei? (Antichitatea)",
+     "Care dintre frazele date definiește corect Antichitatea? (Antichitatea)",
+     "Cum se aplică Antichitatea într-un exemplu concret de studiu? (Antichitatea)",
+     "Care este pasul esențial lucrând cu Antichitatea? (Antichitatea)",
+     "Povestește în două fraze motivele pentru care Antichitatea are un rol central. (Antichitatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Antichitatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Antichitatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Antichitatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Antichitatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Antichitatea",
+     "proprietatea Antichitatea",
+     "exemplu Antichitatea",
+     "importanța Antichitatea",
+     "verificarea Antichitatea"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l04": {
+   "ro": {
+    "title": "Evul Mediu",
+    "theory": "Disciplina Istorie studiază evul mediu cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de evul mediu, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de evul mediu în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de evul mediu în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Evul Mediu și rolul său în disciplina. (Evul Mediu)",
+     "Ce sunt proprietățile principale ale Evul Mediu care trebuie reținute? (Evul Mediu)",
+     "Citește un exemplu concret de Evul Mediu în studiul disciplinei. (Evul Mediu)",
+     "De ce Evul Mediu este important? Răspunde într-o frază clară. (Evul Mediu)",
+     "Indică cu termenii cheie cu care se poate descrie Evul Mediu și noțiunea sa. (Evul Mediu)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Evul Mediu în limba disciplinei? (Evul Mediu)",
+     "Care dintre frazele date definiește corect Evul Mediu? (Evul Mediu)",
+     "Cum se aplică Evul Mediu într-un exemplu concret de studiu? (Evul Mediu)",
+     "Care este pasul esențial lucrând cu Evul Mediu? (Evul Mediu)",
+     "Povestește în două fraze motivele pentru care Evul Mediu are un rol central. (Evul Mediu)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Evul Mediu și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Evul Mediu la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Evul Mediu.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Evul Mediu și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Evul Mediu",
+     "proprietatea Evul Mediu",
+     "exemplu Evul Mediu",
+     "importanța Evul Mediu",
+     "verificarea Evul Mediu"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l05": {
+   "ro": {
+    "title": "Lumea modernă",
+    "theory": "Disciplina Istorie studiază lumea modernă cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de lumea modernă, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de lumea modernă în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de lumea modernă în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Lumea modernă și rolul său în disciplina. (Lumea modernă)",
+     "Ce sunt proprietățile principale ale Lumea modernă care trebuie reținute? (Lumea modernă)",
+     "Citește un exemplu concret de Lumea modernă în studiul disciplinei. (Lumea modernă)",
+     "De ce Lumea modernă este important? Răspunde într-o frază clară. (Lumea modernă)",
+     "Indică cu termenii cheie cu care se poate descrie Lumea modernă și noțiunea sa. (Lumea modernă)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Lumea modernă în limba disciplinei? (Lumea modernă)",
+     "Care dintre frazele date definiește corect Lumea modernă? (Lumea modernă)",
+     "Cum se aplică Lumea modernă într-un exemplu concret de studiu? (Lumea modernă)",
+     "Care este pasul esențial lucrând cu Lumea modernă? (Lumea modernă)",
+     "Povestește în două fraze motivele pentru care Lumea modernă are un rol central. (Lumea modernă)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Lumea modernă și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Lumea modernă la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Lumea modernă.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Lumea modernă și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Lumea modernă",
+     "proprietatea Lumea modernă",
+     "exemplu Lumea modernă",
+     "importanța Lumea modernă",
+     "verificarea Lumea modernă"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l06": {
+   "ro": {
+    "title": "Revoluția și societatea",
+    "theory": "Disciplina Istorie studiază revoluția și societatea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de revoluția și societatea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de revoluția și societatea în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de revoluția și societatea în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Revoluția și societatea și rolul său în disciplina. (Revoluția și societatea)",
+     "Ce sunt proprietățile principale ale Revoluția și societatea care trebuie reținute? (Revoluția și societatea)",
+     "Citește un exemplu concret de Revoluția și societatea în studiul disciplinei. (Revoluția și societatea)",
+     "De ce Revoluția și societatea este important? Răspunde într-o frază clară. (Revoluția și societatea)",
+     "Indică cu termenii cheie cu care se poate descrie Revoluția și societatea și noțiunea sa. (Revoluția și societatea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Revoluția și societatea în limba disciplinei? (Revoluția și societatea)",
+     "Care dintre frazele date definiește corect Revoluția și societatea? (Revoluția și societatea)",
+     "Cum se aplică Revoluția și societatea într-un exemplu concret de studiu? (Revoluția și societatea)",
+     "Care este pasul esențial lucrând cu Revoluția și societatea? (Revoluția și societatea)",
+     "Povestește în două fraze motivele pentru care Revoluția și societatea are un rol central. (Revoluția și societatea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Revoluția și societatea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Revoluția și societatea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Revoluția și societatea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Revoluția și societatea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Revoluția și societatea",
+     "proprietatea Revoluția și societatea",
+     "exemplu Revoluția și societatea",
+     "importanța Revoluția și societatea",
+     "verificarea Revoluția și societatea"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l07": {
+   "ro": {
+    "title": "Istorie contemporană",
+    "theory": "Disciplina Istorie studiază istorie contemporană cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de istorie contemporană, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de istorie contemporană în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de istorie contemporană în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Istorie contemporană și rolul său în disciplina. (Istorie contemporană)",
+     "Ce sunt proprietățile principale ale Istorie contemporană care trebuie reținute? (Istorie contemporană)",
+     "Citește un exemplu concret de Istorie contemporană în studiul disciplinei. (Istorie contemporană)",
+     "De ce Istorie contemporană este important? Răspunde într-o frază clară. (Istorie contemporană)",
+     "Indică cu termenii cheie cu care se poate descrie Istorie contemporană și noțiunea sa. (Istorie contemporană)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Istorie contemporană în limba disciplinei? (Istorie contemporană)",
+     "Care dintre frazele date definiește corect Istorie contemporană? (Istorie contemporană)",
+     "Cum se aplică Istorie contemporană într-un exemplu concret de studiu? (Istorie contemporană)",
+     "Care este pasul esențial lucrând cu Istorie contemporană? (Istorie contemporană)",
+     "Povestește în două fraze motivele pentru care Istorie contemporană are un rol central. (Istorie contemporană)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Istorie contemporană și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Istorie contemporană la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Istorie contemporană.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Istorie contemporană și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Istorie contemporană",
+     "proprietatea Istorie contemporană",
+     "exemplu Istorie contemporană",
+     "importanța Istorie contemporană",
+     "verificarea Istorie contemporană"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l08": {
+   "ro": {
+    "title": "Istorie a Moldovei",
+    "theory": "Disciplina Istorie studiază istorie a moldovei cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de istorie a moldovei, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de istorie a moldovei în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de istorie a moldovei în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Istorie a Moldovei și rolul său în disciplina. (Istorie a Moldovei)",
+     "Ce sunt proprietățile principale ale Istorie a Moldovei care trebuie reținute? (Istorie a Moldovei)",
+     "Citește un exemplu concret de Istorie a Moldovei în studiul disciplinei. (Istorie a Moldovei)",
+     "De ce Istorie a Moldovei este important? Răspunde într-o frază clară. (Istorie a Moldovei)",
+     "Indică cu termenii cheie cu care se poate descrie Istorie a Moldovei și noțiunea sa. (Istorie a Moldovei)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Istorie a Moldovei în limba disciplinei? (Istorie a Moldovei)",
+     "Care dintre frazele date definiește corect Istorie a Moldovei? (Istorie a Moldovei)",
+     "Cum se aplică Istorie a Moldovei într-un exemplu concret de studiu? (Istorie a Moldovei)",
+     "Care este pasul esențial lucrând cu Istorie a Moldovei? (Istorie a Moldovei)",
+     "Povestește în două fraze motivele pentru care Istorie a Moldovei are un rol central. (Istorie a Moldovei)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Istorie a Moldovei și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Istorie a Moldovei la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Istorie a Moldovei.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Istorie a Moldovei și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Istorie a Moldovei",
+     "proprietatea Istorie a Moldovei",
+     "exemplu Istorie a Moldovei",
+     "importanța Istorie a Moldovei",
+     "verificarea Istorie a Moldovei"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l09": {
+   "ro": {
+    "title": "Planeta și regiunile",
+    "theory": "Disciplina Istorie studiază planeta și regiunile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de planeta și regiunile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de planeta și regiunile în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de planeta și regiunile în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Planeta și regiunile și rolul său în disciplina. (Planeta și regiunile)",
+     "Ce sunt proprietățile principale ale Planeta și regiunile care trebuie reținute? (Planeta și regiunile)",
+     "Citește un exemplu concret de Planeta și regiunile în studiul disciplinei. (Planeta și regiunile)",
+     "De ce Planeta și regiunile este important? Răspunde într-o frază clară. (Planeta și regiunile)",
+     "Indică cu termenii cheie cu care se poate descrie Planeta și regiunile și noțiunea sa. (Planeta și regiunile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Planeta și regiunile în limba disciplinei? (Planeta și regiunile)",
+     "Care dintre frazele date definiește corect Planeta și regiunile? (Planeta și regiunile)",
+     "Cum se aplică Planeta și regiunile într-un exemplu concret de studiu? (Planeta și regiunile)",
+     "Care este pasul esențial lucrând cu Planeta și regiunile? (Planeta și regiunile)",
+     "Povestește în două fraze motivele pentru care Planeta și regiunile are un rol central. (Planeta și regiunile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Planeta și regiunile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Planeta și regiunile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Planeta și regiunile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Planeta și regiunile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Planeta și regiunile",
+     "proprietatea Planeta și regiunile",
+     "exemplu Planeta și regiunile",
+     "importanța Planeta și regiunile",
+     "verificarea Planeta și regiunile"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l10": {
+   "ro": {
+    "title": "Relieful și clima",
+    "theory": "Disciplina Istorie studiază relieful și clima cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de relieful și clima, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de relieful și clima în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de relieful și clima în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Relieful și clima și rolul său în disciplina. (Relieful și clima)",
+     "Ce sunt proprietățile principale ale Relieful și clima care trebuie reținute? (Relieful și clima)",
+     "Citește un exemplu concret de Relieful și clima în studiul disciplinei. (Relieful și clima)",
+     "De ce Relieful și clima este important? Răspunde într-o frază clară. (Relieful și clima)",
+     "Indică cu termenii cheie cu care se poate descrie Relieful și clima și noțiunea sa. (Relieful și clima)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Relieful și clima în limba disciplinei? (Relieful și clima)",
+     "Care dintre frazele date definiește corect Relieful și clima? (Relieful și clima)",
+     "Cum se aplică Relieful și clima într-un exemplu concret de studiu? (Relieful și clima)",
+     "Care este pasul esențial lucrând cu Relieful și clima? (Relieful și clima)",
+     "Povestește în două fraze motivele pentru care Relieful și clima are un rol central. (Relieful și clima)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Relieful și clima și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Relieful și clima la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Relieful și clima.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Relieful și clima și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Relieful și clima",
+     "proprietatea Relieful și clima",
+     "exemplu Relieful și clima",
+     "importanța Relieful și clima",
+     "verificarea Relieful și clima"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l11": {
+   "ro": {
+    "title": "Popolația și distribuția",
+    "theory": "Disciplina Istorie studiază popolația și distribuția cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de popolația și distribuția, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de popolația și distribuția în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de popolația și distribuția în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Popolația și distribuția și rolul său în disciplina. (Popolația și distribuția)",
+     "Ce sunt proprietățile principale ale Popolația și distribuția care trebuie reținute? (Popolația și distribuția)",
+     "Citește un exemplu concret de Popolația și distribuția în studiul disciplinei. (Popolația și distribuția)",
+     "De ce Popolația și distribuția este important? Răspunde într-o frază clară. (Popolația și distribuția)",
+     "Indică cu termenii cheie cu care se poate descrie Popolația și distribuția și noțiunea sa. (Popolația și distribuția)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Popolația și distribuția în limba disciplinei? (Popolația și distribuția)",
+     "Care dintre frazele date definiește corect Popolația și distribuția? (Popolația și distribuția)",
+     "Cum se aplică Popolația și distribuția într-un exemplu concret de studiu? (Popolația și distribuția)",
+     "Care este pasul esențial lucrând cu Popolația și distribuția? (Popolația și distribuția)",
+     "Povestește în două fraze motivele pentru care Popolația și distribuția are un rol central. (Popolația și distribuția)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Popolația și distribuția și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Popolația și distribuția la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Popolația și distribuția.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Popolația și distribuția și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Popolația și distribuția",
+     "proprietatea Popolația și distribuția",
+     "exemplu Popolația și distribuția",
+     "importanța Popolația și distribuția",
+     "verificarea Popolația și distribuția"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l12": {
+   "ro": {
+    "title": "Economia și activitățile",
+    "theory": "Disciplina Istorie studiază economia și activitățile cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de economia și activitățile, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de economia și activitățile în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de economia și activitățile în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Economia și activitățile și rolul său în disciplina. (Economia și activitățile)",
+     "Ce sunt proprietățile principale ale Economia și activitățile care trebuie reținute? (Economia și activitățile)",
+     "Citește un exemplu concret de Economia și activitățile în studiul disciplinei. (Economia și activitățile)",
+     "De ce Economia și activitățile este important? Răspunde într-o frază clară. (Economia și activitățile)",
+     "Indică cu termenii cheie cu care se poate descrie Economia și activitățile și noțiunea sa. (Economia și activitățile)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Economia și activitățile în limba disciplinei? (Economia și activitățile)",
+     "Care dintre frazele date definiește corect Economia și activitățile? (Economia și activitățile)",
+     "Cum se aplică Economia și activitățile într-un exemplu concret de studiu? (Economia și activitățile)",
+     "Care este pasul esențial lucrând cu Economia și activitățile? (Economia și activitățile)",
+     "Povestește în două fraze motivele pentru care Economia și activitățile are un rol central. (Economia și activitățile)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Economia și activitățile și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Economia și activitățile la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Economia și activitățile.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Economia și activitățile și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Economia și activitățile",
+     "proprietatea Economia și activitățile",
+     "exemplu Economia și activitățile",
+     "importanța Economia și activitățile",
+     "verificarea Economia și activitățile"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l13": {
+   "ro": {
+    "title": "Comunitatea și orașul",
+    "theory": "Disciplina Istorie studiază comunitatea și orașul cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de comunitatea și orașul, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de comunitatea și orașul în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de comunitatea și orașul în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Comunitatea și orașul și rolul său în disciplina. (Comunitatea și orașul)",
+     "Ce sunt proprietățile principale ale Comunitatea și orașul care trebuie reținute? (Comunitatea și orașul)",
+     "Citește un exemplu concret de Comunitatea și orașul în studiul disciplinei. (Comunitatea și orașul)",
+     "De ce Comunitatea și orașul este important? Răspunde într-o frază clară. (Comunitatea și orașul)",
+     "Indică cu termenii cheie cu care se poate descrie Comunitatea și orașul și noțiunea sa. (Comunitatea și orașul)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Comunitatea și orașul în limba disciplinei? (Comunitatea și orașul)",
+     "Care dintre frazele date definiește corect Comunitatea și orașul? (Comunitatea și orașul)",
+     "Cum se aplică Comunitatea și orașul într-un exemplu concret de studiu? (Comunitatea și orașul)",
+     "Care este pasul esențial lucrând cu Comunitatea și orașul? (Comunitatea și orașul)",
+     "Povestește în două fraze motivele pentru care Comunitatea și orașul are un rol central. (Comunitatea și orașul)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Comunitatea și orașul și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Comunitatea și orașul la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Comunitatea și orașul.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Comunitatea și orașul și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Comunitatea și orașul",
+     "proprietatea Comunitatea și orașul",
+     "exemplu Comunitatea și orașul",
+     "importanța Comunitatea și orașul",
+     "verificarea Comunitatea și orașul"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l14": {
+   "ro": {
+    "title": "Frontierele și statele",
+    "theory": "Disciplina Istorie studiază frontierele și statele cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de frontierele și statele, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de frontierele și statele în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de frontierele și statele în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Frontierele și statele și rolul său în disciplina. (Frontierele și statele)",
+     "Ce sunt proprietățile principale ale Frontierele și statele care trebuie reținute? (Frontierele și statele)",
+     "Citește un exemplu concret de Frontierele și statele în studiul disciplinei. (Frontierele și statele)",
+     "De ce Frontierele și statele este important? Răspunde într-o frază clară. (Frontierele și statele)",
+     "Indică cu termenii cheie cu care se poate descrie Frontierele și statele și noțiunea sa. (Frontierele și statele)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Frontierele și statele în limba disciplinei? (Frontierele și statele)",
+     "Care dintre frazele date definiește corect Frontierele și statele? (Frontierele și statele)",
+     "Cum se aplică Frontierele și statele într-un exemplu concret de studiu? (Frontierele și statele)",
+     "Care este pasul esențial lucrând cu Frontierele și statele? (Frontierele și statele)",
+     "Povestește în două fraze motivele pentru care Frontierele și statele are un rol central. (Frontierele și statele)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Frontierele și statele și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Frontierele și statele la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Frontierele și statele.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Frontierele și statele și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Frontierele și statele",
+     "proprietatea Frontierele și statele",
+     "exemplu Frontierele și statele",
+     "importanța Frontierele și statele",
+     "verificarea Frontierele și statele"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l15": {
+   "ro": {
+    "title": "Globalizarea",
+    "theory": "Disciplina Istorie studiază globalizarea cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de globalizarea, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de globalizarea în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de globalizarea în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Globalizarea și rolul său în disciplina. (Globalizarea)",
+     "Ce sunt proprietățile principale ale Globalizarea care trebuie reținute? (Globalizarea)",
+     "Citește un exemplu concret de Globalizarea în studiul disciplinei. (Globalizarea)",
+     "De ce Globalizarea este important? Răspunde într-o frază clară. (Globalizarea)",
+     "Indică cu termenii cheie cu care se poate descrie Globalizarea și noțiunea sa. (Globalizarea)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Globalizarea în limba disciplinei? (Globalizarea)",
+     "Care dintre frazele date definiește corect Globalizarea? (Globalizarea)",
+     "Cum se aplică Globalizarea într-un exemplu concret de studiu? (Globalizarea)",
+     "Care este pasul esențial lucrând cu Globalizarea? (Globalizarea)",
+     "Povestește în două fraze motivele pentru care Globalizarea are un rol central. (Globalizarea)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Globalizarea și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Globalizarea la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Globalizarea.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Globalizarea și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Globalizarea",
+     "proprietatea Globalizarea",
+     "exemplu Globalizarea",
+     "importanța Globalizarea",
+     "verificarea Globalizarea"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l16": {
+   "ro": {
+    "title": "Cultura și artă",
+    "theory": "Disciplina Istorie studiază cultura și artă cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de cultura și artă, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de cultura și artă în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de cultura și artă în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Cultura și artă și rolul său în disciplina. (Cultura și artă)",
+     "Ce sunt proprietățile principale ale Cultura și artă care trebuie reținute? (Cultura și artă)",
+     "Citește un exemplu concret de Cultura și artă în studiul disciplinei. (Cultura și artă)",
+     "De ce Cultura și artă este important? Răspunde într-o frază clară. (Cultura și artă)",
+     "Indică cu termenii cheie cu care se poate descrie Cultura și artă și noțiunea sa. (Cultura și artă)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Cultura și artă în limba disciplinei? (Cultura și artă)",
+     "Care dintre frazele date definiește corect Cultura și artă? (Cultura și artă)",
+     "Cum se aplică Cultura și artă într-un exemplu concret de studiu? (Cultura și artă)",
+     "Care este pasul esențial lucrând cu Cultura și artă? (Cultura și artă)",
+     "Povestește în două fraze motivele pentru care Cultura și artă are un rol central. (Cultura și artă)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Cultura și artă și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Cultura și artă la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Cultura și artă.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Cultura și artă și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Cultura și artă",
+     "proprietatea Cultura și artă",
+     "exemplu Cultura și artă",
+     "importanța Cultura și artă",
+     "verificarea Cultura și artă"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l17": {
+   "ro": {
+    "title": "Drepturi și responsabilități",
+    "theory": "Disciplina Istorie studiază drepturi și responsabilități cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de drepturi și responsabilități, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de drepturi și responsabilități în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de drepturi și responsabilități în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Drepturi și responsabilități și rolul său în disciplina. (Drepturi și responsabilități)",
+     "Ce sunt proprietățile principale ale Drepturi și responsabilități care trebuie reținute? (Drepturi și responsabilități)",
+     "Citește un exemplu concret de Drepturi și responsabilități în studiul disciplinei. (Drepturi și responsabilități)",
+     "De ce Drepturi și responsabilități este important? Răspunde într-o frază clară. (Drepturi și responsabilități)",
+     "Indică cu termenii cheie cu care se poate descrie Drepturi și responsabilități și noțiunea sa. (Drepturi și responsabilități)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Drepturi și responsabilități în limba disciplinei? (Drepturi și responsabilități)",
+     "Care dintre frazele date definiește corect Drepturi și responsabilități? (Drepturi și responsabilități)",
+     "Cum se aplică Drepturi și responsabilități într-un exemplu concret de studiu? (Drepturi și responsabilități)",
+     "Care este pasul esențial lucrând cu Drepturi și responsabilități? (Drepturi și responsabilități)",
+     "Povestește în două fraze motivele pentru care Drepturi și responsabilități are un rol central. (Drepturi și responsabilități)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Drepturi și responsabilități și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Drepturi și responsabilități la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Drepturi și responsabilități.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Drepturi și responsabilități și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Drepturi și responsabilități",
+     "proprietatea Drepturi și responsabilități",
+     "exemplu Drepturi și responsabilități",
+     "importanța Drepturi și responsabilități",
+     "verificarea Drepturi și responsabilități"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l18": {
+   "ro": {
+    "title": "Egalitate și diversitate",
+    "theory": "Disciplina Istorie studiază egalitate și diversitate cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de egalitate și diversitate, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de egalitate și diversitate în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de egalitate și diversitate în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Egalitate și diversitate și rolul său în disciplina. (Egalitate și diversitate)",
+     "Ce sunt proprietățile principale ale Egalitate și diversitate care trebuie reținute? (Egalitate și diversitate)",
+     "Citește un exemplu concret de Egalitate și diversitate în studiul disciplinei. (Egalitate și diversitate)",
+     "De ce Egalitate și diversitate este important? Răspunde într-o frază clară. (Egalitate și diversitate)",
+     "Indică cu termenii cheie cu care se poate descrie Egalitate și diversitate și noțiunea sa. (Egalitate și diversitate)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Egalitate și diversitate în limba disciplinei? (Egalitate și diversitate)",
+     "Care dintre frazele date definiește corect Egalitate și diversitate? (Egalitate și diversitate)",
+     "Cum se aplică Egalitate și diversitate într-un exemplu concret de studiu? (Egalitate și diversitate)",
+     "Care este pasul esențial lucrând cu Egalitate și diversitate? (Egalitate și diversitate)",
+     "Povestește în două fraze motivele pentru care Egalitate și diversitate are un rol central. (Egalitate și diversitate)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Egalitate și diversitate și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Egalitate și diversitate la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Egalitate și diversitate.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Egalitate și diversitate și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Egalitate și diversitate",
+     "proprietatea Egalitate și diversitate",
+     "exemplu Egalitate și diversitate",
+     "importanța Egalitate și diversitate",
+     "verificarea Egalitate și diversitate"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l19": {
+   "ro": {
+    "title": "Memoria istorică",
+    "theory": "Disciplina Istorie studiază memoria istorică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de memoria istorică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de memoria istorică în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de memoria istorică în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Memoria istorică și rolul său în disciplina. (Memoria istorică)",
+     "Ce sunt proprietățile principale ale Memoria istorică care trebuie reținute? (Memoria istorică)",
+     "Citește un exemplu concret de Memoria istorică în studiul disciplinei. (Memoria istorică)",
+     "De ce Memoria istorică este important? Răspunde într-o frază clară. (Memoria istorică)",
+     "Indică cu termenii cheie cu care se poate descrie Memoria istorică și noțiunea sa. (Memoria istorică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Memoria istorică în limba disciplinei? (Memoria istorică)",
+     "Care dintre frazele date definiește corect Memoria istorică? (Memoria istorică)",
+     "Cum se aplică Memoria istorică într-un exemplu concret de studiu? (Memoria istorică)",
+     "Care este pasul esențial lucrând cu Memoria istorică? (Memoria istorică)",
+     "Povestește în două fraze motivele pentru care Memoria istorică are un rol central. (Memoria istorică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Memoria istorică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Memoria istorică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Memoria istorică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Memoria istorică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Memoria istorică",
+     "proprietatea Memoria istorică",
+     "exemplu Memoria istorică",
+     "importanța Memoria istorică",
+     "verificarea Memoria istorică"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l20": {
+   "ro": {
+    "title": "Patrimoniul cultural",
+    "theory": "Disciplina Istorie studiază patrimoniul cultural cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de patrimoniul cultural, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de patrimoniul cultural în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de patrimoniul cultural în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Patrimoniul cultural și rolul său în disciplina. (Patrimoniul cultural)",
+     "Ce sunt proprietățile principale ale Patrimoniul cultural care trebuie reținute? (Patrimoniul cultural)",
+     "Citește un exemplu concret de Patrimoniul cultural în studiul disciplinei. (Patrimoniul cultural)",
+     "De ce Patrimoniul cultural este important? Răspunde într-o frază clară. (Patrimoniul cultural)",
+     "Indică cu termenii cheie cu care se poate descrie Patrimoniul cultural și noțiunea sa. (Patrimoniul cultural)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Patrimoniul cultural în limba disciplinei? (Patrimoniul cultural)",
+     "Care dintre frazele date definiește corect Patrimoniul cultural? (Patrimoniul cultural)",
+     "Cum se aplică Patrimoniul cultural într-un exemplu concret de studiu? (Patrimoniul cultural)",
+     "Care este pasul esențial lucrând cu Patrimoniul cultural? (Patrimoniul cultural)",
+     "Povestește în două fraze motivele pentru care Patrimoniul cultural are un rol central. (Patrimoniul cultural)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Patrimoniul cultural și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Patrimoniul cultural la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Patrimoniul cultural.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Patrimoniul cultural și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Patrimoniul cultural",
+     "proprietatea Patrimoniul cultural",
+     "exemplu Patrimoniul cultural",
+     "importanța Patrimoniul cultural",
+     "verificarea Patrimoniul cultural"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l21": {
+   "ro": {
+    "title": "Protecția mediului",
+    "theory": "Disciplina Istorie studiază protecția mediului cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de protecția mediului, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de protecția mediului în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de protecția mediului în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Protecția mediului și rolul său în disciplina. (Protecția mediului)",
+     "Ce sunt proprietățile principale ale Protecția mediului care trebuie reținute? (Protecția mediului)",
+     "Citește un exemplu concret de Protecția mediului în studiul disciplinei. (Protecția mediului)",
+     "De ce Protecția mediului este important? Răspunde într-o frază clară. (Protecția mediului)",
+     "Indică cu termenii cheie cu care se poate descrie Protecția mediului și noțiunea sa. (Protecția mediului)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Protecția mediului în limba disciplinei? (Protecția mediului)",
+     "Care dintre frazele date definiește corect Protecția mediului? (Protecția mediului)",
+     "Cum se aplică Protecția mediului într-un exemplu concret de studiu? (Protecția mediului)",
+     "Care este pasul esențial lucrând cu Protecția mediului? (Protecția mediului)",
+     "Povestește în două fraze motivele pentru care Protecția mediului are un rol central. (Protecția mediului)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Protecția mediului și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Protecția mediului la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Protecția mediului.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Protecția mediului și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Protecția mediului",
+     "proprietatea Protecția mediului",
+     "exemplu Protecția mediului",
+     "importanța Protecția mediului",
+     "verificarea Protecția mediului"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l22": {
+   "ro": {
+    "title": "Participarea civică",
+    "theory": "Disciplina Istorie studiază participarea civică cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de participarea civică, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de participarea civică în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de participarea civică în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Participarea civică și rolul său în disciplina. (Participarea civică)",
+     "Ce sunt proprietățile principale ale Participarea civică care trebuie reținute? (Participarea civică)",
+     "Citește un exemplu concret de Participarea civică în studiul disciplinei. (Participarea civică)",
+     "De ce Participarea civică este important? Răspunde într-o frază clară. (Participarea civică)",
+     "Indică cu termenii cheie cu care se poate descrie Participarea civică și noțiunea sa. (Participarea civică)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Participarea civică în limba disciplinei? (Participarea civică)",
+     "Care dintre frazele date definiește corect Participarea civică? (Participarea civică)",
+     "Cum se aplică Participarea civică într-un exemplu concret de studiu? (Participarea civică)",
+     "Care este pasul esențial lucrând cu Participarea civică? (Participarea civică)",
+     "Povestește în două fraze motivele pentru care Participarea civică are un rol central. (Participarea civică)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Participarea civică și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Participarea civică la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Participarea civică.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Participarea civică și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Participarea civică",
+     "proprietatea Participarea civică",
+     "exemplu Participarea civică",
+     "importanța Participarea civică",
+     "verificarea Participarea civică"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l23": {
+   "ro": {
+    "title": "Comunicarea și cultura",
+    "theory": "Disciplina Istorie studiază comunicarea și cultura cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de comunicarea și cultura, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de comunicarea și cultura în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de comunicarea și cultura în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Comunicarea și cultura și rolul său în disciplina. (Comunicarea și cultura)",
+     "Ce sunt proprietățile principale ale Comunicarea și cultura care trebuie reținute? (Comunicarea și cultura)",
+     "Citește un exemplu concret de Comunicarea și cultura în studiul disciplinei. (Comunicarea și cultura)",
+     "De ce Comunicarea și cultura este important? Răspunde într-o frază clară. (Comunicarea și cultura)",
+     "Indică cu termenii cheie cu care se poate descrie Comunicarea și cultura și noțiunea sa. (Comunicarea și cultura)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Comunicarea și cultura în limba disciplinei? (Comunicarea și cultura)",
+     "Care dintre frazele date definiește corect Comunicarea și cultura? (Comunicarea și cultura)",
+     "Cum se aplică Comunicarea și cultura într-un exemplu concret de studiu? (Comunicarea și cultura)",
+     "Care este pasul esențial lucrând cu Comunicarea și cultura? (Comunicarea și cultura)",
+     "Povestește în două fraze motivele pentru care Comunicarea și cultura are un rol central. (Comunicarea și cultura)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Comunicarea și cultura și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Comunicarea și cultura la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Comunicarea și cultura.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Comunicarea și cultura și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Comunicarea și cultura",
+     "proprietatea Comunicarea și cultura",
+     "exemplu Comunicarea și cultura",
+     "importanța Comunicarea și cultura",
+     "verificarea Comunicarea și cultura"
+    ]
+   }
+  },
+  "eu-year-md-lower-7-l24": {
+   "ro": {
+    "title": "Istorie ca patrimoniu",
+    "theory": "Disciplina Istorie studiază istorie ca patrimoniu cu o abordare riguroasă și practică. În această lecție se tratează noțiunea de istorie ca patrimoniu, se analizează proprietățile sale fundamentale și se aplică același principiu în exemple și exerciții, consolidand cunoașterea pas cu pas.",
+    "sample": "Un exemplu concret de istorie ca patrimoniu în Istorie ajută la fixarea noțiunii și la înțelegerea aplicării în practică.",
+    "worked": "Începem de la noțiunea de istorie ca patrimoniu în Istorie. Analizăm exemplul pas cu pas: în primul rând identifici elementele esențiale ale fenomenului sau structurii, apoi aplicăm regulă sau principiul corespunzător și verificăm rezultatul cu un control final, consolidand cunoașterea din lecție.",
+    "exercises": [
+     "Explică simplu ce este Istorie ca patrimoniu și rolul său în disciplina. (Istorie ca patrimoniu)",
+     "Ce sunt proprietățile principale ale Istorie ca patrimoniu care trebuie reținute? (Istorie ca patrimoniu)",
+     "Citește un exemplu concret de Istorie ca patrimoniu în studiul disciplinei. (Istorie ca patrimoniu)",
+     "De ce Istorie ca patrimoniu este important? Răspunde într-o frază clară. (Istorie ca patrimoniu)",
+     "Indică cu termenii cheie cu care se poate descrie Istorie ca patrimoniu și noțiunea sa. (Istorie ca patrimoniu)"
+    ],
+    "test": [
+     "Ce înseamnă noțiunea de Istorie ca patrimoniu în limba disciplinei? (Istorie ca patrimoniu)",
+     "Care dintre frazele date definiește corect Istorie ca patrimoniu? (Istorie ca patrimoniu)",
+     "Cum se aplică Istorie ca patrimoniu într-un exemplu concret de studiu? (Istorie ca patrimoniu)",
+     "Care este pasul esențial lucrând cu Istorie ca patrimoniu? (Istorie ca patrimoniu)",
+     "Povestește în două fraze motivele pentru care Istorie ca patrimoniu are un rol central. (Istorie ca patrimoniu)"
+    ],
+    "steps": [
+     "Mai întâi citește cu atenție noțiunea de Istorie ca patrimoniu și identifici termenii cheie și definițiile fundamentale.",
+     "Cândva analizează exemplul pas cu pas, aplicând principiul de Istorie ca patrimoniu la cazul concret propus în lecție.",
+     "Următorul rezolvă exercițiile una câte una, folosind același raționament văzut în exemplul de Istorie ca patrimoniu.",
+     "Verifică fiecare răspuns, verificând că este coerent cu noțiunea de Istorie ca patrimoniu și cu regulă aplicată."
+    ],
+    "answers": [
+     "noțiunea Istorie ca patrimoniu",
+     "proprietatea Istorie ca patrimoniu",
+     "exemplu Istorie ca patrimoniu",
+     "importanța Istorie ca patrimoniu",
+     "verificarea Istorie ca patrimoniu"
+    ]
+   }
+  }
+ }
+}

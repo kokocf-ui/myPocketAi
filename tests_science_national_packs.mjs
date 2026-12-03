@@ -48,9 +48,14 @@ const allowedByCountry={
   physics:{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   chemistry:{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   biology:{beginner:['I','II','III','IV'],lower:['V','VI','VII','VIII'],medium:['L1','L2','L3','L4'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
- }
+ },
+ MD:{
+  physics:{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  chemistry:{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  biology:{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
+ },
 };
-const LANG={RO:'ro',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
+const LANG={RO:'ro',MD:'ro',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){
@@ -68,7 +73,7 @@ for(const subject of Object.keys(allowed)){
   assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/'+cc+'/'));
   assert.equal(pack.language,lang);
   assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(cc==='RO'?30:24),'lessons per year: '+subject+' '+cc+' '+entry.grade);
-  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:cc==='IT'?/Scienze della natura/:cc==='ES'?/Ciencias naturales/:cc==='PL'?/Biologia/:/Științe ale naturii/);
+  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:cc==='IT'?/Scienze della natura/:cc==='ES'?/Ciencias naturales/:cc==='PL'?/Biologia/:cc==='MD'?/Biologie/:/Științe ale naturii/);
   for(const key of Object.keys(pack.chapters)){
    const row=pack.chapters[key][lang];lessons++;
    if(cc==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);
