@@ -23,8 +23,16 @@ const allowedByCountry={
   physics:{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   chemistry:{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   biology:{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
+ },
+ // France: physique-chimie split into Physics/Chemistry (cycle 4 BO 31/2020, lycée BO 2019);
+ // Biology = Sciences et technologie CM1/CM2/6e (BO 24/2026) + SVT 5e-Terminale; Sorbonne Licences.
+ FR:{
+  physics:{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  chemistry:{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  biology:{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
  }
 };
+const LANG={RO:'ro',DE:'de',FR:'fr'};
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){
@@ -35,14 +43,14 @@ for(const subject of Object.keys(allowed)){
  const {catalog}=await literatureLoadAuthoredCatalog({subject,storage:null,fetcher});
  assert.equal(urls[0],'/education/'+subject+'/authored/catalog.json');
  for(const entry of catalog.years){
-  const cc=entry.country,lang=cc==='RO'?'ro':'de';
+  const cc=entry.country,lang=LANG[cc];
   assert.ok(allowedByCountry[cc],subject+': unexpected country '+cc);
   assert.ok(allowedByCountry[cc][subject]?.[entry.stage]?.includes(entry.grade),subject+': unexpected year '+cc+' '+entry.stage+' '+entry.grade);
   const pack=await literatureLoadNationalYear(entry,lang,{subject,storage:null,fetcher});
   assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/'+cc+'/'));
   assert.equal(pack.language,lang);
   assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(cc==='RO'?30:24),'lessons per year: '+subject+' '+cc+' '+entry.grade);
-  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],/Științe ale naturii/);
+  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:/Științe ale naturii/);
   for(const key of Object.keys(pack.chapters)){
    const row=pack.chapters[key][lang];lessons++;
    if(cc==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);

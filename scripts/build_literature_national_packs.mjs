@@ -63,11 +63,17 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
  // naturii III–IV, Biology from grade 5, Physics from 6, Chemistry from 7.
  physics:{'RO':{lower:['6','7','8'],medium:['9','10','11','12']},
   // Germany (Hessen G9): Physik Sek I 7-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Physik years 1..3.
-  'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'DE':{lower:['7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: physique-chimie cycle 4 5e-3e (BO 31/2020), 2nde, 1re spé, Terminale spé (physique part); Licence Physique L1-L3 (Sorbonne).
+  'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  chemistry:{'RO':{lower:['7','8'],medium:['9','10','11','12']},
-  'DE':{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'DE':{lower:['8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: physique-chimie cycle 4 5e-3e, 2nde, 1re spé, Terminale spé (chimie part); Licence Chimie L1-L3 (Sorbonne).
+  'FR':{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  biology:{'RO':{beginner:['3','4'],lower:['5','6','7','8'],medium:['9','10','11','12']},
-  'DE':{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
+  'DE':{lower:['5','6','7','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // France: Sciences et technologie cycle 3 CM1/CM2/6e (BO 24/2026), SVT cycle 4 5e-3e, 2nde, 1re spé, Terminale spé; Licence Sciences de la vie L1-L3 (Sorbonne).
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}}};
 const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
  // France: Français is taught from CP to Première (Terminale has no Français; EAF in 1re).
