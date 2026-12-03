@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "ef00c54ea05b6b829351dfaa14ec99ff06d314935b759f506ba79ddc9ae41f26",
+ "version": "3e86579351697f24cab0a36e41e801eb4cf5f296cf556ca16083a6829ae4a743",
  "years": [
   {
    "country": "DE",
@@ -116,6 +116,45 @@
      "name": "Deutsch",
      "file": "de-13",
      "version": "5ba78c5efbf893f48864a206feda56a2842b7282d442c60ed271c566239bc8a2"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "5e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-5e",
+     "version": "0f821faf957cab9d55e5550f273de063fecf5c176b07197d02bba608c1ac1b8e"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "4e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-4e",
+     "version": "288d4d65b495043a0ed0eb7a0a10ca154174e39a19e3d34be462f8be83fadbe0"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "3e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-3e",
+     "version": "27e4368c02043a80cab25d4d1618f1ee057a5a6215fd7d4ee29bdcc62575ca84"
     }
    ]
   },

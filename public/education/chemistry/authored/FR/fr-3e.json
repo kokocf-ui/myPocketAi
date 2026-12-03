@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "3e",
+ "version": "27e4368c02043a80cab25d4d1618f1ee057a5a6215fd7d4ee29bdcc62575ca84",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme du cycle 4 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), physique-chimie, thème « Organisation et transformations de la matière » : constituants de l’atome, structure interne d’un noyau, ions, identifier le caractère acide ou basique d’une solution par mesure de pH, associer les ions H⁺ et HO⁻, transformations chimiques acide-métal, tests d’identification des ions, éléments chimiques dans l’Univers",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · 3e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "La structure de l’atome",
+   "keys": [
+    "eu-year-fr-lower-3e-l01",
+    "eu-year-fr-lower-3e-l02",
+    "eu-year-fr-lower-3e-l03",
+    "eu-year-fr-lower-3e-l04",
+    "eu-year-fr-lower-3e-l05",
+    "eu-year-fr-lower-3e-l06"
+   ]
+  },
+  {
+   "title": "Acides et bases",
+   "keys": [
+    "eu-year-fr-lower-3e-l07",
+    "eu-year-fr-lower-3e-l08",
+    "eu-year-fr-lower-3e-l09",
+    "eu-year-fr-lower-3e-l10",
+    "eu-year-fr-lower-3e-l11",
+    "eu-year-fr-lower-3e-l12"
+   ]
+  },
+  {
+   "title": "Chimie et environnement",
+   "keys": [
+    "eu-year-fr-lower-3e-l13",
+    "eu-year-fr-lower-3e-l14",
+    "eu-year-fr-lower-3e-l15",
+    "eu-year-fr-lower-3e-l16",
+    "eu-year-fr-lower-3e-l17",
+    "eu-year-fr-lower-3e-l18"
+   ]
+  },
+  {
+   "title": "Synthèse : mener une investigation",
+   "keys": [
+    "eu-year-fr-lower-3e-l19",
+    "eu-year-fr-lower-3e-l20",
+    "eu-year-fr-lower-3e-l21",
+    "eu-year-fr-lower-3e-l22",
+    "eu-year-fr-lower-3e-l23",
+    "eu-year-fr-lower-3e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-3e-l01": {
+   "fr": {
+    "title": "Le modèle de l’atome",
+    "theory": "Un atome est constitué d’un noyau central, chargé positivement, et d’électrons, chargés négativement, en mouvement autour du noyau. Le noyau contient des protons (charge +e) et des neutrons (neutres). Un atome est électriquement neutre : il possède autant d’électrons que de protons. Le noyau est environ 100 000 fois plus petit que l’atome : l’atome est essentiellement constitué de vide.",
+    "sample": "L’atome de carbone possède 6 protons et 6 neutrons dans son noyau, et 6 électrons autour.",
+    "worked": "Ses 6 charges positives et 6 charges négatives se compensent : l’atome est neutre.",
+    "exercises": [
+     "Décris la structure d’un atome.",
+     "Quelles particules contient le noyau ?",
+     "Pourquoi un atome est-il neutre ?",
+     "Combien de fois le noyau est-il plus petit que l’atome ?",
+     "Pourquoi dit-on que la matière a une structure lacunaire ?"
+    ],
+    "test": [
+     "Combien d’électrons possède l’atome de carbone ?",
+     "Quelle charge porte un neutron ?",
+     "Quelle charge porte le noyau ?",
+     "Combien de fois l’atome est-il plus grand que son noyau ?",
+     "Quelle particule porte une charge négative ?"
+    ],
+    "steps": [
+     "Identifie le nombre de protons.",
+     "Déduis le nombre d’électrons.",
+     "Vérifie la neutralité de l’atome."
+    ],
+    "answers": [
+     "6",
+     "aucune (neutre)",
+     "positive",
+     "environ 100 000",
+     "l’électron"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l02": {
+   "fr": {
+    "title": "Numéro atomique et éléments",
+    "theory": "Le numéro atomique Z est le nombre de protons du noyau ; il caractérise un élément chimique. Le nombre de masse A est le nombre total de nucléons (protons + neutrons). On note un noyau ᴬ_Z X. Des isotopes ont le même Z mais des nombres de neutrons différents : le carbone 12 et le carbone 14 sont deux isotopes du carbone.",
+    "sample": "Le noyau d’oxygène 16 (Z = 8, A = 16) contient 8 protons et 16 − 8 = 8 neutrons.",
+    "worked": "Le nombre de neutrons s’obtient par la différence N = A − Z.",
+    "exercises": [
+     "Définis le numéro atomique.",
+     "Définis le nombre de masse.",
+     "Calcule le nombre de neutrons du sodium 23 (Z = 11).",
+     "Qu’est-ce que des isotopes ?",
+     "Compare les noyaux du carbone 12 et du carbone 14."
+    ],
+    "test": [
+     "Combien de neutrons dans l’oxygène 16 ?",
+     "Quel numéro atomique a l’oxygène ?",
+     "Combien de neutrons dans le sodium 23 ?",
+     "Combien de neutrons dans le carbone 14 ?",
+     "Quelle grandeur caractérise un élément chimique ?"
+    ],
+    "steps": [
+     "D’abord : Relève Z et A.",
+     "Ensuite : Calcule N = A − Z.",
+     "Déduis le nombre d’électrons de l’atome neutre."
+    ],
+    "answers": [
+     "8",
+     "8",
+     "12",
+     "8",
+     "le numéro atomique Z"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l03": {
+   "fr": {
+    "title": "Masse de l’atome",
+    "theory": "La masse d’un atome est concentrée dans son noyau, car un électron est environ 2 000 fois plus léger qu’un nucléon. La masse d’un nucléon vaut environ 1,67 × 10⁻²⁷ kg. On calcule la masse approchée d’un atome par m ≈ A × 1,67 × 10⁻²⁷ kg. Le nombre d’atomes dans un échantillon est gigantesque.",
+    "sample": "Un atome de fer 56 a une masse d’environ 56 × 1,67 × 10⁻²⁷ ≈ 9,4 × 10⁻²⁶ kg. Un clou de 5,6 g contient environ 6 × 10²² atomes.",
+    "worked": "On divise la masse du clou (5,6 × 10⁻³ kg) par la masse d’un atome.",
+    "exercises": [
+     "Où se concentre la masse d’un atome ?",
+     "Compare la masse d’un électron à celle d’un nucléon.",
+     "Calcule la masse d’un atome de carbone 12.",
+     "Calcule le nombre d’atomes dans 12 g de carbone.",
+     "Pourquoi néglige-t-on la masse des électrons ?"
+    ],
+    "test": [
+     "Quelle masse d’un atome de fer 56 ?",
+     "Combien d’atomes dans le clou de l’exemple ?",
+     "Quelle masse approximative d’un nucléon ?",
+     "Combien de fois un électron est-il plus léger qu’un nucléon ?",
+     "Quelle masse d’un atome de carbone 12 ?"
+    ],
+    "steps": [
+     "Relève le nombre de masse.",
+     "Calcule la masse de l’atome.",
+     "Déduis le nombre d’atomes de l’échantillon."
+    ],
+    "answers": [
+     "environ 9,4 × 10⁻²⁶ kg",
+     "environ 6 × 10²²",
+     "1,67 × 10⁻²⁷ kg",
+     "environ 2 000",
+     "environ 2,0 × 10⁻²⁶ kg"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l04": {
+   "fr": {
+    "title": "Les ions",
+    "theory": "Un ion est un atome ou un groupe d’atomes ayant perdu ou gagné un ou plusieurs électrons. Un cation est un ion positif (il a perdu des électrons) : Na⁺, Cu²⁺, Fe³⁺. Un anion est un ion négatif (il a gagné des électrons) : Cl⁻, HO⁻, SO₄²⁻. Le noyau n’est pas modifié lors de la formation d’un ion.",
+    "sample": "L’ion cuivre Cu²⁺ provient d’un atome de cuivre (29 électrons) qui a perdu 2 électrons : il en possède 27.",
+    "worked": "Il garde ses 29 protons : la charge globale vaut 29 − 27 = +2 charges élémentaires.",
+    "exercises": [
+     "Qu’est-ce qu’un ion ?",
+     "Distingue cation et anion.",
+     "Combien d’électrons possède l’ion Cl⁻ (Z = 17) ?",
+     "Le noyau change-t-il lors de la formation d’un ion ?",
+     "Qu’est-ce qu’un ion polyatomique ?"
+    ],
+    "test": [
+     "Combien d’électrons possède l’ion Cu²⁺ ?",
+     "Combien d’électrons possède l’ion Cl⁻ ?",
+     "Comment appelle-t-on un ion positif ?",
+     "Quel ion porte la formule SO₄²⁻ ?",
+     "Combien d’électrons a perdu l’ion Fe³⁺ ?"
+    ],
+    "steps": [
+     "Relève le numéro atomique.",
+     "Ajoute ou retire les électrons selon la charge.",
+     "Écris la formule de l’ion."
+    ],
+    "answers": [
+     "27",
+     "18",
+     "un cation",
+     "l’ion sulfate",
+     "3"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l05": {
+   "fr": {
+    "title": "Solutions ioniques et conduction",
+    "theory": "Une solution ionique contient des ions dissous : elle conduit le courant électrique grâce au déplacement des ions. L’eau pure conduit très mal. Une solution est électriquement neutre : les charges des cations et des anions se compensent. Le chlorure de sodium solide NaCl donne en solution des ions Na⁺ et Cl⁻.",
+    "sample": "Un circuit avec une lampe s’allume avec de l’eau salée mais pas avec de l’eau sucrée.",
+    "worked": "L’eau salée contient des ions qui transportent le courant ; le sucre se dissout en molécules neutres.",
+    "exercises": [
+     "Pourquoi l’eau salée conduit-elle le courant ?",
+     "L’eau sucrée conduit-elle le courant ?",
+     "Pourquoi une solution ionique est-elle neutre ?",
+     "Quels ions contient l’eau salée ?",
+     "Écris la formule du sulfate de cuivre en solution."
+    ],
+    "test": [
+     "Quels ions libère le chlorure de sodium en solution ?",
+     "La lampe s’allume-t-elle avec de l’eau sucrée ?",
+     "Qu’est-ce qui transporte le courant dans une solution ?",
+     "L’eau pure conduit-elle bien le courant ?",
+     "Quelle est la charge globale d’une solution ionique ?"
+    ],
+    "steps": [
+     "Réalise le circuit de test.",
+     "Ensuite : Observe la lampe.",
+     "Conclus sur la présence d’ions."
+    ],
+    "answers": [
+     "Na⁺ et Cl⁻",
+     "non",
+     "les ions",
+     "non, très mal",
+     "nulle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l06": {
+   "fr": {
+    "title": "Tests d’identification des ions",
+    "theory": "On identifie les ions en solution par des tests de précipitation. La soude (contenant HO⁻) donne un précipité bleu avec les ions Cu²⁺, vert avec Fe²⁺ et rouille avec Fe³⁺. Le nitrate d’argent donne un précipité blanc qui noircit à la lumière avec les ions chlorure Cl⁻. Le chlorure de baryum donne un précipité blanc avec les ions sulfate SO₄²⁻.",
+    "sample": "On ajoute de la soude à une solution inconnue : un précipité bleu apparaît. La solution contient des ions Cu²⁺.",
+    "worked": "Chaque couleur de précipité est caractéristique d’un ion métallique.",
+    "exercises": [
+     "Quel réactif identifie les ions métalliques ?",
+     "Quelle couleur de précipité donne Fe³⁺ avec la soude ?",
+     "Comment identifier les ions chlorure ?",
+     "Comment identifier les ions sulfate ?",
+     "Propose les tests pour identifier le sulfate de fer II."
+    ],
+    "test": [
+     "Quel ion donne un précipité bleu avec la soude ?",
+     "Quelle couleur de précipité pour Fe²⁺ ?",
+     "Quel réactif identifie les ions chlorure ?",
+     "Quelle couleur de précipité avec le nitrate d’argent ?",
+     "Quel réactif identifie les ions sulfate ?"
+    ],
+    "steps": [
+     "Prélève un peu de solution.",
+     "Ajoute le réactif adapté.",
+     "Observe la couleur du précipité."
+    ],
+    "answers": [
+     "Cu²⁺",
+     "vert",
+     "le nitrate d’argent",
+     "blanc",
+     "le chlorure de baryum"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l07": {
+   "fr": {
+    "title": "Le pH",
+    "theory": "Le pH est un nombre compris entre 0 et 14 qui indique le caractère acide, neutre ou basique d’une solution aqueuse à 25 °C. Une solution est acide si pH < 7, neutre si pH = 7, basique si pH > 7. On le mesure avec du papier pH (estimation) ou un pH-mètre (précis). Des indicateurs colorés, comme le jus de chou rouge, changent de couleur selon le pH.",
+    "sample": "Le vinaigre a un pH de 3, l’eau pure de 7 et l’eau savonneuse de 10.",
+    "worked": "Le vinaigre est acide, l’eau pure neutre, l’eau savonneuse basique.",
+    "exercises": [
+     "Quel est le domaine de valeurs du pH ?",
+     "À quel pH une solution est-elle neutre ?",
+     "Comment mesurer précisément un pH ?",
+     "Classe : jus de citron (pH 2), lait (pH 6,7), eau de Javel (pH 12).",
+     "Qu’est-ce qu’un indicateur coloré ?"
+    ],
+    "test": [
+     "Quel pH a le vinaigre de l’exemple ?",
+     "Une solution de pH 10 est-elle acide ou basique ?",
+     "Quel instrument mesure précisément le pH ?",
+     "Quel pH a l’eau pure ?",
+     "Quel indicateur naturel change de couleur avec le pH ?"
+    ],
+    "steps": [
+     "D’abord : Mesure le pH.",
+     "Ensuite : Compare à 7.",
+     "Conclus sur le caractère acide, neutre ou basique."
+    ],
+    "answers": [
+     "3",
+     "basique",
+     "le pH-mètre",
+     "7",
+     "le jus de chou rouge"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l08": {
+   "fr": {
+    "title": "Ions H⁺ et HO⁻",
+    "theory": "Le caractère acide d’une solution est dû aux ions hydrogène H⁺ ; le caractère basique, aux ions hydroxyde HO⁻. Dans une solution acide, les ions H⁺ sont majoritaires ; dans une solution basique, les ions HO⁻ sont majoritaires ; dans une solution neutre, ils sont en quantités égales. Plus le pH est faible, plus la concentration en ions H⁺ est grande.",
+    "sample": "L’acide chlorhydrique contient des ions H⁺ et Cl⁻ ; la soude contient des ions Na⁺ et HO⁻.",
+    "worked": "Les ions H⁺ rendent l’acide chlorhydrique acide ; les ions HO⁻ rendent la soude basique.",
+    "exercises": [
+     "Quel ion est responsable de l’acidité ?",
+     "Quel ion est responsable de la basicité ?",
+     "Quels ions contient l’acide chlorhydrique ?",
+     "Comment varie la concentration en H⁺ quand le pH diminue ?",
+     "Que dire des ions H⁺ et HO⁻ dans une solution neutre ?"
+    ],
+    "test": [
+     "Quels ions contient la soude ?",
+     "Quel ion est majoritaire dans une solution acide ?",
+     "Quel ion est majoritaire dans une solution basique ?",
+     "Quel anion accompagne H⁺ dans l’acide chlorhydrique ?",
+     "Comment sont les quantités de H⁺ et HO⁻ dans une solution neutre ?"
+    ],
+    "steps": [
+     "Identifie les ions de la solution.",
+     "Compare les quantités de H⁺ et HO⁻.",
+     "Déduis le caractère acide ou basique."
+    ],
+    "answers": [
+     "Na⁺ et HO⁻",
+     "H⁺",
+     "HO⁻",
+     "Cl⁻",
+     "égales"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l09": {
+   "fr": {
+    "title": "Dilution d’un acide et pH",
+    "theory": "Diluer une solution acide avec de l’eau diminue la concentration en ions H⁺ : le pH augmente et se rapproche de 7, sans jamais le dépasser. Une dilution par 10 augmente le pH d’une unité. De même, diluer une base fait diminuer son pH vers 7. Pour diluer un acide concentré, on verse toujours l’acide dans l’eau, jamais l’inverse.",
+    "sample": "Une solution acide de pH 2 est diluée 10 fois : son pH devient 3 ; diluée 100 fois, il devient 4.",
+    "worked": "Chaque dilution par 10 divise par 10 la concentration en ions H⁺.",
+    "exercises": [
+     "Comment varie le pH d’un acide qu’on dilue ?",
+     "Le pH d’un acide dilué peut-il dépasser 7 ?",
+     "Quel pH obtient-on en diluant 1 000 fois un acide de pH 2 ?",
+     "Comment varie le pH d’une base qu’on dilue ?",
+     "Pourquoi verse-t-on l’acide dans l’eau ?"
+    ],
+    "test": [
+     "Quel pH après une dilution par 10 de l’acide de pH 2 ?",
+     "Quel pH après une dilution par 100 ?",
+     "Quel pH après une dilution par 1 000 ?",
+     "Vers quelle valeur tend le pH lors d’une dilution ?",
+     "Que verse-t-on dans quoi pour diluer un acide concentré ?"
+    ],
+    "steps": [
+     "Relève le pH initial.",
+     "Détermine le facteur de dilution.",
+     "Calcule le nouveau pH."
+    ],
+    "answers": [
+     "3",
+     "4",
+     "5",
+     "7",
+     "l’acide dans l’eau"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l10": {
+   "fr": {
+    "title": "Réaction acide-base",
+    "theory": "Quand on mélange un acide et une base, les ions H⁺ et HO⁻ réagissent pour former de l’eau : H⁺ + HO⁻ → H₂O. Cette réaction dégage de la chaleur. Si les quantités sont adaptées, on obtient une solution neutre. Les antiacides (bicarbonate) neutralisent l’excès d’acide gastrique ; la chaux neutralise les sols trop acides.",
+    "sample": "On ajoute progressivement de la soude à de l’acide chlorhydrique : le pH passe de 1 à 7 au moment de l’équivalence.",
+    "worked": "À ce moment, tous les ions H⁺ ont réagi avec les ions HO⁻ ajoutés.",
+    "exercises": [
+     "Écris l’équation de la réaction entre H⁺ et HO⁻.",
+     "Cette réaction absorbe-t-elle ou dégage-t-elle de la chaleur ?",
+     "Comment évolue le pH quand on ajoute une base à un acide ?",
+     "Comment agit un antiacide ?",
+     "Pourquoi ajoute-t-on de la chaux aux sols acides ?"
+    ],
+    "test": [
+     "Quel pH atteint-on à l’équivalence dans l’exemple ?",
+     "Quel produit forme la réaction entre H⁺ et HO⁻ ?",
+     "Quel pH initial de l’acide chlorhydrique dans l’exemple ?",
+     "Quelle substance neutralise l’acidité gastrique ?",
+     "Quelle substance neutralise un sol acide ?"
+    ],
+    "steps": [
+     "Identifie l’acide et la base.",
+     "Écris l’équation de la réaction.",
+     "Suis l’évolution du pH."
+    ],
+    "answers": [
+     "7",
+     "l’eau",
+     "1",
+     "le bicarbonate",
+     "la chaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l11": {
+   "fr": {
+    "title": "Acides et métaux",
+    "theory": "L’acide chlorhydrique réagit avec certains métaux comme le fer ou le zinc : il se forme un dégagement de dihydrogène et des ions métalliques en solution. Pour le fer : Fe + 2 H⁺ → Fe²⁺ + H₂. Le dihydrogène est identifié par une petite détonation à l’approche d’une flamme ; les ions Fe²⁺, par un précipité vert avec la soude. Le cuivre et l’or ne réagissent pas avec l’acide chlorhydrique.",
+    "sample": "On plonge de la poudre de zinc dans de l’acide chlorhydrique : une effervescence apparaît et le pH augmente, car les ions H⁺ sont consommés.",
+    "worked": "Équation : Zn + 2 H⁺ → Zn²⁺ + H₂ ; le gaz formé est le dihydrogène, identifié à la flamme.",
+    "exercises": [
+     "Quel gaz se forme quand l’acide attaque le fer ?",
+     "Écris l’équation de la réaction du fer avec les ions H⁺.",
+     "Comment identifier les ions Fe²⁺ formés ?",
+     "Pourquoi le pH augmente-t-il pendant la réaction ?",
+     "Pourquoi ne doit-on pas conserver un acide dans un récipient en fer ?"
+    ],
+    "test": [
+     "Quel gaz se dégage avec le zinc et l’acide ?",
+     "Quel test identifie le dihydrogène ?",
+     "Quel ion métallique se forme avec le fer ?",
+     "Quel métal ne réagit pas avec l’acide chlorhydrique ?",
+     "Comment évolue le pH pendant la réaction ?"
+    ],
+    "steps": [
+     "Identifie les réactifs.",
+     "Identifie les produits par des tests.",
+     "Écris l’équation de la réaction."
+    ],
+    "answers": [
+     "le dihydrogène",
+     "une détonation à la flamme",
+     "Fe²⁺",
+     "le cuivre",
+     "il augmente"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l12": {
+   "fr": {
+    "title": "Acides et bases au quotidien et sécurité",
+    "theory": "De nombreux produits sont acides (vinaigre, jus de citron, détartrant, boissons gazeuses) ou basiques (savon, eau de Javel, déboucheur). Les acides et bases concentrés sont corrosifs : ils portent le pictogramme correspondant. Il ne faut jamais mélanger un détartrant acide et de l’eau de Javel, car cela libère du dichlore, gaz toxique.",
+    "sample": "Un détartrant acide attaque le calcaire des bouilloires : il se forme une effervescence de dioxyde de carbone.",
+    "worked": "Le calcaire, de nature basique, réagit avec l’acide du détartrant et se dissout.",
+    "exercises": [
+     "Cite trois produits acides de la maison.",
+     "Cite trois produits basiques de la maison.",
+     "Quel pictogramme porte un acide concentré ?",
+     "Pourquoi ne pas mélanger détartrant et eau de Javel ?",
+     "Comment agit un détartrant sur le calcaire ?"
+    ],
+    "test": [
+     "Quel gaz se dégage quand le détartrant attaque le calcaire ?",
+     "Quel gaz toxique libère le mélange détartrant + Javel ?",
+     "L’eau de Javel est-elle acide ou basique ?",
+     "Quel pictogramme signale un produit corrosif ?",
+     "Le jus de citron est-il acide ou basique ?"
+    ],
+    "steps": [
+     "Lis l’étiquette du produit.",
+     "Identifie son caractère acide ou basique.",
+     "Applique les règles de sécurité."
+    ],
+    "answers": [
+     "le dioxyde de carbone",
+     "le dichlore",
+     "basique",
+     "la main et la surface rongées",
+     "acide"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l13": {
+   "fr": {
+    "title": "L’acidification des océans",
+    "theory": "Les océans absorbent environ un quart du dioxyde de carbone émis par les activités humaines. En se dissolvant, le CO₂ rend l’eau plus acide : le pH moyen de surface est passé d’environ 8,2 à 8,1 depuis le début de l’ère industrielle. Cette baisse, qui correspond à une augmentation d’environ 26 % des ions H⁺, menace les coraux et les animaux à coquille calcaire.",
+    "sample": "Une baisse de pH de 0,1 correspond à une concentration en H⁺ multipliée par 10^0,1 ≈ 1,26.",
+    "worked": "Une variation de pH en apparence faible représente donc une hausse importante de l’acidité.",
+    "exercises": [
+     "Quelle part du CO₂ émis absorbent les océans ?",
+     "Comment le CO₂ modifie-t-il le pH de l’eau ?",
+     "Quel était le pH moyen des océans avant l’ère industrielle ?",
+     "Pourquoi les coraux sont-ils menacés ?",
+     "Propose une solution pour limiter l’acidification."
+    ],
+    "test": [
+     "Quel pH moyen actuel des océans en surface ?",
+     "De combien a augmenté la concentration en H⁺ ?",
+     "Quelle part du CO₂ émis est absorbée par les océans ?",
+     "Quels animaux sont menacés par l’acidification ?",
+     "Quel gaz cause l’acidification des océans ?"
+    ],
+    "steps": [
+     "Relève l’évolution du pH.",
+     "Calcule la variation de concentration en H⁺.",
+     "Évalue les conséquences."
+    ],
+    "answers": [
+     "environ 8,1",
+     "d’environ 26 %",
+     "environ un quart",
+     "les coraux et les animaux à coquille",
+     "le dioxyde de carbone"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l14": {
+   "fr": {
+    "title": "Les pluies acides",
+    "theory": "La combustion du charbon et du fioul libère du dioxyde de soufre et des oxydes d’azote. Ces gaz réagissent avec l’eau de l’atmosphère pour former des acides : les pluies deviennent acides (pH inférieur à 5,6). Elles dégradent les forêts, acidifient les lacs et attaquent les monuments en calcaire. La désulfuration des combustibles a fortement réduit ce problème en Europe.",
+    "sample": "Une pluie de pH 4,6 est 10 fois plus acide qu’une pluie normale de pH 5,6.",
+    "worked": "Une unité de pH en moins correspond à une concentration en H⁺ multipliée par 10.",
+    "exercises": [
+     "Quels gaz sont responsables des pluies acides ?",
+     "D’où proviennent ces gaz ?",
+     "Quel est le pH d’une pluie normale ?",
+     "Cite trois conséquences des pluies acides.",
+     "Comment a-t-on réduit les pluies acides en Europe ?"
+    ],
+    "test": [
+     "Combien de fois une pluie de pH 4,6 est-elle plus acide qu’une pluie normale ?",
+     "Quel pH a une pluie normale ?",
+     "Quel gaz soufré cause les pluies acides ?",
+     "Quels monuments sont attaqués par les pluies acides ?",
+     "Quel procédé a réduit les émissions de soufre ?"
+    ],
+    "steps": [
+     "Identifie les gaz polluants.",
+     "Explique la formation des acides.",
+     "Évalue les conséquences et les solutions."
+    ],
+    "answers": [
+     "10 fois",
+     "5,6",
+     "le dioxyde de soufre",
+     "les monuments en calcaire",
+     "la désulfuration"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l15": {
+   "fr": {
+    "title": "Les éléments chimiques dans l’Univers",
+    "theory": "Les éléments chimiques se sont formés à différentes étapes de l’histoire de l’Univers. L’hydrogène et l’hélium sont apparus peu après le Big Bang ; ils représentent encore environ 98 % de la masse de matière ordinaire. Les éléments plus lourds (carbone, oxygène, fer) ont été fabriqués par fusion dans les étoiles, puis dispersés lors de leur explosion en supernova.",
+    "sample": "Le fer de notre sang et le calcium de nos os ont été fabriqués au cœur d’étoiles disparues avant la formation du système solaire.",
+    "worked": "Comme le disait Hubert Reeves, nous sommes faits de « poussières d’étoiles ».",
+    "exercises": [
+     "Quels éléments sont apparus juste après le Big Bang ?",
+     "Quelle part de la matière ordinaire représentent H et He ?",
+     "Où sont formés les éléments plus lourds ?",
+     "Comment ces éléments sont-ils dispersés dans l’Univers ?",
+     "Explique l’expression « poussières d’étoiles »."
+    ],
+    "test": [
+     "Quelle part de la masse de matière ordinaire représentent H et He ?",
+     "Quel est l’élément le plus abondant de l’Univers ?",
+     "Où le fer a-t-il été fabriqué ?",
+     "Comment s’appelle l’explosion d’une étoile massive ?",
+     "Quel astrophysicien a parlé de « poussières d’étoiles » ?"
+    ],
+    "steps": [
+     "Identifie l’élément étudié.",
+     "Détermine son origine.",
+     "Relie-le à l’histoire de l’Univers."
+    ],
+    "answers": [
+     "environ 98 %",
+     "l’hydrogène",
+     "au cœur des étoiles",
+     "une supernova",
+     "Hubert Reeves"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l16": {
+   "fr": {
+    "title": "Composition de la Terre et du vivant",
+    "theory": "Les éléments ne sont pas répartis de la même façon partout. La croûte terrestre est riche en oxygène (46 % en masse), silicium (28 %), aluminium et fer. Le corps humain est composé surtout d’oxygène (65 %), de carbone (18 %), d’hydrogène (10 %) et d’azote (3 %). Les mêmes éléments se retrouvent dans l’Univers, la Terre et le vivant, en proportions différentes.",
+    "sample": "Un adulte de 70 kg contient environ 70 × 0,18 ≈ 12,6 kg de carbone.",
+    "worked": "On applique le pourcentage en masse de l’élément à la masse totale du corps.",
+    "exercises": [
+     "Quels sont les deux éléments les plus abondants de la croûte terrestre ?",
+     "Quel élément est le plus abondant dans le corps humain ?",
+     "Calcule la masse d’oxygène dans un corps de 60 kg.",
+     "Pourquoi l’oxygène est-il si abondant dans le corps ?",
+     "Compare la composition de la croûte terrestre et du corps humain."
+    ],
+    "test": [
+     "Quelle masse de carbone contient un adulte de 70 kg ?",
+     "Quel pourcentage d’oxygène dans la croûte terrestre ?",
+     "Quel pourcentage de carbone dans le corps humain ?",
+     "Quelle masse d’oxygène dans un corps de 60 kg ?",
+     "Quel élément est le deuxième plus abondant de la croûte terrestre ?"
+    ],
+    "steps": [
+     "Relève le pourcentage en masse.",
+     "Multiplie par la masse totale.",
+     "Compare les compositions."
+    ],
+    "answers": [
+     "environ 12,6 kg",
+     "46 %",
+     "18 %",
+     "39 kg",
+     "le silicium"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l17": {
+   "fr": {
+    "title": "La chimie verte",
+    "theory": "La chimie verte cherche à concevoir des procédés moins polluants : utiliser des matières premières renouvelables, limiter les déchets, éviter les solvants toxiques, économiser l’énergie, fabriquer des produits biodégradables. Par exemple, les bioplastiques issus de l’amidon de maïs remplacent certains plastiques issus du pétrole.",
+    "sample": "Un procédé classique produit 5 kg de déchets par kilogramme de produit ; un procédé de chimie verte n’en produit que 1 kg.",
+    "worked": "Les déchets sont divisés par 5, ce qui réduit l’impact environnemental de la production.",
+    "exercises": [
+     "Qu’est-ce que la chimie verte ?",
+     "Cite trois principes de la chimie verte.",
+     "Qu’est-ce qu’un bioplastique ?",
+     "Calcule la réduction des déchets dans l’exemple.",
+     "Pourquoi préférer des matières premières renouvelables ?"
+    ],
+    "test": [
+     "Par combien les déchets sont-ils divisés dans l’exemple ?",
+     "De quoi sont issus certains bioplastiques ?",
+     "Quelle masse de déchets produit le procédé classique par kg ?",
+     "Quelle masse de déchets produit le procédé vert par kg ?",
+     "Que doit-on éviter comme solvants ?"
+    ],
+    "steps": [
+     "Analyse le procédé existant.",
+     "Identifie les sources de pollution.",
+     "Propose une amélioration selon la chimie verte."
+    ],
+    "answers": [
+     "par 5",
+     "de l’amidon de maïs",
+     "5 kg",
+     "1 kg",
+     "les solvants toxiques"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l18": {
+   "fr": {
+    "title": "Les ressources minérales et les métaux",
+    "theory": "Les métaux sont extraits de minerais, roches contenant des composés métalliques (oxydes, sulfures). Leur extraction consomme beaucoup d’énergie et d’eau et produit des déchets. Certains métaux sont rares et stratégiques (lithium des batteries, terres rares des aimants). Le recyclage des appareils électroniques permet de récupérer cuivre, or et métaux rares.",
+    "sample": "Une tonne de smartphones contient environ 250 g d’or, bien plus qu’une tonne de minerai d’or (environ 5 g).",
+    "worked": "Le recyclage des déchets électroniques est une véritable « mine urbaine ».",
+    "exercises": [
+     "Qu’est-ce qu’un minerai ?",
+     "Pourquoi l’extraction des métaux a-t-elle un coût environnemental ?",
+     "Cite deux métaux stratégiques.",
+     "Pourquoi parle-t-on de « mine urbaine » ?",
+     "Calcule le rapport entre la teneur en or des smartphones et celle du minerai."
+    ],
+    "test": [
+     "Quelle masse d’or dans une tonne de smartphones ?",
+     "Quelle masse d’or dans une tonne de minerai ?",
+     "Quel métal est utilisé dans les batteries ?",
+     "Comment appelle-t-on le gisement que forment les déchets électroniques ?",
+     "Quel rapport entre les deux teneurs en or ?"
+    ],
+    "steps": [
+     "Identifie la ressource.",
+     "Compare les teneurs.",
+     "Évalue l’intérêt du recyclage."
+    ],
+    "answers": [
+     "environ 250 g",
+     "environ 5 g",
+     "le lithium",
+     "une mine urbaine",
+     "environ 50"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l19": {
+   "fr": {
+    "title": "Identifier une solution inconnue",
+    "theory": "Pour identifier une solution, on combine plusieurs tests : mesure du pH (acide, neutre, basique), tests de précipitation pour les ions métalliques (soude) et pour les anions (nitrate d’argent, chlorure de baryum). On note chaque observation dans un tableau, puis on croise les résultats pour conclure.",
+    "sample": "Une solution a un pH de 6 ; avec la soude, elle donne un précipité bleu ; avec le chlorure de baryum, un précipité blanc. C’est une solution de sulfate de cuivre.",
+    "worked": "Le précipité bleu révèle Cu²⁺ et le précipité blanc avec le chlorure de baryum révèle SO₄²⁻.",
+    "exercises": [
+     "Quels tests réaliser pour identifier une solution ?",
+     "Pourquoi noter les observations dans un tableau ?",
+     "Identifie une solution donnant un précipité rouille avec la soude.",
+     "Identifie une solution donnant un précipité blanc avec le nitrate d’argent.",
+     "Pourquoi faut-il prélever un petit volume pour chaque test ?"
+    ],
+    "test": [
+     "Quelle solution est identifiée dans l’exemple ?",
+     "Quel ion révèle le précipité bleu ?",
+     "Quel ion révèle le précipité blanc avec le chlorure de baryum ?",
+     "Quel ion donne un précipité rouille avec la soude ?",
+     "Quel ion donne un précipité blanc avec le nitrate d’argent ?"
+    ],
+    "steps": [
+     "D’abord : Mesure le pH.",
+     "Réalise les tests de précipitation.",
+     "Croise les résultats et conclus."
+    ],
+    "answers": [
+     "le sulfate de cuivre",
+     "Cu²⁺",
+     "SO₄²⁻",
+     "Fe³⁺",
+     "Cl⁻"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l20": {
+   "fr": {
+    "title": "Rédiger un compte rendu d’expérience",
+    "theory": "Un compte rendu scientifique présente la question posée, l’hypothèse, le protocole (matériel, étapes), les observations et résultats (mesures, tableaux, schémas), puis l’interprétation et la conclusion qui répond à la question. Les schémas sont faits à la règle et légendés. On distingue bien ce que l’on observe de ce que l’on en déduit.",
+    "sample": "Observation : « Il se forme des bulles et la bûchette produit une détonation. » Interprétation : « Le gaz formé est du dihydrogène. »",
+    "worked": "L’observation décrit les faits ; l’interprétation les explique à l’aide des connaissances.",
+    "exercises": [
+     "Cite les parties d’un compte rendu.",
+     "Quelle différence entre observation et interprétation ?",
+     "Pourquoi le protocole doit-il être précis ?",
+     "Comment présenter des mesures ?",
+     "Rédige une conclusion pour le test du dioxyde de carbone."
+    ],
+    "test": [
+     "Que décrit une observation ?",
+     "Que fait une interprétation ?",
+     "Quelle partie répond à la question posée ?",
+     "Comment doivent être faits les schémas ?",
+     "Quelle partie décrit le matériel et les étapes ?"
+    ],
+    "steps": [
+     "Formule la question et l’hypothèse.",
+     "Décris le protocole et les observations.",
+     "Interprète et conclus."
+    ],
+    "answers": [
+     "les faits",
+     "elle explique les faits",
+     "la conclusion",
+     "à la règle et légendés",
+     "le protocole"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l21": {
+   "fr": {
+    "title": "Identifier un métal par sa masse volumique",
+    "theory": "Pour identifier un métal, on peut mesurer sa masse volumique : on pèse l’échantillon, on mesure son volume par déplacement d’eau, puis on calcule ρ = m ÷ V et on compare à des valeurs de référence (aluminium 2,7 g/cm³, fer 7,9 g/cm³, cuivre 8,9 g/cm³, plomb 11,3 g/cm³, or 19,3 g/cm³). On complète éventuellement par d’autres tests (aimant, couleur, réaction avec un acide).",
+    "sample": "Un échantillon de 44,5 g fait monter l’eau de 50,0 mL à 55,0 mL : ρ = 44,5 ÷ 5,0 = 8,9 g/cm³. C’est du cuivre.",
+    "worked": "Le test à l’acide chlorhydrique le confirme : aucune effervescence, car le cuivre ne réagit pas.",
+    "exercises": [
+     "Décris le protocole de mesure de la masse volumique d’un métal.",
+     "Calcule ρ pour 27 g et 10 cm³.",
+     "Pourquoi compléter par un autre test ?",
+     "Quel métal est attiré par un aimant ?",
+     "Comment distinguer l’or d’un métal doré moins dense ?"
+    ],
+    "test": [
+     "Quel métal est identifié dans l’exemple ?",
+     "Quelle masse volumique dans l’exemple ?",
+     "Quel volume a l’échantillon de l’exemple ?",
+     "Quelle masse volumique pour 27 g et 10 cm³ ?",
+     "Quelle masse volumique a l’or ?"
+    ],
+    "steps": [
+     "Mesure la masse et le volume.",
+     "Calcule la masse volumique.",
+     "Compare aux valeurs de référence et confirme."
+    ],
+    "answers": [
+     "le cuivre",
+     "8,9 g/cm³",
+     "5,0 cm³",
+     "2,7 g/cm³",
+     "19,3 g/cm³"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l22": {
+   "fr": {
+    "title": "Exploiter des mesures avec un tableur",
+    "theory": "Un tableur permet d’organiser des mesures, de calculer automatiquement des grandeurs (formules) et de tracer des graphiques. Pour vérifier une relation de proportionnalité, on trace une grandeur en fonction de l’autre : si les points sont alignés sur une droite passant par l’origine, les grandeurs sont proportionnelles et le coefficient directeur donne la constante.",
+    "sample": "On mesure la masse de différents volumes d’huile : 10 mL → 9,2 g ; 20 mL → 18,4 g ; 30 mL → 27,6 g. La droite a pour coefficient 0,92 g/mL.",
+    "worked": "Le coefficient directeur de la droite est la masse volumique de l’huile.",
+    "exercises": [
+     "Quels avantages offre un tableur ?",
+     "Comment reconnaître deux grandeurs proportionnelles sur un graphique ?",
+     "Que représente le coefficient directeur dans l’exemple ?",
+     "Écris une formule de tableur calculant ρ = m ÷ V.",
+     "Pourquoi faire plusieurs mesures plutôt qu’une seule ?"
+    ],
+    "test": [
+     "Quelle masse volumique de l’huile d’après le graphique ?",
+     "Quelle masse pour 30 mL d’huile ?",
+     "Quelle forme a le graphique de deux grandeurs proportionnelles ?",
+     "Par quel point passe la droite de proportionnalité ?",
+     "Quelle masse prévoir pour 50 mL d’huile ?"
+    ],
+    "steps": [
+     "Saisis les mesures dans le tableur.",
+     "Ensuite : Trace le graphique.",
+     "Détermine le coefficient directeur et interprète."
+    ],
+    "answers": [
+     "0,92 g/mL",
+     "27,6 g",
+     "une droite",
+     "par l’origine",
+     "46 g"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l23": {
+   "fr": {
+    "title": "Concevoir un protocole de dilution",
+    "theory": "Pour préparer une solution diluée de volume V₂ et de concentration c₂ à partir d’une solution mère de concentration c₁, on calcule le volume à prélever V₁ = c₂ × V₂ ÷ c₁. On prélève V₁ avec une pipette jaugée, on le verse dans une fiole jaugée de volume V₂, on complète avec de l’eau jusqu’au trait de jauge et on homogénéise.",
+    "sample": "Pour préparer 100 mL d’une solution à 2 g/L à partir d’une solution à 20 g/L : V₁ = 2 × 100 ÷ 20 = 10 mL.",
+    "worked": "On prélève 10 mL à la pipette jaugée et on complète à 100 mL dans une fiole jaugée.",
+    "exercises": [
+     "Écris la relation donnant le volume à prélever.",
+     "Quelle verrerie utilise-t-on pour prélever ?",
+     "Décris les étapes d’une dilution.",
+     "Calcule V₁ pour 50 mL à 5 g/L à partir de 50 g/L.",
+     "Pourquoi homogénéise-t-on la solution ?"
+    ],
+    "test": [
+     "Quel volume prélever dans l’exemple ?",
+     "Quel facteur de dilution dans l’exemple ?",
+     "Quel volume prélever pour 50 mL à 5 g/L à partir de 50 g/L ?",
+     "Quelle verrerie contient la solution finale ?",
+     "Jusqu’où complète-t-on avec de l’eau ?"
+    ],
+    "steps": [
+     "Calcule le volume à prélever.",
+     "Prélève avec la pipette jaugée.",
+     "Complète la fiole jaugée et homogénéise."
+    ],
+    "answers": [
+     "10 mL",
+     "10",
+     "5 mL",
+     "la fiole jaugée",
+     "jusqu’au trait de jauge"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l24": {
+   "fr": {
+    "title": "Sécurité au laboratoire et gestion des déchets",
+    "theory": "Au laboratoire, on porte une blouse en coton fermée, des lunettes et, si nécessaire, des gants. On attache les cheveux longs, on ne goûte jamais un produit et on sent avec précaution en rabattant les vapeurs avec la main. Les déchets chimiques ne vont pas à l’évier : ils sont triés dans des bidons de récupération (acides, bases, métaux lourds, solvants).",
+    "sample": "Une solution contenant des ions cuivre Cu²⁺ ne doit pas être versée à l’évier, car le cuivre est toxique pour les organismes aquatiques.",
+    "worked": "On la verse dans le bidon de récupération des métaux, qui sera traité par une entreprise spécialisée.",
+    "exercises": [
+     "Cite quatre règles de sécurité au laboratoire.",
+     "Comment sentir un produit en sécurité ?",
+     "Pourquoi ne pas verser les déchets chimiques à l’évier ?",
+     "Que faire d’une solution contenant des ions métalliques ?",
+     "Que faire en cas de projection de produit sur la peau ?"
+    ],
+    "test": [
+     "Où verser une solution contenant des ions Cu²⁺ ?",
+     "Pourquoi le cuivre ne doit-il pas aller à l’évier ?",
+     "Quelle matière doit avoir la blouse ?",
+     "Que faire des cheveux longs au laboratoire ?",
+     "Peut-on goûter un produit au laboratoire ?"
+    ],
+    "steps": [
+     "Identifie les dangers du produit.",
+     "Adopte les protections adaptées.",
+     "Trie correctement les déchets."
+    ],
+    "answers": [
+     "dans le bidon de récupération des métaux",
+     "il est toxique pour les organismes aquatiques",
+     "le coton",
+     "les attacher",
+     "non, jamais"
+    ]
+   }
+  }
+ }
+}
