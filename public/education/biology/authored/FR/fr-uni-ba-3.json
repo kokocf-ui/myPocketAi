@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "dba2365008ae6fdf7a7fdaba49c242f309a70b92094bfda43b4ef5303b90679d",
+ "source": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/les-l2-l3-nos-huit-disciplines-de-licence/licence",
+ "sourceTitle": "Sorbonne Université, Faculté des Sciences et Ingénierie, Licence Sciences de la vie, L3 parcours Biologie des organismes : développement animal et végétal, microbiologie, physiologie et neurosciences 2, évolution des animaux, biochimie 2, immunologie, biologie moléculaire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Biologie · Licence L3",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après la maquette de licence ; ils ne remplacent ni les cours magistraux, ni les TD, ni les examens.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Biologie du développement",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l01",
+    "eu-year-fr-advanced-uni-ba-3-l02",
+    "eu-year-fr-advanced-uni-ba-3-l03",
+    "eu-year-fr-advanced-uni-ba-3-l04",
+    "eu-year-fr-advanced-uni-ba-3-l05",
+    "eu-year-fr-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Immunologie",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l07",
+    "eu-year-fr-advanced-uni-ba-3-l08",
+    "eu-year-fr-advanced-uni-ba-3-l09",
+    "eu-year-fr-advanced-uni-ba-3-l10",
+    "eu-year-fr-advanced-uni-ba-3-l11",
+    "eu-year-fr-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Neurosciences et physiologie intégrée",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l13",
+    "eu-year-fr-advanced-uni-ba-3-l14",
+    "eu-year-fr-advanced-uni-ba-3-l15",
+    "eu-year-fr-advanced-uni-ba-3-l16",
+    "eu-year-fr-advanced-uni-ba-3-l17",
+    "eu-year-fr-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Microbiologie et biochimie avancée",
+   "keys": [
+    "eu-year-fr-advanced-uni-ba-3-l19",
+    "eu-year-fr-advanced-uni-ba-3-l20",
+    "eu-year-fr-advanced-uni-ba-3-l21",
+    "eu-year-fr-advanced-uni-ba-3-l22",
+    "eu-year-fr-advanced-uni-ba-3-l23",
+    "eu-year-fr-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-advanced-uni-ba-3-l01": {
+   "fr": {
+    "title": "Les premières étapes du développement animal",
+    "theory": "Après la fécondation, l’œuf subit la segmentation : des divisions rapides sans croissance produisent une morula puis une blastula (blastocyste chez les mammifères). La gastrulation met en place les trois feuillets : ectoderme (épiderme, système nerveux), mésoderme (muscles, squelette, sang) et endoderme (tube digestif, poumons). Puis la neurulation forme le tube neural à partir de l’ectoderme dorsal.",
+    "sample": "Chez l’amphibien, l’œuf de 1,5 mm donne en 24 h une blastula de plusieurs milliers de cellules, de taille totale inchangée.",
+    "worked": "Les divisions de segmentation fractionnent le cytoplasme de l’œuf sans augmentation de volume.",
+    "exercises": [
+     "Décris la segmentation.",
+     "Cite les trois feuillets et leurs dérivés.",
+     "Qu’est-ce que la gastrulation ?",
+     "Qu’est-ce que la neurulation ?",
+     "Pourquoi la taille de l’embryon ne change-t-elle pas pendant la segmentation ?"
+    ],
+    "test": [
+     "Quel feuillet donne le système nerveux ?",
+     "Quel feuillet donne le tube digestif ?",
+     "Quel feuillet donne les muscles ?",
+     "Comment s’appelle le stade creux issu de la segmentation ?",
+     "Quelle structure forme la neurulation ?"
+    ],
+    "steps": [
+     "Décris les divisions de segmentation.",
+     "Explique la mise en place des feuillets.",
+     "Relie chaque feuillet à ses dérivés."
+    ],
+    "answers": [
+     "l’ectoderme",
+     "l’endoderme",
+     "le mésoderme",
+     "la blastula",
+     "le tube neural"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l02": {
+   "fr": {
+    "title": "Induction et organisateur",
+    "theory": "Le développement repose sur des interactions entre cellules : l’induction. En 1924, Spemann et Mangold ont greffé la lèvre dorsale du blastopore d’un embryon de triton sur un autre embryon : un second axe embryonnaire s’est formé, en grande partie à partir des cellules de l’hôte. Cette région, l’organisateur, sécrète des molécules (chordine, noggine) qui inhibent les signaux BMP et induisent le système nerveux.",
+    "sample": "Après la greffe de l’organisateur, l’embryon hôte développe un second tube neural et une seconde chorde : on obtient des jumeaux siamois.",
+    "worked": "L’organisateur a induit les cellules voisines de l’hôte à changer de destin.",
+    "exercises": [
+     "Qu’est-ce que l’induction ?",
+     "Décris l’expérience de Spemann et Mangold.",
+     "Qu’est-ce que l’organisateur ?",
+     "Quel est le rôle de la chordine ?",
+     "Pourquoi le second axe est-il formé surtout par l’hôte ?"
+    ],
+    "test": [
+     "En quelle année a eu lieu l’expérience de Spemann et Mangold ?",
+     "Quelle région a été greffée ?",
+     "Quels signaux inhibent la chordine et la noggine ?",
+     "Quel animal a été utilisé ?",
+     "Quelle structure nerveuse se forme en double ?"
+    ],
+    "steps": [
+     "Identifie la région greffée.",
+     "Décris le résultat obtenu.",
+     "Explique en termes d’induction."
+    ],
+    "answers": [
+     "1924",
+     "la lèvre dorsale du blastopore",
+     "les BMP",
+     "le triton",
+     "le tube neural"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l03": {
+   "fr": {
+    "title": "Les gènes du développement",
+    "theory": "Les gènes homéotiques (gènes Hox) déterminent l’identité des segments le long de l’axe antéro-postérieur. Ils sont alignés sur le chromosome dans le même ordre que leurs domaines d’expression (colinéarité). Une mutation homéotique transforme un segment en un autre : chez la drosophile, la mutation Antennapedia fait pousser des pattes à la place des antennes. Les gènes Hox sont conservés chez tous les bilatériens.",
+    "sample": "La drosophile mutante Ultrabithorax possède deux paires d’ailes au lieu d’une paire d’ailes et une paire de balanciers.",
+    "worked": "Le troisième segment thoracique a pris l’identité du deuxième : c’est une transformation homéotique.",
+    "exercises": [
+     "Qu’est-ce qu’un gène homéotique ?",
+     "Qu’est-ce que la colinéarité ?",
+     "Explique la mutation Antennapedia.",
+     "Explique la mutation Ultrabithorax.",
+     "Pourquoi la conservation des gènes Hox est-elle remarquable ?"
+    ],
+    "test": [
+     "Quelle mutation remplace les antennes par des pattes ?",
+     "Combien de paires d’ailes chez le mutant Ultrabithorax ?",
+     "Quels gènes déterminent l’identité des segments ?",
+     "Le long de quel axe agissent les gènes Hox ?",
+     "Chez quels animaux les gènes Hox sont-ils conservés ?"
+    ],
+    "steps": [
+     "Décris le phénotype mutant.",
+     "Identifie le segment transformé.",
+     "Relie au gène homéotique concerné."
+    ],
+    "answers": [
+     "Antennapedia",
+     "deux",
+     "les gènes Hox",
+     "l’axe antéro-postérieur",
+     "chez tous les bilatériens"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l04": {
+   "fr": {
+    "title": "Gradients morphogènes",
+    "theory": "Un morphogène est une molécule dont la concentration varie dans l’espace et qui détermine le destin des cellules selon des seuils. Chez la drosophile, l’ARNm bicoid, déposé par la mère à l’avant de l’œuf, forme un gradient de protéine Bicoid qui définit la partie antérieure. Chez les vertébrés, Sonic hedgehog (Shh) organise le tube neural et les doigts du membre.",
+    "sample": "Une drosophile femelle mutante bicoid pond des œufs qui donnent des embryons sans tête ni thorax, avec deux parties postérieures.",
+    "worked": "Sans gradient de Bicoid, l’axe antéro-postérieur ne se met pas en place : c’est un effet maternel.",
+    "exercises": [
+     "Définis un morphogène.",
+     "Comment se forme le gradient de Bicoid ?",
+     "Qu’est-ce qu’un gène à effet maternel ?",
+     "Quel est le rôle de Sonic hedgehog ?",
+     "Explique le phénotype mutant bicoid."
+    ],
+    "test": [
+     "Quel morphogène définit l’avant de l’embryon de drosophile ?",
+     "Qui dépose l’ARNm bicoid dans l’œuf ?",
+     "Quel morphogène organise les doigts des vertébrés ?",
+     "Que manque-t-il aux embryons mutants bicoid ?",
+     "Comment appelle-t-on un gène dont l’effet dépend du génotype de la mère ?"
+    ],
+    "steps": [
+     "Décris la répartition du morphogène.",
+     "Relie les seuils de concentration aux destins cellulaires.",
+     "Prévois l’effet d’une mutation."
+    ],
+    "answers": [
+     "Bicoid",
+     "la mère",
+     "Sonic hedgehog",
+     "la tête et le thorax",
+     "un gène à effet maternel"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l05": {
+   "fr": {
+    "title": "Le développement des plantes",
+    "theory": "Chez les plantes, le développement est continu grâce aux méristèmes. Le méristème apical caulinaire produit feuilles et tiges ; son maintien dépend d’une boucle WUSCHEL-CLAVATA. L’identité des organes floraux est déterminée par le modèle ABC : A seul donne les sépales, A + B les pétales, B + C les étamines, C seul les carpelles. La floraison est déclenchée par la photopériode et la température (vernalisation).",
+    "sample": "Un mutant d’Arabidopsis privé de la fonction C produit des fleurs doubles : sépales, pétales, pétales, sépales, répétés.",
+    "worked": "Sans C, la fonction A s’étend à toute la fleur : les étamines deviennent pétales et les carpelles sépales.",
+    "exercises": [
+     "Qu’est-ce qu’un méristème apical ?",
+     "Explique la boucle WUSCHEL-CLAVATA.",
+     "Énonce le modèle ABC.",
+     "Prévois le phénotype d’un mutant de la fonction B.",
+     "Qu’est-ce que la vernalisation ?"
+    ],
+    "test": [
+     "Quelle plante modèle est utilisée en génétique végétale ?",
+     "Quels organes donne la combinaison B + C ?",
+     "Quels organes donne la fonction A seule ?",
+     "Quel facteur lumineux déclenche la floraison ?",
+     "Comment appelle-t-on l’exposition au froid nécessaire à la floraison ?"
+    ],
+    "steps": [
+     "Identifie les fonctions actives dans chaque verticille.",
+     "Applique le modèle ABC.",
+     "Prévois l’identité des organes."
+    ],
+    "answers": [
+     "Arabidopsis thaliana",
+     "les étamines",
+     "les sépales",
+     "la photopériode",
+     "la vernalisation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l06": {
+   "fr": {
+    "title": "Cellules souches et régénération",
+    "theory": "Les cellules souches sont capables de s’autorenouveler et de se différencier. Les cellules souches embryonnaires sont pluripotentes ; les cellules souches adultes (moelle osseuse, intestin) sont multipotentes. En 2006, Yamanaka a reprogrammé des cellules adultes en cellules pluripotentes induites (iPS) grâce à quatre facteurs de transcription. Certains animaux (planaire, axolotl) régénèrent des organes entiers.",
+    "sample": "L’épithélium intestinal humain est entièrement renouvelé en 4 à 5 jours à partir de cellules souches situées au fond des cryptes.",
+    "worked": "Ce renouvellement rapide compense l’usure de la paroi intestinale.",
+    "exercises": [
+     "Définis une cellule souche.",
+     "Distingue pluripotent et multipotent.",
+     "Que sont les cellules iPS ?",
+     "Combien de facteurs Yamanaka a-t-il utilisés ?",
+     "Cite deux animaux capables de régénération."
+    ],
+    "test": [
+     "En quelle année Yamanaka a-t-il créé les cellules iPS ?",
+     "Combien de facteurs de transcription a-t-il utilisés ?",
+     "En combien de jours l’épithélium intestinal est-il renouvelé ?",
+     "Où sont situées les cellules souches intestinales ?",
+     "Quel amphibien régénère ses membres ?"
+    ],
+    "steps": [
+     "Identifie le type de cellule souche.",
+     "Précise son potentiel de différenciation.",
+     "Relie à une application ou à la régénération."
+    ],
+    "answers": [
+     "2006",
+     "quatre",
+     "4 à 5 jours",
+     "au fond des cryptes",
+     "l’axolotl"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l07": {
+   "fr": {
+    "title": "Reconnaissance du soi et du non-soi",
+    "theory": "Le système immunitaire distingue le soi du non-soi. Les molécules du CMH (HLA chez l’humain) présentent des peptides aux lymphocytes T : CMH I sur toutes les cellules nucléées (présentation aux T CD8), CMH II sur les cellules présentatrices (présentation aux T CD4). La grande diversité des allèles HLA explique les difficultés de compatibilité lors des greffes.",
+    "sample": "Deux frères et sœurs ont une chance sur quatre d’avoir les mêmes haplotypes HLA.",
+    "worked": "Chaque enfant hérite un haplotype de chaque parent parmi deux possibles : 1/2 × 1/2 = 1/4.",
+    "exercises": [
+     "Qu’est-ce que le CMH ?",
+     "Distingue CMH I et CMH II.",
+     "À quels lymphocytes présentent-ils les peptides ?",
+     "Pourquoi les greffes posent-elles des problèmes de compatibilité ?",
+     "Calcule la probabilité de compatibilité HLA entre frères."
+    ],
+    "test": [
+     "Comment s’appelle le CMH chez l’humain ?",
+     "Quelles cellules expriment le CMH I ?",
+     "À quels lymphocytes le CMH II présente-t-il les peptides ?",
+     "Quelle probabilité de compatibilité HLA entre frères et sœurs ?",
+     "Qu’est-ce que le CMH présente aux lymphocytes T ?"
+    ],
+    "steps": [
+     "Identifie le type de CMH.",
+     "Détermine le lymphocyte concerné.",
+     "Explique la reconnaissance."
+    ],
+    "answers": [
+     "HLA",
+     "toutes les cellules nucléées",
+     "aux T CD4",
+     "1/4",
+     "des peptides"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l08": {
+   "fr": {
+    "title": "La diversité des récepteurs des lymphocytes",
+    "theory": "Chaque lymphocyte B ou T porte un récepteur unique. La diversité (plus de 10¹¹ spécificités) provient des recombinaisons somatiques V(D)J des segments géniques, de la diversité jonctionnelle et de l’association de chaînes différentes. Les lymphocytes autoréactifs sont éliminés lors de la sélection négative (thymus pour les T, moelle osseuse pour les B) : c’est la tolérance centrale.",
+    "sample": "Avec 40 segments V, 25 D et 6 J pour la chaîne lourde, on obtient 40 × 25 × 6 = 6 000 combinaisons.",
+    "worked": "Combinées aux chaînes légères et à la diversité jonctionnelle, ces combinaisons dépassent 10¹¹ récepteurs.",
+    "exercises": [
+     "Combien de spécificités différentes environ ?",
+     "Qu’est-ce que la recombinaison V(D)J ?",
+     "Calcule les combinaisons pour 50 V, 20 D, 5 J.",
+     "Qu’est-ce que la sélection négative ?",
+     "Où se déroule la maturation des lymphocytes T ?"
+    ],
+    "test": [
+     "Combien de combinaisons VDJ dans l’exemple ?",
+     "Où mûrissent les lymphocytes T ?",
+     "Où mûrissent les lymphocytes B ?",
+     "Comment appelle-t-on l’élimination des lymphocytes autoréactifs ?",
+     "Combien de spécificités de récepteurs environ ?"
+    ],
+    "steps": [
+     "Dénombre les segments disponibles.",
+     "Calcule les combinaisons possibles.",
+     "Ajoute les autres sources de diversité."
+    ],
+    "answers": [
+     "6 000",
+     "dans le thymus",
+     "dans la moelle osseuse",
+     "la sélection négative",
+     "plus de 10¹¹"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l09": {
+   "fr": {
+    "title": "La réponse humorale",
+    "theory": "Les lymphocytes B reconnaissent l’antigène natif par leur BCR. Aidés par les lymphocytes T CD4 auxiliaires (interleukines), ils prolifèrent et se différencient en plasmocytes sécrétant des anticorps. Dans les centres germinatifs, la commutation isotypique (IgM → IgG, IgA, IgE) et l’hypermutation somatique augmentent l’affinité. Les anticorps neutralisent, opsonisent et activent le complément.",
+    "sample": "Lors d’une primo-infection, les IgM apparaissent en premier ; lors d’une seconde rencontre, les IgG dominent rapidement.",
+    "worked": "La présence d’IgM spécifiques indique une infection récente ; les IgG signent une immunité installée.",
+    "exercises": [
+     "Comment les lymphocytes B reconnaissent-ils l’antigène ?",
+     "Quel est le rôle des T CD4 dans la réponse humorale ?",
+     "Qu’est-ce que la commutation isotypique ?",
+     "Qu’est-ce que l’hypermutation somatique ?",
+     "Cite trois modes d’action des anticorps."
+    ],
+    "test": [
+     "Quels anticorps apparaissent en premier ?",
+     "Quels anticorps dominent lors de la réponse secondaire ?",
+     "Quelles cellules sécrètent les anticorps ?",
+     "Où a lieu l’hypermutation somatique ?",
+     "Quelles molécules libèrent les T CD4 auxiliaires ?"
+    ],
+    "steps": [
+     "Décris l’activation du lymphocyte B.",
+     "Décris la maturation d’affinité.",
+     "Explique les fonctions des anticorps."
+    ],
+    "answers": [
+     "les IgM",
+     "les IgG",
+     "les plasmocytes",
+     "dans les centres germinatifs",
+     "des interleukines"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l10": {
+   "fr": {
+    "title": "La réponse cellulaire",
+    "theory": "Les lymphocytes T CD8 reconnaissent un peptide présenté par le CMH I d’une cellule infectée ou tumorale. Activés (avec l’aide des T CD4), ils deviennent des lymphocytes T cytotoxiques qui tuent la cible par la perforine et les granzymes, déclenchant son apoptose. Les cellules NK de l’immunité innée tuent les cellules ayant perdu leur CMH I.",
+    "sample": "Certains virus réduisent l’expression du CMH I pour échapper aux T CD8 ; les cellules NK détectent alors cette absence et les détruisent.",
+    "worked": "Les deux systèmes sont complémentaires : l’échappement à l’un expose à l’autre.",
+    "exercises": [
+     "Quelles molécules utilise un T cytotoxique pour tuer ?",
+     "Qu’est-ce que l’apoptose ?",
+     "Quel est le rôle des cellules NK ?",
+     "Comment certains virus échappent-ils aux T CD8 ?",
+     "Pourquoi T CD8 et NK sont-ils complémentaires ?"
+    ],
+    "test": [
+     "Quelle protéine forme des pores dans la cellule cible ?",
+     "Quelle mort cellulaire déclenchent les T cytotoxiques ?",
+     "Quelles cellules tuent les cellules sans CMH I ?",
+     "Quels lymphocytes deviennent cytotoxiques ?",
+     "Quelle molécule présente le peptide aux T CD8 ?"
+    ],
+    "steps": [
+     "Identifie la cellule cible.",
+     "Décris la reconnaissance par le T CD8.",
+     "Explique la destruction de la cible."
+    ],
+    "answers": [
+     "la perforine",
+     "l’apoptose",
+     "les cellules NK",
+     "les T CD8",
+     "le CMH I"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l11": {
+   "fr": {
+    "title": "Dysfonctionnements immunitaires",
+    "theory": "Les hypersensibilités sont des réponses excessives : l’allergie immédiate (type I) fait intervenir des IgE fixées sur les mastocytes qui libèrent de l’histamine. Les maladies auto-immunes (diabète de type 1, sclérose en plaques) résultent d’une rupture de tolérance. Les déficits immunitaires peuvent être héréditaires ou acquis (sida, dû au VIH qui détruit les T CD4).",
+    "sample": "Dans le diabète de type 1, des lymphocytes T détruisent les cellules β des îlots de Langerhans, qui produisent l’insuline.",
+    "worked": "Les patients doivent recevoir de l’insuline car leurs cellules productrices ont été détruites.",
+    "exercises": [
+     "Décris le mécanisme de l’allergie immédiate.",
+     "Quel est le rôle des mastocytes ?",
+     "Qu’est-ce qu’une maladie auto-immune ?",
+     "Explique le diabète de type 1.",
+     "Comment le VIH affaiblit-il l’immunité ?"
+    ],
+    "test": [
+     "Quels anticorps interviennent dans l’allergie immédiate ?",
+     "Quelles cellules libèrent l’histamine ?",
+     "Quelles cellules sont détruites dans le diabète de type 1 ?",
+     "Quels lymphocytes le VIH détruit-il ?",
+     "Quelle maladie auto-immune touche la myéline ?"
+    ],
+    "steps": [
+     "Identifie le dysfonctionnement.",
+     "Décris les acteurs immunitaires impliqués.",
+     "Explique les conséquences et le traitement."
+    ],
+    "answers": [
+     "les IgE",
+     "les mastocytes",
+     "les cellules β des îlots de Langerhans",
+     "les T CD4",
+     "la sclérose en plaques"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l12": {
+   "fr": {
+    "title": "Immunothérapies et vaccins modernes",
+    "theory": "Les immunothérapies anticancéreuses utilisent des anticorps qui lèvent les freins des lymphocytes T (inhibiteurs de PD-1 ou CTLA-4, prix Nobel 2018 à Allison et Honjo) ou des lymphocytes CAR-T modifiés pour reconnaître la tumeur. Les vaccins à ARNm et à vecteur viral font produire un antigène par nos cellules. Les anticorps monoclonaux traitent aussi des maladies auto-immunes.",
+    "sample": "Les cellules tumorales expriment PD-L1, qui se fixe sur PD-1 des lymphocytes T et les inactive ; un anticorps anti-PD-1 bloque cette interaction.",
+    "worked": "Les lymphocytes T libérés de ce frein peuvent à nouveau attaquer la tumeur.",
+    "exercises": [
+     "Qu’est-ce qu’un inhibiteur de point de contrôle ?",
+     "Qui a reçu le prix Nobel 2018 de médecine ?",
+     "Que sont les lymphocytes CAR-T ?",
+     "Comment fonctionne un vaccin à ARNm ?",
+     "Cite un usage des anticorps monoclonaux hors cancer."
+    ],
+    "test": [
+     "Quelle molécule tumorale inactive les lymphocytes T ?",
+     "Quel récepteur des T est bloqué par l’immunothérapie ?",
+     "En quelle année Allison et Honjo ont-ils reçu le Nobel ?",
+     "Comment appelle-t-on les lymphocytes modifiés pour reconnaître une tumeur ?",
+     "Que produisent nos cellules après un vaccin ARNm ?"
+    ],
+    "steps": [
+     "Identifie le mécanisme d’échappement de la tumeur.",
+     "Décris l’action du traitement.",
+     "Évalue ses effets attendus."
+    ],
+    "answers": [
+     "PD-L1",
+     "PD-1",
+     "2018",
+     "les CAR-T",
+     "un antigène"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l13": {
+   "fr": {
+    "title": "Organisation du système nerveux",
+    "theory": "Le système nerveux central (encéphale, moelle épinière) intègre les informations ; le système nerveux périphérique comprend les nerfs sensitifs et moteurs, et le système nerveux autonome (sympathique et parasympathique) qui contrôle les viscères. Les cellules gliales (astrocytes, oligodendrocytes, microglie) sont aussi nombreuses que les neurones (environ 86 milliards dans le cerveau humain).",
+    "sample": "Le sympathique accélère le cœur et dilate les pupilles ; le parasympathique ralentit le cœur et stimule la digestion.",
+    "worked": "Les deux branches du système autonome ont souvent des effets antagonistes sur un même organe.",
+    "exercises": [
+     "Distingue système nerveux central et périphérique.",
+     "Quel est le rôle du système nerveux autonome ?",
+     "Compare sympathique et parasympathique.",
+     "Cite trois types de cellules gliales.",
+     "Combien de neurones dans le cerveau humain ?"
+    ],
+    "test": [
+     "Combien de neurones dans le cerveau humain environ ?",
+     "Quelle branche du système autonome accélère le cœur ?",
+     "Quelles cellules gliales forment la myéline dans le SNC ?",
+     "Quelle branche stimule la digestion ?",
+     "Quelles cellules gliales assurent la défense immunitaire du cerveau ?"
+    ],
+    "steps": [
+     "Situe la structure nerveuse.",
+     "Identifie sa fonction.",
+     "Décris ses effets sur les organes."
+    ],
+    "answers": [
+     "environ 86 milliards",
+     "le sympathique",
+     "les oligodendrocytes",
+     "le parasympathique",
+     "la microglie"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l14": {
+   "fr": {
+    "title": "Les systèmes sensoriels",
+    "theory": "Chaque système sensoriel comporte des récepteurs qui transduisent le stimulus en potentiel de récepteur, puis en potentiels d’action codés en fréquence. Dans la rétine, les cônes (vision des couleurs, 3 types) et les bâtonnets (vision nocturne) contiennent des pigments photosensibles (opsines). L’information est traitée par des voies parallèles jusqu’aux aires corticales spécialisées.",
+    "sample": "Un daltonien protanope n’a pas de cônes sensibles au rouge fonctionnels : il confond le rouge et le vert.",
+    "worked": "L’absence d’un type d’opsine réduit la vision trichromatique à une vision dichromatique.",
+    "exercises": [
+     "Qu’est-ce que la transduction sensorielle ?",
+     "Distingue cônes et bâtonnets.",
+     "Combien de types de cônes possède l’humain ?",
+     "Explique le daltonisme protanope.",
+     "Comment est codée l’intensité d’un stimulus ?"
+    ],
+    "test": [
+     "Combien de types de cônes chez l’humain ?",
+     "Quelles cellules permettent la vision nocturne ?",
+     "Quels pigments contiennent les photorécepteurs ?",
+     "Quelles couleurs confond un protanope ?",
+     "Comment est codée l’intensité du stimulus dans les fibres ?"
+    ],
+    "steps": [
+     "Identifie le récepteur sensoriel.",
+     "Décris la transduction.",
+     "Suis le message jusqu’au cortex."
+    ],
+    "answers": [
+     "trois",
+     "les bâtonnets",
+     "les opsines",
+     "le rouge et le vert",
+     "en fréquence de potentiels d’action"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l15": {
+   "fr": {
+    "title": "Mémoire et plasticité synaptique",
+    "theory": "La mémoire repose sur la modification des connexions synaptiques. La potentialisation à long terme (PLT), découverte dans l’hippocampe, renforce durablement une synapse après une stimulation intense : elle implique les récepteurs NMDA au glutamate et l’entrée de Ca²⁺. L’hippocampe est indispensable à la formation des souvenirs épisodiques, comme l’a montré le patient H. M. (1953).",
+    "sample": "Après l’ablation bilatérale de ses hippocampes, le patient H. M. ne pouvait plus former de nouveaux souvenirs, mais apprenait encore des gestes moteurs.",
+    "worked": "Différents systèmes de mémoire existent : la mémoire procédurale ne dépend pas de l’hippocampe.",
+    "exercises": [
+     "Qu’est-ce que la potentialisation à long terme ?",
+     "Quel est le rôle des récepteurs NMDA ?",
+     "Quel est le rôle de l’hippocampe ?",
+     "Que nous apprend le cas H. M. ?",
+     "Distingue mémoire épisodique et procédurale."
+    ],
+    "test": [
+     "Quelle structure cérébrale forme les souvenirs épisodiques ?",
+     "Quels récepteurs au glutamate interviennent dans la PLT ?",
+     "Quel ion entre lors de la PLT ?",
+     "En quelle année H. M. a-t-il été opéré ?",
+     "Quel type de mémoire H. M. conservait-il ?"
+    ],
+    "steps": [
+     "Décris la stimulation et la réponse synaptique.",
+     "Identifie les récepteurs impliqués.",
+     "Relie la plasticité à la mémoire."
+    ],
+    "answers": [
+     "l’hippocampe",
+     "les récepteurs NMDA",
+     "le calcium",
+     "1953",
+     "la mémoire procédurale"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l16": {
+   "fr": {
+    "title": "Thermorégulation",
+    "theory": "Les mammifères et les oiseaux sont endothermes et homéothermes : ils maintiennent une température interne constante (environ 37 °C chez l’humain). L’hypothalamus compare la température à une valeur de consigne. Au froid : vasoconstriction cutanée, frissons, thermogenèse du tissu adipeux brun. Au chaud : vasodilatation et sudation. La fièvre correspond à une élévation de la consigne.",
+    "sample": "L’évaporation d’un litre de sueur évacue environ 2 400 kJ, l’équivalent d’une heure de course modérée.",
+    "worked": "La sudation est le principal moyen de refroidissement lors d’un effort par temps chaud.",
+    "exercises": [
+     "Distingue endotherme et ectotherme.",
+     "Quel organe contrôle la température ?",
+     "Quelles réponses au froid ?",
+     "Quelles réponses au chaud ?",
+     "Qu’est-ce que la fièvre ?"
+    ],
+    "test": [
+     "Quelle température interne chez l’humain ?",
+     "Quel centre nerveux contrôle la température ?",
+     "Quel tissu produit de la chaleur sans frissons ?",
+     "Combien d’énergie évacue un litre de sueur environ ?",
+     "Comment appelle-t-on la diminution du diamètre des vaisseaux cutanés ?"
+    ],
+    "steps": [
+     "Identifie la perturbation thermique.",
+     "Décris les effecteurs mobilisés.",
+     "Explique le retour à la consigne."
+    ],
+    "answers": [
+     "environ 37 °C",
+     "l’hypothalamus",
+     "le tissu adipeux brun",
+     "environ 2 400 kJ",
+     "la vasoconstriction"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l17": {
+   "fr": {
+    "title": "Physiologie de l’exercice",
+    "theory": "Lors de l’exercice, le débit cardiaque peut passer de 5 à plus de 25 L/min chez un athlète, et la ventilation de 6 à plus de 100 L/min. Le flux sanguin est redistribué vers les muscles actifs. La consommation maximale de dioxygène (VO₂max) mesure l’aptitude aérobie. L’entraînement augmente le volume d’éjection, la densité capillaire et le nombre de mitochondries.",
+    "sample": "Un athlète de 70 kg avec une VO₂max de 70 mL/kg/min consomme jusqu’à 4,9 L de dioxygène par minute.",
+    "worked": "Calcul : 70 mL/kg/min × 70 kg = 4 900 mL/min, soit 4,9 L de dioxygène par minute.",
+    "exercises": [
+     "Comment évolue le débit cardiaque à l’effort ?",
+     "Qu’est-ce que la VO₂max ?",
+     "Calcule la VO₂ absolue pour 60 kg et 50 mL/kg/min.",
+     "Quels effets a l’entraînement sur le cœur ?",
+     "Quels effets sur les muscles ?"
+    ],
+    "test": [
+     "Quel débit cardiaque maximal chez un athlète ?",
+     "Quelle VO₂ absolue dans l’exemple ?",
+     "Quelle unité utilise-t-on pour la VO₂max relative ?",
+     "Quels organites deviennent plus nombreux avec l’entraînement ?",
+     "Vers quels organes le sang est-il redistribué à l’effort ?"
+    ],
+    "steps": [
+     "Relève les paramètres au repos et à l’effort.",
+     "Calcule la VO₂ absolue.",
+     "Interprète les adaptations à l’entraînement."
+    ],
+    "answers": [
+     "plus de 25 L/min",
+     "4,9 L/min",
+     "mL/kg/min",
+     "les mitochondries",
+     "les muscles actifs"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l18": {
+   "fr": {
+    "title": "Évolution des animaux",
+    "theory": "Les grands plans d’organisation animaux apparaissent lors de l’explosion cambrienne (environ 540 millions d’années), documentée par les faunes de Burgess et de Chengjiang. La sortie des eaux des vertébrés (Tiktaalik, 375 Ma) et l’apparition de l’amnios ont permis la conquête des milieux terrestres. L’évo-dévo montre que des modifications de l’expression de gènes du développement expliquent l’évolution des formes.",
+    "sample": "Tiktaalik, poisson à nageoires charnues, possédait un cou mobile, des poumons et des os de nageoire homologues de ceux de nos membres.",
+    "worked": "C’est une forme intermédiaire documentant la transition entre poissons et tétrapodes.",
+    "exercises": [
+     "Qu’est-ce que l’explosion cambrienne ?",
+     "Cite deux gisements de fossiles cambriens.",
+     "Pourquoi Tiktaalik est-il important ?",
+     "Quel est l’intérêt de l’amnios ?",
+     "Qu’apporte l’évo-dévo à la compréhension de l’évolution ?"
+    ],
+    "test": [
+     "Il y a combien de millions d’années a eu lieu l’explosion cambrienne ?",
+     "Quel fossile documente la transition poissons-tétrapodes ?",
+     "Quel âge a Tiktaalik ?",
+     "Quelle annexe embryonnaire a permis la reproduction hors de l’eau ?",
+     "Quel gisement canadien conserve une faune cambrienne ?"
+    ],
+    "steps": [
+     "Situe l’événement sur l’échelle des temps.",
+     "Analyse les caractères du fossile.",
+     "Relie-le aux grandes transitions évolutives."
+    ],
+    "answers": [
+     "environ 540 millions",
+     "Tiktaalik",
+     "375 millions d’années",
+     "l’amnios",
+     "Burgess"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l19": {
+   "fr": {
+    "title": "Structure et génétique bactériennes",
+    "theory": "Les bactéries ont une paroi de peptidoglycane : épaisse chez les Gram positif, fine et entourée d’une membrane externe chez les Gram négatif, d’où leur coloration différente. Leur génome est un chromosome circulaire, souvent accompagné de plasmides. Elles échangent des gènes par transfert horizontal : transformation (ADN libre), conjugaison (pilus), transduction (bactériophage).",
+    "sample": "Un plasmide de résistance transmis par conjugaison peut rendre une bactérie sensible résistante à plusieurs antibiotiques en une seule étape.",
+    "worked": "Le transfert horizontal accélère la diffusion des résistances entre bactéries, même d’espèces différentes.",
+    "exercises": [
+     "Compare les parois Gram positif et Gram négatif.",
+     "Qu’est-ce qu’un plasmide ?",
+     "Cite les trois mécanismes de transfert horizontal.",
+     "Pourquoi la conjugaison favorise-t-elle les résistances ?",
+     "Quel est le rôle d’un bactériophage dans la transduction ?"
+    ],
+    "test": [
+     "Quel polymère forme la paroi bactérienne ?",
+     "Quel type de bactérie possède une membrane externe ?",
+     "Quel mécanisme utilise un pilus ?",
+     "Quel virus réalise la transduction ?",
+     "Comment appelle-t-on l’absorption d’ADN libre ?"
+    ],
+    "steps": [
+     "Identifie le type de paroi.",
+     "Repère les éléments génétiques mobiles.",
+     "Explique le mode de transfert."
+    ],
+    "answers": [
+     "le peptidoglycane",
+     "les Gram négatif",
+     "la conjugaison",
+     "un bactériophage",
+     "la transformation"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l20": {
+   "fr": {
+    "title": "Virus et cycles viraux",
+    "theory": "Les virus sont des parasites intracellulaires obligatoires formés d’un génome (ADN ou ARN) et d’une capside protéique, parfois d’une enveloppe. Leur cycle comprend attachement, pénétration, réplication, assemblage et libération. Les bactériophages peuvent avoir un cycle lytique ou lysogénique. Les rétrovirus (VIH) rétrotranscrivent leur ARN en ADN qui s’intègre au génome de l’hôte.",
+    "sample": "Le VIH se fixe sur le récepteur CD4 et le corécepteur CCR5 ; les personnes homozygotes pour la délétion CCR5Δ32 sont très résistantes au VIH.",
+    "worked": "Sans corécepteur fonctionnel, le virus ne peut pas entrer dans les lymphocytes T CD4.",
+    "exercises": [
+     "Décris la structure d’un virus.",
+     "Cite les étapes d’un cycle viral.",
+     "Distingue cycles lytique et lysogénique.",
+     "Qu’est-ce qu’un rétrovirus ?",
+     "Explique la résistance liée à CCR5Δ32."
+    ],
+    "test": [
+     "Quel récepteur utilise le VIH ?",
+     "Quel corécepteur est absent chez les homozygotes Δ32 ?",
+     "Quelle enzyme convertit l’ARN viral en ADN ?",
+     "Comment appelle-t-on le cycle où le phage s’intègre au génome ?",
+     "Quelle structure protéique entoure le génome viral ?"
+    ],
+    "steps": [
+     "Identifie le virus et sa cellule hôte.",
+     "Décris les étapes du cycle.",
+     "Repère les cibles possibles des antiviraux."
+    ],
+    "answers": [
+     "CD4",
+     "CCR5",
+     "la transcriptase inverse",
+     "le cycle lysogénique",
+     "la capside"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l21": {
+   "fr": {
+    "title": "Les antibiotiques et l’antibiorésistance",
+    "theory": "Les antibiotiques ciblent des structures bactériennes absentes chez l’humain : synthèse du peptidoglycane (pénicillines), ribosomes bactériens (tétracyclines, aminosides), réplication de l’ADN (quinolones). Les bactéries résistent par inactivation enzymatique (β-lactamases), modification de la cible, pompes d’efflux ou baisse de perméabilité. L’OMS considère l’antibiorésistance comme une menace majeure.",
+    "sample": "Une β-lactamase hydrolyse le cycle β-lactame de la pénicilline et la rend inactive.",
+    "worked": "On associe parfois un inhibiteur de β-lactamase (acide clavulanique) à l’amoxicilline pour contourner cette résistance.",
+    "exercises": [
+     "Pourquoi les antibiotiques épargnent-ils nos cellules ?",
+     "Cite trois cibles des antibiotiques.",
+     "Cite quatre mécanismes de résistance.",
+     "Comment agit une β-lactamase ?",
+     "Pourquoi associer l’acide clavulanique à l’amoxicilline ?"
+    ],
+    "test": [
+     "Quelle structure ciblent les pénicillines ?",
+     "Quelle enzyme inactive les pénicillines ?",
+     "Quel inhibiteur de β-lactamase est associé à l’amoxicilline ?",
+     "Quelle famille d’antibiotiques cible la réplication de l’ADN ?",
+     "Comment appelle-t-on les pompes qui expulsent les antibiotiques ?"
+    ],
+    "steps": [
+     "Identifie la cible de l’antibiotique.",
+     "Identifie le mécanisme de résistance.",
+     "Propose une stratégie thérapeutique."
+    ],
+    "answers": [
+     "la synthèse du peptidoglycane",
+     "la β-lactamase",
+     "l’acide clavulanique",
+     "les quinolones",
+     "des pompes d’efflux"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l22": {
+   "fr": {
+    "title": "Signalisation cellulaire",
+    "theory": "Les cellules communiquent par des signaux reconnus par des récepteurs. Les récepteurs couplés aux protéines G (RCPG) activent des seconds messagers (AMPc, IP₃, Ca²⁺) ; les récepteurs à activité tyrosine kinase (insuline, facteurs de croissance) déclenchent des cascades de phosphorylation (voie Ras-MAPK). Les dérégulations de ces voies sont impliquées dans les cancers.",
+    "sample": "Une mutation de Ras qui la bloque sous forme active (liée au GTP) stimule en permanence la prolifération : on la retrouve dans environ 30 % des cancers.",
+    "worked": "Ras est un proto-oncogène : sa forme mutée constamment active devient un oncogène.",
+    "exercises": [
+     "Qu’est-ce qu’un second messager ?",
+     "Décris le fonctionnement d’un RCPG.",
+     "Qu’est-ce qu’un récepteur tyrosine kinase ?",
+     "Décris la voie Ras-MAPK.",
+     "Pourquoi une mutation de Ras favorise-t-elle le cancer ?"
+    ],
+    "test": [
+     "Quel pourcentage de cancers présente une mutation de Ras ?",
+     "Quelle molécule active Ras ?",
+     "Cite un second messager.",
+     "Quel type de récepteur reconnaît l’insuline ?",
+     "Comment appelle-t-on un gène normal pouvant devenir oncogène ?"
+    ],
+    "steps": [
+     "Identifie le signal et son récepteur.",
+     "Décris la cascade de signalisation.",
+     "Prévois l’effet d’une mutation."
+    ],
+    "answers": [
+     "environ 30 %",
+     "le GTP",
+     "l’AMPc",
+     "un récepteur tyrosine kinase",
+     "un proto-oncogène"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l23": {
+   "fr": {
+    "title": "Structure, fonction et ingénierie des protéines",
+    "theory": "La fonction d’une protéine dépend de sa structure 3D, déterminée par cristallographie aux rayons X, RMN ou cryo-microscopie électronique. Depuis 2020, AlphaFold prédit la structure des protéines à partir de leur séquence avec une grande précision (prix Nobel de chimie 2024). Les protéines allostériques changent de conformation selon les effecteurs : l’hémoglobine fixe le dioxygène de façon coopérative.",
+    "sample": "La courbe de saturation de l’hémoglobine est sigmoïde, celle de la myoglobine hyperbolique.",
+    "worked": "La coopérativité entre les quatre sous-unités facilite à la fois la charge dans les poumons et la libération dans les tissus.",
+    "exercises": [
+     "Cite trois méthodes de détermination de structure.",
+     "Qu’est-ce qu’AlphaFold ?",
+     "Qu’est-ce que l’allostérie ?",
+     "Compare les courbes de saturation de l’hémoglobine et de la myoglobine.",
+     "Pourquoi la coopérativité est-elle avantageuse ?"
+    ],
+    "test": [
+     "Quelle forme a la courbe de saturation de l’hémoglobine ?",
+     "Quelle protéine a une courbe hyperbolique ?",
+     "Quel programme prédit la structure des protéines ?",
+     "En quelle année ses auteurs ont-ils reçu le Nobel de chimie ?",
+     "Combien de sous-unités coopèrent dans l’hémoglobine ?"
+    ],
+    "steps": [
+     "Compare les courbes de liaison.",
+     "Identifie la coopérativité.",
+     "Relie à la fonction physiologique."
+    ],
+    "answers": [
+     "sigmoïde",
+     "la myoglobine",
+     "AlphaFold",
+     "2024",
+     "quatre"
+    ]
+   }
+  },
+  "eu-year-fr-advanced-uni-ba-3-l24": {
+   "fr": {
+    "title": "Biologie intégrative et approches omiques",
+    "theory": "Les approches omiques étudient l’ensemble des molécules d’un type : génomique (ADN), transcriptomique (ARN, par RNA-seq), protéomique (spectrométrie de masse), métabolomique. Le séquençage du génome humain (3,1 milliards de paires de bases, environ 20 000 gènes codants) a été achevé en 2003, puis complété en 2022. La bio-informatique analyse ces masses de données.",
+    "sample": "Seulement environ 1,5 % du génome humain code des protéines.",
+    "worked": "Le reste comprend des régions régulatrices, des introns, des éléments répétés et des gènes d’ARN non codants.",
+    "exercises": [
+     "Qu’est-ce que la transcriptomique ?",
+     "Quelle technique utilise la protéomique ?",
+     "Combien de gènes codants dans le génome humain ?",
+     "Quelle part du génome code des protéines ?",
+     "Pourquoi la bio-informatique est-elle indispensable ?"
+    ],
+    "test": [
+     "Combien de paires de bases dans le génome humain ?",
+     "Combien de gènes codants environ ?",
+     "En quelle année le séquençage du génome humain a-t-il été achevé ?",
+     "Quel pourcentage du génome code des protéines ?",
+     "Quelle technique mesure l’ensemble des ARN ?"
+    ],
+    "steps": [
+     "Choisis l’approche omique adaptée.",
+     "Décris les données obtenues.",
+     "Explique leur analyse bio-informatique."
+    ],
+    "answers": [
+     "3,1 milliards",
+     "environ 20 000",
+     "2003",
+     "environ 1,5 %",
+     "le RNA-seq"
+    ]
+   }
+  }
+ }
+}
