@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "57b8ecebdac9efb6890161d48bef1c33646fe71193e10c7b488e52aaceea29de",
+ "version": "0ae281ab1fdf6f395f441c183cfcd87ba15493f20d62d85c655340ebb82af178",
  "years": [
   {
    "country": "DE",
@@ -142,6 +142,32 @@
      "name": "Français",
      "file": "fr-cm1",
      "version": "cf1cd423f065f41fa3b6697e7e0d5204d37ccf7fbae42b004a1fd5aec11ba6c8"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "beginner",
+   "grade": "CM2",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-cm2",
+     "version": "4391a7919e0a50ec53e5eb20251fa081c0153edfe47db9a12371105f5e59baff"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "stage": "lower",
+   "grade": "6e",
+   "languages": [
+    {
+     "lang": "fr",
+     "name": "Français",
+     "file": "fr-6e",
+     "version": "fc3e9b4ee747530c59c35895cfac23f7bf3f5aae6d1e6be55f598751a5754e29"
     }
    ]
   },

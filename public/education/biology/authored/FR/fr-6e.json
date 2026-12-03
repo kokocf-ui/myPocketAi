@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "6e",
+ "version": "fc3e9b4ee747530c59c35895cfac23f7bf3f5aae6d1e6be55f598751a5754e29",
+ "source": "https://www.education.gouv.fr/bo/2026/Hebdo24/MENE2611650A",
+ "sourceTitle": "Programme de sciences et technologie du cycle 3, BO n° 24 du 11 juin 2026 (arrêté du 5-6-2026, NOR MENE2611650A), classe de sixième (application à la rentrée 2027) : propriétés de la matière, mouvements Terre/Soleil, circuits et convertisseurs ; cellule, classification, espèce, pollinisation ; écosystèmes, production primaire et décomposition ; alimentation, conservation des aliments, fermentation, puberté et reproduction ; projet EDD",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Sciences et technologie · 6e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Matière, mouvements et électricité",
+   "keys": [
+    "eu-year-fr-lower-6e-l01",
+    "eu-year-fr-lower-6e-l02",
+    "eu-year-fr-lower-6e-l03",
+    "eu-year-fr-lower-6e-l04",
+    "eu-year-fr-lower-6e-l05",
+    "eu-year-fr-lower-6e-l06"
+   ]
+  },
+  {
+   "title": "Unité et diversité du vivant",
+   "keys": [
+    "eu-year-fr-lower-6e-l07",
+    "eu-year-fr-lower-6e-l08",
+    "eu-year-fr-lower-6e-l09",
+    "eu-year-fr-lower-6e-l10",
+    "eu-year-fr-lower-6e-l11",
+    "eu-year-fr-lower-6e-l12"
+   ]
+  },
+  {
+   "title": "Les écosystèmes",
+   "keys": [
+    "eu-year-fr-lower-6e-l13",
+    "eu-year-fr-lower-6e-l14",
+    "eu-year-fr-lower-6e-l15",
+    "eu-year-fr-lower-6e-l16",
+    "eu-year-fr-lower-6e-l17",
+    "eu-year-fr-lower-6e-l18"
+   ]
+  },
+  {
+   "title": "Corps humain, santé et projets",
+   "keys": [
+    "eu-year-fr-lower-6e-l19",
+    "eu-year-fr-lower-6e-l20",
+    "eu-year-fr-lower-6e-l21",
+    "eu-year-fr-lower-6e-l22",
+    "eu-year-fr-lower-6e-l23",
+    "eu-year-fr-lower-6e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-6e-l01": {
+   "fr": {
+    "title": "Les paliers de température",
+    "theory": "Quand on refroidit de l’eau liquide, sa température baisse jusqu’à 0 °C, puis reste constante pendant toute la solidification : c’est un palier. Elle ne baisse de nouveau qu’une fois toute l’eau solidifiée. Pour l’eau pure, la fusion et la solidification ont lieu à 0 °C, l’ébullition à 100 °C (à pression normale). On relève les températures au cours du temps et on trace un graphique.",
+    "sample": "Relevés toutes les minutes : 8 °C, 5 °C, 2 °C, 0 °C, 0 °C, 0 °C, 0 °C, −3 °C, −6 °C.",
+    "worked": "Le palier à 0 °C correspond à la solidification de l’eau ; ensuite, la glace se refroidit.",
+    "exercises": [
+     "Qu’est-ce qu’un palier de température ?",
+     "À quelle température l’eau pure se solidifie-t-elle ?",
+     "À quelle température l’eau pure bout-elle ?",
+     "Trace le graphique des relevés de l’exemple.",
+     "Que se passe-t-il pendant le palier ?"
+    ],
+    "test": [
+     "Combien de minutes dure le palier dans l’exemple ?",
+     "La température change-t-elle pendant le palier ?",
+     "Quelle est la température de fusion de la glace ?",
+     "Quel axe porte le temps sur le graphique ?",
+     "L’huile de coco a-t-elle aussi une température de solidification ?"
+    ],
+    "steps": [
+     "Relève la température à intervalles réguliers.",
+     "Trace le graphique température en fonction du temps.",
+     "Repère le palier et nomme le changement d’état."
+    ],
+    "answers": [
+     "4 minutes",
+     "non",
+     "0 °C",
+     "l’axe horizontal",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l02": {
+   "fr": {
+    "title": "Mesurer le volume d’un gaz",
+    "theory": "Un gaz a un volume, même s’il est invisible. On le mesure par déplacement de liquide : on retourne une éprouvette pleine d’eau dans une cuve et on y fait arriver le gaz ; il chasse l’eau, et le volume d’eau chassé est le volume de gaz. Unités : 1 L = 1 000 mL = 1 dm³ ; 1 mL = 1 cm³.",
+    "sample": "On souffle dans un tuyau sous une éprouvette retournée pleine d’eau : le niveau passe de 0 à 180 mL de gaz recueilli.",
+    "worked": "Le gaz a pris la place de 180 mL d’eau : son volume est 180 mL.",
+    "exercises": [
+     "Explique la mesure d’un volume de gaz.",
+     "Convertis 2 L en mL.",
+     "Convertis 250 mL en cm³.",
+     "Convertis 1,5 dm³ en litres.",
+     "Le gaz est-il de la matière ?"
+    ],
+    "test": [
+     "Combien de cm³ dans 1 mL ?",
+     "Combien de mL dans 1 dm³ ?",
+     "Le gaz chasse-t-il l’eau de l’éprouvette ?",
+     "Quel volume de gaz dans l’exemple ?",
+     "Combien de litres dans 3 000 cm³ ?"
+    ],
+    "steps": [
+     "Remplis l’éprouvette d’eau et retourne-la dans la cuve.",
+     "Fais arriver le gaz sous l’éprouvette.",
+     "Lis le volume d’eau chassé."
+    ],
+    "answers": [
+     "1 cm³",
+     "1 000 mL",
+     "oui",
+     "180 mL",
+     "3 L"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l03": {
+   "fr": {
+    "title": "Décrire un mouvement et sa vitesse",
+    "theory": "Un mouvement se décrit par rapport à un observateur : sa trajectoire (rectiligne, circulaire) et sa vitesse. Au cycle 3, on compare les vitesses qualitativement : un objet est plus rapide s’il parcourt une plus grande distance pendant la même durée, ou la même distance en moins de temps. La vitesse peut être constante, augmenter ou diminuer.",
+    "sample": "Deux élèves courent 50 m : Inès en 9 s, Tom en 11 s. Inès est plus rapide.",
+    "worked": "Pour une même distance, le plus rapide est celui qui met le moins de temps.",
+    "exercises": [
+     "Qui est plus rapide : 100 m en 15 s ou 100 m en 20 s ?",
+     "Qui est plus rapide : 300 m en 1 min ou 200 m en 1 min ?",
+     "Décris la vitesse d’une voiture qui démarre.",
+     "Décris la vitesse d’un vélo qui freine.",
+     "Pourquoi préciser l’observateur ?"
+    ],
+    "test": [
+     "Dans l’exemple, qui est le plus rapide ?",
+     "La vitesse d’un objet qui freine augmente-t-elle ?",
+     "Pour une même durée, le plus rapide parcourt-il plus de distance ?",
+     "Une trajectoire en cercle est-elle rectiligne ?",
+     "La vitesse d’une voiture qui démarre augmente-t-elle ?"
+    ],
+    "steps": [
+     "Compare les distances ou les durées.",
+     "Garde une grandeur identique pour comparer.",
+     "Conclus sur l’objet le plus rapide."
+    ],
+    "answers": [
+     "Inès",
+     "non, elle diminue",
+     "oui",
+     "non",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l04": {
+   "fr": {
+    "title": "La Terre et le Soleil",
+    "theory": "Vu de la Terre, le Soleil semble tourner autour de nous ; en réalité, la Terre tourne sur elle-même en 24 heures (jour et nuit) et autour du Soleil en un an. Pendant des siècles, on a cru la Terre immobile au centre (géocentrisme). Copernic (XVIe siècle) puis Galilée ont défendu l’héliocentrisme : le Soleil au centre. Le mouvement apparent du Soleil dépend de l’observateur.",
+    "sample": "Une lampe (Soleil) et un globe que l’on fait tourner : la moitié éclairée du globe est en journée, l’autre moitié dans la nuit.",
+    "worked": "La maquette montre que le jour et la nuit viennent de la rotation de la Terre sur elle-même.",
+    "exercises": [
+     "Explique l’alternance du jour et de la nuit.",
+     "Combien de temps dure une révolution de la Terre autour du Soleil ?",
+     "Qu’est-ce que le géocentrisme ?",
+     "Qui a défendu l’héliocentrisme ?",
+     "Pourquoi le Soleil semble-t-il se lever à l’est ?"
+    ],
+    "test": [
+     "La Terre tourne-t-elle sur elle-même en 24 heures ?",
+     "Le Soleil tourne-t-il autour de la Terre ?",
+     "Quel astronome a proposé l’héliocentrisme au XVIe siècle ?",
+     "Combien de jours dure une année environ ?",
+     "Le mouvement du Soleil dans le ciel est-il apparent ?"
+    ],
+    "steps": [
+     "Réalise une maquette lampe et globe.",
+     "Fais tourner le globe sur lui-même.",
+     "Relie la face éclairée au jour."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "Copernic",
+     "365 jours",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l05": {
+   "fr": {
+    "title": "Capteurs, moteurs et convertisseurs dans un circuit",
+    "theory": "Dans un circuit électrique à une boucle, on peut placer un moteur, une DEL, un buzzer ou une cellule photovoltaïque. Ces éléments sont des convertisseurs d’énergie : le moteur convertit l’énergie électrique en mouvement, la DEL en lumière, la cellule photovoltaïque convertit la lumière en énergie électrique. Le courant ne s’use pas en traversant les éléments : il circule dans toute la boucle.",
+    "sample": "Une cellule photovoltaïque éclairée par une lampe fait tourner un petit moteur ; dans l’ombre, le moteur s’arrête.",
+    "worked": "La cellule photovoltaïque joue le rôle de générateur grâce à la lumière reçue.",
+    "exercises": [
+     "Qu’est-ce qu’un convertisseur d’énergie ?",
+     "Que convertit un moteur ?",
+     "Que convertit une cellule photovoltaïque ?",
+     "Le courant s’use-t-il dans une ampoule ?",
+     "Dessine un circuit pile-interrupteur-moteur."
+    ],
+    "test": [
+     "Une DEL convertit-elle l’énergie électrique en lumière ?",
+     "Que fait le moteur de l’exemple dans l’ombre ?",
+     "Le courant circule-t-il dans toute la boucle ?",
+     "Un buzzer produit-il un son ?",
+     "La cellule photovoltaïque peut-elle remplacer une pile ?"
+    ],
+    "steps": [
+     "Identifie le générateur.",
+     "Identifie les récepteurs et ce qu’ils produisent.",
+     "Explique les conversions d’énergie."
+    ],
+    "answers": [
+     "oui",
+     "il s’arrête",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l06": {
+   "fr": {
+    "title": "Les risques électriques à la maison",
+    "theory": "Les installations domestiques (230 V) peuvent provoquer électrisation, brûlures et incendies. Un disjoncteur coupe le courant en cas de problème ; une prise de terre protège des appareils défectueux. Règles : ne jamais réparer un appareil branché, débrancher en tirant sur la prise et non sur le fil, éloigner l’eau des appareils, ne pas surcharger les multiprises.",
+    "sample": "Une multiprise sur laquelle on branche radiateur, four et bouilloire chauffe : risque d’incendie.",
+    "worked": "Il faut répartir les appareils puissants sur plusieurs prises murales.",
+    "exercises": [
+     "À quoi sert un disjoncteur ?",
+     "Pourquoi débrancher en tirant sur la prise ?",
+     "Pourquoi ne pas surcharger une multiprise ?",
+     "Que faire avant de réparer une lampe ?",
+     "Pourquoi éloigner les appareils de l’eau ?"
+    ],
+    "test": [
+     "Quelle est la tension du secteur en France ?",
+     "Une multiprise surchargée peut-elle chauffer ?",
+     "Peut-on réparer un appareil branché ?",
+     "Le disjoncteur coupe-t-il le courant en cas de défaut ?",
+     "Faut-il tirer sur le fil pour débrancher ?"
+    ],
+    "steps": [
+     "Repère le danger électrique.",
+     "Applique la règle de sécurité.",
+     "Vérifie la protection (disjoncteur, terre)."
+    ],
+    "answers": [
+     "230 V",
+     "oui",
+     "non",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l07": {
+   "fr": {
+    "title": "La cellule, unité du vivant",
+    "theory": "Tous les êtres vivants sont formés de cellules, visibles au microscope. Certains n’ont qu’une cellule (unicellulaires : levure, paramécie), d’autres en ont des milliards (pluricellulaires). Une cellule a une membrane, du cytoplasme et, le plus souvent, un noyau ; les cellules végétales ont en plus une paroi. On rend compte de l’observation par un dessin d’observation légendé avec un titre et le grossissement.",
+    "sample": "Épiderme d’oignon au microscope (grossissement × 100) : cellules jointives, chacune avec une paroi, une membrane, un cytoplasme et un noyau.",
+    "worked": "La présence d’une paroi indique qu’il s’agit de cellules végétales.",
+    "exercises": [
+     "Qu’est-ce qu’une cellule ?",
+     "Cite les éléments d’une cellule animale.",
+     "Quel élément ont en plus les cellules végétales ?",
+     "Donne un exemple d’être unicellulaire.",
+     "Que doit contenir un dessin d’observation ?"
+    ],
+    "test": [
+     "Quel instrument permet de voir les cellules ?",
+     "Les cellules végétales ont-elles une paroi ?",
+     "Une levure est-elle unicellulaire ?",
+     "Le noyau est-il présent dans la plupart des cellules ?",
+     "Un dessin d’observation doit-il avoir un titre ?"
+    ],
+    "steps": [
+     "Prépare la lame et règle le microscope.",
+     "Observe et repère les éléments de la cellule.",
+     "Réalise un dessin légendé avec titre et grossissement."
+    ],
+    "answers": [
+     "le microscope",
+     "oui",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l08": {
+   "fr": {
+    "title": "Arbres de parenté",
+    "theory": "On classe les espèces en groupes emboîtés selon les attributs qu’elles partagent. Cette classification se représente par un arbre de parenté : chaque nœud représente un ancêtre commun qui possédait l’attribut partagé par ses descendants. Deux espèces sont d’autant plus proches qu’elles ont un ancêtre commun récent.",
+    "sample": "Arbre : requin, grenouille, lézard, chat. Le lézard et le chat partagent un ancêtre commun plus récent (œuf à coquille ou membrane amniotique) que celui qu’ils partagent avec la grenouille.",
+    "worked": "Le chat est donc plus proche du lézard que de la grenouille.",
+    "exercises": [
+     "Que représente un nœud dans un arbre de parenté ?",
+     "Qui est plus proche du chat : le lézard ou le requin ?",
+     "Construis un arbre avec : mouche, araignée, moineau.",
+     "Classer et trier, est-ce pareil ?",
+     "Quel attribut partagent tous les vertébrés ?"
+    ],
+    "test": [
+     "Que représente un nœud de l’arbre ?",
+     "Quel attribut partagent le requin et le chat ?",
+     "Qui partage l’ancêtre commun le plus récent avec le chat dans l’exemple ?",
+     "Quel attribut est propre au chat dans l’exemple ?",
+     "Parmi grenouille et requin, laquelle est plus proche du lézard ?"
+    ],
+    "steps": [
+     "Liste les attributs des espèces.",
+     "Forme les groupes emboîtés.",
+     "Traduis-les en arbre et repère les ancêtres communs."
+    ],
+    "answers": [
+     "un ancêtre commun",
+     "un squelette interne",
+     "le lézard",
+     "les poils",
+     "la grenouille"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l09": {
+   "fr": {
+    "title": "Qu’est-ce qu’une espèce ? Deux définitions",
+    "theory": "Selon la définition morphologique, une espèce regroupe des individus qui se ressemblent. Selon la définition biologique, une espèce regroupe des individus interféconds dont la descendance est elle-même fertile. Le cheval et l’âne peuvent se reproduire, mais leur hybride, la mule, est stérile : ce sont deux espèces différentes. À l’inverse, un chihuahua et un dogue, très différents, sont de la même espèce.",
+    "sample": "Croisement cheval × ânesse → bardot stérile. Croisement de deux races de chiens → chiots fertiles.",
+    "worked": "La fertilité de la descendance est le critère décisif de la définition biologique.",
+    "exercises": [
+     "Donne la définition morphologique de l’espèce.",
+     "Donne la définition biologique de l’espèce.",
+     "Pourquoi le cheval et l’âne sont-ils deux espèces ?",
+     "Le chihuahua et le dogue sont-ils de la même espèce ?",
+     "Qu’est-ce qu’un hybride ?"
+    ],
+    "test": [
+     "La mule est-elle fertile ?",
+     "Le cheval et l’âne sont-ils de la même espèce ?",
+     "Deux races de chiens donnent-elles des chiots fertiles ?",
+     "Quel critère utilise la définition biologique ?",
+     "La ressemblance suffit-elle toujours à définir une espèce ?"
+    ],
+    "steps": [
+     "Observe si les individus peuvent se reproduire.",
+     "Vérifie si la descendance est fertile.",
+     "Conclus sur l’appartenance à la même espèce."
+    ],
+    "answers": [
+     "non",
+     "non",
+     "oui",
+     "l’interfécondité et la fertilité de la descendance",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l10": {
+   "fr": {
+    "title": "Tous différents dans une même espèce",
+    "theory": "Les individus d’une même espèce ne sont pas identiques : ils varient par la taille, la couleur, la forme. Une partie de ces variations est héréditaire, transmise des parents aux enfants. Chez beaucoup d’espèces, mâles et femelles diffèrent par leur aspect : c’est le dimorphisme sexuel (le paon mâle a une grande queue colorée).",
+    "sample": "Dans une population d’escargots des haies, les coquilles sont jaunes, roses ou brunes, avec ou sans bandes.",
+    "worked": "Ces différences de couleur sont des variations héréditaires au sein de la même espèce.",
+    "exercises": [
+     "Donne trois caractères qui varient chez les humains.",
+     "Qu’est-ce qu’une variation héréditaire ?",
+     "Qu’est-ce que le dimorphisme sexuel ?",
+     "Donne un exemple de dimorphisme sexuel.",
+     "Les escargots de couleurs différentes sont-ils de la même espèce ?"
+    ],
+    "test": [
+     "Les individus d’une espèce sont-ils tous identiques ?",
+     "Le paon mâle a-t-il une grande queue colorée ?",
+     "Une variation héréditaire est-elle transmise aux enfants ?",
+     "Le lion et la lionne diffèrent-ils d’aspect ?",
+     "Quel caractère varie chez les escargots des haies ?"
+    ],
+    "steps": [
+     "Observe plusieurs individus de la même espèce.",
+     "Relève les caractères qui varient.",
+     "Distingue variations héréditaires et différences mâle-femelle."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "oui",
+     "oui, par la crinière",
+     "la couleur de la coquille"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l11": {
+   "fr": {
+    "title": "De la fleur au fruit : la pollinisation",
+    "theory": "La fleur contient les étamines, qui produisent le pollen, et le pistil, qui contient les ovules. La pollinisation est le transport du pollen jusqu’au pistil, souvent par les insectes. Après la fécondation, le pistil se transforme en fruit et les ovules en graines. L’insecte et la fleur coopèrent : l’insecte se nourrit de nectar, la fleur est pollinisée.",
+    "sample": "On enferme une branche de pommier en fleurs dans un filet qui empêche les insectes d’entrer : elle ne donne presque pas de pommes.",
+    "worked": "L’expérience montre le rôle des insectes dans la pollinisation et la formation des fruits.",
+    "exercises": [
+     "Nomme les parties de la fleur.",
+     "Qu’est-ce que la pollinisation ?",
+     "Que devient le pistil après fécondation ?",
+     "Que deviennent les ovules ?",
+     "Explique la coopération entre l’abeille et la fleur."
+    ],
+    "test": [
+     "Quel organe produit le pollen ?",
+     "Où se trouvent les ovules ?",
+     "Que donne le pistil après fécondation ?",
+     "La branche sous filet donne-t-elle beaucoup de fruits ?",
+     "Que deviennent les ovules fécondés ?"
+    ],
+    "steps": [
+     "Repère étamines et pistil.",
+     "Suis le pollen jusqu’au pistil.",
+     "Relie fécondation, fruit et graines."
+    ],
+    "answers": [
+     "les étamines",
+     "dans le pistil",
+     "un fruit",
+     "non",
+     "des graines"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l12": {
+   "fr": {
+    "title": "Les pollinisateurs en danger",
+    "theory": "Le nombre d’insectes pollinisateurs (abeilles, bourdons, papillons) diminue. Les insecticides, la disparition des haies et des fleurs sauvages en sont des causes. Moins de pollinisateurs signifie moins de fruits et de graines pour de nombreuses cultures (pommes, fraises, colza). Protéger les pollinisateurs, c’est aussi protéger notre alimentation.",
+    "sample": "Dans un verger traité avec un insecticide, on compte deux fois moins d’abeilles et la récolte de pommes diminue.",
+    "worked": "Les données relient l’usage d’insecticides à la baisse des pollinisateurs et des fruits.",
+    "exercises": [
+     "Cite trois pollinisateurs.",
+     "Cite deux causes de leur déclin.",
+     "Quelles cultures dépendent des pollinisateurs ?",
+     "Propose deux actions pour les protéger.",
+     "Pourquoi un insecticide peut-il réduire une récolte ?"
+    ],
+    "test": [
+     "Les abeilles sont-elles des pollinisateurs ?",
+     "Les insecticides tuent-ils aussi des pollinisateurs ?",
+     "La fraise dépend-elle des pollinisateurs ?",
+     "Planter des fleurs aide-t-il les abeilles ?",
+     "Moins de pollinisateurs donnent-ils plus de fruits ?"
+    ],
+    "steps": [
+     "Analyse les données sur les pollinisateurs.",
+     "Relie-les aux récoltes.",
+     "Propose des actions de protection."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l13": {
+   "fr": {
+    "title": "Lire un paysage",
+    "theory": "Un paysage se compose d’éléments biologiques (végétaux, animaux), géologiques (roches, relief, sol, eau) et humains, dits anthropiques (routes, maisons, champs). Lors d’une sortie, on observe, on décrit et on représente le paysage par un croquis légendé.",
+    "sample": "Paysage de vallée : une rivière, des prairies avec des vaches, une falaise calcaire, un village et une route.",
+    "worked": "Biologique : prairies, vaches ; géologique : rivière, falaise ; anthropique : village, route.",
+    "exercises": [
+     "Cite les trois types de composantes d’un paysage.",
+     "Classe : forêt, pont, colline, champ de blé.",
+     "Qu’est-ce qu’une composante anthropique ?",
+     "Réalise le croquis d’un paysage proche.",
+     "Un champ de blé est-il naturel ?"
+    ],
+    "test": [
+     "Dans quelle catégorie classer une route ?",
+     "Dans quelle catégorie classer une falaise ?",
+     "Dans quelle catégorie classer une forêt ?",
+     "Que doit comporter un croquis de paysage ?",
+     "Comment appelle-t-on ce qui est construit par l’être humain ?"
+    ],
+    "steps": [
+     "D’abord : Observe le paysage.",
+     "Classe ses éléments en trois catégories.",
+     "Réalise un croquis légendé."
+    ],
+    "answers": [
+     "anthropique",
+     "géologique",
+     "biologique",
+     "une légende et un titre",
+     "anthropique (humain)"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l14": {
+   "fr": {
+    "title": "Le milieu et son peuplement",
+    "theory": "Le peuplement d’un milieu est l’ensemble des êtres vivants qui y vivent. Il dépend des caractéristiques du milieu : lumière, humidité, température, nature du sol. En comparant deux milieux (une mare et une pelouse), on constate que les espèces présentes sont différentes et adaptées à chacun.",
+    "sample": "Sous une pierre humide et sombre vivent des cloportes ; sur une pelouse ensoleillée, des sauterelles.",
+    "worked": "Chaque espèce vit dans le milieu qui correspond à ses besoins.",
+    "exercises": [
+     "Qu’est-ce que le peuplement d’un milieu ?",
+     "Cite quatre caractéristiques d’un milieu.",
+     "Compare le peuplement d’une mare et d’une pelouse.",
+     "Pourquoi trouve-t-on des cloportes sous les pierres ?",
+     "Propose une expérience pour tester la préférence des cloportes."
+    ],
+    "test": [
+     "Les cloportes préfèrent-ils l’humidité ?",
+     "Une mare et une pelouse ont-elles le même peuplement ?",
+     "La lumière est-elle une caractéristique du milieu ?",
+     "Les sauterelles vivent-elles sur les pelouses ensoleillées ?",
+     "Le sol influence-t-il le peuplement ?"
+    ],
+    "steps": [
+     "Mesure les caractéristiques du milieu.",
+     "Inventorie les êtres vivants présents.",
+     "Relie milieu et peuplement."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l15": {
+   "fr": {
+    "title": "Le peuplement change avec les saisons",
+    "theory": "Dans un même milieu, le peuplement change au cours de l’année : en hiver, beaucoup d’insectes disparaissent de la vue, certains oiseaux partent, les arbres perdent leurs feuilles. Ces changements sont liés aux variations de température, d’ensoleillement, de pluie et de nourriture disponible. On les suit par des observations répétées.",
+    "sample": "Dans la haie de l’école : 15 espèces d’insectes observées en mai, 2 en janvier.",
+    "worked": "La baisse en hiver s’explique par le froid et le manque de nourriture.",
+    "exercises": [
+     "Comment le peuplement d’une haie change-t-il en hiver ?",
+     "Cite deux facteurs qui varient avec les saisons.",
+     "Pourquoi les hirondelles partent-elles à l’automne ?",
+     "Comment suivre ces changements ?",
+     "Que deviennent les feuilles d’un chêne en hiver ?"
+    ],
+    "test": [
+     "Combien d’espèces d’insectes en mai dans l’exemple ?",
+     "Le peuplement est-il le même toute l’année ?",
+     "La nourriture disponible varie-t-elle avec les saisons ?",
+     "Les hirondelles restent-elles l’hiver ?",
+     "Faut-il observer plusieurs fois dans l’année ?"
+    ],
+    "steps": [
+     "Observe le milieu à plusieurs saisons.",
+     "Note les espèces présentes.",
+     "Relie les changements aux facteurs du milieu."
+    ],
+    "answers": [
+     "15",
+     "non",
+     "oui",
+     "non, elles migrent",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l16": {
+   "fr": {
+    "title": "Passer la mauvaise saison",
+    "theory": "Les êtres vivants ont différentes stratégies pour passer l’hiver. Certains animaux migrent (hirondelle), hibernent (marmotte, hérisson) ou ralentissent leur activité (grenouille, insectes). Certaines plantes perdent leurs feuilles et vivent au ralenti, d’autres ne survivent que sous forme de graines (plantes annuelles) ou d’organes souterrains (bulbe de tulipe).",
+    "sample": "La marmotte hiberne 6 mois : sa température baisse et son cœur ralentit, elle vit sur ses réserves de graisse.",
+    "worked": "L’hibernation est une adaptation qui permet de survivre sans nourriture pendant l’hiver.",
+    "exercises": [
+     "Cite trois stratégies animales pour passer l’hiver.",
+     "Comment passe l’hiver une plante annuelle ?",
+     "Qu’est-ce que l’hibernation ?",
+     "Comment la tulipe passe-t-elle l’hiver ?",
+     "Pourquoi les arbres perdent-ils leurs feuilles ?"
+    ],
+    "test": [
+     "La marmotte hiberne-t-elle ?",
+     "L’hirondelle migre-t-elle ?",
+     "Une plante annuelle passe-t-elle l’hiver sous forme de graine ?",
+     "De quoi vit la marmotte pendant l’hibernation ?",
+     "La tulipe a-t-elle un bulbe souterrain ?"
+    ],
+    "steps": [
+     "Identifie l’espèce et son milieu.",
+     "Recherche sa stratégie hivernale.",
+     "Explique comment elle survit."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "de ses réserves de graisse",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l17": {
+   "fr": {
+    "title": "Les végétaux, producteurs de matière",
+    "theory": "Les végétaux chlorophylliens sont à la base des réseaux alimentaires : ils ne consomment pas d’autres êtres vivants. Ils produisent leur matière organique en présence de lumière, à partir de matière minérale : eau, dioxyde de carbone de l’air et sels minéraux du sol. On dit qu’ils sont producteurs primaires. Tous les animaux dépendent directement ou indirectement des végétaux.",
+    "sample": "Une graine de haricot de 1 g devient un plant de 50 g sans rien manger, grâce à la lumière, à l’eau, à l’air et aux sels minéraux.",
+    "worked": "La plante fabrique sa propre matière : c’est la production primaire.",
+    "exercises": [
+     "Pourquoi les végétaux sont-ils à la base des réseaux alimentaires ?",
+     "De quoi une plante a-t-elle besoin pour produire sa matière ?",
+     "Qu’est-ce qu’un producteur primaire ?",
+     "Un lion dépend-il des végétaux ?",
+     "Que se passe-t-il pour une plante placée dans le noir ?"
+    ],
+    "test": [
+     "Une plante mange-t-elle d’autres êtres vivants ?",
+     "La lumière est-elle nécessaire à la production de matière ?",
+     "Le dioxyde de carbone vient-il de l’air ?",
+     "Comment appelle-t-on les végétaux dans un réseau alimentaire ?",
+     "Les animaux dépendent-ils des végétaux ?"
+    ],
+    "steps": [
+     "Repère ce que la plante prélève dans son milieu.",
+     "Constate qu’elle ne consomme pas d’autres êtres vivants.",
+     "Conclus sur la production primaire."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "oui",
+     "des producteurs primaires",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l18": {
+   "fr": {
+    "title": "Le sol et la décomposition",
+    "theory": "Les feuilles mortes, le bois et les cadavres ne s’accumulent pas : ils sont décomposés par les êtres vivants du sol (vers de terre, cloportes, champignons, bactéries). Les microorganismes transforment la matière organique en matière minérale, qui sera de nouveau utilisée par les végétaux. La matière est ainsi recyclée : c’est le cycle de la matière.",
+    "sample": "Des feuilles mortes placées dans deux sacs : l’un avec de la terre vivante, l’autre avec de la terre stérilisée. Après deux mois, seules les feuilles du premier sac sont décomposées.",
+    "worked": "L’expérience prouve le rôle des êtres vivants du sol dans la décomposition.",
+    "exercises": [
+     "Qui décompose les feuilles mortes ?",
+     "Que devient la matière organique décomposée ?",
+     "Explique l’expérience des deux sacs.",
+     "Qu’est-ce que le cycle de la matière ?",
+     "Pourquoi un compost produit-il de l’engrais ?"
+    ],
+    "test": [
+     "Les vers de terre participent-ils à la décomposition ?",
+     "La terre stérilisée décompose-t-elle les feuilles ?",
+     "Les champignons sont-ils des décomposeurs ?",
+     "La matière minérale est-elle réutilisée par les plantes ?",
+     "Les bactéries sont-elles des microorganismes ?"
+    ],
+    "steps": [
+     "Compare deux conditions (sol vivant et sol stérilisé).",
+     "Observe la décomposition au cours du temps.",
+     "Conclus sur le rôle des êtres vivants du sol."
+    ],
+    "answers": [
+     "oui",
+     "non",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l19": {
+   "fr": {
+    "title": "Bien manger pour sa santé",
+    "theory": "Une alimentation favorable à la santé est variée et adaptée aux besoins, qui dépendent de l’âge et de l’activité physique. L’Organisation mondiale de la santé recommande notamment de manger des fruits et légumes chaque jour et de limiter le sucre, le sel et les graisses. On peut analyser des données alimentaires avec un tableur et un graphique.",
+    "sample": "Un soda de 33 cL contient environ 35 g de sucre, soit l’équivalent de 7 morceaux de sucre.",
+    "worked": "Une seule canette dépasse presque la quantité de sucres ajoutés conseillée pour une journée chez un enfant.",
+    "exercises": [
+     "Cite trois recommandations alimentaires.",
+     "Calcule le nombre de morceaux de sucre dans 70 g de sucre (5 g par morceau).",
+     "Pourquoi limiter le sel ?",
+     "Représente dans un tableur la composition d’un repas.",
+     "Les besoins sont-ils les mêmes pour tous ?"
+    ],
+    "test": [
+     "Combien de grammes de sucre dans un soda de 33 cL environ ?",
+     "Faut-il manger des fruits et légumes chaque jour ?",
+     "Quelle organisation donne des recommandations de santé ?",
+     "Un sportif a-t-il les mêmes besoins qu’un enfant assis ?",
+     "Combien de grammes pèse un morceau de sucre environ ?"
+    ],
+    "steps": [
+     "Rassemble les données alimentaires.",
+     "Représente-les dans un tableau ou un graphique.",
+     "Compare-les aux recommandations."
+    ],
+    "answers": [
+     "environ 35 g",
+     "oui",
+     "l’OMS",
+     "non",
+     "5 g"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l20": {
+   "fr": {
+    "title": "Diversité des traditions culinaires",
+    "theory": "Les sociétés humaines ont des aliments et des traditions culinaires très variés selon les régions, le climat et la culture : riz en Asie, maïs en Amérique, blé en Europe, mil en Afrique sahélienne. Malgré leurs différences, ces cuisines ont des points communs : elles associent une céréale (énergie), une source de protéines et des légumes, et utilisent des techniques de transformation et de conservation.",
+    "sample": "Le couscous associe semoule de blé, légumes et pois chiches ; le riz cantonais associe riz, œufs et légumes.",
+    "worked": "Deux plats différents apportent les mêmes catégories de nutriments.",
+    "exercises": [
+     "Cite une céréale de base pour trois continents.",
+     "Quels points communs ont les cuisines du monde ?",
+     "Analyse les apports d’un plat de ta famille.",
+     "Pourquoi le climat influence-t-il l’alimentation ?",
+     "Fais une recherche sur un plat d’un autre pays."
+    ],
+    "test": [
+     "Quelle céréale domine en Asie ?",
+     "Quelle céréale vient d’Amérique ?",
+     "Le couscous contient-il des légumes ?",
+     "Toutes les cuisines associent-elles céréales et protéines ?",
+     "Le mil est-il cultivé en Afrique sahélienne ?"
+    ],
+    "steps": [
+     "Choisis un plat traditionnel.",
+     "Identifie ses ingrédients et leurs catégories.",
+     "Compare avec un plat d’une autre culture."
+    ],
+    "answers": [
+     "le riz",
+     "le maïs",
+     "oui",
+     "oui, le plus souvent",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l21": {
+   "fr": {
+    "title": "Conserver les aliments",
+    "theory": "Les aliments s’abîment à cause du développement de microorganismes (bactéries, champignons) dont certains sont dangereux. Pour conserver, on empêche leur développement : par le froid (réfrigérateur, congélation), la chaleur (stérilisation, pasteurisation), le sel (salaison), le sucre (confiture), le séchage ou l’emballage sous vide. Les techniques ont évolué au cours de l’histoire.",
+    "sample": "Le lait pasteurisé se garde quelques jours au frais ; le lait stérilisé UHT se garde plusieurs mois fermé.",
+    "worked": "Une stérilisation à plus haute température détruit davantage de microorganismes.",
+    "exercises": [
+     "Pourquoi les aliments s’abîment-ils ?",
+     "Cite quatre techniques de conservation.",
+     "Comment le froid conserve-t-il les aliments ?",
+     "Quelle technique utilise-t-on pour le jambon sec ?",
+     "Pourquoi se laver les mains avant de cuisiner ?"
+    ],
+    "test": [
+     "La congélation empêche-t-elle le développement des microorganismes ?",
+     "Le sel permet-il de conserver ?",
+     "Le lait UHT se garde-t-il longtemps fermé ?",
+     "La confiture se conserve-t-elle grâce au sucre ?",
+     "Tous les microorganismes sont-ils dangereux ?"
+    ],
+    "steps": [
+     "Identifie la cause de la dégradation.",
+     "Choisis une technique qui bloque les microorganismes.",
+     "Explique son principe."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l22": {
+   "fr": {
+    "title": "La fermentation : fabriquer du yaourt",
+    "theory": "Certains microorganismes sont utiles : ils transforment les aliments par fermentation. Des bactéries transforment le lait en yaourt ; des levures font lever la pâte à pain. La fermentation dépend de paramètres : température, durée, quantité de ferments. On peut observer ces microorganismes au microscope.",
+    "sample": "Yaourt : lait + un peu de yaourt (ferments), 8 heures à 40 °C. À 4 °C, le lait reste liquide.",
+    "worked": "Les bactéries du yaourt ont besoin de chaleur pour se développer et transformer le lait.",
+    "exercises": [
+     "Qu’est-ce qu’une fermentation ?",
+     "Quels microorganismes font lever le pain ?",
+     "Pourquoi le lait reste-t-il liquide à 4 °C ?",
+     "Cite deux paramètres qui influencent la fermentation.",
+     "Propose une expérience pour tester la durée."
+    ],
+    "test": [
+     "À quelle température fabrique-t-on le yaourt ?",
+     "Les levures font-elles lever la pâte ?",
+     "Des bactéries transforment-elles le lait en yaourt ?",
+     "Le froid favorise-t-il la fermentation ?",
+     "Combien d’heures dure la fermentation de l’exemple ?"
+    ],
+    "steps": [
+     "Prépare le lait et les ferments.",
+     "Place à la température adaptée pendant la durée choisie.",
+     "Observe le résultat et compare avec un témoin."
+    ],
+    "answers": [
+     "40 °C",
+     "oui",
+     "oui",
+     "non",
+     "8 heures"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l23": {
+   "fr": {
+    "title": "Puberté et reproduction",
+    "theory": "À la puberté, les organes reproducteurs deviennent fonctionnels : les testicules produisent des spermatozoïdes en continu, les ovaires libèrent environ un ovule par mois. Les règles marquent le début des cycles chez les filles. La fécondation d’un ovule par un spermatozoïde peut alors donner un embryon qui se développe dans l’utérus pendant environ neuf mois.",
+    "sample": "Un cycle féminin dure en moyenne 28 jours ; l’ovule est libéré vers le 14e jour.",
+    "worked": "La puberté rend le corps capable de se reproduire, ce que les règles et la production de spermatozoïdes manifestent.",
+    "exercises": [
+     "Que produisent les testicules à la puberté ?",
+     "Combien d’ovules un ovaire libère-t-il environ par mois ?",
+     "Où a lieu le développement de l’embryon ?",
+     "Combien de temps dure une grossesse ?",
+     "Relie puberté et capacité à se reproduire."
+    ],
+    "test": [
+     "Vers quel jour du cycle l’ovule est-il libéré ?",
+     "Combien de jours dure un cycle moyen ?",
+     "La grossesse dure-t-elle neuf mois environ ?",
+     "Les spermatozoïdes sont-ils produits par les testicules ?",
+     "La fécondation est-elle la rencontre d’un ovule et d’un spermatozoïde ?"
+    ],
+    "steps": [
+     "Rappelle les organes reproducteurs.",
+     "Explique ce qui change à la puberté.",
+     "Relie fécondation et développement de l’embryon."
+    ],
+    "answers": [
+     "vers le 14e jour",
+     "28 jours",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-6e-l24": {
+   "fr": {
+    "title": "Projet : un objet pour la biodiversité",
+    "theory": "Un projet d’éducation au développement durable associe sciences et technologie. Pour favoriser la biodiversité, on peut concevoir un nichoir, une mangeoire ou un hôtel à insectes ; pour réduire les déchets, un composteur. La démarche : besoin, cahier des charges, solutions, choix argumenté, réalisation, installation, suivi des résultats.",
+    "sample": "Hôtel à insectes : tiges creuses pour les abeilles solitaires, pommes de pin pour les coccinelles, briques à trous ; installé au soleil, à l’abri du vent.",
+    "worked": "Après un an, les élèves comptent les tiges bouchées : elles prouvent que des abeilles y ont pondu.",
+    "exercises": [
+     "Propose un objet pour favoriser la biodiversité de l’école.",
+     "Écris le cahier des charges d’un nichoir.",
+     "Pourquoi orienter un hôtel à insectes au soleil ?",
+     "Comment mesurer l’efficacité du projet ?",
+     "Pourquoi travailler en équipe ?"
+    ],
+    "test": [
+     "Quel objet transforme les déchets organiques en engrais ?",
+     "Quels insectes pondent dans les tiges creuses ?",
+     "Que prouvent les tiges bouchées ?",
+     "Quel objet accueille les oiseaux pour nicher ?",
+     "Quel document rédige-t-on avant de réaliser l’objet ?"
+    ],
+    "steps": [
+     "Définis le besoin et le cahier des charges.",
+     "Conçois, choisis et réalise l’objet.",
+     "Installe-le et suis les résultats."
+    ],
+    "answers": [
+     "le composteur",
+     "les abeilles solitaires",
+     "que des abeilles y ont pondu",
+     "le nichoir",
+     "le cahier des charges"
+    ]
+   }
+  }
+ }
+}
