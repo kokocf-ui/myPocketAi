@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "9df6921fd9d5f60a7d69e9e067802888103cc73e3f663d8c44fb7b66c8b36efb",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de sciences de la vie et de la Terre du cycle 4, arrêté du 9-11-2015 modifié par l’arrêté du 17-7-2020 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), classe de 5e selon les repères annuels de progression : respiration et occupation des milieux, nutrition des végétaux et des animaux, digestion et microbiote, activité physique et circulation, météorologie et climat, érosion, sédimentation et paysages",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · SVT · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Respirer pour vivre dans son milieu",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06"
+   ]
+  },
+  {
+   "title": "La nutrition des êtres vivants",
+   "keys": [
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08",
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12"
+   ]
+  },
+  {
+   "title": "Le corps en activité",
+   "keys": [
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16",
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18"
+   ]
+  },
+  {
+   "title": "La planète Terre : climat et paysages",
+   "keys": [
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "Tous les êtres vivants respirent",
+    "theory": "La respiration consiste à prélever du dioxygène (O₂) dans le milieu et à rejeter du dioxyde de carbone (CO₂). Elle concerne tous les êtres vivants : animaux, végétaux, champignons. On met en évidence la consommation de dioxygène avec une sonde à dioxygène dans une enceinte fermée, et le rejet de CO₂ avec l’eau de chaux, qui se trouble en sa présence.",
+    "sample": "Des criquets placés dans un bocal fermé : la teneur en O₂ passe de 21 % à 19 % en 20 minutes ; l’eau de chaux se trouble.",
+    "worked": "Les criquets ont consommé du dioxygène et rejeté du dioxyde de carbone : ils respirent.",
+    "exercises": [
+     "Définis la respiration.",
+     "Comment mettre en évidence le rejet de CO₂ ?",
+     "Comment mesurer la consommation de dioxygène ?",
+     "Les plantes respirent-elles la nuit ?",
+     "Pourquoi faut-il un bocal témoin sans être vivant ?"
+    ],
+    "test": [
+     "Quel gaz est consommé lors de la respiration ?",
+     "Quel gaz est rejeté ?",
+     "Que devient l’eau de chaux en présence de CO₂ ?",
+     "Quel est le pourcentage de dioxygène dans l’air ?",
+     "Les champignons respirent-ils ?"
+    ],
+    "steps": [
+     "Place l’être vivant dans une enceinte fermée.",
+     "Mesure l’évolution du dioxygène et teste le CO₂.",
+     "Compare avec un témoin et conclus."
+    ],
+    "answers": [
+     "le dioxygène",
+     "le dioxyde de carbone",
+     "elle se trouble",
+     "21 %",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Les organes respiratoires",
+    "theory": "Les animaux possèdent des organes respiratoires adaptés à leur milieu. Dans l’air, les mammifères et les oiseaux ont des poumons, les insectes des trachées (tubes qui amènent l’air aux organes). Dans l’eau, les poissons ont des branchies, très irriguées, qui prélèvent le dioxygène dissous. Tous ont une grande surface d’échange, fine et riche en vaisseaux sanguins.",
+    "sample": "Une truite fait passer l’eau par sa bouche et la rejette par les ouïes : les branchies captent le dioxygène dissous dans l’eau.",
+    "worked": "Les branchies, très ramifiées, offrent une grande surface d’échange avec l’eau.",
+    "exercises": [
+     "Cite les organes respiratoires des mammifères.",
+     "Cite ceux des poissons.",
+     "Cite ceux des insectes.",
+     "Quelles caractéristiques communes ont les surfaces d’échange ?",
+     "Pourquoi un poisson meurt-il hors de l’eau ?"
+    ],
+    "test": [
+     "Les poissons respirent-ils avec des branchies ?",
+     "Les insectes ont-ils des poumons ?",
+     "Par où l’eau ressort-elle chez la truite ?",
+     "Une surface d’échange efficace est-elle fine ?",
+     "La baleine respire-t-elle avec des poumons ?"
+    ],
+    "steps": [
+     "Identifie le milieu de vie (air ou eau).",
+     "Repère l’organe respiratoire.",
+     "Explique ses caractéristiques d’échange."
+    ],
+    "answers": [
+     "oui",
+     "non, des trachées",
+     "par les ouïes",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Dioxygène et répartition des êtres vivants",
+    "theory": "La quantité de dioxygène disponible varie selon les milieux : l’air en contient environ 210 mL par litre, l’eau froide bien moins (environ 10 mL par litre) et l’eau chaude encore moins. La présence des êtres vivants dépend de cette disponibilité : certaines larves d’insectes ne vivent que dans des eaux bien oxygénées. Une pollution peut faire chuter le dioxygène d’une rivière.",
+    "sample": "Une rivière froide et agitée de montagne contient plus de dioxygène qu’un étang chaud et calme en été.",
+    "worked": "Les truites, exigeantes en dioxygène, vivent dans les rivières froides et agitées.",
+    "exercises": [
+     "Compare le dioxygène dans l’air et dans l’eau.",
+     "Pourquoi l’eau chaude contient-elle moins de dioxygène ?",
+     "Pourquoi les truites vivent-elles en montagne ?",
+     "Comment une pollution peut-elle tuer les poissons ?",
+     "Qu’est-ce qu’un bio-indicateur ?"
+    ],
+    "test": [
+     "L’eau contient-elle plus de dioxygène que l’air ?",
+     "L’eau froide contient-elle plus de dioxygène que l’eau chaude ?",
+     "Une eau agitée est-elle mieux oxygénée ?",
+     "Les truites sont-elles exigeantes en dioxygène ?",
+     "Combien de mL de dioxygène environ dans un litre d’air ?"
+    ],
+    "steps": [
+     "Mesure le dioxygène dans chaque milieu.",
+     "Relève les êtres vivants présents.",
+     "Relie leur répartition au dioxygène disponible."
+    ],
+    "answers": [
+     "non",
+     "oui",
+     "oui",
+     "oui",
+     "environ 210 mL"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Respiration et adaptation des comportements",
+    "theory": "Certains animaux aquatiques respirent de l’air : la baleine, le dauphin ou le dytique remontent à la surface. D’autres animaux terrestres ont des adaptations pour économiser leur dioxygène : en plongée, le phoque ralentit son cœur. Les végétaux aquatiques ont des tissus contenant de l’air. Ces adaptations permettent d’occuper des milieux variés.",
+    "sample": "Le dytique, insecte des mares, remonte à la surface et emporte une bulle d’air sous ses ailes pour respirer sous l’eau.",
+    "worked": "Son comportement lui permet de respirer de l’air tout en vivant dans l’eau.",
+    "exercises": [
+     "Pourquoi le dauphin remonte-t-il à la surface ?",
+     "Comment le dytique respire-t-il sous l’eau ?",
+     "Comment le phoque économise-t-il son dioxygène ?",
+     "Les dauphins ont-ils des branchies ?",
+     "Cite un végétal aquatique."
+    ],
+    "test": [
+     "Quel animal aquatique remonte respirer à la surface ?",
+     "Qu’emporte le dytique sous ses ailes ?",
+     "Que fait le cœur du phoque en plongée ?",
+     "Quel organe respiratoire possède la baleine ?",
+     "Que contiennent les tissus des végétaux aquatiques ?"
+    ],
+    "steps": [
+     "Identifie le milieu de vie.",
+     "Identifie l’origine du dioxygène.",
+     "Décris l’adaptation qui permet de respirer."
+    ],
+    "answers": [
+     "le dauphin (ou la baleine)",
+     "une bulle d’air",
+     "il ralentit",
+     "des poumons",
+     "de l’air"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Les cellules ont besoin de dioxygène",
+    "theory": "Le dioxygène prélevé par les organes respiratoires est transporté par le sang jusqu’à toutes les cellules. Dans les cellules, le dioxygène et les nutriments (comme le glucose) sont utilisés pour produire l’énergie nécessaire à leur fonctionnement ; cela produit du dioxyde de carbone, rejeté par le sang puis par les poumons. La respiration est donc d’abord cellulaire.",
+    "sample": "Le sang qui arrive aux muscles est riche en dioxygène ; celui qui en repart est plus pauvre en dioxygène et plus riche en CO₂.",
+    "worked": "Les cellules musculaires ont consommé du dioxygène et produit du CO₂.",
+    "exercises": [
+     "Où est utilisé le dioxygène dans l’organisme ?",
+     "Qu’apporte le sang aux cellules ?",
+     "Qu’est-ce que la respiration cellulaire ?",
+     "Que devient le CO₂ produit par les cellules ?",
+     "Pourquoi les muscles consomment-ils plus de dioxygène à l’effort ?"
+    ],
+    "test": [
+     "Le sang transporte-t-il le dioxygène ?",
+     "Les cellules produisent-elles du CO₂ ?",
+     "Le glucose est-il un nutriment ?",
+     "Le sang qui quitte un muscle est-il plus pauvre en dioxygène ?",
+     "Par quel organe le CO₂ est-il rejeté ?"
+    ],
+    "steps": [
+     "Suis le dioxygène des poumons au sang.",
+     "Suis-le du sang aux cellules.",
+     "Explique la production d’énergie et de CO₂."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "oui",
+     "par les poumons"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Protéger son appareil respiratoire",
+    "theory": "Le tabac, la pollution de l’air et certaines particules abîment l’appareil respiratoire. La fumée de cigarette contient des goudrons, du monoxyde de carbone et de la nicotine, qui crée une dépendance. Elle détruit les cils qui nettoient les bronches et augmente les risques de cancer. Ne pas fumer et éviter les fumées est la meilleure protection.",
+    "sample": "Les poumons d’un fumeur sont noircis par les goudrons et leur capacité respiratoire diminue.",
+    "worked": "Le tabagisme réduit les échanges gazeux et favorise de graves maladies.",
+    "exercises": [
+     "Cite trois substances nocives de la fumée de tabac.",
+     "Quel produit du tabac crée une dépendance ?",
+     "Que deviennent les cils des bronches chez un fumeur ?",
+     "Qu’est-ce que le tabagisme passif ?",
+     "Comment la pollution de l’air agit-elle sur la santé ?"
+    ],
+    "test": [
+     "Quelle substance du tabac crée la dépendance ?",
+     "Quelle substance noircit les poumons ?",
+     "Quelle maladie grave le tabac favorise-t-il ?",
+     "Comment appelle-t-on le fait de respirer la fumée des autres ?",
+     "Quel est le rôle des cils des bronches ?"
+    ],
+    "steps": [
+     "Identifie le facteur de risque.",
+     "Décris son effet sur l’appareil respiratoire.",
+     "Propose un comportement protecteur."
+    ],
+    "answers": [
+     "la nicotine",
+     "les goudrons",
+     "le cancer",
+     "le tabagisme passif",
+     "nettoyer les voies respiratoires"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Les besoins des végétaux chlorophylliens",
+    "theory": "Les végétaux chlorophylliens produisent leur propre matière organique : c’est la photosynthèse. Ils utilisent la lumière, l’eau et les sels minéraux puisés par les racines, et le dioxyde de carbone de l’air entrant par les feuilles. La photosynthèse a lieu dans les cellules chlorophylliennes, qui contiennent des chloroplastes, et rejette du dioxygène. Elle produit de l’amidon, mis en évidence par l’eau iodée qui devient bleu-noir.",
+    "sample": "Une feuille de géranium dont une partie a été cachée de la lumière : après test à l’eau iodée, seule la partie éclairée devient bleu-noir.",
+    "worked": "L’amidon n’est produit qu’à la lumière : la photosynthèse a besoin de lumière.",
+    "exercises": [
+     "Qu’est-ce que la photosynthèse ?",
+     "Cite les besoins d’un végétal chlorophyllien.",
+     "Comment met-on en évidence l’amidon ?",
+     "Explique l’expérience de la feuille cachée.",
+     "Quel gaz la photosynthèse rejette-t-elle ?"
+    ],
+    "test": [
+     "Où a lieu la photosynthèse ?",
+     "Quelle couleur prend l’amidon avec l’eau iodée ?",
+     "La photosynthèse a-t-elle besoin de lumière ?",
+     "Par où le CO₂ entre-t-il dans la plante ?",
+     "Par quel organe la plante puise-t-elle l’eau ?"
+    ],
+    "steps": [
+     "Identifie la condition testée (lumière).",
+     "Compare la partie éclairée et la partie cachée.",
+     "Conclus grâce au test de l’amidon."
+    ],
+    "answers": [
+     "dans les cellules chlorophylliennes",
+     "bleu-noir",
+     "oui",
+     "par les feuilles",
+     "par les racines"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "La circulation de la sève",
+    "theory": "Chez les végétaux, l’eau et les sels minéraux absorbés par les poils absorbants des racines forment la sève brute, qui monte jusqu’aux feuilles par des vaisseaux. Les matières organiques fabriquées dans les feuilles sont transportées dans toute la plante par la sève élaborée, dans d’autres vaisseaux. Elles sont mises en réserve dans les tubercules, les graines ou les fruits.",
+    "sample": "Une branche de céleri placée dans de l’eau colorée : après quelques heures, les vaisseaux de la tige sont colorés.",
+    "worked": "L’expérience montre que la sève brute monte dans les vaisseaux de la tige.",
+    "exercises": [
+     "Qu’est-ce que la sève brute ?",
+     "Qu’est-ce que la sève élaborée ?",
+     "Explique l’expérience du céleri.",
+     "Où les réserves sont-elles stockées ?",
+     "Quel est le rôle des poils absorbants ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la sève qui monte des racines ?",
+     "D’où part la sève élaborée ?",
+     "Dans quel organe la pomme de terre stocke-t-elle ses réserves ?",
+     "Où sont situés les poils absorbants ?",
+     "Que montre la coloration du céleri ?"
+    ],
+    "steps": [
+     "Suis l’eau des racines aux feuilles.",
+     "Suis la matière organique des feuilles aux organes de réserve.",
+     "Distingue sève brute et sève élaborée."
+    ],
+    "answers": [
+     "la sève brute",
+     "des feuilles",
+     "le tubercule",
+     "sur les racines",
+     "la montée de la sève brute dans les vaisseaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "La digestion transforme les aliments",
+    "theory": "La digestion transforme les aliments en nutriments assez petits pour passer dans le sang. Elle est mécanique (mastication par les dents, brassage par l’estomac) et chimique : les sucs digestifs contiennent des enzymes qui découpent les grosses molécules. Par exemple, l’amylase de la salive transforme l’amidon en sucres plus simples.",
+    "sample": "Tube 1 : empois d’amidon + salive à 37 °C ; tube 2 : empois d’amidon + eau. Après 20 minutes, l’eau iodée ne bleuit plus que le tube 2.",
+    "worked": "L’amylase de la salive a digéré l’amidon du tube 1, alors que le tube 2 témoin en contient encore.",
+    "exercises": [
+     "Distingue digestion mécanique et chimique.",
+     "Qu’est-ce qu’une enzyme ?",
+     "Explique l’expérience de la salive.",
+     "Pourquoi placer les tubes à 37 °C ?",
+     "Quel est le rôle du tube 2 ?"
+    ],
+    "test": [
+     "Quelle enzyme de la salive digère l’amidon ?",
+     "Les dents réalisent-elles une digestion mécanique ?",
+     "Le tube 2 est-il un témoin ?",
+     "À quelle température se trouve le corps humain ?",
+     "Les nutriments passent-ils dans le sang ?"
+    ],
+    "steps": [
+     "Prépare un tube test et un tube témoin.",
+     "Ensuite : Place-les à 37 °C.",
+     "Teste l’amidon et compare."
+    ],
+    "answers": [
+     "l’amylase",
+     "oui",
+     "oui",
+     "37 °C",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "L’absorption intestinale",
+    "theory": "Dans l’intestin grêle, les nutriments traversent la paroi et passent dans le sang : c’est l’absorption. La paroi intestinale est repliée en millions de villosités, ce qui donne une immense surface d’échange (environ 200 m², la taille d’un court de tennis) et elle est très irriguée. Le sang distribue ensuite les nutriments à toutes les cellules.",
+    "sample": "Les villosités multiplient la surface de l’intestin par plus de 100.",
+    "worked": "Une grande surface d’échange accélère le passage des nutriments dans le sang.",
+    "exercises": [
+     "Qu’est-ce que l’absorption ?",
+     "Où a-t-elle lieu ?",
+     "Qu’est-ce qu’une villosité ?",
+     "Pourquoi la surface intestinale est-elle si grande ?",
+     "Que deviennent les nutriments après l’absorption ?"
+    ],
+    "test": [
+     "Quelle est la surface de l’intestin grêle environ ?",
+     "La paroi intestinale est-elle irriguée ?",
+     "Où vont les nutriments après avoir traversé la paroi ?",
+     "Les villosités augmentent-elles la surface ?",
+     "Dans quel organe a lieu l’absorption ?"
+    ],
+    "steps": [
+     "Repère le lieu de l’absorption.",
+     "Décris la paroi intestinale.",
+     "Relie surface d’échange et efficacité."
+    ],
+    "answers": [
+     "environ 200 m²",
+     "oui",
+     "dans le sang",
+     "oui",
+     "l’intestin grêle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "Le microbiote intestinal",
+    "theory": "L’intestin abrite des milliards de bactéries qui forment le microbiote intestinal. Ces bactéries aident à digérer certaines fibres, produisent des vitamines et protègent contre des microbes dangereux. Une alimentation variée et riche en fibres favorise un microbiote équilibré. Un traitement antibiotique peut le perturber temporairement.",
+    "sample": "Le microbiote d’un adulte compte environ 100 000 milliards de bactéries, autant que le nombre de cellules du corps.",
+    "worked": "Ces bactéries vivent en coopération avec nous : nous les nourrissons, elles nous aident.",
+    "exercises": [
+     "Qu’est-ce que le microbiote intestinal ?",
+     "Cite deux rôles du microbiote.",
+     "Quelle alimentation le favorise ?",
+     "Que peut provoquer un antibiotique ?",
+     "Toutes les bactéries sont-elles dangereuses ?"
+    ],
+    "test": [
+     "Le microbiote est-il formé de bactéries ?",
+     "Les fibres favorisent-elles le microbiote ?",
+     "Le microbiote produit-il des vitamines ?",
+     "Un antibiotique peut-il perturber le microbiote ?",
+     "Combien de bactéries environ dans le microbiote ?"
+    ],
+    "steps": [
+     "Définis le microbiote.",
+     "Ensuite : Décris ses rôles.",
+     "Relie alimentation et équilibre du microbiote."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "oui",
+     "environ 100 000 milliards"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Végétaux et animaux : comparer les nutritions",
+    "theory": "Tous les êtres vivants ont besoin de matière et d’énergie. Les végétaux chlorophylliens fabriquent leur matière organique à partir de matière minérale grâce à la lumière : ils sont autotrophes. Les animaux et les champignons doivent prendre de la matière organique à d’autres êtres vivants : ils sont hétérotrophes. Tous respirent pour libérer l’énergie dans leurs cellules.",
+    "sample": "Un pommier fabrique ses pommes grâce à la photosynthèse ; la chenille qui mange la feuille de pommier utilise la matière fabriquée par l’arbre.",
+    "worked": "Le pommier est autotrophe, la chenille hétérotrophe : elle dépend de la matière fabriquée par l’arbre.",
+    "exercises": [
+     "Définis autotrophe.",
+     "Définis hétérotrophe.",
+     "Un champignon est-il autotrophe ?",
+     "Qu’ont en commun végétaux et animaux ?",
+     "Classe : blé, vache, cèpe, algue verte."
+    ],
+    "test": [
+     "Comment qualifie-t-on la nutrition du blé ?",
+     "Comment qualifie-t-on la nutrition de la vache ?",
+     "Quelle fonction est commune à tous les êtres vivants ?",
+     "À quel groupe nutritionnel appartient le champignon ?",
+     "D’où vient la matière organique mangée par la chenille ?"
+    ],
+    "steps": [
+     "Repère l’origine de la matière de l’être vivant.",
+     "Conclus : autotrophe ou hétérotrophe.",
+     "Rappelle que tous respirent."
+    ],
+    "answers": [
+     "autotrophe",
+     "hétérotrophe",
+     "la respiration",
+     "hétérotrophe",
+     "du pommier"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "Effort physique, cœur et respiration",
+    "theory": "Pendant un effort, les muscles consomment plus de dioxygène et de nutriments. Le rythme cardiaque (pouls) et le rythme respiratoire augmentent, ainsi que le volume d’air inspiré. Le débit sanguin vers les muscles augmente. Après l’effort, les rythmes reviennent progressivement à leur valeur de repos : plus vite chez une personne entraînée.",
+    "sample": "Au repos : 70 battements et 15 respirations par minute ; après une course : 150 battements et 40 respirations par minute.",
+    "worked": "L’augmentation des deux rythmes apporte davantage de dioxygène aux muscles.",
+    "exercises": [
+     "Mesure ton pouls au repos.",
+     "Pourquoi le rythme cardiaque augmente-t-il pendant l’effort ?",
+     "Pourquoi le rythme respiratoire augmente-t-il ?",
+     "Qu’est-ce que le temps de récupération ?",
+     "Pourquoi une personne entraînée récupère-t-elle plus vite ?"
+    ],
+    "test": [
+     "Le pouls augmente-t-il à l’effort ?",
+     "Combien de respirations par minute au repos dans l’exemple ?",
+     "Les muscles consomment-ils plus de dioxygène à l’effort ?",
+     "Les rythmes reviennent-ils à la normale après l’effort ?",
+     "Le débit sanguin vers les muscles augmente-t-il ?"
+    ],
+    "steps": [
+     "Mesure les rythmes au repos.",
+     "Mesure-les juste après l’effort.",
+     "Relie l’augmentation aux besoins des muscles."
+    ],
+    "answers": [
+     "oui",
+     "15",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Le cœur et la circulation sanguine",
+    "theory": "Le cœur est un muscle creux qui fonctionne comme une double pompe. La partie droite envoie le sang pauvre en dioxygène vers les poumons ; la partie gauche envoie le sang riche en dioxygène vers les organes. Le sang circule dans des artères (qui partent du cœur), des capillaires (où ont lieu les échanges) et des veines (qui reviennent au cœur), toujours dans le même sens grâce aux valvules.",
+    "sample": "Trajet : ventricule gauche → aorte → organes → veines caves → cœur droit → artères pulmonaires → poumons → veines pulmonaires → cœur gauche.",
+    "worked": "Le sang passe deux fois par le cœur à chaque tour : c’est la double circulation.",
+    "exercises": [
+     "Décris le rôle du cœur.",
+     "Distingue artères, veines et capillaires.",
+     "Où le sang se charge-t-il en dioxygène ?",
+     "À quoi servent les valvules ?",
+     "Qu’est-ce que la double circulation ?"
+    ],
+    "test": [
+     "Le cœur est-il un muscle ?",
+     "Les artères partent-elles du cœur ?",
+     "Où se font les échanges entre sang et cellules ?",
+     "Quel côté du cœur envoie le sang vers les poumons ?",
+     "Le sang circule-t-il dans un seul sens ?"
+    ],
+    "steps": [
+     "Part du ventricule gauche.",
+     "Suis le sang dans les organes puis vers le cœur droit.",
+     "Suis-le vers les poumons et retour au cœur gauche."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "dans les capillaires",
+     "le côté droit",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Les échanges au niveau des muscles",
+    "theory": "Dans les capillaires des muscles, le sang cède du dioxygène et des nutriments (glucose) aux cellules musculaires et récupère le dioxyde de carbone et les déchets. Ces échanges se font à travers la paroi très fine des capillaires. Plus le muscle travaille, plus ces échanges sont importants.",
+    "sample": "Sang à l’entrée du muscle : 200 mL de dioxygène par litre ; à la sortie pendant l’effort : 50 mL par litre.",
+    "worked": "Le muscle a prélevé 150 mL de dioxygène par litre de sang qui l’a traversé.",
+    "exercises": [
+     "Que cède le sang aux cellules musculaires ?",
+     "Que récupère-t-il ?",
+     "Où ont lieu ces échanges ?",
+     "Calcule la quantité de dioxygène prélevée dans l’exemple.",
+     "Pourquoi les échanges augmentent-ils à l’effort ?"
+    ],
+    "test": [
+     "Combien de mL de dioxygène prélevés par litre dans l’exemple ?",
+     "La paroi des capillaires est-elle fine ?",
+     "Le glucose est-il apporté aux muscles ?",
+     "Le CO₂ est-il récupéré par le sang ?",
+     "Les échanges sont-ils plus importants pendant l’effort ?"
+    ],
+    "steps": [
+     "Compare le sang à l’entrée et à la sortie du muscle.",
+     "Calcule la différence.",
+     "Explique les échanges à travers les capillaires."
+    ],
+    "answers": [
+     "150 mL",
+     "oui",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Une activité physique adaptée",
+    "theory": "L’activité physique régulière améliore le fonctionnement du cœur, des poumons et des muscles, aide à rester en bonne santé et améliore le sommeil. Il est recommandé aux jeunes de pratiquer au moins 60 minutes d’activité physique par jour. Il faut s’échauffer, s’hydrater et respecter ses limites. Le dopage est interdit et dangereux pour la santé.",
+    "sample": "Un élève qui marche 20 minutes pour aller au collège et fait 40 minutes de sport atteint la recommandation quotidienne.",
+    "worked": "Les déplacements actifs comptent dans l’activité physique de la journée : 20 + 40 = 60 minutes.",
+    "exercises": [
+     "Combien de minutes d’activité physique sont recommandées par jour ?",
+     "Cite trois bienfaits de l’activité physique.",
+     "Pourquoi s’échauffer ?",
+     "Pourquoi le dopage est-il interdit ?",
+     "Propose des activités pour atteindre la recommandation."
+    ],
+    "test": [
+     "L’activité physique améliore-t-elle le sommeil ?",
+     "Combien de minutes recommandées par jour pour un jeune ?",
+     "Faut-il boire pendant l’effort ?",
+     "Le dopage est-il dangereux ?",
+     "Marcher pour aller au collège compte-t-il ?"
+    ],
+    "steps": [
+     "Fais le bilan de ton activité quotidienne.",
+     "Compare avec la recommandation.",
+     "Propose des améliorations adaptées."
+    ],
+    "answers": [
+     "oui",
+     "60 minutes",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Fatigue, sommeil et performances",
+    "theory": "Les muscles ont besoin de repos pour récupérer après l’effort. Le sommeil permet la récupération du corps et du cerveau ; un adolescent a besoin de 8 à 10 heures de sommeil. Le manque de sommeil diminue l’attention, les performances sportives et scolaires. Les écrans tardifs retardent l’endormissement.",
+    "sample": "Après une nuit de 6 heures, un élève met plus de temps à réagir lors d’un test de vitesse qu’après une nuit de 9 heures.",
+    "worked": "Le manque de sommeil ralentit le temps de réaction et diminue la vigilance.",
+    "exercises": [
+     "Combien d’heures de sommeil pour un adolescent ?",
+     "Pourquoi les muscles ont-ils besoin de repos ?",
+     "Quels sont les effets du manque de sommeil ?",
+     "Pourquoi éviter les écrans le soir ?",
+     "Propose une routine du soir favorable au sommeil."
+    ],
+    "test": [
+     "Le manque de sommeil diminue-t-il l’attention ?",
+     "Combien d’heures de sommeil minimum pour un adolescent ?",
+     "Les écrans tardifs retardent-ils l’endormissement ?",
+     "Le temps de réaction augmente-t-il après une courte nuit ?",
+     "Le sommeil aide-t-il la récupération ?"
+    ],
+    "steps": [
+     "Note tes heures de sommeil.",
+     "Compare avec les besoins d’un adolescent.",
+     "Relie sommeil et performances."
+    ],
+    "answers": [
+     "oui",
+     "8 heures",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Mesurer et représenter des données physiologiques",
+    "theory": "En SVT, on mesure des grandeurs (pouls, rythme respiratoire, volume d’air) et on les représente dans un tableau, puis dans un graphique avec un titre, des axes légendés et des unités. Un graphique permet de comparer des situations (repos et effort) et de dégager une tendance. On répète les mesures pour obtenir une moyenne fiable.",
+    "sample": "Pouls d’un élève : repos 72 ; après 1 min d’effort 120 ; après 2 min 145 ; 3 min après l’arrêt 90.",
+    "worked": "Le graphique montre l’augmentation pendant l’effort puis le retour vers la valeur de repos.",
+    "exercises": [
+     "Construis le graphique des données de l’exemple.",
+     "Que doit contenir un graphique ?",
+     "Pourquoi répéter les mesures ?",
+     "Calcule la moyenne de 70, 74 et 72.",
+     "Quelle tendance montre le graphique ?"
+    ],
+    "test": [
+     "Quel pouls au repos dans l’exemple ?",
+     "Un graphique doit-il avoir un titre ?",
+     "Les axes doivent-ils indiquer les unités ?",
+     "Quelle est la moyenne de 70, 74 et 72 ?",
+     "Le pouls redescend-il après l’arrêt de l’effort ?"
+    ],
+    "steps": [
+     "Range les mesures dans un tableau.",
+     "Construis le graphique avec titre, axes et unités.",
+     "Décris la tendance et conclus."
+    ],
+    "answers": [
+     "72",
+     "oui",
+     "oui",
+     "72",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "Météo et climats de la Terre",
+    "theory": "La météorologie décrit l’état de l’atmosphère à un moment donné (température, pluie, vent, pression). Le climat est la moyenne de ces conditions sur au moins 30 ans. La Terre présente des zones climatiques (polaires, tempérées, tropicales, équatoriale) car les rayons du Soleil arrivent plus ou moins inclinés selon la latitude : à l’équateur, ils sont presque verticaux et chauffent davantage.",
+    "sample": "Une lampe éclairant une surface de face concentre la lumière ; inclinée, elle l’étale sur une plus grande surface, qui chauffe moins.",
+    "worked": "C’est pourquoi les pôles, éclairés de façon rasante, sont plus froids que l’équateur.",
+    "exercises": [
+     "Distingue météo et climat.",
+     "Sur combien d’années calcule-t-on un climat ?",
+     "Cite les grandes zones climatiques.",
+     "Pourquoi fait-il plus chaud à l’équateur ?",
+     "Quels instruments utilise un météorologue ?"
+    ],
+    "test": [
+     "Sur quelle durée minimale calcule-t-on un climat ?",
+     "Comment arrivent les rayons du Soleil à l’équateur ?",
+     "Pourquoi les pôles sont-ils froids ?",
+     "Cite une donnée météorologique autre que la température.",
+     "Dans quelle zone climatique se trouve la France ?"
+    ],
+    "steps": [
+     "Rassemble des données sur une longue durée.",
+     "Calcule des moyennes.",
+     "Relie le climat à la latitude."
+    ],
+    "answers": [
+     "30 ans",
+     "presque verticaux",
+     "les rayons y arrivent rasants",
+     "la pression (ou le vent, la pluie)",
+     "la zone tempérée"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "L’érosion façonne les paysages",
+    "theory": "L’érosion est l’usure des roches par l’eau, le vent, le gel et les êtres vivants. Les roches sont d’abord altérées et fragmentées, puis les fragments (blocs, sables, argiles) sont transportés par les rivières, le vent ou les glaciers. L’érosion sculpte les paysages : vallées, gorges, falaises. Les activités humaines (déforestation) peuvent l’accélérer.",
+    "sample": "Le gel fait éclater les roches : l’eau qui s’infiltre dans les fissures gonfle en se transformant en glace.",
+    "worked": "La glace occupe un volume plus grand que l’eau liquide et agrandit les fissures.",
+    "exercises": [
+     "Définis l’érosion.",
+     "Cite quatre agents d’érosion.",
+     "Explique l’action du gel.",
+     "Quel agent transporte les sables vers la mer ?",
+     "Comment la déforestation accélère-t-elle l’érosion ?"
+    ],
+    "test": [
+     "Cite un agent d’érosion lié à l’air.",
+     "Pourquoi le gel fait-il éclater les roches ?",
+     "Quel agent transporte les sédiments vers la mer ?",
+     "Quelle forme de relief une rivière peut-elle creuser ?",
+     "Quel élément végétal retient le sol ?"
+    ],
+    "steps": [
+     "Identifie l’agent d’érosion.",
+     "Décris l’altération de la roche.",
+     "Explique le transport des fragments."
+    ],
+    "answers": [
+     "le vent",
+     "la glace occupe plus de volume que l’eau",
+     "les rivières",
+     "une vallée (ou des gorges)",
+     "les racines"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Sédimentation et roches sédimentaires",
+    "theory": "Les fragments transportés se déposent quand l’eau ralentit (lacs, mers, embouchures) : c’est la sédimentation. Les sédiments s’accumulent en couches horizontales, les plus anciennes en dessous. Avec le temps, ils se compactent et se cimentent pour former des roches sédimentaires : grès (sable), argile, calcaire (souvent formé de coquilles). Ces roches contiennent souvent des fossiles.",
+    "sample": "Dans une falaise, une couche de calcaire contenant des coquilles marines surmonte une couche de grès.",
+    "worked": "Le grès s’est déposé avant le calcaire, dans un milieu marin où vivaient ces animaux à coquille.",
+    "exercises": [
+     "Qu’est-ce que la sédimentation ?",
+     "Où se déposent les sédiments ?",
+     "Quelle couche est la plus ancienne ?",
+     "Comment un sable devient-il un grès ?",
+     "Que nous apprennent les fossiles d’une roche ?"
+    ],
+    "test": [
+     "Les sédiments se déposent-ils quand l’eau ralentit ?",
+     "La couche du dessous est-elle la plus ancienne ?",
+     "Le calcaire peut-il contenir des coquilles ?",
+     "De quoi est formé le grès ?",
+     "Les roches sédimentaires contiennent-elles des fossiles ?"
+    ],
+    "steps": [
+     "Repère les couches de la roche.",
+     "Applique le principe de superposition.",
+     "Utilise les fossiles pour retrouver le milieu de dépôt."
+    ],
+    "answers": [
+     "oui",
+     "oui",
+     "oui",
+     "de sable",
+     "oui, souvent"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Le cycle de l’eau",
+    "theory": "L’eau circule en permanence entre les océans, l’atmosphère et les continents : c’est le cycle de l’eau. Le Soleil fait évaporer l’eau des océans ; la vapeur se condense en nuages ; les précipitations tombent sur les continents ; l’eau ruisselle vers les rivières ou s’infiltre dans le sol jusqu’aux nappes souterraines, puis retourne à l’océan. Ce cycle participe à l’érosion et au transport des sédiments.",
+    "sample": "Une goutte d’eau évaporée de l’Atlantique peut tomber en pluie sur le Massif central, s’infiltrer, rejoindre une source puis la Loire.",
+    "worked": "L’eau parcourt tout le cycle : évaporation, condensation, précipitation, infiltration et écoulement.",
+    "exercises": [
+     "Cite les étapes du cycle de l’eau.",
+     "Quel est le moteur du cycle de l’eau ?",
+     "Distingue ruissellement et infiltration.",
+     "Qu’est-ce qu’une nappe souterraine ?",
+     "Comment le cycle de l’eau participe-t-il à l’érosion ?"
+    ],
+    "test": [
+     "Quelle source d’énergie fait évaporer l’eau ?",
+     "Comment se forment les nuages ?",
+     "Où peut aboutir l’eau infiltrée ?",
+     "Comment s’appelle l’eau qui s’écoule en surface ?",
+     "Où retourne finalement l’eau ?"
+    ],
+    "steps": [
+     "D’abord : Pars de l’océan.",
+     "Suis l’eau dans l’atmosphère puis sur les continents.",
+     "Ramène-la à l’océan."
+    ],
+    "answers": [
+     "le Soleil",
+     "par condensation de la vapeur",
+     "dans une nappe souterraine",
+     "le ruissellement",
+     "à l’océan"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Le sol, une ressource fragile",
+    "theory": "Le sol est la couche superficielle meuble qui recouvre les roches. Il se forme très lentement (environ 1 cm en 100 à 1 000 ans) par altération de la roche et décomposition de la matière organique par les êtres vivants du sol. Il est indispensable à l’agriculture. L’érosion, le tassement, la bétonisation et les pollutions le menacent.",
+    "sample": "Un champ labouré dans le sens de la pente perd plus de terre lors des orages qu’un champ couvert de végétation.",
+    "worked": "La végétation et ses racines protègent le sol de l’érosion par l’eau de pluie.",
+    "exercises": [
+     "Qu’est-ce que le sol ?",
+     "Combien de temps faut-il pour former 1 cm de sol ?",
+     "Qui participe à la formation du sol ?",
+     "Cite trois menaces pour les sols.",
+     "Comment protéger un sol de l’érosion ?"
+    ],
+    "test": [
+     "Le sol se forme-t-il rapidement ?",
+     "Les vers de terre participent-ils à la formation du sol ?",
+     "La végétation protège-t-elle le sol ?",
+     "La bétonisation menace-t-elle les sols ?",
+     "Le sol est-il indispensable à l’agriculture ?"
+    ],
+    "steps": [
+     "Décris les couches du sol.",
+     "Explique sa formation.",
+     "Propose des mesures de protection."
+    ],
+    "answers": [
+     "non, très lentement",
+     "oui",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "Les ressources en eau et les activités humaines",
+    "theory": "L’eau douce ne représente qu’environ 3 % de l’eau de la Terre, et une petite partie seulement est accessible (rivières, lacs, nappes). Les activités humaines (agriculture, industrie, usages domestiques) prélèvent cette eau et peuvent la polluer (nitrates, pesticides). Gérer durablement l’eau suppose d’économiser, de traiter les eaux usées et de protéger les nappes.",
+    "sample": "Un Français utilise environ 150 litres d’eau par jour : douche, toilettes, cuisine, lessive.",
+    "worked": "Une douche de 5 minutes au lieu d’un bain économise environ 100 litres.",
+    "exercises": [
+     "Quelle part de l’eau de la Terre est douce ?",
+     "Cite trois usages de l’eau.",
+     "Quels polluants menacent les nappes ?",
+     "Pourquoi traiter les eaux usées ?",
+     "Propose trois gestes pour économiser l’eau."
+    ],
+    "test": [
+     "Combien de litres d’eau par jour utilise un Français environ ?",
+     "L’eau douce représente-t-elle environ 3 % de l’eau de la Terre ?",
+     "Les nitrates peuvent-ils polluer les nappes ?",
+     "Une douche consomme-t-elle moins qu’un bain ?",
+     "L’agriculture prélève-t-elle de l’eau ?"
+    ],
+    "steps": [
+     "Estime ta consommation d’eau.",
+     "Identifie les usages les plus importants.",
+     "Propose des économies et des protections."
+    ],
+    "answers": [
+     "environ 150 litres",
+     "oui",
+     "oui",
+     "oui",
+     "oui"
+    ]
+   }
+  }
+ }
+}

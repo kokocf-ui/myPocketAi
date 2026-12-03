@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "3e",
+ "version": "bcead71b21ef6013e9c388232ddbc33df852783eeec7f1fcd48812612baf436f",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de sciences de la vie et de la Terre du cycle 4, arrêté du 9-11-2015 modifié par l’arrêté du 17-7-2020 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), classe de 3e selon les repères annuels de progression : génétique et hérédité, diversité et évolution du vivant, immunité, vaccination et antibiotiques, alimentation et énergie, changement climatique et ressources",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · SVT · 3e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Génétique et hérédité",
+   "keys": [
+    "eu-year-fr-lower-3e-l01",
+    "eu-year-fr-lower-3e-l02",
+    "eu-year-fr-lower-3e-l03",
+    "eu-year-fr-lower-3e-l04",
+    "eu-year-fr-lower-3e-l05",
+    "eu-year-fr-lower-3e-l06"
+   ]
+  },
+  {
+   "title": "Diversité et évolution du vivant",
+   "keys": [
+    "eu-year-fr-lower-3e-l07",
+    "eu-year-fr-lower-3e-l08",
+    "eu-year-fr-lower-3e-l09",
+    "eu-year-fr-lower-3e-l10",
+    "eu-year-fr-lower-3e-l11",
+    "eu-year-fr-lower-3e-l12"
+   ]
+  },
+  {
+   "title": "Immunité et santé",
+   "keys": [
+    "eu-year-fr-lower-3e-l13",
+    "eu-year-fr-lower-3e-l14",
+    "eu-year-fr-lower-3e-l15",
+    "eu-year-fr-lower-3e-l16",
+    "eu-year-fr-lower-3e-l17",
+    "eu-year-fr-lower-3e-l18"
+   ]
+  },
+  {
+   "title": "Énergie, climat et ressources",
+   "keys": [
+    "eu-year-fr-lower-3e-l19",
+    "eu-year-fr-lower-3e-l20",
+    "eu-year-fr-lower-3e-l21",
+    "eu-year-fr-lower-3e-l22",
+    "eu-year-fr-lower-3e-l23",
+    "eu-year-fr-lower-3e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-3e-l01": {
+   "fr": {
+    "title": "Caractères héréditaires et chromosomes",
+    "theory": "Chaque individu possède des caractères propres à l’espèce (deux yeux, un squelette) et des caractères individuels (groupe sanguin, couleur des yeux). Les caractères héréditaires sont transmis par les parents grâce aux chromosomes situés dans le noyau des cellules. L’être humain possède 46 chromosomes, groupés en 23 paires ; la 23e paire détermine le sexe : XX chez la femme, XY chez l’homme.",
+    "sample": "Le caryotype d’une personne montre 22 paires de chromosomes identiques deux à deux et une paire XY.",
+    "worked": "Ce caryotype appartient à un homme : 44 autosomes et les chromosomes sexuels X et Y.",
+    "exercises": [
+     "Distingue caractère spécifique et caractère individuel.",
+     "Où se trouvent les chromosomes ?",
+     "Combien de chromosomes possède l’être humain ?",
+     "Qu’est-ce qu’un caryotype ?",
+     "Quelle paire détermine le sexe ?"
+    ],
+    "test": [
+     "Combien de paires de chromosomes chez l’être humain ?",
+     "Dans quelle partie de la cellule se trouvent les chromosomes ?",
+     "Quelle paire de chromosomes possède une femme ?",
+     "Quelle paire de chromosomes possède un homme ?",
+     "Comment appelle-t-on la photographie classée des chromosomes ?"
+    ],
+    "steps": [
+     "Compte les chromosomes du caryotype.",
+     "Repère la paire sexuelle.",
+     "Conclus sur le sexe de la personne."
+    ],
+    "answers": [
+     "23 paires",
+     "dans le noyau",
+     "XX",
+     "XY",
+     "un caryotype"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l02": {
+   "fr": {
+    "title": "ADN, gènes et allèles",
+    "theory": "Chaque chromosome est formé d’une longue molécule d’ADN enroulée. Une portion d’ADN qui détermine un caractère est un gène ; il occupe une place précise sur un chromosome. Un gène peut exister sous différentes versions, les allèles : par exemple, le gène du groupe sanguin a les allèles A, B et O. Chaque individu possède deux allèles de chaque gène, un sur chaque chromosome de la paire.",
+    "sample": "Une personne qui possède les allèles A et O est de groupe A, car l’allèle A s’exprime et l’allèle O ne s’exprime pas.",
+    "worked": "L’allèle A est dominant sur O : il suffit d’un seul allèle A pour être de groupe A.",
+    "exercises": [
+     "Qu’est-ce que l’ADN ?",
+     "Définis un gène.",
+     "Définis un allèle.",
+     "Combien d’allèles d’un gène chaque individu possède-t-il ?",
+     "Quel groupe sanguin a une personne de génotype (O//O) ?"
+    ],
+    "test": [
+     "Quelle molécule forme les chromosomes ?",
+     "Comment appelle-t-on une portion d’ADN qui détermine un caractère ?",
+     "Comment appelle-t-on les versions d’un gène ?",
+     "Combien d’allèles de chaque gène possède un individu ?",
+     "Quel groupe sanguin pour les allèles A et O ?"
+    ],
+    "steps": [
+     "Identifie le gène concerné.",
+     "Relève les deux allèles.",
+     "Déduis le caractère exprimé."
+    ],
+    "answers": [
+     "l’ADN",
+     "un gène",
+     "des allèles",
+     "deux",
+     "le groupe A"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l03": {
+   "fr": {
+    "title": "La division cellulaire",
+    "theory": "L’organisme se développe à partir de la cellule-œuf par des divisions cellulaires successives, appelées mitoses. Avant chaque mitose, chaque chromosome est copié ; lors de la division, chaque cellule-fille reçoit exactement la même information génétique que la cellule-mère. Toutes les cellules d’un individu possèdent donc les mêmes 46 chromosomes.",
+    "sample": "Une cellule de peau qui se divise donne deux cellules de peau possédant chacune 46 chromosomes identiques.",
+    "worked": "La mitose conserve le nombre et l’information des chromosomes d’une génération de cellules à l’autre.",
+    "exercises": [
+     "Qu’est-ce que la mitose ?",
+     "Que se passe-t-il avant une mitose ?",
+     "Combien de chromosomes ont les cellules-filles ?",
+     "Pourquoi toutes nos cellules ont-elles la même information ?",
+     "Combien de cellules après 3 mitoses à partir d’une cellule ?"
+    ],
+    "test": [
+     "Comment s’appelle la division cellulaire qui conserve l’information ?",
+     "Combien de chromosomes a chaque cellule-fille humaine ?",
+     "Que fait chaque chromosome avant la division ?",
+     "À partir de quelle cellule se développe l’organisme ?",
+     "Combien de cellules après 3 divisions d’une seule cellule ?"
+    ],
+    "steps": [
+     "Pars de la cellule-mère.",
+     "Explique la copie des chromosomes.",
+     "Décris la répartition égale dans les cellules-filles."
+    ],
+    "answers": [
+     "la mitose",
+     "46",
+     "il est copié",
+     "la cellule-œuf",
+     "8"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l04": {
+   "fr": {
+    "title": "Gamètes, fécondation et diversité",
+    "theory": "Les gamètes (spermatozoïdes, ovules) ne contiennent que 23 chromosomes, un de chaque paire : ils sont produits par une division particulière, la méiose. Chaque gamète reçoit au hasard un chromosome de chaque paire, ce qui crée une immense diversité de gamètes. Lors de la fécondation, la cellule-œuf retrouve 46 chromosomes. Chaque enfant est donc unique (sauf les vrais jumeaux).",
+    "sample": "Un couple dont les deux parents sont A//O peut avoir des enfants de groupe A (A//A ou A//O) ou de groupe O (O//O).",
+    "worked": "Un tableau de croisement montre trois chances sur quatre d’avoir un enfant de groupe A et une sur quatre de groupe O.",
+    "exercises": [
+     "Combien de chromosomes contient un gamète ?",
+     "Décris le rôle de la méiose.",
+     "Pourquoi chaque gamète est-il différent ?",
+     "Construis le tableau de croisement de l’exemple.",
+     "Pourquoi les vrais jumeaux sont-ils identiques ?"
+    ],
+    "test": [
+     "Combien de chromosomes dans un gamète humain ?",
+     "Quelle division produit les gamètes ?",
+     "Combien de chromosomes dans la cellule-œuf ?",
+     "Quelle probabilité d’avoir un enfant O//O dans l’exemple ?",
+     "Quels enfants ont la même information génétique ?"
+    ],
+    "steps": [
+     "Écris les gamètes possibles de chaque parent.",
+     "Construis le tableau de croisement.",
+     "Calcule la probabilité de chaque groupe."
+    ],
+    "answers": [
+     "23",
+     "la méiose",
+     "46",
+     "une chance sur quatre",
+     "les vrais jumeaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l05": {
+   "fr": {
+    "title": "Mutations et maladies génétiques",
+    "theory": "Une mutation est une modification accidentelle de l’ADN. Elle peut créer un nouvel allèle. La plupart des mutations sont sans effet, certaines sont responsables de maladies génétiques comme la mucoviscidose, d’autres sont avantageuses. Des agents mutagènes augmentent la fréquence des mutations : rayons ultraviolets, tabac, certains produits chimiques.",
+    "sample": "Une exposition répétée au soleil sans protection augmente le risque de mutations dans les cellules de la peau et donc de cancer.",
+    "worked": "Les UV sont des agents mutagènes : se protéger avec crème, chapeau et ombre réduit le risque.",
+    "exercises": [
+     "Qu’est-ce qu’une mutation ?",
+     "Une mutation est-elle toujours néfaste ?",
+     "Cite une maladie génétique.",
+     "Cite trois agents mutagènes.",
+     "Comment se protéger des UV ?"
+    ],
+    "test": [
+     "Comment appelle-t-on une modification de l’ADN ?",
+     "Quelle maladie génétique touche les poumons ?",
+     "Quels rayons du soleil sont mutagènes ?",
+     "Que peut créer une mutation ?",
+     "Quel produit fumé est mutagène ?"
+    ],
+    "steps": [
+     "Identifie la modification de l’ADN.",
+     "Indique son effet possible.",
+     "Relie aux agents mutagènes et à la prévention."
+    ],
+    "answers": [
+     "une mutation",
+     "la mucoviscidose",
+     "les ultraviolets",
+     "un nouvel allèle",
+     "le tabac"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l06": {
+   "fr": {
+    "title": "Gènes et environnement",
+    "theory": "Les caractères d’un individu dépendent de ses gènes mais aussi de son environnement. La taille, par exemple, dépend de gènes et de l’alimentation. La couleur de la peau s’assombrit au soleil (bronzage). Deux vrais jumeaux, génétiquement identiques, peuvent présenter des différences s’ils vivent dans des milieux différents. Un même hortensia donne des fleurs bleues en sol acide et roses en sol calcaire.",
+    "sample": "Deux boutures d’un même hortensia plantées dans deux jardins différents donnent des fleurs de couleurs différentes.",
+    "worked": "Les deux plantes ont les mêmes gènes : la différence vient de l’environnement (acidité du sol).",
+    "exercises": [
+     "Cite un caractère influencé par l’environnement.",
+     "Explique l’exemple de l’hortensia.",
+     "Pourquoi les vrais jumeaux peuvent-ils différer ?",
+     "Le bronzage est-il héréditaire ?",
+     "Comment l’alimentation influence-t-elle la taille ?"
+    ],
+    "test": [
+     "Dans quel sol l’hortensia donne-t-il des fleurs bleues ?",
+     "Dans quel sol donne-t-il des fleurs roses ?",
+     "D’où vient la différence entre les deux boutures ?",
+     "Que déclenche le soleil sur la peau ?",
+     "Quels individus sont génétiquement identiques ?"
+    ],
+    "steps": [
+     "Compare des individus aux gènes identiques.",
+     "Repère les différences de milieu.",
+     "Conclus sur le rôle de l’environnement."
+    ],
+    "answers": [
+     "en sol acide",
+     "en sol calcaire",
+     "de l’environnement",
+     "le bronzage",
+     "les vrais jumeaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l07": {
+   "fr": {
+    "title": "La biodiversité change au cours du temps",
+    "theory": "La biodiversité est la diversité des écosystèmes, des espèces et des individus au sein des espèces. Les fossiles montrent que les espèces actuelles n’ont pas toujours existé et que beaucoup ont disparu. Au cours de l’histoire de la Terre, des crises biologiques ont fait disparaître de nombreuses espèces, comme celle de la fin du Crétacé il y a 66 millions d’années, qui a vu l’extinction des dinosaures non aviens.",
+    "sample": "Les ammonites, très abondantes dans les mers pendant 300 millions d’années, ont disparu lors de la crise de la fin du Crétacé.",
+    "worked": "Les fossiles d’ammonites permettent de dater les couches et témoignent de la crise biologique.",
+    "exercises": [
+     "Définis la biodiversité.",
+     "Que montrent les fossiles ?",
+     "Qu’est-ce qu’une crise biologique ?",
+     "Quand a eu lieu la crise de la fin du Crétacé ?",
+     "Cite deux groupes disparus lors de cette crise."
+    ],
+    "test": [
+     "Il y a combien de millions d’années a eu lieu la crise du Crétacé ?",
+     "Quel groupe marin a disparu à la fin du Crétacé ?",
+     "Quels témoins renseignent sur les espèces disparues ?",
+     "Cite les trois niveaux de la biodiversité.",
+     "Quels animaux actuels descendent des dinosaures ?"
+    ],
+    "steps": [
+     "Observe les fossiles de différentes époques.",
+     "Repère apparitions et disparitions.",
+     "Conclus sur l’évolution de la biodiversité."
+    ],
+    "answers": [
+     "66 millions d’années",
+     "les ammonites",
+     "les fossiles",
+     "écosystèmes, espèces, individus",
+     "les oiseaux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l08": {
+   "fr": {
+    "title": "Parentés et ancêtres communs",
+    "theory": "Les êtres vivants partagent des caractères hérités d’ancêtres communs. Plus deux espèces partagent de caractères, plus elles sont apparentées. Tous les vertébrés ont un squelette interne avec une colonne vertébrale ; les mammifères ont en plus des poils et des mamelles. L’être humain partage un ancêtre commun récent avec le chimpanzé, mais ne descend pas du chimpanzé.",
+    "sample": "L’humain et le chimpanzé partagent 98 % de leur ADN : ils ont un ancêtre commun qui vivait il y a environ 7 millions d’années.",
+    "worked": "Ce sont deux espèces cousines qui ont évolué séparément depuis cet ancêtre commun.",
+    "exercises": [
+     "Qu’est-ce qu’un ancêtre commun ?",
+     "Comment mesure-t-on la parenté ?",
+     "Quel caractère partagent tous les vertébrés ?",
+     "L’humain descend-il du chimpanzé ?",
+     "Construis un arbre de parenté : truite, chat, humain."
+    ],
+    "test": [
+     "Quel pourcentage d’ADN partagent humain et chimpanzé ?",
+     "Il y a combien de millions d’années vivait leur ancêtre commun ?",
+     "Quel caractère partagent tous les mammifères ?",
+     "Quelle structure caractérise les vertébrés ?",
+     "Quelle espèce est la plus proche de l’humain ?"
+    ],
+    "steps": [
+     "Relève les caractères partagés.",
+     "Regroupe les espèces selon ces caractères.",
+     "Place les ancêtres communs sur l’arbre."
+    ],
+    "answers": [
+     "98 %",
+     "environ 7 millions",
+     "des poils et des mamelles",
+     "la colonne vertébrale",
+     "le chimpanzé"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l09": {
+   "fr": {
+    "title": "La sélection naturelle",
+    "theory": "Au sein d’une population, les individus présentent des variations héréditaires. Dans un milieu donné, certains individus sont mieux adaptés : ils survivent mieux et ont plus de descendants, à qui ils transmettent leurs allèles. C’est la sélection naturelle, proposée par Charles Darwin en 1859. Avec le temps, la fréquence des allèles avantageux augmente dans la population.",
+    "sample": "En Angleterre, au XIXe siècle, la phalène du bouleau de forme sombre est devenue majoritaire dans les forêts noircies par la pollution, où elle était moins visible des oiseaux.",
+    "worked": "Les papillons sombres, mieux camouflés, survivaient davantage et transmettaient leur couleur.",
+    "exercises": [
+     "Qu’est-ce que la sélection naturelle ?",
+     "Qui l’a proposée et quand ?",
+     "Explique l’exemple de la phalène.",
+     "Pourquoi les variations doivent-elles être héréditaires ?",
+     "Qu’advient-il si le milieu change à nouveau ?"
+    ],
+    "test": [
+     "Quel savant a proposé la sélection naturelle ?",
+     "En quelle année a-t-il publié sa théorie ?",
+     "Quelle forme de phalène est devenue majoritaire en ville polluée ?",
+     "Quels prédateurs mangent les phalènes ?",
+     "Qu’augmente la sélection dans la population ?"
+    ],
+    "steps": [
+     "Repère la variation dans la population.",
+     "Identifie l’avantage dans le milieu.",
+     "Explique l’augmentation de la fréquence de l’allèle."
+    ],
+    "answers": [
+     "Charles Darwin",
+     "1859",
+     "la forme sombre",
+     "les oiseaux",
+     "la fréquence des allèles avantageux"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l10": {
+   "fr": {
+    "title": "Résistance aux antibiotiques et aux pesticides",
+    "theory": "La sélection naturelle s’observe aujourd’hui : lorsqu’on utilise un antibiotique, les rares bactéries naturellement résistantes survivent et se multiplient. La population devient résistante. De même, des insectes deviennent résistants aux insecticides. C’est pourquoi on doit utiliser les antibiotiques seulement quand ils sont nécessaires et suivre le traitement jusqu’au bout.",
+    "sample": "Sur 1 milliard de bactéries, 10 sont résistantes ; après l’antibiotique, seules ces 10 survivent et redonnent une population entière de bactéries résistantes.",
+    "worked": "L’antibiotique n’a pas créé la résistance, il a sélectionné les bactéries qui l’avaient déjà.",
+    "exercises": [
+     "Explique l’apparition d’une population résistante.",
+     "L’antibiotique crée-t-il la résistance ?",
+     "Pourquoi suivre le traitement jusqu’au bout ?",
+     "Les antibiotiques agissent-ils sur les virus ?",
+     "Cite un autre exemple de résistance."
+    ],
+    "test": [
+     "Combien de bactéries résistantes dans l’exemple ?",
+     "Les antibiotiques sont-ils efficaces contre les virus ?",
+     "Quel processus explique l’apparition des résistances ?",
+     "Quels êtres vivants deviennent résistants aux insecticides ?",
+     "Quand faut-il arrêter un traitement antibiotique ?"
+    ],
+    "steps": [
+     "Décris la population de départ.",
+     "Applique la sélection par l’antibiotique.",
+     "Conclus sur la population finale."
+    ],
+    "answers": [
+     "10",
+     "non",
+     "la sélection naturelle",
+     "des insectes",
+     "à la fin du traitement prescrit"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l11": {
+   "fr": {
+    "title": "La lignée humaine",
+    "theory": "L’espèce humaine actuelle, Homo sapiens, est apparue en Afrique il y a environ 300 000 ans. Elle appartient à une lignée qui a compté plusieurs espèces aujourd’hui disparues : Australopithèques (comme Lucy, 3,2 millions d’années), Homo erectus, Homo neanderthalensis. Néandertaliens et Homo sapiens ont coexisté en Europe et se sont parfois métissés.",
+    "sample": "Les Européens actuels possèdent environ 2 % d’ADN néandertalien.",
+    "worked": "Cette trace génétique prouve que les deux espèces se sont reproduites ensemble.",
+    "exercises": [
+     "Où et quand est apparu Homo sapiens ?",
+     "Qui est Lucy ?",
+     "Cite deux espèces humaines disparues.",
+     "Que prouve l’ADN néandertalien des Européens ?",
+     "Pourquoi parle-t-on de buisson plutôt que d’échelle ?"
+    ],
+    "test": [
+     "Sur quel continent est apparu Homo sapiens ?",
+     "Il y a combien d’années environ est-il apparu ?",
+     "Quel âge a le fossile de Lucy ?",
+     "Quel pourcentage d’ADN néandertalien chez les Européens ?",
+     "Quelle espèce humaine a coexisté avec Homo sapiens en Europe ?"
+    ],
+    "steps": [
+     "Situe les espèces sur une frise.",
+     "Repère les coexistences.",
+     "Conclus sur la diversité de la lignée humaine."
+    ],
+    "answers": [
+     "l’Afrique",
+     "environ 300 000 ans",
+     "3,2 millions d’années",
+     "environ 2 %",
+     "Homo neanderthalensis"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l12": {
+   "fr": {
+    "title": "Préserver la biodiversité",
+    "theory": "La biodiversité actuelle diminue rapidement à cause des activités humaines : destruction des habitats, surexploitation, pollution, espèces envahissantes, changement climatique. Certains scientifiques parlent d’une sixième crise d’extinction. Protéger la biodiversité passe par les aires protégées, la réduction des pesticides, la lutte contre le réchauffement et des choix de consommation responsables.",
+    "sample": "En 30 ans, la biomasse d’insectes volants a chuté d’environ 75 % dans des réserves naturelles allemandes.",
+    "worked": "Cette chute menace la pollinisation et les oiseaux insectivores qui dépendent des insectes.",
+    "exercises": [
+     "Cite cinq causes de la baisse de la biodiversité.",
+     "Qu’est-ce que la sixième extinction ?",
+     "Pourquoi la chute des insectes est-elle inquiétante ?",
+     "Cite deux mesures de protection.",
+     "Que peux-tu faire à ton échelle ?"
+    ],
+    "test": [
+     "De combien la biomasse d’insectes a-t-elle chuté en 30 ans ?",
+     "Quelle fonction écologique assurent de nombreux insectes ?",
+     "Quel nom donne-t-on à la crise actuelle ?",
+     "Comment appelle-t-on un espace naturel protégé ?",
+     "Cite une cause majeure de destruction des habitats."
+    ],
+    "steps": [
+     "Identifie la menace.",
+     "Mesure son effet sur la biodiversité.",
+     "Propose des mesures de protection."
+    ],
+    "answers": [
+     "environ 75 %",
+     "la pollinisation",
+     "la sixième extinction",
+     "une aire protégée",
+     "l’urbanisation (ou la déforestation)"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l13": {
+   "fr": {
+    "title": "Les défenses de l’organisme",
+    "theory": "L’organisme est protégé par des barrières naturelles : la peau, les muqueuses, les larmes, le mucus. Si des microorganismes franchissent ces barrières, une réaction inflammatoire se déclenche : rougeur, chaleur, gonflement, douleur. Des globules blancs, les phagocytes, se rendent sur place et ingèrent les microbes : c’est la phagocytose. Cette défense est rapide et non spécifique.",
+    "sample": "Après une écharde, le doigt devient rouge, chaud et gonflé ; un peu de pus se forme.",
+    "worked": "Le pus contient des phagocytes morts après avoir détruit les microbes : c’est la réaction inflammatoire.",
+    "exercises": [
+     "Cite trois barrières naturelles.",
+     "Cite les quatre signes de l’inflammation.",
+     "Qu’est-ce que la phagocytose ?",
+     "Explique la formation du pus.",
+     "Pourquoi parle-t-on de défense non spécifique ?"
+    ],
+    "test": [
+     "Quelle est la première barrière contre les microbes ?",
+     "Comment s’appellent les globules blancs qui ingèrent les microbes ?",
+     "Comment appelle-t-on l’ingestion des microbes ?",
+     "Que contient le pus ?",
+     "Cite un signe de la réaction inflammatoire."
+    ],
+    "steps": [
+     "Identifie la porte d’entrée.",
+     "Décris la réaction inflammatoire.",
+     "Explique la phagocytose."
+    ],
+    "answers": [
+     "la peau",
+     "les phagocytes",
+     "la phagocytose",
+     "des phagocytes morts",
+     "la rougeur (ou chaleur, gonflement, douleur)"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l14": {
+   "fr": {
+    "title": "Lymphocytes et anticorps",
+    "theory": "Si l’infection persiste, des globules blancs spécialisés, les lymphocytes, interviennent. Les lymphocytes B produisent des anticorps, molécules qui se fixent spécifiquement à un antigène (molécule propre au microbe) et neutralisent le microbe, facilitant sa phagocytose. Les lymphocytes T détruisent les cellules infectées par un virus. Cette réponse est spécifique et plus lente (quelques jours).",
+    "sample": "Un anticorps dirigé contre le virus de la rougeole ne reconnaît pas le virus de la grippe.",
+    "worked": "Les anticorps sont spécifiques : chacun reconnaît un antigène précis.",
+    "exercises": [
+     "Qu’est-ce qu’un lymphocyte ?",
+     "Quel est le rôle des anticorps ?",
+     "Qu’est-ce qu’un antigène ?",
+     "Quel est le rôle des lymphocytes T ?",
+     "Pourquoi parle-t-on de réponse spécifique ?"
+    ],
+    "test": [
+     "Quels lymphocytes produisent les anticorps ?",
+     "Quels lymphocytes détruisent les cellules infectées ?",
+     "Comment s’appelle la molécule du microbe reconnue par l’anticorps ?",
+     "Combien de temps prend la réponse spécifique ?",
+     "Un anticorps anti-rougeole reconnaît-il la grippe ?"
+    ],
+    "steps": [
+     "Identifie l’antigène.",
+     "Décris l’action des anticorps.",
+     "Décris l’action des lymphocytes T."
+    ],
+    "answers": [
+     "les lymphocytes B",
+     "les lymphocytes T",
+     "un antigène",
+     "quelques jours",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l15": {
+   "fr": {
+    "title": "La mémoire immunitaire et la vaccination",
+    "theory": "Après une première rencontre avec un microbe, l’organisme garde des lymphocytes mémoire. Lors d’une seconde rencontre, la réponse est plus rapide et plus forte : on est immunisé. La vaccination utilise ce principe : on injecte un microbe atténué, tué ou une partie de microbe, inoffensif, qui provoque la formation de lymphocytes mémoire. Quand une grande partie de la population est vaccinée, le microbe circule moins : c’est l’immunité collective.",
+    "sample": "Après la première injection, les anticorps apparaissent en 10 jours ; après un rappel, ils apparaissent en 2 jours et en quantité dix fois plus grande.",
+    "worked": "Le rappel active les lymphocytes mémoire : la réponse est plus rapide et plus forte.",
+    "exercises": [
+     "Qu’est-ce qu’un lymphocyte mémoire ?",
+     "Explique le principe de la vaccination.",
+     "Pourquoi fait-on des rappels ?",
+     "Qu’est-ce que l’immunité collective ?",
+     "Que contient un vaccin ?"
+    ],
+    "test": [
+     "Combien de jours pour produire des anticorps après la première injection ?",
+     "Combien de jours après le rappel ?",
+     "Quelles cellules gardent le souvenir du microbe ?",
+     "Comment appelle-t-on la protection d’une population vaccinée ?",
+     "Qui a mis au point le vaccin contre la rage en 1885 ?"
+    ],
+    "steps": [
+     "Compare la première et la seconde réponse.",
+     "Explique le rôle des lymphocytes mémoire.",
+     "Relie au principe du vaccin et du rappel."
+    ],
+    "answers": [
+     "10 jours",
+     "2 jours",
+     "les lymphocytes mémoire",
+     "l’immunité collective",
+     "Louis Pasteur"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l16": {
+   "fr": {
+    "title": "Antibiotiques et antiseptiques",
+    "theory": "Les antibiotiques sont des médicaments qui tuent les bactéries ou bloquent leur multiplication ; ils sont inefficaces contre les virus. Le premier, la pénicilline, a été découvert par Alexander Fleming en 1928. Les antiseptiques (alcool, Bétadine) détruisent les microbes à la surface de la peau. Utiliser les antibiotiques à mauvais escient favorise les bactéries résistantes.",
+    "sample": "Un rhume est causé par un virus : un antibiotique ne servirait à rien et favoriserait les résistances.",
+    "worked": "Les antibiotiques ne sont prescrits que pour les infections bactériennes.",
+    "exercises": [
+     "Qu’est-ce qu’un antibiotique ?",
+     "Qui a découvert la pénicilline ?",
+     "Distingue antibiotique et antiseptique.",
+     "Pourquoi ne pas prendre d’antibiotique contre un rhume ?",
+     "Qu’est-ce qu’une bactérie résistante ?"
+    ],
+    "test": [
+     "Quel savant a découvert la pénicilline ?",
+     "En quelle année ?",
+     "Contre quels microbes agissent les antibiotiques ?",
+     "Quel produit désinfecte une plaie ?",
+     "Quel type de microbe cause le rhume ?"
+    ],
+    "steps": [
+     "Identifie le type de microbe.",
+     "Choisis le traitement adapté.",
+     "Explique le risque de résistance."
+    ],
+    "answers": [
+     "Alexander Fleming",
+     "1928",
+     "contre les bactéries",
+     "un antiseptique",
+     "un virus"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l17": {
+   "fr": {
+    "title": "Le VIH et le système immunitaire",
+    "theory": "Le virus de l’immunodéficience humaine (VIH) infecte et détruit certains lymphocytes T. Sans traitement, le système immunitaire s’affaiblit et des maladies opportunistes apparaissent : c’est le sida. Le VIH se transmet par voie sexuelle, par le sang et de la mère à l’enfant. Le préservatif et le dépistage protègent ; les traitements antirétroviraux permettent aujourd’hui de vivre longtemps avec le virus.",
+    "sample": "Une personne séropositive sous traitement efficace ne transmet plus le virus par voie sexuelle.",
+    "worked": "Le traitement réduit la quantité de virus dans le sang à un niveau indétectable.",
+    "exercises": [
+     "Quelles cellules le VIH détruit-il ?",
+     "Qu’est-ce que le sida ?",
+     "Cite trois voies de transmission du VIH.",
+     "Comment se protéger du VIH ?",
+     "Que permettent les traitements antirétroviraux ?"
+    ],
+    "test": [
+     "Quels lymphocytes le VIH détruit-il ?",
+     "Quel moyen protège du VIH lors des rapports sexuels ?",
+     "Comment appelle-t-on une personne porteuse du VIH ?",
+     "Quels médicaments traitent le VIH ?",
+     "Que signifie la lettre I de VIH ?"
+    ],
+    "steps": [
+     "Identifie la cible du virus.",
+     "Explique l’affaiblissement immunitaire.",
+     "Propose les moyens de prévention."
+    ],
+    "answers": [
+     "les lymphocytes T",
+     "le préservatif",
+     "séropositive",
+     "les antirétroviraux",
+     "immunodéficience"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l18": {
+   "fr": {
+    "title": "Santé publique et recherche",
+    "theory": "La santé publique protège la population entière : vaccinations obligatoires (11 chez les enfants nés depuis 2018 en France), dépistages, campagnes d’information, surveillance des épidémies. La recherche médicale met au point de nouveaux vaccins et médicaments, testés lors d’essais cliniques. Les choix individuels (se faire vacciner) ont un effet collectif.",
+    "sample": "La variole, maladie mortelle, a été déclarée éradiquée en 1980 grâce à une vaccination mondiale.",
+    "worked": "C’est la première maladie humaine éradiquée par la vaccination.",
+    "exercises": [
+     "Qu’est-ce que la santé publique ?",
+     "Combien de vaccins sont obligatoires pour les enfants nés depuis 2018 ?",
+     "Qu’est-ce qu’un essai clinique ?",
+     "Explique comment la variole a été éradiquée.",
+     "Pourquoi un choix individuel a-t-il un effet collectif ?"
+    ],
+    "test": [
+     "Combien de vaccins obligatoires pour les enfants nés depuis 2018 ?",
+     "Quelle maladie a été éradiquée en 1980 ?",
+     "Comment appelle-t-on les tests de nouveaux médicaments sur des volontaires ?",
+     "Comment appelle-t-on la propagation rapide d’une maladie ?",
+     "Quel moyen a permis d’éradiquer la variole ?"
+    ],
+    "steps": [
+     "Identifie la mesure de santé publique.",
+     "Explique son effet sur la population.",
+     "Relie choix individuel et protection collective."
+    ],
+    "answers": [
+     "11",
+     "la variole",
+     "des essais cliniques",
+     "une épidémie",
+     "la vaccination"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l19": {
+   "fr": {
+    "title": "Les besoins énergétiques de l’organisme",
+    "theory": "L’organisme a besoin d’énergie pour fonctionner, même au repos. Cette énergie est apportée par les aliments (glucides, lipides, protides) et libérée dans les cellules par la respiration. Les besoins dépendent de l’âge, du sexe et de l’activité physique : environ 2 500 kcal par jour pour un adolescent actif. Un apport supérieur aux dépenses entraîne un stockage sous forme de graisses.",
+    "sample": "Un adolescent qui consomme 2 800 kcal et dépense 2 500 kcal par jour stocke l’excédent de 300 kcal.",
+    "worked": "Calcul : 2 800 − 2 500 = 300 kcal par jour, mis en réserve sous forme de graisses.",
+    "exercises": [
+     "Cite les trois grandes familles de nutriments énergétiques.",
+     "Où l’énergie est-elle libérée ?",
+     "De quoi dépendent les besoins énergétiques ?",
+     "Que devient un excès d’énergie ?",
+     "Calcule l’excédent de l’exemple sur une semaine."
+    ],
+    "test": [
+     "Combien de kcal par jour pour un adolescent actif environ ?",
+     "Quel excédent quotidien dans l’exemple ?",
+     "Sous quelle forme l’excès est-il stocké ?",
+     "Quel processus libère l’énergie dans les cellules ?",
+     "Quels nutriments sont les plus énergétiques par gramme ?"
+    ],
+    "steps": [
+     "Calcule les apports.",
+     "Calcule les dépenses.",
+     "Compare et conclus sur le bilan."
+    ],
+    "answers": [
+     "environ 2 500 kcal",
+     "300 kcal",
+     "des graisses",
+     "la respiration",
+     "les lipides"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l20": {
+   "fr": {
+    "title": "Une alimentation équilibrée et durable",
+    "theory": "Une alimentation équilibrée couvre les besoins sans excès : fruits et légumes (au moins 5 portions par jour), féculents, protéines, produits laitiers, peu de sucre, de sel et de gras. Le Nutri-Score aide à choisir. Une alimentation durable privilégie les produits de saison, locaux, moins transformés, et limite la viande, dont la production émet beaucoup de gaz à effet de serre.",
+    "sample": "Produire 1 kg de bœuf émet environ 30 fois plus de gaz à effet de serre que produire 1 kg de légumineuses.",
+    "worked": "Remplacer certains repas de viande par des lentilles réduit l’empreinte carbone de l’alimentation.",
+    "exercises": [
+     "Combien de portions de fruits et légumes par jour ?",
+     "À quoi sert le Nutri-Score ?",
+     "Qu’est-ce qu’une alimentation durable ?",
+     "Pourquoi limiter la viande ?",
+     "Compose un menu équilibré et durable."
+    ],
+    "test": [
+     "Combien de portions de fruits et légumes recommandées par jour ?",
+     "Quel logo note la qualité nutritionnelle ?",
+     "Quel aliment animal émet beaucoup de gaz à effet de serre ?",
+     "Cite une légumineuse.",
+     "Quels produits privilégier selon les saisons ?"
+    ],
+    "steps": [
+     "Fais le bilan d’un repas.",
+     "Vérifie l’équilibre nutritionnel.",
+     "Évalue son impact environnemental."
+    ],
+    "answers": [
+     "5",
+     "le Nutri-Score",
+     "le bœuf",
+     "les lentilles",
+     "les produits de saison"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l21": {
+   "fr": {
+    "title": "L’effet de serre et le changement climatique",
+    "theory": "L’effet de serre est un phénomène naturel : certains gaz de l’atmosphère (vapeur d’eau, CO₂, méthane) retiennent une partie de la chaleur émise par la Terre. Sans lui, la température moyenne serait de −18 °C au lieu de +15 °C. Depuis la révolution industrielle, les activités humaines (combustion du charbon, du pétrole, du gaz, élevage) ont augmenté la teneur en CO₂ de 280 à plus de 420 ppm, ce qui renforce l’effet de serre et réchauffe le climat.",
+    "sample": "La température moyenne mondiale a augmenté d’environ 1,2 °C depuis 1850.",
+    "worked": "Ce réchauffement est lié à l’augmentation des gaz à effet de serre émis par les activités humaines.",
+    "exercises": [
+     "Explique l’effet de serre naturel.",
+     "Cite trois gaz à effet de serre.",
+     "Quelle serait la température sans effet de serre ?",
+     "Comment a évolué la teneur en CO₂ ?",
+     "Cite deux activités humaines émettrices."
+    ],
+    "test": [
+     "Quelle serait la température moyenne sans effet de serre ?",
+     "Quelle est la température moyenne actuelle de la Terre ?",
+     "Quelle était la teneur en CO₂ avant l’industrie ?",
+     "De combien la température a-t-elle augmenté depuis 1850 ?",
+     "Quel gaz est émis par la combustion du pétrole ?"
+    ],
+    "steps": [
+     "Décris l’effet de serre naturel.",
+     "Repère l’augmentation des gaz à effet de serre.",
+     "Relie-la au réchauffement climatique."
+    ],
+    "answers": [
+     "−18 °C",
+     "+15 °C",
+     "280 ppm",
+     "environ 1,2 °C",
+     "le CO₂"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l22": {
+   "fr": {
+    "title": "Conséquences du réchauffement",
+    "theory": "Le réchauffement climatique provoque la fonte des glaciers et des calottes, l’élévation du niveau de la mer (environ 20 cm depuis 1900), l’augmentation des canicules, sécheresses et pluies intenses. Il modifie la répartition des espèces : certaines migrent vers le nord ou en altitude, d’autres disparaissent. Les risques pour les sociétés humaines augmentent (agriculture, santé, littoraux).",
+    "sample": "La mer de Glace, à Chamonix, a perdu plus de 100 mètres d’épaisseur depuis 1850.",
+    "worked": "La fonte des glaciers alpins est un indicateur visible du réchauffement climatique.",
+    "exercises": [
+     "Cite trois conséquences physiques du réchauffement.",
+     "Explique pourquoi le niveau de la mer monte.",
+     "Comment réagissent les espèces ?",
+     "Quels risques pour l’agriculture ?",
+     "Pourquoi les littoraux sont-ils menacés ?"
+    ],
+    "test": [
+     "De combien le niveau de la mer a-t-il monté depuis 1900 ?",
+     "Quel glacier de Chamonix est cité ?",
+     "Où migrent certaines espèces ?",
+     "Quels événements extrêmes deviennent plus fréquents ?",
+     "Combien de mètres d’épaisseur la mer de Glace a-t-elle perdus ?"
+    ],
+    "steps": [
+     "Identifie une conséquence du réchauffement.",
+     "Décris son effet sur les êtres vivants.",
+     "Évalue les risques pour les sociétés."
+    ],
+    "answers": [
+     "environ 20 cm",
+     "la mer de Glace",
+     "vers le nord ou en altitude",
+     "les canicules",
+     "plus de 100 mètres"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l23": {
+   "fr": {
+    "title": "Atténuer et s’adapter",
+    "theory": "Pour limiter le réchauffement, il faut réduire les émissions de gaz à effet de serre (atténuation) : économiser l’énergie, développer les énergies renouvelables, isoler les bâtiments, privilégier les transports doux, préserver les forêts et les sols qui stockent le carbone. Il faut aussi s’adapter aux changements : végétaliser les villes, gérer l’eau, choisir des cultures adaptées. L’accord de Paris (2015) vise à limiter le réchauffement bien en dessous de 2 °C.",
+    "sample": "Un trajet de 5 km fait à vélo plutôt qu’en voiture évite environ 1 kg de CO₂.",
+    "worked": "Les transports doux sont une mesure d’atténuation simple et efficace.",
+    "exercises": [
+     "Distingue atténuation et adaptation.",
+     "Cite trois mesures d’atténuation.",
+     "Cite deux mesures d’adaptation.",
+     "Quel est l’objectif de l’accord de Paris ?",
+     "Calcule le CO₂ évité en 20 trajets à vélo."
+    ],
+    "test": [
+     "En quelle année a été signé l’accord de Paris ?",
+     "Quel objectif de réchauffement fixe-t-il ?",
+     "Comment appelle-t-on la réduction des émissions ?",
+     "Combien de CO₂ évite un trajet de 5 km à vélo ?",
+     "Quels milieux naturels stockent le carbone ?"
+    ],
+    "steps": [
+     "Identifie la source d’émission.",
+     "Propose une mesure d’atténuation.",
+     "Propose une mesure d’adaptation."
+    ],
+    "answers": [
+     "2015",
+     "bien en dessous de 2 °C",
+     "l’atténuation",
+     "environ 1 kg",
+     "les forêts et les sols"
+    ]
+   }
+  },
+  "eu-year-fr-lower-3e-l24": {
+   "fr": {
+    "title": "Les ressources naturelles et leur gestion",
+    "theory": "Les ressources naturelles sont les matières et l’énergie que l’être humain tire de la Terre. Certaines sont renouvelables à l’échelle humaine (bois, eau, énergie solaire), d’autres non (pétrole, charbon, gaz, minerais), car elles se forment en millions d’années. Une gestion durable consiste à économiser, recycler et remplacer les ressources non renouvelables. Le pétrole s’est formé à partir de restes d’organismes marins enfouis.",
+    "sample": "Le recyclage d’une tonne d’aluminium économise environ 95 % de l’énergie nécessaire pour le produire à partir de minerai.",
+    "worked": "Recycler préserve les ressources minérales et réduit la consommation d’énergie.",
+    "exercises": [
+     "Distingue ressource renouvelable et non renouvelable.",
+     "Cite trois ressources non renouvelables.",
+     "Comment s’est formé le pétrole ?",
+     "Pourquoi recycler ?",
+     "Propose trois gestes de gestion durable."
+    ],
+    "test": [
+     "Quelle ressource fossile s’est formée à partir d’organismes marins ?",
+     "Quel pourcentage d’énergie économise le recyclage de l’aluminium ?",
+     "Le bois est-il une ressource renouvelable ou non ?",
+     "En combien de temps se forment les combustibles fossiles ?",
+     "Cite une énergie renouvelable."
+    ],
+    "steps": [
+     "Classe la ressource.",
+     "Évalue son temps de formation.",
+     "Propose une gestion durable."
+    ],
+    "answers": [
+     "le pétrole",
+     "environ 95 %",
+     "renouvelable",
+     "en millions d’années",
+     "l’énergie solaire"
+    ]
+   }
+  }
+ }
+}

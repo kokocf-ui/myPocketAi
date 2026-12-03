@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "4e",
+ "version": "7d16fa84843cb3323986b785a7ab055d93f618828f4189268e73ee0bf016f103",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de sciences de la vie et de la Terre du cycle 4, arrêté du 9-11-2015 modifié par l’arrêté du 17-7-2020 (BO n° 31 du 30 juillet 2020, NOR MENE2018714A), classe de 4e selon les repères annuels de progression : activité interne du globe, séismes et volcans, risques naturels, reproduction sexuée et asexuée, puberté et sexualité, système nerveux et comportements responsables",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · SVT · 4e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "La Terre, une planète active",
+   "keys": [
+    "eu-year-fr-lower-4e-l01",
+    "eu-year-fr-lower-4e-l02",
+    "eu-year-fr-lower-4e-l03",
+    "eu-year-fr-lower-4e-l04",
+    "eu-year-fr-lower-4e-l05",
+    "eu-year-fr-lower-4e-l06"
+   ]
+  },
+  {
+   "title": "Se reproduire",
+   "keys": [
+    "eu-year-fr-lower-4e-l07",
+    "eu-year-fr-lower-4e-l08",
+    "eu-year-fr-lower-4e-l09",
+    "eu-year-fr-lower-4e-l10",
+    "eu-year-fr-lower-4e-l11",
+    "eu-year-fr-lower-4e-l12"
+   ]
+  },
+  {
+   "title": "Le système nerveux",
+   "keys": [
+    "eu-year-fr-lower-4e-l13",
+    "eu-year-fr-lower-4e-l14",
+    "eu-year-fr-lower-4e-l15",
+    "eu-year-fr-lower-4e-l16",
+    "eu-year-fr-lower-4e-l17",
+    "eu-year-fr-lower-4e-l18"
+   ]
+  },
+  {
+   "title": "Microorganismes, environnement et santé",
+   "keys": [
+    "eu-year-fr-lower-4e-l19",
+    "eu-year-fr-lower-4e-l20",
+    "eu-year-fr-lower-4e-l21",
+    "eu-year-fr-lower-4e-l22",
+    "eu-year-fr-lower-4e-l23",
+    "eu-year-fr-lower-4e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-4e-l01": {
+   "fr": {
+    "title": "Les séismes",
+    "theory": "Un séisme est une vibration du sol provoquée par la rupture brutale de roches en profondeur, le long d’une faille. Le point de rupture est le foyer ; le point de la surface situé à la verticale est l’épicentre. Les ondes sismiques se propagent dans toutes les directions et sont enregistrées par des sismographes. La magnitude (échelle de Richter) mesure l’énergie libérée ; l’intensité mesure les dégâts observés.",
+    "sample": "Une règle en bois que l’on plie entre ses mains finit par casser brutalement en vibrant : c’est un modèle de la rupture d’une faille.",
+    "worked": "Les roches accumulent des contraintes, puis cèdent brutalement et libèrent de l’énergie sous forme de vibrations.",
+    "exercises": [
+     "Définis foyer et épicentre.",
+     "Qu’est-ce qu’une faille ?",
+     "Distingue magnitude et intensité.",
+     "Quel appareil enregistre les ondes sismiques ?",
+     "Explique le modèle de la règle qui casse."
+    ],
+    "test": [
+     "Comment s’appelle le point de rupture en profondeur ?",
+     "Comment s’appelle le point en surface au-dessus du foyer ?",
+     "Quelle échelle mesure l’énergie libérée ?",
+     "Quel appareil enregistre les séismes ?",
+     "Le long de quelle structure les roches cassent-elles ?"
+    ],
+    "steps": [
+     "Repère le foyer et l’épicentre.",
+     "Explique la rupture des roches.",
+     "Décris la propagation des ondes."
+    ],
+    "answers": [
+     "le foyer",
+     "l’épicentre",
+     "la magnitude (échelle de Richter)",
+     "le sismographe",
+     "une faille"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l02": {
+   "fr": {
+    "title": "Les volcans",
+    "theory": "Un volcan est un relief construit par l’accumulation de laves et de projections issues d’un magma. Le magma, roche fondue riche en gaz, remonte par une cheminée jusqu’au cratère. On distingue les éruptions effusives, avec des coulées de lave fluide (Piton de la Fournaise), et les éruptions explosives, avec un magma visqueux riche en gaz qui projette cendres et nuées ardentes (montagne Pelée, 1902).",
+    "sample": "En modélisant avec de la purée chaude : une purée liquide s’écoule doucement, une purée épaisse forme des bulles qui éclatent violemment.",
+    "worked": "La viscosité du magma détermine le type d’éruption : fluide = effusive, visqueux = explosive.",
+    "exercises": [
+     "Qu’est-ce qu’un magma ?",
+     "Décris le trajet du magma jusqu’à la surface.",
+     "Distingue éruption effusive et explosive.",
+     "Cite un volcan effusif français.",
+     "Qu’est-ce qu’une nuée ardente ?"
+    ],
+    "test": [
+     "Quel type d’éruption produit des coulées de lave fluide ?",
+     "Quel volcan de Martinique est entré en éruption en 1902 ?",
+     "Par quel conduit le magma remonte-t-il ?",
+     "Quelle propriété du magma détermine le type d’éruption ?",
+     "Sur quelle île se trouve le Piton de la Fournaise ?"
+    ],
+    "steps": [
+     "Observe le type de produits émis.",
+     "Relie-le à la viscosité du magma.",
+     "Classe l’éruption : effusive ou explosive."
+    ],
+    "answers": [
+     "une éruption effusive",
+     "la montagne Pelée",
+     "la cheminée",
+     "la viscosité",
+     "La Réunion"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l03": {
+   "fr": {
+    "title": "La tectonique des plaques",
+    "theory": "La surface de la Terre est découpée en une douzaine de plaques lithosphériques rigides qui se déplacent de quelques centimètres par an. Séismes et volcans se concentrent aux frontières des plaques. Aux dorsales océaniques, les plaques s’écartent et du nouveau plancher océanique se forme ; aux zones de subduction, une plaque océanique plonge sous une autre ; ailleurs, des plaques entrent en collision et forment des chaînes de montagnes.",
+    "sample": "L’Atlantique s’élargit d’environ 2,5 cm par an : en 100 ans, l’Europe et l’Amérique s’éloignent d’environ 2,5 mètres.",
+    "worked": "Calcul : 2,5 cm × 100 = 250 cm = 2,5 m ; le mouvement est lent mais continu.",
+    "exercises": [
+     "Qu’est-ce qu’une plaque lithosphérique ?",
+     "Où se concentrent séismes et volcans ?",
+     "Que se passe-t-il à une dorsale ?",
+     "Qu’est-ce qu’une subduction ?",
+     "Calcule l’écartement de l’Atlantique en 1 000 ans."
+    ],
+    "test": [
+     "Combien de grandes plaques environ ?",
+     "À quelle vitesse se déplacent les plaques ?",
+     "Comment s’appelle la zone où deux plaques s’écartent ?",
+     "Que forme une collision de plaques ?",
+     "De combien l’Atlantique s’élargit-il en 100 ans ?"
+    ],
+    "steps": [
+     "Repère la frontière de plaques sur la carte.",
+     "Identifie le mouvement (écartement, rapprochement).",
+     "Relie-le aux séismes et volcans observés."
+    ],
+    "answers": [
+     "une douzaine",
+     "quelques centimètres par an",
+     "une dorsale",
+     "une chaîne de montagnes",
+     "environ 2,5 m"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l04": {
+   "fr": {
+    "title": "Les risques naturels liés à la géologie",
+    "theory": "Un risque naturel combine un aléa (phénomène naturel possible : séisme, éruption, glissement de terrain) et des enjeux (populations, bâtiments, activités exposés). Le risque est élevé quand un aléa fort touche une zone densément peuplée. On réduit le risque par la surveillance (sismographes, observatoires volcanologiques), la prévention (constructions parasismiques, plans d’évacuation) et l’information de la population.",
+    "sample": "Un séisme de magnitude 7 dans un désert fait peu de dégâts ; le même séisme sous une grande ville peut faire des milliers de victimes.",
+    "worked": "L’aléa est identique mais les enjeux sont très différents : le risque dépend des deux.",
+    "exercises": [
+     "Définis aléa et enjeu.",
+     "Pourquoi le risque est-il plus grand en ville ?",
+     "Cite deux moyens de surveillance.",
+     "Qu’est-ce qu’une construction parasismique ?",
+     "Quels gestes adopter pendant un séisme ?"
+    ],
+    "test": [
+     "Comment appelle-t-on le phénomène naturel possible ?",
+     "Comment appelle-t-on ce qui est exposé au phénomène ?",
+     "Quel type de construction résiste aux séismes ?",
+     "Que surveille un observatoire volcanologique ?",
+     "Où s’abriter pendant un séisme à l’école ?"
+    ],
+    "steps": [
+     "D’abord : Identifie l’aléa.",
+     "Identifie les enjeux exposés.",
+     "Propose des mesures de surveillance et de prévention."
+    ],
+    "answers": [
+     "l’aléa",
+     "les enjeux",
+     "une construction parasismique",
+     "l’activité d’un volcan",
+     "sous une table solide"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l05": {
+   "fr": {
+    "title": "L’intérieur de la Terre",
+    "theory": "La Terre est formée de couches concentriques : la croûte (continentale ou océanique), le manteau et le noyau. La croûte et la partie supérieure rigide du manteau forment la lithosphère, qui repose sur l’asthénosphère, plus déformable. La chaleur interne de la Terre, issue notamment de la radioactivité des roches, entretient des mouvements lents dans le manteau qui entraînent les plaques.",
+    "sample": "La température augmente d’environ 3 °C tous les 100 mètres de profondeur dans la croûte : à 1 km, il fait environ 30 °C de plus qu’en surface.",
+    "worked": "Calcul : 1 000 m ÷ 100 m = 10 paliers ; 10 × 3 °C = 30 °C de plus qu’en surface.",
+    "exercises": [
+     "Cite les grandes couches de la Terre.",
+     "Qu’est-ce que la lithosphère ?",
+     "Sur quelle couche repose-t-elle ?",
+     "D’où vient la chaleur interne de la Terre ?",
+     "Calcule l’augmentation de température à 2 km."
+    ],
+    "test": [
+     "Quelle couche est au centre de la Terre ?",
+     "Comment s’appelle l’ensemble croûte et manteau supérieur rigide ?",
+     "De combien la température augmente-t-elle tous les 100 m ?",
+     "Quelle couche déformable se trouve sous la lithosphère ?",
+     "Quelle source produit une partie de la chaleur interne ?"
+    ],
+    "steps": [
+     "Nomme les couches de l’extérieur vers l’intérieur.",
+     "Distingue lithosphère et asthénosphère.",
+     "Relie chaleur interne et mouvement des plaques."
+    ],
+    "answers": [
+     "le noyau",
+     "la lithosphère",
+     "d’environ 3 °C",
+     "l’asthénosphère",
+     "la radioactivité des roches"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l06": {
+   "fr": {
+    "title": "Les roches magmatiques",
+    "theory": "Le refroidissement d’un magma donne des roches magmatiques. Refroidi rapidement en surface, il forme des roches volcaniques comme le basalte, à petits cristaux et verre. Refroidi lentement en profondeur, il forme des roches plutoniques comme le granite, entièrement cristallisées à gros cristaux visibles (quartz, feldspath, mica). La taille des cristaux renseigne sur la vitesse de refroidissement.",
+    "sample": "Le granite de Bretagne montre des cristaux de quelques millimètres ; le basalte d’Auvergne paraît sombre et homogène.",
+    "worked": "Le granite a refroidi lentement en profondeur, le basalte rapidement en surface.",
+    "exercises": [
+     "Comment se forme une roche magmatique ?",
+     "Distingue roche volcanique et roche plutonique.",
+     "Cite les minéraux du granite.",
+     "Pourquoi le basalte a-t-il de petits cristaux ?",
+     "Où trouve-t-on du granite en France ?"
+    ],
+    "test": [
+     "Quelle roche volcanique est sombre et à petits cristaux ?",
+     "Quelle roche plutonique contient du quartz et du mica ?",
+     "Où refroidit une roche plutonique ?",
+     "Que renseigne la taille des cristaux ?",
+     "Dans quelle région trouve-t-on du basalte en France ?"
+    ],
+    "steps": [
+     "Observe la taille des cristaux.",
+     "Déduis la vitesse de refroidissement.",
+     "Conclus sur le lieu de formation."
+    ],
+    "answers": [
+     "le basalte",
+     "le granite",
+     "en profondeur",
+     "la vitesse de refroidissement",
+     "l’Auvergne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l07": {
+   "fr": {
+    "title": "Reproduction sexuée et asexuée",
+    "theory": "La reproduction sexuée fait intervenir deux cellules reproductrices (gamètes) qui fusionnent lors de la fécondation : elle produit des individus tous différents. La reproduction asexuée (sans gamètes) produit à partir d’un seul individu des descendants identiques : bouturage, stolons du fraisier, bourgeonnement de l’hydre. Elle permet de coloniser rapidement un milieu.",
+    "sample": "Un fraisier forme des stolons qui s’enracinent et donnent de nouveaux fraisiers identiques au pied-mère.",
+    "worked": "Le fraisier se reproduit ici de façon asexuée : les nouveaux pieds sont des clones.",
+    "exercises": [
+     "Définis la reproduction sexuée.",
+     "Définis la reproduction asexuée.",
+     "Cite deux exemples de reproduction asexuée.",
+     "Quel avantage offre la reproduction asexuée ?",
+     "Pourquoi les enfants d’un couple sont-ils différents ?"
+    ],
+    "test": [
+     "Comment s’appellent les cellules reproductrices ?",
+     "Comment s’appelle la fusion de deux gamètes ?",
+     "Par quel organe le fraisier se multiplie-t-il ?",
+     "Comment sont les descendants issus de reproduction asexuée ?",
+     "Quel animal se multiplie par bourgeonnement ?"
+    ],
+    "steps": [
+     "Repère si des gamètes interviennent.",
+     "Compare les descendants aux parents.",
+     "Classe le mode de reproduction."
+    ],
+    "answers": [
+     "les gamètes",
+     "la fécondation",
+     "les stolons",
+     "identiques",
+     "l’hydre"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l08": {
+   "fr": {
+    "title": "La reproduction des plantes à fleurs",
+    "theory": "La fleur porte les organes reproducteurs : les étamines produisent le pollen (gamètes mâles), le pistil contient les ovules. La pollinisation transporte le pollen jusqu’au pistil, souvent grâce aux insectes ou au vent. Après la fécondation, l’ovule devient graine et le pistil devient fruit. La graine dispersée germe et donne une nouvelle plante.",
+    "sample": "Une abeille butine une fleur de cerisier et dépose du pollen sur le pistil d’une autre fleur : quelques semaines plus tard, une cerise se forme.",
+    "worked": "La pollinisation par l’abeille a permis la fécondation, puis la transformation du pistil en fruit.",
+    "exercises": [
+     "Cite les organes reproducteurs de la fleur.",
+     "Qu’est-ce que la pollinisation ?",
+     "Que devient l’ovule après fécondation ?",
+     "Que devient le pistil ?",
+     "Cite deux modes de dispersion des graines."
+    ],
+    "test": [
+     "Quel organe produit le pollen ?",
+     "Quel organe contient les ovules ?",
+     "Que devient l’ovule fécondé ?",
+     "Quel animal pollinise souvent les fleurs ?",
+     "Que devient le pistil après fécondation ?"
+    ],
+    "steps": [
+     "Repère étamines et pistil.",
+     "Décris la pollinisation.",
+     "Suis la transformation en fruit et graines."
+    ],
+    "answers": [
+     "les étamines",
+     "le pistil",
+     "une graine",
+     "l’abeille",
+     "un fruit"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l09": {
+   "fr": {
+    "title": "La puberté",
+    "theory": "La puberté est la période de transformation du corps qui rend l’être humain capable de se reproduire. Elle commence vers 10–12 ans chez les filles et 12–14 ans chez les garçons. Elle est déclenchée par des hormones : la testostérone, produite par les testicules, et les œstrogènes, produits par les ovaires. Les organes reproducteurs deviennent fonctionnels et les caractères sexuels secondaires apparaissent.",
+    "sample": "Chez les garçons : mue de la voix, pilosité, production de spermatozoïdes ; chez les filles : développement des seins, premières règles.",
+    "worked": "Ces transformations sont commandées par les hormones sexuelles et varient d’une personne à l’autre.",
+    "exercises": [
+     "Définis la puberté.",
+     "À quel âge commence-t-elle ?",
+     "Quelle hormone produisent les testicules ?",
+     "Quelle hormone produisent les ovaires ?",
+     "Cite deux caractères sexuels secondaires."
+    ],
+    "test": [
+     "Quelle hormone sexuelle masculine déclenche la puberté des garçons ?",
+     "Quelles hormones produisent les ovaires ?",
+     "Quel signe marque le début du fonctionnement des ovaires ?",
+     "Vers quel âge commence la puberté chez les filles ?",
+     "Que produisent les testicules à partir de la puberté ?"
+    ],
+    "steps": [
+     "Décris les transformations observées.",
+     "Identifie les hormones responsables.",
+     "Explique que le rythme varie selon les personnes."
+    ],
+    "answers": [
+     "la testostérone",
+     "les œstrogènes",
+     "les premières règles",
+     "vers 10–12 ans",
+     "des spermatozoïdes"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l10": {
+   "fr": {
+    "title": "Les appareils reproducteurs et le cycle",
+    "theory": "L’appareil reproducteur masculin comprend les testicules, qui produisent les spermatozoïdes en continu, les spermiductes et le pénis. L’appareil féminin comprend les ovaires, qui libèrent environ un ovule par cycle, les trompes, l’utérus et le vagin. Le cycle féminin dure environ 28 jours : l’ovulation a lieu vers le 14e jour ; sans fécondation, la muqueuse de l’utérus est éliminée lors des règles.",
+    "sample": "Si les règles commencent le 1er mars et que le cycle dure 28 jours, l’ovulation a lieu vers le 14 mars et les règles suivantes vers le 29 mars.",
+    "worked": "Calcul : 1 + 13 = 14 pour l’ovulation, 1 + 28 = 29 pour le cycle suivant.",
+    "exercises": [
+     "Cite les organes de l’appareil masculin.",
+     "Cite les organes de l’appareil féminin.",
+     "Quelle est la durée moyenne d’un cycle ?",
+     "Quand a lieu l’ovulation ?",
+     "Que sont les règles ?"
+    ],
+    "test": [
+     "Quel organe produit les spermatozoïdes ?",
+     "Quel organe libère un ovule ?",
+     "Combien de jours dure un cycle moyen ?",
+     "Vers quel jour a lieu l’ovulation ?",
+     "Dans quel organe se développe l’embryon ?"
+    ],
+    "steps": [
+     "Repère le premier jour des règles.",
+     "Situe l’ovulation au milieu du cycle.",
+     "Calcule la date du cycle suivant."
+    ],
+    "answers": [
+     "les testicules",
+     "l’ovaire",
+     "28 jours",
+     "vers le 14e jour",
+     "l’utérus"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l11": {
+   "fr": {
+    "title": "Fécondation, grossesse et naissance",
+    "theory": "Lors d’un rapport sexuel, les spermatozoïdes remontent jusqu’aux trompes ; si l’un d’eux rencontre un ovule, la fécondation forme une cellule-œuf. Celle-ci se divise et l’embryon s’implante dans l’utérus (nidation). Il devient fœtus vers 2 mois et se nourrit par le placenta et le cordon ombilical. La grossesse dure environ 9 mois. Alcool, tabac et drogues traversent le placenta et nuisent au fœtus.",
+    "sample": "Une femme enceinte qui boit de l’alcool expose son bébé au syndrome d’alcoolisation fœtale.",
+    "worked": "L’alcool passe par le placenta dans le sang du fœtus : zéro alcool pendant la grossesse.",
+    "exercises": [
+     "Où a lieu la fécondation ?",
+     "Qu’est-ce que la nidation ?",
+     "Quel est le rôle du placenta ?",
+     "Combien de temps dure une grossesse ?",
+     "Pourquoi éviter l’alcool pendant la grossesse ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la cellule issue de la fécondation ?",
+     "Dans quel organe a lieu la fécondation ?",
+     "Quel organe assure les échanges mère-fœtus ?",
+     "Combien de mois dure une grossesse ?",
+     "Quel nom porte l’embryon à partir de 2 mois ?"
+    ],
+    "steps": [
+     "Décris la rencontre des gamètes.",
+     "Suis le développement dans l’utérus.",
+     "Explique les échanges par le placenta."
+    ],
+    "answers": [
+     "la cellule-œuf",
+     "dans une trompe",
+     "le placenta",
+     "environ 9 mois",
+     "le fœtus"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l12": {
+   "fr": {
+    "title": "Sexualité, contraception et prévention",
+    "theory": "La sexualité implique le respect de soi et de l’autre, et le consentement de chacun. La contraception permet de choisir d’avoir un enfant ou non : le préservatif empêche la rencontre des gamètes et protège aussi des infections sexuellement transmissibles (IST) ; la pilule bloque l’ovulation. La contraception d’urgence peut être obtenue gratuitement en pharmacie. Les IST (VIH, chlamydia) se dépistent et certaines se préviennent par la vaccination (papillomavirus).",
+    "sample": "Le préservatif est le seul moyen de contraception qui protège aussi contre les IST.",
+    "worked": "C’est pourquoi on recommande le préservatif, même associé à un autre moyen de contraception.",
+    "exercises": [
+     "Pourquoi le consentement est-il indispensable ?",
+     "Comment agit le préservatif ?",
+     "Comment agit la pilule ?",
+     "Qu’est-ce qu’une IST ?",
+     "Quel vaccin protège contre certains cancers liés à une IST ?"
+    ],
+    "test": [
+     "Quel moyen protège à la fois des grossesses et des IST ?",
+     "Que bloque la pilule ?",
+     "Que signifie IST ?",
+     "Quel virus provoque le sida ?",
+     "Où obtenir une contraception d’urgence ?"
+    ],
+    "steps": [
+     "Identifie le moyen de contraception.",
+     "Explique son mode d’action.",
+     "Indique s’il protège des IST."
+    ],
+    "answers": [
+     "le préservatif",
+     "l’ovulation",
+     "infection sexuellement transmissible",
+     "le VIH",
+     "en pharmacie"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l13": {
+   "fr": {
+    "title": "Percevoir son environnement",
+    "theory": "Les organes des sens (œil, oreille, peau, langue, nez) contiennent des récepteurs sensoriels qui captent des stimulus (lumière, son, contact, substances chimiques). Ils transforment ces stimulus en messages nerveux, transportés par les nerfs sensitifs jusqu’au cerveau, qui les interprète : c’est la perception. Une même image peut être perçue différemment (illusions d’optique).",
+    "sample": "Lorsque la lumière entre dans l’œil, la rétine crée un message nerveux transmis par le nerf optique au cerveau.",
+    "worked": "C’est le cerveau, et non l’œil, qui construit l’image que nous percevons.",
+    "exercises": [
+     "Cite les cinq organes des sens.",
+     "Qu’est-ce qu’un récepteur sensoriel ?",
+     "Quel nerf relie l’œil au cerveau ?",
+     "Quel organe interprète les messages ?",
+     "Qu’est-ce qu’une illusion d’optique ?"
+    ],
+    "test": [
+     "Quel organe capte la lumière ?",
+     "Quel nerf transmet le message visuel ?",
+     "Quel organe interprète les messages nerveux ?",
+     "Quel stimulus capte l’oreille ?",
+     "Quelle partie de l’œil contient les récepteurs ?"
+    ],
+    "steps": [
+     "Identifie le stimulus.",
+     "Repère le récepteur et le nerf.",
+     "Explique le rôle du cerveau."
+    ],
+    "answers": [
+     "l’œil",
+     "le nerf optique",
+     "le cerveau",
+     "le son",
+     "la rétine"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l14": {
+   "fr": {
+    "title": "Commander un mouvement",
+    "theory": "Le mouvement volontaire est commandé par le cerveau : un message nerveux moteur part du cerveau, descend par la moelle épinière puis par un nerf moteur jusqu’au muscle, qui se contracte. Le muscle, attaché aux os par des tendons, fait bouger l’articulation. Les muscles fonctionnent par paires antagonistes : quand le biceps se contracte, le triceps se relâche.",
+    "sample": "Pour plier le bras : le biceps se contracte, raccourcit et tire sur l’avant-bras ; le triceps se relâche.",
+    "worked": "Pour tendre le bras, c’est l’inverse : le triceps se contracte et le biceps se relâche.",
+    "exercises": [
+     "Décris le trajet du message moteur.",
+     "Quel est le rôle de la moelle épinière ?",
+     "Qu’est-ce qu’un tendon ?",
+     "Explique le fonctionnement des muscles antagonistes.",
+     "Que se passe-t-il pour tendre le bras ?"
+    ],
+    "test": [
+     "Quel organe commande le mouvement volontaire ?",
+     "Quel muscle se contracte pour plier le bras ?",
+     "Qu’est-ce qui attache le muscle à l’os ?",
+     "Par quelle structure le message descend-il le long du dos ?",
+     "Quel muscle se contracte pour tendre le bras ?"
+    ],
+    "steps": [
+     "D’abord : Part du cerveau.",
+     "Suis le message par la moelle épinière et le nerf moteur.",
+     "Explique la contraction du muscle et le mouvement."
+    ],
+    "answers": [
+     "le cerveau",
+     "le biceps",
+     "le tendon",
+     "la moelle épinière",
+     "le triceps"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l15": {
+   "fr": {
+    "title": "Les neurones et les messages nerveux",
+    "theory": "Le système nerveux est formé de milliards de cellules nerveuses, les neurones. Un neurone possède un corps cellulaire et des prolongements, dont un long axone. Les neurones communiquent entre eux au niveau des synapses grâce à des substances chimiques, les neurotransmetteurs. Les messages nerveux circulent très vite : jusqu’à 100 mètres par seconde.",
+    "sample": "À 100 m/s, un message nerveux parcourt 1 mètre (du pied au cerveau environ) en 0,01 seconde.",
+    "worked": "Calcul : temps = distance ÷ vitesse = 1 m ÷ 100 m/s = 0,01 seconde, un centième de seconde.",
+    "exercises": [
+     "Qu’est-ce qu’un neurone ?",
+     "Qu’est-ce qu’un axone ?",
+     "Qu’est-ce qu’une synapse ?",
+     "Quel est le rôle des neurotransmetteurs ?",
+     "Calcule le temps pour parcourir 2 m à 100 m/s."
+    ],
+    "test": [
+     "Comment s’appellent les cellules nerveuses ?",
+     "Comment s’appelle le long prolongement du neurone ?",
+     "Où les neurones communiquent-ils ?",
+     "Quelle est la vitesse maximale d’un message nerveux ?",
+     "Quelles substances transmettent le message à la synapse ?"
+    ],
+    "steps": [
+     "Décris la structure du neurone.",
+     "Explique la communication à la synapse.",
+     "Calcule la durée de propagation."
+    ],
+    "answers": [
+     "les neurones",
+     "l’axone",
+     "à la synapse",
+     "environ 100 m/s",
+     "les neurotransmetteurs"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l16": {
+   "fr": {
+    "title": "Le réflexe",
+    "theory": "Un réflexe est une réaction involontaire, rapide et automatique à un stimulus. Par exemple, le réflexe rotulien : un coup sur le tendon sous la rotule fait se contracter le muscle de la cuisse. Le message part du récepteur, rejoint la moelle épinière qui renvoie directement un message moteur au muscle, sans passer par le cerveau. Les réflexes protègent l’organisme.",
+    "sample": "Quand on touche une plaque brûlante, la main se retire avant même qu’on ressente la douleur.",
+    "worked": "Le circuit passe par la moelle épinière ; la douleur, perçue par le cerveau, arrive juste après.",
+    "exercises": [
+     "Définis un réflexe.",
+     "Décris le réflexe rotulien.",
+     "Quel centre nerveux commande le réflexe ?",
+     "Pourquoi un réflexe est-il rapide ?",
+     "En quoi les réflexes protègent-ils ?"
+    ],
+    "test": [
+     "Quel centre nerveux commande un réflexe ?",
+     "Où tape-t-on pour le réflexe rotulien ?",
+     "Un réflexe est-il volontaire ou involontaire ?",
+     "Quel organe perçoit la douleur ?",
+     "Que fait la main au contact d’une plaque brûlante ?"
+    ],
+    "steps": [
+     "Identifie le stimulus.",
+     "Suis le message jusqu’à la moelle épinière et retour.",
+     "Explique la réponse du muscle."
+    ],
+    "answers": [
+     "la moelle épinière",
+     "sous la rotule",
+     "involontaire",
+     "le cerveau",
+     "elle se retire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l17": {
+   "fr": {
+    "title": "Drogues, écrans et cerveau",
+    "theory": "Certaines substances perturbent le fonctionnement des neurones : alcool, cannabis, nicotine. Elles modifient la transmission aux synapses, ralentissent les réflexes, altèrent la mémoire et peuvent entraîner une dépendance. Le cerveau des adolescents, encore en maturation jusqu’à 25 ans environ, y est particulièrement sensible. L’usage excessif des écrans perturbe aussi le sommeil et l’attention.",
+    "sample": "Avec de l’alcool dans le sang, le temps de réaction d’un conducteur augmente : il freine plus tard et parcourt plus de distance avant de s’arrêter.",
+    "worked": "L’alcool ralentit les messages nerveux et augmente le risque d’accident.",
+    "exercises": [
+     "Cite trois substances qui perturbent les neurones.",
+     "Où agissent-elles ?",
+     "Qu’est-ce qu’une dépendance ?",
+     "Jusqu’à quel âge le cerveau mûrit-il ?",
+     "Pourquoi l’alcool est-il dangereux au volant ?"
+    ],
+    "test": [
+     "Où les drogues perturbent-elles les messages ?",
+     "Jusqu’à quel âge environ le cerveau mûrit-il ?",
+     "Quelle substance du tabac rend dépendant ?",
+     "Que provoque l’alcool sur le temps de réaction ?",
+     "Que perturbe l’usage excessif des écrans le soir ?"
+    ],
+    "steps": [
+     "Identifie la substance.",
+     "Décris son effet sur le système nerveux.",
+     "Propose un comportement responsable."
+    ],
+    "answers": [
+     "aux synapses",
+     "environ 25 ans",
+     "la nicotine",
+     "il l’augmente",
+     "le sommeil"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l18": {
+   "fr": {
+    "title": "Le cerveau apprend",
+    "theory": "Le cerveau est plastique : les connexions entre neurones se renforcent quand on répète une action ou une leçon. Apprendre modifie physiquement le cerveau. La mémoire se consolide pendant le sommeil. Réviser à plusieurs reprises, espacer les révisions et dormir suffisamment favorisent l’apprentissage.",
+    "sample": "Un élève qui révise 15 minutes trois jours de suite retient mieux qu’en révisant 45 minutes la veille.",
+    "worked": "La répétition espacée renforce davantage les connexions entre neurones.",
+    "exercises": [
+     "Que signifie « le cerveau est plastique » ?",
+     "Pourquoi répéter aide-t-il à apprendre ?",
+     "Quel est le rôle du sommeil pour la mémoire ?",
+     "Qu’est-ce que la répétition espacée ?",
+     "Propose un planning de révision pour un contrôle."
+    ],
+    "test": [
+     "Quelle propriété permet au cerveau de changer ?",
+     "Pendant quelle période la mémoire se consolide-t-elle ?",
+     "Que renforce la répétition ?",
+     "Quelle méthode de révision est la plus efficace dans l’exemple ?",
+     "Combien de minutes au total dans les deux méthodes de l’exemple ?"
+    ],
+    "steps": [
+     "Planifie plusieurs courtes séances.",
+     "Espace-les sur plusieurs jours.",
+     "Dors suffisamment pour consolider."
+    ],
+    "answers": [
+     "la plasticité",
+     "pendant le sommeil",
+     "les connexions entre neurones",
+     "la répétition espacée",
+     "45 minutes"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l19": {
+   "fr": {
+    "title": "Le monde microbien",
+    "theory": "Les microorganismes (bactéries, levures, virus) sont invisibles à l’œil nu. Les bactéries sont des cellules sans noyau, de quelques micromètres ; les virus sont encore plus petits et ne peuvent se multiplier qu’à l’intérieur d’une cellule. La plupart sont inoffensifs ou utiles (fabrication du yaourt, du pain, décomposition), certains sont pathogènes et provoquent des maladies.",
+    "sample": "Les bactéries lactiques transforment le lait en yaourt ; les levures font lever la pâte à pain en produisant du CO₂.",
+    "worked": "Ces microorganismes sont utilisés par l’être humain depuis des milliers d’années.",
+    "exercises": [
+     "Cite trois types de microorganismes.",
+     "Distingue bactérie et virus.",
+     "Cite deux microorganismes utiles.",
+     "Qu’est-ce qu’un microorganisme pathogène ?",
+     "Quel instrument permet d’observer les bactéries ?"
+    ],
+    "test": [
+     "Quels microorganismes fabriquent le yaourt ?",
+     "Quel microorganisme fait lever le pain ?",
+     "Quel gaz produisent les levures ?",
+     "Où un virus se multiplie-t-il ?",
+     "Avec quel instrument observe-t-on les bactéries ?"
+    ],
+    "steps": [
+     "Identifie le microorganisme.",
+     "Précise s’il est utile ou pathogène.",
+     "Pour finir : Décris son action."
+    ],
+    "answers": [
+     "les bactéries lactiques",
+     "la levure",
+     "le CO₂",
+     "dans une cellule",
+     "le microscope"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l20": {
+   "fr": {
+    "title": "La contamination et l’hygiène",
+    "theory": "Les microorganismes pathogènes pénètrent dans l’organisme par une voie de contamination : plaie, voies respiratoires, aliments, contact. Ils se multiplient très vite : une bactérie peut se diviser toutes les 20 minutes. L’hygiène limite la contamination : lavage des mains, désinfection des plaies, conservation au froid des aliments, port du masque en cas de maladie respiratoire.",
+    "sample": "Une bactérie qui se divise toutes les 20 minutes donne 8 bactéries en 1 heure et plus de 260 000 en 6 heures.",
+    "worked": "Calcul : 3 divisions par heure donnent 2³ = 8 ; en 6 heures, 18 divisions donnent 2¹⁸ = 262 144.",
+    "exercises": [
+     "Cite trois voies de contamination.",
+     "Pourquoi les bactéries se multiplient-elles vite ?",
+     "Calcule le nombre de bactéries en 2 heures.",
+     "Cite trois gestes d’hygiène.",
+     "Pourquoi garder les aliments au froid ?"
+    ],
+    "test": [
+     "Combien de bactéries après 1 heure dans l’exemple ?",
+     "Toutes les combien de minutes la bactérie se divise-t-elle ?",
+     "Quel geste simple limite la transmission par les mains ?",
+     "Que faut-il faire d’une plaie ?",
+     "Pourquoi le froid conserve-t-il les aliments ?"
+    ],
+    "steps": [
+     "Identifie la voie de contamination.",
+     "Explique la multiplication des microbes.",
+     "Propose une mesure d’hygiène adaptée."
+    ],
+    "answers": [
+     "8",
+     "20 minutes",
+     "se laver les mains",
+     "la désinfecter",
+     "il ralentit la multiplication des microbes"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l21": {
+   "fr": {
+    "title": "Les microorganismes du sol",
+    "theory": "Le sol contient une immense diversité de microorganismes : bactéries et champignons y décomposent la matière organique (feuilles mortes, cadavres) en matière minérale réutilisable par les plantes. Ce sont des décomposeurs, indispensables au recyclage de la matière dans les écosystèmes. Une cuillère de sol peut contenir plus d’un milliard de bactéries.",
+    "sample": "Dans un composteur, les épluchures se transforment en terreau en quelques mois sous l’action des décomposeurs.",
+    "worked": "Les microorganismes recyclent la matière organique en éléments minéraux utilisables par les plantes.",
+    "exercises": [
+     "Qu’est-ce qu’un décomposeur ?",
+     "Cite deux groupes de décomposeurs.",
+     "Que deviennent les feuilles mortes ?",
+     "Pourquoi les décomposeurs sont-ils indispensables ?",
+     "Explique le fonctionnement d’un composteur."
+    ],
+    "test": [
+     "Comment appelle-t-on les êtres vivants qui recyclent la matière ?",
+     "Combien de bactéries environ dans une cuillère de sol ?",
+     "En quoi le compost transforme-t-il les épluchures ?",
+     "Quels organismes réutilisent la matière minérale ?",
+     "Cite un groupe de décomposeurs autre que les bactéries."
+    ],
+    "steps": [
+     "Identifie la matière organique de départ.",
+     "Décris l’action des décomposeurs.",
+     "Explique le retour de la matière minérale aux plantes."
+    ],
+    "answers": [
+     "les décomposeurs",
+     "plus d’un milliard",
+     "en terreau",
+     "les plantes",
+     "les champignons"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l22": {
+   "fr": {
+    "title": "Les écosystèmes et les activités humaines",
+    "theory": "Un écosystème est formé d’un milieu de vie et des êtres vivants qui y vivent et interagissent. Les activités humaines peuvent le modifier : agriculture intensive, urbanisation, pollution, introduction d’espèces exotiques envahissantes. Elles réduisent parfois la biodiversité. Des solutions existent : agroécologie, corridors écologiques (trames vertes et bleues), aires protégées.",
+    "sample": "Le frelon asiatique, introduit en France vers 2004, chasse les abeilles et menace les ruchers.",
+    "worked": "C’est une espèce exotique envahissante qui perturbe l’écosystème et l’apiculture.",
+    "exercises": [
+     "Définis un écosystème.",
+     "Cite trois activités humaines qui modifient les écosystèmes.",
+     "Qu’est-ce qu’une espèce envahissante ?",
+     "Qu’est-ce qu’une trame verte et bleue ?",
+     "Propose une solution pour protéger la biodiversité."
+    ],
+    "test": [
+     "Vers quelle année le frelon asiatique est-il arrivé en France ?",
+     "Quels insectes chasse-t-il ?",
+     "Comment appelle-t-on un passage permettant aux espèces de circuler ?",
+     "Comment appelle-t-on une agriculture respectueuse des écosystèmes ?",
+     "Que forme un milieu et ses êtres vivants ?"
+    ],
+    "steps": [
+     "Décris l’écosystème.",
+     "Identifie l’impact humain.",
+     "Propose une mesure de protection."
+    ],
+    "answers": [
+     "vers 2004",
+     "les abeilles",
+     "un corridor écologique",
+     "l’agroécologie",
+     "un écosystème"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l23": {
+   "fr": {
+    "title": "Exploiter un document scientifique",
+    "theory": "En SVT, on exploite des documents variés (graphiques, tableaux, cartes, photographies) : on identifie la source et le sujet, on relève des informations précises avec leurs unités, on les compare puis on en tire une conclusion qui répond au problème posé. On distingue ce qu’on observe (« je vois que ») de ce qu’on en déduit (« j’en conclus que »).",
+    "sample": "Carte des séismes mondiaux : je vois que les séismes se concentrent en longues bandes ; j’en conclus qu’ils marquent les frontières des plaques.",
+    "worked": "L’observation précise permet une déduction argumentée qui répond au problème.",
+    "exercises": [
+     "Quelles étapes pour exploiter un document ?",
+     "Distingue observation et déduction.",
+     "Exploite un graphique de température de ton choix.",
+     "Pourquoi relever les unités ?",
+     "Rédige une conclusion sur l’exemple."
+    ],
+    "test": [
+     "Par quelle formule commence une observation ?",
+     "Par quelle formule commence une déduction ?",
+     "Que faut-il identifier en premier dans un document ?",
+     "Où se concentrent les séismes sur la carte ?",
+     "Que doit faire la conclusion ?"
+    ],
+    "steps": [
+     "Identifie le document et le problème.",
+     "Relève des informations précises.",
+     "Déduis une conclusion qui répond au problème."
+    ],
+    "answers": [
+     "je vois que",
+     "j’en conclus que",
+     "la source et le sujet",
+     "en longues bandes",
+     "répondre au problème posé"
+    ]
+   }
+  },
+  "eu-year-fr-lower-4e-l24": {
+   "fr": {
+    "title": "Démarche expérimentale en SVT",
+    "theory": "La démarche expérimentale part d’un problème, propose une hypothèse, puis teste cette hypothèse par une expérience où l’on ne fait varier qu’un seul facteur, en comparant avec un témoin. On observe les résultats, on les interprète et on valide ou invalide l’hypothèse. On répète l’expérience pour s’assurer de sa fiabilité.",
+    "sample": "Problème : la levure a-t-elle besoin de sucre pour produire du CO₂ ? Tube A : levure + eau sucrée ; tube B (témoin) : levure + eau. Seul le tube A produit des bulles.",
+    "worked": "Seul le sucre varie : l’hypothèse « la levure a besoin de sucre » est validée.",
+    "exercises": [
+     "Cite les étapes de la démarche expérimentale.",
+     "Qu’est-ce qu’un témoin ?",
+     "Pourquoi ne faire varier qu’un seul facteur ?",
+     "Pourquoi répéter une expérience ?",
+     "Propose une expérience sur la germination."
+    ],
+    "test": [
+     "Quel tube est le témoin dans l’exemple ?",
+     "Quel facteur varie dans l’exemple ?",
+     "Quel tube produit des bulles ?",
+     "Combien de facteurs doit-on faire varier ?",
+     "L’hypothèse est-elle validée ou invalidée ?"
+    ],
+    "steps": [
+     "Formule le problème et une hypothèse.",
+     "Conçois une expérience avec un témoin et un seul facteur variable.",
+     "Interprète les résultats et conclus."
+    ],
+    "answers": [
+     "le tube B",
+     "le sucre",
+     "le tube A",
+     "un seul",
+     "validée"
+    ]
+   }
+  }
+ }
+}
