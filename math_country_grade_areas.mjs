@@ -82,9 +82,14 @@ export function mathCountryStudyYears({country,stage,years=[]}={}){
  // France: Licence de mathématiques (3 years, 180 ECTS, Sorbonne Université); selector years 1..3 -> pack grades uni-ba-1..3.
  if(code==='FR')return [1,2,3].map(n=>({id:String(n),ro:'Licence Mathématiques · L'+n,
   en:'Mathematics licence · L'+n,curriculumVerified:false,nationalYearVerified:false}));
- // Italy: Laurea in Matematica (Sapienza, classe L-01, 3 years); selector years 1..3 -> pack grades uni-ba-1..3.
- if(code==='IT')return [1,2,3].map(n=>({id:String(n),ro:'Laurea in Matematica · anno '+n,
-  en:'Mathematics bachelor · Year '+n,curriculumVerified:false,nationalYearVerified:false}));
+ // Italy: Laurea triennale in Matematica (classe L-35, 3 years) plus the first
+ // Laurea magistrale year (LM-40) as the advisory 4th year, so the advanced
+ // stage matches the ES/PT/PL shape (gradeLabel already handles anno 4 as
+ // LM-40 anno 1); selector years 1..4 -> pack grades univ-1..univ-4.
+ if(code==='IT')return [1,2,3,4].map(n=>({id:String(n),
+  ro:n<=3?'Laurea in Matematica · anno '+n:'Laurea magistrale in Matematica · anno 1',
+  en:n<=3?'Mathematics bachelor · Year '+n:'Mathematics master · Year 1',
+  curriculumVerified:false,nationalYearVerified:false}));
  // University years added for History/Geography (higher-education-year-N,
  // university-year-N, universitate-anul-N) are not mathematics programmes: keep the
  // mathematics selector years 1..N, which the decoupled university packs use.
