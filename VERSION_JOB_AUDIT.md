@@ -2,6 +2,20 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-03 — Educație „7 țări”: ES, PL, MD, GB-ENG complet (pachete naționale non-literatură, fără APK)
+
+- **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale, în limba națională de școlarizare, pentru fiecare materie non-literatură (Matematică, Istorie, Geografie, Informatică, Fizică, Chimie, Biologie) și an; un singur APK la final.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), commituri `bab574c` (ES), `9f0d561` (PL), `6a9a5bf` (MD), `8123ac4` (GB-ENG), toate push-uite pe ramura activă.
+- **Cod / conținut:**
+  - **Spania (ES) — 7 materii, 113 packs / 2712 lecții** (commit `bab574c`): Math, History, Geography, Computing, Physics, Chemistry, Biology; gradii P1–P6, ESO1–ESO4, B1–B2, uni-ba-1..3; surse RD 157/2022 LOMLOE + UNED. Wiring: math 77, history 62, geography 67, computing 52, physics 49, chemistry 48, biology 59.
+  - **Polonia (PL) — 7 materii, 105 packs / 2520 lecții** (commit `9f0d561`): gradii I–IV, V–VIII, L1–L4, uni-ba-1..3 (Licencjat); surse MEN podstawa programowa 2026 (Dz.U. 2026 poz. 378) + MEN szkolnictwo wyższe. Wiring: math 92, history 77, geography 82, computing 67, physics 64, chemistry 63, biology 74.
+  - **Moldova (MD) — 7 materii, 105 packs / 2520 lecții** (commit `6a9a5bf`), limba română: gradii primar 1–4, gimnaziu 5–9, liceu 10–12, Licență uni-ba-1..3; surse MECC/MEC curricula (edu.gov.md). Wiring: math 107, history 92, geography 97, computing 82, physics 79, chemistry 78, biology 89.
+  - **Marea Britanie / Anglia (GB-ENG) — 7 materii, 71 packs / 1704 lecții** (commit `8123ac4`), limba engleză: gradii Y1–Y13 (Math/History/Geography), Y1–Y11 (Computing, Key Stage 1–4), Y7–Y13 (Physics/Chemistry/Biology, de la Key Stage 3); surse National Curriculum for England (gov.uk) + QAA Subject Benchmark Statements. Wiring: math 120, history 105, geography 110, computing 93, physics 86, chemistry 85, biology 96.
+  - **Motor comun:** schema `mypocket-literature-authored/v2`, loader `{subject}`, renderer `education_national_subject_packs.mjs`, cititor comun `eduNationalShowMaterial`. Adăugat `GB-ENG`/`MD` în `SUBJECT_KNOWN` pentru toate 7 subiectele (GB-ENG deja în `LITERATURE_KNOWN`). Sursele se acordă în `scripts/national_pack_authoring/au/{cc}_{subject}_*.py`.
+  - **Reguli de build:** titluri unice per pack (wiring refuză duplicate); titluri <4 caractere refuzate (`pH`→`pH and equilibrium` etc.); lint CLEAN = doar `lessons 24`.
+- **Verificare:** toate 6 suite naționale PASS (`tests_{math,history,geography,computing,science}_national_packs.mjs` + `tests_education_teaching_years.mjs`); patch-urile adăugă MD și GB-ENG în `allowedByCountry`, `LANG`, `LABEL` regexurile și assertările de grade.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953). **Următorul pas:** AGENTS.md + jurnal, apoi merge, un singur APK, discuția Pregătire examene.
+
 ## 2026-12-03 — Educație „7 țări”: Franța completă (toate materiile), fără APK
 
 - **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale franceze, în franceză, pentru fiecare materie și an; un singur APK la final.
