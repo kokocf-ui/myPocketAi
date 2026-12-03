@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "0e8a2bbbcd22163e20fa77785309bfacafac31bc4248634a564f06397466e801",
+ "version": "550edde992fbdc1dd3a1325b3514a0d5a6e6054c05405c1777021012621713ec",
  "years": [
   {
    "country": "AD",
@@ -863,13 +863,39 @@
   {
    "country": "IT",
    "stage": "lower",
+   "grade": "M1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m1",
+     "version": "6bd194958fb419a530b0fda6d6bcb8291d98da05afd90481a5cee49c55734d85"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m2",
+     "version": "5bc49616963c71d9d04281a0b35aee17bb41f18ac10d39d2f2dc0c5e7e3f3870"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
    "grade": "M3",
    "languages": [
     {
      "lang": "it",
      "name": "Italiano",
      "file": "it-m3",
-     "version": "5eef0b6637bdee3c8f34a158d124d132d1e8cc7e2b2c250f1e33e1fddfb05cde"
+     "version": "3395ee657ba752f3c46efa98c884153b977112b5940cc4acfbbdd9c10ce4b7b0"
     }
    ]
   },

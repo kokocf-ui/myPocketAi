@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M1",
+ "version": "6bd194958fb419a530b0fda6d6bcb8291d98da05afd90481a5cee49c55734d85",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Nuove Indicazioni nazionali per il curricolo (D.M. 9 dicembre 2025, n. 221, GU 27-1-2026), in vigore dal 2026/27 per la classe prima della secondaria di primo grado: Italiano — centralità della grammatica (fonologia, ortografia, morfologia), lettura di testi narrativi e del patrimonio classico (mito ed epica), scrittura manuale e testuale, lessico; sequenza come nei libri di classe prima (antologia e grammatica)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Italiano · Classe prima secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Suoni, lettere e ortografia",
+   "keys": [
+    "eu-year-it-lower-m1-l01",
+    "eu-year-it-lower-m1-l02",
+    "eu-year-it-lower-m1-l03",
+    "eu-year-it-lower-m1-l04",
+    "eu-year-it-lower-m1-l05",
+    "eu-year-it-lower-m1-l06"
+   ]
+  },
+  {
+   "title": "Le parti del discorso",
+   "keys": [
+    "eu-year-it-lower-m1-l07",
+    "eu-year-it-lower-m1-l08",
+    "eu-year-it-lower-m1-l09",
+    "eu-year-it-lower-m1-l10",
+    "eu-year-it-lower-m1-l11",
+    "eu-year-it-lower-m1-l12"
+   ]
+  },
+  {
+   "title": "Mito ed epica classica",
+   "keys": [
+    "eu-year-it-lower-m1-l13",
+    "eu-year-it-lower-m1-l14",
+    "eu-year-it-lower-m1-l15",
+    "eu-year-it-lower-m1-l16",
+    "eu-year-it-lower-m1-l17",
+    "eu-year-it-lower-m1-l18"
+   ]
+  },
+  {
+   "title": "Leggere e scrivere testi",
+   "keys": [
+    "eu-year-it-lower-m1-l19",
+    "eu-year-it-lower-m1-l20",
+    "eu-year-it-lower-m1-l21",
+    "eu-year-it-lower-m1-l22",
+    "eu-year-it-lower-m1-l23",
+    "eu-year-it-lower-m1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m1-l01": {
+   "it": {
+    "title": "Fonemi, grafemi e alfabeto",
+    "theory": "Il fonema è il suono minimo di una lingua che distingue i significati (pane / cane); il grafema è il segno scritto che lo rappresenta. In italiano non c’è sempre corrispondenza perfetta: la lettera c rappresenta due fonemi (cane, cena) e il fonema /ʎ/ si scrive con tre lettere (gli). L’alfabeto italiano ha 21 lettere più 5 straniere (j, k, w, x, y).",
+    "sample": "In «chiave» ci sono sei lettere ma cinque fonemi: /k/ /j/ /a/ /v/ /e/; la h non corrisponde a nessun suono.",
+    "worked": "Conto le lettere c-h-i-a-v-e (sei) e i suoni che pronuncio: la h serve solo a dare il suono duro alla c, quindi i fonemi sono cinque.",
+    "exercises": [
+     "Quante lettere ha l’alfabeto italiano?",
+     "Elenca le cinque lettere straniere.",
+     "Quanti fonemi ha la parola «gnomo»?",
+     "Trova una coppia di parole che si distinguono per un solo fonema.",
+     "Perché la h non è un fonema?"
+    ],
+    "test": [
+     "Quanti fonemi ha «chiave»?",
+     "Quante lettere ha «chiave»?",
+     "Quante lettere conta l’alfabeto italiano senza le straniere?",
+     "Quale lettera non corrisponde a un suono in «chiave»?",
+     "Come si chiama il segno scritto che rappresenta un fonema?"
+    ],
+    "steps": [
+     "Pronuncia la parola lentamente.",
+     "Conta i suoni distinti.",
+     "Confronta con il numero di lettere."
+    ],
+    "answers": [
+     "cinque",
+     "sei",
+     "21",
+     "la h",
+     "grafema"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l02": {
+   "it": {
+    "title": "Vocali, consonanti, dittonghi, trittonghi e iato",
+    "theory": "Le vocali sono cinque lettere (a, e, i, o, u) ma sette suoni, perché e e o possono essere aperte o chiuse (pèsca, pésca). Il dittongo è l’unione di una vocale debole non accentata (i, u) con un’altra vocale nella stessa sillaba (pie-de). Il trittongo unisce tre vocali (miei). Lo iato separa due vocali in sillabe diverse (pa-u-ra, po-e-ta).",
+    "sample": "Piede contiene il dittongo «ie»; aiuole contiene il trittongo «iuo»; paura ha uno iato tra a e u.",
+    "worked": "In «pa-u-ra» la u è accentata e quindi forma sillaba da sola: le due vocali vicine sono separate, ed è uno iato.",
+    "exercises": [
+     "Dividi in sillabe «poeta».",
+     "Trova il dittongo in «fiume».",
+     "Trova il trittongo in «buoi».",
+     "Spiega la differenza tra pèsca e pésca.",
+     "Quanti suoni vocalici ha l’italiano?"
+    ],
+    "test": [
+     "Quale dittongo c’è in «piede»?",
+     "Come si divide «paura»?",
+     "Quale gruppo vocalico c’è in «miei»?",
+     "Quante sono le lettere vocali?",
+     "Come si chiamano due vocali vicine in sillabe diverse?"
+    ],
+    "steps": [
+     "Individua le vocali vicine.",
+     "Controlla dove cade l’accento.",
+     "Decidi se formano dittongo, trittongo o iato."
+    ],
+    "answers": [
+     "ie",
+     "pa-u-ra",
+     "un trittongo",
+     "cinque",
+     "iato"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l03": {
+   "it": {
+    "title": "La sillaba e l’accento",
+    "theory": "La sillaba è il gruppo di suoni pronunciati con una sola emissione di voce. Le parole si dividono in tronche (accento sull’ultima sillaba: città), piane (sulla penultima: casa), sdrucciole (sulla terzultima: tavolo) e bisdrucciole (sulla quartultima: telefonano). L’accento grafico è obbligatorio sulle parole tronche di più sillabe.",
+    "sample": "Virtù è tronca, montagna è piana, fragola è sdrucciola, raccontamelo è bisdrucciola.",
+    "worked": "In «fragola» la voce cade su «fra», la terzultima sillaba (fra-go-la): la parola è sdrucciola.",
+    "exercises": [
+     "Classifica «perché».",
+     "Classifica «albero».",
+     "Classifica «finestra».",
+     "Scrivi una parola bisdrucciola.",
+     "Dividi in sillabe «aiuola»."
+    ],
+    "test": [
+     "Che tipo di parola è «città»?",
+     "Che tipo di parola è «casa»?",
+     "Che tipo di parola è «tavolo»?",
+     "Su quale sillaba cade l’accento di una parola bisdrucciola?",
+     "Quando è obbligatorio l’accento grafico?"
+    ],
+    "steps": [
+     "Dividi la parola in sillabe.",
+     "Trova la sillaba accentata.",
+     "Contala partendo dalla fine."
+    ],
+    "answers": [
+     "tronca",
+     "piana",
+     "sdrucciola",
+     "sulla quartultima",
+     "sulle parole tronche di più sillabe"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l04": {
+   "it": {
+    "title": "Elisione, troncamento e monosillabi accentati",
+    "theory": "L’elisione è la caduta della vocale finale davanti a vocale, segnata dall’apostrofo (l’amico, dov’è). Il troncamento è la caduta di una vocale o sillaba finale senza apostrofo (buon anno, signor Rossi, qual è). Alcuni monosillabi si accentano per distinguerli da omografi: dà/da, è/e, là/la, lì/li, né/ne, sé/se, sì/si, tè/te.",
+    "sample": "Un buon amico mi dà sempre un consiglio: «Non bere né tè né caffè la sera».",
+    "worked": "«Buon» è troncamento senza apostrofo; «dà» (verbo) ha l’accento per distinguerlo da «da» (preposizione); «né» (congiunzione negativa) da «ne» (pronome).",
+    "exercises": [
+     "Correggi: «un’altro libro».",
+     "Correggi: «qual’è il problema?».",
+     "Completa con se o sé: «Pensa solo a ...».",
+     "Completa con ne o né: «Non voglio ... pane ... pasta».",
+     "Scrivi con elisione: «dove è»."
+    ],
+    "test": [
+     "È corretto «un altro» o «un’altro»?",
+     "Come si scrive correttamente «qual’è»?",
+     "Perché «dà» ha l’accento?",
+     "Quale forma si usa per il pronome: se o sé?",
+     "Come si scrive «dove è» con l’elisione?"
+    ],
+    "steps": [
+     "Guarda la parola che segue.",
+     "Distingui elisione e troncamento.",
+     "Controlla se il monosillabo va accentato."
+    ],
+    "answers": [
+     "un altro",
+     "qual è",
+     "per distinguerlo dalla preposizione da",
+     "sé",
+     "dov’è"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l05": {
+   "it": {
+    "title": "La punteggiatura",
+    "theory": "La punteggiatura organizza il testo e ne chiarisce il senso. Il punto chiude il periodo; la virgola separa elenchi, incisi e frasi; il punto e virgola indica una pausa più lunga della virgola; i due punti introducono spiegazioni, elenchi e discorsi diretti; le virgolette e la lineetta segnalano il discorso diretto.",
+    "sample": "Mangiamo, nonna! / Mangiamo nonna! La virgola cambia completamente il significato della frase.",
+    "worked": "Con la virgola «nonna» è la persona a cui ci si rivolge (vocativo); senza virgola sembra che nonna sia ciò che si mangia.",
+    "exercises": [
+     "Metti la punteggiatura: «Paolo disse vengo anch’io».",
+     "Usa il punto e virgola in una frase.",
+     "Usa i due punti per una spiegazione.",
+     "Trova l’inciso: «Roma, capitale d’Italia, è antichissima».",
+     "Scrivi una frase il cui senso cambia spostando una virgola."
+    ],
+    "test": [
+     "Che cosa cambia la virgola in «Mangiamo, nonna!»?",
+     "Quale segno indica una pausa più lunga della virgola?",
+     "Quale segno introduce una spiegazione?",
+     "Qual è l’inciso in «Roma, capitale d’Italia, è antichissima»?",
+     "Quale segno chiude un periodo?"
+    ],
+    "steps": [
+     "Leggi la frase ad alta voce.",
+     "Individua pause e incisi.",
+     "Scegli il segno più adatto."
+    ],
+    "answers": [
+     "il significato della frase",
+     "il punto e virgola",
+     "i due punti",
+     "capitale d’Italia",
+     "il punto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l06": {
+   "it": {
+    "title": "La scrittura manuale e la cura del testo",
+    "theory": "Le nuove Indicazioni valorizzano la scrittura manuale in corsivo anche nella secondaria: scrivere a mano aiuta a memorizzare e a organizzare il pensiero. Un testo curato ha margini, paragrafi con rientro, grafia leggibile, correzioni ordinate. Prima della bella copia si prepara una brutta copia.",
+    "sample": "Brutta copia: idee e frasi da migliorare. Bella copia: testo ordinato in corsivo, con paragrafi, titolo e margini regolari.",
+    "worked": "Il passaggio da brutta a bella copia permette di correggere errori e ripetizioni e di consegnare un testo ordinato e leggibile.",
+    "exercises": [
+     "Copia in corsivo una strofa di una poesia.",
+     "Che cosa scrivi nella brutta copia?",
+     "Perché la scrittura a mano aiuta a ricordare?",
+     "Come si segnala l’inizio di un paragrafo?",
+     "Ricopia in bella un tuo testo correggendo gli errori."
+    ],
+    "test": [
+     "Quale tipo di scrittura valorizzano le nuove Indicazioni?",
+     "Come si chiama la prima stesura di un testo?",
+     "Che cosa si consegna dopo la revisione?",
+     "Come inizia un paragrafo nella bella copia?",
+     "Che cosa aiuta a fare la scrittura a mano oltre a memorizzare?"
+    ],
+    "steps": [
+     "Scrivi la brutta copia.",
+     "Poi: Rileggi e correggi.",
+     "Ricopia in bella con grafia leggibile."
+    ],
+    "answers": [
+     "il corsivo",
+     "brutta copia",
+     "la bella copia",
+     "con un rientro",
+     "organizzare il pensiero"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l07": {
+   "it": {
+    "title": "Il nome",
+    "theory": "Il nome indica persone, animali, cose, idee. Si classifica per significato (comune/proprio, concreto/astratto, individuale/collettivo), per forma (primitivo, derivato, alterato, composto), per genere e numero. Alcuni nomi hanno il femminile con forma diversa (fratello/sorella: nomi indipendenti).",
+    "sample": "Lo sciame di api volava sopra il giardino del signor Bianchi.",
+    "worked": "Sciame: comune, concreto, collettivo, primitivo. Giardino: comune, concreto, individuale. Bianchi: proprio.",
+    "exercises": [
+     "Analizza il nome «coraggio».",
+     "Scrivi il femminile di «attore».",
+     "Scrivi un nome indipendente maschile e il suo femminile.",
+     "Forma un nome composto con «capo».",
+     "Classifica il nome «folla»."
+    ],
+    "test": [
+     "«Sciame» è individuale o collettivo?",
+     "«Bianchi» è comune o proprio?",
+     "Qual è il femminile di «fratello»?",
+     "Qual è il femminile di «attore»?",
+     "«Coraggio» è concreto o astratto?"
+    ],
+    "steps": [
+     "Prima: Individua il nome.",
+     "Classificalo per significato e forma.",
+     "Indica genere e numero."
+    ],
+    "answers": [
+     "collettivo",
+     "proprio",
+     "sorella",
+     "attrice",
+     "astratto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l08": {
+   "it": {
+    "title": "L’articolo e l’aggettivo",
+    "theory": "L’articolo determinativo (il, lo, la, i, gli, le) indica qualcosa di noto; l’indeterminativo (un, uno, una) qualcosa di generico; il partitivo (del, dello, della, dei, degli, delle) una quantità imprecisata. Gli aggettivi possono essere qualificativi o determinativi (possessivi, dimostrativi, indefiniti, numerali, interrogativi, esclamativi).",
+    "sample": "Ho comprato del pane e degli spinaci. Quale libro preferisci? Che bella giornata!",
+    "worked": "Del e degli sono articoli partitivi (una certa quantità); quale è aggettivo interrogativo; che è aggettivo esclamativo.",
+    "exercises": [
+     "Trova i partitivi: «Vorrei del latte e dei biscotti».",
+     "Scrivi un aggettivo esclamativo in una frase.",
+     "Classifica «nessun» in «nessun problema».",
+     "Scrivi l’articolo davanti a «psicologo».",
+     "Classifica «quanti» in «Quanti anni hai?»."
+    ],
+    "test": [
+     "Che tipo di articolo è «del» in «del pane»?",
+     "Che tipo di aggettivo è «quale» in «Quale libro preferisci?»?",
+     "Che tipo di aggettivo è «che» in «Che bella giornata!»?",
+     "Quale articolo va davanti a «psicologo»?",
+     "Che tipo di aggettivo è «nessun»?"
+    ],
+    "steps": [
+     "Individua l’articolo o l’aggettivo.",
+     "Chiediti che cosa indica.",
+     "Infine: Classificalo."
+    ],
+    "answers": [
+     "partitivo",
+     "interrogativo",
+     "esclamativo",
+     "lo",
+     "indefinito"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l09": {
+   "it": {
+    "title": "Il pronome",
+    "theory": "Il pronome sostituisce un nome o un’intera frase. Ci sono pronomi personali (io, me, mi, lui, lo, gli), possessivi (il mio), dimostrativi (questo, ciò), indefiniti (qualcuno, niente), relativi (che, cui, il quale), interrogativi ed esclamativi (chi?, che cosa?). Il pronome «gli» si usa per il maschile, «le» per il femminile.",
+    "sample": "Ho visto Marta e le ho dato il libro. Ho incontrato Luca e gli ho parlato.",
+    "worked": "Le sostituisce «a Marta» (femminile); gli sostituisce «a Luca» (maschile). Usare «gli» per una donna è un errore.",
+    "exercises": [
+     "Correggi: «Ho visto Anna e gli ho detto ciao».",
+     "Sostituisci con un pronome: «Do il quaderno a Paolo».",
+     "Trova il dimostrativo: «Ciò non è vero».",
+     "Scrivi una frase con un pronome indefinito.",
+     "Classifica «il tuo» in «Il mio zaino è rosso, il tuo è blu»."
+    ],
+    "test": [
+     "Quale pronome si usa per «a Marta»?",
+     "Quale pronome si usa per «a Luca»?",
+     "Che tipo di pronome è «ciò»?",
+     "Che tipo di pronome è «qualcuno»?",
+     "Che tipo di pronome è «il tuo» nella frase sugli zaini?"
+    ],
+    "steps": [
+     "Trova il nome sostituito.",
+     "Controlla genere e funzione.",
+     "Scegli il pronome corretto."
+    ],
+    "answers": [
+     "le",
+     "gli",
+     "dimostrativo",
+     "indefinito",
+     "possessivo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l10": {
+   "it": {
+    "title": "Il verbo: persona, numero, modo, tempo, forma",
+    "theory": "Il verbo è la parte variabile più ricca: cambia per persona (prima, seconda, terza), numero (singolare, plurale), modo (indicativo, congiuntivo, condizionale, imperativo, infinito, participio, gerundio), tempo e forma (attiva, passiva, riflessiva). Si distinguono verbi regolari, irregolari, ausiliari, servili (dovere, potere, volere) e fraseologici (stare per, cominciare a).",
+    "sample": "Devo studiare perché sto per avere una verifica.",
+    "worked": "«Devo» è servile e regge l’infinito «studiare»; «sto per avere» è fraseologico e indica un’azione imminente.",
+    "exercises": [
+     "Analizza «avremmo cantato».",
+     "Scrivi i tre verbi servili.",
+     "Scrivi una frase con un verbo fraseologico.",
+     "Coniuga «andare» al presente indicativo.",
+     "Analizza «siate»."
+    ],
+    "test": [
+     "Che tipo di verbo è «devo» in «Devo studiare»?",
+     "Che cosa indica «sto per avere»?",
+     "In quale modo è «avremmo cantato»?",
+     "Quali sono i verbi servili?",
+     "In quale modo è «siate»?"
+    ],
+    "steps": [
+     "Trova l’infinito del verbo.",
+     "Riconosci persona, numero, modo e tempo.",
+     "Indica forma e tipo."
+    ],
+    "answers": [
+     "servile",
+     "un’azione imminente",
+     "condizionale",
+     "dovere, potere, volere",
+     "congiuntivo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l11": {
+   "it": {
+    "title": "Le parti invariabili: avverbio, preposizione, congiunzione, interiezione",
+    "theory": "Le parti invariabili non cambiano forma. L’avverbio modifica verbi, aggettivi o altri avverbi (molto, bene, qui). La preposizione collega parole (di, a, da, in, con, su, per, tra, fra; sopra, dopo). La congiunzione collega parole o frasi (e, ma, perché). L’interiezione esprime emozioni (ahi!, evviva!, boh).",
+    "sample": "Evviva! Domani andremo in gita al lago, ma dobbiamo partire presto.",
+    "worked": "Evviva è interiezione; domani e presto sono avverbi; in e al sono preposizioni; ma è congiunzione.",
+    "exercises": [
+     "Trova l’interiezione: «Ahi, che male!».",
+     "Trova gli avverbi: «Corre velocemente e arriva subito».",
+     "Trova le preposizioni: «Vado da Luca con la bici».",
+     "Trova le congiunzioni: «Leggo o disegno, ma non dormo».",
+     "Scrivi tre interiezioni."
+    ],
+    "test": [
+     "Che parte del discorso è «evviva»?",
+     "Che parte del discorso è «domani»?",
+     "Che parte del discorso è «ma»?",
+     "Che parte del discorso è «in» in «in gita»?",
+     "Che parte del discorso è «presto»?"
+    ],
+    "steps": [
+     "Trova le parole che non cambiano forma.",
+     "Chiediti che funzione hanno.",
+     "Infine: Classificale."
+    ],
+    "answers": [
+     "interiezione",
+     "avverbio",
+     "congiunzione",
+     "preposizione",
+     "avverbio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l12": {
+   "it": {
+    "title": "L’analisi grammaticale",
+    "theory": "L’analisi grammaticale riconosce, parola per parola, la parte del discorso e le sue caratteristiche: per il nome genere, numero e tipo; per il verbo coniugazione, modo, tempo, persona e forma. È la base per capire come funziona la lingua e per scrivere correttamente.",
+    "sample": "«Il piccolo gatto dormiva.» Il: articolo determinativo maschile singolare. Piccolo: aggettivo qualificativo. Gatto: nome comune di animale. Dormiva: verbo dormire, terza coniugazione, indicativo imperfetto, terza persona singolare.",
+    "worked": "Ogni parola viene classificata con tutte le sue caratteristiche: si parte dalla parte del discorso e si aggiungono genere, numero, modo e tempo.",
+    "exercises": [
+     "Fai l’analisi grammaticale di «La mamma prepara una torta».",
+     "Analizza «velocemente».",
+     "Analizza «ci» in «Ci vediamo domani».",
+     "Analizza «avevano mangiato».",
+     "Analizza «questa» in «Questa casa è grande»."
+    ],
+    "test": [
+     "Che parte del discorso è «piccolo»?",
+     "In quale tempo è «dormiva»?",
+     "A quale coniugazione appartiene «dormire»?",
+     "Che articolo è «il»?",
+     "In quale persona è «dormiva»?"
+    ],
+    "steps": [
+     "Leggi tutta la frase.",
+     "Analizza ogni parola.",
+     "Indica tutte le caratteristiche."
+    ],
+    "answers": [
+     "aggettivo qualificativo",
+     "imperfetto",
+     "terza",
+     "determinativo",
+     "terza singolare"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l13": {
+   "it": {
+    "title": "Il mito: caratteristiche e funzioni",
+    "theory": "Il mito è un racconto tradizionale, nato oralmente, che spiega l’origine del mondo, dei fenomeni naturali, delle usanze e dei valori di un popolo. I protagonisti sono dei, semidei ed eroi; il tempo è indefinito e lontano. I miti greci e romani sono alla base della cultura europea.",
+    "sample": "Prometeo ruba il fuoco agli dei per donarlo agli uomini; Zeus lo punisce incatenandolo a una rupe.",
+    "worked": "Il mito spiega l’origine di una conquista umana fondamentale, il fuoco, e insegna il valore e il prezzo della conoscenza.",
+    "exercises": [
+     "Che cosa spiega il mito di Prometeo?",
+     "Quali sono i protagonisti dei miti?",
+     "Racconta un mito sull’origine di un fenomeno naturale.",
+     "Perché i miti sono importanti per la cultura europea?",
+     "Inventa un mito sull’origine dell’arcobaleno."
+    ],
+    "test": [
+     "Che cosa ruba Prometeo?",
+     "A chi dona il fuoco Prometeo?",
+     "Chi punisce Prometeo?",
+     "Come nasce il mito, oralmente o per iscritto?",
+     "Come viene punito Prometeo?"
+    ],
+    "steps": [
+     "Prima: Leggi il mito.",
+     "Individua che cosa spiega.",
+     "Riconosci personaggi e valori."
+    ],
+    "answers": [
+     "il fuoco",
+     "agli uomini",
+     "Zeus",
+     "oralmente",
+     "incatenato a una rupe"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l14": {
+   "it": {
+    "title": "L’epica e l’Iliade",
+    "theory": "L’epica narra in versi le imprese di eroi e popoli. L’Iliade, attribuita a Omero, racconta 51 giorni del decimo anno della guerra di Troia, a partire dall’ira di Achille, offeso da Agamennone. Personaggi principali: Achille, Ettore, Agamennone, Patroclo, Priamo. Il poema termina con i funerali di Ettore.",
+    "sample": "Achille, dopo la morte dell’amico Patroclo, torna a combattere e uccide Ettore; Priamo gli chiede il corpo del figlio e Achille, commosso, glielo restituisce.",
+    "worked": "L’episodio mostra l’evoluzione dell’ira di Achille: dalla vendetta alla pietà verso il padre del nemico.",
+    "exercises": [
+     "Chi è considerato l’autore dell’Iliade?",
+     "Qual è il tema iniziale dell’Iliade?",
+     "Chi uccide Patroclo?",
+     "Racconta l’incontro tra Achille e Priamo.",
+     "Quali valori esprime l’eroe epico?"
+    ],
+    "test": [
+     "Quanti giorni racconta l’Iliade?",
+     "In quale anno di guerra è ambientata l’Iliade?",
+     "Chi offende Achille?",
+     "Chi chiede ad Achille il corpo di Ettore?",
+     "Con quale evento termina l’Iliade?"
+    ],
+    "steps": [
+     "Colloca l’episodio nel poema.",
+     "Individua i personaggi.",
+     "Rifletti sui valori."
+    ],
+    "answers": [
+     "51",
+     "il decimo",
+     "Agamennone",
+     "Priamo",
+     "i funerali di Ettore"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l15": {
+   "it": {
+    "title": "L’Odissea",
+    "theory": "L’Odissea, anch’essa attribuita a Omero, racconta il ritorno di Ulisse (Odisseo) a Itaca dopo la guerra di Troia: un viaggio di dieci anni tra mostri, maghe e prove (Polifemo, Circe, le sirene). A Itaca lo attendono la moglie Penelope e il figlio Telemaco. Ulisse è l’eroe dell’astuzia.",
+    "sample": "Nella grotta di Polifemo, Ulisse dice di chiamarsi «Nessuno». Accecato, il ciclope grida ai compagni: «Nessuno mi fa del male!» e nessuno lo aiuta.",
+    "worked": "L’inganno del nome mostra l’astuzia di Ulisse: il nome «Nessuno» fa credere agli altri ciclopi che non ci sia alcun pericolo.",
+    "exercises": [
+     "Racconta l’inganno di Ulisse a Polifemo.",
+     "Come si chiama la moglie di Ulisse?",
+     "Quanto dura il viaggio di ritorno di Ulisse?",
+     "Come si salva Ulisse dal canto delle sirene?",
+     "Confronta Achille e Ulisse."
+    ],
+    "test": [
+     "Quale nome falso usa Ulisse?",
+     "Come si chiama il figlio di Ulisse?",
+     "Su quale isola regna Ulisse?",
+     "Chi è Polifemo?",
+     "Quale qualità caratterizza Ulisse?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Individua l’astuzia dell’eroe.",
+     "Collegalo alla struttura del poema."
+    ],
+    "answers": [
+     "Nessuno",
+     "Telemaco",
+     "Itaca",
+     "un ciclope",
+     "l’astuzia"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l16": {
+   "it": {
+    "title": "L’Eneide",
+    "theory": "L’Eneide, poema latino di Virgilio (I secolo a.C.), narra il viaggio di Enea, eroe troiano, che fugge da Troia in fiamme con il padre Anchise e il figlio Ascanio e giunge nel Lazio, dove i suoi discendenti fonderanno Roma. Enea è l’eroe della pietas: rispetto per gli dei, la famiglia e la patria.",
+    "sample": "Enea lascia Troia portando il padre sulle spalle e tenendo per mano il figlio: è l’immagine della pietas.",
+    "worked": "L’immagine rappresenta il rispetto per il passato (il padre) e la responsabilità verso il futuro (il figlio): i valori della pietas.",
+    "exercises": [
+     "Chi è l’autore dell’Eneide?",
+     "In quale lingua è scritta l’Eneide?",
+     "Che cosa significa pietas?",
+     "Racconta la fuga di Enea da Troia.",
+     "Perché l’Eneide era importante per i Romani?"
+    ],
+    "test": [
+     "Chi porta Enea sulle spalle?",
+     "Come si chiama il figlio di Enea?",
+     "In quale regione giunge Enea?",
+     "In quale secolo visse Virgilio?",
+     "Quale città fonderanno i discendenti di Enea?"
+    ],
+    "steps": [
+     "Colloca l’opera nel tempo.",
+     "Individua i valori dell’eroe.",
+     "Confronta con l’epica greca."
+    ],
+    "answers": [
+     "il padre Anchise",
+     "Ascanio",
+     "nel Lazio",
+     "nel I secolo a.C.",
+     "Roma"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l17": {
+   "it": {
+    "title": "Le caratteristiche dello stile epico",
+    "theory": "Lo stile epico ha tratti ricorrenti: l’invocazione alla Musa all’inizio, gli epiteti (Achille «piè veloce», Ulisse «dal multiforme ingegno»), le formule ripetute, le similitudini ampie tratte dalla natura e l’intervento degli dei nelle vicende umane. Questi elementi aiutavano gli aedi a ricordare e recitare i poemi.",
+    "sample": "«Cantami, o Diva, del pelìde Achille l’ira funesta» (Iliade, trad. Vincenzo Monti).",
+    "worked": "Il verso contiene l’invocazione alla Musa («o Diva») e il patronimico «pelìde», cioè figlio di Peleo: due tratti tipici dello stile epico.",
+    "exercises": [
+     "Che cos’è un epiteto?",
+     "Scrivi l’epiteto di Achille.",
+     "Perché nei poemi ci sono formule ripetute?",
+     "Chi erano gli aedi?",
+     "Trova una similitudine in un passo epico del libro."
+    ],
+    "test": [
+     "Chi viene invocata all’inizio dei poemi?",
+     "Che cosa significa «pelìde»?",
+     "Chi ha tradotto l’Iliade nel verso citato?",
+     "Quale epiteto ha Ulisse?",
+     "Come si chiamavano i cantori dei poemi?"
+    ],
+    "steps": [
+     "Leggi il passo epico.",
+     "Cerca invocazione, epiteti, formule e similitudini.",
+     "Spiega la loro funzione."
+    ],
+    "answers": [
+     "la Musa",
+     "figlio di Peleo",
+     "Vincenzo Monti",
+     "dal multiforme ingegno",
+     "aedi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l18": {
+   "it": {
+    "title": "Il latino per l’educazione linguistica: parole e radici",
+    "theory": "Le nuove Indicazioni propongono di avvicinare il latino per capire meglio l’italiano. Molte parole italiane conservano la radice latina: aqua → acqua, acquario, acquedotto; mater → madre, materno. Anche espressioni come «ad esempio», «ultimatum», «bonus» vengono dal latino.",
+    "sample": "Dal latino «manus» (mano) derivano manuale, manico, manovra, manoscritto.",
+    "worked": "Riconoscendo la radice man- si capisce che tutte queste parole hanno a che fare con la mano.",
+    "exercises": [
+     "Trova tre parole italiane derivate da «aqua».",
+     "Da quale parola latina deriva «padre»?",
+     "Che cosa significa «manoscritto»?",
+     "Trova parole italiane derivate da «terra».",
+     "Spiega l’espressione latina «ad esempio»."
+    ],
+    "test": [
+     "Che cosa significa «manus»?",
+     "Quale radice hanno «manuale» e «manico»?",
+     "Da quale parola latina deriva «madre»?",
+     "Da quale parola latina deriva «acquedotto»?",
+     "Che cosa significa «materno»?"
+    ],
+    "steps": [
+     "Individua la radice della parola.",
+     "Cerca la parola latina di origine.",
+     "Collega le parole della stessa famiglia."
+    ],
+    "answers": [
+     "mano",
+     "man-",
+     "mater",
+     "aqua",
+     "della madre"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l19": {
+   "it": {
+    "title": "La fiaba: le funzioni di Propp",
+    "theory": "Lo studioso russo Vladimir Propp individuò nelle fiabe 31 funzioni ricorrenti, cioè azioni tipiche: allontanamento, divieto, infrazione, danneggiamento, partenza dell’eroe, dono del mezzo magico, lotta, vittoria, ritorno, nozze. I personaggi hanno ruoli fissi: eroe, antagonista, aiutante, donatore, principessa.",
+    "sample": "In Cappuccetto Rosso: divieto (non lasciare il sentiero), infrazione (si ferma a parlare con il lupo), danneggiamento (il lupo mangia la nonna), salvataggio (il cacciatore).",
+    "worked": "Le azioni della fiaba corrispondono alle funzioni di Propp: divieto, infrazione, danneggiamento, rimedio.",
+    "exercises": [
+     "Quante funzioni individuò Propp?",
+     "Individua il divieto in una fiaba che conosci.",
+     "Chi è l’aiutante in Cappuccetto Rosso?",
+     "Scrivi una fiaba usando almeno cinque funzioni.",
+     "Qual è il ruolo del donatore?"
+    ],
+    "test": [
+     "Qual è il divieto in Cappuccetto Rosso?",
+     "Chi è l’antagonista in Cappuccetto Rosso?",
+     "Chi salva Cappuccetto Rosso?",
+     "Di quale nazionalità era Propp?",
+     "Con quale funzione finiscono spesso le fiabe?"
+    ],
+    "steps": [
+     "Prima: Leggi la fiaba.",
+     "Individua le azioni principali.",
+     "Associale alle funzioni di Propp."
+    ],
+    "answers": [
+     "non lasciare il sentiero",
+     "il lupo",
+     "il cacciatore",
+     "russa",
+     "le nozze"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l20": {
+   "it": {
+    "title": "Il racconto fantasy",
+    "theory": "Il fantasy ambienta storie in mondi immaginari con regole proprie, popolati da creature magiche (elfi, draghi, maghi). L’eroe, spesso giovane, compie una missione contro il male e cresce durante il viaggio. Autori celebri: J.R.R. Tolkien («Il Signore degli Anelli»), J.K. Rowling, e in Italia Licia Troisi.",
+    "sample": "Nel «Signore degli Anelli» lo hobbit Frodo deve distruggere l’Anello del potere nel fuoco del Monte Fato.",
+    "worked": "Ci sono un mondo immaginario (la Terra di Mezzo), creature magiche (hobbit, elfi), una missione contro il male (distruggere l’Anello).",
+    "exercises": [
+     "Quali sono gli elementi del fantasy?",
+     "Chi ha scritto «Il Signore degli Anelli»?",
+     "Inventa una creatura fantastica e descrivila.",
+     "Scrivi l’inizio di una missione fantasy.",
+     "Cita un’autrice italiana di fantasy."
+    ],
+    "test": [
+     "Chi è Frodo?",
+     "Che cosa deve distruggere Frodo?",
+     "Dove deve distruggere l’Anello?",
+     "Come si chiama il mondo del «Signore degli Anelli»?",
+     "Come cresce l’eroe del fantasy?"
+    ],
+    "steps": [
+     "Individua il mondo immaginario.",
+     "Riconosci eroe, missione e antagonista.",
+     "Segui la crescita del protagonista."
+    ],
+    "answers": [
+     "uno hobbit",
+     "l’Anello del potere",
+     "nel fuoco del Monte Fato",
+     "la Terra di Mezzo",
+     "durante il viaggio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l21": {
+   "it": {
+    "title": "Il testo descrittivo: persone, luoghi, animali",
+    "theory": "Descrivere una persona significa presentarne l’aspetto fisico (statura, viso, capelli, abbigliamento) e il carattere (comportamenti, gusti, sentimenti). Per un luogo si sceglie un ordine spaziale e si usano indicatori di luogo (a destra, in fondo). Si usano aggettivi precisi, similitudini e i cinque sensi.",
+    "sample": "Il nonno è alto e magro, ha i baffi bianchi come la neve e gli occhi furbi. È paziente e racconta storie bellissime.",
+    "worked": "Aspetto fisico: alto, magro, baffi, occhi. Carattere: paziente, buon narratore. Similitudine: bianchi come la neve.",
+    "exercises": [
+     "Descrivi un tuo familiare (aspetto e carattere).",
+     "Descrivi la tua camera con un ordine spaziale.",
+     "Elenca cinque indicatori di luogo.",
+     "Descrivi un animale usando tre sensi.",
+     "Trova la similitudine nella descrizione del nonno."
+    ],
+    "test": [
+     "Com’è fisicamente il nonno?",
+     "Di che colore sono i baffi del nonno?",
+     "Qual è il carattere del nonno?",
+     "Che cosa racconta il nonno?",
+     "Quale similitudine descrive i baffi?"
+    ],
+    "steps": [
+     "Osserva e raccogli informazioni.",
+     "Poi: Scegli un ordine.",
+     "Usa aggettivi e similitudini."
+    ],
+    "answers": [
+     "alto e magro",
+     "bianchi",
+     "paziente",
+     "storie bellissime",
+     "bianchi come la neve"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l22": {
+   "it": {
+    "title": "La poesia: suono e ritmo",
+    "theory": "La poesia lavora sul suono delle parole. Il verso si misura contando le sillabe metriche (endecasillabo: 11 sillabe; settenario: 7). Nel conteggio si applicano la sinalefe (fusione di vocali tra parole) e si considera l’accento finale. Rima, assonanza (stesse vocali finali) e consonanza (stesse consonanti) creano musicalità.",
+    "sample": "«Nel mezzo del cammin di nostra vita» (Dante) è un endecasillabo: nel-mez-zo-del-cam-min-di-no-stra-vi-ta.",
+    "worked": "Contando le sillabe si arriva a 11 con l’ultimo accento sulla decima sillaba (vi-): è il verso tipico della poesia italiana.",
+    "exercises": [
+     "Conta le sillabe di un verso a scelta.",
+     "Che cos’è la sinalefe?",
+     "Scrivi un verso di sette sillabe.",
+     "Trova un’assonanza tra «mare» e «sale».",
+     "Chi ha scritto «Nel mezzo del cammin di nostra vita»?"
+    ],
+    "test": [
+     "Quante sillabe ha un endecasillabo?",
+     "Chi è l’autore del verso citato?",
+     "Come si chiama la fusione di vocali tra parole?",
+     "Come si chiamano le stesse vocali finali senza rima perfetta?",
+     "Quante sillabe ha un settenario?"
+    ],
+    "steps": [
+     "Dividi il verso in sillabe.",
+     "Applica la sinalefe.",
+     "Conta fino all’ultimo accento più una sillaba."
+    ],
+    "answers": [
+     "undici",
+     "Dante Alighieri",
+     "sinalefe",
+     "assonanza",
+     "sette"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l23": {
+   "it": {
+    "title": "Il riassunto e la parafrasi",
+    "theory": "Il riassunto riduce un testo narrativo o informativo alle informazioni essenziali, in terza persona e senza discorso diretto. La parafrasi riscrive un testo poetico in prosa, rispettandone il significato e ricostruendo l’ordine normale delle parole. Entrambi richiedono una comprensione profonda del testo.",
+    "sample": "Verso: «Sempre caro mi fu quest’ermo colle» (Leopardi). Parafrasi: questo colle solitario mi è sempre stato caro.",
+    "worked": "Si riordina la frase (soggetto «quest’ermo colle», predicato «mi fu caro») e si spiegano le parole difficili: ermo significa solitario.",
+    "exercises": [
+     "Fai la parafrasi di due versi di una poesia studiata.",
+     "Riassumi in 50 parole il mito di Prometeo.",
+     "Cerca sul dizionario il significato di «colle».",
+     "Che differenza c’è tra riassunto e parafrasi?",
+     "Trasforma il discorso diretto in indiretto in un riassunto."
+    ],
+    "test": [
+     "Chi ha scritto «Sempre caro mi fu quest’ermo colle»?",
+     "Che cosa significa «ermo»?",
+     "In quale persona si scrive un riassunto?",
+     "Quale testo si trasforma con la parafrasi?",
+     "Che cosa si toglie dal riassunto?"
+    ],
+    "steps": [
+     "Leggi e comprendi il testo.",
+     "Individua le informazioni o riordina le parole.",
+     "Riscrivi con parole tue."
+    ],
+    "answers": [
+     "Giacomo Leopardi",
+     "solitario",
+     "in terza persona",
+     "il testo poetico",
+     "il discorso diretto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l24": {
+   "it": {
+    "title": "Il lessico: sinonimi, antonimi, iperonimi, iponimi",
+    "theory": "I sinonimi hanno significato simile (bello, grazioso), gli antonimi opposto (bello, brutto). L’iperonimo è una parola di significato più generale che comprende altre parole, dette iponimi: «fiore» è iperonimo di rosa, tulipano, margherita. Arricchire il lessico rende i testi più precisi e vari.",
+    "sample": "Fiore (iperonimo): rosa, giglio, viola (iponimi). Veicolo: auto, treno, bicicletta.",
+    "worked": "Fiore e veicolo sono parole generali che contengono le altre: sono iperonimi; rosa, giglio, auto, treno sono iponimi.",
+    "exercises": [
+     "Trova l’iperonimo di «cane, gatto, cavallo».",
+     "Scrivi tre iponimi di «frutta».",
+     "Scrivi un sinonimo di «arrabbiato».",
+     "Scrivi l’antonimo di «generoso».",
+     "Sostituisci «fare» con un verbo più preciso: «fare un disegno»."
+    ],
+    "test": [
+     "Qual è l’iperonimo di «rosa, giglio, viola»?",
+     "«Treno» è iperonimo o iponimo di «veicolo»?",
+     "Qual è l’antonimo di «bello»?",
+     "Qual è un sinonimo di «bello»?",
+     "Qual è l’iperonimo di «cane, gatto, cavallo»?"
+    ],
+    "steps": [
+     "Individua le parole.",
+     "Chiediti se una contiene le altre.",
+     "Scegli il termine più preciso."
+    ],
+    "answers": [
+     "fiore",
+     "iponimo",
+     "brutto",
+     "grazioso",
+     "animale"
+    ]
+   }
+  }
+ }
+}

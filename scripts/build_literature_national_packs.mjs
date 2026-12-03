@@ -79,7 +79,9 @@ const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8']
  // France: Français is taught from CP to Première (Terminale has no Français; EAF in 1re).
  'FR':{beginner:['CP','CE1','CE2','CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // Germany (Hessen G9 Deutsch 1-13; Bachelor Germanistik HF, Goethe-Universitaet Frankfurt, years 1..3).
- 'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
+ 'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // Italy: Italiano P1-P5, M1-M3 (Indicazioni 2012/2025), licei S1-S5 (DM 211/2010), Laurea L-10 Lettere (Sapienza) years 1..3.
+ 'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
 const KNOWN=SUBJECT==='literature'?LITERATURE_KNOWN:SUBJECT_KNOWN[SUBJECT];
 export function displayedYears(country,stage){
  return KNOWN[country]?.[stage]||worldwideSchoolYears(country,stage,SUBJECT==='literature'?'literature':'history').map(x=>String(x.id));
