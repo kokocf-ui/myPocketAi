@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de géographie du cycle 4 (BO n° 31 du 30 juillet 2020), classe de 5e : La question démographique et l’inégal développement ; Des ressources limitées, à gérer et à renouveler ; Prévenir les risques, s’adapter au changement global",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Géographie · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · La question démographique et l’inégal développement",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06",
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08"
+   ]
+  },
+  {
+   "title": "Thème 2 · Des ressources limitées, à gérer et à renouveler",
+   "keys": [
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12",
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · Prévenir les risques, s’adapter au changement global",
+   "keys": [
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18",
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "La croissance démographique mondiale",
+    "theory": "La population mondiale est passée de 2,5 milliards en 1950 à plus de 8 milliards aujourd’hui. Cette croissance s’explique par la baisse de la mortalité grâce aux progrès de la médecine et de l’alimentation, alors que la natalité est restée élevée dans de nombreux pays. On appelle ce processus la transition démographique.",
+    "sample": "Selon l’ONU, la population mondiale pourrait atteindre environ 9,7 milliards d’habitants en 2050.",
+    "worked": "La croissance ralentit, mais elle se poursuit, surtout en Afrique et en Asie du Sud : il faudra nourrir, loger et éduquer davantage de personnes.",
+    "exercises": [
+     "Décris l’évolution de la population depuis 1950.",
+     "Pourquoi la mortalité baisse-t-elle ?",
+     "Qu’est-ce que la transition démographique ?",
+     "Où la croissance est-elle la plus forte ?",
+     "Quels défis pose cette croissance ?"
+    ],
+    "test": [
+     "Combien d’habitants en 1950 ?",
+     "Combien d’habitants prévoit-on en 2050 ?",
+     "Quelle organisation fait ces prévisions ?",
+     "Comment appelle-t-on le passage d’une forte à une faible natalité ?",
+     "Quel continent a la croissance la plus forte ?"
+    ],
+    "steps": [
+     "Décris la croissance.",
+     "Explique ses causes.",
+     "Identifie ses défis."
+    ],
+    "answers": [
+     "2,5 milliards",
+     "environ 9,7 milliards",
+     "l’ONU",
+     "la transition démographique",
+     "l’Afrique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "Les étapes de la transition démographique",
+    "theory": "La transition démographique se déroule en plusieurs phases. D’abord, natalité et mortalité sont élevées. Puis la mortalité baisse alors que la natalité reste forte : la population augmente rapidement. Ensuite la natalité baisse à son tour. Enfin natalité et mortalité sont faibles : la croissance est lente, la population vieillit.",
+    "sample": "La France a commencé sa transition dès la fin du XVIIIe siècle ; le Niger est encore dans la deuxième phase.",
+    "worked": "Les pays n’en sont pas au même stade : cela explique les différences de croissance et de structure par âge entre eux.",
+    "exercises": [
+     "Décris les phases de la transition.",
+     "Pendant quelle phase la population croît-elle le plus ?",
+     "Pourquoi la natalité finit-elle par baisser ?",
+     "Où en est la France ?",
+     "Où en est le Niger ?"
+    ],
+    "test": [
+     "Que baisse en premier dans la transition ?",
+     "Quand la France commence-t-elle sa transition ?",
+     "Quel pays africain est encore dans la deuxième phase ?",
+     "Que se passe-t-il à la fin de la transition ?",
+     "Qu’est-ce que le taux de natalité ?"
+    ],
+    "steps": [
+     "Identifie les phases.",
+     "Ensuite : Situe des pays.",
+     "Explique les conséquences."
+    ],
+    "answers": [
+     "la mortalité",
+     "à la fin du XVIIIe siècle",
+     "le Niger",
+     "la population vieillit",
+     "le nombre de naissances pour 1 000 habitants"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Croissance démographique et développement : la Chine et l’Inde",
+    "theory": "La Chine et l’Inde ont chacune plus de 1,4 milliard d’habitants. La Chine a mené une politique de l’enfant unique (1979–2015) qui a freiné sa croissance mais fait vieillir sa population. L’Inde, devenue le pays le plus peuplé en 2023, a une population jeune qui représente un atout et un défi pour l’emploi et l’éducation.",
+    "sample": "En Chine, la politique de l’enfant unique a entraîné un déséquilibre entre garçons et filles.",
+    "worked": "Aujourd’hui, la population active diminue et le pays doit financer les retraites d’une population âgée de plus en plus nombreuse.",
+    "exercises": [
+     "Compare la population de la Chine et de l’Inde.",
+     "Qu’est-ce que la politique de l’enfant unique ?",
+     "Quelles conséquences a-t-elle eues ?",
+     "Pourquoi l’Inde a-t-elle une population jeune ?",
+     "Est-ce un atout ou un défi ?"
+    ],
+    "test": [
+     "Quel pays est le plus peuplé depuis 2023 ?",
+     "Quelle politique la Chine a-t-elle menée ?",
+     "De quand à quand ?",
+     "Quelle conséquence sur la structure par âge ?",
+     "Quel déséquilibre est apparu en Chine ?"
+    ],
+    "steps": [
+     "Compare les deux pays.",
+     "Analyse les politiques.",
+     "Pour finir : Évalue les enjeux."
+    ],
+    "answers": [
+     "l’Inde",
+     "la politique de l’enfant unique",
+     "de 1979 à 2015",
+     "le vieillissement",
+     "plus de garçons que de filles"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "La répartition de la richesse dans le monde",
+    "theory": "La richesse est très inégalement répartie. On mesure le développement par le PIB par habitant et par l’Indice de développement humain (IDH), qui combine revenu, espérance de vie et éducation. Les pays du Nord (Amérique du Nord, Europe, Japon) sont riches ; de nombreux pays d’Afrique subsaharienne sont pauvres. Les pays émergents (Chine, Brésil) progressent.",
+    "sample": "L’IDH de la Norvège dépasse 0,96 ; celui du Soudan du Sud est inférieur à 0,4.",
+    "worked": "Un Norvégien vit en moyenne plus de 80 ans et fait de longues études ; au Soudan du Sud, l’espérance de vie est d’environ 55 ans.",
+    "exercises": [
+     "Qu’est-ce que le PIB par habitant ?",
+     "Que mesure l’IDH ?",
+     "Où se trouvent les pays les plus riches ?",
+     "Qu’est-ce qu’un pays émergent ?",
+     "Compare la Norvège et le Soudan du Sud."
+    ],
+    "test": [
+     "Que signifie IDH ?",
+     "Quels trois critères combine-t-il ?",
+     "Quel pays a l’un des IDH les plus élevés ?",
+     "Quel continent compte le plus de pays pauvres ?",
+     "Cite un pays émergent."
+    ],
+    "steps": [
+     "Définis les indicateurs.",
+     "Ensuite : Compare les pays.",
+     "Explique les inégalités."
+    ],
+    "answers": [
+     "Indice de développement humain",
+     "le revenu, l’espérance de vie et l’éducation",
+     "la Norvège",
+     "l’Afrique",
+     "la Chine"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "Pauvreté et inégalités à différentes échelles",
+    "theory": "La pauvreté existe entre les pays mais aussi à l’intérieur de chaque pays. Environ 700 millions de personnes vivent dans l’extrême pauvreté (moins de 2,15 dollars par jour). Dans les grandes villes, quartiers riches et bidonvilles se côtoient. Même dans les pays riches, il existe des quartiers défavorisés.",
+    "sample": "À Rio de Janeiro, les favelas sont accrochées aux collines juste au-dessus des quartiers aisés de Copacabana.",
+    "worked": "Ce contraste montre que les inégalités sont visibles à l’échelle d’une même ville.",
+    "exercises": [
+     "Mesure l’extrême pauvreté dans le monde.",
+     "Quel est le seuil d’extrême pauvreté ?",
+     "Montre que la pauvreté existe à l’intérieur des pays.",
+     "Décris l’exemple de Rio.",
+     "Existe-t-il de la pauvreté dans les pays riches ?"
+    ],
+    "test": [
+     "Combien de personnes vivent dans l’extrême pauvreté ?",
+     "Quel est le seuil par jour ?",
+     "Comment s’appellent les bidonvilles de Rio ?",
+     "Dans quel pays se trouve Rio ?",
+     "Quel quartier aisé borde les favelas ?"
+    ],
+    "steps": [
+     "D’abord : Mesure la pauvreté.",
+     "Ensuite : Change d’échelle.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "environ 700 millions",
+     "2,15 dollars",
+     "les favelas",
+     "au Brésil",
+     "Copacabana"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Méthode : lire et construire un graphique",
+    "theory": "Un graphique représente des données chiffrées. La courbe montre une évolution dans le temps ; l’histogramme compare des valeurs ; le diagramme circulaire montre des parts d’un tout. Pour le lire, on regarde le titre, les axes, les unités et la source, puis on décrit et on explique la tendance.",
+    "sample": "Une courbe montre la population mondiale de 1800 à 2022 : elle monte lentement puis très rapidement après 1950.",
+    "worked": "On décrit la tendance (forte hausse), on cite des chiffres précis, puis on l’explique par la baisse de la mortalité.",
+    "exercises": [
+     "Identifie le type de graphique.",
+     "Lis le titre et les axes.",
+     "Repère l’unité.",
+     "Décris la tendance.",
+     "Construis une courbe à partir d’un tableau."
+    ],
+    "test": [
+     "Quel graphique montre une évolution ?",
+     "Quel graphique montre des parts d’un tout ?",
+     "Que porte l’axe horizontal d’une courbe ?",
+     "Faut-il citer la source ?",
+     "Que fait-on après avoir décrit ?"
+    ],
+    "steps": [
+     "D’abord : Lis le graphique.",
+     "Ensuite : Décris-le.",
+     "Pour finir : Explique-le."
+    ],
+    "answers": [
+     "la courbe",
+     "le diagramme circulaire",
+     "le temps",
+     "oui",
+     "on explique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Le développement durable",
+    "theory": "Le développement durable est un développement qui répond aux besoins du présent sans compromettre ceux des générations futures (rapport Brundtland, 1987). Il repose sur trois piliers : économique, social et environnemental. En 2015, l’ONU a adopté 17 objectifs de développement durable (ODD) à atteindre d’ici 2030.",
+    "sample": "L’objectif n° 6 des ODD vise à garantir l’accès de tous à l’eau potable et à l’assainissement.",
+    "worked": "Il concerne à la fois la santé (social), l’économie et la protection des ressources (environnement).",
+    "exercises": [
+     "Définis le développement durable.",
+     "Cite ses trois piliers.",
+     "Que sont les ODD ?",
+     "Donne un exemple d’ODD.",
+     "Comment peux-tu agir pour le développement durable ?"
+    ],
+    "test": [
+     "Quel rapport définit le développement durable ?",
+     "En quelle année ?",
+     "Combien d’ODD l’ONU a-t-elle adoptés ?",
+     "Pour quelle date ?",
+     "Quels sont les trois piliers ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Identifie ses piliers.",
+     "Applique-la à un exemple."
+    ],
+    "answers": [
+     "le rapport Brundtland",
+     "1987",
+     "17",
+     "2030",
+     "économique, social, environnemental"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Révision : démographie et développement",
+    "theory": "La population mondiale augmente mais sa croissance ralentit. Les pays sont à des stades différents de la transition démographique. La richesse est inégalement répartie entre pays et à l’intérieur des pays. Le développement durable cherche à concilier croissance, justice sociale et respect de l’environnement.",
+    "sample": "Croisement : les pays où la croissance démographique est forte sont souvent ceux où l’IDH est faible.",
+    "worked": "Ce lien montre que démographie et développement sont liés : l’éducation des filles fait baisser la natalité et améliore le développement.",
+    "exercises": [
+     "Résume la croissance démographique mondiale.",
+     "Explique la transition démographique.",
+     "Définis l’IDH.",
+     "Montre le lien entre démographie et développement.",
+     "Rédige une synthèse."
+    ],
+    "test": [
+     "Combien d’habitants compte la Terre aujourd’hui ?",
+     "Quel pays a mené la politique de l’enfant unique ?",
+     "Quel indice combine revenu, santé et éducation ?",
+     "Combien d’humains vivent avec moins de 2,15 dollars par jour ?",
+     "Que signifie ODD ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Ensuite : Relie-les.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "plus de 8 milliards",
+     "la Chine",
+     "l’IDH",
+     "environ 700 millions",
+     "objectifs de développement durable"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "L’énergie, une ressource essentielle",
+    "theory": "L’énergie est indispensable pour se chauffer, se déplacer, produire. Les énergies fossiles (pétrole, charbon, gaz) fournissent plus de 80 % de l’énergie mondiale, mais elles sont épuisables et émettent des gaz à effet de serre. Les énergies renouvelables se développent. La consommation est très inégale entre pays.",
+    "sample": "Un Américain consomme en moyenne environ 10 fois plus d’énergie qu’un Indien.",
+    "worked": "Ces inégalités de consommation reflètent les écarts de développement et posent la question du partage des ressources.",
+    "exercises": [
+     "Pourquoi l’énergie est-elle essentielle ?",
+     "Cite trois énergies fossiles.",
+     "Quelle part de l’énergie mondiale fournissent-elles ?",
+     "Pourquoi posent-elles problème ?",
+     "Compare la consommation d’un Américain et d’un Indien."
+    ],
+    "test": [
+     "Quelle part de l’énergie mondiale est fossile ?",
+     "Les énergies fossiles sont-elles renouvelables ?",
+     "Quel gaz émettent-elles surtout ?",
+     "Quel pays consomme beaucoup d’énergie par habitant ?",
+     "Cite une énergie renouvelable."
+    ],
+    "steps": [
+     "Identifie les sources.",
+     "Mesure les inégalités.",
+     "Explique les enjeux."
+    ],
+    "answers": [
+     "plus de 80 %",
+     "non",
+     "le dioxyde de carbone",
+     "les États-Unis",
+     "l’énergie solaire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "Le pétrole : production, flux et enjeux",
+    "theory": "Le pétrole est produit surtout au Moyen-Orient (Arabie saoudite), aux États-Unis et en Russie. Il est transporté par oléoducs et pétroliers vers les grands consommateurs (Europe, Chine, Japon). Les détroits comme Ormuz sont stratégiques. Le pétrole est source de richesse mais aussi de conflits et de pollution (marées noires).",
+    "sample": "Environ 20 % du pétrole mondial transite chaque jour par le détroit d’Ormuz.",
+    "worked": "Un blocage de ce passage aurait des conséquences majeures sur l’économie mondiale : le pétrole est un enjeu géopolitique.",
+    "exercises": [
+     "Cite trois grands producteurs de pétrole.",
+     "Comment le pétrole est-il transporté ?",
+     "Pourquoi le détroit d’Ormuz est-il stratégique ?",
+     "Qu’est-ce qu’une marée noire ?",
+     "Pourquoi le pétrole provoque-t-il des conflits ?"
+    ],
+    "test": [
+     "Quel pays du Moyen-Orient produit beaucoup de pétrole ?",
+     "Quelle part du pétrole passe par Ormuz ?",
+     "Comment appelle-t-on une conduite qui transporte le pétrole ?",
+     "Comment appelle-t-on un navire transportant du pétrole ?",
+     "Comment appelle-t-on une pollution de la mer par le pétrole ?"
+    ],
+    "steps": [
+     "Localise la production.",
+     "Ensuite : Décris les flux.",
+     "Explique les enjeux."
+    ],
+    "answers": [
+     "l’Arabie saoudite",
+     "environ 20 %",
+     "un oléoduc",
+     "un pétrolier",
+     "une marée noire"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "L’eau, une ressource inégalement répartie",
+    "theory": "L’eau douce ne représente que 2,5 % de l’eau de la planète. Elle est inégalement répartie : abondante dans les régions tempérées et équatoriales, rare dans les régions arides. Environ 2 milliards de personnes n’ont pas accès à une eau potable sûre. L’agriculture consomme 70 % de l’eau prélevée dans le monde.",
+    "sample": "Au Sahel, des femmes et des enfants marchent parfois plusieurs kilomètres par jour pour aller chercher de l’eau.",
+    "worked": "Ce temps n’est pas consacré à l’école ou au travail : le manque d’eau freine le développement.",
+    "exercises": [
+     "Quelle part de l’eau est douce ?",
+     "Pourquoi l’eau est-elle inégalement répartie ?",
+     "Combien de personnes n’ont pas accès à l’eau potable ?",
+     "Quelle activité consomme le plus d’eau ?",
+     "Comment le manque d’eau freine-t-il le développement ?"
+    ],
+    "test": [
+     "Quelle part de l’eau terrestre est douce ?",
+     "Combien de personnes n’ont pas accès à une eau sûre ?",
+     "Quelle part de l’eau est utilisée par l’agriculture ?",
+     "Quelle région d’Afrique manque d’eau ?",
+     "L’eau est-elle abondante dans les régions arides ?"
+    ],
+    "steps": [
+     "Mesure la ressource.",
+     "Localise les inégalités.",
+     "Explique les conséquences."
+    ],
+    "answers": [
+     "2,5 %",
+     "environ 2 milliards",
+     "70 %",
+     "le Sahel",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Gérer l’eau : conflits et solutions",
+    "theory": "L’eau peut provoquer des tensions entre pays qui partagent un fleuve : le Nil (Égypte, Éthiopie, Soudan), le Tigre et l’Euphrate. Pour mieux gérer l’eau, on construit des barrages, on dessale l’eau de mer, on recycle les eaux usées et on économise grâce à l’irrigation goutte à goutte.",
+    "sample": "Le grand barrage de la Renaissance, construit par l’Éthiopie sur le Nil Bleu, inquiète l’Égypte située en aval.",
+    "worked": "L’Égypte dépend du Nil pour 90 % de son eau : elle craint que le barrage ne réduise le débit du fleuve.",
+    "exercises": [
+     "Pourquoi l’eau provoque-t-elle des tensions ?",
+     "Analyse l’exemple du Nil.",
+     "Qu’est-ce que le dessalement ?",
+     "Qu’est-ce que l’irrigation goutte à goutte ?",
+     "Propose deux solutions pour économiser l’eau."
+    ],
+    "test": [
+     "Quel pays construit le barrage de la Renaissance ?",
+     "Sur quel fleuve ?",
+     "Quel pays en aval s’inquiète ?",
+     "Quelle part de son eau l’Égypte tire-t-elle du Nil ?",
+     "Comment rend-on l’eau de mer potable ?"
+    ],
+    "steps": [
+     "Identifie les tensions.",
+     "Ensuite : Analyse un conflit.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "l’Éthiopie",
+     "le Nil Bleu",
+     "l’Égypte",
+     "environ 90 %",
+     "par le dessalement"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "Nourrir l’humanité",
+    "theory": "La production agricole mondiale suffit en théorie à nourrir tout le monde, mais environ 700 millions de personnes souffrent de la faim, surtout en Afrique et en Asie du Sud. Les causes sont la pauvreté, les guerres, les sécheresses. Le gaspillage alimentaire représente environ un tiers de la production.",
+    "sample": "Environ 1,3 milliard de tonnes de nourriture sont gaspillées chaque année dans le monde.",
+    "worked": "Dans les pays riches, le gaspillage a lieu surtout chez les consommateurs ; dans les pays pauvres, lors du stockage et du transport.",
+    "exercises": [
+     "La production agricole suffit-elle ?",
+     "Où la faim touche-t-elle le plus de personnes ?",
+     "Quelles sont les causes de la faim ?",
+     "Qu’est-ce que le gaspillage alimentaire ?",
+     "Comment réduire le gaspillage ?"
+    ],
+    "test": [
+     "Combien de personnes souffrent de la faim ?",
+     "Quelle part de la production est gaspillée ?",
+     "Quelle quantité de nourriture est gaspillée par an ?",
+     "Dans quelles régions la faim est-elle la plus forte ?",
+     "La guerre peut-elle causer la faim ?"
+    ],
+    "steps": [
+     "D’abord : Mesure le problème.",
+     "Explique ses causes.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "environ 700 millions",
+     "environ un tiers",
+     "environ 1,3 milliard de tonnes",
+     "l’Afrique et l’Asie du Sud",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "Des agricultures différentes",
+    "theory": "Il existe deux grands types d’agriculture. L’agriculture vivrière produit pour nourrir la famille ; elle est souvent peu mécanisée. L’agriculture commerciale produit pour vendre, parfois à l’exportation ; elle est mécanisée et utilise engrais et pesticides (agriculture productiviste). L’agriculture biologique et l’agroécologie cherchent à respecter l’environnement.",
+    "sample": "Au Brésil, d’immenses exploitations de soja sont créées en défrichant la forêt amazonienne.",
+    "worked": "Cette agriculture commerciale exporte vers la Chine et l’Europe, mais elle contribue à la déforestation.",
+    "exercises": [
+     "Distingue agriculture vivrière et commerciale.",
+     "Qu’est-ce que l’agriculture productiviste ?",
+     "Qu’est-ce que l’agroécologie ?",
+     "Analyse l’exemple du soja brésilien.",
+     "Quels sont les avantages de l’agriculture biologique ?"
+    ],
+    "test": [
+     "Comment appelle-t-on l’agriculture qui nourrit la famille ?",
+     "Quelle culture se développe en Amazonie ?",
+     "Vers quels pays est-elle exportée ?",
+     "Quelle conséquence a-t-elle sur la forêt ?",
+     "Quelle agriculture n’utilise pas de pesticides chimiques ?"
+    ],
+    "steps": [
+     "Distingue les agricultures.",
+     "Ensuite : Analyse un exemple.",
+     "Évalue leurs effets."
+    ],
+    "answers": [
+     "l’agriculture vivrière",
+     "le soja",
+     "vers la Chine et l’Europe",
+     "la déforestation",
+     "l’agriculture biologique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "Méthode : réaliser un schéma d’une ressource",
+    "theory": "Un schéma fléché montre les étapes ou les relations d’un phénomène. Pour une ressource, on représente sa production, son transport, sa consommation et ses conséquences avec des rectangles reliés par des flèches. On peut ajouter des couleurs pour distinguer les effets positifs et négatifs.",
+    "sample": "Schéma du pétrole : extraction au Moyen-Orient → transport par pétrolier → raffinage en Europe → consommation (transports) → émissions de CO2.",
+    "worked": "Le schéma montre toute la chaîne de la ressource et ses effets sur l’environnement.",
+    "exercises": [
+     "Choisis une ressource.",
+     "Liste ses étapes.",
+     "Dessine les rectangles.",
+     "Relie-les par des flèches.",
+     "Ajoute les conséquences."
+    ],
+    "test": [
+     "Que représentent les flèches ?",
+     "Que met-on dans les rectangles ?",
+     "Pourquoi utiliser des couleurs ?",
+     "Par quelle étape commence le schéma ?",
+     "Que montre la fin du schéma ?"
+    ],
+    "steps": [
+     "D’abord : Liste les étapes.",
+     "Ensuite : Organise le schéma.",
+     "Ajoute les conséquences."
+    ],
+    "answers": [
+     "les liens ou les étapes",
+     "les étapes ou les acteurs",
+     "pour distinguer les effets",
+     "la production",
+     "les conséquences"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Révision : ressources limitées",
+    "theory": "L’énergie, l’eau et l’alimentation sont des ressources essentielles mais limitées et inégalement réparties. Leur exploitation pose des problèmes : épuisement, pollution, conflits. Pour les gérer durablement, on développe les énergies renouvelables, on économise l’eau et on réduit le gaspillage alimentaire.",
+    "sample": "Lien : produire de la nourriture demande de l’eau et de l’énergie ; les trois ressources sont liées.",
+    "worked": "Gérer durablement une ressource suppose donc de penser aux autres : c’est une approche globale.",
+    "exercises": [
+     "Cite trois ressources essentielles.",
+     "Pourquoi sont-elles limitées ?",
+     "Quels conflits provoquent-elles ?",
+     "Cite une solution pour chaque ressource.",
+     "Montre les liens entre les ressources."
+    ],
+    "test": [
+     "Les énergies fossiles dominent-elles le mix mondial ?",
+     "Quelle fraction de l’eau terrestre est potable en théorie ?",
+     "Combien d’humains sont sous-alimentés ?",
+     "Quel détroit est stratégique pour le pétrole ?",
+     "Quel secteur prélève 70 % de l’eau ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Relie les ressources.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "oui, à plus de 80 %",
+     "2,5 % (l’eau douce)",
+     "environ 700 millions",
+     "le détroit d’Ormuz",
+     "l’agriculture"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Le changement climatique",
+    "theory": "Le climat de la Terre se réchauffe : la température moyenne a augmenté d’environ 1,2 °C depuis 1850. Cette hausse est due aux gaz à effet de serre émis par les activités humaines (combustion du pétrole, du charbon, du gaz, déforestation). Le GIEC, groupe d’experts de l’ONU, étudie ce changement.",
+    "sample": "Les années 2015 à 2024 ont été les plus chaudes jamais enregistrées.",
+    "worked": "Cette succession d’années record confirme que le réchauffement est rapide et lié aux activités humaines.",
+    "exercises": [
+     "De combien la température a-t-elle augmenté ?",
+     "Qu’est-ce que l’effet de serre ?",
+     "Quelles activités émettent des gaz à effet de serre ?",
+     "Qu’est-ce que le GIEC ?",
+     "Quelles sont les années les plus chaudes ?"
+    ],
+    "test": [
+     "De combien la Terre s’est-elle réchauffée depuis 1850 ?",
+     "Quel groupe d’experts étudie le climat ?",
+     "Quel gaz à effet de serre est le plus émis ?",
+     "Quel accord international de 2015 lutte contre le réchauffement ?",
+     "La déforestation contribue-t-elle au réchauffement ?"
+    ],
+    "steps": [
+     "Mesure le réchauffement.",
+     "Explique ses causes.",
+     "Présente les acteurs."
+    ],
+    "answers": [
+     "environ 1,2 °C",
+     "le GIEC",
+     "le dioxyde de carbone",
+     "l’accord de Paris",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Les effets du changement global",
+    "theory": "Le changement global a des effets variés selon les régions : fonte des glaciers et de la banquise, montée du niveau des mers, sécheresses plus fréquentes, canicules, pluies violentes, déplacement des espèces. Les populations les plus pauvres sont les plus vulnérables. On parle de réfugiés climatiques.",
+    "sample": "Au Bangladesh, pays très peuplé et plat, la montée des eaux menace des millions d’habitants du delta du Gange.",
+    "worked": "Pauvres et exposés, ils risquent de devoir quitter leurs terres : le changement climatique accentue les inégalités.",
+    "exercises": [
+     "Cite cinq effets du changement global.",
+     "Pourquoi les glaciers fondent-ils ?",
+     "Qui sont les plus vulnérables ?",
+     "Analyse l’exemple du Bangladesh.",
+     "Qu’est-ce qu’un réfugié climatique ?"
+    ],
+    "test": [
+     "Quel pays d’Asie est menacé par la montée des eaux ?",
+     "Quel delta est concerné ?",
+     "Comment appelle-t-on une personne forcée de partir à cause du climat ?",
+     "Qu’arrive-t-il à la banquise ?",
+     "Les sécheresses sont-elles plus fréquentes ?"
+    ],
+    "steps": [
+     "Identifie les effets.",
+     "Ensuite : Localise-les.",
+     "Analyse la vulnérabilité."
+    ],
+    "answers": [
+     "le Bangladesh",
+     "le delta du Gange",
+     "un réfugié climatique",
+     "elle fond",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "S’adapter au changement climatique",
+    "theory": "Face au changement climatique, on peut agir de deux façons. L’atténuation consiste à réduire les émissions de gaz à effet de serre (énergies renouvelables, transports propres, isolation). L’adaptation consiste à se préparer aux effets (digues, végétalisation des villes, cultures résistantes à la sécheresse).",
+    "sample": "Les Pays-Bas, dont un quart du territoire est sous le niveau de la mer, ont construit un système de digues et de barrages mobiles (plan Delta).",
+    "worked": "Ils s’adaptent à la montée des eaux grâce à une longue expérience et à des aménagements très coûteux.",
+    "exercises": [
+     "Distingue atténuation et adaptation.",
+     "Cite trois mesures d’atténuation.",
+     "Cite trois mesures d’adaptation.",
+     "Analyse l’exemple des Pays-Bas.",
+     "Que peux-tu faire au quotidien ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la réduction des émissions ?",
+     "Comment appelle-t-on la préparation aux effets ?",
+     "Quelle part des Pays-Bas est sous le niveau de la mer ?",
+     "Quel plan de digues ont-ils construit ?",
+     "Isoler une maison est-il une mesure d’atténuation ?"
+    ],
+    "steps": [
+     "Distingue les stratégies.",
+     "Ensuite : Donne des exemples.",
+     "Pour finir : Évalue leur coût."
+    ],
+    "answers": [
+     "l’atténuation",
+     "l’adaptation",
+     "environ un quart",
+     "le plan Delta",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "Les risques naturels",
+    "theory": "Un risque est la rencontre entre un aléa (séisme, cyclone, inondation, éruption) et des enjeux (populations, biens). La vulnérabilité mesure la fragilité d’une société face à l’aléa. Un même séisme fait beaucoup plus de victimes dans un pays pauvre que dans un pays riche bien préparé.",
+    "sample": "Le séisme de 2010 en Haïti (magnitude 7) a fait environ 230 000 morts ; un séisme plus fort au Chili la même année a fait environ 500 morts.",
+    "worked": "La différence s’explique par la vulnérabilité : constructions parasismiques et organisation des secours au Chili, pauvreté en Haïti.",
+    "exercises": [
+     "Définis un risque.",
+     "Distingue aléa et enjeu.",
+     "Qu’est-ce que la vulnérabilité ?",
+     "Compare Haïti et le Chili en 2010.",
+     "Pourquoi les pays pauvres sont-ils plus vulnérables ?"
+    ],
+    "test": [
+     "Comment appelle-t-on le phénomène naturel dangereux ?",
+     "Combien de morts a fait le séisme d’Haïti ?",
+     "Quel pays a mieux résisté à un séisme en 2010 ?",
+     "Comment appelle-t-on une construction qui résiste aux séismes ?",
+     "Que mesure la vulnérabilité ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Compare deux exemples.",
+     "Explique les différences."
+    ],
+    "answers": [
+     "un aléa",
+     "environ 230 000",
+     "le Chili",
+     "parasismique",
+     "la fragilité face à l’aléa"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Prévenir les risques industriels et technologiques",
+    "theory": "Les risques industriels et technologiques sont liés aux activités humaines : explosions d’usines chimiques, accidents nucléaires, ruptures de barrage. En France, les sites dangereux sont classés « Seveso ». La prévention passe par des règles de sécurité, des plans d’urgence, l’information des habitants et l’éloignement des habitations.",
+    "sample": "En 2001, l’explosion de l’usine AZF à Toulouse a fait 31 morts et des milliers de blessés.",
+    "worked": "Cette catastrophe a conduit à renforcer la réglementation et à créer des plans de prévention des risques technologiques.",
+    "exercises": [
+     "Cite trois risques technologiques.",
+     "Qu’est-ce qu’un site Seveso ?",
+     "Que s’est-il passé à Toulouse en 2001 ?",
+     "Comment prévenir ces risques ?",
+     "Pourquoi informer les habitants ?"
+    ],
+    "test": [
+     "Comment s’appellent les sites industriels dangereux ?",
+     "Quelle usine a explosé à Toulouse ?",
+     "En quelle année a eu lieu l’explosion ?",
+     "Combien de morts a fait la catastrophe ?",
+     "Quel accident nucléaire a eu lieu au Japon en 2011 ?"
+    ],
+    "steps": [
+     "Identifie les risques.",
+     "Analyse une catastrophe.",
+     "Décris la prévention."
+    ],
+    "answers": [
+     "les sites Seveso",
+     "l’usine AZF",
+     "2001",
+     "31",
+     "Fukushima"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Un risque majeur : l’accident nucléaire de Fukushima",
+    "theory": "Le 11 mars 2011, un séisme puis un tsunami frappent le Japon. La centrale nucléaire de Fukushima est inondée : ses systèmes de refroidissement tombent en panne, provoquant la fusion de réacteurs. Plus de 150 000 personnes sont évacuées. C’est un exemple de catastrophe combinant risque naturel et risque technologique.",
+    "sample": "Autour de la centrale, une zone d’exclusion de 20 km a été créée ; certaines villes sont restées vides pendant des années.",
+    "worked": "La catastrophe a relancé le débat sur la sécurité nucléaire dans le monde, notamment en Allemagne qui a décidé de sortir du nucléaire.",
+    "exercises": [
+     "Raconte la catastrophe de Fukushima.",
+     "Pourquoi la centrale a-t-elle été touchée ?",
+     "Mesure l’ampleur des évacuations.",
+     "Pourquoi parle-t-on de risque combiné ?",
+     "Quelles conséquences pour la politique énergétique ?"
+    ],
+    "test": [
+     "Quel jour a eu lieu la catastrophe de Fukushima ?",
+     "Quels phénomènes naturels l’ont provoquée ?",
+     "Combien de personnes ont été évacuées ?",
+     "Quelle est la taille de la zone d’exclusion ?",
+     "Quel pays européen a décidé de sortir du nucléaire ?"
+    ],
+    "steps": [
+     "D’abord : Raconte les faits.",
+     "Explique l’enchaînement.",
+     "Analyse les conséquences."
+    ],
+    "answers": [
+     "le 11 mars 2011",
+     "un séisme et un tsunami",
+     "plus de 150 000",
+     "20 km",
+     "l’Allemagne"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Méthode : réaliser une carte mentale",
+    "theory": "Une carte mentale organise des idées autour d’un thème central. On écrit le sujet au centre, puis on trace des branches pour les grandes idées, et des sous-branches pour les exemples. Les couleurs et les mots-clés aident à mémoriser. C’est un outil utile pour réviser.",
+    "sample": "Carte mentale « Risques » : au centre « Les risques » ; branches « naturels », « technologiques », « prévention » ; sous-branches avec exemples.",
+    "worked": "Cette organisation permet de visualiser le thème et de retenir les liens entre les notions.",
+    "exercises": [
+     "Écris le thème au centre.",
+     "Trace trois branches principales.",
+     "Ajoute des exemples en sous-branches.",
+     "Utilise des couleurs.",
+     "Réalise une carte mentale du changement climatique."
+    ],
+    "test": [
+     "Que met-on au centre d’une carte mentale ?",
+     "Que représentent les branches ?",
+     "Que mettre sur les sous-branches ?",
+     "Quel est l’intérêt des couleurs sur une carte mentale ?",
+     "À quoi sert une carte mentale ?"
+    ],
+    "steps": [
+     "D’abord : Place le thème.",
+     "Ensuite : Organise les idées.",
+     "Ajoute les exemples."
+    ],
+    "answers": [
+     "le thème principal",
+     "les grandes idées",
+     "des exemples",
+     "pour mieux mémoriser",
+     "à organiser et réviser"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "Révision : risques et changement global",
+    "theory": "Le changement climatique, dû aux activités humaines, a des effets variés qui touchent surtout les populations vulnérables. Les sociétés doivent atténuer leurs émissions et s’adapter. Les risques naturels et technologiques dépendent de l’aléa et de la vulnérabilité : la prévention réduit les dégâts.",
+    "sample": "Comparaison : face à une inondation, un pays riche peut évacuer et reconstruire ; un pays pauvre en subit plus durement les effets.",
+    "worked": "La vulnérabilité, plus que l’aléa, explique l’ampleur des catastrophes : le développement est une forme de protection.",
+    "exercises": [
+     "Explique les causes du changement climatique.",
+     "Cite trois effets.",
+     "Compare les deux stratégies face au climat.",
+     "Définis risque, aléa et vulnérabilité.",
+     "Rédige une synthèse sur les risques."
+    ],
+    "test": [
+     "Que signifie GIEC ?",
+     "Quel accord limite le réchauffement ?",
+     "Qu’est-ce qu’un aléa ?",
+     "Quel classement concerne les usines dangereuses ?",
+     "Quel accident nucléaire a touché le Japon ?"
+    ],
+    "steps": [
+     "Rassemble les notions.",
+     "Ensuite : Relie-les.",
+     "Rédige une synthèse."
+    ],
+    "answers": [
+     "Groupe d’experts intergouvernemental sur l’évolution du climat",
+     "l’accord de Paris",
+     "un phénomène naturel ou technologique dangereux",
+     "Seveso",
+     "Fukushima"
+    ]
+   }
+  }
+ }
+}
