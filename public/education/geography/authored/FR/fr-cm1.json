@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme de géographie du cycle 3 (BO n° 31 du 30 juillet 2020), classe de CM1 : Découvrir le(s) lieu(x) où j’habite ; Se loger, travailler, se cultiver, avoir des loisirs en France ; Consommer en France",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Géographie · CM1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Découvrir le(s) lieu(x) où j’habite",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06",
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08"
+   ]
+  },
+  {
+   "title": "Thème 2 · Se loger, travailler, se cultiver, avoir des loisirs en France",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l09",
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12",
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · Consommer en France",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l17",
+    "eu-year-fr-beginner-cm1-l18",
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "Mon lieu de vie",
+    "theory": "Le lieu où j’habite peut être une ville, un village ou un quartier. On le décrit par ses paysages, ses bâtiments, ses habitants et ses activités. Pour le connaître, on l’observe sur le terrain, sur des photographies et sur des plans. Chaque lieu a une identité propre.",
+    "sample": "Le quartier de Léa compte une école, une boulangerie, un parc et un arrêt de bus.",
+    "worked": "En listant ces éléments, Léa montre que son quartier offre des services, des espaces verts et des moyens de transport aux habitants.",
+    "exercises": [
+     "Décris le lieu où tu habites.",
+     "Cite trois services proches de chez toi.",
+     "Ton lieu de vie est-il une ville ou un village ?",
+     "Dessine le trajet de ta maison à l’école.",
+     "Qu’est-ce qui rend ton lieu de vie unique ?"
+    ],
+    "test": [
+     "Comment appelle-t-on une petite partie d’une ville ?",
+     "Une boulangerie est-elle un commerce ?",
+     "Comment appelle-t-on un lieu de vie rural ?",
+     "Comment s’appellent les habitants d’un lieu ?",
+     "Que peut-on observer pour décrire un lieu ?"
+    ],
+    "steps": [
+     "Observe ton lieu de vie.",
+     "Repère ses éléments principaux.",
+     "Décris-le avec des mots précis."
+    ],
+    "answers": [
+     "un quartier",
+     "oui",
+     "un village",
+     "des habitants",
+     "les paysages et les bâtiments"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "Lire un plan de mon quartier",
+    "theory": "Un plan représente un espace vu d’en haut, en plus petit. Il comporte un titre, une légende qui explique les symboles et les couleurs, une orientation (la rose des vents indique le nord) et une échelle. Grâce au plan, on peut se repérer et trouver un chemin.",
+    "sample": "Sur le plan, la légende indique qu’un carré bleu représente la piscine et une croix la pharmacie.",
+    "worked": "Avec la légende, on comprend chaque symbole ; avec la rose des vents, on sait dans quelle direction se trouve la piscine par rapport à l’école.",
+    "exercises": [
+     "Trouve le titre d’un plan.",
+     "Explique à quoi sert la légende.",
+     "Repère le nord sur un plan.",
+     "Trace un itinéraire sur le plan.",
+     "Dessine le plan de ta classe."
+    ],
+    "test": [
+     "Comment est vu un espace sur un plan ?",
+     "Quel élément explique les symboles ?",
+     "Quel outil indique le nord ?",
+     "Que permet de mesurer l’échelle ?",
+     "Un plan est-il plus petit que la réalité ?"
+    ],
+    "steps": [
+     "Lis le titre et la légende.",
+     "Ensuite : Oriente le plan.",
+     "Pour finir : Trace ton chemin."
+    ],
+    "answers": [
+     "d’en haut",
+     "la légende",
+     "la rose des vents",
+     "les distances",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Situer mon lieu de vie",
+    "theory": "On peut situer son lieu de vie à différentes échelles : dans sa commune, son département, sa région, la France, l’Europe et le monde. La France métropolitaine compte 13 régions et 96 départements ; il existe aussi 5 départements et régions d’outre-mer. Les cartes permettent de passer d’une échelle à l’autre.",
+    "sample": "Tom habite à Lyon, dans le département du Rhône, en région Auvergne-Rhône-Alpes, en France, en Europe.",
+    "worked": "En passant de la ville au continent, Tom situe son lieu de vie à plusieurs échelles, de la plus petite à la plus grande.",
+    "exercises": [
+     "Écris le nom de ta commune.",
+     "Dans quel département habites-tu ?",
+     "Dans quelle région ?",
+     "Situe ta région sur une carte de France.",
+     "Situe la France sur une carte du monde."
+    ],
+    "test": [
+     "Combien de régions compte la France métropolitaine ?",
+     "Combien de départements métropolitains y a-t-il ?",
+     "Sur quel continent se trouve la France ?",
+     "Quelle est la capitale de la France ?",
+     "Combien de départements d’outre-mer existe-t-il ?"
+    ],
+    "steps": [
+     "D’abord : Nomme ta commune.",
+     "Situe-la dans sa région.",
+     "Situe-la en France et dans le monde."
+    ],
+    "answers": [
+     "13",
+     "96",
+     "l’Europe",
+     "Paris",
+     "5"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "Les paysages de mon lieu de vie",
+    "theory": "Un paysage est une portion d’espace que l’on observe. On distingue le premier plan, le second plan et l’arrière-plan. Un paysage peut être urbain (ville), rural (campagne), littoral (bord de mer) ou de montagne. Les hommes transforment les paysages par leurs activités.",
+    "sample": "Sur une photographie, on voit au premier plan des champs, au second plan un village et à l’arrière-plan des collines boisées.",
+    "worked": "Ce paysage est rural : les champs montrent l’agriculture, le village montre l’habitat, les collines montrent le relief.",
+    "exercises": [
+     "Décris un paysage par plans.",
+     "Distingue un paysage urbain et rural.",
+     "Cite un élément naturel d’un paysage.",
+     "Cite un élément aménagé par l’homme.",
+     "Photographie un paysage près de chez toi."
+    ],
+    "test": [
+     "Comment appelle-t-on un paysage de ville ?",
+     "Comment appelle-t-on un paysage de campagne ?",
+     "Quel plan est le plus proche de l’observateur ?",
+     "Comment appelle-t-on un paysage de bord de mer ?",
+     "Les hommes transforment-ils les paysages ?"
+    ],
+    "steps": [
+     "Observe la photographie.",
+     "Distingue les plans.",
+     "Caractérise le paysage."
+    ],
+    "answers": [
+     "urbain",
+     "rural",
+     "le premier plan",
+     "littoral",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "Comparer mon lieu de vie avec un autre",
+    "theory": "Comparer deux lieux permet de mieux comprendre le sien. On compare les paysages, le climat, les activités, les services et la façon dont les habitants vivent. Un lieu peut être proche ou lointain, en France ou à l’étranger. On cherche les ressemblances et les différences.",
+    "sample": "On compare un village de Bretagne et un quartier de Marseille : le village est calme et entouré de champs, le quartier est dense et animé.",
+    "worked": "Les habitants n’ont pas les mêmes déplacements ni les mêmes services : la comparaison montre la diversité des façons d’habiter.",
+    "exercises": [
+     "Choisis un lieu différent du tien.",
+     "Compare les paysages.",
+     "Compare les services disponibles.",
+     "Trouve deux ressemblances.",
+     "Trouve deux différences."
+    ],
+    "test": [
+     "Pourquoi comparer deux lieux ?",
+     "Un village est-il plus dense qu’une ville ?",
+     "Que cherche-t-on dans une comparaison ?",
+     "Peut-on comparer avec un lieu à l’étranger ?",
+     "Les habitants vivent-ils tous de la même façon ?"
+    ],
+    "steps": [
+     "D’abord : Choisis deux lieux.",
+     "Compare leurs caractéristiques.",
+     "Conclus sur les différences."
+    ],
+    "answers": [
+     "pour mieux comprendre le sien",
+     "non",
+     "les ressemblances et les différences",
+     "oui",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis de mon quartier",
+    "theory": "Un croquis est un dessin simplifié d’un espace. On utilise des figurés : des couleurs pour les surfaces (parcs, habitations), des lignes pour les routes et des symboles pour les lieux importants (école, mairie). On ajoute un titre et une légende.",
+    "sample": "Sur le croquis, les maisons sont en orange, le parc en vert, les rues en noir et l’école est un petit drapeau.",
+    "worked": "Chaque élément a son figuré expliqué dans la légende : n’importe qui peut lire le croquis et comprendre le quartier.",
+    "exercises": [
+     "Liste les éléments de ton quartier.",
+     "Choisis une couleur pour chaque surface.",
+     "Choisis un symbole pour l’école.",
+     "Dessine le croquis.",
+     "Rédige la légende."
+    ],
+    "test": [
+     "Qu’est-ce qu’un croquis ?",
+     "Comment représente-t-on une route ?",
+     "Comment représente-t-on un parc ?",
+     "Que faut-il ajouter au croquis ?",
+     "À quoi sert la légende ?"
+    ],
+    "steps": [
+     "Repère les éléments.",
+     "Choisis les figurés.",
+     "Pour finir : Dessine et légende."
+    ],
+    "answers": [
+     "un dessin simplifié",
+     "par une ligne",
+     "par une couleur verte",
+     "un titre et une légende",
+     "à expliquer les figurés"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Les acteurs de mon lieu de vie",
+    "theory": "Plusieurs acteurs organisent la vie d’une commune : le maire et le conseil municipal, élus par les habitants, décident des aménagements (écoles, routes, parcs). Les habitants, les associations et les entreprises participent aussi à la vie locale. La commune est la plus petite collectivité territoriale.",
+    "sample": "Le conseil municipal décide de construire une nouvelle aire de jeux près de l’école.",
+    "worked": "Cette décision répond à une demande des familles : les élus aménagent la commune pour améliorer la vie des habitants.",
+    "exercises": [
+     "Qui dirige ta commune ?",
+     "Comment le maire est-il choisi ?",
+     "Cite un aménagement décidé par la commune.",
+     "Quel est le rôle d’une association ?",
+     "Où se trouve la mairie de ta commune ?"
+    ],
+    "test": [
+     "Qui dirige la commune ?",
+     "Qui élit le conseil municipal ?",
+     "Quelle est la plus petite collectivité territoriale ?",
+     "Où travaille le maire ?",
+     "Une association participe-t-elle à la vie locale ?"
+    ],
+    "steps": [
+     "Identifie les acteurs.",
+     "Ensuite : Décris leur rôle.",
+     "Donne un exemple de décision."
+    ],
+    "answers": [
+     "le maire",
+     "les habitants",
+     "la commune",
+     "à la mairie",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "Révision : décrire et situer mon lieu de vie",
+    "theory": "Pour présenter son lieu de vie, on le situe à plusieurs échelles, on décrit ses paysages et ses activités, on le représente sur un plan ou un croquis et on présente les acteurs qui l’aménagent. On peut aussi le comparer avec d’autres lieux pour en montrer les particularités.",
+    "sample": "Présentation : « J’habite à Arles, une ville des Bouches-du-Rhône, en Provence-Alpes-Côte d’Azur, au bord du Rhône. »",
+    "worked": "La présentation situe la ville, puis décrit ses paysages (fleuve, monuments) et ses activités (tourisme, agriculture) avant de citer ses acteurs.",
+    "exercises": [
+     "Situe ton lieu de vie à trois échelles.",
+     "Décris un paysage de ton lieu de vie.",
+     "Cite deux activités.",
+     "Nomme un acteur local.",
+     "Présente ton lieu de vie en cinq phrases."
+    ],
+    "test": [
+     "Quelles échelles utilise-t-on pour situer un lieu ?",
+     "Qu’est-ce qu’un paysage ?",
+     "Quel document montre un espace vu d’en haut ?",
+     "Qui aménage la commune ?",
+     "Pourquoi comparer son lieu avec un autre ?"
+    ],
+    "steps": [
+     "D’abord : Situe ton lieu.",
+     "Ensuite : Décris-le.",
+     "Présente ses acteurs."
+    ],
+    "answers": [
+     "la commune, la région, le pays, le monde",
+     "une portion d’espace observée",
+     "un plan",
+     "le conseil municipal",
+     "pour montrer ses particularités"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "Se loger en ville",
+    "theory": "En ville, la plupart des habitants vivent dans des immeubles, parfois dans des maisons. Le centre-ville est dense, avec des immeubles anciens ; les quartiers périphériques ont des grands ensembles ou des lotissements. Se loger en ville coûte cher, surtout dans les grandes villes comme Paris.",
+    "sample": "Dans le centre de Paris, un appartement de 50 m² peut coûter plus de 500 000 euros.",
+    "worked": "Le prix élevé des logements pousse de nombreuses familles à habiter en périphérie, plus loin de leur travail.",
+    "exercises": [
+     "Où vivent la plupart des citadins ?",
+     "Décris le centre d’une ville.",
+     "Qu’est-ce qu’un grand ensemble ?",
+     "Pourquoi les logements sont-ils chers en ville ?",
+     "Pourquoi des familles s’installent-elles en périphérie ?"
+    ],
+    "test": [
+     "Comment appelle-t-on les habitants des villes ?",
+     "Dans quel type de logement vivent-ils surtout ?",
+     "Le centre-ville est-il dense ?",
+     "Quelle ville française a les logements les plus chers ?",
+     "Comment appelle-t-on les quartiers autour du centre ?"
+    ],
+    "steps": [
+     "Décris les logements.",
+     "Repère leur localisation.",
+     "Pour finir : Explique les prix."
+    ],
+    "answers": [
+     "les citadins",
+     "des immeubles",
+     "oui",
+     "Paris",
+     "la périphérie"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Se loger à la campagne et dans le périurbain",
+    "theory": "À la campagne, on vit surtout dans des maisons individuelles avec un jardin. Autour des villes, les espaces périurbains se développent : des lotissements de maisons s’installent dans d’anciens villages. Les habitants y trouvent plus d’espace et des logements moins chers, mais ils doivent souvent prendre la voiture.",
+    "sample": "Une famille quitte un appartement à Toulouse pour une maison avec jardin dans un village à 30 km.",
+    "worked": "Elle gagne de l’espace et paie moins cher, mais les parents font chaque jour un long trajet en voiture pour aller travailler.",
+    "exercises": [
+     "Décris un logement à la campagne.",
+     "Qu’est-ce que l’espace périurbain ?",
+     "Qu’est-ce qu’un lotissement ?",
+     "Pourquoi des familles s’installent-elles dans le périurbain ?",
+     "Quels inconvénients rencontrent-elles ?"
+    ],
+    "test": [
+     "Quel logement domine à la campagne ?",
+     "Comment appelle-t-on l’espace autour des villes ?",
+     "Quel moyen de transport utilise-t-on surtout dans le périurbain ?",
+     "Les logements y sont-ils moins chers qu’en ville ?",
+     "Comment appelle-t-on un ensemble de maisons neuves ?"
+    ],
+    "steps": [
+     "D’abord : Décris l’habitat.",
+     "Ensuite : Explique les choix.",
+     "Mesure les contraintes."
+    ],
+    "answers": [
+     "la maison individuelle",
+     "le périurbain",
+     "la voiture",
+     "oui",
+     "un lotissement"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "Travailler en France",
+    "theory": "Les Français travaillent dans trois grands secteurs : l’agriculture (secteur primaire), l’industrie (secondaire) et les services (tertiaire). Aujourd’hui, environ trois actifs sur quatre travaillent dans les services : commerces, santé, éducation, transports, tourisme. Les emplois se concentrent dans les villes.",
+    "sample": "Une infirmière, un professeur et un vendeur travaillent tous dans le secteur tertiaire.",
+    "worked": "Ces métiers rendent des services aux personnes : c’est le secteur qui emploie aujourd’hui le plus de Français.",
+    "exercises": [
+     "Cite les trois secteurs d’activité.",
+     "Donne un métier de chaque secteur.",
+     "Quel secteur emploie le plus ?",
+     "Où se concentrent les emplois ?",
+     "Quel métier aimerais-tu faire ? Dans quel secteur ?"
+    ],
+    "test": [
+     "Quel secteur regroupe l’agriculture ?",
+     "Quel secteur regroupe l’industrie ?",
+     "Quel secteur regroupe les services ?",
+     "Quelle part des actifs travaille dans les services ?",
+     "Dans quels espaces se concentrent les emplois ?"
+    ],
+    "steps": [
+     "Identifie les secteurs.",
+     "Ensuite : Classe les métiers.",
+     "Repère les lieux de travail."
+    ],
+    "answers": [
+     "le secteur primaire",
+     "le secteur secondaire",
+     "le secteur tertiaire",
+     "environ trois sur quatre",
+     "dans les villes"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Les espaces de travail : bureaux, zones d’activités, usines",
+    "theory": "Les lieux de travail sont variés : bureaux dans les centres-villes et les quartiers d’affaires (comme La Défense), zones d’activités et zones commerciales en périphérie, usines près des axes de transport, exploitations agricoles à la campagne. Les déplacements domicile-travail sont quotidiens.",
+    "sample": "La Défense, près de Paris, est le premier quartier d’affaires d’Europe avec environ 180 000 salariés.",
+    "worked": "Ses tours accueillent des sièges de grandes entreprises ; les salariés y viennent chaque jour en métro, RER ou train.",
+    "exercises": [
+     "Cite quatre types de lieux de travail.",
+     "Qu’est-ce qu’un quartier d’affaires ?",
+     "Où sont situées les zones commerciales ?",
+     "Pourquoi les usines sont-elles près des routes ?",
+     "Comment les salariés vont-ils au travail ?"
+    ],
+    "test": [
+     "Quel est le premier quartier d’affaires d’Europe ?",
+     "Près de quelle ville se trouve-t-il ?",
+     "Où se situent les zones d’activités ?",
+     "Comment appelle-t-on le trajet maison-travail ?",
+     "Où se trouvent les exploitations agricoles ?"
+    ],
+    "steps": [
+     "D’abord : Repère les lieux.",
+     "Ensuite : Décris-les.",
+     "Explique les déplacements."
+    ],
+    "answers": [
+     "La Défense",
+     "Paris",
+     "en périphérie",
+     "le trajet domicile-travail",
+     "à la campagne"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "Se cultiver en France",
+    "theory": "Pour se cultiver, on fréquente des bibliothèques, des musées, des cinémas, des théâtres et des salles de concert. Ces équipements sont nombreux dans les grandes villes ; ils sont plus rares à la campagne, où des bibliobus ou des festivals compensent. Le musée du Louvre est le plus visité au monde.",
+    "sample": "Le musée du Louvre accueille près de 9 millions de visiteurs par an.",
+    "worked": "Ce grand musée parisien attire des visiteurs du monde entier : il montre la concentration des équipements culturels dans la capitale.",
+    "exercises": [
+     "Cite trois lieux où l’on se cultive.",
+     "Où trouve-t-on le plus d’équipements culturels ?",
+     "Comment se cultiver à la campagne ?",
+     "Pourquoi le Louvre est-il célèbre ?",
+     "Quel lieu culturel fréquentes-tu ?"
+    ],
+    "test": [
+     "Quel est le musée le plus visité au monde ?",
+     "Combien de visiteurs reçoit-il environ ?",
+     "Comment appelle-t-on une bibliothèque mobile ?",
+     "Les équipements culturels sont-ils nombreux à la campagne ?",
+     "Dans quelle ville se trouve le Louvre ?"
+    ],
+    "steps": [
+     "Identifie les équipements.",
+     "Ensuite : Localise-les.",
+     "Compare ville et campagne."
+    ],
+    "answers": [
+     "le Louvre",
+     "près de 9 millions",
+     "un bibliobus",
+     "non, ils sont plus rares",
+     "à Paris"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "Avoir des loisirs en France",
+    "theory": "Les Français pratiquent des loisirs variés : sport, promenade, jeux, voyages. Pendant les vacances, ils partent souvent à la mer, à la montagne ou à la campagne. La France est aussi le premier pays touristique du monde : près de 100 millions de touristes étrangers la visitent chaque année.",
+    "sample": "En été, les plages de la Méditerranée et de l’Atlantique accueillent des millions de vacanciers.",
+    "worked": "Les littoraux se transforment : hôtels, campings, ports de plaisance. Le tourisme crée des emplois mais attire beaucoup de monde.",
+    "exercises": [
+     "Cite trois loisirs.",
+     "Où partent les Français en vacances ?",
+     "Pourquoi la France attire-t-elle les touristes ?",
+     "Comment le tourisme transforme-t-il les littoraux ?",
+     "Quels sont tes loisirs préférés ?"
+    ],
+    "test": [
+     "Quel est le premier pays touristique du monde ?",
+     "Combien de touristes étrangers y viennent environ ?",
+     "Quelle mer borde le sud de la France ?",
+     "Quel océan borde l’ouest de la France ?",
+     "Le tourisme crée-t-il des emplois ?"
+    ],
+    "steps": [
+     "Identifie les loisirs.",
+     "Localise les lieux de vacances.",
+     "Explique les transformations."
+    ],
+    "answers": [
+     "la France",
+     "près de 100 millions",
+     "la mer Méditerranée",
+     "l’océan Atlantique",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "Étudier un lieu de loisirs : une station de montagne",
+    "theory": "Une station de sports d’hiver est un lieu aménagé pour le ski : remontées mécaniques, pistes, immeubles, commerces. Elle crée des emplois et fait vivre la montagne, mais elle transforme le paysage et dépend de la neige, de moins en moins abondante à cause du réchauffement climatique.",
+    "sample": "La station de Val Thorens, dans les Alpes, est construite à 2 300 m d’altitude.",
+    "worked": "Son altitude garantit l’enneigement, mais elle a nécessité de grands aménagements dans un milieu fragile.",
+    "exercises": [
+     "Qu’est-ce qu’une station de sports d’hiver ?",
+     "Cite trois aménagements d’une station.",
+     "Quels avantages apporte-t-elle ?",
+     "Quels problèmes pose-t-elle ?",
+     "Pourquoi le réchauffement menace-t-il les stations ?"
+    ],
+    "test": [
+     "Dans quel massif se trouve Val Thorens ?",
+     "À quelle altitude est-elle construite ?",
+     "Quel équipement fait monter les skieurs ?",
+     "De quoi dépend une station de ski ?",
+     "Quel phénomène menace l’enneigement ?"
+    ],
+    "steps": [
+     "D’abord : Décris la station.",
+     "Identifie avantages et problèmes.",
+     "Explique les défis futurs."
+    ],
+    "answers": [
+     "les Alpes",
+     "2 300 m",
+     "les remontées mécaniques",
+     "de la neige",
+     "le réchauffement climatique"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "Méthode : lire une carte de France",
+    "theory": "Une carte représente un espace en le simplifiant. Pour lire une carte de France, on regarde le titre, la légende, l’échelle et l’orientation. On repère les grands repères : fleuves (Seine, Loire, Garonne, Rhône), massifs (Alpes, Pyrénées, Massif central), grandes villes et frontières.",
+    "sample": "Sur une carte des grandes villes, Paris, Lyon et Marseille sont représentées par les plus gros points.",
+    "worked": "La taille des points est proportionnelle au nombre d’habitants : la légende permet de comparer les villes.",
+    "exercises": [
+     "Lis le titre d’une carte de France.",
+     "Repère les quatre grands fleuves.",
+     "Repère trois massifs montagneux.",
+     "Situe cinq grandes villes.",
+     "Repère les pays voisins."
+    ],
+    "test": [
+     "Quel est le plus long fleuve de France ?",
+     "Quel massif sépare la France de l’Espagne ?",
+     "Quelle est la deuxième ville de France ?",
+     "Quel fleuve traverse Paris ?",
+     "Quel massif se trouve au centre de la France ?"
+    ],
+    "steps": [
+     "Lis le titre et la légende.",
+     "Repère les éléments.",
+     "Pour finir : Situe les lieux."
+    ],
+    "answers": [
+     "la Loire",
+     "les Pyrénées",
+     "Marseille",
+     "la Seine",
+     "le Massif central"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Satisfaire les besoins en eau",
+    "theory": "L’eau potable est indispensable. Elle est prélevée dans les rivières, les lacs ou les nappes souterraines, traitée dans une usine de potabilisation, puis distribuée par des canalisations. Après usage, les eaux usées sont nettoyées dans une station d’épuration. Un Français consomme environ 150 litres d’eau par jour.",
+    "sample": "À Paris, l’eau du robinet provient en partie de sources situées à plus de 100 km.",
+    "worked": "De grands aqueducs l’acheminent jusqu’à la ville : satisfaire les besoins en eau exige de grands aménagements.",
+    "exercises": [
+     "D’où vient l’eau potable ?",
+     "Décris le circuit de l’eau domestique.",
+     "À quoi sert une station d’épuration ?",
+     "Combien d’eau consomme un Français par jour ?",
+     "Comment économiser l’eau ?"
+    ],
+    "test": [
+     "Combien de litres d’eau un Français consomme-t-il par jour ?",
+     "Où traite-t-on les eaux usées ?",
+     "Comment appelle-t-on l’eau stockée sous terre ?",
+     "Par quoi l’eau est-elle distribuée ?",
+     "Comment appelle-t-on l’eau bonne à boire ?"
+    ],
+    "steps": [
+     "Repère l’origine de l’eau.",
+     "Ensuite : Décris son circuit.",
+     "Propose des économies."
+    ],
+    "answers": [
+     "environ 150 litres",
+     "dans une station d’épuration",
+     "une nappe souterraine",
+     "des canalisations",
+     "l’eau potable"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "L’eau, une ressource à protéger",
+    "theory": "L’eau peut manquer en été lors des sécheresses ; elle peut aussi être polluée par les engrais, les pesticides ou les rejets industriels. Les agriculteurs, les industries et les habitants se partagent la ressource. Les communes peuvent limiter l’arrosage en période de sécheresse.",
+    "sample": "En 2022, de nombreuses communes françaises ont interdit d’arroser les jardins et de laver les voitures.",
+    "worked": "Ces restrictions visent à préserver l’eau pour les besoins essentiels : boire, se laver, produire de la nourriture.",
+    "exercises": [
+     "Pourquoi l’eau peut-elle manquer ?",
+     "Qu’est-ce qui pollue l’eau ?",
+     "Qui se partage la ressource en eau ?",
+     "Que décident les communes en cas de sécheresse ?",
+     "Comment protéger l’eau au quotidien ?"
+    ],
+    "test": [
+     "Comment appelle-t-on un long manque de pluie ?",
+     "Quels produits agricoles polluent l’eau ?",
+     "Qui peut limiter l’arrosage ?",
+     "L’eau est-elle une ressource inépuisable ?",
+     "Quelle activité consomme beaucoup d’eau ?"
+    ],
+    "steps": [
+     "Identifie les menaces.",
+     "Ensuite : Repère les usagers.",
+     "Propose des solutions."
+    ],
+    "answers": [
+     "une sécheresse",
+     "les engrais et les pesticides",
+     "la commune",
+     "non",
+     "l’agriculture"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "Satisfaire les besoins en énergie",
+    "theory": "L’énergie sert à se chauffer, s’éclairer, se déplacer et produire. En France, l’électricité provient surtout des centrales nucléaires (environ 65 %), puis des barrages hydroélectriques, des éoliennes et des panneaux solaires. Le pétrole et le gaz, importés, servent aux transports et au chauffage.",
+    "sample": "La France compte 18 centrales nucléaires, souvent installées au bord des fleuves ou de la mer.",
+    "worked": "L’eau sert à refroidir les réacteurs : c’est pourquoi on trouve des centrales le long de la Loire ou du Rhône.",
+    "exercises": [
+     "À quoi sert l’énergie ?",
+     "D’où vient l’électricité en France ?",
+     "Pourquoi les centrales sont-elles au bord de l’eau ?",
+     "Cite deux énergies renouvelables.",
+     "Comment économiser l’énergie ?"
+    ],
+    "test": [
+     "Quelle source produit la majorité de l’électricité française ?",
+     "Combien de centrales nucléaires compte la France ?",
+     "Quelle énergie utilise le vent ?",
+     "Quelle énergie utilise le soleil ?",
+     "Le pétrole est-il produit en France ?"
+    ],
+    "steps": [
+     "Identifie les besoins.",
+     "Ensuite : Repère les sources.",
+     "Distingue renouvelables et non renouvelables."
+    ],
+    "answers": [
+     "le nucléaire",
+     "18",
+     "l’énergie éolienne",
+     "l’énergie solaire",
+     "très peu, il est importé"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "Les énergies renouvelables",
+    "theory": "Les énergies renouvelables ne s’épuisent pas : le vent (éolien), le soleil (solaire), l’eau (hydraulique), la chaleur de la Terre (géothermie), le bois (biomasse). Elles émettent peu de gaz à effet de serre. La France développe des parcs éoliens, y compris en mer, mais leur installation fait parfois débat.",
+    "sample": "Le parc éolien en mer de Saint-Nazaire compte 80 éoliennes et alimente l’équivalent de 700 000 personnes.",
+    "worked": "Il produit une électricité propre, mais certains habitants et pêcheurs s’inquiètent de son impact sur le paysage et la pêche.",
+    "exercises": [
+     "Définis une énergie renouvelable.",
+     "Cite cinq énergies renouvelables.",
+     "Pourquoi sont-elles bonnes pour le climat ?",
+     "Pourquoi leur installation fait-elle débat ?",
+     "Quelle énergie renouvelable vois-tu près de chez toi ?"
+    ],
+    "test": [
+     "Quelle énergie utilise la chaleur de la Terre ?",
+     "Où se trouve un grand parc éolien en mer ?",
+     "Combien d’éoliennes compte-t-il ?",
+     "Quelle énergie utilise le bois ?",
+     "Les énergies renouvelables s’épuisent-elles ?"
+    ],
+    "steps": [
+     "Définis les énergies renouvelables.",
+     "Ensuite : Donne des exemples.",
+     "Discute leurs avantages et limites."
+    ],
+    "answers": [
+     "la géothermie",
+     "au large de Saint-Nazaire",
+     "80",
+     "la biomasse",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "Satisfaire les besoins alimentaires",
+    "theory": "Pour se nourrir, les Français achètent des produits agricoles transformés par l’industrie agroalimentaire. Ils font leurs courses surtout dans les supermarchés, mais aussi sur les marchés et directement chez les producteurs (circuits courts). La France est une grande puissance agricole : blé, vin, lait, viande.",
+    "sample": "Un yaourt vendu au supermarché contient du lait d’une ferme de Normandie, transformé dans une usine, puis transporté en camion.",
+    "worked": "Ce trajet montre la chaîne alimentaire : production agricole, transformation industrielle, transport et distribution.",
+    "exercises": [
+     "Où les Français font-ils leurs courses ?",
+     "Qu’est-ce qu’un circuit court ?",
+     "Décris le trajet d’un aliment.",
+     "Cite trois productions agricoles françaises.",
+     "Pourquoi acheter local ?"
+    ],
+    "test": [
+     "Comment appelle-t-on la vente directe du producteur ?",
+     "Quelle industrie transforme les produits agricoles ?",
+     "Quelle céréale la France produit-elle beaucoup ?",
+     "Où achète-t-on surtout la nourriture ?",
+     "La France est-elle une puissance agricole ?"
+    ],
+    "steps": [
+     "Décris les lieux d’achat.",
+     "Ensuite : Retrace le trajet.",
+     "Compare les circuits."
+    ],
+    "answers": [
+     "un circuit court",
+     "l’industrie agroalimentaire",
+     "le blé",
+     "au supermarché",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "D’où viennent nos aliments ?",
+    "theory": "Une partie de nos aliments vient de France, une autre de l’étranger : bananes des Antilles ou d’Afrique, café d’Amérique du Sud, riz d’Asie. Ils sont transportés par bateau, avion ou camion. Lire l’étiquette permet de connaître leur origine. Manger des produits de saison réduit les transports.",
+    "sample": "Sur l’étiquette d’une barquette de tomates achetée en janvier, on lit : « Origine : Maroc ».",
+    "worked": "En hiver, les tomates ne poussent pas en plein air en France : elles sont importées, ce qui demande un long transport.",
+    "exercises": [
+     "Cite trois aliments importés.",
+     "Comment sont-ils transportés ?",
+     "Comment connaître l’origine d’un aliment ?",
+     "Qu’est-ce qu’un produit de saison ?",
+     "Pourquoi manger de saison est-il utile ?"
+    ],
+    "test": [
+     "Où trouve-t-on l’origine d’un aliment ?",
+     "D’où viennent souvent les tomates en hiver ?",
+     "Quel moyen de transport les apporte surtout ?",
+     "D’où vient le café ?",
+     "Le riz pousse-t-il beaucoup en France ?"
+    ],
+    "steps": [
+     "D’abord : Lis les étiquettes.",
+     "Repère les origines.",
+     "Mesure les distances."
+    ],
+    "answers": [
+     "sur l’étiquette",
+     "du Maroc ou d’Espagne",
+     "le camion ou le bateau",
+     "d’Amérique du Sud",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Consommer et produire des déchets",
+    "theory": "Chaque Français produit environ 550 kg de déchets par an. Les déchets sont collectés, triés (verre, papier, plastique, déchets organiques), recyclés ou incinérés. Réduire les déchets passe par la règle des « 3 R » : réduire, réutiliser, recycler. Le compost permet de valoriser les déchets alimentaires.",
+    "sample": "Une bouteille en plastique triée peut être recyclée en fibre pour fabriquer un pull polaire.",
+    "worked": "Le recyclage transforme un déchet en nouvelle matière : il économise des ressources et réduit la pollution.",
+    "exercises": [
+     "Combien de déchets produit un Français par an ?",
+     "Que deviennent les déchets triés ?",
+     "Explique la règle des 3 R.",
+     "À quoi sert le compost ?",
+     "Comment trier les déchets chez toi ?"
+    ],
+    "test": [
+     "Combien de kilos de déchets un Français produit-il par an ?",
+     "Que signifient les 3 R ?",
+     "Comment valoriser les épluchures ?",
+     "Que peut-on fabriquer avec des bouteilles recyclées ?",
+     "Où brûle-t-on les déchets non recyclables ?"
+    ],
+    "steps": [
+     "Mesure la production.",
+     "Ensuite : Décris le tri.",
+     "Pour finir : Propose des gestes."
+    ],
+    "answers": [
+     "environ 550 kg",
+     "réduire, réutiliser, recycler",
+     "par le compost",
+     "un pull polaire",
+     "dans un incinérateur"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Révision : consommer en France",
+    "theory": "Consommer de l’eau, de l’énergie et de la nourriture exige des aménagements : barrages, centrales, réseaux, usines, transports. Ces ressources ne sont pas illimitées : il faut les gérer et les protéger. Chacun peut agir en économisant l’eau et l’énergie, en triant ses déchets et en consommant local.",
+    "sample": "Bilan : pour une douche, il faut de l’eau (prélevée, traitée), de l’énergie (pour la chauffer) et des aménagements (réseaux).",
+    "worked": "Un geste quotidien mobilise plusieurs ressources : consommer de façon responsable permet de les préserver.",
+    "exercises": [
+     "Cite trois ressources que l’on consomme.",
+     "Cite un aménagement pour chacune.",
+     "Pourquoi faut-il les protéger ?",
+     "Propose trois gestes responsables.",
+     "Rédige un court texte sur la consommation responsable."
+    ],
+    "test": [
+     "Quelle ressource sort du robinet ?",
+     "Quelle source fournit la majorité de l’électricité ?",
+     "Comment appelle-t-on l’achat direct à la ferme ?",
+     "Combien de déchets par habitant et par an ?",
+     "Quelles sont les trois actions des 3 R ?"
+    ],
+    "steps": [
+     "Rassemble les connaissances.",
+     "Relie ressources et aménagements.",
+     "Pour finir : Propose des gestes."
+    ],
+    "answers": [
+     "l’eau potable",
+     "le nucléaire",
+     "une vente directe du producteur",
+     "environ 550 kg",
+     "réduire, réutiliser, recycler"
+    ]
+   }
+  }
+ }
+}
