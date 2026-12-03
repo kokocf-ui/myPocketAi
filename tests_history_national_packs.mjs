@@ -15,12 +15,12 @@ const urls=[];
 const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','./public/education/');return {ok:true,json:async()=>JSON.parse(await read(path))}};
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'history',storage:null,fetcher});
 assert.equal(urls[0],'/education/history/authored/catalog.json');
-assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','FR','RO']);
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','FR','IT','RO']);
 // Germany (Hessen G9): Geschichte from grade 6, Oberstufe 11-13, Bachelor years 1-3.
 assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['10','11','12','13','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
 // France (BO 2020 cycles 3–4, BO 2019 lycée): Histoire from CM1 to terminale, Licence Histoire L1–L3.
 assert.deepEqual(loaded.years.filter(y=>y.country==='FR').map(y=>y.grade).sort(),['1re','2nde','3e','4e','5e','6e','CM1','CM2','terminale','uni-ba-1','uni-ba-2','uni-ba-3']);
-const LANG={RO:'ro',DE:'de',FR:'fr'},LABEL={RO:/Istorie/,DE:/Geschichte/,FR:/Histoire/};
+const LANG={RO:'ro',DE:'de',FR:'fr',IT:'it'},LABEL={RO:/Istorie/,DE:/Geschichte/,FR:/Histoire/,IT:/Storia/};
 for(const entry of loaded.years){
  const RO=entry.country==='RO',lang=LANG[entry.country];
  if(RO&&entry.stage==='beginner')assert.equal(entry.grade,'4','RO History starts in grade 4');

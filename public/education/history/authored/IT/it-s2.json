@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S2",
+ "version": "ae7ebb79008d94a86cc9e7d888769ed593d477d522909c65afb65094313b41f4",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per il biennio della scuola secondaria di secondo grado (D.M. 211/2010): storia, competenze temporali e spaziali, identità e cittadinanza",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe seconda liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Rinascimento in Europa",
+   "keys": [
+    "eu-year-it-medium-s2-l01",
+    "eu-year-it-medium-s2-l02",
+    "eu-year-it-medium-s2-l03",
+    "eu-year-it-medium-s2-l04",
+    "eu-year-it-medium-s2-l05",
+    "eu-year-it-medium-s2-l06",
+    "eu-year-it-medium-s2-l07",
+    "eu-year-it-medium-s2-l08"
+   ]
+  },
+  {
+   "title": "La Riforma e la Controriforma",
+   "keys": [
+    "eu-year-it-medium-s2-l09",
+    "eu-year-it-medium-s2-l10",
+    "eu-year-it-medium-s2-l11",
+    "eu-year-it-medium-s2-l12",
+    "eu-year-it-medium-s2-l13",
+    "eu-year-it-medium-s2-l14",
+    "eu-year-it-medium-s2-l15",
+    "eu-year-it-medium-s2-l16"
+   ]
+  },
+  {
+   "title": "L’età moderna",
+   "keys": [
+    "eu-year-it-medium-s2-l17",
+    "eu-year-it-medium-s2-l18",
+    "eu-year-it-medium-s2-l19",
+    "eu-year-it-medium-s2-l20",
+    "eu-year-it-medium-s2-l21",
+    "eu-year-it-medium-s2-l22",
+    "eu-year-it-medium-s2-l23",
+    "eu-year-it-medium-s2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s2-l01": {
+   "it": {
+    "title": "Il Rinascimento europeo",
+    "theory": "Si studia il Rinascimento europeo, le caratteristiche e il dipanarsi in diverse terre d’Europa.",
+    "sample": "Il Rinascimento europeo fu un movimento di rinnovamento culturale che si diffuse in molte regioni.",
+    "worked": "Il Rinascimento europeo fu un movimento di rinnovamento culturale che si diffuse in molte regioni. Si studia le caratteristiche e la diffusione.",
+    "exercises": [
+     "Il Rinascimento fu un?",
+     "Il movimento si diffuse?",
+     "Le caratteristiche erano?",
+     "La cultura era originale?",
+     "Il dipanarsi fu?"
+    ],
+    "test": [
+     "Quale movimento fu il Rinascimento?",
+     "Dove si diffuse il Rinascimento?",
+     "Quale erano le caratteristiche?",
+     "Quale era il valore della cultura?",
+     "Quale fu lo sviluppo?"
+    ],
+    "steps": [
+     "Ricordiamo il Rinascimento.",
+     "Studiamo la diffusione.",
+     "Verifichiamo la cultura."
+    ],
+    "answers": [
+     "movimento culturale",
+     "in molte regioni",
+     "di rinnovamento",
+     "ricca e originale",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l02": {
+   "it": {
+    "title": "L’umanesimo",
+    "theory": "Si studia l’umanesimo, il valore dell’uomo, la ricerca delle qualità e l’istruzione.",
+    "sample": "L’umanesimo mise al centro l’uomo, la sua ragione e l’istruzione dei classici.",
+    "worked": "L’umanesimo mise al centro l’uomo, la sua ragione e l’istruzione dei classici. Si studia il valore e l’istruzione.",
+    "exercises": [
+     "L’umanesimo metteva al centro?",
+     "La ragione era?",
+     "L’istruzione riguardava?",
+     "I classici erano?",
+     "Il valore era centrale?"
+    ],
+    "test": [
+     "Cosa metteva al centro l’umanesimo?",
+     "Quale era la ragioni umanistica?",
+     "Quale era l’istruzione umanistica?",
+     "Quali erano i classici?",
+     "Quale era il valore?"
+    ],
+    "steps": [
+     "Ricordiamo l’umanesimo.",
+     "Studiamo l’istruzione.",
+     "Verifichiamo i classici."
+    ],
+    "answers": [
+     "l’uomo",
+     "fondamentale",
+     "i classici",
+     "antiche",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l03": {
+   "it": {
+    "title": "Le città e la cultura",
+    "theory": "Si studia le città e la cultura rinascimentale, le sedi e l’vivace culturale.",
+    "sample": "Le città rinascimentali furono sedi di una cultura vivace e di grandi opere.",
+    "worked": "Le città rinascimentali furono sedi di una cultura vivace e di grandi opere. Si studia il ruolo e la cultura.",
+    "exercises": [
+     "Le città erano?",
+     "La cultura era?",
+     "Le sedi erano?",
+     "Le opere erano?",
+     "La vivacità era?"
+    ],
+    "test": [
+     "Quale erano le città rinascimentali?",
+     "Quale era il contenuto della cultura?",
+     "Quale erano le sedi?",
+     "Quale erano le opere?",
+     "Quale era la vivacità?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Studiamo la cultura.",
+     "Verifichiamo le opere."
+    ],
+    "answers": [
+     "sedi",
+     "vivace",
+     "culturali",
+     "grandi",
+     "viva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l04": {
+   "it": {
+    "title": "Artisti e opere",
+    "theory": "Si studia artisti e opere, i protagonisti e le opere che caratterizzarono l’epoca.",
+    "sample": "I grandi artisti crearono opere che esaltarono la bellezza e la qualità umana.",
+    "worked": "I grandi artisti crearono opere che esaltarono la bellezza e la qualità umana. Si studia i protagonisti e le opere.",
+    "exercises": [
+     "I grandi artisti creavano?",
+     "Le opere esaltavano?",
+     "I protagonisti erano?",
+     "La bellezza era?",
+     "La qualità era umana?"
+    ],
+    "test": [
+     "Quale creavano i grandi artisti?",
+     "Quale esaltavano le opere?",
+     "Quale erano i protagonisti?",
+     "Quale era il valore della bellezza?",
+     "Quale era la qualità umana?"
+    ],
+    "steps": [
+     "Ricordiamo gli artisti.",
+     "Poi: Studiamo le opere.",
+     "Verifichiamo la bellezza."
+    ],
+    "answers": [
+     "opere",
+     "la bellezza",
+     "artisti",
+     "rilevante",
+     "umana"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l05": {
+   "it": {
+    "title": "Letteratura e lingua",
+    "theory": "Si studia la letteratura e la lingua rinascimentali, le opere e il rinnovamento linguistico.",
+    "sample": "La letteratura rinascimentale esprimeva il rinnovamento linguistico e i temi umani.",
+    "worked": "La letteratura rinascimentale esprimeva il rinnovamento linguistico e i temi umani. Si studia le opere e la lingua.",
+    "exercises": [
+     "La letteratura esprimeva?",
+     "La lingua era?",
+     "I temi erano?",
+     "Le opere erano significative?",
+     "Il rinnovamento era linguistico?"
+    ],
+    "test": [
+     "Quale contenuto esprimeva la letteratura?",
+     "Quale era la lingua?",
+     "Quali erano i temi principali?",
+     "Quale era il valore delle opere?",
+     "Quale era il rinnovamento?"
+    ],
+    "steps": [
+     "Ricordiamo la letteratura.",
+     "Poi: Studiamo la lingua.",
+     "Verifichiamo i temi."
+    ],
+    "answers": [
+     "il rinnovamento",
+     "rinnovata",
+     "umane",
+     "significative",
+     "linguistico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l06": {
+   "it": {
+    "title": "Architettura e tecnica",
+    "theory": "Si studia l’architettura e la tecnica rinascimentali, le forme e le innovazioni.",
+    "sample": "L’architettura rinascimentale usò forme chiare e una tecnica che imitò l’antichità.",
+    "worked": "L’architettura rinascimentale usò forme chiare e una tecnica che imitò l’antichità. Si studia le forme e le innovazioni.",
+    "exercises": [
+     "L’architettura usava?",
+     "Le forme erano?",
+     "La tecnica era?",
+     "Le innovazioni erano?",
+     "L’antichità era classica?"
+    ],
+    "test": [
+     "Quale forme usava l’architettura?",
+     "Quale erano le forme?",
+     "Quale era la tecnica?",
+     "Quali erano le innovazioni?",
+     "Quale era il modello dell’antichità?"
+    ],
+    "steps": [
+     "Ricordiamo l’architettura.",
+     "Poi: Studiamo le forme.",
+     "Verifichiamo le innovazioni."
+    ],
+    "answers": [
+     "forme chiare",
+     "chiare",
+     "imitò",
+     "innovatrici",
+     "classica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l07": {
+   "it": {
+    "title": "La diffusione in Europa",
+    "theory": "Si studia la diffusione del Rinascimento in Europa, le vie e i recipienti della cultura.",
+    "sample": "La cultura rinascimentale si diffuse in Europa per via dei maestri e delle opere.",
+    "worked": "La cultura rinascimentale si diffuse in Europa per via dei maestri e delle opere. Si studia le vie della diffusione.",
+    "exercises": [
+     "La cultura si diffuse?",
+     "Le vie erano?",
+     "I maestri erano?",
+     "Le opere erano diffuse?",
+     "La diffusione fu graduale?"
+    ],
+    "test": [
+     "Dove si diffuse la cultura rinascimentale?",
+     "Quali erano le vie?",
+     "Quali erano i maestri?",
+     "Quale era il ruolo delle opere?",
+     "Quale fu la diffusione?"
+    ],
+    "steps": [
+     "Ricordiamo la diffusione.",
+     "Poi: Studiamo i maestri.",
+     "Verifichiamo le opere."
+    ],
+    "answers": [
+     "in Europa",
+     "dei maestri",
+     "artisti",
+     "diffuse",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l08": {
+   "it": {
+    "title": "I limiti del periodo",
+    "theory": "Si studia i limiti del Rinascimento, le contraddizioni e le difficoltà dell’epoca.",
+    "sample": "Il Rinascimento aveva limiti e contraddizioni che ne caratterizzarono il dipanarsi.",
+    "worked": "Il Rinascimento aveva limiti e contraddizioni che ne caratterizzarono il dipanarsi. Si studia i limiti e le contraddizioni.",
+    "exercises": [
+     "Il Rinascimento aveva?",
+     "I limiti erano?",
+     "Le contraddizioni erano?",
+     "Il dipanarsi era?",
+     "Le difficoltà erano?"
+    ],
+    "test": [
+     "Quale cosa aveva il Rinascimento?",
+     "Quale erano i limiti?",
+     "Quale erano le contraddizioni?",
+     "Quale era lo sviluppo?",
+     "Quali erano le difficoltà?"
+    ],
+    "steps": [
+     "Ricordiamo i limiti.",
+     "Studiamo le contraddizioni.",
+     "Verifichiamo le difficoltà."
+    ],
+    "answers": [
+     "limiti",
+     "culturali",
+     "sociali",
+     "contraddittorio",
+     "gravi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l09": {
+   "it": {
+    "title": "La critica alla Chiesa",
+    "theory": "Si studia la critica alla Chiesa, le accuse di abusi e la richiesta di rinnovamento.",
+    "sample": "La critica alla Chiesa denunciò abusi e chiese un rinnovamento profondo della vita religiosa.",
+    "worked": "La critica alla Chiesa denunciò abusi e chiese un rinnovamento profondo della vita religiosa. Si studia le accuse e la critica.",
+    "exercises": [
+     "La critica denunciò?",
+     "Le accuse riguardavano?",
+     "La richiesta era?",
+     "Il rinnovamento era profondo?",
+     "La critica era fervida?"
+    ],
+    "test": [
+     "Quale denuncia fece la critica?",
+     "Quali erano le accuse?",
+     "Quale era la richiesta?",
+     "Quale era il contenuto del rinnovamento?",
+     "Quale carattere aveva la critica?"
+    ],
+    "steps": [
+     "Ricordiamo la critica.",
+     "Poi: Studiamo le accuse.",
+     "Verifichiamo la richiesta."
+    ],
+    "answers": [
+     "abusi",
+     "gli abusi",
+     "rinnovamento",
+     "profondo",
+     "fervida"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l10": {
+   "it": {
+    "title": "Lutero e la protesta",
+    "theory": "Si studia Lutero e la protesta, la sfida alla Chiesa e l’inizio della Riforma.",
+    "sample": "Lutero lanciò una protesta ferma che diede inizio alla Riforma protestante.",
+    "worked": "Lutero lanciò una protesta ferma che diede inizio alla Riforma protestante. Si studia la sfida e le ragioni.",
+    "exercises": [
+     "Lutero lanciò?",
+     "La protesta era?",
+     "La Riforma protestante iniziò?",
+     "La sfida era?",
+     "Le ragioni erano?"
+    ],
+    "test": [
+     "Quale azione compì Lutero?",
+     "Quale era la protesta?",
+     "Quale processo iniziò?",
+     "Quale era l’oggetto della sfida?",
+     "Quali erano le ragioni?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo Lutero.",
+     "Studiamo la protesta.",
+     "Verifichiamo le ragioni."
+    ],
+    "answers": [
+     "una protesta",
+     "ferma",
+     "iniziò",
+     "ferma",
+     "religiose"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l11": {
+   "it": {
+    "title": "La diffusione della Riforma",
+    "theory": "Si studia la diffusione della Riforma, le nuove Chiese e la reazione delle autorità.",
+    "sample": "La Riforma si diffuse rapidamente creando Chiese protestanti e reazioni da parte delle autorità.",
+    "worked": "La Riforma si diffuse rapidamente creando Chiese protestanti e reazioni da parte delle autorità. Si studia la diffusione e le reazioni.",
+    "exercises": [
+     "La Riforma si diffuse?",
+     "Le nuove Chiese erano?",
+     "Le reazioni erano?",
+     "Le autorità reagirono?",
+     "La diffusione fu rapida?"
+    ],
+    "test": [
+     "Come si diffuse la Riforma?",
+     "Quali Chiese nacquero?",
+     "Quali furono le reazioni?",
+     "Cosa fecero le autorità?",
+     "Quale fu la velocità della diffusione?"
+    ],
+    "steps": [
+     "Ricordiamo la diffusione.",
+     "Poi: Studiamo le Chiese.",
+     "Verifichiamo le reazioni."
+    ],
+    "answers": [
+     "rapidamente",
+     "protestanti",
+     "negative",
+     "reagirono",
+     "rapida"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l12": {
+   "it": {
+    "title": "Le Chiese protestanti",
+    "theory": "Si studia le Chiese protestanti, la loro fede, organizzazione e rapporti con il mondo.",
+    "sample": "Le Chiese protestanti si fondarono sulla Bibbia e si organizzarono in comunità autonome.",
+    "worked": "Le Chiese protestanti si fondarono sulla Bibbia e si organizzarono in comunità autonome. Si studia la fede e l’organizzazione.",
+    "exercises": [
+     "Le Chiese si fondavano?",
+     "La fede era?",
+     "L’organizzazione era?",
+     "Le comunità erano?",
+     "I rapporti erano difficili?"
+    ],
+    "test": [
+     "Sulla cosa si fondavano le Chiese protestanti?",
+     "Quale era la fede?",
+     "Quale era l’organizzazione?",
+     "Quale erano le comunità?",
+     "Quale era la natura dei rapporti?"
+    ],
+    "steps": [
+     "Ricordiamo le Chiese.",
+     "Poi: Studiamo la fede.",
+     "Verifichiamo l’organizzazione."
+    ],
+    "answers": [
+     "sulla Bibbia",
+     "biblica",
+     "comunitaria",
+     "autonome",
+     "difficili"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l13": {
+   "it": {
+    "title": "La Controriforma",
+    "theory": "Si studia la Controriforma, la risposta della Chiesa cattolica e il rinnovamento.",
+    "sample": "La Controriforma fu la risposta cattolica con rinnovamento e difesa della fede.",
+    "worked": "La Controriforma fu la risposta cattolica con rinnovamento e difesa della fede. Si studia le misure e le misure disciplinari.",
+    "exercises": [
+     "La Controriforma fu?",
+     "La Chiesa cattolica?",
+     "Il rinnovamento mirava?",
+     "La difesa riguardava?",
+     "Le misure furono?"
+    ],
+    "test": [
+     "Quale processo fu la Controriforma?",
+     "Quale era la Chiesa cattolica?",
+     "A cosa mirava il rinnovamento?",
+     "Quale era la difesa?",
+     "Quali furono le misure?"
+    ],
+    "steps": [
+     "Ricordiamo la Controriforma.",
+     "Studiamo il rinnovamento.",
+     "Verifichiamo le misure."
+    ],
+    "answers": [
+     "la risposta",
+     "rinnovò",
+     "correggere",
+     "la fede",
+     "efficaci"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l14": {
+   "it": {
+    "title": "Conflitti e pace",
+    "theory": "Si studia i conflitti religiosi e la ricerca della pace tra le Chiese e gli Stati.",
+    "sample": "I conflitti religiosi furono segnati da guerre e da tentativi di pace tra le Chiese.",
+    "worked": "I conflitti religiosi furono segnati da guerre e da tentativi di pace tra le Chiese. Si studia i conflitti e la pace.",
+    "exercises": [
+     "I conflitti erano?",
+     "Le guerre erano?",
+     "La pace fu?",
+     "I tentativi erano?",
+     "I conflitti riguardavano?"
+    ],
+    "test": [
+     "Quale erano i conflitti religiosi?",
+     "Quale erano le guerre?",
+     "Quale fu la pace?",
+     "Quale erano i tentativi?",
+     "Quali erano i conflitti?"
+    ],
+    "steps": [
+     "Ricordiamo i conflitti.",
+     "Poi: Studiamo le guerre.",
+     "Verifichiamo la pace."
+    ],
+    "answers": [
+     "gravi",
+     "crudeli",
+     "difficile",
+     "numerosi",
+     "religiosi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l15": {
+   "it": {
+    "title": "Il rinnovamento religioso",
+    "theory": "Si studia il rinnovamento religioso, la vita interiore e le pratiche delle Chiese.",
+    "sample": "Il rinnovamento religioso interessò la vita interiore e le pratiche delle Chiese riformate.",
+    "worked": "Il rinnovamento religioso interessò la vita interiore e le pratiche delle Chiese riformate. Si studia la vita e le pratiche.",
+    "exercises": [
+     "Il rinnovamento interessò?",
+     "La vita interiore era?",
+     "Le pratiche erano?",
+     "Le Chiese erano?",
+     "Il rinnovamento fu?"
+    ],
+    "test": [
+     "Quale aspetto interessò il rinnovamento?",
+     "Quale era la vita interiore?",
+     "Quale erano le pratiche?",
+     "Quale erano le Chiese?",
+     "Quale fu il rinnovamento?"
+    ],
+    "steps": [
+     "Ricordiamo il rinnovamento.",
+     "Poi: Studiamo la vita.",
+     "Verifichiamo le pratiche."
+    ],
+    "answers": [
+     "la vita interiore",
+     "intensa",
+     "semplici",
+     "riformate",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l16": {
+   "it": {
+    "title": "Le conseguenze della Riforma",
+    "theory": "Si studia le conseguenze della Riforma, l’impatto sulla società e la divisione religiosa.",
+    "sample": "Le conseguenze della Riforma modificarono la società e lasciarono una divisione religiosa profonda.",
+    "worked": "Le conseguenze della Riforma modificarono la società e lasciarono una divisione religiosa profonda. Si studia l’impatto e le conseguenze.",
+    "exercises": [
+     "Le conseguenze furono?",
+     "La società fu?",
+     "La divisione religiosa?",
+     "L’impatto fu?",
+     "Le modificazioni furono?"
+    ],
+    "test": [
+     "Quale furono le conseguenze?",
+     "Quale fu l’effetto sulla società?",
+     "Quale fu la divisione?",
+     "Quale fu l’impatto?",
+     "Quali furono le modificazioni?"
+    ],
+    "steps": [
+     "Ricordiamo le conseguenze.",
+     "Poi: Studiamo l’impatto.",
+     "Verifichiamo la divisione."
+    ],
+    "answers": [
+     "profounde",
+     "trasformat",
+     "profonda",
+     "significativo",
+     "notevoli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l17": {
+   "it": {
+    "title": "Le monarchie centralizzate",
+    "theory": "Si studia le monarchie centralizzate, la formazione e il potere dei re nell’età moderna.",
+    "sample": "Le monarchie moderni concentrarono il potere e formarono Stati centralizzati.",
+    "worked": "Le monarchie moderne concentrarono il potere e formarono Stati centralizzati. Si studia la formazione e il potere.",
+    "exercises": [
+     "Le monarchie erano?",
+     "Il potere era?",
+     "Gli Stati erano?",
+     "La formazione fu?",
+     "Il re era?"
+    ],
+    "test": [
+     "Quale erano le monarchie moderni?",
+     "Come era il potere?",
+     "Quale erano gli Stati?",
+     "Quale fu la formazione?",
+     "Quale era il re?"
+    ],
+    "steps": [
+     "Ricordiamo le monarchie.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo gli Stati."
+    ],
+    "answers": [
+     "centralizzate",
+     "concentrato",
+     "organizzati",
+     "graduale",
+     "sovrano"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l18": {
+   "it": {
+    "title": "L’assolutismo",
+    "theory": "Si studia l’assolutismo, il potere assoluto del re e il suo governo.",
+    "sample": "L’assolutismo era un governo in cui il re deteneva un potere assoluto e centralizzato.",
+    "worked": "L’assolutismo era un governo in cui il re deteneva un potere assoluto e centralizzato. Si studia il governo e le caratteristiche.",
+    "exercises": [
+     "L’assolutismo era?",
+     "Il re deteneva?",
+     "Il governo era?",
+     "Le caratteristiche erano autoritarie?",
+     "Il potere era assoluto?"
+    ],
+    "test": [
+     "Quale era l’assolutismo?",
+     "Quale potere deteneva il re?",
+     "Quale era il governo?",
+     "Quali erano le caratteristiche?",
+     "Quale era il tipo di potere?"
+    ],
+    "steps": [
+     "Ricordiamo l’assolutismo.",
+     "Studiamo il governo.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "un governo",
+     "assoluto",
+     "centralizzato",
+     "autoritarie",
+     "assoluto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l19": {
+   "it": {
+    "title": "Società e ordini",
+    "theory": "Si studia società e ordini, la struttura sociale e i gruppi nell’età moderna.",
+    "sample": "La società moderna era divisa in ordini sociali con ruoli e privilegi diversi.",
+    "worked": "La società moderna era divisa in ordini sociali con ruoli e privilegi diversi. Si studia la struttura e gli ordini.",
+    "exercises": [
+     "La società era?",
+     "Gli ordini erano?",
+     "I ruoli erano?",
+     "I privilegi erano?",
+     "La struttura era?"
+    ],
+    "test": [
+     "Quale era la società moderna?",
+     "Quale erano gli ordini?",
+     "Quale erano i ruoli?",
+     "Quale erano i privilegi?",
+     "Quale era la struttura?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli ordini.",
+     "Verifichiamo i privilegi."
+    ],
+    "answers": [
+     "divisa",
+     "diversi",
+     "diversi",
+     "diversi",
+     "gerarchica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l20": {
+   "it": {
+    "title": "Economia e campagne",
+    "theory": "Si studia l’economia e le campagne, le attività produttive e il lavoro nell’età moderna.",
+    "sample": "L’economia moderna si basava sulle campagne e sul lavoro agricolo e artigianale.",
+    "worked": "L’economia moderna si basava sulle campagne e sul lavoro agricolo e artigianale. Si studia l’economia e il lavoro.",
+    "exercises": [
+     "L’economia si basava?",
+     "Le campagne erano?",
+     "Il lavoro era?",
+     "Le attività erano?",
+     "L’economia era?"
+    ],
+    "test": [
+     "Sulla cosa si basava l’economia?",
+     "Quale erano le campagne?",
+     "Quale era il lavoro?",
+     "Quale erano le attività?",
+     "Quale era l’economia?"
+    ],
+    "steps": [
+     "Ricordiamo l’economia.",
+     "Studiamo le campagne.",
+     "Verifichiamo il lavoro."
+    ],
+    "answers": [
+     "sull’agricoltura",
+     "fondamentali",
+     "pesante",
+     "produttive",
+     "agricola"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l21": {
+   "it": {
+    "title": "Cultura e illuminismo",
+    "theory": "Si studia la cultura e l’illuminismo, le idee di ragione, libertà e uguaglianza.",
+    "sample": "L’illuminismo diffuse idee di ragione, libertà e uguaglianza che sfidarono l’ordine tradizionale.",
+    "worked": "L’illuminismo diffuse idee di ragione, libertà e uguaglianza che sfidarono l’ordine tradizionale. Si studia le idee e l’impatto.",
+    "exercises": [
+     "L’illuminismo diffuse?",
+     "Le idee erano?",
+     "La ragione era fondamentale?",
+     "La libertà era un valore?",
+     "L’uguaglianza era un valore?"
+    ],
+    "test": [
+     "Cosa diffuse l’illuminismo?",
+     "Quale erano le idee?",
+     "Quale era il ruolo della ragione?",
+     "Quale era il valore della libertà?",
+     "Quale era il valore dell’uguaglianza?"
+    ],
+    "steps": [
+     "Ricordiamo l’illuminismo.",
+     "Poi: Studiamo le idee.",
+     "Verifichiamo i valori."
+    ],
+    "answers": [
+     "idee",
+     "di rinnovamento",
+     "fondamentale",
+     "un valore",
+     "un valore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l22": {
+   "it": {
+    "title": "Rivoluzioni e cambiamenti",
+    "theory": "Si studia le rivoluzioni e i cambiamenti, i movimenti e le trasformazioni dell’età moderna.",
+    "sample": "Le rivoluzioni furono movimenti popolari che portarono cambiamenti e trasformazioni profonde.",
+    "worked": "Le rivoluzioni furono movimenti popolari che portarono cambiamenti e trasformazioni profonde. Si studia i movimenti e le trasformazioni.",
+    "exercises": [
+     "Le rivoluzioni furono?",
+     "I movimenti erano?",
+     "I cambiamenti erano?",
+     "Le trasformazioni erano?",
+     "I movimenti portarono?"
+    ],
+    "test": [
+     "Quale furono le rivoluzioni?",
+     "Quale erano i movimenti?",
+     "Quale erano i cambiamenti?",
+     "Quale erano le trasformazioni?",
+     "Quale portarono i movimenti?"
+    ],
+    "steps": [
+     "Ricordiamo le rivoluzioni.",
+     "Studiamo i movimenti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "movimenti",
+     "popolari",
+     "profondi",
+     "profonde",
+     "trasformazioni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l23": {
+   "it": {
+    "title": "Il mercato mondiale",
+    "theory": "Si studia il mercato mondiale, gli scambi, le rotte e le merci tra i continenti.",
+    "sample": "Il mercato mondiale uni i continenti con rotte e merci di ogni genere.",
+    "worked": "Il mercato mondiale uni i continenti con rotte e merci di ogni genere. Si studia gli scambi e le rotte.",
+    "exercises": [
+     "Il mercato mondiale uni?",
+     "Le rotte erano?",
+     "Le merci erano?",
+     "Gli scambi erano?",
+     "Il mercato era?"
+    ],
+    "test": [
+     "Quali continenti uni il mercato mondiale?",
+     "Quale erano le rotte?",
+     "Quale erano le merci?",
+     "Quale erano gli scambi?",
+     "Quale era il mercato?"
+    ],
+    "steps": [
+     "Ricordiamo il mercato.",
+     "Poi: Studiamo le rotte.",
+     "Verifichiamo le merci."
+    ],
+    "answers": [
+     "i continenti",
+     "multiple",
+     "varie",
+     "vitali",
+     "globale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l24": {
+   "it": {
+    "title": "La transizione alla modernità",
+    "theory": "Si studia la transizione alla modernità, i segni e i processi che portarono all’età contemporanea.",
+    "sample": "La transizione alla modernità fu segnata da processi e segni che prepararono l’età contemporanea.",
+    "worked": "La transizione alla modernità fu segnata da processi e segni che prepararono l’età contemporanea. Si studia i segni e i processi.",
+    "exercises": [
+     "La transizione fu?",
+     "I segni erano?",
+     "I processi erano?",
+     "L’età contemporanea?",
+     "I cambiamenti furono?"
+    ],
+    "test": [
+     "Quale fase fu la transizione?",
+     "Quali erano i segni?",
+     "Quali erano i processi?",
+     "Quale era l’età contemporanea?",
+     "Quali furono i cambiamenti?"
+    ],
+    "steps": [
+     "Ricordiamo la transizione.",
+     "Studiamo i processi.",
+     "Verifichiamo i segni."
+    ],
+    "answers": [
+     "di transizione",
+     "chiari",
+     "trasformanti",
+     "nuova",
+     "profonda"
+    ]
+   }
+  }
+ }
+}

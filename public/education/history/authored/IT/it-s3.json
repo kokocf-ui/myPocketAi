@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S3",
+ "version": "8438aa637643dacb39d39fe892087eb340cddc0be169bcec4d9aec434e9f61b1",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per il biennio della scuola secondaria di secondo grado (D.M. 211/2010): storia, competenze temporali e spaziali, identità e cittadinanza",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Classe terza liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "L’età dell’assolutismo",
+   "keys": [
+    "eu-year-it-medium-s3-l01",
+    "eu-year-it-medium-s3-l02",
+    "eu-year-it-medium-s3-l03",
+    "eu-year-it-medium-s3-l04",
+    "eu-year-it-medium-s3-l05",
+    "eu-year-it-medium-s3-l06",
+    "eu-year-it-medium-s3-l07",
+    "eu-year-it-medium-s3-l08"
+   ]
+  },
+  {
+   "title": "L’Illuminismo",
+   "keys": [
+    "eu-year-it-medium-s3-l09",
+    "eu-year-it-medium-s3-l10",
+    "eu-year-it-medium-s3-l11",
+    "eu-year-it-medium-s3-l12",
+    "eu-year-it-medium-s3-l13",
+    "eu-year-it-medium-s3-l14",
+    "eu-year-it-medium-s3-l15",
+    "eu-year-it-medium-s3-l16"
+   ]
+  },
+  {
+   "title": "Rivoluzioni e trasformazioni",
+   "keys": [
+    "eu-year-it-medium-s3-l17",
+    "eu-year-it-medium-s3-l18",
+    "eu-year-it-medium-s3-l19",
+    "eu-year-it-medium-s3-l20",
+    "eu-year-it-medium-s3-l21",
+    "eu-year-it-medium-s3-l22",
+    "eu-year-it-medium-s3-l23",
+    "eu-year-it-medium-s3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s3-l01": {
+   "it": {
+    "title": "Il potere dei re",
+    "theory": "Si studia il potere dei re nell’età moderna, l’assolutismo e la formazione degli Stati centralizzati.",
+    "sample": "I re assolutisti concentrarono il potere in mano a una autorità centrale e forte.",
+    "worked": "I re assolutisti concentrarono il potere in mano a una autorità centrale e forte. Si studia l’assolutismo e gli Stati.",
+    "exercises": [
+     "I re concentravano?",
+     "L’assolutismo era?",
+     "La formazione degli Stati?",
+     "L’autorità era?",
+     "I re erano?"
+    ],
+    "test": [
+     "Quale potere concentravano i re assolutisti?",
+     "Quale era l’assolutismo?",
+     "Quale fu la formazione degli Stati?",
+     "Quale era l’autorità?",
+     "Quale erano i re?"
+    ],
+    "steps": [
+     "Ricordiamo il potere.",
+     "Studiamo l’assolutismo.",
+     "Verifichiamo gli Stati."
+    ],
+    "answers": [
+     "il potere",
+     "un governo",
+     "centralizzata",
+     "centrale",
+     "sovrani"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l02": {
+   "it": {
+    "title": "Amministrazione e esercito",
+    "theory": "Si studia l’amministrazione e l’esercito, le strutture di governo e la forza militare dello Stato.",
+    "sample": "L’amministrazione e l’esercito erano gli strumenti con cui lo Stato assolutista governava.",
+    "worked": "L’amministrazione e l’esercito erano gli strumenti con cui lo Stato assolutista governava. Si studia la struttura e la forza militare.",
+    "exercises": [
+     "L’amministrazione era?",
+     "L’esercito era?",
+     "Lo Stato governava?",
+     "Le strutture erano?",
+     "La forza militare?"
+    ],
+    "test": [
+     "Quale era l’amministrazione?",
+     "Quale era l’esercito?",
+     "Con cosa governava lo Stato?",
+     "Quale erano le strutture?",
+     "Quale era la forza militare?"
+    ],
+    "steps": [
+     "Ricordiamo l’amministrazione.",
+     "Studiamo l’esercito.",
+     "Verifichiamo il governo."
+    ],
+    "answers": [
+     "strutturale",
+     "organizzata",
+     "con lo Stato",
+     "organizzate",
+     "considerevole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l03": {
+   "it": {
+    "title": "Società e ordini",
+    "theory": "Si studia la società e gli ordini, la struttura e i ruoli dei gruppi sociali.",
+    "sample": "La società assolutista era divisa in ordini con ruoli e privilegi distinti.",
+    "worked": "La società assolutista era divisa in ordini con ruoli e privilegi distinti. Si studia la struttura e i gruppi.",
+    "exercises": [
+     "La società era?",
+     "Gli ordini erano?",
+     "I ruoli erano?",
+     "I privilegi erano?",
+     "I gruppi erano sociali?"
+    ],
+    "test": [
+     "Quale era la società?",
+     "Quale erano gli ordini?",
+     "Quale erano i ruoli?",
+     "Quale erano i privilegi?",
+     "Quali erano i gruppi sociali?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo gli ordini.",
+     "Verifichiamo i gruppi."
+    ],
+    "answers": [
+     "divisa",
+     "diversi",
+     "distinti",
+     "diversi",
+     "sociali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l04": {
+   "it": {
+    "title": "Campagne e lavoro",
+    "theory": "Si studia le campagne e il lavoro, le attività agricole e gli artigiani dell’età moderna.",
+    "sample": "Le campagne fornivano i prodotti e il lavoro agricolo e artigianale era la base dell’economia.",
+    "worked": "Le campagne fornivano i prodotti e il lavoro agricolo e artigianale era la base dell’economia. Si studia il lavoro e le attività.",
+    "exercises": [
+     "Le campagne fornivano?",
+     "Il lavoro agricolo era?",
+     "L’economia si basava?",
+     "Gli artigiani?",
+     "Le attività erano?"
+    ],
+    "test": [
+     "Quale erano le campagne?",
+     "Quale era il lavoro agricolo?",
+     "Sulla cosa si basava l’economia?",
+     "Quale erano gli artigiani?",
+     "Quali erano le attività?"
+    ],
+    "steps": [
+     "Ricordiamo le campagne.",
+     "Poi: Studiamo il lavoro.",
+     "Verifichiamo l’economia."
+    ],
+    "answers": [
+     "prodotti",
+     "fondamentale",
+     "sull’agricoltura",
+     "produttivi",
+     "agricole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l05": {
+   "it": {
+    "title": "Cultura e Chiesa",
+    "theory": "Si studia la cultura e la Chiesa, il controllo culturale e il ruolo religioso nell’età moderna.",
+    "sample": "La Chiesa svolse un ruolo importante nel controllo culturale e morale della società.",
+    "worked": "La Chiesa svolse un ruolo importante nel controllo culturale e morale della società. Si studia il ruolo e la cultura.",
+    "exercises": [
+     "La Chiesa svolse?",
+     "Il controllo era?",
+     "La cultura era?",
+     "La società era religiosa?",
+     "Il ruolo era?"
+    ],
+    "test": [
+     "Quale ruolo svolse la Chiesa?",
+     "Quale era il controllo?",
+     "Quale carattere aveva la cultura?",
+     "Quale era la società religiosa?",
+     "Quale era il ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo la Chiesa.",
+     "Studiamo la cultura.",
+     "Verifichiamo il ruolo."
+    ],
+    "answers": [
+     "culturale",
+     "culturale e morale",
+     "controllata",
+     "religiosa",
+     "importante"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l06": {
+   "it": {
+    "title": "Barocco e arti",
+    "theory": "Si studia il barocco e le arti, le opere e lo stile dell’epoca.",
+    "sample": "Il barocco espresse il potere e la grandezza con opere grandi e maestose.",
+    "worked": "Il barocco espresse il potere e la grandezza con opere grandi e maestose. Si studia lo stile e le opere.",
+    "exercises": [
+     "Il barocco espresse?",
+     "Le opere erano?",
+     "Lo stile era?",
+     "La grandezza era?",
+     "Il potere era?"
+    ],
+    "test": [
+     "Quale espresse il barocco?",
+     "Quale erano le opere barocche?",
+     "Quale era lo stile?",
+     "Quale era la grandezza?",
+     "Quale era il potere?"
+    ],
+    "steps": [
+     "Ricordiamo il barocco.",
+     "Poi: Studiamo le opere.",
+     "Verifichiamo lo stile."
+    ],
+    "answers": [
+     "il potere",
+     "grandi",
+     "maestoso",
+     "presente",
+     "dell’epoca"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l07": {
+   "it": {
+    "title": "Contesti europei",
+    "theory": "Si studia i contesti europei, le varie terre e i loro percorsi nell’età moderna.",
+    "sample": "Le terre europee seguirono percorsi diversi con poteri e società differenti.",
+    "worked": "Le terre europee seguirono percorsi diversi con poteri e società differenti. Si studia i contesti e le differenze.",
+    "exercises": [
+     "Le terre erano?",
+     "I percorsi erano?",
+     "I poteri erano?",
+     "Le società erano diverse?",
+     "Le differenze erano?"
+    ],
+    "test": [
+     "Quale erano le terre europee?",
+     "Quale erano i percorsi?",
+     "Quale erano i poteri?",
+     "Quale erano le società?",
+     "Quale erano le differenze?"
+    ],
+    "steps": [
+     "Ricordiamo i contesti.",
+     "Studiamo i percorsi.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "diverse",
+     "diversi",
+     "diversi",
+     "differenti",
+     "notabili"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l08": {
+   "it": {
+    "title": "Limiti e tensioni",
+    "theory": "Si studia i limiti e le tensioni, le difficoltà e le tensioni sociali dell’età assolutista.",
+    "sample": "L’età assolutista ebbe limiti e tensioni che prepararono i cambiamenti futuri.",
+    "worked": "L’età assolutista ebbe limiti e tensioni che prepararono i cambiamenti futuri. Si studia i limiti e le tensioni.",
+    "exercises": [
+     "L’età ebbe?",
+     "I limiti erano?",
+     "Le tensioni erano?",
+     "I cambiamenti erano futuri?",
+     "Le difficoltà erano?"
+    ],
+    "test": [
+     "Quale cosa ebbe l’età assolutista?",
+     "Quale erano i limiti?",
+     "Quale erano le tensioni?",
+     "Quale erano i cambiamenti?",
+     "Quali erano le difficoltà?"
+    ],
+    "steps": [
+     "Ricordiamo i limiti.",
+     "Studiamo le tensioni.",
+     "Verifichiamo i cambiamenti."
+    ],
+    "answers": [
+     "limiti",
+     "culturali",
+     "sociali",
+     "futuri",
+     "gravi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l09": {
+   "it": {
+    "title": "Le idee illuministiche",
+    "theory": "Si studia le idee illuministiche, la ragione, la libertà e l’uguaglianza.",
+    "sample": "Le idee illuministiche proponevano ragione, libertà e uguaglianza per tutti.",
+    "worked": "Le idee illuministiche proponevano ragione, libertà e uguaglianza per tutti. Si studia le idee e le proposte.",
+    "exercises": [
+     "Le idee proponevano?",
+     "La ragione era?",
+     "La libertà era?",
+     "L’uguaglianza era?",
+     "Le proposte erano riformatrici?"
+    ],
+    "test": [
+     "Quale proponevano le idee illuministiche?",
+     "Quale era la ragione?",
+     "Quale era la libertà?",
+     "Quale era l’uguaglianza?",
+     "Quale erano le proposte?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo le idee.",
+     "Studiamo la ragione.",
+     "Verifichiamo le proposte."
+    ],
+    "answers": [
+     "ragione e libertà",
+     "fondamentale",
+     "un valore",
+     "un valore",
+     "riformatrici"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l10": {
+   "it": {
+    "title": "I pensatori",
+    "theory": "Si studia i pensatori, i filosofi e le loro opere di criticismo e proposta.",
+    "sample": "I pensatori illuministi scrissero opere critiche e proposte per rinnovare la società.",
+    "worked": "I pensatori illuministi scrissero opere critiche e proposte per rinnovare la società. Si studia i filosofi e le opere.",
+    "exercises": [
+     "I pensatori scrissero?",
+     "Le opere erano critiche?",
+     "La critica era fervida?",
+     "Le proposte erano?",
+     "I filosofi erano?"
+    ],
+    "test": [
+     "Quale scrissero i pensatori illuministi?",
+     "Quale erano le opere?",
+     "Quale era il contenuto della critica?",
+     "Quali erano le proposte?",
+     "Quali erano i filosofi?"
+    ],
+    "steps": [
+     "Ricordiamo i pensatori.",
+     "Poi: Studiamo le opere.",
+     "Verifichiamo le proposte."
+    ],
+    "answers": [
+     "opere",
+     "critiche",
+     "fervida",
+     "riformatrici",
+     "intellettuali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l11": {
+   "it": {
+    "title": "Il dibattito pubblico",
+    "theory": "Si studia il dibattito pubblico, la stampa e gli spazi di discussione delle idee.",
+    "sample": "Il dibattito pubblico si svolse su stampa e in caffetterie e saloni dove circolavano idee.",
+    "worked": "Il dibattito pubblico si svolse su stampa e in caffetterie e saloni dove circolavano idee. Si studia gli spazi e il dibattito.",
+    "exercises": [
+     "Il dibattito si svolse?",
+     "La stampa era?",
+     "Gli spazi erano?",
+     "Le idee circolavano?",
+     "Il dibattito era?"
+    ],
+    "test": [
+     "Dove si svolse il dibattito pubblico?",
+     "Quale era la stampa?",
+     "Quale erano gli spazi?",
+     "Come circolavano le idee?",
+     "Quale era il dibattito?"
+    ],
+    "steps": [
+     "Ricordiamo il dibattito.",
+     "Poi: Studiamo la stampa.",
+     "Verifichiamo gli spazi."
+    ],
+    "answers": [
+     "su stampa",
+     "un mezzo",
+     "vari",
+     "con facilità",
+     "vivace"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l12": {
+   "it": {
+    "title": "Critica al potere",
+    "theory": "Si studia la critica al potere, le accuse all’assolutismo e le proposte di cambiamento.",
+    "sample": "La critica illuminista accusò l’assolutismo e propose modelli di governo diversi.",
+    "worked": "La critica illuminista accusò l’assolutismo e propose modelli di governo diversi. Si studia la critica e le proposte.",
+    "exercises": [
+     "La critica accusò?",
+     "Le proposte erano innovatrici?",
+     "I modelli erano?",
+     "Il potere era controverso?",
+     "La critica era chiara?"
+    ],
+    "test": [
+     "Quale accusò la critica illuminista?",
+     "Quale era il contenuto delle proposte?",
+     "Quali erano i modelli di governo?",
+     "Quale era il potere criticato?",
+     "Quale era la critica?"
+    ],
+    "steps": [
+     "Ricordiamo la critica.",
+     "Studiamo le proposte.",
+     "Verifichiamo i modelli."
+    ],
+    "answers": [
+     "l’assolutismo",
+     "di governo",
+     "diversi",
+     "controverso",
+     "fervida"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l13": {
+   "it": {
+    "title": "Società e istruzione",
+    "theory": "Si studia la società e l’istruzione, l’accesso al sapere e la formazione dell’opinione.",
+    "sample": "L’istruzione si estese e l’opinione si formò attraverso il sapere e la lettura.",
+    "worked": "L’istruzione si estese e l’opinione si formò attraverso il sapere e la lettura. Si studia l’istruzione e l’opinione.",
+    "exercises": [
+     "L’istruzione si?",
+     "L’opinione si formò?",
+     "Il sapere era?",
+     "La lettura era?",
+     "La formazione era?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione dell’istruzione?",
+     "Quale fu la formazione dell’opinione?",
+     "Quale era il sapere?",
+     "Quale era la lettura?",
+     "Quale era la formazione?"
+    ],
+    "steps": [
+     "Ricordiamo l’istruzione.",
+     "Studiamo l’opinione.",
+     "Verifichiamo il sapere."
+    ],
+    "answers": [
+     "estese",
+     "attraverso",
+     "diffusa",
+     "vivo",
+     "pubblica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l14": {
+   "it": {
+    "title": "L’impatto delle idee",
+    "theory": "Si studia l’impatto delle idee, le conseguenze e la diffusione nel mondo.",
+    "sample": "Le idee illuministiche ebbero impatto profondo sulla società e si diffuse nel mondo.",
+    "worked": "Le idee illuministiche ebbero impatto profondo sulla società e si diffuse nel mondo. Si studia l’impatto e la diffusione.",
+    "exercises": [
+     "Le idee ebbero?",
+     "L’impatto era?",
+     "La società fu?",
+     "La diffusione fu ampia?",
+     "Le conseguenze erano?"
+    ],
+    "test": [
+     "Quale effetto ebbero le idee?",
+     "Quale era l’impatto?",
+     "Quale fu l’effetto sulla società?",
+     "Quale fu la diffusione?",
+     "Quale erano le conseguenze?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo le idee.",
+     "Poi: Studiamo l’impatto.",
+     "Verifichiamo la diffusione."
+    ],
+    "answers": [
+     "impatto",
+     "profondo",
+     "trasformat",
+     "globale",
+     "notevoli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l15": {
+   "it": {
+    "title": "Contesti e ricezione",
+    "theory": "Si studia i contesti e la ricezione, le differenze di ricezione delle idee in Europa.",
+    "sample": "Le idee illuministiche furono accolte in modo diverso a seconda dei contesti.",
+    "worked": "Le idee illuministiche furono accolte in modo diverso a seconda dei contesti. Si studia la ricezione e i contesti.",
+    "exercises": [
+     "Le idee furono?",
+     "La ricezione era?",
+     "I contesti erano?",
+     "Le differenze erano notevoli?",
+     "La diffusione fu varia?"
+    ],
+    "test": [
+     "Quale fu l’accoglienza delle idee?",
+     "Quale era la ricezione?",
+     "Quali erano i contesti?",
+     "Quale era la natura delle differenze?",
+     "Quale fu la diffusione delle idee?"
+    ],
+    "steps": [
+     "Ricordiamo la ricezione.",
+     "Studiamo i contesti.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "accolte",
+     "diversa",
+     "diverse",
+     "notabili",
+     "differente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l16": {
+   "it": {
+    "title": "Eredità illuminista",
+    "theory": "Si studia l’eredità illuminista, i valori e l’influenza sul mondo moderno.",
+    "sample": "L’eredità illuminista lasciò valori di ragione, libertà e uguaglianza al mondo moderno.",
+    "worked": "L’eredità illuminista lasciò valori di ragione, libertà e uguaglianza al mondo moderno. Si studia i valori e l’influenza.",
+    "exercises": [
+     "L’eredità lasciò?",
+     "I valori erano?",
+     "L’influenza fu?",
+     "Il mondo moderno?",
+     "Le idee durarono?"
+    ],
+    "test": [
+     "Quale lasciò l’eredità illuminista?",
+     "Quale erano i valori?",
+     "Quale fu l’influenza?",
+     "Quale fu il mondo moderno?",
+     "Quanto durarono le idee?"
+    ],
+    "steps": [
+     "Ricordiamo l’eredità.",
+     "Poi: Studiamo i valori.",
+     "Verifichiamo l’influenza."
+    ],
+    "answers": [
+     "valori",
+     "di rinnovamento",
+     "profonda",
+     "trasformat",
+     "nel tempo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l17": {
+   "it": {
+    "title": "Le rivoluzioni",
+    "theory": "Si studia le rivoluzioni, i movimenti e i cambiamenti che portarono trasformazioni.",
+    "sample": "Le rivoluzioni furono movimenti popolari che portarono cambiamenti e trasformazioni profonde.",
+    "worked": "Le rivoluzioni furono movimenti popolari che portarono cambiamenti e trasformazioni profonde. Si studia i movimenti e le trasformazioni.",
+    "exercises": [
+     "Le rivoluzioni furono?",
+     "I movimenti erano?",
+     "I cambiamenti erano?",
+     "Le trasformazioni erano profonde?",
+     "I movimenti popolari erano?"
+    ],
+    "test": [
+     "Quale furono le rivoluzioni?",
+     "Quale erano i movimenti?",
+     "Quale erano i mutamenti?",
+     "Quale erano le trasformazioni?",
+     "Quale erano i movimenti popolari?"
+    ],
+    "steps": [
+     "Ricordiamo le rivoluzioni.",
+     "Studiamo i movimenti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "movimenti",
+     "popolari",
+     "profondi",
+     "profonde",
+     "uniti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l18": {
+   "it": {
+    "title": "Le ragioni della rivolta",
+    "theory": "Si studia le ragioni della rivolta, le cause e le rivendicazioni dei popoli.",
+    "sample": "Le ragioni della rivolta erano ingiustizie, difficoltà e rivendicazioni di diritti.",
+    "worked": "Le ragioni della rivolta erano ingiustizie, difficoltà e rivendicazioni di diritti. Si studia le cause e le rivendicazioni.",
+    "exercises": [
+     "Le ragioni erano?",
+     "Le ingiustizie erano?",
+     "Le difficoltà erano gravi?",
+     "Le rivendicazioni erano?",
+     "I diritti erano fondamentali?"
+    ],
+    "test": [
+     "Quali erano le ragioni della rivolta?",
+     "Quali erano le ingiustizie?",
+     "Quali erano le difficoltà gravi?",
+     "Quali erano le rivendicazioni?",
+     "Quali erano i diritti richiesti?"
+    ],
+    "steps": [
+     "Ricordiamo le ragioni.",
+     "Studiamo le ingiustizie.",
+     "Verifichiamo le rivendicazioni."
+    ],
+    "answers": [
+     "ingiustizie",
+     "gravi",
+     "gravi",
+     "diritti",
+     "fondamentali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l19": {
+   "it": {
+    "title": "Il popolo e il cambiamento",
+    "theory": "Si studia il popolo e il cambiamento, il ruolo delle masse e la trasformazione sociale.",
+    "sample": "Il popolo svolse un ruolo decisivo nel portare il cambiamento e la trasformazione sociale.",
+    "worked": "Il popolo svolse un ruolo decisivo nel portare il cambiamento e la trasformazione sociale. Si studia il ruolo e il cambiamento.",
+    "exercises": [
+     "Il popolo svolse?",
+     "Il cambiamento fu?",
+     "La trasformazione sociale fu?",
+     "Il ruolo era decisivo?",
+     "Le masse erano?"
+    ],
+    "test": [
+     "Quale ruolo svolse il popolo?",
+     "Quale fu il cambiamento?",
+     "Quale fu la portata della trasformazione?",
+     "Quale era il ruolo del popolo?",
+     "Quali erano le masse?"
+    ],
+    "steps": [
+     "Ricordiamo il popolo.",
+     "Studiamo il cambiamento.",
+     "Verifichiamo la trasformazione."
+    ],
+    "answers": [
+     "decisivo",
+     "profondo",
+     "profonda",
+     "centrale",
+     "unite"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l20": {
+   "it": {
+    "title": "Nazioni e confini",
+    "theory": "Si studia le nazioni e i confini, la formazione e i nuovi confini dopo i cambiamenti.",
+    "sample": "Le rivoluzioni portarono alla formazione di nazioni e al ridisegno dei confini.",
+    "worked": "Le rivoluzioni portarono alla formazione di nazioni e al ridisegno dei confini. Si studia le nazioni e i confini.",
+    "exercises": [
+     "Le rivoluzioni portarono?",
+     "Le nazioni si formarono?",
+     "I confini furono?",
+     "Il ridisegno fu?",
+     "Le nazioni erano?"
+    ],
+    "test": [
+     "Quale portarono le rivoluzioni?",
+     "Come si formarono le nazioni?",
+     "Quale furono i confini?",
+     "Quale fu il ridisegno?",
+     "Quale erano le nazioni?"
+    ],
+    "steps": [
+     "Ricordiamo le nazioni.",
+     "Poi: Studiamo i confini.",
+     "Verifichiamo il ridisegno."
+    ],
+    "answers": [
+     "alla formazione",
+     "progressivamente",
+     "ridati",
+     "profondo",
+     "unite"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l21": {
+   "it": {
+    "title": "Le guerre e i conflitti",
+    "theory": "Si studia le guerre e i conflitti, i periodi bellici e le loro conseguenze.",
+    "sample": "Le guerre e i conflitti caratterizzarono il periodo e lasciarono conseguenze profonde.",
+    "worked": "Le guerre e i conflitti caratterizzarono il periodo e lasciarono conseguenze profonde. Si studia i conflitti e le conseguenze.",
+    "exercises": [
+     "Le guerre caratterizzavano?",
+     "I conflitti erano?",
+     "Le conseguenze erano profonde?",
+     "Il periodo fu turbolento?",
+     "Le guerre furono crudeli?"
+    ],
+    "test": [
+     "Quale carattere avevano le guerre?",
+     "Quale erano i conflitti?",
+     "Quale era la portata delle conseguenze?",
+     "Quale fu il periodo bellico?",
+     "Quale furono le guerre?"
+    ],
+    "steps": [
+     "Ricordiamo le guerre.",
+     "Studiamo i conflitti.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "il periodo",
+     "gravi",
+     "profonde",
+     "turbolento",
+     "crudeli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l22": {
+   "it": {
+    "title": "Il nuovo equilibrio",
+    "theory": "Si studia il nuovo equilibrio, la stabilizzazione e la pace dopo i conflitti.",
+    "sample": "Il nuovo equilibrio si construì con accordi e stabilizzazione dopo i grandi conflitti.",
+    "worked": "Il nuovo equilibrio si construì con accordi e stabilizzazione dopo i grandi conflitti. Si studia l’equilibrio e la pace.",
+    "exercises": [
+     "Il nuovo equilibrio si?",
+     "Gli accordi erano?",
+     "La stabilizzazione fu?",
+     "La pace fu duratura?",
+     "Il periodo fu?"
+    ],
+    "test": [
+     "Come si costruì il nuovo equilibrio?",
+     "Quale erano gli accordi?",
+     "Quale fu la stabilizzazione?",
+     "Quale fu la pace?",
+     "Quale fu il periodo?"
+    ],
+    "steps": [
+     "Ricordiamo l’equilibrio.",
+     "Studiamo gli accordi.",
+     "Verifichiamo la pace."
+    ],
+    "answers": [
+     "costruito",
+     "positivi",
+     "graduale",
+     "duratura",
+     "stabile"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l23": {
+   "it": {
+    "title": "Società dopo i cambiamenti",
+    "theory": "Si studia la società dopo i cambiamenti, le trasformazioni e le nuove speranza.",
+    "sample": "La società dopo i cambiamenti si evolse con trasformazioni e nuove speranze.",
+    "worked": "La società dopo i cambiamenti si evolse con trasformazioni e nuove speranze. Si studia la società e le prospettive.",
+    "exercises": [
+     "La società si evolse?",
+     "Le trasformazioni erano?",
+     "Le speranza erano?",
+     "La società fu trasformata?",
+     "Le prospettive erano positive?"
+    ],
+    "test": [
+     "Quale fu l’evoluzione della società?",
+     "Quale era la portata delle trasformazioni?",
+     "Quali erano le speranze?",
+     "Quale fu la società trasformata?",
+     "Quale erano le prospettive?"
+    ],
+    "steps": [
+     "Ricordiamo la società.",
+     "Studiamo le trasformazioni.",
+     "Verifichiamo le speranze."
+    ],
+    "answers": [
+     "con trasformazioni",
+     "profonde",
+     "nuove",
+     "trasformata",
+     "positive"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l24": {
+   "it": {
+    "title": "La transizione verso l’età contemporanea",
+    "theory": "Si studia la transizione verso l’età contemporanea, i segni e i processi della modernità.",
+    "sample": "La transizione verso l’età contemporanea fu segnata da segni e processi di modernità.",
+    "worked": "La transizione verso l’età contemporanea fu segnata da segni e processi di modernità. Si studia la transizione e la modernità.",
+    "exercises": [
+     "La transizione fu?",
+     "I segni erano?",
+     "I processi erano?",
+     "La modernità era?",
+     "La transizione portava?"
+    ],
+    "test": [
+     "Quale fase fu la transizione?",
+     "Quali erano i segni?",
+     "Quali erano i processi?",
+     "Quale era la modernità?",
+     "Che portava la transizione?"
+    ],
+    "steps": [
+     "Ricordiamo la transizione.",
+     "Studiamo i processi.",
+     "Verifichiamo la modernità."
+    ],
+    "answers": [
+     "di transizione",
+     "chiari",
+     "trasformanti",
+     "nuova",
+     "l’età contemporanea"
+    ]
+   }
+  }
+ }
+}

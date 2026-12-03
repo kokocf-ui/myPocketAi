@@ -36,7 +36,9 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Germany (Hessen G9): Geschichte from grade 6 (Sek I 6-10), Oberstufe E/Q1-Q4 = 11-13.
   'DE':{lower:['6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: histoire from CM1 (cycle 3, BO n° 31 2020), collège 6e-3e, lycée 2nde/1re (BO spécial n° 1 2019) and Terminale (BO spécial n° 8 2019), Licence Histoire L1-L3 (Sorbonne).
-  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Storia (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
   'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "7c57489bc997ec81d645e5cf7d48c9a868ce9f2fa14542b779a5ae31b2cc8f5d",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33529",
+ "sourceTitle": "Corso di laurea in Storia — Sapienza Università di Roma (anno 3): storia contemporanea, totalitarismi, guerra fredda, globalizzazione e storiografia",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Laurea triennale, anno 3",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il Novecento globale",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l01",
+    "eu-year-it-advanced-uni-ba-3-l02",
+    "eu-year-it-advanced-uni-ba-3-l03",
+    "eu-year-it-advanced-uni-ba-3-l04",
+    "eu-year-it-advanced-uni-ba-3-l05",
+    "eu-year-it-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Totalitarismi e conflitti",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l07",
+    "eu-year-it-advanced-uni-ba-3-l08",
+    "eu-year-it-advanced-uni-ba-3-l09",
+    "eu-year-it-advanced-uni-ba-3-l10",
+    "eu-year-it-advanced-uni-ba-3-l11",
+    "eu-year-it-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Guerra fredda e globalizzazione",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l13",
+    "eu-year-it-advanced-uni-ba-3-l14",
+    "eu-year-it-advanced-uni-ba-3-l15",
+    "eu-year-it-advanced-uni-ba-3-l16",
+    "eu-year-it-advanced-uni-ba-3-l17",
+    "eu-year-it-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Storiografia e fonti",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l19",
+    "eu-year-it-advanced-uni-ba-3-l20",
+    "eu-year-it-advanced-uni-ba-3-l21",
+    "eu-year-it-advanced-uni-ba-3-l22",
+    "eu-year-it-advanced-uni-ba-3-l23",
+    "eu-year-it-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-3-l01": {
+   "it": {
+    "title": "L’Europa e il mondo",
+    "theory": "Si studia l’Europa e il mondo all’inizio del Novecento, gli equilibri e le trasformazioni.",
+    "sample": "L’Europa del Novecento si scontrò con il mondo in trasformazioni e competizioni globali.",
+    "worked": "L’Europa del Novecento si scontrò con il mondo in trasformazioni e competizioni globali. Si studia l’Europa e gli equilibri.",
+    "exercises": [
+     "L’Europa si?",
+     "Il mondo era?",
+     "Le trasformazioni erano?",
+     "Gli equilibri erano?",
+     "Le competizioni?"
+    ],
+    "test": [
+     "Quale era l’Europa?",
+     "Quale era il mondo?",
+     "Quali erano le trasformazioni?",
+     "Quali erano gli equilibri?",
+     "Quale erano le competizioni?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa.",
+     "Poi: Studiamo il mondo.",
+     "Verifichiamo gli equilibri."
+    ],
+    "answers": [
+     "si scontrò",
+     "in trasformazione",
+     "profonde",
+     "instabili",
+     "globali"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l02": {
+   "it": {
+    "title": "Le dinamiche di potere",
+    "theory": "Si studia le dinamiche di potere, le alleanze e la competizione tra le grandi potenze.",
+    "sample": "Le dinamiche di potere coinvolsero alleanze e competizione tra le grandi potenze.",
+    "worked": "Le dinamiche di potere coinvolsero alleanze e competizione tra le grandi potenze. Si studia le dinamiche e le alleanze.",
+    "exercises": [
+     "Le dinamiche coinvolsero?",
+     "Le alleanze erano?",
+     "La competizione era?",
+     "Le potenze?",
+     "Il potere fu?"
+    ],
+    "test": [
+     "Quale erano le dinamiche?",
+     "Quale erano le alleanze?",
+     "Quale era la competizione?",
+     "Quale erano le potenze?",
+     "Quale era il peso del potere?"
+    ],
+    "steps": [
+     "Ricordiamo le dinamiche.",
+     "Studiamo le alleanze.",
+     "Verifichiamo la competizione."
+    ],
+    "answers": [
+     "coinvolsero",
+     "numerose",
+     "viva",
+     "grandi",
+     "centrale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l03": {
+   "it": {
+    "title": "La prima guerra mondiale",
+    "theory": "Si studia la prima guerra mondiale, le cause, lo svolgimento e le conseguenze.",
+    "sample": "La prima guerra mondiale fu un conflitto globale che cambiaro gli equilibri.",
+    "worked": "La prima guerra mondiale fu un conflitto globale che cambiaro gli equilibri. Si studia le cause e le conseguenze.",
+    "exercises": [
+     "La prima guerra fu?",
+     "Le cause furono?",
+     "Lo svolgimento fu?",
+     "Le conseguenze furono?",
+     "Gli equilibri?"
+    ],
+    "test": [
+     "Quale fu la prima guerra?",
+     "Quali furono le cause?",
+     "Quale fu la dinamica dello svolgimento?",
+     "Quali furono le conseguenze?",
+     "Quali furono gli equilibri?"
+    ],
+    "steps": [
+     "Ricordiamo la prima guerra.",
+     "Poi: Studiamo le cause.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "globale",
+     "diverse",
+     "lungo",
+     "profonde",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l04": {
+   "it": {
+    "title": "Il dopoguerra e la pace",
+    "theory": "Si studia il dopoguerra e la pace, la ricostruzione e gli accordi.",
+    "sample": "Il dopoguerra e la pace portarono ricostruzione e accordi per ricostruire gli equilibri.",
+    "worked": "Il dopoguerra e la pace portarono ricostruzione e accordi per ricostruire gli equilibri. Si studia la ricostruzione e gli accordi.",
+    "exercises": [
+     "Il dopoguerra portò?",
+     "La pace portò?",
+     "La ricostruzione fu?",
+     "Gli accordi erano?",
+     "Gli equilibri furono ricostruiti?"
+    ],
+    "test": [
+     "Quale fu il dopoguerra?",
+     "Quale fu la pace?",
+     "Quale fu la ricostruzione?",
+     "Quali furono gli accordi?",
+     "Quali furono gli equilibri ricostruiti?"
+    ],
+    "steps": [
+     "Ricordiamo il dopoguerra.",
+     "Poi: Studiamo la pace.",
+     "Verifichiamo la ricostruzione."
+    ],
+    "answers": [
+     "ricostruzione",
+     "accordo",
+     "graduale",
+     "difficili",
+     "recuperati"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l05": {
+   "it": {
+    "title": "Le rivoluzioni",
+    "theory": "Si studia le rivoluzioni, i movimenti e le trasformazioni sociali e politiche.",
+    "sample": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche profonde.",
+    "worked": "Le rivoluzioni furono movimenti che portarono trasformazioni sociali e politiche profonde. Si studia i movimenti e le trasformazioni.",
+    "exercises": [
+     "Le rivoluzioni furono?",
+     "I movimenti erano?",
+     "Le trasformazioni furono?",
+     "La società fu trasformata?",
+     "La politica fu?"
+    ],
+    "test": [
+     "Quale furono le rivoluzioni?",
+     "Quali erano i movimenti?",
+     "Quali furono le trasformazioni?",
+     "Quale fu il destino della società?",
+     "Quale fu la politica?"
+    ],
+    "steps": [
+     "Ricordiamo le rivoluzioni.",
+     "Studiamo i movimenti.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "movimenti",
+     "popolari",
+     "profonde",
+     "trasformata",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l06": {
+   "it": {
+    "title": "Le colonie e l’imperialismo",
+    "theory": "Si studia le colonie e l’imperialismo, il dominio e le resistenze.",
+    "sample": "L’imperialismo dominò colonie e provocò resistenze da parte delle popolazioni.",
+    "worked": "L’imperialismo dominò colonie e provocò resistenze da parte delle popolazioni. Si studia il dominio e le resistenze.",
+    "exercises": [
+     "L’imperialismo dominò?",
+     "Le colonie erano?",
+     "Le resistenze furono?",
+     "Le popolazioni?",
+     "Il dominio?"
+    ],
+    "test": [
+     "Quale fu l’imperialismo?",
+     "Quale erano le colonie?",
+     "Quali furono le resistenze?",
+     "Quale erano le popolazioni?",
+     "Quale era il dominio?"
+    ],
+    "steps": [
+     "Ricordiamo l’imperialismo.",
+     "Studiamo le colonie.",
+     "Verifichiamo le resistenze."
+    ],
+    "answers": [
+     "dominò",
+     "dominate",
+     "profonde",
+     "trasformat",
+     "duraturo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l07": {
+   "it": {
+    "title": "I totalitarismi",
+    "theory": "Si studia i totalitarismi, il potere assoluto, il controllo e la repressione.",
+    "sample": "I totalitarismi concentrarono il potere assoluto e controllarono la società con repressione.",
+    "worked": "I totalitarismi concentrarono il potere assoluto e controllarono la società con repressione. Si studia il potere e il controllo.",
+    "exercises": [
+     "I totalitarismi concentravano?",
+     "Il potere era assoluto?",
+     "Il controllo era?",
+     "La repressione?",
+     "La società?"
+    ],
+    "test": [
+     "Quale concentravano i totalitarismi?",
+     "Quale era il potere?",
+     "Quale era il controllo?",
+     "Quale era la repressione?",
+     "Quale era la società?"
+    ],
+    "steps": [
+     "Ricordiamo i totalitarismi.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo il controllo."
+    ],
+    "answers": [
+     "il potere assoluto",
+     "assoluto",
+     "totale",
+     "grave",
+     "dominata"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l08": {
+   "it": {
+    "title": "Guerra e sterminio",
+    "theory": "Si studia guerra e sterminio, le violenze e le loro conseguenze.",
+    "sample": "La guerra e lo sterminio portò violenze e conseguenze devastanti per le popolazioni.",
+    "worked": "La guerra e lo sterminio portò violenze e conseguenze devastanti per le popolazioni. Si studia le violenze e le conseguenze.",
+    "exercises": [
+     "La guerra portò?",
+     "Lo sterminio portò?",
+     "Le violenze furono?",
+     "Le conseguenze furono gravi?",
+     "Le popolazioni furono?"
+    ],
+    "test": [
+     "Quale fu la guerra?",
+     "Quale fu lo sterminio?",
+     "Quali erano le violenze?",
+     "Quali furono le conseguenze devastanti?",
+     "Quali furono le popolazioni coinvolte?"
+    ],
+    "steps": [
+     "Ricordiamo la guerra.",
+     "Studiamo lo sterminio.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "violente",
+     "gravi",
+     "inaudite",
+     "devastanti",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l09": {
+   "it": {
+    "title": "La seconda guerra mondiale",
+    "theory": "Si studia la seconda guerra mondiale, lo svolgimento, le cause e le conseguenze.",
+    "sample": "La seconda guerra mondiale fu un conflitto globale con cause e conseguenze immense.",
+    "worked": "La seconda guerra mondiale fu un conflitto globale con cause e conseguenze immense. Si studia lo svolgimento e le conseguenze.",
+    "exercises": [
+     "La seconda guerra fu?",
+     "Le cause furono gravi?",
+     "Lo svolgimento fu lungo?",
+     "Le conseguenze?",
+     "Il conflitto?"
+    ],
+    "test": [
+     "Quale fu la seconda guerra?",
+     "Quali furono le cause della guerra?",
+     "Quale fu la fase dello svolgimento?",
+     "Quali furono le conseguenze maggiori?",
+     "Quale fu il conflitto globale?"
+    ],
+    "steps": [
+     "Ricordiamo la seconda guerra.",
+     "Poi: Studiamo le cause.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "globale",
+     "diverse",
+     "lungo",
+     "immens",
+     "globale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l10": {
+   "it": {
+    "title": "La pace e il disarmo",
+    "theory": "Si studia la pace e il disarmo, gli accordi e la ricerca di sicurezza.",
+    "sample": "La pace e il disarmo furono obiettivi di accordi e di ricerca di sicurezza.",
+    "worked": "La pace e il disarmo furono obiettivi di accordi e di ricerca di sicurezza. Si studia gli accordi e la sicurezza.",
+    "exercises": [
+     "La pace fu?",
+     "Il disarmo fu?",
+     "Gli accordi erano efficaci?",
+     "La sicurezza?",
+     "La ricerca fu?"
+    ],
+    "test": [
+     "Quale fu la fase della pace?",
+     "Quale fu il disarmo?",
+     "Quali furono gli accordi della pace?",
+     "Quale era il valore della sicurezza?",
+     "Quale fu l’obiettivo della ricerca?"
+    ],
+    "steps": [
+     "Prima: Ricordiamo la pace.",
+     "Studiamo il disarmo.",
+     "Verifichiamo la sicurezza."
+    ],
+    "answers": [
+     "duratura",
+     "graduale",
+     "numerosi",
+     "fondamentale",
+     "attiva"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l11": {
+   "it": {
+    "title": "La decolonizzazione",
+    "theory": "Si studia la decolonizzazione, le richieste e l’acquisizione dell’indipendenza.",
+    "sample": "La decolonizzazione portò i popoli all’indipendenza e alla sovranità.",
+    "worked": "La decolonizzazione portò i popoli all’indipendenza e alla sovranità. Si studia le richieste e l’acquisizione.",
+    "exercises": [
+     "La decolonizzazione portò?",
+     "I popoli acquistarono?",
+     "Le richieste erano?",
+     "L’indipendenza fu?",
+     "La sovranità fu?"
+    ],
+    "test": [
+     "Quale fu la decolonizzazione?",
+     "Quale acquistarono i popoli?",
+     "Quale erano le richieste?",
+     "Quale fu il valore dell’indipendenza?",
+     "Quale fu il valore della sovranità?"
+    ],
+    "steps": [
+     "Ricordiamo la decolonizzazione.",
+     "Studiamo l’indipendenza.",
+     "Verifichiamo la sovranità."
+    ],
+    "answers": [
+     "all’indipendenza",
+     "sovranità",
+     "di dominio",
+     "conquistata",
+     "concreta"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l12": {
+   "it": {
+    "title": "I nuovi equilibri",
+    "theory": "Si studia i nuovi equilibri, la stabilizzazione e gli accordi dopo i conflitti.",
+    "sample": "I nuovi equilibri si costruirono con accordi e stabilizzazione dopo i conflitti.",
+    "worked": "I nuovi equilibri si costruirono con accordi e stabilizzazione dopo i conflitti. Si studia gli accordi e la stabilizzazione.",
+    "exercises": [
+     "I nuovi equilibri si?",
+     "Gli accordi erano numerosi?",
+     "La stabilizzazione fu?",
+     "I conflitti?",
+     "L’equilibrio fu stabile?"
+    ],
+    "test": [
+     "Quale furono i nuovi equilibri?",
+     "Quali erano gli accordi?",
+     "Quale fu la stabilizzazione?",
+     "Quali furono i conflitti superati?",
+     "Quale era il nuovo equilibrio?"
+    ],
+    "steps": [
+     "Ricordiamo gli equilibri.",
+     "Studiamo gli accordi.",
+     "Verifichiamo la stabilizzazione."
+    ],
+    "answers": [
+     "costruirono",
+     "positivi",
+     "graduale",
+     "superati",
+     "stabile"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l13": {
+   "it": {
+    "title": "La guerra fredda",
+    "theory": "Si studia la guerra fredda, la contrapposizione e la tensione tra i blocchi.",
+    "sample": "La guerra fredda fu una contrapposizione tra due blocchi con tensione e competizione.",
+    "worked": "La guerra fredda fu una contrapposizione tra due blocchi con tensione e competizione. Si studia la contrapposizione e la tensione.",
+    "exercises": [
+     "La guerra fredda fu?",
+     "La contrapposizione era?",
+     "I blocchi erano?",
+     "La tensione?",
+     "La competizione fu globale?"
+    ],
+    "test": [
+     "Quale fu la guerra fredda?",
+     "Quale era la contrapposizione?",
+     "Quali erano i blocchi?",
+     "Quale era il livello della tensione?",
+     "Quale era la natura della competizione?"
+    ],
+    "steps": [
+     "Ricordiamo la guerra fredda.",
+     "Studiamo la contrapposizione.",
+     "Verifichiamo la tensione."
+    ],
+    "answers": [
+     "una contrapposizione",
+     "viva",
+     "due",
+     "alta",
+     "viva"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l14": {
+   "it": {
+    "title": "I due blocchi",
+    "theory": "Si studia i due blocchi, l’organizzazione, l’influenza e la costituzione.",
+    "sample": "I due blocchi si organizzarono con influenza e competizione tra le due sponde.",
+    "worked": "I due blocchi si organizzarono con influenza e competizione tra le due sponde. Si studia l’organizzazione e l’influenza.",
+    "exercises": [
+     "I due blocchi si?",
+     "L’organizzazione era?",
+     "L’influenza era?",
+     "La competizione fu intensa?",
+     "Le sponde?"
+    ],
+    "test": [
+     "Quale erano i due blocchi?",
+     "Quale era l’organizzazione?",
+     "Quale era l’influenza?",
+     "Quale era la dinamica della competizione?",
+     "Quale erano le sponde opposte?"
+    ],
+    "steps": [
+     "Ricordiamo i blocchi.",
+     "Studiamo l’organizzazione.",
+     "Verifichiamo l’influenza."
+    ],
+    "answers": [
+     "si organizzarono",
+     "complessa",
+     "significativa",
+     "viva",
+     "opposte"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l15": {
+   "it": {
+    "title": "La distensione e la pace",
+    "theory": "Si studia la distensione e la pace, le fasi e la ricerca di stabilità.",
+    "sample": "La distensione e la pace furono fasi di ricerca di stabilità tra i blocchi.",
+    "worked": "La distensione e la pace furono fasi di ricerca di stabilità tra i blocchi. Si studia le fasi e la stabilità.",
+    "exercises": [
+     "La distensione fu?",
+     "La pace fu duratura?",
+     "Le fasi erano?",
+     "La stabilità?",
+     "La ricerca fu attenta?"
+    ],
+    "test": [
+     "Quale fu la distensione?",
+     "Quale fu la portata della pace?",
+     "Quali erano le fasi?",
+     "Quale era il valore della stabilità?",
+     "Quale fu la ricerca della pace?"
+    ],
+    "steps": [
+     "Ricordiamo la distensione.",
+     "Poi: Studiamo la pace.",
+     "Verifichiamo la stabilità."
+    ],
+    "answers": [
+     "una fase",
+     "duratura",
+     "diverse",
+     "fondamentale",
+     "attiva"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l16": {
+   "it": {
+    "title": "La globalizzazione",
+    "theory": "Si studia la globalizzazione, gli scambi, le interdipendenze e la diffusione.",
+    "sample": "La globalizzazione accelerò gli scambi e le interdipendenze tra i popoli.",
+    "worked": "La globalizzazione accelerò gli scambi e le interdipendenze tra i popoli. Si studia gli scambi e le interdipendenze.",
+    "exercises": [
+     "La globalizzazione accelerò?",
+     "Gli scambi erano?",
+     "Le interdipendenze?",
+     "I popoli?",
+     "La diffusione?"
+    ],
+    "test": [
+     "Quale fu la globalizzazione?",
+     "Quale erano gli scambi?",
+     "Quale erano le interdipendenze?",
+     "Quale erano i popoli?",
+     "Quale fu la diffusione?"
+    ],
+    "steps": [
+     "Ricordiamo la globalizzazione.",
+     "Studiamo gli scambi.",
+     "Verifichiamo le interdipendenze."
+    ],
+    "answers": [
+     "accelerò",
+     "vividi",
+     "forti",
+     "interconnessi",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l17": {
+   "it": {
+    "title": "Innovazioni e società",
+    "theory": "Si studia le innovazioni e la società, le scoperte e le trasformazioni.",
+    "sample": "Le innovazioni portarono scoperte e trasformazioni che cambiarono la società.",
+    "worked": "Le innovazioni portarono scoperte e trasformazioni che cambiaro la società. Si studia le innovazioni e le trasformazioni.",
+    "exercises": [
+     "Le innovazioni portarono?",
+     "Le scoperte erano?",
+     "Le trasformazioni furono profonde?",
+     "La società fu?",
+     "Il cambiamento?"
+    ],
+    "test": [
+     "Quale fu l’effetto delle innovazioni?",
+     "Quale erano le scoperte?",
+     "Quali furono le trasformazioni sociali?",
+     "Quale fu la società trasformata?",
+     "Quale fu la portata del cambiamento?"
+    ],
+    "steps": [
+     "Ricordiamo le innovazioni.",
+     "Studiamo le scoperte.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "scoperte",
+     "rivoluzionarie",
+     "profonde",
+     "trasformat",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l18": {
+   "it": {
+    "title": "I compiti del presente",
+    "theory": "Si studia i compiti del presente, le sfide e le responsabilità del nostro tempo.",
+    "sample": "I compiti del presente coinvolgono sfide e responsabilità per il futuro.",
+    "worked": "I compiti del presente coinvolgono sfide e responsabilità per il futuro. Si studia le sfide e le responsabilità.",
+    "exercises": [
+     "I compiti coinvolgono?",
+     "Le sfide erano?",
+     "Le responsabilità?",
+     "Il futuro?",
+     "Il presente fu complesso?"
+    ],
+    "test": [
+     "Quali sono i compiti?",
+     "Quale erano le sfide?",
+     "Quale erano le responsabilità?",
+     "Quale era il futuro?",
+     "Quale era il presente?"
+    ],
+    "steps": [
+     "Ricordiamo i compiti.",
+     "Poi: Studiamo le sfide.",
+     "Verifichiamo le responsabilità."
+    ],
+    "answers": [
+     "sfide e responsabilità",
+     "gravi",
+     "fondamentali",
+     "futuro",
+     "complesso"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l19": {
+   "it": {
+    "title": "La storiografia contemporanea",
+    "theory": "Si studia la storiografia contemporanea, le correnti e l’evoluzione dell’analisi.",
+    "sample": "La storiografia contemporanea si è evoluta in correnti diverse che hanno rinnovato l’analisi.",
+    "worked": "La storiografia contemporanea si è evoluta in correnti diverse che hanno rinnovato l’analisi. Si studia le correnti e l’evoluzione.",
+    "exercises": [
+     "La storiografia è?",
+     "Le correnti erano?",
+     "L’evoluzione fu?",
+     "L’analisi fu?",
+     "Il rinnovamento?"
+    ],
+    "test": [
+     "Quale è la storiografia?",
+     "Quali erano le correnti?",
+     "Quale fu l’evoluzione?",
+     "Quale era la natura dell’analisi?",
+     "Quale fu il rinnovamento?"
+    ],
+    "steps": [
+     "Ricordiamo la storiografia.",
+     "Studiamo le correnti.",
+     "Verifichiamo l’evoluzione."
+    ],
+    "answers": [
+     "si è evoluta",
+     "diverse",
+     "graduale",
+     "critico",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l20": {
+   "it": {
+    "title": "Fonti e documenti contemporanei",
+    "theory": "Si studia fonti e documenti contemporanei, i tipi e la loro analisi.",
+    "sample": "Le fonti contemporanee conservano documenti che permettono di analizzare il passato.",
+    "worked": "Le fonti contemporanee conservano documenti che permettono di analizzare il passato. Si studia i tipi e l’analisi.",
+    "exercises": [
+     "Le fonti conservano?",
+     "I documenti permettono?",
+     "L’analisi?",
+     "I tipi erano?",
+     "Il passato fu?"
+    ],
+    "test": [
+     "Quale conservano le fonti?",
+     "Cosa permettono i documenti?",
+     "Quale è la natura dell’analisi?",
+     "Quali erano i tipi di fonti?",
+     "Quale era il passato storico?"
+    ],
+    "steps": [
+     "Ricordiamo le fonti.",
+     "Studiamo i documenti.",
+     "Verifichiamo l’analisi."
+    ],
+    "answers": [
+     "documenti",
+     "analizzare",
+     "critica",
+     "vari",
+     "storico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l21": {
+   "it": {
+    "title": "La storia e il metodo",
+    "theory": "Si studia la storia e il metodo, le ipotesi, le fonti e l’interpretazione.",
+    "sample": "La storia equilibra ipotesi, fonti e interpretazione per risolvere problemi.",
+    "worked": "La storia equilibra ipotesi, fonti e interpretazione per risolvere problemi. Si studia il metodo e le ipotesi.",
+    "exercises": [
+     "La storia equilibra?",
+     "Le ipotesi sono?",
+     "Le fonti sono?",
+     "L’interpretazione?",
+     "Il problema fu?"
+    ],
+    "test": [
+     "Quale equilibra la storia?",
+     "Quali sono le ipotesi?",
+     "Quali sono le fonti?",
+     "Quale è il valore dell’interpretazione?",
+     "Quale è il problema?"
+    ],
+    "steps": [
+     "Ricordiamo il metodo.",
+     "Studiamo le ipotesi.",
+     "Verifichiamo l’interpretazione."
+    ],
+    "answers": [
+     "ipotesi e fonti",
+     "di ricerca",
+     "elementi",
+     "critica",
+     "rilevante"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l22": {
+   "it": {
+    "title": "Interpretazioni e dibattito",
+    "theory": "Si studia interpretazioni e dibattito, le posizioni e la discussione.",
+    "sample": "Le interpretazioni e il dibattito coinvolsero posizioni diverse in discussione.",
+    "worked": "Le interpretazioni e il dibattito coinvolsero posizioni diverse in discussione. Si studia le posizioni e il dibattito.",
+    "exercises": [
+     "Le interpretazioni coinvolsero?",
+     "Il dibattito coinvolsero?",
+     "Le posizioni erano?",
+     "La discussione fu?",
+     "Il dibattito?"
+    ],
+    "test": [
+     "Quale erano le interpretazioni?",
+     "Quale fu il dibattito?",
+     "Quale erano le posizioni?",
+     "Quale era la natura della discussione?",
+     "Quale era il dibattito storico?"
+    ],
+    "steps": [
+     "Ricordiamo le interpretazioni.",
+     "Studiamo il dibattito.",
+     "Verifichiamo le posizioni."
+    ],
+    "answers": [
+     "coinvolsero",
+     "coinvolto",
+     "diverse",
+     "viva",
+     "storico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l23": {
+   "it": {
+    "title": "La memoria e il passato",
+    "theory": "Si studia la memoria e il passato, la conservazione e la trasmissione.",
+    "sample": "La memoria e il passato si conservò in testimonianze che trasmisero la storia.",
+    "worked": "La memoria e il passato si conservò in testimonianze che trasmisero la storia. Si studia la memoria e la conservazione.",
+    "exercises": [
+     "La memoria si?",
+     "Le testimonianze?",
+     "La conservazione?",
+     "La trasmissione fu?",
+     "Il passato?"
+    ],
+    "test": [
+     "Quale è la memoria?",
+     "Quale erano le testimonianze?",
+     "Quale era il valore della conservazione?",
+     "Quale fu la trasmissione?",
+     "Quale era il passato tramandato?"
+    ],
+    "steps": [
+     "Ricordiamo la memoria.",
+     "Studiamo le testimonianze.",
+     "Verifichiamo la conservazione."
+    ],
+    "answers": [
+     "conservò",
+     "numerose",
+     "fondamentale",
+     "graduale",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l24": {
+   "it": {
+    "title": "La storia e il futuro",
+    "theory": "Si studia la storia e il futuro, il valore e le prospettive del sapere storico.",
+    "sample": "La storia ha un valore per la comprensione del futuro e delle prospettive.",
+    "worked": "La storia ha un valore per la comprensione del futuro e delle prospettive. Si studia il valore e le prospettive.",
+    "exercises": [
+     "La storia ha?",
+     "Il valore era?",
+     "Il futuro fu?",
+     "Le prospettive?",
+     "Il sapere fu?"
+    ],
+    "test": [
+     "Quale ha la storia?",
+     "Quale era il valore?",
+     "Quale è il futuro?",
+     "Quali sono le prospettive?",
+     "Quale è il ruolo del sapere storico?"
+    ],
+    "steps": [
+     "Ricordiamo la storia.",
+     "Poi: Studiamo il valore.",
+     "Verifichiamo il futuro."
+    ],
+    "answers": [
+     "un valore",
+     "fondamentale",
+     "comprensivo",
+     "positive",
+     "fondamentale"
+    ]
+   }
+  }
+ }
+}

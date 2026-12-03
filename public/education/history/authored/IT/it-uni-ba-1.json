@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "67c73f18fb379cf7ac5ba0cfc64c8a3c5e3d79e4de61e63bd326a307b86ed46a",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33529",
+ "sourceTitle": "Corso di laurea in Storia — Sapienza Università di Roma (anno 1): metodologia della storia, storia greca, storia romana e fonti",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Storia · Laurea triennale, anno 1",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Metodologia e fonti",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l01",
+    "eu-year-it-advanced-uni-ba-1-l02",
+    "eu-year-it-advanced-uni-ba-1-l03",
+    "eu-year-it-advanced-uni-ba-1-l04",
+    "eu-year-it-advanced-uni-ba-1-l05",
+    "eu-year-it-advanced-uni-ba-1-l06"
+   ]
+  },
+  {
+   "title": "La storia greca",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l07",
+    "eu-year-it-advanced-uni-ba-1-l08",
+    "eu-year-it-advanced-uni-ba-1-l09",
+    "eu-year-it-advanced-uni-ba-1-l10",
+    "eu-year-it-advanced-uni-ba-1-l11",
+    "eu-year-it-advanced-uni-ba-1-l12"
+   ]
+  },
+  {
+   "title": "La storia romana",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l13",
+    "eu-year-it-advanced-uni-ba-1-l14",
+    "eu-year-it-advanced-uni-ba-1-l15",
+    "eu-year-it-advanced-uni-ba-1-l16",
+    "eu-year-it-advanced-uni-ba-1-l17",
+    "eu-year-it-advanced-uni-ba-1-l18"
+   ]
+  },
+  {
+   "title": "Fonti e storia",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-1-l19",
+    "eu-year-it-advanced-uni-ba-1-l20",
+    "eu-year-it-advanced-uni-ba-1-l21",
+    "eu-year-it-advanced-uni-ba-1-l22",
+    "eu-year-it-advanced-uni-ba-1-l23",
+    "eu-year-it-advanced-uni-ba-1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-1-l01": {
+   "it": {
+    "title": "La disciplina storica",
+    "theory": "Si studia la disciplina storica, il suo oggetto, i metodi e il suo rapporto con le altre scienze.",
+    "sample": "La storia è la disciplina che studia il passato umano attraverso fonti, metodo e critica.",
+    "worked": "La storia è la disciplina che studia il passato umano attraverso fonti, metodo e critica. Si studia l’oggetto e i metodi della disciplina.",
+    "exercises": [
+     "La storia studia?",
+     "La disciplina usa?",
+     "Le fonti sono strumenti?",
+     "Il metodo è?",
+     "Il rapporto è?"
+    ],
+    "test": [
+     "Quale oggetto ha la storia?",
+     "Quali strumenti usa la disciplina?",
+     "Quale sono gli strumenti di conoscenza?",
+     "Quale è il metodo storico?",
+     "Quale è il rapporto con le scienze?"
+    ],
+    "steps": [
+     "Ricordiamo la disciplina.",
+     "Poi: Studiamo le fonti.",
+     "Verifichiamo il metodo."
+    ],
+    "answers": [
+     "il passato umano",
+     "fonti",
+     "gli elementi di base",
+     "critico",
+     "interdisciplinare"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l02": {
+   "it": {
+    "title": "Fonti e documenti",
+    "theory": "Si studia fonti e documenti, i tipi, la loro produzione e la loro lettura critica.",
+    "sample": "Le fonti sono i documenti che permettono di ricostruire il passato con lettura critica.",
+    "worked": "Le fonti sono i documenti che permettono di ricostruire il passato con lettura critica. Si studia i tipi e la produzione.",
+    "exercises": [
+     "Le fonti sono?",
+     "I documenti permettono?",
+     "La lettura era?",
+     "I tipi erano?",
+     "La produzione era complessa?"
+    ],
+    "test": [
+     "Quale sono le fonti?",
+     "Cosa permettono i documenti?",
+     "Quale era la lettura critica?",
+     "Quali erano i tipi di fonti?",
+     "Quale era la produzione?"
+    ],
+    "steps": [
+     "Ricordiamo le fonti.",
+     "Studiamo i documenti.",
+     "Verifichiamo la lettura."
+    ],
+    "answers": [
+     "documenti",
+     "ricostruire il passato",
+     "critica",
+     "vari",
+     "complessa"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l03": {
+   "it": {
+    "title": "Fonti scritte e materiali",
+    "theory": "Si studia fonti scritte e materiali, le categorie e la loro integrazione.",
+    "sample": "Le fonti scritte e materiali si integrano per ricostruire aspetti complementari del passato.",
+    "worked": "Le fonti scritte e materiali si integrano per ricostruire aspetti complementari del passato. Si studia le categorie e l’integrazione.",
+    "exercises": [
+     "Le fonti scritte sono?",
+     "Le fonti materiali sono?",
+     "Le categorie erano?",
+     "L’integrazione è?",
+     "La ricostruzione è integrata?"
+    ],
+    "test": [
+     "Quale sono le fonti scritte?",
+     "Quale sono le fonti materiali?",
+     "Quale erano le categorie?",
+     "Quale è la sintesi delle fonti?",
+     "Quale è la ricostruzione?"
+    ],
+    "steps": [
+     "Ricordiamo le categorie.",
+     "Studiamo l’integrazione.",
+     "Verifichiamo la ricostruzione."
+    ],
+    "answers": [
+     "scritte",
+     "materiali",
+     "diverse",
+     "complementare",
+     "integrata"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l04": {
+   "it": {
+    "title": "La critica delle fonti",
+    "theory": "Si studia la critica delle fonti, l’attribuzione, la datazione e la valutazione.",
+    "sample": "La critica delle fonti attribuisce, data e valuta i documenti per la loro affidabilità.",
+    "worked": "La critica delle fonti attribuisce, data e valuta i documenti per la loro affidabilità. Si studia l’attribuzione e la datazione.",
+    "exercises": [
+     "La critica attribuisce?",
+     "La critica data?",
+     "La critica valuta?",
+     "L’affidabilità è?",
+     "I documenti sono?"
+    ],
+    "test": [
+     "Quale opera svolge la critica?",
+     "Quale opera svolge la datazione?",
+     "Quale opera svolge la valutazione?",
+     "Quale è l’affidabilità?",
+     "Quale sono i documenti?"
+    ],
+    "steps": [
+     "Ricordiamo la critica.",
+     "Studiamo l’attribuzione.",
+     "Verifichiamo la datazione."
+    ],
+    "answers": [
+     "attribuisce",
+     "data",
+     "valuta",
+     "fondamentale",
+     "vari"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l05": {
+   "it": {
+    "title": "La storia e il tempo",
+    "theory": "Si studia la storia e il tempo, le nozioni di cronologia, periodo e lunga durata.",
+    "sample": "La storia ordina il tempo con cronologia, periodi e lunga durata per comprendere.",
+    "worked": "La storia ordina il tempo con cronologia, periodi e lunga durata per comprendere. Si studia cronologia e periodi.",
+    "exercises": [
+     "La storia ordina?",
+     "La cronologia è?",
+     "I periodi sono?",
+     "La lunga durata?",
+     "Il tempo è?"
+    ],
+    "test": [
+     "Quale ordinamento ha la storia?",
+     "Quale è la cronologia?",
+     "Quale sono i periodi?",
+     "Quale è la lunga durata?",
+     "Quale è il tempo?"
+    ],
+    "steps": [
+     "Ricordiamo il tempo.",
+     "Studiamo la cronologia.",
+     "Verifichiamo i periodi."
+    ],
+    "answers": [
+     "il tempo",
+     "strumento",
+     "divisioni",
+     "un concetto",
+     "storico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l06": {
+   "it": {
+    "title": "Il lavoro dello storico",
+    "theory": "Si studia il lavoro dello storico, le fasi della ricerca e la scrittura della storia.",
+    "sample": "Il lavoro dello storico si articola in ricerca, analisi e scrittura della storia.",
+    "worked": "Il lavoro dello storico si articola in ricerca, analisi e scrittura della storia. Si studia le fasi e la scrittura.",
+    "exercises": [
+     "Il lavoro si?",
+     "La ricerca era?",
+     "L’analisi era?",
+     "La scrittura è?",
+     "Le fasi erano?"
+    ],
+    "test": [
+     "Quale è il lavoro dello storico?",
+     "Quale era la ricerca?",
+     "Quale era l’analisi?",
+     "Quale è la scrittura?",
+     "Quali erano le fasi?"
+    ],
+    "steps": [
+     "Ricordiamo il lavoro.",
+     "Studiamo la ricerca.",
+     "Verifichiamo la scrittura."
+    ],
+    "answers": [
+     "si articola",
+     "fondamentale",
+     "critico",
+     "ricostruttiva",
+     "ordinate"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l07": {
+   "it": {
+    "title": "La civiltà micenea",
+    "theory": "Si studia la civiltà micenea, le scoperte e la sua organizzazione.",
+    "sample": "La civiltà micenea si sviluppò in Grecia con palazzi e una scrittura per l’amministrazione.",
+    "worked": "La civiltà micenea si sviluppò in Grecia con palazzi e una scrittura per l’amministrazione. Si studia la civiltà e le scoperte.",
+    "exercises": [
+     "La civiltà micenea si?",
+     "I palazzi erano?",
+     "La scrittura era?",
+     "L’amministrazione?",
+     "Le scoperte erano?"
+    ],
+    "test": [
+     "Quale civiltà è quella micenea?",
+     "Quale erano i palazzi?",
+     "Quale era la scrittura?",
+     "Quale era l’amministrazione?",
+     "Quali furono le scoperte rilevanti?"
+    ],
+    "steps": [
+     "Ricordiamo la civiltà.",
+     "Poi: Studiamo i palazzi.",
+     "Verifichiamo le scoperte."
+    ],
+    "answers": [
+     "si sviluppò",
+     "impressionanti",
+     "amministrazione",
+     "centrale",
+     "rilevanti"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l08": {
+   "it": {
+    "title": "La civiltà egeo",
+    "theory": "Si studia la civiltà egeo, le fasi e il suo universo nel Mediterraneo.",
+    "sample": "La civiltà egeo si snoddò in fasi diverse e si diffuse nel Mediterraneo.",
+    "worked": "La civiltà egeo si snoddò in fasi diverse e si diffuse nel Mediterraneo. Si studia le fasi e la diffusione.",
+    "exercises": [
+     "La civiltà egeo si?",
+     "Le fasi furono?",
+     "La diffusione fu?",
+     "Il Mediterraneo?",
+     "L’universo era?"
+    ],
+    "test": [
+     "Quale era la civiltà egeo?",
+     "Quali furono le fasi?",
+     "Quale fu la diffusione?",
+     "Quale era il Mediterraneo?",
+     "Quale era l’universo culturale?"
+    ],
+    "steps": [
+     "Ricordiamo la civiltà.",
+     "Poi: Studiamo le fasi.",
+     "Verifichiamo la diffusione."
+    ],
+    "answers": [
+     "si snoddò",
+     "diverse",
+     "viva",
+     "oggetto",
+     "vasto"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l09": {
+   "it": {
+    "title": "Le poleis",
+    "theory": "Si studia le poleis, l’organizzazione e il governo delle città-stato greche.",
+    "sample": "Le poleis erano città-stato autogovernate che organizzavano la vita politica e civile.",
+    "worked": "Le poleis erano città-stato autogovernate che organizzavano la vita politica e civile. Si studia l’organizzazione e il governo.",
+    "exercises": [
+     "Le poleis erano?",
+     "L’organizzazione era?",
+     "Il governo era autonomo?",
+     "La vita politica era?",
+     "La città era?"
+    ],
+    "test": [
+     "Quale erano le poleis?",
+     "Quale era l’organizzazione?",
+     "Quale era la forma di governo?",
+     "Quale era la dinamica politica?",
+     "Quale era la città-stato?"
+    ],
+    "steps": [
+     "Ricordiamo le poleis.",
+     "Studiamo l’organizzazione.",
+     "Verifichiamo il governo."
+    ],
+    "answers": [
+     "città-stato",
+     "comunitaria",
+     "autonomo",
+     "viva",
+     "stata"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l10": {
+   "it": {
+    "title": "La colonizzazione greca",
+    "theory": "Si studia la colonizzazione greca, i motivi e le conseguenze per il Mediterraneo.",
+    "sample": "La colonizzazione greca fondò colonie per motivi demografici ed economici.",
+    "worked": "La colonizzazione greca fondò colonie per motivi demografici ed economici. Si studia i motivi e le conseguenze.",
+    "exercises": [
+     "La colonizzazione fondò?",
+     "I motivi erano?",
+     "Le colonie erano?",
+     "Le conseguenze?",
+     "Il Mediterraneo fu?"
+    ],
+    "test": [
+     "Quale azione compì la colonizzazione?",
+     "Quali erano i motivi?",
+     "Quali erano le colonie?",
+     "Quali erano le conseguenze?",
+     "Quale fu il Mediterraneo?"
+    ],
+    "steps": [
+     "Ricordiamo la colonizzazione.",
+     "Poi: Studiamo i motivi.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "fondò colonie",
+     "demografici ed economici",
+     "numerose",
+     "profonde",
+     "trasformat"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l11": {
+   "it": {
+    "title": "Democrazia e politica",
+    "theory": "Si studia democrazia e politica, il governo del popolo e le istituzioni greche.",
+    "sample": "La democrazia greca vide il governo del popolo con assemblee e magistrature.",
+    "worked": "La democrazia greca vide il governo del popolo con assemblee e magistrature. Si studia il governo e le istituzioni.",
+    "exercises": [
+     "La democrazia vide?",
+     "Il governo era del popolo?",
+     "L’assemblea era?",
+     "Le magistrature erano?",
+     "Le istituzioni erano?"
+    ],
+    "test": [
+     "Quale fu la democrazia greca?",
+     "Quale era il governo del popolo?",
+     "Quale era l’assemblea?",
+     "Quale erano le magistrature?",
+     "Quali erano le istituzioni?"
+    ],
+    "steps": [
+     "Ricordiamo la democrazia.",
+     "Studiamo il governo.",
+     "Verifichiamo le istituzioni."
+    ],
+    "answers": [
+     "il governo del popolo",
+     "del popolo",
+     "deliberativa",
+     "elettive",
+     "complesse"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l12": {
+   "it": {
+    "title": "La crisi e il declino",
+    "theory": "Si studia la crisi e il declino, le guerre e le difficoltà della civiltà greca.",
+    "sample": "La crisi greca fu segnata da guerre e difficoltà che portarono il declino.",
+    "worked": "La crisi greca fu segnata da guerre e difficoltà che portarono il declino. Si studia la crisi e le cause.",
+    "exercises": [
+     "La crisi fu grave?",
+     "Le guerre erano?",
+     "Le difficoltà erano?",
+     "Il declino fu?",
+     "Le cause erano?"
+    ],
+    "test": [
+     "Quale fu la portata della crisi?",
+     "Quale erano le guerre?",
+     "Quali erano le difficoltà?",
+     "Quale fu il declino?",
+     "Quali erano le cause?"
+    ],
+    "steps": [
+     "Ricordiamo la crisi.",
+     "Poi: Studiamo le guerre.",
+     "Verifichiamo il declino."
+    ],
+    "answers": [
+     "grave",
+     "gravi",
+     "gravi",
+     "progressivo",
+     "diversi"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l13": {
+   "it": {
+    "title": "Le origini di Roma",
+    "theory": "Si studia le origini di Roma, la fondazione e i primi insediamenti.",
+    "sample": "Le origini di Roma si collocano in un contesto di insediamenti e contatti nel Lazio.",
+    "worked": "Le origini di Roma si collocano in un contesto di insediamenti e contatti nel Lazio. Si studia la fondazione e il contesto.",
+    "exercises": [
+     "Le origini si?",
+     "La fondazione fu?",
+     "I primi insediamenti?",
+     "Il contesto era?",
+     "Il Lazio era?"
+    ],
+    "test": [
+     "Quale erano le origini di Roma?",
+     "Quale fu la fondazione?",
+     "Quale erano i primi insediamenti?",
+     "Quale era il contesto?",
+     "Quale era il Lazio?"
+    ],
+    "steps": [
+     "Ricordiamo le origini.",
+     "Studiamo la fondazione.",
+     "Verifichiamo il contesto."
+    ],
+    "answers": [
+     "si collocano",
+     "diversa",
+     "numerici",
+     "complesso",
+     "ricco"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l14": {
+   "it": {
+    "title": "La Repubblica",
+    "theory": "Si studia la Repubblica romana, le istituzioni e l’evoluzione del potere.",
+    "sample": "La Repubblica romana si organizzò con istituzioni e un potere espresso da magistrati.",
+    "worked": "La Repubblica romana si organizzò con istituzioni e un potere espresso da magistrati. Si studia le istituzioni e l’evoluzione.",
+    "exercises": [
+     "La Repubblica si?",
+     "Le istituzioni erano repubblicane?",
+     "Il potere era?",
+     "I magistrati erano?",
+     "L’evoluzione fu?"
+    ],
+    "test": [
+     "Quale fu la Repubblica?",
+     "Quali erano le istituzioni repubblicane?",
+     "Quale era il potere?",
+     "Quali erano i magistrati eletti?",
+     "Quale fu l’evoluzione?"
+    ],
+    "steps": [
+     "Ricordiamo la Repubblica.",
+     "Studiamo le istituzioni.",
+     "Verifichiamo il potere."
+    ],
+    "answers": [
+     "si organizzò",
+     "repubblicane",
+     "espresso",
+     "eletti",
+     "graduale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l15": {
+   "it": {
+    "title": "La conquista dell’Italia",
+    "theory": "Si studia la conquista dell’Italia, le guerre e l’unificazione del territorio.",
+    "sample": "La conquista dell’Italia fu operata da Roma con guerre e accordi per unificare il territorio.",
+    "worked": "La conquista dell’Italia fu operata da Roma con guerre e accordi per unificare il territorio. Si studia le guerre e l’unificazione.",
+    "exercises": [
+     "La conquista fu?",
+     "Le guerre furono?",
+     "Gli accordi erano?",
+     "L’unificazione fu?",
+     "Il territorio fu?"
+    ],
+    "test": [
+     "Quale fu la conquista?",
+     "Quali furono le guerre?",
+     "Quale erano gli accordi?",
+     "Quale fu il processo d’unificazione?",
+     "Quale fu il territorio?"
+    ],
+    "steps": [
+     "Ricordiamo la conquista.",
+     "Poi: Studiamo le guerre.",
+     "Verifichiamo l’unificazione."
+    ],
+    "answers": [
+     "operata",
+     "militari",
+     "numerosi",
+     "graduale",
+     "unitario"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l16": {
+   "it": {
+    "title": "Il principato",
+    "theory": "Si studia il principato, l’ordinamento e il potere di Augusto e dei successori.",
+    "sample": "Il principato fu un ordinamento in cui il potere era concentrato nel princeps.",
+    "worked": "Il principato fu un ordinamento in cui il potere era concentrato nel princeps. Si studia l’ordinamento e il potere.",
+    "exercises": [
+     "Il principato fu?",
+     "Il potere era concentrato?",
+     "Il princeps era?",
+     "L’ordinamento era?",
+     "I successori erano?"
+    ],
+    "test": [
+     "Quale fu il principato?",
+     "Quale era la natura del potere?",
+     "Quale era il ruolo del princeps?",
+     "Quale era l’ordinamento?",
+     "Quali erano i successori?"
+    ],
+    "steps": [
+     "Ricordiamo il principato.",
+     "Poi: Studiamo il potere.",
+     "Verifichiamo l’ordinamento."
+    ],
+    "answers": [
+     "un ordinamento",
+     "concentrato",
+     "sovrano",
+     "centralizzato",
+     "vari"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l17": {
+   "it": {
+    "title": "L’Impero",
+    "theory": "Si studia l’Impero romano, la vastità, l’amministrazione e il governo.",
+    "sample": "L’Impero romano fu uno Stato vasto con amministrazione e governo centralizzati.",
+    "worked": "L’Impero romano fu uno Stato vasto con amministrazione e governo centralizzati. Si studia la vastità e l’amministrazione.",
+    "exercises": [
+     "L’Impero fu?",
+     "La vastità era?",
+     "L’amministrazione era?",
+     "Il governo era centrale?",
+     "Lo Stato era vasto?"
+    ],
+    "test": [
+     "Quale fu l’Impero?",
+     "Quale era la vastità?",
+     "Quale era la struttura amministrativa?",
+     "Quale era il sistema di governo?",
+     "Quale era la natura dello Stato?"
+    ],
+    "steps": [
+     "Ricordiamo l’Impero.",
+     "Studiamo l’amministrazione.",
+     "Verifichiamo il governo."
+    ],
+    "answers": [
+     "uno Stato",
+     "grandissima",
+     "centralizzata",
+     "centrale",
+     "vasto"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l18": {
+   "it": {
+    "title": "La crisi e la caduta",
+    "theory": "Si studia la crisi e la caduta, le cause e il tramonto dell’Impero d’Occidente.",
+    "sample": "La crisi dell’Impero fu segnata da cause interne ed esterne che portarono la caduta.",
+    "worked": "La crisi dell’Impero fu segnata da cause interne ed esterne che portarono la caduta. Si studia la crisi e le cause.",
+    "exercises": [
+     "La crisi fu profonda?",
+     "Le cause furono?",
+     "La caduta fu?",
+     "L’Occidente?",
+     "Il tramonto fu?"
+    ],
+    "test": [
+     "Quale fu il carattere della crisi?",
+     "Quali furono le cause?",
+     "Quale fu la caduta?",
+     "Quale era la situazione dell’Occidente?",
+     "Quale fu il tramonto?"
+    ],
+    "steps": [
+     "Ricordiamo la crisi.",
+     "Poi: Studiamo le cause.",
+     "Verifichiamo la caduta."
+    ],
+    "answers": [
+     "grave",
+     "interne ed esterne",
+     "inevitable",
+     "complessa",
+     "progressivo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l19": {
+   "it": {
+    "title": "Le fonti letterarie",
+    "theory": "Si studia le fonti letterarie, gli autori e la loro problematicità.",
+    "sample": "Le fonti letterarie sono opere di autori che narrano fatti con intenti e posizioni.",
+    "worked": "Le fonti letterarie sono opere di autori che narrano fatti con intenti e posizioni. Si studia gli autori e la problematicità.",
+    "exercises": [
+     "Le fonti sono opere?",
+     "Gli autori erano?",
+     "La narrazione era?",
+     "Gli intenti erano?",
+     "La problematicità fu?"
+    ],
+    "test": [
+     "Quale sono le fonti letterarie?",
+     "Quale erano gli autori?",
+     "Quale era la forma della narrazione?",
+     "Quali erano gli intenti?",
+     "Quale è la problematicità delle fonti?"
+    ],
+    "steps": [
+     "Ricordiamo le fonti.",
+     "Studiamo gli autori.",
+     "Verifichiamo la narrazione."
+    ],
+    "answers": [
+     "opere",
+     "intellettuali",
+     "narrativa",
+     "vari",
+     "riconosciuta"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l20": {
+   "it": {
+    "title": "Le fonti epigrafici e normative",
+    "theory": "Si studia le fonti epigrafici e normative, le iscrizioni e le norme.",
+    "sample": "Le fonti epigrafici e normative conservano iscrizioni e norme di vari contesti.",
+    "worked": "Le fonti epigrafici e normative conservano iscrizioni e norme di vari contesti. Si studia le iscrizioni e le norme.",
+    "exercises": [
+     "Le fonti conservano?",
+     "Le iscrizioni sono?",
+     "Le norme erano?",
+     "I contesti erano?",
+     "Le fonti sono documentarie?"
+    ],
+    "test": [
+     "Quale conservano le fonti?",
+     "Quale sono le iscrizioni?",
+     "Quale erano le norme?",
+     "Quali erano i contesti?",
+     "Quale è il valore delle fonti?"
+    ],
+    "steps": [
+     "Ricordiamo le fonti.",
+     "Studiamo le iscrizioni.",
+     "Verifichiamo le norme."
+    ],
+    "answers": [
+     "iscrizioni e norme",
+     "iscrizione",
+     "dirette",
+     "vari",
+     "documentarie"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l21": {
+   "it": {
+    "title": "Archeologia e reperti",
+    "theory": "Si studia archeologia e reperti, la ricerca e l’interpretazione dei reperti.",
+    "sample": "L’archeologia studia i reperti materiali per interpretare la vita e le attività del passato.",
+    "worked": "L’archeologia studia i reperti materiali per interpretare la vita e le attività del passato. Si studia la ricerca e l’interpretazione.",
+    "exercises": [
+     "L’archeologia studia?",
+     "I reperti erano?",
+     "La ricerca fu?",
+     "L’interpretazione?",
+     "La vita era?"
+    ],
+    "test": [
+     "Quale studia l’archeologia?",
+     "Quale erano i reperti?",
+     "Quale era la natura della ricerca?",
+     "Quale è il ruolo dell’interpretazione?",
+     "Quale era la vita del passato?"
+    ],
+    "steps": [
+     "Ricordiamo l’archeologia.",
+     "Poi: Studiamo i reperti.",
+     "Verifichiamo l’interpretazione."
+    ],
+    "answers": [
+     "reperti materiali",
+     "materiali",
+     "sistematica",
+     "critica",
+     "del passato"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l22": {
+   "it": {
+    "title": "La storiografia moderna",
+    "theory": "Si studia la storiografia moderna, le correnti e l’evoluzione dell’analisi storica.",
+    "sample": "La storiografia moderna si è evoluta in correnti diverse che hanno rinnovato l’analisi.",
+    "worked": "La storiografia moderna si è evoluta in correnti diverse che hanno rinnovato l’analisi. Si studia le correnti e l’evoluzione.",
+    "exercises": [
+     "La storiografia è?",
+     "Le correnti furono?",
+     "L’evoluzione fu graduale?",
+     "L’analisi era critica?",
+     "Il rinnovamento fu?"
+    ],
+    "test": [
+     "Quale è la storiografia?",
+     "Quali furono le correnti?",
+     "Quale fu il processo di evoluzione?",
+     "Quale era la natura dell’analisi?",
+     "Quale fu il rinnovamento?"
+    ],
+    "steps": [
+     "Ricordiamo la storiografia.",
+     "Studiamo le correnti.",
+     "Verifichiamo l’evoluzione."
+    ],
+    "answers": [
+     "si è evoluta",
+     "diverse",
+     "graduale",
+     "critica",
+     "profondo"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l23": {
+   "it": {
+    "title": "La storia antica e noi",
+    "theory": "Si studia la storia antica e noi, il valore e l’interesse per il passato.",
+    "sample": "La storia antica ha un valore per la comprensione del presente e delle istituzioni.",
+    "worked": "La storia antica ha un valore per la comprensione del presente e delle istituzioni. Si studia il valore e l’interesse.",
+    "exercises": [
+     "La storia antica ha?",
+     "Il valore era?",
+     "La comprensione?",
+     "Il presente?",
+     "Le istituzioni erano antiche?"
+    ],
+    "test": [
+     "Quale ha la storia antica?",
+     "Quale era il valore storico?",
+     "Quale è la comprensione?",
+     "Quale è il rapporto con il presente?",
+     "Quali sono le istituzioni?"
+    ],
+    "steps": [
+     "Ricordiamo la storia.",
+     "Poi: Studiamo il valore.",
+     "Verifichiamo il presente."
+    ],
+    "answers": [
+     "un valore",
+     "fondamentale",
+     "comprensiva",
+     "trasformat",
+     "diverse"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-1-l24": {
+   "it": {
+    "title": "Metodo e problema",
+    "theory": "Si studia metodo e problema, l’equilibrio tra fonti, ipotesi e interpretazione.",
+    "sample": "Il metodo storico equilibra fonti, ipotesi e interpretazione per risolvere problemi.",
+    "worked": "Il metodo storico equilibra fonti, ipotesi e interpretazione per risolvere problemi. Si studia il metodo e il problema.",
+    "exercises": [
+     "Il metodo equilibra?",
+     "Le fonti sono elementi?",
+     "Le ipotesi sono?",
+     "L’interpretazione fu utile?",
+     "Il problema fu?"
+    ],
+    "test": [
+     "Quale equilibra il metodo?",
+     "Quali sono le fonti?",
+     "Quali sono le ipotesi?",
+     "Quale è la natura dell’interpretazione?",
+     "Quale è il problema storico?"
+    ],
+    "steps": [
+     "Ricordiamo il metodo.",
+     "Studiamo le ipotesi.",
+     "Verifichiamo l’interpretazione."
+    ],
+    "answers": [
+     "fonti e ipotesi",
+     "elementi",
+     "di ricerca",
+     "critica",
+     "rilevante"
+    ]
+   }
+  }
+ }
+}
