@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P1",
+ "version": "349458bf55ed2f26c9d5a9f246142e520c51ce090efa4e3a72088e9d5df62a57",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 221/2025) e Indicazioni previgenti (DM 254/2012): Scienze della natura",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Biologia · Scienze della natura",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il vivente e le piante",
+   "keys": [
+    "eu-year-it-beginner-p1-l01",
+    "eu-year-it-beginner-p1-l02",
+    "eu-year-it-beginner-p1-l03",
+    "eu-year-it-beginner-p1-l04",
+    "eu-year-it-beginner-p1-l05",
+    "eu-year-it-beginner-p1-l06",
+    "eu-year-it-beginner-p1-l07",
+    "eu-year-it-beginner-p1-l08"
+   ]
+  },
+  {
+   "title": "Gli animali",
+   "keys": [
+    "eu-year-it-beginner-p1-l09",
+    "eu-year-it-beginner-p1-l10",
+    "eu-year-it-beginner-p1-l11",
+    "eu-year-it-beginner-p1-l12",
+    "eu-year-it-beginner-p1-l13",
+    "eu-year-it-beginner-p1-l14",
+    "eu-year-it-beginner-p1-l15",
+    "eu-year-it-beginner-p1-l16"
+   ]
+  },
+  {
+   "title": "Il corpo umano",
+   "keys": [
+    "eu-year-it-beginner-p1-l17",
+    "eu-year-it-beginner-p1-l18",
+    "eu-year-it-beginner-p1-l19",
+    "eu-year-it-beginner-p1-l20",
+    "eu-year-it-beginner-p1-l21",
+    "eu-year-it-beginner-p1-l22",
+    "eu-year-it-beginner-p1-l23",
+    "eu-year-it-beginner-p1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p1-l01": {
+   "it": {
+    "title": "Le cose viventi e non",
+    "theory": "La disciplina della Biologia studia le cose viventi e non con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le cose viventi e non, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le cose viventi e non nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le cose viventi e non nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le cose viventi e non e il suo ruolo nella disciplina. (Le cose viventi e non)",
+     "Quali sono le caratteristiche principali di Le cose viventi e non che si devono ricordare? (Le cose viventi e non)",
+     "Cita un esempio concreto di Le cose viventi e non nello studio della disciplina. (Le cose viventi e non)",
+     "Perché Le cose viventi e non è importante? Rispondi in una frase chiara. (Le cose viventi e non)",
+     "Indica con quali parole chiave si può descrivere Le cose viventi e non e il suo concetto. (Le cose viventi e non)"
+    ],
+    "test": [
+     "Cosa si intende per Le cose viventi e non nel linguaggio della disciplina? (Le cose viventi e non)",
+     "Quale frase definisce correttamente Le cose viventi e non tra le seguenti? (Le cose viventi e non)",
+     "Come si applica Le cose viventi e non in un esempio concreto di studio? (Le cose viventi e non)",
+     "Quale passaggio è essenziale quando si lavora con Le cose viventi e non? (Le cose viventi e non)",
+     "Racconta in due battute il motivo per cui Le cose viventi e non ha un ruolo centrale. (Le cose viventi e non)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le cose viventi e non e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le cose viventi e non al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le cose viventi e non.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le cose viventi e non e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le cose viventi e non",
+     "proprietà di Le cose viventi e non",
+     "esempio di Le cose viventi e non",
+     "importanza di Le cose viventi e non",
+     "verifica di Le cose viventi e non"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l02": {
+   "it": {
+    "title": "Le piante e le loro parti",
+    "theory": "La disciplina della Biologia studia le piante e le loro parti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le piante e le loro parti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le piante e le loro parti nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le piante e le loro parti nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le piante e le loro parti e il suo ruolo nella disciplina. (Le piante e le loro parti)",
+     "Quali sono le caratteristiche principali di Le piante e le loro parti che si devono ricordare? (Le piante e le loro parti)",
+     "Cita un esempio concreto di Le piante e le loro parti nello studio della disciplina. (Le piante e le loro parti)",
+     "Perché Le piante e le loro parti è importante? Rispondi in una frase chiara. (Le piante e le loro parti)",
+     "Indica con quali parole chiave si può descrivere Le piante e le loro parti e il suo concetto. (Le piante e le loro parti)"
+    ],
+    "test": [
+     "Cosa si intende per Le piante e le loro parti nel linguaggio della disciplina? (Le piante e le loro parti)",
+     "Quale frase definisce correttamente Le piante e le loro parti tra le seguenti? (Le piante e le loro parti)",
+     "Come si applica Le piante e le loro parti in un esempio concreto di studio? (Le piante e le loro parti)",
+     "Quale passaggio è essenziale quando si lavora con Le piante e le loro parti? (Le piante e le loro parti)",
+     "Racconta in due battute il motivo per cui Le piante e le loro parti ha un ruolo centrale. (Le piante e le loro parti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le piante e le loro parti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le piante e le loro parti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le piante e le loro parti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le piante e le loro parti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le piante e le loro parti",
+     "proprietà di Le piante e le loro parti",
+     "esempio di Le piante e le loro parti",
+     "importanza di Le piante e le loro parti",
+     "verifica di Le piante e le loro parti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l03": {
+   "it": {
+    "title": "Le foglie e la fotosintesi",
+    "theory": "La disciplina della Biologia studia le foglie e la fotosintesi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le foglie e la fotosintesi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le foglie e la fotosintesi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le foglie e la fotosintesi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le foglie e la fotosintesi e il suo ruolo nella disciplina. (Le foglie e la fotosintesi)",
+     "Quali sono le caratteristiche principali di Le foglie e la fotosintesi che si devono ricordare? (Le foglie e la fotosintesi)",
+     "Cita un esempio concreto di Le foglie e la fotosintesi nello studio della disciplina. (Le foglie e la fotosintesi)",
+     "Perché Le foglie e la fotosintesi è importante? Rispondi in una frase chiara. (Le foglie e la fotosintesi)",
+     "Indica con quali parole chiave si può descrivere Le foglie e la fotosintesi e il suo concetto. (Le foglie e la fotosintesi)"
+    ],
+    "test": [
+     "Cosa si intende per Le foglie e la fotosintesi nel linguaggio della disciplina? (Le foglie e la fotosintesi)",
+     "Quale frase definisce correttamente Le foglie e la fotosintesi tra le seguenti? (Le foglie e la fotosintesi)",
+     "Come si applica Le foglie e la fotosintesi in un esempio concreto di studio? (Le foglie e la fotosintesi)",
+     "Quale passaggio è essenziale quando si lavora con Le foglie e la fotosintesi? (Le foglie e la fotosintesi)",
+     "Racconta in due battute il motivo per cui Le foglie e la fotosintesi ha un ruolo centrale. (Le foglie e la fotosintesi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le foglie e la fotosintesi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le foglie e la fotosintesi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le foglie e la fotosintesi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le foglie e la fotosintesi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le foglie e la fotosintesi",
+     "proprietà di Le foglie e la fotosintesi",
+     "esempio di Le foglie e la fotosintesi",
+     "importanza di Le foglie e la fotosintesi",
+     "verifica di Le foglie e la fotosintesi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l04": {
+   "it": {
+    "title": "Le radici e l’acqua",
+    "theory": "La disciplina della Biologia studia le radici e l’acqua con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le radici e l’acqua, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le radici e l’acqua nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le radici e l’acqua nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le radici e l’acqua e il suo ruolo nella disciplina. (Le radici e l’acqua)",
+     "Quali sono le caratteristiche principali di Le radici e l’acqua che si devono ricordare? (Le radici e l’acqua)",
+     "Cita un esempio concreto di Le radici e l’acqua nello studio della disciplina. (Le radici e l’acqua)",
+     "Perché Le radici e l’acqua è importante? Rispondi in una frase chiara. (Le radici e l’acqua)",
+     "Indica con quali parole chiave si può descrivere Le radici e l’acqua e il suo concetto. (Le radici e l’acqua)"
+    ],
+    "test": [
+     "Cosa si intende per Le radici e l’acqua nel linguaggio della disciplina? (Le radici e l’acqua)",
+     "Quale frase definisce correttamente Le radici e l’acqua tra le seguenti? (Le radici e l’acqua)",
+     "Come si applica Le radici e l’acqua in un esempio concreto di studio? (Le radici e l’acqua)",
+     "Quale passaggio è essenziale quando si lavora con Le radici e l’acqua? (Le radici e l’acqua)",
+     "Racconta in due battute il motivo per cui Le radici e l’acqua ha un ruolo centrale. (Le radici e l’acqua)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le radici e l’acqua e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le radici e l’acqua al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le radici e l’acqua.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le radici e l’acqua e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le radici e l’acqua",
+     "proprietà di Le radici e l’acqua",
+     "esempio di Le radici e l’acqua",
+     "importanza di Le radici e l’acqua",
+     "verifica di Le radici e l’acqua"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l05": {
+   "it": {
+    "title": "I fiori e i frutti",
+    "theory": "La disciplina della Biologia studia i fiori e i frutti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i fiori e i frutti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i fiori e i frutti nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i fiori e i frutti nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I fiori e i frutti e il suo ruolo nella disciplina. (I fiori e i frutti)",
+     "Quali sono le caratteristiche principali di I fiori e i frutti che si devono ricordare? (I fiori e i frutti)",
+     "Cita un esempio concreto di I fiori e i frutti nello studio della disciplina. (I fiori e i frutti)",
+     "Perché I fiori e i frutti è importante? Rispondi in una frase chiara. (I fiori e i frutti)",
+     "Indica con quali parole chiave si può descrivere I fiori e i frutti e il suo concetto. (I fiori e i frutti)"
+    ],
+    "test": [
+     "Cosa si intende per I fiori e i frutti nel linguaggio della disciplina? (I fiori e i frutti)",
+     "Quale frase definisce correttamente I fiori e i frutti tra le seguenti? (I fiori e i frutti)",
+     "Come si applica I fiori e i frutti in un esempio concreto di studio? (I fiori e i frutti)",
+     "Quale passaggio è essenziale quando si lavora con I fiori e i frutti? (I fiori e i frutti)",
+     "Racconta in due battute il motivo per cui I fiori e i frutti ha un ruolo centrale. (I fiori e i frutti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I fiori e i frutti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I fiori e i frutti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I fiori e i frutti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I fiori e i frutti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I fiori e i frutti",
+     "proprietà di I fiori e i frutti",
+     "esempio di I fiori e i frutti",
+     "importanza di I fiori e i frutti",
+     "verifica di I fiori e i frutti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l06": {
+   "it": {
+    "title": "Gli alberi e le stagioni",
+    "theory": "La disciplina della Biologia studia gli alberi e le stagioni con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di gli alberi e le stagioni, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di gli alberi e le stagioni nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di gli alberi e le stagioni nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Gli alberi e le stagioni e il suo ruolo nella disciplina. (Gli alberi e le stagioni)",
+     "Quali sono le caratteristiche principali di Gli alberi e le stagioni che si devono ricordare? (Gli alberi e le stagioni)",
+     "Cita un esempio concreto di Gli alberi e le stagioni nello studio della disciplina. (Gli alberi e le stagioni)",
+     "Perché Gli alberi e le stagioni è importante? Rispondi in una frase chiara. (Gli alberi e le stagioni)",
+     "Indica con quali parole chiave si può descrivere Gli alberi e le stagioni e il suo concetto. (Gli alberi e le stagioni)"
+    ],
+    "test": [
+     "Cosa si intende per Gli alberi e le stagioni nel linguaggio della disciplina? (Gli alberi e le stagioni)",
+     "Quale frase definisce correttamente Gli alberi e le stagioni tra le seguenti? (Gli alberi e le stagioni)",
+     "Come si applica Gli alberi e le stagioni in un esempio concreto di studio? (Gli alberi e le stagioni)",
+     "Quale passaggio è essenziale quando si lavora con Gli alberi e le stagioni? (Gli alberi e le stagioni)",
+     "Racconta in due battute il motivo per cui Gli alberi e le stagioni ha un ruolo centrale. (Gli alberi e le stagioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Gli alberi e le stagioni e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Gli alberi e le stagioni al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Gli alberi e le stagioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Gli alberi e le stagioni e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Gli alberi e le stagioni",
+     "proprietà di Gli alberi e le stagioni",
+     "esempio di Gli alberi e le stagioni",
+     "importanza di Gli alberi e le stagioni",
+     "verifica di Gli alberi e le stagioni"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l07": {
+   "it": {
+    "title": "Il sole e l’acqua",
+    "theory": "La disciplina della Biologia studia il sole e l’acqua con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il sole e l’acqua, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il sole e l’acqua nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il sole e l’acqua nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sole e l’acqua e il suo ruolo nella disciplina. (Il sole e l’acqua)",
+     "Quali sono le caratteristiche principali di Il sole e l’acqua che si devono ricordare? (Il sole e l’acqua)",
+     "Cita un esempio concreto di Il sole e l’acqua nello studio della disciplina. (Il sole e l’acqua)",
+     "Perché Il sole e l’acqua è importante? Rispondi in una frase chiara. (Il sole e l’acqua)",
+     "Indica con quali parole chiave si può descrivere Il sole e l’acqua e il suo concetto. (Il sole e l’acqua)"
+    ],
+    "test": [
+     "Cosa si intende per Il sole e l’acqua nel linguaggio della disciplina? (Il sole e l’acqua)",
+     "Quale frase definisce correttamente Il sole e l’acqua tra le seguenti? (Il sole e l’acqua)",
+     "Come si applica Il sole e l’acqua in un esempio concreto di studio? (Il sole e l’acqua)",
+     "Quale passaggio è essenziale quando si lavora con Il sole e l’acqua? (Il sole e l’acqua)",
+     "Racconta in due battute il motivo per cui Il sole e l’acqua ha un ruolo centrale. (Il sole e l’acqua)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sole e l’acqua e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il sole e l’acqua al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sole e l’acqua.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sole e l’acqua e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il sole e l’acqua",
+     "proprietà di Il sole e l’acqua",
+     "esempio di Il sole e l’acqua",
+     "importanza di Il sole e l’acqua",
+     "verifica di Il sole e l’acqua"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l08": {
+   "it": {
+    "title": "Il rispetto delle piante",
+    "theory": "La disciplina della Biologia studia il rispetto delle piante con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il rispetto delle piante, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il rispetto delle piante nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il rispetto delle piante nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il rispetto delle piante e il suo ruolo nella disciplina. (Il rispetto delle piante)",
+     "Quali sono le caratteristiche principali di Il rispetto delle piante che si devono ricordare? (Il rispetto delle piante)",
+     "Cita un esempio concreto di Il rispetto delle piante nello studio della disciplina. (Il rispetto delle piante)",
+     "Perché Il rispetto delle piante è importante? Rispondi in una frase chiara. (Il rispetto delle piante)",
+     "Indica con quali parole chiave si può descrivere Il rispetto delle piante e il suo concetto. (Il rispetto delle piante)"
+    ],
+    "test": [
+     "Cosa si intende per Il rispetto delle piante nel linguaggio della disciplina? (Il rispetto delle piante)",
+     "Quale frase definisce correttamente Il rispetto delle piante tra le seguenti? (Il rispetto delle piante)",
+     "Come si applica Il rispetto delle piante in un esempio concreto di studio? (Il rispetto delle piante)",
+     "Quale passaggio è essenziale quando si lavora con Il rispetto delle piante? (Il rispetto delle piante)",
+     "Racconta in due battute il motivo per cui Il rispetto delle piante ha un ruolo centrale. (Il rispetto delle piante)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il rispetto delle piante e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il rispetto delle piante al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il rispetto delle piante.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il rispetto delle piante e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il rispetto delle piante",
+     "proprietà di Il rispetto delle piante",
+     "esempio di Il rispetto delle piante",
+     "importanza di Il rispetto delle piante",
+     "verifica di Il rispetto delle piante"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l09": {
+   "it": {
+    "title": "Le caratteristiche degli animali",
+    "theory": "La disciplina della Biologia studia le caratteristiche degli animali con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le caratteristiche degli animali, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le caratteristiche degli animali nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le caratteristiche degli animali nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le caratteristiche degli animali e il suo ruolo nella disciplina. (Le caratteristiche degli animali)",
+     "Quali sono le caratteristiche principali di Le caratteristiche degli animali che si devono ricordare? (Le caratteristiche degli animali)",
+     "Cita un esempio concreto di Le caratteristiche degli animali nello studio della disciplina. (Le caratteristiche degli animali)",
+     "Perché Le caratteristiche degli animali è importante? Rispondi in una frase chiara. (Le caratteristiche degli animali)",
+     "Indica con quali parole chiave si può descrivere Le caratteristiche degli animali e il suo concetto. (Le caratteristiche degli animali)"
+    ],
+    "test": [
+     "Cosa si intende per Le caratteristiche degli animali nel linguaggio della disciplina? (Le caratteristiche degli animali)",
+     "Quale frase definisce correttamente Le caratteristiche degli animali tra le seguenti? (Le caratteristiche degli animali)",
+     "Come si applica Le caratteristiche degli animali in un esempio concreto di studio? (Le caratteristiche degli animali)",
+     "Quale passaggio è essenziale quando si lavora con Le caratteristiche degli animali? (Le caratteristiche degli animali)",
+     "Racconta in due battute il motivo per cui Le caratteristiche degli animali ha un ruolo centrale. (Le caratteristiche degli animali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le caratteristiche degli animali e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le caratteristiche degli animali al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le caratteristiche degli animali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le caratteristiche degli animali e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le caratteristiche degli animali",
+     "proprietà di Le caratteristiche degli animali",
+     "esempio di Le caratteristiche degli animali",
+     "importanza di Le caratteristiche degli animali",
+     "verifica di Le caratteristiche degli animali"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l10": {
+   "it": {
+    "title": "I mammiferi",
+    "theory": "La disciplina della Biologia studia i mammiferi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i mammiferi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i mammiferi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i mammiferi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I mammiferi e il suo ruolo nella disciplina. (I mammiferi)",
+     "Quali sono le caratteristiche principali di I mammiferi che si devono ricordare? (I mammiferi)",
+     "Cita un esempio concreto di I mammiferi nello studio della disciplina. (I mammiferi)",
+     "Perché I mammiferi è importante? Rispondi in una frase chiara. (I mammiferi)",
+     "Indica con quali parole chiave si può descrivere I mammiferi e il suo concetto. (I mammiferi)"
+    ],
+    "test": [
+     "Cosa si intende per I mammiferi nel linguaggio della disciplina? (I mammiferi)",
+     "Quale frase definisce correttamente I mammiferi tra le seguenti? (I mammiferi)",
+     "Come si applica I mammiferi in un esempio concreto di studio? (I mammiferi)",
+     "Quale passaggio è essenziale quando si lavora con I mammiferi? (I mammiferi)",
+     "Racconta in due battute il motivo per cui I mammiferi ha un ruolo centrale. (I mammiferi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I mammiferi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I mammiferi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I mammiferi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I mammiferi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I mammiferi",
+     "proprietà di I mammiferi",
+     "esempio di I mammiferi",
+     "importanza di I mammiferi",
+     "verifica di I mammiferi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l11": {
+   "it": {
+    "title": "Gli uccelli e i rettili",
+    "theory": "La disciplina della Biologia studia gli uccelli e i rettili con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di gli uccelli e i rettili, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di gli uccelli e i rettili nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di gli uccelli e i rettili nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Gli uccelli e i rettili e il suo ruolo nella disciplina. (Gli uccelli e i rettili)",
+     "Quali sono le caratteristiche principali di Gli uccelli e i rettili che si devono ricordare? (Gli uccelli e i rettili)",
+     "Cita un esempio concreto di Gli uccelli e i rettili nello studio della disciplina. (Gli uccelli e i rettili)",
+     "Perché Gli uccelli e i rettili è importante? Rispondi in una frase chiara. (Gli uccelli e i rettili)",
+     "Indica con quali parole chiave si può descrivere Gli uccelli e i rettili e il suo concetto. (Gli uccelli e i rettili)"
+    ],
+    "test": [
+     "Cosa si intende per Gli uccelli e i rettili nel linguaggio della disciplina? (Gli uccelli e i rettili)",
+     "Quale frase definisce correttamente Gli uccelli e i rettili tra le seguenti? (Gli uccelli e i rettili)",
+     "Come si applica Gli uccelli e i rettili in un esempio concreto di studio? (Gli uccelli e i rettili)",
+     "Quale passaggio è essenziale quando si lavora con Gli uccelli e i rettili? (Gli uccelli e i rettili)",
+     "Racconta in due battute il motivo per cui Gli uccelli e i rettili ha un ruolo centrale. (Gli uccelli e i rettili)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Gli uccelli e i rettili e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Gli uccelli e i rettili al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Gli uccelli e i rettili.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Gli uccelli e i rettili e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Gli uccelli e i rettili",
+     "proprietà di Gli uccelli e i rettili",
+     "esempio di Gli uccelli e i rettili",
+     "importanza di Gli uccelli e i rettili",
+     "verifica di Gli uccelli e i rettili"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l12": {
+   "it": {
+    "title": "I pesci e gli anfibi",
+    "theory": "La disciplina della Biologia studia i pesci e gli anfibi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i pesci e gli anfibi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i pesci e gli anfibi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i pesci e gli anfibi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I pesci e gli anfibi e il suo ruolo nella disciplina. (I pesci e gli anfibi)",
+     "Quali sono le caratteristiche principali di I pesci e gli anfibi che si devono ricordare? (I pesci e gli anfibi)",
+     "Cita un esempio concreto di I pesci e gli anfibi nello studio della disciplina. (I pesci e gli anfibi)",
+     "Perché I pesci e gli anfibi è importante? Rispondi in una frase chiara. (I pesci e gli anfibi)",
+     "Indica con quali parole chiave si può descrivere I pesci e gli anfibi e il suo concetto. (I pesci e gli anfibi)"
+    ],
+    "test": [
+     "Cosa si intende per I pesci e gli anfibi nel linguaggio della disciplina? (I pesci e gli anfibi)",
+     "Quale frase definisce correttamente I pesci e gli anfibi tra le seguenti? (I pesci e gli anfibi)",
+     "Come si applica I pesci e gli anfibi in un esempio concreto di studio? (I pesci e gli anfibi)",
+     "Quale passaggio è essenziale quando si lavora con I pesci e gli anfibi? (I pesci e gli anfibi)",
+     "Racconta in due battute il motivo per cui I pesci e gli anfibi ha un ruolo centrale. (I pesci e gli anfibi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I pesci e gli anfibi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I pesci e gli anfibi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I pesci e gli anfibi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I pesci e gli anfibi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I pesci e gli anfibi",
+     "proprietà di I pesci e gli anfibi",
+     "esempio di I pesci e gli anfibi",
+     "importanza di I pesci e gli anfibi",
+     "verifica di I pesci e gli anfibi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l13": {
+   "it": {
+    "title": "Gli insetti",
+    "theory": "La disciplina della Biologia studia gli insetti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di gli insetti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di gli insetti nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di gli insetti nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Gli insetti e il suo ruolo nella disciplina. (Gli insetti)",
+     "Quali sono le caratteristiche principali di Gli insetti che si devono ricordare? (Gli insetti)",
+     "Cita un esempio concreto di Gli insetti nello studio della disciplina. (Gli insetti)",
+     "Perché Gli insetti è importante? Rispondi in una frase chiara. (Gli insetti)",
+     "Indica con quali parole chiave si può descrivere Gli insetti e il suo concetto. (Gli insetti)"
+    ],
+    "test": [
+     "Cosa si intende per Gli insetti nel linguaggio della disciplina? (Gli insetti)",
+     "Quale frase definisce correttamente Gli insetti tra le seguenti? (Gli insetti)",
+     "Come si applica Gli insetti in un esempio concreto di studio? (Gli insetti)",
+     "Quale passaggio è essenziale quando si lavora con Gli insetti? (Gli insetti)",
+     "Racconta in due battute il motivo per cui Gli insetti ha un ruolo centrale. (Gli insetti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Gli insetti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Gli insetti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Gli insetti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Gli insetti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Gli insetti",
+     "proprietà di Gli insetti",
+     "esempio di Gli insetti",
+     "importanza di Gli insetti",
+     "verifica di Gli insetti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l14": {
+   "it": {
+    "title": "Lo schema del corpo",
+    "theory": "La disciplina della Biologia studia lo schema del corpo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di lo schema del corpo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di lo schema del corpo nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di lo schema del corpo nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Lo schema del corpo e il suo ruolo nella disciplina. (Lo schema del corpo)",
+     "Quali sono le caratteristiche principali di Lo schema del corpo che si devono ricordare? (Lo schema del corpo)",
+     "Cita un esempio concreto di Lo schema del corpo nello studio della disciplina. (Lo schema del corpo)",
+     "Perché Lo schema del corpo è importante? Rispondi in una frase chiara. (Lo schema del corpo)",
+     "Indica con quali parole chiave si può descrivere Lo schema del corpo e il suo concetto. (Lo schema del corpo)"
+    ],
+    "test": [
+     "Cosa si intende per Lo schema del corpo nel linguaggio della disciplina? (Lo schema del corpo)",
+     "Quale frase definisce correttamente Lo schema del corpo tra le seguenti? (Lo schema del corpo)",
+     "Come si applica Lo schema del corpo in un esempio concreto di studio? (Lo schema del corpo)",
+     "Quale passaggio è essenziale quando si lavora con Lo schema del corpo? (Lo schema del corpo)",
+     "Racconta in due battute il motivo per cui Lo schema del corpo ha un ruolo centrale. (Lo schema del corpo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Lo schema del corpo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Lo schema del corpo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Lo schema del corpo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Lo schema del corpo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Lo schema del corpo",
+     "proprietà di Lo schema del corpo",
+     "esempio di Lo schema del corpo",
+     "importanza di Lo schema del corpo",
+     "verifica di Lo schema del corpo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l15": {
+   "it": {
+    "title": "Il cibo e l’habitat",
+    "theory": "La disciplina della Biologia studia il cibo e l’habitat con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il cibo e l’habitat, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il cibo e l’habitat nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il cibo e l’habitat nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il cibo e l’habitat e il suo ruolo nella disciplina. (Il cibo e l’habitat)",
+     "Quali sono le caratteristiche principali di Il cibo e l’habitat che si devono ricordare? (Il cibo e l’habitat)",
+     "Cita un esempio concreto di Il cibo e l’habitat nello studio della disciplina. (Il cibo e l’habitat)",
+     "Perché Il cibo e l’habitat è importante? Rispondi in una frase chiara. (Il cibo e l’habitat)",
+     "Indica con quali parole chiave si può descrivere Il cibo e l’habitat e il suo concetto. (Il cibo e l’habitat)"
+    ],
+    "test": [
+     "Cosa si intende per Il cibo e l’habitat nel linguaggio della disciplina? (Il cibo e l’habitat)",
+     "Quale frase definisce correttamente Il cibo e l’habitat tra le seguenti? (Il cibo e l’habitat)",
+     "Come si applica Il cibo e l’habitat in un esempio concreto di studio? (Il cibo e l’habitat)",
+     "Quale passaggio è essenziale quando si lavora con Il cibo e l’habitat? (Il cibo e l’habitat)",
+     "Racconta in due battute il motivo per cui Il cibo e l’habitat ha un ruolo centrale. (Il cibo e l’habitat)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il cibo e l’habitat e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il cibo e l’habitat al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il cibo e l’habitat.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il cibo e l’habitat e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il cibo e l’habitat",
+     "proprietà di Il cibo e l’habitat",
+     "esempio di Il cibo e l’habitat",
+     "importanza di Il cibo e l’habitat",
+     "verifica di Il cibo e l’habitat"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l16": {
+   "it": {
+    "title": "Il rispetto degli animali",
+    "theory": "La disciplina della Biologia studia il rispetto degli animali con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il rispetto degli animali, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il rispetto degli animali nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il rispetto degli animali nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il rispetto degli animali e il suo ruolo nella disciplina. (Il rispetto degli animali)",
+     "Quali sono le caratteristiche principali di Il rispetto degli animali che si devono ricordare? (Il rispetto degli animali)",
+     "Cita un esempio concreto di Il rispetto degli animali nello studio della disciplina. (Il rispetto degli animali)",
+     "Perché Il rispetto degli animali è importante? Rispondi in una frase chiara. (Il rispetto degli animali)",
+     "Indica con quali parole chiave si può descrivere Il rispetto degli animali e il suo concetto. (Il rispetto degli animali)"
+    ],
+    "test": [
+     "Cosa si intende per Il rispetto degli animali nel linguaggio della disciplina? (Il rispetto degli animali)",
+     "Quale frase definisce correttamente Il rispetto degli animali tra le seguenti? (Il rispetto degli animali)",
+     "Come si applica Il rispetto degli animali in un esempio concreto di studio? (Il rispetto degli animali)",
+     "Quale passaggio è essenziale quando si lavora con Il rispetto degli animali? (Il rispetto degli animali)",
+     "Racconta in due battute il motivo per cui Il rispetto degli animali ha un ruolo centrale. (Il rispetto degli animali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il rispetto degli animali e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il rispetto degli animali al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il rispetto degli animali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il rispetto degli animali e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il rispetto degli animali",
+     "proprietà di Il rispetto degli animali",
+     "esempio di Il rispetto degli animali",
+     "importanza di Il rispetto degli animali",
+     "verifica di Il rispetto degli animali"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l17": {
+   "it": {
+    "title": "Il corpo umano e le sue parti",
+    "theory": "La disciplina della Biologia studia il corpo umano e le sue parti con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il corpo umano e le sue parti, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il corpo umano e le sue parti nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il corpo umano e le sue parti nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il corpo umano e le sue parti e il suo ruolo nella disciplina. (Il corpo umano e le sue parti)",
+     "Quali sono le caratteristiche principali di Il corpo umano e le sue parti che si devono ricordare? (Il corpo umano e le sue parti)",
+     "Cita un esempio concreto di Il corpo umano e le sue parti nello studio della disciplina. (Il corpo umano e le sue parti)",
+     "Perché Il corpo umano e le sue parti è importante? Rispondi in una frase chiara. (Il corpo umano e le sue parti)",
+     "Indica con quali parole chiave si può descrivere Il corpo umano e le sue parti e il suo concetto. (Il corpo umano e le sue parti)"
+    ],
+    "test": [
+     "Cosa si intende per Il corpo umano e le sue parti nel linguaggio della disciplina? (Il corpo umano e le sue parti)",
+     "Quale frase definisce correttamente Il corpo umano e le sue parti tra le seguenti? (Il corpo umano e le sue parti)",
+     "Come si applica Il corpo umano e le sue parti in un esempio concreto di studio? (Il corpo umano e le sue parti)",
+     "Quale passaggio è essenziale quando si lavora con Il corpo umano e le sue parti? (Il corpo umano e le sue parti)",
+     "Racconta in due battute il motivo per cui Il corpo umano e le sue parti ha un ruolo centrale. (Il corpo umano e le sue parti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il corpo umano e le sue parti e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il corpo umano e le sue parti al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il corpo umano e le sue parti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il corpo umano e le sue parti e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il corpo umano e le sue parti",
+     "proprietà di Il corpo umano e le sue parti",
+     "esempio di Il corpo umano e le sue parti",
+     "importanza di Il corpo umano e le sue parti",
+     "verifica di Il corpo umano e le sue parti"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l18": {
+   "it": {
+    "title": "La testa e gli occhi",
+    "theory": "La disciplina della Biologia studia la testa e gli occhi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la testa e gli occhi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la testa e gli occhi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la testa e gli occhi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La testa e gli occhi e il suo ruolo nella disciplina. (La testa e gli occhi)",
+     "Quali sono le caratteristiche principali di La testa e gli occhi che si devono ricordare? (La testa e gli occhi)",
+     "Cita un esempio concreto di La testa e gli occhi nello studio della disciplina. (La testa e gli occhi)",
+     "Perché La testa e gli occhi è importante? Rispondi in una frase chiara. (La testa e gli occhi)",
+     "Indica con quali parole chiave si può descrivere La testa e gli occhi e il suo concetto. (La testa e gli occhi)"
+    ],
+    "test": [
+     "Cosa si intende per La testa e gli occhi nel linguaggio della disciplina? (La testa e gli occhi)",
+     "Quale frase definisce correttamente La testa e gli occhi tra le seguenti? (La testa e gli occhi)",
+     "Come si applica La testa e gli occhi in un esempio concreto di studio? (La testa e gli occhi)",
+     "Quale passaggio è essenziale quando si lavora con La testa e gli occhi? (La testa e gli occhi)",
+     "Racconta in due battute il motivo per cui La testa e gli occhi ha un ruolo centrale. (La testa e gli occhi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La testa e gli occhi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La testa e gli occhi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La testa e gli occhi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La testa e gli occhi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La testa e gli occhi",
+     "proprietà di La testa e gli occhi",
+     "esempio di La testa e gli occhi",
+     "importanza di La testa e gli occhi",
+     "verifica di La testa e gli occhi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l19": {
+   "it": {
+    "title": "Le mani e i piedi",
+    "theory": "La disciplina della Biologia studia le mani e i piedi con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le mani e i piedi, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le mani e i piedi nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le mani e i piedi nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le mani e i piedi e il suo ruolo nella disciplina. (Le mani e i piedi)",
+     "Quali sono le caratteristiche principali di Le mani e i piedi che si devono ricordare? (Le mani e i piedi)",
+     "Cita un esempio concreto di Le mani e i piedi nello studio della disciplina. (Le mani e i piedi)",
+     "Perché Le mani e i piedi è importante? Rispondi in una frase chiara. (Le mani e i piedi)",
+     "Indica con quali parole chiave si può descrivere Le mani e i piedi e il suo concetto. (Le mani e i piedi)"
+    ],
+    "test": [
+     "Cosa si intende per Le mani e i piedi nel linguaggio della disciplina? (Le mani e i piedi)",
+     "Quale frase definisce correttamente Le mani e i piedi tra le seguenti? (Le mani e i piedi)",
+     "Come si applica Le mani e i piedi in un esempio concreto di studio? (Le mani e i piedi)",
+     "Quale passaggio è essenziale quando si lavora con Le mani e i piedi? (Le mani e i piedi)",
+     "Racconta in due battute il motivo per cui Le mani e i piedi ha un ruolo centrale. (Le mani e i piedi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le mani e i piedi e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le mani e i piedi al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le mani e i piedi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le mani e i piedi e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le mani e i piedi",
+     "proprietà di Le mani e i piedi",
+     "esempio di Le mani e i piedi",
+     "importanza di Le mani e i piedi",
+     "verifica di Le mani e i piedi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l20": {
+   "it": {
+    "title": "Il cuore e la respirazione",
+    "theory": "La disciplina della Biologia studia il cuore e la respirazione con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il cuore e la respirazione, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il cuore e la respirazione nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il cuore e la respirazione nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il cuore e la respirazione e il suo ruolo nella disciplina. (Il cuore e la respirazione)",
+     "Quali sono le caratteristiche principali di Il cuore e la respirazione che si devono ricordare? (Il cuore e la respirazione)",
+     "Cita un esempio concreto di Il cuore e la respirazione nello studio della disciplina. (Il cuore e la respirazione)",
+     "Perché Il cuore e la respirazione è importante? Rispondi in una frase chiara. (Il cuore e la respirazione)",
+     "Indica con quali parole chiave si può descrivere Il cuore e la respirazione e il suo concetto. (Il cuore e la respirazione)"
+    ],
+    "test": [
+     "Cosa si intende per Il cuore e la respirazione nel linguaggio della disciplina? (Il cuore e la respirazione)",
+     "Quale frase definisce correttamente Il cuore e la respirazione tra le seguenti? (Il cuore e la respirazione)",
+     "Come si applica Il cuore e la respirazione in un esempio concreto di studio? (Il cuore e la respirazione)",
+     "Quale passaggio è essenziale quando si lavora con Il cuore e la respirazione? (Il cuore e la respirazione)",
+     "Racconta in due battute il motivo per cui Il cuore e la respirazione ha un ruolo centrale. (Il cuore e la respirazione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il cuore e la respirazione e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il cuore e la respirazione al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il cuore e la respirazione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il cuore e la respirazione e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il cuore e la respirazione",
+     "proprietà di Il cuore e la respirazione",
+     "esempio di Il cuore e la respirazione",
+     "importanza di Il cuore e la respirazione",
+     "verifica di Il cuore e la respirazione"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l21": {
+   "it": {
+    "title": "L’alimentazione sana",
+    "theory": "La disciplina della Biologia studia l’alimentazione sana con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’alimentazione sana, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’alimentazione sana nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’alimentazione sana nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’alimentazione sana e il suo ruolo nella disciplina. (L’alimentazione sana)",
+     "Quali sono le caratteristiche principali di L’alimentazione sana che si devono ricordare? (L’alimentazione sana)",
+     "Cita un esempio concreto di L’alimentazione sana nello studio della disciplina. (L’alimentazione sana)",
+     "Perché L’alimentazione sana è importante? Rispondi in una frase chiara. (L’alimentazione sana)",
+     "Indica con quali parole chiave si può descrivere L’alimentazione sana e il suo concetto. (L’alimentazione sana)"
+    ],
+    "test": [
+     "Cosa si intende per L’alimentazione sana nel linguaggio della disciplina? (L’alimentazione sana)",
+     "Quale frase definisce correttamente L’alimentazione sana tra le seguenti? (L’alimentazione sana)",
+     "Come si applica L’alimentazione sana in un esempio concreto di studio? (L’alimentazione sana)",
+     "Quale passaggio è essenziale quando si lavora con L’alimentazione sana? (L’alimentazione sana)",
+     "Racconta in due battute il motivo per cui L’alimentazione sana ha un ruolo centrale. (L’alimentazione sana)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’alimentazione sana e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’alimentazione sana al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’alimentazione sana.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’alimentazione sana e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’alimentazione sana",
+     "proprietà di L’alimentazione sana",
+     "esempio di L’alimentazione sana",
+     "importanza di L’alimentazione sana",
+     "verifica di L’alimentazione sana"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l22": {
+   "it": {
+    "title": "Il riposo e lo sport",
+    "theory": "La disciplina della Biologia studia il riposo e lo sport con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il riposo e lo sport, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il riposo e lo sport nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il riposo e lo sport nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il riposo e lo sport e il suo ruolo nella disciplina. (Il riposo e lo sport)",
+     "Quali sono le caratteristiche principali di Il riposo e lo sport che si devono ricordare? (Il riposo e lo sport)",
+     "Cita un esempio concreto di Il riposo e lo sport nello studio della disciplina. (Il riposo e lo sport)",
+     "Perché Il riposo e lo sport è importante? Rispondi in una frase chiara. (Il riposo e lo sport)",
+     "Indica con quali parole chiave si può descrivere Il riposo e lo sport e il suo concetto. (Il riposo e lo sport)"
+    ],
+    "test": [
+     "Cosa si intende per Il riposo e lo sport nel linguaggio della disciplina? (Il riposo e lo sport)",
+     "Quale frase definisce correttamente Il riposo e lo sport tra le seguenti? (Il riposo e lo sport)",
+     "Come si applica Il riposo e lo sport in un esempio concreto di studio? (Il riposo e lo sport)",
+     "Quale passaggio è essenziale quando si lavora con Il riposo e lo sport? (Il riposo e lo sport)",
+     "Racconta in due battute il motivo per cui Il riposo e lo sport ha un ruolo centrale. (Il riposo e lo sport)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il riposo e lo sport e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il riposo e lo sport al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il riposo e lo sport.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il riposo e lo sport e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il riposo e lo sport",
+     "proprietà di Il riposo e lo sport",
+     "esempio di Il riposo e lo sport",
+     "importanza di Il riposo e lo sport",
+     "verifica di Il riposo e lo sport"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l23": {
+   "it": {
+    "title": "La sicurezza del corpo",
+    "theory": "La disciplina della Biologia studia la sicurezza del corpo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la sicurezza del corpo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la sicurezza del corpo nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la sicurezza del corpo nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La sicurezza del corpo e il suo ruolo nella disciplina. (La sicurezza del corpo)",
+     "Quali sono le caratteristiche principali di La sicurezza del corpo che si devono ricordare? (La sicurezza del corpo)",
+     "Cita un esempio concreto di La sicurezza del corpo nello studio della disciplina. (La sicurezza del corpo)",
+     "Perché La sicurezza del corpo è importante? Rispondi in una frase chiara. (La sicurezza del corpo)",
+     "Indica con quali parole chiave si può descrivere La sicurezza del corpo e il suo concetto. (La sicurezza del corpo)"
+    ],
+    "test": [
+     "Cosa si intende per La sicurezza del corpo nel linguaggio della disciplina? (La sicurezza del corpo)",
+     "Quale frase definisce correttamente La sicurezza del corpo tra le seguenti? (La sicurezza del corpo)",
+     "Come si applica La sicurezza del corpo in un esempio concreto di studio? (La sicurezza del corpo)",
+     "Quale passaggio è essenziale quando si lavora con La sicurezza del corpo? (La sicurezza del corpo)",
+     "Racconta in due battute il motivo per cui La sicurezza del corpo ha un ruolo centrale. (La sicurezza del corpo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La sicurezza del corpo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La sicurezza del corpo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La sicurezza del corpo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La sicurezza del corpo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La sicurezza del corpo",
+     "proprietà di La sicurezza del corpo",
+     "esempio di La sicurezza del corpo",
+     "importanza di La sicurezza del corpo",
+     "verifica di La sicurezza del corpo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l24": {
+   "it": {
+    "title": "Il rispetto del corpo",
+    "theory": "La disciplina della Biologia studia il rispetto del corpo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il rispetto del corpo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il rispetto del corpo nella Biologia aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il rispetto del corpo nella Biologia. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il rispetto del corpo e il suo ruolo nella disciplina. (Il rispetto del corpo)",
+     "Quali sono le caratteristiche principali di Il rispetto del corpo che si devono ricordare? (Il rispetto del corpo)",
+     "Cita un esempio concreto di Il rispetto del corpo nello studio della disciplina. (Il rispetto del corpo)",
+     "Perché Il rispetto del corpo è importante? Rispondi in una frase chiara. (Il rispetto del corpo)",
+     "Indica con quali parole chiave si può descrivere Il rispetto del corpo e il suo concetto. (Il rispetto del corpo)"
+    ],
+    "test": [
+     "Cosa si intende per Il rispetto del corpo nel linguaggio della disciplina? (Il rispetto del corpo)",
+     "Quale frase definisce correttamente Il rispetto del corpo tra le seguenti? (Il rispetto del corpo)",
+     "Come si applica Il rispetto del corpo in un esempio concreto di studio? (Il rispetto del corpo)",
+     "Quale passaggio è essenziale quando si lavora con Il rispetto del corpo? (Il rispetto del corpo)",
+     "Racconta in due battute il motivo per cui Il rispetto del corpo ha un ruolo centrale. (Il rispetto del corpo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il rispetto del corpo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il rispetto del corpo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il rispetto del corpo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il rispetto del corpo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il rispetto del corpo",
+     "proprietà di Il rispetto del corpo",
+     "esempio di Il rispetto del corpo",
+     "importanza di Il rispetto del corpo",
+     "verifica di Il rispetto del corpo"
+    ]
+   }
+  }
+ }
+}

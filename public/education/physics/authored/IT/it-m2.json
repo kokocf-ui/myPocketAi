@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "e4751431c911cc0c17b00bbf35df29234f0a8a78c5f7f4926ea0a5d230ea78da",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 254/2012): Scienze della natura — fisica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Fisica · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Meccanica del moto",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06",
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08"
+   ]
+  },
+  {
+   "title": "Termodinamica e onde",
+   "keys": [
+    "eu-year-it-lower-m2-l09",
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12",
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16"
+   ]
+  },
+  {
+   "title": "Elettricità e magnetismo",
+   "keys": [
+    "eu-year-it-lower-m2-l17",
+    "eu-year-it-lower-m2-l18",
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "Il moto rettilineo uniforme",
+    "theory": "La disciplina della Fisica studia il moto rettilineo uniforme con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il moto rettilineo uniforme, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il moto rettilineo uniforme nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il moto rettilineo uniforme nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il moto rettilineo uniforme e il suo ruolo nella disciplina. (Il moto rettilineo uniforme)",
+     "Quali sono le caratteristiche principali di Il moto rettilineo uniforme che si devono ricordare? (Il moto rettilineo uniforme)",
+     "Cita un esempio concreto di Il moto rettilineo uniforme nello studio della disciplina. (Il moto rettilineo uniforme)",
+     "Perché Il moto rettilineo uniforme è importante? Rispondi in una frase chiara. (Il moto rettilineo uniforme)",
+     "Indica con quali parole chiave si può descrivere Il moto rettilineo uniforme e il suo concetto. (Il moto rettilineo uniforme)"
+    ],
+    "test": [
+     "Cosa si intende per Il moto rettilineo uniforme nel linguaggio della disciplina? (Il moto rettilineo uniforme)",
+     "Quale frase definisce correttamente Il moto rettilineo uniforme tra le seguenti? (Il moto rettilineo uniforme)",
+     "Come si applica Il moto rettilineo uniforme in un esempio concreto di studio? (Il moto rettilineo uniforme)",
+     "Quale passaggio è essenziale quando si lavora con Il moto rettilineo uniforme? (Il moto rettilineo uniforme)",
+     "Racconta in due battute il motivo per cui Il moto rettilineo uniforme ha un ruolo centrale. (Il moto rettilineo uniforme)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il moto rettilineo uniforme e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il moto rettilineo uniforme al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il moto rettilineo uniforme.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il moto rettilineo uniforme e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il moto rettilineo uniforme",
+     "proprietà di Il moto rettilineo uniforme",
+     "esempio di Il moto rettilineo uniforme",
+     "importanza di Il moto rettilineo uniforme",
+     "verifica di Il moto rettilineo uniforme"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "Il moto rettilineo variabile",
+    "theory": "La disciplina della Fisica studia il moto rettilineo variabile con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il moto rettilineo variabile, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il moto rettilineo variabile nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il moto rettilineo variabile nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il moto rettilineo variabile e il suo ruolo nella disciplina. (Il moto rettilineo variabile)",
+     "Quali sono le caratteristiche principali di Il moto rettilineo variabile che si devono ricordare? (Il moto rettilineo variabile)",
+     "Cita un esempio concreto di Il moto rettilineo variabile nello studio della disciplina. (Il moto rettilineo variabile)",
+     "Perché Il moto rettilineo variabile è importante? Rispondi in una frase chiara. (Il moto rettilineo variabile)",
+     "Indica con quali parole chiave si può descrivere Il moto rettilineo variabile e il suo concetto. (Il moto rettilineo variabile)"
+    ],
+    "test": [
+     "Cosa si intende per Il moto rettilineo variabile nel linguaggio della disciplina? (Il moto rettilineo variabile)",
+     "Quale frase definisce correttamente Il moto rettilineo variabile tra le seguenti? (Il moto rettilineo variabile)",
+     "Come si applica Il moto rettilineo variabile in un esempio concreto di studio? (Il moto rettilineo variabile)",
+     "Quale passaggio è essenziale quando si lavora con Il moto rettilineo variabile? (Il moto rettilineo variabile)",
+     "Racconta in due battute il motivo per cui Il moto rettilineo variabile ha un ruolo centrale. (Il moto rettilineo variabile)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il moto rettilineo variabile e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il moto rettilineo variabile al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il moto rettilineo variabile.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il moto rettilineo variabile e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il moto rettilineo variabile",
+     "proprietà di Il moto rettilineo variabile",
+     "esempio di Il moto rettilineo variabile",
+     "importanza di Il moto rettilineo variabile",
+     "verifica di Il moto rettilineo variabile"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "L’accelerazione e la decelerazione",
+    "theory": "La disciplina della Fisica studia l’accelerazione e la decelerazione con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di l’accelerazione e la decelerazione, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di l’accelerazione e la decelerazione nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di l’accelerazione e la decelerazione nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’accelerazione e la decelerazione e il suo ruolo nella disciplina. (L’accelerazione e la decelerazione)",
+     "Quali sono le caratteristiche principali di L’accelerazione e la decelerazione che si devono ricordare? (L’accelerazione e la decelerazione)",
+     "Cita un esempio concreto di L’accelerazione e la decelerazione nello studio della disciplina. (L’accelerazione e la decelerazione)",
+     "Perché L’accelerazione e la decelerazione è importante? Rispondi in una frase chiara. (L’accelerazione e la decelerazione)",
+     "Indica con quali parole chiave si può descrivere L’accelerazione e la decelerazione e il suo concetto. (L’accelerazione e la decelerazione)"
+    ],
+    "test": [
+     "Cosa si intende per L’accelerazione e la decelerazione nel linguaggio della disciplina? (L’accelerazione e la decelerazione)",
+     "Quale frase definisce correttamente L’accelerazione e la decelerazione tra le seguenti? (L’accelerazione e la decelerazione)",
+     "Come si applica L’accelerazione e la decelerazione in un esempio concreto di studio? (L’accelerazione e la decelerazione)",
+     "Quale passaggio è essenziale quando si lavora con L’accelerazione e la decelerazione? (L’accelerazione e la decelerazione)",
+     "Racconta in due battute il motivo per cui L’accelerazione e la decelerazione ha un ruolo centrale. (L’accelerazione e la decelerazione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’accelerazione e la decelerazione e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di L’accelerazione e la decelerazione al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’accelerazione e la decelerazione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’accelerazione e la decelerazione e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di L’accelerazione e la decelerazione",
+     "proprietà di L’accelerazione e la decelerazione",
+     "esempio di L’accelerazione e la decelerazione",
+     "importanza di L’accelerazione e la decelerazione",
+     "verifica di L’accelerazione e la decelerazione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "La legge di Newton",
+    "theory": "La disciplina della Fisica studia la legge di newton con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la legge di newton, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la legge di newton nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la legge di newton nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La legge di Newton e il suo ruolo nella disciplina. (La legge di Newton)",
+     "Quali sono le caratteristiche principali di La legge di Newton che si devono ricordare? (La legge di Newton)",
+     "Cita un esempio concreto di La legge di Newton nello studio della disciplina. (La legge di Newton)",
+     "Perché La legge di Newton è importante? Rispondi in una frase chiara. (La legge di Newton)",
+     "Indica con quali parole chiave si può descrivere La legge di Newton e il suo concetto. (La legge di Newton)"
+    ],
+    "test": [
+     "Cosa si intende per La legge di Newton nel linguaggio della disciplina? (La legge di Newton)",
+     "Quale frase definisce correttamente La legge di Newton tra le seguenti? (La legge di Newton)",
+     "Come si applica La legge di Newton in un esempio concreto di studio? (La legge di Newton)",
+     "Quale passaggio è essenziale quando si lavora con La legge di Newton? (La legge di Newton)",
+     "Racconta in due battute il motivo per cui La legge di Newton ha un ruolo centrale. (La legge di Newton)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La legge di Newton e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La legge di Newton al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La legge di Newton.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La legge di Newton e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La legge di Newton",
+     "proprietà di La legge di Newton",
+     "esempio di La legge di Newton",
+     "importanza di La legge di Newton",
+     "verifica di La legge di Newton"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "La massa e l’inerzia",
+    "theory": "La disciplina della Fisica studia la massa e l’inerzia con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la massa e l’inerzia, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la massa e l’inerzia nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la massa e l’inerzia nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La massa e l’inerzia e il suo ruolo nella disciplina. (La massa e l’inerzia)",
+     "Quali sono le caratteristiche principali di La massa e l’inerzia che si devono ricordare? (La massa e l’inerzia)",
+     "Cita un esempio concreto di La massa e l’inerzia nello studio della disciplina. (La massa e l’inerzia)",
+     "Perché La massa e l’inerzia è importante? Rispondi in una frase chiara. (La massa e l’inerzia)",
+     "Indica con quali parole chiave si può descrivere La massa e l’inerzia e il suo concetto. (La massa e l’inerzia)"
+    ],
+    "test": [
+     "Cosa si intende per La massa e l’inerzia nel linguaggio della disciplina? (La massa e l’inerzia)",
+     "Quale frase definisce correttamente La massa e l’inerzia tra le seguenti? (La massa e l’inerzia)",
+     "Come si applica La massa e l’inerzia in un esempio concreto di studio? (La massa e l’inerzia)",
+     "Quale passaggio è essenziale quando si lavora con La massa e l’inerzia? (La massa e l’inerzia)",
+     "Racconta in due battute il motivo per cui La massa e l’inerzia ha un ruolo centrale. (La massa e l’inerzia)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La massa e l’inerzia e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La massa e l’inerzia al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La massa e l’inerzia.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La massa e l’inerzia e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La massa e l’inerzia",
+     "proprietà di La massa e l’inerzia",
+     "esempio di La massa e l’inerzia",
+     "importanza di La massa e l’inerzia",
+     "verifica di La massa e l’inerzia"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "La gravità e il peso",
+    "theory": "La disciplina della Fisica studia la gravità e il peso con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la gravità e il peso, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la gravità e il peso nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la gravità e il peso nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La gravità e il peso e il suo ruolo nella disciplina. (La gravità e il peso)",
+     "Quali sono le caratteristiche principali di La gravità e il peso che si devono ricordare? (La gravità e il peso)",
+     "Cita un esempio concreto di La gravità e il peso nello studio della disciplina. (La gravità e il peso)",
+     "Perché La gravità e il peso è importante? Rispondi in una frase chiara. (La gravità e il peso)",
+     "Indica con quali parole chiave si può descrivere La gravità e il peso e il suo concetto. (La gravità e il peso)"
+    ],
+    "test": [
+     "Cosa si intende per La gravità e il peso nel linguaggio della disciplina? (La gravità e il peso)",
+     "Quale frase definisce correttamente La gravità e il peso tra le seguenti? (La gravità e il peso)",
+     "Come si applica La gravità e il peso in un esempio concreto di studio? (La gravità e il peso)",
+     "Quale passaggio è essenziale quando si lavora con La gravità e il peso? (La gravità e il peso)",
+     "Racconta in due battute il motivo per cui La gravità e il peso ha un ruolo centrale. (La gravità e il peso)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La gravità e il peso e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La gravità e il peso al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La gravità e il peso.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La gravità e il peso e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La gravità e il peso",
+     "proprietà di La gravità e il peso",
+     "esempio di La gravità e il peso",
+     "importanza di La gravità e il peso",
+     "verifica di La gravità e il peso"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "Le forze in equilibrio",
+    "theory": "La disciplina della Fisica studia le forze in equilibrio con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le forze in equilibrio, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le forze in equilibrio nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le forze in equilibrio nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le forze in equilibrio e il suo ruolo nella disciplina. (Le forze in equilibrio)",
+     "Quali sono le caratteristiche principali di Le forze in equilibrio che si devono ricordare? (Le forze in equilibrio)",
+     "Cita un esempio concreto di Le forze in equilibrio nello studio della disciplina. (Le forze in equilibrio)",
+     "Perché Le forze in equilibrio è importante? Rispondi in una frase chiara. (Le forze in equilibrio)",
+     "Indica con quali parole chiave si può descrivere Le forze in equilibrio e il suo concetto. (Le forze in equilibrio)"
+    ],
+    "test": [
+     "Cosa si intende per Le forze in equilibrio nel linguaggio della disciplina? (Le forze in equilibrio)",
+     "Quale frase definisce correttamente Le forze in equilibrio tra le seguenti? (Le forze in equilibrio)",
+     "Come si applica Le forze in equilibrio in un esempio concreto di studio? (Le forze in equilibrio)",
+     "Quale passaggio è essenziale quando si lavora con Le forze in equilibrio? (Le forze in equilibrio)",
+     "Racconta in due battute il motivo per cui Le forze in equilibrio ha un ruolo centrale. (Le forze in equilibrio)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le forze in equilibrio e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le forze in equilibrio al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le forze in equilibrio.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le forze in equilibrio e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le forze in equilibrio",
+     "proprietà di Le forze in equilibrio",
+     "esempio di Le forze in equilibrio",
+     "importanza di Le forze in equilibrio",
+     "verifica di Le forze in equilibrio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "Il lavoro e l’energia",
+    "theory": "La disciplina della Fisica studia il lavoro e l’energia con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il lavoro e l’energia, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il lavoro e l’energia nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il lavoro e l’energia nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il lavoro e l’energia e il suo ruolo nella disciplina. (Il lavoro e l’energia)",
+     "Quali sono le caratteristiche principali di Il lavoro e l’energia che si devono ricordare? (Il lavoro e l’energia)",
+     "Cita un esempio concreto di Il lavoro e l’energia nello studio della disciplina. (Il lavoro e l’energia)",
+     "Perché Il lavoro e l’energia è importante? Rispondi in una frase chiara. (Il lavoro e l’energia)",
+     "Indica con quali parole chiave si può descrivere Il lavoro e l’energia e il suo concetto. (Il lavoro e l’energia)"
+    ],
+    "test": [
+     "Cosa si intende per Il lavoro e l’energia nel linguaggio della disciplina? (Il lavoro e l’energia)",
+     "Quale frase definisce correttamente Il lavoro e l’energia tra le seguenti? (Il lavoro e l’energia)",
+     "Come si applica Il lavoro e l’energia in un esempio concreto di studio? (Il lavoro e l’energia)",
+     "Quale passaggio è essenziale quando si lavora con Il lavoro e l’energia? (Il lavoro e l’energia)",
+     "Racconta in due battute il motivo per cui Il lavoro e l’energia ha un ruolo centrale. (Il lavoro e l’energia)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il lavoro e l’energia e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il lavoro e l’energia al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il lavoro e l’energia.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il lavoro e l’energia e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il lavoro e l’energia",
+     "proprietà di Il lavoro e l’energia",
+     "esempio di Il lavoro e l’energia",
+     "importanza di Il lavoro e l’energia",
+     "verifica di Il lavoro e l’energia"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "La temperatura e il calore",
+    "theory": "La disciplina della Fisica studia la temperatura e il calore con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la temperatura e il calore, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la temperatura e il calore nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la temperatura e il calore nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La temperatura e il calore e il suo ruolo nella disciplina. (La temperatura e il calore)",
+     "Quali sono le caratteristiche principali di La temperatura e il calore che si devono ricordare? (La temperatura e il calore)",
+     "Cita un esempio concreto di La temperatura e il calore nello studio della disciplina. (La temperatura e il calore)",
+     "Perché La temperatura e il calore è importante? Rispondi in una frase chiara. (La temperatura e il calore)",
+     "Indica con quali parole chiave si può descrivere La temperatura e il calore e il suo concetto. (La temperatura e il calore)"
+    ],
+    "test": [
+     "Cosa si intende per La temperatura e il calore nel linguaggio della disciplina? (La temperatura e il calore)",
+     "Quale frase definisce correttamente La temperatura e il calore tra le seguenti? (La temperatura e il calore)",
+     "Come si applica La temperatura e il calore in un esempio concreto di studio? (La temperatura e il calore)",
+     "Quale passaggio è essenziale quando si lavora con La temperatura e il calore? (La temperatura e il calore)",
+     "Racconta in due battute il motivo per cui La temperatura e il calore ha un ruolo centrale. (La temperatura e il calore)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La temperatura e il calore e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La temperatura e il calore al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La temperatura e il calore.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La temperatura e il calore e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La temperatura e il calore",
+     "proprietà di La temperatura e il calore",
+     "esempio di La temperatura e il calore",
+     "importanza di La temperatura e il calore",
+     "verifica di La temperatura e il calore"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "La conduzione del calore",
+    "theory": "La disciplina della Fisica studia la conduzione del calore con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la conduzione del calore, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la conduzione del calore nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la conduzione del calore nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La conduzione del calore e il suo ruolo nella disciplina. (La conduzione del calore)",
+     "Quali sono le caratteristiche principali di La conduzione del calore che si devono ricordare? (La conduzione del calore)",
+     "Cita un esempio concreto di La conduzione del calore nello studio della disciplina. (La conduzione del calore)",
+     "Perché La conduzione del calore è importante? Rispondi in una frase chiara. (La conduzione del calore)",
+     "Indica con quali parole chiave si può descrivere La conduzione del calore e il suo concetto. (La conduzione del calore)"
+    ],
+    "test": [
+     "Cosa si intende per La conduzione del calore nel linguaggio della disciplina? (La conduzione del calore)",
+     "Quale frase definisce correttamente La conduzione del calore tra le seguenti? (La conduzione del calore)",
+     "Come si applica La conduzione del calore in un esempio concreto di studio? (La conduzione del calore)",
+     "Quale passaggio è essenziale quando si lavora con La conduzione del calore? (La conduzione del calore)",
+     "Racconta in due battute il motivo per cui La conduzione del calore ha un ruolo centrale. (La conduzione del calore)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La conduzione del calore e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La conduzione del calore al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La conduzione del calore.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La conduzione del calore e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La conduzione del calore",
+     "proprietà di La conduzione del calore",
+     "esempio di La conduzione del calore",
+     "importanza di La conduzione del calore",
+     "verifica di La conduzione del calore"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "I gas e la pressione",
+    "theory": "La disciplina della Fisica studia i gas e la pressione con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i gas e la pressione, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i gas e la pressione nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i gas e la pressione nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I gas e la pressione e il suo ruolo nella disciplina. (I gas e la pressione)",
+     "Quali sono le caratteristiche principali di I gas e la pressione che si devono ricordare? (I gas e la pressione)",
+     "Cita un esempio concreto di I gas e la pressione nello studio della disciplina. (I gas e la pressione)",
+     "Perché I gas e la pressione è importante? Rispondi in una frase chiara. (I gas e la pressione)",
+     "Indica con quali parole chiave si può descrivere I gas e la pressione e il suo concetto. (I gas e la pressione)"
+    ],
+    "test": [
+     "Cosa si intende per I gas e la pressione nel linguaggio della disciplina? (I gas e la pressione)",
+     "Quale frase definisce correttamente I gas e la pressione tra le seguenti? (I gas e la pressione)",
+     "Come si applica I gas e la pressione in un esempio concreto di studio? (I gas e la pressione)",
+     "Quale passaggio è essenziale quando si lavora con I gas e la pressione? (I gas e la pressione)",
+     "Racconta in due battute il motivo per cui I gas e la pressione ha un ruolo centrale. (I gas e la pressione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I gas e la pressione e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I gas e la pressione al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I gas e la pressione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I gas e la pressione e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I gas e la pressione",
+     "proprietà di I gas e la pressione",
+     "esempio di I gas e la pressione",
+     "importanza di I gas e la pressione",
+     "verifica di I gas e la pressione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "Il lavoro nei gas",
+    "theory": "La disciplina della Fisica studia il lavoro nei gas con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il lavoro nei gas, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il lavoro nei gas nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il lavoro nei gas nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il lavoro nei gas e il suo ruolo nella disciplina. (Il lavoro nei gas)",
+     "Quali sono le caratteristiche principali di Il lavoro nei gas che si devono ricordare? (Il lavoro nei gas)",
+     "Cita un esempio concreto di Il lavoro nei gas nello studio della disciplina. (Il lavoro nei gas)",
+     "Perché Il lavoro nei gas è importante? Rispondi in una frase chiara. (Il lavoro nei gas)",
+     "Indica con quali parole chiave si può descrivere Il lavoro nei gas e il suo concetto. (Il lavoro nei gas)"
+    ],
+    "test": [
+     "Cosa si intende per Il lavoro nei gas nel linguaggio della disciplina? (Il lavoro nei gas)",
+     "Quale frase definisce correttamente Il lavoro nei gas tra le seguenti? (Il lavoro nei gas)",
+     "Come si applica Il lavoro nei gas in un esempio concreto di studio? (Il lavoro nei gas)",
+     "Quale passaggio è essenziale quando si lavora con Il lavoro nei gas? (Il lavoro nei gas)",
+     "Racconta in due battute il motivo per cui Il lavoro nei gas ha un ruolo centrale. (Il lavoro nei gas)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il lavoro nei gas e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il lavoro nei gas al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il lavoro nei gas.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il lavoro nei gas e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il lavoro nei gas",
+     "proprietà di Il lavoro nei gas",
+     "esempio di Il lavoro nei gas",
+     "importanza di Il lavoro nei gas",
+     "verifica di Il lavoro nei gas"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "Le onde meccaniche",
+    "theory": "La disciplina della Fisica studia le onde meccaniche con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le onde meccaniche, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le onde meccaniche nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le onde meccaniche nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le onde meccaniche e il suo ruolo nella disciplina. (Le onde meccaniche)",
+     "Quali sono le caratteristiche principali di Le onde meccaniche che si devono ricordare? (Le onde meccaniche)",
+     "Cita un esempio concreto di Le onde meccaniche nello studio della disciplina. (Le onde meccaniche)",
+     "Perché Le onde meccaniche è importante? Rispondi in una frase chiara. (Le onde meccaniche)",
+     "Indica con quali parole chiave si può descrivere Le onde meccaniche e il suo concetto. (Le onde meccaniche)"
+    ],
+    "test": [
+     "Cosa si intende per Le onde meccaniche nel linguaggio della disciplina? (Le onde meccaniche)",
+     "Quale frase definisce correttamente Le onde meccaniche tra le seguenti? (Le onde meccaniche)",
+     "Come si applica Le onde meccaniche in un esempio concreto di studio? (Le onde meccaniche)",
+     "Quale passaggio è essenziale quando si lavora con Le onde meccaniche? (Le onde meccaniche)",
+     "Racconta in due battute il motivo per cui Le onde meccaniche ha un ruolo centrale. (Le onde meccaniche)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le onde meccaniche e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le onde meccaniche al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le onde meccaniche.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le onde meccaniche e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le onde meccaniche",
+     "proprietà di Le onde meccaniche",
+     "esempio di Le onde meccaniche",
+     "importanza di Le onde meccaniche",
+     "verifica di Le onde meccaniche"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "La superficia e il suono",
+    "theory": "La disciplina della Fisica studia la superficia e il suono con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la superficia e il suono, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la superficia e il suono nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la superficia e il suono nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La superficia e il suono e il suo ruolo nella disciplina. (La superficia e il suono)",
+     "Quali sono le caratteristiche principali di La superficia e il suono che si devono ricordare? (La superficia e il suono)",
+     "Cita un esempio concreto di La superficia e il suono nello studio della disciplina. (La superficia e il suono)",
+     "Perché La superficia e il suono è importante? Rispondi in una frase chiara. (La superficia e il suono)",
+     "Indica con quali parole chiave si può descrivere La superficia e il suono e il suo concetto. (La superficia e il suono)"
+    ],
+    "test": [
+     "Cosa si intende per La superficia e il suono nel linguaggio della disciplina? (La superficia e il suono)",
+     "Quale frase definisce correttamente La superficia e il suono tra le seguenti? (La superficia e il suono)",
+     "Come si applica La superficia e il suono in un esempio concreto di studio? (La superficia e il suono)",
+     "Quale passaggio è essenziale quando si lavora con La superficia e il suono? (La superficia e il suono)",
+     "Racconta in due battute il motivo per cui La superficia e il suono ha un ruolo centrale. (La superficia e il suono)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La superficia e il suono e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La superficia e il suono al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La superficia e il suono.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La superficia e il suono e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La superficia e il suono",
+     "proprietà di La superficia e il suono",
+     "esempio di La superficia e il suono",
+     "importanza di La superficia e il suono",
+     "verifica di La superficia e il suono"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "La luce e l’ombra",
+    "theory": "La disciplina della Fisica studia la luce e l’ombra con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la luce e l’ombra, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la luce e l’ombra nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la luce e l’ombra nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La luce e l’ombra e il suo ruolo nella disciplina. (La luce e l’ombra)",
+     "Quali sono le caratteristiche principali di La luce e l’ombra che si devono ricordare? (La luce e l’ombra)",
+     "Cita un esempio concreto di La luce e l’ombra nello studio della disciplina. (La luce e l’ombra)",
+     "Perché La luce e l’ombra è importante? Rispondi in una frase chiara. (La luce e l’ombra)",
+     "Indica con quali parole chiave si può descrivere La luce e l’ombra e il suo concetto. (La luce e l’ombra)"
+    ],
+    "test": [
+     "Cosa si intende per La luce e l’ombra nel linguaggio della disciplina? (La luce e l’ombra)",
+     "Quale frase definisce correttamente La luce e l’ombra tra le seguenti? (La luce e l’ombra)",
+     "Come si applica La luce e l’ombra in un esempio concreto di studio? (La luce e l’ombra)",
+     "Quale passaggio è essenziale quando si lavora con La luce e l’ombra? (La luce e l’ombra)",
+     "Racconta in due battute il motivo per cui La luce e l’ombra ha un ruolo centrale. (La luce e l’ombra)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La luce e l’ombra e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La luce e l’ombra al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La luce e l’ombra.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La luce e l’ombra e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La luce e l’ombra",
+     "proprietà di La luce e l’ombra",
+     "esempio di La luce e l’ombra",
+     "importanza di La luce e l’ombra",
+     "verifica di La luce e l’ombra"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "La riflessione della luce",
+    "theory": "La disciplina della Fisica studia la riflessione della luce con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la riflessione della luce, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la riflessione della luce nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la riflessione della luce nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La riflessione della luce e il suo ruolo nella disciplina. (La riflessione della luce)",
+     "Quali sono le caratteristiche principali di La riflessione della luce che si devono ricordare? (La riflessione della luce)",
+     "Cita un esempio concreto di La riflessione della luce nello studio della disciplina. (La riflessione della luce)",
+     "Perché La riflessione della luce è importante? Rispondi in una frase chiara. (La riflessione della luce)",
+     "Indica con quali parole chiave si può descrivere La riflessione della luce e il suo concetto. (La riflessione della luce)"
+    ],
+    "test": [
+     "Cosa si intende per La riflessione della luce nel linguaggio della disciplina? (La riflessione della luce)",
+     "Quale frase definisce correttamente La riflessione della luce tra le seguenti? (La riflessione della luce)",
+     "Come si applica La riflessione della luce in un esempio concreto di studio? (La riflessione della luce)",
+     "Quale passaggio è essenziale quando si lavora con La riflessione della luce? (La riflessione della luce)",
+     "Racconta in due battute il motivo per cui La riflessione della luce ha un ruolo centrale. (La riflessione della luce)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La riflessione della luce e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La riflessione della luce al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La riflessione della luce.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La riflessione della luce e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La riflessione della luce",
+     "proprietà di La riflessione della luce",
+     "esempio di La riflessione della luce",
+     "importanza di La riflessione della luce",
+     "verifica di La riflessione della luce"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "La carica e l’atomo",
+    "theory": "La disciplina della Fisica studia la carica e l’atomo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la carica e l’atomo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la carica e l’atomo nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la carica e l’atomo nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La carica e l’atomo e il suo ruolo nella disciplina. (La carica e l’atomo)",
+     "Quali sono le caratteristiche principali di La carica e l’atomo che si devono ricordare? (La carica e l’atomo)",
+     "Cita un esempio concreto di La carica e l’atomo nello studio della disciplina. (La carica e l’atomo)",
+     "Perché La carica e l’atomo è importante? Rispondi in una frase chiara. (La carica e l’atomo)",
+     "Indica con quali parole chiave si può descrivere La carica e l’atomo e il suo concetto. (La carica e l’atomo)"
+    ],
+    "test": [
+     "Cosa si intende per La carica e l’atomo nel linguaggio della disciplina? (La carica e l’atomo)",
+     "Quale frase definisce correttamente La carica e l’atomo tra le seguenti? (La carica e l’atomo)",
+     "Come si applica La carica e l’atomo in un esempio concreto di studio? (La carica e l’atomo)",
+     "Quale passaggio è essenziale quando si lavora con La carica e l’atomo? (La carica e l’atomo)",
+     "Racconta in due battute il motivo per cui La carica e l’atomo ha un ruolo centrale. (La carica e l’atomo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La carica e l’atomo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La carica e l’atomo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La carica e l’atomo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La carica e l’atomo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La carica e l’atomo",
+     "proprietà di La carica e l’atomo",
+     "esempio di La carica e l’atomo",
+     "importanza di La carica e l’atomo",
+     "verifica di La carica e l’atomo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "La corrente continua",
+    "theory": "La disciplina della Fisica studia la corrente continua con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di la corrente continua, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di la corrente continua nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di la corrente continua nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La corrente continua e il suo ruolo nella disciplina. (La corrente continua)",
+     "Quali sono le caratteristiche principali di La corrente continua che si devono ricordare? (La corrente continua)",
+     "Cita un esempio concreto di La corrente continua nello studio della disciplina. (La corrente continua)",
+     "Perché La corrente continua è importante? Rispondi in una frase chiara. (La corrente continua)",
+     "Indica con quali parole chiave si può descrivere La corrente continua e il suo concetto. (La corrente continua)"
+    ],
+    "test": [
+     "Cosa si intende per La corrente continua nel linguaggio della disciplina? (La corrente continua)",
+     "Quale frase definisce correttamente La corrente continua tra le seguenti? (La corrente continua)",
+     "Come si applica La corrente continua in un esempio concreto di studio? (La corrente continua)",
+     "Quale passaggio è essenziale quando si lavora con La corrente continua? (La corrente continua)",
+     "Racconta in due battute il motivo per cui La corrente continua ha un ruolo centrale. (La corrente continua)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La corrente continua e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di La corrente continua al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La corrente continua.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La corrente continua e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di La corrente continua",
+     "proprietà di La corrente continua",
+     "esempio di La corrente continua",
+     "importanza di La corrente continua",
+     "verifica di La corrente continua"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "Le leggi di Ohm",
+    "theory": "La disciplina della Fisica studia le leggi di ohm con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di le leggi di ohm, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di le leggi di ohm nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di le leggi di ohm nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le leggi di Ohm e il suo ruolo nella disciplina. (Le leggi di Ohm)",
+     "Quali sono le caratteristiche principali di Le leggi di Ohm che si devono ricordare? (Le leggi di Ohm)",
+     "Cita un esempio concreto di Le leggi di Ohm nello studio della disciplina. (Le leggi di Ohm)",
+     "Perché Le leggi di Ohm è importante? Rispondi in una frase chiara. (Le leggi di Ohm)",
+     "Indica con quali parole chiave si può descrivere Le leggi di Ohm e il suo concetto. (Le leggi di Ohm)"
+    ],
+    "test": [
+     "Cosa si intende per Le leggi di Ohm nel linguaggio della disciplina? (Le leggi di Ohm)",
+     "Quale frase definisce correttamente Le leggi di Ohm tra le seguenti? (Le leggi di Ohm)",
+     "Come si applica Le leggi di Ohm in un esempio concreto di studio? (Le leggi di Ohm)",
+     "Quale passaggio è essenziale quando si lavora con Le leggi di Ohm? (Le leggi di Ohm)",
+     "Racconta in due battute il motivo per cui Le leggi di Ohm ha un ruolo centrale. (Le leggi di Ohm)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le leggi di Ohm e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Le leggi di Ohm al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le leggi di Ohm.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le leggi di Ohm e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Le leggi di Ohm",
+     "proprietà di Le leggi di Ohm",
+     "esempio di Le leggi di Ohm",
+     "importanza di Le leggi di Ohm",
+     "verifica di Le leggi di Ohm"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "I circuiti in serie",
+    "theory": "La disciplina della Fisica studia i circuiti in serie con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i circuiti in serie, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i circuiti in serie nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i circuiti in serie nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I circuiti in serie e il suo ruolo nella disciplina. (I circuiti in serie)",
+     "Quali sono le caratteristiche principali di I circuiti in serie che si devono ricordare? (I circuiti in serie)",
+     "Cita un esempio concreto di I circuiti in serie nello studio della disciplina. (I circuiti in serie)",
+     "Perché I circuiti in serie è importante? Rispondi in una frase chiara. (I circuiti in serie)",
+     "Indica con quali parole chiave si può descrivere I circuiti in serie e il suo concetto. (I circuiti in serie)"
+    ],
+    "test": [
+     "Cosa si intende per I circuiti in serie nel linguaggio della disciplina? (I circuiti in serie)",
+     "Quale frase definisce correttamente I circuiti in serie tra le seguenti? (I circuiti in serie)",
+     "Come si applica I circuiti in serie in un esempio concreto di studio? (I circuiti in serie)",
+     "Quale passaggio è essenziale quando si lavora con I circuiti in serie? (I circuiti in serie)",
+     "Racconta in due battute il motivo per cui I circuiti in serie ha un ruolo centrale. (I circuiti in serie)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I circuiti in serie e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I circuiti in serie al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I circuiti in serie.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I circuiti in serie e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I circuiti in serie",
+     "proprietà di I circuiti in serie",
+     "esempio di I circuiti in serie",
+     "importanza di I circuiti in serie",
+     "verifica di I circuiti in serie"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "I circuiti in parallelo",
+    "theory": "La disciplina della Fisica studia i circuiti in parallelo con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i circuiti in parallelo, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i circuiti in parallelo nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i circuiti in parallelo nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I circuiti in parallelo e il suo ruolo nella disciplina. (I circuiti in parallelo)",
+     "Quali sono le caratteristiche principali di I circuiti in parallelo che si devono ricordare? (I circuiti in parallelo)",
+     "Cita un esempio concreto di I circuiti in parallelo nello studio della disciplina. (I circuiti in parallelo)",
+     "Perché I circuiti in parallelo è importante? Rispondi in una frase chiara. (I circuiti in parallelo)",
+     "Indica con quali parole chiave si può descrivere I circuiti in parallelo e il suo concetto. (I circuiti in parallelo)"
+    ],
+    "test": [
+     "Cosa si intende per I circuiti in parallelo nel linguaggio della disciplina? (I circuiti in parallelo)",
+     "Quale frase definisce correttamente I circuiti in parallelo tra le seguenti? (I circuiti in parallelo)",
+     "Come si applica I circuiti in parallelo in un esempio concreto di studio? (I circuiti in parallelo)",
+     "Quale passaggio è essenziale quando si lavora con I circuiti in parallelo? (I circuiti in parallelo)",
+     "Racconta in due battute il motivo per cui I circuiti in parallelo ha un ruolo centrale. (I circuiti in parallelo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I circuiti in parallelo e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I circuiti in parallelo al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I circuiti in parallelo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I circuiti in parallelo e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I circuiti in parallelo",
+     "proprietà di I circuiti in parallelo",
+     "esempio di I circuiti in parallelo",
+     "importanza di I circuiti in parallelo",
+     "verifica di I circuiti in parallelo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "Il magnetismo terrestre",
+    "theory": "La disciplina della Fisica studia il magnetismo terrestre con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il magnetismo terrestre, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il magnetismo terrestre nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il magnetismo terrestre nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il magnetismo terrestre e il suo ruolo nella disciplina. (Il magnetismo terrestre)",
+     "Quali sono le caratteristiche principali di Il magnetismo terrestre che si devono ricordare? (Il magnetismo terrestre)",
+     "Cita un esempio concreto di Il magnetismo terrestre nello studio della disciplina. (Il magnetismo terrestre)",
+     "Perché Il magnetismo terrestre è importante? Rispondi in una frase chiara. (Il magnetismo terrestre)",
+     "Indica con quali parole chiave si può descrivere Il magnetismo terrestre e il suo concetto. (Il magnetismo terrestre)"
+    ],
+    "test": [
+     "Cosa si intende per Il magnetismo terrestre nel linguaggio della disciplina? (Il magnetismo terrestre)",
+     "Quale frase definisce correttamente Il magnetismo terrestre tra le seguenti? (Il magnetismo terrestre)",
+     "Come si applica Il magnetismo terrestre in un esempio concreto di studio? (Il magnetismo terrestre)",
+     "Quale passaggio è essenziale quando si lavora con Il magnetismo terrestre? (Il magnetismo terrestre)",
+     "Racconta in due battute il motivo per cui Il magnetismo terrestre ha un ruolo centrale. (Il magnetismo terrestre)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il magnetismo terrestre e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il magnetismo terrestre al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il magnetismo terrestre.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il magnetismo terrestre e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il magnetismo terrestre",
+     "proprietà di Il magnetismo terrestre",
+     "esempio di Il magnetismo terrestre",
+     "importanza di Il magnetismo terrestre",
+     "verifica di Il magnetismo terrestre"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "I magneti artificiali",
+    "theory": "La disciplina della Fisica studia i magneti artificiali con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di i magneti artificiali, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di i magneti artificiali nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di i magneti artificiali nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I magneti artificiali e il suo ruolo nella disciplina. (I magneti artificiali)",
+     "Quali sono le caratteristiche principali di I magneti artificiali che si devono ricordare? (I magneti artificiali)",
+     "Cita un esempio concreto di I magneti artificiali nello studio della disciplina. (I magneti artificiali)",
+     "Perché I magneti artificiali è importante? Rispondi in una frase chiara. (I magneti artificiali)",
+     "Indica con quali parole chiave si può descrivere I magneti artificiali e il suo concetto. (I magneti artificiali)"
+    ],
+    "test": [
+     "Cosa si intende per I magneti artificiali nel linguaggio della disciplina? (I magneti artificiali)",
+     "Quale frase definisce correttamente I magneti artificiali tra le seguenti? (I magneti artificiali)",
+     "Come si applica I magneti artificiali in un esempio concreto di studio? (I magneti artificiali)",
+     "Quale passaggio è essenziale quando si lavora con I magneti artificiali? (I magneti artificiali)",
+     "Racconta in due battute il motivo per cui I magneti artificiali ha un ruolo centrale. (I magneti artificiali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I magneti artificiali e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di I magneti artificiali al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I magneti artificiali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I magneti artificiali e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di I magneti artificiali",
+     "proprietà di I magneti artificiali",
+     "esempio di I magneti artificiali",
+     "importanza di I magneti artificiali",
+     "verifica di I magneti artificiali"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "Il campo magnetico",
+    "theory": "La disciplina della Fisica studia il campo magnetico con un approccio rigoroso e concreto. In questa lezione si tratta il concetto di il campo magnetico, si analizzano le sue proprietà fondamentali e si applicano gli stessi principi in esempi e esercizi, per consolidare l’apprendimento passo dopo passo.",
+    "sample": "Un esempio concreto di il campo magnetico nella Fisica aiuta a fissare il concetto e a capire come si applica nel pratico.",
+    "worked": "Partiamo dal concetto di il campo magnetico nella Fisica. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali del fenomeno o della struttura, poi si applica la regola o il principio corrispondente e si verifica il risultato con un controllo finale, consolidando così l’apprendimento della lezione.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il campo magnetico e il suo ruolo nella disciplina. (Il campo magnetico)",
+     "Quali sono le caratteristiche principali di Il campo magnetico che si devono ricordare? (Il campo magnetico)",
+     "Cita un esempio concreto di Il campo magnetico nello studio della disciplina. (Il campo magnetico)",
+     "Perché Il campo magnetico è importante? Rispondi in una frase chiara. (Il campo magnetico)",
+     "Indica con quali parole chiave si può descrivere Il campo magnetico e il suo concetto. (Il campo magnetico)"
+    ],
+    "test": [
+     "Cosa si intende per Il campo magnetico nel linguaggio della disciplina? (Il campo magnetico)",
+     "Quale frase definisce correttamente Il campo magnetico tra le seguenti? (Il campo magnetico)",
+     "Come si applica Il campo magnetico in un esempio concreto di studio? (Il campo magnetico)",
+     "Quale passaggio è essenziale quando si lavora con Il campo magnetico? (Il campo magnetico)",
+     "Racconta in due battute il motivo per cui Il campo magnetico ha un ruolo centrale. (Il campo magnetico)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il campo magnetico e identifica i termini chiave e le definizioni fondamentali.",
+     "Poi analizza l’esempio passo passo, applicando il principio di Il campo magnetico al caso concreto proposto nella lezione.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il campo magnetico.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il campo magnetico e con la regola applicata."
+    ],
+    "answers": [
+     "concetto di Il campo magnetico",
+     "proprietà di Il campo magnetico",
+     "esempio di Il campo magnetico",
+     "importanza di Il campo magnetico",
+     "verifica di Il campo magnetico"
+    ]
+   }
+  }
+ }
+}

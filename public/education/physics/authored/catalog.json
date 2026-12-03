@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "1aa08b2e94f4b6995ce5447499142e227e94686df90e9c6019792409a75d1923",
+ "version": "8cc9f4919d8ed08b41914c8d428e44d35dee735b9e19ced33ad6592d4288fd4c",
  "years": [
   {
    "country": "DE",
@@ -246,6 +246,149 @@
      "name": "Français",
      "file": "fr-terminale",
      "version": "8b72cbdcc4889930074c2aec10cdcdf711a94d4e4f29e408bcd76d285561d88e"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-1",
+     "version": "6c8cf5f792ec2911ba7ad5cbeb2caf21e335a1bff15f50bd8984d150f29ee2a3"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-2",
+     "version": "6c0c51418429ec6d73c0b5d2ef18af34335357eb120f57755efade79e10059bb"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-uni-ba-3",
+     "version": "0ff4a1fc917dc1934819c7790f6830152f6a59b78d7790eef70e3d866e3f1df9"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m1",
+     "version": "db0e08e9100fd6eb35d1b05df69ce66ddb10852d133a7ab4505b5a81d2559c78"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m2",
+     "version": "e4751431c911cc0c17b00bbf35df29234f0a8a78c5f7f4926ea0a5d230ea78da"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "lower",
+   "grade": "M3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-m3",
+     "version": "838fd94a78be6dfd83ccf7ff87f08821a61102e3c06fdb130d33e2cfd70801fc"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S1",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s1",
+     "version": "c8cced93142335083b0c0ea0318348e881204daa9c25a8f716fd5a473c6eb5cb"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S2",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s2",
+     "version": "c3137f08d16e33384f808beec6aa4b390e434f6079ba77213ee7bc8c0f3a48c2"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S3",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s3",
+     "version": "dccb91a8d37fdf0ed8b27b2145ba7689a6d5b1db4a12fe309639ef45ce3bf698"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S4",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s4",
+     "version": "6de4867afa4ac74bfe69ba21348b592286ad8fbbeed07ccbe815cb192a627b90"
+    }
+   ]
+  },
+  {
+   "country": "IT",
+   "stage": "medium",
+   "grade": "S5",
+   "languages": [
+    {
+     "lang": "it",
+     "name": "Italiano",
+     "file": "it-s5",
+     "version": "bce6d4b0ba17f0b73bc0ffe03b413f27591d128e73517cc78199eebd32aef97c"
     }
    ]
   },

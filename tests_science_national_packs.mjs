@@ -30,9 +30,15 @@ const allowedByCountry={
   physics:{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   chemistry:{lower:['5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   biology:{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
+ },
+ // Italy: Fisica/Chimica in Scienze della natura M1-M3 then licei S1-S5 (DM 211/2010); Biologia from Scienze P1-P5; Sapienza Lauree in Fisica/Scienze Chimiche/Scienze Biologiche anni 1..3.
+ IT:{
+  physics:{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  chemistry:{lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  biology:{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
  }
 };
-const LANG={RO:'ro',DE:'de',FR:'fr'};
+const LANG={RO:'ro',DE:'de',FR:'fr',IT:'it'};
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){
@@ -50,7 +56,7 @@ for(const subject of Object.keys(allowed)){
   assert.ok(urls.at(-1).startsWith('/education/'+subject+'/authored/'+cc+'/'));
   assert.equal(pack.language,lang);
   assert.ok(pack.units.length>=2&&Object.keys(pack.chapters).length>=(cc==='RO'?30:24),'lessons per year: '+subject+' '+cc+' '+entry.grade);
-  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:/Științe ale naturii/);
+  if(subject==='biology'&&entry.stage==='beginner')assert.match(pack.labels[0],cc==='FR'?/Sciences et technologie/:cc==='IT'?/Scienze della natura/:/Științe ale naturii/);
   for(const key of Object.keys(pack.chapters)){
    const row=pack.chapters[key][lang];lessons++;
    if(cc==='RO')assert.ok(row.steps.at(-1).startsWith('Greșeala frecventă'),'last step is the common mistake: '+row.title);
