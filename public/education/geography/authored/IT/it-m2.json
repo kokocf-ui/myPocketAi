@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "0f8f4849de79c1580f35f657271f307d743723eb6f6f895486b6c163e11bb3b3",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il secondo ciclo d’istruzione (D.M. 254/2012, GU 21 luglio 2012): conoscenza dell’ambiente, delle relazioni tra popolazione e territorio",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Ambiente e uomo",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06",
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08"
+   ]
+  },
+  {
+   "title": "Il territorio europeo",
+   "keys": [
+    "eu-year-it-lower-m2-l09",
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12",
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16"
+   ]
+  },
+  {
+   "title": "Risorse e sviluppo",
+   "keys": [
+    "eu-year-it-lower-m2-l17",
+    "eu-year-it-lower-m2-l18",
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "La popolazione",
+    "theory": "Si studia la popolazione, il numero e la distribuzione delle persone.",
+    "sample": "La popolazione è l’insieme delle persone che abitano un territorio.",
+    "worked": "La popolazione è l’insieme delle persone che abitano un territorio. Si studia la popolazione e la distribuzione.",
+    "exercises": [
+     "Che cos’è una popolazione?",
+     "Quale è il numero della popolazione?",
+     "Quale è la distribuzione?",
+     "A cosa si riferisce il numero?",
+     "Quale è il territorio abitato?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione?",
+     "Quale è il contenuto del numero?",
+     "Quale è la forma della distribuzione?",
+     "A cosa si collega il numero?",
+     "Quale è il ruolo del territorio?"
+    ],
+    "steps": [
+     "Ricordiamo la popolazione.",
+     "Studiiamo il numero delle persone.",
+     "Verifichiamo la distribuzione."
+    ],
+    "answers": [
+     "delle persone",
+     "un numero",
+     "una distribuzione",
+     "delle persone",
+     "abitato"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "La densità",
+    "theory": "Si studia la densità di popolazione, il rapporto tra le persone e la superficie del territorio.",
+    "sample": "La densità di popolazione è il rapporto tra numero di persone e superficie.",
+    "worked": "La densità di popolazione è il rapporto tra numero di persone e superficie. Si studia la densità e il rapporto.",
+    "exercises": [
+     "Che cos’è la densità di popolazione?",
+     "Quale è il rapporto della densità?",
+     "Quale è la superficie?",
+     "Quale è il numero delle persone?",
+     "A cosa serve la densità?"
+    ],
+    "test": [
+     "Quale è la descrizione della densità?",
+     "Quale è il contenuto del rapporto?",
+     "Quale è la forma della superficie?",
+     "Quale è il contenuto delle persone?",
+     "Quale è l’uso della densità?"
+    ],
+    "steps": [
+     "Ricordiamo la densità.",
+     "Studiiamo il rapporto.",
+     "Verifichiamo la superficie."
+    ],
+    "answers": [
+     "un rapporto",
+     "una superficie",
+     "delle persone",
+     "una densità",
+     "dei territori"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "Nati e morti",
+    "theory": "Si studia la natalità, la mortalità e l’evoluzione della popolazione.",
+    "sample": "Nati e morti determinano l’evoluzione della popolazione nel tempo.",
+    "worked": "Nati e morti determinano l’evoluzione della popolazione nel tempo. Si studia natalità, mortalità e evoluzione.",
+    "exercises": [
+     "Che cos’è la natalità?",
+     "Che cos’è la mortalità?",
+     "Quale è l’evoluzione della popolazione?",
+     "Quale è il numero dei nati?",
+     "Quale è il numero dei morti?"
+    ],
+    "test": [
+     "Quale è la descrizione della natalità?",
+     "Quale è la descrizione della mortalità?",
+     "Quale è la forma dell’evoluzione?",
+     "Quale è il contenuto dei nati?",
+     "Quale è il contenuto dei morti?"
+    ],
+    "steps": [
+     "Ricordiamo la natalità e la mortalità.",
+     "Studiiamo l’evoluzione.",
+     "Verifichiamo i nati e i morti."
+    ],
+    "answers": [
+     "dei nati",
+     "dei morti",
+     "una natalità",
+     "una mortalità",
+     "della popolazione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "Migrazioni",
+    "theory": "Si studia le migrazioni, i movimenti della popolazione tra i vari territori e le loro cause.",
+    "sample": "Le migrazioni sono i movimenti della popolazione da un territorio a un altro.",
+    "worked": "Le migrazioni sono i movimenti della popolazione da un territorio a un altro. Si studiano le migrazioni e i movimenti.",
+    "exercises": [
+     "Che cos’è una migrazione?",
+     "Quale sono le migrazioni?",
+     "Quale è il movimento della popolazione?",
+     "A cosa sono dovute le migrazioni?",
+     "Quale è il ruolo del movimento?"
+    ],
+    "test": [
+     "Quale è la descrizione della migrazione?",
+     "Quale è la descrizione delle migrazioni?",
+     "Quale è la forma del movimento?",
+     "Quale è la causa delle migrazioni?",
+     "Quale è il peso del movimento?"
+    ],
+    "steps": [
+     "Ricordiamo le migrazioni.",
+     "Studiiamo i movimenti.",
+     "Verifichiamo il movimento."
+    ],
+    "answers": [
+     "i movimenti",
+     "della popolazione",
+     "da un territorio",
+     "un altro",
+     "geografiche"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "Urbanizzazione",
+    "theory": "Si studia l’urbanizzazione, il processo di ingrossamento delle città e della vita delle aree urbane.",
+    "sample": "L’urbanizzazione è il processo di ingrossamento delle città e delle aree urbane.",
+    "worked": "L’urbanizzazione è il processo di ingrossamento delle città e delle aree urbane. Si studia l’urbanizzazione e la vita urbana.",
+    "exercises": [
+     "Che cos’è l’urbanizzazione?",
+     "Quale è il processo urbano?",
+     "Quale sono le città?",
+     "Quale è la vita nelle città?",
+     "Quale è l’area urbana?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’urbanizzazione?",
+     "Quale è la forma del processo urbano?",
+     "Quale è il contenuto delle città?",
+     "Quale è il contenuto della vita urbana?",
+     "Quale è la forma dell’area urbana?"
+    ],
+    "steps": [
+     "Ricordiamo l’urbanizzazione.",
+     "Studiiamo le città e le aree urbane.",
+     "Verifichiamo il processo."
+    ],
+    "answers": [
+     "il processo",
+     "delle città",
+     "delle aree urbane",
+     "una urbanizzazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "Territorio e popolazione",
+    "theory": "Si studia il rapporto tra territorio e popolazione e l’uso delle risorse da parte delle persone.",
+    "sample": "La popolazione si relaziona con il territorio utilizzando le sue risorse.",
+    "worked": "La popolazione si relaziona con il territorio utilizzando le sue risorse. Si studia il rapporto e l’uso delle risorse.",
+    "exercises": [
+     "Quale è il rapporto tra territorio e popolazione?",
+     "Quale è l’uso del territorio?",
+     "Quale sono le risorse?",
+     "A cosa serve il territorio?",
+     "Quale è il ruolo della popolazione?"
+    ],
+    "test": [
+     "Quale è la descrizione del rapporto?",
+     "Quale è la descrizione dell’uso?",
+     "Quale è il contenuto delle risorse?",
+     "Quale è l’obiettivo del territorio?",
+     "Quale è il peso della popolazione?"
+    ],
+    "steps": [
+     "Ricordiamo il rapporto.",
+     "Studiiamo l’uso delle risorse.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "una popolazione",
+     "delle risorse",
+     "del territorio",
+     "una relazione",
+     "dell’ambiente"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "La trasformazione",
+    "theory": "Si studia la trasformazione dell’ambiente da parte dell’uomo.",
+    "sample": "L’uomo trasforma l’ambiente con interventi che modificano il territorio.",
+    "worked": "L’uomo trasforma l’ambiente con interventi che modificano il territorio. Si studia la trasformazione e le modifiche.",
+    "exercises": [
+     "Che cos’è la trasformazione dell’ambiente?",
+     "Quale è l’intervento dell’uomo?",
+     "Quale è la modifica del territorio?",
+     "A cosa serve la trasformazione?",
+     "Quale è il ruolo delle modifiche?"
+    ],
+    "test": [
+     "Quale è la descrizione della trasformazione?",
+     "Quale è la descrizione dell’intervento?",
+     "Quale è la forma della modifica?",
+     "Quale è l’obiettivo della trasformazione?",
+     "Quale è il peso delle modifiche?"
+    ],
+    "steps": [
+     "Ricordiamo la trasformazione.",
+     "Studiiamo gli interventi.",
+     "Verifichiamo le modifiche."
+    ],
+    "answers": [
+     "l’ambiente",
+     "degli interventi",
+     "del territorio",
+     "una modifica",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "La sostenibilità",
+    "theory": "Si studia la sostenibilità e l’uso ragionevole delle risorse.",
+    "sample": "La sostenibilità è l’uso ragionevole delle risorse senza compromettere il futuro.",
+    "worked": "La sostenibilità è l’uso ragionevole delle risorse senza compromettere il futuro. Si studia la sostenibilità e l’uso.",
+    "exercises": [
+     "Che cos’è la sostenibilità?",
+     "Quale è l’uso delle risorse?",
+     "Quale è il futuro?",
+     "A cosa serve la sostenibilità?",
+     "Quale è il ruolo delle risorse?"
+    ],
+    "test": [
+     "Quale è la descrizione della sostenibilità?",
+     "Quale è la descrizione delle risorse?",
+     "Quale è il contenuto del futuro?",
+     "Quale è l’obiettivo della sostenibilità?",
+     "Quale è il peso delle risorse?"
+    ],
+    "steps": [
+     "Ricordiamo la sostenibilità.",
+     "Studiiamo l’uso delle risorse.",
+     "Verifichiamo il futuro."
+    ],
+    "answers": [
+     "una sostenibilità",
+     "delle risorse",
+     "una relazione",
+     "del futuro",
+     "ambientale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "L’Europa fisica",
+    "theory": "Si studia l’Europa fisica, con i rilievi e le acque che strutturano il continente europeo.",
+    "sample": "L’Europa fisica è caratterizzata da rilievi e acque che strutturano il continente.",
+    "worked": "L’Europa fisica è caratterizzata da rilievi e acque che strutturano il continente. Si studia l’Europa fisica e le sue componenti.",
+    "exercises": [
+     "Che cos’è l’Europa fisica?",
+     "Quale sono i rilievi europei?",
+     "Quale sono le acque europee?",
+     "Quale è la struttura del continente?",
+     "Quale è il ruolo dei rilievi?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’Europa fisica?",
+     "Quale è il contenuto dei rilievi europei?",
+     "Quale è il contenuto delle acque europee?",
+     "Quale è la forma della struttura?",
+     "Quale è il peso dei rilievi?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa fisica.",
+     "Studiiamo i rilievi.",
+     "Verifichiamo le acque."
+    ],
+    "answers": [
+     "i rilievi",
+     "le acque",
+     "del continente",
+     "una struttura",
+     "europea"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "I rilievi europei",
+    "theory": "Si studiano i rilievi europei, le montagne e le pianure che caratterizzano i vari territori.",
+    "sample": "I rilievi europei presentano montagne e pianure che caratterizzano i vari territori.",
+    "worked": "I rilievi europei presentano montagne e pianure che caratterizzano i vari territori. Si studiano i rilievi europei e le pianure.",
+    "exercises": [
+     "Quale sono i rilievi del continente?",
+     "Quale sono le montagne del continente?",
+     "Quale sono le pianure del continente?",
+     "Quale è la forma dei territori?",
+     "Quale è il ruolo delle pianure?"
+    ],
+    "test": [
+     "Quale è la descrizione dei rilievi europei?",
+     "Quale è il contenuto delle montagne continentali?",
+     "Quale è il contenuto delle pianure continentali?",
+     "Quale è la forma dei territori europei?",
+     "Quale è il peso delle pianure?"
+    ],
+    "steps": [
+     "Ricordiamo i rilievi europei.",
+     "Studiiamo le montagne.",
+     "Verifichiamo le pianure."
+    ],
+    "answers": [
+     "le montagne",
+     "le pianure",
+     "dei territori",
+     "europei",
+     "delle regioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "Le acque europee",
+    "theory": "Si studiano le acque europee, i mari, i laghi e i fiumi che bagnano il continente.",
+    "sample": "Le acque europee sono mari, laghi e fiumi che bagnano il continente.",
+    "worked": "Le acque europee sono mari, laghi e fiumi che bagnano il continente. Si studiano le acque europee e i bacini.",
+    "exercises": [
+     "Quale sono le acque del continente?",
+     "Quale sono i mari del continente?",
+     "Quale sono i laghi del continente?",
+     "Quale sono i fiumi del continente?",
+     "Quale è il bacino europeo?"
+    ],
+    "test": [
+     "Quale è la descrizione delle acque europee?",
+     "Quale è il contenuto dei mari continentali?",
+     "Quale è il contenuto dei laghi continentali?",
+     "Quale è il contenuto dei fiumi continentali?",
+     "Quale è la forma del bacino?"
+    ],
+    "steps": [
+     "Ricordiamo le acque europee.",
+     "Studiiamo i mari e i laghi.",
+     "Verifichiamo i fiumi."
+    ],
+    "answers": [
+     "mari, laghi",
+     "dei fiumi",
+     "del continente",
+     "dei bacini",
+     "europei"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "Il clima europeo",
+    "theory": "Si studia il clima europeo e le sue caratteristiche dalle regioni settentrionali a quelle meridionali.",
+    "sample": "Il clima europeo è variabile con caratteristiche diverse dalle regioni settentrionali a quelle meridionali.",
+    "worked": "Il clima europeo è variabile con caratteristiche diverse dalle regioni settentrionali a quelle meridionali. Si studia il clima europeo.",
+    "exercises": [
+     "Quale è il clima europeo?",
+     "Quale sono le caratteristiche settentrionali?",
+     "Quale sono le caratteristiche meridionali?",
+     "Quale è la variabilità?",
+     "Quale è il rapporto con le regioni?"
+    ],
+    "test": [
+     "Quale è la descrizione del clima europeo?",
+     "Quale è il contenuto delle caratteristiche settentrionali?",
+     "Quale è il contenuto delle caratteristiche meridionali?",
+     "Quale è la forma della variabilità?",
+     "Quale è il contenuto delle regioni?"
+    ],
+    "steps": [
+     "Ricordiamo il clima europeo.",
+     "Studiiamo le regioni.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "variabile",
+     "settentrionali",
+     "meridionali",
+     "delle regioni",
+     "europeo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "La popolazione europea",
+    "theory": "Si studia la popolazione europea e le differenze demografiche tra i vari paesi del continente.",
+    "sample": "La popolazione europea presenta differenze demografiche tra i vari paesi.",
+    "worked": "La popolazione europea presenta differenze demografiche tra i vari paesi. Si studia la popolazione europea e le differenze.",
+    "exercises": [
+     "Quale è la popolazione europea?",
+     "Quale sono le differenze?",
+     "Quale è la demografia?",
+     "Quale è il numero dei paesi?",
+     "Quale è il rapporto popolazione-territorio?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione europea?",
+     "Quale è il contenuto delle differenze?",
+     "Quale è il contenuto della demografia?",
+     "Quale è il contenuto dei paesi?",
+     "Quale è la forma del rapporto?"
+    ],
+    "steps": [
+     "Ricordiamo la popolazione europea.",
+     "Studiiamo le differenze.",
+     "Verifichiamo la demografia."
+    ],
+    "answers": [
+     "le differenze",
+     "demografiche",
+     "dei paesi",
+     "europei",
+     "delle popolazioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "Le città europea",
+    "theory": "Si studiano le città europee, centri abitati che svolgono ruoli politici ed economici.",
+    "sample": "Le città europee sono centri abitati che svolgono ruoli politici ed economici.",
+    "worked": "Le città europee sono centri abitati che svolgono ruoli politici ed economici. Si studia le città europee e i ruoli.",
+    "exercises": [
+     "Che cos’è una città europea?",
+     "Quale sono i ruoli delle città?",
+     "Quale è il centro abitato?",
+     "Quale è il ruolo politico?",
+     "Quale è il ruolo economico?"
+    ],
+    "test": [
+     "Quale è la descrizione della città europea?",
+     "Quale è il contenuto dei ruoli?",
+     "Quale è la forma del centro?",
+     "Quale è la descrizione del ruolo politico?",
+     "Quale è la descrizione del ruolo economico?"
+    ],
+    "steps": [
+     "Ricordiamo le città europee.",
+     "Studiiamo i ruoli delle città.",
+     "Verifichiamo i centri."
+    ],
+    "answers": [
+     "centri abitati",
+     "politici ed economici",
+     "delle città",
+     "europee",
+     "dei centri"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "Commercio europeo",
+    "theory": "Si studia il commercio europeo e gli scambi di beni e servizi tra i vari paesi del continente.",
+    "sample": "Il commercio europeo scambia beni e servizi tra i vari paesi del continente.",
+    "worked": "Il commercio europeo scambia beni e servizi tra i vari paesi del continente. Si studia il commercio e gli scambi.",
+    "exercises": [
+     "Che cos’è il commercio europeo?",
+     "Quale sono gli scambi di beni?",
+     "Quale sono gli scambi di servizi?",
+     "Quale è il rapporto commerciale?",
+     "Quale è il ruolo del continente?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio europeo?",
+     "Quale è il contenuto degli scambi di beni?",
+     "Quale è il contenuto degli scambi di servizi?",
+     "Quale è la forma del rapporto commerciale?",
+     "Quale è il peso del continente?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio europeo.",
+     "Studiiamo gli scambi.",
+     "Verifichiamo i servizi."
+    ],
+    "answers": [
+     "beni e servizi",
+     "tra i paesi",
+     "del continente",
+     "uno scambio",
+     "europeo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "Culture europee",
+    "theory": "Si studia il commercio europeo e le relazioni tra i paesi del continente europeo.",
+    "sample": "Le culture europee sono diverse con differenze di lingua e di scrittura.",
+    "worked": "Le culture europee sono diverse con differenze di lingua e di scrittura. Si studiano le culture e le differenze.",
+    "exercises": [
+     "Che cos’è una cultura europea?",
+     "Quale sono le culture?",
+     "Quale è la lingua?",
+     "Quale è la scrittura?",
+     "Quale è la differenza?"
+    ],
+    "test": [
+     "Quale è la descrizione della cultura europea?",
+     "Quale è il contenuto delle culture?",
+     "Quale è il contenuto della lingua?",
+     "Quale è il contenuto della scrittura?",
+     "Quale è la forma della differenza?"
+    ],
+    "steps": [
+     "Ricordiamo le culture europee.",
+     "Studiiamo le lingue.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "diverse",
+     "di lingua",
+     "di scrittura",
+     "delle culture",
+     "europee"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "Le risorse naturali",
+    "theory": "Si studiano le risorse naturali, i beni che l’ambiente offre alla popolazione del pianeta.",
+    "sample": "Le risorse naturali sono i beni che l’ambiente offre alla popolazione.",
+    "worked": "Le risorse naturali sono i beni che l’ambiente offre alla popolazione. Si studiano le risorse naturali e le caratteristiche.",
+    "exercises": [
+     "Che cos’è una risorsa naturale?",
+     "Quale sono le risorse naturali?",
+     "Quale è la caratteristica della risorsa?",
+     "Quale è l’oggetto della risorsa?",
+     "Quale è il contenuto dell’ambiente?"
+    ],
+    "test": [
+     "Quale è la descrizione della risorsa naturale?",
+     "Quale è il contenuto dei beni naturali?",
+     "Quale è il contenuto delle risorse naturali?",
+     "Quale è la descrizione dell’oggetto?",
+     "Quale è il contenuto ambientale?"
+    ],
+    "steps": [
+     "Ricordiamo le risorse naturali.",
+     "Studiiamo le caratteristiche.",
+     "Verifichiamo le risorse."
+    ],
+    "answers": [
+     "i beni",
+     "dell’ambiente",
+     "della popolazione",
+     "una risorsa",
+     "naturale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "Le risorse energetiche",
+    "theory": "Si studiano le risorse energetiche e le fonti che producono energia per la popolazione.",
+    "sample": "Le risorse energetiche sono le fonti che producono energia per la popolazione.",
+    "worked": "Le risorse energetiche sono le fonti che producono energia per la popolazione. Si studiano le risorse energetiche e le fonti.",
+    "exercises": [
+     "Che cos’è una risorsa energetica?",
+     "Quale sono le fonti di energia?",
+     "Quale è l’energia?",
+     "Quale è la produzione?",
+     "Quale è il consumo di energia?"
+    ],
+    "test": [
+     "Quale è la descrizione della risorsa energetica?",
+     "Quale è il contenuto delle fonti?",
+     "Quale è la descrizione dell’energia?",
+     "Quale è la forma della produzione?",
+     "Quale è la descrizione del consumo?"
+    ],
+    "steps": [
+     "Ricordiamo le risorse energetiche.",
+     "Studiiamo le fonti di energia.",
+     "Verifichiamo la produzione."
+    ],
+    "answers": [
+     "una fonte",
+     "che producono",
+     "l’energia",
+     "delle persone",
+     "energetica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "L’agricoltura",
+    "theory": "Si studia l’agricoltura, l’attività che coltiva la terra per produrre il cibo necessario.",
+    "sample": "L’agricoltura è l’attività che coltiva la terra per produrre cibo.",
+    "worked": "L’agricoltura è l’attività che coltiva la terra per produrre cibo. Si studia l’agricoltura e la produzione.",
+    "exercises": [
+     "Che cos’è l’agricoltura?",
+     "Quale è la coltivazione della terra?",
+     "Quale è la produzione di cibo?",
+     "A cosa serve l’agricoltura?",
+     "Quale è il ruolo della terra?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’agricoltura?",
+     "Quale è la descrizione della coltivazione?",
+     "Quale è la forma della produzione agricola?",
+     "Quale è l’uso dell’agricoltura?",
+     "Quale è il peso della terra?"
+    ],
+    "steps": [
+     "Ricordiamo l’agricoltura.",
+     "Studiiamo la coltivazione.",
+     "Verifichiamo la produzione."
+    ],
+    "answers": [
+     "una coltivazione",
+     "una produzione",
+     "del cibo",
+     "una attività",
+     "agricolta"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "L’industria",
+    "theory": "Si studia l’industria, l’attività che trasforma le risorse in prodotti finiti e manufatti.",
+    "sample": "L’industria è l’attività che trasforma le risorse in beni finiti.",
+    "worked": "L’industria è l’attività che trasforma le risorse in beni finiti. Si studia l’industria e la produzione.",
+    "exercises": [
+     "Che cos’è l’industria?",
+     "Quale è la trasformazione industriale?",
+     "Quale è la produzione di beni?",
+     "Quale è il prodotto finito?",
+     "A cosa serve l’industria?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’industria?",
+     "Quale è la descrizione della trasformazione industriale?",
+     "Quale è la forma della produzione industriale?",
+     "Quale è il contenuto del prodotto?",
+     "Quale è l’uso dell’industria?"
+    ],
+    "steps": [
+     "Ricordiamo l’industria.",
+     "Studiamo la trasformazione.",
+     "Verifichiamo i beni."
+    ],
+    "answers": [
+     "una trasformazione",
+     "delle risorse",
+     "dei beni",
+     "finiti",
+     "industriale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "I trasporti",
+    "theory": "Si studia la rete dei trasporti, le strade, i binari e i collegamenti tra i territori.",
+    "sample": "La rete dei trasporti collega i territori con strade, binari e rotte.",
+    "worked": "La rete dei trasporti collega i territori con strade, binari e rotte. Si studia la rete e i collegamenti.",
+    "exercises": [
+     "Che cos’è la rete dei trasporti?",
+     "Quale sono le strade?",
+     "Quale sono i binari?",
+     "Quale è il collegamento?",
+     "Quale è la rotta?"
+    ],
+    "test": [
+     "Quale è la descrizione della rete?",
+     "Quale è il contenuto delle strade?",
+     "Quale è il contenuto dei binari?",
+     "Quale è la forma del collegamento?",
+     "Quale è la descrizione della rotta?"
+    ],
+    "steps": [
+     "Ricordiamo la rete dei trasporti.",
+     "Studiiamo le strade.",
+     "Verifichiamo i collegamenti."
+    ],
+    "answers": [
+     "collega",
+     "dei territori",
+     "le strade",
+     "i binari",
+     "delle rotte"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "Il commercio mondiale",
+    "theory": "Si studia il commercio mondiale, le relazioni e i scambi tra i vari paesi del globo.",
+    "sample": "Il commercio mondiale mette in contatto i paesi con scambi globali.",
+    "worked": "Il commercio mondiale mette in contatto i paesi con scambi globali. Si studia il commercio mondiale e le relazioni.",
+    "exercises": [
+     "Che cos’è il commercio mondiale?",
+     "Quale sono i paesi del commercio?",
+     "Quale è il contatto globale?",
+     "Quale è il commercio internazionale?",
+     "Quale è il ruolo dei paesi?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio mondiale?",
+     "Quale è il contenuto dei paesi commerciali?",
+     "Quale è la forma del contatto globale?",
+     "Quale è la descrizione del commercio internazionale?",
+     "Quale è il peso dei paesi?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio mondiale.",
+     "Studiiamo i paesi del commercio.",
+     "Verifichiamo il contatto."
+    ],
+    "answers": [
+     "in contatto",
+     "dei paesi",
+     "dei scambi",
+     "globali",
+     "mondiale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "Lo sviluppo",
+    "theory": "Si studia lo sviluppo, il processo che migliora le condizioni di vita delle popolazioni.",
+    "sample": "Lo sviluppo è il processo che migliora le condizioni di vita delle popolazioni.",
+    "worked": "Lo sviluppo è il processo che migliora le condizioni di vita delle popolazioni. Si studia lo sviluppo e le condizioni.",
+    "exercises": [
+     "Che cos’è lo sviluppo?",
+     "Quale è il processo di sviluppo?",
+     "Quale sono le condizioni di vita?",
+     "Quale è il miglioramento?",
+     "Quale è la differenza tra i paesi?"
+    ],
+    "test": [
+     "Quale è la descrizione dello sviluppo?",
+     "Quale è la forma del processo?",
+     "Quale è il contenuto delle condizioni?",
+     "Quale è la descrizione del miglioramento?",
+     "Quale è la descrizione delle differenze?"
+    ],
+    "steps": [
+     "Ricordiamo lo sviluppo.",
+     "Studiiamo le condizioni.",
+     "Verifichiamo il processo."
+    ],
+    "answers": [
+     "un processo",
+     "delle popolazioni",
+     "delle condizioni",
+     "una differenza",
+     "dei paesi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "La sostenibilità globale",
+    "theory": "Si studia la sostenibilità globale e la cura del pianeta per le generazioni future.",
+    "sample": "La sostenibilità globale è la cura del pianeta per le generazioni future.",
+    "worked": "La sostenibilità globale è la cura del pianeta per le generazioni future. Si studia la sostenibilità e la cura.",
+    "exercises": [
+     "Che cos’è la sostenibilità globale?",
+     "Quale è la cura del pianeta?",
+     "Quale sono le generazioni future?",
+     "Quale è il processo globale?",
+     "Quale è il ruolo del pianeta?"
+    ],
+    "test": [
+     "Quale è la descrizione della sostenibilità globale?",
+     "Quale è la descrizione della cura?",
+     "Quale è il contenuto delle generazioni?",
+     "Quale è la descrizione del processo?",
+     "Quale è il peso del pianeta?"
+    ],
+    "steps": [
+     "Ricordiamo la sostenibilità globale.",
+     "Studiiamo la cura del pianeta.",
+     "Verifichiamo le generazioni."
+    ],
+    "answers": [
+     "una cura",
+     "del pianeta",
+     "future",
+     "globale",
+     "delle generazioni"
+    ]
+   }
+  }
+ }
+}

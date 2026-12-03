@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M1",
+ "version": "649fc9ecf6c998ed355554de1de5e1e2929bf4ca489ac846d0a355b793ed29f1",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il secondo ciclo d’istruzione (D.M. 254/2012, GU 21 luglio 2012): conoscenza della Terra, del territorio e delle relazioni tra ambiente e società",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Classe prima secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "La Terra e il pianeta",
+   "keys": [
+    "eu-year-it-lower-m1-l01",
+    "eu-year-it-lower-m1-l02",
+    "eu-year-it-lower-m1-l03",
+    "eu-year-it-lower-m1-l04",
+    "eu-year-it-lower-m1-l05",
+    "eu-year-it-lower-m1-l06",
+    "eu-year-it-lower-m1-l07",
+    "eu-year-it-lower-m1-l08"
+   ]
+  },
+  {
+   "title": "Il territorio",
+   "keys": [
+    "eu-year-it-lower-m1-l09",
+    "eu-year-it-lower-m1-l10",
+    "eu-year-it-lower-m1-l11",
+    "eu-year-it-lower-m1-l12",
+    "eu-year-it-lower-m1-l13",
+    "eu-year-it-lower-m1-l14",
+    "eu-year-it-lower-m1-l15",
+    "eu-year-it-lower-m1-l16"
+   ]
+  },
+  {
+   "title": "L’Italia e l’Europa",
+   "keys": [
+    "eu-year-it-lower-m1-l17",
+    "eu-year-it-lower-m1-l18",
+    "eu-year-it-lower-m1-l19",
+    "eu-year-it-lower-m1-l20",
+    "eu-year-it-lower-m1-l21",
+    "eu-year-it-lower-m1-l22",
+    "eu-year-it-lower-m1-l23",
+    "eu-year-it-lower-m1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m1-l01": {
+   "it": {
+    "title": "La forma della Terra",
+    "theory": "Si studia la forma della Terra, la sfera terrestre e le sue dimensioni.",
+    "sample": "La Terra è un pianeta a forma sferica che ruota sul proprio asse.",
+    "worked": "La Terra è un pianeta a forma sferica che ruota sul proprio asse. Si studia la sfera terrestre e le dimensioni.",
+    "exercises": [
+     "Che cos’è la Terra?",
+     "Quale è la forma della Terra?",
+     "Quale è la dimensione della Terra?",
+     "A cosa si riferisce la sfera terrestre?",
+     "Quale è il pianeta?"
+    ],
+    "test": [
+     "Quale è la natura del pianeta Terra?",
+     "Come è definita la forma terrestre?",
+     "Quale è la misura della Terra?",
+     "A cosa si riferisce la sfera?",
+     "Quale è il ruolo del pianeta?"
+    ],
+    "steps": [
+     "Ricordiamo la forma della Terra.",
+     "Studiiamo la sfera terrestre.",
+     "Verifichiamo le dimensioni."
+    ],
+    "answers": [
+     "un pianeta",
+     "una sfera",
+     "della Terra",
+     "circa 6371",
+     "rotazione"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l02": {
+   "it": {
+    "title": "Rotazione e rivoluzione",
+    "theory": "Si studia la rotazione e la rivoluzione della Terra e le conseguenze.",
+    "sample": "La Terra ruota su sé stessa e attorno al Sole, producendo giorno e notte e le stagioni.",
+    "worked": "La Terra ruota su sé stessa e attorno al Sole, producendo giorno e notte e le stagioni. Si studiano rotazione, rivoluzione e conseguenze.",
+    "exercises": [
+     "Che cos’è la rotazione terrestre?",
+     "Che cos’è la rivoluzione terrestre?",
+     "Quale è la conseguenza della rotazione?",
+     "Quale è la conseguenza della rivoluzione?",
+     "Quale è l’asse terrestre?"
+    ],
+    "test": [
+     "Quale è il movimento di rotazione?",
+     "Quale è il movimento di rivoluzione?",
+     "Quale è l’effetto del giorno e della notte?",
+     "Quale è l’effetto delle stagioni?",
+     "Quale è l’orientamento dell’asse?"
+    ],
+    "steps": [
+     "Ricordiamo la rotazione terrestre.",
+     "Studiiamo la rivoluzione terrestre.",
+     "Verifichiamo le conseguenze."
+    ],
+    "answers": [
+     "una rotazione",
+     "una rivoluzione",
+     "notte e giorni",
+     "le stagioni",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l03": {
+   "it": {
+    "title": "Il reticolo geografico",
+    "theory": "Si studia il reticolo geografico, le latitudini e le longitudini della superficie terrestre.",
+    "sample": "Il reticolo geografico è formato da latitudini e longitudini che individuano i punti sulla Terra.",
+    "worked": "Il reticolo geografico è formato da latitudini e longitudini che individuano i punti sulla Terra. Si studiano i meridiani e i paralleli.",
+    "exercises": [
+     "Che cos’è il reticolo geografico?",
+     "Che cos’è una latitudine?",
+     "Che cos’è una longitudine?",
+     "Quale sono i paralleli?",
+     "Quale sono i meridiani?"
+    ],
+    "test": [
+     "Quale è la forma del reticolo?",
+     "Quale è la funzione della latitudine?",
+     "Quale è la funzione della longitudine?",
+     "A cosa si riferiscono i paralleli?",
+     "A cosa si riferiscono i meridiani?"
+    ],
+    "steps": [
+     "Ricordiamo il reticolo geografico.",
+     "Studiiamo le latitudini e longitudini.",
+     "Verifichiamo i punti."
+    ],
+    "answers": [
+     "latitudini e longitudini",
+     "un sistema",
+     "paralleli e meridiani",
+     "della Terra",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l04": {
+   "it": {
+    "title": "Punti cardinali",
+    "theory": "Si studiano i punti cardinali e l’orientamento sulla superficie terrestre.",
+    "sample": "Nord, sud, est e ovest sono i punti cardinali che orientano la posizione sulla Terra.",
+    "worked": "Nord, sud, est e ovest sono i punti cardinali che orientano la posizione sulla Terra. Si studiano i punti cardinali e l’orientamento.",
+    "exercises": [
+     "Quanti sono i punti cardinali?",
+     "Quale funzione hanno i punti cardinali?",
+     "A cosa serve l’orientamento?",
+     "Come si orienta una posizione?",
+     "Quale è il nord geografico?"
+    ],
+    "test": [
+     "Quale è il nome dei punti cardinali?",
+     "Come orientano i punti cardinali?",
+     "Quale è l’uso dell’orientamento?",
+     "Quale è la procedura di orientamento?",
+     "Quale è la direzione del nord?"
+    ],
+    "steps": [
+     "Ricordiamo i punti cardinali.",
+     "Studiiamo l’orientamento.",
+     "Verifichiamo la posizione."
+    ],
+    "answers": [
+     "i punti cardinali",
+     "orientano",
+     "orientare",
+     "l’orientamento",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l05": {
+   "it": {
+    "title": "Fusi orari",
+    "theory": "Si studiano i fusi orari e ladifferenza di ora tra le zone della Terra.",
+    "sample": "I fusi orari suddividono la Terra in zone con ore diverse a seconda della longitudine.",
+    "worked": "I fusi orari suddividono la Terra in zone con ore diverse a seconda della longitudine. Si studiano i fusi orari e le differenze.",
+    "exercises": [
+     "Che cos’è un fuso orario?",
+     "Quale sono i fusi orari?",
+     "Quale è la differenza tra i fusi?",
+     "A cosa dipende il fuso orario?",
+     "Quale è il fuso di riferimento?"
+    ],
+    "test": [
+     "Quale è la funzione del fuso orario?",
+     "Quale è la distribuzione dei fusi?",
+     "Quale è la differenza di ora?",
+     "A cosa si collega il fuso?",
+     "Quale è il fuso centrale?"
+    ],
+    "steps": [
+     "Ricordiamo i fusi orari.",
+     "Studiiamo le differenze di ora.",
+     "Verifichiamo le zone."
+    ],
+    "answers": [
+     "un fuso orario",
+     "una differenza",
+     "lungo le longitudini",
+     "delle zone",
+     "tempo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l06": {
+   "it": {
+    "title": "La scala e le mappe",
+    "theory": "Si studia la scala e la lettura delle distanze sulle mappe cartografiche della Terra.",
+    "sample": "La scala è la proporzione che permette di leggere le distanze sulle mappe.",
+    "worked": "La scala è la proporzione che permette di leggere le distanze sulle mappe. Si studia la scala e la lettura delle mappe.",
+    "exercises": [
+     "Che cos’è la scala di una mappa?",
+     "Quale è la proporzione della scala?",
+     "Come si leggono le distanze?",
+     "A cosa serve la scala?",
+     "Quale è la legenda?"
+    ],
+    "test": [
+     "Quale è il ruolo della scala?",
+     "Quale è la relazione della scala?",
+     "Quale è la lettura delle distanze?",
+     "A cosa serve leggere la scala?",
+     "Quale è il contenuto della legenda?"
+    ],
+    "steps": [
+     "Ricordiamo la scala della mappa.",
+     "Studiiamo la lettura delle distanze.",
+     "Verifichiamo la legenda."
+    ],
+    "answers": [
+     "una proporzione",
+     "una relazione",
+     "delle distanze",
+     "una lettura",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l07": {
+   "it": {
+    "title": "Le proiezioni",
+    "theory": "Si studiano le proiezioni cartografiche e le loro distorzioni.",
+    "sample": "Le proiezioni sono metodi per rappresentare la sfera terrestre su una mappa, con distorzioni.",
+    "worked": "Le proiezioni sono metodi per rappresentare la sfera terrestre su una mappa, con distorzioni. Si studiano le proiezioni e le distorzioni.",
+    "exercises": [
+     "Che cos’è una proiezione cartografica?",
+     "Quale è la funzione della proiezione?",
+     "Quale sono le distorzioni?",
+     "A cosa servono le proiezioni?",
+     "Quale è la rappresentazione?"
+    ],
+    "test": [
+     "Quale è il metodo della proiezione?",
+     "Quale è l’obiettivo della proiezione?",
+     "Quale è la natura delle distorzioni?",
+     "A cosa sono dovute le distorzioni?",
+     "Quale è il contenuto della mappa?"
+    ],
+    "steps": [
+     "Ricordiamo le proiezioni.",
+     "Studiiamo le distorzioni.",
+     "Verifichiamo la rappresentazione."
+    ],
+    "answers": [
+     "una proiezione",
+     "una distorsione",
+     "della sfera",
+     "delle mappe",
+     "geografiche"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l08": {
+   "it": {
+    "title": "Le mappe tematiche",
+    "theory": "Si studiano le mappe tematiche e la loro funzione nel rappresentare le caratteristiche del territorio.",
+    "sample": "Le mappe tematiche rappresentano una specifica caratteristica del territorio.",
+    "worked": "Le mappe tematiche rappresentano una specifica caratteristica del territorio. Si studiano le mappe tematiche e la loro funzione.",
+    "exercises": [
+     "Che cos’è una mappa tematica?",
+     "Quale funzione hanno le mappe tematiche?",
+     "Quale è la caratteristica rappresentata?",
+     "A cosa servono le mappe tematiche?",
+     "Quale è il dato cartografico?"
+    ],
+    "test": [
+     "Quale è la natura della mappa tematica?",
+     "Quale è l’uso delle mappe tematiche?",
+     "Quale è il contenuto della caratteristica?",
+     "Quale è l’oggetto della funzione?",
+     "Quale è il contenuto cartografico?"
+    ],
+    "steps": [
+     "Ricordiamo le mappe tematiche.",
+     "Studiamo la funzione delle mappe.",
+     "Verifichiamo la rappresentazione."
+    ],
+    "answers": [
+     "una caratteristica",
+     "una tipologia",
+     "delle mappe",
+     "delle informazioni",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l09": {
+   "it": {
+    "title": "Il territorio",
+    "theory": "Si studia il concetto di territorio e le sue componenti fisiche e antropiche principali.",
+    "sample": "Il territorio è lo spazio che presenta caratteristiche fisiche e antropiche.",
+    "worked": "Il territorio è lo spazio che presenta caratteristiche fisiche e antropiche. Si studia il territorio e le sue componenti.",
+    "exercises": [
+     "Che cos’è il territorio?",
+     "Quale sono le componenti del territorio?",
+     "Quale è il territorio fisico?",
+     "Quale è il territorio antropico?",
+     "Quale è la superficie?"
+    ],
+    "test": [
+     "Quale è il concetto di territorio?",
+     "Quale è la natura delle componenti?",
+     "Quale è il contenuto del territorio fisico?",
+     "Quale è il contenuto del territorio antropico?",
+     "Quale è il valore della superficie?"
+    ],
+    "steps": [
+     "Ricordiamo il concetto di territorio.",
+     "Studiiamo le componenti.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "uno spazio",
+     "fisiche e antropiche",
+     "del territorio",
+     "dell’ambiente",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l10": {
+   "it": {
+    "title": "Il rilievo",
+    "theory": "Si studia il rilievo, con le montagne, le colline e le pianure del territorio.",
+    "sample": "Il rilievo è la forma del territorio, con montagne, colline e pianure.",
+    "worked": "Il rilievo è la forma del territorio, con montagne, colline e pianure. Si studiano montagne, colline e pianure.",
+    "exercises": [
+     "Che cos’è il rilievo?",
+     "Che cos’è una montagna?",
+     "Che cos’è una collina?",
+     "Che cos’è una pianura?",
+     "Quale sono le forme del rilievo?"
+    ],
+    "test": [
+     "Quale è la forma del rilievo?",
+     "Quale è la quota della montagna?",
+     "Quale è la quota della collina?",
+     "Quale è la quota della pianura?",
+     "Quale è la tipologia delle forme?"
+    ],
+    "steps": [
+     "Ricordiamo il rilievo.",
+     "Studiiamo le montagne e le colline.",
+     "Verifichiamo le pianure."
+    ],
+    "answers": [
+     "le forme",
+     "una quota",
+     "una superficie",
+     "bassa",
+     "delle montagne"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l11": {
+   "it": {
+    "title": "I corsi d’acqua",
+    "theory": "Si studiano i corsi d’acqua, i fiumi e i laghi che caratterizzano il territorio.",
+    "sample": "I fiumi e i laghi sono i corsi d’acqua che caratterizzano il territorio.",
+    "worked": "I fiumi e i laghi sono i corsi d’acqua che caratterizzano il territorio. Si studiano fiumi, laghi e bacini.",
+    "exercises": [
+     "Che cos’è un fiume?",
+     "Che cos’è un lago?",
+     "Quale sono i corsi d’acqua?",
+     "Quale è il bacino idrografico?",
+     "Quale è il ruolo dell’acqua?"
+    ],
+    "test": [
+     "Quale è la natura del fiume?",
+     "Quale è la natura del lago?",
+     "Quale è il contenuto dei corsi?",
+     "Quale è la funzione del bacino?",
+     "Quale è il valore dell’acqua?"
+    ],
+    "steps": [
+     "Ricordiamo i corsi d’acqua.",
+     "Studiiamo i fiumi e i laghi.",
+     "Verifichiamo i bacini."
+    ],
+    "answers": [
+     "i corsi d’acqua",
+     "un bacino",
+     "idrografico",
+     "delle acque",
+     "del territorio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l12": {
+   "it": {
+    "title": "Il mare",
+    "theory": "Si studia il mare, le coste e il ruolo dei mari nel territorio.",
+    "sample": "Il mare è lo specchio d’acqua che lambisce le coste e caratterizza il territorio.",
+    "worked": "Il mare è lo specchio d’acqua che lambisce le coste e caratterizza il territorio. Si studia il mare, le coste e i mari.",
+    "exercises": [
+     "Che cos’è il mare?",
+     "Che cos’è una costa?",
+     "Quale sono i mari?",
+     "Quale è il rapporto mare-territorio?",
+     "Quale è il ruolo delle coste?"
+    ],
+    "test": [
+     "Quale è la natura del mare?",
+     "Quale è la forma delle coste?",
+     "Quale è la distribuzione dei mari?",
+     "Quale è il legame mare-territorio?",
+     "Quale è il valore delle coste?"
+    ],
+    "steps": [
+     "Ricordiamo il mare e le coste.",
+     "Studiiamo il mare e i mari.",
+     "Verifichiamo le coste."
+    ],
+    "answers": [
+     "uno specchio",
+     "le coste",
+     "dei mari",
+     "una relazione",
+     "del territorio"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l13": {
+   "it": {
+    "title": "Il clima",
+    "theory": "Si studia il clima e le sue caratteristiche termiche e pluviometriche.",
+    "sample": "Il clima è l’insieme delle condizioni termiche e pluviometriche di un territorio.",
+    "worked": "Il clima è l’insieme delle condizioni termiche e pluviometriche di un territorio. Si studia il clima e le caratteristiche.",
+    "exercises": [
+     "Che cos’è il clima?",
+     "Quale sono le condizioni termiche?",
+     "Quale sono le condizioni pluviometriche?",
+     "Quale è il clima mediterraneo?",
+     "Quale è il clima continentale?"
+    ],
+    "test": [
+     "Quale è la natura del clima?",
+     "Quale è il contenuto delle condizioni?",
+     "Quale è il contenuto della pioggia?",
+     "Quale è la forma del clima mediterraneo?",
+     "Quale è la forma del clima continentale?"
+    ],
+    "steps": [
+     "Ricordiamo il clima.",
+     "Studiiamo le condizioni.",
+     "Verifichiamo le piogge."
+    ],
+    "answers": [
+     "un insieme",
+     "termiche",
+     "pluviometriche",
+     "delle regioni",
+     "delle stagioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l14": {
+   "it": {
+    "title": "La vegetazione",
+    "theory": "Si studia la vegetazione e la sua relazione con il clima del territorio.",
+    "sample": "La vegetazione è l’insieme delle piante che caratterizzano un territorio in rapporto al clima.",
+    "worked": "La vegetazione è l’insieme delle piante che caratterizzano un territorio in rapporto al clima. Si studia la vegetazione e la relazione.",
+    "exercises": [
+     "Che cos’è la vegetazione?",
+     "Quale sono le piante?",
+     "Quale è la relazione con il clima?",
+     "Quale è la vegetazione mediterranea?",
+     "Quale è la vegetazione di pianura?"
+    ],
+    "test": [
+     "Quale è la natura della vegetazione?",
+     "Quale è il contenuto delle piante?",
+     "Quale è il legame con il clima?",
+     "Quale è la forma della vegetazione mediterranea?",
+     "Quale è la forma della vegetazione di pianura?"
+    ],
+    "steps": [
+     "Ricordiamo la vegetazione.",
+     "Studiiamo le piante del territorio.",
+     "Verifichiamo il clima."
+    ],
+    "answers": [
+     "un insieme",
+     "delle piante",
+     "in rapporto",
+     "mediterranea",
+     "delle regioni"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l15": {
+   "it": {
+    "title": "L’ambiente",
+    "theory": "Si studia l’ambiente e le relazioni tra elementi naturali e antropici.",
+    "sample": "L’ambiente è l’insieme delle componenti naturali e antropiche di un territorio.",
+    "worked": "L’ambiente è l’insieme delle componenti naturali e antropiche di un territorio. Si studia l’ambiente e le relazioni.",
+    "exercises": [
+     "Che cos’è l’ambiente?",
+     "Quale sono le componenti naturali?",
+     "Quale sono le componenti antropiche?",
+     "Quale è la relazione tra componenti?",
+     "Quale è il sistema ambientale?"
+    ],
+    "test": [
+     "Quale è la natura dell’ambiente?",
+     "Quale è il contenuto delle componenti naturali?",
+     "Quale è il contenuto delle componenti antropiche?",
+     "Quale è il legame tra componenti?",
+     "Quale è la forma del sistema?"
+    ],
+    "steps": [
+     "Ricordiamo l’ambiente.",
+     "Studiiamo le componenti.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "un insieme",
+     "naturali e antropiche",
+     "delle componenti",
+     "un rapporto",
+     "ambientale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l16": {
+   "it": {
+    "title": "Le risorse",
+    "theory": "Si studiano le risorse naturali e la loro gestione da parte delle persone.",
+    "sample": "Le risorse naturali sono i beni che l’ambiente offre all’uomo.",
+    "worked": "Le risorse naturali sono i beni che l’ambiente offre all’uomo. Si studiano le risorse e la loro gestione.",
+    "exercises": [
+     "Che cos’è una risorsa naturale?",
+     "Quale sono le risorse?",
+     "Quale è la gestione delle risorse?",
+     "A cosa servono le risorse?",
+     "Quale è il consumo delle risorse?"
+    ],
+    "test": [
+     "Quale è la natura della risorsa?",
+     "Quale è il contenuto delle risorse?",
+     "Quale è la forma della gestione?",
+     "Quale è l’uso delle risorse?",
+     "Quale è il consumo delle risorse naturali?"
+    ],
+    "steps": [
+     "Ricordiamo le risorse.",
+     "Studiamo la gestione.",
+     "Verifichiamo il consumo."
+    ],
+    "answers": [
+     "i beni",
+     "delle risorse",
+     "una gestione",
+     "del consumo",
+     "delle persone"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l17": {
+   "it": {
+    "title": "L’Italia",
+    "theory": "Si studia l’Italia, i confini terrestri e marittimi e le caratteristiche del suo territorio.",
+    "sample": "L’Italia è un paese con confini terrestri e marittimi e un territorio complesso.",
+    "worked": "L’Italia è un paese con confini terrestri e marittimi e un territorio complesso. Si studia l’Italia e i confini.",
+    "exercises": [
+     "Che cos’è l’Italia?",
+     "Quale sono i confini terrestri?",
+     "Quale sono i confini marittimi?",
+     "Quale è il territorio italiano?",
+     "Quale è la forma della penisola?"
+    ],
+    "test": [
+     "Quale è la posizione dell’Italia?",
+     "Quale è la descrizione dei confini terrestri?",
+     "Quale è la descrizione dei confini marittimi?",
+     "Quale è la descrizione del territorio italiano?",
+     "Quale è la forma del territorio italiano?"
+    ],
+    "steps": [
+     "Ricordiamo l’Italia.",
+     "Studiiamo i confini.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "un paese",
+     "terrestri e marittimi",
+     "del territorio",
+     "della penisola",
+     "italiano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l18": {
+   "it": {
+    "title": "Il rilievo italiano",
+    "theory": "Si studia il rilievo italiano, con le montagne, le colline e le pianure della penisola.",
+    "sample": "Il rilievo italiano presenta montagne, colline e pianure che caratterizzano la penisola.",
+    "worked": "Il rilievo italiano presenta montagne, colline e pianure che caratterizzano la penisola. Si studia il rilievo italiano e le pianure.",
+    "exercises": [
+     "Quale è il rilievo italiano?",
+     "Quale sono le montagne italiane?",
+     "Quale sono le pianure italiane?",
+     "Quale è la forma dei monti italiani?",
+     "Quale è la forma della penisola italiana?"
+    ],
+    "test": [
+     "Quale è la descrizione del rilievo italiano?",
+     "Quale è il contenuto delle montagne italiane?",
+     "Quale è il contenuto delle pianure italiane?",
+     "Quale è la descrizione della penisola?",
+     "Quale è il peso dei monti?"
+    ],
+    "steps": [
+     "Ricordiamo il rilievo italiano.",
+     "Studiiamo le montagne.",
+     "Verifichiamo le pianure."
+    ],
+    "answers": [
+     "montagne, colline",
+     "delle pianure",
+     "della penisola",
+     "delle montagne",
+     "italiano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l19": {
+   "it": {
+    "title": "Mari e laghi d’Italia",
+    "theory": "Si studiano i mari e i laghi d’Italia, bacini d’acqua che caratterizzano il paese.",
+    "sample": "I mari e i laghi d’Italia sono bacini d’acqua che circondano e caratterizzano il paese.",
+    "worked": "I mari e i laghi d’Italia sono bacini d’acqua che circondano e caratterizzano il paese. Si studiano mari e laghi d’Italia.",
+    "exercises": [
+     "Quale sono i mari d’Italia?",
+     "Quale sono i laghi d’Italia?",
+     "Quale è il mare che lambisce l’Italia?",
+     "Quale è il bacino d’acqua?",
+     "Quale è il ruolo dei laghi?"
+    ],
+    "test": [
+     "Quale è la descrizione dei mari italiani?",
+     "Quale è la descrizione dei laghi italiani?",
+     "Quale è la posizione del mare italiano?",
+     "Quale è il contenuto del bacino?",
+     "Quale è il valore dei laghi?"
+    ],
+    "steps": [
+     "Ricordiamo i mari e i laghi.",
+     "Studiiamo i laghi d’Italia.",
+     "Verifichiamo i bacini."
+    ],
+    "answers": [
+     "dei bacini",
+     "delle acque",
+     "circondano",
+     "della penisola",
+     "italiano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l20": {
+   "it": {
+    "title": "Il clima italiano",
+    "theory": "Si studia il clima italiano e le sue caratteristiche dalle regioni settentrionali a quelle meridionali.",
+    "sample": "Il clima italiano presenta caratteristiche diverse dalle regioni settentrionali a quelle meridionali.",
+    "worked": "Il clima italiano presenta caratteristiche diverse dalle regioni settentrionali a quelle meridionali. Si studia il clima italiano e le regioni.",
+    "exercises": [
+     "Quale è il clima italiano?",
+     "Quale sono le caratteristiche settentrionali?",
+     "Quale sono le caratteristiche meridionali?",
+     "Quale è il clima mediterraneo italiano?",
+     "Quale è il clima continentale italiano?"
+    ],
+    "test": [
+     "Quale è la descrizione del clima italiano?",
+     "Quale è il contenuto delle caratteristiche settentrionali?",
+     "Quale è il contenuto delle caratteristiche meridionali?",
+     "Quale è la forma del clima mediterraneo peninsulare?",
+     "Quale è la forma del clima continentale delle regioni?"
+    ],
+    "steps": [
+     "Ricordiamo il clima italiano.",
+     "Studiiamo le regioni.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "diverse",
+     "settentrionali",
+     "meridionali",
+     "mediterraneo",
+     "continentale"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l21": {
+   "it": {
+    "title": "L’Europa",
+    "theory": "Si studia l’Europa, i confini, le popolazioni e le caratteristiche del continente.",
+    "sample": "L’Europa è un continente con confini e popolazioni diverse.",
+    "worked": "L’Europa è un continente con confini e popolazioni diverse. Si studia l’Europa e i confini.",
+    "exercises": [
+     "Che cos’è l’Europa?",
+     "Quale è il confine dell’Europa?",
+     "Quale sono le popolazioni?",
+     "Quale è il territorio europeo?",
+     "Quale è la posizione dell’Europa?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’Europa?",
+     "Quale è la descrizione dei confini europei?",
+     "Quale è il contenuto delle popolazioni?",
+     "Quale è la forma del territorio europeo?",
+     "Quale è la posizione geografica?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa.",
+     "Studiiamo i confini.",
+     "Verifichiamo le popolazioni."
+    ],
+    "answers": [
+     "un continente",
+     "dei confini",
+     "diverse",
+     "europeo",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l22": {
+   "it": {
+    "title": "L’unione europea",
+    "theory": "Si studia l’Unione europea, le istituzioni comuni e le relazioni tra i paesi membri.",
+    "sample": "L’Unione europea è un’organizzazione di paesi europei con istituzioni comuni.",
+    "worked": "L’Unione europea è un’organizzazione di paesi europei con istituzioni comuni. Si studia l’Unione europea e le istituzioni.",
+    "exercises": [
+     "Che cos’è l’Unione europea?",
+     "Quale sono le istituzioni?",
+     "Quale è l’organizzazione?",
+     "Quale sono le relazioni?",
+     "Quale è il ruolo dei paesi?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’Unione europea?",
+     "Quale è il contenuto delle istituzioni?",
+     "Quale è la forma dell’organizzazione?",
+     "Quale è il contenuto delle relazioni?",
+     "Quale è il peso dei paesi?"
+    ],
+    "steps": [
+     "Ricordiamo l’Unione europea.",
+     "Studiiamo le istituzioni.",
+     "Verifichiamo le relazioni."
+    ],
+    "answers": [
+     "un’organizzazione",
+     "delle istituzioni",
+     "comune",
+     "dei paesi",
+     "europei"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l23": {
+   "it": {
+    "title": "Il commercio europeo",
+    "theory": "Si studia il commercio europeo e le relazioni di scambio tra i vari paesi.",
+    "sample": "Il commercio europeo metto in contatto i paesi con scambi di beni e servizi.",
+    "worked": "Il commercio europeo metto in contatto i paesi con scambi di beni e servizi. Si studia il commercio europeo e gli scambi.",
+    "exercises": [
+     "Che cos’è il commercio europeo?",
+     "Quale sono gli scambi?",
+     "Quale è il rapporto tra i paesi?",
+     "Quale è il ruolo dei beni?",
+     "Quale è il ruolo dei servizi?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio europeo?",
+     "Quale è il contenuto degli scambi?",
+     "Quale è il contenuto del rapporto?",
+     "Quale è il peso dei beni?",
+     "Quale è il peso dei servizi?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio europeo.",
+     "Studiiamo gli scambi.",
+     "Verifichiamo i servizi."
+    ],
+    "answers": [
+     "i paesi",
+     "dei beni",
+     "dei servizi",
+     "delle relazioni",
+     "europei"
+    ]
+   }
+  },
+  "eu-year-it-lower-m1-l24": {
+   "it": {
+    "title": "La popolazione europea",
+    "theory": "Si studia la popolazione europea e le sue caratteristiche demografiche e culturali.",
+    "sample": "La popolazione europea è numerosa e presenta caratteristiche diverse.",
+    "worked": "La popolazione europea è numerosa e presenta caratteristiche diverse. Si studia la popolazione europea e le caratteristiche.",
+    "exercises": [
+     "Quale è la popolazione europea?",
+     "Quale sono le caratteristiche della popolazione?",
+     "Quale è il numero dei popoli?",
+     "Quale è la posizione delle popolazioni?",
+     "Quale è il territorio abitato?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione europea?",
+     "Quale è il contenuto delle caratteristiche?",
+     "Quale è il contenuto dei popoli?",
+     "Quale è la descrizione del territorio abitato?",
+     "Quale è il valore delle popolazioni?"
+    ],
+    "steps": [
+     "Ricordiamo la popolazione europea.",
+     "Studiiamo le caratteristiche.",
+     "Verifichiamo i popoli."
+    ],
+    "answers": [
+     "numerosa",
+     "delle caratteristiche",
+     "dei popoli",
+     "delle popolazioni",
+     "europei"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "advanced",
+ "grade": "uni-ba-3",
+ "version": "91d958ae3b2e9f6194dc47442c0d47a9a748efdd873f18d510bbe0cddf597157",
+ "source": "https://corsidilaurea.uniroma1.it/it/course/33550",
+ "sourceTitle": "Corso di laurea in Geografia — Sapienza Università di Roma (anno 3): tecniche geografiche, geografia applicata e problematica geografica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Laurea triennale, anno 3",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Esercizi originali costruiti sul piano di studi del corso di laurea; non sostituiscono lezioni, esercitazioni ed esami.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Tecnica geografica",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l01",
+    "eu-year-it-advanced-uni-ba-3-l02",
+    "eu-year-it-advanced-uni-ba-3-l03",
+    "eu-year-it-advanced-uni-ba-3-l04",
+    "eu-year-it-advanced-uni-ba-3-l05",
+    "eu-year-it-advanced-uni-ba-3-l06"
+   ]
+  },
+  {
+   "title": "Geografia applicata",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l07",
+    "eu-year-it-advanced-uni-ba-3-l08",
+    "eu-year-it-advanced-uni-ba-3-l09",
+    "eu-year-it-advanced-uni-ba-3-l10",
+    "eu-year-it-advanced-uni-ba-3-l11",
+    "eu-year-it-advanced-uni-ba-3-l12"
+   ]
+  },
+  {
+   "title": "Geografia del pensiero",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l13",
+    "eu-year-it-advanced-uni-ba-3-l14",
+    "eu-year-it-advanced-uni-ba-3-l15",
+    "eu-year-it-advanced-uni-ba-3-l16",
+    "eu-year-it-advanced-uni-ba-3-l17",
+    "eu-year-it-advanced-uni-ba-3-l18"
+   ]
+  },
+  {
+   "title": "Problematica geografica",
+   "keys": [
+    "eu-year-it-advanced-uni-ba-3-l19",
+    "eu-year-it-advanced-uni-ba-3-l20",
+    "eu-year-it-advanced-uni-ba-3-l21",
+    "eu-year-it-advanced-uni-ba-3-l22",
+    "eu-year-it-advanced-uni-ba-3-l23",
+    "eu-year-it-advanced-uni-ba-3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-advanced-uni-ba-3-l01": {
+   "it": {
+    "title": "Cartografia tecnica",
+    "theory": "Si studia la cartografia tecnica e le operazioni di costruzione delle mappe cartografiche.",
+    "sample": "La cartografia tecnica comprende le operazioni di costruzione delle mappe.",
+    "worked": "La cartografia tecnica comprende le operazioni di costruzione delle mappe. Si studia la cartografia e le operazioni.",
+    "exercises": [
+     "Che cos’è la cartografia tecnica?",
+     "Quale è l’operazione?",
+     "Quale è la costruzione?",
+     "Quale è la mappa?",
+     "Quale è lo strumento?"
+    ],
+    "test": [
+     "Quale è la descrizione della cartografia?",
+     "Quale è la descrizione dell’operazione?",
+     "Quale è la descrizione della costruzione?",
+     "Quale è la descrizione della mappa?",
+     "Quale è la descrizione dello strumento?"
+    ],
+    "steps": [
+     "Ricordiamo la cartografia tecnica.",
+     "Studiiamo le operazioni.",
+     "Verifichiamo la costruzione."
+    ],
+    "answers": [
+     "le operazioni",
+     "una costruzione",
+     "delle mappe",
+     "uno strumento",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l02": {
+   "it": {
+    "title": "Sistemi informativi geografici",
+    "theory": "Si studia i sistemi informativi geografici (SIG), gli strumenti per dati e analisi spaziali.",
+    "sample": "I SIG sono strumenti per acquisire, gestire e analizzare dati spaziali.",
+    "worked": "I SIG sono strumenti per acquisire, gestire e analizzare dati spaziali. Si studia il SIG e le funzioni.",
+    "exercises": [
+     "Che cos’è un SIG?",
+     "Quale è la funzione?",
+     "Quale è il dato?",
+     "Quale è l’analisi?",
+     "Quale è lo strumento (Sistemi informativi geografici)?"
+    ],
+    "test": [
+     "Quale è la descrizione del SIG?",
+     "Quale è la descrizione della funzione?",
+     "Quale è il contenuto del dato?",
+     "Quale è la descrizione dell’analisi?",
+     "Quale è la descrizione dello strumento (Sistemi informativi geografici)?"
+    ],
+    "steps": [
+     "Ricordiamo il SIG geografico.",
+     "Studiiamo le funzioni del SIG.",
+     "Verifichiamo i dati spaziali."
+    ],
+    "answers": [
+     "degli strumenti",
+     "dei dati",
+     "un’analisi",
+     "una funzione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l03": {
+   "it": {
+    "title": "Telerilevamento",
+    "theory": "Si studia il telerilevamento e l’acquisizione di immagini della superficie terrestre.",
+    "sample": "Il telerilevamento acquisisce immagini della superficie terrestre.",
+    "worked": "Il telerilevamento acquisisce immagini della superficie terrestre. Si studia il telerilevamento e le immagini.",
+    "exercises": [
+     "Che cos’è il telerilevamento?",
+     "Quale è l’immagine?",
+     "Quale è l’acquisizione?",
+     "Quale è la superficie?",
+     "Quale è il satellite?"
+    ],
+    "test": [
+     "Quale è la descrizione del telerilevamento?",
+     "Quale è la descrizione dell’immagine?",
+     "Quale è la descrizione dell’acquisizione?",
+     "Quale è la descrizione della superficie?",
+     "Quale è la descrizione del satellite?"
+    ],
+    "steps": [
+     "Ricordiamo il telerilevamento.",
+     "Studiiamo le immagini.",
+     "Verifichiamo l’acquisizione."
+    ],
+    "answers": [
+     "le immagini",
+     "dell’acquisizione",
+     "della superficie",
+     "un satellite",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l04": {
+   "it": {
+    "title": "Modelli spaziali",
+    "theory": "Si studia i modelli spaziali e le loro strutture di rappresentazione degli spazi.",
+    "sample": "I modelli spaziali rappresentano gli spazi con strutture.",
+    "worked": "I modelli spaziali rappresentano gli spazi con strutture. Si studia il modello e la struttura.",
+    "exercises": [
+     "Che cos’è un modello spaziale?",
+     "Quale è la struttura?",
+     "Quale è la rappresentazione?",
+     "Quale è lo spazio?",
+     "Quale è il modello?"
+    ],
+    "test": [
+     "Quale è la descrizione del modello?",
+     "Quale è la descrizione della struttura?",
+     "Quale è la descrizione della rappresentazione?",
+     "Quale è la descrizione dello spazio?",
+     "Quale è la descrizione del modello (Modelli spaziali)?"
+    ],
+    "steps": [
+     "Ricordiamo i modelli spaziali.",
+     "Studiiamo le strutture.",
+     "Verifichiamo le rappresentazioni."
+    ],
+    "answers": [
+     "una struttura",
+     "una rappresentazione",
+     "lo spazio",
+     "un modello",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l05": {
+   "it": {
+    "title": "Geostatistica",
+    "theory": "Si studia la geostatistica e le analisi statistiche dei dati spaziali geografici.",
+    "sample": "La geostatistica analizza i dati spaziali con metodi statistici.",
+    "worked": "La geostatistica analizza i dati spaziali con metodi statistici. Si studia la geostatistica e i metodi.",
+    "exercises": [
+     "Che cos’è la geostatistica?",
+     "Quale è il metodo?",
+     "Quale è l’analisi (Geostatistica)?",
+     "Quale è il dato (Geostatistica)?",
+     "Quale è la statistica?"
+    ],
+    "test": [
+     "Quale è la descrizione della geostatistica?",
+     "Quale è la descrizione del metodo?",
+     "Quale è la descrizione dell’analisi (Geostatistica)?",
+     "Quale è la descrizione del dato?",
+     "Quale è la descrizione della statistica?"
+    ],
+    "steps": [
+     "Ricordiamo la geostatistica.",
+     "Studiiamo i metodi statistici.",
+     "Verifichiamo l’analisi spaziale."
+    ],
+    "answers": [
+     "un metodo",
+     "un’analisi",
+     "dei dati",
+     "una statistica",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l06": {
+   "it": {
+    "title": "Cartografia tematica",
+    "theory": "Si studia la cartografia tematica e le carte che rappresentano una caratteristica.",
+    "sample": "La cartografia tematica rappresenta una specifica caratteristica.",
+    "worked": "La cartografia tematica rappresenta una specifica caratteristica. Si studia la cartografia tematica e le carte.",
+    "exercises": [
+     "Che cos’è la cartografia tematica?",
+     "Quale è la carta tematica?",
+     "Quale è la caratteristica?",
+     "Quale è la rappresentazione (Cartografia tematica)?",
+     "Quale è il dato (Cartografia tematica)?"
+    ],
+    "test": [
+     "Quale è la descrizione della cartografia (Cartografia tematica)?",
+     "Quale è la descrizione della carta?",
+     "Quale è il contenuto della caratteristica?",
+     "Quale è la descrizione della rappresentazione (Cartografia tematica)?",
+     "Quale è la descrizione del dato (Cartografia tematica)?"
+    ],
+    "steps": [
+     "Ricordiamo la cartografia tematica.",
+     "Studiiamo le carte tematiche.",
+     "Verifichiamo la caratteristica."
+    ],
+    "answers": [
+     "una carta",
+     "una caratteristica",
+     "una rappresentazione",
+     "un dato",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l07": {
+   "it": {
+    "title": "Geografia urbana",
+    "theory": "Si studia la geografia urbana e le città, le aree e le dinamiche urbane.",
+    "sample": "La geografia urbana studia le città e le dinamiche urbane.",
+    "worked": "La geografia urbana studia le città e le dinamiche urbane. Si studia la geografia e le città.",
+    "exercises": [
+     "Che cos’è la geografia urbana?",
+     "Quale è la città?",
+     "Quale è la dinamica?",
+     "Quale è l’area?",
+     "Quale è la popolazione?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia?",
+     "Quale è la descrizione della città?",
+     "Quale è la descrizione della dinamica?",
+     "Quale è la descrizione dell’area?",
+     "Quale è la descrizione della popolazione?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia urbana.",
+     "Studiiamo le città urbane.",
+     "Verifichiamo le dinamiche urbane."
+    ],
+    "answers": [
+     "le città",
+     "delle dinamiche",
+     "un’area",
+     "una popolazione",
+     "urbana"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l08": {
+   "it": {
+    "title": "Geografia ambientale",
+    "theory": "Si studia la geografia ambientale e l’ambiente, le relazioni e la natura.",
+    "sample": "La geografia ambientale studia l’ambiente e le relazioni.",
+    "worked": "La geografia ambientale studia l’ambiente e le relazioni. Si studia la geografia e l’ambiente.",
+    "exercises": [
+     "Che cos’è la geografia ambientale?",
+     "Quale è l’ambiente?",
+     "Quale è la relazione?",
+     "Quale è la natura?",
+     "Quale è il territorio?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia ambientale)?",
+     "Quale è la descrizione dell’ambiente?",
+     "Quale è la descrizione della relazione?",
+     "Quale è la descrizione della natura?",
+     "Quale è la descrizione del territorio?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia ambientale.",
+     "Studiiamo l’ambiente.",
+     "Verifichiamo la relazione."
+    ],
+    "answers": [
+     "l’ambiente",
+     "le relazioni",
+     "la natura",
+     "il territorio",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l09": {
+   "it": {
+    "title": "Geografia regionale",
+    "theory": "Si studia la geografia regionale e le regioni con le loro caratteristiche.",
+    "sample": "La geografia regionale studia le regioni e le loro caratteristiche.",
+    "worked": "La geografia regionale studia le regioni e le loro caratteristiche. Si studia la geografia e le regioni.",
+    "exercises": [
+     "Che cos’è la geografia regionale?",
+     "Quale è la regione?",
+     "Quale sono le caratteristiche?",
+     "Quale è la descrizione?",
+     "Quale è il territorio (Geografia regionale)?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia regionale)?",
+     "Quale è la descrizione della regione?",
+     "Quale è il contenuto delle caratteristiche?",
+     "Quale è la descrizione della descrizione?",
+     "Quale è la descrizione del territorio (Geografia regionale)?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia regionale.",
+     "Studiiamo le regioni.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "delle regioni",
+     "delle caratteristiche",
+     "una regione",
+     "geografica",
+     "regionale"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l10": {
+   "it": {
+    "title": "Geografia economica",
+    "theory": "Si studia la geografia economica e le attività economiche nel territorio.",
+    "sample": "La geografia economica studia le attività economiche nel territorio.",
+    "worked": "La geografia economica studia le attività economiche nel territorio. Si studia la geografia e le attività.",
+    "exercises": [
+     "Che cos’è la geografia economica?",
+     "Quale è l’attività?",
+     "Quale è l’economia?",
+     "Quale è il territorio (Geografia economica)?",
+     "Quale è la produzione?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia economica)?",
+     "Quale è la descrizione dell’attività?",
+     "Quale è la descrizione dell’economia?",
+     "Quale è la descrizione del territorio (Geografia economica)?",
+     "Quale è la descrizione della produzione?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia economica.",
+     "Studiiamo le attività.",
+     "Verifichiamo l’economia."
+    ],
+    "answers": [
+     "le attività",
+     "dell’economia",
+     "del territorio",
+     "una produzione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l11": {
+   "it": {
+    "title": "Geografia politica",
+    "theory": "Si studia la geografia politica e i poteri, i confini e gli stati territoriali.",
+    "sample": "La geografia politica studia i poteri e i confini territoriali.",
+    "worked": "La geografia politica studia i poteri e i confini territoriali. Si studia la geografia e i poteri.",
+    "exercises": [
+     "Che cos’è la geografia politica?",
+     "Quale è il potere?",
+     "Quale è il confine?",
+     "Quale è il territorio (Geografia politica)?",
+     "Quale è il stato?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia politica)?",
+     "Quale è la descrizione del potere?",
+     "Quale è la descrizione del confine?",
+     "Quale è la descrizione del territorio (Geografia politica)?",
+     "Quale è la descrizione del stato?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia politica.",
+     "Studiiamo i poteri territoriali.",
+     "Verifichiamo i confini degli stati."
+    ],
+    "answers": [
+     "i poteri",
+     "dei confini",
+     "del territorio",
+     "un stato",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l12": {
+   "it": {
+    "title": "Geografia della popolazione",
+    "theory": "Si studia la geografia della popolazione e la popolazione con dinamiche e distribuzione.",
+    "sample": "La geografia della popolazione studia la popolazione e le dinamiche.",
+    "worked": "La geografia della popolazione studia la popolazione e le dinamiche. Si studia la geografia e la popolazione.",
+    "exercises": [
+     "Che cos’è la geografia della popolazione?",
+     "Quale è la popolazione (Geografia della popolazione)?",
+     "Quale è la dinamica (Geografia della popolazione)?",
+     "Quale è la distribuzione?",
+     "Quale è il territorio (Geografia della popolazione)?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia della popolazione)?",
+     "Quale è la descrizione della popolazione (Geografia della popolazione)?",
+     "Quale è la descrizione della dinamica (Geografia della popolazione)?",
+     "Quale è la descrizione della distribuzione?",
+     "Quale è la descrizione del territorio (Geografia della popolazione)?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia della popolazione.",
+     "Studiiamo la popolazione.",
+     "Verifichiamo le dinamiche."
+    ],
+    "answers": [
+     "la popolazione",
+     "delle dinamiche",
+     "una distribuzione",
+     "il territorio",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l13": {
+   "it": {
+    "title": "Storia della geografia",
+    "theory": "Si studia la storia della geografia e le fasi di evoluzione della disciplina.",
+    "sample": "La storia della geografia attraversa fasi di evoluzione della disciplina.",
+    "worked": "La storia della geografia attraversa fasi di evoluzione della disciplina. Si studia la storia e le fasi.",
+    "exercises": [
+     "Che cos’è la storia della geografia?",
+     "Quale è la fase?",
+     "Quale è l’evoluzione?",
+     "Quale è la disciplina?",
+     "Quale è il periodo?"
+    ],
+    "test": [
+     "Quale è la descrizione della storia?",
+     "Quale è il contenuto delle fasi?",
+     "Quale è la descrizione dell’evoluzione?",
+     "Quale è la descrizione della disciplina?",
+     "Quale è la descrizione del periodo?"
+    ],
+    "steps": [
+     "Ricordiamo la storia della geografia.",
+     "Studiiamo le fasi storiche.",
+     "Verifichiamo l’evoluzione della disciplina."
+    ],
+    "answers": [
+     "le fasi",
+     "un’evoluzione",
+     "una disciplina",
+     "un periodo",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l14": {
+   "it": {
+    "title": "Scuole di pensiero",
+    "theory": "Si studia le scuole di pensiero geografiche e i concetti che hanno sviluppato.",
+    "sample": "Le scuole di pensiero geografiche hanno sviluppato i concetti.",
+    "worked": "Le scuole di pensiero geografiche hanno sviluppato i concetti. Si studia le scuole e i concetti.",
+    "exercises": [
+     "Che cos’è una scuola geografica?",
+     "Quale è il pensiero?",
+     "Quale è il concetto?",
+     "Quale è lo sviluppo?",
+     "Quale è la scuola?"
+    ],
+    "test": [
+     "Quale è la descrizione della scuola?",
+     "Quale è la descrizione del pensiero?",
+     "Quale è la descrizione del concetto?",
+     "Quale è la descrizione dello sviluppo?",
+     "Quale è la descrizione della scuola (Scuole di pensiero)?"
+    ],
+    "steps": [
+     "Ricordiamo le scuole.",
+     "Studiiamo i concetti.",
+     "Verifichiamo lo sviluppo."
+    ],
+    "answers": [
+     "il pensiero",
+     "i concetti",
+     "uno sviluppo",
+     "una scuola",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l15": {
+   "it": {
+    "title": "Concetti geografici",
+    "theory": "Si studia i concetti geografici e le definizioni precise della disciplina.",
+    "sample": "I concetti geografici sono definiti con precisione.",
+    "worked": "I concetti geografici sono definiti con precisione. Si studia i concetti e le definizioni.",
+    "exercises": [
+     "Che cos’è il concetto geografico?",
+     "Quale è la definizione?",
+     "Quale è il concetto (Concetti geografici)?",
+     "Quale è la precisione?",
+     "Quale è la disciplina (Concetti geografici)?"
+    ],
+    "test": [
+     "Quale è la descrizione del concetto (Concetti geografici)?",
+     "Quale è la descrizione della definizione?",
+     "Quale è il contenuto del concetto?",
+     "Quale è la descrizione della precisione?",
+     "Quale è la descrizione della disciplina (Concetti geografici)?"
+    ],
+    "steps": [
+     "Ricordiamo i concetti.",
+     "Studiiamo le definizioni.",
+     "Verifichiamo la precisione."
+    ],
+    "answers": [
+     "i concetti",
+     "delle definizioni",
+     "una precisione",
+     "una disciplina",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l16": {
+   "it": {
+    "title": "Geografia e discipline",
+    "theory": "Si studia i rapporti della geografia con le discipline ambientali e sociali.",
+    "sample": "La geografia si rapporta con discipline ambientali e sociali.",
+    "worked": "La geografia si rapporta con discipline ambientali e sociali. Si studia i rapporti e le discipline.",
+    "exercises": [
+     "Quali sono i rapporti della geografia?",
+     "Quali sono le discipline?",
+     "Quale è il rapporto?",
+     "Quale è la disciplina (Geografia e discipline)?",
+     "Quale è la relazione (Geografia e discipline)?"
+    ],
+    "test": [
+     "Quale è la descrizione dei rapporti?",
+     "Quale è la descrizione delle discipline?",
+     "Quale è la descrizione del rapporto?",
+     "Quale è la descrizione della disciplina (Geografia e discipline)?",
+     "Quale è la descrizione della relazione (Geografia e discipline)?"
+    ],
+    "steps": [
+     "Ricordiamo i rapporti.",
+     "Studiiamo le discipline.",
+     "Verifichiamo la relazione."
+    ],
+    "answers": [
+     "le discipline",
+     "i rapporti",
+     "una relazione",
+     "geografica",
+     "disciplinare"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l17": {
+   "it": {
+    "title": "Geografia e metodi",
+    "theory": "Si studia la geografia e i suoi metodi propri di analisi spaziale.",
+    "sample": "La geografia utilizza metodi propri di analisi spaziale.",
+    "worked": "La geografia utilizza metodi propri di analisi spaziale. Si studia la geografia e i metodi.",
+    "exercises": [
+     "Che cos’è il metodo della geografia?",
+     "Quale è l’analisi (Geografia e metodi)?",
+     "Quale è la analisi spaziale?",
+     "Quale è il metodo (Geografia e metodi)?",
+     "Quale è la disciplina (Geografia e metodi)?"
+    ],
+    "test": [
+     "Quale è la descrizione del metodo geografico?",
+     "Quale è la descrizione dell’analisi (Geografia e metodi)?",
+     "Quale è la descrizione della analisi spaziale?",
+     "Quale è la descrizione del metodo (Geografia e metodi)?",
+     "Quale è la descrizione della disciplina (Geografia e metodi)?"
+    ],
+    "steps": [
+     "Ricordiamo i metodi.",
+     "Studiiamo le analisi.",
+     "Verifichiamo la disciplina."
+    ],
+    "answers": [
+     "un metodo",
+     "un’analisi",
+     "spaziale",
+     "una disciplina",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l18": {
+   "it": {
+    "title": "Geografia contemporanea",
+    "theory": "Si studia la geografia contemporanea e le tendenze di studio della disciplina.",
+    "sample": "La geografia contemporanea segue tendenze di studio.",
+    "worked": "La geografia contemporanea segue tendenze di studio. Si studia la geografia e le tendenze.",
+    "exercises": [
+     "Che cos’è la geografia contemporanea?",
+     "Quale è la tendenza?",
+     "Quale è lo studio?",
+     "Quale è la corrente?",
+     "Quale è la disciplina (Geografia contemporanea)?"
+    ],
+    "test": [
+     "Quale è la descrizione della geografia (Geografia contemporanea)?",
+     "Quale è la descrizione della tendenza?",
+     "Quale è la descrizione dello studio?",
+     "Quale è la descrizione della corrente?",
+     "Quale è la descrizione della disciplina (Geografia contemporanea)?"
+    ],
+    "steps": [
+     "Ricordiamo la geografia contemporanea.",
+     "Studiiamo le tendenze.",
+     "Verifichiamo le correnti."
+    ],
+    "answers": [
+     "le tendenze",
+     "lo studio",
+     "una corrente",
+     "una disciplina",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l19": {
+   "it": {
+    "title": "Problemi ambientali",
+    "theory": "Si studia i problemi ambientali geografici, l’uso e la cura dell’ambiente.",
+    "sample": "I problemi ambientali riguardano l’uso e la cura dell’ambiente.",
+    "worked": "I problemi ambientali riguardano l’uso e la cura dell’ambiente. Si studia i problemi e l’ambiente.",
+    "exercises": [
+     "Che problemi ambientali esistono?",
+     "Quale è l’uso?",
+     "Quale è la cura?",
+     "Quale è l’ambiente (Problemi ambientali)?",
+     "Quale è il problema?"
+    ],
+    "test": [
+     "Quale è la descrizione dei problemi?",
+     "Quale è la descrizione dell’uso?",
+     "Quale è la descrizione della cura?",
+     "Quale è la descrizione dell’ambiente (Problemi ambientali)?",
+     "Quale è la descrizione del problema?"
+    ],
+    "steps": [
+     "Ricordiamo i problemi.",
+     "Studiiamo l’uso dell’ambiente.",
+     "Verifichiamo la cura."
+    ],
+    "answers": [
+     "i problemi",
+     "dell’uso",
+     "della cura",
+     "l’ambiente",
+     "geografici"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l20": {
+   "it": {
+    "title": "Problemi territoriali",
+    "theory": "Si studia i problemi territoriali geografici, lo spazio e le disuguaglianze.",
+    "sample": "I problemi territoriali riguardano lo spazio e le sue disuguaglianze.",
+    "worked": "I problemi territoriali riguardano lo spazio e le sue disuguaglianze. Si studia i problemi e lo spazio.",
+    "exercises": [
+     "Che problemi territoriali esistono?",
+     "Quale è lo spazio (Problemi territoriali)?",
+     "Quale è la disuguaglianza?",
+     "Quale è il territorio (Problemi territoriali)?",
+     "Quale è il problema (Problemi territoriali)?"
+    ],
+    "test": [
+     "Quale è la descrizione dei problemi (Problemi territoriali)?",
+     "Quale è la descrizione dello spazio (Problemi territoriali)?",
+     "Quale è la descrizione della disuguaglianza?",
+     "Quale è la descrizione del territorio (Problemi territoriali)?",
+     "Quale è la descrizione del problema (Problemi territoriali)?"
+    ],
+    "steps": [
+     "Ricordiamo i problemi.",
+     "Studiiamo lo spazio.",
+     "Verifichiamo la disuguaglianza."
+    ],
+    "answers": [
+     "i problemi",
+     "lo spazio",
+     "le disuguaglianze",
+     "il territorio",
+     "geografici"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l21": {
+   "it": {
+    "title": "Problemi demografici",
+    "theory": "Si studia i problemi demografici geografici, la popolazione e le dinamiche.",
+    "sample": "I problemi demografici riguardano la popolazione e le dinamiche.",
+    "worked": "I problemi demografici riguardano la popolazione e le dinamiche. Si studia i problemi e la popolazione.",
+    "exercises": [
+     "Che problemi demografici esistono?",
+     "Quale è la popolazione (Problemi demografici)?",
+     "Quale è la dinamica (Problemi demografici)?",
+     "Quale è il numero?",
+     "Quale è il problema (Problemi demografici)?"
+    ],
+    "test": [
+     "Quale è la descrizione dei problemi (Problemi demografici)?",
+     "Quale è la descrizione della popolazione (Problemi demografici)?",
+     "Quale è la descrizione della dinamica (Problemi demografici)?",
+     "Quale è la descrizione del numero?",
+     "Quale è la descrizione del problema (Problemi demografici)?"
+    ],
+    "steps": [
+     "Ricordiamo i problemi.",
+     "Studiiamo la popolazione.",
+     "Verifichiamo le dinamiche."
+    ],
+    "answers": [
+     "i problemi",
+     "della popolazione",
+     "delle dinamiche",
+     "un numero",
+     "demografici"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l22": {
+   "it": {
+    "title": "Globalizzazione e problemi",
+    "theory": "Si studia la globalizzazione e i problemi globali di relazione tra gli spazi.",
+    "sample": "La globalizzazione produce problemi globali di relazione.",
+    "worked": "La globalizzazione produce problemi globali di relazione. Si studia la globalizzazione e i problemi.",
+    "exercises": [
+     "Che cos’è la globalizzazione?",
+     "Quali sono i problemi globali?",
+     "Quale è la relazione (Globalizzazione e problemi)?",
+     "Quale è il processo?",
+     "Quale è il problema (Globalizzazione e problemi)?"
+    ],
+    "test": [
+     "Quale è la descrizione della globalizzazione?",
+     "Quale è la descrizione dei problemi (Globalizzazione e problemi)?",
+     "Quale è la descrizione della relazione (Globalizzazione e problemi)?",
+     "Quale è la descrizione del processo?",
+     "Quale è la descrizione del problema (Globalizzazione e problemi)?"
+    ],
+    "steps": [
+     "Ricordiamo la globalizzazione.",
+     "Studiiamo i problemi.",
+     "Verifichiamo la relazione."
+    ],
+    "answers": [
+     "i problemi",
+     "delle relazioni",
+     "un processo",
+     "la globalizzazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l23": {
+   "it": {
+    "title": "Sostenibilità",
+    "theory": "Si studia la sostenibilità e le soluzioni per il futuro dell’ambiente.",
+    "sample": "La sostenibilità cerca soluzioni per il futuro dell’ambiente.",
+    "worked": "La sostenibilità cerca soluzioni per il futuro dell’ambiente. Si studia la sostenibilità e le soluzioni.",
+    "exercises": [
+     "Che cos’è la sostenibilità?",
+     "Quale è la soluzione?",
+     "Quale è il futuro?",
+     "Quale è l’ambiente (Sostenibilità)?",
+     "Quale è il compromesso?"
+    ],
+    "test": [
+     "Quale è la descrizione della sostenibilità?",
+     "Quale è la descrizione della soluzione?",
+     "Quale è la descrizione del futuro?",
+     "Quale è la descrizione dell’ambiente (Sostenibilità)?",
+     "Quale è la descrizione del compromesso?"
+    ],
+    "steps": [
+     "Ricordiamo la sostenibilità.",
+     "Studiiamo le soluzioni.",
+     "Verifichiamo il futuro."
+    ],
+    "answers": [
+     "una soluzione",
+     "del futuro",
+     "dell’ambiente",
+     "una sostenibilità",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-advanced-uni-ba-3-l24": {
+   "it": {
+    "title": "Geografia e futuro",
+    "theory": "Si studia la geografia e il futuro del pianeta, il contributo al disegno.",
+    "sample": "La geografia contribuisce a disegnare il futuro del pianeta.",
+    "worked": "La geografia contribuisce a disegnare il futuro del pianeta. Si studia la geografia e il futuro.",
+    "exercises": [
+     "Che cos’è il futuro del pianeta?",
+     "Quale è il contributo?",
+     "Quale è il disegno?",
+     "Quale è la geografia?",
+     "Quale è il futuro (Geografia e futuro)?"
+    ],
+    "test": [
+     "Quale è la descrizione del futuro planetario?",
+     "Quale è la descrizione del contributo?",
+     "Quale è la descrizione del disegno?",
+     "Quale è la descrizione della geografia (Geografia e futuro)?",
+     "Quale è la descrizione del futuro (Geografia e futuro)?"
+    ],
+    "steps": [
+     "Ricordiamo il futuro.",
+     "Studiiamo il contributo.",
+     "Verifichiamo il disegno."
+    ],
+    "answers": [
+     "un contributo",
+     "un disegno",
+     "una geografia",
+     "un futuro",
+     "geografico"
+    ]
+   }
+  }
+ }
+}

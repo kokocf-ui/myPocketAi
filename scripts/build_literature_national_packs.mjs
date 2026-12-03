@@ -43,7 +43,9 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
   'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // France: géographie from CM1 (cycle 3), collège 6e-3e, lycée 2nde/1re/Terminale, Licence Géographie et aménagement L1-L3 (Sorbonne).
-  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'FR':{beginner:['CM1','CM2'],lower:['6e','5e','4e','3e'],medium:['2nde','1re','terminale'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Italy: DM 221/2025 (P1), DM 254/2012 (P2-P5, M1-M3), DM 211/2010 (S1-S5), Laurea in Geografia (Sapienza) anni 1..3 -> uni-ba-1..3.
+  'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  // Computing (Informatics): RO from grade 5 (Informatică și TIC); high school has
  // two national tracks per year: mate-info intensive Informatics (9..12) and
  // TIC for the other profiles (tic-9..tic-12); university = Licență I–III.

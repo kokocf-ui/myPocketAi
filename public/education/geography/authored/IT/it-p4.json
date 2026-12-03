@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P4",
+ "version": "e32cb61156621687a6f51a91dfabce6cb57eae2fbec55ca33efdfd89e495dc5b",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 254/2012, GU 5 febbraio 2013): conoscenza delle dinamiche territoriali e delle relazioni tra ambiente e società",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Geografia · Classe quarta primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "La Terra e gli spazi",
+   "keys": [
+    "eu-year-it-beginner-p4-l01",
+    "eu-year-it-beginner-p4-l02",
+    "eu-year-it-beginner-p4-l03",
+    "eu-year-it-beginner-p4-l04",
+    "eu-year-it-beginner-p4-l05",
+    "eu-year-it-beginner-p4-l06",
+    "eu-year-it-beginner-p4-l07",
+    "eu-year-it-beginner-p4-l08"
+   ]
+  },
+  {
+   "title": "Il territorio e l’uomo",
+   "keys": [
+    "eu-year-it-beginner-p4-l09",
+    "eu-year-it-beginner-p4-l10",
+    "eu-year-it-beginner-p4-l11",
+    "eu-year-it-beginner-p4-l12",
+    "eu-year-it-beginner-p4-l13",
+    "eu-year-it-beginner-p4-l14",
+    "eu-year-it-beginner-p4-l15",
+    "eu-year-it-beginner-p4-l16"
+   ]
+  },
+  {
+   "title": "Europa e mondo",
+   "keys": [
+    "eu-year-it-beginner-p4-l17",
+    "eu-year-it-beginner-p4-l18",
+    "eu-year-it-beginner-p4-l19",
+    "eu-year-it-beginner-p4-l20",
+    "eu-year-it-beginner-p4-l21",
+    "eu-year-it-beginner-p4-l22",
+    "eu-year-it-beginner-p4-l23",
+    "eu-year-it-beginner-p4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p4-l01": {
+   "it": {
+    "title": "La Terra",
+    "theory": "Si studia la Terra come pianeta sferico che ruota e rivoluziona attorno al Sole.",
+    "sample": "La Terra è un pianeta sferico che ruota su se stessa e attorno al Sole.",
+    "worked": "La Terra è un pianeta sferico che ruota su se stessa e attorno al Sole. Si studia la Terra e le sue caratteristiche.",
+    "exercises": [
+     "Che cos’è la Terra?",
+     "Quale è la forma della Terra?",
+     "Quale è la rotazione?",
+     "Quale è la rivoluzione?",
+     "Quale è il pianeta?"
+    ],
+    "test": [
+     "Quale è la descrizione della Terra?",
+     "Quale è la descrizione della forma?",
+     "Quale è la descrizione della rotazione?",
+     "Quale è la descrizione della rivoluzione?",
+     "Quale è la descrizione del pianeta?"
+    ],
+    "steps": [
+     "Ricordiamo la Terra.",
+     "Studiiamo la rotazione terrestre.",
+     "Verifichiamo le caratteristiche."
+    ],
+    "answers": [
+     "un pianeta",
+     "una sfera",
+     "una rotazione",
+     "una rivoluzione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l02": {
+   "it": {
+    "title": "La sfera terrestre",
+    "theory": "Si studia la sfera terrestre e la sua suddivisione in continenti e oceani.",
+    "sample": "La sfera terrestre è divisa in continenti e oceani.",
+    "worked": "La sfera terrestre è divisa in continenti e oceani. Si studia la sfera e la suddivisione.",
+    "exercises": [
+     "Che cos’è la sfera terrestre?",
+     "Quale è la suddivisione?",
+     "Quale sono i continenti?",
+     "Quale sono gli oceani?",
+     "Quale è la parte?"
+    ],
+    "test": [
+     "Quale è la descrizione della sfera?",
+     "Quale è la descrizione della suddivisione?",
+     "Quale è la descrizione dei continenti?",
+     "Quale è la descrizione degli oceani?",
+     "Quale è la descrizione della parte?"
+    ],
+    "steps": [
+     "Ricordiamo la sfera terrestre.",
+     "Studiiamo i continenti.",
+     "Verifichiamo gli oceani."
+    ],
+    "answers": [
+     "i continenti",
+     "gli oceani",
+     "una suddivisione",
+     "una parte",
+     "terrestre"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l03": {
+   "it": {
+    "title": "Latitudini e longitudini",
+    "theory": "Si studia il sistema di latitudini e longitudini per individuare i punti.",
+    "sample": "Le latitudini e longitudini individuano ogni punto della Terra.",
+    "worked": "Le latitudini e longitudini individuano ogni punto della Terra. Si studia il sistema e i punti.",
+    "exercises": [
+     "Che cos’è la latitudine?",
+     "Che cos’è la longitudine?",
+     "Quale è il sistema?",
+     "Quale sono i paralleli?",
+     "Quale sono i meridiani?"
+    ],
+    "test": [
+     "Quale è la descrizione della latitudine?",
+     "Quale è la descrizione della longitudine?",
+     "Quale è la descrizione del sistema?",
+     "Quale è il contenuto dei paralleli?",
+     "Quale è il contenuto dei meridiani?"
+    ],
+    "steps": [
+     "Ricordiamo le latitudini.",
+     "Studiiamo le longitudini.",
+     "Verifichiamo i punti."
+    ],
+    "answers": [
+     "delle latitudini",
+     "delle longitudini",
+     "un sistema",
+     "dei punti",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l04": {
+   "it": {
+    "title": "Punti cardinali",
+    "theory": "Si studia i punti cardinali e l’orientamento sulla superficie terrestre.",
+    "sample": "Nord, sud, est e ovest sono i punti cardinali.",
+    "worked": "Nord, sud, est e ovest sono i punti cardinali. Si studiano i punti cardinali e l’orientamento.",
+    "exercises": [
+     "Quanti sono i punti cardinali?",
+     "Quale è il nord?",
+     "Quale è l’orientamento?",
+     "Quale è la direzione?",
+     "Quale è la posizione?"
+    ],
+    "test": [
+     "Quale è la descrizione dei punti?",
+     "Quale è la descrizione del nord?",
+     "Quale è la descrizione dell’orientamento?",
+     "Quale è la descrizione della direzione?",
+     "Quale è la descrizione della posizione?"
+    ],
+    "steps": [
+     "Ricordiamo i punti cardinali.",
+     "Studiiamo l’orientamento.",
+     "Verifichiamo le direzioni."
+    ],
+    "answers": [
+     "i punti cardinali",
+     "l’orientamento",
+     "una direzione",
+     "una posizione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l05": {
+   "it": {
+    "title": "La scala",
+    "theory": "Si studia la scala cartografica e la lettura delle distanze sulle mappe.",
+    "sample": "La scala è la proporzione tra distanze di mappa e reali.",
+    "worked": "La scala è la proporzione tra distanze di mappa e reali. Si studia la scala e le distanze.",
+    "exercises": [
+     "Che cos’è la scala?",
+     "Quale è la proporzione?",
+     "Quale è la distanza?",
+     "Quale è la mappa?",
+     "Quale è la lettura?"
+    ],
+    "test": [
+     "Quale è la descrizione della scala?",
+     "Quale è il contenuto della proporzione?",
+     "Quale è la descrizione della distanza?",
+     "Quale è la descrizione della mappa?",
+     "Quale è la descrizione della lettura?"
+    ],
+    "steps": [
+     "Ricordiamo la scala.",
+     "Studiiamo le proporzioni.",
+     "Verifichiamo le distanze."
+    ],
+    "answers": [
+     "una proporzione",
+     "delle distanze",
+     "una mappa",
+     "una lettura",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l06": {
+   "it": {
+    "title": "Le mappe",
+    "theory": "Si studia i simboli e i colori delle mappe e la loro comunicazione delle informazioni.",
+    "sample": "Le mappe rappresentano il territorio con simboli.",
+    "worked": "Le mappe rappresentano il territorio con simboli. Si studia la mappa e la lettura.",
+    "exercises": [
+     "Che cos’è una mappa?",
+     "Quale è la rappresentazione?",
+     "Quale è il simbolo?",
+     "Quale è la legenda?",
+     "Quale è la lettura (Le mappe)?"
+    ],
+    "test": [
+     "Quale è la descrizione della mappa (Le mappe)?",
+     "Quale è la descrizione della rappresentazione?",
+     "Quale è la descrizione del simbolo?",
+     "Quale è la descrizione della legenda?",
+     "Quale è la descrizione della lettura (Le mappe)?"
+    ],
+    "steps": [
+     "Ricordiamo le mappe.",
+     "Studiiamo i simboli.",
+     "Verifichiamo la legenda."
+    ],
+    "answers": [
+     "una rappresentazione",
+     "dei simboli",
+     "una legenda",
+     "una lettura",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l07": {
+   "it": {
+    "title": "Simboli e colori",
+    "theory": "Si studia i simboli e i colori delle mappe e la loro comunicazione.",
+    "sample": "I simboli e i colori comunicano le informazioni della mappa.",
+    "worked": "I simboli e i colori comunicano le informazioni della mappa. Si studiano simboli e colori.",
+    "exercises": [
+     "Che cos’è il simbolo?",
+     "Che cos’è il colore?",
+     "Quale è l’informazione?",
+     "Quale è la legenda (Simboli e colori)?",
+     "Quale è la mappa (Simboli e colori)?"
+    ],
+    "test": [
+     "Quale è la descrizione del simbolo (Simboli e colori)?",
+     "Quale è la descrizione del colore?",
+     "Quale è il contenuto dell’informazione?",
+     "Quale è la descrizione della legenda (Simboli e colori)?",
+     "Quale è la descrizione della mappa (Simboli e colori)?"
+    ],
+    "steps": [
+     "Ricordiamo i simboli.",
+     "Studiiamo i colori delle mappe.",
+     "Verifichiamo le informazioni."
+    ],
+    "answers": [
+     "dei simboli",
+     "dei colori",
+     "delle informazioni",
+     "una legenda",
+     "cartografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l08": {
+   "it": {
+    "title": "Orientarsi",
+    "theory": "Si studia come orientarsi nel territorio con la mappa e i riferimenti.",
+    "sample": "Per orientarsi si usa la mappa e i punti di riferimento.",
+    "worked": "Per orientarsi si usa la mappa e i punti di riferimento. Si studia l’orientamento e i riferimenti.",
+    "exercises": [
+     "Come si orienta?",
+     "Quale è la mappa (Orientarsi)?",
+     "Quale è il riferimento?",
+     "Quale è il punto?",
+     "Quale è il territorio?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’orientamento (Orientarsi)?",
+     "Quale è la descrizione della mappa (Orientarsi)?",
+     "Quale è la descrizione del riferimento?",
+     "Quale è la descrizione del punto?",
+     "Quale è la descrizione del territorio?"
+    ],
+    "steps": [
+     "Ricordiamo l’orientamento.",
+     "Studiiamo la mappa e i riferimenti.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "l’orientamento",
+     "la mappa",
+     "dei riferimenti",
+     "dei punti",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l09": {
+   "it": {
+    "title": "Il rilievo",
+    "theory": "Si studia il rilievo del territorio con montagne, colline e pianure.",
+    "sample": "Il rilievo è la forma del territorio.",
+    "worked": "Il rilievo è la forma del territorio. Si studia il rilievo e le forme.",
+    "exercises": [
+     "Che cos’è il rilievo?",
+     "Quale è la forma?",
+     "Quale sono le montagne?",
+     "Quale sono le pianure?",
+     "Quale è il territorio (Il rilievo)?"
+    ],
+    "test": [
+     "Quale è la descrizione del rilievo?",
+     "Quale è la descrizione della forma (Il rilievo)?",
+     "Quale è il contenuto delle montagne?",
+     "Quale è il contenuto delle pianure?",
+     "Quale è la descrizione del territorio (Il rilievo)?"
+    ],
+    "steps": [
+     "Ricordiamo il rilievo.",
+     "Studiiamo le forme del rilievo.",
+     "Verifichiamo il territorio."
+    ],
+    "answers": [
+     "le forme",
+     "del territorio",
+     "delle montagne",
+     "delle pianure",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l10": {
+   "it": {
+    "title": "Le acque",
+    "theory": "Si studia l’ambiente e le componenti che lo compongono nello spazio geografico.",
+    "sample": "Le acque sono mari, laghi e fiumi del territorio.",
+    "worked": "Le acque sono mari, laghi e fiumi del territorio. Si studiano le acque e i bacini.",
+    "exercises": [
+     "Che cos’è l’acqua?",
+     "Quale è il mare?",
+     "Quale è il lago?",
+     "Quale è il fiume?",
+     "Quale è il bacino?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’acqua?",
+     "Quale è la descrizione del mare?",
+     "Quale è la descrizione del lago?",
+     "Quale è la descrizione del fiume?",
+     "Quale è la descrizione del bacino?"
+    ],
+    "steps": [
+     "Ricordiamo le acque.",
+     "Studiiamo i bacini idrografici.",
+     "Verifichiamo i fiumi."
+    ],
+    "answers": [
+     "mari, laghi",
+     "dei fiumi",
+     "dei bacini",
+     "delle acque",
+     "geografiche"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l11": {
+   "it": {
+    "title": "Il clima",
+    "theory": "Si studia il clima del territorio e le sue caratteristiche termiche.",
+    "sample": "Il clima ha caratteristiche termiche e di pioggia.",
+    "worked": "Il clima ha caratteristiche termiche e di pioggia. Si studia il clima e le caratteristiche.",
+    "exercises": [
+     "Che cos’è il clima?",
+     "Quale è la caratteristica?",
+     "Quale è la temperatura?",
+     "Quale è la pioggia?",
+     "Quale è il territorio (Il clima)?"
+    ],
+    "test": [
+     "Quale è la descrizione del clima?",
+     "Quale è il contenuto delle caratteristiche?",
+     "Quale è la descrizione della temperatura?",
+     "Quale è la descrizione della pioggia?",
+     "Quale è la descrizione del territorio (Il clima)?"
+    ],
+    "steps": [
+     "Ricordiamo il clima.",
+     "Studiiamo le caratteristiche.",
+     "Verifichiamo la temperatura."
+    ],
+    "answers": [
+     "termiche",
+     "della pioggia",
+     "delle caratteristiche",
+     "il clima",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l12": {
+   "it": {
+    "title": "La vegetazione",
+    "theory": "Si studia la vegetazione e le piante legate al clima del territorio.",
+    "sample": "La vegetazione è legata al clima del territorio.",
+    "worked": "La vegetazione è legata al clima del territorio. Si studia la vegetazione e le piante.",
+    "exercises": [
+     "Che cos’è la vegetazione?",
+     "Quale è la pianta?",
+     "Quale è il clima?",
+     "Quale è la relazione?",
+     "Quale è il territorio (La vegetazione)?"
+    ],
+    "test": [
+     "Quale è la descrizione della vegetazione?",
+     "Quale è la descrizione della pianta?",
+     "Quale è la descrizione del clima (La vegetazione)?",
+     "Quale è la descrizione della relazione?",
+     "Quale è la descrizione del territorio (La vegetazione)?"
+    ],
+    "steps": [
+     "Ricordiamo la vegetazione.",
+     "Studiiamo le piante.",
+     "Verifichiamo il clima."
+    ],
+    "answers": [
+     "delle piante",
+     "in rapporto",
+     "al clima",
+     "una vegetazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l13": {
+   "it": {
+    "title": "L’ambiente",
+    "theory": "Si studia l’Europa come continente con confini e popolazioni sul territorio.",
+    "sample": "L’ambiente è l’insieme delle componenti dello spazio.",
+    "worked": "L’ambiente è l’insieme delle componenti dello spazio. Si studia l’ambiente e le componenti.",
+    "exercises": [
+     "Che cos’è l’ambiente?",
+     "Quale sono le componenti?",
+     "Quale è il sistema (L’ambiente)?",
+     "Quale è la natura?",
+     "Quale è il ruolo?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’ambiente?",
+     "Quale è il contenuto delle componenti?",
+     "Quale è la descrizione del sistema (L’ambiente)?",
+     "Quale è la descrizione della natura?",
+     "Quale è la descrizione del ruolo?"
+    ],
+    "steps": [
+     "Ricordiamo l’ambiente.",
+     "Studiiamo le componenti.",
+     "Verifichiamo il sistema."
+    ],
+    "answers": [
+     "un insieme",
+     "delle componenti",
+     "un sistema",
+     "la natura",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l14": {
+   "it": {
+    "title": "Territorio e uomo",
+    "theory": "Si studia il rapporto tra territorio e uomo, l’uso e la modifica.",
+    "sample": "L’uomo utilizza e modifica il territorio.",
+    "worked": "L’uomo utilizza e modifica il territorio. Si studia il rapporto e la modifica.",
+    "exercises": [
+     "Quale è il rapporto?",
+     "Quale è l’uso?",
+     "Quale è la modifica?",
+     "Quale è l’uomo?",
+     "Quale è il territorio (Territorio e uomo)?"
+    ],
+    "test": [
+     "Quale è la descrizione del rapporto?",
+     "Quale è la descrizione dell’uso?",
+     "Quale è la descrizione della modifica?",
+     "Quale è la descrizione dell’uomo?",
+     "Quale è la descrizione del territorio (Territorio e uomo)?"
+    ],
+    "steps": [
+     "Ricordiamo il rapporto.",
+     "Studiiamo l’uso del territorio.",
+     "Verifichiamo la modifica."
+    ],
+    "answers": [
+     "l’uso",
+     "una modifica",
+     "del territorio",
+     "dell’uomo",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l15": {
+   "it": {
+    "title": "Le città",
+    "theory": "Si studia il clima del territorio e le sue caratteristiche termiche e di pioggia.",
+    "sample": "Le città sono centri abitati con funzioni.",
+    "worked": "Le città sono centri abitati con funzioni. Si studiano le città e le funzioni.",
+    "exercises": [
+     "Che cos’è la città?",
+     "Quale è il centro?",
+     "Quale è la funzione?",
+     "Quale è la popolazione?",
+     "Quale è il territorio (Le città)?"
+    ],
+    "test": [
+     "Quale è la descrizione della città?",
+     "Quale è la descrizione del centro?",
+     "Quale è la descrizione della funzione?",
+     "Quale è la descrizione della popolazione?",
+     "Quale è la descrizione del territorio (Le città)?"
+    ],
+    "steps": [
+     "Ricordiamo le città.",
+     "Studiiamo i centri abitati.",
+     "Verifichiamo le funzioni."
+    ],
+    "answers": [
+     "centri abitati",
+     "delle funzioni",
+     "delle città",
+     "una popolazione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l16": {
+   "it": {
+    "title": "La rete",
+    "theory": "Si studia la rete dello spazio e i collegamenti tra gli spazi.",
+    "sample": "Le reti collegano gli spazi con linee e infrastrutture.",
+    "worked": "Le reti collegano gli spazi con linee e infrastrutture. Si studia la rete e i collegamenti.",
+    "exercises": [
+     "Che cos’è la rete?",
+     "Quale è il collegamento?",
+     "Quale è la linea?",
+     "Quale è lo spazio?",
+     "Quale è la città?"
+    ],
+    "test": [
+     "Quale è la descrizione della rete?",
+     "Quale è la descrizione del collegamento?",
+     "Quale è la descrizione della linea?",
+     "Quale è la descrizione dello spazio?",
+     "Quale è la descrizione della città (La rete)?"
+    ],
+    "steps": [
+     "Ricordiamo le reti dello spazio.",
+     "Studiiamo i collegamenti delle reti.",
+     "Verifichiamo le linee."
+    ],
+    "answers": [
+     "dei collegamenti",
+     "delle linee",
+     "lo spazio",
+     "una rete",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l17": {
+   "it": {
+    "title": "L’Europa",
+    "theory": "Si studia l’Europa come continente con confini e popolazioni.",
+    "sample": "L’Europa è un continente con confini.",
+    "worked": "L’Europa è un continente con confini. Si studia l’Europa e i confini.",
+    "exercises": [
+     "Che cos’è l’Europa?",
+     "Quale è il continente?",
+     "Quale sono i confini?",
+     "Quale è la posizione (L’Europa)?",
+     "Quale è il territorio (L’Europa)?"
+    ],
+    "test": [
+     "Quale è la descrizione dell’Europa?",
+     "Quale è la descrizione del continente?",
+     "Quale è la descrizione dei confini?",
+     "Quale è la descrizione della posizione (L’Europa)?",
+     "Quale è la descrizione del territorio (L’Europa)?"
+    ],
+    "steps": [
+     "Ricordiamo l’Europa.",
+     "Studiiamo i confini.",
+     "Verifichiamo il continente."
+    ],
+    "answers": [
+     "un continente",
+     "dei confini",
+     "una posizione",
+     "il territorio",
+     "europeo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l18": {
+   "it": {
+    "title": "I continenti",
+    "theory": "Si studia il Mediterraneo come mare con terre e popolazioni diverse.",
+    "sample": "I continenti sono le grandi terre della Terra.",
+    "worked": "I continenti sono le grandi terre della Terra. Si studia i continenti e le terre.",
+    "exercises": [
+     "Quanti sono i continenti?",
+     "Quale sono le terre?",
+     "Quale è la Terra?",
+     "Quale è il continente (I continenti)?",
+     "Quale è la posizione (I continenti)?"
+    ],
+    "test": [
+     "Quale è la descrizione dei continenti (I continenti)?",
+     "Quale è il contenuto delle terre?",
+     "Quale è la descrizione della Terra (I continenti)?",
+     "Quale è la descrizione del continente (I continenti)?",
+     "Quale è la descrizione della posizione (I continenti)?"
+    ],
+    "steps": [
+     "Ricordiamo il Mediterraneo.",
+     "Studiiamo le terre del mare.",
+     "Verifichiamo le popolazioni."
+    ],
+    "answers": [
+     "le grandi terre",
+     "della Terra",
+     "i continenti",
+     "una posizione",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l19": {
+   "it": {
+    "title": "Il Mediterraneo",
+    "theory": "Si studia il Mediterraneo come mare con terre e popolazioni.",
+    "sample": "Il Mediterraneo è un mare con terre.",
+    "worked": "Il Mediterraneo è un mare con terre. Si studia il mare e le terre.",
+    "exercises": [
+     "Che cos’è il Mediterraneo?",
+     "Quale è il mare (Il Mediterraneo)?",
+     "Quale sono le terre (Il Mediterraneo)?",
+     "Quale è la popolazione (Il Mediterraneo)?",
+     "Quale è il valore?"
+    ],
+    "test": [
+     "Quale è la descrizione del Mediterraneo?",
+     "Quale è la descrizione del mare (Il Mediterraneo)?",
+     "Quale è la descrizione delle terre?",
+     "Quale è la descrizione della popolazione (Il Mediterraneo)?",
+     "Quale è la descrizione del valore?"
+    ],
+    "steps": [
+     "Ricordiamo il mondo.",
+     "Studiiamo le mappe del mondo.",
+     "Verifichiamo la rappresentazione."
+    ],
+    "answers": [
+     "un mare",
+     "delle terre",
+     "delle popolazioni",
+     "il Mediterraneo",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l20": {
+   "it": {
+    "title": "Il mondo",
+    "theory": "Si studia il mondo e le mappe che rappresentano la Terra e lo spazio.",
+    "sample": "Il mondo è rappresentato con mappe.",
+    "worked": "Il mondo è rappresentato con mappe. Si studia il mondo e le mappe.",
+    "exercises": [
+     "Che cos’è il mondo?",
+     "Quale è la mappa (Il mondo)?",
+     "Quale è la rappresentazione (Il mondo)?",
+     "Quale è la Terra (Il mondo)?",
+     "Quale è lo spazio (Il mondo)?"
+    ],
+    "test": [
+     "Quale è la descrizione del mondo?",
+     "Quale è la descrizione della mappa (Il mondo)?",
+     "Quale è la descrizione della rappresentazione (Il mondo)?",
+     "Quale è la descrizione della Terra (Il mondo)?",
+     "Quale è la descrizione dello spazio (Il mondo)?"
+    ],
+    "steps": [
+     "Ricordiamo il mondo.",
+     "Studiiamo le mappe del mondo.",
+     "Verifichiamo la rappresentazione."
+    ],
+    "answers": [
+     "le mappe",
+     "una rappresentazione",
+     "la Terra",
+     "lo spazio",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l21": {
+   "it": {
+    "title": "Popolazioni",
+    "theory": "Si studia il commercio che mette in contatto le popolazioni con beni.",
+    "sample": "Le popolazioni hanno culture diverse.",
+    "worked": "Le popolazioni hanno culture diverse. Si studiano le popolazioni e le culture.",
+    "exercises": [
+     "Che cos’è una popolazione?",
+     "Quale sono le culture?",
+     "Quale è la differenza?",
+     "Quale è la somiglianza?",
+     "Quale è il mondo?"
+    ],
+    "test": [
+     "Quale è la descrizione della popolazione (Popolazioni)?",
+     "Quale è il contenuto delle culture?",
+     "Quale è la descrizione della differenza?",
+     "Quale è la descrizione della somiglianza?",
+     "Quale è la descrizione del mondo (Popolazioni)?"
+    ],
+    "steps": [
+     "Ricordiamo le popolazioni.",
+     "Studiiamo le culture.",
+     "Verifichiamo le differenze."
+    ],
+    "answers": [
+     "culture diverse",
+     "delle popolazioni",
+     "del mondo",
+     "una differenza",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l22": {
+   "it": {
+    "title": "Commercio",
+    "theory": "Si studia il commercio che mette in contatto le popolazioni.",
+    "sample": "Il commercio mette in contatto le popolazioni.",
+    "worked": "Il commercio mette in contatto le popolazioni. Si studia il commercio e il contatto.",
+    "exercises": [
+     "Che cos’è il commercio?",
+     "Quale è il contatto?",
+     "Quale è la popolazione (Commercio)?",
+     "Quale è il bene?",
+     "Quale è il rapporto (Commercio)?"
+    ],
+    "test": [
+     "Quale è la descrizione del commercio?",
+     "Quale è la descrizione del contatto?",
+     "Quale è la descrizione della popolazione (Commercio)?",
+     "Quale è la descrizione del bene?",
+     "Quale è la descrizione del rapporto (Commercio)?"
+    ],
+    "steps": [
+     "Ricordiamo il commercio.",
+     "Studiiamo il contatto.",
+     "Verifichiamo il rapporto."
+    ],
+    "answers": [
+     "in contatto",
+     "delle popolazioni",
+     "dei beni",
+     "il commercio",
+     "geografico"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l23": {
+   "it": {
+    "title": "La Terra e l’ambiente",
+    "theory": "Si studia la Terra e l’ambiente che offre le risorse all’uomo.",
+    "sample": "La Terra offre risorse all’uomo nell’ambiente.",
+    "worked": "La Terra offre risorse all’uomo nell’ambiente. Si studia la Terra e le risorse.",
+    "exercises": [
+     "Che cos’è la Terra (La Terra e l’ambiente)?",
+     "Quale è la risorsa?",
+     "Quale è l’ambiente?",
+     "Quale è l’uomo (La Terra e l’ambiente)?",
+     "Quale è il ruolo (La Terra e l’ambiente)?"
+    ],
+    "test": [
+     "Quale è la descrizione della Terra (La Terra e l’ambiente)?",
+     "Quale è la descrizione della risorsa?",
+     "Quale è la descrizione dell’ambiente (La Terra e l’ambiente)?",
+     "Quale è la descrizione dell’uomo (La Terra e l’ambiente)?",
+     "Quale è la descrizione del ruolo (La Terra e l’ambiente)?"
+    ],
+    "steps": [
+     "Ricordiamo la Terra.",
+     "Studiiamo le risorse.",
+     "Verifichiamo l’ambiente."
+    ],
+    "answers": [
+     "le risorse",
+     "dell’ambiente",
+     "dell’uomo",
+     "la Terra",
+     "geografica"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l24": {
+   "it": {
+    "title": "Sostenibilità",
+    "theory": "Si studia la sostenibilità e la cura che protegge l’ambiente.",
+    "sample": "La sostenibilità protegge l’ambiente e le risorse.",
+    "worked": "La sostenibilità protegge l’ambiente e le risorse. Si studia la sostenibilità e la cura.",
+    "exercises": [
+     "Che cos’è la sostenibilità?",
+     "Quale è la cura?",
+     "Quale è la protezione?",
+     "Quale è l’ambiente (Sostenibilità)?",
+     "Quale è la responsabilità?"
+    ],
+    "test": [
+     "Quale è la descrizione della sostenibilità?",
+     "Quale è la descrizione della cura?",
+     "Quale è la descrizione della protezione?",
+     "Quale è la descrizione dell’ambiente (Sostenibilità)?",
+     "Quale è la descrizione della responsabilità?"
+    ],
+    "steps": [
+     "Ricordiamo la sostenibilità.",
+     "Studiiamo la cura dell’ambiente.",
+     "Verifichiamo la protezione."
+    ],
+    "answers": [
+     "la cura",
+     "della protezione",
+     "dell’ambiente",
+     "una sostenibilità",
+     "geografica"
+    ]
+   }
+  }
+ }
+}
