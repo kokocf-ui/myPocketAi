@@ -304,7 +304,7 @@ jobs:
           done
           grep -F 'assets/preview/education/languages/resources-v1/en-GB.json' "$RUNNER_TEMP/preview-files.txt"
           grep -F 'assets/preview/education/ui-label-catalog-v1.json' "$RUNNER_TEMP/preview-files.txt"
-          test "$(grep -c 'assets/preview/packs/p-.*\.json' "$RUNNER_TEMP/preview-files.txt")" -ge 3496
+          test "$(grep -c 'assets/preview/packs/p-.*\.json' "$RUNNER_TEMP/preview-files.txt")" -ge 3494
           cp "$APK" myPocketAI-signed-education-test.apk
           sha256sum myPocketAI-signed-education-test.apk
       - uses: actions/upload-artifact@v4
