@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "1re",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901633A.htm",
+ "sourceTitle": "Programme de l’enseignement de spécialité de numérique et sciences informatiques (NSI) de première générale (BO spécial n° 1 du 22 janvier 2019) : histoire de l’informatique ; représentation des données (types de base et types construits) ; traitement de données en tables ; interactions homme-machine sur le Web ; architectures matérielles et systèmes d’exploitation ; langages et programmation ; algorithmique",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Informatique · Première (NSI)",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Représentation des données",
+   "keys": [
+    "eu-year-fr-medium-1re-l01",
+    "eu-year-fr-medium-1re-l02",
+    "eu-year-fr-medium-1re-l03",
+    "eu-year-fr-medium-1re-l04",
+    "eu-year-fr-medium-1re-l05",
+    "eu-year-fr-medium-1re-l06"
+   ]
+  },
+  {
+   "title": "Traitement de données et Web",
+   "keys": [
+    "eu-year-fr-medium-1re-l07",
+    "eu-year-fr-medium-1re-l08",
+    "eu-year-fr-medium-1re-l09",
+    "eu-year-fr-medium-1re-l10",
+    "eu-year-fr-medium-1re-l11",
+    "eu-year-fr-medium-1re-l12"
+   ]
+  },
+  {
+   "title": "Systèmes, réseaux et langages",
+   "keys": [
+    "eu-year-fr-medium-1re-l13",
+    "eu-year-fr-medium-1re-l14",
+    "eu-year-fr-medium-1re-l15",
+    "eu-year-fr-medium-1re-l16",
+    "eu-year-fr-medium-1re-l17",
+    "eu-year-fr-medium-1re-l18"
+   ]
+  },
+  {
+   "title": "Algorithmique",
+   "keys": [
+    "eu-year-fr-medium-1re-l19",
+    "eu-year-fr-medium-1re-l20",
+    "eu-year-fr-medium-1re-l21",
+    "eu-year-fr-medium-1re-l22",
+    "eu-year-fr-medium-1re-l23",
+    "eu-year-fr-medium-1re-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-1re-l01": {
+   "fr": {
+    "title": "Histoire de l’informatique",
+    "theory": "L’informatique naît de la rencontre entre mathématiques et techniques. Ada Lovelace écrit vers 1843 le premier programme pour la machine analytique de Babbage. Alan Turing définit en 1936 la machine de Turing, modèle théorique du calcul. John von Neumann décrit en 1945 l’architecture des ordinateurs modernes. Le transistor (1947) et le microprocesseur (1971) permettent la miniaturisation.",
+    "sample": "Le premier microprocesseur, l’Intel 4004 (1971), contenait environ 2 300 transistors ; un processeur actuel en compte des dizaines de milliards.",
+    "worked": "Cette progression illustre la loi de Moore : le nombre de transistors doublait environ tous les deux ans.",
+    "exercises": [
+     "Qui a écrit le premier programme ?",
+     "Qu’est-ce que la machine de Turing ?",
+     "Quelle architecture décrit von Neumann ?",
+     "Pourquoi le transistor est-il une révolution ?",
+     "Énonce la loi de Moore."
+    ],
+    "test": [
+     "En quelle année Turing définit-il sa machine ?",
+     "Quel est le premier microprocesseur ?",
+     "Combien de transistors contenait-il ?",
+     "En quelle année est inventé le transistor ?",
+     "Pour quelle machine Ada Lovelace écrit-elle un programme ?"
+    ],
+    "steps": [
+     "Situe les grandes étapes sur une frise.",
+     "Associe chaque étape à une personne ou une invention.",
+     "Explique la miniaturisation."
+    ],
+    "answers": [
+     "1936",
+     "l’Intel 4004",
+     "environ 2 300",
+     "1947",
+     "la machine analytique de Babbage"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l02": {
+   "fr": {
+    "title": "Écriture binaire et hexadécimale des entiers",
+    "theory": "Un ordinateur manipule des bits (0 ou 1). Un entier naturel s’écrit en base 2 : 13 = 8 + 4 + 1 = 1101 en binaire. Avec n bits, on code les entiers de 0 à 2^n - 1 ; un octet (8 bits) code de 0 à 255. La base 16 (hexadécimal) utilise les chiffres 0 à 9 et A à F : un chiffre hexadécimal correspond à 4 bits. 255 = FF.",
+    "sample": "Conversion de 45 en binaire : 45 = 32 + 8 + 4 + 1 = 101101 ; en hexadécimal, 0010 1101 donne 2D.",
+    "worked": "On regroupe les bits par paquets de 4 en partant de la droite pour passer du binaire à l’hexadécimal.",
+    "exercises": [
+     "Écris 10 en binaire.",
+     "Convertis 1011 en décimal.",
+     "Écris 200 en hexadécimal.",
+     "Convertis 3F en décimal.",
+     "Quel est le plus grand entier codable sur 8 bits ?"
+    ],
+    "test": [
+     "Que vaut 1101 en décimal ?",
+     "Combien de bits compte un octet ?",
+     "Écris 255 en hexadécimal.",
+     "Que vaut A en hexadécimal ?",
+     "Combien d’entiers peut-on coder sur 4 bits ?"
+    ],
+    "steps": [
+     "Décompose le nombre en puissances de 2.",
+     "Écris 1 pour chaque puissance présente, 0 sinon.",
+     "Regroupe les bits par 4 pour l’hexadécimal."
+    ],
+    "answers": [
+     "13",
+     "8",
+     "FF",
+     "10",
+     "16"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l03": {
+   "fr": {
+    "title": "Entiers relatifs et complément à deux",
+    "theory": "Pour coder les entiers relatifs sur n bits, on utilise le complément à deux. Sur 8 bits, on code de -128 à 127. Pour obtenir -x, on inverse tous les bits de x puis on ajoute 1. Le bit de poids fort vaut 1 pour les nombres négatifs. L’addition binaire fonctionne alors directement pour les positifs et les négatifs.",
+    "sample": "Codage de -5 sur 8 bits : 5 = 00000101 ; inversion : 11111010 ; plus 1 : 11111011.",
+    "worked": "Vérification : 00000101 + 11111011 = 1 00000000 ; on ignore la retenue sortante, on obtient bien 0.",
+    "exercises": [
+     "Code -1 sur 8 bits en complément à deux.",
+     "Code -12 sur 8 bits.",
+     "Quel entier représente 11111110 ?",
+     "Quel est l’intervalle codable sur 8 bits ?",
+     "Pourquoi le complément à deux simplifie-t-il l’addition ?"
+    ],
+    "test": [
+     "Quel est le plus petit entier codable sur 8 bits ?",
+     "Quel est le plus grand ?",
+     "Que vaut le bit de poids fort d’un négatif ?",
+     "Code -2 sur 8 bits.",
+     "Quelle opération suit l’inversion des bits ?"
+    ],
+    "steps": [
+     "Écris x en binaire sur n bits.",
+     "Inverse tous les bits.",
+     "Ajoute 1 au résultat."
+    ],
+    "answers": [
+     "-128",
+     "127",
+     "1",
+     "11111110",
+     "ajouter 1"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l04": {
+   "fr": {
+    "title": "Nombres flottants, booléens et texte",
+    "theory": "Les réels sont approchés par des nombres flottants (norme IEEE 754) : signe, exposant, mantisse. Certains décimaux simples comme 0,1 n’ont pas d’écriture binaire finie, d’où des erreurs d’arrondi : 0.1 + 0.2 == 0.3 est faux en Python. Les booléens (vrai/faux) se combinent avec and, or, not. Les caractères sont codés en ASCII (7 bits) puis Unicode (UTF-8).",
+    "sample": "En Python, 0.1 + 0.2 affiche 0.30000000000000004.",
+    "worked": "On ne teste donc jamais l’égalité de deux flottants ; on vérifie que leur différence est très petite.",
+    "exercises": [
+     "Quelle norme définit les flottants ?",
+     "Pourquoi 0.1 + 0.2 != 0.3 en Python ?",
+     "Que vaut True and False ?",
+     "Que vaut not (True or False) ?",
+     "Quel codage permet d’écrire les accents et les emojis ?"
+    ],
+    "test": [
+     "Que vaut True or False ?",
+     "Quel code ASCII a la lettre A ?",
+     "Sur combien de bits est codé l’ASCII ?",
+     "Quel encodage Unicode est le plus utilisé sur le Web ?",
+     "Comment comparer deux flottants proprement ?"
+    ],
+    "steps": [
+     "Rappelle les limites des flottants.",
+     "Évalue les expressions booléennes étape par étape.",
+     "Identifie le bon encodage de caractères."
+    ],
+    "answers": [
+     "True",
+     "65",
+     "7 bits",
+     "UTF-8",
+     "vérifier que abs(a - b) est très petit"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l05": {
+   "fr": {
+    "title": "Types construits : tuples et listes",
+    "theory": "Un tuple est une séquence non modifiable : p = (3, 4). Une liste est une séquence modifiable : L = [5, 2, 8]. On accède par indice (L[0]), on modifie (L[1] = 7), on ajoute (L.append(1)). Les listes se construisent par compréhension : [x * x for x in range(5)] donne [0, 1, 4, 9, 16]. Une liste de listes représente un tableau à deux dimensions.",
+    "sample": "M = [[1, 2], [3, 4]] ; M[1][0] vaut 3 (ligne 1, colonne 0).",
+    "worked": "Le premier indice choisit la ligne, le second la colonne, tous deux à partir de 0.",
+    "exercises": [
+     "Quelle différence entre tuple et liste ?",
+     "Que vaut [2 * x for x in range(4)] ?",
+     "Que vaut M[0][1] si M = [[1, 2], [3, 4]] ?",
+     "Écris une liste des carrés de 1 à 5 par compréhension.",
+     "Que fait L[1] = 7 sur L = [5, 2, 8] ?"
+    ],
+    "test": [
+     "Un tuple est-il modifiable ?",
+     "Que vaut len([[1, 2], [3, 4]]) ?",
+     "Que vaut [x for x in range(6) if x % 2 == 0] ?",
+     "Que vaut (3, 4)[1] ?",
+     "Quelle méthode ajoute un élément à une liste ?"
+    ],
+    "steps": [
+     "Choisis tuple (fixe) ou liste (modifiable).",
+     "Accède par indice à partir de 0.",
+     "Utilise une compréhension pour construire une liste."
+    ],
+    "answers": [
+     "non",
+     "2",
+     "[0, 2, 4]",
+     "4",
+     "append"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l06": {
+   "fr": {
+    "title": "Les dictionnaires",
+    "theory": "Un dictionnaire associe des clés à des valeurs : age = {\"Léa\": 16, \"Tom\": 17}. On lit une valeur par sa clé (age[\"Léa\"] vaut 16), on ajoute ou modifie (age[\"Ana\"] = 15). On parcourt les clés, les valeurs ou les couples avec keys(), values(), items(). L’accès par clé est très rapide, même pour un grand dictionnaire.",
+    "sample": "Comptage des lettres de \"banane\" : on part de d = {} et on fait d[c] = d.get(c, 0) + 1 pour chaque lettre c.",
+    "worked": "On obtient {\"b\": 1, \"a\": 3, \"n\": 2} : le dictionnaire est idéal pour compter des occurrences.",
+    "exercises": [
+     "Crée un dictionnaire de trois capitales.",
+     "Que vaut age[\"Tom\"] dans l’exemple ?",
+     "Comment ajouter une clé ?",
+     "Que renvoie items() ?",
+     "Compte les lettres de \"radar\" avec un dictionnaire."
+    ],
+    "test": [
+     "Que vaut len({\"a\": 1, \"b\": 2}) ?",
+     "Quelle méthode renvoie les clés ?",
+     "Que vaut d[\"n\"] après le comptage de \"banane\" ?",
+     "Que renvoie d.get(\"z\", 0) si \"z\" est absent ?",
+     "Une clé peut-elle apparaître deux fois ?"
+    ],
+    "steps": [
+     "Choisis les clés et les valeurs.",
+     "Accède aux valeurs par leur clé.",
+     "Parcours avec items() pour obtenir les couples."
+    ],
+    "answers": [
+     "2",
+     "keys()",
+     "2",
+     "0",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l07": {
+   "fr": {
+    "title": "Traitement de données en tables",
+    "theory": "Une table de données est représentée en Python par une liste de dictionnaires, chaque dictionnaire étant une ligne. On importe un fichier CSV avec csv.DictReader. On recherche des lignes vérifiant une condition, on vérifie la cohérence (doublons, valeurs manquantes) et on sélectionne des colonnes.",
+    "sample": "eleves = [{\"nom\": \"Léa\", \"classe\": \"1A\"}, {\"nom\": \"Tom\", \"classe\": \"1B\"}] ; [e[\"nom\"] for e in eleves if e[\"classe\"] == \"1A\"] donne [\"Léa\"].",
+    "worked": "La compréhension filtre les lignes et projette la colonne nom.",
+    "exercises": [
+     "Représente une table de trois films en Python.",
+     "Quel outil lit un CSV en dictionnaires ?",
+     "Écris une sélection des élèves de 1B.",
+     "Comment repérer une valeur manquante ?",
+     "Qu’est-ce qu’une projection ?"
+    ],
+    "test": [
+     "Quelle structure représente une ligne ?",
+     "Quelle structure représente la table ?",
+     "Quel module Python lit les CSV ?",
+     "Comment appelle-t-on le choix de certaines colonnes ?",
+     "Que donne la sélection de 1A dans l’exemple ?"
+    ],
+    "steps": [
+     "Importe le fichier en liste de dictionnaires.",
+     "Filtre les lignes avec une condition.",
+     "Projette les colonnes utiles."
+    ],
+    "answers": [
+     "un dictionnaire",
+     "une liste de dictionnaires",
+     "csv",
+     "une projection",
+     "[\"Léa\"]"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l08": {
+   "fr": {
+    "title": "Trier et fusionner des tables",
+    "theory": "On trie une table avec sorted et un critère : sorted(eleves, key=lambda e: e[\"note\"], reverse=True). Le tri peut être stable (l’ordre initial est conservé en cas d’égalité). Fusionner deux tables consiste à les réunir (même structure) ou à les joindre selon une clé commune (par exemple un identifiant).",
+    "sample": "Table A : id et nom ; table B : id et note. On fusionne sur id pour obtenir nom et note de chaque élève.",
+    "worked": "La jointure repose sur une clé présente dans les deux tables.",
+    "exercises": [
+     "Trie une liste de dictionnaires par âge croissant.",
+     "Que fait reverse=True ?",
+     "Qu’est-ce qu’un tri stable ?",
+     "Distingue réunion et jointure.",
+     "Écris la fusion de deux tables sur la clé id."
+    ],
+    "test": [
+     "Quelle fonction Python renvoie une liste triée ?",
+     "Quel paramètre indique le critère de tri ?",
+     "Quel paramètre inverse l’ordre ?",
+     "Sur quoi repose une jointure ?",
+     "Le tri de Python est-il stable ?"
+    ],
+    "steps": [
+     "Choisis le critère de tri.",
+     "Applique sorted avec key.",
+     "Joins les tables sur la clé commune."
+    ],
+    "answers": [
+     "sorted",
+     "key",
+     "reverse",
+     "une clé commune",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l09": {
+   "fr": {
+    "title": "Interactions sur le Web : HTML, événements et JavaScript",
+    "theory": "Une page web interactive associe HTML (structure), CSS (style) et JavaScript (comportement). JavaScript réagit à des événements : clic, saisie, survol. Le code s’exécute côté client, dans le navigateur. Exemple : un bouton avec onclick qui modifie le texte d’un paragraphe.",
+    "sample": "HTML : <button onclick=\"dire()\">OK</button><p id=\"msg\"></p> ; JavaScript : function dire() { document.getElementById(\"msg\").textContent = \"Bonjour\"; }",
+    "worked": "Au clic, la fonction dire s’exécute dans le navigateur et affiche Bonjour dans le paragraphe.",
+    "exercises": [
+     "Quel langage gère le comportement d’une page ?",
+     "Cite trois événements.",
+     "Où s’exécute le JavaScript d’une page ?",
+     "Écris un bouton qui appelle une fonction au clic.",
+     "Comment sélectionner un élément par son id ?"
+    ],
+    "test": [
+     "Quel attribut HTML réagit à un clic ?",
+     "Quelle méthode trouve un élément par son id ?",
+     "Le JavaScript de la page s’exécute-t-il côté client ?",
+     "Quelle propriété modifie le texte d’un élément ?",
+     "Quel langage gère le style ?"
+    ],
+    "steps": [
+     "Écris la structure HTML.",
+     "Associe un événement à une fonction.",
+     "Écris la fonction JavaScript qui modifie la page."
+    ],
+    "answers": [
+     "onclick",
+     "getElementById",
+     "oui",
+     "textContent",
+     "CSS"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l10": {
+   "fr": {
+    "title": "Client, serveur et formulaires : GET et POST",
+    "theory": "Le Web suit le modèle client-serveur : le navigateur envoie une requête HTTP, le serveur répond. Un formulaire HTML envoie des données au serveur. Avec la méthode GET, les paramètres apparaissent dans l’URL (?nom=Léa) ; avec POST, ils sont dans le corps de la requête. On utilise POST pour des données sensibles ou volumineuses. HTTPS chiffre l’échange.",
+    "sample": "URL après un formulaire GET : https://exemple.fr/recherche?q=python&page=2.",
+    "worked": "Le serveur lit les paramètres q et page pour construire sa réponse.",
+    "exercises": [
+     "Décris le modèle client-serveur.",
+     "Où sont les paramètres avec GET ?",
+     "Où sont-ils avec POST ?",
+     "Pourquoi utiliser POST pour un mot de passe ?",
+     "Que fait HTTPS ?"
+    ],
+    "test": [
+     "Quelle méthode met les paramètres dans l’URL ?",
+     "Quel caractère introduit les paramètres dans l’URL ?",
+     "Quel caractère sépare deux paramètres ?",
+     "Quelle méthode pour envoyer un mot de passe ?",
+     "Quel code HTTP signifie page introuvable ?"
+    ],
+    "steps": [
+     "Identifie le client et le serveur.",
+     "Repère la méthode du formulaire.",
+     "Choisis GET ou POST selon les données."
+    ],
+    "answers": [
+     "GET",
+     "?",
+     "&",
+     "POST",
+     "404"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l11": {
+   "fr": {
+    "title": "Architecture de von Neumann",
+    "theory": "Un ordinateur suit l’architecture de von Neumann : un processeur (unité de commande et unité arithmétique et logique), une mémoire qui contient à la fois les programmes et les données, des entrées-sorties, reliés par des bus. Le processeur répète le cycle : lire l’instruction, la décoder, l’exécuter. Le langage machine et l’assembleur sont les niveaux les plus proches du matériel.",
+    "sample": "Instruction assembleur simplifiée : LOAD R1, 10 ; ADD R1, 5 ; STORE R1, 20.",
+    "worked": "Le processeur charge la valeur de la case 10, lui ajoute 5 et range le résultat dans la case 20.",
+    "exercises": [
+     "Cite les composants de l’architecture de von Neumann.",
+     "Quel est le rôle de l’UAL ?",
+     "Que contient la mémoire ?",
+     "Décris le cycle d’exécution.",
+     "Qu’est-ce qu’un bus ?"
+    ],
+    "test": [
+     "Que signifie UAL ?",
+     "Programmes et données sont-ils dans la même mémoire ?",
+     "Quelles sont les trois étapes du cycle ?",
+     "Quel langage est le plus proche du matériel ?",
+     "Quelle instruction range un registre en mémoire dans l’exemple ?"
+    ],
+    "steps": [
+     "Identifie les composants.",
+     "Suis le cycle lecture-décodage-exécution.",
+     "Simule un petit programme assembleur."
+    ],
+    "answers": [
+     "unité arithmétique et logique",
+     "oui",
+     "lire, décoder, exécuter",
+     "le langage machine",
+     "STORE"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l12": {
+   "fr": {
+    "title": "Circuits logiques et portes",
+    "theory": "Les circuits électroniques réalisent des opérations booléennes avec des portes logiques : ET (and), OU (or), NON (not), OU exclusif (xor). Leur fonctionnement se décrit par une table de vérité. En combinant des portes, on construit un additionneur, base du calcul dans le processeur.",
+    "sample": "Demi-additionneur : la somme S = A xor B, la retenue R = A and B. Pour A = 1 et B = 1 : S = 0, R = 1.",
+    "worked": "1 + 1 = 10 en binaire : on écrit le chiffre 0 et on propage une retenue 1 vers le bit suivant.",
+    "exercises": [
+     "Écris la table de vérité de ET.",
+     "Écris la table de vérité de OU.",
+     "Que vaut 1 xor 1 ?",
+     "Que vaut le demi-additionneur pour A = 1, B = 0 ?",
+     "Pourquoi les portes sont-elles la base du processeur ?"
+    ],
+    "test": [
+     "Que vaut 1 and 0 ?",
+     "Que vaut 0 or 1 ?",
+     "Que vaut not 1 ?",
+     "Que vaut 1 xor 0 ?",
+     "Combien de lignes compte la table de vérité d’une porte à deux entrées ?"
+    ],
+    "steps": [
+     "Liste toutes les combinaisons d’entrées.",
+     "Applique la porte à chaque ligne.",
+     "Combine les portes pour construire le circuit."
+    ],
+    "answers": [
+     "0",
+     "1",
+     "0",
+     "1",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l13": {
+   "fr": {
+    "title": "Systèmes d’exploitation et ligne de commande",
+    "theory": "Le système d’exploitation (Linux, Windows, Android) gère les ressources : processeur, mémoire, fichiers, périphériques. Il organise les fichiers en arborescence. Sous Linux, on utilise des commandes : ls (lister), cd (changer de répertoire), mkdir (créer un dossier), cp, mv, rm, chmod (droits). Les droits distinguent lecture, écriture, exécution pour le propriétaire, le groupe et les autres.",
+    "sample": "chmod 754 script.sh donne rwx au propriétaire, r-x au groupe, r-- aux autres.",
+    "worked": "7 = 4 + 2 + 1 (lecture, écriture, exécution), 5 = 4 + 1, 4 = lecture seule.",
+    "exercises": [
+     "Quel est le rôle d’un système d’exploitation ?",
+     "Que fait la commande ls ?",
+     "Comment créer un dossier projets ?",
+     "Que signifie chmod 644 ?",
+     "Cite trois systèmes d’exploitation."
+    ],
+    "test": [
+     "Quelle commande change de répertoire ?",
+     "Quelle commande supprime un fichier ?",
+     "Quel chiffre correspond à rwx ?",
+     "Quel système libre est très utilisé sur les serveurs ?",
+     "Quelle commande copie un fichier ?"
+    ],
+    "steps": [
+     "Identifie le répertoire courant.",
+     "Choisis la bonne commande.",
+     "Calcule les droits en additionnant 4, 2 et 1."
+    ],
+    "answers": [
+     "cd",
+     "rm",
+     "7",
+     "Linux",
+     "cp"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l14": {
+   "fr": {
+    "title": "Les réseaux : protocoles et couches",
+    "theory": "Les réseaux transmettent des données selon des protocoles organisés en couches (modèle TCP/IP) : application (HTTP), transport (TCP), réseau (IP), liaison (Ethernet, Wi-Fi). Chaque couche ajoute un en-tête (encapsulation). Le protocole du bit alterné assure une transmission fiable : l’émetteur attend un accusé de réception portant le bon bit avant d’envoyer la suite.",
+    "sample": "L’émetteur envoie le message 0 et attend l’accusé 0 ; s’il ne le reçoit pas, il renvoie le message 0.",
+    "worked": "Le bit alterné (0, 1, 0...) permet au récepteur de détecter les doublons.",
+    "exercises": [
+     "Cite les quatre couches du modèle TCP/IP.",
+     "Qu’est-ce que l’encapsulation ?",
+     "Quel protocole à quelle couche ?",
+     "Décris le protocole du bit alterné.",
+     "Pourquoi alterner le bit ?"
+    ],
+    "test": [
+     "À quelle couche appartient IP ?",
+     "À quelle couche appartient HTTP ?",
+     "Que renvoie le récepteur après un message ?",
+     "Que fait l’émetteur sans accusé de réception ?",
+     "Quel protocole de liaison est sans fil ?"
+    ],
+    "steps": [
+     "Situe chaque protocole dans sa couche.",
+     "Suis l’encapsulation.",
+     "Simule les échanges du bit alterné."
+    ],
+    "answers": [
+     "la couche réseau",
+     "la couche application",
+     "un accusé de réception",
+     "il renvoie le message",
+     "le Wi-Fi"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l15": {
+   "fr": {
+    "title": "Spécifier, tester et documenter un programme",
+    "theory": "Un programme fiable se spécifie : préconditions (ce qui doit être vrai à l’entrée), postconditions (ce qui est garanti à la sortie). On documente les fonctions avec une docstring. On teste avec des assertions : assert carre(3) == 9. Les tests couvrent les cas normaux et les cas limites (liste vide, zéro).",
+    "sample": "def maximum(L): \"\"\"L liste non vide de nombres ; renvoie le plus grand\"\"\" ; assert maximum([3, 9, 2]) == 9.",
+    "worked": "La précondition (liste non vide) et les tests évitent des erreurs à l’utilisation.",
+    "exercises": [
+     "Définis une précondition.",
+     "Définis une postcondition.",
+     "Écris une docstring pour une fonction moyenne.",
+     "Écris un test avec assert.",
+     "Pourquoi tester les cas limites ?"
+    ],
+    "test": [
+     "Quel mot-clé vérifie une condition dans un test ?",
+     "Comment appelle-t-on la documentation d’une fonction ?",
+     "Que se passe-t-il si une assertion est fausse ?",
+     "Une liste vide est-elle un cas limite ?",
+     "Que doit garantir la postcondition ?"
+    ],
+    "steps": [
+     "Écris la spécification.",
+     "Documente avec une docstring.",
+     "Teste les cas normaux et limites."
+    ],
+    "answers": [
+     "assert",
+     "une docstring",
+     "une erreur AssertionError est levée",
+     "oui",
+     "le résultat à la sortie"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l16": {
+   "fr": {
+    "title": "Langages de programmation et bibliothèques",
+    "theory": "Les langages de programmation partagent des constructions : séquence, affectation, conditionnelle, boucle, appel de fonction. Un langage peut être compilé (C) ou interprété (Python). Les bibliothèques (modules) fournissent des fonctions prêtes à l’emploi : math, random, turtle. Il faut lire leur documentation pour bien les utiliser.",
+    "sample": "import random ; random.randint(1, 6) simule un lancer de dé.",
+    "worked": "La bibliothèque évite de réécrire un générateur de nombres aléatoires.",
+    "exercises": [
+     "Cite cinq constructions communes aux langages.",
+     "Distingue langage compilé et interprété.",
+     "Que fait random.randint(1, 6) ?",
+     "Comment importer le module math ?",
+     "Pourquoi lire la documentation ?"
+    ],
+    "test": [
+     "Python est-il interprété ?",
+     "Quel module fournit la racine carrée ?",
+     "Quelle fonction donne la racine carrée ?",
+     "Quel module dessine avec une tortue ?",
+     "Le langage C est-il compilé ?"
+    ],
+    "steps": [
+     "Identifie les constructions du programme.",
+     "Importe la bibliothèque utile.",
+     "Consulte la documentation des fonctions."
+    ],
+    "answers": [
+     "oui",
+     "math",
+     "math.sqrt",
+     "turtle",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l17": {
+   "fr": {
+    "title": "Parcours séquentiel et recherche",
+    "theory": "Le parcours séquentiel examine les éléments d’un tableau un par un. Il permet de chercher une valeur, de calculer un maximum, une moyenne, un nombre d’occurrences. Son coût est proportionnel à la taille n du tableau (complexité linéaire, O(n)).",
+    "sample": "def compte(L, x): c = 0 ; for e in L: if e == x: c = c + 1 ; return c ; compte([1, 3, 1, 2], 1) vaut 2.",
+    "worked": "Chaque élément est examiné une fois : pour 1 million d’éléments, 1 million de comparaisons.",
+    "exercises": [
+     "Écris une fonction qui renvoie le maximum d’une liste.",
+     "Écris une fonction de recherche d’une valeur.",
+     "Calcule la moyenne par parcours.",
+     "Quel est le coût d’un parcours séquentiel ?",
+     "Combien de comparaisons pour un tableau de 500 éléments ?"
+    ],
+    "test": [
+     "Que vaut compte([2, 2, 5, 2], 2) ?",
+     "Comment note-t-on la complexité linéaire ?",
+     "Combien de comparaisons pour 1 000 éléments dans le pire cas ?",
+     "Quel est le maximum de [4, 11, 7] ?",
+     "Le parcours séquentiel exige-t-il un tableau trié ?"
+    ],
+    "steps": [
+     "Initialise un accumulateur.",
+     "Parcours chaque élément.",
+     "Mets à jour l’accumulateur puis renvoie-le."
+    ],
+    "answers": [
+     "3",
+     "O(n)",
+     "1 000",
+     "11",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l18": {
+   "fr": {
+    "title": "Recherche dichotomique",
+    "theory": "Dans un tableau trié, la recherche dichotomique compare la valeur cherchée à l’élément du milieu, puis continue dans la moitié gauche ou droite. Chaque étape divise la zone par deux : le coût est logarithmique, O(log n). Pour 1 million d’éléments, une vingtaine de comparaisons suffisent.",
+    "sample": "Chercher 23 dans [3, 8, 15, 23, 42, 57, 61] : milieu 23 trouvé dès la première comparaison ; chercher 57 : milieu 23, puis zone [42, 57, 61], milieu 57.",
+    "worked": "La terminaison est assurée car la zone de recherche diminue strictement à chaque étape.",
+    "exercises": [
+     "Quelle condition faut-il sur le tableau ?",
+     "Décris une étape de la dichotomie.",
+     "Cherche 42 dans [3, 8, 15, 23, 42, 57, 61].",
+     "Quel est le coût de la dichotomie ?",
+     "Pourquoi l’algorithme se termine-t-il ?"
+    ],
+    "test": [
+     "Combien de comparaisons environ pour 1 million d’éléments ?",
+     "Comment note-t-on la complexité logarithmique ?",
+     "La dichotomie fonctionne-t-elle sur un tableau non trié ?",
+     "Quel est l’élément du milieu de [2, 4, 6, 8, 10] ?",
+     "Combien d’étapes au plus pour 8 éléments ?"
+    ],
+    "steps": [
+     "Calcule l’indice du milieu.",
+     "Compare et choisis la moitié.",
+     "Recommence jusqu’à trouver ou vider la zone."
+    ],
+    "answers": [
+     "environ 20",
+     "O(log n)",
+     "non",
+     "6",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l19": {
+   "fr": {
+    "title": "Tri par sélection",
+    "theory": "Le tri par sélection cherche le plus petit élément, l’échange avec le premier, puis recommence sur le reste du tableau. Il effectue environ n²/2 comparaisons : sa complexité est quadratique, O(n²). Un invariant de boucle prouve sa correction : après i étapes, les i premiers éléments sont triés et à leur place définitive.",
+    "sample": "Tri de [5, 2, 9, 1] : on place 1 ([1, 2, 9, 5]), puis 2 ([1, 2, 9, 5]), puis 5 ([1, 2, 5, 9]).",
+    "worked": "Après chaque étape, la partie gauche est triée : c’est l’invariant.",
+    "exercises": [
+     "Décris le tri par sélection.",
+     "Trie [4, 1, 3, 2] étape par étape.",
+     "Quelle est sa complexité ?",
+     "Énonce son invariant de boucle.",
+     "Combien de comparaisons pour 10 éléments environ ?"
+    ],
+    "test": [
+     "Quel élément place-t-on en premier ?",
+     "Comment note-t-on la complexité quadratique ?",
+     "Quel tableau obtient-on après une étape sur [5, 2, 9, 1] ?",
+     "Le nombre de comparaisons dépend-il de l’ordre initial ?",
+     "Si on double n, par combien est multiplié le temps ?"
+    ],
+    "steps": [
+     "Cherche le minimum de la partie non triée.",
+     "Échange-le avec le premier élément non trié.",
+     "Avance d’une case et recommence."
+    ],
+    "answers": [
+     "le plus petit",
+     "O(n²)",
+     "[1, 2, 9, 5]",
+     "non",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l20": {
+   "fr": {
+    "title": "Tri par insertion",
+    "theory": "Le tri par insertion prend les éléments un par un et insère chacun à sa place dans la partie déjà triée, en décalant les plus grands vers la droite. Sa complexité est O(n²) dans le pire cas, mais il est très rapide sur un tableau presque trié. C’est la méthode utilisée pour trier des cartes à jouer.",
+    "sample": "Tri de [4, 3, 5, 1] : insertion de 3 ([3, 4, 5, 1]), de 5 ([3, 4, 5, 1]), de 1 ([1, 3, 4, 5]).",
+    "worked": "L’insertion de 1 a nécessité trois décalages ; celle de 5 aucun.",
+    "exercises": [
+     "Décris le tri par insertion.",
+     "Trie [3, 1, 2] étape par étape.",
+     "Quel est son pire cas ?",
+     "Pourquoi est-il rapide sur un tableau presque trié ?",
+     "Compare-le au tri par sélection."
+    ],
+    "test": [
+     "Quelle est la complexité du tri par insertion dans le pire cas ?",
+     "Quel tableau est le pire cas ?",
+     "Combien de décalages pour insérer 1 dans [3, 4, 5] ?",
+     "À quel geste quotidien ressemble ce tri ?",
+     "Quel est le meilleur cas ?"
+    ],
+    "steps": [
+     "Prends l’élément suivant.",
+     "Décale les éléments plus grands vers la droite.",
+     "Insère l’élément à la place libérée."
+    ],
+    "answers": [
+     "O(n²)",
+     "un tableau trié dans l’ordre décroissant",
+     "3",
+     "trier des cartes à jouer",
+     "un tableau déjà trié"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l21": {
+   "fr": {
+    "title": "Algorithmes gloutons",
+    "theory": "Un algorithme glouton fait à chaque étape le choix qui semble le meilleur sur le moment, sans revenir en arrière. Il est simple et rapide, mais ne donne pas toujours la solution optimale. Le rendu de monnaie avec les pièces européennes (2 €, 1 €, 50 c...) est optimal en glouton ; avec d’autres systèmes de pièces, il peut échouer.",
+    "sample": "Rendre 8 avec des pièces de 1, 4 et 6 : le glouton donne 6 + 1 + 1 (3 pièces), alors que 4 + 4 (2 pièces) est meilleur.",
+    "worked": "Cet exemple montre que le choix localement optimal n’est pas toujours globalement optimal.",
+    "exercises": [
+     "Définis un algorithme glouton.",
+     "Rends 3,70 € en glouton avec les pièces européennes.",
+     "Pourquoi le glouton n’est-il pas toujours optimal ?",
+     "Donne un contre-exemple de rendu de monnaie.",
+     "Cite un autre problème résolu en glouton."
+    ],
+    "test": [
+     "Un glouton revient-il sur ses choix ?",
+     "Combien de pièces donne le glouton pour 8 avec 1, 4, 6 ?",
+     "Quelle est la solution optimale pour 8 ?",
+     "Le glouton est-il optimal avec les euros ?",
+     "Quelle pièce le glouton choisit-il en premier pour 7 € avec des pièces de 2 € et 1 € ?"
+    ],
+    "steps": [
+     "Trie les choix possibles.",
+     "Prends le meilleur choix immédiat.",
+     "Répète jusqu’à atteindre l’objectif."
+    ],
+    "answers": [
+     "non",
+     "3",
+     "4 + 4",
+     "oui",
+     "une pièce de 2 €"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l22": {
+   "fr": {
+    "title": "L’algorithme des k plus proches voisins",
+    "theory": "L’algorithme des k plus proches voisins (kNN) classe un nouvel élément selon la classe majoritaire de ses k voisins les plus proches dans un jeu de données étiquetées. On calcule les distances (par exemple euclidienne), on trie, on garde les k premières et on vote. Le choix de k influence le résultat. C’est une première approche de l’apprentissage automatique.",
+    "sample": "Un fruit inconnu (poids 150 g, diamètre 7 cm) ; ses 3 plus proches voisins sont 2 pommes et 1 orange.",
+    "worked": "Avec k = 3, le fruit est classé pomme par vote majoritaire (2 voix contre 1 pour orange).",
+    "exercises": [
+     "Décris les étapes de kNN.",
+     "Calcule la distance euclidienne entre (1, 2) et (4, 6).",
+     "Pourquoi choisir k impair pour deux classes ?",
+     "Quel est l’effet d’un k trop grand ?",
+     "Pourquoi parle-t-on d’apprentissage automatique ?"
+    ],
+    "test": [
+     "Que signifie le k de kNN ?",
+     "Distance entre (0, 0) et (3, 4) ?",
+     "Avec 2 pommes et 1 orange parmi les voisins, quelle classe ?",
+     "Les données d’apprentissage sont-elles étiquetées ?",
+     "Quelle opération suit le calcul des distances ?"
+    ],
+    "steps": [
+     "Calcule la distance à chaque élément connu.",
+     "Trie et garde les k plus proches.",
+     "Attribue la classe majoritaire."
+    ],
+    "answers": [
+     "le nombre de voisins considérés",
+     "5",
+     "pomme",
+     "oui",
+     "le tri"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l23": {
+   "fr": {
+    "title": "Complexité et terminaison des algorithmes",
+    "theory": "La complexité mesure le nombre d’opérations en fonction de la taille n des données : constante O(1), logarithmique O(log n), linéaire O(n), quadratique O(n²). Prouver la terminaison d’une boucle consiste à trouver un variant : une quantité entière positive qui diminue strictement à chaque tour. La correction se prouve avec un invariant.",
+    "sample": "Dans while n > 0: n = n // 2, le variant est n : il est entier, positif et diminue à chaque tour.",
+    "worked": "La boucle s’arrête donc forcément, après environ log₂(n) tours.",
+    "exercises": [
+     "Classe O(n), O(1), O(n²), O(log n) du plus rapide au plus lent.",
+     "Qu’est-ce qu’un variant de boucle ?",
+     "Qu’est-ce qu’un invariant de boucle ?",
+     "Trouve un variant pour while i < n: i = i + 1.",
+     "Combien de tours fait while n > 0: n = n // 2 pour n = 16 ?"
+    ],
+    "test": [
+     "Quelle complexité a la recherche dichotomique ?",
+     "Quelle complexité a le tri par sélection ?",
+     "Quelle complexité a le parcours séquentiel ?",
+     "Qu’est-ce qui prouve la terminaison ?",
+     "Qu’est-ce qui prouve la correction ?"
+    ],
+    "steps": [
+     "Compte les opérations en fonction de n.",
+     "Trouve un variant pour la terminaison.",
+     "Trouve un invariant pour la correction."
+    ],
+    "answers": [
+     "O(log n)",
+     "O(n²)",
+     "O(n)",
+     "un variant",
+     "un invariant"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l24": {
+   "fr": {
+    "title": "Projet : mener un projet informatique en équipe",
+    "theory": "Le programme de NSI prévoit des projets. Un projet suit des étapes : analyse du besoin, découpage en fonctions, répartition des tâches, programmation, tests, documentation et présentation. Un outil de gestion de versions (Git) permet de travailler à plusieurs sur le même code. Le travail en équipe exige communication et organisation.",
+    "sample": "Projet : un jeu de quiz en Python ; une élève code l’affichage, un autre la gestion des scores, un troisième la base de questions.",
+    "worked": "Chaque partie est une fonction testée séparément, puis l’équipe assemble et teste l’ensemble.",
+    "exercises": [
+     "Liste les étapes d’un projet.",
+     "Pourquoi découper un projet en fonctions ?",
+     "À quoi sert Git ?",
+     "Propose un découpage pour un jeu de pendu.",
+     "Pourquoi tester chaque partie séparément ?"
+    ],
+    "test": [
+     "Quel outil gère les versions du code ?",
+     "Par quelle étape commence un projet ?",
+     "Faut-il documenter le code ?",
+     "Comment appelle-t-on l’enregistrement d’une version dans Git ?",
+     "Faut-il tester l’ensemble après l’assemblage ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le besoin.",
+     "Découpe et répartis les tâches.",
+     "Programme, teste et présente."
+    ],
+    "answers": [
+     "Git",
+     "l’analyse du besoin",
+     "oui",
+     "un commit",
+     "oui"
+    ]
+   }
+  }
+ }
+}
