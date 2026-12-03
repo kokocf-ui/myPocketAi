@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "1re",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901577A.htm",
+ "sourceTitle": "Programme d’histoire-géographie de première générale (BO spécial n° 1 du 22 janvier 2019), géographie : Les dynamiques d’un monde en recomposition – métropolisation, espaces productifs, espaces ruraux, la Chine",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Géographie · Première",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · La métropolisation : un processus mondial différencié",
+   "keys": [
+    "eu-year-fr-medium-1re-l01",
+    "eu-year-fr-medium-1re-l02",
+    "eu-year-fr-medium-1re-l03",
+    "eu-year-fr-medium-1re-l04",
+    "eu-year-fr-medium-1re-l05",
+    "eu-year-fr-medium-1re-l06"
+   ]
+  },
+  {
+   "title": "Thème 2 · Une diversification des espaces et des acteurs de la production",
+   "keys": [
+    "eu-year-fr-medium-1re-l07",
+    "eu-year-fr-medium-1re-l08",
+    "eu-year-fr-medium-1re-l09",
+    "eu-year-fr-medium-1re-l10",
+    "eu-year-fr-medium-1re-l11",
+    "eu-year-fr-medium-1re-l12"
+   ]
+  },
+  {
+   "title": "Thème 3 · Les espaces ruraux : multifonctionnalité ou fragmentation ?",
+   "keys": [
+    "eu-year-fr-medium-1re-l13",
+    "eu-year-fr-medium-1re-l14",
+    "eu-year-fr-medium-1re-l15",
+    "eu-year-fr-medium-1re-l16",
+    "eu-year-fr-medium-1re-l17",
+    "eu-year-fr-medium-1re-l18"
+   ]
+  },
+  {
+   "title": "Thème 4 · La Chine : des recompositions spatiales multiples",
+   "keys": [
+    "eu-year-fr-medium-1re-l19",
+    "eu-year-fr-medium-1re-l20",
+    "eu-year-fr-medium-1re-l21",
+    "eu-year-fr-medium-1re-l22",
+    "eu-year-fr-medium-1re-l23",
+    "eu-year-fr-medium-1re-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-1re-l01": {
+   "fr": {
+    "title": "Les villes à l’échelle mondiale : le poids croissant des métropoles",
+    "theory": "La métropolisation est la concentration croissante des populations, des activités et des fonctions de commandement dans les grandes villes. Elle s’accompagne d’une hiérarchisation : villes mondiales (New York, Londres, Tokyo, Paris), métropoles régionales, villes moyennes. Les mégapoles de plus de 10 millions d’habitants sont plus de 30, surtout en Asie.",
+    "sample": "Tokyo, avec environ 37 millions d’habitants, est la plus grande agglomération du monde.",
+    "worked": "Elle concentre sièges sociaux, bourse et innovations : c’est un centre d’impulsion de la mondialisation.",
+    "exercises": [
+     "Définis la métropolisation.",
+     "Distingue métropole et mégapole.",
+     "Décris la hiérarchie urbaine mondiale.",
+     "Où se trouvent la plupart des mégapoles ?",
+     "Pourquoi Tokyo est-elle une ville mondiale ?"
+    ],
+    "test": [
+     "Quelle est la plus grande agglomération du monde ?",
+     "Combien d’habitants compte-t-elle ?",
+     "Combien de mégapoles y a-t-il dans le monde ?",
+     "Sur quel continent se trouvent la plupart d’entre elles ?",
+     "Quel seuil définit une mégapole ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Décris la hiérarchie.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Tokyo",
+     "environ 37 millions",
+     "plus de 30",
+     "en Asie",
+     "10 millions d’habitants"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l02": {
+   "fr": {
+    "title": "Des métropoles inégales et en mutation",
+    "theory": "Les métropoles se transforment : rénovation des centres, gentrification (arrivée de catégories aisées dans des quartiers populaires), étalement des périphéries, création de quartiers d’affaires. Ces mutations accentuent les inégalités et la fragmentation urbaine : quartiers riches fermés, quartiers pauvres relégués.",
+    "sample": "À Londres, les anciens docks sont devenus le quartier d’affaires de Canary Wharf.",
+    "worked": "Cette reconversion illustre la transformation des espaces industriels et portuaires en espaces tertiaires valorisés.",
+    "exercises": [
+     "Qu’est-ce que la gentrification ?",
+     "Qu’est-ce que la fragmentation urbaine ?",
+     "Comment les centres se transforment-ils ?",
+     "Analyse l’exemple de Canary Wharf.",
+     "Pourquoi les inégalités augmentent-elles ?"
+    ],
+    "test": [
+     "Quel quartier d’affaires a remplacé les docks de Londres ?",
+     "Comment appelle-t-on l’embourgeoisement d’un quartier populaire ?",
+     "Comment appelle-t-on la division de la ville en espaces séparés ?",
+     "Les quartiers d’affaires sont-ils des espaces tertiaires ?",
+     "Quelle activité occupait les docks londoniens ?"
+    ],
+    "steps": [
+     "Identifie les mutations.",
+     "Ensuite : Analyse un exemple.",
+     "Explique les inégalités."
+    ],
+    "answers": [
+     "Canary Wharf",
+     "la gentrification",
+     "la fragmentation urbaine",
+     "oui",
+     "l’activité portuaire"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l03": {
+   "fr": {
+    "title": "Étude de cas : Lagos, une métropole du Sud",
+    "theory": "Lagos, au Nigeria, compte plus de 15 millions d’habitants et croît très vite. C’est le poumon économique du pays (port, finance, Nollywood). Mais plus de la moitié des habitants vivent dans des quartiers informels. La ville développe des projets comme Eko Atlantic, une ville nouvelle gagnée sur la mer pour les plus riches.",
+    "sample": "Eko Atlantic doit accueillir 250 000 habitants sur des terres remblayées face à l’océan Atlantique.",
+    "worked": "Ce projet illustre la fragmentation : un quartier luxueux protégé, à côté de bidonvilles menacés par la montée des eaux.",
+    "exercises": [
+     "Situe Lagos.",
+     "Pourquoi est-elle le poumon économique du Nigeria ?",
+     "Qu’est-ce que Nollywood ?",
+     "Quelle part des habitants vit dans l’informel ?",
+     "Analyse le projet Eko Atlantic."
+    ],
+    "test": [
+     "Combien d’habitants compte Lagos ?",
+     "Comment s’appelle l’industrie du cinéma nigérian ?",
+     "Combien d’habitants doit accueillir Eko Atlantic ?",
+     "Sur quel océan est construite Eko Atlantic ?",
+     "Quelle part des Lagosiens vit dans l’informel ?"
+    ],
+    "steps": [
+     "D’abord : Situe la métropole.",
+     "Identifie ses fonctions.",
+     "Analyse sa fragmentation."
+    ],
+    "answers": [
+     "plus de 15 millions",
+     "Nollywood",
+     "250 000",
+     "l’Atlantique",
+     "plus de la moitié"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l04": {
+   "fr": {
+    "title": "La France : la métropolisation et ses effets",
+    "theory": "En France, la métropolisation profite à Paris et à une vingtaine de métropoles (statut créé en 2014). Elles concentrent emplois qualifiés, universités, sièges d’entreprises. Les villes moyennes et les espaces ruraux éloignés peuvent être fragilisés. Paris pèse environ 30 % du PIB national.",
+    "sample": "La loi MAPTAM (2014) crée le statut de métropole pour les grandes agglomérations, dont le Grand Paris, Lyon et Aix-Marseille.",
+    "worked": "Ce statut renforce leurs compétences (transports, développement économique, logement).",
+    "exercises": [
+     "Quelles villes profitent de la métropolisation ?",
+     "Que concentrent les métropoles ?",
+     "Quelle part du PIB pèse Paris ?",
+     "Quelle loi crée le statut de métropole ?",
+     "Quels espaces sont fragilisés ?"
+    ],
+    "test": [
+     "En quelle année est créé le statut de métropole ?",
+     "Comment s’appelle cette loi ?",
+     "Combien de métropoles environ en France ?",
+     "Quelle part du PIB national pèse l’Île-de-France ?",
+     "Quelle métropole associe deux villes provençales ?"
+    ],
+    "steps": [
+     "Décris la métropolisation.",
+     "Identifie ses effets.",
+     "Présente le cadre politique."
+    ],
+    "answers": [
+     "2014",
+     "la loi MAPTAM",
+     "une vingtaine",
+     "environ 30 %",
+     "Aix-Marseille"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l05": {
+   "fr": {
+    "title": "Métropoles et villes moyennes en France",
+    "theory": "Les villes moyennes (20 000 à 100 000 habitants) connaissent des trajectoires variées : certaines déclinent (commerces vides, perte de population), d’autres profitent de la proximité d’une métropole ou du télétravail. Le programme Action cœur de ville (2018) aide 234 villes moyennes à revitaliser leur centre.",
+    "sample": "Le centre-ville de Nevers souffrait d’un taux de vacance commerciale supérieur à 15 %.",
+    "worked": "Le programme Action cœur de ville finance la rénovation de logements et l’aide aux commerces pour y ramener habitants et activité.",
+    "exercises": [
+     "Définis une ville moyenne.",
+     "Pourquoi certaines déclinent-elles ?",
+     "Lesquelles profitent des mutations ?",
+     "Qu’est-ce qu’Action cœur de ville ?",
+     "Qu’est-ce que la vacance commerciale ?"
+    ],
+    "test": [
+     "Combien de villes aide Action cœur de ville ?",
+     "En quelle année est lancé ce programme ?",
+     "Quel taux de vacance commerciale à Nevers ?",
+     "Quelle taille a une ville moyenne ?",
+     "Quel mode de travail peut redynamiser les villes moyennes ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Compare les trajectoires.",
+     "Présente une politique."
+    ],
+    "answers": [
+     "234",
+     "2018",
+     "plus de 15 %",
+     "de 20 000 à 100 000 habitants",
+     "le télétravail"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l06": {
+   "fr": {
+    "title": "Méthode : analyser une photographie de paysage urbain",
+    "theory": "Pour analyser une photographie, on identifie sa nature (vue aérienne, oblique, au sol), le lieu et la date. On décrit les plans (premier plan, arrière-plan), on repère les éléments (bâtiments, réseaux, espaces verts) et on interprète : fonctions, dynamiques, inégalités. Un croquis d’interprétation peut accompagner l’analyse.",
+    "sample": "Une vue oblique de La Défense montre des tours de bureaux, une dalle piétonne et des autoroutes.",
+    "worked": "L’interprétation montre un quartier d’affaires d’envergure mondiale, connecté aux réseaux de transport.",
+    "exercises": [
+     "Identifie le type de vue.",
+     "Décris les plans.",
+     "Repère les éléments urbains.",
+     "Interprète les fonctions.",
+     "Réalise un croquis d’interprétation."
+    ],
+    "test": [
+     "Quels sont les trois types de vue ?",
+     "Que montre une vue de La Défense ?",
+     "Pourquoi distinguer les plans ?",
+     "Qu’est-ce qu’un croquis d’interprétation ?",
+     "Que faut-il faire après la description ?"
+    ],
+    "steps": [
+     "Présente la photographie.",
+     "Ensuite : Décris-la.",
+     "Pour finir : Interprète-la."
+    ],
+    "answers": [
+     "aérienne, oblique, au sol",
+     "un quartier d’affaires",
+     "pour organiser la description",
+     "un croquis qui explique la photographie",
+     "interpréter"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l07": {
+   "fr": {
+    "title": "Les espaces de production dans le monde",
+    "theory": "Les espaces productifs sont diversifiés : agriculture, industrie, services, innovation. La mondialisation favorise la division internationale du travail : conception dans les pays riches, fabrication dans les pays à bas coûts. Les chaînes de valeur mondiales relient des sites de production sur plusieurs continents.",
+    "sample": "Un iPhone est conçu en Californie, assemblé en Chine avec des composants venus du Japon, de Corée du Sud et de Taïwan.",
+    "worked": "Cette chaîne de valeur montre que la production est fragmentée entre de nombreux pays.",
+    "exercises": [
+     "Définis un espace productif.",
+     "Qu’est-ce que la division internationale du travail ?",
+     "Qu’est-ce qu’une chaîne de valeur mondiale ?",
+     "Analyse l’exemple de l’iPhone.",
+     "Pourquoi fabriquer dans les pays à bas coûts ?"
+    ],
+    "test": [
+     "Où est conçu l’iPhone ?",
+     "Où est-il assemblé ?",
+     "D’où viennent certains composants ?",
+     "Comment appelle-t-on la répartition des tâches entre pays ?",
+     "Quelle île produit beaucoup de puces électroniques ?"
+    ],
+    "steps": [
+     "Définis les notions.",
+     "Ensuite : Analyse un exemple.",
+     "Explique la logique."
+    ],
+    "answers": [
+     "en Californie",
+     "en Chine",
+     "du Japon, de Corée du Sud et de Taïwan",
+     "la division internationale du travail",
+     "Taïwan"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l08": {
+   "fr": {
+    "title": "Les acteurs de la production : des firmes multinationales aux États",
+    "theory": "Les firmes multinationales (FMN) organisent la production mondiale : elles implantent filiales et sous-traitants selon les coûts, les marchés et les compétences. Les États les attirent par des zones franches et des aides, les régions et les métropoles développent des pôles de compétitivité. Les consommateurs et les ONG pèsent aussi.",
+    "sample": "Shenzhen, zone économique spéciale créée en 1980, est passée d’un village de pêcheurs à une métropole de plus de 17 millions d’habitants.",
+    "worked": "Elle attire les FMN par ses avantages fiscaux et est devenue un centre mondial de l’électronique et de l’innovation.",
+    "exercises": [
+     "Qu’est-ce qu’une firme multinationale ?",
+     "Comment choisit-elle ses implantations ?",
+     "Qu’est-ce qu’une zone franche ?",
+     "Qu’est-ce qu’un pôle de compétitivité ?",
+     "Analyse l’exemple de Shenzhen."
+    ],
+    "test": [
+     "En quelle année est créée la zone de Shenzhen ?",
+     "Combien d’habitants compte Shenzhen ?",
+     "Dans quel secteur Shenzhen est-elle spécialisée ?",
+     "Comment appelle-t-on une zone à fiscalité avantageuse ?",
+     "Comment appelle-t-on une entreprise implantée dans plusieurs pays ?"
+    ],
+    "steps": [
+     "Identifie les acteurs.",
+     "Explique leurs stratégies.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "1980",
+     "plus de 17 millions",
+     "l’électronique",
+     "une zone franche",
+     "une firme multinationale"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l09": {
+   "fr": {
+    "title": "Les espaces de l’innovation",
+    "theory": "L’innovation se concentre dans des technopôles et des métropoles qui associent universités, laboratoires, entreprises et capitaux : Silicon Valley, Boston, Bangalore, Shenzhen, Paris-Saclay. La recherche et développement (R&D) est un facteur clé de compétitivité. Les pays les plus innovants investissent plus de 3 % de leur PIB en R&D.",
+    "sample": "Bangalore, en Inde, est surnommée la « Silicon Valley indienne » grâce à ses entreprises informatiques.",
+    "worked": "Elle illustre la montée des pays émergents dans les activités de haute technologie.",
+    "exercises": [
+     "Qu’est-ce qu’un technopôle ?",
+     "Cite cinq espaces de l’innovation.",
+     "Qu’est-ce que la R&D ?",
+     "Pourquoi la R&D est-elle importante ?",
+     "Analyse l’exemple de Bangalore."
+    ],
+    "test": [
+     "Quelle ville indienne est la Silicon Valley indienne ?",
+     "Quel technopôle se trouve au sud de Paris ?",
+     "Quelle part du PIB les pays innovants consacrent-ils à la R&D ?",
+     "Que signifie R&D ?",
+     "Quelle ville américaine abrite de grandes universités scientifiques ?"
+    ],
+    "steps": [
+     "Définis le technopôle.",
+     "Localise les espaces.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "Bangalore",
+     "Paris-Saclay",
+     "plus de 3 %",
+     "recherche et développement",
+     "Boston"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l10": {
+   "fr": {
+    "title": "La France : les espaces productifs et leurs mutations",
+    "theory": "Les espaces productifs français se recomposent : désindustrialisation des anciens bassins (Nord, Lorraine), essor des industries de pointe (aéronautique à Toulouse, nucléaire, pharmacie), agriculture performante et exportatrice, tertiarisation de l’économie. La réindustrialisation est aujourd’hui un objectif politique (plan France 2030).",
+    "sample": "Dans les Hauts-de-France, la « vallée de la batterie » accueille des usines géantes de batteries électriques.",
+    "worked": "Cette reconversion d’un ancien bassin industriel s’inscrit dans la transition vers la voiture électrique.",
+    "exercises": [
+     "Décris la désindustrialisation.",
+     "Cite trois industries de pointe françaises.",
+     "Qu’est-ce que la tertiarisation ?",
+     "Qu’est-ce que la réindustrialisation ?",
+     "Analyse la vallée de la batterie."
+    ],
+    "test": [
+     "Quelle région accueille la vallée de la batterie ?",
+     "Quel plan vise la réindustrialisation ?",
+     "Quelle ville est capitale de l’aéronautique ?",
+     "Quelle région a perdu ses mines de charbon ?",
+     "Quel type de voiture utilise ces batteries ?"
+    ],
+    "steps": [
+     "Décris les mutations.",
+     "Identifie les nouvelles activités.",
+     "Analyse une reconversion."
+    ],
+    "answers": [
+     "les Hauts-de-France",
+     "France 2030",
+     "Toulouse",
+     "le Nord",
+     "la voiture électrique"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l11": {
+   "fr": {
+    "title": "Les espaces productifs et les mobilités de travail",
+    "theory": "Les espaces productifs dépendent des mobilités : navettes quotidiennes vers les zones d’emploi, travailleurs frontaliers, logistique (entrepôts, plateformes). Le télétravail, développé depuis la crise sanitaire de 2020, modifie la localisation des actifs. Les zones logistiques se multiplient le long des autoroutes.",
+    "sample": "Près d’un quart des salariés français pratiquent le télétravail au moins un jour par semaine.",
+    "worked": "Cette évolution permet à certains actifs de s’installer plus loin des métropoles, dans des villes moyennes ou à la campagne.",
+    "exercises": [
+     "Quelles mobilités relient les espaces productifs ?",
+     "Qu’est-ce que la logistique ?",
+     "Comment le télétravail modifie-t-il les territoires ?",
+     "Où se multiplient les entrepôts ?",
+     "Pourquoi la crise de 2020 a-t-elle accéléré le télétravail ?"
+    ],
+    "test": [
+     "Quelle part des salariés pratique le télétravail ?",
+     "Depuis quelle crise s’est-il développé ?",
+     "Où s’installent les zones logistiques ?",
+     "Comment appelle-t-on les trajets domicile-travail ?",
+     "Le télétravail éloigne-t-il des métropoles ?"
+    ],
+    "steps": [
+     "Identifie les mobilités.",
+     "Analyse le télétravail.",
+     "Explique les effets territoriaux."
+    ],
+    "answers": [
+     "près d’un quart",
+     "la crise sanitaire de 2020",
+     "le long des autoroutes",
+     "des navettes",
+     "il le permet pour certains actifs"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l12": {
+   "fr": {
+    "title": "Méthode : construire une réponse à une question problématisée",
+    "theory": "La question problématisée demande une réponse argumentée et organisée. On analyse le sujet, on définit les termes, on dégage une problématique, on construit un plan en deux ou trois parties avec des exemples précis, puis on rédige une introduction et une conclusion. La production graphique peut compléter la réponse.",
+    "sample": "Sujet : « Comment les espaces productifs français s’adaptent-ils à la mondialisation ? »",
+    "worked": "Plan possible : I. Des mutations profondes ; II. Des espaces valorisés et des acteurs mobilisés.",
+    "exercises": [
+     "Analyse un sujet.",
+     "Définis les termes clés.",
+     "Formule une problématique.",
+     "Construis un plan détaillé.",
+     "Rédige une introduction."
+    ],
+    "test": [
+     "Que contient une introduction ?",
+     "Combien de parties pour le plan ?",
+     "Pourquoi donner des exemples précis ?",
+     "Que fait la conclusion ?",
+     "Peut-on ajouter un schéma ?"
+    ],
+    "steps": [
+     "D’abord : Analyse le sujet.",
+     "Ensuite : Construis le plan.",
+     "Pour finir : Rédige la réponse."
+    ],
+    "answers": [
+     "la présentation du sujet, la problématique et l’annonce du plan",
+     "deux ou trois",
+     "pour justifier les arguments",
+     "elle répond à la problématique",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l13": {
+   "fr": {
+    "title": "La fragmentation des espaces ruraux dans le monde",
+    "theory": "Les espaces ruraux ne sont pas seulement agricoles : ils sont multifonctionnels (production, résidence, loisirs, environnement). Dans le monde, ils sont très divers : agricultures intensives exportatrices, agricultures vivrières, espaces périurbains, espaces protégés. Ils se fragmentent entre espaces dynamiques et espaces en déprise.",
+    "sample": "Au Brésil, le front pionnier du soja progresse sur la forêt amazonienne et le Cerrado.",
+    "worked": "Ces exploitations géantes exportent vers la Chine, mais au prix de la déforestation et de conflits avec les populations autochtones.",
+    "exercises": [
+     "Qu’est-ce que la multifonctionnalité ?",
+     "Cite quatre types d’espaces ruraux.",
+     "Qu’est-ce qu’un front pionnier ?",
+     "Qu’est-ce que la déprise rurale ?",
+     "Analyse l’exemple du soja brésilien."
+    ],
+    "test": [
+     "Quelle culture progresse sur l’Amazonie ?",
+     "Vers quel pays est exporté le soja brésilien ?",
+     "Quelle savane brésilienne recule aussi ?",
+     "Comment appelle-t-on l’abandon des espaces ruraux ?",
+     "Comment appelle-t-on une zone de conquête agricole ?"
+    ],
+    "steps": [
+     "D’abord : Définis la notion.",
+     "Décris la diversité.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "le soja",
+     "la Chine",
+     "le Cerrado",
+     "la déprise",
+     "un front pionnier"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l14": {
+   "fr": {
+    "title": "Des espaces ruraux en transformation",
+    "theory": "Les espaces ruraux se transforment : mécanisation, concentration des exploitations, agriculture biologique, circuits courts, néoruraux venus des villes, tourisme vert, énergies renouvelables (éoliennes, méthaniseurs). Ces évolutions créent des conflits d’usage entre agriculteurs, résidents, touristes et défenseurs de l’environnement.",
+    "sample": "L’implantation d’éoliennes dans les campagnes françaises suscite souvent des oppositions locales.",
+    "worked": "Ce conflit d’usage oppose production d’énergie renouvelable et préservation des paysages.",
+    "exercises": [
+     "Cite cinq transformations des espaces ruraux.",
+     "Qu’est-ce qu’un néorural ?",
+     "Qu’est-ce qu’un circuit court ?",
+     "Qu’est-ce qu’un conflit d’usage ?",
+     "Analyse le débat sur les éoliennes."
+    ],
+    "test": [
+     "Comment appelle-t-on un citadin installé à la campagne ?",
+     "Quelle énergie suscite des oppositions dans les campagnes ?",
+     "Quel équipement produit du biogaz ?",
+     "Comment appelle-t-on la vente sans intermédiaire ?",
+     "Quel tourisme se développe à la campagne ?"
+    ],
+    "steps": [
+     "Identifie les transformations.",
+     "Explique les conflits.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "un néorural",
+     "l’éolien",
+     "un méthaniseur",
+     "un circuit court",
+     "le tourisme vert"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l15": {
+   "fr": {
+    "title": "La France : des espaces ruraux en mutation",
+    "theory": "Les espaces ruraux français couvrent environ 90 % du territoire et accueillent un tiers de la population. Certains gagnent des habitants (périurbain, littoral, montagnes touristiques), d’autres en perdent (diagonale des faibles densités). L’agriculture française, première de l’UE, se modernise mais le nombre d’agriculteurs diminue fortement.",
+    "sample": "La France compte moins de 400 000 exploitations agricoles, contre plus d’un million en 1988.",
+    "worked": "Cette baisse s’explique par la concentration et la mécanisation ; le renouvellement des agriculteurs est un défi.",
+    "exercises": [
+     "Quelle part du territoire est rurale ?",
+     "Quelle part de la population y vit ?",
+     "Quels espaces ruraux gagnent des habitants ?",
+     "Lesquels en perdent ?",
+     "Pourquoi le nombre d’exploitations diminue-t-il ?"
+    ],
+    "test": [
+     "Combien d’exploitations agricoles compte la France ?",
+     "Combien en comptait-elle en 1988 ?",
+     "Quelle fraction du sol français est classée rurale ?",
+     "Quel rang a l’agriculture française dans l’UE ?",
+     "Quel défi pose le vieillissement des agriculteurs ?"
+    ],
+    "steps": [
+     "D’abord : Mesure la ruralité.",
+     "Compare les dynamiques.",
+     "Analyse l’agriculture."
+    ],
+    "answers": [
+     "moins de 400 000",
+     "plus d’un million",
+     "environ 90 %",
+     "la première",
+     "le renouvellement des générations"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l16": {
+   "fr": {
+    "title": "Les politiques des espaces ruraux",
+    "theory": "Les espaces ruraux bénéficient de politiques publiques : la politique agricole commune (PAC) de l’UE, l’Agenda rural (2019), les zones de revitalisation rurale (ZRR, devenues France ruralités revitalisation), les parcs naturels régionaux. Elles visent à maintenir services, emplois et population tout en protégeant l’environnement.",
+    "sample": "La PAC représente environ 9 milliards d’euros par an pour l’agriculture française.",
+    "worked": "Ces aides soutiennent les revenus agricoles, mais leur répartition, favorable aux grandes exploitations, fait débat.",
+    "exercises": [
+     "Qu’est-ce que la PAC ?",
+     "Qu’est-ce que l’Agenda rural ?",
+     "Qu’est-ce qu’une ZRR ?",
+     "Quel est le rôle des parcs naturels régionaux ?",
+     "Pourquoi la PAC fait-elle débat ?"
+    ],
+    "test": [
+     "Combien la PAC verse-t-elle chaque année à la France ?",
+     "En quelle année est lancé l’Agenda rural ?",
+     "Que signifie le sigle PAC ?",
+     "Quel dispositif a remplacé les ZRR ?",
+     "Quelles exploitations profitent le plus de la PAC ?"
+    ],
+    "steps": [
+     "Présente les politiques.",
+     "Évalue leurs effets.",
+     "Pour finir : Analyse un débat."
+    ],
+    "answers": [
+     "environ 9 milliards d’euros",
+     "2019",
+     "politique agricole commune",
+     "France ruralités revitalisation",
+     "les grandes exploitations"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l17": {
+   "fr": {
+    "title": "Étude de cas : un espace rural multifonctionnel",
+    "theory": "Le parc naturel régional du Vercors, entre Grenoble et Valence, illustre la multifonctionnalité : élevage et fromage (bleu du Vercors), forêt, tourisme (ski de fond, randonnée, spéléologie), résidence de périurbains grenoblois, protection de la nature (réserve naturelle des Hauts-Plateaux).",
+    "sample": "La réserve des Hauts-Plateaux du Vercors, d’environ 17 000 hectares, est la plus grande réserve naturelle terrestre de France métropolitaine.",
+    "worked": "La coexistence entre éleveurs, touristes, résidents et protection de la faune (loup) suscite des tensions.",
+    "exercises": [
+     "Situe le Vercors.",
+     "Cite ses fonctions.",
+     "Qu’est-ce qu’un parc naturel régional ?",
+     "Quelles tensions existent ?",
+     "Pourquoi le Vercors attire-t-il les Grenoblois ?"
+    ],
+    "test": [
+     "Entre quelles villes se trouve le Vercors ?",
+     "Quel fromage y est produit ?",
+     "Quelle est la superficie de la réserve des Hauts-Plateaux ?",
+     "Quel prédateur suscite des tensions avec les éleveurs ?",
+     "Quelle pratique de ski s’y pratique ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’espace.",
+     "Identifie les fonctions.",
+     "Analyse les tensions."
+    ],
+    "answers": [
+     "Grenoble et Valence",
+     "le bleu du Vercors",
+     "environ 17 000 hectares",
+     "le loup",
+     "le ski de fond"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l18": {
+   "fr": {
+    "title": "Méthode : réaliser un schéma d’un espace rural",
+    "theory": "Le schéma d’un espace rural multifonctionnel représente les fonctions (agricole, résidentielle, touristique, environnementale), les dynamiques (croissance, déprise), les axes de communication et les influences urbaines. On utilise des figurés simples et une légende organisée selon les fonctions.",
+    "sample": "Schéma du Vercors : massif au centre, flèches d’influence venant de Grenoble, pictogrammes pour le ski et l’élevage.",
+    "worked": "Le schéma montre un espace rural attractif, sous influence urbaine et protégé.",
+    "exercises": [
+     "Identifie les fonctions à représenter.",
+     "Choisis un figuré par fonction.",
+     "Représente l’influence urbaine.",
+     "Représente les espaces protégés.",
+     "Rédige un titre."
+    ],
+    "test": [
+     "Comment représenter une influence urbaine ?",
+     "Comment représenter une fonction touristique ?",
+     "Comment organiser la légende ?",
+     "Que montre le titre ?",
+     "Le schéma doit-il être simple ?"
+    ],
+    "steps": [
+     "Identifie les fonctions.",
+     "Choisis les figurés.",
+     "Organise la légende."
+    ],
+    "answers": [
+     "par une flèche",
+     "par un pictogramme",
+     "selon les fonctions",
+     "l’idée principale",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l19": {
+   "fr": {
+    "title": "La Chine, une puissance démographique et économique",
+    "theory": "La Chine compte environ 1,4 milliard d’habitants. Depuis les réformes de Deng Xiaoping (1978), elle est devenue l’atelier du monde puis la deuxième économie mondiale. Elle est le premier exportateur mondial et investit massivement à l’étranger (nouvelles routes de la soie, lancées en 2013).",
+    "sample": "Les nouvelles routes de la soie financent ports, voies ferrées et routes dans plus de 140 pays.",
+    "worked": "Ce projet renforce l’influence chinoise mais endette certains pays partenaires.",
+    "exercises": [
+     "Combien d’habitants compte la Chine ?",
+     "Que se passe-t-il en 1978 ?",
+     "Pourquoi parle-t-on d’atelier du monde ?",
+     "Quel rang a l’économie chinoise ?",
+     "Que sont les nouvelles routes de la soie ?"
+    ],
+    "test": [
+     "Qui lance les réformes de 1978 ?",
+     "En quelle année sont lancées les nouvelles routes de la soie ?",
+     "Combien de pays participent ?",
+     "Quel est le rang de l’économie chinoise ?",
+     "La Chine est-elle le premier exportateur mondial ?"
+    ],
+    "steps": [
+     "Présente la puissance.",
+     "Retrace son émergence.",
+     "Pour finir : Analyse un projet."
+    ],
+    "answers": [
+     "Deng Xiaoping",
+     "2013",
+     "plus de 140",
+     "la deuxième",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l20": {
+   "fr": {
+    "title": "Une urbanisation rapide et des métropoles géantes",
+    "theory": "La Chine est passée de 20 % d’urbains en 1980 à plus de 65 % aujourd’hui. Des centaines de millions de ruraux ont migré vers les villes (mingong). Les métropoles littorales (Shanghai, Pékin, Canton, Shenzhen) concentrent richesses et fonctions. Le système du hukou limite les droits des migrants en ville.",
+    "sample": "Shanghai, avec plus de 24 millions d’habitants, possède le premier port du monde et le quartier d’affaires de Pudong.",
+    "worked": "Elle symbolise l’ouverture de la Chine à la mondialisation et sa puissance financière.",
+    "exercises": [
+     "Décris l’urbanisation chinoise.",
+     "Qui sont les mingong ?",
+     "Qu’est-ce que le hukou ?",
+     "Cite quatre métropoles littorales.",
+     "Analyse l’exemple de Shanghai."
+    ],
+    "test": [
+     "Quel taux d’urbanisation en Chine aujourd’hui ?",
+     "Comment appelle-t-on les travailleurs migrants chinois ?",
+     "Quel système d’enregistrement limite leurs droits ?",
+     "Quel quartier d’affaires se trouve à Shanghai ?",
+     "Combien d’habitants compte Shanghai ?"
+    ],
+    "steps": [
+     "Mesure l’urbanisation.",
+     "Explique les migrations.",
+     "Analyse une métropole."
+    ],
+    "answers": [
+     "plus de 65 %",
+     "les mingong",
+     "le hukou",
+     "Pudong",
+     "plus de 24 millions"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l21": {
+   "fr": {
+    "title": "Des inégalités territoriales fortes",
+    "theory": "Le territoire chinois est inégal : les provinces littorales de l’Est sont riches et ouvertes sur le monde ; le Centre et l’Ouest sont plus ruraux et pauvres. Les écarts entre villes et campagnes sont importants. Le pouvoir mène une politique de développement de l’Ouest (lancée en 2000) pour réduire ces inégalités.",
+    "sample": "Le PIB par habitant de Pékin est plus de trois fois supérieur à celui de la province du Gansu.",
+    "worked": "Cet écart illustre l’opposition entre une Chine littorale riche et une Chine intérieure en retard.",
+    "exercises": [
+     "Décris l’opposition Est-Ouest.",
+     "Quelles inégalités entre villes et campagnes ?",
+     "Qu’est-ce que la politique de développement de l’Ouest ?",
+     "Compare Pékin et le Gansu.",
+     "Pourquoi le littoral est-il plus riche ?"
+    ],
+    "test": [
+     "En quelle année est lancée la politique de développement de l’Ouest ?",
+     "Quelle province intérieure est pauvre ?",
+     "Quel écart de PIB par habitant avec Pékin ?",
+     "Quelle partie du pays est la plus riche ?",
+     "Les campagnes sont-elles plus pauvres que les villes ?"
+    ],
+    "steps": [
+     "Décris les inégalités.",
+     "Présente les politiques.",
+     "Pour finir : Analyse un exemple."
+    ],
+    "answers": [
+     "2000",
+     "le Gansu",
+     "plus de trois fois",
+     "l’Est littoral",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l22": {
+   "fr": {
+    "title": "Des défis environnementaux majeurs",
+    "theory": "La croissance chinoise a provoqué de graves problèmes environnementaux : pollution de l’air (charbon), pollution des eaux et des sols, désertification au nord, pénurie d’eau. La Chine est le premier émetteur de CO₂. Elle investit aussi massivement dans les renouvelables et vise la neutralité carbone en 2060.",
+    "sample": "Le barrage des Trois-Gorges, sur le Yangzi, est la plus grande centrale hydroélectrique du monde.",
+    "worked": "Il produit une électricité sans charbon, mais a déplacé plus d’un million de personnes et bouleversé l’écosystème.",
+    "exercises": [
+     "Cite quatre problèmes environnementaux.",
+     "Pourquoi l’air est-il pollué ?",
+     "Quel rang a la Chine pour les émissions de CO₂ ?",
+     "Quel objectif climatique vise-t-elle ?",
+     "Analyse le barrage des Trois-Gorges."
+    ],
+    "test": [
+     "Sur quel fleuve se trouve le barrage des Trois-Gorges ?",
+     "Combien de personnes a-t-il déplacées ?",
+     "En quelle année la Chine vise-t-elle la neutralité carbone ?",
+     "Quelle source d’énergie pollue l’air chinois ?",
+     "Quel est le premier émetteur de CO₂ ?"
+    ],
+    "steps": [
+     "Identifie les problèmes.",
+     "Présente les réponses.",
+     "Analyse un aménagement."
+    ],
+    "answers": [
+     "le Yangzi",
+     "plus d’un million",
+     "2060",
+     "le charbon",
+     "la Chine"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l23": {
+   "fr": {
+    "title": "La Chine dans la mondialisation : des espaces recomposés",
+    "theory": "L’ouverture de la Chine a recomposé son territoire : zones économiques spéciales (1980), villes côtières ouvertes, façade maritime parmi les plus actives du monde, investissements dans l’intérieur (Chongqing, Chengdu). La Chine passe d’une économie d’assemblage à une économie d’innovation (5G, voitures électriques, intelligence artificielle).",
+    "sample": "Le delta de la rivière des Perles (Canton, Shenzhen, Hong Kong) forme la Greater Bay Area, plus de 85 millions d’habitants.",
+    "worked": "Cette région est l’un des plus grands pôles industriels et technologiques du monde.",
+    "exercises": [
+     "Qu’est-ce qu’une zone économique spéciale ?",
+     "Décris la façade maritime chinoise.",
+     "Pourquoi la Chine investit-elle dans l’intérieur ?",
+     "Comment passe-t-elle à l’innovation ?",
+     "Analyse la Greater Bay Area."
+    ],
+    "test": [
+     "Quelles villes forment la Greater Bay Area ?",
+     "Quelle population rassemble la Greater Bay Area ?",
+     "Quelle métropole intérieure se développe sur le Yangzi ?",
+     "Dans quel secteur automobile la Chine est-elle leader ?",
+     "Quel delta accueille la Greater Bay Area ?"
+    ],
+    "steps": [
+     "Décris les recompositions.",
+     "Explique la montée en gamme.",
+     "Pour finir : Analyse une région."
+    ],
+    "answers": [
+     "Canton, Shenzhen et Hong Kong",
+     "plus de 85 millions",
+     "Chongqing",
+     "les voitures électriques",
+     "le delta de la rivière des Perles"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l24": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis de la Chine",
+    "theory": "Le croquis des recompositions spatiales de la Chine représente la façade littorale et ses métropoles, les zones économiques spéciales, les inégalités Est-Ouest, les flux (migrations internes, exportations) et les défis environnementaux. La légende est organisée en trois parties.",
+    "sample": "Légende : 1. Une Chine littorale intégrée à la mondialisation ; 2. Une Chine intérieure en rattrapage ; 3. Des défis environnementaux.",
+    "worked": "Le croquis montre la recomposition d’un territoire inégal, tourné vers le Pacifique.",
+    "exercises": [
+     "Liste les éléments du croquis chinois.",
+     "Représente la façade littorale.",
+     "Représente les migrations internes.",
+     "Représente les espaces en retard.",
+     "Rédige un titre pour la Chine."
+    ],
+    "test": [
+     "Comment représenter la façade maritime ?",
+     "Comment représenter les migrations internes ?",
+     "Quel figuré pour une ZES ?",
+     "Quelle partie de la Chine est en rattrapage ?",
+     "Combien de parties a la légende ?"
+    ],
+    "steps": [
+     "D’abord : Liste les éléments.",
+     "Choisis les figurés.",
+     "Organise la légende."
+    ],
+    "answers": [
+     "par un trait épais le long de la côte",
+     "par des flèches de l’intérieur vers la côte",
+     "un point ou un carré",
+     "l’intérieur",
+     "trois"
+    ]
+   }
+  }
+ }
+}
