@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M2",
+ "version": "b7eff11f1bb125cec4e0c85e61d047776b7c8505a346878bc42b23e6c2b40d0d",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 254/2012): Tecnologia e informatica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Informatica · Classe seconda secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Sistemi e software",
+   "keys": [
+    "eu-year-it-lower-m2-l01",
+    "eu-year-it-lower-m2-l02",
+    "eu-year-it-lower-m2-l03",
+    "eu-year-it-lower-m2-l04",
+    "eu-year-it-lower-m2-l05",
+    "eu-year-it-lower-m2-l06",
+    "eu-year-it-lower-m2-l07",
+    "eu-year-it-lower-m2-l08"
+   ]
+  },
+  {
+   "title": "Programmazione e algoritmi",
+   "keys": [
+    "eu-year-it-lower-m2-l09",
+    "eu-year-it-lower-m2-l10",
+    "eu-year-it-lower-m2-l11",
+    "eu-year-it-lower-m2-l12",
+    "eu-year-it-lower-m2-l13",
+    "eu-year-it-lower-m2-l14",
+    "eu-year-it-lower-m2-l15",
+    "eu-year-it-lower-m2-l16"
+   ]
+  },
+  {
+   "title": "Dati, reti e sicurezza",
+   "keys": [
+    "eu-year-it-lower-m2-l17",
+    "eu-year-it-lower-m2-l18",
+    "eu-year-it-lower-m2-l19",
+    "eu-year-it-lower-m2-l20",
+    "eu-year-it-lower-m2-l21",
+    "eu-year-it-lower-m2-l22",
+    "eu-year-it-lower-m2-l23",
+    "eu-year-it-lower-m2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m2-l01": {
+   "it": {
+    "title": "L’architettura dei calcolatori",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di l’architettura dei calcolatori aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di l’architettura dei calcolatori. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’architettura dei calcolatori e come si usa nel contesto della informatica. (L’architettura dei calcolatori)",
+     "Quali sono le due caratteristiche principali di L’architettura dei calcolatori che si devono ricordare? (L’architettura dei calcolatori)",
+     "Cita un esempio concreto di L’architettura dei calcolatori nella vita quotidiana o nel computer. (L’architettura dei calcolatori)",
+     "Perché L’architettura dei calcolatori è importante nello studio dell’informatica? Rispondi in una frase. (L’architettura dei calcolatori)",
+     "Indica con quali parole chiave si può descrivere L’architettura dei calcolatori e il suo ruolo. (L’architettura dei calcolatori)"
+    ],
+    "test": [
+     "Cosa si intende per L’architettura dei calcolatori nel linguaggio dell’informatica? (L’architettura dei calcolatori)",
+     "Quale frase definisce correttamente L’architettura dei calcolatori tra le seguenti? (L’architettura dei calcolatori)",
+     "Come si applica L’architettura dei calcolatori in un esempio concreto di calcolo o di dato? (L’architettura dei calcolatori)",
+     "Quale passaggio è essenziale quando si lavora con L’architettura dei calcolatori? (L’architettura dei calcolatori)",
+     "Racconta in due battute il motivo per cui L’architettura dei calcolatori ha un ruolo centrale. (L’architettura dei calcolatori)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’architettura dei calcolatori e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di L’architettura dei calcolatori al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’architettura dei calcolatori.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’architettura dei calcolatori e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su L’architettura dei calcolatori",
+     "concetto chiave di L’architettura dei calcolatori",
+     "esempio di L’architettura dei calcolatori",
+     "importanza di L’architettura dei calcolatori",
+     "verifica di L’architettura dei calcolatori"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l02": {
+   "it": {
+    "title": "Il processore e le unità",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di il processore e le unità aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il processore e le unità. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il processore e le unità e come si usa nel contesto della informatica. (Il processore e le unità)",
+     "Quali sono le due caratteristiche principali di Il processore e le unità che si devono ricordare? (Il processore e le unità)",
+     "Cita un esempio concreto di Il processore e le unità nella vita quotidiana o nel computer. (Il processore e le unità)",
+     "Perché Il processore e le unità è importante nello studio dell’informatica? Rispondi in una frase. (Il processore e le unità)",
+     "Indica con quali parole chiave si può descrivere Il processore e le unità e il suo ruolo. (Il processore e le unità)"
+    ],
+    "test": [
+     "Cosa si intende per Il processore e le unità nel linguaggio dell’informatica? (Il processore e le unità)",
+     "Quale frase definisce correttamente Il processore e le unità tra le seguenti? (Il processore e le unità)",
+     "Come si applica Il processore e le unità in un esempio concreto di calcolo o di dato? (Il processore e le unità)",
+     "Quale passaggio è essenziale quando si lavora con Il processore e le unità? (Il processore e le unità)",
+     "Racconta in due battute il motivo per cui Il processore e le unità ha un ruolo centrale. (Il processore e le unità)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il processore e le unità e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il processore e le unità al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il processore e le unità.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il processore e le unità e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il processore e le unità",
+     "concetto chiave di Il processore e le unità",
+     "esempio di Il processore e le unità",
+     "importanza di Il processore e le unità",
+     "verifica di Il processore e le unità"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l03": {
+   "it": {
+    "title": "La memoria cache",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la memoria cache aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la memoria cache. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La memoria cache e come si usa nel contesto della informatica. (La memoria cache)",
+     "Quali sono le due caratteristiche principali di La memoria cache che si devono ricordare? (La memoria cache)",
+     "Cita un esempio concreto di La memoria cache nella vita quotidiana o nel computer. (La memoria cache)",
+     "Perché La memoria cache è importante nello studio dell’informatica? Rispondi in una frase. (La memoria cache)",
+     "Indica con quali parole chiave si può descrivere La memoria cache e il suo ruolo. (La memoria cache)"
+    ],
+    "test": [
+     "Cosa si intende per La memoria cache nel linguaggio dell’informatica? (La memoria cache)",
+     "Quale frase definisce correttamente La memoria cache tra le seguenti? (La memoria cache)",
+     "Come si applica La memoria cache in un esempio concreto di calcolo o di dato? (La memoria cache)",
+     "Quale passaggio è essenziale quando si lavora con La memoria cache? (La memoria cache)",
+     "Racconta in due battute il motivo per cui La memoria cache ha un ruolo centrale. (La memoria cache)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La memoria cache e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La memoria cache al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La memoria cache.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La memoria cache e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La memoria cache",
+     "concetto chiave di La memoria cache",
+     "esempio di La memoria cache",
+     "importanza di La memoria cache",
+     "verifica di La memoria cache"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l04": {
+   "it": {
+    "title": "Il sistema operativo",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di il sistema operativo aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il sistema operativo. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema operativo e come si usa nel contesto della informatica. (Il sistema operativo)",
+     "Quali sono le due caratteristiche principali di Il sistema operativo che si devono ricordare? (Il sistema operativo)",
+     "Cita un esempio concreto di Il sistema operativo nella vita quotidiana o nel computer. (Il sistema operativo)",
+     "Perché Il sistema operativo è importante nello studio dell’informatica? Rispondi in una frase. (Il sistema operativo)",
+     "Indica con quali parole chiave si può descrivere Il sistema operativo e il suo ruolo. (Il sistema operativo)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema operativo nel linguaggio dell’informatica? (Il sistema operativo)",
+     "Quale frase definisce correttamente Il sistema operativo tra le seguenti? (Il sistema operativo)",
+     "Come si applica Il sistema operativo in un esempio concreto di calcolo o di dato? (Il sistema operativo)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema operativo? (Il sistema operativo)",
+     "Racconta in due battute il motivo per cui Il sistema operativo ha un ruolo centrale. (Il sistema operativo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema operativo e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il sistema operativo al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema operativo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema operativo e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il sistema operativo",
+     "concetto chiave di Il sistema operativo",
+     "esempio di Il sistema operativo",
+     "importanza di Il sistema operativo",
+     "verifica di Il sistema operativo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l05": {
+   "it": {
+    "title": "I processi e la scheduling",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i processi e la scheduling aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i processi e la scheduling. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I processi e la scheduling e come si usa nel contesto della informatica. (I processi e la scheduling)",
+     "Quali sono le due caratteristiche principali di I processi e la scheduling che si devono ricordare? (I processi e la scheduling)",
+     "Cita un esempio concreto di I processi e la scheduling nella vita quotidiana o nel computer. (I processi e la scheduling)",
+     "Perché I processi e la scheduling è importante nello studio dell’informatica? Rispondi in una frase. (I processi e la scheduling)",
+     "Indica con quali parole chiave si può descrivere I processi e la scheduling e il suo ruolo. (I processi e la scheduling)"
+    ],
+    "test": [
+     "Cosa si intende per I processi e la scheduling nel linguaggio dell’informatica? (I processi e la scheduling)",
+     "Quale frase definisce correttamente I processi e la scheduling tra le seguenti? (I processi e la scheduling)",
+     "Come si applica I processi e la scheduling in un esempio concreto di calcolo o di dato? (I processi e la scheduling)",
+     "Quale passaggio è essenziale quando si lavora con I processi e la scheduling? (I processi e la scheduling)",
+     "Racconta in due battute il motivo per cui I processi e la scheduling ha un ruolo centrale. (I processi e la scheduling)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I processi e la scheduling e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I processi e la scheduling al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I processi e la scheduling.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I processi e la scheduling e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I processi e la scheduling",
+     "concetto chiave di I processi e la scheduling",
+     "esempio di I processi e la scheduling",
+     "importanza di I processi e la scheduling",
+     "verifica di I processi e la scheduling"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l06": {
+   "it": {
+    "title": "I file system",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i file system aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i file system. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I file system e come si usa nel contesto della informatica. (I file system)",
+     "Quali sono le due caratteristiche principali di I file system che si devono ricordare? (I file system)",
+     "Cita un esempio concreto di I file system nella vita quotidiana o nel computer. (I file system)",
+     "Perché I file system è importante nello studio dell’informatica? Rispondi in una frase. (I file system)",
+     "Indica con quali parole chiave si può descrivere I file system e il suo ruolo. (I file system)"
+    ],
+    "test": [
+     "Cosa si intende per I file system nel linguaggio dell’informatica? (I file system)",
+     "Quale frase definisce correttamente I file system tra le seguenti? (I file system)",
+     "Come si applica I file system in un esempio concreto di calcolo o di dato? (I file system)",
+     "Quale passaggio è essenziale quando si lavora con I file system? (I file system)",
+     "Racconta in due battute il motivo per cui I file system ha un ruolo centrale. (I file system)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I file system e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I file system al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I file system.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I file system e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I file system",
+     "concetto chiave di I file system",
+     "esempio di I file system",
+     "importanza di I file system",
+     "verifica di I file system"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l07": {
+   "it": {
+    "title": "I driver e le librerie",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i driver e le librerie aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i driver e le librerie. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I driver e le librerie e come si usa nel contesto della informatica. (I driver e le librerie)",
+     "Quali sono le due caratteristiche principali di I driver e le librerie che si devono ricordare? (I driver e le librerie)",
+     "Cita un esempio concreto di I driver e le librerie nella vita quotidiana o nel computer. (I driver e le librerie)",
+     "Perché I driver e le librerie è importante nello studio dell’informatica? Rispondi in una frase. (I driver e le librerie)",
+     "Indica con quali parole chiave si può descrivere I driver e le librerie e il suo ruolo. (I driver e le librerie)"
+    ],
+    "test": [
+     "Cosa si intende per I driver e le librerie nel linguaggio dell’informatica? (I driver e le librerie)",
+     "Quale frase definisce correttamente I driver e le librerie tra le seguenti? (I driver e le librerie)",
+     "Come si applica I driver e le librerie in un esempio concreto di calcolo o di dato? (I driver e le librerie)",
+     "Quale passaggio è essenziale quando si lavora con I driver e le librerie? (I driver e le librerie)",
+     "Racconta in due battute il motivo per cui I driver e le librerie ha un ruolo centrale. (I driver e le librerie)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I driver e le librerie e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I driver e le librerie al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I driver e le librerie.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I driver e le librerie e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I driver e le librerie",
+     "concetto chiave di I driver e le librerie",
+     "esempio di I driver e le librerie",
+     "importanza di I driver e le librerie",
+     "verifica di I driver e le librerie"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l08": {
+   "it": {
+    "title": "Il software e gli interventi",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di il software e gli interventi aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il software e gli interventi. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il software e gli interventi e come si usa nel contesto della informatica. (Il software e gli interventi)",
+     "Quali sono le due caratteristiche principali di Il software e gli interventi che si devono ricordare? (Il software e gli interventi)",
+     "Cita un esempio concreto di Il software e gli interventi nella vita quotidiana o nel computer. (Il software e gli interventi)",
+     "Perché Il software e gli interventi è importante nello studio dell’informatica? Rispondi in una frase. (Il software e gli interventi)",
+     "Indica con quali parole chiave si può descrivere Il software e gli interventi e il suo ruolo. (Il software e gli interventi)"
+    ],
+    "test": [
+     "Cosa si intende per Il software e gli interventi nel linguaggio dell’informatica? (Il software e gli interventi)",
+     "Quale frase definisce correttamente Il software e gli interventi tra le seguenti? (Il software e gli interventi)",
+     "Come si applica Il software e gli interventi in un esempio concreto di calcolo o di dato? (Il software e gli interventi)",
+     "Quale passaggio è essenziale quando si lavora con Il software e gli interventi? (Il software e gli interventi)",
+     "Racconta in due battute il motivo per cui Il software e gli interventi ha un ruolo centrale. (Il software e gli interventi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il software e gli interventi e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il software e gli interventi al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il software e gli interventi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il software e gli interventi e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il software e gli interventi",
+     "concetto chiave di Il software e gli interventi",
+     "esempio di Il software e gli interventi",
+     "importanza di Il software e gli interventi",
+     "verifica di Il software e gli interventi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l09": {
+   "it": {
+    "title": "Le variabili e le costanti",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di le variabili e le costanti aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le variabili e le costanti. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le variabili e le costanti e come si usa nel contesto della informatica. (Le variabili e le costanti)",
+     "Quali sono le due caratteristiche principali di Le variabili e le costanti che si devono ricordare? (Le variabili e le costanti)",
+     "Cita un esempio concreto di Le variabili e le costanti nella vita quotidiana o nel computer. (Le variabili e le costanti)",
+     "Perché Le variabili e le costanti è importante nello studio dell’informatica? Rispondi in una frase. (Le variabili e le costanti)",
+     "Indica con quali parole chiave si può descrivere Le variabili e le costanti e il suo ruolo. (Le variabili e le costanti)"
+    ],
+    "test": [
+     "Cosa si intende per Le variabili e le costanti nel linguaggio dell’informatica? (Le variabili e le costanti)",
+     "Quale frase definisce correttamente Le variabili e le costanti tra le seguenti? (Le variabili e le costanti)",
+     "Come si applica Le variabili e le costanti in un esempio concreto di calcolo o di dato? (Le variabili e le costanti)",
+     "Quale passaggio è essenziale quando si lavora con Le variabili e le costanti? (Le variabili e le costanti)",
+     "Racconta in due battute il motivo per cui Le variabili e le costanti ha un ruolo centrale. (Le variabili e le costanti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le variabili e le costanti e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le variabili e le costanti al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le variabili e le costanti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le variabili e le costanti e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le variabili e le costanti",
+     "concetto chiave di Le variabili e le costanti",
+     "esempio di Le variabili e le costanti",
+     "importanza di Le variabili e le costanti",
+     "verifica di Le variabili e le costanti"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l10": {
+   "it": {
+    "title": "Le condizioni e i branch",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di le condizioni e i branch aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le condizioni e i branch. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le condizioni e i branch e come si usa nel contesto della informatica. (Le condizioni e i branch)",
+     "Quali sono le due caratteristiche principali di Le condizioni e i branch che si devono ricordare? (Le condizioni e i branch)",
+     "Cita un esempio concreto di Le condizioni e i branch nella vita quotidiana o nel computer. (Le condizioni e i branch)",
+     "Perché Le condizioni e i branch è importante nello studio dell’informatica? Rispondi in una frase. (Le condizioni e i branch)",
+     "Indica con quali parole chiave si può descrivere Le condizioni e i branch e il suo ruolo. (Le condizioni e i branch)"
+    ],
+    "test": [
+     "Cosa si intende per Le condizioni e i branch nel linguaggio dell’informatica? (Le condizioni e i branch)",
+     "Quale frase definisce correttamente Le condizioni e i branch tra le seguenti? (Le condizioni e i branch)",
+     "Come si applica Le condizioni e i branch in un esempio concreto di calcolo o di dato? (Le condizioni e i branch)",
+     "Quale passaggio è essenziale quando si lavora con Le condizioni e i branch? (Le condizioni e i branch)",
+     "Racconta in due battute il motivo per cui Le condizioni e i branch ha un ruolo centrale. (Le condizioni e i branch)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le condizioni e i branch e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le condizioni e i branch al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le condizioni e i branch.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le condizioni e i branch e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le condizioni e i branch",
+     "concetto chiave di Le condizioni e i branch",
+     "esempio di Le condizioni e i branch",
+     "importanza di Le condizioni e i branch",
+     "verifica di Le condizioni e i branch"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l11": {
+   "it": {
+    "title": "I cicli for e while",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i cicli for e while aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i cicli for e while. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I cicli for e while e come si usa nel contesto della informatica. (I cicli for e while)",
+     "Quali sono le due caratteristiche principali di I cicli for e while che si devono ricordare? (I cicli for e while)",
+     "Cita un esempio concreto di I cicli for e while nella vita quotidiana o nel computer. (I cicli for e while)",
+     "Perché I cicli for e while è importante nello studio dell’informatica? Rispondi in una frase. (I cicli for e while)",
+     "Indica con quali parole chiave si può descrivere I cicli for e while e il suo ruolo. (I cicli for e while)"
+    ],
+    "test": [
+     "Cosa si intende per I cicli for e while nel linguaggio dell’informatica? (I cicli for e while)",
+     "Quale frase definisce correttamente I cicli for e while tra le seguenti? (I cicli for e while)",
+     "Come si applica I cicli for e while in un esempio concreto di calcolo o di dato? (I cicli for e while)",
+     "Quale passaggio è essenziale quando si lavora con I cicli for e while? (I cicli for e while)",
+     "Racconta in due battute il motivo per cui I cicli for e while ha un ruolo centrale. (I cicli for e while)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I cicli for e while e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I cicli for e while al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I cicli for e while.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I cicli for e while e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I cicli for e while",
+     "concetto chiave di I cicli for e while",
+     "esempio di I cicli for e while",
+     "importanza di I cicli for e while",
+     "verifica di I cicli for e while"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l12": {
+   "it": {
+    "title": "Le funzioni e i parametri",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di le funzioni e i parametri aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le funzioni e i parametri. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le funzioni e i parametri e come si usa nel contesto della informatica. (Le funzioni e i parametri)",
+     "Quali sono le due caratteristiche principali di Le funzioni e i parametri che si devono ricordare? (Le funzioni e i parametri)",
+     "Cita un esempio concreto di Le funzioni e i parametri nella vita quotidiana o nel computer. (Le funzioni e i parametri)",
+     "Perché Le funzioni e i parametri è importante nello studio dell’informatica? Rispondi in una frase. (Le funzioni e i parametri)",
+     "Indica con quali parole chiave si può descrivere Le funzioni e i parametri e il suo ruolo. (Le funzioni e i parametri)"
+    ],
+    "test": [
+     "Cosa si intende per Le funzioni e i parametri nel linguaggio dell’informatica? (Le funzioni e i parametri)",
+     "Quale frase definisce correttamente Le funzioni e i parametri tra le seguenti? (Le funzioni e i parametri)",
+     "Come si applica Le funzioni e i parametri in un esempio concreto di calcolo o di dato? (Le funzioni e i parametri)",
+     "Quale passaggio è essenziale quando si lavora con Le funzioni e i parametri? (Le funzioni e i parametri)",
+     "Racconta in due battute il motivo per cui Le funzioni e i parametri ha un ruolo centrale. (Le funzioni e i parametri)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le funzioni e i parametri e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le funzioni e i parametri al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le funzioni e i parametri.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le funzioni e i parametri e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le funzioni e i parametri",
+     "concetto chiave di Le funzioni e i parametri",
+     "esempio di Le funzioni e i parametri",
+     "importanza di Le funzioni e i parametri",
+     "verifica di Le funzioni e i parametri"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l13": {
+   "it": {
+    "title": "Gli array e le matrici",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di gli array e le matrici aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di gli array e le matrici. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Gli array e le matrici e come si usa nel contesto della informatica. (Gli array e le matrici)",
+     "Quali sono le due caratteristiche principali di Gli array e le matrici che si devono ricordare? (Gli array e le matrici)",
+     "Cita un esempio concreto di Gli array e le matrici nella vita quotidiana o nel computer. (Gli array e le matrici)",
+     "Perché Gli array e le matrici è importante nello studio dell’informatica? Rispondi in una frase. (Gli array e le matrici)",
+     "Indica con quali parole chiave si può descrivere Gli array e le matrici e il suo ruolo. (Gli array e le matrici)"
+    ],
+    "test": [
+     "Cosa si intende per Gli array e le matrici nel linguaggio dell’informatica? (Gli array e le matrici)",
+     "Quale frase definisce correttamente Gli array e le matrici tra le seguenti? (Gli array e le matrici)",
+     "Come si applica Gli array e le matrici in un esempio concreto di calcolo o di dato? (Gli array e le matrici)",
+     "Quale passaggio è essenziale quando si lavora con Gli array e le matrici? (Gli array e le matrici)",
+     "Racconta in due battute il motivo per cui Gli array e le matrici ha un ruolo centrale. (Gli array e le matrici)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Gli array e le matrici e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Gli array e le matrici al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Gli array e le matrici.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Gli array e le matrici e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Gli array e le matrici",
+     "concetto chiave di Gli array e le matrici",
+     "esempio di Gli array e le matrici",
+     "importanza di Gli array e le matrici",
+     "verifica di Gli array e le matrici"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l14": {
+   "it": {
+    "title": "Le strutture dati",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di le strutture dati aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le strutture dati. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le strutture dati e come si usa nel contesto della informatica. (Le strutture dati)",
+     "Quali sono le due caratteristiche principali di Le strutture dati che si devono ricordare? (Le strutture dati)",
+     "Cita un esempio concreto di Le strutture dati nella vita quotidiana o nel computer. (Le strutture dati)",
+     "Perché Le strutture dati è importante nello studio dell’informatica? Rispondi in una frase. (Le strutture dati)",
+     "Indica con quali parole chiave si può descrivere Le strutture dati e il suo ruolo. (Le strutture dati)"
+    ],
+    "test": [
+     "Cosa si intende per Le strutture dati nel linguaggio dell’informatica? (Le strutture dati)",
+     "Quale frase definisce correttamente Le strutture dati tra le seguenti? (Le strutture dati)",
+     "Come si applica Le strutture dati in un esempio concreto di calcolo o di dato? (Le strutture dati)",
+     "Quale passaggio è essenziale quando si lavora con Le strutture dati? (Le strutture dati)",
+     "Racconta in due battute il motivo per cui Le strutture dati ha un ruolo centrale. (Le strutture dati)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le strutture dati e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le strutture dati al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le strutture dati.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le strutture dati e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le strutture dati",
+     "concetto chiave di Le strutture dati",
+     "esempio di Le strutture dati",
+     "importanza di Le strutture dati",
+     "verifica di Le strutture dati"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l15": {
+   "it": {
+    "title": "La correttezza degli algoritmi",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la correttezza degli algoritmi aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la correttezza degli algoritmi. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La correttezza degli algoritmi e come si usa nel contesto della informatica. (La correttezza degli algoritmi)",
+     "Quali sono le due caratteristiche principali di La correttezza degli algoritmi che si devono ricordare? (La correttezza degli algoritmi)",
+     "Cita un esempio concreto di La correttezza degli algoritmi nella vita quotidiana o nel computer. (La correttezza degli algoritmi)",
+     "Perché La correttezza degli algoritmi è importante nello studio dell’informatica? Rispondi in una frase. (La correttezza degli algoritmi)",
+     "Indica con quali parole chiave si può descrivere La correttezza degli algoritmi e il suo ruolo. (La correttezza degli algoritmi)"
+    ],
+    "test": [
+     "Cosa si intende per La correttezza degli algoritmi nel linguaggio dell’informatica? (La correttezza degli algoritmi)",
+     "Quale frase definisce correttamente La correttezza degli algoritmi tra le seguenti? (La correttezza degli algoritmi)",
+     "Come si applica La correttezza degli algoritmi in un esempio concreto di calcolo o di dato? (La correttezza degli algoritmi)",
+     "Quale passaggio è essenziale quando si lavora con La correttezza degli algoritmi? (La correttezza degli algoritmi)",
+     "Racconta in due battute il motivo per cui La correttezza degli algoritmi ha un ruolo centrale. (La correttezza degli algoritmi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La correttezza degli algoritmi e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La correttezza degli algoritmi al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La correttezza degli algoritmi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La correttezza degli algoritmi e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La correttezza degli algoritmi",
+     "concetto chiave di La correttezza degli algoritmi",
+     "esempio di La correttezza degli algoritmi",
+     "importanza di La correttezza degli algoritmi",
+     "verifica di La correttezza degli algoritmi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l16": {
+   "it": {
+    "title": "Il test e il debug",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di il test e il debug aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il test e il debug. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il test e il debug e come si usa nel contesto della informatica. (Il test e il debug)",
+     "Quali sono le due caratteristiche principali di Il test e il debug che si devono ricordare? (Il test e il debug)",
+     "Cita un esempio concreto di Il test e il debug nella vita quotidiana o nel computer. (Il test e il debug)",
+     "Perché Il test e il debug è importante nello studio dell’informatica? Rispondi in una frase. (Il test e il debug)",
+     "Indica con quali parole chiave si può descrivere Il test e il debug e il suo ruolo. (Il test e il debug)"
+    ],
+    "test": [
+     "Cosa si intende per Il test e il debug nel linguaggio dell’informatica? (Il test e il debug)",
+     "Quale frase definisce correttamente Il test e il debug tra le seguenti? (Il test e il debug)",
+     "Come si applica Il test e il debug in un esempio concreto di calcolo o di dato? (Il test e il debug)",
+     "Quale passaggio è essenziale quando si lavora con Il test e il debug? (Il test e il debug)",
+     "Racconta in due battute il motivo per cui Il test e il debug ha un ruolo centrale. (Il test e il debug)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il test e il debug e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il test e il debug al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il test e il debug.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il test e il debug e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il test e il debug",
+     "concetto chiave di Il test e il debug",
+     "esempio di Il test e il debug",
+     "importanza di Il test e il debug",
+     "verifica di Il test e il debug"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l17": {
+   "it": {
+    "title": "La gestione dei dati",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la gestione dei dati aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la gestione dei dati. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La gestione dei dati e come si usa nel contesto della informatica. (La gestione dei dati)",
+     "Quali sono le due caratteristiche principali di La gestione dei dati che si devono ricordare? (La gestione dei dati)",
+     "Cita un esempio concreto di La gestione dei dati nella vita quotidiana o nel computer. (La gestione dei dati)",
+     "Perché La gestione dei dati è importante nello studio dell’informatica? Rispondi in una frase. (La gestione dei dati)",
+     "Indica con quali parole chiave si può descrivere La gestione dei dati e il suo ruolo. (La gestione dei dati)"
+    ],
+    "test": [
+     "Cosa si intende per La gestione dei dati nel linguaggio dell’informatica? (La gestione dei dati)",
+     "Quale frase definisce correttamente La gestione dei dati tra le seguenti? (La gestione dei dati)",
+     "Come si applica La gestione dei dati in un esempio concreto di calcolo o di dato? (La gestione dei dati)",
+     "Quale passaggio è essenziale quando si lavora con La gestione dei dati? (La gestione dei dati)",
+     "Racconta in due battute il motivo per cui La gestione dei dati ha un ruolo centrale. (La gestione dei dati)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La gestione dei dati e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La gestione dei dati al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La gestione dei dati.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La gestione dei dati e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La gestione dei dati",
+     "concetto chiave di La gestione dei dati",
+     "esempio di La gestione dei dati",
+     "importanza di La gestione dei dati",
+     "verifica di La gestione dei dati"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l18": {
+   "it": {
+    "title": "I database semplici",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i database semplici aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i database semplici. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I database semplici e come si usa nel contesto della informatica. (I database semplici)",
+     "Quali sono le due caratteristiche principali di I database semplici che si devono ricordare? (I database semplici)",
+     "Cita un esempio concreto di I database semplici nella vita quotidiana o nel computer. (I database semplici)",
+     "Perché I database semplici è importante nello studio dell’informatica? Rispondi in una frase. (I database semplici)",
+     "Indica con quali parole chiave si può descrivere I database semplici e il suo ruolo. (I database semplici)"
+    ],
+    "test": [
+     "Cosa si intende per I database semplici nel linguaggio dell’informatica? (I database semplici)",
+     "Quale frase definisce correttamente I database semplici tra le seguenti? (I database semplici)",
+     "Come si applica I database semplici in un esempio concreto di calcolo o di dato? (I database semplici)",
+     "Quale passaggio è essenziale quando si lavora con I database semplici? (I database semplici)",
+     "Racconta in due battute il motivo per cui I database semplici ha un ruolo centrale. (I database semplici)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I database semplici e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I database semplici al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I database semplici.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I database semplici e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I database semplici",
+     "concetto chiave di I database semplici",
+     "esempio di I database semplici",
+     "importanza di I database semplici",
+     "verifica di I database semplici"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l19": {
+   "it": {
+    "title": "Le reti locali e WAN",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di le reti locali e wan aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le reti locali e wan. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le reti locali e WAN e come si usa nel contesto della informatica. (Le reti locali e WAN)",
+     "Quali sono le due caratteristiche principali di Le reti locali e WAN che si devono ricordare? (Le reti locali e WAN)",
+     "Cita un esempio concreto di Le reti locali e WAN nella vita quotidiana o nel computer. (Le reti locali e WAN)",
+     "Perché Le reti locali e WAN è importante nello studio dell’informatica? Rispondi in una frase. (Le reti locali e WAN)",
+     "Indica con quali parole chiave si può descrivere Le reti locali e WAN e il suo ruolo. (Le reti locali e WAN)"
+    ],
+    "test": [
+     "Cosa si intende per Le reti locali e WAN nel linguaggio dell’informatica? (Le reti locali e WAN)",
+     "Quale frase definisce correttamente Le reti locali e WAN tra le seguenti? (Le reti locali e WAN)",
+     "Come si applica Le reti locali e WAN in un esempio concreto di calcolo o di dato? (Le reti locali e WAN)",
+     "Quale passaggio è essenziale quando si lavora con Le reti locali e WAN? (Le reti locali e WAN)",
+     "Racconta in due battute il motivo per cui Le reti locali e WAN ha un ruolo centrale. (Le reti locali e WAN)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le reti locali e WAN e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le reti locali e WAN al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le reti locali e WAN.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le reti locali e WAN e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le reti locali e WAN",
+     "concetto chiave di Le reti locali e WAN",
+     "esempio di Le reti locali e WAN",
+     "importanza di Le reti locali e WAN",
+     "verifica di Le reti locali e WAN"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l20": {
+   "it": {
+    "title": "I protocolli di rete",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di i protocolli di rete aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i protocolli di rete. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I protocolli di rete e come si usa nel contesto della informatica. (I protocolli di rete)",
+     "Quali sono le due caratteristiche principali di I protocolli di rete che si devono ricordare? (I protocolli di rete)",
+     "Cita un esempio concreto di I protocolli di rete nella vita quotidiana o nel computer. (I protocolli di rete)",
+     "Perché I protocolli di rete è importante nello studio dell’informatica? Rispondi in una frase. (I protocolli di rete)",
+     "Indica con quali parole chiave si può descrivere I protocolli di rete e il suo ruolo. (I protocolli di rete)"
+    ],
+    "test": [
+     "Cosa si intende per I protocolli di rete nel linguaggio dell’informatica? (I protocolli di rete)",
+     "Quale frase definisce correttamente I protocolli di rete tra le seguenti? (I protocolli di rete)",
+     "Come si applica I protocolli di rete in un esempio concreto di calcolo o di dato? (I protocolli di rete)",
+     "Quale passaggio è essenziale quando si lavora con I protocolli di rete? (I protocolli di rete)",
+     "Racconta in due battute il motivo per cui I protocolli di rete ha un ruolo centrale. (I protocolli di rete)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I protocolli di rete e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I protocolli di rete al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I protocolli di rete.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I protocolli di rete e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I protocolli di rete",
+     "concetto chiave di I protocolli di rete",
+     "esempio di I protocolli di rete",
+     "importanza di I protocolli di rete",
+     "verifica di I protocolli di rete"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l21": {
+   "it": {
+    "title": "Il web e gli ipertesto",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di il web e gli ipertesto aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il web e gli ipertesto. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il web e gli ipertesto e come si usa nel contesto della informatica. (Il web e gli ipertesto)",
+     "Quali sono le due caratteristiche principali di Il web e gli ipertesto che si devono ricordare? (Il web e gli ipertesto)",
+     "Cita un esempio concreto di Il web e gli ipertesto nella vita quotidiana o nel computer. (Il web e gli ipertesto)",
+     "Perché Il web e gli ipertesto è importante nello studio dell’informatica? Rispondi in una frase. (Il web e gli ipertesto)",
+     "Indica con quali parole chiave si può descrivere Il web e gli ipertesto e il suo ruolo. (Il web e gli ipertesto)"
+    ],
+    "test": [
+     "Cosa si intende per Il web e gli ipertesto nel linguaggio dell’informatica? (Il web e gli ipertesto)",
+     "Quale frase definisce correttamente Il web e gli ipertesto tra le seguenti? (Il web e gli ipertesto)",
+     "Come si applica Il web e gli ipertesto in un esempio concreto di calcolo o di dato? (Il web e gli ipertesto)",
+     "Quale passaggio è essenziale quando si lavora con Il web e gli ipertesto? (Il web e gli ipertesto)",
+     "Racconta in due battute il motivo per cui Il web e gli ipertesto ha un ruolo centrale. (Il web e gli ipertesto)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il web e gli ipertesto e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il web e gli ipertesto al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il web e gli ipertesto.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il web e gli ipertesto e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il web e gli ipertesto",
+     "concetto chiave di Il web e gli ipertesto",
+     "esempio di Il web e gli ipertesto",
+     "importanza di Il web e gli ipertesto",
+     "verifica di Il web e gli ipertesto"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l22": {
+   "it": {
+    "title": "La sicurezza delle reti",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la sicurezza delle reti aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la sicurezza delle reti. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La sicurezza delle reti e come si usa nel contesto della informatica. (La sicurezza delle reti)",
+     "Quali sono le due caratteristiche principali di La sicurezza delle reti che si devono ricordare? (La sicurezza delle reti)",
+     "Cita un esempio concreto di La sicurezza delle reti nella vita quotidiana o nel computer. (La sicurezza delle reti)",
+     "Perché La sicurezza delle reti è importante nello studio dell’informatica? Rispondi in una frase. (La sicurezza delle reti)",
+     "Indica con quali parole chiave si può descrivere La sicurezza delle reti e il suo ruolo. (La sicurezza delle reti)"
+    ],
+    "test": [
+     "Cosa si intende per La sicurezza delle reti nel linguaggio dell’informatica? (La sicurezza delle reti)",
+     "Quale frase definisce correttamente La sicurezza delle reti tra le seguenti? (La sicurezza delle reti)",
+     "Come si applica La sicurezza delle reti in un esempio concreto di calcolo o di dato? (La sicurezza delle reti)",
+     "Quale passaggio è essenziale quando si lavora con La sicurezza delle reti? (La sicurezza delle reti)",
+     "Racconta in due battute il motivo per cui La sicurezza delle reti ha un ruolo centrale. (La sicurezza delle reti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La sicurezza delle reti e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La sicurezza delle reti al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La sicurezza delle reti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La sicurezza delle reti e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La sicurezza delle reti",
+     "concetto chiave di La sicurezza delle reti",
+     "esempio di La sicurezza delle reti",
+     "importanza di La sicurezza delle reti",
+     "verifica di La sicurezza delle reti"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l23": {
+   "it": {
+    "title": "La crittografia base",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la crittografia base aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la crittografia base. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La crittografia base e come si usa nel contesto della informatica. (La crittografia base)",
+     "Quali sono le due caratteristiche principali di La crittografia base che si devono ricordare? (La crittografia base)",
+     "Cita un esempio concreto di La crittografia base nella vita quotidiana o nel computer. (La crittografia base)",
+     "Perché La crittografia base è importante nello studio dell’informatica? Rispondi in una frase. (La crittografia base)",
+     "Indica con quali parole chiave si può descrivere La crittografia base e il suo ruolo. (La crittografia base)"
+    ],
+    "test": [
+     "Cosa si intende per La crittografia base nel linguaggio dell’informatica? (La crittografia base)",
+     "Quale frase definisce correttamente La crittografia base tra le seguenti? (La crittografia base)",
+     "Come si applica La crittografia base in un esempio concreto di calcolo o di dato? (La crittografia base)",
+     "Quale passaggio è essenziale quando si lavora con La crittografia base? (La crittografia base)",
+     "Racconta in due battute il motivo per cui La crittografia base ha un ruolo centrale. (La crittografia base)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La crittografia base e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La crittografia base al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La crittografia base.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La crittografia base e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La crittografia base",
+     "concetto chiave di La crittografia base",
+     "esempio di La crittografia base",
+     "importanza di La crittografia base",
+     "verifica di La crittografia base"
+    ]
+   }
+  },
+  "eu-year-it-lower-m2-l24": {
+   "it": {
+    "title": "La privacy e i backup",
+    "theory": "L’informatica analizza architettura, software, dati, reti e algoritmi. In questa lezione si esaminano i temi principali con un approccio concreto, accompagnato da esercizi e verifica.",
+    "sample": "Un esempio concreto di la privacy e i backup aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la privacy e i backup. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La privacy e i backup e come si usa nel contesto della informatica. (La privacy e i backup)",
+     "Quali sono le due caratteristiche principali di La privacy e i backup che si devono ricordare? (La privacy e i backup)",
+     "Cita un esempio concreto di La privacy e i backup nella vita quotidiana o nel computer. (La privacy e i backup)",
+     "Perché La privacy e i backup è importante nello studio dell’informatica? Rispondi in una frase. (La privacy e i backup)",
+     "Indica con quali parole chiave si può descrivere La privacy e i backup e il suo ruolo. (La privacy e i backup)"
+    ],
+    "test": [
+     "Cosa si intende per La privacy e i backup nel linguaggio dell’informatica? (La privacy e i backup)",
+     "Quale frase definisce correttamente La privacy e i backup tra le seguenti? (La privacy e i backup)",
+     "Come si applica La privacy e i backup in un esempio concreto di calcolo o di dato? (La privacy e i backup)",
+     "Quale passaggio è essenziale quando si lavora con La privacy e i backup? (La privacy e i backup)",
+     "Racconta in due battute il motivo per cui La privacy e i backup ha un ruolo centrale. (La privacy e i backup)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La privacy e i backup e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La privacy e i backup al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La privacy e i backup.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La privacy e i backup e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La privacy e i backup",
+     "concetto chiave di La privacy e i backup",
+     "esempio di La privacy e i backup",
+     "importanza di La privacy e i backup",
+     "verifica di La privacy e i backup"
+    ]
+   }
+  }
+ }
+}

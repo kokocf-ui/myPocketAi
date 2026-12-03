@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S4",
+ "version": "efe8a878d684b02f3bbc6a3626c7be46f6742f8b83f6767b28bb716ee8e3b1bb",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010): Tecnologie e informatica",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Informatica · Classe quarta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Architettura e sistemi avanzati",
+   "keys": [
+    "eu-year-it-medium-s4-l01",
+    "eu-year-it-medium-s4-l02",
+    "eu-year-it-medium-s4-l03",
+    "eu-year-it-medium-s4-l04",
+    "eu-year-it-medium-s4-l05",
+    "eu-year-it-medium-s4-l06",
+    "eu-year-it-medium-s4-l07",
+    "eu-year-it-medium-s4-l08"
+   ]
+  },
+  {
+   "title": "Programmazione e algoritmi",
+   "keys": [
+    "eu-year-it-medium-s4-l09",
+    "eu-year-it-medium-s4-l10",
+    "eu-year-it-medium-s4-l11",
+    "eu-year-it-medium-s4-l12",
+    "eu-year-it-medium-s4-l13",
+    "eu-year-it-medium-s4-l14",
+    "eu-year-it-medium-s4-l15",
+    "eu-year-it-medium-s4-l16"
+   ]
+  },
+  {
+   "title": "Reti, dati e sicurezza",
+   "keys": [
+    "eu-year-it-medium-s4-l17",
+    "eu-year-it-medium-s4-l18",
+    "eu-year-it-medium-s4-l19",
+    "eu-year-it-medium-s4-l20",
+    "eu-year-it-medium-s4-l21",
+    "eu-year-it-medium-s4-l22",
+    "eu-year-it-medium-s4-l23",
+    "eu-year-it-medium-s4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s4-l01": {
+   "it": {
+    "title": "L’architettura multicore",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di l’architettura multicore aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di l’architettura multicore. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è L’architettura multicore e come si usa nel contesto della informatica. (L’architettura multicore)",
+     "Quali sono le due caratteristiche principali di L’architettura multicore che si devono ricordare? (L’architettura multicore)",
+     "Cita un esempio concreto di L’architettura multicore nella vita quotidiana o nel computer. (L’architettura multicore)",
+     "Perché L’architettura multicore è importante nello studio dell’informatica? Rispondi in una frase. (L’architettura multicore)",
+     "Indica con quali parole chiave si può descrivere L’architettura multicore e il suo ruolo. (L’architettura multicore)"
+    ],
+    "test": [
+     "Cosa si intende per L’architettura multicore nel linguaggio dell’informatica? (L’architettura multicore)",
+     "Quale frase definisce correttamente L’architettura multicore tra le seguenti? (L’architettura multicore)",
+     "Come si applica L’architettura multicore in un esempio concreto di calcolo o di dato? (L’architettura multicore)",
+     "Quale passaggio è essenziale quando si lavora con L’architettura multicore? (L’architettura multicore)",
+     "Racconta in due battute il motivo per cui L’architettura multicore ha un ruolo centrale. (L’architettura multicore)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di L’architettura multicore e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di L’architettura multicore al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di L’architettura multicore.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di L’architettura multicore e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su L’architettura multicore",
+     "concetto chiave di L’architettura multicore",
+     "esempio di L’architettura multicore",
+     "importanza di L’architettura multicore",
+     "verifica di L’architettura multicore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l02": {
+   "it": {
+    "title": "La memoria e il parallelismo",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la memoria e il parallelismo aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la memoria e il parallelismo. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La memoria e il parallelismo e come si usa nel contesto della informatica. (La memoria e il parallelismo)",
+     "Quali sono le due caratteristiche principali di La memoria e il parallelismo che si devono ricordare? (La memoria e il parallelismo)",
+     "Cita un esempio concreto di La memoria e il parallelismo nella vita quotidiana o nel computer. (La memoria e il parallelismo)",
+     "Perché La memoria e il parallelismo è importante nello studio dell’informatica? Rispondi in una frase. (La memoria e il parallelismo)",
+     "Indica con quali parole chiave si può descrivere La memoria e il parallelismo e il suo ruolo. (La memoria e il parallelismo)"
+    ],
+    "test": [
+     "Cosa si intende per La memoria e il parallelismo nel linguaggio dell’informatica? (La memoria e il parallelismo)",
+     "Quale frase definisce correttamente La memoria e il parallelismo tra le seguenti? (La memoria e il parallelismo)",
+     "Come si applica La memoria e il parallelismo in un esempio concreto di calcolo o di dato? (La memoria e il parallelismo)",
+     "Quale passaggio è essenziale quando si lavora con La memoria e il parallelismo? (La memoria e il parallelismo)",
+     "Racconta in due battute il motivo per cui La memoria e il parallelismo ha un ruolo centrale. (La memoria e il parallelismo)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La memoria e il parallelismo e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La memoria e il parallelismo al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La memoria e il parallelismo.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La memoria e il parallelismo e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La memoria e il parallelismo",
+     "concetto chiave di La memoria e il parallelismo",
+     "esempio di La memoria e il parallelismo",
+     "importanza di La memoria e il parallelismo",
+     "verifica di La memoria e il parallelismo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l03": {
+   "it": {
+    "title": "Il sistema operativo distribuito",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di il sistema operativo distribuito aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il sistema operativo distribuito. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il sistema operativo distribuito e come si usa nel contesto della informatica. (Il sistema operativo distribuito)",
+     "Quali sono le due caratteristiche principali di Il sistema operativo distribuito che si devono ricordare? (Il sistema operativo distribuito)",
+     "Cita un esempio concreto di Il sistema operativo distribuito nella vita quotidiana o nel computer. (Il sistema operativo distribuito)",
+     "Perché Il sistema operativo distribuito è importante nello studio dell’informatica? Rispondi in una frase. (Il sistema operativo distribuito)",
+     "Indica con quali parole chiave si può descrivere Il sistema operativo distribuito e il suo ruolo. (Il sistema operativo distribuito)"
+    ],
+    "test": [
+     "Cosa si intende per Il sistema operativo distribuito nel linguaggio dell’informatica? (Il sistema operativo distribuito)",
+     "Quale frase definisce correttamente Il sistema operativo distribuito tra le seguenti? (Il sistema operativo distribuito)",
+     "Come si applica Il sistema operativo distribuito in un esempio concreto di calcolo o di dato? (Il sistema operativo distribuito)",
+     "Quale passaggio è essenziale quando si lavora con Il sistema operativo distribuito? (Il sistema operativo distribuito)",
+     "Racconta in due battute il motivo per cui Il sistema operativo distribuito ha un ruolo centrale. (Il sistema operativo distribuito)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il sistema operativo distribuito e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il sistema operativo distribuito al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il sistema operativo distribuito.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il sistema operativo distribuito e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il sistema operativo distribuito",
+     "concetto chiave di Il sistema operativo distribuito",
+     "esempio di Il sistema operativo distribuito",
+     "importanza di Il sistema operativo distribuito",
+     "verifica di Il sistema operativo distribuito"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l04": {
+   "it": {
+    "title": "I processi e la synchronization",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di i processi e la synchronization aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i processi e la synchronization. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I processi e la synchronization e come si usa nel contesto della informatica. (I processi e la synchronization)",
+     "Quali sono le due caratteristiche principali di I processi e la synchronization che si devono ricordare? (I processi e la synchronization)",
+     "Cita un esempio concreto di I processi e la synchronization nella vita quotidiana o nel computer. (I processi e la synchronization)",
+     "Perché I processi e la synchronization è importante nello studio dell’informatica? Rispondi in una frase. (I processi e la synchronization)",
+     "Indica con quali parole chiave si può descrivere I processi e la synchronization e il suo ruolo. (I processi e la synchronization)"
+    ],
+    "test": [
+     "Cosa si intende per I processi e la synchronization nel linguaggio dell’informatica? (I processi e la synchronization)",
+     "Quale frase definisce correttamente I processi e la synchronization tra le seguenti? (I processi e la synchronization)",
+     "Come si applica I processi e la synchronization in un esempio concreto di calcolo o di dato? (I processi e la synchronization)",
+     "Quale passaggio è essenziale quando si lavora con I processi e la synchronization? (I processi e la synchronization)",
+     "Racconta in due battute il motivo per cui I processi e la synchronization ha un ruolo centrale. (I processi e la synchronization)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I processi e la synchronization e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I processi e la synchronization al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I processi e la synchronization.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I processi e la synchronization e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I processi e la synchronization",
+     "concetto chiave di I processi e la synchronization",
+     "esempio di I processi e la synchronization",
+     "importanza di I processi e la synchronization",
+     "verifica di I processi e la synchronization"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l05": {
+   "it": {
+    "title": "Le prestazioni del sistema",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di le prestazioni del sistema aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le prestazioni del sistema. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le prestazioni del sistema e come si usa nel contesto della informatica. (Le prestazioni del sistema)",
+     "Quali sono le due caratteristiche principali di Le prestazioni del sistema che si devono ricordare? (Le prestazioni del sistema)",
+     "Cita un esempio concreto di Le prestazioni del sistema nella vita quotidiana o nel computer. (Le prestazioni del sistema)",
+     "Perché Le prestazioni del sistema è importante nello studio dell’informatica? Rispondi in una frase. (Le prestazioni del sistema)",
+     "Indica con quali parole chiave si può descrivere Le prestazioni del sistema e il suo ruolo. (Le prestazioni del sistema)"
+    ],
+    "test": [
+     "Cosa si intende per Le prestazioni del sistema nel linguaggio dell’informatica? (Le prestazioni del sistema)",
+     "Quale frase definisce correttamente Le prestazioni del sistema tra le seguenti? (Le prestazioni del sistema)",
+     "Come si applica Le prestazioni del sistema in un esempio concreto di calcolo o di dato? (Le prestazioni del sistema)",
+     "Quale passaggio è essenziale quando si lavora con Le prestazioni del sistema? (Le prestazioni del sistema)",
+     "Racconta in due battute il motivo per cui Le prestazioni del sistema ha un ruolo centrale. (Le prestazioni del sistema)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le prestazioni del sistema e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le prestazioni del sistema al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le prestazioni del sistema.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le prestazioni del sistema e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le prestazioni del sistema",
+     "concetto chiave di Le prestazioni del sistema",
+     "esempio di Le prestazioni del sistema",
+     "importanza di Le prestazioni del sistema",
+     "verifica di Le prestazioni del sistema"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l06": {
+   "it": {
+    "title": "La virtualizzazione",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la virtualizzazione aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la virtualizzazione. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La virtualizzazione e come si usa nel contesto della informatica. (La virtualizzazione)",
+     "Quali sono le due caratteristiche principali di La virtualizzazione che si devono ricordare? (La virtualizzazione)",
+     "Cita un esempio concreto di La virtualizzazione nella vita quotidiana o nel computer. (La virtualizzazione)",
+     "Perché La virtualizzazione è importante nello studio dell’informatica? Rispondi in una frase. (La virtualizzazione)",
+     "Indica con quali parole chiave si può descrivere La virtualizzazione e il suo ruolo. (La virtualizzazione)"
+    ],
+    "test": [
+     "Cosa si intende per La virtualizzazione nel linguaggio dell’informatica? (La virtualizzazione)",
+     "Quale frase definisce correttamente La virtualizzazione tra le seguenti? (La virtualizzazione)",
+     "Come si applica La virtualizzazione in un esempio concreto di calcolo o di dato? (La virtualizzazione)",
+     "Quale passaggio è essenziale quando si lavora con La virtualizzazione? (La virtualizzazione)",
+     "Racconta in due battute il motivo per cui La virtualizzazione ha un ruolo centrale. (La virtualizzazione)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La virtualizzazione e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La virtualizzazione al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La virtualizzazione.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La virtualizzazione e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La virtualizzazione",
+     "concetto chiave di La virtualizzazione",
+     "esempio di La virtualizzazione",
+     "importanza di La virtualizzazione",
+     "verifica di La virtualizzazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l07": {
+   "it": {
+    "title": "Le container",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di le container aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le container. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le container e come si usa nel contesto della informatica. (Le container)",
+     "Quali sono le due caratteristiche principali di Le container che si devono ricordare? (Le container)",
+     "Cita un esempio concreto di Le container nella vita quotidiana o nel computer. (Le container)",
+     "Perché Le container è importante nello studio dell’informatica? Rispondi in una frase. (Le container)",
+     "Indica con quali parole chiave si può descrivere Le container e il suo ruolo. (Le container)"
+    ],
+    "test": [
+     "Cosa si intende per Le container nel linguaggio dell’informatica? (Le container)",
+     "Quale frase definisce correttamente Le container tra le seguenti? (Le container)",
+     "Come si applica Le container in un esempio concreto di calcolo o di dato? (Le container)",
+     "Quale passaggio è essenziale quando si lavora con Le container? (Le container)",
+     "Racconta in due battute il motivo per cui Le container ha un ruolo centrale. (Le container)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le container e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le container al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le container.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le container e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le container",
+     "concetto chiave di Le container",
+     "esempio di Le container",
+     "importanza di Le container",
+     "verifica di Le container"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l08": {
+   "it": {
+    "title": "Le architetture cloud",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di le architetture cloud aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le architetture cloud. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le architetture cloud e come si usa nel contesto della informatica. (Le architetture cloud)",
+     "Quali sono le due caratteristiche principali di Le architetture cloud che si devono ricordare? (Le architetture cloud)",
+     "Cita un esempio concreto di Le architetture cloud nella vita quotidiana o nel computer. (Le architetture cloud)",
+     "Perché Le architetture cloud è importante nello studio dell’informatica? Rispondi in una frase. (Le architetture cloud)",
+     "Indica con quali parole chiave si può descrivere Le architetture cloud e il suo ruolo. (Le architetture cloud)"
+    ],
+    "test": [
+     "Cosa si intende per Le architetture cloud nel linguaggio dell’informatica? (Le architetture cloud)",
+     "Quale frase definisce correttamente Le architetture cloud tra le seguenti? (Le architetture cloud)",
+     "Come si applica Le architetture cloud in un esempio concreto di calcolo o di dato? (Le architetture cloud)",
+     "Quale passaggio è essenziale quando si lavora con Le architetture cloud? (Le architetture cloud)",
+     "Racconta in due battute il motivo per cui Le architetture cloud ha un ruolo centrale. (Le architetture cloud)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le architetture cloud e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le architetture cloud al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le architetture cloud.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le architetture cloud e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le architetture cloud",
+     "concetto chiave di Le architetture cloud",
+     "esempio di Le architetture cloud",
+     "importanza di Le architetture cloud",
+     "verifica di Le architetture cloud"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l09": {
+   "it": {
+    "title": "La programmazione orientata oggetti",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la programmazione orientata oggetti aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la programmazione orientata oggetti. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La programmazione orientata oggetti e come si usa nel contesto della informatica. (La programmazione orientata oggetti)",
+     "Quali sono le due caratteristiche principali di La programmazione orientata oggetti che si devono ricordare? (La programmazione orientata oggetti)",
+     "Cita un esempio concreto di La programmazione orientata oggetti nella vita quotidiana o nel computer. (La programmazione orientata oggetti)",
+     "Perché La programmazione orientata oggetti è importante nello studio dell’informatica? Rispondi in una frase. (La programmazione orientata oggetti)",
+     "Indica con quali parole chiave si può descrivere La programmazione orientata oggetti e il suo ruolo. (La programmazione orientata oggetti)"
+    ],
+    "test": [
+     "Cosa si intende per La programmazione orientata oggetti nel linguaggio dell’informatica? (La programmazione orientata oggetti)",
+     "Quale frase definisce correttamente La programmazione orientata oggetti tra le seguenti? (La programmazione orientata oggetti)",
+     "Come si applica La programmazione orientata oggetti in un esempio concreto di calcolo o di dato? (La programmazione orientata oggetti)",
+     "Quale passaggio è essenziale quando si lavora con La programmazione orientata oggetti? (La programmazione orientata oggetti)",
+     "Racconta in due battute il motivo per cui La programmazione orientata oggetti ha un ruolo centrale. (La programmazione orientata oggetti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La programmazione orientata oggetti e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La programmazione orientata oggetti al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La programmazione orientata oggetti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La programmazione orientata oggetti e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La programmazione orientata oggetti",
+     "concetto chiave di La programmazione orientata oggetti",
+     "esempio di La programmazione orientata oggetti",
+     "importanza di La programmazione orientata oggetti",
+     "verifica di La programmazione orientata oggetti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l10": {
+   "it": {
+    "title": "Le strutture dati avanzate",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di le strutture dati avanzate aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le strutture dati avanzate. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le strutture dati avanzate e come si usa nel contesto della informatica. (Le strutture dati avanzate)",
+     "Quali sono le due caratteristiche principali di Le strutture dati avanzate che si devono ricordare? (Le strutture dati avanzate)",
+     "Cita un esempio concreto di Le strutture dati avanzate nella vita quotidiana o nel computer. (Le strutture dati avanzate)",
+     "Perché Le strutture dati avanzate è importante nello studio dell’informatica? Rispondi in una frase. (Le strutture dati avanzate)",
+     "Indica con quali parole chiave si può descrivere Le strutture dati avanzate e il suo ruolo. (Le strutture dati avanzate)"
+    ],
+    "test": [
+     "Cosa si intende per Le strutture dati avanzate nel linguaggio dell’informatica? (Le strutture dati avanzate)",
+     "Quale frase definisce correttamente Le strutture dati avanzate tra le seguenti? (Le strutture dati avanzate)",
+     "Come si applica Le strutture dati avanzate in un esempio concreto di calcolo o di dato? (Le strutture dati avanzate)",
+     "Quale passaggio è essenziale quando si lavora con Le strutture dati avanzate? (Le strutture dati avanzate)",
+     "Racconta in due battute il motivo per cui Le strutture dati avanzate ha un ruolo centrale. (Le strutture dati avanzate)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le strutture dati avanzate e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le strutture dati avanzate al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le strutture dati avanzate.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le strutture dati avanzate e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le strutture dati avanzate",
+     "concetto chiave di Le strutture dati avanzate",
+     "esempio di Le strutture dati avanzate",
+     "importanza di Le strutture dati avanzate",
+     "verifica di Le strutture dati avanzate"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l11": {
+   "it": {
+    "title": "I grafi e gli algoritmi",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di i grafi e gli algoritmi aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i grafi e gli algoritmi. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I grafi e gli algoritmi e come si usa nel contesto della informatica. (I grafi e gli algoritmi)",
+     "Quali sono le due caratteristiche principali di I grafi e gli algoritmi che si devono ricordare? (I grafi e gli algoritmi)",
+     "Cita un esempio concreto di I grafi e gli algoritmi nella vita quotidiana o nel computer. (I grafi e gli algoritmi)",
+     "Perché I grafi e gli algoritmi è importante nello studio dell’informatica? Rispondi in una frase. (I grafi e gli algoritmi)",
+     "Indica con quali parole chiave si può descrivere I grafi e gli algoritmi e il suo ruolo. (I grafi e gli algoritmi)"
+    ],
+    "test": [
+     "Cosa si intende per I grafi e gli algoritmi nel linguaggio dell’informatica? (I grafi e gli algoritmi)",
+     "Quale frase definisce correttamente I grafi e gli algoritmi tra le seguenti? (I grafi e gli algoritmi)",
+     "Come si applica I grafi e gli algoritmi in un esempio concreto di calcolo o di dato? (I grafi e gli algoritmi)",
+     "Quale passaggio è essenziale quando si lavora con I grafi e gli algoritmi? (I grafi e gli algoritmi)",
+     "Racconta in due battute il motivo per cui I grafi e gli algoritmi ha un ruolo centrale. (I grafi e gli algoritmi)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I grafi e gli algoritmi e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I grafi e gli algoritmi al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I grafi e gli algoritmi.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I grafi e gli algoritmi e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I grafi e gli algoritmi",
+     "concetto chiave di I grafi e gli algoritmi",
+     "esempio di I grafi e gli algoritmi",
+     "importanza di I grafi e gli algoritmi",
+     "verifica di I grafi e gli algoritmi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l12": {
+   "it": {
+    "title": "La programmazione funzionale",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la programmazione funzionale aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la programmazione funzionale. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La programmazione funzionale e come si usa nel contesto della informatica. (La programmazione funzionale)",
+     "Quali sono le due caratteristiche principali di La programmazione funzionale che si devono ricordare? (La programmazione funzionale)",
+     "Cita un esempio concreto di La programmazione funzionale nella vita quotidiana o nel computer. (La programmazione funzionale)",
+     "Perché La programmazione funzionale è importante nello studio dell’informatica? Rispondi in una frase. (La programmazione funzionale)",
+     "Indica con quali parole chiave si può descrivere La programmazione funzionale e il suo ruolo. (La programmazione funzionale)"
+    ],
+    "test": [
+     "Cosa si intende per La programmazione funzionale nel linguaggio dell’informatica? (La programmazione funzionale)",
+     "Quale frase definisce correttamente La programmazione funzionale tra le seguenti? (La programmazione funzionale)",
+     "Come si applica La programmazione funzionale in un esempio concreto di calcolo o di dato? (La programmazione funzionale)",
+     "Quale passaggio è essenziale quando si lavora con La programmazione funzionale? (La programmazione funzionale)",
+     "Racconta in due battute il motivo per cui La programmazione funzionale ha un ruolo centrale. (La programmazione funzionale)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La programmazione funzionale e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La programmazione funzionale al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La programmazione funzionale.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La programmazione funzionale e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La programmazione funzionale",
+     "concetto chiave di La programmazione funzionale",
+     "esempio di La programmazione funzionale",
+     "importanza di La programmazione funzionale",
+     "verifica di La programmazione funzionale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l13": {
+   "it": {
+    "title": "La concorrenza nel software",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la concorrenza nel software aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la concorrenza nel software. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La concorrenza nel software e come si usa nel contesto della informatica. (La concorrenza nel software)",
+     "Quali sono le due caratteristiche principali di La concorrenza nel software che si devono ricordare? (La concorrenza nel software)",
+     "Cita un esempio concreto di La concorrenza nel software nella vita quotidiana o nel computer. (La concorrenza nel software)",
+     "Perché La concorrenza nel software è importante nello studio dell’informatica? Rispondi in una frase. (La concorrenza nel software)",
+     "Indica con quali parole chiave si può descrivere La concorrenza nel software e il suo ruolo. (La concorrenza nel software)"
+    ],
+    "test": [
+     "Cosa si intende per La concorrenza nel software nel linguaggio dell’informatica? (La concorrenza nel software)",
+     "Quale frase definisce correttamente La concorrenza nel software tra le seguenti? (La concorrenza nel software)",
+     "Come si applica La concorrenza nel software in un esempio concreto di calcolo o di dato? (La concorrenza nel software)",
+     "Quale passaggio è essenziale quando si lavora con La concorrenza nel software? (La concorrenza nel software)",
+     "Racconta in due battute il motivo per cui La concorrenza nel software ha un ruolo centrale. (La concorrenza nel software)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La concorrenza nel software e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La concorrenza nel software al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La concorrenza nel software.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La concorrenza nel software e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La concorrenza nel software",
+     "concetto chiave di La concorrenza nel software",
+     "esempio di La concorrenza nel software",
+     "importanza di La concorrenza nel software",
+     "verifica di La concorrenza nel software"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l14": {
+   "it": {
+    "title": "Il test avanzato",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di il test avanzato aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il test avanzato. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il test avanzato e come si usa nel contesto della informatica. (Il test avanzato)",
+     "Quali sono le due caratteristiche principali di Il test avanzato che si devono ricordare? (Il test avanzato)",
+     "Cita un esempio concreto di Il test avanzato nella vita quotidiana o nel computer. (Il test avanzato)",
+     "Perché Il test avanzato è importante nello studio dell’informatica? Rispondi in una frase. (Il test avanzato)",
+     "Indica con quali parole chiave si può descrivere Il test avanzato e il suo ruolo. (Il test avanzato)"
+    ],
+    "test": [
+     "Cosa si intende per Il test avanzato nel linguaggio dell’informatica? (Il test avanzato)",
+     "Quale frase definisce correttamente Il test avanzato tra le seguenti? (Il test avanzato)",
+     "Come si applica Il test avanzato in un esempio concreto di calcolo o di dato? (Il test avanzato)",
+     "Quale passaggio è essenziale quando si lavora con Il test avanzato? (Il test avanzato)",
+     "Racconta in due battute il motivo per cui Il test avanzato ha un ruolo centrale. (Il test avanzato)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il test avanzato e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il test avanzato al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il test avanzato.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il test avanzato e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il test avanzato",
+     "concetto chiave di Il test avanzato",
+     "esempio di Il test avanzato",
+     "importanza di Il test avanzato",
+     "verifica di Il test avanzato"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l15": {
+   "it": {
+    "title": "Il debug avanzato",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di il debug avanzato aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di il debug avanzato. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Il debug avanzato e come si usa nel contesto della informatica. (Il debug avanzato)",
+     "Quali sono le due caratteristiche principali di Il debug avanzato che si devono ricordare? (Il debug avanzato)",
+     "Cita un esempio concreto di Il debug avanzato nella vita quotidiana o nel computer. (Il debug avanzato)",
+     "Perché Il debug avanzato è importante nello studio dell’informatica? Rispondi in una frase. (Il debug avanzato)",
+     "Indica con quali parole chiave si può descrivere Il debug avanzato e il suo ruolo. (Il debug avanzato)"
+    ],
+    "test": [
+     "Cosa si intende per Il debug avanzato nel linguaggio dell’informatica? (Il debug avanzato)",
+     "Quale frase definisce correttamente Il debug avanzato tra le seguenti? (Il debug avanzato)",
+     "Come si applica Il debug avanzato in un esempio concreto di calcolo o di dato? (Il debug avanzato)",
+     "Quale passaggio è essenziale quando si lavora con Il debug avanzato? (Il debug avanzato)",
+     "Racconta in due battute il motivo per cui Il debug avanzato ha un ruolo centrale. (Il debug avanzato)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Il debug avanzato e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Il debug avanzato al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Il debug avanzato.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Il debug avanzato e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Il debug avanzato",
+     "concetto chiave di Il debug avanzato",
+     "esempio di Il debug avanzato",
+     "importanza di Il debug avanzato",
+     "verifica di Il debug avanzato"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l16": {
+   "it": {
+    "title": "La qualità del software",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la qualità del software aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la qualità del software. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La qualità del software e come si usa nel contesto della informatica. (La qualità del software)",
+     "Quali sono le due caratteristiche principali di La qualità del software che si devono ricordare? (La qualità del software)",
+     "Cita un esempio concreto di La qualità del software nella vita quotidiana o nel computer. (La qualità del software)",
+     "Perché La qualità del software è importante nello studio dell’informatica? Rispondi in una frase. (La qualità del software)",
+     "Indica con quali parole chiave si può descrivere La qualità del software e il suo ruolo. (La qualità del software)"
+    ],
+    "test": [
+     "Cosa si intende per La qualità del software nel linguaggio dell’informatica? (La qualità del software)",
+     "Quale frase definisce correttamente La qualità del software tra le seguenti? (La qualità del software)",
+     "Come si applica La qualità del software in un esempio concreto di calcolo o di dato? (La qualità del software)",
+     "Quale passaggio è essenziale quando si lavora con La qualità del software? (La qualità del software)",
+     "Racconta in due battute il motivo per cui La qualità del software ha un ruolo centrale. (La qualità del software)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La qualità del software e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La qualità del software al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La qualità del software.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La qualità del software e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La qualità del software",
+     "concetto chiave di La qualità del software",
+     "esempio di La qualità del software",
+     "importanza di La qualità del software",
+     "verifica di La qualità del software"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l17": {
+   "it": {
+    "title": "Le reti e i protocolli avanzati",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di le reti e i protocolli avanzati aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di le reti e i protocolli avanzati. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è Le reti e i protocolli avanzati e come si usa nel contesto della informatica. (Le reti e i protocolli avanzati)",
+     "Quali sono le due caratteristiche principali di Le reti e i protocolli avanzati che si devono ricordare? (Le reti e i protocolli avanzati)",
+     "Cita un esempio concreto di Le reti e i protocolli avanzati nella vita quotidiana o nel computer. (Le reti e i protocolli avanzati)",
+     "Perché Le reti e i protocolli avanzati è importante nello studio dell’informatica? Rispondi in una frase. (Le reti e i protocolli avanzati)",
+     "Indica con quali parole chiave si può descrivere Le reti e i protocolli avanzati e il suo ruolo. (Le reti e i protocolli avanzati)"
+    ],
+    "test": [
+     "Cosa si intende per Le reti e i protocolli avanzati nel linguaggio dell’informatica? (Le reti e i protocolli avanzati)",
+     "Quale frase definisce correttamente Le reti e i protocolli avanzati tra le seguenti? (Le reti e i protocolli avanzati)",
+     "Come si applica Le reti e i protocolli avanzati in un esempio concreto di calcolo o di dato? (Le reti e i protocolli avanzati)",
+     "Quale passaggio è essenziale quando si lavora con Le reti e i protocolli avanzati? (Le reti e i protocolli avanzati)",
+     "Racconta in due battute il motivo per cui Le reti e i protocolli avanzati ha un ruolo centrale. (Le reti e i protocolli avanzati)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di Le reti e i protocolli avanzati e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di Le reti e i protocolli avanzati al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di Le reti e i protocolli avanzati.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di Le reti e i protocolli avanzati e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su Le reti e i protocolli avanzati",
+     "concetto chiave di Le reti e i protocolli avanzati",
+     "esempio di Le reti e i protocolli avanzati",
+     "importanza di Le reti e i protocolli avanzati",
+     "verifica di Le reti e i protocolli avanzati"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l18": {
+   "it": {
+    "title": "La sicurezza delle applicazioni",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la sicurezza delle applicazioni aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la sicurezza delle applicazioni. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La sicurezza delle applicazioni e come si usa nel contesto della informatica. (La sicurezza delle applicazioni)",
+     "Quali sono le due caratteristiche principali di La sicurezza delle applicazioni che si devono ricordare? (La sicurezza delle applicazioni)",
+     "Cita un esempio concreto di La sicurezza delle applicazioni nella vita quotidiana o nel computer. (La sicurezza delle applicazioni)",
+     "Perché La sicurezza delle applicazioni è importante nello studio dell’informatica? Rispondi in una frase. (La sicurezza delle applicazioni)",
+     "Indica con quali parole chiave si può descrivere La sicurezza delle applicazioni e il suo ruolo. (La sicurezza delle applicazioni)"
+    ],
+    "test": [
+     "Cosa si intende per La sicurezza delle applicazioni nel linguaggio dell’informatica? (La sicurezza delle applicazioni)",
+     "Quale frase definisce correttamente La sicurezza delle applicazioni tra le seguenti? (La sicurezza delle applicazioni)",
+     "Come si applica La sicurezza delle applicazioni in un esempio concreto di calcolo o di dato? (La sicurezza delle applicazioni)",
+     "Quale passaggio è essenziale quando si lavora con La sicurezza delle applicazioni? (La sicurezza delle applicazioni)",
+     "Racconta in due battute il motivo per cui La sicurezza delle applicazioni ha un ruolo centrale. (La sicurezza delle applicazioni)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La sicurezza delle applicazioni e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La sicurezza delle applicazioni al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La sicurezza delle applicazioni.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La sicurezza delle applicazioni e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La sicurezza delle applicazioni",
+     "concetto chiave di La sicurezza delle applicazioni",
+     "esempio di La sicurezza delle applicazioni",
+     "importanza di La sicurezza delle applicazioni",
+     "verifica di La sicurezza delle applicazioni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l19": {
+   "it": {
+    "title": "La crittografia avanzata",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la crittografia avanzata aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la crittografia avanzata. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La crittografia avanzata e come si usa nel contesto della informatica. (La crittografia avanzata)",
+     "Quali sono le due caratteristiche principali di La crittografia avanzata che si devono ricordare? (La crittografia avanzata)",
+     "Cita un esempio concreto di La crittografia avanzata nella vita quotidiana o nel computer. (La crittografia avanzata)",
+     "Perché La crittografia avanzata è importante nello studio dell’informatica? Rispondi in una frase. (La crittografia avanzata)",
+     "Indica con quali parole chiave si può descrivere La crittografia avanzata e il suo ruolo. (La crittografia avanzata)"
+    ],
+    "test": [
+     "Cosa si intende per La crittografia avanzata nel linguaggio dell’informatica? (La crittografia avanzata)",
+     "Quale frase definisce correttamente La crittografia avanzata tra le seguenti? (La crittografia avanzata)",
+     "Come si applica La crittografia avanzata in un esempio concreto di calcolo o di dato? (La crittografia avanzata)",
+     "Quale passaggio è essenziale quando si lavora con La crittografia avanzata? (La crittografia avanzata)",
+     "Racconta in due battute il motivo per cui La crittografia avanzata ha un ruolo centrale. (La crittografia avanzata)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La crittografia avanzata e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La crittografia avanzata al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La crittografia avanzata.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La crittografia avanzata e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La crittografia avanzata",
+     "concetto chiave di La crittografia avanzata",
+     "esempio di La crittografia avanzata",
+     "importanza di La crittografia avanzata",
+     "verifica di La crittografia avanzata"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l20": {
+   "it": {
+    "title": "I database non relazionali",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di i database non relazionali aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i database non relazionali. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I database non relazionali e come si usa nel contesto della informatica. (I database non relazionali)",
+     "Quali sono le due caratteristiche principali di I database non relazionali che si devono ricordare? (I database non relazionali)",
+     "Cita un esempio concreto di I database non relazionali nella vita quotidiana o nel computer. (I database non relazionali)",
+     "Perché I database non relazionali è importante nello studio dell’informatica? Rispondi in una frase. (I database non relazionali)",
+     "Indica con quali parole chiave si può descrivere I database non relazionali e il suo ruolo. (I database non relazionali)"
+    ],
+    "test": [
+     "Cosa si intende per I database non relazionali nel linguaggio dell’informatica? (I database non relazionali)",
+     "Quale frase definisce correttamente I database non relazionali tra le seguenti? (I database non relazionali)",
+     "Come si applica I database non relazionali in un esempio concreto di calcolo o di dato? (I database non relazionali)",
+     "Quale passaggio è essenziale quando si lavora con I database non relazionali? (I database non relazionali)",
+     "Racconta in due battute il motivo per cui I database non relazionali ha un ruolo centrale. (I database non relazionali)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I database non relazionali e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I database non relazionali al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I database non relazionali.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I database non relazionali e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I database non relazionali",
+     "concetto chiave di I database non relazionali",
+     "esempio di I database non relazionali",
+     "importanza di I database non relazionali",
+     "verifica di I database non relazionali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l21": {
+   "it": {
+    "title": "La privacy avanzata",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la privacy avanzata aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la privacy avanzata. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La privacy avanzata e come si usa nel contesto della informatica. (La privacy avanzata)",
+     "Quali sono le due caratteristiche principali di La privacy avanzata che si devono ricordare? (La privacy avanzata)",
+     "Cita un esempio concreto di La privacy avanzata nella vita quotidiana o nel computer. (La privacy avanzata)",
+     "Perché La privacy avanzata è importante nello studio dell’informatica? Rispondi in una frase. (La privacy avanzata)",
+     "Indica con quali parole chiave si può descrivere La privacy avanzata e il suo ruolo. (La privacy avanzata)"
+    ],
+    "test": [
+     "Cosa si intende per La privacy avanzata nel linguaggio dell’informatica? (La privacy avanzata)",
+     "Quale frase definisce correttamente La privacy avanzata tra le seguenti? (La privacy avanzata)",
+     "Come si applica La privacy avanzata in un esempio concreto di calcolo o di dato? (La privacy avanzata)",
+     "Quale passaggio è essenziale quando si lavora con La privacy avanzata? (La privacy avanzata)",
+     "Racconta in due battute il motivo per cui La privacy avanzata ha un ruolo centrale. (La privacy avanzata)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La privacy avanzata e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La privacy avanzata al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La privacy avanzata.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La privacy avanzata e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La privacy avanzata",
+     "concetto chiave di La privacy avanzata",
+     "esempio di La privacy avanzata",
+     "importanza di La privacy avanzata",
+     "verifica di La privacy avanzata"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l22": {
+   "it": {
+    "title": "I sistemi distribuiti",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di i sistemi distribuiti aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di i sistemi distribuiti. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è I sistemi distribuiti e come si usa nel contesto della informatica. (I sistemi distribuiti)",
+     "Quali sono le due caratteristiche principali di I sistemi distribuiti che si devono ricordare? (I sistemi distribuiti)",
+     "Cita un esempio concreto di I sistemi distribuiti nella vita quotidiana o nel computer. (I sistemi distribuiti)",
+     "Perché I sistemi distribuiti è importante nello studio dell’informatica? Rispondi in una frase. (I sistemi distribuiti)",
+     "Indica con quali parole chiave si può descrivere I sistemi distribuiti e il suo ruolo. (I sistemi distribuiti)"
+    ],
+    "test": [
+     "Cosa si intende per I sistemi distribuiti nel linguaggio dell’informatica? (I sistemi distribuiti)",
+     "Quale frase definisce correttamente I sistemi distribuiti tra le seguenti? (I sistemi distribuiti)",
+     "Come si applica I sistemi distribuiti in un esempio concreto di calcolo o di dato? (I sistemi distribuiti)",
+     "Quale passaggio è essenziale quando si lavora con I sistemi distribuiti? (I sistemi distribuiti)",
+     "Racconta in due battute il motivo per cui I sistemi distribuiti ha un ruolo centrale. (I sistemi distribuiti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di I sistemi distribuiti e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di I sistemi distribuiti al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di I sistemi distribuiti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di I sistemi distribuiti e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su I sistemi distribuiti",
+     "concetto chiave di I sistemi distribuiti",
+     "esempio di I sistemi distribuiti",
+     "importanza di I sistemi distribuiti",
+     "verifica di I sistemi distribuiti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l23": {
+   "it": {
+    "title": "La sicurezza delle reti",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la sicurezza delle reti aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la sicurezza delle reti. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La sicurezza delle reti e come si usa nel contesto della informatica. (La sicurezza delle reti)",
+     "Quali sono le due caratteristiche principali di La sicurezza delle reti che si devono ricordare? (La sicurezza delle reti)",
+     "Cita un esempio concreto di La sicurezza delle reti nella vita quotidiana o nel computer. (La sicurezza delle reti)",
+     "Perché La sicurezza delle reti è importante nello studio dell’informatica? Rispondi in una frase. (La sicurezza delle reti)",
+     "Indica con quali parole chiave si può descrivere La sicurezza delle reti e il suo ruolo. (La sicurezza delle reti)"
+    ],
+    "test": [
+     "Cosa si intende per La sicurezza delle reti nel linguaggio dell’informatica? (La sicurezza delle reti)",
+     "Quale frase definisce correttamente La sicurezza delle reti tra le seguenti? (La sicurezza delle reti)",
+     "Come si applica La sicurezza delle reti in un esempio concreto di calcolo o di dato? (La sicurezza delle reti)",
+     "Quale passaggio è essenziale quando si lavora con La sicurezza delle reti? (La sicurezza delle reti)",
+     "Racconta in due battute il motivo per cui La sicurezza delle reti ha un ruolo centrale. (La sicurezza delle reti)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La sicurezza delle reti e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La sicurezza delle reti al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La sicurezza delle reti.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La sicurezza delle reti e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La sicurezza delle reti",
+     "concetto chiave di La sicurezza delle reti",
+     "esempio di La sicurezza delle reti",
+     "importanza di La sicurezza delle reti",
+     "verifica di La sicurezza delle reti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l24": {
+   "it": {
+    "title": "La governance dei dati",
+    "theory": "L’informatica copre architettura, programmazione, basi di dati, reti, algoritmi e sicurezza. In questa lezione si approfondiscono i temi avanzati con esempi e esercizi concreti.",
+    "sample": "Un esempio concreto di la governance dei dati aiuta a capire come applicare il concetto nel pratico e a fissare le nozioni fondamentali della lezione.",
+    "worked": "Partiamo dal concetto di la governance dei dati. Analizziamo l’esempio passo dopo passo: prima si identificano gli elementi essenziali, poi si applica la regola corrispondente e si verifica il risultato con un controllo finale. In questo modo il ragionamento diventa chiaro e si consolida l’apprendimento della lezione di informatica.",
+    "exercises": [
+     "Spiega con parole semplici cos’è La governance dei dati e come si usa nel contesto della informatica. (La governance dei dati)",
+     "Quali sono le due caratteristiche principali di La governance dei dati che si devono ricordare? (La governance dei dati)",
+     "Cita un esempio concreto di La governance dei dati nella vita quotidiana o nel computer. (La governance dei dati)",
+     "Perché La governance dei dati è importante nello studio dell’informatica? Rispondi in una frase. (La governance dei dati)",
+     "Indica con quali parole chiave si può descrivere La governance dei dati e il suo ruolo. (La governance dei dati)"
+    ],
+    "test": [
+     "Cosa si intende per La governance dei dati nel linguaggio dell’informatica? (La governance dei dati)",
+     "Quale frase definisce correttamente La governance dei dati tra le seguenti? (La governance dei dati)",
+     "Come si applica La governance dei dati in un esempio concreto di calcolo o di dato? (La governance dei dati)",
+     "Quale passaggio è essenziale quando si lavora con La governance dei dati? (La governance dei dati)",
+     "Racconta in due battute il motivo per cui La governance dei dati ha un ruolo centrale. (La governance dei dati)"
+    ],
+    "steps": [
+     "Innanzitutto leggi con attenzione il concetto di La governance dei dati e identifica i termini chiave usati nella lezione.",
+     "Poi analizza l’esempio passo passo, applicando la regola principale di La governance dei dati al caso concreto proposto.",
+     "Successivamente risolve gli esercizi uno per uno, usando lo stesso ragionamento visto nell’esempio di La governance dei dati.",
+     "Verifica ogni risposta controllando che sia coerente con il concetto di La governance dei dati e con la regola applicata."
+    ],
+    "answers": [
+     "risposta corretta su La governance dei dati",
+     "concetto chiave di La governance dei dati",
+     "esempio di La governance dei dati",
+     "importanza di La governance dei dati",
+     "verifica di La governance dei dati"
+    ]
+   }
+  }
+ }
+}
