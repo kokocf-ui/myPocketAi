@@ -166,7 +166,7 @@ function showNationalTransitSearch(choice){
   seq++;clearTimeout(timer);abort?.abort();point=null;field.value='';
   choices.replaceChildren();selectedText.textContent='';
   if(country)status.textContent=t('short');
-  if(!field.disabled)field.focus();
+  // Do not auto-focus the destination field: the user must tap it to type again.
  };
  field.addEventListener('input',()=>{
   seq++;clearTimeout(timer);abort?.abort();point=null;choices.replaceChildren();selectedText.textContent='';
