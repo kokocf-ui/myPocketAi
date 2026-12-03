@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "1re",
+ "version": "0a4a28fa4158af506fbbbbd60119085c1f469b75381deff200b85c92d9537584",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901648A.htm",
+ "sourceTitle": "Programme d’enseignement de spécialité de sciences de la vie et de la Terre de première générale, arrêté du 17-1-2019 (BO spécial n° 1 du 22 janvier 2019, NOR MENE1901648A) : transmission, variation et expression du patrimoine génétique ; la dynamique interne de la Terre ; écosystèmes et services environnementaux ; variation génétique et santé ; le fonctionnement du système immunitaire humain",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · SVT · Première",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Transmission, variation et expression du patrimoine génétique",
+   "keys": [
+    "eu-year-fr-medium-1re-l01",
+    "eu-year-fr-medium-1re-l02",
+    "eu-year-fr-medium-1re-l03",
+    "eu-year-fr-medium-1re-l04",
+    "eu-year-fr-medium-1re-l05",
+    "eu-year-fr-medium-1re-l06"
+   ]
+  },
+  {
+   "title": "La dynamique interne de la Terre",
+   "keys": [
+    "eu-year-fr-medium-1re-l07",
+    "eu-year-fr-medium-1re-l08",
+    "eu-year-fr-medium-1re-l09",
+    "eu-year-fr-medium-1re-l10",
+    "eu-year-fr-medium-1re-l11",
+    "eu-year-fr-medium-1re-l12"
+   ]
+  },
+  {
+   "title": "Écosystèmes et services environnementaux",
+   "keys": [
+    "eu-year-fr-medium-1re-l13",
+    "eu-year-fr-medium-1re-l14",
+    "eu-year-fr-medium-1re-l15",
+    "eu-year-fr-medium-1re-l16",
+    "eu-year-fr-medium-1re-l17",
+    "eu-year-fr-medium-1re-l18"
+   ]
+  },
+  {
+   "title": "Variation génétique, santé et immunité",
+   "keys": [
+    "eu-year-fr-medium-1re-l19",
+    "eu-year-fr-medium-1re-l20",
+    "eu-year-fr-medium-1re-l21",
+    "eu-year-fr-medium-1re-l22",
+    "eu-year-fr-medium-1re-l23",
+    "eu-year-fr-medium-1re-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-1re-l01": {
+   "fr": {
+    "title": "Les divisions cellulaires des eucaryotes",
+    "theory": "Le cycle cellulaire alterne interphase et mitose. Pendant l’interphase (phase S), l’ADN est répliqué : chaque chromosome passe à deux chromatides. La mitose (prophase, métaphase, anaphase, télophase) sépare les chromatides et donne deux cellules-filles génétiquement identiques. Les cellules filles forment un clone, sauf mutation.",
+    "sample": "La quantité d’ADN par cellule passe de Q à 2Q pendant la phase S, puis revient à Q à la fin de la mitose.",
+    "worked": "La réplication double l’ADN, la mitose le répartit équitablement entre les deux cellules-filles.",
+    "exercises": [
+     "Décris les phases du cycle cellulaire.",
+     "Que se passe-t-il pendant la phase S ?",
+     "Décris les quatre phases de la mitose.",
+     "Qu’est-ce qu’une chromatide ?",
+     "Trace l’évolution de la quantité d’ADN au cours d’un cycle."
+    ],
+    "test": [
+     "Pendant quelle phase l’ADN est-il répliqué ?",
+     "Combien de chromatides a un chromosome après réplication ?",
+     "Pendant quelle phase de la mitose les chromatides se séparent-elles ?",
+     "Comment appelle-t-on un ensemble de cellules génétiquement identiques ?",
+     "Quelle quantité d’ADN après la phase S si elle valait Q avant ?"
+    ],
+    "steps": [
+     "Repère la réplication en phase S.",
+     "Suis la séparation des chromatides en anaphase.",
+     "Conclus sur l’identité des cellules-filles."
+    ],
+    "answers": [
+     "la phase S",
+     "deux",
+     "l’anaphase",
+     "un clone",
+     "2Q"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l02": {
+   "fr": {
+    "title": "La réplication semi-conservative de l’ADN",
+    "theory": "La réplication de l’ADN est semi-conservative : les deux brins se séparent et chacun sert de modèle pour la synthèse d’un brin complémentaire par l’ADN polymérase. Chaque molécule fille contient un brin ancien et un brin nouveau. Ce mécanisme a été démontré par l’expérience de Meselson et Stahl (1958), utilisant de l’azote lourd ¹⁵N.",
+    "sample": "Après une génération en milieu ¹⁴N, des bactéries cultivées en ¹⁵N ont un ADN de densité intermédiaire ; après deux générations, la moitié est intermédiaire et la moitié légère.",
+    "worked": "Ces résultats ne s’expliquent que par une réplication semi-conservative.",
+    "exercises": [
+     "Que signifie semi-conservative ?",
+     "Quelle enzyme réalise la réplication ?",
+     "Décris l’expérience de Meselson et Stahl.",
+     "Pourquoi utiliser de l’azote lourd ?",
+     "Prévois le résultat après trois générations."
+    ],
+    "test": [
+     "Quelle enzyme synthétise le nouveau brin d’ADN ?",
+     "Quelle densité a l’ADN après une génération en ¹⁴N ?",
+     "En quelle année a eu lieu l’expérience de Meselson et Stahl ?",
+     "Quel isotope lourd de l’azote est utilisé ?",
+     "Combien de brins anciens dans chaque molécule fille ?"
+    ],
+    "steps": [
+     "Sépare les deux brins parentaux.",
+     "Construis chaque brin complémentaire.",
+     "Analyse la composition des molécules filles."
+    ],
+    "answers": [
+     "l’ADN polymérase",
+     "intermédiaire",
+     "1958",
+     "l’azote 15",
+     "un"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l03": {
+   "fr": {
+    "title": "Mutations et réparation de l’ADN",
+    "theory": "Une mutation est une modification de la séquence de l’ADN : substitution, insertion ou délétion de nucléotides. Elle survient spontanément lors d’erreurs de réplication ou sous l’effet d’agents mutagènes (UV, rayons X, certaines substances). La plupart des lésions sont réparées par des systèmes enzymatiques. Les mutations non réparées sont transmises aux cellules filles ; dans les cellules germinales, elles peuvent être transmises à la descendance.",
+    "sample": "Les personnes atteintes de xeroderma pigmentosum, dont le système de réparation est déficient, développent de nombreux cancers de la peau au soleil.",
+    "worked": "La réparation de l’ADN limite l’accumulation des mutations causées par les UV.",
+    "exercises": [
+     "Cite trois types de mutations.",
+     "Quelles sont les causes des mutations ?",
+     "Quel est le rôle des systèmes de réparation ?",
+     "Distingue mutation somatique et germinale.",
+     "Explique l’exemple du xeroderma pigmentosum."
+    ],
+    "test": [
+     "Comment appelle-t-on le remplacement d’un nucléotide par un autre ?",
+     "Quel rayonnement solaire est mutagène ?",
+     "Quelles mutations peuvent être transmises à la descendance ?",
+     "Quelle maladie résulte d’un défaut de réparation ?",
+     "Comment appelle-t-on la perte de nucléotides ?"
+    ],
+    "steps": [
+     "Compare la séquence normale et mutée.",
+     "Identifie le type de mutation.",
+     "Déduis ses conséquences possibles."
+    ],
+    "answers": [
+     "une substitution",
+     "les UV",
+     "les mutations germinales",
+     "le xeroderma pigmentosum",
+     "une délétion"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l04": {
+   "fr": {
+    "title": "La transcription",
+    "theory": "L’expression d’un gène commence par la transcription dans le noyau : un brin de l’ADN sert de modèle à l’ARN polymérase pour synthétiser un ARN messager (ARNm), complémentaire, où l’uracile (U) remplace la thymine (T). Chez les eucaryotes, l’ARN pré-messager subit une maturation (épissage) qui élimine les introns et conserve les exons. Un même gène peut donner plusieurs ARNm par épissage alternatif.",
+    "sample": "Brin transcrit d’ADN : TACGGA ; ARNm obtenu : AUGCCU.",
+    "worked": "Chaque base de l’ARNm est complémentaire du brin transcrit, avec U face à A.",
+    "exercises": [
+     "Où se déroule la transcription ?",
+     "Quelle enzyme la réalise ?",
+     "Écris l’ARNm correspondant au brin transcrit TTAGCA.",
+     "Qu’est-ce que l’épissage ?",
+     "Qu’est-ce que l’épissage alternatif ?"
+    ],
+    "test": [
+     "Quelle enzyme synthétise l’ARNm ?",
+     "Quelle base remplace la thymine dans l’ARN ?",
+     "Quel ARNm pour le brin transcrit TACGGA ?",
+     "Quelles séquences sont éliminées lors de l’épissage ?",
+     "Dans quel compartiment a lieu la transcription chez les eucaryotes ?"
+    ],
+    "steps": [
+     "Repère le brin transcrit.",
+     "Applique la complémentarité en remplaçant T par U.",
+     "Décris la maturation de l’ARN."
+    ],
+    "answers": [
+     "l’ARN polymérase",
+     "l’uracile",
+     "AUGCCU",
+     "les introns",
+     "le noyau"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l05": {
+   "fr": {
+    "title": "La traduction et le code génétique",
+    "theory": "La traduction a lieu dans le cytoplasme, au niveau des ribosomes. L’ARNm est lu par groupes de trois nucléotides, les codons ; chaque codon correspond à un acide aminé selon le code génétique, universel et redondant (64 codons pour 20 acides aminés). La lecture commence au codon initiateur AUG (méthionine) et s’arrête à un codon stop (UAA, UAG, UGA).",
+    "sample": "ARNm : AUG GCU UGG UAA → Méthionine – Alanine – Tryptophane – stop.",
+    "worked": "La séquence de codons détermine la séquence d’acides aminés de la protéine.",
+    "exercises": [
+     "Où a lieu la traduction ?",
+     "Qu’est-ce qu’un codon ?",
+     "Pourquoi le code est-il redondant ?",
+     "Traduis AUG UUU GGC UGA.",
+     "Pourquoi dit-on que le code est universel ?"
+    ],
+    "test": [
+     "Quel organite réalise la traduction ?",
+     "Quel est le codon initiateur ?",
+     "Combien de codons existe-t-il ?",
+     "Combien d’acides aminés différents ?",
+     "Cite un codon stop."
+    ],
+    "steps": [
+     "Découpe l’ARNm en codons à partir de AUG.",
+     "Traduis chaque codon avec le code génétique.",
+     "Arrête la lecture au codon stop."
+    ],
+    "answers": [
+     "le ribosome",
+     "AUG",
+     "64",
+     "20",
+     "UAA"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l06": {
+   "fr": {
+    "title": "Les enzymes, protéines aux propriétés catalytiques",
+    "theory": "Les enzymes sont des protéines qui catalysent des réactions chimiques spécifiques. Leur site actif, de forme complémentaire du substrat, fixe ce dernier pour former un complexe enzyme-substrat. L’activité enzymatique dépend de la température et du pH : elle est maximale à une valeur optimale (37 °C pour la plupart des enzymes humaines) et une chaleur excessive dénature la protéine.",
+    "sample": "L’activité de la pepsine gastrique est maximale à pH 2 ; à pH 7, elle est presque nulle.",
+    "worked": "La pepsine est adaptée au milieu très acide de l’estomac, où elle digère les protéines.",
+    "exercises": [
+     "Qu’est-ce qu’un site actif ?",
+     "Pourquoi les enzymes sont-elles spécifiques ?",
+     "Comment la température influence-t-elle l’activité ?",
+     "Que signifie dénaturer une enzyme ?",
+     "Pourquoi la pepsine fonctionne-t-elle dans l’estomac ?"
+    ],
+    "test": [
+     "Quelle partie de l’enzyme fixe le substrat ?",
+     "À quel pH la pepsine est-elle la plus active ?",
+     "Quelle est la température optimale des enzymes humaines ?",
+     "Que forme l’enzyme avec son substrat ?",
+     "Que provoque une chaleur excessive sur une enzyme ?"
+    ],
+    "steps": [
+     "Repère l’optimum sur la courbe d’activité.",
+     "Explique l’effet du facteur étudié.",
+     "Relie l’optimum au milieu de fonctionnement."
+    ],
+    "answers": [
+     "le site actif",
+     "pH 2",
+     "37 °C",
+     "un complexe enzyme-substrat",
+     "sa dénaturation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l07": {
+   "fr": {
+    "title": "La structure du globe terrestre",
+    "theory": "L’étude de la propagation des ondes sismiques (ondes P et S) a révélé la structure interne de la Terre : croûte, manteau, noyau externe liquide, noyau interne solide. Les discontinuités de Mohorovičić (croûte/manteau) et de Gutenberg (manteau/noyau, vers 2 900 km) sont des changements brusques de vitesse des ondes. Les ondes S ne traversent pas les liquides, ce qui prouve que le noyau externe est liquide.",
+    "sample": "Les ondes S ne sont plus enregistrées au-delà d’une certaine distance angulaire de l’épicentre : c’est la zone d’ombre.",
+    "worked": "Cette zone d’ombre s’explique par le noyau externe liquide qui arrête les ondes S.",
+    "exercises": [
+     "Distingue ondes P et ondes S.",
+     "Qu’est-ce que la discontinuité de Mohorovičić ?",
+     "À quelle profondeur se trouve la discontinuité de Gutenberg ?",
+     "Comment prouve-t-on que le noyau externe est liquide ?",
+     "Qu’est-ce que la zone d’ombre ?"
+    ],
+    "test": [
+     "Quelles ondes ne traversent pas les liquides ?",
+     "À quelle profondeur se trouve la limite manteau-noyau ?",
+     "Quelle couche du noyau est liquide ?",
+     "Comment s’appelle la limite croûte-manteau ?",
+     "Quel état a le noyau interne ?"
+    ],
+    "steps": [
+     "Analyse la vitesse des ondes en profondeur.",
+     "Repère les discontinuités.",
+     "Déduis la structure et l’état des couches."
+    ],
+    "answers": [
+     "les ondes S",
+     "vers 2 900 km",
+     "le noyau externe",
+     "le Moho",
+     "solide"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l08": {
+   "fr": {
+    "title": "Croûte continentale et croûte océanique",
+    "theory": "La croûte continentale, épaisse de 30 km en moyenne, est principalement granitique, de densité 2,7, et peut être très ancienne (jusqu’à 4 milliards d’années). La croûte océanique, fine (environ 7 km), est formée de basalte et de gabbro, de densité 2,9, et n’a pas plus de 200 millions d’années. Ces différences expliquent l’altitude des continents et la profondeur des océans.",
+    "sample": "Les plus vieilles roches océaniques connues datent de 180 millions d’années environ, alors que des roches continentales dépassent 4 milliards d’années.",
+    "worked": "La croûte océanique est recyclée par subduction, contrairement à la croûte continentale.",
+    "exercises": [
+     "Compare épaisseur et composition des deux croûtes.",
+     "Compare leurs densités.",
+     "Pourquoi la croûte océanique est-elle jeune ?",
+     "Décris la composition de la croûte océanique.",
+     "Pourquoi les continents sont-ils en altitude ?"
+    ],
+    "test": [
+     "Quelle roche domine la croûte continentale ?",
+     "Quelle est l’épaisseur moyenne de la croûte océanique ?",
+     "Quelle croûte est la plus dense ?",
+     "Quel âge maximum pour la croûte océanique ?",
+     "Quelles roches forment la croûte océanique ?"
+    ],
+    "steps": [
+     "Compare les caractéristiques des deux croûtes.",
+     "Relie densité et altitude.",
+     "Explique la différence d’âge."
+    ],
+    "answers": [
+     "le granite",
+     "environ 7 km",
+     "la croûte océanique",
+     "environ 200 millions d’années",
+     "le basalte et le gabbro"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l09": {
+   "fr": {
+    "title": "Lithosphère et asthénosphère",
+    "theory": "La lithosphère (croûte + manteau supérieur rigide), épaisse d’environ 100 km, repose sur l’asthénosphère, plus ductile. La limite entre les deux correspond à l’isotherme 1 300 °C. Les ondes sismiques ralentissent dans l’asthénosphère : c’est la zone à moindre vitesse (LVZ). La lithosphère est découpée en plaques mobiles.",
+    "sample": "Sous un océan ancien, la lithosphère refroidie s’épaissit et s’alourdit ; elle peut devenir plus dense que l’asthénosphère et s’enfoncer.",
+    "worked": "C’est le moteur principal de la subduction et du mouvement des plaques.",
+    "exercises": [
+     "Définis la lithosphère.",
+     "Quelle isotherme marque sa base ?",
+     "Qu’est-ce que la LVZ ?",
+     "Pourquoi la lithosphère océanique s’épaissit-elle en vieillissant ?",
+     "Quel est le moteur principal de la subduction ?"
+    ],
+    "test": [
+     "Quelle est l’épaisseur moyenne de la lithosphère ?",
+     "Quelle isotherme marque la limite lithosphère-asthénosphère ?",
+     "Que signifie LVZ ?",
+     "Quelle couche est ductile sous la lithosphère ?",
+     "Que fait une lithosphère devenue plus dense que l’asthénosphère ?"
+    ],
+    "steps": [
+     "Définis les deux enveloppes.",
+     "Situe la limite thermique.",
+     "Explique l’évolution de la lithosphère océanique."
+    ],
+    "answers": [
+     "environ 100 km",
+     "1 300 °C",
+     "zone à moindre vitesse",
+     "l’asthénosphère",
+     "elle s’enfonce"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l10": {
+   "fr": {
+    "title": "Les dorsales et l’expansion océanique",
+    "theory": "Au niveau des dorsales, la lithosphère s’amincit et les plaques divergent. La décompression du manteau provoque sa fusion partielle : le magma produit forme une nouvelle croûte océanique (basaltes en surface, gabbros en profondeur). Les anomalies magnétiques symétriques de part et d’autre de la dorsale permettent de calculer la vitesse d’expansion.",
+    "sample": "Une anomalie magnétique datée de 10 millions d’années se trouve à 200 km de l’axe de la dorsale.",
+    "worked": "Vitesse de demi-expansion : 200 km ÷ 10 Ma = 2 cm/an ; vitesse d’expansion totale : 4 cm/an.",
+    "exercises": [
+     "Que se passe-t-il au niveau d’une dorsale ?",
+     "Pourquoi le manteau fond-il partiellement ?",
+     "Que sont les anomalies magnétiques ?",
+     "Calcule une vitesse : 150 km pour 5 Ma.",
+     "Pourquoi les anomalies sont-elles symétriques ?"
+    ],
+    "test": [
+     "Quel mouvement ont les plaques au niveau d’une dorsale ?",
+     "Quelle cause provoque la fusion partielle du manteau ?",
+     "Quelle est la vitesse de demi-expansion dans l’exemple ?",
+     "Quelle roche forme la croûte océanique en surface ?",
+     "Quelle propriété des roches enregistre les inversions du champ ?"
+    ],
+    "steps": [
+     "Mesure la distance d’une anomalie à l’axe.",
+     "Ensuite : Divise par son âge.",
+     "Double pour obtenir la vitesse d’expansion totale."
+    ],
+    "answers": [
+     "la divergence",
+     "la décompression",
+     "2 cm/an",
+     "le basalte",
+     "l’aimantation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l11": {
+   "fr": {
+    "title": "Les zones de subduction",
+    "theory": "Dans une zone de subduction, la lithosphère océanique plonge sous une autre plaque. Elle se caractérise par une fosse océanique, des séismes de plus en plus profonds (plan de Wadati-Benioff, jusqu’à 700 km) et un volcanisme explosif. La déshydratation de la plaque plongeante libère de l’eau qui provoque la fusion partielle du manteau sus-jacent et la formation d’un magma andésitique.",
+    "sample": "Au Japon, les foyers sismiques s’approfondissent d’est en ouest, dessinant un plan incliné qui plonge sous l’archipel.",
+    "worked": "Ce plan de Wadati-Benioff matérialise la plaque Pacifique qui s’enfonce.",
+    "exercises": [
+     "Décris une zone de subduction.",
+     "Qu’est-ce que le plan de Wadati-Benioff ?",
+     "Pourquoi le volcanisme est-il explosif ?",
+     "Quel est le rôle de l’eau dans la fusion du manteau ?",
+     "Cite une zone de subduction."
+    ],
+    "test": [
+     "Jusqu’à quelle profondeur descendent les séismes de subduction ?",
+     "Quel relief marque l’entrée en subduction ?",
+     "Quelle plaque plonge sous le Japon ?",
+     "Quel type de magma se forme en subduction ?",
+     "Quel élément libéré par la plaque déclenche la fusion ?"
+    ],
+    "steps": [
+     "Repère la fosse et les foyers sismiques.",
+     "Trace le plan de Wadati-Benioff.",
+     "Explique la formation du magma."
+    ],
+    "answers": [
+     "environ 700 km",
+     "une fosse océanique",
+     "la plaque Pacifique",
+     "un magma andésitique",
+     "l’eau"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l12": {
+   "fr": {
+    "title": "Les points chauds",
+    "theory": "Certains volcans intraplaques sont alimentés par un point chaud, panache de manteau chaud qui remonte de grande profondeur et reste fixe. La plaque se déplaçant au-dessus, il se forme un alignement de volcans de plus en plus âgés en s’éloignant du point chaud. L’archipel d’Hawaï et La Réunion en sont des exemples.",
+    "sample": "À Hawaï, l’île de Kauai a 5 millions d’années et se trouve à 500 km de l’île active d’Hawaï.",
+    "worked": "Vitesse de la plaque Pacifique : 500 km ÷ 5 Ma = 100 km/Ma, soit 10 cm/an.",
+    "exercises": [
+     "Qu’est-ce qu’un point chaud ?",
+     "Pourquoi forme-t-il un alignement de volcans ?",
+     "Cite deux points chauds.",
+     "Calcule la vitesse de la plaque dans l’exemple.",
+     "Comment les points chauds prouvent-ils le mouvement des plaques ?"
+    ],
+    "test": [
+     "Quelle vitesse de plaque dans l’exemple ?",
+     "Le point chaud se déplace-t-il ?",
+     "Quelle île de l’océan Indien est liée à un point chaud ?",
+     "Quel âge a l’île de Kauai ?",
+     "Comment évolue l’âge des volcans en s’éloignant du point chaud ?"
+    ],
+    "steps": [
+     "Relève l’âge et la distance des volcans.",
+     "Calcule la vitesse de la plaque.",
+     "Déduis le sens du mouvement."
+    ],
+    "answers": [
+     "10 cm/an",
+     "non, il est fixe",
+     "La Réunion",
+     "5 millions d’années",
+     "il augmente"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l13": {
+   "fr": {
+    "title": "Les écosystèmes, des interactions dynamiques",
+    "theory": "Un écosystème est constitué d’une biocénose (êtres vivants) et d’un biotope (milieu) en interaction. Les interactions entre espèces sont variées : prédation, compétition, parasitisme, symbiose, mutualisme. Les flux de matière et d’énergie traversent l’écosystème selon des réseaux trophiques. L’écosystème évolue en permanence et peut se rétablir après une perturbation (résilience).",
+    "sample": "Les mycorhizes associent les racines des arbres et des champignons : l’arbre fournit des sucres, le champignon des ions minéraux et de l’eau.",
+    "worked": "C’est une relation mutualiste où les deux partenaires sont gagnants.",
+    "exercises": [
+     "Définis biocénose et biotope.",
+     "Cite cinq types d’interactions.",
+     "Qu’est-ce qu’une mycorhize ?",
+     "Qu’est-ce que la résilience ?",
+     "Construis un réseau trophique simple."
+    ],
+    "test": [
+     "Comment appelle-t-on l’ensemble des êtres vivants d’un écosystème ?",
+     "Quelle association lie racines et champignons ?",
+     "Que fournit l’arbre au champignon ?",
+     "Comment appelle-t-on la capacité à se rétablir après une perturbation ?",
+     "Comment appelle-t-on l’interaction où les deux partenaires gagnent ?"
+    ],
+    "steps": [
+     "Identifie les espèces en interaction.",
+     "Détermine le type d’interaction.",
+     "Explique ses conséquences pour l’écosystème."
+    ],
+    "answers": [
+     "la biocénose",
+     "la mycorhize",
+     "des sucres",
+     "la résilience",
+     "le mutualisme"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l14": {
+   "fr": {
+    "title": "Les services écosystémiques",
+    "theory": "Les écosystèmes rendent des services à l’humanité : services d’approvisionnement (nourriture, bois, eau), de régulation (pollinisation, épuration de l’eau, stockage du carbone), culturels (loisirs, paysages) et de soutien (formation des sols). La pollinisation par les insectes contribue à environ 35 % de la production alimentaire mondiale en volume.",
+    "sample": "Une forêt de bassin versant protège la qualité de l’eau potable d’une ville et lui évite de construire une usine de traitement coûteuse.",
+    "worked": "La ville de New York a ainsi préféré protéger les forêts des Catskills plutôt que construire une station d’épuration.",
+    "exercises": [
+     "Cite les quatre catégories de services écosystémiques.",
+     "Donne un exemple de service de régulation.",
+     "Quelle part de la production alimentaire dépend des pollinisateurs ?",
+     "Explique l’exemple de New York.",
+     "Pourquoi évaluer économiquement les services ?"
+    ],
+    "test": [
+     "Quel pourcentage de la production alimentaire dépend des pollinisateurs ?",
+     "Quel service rend une forêt pour l’eau potable ?",
+     "Quelle ville a protégé les forêts des Catskills ?",
+     "La pollinisation est-elle un service de régulation ou d’approvisionnement ?",
+     "Quel type de service représente le bois ?"
+    ],
+    "steps": [
+     "Identifie l’écosystème.",
+     "Classe les services qu’il rend.",
+     "Évalue les conséquences de sa dégradation."
+    ],
+    "answers": [
+     "environ 35 %",
+     "l’épuration de l’eau",
+     "New York",
+     "de régulation",
+     "d’approvisionnement"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l15": {
+   "fr": {
+    "title": "Gestion durable des écosystèmes",
+    "theory": "Les activités humaines modifient les écosystèmes : déforestation, pollution, surexploitation. Une gestion durable s’appuie sur des connaissances scientifiques et des indicateurs (biodiversité, qualité de l’eau). Elle peut restaurer des écosystèmes dégradés (renaturation de cours d’eau, replantation de haies) et utiliser des solutions fondées sur la nature.",
+    "sample": "La suppression d’un barrage sur la Sélune, en Normandie (2019-2022), a permis le retour des saumons sur des dizaines de kilomètres de rivière.",
+    "worked": "La restauration de la continuité écologique permet aux poissons migrateurs de rejoindre leurs frayères.",
+    "exercises": [
+     "Cite trois activités qui dégradent les écosystèmes.",
+     "Qu’est-ce qu’un indicateur écologique ?",
+     "Donne un exemple de restauration.",
+     "Qu’est-ce qu’une solution fondée sur la nature ?",
+     "Explique l’exemple de la Sélune."
+    ],
+    "test": [
+     "Quel poisson est revenu sur la Sélune ?",
+     "Dans quelle région coule la Sélune ?",
+     "Quel ouvrage a été supprimé ?",
+     "Où pondent les poissons migrateurs ?",
+     "Comment appelle-t-on la libre circulation des espèces dans un cours d’eau ?"
+    ],
+    "steps": [
+     "Identifie la dégradation.",
+     "Choisis des indicateurs de suivi.",
+     "Propose une mesure de restauration."
+    ],
+    "answers": [
+     "le saumon",
+     "la Normandie",
+     "un barrage",
+     "dans les frayères",
+     "la continuité écologique"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l16": {
+   "fr": {
+    "title": "Les cycles biogéochimiques",
+    "theory": "La matière circule entre les êtres vivants et le milieu selon des cycles : cycle du carbone (photosynthèse, respiration, décomposition, combustion) et cycle de l’azote (fixation par des bactéries, nitrification, absorption par les plantes). Les décomposeurs minéralisent la matière organique. Les activités humaines perturbent ces cycles, notamment par les combustibles fossiles et les engrais.",
+    "sample": "Les bactéries Rhizobium des nodosités des légumineuses fixent l’azote de l’air et le rendent assimilable par la plante.",
+    "worked": "Cette symbiose permet aux légumineuses de pousser sans engrais azoté.",
+    "exercises": [
+     "Décris le cycle du carbone.",
+     "Décris le cycle de l’azote.",
+     "Quel est le rôle des décomposeurs ?",
+     "Comment les légumineuses obtiennent-elles leur azote ?",
+     "Comment les activités humaines perturbent-elles ces cycles ?"
+    ],
+    "test": [
+     "Quelles bactéries fixent l’azote dans les nodosités ?",
+     "Quel processus capte le CO₂ atmosphérique ?",
+     "Comment appelle-t-on la transformation de matière organique en matière minérale ?",
+     "Quelle activité humaine libère du carbone fossile ?",
+     "Quelles plantes portent des nodosités ?"
+    ],
+    "steps": [
+     "Identifie les réservoirs de l’élément.",
+     "Décris les flux entre réservoirs.",
+     "Repère les perturbations humaines."
+    ],
+    "answers": [
+     "Rhizobium",
+     "la photosynthèse",
+     "la minéralisation",
+     "la combustion",
+     "les légumineuses"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l17": {
+   "fr": {
+    "title": "Les forêts, puits de carbone",
+    "theory": "Les forêts stockent du carbone dans le bois, les racines et les sols grâce à la photosynthèse. En France, la forêt couvre environ 31 % du territoire et absorbe environ 10 % des émissions nationales de CO₂. Les sécheresses, les incendies et les ravageurs (scolytes) liés au réchauffement réduisent ce puits. Diversifier les essences rend les forêts plus résilientes.",
+    "sample": "Depuis 2018, les épicéas de l’Est de la France meurent en masse sous l’attaque des scolytes, favorisés par les sécheresses.",
+    "worked": "Les arbres affaiblis par le manque d’eau résistent mal aux insectes : le puits de carbone diminue.",
+    "exercises": [
+     "Comment une forêt stocke-t-elle du carbone ?",
+     "Quelle part du territoire français est boisée ?",
+     "Quels facteurs réduisent le puits de carbone forestier ?",
+     "Qu’est-ce qu’un scolyte ?",
+     "Pourquoi diversifier les essences ?"
+    ],
+    "test": [
+     "Quelle part du territoire français est couverte de forêt ?",
+     "Quel insecte attaque les épicéas affaiblis ?",
+     "Quel processus permet aux arbres de capter le CO₂ ?",
+     "Quelle part des émissions françaises la forêt absorbe-t-elle ?",
+     "Depuis quelle année les épicéas meurent-ils en masse dans l’Est ?"
+    ],
+    "steps": [
+     "Identifie les réservoirs de carbone de la forêt.",
+     "Évalue les menaces climatiques.",
+     "Propose une gestion forestière résiliente."
+    ],
+    "answers": [
+     "environ 31 %",
+     "le scolyte",
+     "la photosynthèse",
+     "environ 10 %",
+     "2018"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l18": {
+   "fr": {
+    "title": "La haie, un écosystème au service de l’agriculture",
+    "theory": "La haie bocagère abrite une grande biodiversité : oiseaux, insectes auxiliaires, petits mammifères. Elle limite l’érosion des sols et le ruissellement, protège du vent les cultures et les animaux, stocke du carbone et fournit du bois. Depuis 1950, environ 70 % des haies françaises ont disparu ; des programmes de replantation visent à inverser cette tendance.",
+    "sample": "Un champ protégé par une haie perd beaucoup moins de terre lors des orages qu’un champ ouvert en pente.",
+    "worked": "Les racines et le talus de la haie freinent le ruissellement et retiennent les particules du sol.",
+    "exercises": [
+     "Cite quatre services rendus par une haie.",
+     "Quelle part des haies a disparu depuis 1950 ?",
+     "Pourquoi la haie limite-t-elle l’érosion ?",
+     "Qu’est-ce qu’un insecte auxiliaire ?",
+     "Pourquoi replanter des haies ?"
+    ],
+    "test": [
+     "Quelle part des haies françaises a disparu depuis 1950 ?",
+     "Quel paysage est formé de champs entourés de haies ?",
+     "Que freinent les racines et le talus de la haie ?",
+     "Quels insectes utiles abrite la haie ?",
+     "Contre quel élément climatique la haie protège-t-elle les cultures ?"
+    ],
+    "steps": [
+     "Inventorie les êtres vivants de la haie.",
+     "Identifie les services rendus.",
+     "Évalue l’intérêt d’une replantation."
+    ],
+    "answers": [
+     "environ 70 %",
+     "le bocage",
+     "le ruissellement",
+     "les auxiliaires",
+     "le vent"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l19": {
+   "fr": {
+    "title": "Mutations et cancers",
+    "theory": "Un cancer résulte de l’accumulation de mutations dans des cellules somatiques, qui se multiplient de façon incontrôlée et forment une tumeur. Les mutations touchent notamment des gènes contrôlant le cycle cellulaire (oncogènes, gènes suppresseurs de tumeurs). Des facteurs de risque augmentent ces mutations : tabac, alcool, UV, certains virus (HPV). La prévention et le dépistage sauvent des vies.",
+    "sample": "Le tabac est responsable d’environ 75 000 décès par an en France, dont une grande partie par cancers.",
+    "worked": "Arrêter de fumer réduit fortement le risque de cancer, à tout âge.",
+    "exercises": [
+     "Qu’est-ce qu’un cancer ?",
+     "Quels gènes sont touchés ?",
+     "Cite quatre facteurs de risque.",
+     "Quel virus est lié au cancer du col de l’utérus ?",
+     "Pourquoi le dépistage est-il utile ?"
+    ],
+    "test": [
+     "Combien de décès par an dus au tabac en France ?",
+     "Quel virus favorise le cancer du col de l’utérus ?",
+     "Dans quel type de cellules se produisent les mutations cancéreuses ?",
+     "Comment appelle-t-on une masse de cellules en prolifération ?",
+     "Quel vaccin prévient certains cancers ?"
+    ],
+    "steps": [
+     "Identifie les mutations accumulées.",
+     "Explique la perte de contrôle du cycle.",
+     "Relie aux facteurs de risque et à la prévention."
+    ],
+    "answers": [
+     "environ 75 000",
+     "le papillomavirus (HPV)",
+     "les cellules somatiques",
+     "une tumeur",
+     "le vaccin contre le HPV"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l20": {
+   "fr": {
+    "title": "Une maladie génétique : la mucoviscidose",
+    "theory": "La mucoviscidose est une maladie génétique récessive due à une mutation du gène CFTR, qui code une protéine canal de la membrane. La protéine défectueuse provoque un mucus épais dans les poumons et le tube digestif. Il faut deux allèles mutés pour être malade. Les traitements actuels associent kinésithérapie et nouvelles molécules correctrices de la protéine.",
+    "sample": "Deux parents porteurs sains (N//m) ont une probabilité de 1/4 d’avoir un enfant malade (m//m).",
+    "worked": "L’échiquier de croisement donne 1/4 N//N, 1/2 N//m et 1/4 m//m.",
+    "exercises": [
+     "Quel gène est muté dans la mucoviscidose ?",
+     "Pourquoi la maladie est-elle récessive ?",
+     "Quelle est la conséquence du mucus épais ?",
+     "Construis l’échiquier de croisement de l’exemple.",
+     "Qu’est-ce qu’un porteur sain ?"
+    ],
+    "test": [
+     "Quel gène est responsable de la mucoviscidose ?",
+     "Combien d’allèles mutés faut-il pour être malade ?",
+     "Quelle probabilité d’enfant malade pour deux porteurs sains ?",
+     "Quel type de protéine code le gène CFTR ?",
+     "Quels organes sont touchés par le mucus épais ?"
+    ],
+    "steps": [
+     "Écris les génotypes des parents.",
+     "Construis l’échiquier des gamètes.",
+     "Calcule la probabilité d’enfant malade."
+    ],
+    "answers": [
+     "CFTR",
+     "deux",
+     "1/4",
+     "un canal membranaire",
+     "les poumons et le tube digestif"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l21": {
+   "fr": {
+    "title": "L’immunité innée",
+    "theory": "L’immunité innée est la première ligne de défense, présente dès la naissance, rapide et peu spécifique. Elle comprend les barrières naturelles et la réaction inflammatoire aiguë : des cellules sentinelles reconnaissent des motifs moléculaires des pathogènes et libèrent des médiateurs chimiques qui attirent les phagocytes (granulocytes, macrophages). Les anti-inflammatoires atténuent les symptômes.",
+    "sample": "Après une piqûre d’écharde, les macrophages libèrent des médiateurs comme l’histamine, qui dilatent les vaisseaux : le site rougit et gonfle.",
+    "worked": "Les médiateurs chimiques provoquent les symptômes de l’inflammation et recrutent les phagocytes.",
+    "exercises": [
+     "Quelles sont les caractéristiques de l’immunité innée ?",
+     "Que reconnaissent les cellules sentinelles ?",
+     "Quel est le rôle des médiateurs chimiques ?",
+     "Cite deux types de phagocytes.",
+     "Comment agissent les anti-inflammatoires ?"
+    ],
+    "test": [
+     "Quel médiateur chimique dilate les vaisseaux ?",
+     "Cite un type de phagocyte.",
+     "L’immunité innée est-elle rapide ou lente ?",
+     "Quel signe de l’inflammation est lié à la vasodilatation ?",
+     "Quels médicaments atténuent l’inflammation ?"
+    ],
+    "steps": [
+     "Décris la reconnaissance du pathogène.",
+     "Explique le rôle des médiateurs chimiques.",
+     "Décris l’action des phagocytes."
+    ],
+    "answers": [
+     "l’histamine",
+     "le macrophage",
+     "rapide",
+     "la rougeur",
+     "les anti-inflammatoires"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l22": {
+   "fr": {
+    "title": "L’immunité adaptative",
+    "theory": "L’immunité adaptative, propre aux vertébrés, est spécifique et plus lente. Les cellules dendritiques présentent les antigènes aux lymphocytes T dans les ganglions. Les lymphocytes B sélectionnés se multiplient et se différencient en plasmocytes producteurs d’anticorps. Les lymphocytes T CD8 deviennent cytotoxiques et détruisent les cellules infectées ; les lymphocytes T CD4 coordonnent la réponse.",
+    "sample": "Un anticorps est une protéine en forme de Y qui se fixe à un antigène précis : il forme un complexe immun qui facilite la phagocytose.",
+    "worked": "La spécificité de l’anticorps vient de ses régions variables, complémentaires de l’antigène.",
+    "exercises": [
+     "Quelles cellules présentent les antigènes ?",
+     "Que deviennent les lymphocytes B activés ?",
+     "Quel est le rôle des lymphocytes T CD8 ?",
+     "Quel est le rôle des lymphocytes T CD4 ?",
+     "Décris la structure d’un anticorps."
+    ],
+    "test": [
+     "Quelles cellules produisent les anticorps ?",
+     "Quelle forme a un anticorps ?",
+     "Quels lymphocytes détruisent les cellules infectées ?",
+     "Où se fait la présentation des antigènes ?",
+     "Que forme un anticorps fixé à son antigène ?"
+    ],
+    "steps": [
+     "Décris la présentation de l’antigène.",
+     "Explique la sélection et l’amplification des lymphocytes.",
+     "Décris les effecteurs de la réponse."
+    ],
+    "answers": [
+     "les plasmocytes",
+     "en Y",
+     "les lymphocytes T CD8",
+     "dans les ganglions lymphatiques",
+     "un complexe immun"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l23": {
+   "fr": {
+    "title": "La mémoire immunitaire et la vaccination",
+    "theory": "Après une première réponse adaptative, des lymphocytes B et T mémoire persistent longtemps. Lors d’un second contact avec le même antigène, la réponse secondaire est plus rapide, plus intense et produit des anticorps plus affins. La vaccination provoque une réponse primaire sans maladie, grâce à un antigène inoffensif associé à un adjuvant qui stimule l’immunité innée.",
+    "sample": "Après la première dose, le taux d’anticorps est faible et apparaît en 2 semaines ; après le rappel, il est cent fois plus élevé en quelques jours.",
+    "worked": "Le rappel mobilise les lymphocytes mémoire : c’est la réponse secondaire.",
+    "exercises": [
+     "Qu’est-ce qu’un lymphocyte mémoire ?",
+     "Compare réponse primaire et secondaire.",
+     "Quel est le rôle de l’adjuvant ?",
+     "Pourquoi faire des rappels ?",
+     "Qu’est-ce que le phénotype immunitaire ?"
+    ],
+    "test": [
+     "Quelles cellules gardent le souvenir de l’antigène ?",
+     "Comment appelle-t-on la réponse lors du second contact ?",
+     "Quel composant du vaccin stimule l’immunité innée ?",
+     "Combien de fois plus d’anticorps après le rappel dans l’exemple ?",
+     "En combien de temps apparaissent les anticorps après la première dose ?"
+    ],
+    "steps": [
+     "Compare les deux réponses sur un graphique.",
+     "Identifie le rôle des cellules mémoire.",
+     "Relie au principe de la vaccination."
+    ],
+    "answers": [
+     "les lymphocytes mémoire",
+     "la réponse secondaire",
+     "l’adjuvant",
+     "cent fois",
+     "2 semaines"
+    ]
+   }
+  },
+  "eu-year-fr-medium-1re-l24": {
+   "fr": {
+    "title": "Immunité et médecine moderne",
+    "theory": "Les connaissances sur l’immunité permettent de nouveaux traitements : anticorps monoclonaux produits en laboratoire, immunothérapies qui réactivent les lymphocytes contre les cellules cancéreuses, vaccins à ARN messager. Les dysfonctionnements de l’immunité provoquent des allergies (réponse excessive à un antigène inoffensif) ou des maladies auto-immunes (réaction contre le soi).",
+    "sample": "Les vaccins à ARNm contre la Covid-19 font produire par nos cellules la protéine Spike du virus, qui déclenche la réponse immunitaire.",
+    "worked": "L’ARNm est dégradé en quelques jours ; il n’entre pas dans le noyau et ne modifie pas l’ADN.",
+    "exercises": [
+     "Qu’est-ce qu’un anticorps monoclonal ?",
+     "Comment fonctionne une immunothérapie anticancéreuse ?",
+     "Explique le principe d’un vaccin à ARNm.",
+     "Qu’est-ce qu’une allergie ?",
+     "Qu’est-ce qu’une maladie auto-immune ?"
+    ],
+    "test": [
+     "Quelle protéine du virus est codée par le vaccin ARNm Covid-19 ?",
+     "L’ARNm du vaccin entre-t-il dans le noyau ?",
+     "Comment appelle-t-on une réaction excessive à un antigène inoffensif ?",
+     "Contre quoi réagit le système immunitaire dans une maladie auto-immune ?",
+     "Quel traitement réactive les lymphocytes contre les tumeurs ?"
+    ],
+    "steps": [
+     "Identifie le mécanisme immunitaire utilisé.",
+     "Explique le principe du traitement.",
+     "Évalue ses bénéfices et ses limites."
+    ],
+    "answers": [
+     "la protéine Spike",
+     "non",
+     "une allergie",
+     "contre le soi",
+     "l’immunothérapie"
+    ]
+   }
+  }
+ }
+}
