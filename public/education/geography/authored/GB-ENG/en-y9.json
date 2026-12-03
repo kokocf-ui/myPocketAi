@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "lower",
+ "grade": "Y9",
+ "version": "200dc9133d738e46c4870541aa2fb78e26010ddc0a25f447b549057868137142",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum",
+ "sourceTitle": "National Curriculum for England (secondary): Geography",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · Geography · Year 9",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original activity aligned with the national curriculum; not an official examination or copied textbook material.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "Physical geography",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l01",
+    "eu-year-gb-eng-lower-y9-l02",
+    "eu-year-gb-eng-lower-y9-l03",
+    "eu-year-gb-eng-lower-y9-l04",
+    "eu-year-gb-eng-lower-y9-l05",
+    "eu-year-gb-eng-lower-y9-l06",
+    "eu-year-gb-eng-lower-y9-l07",
+    "eu-year-gb-eng-lower-y9-l08"
+   ]
+  },
+  {
+   "title": "Human geography",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l09",
+    "eu-year-gb-eng-lower-y9-l10",
+    "eu-year-gb-eng-lower-y9-l11",
+    "eu-year-gb-eng-lower-y9-l12",
+    "eu-year-gb-eng-lower-y9-l13",
+    "eu-year-gb-eng-lower-y9-l14",
+    "eu-year-gb-eng-lower-y9-l15",
+    "eu-year-gb-eng-lower-y9-l16"
+   ]
+  },
+  {
+   "title": "Geography and citizenship",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l17",
+    "eu-year-gb-eng-lower-y9-l18",
+    "eu-year-gb-eng-lower-y9-l19",
+    "eu-year-gb-eng-lower-y9-l20",
+    "eu-year-gb-eng-lower-y9-l21",
+    "eu-year-gb-eng-lower-y9-l22",
+    "eu-year-gb-eng-lower-y9-l23",
+    "eu-year-gb-eng-lower-y9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-lower-y9-l01": {
+   "en": {
+    "title": "Tectonics and landscapes",
+    "theory": "The subject Geography studies tectonics and landscapes with a rigorous and practical approach. This lesson covers the idea of tectonics and landscapes, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of tectonics and landscapes in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of tectonics and landscapes in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Tectonics and landscapes is and its role in the subject. (Tectonics and landscapes)",
+     "What are the main properties of Tectonics and landscapes that should be remembered? (Tectonics and landscapes)",
+     "Read a concrete example of Tectonics and landscapes in the study of the subject. (Tectonics and landscapes)",
+     "Why is Tectonics and landscapes important? Answer in one clear sentence. (Tectonics and landscapes)",
+     "Name the key terms that can describe Tectonics and landscapes and its idea. (Tectonics and landscapes)"
+    ],
+    "test": [
+     "What does the idea of Tectonics and landscapes mean in the language of the subject? (Tectonics and landscapes)",
+     "Which of the given sentences correctly defines Tectonics and landscapes? (Tectonics and landscapes)",
+     "How is Tectonics and landscapes applied in a concrete study example? (Tectonics and landscapes)",
+     "What is the essential step when working with Tectonics and landscapes? (Tectonics and landscapes)",
+     "In two sentences, explain why Tectonics and landscapes has a central role. (Tectonics and landscapes)"
+    ],
+    "steps": [
+     "First read the idea of Tectonics and landscapes carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Tectonics and landscapes to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Tectonics and landscapes.",
+     "Check each answer, making sure it is consistent with the idea of Tectonics and landscapes and the rule applied."
+    ],
+    "answers": [
+     "the idea Tectonics and landscapes",
+     "the property Tectonics and landscapes",
+     "the example Tectonics and landscapes",
+     "the importance Tectonics and landscapes",
+     "the check Tectonics and landscapes"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l02": {
+   "en": {
+    "title": "Rivers",
+    "theory": "The subject Geography studies rivers with a rigorous and practical approach. This lesson covers the idea of rivers, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of rivers in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of rivers in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Rivers is and its role in the subject. (Rivers)",
+     "What are the main properties of Rivers that should be remembered? (Rivers)",
+     "Read a concrete example of Rivers in the study of the subject. (Rivers)",
+     "Why is Rivers important? Answer in one clear sentence. (Rivers)",
+     "Name the key terms that can describe Rivers and its idea. (Rivers)"
+    ],
+    "test": [
+     "What does the idea of Rivers mean in the language of the subject? (Rivers)",
+     "Which of the given sentences correctly defines Rivers? (Rivers)",
+     "How is Rivers applied in a concrete study example? (Rivers)",
+     "What is the essential step when working with Rivers? (Rivers)",
+     "In two sentences, explain why Rivers has a central role. (Rivers)"
+    ],
+    "steps": [
+     "First read the idea of Rivers carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Rivers to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Rivers.",
+     "Check each answer, making sure it is consistent with the idea of Rivers and the rule applied."
+    ],
+    "answers": [
+     "the idea Rivers",
+     "the property Rivers",
+     "the example Rivers",
+     "the importance Rivers",
+     "the check Rivers"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l03": {
+   "en": {
+    "title": "Glaciers",
+    "theory": "The subject Geography studies glaciers with a rigorous and practical approach. This lesson covers the idea of glaciers, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of glaciers in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of glaciers in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Glaciers is and its role in the subject. (Glaciers)",
+     "What are the main properties of Glaciers that should be remembered? (Glaciers)",
+     "Read a concrete example of Glaciers in the study of the subject. (Glaciers)",
+     "Why is Glaciers important? Answer in one clear sentence. (Glaciers)",
+     "Name the key terms that can describe Glaciers and its idea. (Glaciers)"
+    ],
+    "test": [
+     "What does the idea of Glaciers mean in the language of the subject? (Glaciers)",
+     "Which of the given sentences correctly defines Glaciers? (Glaciers)",
+     "How is Glaciers applied in a concrete study example? (Glaciers)",
+     "What is the essential step when working with Glaciers? (Glaciers)",
+     "In two sentences, explain why Glaciers has a central role. (Glaciers)"
+    ],
+    "steps": [
+     "First read the idea of Glaciers carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Glaciers to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Glaciers.",
+     "Check each answer, making sure it is consistent with the idea of Glaciers and the rule applied."
+    ],
+    "answers": [
+     "the idea Glaciers",
+     "the property Glaciers",
+     "the example Glaciers",
+     "the importance Glaciers",
+     "the check Glaciers"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l04": {
+   "en": {
+    "title": "Weather and climate",
+    "theory": "The subject Geography studies weather and climate with a rigorous and practical approach. This lesson covers the idea of weather and climate, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of weather and climate in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of weather and climate in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Weather and climate is and its role in the subject. (Weather and climate)",
+     "What are the main properties of Weather and climate that should be remembered? (Weather and climate)",
+     "Read a concrete example of Weather and climate in the study of the subject. (Weather and climate)",
+     "Why is Weather and climate important? Answer in one clear sentence. (Weather and climate)",
+     "Name the key terms that can describe Weather and climate and its idea. (Weather and climate)"
+    ],
+    "test": [
+     "What does the idea of Weather and climate mean in the language of the subject? (Weather and climate)",
+     "Which of the given sentences correctly defines Weather and climate? (Weather and climate)",
+     "How is Weather and climate applied in a concrete study example? (Weather and climate)",
+     "What is the essential step when working with Weather and climate? (Weather and climate)",
+     "In two sentences, explain why Weather and climate has a central role. (Weather and climate)"
+    ],
+    "steps": [
+     "First read the idea of Weather and climate carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Weather and climate to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Weather and climate.",
+     "Check each answer, making sure it is consistent with the idea of Weather and climate and the rule applied."
+    ],
+    "answers": [
+     "the idea Weather and climate",
+     "the property Weather and climate",
+     "the example Weather and climate",
+     "the importance Weather and climate",
+     "the check Weather and climate"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l05": {
+   "en": {
+    "title": "Soils",
+    "theory": "The subject Geography studies soils with a rigorous and practical approach. This lesson covers the idea of soils, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of soils in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of soils in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Soils is and its role in the subject. (Soils)",
+     "What are the main properties of Soils that should be remembered? (Soils)",
+     "Read a concrete example of Soils in the study of the subject. (Soils)",
+     "Why is Soils important? Answer in one clear sentence. (Soils)",
+     "Name the key terms that can describe Soils and its idea. (Soils)"
+    ],
+    "test": [
+     "What does the idea of Soils mean in the language of the subject? (Soils)",
+     "Which of the given sentences correctly defines Soils? (Soils)",
+     "How is Soils applied in a concrete study example? (Soils)",
+     "What is the essential step when working with Soils? (Soils)",
+     "In two sentences, explain why Soils has a central role. (Soils)"
+    ],
+    "steps": [
+     "First read the idea of Soils carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Soils to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Soils.",
+     "Check each answer, making sure it is consistent with the idea of Soils and the rule applied."
+    ],
+    "answers": [
+     "the idea Soils",
+     "the property Soils",
+     "the example Soils",
+     "the importance Soils",
+     "the check Soils"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l06": {
+   "en": {
+    "title": "Population and settlement",
+    "theory": "The subject Geography studies population and settlement with a rigorous and practical approach. This lesson covers the idea of population and settlement, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of population and settlement in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of population and settlement in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Population and settlement is and its role in the subject. (Population and settlement)",
+     "What are the main properties of Population and settlement that should be remembered? (Population and settlement)",
+     "Read a concrete example of Population and settlement in the study of the subject. (Population and settlement)",
+     "Why is Population and settlement important? Answer in one clear sentence. (Population and settlement)",
+     "Name the key terms that can describe Population and settlement and its idea. (Population and settlement)"
+    ],
+    "test": [
+     "What does the idea of Population and settlement mean in the language of the subject? (Population and settlement)",
+     "Which of the given sentences correctly defines Population and settlement? (Population and settlement)",
+     "How is Population and settlement applied in a concrete study example? (Population and settlement)",
+     "What is the essential step when working with Population and settlement? (Population and settlement)",
+     "In two sentences, explain why Population and settlement has a central role. (Population and settlement)"
+    ],
+    "steps": [
+     "First read the idea of Population and settlement carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Population and settlement to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Population and settlement.",
+     "Check each answer, making sure it is consistent with the idea of Population and settlement and the rule applied."
+    ],
+    "answers": [
+     "the idea Population and settlement",
+     "the property Population and settlement",
+     "the example Population and settlement",
+     "the importance Population and settlement",
+     "the check Population and settlement"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l07": {
+   "en": {
+    "title": "Global development",
+    "theory": "The subject Geography studies global development with a rigorous and practical approach. This lesson covers the idea of global development, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of global development in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of global development in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Global development is and its role in the subject. (Global development)",
+     "What are the main properties of Global development that should be remembered? (Global development)",
+     "Read a concrete example of Global development in the study of the subject. (Global development)",
+     "Why is Global development important? Answer in one clear sentence. (Global development)",
+     "Name the key terms that can describe Global development and its idea. (Global development)"
+    ],
+    "test": [
+     "What does the idea of Global development mean in the language of the subject? (Global development)",
+     "Which of the given sentences correctly defines Global development? (Global development)",
+     "How is Global development applied in a concrete study example? (Global development)",
+     "What is the essential step when working with Global development? (Global development)",
+     "In two sentences, explain why Global development has a central role. (Global development)"
+    ],
+    "steps": [
+     "First read the idea of Global development carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Global development to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Global development.",
+     "Check each answer, making sure it is consistent with the idea of Global development and the rule applied."
+    ],
+    "answers": [
+     "the idea Global development",
+     "the property Global development",
+     "the example Global development",
+     "the importance Global development",
+     "the check Global development"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l08": {
+   "en": {
+    "title": "Natural resources",
+    "theory": "The subject Geography studies natural resources with a rigorous and practical approach. This lesson covers the idea of natural resources, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of natural resources in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of natural resources in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Natural resources is and its role in the subject. (Natural resources)",
+     "What are the main properties of Natural resources that should be remembered? (Natural resources)",
+     "Read a concrete example of Natural resources in the study of the subject. (Natural resources)",
+     "Why is Natural resources important? Answer in one clear sentence. (Natural resources)",
+     "Name the key terms that can describe Natural resources and its idea. (Natural resources)"
+    ],
+    "test": [
+     "What does the idea of Natural resources mean in the language of the subject? (Natural resources)",
+     "Which of the given sentences correctly defines Natural resources? (Natural resources)",
+     "How is Natural resources applied in a concrete study example? (Natural resources)",
+     "What is the essential step when working with Natural resources? (Natural resources)",
+     "In two sentences, explain why Natural resources has a central role. (Natural resources)"
+    ],
+    "steps": [
+     "First read the idea of Natural resources carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Natural resources to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Natural resources.",
+     "Check each answer, making sure it is consistent with the idea of Natural resources and the rule applied."
+    ],
+    "answers": [
+     "the idea Natural resources",
+     "the property Natural resources",
+     "the example Natural resources",
+     "the importance Natural resources",
+     "the check Natural resources"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l09": {
+   "en": {
+    "title": "Population and migration",
+    "theory": "The subject Geography studies population and migration with a rigorous and practical approach. This lesson covers the idea of population and migration, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of population and migration in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of population and migration in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Population and migration is and its role in the subject. (Population and migration)",
+     "What are the main properties of Population and migration that should be remembered? (Population and migration)",
+     "Read a concrete example of Population and migration in the study of the subject. (Population and migration)",
+     "Why is Population and migration important? Answer in one clear sentence. (Population and migration)",
+     "Name the key terms that can describe Population and migration and its idea. (Population and migration)"
+    ],
+    "test": [
+     "What does the idea of Population and migration mean in the language of the subject? (Population and migration)",
+     "Which of the given sentences correctly defines Population and migration? (Population and migration)",
+     "How is Population and migration applied in a concrete study example? (Population and migration)",
+     "What is the essential step when working with Population and migration? (Population and migration)",
+     "In two sentences, explain why Population and migration has a central role. (Population and migration)"
+    ],
+    "steps": [
+     "First read the idea of Population and migration carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Population and migration to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Population and migration.",
+     "Check each answer, making sure it is consistent with the idea of Population and migration and the rule applied."
+    ],
+    "answers": [
+     "the idea Population and migration",
+     "the property Population and migration",
+     "the example Population and migration",
+     "the importance Population and migration",
+     "the check Population and migration"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l10": {
+   "en": {
+    "title": "Urbanisation",
+    "theory": "The subject Geography studies urbanisation with a rigorous and practical approach. This lesson covers the idea of urbanisation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of urbanisation in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of urbanisation in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Urbanisation is and its role in the subject. (Urbanisation)",
+     "What are the main properties of Urbanisation that should be remembered? (Urbanisation)",
+     "Read a concrete example of Urbanisation in the study of the subject. (Urbanisation)",
+     "Why is Urbanisation important? Answer in one clear sentence. (Urbanisation)",
+     "Name the key terms that can describe Urbanisation and its idea. (Urbanisation)"
+    ],
+    "test": [
+     "What does the idea of Urbanisation mean in the language of the subject? (Urbanisation)",
+     "Which of the given sentences correctly defines Urbanisation? (Urbanisation)",
+     "How is Urbanisation applied in a concrete study example? (Urbanisation)",
+     "What is the essential step when working with Urbanisation? (Urbanisation)",
+     "In two sentences, explain why Urbanisation has a central role. (Urbanisation)"
+    ],
+    "steps": [
+     "First read the idea of Urbanisation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Urbanisation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Urbanisation.",
+     "Check each answer, making sure it is consistent with the idea of Urbanisation and the rule applied."
+    ],
+    "answers": [
+     "the idea Urbanisation",
+     "the property Urbanisation",
+     "the example Urbanisation",
+     "the importance Urbanisation",
+     "the check Urbanisation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l11": {
+   "en": {
+    "title": "Economic activity",
+    "theory": "The subject Geography studies economic activity with a rigorous and practical approach. This lesson covers the idea of economic activity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of economic activity in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of economic activity in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Economic activity is and its role in the subject. (Economic activity)",
+     "What are the main properties of Economic activity that should be remembered? (Economic activity)",
+     "Read a concrete example of Economic activity in the study of the subject. (Economic activity)",
+     "Why is Economic activity important? Answer in one clear sentence. (Economic activity)",
+     "Name the key terms that can describe Economic activity and its idea. (Economic activity)"
+    ],
+    "test": [
+     "What does the idea of Economic activity mean in the language of the subject? (Economic activity)",
+     "Which of the given sentences correctly defines Economic activity? (Economic activity)",
+     "How is Economic activity applied in a concrete study example? (Economic activity)",
+     "What is the essential step when working with Economic activity? (Economic activity)",
+     "In two sentences, explain why Economic activity has a central role. (Economic activity)"
+    ],
+    "steps": [
+     "First read the idea of Economic activity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Economic activity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Economic activity.",
+     "Check each answer, making sure it is consistent with the idea of Economic activity and the rule applied."
+    ],
+    "answers": [
+     "the idea Economic activity",
+     "the property Economic activity",
+     "the example Economic activity",
+     "the importance Economic activity",
+     "the check Economic activity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l12": {
+   "en": {
+    "title": "Trade and development",
+    "theory": "The subject Geography studies trade and development with a rigorous and practical approach. This lesson covers the idea of trade and development, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of trade and development in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of trade and development in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Trade and development is and its role in the subject. (Trade and development)",
+     "What are the main properties of Trade and development that should be remembered? (Trade and development)",
+     "Read a concrete example of Trade and development in the study of the subject. (Trade and development)",
+     "Why is Trade and development important? Answer in one clear sentence. (Trade and development)",
+     "Name the key terms that can describe Trade and development and its idea. (Trade and development)"
+    ],
+    "test": [
+     "What does the idea of Trade and development mean in the language of the subject? (Trade and development)",
+     "Which of the given sentences correctly defines Trade and development? (Trade and development)",
+     "How is Trade and development applied in a concrete study example? (Trade and development)",
+     "What is the essential step when working with Trade and development? (Trade and development)",
+     "In two sentences, explain why Trade and development has a central role. (Trade and development)"
+    ],
+    "steps": [
+     "First read the idea of Trade and development carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Trade and development to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Trade and development.",
+     "Check each answer, making sure it is consistent with the idea of Trade and development and the rule applied."
+    ],
+    "answers": [
+     "the idea Trade and development",
+     "the property Trade and development",
+     "the example Trade and development",
+     "the importance Trade and development",
+     "the check Trade and development"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l13": {
+   "en": {
+    "title": "Governance",
+    "theory": "The subject Geography studies governance with a rigorous and practical approach. This lesson covers the idea of governance, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of governance in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of governance in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Governance is and its role in the subject. (Governance)",
+     "What are the main properties of Governance that should be remembered? (Governance)",
+     "Read a concrete example of Governance in the study of the subject. (Governance)",
+     "Why is Governance important? Answer in one clear sentence. (Governance)",
+     "Name the key terms that can describe Governance and its idea. (Governance)"
+    ],
+    "test": [
+     "What does the idea of Governance mean in the language of the subject? (Governance)",
+     "Which of the given sentences correctly defines Governance? (Governance)",
+     "How is Governance applied in a concrete study example? (Governance)",
+     "What is the essential step when working with Governance? (Governance)",
+     "In two sentences, explain why Governance has a central role. (Governance)"
+    ],
+    "steps": [
+     "First read the idea of Governance carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Governance to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Governance.",
+     "Check each answer, making sure it is consistent with the idea of Governance and the rule applied."
+    ],
+    "answers": [
+     "the idea Governance",
+     "the property Governance",
+     "the example Governance",
+     "the importance Governance",
+     "the check Governance"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l14": {
+   "en": {
+    "title": "Culture and identity",
+    "theory": "The subject Geography studies culture and identity with a rigorous and practical approach. This lesson covers the idea of culture and identity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of culture and identity in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of culture and identity in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Culture and identity is and its role in the subject. (Culture and identity)",
+     "What are the main properties of Culture and identity that should be remembered? (Culture and identity)",
+     "Read a concrete example of Culture and identity in the study of the subject. (Culture and identity)",
+     "Why is Culture and identity important? Answer in one clear sentence. (Culture and identity)",
+     "Name the key terms that can describe Culture and identity and its idea. (Culture and identity)"
+    ],
+    "test": [
+     "What does the idea of Culture and identity mean in the language of the subject? (Culture and identity)",
+     "Which of the given sentences correctly defines Culture and identity? (Culture and identity)",
+     "How is Culture and identity applied in a concrete study example? (Culture and identity)",
+     "What is the essential step when working with Culture and identity? (Culture and identity)",
+     "In two sentences, explain why Culture and identity has a central role. (Culture and identity)"
+    ],
+    "steps": [
+     "First read the idea of Culture and identity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Culture and identity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Culture and identity.",
+     "Check each answer, making sure it is consistent with the idea of Culture and identity and the rule applied."
+    ],
+    "answers": [
+     "the idea Culture and identity",
+     "the property Culture and identity",
+     "the example Culture and identity",
+     "the importance Culture and identity",
+     "the check Culture and identity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l15": {
+   "en": {
+    "title": "Conflict and cooperation",
+    "theory": "The subject Geography studies conflict and cooperation with a rigorous and practical approach. This lesson covers the idea of conflict and cooperation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of conflict and cooperation in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of conflict and cooperation in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Conflict and cooperation is and its role in the subject. (Conflict and cooperation)",
+     "What are the main properties of Conflict and cooperation that should be remembered? (Conflict and cooperation)",
+     "Read a concrete example of Conflict and cooperation in the study of the subject. (Conflict and cooperation)",
+     "Why is Conflict and cooperation important? Answer in one clear sentence. (Conflict and cooperation)",
+     "Name the key terms that can describe Conflict and cooperation and its idea. (Conflict and cooperation)"
+    ],
+    "test": [
+     "What does the idea of Conflict and cooperation mean in the language of the subject? (Conflict and cooperation)",
+     "Which of the given sentences correctly defines Conflict and cooperation? (Conflict and cooperation)",
+     "How is Conflict and cooperation applied in a concrete study example? (Conflict and cooperation)",
+     "What is the essential step when working with Conflict and cooperation? (Conflict and cooperation)",
+     "In two sentences, explain why Conflict and cooperation has a central role. (Conflict and cooperation)"
+    ],
+    "steps": [
+     "First read the idea of Conflict and cooperation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Conflict and cooperation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Conflict and cooperation.",
+     "Check each answer, making sure it is consistent with the idea of Conflict and cooperation and the rule applied."
+    ],
+    "answers": [
+     "the idea Conflict and cooperation",
+     "the property Conflict and cooperation",
+     "the example Conflict and cooperation",
+     "the importance Conflict and cooperation",
+     "the check Conflict and cooperation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l16": {
+   "en": {
+    "title": "Global development study",
+    "theory": "The subject Geography studies global development study with a rigorous and practical approach. This lesson covers the idea of global development study, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of global development study in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of global development study in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Global development study is and its role in the subject. (Global development study)",
+     "What are the main properties of Global development study that should be remembered? (Global development study)",
+     "Read a concrete example of Global development study in the study of the subject. (Global development study)",
+     "Why is Global development study important? Answer in one clear sentence. (Global development study)",
+     "Name the key terms that can describe Global development study and its idea. (Global development study)"
+    ],
+    "test": [
+     "What does the idea of Global development study mean in the language of the subject? (Global development study)",
+     "Which of the given sentences correctly defines Global development study? (Global development study)",
+     "How is Global development study applied in a concrete study example? (Global development study)",
+     "What is the essential step when working with Global development study? (Global development study)",
+     "In two sentences, explain why Global development study has a central role. (Global development study)"
+    ],
+    "steps": [
+     "First read the idea of Global development study carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Global development study to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Global development study.",
+     "Check each answer, making sure it is consistent with the idea of Global development study and the rule applied."
+    ],
+    "answers": [
+     "the idea Global development study",
+     "the property Global development study",
+     "the example Global development study",
+     "the importance Global development study",
+     "the check Global development study"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l17": {
+   "en": {
+    "title": "Fieldwork",
+    "theory": "The subject Geography studies fieldwork with a rigorous and practical approach. This lesson covers the idea of fieldwork, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of fieldwork in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of fieldwork in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Fieldwork is and its role in the subject. (Fieldwork)",
+     "What are the main properties of Fieldwork that should be remembered? (Fieldwork)",
+     "Read a concrete example of Fieldwork in the study of the subject. (Fieldwork)",
+     "Why is Fieldwork important? Answer in one clear sentence. (Fieldwork)",
+     "Name the key terms that can describe Fieldwork and its idea. (Fieldwork)"
+    ],
+    "test": [
+     "What does the idea of Fieldwork mean in the language of the subject? (Fieldwork)",
+     "Which of the given sentences correctly defines Fieldwork? (Fieldwork)",
+     "How is Fieldwork applied in a concrete study example? (Fieldwork)",
+     "What is the essential step when working with Fieldwork? (Fieldwork)",
+     "In two sentences, explain why Fieldwork has a central role. (Fieldwork)"
+    ],
+    "steps": [
+     "First read the idea of Fieldwork carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Fieldwork to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Fieldwork.",
+     "Check each answer, making sure it is consistent with the idea of Fieldwork and the rule applied."
+    ],
+    "answers": [
+     "the idea Fieldwork",
+     "the property Fieldwork",
+     "the example Fieldwork",
+     "the importance Fieldwork",
+     "the check Fieldwork"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l18": {
+   "en": {
+    "title": "Map skills",
+    "theory": "The subject Geography studies map skills with a rigorous and practical approach. This lesson covers the idea of map skills, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of map skills in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of map skills in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Map skills is and its role in the subject. (Map skills)",
+     "What are the main properties of Map skills that should be remembered? (Map skills)",
+     "Read a concrete example of Map skills in the study of the subject. (Map skills)",
+     "Why is Map skills important? Answer in one clear sentence. (Map skills)",
+     "Name the key terms that can describe Map skills and its idea. (Map skills)"
+    ],
+    "test": [
+     "What does the idea of Map skills mean in the language of the subject? (Map skills)",
+     "Which of the given sentences correctly defines Map skills? (Map skills)",
+     "How is Map skills applied in a concrete study example? (Map skills)",
+     "What is the essential step when working with Map skills? (Map skills)",
+     "In two sentences, explain why Map skills has a central role. (Map skills)"
+    ],
+    "steps": [
+     "First read the idea of Map skills carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Map skills to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Map skills.",
+     "Check each answer, making sure it is consistent with the idea of Map skills and the rule applied."
+    ],
+    "answers": [
+     "the idea Map skills",
+     "the property Map skills",
+     "the example Map skills",
+     "the importance Map skills",
+     "the check Map skills"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l19": {
+   "en": {
+    "title": "Data and graphs",
+    "theory": "The subject Geography studies data and graphs with a rigorous and practical approach. This lesson covers the idea of data and graphs, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of data and graphs in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of data and graphs in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Data and graphs is and its role in the subject. (Data and graphs)",
+     "What are the main properties of Data and graphs that should be remembered? (Data and graphs)",
+     "Read a concrete example of Data and graphs in the study of the subject. (Data and graphs)",
+     "Why is Data and graphs important? Answer in one clear sentence. (Data and graphs)",
+     "Name the key terms that can describe Data and graphs and its idea. (Data and graphs)"
+    ],
+    "test": [
+     "What does the idea of Data and graphs mean in the language of the subject? (Data and graphs)",
+     "Which of the given sentences correctly defines Data and graphs? (Data and graphs)",
+     "How is Data and graphs applied in a concrete study example? (Data and graphs)",
+     "What is the essential step when working with Data and graphs? (Data and graphs)",
+     "In two sentences, explain why Data and graphs has a central role. (Data and graphs)"
+    ],
+    "steps": [
+     "First read the idea of Data and graphs carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Data and graphs to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Data and graphs.",
+     "Check each answer, making sure it is consistent with the idea of Data and graphs and the rule applied."
+    ],
+    "answers": [
+     "the idea Data and graphs",
+     "the property Data and graphs",
+     "the example Data and graphs",
+     "the importance Data and graphs",
+     "the check Data and graphs"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l20": {
+   "en": {
+    "title": "Weather, climate and change",
+    "theory": "The subject Geography studies weather, climate and change with a rigorous and practical approach. This lesson covers the idea of weather, climate and change, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of weather, climate and change in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of weather, climate and change in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Weather, climate and change is and its role in the subject. (Weather, climate and change)",
+     "What are the main properties of Weather, climate and change that should be remembered? (Weather, climate and change)",
+     "Read a concrete example of Weather, climate and change in the study of the subject. (Weather, climate and change)",
+     "Why is Weather, climate and change important? Answer in one clear sentence. (Weather, climate and change)",
+     "Name the key terms that can describe Weather, climate and change and its idea. (Weather, climate and change)"
+    ],
+    "test": [
+     "What does the idea of Weather, climate and change mean in the language of the subject? (Weather, climate and change)",
+     "Which of the given sentences correctly defines Weather, climate and change? (Weather, climate and change)",
+     "How is Weather, climate and change applied in a concrete study example? (Weather, climate and change)",
+     "What is the essential step when working with Weather, climate and change? (Weather, climate and change)",
+     "In two sentences, explain why Weather, climate and change has a central role. (Weather, climate and change)"
+    ],
+    "steps": [
+     "First read the idea of Weather, climate and change carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Weather, climate and change to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Weather, climate and change.",
+     "Check each answer, making sure it is consistent with the idea of Weather, climate and change and the rule applied."
+    ],
+    "answers": [
+     "the idea Weather, climate and change",
+     "the property Weather, climate and change",
+     "the example Weather, climate and change",
+     "the importance Weather, climate and change",
+     "the check Weather, climate and change"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l21": {
+   "en": {
+    "title": "Environment and sustainability",
+    "theory": "The subject Geography studies environment and sustainability with a rigorous and practical approach. This lesson covers the idea of environment and sustainability, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of environment and sustainability in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of environment and sustainability in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Environment and sustainability is and its role in the subject. (Environment and sustainability)",
+     "What are the main properties of Environment and sustainability that should be remembered? (Environment and sustainability)",
+     "Read a concrete example of Environment and sustainability in the study of the subject. (Environment and sustainability)",
+     "Why is Environment and sustainability important? Answer in one clear sentence. (Environment and sustainability)",
+     "Name the key terms that can describe Environment and sustainability and its idea. (Environment and sustainability)"
+    ],
+    "test": [
+     "What does the idea of Environment and sustainability mean in the language of the subject? (Environment and sustainability)",
+     "Which of the given sentences correctly defines Environment and sustainability? (Environment and sustainability)",
+     "How is Environment and sustainability applied in a concrete study example? (Environment and sustainability)",
+     "What is the essential step when working with Environment and sustainability? (Environment and sustainability)",
+     "In two sentences, explain why Environment and sustainability has a central role. (Environment and sustainability)"
+    ],
+    "steps": [
+     "First read the idea of Environment and sustainability carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Environment and sustainability to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Environment and sustainability.",
+     "Check each answer, making sure it is consistent with the idea of Environment and sustainability and the rule applied."
+    ],
+    "answers": [
+     "the idea Environment and sustainability",
+     "the property Environment and sustainability",
+     "the example Environment and sustainability",
+     "the importance Environment and sustainability",
+     "the check Environment and sustainability"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l22": {
+   "en": {
+    "title": "Diversity and place",
+    "theory": "The subject Geography studies diversity and place with a rigorous and practical approach. This lesson covers the idea of diversity and place, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of diversity and place in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of diversity and place in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Diversity and place is and its role in the subject. (Diversity and place)",
+     "What are the main properties of Diversity and place that should be remembered? (Diversity and place)",
+     "Read a concrete example of Diversity and place in the study of the subject. (Diversity and place)",
+     "Why is Diversity and place important? Answer in one clear sentence. (Diversity and place)",
+     "Name the key terms that can describe Diversity and place and its idea. (Diversity and place)"
+    ],
+    "test": [
+     "What does the idea of Diversity and place mean in the language of the subject? (Diversity and place)",
+     "Which of the given sentences correctly defines Diversity and place? (Diversity and place)",
+     "How is Diversity and place applied in a concrete study example? (Diversity and place)",
+     "What is the essential step when working with Diversity and place? (Diversity and place)",
+     "In two sentences, explain why Diversity and place has a central role. (Diversity and place)"
+    ],
+    "steps": [
+     "First read the idea of Diversity and place carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Diversity and place to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Diversity and place.",
+     "Check each answer, making sure it is consistent with the idea of Diversity and place and the rule applied."
+    ],
+    "answers": [
+     "the idea Diversity and place",
+     "the property Diversity and place",
+     "the example Diversity and place",
+     "the importance Diversity and place",
+     "the check Diversity and place"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l23": {
+   "en": {
+    "title": "Global systems and development",
+    "theory": "The subject Geography studies global systems and development with a rigorous and practical approach. This lesson covers the idea of global systems and development, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of global systems and development in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of global systems and development in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Global systems and development is and its role in the subject. (Global systems and development)",
+     "What are the main properties of Global systems and development that should be remembered? (Global systems and development)",
+     "Read a concrete example of Global systems and development in the study of the subject. (Global systems and development)",
+     "Why is Global systems and development important? Answer in one clear sentence. (Global systems and development)",
+     "Name the key terms that can describe Global systems and development and its idea. (Global systems and development)"
+    ],
+    "test": [
+     "What does the idea of Global systems and development mean in the language of the subject? (Global systems and development)",
+     "Which of the given sentences correctly defines Global systems and development? (Global systems and development)",
+     "How is Global systems and development applied in a concrete study example? (Global systems and development)",
+     "What is the essential step when working with Global systems and development? (Global systems and development)",
+     "In two sentences, explain why Global systems and development has a central role. (Global systems and development)"
+    ],
+    "steps": [
+     "First read the idea of Global systems and development carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Global systems and development to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Global systems and development.",
+     "Check each answer, making sure it is consistent with the idea of Global systems and development and the rule applied."
+    ],
+    "answers": [
+     "the idea Global systems and development",
+     "the property Global systems and development",
+     "the example Global systems and development",
+     "the importance Global systems and development",
+     "the check Global systems and development"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l24": {
+   "en": {
+    "title": "Geographical enquiry",
+    "theory": "The subject Geography studies geographical enquiry with a rigorous and practical approach. This lesson covers the idea of geographical enquiry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of geographical enquiry in Geography helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of geographical enquiry in Geography. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Geographical enquiry is and its role in the subject. (Geographical enquiry)",
+     "What are the main properties of Geographical enquiry that should be remembered? (Geographical enquiry)",
+     "Read a concrete example of Geographical enquiry in the study of the subject. (Geographical enquiry)",
+     "Why is Geographical enquiry important? Answer in one clear sentence. (Geographical enquiry)",
+     "Name the key terms that can describe Geographical enquiry and its idea. (Geographical enquiry)"
+    ],
+    "test": [
+     "What does the idea of Geographical enquiry mean in the language of the subject? (Geographical enquiry)",
+     "Which of the given sentences correctly defines Geographical enquiry? (Geographical enquiry)",
+     "How is Geographical enquiry applied in a concrete study example? (Geographical enquiry)",
+     "What is the essential step when working with Geographical enquiry? (Geographical enquiry)",
+     "In two sentences, explain why Geographical enquiry has a central role. (Geographical enquiry)"
+    ],
+    "steps": [
+     "First read the idea of Geographical enquiry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Geographical enquiry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Geographical enquiry.",
+     "Check each answer, making sure it is consistent with the idea of Geographical enquiry and the rule applied."
+    ],
+    "answers": [
+     "the idea Geographical enquiry",
+     "the property Geographical enquiry",
+     "the example Geographical enquiry",
+     "the importance Geographical enquiry",
+     "the check Geographical enquiry"
+    ]
+   }
+  }
+ }
+}

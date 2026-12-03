@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "lower",
+ "grade": "Y9",
+ "version": "d4d0d0711adf9be3cf4fe482a7e39763a1d46677c9cd3adc61aef151aed98812",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum",
+ "sourceTitle": "National Curriculum for England (secondary): History",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · History · Year 9",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original activity aligned with the national curriculum; not an official examination or copied textbook material.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "British and world history",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l01",
+    "eu-year-gb-eng-lower-y9-l02",
+    "eu-year-gb-eng-lower-y9-l03",
+    "eu-year-gb-eng-lower-y9-l04",
+    "eu-year-gb-eng-lower-y9-l05",
+    "eu-year-gb-eng-lower-y9-l06",
+    "eu-year-gb-eng-lower-y9-l07",
+    "eu-year-gb-eng-lower-y9-l08"
+   ]
+  },
+  {
+   "title": "History and skills",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l09",
+    "eu-year-gb-eng-lower-y9-l10",
+    "eu-year-gb-eng-lower-y9-l11",
+    "eu-year-gb-eng-lower-y9-l12",
+    "eu-year-gb-eng-lower-y9-l13",
+    "eu-year-gb-eng-lower-y9-l14",
+    "eu-year-gb-eng-lower-y9-l15",
+    "eu-year-gb-eng-lower-y9-l16"
+   ]
+  },
+  {
+   "title": "Modern and citizenship",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l17",
+    "eu-year-gb-eng-lower-y9-l18",
+    "eu-year-gb-eng-lower-y9-l19",
+    "eu-year-gb-eng-lower-y9-l20",
+    "eu-year-gb-eng-lower-y9-l21",
+    "eu-year-gb-eng-lower-y9-l22",
+    "eu-year-gb-eng-lower-y9-l23",
+    "eu-year-gb-eng-lower-y9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-lower-y9-l01": {
+   "en": {
+    "title": "Britain in the Middle Ages",
+    "theory": "The subject History studies britain in the middle ages with a rigorous and practical approach. This lesson covers the idea of britain in the middle ages, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of britain in the middle ages in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of britain in the middle ages in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Britain in the Middle Ages is and its role in the subject. (Britain in the Middle Ages)",
+     "What are the main properties of Britain in the Middle Ages that should be remembered? (Britain in the Middle Ages)",
+     "Read a concrete example of Britain in the Middle Ages in the study of the subject. (Britain in the Middle Ages)",
+     "Why is Britain in the Middle Ages important? Answer in one clear sentence. (Britain in the Middle Ages)",
+     "Name the key terms that can describe Britain in the Middle Ages and its idea. (Britain in the Middle Ages)"
+    ],
+    "test": [
+     "What does the idea of Britain in the Middle Ages mean in the language of the subject? (Britain in the Middle Ages)",
+     "Which of the given sentences correctly defines Britain in the Middle Ages? (Britain in the Middle Ages)",
+     "How is Britain in the Middle Ages applied in a concrete study example? (Britain in the Middle Ages)",
+     "What is the essential step when working with Britain in the Middle Ages? (Britain in the Middle Ages)",
+     "In two sentences, explain why Britain in the Middle Ages has a central role. (Britain in the Middle Ages)"
+    ],
+    "steps": [
+     "First read the idea of Britain in the Middle Ages carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Britain in the Middle Ages to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Britain in the Middle Ages.",
+     "Check each answer, making sure it is consistent with the idea of Britain in the Middle Ages and the rule applied."
+    ],
+    "answers": [
+     "the idea Britain in the Middle Ages",
+     "the property Britain in the Middle Ages",
+     "the example Britain in the Middle Ages",
+     "the importance Britain in the Middle Ages",
+     "the check Britain in the Middle Ages"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l02": {
+   "en": {
+    "title": "Tudors and Stuarts",
+    "theory": "The subject History studies tudors and stuarts with a rigorous and practical approach. This lesson covers the idea of tudors and stuarts, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of tudors and stuarts in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of tudors and stuarts in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Tudors and Stuarts is and its role in the subject. (Tudors and Stuarts)",
+     "What are the main properties of Tudors and Stuarts that should be remembered? (Tudors and Stuarts)",
+     "Read a concrete example of Tudors and Stuarts in the study of the subject. (Tudors and Stuarts)",
+     "Why is Tudors and Stuarts important? Answer in one clear sentence. (Tudors and Stuarts)",
+     "Name the key terms that can describe Tudors and Stuarts and its idea. (Tudors and Stuarts)"
+    ],
+    "test": [
+     "What does the idea of Tudors and Stuarts mean in the language of the subject? (Tudors and Stuarts)",
+     "Which of the given sentences correctly defines Tudors and Stuarts? (Tudors and Stuarts)",
+     "How is Tudors and Stuarts applied in a concrete study example? (Tudors and Stuarts)",
+     "What is the essential step when working with Tudors and Stuarts? (Tudors and Stuarts)",
+     "In two sentences, explain why Tudors and Stuarts has a central role. (Tudors and Stuarts)"
+    ],
+    "steps": [
+     "First read the idea of Tudors and Stuarts carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Tudors and Stuarts to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Tudors and Stuarts.",
+     "Check each answer, making sure it is consistent with the idea of Tudors and Stuarts and the rule applied."
+    ],
+    "answers": [
+     "the idea Tudors and Stuarts",
+     "the property Tudors and Stuarts",
+     "the example Tudors and Stuarts",
+     "the importance Tudors and Stuarts",
+     "the check Tudors and Stuarts"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l03": {
+   "en": {
+    "title": "Empire and industry",
+    "theory": "The subject History studies empire and industry with a rigorous and practical approach. This lesson covers the idea of empire and industry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of empire and industry in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of empire and industry in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Empire and industry is and its role in the subject. (Empire and industry)",
+     "What are the main properties of Empire and industry that should be remembered? (Empire and industry)",
+     "Read a concrete example of Empire and industry in the study of the subject. (Empire and industry)",
+     "Why is Empire and industry important? Answer in one clear sentence. (Empire and industry)",
+     "Name the key terms that can describe Empire and industry and its idea. (Empire and industry)"
+    ],
+    "test": [
+     "What does the idea of Empire and industry mean in the language of the subject? (Empire and industry)",
+     "Which of the given sentences correctly defines Empire and industry? (Empire and industry)",
+     "How is Empire and industry applied in a concrete study example? (Empire and industry)",
+     "What is the essential step when working with Empire and industry? (Empire and industry)",
+     "In two sentences, explain why Empire and industry has a central role. (Empire and industry)"
+    ],
+    "steps": [
+     "First read the idea of Empire and industry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Empire and industry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Empire and industry.",
+     "Check each answer, making sure it is consistent with the idea of Empire and industry and the rule applied."
+    ],
+    "answers": [
+     "the idea Empire and industry",
+     "the property Empire and industry",
+     "the example Empire and industry",
+     "the importance Empire and industry",
+     "the check Empire and industry"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l04": {
+   "en": {
+    "title": "Local study",
+    "theory": "The subject History studies local study with a rigorous and practical approach. This lesson covers the idea of local study, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of local study in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of local study in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Local study is and its role in the subject. (Local study)",
+     "What are the main properties of Local study that should be remembered? (Local study)",
+     "Read a concrete example of Local study in the study of the subject. (Local study)",
+     "Why is Local study important? Answer in one clear sentence. (Local study)",
+     "Name the key terms that can describe Local study and its idea. (Local study)"
+    ],
+    "test": [
+     "What does the idea of Local study mean in the language of the subject? (Local study)",
+     "Which of the given sentences correctly defines Local study? (Local study)",
+     "How is Local study applied in a concrete study example? (Local study)",
+     "What is the essential step when working with Local study? (Local study)",
+     "In two sentences, explain why Local study has a central role. (Local study)"
+    ],
+    "steps": [
+     "First read the idea of Local study carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Local study to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Local study.",
+     "Check each answer, making sure it is consistent with the idea of Local study and the rule applied."
+    ],
+    "answers": [
+     "the idea Local study",
+     "the property Local study",
+     "the example Local study",
+     "the importance Local study",
+     "the check Local study"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l05": {
+   "en": {
+    "title": "Conflict and change",
+    "theory": "The subject History studies conflict and change with a rigorous and practical approach. This lesson covers the idea of conflict and change, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of conflict and change in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of conflict and change in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Conflict and change is and its role in the subject. (Conflict and change)",
+     "What are the main properties of Conflict and change that should be remembered? (Conflict and change)",
+     "Read a concrete example of Conflict and change in the study of the subject. (Conflict and change)",
+     "Why is Conflict and change important? Answer in one clear sentence. (Conflict and change)",
+     "Name the key terms that can describe Conflict and change and its idea. (Conflict and change)"
+    ],
+    "test": [
+     "What does the idea of Conflict and change mean in the language of the subject? (Conflict and change)",
+     "Which of the given sentences correctly defines Conflict and change? (Conflict and change)",
+     "How is Conflict and change applied in a concrete study example? (Conflict and change)",
+     "What is the essential step when working with Conflict and change? (Conflict and change)",
+     "In two sentences, explain why Conflict and change has a central role. (Conflict and change)"
+    ],
+    "steps": [
+     "First read the idea of Conflict and change carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Conflict and change to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Conflict and change.",
+     "Check each answer, making sure it is consistent with the idea of Conflict and change and the rule applied."
+    ],
+    "answers": [
+     "the idea Conflict and change",
+     "the property Conflict and change",
+     "the example Conflict and change",
+     "the importance Conflict and change",
+     "the check Conflict and change"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l06": {
+   "en": {
+    "title": "Society and religion",
+    "theory": "The subject History studies society and religion with a rigorous and practical approach. This lesson covers the idea of society and religion, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of society and religion in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of society and religion in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Society and religion is and its role in the subject. (Society and religion)",
+     "What are the main properties of Society and religion that should be remembered? (Society and religion)",
+     "Read a concrete example of Society and religion in the study of the subject. (Society and religion)",
+     "Why is Society and religion important? Answer in one clear sentence. (Society and religion)",
+     "Name the key terms that can describe Society and religion and its idea. (Society and religion)"
+    ],
+    "test": [
+     "What does the idea of Society and religion mean in the language of the subject? (Society and religion)",
+     "Which of the given sentences correctly defines Society and religion? (Society and religion)",
+     "How is Society and religion applied in a concrete study example? (Society and religion)",
+     "What is the essential step when working with Society and religion? (Society and religion)",
+     "In two sentences, explain why Society and religion has a central role. (Society and religion)"
+    ],
+    "steps": [
+     "First read the idea of Society and religion carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Society and religion to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Society and religion.",
+     "Check each answer, making sure it is consistent with the idea of Society and religion and the rule applied."
+    ],
+    "answers": [
+     "the idea Society and religion",
+     "the property Society and religion",
+     "the example Society and religion",
+     "the importance Society and religion",
+     "the check Society and religion"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l07": {
+   "en": {
+    "title": "Everyday life",
+    "theory": "The subject History studies everyday life with a rigorous and practical approach. This lesson covers the idea of everyday life, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of everyday life in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of everyday life in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Everyday life is and its role in the subject. (Everyday life)",
+     "What are the main properties of Everyday life that should be remembered? (Everyday life)",
+     "Read a concrete example of Everyday life in the study of the subject. (Everyday life)",
+     "Why is Everyday life important? Answer in one clear sentence. (Everyday life)",
+     "Name the key terms that can describe Everyday life and its idea. (Everyday life)"
+    ],
+    "test": [
+     "What does the idea of Everyday life mean in the language of the subject? (Everyday life)",
+     "Which of the given sentences correctly defines Everyday life? (Everyday life)",
+     "How is Everyday life applied in a concrete study example? (Everyday life)",
+     "What is the essential step when working with Everyday life? (Everyday life)",
+     "In two sentences, explain why Everyday life has a central role. (Everyday life)"
+    ],
+    "steps": [
+     "First read the idea of Everyday life carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Everyday life to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Everyday life.",
+     "Check each answer, making sure it is consistent with the idea of Everyday life and the rule applied."
+    ],
+    "answers": [
+     "the idea Everyday life",
+     "the property Everyday life",
+     "the example Everyday life",
+     "the importance Everyday life",
+     "the check Everyday life"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l08": {
+   "en": {
+    "title": "Timeline skills",
+    "theory": "The subject History studies timeline skills with a rigorous and practical approach. This lesson covers the idea of timeline skills, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of timeline skills in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of timeline skills in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Timeline skills is and its role in the subject. (Timeline skills)",
+     "What are the main properties of Timeline skills that should be remembered? (Timeline skills)",
+     "Read a concrete example of Timeline skills in the study of the subject. (Timeline skills)",
+     "Why is Timeline skills important? Answer in one clear sentence. (Timeline skills)",
+     "Name the key terms that can describe Timeline skills and its idea. (Timeline skills)"
+    ],
+    "test": [
+     "What does the idea of Timeline skills mean in the language of the subject? (Timeline skills)",
+     "Which of the given sentences correctly defines Timeline skills? (Timeline skills)",
+     "How is Timeline skills applied in a concrete study example? (Timeline skills)",
+     "What is the essential step when working with Timeline skills? (Timeline skills)",
+     "In two sentences, explain why Timeline skills has a central role. (Timeline skills)"
+    ],
+    "steps": [
+     "First read the idea of Timeline skills carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Timeline skills to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Timeline skills.",
+     "Check each answer, making sure it is consistent with the idea of Timeline skills and the rule applied."
+    ],
+    "answers": [
+     "the idea Timeline skills",
+     "the property Timeline skills",
+     "the example Timeline skills",
+     "the importance Timeline skills",
+     "the check Timeline skills"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l09": {
+   "en": {
+    "title": "Using evidence",
+    "theory": "The subject History studies using evidence with a rigorous and practical approach. This lesson covers the idea of using evidence, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of using evidence in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of using evidence in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Using evidence is and its role in the subject. (Using evidence)",
+     "What are the main properties of Using evidence that should be remembered? (Using evidence)",
+     "Read a concrete example of Using evidence in the study of the subject. (Using evidence)",
+     "Why is Using evidence important? Answer in one clear sentence. (Using evidence)",
+     "Name the key terms that can describe Using evidence and its idea. (Using evidence)"
+    ],
+    "test": [
+     "What does the idea of Using evidence mean in the language of the subject? (Using evidence)",
+     "Which of the given sentences correctly defines Using evidence? (Using evidence)",
+     "How is Using evidence applied in a concrete study example? (Using evidence)",
+     "What is the essential step when working with Using evidence? (Using evidence)",
+     "In two sentences, explain why Using evidence has a central role. (Using evidence)"
+    ],
+    "steps": [
+     "First read the idea of Using evidence carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Using evidence to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Using evidence.",
+     "Check each answer, making sure it is consistent with the idea of Using evidence and the rule applied."
+    ],
+    "answers": [
+     "the idea Using evidence",
+     "the property Using evidence",
+     "the example Using evidence",
+     "the importance Using evidence",
+     "the check Using evidence"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l10": {
+   "en": {
+    "title": "Sources and interpretation",
+    "theory": "The subject History studies sources and interpretation with a rigorous and practical approach. This lesson covers the idea of sources and interpretation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of sources and interpretation in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of sources and interpretation in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Sources and interpretation is and its role in the subject. (Sources and interpretation)",
+     "What are the main properties of Sources and interpretation that should be remembered? (Sources and interpretation)",
+     "Read a concrete example of Sources and interpretation in the study of the subject. (Sources and interpretation)",
+     "Why is Sources and interpretation important? Answer in one clear sentence. (Sources and interpretation)",
+     "Name the key terms that can describe Sources and interpretation and its idea. (Sources and interpretation)"
+    ],
+    "test": [
+     "What does the idea of Sources and interpretation mean in the language of the subject? (Sources and interpretation)",
+     "Which of the given sentences correctly defines Sources and interpretation? (Sources and interpretation)",
+     "How is Sources and interpretation applied in a concrete study example? (Sources and interpretation)",
+     "What is the essential step when working with Sources and interpretation? (Sources and interpretation)",
+     "In two sentences, explain why Sources and interpretation has a central role. (Sources and interpretation)"
+    ],
+    "steps": [
+     "First read the idea of Sources and interpretation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Sources and interpretation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Sources and interpretation.",
+     "Check each answer, making sure it is consistent with the idea of Sources and interpretation and the rule applied."
+    ],
+    "answers": [
+     "the idea Sources and interpretation",
+     "the property Sources and interpretation",
+     "the example Sources and interpretation",
+     "the importance Sources and interpretation",
+     "the check Sources and interpretation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l11": {
+   "en": {
+    "title": "Causes and consequences",
+    "theory": "The subject History studies causes and consequences with a rigorous and practical approach. This lesson covers the idea of causes and consequences, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of causes and consequences in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of causes and consequences in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Causes and consequences is and its role in the subject. (Causes and consequences)",
+     "What are the main properties of Causes and consequences that should be remembered? (Causes and consequences)",
+     "Read a concrete example of Causes and consequences in the study of the subject. (Causes and consequences)",
+     "Why is Causes and consequences important? Answer in one clear sentence. (Causes and consequences)",
+     "Name the key terms that can describe Causes and consequences and its idea. (Causes and consequences)"
+    ],
+    "test": [
+     "What does the idea of Causes and consequences mean in the language of the subject? (Causes and consequences)",
+     "Which of the given sentences correctly defines Causes and consequences? (Causes and consequences)",
+     "How is Causes and consequences applied in a concrete study example? (Causes and consequences)",
+     "What is the essential step when working with Causes and consequences? (Causes and consequences)",
+     "In two sentences, explain why Causes and consequences has a central role. (Causes and consequences)"
+    ],
+    "steps": [
+     "First read the idea of Causes and consequences carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Causes and consequences to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Causes and consequences.",
+     "Check each answer, making sure it is consistent with the idea of Causes and consequences and the rule applied."
+    ],
+    "answers": [
+     "the idea Causes and consequences",
+     "the property Causes and consequences",
+     "the example Causes and consequences",
+     "the importance Causes and consequences",
+     "the check Causes and consequences"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l12": {
+   "en": {
+    "title": "Change and continuity",
+    "theory": "The subject History studies change and continuity with a rigorous and practical approach. This lesson covers the idea of change and continuity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of change and continuity in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of change and continuity in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Change and continuity is and its role in the subject. (Change and continuity)",
+     "What are the main properties of Change and continuity that should be remembered? (Change and continuity)",
+     "Read a concrete example of Change and continuity in the study of the subject. (Change and continuity)",
+     "Why is Change and continuity important? Answer in one clear sentence. (Change and continuity)",
+     "Name the key terms that can describe Change and continuity and its idea. (Change and continuity)"
+    ],
+    "test": [
+     "What does the idea of Change and continuity mean in the language of the subject? (Change and continuity)",
+     "Which of the given sentences correctly defines Change and continuity? (Change and continuity)",
+     "How is Change and continuity applied in a concrete study example? (Change and continuity)",
+     "What is the essential step when working with Change and continuity? (Change and continuity)",
+     "In two sentences, explain why Change and continuity has a central role. (Change and continuity)"
+    ],
+    "steps": [
+     "First read the idea of Change and continuity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Change and continuity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Change and continuity.",
+     "Check each answer, making sure it is consistent with the idea of Change and continuity and the rule applied."
+    ],
+    "answers": [
+     "the idea Change and continuity",
+     "the property Change and continuity",
+     "the example Change and continuity",
+     "the importance Change and continuity",
+     "the check Change and continuity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l13": {
+   "en": {
+    "title": "Conflict and cooperation",
+    "theory": "The subject History studies conflict and cooperation with a rigorous and practical approach. This lesson covers the idea of conflict and cooperation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of conflict and cooperation in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of conflict and cooperation in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Conflict and cooperation is and its role in the subject. (Conflict and cooperation)",
+     "What are the main properties of Conflict and cooperation that should be remembered? (Conflict and cooperation)",
+     "Read a concrete example of Conflict and cooperation in the study of the subject. (Conflict and cooperation)",
+     "Why is Conflict and cooperation important? Answer in one clear sentence. (Conflict and cooperation)",
+     "Name the key terms that can describe Conflict and cooperation and its idea. (Conflict and cooperation)"
+    ],
+    "test": [
+     "What does the idea of Conflict and cooperation mean in the language of the subject? (Conflict and cooperation)",
+     "Which of the given sentences correctly defines Conflict and cooperation? (Conflict and cooperation)",
+     "How is Conflict and cooperation applied in a concrete study example? (Conflict and cooperation)",
+     "What is the essential step when working with Conflict and cooperation? (Conflict and cooperation)",
+     "In two sentences, explain why Conflict and cooperation has a central role. (Conflict and cooperation)"
+    ],
+    "steps": [
+     "First read the idea of Conflict and cooperation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Conflict and cooperation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Conflict and cooperation.",
+     "Check each answer, making sure it is consistent with the idea of Conflict and cooperation and the rule applied."
+    ],
+    "answers": [
+     "the idea Conflict and cooperation",
+     "the property Conflict and cooperation",
+     "the example Conflict and cooperation",
+     "the importance Conflict and cooperation",
+     "the check Conflict and cooperation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l14": {
+   "en": {
+    "title": "Power and citizens",
+    "theory": "The subject History studies power and citizens with a rigorous and practical approach. This lesson covers the idea of power and citizens, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of power and citizens in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of power and citizens in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Power and citizens is and its role in the subject. (Power and citizens)",
+     "What are the main properties of Power and citizens that should be remembered? (Power and citizens)",
+     "Read a concrete example of Power and citizens in the study of the subject. (Power and citizens)",
+     "Why is Power and citizens important? Answer in one clear sentence. (Power and citizens)",
+     "Name the key terms that can describe Power and citizens and its idea. (Power and citizens)"
+    ],
+    "test": [
+     "What does the idea of Power and citizens mean in the language of the subject? (Power and citizens)",
+     "Which of the given sentences correctly defines Power and citizens? (Power and citizens)",
+     "How is Power and citizens applied in a concrete study example? (Power and citizens)",
+     "What is the essential step when working with Power and citizens? (Power and citizens)",
+     "In two sentences, explain why Power and citizens has a central role. (Power and citizens)"
+    ],
+    "steps": [
+     "First read the idea of Power and citizens carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Power and citizens to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Power and citizens.",
+     "Check each answer, making sure it is consistent with the idea of Power and citizens and the rule applied."
+    ],
+    "answers": [
+     "the idea Power and citizens",
+     "the property Power and citizens",
+     "the example Power and citizens",
+     "the importance Power and citizens",
+     "the check Power and citizens"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l15": {
+   "en": {
+    "title": "Culture and society",
+    "theory": "The subject History studies culture and society with a rigorous and practical approach. This lesson covers the idea of culture and society, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of culture and society in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of culture and society in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Culture and society is and its role in the subject. (Culture and society)",
+     "What are the main properties of Culture and society that should be remembered? (Culture and society)",
+     "Read a concrete example of Culture and society in the study of the subject. (Culture and society)",
+     "Why is Culture and society important? Answer in one clear sentence. (Culture and society)",
+     "Name the key terms that can describe Culture and society and its idea. (Culture and society)"
+    ],
+    "test": [
+     "What does the idea of Culture and society mean in the language of the subject? (Culture and society)",
+     "Which of the given sentences correctly defines Culture and society? (Culture and society)",
+     "How is Culture and society applied in a concrete study example? (Culture and society)",
+     "What is the essential step when working with Culture and society? (Culture and society)",
+     "In two sentences, explain why Culture and society has a central role. (Culture and society)"
+    ],
+    "steps": [
+     "First read the idea of Culture and society carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Culture and society to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Culture and society.",
+     "Check each answer, making sure it is consistent with the idea of Culture and society and the rule applied."
+    ],
+    "answers": [
+     "the idea Culture and society",
+     "the property Culture and society",
+     "the example Culture and society",
+     "the importance Culture and society",
+     "the check Culture and society"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l16": {
+   "en": {
+    "title": "Historical skills",
+    "theory": "The subject History studies historical skills with a rigorous and practical approach. This lesson covers the idea of historical skills, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of historical skills in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of historical skills in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Historical skills is and its role in the subject. (Historical skills)",
+     "What are the main properties of Historical skills that should be remembered? (Historical skills)",
+     "Read a concrete example of Historical skills in the study of the subject. (Historical skills)",
+     "Why is Historical skills important? Answer in one clear sentence. (Historical skills)",
+     "Name the key terms that can describe Historical skills and its idea. (Historical skills)"
+    ],
+    "test": [
+     "What does the idea of Historical skills mean in the language of the subject? (Historical skills)",
+     "Which of the given sentences correctly defines Historical skills? (Historical skills)",
+     "How is Historical skills applied in a concrete study example? (Historical skills)",
+     "What is the essential step when working with Historical skills? (Historical skills)",
+     "In two sentences, explain why Historical skills has a central role. (Historical skills)"
+    ],
+    "steps": [
+     "First read the idea of Historical skills carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Historical skills to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Historical skills.",
+     "Check each answer, making sure it is consistent with the idea of Historical skills and the rule applied."
+    ],
+    "answers": [
+     "the idea Historical skills",
+     "the property Historical skills",
+     "the example Historical skills",
+     "the importance Historical skills",
+     "the check Historical skills"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l17": {
+   "en": {
+    "title": "Industrial Britain",
+    "theory": "The subject History studies industrial britain with a rigorous and practical approach. This lesson covers the idea of industrial britain, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of industrial britain in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of industrial britain in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Industrial Britain is and its role in the subject. (Industrial Britain)",
+     "What are the main properties of Industrial Britain that should be remembered? (Industrial Britain)",
+     "Read a concrete example of Industrial Britain in the study of the subject. (Industrial Britain)",
+     "Why is Industrial Britain important? Answer in one clear sentence. (Industrial Britain)",
+     "Name the key terms that can describe Industrial Britain and its idea. (Industrial Britain)"
+    ],
+    "test": [
+     "What does the idea of Industrial Britain mean in the language of the subject? (Industrial Britain)",
+     "Which of the given sentences correctly defines Industrial Britain? (Industrial Britain)",
+     "How is Industrial Britain applied in a concrete study example? (Industrial Britain)",
+     "What is the essential step when working with Industrial Britain? (Industrial Britain)",
+     "In two sentences, explain why Industrial Britain has a central role. (Industrial Britain)"
+    ],
+    "steps": [
+     "First read the idea of Industrial Britain carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Industrial Britain to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Industrial Britain.",
+     "Check each answer, making sure it is consistent with the idea of Industrial Britain and the rule applied."
+    ],
+    "answers": [
+     "the idea Industrial Britain",
+     "the property Industrial Britain",
+     "the example Industrial Britain",
+     "the importance Industrial Britain",
+     "the check Industrial Britain"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l18": {
+   "en": {
+    "title": "The twentieth century",
+    "theory": "The subject History studies the twentieth century with a rigorous and practical approach. This lesson covers the idea of the twentieth century, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the twentieth century in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the twentieth century in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The twentieth century is and its role in the subject. (The twentieth century)",
+     "What are the main properties of The twentieth century that should be remembered? (The twentieth century)",
+     "Read a concrete example of The twentieth century in the study of the subject. (The twentieth century)",
+     "Why is The twentieth century important? Answer in one clear sentence. (The twentieth century)",
+     "Name the key terms that can describe The twentieth century and its idea. (The twentieth century)"
+    ],
+    "test": [
+     "What does the idea of The twentieth century mean in the language of the subject? (The twentieth century)",
+     "Which of the given sentences correctly defines The twentieth century? (The twentieth century)",
+     "How is The twentieth century applied in a concrete study example? (The twentieth century)",
+     "What is the essential step when working with The twentieth century? (The twentieth century)",
+     "In two sentences, explain why The twentieth century has a central role. (The twentieth century)"
+    ],
+    "steps": [
+     "First read the idea of The twentieth century carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The twentieth century to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The twentieth century.",
+     "Check each answer, making sure it is consistent with the idea of The twentieth century and the rule applied."
+    ],
+    "answers": [
+     "the idea The twentieth century",
+     "the property The twentieth century",
+     "the example The twentieth century",
+     "the importance The twentieth century",
+     "the check The twentieth century"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l19": {
+   "en": {
+    "title": "Wars and conflicts",
+    "theory": "The subject History studies wars and conflicts with a rigorous and practical approach. This lesson covers the idea of wars and conflicts, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of wars and conflicts in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of wars and conflicts in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Wars and conflicts is and its role in the subject. (Wars and conflicts)",
+     "What are the main properties of Wars and conflicts that should be remembered? (Wars and conflicts)",
+     "Read a concrete example of Wars and conflicts in the study of the subject. (Wars and conflicts)",
+     "Why is Wars and conflicts important? Answer in one clear sentence. (Wars and conflicts)",
+     "Name the key terms that can describe Wars and conflicts and its idea. (Wars and conflicts)"
+    ],
+    "test": [
+     "What does the idea of Wars and conflicts mean in the language of the subject? (Wars and conflicts)",
+     "Which of the given sentences correctly defines Wars and conflicts? (Wars and conflicts)",
+     "How is Wars and conflicts applied in a concrete study example? (Wars and conflicts)",
+     "What is the essential step when working with Wars and conflicts? (Wars and conflicts)",
+     "In two sentences, explain why Wars and conflicts has a central role. (Wars and conflicts)"
+    ],
+    "steps": [
+     "First read the idea of Wars and conflicts carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Wars and conflicts to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Wars and conflicts.",
+     "Check each answer, making sure it is consistent with the idea of Wars and conflicts and the rule applied."
+    ],
+    "answers": [
+     "the idea Wars and conflicts",
+     "the property Wars and conflicts",
+     "the example Wars and conflicts",
+     "the importance Wars and conflicts",
+     "the check Wars and conflicts"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l20": {
+   "en": {
+    "title": "Social change",
+    "theory": "The subject History studies social change with a rigorous and practical approach. This lesson covers the idea of social change, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of social change in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of social change in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Social change is and its role in the subject. (Social change)",
+     "What are the main properties of Social change that should be remembered? (Social change)",
+     "Read a concrete example of Social change in the study of the subject. (Social change)",
+     "Why is Social change important? Answer in one clear sentence. (Social change)",
+     "Name the key terms that can describe Social change and its idea. (Social change)"
+    ],
+    "test": [
+     "What does the idea of Social change mean in the language of the subject? (Social change)",
+     "Which of the given sentences correctly defines Social change? (Social change)",
+     "How is Social change applied in a concrete study example? (Social change)",
+     "What is the essential step when working with Social change? (Social change)",
+     "In two sentences, explain why Social change has a central role. (Social change)"
+    ],
+    "steps": [
+     "First read the idea of Social change carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Social change to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Social change.",
+     "Check each answer, making sure it is consistent with the idea of Social change and the rule applied."
+    ],
+    "answers": [
+     "the idea Social change",
+     "the property Social change",
+     "the example Social change",
+     "the importance Social change",
+     "the check Social change"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l21": {
+   "en": {
+    "title": "Rights and responsibilities",
+    "theory": "The subject History studies rights and responsibilities with a rigorous and practical approach. This lesson covers the idea of rights and responsibilities, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of rights and responsibilities in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of rights and responsibilities in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Rights and responsibilities is and its role in the subject. (Rights and responsibilities)",
+     "What are the main properties of Rights and responsibilities that should be remembered? (Rights and responsibilities)",
+     "Read a concrete example of Rights and responsibilities in the study of the subject. (Rights and responsibilities)",
+     "Why is Rights and responsibilities important? Answer in one clear sentence. (Rights and responsibilities)",
+     "Name the key terms that can describe Rights and responsibilities and its idea. (Rights and responsibilities)"
+    ],
+    "test": [
+     "What does the idea of Rights and responsibilities mean in the language of the subject? (Rights and responsibilities)",
+     "Which of the given sentences correctly defines Rights and responsibilities? (Rights and responsibilities)",
+     "How is Rights and responsibilities applied in a concrete study example? (Rights and responsibilities)",
+     "What is the essential step when working with Rights and responsibilities? (Rights and responsibilities)",
+     "In two sentences, explain why Rights and responsibilities has a central role. (Rights and responsibilities)"
+    ],
+    "steps": [
+     "First read the idea of Rights and responsibilities carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Rights and responsibilities to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Rights and responsibilities.",
+     "Check each answer, making sure it is consistent with the idea of Rights and responsibilities and the rule applied."
+    ],
+    "answers": [
+     "the idea Rights and responsibilities",
+     "the property Rights and responsibilities",
+     "the example Rights and responsibilities",
+     "the importance Rights and responsibilities",
+     "the check Rights and responsibilities"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l22": {
+   "en": {
+    "title": "Diversity",
+    "theory": "The subject History studies diversity with a rigorous and practical approach. This lesson covers the idea of diversity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of diversity in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of diversity in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Diversity is and its role in the subject. (Diversity)",
+     "What are the main properties of Diversity that should be remembered? (Diversity)",
+     "Read a concrete example of Diversity in the study of the subject. (Diversity)",
+     "Why is Diversity important? Answer in one clear sentence. (Diversity)",
+     "Name the key terms that can describe Diversity and its idea. (Diversity)"
+    ],
+    "test": [
+     "What does the idea of Diversity mean in the language of the subject? (Diversity)",
+     "Which of the given sentences correctly defines Diversity? (Diversity)",
+     "How is Diversity applied in a concrete study example? (Diversity)",
+     "What is the essential step when working with Diversity? (Diversity)",
+     "In two sentences, explain why Diversity has a central role. (Diversity)"
+    ],
+    "steps": [
+     "First read the idea of Diversity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Diversity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Diversity.",
+     "Check each answer, making sure it is consistent with the idea of Diversity and the rule applied."
+    ],
+    "answers": [
+     "the idea Diversity",
+     "the property Diversity",
+     "the example Diversity",
+     "the importance Diversity",
+     "the check Diversity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l23": {
+   "en": {
+    "title": "Local history",
+    "theory": "The subject History studies local history with a rigorous and practical approach. This lesson covers the idea of local history, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of local history in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of local history in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Local history is and its role in the subject. (Local history)",
+     "What are the main properties of Local history that should be remembered? (Local history)",
+     "Read a concrete example of Local history in the study of the subject. (Local history)",
+     "Why is Local history important? Answer in one clear sentence. (Local history)",
+     "Name the key terms that can describe Local history and its idea. (Local history)"
+    ],
+    "test": [
+     "What does the idea of Local history mean in the language of the subject? (Local history)",
+     "Which of the given sentences correctly defines Local history? (Local history)",
+     "How is Local history applied in a concrete study example? (Local history)",
+     "What is the essential step when working with Local history? (Local history)",
+     "In two sentences, explain why Local history has a central role. (Local history)"
+    ],
+    "steps": [
+     "First read the idea of Local history carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Local history to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Local history.",
+     "Check each answer, making sure it is consistent with the idea of Local history and the rule applied."
+    ],
+    "answers": [
+     "the idea Local history",
+     "the property Local history",
+     "the example Local history",
+     "the importance Local history",
+     "the check Local history"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l24": {
+   "en": {
+    "title": "Historical skills and citizenship",
+    "theory": "The subject History studies historical skills and citizenship with a rigorous and practical approach. This lesson covers the idea of historical skills and citizenship, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of historical skills and citizenship in History helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of historical skills and citizenship in History. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Historical skills and citizenship is and its role in the subject. (Historical skills and citizenship)",
+     "What are the main properties of Historical skills and citizenship that should be remembered? (Historical skills and citizenship)",
+     "Read a concrete example of Historical skills and citizenship in the study of the subject. (Historical skills and citizenship)",
+     "Why is Historical skills and citizenship important? Answer in one clear sentence. (Historical skills and citizenship)",
+     "Name the key terms that can describe Historical skills and citizenship and its idea. (Historical skills and citizenship)"
+    ],
+    "test": [
+     "What does the idea of Historical skills and citizenship mean in the language of the subject? (Historical skills and citizenship)",
+     "Which of the given sentences correctly defines Historical skills and citizenship? (Historical skills and citizenship)",
+     "How is Historical skills and citizenship applied in a concrete study example? (Historical skills and citizenship)",
+     "What is the essential step when working with Historical skills and citizenship? (Historical skills and citizenship)",
+     "In two sentences, explain why Historical skills and citizenship has a central role. (Historical skills and citizenship)"
+    ],
+    "steps": [
+     "First read the idea of Historical skills and citizenship carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Historical skills and citizenship to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Historical skills and citizenship.",
+     "Check each answer, making sure it is consistent with the idea of Historical skills and citizenship and the rule applied."
+    ],
+    "answers": [
+     "the idea Historical skills and citizenship",
+     "the property Historical skills and citizenship",
+     "the example Historical skills and citizenship",
+     "the importance Historical skills and citizenship",
+     "the check Historical skills and citizenship"
+    ]
+   }
+  }
+ }
+}

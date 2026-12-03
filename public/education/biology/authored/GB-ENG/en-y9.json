@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "lower",
+ "grade": "Y9",
+ "version": "40277cd1bc0be68e8529edeab6ffa5b4f2e757658537d91ff3b6b1f8932dc221",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum",
+ "sourceTitle": "National Curriculum for England (secondary): Biology",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · Biology · Year 9",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original activity aligned with the national curriculum; not an official examination or copied textbook material.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "Cells and organisms",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l01",
+    "eu-year-gb-eng-lower-y9-l02",
+    "eu-year-gb-eng-lower-y9-l03",
+    "eu-year-gb-eng-lower-y9-l04",
+    "eu-year-gb-eng-lower-y9-l05",
+    "eu-year-gb-eng-lower-y9-l06",
+    "eu-year-gb-eng-lower-y9-l07",
+    "eu-year-gb-eng-lower-y9-l08"
+   ]
+  },
+  {
+   "title": "Human physiology",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l09",
+    "eu-year-gb-eng-lower-y9-l10",
+    "eu-year-gb-eng-lower-y9-l11",
+    "eu-year-gb-eng-lower-y9-l12",
+    "eu-year-gb-eng-lower-y9-l13",
+    "eu-year-gb-eng-lower-y9-l14",
+    "eu-year-gb-eng-lower-y9-l15",
+    "eu-year-gb-eng-lower-y9-l16"
+   ]
+  },
+  {
+   "title": "Ecology and diversity",
+   "keys": [
+    "eu-year-gb-eng-lower-y9-l17",
+    "eu-year-gb-eng-lower-y9-l18",
+    "eu-year-gb-eng-lower-y9-l19",
+    "eu-year-gb-eng-lower-y9-l20",
+    "eu-year-gb-eng-lower-y9-l21",
+    "eu-year-gb-eng-lower-y9-l22",
+    "eu-year-gb-eng-lower-y9-l23",
+    "eu-year-gb-eng-lower-y9-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-lower-y9-l01": {
+   "en": {
+    "title": "The cell and parts",
+    "theory": "The subject Biology studies the cell and parts with a rigorous and practical approach. This lesson covers the idea of the cell and parts, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the cell and parts in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the cell and parts in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The cell and parts is and its role in the subject. (The cell and parts)",
+     "What are the main properties of The cell and parts that should be remembered? (The cell and parts)",
+     "Read a concrete example of The cell and parts in the study of the subject. (The cell and parts)",
+     "Why is The cell and parts important? Answer in one clear sentence. (The cell and parts)",
+     "Name the key terms that can describe The cell and parts and its idea. (The cell and parts)"
+    ],
+    "test": [
+     "What does the idea of The cell and parts mean in the language of the subject? (The cell and parts)",
+     "Which of the given sentences correctly defines The cell and parts? (The cell and parts)",
+     "How is The cell and parts applied in a concrete study example? (The cell and parts)",
+     "What is the essential step when working with The cell and parts? (The cell and parts)",
+     "In two sentences, explain why The cell and parts has a central role. (The cell and parts)"
+    ],
+    "steps": [
+     "First read the idea of The cell and parts carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The cell and parts to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The cell and parts.",
+     "Check each answer, making sure it is consistent with the idea of The cell and parts and the rule applied."
+    ],
+    "answers": [
+     "the idea The cell and parts",
+     "the property The cell and parts",
+     "the example The cell and parts",
+     "the importance The cell and parts",
+     "the check The cell and parts"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l02": {
+   "en": {
+    "title": "The nucleus and DNA",
+    "theory": "The subject Biology studies the nucleus and dna with a rigorous and practical approach. This lesson covers the idea of the nucleus and dna, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the nucleus and dna in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the nucleus and dna in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The nucleus and DNA is and its role in the subject. (The nucleus and DNA)",
+     "What are the main properties of The nucleus and DNA that should be remembered? (The nucleus and DNA)",
+     "Read a concrete example of The nucleus and DNA in the study of the subject. (The nucleus and DNA)",
+     "Why is The nucleus and DNA important? Answer in one clear sentence. (The nucleus and DNA)",
+     "Name the key terms that can describe The nucleus and DNA and its idea. (The nucleus and DNA)"
+    ],
+    "test": [
+     "What does the idea of The nucleus and DNA mean in the language of the subject? (The nucleus and DNA)",
+     "Which of the given sentences correctly defines The nucleus and DNA? (The nucleus and DNA)",
+     "How is The nucleus and DNA applied in a concrete study example? (The nucleus and DNA)",
+     "What is the essential step when working with The nucleus and DNA? (The nucleus and DNA)",
+     "In two sentences, explain why The nucleus and DNA has a central role. (The nucleus and DNA)"
+    ],
+    "steps": [
+     "First read the idea of The nucleus and DNA carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The nucleus and DNA to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The nucleus and DNA.",
+     "Check each answer, making sure it is consistent with the idea of The nucleus and DNA and the rule applied."
+    ],
+    "answers": [
+     "the idea The nucleus and DNA",
+     "the property The nucleus and DNA",
+     "the example The nucleus and DNA",
+     "the importance The nucleus and DNA",
+     "the check The nucleus and DNA"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l03": {
+   "en": {
+    "title": "Organelles and function",
+    "theory": "The subject Biology studies organelles and function with a rigorous and practical approach. This lesson covers the idea of organelles and function, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of organelles and function in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of organelles and function in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Organelles and function is and its role in the subject. (Organelles and function)",
+     "What are the main properties of Organelles and function that should be remembered? (Organelles and function)",
+     "Read a concrete example of Organelles and function in the study of the subject. (Organelles and function)",
+     "Why is Organelles and function important? Answer in one clear sentence. (Organelles and function)",
+     "Name the key terms that can describe Organelles and function and its idea. (Organelles and function)"
+    ],
+    "test": [
+     "What does the idea of Organelles and function mean in the language of the subject? (Organelles and function)",
+     "Which of the given sentences correctly defines Organelles and function? (Organelles and function)",
+     "How is Organelles and function applied in a concrete study example? (Organelles and function)",
+     "What is the essential step when working with Organelles and function? (Organelles and function)",
+     "In two sentences, explain why Organelles and function has a central role. (Organelles and function)"
+    ],
+    "steps": [
+     "First read the idea of Organelles and function carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Organelles and function to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Organelles and function.",
+     "Check each answer, making sure it is consistent with the idea of Organelles and function and the rule applied."
+    ],
+    "answers": [
+     "the idea Organelles and function",
+     "the property Organelles and function",
+     "the example Organelles and function",
+     "the importance Organelles and function",
+     "the check Organelles and function"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l04": {
+   "en": {
+    "title": "Specialised cells",
+    "theory": "The subject Biology studies specialised cells with a rigorous and practical approach. This lesson covers the idea of specialised cells, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of specialised cells in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of specialised cells in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Specialised cells is and its role in the subject. (Specialised cells)",
+     "What are the main properties of Specialised cells that should be remembered? (Specialised cells)",
+     "Read a concrete example of Specialised cells in the study of the subject. (Specialised cells)",
+     "Why is Specialised cells important? Answer in one clear sentence. (Specialised cells)",
+     "Name the key terms that can describe Specialised cells and its idea. (Specialised cells)"
+    ],
+    "test": [
+     "What does the idea of Specialised cells mean in the language of the subject? (Specialised cells)",
+     "Which of the given sentences correctly defines Specialised cells? (Specialised cells)",
+     "How is Specialised cells applied in a concrete study example? (Specialised cells)",
+     "What is the essential step when working with Specialised cells? (Specialised cells)",
+     "In two sentences, explain why Specialised cells has a central role. (Specialised cells)"
+    ],
+    "steps": [
+     "First read the idea of Specialised cells carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Specialised cells to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Specialised cells.",
+     "Check each answer, making sure it is consistent with the idea of Specialised cells and the rule applied."
+    ],
+    "answers": [
+     "the idea Specialised cells",
+     "the property Specialised cells",
+     "the example Specialised cells",
+     "the importance Specialised cells",
+     "the check Specialised cells"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l05": {
+   "en": {
+    "title": "Animal tissues",
+    "theory": "The subject Biology studies animal tissues with a rigorous and practical approach. This lesson covers the idea of animal tissues, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of animal tissues in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of animal tissues in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Animal tissues is and its role in the subject. (Animal tissues)",
+     "What are the main properties of Animal tissues that should be remembered? (Animal tissues)",
+     "Read a concrete example of Animal tissues in the study of the subject. (Animal tissues)",
+     "Why is Animal tissues important? Answer in one clear sentence. (Animal tissues)",
+     "Name the key terms that can describe Animal tissues and its idea. (Animal tissues)"
+    ],
+    "test": [
+     "What does the idea of Animal tissues mean in the language of the subject? (Animal tissues)",
+     "Which of the given sentences correctly defines Animal tissues? (Animal tissues)",
+     "How is Animal tissues applied in a concrete study example? (Animal tissues)",
+     "What is the essential step when working with Animal tissues? (Animal tissues)",
+     "In two sentences, explain why Animal tissues has a central role. (Animal tissues)"
+    ],
+    "steps": [
+     "First read the idea of Animal tissues carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Animal tissues to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Animal tissues.",
+     "Check each answer, making sure it is consistent with the idea of Animal tissues and the rule applied."
+    ],
+    "answers": [
+     "the idea Animal tissues",
+     "the property Animal tissues",
+     "the example Animal tissues",
+     "the importance Animal tissues",
+     "the check Animal tissues"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l06": {
+   "en": {
+    "title": "Plant tissues",
+    "theory": "The subject Biology studies plant tissues with a rigorous and practical approach. This lesson covers the idea of plant tissues, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of plant tissues in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of plant tissues in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Plant tissues is and its role in the subject. (Plant tissues)",
+     "What are the main properties of Plant tissues that should be remembered? (Plant tissues)",
+     "Read a concrete example of Plant tissues in the study of the subject. (Plant tissues)",
+     "Why is Plant tissues important? Answer in one clear sentence. (Plant tissues)",
+     "Name the key terms that can describe Plant tissues and its idea. (Plant tissues)"
+    ],
+    "test": [
+     "What does the idea of Plant tissues mean in the language of the subject? (Plant tissues)",
+     "Which of the given sentences correctly defines Plant tissues? (Plant tissues)",
+     "How is Plant tissues applied in a concrete study example? (Plant tissues)",
+     "What is the essential step when working with Plant tissues? (Plant tissues)",
+     "In two sentences, explain why Plant tissues has a central role. (Plant tissues)"
+    ],
+    "steps": [
+     "First read the idea of Plant tissues carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Plant tissues to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Plant tissues.",
+     "Check each answer, making sure it is consistent with the idea of Plant tissues and the rule applied."
+    ],
+    "answers": [
+     "the idea Plant tissues",
+     "the property Plant tissues",
+     "the example Plant tissues",
+     "the importance Plant tissues",
+     "the check Plant tissues"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l07": {
+   "en": {
+    "title": "Organs and systems",
+    "theory": "The subject Biology studies organs and systems with a rigorous and practical approach. This lesson covers the idea of organs and systems, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of organs and systems in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of organs and systems in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Organs and systems is and its role in the subject. (Organs and systems)",
+     "What are the main properties of Organs and systems that should be remembered? (Organs and systems)",
+     "Read a concrete example of Organs and systems in the study of the subject. (Organs and systems)",
+     "Why is Organs and systems important? Answer in one clear sentence. (Organs and systems)",
+     "Name the key terms that can describe Organs and systems and its idea. (Organs and systems)"
+    ],
+    "test": [
+     "What does the idea of Organs and systems mean in the language of the subject? (Organs and systems)",
+     "Which of the given sentences correctly defines Organs and systems? (Organs and systems)",
+     "How is Organs and systems applied in a concrete study example? (Organs and systems)",
+     "What is the essential step when working with Organs and systems? (Organs and systems)",
+     "In two sentences, explain why Organs and systems has a central role. (Organs and systems)"
+    ],
+    "steps": [
+     "First read the idea of Organs and systems carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Organs and systems to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Organs and systems.",
+     "Check each answer, making sure it is consistent with the idea of Organs and systems and the rule applied."
+    ],
+    "answers": [
+     "the idea Organs and systems",
+     "the property Organs and systems",
+     "the example Organs and systems",
+     "the importance Organs and systems",
+     "the check Organs and systems"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l08": {
+   "en": {
+    "title": "Coordination",
+    "theory": "The subject Biology studies coordination with a rigorous and practical approach. This lesson covers the idea of coordination, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of coordination in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of coordination in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Coordination is and its role in the subject. (Coordination)",
+     "What are the main properties of Coordination that should be remembered? (Coordination)",
+     "Read a concrete example of Coordination in the study of the subject. (Coordination)",
+     "Why is Coordination important? Answer in one clear sentence. (Coordination)",
+     "Name the key terms that can describe Coordination and its idea. (Coordination)"
+    ],
+    "test": [
+     "What does the idea of Coordination mean in the language of the subject? (Coordination)",
+     "Which of the given sentences correctly defines Coordination? (Coordination)",
+     "How is Coordination applied in a concrete study example? (Coordination)",
+     "What is the essential step when working with Coordination? (Coordination)",
+     "In two sentences, explain why Coordination has a central role. (Coordination)"
+    ],
+    "steps": [
+     "First read the idea of Coordination carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Coordination to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Coordination.",
+     "Check each answer, making sure it is consistent with the idea of Coordination and the rule applied."
+    ],
+    "answers": [
+     "the idea Coordination",
+     "the property Coordination",
+     "the example Coordination",
+     "the importance Coordination",
+     "the check Coordination"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l09": {
+   "en": {
+    "title": "The skeletal system",
+    "theory": "The subject Biology studies the skeletal system with a rigorous and practical approach. This lesson covers the idea of the skeletal system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the skeletal system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the skeletal system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The skeletal system is and its role in the subject. (The skeletal system)",
+     "What are the main properties of The skeletal system that should be remembered? (The skeletal system)",
+     "Read a concrete example of The skeletal system in the study of the subject. (The skeletal system)",
+     "Why is The skeletal system important? Answer in one clear sentence. (The skeletal system)",
+     "Name the key terms that can describe The skeletal system and its idea. (The skeletal system)"
+    ],
+    "test": [
+     "What does the idea of The skeletal system mean in the language of the subject? (The skeletal system)",
+     "Which of the given sentences correctly defines The skeletal system? (The skeletal system)",
+     "How is The skeletal system applied in a concrete study example? (The skeletal system)",
+     "What is the essential step when working with The skeletal system? (The skeletal system)",
+     "In two sentences, explain why The skeletal system has a central role. (The skeletal system)"
+    ],
+    "steps": [
+     "First read the idea of The skeletal system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The skeletal system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The skeletal system.",
+     "Check each answer, making sure it is consistent with the idea of The skeletal system and the rule applied."
+    ],
+    "answers": [
+     "the idea The skeletal system",
+     "the property The skeletal system",
+     "the example The skeletal system",
+     "the importance The skeletal system",
+     "the check The skeletal system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l10": {
+   "en": {
+    "title": "The muscular system",
+    "theory": "The subject Biology studies the muscular system with a rigorous and practical approach. This lesson covers the idea of the muscular system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the muscular system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the muscular system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The muscular system is and its role in the subject. (The muscular system)",
+     "What are the main properties of The muscular system that should be remembered? (The muscular system)",
+     "Read a concrete example of The muscular system in the study of the subject. (The muscular system)",
+     "Why is The muscular system important? Answer in one clear sentence. (The muscular system)",
+     "Name the key terms that can describe The muscular system and its idea. (The muscular system)"
+    ],
+    "test": [
+     "What does the idea of The muscular system mean in the language of the subject? (The muscular system)",
+     "Which of the given sentences correctly defines The muscular system? (The muscular system)",
+     "How is The muscular system applied in a concrete study example? (The muscular system)",
+     "What is the essential step when working with The muscular system? (The muscular system)",
+     "In two sentences, explain why The muscular system has a central role. (The muscular system)"
+    ],
+    "steps": [
+     "First read the idea of The muscular system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The muscular system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The muscular system.",
+     "Check each answer, making sure it is consistent with the idea of The muscular system and the rule applied."
+    ],
+    "answers": [
+     "the idea The muscular system",
+     "the property The muscular system",
+     "the example The muscular system",
+     "the importance The muscular system",
+     "the check The muscular system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l11": {
+   "en": {
+    "title": "The circulatory system",
+    "theory": "The subject Biology studies the circulatory system with a rigorous and practical approach. This lesson covers the idea of the circulatory system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the circulatory system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the circulatory system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The circulatory system is and its role in the subject. (The circulatory system)",
+     "What are the main properties of The circulatory system that should be remembered? (The circulatory system)",
+     "Read a concrete example of The circulatory system in the study of the subject. (The circulatory system)",
+     "Why is The circulatory system important? Answer in one clear sentence. (The circulatory system)",
+     "Name the key terms that can describe The circulatory system and its idea. (The circulatory system)"
+    ],
+    "test": [
+     "What does the idea of The circulatory system mean in the language of the subject? (The circulatory system)",
+     "Which of the given sentences correctly defines The circulatory system? (The circulatory system)",
+     "How is The circulatory system applied in a concrete study example? (The circulatory system)",
+     "What is the essential step when working with The circulatory system? (The circulatory system)",
+     "In two sentences, explain why The circulatory system has a central role. (The circulatory system)"
+    ],
+    "steps": [
+     "First read the idea of The circulatory system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The circulatory system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The circulatory system.",
+     "Check each answer, making sure it is consistent with the idea of The circulatory system and the rule applied."
+    ],
+    "answers": [
+     "the idea The circulatory system",
+     "the property The circulatory system",
+     "the example The circulatory system",
+     "the importance The circulatory system",
+     "the check The circulatory system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l12": {
+   "en": {
+    "title": "The respiratory system",
+    "theory": "The subject Biology studies the respiratory system with a rigorous and practical approach. This lesson covers the idea of the respiratory system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the respiratory system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the respiratory system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The respiratory system is and its role in the subject. (The respiratory system)",
+     "What are the main properties of The respiratory system that should be remembered? (The respiratory system)",
+     "Read a concrete example of The respiratory system in the study of the subject. (The respiratory system)",
+     "Why is The respiratory system important? Answer in one clear sentence. (The respiratory system)",
+     "Name the key terms that can describe The respiratory system and its idea. (The respiratory system)"
+    ],
+    "test": [
+     "What does the idea of The respiratory system mean in the language of the subject? (The respiratory system)",
+     "Which of the given sentences correctly defines The respiratory system? (The respiratory system)",
+     "How is The respiratory system applied in a concrete study example? (The respiratory system)",
+     "What is the essential step when working with The respiratory system? (The respiratory system)",
+     "In two sentences, explain why The respiratory system has a central role. (The respiratory system)"
+    ],
+    "steps": [
+     "First read the idea of The respiratory system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The respiratory system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The respiratory system.",
+     "Check each answer, making sure it is consistent with the idea of The respiratory system and the rule applied."
+    ],
+    "answers": [
+     "the idea The respiratory system",
+     "the property The respiratory system",
+     "the example The respiratory system",
+     "the importance The respiratory system",
+     "the check The respiratory system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l13": {
+   "en": {
+    "title": "The digestive system",
+    "theory": "The subject Biology studies the digestive system with a rigorous and practical approach. This lesson covers the idea of the digestive system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the digestive system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the digestive system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The digestive system is and its role in the subject. (The digestive system)",
+     "What are the main properties of The digestive system that should be remembered? (The digestive system)",
+     "Read a concrete example of The digestive system in the study of the subject. (The digestive system)",
+     "Why is The digestive system important? Answer in one clear sentence. (The digestive system)",
+     "Name the key terms that can describe The digestive system and its idea. (The digestive system)"
+    ],
+    "test": [
+     "What does the idea of The digestive system mean in the language of the subject? (The digestive system)",
+     "Which of the given sentences correctly defines The digestive system? (The digestive system)",
+     "How is The digestive system applied in a concrete study example? (The digestive system)",
+     "What is the essential step when working with The digestive system? (The digestive system)",
+     "In two sentences, explain why The digestive system has a central role. (The digestive system)"
+    ],
+    "steps": [
+     "First read the idea of The digestive system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The digestive system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The digestive system.",
+     "Check each answer, making sure it is consistent with the idea of The digestive system and the rule applied."
+    ],
+    "answers": [
+     "the idea The digestive system",
+     "the property The digestive system",
+     "the example The digestive system",
+     "the importance The digestive system",
+     "the check The digestive system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l14": {
+   "en": {
+    "title": "The nervous system",
+    "theory": "The subject Biology studies the nervous system with a rigorous and practical approach. This lesson covers the idea of the nervous system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the nervous system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the nervous system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The nervous system is and its role in the subject. (The nervous system)",
+     "What are the main properties of The nervous system that should be remembered? (The nervous system)",
+     "Read a concrete example of The nervous system in the study of the subject. (The nervous system)",
+     "Why is The nervous system important? Answer in one clear sentence. (The nervous system)",
+     "Name the key terms that can describe The nervous system and its idea. (The nervous system)"
+    ],
+    "test": [
+     "What does the idea of The nervous system mean in the language of the subject? (The nervous system)",
+     "Which of the given sentences correctly defines The nervous system? (The nervous system)",
+     "How is The nervous system applied in a concrete study example? (The nervous system)",
+     "What is the essential step when working with The nervous system? (The nervous system)",
+     "In two sentences, explain why The nervous system has a central role. (The nervous system)"
+    ],
+    "steps": [
+     "First read the idea of The nervous system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The nervous system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The nervous system.",
+     "Check each answer, making sure it is consistent with the idea of The nervous system and the rule applied."
+    ],
+    "answers": [
+     "the idea The nervous system",
+     "the property The nervous system",
+     "the example The nervous system",
+     "the importance The nervous system",
+     "the check The nervous system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l15": {
+   "en": {
+    "title": "The endocrine system",
+    "theory": "The subject Biology studies the endocrine system with a rigorous and practical approach. This lesson covers the idea of the endocrine system, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the endocrine system in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the endocrine system in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The endocrine system is and its role in the subject. (The endocrine system)",
+     "What are the main properties of The endocrine system that should be remembered? (The endocrine system)",
+     "Read a concrete example of The endocrine system in the study of the subject. (The endocrine system)",
+     "Why is The endocrine system important? Answer in one clear sentence. (The endocrine system)",
+     "Name the key terms that can describe The endocrine system and its idea. (The endocrine system)"
+    ],
+    "test": [
+     "What does the idea of The endocrine system mean in the language of the subject? (The endocrine system)",
+     "Which of the given sentences correctly defines The endocrine system? (The endocrine system)",
+     "How is The endocrine system applied in a concrete study example? (The endocrine system)",
+     "What is the essential step when working with The endocrine system? (The endocrine system)",
+     "In two sentences, explain why The endocrine system has a central role. (The endocrine system)"
+    ],
+    "steps": [
+     "First read the idea of The endocrine system carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The endocrine system to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The endocrine system.",
+     "Check each answer, making sure it is consistent with the idea of The endocrine system and the rule applied."
+    ],
+    "answers": [
+     "the idea The endocrine system",
+     "the property The endocrine system",
+     "the example The endocrine system",
+     "the importance The endocrine system",
+     "the check The endocrine system"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l16": {
+   "en": {
+    "title": "Health and hygiene",
+    "theory": "The subject Biology studies health and hygiene with a rigorous and practical approach. This lesson covers the idea of health and hygiene, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of health and hygiene in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of health and hygiene in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Health and hygiene is and its role in the subject. (Health and hygiene)",
+     "What are the main properties of Health and hygiene that should be remembered? (Health and hygiene)",
+     "Read a concrete example of Health and hygiene in the study of the subject. (Health and hygiene)",
+     "Why is Health and hygiene important? Answer in one clear sentence. (Health and hygiene)",
+     "Name the key terms that can describe Health and hygiene and its idea. (Health and hygiene)"
+    ],
+    "test": [
+     "What does the idea of Health and hygiene mean in the language of the subject? (Health and hygiene)",
+     "Which of the given sentences correctly defines Health and hygiene? (Health and hygiene)",
+     "How is Health and hygiene applied in a concrete study example? (Health and hygiene)",
+     "What is the essential step when working with Health and hygiene? (Health and hygiene)",
+     "In two sentences, explain why Health and hygiene has a central role. (Health and hygiene)"
+    ],
+    "steps": [
+     "First read the idea of Health and hygiene carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Health and hygiene to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Health and hygiene.",
+     "Check each answer, making sure it is consistent with the idea of Health and hygiene and the rule applied."
+    ],
+    "answers": [
+     "the idea Health and hygiene",
+     "the property Health and hygiene",
+     "the example Health and hygiene",
+     "the importance Health and hygiene",
+     "the check Health and hygiene"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l17": {
+   "en": {
+    "title": "The ecosystem",
+    "theory": "The subject Biology studies the ecosystem with a rigorous and practical approach. This lesson covers the idea of the ecosystem, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the ecosystem in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the ecosystem in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The ecosystem is and its role in the subject. (The ecosystem)",
+     "What are the main properties of The ecosystem that should be remembered? (The ecosystem)",
+     "Read a concrete example of The ecosystem in the study of the subject. (The ecosystem)",
+     "Why is The ecosystem important? Answer in one clear sentence. (The ecosystem)",
+     "Name the key terms that can describe The ecosystem and its idea. (The ecosystem)"
+    ],
+    "test": [
+     "What does the idea of The ecosystem mean in the language of the subject? (The ecosystem)",
+     "Which of the given sentences correctly defines The ecosystem? (The ecosystem)",
+     "How is The ecosystem applied in a concrete study example? (The ecosystem)",
+     "What is the essential step when working with The ecosystem? (The ecosystem)",
+     "In two sentences, explain why The ecosystem has a central role. (The ecosystem)"
+    ],
+    "steps": [
+     "First read the idea of The ecosystem carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The ecosystem to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The ecosystem.",
+     "Check each answer, making sure it is consistent with the idea of The ecosystem and the rule applied."
+    ],
+    "answers": [
+     "the idea The ecosystem",
+     "the property The ecosystem",
+     "the example The ecosystem",
+     "the importance The ecosystem",
+     "the check The ecosystem"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l18": {
+   "en": {
+    "title": "Food chains",
+    "theory": "The subject Biology studies food chains with a rigorous and practical approach. This lesson covers the idea of food chains, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of food chains in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of food chains in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Food chains is and its role in the subject. (Food chains)",
+     "What are the main properties of Food chains that should be remembered? (Food chains)",
+     "Read a concrete example of Food chains in the study of the subject. (Food chains)",
+     "Why is Food chains important? Answer in one clear sentence. (Food chains)",
+     "Name the key terms that can describe Food chains and its idea. (Food chains)"
+    ],
+    "test": [
+     "What does the idea of Food chains mean in the language of the subject? (Food chains)",
+     "Which of the given sentences correctly defines Food chains? (Food chains)",
+     "How is Food chains applied in a concrete study example? (Food chains)",
+     "What is the essential step when working with Food chains? (Food chains)",
+     "In two sentences, explain why Food chains has a central role. (Food chains)"
+    ],
+    "steps": [
+     "First read the idea of Food chains carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Food chains to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Food chains.",
+     "Check each answer, making sure it is consistent with the idea of Food chains and the rule applied."
+    ],
+    "answers": [
+     "the idea Food chains",
+     "the property Food chains",
+     "the example Food chains",
+     "the importance Food chains",
+     "the check Food chains"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l19": {
+   "en": {
+    "title": "Diversity",
+    "theory": "The subject Biology studies diversity with a rigorous and practical approach. This lesson covers the idea of diversity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of diversity in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of diversity in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Diversity is and its role in the subject. (Diversity)",
+     "What are the main properties of Diversity that should be remembered? (Diversity)",
+     "Read a concrete example of Diversity in the study of the subject. (Diversity)",
+     "Why is Diversity important? Answer in one clear sentence. (Diversity)",
+     "Name the key terms that can describe Diversity and its idea. (Diversity)"
+    ],
+    "test": [
+     "What does the idea of Diversity mean in the language of the subject? (Diversity)",
+     "Which of the given sentences correctly defines Diversity? (Diversity)",
+     "How is Diversity applied in a concrete study example? (Diversity)",
+     "What is the essential step when working with Diversity? (Diversity)",
+     "In two sentences, explain why Diversity has a central role. (Diversity)"
+    ],
+    "steps": [
+     "First read the idea of Diversity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Diversity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Diversity.",
+     "Check each answer, making sure it is consistent with the idea of Diversity and the rule applied."
+    ],
+    "answers": [
+     "the idea Diversity",
+     "the property Diversity",
+     "the example Diversity",
+     "the importance Diversity",
+     "the check Diversity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l20": {
+   "en": {
+    "title": "Water and air",
+    "theory": "The subject Biology studies water and air with a rigorous and practical approach. This lesson covers the idea of water and air, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of water and air in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of water and air in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Water and air is and its role in the subject. (Water and air)",
+     "What are the main properties of Water and air that should be remembered? (Water and air)",
+     "Read a concrete example of Water and air in the study of the subject. (Water and air)",
+     "Why is Water and air important? Answer in one clear sentence. (Water and air)",
+     "Name the key terms that can describe Water and air and its idea. (Water and air)"
+    ],
+    "test": [
+     "What does the idea of Water and air mean in the language of the subject? (Water and air)",
+     "Which of the given sentences correctly defines Water and air? (Water and air)",
+     "How is Water and air applied in a concrete study example? (Water and air)",
+     "What is the essential step when working with Water and air? (Water and air)",
+     "In two sentences, explain why Water and air has a central role. (Water and air)"
+    ],
+    "steps": [
+     "First read the idea of Water and air carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Water and air to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Water and air.",
+     "Check each answer, making sure it is consistent with the idea of Water and air and the rule applied."
+    ],
+    "answers": [
+     "the idea Water and air",
+     "the property Water and air",
+     "the example Water and air",
+     "the importance Water and air",
+     "the check Water and air"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l21": {
+   "en": {
+    "title": "Waste and recycling",
+    "theory": "The subject Biology studies waste and recycling with a rigorous and practical approach. This lesson covers the idea of waste and recycling, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of waste and recycling in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of waste and recycling in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Waste and recycling is and its role in the subject. (Waste and recycling)",
+     "What are the main properties of Waste and recycling that should be remembered? (Waste and recycling)",
+     "Read a concrete example of Waste and recycling in the study of the subject. (Waste and recycling)",
+     "Why is Waste and recycling important? Answer in one clear sentence. (Waste and recycling)",
+     "Name the key terms that can describe Waste and recycling and its idea. (Waste and recycling)"
+    ],
+    "test": [
+     "What does the idea of Waste and recycling mean in the language of the subject? (Waste and recycling)",
+     "Which of the given sentences correctly defines Waste and recycling? (Waste and recycling)",
+     "How is Waste and recycling applied in a concrete study example? (Waste and recycling)",
+     "What is the essential step when working with Waste and recycling? (Waste and recycling)",
+     "In two sentences, explain why Waste and recycling has a central role. (Waste and recycling)"
+    ],
+    "steps": [
+     "First read the idea of Waste and recycling carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Waste and recycling to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Waste and recycling.",
+     "Check each answer, making sure it is consistent with the idea of Waste and recycling and the rule applied."
+    ],
+    "answers": [
+     "the idea Waste and recycling",
+     "the property Waste and recycling",
+     "the example Waste and recycling",
+     "the importance Waste and recycling",
+     "the check Waste and recycling"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l22": {
+   "en": {
+    "title": "Protecting nature",
+    "theory": "The subject Biology studies protecting nature with a rigorous and practical approach. This lesson covers the idea of protecting nature, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of protecting nature in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of protecting nature in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Protecting nature is and its role in the subject. (Protecting nature)",
+     "What are the main properties of Protecting nature that should be remembered? (Protecting nature)",
+     "Read a concrete example of Protecting nature in the study of the subject. (Protecting nature)",
+     "Why is Protecting nature important? Answer in one clear sentence. (Protecting nature)",
+     "Name the key terms that can describe Protecting nature and its idea. (Protecting nature)"
+    ],
+    "test": [
+     "What does the idea of Protecting nature mean in the language of the subject? (Protecting nature)",
+     "Which of the given sentences correctly defines Protecting nature? (Protecting nature)",
+     "How is Protecting nature applied in a concrete study example? (Protecting nature)",
+     "What is the essential step when working with Protecting nature? (Protecting nature)",
+     "In two sentences, explain why Protecting nature has a central role. (Protecting nature)"
+    ],
+    "steps": [
+     "First read the idea of Protecting nature carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Protecting nature to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Protecting nature.",
+     "Check each answer, making sure it is consistent with the idea of Protecting nature and the rule applied."
+    ],
+    "answers": [
+     "the idea Protecting nature",
+     "the property Protecting nature",
+     "the example Protecting nature",
+     "the importance Protecting nature",
+     "the check Protecting nature"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l23": {
+   "en": {
+    "title": "Climate",
+    "theory": "The subject Biology studies climate with a rigorous and practical approach. This lesson covers the idea of climate, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of climate in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of climate in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Climate is and its role in the subject. (Climate)",
+     "What are the main properties of Climate that should be remembered? (Climate)",
+     "Read a concrete example of Climate in the study of the subject. (Climate)",
+     "Why is Climate important? Answer in one clear sentence. (Climate)",
+     "Name the key terms that can describe Climate and its idea. (Climate)"
+    ],
+    "test": [
+     "What does the idea of Climate mean in the language of the subject? (Climate)",
+     "Which of the given sentences correctly defines Climate? (Climate)",
+     "How is Climate applied in a concrete study example? (Climate)",
+     "What is the essential step when working with Climate? (Climate)",
+     "In two sentences, explain why Climate has a central role. (Climate)"
+    ],
+    "steps": [
+     "First read the idea of Climate carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Climate to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Climate.",
+     "Check each answer, making sure it is consistent with the idea of Climate and the rule applied."
+    ],
+    "answers": [
+     "the idea Climate",
+     "the property Climate",
+     "the example Climate",
+     "the importance Climate",
+     "the check Climate"
+    ]
+   }
+  },
+  "eu-year-gb-eng-lower-y9-l24": {
+   "en": {
+    "title": "Sustainability",
+    "theory": "The subject Biology studies sustainability with a rigorous and practical approach. This lesson covers the idea of sustainability, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of sustainability in Biology helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of sustainability in Biology. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Sustainability is and its role in the subject. (Sustainability)",
+     "What are the main properties of Sustainability that should be remembered? (Sustainability)",
+     "Read a concrete example of Sustainability in the study of the subject. (Sustainability)",
+     "Why is Sustainability important? Answer in one clear sentence. (Sustainability)",
+     "Name the key terms that can describe Sustainability and its idea. (Sustainability)"
+    ],
+    "test": [
+     "What does the idea of Sustainability mean in the language of the subject? (Sustainability)",
+     "Which of the given sentences correctly defines Sustainability? (Sustainability)",
+     "How is Sustainability applied in a concrete study example? (Sustainability)",
+     "What is the essential step when working with Sustainability? (Sustainability)",
+     "In two sentences, explain why Sustainability has a central role. (Sustainability)"
+    ],
+    "steps": [
+     "First read the idea of Sustainability carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Sustainability to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Sustainability.",
+     "Check each answer, making sure it is consistent with the idea of Sustainability and the rule applied."
+    ],
+    "answers": [
+     "the idea Sustainability",
+     "the property Sustainability",
+     "the example Sustainability",
+     "the importance Sustainability",
+     "the check Sustainability"
+    ]
+   }
+  }
+ }
+}

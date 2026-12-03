@@ -54,8 +54,13 @@ const allowedByCountry={
   chemistry:{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   biology:{beginner:['1','2','3','4'],lower:['5','6','7','8','9'],medium:['10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}
  },
+ 'GB-ENG':{
+  physics:{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  chemistry:{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
+  biology:{lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']}
+ },
 };
-const LANG={RO:'ro',MD:'ro',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
+const LANG={RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'};
 const allowed=allowedByCountry.RO;
 const summary=[];let lessons=0;
 for(const subject of Object.keys(allowed)){

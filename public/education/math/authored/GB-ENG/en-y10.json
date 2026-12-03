@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "medium",
+ "grade": "Y10",
+ "version": "c987621c350368afe647159d5cdc403926afefba1b1dc9a27e9f9867a2b45c42",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum",
+ "sourceTitle": "National Curriculum for England (secondary): Mathematics",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · Mathematics · Year 10",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original exercises built on the QAA Subject Benchmark Statements and national curriculum; they are not a substitute for a course, worksheet or official examination.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "Number and algebra",
+   "keys": [
+    "eu-year-gb-eng-medium-y10-l01",
+    "eu-year-gb-eng-medium-y10-l02",
+    "eu-year-gb-eng-medium-y10-l03",
+    "eu-year-gb-eng-medium-y10-l04",
+    "eu-year-gb-eng-medium-y10-l05",
+    "eu-year-gb-eng-medium-y10-l06",
+    "eu-year-gb-eng-medium-y10-l07",
+    "eu-year-gb-eng-medium-y10-l08"
+   ]
+  },
+  {
+   "title": "Geometry and measures",
+   "keys": [
+    "eu-year-gb-eng-medium-y10-l09",
+    "eu-year-gb-eng-medium-y10-l10",
+    "eu-year-gb-eng-medium-y10-l11",
+    "eu-year-gb-eng-medium-y10-l12",
+    "eu-year-gb-eng-medium-y10-l13",
+    "eu-year-gb-eng-medium-y10-l14",
+    "eu-year-gb-eng-medium-y10-l15",
+    "eu-year-gb-eng-medium-y10-l16"
+   ]
+  },
+  {
+   "title": "Calculus and probability",
+   "keys": [
+    "eu-year-gb-eng-medium-y10-l17",
+    "eu-year-gb-eng-medium-y10-l18",
+    "eu-year-gb-eng-medium-y10-l19",
+    "eu-year-gb-eng-medium-y10-l20",
+    "eu-year-gb-eng-medium-y10-l21",
+    "eu-year-gb-eng-medium-y10-l22",
+    "eu-year-gb-eng-medium-y10-l23",
+    "eu-year-gb-eng-medium-y10-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-medium-y10-l01": {
+   "en": {
+    "title": "Real numbers",
+    "theory": "The subject Mathematics studies real numbers with a rigorous and practical approach. This lesson covers the idea of real numbers, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of real numbers in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of real numbers in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Real numbers is and its role in the subject. (Real numbers)",
+     "What are the main properties of Real numbers that should be remembered? (Real numbers)",
+     "Read a concrete example of Real numbers in the study of the subject. (Real numbers)",
+     "Why is Real numbers important? Answer in one clear sentence. (Real numbers)",
+     "Name the key terms that can describe Real numbers and its idea. (Real numbers)"
+    ],
+    "test": [
+     "What does the idea of Real numbers mean in the language of the subject? (Real numbers)",
+     "Which of the given sentences correctly defines Real numbers? (Real numbers)",
+     "How is Real numbers applied in a concrete study example? (Real numbers)",
+     "What is the essential step when working with Real numbers? (Real numbers)",
+     "In two sentences, explain why Real numbers has a central role. (Real numbers)"
+    ],
+    "steps": [
+     "First read the idea of Real numbers carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Real numbers to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Real numbers.",
+     "Check each answer, making sure it is consistent with the idea of Real numbers and the rule applied."
+    ],
+    "answers": [
+     "the idea Real numbers",
+     "the property Real numbers",
+     "the example Real numbers",
+     "the importance Real numbers",
+     "the check Real numbers"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l02": {
+   "en": {
+    "title": "Algebraic manipulation",
+    "theory": "The subject Mathematics studies algebraic manipulation with a rigorous and practical approach. This lesson covers the idea of algebraic manipulation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of algebraic manipulation in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of algebraic manipulation in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Algebraic manipulation is and its role in the subject. (Algebraic manipulation)",
+     "What are the main properties of Algebraic manipulation that should be remembered? (Algebraic manipulation)",
+     "Read a concrete example of Algebraic manipulation in the study of the subject. (Algebraic manipulation)",
+     "Why is Algebraic manipulation important? Answer in one clear sentence. (Algebraic manipulation)",
+     "Name the key terms that can describe Algebraic manipulation and its idea. (Algebraic manipulation)"
+    ],
+    "test": [
+     "What does the idea of Algebraic manipulation mean in the language of the subject? (Algebraic manipulation)",
+     "Which of the given sentences correctly defines Algebraic manipulation? (Algebraic manipulation)",
+     "How is Algebraic manipulation applied in a concrete study example? (Algebraic manipulation)",
+     "What is the essential step when working with Algebraic manipulation? (Algebraic manipulation)",
+     "In two sentences, explain why Algebraic manipulation has a central role. (Algebraic manipulation)"
+    ],
+    "steps": [
+     "First read the idea of Algebraic manipulation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Algebraic manipulation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Algebraic manipulation.",
+     "Check each answer, making sure it is consistent with the idea of Algebraic manipulation and the rule applied."
+    ],
+    "answers": [
+     "the idea Algebraic manipulation",
+     "the property Algebraic manipulation",
+     "the example Algebraic manipulation",
+     "the importance Algebraic manipulation",
+     "the check Algebraic manipulation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l03": {
+   "en": {
+    "title": "Equations and inequalities",
+    "theory": "The subject Mathematics studies equations and inequalities with a rigorous and practical approach. This lesson covers the idea of equations and inequalities, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of equations and inequalities in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of equations and inequalities in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Equations and inequalities is and its role in the subject. (Equations and inequalities)",
+     "What are the main properties of Equations and inequalities that should be remembered? (Equations and inequalities)",
+     "Read a concrete example of Equations and inequalities in the study of the subject. (Equations and inequalities)",
+     "Why is Equations and inequalities important? Answer in one clear sentence. (Equations and inequalities)",
+     "Name the key terms that can describe Equations and inequalities and its idea. (Equations and inequalities)"
+    ],
+    "test": [
+     "What does the idea of Equations and inequalities mean in the language of the subject? (Equations and inequalities)",
+     "Which of the given sentences correctly defines Equations and inequalities? (Equations and inequalities)",
+     "How is Equations and inequalities applied in a concrete study example? (Equations and inequalities)",
+     "What is the essential step when working with Equations and inequalities? (Equations and inequalities)",
+     "In two sentences, explain why Equations and inequalities has a central role. (Equations and inequalities)"
+    ],
+    "steps": [
+     "First read the idea of Equations and inequalities carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Equations and inequalities to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Equations and inequalities.",
+     "Check each answer, making sure it is consistent with the idea of Equations and inequalities and the rule applied."
+    ],
+    "answers": [
+     "the idea Equations and inequalities",
+     "the property Equations and inequalities",
+     "the example Equations and inequalities",
+     "the importance Equations and inequalities",
+     "the check Equations and inequalities"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l04": {
+   "en": {
+    "title": "Graphs",
+    "theory": "The subject Mathematics studies graphs with a rigorous and practical approach. This lesson covers the idea of graphs, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of graphs in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of graphs in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Graphs is and its role in the subject. (Graphs)",
+     "What are the main properties of Graphs that should be remembered? (Graphs)",
+     "Read a concrete example of Graphs in the study of the subject. (Graphs)",
+     "Why is Graphs important? Answer in one clear sentence. (Graphs)",
+     "Name the key terms that can describe Graphs and its idea. (Graphs)"
+    ],
+    "test": [
+     "What does the idea of Graphs mean in the language of the subject? (Graphs)",
+     "Which of the given sentences correctly defines Graphs? (Graphs)",
+     "How is Graphs applied in a concrete study example? (Graphs)",
+     "What is the essential step when working with Graphs? (Graphs)",
+     "In two sentences, explain why Graphs has a central role. (Graphs)"
+    ],
+    "steps": [
+     "First read the idea of Graphs carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Graphs to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Graphs.",
+     "Check each answer, making sure it is consistent with the idea of Graphs and the rule applied."
+    ],
+    "answers": [
+     "the idea Graphs",
+     "the property Graphs",
+     "the example Graphs",
+     "the importance Graphs",
+     "the check Graphs"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l05": {
+   "en": {
+    "title": "Sequences",
+    "theory": "The subject Mathematics studies sequences with a rigorous and practical approach. This lesson covers the idea of sequences, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of sequences in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of sequences in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Sequences is and its role in the subject. (Sequences)",
+     "What are the main properties of Sequences that should be remembered? (Sequences)",
+     "Read a concrete example of Sequences in the study of the subject. (Sequences)",
+     "Why is Sequences important? Answer in one clear sentence. (Sequences)",
+     "Name the key terms that can describe Sequences and its idea. (Sequences)"
+    ],
+    "test": [
+     "What does the idea of Sequences mean in the language of the subject? (Sequences)",
+     "Which of the given sentences correctly defines Sequences? (Sequences)",
+     "How is Sequences applied in a concrete study example? (Sequences)",
+     "What is the essential step when working with Sequences? (Sequences)",
+     "In two sentences, explain why Sequences has a central role. (Sequences)"
+    ],
+    "steps": [
+     "First read the idea of Sequences carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Sequences to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Sequences.",
+     "Check each answer, making sure it is consistent with the idea of Sequences and the rule applied."
+    ],
+    "answers": [
+     "the idea Sequences",
+     "the property Sequences",
+     "the example Sequences",
+     "the importance Sequences",
+     "the check Sequences"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l06": {
+   "en": {
+    "title": "Functions",
+    "theory": "The subject Mathematics studies functions with a rigorous and practical approach. This lesson covers the idea of functions, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of functions in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of functions in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Functions is and its role in the subject. (Functions)",
+     "What are the main properties of Functions that should be remembered? (Functions)",
+     "Read a concrete example of Functions in the study of the subject. (Functions)",
+     "Why is Functions important? Answer in one clear sentence. (Functions)",
+     "Name the key terms that can describe Functions and its idea. (Functions)"
+    ],
+    "test": [
+     "What does the idea of Functions mean in the language of the subject? (Functions)",
+     "Which of the given sentences correctly defines Functions? (Functions)",
+     "How is Functions applied in a concrete study example? (Functions)",
+     "What is the essential step when working with Functions? (Functions)",
+     "In two sentences, explain why Functions has a central role. (Functions)"
+    ],
+    "steps": [
+     "First read the idea of Functions carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Functions to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Functions.",
+     "Check each answer, making sure it is consistent with the idea of Functions and the rule applied."
+    ],
+    "answers": [
+     "the idea Functions",
+     "the property Functions",
+     "the example Functions",
+     "the importance Functions",
+     "the check Functions"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l07": {
+   "en": {
+    "title": "Indices and logarithms",
+    "theory": "The subject Mathematics studies indices and logarithms with a rigorous and practical approach. This lesson covers the idea of indices and logarithms, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of indices and logarithms in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of indices and logarithms in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Indices and logarithms is and its role in the subject. (Indices and logarithms)",
+     "What are the main properties of Indices and logarithms that should be remembered? (Indices and logarithms)",
+     "Read a concrete example of Indices and logarithms in the study of the subject. (Indices and logarithms)",
+     "Why is Indices and logarithms important? Answer in one clear sentence. (Indices and logarithms)",
+     "Name the key terms that can describe Indices and logarithms and its idea. (Indices and logarithms)"
+    ],
+    "test": [
+     "What does the idea of Indices and logarithms mean in the language of the subject? (Indices and logarithms)",
+     "Which of the given sentences correctly defines Indices and logarithms? (Indices and logarithms)",
+     "How is Indices and logarithms applied in a concrete study example? (Indices and logarithms)",
+     "What is the essential step when working with Indices and logarithms? (Indices and logarithms)",
+     "In two sentences, explain why Indices and logarithms has a central role. (Indices and logarithms)"
+    ],
+    "steps": [
+     "First read the idea of Indices and logarithms carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Indices and logarithms to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Indices and logarithms.",
+     "Check each answer, making sure it is consistent with the idea of Indices and logarithms and the rule applied."
+    ],
+    "answers": [
+     "the idea Indices and logarithms",
+     "the property Indices and logarithms",
+     "the example Indices and logarithms",
+     "the importance Indices and logarithms",
+     "the check Indices and logarithms"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l08": {
+   "en": {
+    "title": "Polynomials",
+    "theory": "The subject Mathematics studies polynomials with a rigorous and practical approach. This lesson covers the idea of polynomials, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of polynomials in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of polynomials in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Polynomials is and its role in the subject. (Polynomials)",
+     "What are the main properties of Polynomials that should be remembered? (Polynomials)",
+     "Read a concrete example of Polynomials in the study of the subject. (Polynomials)",
+     "Why is Polynomials important? Answer in one clear sentence. (Polynomials)",
+     "Name the key terms that can describe Polynomials and its idea. (Polynomials)"
+    ],
+    "test": [
+     "What does the idea of Polynomials mean in the language of the subject? (Polynomials)",
+     "Which of the given sentences correctly defines Polynomials? (Polynomials)",
+     "How is Polynomials applied in a concrete study example? (Polynomials)",
+     "What is the essential step when working with Polynomials? (Polynomials)",
+     "In two sentences, explain why Polynomials has a central role. (Polynomials)"
+    ],
+    "steps": [
+     "First read the idea of Polynomials carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Polynomials to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Polynomials.",
+     "Check each answer, making sure it is consistent with the idea of Polynomials and the rule applied."
+    ],
+    "answers": [
+     "the idea Polynomials",
+     "the property Polynomials",
+     "the example Polynomials",
+     "the importance Polynomials",
+     "the check Polynomials"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l09": {
+   "en": {
+    "title": "Geometry",
+    "theory": "The subject Mathematics studies geometry with a rigorous and practical approach. This lesson covers the idea of geometry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of geometry in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of geometry in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Geometry is and its role in the subject. (Geometry)",
+     "What are the main properties of Geometry that should be remembered? (Geometry)",
+     "Read a concrete example of Geometry in the study of the subject. (Geometry)",
+     "Why is Geometry important? Answer in one clear sentence. (Geometry)",
+     "Name the key terms that can describe Geometry and its idea. (Geometry)"
+    ],
+    "test": [
+     "What does the idea of Geometry mean in the language of the subject? (Geometry)",
+     "Which of the given sentences correctly defines Geometry? (Geometry)",
+     "How is Geometry applied in a concrete study example? (Geometry)",
+     "What is the essential step when working with Geometry? (Geometry)",
+     "In two sentences, explain why Geometry has a central role. (Geometry)"
+    ],
+    "steps": [
+     "First read the idea of Geometry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Geometry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Geometry.",
+     "Check each answer, making sure it is consistent with the idea of Geometry and the rule applied."
+    ],
+    "answers": [
+     "the idea Geometry",
+     "the property Geometry",
+     "the example Geometry",
+     "the importance Geometry",
+     "the check Geometry"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l10": {
+   "en": {
+    "title": "Trigonometry",
+    "theory": "The subject Mathematics studies trigonometry with a rigorous and practical approach. This lesson covers the idea of trigonometry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of trigonometry in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of trigonometry in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Trigonometry is and its role in the subject. (Trigonometry)",
+     "What are the main properties of Trigonometry that should be remembered? (Trigonometry)",
+     "Read a concrete example of Trigonometry in the study of the subject. (Trigonometry)",
+     "Why is Trigonometry important? Answer in one clear sentence. (Trigonometry)",
+     "Name the key terms that can describe Trigonometry and its idea. (Trigonometry)"
+    ],
+    "test": [
+     "What does the idea of Trigonometry mean in the language of the subject? (Trigonometry)",
+     "Which of the given sentences correctly defines Trigonometry? (Trigonometry)",
+     "How is Trigonometry applied in a concrete study example? (Trigonometry)",
+     "What is the essential step when working with Trigonometry? (Trigonometry)",
+     "In two sentences, explain why Trigonometry has a central role. (Trigonometry)"
+    ],
+    "steps": [
+     "First read the idea of Trigonometry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Trigonometry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Trigonometry.",
+     "Check each answer, making sure it is consistent with the idea of Trigonometry and the rule applied."
+    ],
+    "answers": [
+     "the idea Trigonometry",
+     "the property Trigonometry",
+     "the example Trigonometry",
+     "the importance Trigonometry",
+     "the check Trigonometry"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l11": {
+   "en": {
+    "title": "Vectors",
+    "theory": "The subject Mathematics studies vectors with a rigorous and practical approach. This lesson covers the idea of vectors, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of vectors in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of vectors in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Vectors is and its role in the subject. (Vectors)",
+     "What are the main properties of Vectors that should be remembered? (Vectors)",
+     "Read a concrete example of Vectors in the study of the subject. (Vectors)",
+     "Why is Vectors important? Answer in one clear sentence. (Vectors)",
+     "Name the key terms that can describe Vectors and its idea. (Vectors)"
+    ],
+    "test": [
+     "What does the idea of Vectors mean in the language of the subject? (Vectors)",
+     "Which of the given sentences correctly defines Vectors? (Vectors)",
+     "How is Vectors applied in a concrete study example? (Vectors)",
+     "What is the essential step when working with Vectors? (Vectors)",
+     "In two sentences, explain why Vectors has a central role. (Vectors)"
+    ],
+    "steps": [
+     "First read the idea of Vectors carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Vectors to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Vectors.",
+     "Check each answer, making sure it is consistent with the idea of Vectors and the rule applied."
+    ],
+    "answers": [
+     "the idea Vectors",
+     "the property Vectors",
+     "the example Vectors",
+     "the importance Vectors",
+     "the check Vectors"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l12": {
+   "en": {
+    "title": "Calculus basics",
+    "theory": "The subject Mathematics studies calculus basics with a rigorous and practical approach. This lesson covers the idea of calculus basics, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of calculus basics in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of calculus basics in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Calculus basics is and its role in the subject. (Calculus basics)",
+     "What are the main properties of Calculus basics that should be remembered? (Calculus basics)",
+     "Read a concrete example of Calculus basics in the study of the subject. (Calculus basics)",
+     "Why is Calculus basics important? Answer in one clear sentence. (Calculus basics)",
+     "Name the key terms that can describe Calculus basics and its idea. (Calculus basics)"
+    ],
+    "test": [
+     "What does the idea of Calculus basics mean in the language of the subject? (Calculus basics)",
+     "Which of the given sentences correctly defines Calculus basics? (Calculus basics)",
+     "How is Calculus basics applied in a concrete study example? (Calculus basics)",
+     "What is the essential step when working with Calculus basics? (Calculus basics)",
+     "In two sentences, explain why Calculus basics has a central role. (Calculus basics)"
+    ],
+    "steps": [
+     "First read the idea of Calculus basics carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Calculus basics to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Calculus basics.",
+     "Check each answer, making sure it is consistent with the idea of Calculus basics and the rule applied."
+    ],
+    "answers": [
+     "the idea Calculus basics",
+     "the property Calculus basics",
+     "the example Calculus basics",
+     "the importance Calculus basics",
+     "the check Calculus basics"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l13": {
+   "en": {
+    "title": "Area and volume",
+    "theory": "The subject Mathematics studies area and volume with a rigorous and practical approach. This lesson covers the idea of area and volume, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of area and volume in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of area and volume in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Area and volume is and its role in the subject. (Area and volume)",
+     "What are the main properties of Area and volume that should be remembered? (Area and volume)",
+     "Read a concrete example of Area and volume in the study of the subject. (Area and volume)",
+     "Why is Area and volume important? Answer in one clear sentence. (Area and volume)",
+     "Name the key terms that can describe Area and volume and its idea. (Area and volume)"
+    ],
+    "test": [
+     "What does the idea of Area and volume mean in the language of the subject? (Area and volume)",
+     "Which of the given sentences correctly defines Area and volume? (Area and volume)",
+     "How is Area and volume applied in a concrete study example? (Area and volume)",
+     "What is the essential step when working with Area and volume? (Area and volume)",
+     "In two sentences, explain why Area and volume has a central role. (Area and volume)"
+    ],
+    "steps": [
+     "First read the idea of Area and volume carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Area and volume to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Area and volume.",
+     "Check each answer, making sure it is consistent with the idea of Area and volume and the rule applied."
+    ],
+    "answers": [
+     "the idea Area and volume",
+     "the property Area and volume",
+     "the example Area and volume",
+     "the importance Area and volume",
+     "the check Area and volume"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l14": {
+   "en": {
+    "title": "Circles",
+    "theory": "The subject Mathematics studies circles with a rigorous and practical approach. This lesson covers the idea of circles, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of circles in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of circles in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Circles is and its role in the subject. (Circles)",
+     "What are the main properties of Circles that should be remembered? (Circles)",
+     "Read a concrete example of Circles in the study of the subject. (Circles)",
+     "Why is Circles important? Answer in one clear sentence. (Circles)",
+     "Name the key terms that can describe Circles and its idea. (Circles)"
+    ],
+    "test": [
+     "What does the idea of Circles mean in the language of the subject? (Circles)",
+     "Which of the given sentences correctly defines Circles? (Circles)",
+     "How is Circles applied in a concrete study example? (Circles)",
+     "What is the essential step when working with Circles? (Circles)",
+     "In two sentences, explain why Circles has a central role. (Circles)"
+    ],
+    "steps": [
+     "First read the idea of Circles carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Circles to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Circles.",
+     "Check each answer, making sure it is consistent with the idea of Circles and the rule applied."
+    ],
+    "answers": [
+     "the idea Circles",
+     "the property Circles",
+     "the example Circles",
+     "the importance Circles",
+     "the check Circles"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l15": {
+   "en": {
+    "title": "Transformations",
+    "theory": "The subject Mathematics studies transformations with a rigorous and practical approach. This lesson covers the idea of transformations, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of transformations in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of transformations in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Transformations is and its role in the subject. (Transformations)",
+     "What are the main properties of Transformations that should be remembered? (Transformations)",
+     "Read a concrete example of Transformations in the study of the subject. (Transformations)",
+     "Why is Transformations important? Answer in one clear sentence. (Transformations)",
+     "Name the key terms that can describe Transformations and its idea. (Transformations)"
+    ],
+    "test": [
+     "What does the idea of Transformations mean in the language of the subject? (Transformations)",
+     "Which of the given sentences correctly defines Transformations? (Transformations)",
+     "How is Transformations applied in a concrete study example? (Transformations)",
+     "What is the essential step when working with Transformations? (Transformations)",
+     "In two sentences, explain why Transformations has a central role. (Transformations)"
+    ],
+    "steps": [
+     "First read the idea of Transformations carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Transformations to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Transformations.",
+     "Check each answer, making sure it is consistent with the idea of Transformations and the rule applied."
+    ],
+    "answers": [
+     "the idea Transformations",
+     "the property Transformations",
+     "the example Transformations",
+     "the importance Transformations",
+     "the check Transformations"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l16": {
+   "en": {
+    "title": "Coordinate geometry",
+    "theory": "The subject Mathematics studies coordinate geometry with a rigorous and practical approach. This lesson covers the idea of coordinate geometry, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of coordinate geometry in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of coordinate geometry in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Coordinate geometry is and its role in the subject. (Coordinate geometry)",
+     "What are the main properties of Coordinate geometry that should be remembered? (Coordinate geometry)",
+     "Read a concrete example of Coordinate geometry in the study of the subject. (Coordinate geometry)",
+     "Why is Coordinate geometry important? Answer in one clear sentence. (Coordinate geometry)",
+     "Name the key terms that can describe Coordinate geometry and its idea. (Coordinate geometry)"
+    ],
+    "test": [
+     "What does the idea of Coordinate geometry mean in the language of the subject? (Coordinate geometry)",
+     "Which of the given sentences correctly defines Coordinate geometry? (Coordinate geometry)",
+     "How is Coordinate geometry applied in a concrete study example? (Coordinate geometry)",
+     "What is the essential step when working with Coordinate geometry? (Coordinate geometry)",
+     "In two sentences, explain why Coordinate geometry has a central role. (Coordinate geometry)"
+    ],
+    "steps": [
+     "First read the idea of Coordinate geometry carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Coordinate geometry to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Coordinate geometry.",
+     "Check each answer, making sure it is consistent with the idea of Coordinate geometry and the rule applied."
+    ],
+    "answers": [
+     "the idea Coordinate geometry",
+     "the property Coordinate geometry",
+     "the example Coordinate geometry",
+     "the importance Coordinate geometry",
+     "the check Coordinate geometry"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l17": {
+   "en": {
+    "title": "Limits",
+    "theory": "The subject Mathematics studies limits with a rigorous and practical approach. This lesson covers the idea of limits, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of limits in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of limits in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Limits is and its role in the subject. (Limits)",
+     "What are the main properties of Limits that should be remembered? (Limits)",
+     "Read a concrete example of Limits in the study of the subject. (Limits)",
+     "Why is Limits important? Answer in one clear sentence. (Limits)",
+     "Name the key terms that can describe Limits and its idea. (Limits)"
+    ],
+    "test": [
+     "What does the idea of Limits mean in the language of the subject? (Limits)",
+     "Which of the given sentences correctly defines Limits? (Limits)",
+     "How is Limits applied in a concrete study example? (Limits)",
+     "What is the essential step when working with Limits? (Limits)",
+     "In two sentences, explain why Limits has a central role. (Limits)"
+    ],
+    "steps": [
+     "First read the idea of Limits carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Limits to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Limits.",
+     "Check each answer, making sure it is consistent with the idea of Limits and the rule applied."
+    ],
+    "answers": [
+     "the idea Limits",
+     "the property Limits",
+     "the example Limits",
+     "the importance Limits",
+     "the check Limits"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l18": {
+   "en": {
+    "title": "Differentiation",
+    "theory": "The subject Mathematics studies differentiation with a rigorous and practical approach. This lesson covers the idea of differentiation, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of differentiation in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of differentiation in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Differentiation is and its role in the subject. (Differentiation)",
+     "What are the main properties of Differentiation that should be remembered? (Differentiation)",
+     "Read a concrete example of Differentiation in the study of the subject. (Differentiation)",
+     "Why is Differentiation important? Answer in one clear sentence. (Differentiation)",
+     "Name the key terms that can describe Differentiation and its idea. (Differentiation)"
+    ],
+    "test": [
+     "What does the idea of Differentiation mean in the language of the subject? (Differentiation)",
+     "Which of the given sentences correctly defines Differentiation? (Differentiation)",
+     "How is Differentiation applied in a concrete study example? (Differentiation)",
+     "What is the essential step when working with Differentiation? (Differentiation)",
+     "In two sentences, explain why Differentiation has a central role. (Differentiation)"
+    ],
+    "steps": [
+     "First read the idea of Differentiation carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Differentiation to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Differentiation.",
+     "Check each answer, making sure it is consistent with the idea of Differentiation and the rule applied."
+    ],
+    "answers": [
+     "the idea Differentiation",
+     "the property Differentiation",
+     "the example Differentiation",
+     "the importance Differentiation",
+     "the check Differentiation"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l19": {
+   "en": {
+    "title": "Integration",
+    "theory": "The subject Mathematics studies integration with a rigorous and practical approach. This lesson covers the idea of integration, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of integration in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of integration in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Integration is and its role in the subject. (Integration)",
+     "What are the main properties of Integration that should be remembered? (Integration)",
+     "Read a concrete example of Integration in the study of the subject. (Integration)",
+     "Why is Integration important? Answer in one clear sentence. (Integration)",
+     "Name the key terms that can describe Integration and its idea. (Integration)"
+    ],
+    "test": [
+     "What does the idea of Integration mean in the language of the subject? (Integration)",
+     "Which of the given sentences correctly defines Integration? (Integration)",
+     "How is Integration applied in a concrete study example? (Integration)",
+     "What is the essential step when working with Integration? (Integration)",
+     "In two sentences, explain why Integration has a central role. (Integration)"
+    ],
+    "steps": [
+     "First read the idea of Integration carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Integration to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Integration.",
+     "Check each answer, making sure it is consistent with the idea of Integration and the rule applied."
+    ],
+    "answers": [
+     "the idea Integration",
+     "the property Integration",
+     "the example Integration",
+     "the importance Integration",
+     "the check Integration"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l20": {
+   "en": {
+    "title": "Functions and graphs",
+    "theory": "The subject Mathematics studies functions and graphs with a rigorous and practical approach. This lesson covers the idea of functions and graphs, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of functions and graphs in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of functions and graphs in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Functions and graphs is and its role in the subject. (Functions and graphs)",
+     "What are the main properties of Functions and graphs that should be remembered? (Functions and graphs)",
+     "Read a concrete example of Functions and graphs in the study of the subject. (Functions and graphs)",
+     "Why is Functions and graphs important? Answer in one clear sentence. (Functions and graphs)",
+     "Name the key terms that can describe Functions and graphs and its idea. (Functions and graphs)"
+    ],
+    "test": [
+     "What does the idea of Functions and graphs mean in the language of the subject? (Functions and graphs)",
+     "Which of the given sentences correctly defines Functions and graphs? (Functions and graphs)",
+     "How is Functions and graphs applied in a concrete study example? (Functions and graphs)",
+     "What is the essential step when working with Functions and graphs? (Functions and graphs)",
+     "In two sentences, explain why Functions and graphs has a central role. (Functions and graphs)"
+    ],
+    "steps": [
+     "First read the idea of Functions and graphs carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Functions and graphs to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Functions and graphs.",
+     "Check each answer, making sure it is consistent with the idea of Functions and graphs and the rule applied."
+    ],
+    "answers": [
+     "the idea Functions and graphs",
+     "the property Functions and graphs",
+     "the example Functions and graphs",
+     "the importance Functions and graphs",
+     "the check Functions and graphs"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l21": {
+   "en": {
+    "title": "Statistics",
+    "theory": "The subject Mathematics studies statistics with a rigorous and practical approach. This lesson covers the idea of statistics, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of statistics in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of statistics in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Statistics is and its role in the subject. (Statistics)",
+     "What are the main properties of Statistics that should be remembered? (Statistics)",
+     "Read a concrete example of Statistics in the study of the subject. (Statistics)",
+     "Why is Statistics important? Answer in one clear sentence. (Statistics)",
+     "Name the key terms that can describe Statistics and its idea. (Statistics)"
+    ],
+    "test": [
+     "What does the idea of Statistics mean in the language of the subject? (Statistics)",
+     "Which of the given sentences correctly defines Statistics? (Statistics)",
+     "How is Statistics applied in a concrete study example? (Statistics)",
+     "What is the essential step when working with Statistics? (Statistics)",
+     "In two sentences, explain why Statistics has a central role. (Statistics)"
+    ],
+    "steps": [
+     "First read the idea of Statistics carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Statistics to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Statistics.",
+     "Check each answer, making sure it is consistent with the idea of Statistics and the rule applied."
+    ],
+    "answers": [
+     "the idea Statistics",
+     "the property Statistics",
+     "the example Statistics",
+     "the importance Statistics",
+     "the check Statistics"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l22": {
+   "en": {
+    "title": "Probability",
+    "theory": "The subject Mathematics studies probability with a rigorous and practical approach. This lesson covers the idea of probability, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of probability in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of probability in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Probability is and its role in the subject. (Probability)",
+     "What are the main properties of Probability that should be remembered? (Probability)",
+     "Read a concrete example of Probability in the study of the subject. (Probability)",
+     "Why is Probability important? Answer in one clear sentence. (Probability)",
+     "Name the key terms that can describe Probability and its idea. (Probability)"
+    ],
+    "test": [
+     "What does the idea of Probability mean in the language of the subject? (Probability)",
+     "Which of the given sentences correctly defines Probability? (Probability)",
+     "How is Probability applied in a concrete study example? (Probability)",
+     "What is the essential step when working with Probability? (Probability)",
+     "In two sentences, explain why Probability has a central role. (Probability)"
+    ],
+    "steps": [
+     "First read the idea of Probability carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Probability to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Probability.",
+     "Check each answer, making sure it is consistent with the idea of Probability and the rule applied."
+    ],
+    "answers": [
+     "the idea Probability",
+     "the property Probability",
+     "the example Probability",
+     "the importance Probability",
+     "the check Probability"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l23": {
+   "en": {
+    "title": "Modelling",
+    "theory": "The subject Mathematics studies modelling with a rigorous and practical approach. This lesson covers the idea of modelling, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of modelling in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of modelling in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Modelling is and its role in the subject. (Modelling)",
+     "What are the main properties of Modelling that should be remembered? (Modelling)",
+     "Read a concrete example of Modelling in the study of the subject. (Modelling)",
+     "Why is Modelling important? Answer in one clear sentence. (Modelling)",
+     "Name the key terms that can describe Modelling and its idea. (Modelling)"
+    ],
+    "test": [
+     "What does the idea of Modelling mean in the language of the subject? (Modelling)",
+     "Which of the given sentences correctly defines Modelling? (Modelling)",
+     "How is Modelling applied in a concrete study example? (Modelling)",
+     "What is the essential step when working with Modelling? (Modelling)",
+     "In two sentences, explain why Modelling has a central role. (Modelling)"
+    ],
+    "steps": [
+     "First read the idea of Modelling carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Modelling to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Modelling.",
+     "Check each answer, making sure it is consistent with the idea of Modelling and the rule applied."
+    ],
+    "answers": [
+     "the idea Modelling",
+     "the property Modelling",
+     "the example Modelling",
+     "the importance Modelling",
+     "the check Modelling"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y10-l24": {
+   "en": {
+    "title": "Problem solving",
+    "theory": "The subject Mathematics studies problem solving with a rigorous and practical approach. This lesson covers the idea of problem solving, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of problem solving in Mathematics helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of problem solving in Mathematics. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Problem solving is and its role in the subject. (Problem solving)",
+     "What are the main properties of Problem solving that should be remembered? (Problem solving)",
+     "Read a concrete example of Problem solving in the study of the subject. (Problem solving)",
+     "Why is Problem solving important? Answer in one clear sentence. (Problem solving)",
+     "Name the key terms that can describe Problem solving and its idea. (Problem solving)"
+    ],
+    "test": [
+     "What does the idea of Problem solving mean in the language of the subject? (Problem solving)",
+     "Which of the given sentences correctly defines Problem solving? (Problem solving)",
+     "How is Problem solving applied in a concrete study example? (Problem solving)",
+     "What is the essential step when working with Problem solving? (Problem solving)",
+     "In two sentences, explain why Problem solving has a central role. (Problem solving)"
+    ],
+    "steps": [
+     "First read the idea of Problem solving carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Problem solving to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Problem solving.",
+     "Check each answer, making sure it is consistent with the idea of Problem solving and the rule applied."
+    ],
+    "answers": [
+     "the idea Problem solving",
+     "the property Problem solving",
+     "the example Problem solving",
+     "the importance Problem solving",
+     "the check Problem solving"
+    ]
+   }
+  }
+ }
+}

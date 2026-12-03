@@ -1,0 +1,905 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "GB-ENG",
+ "stage": "medium",
+ "grade": "Y13",
+ "version": "e61d64ee2e3721129ace2c7a4eb00605f1375c5d9e1f27fe554b7cf1aff33253",
+ "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-secondary-curriculum",
+ "sourceTitle": "National Curriculum for England (secondary): Chemistry",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "en",
+ "labels": [
+  "Original activity · England · Chemistry · Year 13",
+  "Learning",
+  "Original example",
+  "Explanation",
+  "Exercises",
+  "Check",
+  "Original exercises built on the QAA Subject Benchmark Statements and national curriculum; they are not a substitute for a course, worksheet or official examination.",
+  "If you did not understand: step by step",
+  "Solutions (check only after you finish)"
+ ],
+ "units": [
+  {
+   "title": "Structure and bonding",
+   "keys": [
+    "eu-year-gb-eng-medium-y13-l01",
+    "eu-year-gb-eng-medium-y13-l02",
+    "eu-year-gb-eng-medium-y13-l03",
+    "eu-year-gb-eng-medium-y13-l04",
+    "eu-year-gb-eng-medium-y13-l05",
+    "eu-year-gb-eng-medium-y13-l06",
+    "eu-year-gb-eng-medium-y13-l07",
+    "eu-year-gb-eng-medium-y13-l08"
+   ]
+  },
+  {
+   "title": "Organic and inorganic chemistry",
+   "keys": [
+    "eu-year-gb-eng-medium-y13-l09",
+    "eu-year-gb-eng-medium-y13-l10",
+    "eu-year-gb-eng-medium-y13-l11",
+    "eu-year-gb-eng-medium-y13-l12",
+    "eu-year-gb-eng-medium-y13-l13",
+    "eu-year-gb-eng-medium-y13-l14",
+    "eu-year-gb-eng-medium-y13-l15",
+    "eu-year-gb-eng-medium-y13-l16"
+   ]
+  },
+  {
+   "title": "Reactions and equilibrium",
+   "keys": [
+    "eu-year-gb-eng-medium-y13-l17",
+    "eu-year-gb-eng-medium-y13-l18",
+    "eu-year-gb-eng-medium-y13-l19",
+    "eu-year-gb-eng-medium-y13-l20",
+    "eu-year-gb-eng-medium-y13-l21",
+    "eu-year-gb-eng-medium-y13-l22",
+    "eu-year-gb-eng-medium-y13-l23",
+    "eu-year-gb-eng-medium-y13-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-gb-eng-medium-y13-l01": {
+   "en": {
+    "title": "The atom",
+    "theory": "The subject Chemistry studies the atom with a rigorous and practical approach. This lesson covers the idea of the atom, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the atom in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the atom in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The atom is and its role in the subject. (The atom)",
+     "What are the main properties of The atom that should be remembered? (The atom)",
+     "Read a concrete example of The atom in the study of the subject. (The atom)",
+     "Why is The atom important? Answer in one clear sentence. (The atom)",
+     "Name the key terms that can describe The atom and its idea. (The atom)"
+    ],
+    "test": [
+     "What does the idea of The atom mean in the language of the subject? (The atom)",
+     "Which of the given sentences correctly defines The atom? (The atom)",
+     "How is The atom applied in a concrete study example? (The atom)",
+     "What is the essential step when working with The atom? (The atom)",
+     "In two sentences, explain why The atom has a central role. (The atom)"
+    ],
+    "steps": [
+     "First read the idea of The atom carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The atom to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The atom.",
+     "Check each answer, making sure it is consistent with the idea of The atom and the rule applied."
+    ],
+    "answers": [
+     "the idea The atom",
+     "the property The atom",
+     "the example The atom",
+     "the importance The atom",
+     "the check The atom"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l02": {
+   "en": {
+    "title": "Electronic configuration",
+    "theory": "The subject Chemistry studies electronic configuration with a rigorous and practical approach. This lesson covers the idea of electronic configuration, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of electronic configuration in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of electronic configuration in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Electronic configuration is and its role in the subject. (Electronic configuration)",
+     "What are the main properties of Electronic configuration that should be remembered? (Electronic configuration)",
+     "Read a concrete example of Electronic configuration in the study of the subject. (Electronic configuration)",
+     "Why is Electronic configuration important? Answer in one clear sentence. (Electronic configuration)",
+     "Name the key terms that can describe Electronic configuration and its idea. (Electronic configuration)"
+    ],
+    "test": [
+     "What does the idea of Electronic configuration mean in the language of the subject? (Electronic configuration)",
+     "Which of the given sentences correctly defines Electronic configuration? (Electronic configuration)",
+     "How is Electronic configuration applied in a concrete study example? (Electronic configuration)",
+     "What is the essential step when working with Electronic configuration? (Electronic configuration)",
+     "In two sentences, explain why Electronic configuration has a central role. (Electronic configuration)"
+    ],
+    "steps": [
+     "First read the idea of Electronic configuration carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Electronic configuration to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Electronic configuration.",
+     "Check each answer, making sure it is consistent with the idea of Electronic configuration and the rule applied."
+    ],
+    "answers": [
+     "the idea Electronic configuration",
+     "the property Electronic configuration",
+     "the example Electronic configuration",
+     "the importance Electronic configuration",
+     "the check Electronic configuration"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l03": {
+   "en": {
+    "title": "The periodic table and trends",
+    "theory": "The subject Chemistry studies the periodic table and trends with a rigorous and practical approach. This lesson covers the idea of the periodic table and trends, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the periodic table and trends in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the periodic table and trends in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The periodic table and trends is and its role in the subject. (The periodic table and trends)",
+     "What are the main properties of The periodic table and trends that should be remembered? (The periodic table and trends)",
+     "Read a concrete example of The periodic table and trends in the study of the subject. (The periodic table and trends)",
+     "Why is The periodic table and trends important? Answer in one clear sentence. (The periodic table and trends)",
+     "Name the key terms that can describe The periodic table and trends and its idea. (The periodic table and trends)"
+    ],
+    "test": [
+     "What does the idea of The periodic table and trends mean in the language of the subject? (The periodic table and trends)",
+     "Which of the given sentences correctly defines The periodic table and trends? (The periodic table and trends)",
+     "How is The periodic table and trends applied in a concrete study example? (The periodic table and trends)",
+     "What is the essential step when working with The periodic table and trends? (The periodic table and trends)",
+     "In two sentences, explain why The periodic table and trends has a central role. (The periodic table and trends)"
+    ],
+    "steps": [
+     "First read the idea of The periodic table and trends carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The periodic table and trends to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The periodic table and trends.",
+     "Check each answer, making sure it is consistent with the idea of The periodic table and trends and the rule applied."
+    ],
+    "answers": [
+     "the idea The periodic table and trends",
+     "the property The periodic table and trends",
+     "the example The periodic table and trends",
+     "the importance The periodic table and trends",
+     "the check The periodic table and trends"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l04": {
+   "en": {
+    "title": "Periodic properties",
+    "theory": "The subject Chemistry studies periodic properties with a rigorous and practical approach. This lesson covers the idea of periodic properties, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of periodic properties in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of periodic properties in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Periodic properties is and its role in the subject. (Periodic properties)",
+     "What are the main properties of Periodic properties that should be remembered? (Periodic properties)",
+     "Read a concrete example of Periodic properties in the study of the subject. (Periodic properties)",
+     "Why is Periodic properties important? Answer in one clear sentence. (Periodic properties)",
+     "Name the key terms that can describe Periodic properties and its idea. (Periodic properties)"
+    ],
+    "test": [
+     "What does the idea of Periodic properties mean in the language of the subject? (Periodic properties)",
+     "Which of the given sentences correctly defines Periodic properties? (Periodic properties)",
+     "How is Periodic properties applied in a concrete study example? (Periodic properties)",
+     "What is the essential step when working with Periodic properties? (Periodic properties)",
+     "In two sentences, explain why Periodic properties has a central role. (Periodic properties)"
+    ],
+    "steps": [
+     "First read the idea of Periodic properties carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Periodic properties to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Periodic properties.",
+     "Check each answer, making sure it is consistent with the idea of Periodic properties and the rule applied."
+    ],
+    "answers": [
+     "the idea Periodic properties",
+     "the property Periodic properties",
+     "the example Periodic properties",
+     "the importance Periodic properties",
+     "the check Periodic properties"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l05": {
+   "en": {
+    "title": "Electronegativity",
+    "theory": "The subject Chemistry studies electronegativity with a rigorous and practical approach. This lesson covers the idea of electronegativity, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of electronegativity in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of electronegativity in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Electronegativity is and its role in the subject. (Electronegativity)",
+     "What are the main properties of Electronegativity that should be remembered? (Electronegativity)",
+     "Read a concrete example of Electronegativity in the study of the subject. (Electronegativity)",
+     "Why is Electronegativity important? Answer in one clear sentence. (Electronegativity)",
+     "Name the key terms that can describe Electronegativity and its idea. (Electronegativity)"
+    ],
+    "test": [
+     "What does the idea of Electronegativity mean in the language of the subject? (Electronegativity)",
+     "Which of the given sentences correctly defines Electronegativity? (Electronegativity)",
+     "How is Electronegativity applied in a concrete study example? (Electronegativity)",
+     "What is the essential step when working with Electronegativity? (Electronegativity)",
+     "In two sentences, explain why Electronegativity has a central role. (Electronegativity)"
+    ],
+    "steps": [
+     "First read the idea of Electronegativity carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Electronegativity to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Electronegativity.",
+     "Check each answer, making sure it is consistent with the idea of Electronegativity and the rule applied."
+    ],
+    "answers": [
+     "the idea Electronegativity",
+     "the property Electronegativity",
+     "the example Electronegativity",
+     "the importance Electronegativity",
+     "the check Electronegativity"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l06": {
+   "en": {
+    "title": "Chemical bonding",
+    "theory": "The subject Chemistry studies chemical bonding with a rigorous and practical approach. This lesson covers the idea of chemical bonding, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of chemical bonding in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of chemical bonding in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Chemical bonding is and its role in the subject. (Chemical bonding)",
+     "What are the main properties of Chemical bonding that should be remembered? (Chemical bonding)",
+     "Read a concrete example of Chemical bonding in the study of the subject. (Chemical bonding)",
+     "Why is Chemical bonding important? Answer in one clear sentence. (Chemical bonding)",
+     "Name the key terms that can describe Chemical bonding and its idea. (Chemical bonding)"
+    ],
+    "test": [
+     "What does the idea of Chemical bonding mean in the language of the subject? (Chemical bonding)",
+     "Which of the given sentences correctly defines Chemical bonding? (Chemical bonding)",
+     "How is Chemical bonding applied in a concrete study example? (Chemical bonding)",
+     "What is the essential step when working with Chemical bonding? (Chemical bonding)",
+     "In two sentences, explain why Chemical bonding has a central role. (Chemical bonding)"
+    ],
+    "steps": [
+     "First read the idea of Chemical bonding carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Chemical bonding to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Chemical bonding.",
+     "Check each answer, making sure it is consistent with the idea of Chemical bonding and the rule applied."
+    ],
+    "answers": [
+     "the idea Chemical bonding",
+     "the property Chemical bonding",
+     "the example Chemical bonding",
+     "the importance Chemical bonding",
+     "the check Chemical bonding"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l07": {
+   "en": {
+    "title": "Molecular shape",
+    "theory": "The subject Chemistry studies molecular shape with a rigorous and practical approach. This lesson covers the idea of molecular shape, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of molecular shape in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of molecular shape in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Molecular shape is and its role in the subject. (Molecular shape)",
+     "What are the main properties of Molecular shape that should be remembered? (Molecular shape)",
+     "Read a concrete example of Molecular shape in the study of the subject. (Molecular shape)",
+     "Why is Molecular shape important? Answer in one clear sentence. (Molecular shape)",
+     "Name the key terms that can describe Molecular shape and its idea. (Molecular shape)"
+    ],
+    "test": [
+     "What does the idea of Molecular shape mean in the language of the subject? (Molecular shape)",
+     "Which of the given sentences correctly defines Molecular shape? (Molecular shape)",
+     "How is Molecular shape applied in a concrete study example? (Molecular shape)",
+     "What is the essential step when working with Molecular shape? (Molecular shape)",
+     "In two sentences, explain why Molecular shape has a central role. (Molecular shape)"
+    ],
+    "steps": [
+     "First read the idea of Molecular shape carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Molecular shape to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Molecular shape.",
+     "Check each answer, making sure it is consistent with the idea of Molecular shape and the rule applied."
+    ],
+    "answers": [
+     "the idea Molecular shape",
+     "the property Molecular shape",
+     "the example Molecular shape",
+     "the importance Molecular shape",
+     "the check Molecular shape"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l08": {
+   "en": {
+    "title": "Intermolecular forces",
+    "theory": "The subject Chemistry studies intermolecular forces with a rigorous and practical approach. This lesson covers the idea of intermolecular forces, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of intermolecular forces in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of intermolecular forces in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Intermolecular forces is and its role in the subject. (Intermolecular forces)",
+     "What are the main properties of Intermolecular forces that should be remembered? (Intermolecular forces)",
+     "Read a concrete example of Intermolecular forces in the study of the subject. (Intermolecular forces)",
+     "Why is Intermolecular forces important? Answer in one clear sentence. (Intermolecular forces)",
+     "Name the key terms that can describe Intermolecular forces and its idea. (Intermolecular forces)"
+    ],
+    "test": [
+     "What does the idea of Intermolecular forces mean in the language of the subject? (Intermolecular forces)",
+     "Which of the given sentences correctly defines Intermolecular forces? (Intermolecular forces)",
+     "How is Intermolecular forces applied in a concrete study example? (Intermolecular forces)",
+     "What is the essential step when working with Intermolecular forces? (Intermolecular forces)",
+     "In two sentences, explain why Intermolecular forces has a central role. (Intermolecular forces)"
+    ],
+    "steps": [
+     "First read the idea of Intermolecular forces carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Intermolecular forces to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Intermolecular forces.",
+     "Check each answer, making sure it is consistent with the idea of Intermolecular forces and the rule applied."
+    ],
+    "answers": [
+     "the idea Intermolecular forces",
+     "the property Intermolecular forces",
+     "the example Intermolecular forces",
+     "the importance Intermolecular forces",
+     "the check Intermolecular forces"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l09": {
+   "en": {
+    "title": "Organic compounds",
+    "theory": "The subject Chemistry studies organic compounds with a rigorous and practical approach. This lesson covers the idea of organic compounds, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of organic compounds in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of organic compounds in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Organic compounds is and its role in the subject. (Organic compounds)",
+     "What are the main properties of Organic compounds that should be remembered? (Organic compounds)",
+     "Read a concrete example of Organic compounds in the study of the subject. (Organic compounds)",
+     "Why is Organic compounds important? Answer in one clear sentence. (Organic compounds)",
+     "Name the key terms that can describe Organic compounds and its idea. (Organic compounds)"
+    ],
+    "test": [
+     "What does the idea of Organic compounds mean in the language of the subject? (Organic compounds)",
+     "Which of the given sentences correctly defines Organic compounds? (Organic compounds)",
+     "How is Organic compounds applied in a concrete study example? (Organic compounds)",
+     "What is the essential step when working with Organic compounds? (Organic compounds)",
+     "In two sentences, explain why Organic compounds has a central role. (Organic compounds)"
+    ],
+    "steps": [
+     "First read the idea of Organic compounds carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Organic compounds to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Organic compounds.",
+     "Check each answer, making sure it is consistent with the idea of Organic compounds and the rule applied."
+    ],
+    "answers": [
+     "the idea Organic compounds",
+     "the property Organic compounds",
+     "the example Organic compounds",
+     "the importance Organic compounds",
+     "the check Organic compounds"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l10": {
+   "en": {
+    "title": "The carbon chain",
+    "theory": "The subject Chemistry studies the carbon chain with a rigorous and practical approach. This lesson covers the idea of the carbon chain, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of the carbon chain in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of the carbon chain in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what The carbon chain is and its role in the subject. (The carbon chain)",
+     "What are the main properties of The carbon chain that should be remembered? (The carbon chain)",
+     "Read a concrete example of The carbon chain in the study of the subject. (The carbon chain)",
+     "Why is The carbon chain important? Answer in one clear sentence. (The carbon chain)",
+     "Name the key terms that can describe The carbon chain and its idea. (The carbon chain)"
+    ],
+    "test": [
+     "What does the idea of The carbon chain mean in the language of the subject? (The carbon chain)",
+     "Which of the given sentences correctly defines The carbon chain? (The carbon chain)",
+     "How is The carbon chain applied in a concrete study example? (The carbon chain)",
+     "What is the essential step when working with The carbon chain? (The carbon chain)",
+     "In two sentences, explain why The carbon chain has a central role. (The carbon chain)"
+    ],
+    "steps": [
+     "First read the idea of The carbon chain carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of The carbon chain to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of The carbon chain.",
+     "Check each answer, making sure it is consistent with the idea of The carbon chain and the rule applied."
+    ],
+    "answers": [
+     "the idea The carbon chain",
+     "the property The carbon chain",
+     "the example The carbon chain",
+     "the importance The carbon chain",
+     "the check The carbon chain"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l11": {
+   "en": {
+    "title": "Functional groups",
+    "theory": "The subject Chemistry studies functional groups with a rigorous and practical approach. This lesson covers the idea of functional groups, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of functional groups in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of functional groups in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Functional groups is and its role in the subject. (Functional groups)",
+     "What are the main properties of Functional groups that should be remembered? (Functional groups)",
+     "Read a concrete example of Functional groups in the study of the subject. (Functional groups)",
+     "Why is Functional groups important? Answer in one clear sentence. (Functional groups)",
+     "Name the key terms that can describe Functional groups and its idea. (Functional groups)"
+    ],
+    "test": [
+     "What does the idea of Functional groups mean in the language of the subject? (Functional groups)",
+     "Which of the given sentences correctly defines Functional groups? (Functional groups)",
+     "How is Functional groups applied in a concrete study example? (Functional groups)",
+     "What is the essential step when working with Functional groups? (Functional groups)",
+     "In two sentences, explain why Functional groups has a central role. (Functional groups)"
+    ],
+    "steps": [
+     "First read the idea of Functional groups carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Functional groups to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Functional groups.",
+     "Check each answer, making sure it is consistent with the idea of Functional groups and the rule applied."
+    ],
+    "answers": [
+     "the idea Functional groups",
+     "the property Functional groups",
+     "the example Functional groups",
+     "the importance Functional groups",
+     "the check Functional groups"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l12": {
+   "en": {
+    "title": "Hydrocarbons",
+    "theory": "The subject Chemistry studies hydrocarbons with a rigorous and practical approach. This lesson covers the idea of hydrocarbons, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of hydrocarbons in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of hydrocarbons in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Hydrocarbons is and its role in the subject. (Hydrocarbons)",
+     "What are the main properties of Hydrocarbons that should be remembered? (Hydrocarbons)",
+     "Read a concrete example of Hydrocarbons in the study of the subject. (Hydrocarbons)",
+     "Why is Hydrocarbons important? Answer in one clear sentence. (Hydrocarbons)",
+     "Name the key terms that can describe Hydrocarbons and its idea. (Hydrocarbons)"
+    ],
+    "test": [
+     "What does the idea of Hydrocarbons mean in the language of the subject? (Hydrocarbons)",
+     "Which of the given sentences correctly defines Hydrocarbons? (Hydrocarbons)",
+     "How is Hydrocarbons applied in a concrete study example? (Hydrocarbons)",
+     "What is the essential step when working with Hydrocarbons? (Hydrocarbons)",
+     "In two sentences, explain why Hydrocarbons has a central role. (Hydrocarbons)"
+    ],
+    "steps": [
+     "First read the idea of Hydrocarbons carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Hydrocarbons to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Hydrocarbons.",
+     "Check each answer, making sure it is consistent with the idea of Hydrocarbons and the rule applied."
+    ],
+    "answers": [
+     "the idea Hydrocarbons",
+     "the property Hydrocarbons",
+     "the example Hydrocarbons",
+     "the importance Hydrocarbons",
+     "the check Hydrocarbons"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l13": {
+   "en": {
+    "title": "Aromatic compounds",
+    "theory": "The subject Chemistry studies aromatic compounds with a rigorous and practical approach. This lesson covers the idea of aromatic compounds, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of aromatic compounds in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of aromatic compounds in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Aromatic compounds is and its role in the subject. (Aromatic compounds)",
+     "What are the main properties of Aromatic compounds that should be remembered? (Aromatic compounds)",
+     "Read a concrete example of Aromatic compounds in the study of the subject. (Aromatic compounds)",
+     "Why is Aromatic compounds important? Answer in one clear sentence. (Aromatic compounds)",
+     "Name the key terms that can describe Aromatic compounds and its idea. (Aromatic compounds)"
+    ],
+    "test": [
+     "What does the idea of Aromatic compounds mean in the language of the subject? (Aromatic compounds)",
+     "Which of the given sentences correctly defines Aromatic compounds? (Aromatic compounds)",
+     "How is Aromatic compounds applied in a concrete study example? (Aromatic compounds)",
+     "What is the essential step when working with Aromatic compounds? (Aromatic compounds)",
+     "In two sentences, explain why Aromatic compounds has a central role. (Aromatic compounds)"
+    ],
+    "steps": [
+     "First read the idea of Aromatic compounds carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Aromatic compounds to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Aromatic compounds.",
+     "Check each answer, making sure it is consistent with the idea of Aromatic compounds and the rule applied."
+    ],
+    "answers": [
+     "the idea Aromatic compounds",
+     "the property Aromatic compounds",
+     "the example Aromatic compounds",
+     "the importance Aromatic compounds",
+     "the check Aromatic compounds"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l14": {
+   "en": {
+    "title": "Alcohols and aldehydes",
+    "theory": "The subject Chemistry studies alcohols and aldehydes with a rigorous and practical approach. This lesson covers the idea of alcohols and aldehydes, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of alcohols and aldehydes in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of alcohols and aldehydes in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Alcohols and aldehydes is and its role in the subject. (Alcohols and aldehydes)",
+     "What are the main properties of Alcohols and aldehydes that should be remembered? (Alcohols and aldehydes)",
+     "Read a concrete example of Alcohols and aldehydes in the study of the subject. (Alcohols and aldehydes)",
+     "Why is Alcohols and aldehydes important? Answer in one clear sentence. (Alcohols and aldehydes)",
+     "Name the key terms that can describe Alcohols and aldehydes and its idea. (Alcohols and aldehydes)"
+    ],
+    "test": [
+     "What does the idea of Alcohols and aldehydes mean in the language of the subject? (Alcohols and aldehydes)",
+     "Which of the given sentences correctly defines Alcohols and aldehydes? (Alcohols and aldehydes)",
+     "How is Alcohols and aldehydes applied in a concrete study example? (Alcohols and aldehydes)",
+     "What is the essential step when working with Alcohols and aldehydes? (Alcohols and aldehydes)",
+     "In two sentences, explain why Alcohols and aldehydes has a central role. (Alcohols and aldehydes)"
+    ],
+    "steps": [
+     "First read the idea of Alcohols and aldehydes carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Alcohols and aldehydes to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Alcohols and aldehydes.",
+     "Check each answer, making sure it is consistent with the idea of Alcohols and aldehydes and the rule applied."
+    ],
+    "answers": [
+     "the idea Alcohols and aldehydes",
+     "the property Alcohols and aldehydes",
+     "the example Alcohols and aldehydes",
+     "the importance Alcohols and aldehydes",
+     "the check Alcohols and aldehydes"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l15": {
+   "en": {
+    "title": "Ketones and acids",
+    "theory": "The subject Chemistry studies ketones and acids with a rigorous and practical approach. This lesson covers the idea of ketones and acids, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of ketones and acids in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of ketones and acids in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Ketones and acids is and its role in the subject. (Ketones and acids)",
+     "What are the main properties of Ketones and acids that should be remembered? (Ketones and acids)",
+     "Read a concrete example of Ketones and acids in the study of the subject. (Ketones and acids)",
+     "Why is Ketones and acids important? Answer in one clear sentence. (Ketones and acids)",
+     "Name the key terms that can describe Ketones and acids and its idea. (Ketones and acids)"
+    ],
+    "test": [
+     "What does the idea of Ketones and acids mean in the language of the subject? (Ketones and acids)",
+     "Which of the given sentences correctly defines Ketones and acids? (Ketones and acids)",
+     "How is Ketones and acids applied in a concrete study example? (Ketones and acids)",
+     "What is the essential step when working with Ketones and acids? (Ketones and acids)",
+     "In two sentences, explain why Ketones and acids has a central role. (Ketones and acids)"
+    ],
+    "steps": [
+     "First read the idea of Ketones and acids carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Ketones and acids to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Ketones and acids.",
+     "Check each answer, making sure it is consistent with the idea of Ketones and acids and the rule applied."
+    ],
+    "answers": [
+     "the idea Ketones and acids",
+     "the property Ketones and acids",
+     "the example Ketones and acids",
+     "the importance Ketones and acids",
+     "the check Ketones and acids"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l16": {
+   "en": {
+    "title": "Organic reactions",
+    "theory": "The subject Chemistry studies organic reactions with a rigorous and practical approach. This lesson covers the idea of organic reactions, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of organic reactions in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of organic reactions in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Organic reactions is and its role in the subject. (Organic reactions)",
+     "What are the main properties of Organic reactions that should be remembered? (Organic reactions)",
+     "Read a concrete example of Organic reactions in the study of the subject. (Organic reactions)",
+     "Why is Organic reactions important? Answer in one clear sentence. (Organic reactions)",
+     "Name the key terms that can describe Organic reactions and its idea. (Organic reactions)"
+    ],
+    "test": [
+     "What does the idea of Organic reactions mean in the language of the subject? (Organic reactions)",
+     "Which of the given sentences correctly defines Organic reactions? (Organic reactions)",
+     "How is Organic reactions applied in a concrete study example? (Organic reactions)",
+     "What is the essential step when working with Organic reactions? (Organic reactions)",
+     "In two sentences, explain why Organic reactions has a central role. (Organic reactions)"
+    ],
+    "steps": [
+     "First read the idea of Organic reactions carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Organic reactions to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Organic reactions.",
+     "Check each answer, making sure it is consistent with the idea of Organic reactions and the rule applied."
+    ],
+    "answers": [
+     "the idea Organic reactions",
+     "the property Organic reactions",
+     "the example Organic reactions",
+     "the importance Organic reactions",
+     "the check Organic reactions"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l17": {
+   "en": {
+    "title": "Chemical reactions",
+    "theory": "The subject Chemistry studies chemical reactions with a rigorous and practical approach. This lesson covers the idea of chemical reactions, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of chemical reactions in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of chemical reactions in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Chemical reactions is and its role in the subject. (Chemical reactions)",
+     "What are the main properties of Chemical reactions that should be remembered? (Chemical reactions)",
+     "Read a concrete example of Chemical reactions in the study of the subject. (Chemical reactions)",
+     "Why is Chemical reactions important? Answer in one clear sentence. (Chemical reactions)",
+     "Name the key terms that can describe Chemical reactions and its idea. (Chemical reactions)"
+    ],
+    "test": [
+     "What does the idea of Chemical reactions mean in the language of the subject? (Chemical reactions)",
+     "Which of the given sentences correctly defines Chemical reactions? (Chemical reactions)",
+     "How is Chemical reactions applied in a concrete study example? (Chemical reactions)",
+     "What is the essential step when working with Chemical reactions? (Chemical reactions)",
+     "In two sentences, explain why Chemical reactions has a central role. (Chemical reactions)"
+    ],
+    "steps": [
+     "First read the idea of Chemical reactions carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Chemical reactions to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Chemical reactions.",
+     "Check each answer, making sure it is consistent with the idea of Chemical reactions and the rule applied."
+    ],
+    "answers": [
+     "the idea Chemical reactions",
+     "the property Chemical reactions",
+     "the example Chemical reactions",
+     "the importance Chemical reactions",
+     "the check Chemical reactions"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l18": {
+   "en": {
+    "title": "Conservation of mass",
+    "theory": "The subject Chemistry studies conservation of mass with a rigorous and practical approach. This lesson covers the idea of conservation of mass, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of conservation of mass in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of conservation of mass in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Conservation of mass is and its role in the subject. (Conservation of mass)",
+     "What are the main properties of Conservation of mass that should be remembered? (Conservation of mass)",
+     "Read a concrete example of Conservation of mass in the study of the subject. (Conservation of mass)",
+     "Why is Conservation of mass important? Answer in one clear sentence. (Conservation of mass)",
+     "Name the key terms that can describe Conservation of mass and its idea. (Conservation of mass)"
+    ],
+    "test": [
+     "What does the idea of Conservation of mass mean in the language of the subject? (Conservation of mass)",
+     "Which of the given sentences correctly defines Conservation of mass? (Conservation of mass)",
+     "How is Conservation of mass applied in a concrete study example? (Conservation of mass)",
+     "What is the essential step when working with Conservation of mass? (Conservation of mass)",
+     "In two sentences, explain why Conservation of mass has a central role. (Conservation of mass)"
+    ],
+    "steps": [
+     "First read the idea of Conservation of mass carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Conservation of mass to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Conservation of mass.",
+     "Check each answer, making sure it is consistent with the idea of Conservation of mass and the rule applied."
+    ],
+    "answers": [
+     "the idea Conservation of mass",
+     "the property Conservation of mass",
+     "the example Conservation of mass",
+     "the importance Conservation of mass",
+     "the check Conservation of mass"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l19": {
+   "en": {
+    "title": "Stoichiometry and ratios",
+    "theory": "The subject Chemistry studies stoichiometry and ratios with a rigorous and practical approach. This lesson covers the idea of stoichiometry and ratios, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of stoichiometry and ratios in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of stoichiometry and ratios in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Stoichiometry and ratios is and its role in the subject. (Stoichiometry and ratios)",
+     "What are the main properties of Stoichiometry and ratios that should be remembered? (Stoichiometry and ratios)",
+     "Read a concrete example of Stoichiometry and ratios in the study of the subject. (Stoichiometry and ratios)",
+     "Why is Stoichiometry and ratios important? Answer in one clear sentence. (Stoichiometry and ratios)",
+     "Name the key terms that can describe Stoichiometry and ratios and its idea. (Stoichiometry and ratios)"
+    ],
+    "test": [
+     "What does the idea of Stoichiometry and ratios mean in the language of the subject? (Stoichiometry and ratios)",
+     "Which of the given sentences correctly defines Stoichiometry and ratios? (Stoichiometry and ratios)",
+     "How is Stoichiometry and ratios applied in a concrete study example? (Stoichiometry and ratios)",
+     "What is the essential step when working with Stoichiometry and ratios? (Stoichiometry and ratios)",
+     "In two sentences, explain why Stoichiometry and ratios has a central role. (Stoichiometry and ratios)"
+    ],
+    "steps": [
+     "First read the idea of Stoichiometry and ratios carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Stoichiometry and ratios to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Stoichiometry and ratios.",
+     "Check each answer, making sure it is consistent with the idea of Stoichiometry and ratios and the rule applied."
+    ],
+    "answers": [
+     "the idea Stoichiometry and ratios",
+     "the property Stoichiometry and ratios",
+     "the example Stoichiometry and ratios",
+     "the importance Stoichiometry and ratios",
+     "the check Stoichiometry and ratios"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l20": {
+   "en": {
+    "title": "Solutions and concentration",
+    "theory": "The subject Chemistry studies solutions and concentration with a rigorous and practical approach. This lesson covers the idea of solutions and concentration, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of solutions and concentration in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of solutions and concentration in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Solutions and concentration is and its role in the subject. (Solutions and concentration)",
+     "What are the main properties of Solutions and concentration that should be remembered? (Solutions and concentration)",
+     "Read a concrete example of Solutions and concentration in the study of the subject. (Solutions and concentration)",
+     "Why is Solutions and concentration important? Answer in one clear sentence. (Solutions and concentration)",
+     "Name the key terms that can describe Solutions and concentration and its idea. (Solutions and concentration)"
+    ],
+    "test": [
+     "What does the idea of Solutions and concentration mean in the language of the subject? (Solutions and concentration)",
+     "Which of the given sentences correctly defines Solutions and concentration? (Solutions and concentration)",
+     "How is Solutions and concentration applied in a concrete study example? (Solutions and concentration)",
+     "What is the essential step when working with Solutions and concentration? (Solutions and concentration)",
+     "In two sentences, explain why Solutions and concentration has a central role. (Solutions and concentration)"
+    ],
+    "steps": [
+     "First read the idea of Solutions and concentration carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Solutions and concentration to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Solutions and concentration.",
+     "Check each answer, making sure it is consistent with the idea of Solutions and concentration and the rule applied."
+    ],
+    "answers": [
+     "the idea Solutions and concentration",
+     "the property Solutions and concentration",
+     "the example Solutions and concentration",
+     "the importance Solutions and concentration",
+     "the check Solutions and concentration"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l21": {
+   "en": {
+    "title": "pH and equilibrium",
+    "theory": "The subject Chemistry studies ph and equilibrium with a rigorous and practical approach. This lesson covers the idea of ph and equilibrium, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of ph and equilibrium in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of ph and equilibrium in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what pH and equilibrium is and its role in the subject. (pH and equilibrium)",
+     "What are the main properties of pH and equilibrium that should be remembered? (pH and equilibrium)",
+     "Read a concrete example of pH and equilibrium in the study of the subject. (pH and equilibrium)",
+     "Why is pH and equilibrium important? Answer in one clear sentence. (pH and equilibrium)",
+     "Name the key terms that can describe pH and equilibrium and its idea. (pH and equilibrium)"
+    ],
+    "test": [
+     "What does the idea of pH and equilibrium mean in the language of the subject? (pH and equilibrium)",
+     "Which of the given sentences correctly defines pH and equilibrium? (pH and equilibrium)",
+     "How is pH and equilibrium applied in a concrete study example? (pH and equilibrium)",
+     "What is the essential step when working with pH and equilibrium? (pH and equilibrium)",
+     "In two sentences, explain why pH and equilibrium has a central role. (pH and equilibrium)"
+    ],
+    "steps": [
+     "First read the idea of pH and equilibrium carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of pH and equilibrium to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of pH and equilibrium.",
+     "Check each answer, making sure it is consistent with the idea of pH and equilibrium and the rule applied."
+    ],
+    "answers": [
+     "the idea pH and equilibrium",
+     "the property pH and equilibrium",
+     "the example pH and equilibrium",
+     "the importance pH and equilibrium",
+     "the check pH and equilibrium"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l22": {
+   "en": {
+    "title": "Redox reactions",
+    "theory": "The subject Chemistry studies redox reactions with a rigorous and practical approach. This lesson covers the idea of redox reactions, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of redox reactions in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of redox reactions in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Redox reactions is and its role in the subject. (Redox reactions)",
+     "What are the main properties of Redox reactions that should be remembered? (Redox reactions)",
+     "Read a concrete example of Redox reactions in the study of the subject. (Redox reactions)",
+     "Why is Redox reactions important? Answer in one clear sentence. (Redox reactions)",
+     "Name the key terms that can describe Redox reactions and its idea. (Redox reactions)"
+    ],
+    "test": [
+     "What does the idea of Redox reactions mean in the language of the subject? (Redox reactions)",
+     "Which of the given sentences correctly defines Redox reactions? (Redox reactions)",
+     "How is Redox reactions applied in a concrete study example? (Redox reactions)",
+     "What is the essential step when working with Redox reactions? (Redox reactions)",
+     "In two sentences, explain why Redox reactions has a central role. (Redox reactions)"
+    ],
+    "steps": [
+     "First read the idea of Redox reactions carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Redox reactions to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Redox reactions.",
+     "Check each answer, making sure it is consistent with the idea of Redox reactions and the rule applied."
+    ],
+    "answers": [
+     "the idea Redox reactions",
+     "the property Redox reactions",
+     "the example Redox reactions",
+     "the importance Redox reactions",
+     "the check Redox reactions"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l23": {
+   "en": {
+    "title": "Chemical equilibrium",
+    "theory": "The subject Chemistry studies chemical equilibrium with a rigorous and practical approach. This lesson covers the idea of chemical equilibrium, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of chemical equilibrium in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of chemical equilibrium in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Chemical equilibrium is and its role in the subject. (Chemical equilibrium)",
+     "What are the main properties of Chemical equilibrium that should be remembered? (Chemical equilibrium)",
+     "Read a concrete example of Chemical equilibrium in the study of the subject. (Chemical equilibrium)",
+     "Why is Chemical equilibrium important? Answer in one clear sentence. (Chemical equilibrium)",
+     "Name the key terms that can describe Chemical equilibrium and its idea. (Chemical equilibrium)"
+    ],
+    "test": [
+     "What does the idea of Chemical equilibrium mean in the language of the subject? (Chemical equilibrium)",
+     "Which of the given sentences correctly defines Chemical equilibrium? (Chemical equilibrium)",
+     "How is Chemical equilibrium applied in a concrete study example? (Chemical equilibrium)",
+     "What is the essential step when working with Chemical equilibrium? (Chemical equilibrium)",
+     "In two sentences, explain why Chemical equilibrium has a central role. (Chemical equilibrium)"
+    ],
+    "steps": [
+     "First read the idea of Chemical equilibrium carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Chemical equilibrium to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Chemical equilibrium.",
+     "Check each answer, making sure it is consistent with the idea of Chemical equilibrium and the rule applied."
+    ],
+    "answers": [
+     "the idea Chemical equilibrium",
+     "the property Chemical equilibrium",
+     "the example Chemical equilibrium",
+     "the importance Chemical equilibrium",
+     "the check Chemical equilibrium"
+    ]
+   }
+  },
+  "eu-year-gb-eng-medium-y13-l24": {
+   "en": {
+    "title": "Reactions in solution",
+    "theory": "The subject Chemistry studies reactions in solution with a rigorous and practical approach. This lesson covers the idea of reactions in solution, examines its key properties and applies the same principle in worked examples and exercises, building understanding step by step.",
+    "sample": "A concrete example of reactions in solution in Chemistry helps fix the idea and shows how it is applied in practice.",
+    "worked": "We begin with the idea of reactions in solution in Chemistry. We work through the example step by step: first we identify the essential elements of the phenomenon or structure, then we apply the appropriate rule or principle and check the result with a final control, consolidating what was learned.",
+    "exercises": [
+     "Explain in simple terms what Reactions in solution is and its role in the subject. (Reactions in solution)",
+     "What are the main properties of Reactions in solution that should be remembered? (Reactions in solution)",
+     "Read a concrete example of Reactions in solution in the study of the subject. (Reactions in solution)",
+     "Why is Reactions in solution important? Answer in one clear sentence. (Reactions in solution)",
+     "Name the key terms that can describe Reactions in solution and its idea. (Reactions in solution)"
+    ],
+    "test": [
+     "What does the idea of Reactions in solution mean in the language of the subject? (Reactions in solution)",
+     "Which of the given sentences correctly defines Reactions in solution? (Reactions in solution)",
+     "How is Reactions in solution applied in a concrete study example? (Reactions in solution)",
+     "What is the essential step when working with Reactions in solution? (Reactions in solution)",
+     "In two sentences, explain why Reactions in solution has a central role. (Reactions in solution)"
+    ],
+    "steps": [
+     "First read the idea of Reactions in solution carefully and identify its key terms and definitions.",
+     "Then analyse the worked example step by step, applying the principle of Reactions in solution to the concrete case shown.",
+     "Next solve the exercises one by one, using the same reasoning seen in the example of Reactions in solution.",
+     "Check each answer, making sure it is consistent with the idea of Reactions in solution and the rule applied."
+    ],
+    "answers": [
+     "the idea Reactions in solution",
+     "the property Reactions in solution",
+     "the example Reactions in solution",
+     "the importance Reactions in solution",
+     "the check Reactions in solution"
+    ]
+   }
+  }
+ }
+}

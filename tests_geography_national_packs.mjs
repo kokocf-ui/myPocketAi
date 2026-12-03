@@ -15,7 +15,7 @@ const urls=[];
 const fetcher=async url=>{urls.push(url);const path=url.replace('/education/','./public/education/');return {ok:true,json:async()=>JSON.parse(await read(path))}};
 const {catalog:loaded}=await literatureLoadAuthoredCatalog({subject:'geography',storage:null,fetcher});
 assert.equal(urls[0],'/education/geography/authored/catalog.json');
-assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','ES','FR','IT','MD','PL','RO']);
+assert.deepEqual([...new Set(loaded.years.map(y=>y.country))].sort(),['DE','ES','FR','GB-ENG','IT','MD','PL','RO']);
 // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe 11-13, Bachelor Geographie years 1-3.
 assert.deepEqual(loaded.years.filter(y=>y.country==='DE').map(y=>y.grade).sort(),['10','11','12','13','5','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
 // France: cycle 3 CM1-6e, cycle 4 5e-3e, lycée 2nde-terminale, Licence Géographie L1-L3.
@@ -25,9 +25,10 @@ assert.deepEqual(loaded.years.filter(y=>y.country==='ES').map(y=>y.grade).sort()
 // Poland: classes I-VIII, Liceum L1-L4.
 assert.deepEqual(loaded.years.filter(y=>y.country==='PL').map(y=>y.grade).sort(),['I','II','III','IV','L1','L2','L3','L4','V','VI','VII','VIII','uni-ba-1','uni-ba-2','uni-ba-3']);
 assert.deepEqual(loaded.years.filter(y=>y.country==='MD').map(y=>y.grade).sort(),['1','10','11','12','2','3','4','5','6','7','8','9','uni-ba-1','uni-ba-2','uni-ba-3']);
+assert.deepEqual(loaded.years.filter(y=>y.country==='GB-ENG').map(y=>y.grade).sort(),['Y1','Y10','Y11','Y12','Y13','Y2','Y3','Y4','Y5','Y6','Y7','Y8','Y9']);
 // Italy: Geografia primo ciclo P1–P5, middle M1–M3, secondary S1–S5, laurea in Geografia anni 1–3.
 assert.deepEqual(loaded.years.filter(y=>y.country==='IT').map(y=>y.grade).sort(),['M1','M2','M3','P1','P2','P3','P4','P5','S1','S2','S3','S4','S5','uni-ba-1','uni-ba-2','uni-ba-3']);
-const LANG={RO:'ro',MD:'ro',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'},LABEL={RO:/Geografie/,MD:/Geografie/,DE:/Erdkunde|Geographie/,FR:/Géographie/,IT:/Geografia/,ES:/Geografía/,PL:/Geografia/};
+const LANG={RO:'ro',MD:'ro','GB-ENG':'en',DE:'de',FR:'fr',IT:'it',ES:'es',PL:'pl'},LABEL={RO:/Geografie/,MD:/Geografie/,'GB-ENG':/Geography/,DE:/Erdkunde|Geographie/,FR:/Géographie/,IT:/Geografia/,ES:/Geografía/,PL:/Geografia/};
 for(const entry of loaded.years){
  const RO=entry.country==='RO',lang=LANG[entry.country];
  if(RO&&entry.stage==='beginner')assert.equal(entry.grade,'4','RO Geography starts in grade 4');
