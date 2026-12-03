@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "lower",
+ "grade": "5e",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme d’histoire du cycle 4 (BO n° 31 du 30 juillet 2020), classe de 5e : Chrétientés et islam (VIe–XIIIe siècles), des mondes en contact ; Société, Église et pouvoir politique dans l’Occident féodal (XIe–XVe siècles) ; Transformations de l’Europe et ouverture sur le monde aux XVIe et XVIIe siècles",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Histoire · 5e",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Chrétientés et islam (VIe–XIIIe siècles), des mondes en contact",
+   "keys": [
+    "eu-year-fr-lower-5e-l01",
+    "eu-year-fr-lower-5e-l02",
+    "eu-year-fr-lower-5e-l03",
+    "eu-year-fr-lower-5e-l04",
+    "eu-year-fr-lower-5e-l05",
+    "eu-year-fr-lower-5e-l06",
+    "eu-year-fr-lower-5e-l07",
+    "eu-year-fr-lower-5e-l08"
+   ]
+  },
+  {
+   "title": "Thème 2 · Société, Église et pouvoir politique dans l’Occident féodal (XIe–XVe siècles)",
+   "keys": [
+    "eu-year-fr-lower-5e-l09",
+    "eu-year-fr-lower-5e-l10",
+    "eu-year-fr-lower-5e-l11",
+    "eu-year-fr-lower-5e-l12",
+    "eu-year-fr-lower-5e-l13",
+    "eu-year-fr-lower-5e-l14",
+    "eu-year-fr-lower-5e-l15",
+    "eu-year-fr-lower-5e-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · Transformations de l’Europe et ouverture sur le monde aux XVIe et XVIIe siècles",
+   "keys": [
+    "eu-year-fr-lower-5e-l17",
+    "eu-year-fr-lower-5e-l18",
+    "eu-year-fr-lower-5e-l19",
+    "eu-year-fr-lower-5e-l20",
+    "eu-year-fr-lower-5e-l21",
+    "eu-year-fr-lower-5e-l22",
+    "eu-year-fr-lower-5e-l23",
+    "eu-year-fr-lower-5e-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-lower-5e-l01": {
+   "fr": {
+    "title": "L’Empire byzantin",
+    "theory": "L’Empire romain d’Orient, appelé Empire byzantin, a pour capitale Constantinople. L’empereur, chef de l’État et protecteur de l’Église, gouverne un empire riche, de culture grecque. Sous Justinien (527–565), il reconquiert une partie de l’Occident, fait rédiger un code de lois et construire la basilique Sainte-Sophie.",
+    "sample": "La basilique Sainte-Sophie, achevée en 537, est surmontée d’une immense coupole.",
+    "worked": "Cet édifice montre la puissance de l’empereur et l’importance de la religion chrétienne : la richesse des mosaïques glorifie Dieu et l’empereur.",
+    "exercises": [
+     "Situe Constantinople sur une carte.",
+     "Quel est le rôle de l’empereur byzantin ?",
+     "Que fait Justinien ?",
+     "Décris Sainte-Sophie.",
+     "Quelle langue parle-t-on à Byzance ?"
+    ],
+    "test": [
+     "Quelle est la capitale de l’Empire byzantin ?",
+     "Quel empereur fait construire Sainte-Sophie ?",
+     "En quelle année est-elle achevée ?",
+     "Quelle langue domine à Byzance ?",
+     "L’empereur protège-t-il l’Église ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’empire.",
+     "Décris le pouvoir impérial.",
+     "Analyse un monument."
+    ],
+    "answers": [
+     "Constantinople",
+     "Justinien",
+     "537",
+     "le grec",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l02": {
+   "fr": {
+    "title": "L’Europe carolingienne",
+    "theory": "En Occident, les Francs dominent. Charlemagne, couronné empereur à Rome en 800, contrôle un vaste territoire. Il s’appuie sur l’Église, les comtes et les missi dominici, et favorise une renaissance culturelle (écoles, copie des manuscrits). En 843, le traité de Verdun partage l’empire entre ses trois petits-fils.",
+    "sample": "Le traité de Verdun (843) partage l’empire carolingien en trois royaumes.",
+    "worked": "Ce partage entre Charles le Chauve, Louis le Germanique et Lothaire annonce la formation future de la France et de l’Allemagne.",
+    "exercises": [
+     "Comment Charlemagne gouverne-t-il ?",
+     "Qu’est-ce que la renaissance carolingienne ?",
+     "Que décide le traité de Verdun ?",
+     "Compare l’empire de Charlemagne et l’Empire byzantin.",
+     "Situe Aix-la-Chapelle."
+    ],
+    "test": [
+     "En quelle année Charlemagne devient-il empereur ?",
+     "Quel traité partage l’empire en 843 ?",
+     "Entre combien de petits-fils ?",
+     "Qui sont ses envoyés dans les provinces ?",
+     "Quelle est sa résidence principale ?"
+    ],
+    "steps": [
+     "Décris le gouvernement.",
+     "Explique la renaissance culturelle.",
+     "Explique le partage."
+    ],
+    "answers": [
+     "800",
+     "le traité de Verdun",
+     "trois",
+     "les missi dominici",
+     "Aix-la-Chapelle"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l03": {
+   "fr": {
+    "title": "Le schisme de 1054",
+    "theory": "Les chrétiens d’Orient et d’Occident s’éloignent : ils parlent des langues différentes (grec, latin) et reconnaissent des autorités différentes (patriarche de Constantinople, pape de Rome). En 1054, le schisme sépare l’Église orthodoxe en Orient et l’Église catholique en Occident.",
+    "sample": "En 1054, le légat du pape et le patriarche de Constantinople s’excommunient mutuellement.",
+    "worked": "Cette rupture divise la chrétienté en deux Églises. Elle dure encore aujourd’hui, même si les deux Églises ont levé les excommunications en 1965.",
+    "exercises": [
+     "Définis le mot « schisme ».",
+     "Quelles différences séparent les deux chrétientés ?",
+     "Qui dirige l’Église orthodoxe ?",
+     "Qui dirige l’Église catholique ?",
+     "Cette division existe-t-elle encore ?"
+    ],
+    "test": [
+     "En quelle année a lieu le schisme ?",
+     "Comment s’appelle l’Église d’Orient ?",
+     "Comment s’appelle l’Église d’Occident ?",
+     "Quelle langue utilise l’Église d’Occident ?",
+     "Qui dirige l’Église de Rome ?"
+    ],
+    "steps": [
+     "Repère les différences.",
+     "Ensuite : Situe la rupture.",
+     "Explique ses conséquences."
+    ],
+    "answers": [
+     "1054",
+     "l’Église orthodoxe",
+     "l’Église catholique",
+     "le latin",
+     "le pape"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l04": {
+   "fr": {
+    "title": "Mahomet et la naissance de l’islam",
+    "theory": "Au début du VIIe siècle, en Arabie, Mahomet prêche une nouvelle religion monothéiste : l’islam. En 622, il quitte La Mecque pour Médine : c’est l’Hégire, début du calendrier musulman. À sa mort en 632, l’Arabie est unifiée. Le Coran rassemble les révélations ; les musulmans respectent les cinq piliers de l’islam.",
+    "sample": "Les cinq piliers sont : la profession de foi, la prière, l’aumône, le jeûne du ramadan et le pèlerinage à La Mecque.",
+    "worked": "Ces obligations organisent la vie religieuse des croyants. Elles montrent que l’islam est une religion qui règle aussi la vie quotidienne.",
+    "exercises": [
+     "Situe La Mecque et Médine.",
+     "Qu’est-ce que l’Hégire ?",
+     "Cite les cinq piliers de l’islam.",
+     "Qu’est-ce que le Coran ?",
+     "Compare l’islam au judaïsme et au christianisme."
+    ],
+    "test": [
+     "Dans quelle région naît l’islam ?",
+     "En quelle année a lieu l’Hégire ?",
+     "Comment s’appelle le livre sacré des musulmans ?",
+     "Où se rend-on en pèlerinage ?",
+     "Quel mois de jeûne pratique-t-on ?"
+    ],
+    "steps": [
+     "D’abord : Situe la naissance.",
+     "Décris les croyances.",
+     "Explique les pratiques."
+    ],
+    "answers": [
+     "en Arabie",
+     "622",
+     "le Coran",
+     "à La Mecque",
+     "le ramadan"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l05": {
+   "fr": {
+    "title": "L’expansion musulmane et les califats",
+    "theory": "Après la mort de Mahomet, ses successeurs, les califes, conquièrent un immense territoire, de l’Espagne à l’Inde, en un siècle. Les Omeyyades règnent depuis Damas, puis les Abbassides fondent Bagdad en 762. L’empire se divise ensuite en plusieurs califats, dont celui de Cordoue en Espagne.",
+    "sample": "En 732, l’avancée musulmane en Gaule est arrêtée près de Poitiers par Charles Martel.",
+    "worked": "Cette bataille est devenue un symbole, mais les historiens rappellent qu’il s’agissait d’un raid et que l’essentiel des conquêtes était déjà fait.",
+    "exercises": [
+     "Trace l’étendue de l’empire musulman vers 750.",
+     "Qui sont les califes ?",
+     "Pourquoi les Abbassides fondent-ils Bagdad ?",
+     "Qu’est-ce que le califat de Cordoue ?",
+     "Que se passe-t-il en 732 ?"
+    ],
+    "test": [
+     "Comment s’appellent les successeurs de Mahomet ?",
+     "Quelle dynastie règne à Damas ?",
+     "Quelle ville fondent les Abbassides ?",
+     "En quelle année Bagdad est-elle fondée ?",
+     "Qui arrête les musulmans près de Poitiers ?"
+    ],
+    "steps": [
+     "Situe les conquêtes.",
+     "Identifie les dynasties.",
+     "Repère les capitales."
+    ],
+    "answers": [
+     "les califes",
+     "les Omeyyades",
+     "Bagdad",
+     "762",
+     "Charles Martel"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l06": {
+   "fr": {
+    "title": "Bagdad, une capitale de la civilisation islamique",
+    "theory": "Sous les Abbassides, Bagdad devient une ville immense et riche, carrefour du commerce entre l’Asie et la Méditerranée. Les savants y traduisent les textes grecs, persans et indiens et font progresser les mathématiques (algèbre), l’astronomie et la médecine. La ville est détruite par les Mongols en 1258.",
+    "sample": "À Bagdad, la Maison de la sagesse réunit des savants qui traduisent les œuvres d’Aristote.",
+    "worked": "Grâce à ces traductions, des savoirs antiques sont conservés et enrichis. Ils parviendront plus tard en Occident, notamment par l’Espagne.",
+    "exercises": [
+     "Pourquoi Bagdad est-elle un carrefour ?",
+     "Qu’est-ce que la Maison de la sagesse ?",
+     "Cite deux sciences développées.",
+     "D’où vient le mot « algèbre » ?",
+     "Que se passe-t-il en 1258 ?"
+    ],
+    "test": [
+     "Quelle dynastie fait de Bagdad sa capitale ?",
+     "Quelle institution réunit des savants ?",
+     "Quel philosophe grec est traduit ?",
+     "Quelle branche des mathématiques se développe ?",
+     "Qui détruit Bagdad en 1258 ?"
+    ],
+    "steps": [
+     "D’abord : Décris la ville.",
+     "Explique son rayonnement.",
+     "Montre les échanges de savoirs."
+    ],
+    "answers": [
+     "les Abbassides",
+     "la Maison de la sagesse",
+     "Aristote",
+     "l’algèbre",
+     "les Mongols"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l07": {
+   "fr": {
+    "title": "Croisades et contacts entre les mondes",
+    "theory": "En 1095, le pape Urbain II appelle à la croisade pour reprendre Jérusalem. Les croisés prennent la ville en 1099 et fondent des États latins d’Orient. Les croisades sont des guerres, mais aussi des moments d’échanges commerciaux et culturels. En Espagne, la Reconquista chrétienne progresse jusqu’en 1492.",
+    "sample": "En 1099, les croisés s’emparent de Jérusalem après un long siège.",
+    "worked": "La prise de la ville s’accompagne de massacres. Les États latins durent jusqu’en 1291, mais les contacts commerciaux, par exemple avec Venise, continuent.",
+    "exercises": [
+     "Qui lance la première croisade ?",
+     "Pourquoi Jérusalem est-elle importante ?",
+     "Que sont les États latins d’Orient ?",
+     "Cite deux échanges entre Orient et Occident.",
+     "Qu’est-ce que la Reconquista ?"
+    ],
+    "test": [
+     "Quel pape appelle à la croisade ?",
+     "En quelle année lance-t-il cet appel ?",
+     "Quand les croisés prennent-ils Jérusalem ?",
+     "Quand tombe le dernier État latin ?",
+     "En quelle année finit la Reconquista ?"
+    ],
+    "steps": [
+     "Situe les croisades.",
+     "Distingue guerres et échanges.",
+     "Explique leurs conséquences."
+    ],
+    "answers": [
+     "Urbain II",
+     "1095",
+     "1099",
+     "1291",
+     "1492"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l08": {
+   "fr": {
+    "title": "Méthode : analyser un document d’histoire",
+    "theory": "Pour analyser un document, on le présente : nature (texte, image, carte), auteur, date, source. On identifie le sujet, puis on relève les informations importantes et on les explique avec ses connaissances. Enfin, on prend du recul : le document est-il objectif ? Quel est son point de vue ?",
+    "sample": "Un récit de la prise de Jérusalem écrit par un croisé n’a pas le même point de vue qu’un récit d’un chroniqueur arabe.",
+    "worked": "Comparer les deux sources permet de comprendre l’événement de manière plus complète et de repérer les jugements de chaque auteur.",
+    "exercises": [
+     "Présente un document : nature, auteur, date.",
+     "Relève trois informations dans un texte.",
+     "Explique une information avec tes connaissances.",
+     "Repère le point de vue d’un auteur.",
+     "Compare deux documents sur le même événement."
+    ],
+    "test": [
+     "Que précise-t-on en présentant un document ?",
+     "Un document est-il toujours objectif ?",
+     "Pourquoi comparer deux sources ?",
+     "Que fait-on après avoir relevé les informations ?",
+     "Qu’est-ce que la nature d’un document ?"
+    ],
+    "steps": [
+     "Présente le document.",
+     "Ensuite : Relève et explique.",
+     "Pour finir : Prends du recul."
+    ],
+    "answers": [
+     "la nature, l’auteur, la date et la source",
+     "non",
+     "pour croiser les points de vue",
+     "on les explique",
+     "son type : texte, image, carte"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l09": {
+   "fr": {
+    "title": "L’ordre seigneurial",
+    "theory": "Au Moyen Âge, la seigneurie est le cadre de vie des paysans. Le seigneur, souvent un chevalier, possède un château et une terre ; il exerce le ban, c’est-à-dire le pouvoir de commander, juger et taxer. Les paysans, libres ou serfs, cultivent la terre et doivent des redevances en nature, en argent et des corvées.",
+    "sample": "Les paysans doivent payer pour utiliser le moulin, le four et le pressoir du seigneur : ce sont les banalités.",
+    "worked": "Ces taxes montrent la domination du seigneur sur la vie quotidienne des paysans, qui dépendent de lui pour se nourrir et être protégés.",
+    "exercises": [
+     "Définis une seigneurie.",
+     "Qu’est-ce que le ban ?",
+     "Distingue paysan libre et serf.",
+     "Explique les banalités.",
+     "Dessine le schéma d’une seigneurie."
+    ],
+    "test": [
+     "Où vit le seigneur ?",
+     "Comment appelle-t-on le pouvoir de commander et juger ?",
+     "Comment s’appellent les paysans non libres ?",
+     "Quel nom donne-t-on aux taxes sur le four et le moulin ?",
+     "Quel travail gratuit doivent les paysans ?"
+    ],
+    "steps": [
+     "Décris la seigneurie.",
+     "Identifie les pouvoirs du seigneur.",
+     "Explique les obligations des paysans."
+    ],
+    "answers": [
+     "dans un château",
+     "le ban",
+     "les serfs",
+     "les banalités",
+     "la corvée"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l10": {
+   "fr": {
+    "title": "Les progrès agricoles et l’essor des campagnes",
+    "theory": "Entre le XIe et le XIIIe siècle, la population de l’Occident augmente fortement. Les paysans défrichent les forêts et améliorent les techniques : charrue à roues, collier d’épaule, assolement triennal, moulins à eau et à vent. Les récoltes augmentent. De nouveaux villages apparaissent.",
+    "sample": "L’assolement triennal divise les terres en trois parties : céréales d’hiver, céréales de printemps, jachère.",
+    "worked": "Chaque année, la terre au repos change. On cultive ainsi deux tiers des terres au lieu de la moitié, ce qui augmente la production.",
+    "exercises": [
+     "Explique l’assolement triennal.",
+     "Cite trois progrès techniques.",
+     "Qu’est-ce qu’un défrichement ?",
+     "Pourquoi la population augmente-t-elle ?",
+     "Quelles conséquences pour les villes ?"
+    ],
+    "test": [
+     "Que signifie défricher ?",
+     "En combien de parties l’assolement triennal divise-t-il les terres ?",
+     "Comment s’appelle une terre laissée au repos ?",
+     "Quelle énergie utilisent les moulins ?",
+     "La population augmente-t-elle entre le XIe et le XIIIe siècle ?"
+    ],
+    "steps": [
+     "Décris les techniques.",
+     "Explique leurs effets.",
+     "Relie-les à la croissance."
+    ],
+    "answers": [
+     "enlever la forêt pour cultiver",
+     "trois",
+     "la jachère",
+     "l’eau et le vent",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l11": {
+   "fr": {
+    "title": "L’Église au cœur de la société médiévale",
+    "theory": "L’Église encadre la vie des chrétiens du baptême à la mort : sacrements, messe du dimanche, fêtes religieuses. Le clergé séculier (prêtres, évêques) vit parmi les fidèles ; le clergé régulier (moines) vit selon une règle dans les monastères, comme Cluny ou Cîteaux. L’Église perçoit la dîme et s’occupe des pauvres et des malades.",
+    "sample": "L’abbaye de Cluny, fondée en 910, devient l’un des monastères les plus puissants d’Occident.",
+    "worked": "Elle dirige des centaines de monastères. Sa richesse et son influence montrent la place centrale de l’Église dans la société médiévale.",
+    "exercises": [
+     "Distingue clergé séculier et régulier.",
+     "Qu’est-ce que la dîme ?",
+     "Décris la vie dans un monastère.",
+     "Cite deux rôles de l’Église dans la société.",
+     "Qu’est-ce qu’un sacrement ?"
+    ],
+    "test": [
+     "Comment s’appelle l’impôt payé à l’Église ?",
+     "Où vivent les moines ?",
+     "Quelle abbaye est fondée en 910 ?",
+     "Les prêtres font-ils partie du clergé séculier ?",
+     "Quel est le chef de la chrétienté occidentale ?"
+    ],
+    "steps": [
+     "Identifie le clergé.",
+     "Ensuite : Décris son rôle.",
+     "Montre son influence."
+    ],
+    "answers": [
+     "la dîme",
+     "dans des monastères",
+     "Cluny",
+     "oui",
+     "le pape"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l12": {
+   "fr": {
+    "title": "Églises romanes et cathédrales gothiques",
+    "theory": "Les églises sont au centre des villages et des villes. Aux XIe–XIIe siècles, l’art roman construit des églises aux murs épais, aux voûtes en berceau et aux petites fenêtres. À partir du XIIe siècle, l’art gothique utilise la croisée d’ogives et les arcs-boutants : les murs s’élèvent et s’ouvrent de grands vitraux, comme à Notre-Dame de Paris.",
+    "sample": "Les arcs-boutants de Notre-Dame de Paris soutiennent les murs de l’extérieur.",
+    "worked": "Grâce à eux, les murs n’ont plus besoin d’être épais : on peut percer de grandes fenêtres et remplir l’église de lumière, symbole de Dieu.",
+    "exercises": [
+     "Compare une église romane et une église gothique.",
+     "À quoi servent les arcs-boutants ?",
+     "Que racontent les vitraux ?",
+     "Pourquoi construit-on des églises aussi grandes ?",
+     "Cherche une église romane ou gothique près de chez toi."
+    ],
+    "test": [
+     "Quel style a des murs épais et de petites fenêtres ?",
+     "Quel style utilise des arcs-boutants ?",
+     "Quelle voûte caractérise le gothique ?",
+     "Quelle cathédrale parisienne est gothique ?",
+     "Que symbolise la lumière dans l’église ?"
+    ],
+    "steps": [
+     "Observe le monument.",
+     "Repère les éléments techniques.",
+     "Pour finir : Identifie le style."
+    ],
+    "answers": [
+     "le roman",
+     "le gothique",
+     "la croisée d’ogives",
+     "Notre-Dame de Paris",
+     "Dieu"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l13": {
+   "fr": {
+    "title": "L’émergence d’une nouvelle société urbaine",
+    "theory": "À partir du XIe siècle, les villes se développent grâce au commerce et à l’artisanat. Les marchands fréquentent les foires de Champagne. Les artisans s’organisent en corporations. Les bourgeois obtiennent des chartes de franchise et élisent leurs dirigeants. Les universités naissent, comme celle de Paris vers 1200.",
+    "sample": "Les foires de Champagne réunissent des marchands italiens et flamands aux XIIe et XIIIe siècles.",
+    "worked": "Ces rencontres montrent l’essor du commerce entre le nord et le sud de l’Europe et l’enrichissement des villes et des marchands.",
+    "exercises": [
+     "Pourquoi les villes se développent-elles ?",
+     "Qu’est-ce qu’une corporation ?",
+     "Que sont les foires de Champagne ?",
+     "Qu’est-ce qu’une charte de franchise ?",
+     "Quand naît l’université de Paris ?"
+    ],
+    "test": [
+     "Où se tiennent de grandes foires médiévales ?",
+     "Comment s’organisent les artisans ?",
+     "Comment appelle-t-on les habitants des villes ?",
+     "Quelle université naît vers 1200 ?",
+     "Que donnent les chartes de franchise aux villes ?"
+    ],
+    "steps": [
+     "Explique la croissance urbaine.",
+     "Décris les habitants.",
+     "Montre leurs libertés nouvelles."
+    ],
+    "answers": [
+     "en Champagne",
+     "en corporations",
+     "les bourgeois",
+     "l’université de Paris",
+     "des libertés"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l14": {
+   "fr": {
+    "title": "L’affirmation de l’État monarchique capétien",
+    "theory": "Les rois capétiens agrandissent le domaine royal par la guerre, les mariages et les héritages. Philippe Auguste bat ses ennemis à Bouvines en 1214. Les rois créent une administration : baillis et sénéchaux, Parlement de justice, impôts royaux. Philippe le Bel s’oppose au pape et réunit les premiers états généraux en 1302.",
+    "sample": "La victoire de Bouvines (1214) renforce le prestige de Philippe Auguste.",
+    "worked": "Le roi bat l’empereur germanique et ses alliés. Cette victoire consolide ses conquêtes et rassemble les sujets autour du roi.",
+    "exercises": [
+     "Comment les rois agrandissent-ils le domaine royal ?",
+     "Que se passe-t-il à Bouvines ?",
+     "Qui sont les baillis ?",
+     "Pourquoi Philippe le Bel s’oppose-t-il au pape ?",
+     "Que sont les états généraux ?"
+    ],
+    "test": [
+     "Quel roi gagne à Bouvines ?",
+     "En quelle année a lieu cette bataille ?",
+     "Quels agents représentent le roi en province ?",
+     "Quel roi réunit les états généraux en 1302 ?",
+     "Quelle cour de justice crée le roi ?"
+    ],
+    "steps": [
+     "Repère l’agrandissement du domaine.",
+     "Décris l’administration.",
+     "Explique le renforcement du pouvoir."
+    ],
+    "answers": [
+     "Philippe Auguste",
+     "1214",
+     "les baillis et les sénéchaux",
+     "Philippe le Bel",
+     "le Parlement"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l15": {
+   "fr": {
+    "title": "La guerre de Cent Ans et la peste noire",
+    "theory": "Au XIVe siècle, l’Occident traverse des crises. De 1347 à 1352, la peste noire tue environ un tiers de la population européenne. De 1337 à 1453, la guerre de Cent Ans oppose les rois de France et d’Angleterre. Jeanne d’Arc aide Charles VII ; la France finit par l’emporter et l’autorité du roi en sort renforcée.",
+    "sample": "La peste noire arrive en 1347 par les ports de la Méditerranée, comme Marseille.",
+    "worked": "Transmise par les puces des rats, elle se propage le long des routes commerciales. Sa violence provoque peur, désorganisation et chute démographique.",
+    "exercises": [
+     "Comment se propage la peste noire ?",
+     "Quelle part de la population meurt ?",
+     "Pourquoi la guerre de Cent Ans commence-t-elle ?",
+     "Quel est le rôle de Jeanne d’Arc ?",
+     "Comment le pouvoir royal sort-il de la guerre ?"
+    ],
+    "test": [
+     "Quand arrive la peste noire en Europe ?",
+     "Quelle part des Européens tue-t-elle ?",
+     "Quels royaumes s’affrontent pendant la guerre de Cent Ans ?",
+     "En quelle année finit la guerre ?",
+     "Quel roi est aidé par Jeanne d’Arc ?"
+    ],
+    "steps": [
+     "D’abord : Décris les crises.",
+     "Mesure leurs effets.",
+     "Explique comment le royaume en sort."
+    ],
+    "answers": [
+     "en 1347",
+     "environ un tiers",
+     "la France et l’Angleterre",
+     "1453",
+     "Charles VII"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l16": {
+   "fr": {
+    "title": "Méthode : réaliser un croquis de la seigneurie",
+    "theory": "Un croquis simplifie un espace avec des figurés : des aplats de couleur pour les surfaces, des symboles pour les lieux, des lignes pour les limites. On donne un titre et on organise la légende en parties. Pour la seigneurie : la réserve, les tenures, le château, l’église, le moulin, la forêt.",
+    "sample": "Sur le croquis, la réserve du seigneur est en vert foncé et les tenures des paysans en vert clair.",
+    "worked": "Des couleurs proches mais différentes montrent que les deux parties sont des terres cultivées, mais qu’elles n’appartiennent pas aux mêmes personnes.",
+    "exercises": [
+     "Liste les éléments à placer.",
+     "Choisis un figuré pour chaque élément.",
+     "Organise la légende en deux parties.",
+     "Donne un titre au croquis.",
+     "Réalise le croquis."
+    ],
+    "test": [
+     "Quel figuré représente une surface ?",
+     "Que faut-il donner à un croquis ?",
+     "Comment organiser la légende ?",
+     "Comment s’appelle la terre exploitée directement par le seigneur ?",
+     "Comment s’appellent les terres confiées aux paysans ?"
+    ],
+    "steps": [
+     "D’abord : Liste les éléments.",
+     "Choisis les figurés.",
+     "Construis la légende."
+    ],
+    "answers": [
+     "un aplat de couleur",
+     "un titre",
+     "en parties",
+     "la réserve",
+     "les tenures"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l17": {
+   "fr": {
+    "title": "Les grandes découvertes",
+    "theory": "Aux XVe et XVIe siècles, les Européens explorent les océans. Christophe Colomb atteint l’Amérique en 1492 ; Vasco de Gama ouvre la route des Indes par l’Afrique (1498) ; l’expédition de Magellan fait le premier tour du monde (1519–1522). Ces voyages sont permis par la caravelle, la boussole et l’astrolabe.",
+    "sample": "Le 12 octobre 1492, Christophe Colomb débarque aux Bahamas en croyant atteindre les Indes.",
+    "worked": "Il cherchait une route vers l’Asie par l’ouest. Sa découverte d’un « Nouveau Monde » transforme les connaissances et l’économie européennes.",
+    "exercises": [
+     "Trace les voyages de Colomb, Gama et Magellan.",
+     "Pourquoi les Européens cherchent-ils de nouvelles routes ?",
+     "Cite trois instruments de navigation.",
+     "Que croit trouver Colomb ?",
+     "Qu’est-ce qu’un « Nouveau Monde » ?"
+    ],
+    "test": [
+     "En quelle année Colomb atteint-il l’Amérique ?",
+     "Qui ouvre la route des Indes par l’Afrique ?",
+     "Quelle expédition fait le premier tour du monde ?",
+     "Quel navire utilisent les explorateurs ?",
+     "Quel instrument indique le nord ?"
+    ],
+    "steps": [
+     "D’abord : Situe les voyages.",
+     "Explique leurs motivations.",
+     "Identifie les moyens techniques."
+    ],
+    "answers": [
+     "1492",
+     "Vasco de Gama",
+     "celle de Magellan",
+     "la caravelle",
+     "la boussole"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l18": {
+   "fr": {
+    "title": "Le monde au temps de Charles Quint et Soliman le Magnifique",
+    "theory": "Au XVIe siècle, Charles Quint règne sur l’Espagne, une partie de l’Europe et les colonies d’Amérique : « un empire sur lequel le soleil ne se couche jamais ». Soliman le Magnifique (1520–1566) dirige l’Empire ottoman, de Budapest à Bagdad. Les deux empires s’affrontent en Méditerranée et en Europe centrale.",
+    "sample": "En 1529, Soliman assiège Vienne, capitale des Habsbourg, sans parvenir à la prendre.",
+    "worked": "Ce siège montre la puissance ottomane et la rivalité entre deux grands empires. François Ier s’allie même avec Soliman contre Charles Quint.",
+    "exercises": [
+     "Situe les territoires de Charles Quint.",
+     "Décris l’Empire ottoman sous Soliman.",
+     "Pourquoi les deux empires s’affrontent-ils ?",
+     "Que se passe-t-il en 1529 ?",
+     "Pourquoi François Ier s’allie-t-il avec Soliman ?"
+    ],
+    "test": [
+     "Quel empereur règne sur l’Espagne au XVIe siècle ?",
+     "Quel sultan dirige l’Empire ottoman ?",
+     "Quelle ville Soliman assiège-t-il en 1529 ?",
+     "Quel roi de France s’allie aux Ottomans ?",
+     "Quelle est la capitale ottomane ?"
+    ],
+    "steps": [
+     "Situe les deux empires.",
+     "Ensuite : Compare-les.",
+     "Explique leurs rivalités."
+    ],
+    "answers": [
+     "Charles Quint",
+     "Soliman le Magnifique",
+     "Vienne",
+     "François Ier",
+     "Istanbul (Constantinople)"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l19": {
+   "fr": {
+    "title": "La conquête et la colonisation de l’Amérique",
+    "theory": "Les Espagnols conquièrent les empires aztèque (Cortés, 1521) et inca (Pizarro, 1533). Les populations amérindiennes s’effondrent à cause des guerres, du travail forcé et surtout des maladies venues d’Europe. Pour remplacer cette main-d’œuvre, les Européens déportent des Africains réduits en esclavage : c’est la traite atlantique.",
+    "sample": "La population du Mexique passe d’environ 20 millions en 1519 à moins de 2 millions vers 1600.",
+    "worked": "Cet effondrement s’explique d’abord par les épidémies comme la variole, contre lesquelles les Amérindiens n’étaient pas immunisés, mais aussi par la violence de la colonisation.",
+    "exercises": [
+     "Qui conquiert l’Empire aztèque ?",
+     "Pourquoi les Amérindiens meurent-ils en masse ?",
+     "Qu’est-ce que la traite atlantique ?",
+     "Cite deux produits venus d’Amérique.",
+     "Qui défend les Amérindiens, comme Las Casas ?"
+    ],
+    "test": [
+     "Quel empire Cortés conquiert-il ?",
+     "Quel empire Pizarro conquiert-il ?",
+     "Quelle maladie tue beaucoup d’Amérindiens ?",
+     "Qui est déporté pour remplacer la main-d’œuvre ?",
+     "Comment s’appelle ce commerce d’esclaves ?"
+    ],
+    "steps": [
+     "Raconte la conquête.",
+     "Explique ses conséquences.",
+     "Relie-la à la traite."
+    ],
+    "answers": [
+     "l’Empire aztèque",
+     "l’Empire inca",
+     "la variole",
+     "des Africains",
+     "la traite atlantique"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l20": {
+   "fr": {
+    "title": "L’humanisme et la Renaissance",
+    "theory": "Aux XVe et XVIe siècles, les humanistes, comme Érasme, redécouvrent les textes antiques et placent l’homme au centre de leur réflexion. L’imprimerie, mise au point par Gutenberg vers 1450, diffuse rapidement les livres. Les artistes de la Renaissance, comme Léonard de Vinci et Michel-Ange, s’inspirent de l’Antiquité et inventent la perspective.",
+    "sample": "Vers 1455, Gutenberg imprime la Bible avec des caractères mobiles en métal.",
+    "worked": "L’imprimerie permet de produire des livres plus vite et moins cher. Les idées humanistes et religieuses circulent ainsi dans toute l’Europe.",
+    "exercises": [
+     "Qu’est-ce qu’un humaniste ?",
+     "Pourquoi l’imprimerie est-elle une révolution ?",
+     "Cite deux artistes de la Renaissance.",
+     "Qu’est-ce que la perspective ?",
+     "D’où vient le mouvement de la Renaissance ?"
+    ],
+    "test": [
+     "Qui met au point l’imprimerie ?",
+     "Vers quelle date ?",
+     "Quel humaniste hollandais est célèbre ?",
+     "Qui a peint la Joconde ?",
+     "Quel pays est le berceau de la Renaissance ?"
+    ],
+    "steps": [
+     "Définis l’humanisme.",
+     "Explique le rôle de l’imprimerie.",
+     "Pour finir : Analyse une œuvre."
+    ],
+    "answers": [
+     "Gutenberg",
+     "vers 1450",
+     "Érasme",
+     "Léonard de Vinci",
+     "l’Italie"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l21": {
+   "fr": {
+    "title": "Les réformes religieuses",
+    "theory": "Au XVIe siècle, des chrétiens critiquent l’Église catholique. En 1517, le moine Martin Luther dénonce la vente des indulgences ; Jean Calvin diffuse aussi la Réforme. Les protestants pensent que seule la foi sauve et que la Bible est la seule autorité. L’Église catholique réagit au concile de Trente (1545–1563) : c’est la Réforme catholique.",
+    "sample": "En 1517, Luther publie 95 thèses contre la vente des indulgences.",
+    "worked": "Il conteste l’idée qu’on peut acheter le pardon des péchés. Diffusées par l’imprimerie, ses idées divisent la chrétienté occidentale.",
+    "exercises": [
+     "Que reproche Luther à l’Église ?",
+     "Qu’est-ce qu’une indulgence ?",
+     "Cite deux idées protestantes.",
+     "Que décide le concile de Trente ?",
+     "Pourquoi l’imprimerie aide-t-elle la Réforme ?"
+    ],
+    "test": [
+     "Qui lance la Réforme en 1517 ?",
+     "Combien de thèses publie-t-il ?",
+     "Quel réformateur s’installe à Genève ?",
+     "Quel concile organise la Réforme catholique ?",
+     "Les protestants reconnaissent-ils l’autorité du pape ?"
+    ],
+    "steps": [
+     "Identifie les critiques.",
+     "Décris les idées nouvelles.",
+     "Explique la réponse catholique."
+    ],
+    "answers": [
+     "Martin Luther",
+     "95",
+     "Jean Calvin",
+     "le concile de Trente",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l22": {
+   "fr": {
+    "title": "Les guerres de Religion en France",
+    "theory": "En France, catholiques et protestants s’affrontent de 1562 à 1598. Le massacre de la Saint-Barthélemy, le 24 août 1572, fait des milliers de victimes protestantes. Henri IV, protestant devenu catholique, met fin aux guerres par l’édit de Nantes en 1598, qui accorde aux protestants la liberté de culte et des places de sûreté.",
+    "sample": "L’édit de Nantes autorise le culte protestant dans certains lieux et donne aux protestants les mêmes droits civils.",
+    "worked": "C’est un compromis : la religion du roi reste catholique, mais deux religions coexistent. Louis XIV le révoquera en 1685.",
+    "exercises": [
+     "Qui s’affronte pendant les guerres de Religion ?",
+     "Que se passe-t-il le 24 août 1572 ?",
+     "Pourquoi Henri IV se convertit-il ?",
+     "Que prévoit l’édit de Nantes ?",
+     "Qui révoque l’édit de Nantes ?"
+    ],
+    "test": [
+     "En quelle année commencent les guerres de Religion ?",
+     "Quel massacre a lieu en 1572 ?",
+     "Quel roi signe l’édit de Nantes ?",
+     "En quelle année l’édit de Nantes est-il signé ?",
+     "Quand l’édit est-il révoqué ?"
+    ],
+    "steps": [
+     "D’abord : Situe le conflit.",
+     "Explique la violence.",
+     "Analyse la solution trouvée."
+    ],
+    "answers": [
+     "1562",
+     "la Saint-Barthélemy",
+     "Henri IV",
+     "1598",
+     "1685"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l23": {
+   "fr": {
+    "title": "Du prince de la Renaissance au roi absolu",
+    "theory": "Les rois de France renforcent leur pouvoir. François Ier est un prince de la Renaissance, mécène des artistes. Henri IV rétablit la paix. Louis XIII et Richelieu affaiblissent les nobles et les protestants. Louis XIV (1643–1715) exerce une monarchie absolue de droit divin depuis Versailles, où il contrôle la noblesse.",
+    "sample": "Louis XIV déclare vouloir gouverner seul à la mort de Mazarin en 1661.",
+    "worked": "Il ne nomme plus de Premier ministre et décide de tout avec des conseillers choisis. C’est l’affirmation de la monarchie absolue.",
+    "exercises": [
+     "En quoi François Ier est-il un prince de la Renaissance ?",
+     "Quel est le rôle de Richelieu ?",
+     "Explique « monarchie absolue de droit divin ».",
+     "Pourquoi Louis XIV installe-t-il la cour à Versailles ?",
+     "Que se passe-t-il en 1661 ?"
+    ],
+    "test": [
+     "Quel ministre sert Louis XIII ?",
+     "En quelle année Louis XIV décide-t-il de gouverner seul ?",
+     "Où installe-t-il la cour ?",
+     "De qui le roi absolu tient-il son pouvoir ?",
+     "Combien de temps règne Louis XIV ?"
+    ],
+    "steps": [
+     "D’abord : Repère les étapes.",
+     "Décris le pouvoir de chaque roi.",
+     "Explique l’absolutisme."
+    ],
+    "answers": [
+     "Richelieu",
+     "1661",
+     "à Versailles",
+     "de Dieu",
+     "72 ans"
+    ]
+   }
+  },
+  "eu-year-fr-lower-5e-l24": {
+   "fr": {
+    "title": "Révision : la frise de la 5e",
+    "theory": "Les grands repères de la 5e sont : Justinien (VIe siècle), l’Hégire (622), Charlemagne (800), le schisme (1054), la première croisade (1095–1099), la peste noire (1347), la fin de la guerre de Cent Ans (1453), Colomb (1492), la Réforme (1517), l’édit de Nantes (1598), le règne personnel de Louis XIV (1661).",
+    "sample": "On range : Hégire (622) avant Charlemagne (800), puis schisme (1054).",
+    "worked": "On peut regrouper les repères en trois périodes : les mondes en contact, la société féodale, puis les transformations des XVIe–XVIIe siècles.",
+    "exercises": [
+     "Range : Réforme, Hégire, peste noire.",
+     "Associe chaque repère à un thème.",
+     "Écris une phrase par thème.",
+     "Explique un lien entre deux repères.",
+     "Construis la frise de la 5e."
+    ],
+    "test": [
+     "Que se passe-t-il en 622 ?",
+     "Quelle rupture religieuse a lieu en 1054 ?",
+     "En quelle année Luther lance-t-il la Réforme ?",
+     "Quel édit est signé en 1598 ?",
+     "Quelle épidémie frappe l’Europe en 1347 ?"
+    ],
+    "steps": [
+     "Rassemble les repères.",
+     "Range-les dans l’ordre.",
+     "Relie-les aux thèmes."
+    ],
+    "answers": [
+     "l’Hégire",
+     "le schisme",
+     "1517",
+     "l’édit de Nantes",
+     "la peste noire"
+    ]
+   }
+  }
+ }
+}
