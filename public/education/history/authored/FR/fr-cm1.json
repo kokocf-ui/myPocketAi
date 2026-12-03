@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM1",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme d’histoire du cycle 3 (BO n° 31 du 30 juillet 2020), classe de CM1 : Et avant la France ? ; Le temps des rois ; Le temps de la Révolution et de l’Empire",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Histoire · CM1",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Et avant la France ?",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l01",
+    "eu-year-fr-beginner-cm1-l02",
+    "eu-year-fr-beginner-cm1-l03",
+    "eu-year-fr-beginner-cm1-l04",
+    "eu-year-fr-beginner-cm1-l05",
+    "eu-year-fr-beginner-cm1-l06",
+    "eu-year-fr-beginner-cm1-l07",
+    "eu-year-fr-beginner-cm1-l08",
+    "eu-year-fr-beginner-cm1-l09"
+   ]
+  },
+  {
+   "title": "Thème 2 · Le temps des rois",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l10",
+    "eu-year-fr-beginner-cm1-l11",
+    "eu-year-fr-beginner-cm1-l12",
+    "eu-year-fr-beginner-cm1-l13",
+    "eu-year-fr-beginner-cm1-l14",
+    "eu-year-fr-beginner-cm1-l15",
+    "eu-year-fr-beginner-cm1-l16",
+    "eu-year-fr-beginner-cm1-l17"
+   ]
+  },
+  {
+   "title": "Thème 3 · Le temps de la Révolution et de l’Empire",
+   "keys": [
+    "eu-year-fr-beginner-cm1-l18",
+    "eu-year-fr-beginner-cm1-l19",
+    "eu-year-fr-beginner-cm1-l20",
+    "eu-year-fr-beginner-cm1-l21",
+    "eu-year-fr-beginner-cm1-l22",
+    "eu-year-fr-beginner-cm1-l23",
+    "eu-year-fr-beginner-cm1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm1-l01": {
+   "fr": {
+    "title": "Se repérer dans le temps : la frise chronologique",
+    "theory": "L’historien range les événements sur une frise chronologique. On compte les années à partir de la naissance de Jésus-Christ : avant, on écrit « av. J.-C. ». Un siècle dure cent ans ; le XXIe siècle commence en 2001. On découpe l’histoire en grandes périodes : Préhistoire, Antiquité, Moyen Âge, Temps modernes, époque contemporaine.",
+    "sample": "L’an 1515 appartient au XVIe siècle.",
+    "worked": "Pour trouver le siècle, on prend les centaines (15) et on ajoute 1 : 15 + 1 = 16, donc XVIe siècle. L’an 1515 se place à l’époque des Temps modernes.",
+    "exercises": [
+     "Place sur une frise : 52 av. J.-C., 800, 1789.",
+     "Trouve le siècle de l’an 1789.",
+     "Range les cinq grandes périodes dans l’ordre.",
+     "Combien d’années séparent 52 av. J.-C. et l’an 48 ?",
+     "Écris le siècle de ta naissance en chiffres romains."
+    ],
+    "test": [
+     "Combien d’années dure un siècle ?",
+     "Quel siècle pour l’an 800 ?",
+     "Quelle période vient après l’Antiquité ?",
+     "Que signifie « av. J.-C. » ?",
+     "Le XXIe siècle commence en quelle année ?"
+    ],
+    "steps": [
+     "D’abord : Repère l’année.",
+     "Ensuite : Calcule le siècle.",
+     "Place-la dans la bonne période."
+    ],
+    "answers": [
+     "100 ans",
+     "le IXe siècle",
+     "le Moyen Âge",
+     "avant la naissance de Jésus-Christ",
+     "2001"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l02": {
+   "fr": {
+    "title": "Les traces d’une occupation ancienne du territoire",
+    "theory": "Bien avant la France, des hommes vivaient sur le territoire. Les traces de la Préhistoire sont des outils de pierre taillée, des peintures dans les grottes comme Lascaux, et des monuments de pierre comme les menhirs et les dolmens de Carnac. Les archéologues fouillent le sol pour étudier ces traces.",
+    "sample": "La grotte de Lascaux, en Dordogne, contient des peintures d’animaux réalisées il y a environ 18 000 ans.",
+    "worked": "Ces peintures sont une trace du passé : elles nous apprennent que les hommes chassaient des chevaux, des aurochs et des cerfs, et qu’ils savaient fabriquer des couleurs avec des pigments.",
+    "exercises": [
+     "Cite deux types de traces laissées par les hommes préhistoriques.",
+     "Explique le métier d’archéologue.",
+     "Décris une peinture de Lascaux.",
+     "Qu’est-ce qu’un menhir ?",
+     "Cherche un site préhistorique proche de chez toi."
+    ],
+    "test": [
+     "Où se trouve la grotte de Lascaux ?",
+     "Comment s’appelle une grande pierre dressée ?",
+     "Qui fouille le sol pour étudier le passé ?",
+     "Où trouve-t-on de nombreux alignements de menhirs ?",
+     "Les outils préhistoriques sont en quelle matière ?"
+    ],
+    "steps": [
+     "D’abord : Observe la trace.",
+     "Demande-toi qui l’a faite et quand.",
+     "Explique ce qu’elle nous apprend."
+    ],
+    "answers": [
+     "en Dordogne",
+     "un menhir",
+     "l’archéologue",
+     "à Carnac",
+     "en pierre"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l03": {
+   "fr": {
+    "title": "Les Celtes et les Gaulois",
+    "theory": "Vers 800 av. J.-C., les Celtes s’installent dans une grande partie de l’Europe ; les Romains appellent Gaulois ceux qui vivent en Gaule. Ils forment des peuples, vivent surtout de l’agriculture, sont d’habiles artisans (métal, poterie, tonneaux) et ont des villes fortifiées appelées oppidums. Les druides sont leurs prêtres.",
+    "sample": "Bibracte, sur le mont Beuvray, était l’oppidum du peuple des Éduens.",
+    "worked": "Un oppidum est une ville fortifiée sur une hauteur : on y trouvait des artisans, des marchés et des maisons. Bibracte montre que les Gaulois n’étaient pas seulement des guerriers mais aussi des commerçants et des artisans.",
+    "exercises": [
+     "Explique le mot « oppidum ».",
+     "Cite deux métiers des Gaulois.",
+     "Qui étaient les druides ?",
+     "Pourquoi parle-t-on de peuples gaulois au pluriel ?",
+     "Corrige l’idée fausse : « les Gaulois vivaient tous dans la forêt »."
+    ],
+    "test": [
+     "Comment les Romains appellent-ils les Celtes de Gaule ?",
+     "Comment s’appelle une ville fortifiée gauloise ?",
+     "Qui sont les prêtres gaulois ?",
+     "Quel objet en bois les Gaulois savaient-ils fabriquer ?",
+     "Quel oppidum se trouve au mont Beuvray ?"
+    ],
+    "steps": [
+     "Situe les Gaulois dans le temps.",
+     "Décris leur mode de vie.",
+     "Corrige les idées reçues."
+    ],
+    "answers": [
+     "les Gaulois",
+     "un oppidum",
+     "les druides",
+     "des tonneaux",
+     "Bibracte"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l04": {
+   "fr": {
+    "title": "Les Grecs à Marseille",
+    "theory": "Vers 600 av. J.-C., des marins grecs venus de Phocée fondent la ville de Massalia, aujourd’hui Marseille. C’est une colonie, une ville fondée par des Grecs loin de chez eux. Les Grecs commercent avec les Gaulois : ils échangent du vin, de l’huile et des poteries contre des métaux et des produits agricoles.",
+    "sample": "Massalia a été fondée vers 600 av. J.-C. par des Grecs de Phocée.",
+    "worked": "Une colonie grecque est une cité nouvelle reliée à sa ville d’origine. Massalia devient un grand port de commerce qui diffuse en Gaule la vigne, l’olivier et l’écriture grecque.",
+    "exercises": [
+     "Situe Massalia sur une carte.",
+     "Explique ce qu’est une colonie grecque.",
+     "Cite deux produits échangés.",
+     "Que reste-t-il des Grecs à Marseille ?",
+     "Calcule depuis combien d’années Marseille existe."
+    ],
+    "test": [
+     "Quel est le nom grec de Marseille ?",
+     "Vers quelle date Massalia est-elle fondée ?",
+     "D’où viennent ses fondateurs ?",
+     "Quelle plante les Grecs diffusent-ils en Gaule ?",
+     "Massalia est-elle un port ?"
+    ],
+    "steps": [
+     "Repère le lieu et la date.",
+     "Explique qui sont les fondateurs.",
+     "Décris les échanges."
+    ],
+    "answers": [
+     "Massalia",
+     "vers 600 av. J.-C.",
+     "de Phocée",
+     "la vigne (ou l’olivier)",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l05": {
+   "fr": {
+    "title": "La conquête romaine de la Gaule",
+    "theory": "Entre 58 et 51 av. J.-C., le général romain Jules César conquiert la Gaule. Le chef arverne Vercingétorix rassemble des peuples gaulois et remporte une victoire à Gergovie, mais il est vaincu au siège d’Alésia en 52 av. J.-C. La Gaule devient une province de l’Empire romain.",
+    "sample": "En 52 av. J.-C., Vercingétorix se rend à César après le siège d’Alésia.",
+    "worked": "César entoure Alésia de fortifications pour affamer les Gaulois. L’armée de secours gauloise échoue. Vercingétorix se rend : c’est la fin de la résistance gauloise organisée.",
+    "exercises": [
+     "Raconte le siège d’Alésia en trois phrases.",
+     "Qui était Vercingétorix ?",
+     "Pourquoi César a-t-il écrit « La Guerre des Gaules » ?",
+     "Place 58 et 52 av. J.-C. sur une frise.",
+     "Compare les armées romaine et gauloise."
+    ],
+    "test": [
+     "Quel général romain conquiert la Gaule ?",
+     "En quelle année a lieu le siège d’Alésia ?",
+     "Où Vercingétorix remporte-t-il une victoire ?",
+     "De quel peuple est Vercingétorix ?",
+     "Que devient la Gaule après la conquête ?"
+    ],
+    "steps": [
+     "Situe la conquête dans le temps.",
+     "Présente les deux chefs.",
+     "Explique le résultat."
+    ],
+    "answers": [
+     "Jules César",
+     "52 av. J.-C.",
+     "à Gergovie",
+     "des Arvernes",
+     "une province romaine"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l06": {
+   "fr": {
+    "title": "La Gaule romaine : villes et héritages",
+    "theory": "Après la conquête, la Gaule se romanise : on construit des villes avec un forum, des temples, des thermes, des amphithéâtres et des aqueducs. Les Gaulois adoptent le latin, le droit romain et de nouveaux dieux. On parle de civilisation gallo-romaine. Le christianisme se diffuse peu à peu.",
+    "sample": "Le pont du Gard est un aqueduc romain qui apportait l’eau à Nîmes.",
+    "worked": "Un aqueduc transporte l’eau par une légère pente. Le pont du Gard montre la technique des ingénieurs romains et l’importance de l’eau pour les thermes et les fontaines des villes.",
+    "exercises": [
+     "Cite trois monuments d’une ville gallo-romaine.",
+     "Explique le mot « romanisation ».",
+     "À quoi servaient les thermes ?",
+     "Quel mot français vient du latin ?",
+     "Décris le pont du Gard."
+    ],
+    "test": [
+     "Quelle langue les Gallo-Romains adoptent-ils ?",
+     "À quoi sert un aqueduc ?",
+     "Quel monument accueille les combats de gladiateurs ?",
+     "Quelle ville le pont du Gard alimentait-il ?",
+     "Comment appelle-t-on la civilisation née du mélange gaulois et romain ?"
+    ],
+    "steps": [
+     "Observe un monument.",
+     "Identifie sa fonction.",
+     "Relie-le à l’héritage romain."
+    ],
+    "answers": [
+     "le latin",
+     "à transporter l’eau",
+     "l’amphithéâtre",
+     "Nîmes",
+     "gallo-romaine"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l07": {
+   "fr": {
+    "title": "Les grands déplacements de population (IVe–Xe siècle)",
+    "theory": "À partir du IVe siècle, des peuples venus de l’Est entrent dans l’Empire romain : les Francs, les Wisigoths, les Burgondes. L’Empire romain d’Occident disparaît en 476. Plus tard, les Vikings venus du Nord attaquent les côtes et s’installent en Normandie au Xe siècle.",
+    "sample": "En 911, le chef viking Rollon reçoit du roi une partie de la Normandie.",
+    "worked": "Les Vikings pillaient les régions côtières. En leur donnant un territoire, le roi Charles le Simple les transforme en défenseurs du royaume : la Normandie tire son nom de ces « hommes du Nord ».",
+    "exercises": [
+     "Cite trois peuples entrés dans l’Empire romain.",
+     "Que se passe-t-il en 476 ?",
+     "Explique l’origine du nom « Normandie ».",
+     "Place 476 et 911 sur une frise.",
+     "Pourquoi parle-t-on de déplacements plutôt que d’invasions ?"
+    ],
+    "test": [
+     "En quelle année disparaît l’Empire romain d’Occident ?",
+     "Quel peuple donne son nom à la France ?",
+     "D’où viennent les Vikings ?",
+     "Quel chef viking reçoit la Normandie ?",
+     "En quelle année ?"
+    ],
+    "steps": [
+     "Identifie les peuples.",
+     "Situe-les dans le temps.",
+     "Explique les conséquences."
+    ],
+    "answers": [
+     "476",
+     "les Francs",
+     "du nord de l’Europe (Scandinavie)",
+     "Rollon",
+     "911"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l08": {
+   "fr": {
+    "title": "Clovis, roi des Francs",
+    "theory": "Clovis devient roi des Francs vers 481. Il agrandit son royaume par des guerres, notamment contre les Wisigoths à Vouillé en 507. Il se fait baptiser à Reims, ce qui lui assure le soutien des évêques et de la population chrétienne. Sa dynastie est celle des Mérovingiens. Il choisit Paris comme capitale.",
+    "sample": "Le baptême de Clovis à Reims, vers 496–499, est un événement important.",
+    "worked": "En devenant chrétien comme les Gallo-Romains, Clovis gagne l’appui de l’Église. C’est pourquoi, plus tard, les rois de France seront sacrés à Reims.",
+    "exercises": [
+     "Raconte le baptême de Clovis.",
+     "Pourquoi ce baptême est-il important ?",
+     "Situe la bataille de Vouillé.",
+     "Que signifie « dynastie mérovingienne » ?",
+     "Quelle ville Clovis choisit-il comme capitale ?"
+    ],
+    "test": [
+     "De quel peuple Clovis est-il roi ?",
+     "Dans quelle ville est-il baptisé ?",
+     "Comment s’appelle sa dynastie ?",
+     "Contre qui combat-il à Vouillé ?",
+     "Quelle est sa capitale ?"
+    ],
+    "steps": [
+     "Présente le personnage.",
+     "Raconte l’événement clé.",
+     "Explique ses conséquences."
+    ],
+    "answers": [
+     "des Francs",
+     "Reims",
+     "les Mérovingiens",
+     "les Wisigoths",
+     "Paris"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l09": {
+   "fr": {
+    "title": "Charlemagne et l’Empire carolingien",
+    "theory": "Charlemagne, de la dynastie des Carolingiens, devient roi des Francs en 768. Par la guerre, il construit un vaste empire. Le jour de Noël de l’an 800, il est couronné empereur à Rome par le pape. Il gouverne grâce aux comtes et aux missi dominici et développe les écoles et la copie des livres.",
+    "sample": "Le 25 décembre 800, Charlemagne est couronné empereur d’Occident à Rome.",
+    "worked": "Ce couronnement par le pape montre l’alliance entre le roi et l’Église et fait de Charlemagne le continuateur des empereurs romains d’Occident.",
+    "exercises": [
+     "Raconte le couronnement de l’an 800.",
+     "Qui sont les missi dominici ?",
+     "Pourquoi Charlemagne favorise-t-il les écoles ?",
+     "Situe la capitale Aix-la-Chapelle.",
+     "Que devient l’empire après sa mort ?"
+    ],
+    "test": [
+     "À quelle dynastie appartient Charlemagne ?",
+     "En quelle année est-il couronné empereur ?",
+     "Par qui est-il couronné ?",
+     "Comment s’appellent ses envoyés ?",
+     "Quelle est la capitale de Charlemagne ?"
+    ],
+    "steps": [
+     "D’abord : Situe le règne.",
+     "Décris comment il gouverne.",
+     "Explique son héritage."
+    ],
+    "answers": [
+     "les Carolingiens",
+     "800",
+     "par le pape",
+     "les missi dominici",
+     "Aix-la-Chapelle"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l10": {
+   "fr": {
+    "title": "Hugues Capet et le royaume capétien",
+    "theory": "En 987, Hugues Capet est élu roi par les grands seigneurs : c’est le début de la dynastie des Capétiens. Au début, le roi contrôle un petit territoire autour de Paris et d’Orléans, le domaine royal. Les seigneurs sont puissants. Peu à peu, les rois agrandissent leur domaine et renforcent leur pouvoir.",
+    "sample": "En 987, Hugues Capet devient roi ; ses descendants régneront pendant des siècles.",
+    "worked": "Le roi est sacré à Reims, ce qui lui donne un caractère religieux. En faisant sacrer leur fils de leur vivant, les premiers Capétiens assurent la succession dans leur famille.",
+    "exercises": [
+     "Explique ce qu’est le domaine royal.",
+     "Pourquoi le sacre est-il important ?",
+     "Place 987 sur une frise.",
+     "Compare le domaine royal en 987 et en 1328 sur une carte.",
+     "Qui sont les seigneurs ?"
+    ],
+    "test": [
+     "En quelle année Hugues Capet devient-il roi ?",
+     "Quelle dynastie fonde Hugues Capet ?",
+     "Où les rois sont-ils sacrés ?",
+     "Comment s’appelle le territoire contrôlé par le roi ?",
+     "Le domaine royal est-il grand en 987 ?"
+    ],
+    "steps": [
+     "D’abord : Situe l’événement.",
+     "Décris le pouvoir du roi.",
+     "Explique son évolution."
+    ],
+    "answers": [
+     "987",
+     "les Capétiens",
+     "à Reims",
+     "le domaine royal",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l11": {
+   "fr": {
+    "title": "La société féodale : seigneurs et paysans",
+    "theory": "Au Moyen Âge, la société est organisée autour de la seigneurie. Le seigneur vit dans un château fort, protège les paysans et rend la justice. Les paysans cultivent les terres et paient des redevances, comme la corvée. Les seigneurs sont liés entre eux : le vassal jure fidélité à son suzerain lors de la cérémonie de l’hommage.",
+    "sample": "Lors de l’hommage, le vassal s’agenouille et met ses mains dans celles de son seigneur.",
+    "worked": "En échange de sa fidélité et de son aide militaire, le vassal reçoit un fief, souvent une terre. Ces liens de personne à personne forment la féodalité.",
+    "exercises": [
+     "Décris un château fort.",
+     "Explique la corvée.",
+     "Raconte la cérémonie de l’hommage.",
+     "Qu’est-ce qu’un fief ?",
+     "Cite les trois ordres de la société médiévale."
+    ],
+    "test": [
+     "Où vit le seigneur ?",
+     "Comment s’appelle le travail gratuit dû au seigneur ?",
+     "Que reçoit le vassal ?",
+     "Comment s’appelle la cérémonie de fidélité ?",
+     "Qui cultive les terres ?"
+    ],
+    "steps": [
+     "Identifie les acteurs.",
+     "Décris leurs relations.",
+     "Pour finir : Explique l’échange."
+    ],
+    "answers": [
+     "dans un château fort",
+     "la corvée",
+     "un fief",
+     "l’hommage",
+     "les paysans"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l12": {
+   "fr": {
+    "title": "Louis IX, le « roi chrétien »",
+    "theory": "Louis IX, appelé Saint Louis, règne au XIIIe siècle (1226–1270). Roi très croyant, il fait construire la Sainte-Chapelle à Paris et part en croisade. Il veut être un roi juste : il rend la justice et crée une monnaie royale. Il est canonisé, c’est-à-dire reconnu saint par l’Église, en 1297.",
+    "sample": "La tradition montre Saint Louis rendant la justice sous un chêne à Vincennes.",
+    "worked": "Cette image, racontée par Joinville, présente un roi proche de ses sujets et juste. Elle renforce l’idée que le roi est le premier justicier du royaume.",
+    "exercises": [
+     "Pourquoi Louis IX est-il appelé Saint Louis ?",
+     "Que fait-il construire à Paris ?",
+     "Explique ce qu’est une croisade.",
+     "Pourquoi la justice royale est-elle importante ?",
+     "Place son règne sur une frise."
+    ],
+    "test": [
+     "À quel siècle règne Louis IX ?",
+     "Quel monument fait-il construire à Paris ?",
+     "Comment l’appelle-t-on ?",
+     "Sous quel arbre rend-il la justice selon la tradition ?",
+     "En quelle année est-il canonisé ?"
+    ],
+    "steps": [
+     "D’abord : Situe le règne.",
+     "Ensuite : Décris ses actions.",
+     "Pour finir : Explique son image."
+    ],
+    "answers": [
+     "au XIIIe siècle",
+     "la Sainte-Chapelle",
+     "Saint Louis",
+     "un chêne",
+     "1297"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l13": {
+   "fr": {
+    "title": "La vie dans les villes au Moyen Âge",
+    "theory": "À partir du XIe siècle, les villes grandissent. Les marchands et les artisans s’y installent ; ils s’organisent en métiers. Les bourgeois obtiennent des chartes de franchise qui leur donnent des libertés. On construit de grandes cathédrales gothiques, comme Notre-Dame de Paris ou Chartres.",
+    "sample": "La cathédrale de Chartres, reconstruite au XIIIe siècle, est célèbre pour ses vitraux.",
+    "worked": "Les vitraux racontent des scènes de la Bible pour les fidèles qui ne savaient pas lire. La construction a demandé des dizaines d’années de travail aux artisans de la ville.",
+    "exercises": [
+     "Explique le mot « bourgeois ».",
+     "Qu’est-ce qu’une charte de franchise ?",
+     "Décris une cathédrale gothique.",
+     "Cite trois métiers du Moyen Âge.",
+     "Pourquoi les villes grandissent-elles ?"
+    ],
+    "test": [
+     "Comment appelle-t-on les habitants des villes au Moyen Âge ?",
+     "Quel style d’architecture ont les cathédrales du XIIIe siècle ?",
+     "Quelle cathédrale est célèbre pour ses vitraux ?",
+     "Que racontent les vitraux ?",
+     "Les artisans s’organisent en quoi ?"
+    ],
+    "steps": [
+     "D’abord : Décris la ville.",
+     "Identifie ses habitants.",
+     "Explique les changements."
+    ],
+    "answers": [
+     "les bourgeois",
+     "gothique",
+     "Chartres",
+     "des scènes de la Bible",
+     "en métiers"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l14": {
+   "fr": {
+    "title": "La guerre de Cent Ans et Jeanne d’Arc",
+    "theory": "De 1337 à 1453, les rois de France et d’Angleterre s’affrontent : c’est la guerre de Cent Ans. Jeanne d’Arc, jeune paysanne, aide le roi Charles VII : elle délivre Orléans en 1429 et le conduit à Reims pour son sacre. Capturée, elle est brûlée à Rouen en 1431. La guerre se termine par la victoire française.",
+    "sample": "En 1429, Jeanne d’Arc délivre Orléans assiégée par les Anglais.",
+    "worked": "Cette victoire redonne confiance aux partisans de Charles VII. Le sacre à Reims fait de lui le roi légitime aux yeux des Français.",
+    "exercises": [
+     "Explique pourquoi la guerre s’appelle « de Cent Ans ».",
+     "Raconte le rôle de Jeanne d’Arc.",
+     "Place 1337, 1429 et 1453 sur une frise.",
+     "Pourquoi le sacre de Charles VII est-il important ?",
+     "Où Jeanne d’Arc est-elle jugée ?"
+    ],
+    "test": [
+     "Quels royaumes s’affrontent ?",
+     "Quelle ville Jeanne d’Arc délivre-t-elle ?",
+     "Quel roi fait-elle sacrer ?",
+     "Où meurt-elle ?",
+     "En quelle année finit la guerre ?"
+    ],
+    "steps": [
+     "D’abord : Situe le conflit.",
+     "Présente Jeanne d’Arc.",
+     "Pour finir : Explique l’issue."
+    ],
+    "answers": [
+     "la France et l’Angleterre",
+     "Orléans",
+     "Charles VII",
+     "à Rouen",
+     "1453"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l15": {
+   "fr": {
+    "title": "François Ier et la Renaissance",
+    "theory": "François Ier règne de 1515 à 1547. Il remporte la bataille de Marignan en 1515. Il protège les artistes et les savants : il invite Léonard de Vinci en France et fait construire des châteaux comme Chambord. En 1539, l’ordonnance de Villers-Cotterêts impose le français dans les actes officiels.",
+    "sample": "L’ordonnance de Villers-Cotterêts (1539) oblige à rédiger les actes de justice en français.",
+    "worked": "Avant, beaucoup d’actes étaient en latin. Cette décision fait du français la langue de l’administration et renforce l’unité du royaume.",
+    "exercises": [
+     "Explique le mot « Renaissance ».",
+     "Qui est Léonard de Vinci ?",
+     "Décris le château de Chambord.",
+     "Pourquoi l’ordonnance de 1539 est-elle importante ?",
+     "Place 1515 sur une frise."
+    ],
+    "test": [
+     "En quelle année François Ier gagne-t-il à Marignan ?",
+     "Quel artiste italien invite-t-il ?",
+     "Quel château fait-il construire ?",
+     "Quelle langue l’ordonnance de 1539 impose-t-elle ?",
+     "Quel mouvement artistique protège-t-il ?"
+    ],
+    "steps": [
+     "D’abord : Situe le règne.",
+     "Décris son action culturelle.",
+     "Explique son héritage."
+    ],
+    "answers": [
+     "1515",
+     "Léonard de Vinci",
+     "Chambord",
+     "le français",
+     "la Renaissance"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l16": {
+   "fr": {
+    "title": "Henri IV et l’édit de Nantes",
+    "theory": "Au XVIe siècle, catholiques et protestants s’affrontent dans les guerres de Religion ; en 1572, le massacre de la Saint-Barthélemy fait des milliers de morts. Henri IV, d’abord protestant, devient catholique pour être accepté comme roi. En 1598, il signe l’édit de Nantes, qui accorde aux protestants la liberté de culte dans certains lieux.",
+    "sample": "L’édit de Nantes (1598) met fin aux guerres de Religion.",
+    "worked": "L’édit reconnaît deux religions dans le royaume : c’est un exemple de tolérance. Henri IV est pourtant assassiné en 1610 par Ravaillac.",
+    "exercises": [
+     "Qui s’oppose pendant les guerres de Religion ?",
+     "Raconte la Saint-Barthélemy.",
+     "Explique l’édit de Nantes.",
+     "Pourquoi Henri IV change-t-il de religion ?",
+     "Comment meurt Henri IV ?"
+    ],
+    "test": [
+     "Quelles religions s’opposent ?",
+     "En quelle année est signé l’édit de Nantes ?",
+     "Quel massacre a lieu en 1572 ?",
+     "Quel roi signe l’édit ?",
+     "Qui assassine Henri IV ?"
+    ],
+    "steps": [
+     "Présente le conflit.",
+     "Explique la décision du roi.",
+     "Évalue son importance."
+    ],
+    "answers": [
+     "les catholiques et les protestants",
+     "1598",
+     "la Saint-Barthélemy",
+     "Henri IV",
+     "Ravaillac"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l17": {
+   "fr": {
+    "title": "Louis XIV, le Roi-Soleil à Versailles",
+    "theory": "Louis XIV règne de 1643 à 1715. Il exerce une monarchie absolue : il décide seul et pense tenir son pouvoir de Dieu. Il installe la cour au château de Versailles, où les nobles vivent sous son contrôle. Il choisit le soleil comme symbole. Il mène de nombreuses guerres et révoque l’édit de Nantes en 1685.",
+    "sample": "À Versailles, la journée du roi est réglée par l’étiquette, du lever au coucher.",
+    "worked": "Les nobles se disputent l’honneur d’assister au lever du roi. Ainsi, Louis XIV les occupe à la cour et les éloigne de toute révolte.",
+    "exercises": [
+     "Explique « monarchie absolue ».",
+     "Pourquoi Louis XIV choisit-il le soleil comme symbole ?",
+     "Décris la vie à la cour de Versailles.",
+     "Que se passe-t-il en 1685 ?",
+     "Pourquoi garde-t-il les nobles près de lui ?"
+    ],
+    "test": [
+     "Comment surnomme-t-on Louis XIV ?",
+     "Où installe-t-il la cour ?",
+     "De qui pense-t-il tenir son pouvoir ?",
+     "Quel édit révoque-t-il en 1685 ?",
+     "En quelle année meurt-il ?"
+    ],
+    "steps": [
+     "D’abord : Situe le règne.",
+     "Ensuite : Décris son pouvoir.",
+     "Explique le rôle de Versailles."
+    ],
+    "answers": [
+     "le Roi-Soleil",
+     "à Versailles",
+     "de Dieu",
+     "l’édit de Nantes",
+     "1715"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l18": {
+   "fr": {
+    "title": "La France à la veille de la Révolution",
+    "theory": "En 1789, la société est divisée en trois ordres : le clergé, la noblesse et le tiers état. Le clergé et la noblesse ont des privilèges, par exemple ils paient peu d’impôts. Le tiers état, qui représente presque toute la population, paie la plupart des impôts. Le royaume connaît une grave crise financière.",
+    "sample": "Une caricature de 1789 montre un paysan portant sur son dos un noble et un membre du clergé.",
+    "worked": "Ce dessin dénonce l’injustice : le tiers état travaille et paie pour les deux ordres privilégiés. Il exprime le mécontentement qui mène à la Révolution.",
+    "exercises": [
+     "Cite les trois ordres.",
+     "Qu’est-ce qu’un privilège ?",
+     "Décris la caricature du paysan.",
+     "Pourquoi le roi manque-t-il d’argent ?",
+     "Quel ordre est le plus nombreux ?"
+    ],
+    "test": [
+     "Combien d’ordres compte la société ?",
+     "Quel ordre paie le plus d’impôts ?",
+     "Comment s’appellent les avantages des nobles ?",
+     "Quel roi règne en 1789 ?",
+     "Le royaume a-t-il des problèmes d’argent ?"
+    ],
+    "steps": [
+     "Identifie les ordres.",
+     "Compare leurs droits.",
+     "Explique le mécontentement."
+    ],
+    "answers": [
+     "trois",
+     "le tiers état",
+     "des privilèges",
+     "Louis XVI",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l19": {
+   "fr": {
+    "title": "1789 : la prise de la Bastille et les droits de l’homme",
+    "theory": "En mai 1789, Louis XVI réunit les états généraux. Les députés du tiers état se proclament Assemblée nationale. Le 14 juillet 1789, les Parisiens prennent la Bastille, une prison symbole du pouvoir du roi. Le 4 août, les privilèges sont abolis. Le 26 août, la Déclaration des droits de l’homme et du citoyen affirme la liberté et l’égalité.",
+    "sample": "« Les hommes naissent et demeurent libres et égaux en droits. » (article 1)",
+    "worked": "Cet article met fin à la société d’ordres : tous les citoyens ont les mêmes droits. C’est un principe fondamental de la République d’aujourd’hui.",
+    "exercises": [
+     "Raconte le 14 juillet 1789.",
+     "Pourquoi la Bastille est-elle un symbole ?",
+     "Que décide l’Assemblée le 4 août ?",
+     "Explique l’article 1 de la Déclaration.",
+     "Pourquoi le 14 juillet est-il fête nationale ?"
+    ],
+    "test": [
+     "Quel jour la Bastille est-elle prise ?",
+     "Que sont abolis le 4 août 1789 ?",
+     "Quel texte est adopté le 26 août 1789 ?",
+     "Qui se proclame Assemblée nationale ?",
+     "Quelle est la fête nationale française ?"
+    ],
+    "steps": [
+     "D’abord : Situe les dates.",
+     "Raconte les événements.",
+     "Explique les principes nouveaux."
+    ],
+    "answers": [
+     "le 14 juillet 1789",
+     "les privilèges",
+     "la Déclaration des droits de l’homme et du citoyen",
+     "les députés du tiers état",
+     "le 14 juillet"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l20": {
+   "fr": {
+    "title": "De la monarchie à la République",
+    "theory": "D’abord, la Révolution garde le roi avec une Constitution (1791). Mais Louis XVI tente de fuir en 1791 et est arrêté à Varennes. La guerre éclate contre les rois étrangers. En septembre 1792, la monarchie est abolie et la République est proclamée. Louis XVI est jugé et guillotiné en janvier 1793.",
+    "sample": "Le 21 septembre 1792, la royauté est abolie ; la Ire République commence.",
+    "worked": "La fuite à Varennes fait perdre au roi la confiance du peuple. La République devient le nouveau régime, avec des symboles comme la devise « Liberté, Égalité, Fraternité ».",
+    "exercises": [
+     "Raconte la fuite à Varennes.",
+     "Pourquoi la monarchie est-elle abolie ?",
+     "Que se passe-t-il en janvier 1793 ?",
+     "Cite deux symboles de la République.",
+     "Place 1789, 1792 et 1793 sur une frise."
+    ],
+    "test": [
+     "Où Louis XVI est-il arrêté ?",
+     "En quelle année la République est-elle proclamée ?",
+     "Comment meurt Louis XVI ?",
+     "Quelle est la devise républicaine ?",
+     "Comment s’appelle le chant national né en 1792 ?"
+    ],
+    "steps": [
+     "Situe les événements.",
+     "Explique la rupture.",
+     "Cite les symboles nouveaux."
+    ],
+    "answers": [
+     "à Varennes",
+     "1792",
+     "guillotiné",
+     "Liberté, Égalité, Fraternité",
+     "La Marseillaise"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l21": {
+   "fr": {
+    "title": "La Terreur et la fin de la Révolution",
+    "theory": "En 1793–1794, menacée par la guerre et des révoltes, la République est dirigée par le Comité de salut public, avec Robespierre. C’est la Terreur : les suspects sont arrêtés et beaucoup sont guillotinés. Robespierre est exécuté en juillet 1794. La Révolution cherche ensuite la stabilité, que Napoléon Bonaparte va imposer.",
+    "sample": "La loi des suspects (1793) permet d’arrêter toute personne jugée ennemie de la Révolution.",
+    "worked": "Cette loi montre que la Terreur a limité les libertés au nom de la défense de la République. Elle explique la peur et le grand nombre d’exécutions.",
+    "exercises": [
+     "Qui dirige la République pendant la Terreur ?",
+     "Pourquoi parle-t-on de Terreur ?",
+     "Que se passe-t-il en juillet 1794 ?",
+     "Explique la loi des suspects.",
+     "La Terreur respecte-t-elle les droits de l’homme ?"
+    ],
+    "test": [
+     "Quel comité dirige pendant la Terreur ?",
+     "Quel révolutionnaire le domine ?",
+     "Avec quel instrument exécute-t-on ?",
+     "En quelle année Robespierre meurt-il ?",
+     "La Terreur limite-t-elle les libertés ?"
+    ],
+    "steps": [
+     "Identifie les dirigeants.",
+     "Décris leurs moyens.",
+     "Évalue les conséquences."
+    ],
+    "answers": [
+     "le Comité de salut public",
+     "Robespierre",
+     "la guillotine",
+     "1794",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l22": {
+   "fr": {
+    "title": "Napoléon Bonaparte, du général à l’Empereur",
+    "theory": "Napoléon Bonaparte est un général victorieux. En 1799, il prend le pouvoir par un coup d’État et devient Premier consul. En 1804, il se fait sacrer empereur à Notre-Dame de Paris. Il conquiert une grande partie de l’Europe, mais il est vaincu à Waterloo en 1815 et exilé à Sainte-Hélène.",
+    "sample": "Le 2 décembre 1804, Napoléon se couronne lui-même empereur à Notre-Dame.",
+    "worked": "En plaçant lui-même la couronne sur sa tête devant le pape, Napoléon montre qu’il ne doit son pouvoir qu’à lui-même. Le tableau de David représente cette cérémonie.",
+    "exercises": [
+     "Raconte la prise de pouvoir de 1799.",
+     "Décris le sacre de 1804.",
+     "Cite deux victoires de Napoléon.",
+     "Que se passe-t-il à Waterloo ?",
+     "Où Napoléon meurt-il ?"
+    ],
+    "test": [
+     "En quelle année Napoléon prend-il le pouvoir ?",
+     "Quel titre prend-il en 1804 ?",
+     "Où est-il sacré ?",
+     "Où est-il vaincu en 1815 ?",
+     "Sur quelle île est-il exilé à la fin ?"
+    ],
+    "steps": [
+     "D’abord : Situe les étapes.",
+     "Ensuite : Décris son pouvoir.",
+     "Pour finir : Explique sa chute."
+    ],
+    "answers": [
+     "1799",
+     "empereur",
+     "à Notre-Dame de Paris",
+     "à Waterloo",
+     "Sainte-Hélène"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l23": {
+   "fr": {
+    "title": "Les héritages de Napoléon",
+    "theory": "Napoléon organise durablement la France. Le Code civil (1804) fixe les règles de la vie quotidienne : égalité devant la loi, propriété, famille. Il crée les préfets dans chaque département, les lycées, la Banque de France et la Légion d’honneur. Beaucoup de ces institutions existent encore.",
+    "sample": "Le Code civil de 1804 affirme l’égalité de tous les Français devant la loi.",
+    "worked": "Il conserve un acquis de la Révolution, mais donne peu de droits aux femmes, soumises à leur mari. On voit qu’un héritage peut être à la fois durable et inégal.",
+    "exercises": [
+     "Qu’est-ce que le Code civil ?",
+     "À quoi sert un préfet ?",
+     "Cite trois créations de Napoléon qui existent encore.",
+     "Le Code civil est-il égal pour les femmes ?",
+     "Qu’est-ce que la Légion d’honneur ?"
+    ],
+    "test": [
+     "En quelle année est publié le Code civil ?",
+     "Qui représente l’État dans chaque département ?",
+     "Quel établissement scolaire Napoléon crée-t-il ?",
+     "Quelle décoration crée-t-il ?",
+     "Le Code civil donne-t-il les mêmes droits aux femmes ?"
+    ],
+    "steps": [
+     "Liste les créations.",
+     "Ensuite : Explique leur rôle.",
+     "Évalue leur héritage."
+    ],
+    "answers": [
+     "1804",
+     "le préfet",
+     "le lycée",
+     "la Légion d’honneur",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm1-l24": {
+   "fr": {
+    "title": "Révision : la frise du CM1",
+    "theory": "Pour réviser, on relie les grands personnages et les grandes dates de l’année : Vercingétorix (52 av. J.-C.), Clovis (vers 500), Charlemagne (800), Hugues Capet (987), Saint Louis (XIIIe siècle), Jeanne d’Arc (1429), François Ier (1515), Henri IV (1598), Louis XIV (1643–1715), la Révolution (1789) et Napoléon (1804).",
+    "sample": "On classe : Charlemagne (800) avant Hugues Capet (987) et après Clovis (vers 500).",
+    "worked": "Pour ranger des personnages, on compare leurs dates. Plus le nombre est petit, plus l’événement est ancien ; pour les dates avant J.-C., c’est l’inverse.",
+    "exercises": [
+     "Range dans l’ordre : Louis XIV, Clovis, Napoléon.",
+     "Associe chaque date à un événement : 1429, 1598, 1789.",
+     "Écris une phrase sur chaque thème de l’année.",
+     "Quel personnage préfères-tu ? Explique.",
+     "Construis ta propre frise de l’année."
+    ],
+    "test": [
+     "Qui est couronné empereur en 800 ?",
+     "Qui délivre Orléans en 1429 ?",
+     "Qui signe l’édit de Nantes ?",
+     "En quelle année commence la Révolution ?",
+     "Qui est sacré empereur en 1804 ?"
+    ],
+    "steps": [
+     "Rassemble les dates.",
+     "Range-les dans l’ordre.",
+     "Associe chaque date à un personnage."
+    ],
+    "answers": [
+     "Charlemagne",
+     "Jeanne d’Arc",
+     "Henri IV",
+     "1789",
+     "Napoléon"
+    ]
+   }
+  }
+ }
+}

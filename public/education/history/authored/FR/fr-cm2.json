@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "beginner",
+ "grade": "CM2",
+ "version": "",
+ "source": "https://www.education.gouv.fr/bo/20/Hebdo31/MENE2018714A.htm",
+ "sourceTitle": "Programme d’histoire du cycle 3 (BO n° 31 du 30 juillet 2020), classe de CM2 : Le temps de la République ; L’âge industriel en France ; La France, des guerres mondiales à l’Union européenne",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Histoire · CM2",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Thème 1 · Le temps de la République",
+   "keys": [
+    "eu-year-fr-beginner-cm2-l01",
+    "eu-year-fr-beginner-cm2-l02",
+    "eu-year-fr-beginner-cm2-l03",
+    "eu-year-fr-beginner-cm2-l04",
+    "eu-year-fr-beginner-cm2-l05",
+    "eu-year-fr-beginner-cm2-l06",
+    "eu-year-fr-beginner-cm2-l07",
+    "eu-year-fr-beginner-cm2-l08",
+    "eu-year-fr-beginner-cm2-l09"
+   ]
+  },
+  {
+   "title": "Thème 2 · L’âge industriel en France",
+   "keys": [
+    "eu-year-fr-beginner-cm2-l10",
+    "eu-year-fr-beginner-cm2-l11",
+    "eu-year-fr-beginner-cm2-l12",
+    "eu-year-fr-beginner-cm2-l13",
+    "eu-year-fr-beginner-cm2-l14",
+    "eu-year-fr-beginner-cm2-l15",
+    "eu-year-fr-beginner-cm2-l16"
+   ]
+  },
+  {
+   "title": "Thème 3 · La France, des guerres mondiales à l’Union européenne",
+   "keys": [
+    "eu-year-fr-beginner-cm2-l17",
+    "eu-year-fr-beginner-cm2-l18",
+    "eu-year-fr-beginner-cm2-l19",
+    "eu-year-fr-beginner-cm2-l20",
+    "eu-year-fr-beginner-cm2-l21",
+    "eu-year-fr-beginner-cm2-l22",
+    "eu-year-fr-beginner-cm2-l23",
+    "eu-year-fr-beginner-cm2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-beginner-cm2-l01": {
+   "fr": {
+    "title": "Le XIXe siècle : des régimes successifs",
+    "theory": "Après Napoléon, la France change souvent de régime politique : la monarchie revient (Restauration, puis monarchie de Juillet), la IIe République est proclamée en 1848, puis Napoléon III fonde le Second Empire en 1852. Après la défaite contre la Prusse en 1870, la IIIe République est proclamée le 4 septembre 1870.",
+    "sample": "Entre 1815 et 1870, la France connaît monarchies, république et empire.",
+    "worked": "Cette succession montre que la République a eu du mal à s’installer. Elle ne devient durable qu’avec la IIIe République, à partir de 1870.",
+    "exercises": [
+     "Range dans l’ordre : Second Empire, IIIe République, Restauration.",
+     "Que se passe-t-il le 4 septembre 1870 ?",
+     "Qui est Napoléon III ?",
+     "Pourquoi la France change-t-elle souvent de régime ?",
+     "Place 1848, 1852 et 1870 sur une frise."
+    ],
+    "test": [
+     "En quelle année est proclamée la IIe République ?",
+     "Qui fonde le Second Empire ?",
+     "Contre quel pays la France perd-elle en 1870 ?",
+     "Quelle République est proclamée en 1870 ?",
+     "La monarchie revient-elle après Napoléon Ier ?"
+    ],
+    "steps": [
+     "Repère chaque régime.",
+     "Range-les dans l’ordre.",
+     "Explique ce qui change."
+    ],
+    "answers": [
+     "1848",
+     "Napoléon III",
+     "la Prusse",
+     "la IIIe République",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l02": {
+   "fr": {
+    "title": "1848 : le suffrage universel masculin et l’abolition de l’esclavage",
+    "theory": "En 1848, la IIe République prend deux décisions importantes. Elle instaure le suffrage universel masculin : tous les hommes de plus de 21 ans peuvent voter. Grâce à Victor Schœlcher, elle abolit l’esclavage dans les colonies françaises le 27 avril 1848. Les femmes, elles, ne votent pas encore.",
+    "sample": "Le décret du 27 avril 1848 abolit l’esclavage dans les colonies françaises.",
+    "worked": "Environ 250 000 esclaves des Antilles, de la Guyane et de La Réunion deviennent libres. Victor Schœlcher a mené ce combat au nom des droits de l’homme.",
+    "exercises": [
+     "Explique « suffrage universel masculin ».",
+     "Qui est Victor Schœlcher ?",
+     "Pourquoi les femmes ne votent-elles pas en 1848 ?",
+     "Cite deux colonies concernées par l’abolition.",
+     "Pourquoi cette décision est-elle liée aux droits de l’homme ?"
+    ],
+    "test": [
+     "En quelle année l’esclavage est-il aboli ?",
+     "Qui mène ce combat ?",
+     "Qui peut voter en 1848 ?",
+     "Les femmes votent-elles en 1848 ?",
+     "Quelle République prend ces décisions ?"
+    ],
+    "steps": [
+     "Identifie les deux décisions.",
+     "Explique qui en profite.",
+     "Repère qui en est exclu."
+    ],
+    "answers": [
+     "1848",
+     "Victor Schœlcher",
+     "les hommes de plus de 21 ans",
+     "non",
+     "la IIe République"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l03": {
+   "fr": {
+    "title": "1892 : la République fête ses cent ans",
+    "theory": "En 1892, la IIIe République fête le centenaire de la Ire République proclamée en 1792. Elle s’appuie sur des symboles : la devise « Liberté, Égalité, Fraternité », le drapeau tricolore, La Marseillaise devenue hymne national en 1879, le 14 Juillet fête nationale depuis 1880 et Marianne, figure de la République.",
+    "sample": "Dans chaque mairie, un buste de Marianne représente la République.",
+    "worked": "Les symboles servent à faire aimer la République aux citoyens. On les retrouve sur les monnaies, les timbres et les bâtiments publics.",
+    "exercises": [
+     "Cite cinq symboles de la République.",
+     "Depuis quand le 14 Juillet est-il fête nationale ?",
+     "Qui est Marianne ?",
+     "Pourquoi fête-t-on les cent ans en 1892 ?",
+     "Cherche la devise sur un bâtiment public."
+    ],
+    "test": [
+     "Quel anniversaire fête-t-on en 1892 ?",
+     "Depuis quand La Marseillaise est-elle hymne national ?",
+     "Quelles sont les couleurs du drapeau ?",
+     "Quelle figure représente la République ?",
+     "Quelle est la fête nationale ?"
+    ],
+    "steps": [
+     "D’abord : Liste les symboles.",
+     "Explique leur origine.",
+     "Pour finir : Dis où on les voit."
+    ],
+    "answers": [
+     "les cent ans de la Ire République",
+     "1879",
+     "bleu, blanc, rouge",
+     "Marianne",
+     "le 14 Juillet"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l04": {
+   "fr": {
+    "title": "L’école de Jules Ferry",
+    "theory": "Les lois de Jules Ferry (1881–1882) rendent l’école primaire gratuite, obligatoire de 6 à 13 ans et laïque. On y apprend à lire, écrire, compter, l’histoire et la morale. L’école doit former de bons citoyens républicains. Le certificat d’études primaires récompense la fin de la scolarité.",
+    "sample": "En 1882, l’instruction devient obligatoire pour les filles et les garçons de 6 à 13 ans.",
+    "worked": "L’école gratuite permet aux enfants pauvres d’étudier. Laïque, elle ne donne pas d’enseignement religieux : la religion relève de la famille.",
+    "exercises": [
+     "Explique les trois mots : gratuite, obligatoire, laïque.",
+     "Décris une salle de classe vers 1900.",
+     "Qu’est-ce que le certificat d’études ?",
+     "Pourquoi la République veut-elle instruire les enfants ?",
+     "Compare l’école de 1900 et la tienne."
+    ],
+    "test": [
+     "Qui fait voter les lois scolaires de 1881–1882 ?",
+     "Jusqu’à quel âge l’école est-elle obligatoire en 1882 ?",
+     "L’école publique enseigne-t-elle une religion ?",
+     "Quel diplôme termine l’école primaire ?",
+     "L’école publique est-elle payante ?"
+    ],
+    "steps": [
+     "D’abord : Cite les lois.",
+     "Explique leurs principes.",
+     "Compare avec aujourd’hui."
+    ],
+    "answers": [
+     "Jules Ferry",
+     "13 ans",
+     "non",
+     "le certificat d’études",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l05": {
+   "fr": {
+    "title": "La laïcité et la loi de 1905",
+    "theory": "En 1905, la loi de séparation des Églises et de l’État établit la laïcité : l’État ne reconnaît ni ne finance aucune religion, et il garantit la liberté de conscience et le libre exercice des cultes. Chacun est libre de croire ou de ne pas croire.",
+    "sample": "La loi du 9 décembre 1905 sépare les Églises et l’État.",
+    "worked": "Avant, l’État payait les prêtres. Depuis 1905, les religions s’organisent elles-mêmes ; la République protège toutes les croyances de la même façon.",
+    "exercises": [
+     "Explique le mot « laïcité ».",
+     "Que change la loi de 1905 ?",
+     "La laïcité interdit-elle les religions ?",
+     "Pourquoi l’école est-elle laïque ?",
+     "Cite un droit garanti par la loi de 1905."
+    ],
+    "test": [
+     "En quelle année est votée la loi de séparation ?",
+     "L’État finance-t-il les cultes depuis 1905 ?",
+     "Quelle liberté la laïcité garantit-elle ?",
+     "La laïcité interdit-elle de croire ?",
+     "Comment s’appelle ce principe ?"
+    ],
+    "steps": [
+     "D’abord : Situe la loi.",
+     "Explique ce qu’elle change.",
+     "Montre ce qu’elle garantit."
+    ],
+    "answers": [
+     "1905",
+     "non",
+     "la liberté de conscience",
+     "non",
+     "la laïcité"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l06": {
+   "fr": {
+    "title": "Le droit de vote des femmes",
+    "theory": "Pendant longtemps, seuls les hommes votent. Des femmes, appelées suffragistes, militent pour obtenir ce droit. En France, les femmes obtiennent le droit de vote et d’éligibilité en 1944 ; elles votent pour la première fois en 1945. Aujourd’hui, la loi encourage la parité entre femmes et hommes dans les élections.",
+    "sample": "Le 29 avril 1945, les Françaises votent pour la première fois aux élections municipales.",
+    "worked": "Le suffrage devient vraiment universel : tous les citoyens, hommes et femmes, peuvent voter. C’est une étape vers l’égalité, qui reste encore à construire.",
+    "exercises": [
+     "Pourquoi dit-on que le suffrage de 1848 n’est pas vraiment universel ?",
+     "Qui sont les suffragistes ?",
+     "En quelle année les femmes votent-elles pour la première fois ?",
+     "Qu’est-ce que la parité ?",
+     "Pourquoi ce droit est-il important ?"
+    ],
+    "test": [
+     "En quelle année les femmes obtiennent-elles le droit de vote ?",
+     "Quand votent-elles pour la première fois ?",
+     "À quelles élections ?",
+     "Comment appelle-t-on l’égalité de femmes et d’hommes candidats ?",
+     "Avant 1944, qui pouvait voter ?"
+    ],
+    "steps": [
+     "Rappelle la situation avant 1944.",
+     "Donne les dates clés.",
+     "Explique le progrès."
+    ],
+    "answers": [
+     "1944",
+     "en 1945",
+     "aux élections municipales",
+     "la parité",
+     "seulement les hommes"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l07": {
+   "fr": {
+    "title": "Être citoyen dans une démocratie",
+    "theory": "Dans une démocratie, le pouvoir appartient au peuple, qui choisit ses représentants par le vote. Les citoyens ont des droits (voter, s’exprimer librement, être protégés par la loi) et des devoirs (respecter la loi, payer l’impôt). Le président de la République, les députés et les maires sont élus.",
+    "sample": "Les députés sont élus pour cinq ans et votent les lois à l’Assemblée nationale.",
+    "worked": "Les citoyens choisissent leurs députés ; ceux-ci les représentent pour décider des lois. Si les citoyens ne sont pas satisfaits, ils peuvent en élire d’autres.",
+    "exercises": [
+     "Explique le mot « démocratie ».",
+     "Cite deux droits et deux devoirs du citoyen.",
+     "Qui vote les lois ?",
+     "Qui élit le maire ?",
+     "À partir de quel âge vote-t-on en France ?"
+    ],
+    "test": [
+     "Qui détient le pouvoir dans une démocratie ?",
+     "Où les députés votent-ils les lois ?",
+     "Pour combien d’années élit-on les députés ?",
+     "À partir de quel âge vote-t-on ?",
+     "Respecter la loi est-il un droit ou un devoir ?"
+    ],
+    "steps": [
+     "Définis la démocratie.",
+     "Cite droits et devoirs.",
+     "Explique le rôle des élus."
+    ],
+    "answers": [
+     "le peuple",
+     "à l’Assemblée nationale",
+     "cinq ans",
+     "18 ans",
+     "un devoir"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l08": {
+   "fr": {
+    "title": "La Ve République et ses institutions",
+    "theory": "Depuis 1958, la France vit sous la Ve République, fondée par le général de Gaulle. Le président de la République est élu au suffrage universel direct pour cinq ans. Il nomme le Premier ministre, qui dirige le gouvernement. Le Parlement, formé de l’Assemblée nationale et du Sénat, vote les lois.",
+    "sample": "Le président de la République habite et travaille au palais de l’Élysée.",
+    "worked": "Les institutions se partagent le pouvoir : le Parlement fait les lois, le gouvernement les applique, la justice les fait respecter. Cette séparation des pouvoirs protège les libertés.",
+    "exercises": [
+     "Qui fonde la Ve République ?",
+     "Pour combien d’années élit-on le président ?",
+     "Qui nomme le Premier ministre ?",
+     "Quelles sont les deux assemblées du Parlement ?",
+     "Explique la séparation des pouvoirs."
+    ],
+    "test": [
+     "Depuis quelle année vit-on sous la Ve République ?",
+     "Où travaille le président ?",
+     "Quelles assemblées forment le Parlement ?",
+     "Qui dirige le gouvernement ?",
+     "Comment est élu le président ?"
+    ],
+    "steps": [
+     "Cite les institutions.",
+     "Ensuite : Explique leur rôle.",
+     "Montre le partage des pouvoirs."
+    ],
+    "answers": [
+     "1958",
+     "au palais de l’Élysée",
+     "l’Assemblée nationale et le Sénat",
+     "le Premier ministre",
+     "au suffrage universel direct"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l09": {
+   "fr": {
+    "title": "Liberté, égalité, fraternité aujourd’hui",
+    "theory": "La devise de la République est inscrite dans la Constitution. La liberté permet à chacun d’agir sans nuire aux autres. L’égalité garantit les mêmes droits à tous, sans discrimination. La fraternité invite à l’entraide et à la solidarité, par exemple avec la Sécurité sociale ou les associations.",
+    "sample": "Refuser un logement à quelqu’un à cause de son origine est une discrimination punie par la loi.",
+    "worked": "Cette règle applique le principe d’égalité : tous les citoyens doivent être traités de la même façon. La loi protège ceux qui sont victimes d’injustice.",
+    "exercises": [
+     "Donne un exemple de liberté.",
+     "Qu’est-ce qu’une discrimination ?",
+     "Cite un exemple de solidarité.",
+     "Pourquoi la liberté a-t-elle des limites ?",
+     "Où peut-on lire la devise ?"
+    ],
+    "test": [
+     "Quelle est la devise de la République ?",
+     "Dans quel texte est-elle inscrite ?",
+     "Une discrimination est-elle autorisée ?",
+     "Quel principe invite à l’entraide ?",
+     "La liberté permet-elle de nuire aux autres ?"
+    ],
+    "steps": [
+     "Explique chaque mot.",
+     "Donne un exemple concret.",
+     "Pour finir : Relie-le à la loi."
+    ],
+    "answers": [
+     "Liberté, Égalité, Fraternité",
+     "la Constitution",
+     "non",
+     "la fraternité",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l10": {
+   "fr": {
+    "title": "Énergies et machines",
+    "theory": "Au XIXe siècle, la France entre dans l’âge industriel. La machine à vapeur, alimentée au charbon, fait fonctionner les usines, les trains et les bateaux. Plus tard apparaissent l’électricité et le pétrole. Les machines produisent plus vite et en plus grande quantité que le travail à la main.",
+    "sample": "La locomotive à vapeur permet de transporter rapidement voyageurs et marchandises.",
+    "worked": "Le charbon chauffe l’eau ; la vapeur pousse les pistons qui font tourner les roues. Le chemin de fer relie les villes et transforme les échanges.",
+    "exercises": [
+     "Explique le fonctionnement d’une machine à vapeur.",
+     "Quelle énergie alimente la vapeur ?",
+     "Cite deux inventions de l’âge industriel.",
+     "Pourquoi le chemin de fer change-t-il la vie ?",
+     "Quelles énergies nouvelles apparaissent à la fin du siècle ?"
+    ],
+    "test": [
+     "Quelle énergie fait fonctionner la machine à vapeur ?",
+     "Quel moyen de transport se développe au XIXe siècle ?",
+     "Les machines produisent-elles plus vite ?",
+     "Quelle énergie éclaire les villes à la fin du siècle ?",
+     "Comment s’appelle cette période ?"
+    ],
+    "steps": [
+     "Identifie l’énergie.",
+     "Ensuite : Décris la machine.",
+     "Explique ses effets."
+    ],
+    "answers": [
+     "le charbon",
+     "le chemin de fer",
+     "oui",
+     "l’électricité",
+     "l’âge industriel"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l11": {
+   "fr": {
+    "title": "Le travail à la mine",
+    "theory": "Le charbon est extrait dans les mines, comme dans le Nord ou à Carmaux. Les mineurs travaillent sous terre, dans des galeries sombres et dangereuses : coups de grisou, effondrements, maladies des poumons. Des enfants travaillent aussi. Émile Zola décrit cette vie dans son roman « Germinal ».",
+    "sample": "En 1906, la catastrophe de Courrières fait plus de 1 000 morts.",
+    "worked": "Un coup de grisou a provoqué un incendie dans les galeries. Cette tragédie montre les dangers du métier et pousse à améliorer la sécurité des mines.",
+    "exercises": [
+     "Décris le travail d’un mineur.",
+     "Cite deux dangers de la mine.",
+     "Qui est Émile Zola ?",
+     "Pourquoi les enfants travaillaient-ils ?",
+     "Que s’est-il passé à Courrières ?"
+    ],
+    "test": [
+     "Que extrait-on des mines au XIXe siècle ?",
+     "Comment s’appelle le gaz explosif des mines ?",
+     "Quel roman de Zola parle des mineurs ?",
+     "Dans quelle région trouve-t-on beaucoup de mines ?",
+     "En quelle année a lieu la catastrophe de Courrières ?"
+    ],
+    "steps": [
+     "Décris les conditions de travail.",
+     "Ensuite : Cite les dangers.",
+     "Relie-les à un document."
+    ],
+    "answers": [
+     "du charbon",
+     "le grisou",
+     "Germinal",
+     "le Nord",
+     "1906"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l12": {
+   "fr": {
+    "title": "Le travail à l’usine et à l’atelier",
+    "theory": "Dans les usines, les ouvriers travaillent sur des machines, souvent plus de 12 heures par jour, pour de faibles salaires. Ils s’organisent en syndicats et font grève pour améliorer leurs conditions. Peu à peu, des lois limitent le travail des enfants (1841, 1874) et créent le repos hebdomadaire (1906).",
+    "sample": "La loi de 1841 interdit le travail des enfants de moins de 8 ans dans les usines.",
+    "worked": "Cette loi est un premier pas, même si elle était mal appliquée. Elle montre que l’État commence à protéger les travailleurs les plus fragiles.",
+    "exercises": [
+     "Décris une journée d’ouvrier vers 1880.",
+     "Qu’est-ce qu’un syndicat ?",
+     "Pourquoi les ouvriers font-ils grève ?",
+     "Que prévoit la loi de 1841 ?",
+     "Que gagne-t-on en 1906 ?"
+    ],
+    "test": [
+     "Combien d’heures travaille souvent un ouvrier ?",
+     "Comment s’appellent les organisations d’ouvriers ?",
+     "Quel âge minimum fixe la loi de 1841 ?",
+     "Que crée la loi de 1906 ?",
+     "Comment appelle-t-on l’arrêt collectif du travail ?"
+    ],
+    "steps": [
+     "D’abord : Décris le travail.",
+     "Explique les luttes.",
+     "Cite les lois obtenues."
+    ],
+    "answers": [
+     "plus de 12 heures",
+     "les syndicats",
+     "8 ans",
+     "le repos hebdomadaire",
+     "la grève"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l13": {
+   "fr": {
+    "title": "Le grand magasin, un nouveau commerce",
+    "theory": "À la fin du XIXe siècle apparaissent les grands magasins, comme Le Bon Marché ou les Galeries Lafayette à Paris. On y trouve beaucoup de produits, à prix fixes et affichés, et on peut entrer sans acheter. Ils emploient de nombreux vendeurs et vendeuses et développent la publicité et la vente par catalogue.",
+    "sample": "Le Bon Marché, fondé par Aristide Boucicaut, devient un modèle de grand magasin.",
+    "worked": "Les prix affichés et le choix immense attirent la clientèle. Les grands magasins montrent que l’industrie produit en grande quantité et qu’il faut vendre à beaucoup de clients.",
+    "exercises": [
+     "Cite deux grands magasins parisiens.",
+     "Quelles nouveautés proposent-ils ?",
+     "Pourquoi les prix sont-ils affichés ?",
+     "Décris le travail d’une vendeuse.",
+     "Compare un grand magasin et une petite boutique."
+    ],
+    "test": [
+     "Qui fonde Le Bon Marché ?",
+     "Dans quelle ville se trouvent les premiers grands magasins ?",
+     "Les prix y sont-ils affichés ?",
+     "Peut-on entrer sans acheter ?",
+     "Quel moyen de vente à distance développent-ils ?"
+    ],
+    "steps": [
+     "D’abord : Décris le magasin.",
+     "Relève les nouveautés.",
+     "Explique le lien avec l’industrie."
+    ],
+    "answers": [
+     "Aristide Boucicaut",
+     "Paris",
+     "oui",
+     "oui",
+     "le catalogue"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l14": {
+   "fr": {
+    "title": "Inventions et vie quotidienne vers 1900",
+    "theory": "Vers 1900, de nombreuses inventions changent la vie quotidienne : l’électricité éclaire les rues et les maisons, l’automobile et la bicyclette se répandent, le métro de Paris ouvre en 1900, les frères Lumière inventent le cinématographe en 1895. On appelle cette période la « Belle Époque ».",
+    "sample": "En 1895, les frères Lumière présentent la première projection publique de cinéma à Paris.",
+    "worked": "Le cinématographe projette des images animées sur un écran. Cette invention devient rapidement un loisir populaire et montre le progrès technique de l’époque.",
+    "exercises": [
+     "Cite trois inventions de la fin du XIXe siècle.",
+     "Qui sont les frères Lumière ?",
+     "En quelle année ouvre le métro de Paris ?",
+     "Pourquoi parle-t-on de « Belle Époque » ?",
+     "Ces progrès profitent-ils à tout le monde ?"
+    ],
+    "test": [
+     "Qui invente le cinématographe ?",
+     "En quelle année ?",
+     "Quand ouvre le métro de Paris ?",
+     "Comment appelle-t-on la période vers 1900 ?",
+     "Quelle énergie éclaire les rues vers 1900 ?"
+    ],
+    "steps": [
+     "Liste les inventions.",
+     "Explique leur usage.",
+     "Évalue leurs effets sur la vie."
+    ],
+    "answers": [
+     "les frères Lumière",
+     "1895",
+     "en 1900",
+     "la Belle Époque",
+     "l’électricité"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l15": {
+   "fr": {
+    "title": "La ville industrielle",
+    "theory": "Avec l’industrie, les villes grandissent : c’est l’exode rural, le départ des paysans vers les villes. On construit des usines, des gares et des quartiers ouvriers souvent insalubres. À Paris, le préfet Haussmann transforme la ville avec de larges avenues, des égouts et des parcs. Les inégalités entre quartiers sont fortes.",
+    "sample": "Les travaux d’Haussmann (1853–1870) transforment Paris.",
+    "worked": "Les grandes avenues apportent air et lumière, les égouts améliorent l’hygiène. Mais les loyers augmentent et beaucoup d’ouvriers doivent partir vers les faubourgs.",
+    "exercises": [
+     "Explique l’exode rural.",
+     "Décris un quartier ouvrier.",
+     "Que fait Haussmann à Paris ?",
+     "Pourquoi construit-on des égouts ?",
+     "Quelles inégalités voit-on dans la ville ?"
+    ],
+    "test": [
+     "Comment s’appelle le départ des paysans vers les villes ?",
+     "Quel préfet transforme Paris ?",
+     "Sous quel régime ont lieu ses travaux ?",
+     "Les quartiers ouvriers sont-ils souvent sains ?",
+     "Quel réseau améliore l’hygiène ?"
+    ],
+    "steps": [
+     "Décris la croissance urbaine.",
+     "Explique les transformations.",
+     "Repère les inégalités."
+    ],
+    "answers": [
+     "l’exode rural",
+     "Haussmann",
+     "le Second Empire",
+     "non",
+     "les égouts"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l16": {
+   "fr": {
+    "title": "Le monde rural se transforme",
+    "theory": "Au XIXe siècle, la majorité des Français vivent encore à la campagne. Les campagnes changent lentement : nouveaux outils (charrue en fer, faucheuse, batteuse), engrais, chemin de fer qui permet de vendre plus loin. Beaucoup de jeunes partent en ville. Vers 1930, il y a autant de citadins que de ruraux.",
+    "sample": "La batteuse mécanique sépare le grain de la paille bien plus vite qu’à la main.",
+    "worked": "Les machines réduisent le besoin de main-d’œuvre : moins de paysans suffisent pour produire autant. C’est une des causes de l’exode rural.",
+    "exercises": [
+     "Cite deux machines agricoles.",
+     "Comment le chemin de fer aide-t-il les paysans ?",
+     "Pourquoi les jeunes quittent-ils la campagne ?",
+     "Compare la vie d’un paysan et d’un ouvrier.",
+     "Quand les citadins deviennent-ils aussi nombreux que les ruraux ?"
+    ],
+    "test": [
+     "Où vit la majorité des Français au XIXe siècle ?",
+     "Quelle machine sépare le grain de la paille ?",
+     "Les machines réduisent-elles le besoin de travailleurs ?",
+     "Vers quelle date y a-t-il autant de citadins que de ruraux ?",
+     "Quel transport permet de vendre plus loin ?"
+    ],
+    "steps": [
+     "D’abord : Décris la campagne.",
+     "Repère les changements.",
+     "Explique les conséquences."
+    ],
+    "answers": [
+     "à la campagne",
+     "la batteuse",
+     "oui",
+     "vers 1930",
+     "le chemin de fer"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l17": {
+   "fr": {
+    "title": "La Première Guerre mondiale (1914–1918)",
+    "theory": "En 1914, la guerre éclate entre la France, le Royaume-Uni et la Russie d’un côté, l’Allemagne et l’Autriche-Hongrie de l’autre. Sur le front, les soldats, appelés poilus, vivent dans les tranchées. La bataille de Verdun (1916) est terrible. L’armistice est signé le 11 novembre 1918. Il y a environ 10 millions de soldats morts.",
+    "sample": "La bataille de Verdun dure dix mois en 1916 et fait plus de 700 000 morts et blessés.",
+    "worked": "Les soldats français et allemands s’affrontent pour quelques kilomètres de terrain. Verdun devient le symbole de la souffrance des combattants.",
+    "exercises": [
+     "Décris la vie dans une tranchée.",
+     "Qui sont les poilus ?",
+     "Raconte la bataille de Verdun.",
+     "Pourquoi le 11 novembre est-il férié ?",
+     "Cherche le monument aux morts de ta commune."
+    ],
+    "test": [
+     "En quelle année commence la Première Guerre mondiale ?",
+     "Comment surnomme-t-on les soldats français ?",
+     "Quelle bataille a lieu en 1916 ?",
+     "Quel jour est signé l’armistice ?",
+     "Où vivent les soldats sur le front ?"
+    ],
+    "steps": [
+     "D’abord : Situe la guerre.",
+     "Décris la vie des soldats.",
+     "Explique la mémoire du conflit."
+    ],
+    "answers": [
+     "1914",
+     "les poilus",
+     "Verdun",
+     "le 11 novembre 1918",
+     "dans les tranchées"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l18": {
+   "fr": {
+    "title": "Les civils dans la Grande Guerre",
+    "theory": "La guerre touche aussi les civils. Les femmes remplacent les hommes partis au front dans les champs et les usines d’armement : on les appelle les munitionnettes. Les régions du Nord et de l’Est sont occupées ou détruites. Après la guerre, chaque commune élève un monument aux morts.",
+    "sample": "Les munitionnettes fabriquent des obus dans les usines pendant la guerre.",
+    "worked": "Le travail des femmes montre que toute la société participe à l’effort de guerre : on parle de guerre totale.",
+    "exercises": [
+     "Qui sont les munitionnettes ?",
+     "Comment les femmes participent-elles à la guerre ?",
+     "Que subissent les régions occupées ?",
+     "Pourquoi chaque commune a-t-elle un monument aux morts ?",
+     "Explique « guerre totale »."
+    ],
+    "test": [
+     "Comment appelle-t-on les ouvrières qui fabriquent des obus ?",
+     "Quelles régions françaises sont occupées ?",
+     "Que construit chaque commune après la guerre ?",
+     "Les civils sont-ils touchés par la guerre ?",
+     "Comment appelle-t-on une guerre qui mobilise toute la société ?"
+    ],
+    "steps": [
+     "Identifie les civils.",
+     "Ensuite : Décris leur rôle.",
+     "Explique les traces dans ta commune."
+    ],
+    "answers": [
+     "les munitionnettes",
+     "le Nord et l’Est",
+     "un monument aux morts",
+     "oui",
+     "une guerre totale"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l19": {
+   "fr": {
+    "title": "La Seconde Guerre mondiale (1939–1945)",
+    "theory": "En 1939, l’Allemagne nazie d’Hitler envahit la Pologne : la guerre commence. En 1940, la France est vaincue et occupée. Le maréchal Pétain dirige le régime de Vichy et collabore avec l’Allemagne. Le 18 juin 1940, le général de Gaulle appelle à continuer le combat depuis Londres. La guerre se termine en 1945.",
+    "sample": "Le 18 juin 1940, de Gaulle lance à la radio de Londres un appel à la résistance.",
+    "worked": "Il refuse la défaite et invite les Français à le rejoindre. Cet appel est le point de départ de la France libre.",
+    "exercises": [
+     "Qui dirige l’Allemagne nazie ?",
+     "Que se passe-t-il en 1940 en France ?",
+     "Qu’est-ce que l’appel du 18 juin ?",
+     "Qu’est-ce que la collaboration ?",
+     "Place 1939, 1940 et 1945 sur une frise."
+    ],
+    "test": [
+     "En quelle année commence la Seconde Guerre mondiale ?",
+     "Qui dirige le régime de Vichy ?",
+     "Depuis quelle ville de Gaulle lance-t-il son appel ?",
+     "Quel jour ?",
+     "En quelle année se termine la guerre ?"
+    ],
+    "steps": [
+     "D’abord : Situe la guerre.",
+     "Présente les acteurs français.",
+     "Explique leurs choix."
+    ],
+    "answers": [
+     "1939",
+     "le maréchal Pétain",
+     "Londres",
+     "le 18 juin 1940",
+     "1945"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l20": {
+   "fr": {
+    "title": "Résistance, déportation et génocide",
+    "theory": "Des Français entrent dans la Résistance : ils diffusent des journaux clandestins, sabotent et renseignent les Alliés ; Jean Moulin unifie les mouvements. Les nazis persécutent et déportent les Juifs : environ 6 millions sont assassinés, c’est la Shoah. En France, la rafle du Vél’d’Hiv (juillet 1942) arrête plus de 13 000 Juifs.",
+    "sample": "En juillet 1942, la police française arrête des milliers de Juifs lors de la rafle du Vél’d’Hiv.",
+    "worked": "Ces familles sont envoyées vers les camps d’extermination. Cet événement rappelle la responsabilité du régime de Vichy dans la déportation.",
+    "exercises": [
+     "Cite deux actions des résistants.",
+     "Qui est Jean Moulin ?",
+     "Qu’est-ce que la Shoah ?",
+     "Que se passe-t-il au Vél’d’Hiv ?",
+     "Pourquoi faut-il se souvenir de ces événements ?"
+    ],
+    "test": [
+     "Qui unifie les mouvements de résistance ?",
+     "Comment appelle-t-on le génocide des Juifs ?",
+     "Combien de Juifs sont assassinés environ ?",
+     "En quelle année a lieu la rafle du Vél’d’Hiv ?",
+     "Les résistants diffusent-ils des journaux clandestins ?"
+    ],
+    "steps": [
+     "Décris la Résistance.",
+     "Explique la persécution.",
+     "Comprends le devoir de mémoire."
+    ],
+    "answers": [
+     "Jean Moulin",
+     "la Shoah",
+     "6 millions",
+     "1942",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l21": {
+   "fr": {
+    "title": "La Libération et la refondation de la France",
+    "theory": "Le 6 juin 1944, les Alliés débarquent en Normandie. Paris est libéré en août 1944. L’Allemagne capitule le 8 mai 1945. La France se reconstruit : les femmes votent, la Sécurité sociale est créée en 1945 et une nouvelle Constitution fonde la IVe République en 1946.",
+    "sample": "Le 6 juin 1944, le débarquement en Normandie ouvre un nouveau front à l’Ouest.",
+    "worked": "Des milliers de soldats américains, britanniques, canadiens et français débarquent. Cette opération permet de libérer la France en quelques mois.",
+    "exercises": [
+     "Raconte le débarquement de Normandie.",
+     "Quand Paris est-il libéré ?",
+     "Pourquoi le 8 mai est-il un jour férié ?",
+     "Qu’est-ce que la Sécurité sociale ?",
+     "Que change la Libération pour les femmes ?"
+    ],
+    "test": [
+     "Quel jour a lieu le débarquement ?",
+     "Dans quelle région ?",
+     "Quel jour l’Allemagne capitule-t-elle ?",
+     "En quelle année est créée la Sécurité sociale ?",
+     "Quelle République naît en 1946 ?"
+    ],
+    "steps": [
+     "Situe la Libération.",
+     "Décris les événements.",
+     "Explique la reconstruction."
+    ],
+    "answers": [
+     "le 6 juin 1944",
+     "en Normandie",
+     "le 8 mai 1945",
+     "1945",
+     "la IVe République"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l22": {
+   "fr": {
+    "title": "La construction européenne",
+    "theory": "Après les guerres, des pays européens décident de coopérer pour garantir la paix. En 1951, six pays créent la Communauté européenne du charbon et de l’acier ; en 1957, le traité de Rome crée la Communauté économique européenne. L’Union européenne naît en 1992 (traité de Maastricht). L’euro est utilisé depuis 2002.",
+    "sample": "En 1950, Robert Schuman propose de mettre en commun le charbon et l’acier de la France et de l’Allemagne.",
+    "worked": "Le charbon et l’acier servaient à faire la guerre. En les partageant, les anciens ennemis rendent une nouvelle guerre impossible : la paix devient un projet commun.",
+    "exercises": [
+     "Pourquoi les Européens veulent-ils coopérer ?",
+     "Qui est Robert Schuman ?",
+     "Que crée le traité de Rome ?",
+     "Quand l’euro est-il mis en circulation ?",
+     "Cite trois pays membres de l’Union européenne."
+    ],
+    "test": [
+     "Combien de pays fondent la CECA en 1951 ?",
+     "Quel traité est signé en 1957 ?",
+     "En quelle année naît l’Union européenne ?",
+     "Quelle est la monnaie commune ?",
+     "Depuis quand l’utilise-t-on ?"
+    ],
+    "steps": [
+     "Explique l’objectif.",
+     "Ensuite : Donne les étapes.",
+     "Pour finir : Cite les symboles."
+    ],
+    "answers": [
+     "six",
+     "le traité de Rome",
+     "1992",
+     "l’euro",
+     "2002"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l23": {
+   "fr": {
+    "title": "L’Union européenne aujourd’hui",
+    "theory": "L’Union européenne compte 27 pays. Ses citoyens peuvent circuler, étudier et travailler librement dans les autres pays membres. Ses symboles sont le drapeau bleu aux douze étoiles, l’hymne « Ode à la joie » et la journée de l’Europe le 9 mai. Le Parlement européen, élu par les citoyens, siège à Strasbourg.",
+    "sample": "Grâce au programme Erasmus, des étudiants partent étudier dans un autre pays européen.",
+    "worked": "Ce programme montre la libre circulation des personnes et favorise l’amitié entre Européens. Il fait partie des réalisations concrètes de l’Union.",
+    "exercises": [
+     "Cite deux droits des citoyens européens.",
+     "Décris le drapeau européen.",
+     "Où siège le Parlement européen ?",
+     "Qu’est-ce que le programme Erasmus ?",
+     "Pourquoi le 9 mai est-il la journée de l’Europe ?"
+    ],
+    "test": [
+     "Combien de pays compte l’Union européenne ?",
+     "Combien d’étoiles a le drapeau européen ?",
+     "Quel est l’hymne européen ?",
+     "Dans quelle ville française siège le Parlement européen ?",
+     "Quel jour est la journée de l’Europe ?"
+    ],
+    "steps": [
+     "D’abord : Décris l’Union.",
+     "Ensuite : Cite ses symboles.",
+     "Explique les droits des citoyens."
+    ],
+    "answers": [
+     "27",
+     "douze",
+     "l’Ode à la joie",
+     "Strasbourg",
+     "le 9 mai"
+    ]
+   }
+  },
+  "eu-year-fr-beginner-cm2-l24": {
+   "fr": {
+    "title": "Révision : la frise du CM2",
+    "theory": "Pour réviser, on relie les grandes dates du CM2 : 1848 (suffrage universel masculin, abolition de l’esclavage), 1870 (IIIe République), 1881–1882 (lois Ferry), 1905 (laïcité), 1914–1918 (Première Guerre mondiale), 1939–1945 (Seconde Guerre mondiale), 1944 (vote des femmes), 1957 (traité de Rome), 2002 (euro).",
+    "sample": "On classe : lois Ferry (1882) avant la loi de 1905 et après la IIIe République (1870).",
+    "worked": "Pour réviser, on regroupe les dates par thème (République, industrie, guerres, Europe), puis on les range sur la frise pour voir les liens.",
+    "exercises": [
+     "Range : euro, lois Ferry, vote des femmes.",
+     "Associe 1848 à deux décisions.",
+     "Écris une phrase par thème de l’année.",
+     "Explique le lien entre les guerres et la construction européenne.",
+     "Construis la frise du CM2."
+    ],
+    "test": [
+     "En quelle année la laïcité est-elle établie par la loi ?",
+     "Quelle décision concerne l’esclavage en 1848 ?",
+     "Quand les femmes obtiennent-elles le droit de vote ?",
+     "Quelles dates encadrent la Première Guerre mondiale ?",
+     "Quel traité de 1957 crée la CEE ?"
+    ],
+    "steps": [
+     "Rassemble les dates.",
+     "Classe-les par thème.",
+     "Range-les sur la frise."
+    ],
+    "answers": [
+     "1905",
+     "son abolition",
+     "1944",
+     "1914–1918",
+     "le traité de Rome"
+    ]
+   }
+  }
+ }
+}
