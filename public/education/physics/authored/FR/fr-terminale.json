@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "terminale",
+ "version": "8b72cbdcc4889930074c2aec10cdcdf711a94d4e4f29e408bcd76d285561d88e",
+ "source": "https://www.education.gouv.fr/bo/19/Special8/MENE1921249A.htm",
+ "sourceTitle": "Programme d’enseignement de spécialité de physique-chimie de terminale générale, arrêté du 19-7-2019 (BO spécial n° 8 du 25 juillet 2019, NOR MENE1921247A), partie physique : mouvement et interactions (description d’un mouvement, deuxième loi de Newton, mouvement dans un champ uniforme, mouvement dans un champ de gravitation, écoulement d’un fluide) ; l’énergie : conversions et transferts (premier principe de la thermodynamique, bilan thermique) ; ondes et signaux (caractérisation des phénomènes ondulatoires, lunette astronomique, effet photoélectrique, dynamique d’un dipôle RC)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · Terminale",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Mouvement et deuxième loi de Newton",
+   "keys": [
+    "eu-year-fr-medium-terminale-l01",
+    "eu-year-fr-medium-terminale-l02",
+    "eu-year-fr-medium-terminale-l03",
+    "eu-year-fr-medium-terminale-l04",
+    "eu-year-fr-medium-terminale-l05",
+    "eu-year-fr-medium-terminale-l06",
+    "eu-year-fr-medium-terminale-l07",
+    "eu-year-fr-medium-terminale-l08"
+   ]
+  },
+  {
+   "title": "Énergie et thermodynamique",
+   "keys": [
+    "eu-year-fr-medium-terminale-l09",
+    "eu-year-fr-medium-terminale-l10",
+    "eu-year-fr-medium-terminale-l11",
+    "eu-year-fr-medium-terminale-l12",
+    "eu-year-fr-medium-terminale-l13",
+    "eu-year-fr-medium-terminale-l14"
+   ]
+  },
+  {
+   "title": "Ondes et signaux",
+   "keys": [
+    "eu-year-fr-medium-terminale-l15",
+    "eu-year-fr-medium-terminale-l16",
+    "eu-year-fr-medium-terminale-l17",
+    "eu-year-fr-medium-terminale-l18",
+    "eu-year-fr-medium-terminale-l19",
+    "eu-year-fr-medium-terminale-l20",
+    "eu-year-fr-medium-terminale-l21",
+    "eu-year-fr-medium-terminale-l22",
+    "eu-year-fr-medium-terminale-l23",
+    "eu-year-fr-medium-terminale-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-terminale-l01": {
+   "fr": {
+    "title": "Vecteurs position, vitesse et accélération",
+    "theory": "Dans un repère, la position d’un point M est donnée par le vecteur OM(t). Le vecteur vitesse est la dérivée de la position par rapport au temps : v = dOM/dt ; le vecteur accélération est la dérivée de la vitesse : a = dv/dt. Dans un mouvement circulaire uniforme de rayon R, l’accélération est centripète, de valeur a = v² ÷ R.",
+    "sample": "Un point a pour coordonnées x(t) = 2t et y(t) = −4,9t² + 3t. Alors vx = 2, vy = −9,8t + 3, ax = 0 et ay = −9,8 m/s².",
+    "worked": "L’accélération est constante et verticale : c’est le mouvement d’un projectile dans le champ de pesanteur.",
+    "exercises": [
+     "Définis le vecteur vitesse.",
+     "Définis le vecteur accélération.",
+     "Dérive x(t) = 3t² + 2t pour obtenir vx(t).",
+     "Calcule l’accélération d’une voiture à 20 m/s dans un virage de rayon 50 m.",
+     "Vers où est dirigée l’accélération dans un mouvement circulaire uniforme ?"
+    ],
+    "test": [
+     "Que vaut ay dans l’exemple ?",
+     "Que vaut vx dans l’exemple ?",
+     "Quelle accélération pour 20 m/s dans un virage de 50 m ?",
+     "Comment qualifie-t-on l’accélération d’un mouvement circulaire uniforme ?",
+     "Quelle opération mathématique relie vitesse et position ?"
+    ],
+    "steps": [
+     "Écris les coordonnées de la position.",
+     "Dérive pour obtenir la vitesse.",
+     "Dérive encore pour obtenir l’accélération."
+    ],
+    "answers": [
+     "−9,8 m/s²",
+     "2 m/s",
+     "8 m/s²",
+     "centripète",
+     "la dérivation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l02": {
+   "fr": {
+    "title": "La deuxième loi de Newton",
+    "theory": "Dans un référentiel galiléen, la somme des forces extérieures appliquées à un système de masse constante est égale au produit de sa masse par son accélération : ΣF = m × a. Cette loi relie les causes du mouvement (forces) à ses effets (accélération). La troisième loi (actions réciproques) affirme que A exerce sur B une force opposée à celle que B exerce sur A.",
+    "sample": "Un ascenseur de 800 kg monte avec une accélération de 1,0 m/s². Tension du câble : T − m × g = m × a, donc T = 800 × (9,8 + 1,0) = 8 640 N.",
+    "worked": "La tension dépasse le poids car l’ascenseur accélère vers le haut.",
+    "exercises": [
+     "Énonce la deuxième loi de Newton.",
+     "Dans quel référentiel s’applique-t-elle ?",
+     "Calcule la tension du câble si l’ascenseur descend en accélérant à 1,0 m/s².",
+     "Énonce la troisième loi de Newton.",
+     "Que devient la deuxième loi si ΣF = 0 ?"
+    ],
+    "test": [
+     "Quelle tension du câble dans l’exemple ?",
+     "Quelle masse a l’ascenseur ?",
+     "Quelle tension si l’ascenseur descend en accélérant à 1,0 m/s² ?",
+     "Quel principe retrouve-t-on si ΣF = 0 ?",
+     "Quelle loi décrit les actions réciproques ?"
+    ],
+    "steps": [
+     "Fais le bilan des forces.",
+     "Projette la deuxième loi sur un axe.",
+     "Résous pour la grandeur inconnue."
+    ],
+    "answers": [
+     "8 640 N",
+     "800 kg",
+     "7 040 N",
+     "le principe d’inertie",
+     "la troisième loi de Newton"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l03": {
+   "fr": {
+    "title": "Mouvement dans un champ de pesanteur uniforme",
+    "theory": "Un projectile lancé avec une vitesse v₀ faisant un angle α avec l’horizontale, soumis au seul poids, a une accélération a = g. Par intégrations successives : x(t) = v₀ cos α × t et z(t) = −½ g t² + v₀ sin α × t. La trajectoire est une parabole. La portée maximale, sur sol horizontal, est obtenue pour α = 45°.",
+    "sample": "Un ballon est lancé à 15 m/s sous 45°. Durée de vol : t = 2 v₀ sin α ÷ g ≈ 2,16 s ; portée : v₀² sin 2α ÷ g ≈ 23 m.",
+    "worked": "Les frottements de l’air, négligés ici, réduisent la portée réelle.",
+    "exercises": [
+     "Quelle est l’accélération d’un projectile soumis au seul poids ?",
+     "Établis les équations horaires.",
+     "Quelle est la forme de la trajectoire ?",
+     "Pour quel angle la portée est-elle maximale ?",
+     "Calcule la hauteur maximale du ballon de l’exemple."
+    ],
+    "test": [
+     "Quelle portée dans l’exemple ?",
+     "Quelle durée de vol dans l’exemple ?",
+     "Quelle forme a la trajectoire ?",
+     "Quel angle donne la portée maximale ?",
+     "Quelle composante de la vitesse reste constante ?"
+    ],
+    "steps": [
+     "Écris la deuxième loi de Newton.",
+     "Intègre deux fois avec les conditions initiales.",
+     "Exploite les équations horaires."
+    ],
+    "answers": [
+     "environ 23 m",
+     "environ 2,16 s",
+     "une parabole",
+     "45°",
+     "la composante horizontale"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l04": {
+   "fr": {
+    "title": "Mouvement dans un champ électrique uniforme",
+    "theory": "Une particule de charge q et de masse m dans un champ électrique uniforme E subit la force F = q × E ; son poids est négligeable. Son accélération vaut a = q × E ÷ m. Entre deux plaques, un électron peut être accéléré (accélérateur de particules) ou dévié (ancien tube cathodique). Le théorème de l’énergie cinétique donne ½ m v² = |q| × U pour une particule partant du repos.",
+    "sample": "Un électron accéléré sous 1 000 V acquiert l’énergie cinétique 1,6 × 10⁻¹⁹ × 1 000 = 1,6 × 10⁻¹⁶ J ; v = √(2 × 1,6 × 10⁻¹⁶ ÷ 9,1 × 10⁻³¹) ≈ 1,9 × 10⁷ m/s.",
+    "worked": "Cette vitesse atteint environ 6 % de la vitesse de la lumière.",
+    "exercises": [
+     "Écris la force subie par une charge dans un champ E.",
+     "Pourquoi néglige-t-on le poids ?",
+     "Écris l’accélération de la particule.",
+     "Calcule la vitesse d’un électron accéléré sous 100 V.",
+     "Cite deux applications."
+    ],
+    "test": [
+     "Quelle vitesse de l’électron dans l’exemple ?",
+     "Quelle énergie cinétique acquise ?",
+     "Quelle masse a l’électron ?",
+     "Quelle fraction de la vitesse de la lumière atteint-il ?",
+     "Quelle relation énergétique pour une particule partant du repos ?"
+    ],
+    "steps": [
+     "Calcule la force électrique.",
+     "Applique la deuxième loi de Newton ou le théorème de l’énergie cinétique.",
+     "Calcule la vitesse ou la déviation."
+    ],
+    "answers": [
+     "environ 1,9 × 10⁷ m/s",
+     "1,6 × 10⁻¹⁶ J",
+     "9,1 × 10⁻³¹ kg",
+     "environ 6 %",
+     "½ m v² = |q| × U"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l05": {
+   "fr": {
+    "title": "Mouvement des satellites et des planètes",
+    "theory": "Un satellite de masse m en orbite circulaire de rayon r autour d’un astre de masse M subit la force de gravitation F = G × M × m ÷ r². La deuxième loi de Newton donne une accélération centripète et une vitesse constante v = √(G × M ÷ r) : le mouvement est circulaire uniforme. La période vaut T = 2π r ÷ v. Un satellite géostationnaire tourne en 24 h à 36 000 km d’altitude.",
+    "sample": "L’ISS orbite à 400 km d’altitude (r = 6 770 km) : v = √(6,67 × 10⁻¹¹ × 5,97 × 10²⁴ ÷ 6,77 × 10⁶) ≈ 7,7 km/s ; T ≈ 92 min.",
+    "worked": "L’ISS fait environ 16 fois le tour de la Terre chaque jour, car 24 h ÷ 92 min ≈ 15,7.",
+    "exercises": [
+     "Établis l’expression de la vitesse d’un satellite.",
+     "Pourquoi le mouvement est-il uniforme ?",
+     "Écris l’expression de la période.",
+     "Qu’est-ce qu’un satellite géostationnaire ?",
+     "La vitesse dépend-elle de la masse du satellite ?"
+    ],
+    "test": [
+     "Quelle vitesse de l’ISS ?",
+     "Quelle période de l’ISS ?",
+     "Combien de tours de Terre par jour fait l’ISS ?",
+     "À quelle altitude orbite un satellite géostationnaire ?",
+     "Quelle période a un satellite géostationnaire ?"
+    ],
+    "steps": [
+     "Écris la force de gravitation.",
+     "Applique la deuxième loi de Newton dans le repère de Frenet.",
+     "Pour finir : Déduis v puis T."
+    ],
+    "answers": [
+     "environ 7,7 km/s",
+     "environ 92 min",
+     "environ 16",
+     "environ 36 000 km",
+     "24 h"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l06": {
+   "fr": {
+    "title": "Les lois de Kepler",
+    "theory": "Première loi : les planètes décrivent des ellipses dont le Soleil occupe un foyer. Deuxième loi (loi des aires) : le segment Soleil-planète balaie des aires égales en des durées égales ; la planète va plus vite près du Soleil. Troisième loi : T² ÷ a³ est la même pour toutes les planètes ; pour une orbite circulaire, T² ÷ r³ = 4π² ÷ (G × M).",
+    "sample": "Mars est à 1,52 ua du Soleil : T = 1,52^1,5 ≈ 1,87 an, en utilisant T² ÷ a³ = 1 an²/ua³ pour la Terre.",
+    "worked": "La troisième loi permet de comparer les périodes de toutes les planètes à celle de la Terre.",
+    "exercises": [
+     "Énonce la première loi de Kepler.",
+     "Énonce la loi des aires.",
+     "Où la vitesse d’une planète est-elle maximale ?",
+     "Énonce la troisième loi de Kepler.",
+     "Calcule la période de Jupiter, située à 5,2 ua."
+    ],
+    "test": [
+     "Quelle période de Mars dans l’exemple ?",
+     "Quelle forme ont les orbites des planètes ?",
+     "Que vaut T² ÷ a³ pour la Terre dans ces unités ?",
+     "Quelle période pour Jupiter à 5,2 ua ?",
+     "Que balaie le segment Soleil-planète en des durées égales ?"
+    ],
+    "steps": [
+     "Identifie la loi pertinente.",
+     "Écris la relation T² ÷ a³.",
+     "Calcule la grandeur inconnue."
+    ],
+    "answers": [
+     "environ 1,87 an",
+     "des ellipses",
+     "1",
+     "environ 11,9 ans",
+     "des aires égales"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l07": {
+   "fr": {
+    "title": "Écoulement d’un fluide : débit et relation de Bernoulli",
+    "theory": "Pour un fluide incompressible en écoulement permanent, le débit volumique D = S × v se conserve : quand la section diminue, la vitesse augmente. La relation de Bernoulli, pour un fluide parfait, s’écrit p + ½ ρ v² + ρ g z = constante le long d’une ligne de courant. Elle explique l’effet Venturi : là où la vitesse augmente, la pression diminue.",
+    "sample": "Un tuyau de section 4,0 cm² débite de l’eau à 1,0 m/s ; on rétrécit la sortie à 1,0 cm² : la vitesse devient 4,0 m/s.",
+    "worked": "Conservation du débit : 4,0 × 1,0 = 1,0 × v, donc v = 4,0 m/s ; la pression chute dans le rétrécissement.",
+    "exercises": [
+     "Définis le débit volumique.",
+     "Pourquoi la vitesse augmente-t-elle dans un rétrécissement ?",
+     "Écris la relation de Bernoulli.",
+     "Qu’est-ce que l’effet Venturi ?",
+     "Calcule la vitesse de vidange d’un réservoir de 1,25 m de hauteur d’eau."
+    ],
+    "test": [
+     "Quelle vitesse dans le rétrécissement de l’exemple ?",
+     "Quel débit dans l’exemple, en cm³/s ?",
+     "La pression augmente-t-elle là où la vitesse augmente ?",
+     "Quelle vitesse de vidange pour 1,25 m de hauteur ?",
+     "Quelle grandeur se conserve dans un écoulement permanent ?"
+    ],
+    "steps": [
+     "Écris la conservation du débit.",
+     "Applique la relation de Bernoulli.",
+     "Interprète les variations de pression et de vitesse."
+    ],
+    "answers": [
+     "4,0 m/s",
+     "400 cm³/s",
+     "non, elle diminue",
+     "environ 5 m/s",
+     "le débit volumique"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l08": {
+   "fr": {
+    "title": "Quantité de mouvement et propulsion",
+    "theory": "Le vecteur quantité de mouvement d’un système vaut p = m × v (en kg·m/s). La deuxième loi de Newton s’écrit plus généralement ΣF = dp/dt. Pour un système isolé ou pseudo-isolé, la quantité de mouvement se conserve. C’est le principe de la propulsion par réaction : une fusée éjecte des gaz vers l’arrière et acquiert une quantité de mouvement vers l’avant.",
+    "sample": "Un patineur de 60 kg, immobile sur la glace, lance un ballon de 2,0 kg à 6,0 m/s. Conservation : 0 = 2,0 × 6,0 + 60 × v, donc v = −0,20 m/s.",
+    "worked": "Le patineur recule à 0,20 m/s dans le sens opposé au lancer, comme une fusée par réaction.",
+    "exercises": [
+     "Définis la quantité de mouvement.",
+     "Écris la deuxième loi de Newton avec p.",
+     "Quand la quantité de mouvement se conserve-t-elle ?",
+     "Explique la propulsion d’une fusée.",
+     "Calcule la vitesse de recul d’un canon de 500 kg tirant un boulet de 5 kg à 200 m/s."
+    ],
+    "test": [
+     "Quelle vitesse de recul du patineur ?",
+     "Quelle quantité de mouvement du ballon lancé ?",
+     "Quelle unité pour la quantité de mouvement ?",
+     "Quelle vitesse de recul pour le canon de 500 kg ?",
+     "Quel principe explique la propulsion d’une fusée ?"
+    ],
+    "steps": [
+     "Écris la quantité de mouvement avant et après.",
+     "Applique la conservation.",
+     "Calcule la vitesse inconnue."
+    ],
+    "answers": [
+     "0,20 m/s",
+     "12 kg·m/s",
+     "le kg·m/s",
+     "2 m/s",
+     "la propulsion par réaction"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l09": {
+   "fr": {
+    "title": "Énergie interne et premier principe",
+    "theory": "L’énergie interne U d’un système est la somme des énergies microscopiques (agitation thermique et interactions). Premier principe de la thermodynamique : pour un système fermé au repos, ΔU = W + Q, où W est le travail et Q le transfert thermique reçus. Pour un solide ou un liquide, ΔU = m × c × ΔT, c étant la capacité thermique massique.",
+    "sample": "Chauffer 1,5 kg d’eau (c = 4 180 J/(kg·°C)) de 20 °C à 100 °C : ΔU = 1,5 × 4 180 × 80 ≈ 5,0 × 10⁵ J.",
+    "worked": "Une bouilloire de 2 000 W met au minimum 250 s, soit un peu plus de 4 minutes, à fournir cette énergie.",
+    "exercises": [
+     "Définis l’énergie interne.",
+     "Énonce le premier principe.",
+     "Écris ΔU pour un solide ou un liquide.",
+     "Calcule ΔU pour 2 kg d’eau chauffée de 15 °C.",
+     "Pourquoi la durée réelle est-elle plus longue que la durée calculée ?"
+    ],
+    "test": [
+     "Quelle variation d’énergie interne dans l’exemple ?",
+     "Quelle capacité thermique massique de l’eau ?",
+     "Quelle durée minimale pour la bouilloire de 2 000 W ?",
+     "Que représente Q dans le premier principe ?",
+     "Quel système le premier principe concerne-t-il ?"
+    ],
+    "steps": [
+     "Identifie le système et les échanges.",
+     "Écris le premier principe.",
+     "Calcule ΔU avec m × c × ΔT."
+    ],
+    "answers": [
+     "environ 5,0 × 10⁵ J",
+     "4 180 J/(kg·°C)",
+     "250 s",
+     "le transfert thermique reçu",
+     "un système fermé au repos"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l10": {
+   "fr": {
+    "title": "Modes de transfert thermique",
+    "theory": "Un transfert thermique se fait spontanément du corps chaud vers le corps froid, selon trois modes : conduction (de proche en proche dans la matière), convection (avec déplacement de fluide) et rayonnement (par ondes électromagnétiques, même dans le vide). Le flux thermique Φ = Q ÷ Δt s’exprime en watts. À travers une paroi, Φ = (T₁ − T₂) ÷ Rth, Rth étant la résistance thermique.",
+    "sample": "Un mur de résistance thermique 0,025 K/W sépare 20 °C et 5 °C : Φ = 15 ÷ 0,025 = 600 W.",
+    "worked": "Doubler l’isolation (Rth = 0,050 K/W) diviserait les pertes par deux : 300 W.",
+    "exercises": [
+     "Dans quel sens se fait spontanément un transfert thermique ?",
+     "Décris les trois modes de transfert.",
+     "Quel mode existe dans le vide ?",
+     "Écris le flux thermique à travers une paroi.",
+     "Calcule Φ pour Rth = 0,1 K/W et un écart de 20 °C."
+    ],
+    "test": [
+     "Quel flux thermique à travers le mur de l’exemple ?",
+     "Quel flux si la résistance thermique double ?",
+     "Quel mode de transfert implique un déplacement de fluide ?",
+     "Quelle unité pour la résistance thermique ?",
+     "Quel flux pour Rth = 0,1 K/W et un écart de 20 °C ?"
+    ],
+    "steps": [
+     "Calcule l’écart de température.",
+     "Applique Φ = ΔT ÷ Rth.",
+     "Propose une amélioration de l’isolation."
+    ],
+    "answers": [
+     "600 W",
+     "300 W",
+     "la convection",
+     "le K/W",
+     "200 W"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l11": {
+   "fr": {
+    "title": "Loi de Newton du refroidissement",
+    "theory": "Lorsqu’un corps de température T échange de l’énergie par convection avec un milieu à Text, le flux est proportionnel à l’écart de température : Φ = h × S × (Text − T). Le premier principe conduit à une équation différentielle dont la solution est T(t) = Text + (T₀ − Text) × e^(−t/τ). La température tend exponentiellement vers celle du milieu.",
+    "sample": "Un café à 80 °C dans une pièce à 20 °C a une constante de temps τ = 15 min. Après 15 min : T = 20 + 60 × e^(−1) ≈ 42 °C.",
+    "worked": "Après 5τ (75 min), l’écart restant n’est plus que de 0,7 % de l’écart initial.",
+    "exercises": [
+     "Énonce la loi de Newton du refroidissement.",
+     "Écris la solution T(t).",
+     "Que représente τ ?",
+     "Calcule T après 30 min dans l’exemple.",
+     "Pourquoi la température ne descend-elle jamais sous Text ?"
+    ],
+    "test": [
+     "Quelle température du café après 15 min ?",
+     "Quelle constante de temps dans l’exemple ?",
+     "Vers quelle température tend le café ?",
+     "Quelle fraction de l’écart reste après 5τ ?",
+     "Quelle température du café après 30 min ?"
+    ],
+    "steps": [
+     "Écris le bilan énergétique.",
+     "Résous l’équation différentielle.",
+     "Calcule la température à l’instant voulu."
+    ],
+    "answers": [
+     "environ 42 °C",
+     "15 min",
+     "20 °C",
+     "0,7 %",
+     "environ 28 °C"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l12": {
+   "fr": {
+    "title": "Bilan radiatif de la Terre",
+    "theory": "La Terre reçoit en moyenne 340 W/m² du Soleil ; environ 30 % est réfléchi (albédo). Le sol absorbe le reste et émet un rayonnement infrarouge. L’atmosphère absorbe une partie de ce rayonnement et en réémet vers le sol : c’est l’effet de serre, qui porte la température moyenne à +15 °C au lieu de −18 °C. L’augmentation des gaz à effet de serre déséquilibre ce bilan.",
+    "sample": "Puissance absorbée : 340 × (1 − 0,30) = 238 W/m² ; à l’équilibre, la Terre doit émettre autant vers l’espace.",
+    "worked": "Si l’émission diminue à cause des gaz à effet de serre, la Terre accumule de l’énergie et se réchauffe.",
+    "exercises": [
+     "Quelle puissance solaire moyenne reçoit la Terre ?",
+     "Qu’est-ce que l’albédo ?",
+     "Explique l’effet de serre.",
+     "Calcule la puissance absorbée pour un albédo de 0,35.",
+     "Pourquoi la fonte des glaces amplifie-t-elle le réchauffement ?"
+    ],
+    "test": [
+     "Quelle puissance absorbée dans l’exemple ?",
+     "Quel albédo moyen de la Terre ?",
+     "Quelle température moyenne sans effet de serre ?",
+     "Quelle température moyenne avec effet de serre ?",
+     "Quel type de rayonnement émet le sol ?"
+    ],
+    "steps": [
+     "Calcule la puissance reçue.",
+     "Retire la part réfléchie.",
+     "Écris l’équilibre radiatif."
+    ],
+    "answers": [
+     "238 W/m²",
+     "environ 0,30",
+     "−18 °C",
+     "+15 °C",
+     "l’infrarouge"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l13": {
+   "fr": {
+    "title": "Machines thermiques",
+    "theory": "Une machine thermique échange de l’énergie avec au moins deux sources de chaleur. Un moteur reçoit Q_c de la source chaude, cède Q_f à la source froide et fournit un travail. Son rendement η = |W| ÷ Q_c est limité par le rendement de Carnot : η_max = 1 − T_f ÷ T_c (températures en kelvins). Une pompe à chaleur fonctionne en sens inverse et a une efficacité supérieure à 1.",
+    "sample": "Un moteur fonctionne entre 600 K et 300 K : η_max = 1 − 300 ÷ 600 = 0,50.",
+    "worked": "Même idéal, ce moteur ne peut convertir plus de la moitié de la chaleur reçue en travail.",
+    "exercises": [
+     "Qu’est-ce qu’une machine thermique ?",
+     "Définis le rendement d’un moteur thermique.",
+     "Écris le rendement de Carnot.",
+     "Calcule η_max entre 500 K et 300 K.",
+     "Pourquoi une pompe à chaleur est-elle intéressante ?"
+    ],
+    "test": [
+     "Quel rendement maximal dans l’exemple ?",
+     "Quelle température de la source chaude dans l’exemple ?",
+     "Quel rendement maximal entre 500 K et 300 K ?",
+     "En quelle unité exprime-t-on les températures dans la formule de Carnot ?",
+     "L’efficacité d’une pompe à chaleur est-elle supérieure à 1 ?"
+    ],
+    "steps": [
+     "Convertis les températures en kelvins.",
+     "Calcule le rendement de Carnot.",
+     "Compare au rendement réel."
+    ],
+    "answers": [
+     "0,50",
+     "600 K",
+     "0,40",
+     "en kelvins",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l14": {
+   "fr": {
+    "title": "Le modèle du gaz parfait",
+    "theory": "Un gaz parfait est un modèle dans lequel les molécules sont ponctuelles et sans interaction autre que les chocs. Son équation d’état s’écrit p × V = n × R × T, avec R = 8,314 J/(mol·K) et T en kelvins. Ce modèle décrit bien les gaz réels à basse pression. La température est liée à l’agitation thermique des molécules.",
+    "sample": "Une mole de gaz à 0 °C (273 K) et 1,013 × 10⁵ Pa occupe V = 1 × 8,314 × 273 ÷ 1,013 × 10⁵ ≈ 22,4 L.",
+    "worked": "C’est le volume molaire d’un gaz dans les conditions normales de température et de pression.",
+    "exercises": [
+     "Décris le modèle du gaz parfait.",
+     "Écris l’équation d’état.",
+     "Quelle est la valeur de R ?",
+     "Calcule le volume d’une mole à 20 °C sous 1,013 × 10⁵ Pa.",
+     "Pourquoi le modèle échoue-t-il à haute pression ?"
+    ],
+    "test": [
+     "Quel volume occupe une mole dans l’exemple ?",
+     "Quelle température en kelvins correspond à 0 °C ?",
+     "Quelle valeur de la constante R ?",
+     "Quel volume molaire à 20 °C sous 1,013 × 10⁵ Pa ?",
+     "À quelle pression le modèle est-il valable ?"
+    ],
+    "steps": [
+     "Convertis la température en kelvins.",
+     "Applique p × V = n × R × T.",
+     "Calcule la grandeur inconnue."
+    ],
+    "answers": [
+     "environ 22,4 L",
+     "273 K",
+     "8,314 J/(mol·K)",
+     "environ 24,0 L",
+     "à basse pression"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l15": {
+   "fr": {
+    "title": "Intensité sonore et atténuation",
+    "theory": "Le niveau d’intensité sonore vaut L = 10 log(I ÷ I₀), avec I₀ = 10⁻¹² W/m². L’intensité diminue avec la distance (atténuation géométrique : I proportionnel à 1 ÷ d² pour une source ponctuelle) et par absorption dans le milieu. L’atténuation A = L₁ − L₂ s’exprime en dB. Doubler la distance à une source ponctuelle diminue le niveau de 6 dB.",
+    "sample": "Une sirène produit 100 dB à 10 m : à 20 m, le niveau vaut 94 dB ; à 40 m, 88 dB.",
+    "worked": "Chaque doublement de la distance divise l’intensité par 4, soit −6 dB.",
+    "exercises": [
+     "Écris l’expression du niveau d’intensité sonore.",
+     "Quelles sont les deux causes d’atténuation ?",
+     "Comment varie I avec la distance pour une source ponctuelle ?",
+     "Calcule le niveau à 80 m pour la sirène.",
+     "Calcule l’intensité correspondant à 60 dB."
+    ],
+    "test": [
+     "Quel niveau à 20 m de la sirène ?",
+     "Quel niveau à 40 m de la sirène ?",
+     "De combien diminue le niveau quand la distance double ?",
+     "Quelle intensité pour 60 dB ?",
+     "Quel niveau à 80 m de la sirène ?"
+    ],
+    "steps": [
+     "Relève le niveau de référence.",
+     "Calcule l’atténuation géométrique.",
+     "Déduis le niveau à la nouvelle distance."
+    ],
+    "answers": [
+     "94 dB",
+     "88 dB",
+     "6 dB",
+     "10⁻⁶ W/m²",
+     "82 dB"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l16": {
+   "fr": {
+    "title": "Diffraction",
+    "theory": "Une onde qui rencontre une ouverture ou un obstacle de dimension a proche de sa longueur d’onde λ est diffractée : elle s’étale. L’écart angulaire vaut θ = λ ÷ a (en radians). La diffraction limite la résolution des instruments d’optique et permet de mesurer de très petites dimensions, comme l’épaisseur d’un cheveu.",
+    "sample": "Un cheveu éclairé par un laser (λ = 633 nm) donne sur un écran à D = 2,00 m une tache centrale de largeur L = 2,5 cm. θ = L ÷ 2D = 6,25 × 10⁻³ rad, donc a = λ ÷ θ ≈ 1,0 × 10⁻⁴ m.",
+    "worked": "Le cheveu a un diamètre d’environ 0,10 mm, mesuré sans le toucher grâce à la diffraction.",
+    "exercises": [
+     "Quand le phénomène de diffraction est-il marqué ?",
+     "Écris l’expression de l’écart angulaire.",
+     "Comment mesure-t-on le diamètre d’un fil par diffraction ?",
+     "Calcule θ pour λ = 500 nm et a = 0,10 mm.",
+     "Pourquoi la diffraction limite-t-elle les télescopes ?"
+    ],
+    "test": [
+     "Quel diamètre du cheveu dans l’exemple ?",
+     "Quel écart angulaire dans l’exemple ?",
+     "Quelle longueur d’onde du laser de l’exemple ?",
+     "Quel écart angulaire pour 500 nm et 0,10 mm ?",
+     "En quelle unité exprime-t-on θ dans la formule ?"
+    ],
+    "steps": [
+     "Mesure la largeur de la tache centrale.",
+     "Calcule l’écart angulaire.",
+     "Déduis la dimension de l’obstacle."
+    ],
+    "answers": [
+     "environ 0,10 mm",
+     "6,25 × 10⁻³ rad",
+     "633 nm",
+     "5,0 × 10⁻³ rad",
+     "en radians"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l17": {
+   "fr": {
+    "title": "Interférences",
+    "theory": "Deux ondes cohérentes (même fréquence, déphasage constant) qui se superposent produisent des interférences. En un point, elles sont constructives si la différence de marche δ est un multiple entier de λ, destructives si δ est un multiple impair de λ ÷ 2. Avec les fentes d’Young, on observe des franges alternées d’interfrange i = λ × D ÷ b.",
+    "sample": "Fentes d’Young distantes de b = 0,20 mm, écran à D = 1,5 m, laser λ = 650 nm : i = 650 × 10⁻⁹ × 1,5 ÷ 2,0 × 10⁻⁴ ≈ 4,9 mm.",
+    "worked": "Mesurer l’interfrange sur plusieurs franges améliore la précision.",
+    "exercises": [
+     "Qu’est-ce que des sources cohérentes ?",
+     "Quand les interférences sont-elles constructives ?",
+     "Quand sont-elles destructives ?",
+     "Écris l’expression de l’interfrange.",
+     "Explique les couleurs d’une bulle de savon."
+    ],
+    "test": [
+     "Quel interfrange dans l’exemple ?",
+     "Quelle distance entre les fentes dans l’exemple ?",
+     "Quelle différence de marche donne une interférence constructive ?",
+     "Quelle différence de marche donne une interférence destructive ?",
+     "Quelle distance fentes-écran dans l’exemple ?"
+    ],
+    "steps": [
+     "Calcule la différence de marche.",
+     "Détermine la nature des interférences.",
+     "Calcule l’interfrange."
+    ],
+    "answers": [
+     "environ 4,9 mm",
+     "0,20 mm",
+     "un multiple entier de λ",
+     "un multiple impair de λ ÷ 2",
+     "1,5 m"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l18": {
+   "fr": {
+    "title": "L’effet Doppler",
+    "theory": "Quand une source et un récepteur sont en mouvement relatif, la fréquence reçue diffère de la fréquence émise : c’est l’effet Doppler. Si la source s’approche, la fréquence reçue augmente ; si elle s’éloigne, elle diminue. Pour une source s’approchant à vitesse v d’un récepteur fixe : f_R = f_E × c ÷ (c − v). Applications : radars routiers, échographie Doppler, mesure de la vitesse des étoiles.",
+    "sample": "Une ambulance émet à 680 Hz et s’approche à 25 m/s (c = 340 m/s) : f_R = 680 × 340 ÷ 315 ≈ 734 Hz.",
+    "worked": "Après son passage, elle s’éloigne et on entend f_R = 680 × 340 ÷ 365 ≈ 633 Hz : le son paraît plus grave.",
+    "exercises": [
+     "Décris l’effet Doppler.",
+     "Comment varie la fréquence quand la source s’approche ?",
+     "Écris l’expression de f_R pour une source qui s’approche.",
+     "Calcule f_R pour une source qui s’éloigne à 20 m/s en émettant 500 Hz.",
+     "Cite trois applications."
+    ],
+    "test": [
+     "Quelle fréquence perçue quand l’ambulance s’approche ?",
+     "Quelle fréquence perçue quand elle s’éloigne ?",
+     "Quelle fréquence émet l’ambulance ?",
+     "Le son paraît-il plus aigu quand la source s’approche ?",
+     "Quelle fréquence pour 500 Hz s’éloignant à 20 m/s ?"
+    ],
+    "steps": [
+     "Identifie le sens du mouvement relatif.",
+     "Choisis la bonne expression.",
+     "Calcule la fréquence reçue."
+    ],
+    "answers": [
+     "environ 734 Hz",
+     "environ 633 Hz",
+     "680 Hz",
+     "oui",
+     "environ 472 Hz"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l19": {
+   "fr": {
+    "title": "Lunette astronomique et grossissement",
+    "theory": "La lunette astronomique afocale associe un objectif de grande focale f’₁ et un oculaire de petite focale f’₂, le foyer image de l’objectif coïncidant avec le foyer objet de l’oculaire. L’image d’un astre (à l’infini) est rejetée à l’infini. Le grossissement est le rapport des diamètres apparents : G = θ’ ÷ θ = f’₁ ÷ f’₂. Le cercle oculaire est l’endroit où placer l’œil.",
+    "sample": "La Lune a un diamètre apparent de 9,0 × 10⁻³ rad. Avec G = 50, il devient 0,45 rad, soit environ 26°.",
+    "worked": "L’angle apparent est multiplié par le grossissement, ce qui révèle les détails de la surface lunaire.",
+    "exercises": [
+     "Décris le réglage afocal.",
+     "Définis le grossissement.",
+     "Établis G = f’₁ ÷ f’₂.",
+     "Calcule G pour f’₁ = 1,0 m et f’₂ = 20 mm.",
+     "Qu’est-ce que le cercle oculaire ?"
+    ],
+    "test": [
+     "Quel diamètre apparent de la Lune vue dans la lunette ?",
+     "Quel diamètre apparent à l’œil nu ?",
+     "Quel grossissement pour f’₁ = 1,0 m et f’₂ = 20 mm ?",
+     "Où se forme l’image finale dans le réglage afocal ?",
+     "Quel grossissement dans l’exemple ?"
+    ],
+    "steps": [
+     "Construis la marche d’un rayon.",
+     "Exprime les angles θ et θ’.",
+     "Calcule le grossissement."
+    ],
+    "answers": [
+     "0,45 rad",
+     "9,0 × 10⁻³ rad",
+     "50",
+     "à l’infini",
+     "50"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l20": {
+   "fr": {
+    "title": "Effet photoélectrique et dualité",
+    "theory": "L’effet photoélectrique est l’émission d’électrons par un métal éclairé, uniquement si la fréquence dépasse une fréquence seuil ν₀ = W₀ ÷ h. Le bilan énergétique d’Einstein (1905) s’écrit h × ν = W₀ + Ec_max. La lumière se comporte comme une onde (diffraction) et comme un flux de photons (effet photoélectrique) : c’est la dualité onde-particule. Les cellules photovoltaïques et les capteurs CCD exploitent cette interaction.",
+    "sample": "Le césium a W₀ = 1,9 eV. Une lumière de 450 nm (photons de 2,76 eV) éjecte des électrons d’énergie cinétique maximale 0,86 eV.",
+    "worked": "Le seuil correspond à λ₀ = h × c ÷ W₀ ≈ 650 nm : toute radiation de longueur d’onde plus courte est efficace.",
+    "exercises": [
+     "Décris l’effet photoélectrique.",
+     "Écris le bilan énergétique d’Einstein.",
+     "Calcule la fréquence seuil pour W₀ = 2,0 eV.",
+     "Qu’est-ce que la dualité onde-particule ?",
+     "Cite deux dispositifs exploitant l’effet photoélectrique."
+    ],
+    "test": [
+     "Quelle énergie cinétique maximale dans l’exemple ?",
+     "Quel travail d’extraction pour le césium ?",
+     "Quelle longueur d’onde seuil pour le césium ?",
+     "Quelle énergie ont les photons de 450 nm ?",
+     "En quelle année Einstein a-t-il publié son explication ?"
+    ],
+    "steps": [
+     "Calcule l’énergie du photon.",
+     "Compare-la au travail d’extraction.",
+     "Déduis l’énergie cinétique des électrons."
+    ],
+    "answers": [
+     "0,86 eV",
+     "1,9 eV",
+     "environ 650 nm",
+     "2,76 eV",
+     "1905"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l21": {
+   "fr": {
+    "title": "Le condensateur et le dipôle RC",
+    "theory": "Un condensateur stocke des charges : q = C × u, C étant la capacité en farads. L’intensité est i = dq/dt = C × du/dt. Lors de la charge d’un condensateur à travers une résistance R sous une tension E, u(t) = E × (1 − e^(−t/τ)) avec τ = R × C. À t = τ, la tension atteint 63 % de E ; après 5τ, la charge est pratiquement terminée.",
+    "sample": "R = 10 kΩ et C = 100 µF : τ = 10⁴ × 10⁻⁴ = 1,0 s. Sous E = 5,0 V, u(1,0 s) ≈ 3,2 V.",
+    "worked": "Après 5 s, soit 5τ, le condensateur est chargé à plus de 99 % de la tension E.",
+    "exercises": [
+     "Écris la relation entre charge et tension d’un condensateur.",
+     "Écris l’intensité en fonction de u.",
+     "Écris la solution u(t) lors de la charge.",
+     "Calcule τ pour R = 1 kΩ et C = 470 µF.",
+     "Cite une application du dipôle RC."
+    ],
+    "test": [
+     "Quelle valeur de τ = R × C pour le circuit de l’exemple ?",
+     "Quelle tension après 1,0 s dans l’exemple ?",
+     "Quel pourcentage de E est atteint à t = τ ?",
+     "Après combien de constantes de temps la charge est-elle quasi terminée ?",
+     "Quelle constante de temps pour 1 kΩ et 470 µF ?"
+    ],
+    "steps": [
+     "Écris la loi des mailles.",
+     "Établis l’équation différentielle.",
+     "Exploite la solution et τ."
+    ],
+    "answers": [
+     "1,0 s",
+     "environ 3,2 V",
+     "63 %",
+     "5",
+     "0,47 s"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l22": {
+   "fr": {
+    "title": "Capteurs capacitifs et décharge RC",
+    "theory": "Lors de la décharge d’un condensateur dans une résistance, u(t) = E × e^(−t/τ). Le dipôle RC sert à temporiser (flash, minuterie), à filtrer des signaux et à détecter : un écran tactile capacitif mesure la variation de capacité provoquée par le doigt. La constante de temps se détermine graphiquement par la tangente à l’origine ou par la valeur 37 % de E.",
+    "sample": "Un flash : C = 1 000 µF chargé sous 300 V stocke E = ½ × C × U² = 0,5 × 10⁻³ × 300² = 45 J, libérés en quelques millisecondes.",
+    "worked": "Une petite pile peut ainsi produire un éclair très puissant grâce au stockage dans le condensateur.",
+    "exercises": [
+     "Écris u(t) lors de la décharge.",
+     "Comment déterminer τ graphiquement ?",
+     "Écris l’énergie stockée dans un condensateur.",
+     "Explique le fonctionnement d’un écran tactile capacitif.",
+     "Calcule l’énergie stockée dans 470 µF sous 12 V."
+    ],
+    "test": [
+     "Quelle énergie stockée dans le flash ?",
+     "Quel pourcentage de E reste à t = τ lors de la décharge ?",
+     "Quelle tension de charge du flash ?",
+     "Quelle énergie dans 470 µF sous 12 V ?",
+     "Quelle grandeur varie quand un doigt touche un écran capacitif ?"
+    ],
+    "steps": [
+     "Relève la capacité et la tension.",
+     "Calcule l’énergie stockée.",
+     "Interprète la durée de décharge."
+    ],
+    "answers": [
+     "45 J",
+     "37 %",
+     "300 V",
+     "environ 0,034 J",
+     "la capacité"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l23": {
+   "fr": {
+    "title": "Mesure et précision en physique",
+    "theory": "Une mesure s’accompagne de son incertitude-type u(x). Pour une grandeur calculée, les incertitudes se combinent : pour un quotient ou un produit, u(y)/y = √((u(a)/a)² + (u(b)/b)²). On compare le résultat à une valeur de référence par le z-score |x − x_réf| ÷ u(x) ; une valeur inférieure à 2 indique un accord. Les simulations Monte-Carlo permettent aussi d’estimer les incertitudes.",
+    "sample": "La période d’un pendule est mesurée T = (2,01 ± 0,02) s et sa longueur ℓ = (1,000 ± 0,005) m. On calcule g = 4π² ℓ ÷ T² ≈ 9,77 m/s², avec une incertitude d’environ 0,2 m/s².",
+    "worked": "z = |9,77 − 9,81| ÷ 0,2 = 0,2 < 2 : la mesure est compatible avec la valeur de référence.",
+    "exercises": [
+     "Combine les incertitudes relatives d’un produit.",
+     "Qu’est-ce que le z-score ?",
+     "Calcule g pour T = 2,00 s et ℓ = 1,00 m.",
+     "Quelle mesure contribue le plus à l’incertitude dans l’exemple ?",
+     "À quoi sert une simulation Monte-Carlo ?"
+    ],
+    "test": [
+     "Quelle valeur de g dans l’exemple ?",
+     "Quelle incertitude sur g dans l’exemple ?",
+     "Quel z-score dans l’exemple ?",
+     "Quel seuil de z-score indique un accord ?",
+     "Quelle valeur de g pour T = 2,00 s et ℓ = 1,00 m ?"
+    ],
+    "steps": [
+     "Calcule la grandeur.",
+     "Combine les incertitudes relatives.",
+     "Compare avec la référence par le z-score."
+    ],
+    "answers": [
+     "environ 9,77 m/s²",
+     "environ 0,2 m/s²",
+     "0,2",
+     "2",
+     "environ 9,87 m/s²"
+    ]
+   }
+  },
+  "eu-year-fr-medium-terminale-l24": {
+   "fr": {
+    "title": "Cellule photovoltaïque et rendement",
+    "theory": "Une cellule photovoltaïque convertit l’énergie lumineuse en énergie électrique grâce à l’absorption de photons par un semi-conducteur (silicium). Sa caractéristique I = f(U) présente un point de puissance maximale. Son rendement η = P_max ÷ (E × S), E étant l’éclairement en W/m² et S la surface, est d’environ 20 % pour les panneaux actuels.",
+    "sample": "Un panneau de 1,6 m² reçoit 1 000 W/m² et fournit au mieux 320 W : η = 320 ÷ (1 000 × 1,6) = 0,20.",
+    "worked": "Le reste de l’énergie lumineuse reçue est réfléchi ou converti en énergie thermique.",
+    "exercises": [
+     "Quel matériau compose la plupart des cellules ?",
+     "Qu’est-ce que le point de puissance maximale ?",
+     "Écris l’expression du rendement.",
+     "Calcule η pour 250 W fournis par 1,5 m² sous 1 000 W/m².",
+     "Que devient l’énergie non convertie ?"
+    ],
+    "test": [
+     "Quel rendement du panneau de l’exemple ?",
+     "Quelle surface du panneau de l’exemple ?",
+     "Quel éclairement dans l’exemple ?",
+     "Quel rendement pour 250 W sur 1,5 m² sous 1 000 W/m² ?",
+     "Quelle puissance maximale fournit le panneau de l’exemple ?"
+    ],
+    "steps": [
+     "Calcule la puissance lumineuse reçue.",
+     "Relève la puissance électrique maximale.",
+     "Calcule le rendement."
+    ],
+    "answers": [
+     "0,20",
+     "1,6 m²",
+     "1 000 W/m²",
+     "environ 0,17",
+     "320 W"
+    ]
+   }
+  }
+ }
+}
