@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S2",
+ "version": "205028fc45a706c20a9f2a4a1c27c19bc69a510ad8ee88c94efb13a006037402",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010), in vigore nel 2026/27 per la classe seconda: Lingua e letteratura italiana, primo biennio — testo poetico (metrica, retorica), Eneide, I promessi sposi, teatro, primi documenti della letteratura italiana, sintassi del periodo, testo argomentativo",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lingua e letteratura italiana · Classe seconda liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Il testo poetico",
+   "keys": [
+    "eu-year-it-medium-s2-l01",
+    "eu-year-it-medium-s2-l02",
+    "eu-year-it-medium-s2-l03",
+    "eu-year-it-medium-s2-l04",
+    "eu-year-it-medium-s2-l05",
+    "eu-year-it-medium-s2-l06"
+   ]
+  },
+  {
+   "title": "Eneide e teatro",
+   "keys": [
+    "eu-year-it-medium-s2-l07",
+    "eu-year-it-medium-s2-l08",
+    "eu-year-it-medium-s2-l09",
+    "eu-year-it-medium-s2-l10",
+    "eu-year-it-medium-s2-l11",
+    "eu-year-it-medium-s2-l12"
+   ]
+  },
+  {
+   "title": "I promessi sposi e le origini",
+   "keys": [
+    "eu-year-it-medium-s2-l13",
+    "eu-year-it-medium-s2-l14",
+    "eu-year-it-medium-s2-l15",
+    "eu-year-it-medium-s2-l16",
+    "eu-year-it-medium-s2-l17",
+    "eu-year-it-medium-s2-l18"
+   ]
+  },
+  {
+   "title": "Lingua, varietà e scrittura",
+   "keys": [
+    "eu-year-it-medium-s2-l19",
+    "eu-year-it-medium-s2-l20",
+    "eu-year-it-medium-s2-l21",
+    "eu-year-it-medium-s2-l22",
+    "eu-year-it-medium-s2-l23",
+    "eu-year-it-medium-s2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s2-l01": {
+   "it": {
+    "title": "Il verso e il computo delle sillabe",
+    "theory": "Il verso italiano si misura in sillabe metriche, che possono differire da quelle grammaticali per le figure metriche: sinalefe (fusione di vocali tra parole), sineresi (fusione all’interno di parola), dialefe e dieresi (separazione). Si conta fino all’ultimo accento tonico più una sillaba: endecasillabo, settenario, novenario, ottonario.",
+    "sample": "«Nel / mez / zo / del / cam / min / di / no / stra / vi / ta» (Dante): 11 sillabe, accento principale sulla decima.",
+    "worked": "Il verso è piano (finisce con parola piana) e ha accento sulla decima sillaba: è un endecasillabo, il verso più importante della poesia italiana.",
+    "exercises": [
+     "Conta le sillabe metriche di «Sempre caro mi fu quest’ermo colle».",
+     "Che cos’è la sinalefe?",
+     "Distingui sineresi e dieresi.",
+     "Come si contano le sillabe di un verso tronco?",
+     "Scrivi un settenario."
+    ],
+    "test": [
+     "Quante sillabe ha il verso di Dante citato?",
+     "Su quale sillaba cade l’accento principale dell’endecasillabo?",
+     "Come si chiama la fusione di vocali tra due parole?",
+     "Come si chiama la separazione di vocali all’interno di una parola?",
+     "Qual è il verso più importante della poesia italiana?"
+    ],
+    "steps": [
+     "Dividi il verso in sillabe.",
+     "Applica le figure metriche.",
+     "Individua l’ultimo accento e classifica il verso."
+    ],
+    "answers": [
+     "11",
+     "sulla decima",
+     "sinalefe",
+     "dieresi",
+     "l’endecasillabo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l02": {
+   "it": {
+    "title": "Rime, strofe e forme metriche",
+    "theory": "La rima è l’identità di suono dalla vocale accentata in poi. Può essere baciata (AA), alternata (ABAB), incrociata (ABBA), incatenata (ABA BCB). Le strofe più diffuse sono distico, terzina, quartina, ottava. Le forme metriche principali: sonetto, canzone, ballata, madrigale; nel Novecento si diffonde il verso libero.",
+    "sample": "Sonetto petrarchesco: quartine ABBA ABBA, terzine CDE CDE.",
+    "worked": "Lo schema mostra rime incrociate nelle quartine e rime replicate nelle terzine: è la struttura classica del sonetto.",
+    "exercises": [
+     "Individua lo schema di rime di un sonetto.",
+     "Scrivi due versi a rima baciata.",
+     "Che cos’è l’ottava?",
+     "Che cos’è il verso libero?",
+     "Che cos’è l’assonanza?"
+    ],
+    "test": [
+     "Che schema hanno le quartine del sonetto petrarchesco?",
+     "Come si chiama lo schema ABA BCB?",
+     "Come si chiama lo schema AABB?",
+     "Quale strofa usa la Divina Commedia?",
+     "Quale forma poetica ha 14 versi?"
+    ],
+    "steps": [
+     "Segna con lettere le rime.",
+     "Riconosci lo schema.",
+     "Identifica la forma metrica."
+    ],
+    "answers": [
+     "ABBA ABBA",
+     "rima incatenata",
+     "rima baciata",
+     "la terzina",
+     "il sonetto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l03": {
+   "it": {
+    "title": "Le figure retoriche di suono e di ordine",
+    "theory": "Le figure di suono creano musicalità: allitterazione (ripetizione di suoni), onomatopea (imitazione di rumori), paronomasia (accostamento di parole simili). Le figure di ordine modificano la disposizione: anafora (ripetizione a inizio verso), anastrofe (inversione), iperbato (separazione di parole legate), chiasmo (ABBA), climax (gradazione).",
+    "sample": "«Le donne, i cavallier, l’arme, gli amori» (Ariosto); «Odi greggi belar, muggire armenti» (Leopardi).",
+    "worked": "Ariosto elenca i temi del poema con un’enumerazione; Leopardi usa un chiasmo: verbo-nome, nome-verbo (greggi belar, muggire armenti).",
+    "exercises": [
+     "Trova l’allitterazione in «di me medesmo meco mi vergogno».",
+     "Scrivi un esempio di anafora.",
+     "Che cos’è un chiasmo?",
+     "Trova un’onomatopea in Pascoli.",
+     "Che cos’è il climax?"
+    ],
+    "test": [
+     "Quale figura c’è in «Odi greggi belar, muggire armenti»?",
+     "Quale figura imita i rumori?",
+     "Come si chiama la ripetizione di parole a inizio verso?",
+     "Quale figura è l’inversione dell’ordine normale?",
+     "Quale figura ripete gli stessi suoni?"
+    ],
+    "steps": [
+     "Prima: Leggi ad alta voce.",
+     "Osserva suoni e ordine delle parole.",
+     "Classifica la figura."
+    ],
+    "answers": [
+     "chiasmo",
+     "onomatopea",
+     "anafora",
+     "anastrofe",
+     "allitterazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l04": {
+   "it": {
+    "title": "Le figure retoriche di significato",
+    "theory": "Le figure di significato modificano il senso delle parole: similitudine (paragone con «come»), metafora (paragone sottinteso), metonimia (scambio per contiguità: «leggere Dante»), sineddoche (parte per il tutto), personificazione, sinestesia (unione di sensi diversi), ossimoro (contrari accostati), iperbole (esagerazione), antitesi.",
+    "sample": "«Urlo nero della madre» (Quasimodo): sinestesia. «Pace non trovo, et non ò da far guerra» (Petrarca): antitesi.",
+    "worked": "Quasimodo unisce udito e vista; Petrarca contrappone pace e guerra per esprimere il conflitto interiore dell’innamorato.",
+    "exercises": [
+     "Distingui similitudine e metafora.",
+     "Trova la metonimia in «bere un bicchiere».",
+     "Scrivi un ossimoro.",
+     "Che cos’è la sineddoche?",
+     "Trova una personificazione in una poesia."
+    ],
+    "test": [
+     "Quale figura c’è in «urlo nero»?",
+     "Quale figura c’è in «Pace non trovo, et non ò da far guerra»?",
+     "Quale figura accosta parole di significato opposto?",
+     "Quale figura c’è in «leggere Dante»?",
+     "Quale figura è un’esagerazione?"
+    ],
+    "steps": [
+     "Individua l’espressione insolita.",
+     "Riconosci lo spostamento di significato.",
+     "Classifica la figura."
+    ],
+    "answers": [
+     "sinestesia",
+     "antitesi",
+     "ossimoro",
+     "metonimia",
+     "iperbole"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l05": {
+   "it": {
+    "title": "Analizzare e commentare una poesia",
+    "theory": "L’analisi di una poesia segue alcuni passaggi: lettura e parafrasi; analisi metrica (versi, rime, strofe); analisi del linguaggio (lessico, sintassi, figure retoriche); individuazione dei temi; commento e interpretazione, con collegamenti al contesto e all’autore. Il commento deve essere argomentato.",
+    "sample": "Ungaretti, «Mattina» (1917): «M’illumino / d’immenso».",
+    "worked": "Due versi brevissimi, senza punteggiatura: il poeta, al mattino, si sente pieno di luce davanti all’infinito; la brevità esprime l’intensità del momento.",
+    "exercises": [
+     "Scrivi la parafrasi di una poesia breve.",
+     "Analizza metrica e figure di «Soldati».",
+     "Individua i temi di una poesia a scelta.",
+     "Scrivi un commento di dieci righe a «Mattina».",
+     "Collega una poesia al contesto storico."
+    ],
+    "test": [
+     "In quale anno fu scritta «Mattina»?",
+     "Quanti versi ha «Mattina»?",
+     "Chi ha scritto «Mattina»?",
+     "Quale fase dell’analisi spiega il testo con parole semplici?",
+     "Che cosa esprime la brevità di «Mattina»?"
+    ],
+    "steps": [
+     "Prima: Leggi e parafrasa.",
+     "Analizza forma e linguaggio.",
+     "Interpreta e commenta."
+    ],
+    "answers": [
+     "1917",
+     "due",
+     "Giuseppe Ungaretti",
+     "la parafrasi",
+     "l’intensità del momento"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l06": {
+   "it": {
+    "title": "Poeti del Novecento e di oggi",
+    "theory": "Il biennio propone letture di poeti italiani del Novecento: Saba, Ungaretti, Montale, Quasimodo, Pavese, Caproni, Alda Merini, Wisława Szymborska tra gli stranieri. Le loro poesie affrontano temi universali (amore, guerra, natura, identità) con linguaggi diversi, dal verso tradizionale al verso libero.",
+    "sample": "Quasimodo, «Ed è subito sera»: «Ognuno sta solo sul cuor della terra / trafitto da un raggio di sole: / ed è subito sera».",
+    "worked": "In tre versi il poeta esprime la solitudine dell’uomo e la brevità della vita: il sole è vita e illusione, la sera rappresenta la morte.",
+    "exercises": [
+     "Scegli una poesia del Novecento e analizzala.",
+     "Che cosa rappresenta la sera nella poesia di Quasimodo?",
+     "Confronta Saba e Montale.",
+     "Leggi una poesia di Alda Merini.",
+     "Che temi affronta la poesia del Novecento?"
+    ],
+    "test": [
+     "Chi ha scritto «Ed è subito sera»?",
+     "Quanti versi ha la poesia di Quasimodo?",
+     "Da che cosa è trafitto l’uomo?",
+     "Dove sta ognuno nella poesia?",
+     "Che cosa rappresenta la sera?"
+    ],
+    "steps": [
+     "Prima: Leggi la poesia.",
+     "Individua immagini e temi.",
+     "Collega il testo all’autore."
+    ],
+    "answers": [
+     "Salvatore Quasimodo",
+     "tre",
+     "da un raggio di sole",
+     "solo sul cuor della terra",
+     "la morte"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l07": {
+   "it": {
+    "title": "L’Eneide: Virgilio e Roma",
+    "theory": "L’Eneide, scritta da Virgilio tra il 29 e il 19 a.C., in 12 libri, narra il viaggio di Enea da Troia distrutta al Lazio, dove i suoi discendenti fonderanno Roma. I primi sei libri ricordano l’Odissea (viaggio), gli ultimi sei l’Iliade (guerra). Il poema celebra Augusto, discendente di Enea, e i valori romani: pietas, dovere, destino.",
+    "sample": "Enea fugge da Troia in fiamme portando sulle spalle il padre Anchise e tenendo per mano il figlio Ascanio.",
+    "worked": "L’immagine simboleggia la pietas: Enea salva la famiglia e gli dei patri, rispettando il passato e assicurando il futuro.",
+    "exercises": [
+     "Quanti libri ha l’Eneide?",
+     "Perché l’Eneide celebra Augusto?",
+     "Che cos’è la pietas?",
+     "Come si dividono i 12 libri?",
+     "Racconta la fuga da Troia."
+    ],
+    "test": [
+     "Chi scrisse l’Eneide?",
+     "Chi è il padre di Enea?",
+     "Chi è il figlio di Enea?",
+     "In quale regione arriva Enea?",
+     "Chi era imperatore quando Virgilio scrisse l’Eneide?"
+    ],
+    "steps": [
+     "Colloca l’opera nel contesto augusteo.",
+     "Individua la struttura.",
+     "Riconosci i valori romani."
+    ],
+    "answers": [
+     "Virgilio",
+     "Anchise",
+     "Ascanio",
+     "nel Lazio",
+     "Augusto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l08": {
+   "it": {
+    "title": "Didone ed Enea",
+    "theory": "Nel libro IV Didone, regina di Cartagine, si innamora di Enea. Gli dei ricordano all’eroe il suo destino: fondare una nuova patria in Italia. Enea parte di nascosto; Didone, disperata, maledice i Troiani e si uccide sul rogo. La maledizione anticipa le guerre puniche tra Roma e Cartagine.",
+    "sample": "Didone a Enea: «Chi ti fa fuggire? Me?». Enea risponde: «Italiam non sponte sequor» («Non per mia volontà vado in Italia»).",
+    "worked": "Enea soffre ma obbedisce al fato: il conflitto tra sentimento e dovere rende tragico il personaggio di Didone e umano quello di Enea.",
+    "exercises": [
+     "Chi è Didone?",
+     "Perché Enea abbandona Didone?",
+     "Che cosa significa «Italiam non sponte sequor»?",
+     "Quale evento storico anticipa la maledizione di Didone?",
+     "Confronta Didone con un’eroina tragica."
+    ],
+    "test": [
+     "Di quale città è regina Didone?",
+     "In quale libro dell’Eneide si trova l’episodio?",
+     "Come muore Didone?",
+     "Verso quale terra deve andare Enea?",
+     "Quali guerre anticipa la maledizione di Didone?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Individua il conflitto.",
+     "Collega mito e storia."
+    ],
+    "answers": [
+     "Cartagine",
+     "il IV",
+     "si uccide sul rogo",
+     "l’Italia",
+     "le guerre puniche"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l09": {
+   "it": {
+    "title": "Eurialo e Niso, Enea e Turno",
+    "theory": "Nel libro IX due giovani amici troiani, Eurialo e Niso, tentano una sortita notturna nel campo nemico e muoiono insieme. Nel libro XII Enea affronta in duello Turno, re dei Rutuli; vorrebbe risparmiarlo, ma vede la cintura di Pallante, giovane alleato ucciso da Turno, e lo uccide.",
+    "sample": "Niso, vedendo Eurialo catturato, esce dal nascondiglio gridando «Me, me, adsum qui feci!» («Sono io, sono io il colpevole!») e muore accanto all’amico.",
+    "worked": "L’episodio esalta l’amicizia fino al sacrificio: Niso preferisce morire con Eurialo piuttosto che salvarsi da solo.",
+    "exercises": [
+     "Chi sono Eurialo e Niso?",
+     "Che cosa grida Niso?",
+     "Perché Enea uccide Turno?",
+     "Chi era Pallante?",
+     "Quale valore esalta l’episodio di Eurialo e Niso?"
+    ],
+    "test": [
+     "In quale libro si trova l’episodio di Eurialo e Niso?",
+     "Di quale popolo è re Turno?",
+     "Quale oggetto convince Enea a uccidere Turno?",
+     "Con chi muore Niso?",
+     "Con quale episodio si chiude l’Eneide?"
+    ],
+    "steps": [
+     "Prima: Leggi gli episodi.",
+     "Individua i valori e i conflitti.",
+     "Interpreta il finale del poema."
+    ],
+    "answers": [
+     "il IX",
+     "dei Rutuli",
+     "la cintura di Pallante",
+     "con Eurialo",
+     "con il duello tra Enea e Turno"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l10": {
+   "it": {
+    "title": "Il testo teatrale",
+    "theory": "Il testo teatrale è scritto per essere rappresentato. È diviso in atti e scene; contiene battute (dialoghi, monologhi, a parte) e didascalie (indicazioni per regia e attori). La tragedia rappresenta conflitti e morte di personaggi elevati; la commedia rappresenta situazioni comiche con lieto fine. Le origini sono nel teatro greco.",
+    "sample": "«ANTIGONE (a voce bassa): Lo seppellirò io, mio fratello» — tra parentesi la didascalia, poi la battuta.",
+    "worked": "La didascalia indica il tono della voce; la battuta rivela la decisione di Antigone di sfidare la legge per seppellire il fratello.",
+    "exercises": [
+     "Che cos’è una didascalia?",
+     "Che differenza c’è tra tragedia e commedia?",
+     "Che cos’è un monologo?",
+     "Scrivi una breve scena teatrale con didascalie.",
+     "Che cos’è un «a parte»?"
+    ],
+    "test": [
+     "Chi vuole seppellire il fratello?",
+     "Che cosa indica la didascalia dell’esempio?",
+     "In che cosa è diviso un testo teatrale?",
+     "Quale genere teatrale ha di solito un lieto fine?",
+     "Dove nacque il teatro occidentale?"
+    ],
+    "steps": [
+     "Leggi il testo teatrale.",
+     "Distingui battute e didascalie.",
+     "Analizza personaggi e conflitto."
+    ],
+    "answers": [
+     "Antigone",
+     "il tono della voce",
+     "in atti e scene",
+     "la commedia",
+     "in Grecia"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l11": {
+   "it": {
+    "title": "Antigone e la tragedia greca",
+    "theory": "Antigone di Sofocle (442 a.C. circa) racconta il conflitto tra la legge dello Stato, rappresentata dal re Creonte che vieta di seppellire Polinice, e la legge morale e divina, seguita da Antigone che seppellisce il fratello. Antigone è condannata e si uccide; Creonte perde il figlio Emone e la moglie.",
+    "sample": "Antigone a Creonte: «Non credevo che i tuoi decreti avessero tanta forza da superare le leggi non scritte degli dei».",
+    "worked": "Antigone contrappone le leggi umane a quelle eterne della coscienza: il conflitto è ancora attuale (obiezione di coscienza, diritti).",
+    "exercises": [
+     "Chi è Creonte?",
+     "Perché Antigone disobbedisce?",
+     "Che cosa sono le «leggi non scritte»?",
+     "Quali conseguenze ha la scelta di Creonte?",
+     "Perché Antigone è ancora attuale?"
+    ],
+    "test": [
+     "Chi ha scritto Antigone?",
+     "Quale fratello vuole seppellire Antigone?",
+     "Come si chiama il figlio di Creonte?",
+     "In quale anno circa fu rappresentata Antigone?",
+     "Quali leggi segue Antigone?"
+    ],
+    "steps": [
+     "Leggi le battute principali.",
+     "Individua le due posizioni.",
+     "Valuta il conflitto."
+    ],
+    "answers": [
+     "Sofocle",
+     "Polinice",
+     "Emone",
+     "442 a.C.",
+     "le leggi non scritte degli dei"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l12": {
+   "it": {
+    "title": "Pirandello e il teatro del Novecento",
+    "theory": "Nel Novecento il teatro rinnova le forme. Luigi Pirandello in «Sei personaggi in cerca d’autore» (1921) fa irrompere sul palcoscenico personaggi rifiutati dal loro autore, che chiedono di vivere il loro dramma: è il «teatro nel teatro». Eduardo De Filippo rappresenta la Napoli popolare («Natale in casa Cupiello», «Napoli milionaria!»).",
+    "sample": "Durante le prove di una commedia entrano sei personaggi (Padre, Madre, Figliastra, Figlio, Giovinetto, Bambina) che chiedono al Capocomico di rappresentare la loro storia.",
+    "worked": "La finzione si sovrappone alla realtà: Pirandello riflette sul rapporto tra vita e arte, personaggio e attore.",
+    "exercises": [
+     "Che cos’è il «teatro nel teatro»?",
+     "Chi sono i sei personaggi?",
+     "Chi è Eduardo De Filippo?",
+     "Che cosa vogliono i personaggi dal Capocomico?",
+     "Quale riflessione propone Pirandello?"
+    ],
+    "test": [
+     "In quale anno fu rappresentato «Sei personaggi»?",
+     "A chi chiedono di recitare i personaggi?",
+     "Quale città rappresenta Eduardo?",
+     "Quanti sono i personaggi?",
+     "Che cosa stanno facendo gli attori quando arrivano i personaggi?"
+    ],
+    "steps": [
+     "Leggi la scena iniziale.",
+     "Individua realtà e finzione.",
+     "Rifletti sul significato."
+    ],
+    "answers": [
+     "1921",
+     "al Capocomico",
+     "Napoli",
+     "sei",
+     "le prove di una commedia"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l13": {
+   "it": {
+    "title": "I promessi sposi: genesi e struttura",
+    "theory": "Manzoni lavorò al romanzo per vent’anni: «Fermo e Lucia» (1821-23), prima edizione (1827, la «ventisettana») e edizione definitiva (1840-42, la «quarantana»), con la lingua rivista sul fiorentino colto. Il romanzo, in 38 capitoli, finge di trascrivere un manoscritto anonimo del Seicento.",
+    "sample": "Introduzione: «L’Historia si può veramente deffinire una guerra illustre contro il Tempo…» — il narratore finge di copiare il manoscritto secentesco.",
+    "worked": "L’espediente del manoscritto ritrovato dà verosimiglianza alla storia e permette a Manzoni di commentare con ironia lo stile barocco.",
+    "exercises": [
+     "Quali sono le tre redazioni del romanzo?",
+     "Che cos’è l’espediente del manoscritto ritrovato?",
+     "Perché Manzoni rivide la lingua?",
+     "Quanti capitoli ha il romanzo?",
+     "Che cos’è la «quarantana»?"
+    ],
+    "test": [
+     "Come si chiamava la prima stesura?",
+     "In quale anno uscì la prima edizione?",
+     "In quale secolo è ambientato il manoscritto?",
+     "Su quale lingua fu rivisto il romanzo?",
+     "Quanti capitoli ha l’edizione definitiva?"
+    ],
+    "steps": [
+     "Ricostruisci la genesi dell’opera.",
+     "Analizza l’introduzione.",
+     "Riconosci l’espediente narrativo."
+    ],
+    "answers": [
+     "Fermo e Lucia",
+     "1827",
+     "nel Seicento",
+     "il fiorentino colto",
+     "38"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l14": {
+   "it": {
+    "title": "Personaggi dei Promessi sposi: Gertrude e l’Innominato",
+    "theory": "Accanto a Renzo, Lucia, don Abbondio e don Rodrigo, Manzoni crea personaggi complessi. Gertrude, la monaca di Monza, è costretta dal padre a farsi suora e diventa complice del male. L’Innominato, potente criminale, dopo una notte di tormento si converte incontrando il cardinale Federigo Borromeo e libera Lucia.",
+    "sample": "«La sventurata rispose» (cap. X): con tre parole Manzoni racconta la caduta di Gertrude, che accetta le attenzioni di Egidio.",
+    "worked": "La reticenza del narratore lascia intuire la colpa senza descriverla: la frase breve ha una forza drammatica enorme.",
+    "exercises": [
+     "Perché Gertrude diventa monaca?",
+     "Spiega la frase «La sventurata rispose».",
+     "Racconta la conversione dell’Innominato.",
+     "Chi è il cardinale Federigo Borromeo?",
+     "Confronta Gertrude e Lucia."
+    ],
+    "test": [
+     "In quale capitolo si trova «La sventurata rispose»?",
+     "Chi costringe Gertrude a farsi suora?",
+     "In quale città è monaca Gertrude?",
+     "Chi libera Lucia?",
+     "Chi incontra l’Innominato prima di convertirsi?"
+    ],
+    "steps": [
+     "Leggi i capitoli dedicati al personaggio.",
+     "Analizza la sua psicologia.",
+     "Interpreta il ruolo nel romanzo."
+    ],
+    "answers": [
+     "il X",
+     "il padre",
+     "a Monza",
+     "l’Innominato",
+     "il cardinale Federigo Borromeo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l15": {
+   "it": {
+    "title": "La peste e la Provvidenza",
+    "theory": "Nei capitoli XXXI-XXXII Manzoni ricostruisce come uno storico la peste di Milano del 1630, denunciando l’ignoranza e la caccia agli untori. Nel lazzaretto Renzo ritrova Lucia e fra Cristoforo. Il tema della Provvidenza attraversa il romanzo: Dio guida la storia anche attraverso il dolore. Il «sugo della storia» è la fiducia in Dio.",
+    "sample": "La madre di Cecilia consegna ai monatti la figlia morta, vestita di bianco, chiedendo che non sia toccata da altri.",
+    "worked": "Il brano commovente mostra la dignità umana anche nella tragedia: la madre affronta la morte della figlia con amore e compostezza.",
+    "exercises": [
+     "Come racconta Manzoni la peste?",
+     "Chi erano gli untori?",
+     "Racconta l’episodio della madre di Cecilia.",
+     "Che cos’è il «sugo della storia»?",
+     "Dove ritrova Renzo Lucia?"
+    ],
+    "test": [
+     "In quale anno scoppiò la peste di Milano?",
+     "Chi ritrova Renzo nel lazzaretto oltre a Lucia?",
+     "Chi trasporta i morti di peste?",
+     "Di che colore è vestita Cecilia?",
+     "Quale tema religioso attraversa il romanzo?"
+    ],
+    "steps": [
+     "Prima: Leggi i capitoli.",
+     "Distingui storia e invenzione.",
+     "Rifletti sul tema della Provvidenza."
+    ],
+    "answers": [
+     "1630",
+     "fra Cristoforo",
+     "i monatti",
+     "di bianco",
+     "la Provvidenza"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l16": {
+   "it": {
+    "title": "Le origini della letteratura: la poesia religiosa e i Siciliani",
+    "theory": "Le prime opere letterarie in volgare nascono nel Duecento. La poesia religiosa umbra (Francesco d’Assisi, Iacopone da Todi) loda Dio; la Scuola siciliana, alla corte di Federico II, crea una poesia d’amore in volgare siciliano illustre (Giacomo da Lentini, inventore del sonetto). La poesia toscana di transizione prepara lo Stilnovo.",
+    "sample": "Giacomo da Lentini: «Amor è uno desio che ven da core / per abondanza di gran piacimento».",
+    "worked": "Il poeta definisce l’amore come un desiderio che nasce dal cuore per un grande piacere: la poesia siciliana riflette sulla natura dell’amore.",
+    "exercises": [
+     "Che cos’è la Scuola siciliana?",
+     "Chi inventò il sonetto?",
+     "Chi era Iacopone da Todi?",
+     "Fai la parafrasi dei versi di Giacomo da Lentini.",
+     "Quale imperatore accoglieva i poeti siciliani?"
+    ],
+    "test": [
+     "In quale secolo nasce la letteratura in volgare?",
+     "Chi è considerato l’inventore del sonetto?",
+     "Alla corte di quale sovrano nasce la Scuola siciliana?",
+     "Quale tema tratta la poesia siciliana?",
+     "Da dove nasce l’amore secondo Giacomo da Lentini?"
+    ],
+    "steps": [
+     "Colloca il testo nel Duecento.",
+     "Poi: Leggi e parafrasa.",
+     "Infine: Individua il tema."
+    ],
+    "answers": [
+     "nel Duecento",
+     "Giacomo da Lentini",
+     "Federico II",
+     "l’amore",
+     "dal cuore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l17": {
+   "it": {
+    "title": "Lo Stilnovo",
+    "theory": "Il Dolce stil novo, nella seconda metà del Duecento, nasce a Bologna con Guido Guinizzelli e fiorisce a Firenze con Guido Cavalcanti e il giovane Dante. La donna è un angelo che porta l’uomo a Dio (donna-angelo); solo chi ha il «cor gentile», cioè nobiltà d’animo, può amare. Lo stile è dolce e raffinato.",
+    "sample": "Dante, «Tanto gentile e tanto onesta pare / la donna mia quand’ella altrui saluta».",
+    "worked": "Beatrice appare così nobile e dignitosa quando saluta che tutti ammutoliscono: è la donna-angelo che rivela la grandezza di Dio.",
+    "exercises": [
+     "Che cos’è la donna-angelo?",
+     "Che cosa significa «cor gentile»?",
+     "Chi fondò lo Stilnovo?",
+     "Fai la parafrasi dei primi due versi di «Tanto gentile».",
+     "Quali poeti appartengono allo Stilnovo?"
+    ],
+    "test": [
+     "In quale città nasce lo Stilnovo?",
+     "Chi è la donna di «Tanto gentile»?",
+     "Chi scrisse «Al cor gentil rempaira sempre amore»?",
+     "A chi porta l’uomo la donna-angelo?",
+     "Che cosa significa «pare» nel sonetto di Dante?"
+    ],
+    "steps": [
+     "Prima: Leggi il sonetto.",
+     "Individua le caratteristiche stilnoviste.",
+     "Spiega l’immagine della donna."
+    ],
+    "answers": [
+     "Bologna",
+     "Beatrice",
+     "Guido Guinizzelli",
+     "a Dio",
+     "appare"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l18": {
+   "it": {
+    "title": "Il testo argomentativo e la sintassi del periodo",
+    "theory": "Nel testo argomentativo si sostiene una tesi con argomenti, si confuta l’antitesi e si conclude. La sintassi del periodo serve a esprimere i rapporti logici: subordinate causali (poiché), concessive (sebbene), consecutive (tanto che), finali (affinché), ipotetiche (se). Un periodo ben costruito rende chiaro il ragionamento.",
+    "sample": "«Sebbene i social network favoriscano i contatti, poiché riducono il dialogo diretto, possono creare isolamento.»",
+    "worked": "«Sebbene…» è concessiva (concede un punto all’antitesi), «poiché…» è causale (argomento): la sintassi struttura l’argomentazione.",
+    "exercises": [
+     "Scrivi un testo argomentativo sull’uso dei social network.",
+     "Analizza le subordinate di un periodo complesso.",
+     "Scrivi un periodo con una concessiva.",
+     "Trova la tesi in un editoriale di giornale.",
+     "Confuta un’antitesi con un argomento logico."
+    ],
+    "test": [
+     "Che subordinata è «sebbene i social network favoriscano i contatti»?",
+     "Che subordinata è «poiché riducono il dialogo diretto»?",
+     "Qual è la principale nel periodo?",
+     "Quale subordinata esprime uno scopo?",
+     "Quale subordinata esprime una condizione?"
+    ],
+    "steps": [
+     "Prima: Formula la tesi.",
+     "Costruisci periodi con rapporti logici chiari.",
+     "Rivedi coerenza e coesione."
+    ],
+    "answers": [
+     "concessiva",
+     "causale",
+     "possono creare isolamento",
+     "la finale",
+     "l’ipotetica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l19": {
+   "it": {
+    "title": "Dal latino all’italiano",
+    "theory": "L’italiano deriva dal latino volgare, cioè parlato. Nel passaggio si verificano fenomeni regolari: caduta delle consonanti finali (amat → ama), dittongamento delle vocali toniche brevi (pedem → piede, bonum → buono), passaggio dei nessi consonantici (factum → fatto, plenum → pieno), scomparsa dei casi sostituiti da preposizioni e articoli.",
+    "sample": "Latino «oculum» → latino volgare «oclum» → italiano «occhio».",
+    "worked": "Cade la vocale atona interna (oculum diventa oclum), poi il nesso CL diventa CCHI e cade la M finale: la parola latina diventa «occhio».",
+    "exercises": [
+     "Spiega il passaggio da «pedem» a «piede».",
+     "Che cos’è il latino volgare?",
+     "Spiega il passaggio da «factum» a «fatto».",
+     "Come si sono sostituiti i casi latini?",
+     "Trova l’origine latina di «pieno»."
+    ],
+    "test": [
+     "Da quale parola latina deriva «occhio»?",
+     "Che cosa cade nel passaggio da «amat» ad «ama»?",
+     "Che fenomeno c’è in «bonum» → «buono»?",
+     "Da quale parola latina deriva «fatto»?",
+     "Che cosa sostituisce i casi latini in italiano?"
+    ],
+    "steps": [
+     "Parti dalla parola latina.",
+     "Applica i fenomeni di evoluzione.",
+     "Arriva alla forma italiana."
+    ],
+    "answers": [
+     "oculum",
+     "la consonante finale",
+     "dittongamento",
+     "factum",
+     "preposizioni e articoli"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l20": {
+   "it": {
+    "title": "Le varietà della lingua",
+    "theory": "La lingua varia secondo diverse dimensioni: nel tempo (diacronia), nello spazio (diatopia: italiani regionali e dialetti), secondo il gruppo sociale (diastratia), la situazione comunicativa (diafasia: registri formale, medio, informale) e il mezzo (diamesia: scritto, parlato, trasmesso). I linguaggi settoriali sono propri delle discipline.",
+    "sample": "Formale: «La prego di accomodarsi». Informale: «Siediti pure». Gergale giovanile: «Bella, siediti!».",
+    "worked": "La stessa richiesta cambia forma secondo la situazione e i parlanti: è un esempio di variazione diafasica e diastratica.",
+    "exercises": [
+     "Che cos’è la variazione diafasica?",
+     "Riscrivi un messaggio informale in registro formale.",
+     "Trova tre termini del linguaggio medico.",
+     "Che cos’è la diamesia?",
+     "Che differenza c’è tra italiano regionale e dialetto?"
+    ],
+    "test": [
+     "Quale variazione dipende dalla situazione comunicativa?",
+     "Quale variazione dipende dal luogo?",
+     "Quale variazione dipende dal gruppo sociale?",
+     "In quale registro è «La prego di accomodarsi»?",
+     "Quale variazione dipende dal mezzo?"
+    ],
+    "steps": [
+     "Osserva situazione e parlanti.",
+     "Individua la dimensione di variazione.",
+     "Scegli il registro adatto."
+    ],
+    "answers": [
+     "diafasica",
+     "diatopica",
+     "diastratica",
+     "formale",
+     "diamesica"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l21": {
+   "it": {
+    "title": "Il testo giornalistico",
+    "theory": "L’articolo di cronaca risponde alle 5 W: who (chi), what (che cosa), when (quando), where (dove), why (perché). Ha titolo, occhiello, sommario, attacco (lead) e corpo, con le informazioni in ordine di importanza decrescente (piramide rovesciata). L’editoriale e l’articolo di opinione esprimono invece un punto di vista.",
+    "sample": "Lead: «Ieri mattina a Bologna un incendio ha distrutto un magazzino in via Emilia; nessun ferito. Le cause sono in corso di accertamento».",
+    "worked": "In due frasi il lead risponde a quando (ieri mattina), dove (Bologna, via Emilia), che cosa (incendio), chi (nessun ferito) e perché (cause da accertare).",
+    "exercises": [
+     "Quali sono le 5 W?",
+     "Scrivi un articolo di cronaca su un evento scolastico.",
+     "Che cos’è la piramide rovesciata?",
+     "Distingui cronaca ed editoriale.",
+     "Scrivi un titolo efficace per un articolo."
+    ],
+    "test": [
+     "In quale città è avvenuto l’incendio?",
+     "Che cosa ha distrutto l’incendio?",
+     "Ci sono stati feriti?",
+     "Come si chiama l’attacco dell’articolo?",
+     "In quale via si trovava il magazzino?"
+    ],
+    "steps": [
+     "Raccogli le informazioni con le 5 W.",
+     "Poi: Scrivi il lead.",
+     "Sviluppa il corpo per importanza decrescente."
+    ],
+    "answers": [
+     "a Bologna",
+     "un magazzino",
+     "no, nessun ferito",
+     "lead",
+     "in via Emilia"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l22": {
+   "it": {
+    "title": "La recensione",
+    "theory": "La recensione presenta e valuta un’opera (libro, film, spettacolo). Contiene dati essenziali (titolo, autore, anno, genere), una breve presentazione della trama senza rivelare il finale, l’analisi di aspetti significativi (personaggi, stile, temi) e un giudizio motivato. Unisce parti espositive e argomentative.",
+    "sample": "«“Wonder” di R.J. Palacio (2012) racconta l’arrivo a scuola di Auggie, un ragazzo con una malformazione al viso. Il punto di vista multiplo rende il romanzo coinvolgente. Consigliato.»",
+    "worked": "La recensione dà i dati dell’opera, presenta la trama senza svelare il finale, valuta una scelta narrativa e conclude con un giudizio.",
+    "exercises": [
+     "Scrivi la recensione di un film visto di recente.",
+     "Quali sono le parti di una recensione?",
+     "Perché non si deve rivelare il finale?",
+     "Trova un aspetto da valutare in un romanzo letto.",
+     "Scrivi un giudizio motivato su un libro."
+    ],
+    "test": [
+     "Chi ha scritto «Wonder»?",
+     "In quale anno fu pubblicato «Wonder»?",
+     "Come si chiama il protagonista di «Wonder»?",
+     "Quale scelta narrativa viene valutata?",
+     "Quale giudizio conclude la recensione?"
+    ],
+    "steps": [
+     "Presenta i dati dell’opera.",
+     "Riassumi la trama senza il finale.",
+     "Analizza ed esprimi un giudizio motivato."
+    ],
+    "answers": [
+     "R.J. Palacio",
+     "2012",
+     "Auggie",
+     "il punto di vista multiplo",
+     "consigliato"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l23": {
+   "it": {
+    "title": "La lettera formale e l’e-mail",
+    "theory": "La lettera formale e l’e-mail istituzionale seguono regole precise: intestazione del mittente, destinatario, data, oggetto, formula di apertura (Gentile…, Egregio…), testo chiaro e cortese con il «Lei», formula di chiusura (Cordiali saluti, Distinti saluti) e firma. Nell’e-mail l’oggetto deve essere sintetico e preciso.",
+    "sample": "Oggetto: Richiesta di informazioni sul corso di teatro. «Gentile segreteria, vorrei sapere quando inizia il corso…»",
+    "worked": "L’oggetto indica subito lo scopo; la formula di apertura e il registro cortese sono adatti a un destinatario istituzionale.",
+    "exercises": [
+     "Scrivi un’e-mail al dirigente scolastico per proporre un’iniziativa.",
+     "Quali sono le parti di una lettera formale?",
+     "Correggi un’e-mail scritta in registro troppo informale.",
+     "Scrivi tre formule di chiusura formali.",
+     "Scrivi l’oggetto di un’e-mail di reclamo."
+    ],
+    "test": [
+     "Qual è l’oggetto dell’e-mail di esempio?",
+     "A chi è rivolta l’e-mail?",
+     "Quale pronome di cortesia si usa?",
+     "Quale formula apre l’e-mail?",
+     "Dove si indica lo scopo dell’e-mail?"
+    ],
+    "steps": [
+     "Individua destinatario e scopo.",
+     "Scegli formule e registro.",
+     "Scrivi un testo chiaro e cortese."
+    ],
+    "answers": [
+     "richiesta di informazioni sul corso di teatro",
+     "alla segreteria",
+     "il Lei",
+     "Gentile segreteria",
+     "nell’oggetto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l24": {
+   "it": {
+    "title": "La novella da Boccaccio a Verga",
+    "theory": "La novella è un racconto breve in prosa con una trama concentrata. Nel Decameron di Boccaccio (1349-1353) le novelle sono inserite in una cornice; con Bandello e altri autori il genere continua nel Cinquecento. Nell’Ottocento Verga rinnova la novella con il Verismo («Vita dei campi», «Novelle rusticane»).",
+    "sample": "Federigo degli Alberighi (Decameron V, 9), ormai povero, serve a monna Giovanna il suo amato falcone, l’ultima cosa che possiede.",
+    "worked": "Il sacrificio del falcone mostra la cortesia e la generosità: Federigo dà tutto per amore, e alla fine Giovanna lo sposa.",
+    "exercises": [
+     "Che cos’è una novella?",
+     "Racconta la novella di Federigo degli Alberighi.",
+     "Che cos’è una cornice narrativa?",
+     "Quali raccolte di novelle scrisse Verga?",
+     "Confronta una novella di Boccaccio e una di Verga."
+    ],
+    "test": [
+     "Che cosa serve Federigo a monna Giovanna?",
+     "In quale giornata del Decameron si trova la novella?",
+     "Quale valore celebra la novella?",
+     "Come si chiama la prima raccolta verista di novelle di Verga?",
+     "Chi sposa monna Giovanna alla fine?"
+    ],
+    "steps": [
+     "Prima: Leggi la novella.",
+     "Individua personaggi e valori.",
+     "Confronta epoche e stili."
+    ],
+    "answers": [
+     "il suo falcone",
+     "nella quinta",
+     "la cortesia",
+     "Vita dei campi",
+     "Federigo"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S4",
+ "version": "2a41f409e6e3f3d0e344f6d2ac146185dceb6bb5c3fcf3d0bc469540ad7202e6",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010), in vigore nel 2026/27 per la classe quarta: Lingua e letteratura italiana, secondo biennio — dal Cinquecento (questione della lingua, Tasso) al Barocco e a Galileo, dall’Arcadia all’Illuminismo (Goldoni, Parini, Alfieri), Neoclassicismo e Romanticismo (Foscolo, Manzoni); lettura della Divina Commedia (Purgatorio)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lingua e letteratura italiana · Classe quarta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Dal Cinquecento al Seicento",
+   "keys": [
+    "eu-year-it-medium-s4-l01",
+    "eu-year-it-medium-s4-l02",
+    "eu-year-it-medium-s4-l03",
+    "eu-year-it-medium-s4-l04",
+    "eu-year-it-medium-s4-l05",
+    "eu-year-it-medium-s4-l06"
+   ]
+  },
+  {
+   "title": "Il Settecento",
+   "keys": [
+    "eu-year-it-medium-s4-l07",
+    "eu-year-it-medium-s4-l08",
+    "eu-year-it-medium-s4-l09",
+    "eu-year-it-medium-s4-l10",
+    "eu-year-it-medium-s4-l11",
+    "eu-year-it-medium-s4-l12"
+   ]
+  },
+  {
+   "title": "Neoclassicismo e Romanticismo",
+   "keys": [
+    "eu-year-it-medium-s4-l13",
+    "eu-year-it-medium-s4-l14",
+    "eu-year-it-medium-s4-l15",
+    "eu-year-it-medium-s4-l16",
+    "eu-year-it-medium-s4-l17"
+   ]
+  },
+  {
+   "title": "Divina Commedia: il Purgatorio",
+   "keys": [
+    "eu-year-it-medium-s4-l18",
+    "eu-year-it-medium-s4-l19",
+    "eu-year-it-medium-s4-l20",
+    "eu-year-it-medium-s4-l21",
+    "eu-year-it-medium-s4-l22",
+    "eu-year-it-medium-s4-l23",
+    "eu-year-it-medium-s4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s4-l01": {
+   "it": {
+    "title": "La questione della lingua: Bembo",
+    "theory": "Nel Cinquecento si discute quale lingua usare per la letteratura. Pietro Bembo nelle «Prose della volgar lingua» (1525) propone il fiorentino letterario del Trecento: Petrarca per la poesia, Boccaccio per la prosa. Altri proponevano una lingua cortigiana comune (Castiglione, Trissino) o il fiorentino vivo parlato (Machiavelli). Prevalse la tesi di Bembo.",
+    "sample": "Il «petrarchismo» del Cinquecento: centinaia di poeti, tra cui Vittoria Colonna e Gaspara Stampa, scrivono imitando lessico e forme del Canzoniere.",
+    "worked": "La proposta di Bembo diventa una norma: imitare Petrarca significa scrivere in una lingua letteraria comune a tutta la penisola.",
+    "exercises": [
+     "Che cosa propone Bembo nelle «Prose della volgar lingua»?",
+     "Quali altre soluzioni furono proposte?",
+     "Che cos’è il petrarchismo?",
+     "Perché prevalse la tesi di Bembo?",
+     "Cita due poetesse petrarchiste."
+    ],
+    "test": [
+     "In quale anno uscirono le «Prose della volgar lingua»?",
+     "Quale autore era modello per la poesia secondo Bembo?",
+     "Quale autore era modello per la prosa?",
+     "Chi sosteneva il fiorentino vivo parlato?",
+     "Quale tesi prevalse?"
+    ],
+    "steps": [
+     "Individua le posizioni nel dibattito.",
+     "Confronta le proposte.",
+     "Valuta le conseguenze sulla lingua."
+    ],
+    "answers": [
+     "1525",
+     "Petrarca",
+     "Boccaccio",
+     "Machiavelli",
+     "quella di Bembo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l02": {
+   "it": {
+    "title": "Castiglione e il Cortegiano",
+    "theory": "Baldassarre Castiglione nel «Libro del Cortegiano» (1528), in quattro libri, immagina conversazioni alla corte di Urbino nel 1507 per descrivere il perfetto uomo di corte: colto, abile nelle armi, elegante nel parlare. La qualità essenziale è la «sprezzatura», cioè fare cose difficili con naturalezza, nascondendo lo sforzo.",
+    "sample": "Il cortigiano deve «usar in ogni cosa una certa sprezzatura, che nasconda l’arte e dimostri ciò che si fa e dice venir fatto senza fatica».",
+    "worked": "La sprezzatura è un ideale estetico e sociale: l’eleganza consiste nel far apparire naturale ciò che è frutto di studio.",
+    "exercises": [
+     "Che cos’è la sprezzatura?",
+     "Dove sono ambientati i dialoghi del Cortegiano?",
+     "Quali qualità deve avere il cortigiano?",
+     "Perché il Cortegiano ebbe successo in Europa?",
+     "Che cos’è un trattato in forma di dialogo?"
+    ],
+    "test": [
+     "In quale anno fu pubblicato il Cortegiano?",
+     "In quale corte è ambientato?",
+     "In quanti libri è diviso?",
+     "In quale anno si svolgono le conversazioni?",
+     "Che cosa nasconde la sprezzatura?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua l’ideale proposto.",
+     "Collega l’opera alla civiltà delle corti."
+    ],
+    "answers": [
+     "1528",
+     "a Urbino",
+     "in quattro",
+     "nel 1507",
+     "l’arte e lo sforzo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l03": {
+   "it": {
+    "title": "Torquato Tasso e la Gerusalemme liberata",
+    "theory": "Torquato Tasso (1544-1595), poeta alla corte estense di Ferrara, vive un profondo disagio psichico e viene rinchiuso nell’ospedale di Sant’Anna (1579-1586). La Gerusalemme liberata (1581), in 20 canti in ottave, narra la prima crociata guidata da Goffredo di Buglione. Tasso cerca di unire verità storica, unità d’azione e meraviglioso cristiano.",
+    "sample": "Proemio: «Canto l’arme pietose e ’l capitano / che ’l gran sepolcro liberò di Cristo».",
+    "worked": "Il poeta annuncia l’argomento religioso ed eroico: le armi «pietose» combattono per liberare il Santo Sepolcro, secondo lo spirito della Controriforma.",
+    "exercises": [
+     "Dove fu rinchiuso Tasso?",
+     "Che argomento ha la Gerusalemme liberata?",
+     "Che cos’è il meraviglioso cristiano?",
+     "Confronta il proemio di Tasso con quello di Ariosto.",
+     "Perché Tasso riscrisse il poema come Gerusalemme conquistata?"
+    ],
+    "test": [
+     "In quale anno fu pubblicata la Liberata?",
+     "Quanti canti ha la Liberata?",
+     "Chi guida la crociata nel poema?",
+     "A quale crociata si riferisce il poema?",
+     "In quale città lavorava Tasso?"
+    ],
+    "steps": [
+     "Colloca l’opera nella Controriforma.",
+     "Poi: Leggi il proemio.",
+     "Individua i caratteri del poema."
+    ],
+    "answers": [
+     "1581",
+     "20",
+     "Goffredo di Buglione",
+     "alla prima",
+     "Ferrara"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l04": {
+   "it": {
+    "title": "Tancredi e Clorinda",
+    "theory": "Nel canto XII della Liberata il crociato Tancredi combatte di notte contro un guerriero sconosciuto: è Clorinda, la guerriera saracena che egli ama. La ferisce a morte e, togliendole l’elmo, la riconosce. Clorinda chiede il battesimo e muore serena.",
+    "sample": "«S’apre il ciel; io vado in pace».",
+    "worked": "Le ultime parole di Clorinda esprimono la conversione e la pace religiosa; per Tancredi resta un dolore disperato: amore e morte si intrecciano.",
+    "exercises": [
+     "Racconta il duello tra Tancredi e Clorinda.",
+     "Perché Tancredi non riconosce Clorinda?",
+     "Che cosa chiede Clorinda prima di morire?",
+     "Quali sentimenti prova Tancredi?",
+     "Confronta Clorinda con un’altra eroina guerriera."
+    ],
+    "test": [
+     "In quale canto si trova l’episodio?",
+     "Chi è Clorinda?",
+     "In quale momento del giorno avviene il duello?",
+     "Quale sacramento riceve Clorinda?",
+     "Quali sono le ultime parole di Clorinda?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Individua i momenti drammatici.",
+     "Interpreta il rapporto tra amore e fede."
+    ],
+    "answers": [
+     "nel XII",
+     "una guerriera saracena",
+     "di notte",
+     "il battesimo",
+     "S’apre il ciel; io vado in pace"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l05": {
+   "it": {
+    "title": "Il Barocco e Giovan Battista Marino",
+    "theory": "Nel Seicento il Barocco cerca la meraviglia attraverso metafore ardite, concetti ingegnosi, giochi di parole e accostamenti sorprendenti. Giovan Battista Marino, autore dell’Adone (1623), è il massimo rappresentante della poesia barocca italiana (marinismo).",
+    "sample": "«È del poeta il fin la meraviglia / (parlo de l’eccellente e non del goffo): / chi non sa far stupir, vada a la striglia».",
+    "worked": "Marino dichiara la sua poetica: lo scopo del poeta è stupire il lettore; chi non ci riesce farebbe meglio a fare lo stalliere.",
+    "exercises": [
+     "Qual è lo scopo della poesia barocca?",
+     "Chi era Giovan Battista Marino?",
+     "Che cos’è il concettismo?",
+     "Spiega la terzina sulla meraviglia.",
+     "Trova una metafora ardita in un testo barocco."
+    ],
+    "test": [
+     "In quale anno fu pubblicato l’Adone?",
+     "Qual è il fine del poeta secondo Marino?",
+     "Dove deve andare chi non sa stupire?",
+     "In quale secolo si diffonde il Barocco?",
+     "Come si chiama la corrente legata a Marino?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua metafore e concetti.",
+     "Riconosci la poetica della meraviglia."
+    ],
+    "answers": [
+     "1623",
+     "la meraviglia",
+     "a la striglia",
+     "nel Seicento",
+     "marinismo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l06": {
+   "it": {
+    "title": "Galileo e la nuova scienza",
+    "theory": "Galileo Galilei (1564-1642) fonda il metodo sperimentale, basato su «sensate esperienze» e «necessarie dimostrazioni». Nel «Sidereus nuncius» (1610) descrive le scoperte fatte con il cannocchiale; nel «Saggiatore» (1623) e nel «Dialogo» (1632) scrive in un italiano chiaro ed elegante. Nel 1633 è costretto ad abiurare.",
+    "sample": "Il Saggiatore: «La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi agli occhi (io dico l’universo) […] egli è scritto in lingua matematica».",
+    "worked": "La natura è un libro leggibile con la matematica: Galileo separa la ricerca scientifica dall’autorità dei testi antichi.",
+    "exercises": [
+     "Che cos’è il metodo sperimentale?",
+     "Che cosa descrive il «Sidereus nuncius»?",
+     "Spiega l’immagine del libro della natura.",
+     "Perché Galileo fu processato?",
+     "Perché Galileo è anche un grande prosatore?"
+    ],
+    "test": [
+     "In quale anno uscì il «Sidereus nuncius»?",
+     "In quale lingua è scritto il libro dell’universo secondo Galileo?",
+     "In quale anno Galileo abiurò?",
+     "Quale strumento usò Galileo per le sue scoperte?",
+     "In quale opera si trova l’immagine del libro della natura?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua le idee scientifiche.",
+     "Valuta lo stile e la portata culturale."
+    ],
+    "answers": [
+     "1610",
+     "in lingua matematica",
+     "1633",
+     "il cannocchiale",
+     "nel Saggiatore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l07": {
+   "it": {
+    "title": "L’Arcadia e Metastasio",
+    "theory": "L’Accademia dell’Arcadia, fondata a Roma nel 1690, reagisce agli eccessi del Barocco con una poesia semplice, chiara ed elegante, ispirata alla vita pastorale. Pietro Metastasio, poeta cesareo a Vienna dal 1730, porta al successo il melodramma, testo poetico destinato alla musica (es. «Didone abbandonata»).",
+    "sample": "Metastasio: «Sogni e favole io fingo; e pure in carte / mentre favole e sogni orno e disegno, / in lor, folle ch’io son, prendo tal parte».",
+    "worked": "Il poeta confessa di commuoversi per le sue stesse finzioni: la poesia arcadica unisce eleganza formale e delicatezza di sentimenti.",
+    "exercises": [
+     "Che cos’era l’Arcadia?",
+     "Contro che cosa reagì l’Arcadia?",
+     "Che cos’è il melodramma?",
+     "Chi era Pietro Metastasio?",
+     "Spiega i versi di Metastasio."
+    ],
+    "test": [
+     "In quale anno fu fondata l’Arcadia?",
+     "In quale città nacque l’Arcadia?",
+     "Dove lavorò Metastasio come poeta cesareo?",
+     "A quale vita si ispirava la poesia arcadica?",
+     "Da quale anno Metastasio fu poeta cesareo?"
+    ],
+    "steps": [
+     "Colloca il movimento.",
+     "Poi: Leggi il testo.",
+     "Individua le caratteristiche stilistiche."
+    ],
+    "answers": [
+     "1690",
+     "a Roma",
+     "a Vienna",
+     "alla vita pastorale",
+     "dal 1730"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l08": {
+   "it": {
+    "title": "L’Illuminismo: Il Caffè e Beccaria",
+    "theory": "L’Illuminismo usa la ragione per criticare pregiudizi e ingiustizie. A Milano Pietro e Alessandro Verri pubblicano la rivista «Il Caffè» (1764-1766). Cesare Beccaria in «Dei delitti e delle pene» (1764) si oppone alla tortura e alla pena di morte: le pene devono essere proporzionate, certe e utili alla società.",
+    "sample": "Beccaria: la pena di morte non è utile né necessaria, perché non è l’intensità della pena ma la sua certezza a frenare i delitti.",
+    "worked": "L’argomento è razionale e utilitaristico: Beccaria ispirò il Granducato di Toscana, che nel 1786 abolì per primo la pena di morte.",
+    "exercises": [
+     "Che cos’è l’Illuminismo?",
+     "Che cos’era «Il Caffè»?",
+     "Quali argomenti usa Beccaria contro la pena di morte?",
+     "Che cosa frena davvero i delitti secondo Beccaria?",
+     "Quale Stato abolì per primo la pena di morte?"
+    ],
+    "test": [
+     "In quale anno fu pubblicato «Dei delitti e delle pene»?",
+     "In quale città nacque «Il Caffè»?",
+     "Chi fondò «Il Caffè»?",
+     "In quale anno la Toscana abolì la pena di morte?",
+     "A che cosa si opponeva Beccaria oltre alla pena di morte?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua tesi e argomenti.",
+     "Valuta l’attualità del testo."
+    ],
+    "answers": [
+     "1764",
+     "a Milano",
+     "Pietro e Alessandro Verri",
+     "1786",
+     "alla tortura"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l09": {
+   "it": {
+    "title": "Goldoni: Mondo e Teatro",
+    "theory": "Carlo Goldoni (1707-1793) riforma la commedia ispirandosi a due «libri»: il Mondo (l’osservazione della realtà) e il Teatro (le regole della scena). Sostituisce le maschere improvvisate con personaggi realistici e testi scritti. Rappresenta la borghesia veneziana con i suoi valori (lavoro, onestà) e critica la nobiltà decaduta. Nel 1762 si trasferisce a Parigi.",
+    "sample": "Nella Locandiera (1753) il Marchese di Forlipopoli, nobile spiantato, si vanta del suo titolo; il Conte d’Albafiorita, nobile per denaro, ostenta i regali.",
+    "worked": "Goldoni ridicolizza con ironia una nobiltà vuota e una ricchezza volgare, mentre Mirandolina rappresenta l’intelligenza e il lavoro borghese.",
+    "exercises": [
+     "Che cosa sono i «libri» del Mondo e del Teatro?",
+     "In che cosa consiste la riforma di Goldoni?",
+     "Come rappresenta Goldoni la nobiltà?",
+     "Chi sono il Marchese e il Conte nella Locandiera?",
+     "Perché Goldoni andò a Parigi?"
+    ],
+    "test": [
+     "In quale anno fu rappresentata la Locandiera?",
+     "In quale anno Goldoni si trasferì a Parigi?",
+     "Come si chiama il nobile spiantato della Locandiera?",
+     "Quale ceto sociale valorizza Goldoni?",
+     "Che cosa sostituì Goldoni alle maschere?"
+    ],
+    "steps": [
+     "Prima: Leggi una scena.",
+     "Analizza i personaggi.",
+     "Riconosci la critica sociale."
+    ],
+    "answers": [
+     "1753",
+     "1762",
+     "il Marchese di Forlipopoli",
+     "la borghesia",
+     "personaggi realistici"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l10": {
+   "it": {
+    "title": "Giuseppe Parini e Il Giorno",
+    "theory": "Giuseppe Parini (1729-1799) nel poemetto satirico «Il Giorno» (Mattino 1763, Mezzogiorno 1765) descrive con finta ammirazione la giornata oziosa di un «giovin signore», nobile milanese. Con l’ironia denuncia l’inutilità e l’egoismo dell’aristocrazia. Nelle Odi affronta temi civili, come la salute pubblica.",
+    "sample": "Episodio della «vergine cuccia»: la cagnolina della dama morde un servo che l’ha urtata; il servo viene licenziato e finisce in miseria con la famiglia.",
+    "worked": "L’episodio mostra con amara ironia che per i nobili un animale vale più di un uomo: è una denuncia dell’ingiustizia sociale.",
+    "exercises": [
+     "Chi è il «giovin signore»?",
+     "Che cosa denuncia Parini?",
+     "Racconta l’episodio della «vergine cuccia».",
+     "Che cos’è l’ironia antifrastica?",
+     "Di che cosa parlano le Odi di Parini?"
+    ],
+    "test": [
+     "In quale anno uscì il Mattino?",
+     "In quale città vive il giovin signore?",
+     "Che cosa fa la cagnolina?",
+     "Che fine fa il servo?",
+     "Che tipo di poemetto è Il Giorno?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Poi: Riconosci l’ironia.",
+     "Individua la critica sociale."
+    ],
+    "answers": [
+     "1763",
+     "a Milano",
+     "morde un servo",
+     "viene licenziato e finisce in miseria",
+     "satirico"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l11": {
+   "it": {
+    "title": "Vittorio Alfieri",
+    "theory": "Vittorio Alfieri (1749-1803), nato ad Asti, è il poeta della libertà e dell’odio per i tiranni («Della tirannide»). Nelle tragedie, come «Saul» e «Mirra», rappresenta eroi titanici in lotta contro il potere o contro sé stessi. Nell’autobiografia «Vita» racconta la sua conversione alla letteratura.",
+    "sample": "«Volli, e volli sempre, e fortissimamente volli».",
+    "worked": "La frase esprime la volontà eroica di Alfieri, che si fece legare alla sedia per studiare: è il ritratto di un individuo titanico.",
+    "exercises": [
+     "Che cosa significa «titanismo»?",
+     "Di che cosa parla «Della tirannide»?",
+     "Chi è Saul nella tragedia di Alfieri?",
+     "Spiega la frase «Volli, e volli sempre…».",
+     "Che cosa racconta la «Vita»?"
+    ],
+    "test": [
+     "In quale città nacque Alfieri?",
+     "Come si intitola l’autobiografia di Alfieri?",
+     "Contro chi lotta l’eroe alfieriano?",
+     "Quale tragedia ha il nome di una giovane principessa?",
+     "Che cosa fece Alfieri per obbligarsi a studiare?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua l’ideale eroico.",
+     "Collega l’autore al suo tempo."
+    ],
+    "answers": [
+     "Asti",
+     "Vita",
+     "contro il tiranno",
+     "Mirra",
+     "si fece legare alla sedia"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l12": {
+   "it": {
+    "title": "Il teatro e il romanzo europeo del Settecento",
+    "theory": "Nel Settecento in Europa nasce il romanzo moderno: Defoe con «Robinson Crusoe» (1719), Swift con «I viaggi di Gulliver» (1726), Voltaire con «Candido» (1759), racconto filosofico che ironizza sull’ottimismo. In Germania lo Sturm und Drang e il «Werther» di Goethe (1774) anticipano il Romanticismo.",
+    "sample": "Candido conclude le sue disavventure con la frase: «Bisogna coltivare il nostro giardino».",
+    "worked": "Dopo tante sventure Voltaire rifiuta l’ottimismo astratto: l’uomo deve impegnarsi concretamente nel lavoro e nella vita quotidiana.",
+    "exercises": [
+     "Chi scrisse «Robinson Crusoe»?",
+     "Contro quale filosofia ironizza «Candido»?",
+     "Spiega la frase finale di Candido.",
+     "Che cos’era lo Sturm und Drang?",
+     "Quale romanzo di Goethe influenzò Foscolo?"
+    ],
+    "test": [
+     "In quale anno uscì «Robinson Crusoe»?",
+     "Chi scrisse «I viaggi di Gulliver»?",
+     "In quale anno uscì il «Werther»?",
+     "Che cosa bisogna coltivare secondo Candido?",
+     "Chi scrisse «Candido»?"
+    ],
+    "steps": [
+     "Prima: Leggi il passo.",
+     "Individua la tesi dell’autore.",
+     "Collega l’opera all’Illuminismo europeo."
+    ],
+    "answers": [
+     "1719",
+     "Jonathan Swift",
+     "1774",
+     "il nostro giardino",
+     "Voltaire"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l13": {
+   "it": {
+    "title": "Foscolo: le Ultime lettere di Jacopo Ortis",
+    "theory": "Le «Ultime lettere di Jacopo Ortis» (1802) sono un romanzo epistolare: Jacopo, giovane patriota, dopo il trattato di Campoformio (1797), con cui Napoleone cede Venezia all’Austria, perde la patria; ama Teresa, già promessa a un altro. Deluso nella politica e nell’amore, si uccide.",
+    "sample": "Incipit: «Il sacrificio della patria nostra è consumato: tutto è perduto; e la vita, seppure ne verrà concessa, non ci resterà che per piangere le nostre sciagure».",
+    "worked": "L’incipit esprime la disperazione politica: la patria è stata venduta e la vita sembra senza speranza.",
+    "exercises": [
+     "Che cos’è un romanzo epistolare?",
+     "Che cosa accadde a Campoformio?",
+     "Perché Jacopo è disperato?",
+     "Chi è Teresa?",
+     "Confronta l’Ortis con il Werther."
+    ],
+    "test": [
+     "In quale anno uscì l’Ortis?",
+     "In quale anno fu firmato il trattato di Campoformio?",
+     "Quale città fu ceduta all’Austria?",
+     "Chi cedette Venezia all’Austria?",
+     "Come finisce Jacopo?"
+    ],
+    "steps": [
+     "Colloca il romanzo nella storia.",
+     "Poi: Leggi l’incipit.",
+     "Individua i temi politici e sentimentali."
+    ],
+    "answers": [
+     "1802",
+     "1797",
+     "Venezia",
+     "Napoleone",
+     "si uccide"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l14": {
+   "it": {
+    "title": "Foscolo: i sonetti e Dei Sepolcri",
+    "theory": "Nei sonetti «Alla sera», «A Zacinto» e «In morte del fratello Giovanni» Foscolo esprime i temi dell’esilio, della morte come pace e della bellezza classica. Il carme «Dei Sepolcri» (1807), in 295 endecasillabi sciolti, nasce come risposta all’editto di Saint-Cloud: le tombe custodiscono la memoria e ispirano le grandi azioni.",
+    "sample": "«A egregie cose il forte animo accendono / l’urne de’ forti».",
+    "worked": "Le tombe dei grandi (come quelle in Santa Croce a Firenze) spingono gli animi forti a compiere imprese nobili: la memoria ha una funzione civile.",
+    "exercises": [
+     "Qual è il tema di «Alla sera»?",
+     "Che cos’era l’editto di Saint-Cloud?",
+     "Qual è la funzione delle tombe nei Sepolcri?",
+     "Fai la parafrasi dei versi citati.",
+     "Che cos’è l’endecasillabo sciolto?"
+    ],
+    "test": [
+     "In quale anno fu pubblicato «Dei Sepolcri»?",
+     "Quanti versi ha il carme?",
+     "Quale chiesa fiorentina è celebrata nei Sepolcri?",
+     "A quale fratello è dedicato un sonetto?",
+     "Quale editto provocò il carme?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Individua temi e immagini.",
+     "Collega la poesia alla vita dell’autore."
+    ],
+    "answers": [
+     "1807",
+     "295",
+     "Santa Croce",
+     "Giovanni",
+     "l’editto di Saint-Cloud"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l15": {
+   "it": {
+    "title": "Il Romanticismo in Europa e in Italia",
+    "theory": "Il Romanticismo valorizza sentimento, individualità, storia nazionale e lingua popolare. In Italia il dibattito si apre nel 1816 con un articolo di Madame de Staël, che invita gli italiani a tradurre gli stranieri. Giovanni Berchet risponde con la «Lettera semiseria di Grisostomo». La rivista milanese «Il Conciliatore» (1818-1819) diffonde le idee romantiche.",
+    "sample": "Berchet distingue tre tipi di pubblico: gli «ottentotti» (incolti), i «parigini» (raffinati) e il «popolo», cioè la borghesia, destinatario della nuova poesia.",
+    "worked": "La poesia romantica vuole rivolgersi al popolo, con argomenti moderni e una lingua comprensibile, non solo agli eruditi.",
+    "exercises": [
+     "Quali valori esprime il Romanticismo?",
+     "Che cosa proponeva Madame de Staël?",
+     "Chi sono gli «ottentotti» e i «parigini» per Berchet?",
+     "Che cos’era «Il Conciliatore»?",
+     "Perché il Romanticismo italiano ha un carattere patriottico?"
+    ],
+    "test": [
+     "In quale anno uscì l’articolo di Madame de Staël?",
+     "Chi scrisse la «Lettera semiseria»?",
+     "In quale città si pubblicava «Il Conciliatore»?",
+     "A quale pubblico si rivolge la poesia secondo Berchet?",
+     "Che cosa invitava a fare Madame de Staël?"
+    ],
+    "steps": [
+     "Individua le idee principali.",
+     "Confronta Classicismo e Romanticismo.",
+     "Collega il dibattito al Risorgimento."
+    ],
+    "answers": [
+     "1816",
+     "Giovanni Berchet",
+     "a Milano",
+     "al popolo",
+     "tradurre gli stranieri"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l16": {
+   "it": {
+    "title": "Manzoni: odi civili e tragedie",
+    "theory": "Alessandro Manzoni, dopo la conversione al cattolicesimo (1810), scrive gli «Inni sacri», le odi civili («Marzo 1821», «Il cinque maggio») e le tragedie storiche «Il conte di Carmagnola» e «Adelchi». Nella «Lettera sul Romanticismo» (1823) indica che la letteratura deve avere «l’utile per iscopo, il vero per soggetto, e l’interessante per mezzo».",
+    "sample": "«Il cinque maggio»: «Ei fu. Siccome immobile, / dato il mortal sospiro, / stette la spoglia immemore / orba di tanto spiro».",
+    "worked": "L’ode si apre con la notizia della morte di Napoleone: la terra resta immobile e stupita davanti alla fine di un uomo così grande.",
+    "exercises": [
+     "Che cosa sono le odi civili?",
+     "Di chi parla «Il cinque maggio»?",
+     "Che cosa significa «l’utile per iscopo, il vero per soggetto»?",
+     "Chi è Adelchi?",
+     "Come cambia Manzoni dopo la conversione?"
+    ],
+    "test": [
+     "In quale anno morì Napoleone?",
+     "In quale anno scrisse Manzoni la «Lettera sul Romanticismo»?",
+     "Quale tragedia ha come protagonista un principe longobardo?",
+     "In quale anno si convertì Manzoni?",
+     "Come si apre «Il cinque maggio»?"
+    ],
+    "steps": [
+     "Prima: Leggi l’ode con attenzione tutto il lavoro.",
+     "Individua temi e figure.",
+     "Collega l’opera alla poetica manzoniana."
+    ],
+    "answers": [
+     "1821",
+     "1823",
+     "Adelchi",
+     "1810",
+     "Ei fu"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l17": {
+   "it": {
+    "title": "Manzoni: storia e invenzione nei Promessi sposi",
+    "theory": "Nel romanzo Manzoni unisce storia e invenzione: i fatti storici (dominazione spagnola, carestia, rivolta del pane a Milano, calata dei lanzichenecchi, peste) sono ricostruiti con documenti; i protagonisti sono umili inventati. Nella «Storia della colonna infame» denuncia il processo agli untori.",
+    "sample": "Nel capitolo XII Renzo, a Milano, assiste all’assalto al forno delle Grucce durante la rivolta di San Martino (11 novembre 1628).",
+    "worked": "Il personaggio inventato entra in un evento storico reale: il romanzo storico fa vivere la storia attraverso gli occhi della gente comune.",
+    "exercises": [
+     "Quali eventi storici racconta il romanzo?",
+     "Che cos’è la «Storia della colonna infame»?",
+     "Perché i protagonisti sono umili?",
+     "Racconta l’assalto ai forni.",
+     "Come lavora Manzoni con le fonti storiche?"
+    ],
+    "test": [
+     "In quale giorno avvenne la rivolta di San Martino?",
+     "Quale forno viene assaltato?",
+     "In quale capitolo si trova l’episodio?",
+     "Quale popolazione dominava Milano nel Seicento?",
+     "Quali soldati portano la peste nel romanzo?"
+    ],
+    "steps": [
+     "Distingui fatti storici e invenzione.",
+     "Poi: Leggi il capitolo.",
+     "Valuta il rapporto tra storia e romanzo."
+    ],
+    "answers": [
+     "l’11 novembre 1628",
+     "il forno delle Grucce",
+     "nel XII",
+     "gli spagnoli",
+     "i lanzichenecchi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l18": {
+   "it": {
+    "title": "La struttura del Purgatorio e Catone",
+    "theory": "Il Purgatorio è una montagna sorta nell’emisfero australe. Nell’Antipurgatorio attendono i negligenti; seguono sette cornici, dove si espiano i sette vizi capitali, e in cima il Paradiso terrestre. Le anime sono salve e sperano. Il custode è Catone l’Uticense, simbolo della libertà morale.",
+    "sample": "«Dolce color d’oriental zaffiro» (Purg. I): Dante esce dall’Inferno e vede il cielo azzurro dell’alba.",
+    "worked": "Il colore dolce dello zaffiro contrasta con il buio infernale: la luce annuncia la speranza e il nuovo cammino di purificazione.",
+    "exercises": [
+     "Dove si trova la montagna del Purgatorio?",
+     "Che cosa si trova in cima al Purgatorio?",
+     "Chi è Catone e perché è il custode?",
+     "Come cambia l’atmosfera rispetto all’Inferno?",
+     "Chi attende nell’Antipurgatorio?"
+    ],
+    "test": [
+     "Quante sono le cornici del Purgatorio?",
+     "Chi è il custode del Purgatorio?",
+     "A quale pietra preziosa è paragonato il cielo?",
+     "In quale emisfero si trova il Purgatorio?",
+     "Che cosa si espia nelle cornici?"
+    ],
+    "steps": [
+     "Ricostruisci la struttura.",
+     "Leggi i versi iniziali.",
+     "Individua il tema della speranza."
+    ],
+    "answers": [
+     "sette",
+     "Catone l’Uticense",
+     "allo zaffiro",
+     "nell’emisfero australe",
+     "i sette vizi capitali"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l19": {
+   "it": {
+    "title": "Purgatorio, canti II e III: Casella e Manfredi",
+    "theory": "Nel canto II arriva una nave guidata da un angelo; Dante incontra l’amico musicista Casella, che canta una canzone di Dante, finché Catone rimprovera le anime distratte. Nel canto III Manfredi di Svevia, morto scomunicato, racconta di essersi pentito in punto di morte: la misericordia di Dio è infinita.",
+    "sample": "«Biondo era e bello e di gentile aspetto, / ma l’un de’ cigli un colpo avea diviso».",
+    "worked": "Il ritratto unisce bellezza e ferita: Manfredi, morto in battaglia a Benevento, è salvo nonostante la scomunica grazie al pentimento.",
+    "exercises": [
+     "Chi è Casella?",
+     "Perché Catone rimprovera le anime?",
+     "Chi era Manfredi?",
+     "Che cosa insegna la salvezza di Manfredi?",
+     "Descrivi il ritratto di Manfredi."
+    ],
+    "test": [
+     "Chi guida la nave delle anime?",
+     "Quale mestiere faceva Casella?",
+     "In quale battaglia morì Manfredi?",
+     "Di quale casata era Manfredi?",
+     "Perché Manfredi è nell’Antipurgatorio?"
+    ],
+    "steps": [
+     "Prima: Leggi i canti.",
+     "Individua gli incontri.",
+     "Interpreta il tema della misericordia."
+    ],
+    "answers": [
+     "un angelo",
+     "il musicista",
+     "a Benevento",
+     "di Svevia",
+     "perché morì scomunicato"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l20": {
+   "it": {
+    "title": "Purgatorio, canti V e VI: Pia e Sordello",
+    "theory": "Nel canto V parlano i morti per violenza, pentiti all’ultimo momento. La Pia de’ Tolomei, con pochi versi delicati, chiede di essere ricordata. Nel canto VI il poeta mantovano Sordello abbraccia Virgilio, suo concittadino; da questo affetto nasce l’invettiva di Dante contro l’Italia divisa.",
+    "sample": "«Ahi serva Italia, di dolore ostello, / nave sanza nocchiere in gran tempesta, / non donna di province, ma bordello!».",
+    "worked": "Dante paragona l’Italia a una nave senza guida in tempesta: l’invettiva denuncia le lotte interne e l’assenza di un potere imperiale.",
+    "exercises": [
+     "Chi è la Pia de’ Tolomei?",
+     "Perché Sordello abbraccia Virgilio?",
+     "Spiega l’invettiva contro l’Italia.",
+     "Che cosa chiede la Pia a Dante?",
+     "Quale situazione politica denuncia Dante?"
+    ],
+    "test": [
+     "Di quale città era Sordello?",
+     "A che cosa è paragonata l’Italia?",
+     "Dove morì la Pia secondo i versi?",
+     "Chi sono le anime del canto V?",
+     "Dove nacque la Pia?"
+    ],
+    "steps": [
+     "Prima: Leggi i canti.",
+     "Analizza le immagini.",
+     "Collega il testo alla situazione politica."
+    ],
+    "answers": [
+     "Mantova",
+     "a una nave senza nocchiere",
+     "in Maremma",
+     "i morti per violenza",
+     "a Siena"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l21": {
+   "it": {
+    "title": "Purgatorio, canto XI: i superbi e Oderisi",
+    "theory": "Nella prima cornice i superbi camminano curvi sotto pesanti massi (contrappasso: in vita si innalzarono, ora sono piegati) e recitano il Padre nostro. Il miniatore Oderisi da Gubbio riflette sulla vanità della fama: ogni gloria artistica viene presto superata da un’altra.",
+    "sample": "«Credette Cimabue ne la pittura / tener lo campo, e ora ha Giotto il grido, / sì che la fama di colui è scura».",
+    "worked": "L’esempio di Cimabue superato da Giotto mostra che la fama è passeggera: anche Dante, poeta, deve guardarsi dalla superbia.",
+    "exercises": [
+     "Come sono puniti i superbi?",
+     "Chi era Oderisi da Gubbio?",
+     "Spiega l’esempio di Cimabue e Giotto.",
+     "Che cosa insegna Oderisi sulla fama?",
+     "Perché il canto riguarda anche Dante stesso?"
+    ],
+    "test": [
+     "In quale cornice si trovano i superbi?",
+     "Che cosa portano sulle spalle i superbi?",
+     "Che mestiere faceva Oderisi?",
+     "Chi ha superato Cimabue?",
+     "Quale preghiera recitano i superbi?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Individua il contrappasso.",
+     "Interpreta la riflessione sulla fama."
+    ],
+    "answers": [
+     "nella prima",
+     "pesanti massi",
+     "il miniatore",
+     "Giotto",
+     "il Padre nostro"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l22": {
+   "it": {
+    "title": "Purgatorio, canto XVI: Marco Lombardo e il libero arbitrio",
+    "theory": "Nella terza cornice, tra il fumo che punisce gli iracondi, Marco Lombardo spiega a Dante che la corruzione del mondo non dipende dalle stelle ma dalla libera volontà umana. La causa del disordine è la confusione tra potere spirituale e temporale: Roma aveva «due soli», Papa e Imperatore.",
+    "sample": "«Però, se ’l mondo presente disvia, / in voi è la cagione, in voi si cheggia».",
+    "worked": "Se il mondo va male, la colpa è degli uomini e non del destino: Dante afferma la responsabilità personale e il libero arbitrio.",
+    "exercises": [
+     "Come sono puniti gli iracondi?",
+     "Che cosa spiega Marco Lombardo?",
+     "Che cos’è il libero arbitrio?",
+     "Che cosa sono i «due soli»?",
+     "Collega il canto alla Monarchia."
+    ],
+    "test": [
+     "In quale cornice sono puniti gli iracondi?",
+     "Che cosa avvolge gli iracondi?",
+     "Dove sta la causa del male del mondo secondo Marco?",
+     "Quali sono i due poteri che devono restare distinti?",
+     "Chi spiega a Dante il libero arbitrio?"
+    ],
+    "steps": [
+     "Prima: Leggi il discorso.",
+     "Individua la tesi filosofica.",
+     "Collegala al pensiero politico di Dante."
+    ],
+    "answers": [
+     "nella terza",
+     "il fumo",
+     "negli uomini",
+     "il potere spirituale e quello temporale",
+     "Marco Lombardo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l23": {
+   "it": {
+    "title": "Purgatorio, canto XXIV: il «dolce stil novo»",
+    "theory": "Nella sesta cornice, tra i golosi, il poeta Bonagiunta Orbicciani da Lucca riconosce Dante come autore di «Donne ch’avete intelletto d’amore». Dante definisce la propria poetica: scrive seguendo fedelmente ciò che Amore gli detta dentro. Bonagiunta capisce allora la distanza tra la vecchia poesia e il «dolce stil novo».",
+    "sample": "«I’ mi son un che, quando / Amor mi spira, noto, e a quel modo / ch’e’ ditta dentro vo significando».",
+    "worked": "Dante si presenta come scriba dell’Amore: la sincerità interiore è il fondamento dello Stilnovo. Da qui deriva il nome della scuola.",
+    "exercises": [
+     "Chi è Bonagiunta Orbicciani?",
+     "Come definisce Dante la sua poetica?",
+     "Da dove deriva il nome «dolce stil novo»?",
+     "Come sono puniti i golosi?",
+     "Che differenza c’è tra Stilnovo e poesia precedente?"
+    ],
+    "test": [
+     "In quale cornice si trovano i golosi?",
+     "Di quale città era Bonagiunta?",
+     "Quale canzone di Dante cita Bonagiunta?",
+     "Che cosa fa Dante quando Amore gli ispira?",
+     "In quale canto compare l’espressione «dolce stil novo»?"
+    ],
+    "steps": [
+     "Prima: Leggi il dialogo.",
+     "Individua la definizione della poetica.",
+     "Collegala allo Stilnovo."
+    ],
+    "answers": [
+     "nella sesta",
+     "Lucca",
+     "Donne ch’avete intelletto d’amore",
+     "prende nota e scrive",
+     "nel XXIV"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l24": {
+   "it": {
+    "title": "Purgatorio, canto XXX: Beatrice",
+    "theory": "Nel Paradiso terrestre, durante una processione simbolica, appare Beatrice, velata e vestita dei colori delle virtù teologali (bianco, verde, rosso). Dante si volta verso Virgilio, ma la sua guida è scomparsa. Beatrice lo rimprovera severamente per essersi allontanato da lei dopo la sua morte.",
+    "sample": "«Conosco i segni de l’antica fiamma».",
+    "worked": "Dante traduce un verso dell’Eneide (Didone): rivedendo Beatrice prova la stessa emozione dell’amore giovanile; è anche un omaggio a Virgilio che sta lasciando.",
+    "exercises": [
+     "Come appare Beatrice nel canto XXX?",
+     "Perché Virgilio scompare?",
+     "Di che cosa rimprovera Beatrice Dante?",
+     "Spiega il verso «Conosco i segni de l’antica fiamma».",
+     "Che cosa simboleggiano i colori di Beatrice?"
+    ],
+    "test": [
+     "In quale luogo appare Beatrice?",
+     "Chi scompare quando appare Beatrice?",
+     "Quali colori indossa Beatrice?",
+     "Da quale poema deriva il verso dell’«antica fiamma»?",
+     "Quali virtù simboleggiano i colori di Beatrice?"
+    ],
+    "steps": [
+     "Prima: Leggi il canto.",
+     "Individua simboli e citazioni.",
+     "Interpreta il passaggio di guida."
+    ],
+    "answers": [
+     "nel Paradiso terrestre",
+     "Virgilio",
+     "bianco, verde e rosso",
+     "dall’Eneide",
+     "le virtù teologali"
+    ]
+   }
+  }
+ }
+}

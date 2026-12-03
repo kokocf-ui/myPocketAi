@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S1",
+ "version": "646031c7e9c723fcf939dab35b0618aec3fb240f64c8ce99b727c657f2d6c10e",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Indicazioni nazionali per i licei (D.M. 211/2010), in vigore nel 2026/27 per la classe prima: Lingua e letteratura italiana, primo biennio — riflessione sulla lingua (fonologia, morfologia, sintassi della frase semplice), testo narrativo (racconto e romanzo), epica classica (Iliade, Odissea), scrittura (riassunto, testo descrittivo ed espositivo)",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Lingua e letteratura italiana · Classe prima liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Riflessione sulla lingua",
+   "keys": [
+    "eu-year-it-medium-s1-l01",
+    "eu-year-it-medium-s1-l02",
+    "eu-year-it-medium-s1-l03",
+    "eu-year-it-medium-s1-l04",
+    "eu-year-it-medium-s1-l05",
+    "eu-year-it-medium-s1-l06"
+   ]
+  },
+  {
+   "title": "Il testo narrativo",
+   "keys": [
+    "eu-year-it-medium-s1-l07",
+    "eu-year-it-medium-s1-l08",
+    "eu-year-it-medium-s1-l09",
+    "eu-year-it-medium-s1-l10",
+    "eu-year-it-medium-s1-l11",
+    "eu-year-it-medium-s1-l12"
+   ]
+  },
+  {
+   "title": "L’epica classica",
+   "keys": [
+    "eu-year-it-medium-s1-l13",
+    "eu-year-it-medium-s1-l14",
+    "eu-year-it-medium-s1-l15",
+    "eu-year-it-medium-s1-l16",
+    "eu-year-it-medium-s1-l17",
+    "eu-year-it-medium-s1-l18"
+   ]
+  },
+  {
+   "title": "La scrittura",
+   "keys": [
+    "eu-year-it-medium-s1-l19",
+    "eu-year-it-medium-s1-l20",
+    "eu-year-it-medium-s1-l21",
+    "eu-year-it-medium-s1-l22",
+    "eu-year-it-medium-s1-l23",
+    "eu-year-it-medium-s1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s1-l01": {
+   "it": {
+    "title": "La comunicazione e le funzioni della lingua",
+    "theory": "Ogni atto comunicativo ha un emittente, un destinatario, un messaggio, un codice, un canale e un contesto. Roman Jakobson ha individuato sei funzioni della lingua: emotiva (emittente), conativa (destinatario), referenziale (contesto), poetica (messaggio), fàtica (canale), metalinguistica (codice).",
+    "sample": "«Pronto, mi senti?» (funzione fàtica). «Chiudi la finestra!» (conativa). «Roma è la capitale d’Italia» (referenziale).",
+    "worked": "La prima frase verifica il canale, la seconda vuole agire sul destinatario, la terza informa sul contesto: ogni frase privilegia una funzione diversa.",
+    "exercises": [
+     "Elenca gli elementi della comunicazione.",
+     "Classifica: «Che bella giornata!».",
+     "Classifica: «“Casa” è un nome comune».",
+     "Scrivi un esempio di funzione poetica.",
+     "Classifica: «Studia, altrimenti non passerai l’esame»."
+    ],
+    "test": [
+     "Quale funzione ha «Pronto, mi senti?»?",
+     "Quale funzione ha «Chiudi la finestra!»?",
+     "Chi ha individuato le sei funzioni della lingua?",
+     "Quale funzione è centrata sul codice?",
+     "Quale funzione ha «Roma è la capitale d’Italia»?"
+    ],
+    "steps": [
+     "Individua l’elemento della comunicazione in primo piano.",
+     "Collega l’elemento alla funzione.",
+     "Classifica la frase."
+    ],
+    "answers": [
+     "fàtica",
+     "conativa",
+     "Roman Jakobson",
+     "metalinguistica",
+     "referenziale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l02": {
+   "it": {
+    "title": "Fonologia e ortografia",
+    "theory": "L’italiano ha 7 vocali toniche (con e e o aperte e chiuse) e numerose consonanti. L’ortografia segue regole precise: accento grafico obbligatorio sulle tronche (città, perché), elisione con apostrofo (l’amico), troncamento senza apostrofo (un uomo, buon giorno), eccezioni come «qual è» senza apostrofo e «po’».",
+    "sample": "Corretto: qual è, un’amica, un amico, po’, sé stesso o se stesso, perché. Errato: qual’è, un’amico, pò.",
+    "worked": "«Qual è» è un troncamento, quindi senza apostrofo; «un’amica» è elisione di «una»; «po’» è troncamento di «poco» con apostrofo.",
+    "exercises": [
+     "Correggi: «Qual’è il tuo nome?».",
+     "Correggi: «Un’albero altissimo».",
+     "Scrivi tre parole tronche con accento.",
+     "Che differenza c’è tra elisione e troncamento?",
+     "Correggi: «Dammene un pò»."
+    ],
+    "test": [
+     "Si scrive «qual è» o «qual’è»?",
+     "Si scrive «un amica» o «un’amica»?",
+     "Come si scrive la forma tronca di «poco»?",
+     "Quante sono le vocali toniche dell’italiano?",
+     "Quale accento ha «perché»?"
+    ],
+    "steps": [
+     "Leggi la parola ad alta voce.",
+     "Applica la regola ortografica.",
+     "Controlla le eccezioni."
+    ],
+    "answers": [
+     "qual è",
+     "un’amica",
+     "po’",
+     "sette",
+     "acuto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l03": {
+   "it": {
+    "title": "Morfologia: il nome, l’articolo, l’aggettivo",
+    "theory": "Il nome può essere comune o proprio, concreto o astratto, individuale o collettivo, primitivo, derivato, alterato o composto. L’articolo è determinativo, indeterminativo o partitivo. Gli aggettivi qualificativi hanno gradi (positivo, comparativo, superlativo); i determinativi sono possessivi, dimostrativi, indefiniti, numerali, interrogativi.",
+    "sample": "Quel grande stormo di uccelli volava altissimo sopra le nostre case.",
+    "worked": "Quel: aggettivo dimostrativo. Grande: qualificativo. Stormo: nome collettivo. Altissimo: superlativo assoluto. Nostre: aggettivo possessivo.",
+    "exercises": [
+     "Classifica «gattino».",
+     "Classifica «felicità».",
+     "Scrivi il comparativo di maggioranza di «buono».",
+     "Trova un nome collettivo e uno composto.",
+     "Classifica «alcuni» in «alcuni amici»."
+    ],
+    "test": [
+     "Che tipo di nome è «stormo»?",
+     "Che aggettivo è «quel»?",
+     "Che grado ha «altissimo»?",
+     "Che aggettivo è «nostre»?",
+     "Che tipo di articolo è «degli» in «degli amici»?"
+    ],
+    "steps": [
+     "Individua la parte del discorso.",
+     "Applica le categorie.",
+     "Classifica con precisione."
+    ],
+    "answers": [
+     "collettivo",
+     "dimostrativo",
+     "superlativo assoluto",
+     "possessivo",
+     "partitivo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l04": {
+   "it": {
+    "title": "Morfologia: il verbo",
+    "theory": "Il verbo ha persona, numero, modo, tempo, aspetto, forma (attiva, passiva, riflessiva) e genere (transitivo o intransitivo). I modi finiti sono indicativo, congiuntivo, condizionale, imperativo; i non finiti infinito, participio, gerundio. Gli ausiliari essere e avere formano i tempi composti; i servili (dovere, potere, volere) e i fraseologici (stare per, cominciare a) accompagnano un infinito.",
+    "sample": "Sarebbe stato meglio che tu fossi partito prima: stavi per perdere il treno.",
+    "worked": "Sarebbe stato: condizionale passato. Fossi partito: congiuntivo trapassato. Stavi per perdere: verbo fraseologico più infinito.",
+    "exercises": [
+     "Analizza «avremo mangiato».",
+     "Volgi al passivo: «Il vento sposta le nuvole».",
+     "Coniuga il congiuntivo presente di «andare».",
+     "Trova un verbo servile e uno fraseologico.",
+     "Classifica «si pettina»."
+    ],
+    "test": [
+     "In quale modo e tempo è «sarebbe stato»?",
+     "In quale modo e tempo è «fossi partito»?",
+     "Che tipo di verbo è «stare per»?",
+     "Quali sono i modi non finiti?",
+     "Che forma ha «si pettina»?"
+    ],
+    "steps": [
+     "Prima: Individua il verbo.",
+     "Riconosci modo, tempo e persona.",
+     "Analizza forma e genere."
+    ],
+    "answers": [
+     "condizionale passato",
+     "congiuntivo trapassato",
+     "fraseologico",
+     "infinito, participio, gerundio",
+     "riflessiva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l05": {
+   "it": {
+    "title": "Le parti invariabili del discorso",
+    "theory": "Avverbi, preposizioni, congiunzioni e interiezioni non cambiano forma. L’avverbio modifica un verbo, un aggettivo o un altro avverbio (molto, ieri, qui). Le preposizioni sono semplici (di, a, da, in, con, su, per, tra, fra) o articolate (del, nella). Le congiunzioni collegano parole o frasi (coordinanti e subordinanti).",
+    "sample": "Ieri sono uscito con Paolo, ma siamo rientrati presto perché pioveva molto. Ahimè!",
+    "worked": "Ieri, presto, molto: avverbi. Con: preposizione semplice. Ma: congiunzione coordinante. Perché: subordinante. Ahimè: interiezione.",
+    "exercises": [
+     "Trova gli avverbi: «Parla lentamente e molto chiaramente».",
+     "Classifica «nella».",
+     "Classifica «sebbene».",
+     "Scrivi tre interiezioni.",
+     "Distingui «perché» congiunzione e avverbio interrogativo."
+    ],
+    "test": [
+     "Che parte del discorso è «ieri»?",
+     "Che parte del discorso è «ma»?",
+     "Che parte del discorso è «ahimè»?",
+     "Che congiunzione è «perché» nella frase?",
+     "Che tipo di preposizione è «con»?"
+    ],
+    "steps": [
+     "Controlla che la parola non cambi forma.",
+     "Valuta la sua funzione.",
+     "Infine: Classificala."
+    ],
+    "answers": [
+     "avverbio",
+     "congiunzione coordinante",
+     "interiezione",
+     "subordinante",
+     "semplice"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l06": {
+   "it": {
+    "title": "La sintassi della frase semplice",
+    "theory": "L’analisi logica individua soggetto, predicato (verbale o nominale), attributi, apposizioni e complementi. Si distinguono complementi diretti (oggetto, predicativi) e indiretti (specificazione, termine, agente, causa, fine, luogo, tempo, mezzo, modo, compagnia, argomento, materia, qualità, quantità, paragone, partitivo, vocazione, esclamazione).",
+    "sample": "I Romani elessero Cicerone console nel 63 a.C. per la sua abilità oratoria.",
+    "worked": "I Romani: soggetto. Elessero: predicato verbale. Cicerone: oggetto. Console: predicativo dell’oggetto. Nel 63 a.C.: tempo determinato. Per la sua abilità oratoria: causa.",
+    "exercises": [
+     "Analizza: «La nave salpò dal porto di Genova all’alba».",
+     "Trova il predicativo dell’oggetto: «Lo nominarono presidente».",
+     "Analizza: «Una ragazza dagli occhi verdi».",
+     "Analizza: «Luca è più alto di Marco».",
+     "Analizza: «Il più veloce di tutti vinse»."
+    ],
+    "test": [
+     "Che funzione ha «console» nella frase su Cicerone?",
+     "Che complemento è «nel 63 a.C.»?",
+     "Che complemento è «per la sua abilità oratoria»?",
+     "Che complemento è «dagli occhi verdi»?",
+     "Che complemento è «di Marco» in «Luca è più alto di Marco»?"
+    ],
+    "steps": [
+     "Trova il predicato e il soggetto.",
+     "Individua i complementi con le domande.",
+     "Classifica ogni elemento."
+    ],
+    "answers": [
+     "predicativo dell’oggetto",
+     "tempo determinato",
+     "causa",
+     "qualità",
+     "paragone"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l07": {
+   "it": {
+    "title": "Fabula e intreccio",
+    "theory": "La fabula è la successione cronologica e logica dei fatti; l’intreccio è l’ordine in cui l’autore li presenta. L’intreccio può usare l’analessi o flashback (ritorno al passato), la prolessi o flashforward (anticipazione) e l’inizio in medias res (dal mezzo della vicenda).",
+    "sample": "Un romanzo inizia con il protagonista in tribunale, poi racconta l’infanzia e infine il crimine che lo ha portato al processo.",
+    "worked": "L’intreccio inizia in medias res e usa un lungo flashback: la fabula ricostruita va dall’infanzia al crimine e poi al processo.",
+    "exercises": [
+     "Che differenza c’è tra fabula e intreccio?",
+     "Ricostruisci la fabula del romanzo dell’esempio.",
+     "Che cos’è una prolessi?",
+     "Riscrivi una fiaba iniziando in medias res.",
+     "Trova un flashback in un film che conosci."
+    ],
+    "test": [
+     "Da dove inizia il romanzo dell’esempio?",
+     "Come si chiama il ritorno al passato?",
+     "Come si chiama l’anticipazione di fatti futuri?",
+     "Qual è il primo fatto della fabula nell’esempio?",
+     "Come si chiama l’ordine scelto dall’autore?"
+    ],
+    "steps": [
+     "Individua le sequenze.",
+     "Riordinale cronologicamente.",
+     "Confronta fabula e intreccio."
+    ],
+    "answers": [
+     "dal processo in tribunale",
+     "analessi o flashback",
+     "prolessi",
+     "l’infanzia del protagonista",
+     "intreccio"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l08": {
+   "it": {
+    "title": "Narratore e punto di vista",
+    "theory": "L’autore è la persona reale; il narratore è la voce che racconta. Il narratore può essere esterno (non partecipa) o interno (personaggio, in prima persona). La focalizzazione è zero (narratore onnisciente), interna (vede con gli occhi di un personaggio) o esterna (registra solo fatti visibili, come una telecamera).",
+    "sample": "«Renzo non sapeva ancora che quella sera avrebbe cambiato la sua vita.»",
+    "worked": "Il narratore sa più del personaggio e anticipa il futuro: è un narratore esterno con focalizzazione zero, cioè onnisciente.",
+    "exercises": [
+     "Distingui autore e narratore.",
+     "Riscrivi un brano in focalizzazione interna.",
+     "Riconosci la focalizzazione esterna in un racconto giallo.",
+     "Che cosa sa un narratore onnisciente?",
+     "Scrivi un incipit con narratore interno."
+    ],
+    "test": [
+     "Che tipo di narratore c’è nella frase su Renzo?",
+     "Che focalizzazione ha il narratore onnisciente?",
+     "Come si chiama la focalizzazione «come una telecamera»?",
+     "In quale persona racconta il narratore interno?",
+     "Chi è la persona reale che scrive?"
+    ],
+    "steps": [
+     "Individua chi racconta.",
+     "Valuta quanto sa il narratore.",
+     "Stabilisci la focalizzazione."
+    ],
+    "answers": [
+     "esterno onnisciente",
+     "zero",
+     "esterna",
+     "in prima persona",
+     "l’autore"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l09": {
+   "it": {
+    "title": "Personaggi, spazio e tempo",
+    "theory": "I personaggi si classificano per ruolo (protagonista, antagonista, aiutante, oppositore) e caratterizzazione (fisica, psicologica, sociale, culturale). Possono essere statici o dinamici, piatti o a tutto tondo. Lo spazio e il tempo della storia sono reali o immaginari e hanno spesso valore simbolico.",
+    "sample": "Nei Malavoglia la casa del nespolo è il simbolo dell’unità della famiglia: perderla significa perdere l’identità.",
+    "worked": "Lo spazio non è solo uno sfondo: la casa del nespolo assume un valore simbolico legato ai temi del romanzo.",
+    "exercises": [
+     "Che differenza c’è tra personaggio piatto e a tutto tondo?",
+     "Caratterizza un personaggio di un romanzo letto.",
+     "Che valore simbolico ha la casa del nespolo?",
+     "Trova un esempio di personaggio dinamico.",
+     "Che cos’è la caratterizzazione sociale?"
+    ],
+    "test": [
+     "Che cosa simboleggia la casa del nespolo?",
+     "Come si chiama il personaggio che cambia nel corso della storia?",
+     "Come si chiama chi ostacola il protagonista?",
+     "Quale caratterizzazione riguarda il carattere?",
+     "Di quale romanzo fa parte la casa del nespolo?"
+    ],
+    "steps": [
+     "Individua i personaggi e il loro ruolo.",
+     "Analizza la caratterizzazione.",
+     "Interpreta spazio e tempo."
+    ],
+    "answers": [
+     "l’unità della famiglia",
+     "dinamico",
+     "antagonista",
+     "psicologica",
+     "I Malavoglia"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l10": {
+   "it": {
+    "title": "Stile, registro e tempo del racconto",
+    "theory": "Lo stile dipende dalle scelte lessicali e sintattiche: paratassi (frasi coordinate) o ipotassi (frasi subordinate), registro alto, medio o basso. Il ritmo del racconto si regola con scena (tempo del racconto uguale a quello della storia), sommario (riassunto), ellissi (salto), pausa (descrizione o riflessione).",
+    "sample": "«Passarono dieci anni. Tornò al paese.» (ellissi e paratassi).",
+    "worked": "Dieci anni sono saltati in una frase sola (ellissi); le frasi brevi e coordinate creano uno stile paratattico, rapido ed essenziale.",
+    "exercises": [
+     "Che differenza c’è tra paratassi e ipotassi?",
+     "Trova un sommario in un racconto.",
+     "Scrivi una scena dialogata.",
+     "Che cos’è una pausa descrittiva?",
+     "Riscrivi un periodo ipotattico in paratassi."
+    ],
+    "test": [
+     "Quale tecnica c’è in «Passarono dieci anni»?",
+     "Che stile hanno frasi brevi e coordinate?",
+     "Come si chiama il riassunto di molti fatti?",
+     "In quale tecnica il tempo del racconto coincide con quello della storia?",
+     "Come si chiama la costruzione con molte subordinate?"
+    ],
+    "steps": [
+     "Osserva lessico e sintassi.",
+     "Misura il rapporto tra tempo della storia e del racconto.",
+     "Infine: Descrivi lo stile."
+    ],
+    "answers": [
+     "ellissi",
+     "paratattico",
+     "sommario",
+     "la scena",
+     "ipotassi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l11": {
+   "it": {
+    "title": "I generi della narrativa",
+    "theory": "La narrativa comprende generi diversi: fiaba e favola, novella, racconto realistico, fantastico, giallo, horror, fantascienza, romanzo storico, di formazione, d’avventura. Ogni genere ha convenzioni proprie: ambientazione, tipi di personaggi, temi ricorrenti. Le antologie del biennio li presentano con autori italiani e stranieri.",
+    "sample": "Il «Cavaliere inesistente» di Calvino è un romanzo fantastico: Agilulfo è un’armatura vuota che combatte tenuta insieme dalla forza di volontà.",
+    "worked": "L’elemento impossibile (un’armatura senza corpo) è presentato come normale: è la convenzione tipica del fantastico, con significato allegorico.",
+    "exercises": [
+     "Che differenza c’è tra fiaba e favola?",
+     "Quali sono le convenzioni del giallo?",
+     "Chi è Agilulfo?",
+     "Cita un romanzo di fantascienza.",
+     "Che cosa caratterizza il romanzo di formazione?"
+    ],
+    "test": [
+     "A quale genere appartiene «Il cavaliere inesistente»?",
+     "Che cos’è Agilulfo?",
+     "Che cosa tiene insieme l’armatura di Agilulfo?",
+     "Chi ha scritto «Il cavaliere inesistente»?",
+     "Quale genere racconta la crescita di un giovane?"
+    ],
+    "steps": [
+     "Prima: Leggi il testo.",
+     "Individua le convenzioni del genere.",
+     "Classifica il testo."
+    ],
+    "answers": [
+     "fantastico",
+     "un’armatura vuota",
+     "la forza di volontà",
+     "Italo Calvino",
+     "il romanzo di formazione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l12": {
+   "it": {
+    "title": "Leggere un romanzo: Il fu Mattia Pascal o un classico a scelta",
+    "theory": "Nel biennio si leggono romanzi integrali, italiani e stranieri. Per analizzarli si considerano trama, struttura, narratore, personaggi, temi e contesto storico. Nel «Fu Mattia Pascal» (1904) Pirandello racconta un uomo che si finge morto per rifarsi una vita come Adriano Meis, ma scopre di essere «forestiere della vita».",
+    "sample": "Mattia, senza documenti, non può denunciare un furto né sposarsi: la libertà assoluta diventa un’esclusione dalla società.",
+    "worked": "L’episodio mostra il tema dell’identità: senza un nome riconosciuto dagli altri, l’individuo non può vivere nella società.",
+    "exercises": [
+     "Racconta la trama del «Fu Mattia Pascal».",
+     "Quale nome assume Mattia?",
+     "Che tipo di narratore c’è nel romanzo?",
+     "Spiega l’espressione «forestiere della vita».",
+     "Scrivi una recensione di un romanzo letto."
+    ],
+    "test": [
+     "In quale anno fu pubblicato il romanzo?",
+     "Quale nome assume Mattia nella nuova vita?",
+     "Perché Mattia non può denunciare un furto?",
+     "Chi ha scritto il romanzo?",
+     "Quale tema centrale affronta il romanzo?"
+    ],
+    "steps": [
+     "Leggi il romanzo integralmente.",
+     "Analizza struttura, narratore e personaggi.",
+     "Individua temi e contesto."
+    ],
+    "answers": [
+     "1904",
+     "Adriano Meis",
+     "perché non ha documenti",
+     "Luigi Pirandello",
+     "l’identità"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l13": {
+   "it": {
+    "title": "Il mito e l’epica",
+    "theory": "Il mito è un racconto sacro che spiega l’origine del mondo, degli dei e degli eroi. L’epica è la poesia che celebra le imprese degli eroi; nasce dalla tradizione orale degli aedi e si fissa per iscritto. Caratteristiche: proemio con invocazione alla Musa, epiteti, formule ripetute, similitudini, intervento degli dei.",
+    "sample": "«Cantami, o Diva, del Pelide Achille / l’ira funesta che infiniti addusse / lutti agli Achei» (Iliade, trad. Monti).",
+    "worked": "Il proemio invoca la Musa (Diva) e annuncia l’argomento: l’ira di Achille (il Pelide, figlio di Peleo) che causò infiniti dolori ai Greci.",
+    "exercises": [
+     "Che cos’è un mito?",
+     "Chi erano gli aedi?",
+     "Quali sono le caratteristiche dello stile epico?",
+     "Fai la parafrasi del proemio dell’Iliade.",
+     "Che cos’è un epiteto?"
+    ],
+    "test": [
+     "Chi viene invocato nel proemio?",
+     "Qual è l’argomento dell’Iliade?",
+     "Che cosa significa «Pelide»?",
+     "Chi ha tradotto i versi citati?",
+     "Come vengono chiamati i Greci nel proemio?"
+    ],
+    "steps": [
+     "Prima: Leggi il proemio.",
+     "Individua invocazione e argomento.",
+     "Riconosci gli epiteti."
+    ],
+    "answers": [
+     "la Musa",
+     "l’ira di Achille",
+     "figlio di Peleo",
+     "Vincenzo Monti",
+     "Achei"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l14": {
+   "it": {
+    "title": "L’Iliade: struttura e personaggi",
+    "theory": "L’Iliade, attribuita a Omero, ha 24 libri e racconta 51 giorni del decimo anno della guerra di Troia. Achille si ritira dalla battaglia dopo l’offesa di Agamennone; i Troiani avanzano; Patroclo muore per mano di Ettore; Achille torna a combattere e uccide Ettore. Il poema si chiude con i funerali di Ettore.",
+    "sample": "Nel libro XXIV Priamo, re di Troia, va da Achille a chiedere il corpo del figlio Ettore e gli bacia le mani.",
+    "worked": "L’incontro mostra la pietà umana: il nemico Achille si commuove pensando al proprio padre e restituisce il corpo.",
+    "exercises": [
+     "Quanti libri ha l’Iliade?",
+     "Perché Achille si ritira dalla battaglia?",
+     "Chi uccide Patroclo?",
+     "Racconta l’incontro tra Priamo e Achille.",
+     "Con quale episodio si chiude l’Iliade?"
+    ],
+    "test": [
+     "Quanti giorni racconta l’Iliade?",
+     "Chi offende Achille?",
+     "Chi uccide Ettore?",
+     "Chi è il padre di Ettore?",
+     "In quale anno della guerra è ambientata l’Iliade?"
+    ],
+    "steps": [
+     "Ricostruisci la trama.",
+     "Individua i personaggi principali.",
+     "Interpreta il messaggio dell’episodio."
+    ],
+    "answers": [
+     "51",
+     "Agamennone",
+     "Achille",
+     "Priamo",
+     "nel decimo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l15": {
+   "it": {
+    "title": "Ettore e Andromaca",
+    "theory": "Nel libro VI dell’Iliade Ettore incontra la moglie Andromaca e il figlio Astianatte presso le porte Scee. Andromaca lo supplica di non combattere; Ettore risponde che il dovere verso la patria viene prima. Il bambino si spaventa per l’elmo piumato del padre, che lo toglie e lo prende in braccio.",
+    "sample": "Ettore toglie l’elmo luccicante e lo posa a terra, poi bacia il figlio e prega gli dei che diventi più forte di lui.",
+    "worked": "Il gesto rivela il lato umano dell’eroe: Ettore è guerriero e insieme padre affettuoso, diviso tra famiglia e dovere.",
+    "exercises": [
+     "Dove si incontrano Ettore e Andromaca?",
+     "Che cosa chiede Andromaca a Ettore?",
+     "Perché Astianatte si spaventa?",
+     "Che cosa rivela il gesto di togliere l’elmo?",
+     "Confronta Ettore e Achille."
+    ],
+    "test": [
+     "In quale libro dell’Iliade si trova l’episodio?",
+     "Come si chiama il figlio di Ettore?",
+     "Presso quali porte avviene l’incontro?",
+     "Che cosa spaventa il bambino?",
+     "Che cosa chiede Ettore agli dei per il figlio?"
+    ],
+    "steps": [
+     "Prima: Leggi l’episodio.",
+     "Individua i sentimenti dei personaggi.",
+     "Interpreta il conflitto tra famiglia e dovere."
+    ],
+    "answers": [
+     "il VI",
+     "Astianatte",
+     "le porte Scee",
+     "l’elmo piumato del padre",
+     "che diventi più forte di lui"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l16": {
+   "it": {
+    "title": "L’Odissea: il viaggio di Ulisse",
+    "theory": "L’Odissea, in 24 libri, narra il ritorno di Odisseo (Ulisse) a Itaca dopo la guerra di Troia, durato dieci anni. La struttura comprende la Telemachia (I-IV), le avventure raccontate da Ulisse ai Feaci (IX-XII) e il ritorno a Itaca con la vendetta sui Proci (XIII-XXIV). Ulisse è l’eroe dell’astuzia (polytropos).",
+    "sample": "Nella grotta di Polifemo Ulisse dice di chiamarsi «Nessuno»; quando il Ciclope accecato chiede aiuto gridando «Nessuno mi uccide», gli altri Ciclopi non intervengono.",
+    "worked": "L’inganno del nome mostra l’intelligenza di Ulisse: con la parola, più che con la forza, si salva da un nemico più potente.",
+    "exercises": [
+     "Quanto dura il ritorno di Ulisse?",
+     "Che cos’è la Telemachia?",
+     "Racconta l’episodio di Polifemo.",
+     "Che cosa significa «polytropos»?",
+     "Chi sono i Proci?"
+    ],
+    "test": [
+     "Quale nome falso usa Ulisse con Polifemo?",
+     "Qual è la patria di Ulisse?",
+     "A quale popolo Ulisse racconta le sue avventure?",
+     "Che cosa sono i Proci per Penelope?",
+     "Quanti libri ha l’Odissea?"
+    ],
+    "steps": [
+     "Ricostruisci la struttura del poema.",
+     "Poi: Leggi l’episodio.",
+     "Individua le qualità dell’eroe."
+    ],
+    "answers": [
+     "Nessuno",
+     "Itaca",
+     "ai Feaci",
+     "i pretendenti",
+     "24"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l17": {
+   "it": {
+    "title": "Ulisse, le sirene e il ritorno a Itaca",
+    "theory": "Nel libro XII Ulisse si fa legare all’albero della nave per ascoltare il canto delle sirene senza morire, mentre i compagni hanno le orecchie tappate con la cera. A Itaca, travestito da mendicante, è riconosciuto dal cane Argo, che muore subito dopo; poi vince la gara dell’arco e uccide i Proci.",
+    "sample": "Il vecchio cane Argo, abbandonato sul letame, riconosce il padrone dopo vent’anni, muove la coda e muore.",
+    "worked": "L’episodio è commovente: un animale fedele riconosce Ulisse prima degli uomini, ed egli deve nascondere le lacrime per non tradirsi.",
+    "exercises": [
+     "Perché Ulisse si fa legare all’albero?",
+     "Come si proteggono i compagni dalle sirene?",
+     "Racconta il riconoscimento di Argo.",
+     "Che cos’è la gara dell’arco?",
+     "Che cosa simboleggiano le sirene?"
+    ],
+    "test": [
+     "Dopo quanti anni Argo riconosce Ulisse?",
+     "Con che cosa i compagni si tappano le orecchie?",
+     "Da che cosa è travestito Ulisse a Itaca?",
+     "Dove si trova Argo quando vede Ulisse?",
+     "In quale libro si trova l’episodio delle sirene?"
+    ],
+    "steps": [
+     "Prima: Leggi gli episodi.",
+     "Individua il tema del riconoscimento.",
+     "Rifletti sul valore simbolico."
+    ],
+    "answers": [
+     "dopo vent’anni",
+     "con la cera",
+     "da mendicante",
+     "sul letame",
+     "il XII"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l18": {
+   "it": {
+    "title": "Epica e confronto con altre culture",
+    "theory": "L’epica esiste in molte culture: l’Epopea di Gilgamesh (Mesopotamia), il Mahabharata e il Ramayana (India), i poemi germanici e le chansons de geste medievali. Tutti celebrano eroi che affrontano prove, viaggi e la morte. Il confronto mostra temi universali: amicizia, coraggio, ricerca dell’immortalità.",
+    "sample": "Gilgamesh, dopo la morte dell’amico Enkidu, parte alla ricerca dell’immortalità, ma alla fine capisce che l’uomo è mortale.",
+    "worked": "Come Achille per Patroclo, Gilgamesh soffre per l’amico perduto: l’epica di civiltà diverse affronta gli stessi temi.",
+    "exercises": [
+     "Cita tre poemi epici di culture diverse.",
+     "Chi è Enkidu?",
+     "Confronta Gilgamesh e Achille.",
+     "Quali temi universali ha l’epica?",
+     "Che cosa sono le chansons de geste?"
+    ],
+    "test": [
+     "Da quale civiltà proviene l’Epopea di Gilgamesh?",
+     "Che cosa cerca Gilgamesh?",
+     "Come si chiama l’amico di Gilgamesh?",
+     "Quali poemi epici provengono dall’India?",
+     "Che cosa capisce alla fine Gilgamesh?"
+    ],
+    "steps": [
+     "Prima: Leggi i testi.",
+     "Individua somiglianze e differenze.",
+     "Riconosci i temi universali."
+    ],
+    "answers": [
+     "dalla Mesopotamia",
+     "l’immortalità",
+     "Enkidu",
+     "il Mahabharata e il Ramayana",
+     "che l’uomo è mortale"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l19": {
+   "it": {
+    "title": "Il riassunto",
+    "theory": "Il riassunto riduce un testo conservandone le informazioni essenziali. Si procede così: lettura e comprensione, divisione in sequenze, individuazione delle informazioni principali, riscrittura con parole proprie, in terza persona, al presente o al passato, senza commenti personali e senza discorso diretto.",
+    "sample": "Testo: Ulisse e Polifemo (600 parole). Riassunto (80 parole): «Ulisse entra con i compagni nella grotta del Ciclope Polifemo, che li imprigiona…».",
+    "worked": "Il riassunto mantiene la sequenza logica dei fatti, usa la terza persona e trasforma i dialoghi in discorso indiretto.",
+    "exercises": [
+     "Riassumi in 100 parole un racconto letto.",
+     "Elenca le fasi del riassunto.",
+     "Trasforma un dialogo in discorso indiretto per il riassunto.",
+     "Che cosa non deve contenere un riassunto?",
+     "Riassumi l’episodio di Argo in 50 parole."
+    ],
+    "test": [
+     "In quale persona si scrive il riassunto?",
+     "Si possono inserire commenti personali nel riassunto?",
+     "Quante parole ha il riassunto dell’esempio?",
+     "Che cosa si fa con il discorso diretto nel riassunto?",
+     "Qual è la prima fase del riassunto?"
+    ],
+    "steps": [
+     "Leggi e dividi in sequenze.",
+     "Seleziona le informazioni essenziali.",
+     "Riscrivi in modo sintetico."
+    ],
+    "answers": [
+     "in terza persona",
+     "no",
+     "80",
+     "si trasforma in indiretto",
+     "la lettura e comprensione"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l20": {
+   "it": {
+    "title": "Il testo descrittivo",
+    "theory": "La descrizione rappresenta persone, luoghi, oggetti. Può essere oggettiva (precisa, impersonale, con lessico specifico) o soggettiva (con emozioni e giudizi). Segue un ordine: spaziale (dall’alto in basso, da vicino a lontano), dal generale al particolare, o secondo i cinque sensi. Usa aggettivi, similitudini e metafore.",
+    "sample": "Oggettiva: «Il Colosseo è un anfiteatro ellittico di circa 189 metri per 156». Soggettiva: «Il Colosseo, gigante ferito, sembra vegliare sulla città».",
+    "worked": "La prima descrizione dà dati misurabili; la seconda usa una metafora e una personificazione per esprimere un’impressione.",
+    "exercises": [
+     "Scrivi una descrizione oggettiva della tua aula.",
+     "Scrivi una descrizione soggettiva di un paesaggio.",
+     "Che ordine segue una descrizione spaziale?",
+     "Descrivi un luogo usando i cinque sensi.",
+     "Trova la metafora nella descrizione soggettiva."
+    ],
+    "test": [
+     "Che forma ha il Colosseo?",
+     "Quanti metri misura il Colosseo nel lato maggiore?",
+     "Quale descrizione usa dati misurabili?",
+     "A che cosa è paragonato il Colosseo?",
+     "Quale descrizione esprime emozioni?"
+    ],
+    "steps": [
+     "Scegli l’oggetto e lo scopo.",
+     "Stabilisci un ordine.",
+     "Scegli il lessico adatto."
+    ],
+    "answers": [
+     "ellittica",
+     "circa 189",
+     "quella oggettiva",
+     "a un gigante ferito",
+     "quella soggettiva"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l21": {
+   "it": {
+    "title": "Il testo espositivo",
+    "theory": "Il testo espositivo informa in modo chiaro e oggettivo. Ha una struttura: introduzione (presentazione dell’argomento), sviluppo (informazioni organizzate per paragrafi, con definizioni, esempi, dati, confronti, rapporti causa-effetto), conclusione. Usa il presente atemporale, lessico specifico e connettivi logici.",
+    "sample": "Paragrafo: «Il cambiamento climatico è causato soprattutto dalle emissioni di gas serra. Di conseguenza, la temperatura media globale è aumentata di oltre 1 °C rispetto all’epoca preindustriale».",
+    "worked": "Il paragrafo usa un rapporto causa-effetto segnalato dal connettivo «di conseguenza» e un dato numerico per sostenere l’informazione.",
+    "exercises": [
+     "Scrivi un testo espositivo sulla raccolta differenziata.",
+     "Quali strategie usa un testo espositivo?",
+     "Che tempo verbale si usa?",
+     "Trova il connettivo causale nell’esempio.",
+     "Scrivi una definizione precisa di «ecosistema»."
+    ],
+    "test": [
+     "Di quanto è aumentata la temperatura globale nell’esempio?",
+     "Qual è la causa principale del cambiamento climatico?",
+     "Quale connettivo introduce la conseguenza?",
+     "Quale tempo verbale usa il testo espositivo?",
+     "Che rapporto logico c’è nel paragrafo?"
+    ],
+    "steps": [
+     "Raccogli informazioni affidabili.",
+     "Organizza i paragrafi.",
+     "Scrivi in modo chiaro e oggettivo."
+    ],
+    "answers": [
+     "di oltre 1 °C",
+     "le emissioni di gas serra",
+     "di conseguenza",
+     "il presente atemporale",
+     "causa-effetto"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l22": {
+   "it": {
+    "title": "Coerenza e coesione",
+    "theory": "Un testo è coerente se le idee sono collegate logicamente e non si contraddicono. È coeso se le frasi sono legate da strumenti linguistici: connettivi, pronomi e sinonimi che riprendono parole già dette (anafora), ellissi del soggetto, concordanze corrette. La punteggiatura organizza il testo.",
+    "sample": "«Galileo osservò la Luna. Lo scienziato vide montagne e crateri; esse dimostravano che il satellite non era perfetto.»",
+    "worked": "«Lo scienziato» riprende Galileo, «il satellite» riprende la Luna, «esse» le montagne e i crateri: le riprese anaforiche rendono il testo coeso.",
+    "exercises": [
+     "Trova le riprese anaforiche in un testo.",
+     "Correggi un testo con ripetizioni eccessive.",
+     "Che differenza c’è tra coerenza e coesione?",
+     "Inserisci i connettivi in un paragrafo spezzato.",
+     "Trova una contraddizione in un testo incoerente."
+    ],
+    "test": [
+     "Quale espressione riprende «Galileo»?",
+     "Quale espressione riprende «la Luna»?",
+     "A che cosa si riferisce «esse»?",
+     "Come si chiama la ripresa di una parola già detta?",
+     "Quali strumenti rendono coeso un testo?"
+    ],
+    "steps": [
+     "Prima: Rileggi il testo.",
+     "Controlla i collegamenti logici e linguistici.",
+     "Correggi ripetizioni e contraddizioni."
+    ],
+    "answers": [
+     "lo scienziato",
+     "il satellite",
+     "alle montagne e ai crateri",
+     "anafora",
+     "connettivi, pronomi e sinonimi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l23": {
+   "it": {
+    "title": "Il lessico: formazione delle parole e dizionario",
+    "theory": "Le parole si formano per derivazione (prefissi e suffissi: in-felice, gior-nal-ista), composizione (capo-stazione, porta-chiavi) e alterazione (libr-one, cas-etta). Molte parole derivano dal latino e dal greco. Il dizionario indica significati, etimologia, categoria grammaticale, sinonimi e registro.",
+    "sample": "Etimologia di «filosofia»: dal greco «philéin» (amare) e «sophía» (sapienza), cioè «amore per la sapienza».",
+    "worked": "Conoscere le radici greche permette di capire molte parole: filologia, biologia, teosofia contengono le stesse radici.",
+    "exercises": [
+     "Scomponi «impossibilità».",
+     "Forma tre parole composte.",
+     "Trova l’etimologia di «geografia».",
+     "Che informazioni dà il dizionario?",
+     "Trova tre parole con il prefisso «anti-»."
+    ],
+    "test": [
+     "Che cosa significa «philéin»?",
+     "Che cosa significa «sophía»?",
+     "Come si forma «portachiavi»?",
+     "Che tipo di parola è «librone»?",
+     "Che cosa significa «filosofia» alla lettera?"
+    ],
+    "steps": [
+     "Prima: Scomponi la parola.",
+     "Riconosci radice, prefissi e suffissi.",
+     "Verifica sul dizionario."
+    ],
+    "answers": [
+     "amare",
+     "sapienza",
+     "per composizione",
+     "alterata (accrescitivo)",
+     "amore per la sapienza"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l24": {
+   "it": {
+    "title": "Esporre oralmente e prendere appunti",
+    "theory": "Per un’esposizione orale efficace si prepara una scaletta, si usa un registro adeguato, si guarda il pubblico e si rispettano i tempi. Prendere appunti significa selezionare le informazioni principali con abbreviazioni, simboli (→, =, +) e parole chiave; dopo la lezione gli appunti si rielaborano.",
+    "sample": "Appunti: «Iliade → 24 libri, 51 gg, X anno guerra Troia. Tema = ira Achille».",
+    "worked": "Abbreviazioni e simboli (→, =) permettono di annotare velocemente le informazioni essenziali, da rielaborare poi in forma completa.",
+    "exercises": [
+     "Prendi appunti durante una lezione di storia.",
+     "Rielabora gli appunti in un testo completo.",
+     "Prepara un’esposizione di tre minuti sull’Odissea.",
+     "Elenca cinque simboli utili per gli appunti.",
+     "Che cosa rende efficace un’esposizione orale?"
+    ],
+    "test": [
+     "Che cosa significa la freccia negli appunti?",
+     "Quanti libri ha l’Iliade secondo gli appunti?",
+     "Che cosa si fa con gli appunti dopo la lezione?",
+     "Che cosa si prepara prima di esporre oralmente?",
+     "Dove si guarda durante l’esposizione?"
+    ],
+    "steps": [
+     "Ascolta e seleziona.",
+     "Annota con simboli e abbreviazioni.",
+     "Rielabora ed esponi."
+    ],
+    "answers": [
+     "una conseguenza o un collegamento",
+     "24",
+     "si rielaborano",
+     "una scaletta",
+     "il pubblico"
+    ]
+   }
+  }
+ }
+}
