@@ -2,6 +2,22 @@
 
 Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt istorice, nu înlocuiesc verificarea GitHub și a ramurii active la începutul lucrării. Procedura este în `AGENTS.md`. Un APK cu versionCode mai mare poate totuși conține surse mai vechi: comparați și commiturile, nu numai numărul versiunii.
 
+## 2026-12-03 — Educație „7 țări”: Franța completă (toate materiile), fără APK
+
+- **Cerere:** continuarea fazei „7 țări” („Ok, continuăm”): pachete naționale scrise după programele oficiale franceze, în franceză, pentru fiecare materie și an; un singur APK la final.
+- **Ramură:** `arena/436a0587-mypocketai` (bază `main` `1e54022`), commituri `9061a86` … `1c21ecf` + catalog UI/jurnal.
+- **Cod / conținut (Franța, 2136 lecții):**
+  - Français 336, Mathématiques 360 (intrarea din 2026-12-02).
+  - **Histoire 288 și Géographie 288:** CM1–CM2, 6e–3e, 2nde, 1re, Terminale + Licence L1–L3 (Sorbonne).
+  - **Informatique 144:** SNT 2nde, NSI 1re/Terminale + Licence informatique L1–L3.
+  - **Biologie (SVT) 288:** CM1–CM2, 6e–3e, 2nde, 1re, Terminale + Licence SV L1–L3.
+  - **Physique 216 și Chimie 216:** 5e–3e (cycle 4, BO 31/2020), 2nde, 1re, Terminale (programmes 2019) + Licence physique / chimie L1–L3 (Sorbonne).
+  - FR adăugat în `SUBJECT_KNOWN` pentru computing, physics, chemistry, biology; teste extinse (`tests_science_national_packs` FR, teste naționale ist./geo./informatică); catalog UI regenerat.
+  - Surse și unelte în `scripts/national_pack_authoring/`.
+- **Verificare:** poarta 107 PASS / 4 FAIL preexistente (`tests_education_ui_locales`, `tests_math_whisper_pilot`, `tests_recipe_pagination_relevance`, `tests_victoria_underground_and_colors`); `tests_education_teaching_years` OK.
+- **Backend / APK:** nimic nou; APK curent rămâne 1.0.173 (vc 501953).
+- **Deschise:** DE matematică — 3 lecții „bulk” în română (nerezolvat). **Următorul pas:** Italia, apoi ES, PL, MD, GB-ENG.
+
 ## 2026-12-02 — Educație „7 țări”: Germania completă, Franța Français + Mathématiques (oprire de seară, fără APK)
 
 - **Cerere:** lecții după programele oficiale pentru 7 țări (DE, FR, IT, ES, PL, MD, GB-ENG), materie cu materie; un singur APK la final. Utilizatorul: „Salvează totul, ne oprim astăzi, continuăm mâine”.
