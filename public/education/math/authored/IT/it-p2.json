@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P2",
+ "version": "2f603a2f2c62d782a6b3a084711286a2974288509656fbe146377b1eec82461a",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (DM 254/2012, in vigore per le classi P2-P5 nel 2026/27): numeri, calcoli e problemi, geometria e misure, dati e probabilita",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe seconda primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Numeri e calcoli",
+   "keys": [
+    "eu-year-it-beginner-p2-l01",
+    "eu-year-it-beginner-p2-l02",
+    "eu-year-it-beginner-p2-l03",
+    "eu-year-it-beginner-p2-l04",
+    "eu-year-it-beginner-p2-l05",
+    "eu-year-it-beginner-p2-l06"
+   ]
+  },
+  {
+   "title": "Geometria e posizioni",
+   "keys": [
+    "eu-year-it-beginner-p2-l07",
+    "eu-year-it-beginner-p2-l08",
+    "eu-year-it-beginner-p2-l09",
+    "eu-year-it-beginner-p2-l10",
+    "eu-year-it-beginner-p2-l11"
+   ]
+  },
+  {
+   "title": "Misure e dati",
+   "keys": [
+    "eu-year-it-beginner-p2-l12",
+    "eu-year-it-beginner-p2-l13",
+    "eu-year-it-beginner-p2-l14",
+    "eu-year-it-beginner-p2-l15",
+    "eu-year-it-beginner-p2-l16"
+   ]
+  },
+  {
+   "title": "Numeri, operazioni e problemi approfonditi",
+   "keys": [
+    "eu-year-it-beginner-p2-l17",
+    "eu-year-it-beginner-p2-l18",
+    "eu-year-it-beginner-p2-l19",
+    "eu-year-it-beginner-p2-l20",
+    "eu-year-it-beginner-p2-l21",
+    "eu-year-it-beginner-p2-l22",
+    "eu-year-it-beginner-p2-l23",
+    "eu-year-it-beginner-p2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p2-l01": {
+   "it": {
+    "title": "Il valore posizionale da 1 a 99",
+    "theory": "I numeri da 1 a 99 si scrivono con due cifre: la cifra delle decine e la cifra delle unità. In 43 la cifra 4 indica 4 decine, la 3 indica 3 unità. Si legge quaranta e tre.",
+    "sample": "In 57, la cifra 5 indica 5 decine e la 7 indica 7 unità.",
+    "worked": "Scriviamo 57. La cifra 5 è a sinistra: indica 5 decine. La cifra 7 è a destra: indica 7 unità. Si legge cinquanta e sette. In 99 entrambe le cifre indicano 9 decine e 9 unità.",
+    "exercises": [
+     "Scrivi il numero con 4 decine e 3 unità.",
+     "In 62, quale cifra indica le decine?",
+     "In 62, quale cifra indica le unità?",
+     "Scrivi il numero con 8 decine e 0 unità.",
+     "Come si legge 34?"
+    ],
+    "test": [
+     "Quante decine ha il numero 71?",
+     "In 45, quale cifra è le unità?",
+     "Quante unità ha il numero 80?",
+     "Scrivi il numero con 2 decine e 5 unità.",
+     "Come si legge 58?"
+    ],
+    "steps": [
+     "Separo decine e unità.",
+     "Scrivo le due cifre in ordine.",
+     "Leggo il numero chiedendo decine e unità."
+    ],
+    "answers": [
+     "7",
+     "5",
+     "0",
+     "25",
+     "cinquantotto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l02": {
+   "it": {
+    "title": "Confronto di numeri da 1 a 99",
+    "theory": "Per confrontare due numeri si guarda prima la cifra delle decine: chi ha la decina più grande ha il numero più grande. Se le decine sono uguali, si guarda la cifra delle unità.",
+    "sample": "72 e 59: 7 decine sono più di 5, quindi 72 è più grande di 59.",
+    "worked": "Confronto 72 e 59. Le decine sono 7 e 5. 7 è più grande di 5, quindi 72 è più grande. Non serve guardare le unità: 72 > 59.",
+    "exercises": [
+     "Confronta 64 e 38: qual è più grande?",
+     "Confronta 29 e 51: qual è più grande?",
+     "Quale è il più piccolo tra 47 e 74?",
+     "Se due numeri hanno la stessa decina, come si confrontano?",
+     "Ordina 15, 51, 33 dal più piccolo."
+    ],
+    "test": [
+     "Quale è più grande: 82 o 64?",
+     "Quale è più piccolo: 29 o 51?",
+     "Tra 47 e 74, quale è più piccolo?",
+     "Con 16 e 13, come si confronta?",
+     "Ordina 9, 19, 90 crescente."
+    ],
+    "steps": [
+     "Guardo la cifra delle decine di ciascun numero.",
+     "Se le decine sono uguali, guardo la cifra delle unità.",
+     "Ordino i numeri per decine, poi per unità."
+    ],
+    "answers": [
+     "82",
+     "29",
+     "47",
+     "13",
+     "9 19 90"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l03": {
+   "it": {
+    "title": "Addizione con due cifre",
+    "theory": "Per sommare due numeri a due cifre si sommano le unità e poi le decine. Se la somma delle unità supera 9, si sfrutta la riporto.",
+    "sample": "36 + 24: unità 6+4=10, decine 3+2=5 più 1 riportata, risulta 60.",
+    "worked": "Sommo le unità: 6+4=10, cioè 1 decena e 0 unità. Sommo le decine: 3+2=5, più la 1 riportata fa 6 decine. Il risultato è 60.",
+    "exercises": [
+     "Calcola 36 + 24.",
+     "Calcola 45 + 23.",
+     "Quanto fa 27 + 32?",
+     "Calcola 51 + 28.",
+     "Quanto fa 19 + 40?"
+    ],
+    "test": [
+     "Quanto fa 32 + 45?",
+     "Quanto fa 26 + 33?",
+     "Calcola 18 + 41.",
+     "Quanto fa 47 + 22?",
+     "Quanto fa 55 + 24?"
+    ],
+    "steps": [
+     "Somma le unità dei due numeri.",
+     "Somma le decine dei due numeri.",
+     "Considero la riporto dalle unità alle decine."
+    ],
+    "answers": [
+     "77",
+     "59",
+     "59",
+     "69",
+     "79"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l04": {
+   "it": {
+    "title": "Sottrazione con due cifre",
+    "theory": "Per sottrarre si tolgono le unità e poi le decine. Se la cifra dell’minuendo è minore, si prende una decena e la si converte in dieci unità.",
+    "sample": "64 − 28: unità 4−8 non va, prendiamo 1 decena: 14−8=6; decine 5−2=3. Risulta 36.",
+    "worked": "Le unità 4 non bastano per sottrarre 8. Prendiamo una decena da 6 e la trasformiamo in 10 unità: 14−8=6. Le decine restano 5, meno 2 fanno 3. Risulta 36.",
+    "exercises": [
+     "Calcola 64 − 28.",
+     "Quanto fa 53 − 27?",
+     "Calcola 71 − 35.",
+     "Quanto fa 42 − 19?",
+     "Calcola 80 − 46."
+    ],
+    "test": [
+     "Quanto fa 72 − 38?",
+     "Quanto fa 61 − 25?",
+     "Calcola 83 − 47.",
+     "Quanto fa 50 − 24?",
+     "Quanto fa 91 − 56?"
+    ],
+    "steps": [
+     "Conto le unità del minutando.",
+     "Se l’unità non basta, prendo una decena dalle decine.",
+     "Tolgo le decine rimanenti dopo la conversione."
+    ],
+    "answers": [
+     "34",
+     "36",
+     "36",
+     "26",
+     "35"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l05": {
+   "it": {
+    "title": "Problemi di somma e differenza",
+    "theory": "In un problema si capisce se si deve sommare (due quantità da unire) o sottrarre (da un totale togliere una parte). Si sceglie l’operazione giusta e si risolve.",
+    "sample": "Io ho 8 caramelle e ricevo 5: 8+5=13 caramelle in totale.",
+    "worked": "Leggo: ho 8 caramelle e ricevo 5. È una somma: 8+5=13. Se invece avevo 13 e ne ho mangiate 5, rimangono 13−5=8.",
+    "exercises": [
+     "Ho 7 matite e ne acquisto 6: quante matite ho in totale?",
+     "Ho 15 fogli e ne uso 6: quanti ne rimangono?",
+     "Una classe ha 12 maschi e 9 femmine: quanti alunni in totale?",
+     "Ho 20 mele e ne mangio 8: quante mele restano?",
+     "Due gruppi di 8 e 5 pesi: quanti pesi in totale?"
+    ],
+    "test": [
+     "Ho 9 palle e ne ricevo 4: quante palle?",
+     "Ho 14 fiori e ne offro 5: quanti fiori restano?",
+     "Una somma di 6 e 7: quanto fa?",
+     "15 mele e ne mangio 8: quante mele restano?",
+     "Quanto fa 11 + 8?"
+    ],
+    "steps": [
+     "Leggo se si uniscono o si tolgono.",
+     "Scelgo somma o sottrazione.",
+     "Risolvo e scrivo la risposta."
+    ],
+    "answers": [
+     "13",
+     "9",
+     "13",
+     "7",
+     "19"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l06": {
+   "it": {
+    "title": "Numeri da 1 a 100 e il conto incrociato",
+    "theory": "Si contano in avanti da un numero a 100, e si esegue il conto incrociato per capire quanti oggetti ci sono in due gruppi inclusi. Si usa il conto sistematico per non sbagliare.",
+    "sample": "Da 47 a 52 si contano 48, 49, 50, 51, 52: 6 numeri.",
+    "worked": "Parto da 47. Per arrivare a 52 conto 48, 49, 50, 51, 52. Ci sono 6 numeri nel conto, da 47 a 52 inclusi.",
+    "exercises": [
+     "Quanti numeri ci sono da 38 a 43 inclusi?",
+     "Quanti numeri da 60 a 65?",
+     "Quanti numeri da 71 a 76?",
+     "Quanti numeri da 20 a 25?",
+     "Quanti numeri da 85 a 90?"
+    ],
+    "test": [
+     "Quanti numeri da 45 a 50 inclusi?",
+     "Quanti numeri da 12 a 17?",
+     "Quanti numeri da 55 a 60?",
+     "Quanti numeri da 88 a 92?",
+     "Quanti numeri da 30 a 35?"
+    ],
+    "steps": [
+     "Parto dal primo numero della sequenza.",
+     "Conto i numeri successivi uno dopo l’altro.",
+     "Verifico che i due estremi siano inclusi nel conto."
+    ],
+    "answers": [
+     "6",
+     "6",
+     "6",
+     "5",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l07": {
+   "it": {
+    "title": "Le figure piane: quadrato, rettangolo, triangolo, cerchio",
+    "theory": "Si riconoscono le figure piane per i loro lati e vertici. Quadrato: 4 lati uguali. Rettangolo: 4 lati, due coppie uguali. Triangolo: 3 lati. Cerchio: bordo curvo, senza vertici.",
+    "sample": "Un rettangolo ha 4 lati, gli opposti uguali.",
+    "worked": "Osservo un rettangolo: ha 4 lati, i due lunghi sono uguali e i due corti sono uguali. I vertici sono 4. È diverso dal quadrato che ha tutti i lati uguali.",
+    "exercises": [
+     "Quale figura ha 4 lati tutti uguali?",
+     "Il rettangolo ha quanti vertici?",
+     "Il triangolo ha quanti lati?",
+     "Il cerchio ha vertici?",
+     "Quanti lati ha il rettangolo?"
+    ],
+    "test": [
+     "Quale figura ha tre lati?",
+     "Il quadrato ha quanti lati uguali?",
+     "Il cerchio ha lati?",
+     "Il rettangolo ha lati tutti uguali?",
+     "Il triangolo ha quattro lati?"
+    ],
+    "steps": [
+     "Conto i lati della figura piana.",
+     "Conto i vertici della figura.",
+     "Confronto i lati delle figure."
+    ],
+    "answers": [
+     "triangolo",
+     "4",
+     "no",
+     "no",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l08": {
+   "it": {
+    "title": "Il perimetro delle figure piane",
+    "theory": "Il perimetro è la lunghezza del bordo di una figura. Per calcolarlo si sommano i lati. Per un quadrato di lato a, il perimetro è 4×a; per un rettangolo è 2×(lunghezza+larghezza).",
+    "sample": "Un quadrato di lato 5 ha perimetro 4×5=20.",
+    "worked": "Il quadrato ha 4 lati uguali. Se il lato è 5, il perimetro è 5+5+5+5=20, oppure 4×5=20.",
+    "exercises": [
+     "Calcola il perimetro di un quadrato di lato 6.",
+     "Un rettangolo ha lati 8 e 4: quanto vale il perimetro?",
+     "Quadro di lato 7: perimetro?",
+     "Rettangolo lati 10 e 5: perimetro?",
+     "Quadrato di lato 3: perimetro?"
+    ],
+    "test": [
+     "Rettangolo lati 7 e 3: perimetro?",
+     "Quadrato di lato 5: perimetro?",
+     "Rettangolo lati 9 e 2: perimetro?",
+     "Quadrato di lato 4: perimetro?",
+     "Rettangolo lati 6 e 6: perimetro?"
+    ],
+    "steps": [
+     "Sommo tutti i lati della figura.",
+     "Per il quadrato, moltiplico il lato per 4.",
+     "Per il rettangolo, sommo i lati opposti."
+    ],
+    "answers": [
+     "20",
+     "20",
+     "22",
+     "16",
+     "24"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l09": {
+   "it": {
+    "title": "Aree e confronti di figure",
+    "theory": "L’area è la superficie di una figura. Per confrontare due figure piane si possono spartare in quadratini identici e contarli: chi ha più quadratini ha l’area maggiore.",
+    "sample": "Un quadrato di 2×2 ha 4 quadratini, area 4.",
+    "worked": "Sparriamo il quadrato in 4 quadratini uguali. Contandoli, l’area è 4. Confrontiamo con un quadrato 3×3: 9 quadratini, area 9, più grande.",
+    "exercises": [
+     "Quanto vale l’area di un quadrato 2×2?",
+     "Quanto vale l’area di un quadrato 3×3?",
+     "Quale figura ha area maggiore: 2×2 o 3×3?",
+     "Un quadrato 1×1 ha area?",
+     "Un rettangolo 2×4 ha quanti quadratini?"
+    ],
+    "test": [
+     "Area di un quadrato 4×4?",
+     "Quale area maggiore: 2×2 o 4×4?",
+     "Un quadrato 3×3 ha area?",
+     "Quanto fa l’area di 1×1?",
+     "Un rettangolo 3×2 ha area?"
+    ],
+    "steps": [
+     "Sparlo in quadratini identici.",
+     "Conto i quadratini della figura.",
+     "Confronto il conteggio delle due figure."
+    ],
+    "answers": [
+     "16",
+     "il secondo",
+     "9",
+     "1",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l10": {
+   "it": {
+    "title": "Le simetrie e le figure composte",
+    "theory": "Una figura ha simmetria quando può essere divisa in due parti uguali da una linea. Si riconoscono le figure simmetriche e si compongono figure con più elementi.",
+    "sample": "Un quadrato ha quattro assi di simmetria: orizzontale, verticale e due diagonali.",
+    "worked": "Guardo il quadrato: lo tagliamo in alto e in basso, due parti uguali. Tagliamo in sinistra e destra, uguali. Tagliamo per le diagonali, uguali. Ha quattro assi.",
+    "exercises": [
+     "Quanti assi di simmetria ha un quadrato?",
+     "Un cerchio ha simmetria?",
+     "Una figura tagliata in due parti uguali è…",
+     "Il triangolo equilatero ha simmetria?",
+     "Si può comporre una figura con due quadrati?"
+    ],
+    "test": [
+     "Il quadrato ha quanti assi di simmetria?",
+     "Il cerchio è simmetrico?",
+     "Una figura divisa in due parti uguali è…",
+     "Il triangolo scaleno ha simmetria?",
+     "Si possono unire due quadrati?"
+    ],
+    "steps": [
+     "Osservo se la figura si divide in due parti uguali.",
+     "Confronto le due parti della figura.",
+     "Verifico che i due parti sono congruenti."
+    ],
+    "answers": [
+     "4",
+     "sì",
+     "simmetrica",
+     "no",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l11": {
+   "it": {
+    "title": "Posizioni nel piano",
+    "theory": "Si descrive la posizione di un punto usando una griglia. Si usa sopra, sotto, a sinistra, a destra e si comprende la distanza in unità.",
+    "sample": "Un punto è 2 unità a destra e 3 unità sopra l’origine.",
+    "worked": "Mi fermo sull’origine. Vado 2 unità a destra, poi 3 unità sopra. Il punto è in quella posizione; conto le unità per arrivare.",
+    "exercises": [
+     "Un punto è 3 unità a destra e 1 sopra: dove si trova?",
+     "Un punto è 2 a sinistra e 4 sopra: descrivilo.",
+     "Quante unità a destra si deve andare?",
+     "Il punto si trova a sinistra o destra dell’origine?",
+     "Se si va 5 unità sopra, si sale o si discende?"
+    ],
+    "test": [
+     "Descrivi un punto 1 a destra e 2 sopra.",
+     "Un punto è 4 a sinistra e 1 sopra: dove?",
+     "Quante unità sopra si va?",
+     "Se il punto è a destra, ha coordinate…?",
+     "Andare sopra corrisponde a…?"
+    ],
+    "steps": [
+     "Guardo la posizione dell’origine.",
+     "Conto le unità in orizzontale e verticale.",
+     "Descrivo la posizione con le unità."
+    ],
+    "answers": [
+     "3 a destra e 1 sopra",
+     "2 a sinistra e 4 sopra",
+     "3",
+     "destra",
+     "sale"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l12": {
+   "it": {
+    "title": "Misurare lunghezze con il centimetro",
+    "theory": "Si misurano le lunghezze in centimetri con il righello. Si allinea l’oggetto con il 0 del righello e si legge il numero corrispondente alla fine dell’oggetto.",
+    "sample": "Un lapis copre da 0 a 7 cm: misura 7 cm.",
+    "worked": "Allineo il lapis con il segno 0 del righello. La fine del lapis cade sul segno 7: misura 7 centimetri. È fondamentale partire da 0.",
+    "exercises": [
+     "Un oggetto va da 0 a 9 cm. Quanto misura?",
+     "Un oggetto va da 0 a 4 cm: misura?",
+     "Se parto dal 2 e finisco al 8, quanto misura?",
+     "Un oggetto copre 12 cm: si misura con il righello?",
+     "Per misurare con precisione, da dove si parte?"
+    ],
+    "test": [
+     "Il primo oggetto copre quanti centimetri?",
+     "Il secondo oggetto copre quanti cm?",
+     "Se parte dal 3 e finisce al 9, quanto misura?",
+     "Un oggetto di 15 cm si misura con il righello?",
+     "Da quale segno si parte con il righello?"
+    ],
+    "steps": [
+     "Allineo l’oggetto con il segno zero.",
+     "Leggo il numero alla fine dell’oggetto.",
+     "Confronto le misure misurate."
+    ],
+    "answers": [
+     "9",
+     "4",
+     "6",
+     "sì",
+     "0"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l13": {
+   "it": {
+    "title": "Unità di misura: metri e centimetri",
+    "theory": "Il metro si abbrevia m, il centimetro cm. 1 metro = 100 centimetri. Si passa da metri a centimetri moltiplicando per 100, e viceversa dividendo.",
+    "sample": "2 m = 200 cm; 150 cm = 1,5 m.",
+    "worked": "2 metri: ogni metro ha 100 centimetri, quindi 2×100=200 cm. 150 cm: 100 cm fanno 1 metro, restano 50 cm, cioè 1 m e 50 cm.",
+    "exercises": [
+     "Quanti centimetri fa 3 m?",
+     "100 cm corrispondono a quanto?",
+     "250 cm sono quanti metri e cm?",
+     "400 cm = ? m",
+     "1 m + 50 cm = ? cm"
+    ],
+    "test": [
+     "Quanti centimetri fanno 5 metri?",
+     "300 cm corrispondono a quanti metri?",
+     "1 metro corrisponde a quanti centimetri?",
+     "450 cm sono quanti metri e cm?",
+     "2 metri corrispondono a quanti centimetri?"
+    ],
+    "steps": [
+     "Moltiplico i metri per 100.",
+     "Divido i centimetri per 100.",
+     "Separo i metri e i centimetri."
+    ],
+    "answers": [
+     "300",
+     "3",
+     "100",
+     "4 m e 50 cm",
+     "200"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l14": {
+   "it": {
+    "title": "Tempo: giorni, mesi e anni",
+    "theory": "Un anno ha 12 mesi. Un mese ha dai 28 ai 31 giorni. Si contano i giorni di un mese e si esegue il calcolo dei giorni trascorsi.",
+    "sample": "L’anno ha 12 mesi: da gennaio a dicembre.",
+    "worked": "Scriviamo i mesi in ordine. Da gennaio a dicembre ci sono 12 mesi. Febbraio ha 28 giorni, maggio 31. Contiamo i giorni di un mese preciso.",
+    "exercises": [
+     "Quanti mesi ha un anno?",
+     "Quale mese ha 28 giorni?",
+     "Quanti giorni ha maggio?",
+     "Quali mesi hanno 31 giorni?",
+     "Da gennaio a giugno ci sono quanti mesi?"
+    ],
+    "test": [
+     "Quanti mesi da gennaio a dicembre?",
+     "Quale mese ha il minor numero di giorni?",
+     "Quanti giorni ha luglio?",
+     "Quale mese ha 30 giorni?",
+     "Quanti mesi da febbraio a giugno?"
+    ],
+    "steps": [
+     "Scrivo i mesi in ordine.",
+     "Conto i giorni di un mese.",
+     "Confronto i giorni dei mesi."
+    ],
+    "answers": [
+     "12",
+     "febbraio",
+     "31",
+     "aprile, giugno, settembre, novembre",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l15": {
+   "it": {
+    "title": "I dati e le tabelle",
+    "theory": "I dati si raccolgono in tabelle, contando le frequenze di ogni valore. Si legge una tabella e si estrae la frequenza di un valore e il valore più frequente.",
+    "sample": "Tabella: 2 appare 3 volte, 5 appare 1 volta. Il valore più frequente è 2.",
+    "worked": "Leggo la tabella: il numero 2 è scritto tre volte, il 5 una volta. La frequenza di 2 è 3; il valore più frequente è 2.",
+    "exercises": [
+     "In una tabella il valore 4 appare 5 volte: qual è la frequenza?",
+     "Quale è il valore più frequente se 7 appare 4 volte e 3 appare 1 volta?",
+     "Se un valore appare 6 volte, la frequenza è?",
+     "Due valori appaiono 2 e 5 volte: quale è più frequente?",
+     "Si raggruppano i dati in una…"
+    ],
+    "test": [
+     "Frequenza del valore 9 se appare 3 volte?",
+     "Valore più frequente se 2 appare 5 volte e 6 appare 1?",
+     "Frequenza se un valore appare 7 volte?",
+     "Valore più frequente: 3 appare 2 volte, 1 appare 6 volte",
+     "I dati si raggruppano in una…"
+    ],
+    "steps": [
+     "Leggo la tabella dei dati.",
+     "Conto le occorrenze di ogni valore.",
+     "Confronto le frequenze."
+    ],
+    "answers": [
+     "5",
+     "2",
+     "7",
+     "1",
+     "tabella"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l16": {
+   "it": {
+    "title": "Grafici a barre e a cerchi",
+    "theory": "I grafici a barre mostrano quantità con barre di diverse altezze; il cerchio (o torta) mostra le parti di un tutto. Si legge il valore di ogni categoria.",
+    "sample": "Un grafico a barre mostra 3 barre di altezze 2, 4, 3: la categoria più alta è la seconda.",
+    "worked": "Guardo il grafico a barre: le altezze sono 2, 4 e 3. La barra più alta è la seconda, con valore 4. Le barre permettono di confrontare le quantità.",
+    "exercises": [
+     "In un grafico a barre, la barra più alta indica…",
+     "Se una barra ha altezza 5, quanta quantità rappresenta?",
+     "Il grafico a torta mostra…",
+     "Quanto rappresenta una barra di altezza 7?",
+     "Si confrontano le quantità nel grafico…"
+    ],
+    "test": [
+     "La barra più alta indica la…?",
+     "Altura 5 rappresenta la…?",
+     "Il grafico a cerchi mostra…?",
+     "Altura 7 rappresenta la…?",
+     "Si confrontano le quantità in un grafico…?"
+    ],
+    "steps": [
+     "Guardo l’altezza delle barre.",
+     "Leggo il valore di ogni categoria.",
+     "Confronto le quantità del grafico."
+    ],
+    "answers": [
+     "quantità maggiore",
+     "quantità",
+     "le parti di un tutto",
+     "quantità",
+     "a barre"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l17": {
+   "it": {
+    "title": "La moltiplicazione come somma ripetuta",
+    "theory": "La moltiplicazione è una somma ripetuta dello stesso numero. 3×4 significa sommare 4 tre volte: 4+4+4=12. Si calcola contando i gruppi uguali.",
+    "sample": "3 gruppi di 4 ■: 4+4+4=12, quindi 3×4=12.",
+    "worked": "Parti da 4 ■. Ne aghjunto altri 4, e altri 4: tre gruppi di 4. La somma è 4+4+4=12. Quindi 3×4=12, cioè tre volte quattro.",
+    "exercises": [
+     "Calcola 3×4 come somma ripetuta.",
+     "Quanto fa 2×5?",
+     "Calcola 4×3.",
+     "Quanto fa 5×2?",
+     "Se ho 4 gruppi di 3, quanto fa?"
+    ],
+    "test": [
+     "Quanto fa 2×4?",
+     "Quanto fa 3×5?",
+     "Calcola 4×2.",
+     "Quanto fa 5×3?",
+     "Se ho 3 gruppi di 5, quanto fa?"
+    ],
+    "steps": [
+     "Conto i gruppi uguali della moltiplicazione.",
+     "Sommo il numero per ogni gruppo uguale.",
+     "Scrivo il prodotto finale della moltiplicazione."
+    ],
+    "answers": [
+     "8",
+     "15",
+     "8",
+     "15",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l18": {
+   "it": {
+    "title": "La divisione come spartimento",
+    "theory": "La divisione è uno spartimento equo: si divide un numero in gruppi uguali. 12 ÷ 3 significa spartir 12 in 3 gruppi uguali: ogni gruppo ha 4.",
+    "sample": "12 ■ divisi in 3 gruppi: ogni gruppo ha 4 ■, quindi 12÷3=4.",
+    "worked": "Parti da 12 ■. Spartili in 3 gruppi, aggiungendo un ■ a ogni gruppo fino a esaurire: ogni gruppo finisce con 4. Quindi 12÷3=4.",
+    "exercises": [
+     "Sparti 12 in 3 gruppi uguali: quanto fa?",
+     "Sparti 10 in 2 gruppi uguali.",
+     "Quanto fa 15 ÷ 3?",
+     "Sparti 8 in 4 gruppi.",
+     "Quanto fa 12 ÷ 4?"
+    ],
+    "test": [
+     "Quanto fa 9 ÷ 3?",
+     "Sparti 14 in 2 gruppi.",
+     "Quanto fa 20 ÷ 4?",
+     "Sparti 6 in 3 gruppi.",
+     "Quanto fa 16 ÷ 4?"
+    ],
+    "steps": [
+     "Sparti gli oggetti in gruppi uguali.",
+     "Conto quanti finiscono in ogni gruppo.",
+     "Verifico che i gruppi siano uguali."
+    ],
+    "answers": [
+     "3",
+     "7",
+     "5",
+     "2",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l19": {
+   "it": {
+    "title": "Problemi con più operazioni",
+    "theory": "In un problema si può usare più operazioni. Si legge attentamente, si capisce cosa si chiede e si esegue la sequenza di calcoli in ordine.",
+    "sample": "Io ho 3 confezioni da 4 pannocchie e ne compro 2 in più: 3×4=12, 12+2=14 pannocchie.",
+    "worked": "Calcolo 3×4=12 per le confezioni. Poi aggiungo le 2 pannocchie singole: 12+2=14. La risposta è 14.",
+    "exercises": [
+     "Ho 2 confezioni da 5 pannocchie e ne compro 3: quante pannocchie in totale?",
+     "Una squadra ha 4 attaccanti da 3 reti: 4×3, più 2 reti del portiere. Quante reti?",
+     "Ho 3 sacchi da 4 mele e ne mangio 5: quante mele servono?",
+     "2 gruppi da 6 carte più 3 carte: quante carte?",
+     "Ho 4 gruppi da 3 biglietti più 1: quanti biglietti?"
+    ],
+    "test": [
+     "Ho 2 sacchi da 6 mele e ne mangio 4: quante mele?",
+     "Una squadra fa 3 reti per 4 partite, più 1: quante reti?",
+     "3 confezioni da 5 caramelle più 2: quante caramelle?",
+     "4 gruppi da 2 carte più 3: quante carte?",
+     "2 gruppi da 7 più 2: quanti?"
+    ],
+    "steps": [
+     "Leggo con attenzione il testo del problema.",
+     "Scelgo le operazioni necessarie per risolverlo.",
+     "Risolvo in ordine e scrivo la risposta."
+    ],
+    "answers": [
+     "8",
+     "13",
+     "17",
+     "11",
+     "16"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l20": {
+   "it": {
+    "title": "La moneta: euro e centesimi",
+    "theory": "Si usano le monete e le banconote in euro. 1 euro = 100 centesimi. Si sommano e si sottrae quantità di denaro e si confrontano due somme.",
+    "sample": "2 euro e 50 centesimi sommati a 1 euro: 3 euro e 50 centesimi.",
+    "worked": "Aggiungo 1 euro a 2 euro e 50 centesimi: 2+1=3 euro, e restano 50 centesimi. La somma è 3 euro e 50 centesimi.",
+    "exercises": [
+     "Ho 3 euro e spendo 1 euro: quanto mi resta?",
+     "Aggiungi 2 euro a 1 euro e 50 centesimi.",
+     "Se ho 5 euro e spendo 2 euro e 50, quanto resta?",
+     "Quanto fa 4 euro + 3 euro?",
+     "2 euro e 20 centesimi più 1 euro: quanto?"
+    ],
+    "test": [
+     "Spendi 2 euro da 5 euro: quanto resta?",
+     "Aggiungi 3 euro a 2 euro e 30 centesimi.",
+     "Ho 6 euro e spendo 4 euro: quanto resta?",
+     "Quanto fa 1 euro + 4 euro?",
+     "1 euro e 10 centesimi più 2 euro: quanto?"
+    ],
+    "steps": [
+     "Sommo le euro e i centesimi.",
+     "Sottraigo la somma spendibile.",
+     "Confronto le quantità di denaro."
+    ],
+    "answers": [
+     "3 euro",
+     "5 euro e 30 centesimi",
+     "2 euro",
+     "5 euro",
+     "3 euro e 10 centesimi"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l21": {
+   "it": {
+    "title": "Intervalli di tempo",
+    "theory": "Si calcolano gli intervalli di tempo: quanti giorni, ore o mesi sono trascorsi tra due date. Si contano i giorni inclusi e si esegue il calcolo.",
+    "sample": "Da lunedì a mercoledì ci sono 3 giorni: lunedì, martedì, mercoledì.",
+    "worked": "Parto da lunedì. Conto martedì, mercoledì: da lunedì a mercoledì ci sono tre giorni inclusi. Si contano i giorni del periodo.",
+    "exercises": [
+     "Quanti giorni da lunedì a mercoledì inclusi?",
+     "Quanti giorni da martedì a sabato?",
+     "Quanti giorni da giovedì a domenica?",
+     "Quanti giorni da lunedì a venerdì?",
+     "Quanti giorni da martedì a giovedì?"
+    ],
+    "test": [
+     "Quanti giorni da lunedì a giovedì inclusi?",
+     "Quanti giorni da mercoledì a sabato?",
+     "Quanti giorni da venerdì a domenica?",
+     "Quanti giorni da lunedì a sabato?",
+     "Quanti giorni da martedì a venerdì?"
+    ],
+    "steps": [
+     "Scrivo i giorni in fila.",
+     "Conto i giorni del periodo.",
+     "Verifico inclusi i due estremi."
+    ],
+    "answers": [
+     "4",
+     "4",
+     "4",
+     "6",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l22": {
+   "it": {
+    "title": "Più figure composte: lati e area",
+    "theory": "Si calcolano i lati e l’area di figure composte da più quadrati o rettangoli. Si sommano le aree delle parti e si contano i lati del bordo.",
+    "sample": "Un rettangolo 2×3 ha area 6; se aggiungo un quadrato 2×2, area totale 6+4=10.",
+    "worked": "Calcolo l’area del rettangolo: 2×3=6. Calcolo l’area del quadrato: 2×2=4. Sommo: 6+4=10. L’area della figura composta è 10 quadratini.",
+    "exercises": [
+     "Area totale di un rettangolo 2×3 e un quadrato 2×2?",
+     "Area di due quadrati 1×1?",
+     "Area di un rettangolo 3×2 più un quadrato 1×1?",
+     "Due rettangoli 2×2: area totale?",
+     "Quadrato 2×2 più rettangolo 2×1: area?"
+    ],
+    "test": [
+     "Area di un quadrato 3×3 più un quadrato 1×1?",
+     "Due rettangoli 2×1: area totale?",
+     "Area di un rettangolo 3×1 più 2×1?",
+     "Quadrato 2×2 più rettangolo 1×1: area?",
+     "Area di tre quadrati 1×1?"
+    ],
+    "steps": [
+     "Calcolo l’area di ogni parte.",
+     "Sommo le aree delle parti.",
+     "Verifico con il conteggio dei quadratini."
+    ],
+    "answers": [
+     "10",
+     "4",
+     "5",
+     "5",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l23": {
+   "it": {
+    "title": "Probabilita semplice",
+    "theory": "La probabilità dice se un evento è certo, possibile o impossibile. Si confronta le possibilità: se c’è solo un esito, è certo; se nessun esito, è impossibile.",
+    "sample": "Lanciare un dado: il numero 7 è impossibile, un numero da 1 a 6 è possibile.",
+    "worked": "Guardo il dado: i numeri possibili sono 1, 2, 3, 4, 5, 6. Il 7 non c’è, quindi è impossibile. Un numero da 1 a 6 è possibile.",
+    "exercises": [
+     "Lanciare un dado: il 7 è…?",
+     "Estrarre un rosso da un mazzo solo di blu: è…?",
+     "Lanciare un dado: un numero da 1 a 6 è…?",
+     "Sorteggiare un numero da 1 a 10: il 3 è…?",
+     "Estrarre un’anca da un mazzo solo di figure: è…?"
+    ],
+    "test": [
+     "Lanciare un dado, il 5 è…?",
+     "Estrarre un verde da solo rossi: è…?",
+     "Sorteggiare un numero da 1 a 5: il 2 è…?",
+     "Estrarre una figura da un mazzo solo di ancone: è…?",
+     "Sorteggiare un numero da 1 a 6: il 6 è…?"
+    ],
+    "steps": [
+     "Osservo gli esiti possibili.",
+     "Confronto con l’evento.",
+     "Dico certo, possibile o impossibile."
+    ],
+    "answers": [
+     "possibile",
+     "impossibile",
+     "possibile",
+     "impossibile",
+     "possibile"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p2-l24": {
+   "it": {
+    "title": "Ragionamenti su numeri e quantità",
+    "theory": "Si confrontano quantità e si ragiona su numeri: si determina il più grande, il più piccolo, e si ordinano numeri e quantità in ordine crescente o decrescente.",
+    "sample": "Confronto 45, 38 e 52: il più grande è 52, il più piccolo è 38.",
+    "worked": "Guardo le decine: 4, 3, 5. 5 è la decina più grande, quindi 52 è il più grande. 3 è la decina più piccola, quindi 38 è il più piccolo. Ordine: 38, 45, 52.",
+    "exercises": [
+     "Ordina 52, 38, 45 dal più piccolo.",
+     "Quale è il più grande tra 64, 71, 58?",
+     "Quale è il più piccolo tra 83, 72, 91?",
+     "Ordina 29, 15, 41 decrescente.",
+     "Confronta 47 e 74: quale è più piccolo?"
+    ],
+    "test": [
+     "Ordina 34, 51, 28 dal più piccolo.",
+     "Quale è il più grande tra 62, 48, 70?",
+     "Quale è il più piccolo tra 95, 81, 73?",
+     "Ordina 61, 39, 84 decrescente.",
+     "Confronta 82 e 28: quale è più grande?"
+    ],
+    "steps": [
+     "Guardo le decine dei numeri.",
+     "Confronto i numeri per decine.",
+     "Ordina in fila crescente o decrescente."
+    ],
+    "answers": [
+     "28 34 51",
+     "70",
+     "95",
+     "61 39 84",
+     "82"
+    ]
+   }
+  }
+ }
+}

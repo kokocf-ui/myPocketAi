@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S4",
+ "version": "769493969122d84e33745b44f35fd99911f459347387ad524574d38302607321",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per le competenze terminali dei percorsi per le scuole secondarie superiori (D.M. 211/2010): limiti e variazioni, funzioni trigonometriche, probabilità e modelli, numeri complessi e algebra, studio delle funzioni, vettori e geometria",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe quarta liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Limiti e variazioni",
+   "keys": [
+    "eu-year-it-medium-s4-l01",
+    "eu-year-it-medium-s4-l02",
+    "eu-year-it-medium-s4-l03",
+    "eu-year-it-medium-s4-l04",
+    "eu-year-it-medium-s4-l05",
+    "eu-year-it-medium-s4-l06"
+   ]
+  },
+  {
+   "title": "Funzioni trigonometriche",
+   "keys": [
+    "eu-year-it-medium-s4-l07",
+    "eu-year-it-medium-s4-l08",
+    "eu-year-it-medium-s4-l09",
+    "eu-year-it-medium-s4-l10",
+    "eu-year-it-medium-s4-l11",
+    "eu-year-it-medium-s4-l12"
+   ]
+  },
+  {
+   "title": "Numeri complessi e algebra",
+   "keys": [
+    "eu-year-it-medium-s4-l13",
+    "eu-year-it-medium-s4-l14",
+    "eu-year-it-medium-s4-l15",
+    "eu-year-it-medium-s4-l16",
+    "eu-year-it-medium-s4-l17",
+    "eu-year-it-medium-s4-l18"
+   ]
+  },
+  {
+   "title": "Vettori e statistica",
+   "keys": [
+    "eu-year-it-medium-s4-l19",
+    "eu-year-it-medium-s4-l20",
+    "eu-year-it-medium-s4-l21",
+    "eu-year-it-medium-s4-l22",
+    "eu-year-it-medium-s4-l23",
+    "eu-year-it-medium-s4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s4-l01": {
+   "it": {
+    "title": "Limiti di funzioni",
+    "theory": "Si studiano i limiti delle funzioni. Si calcolano i limiti di funzioni semplici, si riconoscono i limiti infiniti e si applicano le proprietà dei limiti.",
+    "sample": "lim (x→2) (2x + 1) = 5.",
+    "worked": "Sostituiamo x = 2 in 2x + 1: 2×2 + 1 = 5. Il limite quando x tende a 2 della funzione lineare è 5. Si applicano le proprietà per funzioni più complesse.",
+    "exercises": [
+     "Quanto è lim (x→2) (2x + 1)?",
+     "Quanto è lim (x→3) (x²)?",
+     "Quanto è lim (x→1) (3x − 1)?",
+     "Quanto è lim (x→0) (x + 5)?",
+     "Quanto è lim (x→2) (x + 3)?"
+    ],
+    "test": [
+     "Quanto è lim (x→1) (4x + 2)?",
+     "Quanto è lim (x→3) (x + 4)?",
+     "Quanto è lim (x→2) (x²)?",
+     "Quanto è lim (x→0) (2x + 3)?",
+     "Quanto è lim (x→1) (x² + 1)?"
+    ],
+    "steps": [
+     "Sostituiamo il valore nel limite.",
+     "Applichiamo le proprietà dei limiti.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "6",
+     "7",
+     "4",
+     "3",
+     "2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l02": {
+   "it": {
+    "title": "Limiti di funzioni frattarie",
+    "theory": "Si calcolano i limiti di funzioni frattarie. Si distinguono i casi in cui il numeratore e il denominatore tendono a zero o a infinito.",
+    "sample": "lim (x→2) (x²−4)/(x−2) = 4: si semplifica il fattore.",
+    "worked": "Moltiplichiamo: x² − 4 = (x−2)(x+2). Semplifichiamo con x−2: risulta x+2. Per x = 2: 2+2 = 4. Il limite è 4.",
+    "exercises": [
+     "Qual è lim (x→2) (x²−4)/(x−2)?",
+     "Qual è lim (x→3) (x²−9)/(x−3)?",
+     "Qual è lim (x→1) (x²−1)/(x−1)?",
+     "Qual è lim (x→0) (x)/(x)?",
+     "Qual è lim (x→2) (x²−4)/(x+2)?"
+    ],
+    "test": [
+     "Quanto è lim (x→4) (x²−16)/(x−4)?",
+     "Quanto è lim (x→3) (x²−9)/(x−3)?",
+     "Quanto è lim (x→1) (x²)/(x)?",
+     "Quanto è lim (x→2) (x²−4)/(x+2)?",
+     "Quanto è lim (x→0) (5x)/(x)?"
+    ],
+    "steps": [
+     "Fattorizziamo e semplifichiamo.",
+     "Sostituiamo il valore.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "6",
+     "4",
+     "0",
+     "0",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l03": {
+   "it": {
+    "title": "Derivata: concetto",
+    "theory": "Si studia il concetto di derivata come tasso di variazione. La derivata di una funzione in un punto misura la pendenza della tangente al grafico.",
+    "sample": "La derivata di f(x) = 2x è 2: pendenza costante.",
+    "worked": "Calcoliamo la derivata di f(x) = 2x: è una funzione lineare, la derivata è la pendenza, cioè 2. La derivata misura quanto y varia quando x varia.",
+    "exercises": [
+     "Qual è la derivata di f(x) = 2x?",
+     "Qual è la derivata di f(x) = 3x?",
+     "Qual è la derivata di f(x) = 5x + 1?",
+     "La derivata misura cosa?",
+     "Qual è la derivata di f(x) = −2x?"
+    ],
+    "test": [
+     "Qual è la derivata di f(x) = 4x?",
+     "Qual è la derivata di f(x) = 6x − 2?",
+     "Qual è la derivata di f(x) = x + 3?",
+     "La derivata è la pendenza di cosa?",
+     "Qual è la derivata di f(x) = −3x?"
+    ],
+    "steps": [
+     "Riconosciamo le funzioni lineari.",
+     "La derivata è la pendenza.",
+     "Verifichiamo la variazione."
+    ],
+    "answers": [
+     "4",
+     "6",
+     "la tangente al grafico",
+     "1",
+     "-3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l04": {
+   "it": {
+    "title": "Derivata delle funzioni polinomiali",
+    "theory": "Si calcolano le derivate delle funzioni polinomiali. Si applicano le regole: derivata di x^n è n·x^(n−1), derivata di una somma è somma delle derivate.",
+    "sample": "La derivata di x² è 2x; la derivata di x³ è 3x².",
+    "worked": "Applichiamo la regola: derivata di x² = 2x^(2−1) = 2x. Derivata di x³ = 3x². Derivata di 2x² + 3x è 4x + 3.",
+    "exercises": [
+     "Qual è la derivata di x²?",
+     "Qual è la derivata di x³?",
+     "Qual è la derivata di 3x²?",
+     "Qual è la derivata di 2x³?",
+     "Qual è la derivata di x² + x?"
+    ],
+    "test": [
+     "Qual è la derivata di x⁴?",
+     "Qual è la derivata di 2x²?",
+     "Qual è la derivata di 4x³?",
+     "Qual è la derivata di 3x² + 2x?",
+     "Qual è la derivata di x³ − x?"
+    ],
+    "steps": [
+     "Applichiamo la regola n·x^(n−1).",
+     "Sommiamo le derivate dei termini.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "4x³",
+     "4x",
+     "12x²",
+     "6x+2",
+     "3x²-1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l05": {
+   "it": {
+    "title": "Variazione e crescita delle funzioni",
+    "theory": "Si studia la variazione delle funzioni. Si determinano gli intervalli di crescita e decrescita usando il segno della derivata.",
+    "sample": "Se f’(x) > 0, la funzione è crescente.",
+    "worked": "La derivata positiva indica crescita: se f’(x) > 0, la funzione aumenta. Se f’(x) < 0, la funzione diminuisce. Si studiano gli intervalli di monotonia.",
+    "exercises": [
+     "Se f’(x) > 0, la funzione è?",
+     "Se f’(x) < 0, la funzione è?",
+     "Quando la funzione è crescente?",
+     "Se f’(x) = 0, la funzione è?",
+     "La derivata negativa indica cosa?"
+    ],
+    "test": [
+     "Se f’(x) > 0, la funzione risulta?",
+     "Se f’(x) < 0, la funzione risulta?",
+     "Quando la funzione risulta decrescente?",
+     "Se f’(x) = 0, la funzione presenta?",
+     "La derivata positiva mostra cosa?"
+    ],
+    "steps": [
+     "Riconosciamo il segno della derivata.",
+     "Classifichiamo crescita e decrescita.",
+     "Verifichiamo gli intervalli."
+    ],
+    "answers": [
+     "crescente",
+     "decrescente",
+     "quando f’(x) < 0",
+     "un punto critico",
+     "crescita"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l06": {
+   "it": {
+    "title": "Massimi e minimi relativi",
+    "theory": "Si individuano i massimi e minimi relativi di una funzione. Si studiano i punti critici dove la derivata è zero e si classificano con il criterio del primo o secondo termine.",
+    "sample": "f(x) = x² ha un minimo in x = 0.",
+    "worked": "La derivata di x² è 2x, che è zero in x = 0. È un punto critico. La funzione x² ha un minimo in 0 perché cresce da entrambi i lati. Si classificano i punti critici.",
+    "exercises": [
+     "Quale punto critico ha f(x) = x²?",
+     "f(x) = −x² ha un massimo o minimo in x = 0?",
+     "Dove ha un punto critico f(x) = x² − 2x?",
+     "f(x) = x² ha un?",
+     "La derivata di x² è zero in?"
+    ],
+    "test": [
+     "Quale punto critico ha f(x) = x² + 2x?",
+     "f(x) = −x² + 4 ha un?",
+     "Dove ha un punto critico f(x) = x² − 4x?",
+     "f(x) = x³ ha un punto critico in?",
+     "La derivata di x² − 2x è zero in?"
+    ],
+    "steps": [
+     "Troviamo i punti dove f’(x) = 0.",
+     "Classifichiamo il punto critico.",
+     "Verifichiamo la crescita della funzione."
+    ],
+    "answers": [
+     "x=-1",
+     "massimo",
+     "x=2",
+     "x=0",
+     "x=1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l07": {
+   "it": {
+    "title": "Circoferenza e angoli",
+    "theory": "Si studiano la circonferenza unitaria e gli angoli. Si convertono gli angoli in radianti, si leggono le coordinate dei punti sulla circonferenza.",
+    "sample": "Un angolo di 90° corrisponde a π/2 radianti.",
+    "worked": "La circonferenza unitaria ha raggio 1. L’angolo di 90° corrisponde a π/2 radianti. Il punto sulla circonferenza ha coordinate (cos, sen) dell’angolo.",
+    "exercises": [
+     "Quanti radianti corrispondono a 90°?",
+     "Quanti radianti corrispondono a 180°?",
+     "Quanti radianti corrispondono a 360°?",
+     "Quanti gradi corrispondono a π radianti?",
+     "Quanti radianti corrispondono a 45°?"
+    ],
+    "test": [
+     "Quanti radianti corrispondono a 60°?",
+     "Quanti radianti corrispondono a 120°?",
+     "Quanti radianti corrispondono a 270°?",
+     "Quanti gradi corrispondono a 2π radianti?",
+     "Quanti radianti corrispondono a 30°?"
+    ],
+    "steps": [
+     "Convertiamo gradi in radianti.",
+     "Riconosciamo gli angoli notevoli.",
+     "Verifichiamo le conversioni."
+    ],
+    "answers": [
+     "π/3",
+     "2π/3",
+     "3π/2",
+     "360°",
+     "π/6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l08": {
+   "it": {
+    "title": "Funzioni seno e coseno",
+    "theory": "Si studiano le funzioni seno e coseno. Si calcolano i loro valori in angoli notevoli, si riconoscono il periodo, l’ampiezza e l’andamento.",
+    "sample": "sen(30°) = 1/2, cos(30°) = √3/2.",
+    "worked": "Calcoliamo sen(30°) = 1/2 e cos(30°) = √3/2. La funzione seno ha periodo 2π, l’ampiezza 1. Si riconoscono i valori negli angoli notevoli.",
+    "exercises": [
+     "Quanto è sen(30°)?",
+     "Quanto è cos(30°)?",
+     "Quanto è sen(90°)?",
+     "Quanto è cos(0°)?",
+     "Quanto è sen(45°)?"
+    ],
+    "test": [
+     "Quanto è cos(60°)?",
+     "Quanto è sen(60°)?",
+     "Quanto è cos(90°)?",
+     "Quanto è sen(0°)?",
+     "Quanto è cos(45°)?"
+    ],
+    "steps": [
+     "Calcoliamo i rapporti nel triangolo.",
+     "Ricordiamo i valori notevoli.",
+     "Verifichiamo l’andamento delle funzioni."
+    ],
+    "answers": [
+     "1/2",
+     "√3/2",
+     "0",
+     "0",
+     "√2/2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l09": {
+   "it": {
+    "title": "Funzioni tangente",
+    "theory": "Si studiano la funzione tangente. Si calcolano i valori, si riconoscono gli asilli e il periodo. La tangente ha periodi π e asilli in π/2.",
+    "sample": "tan(45°) = 1, asilli in 90°.",
+    "worked": "La tangente di 45° è 1. La funzione tangente ha asilli dove il coseno è zero, cioè in 90°. Il periodo della tangente è π.",
+    "exercises": [
+     "Quanto è tan(45°)?",
+     "Qual è l’assilla della tangente?",
+     "Quanto è tan(0°)?",
+     "Qual è il periodo della tangente?",
+     "Quanto è tan(30°)?"
+    ],
+    "test": [
+     "Quanto è tan(60°)?",
+     "Dove si trova l’assilla della tangente?",
+     "Qual è il valore di tan(45°)?",
+     "Qual è il periodo della funzione tangente?",
+     "Qual è il valore di tan(0°)?"
+    ],
+    "steps": [
+     "Calcoliamo il rapporto sen/cos.",
+     "Riconosciamo gli asilli.",
+     "Verifichiamo il periodo."
+    ],
+    "answers": [
+     "√3",
+     "90°",
+     "1",
+     "π",
+     "0"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l10": {
+   "it": {
+    "title": "Identità trigonometriche",
+    "theory": "Si studiano le identità trigonometriche: sen² + cos² = 1, formule di addizione. Si applicano le identità per semplificare le espressioni.",
+    "sample": "sen²(x) + cos²(x) = 1 per ogni angolo x.",
+    "worked": "La principale identità trigonometrica è sen²(x) + cos²(x) = 1. Da essa si ricavano le altre identità. Si applicano per semplificare espressioni e calcolare valori.",
+    "exercises": [
+     "Quale identità rende sen²(x) + cos²(x)?",
+     "Se sen(x) = 1/2 e cos(x) > 0, calcola cos(x).",
+     "Quale relazione è sen²(x) + cos²(x)?",
+     "Se cos(x) = 1/2 e sen(x) > 0, calcola sen(x).",
+     "Quale numerico è sen²(x) + cos²(x)?"
+    ],
+    "test": [
+     "Quale identità esprime sen²(x) + cos²(x)?",
+     "Se sen(x) = √3/2 e cos(x) > 0, quanto è cos(x)?",
+     "Quale proprietà è sen²(x) + cos²(x)?",
+     "Se cos(x) = √3/2 e sen(x) > 0, quanto è sen(x)?",
+     "Quale valore assume sen²(x) + cos²(x)?"
+    ],
+    "steps": [
+     "Applichiamo l’identità principale.",
+     "Calcoliamo il valore mancante.",
+     "Verifichiamo le identità."
+    ],
+    "answers": [
+     "1",
+     "1/2",
+     "1",
+     "1/2",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l11": {
+   "it": {
+    "title": "Funzioni trigonometriche: grafici",
+    "theory": "Si tracciano i grafici delle funzioni trigonometriche. Si riconoscono l’ampiezza, il periodo, lo spostamento e si interpretano le trasformazioni.",
+    "sample": "y = 2 sen(x): ampiezza 2, periodo 2π.",
+    "worked": "La funzione y = 2 sen(x) ha ampiezza 2, periodo 2π. Si moltiplica il seno per 2: l’ampiezza diventa 2. Il periodo rimane 2π. Si riconoscono le trasformazioni.",
+    "exercises": [
+     "Qual è l’ampiezza di y = 2 sen(x)?",
+     "Qual è il periodo di y = sen(x)?",
+     "Qual è l’ampiezza di y = 3 cos(x)?",
+     "Qual è il periodo di y = 2 sen(x)?",
+     "Quale funzione ha ampiezza 4?"
+    ],
+    "test": [
+     "Qual è il periodo di y = cos(x)?",
+     "Qual è l’ampiezza di y = 4 sen(x)?",
+     "Qual è il periodo di y = 3 cos(x)?",
+     "Qual è l’ampiezza di y = 5 cos(x)?",
+     "Quale funzione ha periodo 2π?"
+    ],
+    "steps": [
+     "Riconosciamo l’ampiezza.",
+     "Identifichiamo il periodo.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "2π",
+     "4",
+     "2π",
+     "5",
+     "y = 2 cos(x)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l12": {
+   "it": {
+    "title": "Problemi trigonometrici",
+    "theory": "Si risolve problemi che usano le funzioni trigonometriche. Si applicano seno, coseno e tangente per calcolare lati e angoli in contesti geometrici.",
+    "sample": "In un triangolo con angolo 30° e lato opposto 5, l’ipotenusa è 10.",
+    "worked": "Usiamo il seno: 5/10 = sen(30°) = 1/2. Se il cateto opposto è 5 e l’angolo è 30°, l’ipotenusa è 5 ÷ (1/2) = 10. Si applicano le relazioni trigonometriche.",
+    "exercises": [
+     "Se il cateto opposto è 5 e l’angolo è 30°, qual è l’ipotenusa?",
+     "Se il cateto adiacente è 6 e l’angolo è 60°, qual è l’ipotenusa?",
+     "Se l’ipotenusa è 10 e l’angolo è 30°, qual è il cateto opposto?",
+     "Se il cateto adiacente è 4 e l’ipotenusa è 8, qual è il cos?",
+     "Se l’ipotenusa è 20 e l’angolo è 30°, qual è il cateto opposto?"
+    ],
+    "test": [
+     "Se il cateto opposto è 4 e l’angolo è 30°, calcola l’ipotenusa.",
+     "Se il cateto adiacente è 3 e l’angolo è 60°, calcola l’ipotenusa.",
+     "Se l’ipotenusa è 10 e l’angolo è 60°, calcola il cateto opposto.",
+     "Se il cateto opposto è 5 e l’ipotenusa è 10, calcola il sen.",
+     "Se l’ipotenusa è 10 e l’angolo è 30°, calcola il cateto opposto."
+    ],
+    "steps": [
+     "Applichiamo la relazione trigonometrica.",
+     "Calcoliamo il lato mancante.",
+     "Verifichiamo il contesto geometrico."
+    ],
+    "answers": [
+     "8",
+     "6",
+     "5√3",
+     "1/2",
+     "10"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l13": {
+   "it": {
+    "title": "Numeri complessi: concetto",
+    "theory": "Si studiano i numeri complessi. Un numero complesso è z = a + bi, con a parte reale e b parte immaginaria. Si eseguono somme e sottrazioni.",
+    "sample": "z = 3 + 2i ha parte reale 3 e immaginaria 2.",
+    "worked": "Il numero 3 + 2i ha parte reale 3 e parte immaginaria 2. La somma di due complessi si fa sommando le parti reali e quelle immaginarie: (3+2i) + (1+4i) = 4+6i.",
+    "exercises": [
+     "Quale è la parte reale di z = 3 + 2i?",
+     "Quale è la parte immaginaria di z = 3 + 2i?",
+     "Quanto è (3 + 2i) + (1 + 4i)?",
+     "Quanto è (5 + i) − (2 + 3i)?",
+     "Quale è la parte reale di z = −1 − 4i?"
+    ],
+    "test": [
+     "Quale è la parte immaginaria di z = 4 − 3i?",
+     "Quanto è (2 + 5i) + (3 + 1i)?",
+     "Quanto è (7 + 2i) − (4 + 5i)?",
+     "Quale è la parte immaginaria di z = −2 + 6i?",
+     "Quanto è (1 + 3i) + (2 − 2i)?"
+    ],
+    "steps": [
+     "Leggo la parte reale.",
+     "Leggo la parte immaginaria.",
+     "Somme o sottraiamo le parti."
+    ],
+    "answers": [
+     "-3",
+     "5+6i",
+     "3-3i",
+     "6",
+     "3+i"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l14": {
+   "it": {
+    "title": "Modulo e conugato",
+    "theory": "Si calcolano il modulo e il conugato di un numero complesso. Il modulo è √(a² + b²), il conugato è a − bi.",
+    "sample": "|3 + 4i| = √(9+16) = 5; conugato 3 − 4i.",
+    "worked": "Calcoliamo il modulo di 3+4i: √(3²+4²) = √25 = 5. Il conugato è 3−4i: si cambia il segno della parte immaginaria.",
+    "exercises": [
+     "Qual è il modulo di 3 + 4i?",
+     "Qual è il conugato di 3 + 4i?",
+     "Qual è il modulo di 1 + i?",
+     "Qual è il conugato di 5 − 2i?",
+     "Qual è il modulo di 4 + 3i?"
+    ],
+    "test": [
+     "Qual è il modulo di 2 + 2i?",
+     "Qual è il conugato di 2 + 2i?",
+     "Qual è il modulo di 3 − 4i?",
+     "Qual è il conugato di −1 + 5i?",
+     "Qual è il modulo di 5 + 12i?"
+    ],
+    "steps": [
+     "Calcoliamo la radice della somma dei quadrati.",
+     "Cambiamo il segno della parte immaginaria.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "2√2",
+     "2-2i",
+     "5",
+     "-1-5i",
+     "13"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l15": {
+   "it": {
+    "title": "Moltiplicazione e divisione complesse",
+    "theory": "Si eseguono le moltiplicazioni e le divisioni dei numeri complessi. Si usano il conugato per la divisione e si applicano le proprietà.",
+    "sample": "(3 + 2i)(1 + i) = 3 + 3i + 2i + 2i² = 1 + 5i.",
+    "worked": "Moltiplichiamo: 3·1 + 3i + 2i + 2i² = 3 + 5i − 2 = 1 + 5i (i² = −1). Per la divisione si moltiplica per il conugato del denominatore.",
+    "exercises": [
+     "Quanto è (3 + 2i)(1 + i)?",
+     "Quanto è (2 + i)(3 − i)?",
+     "Quanto è (1 + 2i)²?",
+     "Quanto è (4 + i)(2 + 3i)?",
+     "Quanto è (3 − i)(2 + i)?"
+    ],
+    "test": [
+     "Quanto è (1 + i)(1 − i)?",
+     "Quanto è (2 + 3i)(1 + 2i)?",
+     "Quanto è (2 + i)²?",
+     "Quanto è (3 + 2i)(2 − i)?",
+     "Quanto è (1 − i)(2 + 3i)?"
+    ],
+    "steps": [
+     "Moltiplichiamo i termini.",
+     "Ricordiamo che i² = −1.",
+     "Semplifichiamo il risultato."
+    ],
+    "answers": [
+     "2",
+     "-4+7i",
+     "3+4i",
+     "8+i",
+     "5+i"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l16": {
+   "it": {
+    "title": "Forma polare dei complessi",
+    "theory": "Si studiano i numeri complessi in forma polare. z = r(cosθ + i senθ), con r il modulo e θ l’angolo. Si convertono le forme.",
+    "sample": "3 + 4i ha modulo 5 e angolo θ, forma 5(cosθ + i senθ).",
+    "worked": "Calcoliamo il modulo r = 5. Il numero si scrive 5(cosθ + i senθ) dove θ è l’angolo che z forma con l’asse reale. Si convertono da forma cartesiana a polare.",
+    "exercises": [
+     "Quale è il modulo di 3 + 4i in forma polare?",
+     "In forma polare 3 + 4i ha r = ?",
+     "Quale numero ha modulo 5 in forma polare?",
+     "La forma polare di 1 + i ha r = ?",
+     "In forma polare il modulo è?"
+    ],
+    "test": [
+     "Quale è il modulo di 1 + i in forma polare?",
+     "In forma polare 1 + i ha r = ?",
+     "Quale numero ha modulo √2 in forma polare?",
+     "La forma polare di 2 + 2i ha r = ?",
+     "In forma polare il modulo corrisponde a?"
+    ],
+    "steps": [
+     "Riconosciamo il modulo in forma polare.",
+     "Convertiamo la forma cartesiana.",
+     "Verifichiamo le due forme."
+    ],
+    "answers": [
+     "√2",
+     "√2",
+     "1+i",
+     "2√2",
+     "il modulo"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l17": {
+   "it": {
+    "title": "Equazioni con numeri complessi",
+    "theory": "Si risolvono le equazioni con numeri complessi. Si applicano le proprietà del conugato e del modulo per trovare le soluzioni.",
+    "sample": "z + conugato(z) = 2·parte reale.",
+    "worked": "Se z = a + bi, il conugato è a − bi. La somma z + conugato(z) = 2a, la parte reale doppia. Si usano le proprietà per risolvere le equazioni.",
+    "exercises": [
+     "Quale è z + conugato(z) se z = 3 + 2i?",
+     "Se z = 4 − i, quanto è z + conugato(z)?",
+     "Se z = a + bi, quanto è z − conugato(z)?",
+     "Quale è il modulo di z se z = 3 + 4i?",
+     "Se z = 2 + 3i, quanto è il conugato di z?"
+    ],
+    "test": [
+     "Se z = 5 + 2i, calcola z + conugato(z).",
+     "Se z = 1 − 3i, calcola z + conugato(z).",
+     "Se z = a + bi, calcola z − conugato(z).",
+     "Quale è il modulo di z se z = 5 + 12i?",
+     "Se z = 3 − 4i, calcola il conugato di z."
+    ],
+    "steps": [
+     "Applichiamo la somma con il conugato.",
+     "Calcoliamo la differenza.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "10",
+     "2",
+     "2bi",
+     "13",
+     "3+4i"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l18": {
+   "it": {
+    "title": "Rappresentazioni geometriche dei complessi",
+    "theory": "Si rappresentano i numeri complessi nel piano complesso. Si disegnano i punti, si calcolano moduli e argumenti e si interpretano le operazioni.",
+    "sample": "3 + 4i corrisponde al punto (3, 4) nel piano.",
+    "worked": "Nel piano complesso l’asse orizzontale è la parte reale, quello verticale la parte immaginaria. 3 + 4i corrisponde al punto (3, 4). Il modulo è la distanza dall’origine.",
+    "exercises": [
+     "Quale punto rappresenta 3 + 4i nel piano complesso?",
+     "Quale numero complesso corrisponde al punto (−2, 3)?",
+     "Quale è la distanza di 3 + 4i dall’origine?",
+     "Quale punto rappresenta −1 − 2i?",
+     "Quale numero complesso corrisponde al punto (0, 5)?"
+    ],
+    "test": [
+     "Quale punto rappresenta 2 + 2i nel piano complesso?",
+     "Quale numero complesso corrisponde al punto (4, −1)?",
+     "Quale è la distanza di 1 + 1i dall’origine?",
+     "Quale punto rappresenta 3 − 4i?",
+     "Quale numero complesso corrisponde al punto (−3, 0)?"
+    ],
+    "steps": [
+     "Leggo le coordinate nel piano.",
+     "Calcoliamo la distanza dall’origine.",
+     "Riconosciamo le posizioni."
+    ],
+    "answers": [
+     "(2,2)",
+     "4-i",
+     "√2",
+     "(3,-4)",
+     "-3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l19": {
+   "it": {
+    "title": "Vettori nel piano e nello spazio",
+    "theory": "Si studiano i vettori nel piano e nello spazio. Si eseguono somme, sottrazioni e moltiplicazioni per scalare. Si calcolano moduli e componenti.",
+    "sample": "Il vettore (3, 4) ha modulo √(9+16) = 5.",
+    "worked": "Calcoliamo il modulo del vettore (3, 4): √(3² + 4²) = √25 = 5. La somma di due vettori si fa sommando le componenti: (2,1) + (1,3) = (3,4).",
+    "exercises": [
+     "Quale è il modulo del vettore (3, 4)?",
+     "Quanto è (2, 1) + (1, 3)?",
+     "Quanto è (5, 2) − (3, 1)?",
+     "Quale è il modulo del vettore (1, 1)?",
+     "Quanto è 2 × (3, 4)?"
+    ],
+    "test": [
+     "Quale è il modulo del vettore (4, 3)?",
+     "Quanto è (3, 2) + (1, 4)?",
+     "Quanto è (6, 5) − (2, 3)?",
+     "Quale è il modulo del vettore (2, 2)?",
+     "Quanto è 3 × (1, 2)?"
+    ],
+    "steps": [
+     "Calcoliamo il modulo.",
+     "Sommiamo le componenti.",
+     "Moltiplichiamo per lo scalare."
+    ],
+    "answers": [
+     "5",
+     "(4,6)",
+     "(4,2)",
+     "2√2",
+     "(3,6)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l20": {
+   "it": {
+    "title": "Prodotto scalare e geometrico",
+    "theory": "Si calcola il prodotto scalare di due vettori. Il prodotto scalare è a·b = a₁b₁ + a₂b₂, indica l’angolo tra i vettori.",
+    "sample": "(2,3)·(1,4) = 2 + 12 = 14.",
+    "worked": "Calcoliamo (2,3)·(1,4) = 2×1 + 3×4 = 2 + 12 = 14. Il prodotto scalare è commutativo e indica la proiezione di un vettore su l’altro.",
+    "exercises": [
+     "Quanto è (2,3)·(1,4)?",
+     "Quanto è (3,1)·(2,5)?",
+     "Quanto è (1,2)·(3,4)?",
+     "Quale è il prodotto scalare di due vettori perpendicolari?",
+     "Quanto è (4,0)·(0,3)?"
+    ],
+    "test": [
+     "Quanto è (1,3)·(2,4)?",
+     "Quanto è (2,2)·(3,1)?",
+     "Quanto è (3,2)·(1,5)?",
+     "Quale è il prodotto scalare di due vettori paralleli?",
+     "Quanto è (5,0)·(0,2)?"
+    ],
+    "steps": [
+     "Moltiplichiamo le componenti e sommiamo.",
+     "Riconosciamo i vettori perpendicolari.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "14",
+     "8",
+     "13",
+     "positivo",
+     "0"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l21": {
+   "it": {
+    "title": "Statistica descrittiva avanzata",
+    "theory": "Si calcolano le misure descrittive avanzate: media, mediana, modo, varianza e deviazione standard. Si interpretano le distribuzioni.",
+    "sample": "Dati 2, 4, 4, 6: media 4, varianza (4+0+0+4)/4 = 2.",
+    "worked": "Calcoliamo la media: (2+4+4+6)÷4 = 4. La varianza: somma delle quadrati delle differenze dalla media diviso il numero di dati: (4+0+0+4)÷4 = 2.",
+    "exercises": [
+     "Calcola la media di 2, 4, 4, 6.",
+     "Calcola la varianza dei dati 2, 4, 4, 6.",
+     "Qual è la mediana dei dati 2, 4, 4, 6?",
+     "Calcola la media di 1, 3, 5, 7.",
+     "Qual è il modo dei dati 2, 4, 4, 6?"
+    ],
+    "test": [
+     "Calcola la media di 1, 3, 3, 5.",
+     "Calcola la varianza dei dati 1, 3, 3, 5.",
+     "Qual è la mediana dei dati 1, 3, 3, 5?",
+     "Calcola la media di 2, 4, 6, 8.",
+     "Qual è il modo dei dati 1, 3, 3, 5?"
+    ],
+    "steps": [
+     "Sommiamo e dividiamo per la media.",
+     "Calcoliamo le differenze dalla media.",
+     "Troviamo i valori caratteristici."
+    ],
+    "answers": [
+     "3",
+     "2",
+     "3",
+     "5",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l22": {
+   "it": {
+    "title": "Probabilità e modelli",
+    "theory": "Si studiano i modelli di probabilità: lanci, estrazioni, distribuzioni. Si calcolano probabilità in contesti complessi e si interpretano i modelli.",
+    "sample": "Due lanci di moneta: 4 esiti, P(due teste) = 1/4.",
+    "worked": "Lancio due monete: 4 esiti possibili TT, TS, ST, SS. Solo SS ha due teste: probabilità 1/4. Si usano i modelli di probabilità per calcolare.",
+    "exercises": [
+     "Qual è la probabilità di due teste con due lanci di moneta?",
+     "Qual è la probabilità di testa e croce con due lanci?",
+     "Quanti esiti ha il lancio di due dadi?",
+     "Qual è la probabilità di doppio 6 con due dadi?",
+     "Qual è la probabilità di testa con un lancio?"
+    ],
+    "test": [
+     "Quale è la probabilità di due teste con due lanci?",
+     "Quale è la probabilità di croce e testa con due lanci?",
+     "Quanti esiti ha il lancio di tre monete?",
+     "Quale è la probabilità di doppio 3 con due dadi?",
+     "Quale è la probabilità di croce con un lancio?"
+    ],
+    "steps": [
+     "Conteggio esiti favorevoli e possibili.",
+     "Moltiplichiamo il rapporto.",
+     "Verifichiamo i modelli."
+    ],
+    "answers": [
+     "1/4",
+     "1/2",
+     "8",
+     "1/36",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l23": {
+   "it": {
+    "title": "Modelli statistici e inferenza",
+    "theory": "Si studiano i modelli statistici e l’inferenza introduttiva. Si construiscono distribuzioni, si calcolano probabilità e si interpretano i dati.",
+    "sample": "Una distribuzione con media 10 e probabilità eventi superiori.",
+    "worked": "Si costruisce un modello statistico: si elencano le probabilità di ogni evento, si calcola la media e si interpretano i dati. Si fanno inferenze su popolazioni campionarie.",
+    "exercises": [
+     "Cosa si enumera in un modello statistico?",
+     "Come si rende la media di un insieme di dati?",
+     "Qual è la probabilità di un evento in un modello?",
+     "Si interpretano i dati campionari per decidere?",
+     "Cosa mostra un modello statistico?"
+    ],
+    "test": [
+     "Cosa si cataloga in un modello statistico?",
+     "Come si rende la media di un insieme di valori?",
+     "Qual è la probabilità di un evento in un modello statistico?",
+     "Si interpretano i dati campionari per concludere?",
+     "Cosa illustra un modello statistico?"
+    ],
+    "steps": [
+     "Costruiamo il modello con le probabilità.",
+     "Calcoliamo le misure della distribuzione.",
+     "Interpretiamo i dati e le probabilità."
+    ],
+    "answers": [
+     "Le probabilità degli eventi.",
+     "sommando e dividendo per il numero.",
+     "il rapporto casi favorevoli / possibili.",
+     "fare inferenze sulla popolazione.",
+     "le probabilità degli eventi."
+    ]
+   }
+  },
+  "eu-year-it-medium-s4-l24": {
+   "it": {
+    "title": "Problemi di algebra e statistica",
+    "theory": "Si risolve problemi che integrano algebra, vettori e statistica. Si traduce la situazione, si eseguono i calcoli e si controlla la risposta.",
+    "sample": "Vettore (3,4) e media 4: modulo 5, media 4.",
+    "worked": "Calcoliamo il modulo del vettore (3,4) = 5. La media dei dati 2,4,4,6 è 4. Si integrano calcoli diversi in un problema unitario.",
+    "exercises": [
+     "Qual è il modulo del vettore (3, 4)?",
+     "Calcola la media dei dati 2, 4, 4, 6.",
+     "Qual è la somma (2,1) + (1,3)?",
+     "Qual è il prodotto scalare di (2,3) e (1,4)?",
+     "Calcola la media dei dati 1, 3, 5, 7."
+    ],
+    "test": [
+     "Quale è il modulo del vettore (6, 8)?",
+     "Calcola la media dei dati 1, 3, 3, 5.",
+     "Quale è la somma (3,2) + (1,4)?",
+     "Qual è il prodotto scalare di (1,3) e (2,4)?",
+     "Calcola la media dei dati 2, 4, 6, 8."
+    ],
+    "steps": [
+     "Calcoliamo le quantità richieste.",
+     "Applichiamo le formule.",
+     "Verifichiamo i risultati."
+    ],
+    "answers": [
+     "10",
+     "3",
+     "(4,6)",
+     "14",
+     "5"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S1",
+ "version": "eb5f768ee78e09251a1c80bba3ba09e62b746bae63077bdd66b0cd3e5800a74f",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per l’individuazione delle competenze terminali dei percorsi per le scuole secondarie di primo grado (D.M. 211/2010): insiemi numerici e algebra, relazioni e funzioni, geometria euclidea, dati e rappresentazioni",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe prima liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Insiemi numerici e algebra",
+   "keys": [
+    "eu-year-it-medium-s1-l01",
+    "eu-year-it-medium-s1-l02",
+    "eu-year-it-medium-s1-l03",
+    "eu-year-it-medium-s1-l04",
+    "eu-year-it-medium-s1-l05",
+    "eu-year-it-medium-s1-l06"
+   ]
+  },
+  {
+   "title": "Relazioni e funzioni",
+   "keys": [
+    "eu-year-it-medium-s1-l07",
+    "eu-year-it-medium-s1-l08",
+    "eu-year-it-medium-s1-l09",
+    "eu-year-it-medium-s1-l10",
+    "eu-year-it-medium-s1-l11",
+    "eu-year-it-medium-s1-l12"
+   ]
+  },
+  {
+   "title": "Geometria euclidea",
+   "keys": [
+    "eu-year-it-medium-s1-l13",
+    "eu-year-it-medium-s1-l14",
+    "eu-year-it-medium-s1-l15",
+    "eu-year-it-medium-s1-l16",
+    "eu-year-it-medium-s1-l17",
+    "eu-year-it-medium-s1-l18"
+   ]
+  },
+  {
+   "title": "Dati e rappresentazioni statistiche",
+   "keys": [
+    "eu-year-it-medium-s1-l19",
+    "eu-year-it-medium-s1-l20",
+    "eu-year-it-medium-s1-l21",
+    "eu-year-it-medium-s1-l22",
+    "eu-year-it-medium-s1-l23",
+    "eu-year-it-medium-s1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s1-l01": {
+   "it": {
+    "title": "Insiemi di numeri",
+    "theory": "Si studiano gli insiemi di numeri: naturali, interi, razionali, reali. Si fa il disegno degli insiemi e si determinano intersezioni e unioni. Si classificano i numeri negli insiemi corrispondenti.",
+    "sample": "I numeri interi N sono un sottoinsieme dei numeri reali R.",
+    "worked": "Disegniamo gli insiemi N, Z, Q, R. I numeri interi positivi e negativi sono in Z. I numeri decimali e frazionari sono in Q, tutti i numeri sono in R.",
+    "exercises": [
+     "Quale insieme contiene i numeri interi?",
+     "Quale insieme contiene i numeri decimali?",
+     "Il numero −3 appare in quali insiemi?",
+     "Quale insieme è il più grande?",
+     "I numeri frazionari appartengono a quale insieme?"
+    ],
+    "test": [
+     "Quale insieme contiene i numeri naturali?",
+     "Quale insieme contiene i numeri negativi?",
+     "Il numero 0 appare in quali insiemi?",
+     "Quale insieme contiene tutti gli altri?",
+     "I numeri interi appartengono a quale insieme?"
+    ],
+    "steps": [
+     "Classifichiamo i numeri negli insiemi.",
+     "Disegniamo il disegno degli insiemi.",
+     "Verifichiamo le appartenenza."
+    ],
+    "answers": [
+     "N",
+     "Z",
+     "N e Z",
+     "R",
+     "Z"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l02": {
+   "it": {
+    "title": "Operazioni con espressioni algebriche",
+    "theory": "Si calcolano le espressioni algebriche sostituendo i valori. Si applicano le proprietà delle operazioni e si semplificano le espressioni con più termini.",
+    "sample": "2x + 3x − 5 con x = 2: 2×2 + 3×2 − 5 = 4 + 6 − 5 = 5.",
+    "worked": "Sostituiamo x = 2: 2×2 + 3×2 − 5 = 4 + 6 − 5 = 5. Raggruppiamo i termini simili: 2x + 3x = 5x, poi 5×2 − 5 = 10 − 5 = 5.",
+    "exercises": [
+     "Calcola 2x + 3x − 5 con x = 2.",
+     "Calcola 3a − 2a + 4 con a = 5.",
+     "Calcola 4m + 2m − 6 con m = 3.",
+     "Calcola 5y − y + 8 con y = 4.",
+     "Calcola 2n + 3n + 1 con n = 2."
+    ],
+    "test": [
+     "Calcola 2b + 3b − 4 con b = 3.",
+     "Calcola 4c − c + 5 con c = 2.",
+     "Calcola 3k + 2k − 7 con k = 4.",
+     "Calcola 6p − 2p + 3 con p = 2.",
+     "Calcola 2q + 4q − 2 con q = 1."
+    ],
+    "steps": [
+     "Sostituiamo il valore della lettera.",
+     "Raggruppiamo i termini simili.",
+     "Semplifichiamo il risultato."
+    ],
+    "answers": [
+     "9",
+     "11",
+     "17",
+     "13",
+     "8"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l03": {
+   "it": {
+    "title": "Proprietà delle operazioni",
+    "theory": "Si studiano le proprietà delle operazioni: commutatività, associatività e distributività. Si applicano le proprietà per semplificare i calcoli e trasformare le espressioni.",
+    "sample": "a × (b + c) = a×b + a×c: proprietà distributiva.",
+    "worked": "Applichiamo la distributiva: 3 × (4 + 5) = 3×4 + 3×5 = 12 + 15 = 27. La somma è commutativa: a + b = b + a, la moltiplicazione è associativa.",
+    "exercises": [
+     "Quanto fa 3 × (4 + 5) usando la distributiva?",
+     "Quale proprietà dimostra che a + b = b + a?",
+     "Quanto fa 2 × (3 + 6)?",
+     "Quale proprietà usiamo in (a × b) × c = a × (b × c)?",
+     "Quanto fa 4 × (2 + 5)?"
+    ],
+    "test": [
+     "Quanto fa 5 × (2 + 3) usando la distributiva?",
+     "Quale proprietà dimostra che a × b = b × a?",
+     "Quanto fa 3 × (4 + 2)?",
+     "Quale proprietà usiamo in (a + b) + c = a + (b + c)?",
+     "Quanto fa 2 × (5 + 4)?"
+    ],
+    "steps": [
+     "Applichiamo la distributiva.",
+     "Riconosciamo la commutatività.",
+     "Verifichiamo l’associatività."
+    ],
+    "answers": [
+     "25",
+     "commutatività",
+     "18",
+     "associatività",
+     "18"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l04": {
+   "it": {
+    "title": "Potenza e sua calcolo",
+    "theory": "Si studiano le potenze di esponenti interi positivi. Si calcolano le potenze e si applicano le proprietà: a^m × a^n = a^(m+n), (a^m)^n = a^(m×n).",
+    "sample": "Calcoliamo 2³ × 2²: gli esponenti si sommano 3 + 2 = 5, quindi 2⁵ = 32.",
+    "worked": "Calcoliamo 2³ × 2²: gli esponenti 3 + 2 = 5, quindi 2⁵ = 32. Per (2³)² = 2⁶ = 64: gli esponenti si moltiplicano 3 × 2 = 6.",
+    "exercises": [
+     "Quanto fa 2³ × 2²?",
+     "Quanto fa (3²)³?",
+     "Quanto fa 5² × 5³?",
+     "Quanto fa (2⁴)²?",
+     "Quanto fa 3³ × 3²?"
+    ],
+    "test": [
+     "Quanto fa 3⁴ × 3²?",
+     "Quanto fa (4²)²?",
+     "Quanto fa 2⁵ × 2³?",
+     "Quanto fa (5²)³?",
+     "Quanto fa 4² × 4³?"
+    ],
+    "steps": [
+     "Moltiplichiamo le basi sommando gli esponenti.",
+     "Moltiplichiamo gli esponenti per le potenze di potenza.",
+     "Calcoliamo il risultato numerico."
+    ],
+    "answers": [
+     "243",
+     "256",
+     "128",
+     "15625",
+     "4096"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l05": {
+   "it": {
+    "title": "Monomi e polinomi",
+    "theory": "Si riconoscono i monomi e i polinomi. Un monomio è un prodotto di variabili e numeri, un polinomio è una somma di monomi. Si classificano per grado e numero di termini.",
+    "sample": "2x² + 3x − 1 è un polinomio di secondo grado.",
+    "worked": "Il binomio 2x² + 3x è un polinomio di secondo grado (massima potenza 2). Il monomio 5x³ ha grado 3. Si classificano per numero di termini: monomio, binomi, trinomio.",
+    "exercises": [
+     "Quanto è il grado del monomio 5x³?",
+     "2x² + 3x − 1 è un polinomio di qual grado?",
+     "5x³ è un monomio o un polinomio?",
+     "x⁴ − 2x² + 1 ha quanti termini?",
+     "Il grado del polinomio 3x⁵ − x² è?"
+    ],
+    "test": [
+     "Quanto è il grado del monomio 4x²?",
+     "x³ + 2x − 1 è un polinomio di qual grado?",
+     "7x⁴ è un monomio o un polinomio?",
+     "2x³ + 5x² − x ha quanti termini?",
+     "Il grado del polinomio 2x⁶ + x⁴ è?"
+    ],
+    "steps": [
+     "Riconosciamo il grado del monomio.",
+     "Classifichiamo per numero di termini.",
+     "Verifichiamo la massima potenza."
+    ],
+    "answers": [
+     "2",
+     "terzo",
+     "monomio",
+     "3",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l06": {
+   "it": {
+    "title": "Fattore comune e semplificazione",
+    "theory": "Si estrae il fattore comune da un’espressione. Si semplificano le frazioni algebriche e le espressioni con termini simili. Si applicano le proprietà per semplificare.",
+    "sample": "2x + 4 = 2(x + 2): fattore comune 2.",
+    "worked": "Estraiamo il fattore comune da 2x + 4: entrambi i termini hanno il fattore 2, quindi 2(x + 2). Per 3x − 6: 3(x − 2). Semplifichiamo le frazioni con il fattore comune.",
+    "exercises": [
+     "Estra il fattore comune da 2x + 4.",
+     "Estra il fattore comune da 3x − 6.",
+     "Estra il fattore comune da 5x + 10.",
+     "Semplifichiamo 6x + 8 diviso 2.",
+     "Estra il fattore comune da 4x − 12."
+    ],
+    "test": [
+     "Estra il fattore comune da 3x + 9.",
+     "Estra il fattore comune da 2x − 8.",
+     "Estra il fattore comune da 7x + 21.",
+     "Semplifichiamo 8x + 4 diviso 4.",
+     "Estra il fattore comune da 5x − 15."
+    ],
+    "steps": [
+     "Riconosciamo il fattore comune.",
+     "Estraiamo il fattore comune.",
+     "Semplifichiamo l’espressione."
+    ],
+    "answers": [
+     "3(x+3)",
+     "2(x-4)",
+     "7(x+3)",
+     "2x+1",
+     "5(x-3)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l07": {
+   "it": {
+    "title": "Relazioni e coppie ordinate",
+    "theory": "Si studiano le relazioni e le coppie ordinate. Una relazione associa a ogni elemento di un insieme uno o più elementi di un altro insieme. Si costruiscono tabelle e coppie ordinate.",
+    "sample": "La relazione «cuore → paese» associa a ogni cuore il suo paese.",
+    "worked": "Costruiamo una tabella: per ogni cuore scriviamo il paese. La coppia ordinata (cuore, paese) rappresenta la relazione. Se ogni cuore ha un solo paese, la relazione è una funzione.",
+    "exercises": [
+     "Una coppia ordinata ha quali elementi?",
+     "Quando una relazione è una funzione?",
+     "In una coppia ordinata il primo elemento è?",
+     "Se a ogni valore corrisponde un solo valore, la relazione è?",
+     "Si costruiscono le coppie ordinate con cosa?"
+    ],
+    "test": [
+     "Quanti elementi ha una coppia ordinata?",
+     "Quando una relazione non è una funzione?",
+     "Qual è il secondo elemento di una coppia?",
+     "Se a un valore corrispondono due valori, è?",
+     "Si rappresentano le relazioni con cosa?"
+    ],
+    "steps": [
+     "Costruiamo le coppie in ordine.",
+     "Verifichiamo se è funzione.",
+     "Riconosciamo gli elementi della coppia."
+    ],
+    "answers": [
+     "due elementi in ordine",
+     "più elementi",
+     "la seconda componente",
+     "una relazione",
+     "tabelle"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l08": {
+   "it": {
+    "title": "Funzioni: concetto e rappresentazione",
+    "theory": "Una funzione associa a ogni elemento del dominio un solo elemento del codominio. Si riconoscono le funzioni, si costruiscono tabelli di funzione e si leggono i valori.",
+    "sample": "f(x) = 2x: per x = 3, f(3) = 6.",
+    "worked": "Definiamo f(x) = 2x. Per x = 3 calcoliamo f(3) = 2 × 3 = 6. La funzione associa a ogni x un solo valore, quindi è una funzione. Costruiamo la tabella di funzione.",
+    "exercises": [
+     "Calcola f(3) se f(x) = 2x.",
+     "Calcola f(2) se f(x) = 3x.",
+     "Se f(x) = x + 4, quanto è f(5)?",
+     "Una funzione associa a ogni x cosa?",
+     "Calcola f(1) se f(x) = 5x."
+    ],
+    "test": [
+     "Calcola f(4) se f(x) = 2x.",
+     "Calcola f(3) se f(x) = 4x.",
+     "Se f(x) = x + 5, quanto è f(4)?",
+     "Una funzione ha un unico valore per ogni?",
+     "Calcola f(2) se f(x) = 6x."
+    ],
+    "steps": [
+     "Sostituiamo il valore in x.",
+     "La funzione associa un solo valore.",
+     "Verifichiamo il dominio e il codomenio."
+    ],
+    "answers": [
+     "8",
+     "12",
+     "9",
+     "un solo valore",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l09": {
+   "it": {
+    "title": "Funzioni lineari: grafico",
+    "theory": "Si studiano le funzioni lineari y = mx + q. Il grafico è una retta. Si traccia il grafico usando due punti e si interpretano pendenza e intersezione.",
+    "sample": "y = 2x + 1: retta con pendenza 2, intersezione 1.",
+    "worked": "Calcoliamo due punti: per x = 0, y = 1; per x = 1, y = 3.  Marciamo i punti (0,1) e (1,3) e li uniamo: è una retta. La pendenza è 2, l’intersezione con l’asse y è 1.",
+    "exercises": [
+     "Qual è il grafico di y = 2x + 1?",
+     "Quanto è y quando x = 0 in y = 2x + 1?",
+     "Quanto è y quando x = 2 in y = 3x?",
+     "Qual è la pendenza di y = 3x + 2?",
+     "Marciamo il punto (0,1): è l’intersezione con?"
+    ],
+    "test": [
+     "Qual è il grafico di y = x + 2?",
+     "Quanto è y quando x = 0 in y = 3x − 1?",
+     "Quanto è y quando x = 3 in y = 2x?",
+     "Qual è la pendenza di y = 4x + 1?",
+     "Marciamo il punto (0,−1): è l’intersezione con?"
+    ],
+    "steps": [
+     "Calcoliamo due punti della retta.",
+     "Marciamo i punti nel piano.",
+     "Uniamo i punti e interpretiamo."
+    ],
+    "answers": [
+     "una retta",
+     "-1",
+     "6",
+     "4",
+     "l’asse y"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l10": {
+   "it": {
+    "title": "Funzioni proportionali",
+    "theory": "Si studiano le funzioni proporzionali y = kx. Il grafico è una retta che passa per l’origine. La k è la costante di proporzionalità. Si riconoscono le funzioni proporzionali.",
+    "sample": "y = 3x: funzione proporzionale, grafico passante per (0,0).",
+    "worked": "Calcoliamo: per x = 2, y = 6; per x = 3, y = 9. Marciamo (0,0), (2,6), (3,9) e li uniamo: è una retta che passa per l’origine. La k è 3.",
+    "exercises": [
+     "Qual è il grafico di y = 3x?",
+     "Quanto è y quando x = 2 in y = 4x?",
+     "La funzione y = 2x è proporzionale?",
+     "Quanto è la costante di y = 5x?",
+     "Il grafico di y = kx passa per?"
+    ],
+    "test": [
+     "Quale è il grafico di y = 2x?",
+     "Quanto è y quando x = 4 in y = 3x?",
+     "La funzione y = 7x è proporzionale?",
+     "Quanto è la costante di y = 6x?",
+     "Dove passa il grafico di y = kx?"
+    ],
+    "steps": [
+     "Calcoliamo il valore della costante.",
+     "Verifichiamo la proportionalità.",
+     "Interpretiamo il grafico."
+    ],
+    "answers": [
+     "una retta per l’origine",
+     "12",
+     "sì",
+     "6",
+     "(0,0)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l11": {
+   "it": {
+    "title": "Tabelle e grafici di funzione",
+    "theory": "Si costruiscono le tabelle di funzione e i grafici. Si leggono i valori dal grafico e si tracciano i grafici di funzioni lineari a partire dalla tabella.",
+    "sample": "Da una tabella di funzione si ricavano i punti del grafico.",
+    "worked": "Costruiamo la tabella: per x = 0, 1, 2 calcoliamo y. Marciamo i punti nel piano cartesiano e li uniamo con la retta. Il grafico mostra la relazione tra x e y.",
+    "exercises": [
+     "Da cosa si ricavano i punti del grafico?",
+     "In un grafico di funzione si leggono i valori di?",
+     "Si traccia il grafico di una funzione lineare con?",
+     "I punti del grafico sono collocati nel?",
+     "La tabella di funzione mostra cosa?"
+    ],
+    "test": [
+     "Da dove si ottengono i punti del grafico?",
+     "In un grafico si leggono i valori di cosa?",
+     "Con cosa si traccia il grafico di una funzione?",
+     "Dove sono collocati i punti del grafico?",
+     "Cosa mostra la tabella di funzione?"
+    ],
+    "steps": [
+     "Costruiamo la tabella di funzione.",
+     "Leggo i valori dal piano.",
+     "Traccio il grafico con i punti."
+    ],
+    "answers": [
+     "dalla tabella di funzione",
+     "x e y",
+     "due punti",
+     "piano cartesiano",
+     "i valori corrispondenti"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l12": {
+   "it": {
+    "title": "Confronto di funzioni",
+    "theory": "Si confrontano due funzioni sulla stessa retta e si interpretano pendenza e intersezione. Si stabiliscono quali funzioni crescono più rapidamente e si analizzano i grafici.",
+    "sample": "y = 3x e y = x: la prima cresce più velocemente.",
+    "worked": "Confrontiamo y = 3x e y = x: la pendenza di 3x è 3, maggiore di 1, quindi cresce più rapidamente. Per x = 2, 3x fa 6 e x fa 2: la prima ha valori maggiori.",
+    "exercises": [
+     "Quale funzione cresce più velocemente: y = 3x o y = x?",
+     "Quanto è la pendenza di y = 2x + 1?",
+     "Confronto y = 4x e y = 2x: quale è più grande?",
+     "Quale funzione ha pendenza 5?",
+     "Se due rette hanno stessa pendenza, sono?"
+    ],
+    "test": [
+     "Quale funzione cresce più velocemente: y = 5x o y = 2x?",
+     "Quanto è la pendenza di y = 3x − 2?",
+     "Confronto y = 6x e y = 3x: quale è più grande?",
+     "Quale funzione ha pendenza 7?",
+     "Se due rette hanno pendenze diverse, si?"
+    ],
+    "steps": [
+     "Confrontiamo le pendenze.",
+     "Interpretiamo i valori di y.",
+     "Verifichiamo l’intersezione."
+    ],
+    "answers": [
+     "5x",
+     "3",
+     "6x",
+     "y = 7x",
+     "si intersecano"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l13": {
+   "it": {
+    "title": "Dimostrazioni di geometria",
+    "theory": "Si costruiscono le dimostrazioni geometriche usando ipotesi e proprietà. Un desen suggerisce l’idea, ma non dimostra. Si ragiona con proprietà e teoremi.",
+    "sample": "Angoli opposti alla somma di due angoli.",
+    "worked": "Due rette si intersecano in O. I angoli opposti alla cima sono uguali perché sono supplementari allo stesso angolo adiacente. Usiamo le proprietà per dimostrare, non il solo disegno.",
+    "exercises": [
+     "I angoli opposti alla cima sono come?",
+     "In una dimostrazione si usa?",
+     "Due rette parallele tagliate da una trasversale danno?",
+     "I angoli alla base di un triangolo isoscele risultano?",
+     "Un desen geometrico dimostra qualcosa da solo?"
+    ],
+    "test": [
+     "Quali angoli si formano allo stesso vertice?",
+     "In una dimostrazione cosa si devono indicare?",
+     "Due rette parallele tagliate da una trasversale formano?",
+     "I angoli alla base di un triangolo isoscele sono?",
+     "Un solo desen basta a dimostrare?"
+    ],
+    "steps": [
+     "Riconosciamo le proprietà.",
+     "Dimostriamo con ipotesi e teoremi.",
+     "Verifichiamo le conclusioni."
+    ],
+    "answers": [
+     "uguali",
+     "ipotesi e teoremi",
+     "corresponding",
+     "uguali",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l14": {
+   "it": {
+    "title": "Triangoli: congruenza e somma angoli",
+    "theory": "Si studiano i criteri di congruenza dei triangoli. Due triangoli sono congruenti se hanno gli stessi lati e gli stessi angoli. La somma degli angoli è 180 gradi.",
+    "sample": "Triangolo ABC e DEF con lati uguali: triangoli congruenti.",
+    "worked": "Se i tre lati di un triangolo sono uguali a quelli dell’altro, i triangoli sono congruenti per lato-lato-lato. La somma degli angoli di un triangolo è sempre 180 gradi.",
+    "exercises": [
+     "Due triangoli con i tre lati uguali sono?",
+     "La somma degli angoli interni di un triangolo è?",
+     "Due triangoli con due lati e l’angolo compreso uguali sono?",
+     "I criteri di congruenza servono a cosa?",
+     "I angoli opposti allo stesso lato sono?"
+    ],
+    "test": [
+     "Due triangoli con due lati e l’angolo opposto uguali sono?",
+     "La somma degli angoli esterni di un triangolo è?",
+     "Due triangoli con tre angoli uguali sono?",
+     "I criteri di congruenza verificano cosa?",
+     "I angoli di un triangolo rettangolo summano?"
+    ],
+    "steps": [
+     "Ricordiamo la somma degli angoli.",
+     "Applichiamo i criteri di congruenza.",
+     "Verifichiamo le figure."
+    ],
+    "answers": [
+     "congruenti",
+     "360°",
+     "simili",
+     "l’uguaglianza delle figure",
+     "180°"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l15": {
+   "it": {
+    "title": "Teorema di Pitagora",
+    "theory": "In un triangolo rettangolo il quadrato dell’ipotenusa è uguale alla somma dei quadrati dei cateti: c² = a² + b². Si calcola il terzo lato conoscendo gli altri due.",
+    "sample": "Cateti 3 e 4: ipotenusa² = 9 + 16 = 25, ipotenusa 5.",
+    "worked": "Calcoliamo l’ipotenusa: 3² + 4² = 9 + 16 = 25, l’ipotenusa è √25 = 5. Se conosciamo l’ipotenusa 5 e un cateto 3: 5² − 3² = 25 − 9 = 16, il cateto è 4.",
+    "exercises": [
+     "In un triangolo rettangolo con cateti 3 e 4, qual è l’ipotenusa?",
+     "Calcola il cateto se ipotenusa 5 e cateto 3.",
+     "Quanto è l’ipotenusa con cateti 5 e 12?",
+     "Calcola il cateto se ipotenusa 13 e cateto 5.",
+     "Quanto è l’ipotenusa con cateti 6 e 8?"
+    ],
+    "test": [
+     "In un triangolo rettangolo con cateti 5 e 12, qual è l’ipotenusa?",
+     "Calcola il cateto se ipotenusa 10 e cateto 6.",
+     "Quanto è l’ipotenusa con cateti 8 e 15?",
+     "Calcola il cateto se ipotenusa 17 e cateto 8.",
+     "Quanto è l’ipotenusa con cateti 9 e 12?"
+    ],
+    "steps": [
+     "Applichiamo c² = a² + b².",
+     "Calcoliamo la radice del quadrato.",
+     "Sottraiamo il quadrato per il cateto."
+    ],
+    "answers": [
+     "13",
+     "8",
+     "17",
+     "15",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l16": {
+   "it": {
+    "title": "Teorema delle somme angolari",
+    "theory": "Si studiano i teoremi sulle somme angolari in figure piane: triangolo 180°, quadrilatero 360°, angoli interni e esterni. Si calcolano gli angoli mancanti.",
+    "sample": "Quadrilatero: somma degli angoli 360°.",
+    "worked": "La somma degli angoli interni di un quadrilatero è 360°. Se tre angoli misurano 90°, 90°, 100°, il quarto è 360 − 280 = 80°. Il triangolo ha somma 180°.",
+    "exercises": [
+     "La somma degli angoli interni di un quadrilatero è?",
+     "Se tre angoli di un quadrilatero sono 90°, 90°, 100°, quanto è il quarto?",
+     "Qual è la somma angolare di un triangolo?",
+     "Se due angoli di un triangolo sono 50° e 60°, quanto è il terzo?",
+     "Quanto è la somma degli angoli esterni di un triangolo?"
+    ],
+    "test": [
+     "Qual è la somma degli angoli interni di un pentagono?",
+     "Se quattro angoli di un quadrilatero sono 80°, 90°, 100°, 90°, calcola il quarto.",
+     "La somma degli angoli interni di un triangolo rettangolo è?",
+     "Se due angoli di un triangolo sono 70° e 50°, calcola il terzo.",
+     "Qual è la somma di un angolo e il suo esterno?"
+    ],
+    "steps": [
+     "Ricordiamo le somme angolari.",
+     "Sottraiamo la somma degli altri angoli.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "540°",
+     "60°",
+     "180°",
+     "60°",
+     "180°"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l17": {
+   "it": {
+    "title": "Circoferenza e cerchio",
+    "theory": "Si studiano la circonferenza e il cerchio. La circumferenza è C = 2πr, l’area è A = πr². Si calcolano circonferenze e aree di cerchi.",
+    "sample": "Cerchio raggio 3: circonferenza 6π, area 9π.",
+    "worked": "Calcoliamo la circonferenza: 2 × π × 3 = 6π. L’area: π × 3² = 9π. Se il raggio è 5, la circonferenza è 10π e l’area 25π.",
+    "exercises": [
+     "Quanto fa la circonferenza di un cerchio raggio 3?",
+     "Quanto fa l’area di un cerchio raggio 3?",
+     "Quanto fa la circonferenza di un cerchio raggio 5?",
+     "Quanto fa l’area di un cerchio raggio 2?",
+     "Qual è la formula della circonferenza?"
+    ],
+    "test": [
+     "Quanto fa la circonferenza di un cerchio raggio 4?",
+     "Quanto fa l’area di un cerchio raggio 4?",
+     "Quanto fa la circonferenza di un cerchio raggio 7?",
+     "Quanto fa l’area di un cerchio raggio 6?",
+     "Qual è la formula dell’area del cerchio?"
+    ],
+    "steps": [
+     "Moltiplichiamo 2π per il raggio.",
+     "Moltiplichiamo π per il raggio al quadrato.",
+     "Calcoliamo con π il valore."
+    ],
+    "answers": [
+     "8π",
+     "16π",
+     "14π",
+     "36π",
+     "πr²"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l18": {
+   "it": {
+    "title": "Area di figure comprese tra rette",
+    "theory": "Si calcolano le aree di figure comprese tra rette: triangolo, quadrilateri. Si applicano le formule e si decompone la figura in parti per calcolare l’area totale.",
+    "sample": "Triangolo base 6, altezza 4: area 6×4÷2 = 12.",
+    "worked": "Calcoliamo l’area del triangolo base 6 e altezza 4: 6 × 4 = 24, dividiamo per 2: 12. Per un quadrilatero si decompone in due triangoli e si sommano le aree.",
+    "exercises": [
+     "Quanto fa l’area di un triangolo base 6, altezza 4?",
+     "Quanto fa l’area di un triangolo base 8, altezza 5?",
+     "Quanto fa l’area di un parallelogrammo base 7, altezza 3?",
+     "Quanto fa l’area di un triangolo base 10, altezza 6?",
+     "Quanto fa l’area di un parallelogrammo base 5, altezza 4?"
+    ],
+    "test": [
+     "Quanto fa l’area di un triangolo base 9, altezza 4?",
+     "Quanto fa l’area di un triangolo base 7, altezza 6?",
+     "Quanto fa l’area di un parallelogrammo base 6, altezza 5?",
+     "Quanto fa l’area di un triangolo base 12, altezza 5?",
+     "Quanto fa l’area di un parallelogrammo base 8, altezza 3?"
+    ],
+    "steps": [
+     "Moltiplichiamo base per altezza.",
+     "Per il triangolo dividiamo per 2.",
+     "Somme le aree delle parti."
+    ],
+    "answers": [
+     "18",
+     "21",
+     "30",
+     "30",
+     "24"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l19": {
+   "it": {
+    "title": "Statistica descrittiva",
+    "theory": "Si descrivono gli insieme di dati con misure descrittive: media, mediana, modo, range. Si analizzano le caratteristiche principali della distribuzione.",
+    "sample": "Dati 2, 4, 4, 6: media 4, mediana 4, modo 4.",
+    "worked": "Calcoliamo la media: (2+4+4+6)÷4 = 4. Ordinando i dati 2, 4, 4, 6 la mediana è 4, il modo è 4. Il range è 6 − 2 = 4.",
+    "exercises": [
+     "Calcola la media di 2, 4, 4, 6.",
+     "Qual è il modo dei dati 2, 4, 4, 6?",
+     "Qual è la mediana dei dati 1, 3, 5, 7?",
+     "Qual è il range dei dati 2, 4, 4, 6?",
+     "Calcola la media di 3, 5, 7."
+    ],
+    "test": [
+     "Calcola la media di 1, 3, 3, 5.",
+     "Qual è il modo dei dati 5, 5, 7, 9?",
+     "Qual è la mediana dei dati 2, 4, 6, 8?",
+     "Qual è il range dei dati 1, 3, 3, 5?",
+     "Calcola la media di 4, 6, 8, 10."
+    ],
+    "steps": [
+     "Sommiamo i dati per la media.",
+     "Troviamo il valore più frequente.",
+     "Ordinaiamo i dati per la mediana."
+    ],
+    "answers": [
+     "3",
+     "5",
+     "5",
+     "4",
+     "7"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l20": {
+   "it": {
+    "title": "Diagrammi a histogrammi",
+    "theory": "Si rappresentano le distribuzioni con gli istogrammi. La superficie di ogni settore o barra è proporzionale alla frequenza. Si leggono le classi e le frequenze.",
+    "sample": "Istogramma con classi di frequenza crescente.",
+    "worked": "Costruiamo l’istogramma: su un asse le classi di dati, sull’altro la frequenza. L’altezza di ogni barra è proporzionale alla frequenza della classe. Si legge l’andamento dei dati.",
+    "exercises": [
+     "In un istogramma l’altezza della barra indica?",
+     "Le classi dell’istogramma sono su quale asse?",
+     "Un istogramma con barre sempre più alte mostra?",
+     "La somma delle frequenze dell’istogramma è?",
+     "Si costruiscono gli istogrammi per?"
+    ],
+    "test": [
+     "In un istogramma cosa indica l’altezza della barra?",
+     "Su quale asse si collocano le classi dell’istogramma?",
+     "Un istogramma con barre decrescenti illustra?",
+     "Qual è la somma delle frequenze dell’istogramma?",
+     "Per cosa si costruiscono gli istogrammi?"
+    ],
+    "steps": [
+     "Costruiamo le classi su un asse.",
+     "Segniamo l’altezza come frequenza.",
+     "Leggo l’andamento dei dati."
+    ],
+    "answers": [
+     "la frequenza della classe",
+     "l’asse orizzontale",
+     "dati decrescenti",
+     "il numero totale di dati",
+     "rappresentare le distribuzioni"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l21": {
+   "it": {
+    "title": "Percentuali e frequenze relative",
+    "theory": "Si calcolano percentuali e frequenze relative. La percentuale è la frequenza relativa espressa per cento. Si convertono frequenze in percentuali e si confrontano.",
+    "sample": "20 dati su 100: frequenza relativa 0,2, percentuale 20%.",
+    "worked": "Calcoliamo la frequenza relativa: 20 ÷ 100 = 0,2. La percentuale è 0,2 × 100 = 20%. Per 15 dati su 60: 15 ÷ 60 = 0,25, percentuale 25%.",
+    "exercises": [
+     "Calcola la frequenza relativa di 20 dati su 100.",
+     "Quanto è il 25% di 80?",
+     "Una classe ha 15 dati su 60: frequenza relativa?",
+     "Quanto è la percentuale di 30 dati su 120?",
+     "Una frequenza relativa 0,4 è quale percentuale?"
+    ],
+    "test": [
+     "Calcola la frequenza relativa di 10 dati su 50.",
+     "Quanto è il 40% di 90?",
+     "Una classe ha 8 dati su 40: frequenza relativa?",
+     "Quanto è la percentuale di 25 dati su 100?",
+     "Una frequenza relativa 0,6 è quale percentuale?"
+    ],
+    "steps": [
+     "Dividiamo la frequenza per il totale.",
+     "Moltiplichiamo per 100 per la percentuale.",
+     "Convertiamo frequenza in percentuale."
+    ],
+    "answers": [
+     "0,2",
+     "36",
+     "1/5",
+     "25%",
+     "60%"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l22": {
+   "it": {
+    "title": "Confronto di distribuzioni",
+    "theory": "Si confrontano due distribuzioni usando le misure descrittive. Si stabiliscono quali dati sono più dispersi o con valori maggiori, si analizzano media e range.",
+    "sample": "Distribuzione A media 6 range 4, B media 8 range 10: B valori maggiori, dati più dispersi.",
+    "worked": "Confrontiamo le medie: A ha 6, B ha 8, quindi B ha valori mediamente maggiori. Il range di A è 4, di B è 10, quindi B ha dati più dispersi.",
+    "exercises": [
+     "Quale distribuzione ha media maggiore: A media 6 o B media 8?",
+     "Se A ha range 4 e B range 10, quale ha dati più dispersi?",
+     "Una media maggiore indica cosa?",
+     "Un range grande indica cosa?",
+     "La mediana di una distribuzione è il?"
+    ],
+    "test": [
+     "Quale distribuzione ha media maggiore: A media 5 o B media 7?",
+     "Se A ha range 3 e B range 12, quale ha dati più dispersi?",
+     "Una media minore indica cosa?",
+     "Un range piccolo indica cosa?",
+     "Il modo di una distribuzione è il?"
+    ],
+    "steps": [
+     "Confrontiamo le medie.",
+     "Confrontiamo i range.",
+     "Interpretiamo le misure descrittive."
+    ],
+    "answers": [
+     "B",
+     "B",
+     "valori più bassi",
+     "dati meno dispersi",
+     "valore più frequente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l23": {
+   "it": {
+    "title": "Grafici di relazioni e funzione",
+    "theory": "Si leggono e interpretano i grafici di relazioni e funzioni. Si ricavano le coppie ordinate, si interpreta il rapporto tra le quantità e si risponde a domande.",
+    "sample": "Dal grafico di y = 2x si ricava che y raddoppia con x.",
+    "worked": "Leggo il grafico: per x = 1, y = 2; per x = 2, y = 4. La relazione mostra che y è il doppio di x. Si interpreta il rapporto tra le quantità.",
+    "exercises": [
+     "Dal grafico di una funzione si ricavano cosa?",
+     "Se il grafico passa per (0,0), la funzione è?",
+     "Dal grafico si legge il valore di y per?",
+     "Una funzione con grafico retta è?",
+     "Il grafico di y = 3x passa per?"
+    ],
+    "test": [
+     "Cosa si ricava dal grafico di una funzione?",
+     "Se il grafico ha pendenza negativa, la funzione?",
+     "Dal grafico si legge il valore di x per?",
+     "Una funzione con grafico curvo è?",
+     "Dove passa il grafico di y = 2x + 1?"
+    ],
+    "steps": [
+     "Leggo le coppie dal grafico.",
+     "Interpretiamo la pendenza.",
+     "Verifichiamo i punti noti."
+    ],
+    "answers": [
+     "le coppie ordinate",
+     "diminuisce",
+     "ogni valore di y",
+     "non lineare",
+     "(0,1)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s1-l24": {
+   "it": {
+    "title": "Problemi statistici e di funzione",
+    "theory": "Si risolve problemi che usano misure descrittive e funzioni. Si legge la situazione, si individuano i dati, si esegue il calcolo e si controlla la risposta.",
+    "sample": "Quattro studenti con voti 6, 8, 8, 10: media 8.",
+    "worked": "Sommiamo 6 + 8 + 8 + 10 = 32. Dividiamo per 4: 32 ÷ 4 = 8. La media è 8, il range è 10 − 6 = 4. La funzione y = 2x associa a ogni x il doppio.",
+    "exercises": [
+     "Quattro studenti con voti 6, 8, 8, 10: media?",
+     "Qual è il range dei voti 6, 8, 8, 10?",
+     "Se f(x) = 2x, quanto è f(7)?",
+     "Calcola la media di 5, 10, 15.",
+     "Se f(x) = 3x + 1, quanto è f(2)?"
+    ],
+    "test": [
+     "Cinque studenti con voti 7, 8, 9, 9, 11: media?",
+     "Qual è il range dei voti 7, 8, 9, 9, 11?",
+     "Se f(x) = 4x, quanto è f(5)?",
+     "Calcola la media di 4, 8, 12, 16.",
+     "Se f(x) = 2x + 3, quanto è f(4)?"
+    ],
+    "steps": [
+     "Sommiamo e dividiamo per la media.",
+     "Calcoliamo max − min.",
+     "Sostituiamo il valore in x."
+    ],
+    "answers": [
+     "9",
+     "4",
+     "20",
+     "10",
+     "11"
+    ]
+   }
+  }
+ }
+}

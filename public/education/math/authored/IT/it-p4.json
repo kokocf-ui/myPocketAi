@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P4",
+ "version": "e3851337c4a88e242280e7306b2bd3663e8ef4dffb4379d6cf160b435c7841d2",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (DM 254/2012, in vigore per le classi P2-P5 nel 2026/27): frazioni, decimali e problemi, poligoni, angoli, misure e dati",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe quarta primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Numeri e operazioni",
+   "keys": [
+    "eu-year-it-beginner-p4-l01",
+    "eu-year-it-beginner-p4-l02",
+    "eu-year-it-beginner-p4-l03",
+    "eu-year-it-beginner-p4-l04",
+    "eu-year-it-beginner-p4-l05",
+    "eu-year-it-beginner-p4-l06"
+   ]
+  },
+  {
+   "title": "Geometria e misure",
+   "keys": [
+    "eu-year-it-beginner-p4-l07",
+    "eu-year-it-beginner-p4-l08",
+    "eu-year-it-beginner-p4-l09",
+    "eu-year-it-beginner-p4-l10",
+    "eu-year-it-beginner-p4-l11",
+    "eu-year-it-beginner-p4-l12"
+   ]
+  },
+  {
+   "title": "Dati, probabilita e problemi",
+   "keys": [
+    "eu-year-it-beginner-p4-l13",
+    "eu-year-it-beginner-p4-l14",
+    "eu-year-it-beginner-p4-l15",
+    "eu-year-it-beginner-p4-l16",
+    "eu-year-it-beginner-p4-l17",
+    "eu-year-it-beginner-p4-l18"
+   ]
+  },
+  {
+   "title": "Numeri, frazioni e dati: approfondimento",
+   "keys": [
+    "eu-year-it-beginner-p4-l19",
+    "eu-year-it-beginner-p4-l20",
+    "eu-year-it-beginner-p4-l21",
+    "eu-year-it-beginner-p4-l22",
+    "eu-year-it-beginner-p4-l23",
+    "eu-year-it-beginner-p4-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p4-l01": {
+   "it": {
+    "title": "Le frazioni e le loro rappresentazioni",
+    "theory": "Una frazione a/b indica b parti uguali di un tutto e ne prende a. Si rappresentano frazioni sul riquadro diviso in parti uguali e si confrontano frazioni con lo stesso denominatore.",
+    "sample": "3/4 si rappresenta con un riquadro diviso in 4 parti, 3 Colorate.",
+    "worked": "Devo un riquadro in 4 parti uguali. Ne Colorate 3: la frazione rappresentata è 3/4. Se ne Colorate 1, è 1/4, minore.",
+    "exercises": [
+     "Rappresenta 2/4 sul riquadro diviso in 4.",
+     "Quanto vale 3/6?",
+     "Rappresenta 1/3 sul riquadro diviso in 3.",
+     "Quanto vale 4/4?",
+     "Rappresenta 5/8 sul riquadro diviso in 8."
+    ],
+    "test": [
+     "Rappresenta 3/5 sul riquadro diviso in 5.",
+     "Quanto vale 2/6?",
+     "Rappresenta 2/3 sul riquadro diviso in 3.",
+     "Quanto vale 6/6?",
+     "Rappresenta 4/8 sul riquadro diviso in 8."
+    ],
+    "steps": [
+     "Dividi il riquadro in parti uguali.",
+     "Colora le parti indicate dalla frazione.",
+     "Confronto la frazione con l’altra."
+    ],
+    "answers": [
+     "3/5",
+     "1/3",
+     "2/3",
+     "1",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l02": {
+   "it": {
+    "title": "Confronto e ordinazione delle frazioni",
+    "theory": "Per confrontare frazioni con lo stesso denominatore si guarda il numeratore: chi ha il numeratore più grande ha la frazione più grande. Con denominatori diversi si passa a un denominatore comune.",
+    "sample": "2/5 e 3/5: 3/5 è più grande, perché 3 è più di 2.",
+    "worked": "Confronto 2/5 e 3/5: il denominatore è 5, il numeratore 3 è più grande di 2, quindi 3/5 è più grande di 2/5.",
+    "exercises": [
+     "Confronta 2/5 e 4/5: qual è più grande?",
+     "Quale è più piccolo: 3/7 o 5/7?",
+     "Confronta 1/4 e 3/4.",
+     "Quale è più grande: 2/6 o 5/6?",
+     "Ordina 1/5, 3/5, 2/5 dal più piccolo."
+    ],
+    "test": [
+     "Quale è più grande: 4/6 o 2/6?",
+     "Quale è più piccolo: 5/8 o 3/8?",
+     "Confronta 1/3 e 2/3.",
+     "Quale è più grande: 3/7 o 1/7?",
+     "Ordina 2/5, 1/5, 4/5 crescente."
+    ],
+    "steps": [
+     "Guardo il numeratore con lo stesso denominatore.",
+     "Confronto i numeratori.",
+     "Ordina in fila crescente o decrescente."
+    ],
+    "answers": [
+     "4/6",
+     "3/8",
+     "2/3",
+     "3/7",
+     "1/5 2/5 4/5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l03": {
+   "it": {
+    "title": "Somme e differenze di frazioni",
+    "theory": "Per sommare e sottrarre frazioni con lo stesso denominatore si sommano o si sottraggono i numeratori. Se i denominatori sono diversi, si portano a un denominatore comune.",
+    "sample": "1/5 + 2/5 = 3/5; 4/7 − 2/7 = 2/7.",
+    "worked": "Sommo i numeratori con lo stesso denominatore: 1/5 + 2/5 = 3/5. Per la sottrazione 4/7 − 2/7 = 2/7. Il denominatore non cambia.",
+    "exercises": [
+     "Calcola 1/6 + 3/6.",
+     "Quanto fa 5/8 − 2/8?",
+     "Calcola 2/9 + 4/9.",
+     "Quanto fa 7/10 − 3/10?",
+     "Calcola 1/4 + 1/4."
+    ],
+    "test": [
+     "Quanto fa 3/7 + 2/7?",
+     "Calcola 6/8 − 3/8.",
+     "Quanto fa 2/5 + 1/5?",
+     "Calcola 8/9 − 5/9?",
+     "Quanto fa 1/3 + 2/3?"
+    ],
+    "steps": [
+     "Sommo i numeratori con lo stesso denominatore.",
+     "Sottraggo i numeratori con lo stesso denominatore.",
+     "Il denominatore resta lo stesso."
+    ],
+    "answers": [
+     "5/7",
+     "3/8",
+     "3/5",
+     "3/9",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l04": {
+   "it": {
+    "title": "I numeri decimali",
+    "theory": "I numeri decimali si scrivono con la virgola. 1,5 indica 1 unità e 5 decimi. Si confrontano i decimali guardando l’intero, poi il primo decimale, e si sommano e sottraigo.",
+    "sample": "1,5 + 0,3 = 1,8; 2,7 − 1,2 = 1,5.",
+    "worked": "Sommo gli interi: 1+0=1. Sommo i decimi: 5+3=8. Risulta 1,8. Per 2,7 − 1,2: interi 2−1=1, decimi 7−2=5, risulta 1,5.",
+    "exercises": [
+     "Calcola 1,5 + 0,3.",
+     "Quanto fa 2,7 − 1,2?",
+     "Calcola 0,6 + 0,4.",
+     "Quanto fa 3,8 − 1,5?",
+     "Calcola 1,2 + 2,3."
+    ],
+    "test": [
+     "Quanto fa 0,7 + 0,2?",
+     "Calcola 4,6 − 2,1.",
+     "Quanto fa 1,1 + 0,8?",
+     "Calcola 5,9 − 3,4?",
+     "Quanto fa 2,5 + 1,5?"
+    ],
+    "steps": [
+     "Sommo gli interi e i decimi.",
+     "Sottraggo gli interi e i decimi.",
+     "Allineo le virgole per calcolare."
+    ],
+    "answers": [
+     "0,9",
+     "2,5",
+     "1,9",
+     "2,5",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l05": {
+   "it": {
+    "title": "Confronto e ordinazione dei decimali",
+    "theory": "Per confrontare decimali si guarda prima l’intero: chi ha l’intero più grande ha il numero più grande. Se gli interi sono uguali, si guarda il primo decimale, poi il secondo.",
+    "sample": "2,3 e 2,7: gli interi sono uguali, 7 è più grande di 3, quindi 2,7 è più grande.",
+    "worked": "Confronto 2,3 e 2,7. Gli interi sono 2 e 2, uguali. Il primo decimale è 3 e 7. 7 è più grande, quindi 2,7 è più grande di 2,3.",
+    "exercises": [
+     "Confronta 2,3 e 2,7: qual è più grande?",
+     "Quale è più piccolo: 1,4 o 1,8?",
+     "Confronta 3,05 e 3,5.",
+     "Quale è più grande: 0,6 o 0,9?",
+     "Ordina 1,2, 1,8, 1,5 dal più piccolo."
+    ],
+    "test": [
+     "Quale è più grande: 4,2 o 4,8?",
+     "Quale è più piccolo: 2,1 o 2,6?",
+     "Confronta 5,03 e 5,3.",
+     "Quale è più grande: 0,4 o 0,7?",
+     "Ordina 2,1, 2,5, 2,3 crescente."
+    ],
+    "steps": [
+     "Guardo l’intero prima.",
+     "Se interi uguali, guardo il decimale.",
+     "Ordina per interi, poi decimali."
+    ],
+    "answers": [
+     "4,8",
+     "2,1",
+     "5,3",
+     "0,7",
+     "2,1 2,3 2,5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l06": {
+   "it": {
+    "title": "Problemi con frazioni e decimali",
+    "theory": "Si risolve problemi che coinvolgono frazioni e decimali. Si legggono i dati, si eseguono le operazioni giuste e si risponde con la frazione o il decimale corretto.",
+    "sample": "Ho 10 caramelle e ne mangio 1/2: 10÷2=5, ne mangio 5.",
+    "worked": "Calcolo 1/2 di 10: dividiamo 10 in 2 parti uguali, 5. Ne mangio 5, ne restano 5. La risposta è 5.",
+    "exercises": [
+     "Ho 12 biscotti e ne mangio 1/3: quanti mangio?",
+     "Ho 20 caramelle e ne mangio 1/4: quante mangio?",
+     "Ho 1,5 metri e ne taglio 0,5: quanto resta?",
+     "Ho 4 litri e ne uso 1/2: quanto ne uso?",
+     "Ho 0,8 kg e ne uso 0,3: quanto resta?"
+    ],
+    "test": [
+     "Ho 15 caramelle e ne mangio 1/3: quante mangio?",
+     "Ho 24 biscotti e ne mangio 1/4: quanti mangio?",
+     "Ho 3,2 metri e ne taglio 1,2: quanto resta?",
+     "Ho 6 litri e ne uso 1/2: quanto ne uso?",
+     "Ho 1,9 kg e ne uso 0,6: quanto resta?"
+    ],
+    "steps": [
+     "Leggo i dati del problema.",
+     "Scelgo frazioni o decimali per risolvere.",
+     "Risolvo e scrivo la risposta."
+    ],
+    "answers": [
+     "5",
+     "6",
+     "2",
+     "3",
+     "1,3"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l07": {
+   "it": {
+    "title": "Angoli e loro misure",
+    "theory": "Si misurano gli angoli in gradi con il goniometro. Si distingue angolo acuto (minore di 90°), retto (90°), obtuso (maggiore di 90° e minore di 180°) e piatto (180°).",
+    "sample": "Un angolo di 45° è acuto; di 90° è retto; di 120° è obtuso.",
+    "worked": "Misuriamo con il goniometro: 45° è minore di 90°, quindi acuto. 90° è retto. 120° è maggiore di 90° e minore di 180°, quindi obtuso.",
+    "exercises": [
+     "Un angolo di 45° è…",
+     "Un angolo di 90° è…",
+     "Un angolo di 120° è…",
+     "Un angolo di 180° è…",
+     "Un angolo di 80° è…"
+    ],
+    "test": [
+     "Un angolo di 30 gradi è…?",
+     "Un angolo di 90 gradi è…?",
+     "Un angolo di 100 gradi è…?",
+     "Un angolo di 180 gradi è…?",
+     "Un angolo di 70 gradi è…?"
+    ],
+    "steps": [
+     "Misuriamo l’angolo con il goniometro.",
+     "Confrontiamo la misura con 90 gradi.",
+     "Classifichiamo acuto, retto o obtuso."
+    ],
+    "answers": [
+     "acuto",
+     "retto",
+     "obtuso",
+     "piatto",
+     "acuto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l08": {
+   "it": {
+    "title": "La somma degli angoli interni",
+    "theory": "La somma degli angoli interni di un triangolo è 180°. Nel triangolo retto un angolo è 90° e gli altri due sono acuti. Si calcola l’angolo missing sottraendo.",
+    "sample": "In un triangolo con angoli 50° e 60°, il terzo angolo è 180−50−60=70°.",
+    "worked": "Sommando 50 e 60 ottengo 110. La somma totale è 180, quindi il terzo angolo è 180−110=70°.",
+    "exercises": [
+     "In un triangolo con angoli 50° e 60°, calcola il terzo.",
+     "Triangolo con 40° e 60°: terzo angolo?",
+     "Un triangolo ha angoli 30° e 70°: quanto fa il terzo?",
+     "Triangolo retto: un angolo è 90°, l’altro 40°: terzo?",
+     "Somma degli angoli interni di un triangolo?"
+    ],
+    "test": [
+     "In un triangolo con 45° e 55°, calcola il terzo.",
+     "Triangolo con 35° e 65°: terzo angolo?",
+     "Angoli 20° e 80°: quanto fa il terzo?",
+     "Triangolo retto con 90° e 30°: terzo angolo?",
+     "Somma totale degli angoli interni?"
+    ],
+    "steps": [
+     "Somma gli angoli dati.",
+     "Sottraggo la somma da 180 gradi.",
+     "Verifico che la somma sia 180 gradi."
+    ],
+    "answers": [
+     "80",
+     "80",
+     "110",
+     "60",
+     "180"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l09": {
+   "it": {
+    "title": "Poligoni: lati, vertici e angoli",
+    "theory": "Un poligono ha n lati, n vertici e n angoli. La somma degli angoli interni aumenta con i lati. Si riconoscono i poligoni per il numero di lati.",
+    "sample": "Un pentagono ha 5 lati, 5 vertici e 5 angoli.",
+    "worked": "Osservo il pentagono: ha 5 lati, 5 vertici e 5 angoli. Il numero di lati è uguale al numero di vertici e angoli.",
+    "exercises": [
+     "Quanti lati ha un pentagono?",
+     "Quanti vertici ha un esagono?",
+     "Un triangolo ha quanti angoli?",
+     "Quanti lati ha un quadrilatero?",
+     "Quanti vertici ha un pentagono?"
+    ],
+    "test": [
+     "Quanti lati ha un esagono?",
+     "Un pentagono ha quanti angoli?",
+     "Un triangolo ha quanti vertici?",
+     "Quanti lati ha il quadrilatero?",
+     "Un esagono ha quanti vertici?"
+    ],
+    "steps": [
+     "Conto i lati del poligono.",
+     "Conto i vertici e gli angoli.",
+     "Verifico che siano uguali al numero di lati."
+    ],
+    "answers": [
+     "6",
+     "5",
+     "3",
+     "4",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l10": {
+   "it": {
+    "title": "Perimetro e area delle figure composite",
+    "theory": "Per figure composite si calcolano perimetro e area sommando le parti. Il perimetro è il bordo, l’area è la superficie. Si sommano le aree delle figure componenti.",
+    "sample": "Un rettangolo 3×2 e un quadrato 2×2: area 6+4=10; perimetro si calcola sul bordo.",
+    "worked": "Calcolo l’area del rettangolo 3×2=6 e del quadrato 2×2=4. Sommo 6+4=10. Il perimetro si calcola seguendo il bordo della figura composta.",
+    "exercises": [
+     "Area totale di un rettangolo 3×2 e un quadrato 2×2?",
+     "Area di due quadrati 3×3?",
+     "Area di un rettangolo 4×2 più un quadrato 2×2?",
+     "Due rettangoli 3×2: area totale?",
+     "Area di un quadrato 2×2 più un rettangolo 2×3?"
+    ],
+    "test": [
+     "Area di un quadrato 4×4 più un quadrato 2×2?",
+     "Due rettangoli 2×2: area totale?",
+     "Area di un rettangolo 5×1 più 3×1?",
+     "Quadrato 3×3 più rettangolo 1×1: area?",
+     "Area di tre quadrati 2×2?"
+    ],
+    "steps": [
+     "Calcolo l’area di ogni parte.",
+     "Sommo le aree delle parti componenti.",
+     "Verifico con il conteggio dei quadratini."
+    ],
+    "answers": [
+     "20",
+     "8",
+     "8",
+     "10",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l11": {
+   "it": {
+    "title": "Misure di lunghezza, massa e tempo",
+    "theory": "Si usano le unità di misura: metro, centimetro, chilometro; chilogrammo, grammo; ora, minuto. Si convertono le unità (1 km = 1000 m, 1 kg = 1000 g, 1 h = 60 min).",
+    "sample": "2 km = 2000 m; 1,5 kg = 1500 g; 2 h = 120 min.",
+    "worked": "2 km: ogni km ha 1000 m, quindi 2×1000=2000 m. 1,5 kg: 1,5×1000=1500 g. 2 h: 2×60=120 min.",
+    "exercises": [
+     "Quanti metri fa 3 km?",
+     "1,8 kg = ? g",
+     "2 h = ? min",
+     "Quanti grammi fa 2,5 kg?",
+     "1500 m = ? km"
+    ],
+    "test": [
+     "Quanti metri fa 5 km?",
+     "750 g = ? kg",
+     "3 h = ? min",
+     "Quanti grammi fa 4 kg?",
+     "2000 m = ? km"
+    ],
+    "steps": [
+     "Moltiplico per 1000 o 60.",
+     "Converto le unità grandi in piccole.",
+     "Converto le unità piccole in grandi."
+    ],
+    "answers": [
+     "5000",
+     "0,75",
+     "180",
+     "4000",
+     "2"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l12": {
+   "it": {
+    "title": "Figure nello spazio: volumi e solidi",
+    "theory": "I solidi occupano un volume. Si riconoscono cubo, cuboide, sfera, cilindro, cono. Si calcola il volume del cubo (lato×lato×lato) e del cuboide (base×altezza×profondità).",
+    "sample": "Un cubo di lato 2 ha volume 2×2×2=8.",
+    "worked": "Calcolo il volume del cubo: 2×2×2=8. Il cuboide ha tre dimensioni, si moltiplicano. La sfera e il cono si riconoscono per la forma curva.",
+    "exercises": [
+     "Calcola il volume di un cubo di lato 3.",
+     "Volume di un cubo di lato 4?",
+     "Volume di un cuboide 2×3×4?",
+     "Volume di un cubo di lato 2?",
+     "Volume di un cuboide 1×2×3?"
+    ],
+    "test": [
+     "Calcola il volume di un cubo di lato 5.",
+     "Volume di un cubo di lato 1?",
+     "Volume di un cuboide 3×2×2?",
+     "Volume di un cubo di lato 6?",
+     "Volume di un cuboide 2×2×3?"
+    ],
+    "steps": [
+     "Moltiplico le tre dimensioni del solido.",
+     "Per il cubo, moltiplico il lato tre volte.",
+     "Verifico le dimensioni del cuboide."
+    ],
+    "answers": [
+     "125",
+     "1",
+     "12",
+     "216",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l13": {
+   "it": {
+    "title": "Medie e statistiche",
+    "theory": "Si calcola la media di un insieme di dati sommando e dividendo per il numero di dati. Si trova il valore minimo e massimo e si confrontano i dati.",
+    "sample": "Dati 3, 5, 7, 9: somma 24, diviso 4 fa 6, la media è 6.",
+    "worked": "Sommo 3+5+7+9=24. Divido per il numero di dati, 4: 24÷4=6. La media è 6. Il minimo è 3, il massimo è 9.",
+    "exercises": [
+     "Calcola la media di 4, 6, 8.",
+     "Media dei dati 5, 10, 15?",
+     "Calcola la media di 2, 4, 6, 8, 10.",
+     "Media dei dati 7, 7, 7?",
+     "Calcola il minimo e il massimo di 3, 8, 5."
+    ],
+    "test": [
+     "Calcola la media di 3, 6, 9, 12.",
+     "Media dei dati 10, 20, 30?",
+     "Calcola la media di 1, 2, 3, 4, 5, 6, 7.",
+     "Media dei dati 5, 5, 5, 5?",
+     "Calcola il minimo e il massimo di 12, 4, 9."
+    ],
+    "steps": [
+     "Sommo tutti i dati dell’insieme.",
+     "Divido la somma per il numero di dati.",
+     "Trovo il minimo e il massimo dei dati."
+    ],
+    "answers": [
+     "7,5",
+     "20",
+     "4",
+     "5",
+     "4 e 12"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l14": {
+   "it": {
+    "title": "Grafici a barre e a linea",
+    "theory": "Si costruiscono grafici a barre e a linea per rappresentare dati. Si legge il grafico, si confrontano le quantità e si risponde a domande sui dati.",
+    "sample": "Un grafico a barre con barre 2, 5, 3: la più alta è la seconda, con 5.",
+    "worked": "Guardo il grafico: le barre sono 2, 5 e 3. La più alta è la seconda, con 5. La più piccola è la prima, con 2.",
+    "exercises": [
+     "In un grafico con barre 2, 5, 3, qual è il valore maggiore?",
+     "Quale è il valore minore?",
+     "Quante categorie ha il grafico?",
+     "Se un grafico a linee sale, cosa mostra?",
+     "In un grafico a barre, la barre più alta indica…"
+    ],
+    "test": [
+     "In un grafico con valori 4, 7, 2, qual è il maggiore?",
+     "Quale è il minore tra 6, 3, 8?",
+     "Quante barre ha un grafico a barre?",
+     "Se un grafico a linee discende, cosa mostra?",
+     "In un grafico a barre, la barra più alta mostra…"
+    ],
+    "steps": [
+     "Leggo le altezze delle barre.",
+     "Confronto i valori del grafico.",
+     "Interpreto l’andamento del grafico a linea."
+    ],
+    "answers": [
+     "7",
+     "3",
+     "3",
+     "un dato che diminuisce",
+     "quantità maggiore"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l15": {
+   "it": {
+    "title": "La probabilita semplice",
+    "theory": "La probabilita esprime la possibilità di un evento. Si classifica gli eventi come certo, molto possibile, possibile, poco possibile o impossibile in base agli esiti.",
+    "sample": "Lanciare un dado: il numero 7 è impossibile, un numero da 1 a 6 è possibile.",
+    "worked": "Guardo il dado: i numeri possibili sono 1, 2, 3, 4, 5, 6. Il 7 non c’è, quindi è impossibile. Un numero da 1 a 6 è possibile.",
+    "exercises": [
+     "Lanciare un dado: il 7 è…",
+     "Estrarre un rosso da un mazzo solo di blu: è…",
+     "Lanciare un dado: un numero da 1 a 6 è…",
+     "Sorteggiare un numero da 1 a 10: il 3 è…",
+     "Estrarre un’anca da un mazzo solo di figure: è…"
+    ],
+    "test": [
+     "Lanciare un dado, il 5 è…?",
+     "Estrarre un verde da solo rossi: è…?",
+     "Sorteggiare un numero da 1 a 5: il 2 è…?",
+     "Estrarre una figura da un mazzo solo di ancone: è…?",
+     "Sorteggiare un numero da 1 a 6: il 6 è…?"
+    ],
+    "steps": [
+     "Osservo gli esiti possibili.",
+     "Confronto con l’evento.",
+     "Classificco certo, possibile o impossibile."
+    ],
+    "answers": [
+     "possibile",
+     "impossibile",
+     "possibile",
+     "impossibile",
+     "possibile"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l16": {
+   "it": {
+    "title": "Problemi complessi con più operazioni",
+    "theory": "Si risolve problemi con più dati e più operazioni. Si ragiona passo per passo, si sceglie l’operazione giusta e si controlla la risposta con un calcolo inverse.",
+    "sample": "Ho 4 scatole da 8 caramelle e ne compro 5: 4×8=32, 32+5=37.",
+    "worked": "Calcolo 4×8=32 per le scatole. Aggiungo le 5 caramelle: 32+5=37. Controllo: 37−5=32, e 32÷4=8, coerente.",
+    "exercises": [
+     "Ho 5 scatole da 6 pannocchie e ne compro 4: quante pannocchie?",
+     "Una squadra fa 6 reti per 3 partite, più 2: quante reti?",
+     "Ho 3 sacchi da 7 mele e ne mangio 5: quante mele?",
+     "4 gruppi da 9 carte più 6: quante carte?",
+     "Ho 5 gruppi da 3 biglietti più 8: quanti biglietti?"
+    ],
+    "test": [
+     "Ho 5 scatole da 4 caramelle e ne mangio 3: quante caramelle?",
+     "Una squadra fa 4 reti per 3 partite, più 1: quante reti?",
+     "2 sacchi da 9 mele e ne compro 3: quante mele?",
+     "3 gruppi da 7 carte più 5: quante carte?",
+     "4 gruppi da 5 biglietti più 7: quanti?"
+    ],
+    "steps": [
+     "Leggo il problema e le quantità.",
+     "Scelgo la sequenza di operazioni.",
+     "Risolvo e controllo con il calcolo inverse."
+    ],
+    "answers": [
+     "17",
+     "13",
+     "21",
+     "26",
+     "27"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l17": {
+   "it": {
+    "title": "Numeri, decimali e frazioni: approfondimento",
+    "theory": "Si risolve operazioni con numeri, decimali e frazioni. Si esegue la somma, la sottrazione, la moltiplicazione e la divisione e si controlla la coerenza del risultato.",
+    "sample": "1,5 + 2,3 = 3,8; 3/4 − 1/4 = 2/4 = 1/2.",
+    "worked": "Sommo gli interi 1+2=3 e i decimi 5+3=8: risulta 3,8. Per 3/4 − 1/4: 3−1=2, risulta 2/4, che si semplifica in 1/2.",
+    "exercises": [
+     "Calcola 1,5 + 2,3.",
+     "Quanto fa 3/4 − 1/4?",
+     "Calcola 2,7 + 0,6.",
+     "Quanto fa 5/6 − 2/6?",
+     "Calcola 1,2 + 3,4."
+    ],
+    "test": [
+     "Quanto fa 0,8 + 0,7?",
+     "Calcola 7/8 − 3/8?",
+     "Quanto fa 2,5 + 1,6?",
+     "Calcola 4/5 − 2/5?",
+     "Quanto fa 3,9 − 1,4?"
+    ],
+    "steps": [
+     "Sommo gli interi e i decimi.",
+     "Sottraggo i numeratori con lo stesso denominatore.",
+     "Semplifico la frazione risultante."
+    ],
+    "answers": [
+     "1,5",
+     "4/8=1/2",
+     "4,1",
+     "2/5",
+     "2,5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l18": {
+   "it": {
+    "title": "Ragionamenti su quantità e misure",
+    "theory": "Si confrontano quantità e misure di diversa natura e si ragiona su problemi con più dati. Si sceglie l’operazione e l’unità giusta e si risponde con coerenza.",
+    "sample": "Ho 3 metri di nastro e ne uso 1,2: 3−1,2=1,8 m restano.",
+    "worked": "Calcolo 3−1,2: gli interi 3−1=2, ma 1,2 ha 2 decimi, quindi 3,0−1,2=1,8. Restano 1,8 metri.",
+    "exercises": [
+     "Ho 5 metri e ne uso 2,3: quanto resta?",
+     "Ho 4 kg e ne uso 1,5: quanto resta?",
+     "2,5 + 1,5 = ?",
+     "4,8 − 2,3 = ?",
+     "3/5 + 1/5 = ?"
+    ],
+    "test": [
+     "Ho 6 metri e ne uso 3,4: quanto resta?",
+     "Ho 5 kg e ne uso 2,5: quanto resta?",
+     "1,8 + 1,2 = ?",
+     "5,7 − 2,2 = ?",
+     "4/7 + 2/7 = ?"
+    ],
+    "steps": [
+     "Leggo le quantità e le unità.",
+     "Scelgo somma o sottrazione.",
+     "Eseguo il calcolo con le unità corrette."
+    ],
+    "answers": [
+     "2,6",
+     "2,5",
+     "3",
+     "3,5",
+     "6/7"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l19": {
+   "it": {
+    "title": "La semplificazione delle frazioni",
+    "theory": "Una frazione si può semplificare quando numeratore e denominatore hanno un divisore comune. 2/4 si semplifica in 1/2, perché 2 e 4 sono divisibili per 2.",
+    "sample": "2/4 = 1/2: 2 e 4 sono divisibili per 2.",
+    "worked": "2 e 4 hanno il divisore 2. Dividiamo numeratore e denominatore per 2: 2÷2=1, 4÷2=2. La frazione simplificata è 1/2.",
+    "exercises": [
+     "Semplifica 4/8.",
+     "Quanto vale 6/9 semplificata?",
+     "Semplifica 2/6.",
+     "Semplifica 8/10.",
+     "Semplifica 4/10."
+    ],
+    "test": [
+     "Semplifica 6/8?",
+     "Quanto vale 4/6 semplificata?",
+     "Semplifica 3/9.",
+     "Semplifica 10/20.",
+     "Semplice 2/8?"
+    ],
+    "steps": [
+     "Trovo il divisore comune di numeratore e denominatore.",
+     "Divido numeratore e denominatore per quel divisore.",
+     "Verifico se la frazione è già semplificata."
+    ],
+    "answers": [
+     "3/4",
+     "2/3",
+     "1/3",
+     "1/2",
+     "1/4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l20": {
+   "it": {
+    "title": "Frazioni equivalenti",
+    "theory": "Due frazioni sono equivalenti se rappresentano la stessa parte di un tutto. 1/2 e 2/4 sono equivalenti. Si trovano frazioni equivalenti moltiplicando numeratore e denominatore.",
+    "sample": "1/2 è equivalente a 2/4 e a 3/6.",
+    "worked": "Moltiplico numeratore e denominatore di 1/2 per 2: 1×2=2, 2×2=4, quindi 1/2 = 2/4. Per 3: 1/2 = 3/6.",
+    "exercises": [
+     "Quale frazione è equivalente a 1/2?",
+     "Trova una frazione equivalente a 2/3.",
+     "1/3 è equivalente a…?",
+     "2/4 è equivalente a…?",
+     "Trova un’equivalente di 3/4."
+    ],
+    "test": [
+     "Quale è equivalente a 3/5?",
+     "Trova un’equivalente di 1/4.",
+     "2/5 è equivalente a…?",
+     "3/6 è equivalente a…?",
+     "Trova un’equivalente di 1/3."
+    ],
+    "steps": [
+     "Moltiplico numeratore e denominatore.",
+     "Confronto le frazioni trovate.",
+     "Verifico che rappresentino la stessa parte."
+    ],
+    "answers": [
+     "6/10",
+     "2/8",
+     "4/10",
+     "6/12",
+     "2/6"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l21": {
+   "it": {
+    "title": "Le operazioni con i decimali",
+    "theory": "Si sommano, sottraigo, moltiplicano e divido i numeri decimali. Si allineano le virgole per somma e sottrazione. Si moltiplicano come numeri interi poi si piazza la virgola.",
+    "sample": "2,4 × 3 = 7,2: si moltiplica 24×3=72 e si mette la virgola prima di un decimale.",
+    "worked": "Calcolo 24×3=72. Il numero 2,4 ha un decimale, quindi metto la virgola prima di un decimale: 7,2.",
+    "exercises": [
+     "Calcola 2,4 × 3.",
+     "Quanto fa 1,5 × 4?",
+     "Calcola 0,6 × 5.",
+     "Quanto fa 3,2 × 2?",
+     "Calcola 4,5 × 2."
+    ],
+    "test": [
+     "Quanto fa 2,5 × 4?",
+     "Calcola 1,2 × 3?",
+     "Quanto fa 0,8 × 5?",
+     "Calcola 3,5 × 3?",
+     "Quanto fa 2,3 × 2?"
+    ],
+    "steps": [
+     "Moltiplico come interi.",
+     "Piazzo la virgola con il numero di decimali.",
+     "Verifico il risultato con la somma ripetuta."
+    ],
+    "answers": [
+     "10",
+     "3,6",
+     "4",
+     "10,5",
+     "4,6"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l22": {
+   "it": {
+    "title": "La divisione di numeri decimali",
+    "theory": "Si dividono numeri decimali per numeri interi. Si esegue la divisione come per i numeri interi e si piazza la virgola nel quoziente.",
+    "sample": "4,8 ÷ 2 = 2,4: si divide 48÷2=24 e si mette la virgola.",
+    "worked": "Calcolo 48÷2=24. Il numero 4,8 ha un decimale, quindi il quoziente 2,4 ha un decimale. 4,8÷2=2,4.",
+    "exercises": [
+     "Calcola 4,8 ÷ 2.",
+     "Quanto fa 6,3 ÷ 3?",
+     "Calcola 9,6 ÷ 4.",
+     "Quanto fa 8,4 ÷ 2?",
+     "Calcola 7,2 ÷ 3."
+    ],
+    "test": [
+     "Quanto fa 6,0 ÷ 2?",
+     "Calcola 4,5 ÷ 3?",
+     "Quanto fa 10,5 ÷ 5?",
+     "Calcola 8,8 ÷ 4?",
+     "Quanto fa 9,9 ÷ 3?"
+    ],
+    "steps": [
+     "Eseguo la divisione come per i numeri interi.",
+     "Piazzo la virgola nel quoziente.",
+     "Verifico con la moltiplicazione inverse."
+    ],
+    "answers": [
+     "3",
+     "1,5",
+     "2,1",
+     "2,2",
+     "3,3"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l23": {
+   "it": {
+    "title": "Problemi su misure e quantità",
+    "theory": "Si risolve problemi che coinvolgono misure e quantità. Si legggono i dati, si convertono le unità se necessario e si eseguono le operazioni.",
+    "sample": "Un campo ha 25 m di lato: perimetro 4×25=100 m.",
+    "worked": "Calcolo il perimetro del campo: 4×25=100 m. La risposta è 100 metri, con l’unità corretta.",
+    "exercises": [
+     "Un quadrato ha lato 12 m: calcola il perimetro.",
+     "Un rettangolo lati 8 m e 5 m: perimetro?",
+     "Quanti metri ha un campo 25 m per lato?",
+     "Un quadrato lato 15 m: area?",
+     "Un rettangolo lati 6 m e 4 m: area?"
+    ],
+    "test": [
+     "Un quadrato ha lato 9 m: perimetro?",
+     "Un rettangolo lati 7 m e 3 m: perimetro?",
+     "Quanti metri di recinzione per un campo 20 m?",
+     "Un quadrato lato 8 m: area?",
+     "Un rettangolo lati 5 m e 2 m: area?"
+    ],
+    "steps": [
+     "Leggo le misure e le unità.",
+     "Scelgo perimetro o area.",
+     "Eseguo il calcolo con l’unità."
+    ],
+    "answers": [
+     "36",
+     "20",
+     "80",
+     "64",
+     "10"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p4-l24": {
+   "it": {
+    "title": "Ragionamenti su dati e quantità",
+    "theory": "Si confrontano dati e quantità, si calcolano medie e si ragiona su problemi. Si sceglie l’operazione giusta e si risponde con coerenza e unità.",
+    "sample": "Dati 10, 20, 30: media (10+20+30)÷3=20.",
+    "worked": "Sommo 10+20+30=60. Divido per il numero di dati, 3: 60÷3=20. La media è 20.",
+    "exercises": [
+     "Calcola la media di 10, 20, 30.",
+     "Media dei dati 5, 15, 25?",
+     "Calcola la media di 8, 12, 16, 20.",
+     "Quale è il massimo di 3, 7, 12?",
+     "Quale è il minimo di 15, 8, 20?"
+    ],
+    "test": [
+     "Calcola la media di 12, 18, 24.",
+     "Media dei dati 6, 12, 18, 24?",
+     "Calcola la media di 4, 8, 12, 16, 20.",
+     "Quale è il massimo di 5, 11, 9?",
+     "Quale è il minimo di 14, 6, 18?"
+    ],
+    "steps": [
+     "Sommo i dati e divido per il numero.",
+     "Trovo il massimo e il minimo.",
+     "Confronto i valori dei dati."
+    ],
+    "answers": [
+     "18",
+     "15",
+     "12",
+     "11",
+     "6"
+    ]
+   }
+  }
+ }
+}

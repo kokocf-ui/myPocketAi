@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S3",
+ "version": "677301b5a3b7b1b28f3dbbc3f5d8fa69f4ac96a5210eb076c72b299d6691174b",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per le competenze terminali dei percorsi per le scuole secondarie superiori (D.M. 211/2010): polinomi ed equazioni, funzioni e grafici, trigonometria, geometria analitica, probabilità e calcolo combinatorio",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe terza liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Polinomi ed equazioni",
+   "keys": [
+    "eu-year-it-medium-s3-l01",
+    "eu-year-it-medium-s3-l02",
+    "eu-year-it-medium-s3-l03",
+    "eu-year-it-medium-s3-l04",
+    "eu-year-it-medium-s3-l05",
+    "eu-year-it-medium-s3-l06"
+   ]
+  },
+  {
+   "title": "Funzioni e grafici",
+   "keys": [
+    "eu-year-it-medium-s3-l07",
+    "eu-year-it-medium-s3-l08",
+    "eu-year-it-medium-s3-l09",
+    "eu-year-it-medium-s3-l10",
+    "eu-year-it-medium-s3-l11",
+    "eu-year-it-medium-s3-l12"
+   ]
+  },
+  {
+   "title": "Trigonometria e geometria analitica",
+   "keys": [
+    "eu-year-it-medium-s3-l13",
+    "eu-year-it-medium-s3-l14",
+    "eu-year-it-medium-s3-l15",
+    "eu-year-it-medium-s3-l16",
+    "eu-year-it-medium-s3-l17",
+    "eu-year-it-medium-s3-l18"
+   ]
+  },
+  {
+   "title": "Probabilità e calcolo combinatorio",
+   "keys": [
+    "eu-year-it-medium-s3-l19",
+    "eu-year-it-medium-s3-l20",
+    "eu-year-it-medium-s3-l21",
+    "eu-year-it-medium-s3-l22",
+    "eu-year-it-medium-s3-l23",
+    "eu-year-it-medium-s3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s3-l01": {
+   "it": {
+    "title": "Polinomi: concetto e operazioni",
+    "theory": "Si studiano i polinomi: si sommano, sottraggono e moltiplicano. Si calcolano i prodotti di binomio e si semplificano le espressioni polinomi.",
+    "sample": "(x + 2)(x + 3) = x² + 5x + 6.",
+    "worked": "Moltiplichiamo: x·x = x², x·3 = 3x, 2·x = 2x, 2·3 = 6. Risulta x² + 5x + 6. Si sommano i termini simili.",
+    "exercises": [
+     "Calcola (x + 2)(x + 3).",
+     "Calcola (x + 1)(x + 4).",
+     "Calcola (x − 2)(x + 3).",
+     "Calcola (2x + 1)(x + 2).",
+     "Calcola (x − 3)(x − 2)."
+    ],
+    "test": [
+     "Calcola (x + 3)(x + 4).",
+     "Calcola (x + 2)(x + 5).",
+     "Calcola (x − 1)(x + 4).",
+     "Calcola (3x + 1)(x + 2).",
+     "Calcola (x − 4)(x − 1)."
+    ],
+    "steps": [
+     "Moltiplichiamo ogni termine.",
+     "Raggruppiamo i termini simili.",
+     "Verifichiamo il risultato."
+    ],
+    "answers": [
+     "x²+7x+12",
+     "x²+7x+10",
+     "x²+3x-4",
+     "3x²+7x+2",
+     "x²-5x+4"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l02": {
+   "it": {
+    "title": "Fattorizzazione dei polinomi",
+    "theory": "Si fattorizzano i polinomi in prodotti di binomii. Si riconoscono le forme fattoriali: differenza di quadrati, trinomi quadrati perfetti.",
+    "sample": "x² − 9 = (x − 3)(x + 3): differenza di quadrati.",
+    "worked": "Riscriviamo x² − 9 come x² − 3². È una differenza di quadrati: (x − 3)(x + 3). Per x² + 6x + 9 = (x + 3)²: trinomio quadrato perfetto.",
+    "exercises": [
+     "Fattorizza x² − 9.",
+     "Fattorizza x² − 16.",
+     "Fattorizza x² + 6x + 9.",
+     "Fattorizza x² − 4.",
+     "Fattorizza x² + 8x + 16."
+    ],
+    "test": [
+     "Fattorizza x² − 25.",
+     "Fattorizza x² − 36.",
+     "Fattorizza x² + 10x + 25.",
+     "Fattorizza x² − 1.",
+     "Fattorizza x² + 12x + 36."
+    ],
+    "steps": [
+     "Riconosciamo la differenza di quadrati.",
+     "Applichiamo il trinomio quadrato.",
+     "Verifichiamo la fattorizzazione."
+    ],
+    "answers": [
+     "(x-5)(x+5)",
+     "(x-6)(x+6)",
+     "(x+5)²",
+     "(x-1)(x+1)",
+     "(x+6)²"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l03": {
+   "it": {
+    "title": "Equazioni di secondo grado",
+    "theory": "Si risolvono le equazioni di secondo grado. Si applica la formula risolutiva, si calcola il discriminante e si trovano le radici.",
+    "sample": "x² − 5x + 6 = 0: radici 2 e 3.",
+    "worked": "Calcoliamo il discriminante: Δ = 25 − 24 = 1. Radici: (5 ± 1)/2, cioè 3 e 2. Si verifica: 2² − 5·2 + 6 = 0.",
+    "exercises": [
+     "Quali sono le radici di x² − 5x + 6 = 0?",
+     "Quali sono le radici di x² − 7x + 12 = 0?",
+     "Calcola il discriminante di x² − 4x + 4 = 0.",
+     "Quali sono le radici di x² − 9 = 0?",
+     "Quali sono le radici di x² − 6x + 8 = 0?"
+    ],
+    "test": [
+     "Quali sono le radici di x² − 8x + 12 = 0?",
+     "Quali sono le radici di x² − 9x + 14 = 0?",
+     "Calcola il discriminante di x² − 6x + 9 = 0.",
+     "Quali sono le radici di x² − 16 = 0?",
+     "Quali sono le radici di x² − 5x + 4 = 0?"
+    ],
+    "steps": [
+     "Calcoliamo il discriminante.",
+     "Applichiamo la formula risolutiva.",
+     "Verifichiamo le radici."
+    ],
+    "answers": [
+     "2 e 6",
+     "2 e 7",
+     "0",
+     "4 e -4",
+     "1 e 4"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l04": {
+   "it": {
+    "title": "Grafico di funzione quadratica",
+    "theory": "Si traccia il grafico delle funzioni quadratiche y = ax² + bx + c. Il grafico è una parabola. Si trova il vertice, gli asilli e l’apertura.",
+    "sample": "y = x² − 4: parabola ad angolo, asilli ±2, vertice (0,−4).",
+    "worked": "Calcoliamo le radici di x² − 4 = 0: x = ±2. Il vertice è in (0, −4). Marciamo i punti e tracciamo la parabola ad angolo.",
+    "exercises": [
+     "Quali sono gli asilli di y = x² − 4?",
+     "Dove è il vertice di y = x² − 4?",
+     "Il grafico di y = −x² è?",
+     "Quanto è y in y = x² − 4 quando x = 0?",
+     "Gli asilli di y = x² − 9 sono?"
+    ],
+    "test": [
+     "Quali sono gli asilli di y = x² − 9?",
+     "Dove è il vertice di y = x² − 9?",
+     "Il grafico di y = −2x² è?",
+     "Quanto è y in y = x² − 9 quando x = 0?",
+     "Gli asilli di y = x² − 1 sono?"
+    ],
+    "steps": [
+     "Risolviamo l’equazione x² − 4 = 0.",
+     "Troviamo il vertice dalla forma.",
+     "Verifichiamo l’apertura della parabola."
+    ],
+    "answers": [
+     "±3",
+     "(0,-9)",
+     "discendente",
+     "-9",
+     "±1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l05": {
+   "it": {
+    "title": "Equazioni e disequazioni quadratiche",
+    "theory": "Si risolvono le disequazioni di secondo grado. Si individuano le soluzioni tramite il grafico della parabola e il segno del trinomio.",
+    "sample": "x² − 5x + 6 > 0: soluzioni x < 2 o x > 3.",
+    "worked": "Fattorizziamo: (x − 2)(x − 3) > 0. Il prodotto è positivo quando entrambi i fattori sono positivi (x > 3) o entrambi negativi (x < 2).",
+    "exercises": [
+     "Quali sono le soluzioni di x² − 5x + 6 > 0?",
+     "Quali sono le soluzioni di x² − 4 > 0?",
+     "Risolvi x² − 9 < 0.",
+     "Quali sono le soluzioni di x² − 6x + 8 < 0?",
+     "Risolvi x² − 16 > 0."
+    ],
+    "test": [
+     "Quali sono le soluzioni di x² − 7x + 12 > 0?",
+     "Quali sono le soluzioni di x² − 9 > 0?",
+     "Risolvi x² − 1 < 0.",
+     "Quali sono le soluzioni di x² − 5x + 4 < 0?",
+     "Risolvi x² − 36 > 0."
+    ],
+    "steps": [
+     "Fattorizziamo il trinomio.",
+     "Verifichiamo il segno dei fattori.",
+     "Rappresentiamo le soluzioni."
+    ],
+    "answers": [
+     "x<3 o x>4",
+     "x<-3 o x>3",
+     "-1<x<1",
+     "1<x<4",
+     "x<-6 o x>6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l06": {
+   "it": {
+    "title": "Relazioni di secondo grado",
+    "theory": "Si studiano le relazioni di secondo grado. Si traducono problemi in equazioni quadratiche, si risolvono e si controllano le soluzioni in contesto.",
+    "sample": "Area di un quadrato lato x: A = x². Se A = 16, lato 4.",
+    "worked": "La relazione è A = x². Se A = 16, x² = 16, x = 4 (il lato è positivo). Si escludono le soluzioni negative in contesto geometrico.",
+    "exercises": [
+     "Se l’area di un quadrato è 16, qual è il lato?",
+     "Se l’area di un quadrato è 25, qual è il lato?",
+     "Se x² = 36 e x > 0, quanto è x?",
+     "Se il doppio di x più x² fa 12, qual è x?",
+     "Se x² − 9 = 0 e x > 0, quanto è x?"
+    ],
+    "test": [
+     "Se l’area di un quadrato è 49, qual è il lato?",
+     "Se l’area di un quadrato è 64, qual è il lato?",
+     "Se x² = 81 e x > 0, quanto è x?",
+     "Se il triplo di x più x² fa 20, qual è x?",
+     "Se x² − 25 = 0 e x > 0, quanto è x?"
+    ],
+    "steps": [
+     "Risolviamo l’equazione quadratica.",
+     "Scegliamo la soluzione positiva.",
+     "Verifichiamo nel contesto."
+    ],
+    "answers": [
+     "7",
+     "8",
+     "9",
+     "2",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l07": {
+   "it": {
+    "title": "Funzioni: dominio e grafico",
+    "theory": "Si studiano le funzioni: dominio, codomenio e grafico. Si riconoscono le funzioni e si determinano i valori del dominio per cui la funzione è definita.",
+    "sample": "f(x) = √x ha dominio x ≥ 0.",
+    "worked": "La funzione √x è definita solo per x ≥ 0: il dominio è [0, +∞). Per x = 4, f(4) = 2. Si determinano i valori ammissibili.",
+    "exercises": [
+     "Qual è il dominio di f(x) = √x?",
+     "Quanto è f(4) se f(x) = √x?",
+     "Qual è il dominio di f(x) = 1/x?",
+     "Quanto è f(9) se f(x) = √x?",
+     "La funzione f(x) = √(x−1) ha dominio?"
+    ],
+    "test": [
+     "Qual è il dominio di f(x) = √(x−2)?",
+     "Quanto è f(16) se f(x) = √x?",
+     "Qual è il dominio di f(x) = 1/(x−2)?",
+     "Quanto è f(25) se f(x) = √x?",
+     "La funzione f(x) = √(x+3) ha dominio?"
+    ],
+    "steps": [
+     "Ricordiamo il dominio della radice.",
+     "Calcoliamo il valore della funzione.",
+     "Verifichiamo i valori ammissibili."
+    ],
+    "answers": [
+     "x≥2",
+     "4",
+     "x≠2",
+     "5",
+     "x≥-3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l08": {
+   "it": {
+    "title": "Funzioni razionali",
+    "theory": "Si studiano le funzioni razionali y = a/x. Il grafico è un iperbole con due branche. Si determinano gli asilli e il comportamento.",
+    "sample": "y = 2/x: iperbole, asilli x=0 e y=0.",
+    "worked": "Calcoliamo: per x = 1, y = 2; per x = 2, y = 1; per x = −1, y = −2. Il grafico ha due branche, asilli x = 0 e y = 0.",
+    "exercises": [
+     "Qual è il grafico di y = 2/x?",
+     "Quanto è y in y = 2/x quando x = 2?",
+     "Quali sono gli asilli di y = 2/x?",
+     "Qual è il grafico di y = 1/x?",
+     "Quanto è y in y = 3/x quando x = 3?"
+    ],
+    "test": [
+     "Quale è il grafico di y = 3/x?",
+     "Quanto è y in y = 3/x quando x = 1?",
+     "Quali sono gli asilli di y = 3/x?",
+     "Come appare il grafico di y = 1/x?",
+     "Quanto è y in y = 6/x quando x = 2?"
+    ],
+    "steps": [
+     "Riconosciamo l’iperbole.",
+     "Calcoliamo i valori della funzione.",
+     "Troviamo gli asilli."
+    ],
+    "answers": [
+     "una iperbole",
+     "3",
+     "x=0, y=0",
+     "una iperbole",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l09": {
+   "it": {
+    "title": "Funzioni esponenziali",
+    "theory": "Si studiano le funzioni esponenziali y = a^x. Il grafico è una curva crescente o decrescente. Si calcolano valori e si riconoscono le proprietà.",
+    "sample": "y = 2^x: curva crescente, passa per (0,1).",
+    "worked": "Calcoliamo: per x = 0, y = 1; per x = 1, y = 2; per x = 2, y = 4. Il grafico è una curva crescente che passa per (0,1) e tende a 0 per x negativi.",
+    "exercises": [
+     "Quanto è y in y = 2^x quando x = 0?",
+     "Quanto è y in y = 2^x quando x = 3?",
+     "Il grafico di y = 2^x è?",
+     "Quale punto passa il grafico di y = a^x?",
+     "Il grafico di y = 3^x è?"
+    ],
+    "test": [
+     "Quanto è y in y = 3^x quando x = 0?",
+     "Quanto è y in y = 3^x quando x = 2?",
+     "Come è il grafico di y = 3^x?",
+     "Dove passa il grafico di y = a^x?",
+     "Come è il grafico di y = 5^x?"
+    ],
+    "steps": [
+     "Calcoliamo le potenze di base.",
+     "Riconosciamo la curva crescente.",
+     "Verifichiamo i punti notevoli."
+    ],
+    "answers": [
+     "1",
+     "9",
+     "crescente",
+     "(0,1)",
+     "crescente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l10": {
+   "it": {
+    "title": "Trasformazioni dei grafici",
+    "theory": "Si studiano le trasformazioni dei grafici: traslazioni, simmetrie, riflessi. Si riconoscono come una funzione cambia il suo grafico.",
+    "sample": "y = f(x) + 2 sposta il grafico di 2 in alto.",
+    "worked": "Se aggiungiamo 2 alla funzione, il grafico si sposta verso l’alto di 2 unità. y = f(x − 1) sposta il grafico di 1 a destra. Si applicano le trasformazioni ai grafici.",
+    "exercises": [
+     "y = f(x) + 2 sposta il grafico come?",
+     "y = f(x − 1) sposta il grafico come?",
+     "y = −f(x) fa cosa al grafico?",
+     "y = f(x + 3) sposta il grafico come?",
+     "y = 2f(x) fa cosa al grafico?"
+    ],
+    "test": [
+     "y = f(x) − 2 sposta il grafico come?",
+     "y = f(x + 1) sposta il grafico come?",
+     "Che effetto ha y = −f(x) sul grafico?",
+     "y = f(x − 4) sposta il grafico come?",
+     "Che effetto ha y = 3f(x) sul grafico?"
+    ],
+    "steps": [
+     "Riconosciamo le traslazioni.",
+     "Interpretiamo le simmetrie.",
+     "Verifichiamo le trasformazioni."
+    ],
+    "answers": [
+     "di 2 in basso",
+     "di 1 a sinistra",
+     "lo riflette",
+     "di 4 a destra",
+     "lo stira"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l11": {
+   "it": {
+    "title": "Confronto di funzioni",
+    "theory": "Si confrontano due funzioni sui loro grafici. Si stabiliscono intervalli di crescita, decrescita e i punti di intersezione.",
+    "sample": "y = x² e y = 4: si intersecano in x = ±2.",
+    "worked": "Risolviamo x² = 4: x = ±2. I grafici si intersecano in (−2,4) e (2,4). La parabola è sotto la retta per −2 < x < 2, sopra fuori.",
+    "exercises": [
+     "Quali sono i punti di intersezione di y = x² e y = 4?",
+     "Quale funzione è maggiore tra −2 e 2: y = x² o y = 4?",
+     "I punti di intersezione di y = x² e y = 1 sono?",
+     "Quale funzione è minore per x > 2: y = x² o y = 4?",
+     "Quali punti di intersezione ha y = x² con y = 9?"
+    ],
+    "test": [
+     "Quali sono i punti di intersezione di y = x² e y = 9?",
+     "Quale funzione è maggiore tra −3 e 3: y = x² o y = 9?",
+     "Quali punti di intersezione hanno y = x² e y = 16?",
+     "Quale funzione è minore per x > 4: y = x² o y = 16?",
+     "Quali punti di intersezione hanno y = x² e y = 25?"
+    ],
+    "steps": [
+     "Risolviamo l’equazione x² = 4.",
+     "Confrontiamo i valori nel intervallo.",
+     "Verifichiamo i punti di intersezione."
+    ],
+    "answers": [
+     "(±3,9)",
+     "y = 9",
+     "(±4,16)",
+     "y = 16",
+     "(±5,25)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l12": {
+   "it": {
+    "title": "Problemi con funzioni",
+    "theory": "Si risolve problemi che usano funzioni e grafici. Si traduce la situazione, si costruisce la funzione, si calcola e si interpreta il risultato.",
+    "sample": "Una palla lanciata: h(t) = −t² + 4t. Al tempo 2, h = 4.",
+    "worked": "Sostituiamo t = 2 in h(t) = −t² + 4t: −4 + 8 = 4. La funzione modellizza l’altezza in funzione del tempo. Si interpreta il risultato in contesto.",
+    "exercises": [
+     "Calcola h(2) se h(t) = −t² + 4t.",
+     "Calcola h(1) se h(t) = −t² + 4t.",
+     "Calcola f(3) se f(x) = 2x + 1.",
+     "Calcola g(4) se g(x) = x² − 1.",
+     "Calcola k(0) se k(t) = 3t + 2."
+    ],
+    "test": [
+     "Calcola h(2) se h(t) = −t² + 3t.",
+     "Calcola h(3) se h(t) = −t² + 5t.",
+     "Calcola f(4) se f(x) = 2x + 3.",
+     "Calcola g(5) se g(x) = x² − 4.",
+     "Calcola k(1) se k(t) = 4t − 1."
+    ],
+    "steps": [
+     "Sostituiamo il valore in t.",
+     "Eseguo le operazioni.",
+     "Interpretiamo il risultato."
+    ],
+    "answers": [
+     "2",
+     "6",
+     "11",
+     "21",
+     "3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l13": {
+   "it": {
+    "title": "Triangolo rettangolo e rapporti trigonometrici",
+    "theory": "Nel triangolo rettangolo si definiscono seno, coseno e tangente di un angolo acute. Si calcolano i rapporti trigonometrici usando i cateti e l’ipotenusa.",
+    "sample": "In un triangolo con cateti 3 e 4 e ipotenusa 5: sen = 3/5.",
+    "worked": "L’angolo opposto al cateto 3 ha seno = cateto opposto / ipotenusa = 3/5. Coseno = cateto adiacente / ipotenusa = 4/5. Tangente = 3/4.",
+    "exercises": [
+     "Quale è il seno dell’angolo opposto al cateto 3?",
+     "Quale è il coseno dell’angolo adiacente al cateto 4?",
+     "Quale è la tangente dell’angolo opposto al cateto 3?",
+     "Quale rapporto è il seno in un triangolo rettangolo?",
+     "Quale è il coseno dell’angolo opposto al cateto 4?"
+    ],
+    "test": [
+     "Quale è il seno dell’angolo opposto al cateto 4?",
+     "Quale è il coseno dell’angolo adiacente al cateto 3?",
+     "Quale è la tangente dell’angolo opposto al cateto 4?",
+     "Quale rapporto è il coseno in un triangolo rettangolo?",
+     "Quale è il seno dell’angolo adiacente al cateto 3?"
+    ],
+    "steps": [
+     "Ricordiamo i cateti e l’ipotenusa.",
+     "Calcoliamo i rapporti trigonometrici.",
+     "Verifichiamo le relazioni tra i lati."
+    ],
+    "answers": [
+     "4/5",
+     "3/5",
+     "4/3",
+     "cateto adiacente / ipotenusa",
+     "3/5"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l14": {
+   "it": {
+    "title": "Teorema di Pitagora applicato",
+    "theory": "Si applica il teorema di Pitagora per calcolare lati di triangoli rettangoli. Si ricavano cateti e ipotenusa conoscendo gli altri elementi.",
+    "sample": "Cateti 5 e 12: ipotenusa √(25+144) = 13.",
+    "worked": "Calcoliamo 5² + 12² = 25 + 144 = 169. L’ipotenusa è √169 = 13. Per un cateto: 13² − 5² = 169 − 25 = 144, cateto 12.",
+    "exercises": [
+     "Calcola l’ipotenusa con cateti 5 e 12.",
+     "Calcola il cateto se ipotenusa 13 e cateto 5.",
+     "Calcola l’ipotenusa con cateti 8 e 15.",
+     "Calcola il cateto se ipotenusa 17 e cateto 8.",
+     "Calcola l’ipotenusa con cateti 9 e 12."
+    ],
+    "test": [
+     "Calcola l’ipotenusa con cateti 7 e 24.",
+     "Calcola il cateto se ipotenusa 25 e cateto 7.",
+     "Calcola l’ipotenusa con cateti 20 e 21.",
+     "Calcola il cateto se ipotenusa 29 e cateto 20.",
+     "Calcola l’ipotenusa con cateti 12 e 35."
+    ],
+    "steps": [
+     "Ricordiamo il teorema di Pitagora.",
+     "Calcoliamo la radice del risultato.",
+     "Sottraiamo il quadrato del cateto."
+    ],
+    "answers": [
+     "25",
+     "24",
+     "29",
+     "21",
+     "37"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l15": {
+   "it": {
+    "title": "Trigonometria in triangoli non rettangoli",
+    "theory": "Si applicano le relazioni trigonometriche in triangoli non rettangoli: teorema del coseno e del seno. Si calcolano lati e angoli.",
+    "sample": "Teorema del seno: a/senA = b/senB.",
+    "worked": "In un triangolo con lato a = 6, angolo A = 30° e lato b = 8, si usa a/senA = b/senB per calcolare l’angolo B. Il teorema del seno è una relazione proporzionale.",
+    "exercises": [
+     "Che relazione esprime il teorema del seno?",
+     "In un triangolo il teorema del seno è?",
+     "Il teorema del coseno è utile per calcolare?",
+     "Quale rapporto è costante nel teorema del seno?",
+     "Il teorema del seno si applica a quali triangoli?"
+    ],
+    "test": [
+     "Quale rapporto si rende costante nel teorema del seno?",
+     "In un triangolo come si esprime il teorema del coseno?",
+     "Il teorema del seno risolve problemi su?",
+     "Quale relazione è costante in un triangolo?",
+     "A quali figure si applica il teorema del seno?"
+    ],
+    "steps": [
+     "Ricordiamo il teorema del seno.",
+     "Applichiamo il teorema del coseno.",
+     "Verifichiamo le relazioni proporzionali."
+    ],
+    "answers": [
+     "a/senA = b/senB",
+     "a² = b² + c² − 2bc·cosA",
+     "lati o angoli",
+     "lato / sen(angolo)",
+     "qualsiasi"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l16": {
+   "it": {
+    "title": "Piano cartesiano e rette",
+    "theory": "Si studiano le rette nel piano cartesiano: equazione, pendenza, intersezioni. Si tracciano le rette e si trovano le intersezioni con gli assi.",
+    "sample": "y = 2x + 3: pendenza 2, intersezione y in 3.",
+    "worked": "La pendenza è 2. Per x = 0, y = 3: intersezione con l’asse y in (0,3). Per y = 0, x = −1,5: intersezione con l’asse x in (−1,5, 0).",
+    "exercises": [
+     "Qual è la pendenza di y = 2x + 3?",
+     "Dove interseca l’asse y la retta y = 2x + 3?",
+     "Dove interseca l’asse x la retta y = 2x + 3?",
+     "Qual è l’equazione di una retta di pendenza 3 e intersezione 2?",
+     "Qual è la pendenza di y = −x + 1?"
+    ],
+    "test": [
+     "Qual è la pendenza di y = 3x − 2?",
+     "Dove interseca l’asse y la retta y = 3x − 2?",
+     "Dove interseca l’asse x la retta y = 2x − 4?",
+     "Qual è l’equazione di una retta di pendenza 4 e intersezione 1?",
+     "Qual è la pendenza di y = −2x + 5?"
+    ],
+    "steps": [
+     "Leggo la pendenza dall’equazione.",
+     "Calcoliamo l’intersezione con y.",
+     "Calcoliamo l’intersezione con x."
+    ],
+    "answers": [
+     "3",
+     "(0,-2)",
+     "(2,0)",
+     "y = 4x + 1",
+     "-2"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l17": {
+   "it": {
+    "title": "Distanza punto-retta e area",
+    "theory": "Si calcolano la distanza di un punto da una retta e le aree di figure nel piano cartesiano. Si applicano le formule appropriate.",
+    "sample": "Distanza del punto (0,0) da y = 2x: distanza = 0.",
+    "worked": "La distanza di un punto da una retta si calcola con la formula distanza = |ax₀ + by₀ + c|/√(a² + b²). Per (0,0) e y − 2x = 0: distanza = 0.",
+    "exercises": [
+     "Qual è la distanza del punto (0,0) da y = 2x?",
+     "Qual è la distanza del punto (0,2) da y = x?",
+     "Qual è l’area del triangolo con vertici (0,0), (4,0), (0,3)?",
+     "Qual è l’area del rettangolo con vertici (0,0), (5,0), (5,2), (0,2)?",
+     "Qual è la distanza del punto (0,0) da y = 3x?"
+    ],
+    "test": [
+     "Qual è la distanza del punto (0,3) da y = x?",
+     "Qual è l’area del triangolo con vertici (0,0), (6,0), (0,4)?",
+     "Qual è l’area del rettangolo con vertici (0,0), (7,0), (7,3), (0,3)?",
+     "Qual è la distanza del punto (0,1) da y = 2x?",
+     "Qual è l’area del triangolo con vertici (0,0), (8,0), (0,5)?"
+    ],
+    "steps": [
+     "Applichiamo la formula della distanza.",
+     "Calcoliamo l’area della figura.",
+     "Verifichiamo le coordinate."
+    ],
+    "answers": [
+     "3√2",
+     "12",
+     "21",
+     "√5/5",
+     "20"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l18": {
+   "it": {
+    "title": "Problemi di geometria analitica",
+    "theory": "Si risolve problemi che coinvolgono punti, rette e figure nel piano cartesiano. Si traduce la situazione, si eseguono i calcoli e si controlla.",
+    "sample": "Area di un triangolo con base 6 e altezza 4: 6×4÷2 = 12.",
+    "worked": "Calcoliamo l’area: base 6 × altezza 4 = 24, dividiamo per 2: 12. Si usano le coordinate per trovare base e altezza del triangolo nel piano.",
+    "exercises": [
+     "Qual è l’area di un triangolo base 6, altezza 4?",
+     "Qual è l’area di un triangolo base 8, altezza 5?",
+     "Qual è la distanza tra (1,2) e (4,2)?",
+     "Qual è il punto di intersezione di y = 2x e y = x + 1?",
+     "Qual è l’area di un rettangolo 7 × 3?"
+    ],
+    "test": [
+     "Qual è l’area di un triangolo base 9, altezza 4?",
+     "Qual è l’area di un triangolo base 7, altezza 6?",
+     "Qual è la distanza tra (2,3) e (7,3)?",
+     "Qual è il punto di intersezione di y = 3x e y = 2x + 1?",
+     "Qual è l’area di un rettangolo 8 × 5?"
+    ],
+    "steps": [
+     "Calcoliamo base × altezza ÷ 2.",
+     "Leggo le coordinate dei punti.",
+     "Risolviamo le equazioni."
+    ],
+    "answers": [
+     "18",
+     "21",
+     "5",
+     "(1,3)",
+     "40"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l19": {
+   "it": {
+    "title": "Calcolo combinatorio:fattoriali",
+    "theory": "Si studiano i fattoriali e le letture di conteggi. Si calcolano n! e si applicano le formule di combinazioni e permutazioni.",
+    "sample": "Calcoliamo 4! = 4 × 3 × 2 × 1 = 24, moltiplicando tutti i numeri da 1 a 4.",
+    "worked": "Calcoliamo 4! = 4 × 3 × 2 × 1 = 24. Si usano i fattoriali per contare le disposizioni e le combinazioni di oggetti.",
+    "exercises": [
+     "Qual è il valore di 4!?",
+     "Quanto è 3!?",
+     "Quanto è 5!?",
+     "Qual è la formula del fattoriale di n?",
+     "Qual è il valore di 2!?"
+    ],
+    "test": [
+     "Quanto è 6!?",
+     "Quanto è 4!?",
+     "Qual è il valore di 5!?",
+     "Quale formula esprime il fattoriale di n?",
+     "Quanto è il fattoriale di 1?"
+    ],
+    "steps": [
+     "Moltiplichiamo i numeri da 1 a n.",
+     "Applichiamo la definizione.",
+     "Verifichiamo il calcolo."
+    ],
+    "answers": [
+     "720",
+     "24",
+     "120",
+     "n×(n−1)×…×1",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l20": {
+   "it": {
+    "title": "Disposizioni e combinazioni",
+    "theory": "Si calcolano le disposizioni e le combinazioni. Si distingue quando l’ordinamento conta o no. Si applicano le formule con i fattoriali.",
+    "sample": "Disposizioni di 3 oggetti su 2: 3!/(3−2)! = 6.",
+    "worked": "Disposizioni di 2 oggetti scelti da 3: 3!/(3−2)! = 3×2×1/1 = 6. Le combinazioni non considerano l’ordinamento.",
+    "exercises": [
+     "Quante disposizioni di 2 oggetti da 3?",
+     "Quante combinazioni di 2 oggetti da 3?",
+     "Quante disposizioni di 3 oggetti da 4?",
+     "Qual è la differenza tra disposizioni e combinazioni?",
+     "Quante combinazioni di 2 da 4?"
+    ],
+    "test": [
+     "Quante disposizioni di 2 oggetti da 4?",
+     "Quante combinazioni di 2 oggetti da 4?",
+     "Quante disposizioni di 3 oggetti da 5?",
+     "Qual è la differenza tra i due conteggi?",
+     "Quante combinazioni di 3 da 4?"
+    ],
+    "steps": [
+     "Applichiamo la formula delle disposizioni.",
+     "Applichiamo la formula delle combinazioni.",
+     "Riconosciamo se conta l’ordinamento."
+    ],
+    "answers": [
+     "12",
+     "6",
+     "30",
+     "le disposizioni considerano l’ordinamento",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l21": {
+   "it": {
+    "title": "Probabilità e conteggi",
+    "theory": "Si calcolano probabilità usando conteggi combinatori. Si usano combinazioni per determinare casi favorevoli e possibili.",
+    "sample": "Estrarre 2 biglie da 5: casi 5C2 = 10.",
+    "worked": "Le combinazioni di 2 oggetti da 5 sono 5!/(2!·3!) = 10. Se una biglia è rossa, i casi favorevoli sono quelli che includono la biglia rossa.",
+    "exercises": [
+     "Quante combinazioni di 2 biglie da 5?",
+     "Quante combinazioni di 2 carte da 4?",
+     "Qual è il numero di casi possibili estraendo 2 biglie da 5?",
+     "Qual è la formula delle combinazioni?",
+     "Quante combinazioni di 3 oggetti da 5?"
+    ],
+    "test": [
+     "Quante combinazioni di 2 biglie da 6?",
+     "Quante combinazioni di 2 carte da 5?",
+     "Qual è il totale dei casi estraendo 2 biglie da 6?",
+     "Quale formula esprime le combinazioni?",
+     "Quante combinazioni di 3 oggetti da 6?"
+    ],
+    "steps": [
+     "Applichiamo la formula nCk.",
+     "Calcoliamo i casi possibili.",
+     "Verifichiamo il conteggio."
+    ],
+    "answers": [
+     "15",
+     "10",
+     "15",
+     "n!/(k!(n−k)!)",
+     "20"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l22": {
+   "it": {
+    "title": "Eventi e probabilità composita",
+    "theory": "Si calcolano probabilità di eventi compositi. Si usano le regole di moltiplicazione e addizione e si ragiona su eventi indipendenti e disgiunti.",
+    "sample": "P(A e B) = P(A) × P(B) se indipendenti.",
+    "worked": "Se A e B sono indipendenti, la probabilità congiunta è il prodotto. Se sono disgiunti, la probabilità della loro unione è la somma. Si applicano le regole.",
+    "exercises": [
+     "Come si calcola P(A e B) se A e B sono indipendenti?",
+     "Se A e B sono disgiunti, come è P(A o B)?",
+     "Se P(A) = 0,5 e P(B) = 0,2 e indipendenti, P(A e B)?",
+     "Due eventi disgiunti possono avvenire insieme?",
+     "Se P(A) = 1,0, P(A o B) è?"
+    ],
+    "test": [
+     "Se A e B sono indipendenti, come si calcola P(A e B)?",
+     "Se A e B sono disgiunti, come si calcola P(A o B)?",
+     "Se P(A) = 0,3 e P(B) = 0,4 e indipendenti, P(A e B)?",
+     "Due eventi disgiunti possono manifestarsi insieme?",
+     "Se P(A) = 0,8, P(A o B) con B disgiunta è?"
+    ],
+    "steps": [
+     "Moltiplichiamo le probabilità.",
+     "Sommiamo le probabilità.",
+     "Verifichiamo l’indipendenza o disgiuntura."
+    ],
+    "answers": [
+     "P(A)×P(B)",
+     "P(A)+P(B)",
+     "0,12",
+     "no",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l23": {
+   "it": {
+    "title": "Problemi di probabilità",
+    "theory": "Si risolve problemi che usano conteggi e probabilità. Si legge la situazione, si contano i casi, si calcola il rapporto e si controlla.",
+    "sample": "Estrarre una biglia rossa da 5, 2 rosse: probabilità 2/5.",
+    "worked": "Cinque biglie, due rosse. Casì favorevoli: 2, casi possibili: 5. Probabilità 2/5. Si contano i casi e si fa il rapporto.",
+    "exercises": [
+     "Qual è la probabilità di estrarre una biglia rossa da 5 con 2 rosse?",
+     "Qual è la probabilità di estrarre una figura da 6 carte con 2 figure?",
+     "Qual è la probabilità di doppio 6 con due dadi?",
+     "Qual è la probabilità di testa con un lancio di moneta?",
+     "Qual è la probabilità di estrarre una biglia blu da 4 con 1 blu?"
+    ],
+    "test": [
+     "Qual è la probabilità di estrarre una biglia rossa da 6 con 3 rosse?",
+     "Qual è la probabilità di estrarre una figura da 8 carte con 3 figure?",
+     "Qual è la probabilità di doppio 4 con due dadi?",
+     "Qual è la probabilità di croce con un lancio di moneta?",
+     "Qual è la probabilità di estrarre una biglia blu da 5 con 2 blu?"
+    ],
+    "steps": [
+     "Conteggio casi favorevoli e possibili.",
+     "Moltiplichiamo il rapporto.",
+     "Verifichiamo in contesto."
+    ],
+    "answers": [
+     "1/2",
+     "3/8",
+     "1/36",
+     "1/2",
+     "2/5"
+    ]
+   }
+  },
+  "eu-year-it-medium-s3-l24": {
+   "it": {
+    "title": "Statistica e probabilità integrate",
+    "theory": "Si integrano le misure statistiche e le probabilità. Si analizzano distribuzioni, si calcolano medie e si interpretano probabilità in contesto.",
+    "sample": "Distribuzione con media 8 e probabilità eventi superiori.",
+    "worked": "Calcoliamo la media di un insieme di dati, poi la probabilità che un dato sia superiore alla media. Si integrano statistica e probabilità per interpretare i dati.",
+    "exercises": [
+     "Calcola la media di 5, 7, 7, 9, 11.",
+     "Qual è la probabilità di un dato superiore a 8 in 5, 7, 7, 9, 11?",
+     "Qual è il range dei dati 5, 7, 7, 9, 11?",
+     "Calcola la media di 4, 6, 8, 10.",
+     "Qual è la probabilità di testa con un lancio?"
+    ],
+    "test": [
+     "Calcola la media di 3, 5, 7, 9.",
+     "Qual è la probabilità di un dato superiore a 6 in 3, 5, 7, 9?",
+     "Qual è il range dei dati 3, 5, 7, 9?",
+     "Calcola la media di 2, 4, 6, 8.",
+     "Qual è la probabilità di 6 con un dado?"
+    ],
+    "steps": [
+     "Sommiamo i dati e dividiamo.",
+     "Contiamo i dati superiori.",
+     "Calcoliamo il rapporto di probabilità."
+    ],
+    "answers": [
+     "6",
+     "1/2",
+     "6",
+     "5",
+     "1/6"
+    ]
+   }
+  }
+ }
+}

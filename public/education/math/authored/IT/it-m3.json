@@ -1,0 +1,881 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "lower",
+ "grade": "M3",
+ "version": "654d393f7d8221002faffe9b90e80fd1ae5612d196daf11b454474296625dc8d",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2013/02/05/13G00034/sg",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 254/2012) per il terzo anno della scuola secondaria di primo grado: equazioni e relazioni, geometria solida e argomentazione, probabilità e interpretazione dei dati",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe terza secondaria di primo grado",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Equazioni e relazioni tra quantità",
+   "keys": [
+    "eu-year-it-lower-m3-l01",
+    "eu-year-it-lower-m3-l02",
+    "eu-year-it-lower-m3-l03",
+    "eu-year-it-lower-m3-l04",
+    "eu-year-it-lower-m3-l05",
+    "eu-year-it-lower-m3-l06",
+    "eu-year-it-lower-m3-l07",
+    "eu-year-it-lower-m3-l08"
+   ]
+  },
+  {
+   "title": "Geometria solida e argomentazione",
+   "keys": [
+    "eu-year-it-lower-m3-l09",
+    "eu-year-it-lower-m3-l10",
+    "eu-year-it-lower-m3-l11",
+    "eu-year-it-lower-m3-l12",
+    "eu-year-it-lower-m3-l13",
+    "eu-year-it-lower-m3-l14",
+    "eu-year-it-lower-m3-l15",
+    "eu-year-it-lower-m3-l16"
+   ]
+  },
+  {
+   "title": "Probabilità e interpretazione dei dati",
+   "keys": [
+    "eu-year-it-lower-m3-l17",
+    "eu-year-it-lower-m3-l18",
+    "eu-year-it-lower-m3-l19",
+    "eu-year-it-lower-m3-l20",
+    "eu-year-it-lower-m3-l21",
+    "eu-year-it-lower-m3-l22",
+    "eu-year-it-lower-m3-l23",
+    "eu-year-it-lower-m3-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-lower-m3-l01": {
+   "it": {
+    "title": "Equazioni di primo grado semplici",
+    "theory": "Si risolvono le equazioni di primo grado semplici: si isola la lettera con le operazioni inverse. La soluzione è il valore della lettera che renderà vera l’equazione.",
+    "sample": "x + 5 = 12: x = 12 − 5 = 7.",
+    "worked": "Abbiamo x + 5 = 12. Per isolare x sottraiamo 5 da entrambi i lati: x = 12 − 5 = 7. Verifichiamo: 7 + 5 = 12.",
+    "exercises": [
+     "Se x + 5 = 12, quanto è x?",
+     "Se x − 3 = 8, quanto è x?",
+     "Se 2 × x = 14, quanto è x?",
+     "Se x ÷ 4 = 3, quanto è x?",
+     "Se x + 7 = 15, quanto è x?"
+    ],
+    "test": [
+     "Se x + 6 = 14, quanto è x?",
+     "Se x − 4 = 9, quanto è x?",
+     "Se 3 × x = 18, quanto è x?",
+     "Se x ÷ 5 = 2, quanto è x?",
+     "Se x + 8 = 20, quanto è x?"
+    ],
+    "steps": [
+     "Isoliamo la lettera.",
+     "Applichiamo l’operazione inversa.",
+     "Verifichiamo la soluzione."
+    ],
+    "answers": [
+     "8",
+     "13",
+     "6",
+     "10",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l02": {
+   "it": {
+    "title": "Equazioni con termini doppi",
+    "theory": "Si risolvono equazioni con i termini doppi dello stesso tipo. Si raggruppano i termini simili, si portano le lettere da un lato e i numeri dall’altro.",
+    "sample": "2x + 3 = x + 8: 2x − x = 8 − 3, quindi x = 5.",
+    "worked": "Portiamo i termini: 2x + 3 = x + 8. Togliamo x da entrambi: x + 3 = 8. Togliamo 3: x = 5. Verifichiamo: 2×5 + 3 = 13 e 5 + 8 = 13.",
+    "exercises": [
+     "Risolvi 2x + 3 = x + 8.",
+     "Risolvi 3x + 2 = x + 10.",
+     "Risolvi 5x − 4 = 3x + 6.",
+     "Risolvi 2x + 7 = x + 15.",
+     "Risolvi 4x − 3 = 2x + 9."
+    ],
+    "test": [
+     "Risolvi 2x + 5 = x + 11.",
+     "Risolvi 3x + 4 = x + 14.",
+     "Risolvi 6x − 5 = 4x + 7.",
+     "Risolvi 2x + 9 = x + 17.",
+     "Risolvi 5x − 6 = 3x + 10."
+    ],
+    "steps": [
+     "Raggruppiamo i termini simili.",
+     "Portare lettere da un lato, numeri dall’altro.",
+     "Verifichiamo sostituendo."
+    ],
+    "answers": [
+     "6",
+     "5",
+     "6",
+     "8",
+     "8"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l03": {
+   "it": {
+    "title": "Espressioni algebriche",
+    "theory": "Si calcolano le espressioni algebriche sostituendo il valore della lettera. Si applicano le proprietà delle operazioni e si semplificano le espressioni.",
+    "sample": "3x + 2 con x = 4: 3×4 + 2 = 14.",
+    "worked": "Sostituiamo x = 4 in 3x + 2: 3 × 4 + 2 = 12 + 2 = 14. Per 2x − 5 con x = 6: 2 × 6 − 5 = 12 − 5 = 7.",
+    "exercises": [
+     "Calcola 3x + 2 con x = 4.",
+     "Calcola 2x − 5 con x = 6.",
+     "Calcola 4x + 3 con x = 2.",
+     "Calcola 5x − 7 con x = 3.",
+     "Calcola x² con x = 5."
+    ],
+    "test": [
+     "Calcola 2x + 7 con x = 5.",
+     "Calcola 3x − 4 con x = 4.",
+     "Calcola 5x + 2 con x = 3.",
+     "Calcola 6x − 8 con x = 3.",
+     "Calcola x² con x = 4."
+    ],
+    "steps": [
+     "Sostituiamo il valore della lettera.",
+     "Eseguo le operazioni in ordine.",
+     "Semplifichiamo il risultato."
+    ],
+    "answers": [
+     "17",
+     "8",
+     "17",
+     "10",
+     "16"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l04": {
+   "it": {
+    "title": "Relazioni tra quantità",
+    "theory": "Si descrivono le relazioni tra due quantità con formule e tavole. Si esprimono una quantità in funzione dell’altra e si traducono frasi in relazioni matematiche.",
+    "sample": "Area del rettangolo: A = base × altezza.",
+    "worked": "Se la base è 8 e l’altezza 5, la relazione è A = 8 × 5 = 40. Se la base si duplica, l’area si duplica anch’essa: la relazione è proporzionale.",
+    "exercises": [
+     "Se la base di un rettangolo è 8 e l’altezza 5, qual è l’area?",
+     "Se il lato di un quadrato è 6, qual è il perimetro?",
+     "Se il prezzo è 3 euro l’unità e ne compio 4, quanto pago?",
+     "Se la velocità è costante, la distanza cresce con?",
+     "Se il numero di lezioni è 6 e ognuna dura 2 ore, le ore totali?"
+    ],
+    "test": [
+     "Se la base di un rettangolo è 7 e l’altezza 4, qual è l’area?",
+     "Se il lato di un quadrato è 9, qual è il perimetro?",
+     "Se il prezzo è 5 euro l’unità e ne compio 3, quanto pago?",
+     "Se il tempo è costante, la distanza è proporzionale a?",
+     "Se il numero di righe è 8 e ognuna ha 10 parole, le parole totali?"
+    ],
+    "steps": [
+     "Applichiamo la formula della relazione.",
+     "Moltiplichiamo le quantità.",
+     "Identifichiamo la proporzionalità."
+    ],
+    "answers": [
+     "28",
+     "36",
+     "15",
+     "la velocità",
+     "80"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l05": {
+   "it": {
+    "title": "Disequazioni di primo grado",
+    "theory": "Si risolvono le disequazioni: si isola la lettera come nelle equazioni, ma si presta attenzione al segno. La soluzione è un insieme di valori, non un singolo numero.",
+    "sample": "Per la disequazione x + 3 > 7 si sottrae 3 da entrambi i lati: x > 4, soluzione un insieme di valori.",
+    "worked": "Abbiamo x + 3 > 7. Sottraiamo 3 da entrambi i lati: x > 4. La soluzione è tutti i numeri maggiori di 4, non un singolo valore.",
+    "exercises": [
+     "Risolvi x + 3 > 7.",
+     "Risolvi x − 5 < 8.",
+     "Risolvi 2x > 10.",
+     "Risolvi x ÷ 2 < 4.",
+     "Risolvi x + 6 > 12."
+    ],
+    "test": [
+     "Risolvi x + 4 > 9.",
+     "Risolvi x − 3 < 7.",
+     "Risolvi 3x > 9.",
+     "Risolvi x ÷ 3 < 5.",
+     "Risolvi x + 5 > 13."
+    ],
+    "steps": [
+     "Isoliamo la lettera.",
+     "Applichiamo l’operazione inversa.",
+     "Scriviamo l’insieme dei valori."
+    ],
+    "answers": [
+     "x>5",
+     "x<10",
+     "x>3",
+     "x<15",
+     "x>8"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l06": {
+   "it": {
+    "title": "Proporzionalità inversa",
+    "theory": "Si studiano le relazioni di proporzionalità inversa: se una quantità aumenta, l’altra diminuisce con lo stesso fattore. Si risolve problemi di proporzionalità inversa.",
+    "sample": "Se 4 macchine impiegano 12 ore, 8 macchine impiegano 6 ore.",
+    "worked": "Se raddoppiamo le macchine (da 4 a 8), il tempo si dimezza: da 12 a 6 ore. La quantità aumenta, l’altra diminuisce con lo stesso fattore.",
+    "exercises": [
+     "Se 4 macchine impiegano 12 ore, quanto impiegano 8 macchine?",
+     "Se 3 operai impiegano 9 giorni, quanto impiegano 6 operai?",
+     "Se 5 furgoni trasportano in 4 ore, 10 furgoni trasportano in?",
+     "Se 2 maestri devono svolgere un lavoro in 6 giorni, 4 maestri in?",
+     "Se 6 bici percorrono 60 km in 3 ore, 12 bici in?"
+    ],
+    "test": [
+     "Se 6 macchine impiegano 8 ore, quanto impiegano 12 macchine?",
+     "Se 4 operai impiegano 8 giorni, quanto impiegano 8 operai?",
+     "Se 6 furgoni trasportano in 3 ore, 12 furgoni in?",
+     "Se 3 maestri svolgono in 9 giorni, 6 maestri in?",
+     "Se 4 bici percorrono 40 km in 2 ore, 8 bici in?"
+    ],
+    "steps": [
+     "Se la quantità raddoppia, l’altra si dimezza.",
+     "Calcoliamo il fattore di cambiamento.",
+     "Verifichiamo l’inversa proporzionale."
+    ],
+    "answers": [
+     "4",
+     "4",
+     "1,5",
+     "4,5",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l07": {
+   "it": {
+    "title": "Regole di calcolo e parentesi",
+    "theory": "Si applicano le regole di ordine delle operazioni: prima le parentesi, poi le potenze, poi le moltiplicazioni e divisioni, poi le somme e sottrazioni. Si semplificano le espressioni più complesse.",
+    "sample": "Calcoliamo prima le parentesi: (2 + 3) × 4 = 5 × 4 = 20, mientras senza parentesi farebbe 2 + 12 = 14.",
+    "worked": "Calcoliamo prima le parentesi: 2 + 3 = 5. Poi la moltiplicazione: 5 × 4 = 20. Se non ci fossero le parentesi, 2 + 3 × 4 farebbe 2 + 12 = 14.",
+    "exercises": [
+     "Calcola (2 + 3) × 4.",
+     "Calcola 2 + 3 × 4.",
+     "Calcola (8 − 3) × 2.",
+     "Calcola 10 ÷ (2 + 3).",
+     "Calcola 3 × (4 + 5)."
+    ],
+    "test": [
+     "Calcola (1 + 4) × 3.",
+     "Calcola 3 + 2 × 4.",
+     "Calcola (9 − 4) × 3.",
+     "Calcola 12 ÷ (3 + 1).",
+     "Calcola 2 × (6 + 3)."
+    ],
+    "steps": [
+     "Eseguo le parentesi prime.",
+     "Rispettiamo l’ordine delle operazioni.",
+     "Semplifichiamo l’espressione."
+    ],
+    "answers": [
+     "15",
+     "11",
+     "15",
+     "3",
+     "18"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l08": {
+   "it": {
+    "title": "Problemi con equazioni e relazioni",
+    "theory": "Si risolve problemi che si traducono in equazioni o relazioni. Si individua la quantità da trovare, si traduce la situazione in un’equazione, si risolve e si controlla.",
+    "sample": "Il doppio di un numero più 3 fa 11: 2x + 3 = 11, x = 4.",
+    "worked": "Chiamiamo x il numero. La frase dice 2x + 3 = 11. Sottraiamo 3: 2x = 8. Dividiamo per 2: x = 4. Verifichiamo: 2×4 + 3 = 11.",
+    "exercises": [
+     "Il doppio di un numero più 3 fa 11: qual è il numero?",
+     "Il triplo di un numero meno 5 fa 10: qual è il numero?",
+     "La somma di un numero e 7 fa 15: qual è il numero?",
+     "Il doppio di un numero è 14: qual è il numero?",
+     "Un numero aumentato di 9 fa 20: qual è il numero?"
+    ],
+    "test": [
+     "Il doppio di un numero più 5 fa 13: qual è il numero?",
+     "Il triplo di un numero meno 4 fa 11: qual è il numero?",
+     "La somma di un numero e 6 fa 14: qual è il numero?",
+     "Il triplo di un numero è 18: qual è il numero?",
+     "Un numero aumentato di 8 fa 17: qual è il numero?"
+    ],
+    "steps": [
+     "Traduriamo la frase in equazione.",
+     "Risolviamo l’equazione.",
+     "Verifichiamo la risposta nel testo."
+    ],
+    "answers": [
+     "4",
+     "5",
+     "8",
+     "6",
+     "9"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l09": {
+   "it": {
+    "title": "Solidi di Elena: cubi e blocchi",
+    "theory": "Si studiano i solidi nello spazio: cubo, parallelepipedo, prisma. Si riconoscono facce, spigoli e vertici. Il cubo ha 6 facce quadrate, 12 spigoli, 8 vertici.",
+    "sample": "Il cubo ha 6 facce, 12 spigoli e 8 vertici.",
+    "worked": "Disegnamo il cubo: conta 6 facce quadrate, 12 spigoli e 8 vertici. Ogni spigolo è l’incontro di due facce, ogni vertice l’incontro di tre spigoli.",
+    "exercises": [
+     "Il cubo ha quante facce?",
+     "Il cubo ha quanti spigoli?",
+     "Il cubo ha quanti vertici?",
+     "Il parallelepipedo ha facce di quali forme?",
+     "Quante facce ha un blocco rettangolare?"
+    ],
+    "test": [
+     "Quante facce ha il cubo?",
+     "Quanti spigoli ha il cubo?",
+     "Quanti vertici ha il cubo?",
+     "Che forma hanno le facce del parallelepipedo?",
+     "Quanti spigoli ha un blocco rettangolare?"
+    ],
+    "steps": [
+     "Conteggio facce, spigoli e vertici.",
+     "Riconosciamo i solidi nello spazio.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "6",
+     "12",
+     "8",
+     "rettangoli",
+     "12"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l10": {
+   "it": {
+    "title": "Superficie e volume del cubo",
+    "theory": "Si calcolano la superficie e il volume del cubo. Superficie = 6 × lato × lato, volume = lato × lato × lato. Si differenziano superficie e volume.",
+    "sample": "Cubo lato 3: superficie 6×3×3=54, volume 3×3×3=27.",
+    "worked": "Calcoliamo la superficie: 6 × 3 × 3 = 54 cm². Il volume: 3 × 3 × 3 = 27 cm³. La superficie si misura in cm², il volume in cm³.",
+    "exercises": [
+     "Quanto fa la superficie di un cubo di lato 3?",
+     "Quanto fa il volume di un cubo di lato 3?",
+     "Quanto fa la superficie di un cubo di lato 4?",
+     "Quanto fa il volume di un cubo di lato 5?",
+     "Un cubo ha lato 2: quanto fa il volume?"
+    ],
+    "test": [
+     "Quanto fa la superficie di un cubo di lato 5?",
+     "Quanto fa il volume di un cubo di lato 6?",
+     "Quanto fa la superficie di un cubo di lato 6?",
+     "Quanto fa il volume di un cubo di lato 4?",
+     "Un cubo ha lato 2: quanto fa la superficie?"
+    ],
+    "steps": [
+     "Moltiplichiamo per 6 la superficie.",
+     "Moltiplichiamo lato per lato per lato.",
+     "Distinguiamo cm² e cm³."
+    ],
+    "answers": [
+     "150",
+     "216",
+     "216",
+     "64",
+     "24"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l11": {
+   "it": {
+    "title": "Superficie e volume del parallelepipedo",
+    "theory": "Si calcolano superficie e volume del parallelepipedo rettangolo. Volume = base × altezza × profondità. Superficie è la somma delle aree delle sei facce.",
+    "sample": "Parallelepipedo 4 × 3 × 2: volume 4×3×2=24.",
+    "worked": "Calcoliamo il volume: 4 × 3 × 2 = 24 cm³. La superficie si calcola sommando le aree delle sei facce: due 4×3, due 4×2, due 3×2 = 24 + 16 + 12 = 52 cm².",
+    "exercises": [
+     "Quanto fa il volume di un parallelepipedo 4 × 3 × 2?",
+     "Quanto fa il volume di un parallelepipedo 5 × 2 × 3?",
+     "Qual è la formula del volume del parallelepipedo?",
+     "Quanto fa il volume di un blocco 6 × 4 × 2?",
+     "Un parallelepipedo 3 × 3 × 3 è un?"
+    ],
+    "test": [
+     "Quanto fa il volume di un parallelepipedo 4 × 2 × 3?",
+     "Quanto fa il volume di un parallelepipedo 6 × 2 × 2?",
+     "Qual è la formula per il volume del parallelepipedo?",
+     "Quanto fa il volume di un blocco 5 × 3 × 4?",
+     "Un parallelepipedo con facce uguali è un?"
+    ],
+    "steps": [
+     "Moltiplichiamo i tre dimensioni.",
+     "Somme le aree delle facce.",
+     "Riconosciamo il cubo come caso."
+    ],
+    "answers": [
+     "24",
+     "24",
+     "base × altezza × profondità",
+     "60",
+     "cubo"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l12": {
+   "it": {
+    "title": "Piroggi e coni",
+    "theory": "Si studiano il prisma e il cilindro. Il prisma ha due basi parallele uguali e facce rettangolari. Il cilindro ha due basi cerchi uguali e una superficie laterale curva.",
+    "sample": "Il prisma rettangolare ha due basi rettangolari uguali e facce laterali.",
+    "worked": "Disegnamo il prisma: le due basi sono parallele e uguali, le facce laterali sono rettangoli. Il cilindro ha due basi a cerchio uguali e paralleli.",
+    "exercises": [
+     "Il prisma ha due basi come?",
+     "Le basi del cilindro sono di forma?",
+     "Il prisma rettangolare ha facce laterali di forma?",
+     "Le due basi del prisma sono?",
+     "Il cilindro ha due basi come?"
+    ],
+    "test": [
+     "Come sono le due basi del prisma?",
+     "Qual è la forma delle basi del cilindro?",
+     "Che forma hanno le facce del prisma?",
+     "Le due basi del prisma coincidono?",
+     "Come sono le due basi del cilindro?"
+    ],
+    "steps": [
+     "Riconosciamo le basi del prisma.",
+     "Identifichiamo la forma delle basi.",
+     "Verifichiamo le proprietà."
+    ],
+    "answers": [
+     "parallele e uguali",
+     "cerchi",
+     "rettangoli",
+     "sì",
+     "cerchi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l13": {
+   "it": {
+    "title": "Rotazioni e simmetrie nello spazio",
+    "theory": "Si studiano le rotazioni e le simmetrie dei solidi. Il cubo ha simmetrie di rotazione, la sfera è simmetrica in ogni direzione. Si riconoscono le rotazioni che lasciano il solido invariante.",
+    "sample": "Il cubo si può ruotare lasciandolo invariante per rotazioni.",
+    "worked": "Ruotiamo il cubo di 90 gradi su un suo spigolo: la figura si sovrappone all’originale, quindi ha simmetrie di rotazione. La sfera è simmetrica in ogni direzione.",
+    "exercises": [
+     "Il cubo ha simmetrie di rotazione?",
+     "La sfera ha simmetria in ogni?",
+     "Ruotando il cubo di 90 gradi su un spigolo, la figura?",
+     "Il cilindro ha simmetria rispetto all’asse?",
+     "Una rotazione completa di un solido fa?"
+    ],
+    "test": [
+     "Il cubo presenta simmetrie di rotazione?",
+     "La sfera ha simmetria in ogni direzione?",
+     "Ruotando il cubo di 90 gradi su un spigolo, cosa succede?",
+     "Il cilindro ha simmetria rispetto alla sua base?",
+     "Quanto vale una rotazione completa di un solido?"
+    ],
+    "steps": [
+     "Verifichiamo le simmetrie di rotazione.",
+     "Riconosciamo l’invarianza della figura.",
+     "Confrontiamo i solidi."
+    ],
+    "answers": [
+     "sì",
+     "direzione",
+     "si sovrappone",
+     "sì",
+     "360 gradi"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l14": {
+   "it": {
+    "title": "Misure di volume: problemi",
+    "theory": "Si risolve problemi che coinvolgono volume e superficie di solidi. Si distingue volume da superficie, si eseguono i calcoli e si controlla la risposta in contesto.",
+    "sample": "Un blocco 5 × 4 × 3 ha volume 60 e superficie 94.",
+    "worked": "Calcoliamo il volume: 5 × 4 × 3 = 60. La superficie: due 5×4, due 5×3, due 4×3 = 40 + 30 + 24 = 94. Il volume si misura in cm³, la superficie in cm².",
+    "exercises": [
+     "Un blocco 5 × 4 × 3: volume?",
+     "Un cubo lato 4: volume?",
+     "Un blocco 6 × 3 × 2: volume?",
+     "Un cubo lato 2: superficie?",
+     "Un parallelepipedo 4 × 3 × 1: volume?"
+    ],
+    "test": [
+     "Un blocco 4 × 3 × 2: volume?",
+     "Un cubo lato 5: volume?",
+     "Un blocco 5 × 2 × 4: volume?",
+     "Un cubo lato 3: superficie?",
+     "Un parallelepipedo 6 × 2 × 2: volume?"
+    ],
+    "steps": [
+     "Moltiplichiamo i tre dimensioni.",
+     "Per la superficie sommiamo le facce.",
+     "Controllo le unità di misura."
+    ],
+    "answers": [
+     "24",
+     "125",
+     "40",
+     "54",
+     "24"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l15": {
+   "it": {
+    "title": "Confronto di solidi",
+    "theory": "Si confrontano due solidi per volume e superficie. Si ordinano i solidi in base al volume o alla superficie e si ragionano sulle loro proprietà.",
+    "sample": "Cubo lato 3 (volume 27) e cubo lato 4 (volume 64): 27 < 64.",
+    "worked": "Calcoliamo il volume dei due cubi: 3×3×3 = 27 e 4×4×4 = 64. Quindi il cubo lato 4 ha volume maggiore. Ordiniamo: 27 < 64.",
+    "exercises": [
+     "Confronta i volumi di un cubo lato 3 e un cubo lato 4.",
+     "Quale solido ha volume maggiore: cubo lato 2 o cubo lato 3?",
+     "Quanto è il volume di un cubo lato 5?",
+     "Confronta le superfici di due cubi lato 2 e lato 3.",
+     "Quale ha superficie maggiore: cubo lato 1 o cubo lato 2?"
+    ],
+    "test": [
+     "Confronta i volumi di un cubo lato 2 e un cubo lato 4.",
+     "Quale solido ha volume maggiore: cubo lato 4 o cubo lato 5?",
+     "Quanto è il volume di un cubo lato 6?",
+     "Confronta le superfici di due cubi lato 3 e lato 4.",
+     "Quale ha superficie maggiore: cubo lato 2 o cubo lato 3?"
+    ],
+    "steps": [
+     "Calcoliamo i volumi e confrontiamo.",
+     "Ordiniamo i solidi in base al volume.",
+     "Confrontiamo le superfici."
+    ],
+    "answers": [
+     "8<64",
+     "cubo lato 5",
+     "216",
+     "36<96",
+     "cubo lato 3"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l16": {
+   "it": {
+    "title": "Problemi di geometria solida",
+    "theory": "Si risolve problemi che coinvolgono solidi, volume e superficie. Si traduce la situazione in calcoli e si controlla la risposta in contesto.",
+    "sample": "Un sandalo box 30 × 20 × 10: volume 30×20×10 = 6000 cm³.",
+    "worked": "Calcoliamo il volume della scatola: 30 × 20 × 10 = 6000 cm³. Per la superficie sommiamo le sei facce. La soluzione è 6000 cm³.",
+    "exercises": [
+     "Una scatola 30 × 20 × 10: volume?",
+     "Un cubo di lato 5: volume?",
+     "Una scatola 40 × 30 × 20: volume?",
+     "Un cubo lato 4: superficie?",
+     "Un blocco 8 × 5 × 2: volume?"
+    ],
+    "test": [
+     "Una scatola 20 × 10 × 5: volume?",
+     "Un cubo di lato 6: volume?",
+     "Una scatola 50 × 40 × 10: volume?",
+     "Un cubo lato 5: superficie?",
+     "Un blocco 6 × 4 × 3: volume?"
+    ],
+    "steps": [
+     "Moltiplichiamo i tre dimensioni.",
+     "Somme le facce per la superficie.",
+     "Controllo la risposta in contesto."
+    ],
+    "answers": [
+     "1000",
+     "216",
+     "20000",
+     "150",
+     "72"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l17": {
+   "it": {
+    "title": "Distribuzioni di dati",
+    "theory": "Si analizzano le distribuzioni di dati: si elencano in modo ordinato, si osservano la forma e le caratteristiche. Si descrivono la dispersione e i valori tipici.",
+    "sample": "Dati ordinati 2, 4, 5, 6, 8: distribuzione ascendente.",
+    "worked": "Ordiniamo i dati in fila crescente: 2, 4, 5, 6, 8. Osserviamo che i dati salgono progressivamente: la distribuzione è ascendente. La media è 5.",
+    "exercises": [
+     "Cosa si ottiene ordinando i dati in fila?",
+     "Qual è la distribuzione dei dati 1, 2, 3, 4, 5?",
+     "Si descrivono i dati ordinati per?",
+     "Quale valore è centrale in 2, 4, 5, 6, 8?",
+     "La distribuzione crescente ha dati che?"
+    ],
+    "test": [
+     "Cosa risulta ordinando i dati in fila?",
+     "Qual è la distribuzione dei dati 9, 7, 5, 3, 1?",
+     "Si analizzano le distribuzioni per qual scopo?",
+     "Quale valore è centrale in 2, 4, 6, 8, 10?",
+     "La distribuzione discendente ha dati che?"
+    ],
+    "steps": [
+     "Ordinaiamo i dati in fila.",
+     "Osserviamo la forma della distribuzione.",
+     "Individuiamo il valore centrale."
+    ],
+    "answers": [
+     "un elenco ordinato",
+     "discendente",
+     "conta e ordina",
+     "5",
+     "calano"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l18": {
+   "it": {
+    "title": "Medie, modici e mediane",
+    "theory": "Si calcolano media, mediana e modo di un insieme di dati. La mediana è il valore centrale dei dati ordinati, il modo è il valore più frequente.",
+    "sample": "Dati 2, 4, 4, 6: media 4, mediana 4, modo 4.",
+    "worked": "Ordiniamo i dati 2, 4, 4, 6. La media è (2+4+4+6)÷4 = 4. La mediana sono i due valori centrali 4 e 4, mediana 4. Il modo è 4, il più frequente.",
+    "exercises": [
+     "Calcola la media di 2, 4, 4, 6.",
+     "Qual è il modo dei dati 2, 4, 4, 6?",
+     "Qual è la mediana dei dati 1, 3, 5, 7?",
+     "Calcola la media di 3, 5, 7.",
+     "Qual è il modo dei dati 2, 2, 4, 4, 4?"
+    ],
+    "test": [
+     "Calcola la media di 1, 3, 3, 5.",
+     "Qual è il modo dei dati 5, 5, 7, 9?",
+     "Qual è la mediana dei dati 2, 4, 6, 8?",
+     "Calcola la media di 4, 6, 8, 10.",
+     "Qual è il modo dei dati 1, 1, 1, 3, 5?"
+    ],
+    "steps": [
+     "Sommiamo e dividiamo per la media.",
+     "Troviamo il valore più frequente.",
+     "Ordinaiamo i dati per la mediana."
+    ],
+    "answers": [
+     "3",
+     "5",
+     "5",
+     "7",
+     "1"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l19": {
+   "it": {
+    "title": "Confronto di distribuzioni",
+    "theory": "Si confrontano due distribuzioni di dati usando media, mediana, modo e range. Si stabilisce quale distribuzione ha i dati più dispersi o con valori maggiori.",
+    "sample": "Distribuzione A media 6, B media 8: B ha valori mediamente maggiori.",
+    "worked": "Calcoliamo la media di A: 6 e di B: 8. La distribuzione B ha valori mediamente maggiori. Se il range di A è 4 e di B è 10, B ha dati più dispersi.",
+    "exercises": [
+     "Quale distribuzione ha media maggiore: A media 6 o B media 8?",
+     "Se A ha range 4 e B ha range 10, quale ha dati più dispersi?",
+     "La mediana dice cosa di una distribuzione?",
+     "Se la media cresce, i dati sono?",
+     "Il modo indica cosa in una distribuzione?"
+    ],
+    "test": [
+     "Quale distribuzione ha media maggiore: A media 5 o B media 7?",
+     "Se A ha range 5 e B ha range 12, quale ha dati più dispersi?",
+     "La mediana è il valore di una distribuzione?",
+     "Se la media diminuisce, i dati complessivamente?",
+     "Il modo è il valore di una distribuzione?"
+    ],
+    "steps": [
+     "Confrontiamo le medie.",
+     "Confrontiamo i range per la dispersione.",
+     "Interpretiamo mediana e modo."
+    ],
+    "answers": [
+     "B",
+     "B",
+     "centrale",
+     "più bassi",
+     "più frequente"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l20": {
+   "it": {
+    "title": "Probabilità con dadi e lanci",
+    "theory": "Si calcolano probabilità di eventi con dadi, lanci di moneta e estrazioni. Si usano i casi favorevoli e i casi possibili per il rapporto.",
+    "sample": "Due lanci di moneta: 4 risultati, probabilità di due teste 1/4.",
+    "worked": "Lancio due monete: i risultati sono TT, TS, ST, SS: 4 casi possibili. Solo SS ha due teste: 1 caso favorevole. Probabilità 1/4.",
+    "exercises": [
+     "Qual è la probabilità di ottenere due teste con due lanci di moneta?",
+     "Qual è la probabilità di testa e croce con due lanci?",
+     "Qual è la probabilità di testa con un lancio?",
+     "Qual è la probabilità di ottenere 4 con un dado?",
+     "Qual è la probabilità di testa o croce con un lancio?"
+    ],
+    "test": [
+     "Quanto vale la probabilità di due teste con due lanci?",
+     "Quanto vale la probabilità di testa e croce con due lanci?",
+     "Quanto vale la probabilità di croce con un lancio?",
+     "Quanto vale la probabilità di ottenere 6 con un dado?",
+     "Quanto vale la probabilità di testa con un lancio?"
+    ],
+    "steps": [
+     "Conteggio casi favorevoli e possibili.",
+     "Moltiplichiamo i rapporti.",
+     "Verifichiamo l’uguaglianza dei casi."
+    ],
+    "answers": [
+     "1/4",
+     "1/2",
+     "1/2",
+     "1/6",
+     "1/2"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l21": {
+   "it": {
+    "title": "Eventi compositi e indipendenza",
+    "theory": "Si studiano gli eventi compositi e l’indipendenza. Due eventi sono indipendenti se il verificarsi di uno non influenza l’altro. Si calcolano probabilità di eventi compositi.",
+    "sample": "Lancio di una moneta e un dado: indipendenti, probabilità congiunta 1/2 × 1/6.",
+    "worked": "Lancio moneta e dado: l’uscita della moneta non influenza il dado, sono indipendenti. Probabilità congiunta di testa e 3: 1/2 × 1/6 = 1/12.",
+    "exercises": [
+     "Due eventi sono indipendenti se?",
+     "Quanto è la probabilità di testa e 3 con moneta e dado?",
+     "Se l’evento A ha probabilità 1/2 e B 1/3 e sono indipendenti, la congiunta è?",
+     "Lancio di due dadi: sono indipendenti?",
+     "Se un evento ha probabilità 1, l’evento è?"
+    ],
+    "test": [
+     "Quando due eventi sono indipendenti?",
+     "Quanto è la probabilità di croce e 4 con moneta e dado?",
+     "Se A ha probabilità 1/2 e B 1/4 e sono indipendenti, la congiunta è?",
+     "Lancio di moneta e dado: sono eventi indipendenti?",
+     "Se un evento ha probabilità 0, è un evento?"
+    ],
+    "steps": [
+     "Verifichiamo l’indipendenza tra gli eventi.",
+     "Moltiplichiamo le probabilità per la congiunta.",
+     "Classifichiamo gli eventi per la probabilità."
+    ],
+    "answers": [
+     "Verificarsi di uno non influenza l’altro.",
+     "1/12",
+     "1/8",
+     "indipendenti",
+     "impossibile"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l22": {
+   "it": {
+    "title": "Interpretazione di grafici e tabelle",
+    "theory": "Si interpretano grafici e tabelle di dati per prendere decisioni. Si estrapolare informazioni, si confrontano e si descrivono le caratteristiche principali.",
+    "sample": "Da un diagramma a barre si legge la categoria con più dati.",
+    "worked": "Leggo il diagramma: la colonna più alta mostra la categoria con più dati. Da una tabella di frequenza si ricava il totale e le frequenze di ogni categoria.",
+    "exercises": [
+     "Da un diagramma a barre cosa si legge?",
+     "Da una tabella di frequenza si ricava?",
+     "Quale grafico è utile per mostrare l’evoluzione nel tempo?",
+     "Dal grafico a settore si legge la?",
+     "Si interpretano i dati per cosa?"
+    ],
+    "test": [
+     "Da un grafico a barre si estrae cosa?",
+     "Da una tabella di frequenza si ricava cosa?",
+     "Quale grafico illustra le percentuali?",
+     "Dal grafico a settore si legge cosa?",
+     "Si interpretano i dati per prendere?"
+    ],
+    "steps": [
+     "Leggo il valore di ogni parte.",
+     "Ricavo il totale e le frequenze.",
+     "Scelgo il grafico più idoneo."
+    ],
+    "answers": [
+     "le quantità di ogni categoria",
+     "le frequenze",
+     "il diagramma a settore",
+     "percentuale",
+     "decidere"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l23": {
+   "it": {
+    "title": "Frequenze relative e percentuali",
+    "theory": "Si calcolano le frequenze relative e le percentuali. La frequenza relativa è il rapporto tra la frequenza di una classe e il totale dei dati; la percentuale è la frequenza relativa espressa per cento.",
+    "sample": "Frequenza 20 su 100 dati: frequenza relativa 0,2, percentuale 20%.",
+    "worked": "Calcoliamo la frequenza relativa: 20 ÷ 100 = 0,2. La percentuale è 0,2 × 100 = 20%. Si convertono le frequenze in percentuali per confrontare le classi.",
+    "exercises": [
+     "Calcola la frequenza relativa di una classe con 20 dati su 100.",
+     "Quanto è il 25% di 80?",
+     "Una classe ha 15 dati su 60: frequenza relativa?",
+     "Quanto è la percentuale di 30 dati su 120?",
+     "Una frequenza relativa di 0,4 corrisponde a quale percentuale?"
+    ],
+    "test": [
+     "Calcola la frequenza relativa di una classe con 10 dati su 50.",
+     "Quanto è il 40% di 90?",
+     "Una classe ha 8 dati su 40: frequenza relativa?",
+     "Quanto è la percentuale di 25 dati su 100?",
+     "Una frequenza relativa di 0,6 corrisponde a quale percentuale?"
+    ],
+    "steps": [
+     "Dividiamo la frequenza per il totale.",
+     "Moltiplichiamo per 100 per la percentuale.",
+     "Convertiamo frequenza in percentuale."
+    ],
+    "answers": [
+     "0,2",
+     "36",
+     "1/5",
+     "25%",
+     "60%"
+    ]
+   }
+  },
+  "eu-year-it-lower-m3-l24": {
+   "it": {
+    "title": "Problemi di probabilità e dati",
+    "theory": "Si risolve problemi che coinvolgono probabilità e dati. Si legge la situazione, si individuano i casi, si esegue il calcolo e si controlla la risposta.",
+    "sample": "Tre biglie: 2 rosse e 1 azzurra. Probabilità di rossa 2/3.",
+    "worked": "Tre biglie uguali, due rosse e una azzurra. Casì favorevoli per rossa: 2, casi possibili: 3. Probabilità 2/3. Verifichiamo: 2 rosse su 3.",
+    "exercises": [
+     "Tre biglie: 2 rosse e 1 azzurra. Probabilità di rossa?",
+     "Quattro biglie: 1 rossa e 3 blu. Probabilità di rossa?",
+     "Due dadi: probabilità di ottenere 3 con il primo?",
+     "Cinque carte: 2 figure e 3 no. Probabilità di figura?",
+     "Un dado: probabilità di un numero dispari?"
+    ],
+    "test": [
+     "Tre biglie: 2 blu e 1 rossa. Probabilità di blu?",
+     "Quattro biglie: 2 rosse e 2 blu. Probabilità di blu?",
+     "Due dadi: probabilità di ottenere 5 con il primo?",
+     "Sei carte: 2 figure e 4 no. Probabilità di figura?",
+     "Un dado: probabilità di un numero pari?"
+    ],
+    "steps": [
+     "Conteggio casi favorevoli e possibili.",
+     "Moltiplichiamo il rapporto.",
+     "Verifichiamo la risposta in contesto."
+    ],
+    "answers": [
+     "2/3",
+     "1/2",
+     "1/6",
+     "1/3",
+     "1/2"
+    ]
+   }
+  }
+ }
+}

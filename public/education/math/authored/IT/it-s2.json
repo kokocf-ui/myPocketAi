@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "medium",
+ "grade": "S2",
+ "version": "c9818d2829752681b5ae3775a0402ce6028d92c2348e8d654dacce4434580c3a",
+ "source": "https://www.gazzettaufficiale.it/eli/id/2010/12/14/010G0232/sg",
+ "sourceTitle": "Linee guida per l’individuazione delle competenze terminali dei percorsi per le scuole secondarie di primo grado (D.M. 211/2010): equazioni, disequazioni e sistemi, grafici e relazioni, piano cartesiano e trasformazioni, statistica e probabilità",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe seconda liceo",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Equazioni, disequazioni e sistemi",
+   "keys": [
+    "eu-year-it-medium-s2-l01",
+    "eu-year-it-medium-s2-l02",
+    "eu-year-it-medium-s2-l03",
+    "eu-year-it-medium-s2-l04",
+    "eu-year-it-medium-s2-l05",
+    "eu-year-it-medium-s2-l06"
+   ]
+  },
+  {
+   "title": "Grafici e relazioni algebriche",
+   "keys": [
+    "eu-year-it-medium-s2-l07",
+    "eu-year-it-medium-s2-l08",
+    "eu-year-it-medium-s2-l09",
+    "eu-year-it-medium-s2-l10",
+    "eu-year-it-medium-s2-l11",
+    "eu-year-it-medium-s2-l12"
+   ]
+  },
+  {
+   "title": "Piano cartesiano e trasformazioni",
+   "keys": [
+    "eu-year-it-medium-s2-l13",
+    "eu-year-it-medium-s2-l14",
+    "eu-year-it-medium-s2-l15",
+    "eu-year-it-medium-s2-l16",
+    "eu-year-it-medium-s2-l17",
+    "eu-year-it-medium-s2-l18"
+   ]
+  },
+  {
+   "title": "Statistica e probabilità",
+   "keys": [
+    "eu-year-it-medium-s2-l19",
+    "eu-year-it-medium-s2-l20",
+    "eu-year-it-medium-s2-l21",
+    "eu-year-it-medium-s2-l22",
+    "eu-year-it-medium-s2-l23",
+    "eu-year-it-medium-s2-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-medium-s2-l01": {
+   "it": {
+    "title": "Equazioni di primo grado complete",
+    "theory": "Si risolvono le equazioni di primo grado con termini simili su entrambi i lati. Si portano le lettere da un lato e i numeri dall’altro, poi si isola la lettera.",
+    "sample": "3x + 4 = 2x + 9: 3x − 2x = 9 − 4, x = 5.",
+    "worked": "Portiamo i termini: 3x + 4 = 2x + 9. Togliamo 2x: x + 4 = 9. Togliamo 4: x = 5. Verifichiamo: 3×5 + 4 = 19 e 2×5 + 9 = 19.",
+    "exercises": [
+     "Risolvi 3x + 4 = 2x + 9.",
+     "Risolvi 5x − 3 = 3x + 7.",
+     "Risolvi 4x + 6 = 2x + 14.",
+     "Risolvi 7x − 5 = 5x + 3.",
+     "Risolvi 2x + 8 = x + 15."
+    ],
+    "test": [
+     "Risolvi 2x + 7 = x + 12.",
+     "Risolvi 6x − 4 = 4x + 8.",
+     "Risolvi 3x + 9 = 2x + 16.",
+     "Risolvi 8x − 6 = 6x + 4.",
+     "Risolvi 5x + 10 = 3x + 20."
+    ],
+    "steps": [
+     "Portare lettere e numeri da lati diversi.",
+     "Isoliamo la lettera.",
+     "Verifichiamo la soluzione."
+    ],
+    "answers": [
+     "5",
+     "6",
+     "7",
+     "5",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l02": {
+   "it": {
+    "title": "Equazioni con frazioni",
+    "theory": "Si risolvono le equazioni con frazioni. Si eliminano i denominatori moltiplicando entrambi i lati, poi si isola la lettera.",
+    "sample": "x/2 + 3 = 7: x/2 = 4, x = 8.",
+    "worked": "Moltiplichiamo entrambi i lati per 2: x + 6 = 14. Togliamo 6: x = 8. Verifichiamo: 8/2 + 3 = 4 + 3 = 7.",
+    "exercises": [
+     "Risolvi x/2 + 3 = 7.",
+     "Risolvi x/3 + 2 = 5.",
+     "Risolvi x/4 + 1 = 3.",
+     "Risolvi x/5 + 2 = 4.",
+     "Risolvi x/2 − 1 = 3."
+    ],
+    "test": [
+     "Risolvi x/3 + 4 = 6.",
+     "Risolvi x/4 + 2 = 5.",
+     "Risolvi x/5 + 1 = 3.",
+     "Risolvi x/6 + 2 = 4.",
+     "Risolvi x/3 − 2 = 3."
+    ],
+    "steps": [
+     "Moltiplichiamo per eliminare il denominatore.",
+     "Isoliamo la lettera.",
+     "Verifichiamo sostituendo."
+    ],
+    "answers": [
+     "6",
+     "12",
+     "10",
+     "12",
+     "15"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l03": {
+   "it": {
+    "title": "Disequazioni di primo grado",
+    "theory": "Si risolvono le disequazioni di primo grado. Si isola la lettera come nelle equazioni, ma la soluzione è un insieme di valori. Si rappresentano le soluzioni su retta numerica.",
+    "sample": "2x − 4 > 6: 2x > 10, x > 5.",
+    "worked": "Aggiungiamo 4: 2x > 10. Dividiamo per 2: x > 5. La soluzione è tutti i numeri maggiori di 5, rappresentati sulla retta numerica con un segmento aperto in 5.",
+    "exercises": [
+     "Risolvi 2x − 4 > 6.",
+     "Risolvi 3x + 2 < 11.",
+     "Risolvi 5x − 3 > 7.",
+     "Risolvi 4x + 5 ≤ 13.",
+     "Risolvi x/2 + 1 > 3."
+    ],
+    "test": [
+     "Risolvi 2x + 3 > 9.",
+     "Risolvi 3x − 5 < 10.",
+     "Risolvi 4x + 2 > 10.",
+     "Risolvi 5x − 6 ≤ 9.",
+     "Risolvi x/3 + 2 > 4."
+    ],
+    "steps": [
+     "Isoliamo la lettera.",
+     "Applichiamo l’operazione inversa.",
+     "Rappresentiamo l’insieme sulla retta."
+    ],
+    "answers": [
+     "x>3",
+     "x<5",
+     "x>2",
+     "x≤3",
+     "x>6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l04": {
+   "it": {
+    "title": "Sistemi di equazioni lineari",
+    "theory": "Si risolvono i sistemi di due equazioni lineari. Si usa il metodo della sostituzione o della eliminazione per trovare i valori delle due lettere.",
+    "sample": "x + y = 5 e x − y = 1: sommando 2x = 6, x = 3, y = 2.",
+    "worked": "Sommiamo le due equazioni: x + y + x − y = 5 + 1, 2x = 6, x = 3. Sostituiamo: 3 + y = 5, y = 2. La soluzione è (3, 2).",
+    "exercises": [
+     "Risolvi il sistema x + y = 5 e x − y = 1.",
+     "Risolvi x + y = 7 e x − y = 3.",
+     "Risolvi x + y = 8 e x − y = 2.",
+     "Risolvi x + y = 9 e x − y = 5.",
+     "Risolvi x + y = 6 e x − y = 0."
+    ],
+    "test": [
+     "Risolvi x + y = 10 e x − y = 4.",
+     "Risolvi x + y = 12 e x − y = 6.",
+     "Risolvi x + y = 11 e x − y = 7.",
+     "Risolvi x + y = 13 e x − y = 5.",
+     "Risolvi x + y = 8 e x − y = 4."
+    ],
+    "steps": [
+     "Sommiamo o sottraiamo le equazioni.",
+     "Troviamo il valore della prima lettera.",
+     "Sostituiamo per la seconda."
+    ],
+    "answers": [
+     "(7,3)",
+     "(9,3)",
+     "(9,2)",
+     "(9,4)",
+     "(6,2)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l05": {
+   "it": {
+    "title": "Equazioni e disequazioni: problemi",
+    "theory": "Si risolve problemi che si traducono in equazioni o disequazioni. Si traduce la frase, si risolve e si controlla la risposta in contesto.",
+    "sample": "Il doppio di un numero aumentato di 5 fa 13: 2x + 5 = 13, x = 4.",
+    "worked": "Chiamiamo x il numero. La frase: 2x + 5 = 13. Togliamo 5: 2x = 8. Dividiamo: x = 4. Verifichiamo: 2×4 + 5 = 13.",
+    "exercises": [
+     "Il doppio di un numero aumentato di 5 fa 13: il numero?",
+     "La somma di un numero e 7 è 15: il numero?",
+     "Il triplo di un numero è 18: il numero?",
+     "Il doppio di un numero diminuito di 3 è 7: il numero?",
+     "Un numero aumentato di 9 è 20: il numero?"
+    ],
+    "test": [
+     "Il doppio di un numero aumentato di 4 fa 12: il numero?",
+     "La somma di un numero e 8 è 16: il numero?",
+     "Il triplo di un numero è 21: il numero?",
+     "Il doppio di un numero diminuito di 5 è 9: il numero?",
+     "Un numero aumentato di 7 è 15: il numero?"
+    ],
+    "steps": [
+     "Traduciamo la frase in equazione.",
+     "Risolviamo l’equazione.",
+     "Verifichiamo la risposta."
+    ],
+    "answers": [
+     "4",
+     "8",
+     "7",
+     "7",
+     "8"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l06": {
+   "it": {
+    "title": "Risoluzione con metodi alternativi",
+    "theory": "Si risolvono le equazioni usando metodi alternativi: per sostituzione, per eliminazione, per confronto. Si riconosce il metodo più adatto a ogni equazione.",
+    "sample": "x + 2x = 12: 3x = 12, x = 4.",
+    "worked": "Raggruppiamo i termini: x + 2x = 3x. Quindi 3x = 12, x = 4. Per un sistema si può usare la sostituzione se una lettera è già isolata.",
+    "exercises": [
+     "Risolvi x + 2x = 12.",
+     "Risolvi 3x − x = 8.",
+     "Risolvi 5x − 3x = 14.",
+     "Risolvi 2x + 4x = 18.",
+     "Risolvi 7x − 5x = 10."
+    ],
+    "test": [
+     "Risolvi x + 3x = 16.",
+     "Risolvi 4x − 2x = 10.",
+     "Risolvi 6x − 4x = 14.",
+     "Risolvi 3x + 5x = 24.",
+     "Risolvi 8x − 6x = 12."
+    ],
+    "steps": [
+     "Raggruppiamo i termini simili.",
+     "Dividiamo per il coefficiente.",
+     "Verifichiamo la soluzione."
+    ],
+    "answers": [
+     "4",
+     "5",
+     "7",
+     "4",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l07": {
+   "it": {
+    "title": "Grafico di funzione lineare",
+    "theory": "Si traccia il grafico di una funzione lineare y = mx + q. Si calcolano due punti, si marcano nel piano cartesiano e si uniscono con la retta.",
+    "sample": "y = 2x + 1: punti (0,1) e (1,3), retta crescente.",
+    "worked": "Calcoliamo due punti: per x = 0, y = 1; per x = 1, y = 3. Marciamo (0,1) e (1,3) nel piano, li uniamo: è una retta crescente con pendenza 2.",
+    "exercises": [
+     "Quanto è y in y = 2x + 1 quando x = 0?",
+     "Quanto è y in y = 2x + 1 quando x = 2?",
+     "Qual è la pendenza di y = 3x + 2?",
+     "Quale punto passa il grafico di y = 2x?",
+     "Il grafico di y = −x + 3 è?"
+    ],
+    "test": [
+     "Quanto è y in y = 3x + 1 quando x = 0?",
+     "Quanto è y in y = 2x + 3 quando x = 1?",
+     "Qual è la pendenza di y = 4x − 1?",
+     "Quale punto passa il grafico di y = 3x?",
+     "Il grafico di y = −2x + 4 è?"
+    ],
+    "steps": [
+     "Sostituiamo x per trovare i punti.",
+     "Marciamo i punti nel piano.",
+     "Uniamo i punti con la retta."
+    ],
+    "answers": [
+     "1",
+     "5",
+     "4",
+     "(0,0)",
+     "discendente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l08": {
+   "it": {
+    "title": "Retta nel piano cartesiano",
+    "theory": "Si studiano le rette nel piano cartesiano. Si riconoscono rette orizzontali, verticali e oblique. Si leggono le coordinate dei punti e si tracciano le rette.",
+    "sample": "La retta x = 3 è verticale, y = 2 è orizzontale.",
+    "worked": "La retta x = 3 passa per tutti i punti con ascissa 3, è verticale. La retta y = 2 passa per tutti i punti con ordinate 2, è orizzontale. Le rette oblique hanno forma y = mx + q.",
+    "exercises": [
+     "Quale retta è verticale: x = 3 o y = 2?",
+     "Quale retta è orizzontale: x = 4 o y = 5?",
+     "Il punto (3, 2) ha ascissa?",
+     "Il punto (3, 2) ha ordinata?",
+     "Una retta obliqua ha forma?"
+    ],
+    "test": [
+     "Quale retta è verticale: x = 5 o y = 1?",
+     "Quale retta è orizzontale: x = 2 o y = 7?",
+     "Il punto (5, 4) ha ascissa?",
+     "Il punto (5, 4) ha ordinata?",
+     "Una retta orizzontale ha forma?"
+    ],
+    "steps": [
+     "Riconosciamo le rette verticali.",
+     "Identifichiamo le rette orizzontali.",
+     "Leggo le coordinate dei punti."
+    ],
+    "answers": [
+     "x = 5",
+     "y = 7",
+     "5",
+     "4",
+     "y = costante"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l09": {
+   "it": {
+    "title": "Parabole e grafici quadratici",
+    "theory": "Si studiano le funzioni quadratiche y = ax² + bx + c. Il grafico è una parabola. Si riconosce l’apertura e si trova il vertice e gli asilli.",
+    "sample": "y = x²: parabola ad angolo, vertice in (0,0).",
+    "worked": "Calcoliamo: per x = −1, 0, 1 aviamo y = 1, 0, 1. Marciamo i punti e li uniamo con una curva: è una parabola simetrica, vertice in (0,0), aperta verso l’alto.",
+    "exercises": [
+     "Qual è il grafico di y = x²?",
+     "Dove è il vertice della parabola y = x²?",
+     "Quanto è y in y = x² quando x = 2?",
+     "La parabola y = x² è simetrica rispetto a?",
+     "Il grafico di y = −x² è?"
+    ],
+    "test": [
+     "Qual è il grafico di y = 2x²?",
+     "Dove è il vertice della parabola y = x² + 1?",
+     "Quanto è y in y = x² quando x = 3?",
+     "La parabola y = x² è simetrica rispetto a cosa?",
+     "Il grafico di y = −2x² è?"
+    ],
+    "steps": [
+     "Riconosciamo la forma della parabola.",
+     "Troviamo il vertice.",
+     "Verifichiamo la simmetria."
+    ],
+    "answers": [
+     "una parabola",
+     "(0,1)",
+     "9",
+     "l’asse y",
+     "discendente"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l10": {
+   "it": {
+    "title": "Intersezioni di rette",
+    "theory": "Si studiano le intersezioni di due rette. Si trovano il punto di intersezione risolvendo il sistema e si interpretano i grafici. Si riconoscono rette parallele e coincidenti.",
+    "sample": "y = 2x e y = x + 1: intersezione in (1,2).",
+    "worked": "Risolviamo 2x = x + 1: x = 1, poi y = 2. Il punto di intersezione è (1,2). Le rette con stessa pendenza sono parallele, non si incontrano.",
+    "exercises": [
+     "Qual è il punto di intersezione di y = 2x e y = x + 1?",
+     "Le rette con stessa pendenza sono?",
+     "Qual è il punto di intersezione di y = x e y = x + 2?",
+     "Due rette con pendenze diverse si?",
+     "Se due rette coincidono, hanno?"
+    ],
+    "test": [
+     "Qual è il punto di intersezione di y = 3x e y = 2x + 1?",
+     "Le rette con pendenze uguali sono?",
+     "Qual è il punto di intersezione di y = 2x e y = 2x + 3?",
+     "Due rette con pendenze uguali e diverse intersezioni sono?",
+     "Se due rette hanno stessa equazione, sono?"
+    ],
+    "steps": [
+     "Risolviamo il sistema delle equazioni.",
+     "Riconosciamo le rette parallele.",
+     "Verifichiamo il punto di intersezione."
+    ],
+    "answers": [
+     "(1,3)",
+     "parallele",
+     "nessun punto",
+     "parallele",
+     "stesse"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l11": {
+   "it": {
+    "title": "Relazioni non lineari",
+    "theory": "Si studiano le relazioni non lineari: y = x², y = 1/x, y = √x. Si riconoscono i grafici e si interpretano le relazioni non proporzionali.",
+    "sample": "y = 1/x: grafico di due branche, non passante per (0,0).",
+    "worked": "Calcoliamo: per x = 1, y = 1; per x = 2, y = 0,5. Il grafico è composto da due branche, non passa per l’origine e non è una retta.",
+    "exercises": [
+     "Il grafico di y = 1/x passa per (0,0)?",
+     "Quale grafico non è una retta: y = x o y = x²?",
+     "Il grafico di y = x² è?",
+     "Il grafico di y = 1/x ha?",
+     "Una relazione non lineare ha grafico?"
+    ],
+    "test": [
+     "Il grafico di y = 1/x passa per l’origine?",
+     "Quale grafico non è una retta: y = 2x o y = x²?",
+     "Il grafico di y = −x² è quale?",
+     "Il grafico di y = 1/x è formato da?",
+     "Una relazione proporzionale ha grafico come?"
+    ],
+    "steps": [
+     "Riconosciamo i grafici non lineari.",
+     "Verifichiamo la simmetria.",
+     "Interpretiamo le branche del grafico."
+    ],
+    "answers": [
+     "no",
+     "y = x²",
+     "una parabola",
+     "due branche",
+     "una retta"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l12": {
+   "it": {
+    "title": "Confronto di grafici",
+    "theory": "Si confrontano due grafici di funzioni. Si stabiliscono quali sono crescenti, discendenti, parallele e si interpretano pendenze e intersezioni.",
+    "sample": "y = 3x cresce più velocemente di y = x.",
+    "worked": "Confrontiamo le pendenze: 3 > 1, quindi y = 3x cresce più velocemente. Per x = 2, 3x fa 6 e x fa 2. Le rette con stessa pendenza sono parallele.",
+    "exercises": [
+     "Quale funzione cresce più velocemente: y = 4x o y = 2x?",
+     "Le rette con pendenza 2 e 2 sono?",
+     "Se due rette hanno pendenze 3 e 5, si?",
+     "La retta y = −x è?",
+     "Confronto y = 5x e y = x: quale è più grande?"
+    ],
+    "test": [
+     "Quale funzione cresce più velocemente: y = 6x o y = 3x?",
+     "Le rette con pendenza 4 e 4 sono?",
+     "Se due rette hanno pendenze 2 e 7, si?",
+     "La retta y = −2x è?",
+     "Confronto y = 7x e y = 2x: quale è più grande?"
+    ],
+    "steps": [
+     "Confrontiamo le pendenze.",
+     "Riconosciamo le rette parallele.",
+     "Interpretiamo la crescita delle funzioni."
+    ],
+    "answers": [
+     "6x",
+     "parallele",
+     "si intersecano",
+     "discendente",
+     "7x"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l13": {
+   "it": {
+    "title": "Piano cartesiano e punti",
+    "theory": "Si studiano il piano cartesiano e le coppie ordinate. Si leggono le coordinate dei punti, si tracciano i punti nel piano e si riconoscono le quattro quadranti.",
+    "sample": "Il punto (3, 2) è nel primo quadrante.",
+    "worked": "Marciamo il punto con ascissa 3 sulla esse x e ordinata 2 sulla esse y. L’incontro è (3,2), nel primo quadrante. I punti con ascissa negativa sono a sinistra, ordinata negativa in basso.",
+    "exercises": [
+     "Il punto (3, 2) è in quale quadrante?",
+     "Il punto (−3, 2) è in quale quadrante?",
+     "Il punto (−3, −2) è in quale quadrante?",
+     "Il punto (3, −2) è in quale quadrante?",
+     "Quale è l’ascissa del punto (4, 7)?"
+    ],
+    "test": [
+     "Il punto (2, 3) è in quale quadrante?",
+     "Il punto (−2, 3) è in quale quadrante?",
+     "Il punto (−2, −3) è in quale quadrante?",
+     "Il punto (2, −3) è in quale quadrante?",
+     "Quale è l’ordinata del punto (5, 8)?"
+    ],
+    "steps": [
+     "Riconosciamo i quadranti.",
+     "Leggo le coordinate dei punti.",
+     "Verifichiamo il segno delle coordinate."
+    ],
+    "answers": [
+     "primo",
+     "secondo",
+     "terzo",
+     "quarto",
+     "8"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l14": {
+   "it": {
+    "title": "Distanze e punti nel piano",
+    "theory": "Si calcolano le distanze tra punti sul piano. La distanza orizzontale è la differenza delle ascisse, quella verticale la differenza delle ordinate.",
+    "sample": "Distanza tra (2,3) e (5,3): 5 − 2 = 3.",
+    "worked": "I due punti hanno la stessa ordinata 3, la distanza è orizzontale: 5 − 2 = 3. Se hanno la stessa ascissa, la distanza è verticale: differenza delle ordinate.",
+    "exercises": [
+     "Quanto è la distanza tra (2,3) e (5,3)?",
+     "Quanto è la distanza tra (4,2) e (4,7)?",
+     "Quale è la distanza verticale tra (1,3) e (1,8)?",
+     "Quanto è la distanza tra (0,0) e (3,0)?",
+     "Quale è la distanza orizzontale tra (2,4) e (7,4)?"
+    ],
+    "test": [
+     "Quanto è la distanza tra (1,3) e (6,3)?",
+     "Quanto è la distanza tra (3,2) e (3,8)?",
+     "Quale è la distanza verticale tra (2,1) e (2,9)?",
+     "Quanto è la distanza tra (0,0) e (5,0)?",
+     "Quale è la distanza orizzontale tra (1,5) e (8,5)?"
+    ],
+    "steps": [
+     "Leggo le coordinate dei due punti.",
+     "Calcoliamo la differenza.",
+     "Verifichiamo se è orizzontale o verticale."
+    ],
+    "answers": [
+     "5",
+     "6",
+     "8",
+     "5",
+     "7"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l15": {
+   "it": {
+    "title": "Trasformazioni: traslazione",
+    "theory": "Si studiano le trasformazioni del piano: traslazione, rotazione, simmetria. La traslazione sposta ogni punto di un vettore uguale, mantiene le distanze e le forme.",
+    "sample": "Traslazione di vettore (2,3): il punto (1,1) va in (3,4).",
+    "worked": "Applichiamo la traslazione: a ogni punto aggiungiamo 2 all’ascissa e 3 all’ordinata. (1,1) diventa (1+2, 1+3) = (3,4). La forma non cambia.",
+    "exercises": [
+     "Dopo una traslazione di (2,3), dove va il punto (1,1)?",
+     "Dopo una traslazione di (3,1), dove va il punto (2,2)?",
+     "Una traslazione modifica le distanze?",
+     "Dopo una traslazione di (−1,2), dove va (3,4)?",
+     "Una traslazione di vettore (0,0) fa cosa?"
+    ],
+    "test": [
+     "Dopo una traslazione di (4,1), dove va il punto (1,2)?",
+     "Dopo una traslazione di (2,3), dove va il punto (0,0)?",
+     "Una traslazione modifica le forme?",
+     "Dopo una traslazione di (1,−1), dove va (2,5)?",
+     "Una traslazione di vettore nullo fa?"
+    ],
+    "steps": [
+     "Aggiungiamo il vettore alle coordinate.",
+     "Verifichiamo che la forma è invariante.",
+     "Riconosciamo la traslazione."
+    ],
+    "answers": [
+     "(5,3)",
+     "(2,3)",
+     "no",
+     "(3,4)",
+     "nulla"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l16": {
+   "it": {
+    "title": "Simmetrie nel piano cartesiano",
+    "theory": "Si studiano le simmetrie nel piano cartesiano: rispetto agli assi, rispetto all’origine. La simmetria rispetto all’asse x cambia il segno della ordinata.",
+    "sample": "Simmetria di (2,3) rispetto all’asse x: (2,−3).",
+    "worked": "La simmetria rispetto all’asse x ribalta il punto in basso: l’ascissa resta 2, l’ordinata diventa −3. La simmetria rispetto all’asse y cambia il segno dell’ascissa.",
+    "exercises": [
+     "Qual è la simmetria di (2,3) rispetto all’asse x?",
+     "Qual è la simmetria di (2,3) rispetto all’asse y?",
+     "Qual è la simmetria di (2,3) rispetto all’origine?",
+     "La simmetria rispetto all’asse x cambia cosa?",
+     "La simmetria rispetto all’origine cambia?"
+    ],
+    "test": [
+     "Qual è la simmetria di (3,4) rispetto all’asse x?",
+     "Qual è la simmetria di (3,4) rispetto all’asse y?",
+     "Qual è la simmetria di (3,4) rispetto all’origine?",
+     "La simmetria rispetto all’asse y varia cosa?",
+     "La simmetria rispetto all’origine varia?"
+    ],
+    "steps": [
+     "Riconosciamo la simmetria rispetto agli assi.",
+     "Cambiamo il segno delle coordinate.",
+     "Verifichiamo la posizione del punto."
+    ],
+    "answers": [
+     "(3,-4)",
+     "(-3,4)",
+     "(-3,-4)",
+     "l’ascissa",
+     "entrambe le coordinate"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l17": {
+   "it": {
+    "title": "Rotazioni nel piano",
+    "theory": "Si studiano le rotazioni nel piano cartesiano. Una rotazione di 90° o 180° attorno all’origine muove i punti in modo prevedibile.",
+    "sample": "Rotazione di 90° dell’origine: (1,0) va in (0,1).",
+    "worked": "Ruotiamo il punto (1,0) di 90° in senso antiorario attorno all’origine: va in (0,1). Una rotazione di 180° di (2,3) fa (−2,−3).",
+    "exercises": [
+     "Quale punto ottiene unendo (1,0) di 90° antiorario?",
+     "Rotazione di 180° di (2,3): dove va?",
+     "Rotazione di 180° di (−1,4): dove va?",
+     "Rotazione di 90° antiorario di (0,2): dove va?",
+     "Una rotazione di 360° fa?"
+    ],
+    "test": [
+     "Quale punto ottiene unendo (0,1) di 90° antiorario?",
+     "Rotazione di 180° di (3,−2): dove va?",
+     "Rotazione di 180° di (−4,1): dove va?",
+     "Rotazione di 90° antiorario di (−1,0): dove va?",
+     "Una rotazione completa di 360° fa?"
+    ],
+    "steps": [
+     "Applichiamo la rotazione di 90° o 180°.",
+     "Cambiamo segno e posizioni.",
+     "Verifichiamo il movimento del punto."
+    ],
+    "answers": [
+     "(-1,0)",
+     "(-3,2)",
+     "(4,-1)",
+     "(0,-1)",
+     "nulla"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l18": {
+   "it": {
+    "title": "Vettori nel piano",
+    "theory": "Si studiano i vettori nel piano cartesiano. Un vettore ha origine e deviazione, si rappresenta con una freccia. Si sommano vettori e si calcolano componenti.",
+    "sample": "Il vettore da (1,2) a (4,5) ha componente (3,3).",
+    "worked": "Calcoliamo le componenti: 4 − 1 = 3 per l’ascissa, 5 − 2 = 3 per l’ordinata. Il vettore è (3,3). La somma di due vettori si fa sommando le componenti.",
+    "exercises": [
+     "Quale è il vettore da (1,2) a (4,5)?",
+     "Quale è il vettore da (2,3) a (5,7)?",
+     "Quale è il vettore da (0,0) a (3,4)?",
+     "La somma di (2,1) e (1,3) è?",
+     "Il vettore da (3,1) a (3,6) è?"
+    ],
+    "test": [
+     "Quale è il vettore da (1,1) a (4,5)?",
+     "Quale è il vettore da (2,2) a (6,7)?",
+     "Quale è il vettore da (0,0) a (2,3)?",
+     "La somma di (3,2) e (2,1) è?",
+     "Il vettore da (4,1) a (4,8) è?"
+    ],
+    "steps": [
+     "Calcoliamo le differenze delle coordinate.",
+     "Sommiamo le componenti dei vettori.",
+     "Verifichiamo origine e deviazione."
+    ],
+    "answers": [
+     "(3,4)",
+     "(4,5)",
+     "(2,3)",
+     "(5,3)",
+     "(0,7)"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l19": {
+   "it": {
+    "title": "Distribuzioni e loro analisi",
+    "theory": "Si analizzano le distribuzioni di dati. Si ordinano i dati, si calcolano le misure descrittive e si interpretano le caratteristiche principali.",
+    "sample": "Dati 1, 3, 3, 5, 7: media 3,8, mediana 3, modo 3.",
+    "worked": "Sommiamo 1+3+3+5+7 = 19, media 19÷5 = 3,8. Ordinando i dati 1, 3, 3, 5, 7 la mediana è 3, il modo è 3.",
+    "exercises": [
+     "Calcola la media di 1, 3, 3, 5, 7.",
+     "Qual è il modo dei dati 1, 3, 3, 5, 7?",
+     "Qual è la mediana dei dati 1, 3, 3, 5, 7?",
+     "Qual è il range dei dati 1, 3, 3, 5, 7?",
+     "Calcola la media di 2, 4, 6, 8."
+    ],
+    "test": [
+     "Calcola la media di 2, 4, 4, 8, 10.",
+     "Qual è il modo dei dati 2, 4, 4, 8, 10?",
+     "Qual è la mediana dei dati 2, 4, 4, 8, 10?",
+     "Qual è il range dei dati 2, 4, 4, 8, 10?",
+     "Calcola la media di 3, 5, 7, 9."
+    ],
+    "steps": [
+     "Sommiamo i dati per la media.",
+     "Troviamo il valore più frequente.",
+     "Ordinaiamo i dati per la mediana."
+    ],
+    "answers": [
+     "5,6",
+     "4",
+     "4",
+     "8",
+     "6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l20": {
+   "it": {
+    "title": "Probabilità e eventi",
+    "theory": "Si calcolano probabilità di eventi. Si usano i casi favorevoli e i casi possibili, si classificano eventi certi, possibili e impossibili.",
+    "sample": "Due dadi: 36 casi, probabilità di doppio 6 è 1/36.",
+    "worked": "Lancio due dadi: 6 × 6 = 36 casi possibili. Solo un caso ha doppio 6: probabilità 1/36. Un evento certo ha probabilità 1, impossibile 0.",
+    "exercises": [
+     "Quanti casi possibili in un lancio di due dadi?",
+     "Qual è la probabilità di doppio 6 con due dadi?",
+     "Un evento certo ha probabilità?",
+     "Un evento impossibile ha probabilità?",
+     "Qual è la probabilità di 6 con un dado?"
+    ],
+    "test": [
+     "Quanti esiti possibili in un lancio di due dadi?",
+     "Qual è la probabilità di doppio 3 con due dadi?",
+     "Un evento certo ha quale probabilità?",
+     "Un evento impossibile ha quale probabilità?",
+     "Qual è la probabilità di 4 con un dado?"
+    ],
+    "steps": [
+     "Conteggio casi possibili.",
+     "Conteggio casi favorevoli.",
+     "Classifichiamo l’evento."
+    ],
+    "answers": [
+     "36",
+     "1/36",
+     "1",
+     "0",
+     "1/6"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l21": {
+   "it": {
+    "title": "Eventi indipendenti e condizionati",
+    "theory": "Si studiano gli eventi indipendenti e le probabilità condizionate. Due eventi indipendenti: il verificarsi di uno non influenza l’altro. Si calcola la probabilità congiunta.",
+    "sample": "Moneta e dado indipendenti: P(testa e 3) = 1/2 × 1/6 = 1/12.",
+    "worked": "Moneta e dado sono indipendenti: P(testa) = 1/2, P(3) = 1/6. La probabilità congiunta è 1/2 × 1/6 = 1/12.",
+    "exercises": [
+     "Se due eventi sono indipendenti, la probabilità congiunta è?",
+     "Qual è la probabilità di testa e 3 con moneta e dado?",
+     "Se P(A)=1/2 e P(B)=1/3 e indipendenti, la congiunta è?",
+     "Due eventi indipendenti: il verificarsi di uno influenza?",
+     "Se P(A)=1 e P(B)=1/2, la congiunta è?"
+    ],
+    "test": [
+     "Come si calcola la probabilità congiunta di eventi indipendenti?",
+     "Qual è la probabilità di croce e 4 con moneta e dado?",
+     "Se P(A)=1/2 e P(B)=1/4 e indipendenti, la congiunta è?",
+     "Due eventi indipendenti: il verificarsi di uno influenza l’altro?",
+     "Se P(A)=1 e P(B)=1/3, la congiunta è?"
+    ],
+    "steps": [
+     "Moltiplichiamo le probabilità.",
+     "Verifichiamo l’indipendenza.",
+     "Classifichiamo gli eventi."
+    ],
+    "answers": [
+     "il prodotto",
+     "1/12",
+     "1/8",
+     "nulla",
+     "1/3"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l22": {
+   "it": {
+    "title": "Frequenze e percentuali",
+    "theory": "Si calcolano le frequenze relative e le percentuali. La frequenza relativa è il rapporto fra frequenza e totale, la percentuale è la frequenza relativa per cento.",
+    "sample": "30 dati su 150: frequenza relativa 0,2, percentuale 20%.",
+    "worked": "Calcoliamo: 30 ÷ 150 = 0,2. Percentuale: 0,2 × 100 = 20%. Si convertono le frequenze in percentuali per confrontare le classi.",
+    "exercises": [
+     "Calcola la frequenza relativa di 30 dati su 150.",
+     "Quanto è il 20% di 80?",
+     "Una classe ha 24 dati su 96: frequenza relativa?",
+     "Quanto è la percentuale di 40 dati su 200?",
+     "Una frequenza relativa 0,35 è quale percentuale?"
+    ],
+    "test": [
+     "Calcola la frequenza relativa di 20 dati su 100.",
+     "Quanto è il 30% di 70?",
+     "Una classe ha 18 dati su 60: frequenza relativa?",
+     "Quanto è la percentuale di 50 dati su 250?",
+     "Una frequenza relativa 0,45 è quale percentuale?"
+    ],
+    "steps": [
+     "Dividiamo la frequenza per il totale.",
+     "Moltiplichiamo per 100 per la percentuale.",
+     "Convertiamo frequenza in percentuale."
+    ],
+    "answers": [
+     "0,2",
+     "21",
+     "3/10",
+     "20%",
+     "45%"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l23": {
+   "it": {
+    "title": "Problemi statistici",
+    "theory": "Si risolve problemi che usano misure descrittive e probabilità. Si legge la situazione, si individuano i dati, si esegue il calcolo e si controlla.",
+    "sample": "Cinque voti 6, 7, 8, 8, 9: media 7,6, mediana 8.",
+    "worked": "Sommiamo 6+7+8+8+9 = 38, media 38÷5 = 7,6. Ordinando i dati la mediana è 8. Il range è 9 − 6 = 3.",
+    "exercises": [
+     "Calcola la media di 6, 7, 8, 8, 9.",
+     "Qual è la mediana dei voti 6, 7, 8, 8, 9?",
+     "Qual è il range dei voti 6, 7, 8, 8, 9?",
+     "Qual è la probabilità di testa con un lancio?",
+     "Calcola la media di 4, 6, 8, 10."
+    ],
+    "test": [
+     "Calcola la media di 5, 7, 7, 9, 11.",
+     "Qual è la mediana dei voti 5, 7, 7, 9, 11?",
+     "Qual è il range dei voti 5, 7, 7, 9, 11?",
+     "Qual è la probabilità di estrarre 6 con un dado?",
+     "Calcola la media di 3, 6, 9, 12."
+    ],
+    "steps": [
+     "Sommiamo e dividiamo per la media.",
+     "Ordinaiamo i dati per la mediana.",
+     "Calcoliamo max − min per il range."
+    ],
+    "answers": [
+     "7,6",
+     "7",
+     "6",
+     "1/6",
+     "7,5"
+    ]
+   }
+  },
+  "eu-year-it-medium-s2-l24": {
+   "it": {
+    "title": "Interpretazione di grafici statistici",
+    "theory": "Si interpretano i grafici statistici: istogrammi, diagrammi a barre, a settore. Si ricavano informazioni, si confrontano e si esprimono giudizi.",
+    "sample": "Da un diagramma a settore si ricava la percentuale di ogni categoria.",
+    "worked": "Leggo il diagramma a settore: l’ampiezza di ogni settore è proporzionale alla frequenza. Dalla somma delle frequenze si ricava il totale e le percentuali.",
+    "exercises": [
+     "Da un diagramma a settore si ricava cosa?",
+     "L’ampiezza di un settore è proporzionale a?",
+     "Da un istogramma si legge l’altezza come?",
+     "Si interpretano i grafici statistici per deciding?",
+     "Il settore più grande indica?"
+    ],
+    "test": [
+     "Cosa si ricava da un diagramma a settore?",
+     "L’ampiezza di un settore risulta proporzionale a?",
+     "Cosa si legge da un istogramma?",
+     "Si interpretano i grafici statistici per?",
+     "Cosa indica il settore più grande?"
+    ],
+    "steps": [
+     "Leggo le percentuali dei settori.",
+     "Verifichiamo la proporzionalità.",
+     "Interpretiamo i dati e confrontiamo."
+    ],
+    "answers": [
+     "le percentuali",
+     "la frequenza",
+     "la frequenza",
+     "decidere",
+     "la categoria con più dati"
+    ]
+   }
+  }
+ }
+}

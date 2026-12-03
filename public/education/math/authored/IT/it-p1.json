@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "IT",
+ "stage": "beginner",
+ "grade": "P1",
+ "version": "60275ed3bcb34b879bbb0fd17d1cde1c48723fbcc704f068a713ebe72471a10b",
+ "source": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00021&atto.dataPubblicazioneGazzetta=2026-01-27",
+ "sourceTitle": "Indicazioni nazionali per il primo ciclo d’istruzione (D.M. 221/2025, GU 27 gennaio 2026, classe prima della scuola primaria) e Indicazioni previgenti (DM 254/2012): numeri ed operazioni, spazio e forme, confronti e misure",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "it",
+ "labels": [
+  "Attività originale · Italia · Matematica · Classe prima primaria",
+  "Impariamo",
+  "Esempio originale",
+  "Spiegazione",
+  "Esercizi",
+  "Verifica",
+  "Attività originali secondo le Indicazioni nazionali, non una prova ufficiale né un testo copiato da un libro.",
+  "Se non hai capito: passo dopo passo",
+  "Soluzioni (controlla solo dopo aver finito)"
+ ],
+ "units": [
+  {
+   "title": "Numeri e prime operazioni",
+   "keys": [
+    "eu-year-it-beginner-p1-l01",
+    "eu-year-it-beginner-p1-l02",
+    "eu-year-it-beginner-p1-l03",
+    "eu-year-it-beginner-p1-l04",
+    "eu-year-it-beginner-p1-l05",
+    "eu-year-it-beginner-p1-l06"
+   ]
+  },
+  {
+   "title": "Spazio e forme",
+   "keys": [
+    "eu-year-it-beginner-p1-l07",
+    "eu-year-it-beginner-p1-l08",
+    "eu-year-it-beginner-p1-l09",
+    "eu-year-it-beginner-p1-l10",
+    "eu-year-it-beginner-p1-l11"
+   ]
+  },
+  {
+   "title": "Confronti e misure",
+   "keys": [
+    "eu-year-it-beginner-p1-l12",
+    "eu-year-it-beginner-p1-l13",
+    "eu-year-it-beginner-p1-l14",
+    "eu-year-it-beginner-p1-l15",
+    "eu-year-it-beginner-p1-l16"
+   ]
+  },
+  {
+   "title": "Ciò che componiamo, misuriamo e ordina",
+   "keys": [
+    "eu-year-it-beginner-p1-l17",
+    "eu-year-it-beginner-p1-l18",
+    "eu-year-it-beginner-p1-l19",
+    "eu-year-it-beginner-p1-l20",
+    "eu-year-it-beginner-p1-l21",
+    "eu-year-it-beginner-p1-l22",
+    "eu-year-it-beginner-p1-l23",
+    "eu-year-it-beginner-p1-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-it-beginner-p1-l01": {
+   "it": {
+    "title": "Contar gli oggetti",
+    "theory": "Per contar gli oggetti si associa a ciascun oggetto un numero, partendo da 1 e senza saltare neppure un oggetto. Il numero finale dice quanti oggetti ci sono in tutto. Si controlla contando di nuovo in modo diverso.",
+    "sample": "Tre palle: ● ● ● si contano dicendo uno, due, tre.",
+    "worked": "Posiamo tre palle. Tocciamola una per una dicendo 1, 2, 3: il numero detto per la última è il totale, tre. Ricontiamo a sinistra per controllare: 1, 2, 3.",
+    "exercises": [
+     "Conta gli oggetti in questo insieme: ■ ■ ■ ■ ■.",
+     "Quanti oggetti ci sono in ● ● ●?",
+     "Scrivi il numero del totali di 2 ◆ e 1 ◆.",
+     "Dicendo 1,2,3,4,5 ho contato quanti oggetti?",
+     "Quale numero si dice per la quinta palla?"
+    ],
+    "test": [
+     "Quanti oggetti ci sono in ■ ■ ■ ■?",
+     "Se conto 1,2,3, quanti oggetti ho?",
+     "Quale numero si dice per la seconda palla?",
+     "Il numero 4 indica che ho contato quanti oggetti?",
+     "Devo saltare un oggetto per contare?"
+    ],
+    "steps": [
+     "Contano gli oggetti uno per uno.",
+     "Il numero finali è il totale.",
+     "Ricontano per verificare."
+    ],
+    "answers": [
+     "5",
+     "3",
+     "3",
+     "5",
+     "il quinto"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l02": {
+   "it": {
+    "title": "Cambiare l’ordinamento non cambia il numero",
+    "theory": "Il numero di oggetti non cambia quando si cambia ordinamento, la forma o la posizione. Un numero si scrive sempre allo stesso modo, seppelli su uno, due, tre…",
+    "sample": "Tre palline disposte in cerchio: contando in senso orario o antiorario si ottiene sempre tre.",
+    "worked": "Contempliamo tre palline in cerchio. Conta in senso orario: 1, 2, 3. Conta in senso antiorario: 1, 2, 3. Il totale resta tre, non muta l’ordinamento.",
+    "exercises": [
+     "Un bambino ha tre uccellini disposti in fila. Quanti uccellini ha?",
+     "Stessa immagine ma gli uccellini sono disposti in cerchio. Quanti sono?",
+     "Quattro quadrati disposti in una colonna. Quanti quadrati?",
+     "Gli stessi quattro quadrati disposti in asta. Quanti?",
+     "Cambiano il numero se ribasso gli oggetti?"
+    ],
+    "test": [
+     "Quanti uccellini ha in fila?",
+     "Quanti uccellini ha in cerchio?",
+     "Quattro quadrati in colonna: quanti?",
+     "Quattro quadrati in asta: quanti?",
+     "Cambia il numero?"
+    ],
+    "steps": [
+     "Ricorda: il numero non muta.",
+     "Poi: Conta di nuovo.",
+     "Conferma con un nuovo conto."
+    ],
+    "answers": [
+     "3",
+     "3",
+     "4",
+     "4",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l03": {
+   "it": {
+    "title": "Comparare due gruppi",
+    "theory": "Per confrontare due gruppi si contano gli oggetti di entrambi. Se il numero finale di un gruppo è più grande, quel gruppo ha più oggetti; se è più piccolo, ne ha meno; se è uguale, il numero è uguale.",
+    "sample": "Gruppo A: ● ● ● (tre); Gruppo B: ● ● (due). A ha più oggetti di B.",
+    "worked": "Contiamo A: 1, 2, 3. Contiamo B: 1, 2. Tre è più grande di due, quindi A ha più oggetti. Verifichiamo incrociando: un oggetto di A con uno di B, e un altro: B finisce prima.",
+    "exercises": [
+     "Confronta due gruppi: ■ ■ ■ ■ e ■ ■. Quale ha più oggetti?",
+     "Quale gruppo ha meno oggetti?",
+     "Due gruppi hanno ciascuno 5 simboli: come si confrontano?",
+     "Un gruppo ha 2 simboli, l’altro 6. Quale ha più?",
+     "Confronta ■ ■ ■ e ■ ■ ■."
+    ],
+    "test": [
+     "Quale gruppo ha più oggetti: 4 e 2?",
+     "Quale ha meno: 3 e 5?",
+     "Due gruppi da 5 simboli: confronta",
+     "Quale ha più: 2 e 6?",
+     "Confronta 3 e 3."
+    ],
+    "steps": [
+     "Conto ciascun gruppo.",
+     "Confronto i numeri finali.",
+     "Vendo se finiscono insieme o prima."
+    ],
+    "answers": [
+     "Il primo",
+     "il secondo",
+     "uguali",
+     "il secondo",
+     "uguali"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l04": {
+   "it": {
+    "title": "La somma di due gruppi",
+    "theory": "Quando si uniscano due gruppi, il numero totale è la somma dei due numeri. Per calcolare la somma si parte dal primo numero e contiamo avanti, partendo dal successivo del secondo.",
+    "sample": "2 fiori e 3 fiori: 2+3, si parte da 2 e conta tre più: 3, 4, 5. Il totale è 5.",
+    "worked": "Posiamo 2 fiori. Partiamo da 2 e contammo tre di più: 3, 4, 5. Il totale è cinque. Verifica: contando tutti: 1, 2, 3, 4, 5.",
+    "exercises": [
+     "Calcia 2 ■ e 3 ■: quanti ■ in totale?",
+     "4 ● e 1 ●: quanti ● in totale?",
+     "1 ◆ e 4 ◆: qual è il totale?",
+     "Quanto è 2+3?",
+     "Quanto è 3+1?"
+    ],
+    "test": [
+     "Quanto fa 2 più 2?",
+     "Quanto fa 3 più 2?",
+     "Quanto fa 2 più 4?",
+     "Quanto fa 1 più 4?",
+     "Quanto fa 1 più 3?"
+    ],
+    "steps": [
+     "Prima: Parto da un numero.",
+     "Poi: Conto in avanti.",
+     "Controllo contando tutto."
+    ],
+    "answers": [
+     "5",
+     "5",
+     "5",
+     "5",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l05": {
+   "it": {
+    "title": "La differenza di due gruppi",
+    "theory": "Quando si ha un gruppo e ne si tolgono un po’, il numero che resta è la differenza. Si conta il numero di oggetti tolti (o si partono da un numero e si vanno indietro).",
+    "sample": "5 ■, ne toliamo 2: restano 3 ■. La differenza è 3.",
+    "worked": "Parti da 5 ■. Ne togli 2: ne restano 3. La differenza tra 5 e 2 è 3, che si ottiene contando gli oggetti rimasti.",
+    "exercises": [
+     "Ho 5 ■ e ne tolgo 2. Quanti ■ restano?",
+     "7 ● ne tolgo 3. Quanti ● restano?",
+     "6 ◆ ne tolgo 4. Quanti ◆ restano?",
+     "Quanto è 5 meno 2?",
+     "Quanto è 4 meno 1?"
+    ],
+    "test": [
+     "5 meno 2 = ?",
+     "6 meno 3 = ?",
+     "7 meno 1 = ?",
+     "3 meno 2 = ?",
+     "8 meno 4 = ?"
+    ],
+    "steps": [
+     "Togliamo gli oggetti.",
+     "Conto quelli rimasti.",
+     "Parto dal numero e vado indietro."
+    ],
+    "answers": [
+     "3",
+     "3",
+     "3",
+     "3",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l06": {
+   "it": {
+    "title": "Numeri da uno a dieci",
+    "theory": "Si leggono e si scrivon numeri da 1 a 10 in ordine crescente. Si sa che 1 è il primo, 2 è il secondo, fino a 10. Si esegue il conto in avanti e indietro da 1 a 10.",
+    "sample": "Conto in avanti: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Indietro: 10, 9, 8, …, 1.",
+    "worked": "Si scrive la fila dei numeri da 1 a 10. Si parte da 1 e si aggiungono i successivi; si parte da 10 e si tolgono. Il penultimo è 9.",
+    "exercises": [
+     "Scrivi i numeri da 1 a 5 in ordine.",
+     "Quale numero precede il 7?",
+     "Quale numero segue il 4?",
+     "Scrivi i numeri da 6 a 9.",
+     "Quale è il primo numero?"
+    ],
+    "test": [
+     "Quanti è il numero che segue 2?",
+     "Quale numero precede 10?",
+     "Quale numero segue 6?",
+     "Quale è il quinto numero da 1?",
+     "Quale numero precede 5?"
+    ],
+    "steps": [
+     "Scrivo in ordine crescente.",
+     "Cerco il predecessore.",
+     "Cerco il successore."
+    ],
+    "answers": [
+     "3",
+     "9",
+     "7",
+     "5",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l07": {
+   "it": {
+    "title": "Il cerchio e la sfera",
+    "theory": "Il cerchio è una figura piana senza vertici, formata da un arco che si chiude. La sfera è il solido rotondo. Si riconoscono guardando le figure: un cerchio ha un bordo curvo tutto uguale.",
+    "sample": "Un cerchio si disegnar con un compasso: un punto fisso e uno che gira.",
+    "worked": "Posiziono il compasso sul foglio. Un punta resta ferma (centro), l’altra gira: nasce il cerchio. La sfera è la versione rotonde in 3D.",
+    "exercises": [
+     "Quale è la figura con un bordo curvo e senza vertici?",
+     "Il solido rotondo come una palla è la…",
+     "Distingui cerchio da quadrato.",
+     "Il quadrato ha vertici?",
+     "Quanti vertici ha il cerchio?"
+    ],
+    "test": [
+     "Che figura ha il bordo tutto curvo?",
+     "Una palla è una…",
+     "Quanti vertici ha un quadrato?",
+     "Il cerchio ha vertici?",
+     "Quanti vertici ha un triangolo?"
+    ],
+    "steps": [
+     "Prima: Osservo il bordo.",
+     "Poi: Segno i vertici.",
+     "Infine: Confronto figure."
+    ],
+    "answers": [
+     "il cerchio",
+     "sfera",
+     "sì",
+     "4",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l08": {
+   "it": {
+    "title": "Il quadrato",
+    "theory": "Il quadrato è una figura piana con 4 vertici, 4 lati tutti uguali e 4 angoli uguali. Ha due diagonali. Si riconosce: lati e angoli uguali, vertici opposti allineati.",
+    "sample": "Un quadrato ha lati tutti uguali: un lato uguale a tutti gli altri.",
+    "worked": "Misuriamo i lati: sono tutti uguali, e ogni angolo è diritto. Il quadrato ha 4 vertici e 4 lati congruenti, simile al rettangolo ma con lati tutti pari.",
+    "exercises": [
+     "Quanti lati ha un quadrato?",
+     "Quanti vertici ha?",
+     "I lati del quadrato sono…",
+     "Quanti angoli diritti ha?",
+     "Il quadrato ha lati tutti…"
+    ],
+    "test": [
+     "Quanti lati ha il quadrato?",
+     "Quanti vertici ha il quadrato?",
+     "I lati del quadrato sono…?",
+     "Quanti angoli diritti ha il quadrato?",
+     "Il quadrato ha cinque lati?"
+    ],
+    "steps": [
+     "Prima: Conto i lati.",
+     "Verifico l’uguaglianza.",
+     "Conto vertici e angoli."
+    ],
+    "answers": [
+     "4",
+     "4",
+     "uguali",
+     "4",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l09": {
+   "it": {
+    "title": "Il triangolo",
+    "theory": "Il triangolo è una figura piana con 3 vertici e 3 lati. Può essere equilatero (lati tutti uguali), isoscele (due lati uguali) o scaleno (lati tutti diversi).",
+    "sample": "Un triangolo equilatero ha tre lati uguali.",
+    "worked": "Misuriamo i lati di un triangolo: tre lati uguali. Se due sono uguali e uno diverso è isoscele; se tutti sono diversi è scaleno. Ha sempre tre vertici.",
+    "exercises": [
+     "Quanti lati ha un triangolo?",
+     "Un triangolo con tre lati uguali è…",
+     "Un triangolo con due lati uguali è…",
+     "Il triangolo ha quanti vertici?",
+     "Se tutti i lati sono diversi il triangolo è…"
+    ],
+    "test": [
+     "Quanti lati ha il triangolo?",
+     "Quanti vertici ha il triangolo?",
+     "Un triangolo con tre lati uguali è…?",
+     "Un triangolo con due lati uguali è…?",
+     "Il triangolo ha quattro lati?"
+    ],
+    "steps": [
+     "Prima: Conto i lati.",
+     "Poi: Misuro e confronto.",
+     "Classifico per lati."
+    ],
+    "answers": [
+     "3",
+     "3",
+     "equilatero",
+     "isoscele",
+     "no"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l10": {
+   "it": {
+    "title": "Alto e basso, lontano e vicino",
+    "theory": "Si descrive la posizione usando parole come alto, basso, sopra, sotto, a sinistra, a destra, vicino, lontano. Per confrontare due oggetti si guardi la loro posizione.",
+    "sample": "Un uccello è sopra il nido; il nido è sotto l’uccello. La casa è lontana, la strada è vicina.",
+    "worked": "Guardo la figura: l’uccello è in alto, il nido in basso. Il nido è sotto l’uccello. Confronto due oggetti: chi è più in alto, chi è più in basso, chi è più vicino.",
+    "exercises": [
+     "In una figura, l’uccello sta… al nido.",
+     "Il nido sta… l’uccello.",
+     "L’oggetto più in alto è…",
+     "L’oggetto più in basso è…",
+     "Due oggetti: chi è più vicino?"
+    ],
+    "test": [
+     "L’uccello sta… il nido?",
+     "Il nido sta… l’uccello?",
+     "Dove sta l’uccello?",
+     "Dove sta il nido?",
+     "Due oggetti vicini e distanti: il vicino è…"
+    ],
+    "steps": [
+     "Guardo la posizione di ciascun oggetto.",
+     "Confronto i due oggetti.",
+     "Dico chi è più alto, basso o vicino."
+    ],
+    "answers": [
+     "sopra",
+     "sotto",
+     "in alto",
+     "in basso",
+     "vicino"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l11": {
+   "it": {
+    "title": "Distinguiamo figure piane e solidi",
+    "theory": "Le figure piane sono quelle che si stan su un foglio: cerchio, quadrato, triangolo, rettangolo. I solidi occupano uno spazio in tre dimensioni: sfera, cubo, cuboide, piramide. Si distingue una figura piana da un solido.",
+    "sample": "Un cubo è un solido con 6 facce quadrate.",
+    "worked": "Guardo la figura: un cubo ha sei facce, occupa volume. Il quadrato è una figura piana che occupa solo l’area. Il cubo è il solido corrispondente al quadrato.",
+    "exercises": [
+     "Il quadrato è una figura… o un solido?",
+     "Il cubo è un… o una figura piana?",
+     "La sfera è una… o una figura piana?",
+     "Il triangolo è una… o un solido?",
+     "Il cuboide ha… dimensioni?"
+    ],
+    "test": [
+     "Il quadrato è una…?",
+     "Il cubo è un…?",
+     "La sfera è una…?",
+     "Il triangolo è una…?",
+     "Il cubo ha tre dimensioni?"
+    ],
+    "steps": [
+     "Vedo se occupa un piano o uno spazio.",
+     "Poi: Conto le facce.",
+     "Distigno piana e solido."
+    ],
+    "answers": [
+     "solido",
+     "solido",
+     "piana",
+     "piana",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l12": {
+   "it": {
+    "title": "Confrontiamo lunghezze con lo stesso orientamento",
+    "theory": "Per confrontare due lunghezze si allineano i due oggetti a un capo. L’oggetto che si estende di più in avanti è più lungo. Non si giudica a occhio, si accerta con l’allineamento.",
+    "sample": "Due bastoncini: allineati a sinistra, quello di destra va più avanti, è più lungo.",
+    "worked": "Posiziono i due bastoncini a sinistra dello foglio. Il bastoncino di destra si estende più in alto: è più lungo. Allinea sempre al capo.",
+    "exercises": [
+     "Due bastoncini allineati a sinistra, il secondo va oltre. Quale è più lungo?",
+     "Due bastoncini allineati a destra, il primo si estende più in alto. Quale è più lungo?",
+     "Si allineano due fiori. Qual è il più lungo?",
+     "Se un oggetto si estende più in alto, è…",
+     "Come si confronta due lunghezze?"
+    ],
+    "test": [
+     "Quale bastoncino è più lungo?",
+     "Quale è più lungo se va oltre?",
+     "Come si confronta una lunghezza?",
+     "Se va più in alto, è più…",
+     "Si allinea a che capo?"
+    ],
+    "steps": [
+     "Prima: Aliline a un capo.",
+     "Poi: Vedo dove si ferma.",
+     "Confronto le estremi."
+    ],
+    "answers": [
+     "il secondo",
+     "il primo",
+     "il primo",
+     "lungo",
+     "a un capo"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l13": {
+   "it": {
+    "title": "Ciò che si vede non basta: si misura",
+    "theory": "Per avere una misura accurata si usa una unità: il centimetro, il centimetro di un righello, la passo, la mano. Si medita misurando con la stessa unità e si confrontano le misure.",
+    "sample": "Un libro ha 4 ciocchi di righello; misurando con lo stesso righello si ottiene un numero.",
+    "worked": "Misuriamo il libro con il righello: 4 segni su righello uguali corrispondono a 4 centimetri. Usa la stessa unità per tutti gli oggetti e si confrontano i numeri.",
+    "exercises": [
+     "Se un libro copre 4 centimetri di righello, quanto misura?",
+     "Due oggetti: uno 3 cm, l’altro 5 cm. Quale è più lungo?",
+     "Si misura con due unità diverse: si può confrontare?",
+     "Un lapis copre 2 cm. Quanto misura?",
+     "Per confrontare misure, bisogna usare…"
+    ],
+    "test": [
+     "Il libro misura quanti cm?",
+     "Quale è più lungo: 3 o 5 cm?",
+     "Si può confrontare misure con unità diverse?",
+     "Il lapis misura?",
+     "Che unità usare per confrontare?"
+    ],
+    "steps": [
+     "Si usi la stessa unità.",
+     "Si confrontano i numeri.",
+     "Si allinea la misura."
+    ],
+    "answers": [
+     "4",
+     "il secondo",
+     "no",
+     "2",
+     "la stessa unità"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l14": {
+   "it": {
+    "title": "Tempo e giorni della settimana",
+    "theory": "I giorni della settimana sono sette: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Si contano in ordine e si comprende il concetto di prima e dopo.",
+    "sample": "Oggi è lunedì; domani è martedì.",
+    "worked": "Scriviamo la fila dei giorni: da lunedì a domenica. Se oggi è lunedì, domani è martedì; prima di lunedì c’è domenica (del fine settimana).",
+    "exercises": [
+     "Quale giorno precede il martedì?",
+     "Quale giorno segue il venerdì?",
+     "Quanti giorni ha la settimana?",
+     "Se oggi è mercoledì, domani è…",
+     "Quale è l’ultimo giorno della settimana?"
+    ],
+    "test": [
+     "Quale giorno segue il lunedì?",
+     "Quale giorno precede il sabato?",
+     "Quanti giorni compongono la settimana?",
+     "Se oggi è giovedì, domani è…",
+     "Quale è il primo giorno della settimana?"
+    ],
+    "steps": [
+     "Scrivo la fila dei giorni.",
+     "Cerco il giorno successivo.",
+     "Cerco il giorno precedente."
+    ],
+    "answers": [
+     "martedì",
+     "sabato",
+     "7",
+     "venerdì",
+     "lunedì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l15": {
+   "it": {
+    "title": "Quantità maggiori e minori",
+    "theory": "Si confrontano quantità usando più, meno, uguale. Si cerca il più grande e il più piccolo tra due numeri, e si dice quando sono uguali. I numeri si ordinano dal più piccolo al più grande.",
+    "sample": "Tra 3, 7 e 5 il più grande è 7, il più piccolo è 3.",
+    "worked": "Sorgono tre numeri: 3, 7, 5. Confronto: 7 è il più grande, 3 è il più piccolo. Ordino: 3, 5, 7. Se due numeri sono uguali, diciamo uguali.",
+    "exercises": [
+     "Tra 4, 9 e 6, qual è il più grande?",
+     "Quale è il più piccolo?",
+     "Se due numeri sono uguali, si dice…",
+     "Ordina 2, 8, 5 dal più piccolo.",
+     "Tra 5 e 5, come si confrontano?"
+    ],
+    "test": [
+     "Quale è il più grande tra 3, 9, 4?",
+     "Quale è il più piccolo tra 6, 2, 8?",
+     "Se due quantità sono uguali, si dice…",
+     "Ordina 1, 7, 3",
+     "Confronta 4 e 4."
+    ],
+    "steps": [
+     "Prima: Confronto i numeri.",
+     "Trovo il più grande e il più piccolo.",
+     "Ordina in fila crescente."
+    ],
+    "answers": [
+     "9",
+     "2",
+     "uguali",
+     "1 3 7",
+     "uguali"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l16": {
+   "it": {
+    "title": "Le prime operazioni con i numeri",
+    "theory": "Si sommano e sottrae con numeri piccoli, usando il conto in avanti o in indietro, o le mani, o figure. Si eseguira 2+3, 5−2 e si verifica.",
+    "sample": "2+3: parto da 2 e conto tre in avanti: 3, 4, 5. Risulta 5.",
+    "worked": "Parti da 2. Conto tre in avanti: 3, 4, 5. La somma è 5. Per la sottrazione 5−2 parti da 5 e vai indietro di due: 4, 3, risulta 3.",
+    "exercises": [
+     "Quanto è 3+2?",
+     "Quanto è 4+1?",
+     "Quanto è 5−3?",
+     "Quanto è 6−4?",
+     "Quanto è 2+4?"
+    ],
+    "test": [
+     "Quanto fa 1+4?",
+     "Quanto fa 4+2?",
+     "Quanto fa 6−2?",
+     "Quanto fa 5−1?",
+     "Quanto fa 3+1?"
+    ],
+    "steps": [
+     "Parto dal primo numero.",
+     "Conto in avanti per la somma.",
+     "Vado indietro per la sottrazione."
+    ],
+    "answers": [
+     "5",
+     "6",
+     "4",
+     "4",
+     "4"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l17": {
+   "it": {
+    "title": "Componiamo e decomponiamo un numero",
+    "theory": "Un numero si può scrivere come somma di due numeri. 6 si decompone in 5+1, 4+2 e 3+3. Si provano più decomposizioni e si conta per verificare che la somma restituisca il numero di partenza.",
+    "sample": "6 = 4 + 2: quattro cose e due cose, unite, fanno sei cose in tutto.",
+    "worked": "Parti da sei oggetti. Spartili in due gruppi: quattro a sinistra, due a destra. Conto i gruppi: 4, 2. La somma è 6. Sperimentiamo altre scomposizioni: 5+1 e 3+3, tutte uguali a 6.",
+    "exercises": [
+     "Scrivi due modi di decomporre il 7 in somma.",
+     "Decomponi 5 come 2+?",
+     "Quale somma fa 6 tra 3+3?",
+     "Decomponi 8 in due numeri.",
+     "4+2 fa quanto?"
+    ],
+    "test": [
+     "Quali due numeri fanno 5 se uno è 2?",
+     "3+3 fa quanto?",
+     "6 si decompone in 4 e…?",
+     "Quale somma fa 8 tra 5 e 3?",
+     "Decomponi il 4 in due numeri."
+    ],
+    "steps": [
+     "Sparti gli oggetti in due gruppi.",
+     "Conto i due gruppi separatamente.",
+     "Verifico che la somma è il numero di partenza."
+    ],
+    "answers": [
+     "3",
+     "6",
+     "2",
+     "8",
+     "1+3"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l18": {
+   "it": {
+    "title": "La sequenza e il successivo",
+    "theory": "Si riconosce una sequenza di numeri o figure e si continua rispettando la regola. La regola può essere un numero che aumenta di un passo fisso, o una figura che si ripete.",
+    "sample": "2, 4, 6: la regola è aggiungere 2; il numero successivo è 8.",
+    "worked": "Osservo 2, 4, 6. La regola: ogni numero è il precedente più due. Aggiungo 2 a 6: 8. Confermo con la prossima sequenza 10, 12.",
+    "exercises": [
+     "Continua la sequenza: 1, 3, 5, …",
+     "Continua: 2, 4, 6, …",
+     "Quale è il successivo di 7, 9, 11?",
+     "Continua: 10, 20, 30, …",
+     "Continua la sequenza di figure ● ● ● ● …"
+    ],
+    "test": [
+     "Quale è il prossimo numero: 3, 5, 7?",
+     "Quale segue 4, 6, 8?",
+     "Continua: 5, 10, 15",
+     "Quale è il successivo di 2, 4?",
+     "Quale numero segue 1, 3?"
+    ],
+    "steps": [
+     "Osservo la regola della sequenza.",
+     "Applico la regola al numero successivo.",
+     "Verifico con un altro termine della sequenza."
+    ],
+    "answers": [
+     "9",
+     "10",
+     "20",
+     "6",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l19": {
+   "it": {
+    "title": "La retta numerica fino a dieci",
+    "theory": "La retta numerica è una retta con i numeri segnati in ordine crescente. Si usa per vedere chi è più grande, chi è più piccolo, e per contare avanti e indietro.",
+    "sample": "Su la retta i numeri crescenti vanno da sinistra a destra: 2 è a sinistra di 7.",
+    "worked": "Segniamo i numeri da 1 a 10 sulla retta. Vide che 2 è a sinistra di 7, quindi 2 è più piccolo. Per contare in avanti si va a destra, per contare indietro a sinistra.",
+    "exercises": [
+     "Sulla retta, 3 è a sinistra o a destra di 8?",
+     "Quale numero è più grande: 4 o 6?",
+     "Dove si trova 10 sulla retta numerica?",
+     "Sulla retta, 1 è… di tutti gli altri?",
+     "Per contare in avanti si va a…"
+    ],
+    "test": [
+     "Sulla retta, 5 è a sinistra di 2?",
+     "Quale è più piccolo: 7 o 3?",
+     "Dove si trova 1 sulla retta?",
+     "Sulla retta i numeri crescono verso…",
+     "Per contare indietro si va a…"
+    ],
+    "steps": [
+     "Guardo la posizione di ogni numero.",
+     "Confronto la posizione sinistra e destra.",
+     "Osservo l’andamento crescente della retta."
+    ],
+    "answers": [
+     "no",
+     "3",
+     "sinistra",
+     "destra",
+     "sinistra"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l20": {
+   "it": {
+    "title": "Somma e differenza nel concreto",
+    "theory": "Si calcola la somma unendo due gruppi; si calcola la differenza togliendo un gruppo da un altro. Si eseguira con numeri piccoli e si verifica con il conto.",
+    "sample": "4 ■ e 2 ■: la somma è 6; se ne tolgo 2, restano 2.",
+    "worked": "Contiamo 4 ■ e aggiungiamo 2 ■: 1,2,3,4,5,6, la somma è 6. Togliamo 2: ne restano 2. La differenza è 2.",
+    "exercises": [
+     "Calcola la somma di 5 e 3.",
+     "Calcola la differenza di 8 e 3.",
+     "Unendo 2 e 4, quanto ottengo?",
+     "Se 9 meno 4, quanto resta?",
+     "Aggiungendo 3 a 6, quanto ottengo?"
+    ],
+    "test": [
+     "Quanto fa 6+2?",
+     "Quanto fa 7−3?",
+     "Quanto fa 5+4?",
+     "Quanto fa 8−5?",
+     "Quanto fa 3+6?"
+    ],
+    "steps": [
+     "Unisco i due gruppi di oggetti.",
+     "Tolgo un gruppo dall’altro.",
+     "Conto per verificare il resultado."
+    ],
+    "answers": [
+     "8",
+     "4",
+     "9",
+     "3",
+     "9"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l21": {
+   "it": {
+    "title": "Misuriamo con l’unità",
+    "theory": "Per misurare una lunghezza si usar una unità: il centimetro, il passo o il righello. Si contano le unità e si confrontano le misure usando sempre la stessa unità.",
+    "sample": "Un libro copre 5 cm di righello: misura 5 cm.",
+    "worked": "Appoggiamo il libro sul righello. I segni che copre sono 5, corrispondenti a 5 centimetri. Misuriamo anche un lapis: 8 cm, più lungo del libro.",
+    "exercises": [
+     "Se un oggetto copre 3 cm, quanto misura?",
+     "Due oggetti: 4 cm e 7 cm. Quale è più lungo?",
+     "Un lapis copre 6 cm. Quanto misura?",
+     "Per misurare con precisione si usa…",
+     "Confrontare 5 cm e 3 cm: quale è più lungo?"
+    ],
+    "test": [
+     "Il primo oggetto copre quanti cm?",
+     "Quale è più lungo: 6 o 9 cm?",
+     "Il lapis misura quanti cm?",
+     "Che strumento usare per misurare?",
+     "Quale è più lungo: 5 o 3 cm?"
+    ],
+    "steps": [
+     "Appoggio l’oggetto sul righello.",
+     "Conto le unità di misura.",
+     "Confronto i numeri delle misure."
+    ],
+    "answers": [
+     "3",
+     "9",
+     "6",
+     "il righello",
+     "5"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l22": {
+   "it": {
+    "title": "Il peso: più pesante e più leggero",
+    "theory": "Si confrontano due oggetti per peso: l’oggetto che fa più fatica a sollevar è più pesante, quello che si solleva più facilmente è più leggero.",
+    "sample": "Una palla di gomma è più leggera di un libro; il libro è più pesante.",
+    "worked": "Solleviamo una palla e un libro. La palla si solleva facilmente, il libro richiede più fatica: la palla è più leggera, il libro più pesante.",
+    "exercises": [
+     "Tra una palla e un libro, quale è più pesante?",
+     "Quale tra i due è più leggero?",
+     "Se un oggetto si solleva con facilità, è…",
+     "Due palle: sono più pesanti o più leggere di un libro?",
+     "Come si capisce se un oggetto è pesante?"
+    ],
+    "test": [
+     "Quale è più pesante: palla o libro?",
+     "Quale è più leggero?",
+     "Se si solleva con facilità, è più…",
+     "Le palle sono più… del libro?",
+     "Si capisce guardando la fatica a sollevare?"
+    ],
+    "steps": [
+     "Sollevo entrambi gli oggetti.",
+     "Osservo la fatica di sollevamento.",
+     "Confronto i due oggetti."
+    ],
+    "answers": [
+     "il libro",
+     "leggero",
+     "leggere",
+     "sì",
+     "sì"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l23": {
+   "it": {
+    "title": "Il tempo: ore e minuti",
+    "theory": "Un’ora ha 60 minuti. Si legge l’ora su una lancetta delle ore e una delle minuti. Si comprende il passaggio da un’ora all’altra.",
+    "sample": "Se la lancetta delle ore è sul 3 e quella dei minuti sul 12, è l’ora 3.",
+    "worked": "Guardo il quadrante: la lancetta corta indica l’ora, su 3; quella lunga i minuti, su 12, cioè zero. È l’ora 3 (tre). Passando a 4, l’ora diventa 4.",
+    "exercises": [
+     "Se la lancetta delle ore è su 5 e quella dei minuti su 12, quale ora è?",
+     "Quale lancetta indica l’ora?",
+     "Quale lancetta indica i minuti?",
+     "Se sono le 2, su quale numero è la lancetta delle ore?",
+     "Un’ora ha quanti minuti?"
+    ],
+    "test": [
+     "Quale ora è se l’ora è su 7?",
+     "Quale lancetta mostra l’ora?",
+     "Quale lancetta mostra i minuti?",
+     "Se sono le 6, dove è la lancetta delle ore?",
+     "Quanti minuti ha un’ora?"
+    ],
+    "steps": [
+     "Guardo la lancetta corta delle ore.",
+     "Osservo la lancetta lunga dei minuti.",
+     "Confronto le due lancette del quadrante."
+    ],
+    "answers": [
+     "7",
+     "quella corta",
+     "quella lunga",
+     "6",
+     "60"
+    ]
+   }
+  },
+  "eu-year-it-beginner-p1-l24": {
+   "it": {
+    "title": "Le prime nozioni di denaro",
+    "theory": "Si riconoscono le monete e i soldi. Si contano le monete e si confrontano due quantità di denaro. Si capisce che più monete non sempre significa più denaro.",
+    "sample": "Una moneta da 50 centesimi vale più di una da 20, anche se è una sola.",
+    "worked": "Confrontiamo una moneta da 50 e una da 20. La da 50 vale più. Contiamo due da 20: 40, meno di 50. Il valore, non il numero, conta.",
+    "exercises": [
+     "Una moneta da 50 e una da 20: quale vale più?",
+     "Due monete da 20 valgono quanto?",
+     "Una moneta da 1 euro vale quanto?",
+     "Quanto valgono tre monete da 20?",
+     "Il numero di monete indica sempre il denaro?"
+    ],
+    "test": [
+     "Quale moneta vale più: 50 o 20?",
+     "Due da 20 valgono?",
+     "Una da 1 euro vale?",
+     "Tre da 20 valgono?",
+     "Più monete significa sempre più denaro?"
+    ],
+    "steps": [
+     "Confronto il valore di ogni moneta.",
+     "Sommo i valori delle monete.",
+     "Controllo il totale del denaro."
+    ],
+    "answers": [
+     "50",
+     "40",
+     "1 euro",
+     "60",
+     "no"
+    ]
+   }
+  }
+ }
+}
