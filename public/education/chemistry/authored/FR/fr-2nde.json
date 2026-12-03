@@ -1,0 +1,886 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "FR",
+ "stage": "medium",
+ "grade": "2nde",
+ "version": "cfab37ab454a9aa3b85481acc82b5df39e09fdbd7a9e388ee653e7d9ef7b3220",
+ "source": "https://www.education.gouv.fr/bo/19/Special1/MENE1901634A.htm",
+ "sourceTitle": "Programme de physique-chimie de seconde générale et technologique, arrêté du 17-1-2019 (BO spécial n° 1 du 22 janvier 2019, NOR MENE1901634A), partie « Constitution et transformations de la matière » : corps purs et mélanges, solutions aqueuses, modélisation de la matière à l’échelle microscopique, quantité de matière, transformations physiques, chimiques et nucléaires, synthèse d’espèces chimiques",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "fr",
+ "labels": [
+  "Activité originale · France · Physique-chimie · Seconde",
+  "Nous apprenons",
+  "Exemple original",
+  "Explication",
+  "Exercices",
+  "Teste-toi",
+  "Exercices originaux d’après le programme officiel, pas une évaluation officielle ni un extrait de manuel.",
+  "Si tu n’as pas compris : étape par étape",
+  "Corrigés (à regarder seulement quand tu as fini)"
+ ],
+ "units": [
+  {
+   "title": "Corps purs, mélanges et solutions",
+   "keys": [
+    "eu-year-fr-medium-2nde-l01",
+    "eu-year-fr-medium-2nde-l02",
+    "eu-year-fr-medium-2nde-l03",
+    "eu-year-fr-medium-2nde-l04",
+    "eu-year-fr-medium-2nde-l05",
+    "eu-year-fr-medium-2nde-l06"
+   ]
+  },
+  {
+   "title": "Modélisation de la matière",
+   "keys": [
+    "eu-year-fr-medium-2nde-l07",
+    "eu-year-fr-medium-2nde-l08",
+    "eu-year-fr-medium-2nde-l09",
+    "eu-year-fr-medium-2nde-l10",
+    "eu-year-fr-medium-2nde-l11",
+    "eu-year-fr-medium-2nde-l12"
+   ]
+  },
+  {
+   "title": "Transformations physiques et chimiques",
+   "keys": [
+    "eu-year-fr-medium-2nde-l13",
+    "eu-year-fr-medium-2nde-l14",
+    "eu-year-fr-medium-2nde-l15",
+    "eu-year-fr-medium-2nde-l16",
+    "eu-year-fr-medium-2nde-l17",
+    "eu-year-fr-medium-2nde-l18"
+   ]
+  },
+  {
+   "title": "Chimie et société",
+   "keys": [
+    "eu-year-fr-medium-2nde-l19",
+    "eu-year-fr-medium-2nde-l20",
+    "eu-year-fr-medium-2nde-l21",
+    "eu-year-fr-medium-2nde-l22",
+    "eu-year-fr-medium-2nde-l23",
+    "eu-year-fr-medium-2nde-l24"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-fr-medium-2nde-l01": {
+   "fr": {
+    "title": "Espèces chimiques et identification",
+    "theory": "Une espèce chimique est caractérisée par ses propriétés physiques : température de fusion (mesurée au banc Kofler), température d’ébullition, masse volumique. On l’identifie aussi par des tests chimiques ou par chromatographie sur couche mince (CCM), en comparant les rapports frontaux Rf = h ÷ H à ceux d’espèces de référence.",
+    "sample": "Sur une CCM, la tache d’un échantillon migre de 3,0 cm pour un front d’éluant à 6,0 cm : Rf = 0,50, identique à celui de la caféine de référence.",
+    "worked": "Même éluant, même Rf : l’échantillon contient de la caféine.",
+    "exercises": [
+     "Cite trois propriétés physiques caractéristiques d’une espèce.",
+     "Quel appareil mesure une température de fusion ?",
+     "Définis le rapport frontal.",
+     "Calcule Rf pour h = 2,4 cm et H = 8,0 cm.",
+     "Comment conclure qu’un échantillon est pur par CCM ?"
+    ],
+    "test": [
+     "Quel rapport frontal dans l’exemple ?",
+     "Quelle espèce est identifiée dans l’exemple ?",
+     "Quel rapport frontal pour h = 2,4 cm et H = 8,0 cm ?",
+     "Quel appareil mesure la température de fusion d’un solide ?",
+     "Combien de taches donne une espèce pure en CCM ?"
+    ],
+    "steps": [
+     "Mesure les distances de migration.",
+     "Calcule les rapports frontaux.",
+     "Compare aux références."
+    ],
+    "answers": [
+     "0,50",
+     "la caféine",
+     "0,30",
+     "le banc Kofler",
+     "une seule"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l02": {
+   "fr": {
+    "title": "Composition d’un mélange",
+    "theory": "La composition d’un mélange s’exprime en proportions massiques (w = m(espèce) ÷ m(totale)) ou volumiques (pour les gaz). L’air contient environ 78 % de diazote et 21 % de dioxygène en volume. La masse volumique d’un mélange dépend de sa composition, ce qui permet par exemple de contrôler la teneur en sucre d’un jus.",
+    "sample": "Un alliage de 200 g contient 150 g de cuivre et 50 g de zinc : w(Cu) = 0,75 = 75 %.",
+    "worked": "Le laiton de l’exemple contient 75 % de cuivre et 25 % de zinc en masse.",
+    "exercises": [
+     "Définis la proportion massique.",
+     "Donne la composition volumique de l’air.",
+     "Calcule w(Zn) dans l’exemple.",
+     "Quelle masse de dioxygène contient 1 000 L d’air (ρ(O₂) = 1,3 g/L) ?",
+     "Comment la masse volumique renseigne-t-elle sur la composition ?"
+    ],
+    "test": [
+     "Quelle proportion massique de cuivre dans l’alliage ?",
+     "Quelle proportion massique de zinc ?",
+     "Quel pourcentage volumique de dioxygène dans l’air ?",
+     "Quel volume de dioxygène dans 1 000 L d’air ?",
+     "Comment appelle-t-on l’alliage cuivre-zinc ?"
+    ],
+    "steps": [
+     "Relève les masses de chaque constituant.",
+     "Calcule les proportions.",
+     "Exprime la composition en pourcentage."
+    ],
+    "answers": [
+     "75 %",
+     "25 %",
+     "21 %",
+     "210 L",
+     "le laiton"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l03": {
+   "fr": {
+    "title": "Solutions et concentration en masse",
+    "theory": "Une solution est obtenue en dissolvant un soluté dans un solvant ; lorsque le solvant est l’eau, la solution est aqueuse. La concentration en masse vaut Cm = m(soluté) ÷ V(solution), en g/L. Elle ne doit pas être confondue avec la masse volumique de la solution. La solubilité est la concentration maximale atteignable à une température donnée.",
+    "sample": "On dissout 5,0 g de glucose dans de l’eau pour obtenir 250 mL de solution : Cm = 5,0 ÷ 0,250 = 20 g/L.",
+    "worked": "On convertit 250 mL en 0,250 L avant de diviser la masse par le volume.",
+    "exercises": [
+     "Distingue soluté et solvant.",
+     "Définis la concentration en masse.",
+     "Distingue concentration en masse et masse volumique.",
+     "Calcule la masse de sel pour 500 mL à 30 g/L.",
+     "Qu’est-ce que la solubilité ?"
+    ],
+    "test": [
+     "Quelle concentration en masse dans l’exemple ?",
+     "Quelle masse de sel pour 500 mL à 30 g/L ?",
+     "Quel solvant caractérise une solution aqueuse ?",
+     "Quelle unité pour la concentration en masse ?",
+     "Quelle masse de glucose dissoute dans l’exemple ?"
+    ],
+    "steps": [
+     "Relève la masse de soluté.",
+     "Convertis le volume en litres.",
+     "Calcule la concentration."
+    ],
+    "answers": [
+     "20 g/L",
+     "15 g",
+     "l’eau",
+     "g/L",
+     "5,0 g"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l04": {
+   "fr": {
+    "title": "Préparer une solution par dissolution ou dilution",
+    "theory": "Pour préparer une solution par dissolution, on pèse le soluté, on l’introduit dans une fiole jaugée, on dissout dans un peu d’eau puis on complète au trait de jauge. Pour une dilution, la masse de soluté se conserve : Cm₁ × V₁ = Cm₂ × V₂ ; on prélève V₁ avec une pipette jaugée. Le facteur de dilution vaut F = Cm₁ ÷ Cm₂.",
+    "sample": "Pour obtenir 200,0 mL à 2,0 g/L à partir d’une solution à 40 g/L : V₁ = 2,0 × 200,0 ÷ 40 = 10,0 mL.",
+    "worked": "On prélève 10,0 mL avec une pipette jaugée et on complète une fiole de 200,0 mL.",
+    "exercises": [
+     "Décris le protocole de dissolution.",
+     "Écris la relation de dilution.",
+     "Calcule F dans l’exemple.",
+     "Quelle verrerie de précision utilise-t-on ?",
+     "Calcule V₁ pour 100 mL à 5 g/L à partir de 50 g/L."
+    ],
+    "test": [
+     "Quel volume prélever dans l’exemple ?",
+     "Quel facteur de dilution dans l’exemple ?",
+     "Quel volume prélever pour 100 mL à 5 g/L à partir de 50 g/L ?",
+     "Quelle verrerie sert à prélever précisément ?",
+     "Quelle grandeur se conserve lors d’une dilution ?"
+    ],
+    "steps": [
+     "Calcule le volume à prélever.",
+     "Prélève à la pipette jaugée.",
+     "Complète la fiole jaugée et homogénéise."
+    ],
+    "answers": [
+     "10,0 mL",
+     "20",
+     "10 mL",
+     "la pipette jaugée",
+     "la masse de soluté"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l05": {
+   "fr": {
+    "title": "Dosage par étalonnage",
+    "theory": "Un dosage par étalonnage détermine la concentration d’une espèce en comparant une grandeur mesurée (couleur, masse volumique, absorbance) à celle de solutions étalons de concentrations connues. On trace la courbe d’étalonnage, puis on y reporte la mesure de la solution inconnue. Une échelle de teintes permet une estimation visuelle.",
+    "sample": "Des solutions sucrées de 0, 50, 100 et 150 g/L ont des masses volumiques de 1,000 ; 1,019 ; 1,038 et 1,057 g/mL. Un soda a une masse volumique de 1,040 g/mL : Cm ≈ 105 g/L.",
+    "worked": "La relation linéaire permet de lire la concentration sur la droite d’étalonnage.",
+    "exercises": [
+     "Qu’est-ce qu’un dosage par étalonnage ?",
+     "Qu’est-ce qu’une solution étalon ?",
+     "Comment exploite-t-on une courbe d’étalonnage ?",
+     "Estime Cm pour une masse volumique de 1,019 g/mL.",
+     "Pourquoi faut-il encadrer la valeur inconnue par les étalons ?"
+    ],
+    "test": [
+     "Quelle concentration en sucre du soda ?",
+     "Quelle masse volumique pour 100 g/L ?",
+     "Quelle concentration pour 1,019 g/mL ?",
+     "Quelle grandeur est mesurée dans l’exemple ?",
+     "Comment appelle-t-on la gamme de couleurs utilisée pour estimer une concentration ?"
+    ],
+    "steps": [
+     "Prépare les solutions étalons.",
+     "Trace la courbe d’étalonnage.",
+     "Reporte la mesure et lis la concentration."
+    ],
+    "answers": [
+     "environ 105 g/L",
+     "1,038 g/mL",
+     "50 g/L",
+     "la masse volumique",
+     "une échelle de teintes"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l06": {
+   "fr": {
+    "title": "Mesure et incertitude en chimie",
+    "theory": "Toute verrerie a une précision : une fiole jaugée de 100,0 mL est précise à ± 0,1 mL, une éprouvette graduée seulement à ± 1 mL. On choisit la verrerie selon la précision requise. Pour une série de mesures, on calcule la moyenne et l’écart-type ; on exprime le résultat avec un nombre adapté de chiffres significatifs.",
+    "sample": "Cinq élèves mesurent une concentration : 19,8 ; 20,3 ; 20,1 ; 19,9 ; 20,4 g/L. Moyenne : 20,1 g/L.",
+    "worked": "La dispersion des valeurs, d’environ 0,3 g/L, traduit l’incertitude de mesure.",
+    "exercises": [
+     "Compare la précision d’une fiole jaugée et d’une éprouvette.",
+     "Pourquoi choisir la verrerie selon la précision voulue ?",
+     "Calcule la moyenne de 4,9 ; 5,1 ; 5,0 ; 5,2.",
+     "Combien de chiffres significatifs dans 20,1 g/L ?",
+     "Pourquoi répéter une mesure ?"
+    ],
+    "test": [
+     "Quelle moyenne des mesures de l’exemple ?",
+     "Quelle précision a une fiole jaugée de 100,0 mL ?",
+     "Quelle précision a une éprouvette graduée ?",
+     "Quelle moyenne de 4,9 ; 5,1 ; 5,0 ; 5,2 ?",
+     "Combien de chiffres significatifs dans 20,1 ?"
+    ],
+    "steps": [
+     "Réalise plusieurs mesures.",
+     "Ensuite : Calcule la moyenne.",
+     "Évalue la dispersion et exprime le résultat."
+    ],
+    "answers": [
+     "20,1 g/L",
+     "± 0,1 mL",
+     "± 1 mL",
+     "5,05",
+     "trois"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l07": {
+   "fr": {
+    "title": "Le noyau et les isotopes",
+    "theory": "Un atome comporte un noyau (protons et neutrons) et des électrons. Le noyau est noté ᴬ_Z X, avec Z le nombre de protons et A le nombre de nucléons. Les isotopes ont le même Z mais des A différents. La masse de l’atome est concentrée dans le noyau, environ 10⁵ fois plus petit que l’atome.",
+    "sample": "Le chlore naturel contient 75 % de chlore 35 et 25 % de chlore 37 : masse moyenne ≈ 0,75 × 35 + 0,25 × 37 = 35,5.",
+    "worked": "C’est pourquoi la masse molaire du chlore vaut 35,5 g/mol et non un nombre entier.",
+    "exercises": [
+     "Écris la composition du noyau ²³_11 Na.",
+     "Qu’est-ce que des isotopes ?",
+     "Calcule la masse d’un atome de ⁵⁶Fe.",
+     "Explique la masse molaire non entière du chlore.",
+     "Compare les tailles du noyau et de l’atome."
+    ],
+    "test": [
+     "Quelle masse moyenne des atomes de chlore ?",
+     "Quelle proportion de chlore 37 dans le chlore naturel ?",
+     "Combien de neutrons dans le noyau de sodium 23 ?",
+     "Combien de fois l’atome est-il plus grand que son noyau ?",
+     "Quel nombre est identique pour deux isotopes ?"
+    ],
+    "steps": [
+     "D’abord : Relève Z et A.",
+     "Déduis le nombre de neutrons.",
+     "Calcule une masse moyenne pondérée."
+    ],
+    "answers": [
+     "35,5",
+     "25 %",
+     "12",
+     "environ 10⁵",
+     "Z"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l08": {
+   "fr": {
+    "title": "Le cortège électronique",
+    "theory": "Les électrons d’un atome se répartissent en couches (n = 1, 2, 3) et sous-couches (s, p). On écrit la configuration électronique dans l’ordre 1s, 2s, 2p, 3s, 3p, une sous-couche s contenant au plus 2 électrons et une sous-couche p au plus 6. Les électrons de la couche externe, dits électrons de valence, déterminent les propriétés chimiques.",
+    "sample": "Le chlore (Z = 17) a la configuration 1s² 2s² 2p⁶ 3s² 3p⁵ : il possède 7 électrons de valence.",
+    "worked": "Il lui manque un électron pour saturer sa couche externe, d’où sa tendance à former l’ion Cl⁻.",
+    "exercises": [
+     "Combien d’électrons au maximum dans une sous-couche p ?",
+     "Écris la configuration de l’oxygène (Z = 8).",
+     "Écris la configuration du sodium (Z = 11).",
+     "Que sont les électrons de valence ?",
+     "Pourquoi le chlore forme-t-il l’ion Cl⁻ ?"
+    ],
+    "test": [
+     "Combien d’électrons de valence a le chlore ?",
+     "Quelle configuration pour l’oxygène ?",
+     "Quelle configuration pour le sodium ?",
+     "Combien d’électrons au maximum dans une sous-couche s ?",
+     "Quel ion forme le chlore ?"
+    ],
+    "steps": [
+     "Relève le numéro atomique.",
+     "Remplis les sous-couches dans l’ordre.",
+     "Identifie les électrons de valence."
+    ],
+    "answers": [
+     "7",
+     "1s² 2s² 2p⁴",
+     "1s² 2s² 2p⁶ 3s¹",
+     "2",
+     "Cl⁻"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l09": {
+   "fr": {
+    "title": "Tableau périodique et familles",
+    "theory": "Le tableau périodique range les éléments par Z croissant ; une ligne correspond au remplissage d’une couche, une colonne regroupe les éléments ayant le même nombre d’électrons de valence. Familles remarquables : métaux alcalins (colonne 1), halogènes (colonne 17), gaz nobles (colonne 18), dont la couche externe est saturée, ce qui les rend très stables.",
+    "sample": "Le potassium K (Z = 19) a la configuration … 4s¹ : il est dans la colonne 1, comme le sodium et le lithium.",
+    "worked": "Avec un seul électron de valence, il le perd facilement et forme l’ion K⁺.",
+    "exercises": [
+     "Comment le tableau est-il organisé ?",
+     "À quoi correspond une colonne ?",
+     "Cite les trois familles remarquables.",
+     "Pourquoi les gaz nobles sont-ils stables ?",
+     "Dans quelle colonne et quelle ligne se trouve le magnésium (Z = 12) ?"
+    ],
+    "test": [
+     "Dans quelle colonne se trouve le potassium ?",
+     "Quel ion forme le potassium ?",
+     "Quel nom porte la colonne 17 ?",
+     "Quel nom porte la colonne 18 ?",
+     "Dans quelle colonne se trouve le magnésium ?"
+    ],
+    "steps": [
+     "Écris la configuration électronique.",
+     "Déduis la ligne et la colonne.",
+     "Identifie la famille et les propriétés."
+    ],
+    "answers": [
+     "la colonne 1",
+     "K⁺",
+     "les halogènes",
+     "les gaz nobles",
+     "la colonne 2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l10": {
+   "fr": {
+    "title": "Ions monoatomiques et stabilité",
+    "theory": "Les atomes tendent à acquérir la configuration électronique du gaz noble le plus proche (règle de stabilité). Les métaux perdent des électrons et forment des cations : Na⁺, Mg²⁺, Al³⁺. Les non-métaux en gagnent et forment des anions : Cl⁻, O²⁻, F⁻. Un composé ionique comme NaCl est électriquement neutre.",
+    "sample": "Le magnésium (1s² 2s² 2p⁶ 3s²) perd ses 2 électrons de valence pour former Mg²⁺, de configuration 1s² 2s² 2p⁶, celle du néon.",
+    "worked": "Le composé formé avec le chlore s’écrit MgCl₂ pour assurer la neutralité.",
+    "exercises": [
+     "Énonce la règle de stabilité.",
+     "Quel ion forme l’aluminium (Z = 13) ?",
+     "Quel ion forme l’oxygène (Z = 8) ?",
+     "Écris la formule du composé ionique entre Al³⁺ et O²⁻.",
+     "Pourquoi NaCl est-il neutre ?"
+    ],
+    "test": [
+     "Quel ion forme le magnésium ?",
+     "Quel gaz noble a la même configuration que Mg²⁺ ?",
+     "Quelle formule a le chlorure de magnésium ?",
+     "Quel ion forme l’aluminium ?",
+     "Quelle formule pour l’oxyde d’aluminium ?"
+    ],
+    "steps": [
+     "Écris la configuration de l’atome.",
+     "Détermine le gain ou la perte d’électrons.",
+     "Écris la formule de l’ion et du composé."
+    ],
+    "answers": [
+     "Mg²⁺",
+     "le néon",
+     "MgCl₂",
+     "Al³⁺",
+     "Al₂O₃"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l11": {
+   "fr": {
+    "title": "Molécules et schéma de Lewis",
+    "theory": "Dans une molécule, les atomes sont liés par des liaisons covalentes, chacune formée par la mise en commun de deux électrons. Le schéma de Lewis représente les doublets liants et non liants. Chaque atome tend à s’entourer de 8 électrons (règle de l’octet) ou de 2 pour l’hydrogène (duet). L’énergie de liaison est l’énergie nécessaire pour rompre une liaison.",
+    "sample": "Dans H₂O, l’oxygène forme 2 liaisons avec les hydrogènes et porte 2 doublets non liants : il est entouré de 8 électrons.",
+    "worked": "Chaque hydrogène, avec une liaison, est entouré de 2 électrons, conformément à la règle du duet.",
+    "exercises": [
+     "Qu’est-ce qu’une liaison covalente ?",
+     "Énonce la règle de l’octet.",
+     "Dessine le schéma de Lewis de CH₄.",
+     "Dessine le schéma de Lewis de NH₃.",
+     "Qu’est-ce que l’énergie de liaison ?"
+    ],
+    "test": [
+     "Combien de doublets non liants porte l’oxygène dans H₂O ?",
+     "Combien de liaisons forme le carbone dans CH₄ ?",
+     "Combien de doublets non liants porte l’azote dans NH₃ ?",
+     "De combien d’électrons s’entoure l’hydrogène ?",
+     "Combien d’électrons forment une liaison covalente ?"
+    ],
+    "steps": [
+     "Compte les électrons de valence.",
+     "Forme les liaisons nécessaires.",
+     "Complète par les doublets non liants et vérifie l’octet."
+    ],
+    "answers": [
+     "2",
+     "4",
+     "1",
+     "2",
+     "2"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l12": {
+   "fr": {
+    "title": "Quantité de matière et mole",
+    "theory": "Pour compter les entités chimiques, on les regroupe par paquets : la mole contient N_A = 6,02 × 10²³ entités (constante d’Avogadro). La quantité de matière vaut n = N ÷ N_A. La masse molaire M (en g/mol) est la masse d’une mole ; on a n = m ÷ M. Par exemple, M(H₂O) = 2 × 1,0 + 16,0 = 18,0 g/mol.",
+    "sample": "Un verre contient 180 g d’eau : n = 180 ÷ 18,0 = 10,0 mol, soit 6,02 × 10²⁴ molécules.",
+    "worked": "On passe de la masse à la quantité de matière, puis au nombre d’entités.",
+    "exercises": [
+     "Définis la mole.",
+     "Calcule M(CO₂) avec M(C) = 12,0 et M(O) = 16,0 g/mol.",
+     "Calcule n pour 22 g de CO₂.",
+     "Combien de molécules dans 0,50 mol ?",
+     "Calcule la masse de 3,0 mol de NaCl (M = 58,5 g/mol)."
+    ],
+    "test": [
+     "Quelle quantité de matière d’eau dans le verre ?",
+     "Quelle masse molaire de l’eau ?",
+     "Quelle masse molaire du CO₂ ?",
+     "Quelle quantité de matière dans 22 g de CO₂ ?",
+     "Quelle valeur de la constante d’Avogadro ?"
+    ],
+    "steps": [
+     "Calcule la masse molaire.",
+     "Ensuite : Calcule n = m ÷ M.",
+     "Déduis le nombre d’entités si nécessaire."
+    ],
+    "answers": [
+     "10,0 mol",
+     "18,0 g/mol",
+     "44,0 g/mol",
+     "0,50 mol",
+     "6,02 × 10²³ mol⁻¹"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l13": {
+   "fr": {
+    "title": "Transformations physiques et énergie",
+    "theory": "Un changement d’état est une transformation physique qui s’accompagne d’un transfert thermique. La fusion, la vaporisation et la sublimation sont endothermiques (le système reçoit de l’énergie) ; les transformations inverses sont exothermiques. L’énergie transférée vaut Q = m × L, L étant l’énergie massique de changement d’état (L_fusion de la glace = 334 kJ/kg).",
+    "sample": "Faire fondre 200 g de glace à 0 °C nécessite Q = 0,200 × 334 = 66,8 kJ.",
+    "worked": "Cette énergie est prélevée sur la boisson, qui se refroidit : c’est le principe des glaçons.",
+    "exercises": [
+     "Quand un changement d’état est-il endothermique ?",
+     "Quelles transformations sont exothermiques ?",
+     "Écris l’énergie transférée lors d’un changement d’état.",
+     "Calcule Q pour fondre 50 g de glace.",
+     "Pourquoi la transpiration rafraîchit-elle le corps ?"
+    ],
+    "test": [
+     "Quelle énergie pour fondre 200 g de glace ?",
+     "Quelle énergie massique de fusion de la glace ?",
+     "La solidification est-elle endothermique ou exothermique ?",
+     "Quelle énergie pour fondre 50 g de glace ?",
+     "Quel changement d’état rafraîchit la peau lors de la transpiration ?"
+    ],
+    "steps": [
+     "Identifie le changement d’état.",
+     "Détermine s’il est endothermique ou exothermique.",
+     "Pour finir : Calcule Q = m × L."
+    ],
+    "answers": [
+     "66,8 kJ",
+     "334 kJ/kg",
+     "exothermique",
+     "16,7 kJ",
+     "la vaporisation"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l14": {
+   "fr": {
+    "title": "Modéliser une transformation chimique",
+    "theory": "Une transformation chimique est modélisée par une réaction d’équation ajustée : les nombres stœchiométriques assurent la conservation des éléments et des charges. Les réactifs sont dans les proportions stœchiométriques si leurs quantités sont dans le rapport des nombres stœchiométriques. Sinon, le réactif entièrement consommé est le réactif limitant.",
+    "sample": "Combustion du propane : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Avec 1,0 mol de propane et 4,0 mol de dioxygène, il faudrait 5,0 mol de O₂ : le dioxygène est limitant.",
+    "worked": "Il reste du propane quand le dioxygène est épuisé, ce qui peut produire une combustion incomplète.",
+    "exercises": [
+     "Pourquoi ajuste-t-on une équation ?",
+     "Ajuste : Al + O₂ → Al₂O₃.",
+     "Qu’est-ce que des proportions stœchiométriques ?",
+     "Identifie le réactif limitant pour 2,0 mol de propane et 12 mol de O₂.",
+     "Comment repère-t-on expérimentalement le réactif limitant ?"
+    ],
+    "test": [
+     "Quel réactif est limitant dans l’exemple ?",
+     "Quel nombre stœchiométrique devant O₂ pour le propane ?",
+     "Quelle équation ajustée pour Al + O₂ → Al₂O₃ ?",
+     "Quel réactif est limitant pour 2,0 mol de propane et 12 mol de O₂ ?",
+     "Combien de mol de O₂ pour brûler 1,0 mol de propane ?"
+    ],
+    "steps": [
+     "Écris l’équation ajustée.",
+     "Compare les quantités aux nombres stœchiométriques.",
+     "Identifie le réactif limitant."
+    ],
+    "answers": [
+     "le dioxygène",
+     "5",
+     "4 Al + 3 O₂ → 2 Al₂O₃",
+     "le propane",
+     "5,0 mol"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l15": {
+   "fr": {
+    "title": "Effets thermiques des transformations chimiques",
+    "theory": "Une transformation chimique peut être exothermique (elle libère de l’énergie thermique : combustions, réaction acide-base) ou endothermique (elle en absorbe : dissolution du nitrate d’ammonium dans les poches de froid instantané). On le repère en mesurant la température du milieu réactionnel.",
+    "sample": "On dissout du nitrate d’ammonium dans l’eau : la température passe de 20 °C à 8 °C.",
+    "worked": "La transformation absorbe de l’énergie prélevée au milieu : elle est endothermique.",
+    "exercises": [
+     "Définis une transformation exothermique.",
+     "Cite deux transformations exothermiques.",
+     "Comment fonctionne une poche de froid instantané ?",
+     "Comment repère-t-on expérimentalement l’effet thermique ?",
+     "La combustion du méthane est-elle exothermique ?"
+    ],
+    "test": [
+     "La dissolution du nitrate d’ammonium est-elle exothermique ou endothermique ?",
+     "De combien la température a-t-elle baissé dans l’exemple ?",
+     "Quel type de transformation est une combustion ?",
+     "Quel instrument mesure l’effet thermique ?",
+     "Dans quel objet utilise-t-on une transformation endothermique ?"
+    ],
+    "steps": [
+     "Mesure la température initiale.",
+     "Réalise la transformation et mesure la température finale.",
+     "Conclus sur le caractère exo- ou endothermique."
+    ],
+    "answers": [
+     "endothermique",
+     "de 12 °C",
+     "exothermique",
+     "le thermomètre",
+     "la poche de froid instantané"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l16": {
+   "fr": {
+    "title": "Synthèse d’une espèce chimique",
+    "theory": "Une espèce chimique peut être extraite d’un produit naturel ou synthétisée au laboratoire. La synthèse comprend la transformation (souvent avec chauffage à reflux, qui accélère la réaction sans perte de matière), l’isolement du produit (filtration, extraction), sa purification et son identification (température de fusion, CCM). On calcule le rendement : masse obtenue ÷ masse maximale.",
+    "sample": "On synthétise un arôme de banane (acétate d’isoamyle) : on obtient 5,2 g pour une masse maximale théorique de 6,5 g. Rendement : 5,2 ÷ 6,5 = 80 %.",
+    "worked": "Une partie du produit est perdue lors des étapes d’isolement et de purification.",
+    "exercises": [
+     "Distingue extraction et synthèse.",
+     "Quel est le rôle du chauffage à reflux ?",
+     "Cite les étapes d’une synthèse.",
+     "Comment identifie-t-on le produit obtenu ?",
+     "Calcule le rendement pour 3,0 g obtenus sur 4,0 g attendus."
+    ],
+    "test": [
+     "Quel rendement dans l’exemple ?",
+     "Quel arôme est synthétisé dans l’exemple ?",
+     "Quelle masse maximale théorique dans l’exemple ?",
+     "Quel rendement pour 3,0 g sur 4,0 g attendus ?",
+     "Quel montage chauffe sans perte de matière ?"
+    ],
+    "steps": [
+     "Réalise la transformation.",
+     "Isole et purifie le produit.",
+     "Identifie le produit et calcule le rendement."
+    ],
+    "answers": [
+     "80 %",
+     "l’arôme de banane",
+     "6,5 g",
+     "75 %",
+     "le chauffage à reflux"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l17": {
+   "fr": {
+    "title": "Extraction par solvant",
+    "theory": "L’extraction liquide-liquide transfère une espèce d’un solvant à un autre dans lequel elle est plus soluble. Le solvant extracteur doit être non miscible avec la phase initiale et peu dangereux. On utilise une ampoule à décanter : après agitation et décantation, on sépare les deux phases, la plus dense étant en dessous.",
+    "sample": "Pour extraire le diiode d’une solution aqueuse, on utilise le cyclohexane : le diiode y est très soluble et le cyclohexane (d = 0,78) n’est pas miscible à l’eau.",
+    "worked": "La phase organique, violette et moins dense, se trouve au-dessus de la phase aqueuse.",
+    "exercises": [
+     "Quel est le principe d’une extraction liquide-liquide ?",
+     "Quelles conditions doit remplir le solvant extracteur ?",
+     "Décris l’utilisation d’une ampoule à décanter.",
+     "Comment savoir quelle phase est au-dessus ?",
+     "Pourquoi choisir le cyclohexane pour extraire le diiode ?"
+    ],
+    "test": [
+     "Quelle phase est au-dessus dans l’exemple ?",
+     "Quelle densité a le cyclohexane ?",
+     "Quelle couleur prend la phase organique contenant le diiode ?",
+     "Quel instrument permet l’extraction liquide-liquide ?",
+     "Le cyclohexane est-il miscible à l’eau ?"
+    ],
+    "steps": [
+     "Choisis le solvant extracteur.",
+     "Agite et laisse décanter.",
+     "Sépare et identifie les phases."
+    ],
+    "answers": [
+     "la phase organique",
+     "0,78",
+     "violette",
+     "l’ampoule à décanter",
+     "non"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l18": {
+   "fr": {
+    "title": "Transformations nucléaires",
+    "theory": "Une transformation nucléaire modifie les noyaux : de nouveaux éléments apparaissent. Dans une équation nucléaire, le nombre de nucléons A et le nombre de charges Z se conservent. La fission (division d’un noyau lourd) a lieu dans les centrales nucléaires ; la fusion (union de noyaux légers) alimente les étoiles. Ces transformations libèrent des énergies considérables.",
+    "sample": "Fusion dans le Soleil : ²H + ³H → ⁴He + ¹n. Conservation : A = 2 + 3 = 4 + 1 ; Z = 1 + 1 = 2 + 0.",
+    "worked": "L’énergie libérée par cette fusion est environ un million de fois supérieure à celle d’une réaction chimique.",
+    "exercises": [
+     "Qu’est-ce qu’une transformation nucléaire ?",
+     "Quelles grandeurs se conservent dans une équation nucléaire ?",
+     "Distingue fission et fusion.",
+     "Complète : ²³⁵U + ¹n → ¹⁴¹Ba + ⁹²Kr + ? ¹n.",
+     "Pourquoi les transformations nucléaires libèrent-elles autant d’énergie ?"
+    ],
+    "test": [
+     "Quelle particule est produite dans la fusion de l’exemple ?",
+     "Quel noyau est formé dans la fusion de l’exemple ?",
+     "Combien de neutrons libère la fission proposée ?",
+     "Quel type de réaction alimente les étoiles ?",
+     "Quel type de réaction a lieu dans les centrales nucléaires ?"
+    ],
+    "steps": [
+     "Écris l’équation nucléaire.",
+     "Vérifie la conservation de A et de Z.",
+     "Identifie le type de transformation."
+    ],
+    "answers": [
+     "un neutron",
+     "l’hélium 4",
+     "3",
+     "la fusion",
+     "la fission"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l19": {
+   "fr": {
+    "title": "Les espèces chimiques naturelles et de synthèse",
+    "theory": "Une espèce chimique a les mêmes propriétés qu’elle soit naturelle ou synthétique : la vanilline extraite de la gousse de vanille est identique à la vanilline de synthèse. La synthèse permet de produire en grande quantité et à moindre coût, ou de créer des espèces artificielles qui n’existent pas dans la nature (nylon, aspirine modifiée). Un arôme naturel contient en revanche un mélange de nombreuses espèces.",
+    "sample": "La production mondiale de vanilline dépasse 20 000 tonnes par an, alors que les gousses n’en fournissent qu’environ 50 tonnes.",
+    "worked": "La synthèse fournit donc plus de 99 % de la vanilline consommée.",
+    "exercises": [
+     "Une espèce de synthèse est-elle différente de l’espèce naturelle ?",
+     "Pourquoi synthétiser des espèces naturelles ?",
+     "Qu’est-ce qu’une espèce artificielle ?",
+     "Pourquoi un arôme naturel a-t-il un goût plus complexe ?",
+     "Cite trois espèces de synthèse de la vie courante."
+    ],
+    "test": [
+     "Quelle production mondiale de vanilline ?",
+     "Quelle quantité fournissent les gousses ?",
+     "Quelle part de la vanilline provient de la synthèse ?",
+     "Cite une espèce artificielle de l’exemple.",
+     "La vanilline de synthèse est-elle identique à la naturelle ?"
+    ],
+    "steps": [
+     "Identifie l’origine de l’espèce.",
+     "Compare ses propriétés.",
+     "Discute l’intérêt de la synthèse."
+    ],
+    "answers": [
+     "plus de 20 000 tonnes",
+     "environ 50 tonnes",
+     "plus de 99 %",
+     "le nylon",
+     "oui"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l20": {
+   "fr": {
+    "title": "Les ions dans l’eau minérale",
+    "theory": "L’étiquette d’une eau minérale indique les concentrations en masse des ions dissous (en mg/L) : calcium Ca²⁺, magnésium Mg²⁺, sodium Na⁺, hydrogénocarbonate HCO₃⁻, sulfate SO₄²⁻, chlorure Cl⁻. Le résidu sec à 180 °C indique la masse totale de minéraux. Une eau peu minéralisée (< 500 mg/L) convient pour un usage quotidien.",
+    "sample": "Une eau contient 80 mg/L de calcium. Boire 1,5 L apporte 120 mg de calcium, soit environ 12 % des besoins quotidiens d’un adulte (1 000 mg).",
+    "worked": "On multiplie la concentration par le volume bu, puis on compare aux besoins.",
+    "exercises": [
+     "Cite trois cations présents dans une eau minérale.",
+     "Que représente le résidu sec ?",
+     "Calcule l’apport en magnésium de 2 L d’une eau à 25 mg/L.",
+     "Qu’est-ce qu’une eau peu minéralisée ?",
+     "Écris la formule de l’ion hydrogénocarbonate."
+    ],
+    "test": [
+     "Quel apport de calcium pour 1,5 L dans l’exemple ?",
+     "Quelle part des besoins quotidiens cela représente-t-il ?",
+     "Quels besoins quotidiens en calcium d’un adulte ?",
+     "Quel apport en magnésium pour 2 L à 25 mg/L ?",
+     "Quel seuil définit une eau peu minéralisée ?"
+    ],
+    "steps": [
+     "Lis la concentration sur l’étiquette.",
+     "Multiplie par le volume.",
+     "Compare aux besoins."
+    ],
+    "answers": [
+     "120 mg",
+     "environ 12 %",
+     "1 000 mg",
+     "50 mg",
+     "500 mg/L"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l21": {
+   "fr": {
+    "title": "Médicaments : principe actif et excipients",
+    "theory": "Un médicament contient un ou plusieurs principes actifs, responsables de l’effet thérapeutique, et des excipients qui facilitent son administration (forme, goût, conservation). Un médicament générique contient le même principe actif, à la même dose, que le médicament de référence. La notice indique la composition, la posologie et les précautions.",
+    "sample": "Un comprimé de paracétamol « 500 mg » contient 500 mg de principe actif ; la dose maximale chez l’adulte est de 4 g par jour, soit 8 comprimés.",
+    "worked": "Dépasser cette dose expose à une grave toxicité pour le foie.",
+    "exercises": [
+     "Distingue principe actif et excipient.",
+     "Qu’est-ce qu’un médicament générique ?",
+     "Quelles informations donne la notice ?",
+     "Calcule le nombre de comprimés de 1 g pour la dose maximale de paracétamol.",
+     "Pourquoi ne faut-il pas cumuler deux médicaments contenant du paracétamol ?"
+    ],
+    "test": [
+     "Quelle dose maximale journalière de paracétamol chez l’adulte ?",
+     "Combien de comprimés de 500 mg cela représente-t-il ?",
+     "Quel organe est menacé par un surdosage de paracétamol ?",
+     "Quel constituant est responsable de l’effet thérapeutique ?",
+     "Combien de comprimés de 1 g pour la dose maximale ?"
+    ],
+    "steps": [
+     "Lis la composition sur la notice.",
+     "Calcule la dose de principe actif.",
+     "Vérifie le respect de la posologie."
+    ],
+    "answers": [
+     "4 g",
+     "8",
+     "le foie",
+     "le principe actif",
+     "4"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l22": {
+   "fr": {
+    "title": "Chimie et énergie : les combustibles",
+    "theory": "Les combustibles libèrent de l’énergie lors de leur combustion. On compare leur pouvoir calorifique (énergie libérée par kilogramme) : environ 50 MJ/kg pour le méthane, 45 MJ/kg pour l’essence, 15 MJ/kg pour le bois sec, 120 MJ/kg pour le dihydrogène. Les combustibles fossiles émettent du CO₂ ; le dihydrogène ne produit que de l’eau, mais sa production doit être décarbonée.",
+    "sample": "Pour chauffer une maison, il faut 36 000 MJ par an. Avec du bois sec : 36 000 ÷ 15 = 2 400 kg, soit environ 2,4 tonnes.",
+    "worked": "Le même besoin serait couvert par environ 720 kg de méthane.",
+    "exercises": [
+     "Qu’est-ce que le pouvoir calorifique ?",
+     "Classe méthane, bois, dihydrogène par pouvoir calorifique.",
+     "Calcule la masse de méthane pour 36 000 MJ.",
+     "Quel est l’avantage du dihydrogène comme combustible ?",
+     "Pourquoi sa production doit-elle être décarbonée ?"
+    ],
+    "test": [
+     "Quelle masse de bois pour chauffer la maison ?",
+     "Quelle masse de méthane pour le même besoin ?",
+     "Quel pouvoir calorifique du dihydrogène ?",
+     "Quel produit forme la combustion du dihydrogène ?",
+     "Quel pouvoir calorifique du bois sec ?"
+    ],
+    "steps": [
+     "Relève le besoin énergétique.",
+     "Divise par le pouvoir calorifique.",
+     "Compare les combustibles."
+    ],
+    "answers": [
+     "environ 2,4 tonnes",
+     "environ 720 kg",
+     "environ 120 MJ/kg",
+     "de l’eau",
+     "environ 15 MJ/kg"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l23": {
+   "fr": {
+    "title": "Les polymères et les plastiques",
+    "theory": "Un polymère est une très grande molécule formée par la répétition d’un motif issu de petites molécules, les monomères. Le polyéthylène (sacs, bouteilles) est formé à partir d’éthylène. Les plastiques sont légers, résistants et peu coûteux, mais leur dégradation dans la nature est très lente. Les codes de recyclage (1 PET, 2 PEHD…) facilitent leur tri.",
+    "sample": "Une bouteille en PET met plusieurs centaines d’années à se dégrader dans la nature.",
+    "worked": "Le recyclage du PET permet de fabriquer de nouvelles bouteilles ou des fibres textiles polaires.",
+    "exercises": [
+     "Qu’est-ce qu’un polymère ?",
+     "Qu’est-ce qu’un monomère ?",
+     "De quel monomère est issu le polyéthylène ?",
+     "Pourquoi les plastiques posent-ils un problème environnemental ?",
+     "Que fabrique-t-on avec du PET recyclé ?"
+    ],
+    "test": [
+     "Combien de temps met une bouteille en PET à se dégrader ?",
+     "Quel code de recyclage correspond au PET ?",
+     "Quel monomère forme le polyéthylène ?",
+     "Quelles petites molécules forment un polymère ?",
+     "Quel textile peut être fabriqué avec du PET recyclé ?"
+    ],
+    "steps": [
+     "Identifie le monomère.",
+     "Décris la formation du polymère.",
+     "Évalue l’impact et le recyclage."
+    ],
+    "answers": [
+     "plusieurs centaines d’années",
+     "1",
+     "l’éthylène",
+     "les monomères",
+     "la fibre polaire"
+    ]
+   }
+  },
+  "eu-year-fr-medium-2nde-l24": {
+   "fr": {
+    "title": "Analyse d’une étiquette alimentaire",
+    "theory": "L’étiquette d’un aliment indique sa composition et ses valeurs nutritionnelles pour 100 g : énergie (kJ et kcal), lipides, glucides dont sucres, protéines, sel. Les additifs sont désignés par un code E (E330 : acide citrique, E300 : acide ascorbique ou vitamine C). Le Nutri-Score, de A à E, résume la qualité nutritionnelle.",
+    "sample": "Un soda contient 10,6 g de sucres pour 100 mL. Une canette de 330 mL en apporte 35 g, soit environ 7 morceaux de sucre de 5 g.",
+    "worked": "Cela dépasse la moitié de l’apport maximal recommandé de sucres ajoutés pour un adolescent.",
+    "exercises": [
+     "Quelles informations donne une étiquette nutritionnelle ?",
+     "Que signifie le code E300 ?",
+     "Calcule la masse de sucres dans 500 mL du soda de l’exemple.",
+     "Qu’est-ce que le Nutri-Score ?",
+     "Pourquoi limiter la consommation de sucres ajoutés ?"
+    ],
+    "test": [
+     "Quelle masse de sucres dans une canette de 330 mL ?",
+     "Combien de morceaux de sucre cela représente-t-il ?",
+     "Quel additif correspond au code E330 ?",
+     "Quelle masse de sucres dans 500 mL du soda ?",
+     "Quelles lettres utilise le Nutri-Score ?"
+    ],
+    "steps": [
+     "Lis les valeurs pour 100 g ou 100 mL.",
+     "Rapporte-les à la portion consommée.",
+     "Compare aux recommandations."
+    ],
+    "answers": [
+     "35 g",
+     "environ 7",
+     "l’acide citrique",
+     "53 g",
+     "de A à E"
+    ]
+   }
+  }
+ }
+}
