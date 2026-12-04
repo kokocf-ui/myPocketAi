@@ -240,6 +240,7 @@ jobs:
           POCKET_KEYSTORE_B64: ${{ secrets.POCKET_KEYSTORE_B64 }}
           POCKET_STORE_PASSWORD: ${{ secrets.POCKET_STORE_PASSWORD }}
           POCKET_KEY_PASSWORD: ${{ secrets.POCKET_KEY_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [[ -z "$POCKET_KEYSTORE_B64" || -z "$POCKET_STORE_PASSWORD" || -z "$POCKET_KEY_PASSWORD" ]]; then
@@ -281,7 +282,17 @@ jobs:
           rm -f "$RUNNER_TEMP/pocket-check.csr"
           echo "POCKET_KEY_ALIAS=$signing_alias" >> "$GITHUB_ENV"
           echo "POCKET_KEYSTORE_PATH=$key_file" >> "$GITHUB_ENV"
-          echo "POCKET_VERSION_CODE=$((500000 + GITHUB_RUN_NUMBER))" >> "$GITHUB_ENV"
+          # Android rejects a lower versionCode over an installed one ("package invalid").
+          # Signed branch-test APKs (education-test-*) number themselves above this
+          # workflow, so the release must also go above every published versionCode.
+          CODE=$((500000 + GITHUB_RUN_NUMBER))
+          PUBLISHED=$(gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --jq '.[].body // ""' | sed -nE 's/.*versionCode[[:space:]]*([0-9]{5,10}).*/\1/p' || true)
+          while read -r PREVIOUS; do
+            if [[ "$PREVIOUS" =~ ^[0-9]+$ ]] && test "$PREVIOUS" -ge "$CODE"; then CODE=$((PREVIOUS + 1)); fi
+          done < <(printf '%s\n' "$PUBLISHED")
+          test "$CODE" -lt 2100000000
+          echo "Release versionCode: $CODE (run floor $((500000 + GITHUB_RUN_NUMBER)))"
+          echo "POCKET_VERSION_CODE=$CODE" >> "$GITHUB_ENV"
       - name: Check JS syntax and mathematics transcription pilot
         run: |
           echo "::group::Signed release source provenance"
@@ -481,7 +492,8 @@ jobs:
             exit 1
           fi
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$APK"
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" | head -1
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" | head -1 | tee "$RUNNER_TEMP/release-badging.txt"
+          grep -F "versionCode='$POCKET_VERSION_CODE'" "$RUNNER_TEMP/release-badging.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: myPocketAI-android-signed-release
@@ -497,7 +509,7 @@ jobs:
           cp android/app/build/outputs/apk/release/app-release.apk myPocketAI-signed-release.apk
           gh release create "$TAG" myPocketAI-signed-release.apk \
             --title "myPocketAI Signed Release (${TAG})" \
-            --notes "Signed Android production APK built from main (${GITHUB_SHA}). Direct mobile download: tap myPocketAI-signed-release.apk below." \
+            --notes "Signed Android production APK built from main (${GITHUB_SHA}); versionCode ${POCKET_VERSION_CODE}. Direct mobile download: tap myPocketAI-signed-release.apk below." \
             --latest
       - name: Remove temporary private signing key
         if: always()
