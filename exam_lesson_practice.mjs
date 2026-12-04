@@ -55,7 +55,7 @@ async function romanianPractice(host,j,subject,stage,grades,course,bac){
    }
    // Math exam headings have precise local counterparts. Other subjects
    // retain an explicit lesson chooser rather than guessing topic matches.
-   const mathFilters={en8:{numbers:/număr|numere|fracți|raport|propor|procent|radical|real/i,algebra:/algebr|ecua|inecua|funcți|expresi/i,geometry2d:/triunghi|patrulater|cerc|plană|asemăn|congruen|pitagora/i,geometry3d:/spațiu|corp|prism|piramid|sfer|cilind|con/i,data:/statistic|probabil|medie|date|diagram/i},bac:{numbers:/număr|numere|complex|matric|determinant|sistem|polinom/i,functions:/funcți|ecua|inecua|exponen|logarit|progres/i,analysis:/limit|contin|deriv|integr|primit/i,geometry:/vector|trigonom|geometr|coordon|distan|dreapt|conic/i}};
+   const mathFilters={en8:{numbers:/număr|numere|fracți|raport|propor|procent|radical|real/i,algebra:/algebr|ecua|inecua|funcți|expresi/i,geometry2d:/triunghi|patrulater|cerc|plană|asemăn|congruen|pitagora/i,geometry3d:/spațiu|corp|prism|piramid|sfer|cilind|con/i,data:/statistic|probabil|medie|date|diagram/i},bac:{numbers:/număr|numere|complex|progres|exponen|logarit|combin|probabil/i,functions:/funcți|ecua|inecua|grafic/i,algebra:/matric|determinant|sistem/i,structures:/lege|compozi|polinom|grup|inel/i,analysis:/limit|contin|deriv/i,integrals:/integr|primit|arie/i,geometry:/vector|trigonom|geometr|coordon|distan|dreapt|conic/i}};
    const filter=subject==='math'?mathFilters[j.exam]?.[j.topic]:null;
    if(filter)items=items.filter(x=>filter.test(x.row.title+' '+x.unit));
    if(!active())return;

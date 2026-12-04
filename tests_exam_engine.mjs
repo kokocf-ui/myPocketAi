@@ -71,4 +71,14 @@ assert.ok(math.items.filter(x=>x.part==='III').every(x=>x.type==='open'&&E.examE
 const ro=JSON.parse(await readFile('public/education/exams/RO/en8-romanian.json','utf8'));
 assert.ok(ro.items.filter(x=>x.type==='open').every(x=>E.examEngineItemPoints(x)===30),'Romanian essays: 30-point barem');
 for(const kind of ['Rezumă','caracteriz','argumentativ','compari'])assert.ok(ro.items.some(x=>x.type==='open'&&x.prompt.includes(kind)||x.type==='open'&&x.explanation.includes(kind)),'essay template '+kind);
-console.log('PASS exam engine: 6 item types, barem scoring, grade estimate, priorities, spaced repetition, streaks, 2 EN VIII banks ('+catalog.banks.map(b=>b.items).join(' + ')+' items) with valid 100-point mocks');
+for(const meta of catalog.banks){const b=JSON.parse(await readFile('public/education/exams/'+meta.file,'utf8'));const s=b.items.filter(x=>x.type==='single');if(s.length>=8){const h=[0,0,0,0];s.forEach(x=>h[x.correct]++);assert.ok(Math.max(...h)<=s.length*0.5,meta.file+': correct choice position is shuffled '+h)}}
+const bacM=JSON.parse(await readFile('public/education/exams/RO/bac-math.json','utf8'));
+assert.equal(bacM.simulation.minutes,180,'BAC: 3 hours');
+assert.ok(bacM.items.filter(x=>x.part&&x.part!=='I').every(x=>x.type==='open'&&E.examEngineItemPoints(x)===5),'BAC math SII/SIII: 5-point a/b/c barem');
+for(let seed=1;seed<=5;seed++){const sim=E.examEngineBuildSimulation(bacM,seed*11);for(const part of ['I','II','III'])assert.equal(sim.filter(x=>String(x.simPart).split('.')[0]===part).reduce((n,x)=>n+E.examEngineItemPoints(x),0),30,'BAC math subiect '+part+' = 30p')}
+const bacR=JSON.parse(await readFile('public/education/exams/RO/bac-romanian.json','utf8'));
+for(let seed=1;seed<=5;seed++){const sim=E.examEngineBuildSimulation(bacR,seed*13);const pts=id=>sim.filter(x=>x.simPart===id).reduce((n,x)=>n+E.examEngineItemPoints(x),0);
+ assert.deepEqual([pts('I.A'),pts('I.B'),pts('II'),pts('III')],[30,20,10,30],'BAC Romanian 30/20/10/30');
+ assert.equal(new Set(sim.filter(x=>x.simPart.startsWith('I.')).map(x=>x.passage)).size,1,'I.A and I.B share the unseen text')}
+assert.ok(bacR.items.filter(x=>x.part==='III').every(x=>x.barem.filter(b=>b.text.startsWith('Redactare')).reduce((n,b)=>n+b.points,0)===12),'BAC essay: 12 writing points');
+console.log('PASS exam engine: 6 item types, barem scoring, grade estimate, priorities, spaced repetition, streaks, '+catalog.banks.length+' banks ('+catalog.banks.map(b=>b.exam+'-'+b.subject+' '+b.items).join(' + ')+' items) with valid 100-point mocks');

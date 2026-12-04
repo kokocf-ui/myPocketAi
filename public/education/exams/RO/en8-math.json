@@ -175,12 +175,12 @@
    "points": 5,
    "prompt": "Rezultatul calculului 24 − 6 · 3 este:",
    "choices": [
+    "18",
     "54",
     "6",
-    "18",
     "12"
    ],
-   "correct": 1,
+   "correct": 2,
    "explanation": "Înmulțirea se face înaintea scăderii: 6 · 3 = 18, apoi 24 − 18 = 6.",
    "steps": [
     "Identifică ordinea operațiilor: întâi înmulțirea.",
@@ -198,12 +198,12 @@
    "points": 5,
    "prompt": "Media aritmetică a numerelor 7, 11 și 15 este:",
    "choices": [
+    "12",
     "10",
     "11",
-    "12",
     "33"
    ],
-   "correct": 1,
+   "correct": 2,
    "explanation": "(7 + 11 + 15) : 3 = 33 : 3 = 11.",
    "steps": [
     "Adună numerele: 33.",
@@ -221,9 +221,9 @@
    "prompt": "Dacă a/6 = 5/3, atunci numărul a este:",
    "choices": [
     "10",
-    "15",
+    "2,5",
     "8",
-    "2,5"
+    "15"
    ],
    "correct": 0,
    "explanation": "Produsul mezilor este egal cu produsul extremilor: 3a = 30, deci a = 10.",
@@ -243,12 +243,12 @@
    "points": 5,
    "prompt": "20% din 350 este:",
    "choices": [
-    "70",
     "35",
     "7",
-    "17,5"
+    "17,5",
+    "70"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "20/100 · 350 = 7000/100 = 70.",
    "steps": [
     "Transformă procentul în fracție: 20/100.",
@@ -266,12 +266,12 @@
    "points": 5,
    "prompt": "Cel mai mic număr natural de forma 2a7 (a este cifră) divizibil cu 3 este:",
    "choices": [
+    "227",
     "207",
     "217",
-    "237",
-    "227"
+    "237"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Suma cifrelor 2 + a + 7 = 9 + a trebuie să fie multiplu de 3; cea mai mică cifră este a = 0, deci 207.",
    "steps": [
     "Criteriul de divizibilitate cu 3: suma cifrelor.",
@@ -289,12 +289,12 @@
    "points": 5,
    "prompt": "Numărul √49 + √16 este egal cu:",
    "choices": [
-    "11",
-    "√65",
     "9",
-    "7"
+    "11",
+    "7",
+    "√65"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "√49 = 7 și √16 = 4, deci suma este 11. Radicalii nu se adună sub același radical.",
    "steps": [
     "√49 = 7.",
@@ -312,12 +312,12 @@
    "points": 5,
    "prompt": "Cel mai mare divizor comun al numerelor 18 și 24 este:",
    "choices": [
+    "12",
     "6",
     "72",
-    "3",
-    "12"
+    "3"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "18 = 2 · 3², 24 = 2³ · 3; factorii comuni la puterea cea mai mică: 2 · 3 = 6.",
    "steps": [
     "Descompune: 18 = 2 · 3², 24 = 2³ · 3.",
@@ -336,9 +336,9 @@
    "prompt": "Cel mai mic multiplu comun al numerelor 6 și 8 este:",
    "choices": [
     "24",
-    "48",
+    "2",
     "14",
-    "2"
+    "48"
    ],
    "correct": 0,
    "explanation": "6 = 2 · 3, 8 = 2³; toți factorii la puterea cea mai mare: 2³ · 3 = 24.",
@@ -359,9 +359,9 @@
    "prompt": "Soluția ecuației 3x − 5 = 16 este:",
    "choices": [
     "7",
+    "21",
     "11/3",
-    "3",
-    "21"
+    "3"
    ],
    "correct": 0,
    "explanation": "3x = 21, deci x = 7. Verificare: 3 · 7 − 5 = 16.",
@@ -381,12 +381,12 @@
    "points": 5,
    "prompt": "Mulțimea A = {x ∈ ℝ | −2 ≤ x < 5} scrisă ca interval este:",
    "choices": [
-    "[−2; 5)",
+    "[−2; 5]",
     "(−2; 5]",
-    "(−2; 5)",
-    "[−2; 5]"
+    "[−2; 5)",
+    "(−2; 5)"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "„≤” înseamnă capăt inclus (paranteză dreaptă), „<” înseamnă capăt exclus (paranteză rotundă).",
    "steps": [
     "−2 este inclus: [−2.",
@@ -426,12 +426,12 @@
    "points": 5,
    "prompt": "Valoarea expresiei (−3)² − 2³ este:",
    "choices": [
-    "1",
-    "−17",
     "17",
-    "−1"
+    "−1",
+    "1",
+    "−17"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "(−3)² = 9 (exponent par), 2³ = 8, iar 9 − 8 = 1.",
    "steps": [
     "(−3)² = 9.",
@@ -450,8 +450,8 @@
    "prompt": "Dacă x + y = 12 și x − y = 4, atunci x este egal cu:",
    "choices": [
     "8",
-    "4",
     "6",
+    "4",
     "16"
    ],
    "correct": 0,
@@ -472,12 +472,12 @@
    "points": 5,
    "prompt": "Un produs costă 80 de lei. După o ieftinire cu 15%, produsul costă:",
    "choices": [
-    "68 de lei",
-    "65 de lei",
     "72 de lei",
-    "12 lei"
+    "65 de lei",
+    "12 lei",
+    "68 de lei"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "15% din 80 = 12 lei; 80 − 12 = 68 de lei.",
    "steps": [
     "Calculează reducerea: 15/100 · 80 = 12.",
@@ -494,12 +494,12 @@
    "points": 5,
    "prompt": "Rezultatul calculului 2⁵ : 2³ este:",
    "choices": [
-    "4",
+    "1",
     "2",
-    "8",
-    "1"
+    "4",
+    "8"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "La împărțirea puterilor cu aceeași bază se scad exponenții: 2⁵⁻³ = 2² = 4.",
    "steps": [
     "Aceeași bază: scazi exponenții.",
@@ -516,12 +516,12 @@
    "points": 5,
    "prompt": "Inversul numărului 0,25 este:",
    "choices": [
-    "4",
     "−0,25",
+    "1/4",
     "2,5",
-    "1/4"
+    "4"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "0,25 = 1/4, iar inversul lui 1/4 este 4 (produsul lor este 1).",
    "steps": [
     "Scrie 0,25 = 1/4.",
@@ -538,12 +538,12 @@
    "points": 5,
    "prompt": "Raportul dintre 45 de minute și 2 ore, scris ca fracție ireductibilă, este:",
    "choices": [
-    "3/8",
-    "45/2",
     "3/4",
+    "45/2",
+    "3/8",
     "8/3"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Aceeași unitate: 2 ore = 120 min. 45/120 = 3/8.",
    "steps": [
     "Transformă în minute: 2 h = 120 min.",
@@ -562,8 +562,8 @@
    "choices": [
     "21",
     "14",
-    "7",
-    "15"
+    "15",
+    "7"
    ],
    "correct": 0,
    "explanation": "a/2 = b/3 = k ⇒ 5k = 35, k = 7, b = 21.",
@@ -583,12 +583,12 @@
    "points": 5,
    "prompt": "Modulul numărului −7,5 este:",
    "choices": [
-    "7,5",
-    "−7,5",
     "0",
-    "75"
+    "75",
+    "7,5",
+    "−7,5"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Modulul este distanța până la 0, deci este nenegativ: |−7,5| = 7,5.",
    "steps": []
   },
@@ -603,8 +603,8 @@
    "prompt": "Media geometrică a numerelor 4 și 9 este:",
    "choices": [
     "6",
-    "6,5",
     "13",
+    "6,5",
     "36"
    ],
    "correct": 0,
@@ -625,9 +625,9 @@
    "prompt": "Dacă 5 caiete costă 35 de lei, atunci 8 caiete de același fel costă:",
    "choices": [
     "56 de lei",
+    "63 de lei",
     "40 de lei",
-    "48 de lei",
-    "63 de lei"
+    "48 de lei"
    ],
    "correct": 0,
    "explanation": "Un caiet costă 35 : 5 = 7 lei; 8 caiete costă 56 de lei.",
@@ -646,12 +646,12 @@
    "points": 5,
    "prompt": "Se aruncă un zar. Probabilitatea de a obține un număr par este:",
    "choices": [
-    "1/2",
-    "1/3",
     "1/6",
-    "2/3"
+    "1/3",
+    "2/3",
+    "1/2"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Cazuri favorabile: 2, 4, 6 (trei); cazuri posibile: șase. P = 3/6 = 1/2.",
    "steps": [
     "Cazuri posibile: 6.",
@@ -669,12 +669,12 @@
    "points": 5,
    "prompt": "Într-o urnă sunt 4 bile albe și 6 bile negre. Probabilitatea de a extrage o bilă albă este:",
    "choices": [
-    "2/5",
+    "1/4",
     "2/3",
-    "3/5",
-    "1/4"
+    "2/5",
+    "3/5"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "P = 4/10 = 2/5.",
    "steps": [
     "Total bile: 10.",
@@ -693,8 +693,8 @@
    "prompt": "Expresia (x + 3)² este egală cu:",
    "choices": [
     "x² + 6x + 9",
-    "x² + 9",
     "x² + 3x + 9",
+    "x² + 9",
     "x² + 6x + 6"
    ],
    "correct": 0,
@@ -736,12 +736,12 @@
    "points": 5,
    "prompt": "Se consideră funcția f: ℝ → ℝ, f(x) = 2x − 1. Valoarea f(3) este:",
    "choices": [
-    "5",
-    "7",
+    "1",
     "6",
-    "1"
+    "7",
+    "5"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "f(3) = 2 · 3 − 1 = 5.",
    "steps": []
   },
@@ -756,9 +756,9 @@
    "prompt": "Care punct aparține graficului funcției f: ℝ → ℝ, f(x) = 2x − 1?",
    "choices": [
     "A(1; 1)",
+    "D(−1; 1)",
     "B(0; 1)",
-    "C(2; 2)",
-    "D(−1; 1)"
+    "C(2; 2)"
    ],
    "correct": 0,
    "explanation": "f(1) = 1, deci A(1; 1) ∈ Gf. Pentru celelalte: f(0) = −1, f(2) = 3, f(−1) = −3.",
@@ -777,12 +777,12 @@
    "points": 5,
    "prompt": "Numărul de 3 ori mai mare decât 1,5 este:",
    "choices": [
-    "4,5",
-    "0,5",
     "1,8",
-    "4,15"
+    "4,15",
+    "4,5",
+    "0,5"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "„De 3 ori mai mare” înseamnă înmulțire: 1,5 · 3 = 4,5.",
    "steps": []
   },
@@ -797,9 +797,9 @@
    "prompt": "Mulțimea soluțiilor naturale ale inecuației 2x + 1 < 7 este:",
    "choices": [
     "{0, 1, 2}",
-    "{1, 2}",
     "{0, 1, 2, 3}",
-    "{3}"
+    "{3}",
+    "{1, 2}"
    ],
    "correct": 0,
    "explanation": "2x < 6 ⇒ x < 3; numerele naturale mai mici decât 3 sunt 0, 1, 2.",
@@ -819,12 +819,12 @@
    "points": 5,
    "prompt": "Descompunerea în factori a expresiei x² − 9 este:",
    "choices": [
-    "(x − 3)(x + 3)",
-    "(x − 9)(x + 1)",
     "(x − 3)²",
-    "x(x − 9)"
+    "(x − 9)(x + 1)",
+    "x(x − 9)",
+    "(x − 3)(x + 3)"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Diferența de pătrate: a² − b² = (a − b)(a + b), cu b = 3.",
    "steps": []
   },
@@ -838,12 +838,12 @@
    "points": 5,
    "prompt": "Forma raționalizată a numărului 6/√3 este:",
    "choices": [
-    "2√3",
+    "6√3",
     "√3",
     "3√2",
-    "6√3"
+    "2√3"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "6/√3 = 6√3/3 = 2√3.",
    "steps": [
     "Amplifică cu √3: 6√3/3.",
@@ -861,9 +861,9 @@
    "prompt": "Media aritmetică a două numere este 15. Dacă unul dintre numere este 12, celălalt este:",
    "choices": [
     "18",
+    "27",
     "3",
-    "15",
-    "27"
+    "15"
    ],
    "correct": 0,
    "explanation": "Suma numerelor este 2 · 15 = 30, deci celălalt este 30 − 12 = 18.",
@@ -881,8 +881,8 @@
    "choices": [
     "5/6",
     "2/5",
-    "1/6",
-    "2/6"
+    "2/6",
+    "1/6"
    ],
    "correct": 0,
    "explanation": "Numitor comun 6: 3/6 + 2/6 = 5/6. Nu se adună numitorii.",
@@ -898,12 +898,12 @@
    "points": 5,
    "prompt": "Într-o clasă sunt 12 fete și 18 băieți. Procentul fetelor din clasă este:",
    "choices": [
-    "40%",
     "12%",
-    "60%",
-    "66%"
+    "40%",
+    "66%",
+    "60%"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "12/30 = 0,4 = 40%.",
    "steps": [
     "Total elevi: 30.",
@@ -921,9 +921,9 @@
    "prompt": "Media aritmetică a notelor 6, 7, 7, 9 și 10 este:",
    "choices": [
     "7,8",
-    "7",
+    "39",
     "8",
-    "39"
+    "7"
    ],
    "correct": 0,
    "explanation": "Suma notelor este 39, iar 39 : 5 = 7,8.",
@@ -942,12 +942,12 @@
    "points": 5,
    "prompt": "Într-o cutie sunt 3 bile roșii, 5 bile albe și 2 bile verzi. Probabilitatea de a extrage o bilă care NU este albă este:",
    "choices": [
-    "1/2",
-    "1/5",
     "3/10",
-    "7/10"
+    "7/10",
+    "1/5",
+    "1/2"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Bile care nu sunt albe: 3 + 2 = 5 din 10, deci P = 5/10 = 1/2.",
    "steps": [
     "Total: 10 bile.",
@@ -965,12 +965,12 @@
    "points": 5,
    "prompt": "Un elev a citit 12 pagini luni, 18 pagini marți și 15 pagini miercuri. În medie, elevul a citit pe zi:",
    "choices": [
+    "16 pagini",
     "15 pagini",
     "45 de pagini",
-    "14 pagini",
-    "16 pagini"
+    "14 pagini"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "(12 + 18 + 15) : 3 = 45 : 3 = 15 pagini.",
    "steps": []
   },
@@ -984,12 +984,12 @@
    "points": 5,
    "prompt": "Complementul unghiului cu măsura de 35° are măsura:",
    "choices": [
+    "65°",
     "55°",
     "145°",
-    "65°",
     "35°"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Unghiurile complementare au suma 90°: 90° − 35° = 55°.",
    "steps": []
   },
@@ -1003,12 +1003,12 @@
    "points": 5,
    "prompt": "Suplementul unghiului cu măsura de 120° are măsura:",
    "choices": [
-    "60°",
     "30°",
-    "240°",
-    "120°"
+    "120°",
+    "60°",
+    "240°"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Unghiurile suplementare au suma 180°: 180° − 120° = 60°.",
    "steps": []
   },
@@ -1023,8 +1023,8 @@
    "prompt": "În triunghiul ABC, m(∢A) = 50° și m(∢B) = 60°. Măsura unghiului C este:",
    "choices": [
     "70°",
-    "80°",
     "110°",
+    "80°",
     "90°"
    ],
    "correct": 0,
@@ -1041,12 +1041,12 @@
    "points": 5,
    "prompt": "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Ipotenuza are lungimea:",
    "choices": [
-    "10 cm",
-    "14 cm",
     "7 cm",
-    "12 cm"
+    "12 cm",
+    "14 cm",
+    "10 cm"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Teorema lui Pitagora: i² = 36 + 64 = 100, i = 10 cm.",
    "steps": [
     "i² = c₁² + c₂².",
@@ -1065,9 +1065,9 @@
    "prompt": "Aria unui triunghi dreptunghic cu catetele de 6 cm și 8 cm este:",
    "choices": [
     "24 cm²",
+    "10 cm²",
     "48 cm²",
-    "14 cm²",
-    "10 cm²"
+    "14 cm²"
    ],
    "correct": 0,
    "explanation": "A = c₁ · c₂ / 2 = 48 / 2 = 24 cm².",
@@ -1083,12 +1083,12 @@
    "points": 5,
    "prompt": "Perimetrul unui pătrat cu latura de 7 cm este:",
    "choices": [
-    "28 cm",
+    "21 cm",
     "49 cm",
-    "14 cm",
-    "21 cm"
+    "28 cm",
+    "14 cm"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "P = 4l = 28 cm (49 cm² ar fi aria).",
    "steps": []
   },
@@ -1103,9 +1103,9 @@
    "prompt": "Aria unui dreptunghi cu dimensiunile de 9 cm și 4 cm este:",
    "choices": [
     "36 cm²",
-    "26 cm²",
+    "18 cm²",
     "13 cm²",
-    "18 cm²"
+    "26 cm²"
    ],
    "correct": 0,
    "explanation": "A = L · l = 36 cm² (26 cm este perimetrul).",
@@ -1121,12 +1121,12 @@
    "points": 5,
    "prompt": "Diagonala unui pătrat cu latura de 5 cm are lungimea:",
    "choices": [
+    "5 cm",
     "5√2 cm",
-    "10 cm",
     "25 cm",
-    "5 cm"
+    "10 cm"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "d = l√2 = 5√2 cm (Pitagora în triunghiul isoscel dreptunghic).",
    "steps": []
   },
@@ -1140,12 +1140,12 @@
    "points": 5,
    "prompt": "Aria unui disc cu raza de 3 cm este:",
    "choices": [
-    "9π cm²",
     "6π cm²",
-    "3π cm²",
-    "9 cm²"
+    "9π cm²",
+    "9 cm²",
+    "3π cm²"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "A = πr² = 9π cm²; 6π cm ar fi lungimea cercului.",
    "steps": []
   },
@@ -1179,9 +1179,9 @@
    "prompt": "Aria unui triunghi echilateral cu latura de 6 cm este:",
    "choices": [
     "9√3 cm²",
+    "6√3 cm²",
     "18 cm²",
-    "36√3 cm²",
-    "6√3 cm²"
+    "36√3 cm²"
    ],
    "correct": 0,
    "explanation": "A = l²√3/4 = 36√3/4 = 9√3 cm².",
@@ -1198,9 +1198,9 @@
    "prompt": "Înălțimea unui triunghi echilateral cu latura de 6 cm are lungimea:",
    "choices": [
     "3√3 cm",
-    "6√3 cm",
+    "√3 cm",
     "3 cm",
-    "√3 cm"
+    "6√3 cm"
    ],
    "correct": 0,
    "explanation": "h = l√3/2 = 3√3 cm.",
@@ -1216,12 +1216,12 @@
    "points": 5,
    "prompt": "Un trapez are bazele de 10 cm și 6 cm și înălțimea de 4 cm. Aria trapezului este:",
    "choices": [
-    "32 cm²",
     "64 cm²",
     "40 cm²",
-    "20 cm²"
+    "20 cm²",
+    "32 cm²"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "A = (B + b) · h / 2 = 16 · 4 / 2 = 32 cm².",
    "steps": []
   },
@@ -1235,12 +1235,12 @@
    "points": 5,
    "prompt": "Un romb are diagonalele de 6 cm și 8 cm. Latura rombului are lungimea:",
    "choices": [
-    "5 cm",
-    "7 cm",
     "10 cm",
-    "14 cm"
+    "7 cm",
+    "14 cm",
+    "5 cm"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Diagonalele rombului sunt perpendiculare și se înjumătățesc: l² = 3² + 4² = 25, l = 5 cm.",
    "steps": []
   },
@@ -1255,9 +1255,9 @@
    "prompt": "Volumul unui cub cu muchia de 3 cm este:",
    "choices": [
     "27 cm³",
-    "9 cm³",
+    "18 cm³",
     "54 cm³",
-    "18 cm³"
+    "9 cm³"
    ],
    "correct": 0,
    "explanation": "V = l³ = 27 cm³.",
@@ -1273,12 +1273,12 @@
    "points": 5,
    "prompt": "Aria totală a unui cub cu muchia de 4 cm este:",
    "choices": [
+    "48 cm²",
     "96 cm²",
     "64 cm²",
-    "16 cm²",
-    "48 cm²"
+    "16 cm²"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "At = 6l² = 6 · 16 = 96 cm².",
    "steps": []
   },
@@ -1292,12 +1292,12 @@
    "points": 5,
    "prompt": "Volumul unui paralelipiped dreptunghic cu dimensiunile 2 cm, 3 cm și 4 cm este:",
    "choices": [
+    "26 cm³",
     "24 cm³",
     "9 cm³",
-    "52 cm³",
-    "26 cm³"
+    "52 cm³"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "V = L · l · h = 24 cm³ (52 cm² este aria totală).",
    "steps": []
   },
@@ -1311,12 +1311,12 @@
    "points": 5,
    "prompt": "Diagonala unui cub cu muchia de 2 cm are lungimea:",
    "choices": [
-    "2√3 cm",
+    "6 cm",
     "2√2 cm",
     "4 cm",
-    "6 cm"
+    "2√3 cm"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "d = l√3 = 2√3 cm (2√2 cm este diagonala unei fețe).",
    "steps": []
   },
@@ -1330,12 +1330,12 @@
    "points": 5,
    "prompt": "Un paralelipiped dreptunghic are dimensiunile 3 cm, 4 cm și 12 cm. Diagonala lui are lungimea:",
    "choices": [
-    "13 cm",
-    "19 cm",
     "12 cm",
-    "169 cm"
+    "13 cm",
+    "169 cm",
+    "19 cm"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "d = √(9 + 16 + 144) = √169 = 13 cm.",
    "steps": []
   },
@@ -1349,12 +1349,12 @@
    "points": 5,
    "prompt": "Volumul unui cilindru circular drept cu raza de 2 cm și înălțimea de 5 cm este:",
    "choices": [
-    "20π cm³",
     "10π cm³",
+    "20 cm³",
     "40π cm³",
-    "20 cm³"
+    "20π cm³"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "V = πR²h = π · 4 · 5 = 20π cm³.",
    "steps": []
   },
@@ -1368,12 +1368,12 @@
    "points": 5,
    "prompt": "Un con circular drept are raza de 3 cm și înălțimea de 4 cm. Generatoarea conului are lungimea:",
    "choices": [
-    "5 cm",
     "7 cm",
+    "5 cm",
     "25 cm",
     "√7 cm"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "G² = R² + h² = 9 + 16 = 25, G = 5 cm.",
    "steps": []
   },
@@ -1387,12 +1387,12 @@
    "points": 5,
    "prompt": "Volumul unui con circular drept cu raza de 3 cm și înălțimea de 4 cm este:",
    "choices": [
-    "12π cm³",
-    "36π cm³",
+    "24π cm³",
     "15π cm³",
-    "24π cm³"
+    "36π cm³",
+    "12π cm³"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "V = πR²h/3 = π · 9 · 4 / 3 = 12π cm³.",
    "steps": []
   },
@@ -1406,12 +1406,12 @@
    "points": 5,
    "prompt": "Volumul unei sfere cu raza de 3 cm este:",
    "choices": [
-    "36π cm³",
-    "12π cm³",
     "27π cm³",
-    "108π cm³"
+    "12π cm³",
+    "108π cm³",
+    "36π cm³"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "V = 4πR³/3 = 4π · 27 / 3 = 36π cm³.",
    "steps": []
   },
@@ -1425,12 +1425,12 @@
    "points": 5,
    "prompt": "O piramidă patrulateră regulată are latura bazei de 6 cm și înălțimea de 4 cm. Volumul piramidei este:",
    "choices": [
-    "48 cm³",
     "144 cm³",
-    "72 cm³",
-    "24 cm³"
+    "24 cm³",
+    "48 cm³",
+    "72 cm³"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "V = Ab · h / 3 = 36 · 4 / 3 = 48 cm³.",
    "steps": []
   },
@@ -1445,9 +1445,9 @@
    "prompt": "O piramidă patrulateră regulată are latura bazei de 6 cm și înălțimea de 4 cm. Apotema piramidei are lungimea:",
    "choices": [
     "5 cm",
+    "√52 cm",
     "7 cm",
-    "4 cm",
-    "√52 cm"
+    "4 cm"
    ],
    "correct": 0,
    "explanation": "Apotema bazei este 3 cm; ap² = 4² + 3² = 25, ap = 5 cm.",
@@ -1467,12 +1467,12 @@
    "points": 5,
    "prompt": "Numărul muchiilor unui cub este:",
    "choices": [
-    "12",
-    "8",
     "6",
+    "8",
+    "12",
     "24"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Cubul are 8 vârfuri, 6 fețe și 12 muchii.",
    "steps": []
   },
@@ -1487,9 +1487,9 @@
    "prompt": "O prismă triunghiulară are numărul fețelor egal cu:",
    "choices": [
     "5",
-    "6",
+    "3",
     "9",
-    "3"
+    "6"
    ],
    "correct": 0,
    "explanation": "Două baze triunghiulare și trei fețe laterale: 5 fețe.",
@@ -1505,12 +1505,12 @@
    "points": 5,
    "prompt": "În triunghiul ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = 14 cm. Lungimea segmentului MN este:",
    "choices": [
-    "7 cm",
+    "3,5 cm",
     "14 cm",
-    "28 cm",
-    "3,5 cm"
+    "7 cm",
+    "28 cm"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Linia mijlocie este jumătate din latura paralelă cu ea: MN = BC/2 = 7 cm.",
    "steps": []
   },
@@ -1524,12 +1524,12 @@
    "points": 5,
    "prompt": "Un unghi înscris într-un semicerc are măsura:",
    "choices": [
-    "90°",
+    "60°",
     "180°",
-    "45°",
-    "60°"
+    "90°",
+    "45°"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Unghiul înscris are jumătate din măsura arcului cuprins: 180°/2 = 90°.",
    "steps": []
   },
@@ -1543,12 +1543,12 @@
    "points": 5,
    "prompt": "Două drepte perpendiculare pe același plan sunt:",
    "choices": [
-    "paralele",
     "perpendiculare",
     "concurente",
-    "necoplanare"
+    "necoplanare",
+    "paralele"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Teoremă: două drepte perpendiculare pe același plan sunt paralele.",
    "steps": []
   },
@@ -1562,12 +1562,12 @@
    "points": 5,
    "prompt": "Valoarea lui sin 30° este:",
    "choices": [
-    "1/2",
-    "√3/2",
+    "1",
     "√2/2",
-    "1"
+    "√3/2",
+    "1/2"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "sin 30° = 1/2; √3/2 este sin 60°.",
    "steps": []
   },
@@ -1581,12 +1581,12 @@
    "points": 5,
    "prompt": "Într-un triunghi dreptunghic, un unghi ascuțit are 30°, iar ipotenuza are 12 cm. Cateta opusă unghiului de 30° are lungimea:",
    "choices": [
-    "6 cm",
-    "12 cm",
     "6√3 cm",
+    "12 cm",
+    "6 cm",
     "4 cm"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Teorema unghiului de 30°: cateta opusă este jumătate din ipotenuză, 6 cm.",
    "steps": []
   },
@@ -2498,5 +2498,5 @@
    "explanation": "Rezolvarea standard: desfacerea parantezelor, separarea termenilor, reducerea, verificarea."
   }
  ],
- "version": "20067e22283e2b87e50d5a0162e1d0f2272a859a65f2be6a3494fa04656daddc"
+ "version": "abb04183b65d7e8ffaef0c98060be5b13ba80cf8d8b3ef6d8b42ccdac083e220"
 }

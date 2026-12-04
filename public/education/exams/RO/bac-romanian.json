@@ -1,0 +1,3389 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "romanian",
+ "language": "ro",
+ "title": "Bacalaureat — Limba și literatura română (profil real / tehnologic)",
+ "status": "review-pending",
+ "track": "real-tehnologic",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Texte și itemi ORIGINALI de antrenament, construiți după modelul public 2026 al probei E. a). Nu sunt subiecte oficiale; pentru profilul umanist și pedagogic autorii de la eseu diferă — verifică programa profilului tău.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I.A",
+    "label": "Subiectul I · A · 30 de puncte (text la prima vedere)",
+    "take": 5,
+    "passage": true,
+    "passageItems": 5,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I.B",
+    "label": "Subiectul I · B · 20 de puncte (text argumentativ)",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "Subiectul al II-lea · 10 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "Subiectul al III-lea · 30 de puncte (eseu)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "b1": {
+   "title": "Biblioteca de pe strada Fântânii (fragment memorialistic original)",
+   "text": "Am intrat prima dată în biblioteca de pe strada Fântânii într-o iarnă geroasă, mai mult ca să mă încălzesc decât din dragoste de carte. Doamna Iliescu, bibliotecara, m-a privit peste ochelari și nu m-a întrebat nimic. Mi-a pus în mână o carte subțire, cu coperta ruptă, și mi-a spus doar: „Adu-o înapoi când o termini. Nu mai devreme.”\nAm râs atunci de vorbele ei. Peste o săptămână am înțeles. Cartea nu se lăsa terminată în grabă: fiecare pagină mă trimitea înapoi la cea dinainte. Când am returnat-o, doamna Iliescu a deschis un caiet gros, cu foi îngălbenite, și a scris numele meu sub alte zeci de nume. „Acum ești cititor”, a spus, fără niciun zâmbet, de parcă mi-ar fi înmânat o diplomă.\nAni la rând am primit de la ea cărți alese anume, niciodată cele pe care le ceream. Abia mai târziu am aflat că ținea în caietul acela, pentru fiecare copil, o listă cu ce citise și ce i-ar fi trebuit să citească."
+  },
+  "b2": {
+   "title": "O noapte la observator (jurnal de călătorie original)",
+   "text": "Am urcat la observator pe drumul de pământ, când soarele cobora deja după culmile împădurite. Astronomul care ne aștepta, un om scund, cu o căciulă de lână trasă pe urechi, ne-a cerut întâi să stingem telefoanele. „Ochiul are nevoie de douăzeci de minute ca să se obișnuiască cu întunericul. Un singur ecran aprins și o luați de la capăt”, ne-a explicat cu blândețe, dar și cu o fermitate care nu lăsa loc de negociere.\nCât am așteptat, ne-a povestit că lucrează acolo de treizeci de ani și că nu a văzut niciodată două nopți la fel. Apoi a deschis cupola. Prin telescop, Saturn părea o jucărie de argint atârnată în gol, iar inelele lui se vedeau atât de limpede încât cineva din grup a întrebat dacă nu e o fotografie lipită pe lentilă.\nLa coborâre, astronomul ne-a condus până la poartă cu o lanternă roșie. „Lumina roșie nu strică vederea de noapte”, a spus. „Restul lumii poate aștepta până dimineață.”"
+  },
+  "b3": {
+   "title": "Prima repetiție (fragment de memorii original)",
+   "text": "La prima repetiție am ajuns cu o oră mai devreme și am găsit scena goală, luminată doar de un bec atârnat de un fir lung. Regizorul stătea în sala întunecată, cu picioarele pe spătarul scaunului din față. Nu s-a ridicat când am intrat. „Spune replica de început”, mi-a cerut. Am spus-o, cu toată emoția pe care o adunasem de săptămâni.\n„Prea frumos”, a răspuns. „Personajul tău nu știe că e frumos ce spune. Mai încearcă.”\nAm încercat de nouăsprezece ori. La a douăzecea, vocea mi s-a frânt de oboseală și am rostit replica aproape în șoaptă. Abia atunci regizorul și-a dat jos picioarele de pe scaun. „Asta e. Acum ține minte cât te-a costat.”\nAm jucat rolul acela peste o sută de seri. De fiecare dată, înainte de a intra în scenă, mi-am amintit becul atârnat și cele nouăsprezece încercări greșite, pe care le socotesc și azi cea mai bună lecție de teatru pe care am primit-o."
+  },
+  "b4": {
+   "title": "Scrisoare către bunicul (text epistolar original)",
+   "text": "Dragă bunicule,\nÎți scriu din căminul studențesc, unde am învățat, în sfârșit, să fac mămăliga așa cum o făceai tu, fără cocoloașe. Mi-au trebuit trei săptămâni și câteva oale arse. Colegii de cameră râd de mine, pentru că le spun că un mălai bun trebuie turnat „ca ploaia de vară, nu ca aversa”, dar acum mănâncă toți din oala mea.\nCursurile sunt grele. La matematică, profesorul ne-a spus în prima zi că nu așteaptă să înțelegem totul imediat, ci să nu renunțăm înainte de a înțelege. M-am gândit atunci la tine și la grădina pe care o lucrai fără grabă, chiar și în anii în care grindina strica totul.\nNu-ți face griji pentru bani; am găsit de lucru la biblioteca facultății, sâmbăta. Pun cărțile la locul lor și, când nu vine nimeni, citesc. Mă întorc acasă de sărbători și îți aduc o carte despre albine, ca să vezi că și la oraș se știu lucruri despre ele.\nCu drag, nepotul tău, Andrei"
+  },
+  "b5": {
+   "title": "Atelierul lutierului (fragment eseistic original)",
+   "text": "În atelierul lutierului miroase a rășină și a lemn vechi. Pe pereți atârnă viori neterminate, fără corzi, ca niște păsări care încă nu au învățat să cânte. Meșterul lucrează la o singură vioară câteva luni. Alege lemnul de molid după inele: cu cât sunt mai dese și mai drepte, cu atât arborele a crescut mai încet, iar sunetul va fi mai curat.\n„Oamenii cred că viorile bune sunt făcute de mâini îndemânatice”, spune el, rotind în lumină o placă subțire. „De fapt, sunt făcute de răbdare. Mâinile se învață în câțiva ani. Răbdarea, toată viața.”\nCând o vioară e gata, nu o vinde imediat. O lasă să fie cântată câteva săptămâni de elevii școlii de muzică din apropiere. Spune că un instrument nou are glasul încordat, ca un om care vorbește într-o limbă străină, și că abia după ce a fost cântat își găsește vocea. Abia atunci acceptă să se despartă de el."
+  },
+  "b6": {
+   "title": "Antrenorul (fragment memorialistic original)",
+   "text": "Antrenoarea noastră de gimnastică nu ridica niciodată vocea. Când greșeam un element, se apropia, ne punea mâna pe umăr și spunea același lucru: „Bine. Acum știi cum nu se face.” La început ni se părea o glumă; mai târziu am înțeles că pentru ea greșeala era o informație, nu o vină.\nÎntr-un an, Irina, cea mai talentată dintre noi, a căzut la concursul național și a plâns pe bancă până la sfârșitul competiției. A doua zi nu a mai venit la sală, nici în săptămâna următoare. Antrenoarea nu a sunat-o. A pus doar, în fiecare dimineață, o sticlă cu apă și un prosop pe locul ei din vestiar.\nDupă o lună, Irina s-a întors. Nimeni nu a întrebat-o nimic. Antrenoarea i-a arătat bârna și i-a spus: „Începem de unde ai rămas.” În primăvară, Irina a câștigat medalia pe care o pierduse, iar sticla cu apă a rămas, ani la rând, pe locul ei din vestiar."
+  }
+ },
+ "chapters": [
+  {
+   "id": "reading",
+   "title": "Lectură și înțelegere",
+   "lesson": {
+    "summary": "Subiectul I A pornește de la un text la prima vedere, de obicei memorialistic, epistolar sau publicistic. Cele cinci cerințe valorează câte 6 puncte și se rezolvă în enunțuri complete, cu informații luate din text.",
+    "keyPoints": [
+     "Răspunde în enunțuri: reformulează cerința în răspuns.",
+     "La „sensul din text”, dă sensul contextual, nu definiția generală.",
+     "„Menționează” și „Precizează” cer informații explicite; „Explică” cere legătura cauză–efect.",
+     "La cerința de 30–50 de cuvinte, numește trăsătura și ilustreaz-o cu o secvență.",
+     "Nu repeta textul integral; citează scurt, între ghilimele."
+    ],
+    "formulas": [
+     "Răspuns = informație din text + formulare proprie",
+     "Trăsătură = numire + secvență-suport + explicație"
+    ],
+    "example": "„Indică sensul secvenței «nu se lăsa terminată în grabă»” → Cartea cerea o lectură lentă și atentă."
+   }
+  },
+  {
+   "id": "text",
+   "title": "Limba și stilul",
+   "lesson": {
+    "summary": "Subiectul al II-lea (10 puncte) cere minimum 50 de cuvinte despre un element al unui fragment literar: perspectiva narativă, rolul notațiilor autorului, modalitățile de caracterizare, imaginile artistice. Conținutul valorează 6 puncte, redactarea 4.",
+    "keyPoints": [
+     "Perspectivă obiectivă: narator omniscient, persoana a III-a; subiectivă: narator-personaj, persoana I.",
+     "Notațiile autorului (didascaliile) indică gesturi, ton, decor — rolul lor este caracterizarea și construirea conflictului.",
+     "Caracterizare directă (narator, alte personaje, autocaracterizare) și indirectă (fapte, limbaj, gesturi).",
+     "Figurile de stil se numesc corect și se leagă de ideea poetică.",
+     "Redactarea: limba literară, logica ideilor, ortografia, punctuația — câte 1 punct."
+    ],
+    "formulas": [
+     "Răspuns = termen de specialitate + explicație + secvență din text"
+    ],
+    "example": "„MARIA (cu glas tremurat)” — notația arată emoția personajului și tensiunea scenei."
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Text argumentativ",
+   "lesson": {
+    "summary": "Subiectul I B (20 de puncte) cere un text argumentativ de minimum 150 de cuvinte: o opinie, două argumente dezvoltate — unul raportat la fragmentul dat, celălalt la experiența personală sau culturală — și o concluzie.",
+    "keyPoints": [
+     "Opinia se formulează clar de la început („Consider că…”).",
+     "Fiecare argument: enunț + explicație + exemplu.",
+     "Conectorii (în primul rând, de asemenea, prin urmare) sunt punctați separat.",
+     "Concluzia reia opinia, fără argumente noi.",
+     "Sub 150 de cuvinte nu se acordă punctajul pentru redactare."
+    ],
+    "formulas": [
+     "Opinie (1p) + 2 argumente (5p + 5p) + concluzie (1p) + redactare (8p)"
+    ],
+    "example": "„Consider că un eșec poate deveni un punct de plecare. În primul rând, în fragment, Irina…”"
+   }
+  },
+  {
+   "id": "literary",
+   "title": "Analiză și eseu literar",
+   "lesson": {
+    "summary": "Subiectul al III-lea (30 de puncte) este eseul de minimum 400 de cuvinte despre o operă studiată: temă și viziune, construcția unui personaj, relația dintre două personaje sau particularitățile unui text poetic. 18 puncte sunt pentru conținut (3 repere × 6), 12 pentru redactare.",
+    "keyPoints": [
+     "Încadrează opera: autor, an, specie, curent literar — cu argumente.",
+     "Tema și viziunea se ilustrează prin două episoade/secvențe comentate, nu povestite.",
+     "La personaj: statut (social, psihologic, moral) + trăsătură ilustrată prin două scene.",
+     "La poezie: două imagini/idei poetice + două elemente de compoziție sau limbaj.",
+     "Structura: introducere, cuprins, încheiere; 400 de cuvinte minimum."
+    ],
+    "formulas": [
+     "Eseu = încadrare + 2 secvențe comentate + 2 elemente de structură/limbaj",
+     "Redactare: 1 + 1 + 3 + 2 + 2 + 2 + 1 = 12 puncte"
+    ],
+    "example": "„Ion” (1920): roman realist obiectiv; simetria incipit–final prin imaginea drumului."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare și simulare",
+   "lesson": {
+    "summary": "Simularea are structura probei pentru profilul real: Subiectul I (A — 5 × 6p, B — 20p), Subiectul al II-lea (10p), Subiectul al III-lea (30p), plus 10 puncte din oficiu, în 3 ore. Evaluarea se face după barem, prin autoevaluare sau cu verificarea AI orientativă.",
+    "keyPoints": [
+     "Împarte timpul: aproximativ 50 de minute pentru Subiectul I, 20 pentru al II-lea, 90 pentru eseu, 20 pentru recitire.",
+     "Scrie planul eseului înainte de redactare.",
+     "Numără cuvintele la textul argumentativ și la eseu.",
+     "Profilul umanist are alte autori la eseu; verifică programa profilului tău.",
+     "Ortografia și punctuația se punctează la toate subiectele."
+    ],
+    "example": "Nota estimată = (punctaj + 10) / 10; de exemplu 66 de puncte din 90 ⇒ nota 7,60."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ro-bac-r-a11",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „geroasă” și al secvenței „nu se lăsa terminată în grabă”.",
+   "barem": [
+    {
+     "text": "Sensul cuvântului „geroasă”: foarte rece, cu ger",
+     "points": 3
+    },
+    {
+     "text": "Sensul secvenței: cartea cerea o lectură lentă, atentă",
+     "points": 3
+    }
+   ],
+   "explanation": "„geroasă” = foarte friguroasă; „nu se lăsa terminată în grabă” = cartea nu putea fi citită repede, impunea întoarceri și reflecție.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-a12",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează motivul pentru care naratorul a intrat prima dată în bibliotecă.",
+   "barem": [
+    {
+     "text": "Precizarea motivului: ca să se încălzească",
+     "points": 4
+    },
+    {
+     "text": "Formularea răspunsului în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "A intrat „mai mult ca să mă încălzesc decât din dragoste de carte”.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-a13",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează ce făcea doamna Iliescu în caietul gros, așa cum reiese din finalul textului.",
+   "barem": [
+    {
+     "text": "Ținea o listă cu ce citise fiecare copil",
+     "points": 3
+    },
+    {
+     "text": "și cu ce i-ar fi trebuit să citească",
+     "points": 3
+    }
+   ],
+   "explanation": "Ținea, pentru fiecare copil, o listă cu lecturile făcute și cu cele recomandate.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-a14",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică de ce naratorul a râs inițial de îndemnul „Adu-o înapoi când o termini. Nu mai devreme.”",
+   "barem": [
+    {
+     "text": "Identificarea motivului: îndemnul i s-a părut inutil/ciudat (credea că va citi repede cartea subțire)",
+     "points": 3
+    },
+    {
+     "text": "Explicarea schimbării: peste o săptămână a înțeles că lectura cere timp",
+     "points": 3
+    }
+   ],
+   "explanation": "Cartea părea subțire și ușoară, deci recomandarea de a nu o returna „mai devreme” i s-a părut de prisos; abia citind-o a înțeles că lectura atentă cere timp.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-a15",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, o trăsătură a doamnei Iliescu, așa cum reiese din textul dat.",
+   "barem": [
+    {
+     "text": "Numirea unei trăsături adecvate (de exemplu: discreția, grija pentru formarea cititorilor)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea trăsăturii cu o secvență din text",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Doamna Iliescu este discretă și atentă la fiecare copil: nu pune întrebări, dar notează într-un caiet ce a citit fiecare și ce ar trebui să citească, alegându-le cărți potrivite, nu pe cele cerute.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-b11",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă un adult care recomandă lecturi îi poate influența sau nu pe tineri să devină cititori, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan orientativ: opinie (de exemplu, da, îi poate influența); argument 1 din text — doamna Iliescu alege cărți potrivite și îl transformă pe narator în „cititor”; argument 2 — experiență personală/culturală (un profesor, un club de lectură); concluzie care reia opinia. Folosește conectori: în primul rând, de asemenea, prin urmare.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-r11",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Modul de expunere predominant în fragmentul „Biblioteca de pe strada Fântânii” este:",
+   "choices": [
+    "narațiunea",
+    "descrierea",
+    "dialogul",
+    "argumentarea"
+   ],
+   "correct": 0,
+   "explanation": "Textul relatează întâmplări în ordine (prima vizită, returnarea cărții, anii următori), deci predomină narațiunea; dialogul apare doar în replici scurte.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-r12",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Ghilimelele din secvența „Acum ești cititor” marchează:",
+   "choices": [
+    "un cuvânt folosit ironic",
+    "un titlu de carte",
+    "un citat dintr-un document",
+    "vorbirea directă a bibliotecarei"
+   ],
+   "correct": 3,
+   "explanation": "Ghilimelele redau exact cuvintele rostite de doamna Iliescu (stil direct).",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-r13",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Comparația „de parcă mi-ar fi înmânat o diplomă” sugerează că:",
+   "choices": [
+    "naratorul terminase școala",
+    "bibliotecara era directoarea școlii",
+    "cartea era un premiu școlar",
+    "înscrierea în caiet avea pentru narator valoarea unei recunoașteri importante"
+   ],
+   "correct": 3,
+   "explanation": "Comparația subliniază solemnitatea momentului: devenirea ca „cititor” e trăită ca o recunoaștere oficială.",
+   "passage": "b1"
+  },
+  {
+   "id": "ro-bac-r-a21",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „culmile” și al secvenței „nu lăsa loc de negociere”.",
+   "barem": [
+    {
+     "text": "„culmile” — vârfurile (dealurilor, munților)",
+     "points": 3
+    },
+    {
+     "text": "secvența — era hotărât, nu accepta excepții",
+     "points": 3
+    }
+   ],
+   "explanation": "„culmile” = vârfurile munților; „nu lăsa loc de negociere” = cerința era fermă, nu putea fi ocolită.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-a22",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează cât timp are nevoie ochiul pentru a se obișnui cu întunericul, conform explicației astronomului.",
+   "barem": [
+    {
+     "text": "Douăzeci de minute",
+     "points": 4
+    },
+    {
+     "text": "Formularea în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "Ochiul are nevoie de douăzeci de minute ca să se obișnuiască cu întunericul.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-a23",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează două informații despre astronom, prezente în text.",
+   "barem": [
+    {
+     "text": "Prima informație (de exemplu: este scund, poartă o căciulă de lână)",
+     "points": 3
+    },
+    {
+     "text": "A doua informație (de exemplu: lucrează acolo de treizeci de ani)",
+     "points": 3
+    }
+   ],
+   "explanation": "De exemplu: este un om scund, cu căciulă de lână; lucrează la observator de treizeci de ani; nu a văzut niciodată două nopți la fel.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-a24",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică de ce astronomul folosește o lanternă roșie la coborâre.",
+   "barem": [
+    {
+     "text": "Lumina roșie nu strică vederea de noapte",
+     "points": 4
+    },
+    {
+     "text": "Raportarea la explicația anterioară despre adaptarea ochiului la întuneric",
+     "points": 2
+    }
+   ],
+   "explanation": "Lumina roșie nu anulează adaptarea ochiului la întuneric, despre care astronomul vorbise la început.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-a25",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, atitudinea astronomului față de meseria sa, așa cum reiese din textul dat.",
+   "barem": [
+    {
+     "text": "Numirea atitudinii (pasiune, devotament, uimire constantă)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență din text",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Astronomul își iubește meseria: după treizeci de ani spune că nu a văzut două nopți la fel, își explică răbdător regulile vizitatorilor, iar replica finală „Restul lumii poate aștepta” arată că observarea cerului are pentru el prioritate.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-b21",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă renunțarea temporară la tehnologie poate sau nu să îmbogățească o experiență, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan orientativ: opinie; argument 1 din text — telefoanele stinse permit observarea cerului (adaptarea ochiului); argument 2 — o drumeție, o lectură, o conversație fără ecrane; concluzie.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-r21",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Fragmentul „O noapte la observator” aparține, prin conținut și formă:",
+   "choices": [
+    "unui text științific de specialitate",
+    "unei poezii lirice",
+    "unui jurnal de călătorie",
+    "unei piese de teatru"
+   ],
+   "correct": 2,
+   "explanation": "Relatarea la persoana I a unei vizite, cu impresii personale, este specifică jurnalului de călătorie.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-r22",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Comparația „Saturn părea o jucărie de argint atârnată în gol” are rolul de a sugera:",
+   "choices": [
+    "teama vizitatorilor",
+    "faptul că imaginea era falsă",
+    "claritatea și frumusețea neașteptată a imaginii din telescop",
+    "dimensiunea reală a planetei"
+   ],
+   "correct": 2,
+   "explanation": "Imaginea plastică transmite uimirea în fața clarității; întrebarea despre „fotografia lipită” confirmă efectul.",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-r23",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Linia de dialog este înlocuită în text de ghilimele. Acestea marchează:",
+   "choices": [
+    "termeni de specialitate",
+    "gândurile naratorului",
+    "replicile astronomului, redate în stil direct",
+    "titluri de lucrări științifice"
+   ],
+   "correct": 2,
+   "explanation": "Ghilimelele încadrează vorbele astronomului (stil direct inclus în narațiune).",
+   "passage": "b2"
+  },
+  {
+   "id": "ro-bac-r-a31",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „emoția” și al secvenței „vocea mi s-a frânt”.",
+   "barem": [
+    {
+     "text": "„emoția” — trăirea intensă, tulburarea",
+     "points": 3
+    },
+    {
+     "text": "secvența — vocea a slăbit, s-a întrerupt de oboseală",
+     "points": 3
+    }
+   ],
+   "explanation": "„emoția” = stare afectivă intensă; „vocea mi s-a frânt” = vocea a cedat, s-a întrerupt.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-a32",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează de câte ori a încercat naratorul replica de început până la varianta acceptată.",
+   "barem": [
+    {
+     "text": "De douăzeci de ori (nouăsprezece încercări greșite, a douăzecea reușită)",
+     "points": 4
+    },
+    {
+     "text": "Formularea în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "A încercat de nouăsprezece ori fără succes; a douăzecea încercare a fost acceptată.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-a33",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează ce reproș îi face regizorul la prima încercare.",
+   "barem": [
+    {
+     "text": "Replica este spusă „prea frumos”",
+     "points": 3
+    },
+    {
+     "text": "Personajul nu știe că e frumos ce spune",
+     "points": 3
+    }
+   ],
+   "explanation": "Regizorul consideră replica „prea frumoasă”: personajul nu are conștiința frumuseții vorbelor sale.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-a34",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică semnificația îndemnului „Acum ține minte cât te-a costat.”",
+   "barem": [
+    {
+     "text": "Reușita a venit după efort și oboseală",
+     "points": 3
+    },
+    {
+     "text": "Naratorul trebuie să păstreze acest efort ca reper pentru interpretare",
+     "points": 3
+    }
+   ],
+   "explanation": "Varianta bună a fost obținută cu efort; regizorul îi cere să-și amintească prețul ei, ca s-o poată reproduce.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-a35",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, o trăsătură a regizorului, așa cum reiese din textul dat.",
+   "barem": [
+    {
+     "text": "Numirea trăsăturii (exigența, perseverența, autoritatea)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Regizorul este exigent: nu se mulțumește cu o replică „prea frumoasă”, cere nouăsprezece reluări și acceptă varianta doar când sună autentic, iar îndemnul final arată că urmărește formarea actorului, nu doar spectacolul.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-b31",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă greșelile repetate sunt sau nu necesare pentru reușită, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan: opinie; argument 1 — cele nouăsprezece încercări greșite duc la varianta autentică; argument 2 — un exemplu din sport, știință (inventatori), învățare; concluzie.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-r31",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Textul „Prima repetiție” este scris la persoana I deoarece:",
+   "choices": [
+    "este un fragment de memorii, în care autorul își evocă propria experiență",
+    "naratorul este un observator obiectiv",
+    "reproduce un interviu",
+    "este o piesă de teatru"
+   ],
+   "correct": 0,
+   "explanation": "Memoriile evocă experiențe trăite de autor, la persoana I.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-r32",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Detaliul „un bec atârnat de un fir lung” contribuie mai ales la:",
+   "choices": [
+    "prezentarea publicului",
+    "datarea exactă a întâmplării",
+    "descrierea costumelor",
+    "crearea atmosferei austere a scenei goale"
+   ],
+   "correct": 3,
+   "explanation": "Lumina săracă și scena goală creează o atmosferă de muncă austeră, fără strălucirea spectacolului.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-r33",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Ultimul paragraf arată că, pentru narator, lecția regizorului a fost:",
+   "choices": [
+    "durabilă, amintită înaintea fiecărei reprezentații",
+    "inutilă",
+    "nedreaptă",
+    "uitată după premieră"
+   ],
+   "correct": 0,
+   "explanation": "Naratorul își amintește de fiecare dată becul și încercările greșite și le consideră „cea mai bună lecție de teatru”.",
+   "passage": "b3"
+  },
+  {
+   "id": "ro-bac-r-a41",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „cocoloașe” și al secvenței „nu-ți face griji”.",
+   "barem": [
+    {
+     "text": "„cocoloașe” — bucăți mici, nedizolvate (de mălai)",
+     "points": 3
+    },
+    {
+     "text": "secvența — nu fi îngrijorat",
+     "points": 3
+    }
+   ],
+   "explanation": "„cocoloașe” = grămăjoare mici, neamestecate; „nu-ți face griji” = nu te îngrijora.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-a42",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează cât timp i-a trebuit lui Andrei ca să învețe să facă mămăliga.",
+   "barem": [
+    {
+     "text": "Trei săptămâni",
+     "points": 4
+    },
+    {
+     "text": "Formularea în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "I-au trebuit trei săptămâni (și câteva oale arse).",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-a43",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează ce le-a spus profesorul de matematică studenților în prima zi.",
+   "barem": [
+    {
+     "text": "Nu așteaptă să înțeleagă totul imediat",
+     "points": 3
+    },
+    {
+     "text": "ci să nu renunțe înainte de a înțelege",
+     "points": 3
+    }
+   ],
+   "explanation": "Profesorul nu cere înțelegere imediată, ci perseverență până la înțelegere.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-a44",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică legătura pe care Andrei o face între sfatul profesorului și bunicul său.",
+   "barem": [
+    {
+     "text": "Bunicul lucra grădina fără grabă, chiar în anii cu grindină",
+     "points": 3
+    },
+    {
+     "text": "Ambele exemple arată perseverența/răbdarea",
+     "points": 3
+    }
+   ],
+   "explanation": "Sfatul de a nu renunța îi amintește de bunicul care continua să lucreze grădina, deși grindina strica uneori totul: aceeași răbdare și perseverență.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-a45",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, o trăsătură a lui Andrei, așa cum reiese din scrisoare.",
+   "barem": [
+    {
+     "text": "Numirea trăsăturii (perseverența, responsabilitatea, afecțiunea pentru bunic)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Andrei este responsabil și independent: învață să gătească după trei săptămâni de încercări, își găsește de lucru sâmbăta la bibliotecă și îl liniștește pe bunic în privința banilor, păstrând totodată o legătură afectuoasă cu el.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-b41",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă experiențele trăite alături de bunici influențează sau nu felul în care tinerii fac față unor situații noi, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan: opinie; argument 1 — Andrei folosește rețeta și răbdarea bunicului în viața de student; argument 2 — experiență personală sau culturală; concluzie.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-r41",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Textul „Scrisoare către bunicul” este:",
+   "choices": [
+    "o poezie",
+    "un text științific",
+    "un articol de ziar",
+    "un text epistolar, cu formulă de adresare și de încheiere"
+   ],
+   "correct": 3,
+   "explanation": "Formula „Dragă bunicule” și semnătura finală sunt mărci ale scrisorii.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-r42",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Comparația „ca ploaia de vară, nu ca aversa” se referă la:",
+   "choices": [
+    "turnarea treptată, lină a mălaiului",
+    "ritmul cursurilor",
+    "felul în care vorbește profesorul",
+    "vremea din orașul universitar"
+   ],
+   "correct": 0,
+   "explanation": "Mălaiul trebuie turnat încet și uniform, nu dintr-odată.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-r43",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Registrul stilistic predominant al scrisorii este:",
+   "choices": [
+    "familiar, afectuos",
+    "administrativ",
+    "juridic",
+    "științific"
+   ],
+   "correct": 0,
+   "explanation": "Adresarea către bunic, tonul cald și detaliile cotidiene indică registrul familiar.",
+   "passage": "b4"
+  },
+  {
+   "id": "ro-bac-r-a51",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „îndemânatice” și al secvenței „să se despartă de el”.",
+   "barem": [
+    {
+     "text": "„îndemânatice” — pricepute, abile",
+     "points": 3
+    },
+    {
+     "text": "secvența — să renunțe la instrument, să-l vândă",
+     "points": 3
+    }
+   ],
+   "explanation": "„îndemânatice” = dibace; „să se despartă de el” = să-l cedeze, să-l vândă.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-a52",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează criteriul după care lutierul alege lemnul de molid.",
+   "barem": [
+    {
+     "text": "După inele: dese și drepte",
+     "points": 4
+    },
+    {
+     "text": "Formularea în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "Alege lemnul după inele — cât mai dese și mai drepte.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-a53",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează ce face lutierul cu o vioară terminată, înainte de a o vinde.",
+   "barem": [
+    {
+     "text": "O lasă să fie cântată câteva săptămâni",
+     "points": 3
+    },
+    {
+     "text": "de elevii școlii de muzică din apropiere",
+     "points": 3
+    }
+   ],
+   "explanation": "O dă spre a fi cântată câteva săptămâni de elevii școlii de muzică.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-a54",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică de ce, în opinia meșterului, viorile bune sunt făcute „de răbdare”.",
+   "barem": [
+    {
+     "text": "Îndemânarea se învață în câțiva ani",
+     "points": 3
+    },
+    {
+     "text": "Răbdarea se învață toată viața și determină calitatea instrumentului",
+     "points": 3
+    }
+   ],
+   "explanation": "Meșterul consideră că tehnica se dobândește relativ repede, dar răbdarea — o vioară cere luni de lucru — se cultivă toată viața.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-a55",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, atitudinea lutierului față de instrumentele pe care le creează.",
+   "barem": [
+    {
+     "text": "Numirea atitudinii (grijă, atașament, respect)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Lutierul tratează viorile ca pe niște ființe: le lasă să fie cântate până își „găsesc vocea” și abia atunci acceptă să se despartă de ele, ceea ce arată grijă și atașament față de creația sa.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-b51",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă răbdarea este sau nu mai importantă decât talentul pentru a realiza un lucru valoros, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan: opinie; argument 1 — opinia lutierului („Mâinile se învață în câțiva ani. Răbdarea, toată viața.”); argument 2 — un exemplu cultural sau personal; concluzie.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-r51",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Comparația „ca niște păsări care încă nu au învățat să cânte” se referă la:",
+   "choices": [
+    "elevii școlii de muzică",
+    "ferestrele atelierului",
+    "viorile neterminate, fără corzi",
+    "uneltele lutierului"
+   ],
+   "correct": 2,
+   "explanation": "Viorile nefinisate „nu cântă” încă, ca puii de pasăre.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-r52",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "În fragment, descrierea atelierului are rolul de a:",
+   "choices": [
+    "prezenta prețul viorilor",
+    "crea atmosfera unui spațiu al muncii migăloase",
+    "introduce un conflict",
+    "explica istoria orașului"
+   ],
+   "correct": 1,
+   "explanation": "Mirosul de rășină, viorile neterminate de pe pereți creează atmosfera unui loc al răbdării.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-r53",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Afirmația că un instrument nou are „glasul încordat” este:",
+   "choices": [
+    "o hiperbolă numerică",
+    "un epitet cromatic",
+    "o enumerație",
+    "o personificare"
+   ],
+   "correct": 3,
+   "explanation": "Instrumentul primește o însușire omenească (glas încordat), deci personificare.",
+   "passage": "b5"
+  },
+  {
+   "id": "ro-bac-r-a61",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Indică sensul din text al cuvântului „vină” și al secvenței „nu ridica niciodată vocea”.",
+   "barem": [
+    {
+     "text": "„vină” — greșeală pentru care cineva e făcut răspunzător",
+     "points": 3
+    },
+    {
+     "text": "secvența — vorbea calm, nu țipa",
+     "points": 3
+    }
+   ],
+   "explanation": "„vină” = culpă; „nu ridica niciodată vocea” = nu țipa, vorbea calm.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-a62",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 420,
+   "points": 6,
+   "prompt": "Menționează replica pe care antrenoarea o spunea când o gimnastă greșea un element.",
+   "barem": [
+    {
+     "text": "„Bine. Acum știi cum nu se face.”",
+     "points": 4
+    },
+    {
+     "text": "Formularea în enunț",
+     "points": 2
+    }
+   ],
+   "explanation": "Antrenoarea spunea: „Bine. Acum știi cum nu se face.”",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-a63",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Precizează ce gest repeta antrenoarea în absența Irinei.",
+   "barem": [
+    {
+     "text": "Punea în fiecare dimineață o sticlă cu apă și un prosop",
+     "points": 3
+    },
+    {
+     "text": "pe locul Irinei din vestiar",
+     "points": 3
+    }
+   ],
+   "explanation": "Lăsa zilnic o sticlă cu apă și un prosop pe locul Irinei.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-a64",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 420,
+   "points": 6,
+   "prompt": "Explică de ce antrenoarea nu a sunat-o pe Irina după concurs.",
+   "barem": [
+    {
+     "text": "Îi lasă Irinei timp și libertatea de a decide singură",
+     "points": 3
+    },
+    {
+     "text": "Gestul tăcut din vestiar îi arată că este așteptată",
+     "points": 3
+    }
+   ],
+   "explanation": "Antrenoarea respectă suferința Irinei și nu o presează; prin sticla cu apă și prosop îi transmite discret că locul ei o așteaptă.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-a65",
+   "type": "open",
+   "chapter": "reading",
+   "part": "I.A",
+   "difficulty": 3,
+   "time": 420,
+   "points": 6,
+   "prompt": "Prezintă, în 30–50 de cuvinte, o trăsătură a antrenoarei, așa cum reiese din textul dat.",
+   "barem": [
+    {
+     "text": "Numirea trăsăturii (calm, empatie, încredere în elevi)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu o secvență",
+     "points": 2
+    },
+    {
+     "text": "respectarea limitei de 30–50 de cuvinte",
+     "points": 2
+    }
+   ],
+   "explanation": "Exemplu: Antrenoarea este empatică: tratează greșeala ca pe o informație, nu o certă pe Irina după eșec și îi păstrează zilnic locul în vestiar, iar replica „Începem de unde ai rămas” arată încrederea ei.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-b61",
+   "type": "open",
+   "chapter": "writing",
+   "part": "I.B",
+   "difficulty": 3,
+   "time": 1500,
+   "points": 20,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să argumentezi dacă un eșec poate deveni sau nu un punct de plecare pentru o reușită, raportându-te atât la informațiile din fragmentul dat, cât și la experiența personală sau culturală.",
+   "barem": [
+    {
+     "text": "Formularea unei opinii față de problematica pusă în discuție",
+     "points": 1
+    },
+    {
+     "text": "Primul argument, enunțat și dezvoltat prin raportare la fragmentul dat",
+     "points": 5
+    },
+    {
+     "text": "Al doilea argument, enunțat și dezvoltat prin raportare la experiența personală sau culturală",
+     "points": 5
+    },
+    {
+     "text": "Formularea unei concluzii pertinente",
+     "points": 1
+    },
+    {
+     "text": "Utilizarea corectă a conectorilor în argumentare",
+     "points": 2
+    },
+    {
+     "text": "Respectarea normelor limbii literare (registru, vocabular, sintaxă)",
+     "points": 2
+    },
+    {
+     "text": "Ortografia",
+     "points": 2
+    },
+    {
+     "text": "Punctuația",
+     "points": 2
+    }
+   ],
+   "explanation": "Plan: opinie; argument 1 — Irina cade la concurs, revine și câștigă medalia; argument 2 — un exemplu personal/cultural; concluzie.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-r61",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Replica „Bine. Acum știi cum nu se face.” arată că antrenoarea:",
+   "choices": [
+    "ironiza elevele",
+    "renunțase la antrenamente",
+    "nu observa greșelile",
+    "privea greșeala ca pe o etapă a învățării"
+   ],
+   "correct": 3,
+   "explanation": "Pentru ea, greșeala era „o informație, nu o vină”.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-r62",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Detaliul sticlei cu apă care „a rămas, ani la rând, pe locul ei” are rol de:",
+   "choices": [
+    "simbol al încrederii și al locului păstrat",
+    "explicație tehnică",
+    "descriere a vestiarului",
+    "reproș adresat Irinei"
+   ],
+   "correct": 0,
+   "explanation": "Gestul repetat devine simbolul încrederii antrenoarei.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-r63",
+   "type": "single",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Fragmentul „Antrenorul” este relatat de:",
+   "choices": [
+    "antrenoare",
+    "un narator-martor din grupul gimnastelor",
+    "un comentator sportiv",
+    "Irina"
+   ],
+   "correct": 1,
+   "explanation": "Formulele „noastră”, „noi” arată un narator din grup, martor la întâmplări.",
+   "passage": "b6"
+  },
+  {
+   "id": "ro-bac-r-t11",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Moara stătea de ani buni la marginea satului, iar oamenii treceau pe lângă ea fără să o mai vadă. Bătrânul Toma, morarul, știa însă fiecare scârțâit al roții și ghicea, după zgomot, dacă apa va crește peste noapte. Nevasta lui se temea de iarnă, dar nu spunea nimic, iar fiul lor se gândea deja la oraș.”",
+   "barem": [
+    {
+     "text": "Identificarea perspectivei: narator omniscient, relatare la persoana a III-a (perspectivă obiectivă)",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea cu secvențe: naratorul cunoaște gândurile mai multor personaje („știa”, „se temea”, „se gândea”)",
+     "points": 4
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Perspectiva este obiectivă, auctorială: naratorul extradiegetic relatează la persoana a III-a și este omniscient — cunoaște gândurile și temerile bătrânului, ale nevestei și ale fiului."
+  },
+  {
+   "id": "ro-bac-r-t12",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul notațiilor autorului în fragmentul de mai jos.\n\n„MARIA (oprindu-se în prag, cu scrisoarea strânsă în pumn): Ai citit-o?\nVICTOR (fără să ridice ochii din ziar): Ce să citesc?\nMARIA (aruncând plicul pe masă, cu glas tremurat): Nu te preface. Știi foarte bine.\nVICTOR (se ridică încet, împăturește ziarul și se apropie de fereastră): Am știut de luni de zile.”",
+   "barem": [
+    {
+     "text": "Rolul notațiilor: indică gesturile, mimica și tonul, sugerând tensiunea dintre personaje",
+     "points": 3
+    },
+    {
+     "text": "Ilustrarea cu două notații comentate (de exemplu „cu glas tremurat”, „fără să ridice ochii”)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Notațiile scenice (didascaliile) arată starea interioară a personajelor: Maria e agitată („cu glas tremurat”, „aruncând plicul”), Victor evită confruntarea („fără să ridice ochii”), iar gestul lent de la final pregătește mărturisirea. Ele construiesc conflictul și ritmul scenei."
+  },
+  {
+   "id": "ro-bac-r-t13",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, relația dintre ideea poetică și mijloacele artistice din textul de mai jos.\n\n„Toamna-și leapădă haina de aur\nPe umerii goi ai pădurii,\nIar eu strâng în palme o frunză\nCa pe ultima scrisoare a verii.”",
+   "barem": [
+    {
+     "text": "Precizarea ideii poetice: trecerea timpului, melancolia despărțirii de vară",
+     "points": 2
+    },
+    {
+     "text": "Comentarea a două mijloace artistice (personificarea toamnei, metafora „haina de aur”, comparația „ca pe ultima scrisoare”)",
+     "points": 4
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Ideea poetică — melancolia trecerii timpului — este susținută de personificarea toamnei care „își leapădă haina”, de metafora „haina de aur” (frunzele) și de comparația frunzei cu „ultima scrisoare a verii”, care transformă un obiect banal într-un semn al despărțirii."
+  },
+  {
+   "id": "ro-bac-r-t14",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, două modalități de caracterizare a personajului, identificate în textul de mai jos.\n\n„Ilie era cel mai înalt om din sat și cel mai tăcut. Vecinii spuneau despre el că e «mai darnic decât pâinea caldă». Când a ars casa văduvei de la capătul uliței, a fost primul care a venit cu lemne, fără să aștepte să fie chemat.”",
+   "barem": [
+    {
+     "text": "Caracterizare directă: de către narator („cel mai tăcut”) și de către alte personaje (vecinii)",
+     "points": 3
+    },
+    {
+     "text": "Caracterizare indirectă: prin fapte (ajută la reconstruirea casei văduvei)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Ilie este caracterizat direct de narator („cel mai tăcut”) și de vecini („mai darnic decât pâinea caldă”), dar și indirect, prin fapte: vine primul cu lemne la casa arsă, fără să fie chemat — ceea ce confirmă generozitatea."
+  },
+  {
+   "id": "ro-bac-r-t15",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, perspectiva narativă din fragmentul de mai jos.\n\n„Nu știu de ce am ales atunci drumul prin pădure. Poate pentru că voiam să fiu singur, poate pentru că mi-era teamă să-l privesc pe tata în ochi. Pașii mei făceau un zgomot pe care nu-l mai auzisem niciodată, de parcă pădurea însăși m-ar fi ascultat.”",
+   "barem": [
+    {
+     "text": "Identificarea perspectivei subiective: narator-personaj, relatare la persoana I",
+     "points": 2
+    },
+    {
+     "text": "Ilustrarea: focalizare internă, incertitudine, introspecție („Nu știu de ce”, „poate”)",
+     "points": 4
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Perspectiva este subiectivă: naratorul-personaj relatează la persoana I, cu viziune limitată („Nu știu de ce”, „poate”), centrată pe trăirile sale (teama, nevoia de singurătate)."
+  },
+  {
+   "id": "ro-bac-r-t16",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul imaginilor vizuale în textul de mai jos.\n\n„Pe dealuri, viile ard în roșu și-n cupru,\nUn nor alb se oprește deasupra fântânii,\nIar umbra plopului lung se întinde pe drum\nCa un deget ce arată spre casa bătrânii.”",
+   "barem": [
+    {
+     "text": "Identificarea a două imagini vizuale (cromatice/de formă)",
+     "points": 3
+    },
+    {
+     "text": "Rolul: conturează un tablou de toamnă și conduc privirea spre casa bătrânei (sugestia amintirii)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Imaginile vizuale — viile „în roșu și-n cupru”, norul alb, umbra plopului — compun un tablou de toamnă; comparația umbrei cu „un deget” orientează privirea spre casa bătrânei, sugerând întoarcerea spre amintire."
+  },
+  {
+   "id": "ro-bac-r-t17",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul dialogului în fragmentul de mai jos.\n\n„— Pleci mâine? a întrebat mama, fără să se întoarcă de la sobă.\n— Plec.\n— Ți-am pus în geantă borcanul cu dulceață.\n— Mamă, la oraș se găsește dulceață.\n— Nu și a noastră, a spus ea, și a mai pus un lemn pe foc.”",
+   "barem": [
+    {
+     "text": "Rolul dialogului în caracterizarea personajelor (grija mamei, distanțarea fiului)",
+     "points": 3
+    },
+    {
+     "text": "Rolul în sugerarea tensiunii/emoției nespuse (replici scurte, subtext)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Replicile scurte transmit emoția nespusă a despărțirii; grija mamei se vede în detaliul borcanului, iar replica „Nu și a noastră” rezumă atașamentul față de casă. Dialogul caracterizează indirect personajele și dinamizează scena."
+  },
+  {
+   "id": "ro-bac-r-t18",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, relațiile temporale și spațiale din fragmentul de mai jos.\n\n„În vara lui 1937, familia Albu se mută într-o casă cu cerdac pe strada Teilor, la marginea Iașiului. Peste trei ani, din casa aceea nu mai rămăsese decât poarta, iar pe strada Teilor se deschisese o fabrică de cărămidă.”",
+   "barem": [
+    {
+     "text": "Relațiile temporale: datare precisă (vara lui 1937), elipsă („peste trei ani”)",
+     "points": 3
+    },
+    {
+     "text": "Relațiile spațiale: spațiu real, precis (strada Teilor, Iași), transformarea lui",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Timpul este precizat (1937), iar elipsa „peste trei ani” accelerează narațiunea; spațiul este real și concret (strada Teilor, Iași), iar transformarea lui (fabrica) sugerează schimbarea lumii, specifică prozei realiste."
+  },
+  {
+   "id": "ro-bac-r-t19",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, două trăsături ale simbolismului, identificate în textul de mai jos.\n\n„Plouă monoton peste orașul cenușiu,\nFelinarele plâng galben în ceața rece;\nÎn odaia goală, un pian pustiu\nSună singur, și nimeni pe stradă nu trece.”",
+   "barem": [
+    {
+     "text": "Prima trăsătură: corespondențe și simboluri (ploaia, cenușiul, pianul pustiu)",
+     "points": 3
+    },
+    {
+     "text": "A doua trăsătură: muzicalitate, sinestezie („plâng galben”), stare de melancolie/singurătate",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Textul ilustrează simbolismul prin sugestia stărilor sufletești (melancolia, singurătatea) cu ajutorul simbolurilor (ploaia monotonă, orașul cenușiu, pianul pustiu) și prin muzicalitate și sinestezie („felinarele plâng galben”)."
+  },
+  {
+   "id": "ro-bac-r-t20",
+   "type": "open",
+   "chapter": "text",
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 10,
+   "prompt": "Prezintă, în minimum 50 de cuvinte, rolul descrierii în incipitul de mai jos.\n\n„Strada Morilor începea lângă gară și se pierdea în câmp, printre garduri strâmbe și salcâmi prăfuiți. Casele mici, cu ferestre înguste, păreau că se feresc una de alta. Doar la numărul 12, o casă galbenă, cu storuri trase, stătea drept, ca un om care nu vrea să fie întrebat nimic.”",
+   "barem": [
+    {
+     "text": "Rolul descrierii: fixează cadrul (spațiul periferic, sărac)",
+     "points": 3
+    },
+    {
+     "text": "Anticipează un mister/personaj prin detaliul casei de la numărul 12 (comparația cu omul)",
+     "points": 3
+    },
+    {
+     "text": "Utilizarea limbii literare (minimum 50 de cuvinte)",
+     "points": 1
+    },
+    {
+     "text": "Logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Ortografia",
+     "points": 1
+    },
+    {
+     "text": "Punctuația",
+     "points": 1
+    }
+   ],
+   "explanation": "Descrierea din incipit fixează spațiul — o stradă periferică, săracă — și creează atmosfera; casa galbenă de la numărul 12, personificată („ca un om care nu vrea să fie întrebat nimic”), anticipează un mister și un posibil personaj central."
+  },
+  {
+   "id": "ro-bac-r-e11",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți tema și viziunea despre lume, reflectate într-un basm cult studiat.",
+   "barem": [
+    {
+     "text": "Prezentarea a două trăsături care fac posibilă încadrarea textului în specia basmului cult",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două episoade/secvențe relevante pentru tema și viziunea despre lume",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (de exemplu: titlu, incipit, final, relații temporale și spațiale, personaje)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Povestea lui Harap-Alb” de Ion Creangă (1877, „Convorbiri literare”). Basm cult: formule inițiale și finale („Amu cică era odată…”), cifra simbolică trei, ajutoare supranaturale (Sfânta Duminică, cei cinci tovarăși). Tema: maturizarea/inițierea mezinului craiului. Episoade: coborârea în fântână și pierderea identității în fața Spânului; probele de la Împăratul Roș. Elemente: titlul (numele dat de Spân), finalul ironic („cine are bani bea și mănâncă…”), umanizarea fantasticului."
+  },
+  {
+   "id": "ro-bac-r-e12",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități de construcție a unui personaj dintr-o nuvelă studiată.",
+   "barem": [
+    {
+     "text": "Prezentarea statutului social, psihologic, moral al personajului ales",
+     "points": 6
+    },
+    {
+     "text": "Evidențierea unei trăsături a personajului prin două episoade/secvențe comentate",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj relevante pentru construcția personajului (de exemplu: conflict, modalități de caracterizare, incipit, final)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Ghiță din „Moara cu noroc” de Ioan Slavici (1881, „Novele din popor”). Statut: cizmar sărac devenit cârciumar la Moara cu noroc; psihologic — dorința de înavuțire. Trăsătura: lăcomia care duce la degradare morală — tovărășia cu Lică Sămădăul, mărturia falsă la proces, aruncarea Anei în brațele lui Lică. Elemente: conflictul interior, caracterizarea indirectă, cuvintele bătrânei din incipit („Omul să fie mulțumit cu sărăcia sa…”) și din final."
+  },
+  {
+   "id": "ro-bac-r-e13",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Mihai Eminescu.",
+   "barem": [
+    {
+     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului poetic într-un curent literar (romantism)",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini/idei poetice relevante pentru tema textului",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție și/sau de limbaj (titlu, incipit, motive, figuri semantice, prozodie)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Luceafărul” (1883, Almanahul „România Jună”, Viena). Romantism: antiteza, motivul geniului, fantasticul, cadrul cosmic. Tema: condiția omului de geniu, incapabil să fie fericit în lumea muritorilor. Imagini: chemarea Cătălinei („Cobori în jos, luceafăr blând…”), zborul cosmic spre Demiurg. Elemente: compoziția în patru tablouri, simetria primului și ultimului tablou, finalul „Nemuritor și rece”."
+  },
+  {
+   "id": "ro-bac-r-e14",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți relația dintre două personaje dintr-o comedie studiată.",
+   "barem": [
+    {
+     "text": "Prezentarea statutului social, psihologic, moral al celor două personaje",
+     "points": 6
+    },
+    {
+     "text": "Evidențierea evoluției relației prin două scene/secvențe comentate",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (conflict, replici, didascalii, modalități de caracterizare)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Ștefan Tipătescu și Nae Cațavencu din „O scrisoare pierdută” de I. L. Caragiale (1884). Statut: prefectul județului și avocatul ambițios, șeful opoziției. Relația: adversitate politică — Cațavencu îl șantajează cu scrisoarea de amor a lui Tipătescu către Zoe; Tipătescu încearcă să-l aresteze, apoi îi oferă funcții. Elemente: conflictul comic generat de scrisoare, comicul de situație și de limbaj, numele personajelor."
+  },
+  {
+   "id": "ro-bac-r-e15",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți tema și viziunea despre lume, reflectate într-un roman interbelic studiat.",
+   "barem": [
+    {
+     "text": "Prezentarea a două trăsături care fac posibilă încadrarea romanului într-o tipologie/curent (roman realist, obiectiv)",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două episoade/secvențe relevante pentru tema și viziunea despre lume",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (titlu, incipit și final, perspectivă narativă, conflict, relații temporale și spațiale)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Ion” de Liviu Rebreanu (1920). Roman realist obiectiv: narator omniscient, veridicitate, structură circulară. Tema: lupta țăranului pentru pământ. Episoade: hora din Pripas (conflictul cu Vasile Baciu și George), scena în care Ion sărută pământul. Elemente: cele două părți („Glasul pământului”, „Glasul iubirii”), simetria incipit–final prin imaginea drumului."
+  },
+  {
+   "id": "ro-bac-r-e16",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui roman psihologic/al experienței studiat.",
+   "barem": [
+    {
+     "text": "Prezentarea a două trăsături care fac posibilă încadrarea romanului (modernism, roman subiectiv)",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două episoade/secvențe relevante pentru temă",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (perspectivă narativă, timp subiectiv, titlu, incipit)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Ultima noapte de dragoste, întâia noapte de război” de Camil Petrescu (1930). Roman modernist, subiectiv: narator-personaj Ștefan Gheorghidiu, introspecție, timp psihologic. Tema: iubirea și războiul ca experiențe ale cunoașterii. Episoade: discuția de la popotă despre dragoste; excursia de la Odobești (gelozia). Elemente: titlul și cele două părți, incipitul in medias res (1916, Piatra Craiului), memoria involuntară."
+  },
+  {
+   "id": "ro-bac-r-e17",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui George Bacovia.",
+   "barem": [
+    {
+     "text": "Evidențierea a două trăsături ale simbolismului în textul ales",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini/idei poetice relevante pentru tema textului",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție și/sau de limbaj (titlu, simbol central, repetiție, simetrie, prozodie)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Plumb” (volumul „Plumb”, 1916). Simbolism: simbolul, sugestia, muzicalitatea, cromatica. Tema: condiția poetului într-o lume apăsătoare, fără ieșire. Imagini: „Dormeau adânc sicriele de plumb”, „amorul meu de plumb”. Elemente: simetria celor două catrene, repetiția cuvântului „plumb”, titlul ca simbol al greutății și al morții."
+  },
+  {
+   "id": "ro-bac-r-e18",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Lucian Blaga.",
+   "barem": [
+    {
+     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului în modernism",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini/idei poetice relevante pentru tema textului",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție și/sau de limbaj (titlu, incipit, antiteză, metaforă, prozodie)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Eu nu strivesc corola de minuni a lumii” („Poemele luminii”, 1919) — artă poetică. Modernism: vers liber, metafora revelatorie, lirism subiectiv. Tema: cunoașterea poetică (luciferică) a misterului. Imagini: „corola de minuni a lumii”, „lumina mea” opusă „luminii altora”. Elemente: antiteza eu/alții, titlul-incipit."
+  },
+  {
+   "id": "ro-bac-r-e19",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Tudor Arghezi.",
+   "barem": [
+    {
+     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului în modernism / artă poetică",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini/idei poetice relevante pentru tema textului",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție și/sau de limbaj (titlu, adresare, metafore, estetica urâtului)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Testament” („Cuvinte potrivite”, 1927). Artă poetică modernistă, estetica urâtului: „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi”. Tema: creația ca moștenire spirituală. Imagini: „cartea” ca „treaptă”; transformarea „sapei” în „condei”. Elemente: titlul, adresarea către „fiul”, metafora."
+  },
+  {
+   "id": "ro-bac-r-e20",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități de construcție a unui personaj dintr-un roman postbelic studiat.",
+   "barem": [
+    {
+     "text": "Prezentarea statutului social, psihologic, moral al personajului",
+     "points": 6
+    },
+    {
+     "text": "Evidențierea unei trăsături prin două episoade/secvențe comentate",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj (conflict, modalități de caracterizare, incipit, final, timp)",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Ilie Moromete din „Moromeții” de Marin Preda (vol. I, 1955), satul Siliștea-Gumești. Statut: țăran mijlocaș, capul unei familii numeroase. Trăsătura: spiritul contemplativ și ironic — discuțiile din poiana lui Iocan, scena tăierii salcâmului. Elemente: conflictul cu fiii mai mari (Paraschiv, Nilă, Achim), incipitul („se pare că timpul avea cu oamenii nesfârșită răbdare”) și finalul volumului I („Timpul nu mai avea răbdare”)."
+  },
+  {
+   "id": "ro-bac-r-e21",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți particularități ale unui text poetic studiat, aparținând lui Nichita Stănescu.",
+   "barem": [
+    {
+     "text": "Evidențierea a două trăsături care fac posibilă încadrarea textului în neomodernism",
+     "points": 6
+    },
+    {
+     "text": "Comentarea a două imagini/idei poetice relevante pentru tema textului",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de compoziție și/sau de limbaj",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: „Leoaică tânără, iubirea” (volumul „O viziune a sentimentelor”, 1964). Neomodernism: metafora surprinzătoare, ambiguitate, viziune cosmică. Tema: iubirea ca forță care transformă percepția lumii. Imagini: iubirea-leoaică ce „mi-ai sărit în față”, cercul care se strânge în jurul ființei. Elemente: titlul-metaforă, structura în trei secvențe, transfigurarea cosmosului."
+  },
+  {
+   "id": "ro-bac-r-e22",
+   "type": "open",
+   "chapter": "literary",
+   "part": "III",
+   "difficulty": 3,
+   "time": 3000,
+   "points": 30,
+   "prompt": "Redactează un eseu de minimum 400 de cuvinte, în care să prezinți relația dintre două personaje dintr-un roman interbelic studiat.",
+   "barem": [
+    {
+     "text": "Prezentarea statutului celor două personaje",
+     "points": 6
+    },
+    {
+     "text": "Evidențierea evoluției relației prin două episoade/secvențe comentate",
+     "points": 6
+    },
+    {
+     "text": "Analiza a două elemente de structură, de compoziție și/sau de limbaj",
+     "points": 6
+    },
+    {
+     "text": "Redactare: existența părților componente — introducere, cuprins, încheiere",
+     "points": 1
+    },
+    {
+     "text": "Redactare: logica înlănțuirii ideilor",
+     "points": 1
+    },
+    {
+     "text": "Redactare: abilități de analiză și de argumentare",
+     "points": 3
+    },
+    {
+     "text": "Redactare: utilizarea limbii literare",
+     "points": 2
+    },
+    {
+     "text": "Redactare: ortografia",
+     "points": 2
+    },
+    {
+     "text": "Redactare: punctuația",
+     "points": 2
+    },
+    {
+     "text": "Redactare: așezarea în pagină, lizibilitatea",
+     "points": 1
+    }
+   ],
+   "explanation": "Model: Felix Sima și Otilia Mărculescu din „Enigma Otiliei” de G. Călinescu (1938), roman realist de factură balzaciană. Statut: Felix — orfan, student la Medicină; Otilia — fiica vitregă a lui moș Costache. Relația: iubire adolescentină, Otilia alege în final căsătoria cu Pascalopol pentru a nu-i încurca viitorul lui Felix. Elemente: incipitul (iulie 1909, casa din strada Antim), titlul — misterul Otiliei."
+  },
+  {
+   "id": "ro-bac-r-x01",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "În care enunț forma „s-a” este folosită corect?",
+   "choices": [
+    "Cartea s-a e pe masă.",
+    "Sa întors acasă devreme.",
+    "El s-a întors acasă devreme.",
+    "Vecina și-a uitat s-a umbrelă."
+   ],
+   "correct": 2,
+   "explanation": "„S-a” (pronume reflexiv + auxiliar) apare înaintea unui verb la perfect compus: „s-a întors”; „sa” este adjectiv posesiv („umbrela sa”)."
+  },
+  {
+   "id": "ro-bac-r-x02",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Varianta corectă din punct de vedere ortografic este:",
+   "choices": [
+    "Nu iam spus nimic.",
+    "Nu i-am spus nimic.",
+    "Nu-iam spus nimic.",
+    "Nui-am spus nimic."
+   ],
+   "correct": 1,
+   "explanation": "Pronumele „i” se leagă prin cratimă de auxiliarul „am”: „i-am spus”."
+  },
+  {
+   "id": "ro-bac-r-x03",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Un sinonim potrivit pentru „a ezita”, în contextul „a ezitat să răspundă”, este:",
+   "choices": [
+    "a uita",
+    "a refuza categoric",
+    "a grăbi",
+    "a șovăi"
+   ],
+   "correct": 3,
+   "explanation": "„A ezita” = a șovăi, a nu se putea hotărî."
+  },
+  {
+   "id": "ro-bac-r-x04",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Antonimul cuvântului „efemer” este:",
+   "choices": [
+    "trecător",
+    "rapid",
+    "durabil",
+    "fragil"
+   ],
+   "correct": 2,
+   "explanation": "„Efemer” = de scurtă durată; antonim: durabil, trainic."
+  },
+  {
+   "id": "ro-bac-r-x05",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "În versul „Tăcerea grea a nopții se lasă peste sat”, figura de stil din secvența „tăcerea grea” este:",
+   "choices": [
+    "hiperbola",
+    "enumerația",
+    "comparația",
+    "epitetul"
+   ],
+   "correct": 3,
+   "explanation": "„grea” determină substantivul „tăcerea”, atribuindu-i o însușire expresivă: epitet."
+  },
+  {
+   "id": "ro-bac-r-x06",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Secvența „ochii ei, două stele reci” conține:",
+   "choices": [
+    "o metaforă",
+    "o enumerație",
+    "o repetiție",
+    "o comparație"
+   ],
+   "correct": 0,
+   "explanation": "Ochii sunt numiți direct „stele”, fără termen comparativ („ca”), deci metaforă."
+  },
+  {
+   "id": "ro-bac-r-x07",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Enunțul „Am așteptat o veșnicie la coadă” conține:",
+   "choices": [
+    "o personificare",
+    "un epitet cromatic",
+    "o antiteză",
+    "o hiperbolă"
+   ],
+   "correct": 3,
+   "explanation": "Exagerarea duratei („o veșnicie”) este o hiperbolă."
+  },
+  {
+   "id": "ro-bac-r-x08",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Versul „Și ziua, și noaptea, și-n vis te aștept” se bazează în primul rând pe:",
+   "choices": [
+    "antiteză",
+    "enumerație și repetiție",
+    "comparație",
+    "oximoron"
+   ],
+   "correct": 1,
+   "explanation": "Enumerarea momentelor și repetarea conjuncției „și” (polisindet) intensifică așteptarea."
+  },
+  {
+   "id": "ro-bac-r-x09",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Semnul exclamării din enunțul „Ce dimineață senină!” are rolul de a marca:",
+   "choices": [
+    "o enumerare",
+    "o întrebare retorică",
+    "o stare afectivă, admirația",
+    "o pauză în vorbirea directă"
+   ],
+   "correct": 2,
+   "explanation": "Exclamarea exprimă afectivitatea vorbitorului (admirație)."
+  },
+  {
+   "id": "ro-bac-r-x10",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Linia de pauză din enunțul „Am plecat devreme — trenul nu aștepta pe nimeni.” introduce:",
+   "choices": [
+    "vorbirea directă",
+    "un apel",
+    "o enumerare",
+    "o explicație"
+   ],
+   "correct": 3,
+   "explanation": "Linia de pauză marchează aici o explicație a afirmației anterioare."
+  },
+  {
+   "id": "ro-bac-r-x11",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 3,
+   "time": 90,
+   "points": 5,
+   "prompt": "Registrul stilistic al secvenței „Subsemnatul, solicit eliberarea unei adeverințe” este:",
+   "choices": [
+    "familiar",
+    "popular",
+    "administrativ (oficial)",
+    "argotic"
+   ],
+   "correct": 2,
+   "explanation": "Formula „Subsemnatul… solicit” aparține stilului administrativ."
+  },
+  {
+   "id": "ro-bac-r-x12",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Cuvântul „portocaliu” din „cerul portocaliu al serii” este folosit ca:",
+   "choices": [
+    "epitet cromatic",
+    "personificare",
+    "metaforă",
+    "comparație"
+   ],
+   "correct": 0,
+   "explanation": "Determinant al substantivului, care exprimă o culoare: epitet cromatic."
+  },
+  {
+   "id": "ro-bac-r-x13",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Forma corectă a pluralului substantivului „cireașă” este:",
+   "choices": [
+    "cireașe",
+    "cireși",
+    "cireși-le",
+    "cireșe"
+   ],
+   "correct": 3,
+   "explanation": "Pluralul este „cireșe” (alternanța ea/e); „cireși” este pluralul pomului (cireș)."
+  },
+  {
+   "id": "ro-bac-r-x14",
+   "type": "single",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "În care variantă este scrisă corect forma de imperativ negativ?",
+   "choices": [
+    "Nu fi-i trist!",
+    "Nu fi trist!",
+    "Nu fiii trist!",
+    "Nu fii trist!"
+   ],
+   "correct": 1,
+   "explanation": "Imperativul negativ al verbului „a fi” la persoana a II-a singular este „nu fi”."
+  },
+  {
+   "id": "ro-bac-r-x15",
+   "type": "match",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare figură de stil cu exemplul potrivit.",
+   "pairs": [
+    [
+     "Personificare",
+     "Vântul plânge la fereastră."
+    ],
+    [
+     "Comparație",
+     "Albă ca zăpada."
+    ],
+    [
+     "Epitet",
+     "Pădure adâncă."
+    ],
+    [
+     "Hiperbolă",
+     "Te-am așteptat o mie de ani."
+    ]
+   ],
+   "explanation": "Personificarea atribuie însușiri omenești; comparația folosește un termen comparativ; epitetul determină expresiv; hiperbola exagerează."
+  },
+  {
+   "id": "ro-bac-r-x16",
+   "type": "order",
+   "chapter": "text",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ordonează pașii unui răspuns de 50 de cuvinte la Subiectul al II-lea.",
+   "sequence": [
+    "Numește elementul cerut (de exemplu: perspectiva narativă)",
+    "Explică-l pe scurt, cu termenii de specialitate",
+    "Ilustrează-l cu una–două secvențe din text",
+    "Încheie cu o propoziție care leagă elementul de sensul fragmentului"
+   ],
+   "explanation": "Răspunsul trebuie să aibă introducere, dezvoltare cu exemple din text și o încheiere; redactarea valorează 4 puncte."
+  },
+  {
+   "id": "ro-bac-r-w01",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Într-un text argumentativ, opinia (ipoteza) se formulează:",
+   "choices": [
+    "doar în concluzie",
+    "nu se formulează explicit",
+    "la început, înaintea argumentelor",
+    "după al doilea argument"
+   ],
+   "correct": 2,
+   "explanation": "Ipoteza deschide textul și este susținută apoi de argumente."
+  },
+  {
+   "id": "ro-bac-r-w02",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Care dintre următorii conectori introduce un argument suplimentar?",
+   "choices": [
+    "în concluzie",
+    "deși",
+    "de asemenea",
+    "prin urmare"
+   ],
+   "correct": 2,
+   "explanation": "„De asemenea” adaugă un argument; „prin urmare” și „în concluzie” introduc concluzia; „deși” exprimă o concesie."
+  },
+  {
+   "id": "ro-bac-r-w03",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "La Subiectul I B, cele două argumente trebuie să se raporteze:",
+   "choices": [
+    "la definiții din dicționar",
+    "ambele la opere studiate",
+    "unul la fragmentul dat, celălalt la experiența personală sau culturală",
+    "ambele la experiența personală"
+   ],
+   "correct": 2,
+   "explanation": "Cerința impune raportarea atât la fragmentul dat, cât și la experiența personală sau culturală."
+  },
+  {
+   "id": "ro-bac-r-w04",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Concluzia unui text argumentativ trebuie să:",
+   "choices": [
+    "introducă un argument nou",
+    "rezume textul-suport",
+    "reia opinia, într-o formulare nouă, pe baza argumentelor",
+    "contrazică opinia inițială"
+   ],
+   "correct": 2,
+   "explanation": "Concluzia confirmă ipoteza, fără argumente noi."
+  },
+  {
+   "id": "ro-bac-r-w05",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Care formulare este o opinie clar exprimată?",
+   "choices": [
+    "Există multe cărți.",
+    "Lectura este o activitate.",
+    "Consider că lectura zilnică dezvoltă imaginația.",
+    "Unii citesc, alții nu."
+   ],
+   "correct": 2,
+   "explanation": "Opinia exprimă poziția autorului față de problemă („Consider că…”)."
+  },
+  {
+   "id": "ro-bac-r-w06",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 3,
+   "time": 90,
+   "points": 5,
+   "prompt": "Un argument „dezvoltat corespunzător” presupune:",
+   "choices": [
+    "citarea unui proverb fără comentariu",
+    "repetarea opiniei",
+    "doar enunțarea unei idei",
+    "enunțarea argumentului și susținerea lui cu explicații și exemple"
+   ],
+   "correct": 3,
+   "explanation": "Baremul punctează enunțarea și dezvoltarea (explicație, exemplu, raportare)."
+  },
+  {
+   "id": "ro-bac-r-w07",
+   "type": "order",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ordonează părțile unui text argumentativ.",
+   "sequence": [
+    "Opinia (ipoteza)",
+    "Primul argument, raportat la fragment",
+    "Al doilea argument, din experiența personală sau culturală",
+    "Concluzia"
+   ],
+   "explanation": "Structura clasică: ipoteză – argumente – concluzie, legate prin conectori."
+  },
+  {
+   "id": "ro-bac-r-w08",
+   "type": "match",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare conector cu funcția lui.",
+   "pairs": [
+    [
+     "în primul rând",
+     "introduce primul argument"
+    ],
+    [
+     "de exemplu",
+     "introduce o ilustrare"
+    ],
+    [
+     "prin urmare",
+     "introduce o consecință/concluzie"
+    ],
+    [
+     "cu toate acestea",
+     "introduce o concesie/opoziție"
+    ]
+   ],
+   "explanation": "Conectorii punctează logica argumentării (2 puncte la Subiectul I B)."
+  },
+  {
+   "id": "ro-bac-r-l01",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "„Povestea lui Harap-Alb” de Ion Creangă este:",
+   "choices": [
+    "un basm cult",
+    "o schiță",
+    "o baladă populară",
+    "o nuvelă istorică"
+   ],
+   "correct": 0,
+   "explanation": "Este un basm cult (1877), cu autor cunoscut și elemente ale basmului popular reinterpretate."
+  },
+  {
+   "id": "ro-bac-r-l02",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Poemul „Luceafărul” de Mihai Eminescu a fost publicat în anul:",
+   "choices": [
+    "1920",
+    "1883",
+    "1901",
+    "1866"
+   ],
+   "correct": 1,
+   "explanation": "A apărut în 1883, în Almanahul Societății Academice Social-Literare „România Jună” de la Viena."
+  },
+  {
+   "id": "ro-bac-r-l03",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Nuvela „Moara cu noroc” de Ioan Slavici face parte din volumul:",
+   "choices": [
+    "Novele din popor",
+    "Poezii populare",
+    "Amintiri din copilărie",
+    "Momente și schițe"
+   ],
+   "correct": 0,
+   "explanation": "„Moara cu noroc” apare în volumul „Novele din popor” (1881)."
+  },
+  {
+   "id": "ro-bac-r-l04",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Comedia „O scrisoare pierdută” de I. L. Caragiale are ca fundal:",
+   "choices": [
+    "o școală de la sat",
+    "o campanie electorală într-un oraș de provincie",
+    "viața de la curtea domnească",
+    "războiul de independență"
+   ],
+   "correct": 1,
+   "explanation": "Conflictul se desfășoară în timpul alegerilor de deputat, într-o capitală de județ."
+  },
+  {
+   "id": "ro-bac-r-l05",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Romanul „Ion” de Liviu Rebreanu este structurat în două părți:",
+   "choices": [
+    "„Satul” și „Orașul”",
+    "„Iubirea” și „Războiul”",
+    "„Copilăria” și „Maturitatea”",
+    "„Glasul pământului” și „Glasul iubirii”"
+   ],
+   "correct": 3,
+   "explanation": "Titlurile celor două părți reflectă cele două patimi ale lui Ion."
+  },
+  {
+   "id": "ro-bac-r-l06",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "În romanul „Ultima noapte de dragoste, întâia noapte de război”, perspectiva narativă este:",
+   "choices": [
+    "subiectivă, cu narator-personaj (Ștefan Gheorghidiu)",
+    "dramatică, fără narator",
+    "epistolară",
+    "obiectivă, cu narator omniscient"
+   ],
+   "correct": 0,
+   "explanation": "Romanul este relatat la persoana I de Ștefan Gheorghidiu."
+  },
+  {
+   "id": "ro-bac-r-l07",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Poezia „Plumb” de George Bacovia aparține curentului:",
+   "choices": [
+    "clasicism",
+    "romantism",
+    "simbolism",
+    "realism"
+   ],
+   "correct": 2,
+   "explanation": "Simbolul plumbului, sugestia și muzicalitatea sunt trăsături simboliste; volumul „Plumb” a apărut în 1916."
+  },
+  {
+   "id": "ro-bac-r-l08",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Poezia „Eu nu strivesc corola de minuni a lumii” deschide volumul:",
+   "choices": [
+    "Poemele luminii",
+    "Plumb",
+    "Cuvinte potrivite",
+    "Pe Argeș în sus"
+   ],
+   "correct": 0,
+   "explanation": "Este poemul-manifest al volumului de debut al lui Lucian Blaga, „Poemele luminii” (1919)."
+  },
+  {
+   "id": "ro-bac-r-l09",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Versurile „Din bube, mucegaiuri și noroi / Iscat-am frumuseți și prețuri noi” ilustrează:",
+   "choices": [
+    "tradiționalismul lui Ion Pillat",
+    "romantismul eminescian",
+    "estetica urâtului, în „Testament” de Tudor Arghezi",
+    "simbolismul bacovian"
+   ],
+   "correct": 2,
+   "explanation": "Transformarea urâtului în valoare estetică este specifică poeziei argheziene („Testament”, „Cuvinte potrivite”, 1927)."
+  },
+  {
+   "id": "ro-bac-r-l10",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Acțiunea romanului „Moromeții” (volumul I) se petrece în satul:",
+   "choices": [
+    "Mirosloveni",
+    "Siliștea-Gumești",
+    "Pripas",
+    "Humulești"
+   ],
+   "correct": 1,
+   "explanation": "Satul lui Ilie Moromete este Siliștea-Gumești, în Câmpia Dunării."
+  },
+  {
+   "id": "ro-bac-r-l11",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Poezia „Leoaică tânără, iubirea” de Nichita Stănescu face parte din curentul/orientarea:",
+   "choices": [
+    "neomodernism",
+    "simbolism",
+    "sămănătorism",
+    "pașoptism"
+   ],
+   "correct": 0,
+   "explanation": "Nichita Stănescu este reprezentativ pentru neomodernism; poezia apare în „O viziune a sentimentelor” (1964)."
+  },
+  {
+   "id": "ro-bac-r-l12",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "În „Enigma Otiliei”, Felix Sima vine să locuiască în casa lui:",
+   "choices": [
+    "Leonida Pascalopol",
+    "Stănică Rațiu",
+    "Simion Tulea",
+    "Costache Giurgiuveanu"
+   ],
+   "correct": 3,
+   "explanation": "Orfanul Felix este primit în casa tutorelui său, moș Costache, pe strada Antim."
+  },
+  {
+   "id": "ro-bac-r-l13",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Personajul care îl înșală pe fiul craiului și îi ia numele în „Povestea lui Harap-Alb” este:",
+   "choices": [
+    "Spânul",
+    "Gerilă",
+    "Ochilă",
+    "Împăratul Roș"
+   ],
+   "correct": 0,
+   "explanation": "Spânul îl închide în fântână și îl obligă să-i devină slugă, dându-i numele Harap-Alb."
+  },
+  {
+   "id": "ro-bac-r-l14",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Personajul Lică Sămădăul din „Moara cu noroc” este:",
+   "choices": [
+    "arendașul morii",
+    "socrul lui Ghiță",
+    "un preot din sat",
+    "șeful porcarilor și al turmelor, un om temut"
+   ],
+   "correct": 3,
+   "explanation": "Lică este sămădăul (șeful porcarilor), personaj malefic care îl atrage pe Ghiță în afaceri necinstite."
+  },
+  {
+   "id": "ro-bac-r-l15",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Hyperion, din „Luceafărul”, simbolizează:",
+   "choices": [
+    "omul comun",
+    "natura terestră",
+    "iubirea pătimașă împlinită",
+    "geniul, incapabil să fie fericit în lumea muritorilor"
+   ],
+   "correct": 3,
+   "explanation": "Hyperion întruchipează condiția omului de geniu, nemuritor și singur."
+  },
+  {
+   "id": "ro-bac-r-l16",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 3,
+   "time": 90,
+   "points": 5,
+   "prompt": "Nae Cațavencu folosește scrisoarea lui Tipătescu pentru:",
+   "choices": [
+    "a obține candidatura la alegeri prin șantaj",
+    "a se împăca cu Zoe",
+    "a-l ajuta pe Trahanache",
+    "a publica un roman"
+   ],
+   "correct": 0,
+   "explanation": "Cațavencu șantajează: scrisoarea în schimbul sprijinului pentru candidatura sa."
+  },
+  {
+   "id": "ro-bac-r-l17",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Incipitul și finalul romanului „Ion” sunt simetrice prin imaginea:",
+   "choices": [
+    "câmpului de grâu",
+    "horei de duminică",
+    "casei lui Vasile Baciu",
+    "drumului care intră și iese din satul Pripas"
+   ],
+   "correct": 3,
+   "explanation": "Romanul se deschide și se închide cu descrierea drumului, structură circulară."
+  },
+  {
+   "id": "ro-bac-r-l18",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 3,
+   "time": 90,
+   "points": 5,
+   "prompt": "Prima parte a romanului lui Camil Petrescu reconstituie, prin memorie, povestea:",
+   "choices": [
+    "unei călătorii în străinătate",
+    "copilăriei naratorului",
+    "luptelor de pe front",
+    "căsniciei lui Ștefan Gheorghidiu cu Ela"
+   ],
+   "correct": 3,
+   "explanation": "Cartea I evocă iubirea și gelozia lui Gheorghidiu; cartea a II-a, războiul."
+  },
+  {
+   "id": "ro-bac-r-l19",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Ilie Moromete este caracterizat mai ales prin:",
+   "choices": [
+    "spiritul ironic și plăcerea discuțiilor din poiana lui Iocan",
+    "violență și lăcomie",
+    "naivitate totală",
+    "dorința de a pleca la oraș"
+   ],
+   "correct": 0,
+   "explanation": "Moromete este contemplativ și ironic, un „spectator” al lumii; poiana lui Iocan este spațiul discuțiilor politice."
+  },
+  {
+   "id": "ro-bac-r-l20",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Curentul literar care promovează lirismul subiectiv, versul liber și metafora revelatorie, ilustrat de Blaga și Arghezi, este:",
+   "choices": [
+    "realismul",
+    "modernismul",
+    "pașoptismul",
+    "clasicismul"
+   ],
+   "correct": 1,
+   "explanation": "Modernismul interbelic aduce înnoirea limbajului poetic."
+  },
+  {
+   "id": "ro-bac-r-l21",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "prompt": "Romanul „Enigma Otiliei” de George Călinescu a apărut în anul:",
+   "choices": [
+    "1883",
+    "1955",
+    "1938",
+    "1920"
+   ],
+   "correct": 2,
+   "explanation": "Romanul a fost publicat în 1938."
+  },
+  {
+   "id": "ro-bac-r-l22",
+   "type": "single",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 90,
+   "points": 5,
+   "prompt": "Ion Pillat, autorul poeziei „Aci sosi pe vremuri”, este reprezentativ pentru:",
+   "choices": [
+    "romantism",
+    "simbolism",
+    "neomodernism",
+    "tradiționalism"
+   ],
+   "correct": 3,
+   "explanation": "„Aci sosi pe vremuri” (volumul „Pe Argeș în sus”, 1923) ilustrează tradiționalismul: evocarea trecutului, a casei bunicilor."
+  },
+  {
+   "id": "ro-bac-r-l23",
+   "type": "match",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare operă cu autorul ei.",
+   "pairs": [
+    [
+     "Moromeții",
+     "Marin Preda"
+    ],
+    [
+     "Plumb",
+     "George Bacovia"
+    ],
+    [
+     "Ion",
+     "Liviu Rebreanu"
+    ],
+    [
+     "Testament",
+     "Tudor Arghezi"
+    ]
+   ],
+   "explanation": "Toate sunt opere din programa de bacalaureat."
+  },
+  {
+   "id": "ro-bac-r-l24",
+   "type": "match",
+   "chapter": "literary",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare operă cu specia sau tipul ei.",
+   "pairs": [
+    [
+     "Povestea lui Harap-Alb",
+     "basm cult"
+    ],
+    [
+     "Moara cu noroc",
+     "nuvelă psihologică"
+    ],
+    [
+     "O scrisoare pierdută",
+     "comedie"
+    ],
+    [
+     "Luceafărul",
+     "poem romantic"
+    ]
+   ],
+   "explanation": "Specia literară este primul reper în orice eseu de bacalaureat."
+  }
+ ],
+ "version": "169adad3057fe5da0e7bb2f25e1c9edad8b2bc2b11486e5e9e717c28189c9e14"
+}

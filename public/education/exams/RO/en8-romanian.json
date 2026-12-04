@@ -153,8 +153,8 @@
    "prompt": "Ce obiect încearcă să repare cele două personaje?",
    "choices": [
     "ceasul",
-    "o barcă",
     "o lupă",
+    "o barcă",
     "o cutie de tablă"
    ],
    "correct": 0,
@@ -171,12 +171,12 @@
    "points": 5,
    "prompt": "Expresia „cu sufletul la gură” sugerează, în context:",
    "choices": [
+    "indiferența față de pierdere",
     "emoția și neliniștea intensă",
-    "oboseala după muncă",
     "bucuria liniștită",
-    "indiferența față de pierdere"
+    "oboseala după muncă"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Andrei caută rotița pierdută; expresia arată teama de a nu o găsi.",
    "passage": "p1"
   },
@@ -191,8 +191,8 @@
    "prompt": "Figura de stil din secvența „strălucind ca o picătură de rouă” este:",
    "choices": [
     "comparația",
-    "epitetul",
     "enumerația",
+    "epitetul",
     "repetiția"
    ],
    "correct": 0,
@@ -210,8 +210,8 @@
    "prompt": "Modul de expunere din secvența „— Răbdarea găsește tot, i-a șoptit bunicul.” este:",
    "choices": [
     "dialogul",
-    "descrierea",
     "narațiunea pură",
+    "descrierea",
     "monologul interior"
    ],
    "correct": 0,
@@ -228,12 +228,12 @@
    "points": 5,
    "prompt": "Textul este o narațiune la persoana:",
    "choices": [
+    "I, la plural",
     "a III-a",
     "I",
-    "a II-a",
-    "I, la plural"
+    "a II-a"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Naratorul nu participă la acțiune: „Andrei îl privea”, „bunicul a scos”.",
    "passage": "p1"
   },
@@ -248,9 +248,9 @@
    "prompt": "Care secvență conține o personificare?",
    "choices": [
     "„ceasul a tresărit și a început să bată”",
+    "„au lucrat până târziu”",
     "„o cutie de tablă”",
-    "„o lupă cu mânerul ciobit”",
-    "„au lucrat până târziu”"
+    "„o lupă cu mânerul ciobit”"
    ],
    "correct": 0,
    "explanation": "Ceasului i se atribuie o reacție omenească: „a tresărit”.",
@@ -266,12 +266,12 @@
    "points": 5,
    "prompt": "Ce semnificație are finalul „timpul se întorsese acasă”?",
    "choices": [
-    "Reparația readuce în casă viața, amintirile și legătura dintre bunic și nepot.",
-    "Ceasul era foarte scump și trebuia vândut.",
     "Andrei hotărăște să devină ceasornicar.",
-    "Bunicul pleacă într-o călătorie lungă."
+    "Ceasul era foarte scump și trebuia vândut.",
+    "Bunicul pleacă într-o călătorie lungă.",
+    "Reparația readuce în casă viața, amintirile și legătura dintre bunic și nepot."
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Finalul transformă reparația într-un simbol al apropierii dintre generații și al revenirii la viața obișnuită.",
    "passage": "p1"
   },
@@ -286,9 +286,9 @@
    "prompt": "Replica „Răbdarea găsește tot” ilustrează, la bunic, trăsătura:",
    "choices": [
     "calmul și răbdarea",
-    "nervozitatea",
     "lăcomia",
-    "timiditatea"
+    "timiditatea",
+    "nervozitatea"
    ],
    "correct": 0,
    "explanation": "Bunicul îl liniștește pe nepot și îl învață să nu se grăbească.",
@@ -304,12 +304,12 @@
    "points": 5,
    "prompt": "Versul „Se-așază seara pe pervaz, ușoară” conține:",
    "choices": [
-    "o personificare",
-    "o comparație",
     "o enumerație",
-    "o interogație retorică"
+    "o interogație retorică",
+    "o comparație",
+    "o personificare"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Seara „se așază”, ca o ființă: i se atribuie o acțiune omenească.",
    "passage": "p2"
   },
@@ -324,8 +324,8 @@
    "prompt": "Figura de stil din secvența „număr stelele ca pe nasturi de aur” este:",
    "choices": [
     "comparația",
-    "personificarea",
     "antiteza",
+    "personificarea",
     "hiperbola"
    ],
    "correct": 0,
@@ -342,12 +342,12 @@
    "points": 5,
    "prompt": "Tema poeziei este:",
    "choices": [
-    "seara contemplată de la fereastră",
     "războiul",
+    "o călătorie pe mare",
     "viața de elev",
-    "o călătorie pe mare"
+    "seara contemplată de la fereastră"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Titlul și imaginile (pervaz, stele, liniște) construiesc tabloul serii.",
    "passage": "p2"
   },
@@ -361,12 +361,12 @@
    "points": 5,
    "prompt": "Poezia este alcătuită din:",
    "choices": [
+    "o singură strofă",
     "două strofe",
     "patru strofe",
-    "o singură strofă",
     "opt strofe"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Textul are opt versuri grupate în două catrene.",
    "passage": "p2"
   },
@@ -380,12 +380,12 @@
    "points": 5,
    "prompt": "Textul aparține genului liric deoarece:",
    "choices": [
-    "eul liric își exprimă direct impresiile și sentimentele",
     "are personaje care dialoghează",
+    "acțiunea este împărțită în momente ale subiectului",
     "prezintă o știre din actualitate",
-    "acțiunea este împărțită în momente ale subiectului"
+    "eul liric își exprimă direct impresiile și sentimentele"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Genul liric exprimă direct trăirile eului liric, prin imagini artistice.",
    "passage": "p2"
   },
@@ -399,12 +399,12 @@
    "points": 5,
    "prompt": "Marca lexico-gramaticală a eului liric este:",
    "choices": [
-    "„Eu număr”",
-    "„Se-așază seara”",
     "„Lumina din geam”",
+    "„Se-așază seara”",
+    "„Eu număr”",
     "„o floare”"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Pronumele „eu” și verbul la persoana I arată prezența eului liric.",
    "passage": "p2"
   },
@@ -418,12 +418,12 @@
    "points": 5,
    "prompt": "Epitetul din primul vers este:",
    "choices": [
-    "„ușoară”",
-    "„pervaz”",
     "„seara”",
-    "„se-așază”"
+    "„se-așază”",
+    "„ușoară”",
+    "„pervaz”"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Adjectivul „ușoară” determină substantivul „seara” și îl caracterizează expresiv.",
    "passage": "p2"
   },
@@ -437,12 +437,12 @@
    "points": 5,
    "prompt": "Starea dominantă transmisă de poezie este:",
    "choices": [
-    "liniștea contemplativă",
     "furia",
     "frica",
-    "grabă și agitație"
+    "grabă și agitație",
+    "liniștea contemplativă"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Imaginile „liniștea care ne doarme pe umeri” și „aud cum crește o floare” sugerează calm și meditație.",
    "passage": "p2"
   },
@@ -456,12 +456,12 @@
    "points": 5,
    "prompt": "Textul „Albinele și orașul” este:",
    "choices": [
-    "un text nonliterar, informativ",
+    "un text dramatic",
     "o poezie",
     "o fabulă",
-    "un text dramatic"
+    "un text nonliterar, informativ"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Textul transmite informații reale, fără ficțiune și fără figuri de stil dominante.",
    "passage": "p3"
   },
@@ -477,8 +477,8 @@
    "choices": [
     "în parcuri, pe balcoane și pe marginea străzilor cresc multe plante cu flori",
     "orașele le hrănesc cu zahăr",
-    "albinele nu au nevoie de flori",
-    "stupii au flori artificiale"
+    "stupii au flori artificiale",
+    "albinele nu au nevoie de flori"
    ],
    "correct": 0,
    "explanation": "Informația apare explicit în primul paragraf.",
@@ -494,12 +494,12 @@
    "points": 5,
    "prompt": "Cât de des verifică apicultorii familia de albine?",
    "choices": [
+    "în fiecare oră",
     "o dată la una-două săptămâni",
     "o dată pe an",
-    "în fiecare oră",
     "niciodată"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Al doilea paragraf: „o dată la una-două săptămâni”.",
    "passage": "p3"
   },
@@ -514,9 +514,9 @@
    "prompt": "Rolul educativ al proiectelor urbane constă în faptul că:",
    "choices": [
     "elevii învață cum se formează mierea și de ce este importantă polenizarea",
-    "elevii primesc miere gratuit",
     "elevii devin apicultori",
-    "școlile se mută pe acoperișuri"
+    "școlile se mută pe acoperișuri",
+    "elevii primesc miere gratuit"
    ],
    "correct": 0,
    "explanation": "Paragraful al treilea prezintă rolul educativ.",
@@ -532,12 +532,12 @@
    "points": 5,
    "prompt": "Ce risc semnalează textul?",
    "choices": [
-    "albinele domestice prea numeroase pot concura cu albinele sălbatice",
     "albinele pot distruge clădirile",
     "mierea din oraș nu este comestibilă",
+    "albinele domestice prea numeroase pot concura cu albinele sălbatice",
     "stupii produc zgomot"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Ultimul paragraf: albinele domestice pot concura cu cele sălbatice „pentru aceleași flori”.",
    "passage": "p3"
   },
@@ -551,12 +551,12 @@
    "points": 5,
    "prompt": "Ce recomandă autoritățile?",
    "choices": [
-    "ca stupii să fie însoțiți de plantarea unor noi spații verzi",
     "interzicerea stupilor",
+    "ca stupii să fie însoțiți de plantarea unor noi spații verzi",
     "mutarea tuturor albinelor la țară",
     "creșterea nelimitată a stupilor"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Recomandarea apare în ultimul enunț.",
    "passage": "p3"
   },
@@ -570,12 +570,12 @@
    "points": 5,
    "prompt": "Cuvântul „Totuși” introduce, în text:",
    "choices": [
-    "o idee opusă celor de dinainte (o restricție)",
-    "o concluzie",
+    "o enumerare",
     "un exemplu",
-    "o enumerare"
+    "o concluzie",
+    "o idee opusă celor de dinainte (o restricție)"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "„Totuși” este un conector de opoziție: după avantaje urmează o limită.",
    "passage": "p3"
   },
@@ -589,12 +589,12 @@
    "points": 5,
    "prompt": "În contextul „îngrijire regulată”, cuvântul „regulată” are sensul de:",
    "choices": [
-    "făcută constant, la intervale stabile",
-    "obligatorie prin lege",
+    "rară",
     "dreaptă, fără curbe",
-    "rară"
+    "obligatorie prin lege",
+    "făcută constant, la intervale stabile"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Îngrijirea se face periodic, la intervale fixe.",
    "passage": "p3"
   },
@@ -626,12 +626,12 @@
    "points": 5,
    "prompt": "În enunțul „Andrei a găsit rotița MICĂ.”, cuvântul „mică” este:",
    "choices": [
-    "adjectiv",
+    "numeral",
     "adverb",
     "pronume",
-    "numeral"
+    "adjectiv"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Determină substantivul „rotița” și se acordă cu el în gen, număr și caz."
   },
   {
@@ -644,12 +644,12 @@
    "points": 5,
    "prompt": "În enunțul „Ceasul a început să bată.”, cuvântul „ceasul” are funcția sintactică de:",
    "choices": [
-    "subiect",
     "complement direct",
+    "predicat",
     "atribut",
-    "predicat"
+    "subiect"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Cine a început? — ceasul: subiect."
   },
   {
@@ -662,12 +662,12 @@
    "points": 5,
    "prompt": "În enunțul „Ea citește o carte.”, cuvântul „carte” are funcția sintactică de:",
    "choices": [
-    "complement direct",
-    "subiect",
+    "atribut",
     "complement indirect",
-    "atribut"
+    "subiect",
+    "complement direct"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Ce citește? — o carte: complement direct, în acuzativ."
   },
   {
@@ -682,8 +682,8 @@
    "choices": [
     "complement indirect",
     "atribut",
-    "subiect",
-    "complement circumstanțial"
+    "complement circumstanțial",
+    "subiect"
    ],
    "correct": 0,
    "explanation": "Cui i-am dat? — bunicului: complement indirect, în dativ."
@@ -698,12 +698,12 @@
    "points": 5,
    "prompt": "În enunțul „Ne-am întâlnit în parc.”, grupul „în parc” este:",
    "choices": [
+    "subiect",
     "complement circumstanțial de loc",
     "complement direct",
-    "atribut",
-    "subiect"
+    "atribut"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Unde ne-am întâlnit? — în parc."
   },
   {
@@ -716,12 +716,12 @@
    "points": 5,
    "prompt": "Forma verbală „citisem” este la timpul:",
    "choices": [
-    "mai-mult-ca-perfect",
     "perfect compus",
-    "imperfect",
-    "perfect simplu"
+    "mai-mult-ca-perfect",
+    "perfect simplu",
+    "imperfect"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Sufixul -se- și acțiunea încheiată înaintea alteia din trecut indică mai-mult-ca-perfectul."
   },
   {
@@ -735,9 +735,9 @@
    "prompt": "Forma verbală „vom pleca” este la:",
    "choices": [
     "viitor",
-    "prezent",
     "perfect compus",
-    "imperfect"
+    "imperfect",
+    "prezent"
    ],
    "correct": 0,
    "explanation": "Auxiliarul „vom” + infinitiv formează viitorul."
@@ -752,12 +752,12 @@
    "points": 5,
    "prompt": "Forma verbală „să citești” este la modul:",
    "choices": [
-    "conjunctiv",
     "indicativ",
     "imperativ",
-    "condițional-optativ"
+    "condițional-optativ",
+    "conjunctiv"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Marca „să” indică modul conjunctiv."
   },
   {
@@ -770,12 +770,12 @@
    "points": 5,
    "prompt": "Forma verbală „aș merge” este la modul:",
    "choices": [
-    "condițional-optativ",
-    "conjunctiv",
     "indicativ",
-    "infinitiv"
+    "conjunctiv",
+    "infinitiv",
+    "condițional-optativ"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Auxiliarul „aș” + infinitiv formează condiționalul-optativ."
   },
   {
@@ -789,9 +789,9 @@
    "prompt": "Câte propoziții conține fraza „Când a apus soarele, am aprins lampa și am citit.”?",
    "choices": [
     "trei",
+    "una",
     "două",
-    "patru",
-    "una"
+    "patru"
    ],
    "correct": 0,
    "explanation": "Fraza are trei predicate: „a apus”, „am aprins”, „am citit”."
@@ -842,12 +842,12 @@
    "points": 5,
    "prompt": "În fraza „Plecăm când se termină ora.”, propoziția subordonată este:",
    "choices": [
-    "circumstanțială de timp",
     "atributivă",
+    "circumstanțială de timp",
     "completivă indirectă",
     "subiectivă"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Când plecăm? — când se termină ora."
   },
   {
@@ -860,12 +860,12 @@
    "points": 5,
    "prompt": "Propozițiile din fraza „A venit acasă și a mâncat.” sunt în raport de:",
    "choices": [
-    "coordonare copulativă",
-    "subordonare",
     "coordonare adversativă",
-    "coordonare disjunctivă"
+    "coordonare disjunctivă",
+    "subordonare",
+    "coordonare copulativă"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Conjuncția „și” leagă două propoziții independente, adăugând o acțiune."
   },
   {
@@ -896,12 +896,12 @@
    "points": 5,
    "prompt": "În enunțul „Mi-a spus un secret.”, cuvântul „mi” este:",
    "choices": [
-    "pronume personal în cazul dativ",
-    "pronume posesiv",
     "pronume reflexiv în acuzativ",
-    "adjectiv pronominal"
+    "pronume posesiv",
+    "adjectiv pronominal",
+    "pronume personal în cazul dativ"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "„Mi” = mie (cui a spus?): pronume personal, persoana I, dativ."
   },
   {
@@ -914,12 +914,12 @@
    "points": 5,
    "prompt": "În enunțul „Caietul este al meu.”, grupul „al meu” este:",
    "choices": [
-    "pronume posesiv",
     "adjectiv posesiv",
-    "pronume personal",
-    "numeral ordinal"
+    "numeral ordinal",
+    "pronume posesiv",
+    "pronume personal"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Înlocuiește substantivul („caietul meu”) și stă singur: pronume posesiv."
   },
   {
@@ -933,9 +933,9 @@
    "prompt": "În enunțul „Primul elev a terminat lucrarea.”, cuvântul „primul” este:",
    "choices": [
     "numeral ordinal",
-    "numeral cardinal",
+    "adverb",
     "adjectiv",
-    "adverb"
+    "numeral cardinal"
    ],
    "correct": 0,
    "explanation": "Arată ordinea: numeral ordinal."
@@ -950,12 +950,12 @@
    "points": 5,
    "prompt": "În enunțul „Cerul este senin.”, grupul „este senin” este:",
    "choices": [
-    "predicat nominal",
-    "predicat verbal",
     "atribut",
-    "complement direct"
+    "predicat verbal",
+    "complement direct",
+    "predicat nominal"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Verbul copulativ „a fi” + numele predicativ „senin” formează predicatul nominal."
   },
   {
@@ -968,12 +968,12 @@
    "points": 5,
    "prompt": "În enunțul „Am plecat spre casă.”, cuvântul „spre” este:",
    "choices": [
-    "prepoziție",
-    "conjuncție",
     "adverb",
+    "conjuncție",
+    "prepoziție",
     "interjecție"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Leagă verbul de substantivul „casă”, arătând direcția."
   },
   {
@@ -987,9 +987,9 @@
    "prompt": "În fraza „Știu că vei reuși.”, cuvântul „că” este:",
    "choices": [
     "conjuncție subordonatoare",
-    "prepoziție",
     "pronume relativ",
-    "adverb"
+    "adverb",
+    "prepoziție"
    ],
    "correct": 0,
    "explanation": "Introduce o propoziție subordonată completivă directă."
@@ -1005,9 +1005,9 @@
    "prompt": "Sinonimul potrivit pentru „a tresărit” în „ceasul a tresărit” este:",
    "choices": [
     "a avut o mișcare bruscă",
-    "a adormit",
     "a strigat",
-    "a dispărut"
+    "a dispărut",
+    "a adormit"
    ],
    "correct": 0,
    "explanation": "„A tresări” înseamnă a face o mișcare scurtă, neașteptată."
@@ -1022,12 +1022,12 @@
    "points": 5,
    "prompt": "Antonimul cuvântului „rar” este:",
    "choices": [
-    "des",
-    "încet",
     "sigur",
-    "mic"
+    "mic",
+    "încet",
+    "des"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Rar ↔ des (frecvență)."
   },
   {
@@ -1040,12 +1040,12 @@
    "points": 5,
    "prompt": "Alege varianta scrisă corect (s-a / sa):",
    "choices": [
-    "El s-a dus la bibliotecă.",
     "El sa dus la bibliotecă.",
-    "El s-au dus la bibliotecă.",
-    "El s a dus la bibliotecă."
+    "El s a dus la bibliotecă.",
+    "El s-a dus la bibliotecă.",
+    "El s-au dus la bibliotecă."
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "„S-a” = pronume reflexiv „se” + auxiliarul „a”; „sa” este adjectiv posesiv („casa sa”)."
   },
   {
@@ -1059,9 +1059,9 @@
    "prompt": "Alege varianta scrisă corect (i-a / ia):",
    "choices": [
     "Mama i-a dat o carte.",
-    "Mama ia dat o carte.",
     "Mama i-au dat o carte.",
-    "Mama ia-dat o carte."
+    "Mama ia-dat o carte.",
+    "Mama ia dat o carte."
    ],
    "correct": 0,
    "explanation": "„I-a” = pronumele „i” (lui) + auxiliarul „a”; „ia” este verbul „a lua”."
@@ -1076,12 +1076,12 @@
    "points": 5,
    "prompt": "Alege varianta scrisă corect (ne-am / neam):",
    "choices": [
-    "Ne-am întâlnit ieri.",
-    "Neam întâlnit ieri.",
     "Ne am întâlnit ieri.",
-    "Ne-amîntâlnit ieri."
+    "Ne-amîntâlnit ieri.",
+    "Ne-am întâlnit ieri.",
+    "Neam întâlnit ieri."
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Pronumele „ne” + auxiliarul „am” se scriu cu cratimă; „neam” este substantiv."
   },
   {
@@ -1094,12 +1094,12 @@
    "points": 5,
    "prompt": "Cuvântul format prin derivare este:",
    "choices": [
+    "bunăvoință",
     "neatent",
     "floarea-soarelui",
-    "bunăvoință",
     "untdelemn"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "„Neatent” = prefixul ne- + „atent”; celelalte sunt compuse."
   },
   {
@@ -1112,12 +1112,12 @@
    "points": 5,
    "prompt": "Cuvântul format prin compunere este:",
    "choices": [
+    "reciti",
     "bunăvoință",
     "frumusețe",
-    "copilăresc",
-    "reciti"
+    "copilăresc"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "„Bunăvoință” = „bună” + „voință”; celelalte sunt derivate."
   },
   {
@@ -1130,12 +1130,12 @@
    "points": 5,
    "prompt": "Cuvântul „aur” are sens figurat în enunțul:",
    "choices": [
-    "Are o inimă de aur.",
-    "Inelul este de aur.",
     "Aurul este un metal prețios.",
-    "A cumpărat un lănțișor de aur."
+    "A cumpărat un lănțișor de aur.",
+    "Are o inimă de aur.",
+    "Inelul este de aur."
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "„Inimă de aur” = om foarte bun; sensul nu mai este cel de metal."
   },
   {
@@ -1148,12 +1148,12 @@
    "points": 5,
    "prompt": "Completează corect: „Bătrânul a ... amintiri din copilărie.”",
    "choices": [
+    "provocat",
     "evocat",
     "invocat",
-    "revocat",
-    "provocat"
+    "revocat"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "„A evoca” = a readuce în memorie; „a invoca” = a aduce ca argument sau a chema. Sunt paronime."
   },
   {
@@ -1166,12 +1166,12 @@
    "points": 5,
    "prompt": "Cuvântul „lac” din „Lacul e adânc.” și din „Am dat cu lac pe masă.” formează:",
    "choices": [
-    "omonime",
     "sinonime",
     "antonime",
-    "paronime"
+    "paronime",
+    "omonime"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Aceeași formă, sensuri fără legătură: omonime."
   },
   {
@@ -1202,12 +1202,12 @@
    "points": 5,
    "prompt": "Completează corect: „... clasei au câștigat concursul.”",
    "choices": [
-    "Copiii",
-    "Copii",
     "Copiiii",
-    "Copi"
+    "Copii",
+    "Copi",
+    "Copiii"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Forma articulată hotărât de plural are trei i: copiii."
   },
   {
@@ -1220,12 +1220,12 @@
    "points": 5,
    "prompt": "Care serie aparține câmpului lexical al școlii?",
    "choices": [
-    "catalog, bancă, tablă, manual",
     "râu, munte, deal, câmpie",
+    "tren, avion, autobuz, tramvai",
     "pâine, lapte, ouă, brânză",
-    "tren, avion, autobuz, tramvai"
+    "catalog, bancă, tablă, manual"
    ],
-   "correct": 0,
+   "correct": 3,
    "explanation": "Toate cuvintele denumesc realități legate de școală."
   },
   {
@@ -1239,9 +1239,9 @@
    "prompt": "Expresia „a-și pune pofta în cui” înseamnă:",
    "choices": [
     "a renunța la o dorință",
-    "a mânca mult",
     "a repara ceva",
-    "a se grăbi"
+    "a se grăbi",
+    "a mânca mult"
    ],
    "correct": 0,
    "explanation": "Expresia populară arată renunțarea la ceva dorit."
@@ -1256,12 +1256,12 @@
    "points": 5,
    "prompt": "Cuvântul care conține un diftong este:",
    "choices": [
-    "seară",
     "idee",
-    "poezie",
-    "alee"
+    "seară",
+    "alee",
+    "poezie"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "În „sea-ră”, „ea” se pronunță într-o singură silabă: diftong. Celelalte au hiat."
   },
   {
@@ -1274,12 +1274,12 @@
    "points": 5,
    "prompt": "Despărțirea corectă în silabe este:",
    "choices": [
-    "fe-reas-tră",
-    "fer-eas-tră",
     "fe-rea-stră",
+    "fer-eas-tră",
+    "fe-reas-tră",
     "fe-re-as-tră"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Între vocale cu trei consoane (s-t-r), prima trece la silaba dinainte: fe-reas-tră."
   },
   {
@@ -1293,9 +1293,9 @@
    "prompt": "Un rezumat corect se redactează:",
    "choices": [
     "la persoana a III-a, fără dialog și fără opinii personale",
-    "la persoana I, cu impresii personale",
+    "numai prin citate din text",
     "în versuri",
-    "numai prin citate din text"
+    "la persoana I, cu impresii personale"
    ],
    "correct": 0,
    "explanation": "Rezumatul reia obiectiv întâmplările, la persoana a III-a, fără dialog, citate sau păreri."
@@ -1310,12 +1310,12 @@
    "points": 5,
    "prompt": "Într-un text argumentativ, conectorul potrivit pentru a introduce concluzia este:",
    "choices": [
-    "așadar",
     "de exemplu",
     "în primul rând",
+    "așadar",
     "pe de altă parte"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "„Așadar”, „prin urmare”, „în concluzie” introduc concluzia; „de exemplu” introduce un exemplu."
   },
   {
@@ -1328,12 +1328,12 @@
    "points": 5,
    "prompt": "Care element NU face parte dintr-o caracterizare de personaj?",
    "choices": [
-    "prezentarea opiniei despre o afirmație generală",
+    "mijloacele de caracterizare directă și indirectă",
     "statutul personajului",
-    "trăsăturile ilustrate prin secvențe",
-    "mijloacele de caracterizare directă și indirectă"
+    "prezentarea opiniei despre o afirmație generală",
+    "trăsăturile ilustrate prin secvențe"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Opinia despre o afirmație generală aparține textului argumentativ."
   },
   {
@@ -1346,12 +1346,12 @@
    "points": 5,
    "prompt": "Caracterizarea indirectă a unui personaj reiese din:",
    "choices": [
-    "faptele, vorbele, gesturile și relațiile lui",
-    "ce afirmă direct naratorul despre el",
+    "numărul de paragrafe",
     "titlul textului",
-    "numărul de paragrafe"
+    "faptele, vorbele, gesturile și relațiile lui",
+    "ce afirmă direct naratorul despre el"
    ],
-   "correct": 0,
+   "correct": 2,
    "explanation": "Caracterizarea directă = ce spun naratorul, alte personaje sau personajul despre sine; indirectă = ce deducem din fapte, vorbe, gesturi."
   },
   {
@@ -1365,8 +1365,8 @@
    "prompt": "Într-o compunere, ideile se grupează în:",
    "choices": [
     "paragrafe, marcate prin alineat",
-    "strofe",
     "replici",
+    "strofe",
     "note de subsol"
    ],
    "correct": 0,
@@ -1382,12 +1382,12 @@
    "points": 5,
    "prompt": "Într-o compunere de asociere a două texte, după ce precizezi criteriul, trebuie:",
    "choices": [
+    "să scrii o poezie",
     "să prezinți câte o idee din fiecare text, susținută prin citat, apoi o asemănare și o deosebire",
     "să rezumi doar primul text",
-    "să copiezi integral ambele texte",
-    "să scrii o poezie"
+    "să copiezi integral ambele texte"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Asocierea textelor cere criteriu, argumente din ambele texte, asemănare, deosebire și concluzie."
   },
   {
@@ -1400,12 +1400,12 @@
    "points": 5,
    "prompt": "Un exemplu bun într-un text argumentativ este:",
    "choices": [
-    "o situație concretă din lectură sau din experiența proprie care susține argumentul",
     "repetarea opiniei",
+    "o situație concretă din lectură sau din experiența proprie care susține argumentul",
     "o întrebare fără răspuns",
     "un titlu"
    ],
-   "correct": 0,
+   "correct": 1,
    "explanation": "Exemplul concretizează argumentul și îl face credibil."
   },
   {
@@ -1954,5 +1954,5 @@
    "explanation": "Ordinea clasică a momentelor subiectului în textul narativ."
   }
  ],
- "version": "758be1a0f1d3ee735fbd83db627c8c3dcd18ae49c151faee9d8e9bbf42f35f74"
+ "version": "b75aee76466f581f46a853bb86fe8e0c9850453a2670297da4fc8ae3ecb1bf59"
 }

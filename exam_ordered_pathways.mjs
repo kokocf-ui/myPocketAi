@@ -90,28 +90,43 @@ export const EXAM_ORDERED_PATHWAYS={
   "RO:bac:math": [
     [
       "numbers",
-      "Algebră și ecuații",
-      "Funcții și ecuații potrivite profilului ales."
+      "Numere, progresii, ecuații, combinatorică",
+      "Subiectul I: numere complexe, progresii, ecuații exponențiale și logaritmice, numărare și probabilități."
     ],
     [
       "functions",
       "Funcții și grafice",
-      "Proprietăți, interpretare și calcul."
-    ],
-    [
-      "analysis",
-      "Analiză matematică",
-      "Limite, derivate, integrale când se află în programa profilului."
+      "Subiectul I: funcția de gradul I și II, compunere, inversă, interpretarea graficului."
     ],
     [
       "geometry",
-      "Geometrie și probleme",
-      "Geometrie analitică și probleme, în limitele profilului."
+      "Geometrie analitică, vectori, trigonometrie",
+      "Subiectul I: distanțe, drepte, vectori, rezolvarea triunghiului."
+    ],
+    [
+      "algebra",
+      "Matrice, determinanți, sisteme",
+      "Subiectul al II-lea, problema 1: calcul matriceal, determinanți, inversă, sisteme liniare."
+    ],
+    [
+      "structures",
+      "Legi de compoziție și polinoame",
+      "Subiectul al II-lea, problema 2: legi de compoziție, element neutru, polinoame, relațiile lui Viète."
+    ],
+    [
+      "analysis",
+      "Analiză matematică: limite, derivate, studiul funcțiilor",
+      "Subiectul al III-lea, problema 1: limite, asimptote, derivate, monotonie, inegalități."
+    ],
+    [
+      "integrals",
+      "Primitive și integrale",
+      "Subiectul al III-lea, problema 2: primitive, integrale definite, arii."
     ],
     [
       "revision",
       "Simulări și recapitulare",
-      "Rezolvare structurată și verificare a rezultatelor."
+      "Simulare de 3 ore pe structura M_mate-info: 6 + 6 + 6 cerințe de câte 5 puncte."
     ]
   ],
   "GB-ENG:ks2:english": [
