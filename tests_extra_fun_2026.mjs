@@ -42,6 +42,21 @@ for(const idx of [0,1,2,3,4,5,6,7,8,9,10,11]){
  assert.ok(detailed.join(' ').length>=650,'Reading must have adequate substance');
  assert.ok(detailed.some(x=>x.includes('Dragoste')));
 }
+{
+ // Regression: the six topical sections used to be constant strings, identical every day.
+ const keyOf=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ for(const humor of [false,true])for(const idx of [0,3,6,9]){
+  const whole=new Set(),perSection=Array.from({length:7},()=>new Set());
+  for(let i=0;i<30;i++){
+   const d=new Date(2026,11,1,12);d.setDate(d.getDate()+i);
+   const r=f.funHoroscope(idx,keyOf(d),humor,'day');
+   whole.add(r.join('|'));r.forEach((line,k)=>perSection[k].add(line));
+  }
+  assert.equal(whole.size,30,'Daily horoscope must change every day');
+  perSection.slice(1).forEach((set,k)=>assert.ok(set.size>=18,'Section '+(k+1)+' must rotate day to day, got '+set.size));
+  assert.deepEqual(f.funHoroscope(idx,'2026-12-04',humor,'day'),f.funHoroscope(idx,'2026-12-04',humor,'day'),'Stable within one date');
+ }
+}
 assert.equal(f.funDailyPick(f.FUN_MAXIMS,'2026-11-24'),f.funDailyPick(f.FUN_MAXIMS,'2026-11-24'),
  'Daily maxim must stay stable on one calendar date');
 assert.ok(f.funHoroscope(0,'2026-11-24',true).some(line=>line.includes('amor')),
@@ -71,6 +86,9 @@ assert.match(EXTRA_FUN_UI_SCRIPT,/storage\.setItem\(key,'1'\)/,'Maxim only once 
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunAstrology/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopup/,'Horoscope must open separate modal');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunPopupLine/,'Detailed modal sections required');
+assert.match(EXTRA_FUN_UI_SCRIPT,/extra-fun-day-strip/,'Weekly/monthly horoscope is paged per day');
+assert.match(EXTRA_FUN_UI_SCRIPT,/block\.hidden=k!==current/,'Only one day page is shown at a time');
+assert.match(EXTRA_FUN_UI_SCRIPT,/Ziua anterioară/);
 assert.doesNotMatch(EXTRA_FUN_UI_SCRIPT,/extraFunCrossword|extraFunButton\(tabs,'Rebus'/,'Rebus removed at user request');
 assert.match(EXTRA_FUN_UI_SCRIPT,/extraFunIntegrame/,'Separate arrowword grid required');
 assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\),difficulty\)/,'Both games must generate a fresh board on demand');
