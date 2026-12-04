@@ -1,0 +1,1370 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "6",
+ "version": "7d894c771b52e845499fc5404ae19d3cc671d92947297c15756bbae93d353172",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Deutsch, 2. Klasse (6. Schulstufe): Zuhören und Sprechen, Lesen, Schreiben, Sprachbetrachtung und Rechtschreibung (Erzählperspektive und Ich-Erzählung, Schelmengeschichte, Anleitung und Rezept, antike Sage und Nacherzählung, Zeitungsbericht, Meinung begründen und Antwortschreiben; Attribut, Präposition und Wechselpräposition, Imperativ, Aktiv und Passiv, Haupt- und Gliedsatz, das/dass, Präpositionalobjekt, Modalverben; Nominalisierung von Verben und Adjektiven, Groß- und Kleinschreibung, Beistrich bei Aufzählung und im zusammengesetzten Satz, s-Schreibung, österreichisches Deutsch). Kapitelabfolge nach dem approbierten Schulbuch Vielfach Deutsch 2, Sprachbuch (Margit Doubek, Karl Schimpl, Wolfgang Wurzinger; öbv, Wien 2024), Schulbuchnummer 215254, approbiert mit Bescheid des BMBWF vom 11. Juli 2024 (GZ 2022-0.740.361) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 2. Klasse Mittelschule/AHS (6. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Wissen auffrischen",
+   "keys": [
+    "eu-year-at-lower-6-l01",
+    "eu-year-at-lower-6-l02",
+    "eu-year-at-lower-6-l03",
+    "eu-year-at-lower-6-l04"
+   ]
+  },
+  {
+   "title": "Aus verschiedenen Perspektiven erzählen",
+   "keys": [
+    "eu-year-at-lower-6-l05",
+    "eu-year-at-lower-6-l06",
+    "eu-year-at-lower-6-l07",
+    "eu-year-at-lower-6-l08",
+    "eu-year-at-lower-6-l09",
+    "eu-year-at-lower-6-l10",
+    "eu-year-at-lower-6-l11",
+    "eu-year-at-lower-6-l12"
+   ]
+  },
+  {
+   "title": "Anleitungen verfassen",
+   "keys": [
+    "eu-year-at-lower-6-l13",
+    "eu-year-at-lower-6-l14",
+    "eu-year-at-lower-6-l15",
+    "eu-year-at-lower-6-l16",
+    "eu-year-at-lower-6-l17",
+    "eu-year-at-lower-6-l18",
+    "eu-year-at-lower-6-l19"
+   ]
+  },
+  {
+   "title": "Sagen nacherzählen",
+   "keys": [
+    "eu-year-at-lower-6-l20",
+    "eu-year-at-lower-6-l21",
+    "eu-year-at-lower-6-l22",
+    "eu-year-at-lower-6-l23",
+    "eu-year-at-lower-6-l24",
+    "eu-year-at-lower-6-l25"
+   ]
+  },
+  {
+   "title": "Mit Berichten informieren",
+   "keys": [
+    "eu-year-at-lower-6-l26",
+    "eu-year-at-lower-6-l27",
+    "eu-year-at-lower-6-l28",
+    "eu-year-at-lower-6-l29",
+    "eu-year-at-lower-6-l30",
+    "eu-year-at-lower-6-l31"
+   ]
+  },
+  {
+   "title": "Meinung äußern und begründen",
+   "keys": [
+    "eu-year-at-lower-6-l32",
+    "eu-year-at-lower-6-l33",
+    "eu-year-at-lower-6-l34",
+    "eu-year-at-lower-6-l35",
+    "eu-year-at-lower-6-l36"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-6-l01": {
+   "de": {
+    "title": "Wörter und Wortarten wiederholen",
+    "theory": "Die wichtigsten Wortarten kennst du schon: Nomen (der Baum), Verben (laufen), Adjektive (grün), Artikel (der, ein), Pronomen (ich, mein, dieser), Adverbien (heute, dort), Präpositionen (auf, mit) und Konjunktionen (und, weil). Veränderbar sind Nomen, Verben, Adjektive, Artikel und Pronomen; unveränderbar sind Adverbien, Präpositionen und Konjunktionen.",
+    "sample": "Gestern (Adverb) fuhr (Verb) meine (Pronomen) kleine (Adjektiv) Schwester (Nomen) mit (Präposition) dem (Artikel) Rad (Nomen) und (Konjunktion) lachte (Verb).",
+    "worked": "Welche Wortart ist „schnell“ in „Sie läuft schnell“? Ich frage: Wie läuft sie? Es beschreibt die Art und Weise. Ich kann es steigern (schneller), also ist es ein Adjektiv, hier adverbial gebraucht – keine eigene Wortart.",
+    "exercises": [
+     "Bestimme die Wortarten: Der Hund schläft unter dem Tisch.",
+     "Nenne drei unveränderbare Wortarten.",
+     "Finde je ein Beispiel für Pronomen und Konjunktion.",
+     "Bestimme die Wortart von „weil“ und „dort“.",
+     "Schreibe einen Satz mit mindestens sechs verschiedenen Wortarten."
+    ],
+    "test": [
+     "Welche Wortarten sind veränderbar?",
+     "Welche Wortart ist „mit“?",
+     "Welche Wortart ist „meine“ im Beispielsatz?",
+     "Woran erkennst du, dass „schnell“ ein Adjektiv ist?",
+     "Welche Wortart verbindet Sätze?"
+    ],
+    "steps": [
+     "Lies den Satz Wort für Wort.",
+     "Frage: Kann sich das Wort verändern?",
+     "Prüfe Artikel-, Steigerungs- und Beugungsprobe.",
+     "Ordne dann die Wortart zu.",
+     "Achtung: Ein Adjektiv bleibt ein Adjektiv, auch wenn es beim Verb steht – sie läuft schnell."
+    ],
+    "answers": [
+     "Nomen, Verben, Adjektive, Artikel, Pronomen.",
+     "Präposition.",
+     "Pronomen (Possessivpronomen).",
+     "Man kann es steigern (schneller).",
+     "Die Konjunktion."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l02": {
+   "de": {
+    "title": "Verbformen und Zeitformen wiederholen",
+    "theory": "Ein Verb kann in der Personalform (sie geht), in der Grundform (gehen) oder als Partizip (gegangen) stehen. Die sechs Zeitformen sind Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und Futur II. Perfekt und Plusquamperfekt bildet man mit haben oder sein, das Futur mit werden. In Erzählungen ist das Präteritum die Leitzeit.",
+    "sample": "Präsens: ich schreibe; Präteritum: ich schrieb; Perfekt: ich habe geschrieben; Plusquamperfekt: ich hatte geschrieben; Futur I: ich werde schreiben; Futur II: ich werde geschrieben haben.",
+    "worked": "Ich bestimme „sie waren gekommen“. Das Hilfsverb „waren“ steht im Präteritum, dazu das Partizip „gekommen“. Hilfsverb im Präteritum plus Partizip ergibt das Plusquamperfekt.",
+    "exercises": [
+     "Bilde alle sechs Zeitformen von „lachen“ mit „wir“.",
+     "Bestimme die Zeitform: Er wird gewonnen haben.",
+     "Bestimme die Zeitform: Ihr seid gelaufen.",
+     "Setze ins Plusquamperfekt: Ich vergesse den Schlüssel.",
+     "Unterstreiche die Personalformen: Ich will heute schwimmen gehen."
+    ],
+    "test": [
+     "Wie viele Zeitformen gibt es im Deutschen?",
+     "Womit bildet man das Futur I?",
+     "Welche Zeitform ist „sie waren gekommen“?",
+     "Welche Zeitform ist Leitzeit beim Erzählen?",
+     "Was ist „gegangen“ für eine Verbform?"
+    ],
+    "steps": [
+     "Suche das gebeugte Verb.",
+     "Ist es ein Hilfsverb (haben, sein, werden)?",
+     "Bestimme die Zeit des Hilfsverbs und schau, ob ein Partizip oder eine Grundform dabeisteht.",
+     "Achtung: „Ich hatte gelesen“ ist Plusquamperfekt, nicht Perfekt – das Hilfsverb steht im Präteritum."
+    ],
+    "answers": [
+     "Sechs.",
+     "Mit werden und der Grundform.",
+     "Plusquamperfekt.",
+     "Das Präteritum.",
+     "Ein Partizip (Partizip II)."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l03": {
+   "de": {
+    "title": "Satzglieder abgrenzen und bestimmen",
+    "theory": "Satzglieder findest du mit der Verschiebeprobe. Das Prädikat ist das gebeugte Verb, oft zweiteilig (hat ... gesehen). Das Subjekt erfragst du mit „Wer oder was?“, das Dativobjekt mit „Wem?“, das Akkusativobjekt mit „Wen oder was?“. Adverbialbestimmungen antworten auf wann, wo, wie, warum.",
+    "sample": "Am Samstag | hat | Oma | ihrer Enkelin | einen Kuchen | gebacken. (Zeit | Prädikat Teil 1 | Subjekt | Dativobjekt | Akkusativobjekt | Prädikat Teil 2)",
+    "worked": "Satz: Wegen des Regens spielten die Kinder drinnen. Prädikat: spielten. Wer spielte? – die Kinder (Subjekt). Warum? – wegen des Regens (Grund). Wo? – drinnen (Ort).",
+    "exercises": [
+     "Grenze die Satzglieder ab: Der Lehrer erklärt uns die Aufgabe.",
+     "Bestimme alle Satzglieder: Im Winter füttern wir die Vögel.",
+     "Finde das zweiteilige Prädikat: Wir sind gestern ins Kino gegangen.",
+     "Frage nach dem Dativobjekt: Sie leiht ihrem Freund ein Buch.",
+     "Schreibe einen Satz mit Subjekt, Prädikat, Akkusativobjekt und Ortsangabe."
+    ],
+    "test": [
+     "Mit welcher Probe grenzt du Satzglieder ab?",
+     "Was ist ein zweiteiliges Prädikat?",
+     "Was ist „ihrer Enkelin“ im Beispiel?",
+     "Wonach fragst du bei der Grundangabe?",
+     "Was ist „wegen des Regens“?"
+    ],
+    "steps": [
+     "Suche zuerst das Prädikat (auch beide Teile).",
+     "Verschiebe, um die Satzglieder abzugrenzen.",
+     "Stelle für jedes Satzglied die passende Frage.",
+     "Achtung: Beim zweiteiligen Prädikat gehören beide Teile zusammen – hat ... gebacken ist ein Prädikat."
+    ],
+    "answers": [
+     "Mit der Verschiebeprobe.",
+     "Ein Prädikat aus zwei Teilen, z. B. hat ... gebacken.",
+     "Das Dativobjekt.",
+     "Warum?",
+     "Eine Adverbialbestimmung des Grundes."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l04": {
+   "de": {
+    "title": "Textsorten und ihre Kennzeichen",
+    "theory": "Jede Textsorte hat einen Zweck und typische Merkmale. Erzählungen unterhalten, haben einen Höhepunkt und stehen meist im Präteritum. Sachtexte informieren sachlich im Präsens. Berichte informieren knapp über Ereignisse und beantworten W-Fragen. Anleitungen erklären Schritt für Schritt. Meinungstexte begründen einen Standpunkt mit Argumenten.",
+    "sample": "Erzählung: Plötzlich hörte Mia ein Rascheln … Bericht: Am Montag stürzte in Linz ein Baum auf die Straße. Anleitung: Schneide zuerst das Papier zu.",
+    "worked": "Welche Textsorte ist: „Am Freitag fand in der Schule ein Flohmarkt statt. Er brachte 300 Euro für das Tierheim.“? Es informiert knapp, nennt wann, wo, was – ohne Gefühle und Höhepunkt. Das ist ein Bericht.",
+    "exercises": [
+     "Ordne zu: Rezept, Märchen, Zeitungsbericht – Anleitung, Erzählung, Bericht.",
+     "Nenne zwei Merkmale einer Erzählung.",
+     "Welche Zeitform passt zu einer Anleitung?",
+     "Bestimme die Textsorte: Ich finde, Handys sollten in der Pause erlaubt sein, weil …",
+     "Schreibe einen Satz, der typisch für einen Sachtext ist."
+    ],
+    "test": [
+     "Welchen Zweck hat eine Erzählung?",
+     "Welche Fragen beantwortet ein Bericht?",
+     "Was ist der Zweck eines Meinungstexts?",
+     "Welche Textsorte ist der Flohmarkt-Text?",
+     "In welcher Zeitform steht ein Sachtext meist?"
+    ],
+    "steps": [
+     "Frage: Was will der Text – unterhalten, informieren, anleiten, überzeugen?",
+     "Prüfe Zeitform und Sprache.",
+     "Suche typische Merkmale wie Höhepunkt, W-Fragen oder Arbeitsschritte.",
+     "Achtung: Ein Bericht über ein Ereignis enthält keine Gefühle und keinen Spannungsaufbau."
+    ],
+    "answers": [
+     "Unterhalten.",
+     "Die W-Fragen (wer, was, wann, wo, wie, warum).",
+     "Einen Standpunkt mit Argumenten begründen.",
+     "Ein Bericht.",
+     "Im Präsens."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l05": {
+   "de": {
+    "title": "Unterschiedliche Perspektiven erkennen",
+    "theory": "Ein und dasselbe Ereignis erleben beteiligte Personen unterschiedlich: Die Torschützin jubelt, der Tormann ärgert sich, die Schiedsrichterin prüft das Abseits. Jede Person weiß und fühlt nur, was sie selbst wahrnimmt. Beim Erzählen aus einer Perspektive schreibst du nur, was diese Person sehen, hören, denken oder vermuten kann.",
+    "sample": "Aus Sicht der Torschützin: Der Ball flog genau ins Kreuzeck – ich riss die Arme hoch! Aus Sicht des Tormanns: Ich streckte mich, aber meine Finger griffen ins Leere.",
+    "worked": "Ich erzähle als Tormann und schreibe: „Die Stürmerin dachte, dass sie gleich trifft.“ Das kann der Tormann aber nicht wissen – er sieht nur ihr Gesicht. Besser: „Die Stürmerin grinste. Ahnte sie schon, dass sie treffen würde?“",
+    "exercises": [
+     "Erzähle einen verlorenen Schlüssel aus Sicht des Kindes in einem Satz.",
+     "Erzähle denselben Moment aus Sicht der Mutter.",
+     "Was kann ein Ich-Erzähler nicht wissen? Nenne ein Beispiel.",
+     "Verbessere: Ich sah, dass mein Bruder innerlich traurig war.",
+     "Nenne drei Personen, die einen Unfall unterschiedlich erleben."
+    ],
+    "test": [
+     "Was bedeutet Perspektive?",
+     "Was darf eine Ich-Erzählerin schreiben?",
+     "Warum ist „Die Stürmerin dachte, dass sie gleich trifft“ aus Sicht des Tormanns falsch?",
+     "Wie fühlt sich der Tormann im Beispiel?",
+     "Wie kann man Vermutungen über andere ausdrücken?"
+    ],
+    "steps": [
+     "Wähle die Person, aus deren Sicht du erzählst.",
+     "Schreibe nur, was sie wahrnimmt, denkt und fühlt.",
+     "Gedanken anderer drückst du als Vermutung aus.",
+     "Achtung: Wechsle nicht mitten im Text die Perspektive."
+    ],
+    "answers": [
+     "Sicht, Blickwinkel, Standpunkt.",
+     "Nur, was sie sieht, hört, denkt, vermutet oder fühlt.",
+     "Der Tormann kann die Gedanken der Stürmerin nicht kennen.",
+     "Er ärgert sich, er greift ins Leere.",
+     "Mit Fragen oder Wörtern wie vielleicht, wohl, ahnte."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l06": {
+   "de": {
+    "title": "Schelmengeschichten: Till Eulenspiegel lesen und nacherzählen",
+    "theory": "Till Eulenspiegel ist ein Schelm aus alten Volksbüchern. Er nimmt Aufträge wörtlich und führt so überhebliche Leute vor. Beim mündlichen Nacherzählen gibst du die Handlung in der richtigen Reihenfolge mit eigenen Worten wieder: Ausgangslage, Streich, Folgen. Die Pointe – den lustigen Höhepunkt – verrätst du erst am Ende.",
+    "sample": "Eigene Kurzfassung: Ein Bäcker sagt zu Till: „Back doch Eulen oder Meerkatzen, wenn du schon fragst!“ Till backt tatsächlich Teigeulen und Teigaffen. Der Bäcker tobt – doch Till hat nur gemacht, was ihm aufgetragen wurde.",
+    "worked": "Worin liegt der Witz? Der Bäcker meint seinen Satz spöttisch, Till nimmt ihn wörtlich. Dieses wörtliche Verstehen ist der typische Eulenspiegel-Trick. Beim Nacherzählen hebe ich diesen Satz hervor und erzähle ihn kurz vor dem Schluss.",
+    "exercises": [
+     "Erkläre, was „etwas wörtlich nehmen“ bedeutet.",
+     "Erfinde einen Auftrag, den Till wörtlich nehmen könnte.",
+     "Ordne: Folgen – Ausgangslage – Streich.",
+     "Erzähle die Bäcker-Geschichte in drei eigenen Sätzen nach.",
+     "Was ist eine Pointe?"
+    ],
+    "test": [
+     "Wer ist Till Eulenspiegel?",
+     "Was ist der typische Trick von Till?",
+     "Was backt Till im Beispiel?",
+     "In welcher Reihenfolge erzählst du einen Schwank nach?",
+     "Warum ärgert sich der Bäcker?"
+    ],
+    "steps": [
+     "Lies oder höre die Geschichte ganz.",
+     "Notiere Ausgangslage, Streich und Folgen.",
+     "Erzähle mit eigenen Worten in der richtigen Reihenfolge.",
+     "Spare die Pointe für das Ende auf.",
+     "Achtung: Beginne nicht mit dem Ende – sonst ist der Witz weg."
+    ],
+    "answers": [
+     "Ein Schelm aus alten Volksbüchern.",
+     "Er nimmt Aufträge wörtlich.",
+     "Eulen und Meerkatzen (Affen) aus Teig.",
+     "Ausgangslage, Streich, Folgen.",
+     "Weil Till seinen Auftrag wörtlich genommen hat."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l07": {
+   "de": {
+    "title": "Die wörtliche Rede in Erzählungen und betontes Vorlesen",
+    "theory": "Wörtliche Rede macht Erzählungen lebendig. Der Begleitsatz kann vorne (Doppelpunkt), hinten (Beistrich) oder in der Mitte stehen. Steht er in der Mitte, trennen ihn Beistriche ab und die Rede läuft mit Anführungszeichen weiter. Fragezeichen und Rufzeichen der Rede bleiben vor dem schließenden Anführungszeichen. Beim Vorlesen zeigst du mit der Stimme, wer spricht und wie.",
+    "sample": "„Komm sofort her!“, rief der Bäcker. „Ich komme ja“, murmelte Till, „aber nur langsam.“ Der Bäcker fragte: „Was hast du da gebacken?“",
+    "worked": "Satz: Wo warst du fragte Mama so lange. Der Begleitsatz steht in der Mitte. Ich setze: „Wo warst du“, fragte Mama, „so lange?“ Das Fragezeichen kommt ans Ende der ganzen Frage.",
+    "exercises": [
+     "Setze die Zeichen: Hilfe schrie das Kind ich falle",
+     "Setze die Zeichen: Der Wirt sagte Heute gibt es Knödel",
+     "Stelle den Begleitsatz in die Mitte: Till sagte: „Ich mache alles genau so.“",
+     "Ersetze „sagte“ durch ein treffendes Verb: „Pst!“, sagte sie.",
+     "Lies einen Satz einmal wütend, einmal ängstlich vor und beschreibe den Unterschied."
+    ],
+    "test": [
+     "Welches Zeichen folgt dem vorangestellten Begleitsatz?",
+     "Wo bleibt das Rufzeichen der wörtlichen Rede?",
+     "Wie wird ein eingeschobener Begleitsatz abgetrennt?",
+     "Was murmelte Till im Beispiel?",
+     "Wie zeigst du beim Vorlesen, wie jemand spricht?"
+    ],
+    "steps": [
+     "Finde das Gesprochene und setze es in Anführungszeichen.",
+     "Bestimme die Stellung des Begleitsatzes.",
+     "Setze Doppelpunkt oder Beistriche.",
+     "Achtung: Beim nachgestellten Begleitsatz fällt der Punkt der Rede weg, Frage- und Rufzeichen bleiben."
+    ],
+    "answers": [
+     "Ein Doppelpunkt.",
+     "Vor dem schließenden Anführungszeichen.",
+     "Mit Beistrichen vor und nach dem Begleitsatz.",
+     "„Ich komme ja, aber nur langsam.“",
+     "Mit Lautstärke, Tempo und Betonung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l08": {
+   "de": {
+    "title": "Mit Attributen anschaulich erzählen",
+    "theory": "Ein Attribut (Beifügung) ist eine nähere Bestimmung zu einem Nomen. Es ist kein eigenes Satzglied, sondern Teil eines Satzglieds, und bleibt beim Verschieben beim Nomen. Du erfragst es mit „Was für ein ...?“ Attribute können vor dem Nomen stehen (ein rotes Rad) oder danach (das Rad mit dem Korb, das Rad meines Bruders).",
+    "sample": "Der alte Fischer mit dem grauen Bart zog ein schweres Netz voller Fische an Land.",
+    "worked": "Satz: Das Haus am Waldrand brannte. Verschiebeprobe: Brannte das Haus am Waldrand? „am Waldrand“ bleibt beim Haus, also ist es ein Attribut und kein eigenes Satzglied. Frage: Was für ein Haus? – am Waldrand.",
+    "exercises": [
+     "Unterstreiche die Attribute: Die kleine Katze der Nachbarin schläft.",
+     "Erweitere mit zwei Attributen: Ein Hund bellt.",
+     "Frage nach dem Attribut: Wir fahren mit dem Bus nach Wien.",
+     "Ist „im Garten“ hier Attribut? Der Baum im Garten blüht.",
+     "Schreibe einen Satz mit einem nachgestellten Attribut."
+    ],
+    "test": [
+     "Was ist ein Attribut?",
+     "Mit welcher Frage erfragst du ein Attribut?",
+     "Ist ein Attribut ein eigenes Satzglied?",
+     "Welche Attribute hat „der Fischer“ im Beispiel?",
+     "Wo kann ein Attribut stehen?"
+    ],
+    "steps": [
+     "Suche ein Nomen im Satz.",
+     "Frage: Was für ein ...?",
+     "Prüfe mit der Verschiebeprobe, ob die Wörter beim Nomen bleiben.",
+     "Achtung: „Am Waldrand“ kann Attribut oder Ortsangabe sein – entscheidend ist, ob es beim Nomen bleibt."
+    ],
+    "answers": [
+     "Eine nähere Bestimmung zu einem Nomen.",
+     "Was für ein ...?",
+     "Nein, es ist Teil eines Satzglieds.",
+     "alt, mit dem grauen Bart.",
+     "Vor oder nach dem Nomen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l09": {
+   "de": {
+    "title": "Ich-Erzählungen planen, schreiben und überarbeiten",
+    "theory": "In einer Ich-Erzählung erzählst du aus der Perspektive einer bestimmten Person im Präteritum. Die Einleitung klärt wer, wo, wann. Der Hauptteil führt zum Höhepunkt. Der Schluss ist kurz und erzählt, was danach geschah. Lebendig wird der Text durch Gedanken, Gefühle, wörtliche Rede sowie anschauliche Verben und Attribute.",
+    "sample": "Schreibplan „Der Tag, an dem ich den Bus verpasste“ (Sicht von Noah): Einleitung: Montag, Bushaltestelle. Hauptteil: Bus fährt ab, ich laufe, Nachbarin hält an. Höhepunkt: Ich komme rechtzeitig zur Schularbeit. Schluss: Ich stelle den Wecker früher.",
+    "worked": "Mein Hauptteil hat nur Handlung: „Ich lief. Ich kam an.“ Ich füge Gefühle und Gedanken hinzu: „Mein Herz raste. Wenn ich die Schularbeit verpasse, dachte ich, bekomme ich eine Nachschularbeit.“ Jetzt fühlen die Lesenden mit.",
+    "exercises": [
+     "Mache einen Schreibplan für eine Ich-Erzählung aus Sicht eines Hundes.",
+     "Schreibe eine Einleitung mit wer, wo, wann.",
+     "Füge einen Gedanken hinzu: Ich stand vor der verschlossenen Tür.",
+     "Erweitere mit Attributen: Ich sah einen Mann.",
+     "Schreibe einen kurzen Schluss nach einem Höhepunkt."
+    ],
+    "test": [
+     "In welcher Zeitform schreibst du eine Ich-Erzählung?",
+     "Was klärt die Einleitung?",
+     "Wie lang soll der Schluss sein?",
+     "Was ist der Höhepunkt im Beispielplan?",
+     "Was macht eine Ich-Erzählung lebendig?"
+    ],
+    "steps": [
+     "Wähle die Person und ihr Erlebnis.",
+     "Plane Einleitung, Hauptteil mit Höhepunkt und Schluss.",
+     "Schreibe im Präteritum mit Gefühlen und Gedanken.",
+     "Überarbeite Satzanfänge, Wortwahl und Zeichen der wörtlichen Rede.",
+     "Achtung: Erzähle nur, was die Ich-Person wissen kann."
+    ],
+    "answers": [
+     "Im Präteritum.",
+     "Wer, wo, wann.",
+     "Kurz.",
+     "Ich komme rechtzeitig zur Schularbeit.",
+     "Gefühle, Gedanken, wörtliche Rede, anschauliche Wörter."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l10": {
+   "de": {
+    "title": "Präpositionen und ihre Fälle",
+    "theory": "Präpositionen (Verhältniswörter) zeigen Beziehungen von Ort, Zeit, Grund oder Art an: auf dem Tisch, seit Montag, wegen des Regens. Sie bestimmen den Fall des folgenden Wortes: mit, nach, bei, seit, von, zu, aus verlangen den Dativ; durch, für, gegen, ohne, um den Akkusativ; wegen, trotz, während den Genitiv. Manche Verben haben feste Präpositionen: warten auf, sich freuen über.",
+    "sample": "Seit dem Sommer fahre ich mit meinem Bruder nie ohne einen Helm Rad. Trotz des Regens warten wir auf den Bus.",
+    "worked": "Heißt es „wegen dem Regen“ oder „wegen des Regens“? In der Standardsprache verlangt „wegen“ den Genitiv. Ich schreibe: wegen des Regens. Im Wörterbuch steht bei „wegen“: Präp. mit Gen.",
+    "exercises": [
+     "Setze den richtigen Fall: mit (der Freund) ___.",
+     "Setze den richtigen Fall: für (meine Oma) ___.",
+     "Setze ein: während (die Pause) ___.",
+     "Ergänze die feste Präposition: sich interessieren ___ Fußball.",
+     "Schlage nach, welchen Fall „trotz“ verlangt."
+    ],
+    "test": [
+     "Welchen Fall verlangt „mit“?",
+     "Welchen Fall verlangt „ohne“?",
+     "Welche Form ist standardsprachlich: wegen dem Regen oder wegen des Regens?",
+     "Welche Präposition gehört zu „warten“?",
+     "Wo findest du den Fall einer Präposition?"
+    ],
+    "steps": [
+     "Finde die Präposition.",
+     "Bestimme, welchen Fall sie verlangt.",
+     "Setze Artikel und Nomen in diesen Fall.",
+     "Bei festen Verbindungen lerne Verb und Präposition gemeinsam.",
+     "Achtung: wegen, trotz und während stehen in geschriebener Sprache mit dem Genitiv."
+    ],
+    "answers": [
+     "Den Dativ (3. Fall).",
+     "Den Akkusativ (4. Fall).",
+     "wegen des Regens.",
+     "auf (warten auf).",
+     "Im Wörterbuch beim Eintrag der Präposition."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l11": {
+   "de": {
+    "title": "Wechselpräpositionen: Richtung und Ort",
+    "theory": "Die Präpositionen an, auf, hinter, in, neben, über, unter, vor, zwischen stehen mit Dativ oder Akkusativ. Fragst du „Wohin?“ (Richtung, Bewegung zu einem Ziel), steht der Akkusativ: Ich lege das Buch auf den Tisch. Fragst du „Wo?“ (Ort, Lage), steht der Dativ: Das Buch liegt auf dem Tisch.",
+    "sample": "Wohin? Ich hänge die Jacke in den Kasten. Wo? Die Jacke hängt im Kasten. Wohin? Der Hund springt auf das Sofa. Wo? Er schläft auf dem Sofa.",
+    "worked": "Satz: Die Katze kriecht unter (das Bett). Frage: Wohin kriecht sie? – Richtung, also Akkusativ: unter das Bett. Später: Wo schläft sie? – Ort, also Dativ: unter dem Bett.",
+    "exercises": [
+     "Wo oder wohin? Wir gehen in ___ (die Stadt).",
+     "Wo oder wohin? Wir wohnen in ___ (die Stadt).",
+     "Setze ein: Stell die Vase auf ___ (der Tisch).",
+     "Setze ein: Die Vase steht auf ___ (der Tisch).",
+     "Bilde zwei Sätze mit „über“: einmal Wo, einmal Wohin."
+    ],
+    "test": [
+     "Welche Frage zeigt den Akkusativ an?",
+     "Welche Frage zeigt den Dativ an?",
+     "Welcher Fall steht in „Ich hänge die Jacke in den Kasten“?",
+     "Heißt es „Die Jacke hängt im Kasten“ oder „in den Kasten“?",
+     "Nenne drei Wechselpräpositionen."
+    ],
+    "steps": [
+     "Finde die Wechselpräposition.",
+     "Frage: Wo? oder Wohin?",
+     "Wohin (Richtung): Akkusativ. Wo (Ort): Dativ.",
+     "Achtung: Verben wie legen, stellen, hängen (Richtung) brauchen den Akkusativ; liegen, stehen, hängen (Ort) den Dativ."
+    ],
+    "answers": [
+     "Wohin?",
+     "Wo?",
+     "Der Akkusativ.",
+     "Im Kasten.",
+     "in, auf, unter (auch an, hinter, neben, über, vor, zwischen)."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l12": {
+   "de": {
+    "title": "Groß- und Kleinschreibung: Zeitangaben und Tageszeiten",
+    "theory": "Tageszeiten nach heute, gestern, morgen schreibt man groß: heute Abend, morgen Früh oder morgen früh. Nach Artikel oder Präposition sind Tageszeiten Nomen: am Abend, der Morgen, in der Nacht. Mit -s am Ende sind sie Adverbien und klein: abends, morgens, montags. Wochentage sind Nomen (am Montag), mit -s klein (montags).",
+    "sample": "Heute Abend gehen wir ins Theater. Am Sonntag schlafe ich lange, aber montags stehe ich um sechs Uhr auf.",
+    "worked": "Wie schreibe ich „gestern (n)achmittag“? Vor der Tageszeit steht „gestern“, also schreibe ich die Tageszeit groß: gestern Nachmittag. Bei „nachmittags“ mit -s ist es ein Adverb und klein.",
+    "exercises": [
+     "Groß oder klein: heute (m)ittag.",
+     "Groß oder klein: Wir trainieren (d)ienstags.",
+     "Groß oder klein: am (a)bend.",
+     "Verbessere: Gestern abend war ich Müde.",
+     "Schreibe zwei Sätze mit „samstags“ und „am Samstag“."
+    ],
+    "test": [
+     "Wie schreibt man Tageszeiten nach „heute“?",
+     "Wie schreibt man „abends“?",
+     "Warum schreibt man „am Abend“ groß?",
+     "Wie schreibt man Wochentage mit -s?",
+     "Wie schreibt man „gestern Nachmittag“?"
+    ],
+    "steps": [
+     "Steht heute, gestern, morgen davor? Dann groß.",
+     "Steht ein Artikel oder „am“ davor? Dann Nomen, groß.",
+     "Endet das Wort auf -s? Dann Adverb, klein.",
+     "Achtung: „morgen“ allein (= am nächsten Tag) ist ein Adverb und klein – „der Morgen“ ist ein Nomen."
+    ],
+    "answers": [
+     "Groß.",
+     "Klein.",
+     "Weil „am“ (an dem) einen Artikel enthält – es ist ein Nomen.",
+     "Klein (montags).",
+     "Mit großem N."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l13": {
+   "de": {
+    "title": "Rezepte und Anleitungen lesen, hören und befolgen",
+    "theory": "Anleitungen erklären, wie man etwas macht: kochen, basteln, ein Spiel spielen. Sie bestehen aus einer Liste der Materialien oder Zutaten und den Arbeitsschritten in der richtigen Reihenfolge. Bilder oder Nummern helfen. Beim Befolgen liest oder hörst du zuerst alles durch, legst das Material bereit und gehst Schritt für Schritt vor.",
+    "sample": "Topfenaufstrich: 250 g Topfen, 2 EL Sauerrahm, Schnittlauch, Salz. 1. Topfen und Sauerrahm verrühren. 2. Schnittlauch fein schneiden und untermischen. 3. Mit Salz abschmecken.",
+    "worked": "Ich will den Aufstrich machen und beginne mit Schritt 2. Dann fehlt mir aber die Rührschüssel mit dem Topfen. Deshalb lese ich zuerst alles, lege die Zutaten bereit und halte mich an die Nummern.",
+    "exercises": [
+     "Nenne die zwei Teile einer Anleitung.",
+     "Ordne: abschmecken – verrühren – schneiden.",
+     "Schreibe die Zutatenliste für ein Butterbrot.",
+     "Warum liest man eine Anleitung zuerst ganz durch?",
+     "Welche Zutat ist im Beispiel ein typisch österreichisches Wort?"
+    ],
+    "test": [
+     "Wozu dienen Anleitungen?",
+     "Was steht vor den Arbeitsschritten?",
+     "Was ist Schritt 1 im Beispiel?",
+     "Wie helfen Nummern in einer Anleitung?",
+     "Was machst du vor dem ersten Schritt?"
+    ],
+    "steps": [
+     "Lies oder höre die Anleitung ganz.",
+     "Lege Material oder Zutaten bereit.",
+     "Befolge die Schritte der Reihe nach.",
+     "Achtung: Überspringe keinen Schritt – die Reihenfolge ist wichtig."
+    ],
+    "answers": [
+     "Sie erklären, wie man etwas macht.",
+     "Die Liste der Materialien oder Zutaten.",
+     "Topfen und Sauerrahm verrühren.",
+     "Sie zeigen die Reihenfolge.",
+     "Ich lese alles und lege das Material bereit."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l14": {
+   "de": {
+    "title": "Mit dem Imperativ auffordern",
+    "theory": "Mit dem Imperativ (Befehlsform) forderst du jemanden auf. Es gibt drei Formen: du-Form (Schneide!), ihr-Form (Schneidet!) und Höflichkeitsform (Schneiden Sie!). Bei Verben mit e-i-Wechsel heißt es in der du-Form: lesen – lies!, geben – gib!, nehmen – nimm! In Anleitungen steht oft auch die Grundform: Zwiebel schneiden.",
+    "sample": "Nimm das Messer. Schneidet die Äpfel in Spalten. Geben Sie bitte Zucker dazu. Lies die Anleitung genau!",
+    "worked": "Ich soll „essen“ in der du-Form auffordern. Das Verb hat einen e-i-Wechsel: du isst. Der Imperativ lautet daher: Iss! (nicht „Esse!“).",
+    "exercises": [
+     "Bilde die drei Imperativformen von „kommen“.",
+     "Bilde die du-Form von „helfen“.",
+     "Bilde die du-Form von „sprechen“.",
+     "Forme in den Imperativ um: Du sollst leise sein.",
+     "Schreibe drei Schritte einer Bastelanleitung im Imperativ der ihr-Form."
+    ],
+    "test": [
+     "Wozu dient der Imperativ?",
+     "Wie lautet die du-Form von „lesen“?",
+     "Wie lautet die Höflichkeitsform von „schneiden“?",
+     "Wie heißt die du-Form von „essen“?",
+     "Welche Form steht in Anleitungen oft statt des Imperativs?"
+    ],
+    "steps": [
+     "Wähle, wen du ansprichst: du, ihr oder Sie.",
+     "Bilde die passende Imperativform.",
+     "Beachte bei der du-Form den e-i-Wechsel.",
+     "Achtung: „Nehme!“ und „Esse!“ sind falsch – richtig ist „Nimm!“ und „Iss!“."
+    ],
+    "answers": [
+     "Zum Auffordern.",
+     "Lies!",
+     "Schneiden Sie!",
+     "Iss!",
+     "Die Grundform (Infinitiv)."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l15": {
+   "de": {
+    "title": "Aktiv und Passiv im Vergleich",
+    "theory": "Im Aktiv steht im Vordergrund, wer etwas tut: Der Koch schneidet die Zwiebel. Im Passiv steht im Vordergrund, was geschieht; wer es tut, ist unwichtig oder unbekannt: Die Zwiebel wird geschnitten. Das Passiv bildest du mit „werden“ und dem Partizip II. Die handelnde Person kann mit „von“ genannt werden.",
+    "sample": "Aktiv: Wir rühren den Teig. Passiv: Der Teig wird gerührt. Aktiv: Der Bäcker bäckt das Brot. Passiv: Das Brot wird (vom Bäcker) gebacken.",
+    "worked": "Ich forme „Mama deckt den Tisch“ ins Passiv um. Das Akkusativobjekt „den Tisch“ wird zum Subjekt „der Tisch“. Dazu „wird“ und das Partizip: Der Tisch wird (von Mama) gedeckt.",
+    "exercises": [
+     "Forme ins Passiv um: Der Gärtner gießt die Blumen.",
+     "Forme ins Aktiv um: Die Fenster werden von uns geputzt.",
+     "Aktiv oder Passiv: Die Suppe wird gekocht.",
+     "Warum steht in Anleitungen oft das Passiv?",
+     "Schreibe zwei Passivsätze über ein Rezept."
+    ],
+    "test": [
+     "Was steht im Aktiv im Vordergrund?",
+     "Womit bildest du das Passiv?",
+     "Was wird bei der Umformung ins Passiv zum Subjekt?",
+     "Wie nennst du im Passiv die handelnde Person?",
+     "Wie lautet „Wir rühren den Teig“ im Passiv?"
+    ],
+    "steps": [
+     "Suche im Aktivsatz das Akkusativobjekt.",
+     "Mache es zum Subjekt des Passivsatzes.",
+     "Bilde das Prädikat mit werden und Partizip II.",
+     "Nenne die handelnde Person nur mit „von“, wenn sie wichtig ist.",
+     "Achtung: Das Passiv braucht „werden“, nicht „sein“ – der Teig wird gerührt."
+    ],
+    "answers": [
+     "Wer etwas tut.",
+     "Mit werden und dem Partizip II.",
+     "Das Akkusativobjekt.",
+     "Mit „von“.",
+     "Der Teig wird gerührt."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l16": {
+   "de": {
+    "title": "Aufzählungen: Beistrich und Doppelpunkt",
+    "theory": "Gleichrangige Wörter oder Wortgruppen in einer Aufzählung trennt man durch Beistriche. Vor „und“ und „oder“ steht dabei kein Beistrich. Vor einer angekündigten Aufzählung steht ein Doppelpunkt, oft nach Wörtern wie folgende, Folgendes: Du brauchst Folgendes: Mehl, Eier, Milch und Zucker.",
+    "sample": "Für den Kaiserschmarrn brauchst du: Mehl, Milch, Eier, Zucker und eine Prise Salz. Wir backen, rühren oder braten.",
+    "worked": "Satz: Ich kaufe Äpfel Birnen Marillen und Zwetschken. Ich setze Beistriche zwischen die gleichrangigen Nomen, aber keinen vor „und“: Ich kaufe Äpfel, Birnen, Marillen und Zwetschken.",
+    "exercises": [
+     "Setze die Beistriche: Wir brauchen Schere Kleber Papier und Farben.",
+     "Setze einen Doppelpunkt: Bring Folgendes mit Turnschuhe Handtuch Trinkflasche.",
+     "Steht vor „oder“ ein Beistrich in einer Aufzählung?",
+     "Schreibe eine Aufzählung von vier Lieblingsspeisen.",
+     "Verbessere: Ich mag Kakao, Tee, und Saft."
+    ],
+    "test": [
+     "Was trennt man in einer Aufzählung durch Beistriche?",
+     "Steht vor „und“ in einer Aufzählung ein Beistrich?",
+     "Wann steht ein Doppelpunkt vor einer Aufzählung?",
+     "Welche Zutaten nennt das Kaiserschmarrn-Beispiel?",
+     "Wie heißt das österreichische Wort für Pflaumen im Erklärbeispiel?"
+    ],
+    "steps": [
+     "Finde die gleichrangigen Wörter.",
+     "Setze zwischen sie Beistriche.",
+     "Vor dem letzten Glied mit und oder oder kommt kein Beistrich.",
+     "Wird die Aufzählung angekündigt, setze davor einen Doppelpunkt.",
+     "Achtung: „Kakao, Tee, und Saft“ ist falsch – vor „und“ fällt der Beistrich weg."
+    ],
+    "answers": [
+     "Gleichrangige Wörter oder Wortgruppen.",
+     "Nein.",
+     "Wenn die Aufzählung angekündigt wird (z. B. nach Folgendes).",
+     "Mehl, Milch, Eier, Zucker, Salz.",
+     "Zwetschken."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l17": {
+   "de": {
+    "title": "Anleitungen planen, schreiben und überarbeiten",
+    "theory": "Eine Anleitung hat eine Überschrift, eine Materialliste und nummerierte Arbeitsschritte. Jeder Schritt enthält genau eine Tätigkeit. Du formulierst einheitlich: entweder Imperativ, Grundform oder Passiv. Wörter wie zuerst, danach, anschließend, zum Schluss zeigen die Reihenfolge. Genaue Mengen und Maße machen die Anleitung verständlich.",
+    "sample": "Papierflieger: Du brauchst ein A4-Blatt. 1. Falte das Blatt der Länge nach in der Mitte. 2. Falte danach die oberen Ecken zur Mittellinie. 3. Falte anschließend beide Seiten nach unten.",
+    "worked": "Mein Schritt lautet: „Falte das Blatt und schneid es und kleb es zusammen.“ Das sind drei Tätigkeiten in einem Schritt. Ich teile sie auf: „1. Falte das Blatt. 2. Schneide es entlang der Linie. 3. Klebe die Enden zusammen.“",
+    "exercises": [
+     "Schreibe eine Materialliste für eine Schneekugel aus einem Glas.",
+     "Teile auf: Wasche das Obst, schäle es und schneide es klein.",
+     "Mache einheitlich: Mehl dazugeben. Rühre um. Der Teig wird geknetet.",
+     "Nenne vier Wörter, die die Reihenfolge zeigen.",
+     "Schreibe eine Anleitung in vier Schritten zum Zähneputzen."
+    ],
+    "test": [
+     "Wie viele Tätigkeiten enthält ein Schritt?",
+     "Was bedeutet „einheitlich formulieren“?",
+     "Welche Wörter zeigen die Reihenfolge?",
+     "Was brauchst du für den Papierflieger?",
+     "Was machen genaue Mengenangaben?"
+    ],
+    "steps": [
+     "Probiere die Tätigkeit selbst und notiere jeden Schritt.",
+     "Erstelle die Materialliste.",
+     "Schreibe pro Schritt eine Tätigkeit mit Nummer.",
+     "Formuliere einheitlich und prüfe die Reihenfolge.",
+     "Achtung: Mische Imperativ, Grundform und Passiv nicht – bleib bei einer Form."
+    ],
+    "answers": [
+     "Genau eine.",
+     "Immer dieselbe Form verwenden (z. B. nur Imperativ).",
+     "zuerst, danach, anschließend, zum Schluss.",
+     "Ein A4-Blatt.",
+     "Sie machen die Anleitung verständlich."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l18": {
+   "de": {
+    "title": "Wörterbuch: typisch österreichische Wörter",
+    "theory": "Österreichisches Deutsch ist eine gleichberechtigte Form der deutschen Standardsprache. Viele Wörter sind typisch österreichisch: Paradeiser (Tomate), Erdäpfel (Kartoffeln), Karfiol (Blumenkohl), Schlagobers (Sahne), Kren (Meerrettich), Jänner (Januar), Stiege (Treppe), heuer (in diesem Jahr). Das Österreichische Wörterbuch ist das amtliche Nachschlagewerk und kennzeichnet regionale Besonderheiten.",
+    "sample": "Heuer im Jänner gab es zur Jause eine Semmel mit Kren und Paradeisern, danach Marillenknödel mit Schlagobers.",
+    "worked": "Im Kochbuch einer deutschen Freundin steht „Quark“. Im Österreichischen Wörterbuch finde ich unter „Topfen“ die Erklärung: Quark. Für mein österreichisches Klassenkochbuch verwende ich deshalb „Topfen“.",
+    "exercises": [
+     "Nenne das österreichische Wort für Tomate.",
+     "Was bedeutet „heuer“?",
+     "Ersetze durch österreichische Wörter: Kartoffeln mit Blumenkohl.",
+     "Finde drei weitere typisch österreichische Wörter.",
+     "Wie heißt das amtliche Wörterbuch Österreichs?"
+    ],
+    "test": [
+     "Ist österreichisches Deutsch Standardsprache?",
+     "Was bedeutet „Stiege“?",
+     "Was ist Karfiol?",
+     "Was ist „Quark“ auf Österreichisch?",
+     "Welche Monatsbezeichnung ist typisch österreichisch?"
+    ],
+    "steps": [
+     "Lies das Wort und überlege, ob es regional ist.",
+     "Schlage es im Österreichischen Wörterbuch nach.",
+     "Wähle für deinen Text die passende Variante.",
+     "Achtung: Österreichische Wörter sind kein Dialekt oder Fehler, sondern korrektes Standarddeutsch."
+    ],
+    "answers": [
+     "Ja, gleichberechtigt.",
+     "Treppe.",
+     "Blumenkohl.",
+     "Topfen.",
+     "Jänner."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l19": {
+   "de": {
+    "title": "Verben als Nomen verwenden",
+    "theory": "Verben können zu Nomen werden (Nominalisierung). Dann schreibt man sie groß. Signale dafür sind ein Artikel (das Lesen), eine Präposition mit Artikel (beim Kochen, zum Schwimmen), ein Pronomen (dein Lachen) oder ein Adjektiv davor (lautes Rufen). Fragen helfen: Kann ich „das“ davorsetzen?",
+    "sample": "Beim Kneten des Teiges hilft mir mein Bruder. Das Schneiden der Zwiebeln macht Tränen. Zum Backen brauchst du Geduld.",
+    "worked": "Groß oder klein: „Vor dem (e)ssen Hände waschen“? Vor dem Verb steht „vor dem“ – eine Präposition mit Artikel. Also ist es nominalisiert: Vor dem Essen Hände waschen.",
+    "exercises": [
+     "Groß oder klein: Das (s)chwimmen macht Spaß.",
+     "Groß oder klein: Wir wollen (s)chwimmen.",
+     "Groß oder klein: beim (l)aufen.",
+     "Bilde einen Satz mit „zum Lernen“.",
+     "Unterstreiche die Signalwörter: Lautes Schreien stört beim Lesen."
+    ],
+    "test": [
+     "Was bedeutet Nominalisierung?",
+     "Was signalisiert „beim“ vor einem Verb?",
+     "Wie schreibt man „das Lesen“?",
+     "Ist „schwimmen“ in „Wir wollen schwimmen“ groß?",
+     "Welche Probe hilft beim Erkennen?"
+    ],
+    "steps": [
+     "Suche ein Signal vor dem Verb: Artikel, Präposition, Pronomen oder Adjektiv.",
+     "Ist ein Signal da oder passt „das“ davor, schreibe groß.",
+     "Ohne Signal bleibt das Verb klein.",
+     "Achtung: In „zum“ und „beim“ steckt ein Artikel (zu dem, bei dem) – danach schreibt man groß."
+    ],
+    "answers": [
+     "Ein Verb wird als Nomen verwendet.",
+     "Eine Nominalisierung (bei dem).",
+     "Groß.",
+     "Nein, klein.",
+     "Ob „das“ davorpasst (Artikelprobe)."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l20": {
+   "de": {
+    "title": "Antike Sagen lesen und verstehen",
+    "theory": "Antike Sagen stammen aus dem alten Griechenland und Rom. Sie erzählen von Göttinnen, Göttern und Menschen, die sich überschätzen und bestraft werden, oder von Heldinnen und Helden. Sie erklären oft, wie etwas entstanden ist. Bekannte Figuren sind König Midas, die Weberin Arachne und Prometheus, der den Menschen das Feuer brachte.",
+    "sample": "Eigene Kurzfassung: König Midas wünschte sich, dass alles, was er berührt, zu Gold wird. Doch bald wurde auch sein Essen zu Gold, und er bat die Götter, den Wunsch zurückzunehmen.",
+    "worked": "Was will die Midas-Sage zeigen? Midas ist gierig und denkt nicht an die Folgen. Seine Strafe ist, dass er nicht mehr essen kann. Die Lehre: Gier macht nicht glücklich.",
+    "exercises": [
+     "Nenne zwei Merkmale antiker Sagen.",
+     "Was wünschte sich Midas?",
+     "Erkläre in einem Satz, was Arachne mit Spinnen zu tun hat.",
+     "Was brachte Prometheus den Menschen?",
+     "Formuliere die Lehre der Midas-Sage mit eigenen Worten."
+    ],
+    "test": [
+     "Woher stammen antike Sagen?",
+     "Wovon erzählen antike Sagen?",
+     "Was passierte mit dem Essen von Midas?",
+     "Was erklären Sagen oft?",
+     "Welche Eigenschaft wird Midas zum Verhängnis?"
+    ],
+    "steps": [
+     "Lies die Sage und kläre unbekannte Namen.",
+     "Notiere die Hauptfigur und ihr Problem.",
+     "Überlege, wofür sie belohnt oder bestraft wird.",
+     "Formuliere die Lehre der Sage.",
+     "Achtung: Sagen sind keine Tatsachenberichte – sie deuten die Welt aus der Sicht der damaligen Menschen."
+    ],
+    "answers": [
+     "Aus dem alten Griechenland und Rom.",
+     "Von Göttern, Göttinnen und Menschen, Heldinnen und Helden.",
+     "Es wurde zu Gold.",
+     "Wie etwas entstanden ist.",
+     "Seine Gier."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l21": {
+   "de": {
+    "title": "Nacherzählungen planen, schreiben und überarbeiten",
+    "theory": "Eine Nacherzählung gibt eine Geschichte mit eigenen Worten wieder. Du hältst die Reihenfolge der Handlung ein, erzählst alle wichtigen Schritte, aber erfindest nichts dazu. Die Zeitform ist das Präteritum. Wörtliche Reden der Vorlage verwendest du sparsam, an wichtigen Stellen. Ein Stichwortzettel mit den Handlungsschritten ist dein Schreibplan.",
+    "sample": "Stichwortzettel Arachne: geschickte Weberin – prahlt, besser als Göttin Athene – Wettstreit – wunderbares Tuch – Athene zornig – verwandelt Arachne in Spinne – webt für immer.",
+    "worked": "Ich schreibe: „Arachne wohnte in einem Schloss mit 20 Zimmern.“ Das steht aber nicht in der Sage, ich habe es erfunden. In einer Nacherzählung lasse ich das weg und bleibe bei der Handlung der Vorlage.",
+    "exercises": [
+     "Schreibe einen Stichwortzettel für die Midas-Sage.",
+     "Was darf in einer Nacherzählung nicht vorkommen?",
+     "Setze ins Präteritum: Athene verwandelt Arachne in eine Spinne.",
+     "Formuliere mit eigenen Worten: Arachne prahlte, sie webe schöner als jede Göttin.",
+     "Schreibe die Einleitung einer Nacherzählung zu Prometheus."
+    ],
+    "test": [
+     "Womit gibst du in einer Nacherzählung die Geschichte wieder?",
+     "Darfst du in einer Nacherzählung etwas dazuerfinden?",
+     "In welcher Zeitform schreibst du die Nacherzählung?",
+     "Worin wird Arachne verwandelt?",
+     "Was dient als Schreibplan?"
+    ],
+    "steps": [
+     "Lies oder höre die Vorlage zweimal.",
+     "Notiere die Handlungsschritte als Stichwörter.",
+     "Erzähle mit eigenen Worten im Präteritum.",
+     "Prüfe, ob die Reihenfolge stimmt und nichts erfunden ist.",
+     "Achtung: Schreibe nicht wörtlich ab – eigene Worte sind Pflicht."
+    ],
+    "answers": [
+     "Mit eigenen Worten.",
+     "Nein.",
+     "Im Präteritum.",
+     "In eine Spinne.",
+     "Ein Stichwortzettel mit den Handlungsschritten."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l22": {
+   "de": {
+    "title": "Einfache und zusammengesetzte Sätze: Hauptsatz und Gliedsatz",
+    "theory": "Ein einfacher Satz hat ein Prädikat. Ein zusammengesetzter Satz hat mehrere. Ein Hauptsatz kann allein stehen, das gebeugte Verb steht an zweiter Stelle. Ein Gliedsatz (Nebensatz) kann nicht allein stehen; er beginnt oft mit einer Konjunktion wie weil, dass, als, wenn oder einem Relativpronomen, und das gebeugte Verb steht am Ende. Haupt- und Gliedsatz trennt ein Beistrich.",
+    "sample": "Hauptsatz + Hauptsatz: Midas war reich, aber er wollte mehr. Hauptsatz + Gliedsatz: Er war verzweifelt, weil sein Essen zu Gold wurde.",
+    "worked": "Ich prüfe: „als Prometheus das Feuer brachte“. Kann das allein stehen? Nein. Es beginnt mit „als“ und das Verb „brachte“ steht am Ende. Also ist es ein Gliedsatz, den ich mit einem Hauptsatz verbinde.",
+    "exercises": [
+     "Einfacher oder zusammengesetzter Satz: Die Göttin war zornig.",
+     "Bestimme Haupt- und Gliedsatz: Ich bleibe zu Hause, weil ich krank bin.",
+     "Verbinde zu einem Satzgefüge mit „dass“: Ich weiß es. Du hast recht.",
+     "Wo steht das gebeugte Verb im Gliedsatz?",
+     "Schreibe einen Satz aus zwei Hauptsätzen mit „denn“."
+    ],
+    "test": [
+     "Wie viele Prädikate hat ein einfacher Satz?",
+     "Kann ein Gliedsatz allein stehen?",
+     "Wo steht das Verb im Hauptsatz?",
+     "Womit beginnt ein Gliedsatz oft?",
+     "Was trennt Haupt- und Gliedsatz?"
+    ],
+    "steps": [
+     "Zähle die Prädikate im Satz.",
+     "Prüfe bei jedem Teil, ob er allein stehen kann.",
+     "Achte auf die Stellung des gebeugten Verbs.",
+     "Setze zwischen die Teilsätze einen Beistrich.",
+     "Achtung: Nach „denn“ folgt ein Hauptsatz (Verb an zweiter Stelle), nach „weil“ ein Gliedsatz (Verb am Ende)."
+    ],
+    "answers": [
+     "Eines.",
+     "Nein.",
+     "An zweiter Stelle.",
+     "Mit einer Konjunktion oder einem Relativpronomen.",
+     "Ein Beistrich."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l23": {
+   "de": {
+    "title": "das oder dass: die Wortarten unterscheiden",
+    "theory": "„das“ mit einem s ist ein Artikel (das Feuer), ein Relativpronomen (das Feuer, das brennt) oder ein Demonstrativpronomen (Das glaube ich nicht). „dass“ mit ss ist eine Konjunktion; sie leitet einen Gliedsatz ein: Ich hoffe, dass du kommst. Probe: Kannst du „dieses“ oder „welches“ einsetzen, schreibst du „das“.",
+    "sample": "Das Feuer, das Prometheus brachte, wärmte die Menschen. Zeus ärgerte sich, dass die Menschen nun Feuer hatten.",
+    "worked": "Satz: Ich glaube, da_ es regnet. Probe: „Ich glaube, welches es regnet“ – das ergibt keinen Sinn. Also ist es die Konjunktion: Ich glaube, dass es regnet.",
+    "exercises": [
+     "das oder dass: Ich weiß, ___ du recht hast.",
+     "das oder dass: ___ Buch, ___ ich lese, ist spannend.",
+     "Mache die Ersatzprobe: Das Lied, das wir singen, ist alt.",
+     "Bestimme die Wortart: Das stimmt nicht.",
+     "Schreibe einen Satz mit „das“ als Relativpronomen und einen mit „dass“."
+    ],
+    "test": [
+     "Welche Wortart ist „dass“?",
+     "Welche Ersatzprobe hilft bei „das“?",
+     "Welche Wortart ist das zweite „das“ in „Das Feuer, das Prometheus brachte“?",
+     "Wie viele s hat die Konjunktion?",
+     "Was leitet „dass“ ein?"
+    ],
+    "steps": [
+     "Versuche „dieses“ oder „welches“ einzusetzen.",
+     "Passt eines davon, schreibst du „das“.",
+     "Passt keines, ist es die Konjunktion „dass“.",
+     "Achtung: Nach Verben wie hoffen, glauben, wissen folgt meist „dass“ – trotzdem immer die Probe machen."
+    ],
+    "answers": [
+     "Eine Konjunktion.",
+     "Ersetzen durch dieses oder welches.",
+     "Ein Relativpronomen.",
+     "Zwei (ss).",
+     "Einen Gliedsatz."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l24": {
+   "de": {
+    "title": "Unregelmäßige Stammformen kennen und richtig schreiben",
+    "theory": "Unregelmäßige Verben ändern in den Stammformen den Vokal, manchmal auch Konsonanten: ziehen – zog – gezogen, bringen – brachte – gebracht, denken – dachte – gedacht. Viele Schreibfehler entstehen bei langem und kurzem Vokal: reißen – riss – gerissen, schließen – schloss – geschlossen. Die Stammformen lernst du am besten in Gruppen mit gleichem Vokalwechsel.",
+    "sample": "Gruppe ei-i-i: greifen – griff – gegriffen, schneiden – schnitt – geschnitten. Gruppe ie-o-o: fliegen – flog – geflogen, frieren – fror – gefroren.",
+    "worked": "Ich will das Präteritum von „reiten“ schreiben. Es gehört zur Gruppe ei-i-i wie schneiden. Der Vokal ist kurz, darum doppeltes t: ritt, geritten.",
+    "exercises": [
+     "Bilde die Stammformen: bitten.",
+     "Bilde die Stammformen: bieten.",
+     "Bilde die Stammformen: bringen.",
+     "Ordne in Gruppen: reiten, fliegen, schneiden, ziehen.",
+     "Verbessere: Er schmieß den Ball."
+    ],
+    "test": [
+     "Was ändert sich bei unregelmäßigen Verben?",
+     "Wie lautet das Präteritum von „denken“?",
+     "Warum schreibt man „ritt“ mit tt?",
+     "Zu welcher Gruppe gehört „fliegen“?",
+     "Wie lautet das Partizip von „schließen“?"
+    ],
+    "steps": [
+     "Nenne die Grundform.",
+     "Ordne das Verb einer Vokalgruppe zu.",
+     "Bilde Präteritum und Partizip nach der Gruppe.",
+     "Prüfe die Schreibung bei kurzem oder langem Vokal.",
+     "Achtung: bitten (bat) und bieten (bot) werden leicht verwechselt – lerne sie gemeinsam."
+    ],
+    "answers": [
+     "Der Stammvokal (manchmal auch Konsonanten).",
+     "dachte.",
+     "Weil der Vokal kurz ist.",
+     "Zur Gruppe ie-o-o.",
+     "geschlossen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l25": {
+   "de": {
+    "title": "Das Satzglied Präpositionalobjekt",
+    "theory": "Manche Verben haben eine feste Präposition: denken an, warten auf, sich freuen über, sich kümmern um. Das Satzglied, das mit dieser Präposition beginnt, heißt Präpositionalobjekt. Du erfragst es mit der Präposition: Woran denkst du? An wen denkst du? Anders als eine Ortsangabe kann man die Präposition nicht austauschen.",
+    "sample": "Midas dachte nur an sein Gold. Die Menschen freuten sich über das Feuer. Arachne kümmerte sich um ihre Webstühle.",
+    "worked": "Ist „auf den Bus“ in „Wir warten auf den Bus“ ein Präpositionalobjekt? Die Präposition gehört fest zu „warten“, ich frage: Worauf warten wir? Ich kann „auf“ nicht durch „unter“ ersetzen. Also Präpositionalobjekt. In „Wir sitzen auf der Bank“ frage ich „Wo?“ – das ist eine Ortsangabe.",
+    "exercises": [
+     "Bestimme das Präpositionalobjekt: Ich erinnere mich an den Urlaub.",
+     "Frage danach: Sie ärgert sich über den Lärm.",
+     "Präpositionalobjekt oder Ortsangabe: Wir warten vor dem Kino.",
+     "Ergänze die feste Präposition: sich bedanken ___ das Geschenk.",
+     "Schreibe zwei Sätze mit Präpositionalobjekt."
+    ],
+    "test": [
+     "Was ist ein Präpositionalobjekt?",
+     "Wie erfragst du ein Präpositionalobjekt?",
+     "Welche Präposition gehört zu „sich freuen“ (Vergangenes)?",
+     "Ist „auf der Bank“ in „Wir sitzen auf der Bank“ ein Präpositionalobjekt?",
+     "Woran dachte Midas?"
+    ],
+    "steps": [
+     "Suche das Verb und prüfe, ob es eine feste Präposition hat.",
+     "Frage mit Präposition: Worauf? Woran? Über wen?",
+     "Lässt sich die Präposition nicht austauschen, ist es ein Präpositionalobjekt.",
+     "Achtung: Fragt man „Wo?“, „Wann?“ oder „Wohin?“, ist es eine Adverbialbestimmung."
+    ],
+    "answers": [
+     "Ein Objekt mit einer festen Präposition, die zum Verb gehört.",
+     "Mit der Präposition: Woran? Worauf? An wen?",
+     "über.",
+     "Nein, eine Ortsangabe (Wo?).",
+     "An sein Gold."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l26": {
+   "de": {
+    "title": "Tageszeitungen untersuchen: Schlagzeilen und Fotos",
+    "theory": "Tageszeitungen bestehen aus Ressorts wie Politik, Chronik, Wirtschaft, Sport und Kultur. Schlagzeilen sollen kurz Neugier wecken; sie verzichten oft auf Artikel und Verben: „Hochwasser in der Wachau“. Fotos und Bildunterschriften ergänzen die Information. Boulevardzeitungen arbeiten stärker mit Gefühlen und großen Bildern, Qualitätszeitungen mit mehr Hintergrund.",
+    "sample": "Schlagzeile: Schulbus bleibt im Schnee stecken. Unterzeile: 30 Kinder warteten zwei Stunden – alle wohlauf. Foto: Bus im verschneiten Graben.",
+    "worked": "Ich vergleiche zwei Schlagzeilen: „Drama im Schnee!“ und „Schulbus bleibt im Schnee stecken“. Die erste weckt Gefühle, sagt aber nichts Genaues. Die zweite informiert sachlich, worum es geht.",
+    "exercises": [
+     "Nenne vier Ressorts einer Tageszeitung.",
+     "Schreibe eine sachliche Schlagzeile zu einem Schulfest.",
+     "Schreibe eine reißerische Schlagzeile zum selben Ereignis.",
+     "Was leistet eine Bildunterschrift?",
+     "Woran erkennst du eine Boulevardzeitung?"
+    ],
+    "test": [
+     "Was soll eine Schlagzeile leisten?",
+     "Was fehlt Schlagzeilen oft?",
+     "Wie viele Kinder warteten im Beispiel?",
+     "Welche Schlagzeile informiert sachlicher?",
+     "Wofür steht das Ressort Chronik?"
+    ],
+    "steps": [
+     "Lies Schlagzeile, Unterzeile und Bildunterschrift.",
+     "Prüfe: Informiert sie oder weckt sie nur Gefühle?",
+     "Vergleiche mit dem Bericht selbst.",
+     "Achtung: Eine reißerische Schlagzeile kann übertreiben – lies immer den ganzen Bericht."
+    ],
+    "answers": [
+     "Kurz Neugier wecken und das Thema nennen.",
+     "Artikel und Verben.",
+     "30.",
+     "Schulbus bleibt im Schnee stecken.",
+     "Für Ereignisse aus dem Alltag wie Unfälle oder Wetter."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l27": {
+   "de": {
+    "title": "Zeitungsberichte lesen und ihren Aufbau erkennen",
+    "theory": "Ein Zeitungsbericht ist wie eine umgekehrte Pyramide aufgebaut: Das Wichtigste steht am Anfang. Der Vorspann (Lead) beantwortet die wichtigsten W-Fragen: Wer? Was? Wann? Wo? Danach folgen Einzelheiten zu Wie? und Warum? und am Ende die Folgen. So kann man einen Bericht von hinten kürzen, ohne dass Wichtiges fehlt.",
+    "sample": "Lead: Am Dienstagmorgen kam in Villach ein Schulbus von der Fahrbahn ab. Hauptteil: Der Fahrer wich einem Reh aus. Die 25 Kinder blieben unverletzt. Schluss: Die Straße war zwei Stunden gesperrt.",
+    "worked": "Ich suche im Beispiel die W-Fragen. Wann? – Dienstagmorgen. Wo? – in Villach. Was? – Bus kam von der Fahrbahn ab. Warum? – Der Fahrer wich einem Reh aus. Die ersten drei stehen im Lead, das Warum im Hauptteil.",
+    "exercises": [
+     "Nenne die sechs W-Fragen.",
+     "Was steht im Lead eines Berichts?",
+     "Warum kann man einen Bericht von hinten kürzen?",
+     "Finde im Beispiel die Antwort auf „Wer?“.",
+     "Ordne: Folgen – Lead – Einzelheiten."
+    ],
+    "test": [
+     "Wie ist ein Zeitungsbericht aufgebaut?",
+     "Was beantwortet der Lead?",
+     "Warum kam der Bus von der Fahrbahn ab?",
+     "Wie lange war die Straße gesperrt?",
+     "Was steht am Ende eines Berichts?"
+    ],
+    "steps": [
+     "Lies den ersten Absatz und suche wer, was, wann, wo.",
+     "Suche im Hauptteil wie und warum.",
+     "Notiere die Folgen am Ende.",
+     "Achtung: Das Wichtigste steht im Bericht am Anfang, nicht wie bei der Erzählung am Höhepunkt."
+    ],
+    "answers": [
+     "Wie eine umgekehrte Pyramide.",
+     "Die wichtigsten W-Fragen.",
+     "Der Fahrer wich einem Reh aus.",
+     "Zwei Stunden.",
+     "Die Folgen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l28": {
+   "de": {
+    "title": "Berichte planen, schreiben und überarbeiten",
+    "theory": "Ein Bericht informiert sachlich und genau über ein Ereignis. Du beantwortest die W-Fragen, hältst die zeitliche Reihenfolge ein und schreibst im Präteritum. Persönliche Gefühle, Vermutungen und wörtliche Rede lässt du weg; Aussagen von Zeugen gibst du in eigenen Worten wieder. Die Sprache ist knapp und klar.",
+    "sample": "Schulsportfest: Am Freitag, dem 14. Juni, fand am Sportplatz der MS Wels das Schulsportfest statt. 240 Kinder nahmen an sechs Bewerben teil. Die 2a gewann den Staffellauf.",
+    "worked": "Mein Satz: „Es war voll super und ich war soooo aufgeregt!“ Das sind Gefühle, keine Information. Ich überarbeite: „Die Siegerehrung fand um 12 Uhr statt.“ Jetzt ist der Satz sachlich.",
+    "exercises": [
+     "Schreibe einen Lead zum Thema Klassenausflug.",
+     "Mache sachlich: Der Unfall war voll schrecklich.",
+     "In welcher Zeitform schreibst du einen Bericht?",
+     "Gib in eigenen Worten wieder: Die Zeugin sagte: „Der Radfahrer fuhr bei Rot.“",
+     "Ordne die Notizen zeitlich: Siegerehrung, Aufwärmen, Staffellauf."
+    ],
+    "test": [
+     "Wie formulierst du einen Bericht?",
+     "Was lässt du in einem Bericht weg?",
+     "Wie gibst du Zeugenaussagen wieder?",
+     "Welche Klasse gewann den Staffellauf?",
+     "Wie viele Kinder nahmen am Sportfest teil?"
+    ],
+    "steps": [
+     "Sammle Antworten auf die W-Fragen.",
+     "Ordne die Ereignisse zeitlich.",
+     "Schreibe sachlich im Präteritum.",
+     "Streiche Gefühle, Vermutungen und Übertreibungen.",
+     "Achtung: Keine wörtliche Rede im Bericht – gib Aussagen mit eigenen Worten wieder."
+    ],
+    "answers": [
+     "Sachlich, genau und knapp.",
+     "Gefühle, Vermutungen und wörtliche Rede.",
+     "In eigenen Worten (indirekt).",
+     "Die 2a.",
+     "240."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l29": {
+   "de": {
+    "title": "Verbformen im Passiv",
+    "theory": "Das Passiv gibt es in allen Zeitformen. Präsens: Die Straße wird gesperrt. Präteritum: Die Straße wurde gesperrt. Perfekt: Die Straße ist gesperrt worden. Plusquamperfekt: Die Straße war gesperrt worden. Futur: Die Straße wird gesperrt werden. In Berichten ist das Passiv häufig, weil das Geschehen wichtiger ist als die handelnde Person.",
+    "sample": "Der Verletzte wurde ins Spital gebracht. Die Feuerwehr war um 8 Uhr alarmiert worden. Der Schaden ist inzwischen behoben worden.",
+    "worked": "Ich setze „Der Baum wird gefällt“ ins Perfekt. Das Perfekt Passiv bildet man mit „sein“, dem Partizip und „worden“: Der Baum ist gefällt worden. Nicht „geworden“ – im Passiv heißt es immer „worden“.",
+    "exercises": [
+     "Setze ins Präteritum: Das Rathaus wird renoviert.",
+     "Setze ins Perfekt: Die Kinder werden gerettet.",
+     "Bestimme die Zeitform: Der Dieb war gefasst worden.",
+     "Forme ins Passiv Präteritum um: Die Polizei sperrte die Brücke.",
+     "Unterstreiche die Passivformen in einem Zeitungsbericht deiner Wahl."
+    ],
+    "test": [
+     "Wie lautet „wird gesperrt“ im Präteritum?",
+     "Womit bildet man das Perfekt Passiv?",
+     "Heißt es „ist gefällt worden“ oder „ist gefällt geworden“?",
+     "Warum ist das Passiv in Berichten häufig?",
+     "Wohin wurde der Verletzte gebracht?"
+    ],
+    "steps": [
+     "Bestimme die Zeitform des Aktivsatzes.",
+     "Bilde die passende Form von werden.",
+     "Füge das Partizip II hinzu.",
+     "Achtung: Im Perfekt und Plusquamperfekt Passiv steht „worden“, nicht „geworden“."
+    ],
+    "answers": [
+     "wurde gesperrt.",
+     "Mit sein, dem Partizip II und worden.",
+     "ist gefällt worden.",
+     "Weil das Geschehen wichtiger ist als die handelnde Person.",
+     "Ins Spital."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l30": {
+   "de": {
+    "title": "Richtig schreiben: s, ss und ß in Wortfamilien",
+    "theory": "Innerhalb einer Wortfamilie kann die s-Schreibung wechseln, weil sich die Vokallänge ändert: wissen – ich weiß – ich wusste; fließen – floss – der Fluss; essen – aß – gegessen; heißen – hieß. Nach langem Vokal oder Doppellaut mit scharfem s steht ß, nach kurzem Vokal ss. Weiches s bleibt s: lesen – las.",
+    "sample": "Ich weiß, dass du es wusstest. Der Bach fließt; gestern floss er schneller. Wir aßen die Knödel, nachdem wir sie selbst gekocht hatten.",
+    "worked": "Ich soll „gieß_n – go_ – gego_en“ schreiben. gießen: langes ie, scharfes s – ß. goss, gegossen: kurzer Vokal – ss. Die Familie wechselt also zwischen ß und ss.",
+    "exercises": [
+     "Ergänze: wi_en – ich wei_ – ich wu_te.",
+     "Ergänze: schie_en – scho_ – der Schu_.",
+     "Ergänze: rei_en – ri_ – der Ri_.",
+     "Ergänze: lesen – la_ – gelesen.",
+     "Schreibe drei Formen von „messen“."
+    ],
+    "test": [
+     "Warum wechselt die s-Schreibung in Wortfamilien?",
+     "Wie schreibt man „ich weiß“?",
+     "Wie lautet das Präteritum von „fließen“?",
+     "Warum schreibt man „las“ mit einfachem s?",
+     "Welche Schreibung steht nach kurzem Vokal?"
+    ],
+    "steps": [
+     "Sprich jede Form einzeln.",
+     "Höre, ob der Vokal kurz oder lang ist.",
+     "Kurz: ss. Lang oder Doppellaut mit scharfem s: ß.",
+     "Klingt das s weich, schreibe einfaches s.",
+     "Achtung: Verlasse dich nicht auf die Grundform – jede Form wird einzeln geprüft (wissen, aber weiß)."
+    ],
+    "answers": [
+     "Weil sich die Vokallänge ändert.",
+     "Mit ß.",
+     "floss.",
+     "Weil das s weich klingt.",
+     "ss."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l31": {
+   "de": {
+    "title": "Der Beistrich im zusammengesetzten Satz und die das-dass-Ersatzprobe",
+    "theory": "Zwischen Hauptsatz und Gliedsatz steht immer ein Beistrich: Ich glaube, dass es klappt. Steht der Gliedsatz in der Mitte, wird er von zwei Beistrichen eingeschlossen. Zwischen zwei Hauptsätzen steht ein Beistrich, außer sie sind mit „und“ oder „oder“ verbunden (dann ist er freigestellt). Relativsätze werden immer abgetrennt.",
+    "sample": "Der Bericht, den wir geschrieben haben, erscheint in der Schülerzeitung. Ich hoffe, dass viele ihn lesen.",
+    "worked": "Satz: Das Foto das im Lead steht zeigt den Bus. Ich finde den Relativsatz „das im Lead steht“ (Ersatzprobe: welches – passt, also „das“). Er steht in der Mitte, also zwei Beistriche: Das Foto, das im Lead steht, zeigt den Bus.",
+    "exercises": [
+     "Setze die Beistriche: Wir wissen dass der Bus Verspätung hat.",
+     "Setze die Beistriche: Der Hund der bellt gehört mir.",
+     "Setze die Beistriche: Als es dunkel wurde gingen wir heim.",
+     "das oder dass: Ich hoffe, ___ der Artikel gedruckt wird.",
+     "Schreibe einen Satz mit eingeschobenem Relativsatz."
+    ],
+    "test": [
+     "Was steht zwischen Haupt- und Gliedsatz?",
+     "Wie wird ein Gliedsatz in der Mitte abgetrennt?",
+     "Muss vor „und“ zwischen zwei Hauptsätzen ein Beistrich stehen?",
+     "Welche Ersatzprobe zeigt „das“ an?",
+     "Wo erscheint der Bericht im Beispiel?"
+    ],
+    "steps": [
+     "Suche alle Prädikate.",
+     "Bestimme Haupt- und Gliedsätze.",
+     "Setze zwischen sie Beistriche, bei eingeschobenen zwei.",
+     "Prüfe das/dass mit der Ersatzprobe welches.",
+     "Achtung: Ein eingeschobener Relativsatz braucht auch am Ende einen Beistrich."
+    ],
+    "answers": [
+     "Ein Beistrich.",
+     "Mit zwei Beistrichen.",
+     "Nein, er ist freigestellt.",
+     "Ersetzen durch welches oder dieses.",
+     "In der Schülerzeitung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l32": {
+   "de": {
+    "title": "Sich informieren und Argumente erkennen",
+    "theory": "Wer eine Meinung vertritt, sollte gut informiert sein. Ein Argument besteht aus einer Behauptung (These), einer Begründung und einem Beispiel oder Beleg. Pro-Argumente sprechen dafür, Kontra-Argumente dagegen. Achte darauf, Tatsachen (überprüfbar) von Meinungen (persönliche Bewertung) zu unterscheiden.",
+    "sample": "These: Die Schule sollte einen Schulgarten anlegen. Begründung: Wir lernen dort, wie Gemüse wächst. Beispiel: In der Nachbarschule ernten die Kinder heuer schon Paradeiser.",
+    "worked": "Ist „Handys machen dumm“ ein Argument? Es ist nur eine Behauptung ohne Begründung und Beleg. Ein Argument wäre: „Handys in der Pause können stören, weil weniger miteinander geredet wird – das zeigt eine Umfrage in unserer Klasse.“",
+    "exercises": [
+     "Nenne die drei Teile eines Arguments.",
+     "Tatsache oder Meinung: Wien ist die Hauptstadt Österreichs.",
+     "Tatsache oder Meinung: Wien ist die schönste Stadt.",
+     "Finde ein Pro- und ein Kontra-Argument zu „Hausübungen am Wochenende“.",
+     "Ergänze ein Beispiel: Sport ist gesund, weil er das Herz stärkt."
+    ],
+    "test": [
+     "Was ist eine These?",
+     "Was unterscheidet Tatsachen von Meinungen?",
+     "Was sind Kontra-Argumente?",
+     "Welches Beispiel nennt das Schulgarten-Argument?",
+     "Warum ist „Handys machen dumm“ kein Argument?"
+    ],
+    "steps": [
+     "Informiere dich über das Thema.",
+     "Formuliere deine These.",
+     "Begründe sie mit „weil“.",
+     "Stütze die Begründung mit einem Beispiel oder Beleg.",
+     "Achtung: Eine Behauptung allein überzeugt niemanden – erst Begründung und Beispiel machen ein Argument."
+    ],
+    "answers": [
+     "Eine Behauptung.",
+     "Tatsachen sind überprüfbar, Meinungen sind persönliche Bewertungen.",
+     "Argumente, die dagegen sprechen.",
+     "In der Nachbarschule ernten die Kinder Paradeiser.",
+     "Es fehlen Begründung und Beleg."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l33": {
+   "de": {
+    "title": "Meinung mündlich und schriftlich begründen",
+    "theory": "Beim Begründen nennst du zuerst deine Meinung, dann zwei oder drei Argumente, am besten das stärkste zuletzt, und schließt mit einer Zusammenfassung. Hilfreiche Formulierungen: Ich bin der Meinung, dass … Ein wichtiger Grund ist … Außerdem … Deshalb … In Diskussionen hörst du zu und gehst auf die Argumente anderer ein: Du hast recht, dass …, aber …",
+    "sample": "Ich bin der Meinung, dass unsere Klasse einen Wandertag im Herbst machen sollte. Ein wichtiger Grund ist das gute Wetter. Außerdem lernen wir die neuen Mitschüler besser kennen. Deshalb bin ich für einen Herbstwandertag.",
+    "worked": "Mein Mitschüler sagt: „Ein Kinobesuch ist besser, weil es nicht regnen kann.“ Ich gehe darauf ein: „Du hast recht, dass Regen ein Risiko ist, aber wir können einen Ersatztermin festlegen.“ So zeige ich, dass ich zugehört habe.",
+    "exercises": [
+     "Setze fort: Ich bin der Meinung, dass …",
+     "Ordne deine Argumente: Welches nennst du zuletzt und warum?",
+     "Gehe auf ein Gegenargument ein: „Der Ausflug ist zu teuer.“",
+     "Schreibe einen Schlusssatz zu deiner Meinung über Schuluniformen.",
+     "Nenne drei Formulierungen zum Verknüpfen von Argumenten."
+    ],
+    "test": [
+     "Was nennst du beim Begründen zuerst?",
+     "Wo steht das stärkste Argument am besten?",
+     "Wie gehst du auf ein Gegenargument ein?",
+     "Welche zwei Gründe nennt das Wandertag-Beispiel?",
+     "Womit schließt du ab?"
+    ],
+    "steps": [
+     "Formuliere deine Meinung in einem Satz.",
+     "Sammle Argumente und ordne sie nach Stärke.",
+     "Verknüpfe sie mit Außerdem, Zudem, Deshalb.",
+     "Fasse am Schluss zusammen.",
+     "Achtung: In einer Diskussion nicht unterbrechen – erst zuhören, dann auf das Argument eingehen."
+    ],
+    "answers": [
+     "Meine Meinung.",
+     "Zuletzt.",
+     "Ich gebe ihm teilweise recht und widerlege es mit „aber“.",
+     "Das gute Wetter und das Kennenlernen der Mitschüler.",
+     "Mit einer Zusammenfassung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l34": {
+   "de": {
+    "title": "Mit dem Imperativ und mit Modalverben Ratschläge geben",
+    "theory": "Ratschläge kannst du direkt mit dem Imperativ geben: Lern jeden Tag ein bisschen! Höflicher und weicher klingen Modalverben: Du solltest jeden Tag lernen. Du könntest einen Lernplan machen. Modalverben sind dürfen, können, mögen, müssen, sollen, wollen. Sie stehen mit der Grundform eines anderen Verbs. „müssen“ drückt eine Notwendigkeit aus, „sollte“ einen Rat.",
+    "sample": "Wenn du schlecht schläfst, solltest du das Handy eine Stunde vorher weglegen. Du könntest auch ein Buch lesen. Trink abends keinen Kakao mit viel Zucker.",
+    "worked": "Eine Freundin schreibt, dass sie Streit mit ihrer Schwester hat. „Entschuldige dich!“ klingt streng. Mit Modalverb: „Du könntest mit ihr in Ruhe reden.“ Das ist ein Vorschlag, kein Befehl.",
+    "exercises": [
+     "Forme in einen Rat mit „solltest“ um: Geh früher schlafen!",
+     "Nenne die sechs Modalverben.",
+     "Gib einen Rat mit „könntest“ zum Thema Lampenfieber.",
+     "Unterstreiche Modalverb und Grundform: Du musst den Helm aufsetzen.",
+     "Was ist der Unterschied zwischen „Du musst“ und „Du solltest“?"
+    ],
+    "test": [
+     "Wie klingen Ratschläge mit Modalverben im Vergleich zum Imperativ?",
+     "Mit welcher Verbform steht ein Modalverb?",
+     "Was drückt „müssen“ aus?",
+     "Welchen Rat gibt das Beispiel gegen schlechten Schlaf?",
+     "Wie lautet die du-Form des Imperativs von „trinken“?"
+    ],
+    "steps": [
+     "Überlege, wie direkt der Rat sein soll.",
+     "Direkt: Imperativ. Weich: solltest oder könntest.",
+     "Füge die Grundform des Hauptverbs ans Satzende.",
+     "Begründe den Rat, wenn möglich.",
+     "Achtung: „Du musst“ klingt wie eine Pflicht – für einen Rat passt „du solltest“ besser."
+    ],
+    "answers": [
+     "Höflicher und weicher.",
+     "Mit der Grundform (Infinitiv).",
+     "Eine Notwendigkeit.",
+     "Das Handy eine Stunde vorher weglegen.",
+     "Trink!"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l35": {
+   "de": {
+    "title": "Antwortschreiben planen, verfassen und überarbeiten",
+    "theory": "In einem Antwortschreiben reagierst du auf einen Brief, eine E-Mail oder einen Beitrag, zum Beispiel in einer Jugendzeitschrift. Du nimmst Bezug auf das Schreiben, zeigst Verständnis, gibst deine Meinung oder Ratschläge mit Begründungen und schließt freundlich ab. Anrede, Grußformel und ein passender Ton dürfen nicht fehlen.",
+    "sample": "Liebe Sophie, in deinem Beitrag schreibst du, dass du in der neuen Klasse noch niemanden kennst. Das kann ich gut verstehen. Du könntest dich zum Beispiel für die Theatergruppe melden, weil man dort schnell ins Gespräch kommt. Alles Gute! Deine Lara",
+    "worked": "Mein erster Satz lautet: „Du könntest in die Theatergruppe gehen.“ Es fehlt der Bezug: Die Leserin weiß nicht, worauf ich antworte. Ich beginne daher: „In deinem Beitrag schreibst du, dass …“ und erst dann folgt der Rat.",
+    "exercises": [
+     "Schreibe einen Bezugssatz zu einem Beitrag über Prüfungsangst.",
+     "Formuliere einen Satz, der Verständnis zeigt.",
+     "Gib einen begründeten Rat mit „solltest“ und „weil“.",
+     "Schreibe einen freundlichen Schluss.",
+     "Ordne: Rat mit Begründung – Bezug – Grußformel – Verständnis."
+    ],
+    "test": [
+     "Worauf reagiert ein Antwortschreiben?",
+     "Womit beginnt ein Antwortschreiben nach der Anrede?",
+     "Welchen Rat gibt Lara?",
+     "Warum ist ein Bezugssatz wichtig?",
+     "Welche Teile dürfen nicht fehlen?"
+    ],
+    "steps": [
+     "Lies das Schreiben genau und notiere das Problem.",
+     "Beginne mit Anrede und Bezug.",
+     "Zeige Verständnis für die Lage der Person.",
+     "Gib Ratschläge mit Begründungen.",
+     "Achtung: Ohne Bezugssatz weiß niemand, worauf du antwortest."
+    ],
+    "answers": [
+     "Auf einen Brief, eine E-Mail oder einen Beitrag.",
+     "Mit einem Bezug auf das Schreiben.",
+     "Sich für die Theatergruppe zu melden.",
+     "Damit klar ist, worauf geantwortet wird.",
+     "Anrede, Bezug, Rat mit Begründung, Schluss, Grußformel."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l36": {
+   "de": {
+    "title": "Adjektive und Partizipien als Nomen verwenden",
+    "theory": "Auch Adjektive und Partizipien können zu Nomen werden und werden dann großgeschrieben. Signale sind Artikel (das Gute, der Reisende), Mengenwörter wie etwas, nichts, viel, wenig, alles (etwas Neues, nichts Besonderes, alles Gute) und Präpositionen mit Artikel (im Allgemeinen, zum Besten). Nach „alles“ schreibt man das Adjektiv ebenfalls groß.",
+    "sample": "Ich wünsche dir alles Gute. Im Klassenrat gab es nichts Neues. Die Verletzten wurden versorgt.",
+    "worked": "Groß oder klein: „Das war etwas (b)esonderes.“ Vor dem Adjektiv steht „etwas“ – ein Mengenwort. Also wird es nominalisiert: etwas Besonderes.",
+    "exercises": [
+     "Groß oder klein: viel (s)chönes.",
+     "Groß oder klein: das (b)este.",
+     "Groß oder klein: Der Film war (s)pannend.",
+     "Groß oder klein: die (w)artenden.",
+     "Schreibe drei Glückwünsche mit nominalisierten Adjektiven."
+    ],
+    "test": [
+     "Welche Mengenwörter signalisieren eine Nominalisierung?",
+     "Wie schreibt man „alles Gute“?",
+     "Warum ist „spannend“ in „Der Film war spannend“ klein?",
+     "Was ist „die Verletzten“ im Beispiel?",
+     "Wie schreibt man „nichts Neues“?"
+    ],
+    "steps": [
+     "Suche ein Signal: Artikel, Mengenwort oder Präposition mit Artikel.",
+     "Ist ein Signal da, schreibe das Adjektiv groß.",
+     "Steht es beim Verb ohne Signal, bleibt es klein.",
+     "Achtung: Nach etwas, nichts, viel, wenig, alles wird das Adjektiv großgeschrieben – etwas Neues."
+    ],
+    "answers": [
+     "etwas, nichts, viel, wenig, alles.",
+     "Gute groß.",
+     "Weil kein Signal davorsteht – es beschreibt den Film.",
+     "Ein nominalisiertes Partizip.",
+     "Neues groß."
+    ]
+   }
+  }
+ }
+}
