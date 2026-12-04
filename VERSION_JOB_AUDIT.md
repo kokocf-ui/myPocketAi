@@ -507,3 +507,12 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - Build: national literature 144 pachete / 4159 lecții verificate; deploy Cloudflare [47354160512](https://github.com/kokocf-ui/myPocketAi/actions/runs/47354160512) reușit; release semnat (workflow_dispatch) [47354227819](https://github.com/kokocf-ui/myPocketAi/actions/runs/47354227819) **v1.0.1921, versionCode 501959**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1921/myPocketAI-signed-release.apk
 - Teste locale PASS: tests_austria_education (extins de-8…de-12 + uni-ba-1..3), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs. Verificare duplicate între toate pachetele AT: curat.
 - Următorul: GPB 6–12, GWB 5–12, DGB 5–8 + Informatik 9, Mathematik 1–12, Physik, Chemie, Biologie (Austria).
+
+## 2026-12-04 — Educație Austria, etapa 5: Geschichte und Politische Bildung 6–12 + universitate (GPB complet)
+
+- Cerere: „Continuăm” (după Deutsch complet); fără APK intermediar până la GPB complet.
+- Ramura `arena/f5521aee-mypocketai`, baza `6432bdd` (+ audit `375db1b`); commituri `8a16097` (GPB 6), `41612b9` (7), `e40112d` (8), `dd23d45` (9), `de3db8f` (10), `3639557` (11), `b9acacb` (12), `2dd3257` (uni-ba-1..3 + corecturi GPB 12), docs; PR [#585](https://github.com/kokocf-ui/myPocketAi/pull/585).
+- Livrat: `public/education/history/authored/AT/de-6..8.json` (39/39/40 lecții, Zeitbilder 2–4, Lehrplan MS/AHS 2023, „du”), `de-9..12.json` (34/37/38/37, Zeitbilder 5–8, AHS-Oberstufe, „Sie”), `de-uni-ba-1..3.json` (26/25/25) după Universität Wien, BA Geschichte (UA 033 603, Curriculum 2019, MBl. 14.06.2019 Nr. 188, empfohlener Pfad: STEOP 1/2, M 1–M 7). Surse `scripts/national_pack_authoring/au/at_history_*.py`, meta `gpb_sek_meta`/`gpb_os_meta`/`uni_hist_meta`; `SUBJECT_KNOWN.history.AT`.
+- Build: national history 115 pachete / 2925 lecții verificate; duplicate între pachetele AT history: curat.
+- Teste locale PASS: tests_austria_education (GPB 6–12 + uni Geschichte), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs.
+- Următorul: GWB 5–12, DGB 5–8 + Informatik 9, Mathematik 1–12, Physik, Chemie, Biologie (Austria).
