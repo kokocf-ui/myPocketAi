@@ -1,0 +1,1325 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "foreign",
+ "language": "en",
+ "title": "Bacalaureat — Proba C: limba engleză (B1–B2, citire și scriere)",
+ "status": "review-pending",
+ "track": "english-B1-B2",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Itemi ORIGINALI de antrenament pentru limba engleză. Proba C se certifică pe niveluri CEFR (A1–B2), nu prin notă; nota estimată este orientativă. Ascultarea și proba orală nu sunt incluse; franceza, germana și alte limbi vor fi adăugate separat.",
+ "simulation": {
+  "minutes": 120,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "R",
+    "label": "Reading · 40 de puncte (un text, 8 × 5p)",
+    "points": 5,
+    "take": 8,
+    "passage": true,
+    "passageItems": 8,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "UE",
+    "label": "Use of English · 30 de puncte (10 × 3p)",
+    "points": 3,
+    "take": 10,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "W",
+    "label": "Writing · 20 de puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "r1": {
+   "title": "Reading · The town that switched off its streetlights (original text)",
+   "text": "When the small coastal town of Kerrow decided to switch off half of its streetlights after midnight, many residents were worried. Some feared that crime would rise; others simply thought the town would feel abandoned. The council had a different concern: its electricity bill had doubled in three years, and the money was needed for the local library and the bus service.\nThe experiment began in October and was meant to last six months. To everyone's surprise, the police reported no increase in burglaries or car thefts. In fact, a few residents said they felt safer, because any light left on in the street now attracted attention. Astronomers from a nearby university were delighted: for the first time in decades, the Milky Way was clearly visible from the town centre, and they started running free stargazing evenings for schoolchildren.\nNot everyone was convinced. Shift workers who walked home late complained that some paths were too dark, and the council agreed to keep the lights on along the main route to the hospital and the train station. When the six months were over, the town voted to make the change permanent. The savings paid for longer library opening hours, and Kerrow is now applying to become an official \"dark sky community\"."
+  },
+  "r2": {
+   "title": "Reading · Learning a language at 70 (original text)",
+   "text": "Margaret Ellis was seventy-one when she enrolled in her first Spanish class. She had never studied a foreign language at school, and for most of her life she had believed that adults, especially older ones, simply could not learn new languages. \"I thought my brain was full,\" she jokes.\nWhat changed her mind was her granddaughter, who had moved to Valencia and married a Spanish engineer. Margaret wanted to talk to her new family without needing someone to translate every sentence. She started with a free mobile app, but soon realised she needed real conversation, so she joined a weekly group at her local community centre.\nResearchers who study adult learning say Margaret's experience is not unusual. Older learners may need more time to memorise new words, but they often compensate with better strategies: they ask more questions, make connections with what they already know and are less afraid of looking foolish. Regular practice matters far more than age.\nTwo years later, Margaret can hold simple conversations and has visited Valencia twice. She admits that her pronunciation still makes her grandchildren laugh. \"That's fine,\" she says. \"Laughing together is also a kind of language.\""
+  },
+  "r3": {
+   "title": "Reading · Repair cafés (original text)",
+   "text": "Every second Saturday, the community hall in Linden Street turns into a workshop. Volunteers sit behind long tables covered with screwdrivers, sewing machines and soldering irons, and visitors arrive carrying broken toasters, torn jackets and bicycles with flat tyres. This is a repair café, and the rule is simple: the volunteers do not repair things for you — they repair them with you.\nThe idea started in Amsterdam in 2009 and has since spread to thousands of places around the world. Its supporters say repair cafés reduce waste, because objects that would have been thrown away get a second life. They also save people money and help them learn practical skills that many have forgotten.\nThere are limits, of course. Some modern devices are almost impossible to open without special tools, and spare parts can be expensive or simply unavailable. Several European countries are now discussing a \"right to repair\", which would require manufacturers to make spare parts and repair manuals available for a number of years.\nFor many regular visitors, though, the main attraction is social. \"I came to fix a lamp,\" says one retired teacher, \"and stayed because of the people. We drink coffee, we talk, and sometimes the lamp even works at the end.\""
+  }
+ },
+ "chapters": [
+  {
+   "id": "reading",
+   "title": "Reading — înțelegerea textului citit",
+   "lesson": {
+    "summary": "Partea de citire verifică înțelegerea informațiilor explicite, a ideii principale, a intenției autorului și a sensului cuvintelor în context. Răspunsurile corecte reformulează textul; distractorii folosesc adesea aceleași cuvinte, dar spun altceva.",
+    "keyPoints": [
+     "Citește întâi întrebările, apoi caută informația în text.",
+     "Atenție la NOT / EXCEPT în cerință.",
+     "Răspunsul corect parafrazează, rareori copiază exact textul.",
+     "Ideea principală se verifică pe tot textul, nu pe o singură frază."
+    ],
+    "formulas": [],
+    "example": "„The experiment was meant to last six months” → planned duration: six months."
+   }
+  },
+  {
+   "id": "grammar",
+   "title": "Use of English — gramatică",
+   "lesson": {
+    "summary": "Itemii de gramatică verifică timpurile verbale, condiționalele, diateza pasivă, vorbirea indirectă, verbele modale, propozițiile relative și inversiunea, la nivel B1–B2.",
+    "keyPoints": [
+     "Second conditional: if + past simple, would + verb.",
+     "Present perfect + since/for pentru situații care continuă.",
+     "Passive: be + past participle.",
+     "Reported questions: ordine afirmativă, fără do/did.",
+     "„Don't have to” ≠ „mustn't”."
+    ],
+    "formulas": [],
+    "example": "If I had more time, I would learn another language."
+   }
+  },
+  {
+   "id": "vocabulary",
+   "title": "Use of English — vocabular",
+   "lesson": {
+    "summary": "Vocabularul se testează prin sinonime, colocații (make a decision), verbe frazale (put off), prepoziții dependente (responsible for), familii de cuvinte și expresii idiomatice.",
+    "keyPoints": [
+     "Învață cuvintele în colocații, nu izolat.",
+     "Verbe frazale frecvente: give up, look after, find out, turn down, put off.",
+     "affect (verb) / effect (substantiv).",
+     "Clasa gramaticală cerută de context: substantiv, adjectiv, adverb."
+    ],
+    "formulas": [],
+    "example": "The meeting was put off until next week."
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Writing — producerea de mesaje scrise",
+   "lesson": {
+    "summary": "Sarcinile de scriere (email, eseu de opinie, articol, recenzie) se evaluează după îndeplinirea cerinței, organizare, vocabular și gramatică. Respectă numărul de cuvinte și toate punctele de conținut.",
+    "keyPoints": [
+     "Acoperă fiecare punct din cerință într-un paragraf.",
+     "Registru: informal pentru prieteni, formal pentru eseu.",
+     "Folosește conectori: however, moreover, in addition, in conclusion.",
+     "Recitește pentru ortografie și punctuație."
+    ],
+    "formulas": [],
+    "example": "Email: Hi Alex, … Write soon, Ana."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Simulare și niveluri CEFR",
+   "lesson": {
+    "summary": "Simularea are trei părți: Reading (un text, 8 itemi × 5p), Use of English (10 itemi × 3p) și Writing (20p). Proba C oficială nu dă notă, ci un nivel (A1–B2) pentru fiecare competență: citire, ascultare, scriere, vorbire.",
+    "keyPoints": [
+     "Nota estimată din aplicație este doar un indicator de progres.",
+     "Exersează și ascultarea (podcasturi, știri) și vorbirea.",
+     "La Writing, aproximativ 30 de minute, inclusiv recitirea.",
+     "Aceeași structură se aplică, adaptat, și altor limbi."
+    ],
+    "formulas": [],
+    "example": "Punctaj de 70/90 ≈ nivel B1–B2 la scris și citit (orientativ)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why did the council decide to switch off some streetlights?",
+   "choices": [
+    "to help astronomers at the university",
+    "because residents asked for darker streets",
+    "because the lights were old and broken",
+    "to save money for other public services"
+   ],
+   "correct": 3,
+   "explanation": "The electricity bill had doubled and the money was needed for the library and the bus service.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How long was the experiment originally planned to last?",
+   "choices": [
+    "one month",
+    "until midnight every night",
+    "three years",
+    "six months"
+   ],
+   "correct": 3,
+   "explanation": "\"The experiment began in October and was meant to last six months.\"",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What did the police report during the experiment?",
+   "choices": [
+    "more traffic accidents",
+    "fewer people walking at night",
+    "a small increase in crime",
+    "no increase in burglaries or car thefts"
+   ],
+   "correct": 3,
+   "explanation": "The text says the police reported no increase in burglaries or car thefts.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why did some residents feel safer?",
+   "choices": [
+    "new cameras were installed",
+    "more police officers patrolled the town",
+    "any light in the street now attracted attention",
+    "they stayed at home after midnight"
+   ],
+   "correct": 2,
+   "explanation": "\"Any light left on in the street now attracted attention.\"",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-5",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What did the astronomers start doing?",
+   "choices": [
+    "building a new observatory in the town",
+    "running free stargazing evenings for schoolchildren",
+    "selling telescopes to residents",
+    "asking the council to switch off all lights"
+   ],
+   "correct": 1,
+   "explanation": "They started running free stargazing evenings for schoolchildren.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Who complained about the change?",
+   "choices": [
+    "the astronomers",
+    "library staff",
+    "shift workers walking home late",
+    "schoolchildren"
+   ],
+   "correct": 2,
+   "explanation": "Shift workers complained that some paths were too dark.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-7",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How did the council respond to the complaints?",
+   "choices": [
+    "it cancelled the experiment",
+    "it gave torches to all residents",
+    "it ignored them",
+    "it kept lights on along the main route to the hospital and station"
+   ],
+   "correct": 3,
+   "explanation": "The council agreed to keep the lights on along the main route to the hospital and the train station.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r1-8",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which statement best summarises the outcome?",
+   "choices": [
+    "the astronomers left the town",
+    "crime increased and the experiment failed",
+    "the town returned to full lighting",
+    "the change became permanent and the savings funded the library"
+   ],
+   "correct": 3,
+   "explanation": "The town voted to make the change permanent; the savings paid for longer library opening hours.",
+   "passage": "r1"
+  },
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How old was Margaret when she started her first Spanish class?",
+   "choices": [
+    "sixty-one",
+    "seventeen",
+    "seventy-one",
+    "seventy"
+   ],
+   "correct": 2,
+   "explanation": "\"Margaret Ellis was seventy-one when she enrolled in her first Spanish class.\"",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What did Margaret believe for most of her life?",
+   "choices": [
+    "apps were better than teachers",
+    "older adults could not learn new languages",
+    "Spanish was easier than English",
+    "her granddaughter would teach her"
+   ],
+   "correct": 1,
+   "explanation": "She believed adults, especially older ones, could not learn new languages.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What motivated her to learn Spanish?",
+   "choices": [
+    "her doctor recommended it",
+    "she wanted to talk to her granddaughter's new family",
+    "she wanted to become a translator",
+    "she planned to work in Spain"
+   ],
+   "correct": 1,
+   "explanation": "Her granddaughter married a Spanish engineer and Margaret wanted to talk to her new family.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why did she join a group at the community centre?",
+   "choices": [
+    "it was cheaper than the app",
+    "she needed real conversation",
+    "her granddaughter taught there",
+    "the app stopped working"
+   ],
+   "correct": 1,
+   "explanation": "She realised she needed real conversation.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-5",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "According to researchers, older learners often:",
+   "choices": [
+    "memorise words faster than young people",
+    "use better learning strategies",
+    "learn only through apps",
+    "avoid asking questions"
+   ],
+   "correct": 1,
+   "explanation": "They ask more questions, make connections and are less afraid of looking foolish.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What matters most in language learning, according to the text?",
+   "choices": [
+    "living abroad",
+    "having a good memory",
+    "starting at a young age",
+    "regular practice"
+   ],
+   "correct": 3,
+   "explanation": "\"Regular practice matters far more than age.\"",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-7",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What is still a problem for Margaret?",
+   "choices": [
+    "using the app",
+    "travelling to Valencia",
+    "her pronunciation",
+    "understanding simple conversations"
+   ],
+   "correct": 2,
+   "explanation": "Her pronunciation still makes her grandchildren laugh.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r2-8",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What does Margaret mean by \"Laughing together is also a kind of language\"?",
+   "choices": [
+    "she does not want to improve",
+    "shared emotions help people communicate",
+    "her grandchildren do not speak Spanish",
+    "she prefers jokes to grammar"
+   ],
+   "correct": 1,
+   "explanation": "She suggests that communication is not only about correct words but also about shared feelings.",
+   "passage": "r2"
+  },
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-1",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How often does the repair café take place?",
+   "choices": [
+    "once a month on Sunday",
+    "every Saturday",
+    "every weekday",
+    "every second Saturday"
+   ],
+   "correct": 3,
+   "explanation": "\"Every second Saturday, the community hall in Linden Street turns into a workshop.\"",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-2",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What is the main rule of the repair café?",
+   "choices": [
+    "only electrical items are accepted",
+    "visitors must bring their own tools",
+    "volunteers repair things together with visitors",
+    "volunteers repair things while visitors wait outside"
+   ],
+   "correct": 2,
+   "explanation": "\"The volunteers do not repair things for you — they repair them with you.\"",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-3",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Where did the idea of repair cafés start?",
+   "choices": [
+    "in Berlin",
+    "in Linden Street",
+    "in London",
+    "in Amsterdam"
+   ],
+   "correct": 3,
+   "explanation": "The idea started in Amsterdam in 2009.",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-4",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which is NOT mentioned as a benefit of repair cafés?",
+   "choices": [
+    "reducing waste",
+    "earning money from repairs",
+    "learning practical skills",
+    "saving people money"
+   ],
+   "correct": 1,
+   "explanation": "The text mentions less waste, saving money and practical skills, but not earning money.",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-5",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What problem with modern devices is mentioned?",
+   "choices": [
+    "they are always cheap to replace",
+    "they are too heavy to carry",
+    "they never break",
+    "they can be almost impossible to open without special tools"
+   ],
+   "correct": 3,
+   "explanation": "Some devices are almost impossible to open without special tools; spare parts may be expensive or unavailable.",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-6",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What would a \"right to repair\" require from manufacturers?",
+   "choices": [
+    "to make spare parts and repair manuals available",
+    "to repair all products for free",
+    "to open repair cafés",
+    "to stop making electronic devices"
+   ],
+   "correct": 0,
+   "explanation": "It would require spare parts and repair manuals to be available for a number of years.",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-7",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "For many regular visitors, the main attraction is:",
+   "choices": [
+    "social contact",
+    "free coffee only",
+    "new devices",
+    "paid work"
+   ],
+   "correct": 0,
+   "explanation": "\"For many regular visitors, though, the main attraction is social.\"",
+   "passage": "r3"
+  },
+  {
+   "part": "R",
+   "difficulty": 3,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-en-r3-8",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "The retired teacher's comment suggests that:",
+   "choices": [
+    "she volunteers as a teacher there",
+    "the people matter more to her than the repair",
+    "repairs never work",
+    "she is an expert in fixing lamps"
+   ],
+   "correct": 1,
+   "explanation": "She came to fix a lamp but \"stayed because of the people\".",
+   "passage": "r3"
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g01",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"If I ___ more time, I would learn another language.\"",
+   "choices": [
+    "will have",
+    "would have",
+    "had",
+    "have"
+   ],
+   "correct": 2,
+   "explanation": "Second conditional: if + past simple, would + infinitive."
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g02",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"She ___ in Cluj since 2019.\"",
+   "choices": [
+    "lived",
+    "lives",
+    "has lived",
+    "is living"
+   ],
+   "correct": 2,
+   "explanation": "Present perfect with \"since\" for a situation that continues to the present."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g03",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"By the time we arrived, the film ___.\"",
+   "choices": [
+    "was already starting",
+    "had already started",
+    "has already started",
+    "already started"
+   ],
+   "correct": 1,
+   "explanation": "Past perfect for an action completed before another past action."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g04",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"The bridge ___ in 1890.\"",
+   "choices": [
+    "was built",
+    "is building",
+    "has built",
+    "built"
+   ],
+   "correct": 0,
+   "explanation": "Passive voice, past simple: was/were + past participle."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g05",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"He asked me where ___.\"",
+   "choices": [
+    "do I live",
+    "I lived",
+    "did I live",
+    "I do live"
+   ],
+   "correct": 1,
+   "explanation": "In reported questions the word order is subject + verb, with backshift."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g06",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"You ___ wear a uniform; it is optional.\"",
+   "choices": [
+    "don't have to",
+    "shouldn't have",
+    "mustn't",
+    "can't"
+   ],
+   "correct": 0,
+   "explanation": "\"Don't have to\" = it is not necessary; \"mustn't\" = it is forbidden."
+  },
+  {
+   "part": "UE",
+   "difficulty": 3,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g07",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"I wish I ___ to the concert last night.\"",
+   "choices": [
+    "would go",
+    "went",
+    "have gone",
+    "had gone"
+   ],
+   "correct": 3,
+   "explanation": "Wish + past perfect expresses regret about the past."
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g08",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"This is the ___ book I have ever read.\"",
+   "choices": [
+    "interestingest",
+    "most interested",
+    "more interesting",
+    "most interesting"
+   ],
+   "correct": 3,
+   "explanation": "Superlative of long adjectives: the most + adjective."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g09",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"The man ___ car was stolen called the police.\"",
+   "choices": [
+    "which",
+    "whose",
+    "who",
+    "whom"
+   ],
+   "correct": 1,
+   "explanation": "\"Whose\" expresses possession in relative clauses."
+  },
+  {
+   "part": "UE",
+   "difficulty": 3,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-g10",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct option: \"Not only ___ late, but he also forgot the tickets.\"",
+   "choices": [
+    "he is",
+    "was he",
+    "did he was",
+    "he was"
+   ],
+   "correct": 1,
+   "explanation": "After \"Not only\" at the start of a sentence we use inversion."
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v01",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the word closest in meaning to \"reluctant\".",
+   "choices": [
+    "unwilling",
+    "eager",
+    "lucky",
+    "careful"
+   ],
+   "correct": 0,
+   "explanation": "Reluctant = not willing to do something."
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v02",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct word: \"She made a ___ to study every day.\"",
+   "choices": [
+    "choice of",
+    "do",
+    "decision",
+    "take"
+   ],
+   "correct": 2,
+   "explanation": "The collocation is \"make a decision\"."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v03",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct phrasal verb: \"The meeting was ___ until next week.\"",
+   "choices": [
+    "put on",
+    "put up",
+    "put out",
+    "put off"
+   ],
+   "correct": 3,
+   "explanation": "Put off = postpone."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v04",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct word: \"The new law will ___ all schools.\"",
+   "choices": [
+    "affect",
+    "afect",
+    "effect",
+    "effort"
+   ],
+   "correct": 0,
+   "explanation": "\"Affect\" is the verb; \"effect\" is usually the noun."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v05",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct word: \"He is responsible ___ the project.\"",
+   "choices": [
+    "for",
+    "of",
+    "to",
+    "at"
+   ],
+   "correct": 0,
+   "explanation": "The dependent preposition is \"responsible for\"."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v06",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct word: \"Recycling helps to protect the ___.\"",
+   "choices": [
+    "environmentally",
+    "environment",
+    "enviroment",
+    "environmental"
+   ],
+   "correct": 1,
+   "explanation": "A noun is needed after \"the\"; note the spelling \"environment\"."
+  },
+  {
+   "part": "UE",
+   "difficulty": 3,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v07",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the word that best completes the sentence: \"The results were ___ better than we expected.\"",
+   "choices": [
+    "considerable",
+    "consideration",
+    "considerate",
+    "considerably"
+   ],
+   "correct": 3,
+   "explanation": "An adverb is needed to modify the comparative \"better\"."
+  },
+  {
+   "part": "UE",
+   "difficulty": 1,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v08",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the opposite of \"ancient\".",
+   "choices": [
+    "old",
+    "antique",
+    "modern",
+    "historic"
+   ],
+   "correct": 2,
+   "explanation": "Ancient = very old; the opposite is modern."
+  },
+  {
+   "part": "UE",
+   "difficulty": 2,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v09",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct word: \"I can't ___ the noise any longer.\"",
+   "choices": [
+    "stand",
+    "suffer from",
+    "support",
+    "hold on"
+   ],
+   "correct": 0,
+   "explanation": "\"Can't stand\" = can't tolerate."
+  },
+  {
+   "part": "UE",
+   "difficulty": 3,
+   "time": 60,
+   "points": 3,
+   "id": "ro-bac-en-v10",
+   "type": "single",
+   "chapter": "vocabulary",
+   "prompt": "Choose the correct idiom: \"I'm feeling a bit ___ today; I think I'm getting a cold.\"",
+   "choices": [
+    "on cloud nine",
+    "under the weather",
+    "in hot water",
+    "over the moon"
+   ],
+   "correct": 1,
+   "explanation": "\"Under the weather\" = slightly ill; \"over the moon\" = very happy."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-en-v11",
+   "type": "match",
+   "chapter": "vocabulary",
+   "prompt": "Match each phrasal verb with its meaning.",
+   "pairs": [
+    [
+     "give up",
+     "stop trying"
+    ],
+    [
+     "look after",
+     "take care of"
+    ],
+    [
+     "find out",
+     "discover"
+    ],
+    [
+     "turn down",
+     "refuse"
+    ]
+   ],
+   "explanation": "Phrasal verbs are frequent in Use of English tasks."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-en-g11",
+   "type": "order",
+   "chapter": "grammar",
+   "prompt": "Put the words in the correct order to make a question.",
+   "sequence": [
+    "How long",
+    "have you",
+    "been learning",
+    "English?"
+   ],
+   "explanation": "Present perfect continuous question: How long + have + subject + been + -ing."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w1",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "You recently visited a repair café or a similar community event. Write an email (140–180 words) to an English-speaking friend in which you: describe the event; say what you liked most; invite your friend to come with you next time.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Use an informal greeting and closing, three clear paragraphs for the three points, and linking words such as \"first\", \"what I liked most\", \"why don't you…\"."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w2",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an opinion essay (180–220 words) on the topic: \"Towns should switch off some streetlights at night to save energy.\" Give reasons for your opinion and consider the opposite view.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Introduction with your opinion, two body paragraphs (arguments and counterargument), a conclusion; use formal linkers such as \"however\", \"moreover\", \"in conclusion\"."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w3",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an article (160–200 words) for your school magazine with the title \"Is it ever too late to learn?\" Include a personal example and a piece of advice for readers.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Catch the reader's attention with a question or anecdote, use a lively but neutral style, and finish with clear advice."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w4",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write a review (160–200 words) of a book, film or app that helped you learn something new. Describe it, say what was useful and who you would recommend it to.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Reviews describe, evaluate and recommend; use adjectives precisely and give concrete examples."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w5",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write a formal letter (160–200 words) to your town council suggesting one improvement for young people in your area. Explain the problem, describe your idea and say how it would help.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Formal letters use \"Dear Sir or Madam\", a clear purpose in the first paragraph, polite suggestions (\"I would like to suggest…\") and \"Yours faithfully\"."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w6",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Your school is organising an exchange with a school in Ireland. Write an email (140–180 words) to your exchange partner in which you: introduce yourself; describe your town; suggest two things you could do together.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Cover the three content points in separate paragraphs and keep a friendly, informal tone with questions to the reader."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w7",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write an opinion essay (180–220 words): \"Mobile phones should be banned in secondary schools.\" Give your opinion with at least two reasons and one counterargument.",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "State your view in the introduction, support it with examples, present and answer the opposite view, then restate your opinion in the conclusion."
+  },
+  {
+   "part": "W",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "ro-bac-en-w8",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Write a story (160–200 words) that begins with the sentence: \"When the lights suddenly went out, I realised I was not alone in the library.\"",
+   "barem": [
+    {
+     "text": "Task achievement: all content points covered, appropriate length",
+     "points": 6
+    },
+    {
+     "text": "Organisation: paragraphs, linking words, logical order",
+     "points": 4
+    },
+    {
+     "text": "Vocabulary: range and accuracy",
+     "points": 5
+    },
+    {
+     "text": "Grammar: range and accuracy, spelling and punctuation",
+     "points": 5
+    }
+   ],
+   "explanation": "Stories need a clear sequence of events, past tenses (past simple, past continuous, past perfect), descriptive vocabulary and a satisfying ending."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 45,
+   "points": 5,
+   "id": "ro-bac-en-ws1",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which closing is appropriate for a formal letter that begins \"Dear Sir or Madam\"?",
+   "choices": [
+    "Love",
+    "Cheers",
+    "See you soon",
+    "Yours faithfully"
+   ],
+   "correct": 3,
+   "explanation": "\"Dear Sir or Madam\" (name unknown) is followed by \"Yours faithfully\"; \"Yours sincerely\" is used when the name is known."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 45,
+   "points": 5,
+   "id": "ro-bac-en-ws2",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which linking word introduces a contrasting idea?",
+   "choices": [
+    "Moreover",
+    "However",
+    "Furthermore",
+    "In addition"
+   ],
+   "correct": 1,
+   "explanation": "\"However\" signals contrast; the other three add information."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-en-ws3",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence is most suitable for the introduction of an opinion essay?",
+   "choices": [
+    "Lots of love and write back soon.",
+    "Hi! Guess what happened at school today?",
+    "In my view, switching off some streetlights is a sensible way to save energy.",
+    "To sum up, I have explained everything."
+   ],
+   "correct": 2,
+   "explanation": "An opinion essay introduction states the topic and the writer's position clearly in a formal register."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 60,
+   "points": 5,
+   "id": "ro-bac-en-ws4",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which phrase is best for making a polite suggestion in a formal letter?",
+   "choices": [
+    "Gimme a reason to…",
+    "I would like to suggest that…",
+    "Why don't you just…?",
+    "You must do this now."
+   ],
+   "correct": 1,
+   "explanation": "\"I would like to suggest\" is formal and polite; the others are too direct or informal."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-en-ws5",
+   "type": "order",
+   "chapter": "writing",
+   "prompt": "Put the parts of an opinion essay in the correct order.",
+   "sequence": [
+    "Introduction with your opinion",
+    "First argument with an example",
+    "Counterargument and your answer",
+    "Conclusion restating your view"
+   ],
+   "explanation": "A clear structure helps the examiner follow your argument."
+  }
+ ],
+ "version": "930a39a20876ad6afc52f89495b8f02800835532c8b2e6599c48c7278b027f47"
+}
