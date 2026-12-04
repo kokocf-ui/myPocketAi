@@ -1,0 +1,1426 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "10",
+ "version": "09a811050afb78c5e2b7a2351476d2ea12b1b2507028dee61fcbb2c37b0d6549",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016, Lehrplan 2018), Pflichtgegenstand Deutsch, 6. Klasse (10. Schulstufe): Mündliche Kompetenz, Textkompetenz, Schriftliche Kompetenz, Literarische Bildung, Mediale Bildung, Sprachreflexion (Maturatextsorte der 6. Klasse: Kommentar; Zusammenfassung, Erörterung und Leserbrief vertiefen; Empfehlung und offener Brief; Literaturgeschichte vom Mittelalter bis zum Sturm und Drang (Minnesang, Reformation, Humanismus, Barock, Aufklärung, bürgerliches Trauerspiel); Streitgespräch, Spontanrede, rhetorische Mittel; Informationsquellen, Flugblätter, Bilder, Magazine, Werbetexte; Konjunktiv der indirekten Rede, Apostroph, Denotat und Konnotat, Getrennt- und Zusammenschreibung). Kapitelabfolge nach dem approbierten Schulbuch sprachreif 2, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2022), Schulbuchnummer 210201, approbiert mit Bescheid des BMBWF vom 15. Juli 2022 (GZ 2021-0.727.589) für die 6. Klasse der AHS-Oberstufe, Lehrplan 2018; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 6. Klasse AHS-Oberstufe (10. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Liebe – Mittelalter und Minnesang",
+   "keys": [
+    "eu-year-at-medium-10-l01",
+    "eu-year-at-medium-10-l02",
+    "eu-year-at-medium-10-l03",
+    "eu-year-at-medium-10-l04",
+    "eu-year-at-medium-10-l05",
+    "eu-year-at-medium-10-l06"
+   ]
+  },
+  {
+   "title": "Glaube – Reformationszeit",
+   "keys": [
+    "eu-year-at-medium-10-l07",
+    "eu-year-at-medium-10-l08",
+    "eu-year-at-medium-10-l09",
+    "eu-year-at-medium-10-l10",
+    "eu-year-at-medium-10-l11",
+    "eu-year-at-medium-10-l12"
+   ]
+  },
+  {
+   "title": "Humanismus und Medienwandel",
+   "keys": [
+    "eu-year-at-medium-10-l13",
+    "eu-year-at-medium-10-l14",
+    "eu-year-at-medium-10-l15",
+    "eu-year-at-medium-10-l16",
+    "eu-year-at-medium-10-l17",
+    "eu-year-at-medium-10-l18",
+    "eu-year-at-medium-10-l19"
+   ]
+  },
+  {
+   "title": "Barock – Bilder und Vergänglichkeit",
+   "keys": [
+    "eu-year-at-medium-10-l20",
+    "eu-year-at-medium-10-l21",
+    "eu-year-at-medium-10-l22",
+    "eu-year-at-medium-10-l23",
+    "eu-year-at-medium-10-l24",
+    "eu-year-at-medium-10-l25"
+   ]
+  },
+  {
+   "title": "Aufklärung und Theater",
+   "keys": [
+    "eu-year-at-medium-10-l26",
+    "eu-year-at-medium-10-l27",
+    "eu-year-at-medium-10-l28",
+    "eu-year-at-medium-10-l29",
+    "eu-year-at-medium-10-l30",
+    "eu-year-at-medium-10-l31"
+   ]
+  },
+  {
+   "title": "Sturm und Drang – Genies und Rebellen",
+   "keys": [
+    "eu-year-at-medium-10-l32",
+    "eu-year-at-medium-10-l33",
+    "eu-year-at-medium-10-l34",
+    "eu-year-at-medium-10-l35",
+    "eu-year-at-medium-10-l36",
+    "eu-year-at-medium-10-l37"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-10-l01": {
+   "de": {
+    "title": "Ein Streitgespräch nach dem 3-B-Schema führen",
+    "theory": "Im Streitgespräch vertreten zwei Personen gegensätzliche Ansichten zu einem Thema. Überzeugend wird ein Argument durch das 3-B-Schema: Behauptung (These), Begründung (weil …) und Beweis oder Beispiel (Fakten, Erfahrung, Expertenmeinung). Gesprächsregeln bleiben auch im Streit gültig: ausreden lassen, auf das Gesagte eingehen, sachlich bleiben. Schon um 1400 schrieb Johannes von Tepl mit „Der Ackermann aus Böhmen“ ein berühmtes Streitgespräch: Ein Witwer klagt den Tod an, der ihm seine Frau genommen hat.",
+    "sample": "Behauptung: Liebesbeziehungen in der Schulzeit lenken nicht zwingend vom Lernen ab. Begründung: Eine stabile Beziehung kann emotional entlasten. Beispiel: Zwei Verliebte lernen gemeinsam für die Schularbeit und motivieren einander.",
+    "worked": "Ich soll für den Ackermann ein Argument gegen den Tod formulieren. Behauptung: „Du handelst ungerecht.“ Begründung: „Du nimmst junge Menschen, die noch ein ganzes Leben vor sich hätten.“ Beispiel: „Meine Frau war mitten im Leben und Mutter kleiner Kinder.“ So hat das Argument alle drei Teile.",
+    "exercises": [
+     "Bauen Sie ein Argument nach dem 3-B-Schema zum Thema „Liebe im Internet“.",
+     "Ergänzen Sie den fehlenden Beweis: „Online-Dating ist riskant, weil man Profile fälschen kann.“",
+     "Formulieren Sie eine Antwort des Todes an den Ackermann.",
+     "Notieren Sie drei Gesprächsregeln für ein Streitgespräch.",
+     "Führen Sie ein Streitgespräch zu zweit und beobachten Sie die 3-B-Struktur."
+    ],
+    "test": [
+     "Wofür stehen die drei B des Schemas?",
+     "Wie viele Personen führen üblicherweise ein Streitgespräch?",
+     "Wer schrieb „Der Ackermann aus Böhmen“?",
+     "Wen klagt der Ackermann an?",
+     "Welcher Teil des 3-B-Schemas fehlt oft in schwachen Argumenten?"
+    ],
+    "steps": [
+     "Formulieren Sie Ihre Behauptung als klare These.",
+     "Begründen Sie mit „weil“ oder „denn“.",
+     "Stützen Sie die Begründung mit Beweis oder Beispiel.",
+     "Gehen Sie auf das Argument des Gegenübers ein.",
+     "Achtung: Eine Behauptung ohne Begründung und Beispiel ist nur eine Meinung, kein Argument."
+    ],
+    "answers": [
+     "Behauptung, Begründung, Beweis/Beispiel.",
+     "Zwei.",
+     "Johannes von Tepl.",
+     "Den Tod.",
+     "Der Beweis oder das Beispiel."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l02": {
+   "de": {
+    "title": "Informative Textsorten unterscheiden und Text mit Bild verbinden",
+    "theory": "Informative Textsorten vermitteln Wissen sachlich: Meldung und Bericht (Ereignisse), Beschreibung (Gegenstände, Vorgänge), Lexikonartikel (Begriffe), Protokoll (Verlauf und Ergebnisse von Sitzungen), Infotext und Sachbuchkapitel. Viele Texte verbinden Wort und Bild. Bilder können illustrieren (zeigen, was im Text steht), informieren (zusätzliche Inhalte, z. B. Infografik) oder emotionalisieren (Stimmung erzeugen). Bildunterschriften erklären, was zu sehen ist, und nennen die Quelle.",
+    "sample": "Bildunterschrift (eigenes Beispiel): „Eine Seite aus einer mittelalterlichen Liederhandschrift: Der Dichter ist als Ritter mit Wappen dargestellt. Foto: Universitätsbibliothek (Beispielangabe)“",
+    "worked": "Zu einem Bericht über einen Mittelalter-Markt soll ich ein Bild auswählen. Ein Foto von lachenden Besuchern emotionalisiert, eine Karte mit den Standorten informiert. Weil der Bericht vor allem über Anreise und Programm informieren soll, wähle ich die Karte und ergänze eine erklärende Bildunterschrift.",
+    "exercises": [
+     "Ordnen Sie zu: Protokoll, Lexikonartikel, Meldung, Vorgangsbeschreibung.",
+     "Schreiben Sie eine Bildunterschrift zu einem Foto Ihrer Schule.",
+     "Bestimmen Sie die Funktion eines Bildes in einem Zeitungsartikel.",
+     "Gestalten Sie einen kurzen Infotext mit passendem Bild zum Minnesang.",
+     "Vergleichen Sie einen Lexikonartikel mit einem Bericht."
+    ],
+    "test": [
+     "Was ist das Ziel informativer Textsorten?",
+     "Was hält ein Protokoll fest?",
+     "Welche drei Funktionen können Bilder in Texten haben?",
+     "Was gehört in eine Bildunterschrift?",
+     "Welche Funktion hat eine Infografik meist?"
+    ],
+    "steps": [
+     "Bestimmen Sie Zweck und Leserschaft des Textes.",
+     "Ordnen Sie die Textsorte zu.",
+     "Prüfen Sie, welche Funktion das Bild erfüllt.",
+     "Formulieren Sie eine Bildunterschrift mit Quelle.",
+     "Achtung: Ein emotionales Bild kann einen sachlichen Text in eine bestimmte Richtung lenken."
+    ],
+    "answers": [
+     "Wissen sachlich zu vermitteln.",
+     "Verlauf und Ergebnisse einer Sitzung.",
+     "Illustrieren, informieren, emotionalisieren.",
+     "Was zu sehen ist und die Quelle.",
+     "Sie informiert und ergänzt den Text."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l03": {
+   "de": {
+    "title": "Verschiedene Formen der Zusammenfassung schreiben",
+    "theory": "Je nach Zweck gibt es verschiedene Formen der Zusammenfassung: die Maturatextsorte Zusammenfassung (vollständige Kernaussagen, Basissatz), das Exzerpt (Auszug zu einer bestimmten Fragestellung, oft mit Seitenangaben), das Abstract (sehr knappe Übersicht vor wissenschaftlichen Arbeiten) und die aspektgeleitete Zusammenfassung (nur die Informationen, die ein Arbeitsauftrag verlangt). Gemeinsam ist allen: eigene Worte, Verkürzung, Sachlichkeit, Wiedergabe fremder Aussagen im Konjunktiv.",
+    "sample": "Aspektgeleiteter Auftrag (eigenes Beispiel): „Fassen Sie zusammen, welche Gründe die Autorin für das Interesse Jugendlicher an Liebesromanen nennt.“ → nur diese Gründe, nicht der gesamte Artikel.",
+    "worked": "Ich soll ein Exzerpt für mein Referat über Minnesang anlegen. Ich notiere nur Stellen zur Frage „Welche Rolle spielt die Dame?“, schreibe sie in eigenen Worten mit Seitenangabe auf und markiere ein wörtliches Zitat mit Anführungszeichen. So kann ich später korrekt zitieren.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Exzerpt und Abstract.",
+     "Schreiben Sie ein Abstract (höchstens 60 Wörter) zu einem Sachtext.",
+     "Verfassen Sie eine aspektgeleitete Zusammenfassung zu einer vorgegebenen Frage.",
+     "Legen Sie ein Exzerpt mit Seitenangaben an.",
+     "Vergleichen Sie zwei Zusammenfassungen desselben Textes nach Vollständigkeit."
+    ],
+    "test": [
+     "Was ist ein Exzerpt?",
+     "Wo steht ein Abstract?",
+     "Was verlangt eine aspektgeleitete Zusammenfassung?",
+     "Was haben alle Formen der Zusammenfassung gemeinsam?",
+     "Warum notiert man im Exzerpt Seitenangaben?"
+    ],
+    "steps": [
+     "Klären Sie den Zweck der Zusammenfassung.",
+     "Wählen Sie die passende Form.",
+     "Markieren Sie nur die relevanten Informationen.",
+     "Formulieren Sie verkürzt in eigenen Worten.",
+     "Achtung: Bei einer aspektgeleiteten Zusammenfassung kostet Überflüssiges Platz und verfehlt den Auftrag."
+    ],
+    "answers": [
+     "Ein Auszug zu einer bestimmten Fragestellung.",
+     "Vor wissenschaftlichen Arbeiten.",
+     "Nur die Informationen, die der Arbeitsauftrag verlangt.",
+     "Eigene Worte, Verkürzung, Sachlichkeit.",
+     "Um später korrekt zitieren zu können."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l04": {
+   "de": {
+    "title": "Mittelalterliche Lyrik und Minnesang verstehen",
+    "theory": "Der Minnesang (ca. 1150–1300) ist höfische Liebeslyrik in mittelhochdeutscher Sprache, vorgetragen an Fürstenhöfen. In der hohen Minne verehrt ein Ritter eine adelige, unerreichbare Dame (frouwe); die Liebe bleibt unerfüllt und läutert ihn. Die niedere Minne besingt erfüllte Liebe, oft zu einem Mädchen nicht adeligen Standes (Walther von der Vogelweide, „Under der linden“). Frühe Minnesänger aus dem Donauraum wie Dietmar von Aist gehören zum österreichischen Minnesang. Später dichtete Oswald von Wolkenstein (um 1377–1445) sehr persönliche Lieder.",
+    "sample": "Hohe Minne in eigenen Worten: Ich diene dir, Herrin, und erwarte keinen Lohn – dein Gruß allein macht mich zu einem besseren Menschen.",
+    "worked": "Ich soll bestimmen, ob ein Lied hohe oder niedere Minne zeigt. Das lyrische Ich erzählt von einem Treffen unter einer Linde, Blumen sind zerdrückt, die Liebe wurde erfüllt. Die Frau spricht selbst und ist kein unerreichbares Ideal. Es handelt sich um niedere Minne.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen hoher und niederer Minne.",
+     "Übertragen Sie die Grundidee der hohen Minne in einen heutigen Songtext.",
+     "Recherchieren Sie die Herkunft der Carmina Burana.",
+     "Nennen Sie zwei Minnesänger aus dem österreichischen Raum.",
+     "Vergleichen Sie ein Minnelied mit einem aktuellen Liebeslied."
+    ],
+    "test": [
+     "In welchem Zeitraum blühte der Minnesang?",
+     "Wen verehrt der Ritter in der hohen Minne?",
+     "Bleibt die hohe Minne erfüllt oder unerfüllt?",
+     "Welches Lied von Walther von der Vogelweide zeigt niedere Minne?",
+     "Wann lebte Oswald von Wolkenstein?"
+    ],
+    "steps": [
+     "Bestimmen Sie Sprecher und angesprochene Person.",
+     "Prüfen Sie den Stand der Frau.",
+     "Prüfen Sie, ob die Liebe erfüllt wird.",
+     "Ordnen Sie hohe oder niedere Minne zu.",
+     "Achtung: Minnesang ist Kunst nach festen Regeln, keine private Liebeserklärung."
+    ],
+    "answers": [
+     "Etwa 1150 bis 1300.",
+     "Eine adelige, unerreichbare Dame.",
+     "Unerfüllt.",
+     "„Under der linden“.",
+     "Etwa 1377 bis 1445."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l05": {
+   "de": {
+    "title": "Informationsquellen kritisch prüfen: Falschmeldungen erkennen",
+    "theory": "Falschmeldungen (Fake News) verbreiten sich schnell, weil sie Gefühle ansprechen. Prüfstrategien: Quellenangabe und Impressum suchen, Datum prüfen, Bilder per Rückwärtssuche überprüfen, die Meldung in mehreren seriösen Medien suchen (lateral lesen: den Tab wechseln und über die Quelle recherchieren), Faktencheck-Seiten nutzen. Auch Satire kann missverstanden werden. Bevor Sie etwas teilen, fragen Sie: Wer sagt das, woher weiß er das, wer bestätigt es?",
+    "sample": "Erfundene Schlagzeile: „Schulen schaffen ab Herbst alle Schularbeiten ab!“ – Prüfung: keine Quelle, kein Datum, keine Bestätigung durch seriöse Medien oder das Ministerium → nicht teilen.",
+    "worked": "Ein Foto zeigt angeblich überflutete Straßen in Wien von gestern. Ich mache eine Bildrückwärtssuche: Das Foto erschien schon vor acht Jahren und stammt aus einer anderen Stadt. Die Meldung ist irreführend, obwohl das Foto echt ist.",
+    "exercises": [
+     "Nennen Sie vier Prüfstrategien für Online-Meldungen.",
+     "Was bedeutet lateral lesen?",
+     "Prüfen Sie eine virale Meldung mit einer Faktencheck-Seite.",
+     "Erklären Sie, wie ein echtes Foto zu einer Falschmeldung werden kann.",
+     "Gestalten Sie ein Plakat „Erst prüfen, dann teilen“."
+    ],
+    "test": [
+     "Warum verbreiten sich Falschmeldungen in sozialen Netzwerken besonders schnell?",
+     "Wozu dient eine Bildrückwärtssuche?",
+     "Welche drei Fragen stellen Sie vor dem Teilen?",
+     "Warum war die Hochwasser-Meldung irreführend?",
+     "Kann Satire zu Falschmeldungen führen?"
+    ],
+    "steps": [
+     "Suchen Sie Quelle, Impressum und Datum.",
+     "Recherchieren Sie die Quelle in einem neuen Tab.",
+     "Prüfen Sie Bilder mit der Rückwärtssuche.",
+     "Suchen Sie Bestätigung in seriösen Medien.",
+     "Achtung: Viele Likes und Shares sind kein Beweis für Wahrheit."
+    ],
+    "answers": [
+     "Weil sie starke Gefühle ansprechen und rasch geteilt werden.",
+     "Um herauszufinden, wo und wann ein Bild zuerst erschien.",
+     "Wer sagt das, woher weiß er das, wer bestätigt es?",
+     "Weil das Foto alt war und aus einer anderen Stadt stammte.",
+     "Ja, wenn sie nicht als Satire erkannt wird."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l06": {
+   "de": {
+    "title": "Konjunktiv in der indirekten Rede und verantwortungsvoller Umgang mit Sprache",
+    "theory": "In der indirekten Rede steht der Konjunktiv I (er sage, sie habe, sie seien). Ist der Konjunktiv I gleich dem Indikativ, weicht man auf den Konjunktiv II aus (sie haben → sie hätten), ist auch dieser undeutlich, auf die würde-Form (sie würden kommen). Wer fremde Aussagen korrekt wiedergibt, handelt sprachlich verantwortungsvoll: Man unterstellt nichts, kennzeichnet Meinungen als solche und verzichtet auf abwertende Sprache und Hassrede, online wie offline.",
+    "sample": "Direkt: Die Schülerinnen sagen: „Wir haben keine Zeit.“ Indirekt: Die Schülerinnen sagen, sie hätten keine Zeit (Konjunktiv I „haben“ wäre gleich dem Indikativ).",
+    "worked": "Satz: „Der Politiker behauptet, er hat nichts gewusst.“ Mit Indikativ klingt es, als wäre die Aussage eine Tatsache. Korrekt: „Der Politiker behauptet, er habe nichts gewusst.“ So bleibt deutlich, dass es seine Aussage ist.",
+    "exercises": [
+     "Setzen Sie in die indirekte Rede: Sie sagt: „Ich komme morgen.“",
+     "Bilden Sie die Ersatzform: Sie sagen: „Wir gehen ins Kino.“",
+     "Erklären Sie, warum der Konjunktiv vor Unterstellungen schützt.",
+     "Formulieren Sie einen abwertenden Kommentar sachlich um.",
+     "Sammeln Sie Regeln für respektvolle Kommunikation im Netz."
+    ],
+    "test": [
+     "Welcher Konjunktiv ist der Normalfall in der indirekten Rede?",
+     "Wann verwendet man den Konjunktiv II als Ersatz?",
+     "Wie lautet „wir haben“ in der indirekten Rede?",
+     "Was ist Hassrede?",
+     "Warum ist „er hat nichts gewusst“ in der Wiedergabe problematisch?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Person und bilden Sie den Konjunktiv I.",
+     "Prüfen Sie, ob er sich vom Indikativ unterscheidet.",
+     "Weichen Sie bei Gleichheit auf den Konjunktiv II aus.",
+     "Verwenden Sie die würde-Form nur als letzte Möglichkeit.",
+     "Achtung: Die würde-Form ist in der Standardsprache nur als Ersatz erlaubt, nicht als Regel."
+    ],
+    "answers": [
+     "Der Konjunktiv I (z. B. er sage, sie habe).",
+     "Wenn der Konjunktiv I gleich dem Indikativ ist.",
+     "wir hätten.",
+     "Abwertende, beleidigende oder hetzende Sprache gegen Personen oder Gruppen.",
+     "Weil der Indikativ die Aussage wie eine Tatsache erscheinen lässt."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l07": {
+   "de": {
+    "title": "Rhetorische Stilmittel erkennen und deuten",
+    "theory": "Rhetorische Stilmittel verstärken die Wirkung von Texten. Wichtige Mittel: Anapher (Wiederholung am Satzanfang), Alliteration (gleicher Anlaut), Klimax (Steigerung), Antithese (Gegensatz), Parallelismus (gleicher Satzbau), rhetorische Frage (Frage ohne erwartete Antwort), Metapher (bildhafter Vergleich ohne „wie“), Hyperbel (Übertreibung), Personifikation (Vermenschlichung), Ironie (Gegenteil des Gesagten). In der Analyse nennen Sie Mittel, Beleg und Wirkung.",
+    "sample": "Anapher und Klimax (eigenes Beispiel): „Wir wollen Freiheit. Wir wollen Gerechtigkeit. Wir wollen eine Zukunft!“ Antithese: „Die Herren feiern, die Bauern hungern.“",
+    "worked": "Ich analysiere den Satz „Ist es gerecht, dass wenige alles besitzen?“ Es ist eine rhetorische Frage. Beleg: Sie erwartet keine Antwort, die Antwort „nein“ ist mitgemeint. Wirkung: Das Publikum soll zustimmen, ohne dass der Redner es ausdrücklich fordert.",
+    "exercises": [
+     "Bestimmen Sie: „Veni, vidi, vici.“",
+     "Finden Sie ein Beispiel für eine Hyperbel aus der Werbung.",
+     "Formulieren Sie eine Antithese zum Thema Reichtum.",
+     "Analysieren Sie drei Stilmittel in einer politischen Rede nach Mittel – Beleg – Wirkung.",
+     "Schreiben Sie einen Appell mit Anapher und rhetorischer Frage."
+    ],
+    "test": [
+     "Was ist eine Anapher?",
+     "Was ist eine Klimax?",
+     "Wie unterscheidet sich die Metapher vom Vergleich?",
+     "Was kennzeichnet eine rhetorische Frage in einer politischen Rede?",
+     "Welche drei Schritte gehören zur Analyse eines Stilmittels?"
+    ],
+    "steps": [
+     "Lesen Sie den Text laut.",
+     "Markieren Sie Wiederholungen, Bilder und Gegensätze.",
+     "Benennen Sie das Stilmittel.",
+     "Belegen Sie es mit einem Zitat.",
+     "Beschreiben Sie die Wirkung auf das Publikum.",
+     "Achtung: Ein Stilmittel nur zu benennen reicht nicht – entscheidend ist die Wirkung."
+    ],
+    "answers": [
+     "Die Wiederholung eines Wortes am Satzanfang.",
+     "Eine Steigerung.",
+     "Die Metapher kommt ohne „wie“ aus.",
+     "Eine Frage, auf die keine Antwort erwartet wird.",
+     "Mittel, Beleg, Wirkung."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l08": {
+   "de": {
+    "title": "Appellative Strategien in politischen Flugblättern erkennen",
+    "theory": "Appellative Texte wollen Menschen zu einer Haltung oder Handlung bewegen. Strategien: Emotionalisierung (Angst, Wut, Hoffnung), Feindbilder und Schwarz-Weiß-Denken, Wir-Gefühl, Berufung auf Autoritäten, Wiederholungen, einfache Parolen, Imperative. Schon in der Reformationszeit nutzten beide Seiten Flugblätter mit Holzschnitten, um für ihre Glaubensposition zu werben. Kritisches Lesen bedeutet: Strategie erkennen, Wirkung benennen und Behauptungen prüfen.",
+    "sample": "Parole (erfunden): „Sie nehmen euch alles – wir geben es euch zurück!“ Strategien: Feindbild (sie), Wir-Gefühl (wir), Emotionalisierung (Angst vor Verlust), Versprechen.",
+    "worked": "Ein Flugblatt aus der Reformationszeit zeigt den Papst als Ungeheuer und Luther als Licht. Ich erkenne: Feindbild und Schwarz-Weiß-Denken, das Bild ersetzt Argumente. Wirkung: Leseunkundige verstehen die Botschaft sofort. Ich vergleiche mit heutigen Memes, die genauso funktionieren.",
+    "exercises": [
+     "Nennen Sie fünf appellative Strategien.",
+     "Analysieren Sie ein Wahlplakat auf Feindbilder und Wir-Gefühl.",
+     "Wandeln Sie eine Parole in ein sachliches Argument um.",
+     "Vergleichen Sie ein Reformationsflugblatt mit einem heutigen Meme.",
+     "Gestalten Sie ein Flugblatt für eine Schulaktion ohne manipulative Mittel."
+    ],
+    "test": [
+     "Was wollen appellative Texte?",
+     "Was ist ein Feindbild?",
+     "Warum enthielten Reformationsflugblätter viele Bilder?",
+     "Welche Strategie steckt im Wort „wir“?",
+     "Was gehört zum kritischen Lesen appellativer Texte?"
+    ],
+    "steps": [
+     "Bestimmen Sie Absender und Zielgruppe.",
+     "Suchen Sie emotionale Wörter und Bilder.",
+     "Benennen Sie die Strategien.",
+     "Prüfen Sie, ob Behauptungen belegt sind.",
+     "Achtung: Manipulation erkennt man oft daran, dass Gefühle Argumente ersetzen."
+    ],
+    "answers": [
+     "Menschen zu einer Haltung oder Handlung bewegen.",
+     "Ein abwertendes Bild einer Gruppe als Gegner.",
+     "Weil viele Menschen nicht lesen konnten.",
+     "Wir-Gefühl.",
+     "Strategie erkennen, Wirkung benennen, Behauptungen prüfen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l09": {
+   "de": {
+    "title": "Eine Erörterung linear und dialektisch aufbauen",
+    "theory": "Für die Erörterung gibt es zwei Grundmuster. Lineare (steigernde) Erörterung: Argumente für eine Position werden vom schwächsten zum stärksten angeordnet. Dialektische (Pro-Kontra-)Erörterung: Argumente beider Seiten werden abgewogen, entweder im Block (erst alle Pro, dann alle Kontra) oder im Wechsel (Pro und Kontra je Aspekt). Die stärkere Seite steht zuletzt und führt zum Schluss. Überleitungen wie „Dem steht entgegen …“ machen den Aufbau sichtbar.",
+    "sample": "Thema (eigenes Beispiel): Sollen religiöse Feiertage für alle Schülerinnen und Schüler schulfrei sein? Blockaufbau: drei Pro-Argumente, Überleitung, drei Kontra-Argumente, Abwägung, Fazit.",
+    "worked": "Ich habe mein stärkstes Argument an den Anfang gestellt, danach folgen schwächere. Dadurch verliert der Text an Überzeugungskraft. Ich ordne steigernd: zuerst das organisatorische Argument, zuletzt das Argument der Gleichbehandlung aller Religionen.",
+    "exercises": [
+     "Ordnen Sie drei Argumente steigernd an.",
+     "Schreiben Sie eine Überleitung von Pro zu Kontra.",
+     "Gliedern Sie eine dialektische Erörterung im Wechselaufbau.",
+     "Erklären Sie, warum die stärkere Seite am Ende steht.",
+     "Verfassen Sie den Hauptteil einer dialektischen Erörterung."
+    ],
+    "test": [
+     "Was ist eine lineare Erörterung?",
+     "Was ist eine dialektische Erörterung?",
+     "Welche zwei Formen des dialektischen Aufbaus gibt es?",
+     "Wo steht das stärkste Argument?",
+     "Wozu dienen Überleitungen?"
+    ],
+    "steps": [
+     "Klären Sie, ob eine Position oder eine Abwägung verlangt ist.",
+     "Wählen Sie linear oder dialektisch.",
+     "Gewichten Sie die Argumente.",
+     "Ordnen Sie steigernd und verbinden Sie mit Überleitungen.",
+     "Achtung: Im Schluss darf kein neues Argument auftauchen, nur das Fazit."
+    ],
+    "answers": [
+     "Eine Erörterung, die Argumente für eine Position steigernd anordnet.",
+     "Eine Erörterung, die Pro und Kontra abwägt.",
+     "Blockaufbau und Wechselaufbau.",
+     "Am Ende.",
+     "Sie machen den Aufbau sichtbar und verbinden die Teile."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l10": {
+   "de": {
+    "title": "Texte der Reformationszeit und ihre Entstehung kennen",
+    "theory": "Die Reformation begann 1517 mit Martin Luthers 95 Thesen gegen den Ablasshandel. Luther übersetzte auf der Wartburg das Neue Testament ins Deutsche (1522) und wollte dabei „dem Volk aufs Maul schauen“, also verständlich schreiben. Seine Bibelübersetzung förderte eine gemeinsame deutsche Schriftsprache. In der Schrift „Von der Freiheit eines Christenmenschen“ (1520) betont er die innere Freiheit des Glaubens. Der Buchdruck machte die rasche Verbreitung möglich.",
+    "sample": "Zeitleiste (eigene Zusammenstellung): 1517 95 Thesen – 1520 Freiheitsschrift – 1521 Reichstag zu Worms – 1522 Neues Testament auf Deutsch – 1534 vollständige Bibel.",
+    "worked": "Ich soll erklären, warum Luthers Bibel sprachgeschichtlich wichtig ist. Vorher gab es viele Mundarten und Latein als Gelehrtensprache. Luther wählte eine verständliche Sprache, die über Regionen hinweg gelesen wurde, und der Buchdruck verbreitete sie massenhaft. So wurde sie zu einer Grundlage des Neuhochdeutschen.",
+    "exercises": [
+     "Erstellen Sie eine Zeitleiste der Reformation.",
+     "Was meinte Luther mit „dem Volk aufs Maul schauen“?",
+     "Erklären Sie die Rolle des Buchdrucks für die Reformation.",
+     "Fassen Sie die Grundidee der Freiheitsschrift zusammen.",
+     "Recherchieren Sie die Folgen der Reformation in Österreich (Gegenreformation)."
+    ],
+    "test": [
+     "Wann veröffentlichte Luther seine 95 Thesen?",
+     "Wogegen richteten sich die Thesen?",
+     "Wo übersetzte Luther das Neue Testament?",
+     "Warum ist Luthers Bibel für die deutsche Sprache bedeutsam?",
+     "Welche Erfindung half bei der Verbreitung?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text zeitlich ein.",
+     "Klären Sie den historischen Anlass.",
+     "Untersuchen Sie Sprache und Adressaten.",
+     "Beschreiben Sie die Wirkung damals und heute.",
+     "Achtung: Luther schuf die deutsche Schriftsprache nicht allein, er beeinflusste sie aber stark."
+    ],
+    "answers": [
+     "1517.",
+     "Gegen den Ablasshandel.",
+     "Auf der Wartburg.",
+     "Sie förderte eine gemeinsame, verständliche Schriftsprache.",
+     "Der Buchdruck."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l11": {
+   "de": {
+    "title": "Flugblätter und Volksbücher als frühe Massenmedien analysieren",
+    "theory": "Flugblätter (einseitig, mit Holzschnitt) und Flugschriften (mehrseitig) waren im 16. Jahrhundert die ersten Massenmedien: billig, schnell gedruckt, mit Bildern auch für Leseunkundige verständlich. Sie berichteten über Sensationen (Himmelserscheinungen, Wundergeburten) oder warben für Glaubenspositionen – ähnlich wie Werbetexte. Volksbücher wie die „Historia von D. Johann Fausten“ (1587, gedruckt von Johann Spies in Frankfurt am Main) erzählten unterhaltsam und belehrend zugleich.",
+    "sample": "Vergleich (eigenes Beispiel): Flugblatt 1550 – große Schlagzeile, Holzschnitt, kurze Erklärung, Moral. Social-Media-Post heute – großes Bild, kurzer Text, Emoji, Aufforderung zum Teilen.",
+    "worked": "Ich soll begründen, warum man Flugblätter als frühe Werbetexte bezeichnen kann. Sie wollen Aufmerksamkeit erregen (Bild, Schlagzeile), Interesse wecken (Sensation) und eine Haltung erzeugen (Glaubensposition). Damit folgen sie Grundmustern, die heute in der Werbung genutzt werden.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Flugblatt und Flugschrift.",
+     "Nennen Sie drei Gründe, warum Flugblätter erfolgreich waren.",
+     "Vergleichen Sie ein historisches Flugblatt mit einem Social-Media-Post.",
+     "Fassen Sie zusammen, worum es im Faust-Volksbuch geht.",
+     "Gestalten Sie ein Flugblatt im Stil des 16. Jahrhunderts zu einem heutigen Ereignis."
+    ],
+    "test": [
+     "Was ist ein Flugblatt?",
+     "Warum gelten Flugblätter als frühe Massenmedien?",
+     "Worüber berichteten sie oft?",
+     "Wann erschien die „Historia von D. Johann Fausten“?",
+     "Was verbindet Flugblätter mit Werbetexten?"
+    ],
+    "steps": [
+     "Beschreiben Sie Bild und Text des Flugblatts.",
+     "Bestimmen Sie Absicht und Zielgruppe.",
+     "Benennen Sie werbende Mittel.",
+     "Vergleichen Sie mit heutigen Medien.",
+     "Achtung: Flugblätter berichteten nicht neutral – sie wollten beeinflussen."
+    ],
+    "answers": [
+     "Ein einseitiger Druck, meist mit Holzschnitt.",
+     "Weil sie billig, schnell und für viele verständlich waren.",
+     "Über Sensationen oder Glaubensfragen.",
+     "1587.",
+     "Sie wollen Aufmerksamkeit erregen und Haltungen erzeugen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l12": {
+   "de": {
+    "title": "Den Apostroph richtig setzen",
+    "theory": "Der Apostroph (Auslassungszeichen) zeigt, dass Buchstaben weggelassen wurden: Wie geht’s?, Ich hab’s gesehen, ’s ist spät. Pflicht ist er beim Genitiv von Namen, die auf einen s-Laut enden (s, ss, ß, x, z, tz, ce): Hans’ Buch, Max’ Rad, Grass’ Romane. Kein Apostroph steht normalerweise vor dem Genitiv-s (Annas Heft, Österreichs Seen) und nie beim Plural (die Autos, nicht Auto’s). Bei „gibt’s, geht’s“ ist der Apostroph üblich, aber nicht zwingend.",
+    "sample": "Richtig: Fritz’ Geburtstag, Lukas’ Idee, Wie war’s? Falsch: Anna’s Café (Standard: Annas Café), Pizza’s (richtig: Pizzas oder Pizzen).",
+    "worked": "Auf einem Schild steht „Kebap’s und Pizza’s“. Beides sind Plurale, und Plurale bekommen keinen Apostroph. Richtig: „Kebaps und Pizzas“. Der sogenannte Deppenapostroph gilt als Fehler.",
+    "exercises": [
+     "Setzen Sie den Apostroph, wo nötig: Thomas Fahrrad, Annas Buch, Felix Hund.",
+     "Verbessern Sie: Die CD’s liegen im Auto.",
+     "Schreiben Sie mit Auslassung: Wie geht es dir? Ich habe es gewusst.",
+     "Erklären Sie, warum „Max’ Rad“ einen Apostroph braucht.",
+     "Suchen Sie auf Schildern in Ihrer Umgebung falsche Apostrophe."
+    ],
+    "test": [
+     "Wofür steht der Apostroph grundsätzlich?",
+     "Wann ist der Apostroph beim Genitiv Pflicht?",
+     "Bekommt der Plural einen Apostroph?",
+     "Wie schreibt man den Genitiv von „Anna“ standardsprachlich?",
+     "Wie schreibt man den Genitiv von „Hans“?"
+    ],
+    "steps": [
+     "Prüfen Sie, ob Buchstaben ausgelassen wurden.",
+     "Prüfen Sie beim Genitiv die Endung des Namens.",
+     "Setzen Sie bei s-Lauten den Apostroph statt des Genitiv-s.",
+     "Achtung: Pluralformen wie Autos, Pizzas oder CDs stehen immer ohne Apostroph."
+    ],
+    "answers": [
+     "Für ausgelassene Buchstaben.",
+     "Bei Namen, die auf einen s-Laut enden.",
+     "Nein.",
+     "Annas.",
+     "Hans’."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l13": {
+   "de": {
+    "title": "Feedback zu einer Erörterung nach Beurteilungskriterien geben",
+    "theory": "Schriftliche Arbeiten werden nach vier Kriterien beurteilt: Inhalt (Aufgabenerfüllung, Argumente, Belege), Textstruktur (Aufbau, Absätze, Leserführung), Stil und Ausdruck (Wortschatz, Satzbau, Sprachebene) und normative Sprachrichtigkeit (Rechtschreibung, Grammatik, Zeichensetzung). Peer-Feedback nach diesen Kriterien hilft beim Überarbeiten. Gutes Feedback ist konkret, begründet und verweist auf Textstellen.",
+    "sample": "Feedback (eigenes Beispiel): „Inhalt: Alle drei Arbeitsaufträge sind bearbeitet. Struktur: Der zweite Absatz enthält zwei Argumente – teile ihn. Stil: ‚extrem‘ kommt viermal vor, variiere. Sprachrichtigkeit: dass/das in Zeile 12 prüfen.“",
+    "worked": "Ich lese die Erörterung einer Mitschülerin und notiere „passt eh“. Das hilft ihr nicht. Ich gehe die vier Kriterien durch und finde: Der Schluss bringt ein neues Argument. Ich schreibe: „Struktur: Das Argument im Schluss gehört in den Hauptteil; der Schluss soll nur dein Fazit enthalten.“",
+    "exercises": [
+     "Nennen Sie die vier Beurteilungskriterien.",
+     "Geben Sie zu einer Beispiel-Erörterung je eine Rückmeldung pro Kriterium.",
+     "Formulieren Sie „Das ist schlecht“ in ein konkretes Feedback um.",
+     "Erstellen Sie eine Checkliste für die Überarbeitung.",
+     "Überarbeiten Sie Ihre eigene Erörterung nach erhaltenem Feedback."
+    ],
+    "test": [
+     "Welche vier Kriterien werden bei schriftlichen Arbeiten beurteilt?",
+     "Was gehört zum Kriterium Inhalt?",
+     "Was gehört zur Textstruktur?",
+     "Wie sollte Peer-Feedback sein?",
+     "Was war im Beispiel das Problem im Schluss?"
+    ],
+    "steps": [
+     "Lesen Sie den Text einmal ganz.",
+     "Gehen Sie die vier Kriterien nacheinander durch.",
+     "Notieren Sie konkrete Textstellen.",
+     "Formulieren Sie Stärken und Verbesserungsvorschläge.",
+     "Achtung: Feedback bewertet den Text, nicht die Person."
+    ],
+    "answers": [
+     "Inhalt, Textstruktur, Stil und Ausdruck, normative Sprachrichtigkeit.",
+     "Aufgabenerfüllung, Argumente, Belege.",
+     "Aufbau, Absätze, Leserführung.",
+     "Konkret, begründet, mit Textstellen.",
+     "Er enthielt ein neues Argument."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l14": {
+   "de": {
+    "title": "Literaturtheorie und Literaturgeschichte kennenlernen",
+    "theory": "Literaturgeschichte ordnet Texte in Epochen: Zeitabschnitte mit gemeinsamen Themen, Weltbildern und Formen (z. B. Mittelalter, Barock, Aufklärung). Epochengrenzen sind Hilfskonstruktionen, Übergänge sind fließend. Literaturtheorie fragt, was Literatur ist (enger und weiter Literaturbegriff), wer den Kanon (die als wichtig geltenden Werke) bestimmt und wie man Texte deutet: textimmanent (nur der Text), biografisch (Leben des Autors), historisch-gesellschaftlich (Zeitumstände).",
+    "sample": "Ein Gedicht über Vergänglichkeit wird einmal textimmanent (Bilder, Form) und einmal historisch (Dreißigjähriger Krieg als Hintergrund) gedeutet – beide Zugänge ergänzen einander.",
+    "worked": "Ich soll entscheiden, ob ein Songtext Literatur ist. Nach dem engen Literaturbegriff zählen nur künstlerisch anerkannte Texte, nach dem weiten alle schriftlichen Texte. Seit Bob Dylan 2016 den Literaturnobelpreis erhielt, wird auch Songlyrik ernsthaft als Literatur diskutiert.",
+    "exercises": [
+     "Erklären Sie den Begriff Epoche.",
+     "Warum sind Epochengrenzen fließend?",
+     "Unterscheiden Sie engen und weiten Literaturbegriff.",
+     "Deuten Sie ein kurzes Gedicht textimmanent und biografisch.",
+     "Diskutieren Sie, welches Buch Ihrer Meinung nach in den Kanon gehört."
+    ],
+    "test": [
+     "Was ist eine literarische Epoche?",
+     "Was ist der Kanon?",
+     "Was bedeutet textimmanente Deutung?",
+     "Was berücksichtigt die biografische Deutung?",
+     "Welcher Musiker erhielt 2016 den Literaturnobelpreis?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text zeitlich ein.",
+     "Wählen Sie einen Deutungsansatz.",
+     "Belegen Sie Ihre Deutung am Text.",
+     "Ergänzen Sie andere Ansätze.",
+     "Achtung: Ein Text kann Merkmale mehrerer Epochen haben – Epochen sind keine Schubladen."
+    ],
+    "answers": [
+     "Ein Zeitabschnitt mit gemeinsamen Themen, Weltbildern und Formen.",
+     "Die Werke, die als besonders wichtig gelten.",
+     "Eine Deutung nur aus dem Text selbst.",
+     "Das Leben der Autorin oder des Autors.",
+     "Bob Dylan."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l15": {
+   "de": {
+    "title": "Einen Kommentar planen",
+    "theory": "Der Kommentar ist die Maturatextsorte der 6. Klasse: ein meinungsbetonter Text, in dem Sie zu einem aktuellen Thema (oft auf Basis eines Ausgangstextes) pointiert Stellung beziehen. Planung: Ausgangstext lesen, Arbeitsaufträge klären, eigene Position festlegen, Argumente sammeln und gewichten, Gegenargumente einplanen, eine prägnante Überschrift und einen fesselnden Einstieg überlegen. Anders als die Erörterung darf der Kommentar zuspitzen und von Anfang an klar Partei ergreifen.",
+    "sample": "Planungsskizze (eigenes Beispiel): Thema „Handyfreie Pausen“ – Position: dafür – Argumente: Bewegung, echte Gespräche, Konzentration – Gegenargument: Erreichbarkeit – Einstieg: Szene aus einem stillen Pausenhof voller Bildschirme.",
+    "worked": "Ich plane einen Kommentar, kann mich aber nicht entscheiden und will „beide Seiten gleich gut“ darstellen. Das wäre eher eine Erörterung. Für den Kommentar lege ich mich fest und nutze das Gegenargument nur, um es zu entkräften.",
+    "exercises": [
+     "Formulieren Sie eine klare Position zu einem aktuellen Schulthema.",
+     "Sammeln und gewichten Sie drei Argumente.",
+     "Planen Sie, wie Sie ein Gegenargument entkräften.",
+     "Entwerfen Sie drei mögliche Überschriften.",
+     "Erstellen Sie eine vollständige Planungsskizze für einen Kommentar."
+    ],
+    "test": [
+     "In welcher Klasse wird der Kommentar als Maturatextsorte eingeführt?",
+     "Was ist ein Kommentar im Sinne der Maturatextsorte?",
+     "Wie unterscheidet er sich von der Erörterung?",
+     "Wozu planen Sie Gegenargumente ein?",
+     "Was gehört zur Planung eines Kommentars?"
+    ],
+    "steps": [
+     "Lesen Sie Ausgangstext und Arbeitsaufträge.",
+     "Legen Sie Ihre Position eindeutig fest.",
+     "Sammeln und gewichten Sie Argumente.",
+     "Planen Sie Überschrift und Einstieg.",
+     "Achtung: Ein Kommentar ohne klare Position verfehlt die Textsorte."
+    ],
+    "answers": [
+     "In der 6. Klasse AHS-Oberstufe.",
+     "Ein meinungsbetonter Text mit pointierter Stellungnahme.",
+     "Er darf zuspitzen und klar Partei ergreifen.",
+     "Um sie zu entkräften.",
+     "Position, Argumente, Gegenargumente, Überschrift, Einstieg."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l16": {
+   "de": {
+    "title": "Einen Kommentar verfassen und überarbeiten",
+    "theory": "Aufbau eines Kommentars: prägnante Überschrift (oft mit Wortspiel), Einstieg (aktueller Anlass, Szene, Zitat oder provokante These), Hauptteil mit Argumenten und entkräftetem Gegenargument, pointierter Schluss (Forderung, Appell, Ausblick). Rhetorische Mittel wie rhetorische Fragen, Ironie, Antithesen und bildhafte Sprache machen ihn lebendig, die Argumentation muss aber nachvollziehbar bleiben. Beim Überarbeiten prüfen Sie: Ist die Position klar? Sind die Arbeitsaufträge erfüllt? Ist der Schluss pointiert?",
+    "sample": "Einstieg (eigenes Beispiel): „Zehn Uhr, große Pause. Zweihundert Jugendliche, zweihundert gesenkte Köpfe – und kein einziges Wort. Willkommen in der leisesten Pause Österreichs.“",
+    "worked": "Mein Schluss lautet: „Das war mein Kommentar.“ Das ist kraftlos. Ich überarbeite mit einem Appell: „Geben wir der Pause zurück, was sie sein soll: eine Pause – auch vom Bildschirm.“ Jetzt bleibt der Gedanke hängen.",
+    "exercises": [
+     "Schreiben Sie drei verschiedene Einstiege (Szene, Zitat, These).",
+     "Formulieren Sie eine Überschrift mit Wortspiel.",
+     "Bauen Sie eine rhetorische Frage und eine Antithese in einen Absatz ein.",
+     "Schreiben Sie einen pointierten Schluss.",
+     "Verfassen und überarbeiten Sie einen vollständigen Kommentar."
+    ],
+    "test": [
+     "Welche Einstiege eignen sich für einen Kommentar?",
+     "Wodurch wird ein Kommentar lebendig?",
+     "Was sollte im Schluss stehen?",
+     "Welche drei Fragen stellen Sie beim Überarbeiten?",
+     "Was war am Beispielschluss falsch?"
+    ],
+    "steps": [
+     "Formulieren Sie Überschrift und Einstieg.",
+     "Entfalten Sie die Argumente im Hauptteil.",
+     "Entkräften Sie das Gegenargument.",
+     "Schließen Sie pointiert.",
+     "Überarbeiten Sie Position, Aufträge und Sprache.",
+     "Achtung: Rhetorische Mittel ersetzen keine Argumente – sie verstärken sie nur."
+    ],
+    "answers": [
+     "Aktueller Anlass, Szene, Zitat oder provokante These.",
+     "Durch rhetorische Mittel und bildhafte Sprache.",
+     "Eine Forderung, ein Appell oder ein Ausblick.",
+     "Ist die Position klar, sind die Aufträge erfüllt, ist der Schluss pointiert?",
+     "Er war kraftlos und ohne Pointe."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l17": {
+   "de": {
+    "title": "Texte aus der Zeit des Humanismus analysieren",
+    "theory": "Der Humanismus (ca. 1450–1600) stellte den Menschen und seine Bildung in den Mittelpunkt und griff auf antike Texte zurück („ad fontes“ – zurück zu den Quellen). Der Buchdruck mit beweglichen Lettern (Gutenberg, um 1450) verbreitete Wissen. Erasmus von Rotterdam verspottete in „Das Lob der Torheit“ (1511) die Missstände seiner Zeit, indem die Torheit selbst spricht. Volkstümlich unterhielten Schwänke wie Hans Sachs’ „Das Schlaraffenland“ und die Streiche Till Eulenspiegels, der Wörter wörtlich nimmt.",
+    "sample": "Eulenspiegel-Prinzip (eigenes Beispiel): Der Meister sagt: „Mach mir die Tür zu!“ – Eulenspiegel hängt die Tür aus und trägt sie zum Meister. Komik entsteht durch wörtliches Verstehen.",
+    "worked": "Ich soll erklären, warum Erasmus die Torheit selbst sprechen lässt. Wenn die Torheit sich lobt, entlarvt sie dabei unfreiwillig die Fehler der Gelehrten, Mönche und Fürsten. Die Ironie schützt den Autor und regt die Leser zum Nachdenken an – typisch für humanistische Satire.",
+    "exercises": [
+     "Was bedeutet „ad fontes“?",
+     "Erklären Sie die Bedeutung des Buchdrucks für den Humanismus.",
+     "Erfinden Sie einen Eulenspiegel-Streich, der auf wörtlichem Verstehen beruht.",
+     "Was wird im Schlaraffenland verspottet?",
+     "Schreiben Sie eine kurze Lobrede der Faulheit im Stil von Erasmus."
+    ],
+    "test": [
+     "Wen stellte der Humanismus in den Mittelpunkt?",
+     "Wann erschien „Das Lob der Torheit“?",
+     "Wer spricht in Erasmus’ Text?",
+     "Worauf beruht die Komik der Eulenspiegel-Geschichten?",
+     "Wer erfand den Buchdruck mit beweglichen Lettern?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text in die Zeit des Humanismus ein.",
+     "Bestimmen Sie die Sprechinstanz.",
+     "Erkennen Sie Ironie und Satire.",
+     "Klären Sie, welche Missstände kritisiert werden.",
+     "Achtung: In satirischen Texten meint die Sprechinstanz oft das Gegenteil dessen, was der Autor denkt."
+    ],
+    "answers": [
+     "Den Menschen und seine Bildung.",
+     "1511.",
+     "Die Torheit selbst.",
+     "Auf dem wörtlichen Verstehen von Aufträgen.",
+     "Johannes Gutenberg."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l18": {
+   "de": {
+    "title": "Medien damals und heute vergleichen",
+    "theory": "Medienrevolutionen verändern Gesellschaften: Der Buchdruck (um 1450) machte Wissen billiger und verbreitete Ideen wie die Reformation; Zeitungen (ab dem 17. Jahrhundert), Radio und Fernsehen (20. Jahrhundert) schufen Massenpublikum; das Internet ermöglicht, dass jede Person senden kann. Gemeinsame Fragen bleiben: Wer kontrolliert Information? Wie verbreiten sich Gerüchte? Wie verändert sich das Lesen? Ein Vergleich zeigt Chancen und Risiken jeder Medienwende.",
+    "sample": "Vergleichstabelle (eigene Zusammenstellung): Buchdruck – Sender wenige Drucker, Verbreitung Wochen, Kontrolle durch Zensur. Soziale Medien – Sender alle, Verbreitung Sekunden, Kontrolle durch Plattformen und Algorithmen.",
+    "worked": "Ich soll eine These prüfen: „Das Internet ist die erste Medienrevolution, die Falschinformationen verbreitet.“ Schon im 16. Jahrhundert verbreiteten Flugblätter Sensationen und Hetze. Die These ist falsch; neu ist vor allem die Geschwindigkeit und dass jeder senden kann.",
+    "exercises": [
+     "Erstellen Sie eine Zeitleiste der wichtigsten Medienrevolutionen.",
+     "Vergleichen Sie Buchdruck und Internet in einer Tabelle.",
+     "Diskutieren Sie, wer heute Information kontrolliert.",
+     "Führen Sie ein Medientagebuch über einen Tag.",
+     "Schreiben Sie einen kurzen Essay: Wie würde Luther heute kommunizieren?"
+    ],
+    "test": [
+     "Was veränderte der Buchdruck?",
+     "Ab wann gibt es Zeitungen?",
+     "Was ist das Neue am Internet?",
+     "Gab es schon vor dem Internet Falschinformationen?",
+     "Wer kontrolliert die Verbreitung in sozialen Medien mit?"
+    ],
+    "steps": [
+     "Wählen Sie zwei Medien aus verschiedenen Zeiten.",
+     "Vergleichen Sie Sender, Geschwindigkeit und Kontrolle.",
+     "Nennen Sie Chancen und Risiken.",
+     "Ziehen Sie ein begründetes Fazit.",
+     "Achtung: Neue Medien sind weder nur gut noch nur schlecht – wägen Sie ab."
+    ],
+    "answers": [
+     "Er machte Wissen billiger und verbreitete Ideen schneller.",
+     "Ab dem 17. Jahrhundert.",
+     "Jede Person kann senden.",
+     "Ja, etwa durch Flugblätter.",
+     "Plattformen und ihre Algorithmen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l19": {
+   "de": {
+    "title": "Sprache und Wirklichkeit: Sprichwörter und Aphorismen",
+    "theory": "Sprache bildet Wirklichkeit nicht nur ab, sondern prägt, wie wir sie wahrnehmen. Sprichwörter sind volkstümliche, anonyme Lebensweisheiten in fester Form („Morgenstund hat Gold im Mund“). Aphorismen sind kurze, geistreiche Gedanken einer bestimmten Person, oft überraschend oder paradox. Die österreichische Autorin Marie von Ebner-Eschenbach und Karl Kraus sind berühmt für ihre Aphorismen. Beide Formen verdichten Erfahrung, können aber auch Vorurteile transportieren.",
+    "sample": "Sprichwort: „Wer rastet, der rostet.“ Eigener Aphorismus (Beispiel): „Wer immer erreichbar ist, ist für sich selbst nie zu Hause.“",
+    "worked": "Ich soll ein Sprichwort kritisch prüfen: „Was Hänschen nicht lernt, lernt Hans nimmermehr.“ Es behauptet, Erwachsene könnten nichts Neues lernen. Die Lernforschung zeigt, dass Lernen lebenslang möglich ist. Das Sprichwort verdichtet eine Erfahrung, ist aber als allgemeine Regel falsch.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Sprichwort und Aphorismus.",
+     "Sammeln Sie fünf Sprichwörter und deuten Sie sie.",
+     "Prüfen Sie ein Sprichwort kritisch auf seinen Wahrheitsgehalt.",
+     "Schreiben Sie drei eigene Aphorismen.",
+     "Recherchieren Sie einen Aphorismus von Marie von Ebner-Eschenbach."
+    ],
+    "test": [
+     "Was ist ein Sprichwort?",
+     "Was ist ein Aphorismus?",
+     "Nennen Sie zwei österreichische Aphoristiker.",
+     "Wie kann Sprache Wirklichkeit prägen?",
+     "Warum ist das Hänschen-Sprichwort als Regel falsch?"
+    ],
+    "steps": [
+     "Bestimmen Sie, ob Sprichwort oder Aphorismus vorliegt.",
+     "Erklären Sie die wörtliche und die übertragene Bedeutung.",
+     "Prüfen Sie den Wahrheitsgehalt.",
+     "Beziehen Sie die Aussage auf heute.",
+     "Achtung: Sprichwörter wirken wahr, weil sie vertraut klingen – prüfen Sie sie trotzdem."
+    ],
+    "answers": [
+     "Eine volkstümliche, anonyme Lebensweisheit in fester Form.",
+     "Ein kurzer, geistreicher Gedanke einer bestimmten Person.",
+     "Marie von Ebner-Eschenbach und Karl Kraus.",
+     "Sie lenkt, wie wir Dinge wahrnehmen und bewerten.",
+     "Weil Lernen lebenslang möglich ist."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l20": {
+   "de": {
+    "title": "Bilder und Fotos beschreiben und analysieren",
+    "theory": "Eine Bildbeschreibung geht vom Gesamteindruck zum Detail: Bildart, Titel, Künstler oder Fotograf, Entstehung; dann Bildaufbau (Vordergrund, Mittelgrund, Hintergrund), Personen und Gegenstände, Farben und Licht, Perspektive (Normalsicht, Froschperspektive, Vogelperspektive) und Bildausschnitt. Die Analyse deutet die Wirkung: Was soll das Bild zeigen, wie lenkt es den Blick, welche Stimmung erzeugt es? Schreiben Sie im Präsens und sachlich.",
+    "sample": "Eigenes Beispiel: „Im Vordergrund liegt ein Totenschädel neben einer erloschenen Kerze, im Hintergrund welken Blumen. Das gedämpfte Licht und die dunklen Farben erzeugen eine ernste Stimmung.“",
+    "worked": "Ein Pressefoto zeigt einen Politiker aus der Froschperspektive. Ich beschreibe zuerst, was zu sehen ist, dann die Perspektive. Deutung: Die Untersicht lässt ihn größer und mächtiger wirken. Ich prüfe, ob das zum Bericht passt oder ihn bewusst überhöht.",
+    "exercises": [
+     "Beschreiben Sie ein Foto nach Vordergrund, Mittelgrund und Hintergrund.",
+     "Welche Wirkung hat die Vogelperspektive?",
+     "Analysieren Sie Farben und Licht eines Gemäldes.",
+     "Vergleichen Sie zwei Pressefotos derselben Person.",
+     "Verfassen Sie eine vollständige Bildbeschreibung mit Deutung."
+    ],
+    "test": [
+     "In welcher Reihenfolge geht eine Bildbeschreibung vor?",
+     "Was sind Vordergrund, Mittelgrund und Hintergrund?",
+     "Wie wirkt die Froschperspektive?",
+     "In welcher Zeitform beschreibt man Bilder?",
+     "Was gehört zur Bildanalyse?"
+    ],
+    "steps": [
+     "Notieren Sie Bildart, Titel und Urheber.",
+     "Beschreiben Sie den Gesamteindruck.",
+     "Beschreiben Sie Aufbau, Details, Farben und Perspektive.",
+     "Deuten Sie die Wirkung.",
+     "Achtung: Trennen Sie Beschreibung (was zu sehen ist) und Deutung (was es bedeutet)."
+    ],
+    "answers": [
+     "Vom Gesamteindruck zum Detail.",
+     "Die Bildebenen von vorne nach hinten.",
+     "Sie lässt das Motiv größer und mächtiger wirken.",
+     "Im Präsens.",
+     "Die Deutung der Wirkung und Absicht."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l21": {
+   "de": {
+    "title": "Barocke Embleme interpretieren",
+    "theory": "Im Barock (ca. 1600–1720) waren Embleme beliebt: Sinnbilder aus Bild und Text, die einen abstrakten Gedanken anschaulich machen. Sie bestehen aus drei Teilen: Inscriptio (Überschrift, Motto), Pictura (Bild) und Subscriptio (erklärender Text, oft ein Gedicht). Zentrale Motive des Barock sind Vanitas (Vergänglichkeit, Eitelkeit alles Irdischen), Memento mori (Bedenke, dass du sterben musst) und Carpe diem (Nutze den Tag). Hintergrund ist auch der Dreißigjährige Krieg (1618–1648).",
+    "sample": "Eigenes Emblem (Beispiel): Inscriptio „Nichts bleibt“ – Pictura: eine Sanduhr auf einem Bücherstapel – Subscriptio: „Wie Sand verrinnt die Zeit, auch Wissen wehrt ihr nicht.“",
+    "worked": "Ich soll ein Emblem mit einer brennenden Kerze deuten. Inscriptio: „Indem ich leuchte, vergehe ich.“ Die Pictura zeigt die Kerze, die Subscriptio vergleicht sie mit dem Menschen. Deutung: Wer sich für andere einsetzt, verbraucht sich – zugleich ein Vanitas-Motiv.",
+    "exercises": [
+     "Nennen Sie die drei Teile eines Emblems.",
+     "Erklären Sie die Begriffe Vanitas, Memento mori und Carpe diem.",
+     "Deuten Sie ein vorgegebenes Emblem.",
+     "Gestalten Sie ein eigenes Emblem zu einem heutigen Thema.",
+     "Verfassen Sie ein Figurengedicht in Form einer Sanduhr."
+    ],
+    "test": [
+     "Was ist ein Emblem?",
+     "Was ist die Pictura?",
+     "Was bedeutet Memento mori?",
+     "Was bedeutet Carpe diem?",
+     "Welcher Krieg prägte das Lebensgefühl des Barock?"
+    ],
+    "steps": [
+     "Lesen Sie die Inscriptio.",
+     "Beschreiben Sie die Pictura.",
+     "Lesen Sie die Subscriptio.",
+     "Verbinden Sie alle drei Teile zu einer Deutung.",
+     "Achtung: Erst das Zusammenspiel von Bild und Text ergibt den Sinn des Emblems."
+    ],
+    "answers": [
+     "Ein Sinnbild aus Bild und Text.",
+     "Das Bild.",
+     "Bedenke, dass du sterben musst.",
+     "Nutze den Tag.",
+     "Der Dreißigjährige Krieg."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l22": {
+   "de": {
+    "title": "Einen Leserbrief als Gegenposition zu einem Kommentar schreiben",
+    "theory": "Ein Leserbrief reagiert oft auf einen Kommentar und vertritt eine Gegenposition. Dabei greifen Sie die zentralen Thesen des Kommentars auf, geben sie korrekt wieder (indirekte Rede) und widerlegen sie mit eigenen Argumenten und Beispielen. Wichtig: Bezug auf Titel, Autor, Medium und Datum, höflicher Ton auch bei scharfer Kritik, klare eigene Position, Schluss mit Forderung oder Appell. Der Leserbrief ist kurz – jedes Argument muss sitzen.",
+    "sample": "Einstieg (eigenes Beispiel): „In ihrem Kommentar ‚Schluss mit der Feierei‘ vom 2. Juni fordert Frau Huber, Maturareisen zu verbieten. Als Maturant halte ich dieses Verbot für überzogen.“",
+    "worked": "Ich schreibe: „Die Autorin hat keine Ahnung.“ Das ist ein persönlicher Angriff. Ich überarbeite: „Die Autorin übersieht, dass viele Maturareisen inzwischen mit Sicherheitskonzepten organisiert werden.“ So kritisiere ich die These, nicht die Person.",
+    "exercises": [
+     "Geben Sie die Hauptthese eines Kommentars in indirekter Rede wieder.",
+     "Widerlegen Sie diese These mit einem Argument und Beispiel.",
+     "Formulieren Sie einen persönlichen Angriff in sachliche Kritik um.",
+     "Schreiben Sie einen Schluss mit Forderung.",
+     "Verfassen Sie einen Leserbrief als Gegenposition zu einem aktuellen Kommentar."
+    ],
+    "test": [
+     "Worauf reagiert ein Leserbrief oft?",
+     "Wie gibt man die Thesen des Kommentars wieder?",
+     "Welcher Ton ist auch bei scharfer Kritik angebracht?",
+     "Was ist am Satz „Die Autorin hat keine Ahnung“ falsch?",
+     "Womit endet ein Leserbrief?"
+    ],
+    "steps": [
+     "Lesen Sie den Kommentar und markieren Sie Thesen.",
+     "Geben Sie die Thesen korrekt wieder.",
+     "Widerlegen Sie sie mit Argumenten.",
+     "Formulieren Sie Forderung oder Appell.",
+     "Achtung: Kritik an der Sache überzeugt, Angriffe auf die Person schwächen den eigenen Text."
+    ],
+    "answers": [
+     "Auf einen Kommentar oder Artikel.",
+     "In indirekter Rede, also im Konjunktiv.",
+     "Ein höflicher, sachlicher Ton.",
+     "Es ist ein persönlicher Angriff statt Kritik an der Sache.",
+     "Mit einer Forderung oder einem Appell."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l23": {
+   "de": {
+    "title": "Barocke Lyrik untersuchen: das Sonett",
+    "theory": "Die wichtigste Gedichtform des Barock ist das Sonett: 14 Verse in zwei Quartetten (vier Verse) und zwei Terzetten (drei Verse), oft im Alexandriner (sechshebiger Jambus mit Zäsur in der Mitte). Die Zäsur erlaubt Antithesen wie „Was dieser heute baut, reißt jener morgen ein“ (Andreas Gryphius, „Es ist alles eitel“). Themen sind Vanitas, Krieg, Tod und Glaube. Die strenge Form steht für Ordnung in einer unsicheren Welt.",
+    "sample": "Schema eines Sonetts (Beispiel): Quartett 1 abba, Quartett 2 abba, Terzett 1 ccd, Terzett 2 eed. Alexandriner: xX xX xX | xX xX xX.",
+    "worked": "Ich soll die Wirkung der Zäsur in „Was jetzt so prächtig blüht, soll bald zertreten werden“ erklären. Vor der Zäsur steht Blühen, danach Zerstörung. Die Zäsur trennt die Gegensätze und macht die Vergänglichkeit hörbar: Die Form spiegelt den Inhalt.",
+    "exercises": [
+     "Beschreiben Sie den Aufbau eines Sonetts.",
+     "Was ist ein Alexandriner?",
+     "Finden Sie in einem Gryphius-Sonett zwei Antithesen.",
+     "Erklären Sie, warum die Zäsur für Antithesen geeignet ist.",
+     "Schreiben Sie selbst ein Quartett zum Thema Vergänglichkeit."
+    ],
+    "test": [
+     "Wie viele Verse hat ein Sonett?",
+     "Was ist ein Quartett?",
+     "Was ist eine Zäsur?",
+     "Wer schrieb „Es ist alles eitel“?",
+     "Welches Motiv steht im Zentrum dieses Gedichts?"
+    ],
+    "steps": [
+     "Zählen Sie Verse und Strophen.",
+     "Bestimmen Sie Reimschema und Metrum.",
+     "Suchen Sie Zäsuren und Antithesen.",
+     "Verbinden Sie Form und Inhalt.",
+     "Achtung: Ein Sonett erkennt man an der Strophenform (4-4-3-3), nicht am Thema."
+    ],
+    "answers": [
+     "14.",
+     "Eine Strophe aus vier Versen.",
+     "Ein Einschnitt in der Mitte des Verses.",
+     "Andreas Gryphius.",
+     "Vanitas, die Vergänglichkeit."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l24": {
+   "de": {
+    "title": "Nichtlineare Texte kritisch lesen: Manipulation in Diagrammen",
+    "theory": "Diagramme wirken objektiv, können aber täuschen: eine abgeschnittene y-Achse (beginnt nicht bei null) vergrößert Unterschiede, unterschiedliche Abstände auf der Zeitachse verzerren Entwicklungen, 3D-Tortendiagramme lassen vordere Stücke größer erscheinen, fehlende Grundgesamtheit oder Prozent ohne absolute Zahlen verschleiern. Prüfen Sie immer Achsen, Skalen, Quelle, Stichprobe und ob Ursache und Zusammenhang verwechselt werden.",
+    "sample": "Erfundenes Beispiel: Säule A 51 %, Säule B 49 %. Beginnt die Achse bei 48 %, wirkt A dreimal so hoch wie B, obwohl der Unterschied nur zwei Prozentpunkte beträgt.",
+    "worked": "Ein Diagramm zeigt: „Mehr Eisverkauf, mehr Badeunfälle.“ Die Grafik suggeriert, Eis verursache Unfälle. Ich erkenne eine Scheinkorrelation: Beides hängt von einer dritten Größe ab, den hohen Temperaturen im Sommer.",
+    "exercises": [
+     "Nennen Sie vier Manipulationstechniken in Diagrammen.",
+     "Zeichnen Sie dasselbe Ergebnis einmal fair und einmal manipuliert.",
+     "Erklären Sie den Begriff Scheinkorrelation.",
+     "Prüfen Sie ein Diagramm aus einer Zeitung auf Achsen und Quelle.",
+     "Schreiben Sie eine kritische Analyse eines Werbediagramms."
+    ],
+    "test": [
+     "Was bewirkt eine abgeschnittene y-Achse?",
+     "Warum sind 3D-Tortendiagramme problematisch?",
+     "Was ist eine Scheinkorrelation?",
+     "Was prüfen Sie bei jedem Diagramm?",
+     "Welche dritte Größe erklärt Eis und Badeunfälle?"
+    ],
+    "steps": [
+     "Lesen Sie Titel und Quelle.",
+     "Prüfen Sie Achsen und Skalen.",
+     "Vergleichen Sie Prozent und absolute Zahlen.",
+     "Fragen Sie nach Zusammenhang oder Ursache.",
+     "Achtung: Ein Zusammenhang zwischen zwei Werten beweist keine Ursache."
+    ],
+    "answers": [
+     "Sie vergrößert Unterschiede optisch.",
+     "Vordere Stücke wirken größer.",
+     "Ein Zusammenhang ohne direkte Ursache.",
+     "Achsen, Skalen, Quelle, Stichprobe.",
+     "Die hohen Temperaturen im Sommer."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l25": {
+   "de": {
+    "title": "Denotat und Konnotat sowie Sprachebenen unterscheiden",
+    "theory": "Das Denotat ist die sachliche Grundbedeutung eines Wortes, das Konnotat die mitschwingende Nebenbedeutung (Gefühlswert, Wertung): Hund, Köter und Vierbeiner haben dasselbe Denotat, aber unterschiedliche Konnotationen. Ebenso unterscheiden sich Sprachebenen: Standardsprache, Umgangssprache, Dialekt, Fachsprache, Jugendsprache. Der Wiener Dichter H. C. Artmann schrieb Gedichte im Wiener Dialekt („med ana schwoazzn dintn“, 1958) und zeigte, dass Dialekt literarisch sein kann.",
+    "sample": "Denotat „Haus“ – Konnotationen: Villa (luxuriös), Hütte (ärmlich), Heim (geborgen), Bude (salopp). Sprachebenen: „Er ist verstorben“ (Standard), „Er ist gestorben“ (neutral), „Er hat den Löffel abgegeben“ (salopp).",
+    "worked": "Eine Zeitung schreibt einmal „Flüchtlingswelle“, einmal „Schutzsuchende“. Das Denotat ist ähnlich, die Konnotation aber gegensätzlich: „Welle“ weckt Bedrohung, „Schutzsuchende“ Mitgefühl. Wortwahl lenkt also Wahrnehmung – das muss man bei Medientexten erkennen.",
+    "exercises": [
+     "Nennen Sie zum Denotat „Auto“ drei Wörter mit unterschiedlicher Konnotation.",
+     "Ordnen Sie Sprachebenen zu: Jause, Brotzeit, Zwischenmahlzeit.",
+     "Untersuchen Sie die Konnotationen in einer Schlagzeile.",
+     "Übertragen Sie einen Satz vom Dialekt in die Standardsprache.",
+     "Schreiben Sie einen kurzen Text über Ihre Heimatgemeinde einmal positiv, einmal negativ konnotiert."
+    ],
+    "test": [
+     "Was ist das Denotat?",
+     "Was ist das Konnotat?",
+     "Nennen Sie drei Sprachebenen.",
+     "In welchem Dialekt schrieb H. C. Artmann?",
+     "Warum sind Konnotationen in Medientexten wichtig?"
+    ],
+    "steps": [
+     "Bestimmen Sie die sachliche Grundbedeutung.",
+     "Fragen Sie nach Gefühlswert und Wertung.",
+     "Bestimmen Sie die Sprachebene.",
+     "Beschreiben Sie die Wirkung der Wortwahl.",
+     "Achtung: Wörter mit gleichem Denotat sind nicht austauschbar, wenn die Konnotation verschieden ist."
+    ],
+    "answers": [
+     "Die sachliche Grundbedeutung.",
+     "Die mitschwingende Nebenbedeutung.",
+     "Standardsprache, Umgangssprache, Dialekt (auch Fachsprache, Jugendsprache).",
+     "Im Wiener Dialekt.",
+     "Weil Wortwahl Wahrnehmung und Meinung lenkt."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l26": {
+   "de": {
+    "title": "Öffentliche Reden betrachten und sich sachlich äußern",
+    "theory": "In öffentlichen Reden und Diskussionen wirkt, wer sachlich bleibt: Behauptungen begründen, Fakten nennen, die Meinung anderer respektieren. Unsachliche Mittel sind Killerphrasen („Das haben wir immer so gemacht“), Verallgemeinerungen („alle“, „nie“), persönliche Angriffe (Ad-hominem) und Strohmann-Argumente (die Position des Gegners verzerrt wiedergeben). Beim Analysieren einer Rede achten Sie auf Redesituation, Absicht, Aufbau, Argumente und sprachliche Mittel.",
+    "sample": "Unsachlich: „Typisch, von Ihnen kommt ja nie etwas Vernünftiges.“ Sachlich: „Ich sehe das anders, weil die Zahlen des letzten Jahres eine andere Entwicklung zeigen.“",
+    "worked": "In einer Diskussion sagt jemand: „Sie wollen also, dass Schüler gar nichts mehr lernen?“ Das verzerrt meine Forderung nach weniger Hausübungen – ein Strohmann. Ich antworte sachlich: „Nein, ich schlage vor, Übungen in die Unterrichtszeit zu verlegen.“",
+    "exercises": [
+     "Nennen Sie drei Killerphrasen und entkräften Sie sie.",
+     "Erklären Sie das Strohmann-Argument an einem Beispiel.",
+     "Formulieren Sie einen persönlichen Angriff sachlich um.",
+     "Analysieren Sie eine aktuelle Rede auf Absicht und Mittel.",
+     "Halten Sie ein einminütiges sachliches Statement zu einem Schulthema."
+    ],
+    "test": [
+     "Was kennzeichnet sachliches Sprechen?",
+     "Was ist eine Killerphrase?",
+     "Was ist ein Ad-hominem-Argument?",
+     "Was ist ein Strohmann-Argument?",
+     "Worauf achten Sie bei der Analyse einer Rede?"
+    ],
+    "steps": [
+     "Hören Sie genau zu, was gesagt wurde.",
+     "Erkennen Sie unsachliche Mittel.",
+     "Benennen Sie sie ruhig.",
+     "Antworten Sie mit Begründung und Fakten.",
+     "Achtung: Wer auf Angriffe mit Angriffen reagiert, verliert die Sachebene."
+    ],
+    "answers": [
+     "Begründete Behauptungen, Fakten, Respekt.",
+     "Eine Floskel, die Diskussion abwürgt.",
+     "Ein persönlicher Angriff statt eines Arguments.",
+     "Die verzerrte Wiedergabe der Gegenposition.",
+     "Redesituation, Absicht, Aufbau, Argumente, sprachliche Mittel."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l27": {
+   "de": {
+    "title": "Texte zur Literatur- und Theaterkritik untersuchen und verfassen",
+    "theory": "Eine Theaterkritik informiert über eine Aufführung und bewertet sie: Stück, Autor, Theater, Regie, Premiere; kurze Inhaltsangabe; Beurteilung von Inszenierung (Regieidee, Bühnenbild, Kostüme, Musik) und Schauspiel; begründetes Gesamturteil. Eine Literaturkritik (Rezension) bewertet ein Buch nach Inhalt, Sprache, Figuren und Wirkung. Kritiken sind subjektiv, müssen aber nachvollziehbar begründet sein. In Österreich erscheinen Theaterkritiken in Tageszeitungen und im Kulturteil des ORF.",
+    "sample": "Eigenes Beispiel: „Die Regie verlegt Lessings Drama in ein modernes Büro. Das Bühnenbild aus Glaswänden zeigt, dass niemand Geheimnisse hat – eine kluge Idee, die aber im dritten Akt an Kraft verliert.“",
+    "worked": "Ich vergleiche zwei Kritiken derselben Aufführung: Die eine lobt die moderne Inszenierung, die andere vermisst Werktreue. Beide begründen ihr Urteil. Ich erkenne: Kritiken spiegeln Maßstäbe der Kritiker – deshalb lohnt es sich, mehrere zu lesen.",
+    "exercises": [
+     "Nennen Sie die Bestandteile einer Theaterkritik.",
+     "Vergleichen Sie zwei Kritiken zu derselben Aufführung.",
+     "Bewerten Sie ein Bühnenbild mit Begründung.",
+     "Schreiben Sie eine Rezension zu einem Buch, das Sie gelesen haben.",
+     "Verfassen Sie eine Theaterkritik nach einem Schul- oder Theaterbesuch."
+    ],
+    "test": [
+     "Was bewertet eine Theaterkritik?",
+     "Was gehört zur Inszenierung?",
+     "Was ist eine Literaturkritik?",
+     "Warum lohnt es sich, mehrere Kritiken zu lesen?",
+     "Wie muss ein subjektives Urteil sein?"
+    ],
+    "steps": [
+     "Notieren Sie Grunddaten zur Aufführung.",
+     "Fassen Sie den Inhalt kurz zusammen.",
+     "Beurteilen Sie Inszenierung und Schauspiel.",
+     "Formulieren Sie ein begründetes Gesamturteil.",
+     "Achtung: „Hat mir gefallen“ ist kein Urteil – nennen Sie Gründe."
+    ],
+    "answers": [
+     "Inszenierung und Schauspiel einer Aufführung.",
+     "Regieidee, Bühnenbild, Kostüme, Musik.",
+     "Eine bewertende Besprechung eines Buches.",
+     "Weil Kritiken die Maßstäbe der Kritiker spiegeln.",
+     "Nachvollziehbar begründet."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l28": {
+   "de": {
+    "title": "Einen offenen Brief planen, verfassen und überarbeiten",
+    "theory": "Der offene Brief richtet sich an eine Person oder Institution (z. B. Bürgermeisterin, Ministerium, Unternehmen), wird aber öffentlich gemacht (Zeitung, Website, soziale Medien), damit auch andere ihn lesen. Ziel ist, auf ein Anliegen aufmerksam zu machen und Druck für eine Veränderung zu erzeugen. Aufbau: Betreff, Anrede, Anlass und Anliegen, Argumente mit Belegen, konkrete Forderung, höfliche Grußformel, Unterzeichnende. Der Ton ist entschieden, aber respektvoll.",
+    "sample": "Betreff (eigenes Beispiel): „Offener Brief der Schülervertretung an den Gemeinderat: Sichere Radwege zu unserer Schule“. Anrede: „Sehr geehrte Frau Bürgermeisterin, sehr geehrte Mitglieder des Gemeinderats,“",
+    "worked": "Mein Brief endet: „Bitte tun Sie etwas.“ Die Forderung ist zu vage. Ich überarbeite: „Wir fordern, dass bis Schulbeginn im Herbst auf der Hauptstraße ein abgetrennter Radstreifen eingerichtet wird.“ Jetzt ist klar, was geschehen soll.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen privatem und offenem Brief.",
+     "Formulieren Sie einen Betreff für einen offenen Brief zu einem Umweltthema.",
+     "Schreiben Sie eine konkrete, überprüfbare Forderung.",
+     "Sammeln Sie drei Argumente mit Belegen für Ihr Anliegen.",
+     "Verfassen Sie einen vollständigen offenen Brief."
+    ],
+    "test": [
+     "An wen richtet sich ein offener Brief?",
+     "Warum wird er veröffentlicht?",
+     "Was gehört zum Aufbau?",
+     "Wie sollte die Forderung formuliert sein?",
+     "Welcher Ton ist angemessen?"
+    ],
+    "steps": [
+     "Klären Sie Adressat und Anliegen.",
+     "Sammeln Sie Argumente und Belege.",
+     "Formulieren Sie eine konkrete Forderung.",
+     "Achten Sie auf entschiedenen, respektvollen Ton.",
+     "Achtung: Ein offener Brief hat zwei Publikumsgruppen – den Adressaten und die Öffentlichkeit."
+    ],
+    "answers": [
+     "An eine Person oder Institution.",
+     "Damit auch die Öffentlichkeit ihn liest und Druck entsteht.",
+     "Betreff, Anrede, Anlass, Argumente, Forderung, Gruß, Unterzeichnende.",
+     "Konkret und überprüfbar.",
+     "Entschieden, aber respektvoll."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l29": {
+   "de": {
+    "title": "Texte der Aufklärung untersuchen: Kant und Lessings Ringparabel",
+    "theory": "Die Aufklärung (ca. 1720–1785) setzte auf Vernunft, Toleranz und Kritik an Vorurteilen und unbegründeter Autorität. Immanuel Kant definierte 1784: „Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit“ und forderte „Sapere aude!“ – Habe Mut, dich deines eigenen Verstandes zu bedienen. Gotthold Ephraim Lessing zeigt in „Nathan der Weise“ (1779) mit der Ringparabel, dass keine der drei Religionen (Judentum, Christentum, Islam) ihren Wahrheitsanspruch beweisen kann; entscheidend ist menschliches Handeln.",
+    "sample": "Ringparabel in eigenen Worten: Ein Vater lässt zwei Kopien seines Wunderrings anfertigen, damit er jeden seiner drei Söhne gleich beschenken kann. Niemand kann den echten Ring erkennen – jeder soll seine Echtheit durch gutes Handeln beweisen.",
+    "worked": "Ich soll erklären, was „selbstverschuldete Unmündigkeit“ bedeutet. Unmündig ist, wer sich nicht seines Verstandes bedient, sondern anderen das Denken überlässt. Selbstverschuldet ist es, wenn nicht der Verstand fehlt, sondern Mut und Entschlossenheit. Heute könnte man an blinden Glauben an Influencer denken.",
+    "exercises": [
+     "Erklären Sie Kants Definition der Aufklärung in eigenen Worten.",
+     "Übersetzen und deuten Sie „Sapere aude!“.",
+     "Fassen Sie die Ringparabel in fünf Sätzen zusammen.",
+     "Welche Botschaft der Toleranz hat die Ringparabel heute?",
+     "Schreiben Sie einen Dialog zwischen Kant und einer Jugendlichen von heute."
+    ],
+    "test": [
+     "Welche Werte stehen im Zentrum der Aufklärung?",
+     "Wann veröffentlichte Kant seine Antwort auf die Frage „Was ist Aufklärung?“?",
+     "Was bedeutet „Sapere aude!“?",
+     "Wer schrieb „Nathan der Weise“?",
+     "Wie beweist man in der Ringparabel die Echtheit des Rings?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text in die Aufklärung ein.",
+     "Klären Sie zentrale Begriffe.",
+     "Fassen Sie die Kernaussage zusammen.",
+     "Übertragen Sie sie auf die Gegenwart.",
+     "Achtung: Toleranz in der Ringparabel heißt nicht Gleichgültigkeit, sondern Bewährung im Handeln."
+    ],
+    "answers": [
+     "Vernunft, Toleranz, Kritik an Vorurteilen.",
+     "1784.",
+     "Habe Mut, dich deines eigenen Verstandes zu bedienen.",
+     "Gotthold Ephraim Lessing.",
+     "Durch gutes Handeln."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l30": {
+   "de": {
+    "title": "Das bürgerliche Trauerspiel: Lessings Emilia Galotti",
+    "theory": "Bis ins 18. Jahrhundert galt die Ständeklausel: Tragödien handelten von Adeligen, Bürger kamen nur in Komödien vor. Das bürgerliche Trauerspiel bricht damit und zeigt bürgerliche Figuren mit tragischem Schicksal. In Lessings „Emilia Galotti“ (1772) begehrt der Prinz von Guastalla die bürgerliche Emilia; sein Kammerherr Marinelli lässt ihren Bräutigam ermorden. Um ihre Tugend zu bewahren, bittet Emilia ihren Vater Odoardo, sie zu töten. Das Stück kritisiert adelige Willkür.",
+    "sample": "Figurenkonstellation (eigene Skizze): Adel – Prinz, Marinelli, Gräfin Orsina; Bürgertum – Emilia, Odoardo, Claudia Galotti; Graf Appiani steht zwischen den Welten und wird Opfer.",
+    "worked": "Ich soll beurteilen, ob Odoardos Tat aus heutiger Sicht verständlich ist. Damals galt Tugend als höchster bürgerlicher Wert gegenüber adeliger Willkür. Heute erscheint die Tötung unannehmbar, das Stück zeigt aber, wie ausweglos Bürger der Macht ausgeliefert waren. Ich trenne historische Deutung und heutige Bewertung.",
+    "exercises": [
+     "Erklären Sie die Ständeklausel.",
+     "Was ist neu am bürgerlichen Trauerspiel?",
+     "Zeichnen Sie die Figurenkonstellation der „Emilia Galotti“.",
+     "Welche Kritik übt Lessing am Adel?",
+     "Diskutieren Sie das Ende aus historischer und heutiger Sicht."
+    ],
+    "test": [
+     "Was besagte die Ständeklausel?",
+     "Wann erschien „Emilia Galotti“?",
+     "Wer lässt Emilias Bräutigam ermorden?",
+     "Warum bittet Emilia ihren Vater, sie zu töten?",
+     "Welcher Stand wird in dem Stück kritisiert?"
+    ],
+    "steps": [
+     "Klären Sie Figuren und Stände.",
+     "Fassen Sie den Konflikt zusammen.",
+     "Untersuchen Sie die Gesellschaftskritik.",
+     "Unterscheiden Sie historische und heutige Bewertung.",
+     "Achtung: Werte einer Epoche müssen aus ihrer Zeit verstanden werden, bevor man sie beurteilt."
+    ],
+    "answers": [
+     "Tragödien handelten nur von Adeligen.",
+     "1772.",
+     "Marinelli, der Kammerherr des Prinzen.",
+     "Um ihre Tugend zu bewahren.",
+     "Der Adel."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l31": {
+   "de": {
+    "title": "Entwicklungen des Theaters kennen",
+    "theory": "Das Theater hat sich stark verändert: Im antiken Griechenland spielte man in offenen Rundtheatern mit Chor und Masken; im Mittelalter gab es geistliche Spiele auf Marktplätzen; im elisabethanischen England spielte Shakespeares Truppe im Globe Theatre (ab 1599) auf einer Bühne, die ins Publikum ragte; seit dem Barock dominiert die Guckkastenbühne mit Vorhang und Kulissen. In Wien wurde das Burgtheater 1776 von Joseph II. zum Nationaltheater erklärt. Modernes Regietheater interpretiert Klassiker oft neu.",
+    "sample": "Vergleich (eigene Zusammenstellung): Globe Theatre – Publikum steht nah, Tageslicht, wenig Kulissen; Guckkastenbühne – Publikum sitzt im Dunkeln, die Bühne ist wie ein Bild mit Rahmen.",
+    "worked": "Ich soll erklären, warum in Shakespeares „Ein Sommernachtstraum“ die Figuren den Ort oft beschreiben. Auf der Bühne des Globe gab es kaum Kulissen und man spielte bei Tageslicht. Die Sprache musste Wald und Nacht in der Fantasie entstehen lassen – Wortkulisse statt Bühnenbild.",
+    "exercises": [
+     "Erstellen Sie eine Zeitleiste der Theatergeschichte.",
+     "Vergleichen Sie das Globe Theatre mit der Guckkastenbühne.",
+     "Was ist eine Wortkulisse?",
+     "Recherchieren Sie die Geschichte des Wiener Burgtheaters.",
+     "Diskutieren Sie Vor- und Nachteile von Regietheater."
+    ],
+    "test": [
+     "Wie spielte man im antiken griechischen Theater?",
+     "Wo spielte Shakespeares Truppe ab 1599?",
+     "Was kennzeichnet die Guckkastenbühne?",
+     "Wann wurde das Burgtheater zum Nationaltheater erklärt?",
+     "Was ist Regietheater?"
+    ],
+    "steps": [
+     "Ordnen Sie die Theaterform zeitlich ein.",
+     "Beschreiben Sie Bühne und Publikum.",
+     "Erklären Sie die Folgen für Spiel und Sprache.",
+     "Vergleichen Sie mit heutigem Theater.",
+     "Achtung: Die Bühnenform beeinflusst, wie ein Stück geschrieben und gespielt wird."
+    ],
+    "answers": [
+     "In offenen Rundtheatern mit Chor und Masken.",
+     "Im Globe Theatre.",
+     "Vorhang, Kulissen, Publikum im Dunkeln, Bühne wie ein Bild mit Rahmen.",
+     "1776.",
+     "Eine Inszenierung, die Klassiker neu interpretiert."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l32": {
+   "de": {
+    "title": "Eine Spontanrede halten",
+    "theory": "Eine Spontanrede wird ohne lange Vorbereitung gehalten und schult freies, öffentliches Sprechen. Ein bewährter Aufbau hat fünf Teile: Interesse wecken (Frage, Anekdote), Thema nennen, Begründungen anführen, Beispiele geben, zum Handeln auffordern. Sprechen Sie langsam, halten Sie Blickkontakt, nutzen Sie Pausen und Gestik. Füllwörter wie „äh“ oder „halt“ vermeiden Sie, indem Sie kurz schweigen statt zu füllen.",
+    "sample": "Spontanrede (eigenes Beispiel, Thema „Lesen“): „Wann haben Sie zuletzt ein Buch nicht weglegen können? – Lesen trainiert Konzentration. Wer liest, versteht andere besser. Eine Freundin hat durch Romane Englisch gelernt. Nehmen Sie heute Abend ein Buch statt des Handys!“",
+    "worked": "Ich bekomme das Thema „Mut“ und beginne mit „Also, äh, Mut ist halt wichtig.“ Ich stoppe, atme und starte neu mit einer Frage: „Was war das Mutigste, das Sie je getan haben?“ Danach folgen These, Begründung, Beispiel und Appell.",
+    "exercises": [
+     "Nennen Sie die fünf Teile einer Spontanrede.",
+     "Formulieren Sie drei Einstiegsfragen für das Thema „Freiheit“.",
+     "Halten Sie eine einminütige Spontanrede zu einem gezogenen Thema.",
+     "Zählen Sie bei einer Aufnahme Ihre Füllwörter.",
+     "Geben Sie einer Mitschülerin Feedback zu Blickkontakt und Pausen."
+    ],
+    "test": [
+     "Was ist eine Spontanrede?",
+     "Welcher Teil steht am Anfang?",
+     "Womit endet eine Spontanrede?",
+     "Wie vermeiden Sie Füllwörter?",
+     "Welche nonverbalen Mittel unterstützen die Rede?"
+    ],
+    "steps": [
+     "Nehmen Sie sich einige Sekunden zum Nachdenken.",
+     "Wecken Sie Interesse und nennen Sie das Thema.",
+     "Bringen Sie Begründung und Beispiel.",
+     "Schließen Sie mit einer Aufforderung.",
+     "Achtung: Eine kurze Pause wirkt souveräner als ein Füllwort."
+    ],
+    "answers": [
+     "Eine Rede ohne lange Vorbereitung.",
+     "Interesse wecken.",
+     "Mit einer Aufforderung zum Handeln.",
+     "Durch kurze Pausen statt Füllwörtern.",
+     "Blickkontakt, Gestik, Pausen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l33": {
+   "de": {
+    "title": "Werbetexte nach AIDA und KISS untersuchen",
+    "theory": "Wirksame Werbetexte folgen oft zwei Prinzipien: AIDA (Attention – Aufmerksamkeit, Interest – Interesse, Desire – Wunsch, Action – Handlung) und KISS (Keep it short and simple – kurz und einfach). Sprachlich arbeiten sie mit Slogans, Superlativen, Neologismen, Imperativen und direkter Ansprache. Werbung für Kultur (Theater, Bücher, Museen) nutzt dieselben Mittel. Eine Analyse beschreibt, wie jede AIDA-Stufe umgesetzt ist und ob der Text das KISS-Prinzip erfüllt.",
+    "sample": "Theaterplakat (erfunden): „Rebellion! Liebe! Verrat! – Schillers Räuber. Jetzt Karten sichern.“ AIDA: Ausrufe (Attention), Themen (Interest), Spannung (Desire), Imperativ (Action); KISS: drei Wörter, ein Titel, eine Aufforderung.",
+    "worked": "Ein Werbetext für ein Lesefestival hat zehn Zeilen mit langen Sätzen. Ich prüfe KISS: nicht erfüllt. Ich kürze auf Slogan, Datum, Ort und Aufforderung: „Wörter, die wirken. Lesefestival, 12.–14. Mai, Stadtpark. Komm vorbei!“",
+    "exercises": [
+     "Erklären Sie die vier Stufen von AIDA.",
+     "Wofür steht KISS?",
+     "Analysieren Sie ein Kulturplakat nach AIDA.",
+     "Kürzen Sie einen langen Werbetext nach dem KISS-Prinzip.",
+     "Gestalten Sie ein Plakat für eine Schulaufführung."
+    ],
+    "test": [
+     "Wofür steht das D in AIDA?",
+     "Was bedeutet das KISS-Prinzip?",
+     "Welche sprachlichen Mittel nutzen Werbetexte?",
+     "Welche AIDA-Stufe setzt ein Imperativ um?",
+     "Warum erfüllte der Lesefestival-Text KISS nicht?"
+    ],
+    "steps": [
+     "Bestimmen Sie beworbenes Angebot und Zielgruppe.",
+     "Ordnen Sie Textteile den AIDA-Stufen zu.",
+     "Prüfen Sie Kürze und Einfachheit.",
+     "Bewerten Sie die Wirkung.",
+     "Achtung: Nicht jede Werbung folgt AIDA vollständig – beschreiben Sie, was tatsächlich vorhanden ist."
+    ],
+    "answers": [
+     "Desire (Wunsch).",
+     "Kurz und einfach halten.",
+     "Slogans, Superlative, Neologismen, Imperative, direkte Ansprache.",
+     "Action (Handlung).",
+     "Er war zu lang und hatte komplizierte Sätze."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l34": {
+   "de": {
+    "title": "Eine Empfehlung planen, verfassen und überarbeiten",
+    "theory": "Die Empfehlung ist ein argumentativer Text, der zu einer Handlung oder Sache rät oder von ihr abrät. Sie ist mit der Erörterung verwandt, endet aber mit einer eindeutigen persönlichen Wertung und Empfehlung. Aufbau: eventuell Anrede, Einleitung mit Bezug zum Ausgangstext und Anlass, argumentativer Hauptteil (Informationen aus dem Ausgangstext an passender Stelle einarbeiten statt sie vorab zusammenzufassen), Schluss mit klarer Empfehlung. Ziel: informieren, argumentieren, überzeugen.",
+    "sample": "Situation (eigenes Beispiel): Die Schülerzeitung bittet um eine Empfehlung, ob die Klasse am Theaterabo teilnehmen soll. Schlusssatz: „Ich empfehle das Abo uneingeschränkt – vier Abende, die mehr bringen als jede Filmnacht.“",
+    "worked": "Meine Empfehlung beginnt mit einer langen Zusammenfassung des Ausgangstextes. Das ist für diese Textsorte wenig zielführend. Ich arbeite die wichtigen Informationen direkt in meine Argumente ein: „Wie die Studie im Artikel zeigt, …“",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Empfehlung und Erörterung.",
+     "Formulieren Sie eine eindeutige Empfehlung für oder gegen ein Buch.",
+     "Bauen Sie eine Information aus einem Ausgangstext in ein Argument ein.",
+     "Schreiben Sie eine Einleitung mit Anlass und Bezug.",
+     "Verfassen Sie eine vollständige Empfehlung für die Schülerzeitung."
+    ],
+    "test": [
+     "Was ist eine Empfehlung?",
+     "Womit endet eine Empfehlung?",
+     "Mit welcher Textsorte ist sie verwandt?",
+     "Wie gehen Sie mit Informationen aus dem Ausgangstext um?",
+     "Welche drei Ziele verfolgt die Empfehlung?"
+    ],
+    "steps": [
+     "Klären Sie Situation und Leserschaft.",
+     "Legen Sie fest, wozu Sie raten oder wovon Sie abraten.",
+     "Arbeiten Sie Informationen in die Argumente ein.",
+     "Schließen Sie mit einer klaren Empfehlung.",
+     "Achtung: Ein „Jeder soll selbst entscheiden“ am Ende verfehlt die Textsorte."
+    ],
+    "answers": [
+     "Ein argumentativer Text, der zu etwas rät oder davon abrät.",
+     "Mit einer eindeutigen persönlichen Wertung und Empfehlung.",
+     "Mit der Erörterung.",
+     "Man arbeitet sie an passender Stelle in die Argumente ein.",
+     "Informieren, argumentieren, überzeugen."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l35": {
+   "de": {
+    "title": "Zeitschriften und Magazine kategorisieren",
+    "theory": "Zeitschriften und Magazine erscheinen nicht täglich, aber regelmäßig (wöchentlich, monatlich, vierteljährlich). Man unterscheidet Publikumszeitschriften (Nachrichtenmagazine, Lifestyle-, Jugend-, Sport-, Wissensmagazine) und Fachzeitschriften für Berufsgruppen. In Österreich sind etwa das Nachrichtenmagazin „profil“ und die Wiener Wochenzeitung „Falter“ bekannt. Bilder und Illustrationen haben wichtige Funktionen; kritisch zu lesen sind auch Advertorials (Werbung, die wie redaktioneller Inhalt aussieht).",
+    "sample": "Kategorisierung (eigenes Beispiel): Nachrichtenmagazin – Zielgruppe politisch interessierte Erwachsene, wöchentlich; Wissensmagazin für Jugendliche – monatlich, viele Infografiken; Fachzeitschrift für Pflegeberufe – vierteljährlich.",
+    "worked": "In einem Magazin finde ich einen Artikel über eine Hautcreme mit begeistertem Testbericht und Kaufhinweis. Ganz klein steht „Anzeige“. Es handelt sich um ein Advertorial: Werbung im Stil eines redaktionellen Beitrags. Die Kennzeichnung ist gesetzlich vorgeschrieben.",
+    "exercises": [
+     "Ordnen Sie fünf Zeitschriften nach Zielgruppe und Erscheinungsweise.",
+     "Erklären Sie den Unterschied zwischen Publikums- und Fachzeitschrift.",
+     "Suchen Sie ein Advertorial und erklären Sie, woran Sie es erkennen.",
+     "Analysieren Sie die Funktion der Bilder in einem Magazinartikel.",
+     "Entwerfen Sie das Konzept für ein eigenes Schulmagazin."
+    ],
+    "test": [
+     "Wie oft erscheinen Zeitschriften?",
+     "Was sind Fachzeitschriften?",
+     "Nennen Sie ein österreichisches Nachrichtenmagazin.",
+     "Was ist ein Advertorial?",
+     "Woran erkennen Sie bezahlte Inhalte?"
+    ],
+    "steps": [
+     "Bestimmen Sie Erscheinungsweise und Zielgruppe.",
+     "Ordnen Sie Publikums- oder Fachzeitschrift zu.",
+     "Untersuchen Sie Bilder und Aufmachung.",
+     "Prüfen Sie Kennzeichnungen wie „Anzeige“.",
+     "Achtung: Advertorials sehen aus wie Artikel, sind aber Werbung."
+    ],
+    "answers": [
+     "Regelmäßig, aber nicht täglich.",
+     "Zeitschriften für bestimmte Berufsgruppen.",
+     "profil.",
+     "Werbung, die wie redaktioneller Inhalt aussieht.",
+     "An der Kennzeichnung „Anzeige“ oder „Werbung“."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l36": {
+   "de": {
+    "title": "Texte aus der Epoche des Sturm und Drang kennen",
+    "theory": "Der Sturm und Drang (ca. 1767–1785) war eine Bewegung junger Autoren, die gegen die reine Vernunft der Aufklärung, gegen Absolutismus und Autoritäten rebellierten. Ihr Ideal war das Originalgenie, das aus Gefühl und Natur schöpft. Typisch sind Kraftausdrücke, Ausrufe und abgebrochene Sätze. Wichtige Werke: Goethes Briefroman „Die Leiden des jungen Werthers“ (1774), Schillers Drama „Die Räuber“ (1781) und Gottfried August Bürgers Gedicht „Der Bauer an seinen durchlauchtigsten Tyrannen“ (entstanden 1773), in dem ein Bauer einen Fürsten anklagt.",
+    "sample": "Typischer Stil (eigenes Beispiel): „Fort mit euren Regeln! Ich fühle – und was ich fühle, ist wahrer als alle eure Bücher!“",
+    "worked": "Ich soll erklären, warum Bürgers Gedicht provokant war. Ein Bauer spricht seinen Fürsten mit „du“ an und fragt, mit welchem Recht dieser ihn ausbeutet. Die ironische Anrede „durchlauchtigster Tyrann“ verbindet Ehrentitel und Vorwurf. Damit stellt das Gedicht die Herrschaft von Gottes Gnaden grundsätzlich in Frage.",
+    "exercises": [
+     "Nennen Sie drei Merkmale des Sturm und Drang.",
+     "Was ist ein Originalgenie?",
+     "Fassen Sie den Inhalt von Goethes „Werther“ zusammen.",
+     "Analysieren Sie die Anrede in Bürgers Gedicht.",
+     "Schreiben Sie einen Werther-Brief an eine heutige Person."
+    ],
+    "test": [
+     "In welchem Zeitraum liegt der Sturm und Drang?",
+     "Wogegen rebellierte diese Bewegung?",
+     "Welche Form hat Goethes „Werther“?",
+     "Wann wurden Schillers „Räuber“ veröffentlicht?",
+     "Wen klagt der Bauer in Bürgers Gedicht an?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text zeitlich ein.",
+     "Suchen Sie Gefühlsausdrücke und Ausrufe.",
+     "Bestimmen Sie, gegen wen sich der Text richtet.",
+     "Vergleichen Sie mit der Aufklärung.",
+     "Achtung: Der Sturm und Drang lehnt Vernunft nicht ab, er stellt ihr das Gefühl gleichberechtigt zur Seite."
+    ],
+    "answers": [
+     "Etwa 1767 bis 1785.",
+     "Gegen Absolutismus, Autoritäten und reine Vernunft.",
+     "Ein Briefroman.",
+     "1781.",
+     "Seinen Fürsten."
+    ]
+   }
+  },
+  "eu-year-at-medium-10-l37": {
+   "de": {
+    "title": "Regeln der Getrennt- und Zusammenschreibung anwenden",
+    "theory": "Grundregel: Wortgruppen werden getrennt, Zusammensetzungen zusammengeschrieben. Verb + Verb wird meist getrennt (spazieren gehen, lesen lernen); bei „kennenlernen“ und „bleiben/lassen“ mit übertragener Bedeutung ist auch Zusammenschreibung möglich. Nomen + Verb wird getrennt (Rad fahren, Klavier spielen), außer wenn das Nomen verblasst ist (eislaufen, kopfstehen, leidtun, teilnehmen, stattfinden). Adjektiv + Verb: zusammen bei neuer Gesamtbedeutung (krankschreiben, freisprechen), getrennt bei wörtlicher Bedeutung (laut lesen).",
+    "sample": "Am Wochenende wollen wir eislaufen und danach Rad fahren. Der Arzt hat sie krankgeschrieben. Das Konzert findet am Freitag statt. Es tut mir leid.",
+    "worked": "Getrennt oder zusammen: „Der Angeklagte wurde frei gesprochen“? Gemeint ist nicht, dass er frei (ohne Notizen) sprach, sondern dass das Gericht ihn für unschuldig erklärte – eine neue Gesamtbedeutung. Richtig: „Der Angeklagte wurde freigesprochen.“",
+    "exercises": [
+     "Getrennt oder zusammen: (Auto+fahren), (eis+laufen), (Klavier+spielen).",
+     "Erklären Sie den Unterschied: frei sprechen – freisprechen.",
+     "Verbessern Sie: Es tut mir Leid, dass die Feier nicht statt findet.",
+     "Bilden Sie zwei Sätze mit „schwer fallen“ und „schwerfallen“ und erklären Sie den Unterschied.",
+     "Schreiben Sie fünf Sätze mit verblassten Nomen."
+    ],
+    "test": [
+     "Wie lautet die Grundregel der Getrennt- und Zusammenschreibung?",
+     "Wie schreibt man Nomen + Verb normalerweise?",
+     "Was sind verblasste Nomen?",
+     "Wann schreibt man Adjektiv + Verb zusammen?",
+     "Wie schreibt man „leidtun“?"
+    ],
+    "steps": [
+     "Prüfen Sie die Wortarten der Bestandteile.",
+     "Fragen Sie, ob eine neue Gesamtbedeutung entsteht.",
+     "Prüfen Sie, ob ein Nomen verblasst ist.",
+     "Schlagen Sie Zweifelsfälle im Österreichischen Wörterbuch nach.",
+     "Achtung: Die Betonung hilft – bei Zusammenschreibung liegt sie meist auf dem ersten Teil (freisprechen)."
+    ],
+    "answers": [
+     "Wortgruppen getrennt, Zusammensetzungen zusammen.",
+     "Getrennt (z. B. Rad fahren).",
+     "Nomen, die ihre Eigenständigkeit verloren haben, z. B. in eislaufen, teilnehmen.",
+     "Bei neuer Gesamtbedeutung.",
+     "Zusammen: leidtun (es tut mir leid)."
+    ]
+   }
+  }
+ }
+}
