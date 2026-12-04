@@ -1,0 +1,1494 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "7",
+ "version": "2f928c863839eab91051226f236a72857490e9b649111bb2c5e84f6fa2c1bbaa",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Pflichtgegenstand Geschichte und Politische Bildung, 3. Klasse (7. Schulstufe): Anwendungsbereiche Verschiedene Aspekte der neuzeitlichen Kulturen, Herrschaft und Revolution im 17. bis 19. Jahrhundert, jüdisches Leben im 18. und 19. Jahrhundert, Industrialisierung (auch umweltgeschichtlich), Diversität und soziale Frage, Vielvölkerstaaten und Minderheiten, Imperialismus, Erster Weltkrieg, Migration vom 19. Jahrhundert bis zur Gegenwart, Identitäten und Politik, Wahlen und Wählen in Gegenwart und Zukunft. Kapitelabfolge nach dem approbierten Schulbuch Bausteine Geschichte 3, Geschichte · Politische Bildung (öbv, Wien 2025), Schulbuchnummer 220358, approbiert mit Bescheid des BMBWF vom 30. September 2024 (GZ 2023-0.756.961) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Politische Bildung · 3. Klasse Mittelschule/AHS (7. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Aufbruch in die Neuzeit",
+   "keys": [
+    "eu-year-at-lower-7-l01",
+    "eu-year-at-lower-7-l02",
+    "eu-year-at-lower-7-l03",
+    "eu-year-at-lower-7-l04",
+    "eu-year-at-lower-7-l05",
+    "eu-year-at-lower-7-l06",
+    "eu-year-at-lower-7-l07",
+    "eu-year-at-lower-7-l08",
+    "eu-year-at-lower-7-l09"
+   ]
+  },
+  {
+   "title": "Unruhige Zeiten: Aufklärung, Reformen und Revolutionen",
+   "keys": [
+    "eu-year-at-lower-7-l10",
+    "eu-year-at-lower-7-l11",
+    "eu-year-at-lower-7-l12",
+    "eu-year-at-lower-7-l13",
+    "eu-year-at-lower-7-l14",
+    "eu-year-at-lower-7-l15",
+    "eu-year-at-lower-7-l16",
+    "eu-year-at-lower-7-l17",
+    "eu-year-at-lower-7-l18",
+    "eu-year-at-lower-7-l19"
+   ]
+  },
+  {
+   "title": "Gesellschaft im Wandel: Industrialisierung und soziale Frage",
+   "keys": [
+    "eu-year-at-lower-7-l20",
+    "eu-year-at-lower-7-l21",
+    "eu-year-at-lower-7-l22",
+    "eu-year-at-lower-7-l23",
+    "eu-year-at-lower-7-l24",
+    "eu-year-at-lower-7-l25",
+    "eu-year-at-lower-7-l26",
+    "eu-year-at-lower-7-l27"
+   ]
+  },
+  {
+   "title": "Kriegerische Zeiten: Imperialismus, Erster Weltkrieg und Migration",
+   "keys": [
+    "eu-year-at-lower-7-l28",
+    "eu-year-at-lower-7-l29",
+    "eu-year-at-lower-7-l30",
+    "eu-year-at-lower-7-l31",
+    "eu-year-at-lower-7-l32",
+    "eu-year-at-lower-7-l33",
+    "eu-year-at-lower-7-l34",
+    "eu-year-at-lower-7-l35"
+   ]
+  },
+  {
+   "title": "Politische Bildung: Identitäten, Parteien und Wahlen",
+   "keys": [
+    "eu-year-at-lower-7-l36",
+    "eu-year-at-lower-7-l37",
+    "eu-year-at-lower-7-l38",
+    "eu-year-at-lower-7-l39"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-7-l01": {
+   "de": {
+    "title": "Humanismus, Renaissance und Buchdruck",
+    "theory": "Ab dem 15. Jahrhundert beschäftigten sich Gelehrte (Humanisten) wieder mit den Schriften der Antike und stellten den Menschen und seine Fähigkeiten in den Mittelpunkt. Künstler der Renaissance („Wiedergeburt“) wie Leonardo da Vinci und Michelangelo studierten den menschlichen Körper und die Perspektive. Johannes Gutenberg erfand um 1450 den Buchdruck mit beweglichen Metallbuchstaben; um 1455 erschien seine Bibel. Bücher wurden billiger, Wissen verbreitete sich schneller.",
+    "sample": "Ein Kloster brauchte im Mittelalter für eine handgeschriebene Bibel mehrere Jahre Arbeit; eine Druckerei um 1500 konnte in derselben Zeit Hunderte Exemplare herstellen (eigene Gegenüberstellung).",
+    "worked": "Der Vergleich zeigt, warum der Buchdruck als Medienrevolution gilt: Texte konnten in großer Zahl und gleichem Wortlaut verbreitet werden. Ohne den Buchdruck hätten sich etwa Luthers Schriften wenige Jahrzehnte später nicht so rasch verbreitet.",
+    "exercises": [
+     "Erkläre die Begriffe Humanismus und Renaissance.",
+     "Nenne zwei Künstler der Renaissance und je ein Werk.",
+     "Wie funktionierte Gutenbergs Buchdruck?",
+     "Welche Folgen hatte der Buchdruck? Nenne drei.",
+     "Vergleiche die Medienrevolution des Buchdrucks mit dem Internet heute."
+    ],
+    "test": [
+     "Was bedeutet das Wort Renaissance?",
+     "Wer erfand den Buchdruck mit beweglichen Lettern?",
+     "Wann erschien die Gutenberg-Bibel ungefähr?",
+     "Was stellten die Humanisten in den Mittelpunkt?",
+     "Aus welcher Zeit stammten die Vorbilder der Renaissance?"
+    ],
+    "steps": [
+     "Erkläre zuerst, was neu gedacht wurde.",
+     "Nenne Beispiele aus Kunst und Wissenschaft.",
+     "Beschreibe die Erfindung des Buchdrucks.",
+     "Ordne die Folgen für Bildung und Religion ein.",
+     "Achtung: Gutenberg erfand nicht das Drucken überhaupt, sondern den Druck mit beweglichen, wiederverwendbaren Metallbuchstaben."
+    ],
+    "answers": [
+     "Wiedergeburt.",
+     "Johannes Gutenberg.",
+     "Um 1455.",
+     "Den Menschen und seine Fähigkeiten.",
+     "Aus der Antike."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l02": {
+   "de": {
+    "title": "Maximilian I. – Heiratspolitik und der Aufstieg Habsburgs",
+    "theory": "Maximilian I. war ab 1486 römisch-deutscher König, regierte ab 1493 die habsburgischen Länder und nahm 1508 den Kaisertitel an. Durch seine Heirat mit Maria von Burgund 1477 gewann Habsburg die reichen Niederlande. 1515 vereinbarte er in Wien eine Doppelhochzeit seiner Enkel mit den Kindern des Königs von Böhmen und Ungarn. Als König Ludwig II. 1526 bei Mohács fiel, kamen Böhmen und Ungarn an Habsburg. Maximilian liebte Turniere und Innsbruck; man nannte ihn den „letzten Ritter“.",
+    "sample": "Ein später verbreiteter Spruch lautet sinngemäß: „Kriege führen mögen andere, du, glückliches Österreich, heirate!“",
+    "worked": "Der Spruch vereinfacht: Auch Habsburg führte viele Kriege, und Heiraten brachten nur durch Zufälle wie Todesfälle ohne Erben neue Länder. Trotzdem zeigt er, wie wichtig Heiratspolitik für den Aufstieg der Dynastie war.",
+    "exercises": [
+     "Welche Länder gewann Habsburg durch die Heirat von 1477?",
+     "Was wurde bei der Doppelhochzeit 1515 vereinbart?",
+     "Warum kamen Böhmen und Ungarn 1526 an Habsburg?",
+     "Warum wurde Maximilian „der letzte Ritter“ genannt?",
+     "Beurteile den Spruch über das „glückliche Österreich“."
+    ],
+    "test": [
+     "Wen heiratete Maximilian 1477?",
+     "In welcher Stadt fand die Doppelhochzeit von 1515 statt?",
+     "Wo fiel König Ludwig II. 1526?",
+     "Wann nahm Maximilian den Kaisertitel an?",
+     "Welche Stadt in Tirol liebte Maximilian besonders?"
+    ],
+    "steps": [
+     "Nenne die Heiraten mit Jahreszahl.",
+     "Zeige, welche Länder daraus folgten.",
+     "Erkläre die Rolle von Zufällen und Todesfällen.",
+     "Beurteile die Heiratspolitik insgesamt.",
+     "Achtung: Heiraten allein brachten keine Länder – erst ein Erbfall ohne andere Erben machte sie habsburgisch."
+    ],
+    "answers": [
+     "Maria von Burgund.",
+     "In Wien.",
+     "Bei Mohács.",
+     "1508.",
+     "Innsbruck."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l03": {
+   "de": {
+    "title": "Freude an Wissen: ein neues Weltbild",
+    "theory": "Im Mittelalter stand nach der Lehre der Kirche die Erde im Mittelpunkt des Weltalls (geozentrisches Weltbild). Nikolaus Kopernikus beschrieb in einem Werk von 1543, dass die Erde und die Planeten um die Sonne kreisen (heliozentrisches Weltbild). Johannes Kepler berechnete die Planetenbahnen, Galileo Galilei beobachtete mit dem Fernrohr die Monde des Jupiter. 1633 musste Galilei vor einem kirchlichen Gericht seine Lehre widerrufen. Beobachtung und Experiment wurden wichtiger als alte Autoritäten.",
+    "sample": "Galilei sieht 1610 durch sein Fernrohr vier kleine Lichtpunkte neben dem Jupiter, die ihre Lage von Nacht zu Nacht ändern (Beschreibung seiner Beobachtung).",
+    "worked": "Die Lichtpunkte kreisen um den Jupiter – also dreht sich nicht alles um die Erde. Galilei schloss aus genauer Beobachtung auf eine neue Erklärung. Das ist der Kern der neuzeitlichen Naturwissenschaft: prüfen statt nur glauben.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen geozentrischem und heliozentrischem Weltbild.",
+     "Was entdeckte Galilei mit dem Fernrohr?",
+     "Warum musste Galilei 1633 widerrufen?",
+     "Was bedeutet es, dass Beobachtung wichtiger wurde als Autoritäten?",
+     "Nenne eine heutige Entdeckung, die unser Weltbild verändert hat."
+    ],
+    "test": [
+     "Was steht im geozentrischen Weltbild im Mittelpunkt?",
+     "Wann erschien das Werk des Kopernikus?",
+     "Welches Gerät nutzte Galilei?",
+     "Wer berechnete die Planetenbahnen?",
+     "Wann musste Galilei widerrufen?"
+    ],
+    "steps": [
+     "Beschreibe das alte Weltbild.",
+     "Erkläre, was Kopernikus, Kepler und Galilei herausfanden.",
+     "Zeige, wie sie zu ihren Ergebnissen kamen.",
+     "Beschreibe die Reaktion der Kirche.",
+     "Achtung: Gebildete Menschen im Mittelalter wussten bereits, dass die Erde eine Kugel ist – neu war die Sonne im Mittelpunkt."
+    ],
+    "answers": [
+     "Die Erde.",
+     "1543.",
+     "Das Fernrohr.",
+     "Johannes Kepler.",
+     "1633."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l04": {
+   "de": {
+    "title": "Ein Mönch spaltet die Kirche: die Reformation",
+    "theory": "Viele Menschen kritisierten um 1500 Missstände in der Kirche, etwa den Verkauf von Ablassbriefen gegen Sündenstrafen. Der Mönch Martin Luther veröffentlichte 1517 seine 95 Thesen. Er lehrte, dass der Mensch allein durch den Glauben und die Gnade Gottes gerettet werde und die Bibel die einzige Richtschnur sei. Auf dem Reichstag zu Worms 1521 widerrief er nicht; er übersetzte die Bibel ins Deutsche. Der Augsburger Religionsfriede von 1555 erlaubte den Landesherren, die Religion ihrer Untertanen zu bestimmen.",
+    "sample": "Ein Flugblatt um 1520 zeigt links einen Prediger mit offener Bibel, rechts einen Ablasshändler, der Münzen in eine Kiste wirft (Beschreibung eines Bildtyps).",
+    "worked": "Das Flugblatt ist Propaganda für die Reformation: Die Bibel steht für Wahrheit, der Geldkasten für Gier. Weil viele Menschen nicht lesen konnten, wirkten Bilder besonders stark. Man muss also fragen, wer das Blatt mit welcher Absicht drucken ließ.",
+    "exercises": [
+     "Was kritisierte Luther am Ablasshandel?",
+     "Fasse Luthers wichtigste Lehren in drei Sätzen zusammen.",
+     "Warum war die Bibelübersetzung so wichtig?",
+     "Was regelte der Augsburger Religionsfriede?",
+     "Analysiere ein reformatorisches Flugblatt: Wer ist gut, wer böse dargestellt?"
+    ],
+    "test": [
+     "Wann veröffentlichte Luther seine 95 Thesen?",
+     "Was versprachen Ablassbriefe?",
+     "Wo musste sich Luther 1521 verantworten?",
+     "In welche Sprache übersetzte Luther die Bibel?",
+     "Wer bestimmte nach 1555 die Religion der Untertanen?"
+    ],
+    "steps": [
+     "Nenne die Missstände in der Kirche.",
+     "Erkläre Luthers Antwort darauf.",
+     "Beschreibe den Verlauf bis 1521.",
+     "Erkläre die Folgen bis 1555.",
+     "Achtung: Luther wollte die Kirche zuerst erneuern, nicht eine neue Kirche gründen."
+    ],
+    "answers": [
+     "1517.",
+     "Den Nachlass von Sündenstrafen gegen Geld.",
+     "Auf dem Reichstag zu Worms.",
+     "Ins Deutsche.",
+     "Der Landesherr."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l05": {
+   "de": {
+    "title": "Gegenreformation und Dreißigjähriger Krieg",
+    "theory": "Die katholische Kirche reagierte auf die Reformation mit dem Konzil von Trient (1545–1563), das Missstände abstellte und die katholische Lehre festlegte. Der Jesuitenorden gründete Schulen und Universitäten. Die Habsburger setzten in ihren Ländern die katholische Religion durch: Protestanten mussten konvertieren, auswandern oder ihren Glauben heimlich leben (Geheimprotestanten). Der Konflikt zwischen den Konfessionen mündete in den Dreißigjährigen Krieg (1618–1648), der weite Gebiete Mitteleuropas verwüstete und 1648 mit dem Westfälischen Frieden endete.",
+    "sample": "Eine Bauernfamilie im oberösterreichischen Salzkammergut versteckt um 1700 eine evangelische Bibel unter den Bodendielen und betet nur im Geheimen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Folgen der Gegenreformation für einfache Menschen: Religion war keine Privatsache. Wer entdeckt wurde, musste mit Strafen oder Ausweisung rechnen. Erst das Toleranzpatent Josephs II. von 1781 erlaubte Evangelischen wieder die Religionsausübung.",
+    "exercises": [
+     "Was beschloss das Konzil von Trient?",
+     "Welche Rolle spielten die Jesuiten?",
+     "Welche Möglichkeiten hatten Protestanten in den habsburgischen Ländern?",
+     "Wann und womit endete der Dreißigjährige Krieg?",
+     "Was waren Geheimprotestanten?"
+    ],
+    "test": [
+     "Wann tagte das Konzil von Trient?",
+     "Welcher Orden gründete viele Schulen?",
+     "Wie lange dauerte der Dreißigjährige Krieg?",
+     "Wie heißt der Friede von 1648?",
+     "Seit wann durften Evangelische in Österreich wieder ihren Glauben ausüben?"
+    ],
+    "steps": [
+     "Nenne die Antworten der katholischen Kirche.",
+     "Beschreibe die Politik der Habsburger.",
+     "Zeige die Folgen für Menschen anderer Konfession.",
+     "Verbinde die Konflikte mit dem Krieg von 1618.",
+     "Achtung: Im Dreißigjährigen Krieg ging es nicht nur um Religion, sondern auch um Macht in Europa."
+    ],
+    "answers": [
+     "1545–1563.",
+     "Die Jesuiten.",
+     "30 Jahre (1618–1648).",
+     "Westfälischer Friede.",
+     "Seit dem Toleranzpatent 1781."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l06": {
+   "de": {
+    "title": "Verfolgung und Bestrafung: Hexenprozesse",
+    "theory": "Zwischen etwa 1560 und 1680 erreichte die Hexenverfolgung in Europa ihren Höhepunkt. In Zeiten von Missernten, Seuchen und Kriegen suchten Menschen Schuldige. Angeklagte wurden gefoltert, bis sie gestanden und weitere Namen nannten; viele wurden verbrannt. Die meisten Opfer waren Frauen, aber auch Männer und Kinder. In Salzburg wurden bei den Zauberer-Jackl-Prozessen (1675–1690) rund 140 Menschen hingerichtet, darunter viele junge Bettler. Aufklärer wie Friedrich Spee kritisierten die Folter.",
+    "sample": "Nach einem Hagelsturm, der die Ernte vernichtet, beschuldigen Nachbarn eine alte Witwe, die Heilkräuter sammelt, das Unwetter gemacht zu haben (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt typische Muster: eine Katastrophe, eine Außenseiterin und Gerüchte. Unter Folter gestanden Menschen fast alles. Heute spricht man von Sündenbock-Denken – es kommt auch in der Gegenwart vor, etwa bei Verschwörungserzählungen.",
+    "exercises": [
+     "Wann erreichte die Hexenverfolgung ihren Höhepunkt?",
+     "Warum suchten Menschen in Krisenzeiten nach Schuldigen?",
+     "Welche Rolle spielte die Folter in Hexenprozessen?",
+     "Was geschah bei den Zauberer-Jackl-Prozessen in Salzburg?",
+     "Wo begegnet dir heute Sündenbock-Denken?"
+    ],
+    "test": [
+     "Wer waren die meisten Opfer der Hexenverfolgung?",
+     "Wie viele Menschen wurden bei den Zauberer-Jackl-Prozessen hingerichtet?",
+     "Wer kritisierte die Folter in Hexenprozessen?",
+     "Was wurde den Angeklagten oft vorgeworfen?",
+     "Warum nannten Gefolterte weitere Namen?"
+    ],
+    "steps": [
+     "Beschreibe die Krisen der Zeit.",
+     "Erkläre, wie Anschuldigungen entstanden.",
+     "Beschreibe den Ablauf eines Prozesses mit Folter.",
+     "Bewerte die Verfolgung aus heutiger Sicht.",
+     "Achtung: Die Hexenverfolgung war vor allem ein Phänomen der Frühen Neuzeit, nicht des „finsteren Mittelalters“."
+    ],
+    "answers": [
+     "Frauen.",
+     "Rund 140.",
+     "Friedrich Spee.",
+     "Schadenzauber, etwa Unwetter oder Krankheiten.",
+     "Um die Folter zu beenden."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l07": {
+   "de": {
+    "title": "Geld regiert die Welt: Fugger, Silber und Bauernkriege",
+    "theory": "Um 1500 wurden Kaufleute und Bankiers sehr mächtig. Die Augsburger Familie Fugger machte ein Vermögen mit Handel und Bergbau, unter anderem mit dem Silber aus Schwaz in Tirol, das damals eines der größten Bergbauzentren Europas war. Jakob Fugger lieh 1519 Karl V. viel Geld für seine Wahl zum König. Gleichzeitig verschlechterte sich die Lage der Bauern. 1525 kam es zu großen Bauernaufständen; in Tirol forderte Michael Gaismair eine gerechtere Ordnung. Die Aufstände wurden blutig niedergeschlagen.",
+    "sample": "Ein Brief Jakob Fuggers an Karl V. erinnert den Herrscher sinngemäß daran, dass er ohne Fuggers Geld die Krone nicht erlangt hätte (zusammengefasst).",
+    "worked": "Der Brief zeigt ein neues Machtverhältnis: Ein Kaufmann erinnert einen Kaiser an seine Schulden. Geld wurde zu einer politischen Macht. Dieses Wirtschaften mit Kapital, Krediten und Gewinnen nennt man Frühkapitalismus.",
+    "exercises": [
+     "Womit verdienten die Fugger ihr Vermögen?",
+     "Welche Bedeutung hatte Schwaz um 1500?",
+     "Warum war Karl V. von den Fuggern abhängig?",
+     "Was forderte Michael Gaismair?",
+     "Erkläre den Begriff Frühkapitalismus."
+    ],
+    "test": [
+     "Aus welcher Stadt stammten die Fugger?",
+     "Welches Metall wurde in Schwaz abgebaut?",
+     "Wem lieh Jakob Fugger 1519 Geld?",
+     "In welchem Jahr kam es zu großen Bauernaufständen?",
+     "Wer führte die Tiroler Bauern an?"
+    ],
+    "steps": [
+     "Beschreibe die Geschäfte der Fugger.",
+     "Zeige die Verbindung von Geld und Politik.",
+     "Beschreibe die Lage der Bauern.",
+     "Erkläre Ursachen und Folgen der Aufstände.",
+     "Achtung: Reichtum der Kaufleute bedeutete nicht Wohlstand für alle – die Gegensätze wurden größer."
+    ],
+    "answers": [
+     "Augsburg.",
+     "Silber.",
+     "Karl V.",
+     "1525.",
+     "Michael Gaismair."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l08": {
+   "de": {
+    "title": "Absolutismus und Barock",
+    "theory": "Im 17. und 18. Jahrhundert beanspruchten viele Herrscher die alleinige Macht, ohne Mitbestimmung von Ständen – man nennt das Absolutismus. Vorbild war Ludwig XIV. von Frankreich (regierte 1643–1715) mit seinem Schloss Versailles. Ein stehendes Heer, Beamte und eine Wirtschaftspolitik, die Exporte förderte (Merkantilismus), sicherten die Macht. Der Baustil des Barock zeigte Macht und Glauben mit Prunk, Kuppeln und Gold. In Österreich entstanden Schloss Schönbrunn, Stift Melk und die Karlskirche.",
+    "sample": "Ein Hofzeremoniell: Beim Aufstehen des Königs reichen ihm Adelige in genauer Rangfolge Hemd und Schuhe; wer dabei sein darf, gilt als besonders angesehen (eigene Beschreibung).",
+    "worked": "Das Zeremoniell machte den Adel abhängig vom König: Statt auf eigenen Gütern Macht auszuüben, wetteiferte er um Nähe zum Herrscher. Prunk und Ritual waren also politische Werkzeuge.",
+    "exercises": [
+     "Erkläre den Begriff Absolutismus.",
+     "Welche Mittel sicherten die Macht eines absoluten Herrschers?",
+     "Was ist Merkantilismus?",
+     "Nenne drei barocke Bauwerke in Österreich.",
+     "Warum ließ Ludwig XIV. den Adel nach Versailles kommen?"
+    ],
+    "test": [
+     "Wer gilt als Vorbild des Absolutismus?",
+     "Wie hieß das Schloss Ludwigs XIV.?",
+     "Was förderte der Merkantilismus?",
+     "Welcher Baustil prägte diese Zeit?",
+     "In welcher Stadt steht die Karlskirche?"
+    ],
+    "steps": [
+     "Kläre, wer die Macht hatte.",
+     "Nenne die Werkzeuge der Macht.",
+     "Erkläre die Rolle von Prunk und Zeremoniell.",
+     "Suche barocke Spuren in Österreich.",
+     "Achtung: Auch absolute Herrscher waren nicht völlig frei – sie brauchten Geld, Beamte und die Treue des Adels."
+    ],
+    "answers": [
+     "Ludwig XIV. von Frankreich.",
+     "Versailles.",
+     "Exporte und eigene Manufakturen.",
+     "Der Barock.",
+     "In Wien."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l09": {
+   "de": {
+    "title": "Österreichs Weg zur Großmacht",
+    "theory": "Das Osmanische Reich belagerte Wien zweimal, 1529 und 1683. Bei der zweiten Belagerung befreite ein Entsatzheer unter dem polnischen König Jan III. Sobieski und Herzog Karl von Lothringen die Stadt am 12. September 1683 in der Schlacht am Kahlenberg. Danach eroberten habsburgische Truppen, unter anderem geführt von Prinz Eugen von Savoyen, Ungarn zurück. Im Frieden von Karlowitz 1699 kam Ungarn großteils an Habsburg. Österreich wurde zur Großmacht; die Pragmatische Sanktion von 1713 sollte die Länder ungeteilt vererben.",
+    "sample": "Viele Wiener Legenden ranken sich um 1683 – etwa die Erzählung, das Kipferl oder das erste Kaffeehaus seien direkt aus der Belagerung entstanden (eigenes Beispiel).",
+    "worked": "Solche Legenden sind spätere Erzählungen, die sich kaum belegen lassen. Sie zeigen aber, wie stark 1683 in der Erinnerungskultur Wiens verankert ist. Historiker unterscheiden zwischen dem Ereignis und den späteren Mythen darüber.",
+    "exercises": [
+     "Wann belagerten die Osmanen Wien?",
+     "Wer führte das Entsatzheer 1683 an?",
+     "Welche Rolle spielte Prinz Eugen?",
+     "Was regelte der Frieden von Karlowitz?",
+     "Warum sind Legenden über 1683 keine verlässlichen Quellen?"
+    ],
+    "test": [
+     "Wann fand die Schlacht am Kahlenberg statt?",
+     "Welcher polnische König half Wien 1683?",
+     "Welches Land kam 1699 großteils an Habsburg?",
+     "Was sollte die Pragmatische Sanktion sichern?",
+     "Wann war die erste Belagerung Wiens?"
+    ],
+    "steps": [
+     "Nenne die beiden Belagerungen.",
+     "Beschreibe den Entsatz von 1683.",
+     "Erkläre die Folgen bis 1699.",
+     "Unterscheide Ereignis und spätere Legenden.",
+     "Achtung: Die „Türkenkriege“ werden heute auch aus osmanischer Sicht erzählt – Feindbilder von damals sind keine neutrale Darstellung."
+    ],
+    "answers": [
+     "Am 12. September 1683.",
+     "Jan III. Sobieski.",
+     "Ungarn.",
+     "Die ungeteilte Vererbung der habsburgischen Länder.",
+     "1529."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l10": {
+   "de": {
+    "title": "Absolutismus gegen Aufklärung",
+    "theory": "Im 18. Jahrhundert forderten Aufklärer, dass Menschen ihren Verstand selbst gebrauchen und Traditionen kritisch prüfen. Immanuel Kant schrieb 1784: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“ John Locke vertrat natürliche Rechte auf Leben, Freiheit und Eigentum. Montesquieu verlangte 1748 die Teilung der Staatsgewalt in Gesetzgebung, Ausführung und Rechtsprechung. Rousseau sah das Volk als Träger der Macht. Diese Ideen stellten den Absolutismus in Frage.",
+    "sample": "Gewaltenteilung im Schaubild (eigene Übersicht): Parlament macht Gesetze – Regierung führt sie aus – Gerichte urteilen unabhängig.",
+    "worked": "Wenn eine Person alle drei Gewalten besitzt, kann sie Gesetze machen, ausführen und selbst darüber urteilen – niemand kontrolliert sie. Die Teilung verhindert Machtmissbrauch. Österreich ist heute nach diesem Prinzip organisiert.",
+    "exercises": [
+     "Was forderten die Aufklärer? Nenne drei Ideen.",
+     "Erkläre Kants Satz in eigenen Worten.",
+     "Welche Rechte forderte John Locke?",
+     "Erkläre Montesquieus Gewaltenteilung.",
+     "Warum gefährdeten diese Ideen den Absolutismus?"
+    ],
+    "test": [
+     "Wann schrieb Kant seinen Aufsatz über Aufklärung?",
+     "Welche drei Gewalten unterschied Montesquieu?",
+     "Wer sah das Volk als Träger der Macht?",
+     "Was soll Gewaltenteilung verhindern?",
+     "Welche natürlichen Rechte nannte Locke?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Aufklärer.",
+     "Erkläre ihre Kernideen.",
+     "Vergleiche sie mit dem Absolutismus.",
+     "Suche Spuren der Aufklärung in unserer Verfassung.",
+     "Achtung: Gewaltenteilung heißt nicht, dass es drei Herrscher gibt, sondern dass sich Institutionen gegenseitig kontrollieren."
+    ],
+    "answers": [
+     "1784.",
+     "Gesetzgebung, Ausführung, Rechtsprechung.",
+     "Rousseau.",
+     "Machtmissbrauch.",
+     "Leben, Freiheit und Eigentum."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l11": {
+   "de": {
+    "title": "Maria Theresia (1740–1780)",
+    "theory": "Maria Theresia übernahm 1740 mit 23 Jahren die habsburgischen Länder. Mehrere Staaten erkannten die Pragmatische Sanktion nicht an; im Österreichischen Erbfolgekrieg verlor sie Schlesien an Preußen. Danach reformierte sie den Staat: eine zentrale Verwaltung, ein modernes Heer, ein einheitliches Steuersystem und 1774 die Allgemeine Schulordnung mit Unterrichtspflicht. Sie hatte 16 Kinder. Kaiser war formal ihr Ehemann Franz I. Stephan; sie selbst war Erzherzogin, Königin von Ungarn und Böhmen.",
+    "sample": "Die Allgemeine Schulordnung von 1774 verlangte, dass Kinder zwischen sechs und zwölf Jahren eine Schule besuchen – in vielen Dörfern wurden dafür erst Schulen und Lehrer gesucht (zusammengefasst).",
+    "worked": "Maria Theresia wollte gebildete, gehorsame Untertanen und tüchtige Soldaten und Beamte. Die Schulpflicht war also auch ein Mittel zur Stärkung des Staates. In der Praxis dauerte es Jahrzehnte, bis tatsächlich alle Kinder zur Schule gingen.",
+    "exercises": [
+     "Warum musste Maria Theresia um ihr Erbe kämpfen?",
+     "Welches Gebiet verlor sie an Preußen?",
+     "Nenne vier Reformen Maria Theresias.",
+     "Warum führte sie die Unterrichtspflicht ein?",
+     "War Maria Theresia Kaiserin? Erkläre genau."
+    ],
+    "test": [
+     "Wann übernahm Maria Theresia die Herrschaft?",
+     "Wie heißt der Krieg um ihr Erbe?",
+     "Wann wurde die Allgemeine Schulordnung erlassen?",
+     "Wie viele Kinder hatte Maria Theresia?",
+     "Wer war formal Kaiser?"
+    ],
+    "steps": [
+     "Beschreibe die Lage im Jahr 1740.",
+     "Erkläre den Krieg und seine Folgen.",
+     "Liste die Reformen nach Bereichen auf.",
+     "Beurteile die Ziele der Reformen.",
+     "Achtung: Maria Theresia wird oft „Kaiserin“ genannt, gekrönte Kaiserin aus eigenem Recht war sie aber nicht."
+    ],
+    "answers": [
+     "1740.",
+     "Österreichischer Erbfolgekrieg.",
+     "1774.",
+     "16.",
+     "Ihr Ehemann Franz I. Stephan."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l12": {
+   "de": {
+    "title": "Joseph II. (1780–1790) und die Pro-und-Kontra-Diskussion",
+    "theory": "Joseph II., Sohn Maria Theresias, regierte ab 1780 allein und wollte den Staat nach Ideen der Aufklärung umbauen („aufgeklärter Absolutismus“). Mit dem Toleranzpatent von 1781 erlaubte er Evangelischen und Orthodoxen die Religionsausübung; 1781 hob er die Leibeigenschaft in Böhmen und Mähren auf. Er schloss viele Klöster, gründete 1784 das Allgemeine Krankenhaus in Wien und machte Deutsch zur Amtssprache. Viele Reformen stießen auf Widerstand; einige musste er vor seinem Tod 1790 zurücknehmen.",
+    "sample": "Diskussionsfrage: „War Joseph II. ein guter Herrscher?“ Pro: Toleranz, Krankenhaus, Ende der Leibeigenschaft. Kontra: Reformen ohne Mitsprache, Deutsch als Amtssprache gegen den Willen vieler Völker (eigene Gegenüberstellung).",
+    "worked": "Bei einer Pro-und-Kontra-Diskussion sammelt man Argumente beider Seiten, belegt sie mit Fakten und hört einander zu. Joseph wollte „alles für das Volk, nichts durch das Volk“ – gute Ziele, aber ohne Beteiligung der Betroffenen. Am Ende steht ein begründetes eigenes Urteil.",
+    "exercises": [
+     "Was versteht man unter aufgeklärtem Absolutismus?",
+     "Was erlaubte das Toleranzpatent von 1781?",
+     "Nenne vier Reformen Josephs II.",
+     "Warum stießen viele Reformen auf Widerstand?",
+     "Bereite drei Pro- und drei Kontra-Argumente zu Joseph II. vor."
+    ],
+    "test": [
+     "Wann erließ Joseph II. das Toleranzpatent?",
+     "Wann wurde das Allgemeine Krankenhaus gegründet?",
+     "Wo hob Joseph 1781 die Leibeigenschaft auf?",
+     "Welche Sprache machte er zur Amtssprache?",
+     "Bis wann regierte Joseph II.?"
+    ],
+    "steps": [
+     "Sammle Argumente für beide Seiten.",
+     "Belege jedes Argument mit einem Beispiel.",
+     "Höre die Gegenargumente genau an.",
+     "Formuliere ein begründetes Urteil über Joseph II.",
+     "Achtung: Ein Argument ohne Beleg ist nur eine Behauptung – nenne immer ein Beispiel."
+    ],
+    "answers": [
+     "1781.",
+     "1784.",
+     "In Böhmen und Mähren.",
+     "Deutsch.",
+     "Bis 1790."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l13": {
+   "de": {
+    "title": "Jüdisches Leben in Österreich im 18. und 19. Jahrhundert",
+    "theory": "Im 18. Jahrhundert durften Jüdinnen und Juden in Wien nur mit besonderer Erlaubnis („Toleranz“) und gegen hohe Abgaben leben; Berufe, Wohnorte und Heiraten waren eingeschränkt. Das Toleranzpatent Josephs II. für die Juden Wiens und Niederösterreichs von 1782 öffnete Schulen, Universitäten und Gewerbe, verlangte aber Anpassung. Erst das Staatsgrundgesetz von 1867 brachte die volle rechtliche Gleichstellung. Danach zogen viele Jüdinnen und Juden aus Böhmen, Mähren, Ungarn und Galizien nach Wien und prägten Wirtschaft, Wissenschaft und Kultur.",
+    "sample": "Während des Wiener Kongresses 1814/15 lud die jüdische Bankiersgattin Fanny von Arnstein Diplomaten, Künstler und Adelige in ihren berühmten Salon ein.",
+    "worked": "Fanny von Arnstein gehörte zu einer kleinen, reichen Oberschicht mit Sonderrechten. Die Mehrheit der jüdischen Bevölkerung lebte damals mit vielen Einschränkungen. Das Beispiel zeigt: Man muss soziale Unterschiede innerhalb einer Gruppe beachten.",
+    "exercises": [
+     "Welche Einschränkungen galten für Juden im 18. Jahrhundert in Wien?",
+     "Was änderte das Toleranzpatent von 1782?",
+     "Wann erhielten Juden in Österreich die volle Gleichberechtigung?",
+     "Woher kamen nach 1867 viele jüdische Zuwanderer nach Wien?",
+     "Warum ist der Salon der Fanny von Arnstein nicht typisch für alle Juden ihrer Zeit?"
+    ],
+    "test": [
+     "Was bedeutete „Toleranz“ für Juden im 18. Jahrhundert?",
+     "Für welche Gebiete galt das Judenpatent von 1782?",
+     "Welches Gesetz brachte 1867 die Gleichstellung?",
+     "Wer führte während des Wiener Kongresses einen berühmten Salon?",
+     "Welche Bereiche öffnete das Patent von 1782?"
+    ],
+    "steps": [
+     "Beschreibe die rechtliche Lage vor 1782.",
+     "Erkläre die Änderungen durch Joseph II.",
+     "Zeige die Gleichstellung von 1867.",
+     "Unterscheide verschiedene soziale Gruppen.",
+     "Achtung: Rechtliche Gleichstellung beendete den Antisemitismus nicht – er nahm im späten 19. Jahrhundert sogar zu."
+    ],
+    "answers": [
+     "Eine teure Sondererlaubnis zum Aufenthalt.",
+     "Für Wien und Niederösterreich.",
+     "Das Staatsgrundgesetz.",
+     "Fanny von Arnstein.",
+     "Schulen, Universitäten und Gewerbe."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l14": {
+   "de": {
+    "title": "Glorreiches Großbritannien: Parlament statt absoluter König",
+    "theory": "In England stritten im 17. Jahrhundert Könige und Parlament um die Macht. Nach einem Bürgerkrieg und der Hinrichtung König Karls I. 1649 wurde der katholische König Jakob II. 1688 ohne großes Blutvergießen abgesetzt („Glorreiche Revolution“). Wilhelm von Oranien und Maria II. mussten 1689 die Bill of Rights anerkennen: Ohne Zustimmung des Parlaments durfte der König keine Steuern erheben, keine Gesetze aufheben und kein Heer im Frieden halten. England wurde eine konstitutionelle Monarchie.",
+    "sample": "Auszug aus der Bill of Rights 1689 (sinngemäß): Die Wahlen der Parlamentsmitglieder sollen frei sein, und Reden im Parlament dürfen außerhalb nicht verfolgt werden.",
+    "worked": "Diese Regeln schützen das Parlament vor dem König: freie Wahlen und Redefreiheit der Abgeordneten. Viele heutige Demokratien, auch Österreich, kennen ähnliche Rechte wie die Immunität von Abgeordneten.",
+    "exercises": [
+     "Worum stritten König und Parlament in England?",
+     "Warum heißt die Revolution von 1688 „glorreich“?",
+     "Was regelte die Bill of Rights?",
+     "Erkläre den Begriff konstitutionelle Monarchie.",
+     "Vergleiche England um 1700 mit dem absolutistischen Frankreich."
+    ],
+    "test": [
+     "Wann wurde Karl I. hingerichtet?",
+     "Welcher König wurde 1688 abgesetzt?",
+     "Wann wurde die Bill of Rights erlassen?",
+     "Wer musste der Erhebung von Steuern zustimmen?",
+     "Wie nennt man eine Monarchie mit Verfassung?"
+    ],
+    "steps": [
+     "Beschreibe den Konflikt zwischen König und Parlament.",
+     "Erkläre die Ereignisse von 1688/89.",
+     "Fasse die Regeln der Bill of Rights zusammen.",
+     "Vergleiche mit dem Absolutismus.",
+     "Achtung: Die Bill of Rights war noch keine Demokratie – nur wenige wohlhabende Männer durften wählen."
+    ],
+    "answers": [
+     "1649.",
+     "Jakob II.",
+     "1689.",
+     "Das Parlament.",
+     "Konstitutionelle Monarchie."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l15": {
+   "de": {
+    "title": "Unabhängig! Die Gründung der USA",
+    "theory": "Die 13 britischen Kolonien in Nordamerika sollten Steuern zahlen, ohne im britischen Parlament vertreten zu sein („No taxation without representation“). Nach der Boston Tea Party 1773 kam es zum Krieg. Am 4. Juli 1776 erklärten die Kolonien ihre Unabhängigkeit: Alle Menschen seien gleich geschaffen und hätten Rechte auf Leben, Freiheit und das Streben nach Glück. Die Verfassung von 1787 schuf eine Republik mit Gewaltenteilung. Doch versklavte Afroamerikaner, Native Americans und Frauen blieben ausgeschlossen.",
+    "sample": "Thomas Jefferson, der Hauptverfasser der Unabhängigkeitserklärung, besaß selbst über 600 versklavte Menschen im Lauf seines Lebens.",
+    "worked": "Der Widerspruch ist deutlich: Die Erklärung spricht von Gleichheit, ihr Autor hielt Menschen als Eigentum. Die Ideale der Aufklärung galten zunächst nicht für alle. Der Kampf um ihre Umsetzung dauerte in den USA bis weit ins 20. Jahrhundert.",
+    "exercises": [
+     "Was bedeutet „No taxation without representation“?",
+     "Was geschah bei der Boston Tea Party?",
+     "Welche Rechte nennt die Unabhängigkeitserklärung?",
+     "Was regelte die Verfassung von 1787?",
+     "Wer war von den neuen Rechten ausgeschlossen?"
+    ],
+    "test": [
+     "Wann erklärten die Kolonien ihre Unabhängigkeit?",
+     "Wie viele Kolonien gab es?",
+     "Wann fand die Boston Tea Party statt?",
+     "Wer war Hauptverfasser der Unabhängigkeitserklärung?",
+     "Wann entstand die Verfassung der USA?"
+    ],
+    "steps": [
+     "Nenne die Ursachen des Konflikts.",
+     "Beschreibe den Weg zur Unabhängigkeit.",
+     "Fasse die neuen Rechte zusammen.",
+     "Prüfe, für wen sie galten.",
+     "Achtung: „Alle Menschen sind gleich“ bedeutete 1776 in der Praxis nur weiße Männer mit Besitz."
+    ],
+    "answers": [
+     "Am 4. Juli 1776.",
+     "13.",
+     "1773.",
+     "Thomas Jefferson.",
+     "1787."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l16": {
+   "de": {
+    "title": "Revolution! Frankreich 1789",
+    "theory": "Frankreich war 1789 hoch verschuldet; der Dritte Stand (Bürger und Bauern, etwa 98 Prozent der Bevölkerung) trug die Steuerlast, Klerus und Adel hatten Vorrechte. Bei den Generalständen erklärte sich der Dritte Stand zur Nationalversammlung und schwor im Ballhaus, nicht auseinanderzugehen, bis Frankreich eine Verfassung habe. Am 14. Juli 1789 stürmte das Volk von Paris die Bastille. Die Revolution schaffte die Vorrechte ab, König Ludwig XVI. wurde 1793 hingerichtet, ebenso Königin Marie Antoinette, eine Tochter Maria Theresias. Es folgte eine Schreckensherrschaft unter Robespierre.",
+    "sample": "Eine Karikatur von 1789 zeigt einen alten Bauern, der gebückt einen Geistlichen und einen Adeligen auf dem Rücken trägt (Beschreibung eines bekannten Bildtyps).",
+    "worked": "Die Karikatur zeigt die Ständegesellschaft aus der Sicht des Dritten Standes: Er trägt die Last, die anderen profitieren. Beim Analysieren einer Karikatur beschreibt man Figuren und Symbole, deutet sie und fragt nach der Absicht des Zeichners.",
+    "exercises": [
+     "Nenne drei Ursachen der Französischen Revolution.",
+     "Was geschah beim Ballhausschwur?",
+     "Warum gilt der 14. Juli als Beginn der Revolution?",
+     "Was geschah mit König und Königin?",
+     "Analysiere die Karikatur mit dem gebückten Bauern."
+    ],
+    "test": [
+     "Wann wurde die Bastille gestürmt?",
+     "Wie viel Prozent der Bevölkerung gehörten zum Dritten Stand?",
+     "Wann wurde Ludwig XVI. hingerichtet?",
+     "Wessen Tochter war Marie Antoinette?",
+     "Wer führte die Schreckensherrschaft an?"
+    ],
+    "steps": [
+     "Beschreibe die Lage vor 1789.",
+     "Ordne die Ereignisse von 1789 zeitlich.",
+     "Erkläre die Radikalisierung bis 1793.",
+     "Beurteile Errungenschaften und Gewalt.",
+     "Achtung: Der Sturm auf die Bastille befreite nur sieben Gefangene – seine Bedeutung war vor allem symbolisch."
+    ],
+    "answers": [
+     "Am 14. Juli 1789.",
+     "Etwa 98 Prozent.",
+     "1793.",
+     "Maria Theresias.",
+     "Robespierre."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l17": {
+   "de": {
+    "title": "Menschenrechte und Frauenrechte 1789–1791",
+    "theory": "Am 26. August 1789 verkündete die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte: Die Menschen werden frei und gleich an Rechten geboren; dazu gehören Freiheit, Eigentum, Sicherheit und Widerstand gegen Unterdrückung, Meinungs- und Religionsfreiheit. Frauen erhielten aber kein Wahlrecht. Olympe de Gouges veröffentlichte 1791 die Erklärung der Rechte der Frau und Bürgerin. Sie wurde 1793 hingerichtet. Die Erklärung von 1789 wurde zum Vorbild späterer Grundrechte.",
+    "sample": "Olympe de Gouges schrieb sinngemäß: Wenn die Frau das Recht hat, das Schafott zu besteigen, muss sie auch das Recht haben, die Rednertribüne zu besteigen.",
+    "worked": "Ihr Argument ist logisch: Frauen konnten für politische Taten bestraft werden, durften aber nicht politisch mitreden. Damit deckte sie den Widerspruch der Revolution auf. Ihr Schicksal zeigt, wie gefährlich solche Forderungen damals waren.",
+    "exercises": [
+     "Welche Rechte nennt die Erklärung von 1789?",
+     "Wer war von politischen Rechten ausgeschlossen?",
+     "Was forderte Olympe de Gouges?",
+     "Erkläre ihr Argument mit Schafott und Rednertribüne.",
+     "Vergleiche die Erklärung von 1789 mit den Grundrechten in Österreich heute."
+    ],
+    "test": [
+     "Wann wurde die Erklärung der Menschen- und Bürgerrechte verkündet?",
+     "Wann veröffentlichte Olympe de Gouges ihre Erklärung?",
+     "Was geschah 1793 mit Olympe de Gouges?",
+     "Erhielten Frauen 1789 das Wahlrecht?",
+     "Wie werden die Menschen laut Erklärung geboren?"
+    ],
+    "steps": [
+     "Lies die wichtigsten Rechte.",
+     "Prüfe, für wen sie galten.",
+     "Vergleiche mit den Forderungen von Olympe de Gouges.",
+     "Beurteile die Bedeutung bis heute.",
+     "Achtung: Eine Erklärung von Rechten bedeutet noch nicht, dass alle sie tatsächlich ausüben können."
+    ],
+    "answers": [
+     "Am 26. August 1789.",
+     "1791.",
+     "Sie wurde hingerichtet.",
+     "Nein.",
+     "Frei und gleich an Rechten."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l18": {
+   "de": {
+    "title": "Napoleon verändert Europa",
+    "theory": "Napoleon Bonaparte, ein erfolgreicher General, übernahm 1799 die Macht und krönte sich 1804 zum Kaiser der Franzosen. Sein Gesetzbuch (Code civil, 1804) brachte Gleichheit vor dem Gesetz und blieb lange Vorbild. Er besiegte Österreich mehrmals; 1804 begründete Franz II. das Kaisertum Österreich, 1806 legte er die Krone des Heiligen Römischen Reiches nieder. 1809 siegte Erzherzog Karl bei Aspern, im selben Jahr erhoben sich die Tiroler unter Andreas Hofer. Nach dem Russlandfeldzug 1812 wurde Napoleon 1815 bei Waterloo endgültig besiegt.",
+    "sample": "Ein Tiroler Bauer kämpft 1809 am Bergisel gegen bayerische und französische Truppen, weil Tirol an Bayern gefallen ist und Bräuche sowie kirchliche Feiertage verboten wurden (eigenes Beispiel).",
+    "worked": "Der Tiroler Aufstand verband Treue zu Habsburg, Religion und Widerstand gegen Fremdherrschaft. Andreas Hofer wurde 1810 in Mantua erschossen und später zum Nationalhelden stilisiert. Historiker fragen heute, wie dieses Heldenbild entstanden ist.",
+    "exercises": [
+     "Wie kam Napoleon an die Macht?",
+     "Was regelte der Code civil?",
+     "Was geschah 1804 und 1806 mit dem Kaisertitel der Habsburger?",
+     "Warum erhoben sich die Tiroler 1809?",
+     "Wie wurde Andreas Hofer später erinnert?"
+    ],
+    "test": [
+     "Wann krönte sich Napoleon zum Kaiser?",
+     "Wann endete das Heilige Römische Reich?",
+     "Wer besiegte Napoleon 1809 bei Aspern?",
+     "Wer führte den Tiroler Aufstand an?",
+     "Wo wurde Napoleon 1815 endgültig besiegt?"
+    ],
+    "steps": [
+     "Ordne Napoleons Aufstieg zeitlich.",
+     "Nenne seine Reformen.",
+     "Beschreibe die Folgen für Österreich und Tirol.",
+     "Untersuche, wie Helden später erinnert werden.",
+     "Achtung: 1804 entstand das Kaisertum Österreich, 1806 endete das Heilige Römische Reich – verwechsle die beiden Daten nicht."
+    ],
+    "answers": [
+     "1804.",
+     "1806.",
+     "Erzherzog Karl.",
+     "Andreas Hofer.",
+     "Bei Waterloo."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l19": {
+   "de": {
+    "title": "Nach der Revolution: Wiener Kongress, Metternich und Biedermeier",
+    "theory": "Auf dem Wiener Kongress (1814/15) ordneten die Siegermächte unter der Leitung des österreichischen Staatskanzlers Metternich Europa neu. Ziele waren die Wiederherstellung der alten Fürstenherrschaft (Restauration) und ein Gleichgewicht der Mächte. Der Deutsche Bund wurde gegründet. Gegen liberale und nationale Ideen setzte Metternich Zensur und Geheimpolizei ein. Viele Bürger zogen sich ins Private zurück: Hausmusik, Möbel und Familienleben prägten die Biedermeierzeit.",
+    "sample": "Ein Biedermeier-Gemälde zeigt eine Familie beim gemeinsamen Musizieren im gemütlichen Wohnzimmer; Politik kommt im Bild nicht vor (Beschreibung eines Bildtyps).",
+    "worked": "Das Bild ist nicht nur „gemütlich“: Der Rückzug ins Private war auch eine Folge der Überwachung. Wer öffentlich Kritik übte, riskierte Strafen. Ein Bild zeigt also auch, was es nicht zeigt.",
+    "exercises": [
+     "Welche Ziele hatte der Wiener Kongress?",
+     "Wer leitete den Kongress?",
+     "Was bedeutet Restauration?",
+     "Mit welchen Mitteln bekämpfte Metternich neue Ideen?",
+     "Warum zogen sich viele Bürger ins Private zurück?"
+    ],
+    "test": [
+     "Wann tagte der Wiener Kongress?",
+     "Welches Amt hatte Metternich?",
+     "Welcher Bund wurde 1815 gegründet?",
+     "Wie heißt die Epoche des privaten Rückzugs?",
+     "Was kontrollierte die Zensur?"
+    ],
+    "steps": [
+     "Nenne die Ziele der Siegermächte.",
+     "Erkläre Metternichs Politik.",
+     "Beschreibe die Reaktion der Bürger.",
+     "Deute ein Biedermeierbild mit diesem Wissen.",
+     "Achtung: Biedermeier war nicht nur Idylle – darunter lagen Zensur, Armut und wachsende Unzufriedenheit."
+    ],
+    "answers": [
+     "1814/15.",
+     "Staatskanzler.",
+     "Der Deutsche Bund.",
+     "Biedermeier.",
+     "Zeitungen, Bücher und Theaterstücke."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l20": {
+   "de": {
+    "title": "Maschinen, die spinnen: die Industrielle Revolution beginnt",
+    "theory": "Ab etwa 1750 begann in Großbritannien die Industrielle Revolution. Das Land hatte Kohle, Eisenerz, Baumwolle aus den Kolonien, Kapital und Unternehmer, die in Erfindungen investierten. Die Spinnmaschine (1764), die verbesserte Dampfmaschine von James Watt (Patent 1769) und der mechanische Webstuhl ersetzten Handarbeit. In Fabriken wurde in großen Mengen produziert; Kleidung wurde billiger. Handweber verloren ihre Arbeit; manche zerstörten aus Verzweiflung Maschinen.",
+    "sample": "Um 1800 erzeugt eine Arbeiterin an einer Spinnmaschine in der Fabrik so viel Garn wie früher viele Spinnerinnen zu Hause am Spinnrad (eigene Vereinfachung).",
+    "worked": "Die Produktivität stieg enorm, die Waren wurden billiger. Für die Heimarbeiterinnen bedeutete das aber den Verlust ihres Einkommens. Fortschritt hatte also Gewinner und Verlierer – eine Frage, die sich bei jeder technischen Revolution stellt, auch bei Robotern und KI heute.",
+    "exercises": [
+     "Warum begann die Industrialisierung in Großbritannien? Nenne vier Gründe.",
+     "Welche Erfindungen veränderten die Textilherstellung?",
+     "Wozu diente die Dampfmaschine?",
+     "Warum zerstörten Handweber Maschinen?",
+     "Vergleiche die Folgen der Maschinen damals mit denen der Digitalisierung heute."
+    ],
+    "test": [
+     "Wo begann die Industrielle Revolution?",
+     "Wer verbesserte die Dampfmaschine?",
+     "Wann wurde die Spinnmaschine erfunden?",
+     "Welche Ware wurde durch Maschinen besonders billig?",
+     "Wer verlor durch den mechanischen Webstuhl die Arbeit?"
+    ],
+    "steps": [
+     "Nenne die Voraussetzungen in Großbritannien.",
+     "Beschreibe die wichtigsten Erfindungen.",
+     "Erkläre die Veränderung der Arbeit.",
+     "Wäge Gewinner und Verlierer ab.",
+     "Achtung: Das Wort „Revolution“ meint hier keinen Aufstand, sondern einen tiefgreifenden Wandel über Jahrzehnte."
+    ],
+    "answers": [
+     "In Großbritannien.",
+     "James Watt.",
+     "1764.",
+     "Kleidung (Textilien).",
+     "Die Handweberinnen und Handweber."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l21": {
+   "de": {
+    "title": "Das eiserne Jahrhundert: Eisenbahn und Verkehr",
+    "theory": "George Stephenson baute leistungsfähige Dampflokomotiven; 1825 fuhr in England die erste öffentliche Eisenbahn. Im Habsburgerreich wurde 1837 das erste Stück der Kaiser-Ferdinands-Nordbahn zwischen Floridsdorf und Deutsch-Wagram eröffnet. Carl von Ghega plante die Semmeringbahn, die 1854 eröffnet wurde und heute UNESCO-Welterbe ist. Eisenbahnen transportierten Kohle, Eisen und Menschen schneller und billiger und trieben die Industrialisierung voran.",
+    "sample": "Eine Reise von Wien nach Graz dauerte mit der Postkutsche über einen Tag; mit der durchgehenden Südbahn waren es nur noch rund zehn Stunden (gerundeter Vergleich).",
+    "worked": "Die Eisenbahn veränderte das Gefühl für Raum und Zeit. Weil Züge nach Fahrplan fuhren, brauchte man einheitliche Uhrzeiten. Zugleich entstanden neue Industrien für Schienen, Lokomotiven und Waggons – die Eisenbahn war selbst ein Motor der Wirtschaft.",
+    "exercises": [
+     "Wer baute die ersten leistungsfähigen Lokomotiven?",
+     "Wann und wo fuhr die erste Eisenbahn in Österreich?",
+     "Warum gilt die Semmeringbahn als besondere Leistung?",
+     "Nenne drei Folgen der Eisenbahn für Wirtschaft und Alltag.",
+     "Warum brauchte man durch die Eisenbahn einheitliche Uhrzeiten?"
+    ],
+    "test": [
+     "Wann fuhr die erste öffentliche Eisenbahn in England?",
+     "Wie hieß die erste Bahn im Habsburgerreich?",
+     "Wer plante die Semmeringbahn?",
+     "Wann wurde die Semmeringbahn eröffnet?",
+     "Welche Güter transportierte die Eisenbahn vor allem?"
+    ],
+    "steps": [
+     "Nenne Erfinder und erste Strecken.",
+     "Beschreibe den Bahnbau in Österreich.",
+     "Erkläre die wirtschaftlichen Folgen.",
+     "Erkläre die Folgen für das Leben der Menschen.",
+     "Achtung: Die Semmeringbahn war die erste Gebirgsbahn mit normaler Spurweite – nicht die erste Eisenbahn Österreichs."
+    ],
+    "answers": [
+     "1825.",
+     "Kaiser-Ferdinands-Nordbahn.",
+     "Carl von Ghega.",
+     "1854.",
+     "Kohle, Eisen und Menschen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l22": {
+   "de": {
+    "title": "Technischer Fortschritt und die Umwelt",
+    "theory": "Mit der Industrialisierung wuchsen Städte und Fabriken rasch. Kohle war der wichtigste Energieträger; Rauch verschmutzte die Luft, Abwässer aus Gerbereien, Färbereien und Haushalten verseuchten Flüsse. Wälder wurden für Holz und Bergbau gerodet. Krankheiten wie Cholera verbreiteten sich über verschmutztes Trinkwasser. Erst nach und nach baute man Kanalisationen und Wasserleitungen; Wien erhielt 1873 die I. Wiener Hochquellenwasserleitung aus dem Gebiet von Rax und Schneeberg. Später kamen Elektrizität und Erdöl als neue Energieträger hinzu.",
+    "sample": "In einer Industriestadt um 1860 ist der Himmel über den Fabrikschornsteinen grau, der Fluss färbt sich je nach Färberei rot oder blau, und Kinder spielen am Ufer (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Kehrseite des Fortschritts. Damals wurden Umweltschäden als Preis für Wohlstand hingenommen. Heute untersucht die Umweltgeschichte diese Folgen und fragt, welche Lehren man für Klimaschutz und Energiewende ziehen kann.",
+    "exercises": [
+     "Welche Umweltprobleme brachte die Industrialisierung?",
+     "Warum verbreitete sich die Cholera in Städten?",
+     "Was änderte die Wiener Hochquellenwasserleitung?",
+     "Welche neuen Energieträger kamen später hinzu?",
+     "Welche Parallelen siehst du zwischen damaligen Umweltproblemen und dem Klimawandel?"
+    ],
+    "test": [
+     "Was war der wichtigste Energieträger der Industrialisierung?",
+     "Wie verbreitete sich die Cholera?",
+     "Wann wurde die I. Wiener Hochquellenwasserleitung eröffnet?",
+     "Woher kommt ihr Wasser?",
+     "Was baute man gegen verschmutzte Abwässer?"
+    ],
+    "steps": [
+     "Nenne die Ursachen der Umweltbelastung.",
+     "Beschreibe die Folgen für Luft, Wasser und Gesundheit.",
+     "Erkläre die Gegenmaßnahmen.",
+     "Verbinde mit heutigen Umweltfragen.",
+     "Achtung: Umweltverschmutzung gab es auch vorher – neu war ihr Ausmaß durch Kohle und Massenproduktion."
+    ],
+    "answers": [
+     "Kohle.",
+     "Über verschmutztes Trinkwasser.",
+     "1873.",
+     "Aus dem Gebiet von Rax und Schneeberg.",
+     "Kanalisationen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l23": {
+   "de": {
+    "title": "Unten oder oben? Bürgertum, Arbeiterschaft und soziale Frage",
+    "theory": "Die Industrialisierung schuf neue Klassen: Fabrikanten und Bankiers aus dem Bürgertum wurden reich, eine große Arbeiterschaft lebte in Armut. Arbeitstage von 12 bis 16 Stunden, niedrige Löhne, keine Versicherung bei Krankheit oder Unfall und enge, feuchte Wohnungen waren üblich. Viele Familien vermieteten Schlafplätze an „Bettgeher“, um die Miete zu zahlen. Diese Probleme nannte man die soziale Frage. Karikaturen kritisierten die Gegensätze zwischen Arm und Reich.",
+    "sample": "Eine Karikatur zeigt einen dicken Fabrikanten im Pelz, der auf einem Berg aus Geldsäcken sitzt, während unten magere Arbeiter mit Kindern Kohle schleppen (Beschreibung eines Bildtyps).",
+    "worked": "Beim Deuten einer Karikatur beschreibt man zuerst Figuren, Größenverhältnisse und Symbole: der Berg aus Geld als Reichtum, die mageren Körper als Not. Dann fragt man nach der Absicht: Der Zeichner kritisiert Ausbeutung. Karikaturen übertreiben bewusst – sie sind Meinungen.",
+    "exercises": [
+     "Welche neuen Gesellschaftsschichten entstanden durch die Industrialisierung?",
+     "Beschreibe die Arbeits- und Wohnbedingungen der Arbeiterschaft.",
+     "Was waren Bettgeher?",
+     "Was versteht man unter der sozialen Frage?",
+     "Analysiere die beschriebene Karikatur in drei Schritten."
+    ],
+    "test": [
+     "Wie lange dauerte ein Arbeitstag oft?",
+     "Wer wurde durch die Industrialisierung reich?",
+     "Wie nennt man die Probleme der Arbeiterschaft?",
+     "Was übertreiben Karikaturen bewusst?",
+     "Warum vermieteten Familien Schlafplätze?"
+    ],
+    "steps": [
+     "Beschreibe alle Figuren und Symbole.",
+     "Erkläre, wofür sie stehen.",
+     "Ordne die Karikatur in die Zeit ein.",
+     "Nenne die Absicht des Zeichners.",
+     "Achtung: Eine Karikatur ist eine Meinung, kein neutrales Abbild der Wirklichkeit."
+    ],
+    "answers": [
+     "12 bis 16 Stunden.",
+     "Fabrikanten und Bankiers.",
+     "Die soziale Frage.",
+     "Merkmale von Personen und Zuständen.",
+     "Um die Miete zahlen zu können."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l24": {
+   "de": {
+    "title": "Frauen und Kinder in Fabrik und Haushalt",
+    "theory": "Frauen und Kinder arbeiteten in Fabriken oft für noch geringeren Lohn als Männer. Kinder bedienten Spinnmaschinen, krochen in Bergwerksstollen oder arbeiteten in Ziegeleien; die Schule kam zu kurz. Viele Frauen trugen eine Doppelbelastung aus Fabrikarbeit und Haushalt, andere arbeiteten als Dienstmädchen in bürgerlichen Familien. In Österreich führte die Gewerbeordnungsnovelle von 1885 in Fabriken den Elfstundentag ein und schränkte Kinderarbeit weiter ein. Frauen organisierten sich in Vereinen und forderten Bildung und Wahlrecht.",
+    "sample": "Ein Dienstmädchen in Wien um 1890: Aufstehen um fünf Uhr, Heizen, Kochen, Putzen, Kinder versorgen; ein freier Nachmittag alle zwei Wochen, Schlafplatz in einer Kammer neben der Küche (eigenes Beispiel).",
+    "worked": "Dienstmädchen waren rechtlich kaum geschützt und völlig vom Haushalt abhängig. Viele kamen vom Land oder aus Böhmen nach Wien. Das Beispiel zeigt, dass Ausbeutung nicht nur in Fabriken stattfand, sondern auch in bürgerlichen Wohnungen.",
+    "exercises": [
+     "Warum beschäftigten Fabrikanten gern Frauen und Kinder?",
+     "Welche Arbeiten mussten Kinder verrichten?",
+     "Was bedeutet Doppelbelastung?",
+     "Was änderte die Gewerbeordnungsnovelle von 1885?",
+     "Vergleiche den Alltag eines Dienstmädchens mit deinem Alltag."
+    ],
+    "test": [
+     "Wer bekam in Fabriken den geringsten Lohn?",
+     "Wann wurde in österreichischen Fabriken der Elfstundentag eingeführt?",
+     "Wo arbeiteten viele Frauen außer in Fabriken?",
+     "Was kam bei arbeitenden Kindern zu kurz?",
+     "Was forderten Frauenvereine?"
+    ],
+    "steps": [
+     "Beschreibe die Arbeit von Frauen und Kindern.",
+     "Erkläre die Gründe für ihre Beschäftigung.",
+     "Nenne Gesetze zu ihrem Schutz.",
+     "Vergleiche mit der heutigen Situation.",
+     "Achtung: Kinderarbeit ist kein abgeschlossenes Kapitel – weltweit arbeiten auch heute Millionen Kinder."
+    ],
+    "answers": [
+     "Kinder (und Frauen).",
+     "1885.",
+     "Als Dienstmädchen in bürgerlichen Haushalten.",
+     "Die Schule.",
+     "Bildung und Wahlrecht."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l25": {
+   "de": {
+    "title": "Einigkeit macht stark: Arbeiterbewegung, Ideen und Parteien",
+    "theory": "Um ihre Lage zu verbessern, schlossen sich Arbeiterinnen und Arbeiter in Gewerkschaften und Vereinen zusammen und streikten. Karl Marx und Friedrich Engels riefen 1848 im Kommunistischen Manifest zur Revolution auf. In Österreich einte Victor Adler die Sozialdemokratie auf dem Parteitag von Hainfeld (Jahreswechsel 1888/89). Daneben entstanden die Christlichsozialen, deren Politiker Karl Lueger von 1897 bis 1910 Wiener Bürgermeister war, und deutschnationale Gruppen. Liberalismus, Konservatismus, Sozialismus und Nationalismus wurden zu den großen politischen Ideen.",
+    "sample": "Vier Antworten auf die soziale Frage (eigene Übersicht): Liberale – Freiheit und Bildung; Konservative und Christlichsoziale – Fürsorge und Ordnung; Sozialdemokraten – Rechte und Gleichheit für die Arbeiterschaft; Kommunisten – Revolution und gemeinsames Eigentum.",
+    "worked": "Die Übersicht zeigt, dass dieselbe Frage sehr verschieden beantwortet wurde. Aus diesen Ideen entstanden die großen Parteien Österreichs, deren Nachfolger es zum Teil heute noch gibt. Bis zum Ersten Weltkrieg wurden Unfall- und Krankenversicherung (1887/88) eingeführt.",
+    "exercises": [
+     "Wie versuchten Arbeiterinnen und Arbeiter ihre Lage zu verbessern?",
+     "Was forderte das Kommunistische Manifest?",
+     "Was geschah auf dem Parteitag von Hainfeld?",
+     "Vergleiche vier politische Ideen in einer Tabelle.",
+     "Welche Sozialversicherungen wurden in Österreich eingeführt?"
+    ],
+    "test": [
+     "Wann erschien das Kommunistische Manifest?",
+     "Wer einte die österreichische Sozialdemokratie?",
+     "Wann fand der Parteitag von Hainfeld statt?",
+     "Wer war von 1897 bis 1910 Bürgermeister von Wien?",
+     "Welche Kampfmittel nutzten Gewerkschaften?"
+    ],
+    "steps": [
+     "Nenne die Probleme der Arbeiterschaft.",
+     "Beschreibe Formen des Zusammenschlusses.",
+     "Ordne die politischen Ideen zu.",
+     "Zeige, welche Verbesserungen erreicht wurden.",
+     "Achtung: Sozialdemokratie und Kommunismus sind nicht dasselbe – Sozialdemokraten setzten auf Reformen und Wahlen."
+    ],
+    "answers": [
+     "1848.",
+     "Victor Adler.",
+     "Zum Jahreswechsel 1888/89.",
+     "Karl Lueger.",
+     "Streiks."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l26": {
+   "de": {
+    "title": "Freiheit und Tradition: die Revolution von 1848 in Österreich",
+    "theory": "Im März 1848 erhoben sich in Wien Studenten, Bürger und Arbeiter gegen Zensur und Polizeistaat. Metternich musste fliehen; Pressefreiheit und eine Verfassung wurden versprochen. Der Reichstag beschloss im September 1848 auf Antrag des jungen Abgeordneten Hans Kudlich die Bauernbefreiung: Robot und Untertänigkeit wurden aufgehoben. Im Oktober 1848 schlug das Militär die Revolution in Wien blutig nieder. Im Dezember wurde der 18-jährige Franz Joseph Kaiser und regierte zunächst ohne Verfassung (Neoabsolutismus).",
+    "sample": "Ein Flugblatt vom März 1848 jubelt über die „Preßfreiheit“: Zum ersten Mal erscheinen in Wien Dutzende Zeitungen ohne Zensur (eigenes Beispiel nach der Situation von 1848).",
+    "worked": "Die Pressefreiheit war die sichtbarste Errungenschaft im Frühjahr 1848. Sie dauerte aber nur kurz. Von der Revolution blieb vor allem die Bauernbefreiung bestehen – die meisten anderen Freiheiten kamen erst Jahrzehnte später.",
+    "exercises": [
+     "Wer erhob sich im März 1848 in Wien und wogegen?",
+     "Was beschloss der Reichstag auf Antrag Hans Kudlichs?",
+     "Wie endete die Revolution in Wien?",
+     "Was versteht man unter Neoabsolutismus?",
+     "Welche Errungenschaft von 1848 blieb dauerhaft bestehen?"
+    ],
+    "test": [
+     "Wann begann die Revolution in Wien?",
+     "Wer musste im März 1848 fliehen?",
+     "Wann wurde die Bauernbefreiung beschlossen?",
+     "Wie alt war Franz Joseph bei seinem Regierungsantritt?",
+     "Wer beantragte die Bauernbefreiung?"
+    ],
+    "steps": [
+     "Nenne Ursachen und Beteiligte.",
+     "Ordne die Ereignisse des Jahres 1848.",
+     "Unterscheide kurzfristige und dauerhafte Ergebnisse.",
+     "Beurteile, ob die Revolution gescheitert ist.",
+     "Achtung: Die Revolution scheiterte politisch, veränderte aber das Leben der Bauern dauerhaft."
+    ],
+    "answers": [
+     "Im März 1848.",
+     "Metternich.",
+     "Im September 1848.",
+     "18 Jahre.",
+     "Hans Kudlich."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l27": {
+   "de": {
+    "title": "Ein Volk – ein Staat? Nationalismus im Vielvölkerstaat",
+    "theory": "Im 19. Jahrhundert verbreitete sich der Nationalismus: die Idee, dass jedes Volk mit gemeinsamer Sprache und Kultur einen eigenen Staat haben soll. Für das Habsburgerreich, in dem Deutsche, Ungarn, Tschechen, Polen, Ruthenen, Rumänen, Kroaten, Serben, Slowenen, Slowaken, Italiener und andere lebten, war das eine große Herausforderung. 1867 erhielt Ungarn mit dem Ausgleich weitgehende Selbstständigkeit: Es entstand die Doppelmonarchie Österreich-Ungarn. Andere Völker forderten ähnliche Rechte.",
+    "sample": "Eine Banknote der Doppelmonarchie trägt ihren Wert in mehreren Landessprachen, darunter Deutsch, Ungarisch, Tschechisch, Polnisch und Italienisch (Beschreibung eines Quellentyps).",
+    "worked": "Die Banknote ist eine Quelle für die Vielsprachigkeit des Staates. Sie zeigt den Versuch, alle Völker anzusprechen. Gleichzeitig stritten die Völker heftig um Amtssprachen und Schulen – die Mehrsprachigkeit war Reichtum und Konfliktstoff zugleich.",
+    "exercises": [
+     "Erkläre den Begriff Nationalismus.",
+     "Nenne acht Völker des Habsburgerreiches.",
+     "Was regelte der Ausgleich von 1867?",
+     "Warum war der Nationalismus für Vielvölkerstaaten gefährlich?",
+     "Was verrät eine mehrsprachige Banknote über den Staat?"
+    ],
+    "test": [
+     "Wann wurde der Ausgleich mit Ungarn geschlossen?",
+     "Wie hieß der Staat nach 1867?",
+     "Was soll nach nationalistischer Idee jedes Volk haben?",
+     "Welches Gesetz sicherte 1867 die Gleichberechtigung der Volksstämme zu?",
+     "Worüber stritten die Völker oft?"
+    ],
+    "steps": [
+     "Erkläre die Idee des Nationalismus.",
+     "Beschreibe die Vielfalt des Habsburgerreiches.",
+     "Zeige die Lösung von 1867 und ihre Grenzen.",
+     "Beurteile die Folgen für den Zusammenhalt.",
+     "Achtung: Nationalismus wirkte einigend (Italien, Deutschland) und zugleich zerstörend für Vielvölkerstaaten."
+    ],
+    "answers": [
+     "1867.",
+     "Österreich-Ungarn.",
+     "Einen eigenen Staat.",
+     "Das Staatsgrundgesetz von 1867.",
+     "Um Amtssprachen und Schulen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l28": {
+   "de": {
+    "title": "Die Welt wird aufgeteilt: Imperialismus",
+    "theory": "Zwischen etwa 1880 und 1914 teilten europäische Großmächte, aber auch die USA und Japan, große Teile der Welt unter sich auf. Auf der Berliner Konferenz 1884/85 legten europäische Staaten Regeln für die Aufteilung Afrikas fest – ohne Afrikanerinnen und Afrikaner zu fragen. Gründe waren Rohstoffe, Absatzmärkte, Macht und Prestige sowie rassistische Vorstellungen von einer „zivilisatorischen Mission“. Um 1914 waren nur noch Äthiopien und Liberia in Afrika unabhängig.",
+    "sample": "Eine Karte Afrikas um 1914 zeigt Grenzen, die oft als gerade Linien mit dem Lineal gezogen wurden und Siedlungsgebiete von Völkern durchschneiden (Beschreibung einer Geschichtskarte).",
+    "worked": "Die geraden Linien zeigen, dass die Grenzen in Europa am Kartentisch entstanden. Viele Grenzen afrikanischer Staaten stammen bis heute aus dieser Zeit – eine lange Folge des Imperialismus.",
+    "exercises": [
+     "Was versteht man unter Imperialismus?",
+     "Nenne vier Gründe für die Aufteilung der Welt.",
+     "Was wurde auf der Berliner Konferenz beschlossen?",
+     "Welche Staaten in Afrika blieben unabhängig?",
+     "Warum sind viele afrikanische Grenzen gerade Linien?"
+    ],
+    "test": [
+     "Wann fand die Berliner Konferenz statt?",
+     "Wer wurde bei der Aufteilung Afrikas nicht gefragt?",
+     "Welche Staaten Afrikas waren 1914 noch unabhängig?",
+     "Was ist mit „zivilisatorischer Mission“ gemeint?",
+     "Welche außereuropäischen Mächte beteiligten sich am Imperialismus?"
+    ],
+    "steps": [
+     "Kläre den Begriff Imperialismus.",
+     "Nenne die Motive der Mächte.",
+     "Beschreibe die Aufteilung Afrikas auf einer Karte.",
+     "Erkläre Folgen bis heute.",
+     "Achtung: Österreich-Ungarn hatte kaum Kolonien, profitierte aber vom Welthandel und teilte die Denkweise der Zeit."
+    ],
+    "answers": [
+     "1884/85.",
+     "Die Afrikanerinnen und Afrikaner.",
+     "Äthiopien und Liberia.",
+     "Die rassistische Idee, andere Völker „erziehen“ zu müssen.",
+     "Die USA und Japan."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l29": {
+   "de": {
+    "title": "Kolonialherrschaft, Rassismus und Widerstand",
+    "theory": "Kolonialherrschaft bedeutete oft Zwangsarbeit, Landraub und Gewalt. Im Kongo, den der belgische König Leopold II. ab 1885 als Privatbesitz ausbeutete, wurden Menschen für die Kautschukgewinnung brutal misshandelt; Millionen starben. In Deutsch-Südwestafrika (heute Namibia) verübten deutsche Truppen 1904–1908 einen Völkermord an den Herero und Nama. Rassistische Theorien behaupteten, es gebe höher- und minderwertige „Rassen“ – eine Vorstellung, die wissenschaftlich falsch ist. Kolonisierte Menschen leisteten vielfach Widerstand.",
+    "sample": "In Völkerschauen wurden um 1900 auch in Wien Menschen aus Afrika ausgestellt, die vor Publikum ihr „Dorfleben“ vorführen mussten (Beschreibung eines historischen Phänomens).",
+    "worked": "Völkerschauen machten Menschen zu Ausstellungsobjekten und bestätigten Vorurteile beim Publikum. Sie zeigen, dass Kolonialismus und Rassismus auch in Ländern ohne Kolonien präsent waren. Heute arbeiten Museen ihre kolonialen Sammlungen kritisch auf.",
+    "exercises": [
+     "Wie wurde der Kongo unter Leopold II. ausgebeutet?",
+     "Was geschah 1904–1908 in Deutsch-Südwestafrika?",
+     "Warum sind Rassentheorien falsch?",
+     "Was waren Völkerschauen?",
+     "Nenne Formen des Widerstands gegen Kolonialherrschaft."
+    ],
+    "test": [
+     "Welcher König beutete den Kongo als Privatbesitz aus?",
+     "Welcher Rohstoff wurde im Kongo gewonnen?",
+     "An welchen Völkern wurde 1904–1908 ein Völkermord verübt?",
+     "Wie heißt Deutsch-Südwestafrika heute?",
+     "Gibt es höher- und minderwertige „Rassen“?"
+    ],
+    "steps": [
+     "Beschreibe die Formen der Kolonialherrschaft.",
+     "Nenne konkrete Verbrechen mit Ort und Zeit.",
+     "Erkläre die rassistische Rechtfertigung.",
+     "Zeige Widerstand und heutige Aufarbeitung.",
+     "Achtung: Begriffe aus kolonialen Quellen sind oft abwertend – verwende sie nur in Anführungszeichen und kritisch."
+    ],
+    "answers": [
+     "Leopold II.",
+     "Kautschuk.",
+     "An den Herero und Nama.",
+     "Namibia.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l30": {
+   "de": {
+    "title": "Minderheiten in den Vielvölkerstaaten",
+    "theory": "Im Habsburgerreich sicherte das Staatsgrundgesetz von 1867 (Artikel 19) allen „Volksstämmen“ gleiche Rechte und das Recht auf ihre Sprache in Schule und Amt zu. In der Praxis gab es heftigen Streit, etwa 1897 um die Sprachenverordnungen des Ministerpräsidenten Badeni, die Tschechisch in Böhmen und Mähren als Amtssprache gleichstellen sollten. Im Osmanischen Reich wurden christliche Minderheiten zunehmend verfolgt; 1915/16 fielen dem Völkermord an den Armeniern Hunderttausende zum Opfer.",
+    "sample": "Ein Gemeindeamt in Mähren um 1900 beschriftet seine Tafeln auf Deutsch und Tschechisch; in einer Nachbargemeinde streiten Vereine, welche Sprache zuerst stehen darf (eigenes Beispiel).",
+    "worked": "Schon die Reihenfolge auf einem Schild wurde zur politischen Frage. Sprache war ein Zeichen von Rang und Zugehörigkeit. Auch im heutigen Österreich gibt es Debatten über zweisprachige Ortstafeln, etwa in Kärnten für die slowenische Volksgruppe.",
+    "exercises": [
+     "Was garantierte Artikel 19 des Staatsgrundgesetzes?",
+     "Warum kam es 1897 zum Streit um die Sprachenverordnungen?",
+     "Wie wurden Minderheiten im Osmanischen Reich behandelt?",
+     "Was geschah 1915/16 mit den Armeniern?",
+     "Welche Volksgruppen sind im heutigen Österreich anerkannt?"
+    ],
+    "test": [
+     "Welcher Artikel des Staatsgrundgesetzes betraf die Volksstämme?",
+     "Wer erließ 1897 Sprachenverordnungen?",
+     "Welche Sprache sollte in Böhmen gleichgestellt werden?",
+     "Welche Minderheit wurde 1915/16 Opfer eines Völkermords?",
+     "Worüber gibt es in Kärnten bis heute Debatten?"
+    ],
+    "steps": [
+     "Nenne die rechtlichen Regeln für Minderheiten.",
+     "Beschreibe Konflikte in der Praxis.",
+     "Vergleiche Habsburgerreich und Osmanisches Reich.",
+     "Verbinde mit dem Minderheitenschutz heute.",
+     "Achtung: Gleiche Rechte im Gesetz bedeuteten nicht, dass alle Volksgruppen tatsächlich gleich behandelt wurden."
+    ],
+    "answers": [
+     "Artikel 19.",
+     "Ministerpräsident Badeni.",
+     "Tschechisch.",
+     "Die Armenier.",
+     "Über zweisprachige Ortstafeln."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l31": {
+   "de": {
+    "title": "Der Erste Weltkrieg: Ursachen und Ausbruch",
+    "theory": "Vor 1914 standen sich zwei Bündnisse gegenüber: der Dreibund (Deutsches Reich, Österreich-Ungarn, Italien) und die Entente (Frankreich, Großbritannien, Russland). Wettrüsten, Nationalismus, Konkurrenz um Kolonien und Spannungen auf dem Balkan verschärften die Lage. Am 28. Juni 1914 erschoss ein bosnisch-serbischer Nationalist in Sarajevo den österreichischen Thronfolger Franz Ferdinand und seine Frau Sophie. Österreich-Ungarn erklärte Serbien am 28. Juli 1914 den Krieg; durch die Bündnisse weitete er sich innerhalb weniger Tage zum Weltkrieg aus.",
+    "sample": "Ursachen-Schaubild (eigene Übersicht): langfristige Ursachen (Bündnisse, Wettrüsten, Nationalismus, Imperialismus) – Auslöser (Attentat von Sarajevo) – Kettenreaktion (Kriegserklärungen Ende Juli und Anfang August 1914).",
+    "worked": "Historiker unterscheiden Ursachen und Auslöser. Das Attentat allein erklärt den Krieg nicht – erst die Spannungen und die Entscheidungen der Regierungen machten aus einer Krise einen Weltkrieg. Über die Verantwortung wird bis heute geforscht.",
+    "exercises": [
+     "Welche Bündnisse standen sich vor 1914 gegenüber?",
+     "Nenne vier langfristige Ursachen des Krieges.",
+     "Was geschah am 28. Juni 1914?",
+     "Erkläre den Unterschied zwischen Ursache und Auslöser.",
+     "Warum weitete sich der Krieg so schnell aus?"
+    ],
+    "test": [
+     "Wann fand das Attentat von Sarajevo statt?",
+     "Wer wurde in Sarajevo erschossen?",
+     "Wann erklärte Österreich-Ungarn Serbien den Krieg?",
+     "Welche Staaten bildeten die Entente?",
+     "Welche Staaten gehörten zum Dreibund?"
+    ],
+    "steps": [
+     "Nenne die langfristigen Ursachen.",
+     "Beschreibe den Auslöser.",
+     "Verfolge die Kettenreaktion der Kriegserklärungen.",
+     "Beurteile die Verantwortung der Regierungen.",
+     "Achtung: Ein Auslöser ist nicht die Ursache – ohne die Spannungen hätte das Attentat keinen Weltkrieg ausgelöst."
+    ],
+    "answers": [
+     "Am 28. Juni 1914.",
+     "Thronfolger Franz Ferdinand und seine Frau Sophie.",
+     "Am 28. Juli 1914.",
+     "Frankreich, Großbritannien und Russland.",
+     "Deutsches Reich, Österreich-Ungarn und Italien."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l32": {
+   "de": {
+    "title": "Der Krieg – ein Ausflug? Front, Hinterland und der „neue“ Krieg",
+    "theory": "Viele glaubten 1914, der Krieg sei bis Weihnachten vorbei. Stattdessen erstarrten die Fronten im Westen zum Stellungskrieg in Schützengräben. Neue Waffen wie Maschinengewehre, Giftgas, Panzer, U-Boote und Flugzeuge töteten in bisher unbekanntem Ausmaß. Österreich-Ungarn kämpfte gegen Russland, Serbien und ab 1915 gegen Italien – am Isonzo und in den Alpen gab es zwölf Schlachten. Im Hinterland herrschten Hunger, Lebensmittelmarken und Frauenarbeit in Fabriken; Kinder sammelten Altmetall für die Rüstung.",
+    "sample": "Feldpostkarte eines Soldaten von der Isonzofront 1916 an seine Mutter (eigenes Beispiel): „Mir geht es gut, mach dir keine Sorgen. Schick mir bitte warme Socken.“",
+    "worked": "Die kurze Karte verschweigt viel: Feldpost wurde zensiert, und Soldaten wollten ihre Familien schonen. Selbstzeugnisse sind wertvolle Quellen, man muss aber fragen, was nicht geschrieben werden durfte oder konnte.",
+    "exercises": [
+     "Warum glaubten viele an einen kurzen Krieg?",
+     "Was versteht man unter Stellungskrieg?",
+     "Nenne fünf neue Waffen des Ersten Weltkriegs.",
+     "Wie lebten die Menschen im Hinterland?",
+     "Warum sind Feldpostkarten nur eingeschränkt aussagekräftig?"
+    ],
+    "test": [
+     "Wie viele Isonzoschlachten gab es?",
+     "Ab wann kämpfte Österreich-Ungarn gegen Italien?",
+     "Was bekamen Menschen im Hinterland für Lebensmittel zugeteilt?",
+     "Was sammelten Kinder für die Rüstung?",
+     "Wer kontrollierte die Feldpost?"
+    ],
+    "steps": [
+     "Beschreibe die Erwartungen von 1914.",
+     "Erkläre die Wirklichkeit an der Front.",
+     "Beschreibe den Alltag im Hinterland.",
+     "Prüfe Selbstzeugnisse auf Zensur und Absicht.",
+     "Achtung: Der Krieg betraf nicht nur Soldaten – auch Frauen, Kinder und Kriegsgefangene litten schwer."
+    ],
+    "answers": [
+     "Zwölf.",
+     "Ab 1915.",
+     "Lebensmittelmarken.",
+     "Altmetall.",
+     "Die Zensur."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l33": {
+   "de": {
+    "title": "Propaganda und Kriegsplakate analysieren",
+    "theory": "Propaganda ist gezielte Beeinflussung von Menschen für politische Ziele. Im Ersten Weltkrieg warben Plakate für Kriegsanleihen, Spenden und Freiwillige, zeigten den Feind als grausam oder lächerlich und die eigenen Soldaten als Helden. Auch Postkarten, Zeitungen, Kinderbücher und Filme dienten der Propaganda. Ein Plakat analysiert man so: beschreiben (Bild, Text, Farben), deuten (Symbole, Botschaft), einordnen (Zeit, Auftraggeber) und beurteilen (Wirkung, Absicht).",
+    "sample": "Ein Plakat von 1917 zeigt einen entschlossenen Soldaten mit Stahlhelm vor einer aufgehenden Sonne; darunter steht in großen Buchstaben „Zeichnet die Kriegsanleihe!“ (eigenes Beispiel nach dem Typ solcher Plakate).",
+    "worked": "Die aufgehende Sonne verspricht Sieg und Zukunft, der Blick des Soldaten fordert die Betrachter auf. Auftraggeber war der Staat, der Geld für den Krieg brauchte. Tod, Hunger und Verwundung zeigt das Plakat nicht – Propaganda wählt aus.",
+    "exercises": [
+     "Was ist Propaganda?",
+     "Wofür warben Plakate im Ersten Weltkrieg?",
+     "Wie wurde der Feind in der Propaganda dargestellt?",
+     "Analysiere das Beispielplakat in vier Schritten.",
+     "Wo begegnet dir heute Propaganda?"
+    ],
+    "test": [
+     "Was ist eine Kriegsanleihe?",
+     "Welche Medien nutzte die Kriegspropaganda?",
+     "Was symbolisiert die aufgehende Sonne?",
+     "Wer war Auftraggeber des Plakats?",
+     "Was lässt Kriegspropaganda bewusst weg?"
+    ],
+    "steps": [
+     "Beschreibe Bild, Text und Farben.",
+     "Deute Symbole und Botschaft.",
+     "Ordne Zeit und Auftraggeber ein.",
+     "Beurteile Wirkung und Absicht.",
+     "Achtung: Propaganda lügt nicht immer direkt – sie wählt aus, verschweigt und weckt Gefühle."
+    ],
+    "answers": [
+     "Ein Kredit der Bevölkerung an den Staat für den Krieg.",
+     "Plakate, Postkarten, Zeitungen, Kinderbücher und Filme.",
+     "Sieg und Zukunft.",
+     "Der Staat.",
+     "Tod, Hunger und Verwundung."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l34": {
+   "de": {
+    "title": "Kriegsende 1918 und der Zerfall Österreich-Ungarns",
+    "theory": "Rund 17 Millionen Menschen starben im Ersten Weltkrieg. 1917 traten die USA in den Krieg ein, in Russland stürzte die Revolution den Zaren. Im Herbst 1918 zerfiel Österreich-Ungarn: Tschechoslowakei, Polen, der Staat der Slowenen, Kroaten und Serben und Ungarn erklärten sich unabhängig. Am 11. November 1918 verzichtete Kaiser Karl I. auf die Regierungsgeschäfte, am 12. November wurde die Republik Deutschösterreich ausgerufen. Der Friedensvertrag von Saint-Germain 1919 legte die Grenzen fest und verbot den Anschluss an Deutschland.",
+    "sample": "Zeitleiste Herbst 1918 (eigene Übersicht): Oktober – Nachfolgestaaten erklären Unabhängigkeit; 3. November – Waffenstillstand an der Italienfront; 11. November – Verzicht Karls I.; 12. November – Ausrufung der Republik.",
+    "worked": "Die Zeitleiste zeigt, wie schnell das Reich nach 600 Jahren habsburgischer Herrschaft zerfiel. Die Republik entstand nicht aus Begeisterung, sondern aus dem Zusammenbruch – viele zweifelten, ob der kleine Staat lebensfähig sei.",
+    "exercises": [
+     "Wie viele Menschen starben im Ersten Weltkrieg ungefähr?",
+     "Welche Staaten entstanden aus Österreich-Ungarn?",
+     "Was geschah am 11. und 12. November 1918?",
+     "Was legte der Vertrag von Saint-Germain fest?",
+     "Warum zweifelten viele an der Lebensfähigkeit Österreichs?"
+    ],
+    "test": [
+     "Wann wurde die Republik Deutschösterreich ausgerufen?",
+     "Wer war der letzte Kaiser Österreich-Ungarns?",
+     "Wann wurde der Vertrag von Saint-Germain unterzeichnet?",
+     "Was verbot der Vertrag von Saint-Germain?",
+     "Wann traten die USA in den Krieg ein?"
+    ],
+    "steps": [
+     "Nenne die Ereignisse von 1917.",
+     "Ordne den Zerfall im Herbst 1918.",
+     "Beschreibe die Gründung der Republik.",
+     "Erkläre die Bestimmungen des Friedensvertrags.",
+     "Achtung: Karl I. dankte formal nicht ab, er verzichtete auf „jeden Anteil an den Staatsgeschäften“."
+    ],
+    "answers": [
+     "Am 12. November 1918.",
+     "Karl I.",
+     "1919.",
+     "Den Anschluss an Deutschland.",
+     "1917."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l35": {
+   "de": {
+    "title": "Migration, Flucht und Asyl – vom 19. Jahrhundert bis heute",
+    "theory": "Migration gab es immer. Im 19. Jahrhundert wanderten Millionen Menschen aus Europa, auch aus Österreich-Ungarn, nach Amerika aus, um Armut zu entkommen. Gleichzeitig zogen viele aus Böhmen, Mähren und Galizien nach Wien; um 1910 hatte Wien über zwei Millionen Einwohner, die Hälfte war nicht in Wien geboren. Man unterscheidet Arbeitsmigration, Flucht vor Krieg und Verfolgung und Familiennachzug. Die Genfer Flüchtlingskonvention von 1951 schützt Menschen, die wegen Verfolgung fliehen; sie haben ein Recht auf ein Asylverfahren.",
+    "sample": "Im Wiener Telefonbuch finden sich bis heute viele tschechische Familiennamen wie Novak, Dvořák oder Svoboda (eigenes Beispiel).",
+    "worked": "Die Namen sind Spuren der großen Zuwanderung um 1900, etwa der „Ziegelböhm“ in den Ziegelwerken am Wienerberg. Viele Nachkommen fühlen sich heute selbstverständlich als Wienerinnen und Wiener – Integration ist ein Prozess über Generationen.",
+    "exercises": [
+     "Warum wanderten im 19. Jahrhundert viele Menschen nach Amerika aus?",
+     "Woher kamen die Zuwanderer nach Wien um 1900?",
+     "Erkläre den Unterschied zwischen Migration und Flucht.",
+     "Was regelt die Genfer Flüchtlingskonvention?",
+     "Welche Spuren der Zuwanderung findest du in deiner Umgebung?"
+    ],
+    "test": [
+     "Wie viele Einwohner hatte Wien um 1910?",
+     "Wie nannte man die böhmischen Arbeiter in den Ziegelwerken?",
+     "Wann wurde die Genfer Flüchtlingskonvention beschlossen?",
+     "Worauf haben Verfolgte nach der Konvention ein Recht?",
+     "Welcher Anteil der Wiener war um 1910 nicht in Wien geboren?"
+    ],
+    "steps": [
+     "Kläre die Begriffe Migration, Flucht und Asyl.",
+     "Nenne Ursachen für Migration.",
+     "Beschreibe Beispiele aus der Geschichte Österreichs.",
+     "Verbinde mit Migration in der Gegenwart.",
+     "Achtung: Asyl gilt für Verfolgte nach der Genfer Konvention – nicht jede Migration ist Flucht, und nicht jede Flucht ist illegal."
+    ],
+    "answers": [
+     "Über zwei Millionen.",
+     "Ziegelböhm.",
+     "1951.",
+     "Auf ein Asylverfahren.",
+     "Etwa die Hälfte."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l36": {
+   "de": {
+    "title": "Woher komme ich? Wer bin ich? Identitäten",
+    "theory": "Identität beschreibt, wie ein Mensch sich selbst sieht und wie andere ihn sehen. Jeder Mensch hat viele Identitäten zugleich: Familie, Geschlecht, Sprache, Herkunft, Religion, Wohnort, Hobbys, Freundeskreis. Identitäten verändern sich im Lauf des Lebens. Politisch werden sie wichtig, wenn Gruppen sich abgrenzen oder Rechte für sich fordern. Nationale Identitäten sind erst im 19. Jahrhundert stark geworden und wurden oft bewusst geschaffen.",
+    "sample": "Identitäten-Blume (eigenes Beispiel): Amira, 13 – Tochter, große Schwester, Wienerin, spricht Deutsch und Arabisch, Fußballerin, Muslima, Österreicherin, Klassensprecherin.",
+    "worked": "Amira ist nicht „entweder – oder“, sondern vieles zugleich. Je nach Situation ist eine andere Identität wichtiger. Wer Menschen nur auf eine Eigenschaft reduziert, wird ihnen nicht gerecht – das ist der Anfang vieler Vorurteile.",
+    "exercises": [
+     "Erkläre den Begriff Identität.",
+     "Zeichne deine eigene Identitäten-Blume mit sechs Blättern.",
+     "Warum hat jeder Mensch mehrere Identitäten?",
+     "Wie entstanden nationale Identitäten im 19. Jahrhundert?",
+     "Warum ist es gefährlich, Menschen auf eine Eigenschaft zu reduzieren?"
+    ],
+    "test": [
+     "Was beschreibt der Begriff Identität?",
+     "Kann ein Mensch mehrere Identitäten haben?",
+     "Seit wann sind nationale Identitäten besonders stark?",
+     "Verändern sich Identitäten im Leben?",
+     "Welche Sprachen spricht Amira im Beispiel?"
+    ],
+    "steps": [
+     "Sammle Merkmale, die dich beschreiben.",
+     "Ordne sie nach Bereichen.",
+     "Überlege, welche Merkmale in welchen Situationen wichtig sind.",
+     "Prüfe, welche Merkmale andere dir zuschreiben.",
+     "Achtung: Identität ist nicht angeboren und fest – sie entsteht und verändert sich im Austausch mit anderen."
+    ],
+    "answers": [
+     "Wie ein Mensch sich sieht und wie andere ihn sehen.",
+     "Ja.",
+     "Seit dem 19. Jahrhundert.",
+     "Ja.",
+     "Deutsch und Arabisch."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l37": {
+   "de": {
+    "title": "Wir und die anderen: Vorurteile und Feindbilder",
+    "theory": "Menschen ordnen andere gern in Gruppen ein. Stereotype sind vereinfachte Bilder von Gruppen („alle Jugendlichen sind …“). Werden sie mit Abwertung verbunden, spricht man von Vorurteilen. Feindbilder stellen eine Gruppe als Bedrohung dar und wurden in der Geschichte oft für Krieg und Verfolgung genutzt – etwa in der Kriegspropaganda oder im Antisemitismus. Gegen Vorurteile helfen Begegnung, Wissen, Perspektivenwechsel und das Prüfen von Behauptungen.",
+    "sample": "In einem Online-Kommentar steht: „Die aus dem Nachbarort sind alle unfreundlich.“ Ein Schüler antwortet: „Ich kenne dort drei Leute, die sehr nett sind.“ (eigenes Beispiel)",
+    "worked": "Der Kommentar verallgemeinert von wenigen Erfahrungen auf eine ganze Gruppe. Die Antwort widerlegt die Behauptung mit konkreten Gegenbeispielen. So kann man Vorurteile im Gespräch hinterfragen, ohne selbst abzuwerten.",
+    "exercises": [
+     "Erkläre die Begriffe Stereotyp, Vorurteil und Feindbild.",
+     "Nenne ein historisches Beispiel für ein Feindbild.",
+     "Warum sind Vorurteile so hartnäckig?",
+     "Was hilft gegen Vorurteile? Nenne vier Möglichkeiten.",
+     "Wie könntest du auf einen abwertenden Kommentar reagieren?"
+    ],
+    "test": [
+     "Was ist ein Stereotyp?",
+     "Wann wird ein Stereotyp zum Vorurteil?",
+     "Wofür wurden Feindbilder in der Geschichte genutzt?",
+     "Wie widerlegt der Schüler den Kommentar?",
+     "Was bedeutet Perspektivenwechsel?"
+    ],
+    "steps": [
+     "Erkenne die Verallgemeinerung.",
+     "Frage nach Belegen für die Behauptung.",
+     "Suche Gegenbeispiele.",
+     "Antworte sachlich, ohne selbst abzuwerten.",
+     "Achtung: Auch „positive“ Stereotype schränken Menschen ein, weil sie sie auf eine Rolle festlegen."
+    ],
+    "answers": [
+     "Ein vereinfachtes Bild von einer Gruppe.",
+     "Wenn es mit Abwertung verbunden ist.",
+     "Für Krieg und Verfolgung.",
+     "Mit konkreten Gegenbeispielen.",
+     "Sich in die Lage anderer versetzen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l38": {
+   "de": {
+    "title": "Viele Parteien – viele Wahlmöglichkeiten",
+    "theory": "Parteien sind Gruppen von Menschen mit ähnlichen politischen Zielen, die bei Wahlen antreten, um Verantwortung zu übernehmen. Ihre Wurzeln liegen in den Ideen des 19. Jahrhunderts. Nach der Nationalratswahl 2024 sind FPÖ, ÖVP, SPÖ, NEOS und Grüne im Nationalrat vertreten. Gewählt wird in Österreich allgemein, gleich, unmittelbar, persönlich, frei und geheim; aktiv wahlberechtigt ist man ab 16 Jahren. Parteiprogramme zeigen, wofür eine Partei steht.",
+    "sample": "Wahlrechtsgrundsätze an Beispielen (eigene Übersicht): gleich – jede Stimme zählt gleich viel; geheim – niemand sieht, was ich ankreuze; persönlich – niemand darf für mich wählen; frei – niemand darf mich unter Druck setzen.",
+    "worked": "Die Grundsätze sichern, dass Wahlen fair sind. Wird einer verletzt – etwa wenn jemand in der Familie für andere ankreuzt –, ist die Wahl nicht mehr frei und persönlich. Diese Regeln stehen in der Bundesverfassung.",
+    "exercises": [
+     "Was ist eine politische Partei?",
+     "Welche Parteien sind nach der Wahl 2024 im Nationalrat vertreten?",
+     "Nenne die sechs Wahlrechtsgrundsätze.",
+     "Erkläre zwei Wahlrechtsgrundsätze mit eigenen Beispielen.",
+     "Wie kannst du herausfinden, wofür eine Partei steht?"
+    ],
+    "test": [
+     "Ab welchem Alter ist man in Österreich aktiv wahlberechtigt?",
+     "Was bedeutet „geheim“ wählen?",
+     "Wo stehen die Wahlrechtsgrundsätze?",
+     "Was zeigt ein Parteiprogramm?",
+     "Was bedeutet „gleich“ wählen?"
+    ],
+    "steps": [
+     "Kläre, was Parteien sind.",
+     "Suche die Parteien im Nationalrat.",
+     "Vergleiche ihre Ziele mit Hilfe der Programme.",
+     "Prüfe die Wahlrechtsgrundsätze.",
+     "Achtung: Eine Wahlempfehlung aus dem Freundeskreis ersetzt nicht den eigenen Vergleich der Programme."
+    ],
+    "answers": [
+     "Ab 16 Jahren.",
+     "Niemand sieht, was man ankreuzt.",
+     "In der Bundesverfassung.",
+     "Wofür eine Partei steht.",
+     "Jede Stimme zählt gleich viel."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l39": {
+   "de": {
+    "title": "Wahlkampf, Wahlwerbung und Statistiken – wir machen mit!",
+    "theory": "Vor Wahlen werben Parteien mit Plakaten, Videos, Social-Media-Beiträgen und Diskussionen. Wahlwerbung will überzeugen und arbeitet mit Gefühlen, kurzen Slogans und Bildern; Fakten werden ausgewählt. Wer Wahlwerbung analysiert, fragt: Wer wirbt? Welche Botschaft? Welche Mittel? Was fehlt? Statistiken über Wahlbeteiligung oder Ergebnisse liest man mit Titel, Einheit, Zeitraum und Quelle. In einer Wahlsimulation in der Klasse kann man den Ablauf einer Wahl selbst erleben.",
+    "sample": "Ein Balkendiagramm (erfundene Zahlen) zeigt die Beteiligung an einer Schulsprecherwahl: 1. Klassen 92 Prozent, 2. Klassen 85 Prozent, 3. Klassen 74 Prozent, 4. Klassen 61 Prozent.",
+    "worked": "Man liest zuerst Titel und Einheit (Prozent), dann vergleicht man: Die Beteiligung sinkt mit jeder Schulstufe. Mögliche Gründe muss man erst untersuchen, statt sie zu erraten. Weil die Zahlen erfunden sind, gilt die Aussage nur für dieses Beispiel.",
+    "exercises": [
+     "Mit welchen Mitteln werben Parteien vor Wahlen?",
+     "Welche vier Fragen stellst du an Wahlwerbung?",
+     "Beschreibe das Diagramm zur Schulsprecherwahl.",
+     "Nenne mögliche Gründe für sinkende Wahlbeteiligung und wie man sie prüfen könnte.",
+     "Plane eine Wahlsimulation für eure Klasse in fünf Schritten."
+    ],
+    "test": [
+     "Was will Wahlwerbung erreichen?",
+     "Welche Klassen hatten im Beispiel die höchste Beteiligung?",
+     "Welche Einheit verwendet das Diagramm?",
+     "Worauf achtest du bei einer Statistik?",
+     "Was kann man in einer Wahlsimulation erleben?"
+    ],
+    "steps": [
+     "Bestimme, wer wirbt und mit welcher Botschaft.",
+     "Untersuche die Mittel: Bild, Slogan, Gefühl.",
+     "Frage, was in der Werbung fehlt.",
+     "Prüfe Zahlen mit Titel, Einheit und Quelle.",
+     "Achtung: Wahlwerbung ist keine neutrale Information – vergleiche immer mit unabhängigen Quellen."
+    ],
+    "answers": [
+     "Überzeugen und Stimmen gewinnen.",
+     "Die 1. Klassen.",
+     "Prozent.",
+     "Titel, Einheit, Zeitraum und Quelle.",
+     "Den Ablauf einer Wahl."
+    ]
+   }
+  }
+ }
+}

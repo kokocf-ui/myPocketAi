@@ -42,6 +42,12 @@ assert.equal(g6.stage,'lower');assert.match(g6.sourceTitle,/Zeitbilder 2.*215667
 assert.deepEqual(g6.units.map(u=>u.title).slice(0,3),['Die Anfänge der Menschheit','Alte Kulturen weltweit','Mittelalterliche Lebensformen']);
 for(const t of ['Ostarrîchi','Carnuntum','Kinderrechtskonvention','Habsburg','Robot'])assert.match(JSON.stringify(g6.chapters),new RegExp(t),'GPB 2. Klasse '+t);
 for(const r of Object.values(g6.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
+const g7=JSON.parse(readFileSync('public/education/history/authored/AT/de-7.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','7'),true);assert.match(g7.sourceTitle,/Bausteine Geschichte 3.*220358/);
+assert.equal(g7.units[0].title,'Aufbruch in die Neuzeit');assert.equal(g7.units.at(-1).title,'Politische Bildung: Identitäten, Parteien und Wahlen');
+for(const t of ['Toleranzpatent','Staatsgrundgesetz','Semmeringbahn','Sarajevo','Saint-Germain','Genfer Flüchtlingskonvention','Wahlrechtsgrundsätze'])assert.match(JSON.stringify(g7.chapters),new RegExp(t),'GPB 3. Klasse '+t);
+// Lehrplan 2023 moved the voyages of discovery to the 2. Klasse.
+assert.match(JSON.stringify(g6.chapters),/Kolumbus/);assert.doesNotMatch(JSON.stringify(g7.chapters),/Kolumbus/);
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.
