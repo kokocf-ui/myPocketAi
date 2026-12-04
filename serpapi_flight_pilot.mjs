@@ -92,7 +92,25 @@ export async function searchSerpApiFreeFlights(env,params,{fetcher=fetch}={}) {
   if (!key) return {status:'no_free_key',candidates:[]};
   const url = prepareSerpApiFlightSearch(params);
   if (!url) return {status:'invalid_request',candidates:[]};
-  const boundedSignal=ms=>params.signal?AbortSignal.any([params.signal,AbortSignal.timeout(ms)]):AbortSignal.timeout(ms);
+  // AbortSignal.any is not guaranteed in every runtime this pilot runs on
+  // (a TypeError here previously surfaced as an opaque provider_unavailable).
+  // A shared controller with abort listeners reproduces it portably.
+  const combinedSignal=ms=>{
+    if(!params.signal)return AbortSignal.timeout(ms);
+    const controller=new AbortController();
+    const abortFrom=()=>controller.abort(params.signal.reason);
+    if(params.signal.aborted)abortFrom();
+    else params.signal.addEventListener('abort',abortFrom,{once:true});
+    const timer=AbortSignal.timeout(ms);
+    const abortTimer=()=>controller.abort(timer.reason);
+    if(timer.aborted)abortTimer();
+    else timer.addEventListener('abort',abortTimer,{once:true});
+    return controller.signal;
+  };
+  const boundedSignal=combinedSignal;
+  const redact=text=>String(text||'unknown').replaceAll(key,'[redacted]')
+    .replace(/api_key[^ ]*/gi,'api_key=[redacted]')
+    .replace(/https?:[^ ]+/gi,'[url]').slice(0,180);
   try {
     if(params.signal?.aborted)return {status:'search_timeout',candidates:[]};
     const quotaUrl = new URL('https://serpapi.com/account.json');
@@ -134,5 +152,5 @@ export async function searchSerpApiFreeFlights(env,params,{fetcher=fetch}={}) {
       directBookingAvailable:false,
       freeQuotaChecked:true,
       searchCostEstimate:0};
-  } catch(e) {return {status:params.signal?.aborted||['AbortError','TimeoutError'].includes(e?.name)?'search_timeout':'provider_unavailable',candidates:[]};}
+  } catch(e) {return {status:params.signal?.aborted||['AbortError','TimeoutError'].includes(e?.name)?'search_timeout':'provider_unavailable',diagnostic:redact(e?.message||e),candidates:[]};}
 }
