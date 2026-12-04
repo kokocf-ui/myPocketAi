@@ -57,6 +57,7 @@ function examHubStyles(){
   '.exam-ok{color:#8ff0b0}.exam-bad{color:#ffb3a7}',
   '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
   '.exam-sheet{position:fixed;inset:auto 0 0 0;margin:0;width:100%;max-width:100%;max-height:72dvh;border:1px solid #3fabc2;border-radius:18px 18px 0 0;background:#0b2a3f;color:#eef7ff;overflow-y:auto;padding:14px 16px calc(24px + env(safe-area-inset-bottom));box-sizing:border-box}',
+  '.exam-confirm-actions{display:flex;gap:10px;justify-content:flex-end}.exam-confirm-actions button{min-height:48px;flex:1 1 0}',
   '.exam-sheet::backdrop{background:#03111c99}.exam-sheet p{white-space:pre-line;line-height:1.6}',
   '.exam-report-row{display:flex;justify-content:space-between;gap:8px;font-size:.92rem}',
   '.exam-grade{font-size:1.6rem;font-weight:800;margin:4px 0}',
@@ -112,6 +113,12 @@ function examHubSheet(title,text){
  const sheet=examEl('dialog','','exam-sheet');sheet.setAttribute('aria-label',title);
  const head=examEl('div','','education-theory-head');head.append(examEl('h2',title),examBtn(examLabel('Închide','Close'),()=>sheet.close()));
  sheet.append(head,examEl('p',text));sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
+}
+function examHubConfirm(message,okLabel,onOk){
+ const sheet=examEl('dialog','','exam-sheet exam-confirm');sheet.setAttribute('aria-label',message);
+ const row=examEl('div','','exam-confirm-actions');
+ row.append(examBtn(examLabel('Anulează','Cancel'),()=>sheet.close(),'secondary-btn'),examBtn(okLabel,()=>{sheet.close();onOk()},'primary-btn'));
+ sheet.append(examEl('p',message),row);sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
 }
 async function examHubLocalize(ctx,items){
  const aiOnly=items.every(q=>String(q.id).startsWith('ai-'));
@@ -219,7 +226,7 @@ async function examHubSession(ctx,mode,rawItems,options={}){
  let answers=[],checked=[],seconds=[],items=[],current=0,finished=false,shownAt=Date.now(),tick=0;
  const dialog=examEl('dialog','','education-theory-dialog exam-session-dialog');dialog.dataset.mode=mode;
  const head=examEl('div','','education-theory-head');const title=examEl('h2',options.title||examLabel(...titles[mode]));const timer=examEl('span','','exam-timer');
- const back=examBtn(examLabel('← Înapoi','← Back'),()=>{if(!finished&&answers.some(a=>a!==null&&a!==undefined)&&mode==='simulation'&&!confirm(examLabel('Ieși din simulare? Răspunsurile nu se salvează.','Leave the mock exam? Answers will not be saved.')))return;dialog.close()});
+ const back=examBtn(examLabel('← Înapoi','← Back'),()=>{if(!finished&&answers.some(a=>a!==null&&a!==undefined)&&mode==='simulation'){examHubConfirm(examLabel('Ieși din simulare? Răspunsurile nu se salvează.','Leave the mock exam? Answers will not be saved.'),examLabel('Ieși','Leave'),()=>dialog.close());return}dialog.close()});
  head.append(title,timer,back);
  const body=examEl('div','','exam-session-body exam-practice');const nav=examEl('div','','exam-session-nav');
  dialog.append(head,body,nav);dialog.addEventListener('close',()=>{clearInterval(tick);dialog.remove();options.onClose?.()});document.body.append(dialog);dialog.showModal();
@@ -256,10 +263,10 @@ async function examHubSession(ctx,mode,rawItems,options={}){
   else nav.append(examBtn(mode==='simulation'||mode==='diagnostic'?examLabel('✓ Predă lucrarea','✓ Submit'):examLabel('✓ Vezi rezultatul','✓ See results'),()=>finish(false),'primary-btn exam-finish'));
   body.scrollTop=0;
  }
- function finish(timeUp){
+ function finish(timeUp,force){
   if(finished)return;
   const unanswered=answers.filter((a,i)=>a===null&&items[i].type!=='open').length;
-  if(!timeUp&&unanswered&&mode!=='simulation'&&!confirm(examLabel('Ai '+unanswered+' itemi fără răspuns. Predai oricum?','You have '+unanswered+' unanswered items. Submit anyway?')))return;
+  if(!timeUp&&unanswered&&mode!=='simulation'&&!force){examHubConfirm(unanswered+' · '+examLabel('Itemi fără răspuns. Predai oricum?','Unanswered items. Submit anyway?'),examLabel('Predă','Submit'),()=>finish(false,true));return}
   record();finished=true;clearInterval(tick);timer.textContent=timeUp?examLabel('Timpul a expirat','Time is up'):timer.textContent;
   examHubReport(ctx,mode,items,answers,seconds,body,nav,options,dialog);
  }
@@ -392,6 +399,6 @@ function examHubProgressView(panel,ctx){
  panel.append(dash);
  const pr=examEnginePriorities(entry.chapters,examHubChapters(ctx));const ch=examEl('section','','exam-hub-box');ch.append(examEl('h4',examLabel('Capitole puternice și slabe','Strong and weak chapters')));
  pr.forEach(p=>{const r=examEl('div','','exam-report-row');r.append(examEl('span',p.title),examEl('span',p.pct===null?examLabel('fără date','no data'):p.pct+'%'));const bar=examEl('div','','exam-bar');bar.dataset.level=p.level;const i=examEl('i');i.style.width=(p.pct||0)+'%';bar.append(i);ch.append(r,bar)});panel.append(ch);
- const reset=examBtn(examLabel('Șterge progresul acestei probe','Reset progress for this exam'),()=>{if(!confirm(examLabel('Ștergi progresul și greșelile salvate pentru această probă?','Delete saved progress for this exam?')))return;try{const all=examHubReadAll();delete all[examHubKey()];localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}examOpen('workspace')},'secondary-btn');panel.append(reset);
+ const reset=examBtn(examLabel('Șterge progresul acestei probe','Reset progress for this exam'),()=>examHubConfirm(examLabel('Ștergi progresul și greșelile salvate pentru această probă?','Delete saved progress for this exam?'),examLabel('Șterge','Delete'),()=>{try{const all=examHubReadAll();delete all[examHubKey()];localStorage.setItem(EXAM_HUB_STORE,JSON.stringify(all))}catch{}examOpen('workspace')}),'secondary-btn');panel.append(reset);
 }
 `;

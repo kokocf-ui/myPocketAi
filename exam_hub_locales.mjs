@@ -112,7 +112,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Spaced repetition, averages, weak chapters",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Photo, dictation, worked solutions, marking",
 "Repetarea greșelilor": "Mistake review",
-"Simulare de examen": "Mock exam"
+"Simulare de examen": "Mock exam",
+"Ieși": "Leave",
+"Predă": "Submit",
+"Itemi fără răspuns. Predai oricum?": "Unanswered items. Submit anyway?"
 },
 "fr": {
 "General": "Général",
@@ -226,7 +229,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Répétition espacée, moyennes, chapitres faibles",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Photo, dictée, résolution pas à pas, correction",
 "Repetarea greșelilor": "Révision des erreurs",
-"Simulare de examen": "Examen blanc"
+"Simulare de examen": "Examen blanc",
+"Ieși": "Quitter",
+"Predă": "Rendre",
+"Itemi fără răspuns. Predai oricum?": "Items sans réponse. Rendre quand même ?"
 },
 "de": {
 "General": "Allgemein",
@@ -340,7 +346,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Verteilte Wiederholung, Durchschnitte, schwache Kapitel",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Foto, Diktat, Lösung Schritt für Schritt, Korrektur",
 "Repetarea greșelilor": "Fehlerwiederholung",
-"Simulare de examen": "Probeprüfung"
+"Simulare de examen": "Probeprüfung",
+"Ieși": "Verlassen",
+"Predă": "Abgeben",
+"Itemi fără răspuns. Predai oricum?": "Unbeantwortete Aufgaben. Trotzdem abgeben?"
 },
 "it": {
 "General": "Generale",
@@ -454,7 +463,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Ripetizione dilazionata, medie, capitoli deboli",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Foto, dettatura, soluzione passo per passo, correzione",
 "Repetarea greșelilor": "Ripasso degli errori",
-"Simulare de examen": "Simulazione d’esame"
+"Simulare de examen": "Simulazione d’esame",
+"Ieși": "Esci",
+"Predă": "Consegna",
+"Itemi fără răspuns. Predai oricum?": "Item senza risposta. Consegnare comunque?"
 },
 "es": {
 "General": "General",
@@ -568,7 +580,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Repetición espaciada, medias, capítulos débiles",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Foto, dictado, solución paso a paso, corrección",
 "Repetarea greșelilor": "Repaso de errores",
-"Simulare de examen": "Simulacro de examen"
+"Simulare de examen": "Simulacro de examen",
+"Ieși": "Salir",
+"Predă": "Entregar",
+"Itemi fără răspuns. Predai oricum?": "Ítems sin respuesta. ¿Entregar de todos modos?"
 },
 "pt": {
 "General": "Geral",
@@ -682,7 +697,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Repetição espaçada, médias, capítulos fracos",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Foto, ditado, resolução passo a passo, correção",
 "Repetarea greșelilor": "Revisão de erros",
-"Simulare de examen": "Simulado de exame"
+"Simulare de examen": "Simulado de exame",
+"Ieși": "Sair",
+"Predă": "Entregar",
+"Itemi fără răspuns. Predai oricum?": "Itens sem resposta. Entregar mesmo assim?"
 },
 "nl": {
 "General": "Algemeen",
@@ -796,7 +814,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Gespreide herhaling, gemiddelden, zwakke hoofdstukken",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Foto, dicteren, uitwerking stap voor stap, nakijken",
 "Repetarea greșelilor": "Foutenherhaling",
-"Simulare de examen": "Proefexamen"
+"Simulare de examen": "Proefexamen",
+"Ieși": "Verlaten",
+"Predă": "Inleveren",
+"Itemi fără răspuns. Predai oricum?": "Onbeantwoorde items. Toch inleveren?"
 },
 "ru": {
 "General": "Общее",
@@ -910,7 +931,10 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Интервальное повторение, средние, слабые главы",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Фото, диктовка, пошаговое решение, проверка",
 "Repetarea greșelilor": "Повторение ошибок",
-"Simulare de examen": "Пробный экзамен"
+"Simulare de examen": "Пробный экзамен",
+"Ieși": "Выйти",
+"Predă": "Сдать",
+"Itemi fără răspuns. Predai oricum?": "Есть задания без ответа. Всё равно сдать?"
 },
 "pl": {
 "General": "Ogólne",
@@ -1024,6 +1048,9 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Repetare spațiată, medii, capitole slabe": "Powtórki rozłożone w czasie, średnie, słabe rozdziały",
 "Foto, dictare, rezolvare pas cu pas, corectare": "Zdjęcie, dyktowanie, rozwiązanie krok po kroku, sprawdzanie",
 "Repetarea greșelilor": "Powtórka błędów",
-"Simulare de examen": "Próbny egzamin"
+"Simulare de examen": "Próbny egzamin",
+"Ieși": "Wyjdź",
+"Predă": "Oddaj",
+"Itemi fără răspuns. Predai oricum?": "Zadania bez odpowiedzi. Oddać mimo to?"
 }
 };

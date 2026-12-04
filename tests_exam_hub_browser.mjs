@@ -61,6 +61,9 @@ try{
  assert.equal(await session.getByRole('button',{name:'Verifică',exact:true}).count(),0,'Diagnostic hides answers until the end');
  await session.locator('.exam-question input[type=radio]').first().check().catch(()=>{});
  await session.locator('.exam-chip').last().click();await session.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+ const confirmSheet=page.locator('dialog.exam-confirm[open]');await confirmSheet.waitFor();
+ assert.match(await confirmSheet.innerText(),/Predai oricum\?/,'Styled in-app confirmation instead of a native dialog');
+ await confirmSheet.getByRole('button',{name:'Predă',exact:true}).click();
  await session.getByText('Lista ta de priorități').waitFor();await shot('02-diagnostic-report');
  await session.getByRole('button',{name:/Începe recapitularea cu:/}).click();
  await page.getByText('Mini-lecție · ~5 minute').waitFor();
