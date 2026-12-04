@@ -256,6 +256,17 @@ jobs:
               print('Mixed HTTP error:',exc.code,str(exc.read(300)))
           except Exception as exc:
               print('Mixed request failed:',str(exc)[:260])
+          # Emit the result as an annotation so CI evidence survives log retention.
+          try:
+              summary={'flight_candidates':len(body.get('flight_candidates') or []),
+                       'transit':len(body.get('transit') or []),
+                       'status':body.get('status'),'reason':body.get('reason'),
+                       'provider_status':body.get('provider_status'),
+                       'flight_search_status':body.get('flight_search_status'),
+                       'reply':str(body.get('reply',''))[:300]}
+              print('::notice title=mixed-live-result::'+json.dumps(summary,ensure_ascii=False).replace('%','%25').replace('\r','%0D').replace('\n','%0A'))
+          except NameError:
+              print('::notice title=mixed-live-result::request_failed')
           PY
 
   public-vehicle-example:
