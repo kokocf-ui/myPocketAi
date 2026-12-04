@@ -46,7 +46,9 @@ const SUBJECT_KNOWN={history:{'RO':{beginner:['4'],lower:['5','6','7','8'],mediu
   // England (National Curriculum for England): History Y1-Y13.
   'GB-ENG':{beginner:['Y1','Y2','Y3','Y4','Y5','Y6'],lower:['Y7','Y8','Y9'],medium:['Y10','Y11','Y12','Y13']},
   // Spain: Historia y ciencias sociales in Primaria P1-P6, ESO 1-4, Bachillerato 1-2, Universidad.
-  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
+  'ES':{beginner:['P1','P2','P3','P4','P5','P6'],lower:['ESO1','ESO2','ESO3','ESO4'],medium:['B1','B2'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+  // Austria: Geschichte und Politische Bildung MS/AHS 2.-4. Klasse (Schulstufe 6-8, Lehrplan 2023), AHS-Oberstufe (Schulstufe 9-12), Bachelor Geschichte years 1..3.
+  'AT':{lower:['6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}},
  geography:{'RO':{beginner:['4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
   // Germany (Hessen G9): Erdkunde Sek I 5-10, Oberstufe E/Q1-Q4 = 11-13, Bachelor Geographie years 1..3.
   'DE':{lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},

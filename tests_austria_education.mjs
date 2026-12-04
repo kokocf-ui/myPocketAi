@@ -35,6 +35,49 @@ assert.equal(educationSubjectYearVisible('AT','literature','13'),false,'BHS 13 n
 for(const s of ['history','geography','computing','physics','chemistry','biology','astronomy'])
  for(const g of ['1','5','9'])if(!(EDUCATION_TEACHING_YEARS.AT[s].school.includes(g)))assert.equal(educationSubjectYearVisible('AT',s,g),false,s+' '+g);
 assert.equal(educationSubjectYearVisible('AT','history','4'),false,'no GPB in Volksschule');
+// GPB (Lehrplan 2023, Anwendungsbereiche) in the sequence of the approved textbook Zeitbilder (öbv).
+assert.equal(educationSubjectYearVisible('AT','history','6'),true,'GPB 2. Klasse authored');
+const g6=JSON.parse(readFileSync('public/education/history/authored/AT/de-6.json','utf8'));
+assert.equal(g6.stage,'lower');assert.match(g6.sourceTitle,/Zeitbilder 2.*215667/);assert.match(g6.labels[0],/Geschichte und Politische Bildung · 2\. Klasse/);
+assert.deepEqual(g6.units.map(u=>u.title).slice(0,3),['Die Anfänge der Menschheit','Alte Kulturen weltweit','Mittelalterliche Lebensformen']);
+for(const t of ['Ostarrîchi','Carnuntum','Kinderrechtskonvention','Habsburg','Robot'])assert.match(JSON.stringify(g6.chapters),new RegExp(t),'GPB 2. Klasse '+t);
+for(const r of Object.values(g6.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
+const g7=JSON.parse(readFileSync('public/education/history/authored/AT/de-7.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','7'),true);assert.match(g7.sourceTitle,/Bausteine Geschichte 3.*220358/);
+assert.equal(g7.units[0].title,'Aufbruch in die Neuzeit');assert.equal(g7.units.at(-1).title,'Politische Bildung: Identitäten, Parteien und Wahlen');
+for(const t of ['Toleranzpatent','Staatsgrundgesetz','Semmeringbahn','Sarajevo','Saint-Germain','Genfer Flüchtlingskonvention','Wahlrechtsgrundsätze'])assert.match(JSON.stringify(g7.chapters),new RegExp(t),'GPB 3. Klasse '+t);
+// Lehrplan 2023 moved the voyages of discovery to the 2. Klasse.
+assert.match(JSON.stringify(g6.chapters),/Kolumbus/);assert.doesNotMatch(JSON.stringify(g7.chapters),/Kolumbus/);
+const g8=JSON.parse(readFileSync('public/education/history/authored/AT/de-8.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','8'),true);assert.match(g8.sourceTitle,/erleben und gestalten 4.*225239/);
+assert.equal(g8.units.length,11);assert.equal(g8.units[0].title,'Demokratie in der Zwischenkriegszeit');assert.equal(g8.units.at(-1).title,'Medien und politische Kommunikation');
+for(const t of ['Saint-Germain','Justizpalast','Lackenbach','Wannseekonferenz','Jägerstätter','Staatsvertrag','Zwentendorf','Vranitzky','Paneuropäische','Volksbegehren','Filterblase'])assert.match(JSON.stringify(g8.chapters),new RegExp(t),'GPB 4. Klasse '+t);
+for(const r of Object.values(g8.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
+// AHS-Oberstufe GSPB still follows Lehrplan 2016 until the 2026 Lehrplan starts in 2027/28; Oberstufe packs address students with "Sie".
+const g9=JSON.parse(readFileSync('public/education/history/authored/AT/de-9.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','9'),true);assert.equal(g9.stage,'medium');
+assert.match(g9.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 5.*160217/);assert.match(g9.labels[0],/5\. Klasse AHS-Oberstufe/);assert.match(g9.labels[7],/Sie/);
+assert.deepEqual(g9.units.map(u=>u.title),['Kompetenztraining: Wie wir Geschichte verstehen können','Die antike Welt – Griechenland und Rom','Das Mittelalter – eine 1000-jährige Epoche','Längsschnitte: Stadt und Recht']);
+for(const t of ['Kleisthenes','Ostrakismos','Noricum','Tetrarchie','Canossa','Goldene Bulle','Wiener Gesera','Rudolf IV','Hammurapi'])assert.match(JSON.stringify(g9.chapters),new RegExp(t),'GSPB 5. Klasse '+t);
+for(const r of Object.values(g9.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+const g10=JSON.parse(readFileSync('public/education/history/authored/AT/de-10.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','10'),true);assert.equal(g10.stage,'medium');
+assert.match(g10.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 6.*185182/);assert.match(g10.labels[0],/6\. Klasse AHS-Oberstufe/);assert.match(g10.labels[7],/Sie/);
+assert.deepEqual(g10.units.map(u=>u.title),['Die frühe Neuzeit – Europa im Wandel','Expansion – vom Kolonialismus zum Imperialismus','Von der Aufklärung bis zum Ersten Weltkrieg','Österreich vom Aufgeklärten Absolutismus bis zum Ende der Monarchie']);
+for(const t of ['Tordesillas','Kongokonferenz','Herero','Pragmatische Sanktion','Glorious','Gouges','Kudlich','Toleranzpatent','Badeni','Suttner','Villa Giusti','Mercator'])assert.match(JSON.stringify(g10.chapters),new RegExp(t),'GSPB 6. Klasse '+t);
+for(const r of Object.values(g10.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+const g11=JSON.parse(readFileSync('public/education/history/authored/AT/de-11.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','11'),true);assert.equal(g11.stage,'medium');
+assert.match(g11.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 7.*190257/);assert.match(g11.labels[0],/7\. Klasse AHS-Oberstufe/);assert.match(g11.labels[7],/Sie/);
+assert.deepEqual(g11.units.map(u=>u.title),['Die Zwischenkriegszeit – Umbrüche und Krisen','Österreich I – die Erste Republik','Nationalsozialismus und Zweiter Weltkrieg','Das bipolare Weltsystem und sein Zusammenbruch','Entkolonialisierung und Nord-Süd-Konflikt','Politische und soziale Welten nach 1945']);
+for(const t of ['Marienthal','Brest-Litowsk','Kelsen','Schattendorf','Justizpalast','Sportpalast','Jägerstätter','Srebrenica','Dien Bien Phu','Terms of Trade','Lichtermeer','Dohnal'])assert.match(JSON.stringify(g11.chapters),new RegExp(t),'GSPB 7. Klasse '+t);
+for(const r of Object.values(g11.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+const g12=JSON.parse(readFileSync('public/education/history/authored/AT/de-12.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','12'),true);assert.equal(g12.stage,'medium');
+assert.match(g12.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 8.*195149/);assert.match(g12.labels[0],/8\. Klasse AHS-Oberstufe/);assert.match(g12.labels[7],/Sie/);
+assert.deepEqual(g12.units.map(u=>u.title),['Österreich II – die Zweite Republik','Politische und rechtliche Systeme','Medien und Mediendemokratie','Internationale Politik der Gegenwart','Emanzipatorische Bewegungen und Gegenströmungen nach 1945']);
+for(const t of ['Belvedere','Kreisky','Bierlein','Baugesetze','Sozialpartnerschaft','Rundfunkvolksbegehren','Schwankungsbreite','Römische Statut','Tian’anmen','Nakba','Istanbul-Konvention','Heldenplatz'])assert.match(JSON.stringify(g12.chapters),new RegExp(t),'GSPB 8. Klasse '+t);
+for(const r of Object.values(g12.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.
@@ -117,6 +160,24 @@ for(const n of [1,2,3]){
  const t=JSON.stringify(u.chapters);
  assert.equal((t.match(/Januar/g)||[]).length,(t.match(/Jänner \(Januar\)/g)||[]).length,'Jänner in uni-ba-'+n);
 }
+// Universität Wien, BA Geschichte (UA 033 603, Curriculum 2019): study years 1–3 follow the recommended path (Anhang).
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.history.AT),['uni-ba-1','uni-ba-2','uni-ba-3']);
+const histUniUnits={1:[/^STEOP 1: /,/^STEOP 2: /,/^M 2: /,/^M 1: /,/^M 2: /,/^M 3\/M 4: /],2:[/^M 3: /,/^M 3: /,/^M 4: /,/^M 4: /,/^M 5: /,/^M 6: /],3:[/^M 3: /,/^M 4: /,/^M 4: /,/^M 4: /,/^M 7: /]};
+for(const n of [1,2,3]){
+ const u=JSON.parse(readFileSync(`public/education/history/authored/AT/de-uni-ba-${n}.json`,'utf8'));
+ assert.equal(u.stage,'advanced');assert.equal(u.grade,'uni-ba-'+n);
+ assert.match(u.labels[0],new RegExp('Geschichte · Bachelor, '+n+'\\. Studienjahr'));
+ assert.match(u.sourceTitle,/UA 033 603/);assert.match(u.sourceTitle,/Version 2019/);assert.match(u.source,/^https:\/\/senat\.univie\.ac\.at\//);
+ assert.equal(u.units.length,histUniUnits[n].length);u.units.forEach((x,i)=>assert.match(x.title,histUniUnits[n][i],'history uni-ba-'+n+' unit '+i));
+ const keys=Object.keys(u.chapters);assert.ok(keys.length>=24&&keys.length<=40);
+ for(const k of keys){const r=u.chapters[k].de;assert.equal(r.test.length,5);assert.match(r.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.theory+r.worked,/\b(du|dein|deine)\b/,'Sie-Form in history uni-ba-'+n);}
+ const t=JSON.stringify(u.chapters);
+ assert.equal((t.match(/Januar/g)||[]).length,0,'Jänner in history uni-ba-'+n);
+}
+const hu=n=>JSON.stringify(JSON.parse(readFileSync(`public/education/history/authored/AT/de-uni-ba-${n}.json`,'utf8')).chapters);
+for(const t of ['Droysen','Quellenkritik','Annales','Hermeneutik','Plagiat','Carnuntum','Privilegium minus'])assert.match(hu(1),new RegExp(t),'history uni-ba-1 '+t);
+for(const t of ['Canossa','Konfessionalisierung','Marienthal','Joan W. Scott','Guided Reading','Proseminar','Staatsarchiv'])assert.match(hu(2),new RegExp(t),'history uni-ba-2 '+t);
+for(const t of ['Rothfels','Hilberg','Vranitzky','Galizien','Pomeranz','Schorske','Bachelorarbeit','Oral History'])assert.match(hu(3),new RegExp(t),'history uni-ba-3 '+t);
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3 + GPB 6–12 + Universität Wien BA Geschichte years 1–3');

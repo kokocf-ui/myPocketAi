@@ -1,0 +1,1420 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "12",
+ "version": "671b91dc75065a31f1987e44a77af5653454775c491b2626643f4efd0dfddfdd",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, 8. Klasse (12. Schulstufe): Kompetenzmodul 7 (7. und 8. Semester), Themenbereiche Österreich nach 1945, politisches System Österreichs und der EU, Vergleich politischer Systeme, Medien und Mediendemokratie, internationale Organisationen, Akteure und Konflikte der Gegenwart, emanzipatorische Bewegungen und Gegenströmungen nach 1945. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2020), Schulbuchnummer 195149, approbiert mit Bescheid des BMBWF vom 24. Juni 2019 (GZ BMBWF-5.018/0086-Präs/14/2018) gemäß Lehrplan 2017 für die 8. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Sozialkunde/Politische Bildung · 8. Klasse AHS-Oberstufe (12. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Österreich II – die Zweite Republik",
+   "keys": [
+    "eu-year-at-medium-12-l01",
+    "eu-year-at-medium-12-l02",
+    "eu-year-at-medium-12-l03",
+    "eu-year-at-medium-12-l04",
+    "eu-year-at-medium-12-l05"
+   ]
+  },
+  {
+   "title": "Politische und rechtliche Systeme",
+   "keys": [
+    "eu-year-at-medium-12-l06",
+    "eu-year-at-medium-12-l07",
+    "eu-year-at-medium-12-l08",
+    "eu-year-at-medium-12-l09",
+    "eu-year-at-medium-12-l10",
+    "eu-year-at-medium-12-l11",
+    "eu-year-at-medium-12-l12",
+    "eu-year-at-medium-12-l13",
+    "eu-year-at-medium-12-l14",
+    "eu-year-at-medium-12-l15",
+    "eu-year-at-medium-12-l16",
+    "eu-year-at-medium-12-l17"
+   ]
+  },
+  {
+   "title": "Medien und Mediendemokratie",
+   "keys": [
+    "eu-year-at-medium-12-l18",
+    "eu-year-at-medium-12-l19",
+    "eu-year-at-medium-12-l20",
+    "eu-year-at-medium-12-l21",
+    "eu-year-at-medium-12-l22"
+   ]
+  },
+  {
+   "title": "Internationale Politik der Gegenwart",
+   "keys": [
+    "eu-year-at-medium-12-l23",
+    "eu-year-at-medium-12-l24",
+    "eu-year-at-medium-12-l25",
+    "eu-year-at-medium-12-l26",
+    "eu-year-at-medium-12-l27",
+    "eu-year-at-medium-12-l28",
+    "eu-year-at-medium-12-l29",
+    "eu-year-at-medium-12-l30",
+    "eu-year-at-medium-12-l31"
+   ]
+  },
+  {
+   "title": "Emanzipatorische Bewegungen und Gegenströmungen nach 1945",
+   "keys": [
+    "eu-year-at-medium-12-l32",
+    "eu-year-at-medium-12-l33",
+    "eu-year-at-medium-12-l34",
+    "eu-year-at-medium-12-l35",
+    "eu-year-at-medium-12-l36",
+    "eu-year-at-medium-12-l37"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-12-l01": {
+   "de": {
+    "title": "Österreich 1945 – ein Neubeginn unter Besatzung",
+    "theory": "Am 27. April 1945 proklamierten Vertreter von SPÖ, ÖVP und KPÖ in Wien die Unabhängigkeit Österreichs; Karl Renner leitete eine Provisorische Staatsregierung. Das Land wurde in vier Besatzungszonen geteilt, Wien in vier Sektoren mit einer interalliierten Inneren Stadt. Die Verfassung von 1920 in der Fassung von 1929 wurde wieder in Kraft gesetzt. Bei der Nationalratswahl am 25. November 1945 erreichte die ÖVP die absolute Mehrheit, Leopold Figl wurde Bundeskanzler einer Konzentrationsregierung. Mit dem Verbotsgesetz begann die Entnazifizierung: Über eine halbe Million ehemalige NSDAP-Mitglieder mussten sich registrieren, Volksgerichte urteilten über NS-Verbrechen. Ab 1948 half der Marshallplan beim Wiederaufbau.",
+    "sample": "Eine Familie fährt 1950 von Linz nach Wien und muss an der Ennsbrücke einen viersprachigen Ausweis vorzeigen, weil sie von der amerikanischen in die sowjetische Zone wechselt (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie die Besatzung den Alltag bis 1955 prägte. Anders als Deutschland blieb Österreich aber ein einheitlicher Staat mit gemeinsamer Regierung. Die Erfahrung der Teilung förderte die Zusammenarbeit der Parteien und das Ziel vollständiger Souveränität.",
+    "exercises": [
+     "Wie entstand die Zweite Republik im April 1945?",
+     "Wie war Österreich während der Besatzungszeit geteilt?",
+     "Welche Verfassung galt ab 1945?",
+     "Wie verlief die Entnazifizierung?",
+     "Warum blieb Österreich anders als Deutschland ein einheitlicher Staat?"
+    ],
+    "test": [
+     "An welchem Tag wurde die Unabhängigkeit Österreichs 1945 proklamiert?",
+     "Wer leitete die Provisorische Staatsregierung?",
+     "An welchem Tag fand die erste Nationalratswahl der Zweiten Republik statt?",
+     "Wer wurde Ende 1945 Bundeskanzler?",
+     "In wie viele Zonen war Österreich geteilt?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Lage im Frühjahr 1945.",
+     "Erklären Sie die Besatzungsordnung.",
+     "Beurteilen Sie die Entnazifizierung.",
+     "Vergleichen Sie mit Deutschland.",
+     "Achtung: Die Entnazifizierung wurde bald gelockert – 1949 durften die meisten „Minderbelasteten“ wieder wählen."
+    ],
+    "answers": [
+     "Am 27. April 1945.",
+     "Karl Renner.",
+     "Am 25. November 1945.",
+     "Leopold Figl.",
+     "In vier."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l02": {
+   "de": {
+    "title": "Staatsvertrag, Neutralität und Große Koalition",
+    "theory": "Die Verhandlungen über einen Staatsvertrag zogen sich zehn Jahre hin. Erst als die Sowjetunion nach Stalins Tod einlenkte, vereinbarte eine Regierungsdelegation unter Bundeskanzler Julius Raab im April 1955 in Moskau die Bedingungen: Österreich sollte eine Neutralität nach Schweizer Vorbild erklären. Am 15. Mai 1955 unterzeichneten die Außenminister der vier Mächte und Leopold Figl im Belvedere den Staatsvertrag. Am 26. Oktober 1955 beschloss der Nationalrat das Bundesverfassungsgesetz über die immerwährende Neutralität; im Dezember trat Österreich der UNO bei. Von 1947 bis 1966 regierte eine Große Koalition aus ÖVP und SPÖ, die Posten nach dem Proporz aufteilte und Konflikte in Verhandlungen statt auf der Straße löste.",
+    "sample": "Ein Wochenschaubericht zeigt Figl, wie er auf dem Balkon des Belvedere den Staatsvertrag der jubelnden Menge zeigt; der berühmte Satz „Österreich ist frei!“ fiel aber im Saal (eigene Gegenüberstellung).",
+    "worked": "Das Beispiel zeigt, wie sich Erinnerungsbilder verdichten: Bild und Satz verschmolzen im kollektiven Gedächtnis zu einer Szene. Der Staatsvertrag wurde zum Gründungsmythos der Zweiten Republik. Mythen sind wirksam, müssen aber mit Quellen überprüft werden.",
+    "exercises": [
+     "Warum dauerten die Verhandlungen zehn Jahre?",
+     "Was wurde im April 1955 in Moskau vereinbart?",
+     "Was regelt das Neutralitätsgesetz?",
+     "Was kennzeichnete die Große Koalition 1947–1966?",
+     "Warum wurde der Staatsvertrag zum Gründungsmythos?"
+    ],
+    "test": [
+     "Welcher Bundeskanzler führte die Delegation nach Moskau?",
+     "In welchem Schloss wurde der Staatsvertrag unterzeichnet?",
+     "Nach welchem Vorbild sollte Österreich neutral werden?",
+     "Wann trat Österreich der UNO bei?",
+     "Wie nannte man die Aufteilung von Posten zwischen ÖVP und SPÖ?"
+    ],
+    "steps": [
+     "Rekonstruieren Sie den Weg zum Staatsvertrag.",
+     "Erklären Sie die Neutralität.",
+     "Beschreiben Sie die Große Koalition.",
+     "Prüfen Sie Erinnerungsbilder an Quellen.",
+     "Achtung: Die Neutralität steht nicht im Staatsvertrag selbst, sondern wurde danach durch ein eigenes Verfassungsgesetz „aus freien Stücken“ erklärt."
+    ],
+    "answers": [
+     "Julius Raab.",
+     "Im Belvedere.",
+     "Nach dem Vorbild der Schweiz.",
+     "Im Dezember 1955.",
+     "Proporz."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l03": {
+   "de": {
+    "title": "Alleinregierungen und die Ära Kreisky",
+    "theory": "1966 bildete die ÖVP unter Josef Klaus die erste Alleinregierung der Zweiten Republik. 1970 wurde die SPÖ stärkste Partei, Bruno Kreisky Bundeskanzler; von 1971 bis 1983 regierte die SPÖ mit absoluter Mehrheit. In diese Zeit fielen umfassende Reformen: Schülerfreifahrt (ab dem Schuljahr 1971/72) und Gratisschulbuch (ab 1972/73), Abschaffung der Studiengebühren, eine große Strafrechtsreform (1975), die Familienrechtsreform und der Ausbau des Sozialstaats. Außenpolitisch profilierte Kreisky Österreich als Vermittler, etwa im Nahostkonflikt; 1979 wurde die UNO-City in Wien eröffnet. Die Ölkrisen beantwortete die Regierung mit staatlichen Investitionen und Verschuldung („Austrokeynesianismus“). Nach dem Verlust der absoluten Mehrheit trat Kreisky 1983 zurück.",
+    "sample": "Ein Wahlplakat von 1970 wirbt mit „Für ein modernes Österreich“, ein politischer Gegner kritisiert 1983 den hohen Schuldenstand (eigene Gegenüberstellung).",
+    "worked": "Die Bewertung der Ära Kreisky hängt von der Perspektive ab: Modernisierung und soziale Öffnung stehen wachsender Staatsverschuldung gegenüber. Eine historische Darstellung entlang einer Fragestellung wägt beide Seiten mit Belegen ab, statt nur zu loben oder zu verurteilen.",
+    "exercises": [
+     "Wann gab es die erste Alleinregierung der Zweiten Republik?",
+     "Welche Reformen setzte die Regierung Kreisky um?",
+     "Wie profilierte Kreisky Österreich außenpolitisch?",
+     "Was versteht man unter Austrokeynesianismus?",
+     "Warum ist die Ära Kreisky unterschiedlich bewertet worden?"
+    ],
+    "test": [
+     "Wer führte die ÖVP-Alleinregierung ab 1966?",
+     "Von wann bis wann regierte die SPÖ mit absoluter Mehrheit?",
+     "Ab welchem Jahr gab es das Gratisschulbuch?",
+     "Wann wurde die UNO-City eröffnet?",
+     "Wann trat Kreisky zurück?"
+    ],
+    "steps": [
+     "Ordnen Sie die Regierungen 1966 bis 1983.",
+     "Beschreiben Sie die Reformen.",
+     "Erklären Sie die Wirtschaftspolitik der Kreisky-Jahre.",
+     "Bewerten Sie die Ära aus mehreren Perspektiven.",
+     "Achtung: Viele Reformen der 1970er-Jahre wurden auch von der Opposition mitgetragen – nicht alles war allein Kreiskys Werk."
+    ],
+    "answers": [
+     "Josef Klaus.",
+     "Von 1971 bis 1983.",
+     "1972.",
+     "1979.",
+     "1983."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l04": {
+   "de": {
+    "title": "Regierungen seit den 1980er-Jahren und der EU-Beitritt",
+    "theory": "Auf die SPÖ-FPÖ-Koalition (1983 bis Jänner 1987) folgte unter Franz Vranitzky ab Jänner 1987 wieder eine Große Koalition. Die Waldheim-Debatte 1986 und der Aufstieg der FPÖ unter Jörg Haider veränderten die politische Landschaft; 1986 zogen die Grünen ins Parlament ein. Bei der Volksabstimmung am 12. Juni 1994 stimmten rund zwei Drittel für den EU-Beitritt, der am 1. Jänner 1995 erfolgte; 2002 kam der Euro als Bargeld. Die ÖVP-FPÖ-Regierung unter Wolfgang Schüssel führte 2000 zu Maßnahmen der übrigen EU-Staaten. Nach dem „Ibiza-Video“ 2019 übernahm eine Expertenregierung unter Brigitte Bierlein, der ersten Bundeskanzlerin. 2020 entstand die erste ÖVP-Grüne-Koalition, 2025 erstmals eine Dreierkoalition aus ÖVP, SPÖ und NEOS.",
+    "sample": "Ein Säulendiagramm zeigt die Stimmenanteile von ÖVP und SPÖ: 1975 zusammen über 90 Prozent, 2019 deutlich darunter (Beschreibung eines Diagrammtyps).",
+    "worked": "Das Diagramm zeigt die Auflösung der traditionellen Lagerbindungen: Wählerinnen und Wähler wechseln häufiger, neue Parteien entstehen, Koalitionen werden vielfältiger. Für die Analyse prüft man die Quelle der Daten und deutet Veränderungen im Zusammenhang mit gesellschaftlichem Wandel.",
+    "exercises": [
+     "Welche Regierungen gab es seit 1983?",
+     "Welche Ereignisse veränderten ab 1986 die Parteienlandschaft?",
+     "Wie kam es zum EU-Beitritt?",
+     "Was geschah im Jahr 2000 auf EU-Ebene?",
+     "Warum werden Koalitionen vielfältiger?"
+    ],
+    "test": [
+     "Wer führte ab 1987 die Große Koalition an?",
+     "An welchem Tag fand die Volksabstimmung über den EU-Beitritt statt?",
+     "Mit welchem Datum wurde Österreich EU-Mitglied?",
+     "Wer war die erste Bundeskanzlerin Österreichs?",
+     "Welche drei Parteien bildeten 2025 die erste Dreierkoalition?"
+    ],
+    "steps": [
+     "Ordnen Sie die Regierungen chronologisch.",
+     "Erklären Sie den EU-Beitritt.",
+     "Analysieren Sie Wahlergebnisse in Diagrammen.",
+     "Beurteilen Sie den Wandel des Parteiensystems.",
+     "Achtung: Die Maßnahmen der EU-14 im Jahr 2000 waren bilaterale Schritte der Regierungen, keine Sanktionen der EU als Organisation."
+    ],
+    "answers": [
+     "Franz Vranitzky.",
+     "Am 12. Juni 1994.",
+     "Am 1. Jänner 1995.",
+     "Brigitte Bierlein.",
+     "ÖVP, SPÖ und NEOS."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l05": {
+   "de": {
+    "title": "Kompetenztraining: Neutralität und Neutralitätspolitik",
+    "theory": "Neutralität ist ein Begriff, der sich gewandelt hat. Das Verfassungsgesetz von 1955 verpflichtet Österreich, keinen militärischen Bündnissen beizutreten und keine fremden Militärstützpunkte zuzulassen; im Kriegsfall darf es keine Seite unterstützen. Davon unterscheidet man Neutralitätspolitik, also die Außenpolitik, die ein Staat daraus ableitet: In den 1970er-Jahren war das eine „aktive Neutralitätspolitik“ als Vermittler. Mit dem EU-Beitritt verpflichtete sich Österreich zur Gemeinsamen Außen- und Sicherheitspolitik; ein Verfassungsartikel erlaubt die Teilnahme an europäischen Krisenmissionen. Seit 1995 nimmt Österreich an der NATO-„Partnerschaft für den Frieden“ teil. Nach 2022 wird über Neutralität erneut kontrovers diskutiert.",
+    "sample": "In einer Umfrage nennen viele Befragte die Neutralität als wichtigstes Merkmal Österreichs; ein Völkerrechtler erklärt, dass sie heute rechtlich nur einen „militärischen Kern“ umfasse (eigene Gegenüberstellung).",
+    "worked": "Hier treffen Alltagsverständnis und Fachsprache aufeinander: Für viele ist Neutralität Teil der Identität und bedeutet „sich heraushalten“, rechtlich ist sie enger gefasst. Wer an der Debatte teilnimmt, sollte Begriff, Herkunft und Bedeutungswandel kennen.",
+    "exercises": [
+     "Welche Pflichten ergeben sich aus dem Neutralitätsgesetz?",
+     "Was unterscheidet Neutralität von Neutralitätspolitik?",
+     "Wie veränderte der EU-Beitritt die Neutralität?",
+     "Was ist die Partnerschaft für den Frieden?",
+     "Warum unterscheiden sich Alltagsverständnis und rechtlicher Begriff?"
+    ],
+    "test": [
+     "In welchem Jahr wurde das Neutralitätsgesetz beschlossen?",
+     "Darf Österreich als neutraler Staat einem Militärbündnis beitreten?",
+     "Seit wann nimmt Österreich an der Partnerschaft für den Frieden teil?",
+     "Wie nannte man Kreiskys Außenpolitik als Vermittler?",
+     "Woran beteiligt sich Österreich seit dem EU-Beitritt?"
+    ],
+    "steps": [
+     "Klären Sie den rechtlichen Kern.",
+     "Unterscheiden Sie Neutralität und Neutralitätspolitik.",
+     "Verfolgen Sie den Bedeutungswandel seit 1955.",
+     "Beurteilen Sie aktuelle Positionen.",
+     "Achtung: Neutral heißt nicht unbewaffnet – Österreich muss seine Neutralität laut Gesetz „mit allen zu Gebote stehenden Mitteln“ verteidigen."
+    ],
+    "answers": [
+     "1955.",
+     "Nein.",
+     "Seit 1995.",
+     "Aktive Neutralitätspolitik.",
+     "An der Gemeinsamen Außen- und Sicherheitspolitik der EU."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l06": {
+   "de": {
+    "title": "Österreich – eine parlamentarische Demokratie",
+    "theory": "In Österreich geht das Recht vom Volk aus. Der Nationalrat mit 183 Abgeordneten wird alle fünf Jahre nach Verhältniswahlrecht gewählt; Parteien brauchen bundesweit mindestens vier Prozent der Stimmen. Gemeinsam mit dem Bundesrat, der die Länder vertritt, beschließt er die Bundesgesetze; der Bundesrat kann meist nur ein aufschiebendes Veto einlegen. Der Bundespräsident wird direkt für sechs Jahre gewählt, ernennt die Bundesregierung und vertritt die Republik nach außen. Die Regierung braucht das Vertrauen des Nationalrats, der sie durch ein Misstrauensvotum stürzen kann – das macht das System parlamentarisch. Der Weg eines Gesetzes führt über Begutachtung, Ausschuss, drei Lesungen, Bundesrat und Beurkundung.",
+    "sample": "Ein Gesetzesvorschlag zur Schulpflicht wird im Ministerium entworfen, in die Begutachtung geschickt, im Unterrichtsausschuss beraten, im Plenum beschlossen, passiert den Bundesrat und wird vom Bundespräsidenten beurkundet (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die einzelnen Stationen der Gesetzgebung und wo Bürgerinnen, Interessenvertretungen und Opposition Einfluss nehmen können, etwa in der Begutachtung. Wer den Ablauf kennt, kann politische Nachrichten besser einordnen.",
+    "exercises": [
+     "Wie wird der Nationalrat gewählt?",
+     "Welche Rolle hat der Bundesrat?",
+     "Welche Aufgaben hat der Bundespräsident?",
+     "Warum ist Österreich eine parlamentarische Demokratie?",
+     "Welche Stationen durchläuft ein Bundesgesetz?"
+    ],
+    "test": [
+     "Wie viele Mandate werden bei einer Nationalratswahl vergeben?",
+     "Welche Prozenthürde gilt für den Einzug in den Nationalrat?",
+     "Wie lange dauert eine Amtsperiode des Bundespräsidenten?",
+     "Welches Instrument kann eine Regierung stürzen?",
+     "Wer beurkundet ein Bundesgesetz?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Staatsorgane.",
+     "Verfolgen Sie den Weg eines Gesetzes.",
+     "Erklären Sie die Abhängigkeit der Regierung vom Parlament.",
+     "Bestimmen Sie Einflussmöglichkeiten der Bürger.",
+     "Achtung: Den Bundeskanzler wählt nicht das Volk direkt – er wird vom Bundespräsidenten ernannt und braucht eine Mehrheit im Nationalrat."
+    ],
+    "answers": [
+     "183.",
+     "Vier Prozent.",
+     "Sechs Jahre.",
+     "Das Misstrauensvotum.",
+     "Der Bundespräsident."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l07": {
+   "de": {
+    "title": "Die Bundesverfassung – das Fundament des Staates",
+    "theory": "Das Bundes-Verfassungsgesetz von 1920 bildet mit dem Staatsgrundgesetz von 1867, der Europäischen Menschenrechtskonvention und weiteren Verfassungsgesetzen die österreichische Verfassung. Ihre Grundprinzipien („Baugesetze“) sind das demokratische, republikanische, bundesstaatliche, rechtsstaatliche, gewaltentrennende und liberale Prinzip. Verfassungsgesetze erfordern im Nationalrat eine Zweidrittelmehrheit bei Anwesenheit von mindestens der Hälfte der Abgeordneten. Eine Gesamtänderung, die ein Grundprinzip berührt, muss zusätzlich einer Volksabstimmung unterzogen werden – dies geschah bisher nur 1994 beim EU-Beitritt. Der Verfassungsgerichtshof prüft, ob Gesetze verfassungskonform sind.",
+    "sample": "Eine Regierung möchte die Länder abschaffen und alle Kompetenzen nach Wien verlagern (eigenes, hypothetisches Beispiel).",
+    "worked": "Ein solcher Schritt würde das bundesstaatliche Prinzip aufheben und wäre eine Gesamtänderung der Verfassung. Er bräuchte daher eine Zweidrittelmehrheit und zusätzlich die Zustimmung des Volkes in einer Volksabstimmung. So schützt die Verfassung ihre Grundlagen vor kurzfristigen Mehrheiten.",
+    "exercises": [
+     "Welche Teile bilden die österreichische Verfassung?",
+     "Welche Grundprinzipien hat die Verfassung?",
+     "Welche Mehrheit braucht ein Verfassungsgesetz?",
+     "Was ist eine Gesamtänderung?",
+     "Wie schützt die Verfassung ihre Grundlagen vor kurzfristigen Mehrheiten?"
+    ],
+    "test": [
+     "Wie nennt man die Grundprinzipien der Verfassung umgangssprachlich?",
+     "Welche Mehrheit braucht ein Verfassungsgesetz im Nationalrat?",
+     "Wann gab es die bisher einzige Volksabstimmung über eine Gesamtänderung?",
+     "Welches Gericht prüft die Verfassungsmäßigkeit von Gesetzen?",
+     "Welches Grundrechtsgesetz von 1867 gehört zur Verfassung?"
+    ],
+    "steps": [
+     "Nennen Sie die Bestandteile.",
+     "Erklären Sie die Grundprinzipien.",
+     "Unterscheiden Sie Teil- und Gesamtänderung.",
+     "Wenden Sie die Regeln auf Beispiele an.",
+     "Achtung: Österreich hat keine einheitliche Verfassungsurkunde – Verfassungsrecht ist auf viele Gesetze verteilt."
+    ],
+    "answers": [
+     "Baugesetze.",
+     "Eine Zweidrittelmehrheit.",
+     "1994.",
+     "Der Verfassungsgerichtshof.",
+     "Das Staatsgrundgesetz."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l08": {
+   "de": {
+    "title": "Die Parteien der Zweiten Republik",
+    "theory": "Parteien wirken an der politischen Willensbildung mit, stellen Kandidaten auf und bilden Regierungen oder Opposition. 1945 wurden ÖVP, SPÖ und KPÖ (wieder-)gegründet. Aus dem Verband der Unabhängigen ging 1956 die FPÖ hervor. Lange dominierten ÖVP und SPÖ mit großen Mitgliederzahlen und Vorfeldorganisationen. Ab den 1980er-Jahren veränderte sich das Parteiensystem: Die FPÖ wurde unter Jörg Haider zur rechtspopulistischen Partei, 1986 zogen die Grünen ein, 2013 die NEOS. Parteien finanzieren sich aus Mitgliedsbeiträgen, Spenden und staatlicher Parteienförderung; nach mehreren Skandalen wurden die Regeln für Transparenz 2022 verschärft. Man unterscheidet Parteien nach Ideologie, etwa christdemokratisch, sozialdemokratisch, liberal, grün oder rechtspopulistisch.",
+    "sample": "Ein Wahlomat ordnet die eigenen Antworten zu Steuern, Klima und Migration den Positionen von fünf Parteien zu und zeigt die größte Übereinstimmung (eigenes Beispiel).",
+    "worked": "Solche Wahlhilfen helfen, Positionen zu vergleichen, vereinfachen aber stark: Gewichtung der Themen, Fragenauswahl und Glaubwürdigkeit der Parteien bleiben außen vor. Eine eigene Wahlentscheidung braucht zusätzlich Informationen über Programme und bisheriges Handeln.",
+    "exercises": [
+     "Welche Aufgaben haben Parteien in der Demokratie?",
+     "Welche Parteien wurden 1945 gegründet?",
+     "Wie veränderte sich das Parteiensystem ab den 1980er-Jahren?",
+     "Wie finanzieren sich Parteien?",
+     "Welche Grenzen haben Online-Wahlhilfen?"
+    ],
+    "test": [
+     "In welchem Jahr wurde die FPÖ gegründet?",
+     "Aus welcher Vorgängerorganisation ging die FPÖ hervor?",
+     "Wann zogen die NEOS in den Nationalrat ein?",
+     "Wann wurden die Transparenzregeln für Parteien verschärft?",
+     "Welche Parteien dominierten lange die Zweite Republik?"
+    ],
+    "steps": [
+     "Beschreiben Sie Funktionen von Parteien.",
+     "Ordnen Sie die Parteien nach Entstehung.",
+     "Vergleichen Sie Parteiprogramme.",
+     "Beurteilen Sie Wahlhilfen kritisch.",
+     "Achtung: Parteiprogramme sind Absichtserklärungen – für eine Beurteilung zählt auch das tatsächliche Regierungshandeln."
+    ],
+    "answers": [
+     "1956.",
+     "Aus dem Verband der Unabhängigen.",
+     "2013.",
+     "2022.",
+     "ÖVP und SPÖ."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l09": {
+   "de": {
+    "title": "Kompetenztraining: die Großen Koalitionen der Zweiten Republik",
+    "theory": "ÖVP und SPÖ regierten in drei Perioden gemeinsam: 1947–1966, 1987–2000 und 2007–2017. Die erste Große Koalition gilt als Garant von Stabilität und Wiederaufbau; Proporz, Sozialpartnerschaft und Konsens sollten die Konflikte der Ersten Republik verhindern. Kritiker bemängelten schon früh Postenschacher, Parteibuchwirtschaft und fehlende Opposition. Die zweite Phase unter Vranitzky und Klima brachte den EU-Beitritt, aber auch wachsende Unzufriedenheit, die der FPÖ zugutekam. Die dritte Phase war von Streit und Reformstau geprägt. Wer Große Koalitionen untersucht, vergleicht Quellen und Darstellungen, Schaubilder zu Wahlergebnissen und Umfragen zur Zufriedenheit der Bevölkerung.",
+    "sample": "Ein Schaubild zeigt, dass 1965 eine Mehrheit der Befragten eine Große Koalition wünschte, 2017 nur noch eine Minderheit (schematisches Beispiel, keine echten Umfragedaten).",
+    "worked": "Das Schaubild belegt einen Stimmungswandel. Um ihn zu erklären, zieht man weitere Belege heran: Veränderung der Wählerbindung, Skandale, Reformstau und neue Parteien. Eine einzelne Umfrage zeigt eine Momentaufnahme; erst Zeitreihen machen Entwicklungen sichtbar.",
+    "exercises": [
+     "In welchen Perioden regierten ÖVP und SPÖ gemeinsam?",
+     "Warum galt die erste Große Koalition als stabilisierend?",
+     "Welche Kritik gab es am Proporz?",
+     "Wie unterscheiden sich die drei Phasen?",
+     "Warum zeigen erst Zeitreihen Entwicklungen?"
+    ],
+    "test": [
+     "Von wann bis wann dauerte die erste Große Koalition?",
+     "Unter welchem Bundeskanzler begann 1987 die zweite Große Koalition?",
+     "Wann endete die dritte Große Koalition?",
+     "Wie nennt man Postenvergabe nach Parteizugehörigkeit abwertend?",
+     "Welche Partei profitierte in den 1990er-Jahren von der Unzufriedenheit?"
+    ],
+    "steps": [
+     "Ordnen Sie die drei Phasen.",
+     "Analysieren Sie Schaubilder.",
+     "Vergleichen Sie zeitgenössische Urteile über die Koalitionen.",
+     "Formulieren Sie eine eigene Darstellung.",
+     "Achtung: „Große Koalition“ bezeichnet ein Bündnis der stimmenstärksten Parteien – ÖVP und SPÖ haben aber längst nicht mehr gemeinsam eine Zweidrittelmehrheit."
+    ],
+    "answers": [
+     "Von 1947 bis 1966.",
+     "Unter Franz Vranitzky.",
+     "2017.",
+     "Parteibuchwirtschaft.",
+     "Die FPÖ."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l10": {
+   "de": {
+    "title": "Die Sozialpartnerschaft",
+    "theory": "Die Sozialpartnerschaft ist eine österreichische Form der Zusammenarbeit zwischen den Interessenvertretungen von Arbeitgebern und Arbeitnehmern. Die vier großen Verbände sind die Wirtschaftskammer, die Arbeiterkammer, der Österreichische Gewerkschaftsbund und die Landwirtschaftskammer. Kammern beruhen auf gesetzlicher Pflichtmitgliedschaft, der ÖGB auf freiwilliger Mitgliedschaft. 1957 wurde die Paritätische Kommission für Lohn- und Preisfragen gegründet. Die Sozialpartner verhandeln Kollektivverträge, die Mindestlöhne und Arbeitsbedingungen für fast alle unselbstständig Beschäftigten regeln, und wirken an Gesetzen mit. Befürworter sehen darin den Grund für wenige Streiks und sozialen Frieden, Kritiker einen „Schattenstaat“ ohne demokratische Kontrolle.",
+    "sample": "Im Herbst verhandeln Gewerkschaft und Wirtschaftskammer den Kollektivvertrag der Metallindustrie; nach mehreren Runden einigen sie sich auf eine Lohnerhöhung knapp über der Inflationsrate (eigenes, typisches Beispiel).",
+    "worked": "Das Beispiel zeigt das Prinzip des Interessenausgleichs: Beide Seiten geben nach, um Streiks zu vermeiden. Die Metallerrunde gilt oft als Richtwert für andere Branchen. Ob dieses System zeitgemäß ist, wird politisch unterschiedlich beurteilt.",
+    "exercises": [
+     "Was versteht man unter Sozialpartnerschaft?",
+     "Welche vier Verbände gehören dazu?",
+     "Was unterscheidet Kammern vom Gewerkschaftsbund?",
+     "Was regeln Kollektivverträge?",
+     "Welche Argumente gibt es für und gegen die Sozialpartnerschaft?"
+    ],
+    "test": [
+     "Wann wurde die Paritätische Kommission gegründet?",
+     "Welche Interessenvertretung beruht auf freiwilliger Mitgliedschaft?",
+     "Welche Verträge regeln Mindestlöhne in Österreich?",
+     "Welche Kammer vertritt Arbeitnehmer gesetzlich?",
+     "Welche Kollektivvertragsrunde gilt oft als Richtwert?"
+    ],
+    "steps": [
+     "Nennen Sie die Sozialpartner.",
+     "Erklären Sie Kammern und Gewerkschaft.",
+     "Beschreiben Sie Kollektivvertragsverhandlungen.",
+     "Beurteilen Sie Vor- und Nachteile.",
+     "Achtung: Österreich hat keinen gesetzlichen Mindestlohn – Mindestlöhne werden in Kollektivverträgen festgelegt."
+    ],
+    "answers": [
+     "1957.",
+     "Der ÖGB.",
+     "Kollektivverträge.",
+     "Die Arbeiterkammer.",
+     "Die Metallerrunde."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l11": {
+   "de": {
+    "title": "Verwaltung, Zivilgesellschaft und politische Beteiligung",
+    "theory": "Die öffentliche Verwaltung setzt Gesetze um: Bundesministerien, Landesregierungen, Bezirkshauptmannschaften und Gemeinden. Gemeinden und Kammern verwalten bestimmte Angelegenheiten selbst (Selbstverwaltung). Neben dem Staat steht die Zivilgesellschaft: Vereine, NGOs, Bürgerinitiativen, Religionsgemeinschaften und Freiwilligenorganisationen; fast die Hälfte der Bevölkerung engagiert sich freiwillig. Politische Beteiligung reicht von Wahlen über Petitionen, Bürgerinitiativen, Demonstrationen und Mitarbeit in Parteien bis zu Schülervertretung und Jugendparlament. Jugendliche können auch Kontakt mit Abgeordneten aufnehmen oder Angebote wie die Demokratiewerkstatt des Parlaments nutzen.",
+    "sample": "Schülerinnen und Schüler wünschen sich einen sicheren Radweg zur Schule. Sie sammeln Unterschriften, präsentieren im Gemeinderat einen Plan und laden die Lokalzeitung ein (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie demokratische Mittel zur Durchsetzung eigener Anliegen genutzt werden können: Problem klären, Verbündete suchen, zuständige Stelle finden, Öffentlichkeit herstellen. Auch wenn nicht alles erreicht wird, entsteht Erfahrung mit demokratischen Verfahren.",
+    "exercises": [
+     "Welche Ebenen hat die öffentliche Verwaltung?",
+     "Was versteht man unter Selbstverwaltung?",
+     "Was gehört zur Zivilgesellschaft?",
+     "Welche Formen politischer Beteiligung gibt es?",
+     "Wie planen Sie die Durchsetzung eines eigenen Anliegens?"
+    ],
+    "test": [
+     "Welche Verwaltungsbehörde gibt es auf Bezirksebene?",
+     "Welche Einheiten verwalten bestimmte Angelegenheiten selbst?",
+     "Wie nennt man nichtstaatliche Organisationen kurz?",
+     "Welches Angebot des Parlaments richtet sich an Kinder und Jugendliche?",
+     "Welches Gremium vertritt Schülerinteressen an der Schule?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Verwaltungsebenen.",
+     "Erklären Sie Zivilgesellschaft.",
+     "Wählen Sie geeignete Beteiligungsformen.",
+     "Planen Sie ein eigenes Projekt.",
+     "Achtung: Die zuständige Ebene ist entscheidend – ein Radweg ist oft Sache der Gemeinde, nicht des Bundes."
+    ],
+    "answers": [
+     "Die Bezirkshauptmannschaft.",
+     "Gemeinden und Kammern.",
+     "NGOs.",
+     "Die Demokratiewerkstatt.",
+     "Die Schülervertretung."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l12": {
+   "de": {
+    "title": "Kompetenztraining: die direkte Demokratie in Österreich",
+    "theory": "Neben der repräsentativen Demokratie kennt die Bundesverfassung drei Instrumente der direkten Demokratie. Ein Volksbegehren muss vom Nationalrat behandelt werden, wenn es mindestens 100.000 Unterschriften erreicht; das erste war das Rundfunkvolksbegehren 1964. Eine Volksabstimmung ist für den Nationalrat bindend; sie fand auf Bundesebene bisher zweimal statt: 1978 über das Kernkraftwerk Zwentendorf und 1994 über den EU-Beitritt. Eine Volksbefragung ist nicht bindend; 2013 sprachen sich rund 60 Prozent für die Beibehaltung der Wehrpflicht aus. Befürworter direkter Demokratie betonen Mitbestimmung, Kritiker warnen vor Vereinfachung komplexer Fragen und Kampagnen.",
+    "sample": "Ein Volksbegehren erreicht 400.000 Unterschriften, der Nationalrat behandelt es in einem Ausschuss, beschließt aber kein entsprechendes Gesetz (eigenes, typisches Beispiel).",
+    "worked": "Das Beispiel zeigt die Grenze des Volksbegehrens: Es erzwingt nur eine Behandlung, keine Umsetzung. Wer politische Instrumente beurteilt, muss deren rechtliche Wirkung kennen. Daraus ergibt sich die Debatte, ob erfolgreiche Volksbegehren automatisch zu Volksabstimmungen führen sollten.",
+    "exercises": [
+     "Welche drei Instrumente der direkten Demokratie gibt es?",
+     "Wann muss der Nationalrat ein Volksbegehren behandeln?",
+     "Welche Volksabstimmungen gab es bisher auf Bundesebene?",
+     "Was unterscheidet Volksbefragung und Volksabstimmung?",
+     "Welche Argumente gibt es für und gegen mehr direkte Demokratie?"
+    ],
+    "test": [
+     "Wie viele Unterschriften braucht ein Volksbegehren zur Behandlung im Nationalrat?",
+     "Wie hieß das erste Volksbegehren 1964?",
+     "Worüber wurde 1978 abgestimmt?",
+     "Worüber fand 2013 eine Volksbefragung statt?",
+     "Ist eine Volksbefragung bindend?"
+    ],
+    "steps": [
+     "Unterscheiden Sie die drei Instrumente.",
+     "Klären Sie die rechtliche Wirkung.",
+     "Analysieren Sie Beispiele.",
+     "Bewerten Sie Reformvorschläge.",
+     "Achtung: Ein erfolgreiches Volksbegehren ist kein Gesetz – der Nationalrat muss es nur beraten."
+    ],
+    "answers": [
+     "100.000.",
+     "Rundfunkvolksbegehren.",
+     "Über das Kernkraftwerk Zwentendorf.",
+     "Über die Wehrpflicht.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l13": {
+   "de": {
+    "title": "Kompetenztraining: Messverfahren und Datenerhebung in der Politik",
+    "theory": "Umfragen und Statistiken spielen im politischen Diskurs eine große Rolle. Eine repräsentative Umfrage befragt eine Stichprobe, meist rund 1.000 Personen, die die Gesamtbevölkerung in wichtigen Merkmalen abbilden soll. Jedes Ergebnis hat eine Schwankungsbreite, bei dieser Größe etwa plus/minus drei Prozentpunkte. Ergebnisse hängen von Fragestellung, Reihenfolge, Erhebungsmethode und Zeitpunkt ab. Am Wahlabend berechnen Institute aus ausgezählten Sprengeln Hochrechnungen. Wer Daten nachvollziehen will, fragt: Wer hat die Umfrage in Auftrag gegeben? Wie wurde gefragt? Wie groß war die Stichprobe? Werden Sachaussagen oder Bewertungen daraus abgeleitet?",
+    "sample": "Partei A liegt in einer Umfrage bei 24 Prozent, Partei B bei 22 Prozent; eine Schlagzeile lautet „A klar vor B“ (eigenes Beispiel).",
+    "worked": "Bei einer Schwankungsbreite von etwa drei Prozentpunkten überlappen sich die Werte – ein Vorsprung ist statistisch nicht gesichert. Die Schlagzeile macht aus einer unsicheren Messung eine Gewissheit. Kritischer Umgang mit Daten trennt Messwert, Unsicherheit und Interpretation.",
+    "exercises": [
+     "Was ist eine repräsentative Umfrage?",
+     "Was bedeutet Schwankungsbreite?",
+     "Wovon hängen Umfrageergebnisse ab?",
+     "Wie entsteht eine Hochrechnung?",
+     "Welche Fragen stellen Sie an eine veröffentlichte Umfrage?"
+    ],
+    "test": [
+     "Wie viele Personen umfasst eine typische Umfragestichprobe?",
+     "Wie groß ist die Schwankungsbreite bei rund 1.000 Befragten etwa?",
+     "Wie nennt man Berechnungen am Wahlabend aus ausgezählten Sprengeln?",
+     "Wie nennt man die ausgewählte Gruppe von Befragten?",
+     "Ist ein Vorsprung von zwei Prozentpunkten bei dieser Stichprobe gesichert?"
+    ],
+    "steps": [
+     "Klären Sie Auftraggeber und Methode.",
+     "Prüfen Sie Stichprobe und Schwankungsbreite.",
+     "Analysieren Sie Fragestellungen.",
+     "Trennen Sie Messwert und Interpretation.",
+     "Achtung: Umfragen sind Momentaufnahmen, keine Prognosen – sie können Wahlen auch selbst beeinflussen."
+    ],
+    "answers": [
+     "Rund 1.000.",
+     "Etwa plus/minus drei Prozentpunkte.",
+     "Hochrechnungen.",
+     "Stichprobe.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l14": {
+   "de": {
+    "title": "Gerichtsbarkeit und Kontrolle der Staatsgewalten",
+    "theory": "Die Gerichtsbarkeit ist unabhängig: Richterinnen und Richter sind weisungsfrei, unabsetzbar und unversetzbar. Ordentliche Gerichte entscheiden in Zivil- und Strafsachen; höchste Instanz ist der Oberste Gerichtshof. Der Verwaltungsgerichtshof kontrolliert die Verwaltung, der Verfassungsgerichtshof prüft Gesetze und Verordnungen und kann sie aufheben; er wurde 1920 als einer der ersten eigenständigen Verfassungsgerichte der Welt geschaffen. Weitere Kontrolle üben Rechnungshof, Volksanwaltschaft und parlamentarische Untersuchungsausschüsse aus. Auf europäischer Ebene wacht der Gerichtshof der EU in Luxemburg über das Unionsrecht, der Europäische Gerichtshof für Menschenrechte in Straßburg über die Menschenrechtskonvention.",
+    "sample": "Eine Bürgerin fühlt sich durch ein Gesetz in ihrem Grundrecht auf Privatleben verletzt. Sie wendet sich an den Verfassungsgerichtshof und, nachdem der innerstaatliche Rechtsweg erschöpft ist, an den Gerichtshof in Straßburg (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die mehrstufige Kontrolle staatlicher Macht. Europäische Gerichte ergänzen die nationalen, ersetzen sie aber nicht. Gerichtliche Kontrolle ist ein Kern des Rechtsstaats und unterscheidet Demokratien von autoritären Systemen.",
+    "exercises": [
+     "Was bedeutet richterliche Unabhängigkeit?",
+     "Welche Aufgaben haben die drei Höchstgerichte?",
+     "Welche weiteren Kontrollorgane gibt es?",
+     "Worin unterscheiden sich die Gerichtshöfe in Luxemburg und Straßburg?",
+     "Warum ist gerichtliche Kontrolle ein Kern des Rechtsstaats?"
+    ],
+    "test": [
+     "Welches Höchstgericht ist letzte Instanz in Zivil- und Strafsachen?",
+     "Seit wann gibt es den österreichischen Verfassungsgerichtshof?",
+     "Welches Organ prüft die Gebarung des Staates?",
+     "Wo sitzt der Gerichtshof der Europäischen Union?",
+     "Wo sitzt der Europäische Gerichtshof für Menschenrechte?"
+    ],
+    "steps": [
+     "Erklären Sie die Unabhängigkeit der Justiz.",
+     "Unterscheiden Sie die Höchstgerichte.",
+     "Beschreiben Sie weitere Kontrollorgane.",
+     "Ordnen Sie die europäischen Gerichte zu.",
+     "Achtung: Der Gerichtshof in Straßburg ist kein EU-Organ, sondern gehört zum Europarat."
+    ],
+    "answers": [
+     "Der Oberste Gerichtshof.",
+     "Seit 1920.",
+     "Der Rechnungshof.",
+     "In Luxemburg.",
+     "In Straßburg."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l15": {
+   "de": {
+    "title": "Von der europäischen Einigung zur Europäischen Union",
+    "theory": "Nach zwei Weltkriegen sollte wirtschaftliche Verflechtung neue Kriege unmöglich machen. Am 9. Mai 1950 schlug der französische Außenminister Robert Schuman vor, die Kohle- und Stahlproduktion zu vergemeinschaften; 1951 entstand die Montanunion, 1957 mit den Römischen Verträgen die Europäische Wirtschaftsgemeinschaft. Der Vertrag von Maastricht (1992) begründete die Europäische Union mit Unionsbürgerschaft und Weg zur Währungsunion; 2002 kam der Euro als Bargeld. Der Vertrag von Lissabon (2009) stärkte das Europäische Parlament. Wichtige Organe sind Europäischer Rat, Rat der EU, Kommission, Parlament und Gerichtshof. Nach dem Austritt Großbritanniens 2020 hat die EU 27 Mitgliedstaaten.",
+    "sample": "Eine Karte zeigt die Erweiterungen der Gemeinschaft von sechs Gründungsstaaten 1957 bis zu 28 Staaten 2013 und den Austritt Großbritanniens 2020 (Beschreibung einer Geschichtskarte).",
+    "worked": "Die Karte zeigt die schrittweise Ausdehnung nach Norden, Süden und – besonders 2004 – nach Osten. Die Osterweiterung schloss die Teilung Europas durch den Kalten Krieg. Der Brexit zeigt, dass Integration nicht unumkehrbar ist.",
+    "exercises": [
+     "Welche Idee stand hinter der europäischen Einigung?",
+     "Welche Vergemeinschaftung schlug Robert Schuman 1950 vor?",
+     "Was begründete der Vertrag von Maastricht?",
+     "Welche Organe hat die EU?",
+     "Was zeigen Erweiterungen und Brexit über die europäische Integration?"
+    ],
+    "test": [
+     "An welchem Tag stellte Schuman seinen Plan vor?",
+     "Wann wurden die Römischen Verträge unterzeichnet?",
+     "In welchem Jahr wurde der Vertrag von Maastricht unterzeichnet?",
+     "In welchem Jahr kamen Euro-Münzen und -Scheine in Umlauf?",
+     "Wie viele Mitgliedstaaten hat die EU seit 2020?"
+    ],
+    "steps": [
+     "Erklären Sie die Gründungsidee.",
+     "Ordnen Sie die Verträge chronologisch.",
+     "Beschreiben Sie die Organe.",
+     "Beurteilen Sie Erweiterung und Austritt.",
+     "Achtung: Europäischer Rat, Rat der EU und Europarat sind drei verschiedene Einrichtungen."
+    ],
+    "answers": [
+     "Am 9. Mai 1950.",
+     "1957.",
+     "1992.",
+     "2002.",
+     "27."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l16": {
+   "de": {
+    "title": "Die EU: Chancen für junge Menschen, Kritik und Probleme",
+    "theory": "Für junge Menschen bietet die EU konkrete Möglichkeiten: Mit Erasmus+ studieren, lernen oder arbeiten jährlich Hunderttausende in anderen Ländern; das Programm besteht seit 1987. Die Freizügigkeit erlaubt, in jedem Mitgliedstaat zu wohnen und zu arbeiten; Roaminggebühren innerhalb der EU entfielen 2017. Das Europäische Parlament wird seit 1979 direkt gewählt; in Österreich darf man ab 16 mitwählen. Gleichzeitig gibt es Kritik: ein „Demokratiedefizit“, weil die Kommission nicht direkt gewählt wird, Bürokratie, Streit über Migration und Rechtsstaatlichkeit in einzelnen Mitgliedstaaten, Unterschiede im Wohlstand. Die EU erhielt 2012 den Friedensnobelpreis.",
+    "sample": "Eine Lehrabsolventin aus Kärnten macht mit Erasmus+ ein vierwöchiges Praktikum in einer Tischlerei in Slowenien (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Erasmus+ nicht nur für Studierende gedacht ist, sondern auch für Lehrlinge und Schulen. Wer über die EU urteilt, sollte konkreten Nutzen und berechtigte Kritik gegeneinander abwägen und eigene Beteiligungsmöglichkeiten wie die Europawahl kennen.",
+    "exercises": [
+     "Welche Chancen bietet die EU jungen Menschen?",
+     "Was bedeutet Freizügigkeit?",
+     "Was meint der Vorwurf des Demokratiedefizits?",
+     "Welche weiteren Kritikpunkte gibt es?",
+     "Wie können Sie sich selbst an der EU-Politik beteiligen?"
+    ],
+    "test": [
+     "Seit wann gibt es das Erasmus-Programm?",
+     "Wann entfielen die Roaminggebühren innerhalb der EU?",
+     "Seit wann wird das Europäische Parlament direkt gewählt?",
+     "Ab welchem Alter darf man in Österreich bei der Europawahl wählen?",
+     "In welchem Jahr erhielt die EU den Friedensnobelpreis?"
+    ],
+    "steps": [
+     "Beschreiben Sie Chancen für junge Menschen.",
+     "Erläutern Sie Kritikpunkte.",
+     "Wägen Sie Nutzen und Kritik ab.",
+     "Planen Sie eigene Beteiligung.",
+     "Achtung: Das Demokratiedefizit wird unterschiedlich beurteilt – das Parlament hat seit Lissabon deutlich mehr Rechte als früher."
+    ],
+    "answers": [
+     "Seit 1987.",
+     "2017.",
+     "Seit 1979.",
+     "Ab 16.",
+     "2012."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l17": {
+   "de": {
+    "title": "Vergleich politischer Systeme in der Welt",
+    "theory": "Westliche Demokratien beruhen auf freien Wahlen, Gewaltenteilung, Rechtsstaat und Grundrechten, unterscheiden sich aber im Aufbau. In parlamentarischen Systemen wie Großbritannien oder Österreich hängt die Regierung vom Vertrauen des Parlaments ab. Im präsidentiellen System der USA wird der Präsident eigens gewählt, ist zugleich Regierungschef und kann vom Kongress nicht durch Misstrauensvotum gestürzt werden. Russland hat eine Verfassung mit Wahlen, ist aber unter Wladimir Putin ein autoritäres System ohne freie Medien und echte Opposition. China wird von der Kommunistischen Partei als Einparteienstaat regiert. Indien ist mit über 1,4 Milliarden Menschen die bevölkerungsreichste Demokratie der Welt.",
+    "sample": "Eine Tabelle vergleicht drei Staaten: Wie wird das Staatsoberhaupt bestimmt? Gibt es Machtwechsel durch Wahlen? Sind Gerichte und Medien unabhängig? (eigene Vergleichstabelle).",
+    "worked": "Ein Systemvergleich braucht klare Kriterien. Ob Wahlen stattfinden, reicht nicht: Entscheidend ist, ob sie frei und fair sind und Machtwechsel ermöglichen. Mit solchen Kriterien lassen sich auch Mischformen und Verschiebungen über die Zeit erkennen.",
+    "exercises": [
+     "Welche Grundlagen haben westliche Demokratien?",
+     "Was unterscheidet parlamentarische und präsidentielle Systeme?",
+     "Warum gilt Russland als autoritäres System?",
+     "Wie wird China regiert?",
+     "Welche Kriterien eignen sich für einen Systemvergleich?"
+    ],
+    "test": [
+     "Welches Regierungssystem haben die USA?",
+     "Kann der US-Kongress den Präsidenten durch Misstrauensvotum stürzen?",
+     "Welche Partei regiert China?",
+     "Welches Land ist die bevölkerungsreichste Demokratie?",
+     "Welches europäische Land gilt als Mutterland des parlamentarischen Systems?"
+    ],
+    "steps": [
+     "Entwickeln Sie Vergleichskriterien.",
+     "Vergleichen Sie Regierungssysteme.",
+     "Unterscheiden Sie Demokratie und autoritäre Systeme.",
+     "Beurteilen Sie Entwicklungen über die Zeit.",
+     "Achtung: Wahlen allein machen noch keine Demokratie – entscheidend sind freie, faire Wahlen und die Möglichkeit eines Machtwechsels."
+    ],
+    "answers": [
+     "Ein präsidentielles System.",
+     "Nein.",
+     "Die Kommunistische Partei.",
+     "Indien.",
+     "Großbritannien."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l18": {
+   "de": {
+    "title": "Die Macht der Medien und die Pressefreiheit",
+    "theory": "Medien informieren, ermöglichen Meinungsbildung, kontrollieren die Mächtigen und unterhalten; man nennt sie deshalb oft die „vierte Gewalt“. Die Meinungs- und Pressefreiheit ist in Österreich im Staatsgrundgesetz von 1867 und in Artikel 10 der Europäischen Menschenrechtskonvention verankert. Der ORF ist ein öffentlich-rechtlicher Rundfunk mit gesetzlichem Auftrag zu Objektivität und Vielfalt; das erste Volksbegehren 1964 forderte seine Unabhängigkeit von den Parteien. Privatradios gibt es seit den späten 1990er-Jahren, Privatfernsehen seit Anfang der 2000er-Jahre. Problematisch sind eine hohe Medienkonzentration, Abhängigkeit von Werbung und staatlichen Inseraten sowie Druck auf Journalistinnen und Journalisten.",
+    "sample": "Eine Zeitung deckt auf, dass ein Bürgermeister Aufträge an Firmen von Verwandten vergeben hat; es folgen Ermittlungen und sein Rücktritt (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Kontrollfunktion von Medien. Damit sie diese erfüllen können, brauchen sie Unabhängigkeit, Quellenschutz und wirtschaftliche Grundlagen. Werden Medien von Politik oder Eigentümern gelenkt, verliert die Demokratie ein wichtiges Korrektiv.",
+    "exercises": [
+     "Welche Funktionen haben Medien in der Demokratie?",
+     "Wo ist die Pressefreiheit in Österreich verankert?",
+     "Welchen Auftrag hat der ORF?",
+     "Welche Gefahren bestehen für die Unabhängigkeit der Medien?",
+     "Warum bezeichnet man Medien neben den drei Staatsgewalten als „vierte Gewalt“?"
+    ],
+    "test": [
+     "In welchem Artikel der EMRK ist die Meinungsfreiheit geschützt?",
+     "Welche Forderung stellte das Rundfunkvolksbegehren 1964?",
+     "Seit wann gibt es in Österreich Privatfernsehen ungefähr?",
+     "Wie heißt der öffentlich-rechtliche Rundfunk Österreichs?",
+     "Wie nennt man die Kontrollrolle der Medien bildhaft?"
+    ],
+    "steps": [
+     "Erklären Sie die Funktionen.",
+     "Beschreiben Sie die rechtlichen Grundlagen.",
+     "Analysieren Sie Gefährdungen.",
+     "Beurteilen Sie die Medienlandschaft.",
+     "Achtung: Pressefreiheit schützt auch unbequeme und falsche Meinungen – Grenzen setzen nur Gesetze, etwa gegen Verhetzung oder üble Nachrede."
+    ],
+    "answers": [
+     "In Artikel 10.",
+     "Die Unabhängigkeit des Rundfunks von den Parteien.",
+     "Seit Anfang der 2000er-Jahre.",
+     "ORF.",
+     "Vierte Gewalt."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l19": {
+   "de": {
+    "title": "Herausforderungen in der digitalen Welt",
+    "theory": "Soziale Medien haben die politische Kommunikation verändert: Jede und jeder kann veröffentlichen, Informationen verbreiten sich in Sekunden. Algorithmen zeigen bevorzugt Inhalte, die Aufmerksamkeit erzeugen; so können Filterblasen und Echokammern entstehen, in denen Menschen vor allem Bestätigung ihrer Meinung finden. Desinformation („Fake News“), manipulierte Bilder und Deepfakes erschweren die Unterscheidung von wahr und falsch. Hass im Netz trifft besonders Frauen, Minderheiten und Politikerinnen. Österreich verabschiedete 2021 ein Gesetzespaket gegen Hass im Netz, die EU verpflichtet große Plattformen mit dem Gesetz über digitale Dienste zu mehr Verantwortung.",
+    "sample": "Ein Video zeigt angeblich eine Politikerin, die eine schockierende Aussage macht; Lippenbewegungen und Ton passen nicht ganz zusammen, seriöse Medien berichten nicht darüber (eigenes Beispiel).",
+    "worked": "Zur Prüfung gehört: Quelle suchen, Datum und Kontext prüfen, Faktencheck-Seiten nutzen, Rückwärtsbildsuche verwenden und auf Unstimmigkeiten achten. Wer vor dem Teilen prüft, hilft, die Verbreitung von Desinformation zu bremsen.",
+    "exercises": [
+     "Wie haben soziale Medien die politische Kommunikation verändert?",
+     "Was sind Filterblasen und Echokammern?",
+     "Welche Formen von Desinformation gibt es?",
+     "Was unternehmen Österreich und die EU gegen Hass im Netz?",
+     "Wie prüfen Sie ein verdächtiges Video?"
+    ],
+    "test": [
+     "Was entscheidet in sozialen Medien maßgeblich, welche Inhalte angezeigt werden?",
+     "Wie nennt man mit KI gefälschte Videos realer Personen?",
+     "In welchem Jahr beschloss Österreich ein Paket gegen Hass im Netz?",
+     "Wie heißt das EU-Gesetz, das große Plattformen stärker verpflichtet?",
+     "Wie nennt man digitale Räume, in denen man vor allem Bestätigung findet?"
+    ],
+    "steps": [
+     "Beschreiben Sie Wirkungen von Algorithmen.",
+     "Erkennen Sie Formen der Desinformation.",
+     "Prüfen Sie Inhalte vor dem Teilen.",
+     "Beurteilen Sie Regulierung und Freiheit.",
+     "Achtung: Auch echte Bilder können Desinformation sein, wenn sie aus dem Zusammenhang gerissen werden."
+    ],
+    "answers": [
+     "Algorithmen.",
+     "Deepfakes.",
+     "2021.",
+     "Gesetz über digitale Dienste.",
+     "Echokammern."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l20": {
+   "de": {
+    "title": "Politik und Medien: Inszenierung und politische Artikulation",
+    "theory": "Politik und Medien sind voneinander abhängig: Politikerinnen und Politiker brauchen öffentliche Aufmerksamkeit, Medien brauchen Informationen und Geschichten. Daraus entstehen Inszenierungen wie Pressetermine vor eindrucksvoller Kulisse, kurze Botschaften („Soundbites“) und gezielte Kommunikationsstrategien. Parteien nutzen soziale Medien, um ohne journalistische Prüfung direkt Wählerinnen und Wähler zu erreichen. In Österreich informieren sich viele Menschen über Fernsehen, Online-Angebote und Tageszeitungen, Jüngere zunehmend über Plattformen. Bürgerinnen und Bürger können sich ihrerseits artikulieren: mit Leserbriefen, Online-Kommentaren, Petitionen, Blogs, Videos oder Kampagnen.",
+    "sample": "Eine Ministerin besucht nach einem Hochwasser in Gummistiefeln ein überflutetes Dorf; das Foto erscheint am nächsten Tag auf vielen Titelseiten (eigenes Beispiel).",
+    "worked": "Das Bild soll Nähe, Tatkraft und Mitgefühl vermitteln. Ob tatsächlich geholfen wird, zeigt sich erst an Entscheidungen und Mitteln. Wer politische Inszenierung erkennt, kann Symbolpolitik und tatsächliche Politik unterscheiden.",
+    "exercises": [
+     "Warum sind Politik und Medien voneinander abhängig?",
+     "Welche Formen politischer Inszenierung gibt es?",
+     "Wie nutzen Parteien soziale Medien?",
+     "Woher beziehen Menschen in Österreich politische Informationen?",
+     "Welche Möglichkeiten politischer Artikulation haben Bürgerinnen und Bürger?"
+    ],
+    "test": [
+     "Wie nennt man kurze, zitierfähige politische Botschaften?",
+     "Welche Altersgruppe informiert sich zunehmend über Plattformen?",
+     "Mit welcher klassischen Form äußern sich Leser in Zeitungen?",
+     "Was umgehen Parteien, wenn sie direkt in sozialen Medien kommunizieren?",
+     "Wie nennt man Politik, die vor allem Zeichen setzt?"
+    ],
+    "steps": [
+     "Analysieren Sie Inszenierungen.",
+     "Vergleichen Sie Informationsquellen.",
+     "Unterscheiden Sie Symbol- und Sachpolitik.",
+     "Nutzen Sie eine Form der Artikulation.",
+     "Achtung: Inszenierung ist nicht automatisch Täuschung – entscheidend ist, ob Bild und Handeln übereinstimmen."
+    ],
+    "answers": [
+     "Soundbites.",
+     "Jüngere Menschen.",
+     "Mit Leserbriefen.",
+     "Die journalistische Prüfung.",
+     "Symbolpolitik."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l21": {
+   "de": {
+    "title": "Geschichtsdarstellungen in Neuen Medien",
+    "theory": "Geschichte begegnet jungen Menschen heute oft außerhalb der Schule: in Computerspielen, YouTube-Videos, Podcasts, Social-Media-Accounts, Online-Lexika und Serien. Solche Angebote können neugierig machen und Zugänge schaffen, etwa das Instagram-Projekt „@eva.stories“ (2019), das die Geschichte eines im Holocaust ermordeten ungarischen Mädchens als fiktive Story erzählt. Sie sind aber Darstellungen mit eigenen Absichten: Unterhaltung, Reichweite, Werbung oder politische Botschaft. Bei der Dekonstruktion fragt man nach Urheber, Zweck, Quellenbasis, Vereinfachung, Perspektive und der Wirkung von Bild, Ton und Interaktivität.",
+    "sample": "In einem Strategiespiel kann man als Feldherr die Geschichte „umschreiben“ und Kriege gewinnen, die in Wirklichkeit verloren gingen (eigenes Beispiel).",
+    "worked": "Spiele erzeugen den Eindruck, Geschichte sei steuerbar und vor allem eine Frage militärischer Entscheidungen. Opfer, Alltag und Strukturen kommen kaum vor. Das heißt nicht, dass Spiele wertlos sind – man sollte aber erkennen, welches Geschichtsbild sie vermitteln.",
+    "exercises": [
+     "Wo begegnet jungen Menschen Geschichte außerhalb der Schule?",
+     "Welche Chancen bieten neue Medien für historisches Lernen?",
+     "Welche Absichten können hinter digitalen Geschichtsangeboten stehen?",
+     "Mit welchen Fragen dekonstruieren Sie eine Darstellung?",
+     "Welches Geschichtsbild vermitteln Strategiespiele häufig?"
+    ],
+    "test": [
+     "Wie hieß das Instagram-Projekt von 2019 über ein Holocaust-Opfer?",
+     "Ist ein historisches Computerspiel eine Quelle oder eine Darstellung der dargestellten Zeit?",
+     "Welche Rolle schlüpft man in vielen Strategiespielen?",
+     "Welcher Bereich kommt in Kriegsspielen oft zu kurz?",
+     "Was prüft man bei Online-Lexika besonders?"
+    ],
+    "steps": [
+     "Sammeln Sie Beispiele aus Ihrer Mediennutzung.",
+     "Bestimmen Sie Absicht und Zielgruppe.",
+     "Prüfen Sie Quellenbasis und Vereinfachungen.",
+     "Beurteilen Sie das vermittelte Geschichtsbild.",
+     "Achtung: Auch gut gemachte Geschichtsvideos sind Darstellungen – sie wählen aus, deuten und lassen weg."
+    ],
+    "answers": [
+     "„@eva.stories“.",
+     "Eine Darstellung.",
+     "Die eines Feldherrn oder Herrschers.",
+     "Der Alltag und die Opfer.",
+     "Belege und Quellenangaben."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l22": {
+   "de": {
+    "title": "Politische Bildung: Sprache und Politik",
+    "theory": "Sprache ist ein politisches Werkzeug. Begriffe rahmen Sachverhalte ein (Framing): Wer von einer „Flüchtlingswelle“ spricht, ruft das Bild einer Naturgewalt hervor; „Schutzsuchende“ betont dagegen die Not der Menschen. Euphemismen verschleiern, etwa „Kollateralschaden“ für getötete Zivilisten. Politische Schlagworte vereinfachen komplexe Fragen, Feindbilder und Verallgemeinerungen schüren Ablehnung. Auch Fragen geschlechtergerechter Sprache sind politisch umstritten. Wer politische Sprache analysiert, achtet auf Wortwahl, Metaphern, Wir-/Die-Konstruktionen und Wiederholungen und fragt, welche Wirkung erzielt werden soll.",
+    "sample": "Zwei Schlagzeilen über dieselbe Maßnahme: „Regierung entlastet Familien“ und „Regierung verschenkt Steuergeld“ (eigenes Beispiel).",
+    "worked": "Beide Schlagzeilen beschreiben dieselbe Sache, bewerten sie aber durch Wortwahl gegensätzlich. Sprachkritik heißt nicht, eine Seite für richtig zu erklären, sondern Bewertungen sichtbar zu machen. So können Leserinnen und Leser sich selbst ein Urteil bilden.",
+    "exercises": [
+     "Was versteht man unter Framing?",
+     "Wozu dienen Euphemismen?",
+     "Welche Rolle spielen Feindbilder in politischer Sprache?",
+     "Worauf achten Sie bei der Analyse politischer Sprache?",
+     "Wie unterscheiden sich die beiden Schlagzeilen in ihrer Wirkung?"
+    ],
+    "test": [
+     "Wie nennt man die Einrahmung eines Sachverhalts durch Begriffe?",
+     "Welcher Euphemismus steht für getötete Zivilisten?",
+     "Welches Bild ruft das Wort „Welle“ für Menschen hervor?",
+     "Welche Konstruktion grenzt eine Gruppe von anderen sprachlich ab?",
+     "Welches Stilmittel prägt Botschaften durch ständige Wiederkehr ein?"
+    ],
+    "steps": [
+     "Sammeln Sie politische Begriffe.",
+     "Analysieren Sie Wortwahl und Metaphern.",
+     "Machen Sie Bewertungen sichtbar.",
+     "Formulieren Sie neutral.",
+     "Achtung: Völlig neutrale Sprache gibt es kaum – auch scheinbar sachliche Begriffe enthalten oft Wertungen."
+    ],
+    "answers": [
+     "Framing.",
+     "„Kollateralschaden“.",
+     "Das Bild einer Naturgewalt.",
+     "Die Wir-/Die-Konstruktion.",
+     "Die Wiederholung."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l23": {
+   "de": {
+    "title": "Die Vereinten Nationen",
+    "theory": "Die Charta der Vereinten Nationen wurde am 26. Juni 1945 in San Francisco unterzeichnet und trat am 24. Oktober 1945 in Kraft. Ziele sind die Wahrung des Weltfriedens, die Förderung der Menschenrechte und der internationalen Zusammenarbeit. Alle 193 Mitgliedstaaten haben in der Generalversammlung eine Stimme. Der Sicherheitsrat mit 15 Mitgliedern kann verbindliche Beschlüsse fassen; die fünf ständigen Mitglieder USA, Russland, China, Großbritannien und Frankreich haben ein Vetorecht, was ihn oft blockiert. Österreich ist seit 1955 Mitglied, stellte mit Kurt Waldheim 1972–1981 den Generalsekretär und beteiligt sich seit 1960 an Friedenseinsätzen. Wien ist einer der vier Hauptsitze der UNO.",
+    "sample": "Im Sicherheitsrat stimmen 13 Staaten für eine Resolution zur Waffenruhe, ein ständiges Mitglied stimmt dagegen – die Resolution scheitert (eigenes, typisches Beispiel).",
+    "worked": "Das Beispiel zeigt die Grenze des Systems: Das Veto schützt die Interessen der Großmächte und lähmt die UNO in Konflikten, an denen diese beteiligt sind. Reformvorschläge gibt es seit Jahrzehnten, sie scheitern aber an denselben Vetomächten.",
+    "exercises": [
+     "Welche Ziele haben die Vereinten Nationen?",
+     "Wie sind Generalversammlung und Sicherheitsrat zusammengesetzt?",
+     "Warum ist der Sicherheitsrat oft blockiert?",
+     "Welche Rolle spielt Österreich in der UNO?",
+     "Warum ist eine Reform des Sicherheitsrats so schwierig?"
+    ],
+    "test": [
+     "Wann trat die UN-Charta in Kraft?",
+     "Wie viele Mitgliedstaaten hat die UNO?",
+     "Wie viele Mitglieder hat der Sicherheitsrat?",
+     "Welcher Österreicher war UN-Generalsekretär?",
+     "Seit wann beteiligt sich Österreich an UN-Friedenseinsätzen?"
+    ],
+    "steps": [
+     "Beschreiben Sie Ziele und Organe.",
+     "Erklären Sie das Vetorecht.",
+     "Beurteilen Sie Stärken und Schwächen der Vereinten Nationen.",
+     "Ordnen Sie Österreichs Rolle ein.",
+     "Achtung: Beschlüsse der Generalversammlung sind Empfehlungen – verbindlich sind nur Resolutionen des Sicherheitsrats."
+    ],
+    "answers": [
+     "Am 24. Oktober 1945.",
+     "193.",
+     "15.",
+     "Kurt Waldheim.",
+     "Seit 1960."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l24": {
+   "de": {
+    "title": "NATO und OSZE",
+    "theory": "Die NATO wurde 1949 als Verteidigungsbündnis westlicher Staaten gegründet. Kern ist Artikel 5: Ein bewaffneter Angriff auf ein Mitglied gilt als Angriff auf alle. Der Bündnisfall wurde bisher nur einmal ausgerufen, nach den Anschlägen vom 11. September 2001. Nach dem Ende des Kalten Krieges traten viele ehemalige Ostblockstaaten bei; nach dem russischen Angriff auf die Ukraine 2022 folgten Finnland (2023) und Schweden (2024). Die Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) ging 1995 aus der KSZE hervor. Sie umfasst Staaten von Nordamerika bis Zentralasien, setzt auf Dialog, Wahlbeobachtung und Konfliktverhütung und hat ihr Sekretariat in Wien.",
+    "sample": "OSZE-Wahlbeobachterinnen besuchen am Wahltag Wahllokale, prüfen Abläufe und veröffentlichen danach einen Bericht über die Fairness der Wahl (eigenes, typisches Beispiel).",
+    "worked": "Wahlbeobachtung zeigt die Arbeitsweise der OSZE: Sie kann nicht zwingen, aber durch Transparenz Druck erzeugen. Die NATO dagegen ist ein militärisches Bündnis mit Beistandspflicht. Für das neutrale Österreich ist die OSZE ein wichtiges Forum, die NATO nur Partner.",
+    "exercises": [
+     "Was regelt Artikel 5 des NATO-Vertrags?",
+     "Wann wurde der Bündnisfall ausgerufen?",
+     "Wie veränderte sich die NATO nach 1990 und nach 2022?",
+     "Welche Aufgaben hat die OSZE?",
+     "Warum ist die OSZE für Österreich besonders bedeutsam?"
+    ],
+    "test": [
+     "Welcher Artikel enthält die Beistandspflicht der NATO?",
+     "Nach welchem Ereignis wurde der Bündnisfall ausgerufen?",
+     "Wann trat Finnland der NATO bei?",
+     "Aus welcher Konferenz ging die OSZE hervor?",
+     "In welcher Stadt hat die OSZE ihr Sekretariat?"
+    ],
+    "steps": [
+     "Erklären Sie die Beistandspflicht.",
+     "Beschreiben Sie die Erweiterungen.",
+     "Vergleichen Sie NATO und OSZE.",
+     "Beurteilen Sie Österreichs Verhältnis zu beiden.",
+     "Achtung: Österreich ist kein NATO-Mitglied, arbeitet aber in der Partnerschaft für den Frieden mit ihr zusammen."
+    ],
+    "answers": [
+     "Artikel 5.",
+     "Nach den Anschlägen vom 11. September 2001.",
+     "2023.",
+     "Aus der KSZE.",
+     "In Wien."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l25": {
+   "de": {
+    "title": "Kompetenztraining: der Internationale Strafgerichtshof",
+    "theory": "Der Internationale Strafgerichtshof (IStGH) in Den Haag verfolgt Einzelpersonen wegen Völkermord, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen und Aggression. Grundlage ist das Römische Statut von 1998, das 2002 in Kraft trat. Er wird tätig, wenn Staaten selbst nicht willens oder fähig sind zu verfolgen. Vorläufer waren die Nürnberger Prozesse 1945/46 und die UN-Tribunale für das ehemalige Jugoslawien und Ruanda. Wichtige Staaten wie die USA, Russland und China sind nicht Vertragsstaaten. 2023 erließ der Gerichtshof einen Haftbefehl gegen den russischen Präsidenten Putin wegen der Verschleppung ukrainischer Kinder. Der Gerichtshof hat keine eigene Polizei und ist auf Staaten angewiesen.",
+    "sample": "Ein gesuchter Staatschef reist in ein Land, das Vertragsstaat ist; dessen Regierung lässt ihn trotz Verpflichtung nicht festnehmen (eigenes, typisches Beispiel).",
+    "worked": "Das Beispiel zeigt das Spannungsfeld zwischen Recht und Politik: Der Gerichtshof ist auf die Zusammenarbeit der Staaten angewiesen. Bei der Urteilsbildung berücksichtigt man Perspektiven von Opfern, Staaten und Völkerrechtlern und wägt Gerechtigkeit, Frieden und Machtinteressen ab.",
+    "exercises": [
+     "Welche Verbrechen verfolgt der Internationale Strafgerichtshof?",
+     "Wann wird er tätig?",
+     "Welche Vorläufer hatte er?",
+     "Warum ist seine Wirksamkeit begrenzt?",
+     "Wie beurteilen Sie das Verhältnis von Recht und Machtpolitik?"
+    ],
+    "test": [
+     "In welcher Stadt sitzt der Internationale Strafgerichtshof?",
+     "Wann wurde das Römische Statut beschlossen?",
+     "Wann trat es in Kraft?",
+     "Welche drei Großmächte sind nicht Vertragsstaaten?",
+     "Gegen welchen Präsidenten erließ der Gerichtshof 2023 einen Haftbefehl?"
+    ],
+    "steps": [
+     "Klären Sie Zuständigkeit und Verbrechen.",
+     "Beschreiben Sie Vorläufer.",
+     "Analysieren Sie Grenzen.",
+     "Beurteilen Sie verschiedene Perspektiven.",
+     "Achtung: Der Internationale Strafgerichtshof richtet über Personen, der Internationale Gerichtshof der UNO über Streitigkeiten zwischen Staaten."
+    ],
+    "answers": [
+     "In Den Haag.",
+     "1998.",
+     "2002.",
+     "USA, Russland und China.",
+     "Gegen Wladimir Putin."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l26": {
+   "de": {
+    "title": "Die USA seit 1945 – Land der (un-)begrenzten Möglichkeiten?",
+    "theory": "Nach 1945 wurden die USA zur führenden Wirtschafts- und Militärmacht der westlichen Welt. Im Inneren kämpfte die Bürgerrechtsbewegung gegen Rassentrennung: Rosa Parks weigerte sich 1955, ihren Busplatz zu räumen, Martin Luther King hielt 1963 seine Rede „I have a dream“, 1964 verbot der Civil Rights Act Diskriminierung. Vietnamkrieg und Watergate-Affäre, die 1974 zum Rücktritt Präsident Nixons führte, erschütterten das Vertrauen in die Regierung. Nach den Terroranschlägen vom 11. September 2001 führten die USA Kriege in Afghanistan und im Irak. 2009 wurde Barack Obama erster afroamerikanischer Präsident. Die Gesellschaft ist heute stark politisch polarisiert; 2025 begann Donald Trump seine zweite Amtszeit.",
+    "sample": "Ein Werbeplakat der 1950er-Jahre zeigt eine weiße Familie vor Haus und Auto; ein Foto derselben Zeit zeigt ein Schild „Whites only“ an einem Trinkbrunnen im Süden (eigene Gegenüberstellung).",
+    "worked": "Die Gegenüberstellung zeigt den Widerspruch zwischen dem Versprechen von Freiheit und Wohlstand und der Wirklichkeit der Diskriminierung. Das Fragezeichen hinter „unbegrenzten Möglichkeiten“ fragt, für wen diese Möglichkeiten galten und gelten.",
+    "exercises": [
+     "Welche Stellung hatten die USA nach 1945?",
+     "Was erreichte die Bürgerrechtsbewegung?",
+     "Welche Ereignisse erschütterten das Vertrauen in die Regierung?",
+     "Wie reagierten die USA auf den 11. September 2001?",
+     "Für wen galt das Versprechen der „unbegrenzten Möglichkeiten“?"
+    ],
+    "test": [
+     "In welchem Jahr weigerte sich Rosa Parks, ihren Busplatz zu räumen?",
+     "Wann hielt Martin Luther King seine Rede „I have a dream“?",
+     "Welches Gesetz verbot 1964 Diskriminierung?",
+     "Welche Affäre führte 1974 zum Rücktritt Nixons?",
+     "Wer wurde 2009 erster afroamerikanischer Präsident?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Weltmachtrolle.",
+     "Erklären Sie die Bürgerrechtsbewegung.",
+     "Ordnen Sie Krisen und Kriege.",
+     "Beurteilen Sie Anspruch und Wirklichkeit des amerikanischen Traums.",
+     "Achtung: Gesetzliche Gleichstellung 1964 beendete nicht die Diskriminierung im Alltag, etwa bei Wohnen, Polizei und Einkommen."
+    ],
+    "answers": [
+     "1955.",
+     "1963.",
+     "Der Civil Rights Act.",
+     "Die Watergate-Affäre.",
+     "Barack Obama."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l27": {
+   "de": {
+    "title": "Russland – wieder ein Global Player",
+    "theory": "Nach dem Zerfall der Sowjetunion 1991 erlebte Russland unter Präsident Boris Jelzin eine Phase wirtschaftlichen Chaos, Privatisierungen zugunsten weniger Oligarchen und Kriege in Tschetschenien. Ab 2000 baute Wladimir Putin eine zentralisierte, zunehmend autoritäre Herrschaft auf: unabhängige Medien wurden ausgeschaltet, Oppositionelle verfolgt, Wahlen gelenkt. Hohe Einnahmen aus Öl und Gas stärkten den Staat. Außenpolitisch beanspruchte Russland wieder Einfluss im postsowjetischen Raum: Krieg gegen Georgien 2008, Annexion der Krim 2014, Unterstützung von Separatisten im Donbass und am 24. Februar 2022 der umfassende Angriff auf die Ukraine. Die EU reagierte mit Sanktionen und Unterstützung für die Ukraine.",
+    "sample": "Eine russische Fernsehnachricht spricht von einer „militärischen Spezialoperation“, internationale Medien von einem Angriffskrieg; in Russland drohen für das Wort „Krieg“ Strafen (eigene Gegenüberstellung).",
+    "worked": "Die Wortwahl zeigt, wie Sprache Wirklichkeit verschleiern kann. Wenn Medien gelenkt und abweichende Begriffe bestraft werden, fehlt die Grundlage für freie Meinungsbildung. Der Vergleich von Berichten aus verschiedenen Ländern hilft, Propaganda zu erkennen.",
+    "exercises": [
+     "Wie entwickelte sich Russland in den 1990er-Jahren?",
+     "Wie baute Putin seine Herrschaft aus?",
+     "Welche Rolle spielten Öl und Gas?",
+     "Wie versuchte Russland, Einfluss im postsowjetischen Raum zurückzugewinnen?",
+     "Wie verschleiert der Begriff „Spezialoperation“ die Wirklichkeit?"
+    ],
+    "test": [
+     "Wer war Russlands erster Präsident nach 1991?",
+     "Seit welchem Jahr ist Wladimir Putin an der Macht?",
+     "Wann führte Russland Krieg gegen Georgien?",
+     "In welchem Jahr annektierte Russland die Krim?",
+     "An welchem Tag begann der umfassende Angriff auf die Ukraine?"
+    ],
+    "steps": [
+     "Beschreiben Sie die 1990er-Jahre.",
+     "Erklären Sie die Entwicklung unter Putin.",
+     "Ordnen Sie die Konflikte seit 2008.",
+     "Vergleichen Sie Berichte verschiedener Medien.",
+     "Achtung: Russland und Russen sind nicht gleichzusetzen mit der Regierung – auch in Russland gibt es Widerstand, der hart verfolgt wird."
+    ],
+    "answers": [
+     "Boris Jelzin.",
+     "Seit 2000.",
+     "2008.",
+     "2014.",
+     "Am 24. Februar 2022."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l28": {
+   "de": {
+    "title": "Die Volksrepublik China – auf dem Weg zur Weltmacht",
+    "theory": "Am 1. Oktober 1949 rief Mao Zedong die Volksrepublik China aus. Der „Große Sprung nach vorn“ (1958–1961) führte zu einer Hungersnot mit zig Millionen Toten, die Kulturrevolution (1966–1976) zu Verfolgung und Chaos. Ab 1978 leitete Deng Xiaoping Wirtschaftsreformen ein: Sonderwirtschaftszonen, Marktwirtschaft unter Führung der Kommunistischen Partei. Die Demokratiebewegung wurde am 4. Juni 1989 auf dem Tian’anmen-Platz blutig niedergeschlagen. China trat 2001 der Welthandelsorganisation bei und wurde zur zweitgrößten Volkswirtschaft und „Werkbank der Welt“. Unter Xi Jinping seit 2012 nahmen Kontrolle und Überwachung zu, etwa in Hongkong und gegenüber den Uiguren; außenpolitisch tritt China selbstbewusst auf.",
+    "sample": "Ein Foto zeigt einen einzelnen Mann mit Einkaufstaschen, der sich im Juni 1989 einer Kolonne von Panzern in den Weg stellt; in China ist das Bild zensiert (Beschreibung eines bekannten Fotos).",
+    "worked": "Das Bild wurde weltweit zum Symbol des Widerstands gegen staatliche Gewalt. Dass es in China nicht gezeigt werden darf, zeigt, wie das Regime Erinnerung kontrolliert. Wirtschaftliche Öffnung hat dort nicht zu politischer Freiheit geführt.",
+    "exercises": [
+     "Welche Folgen hatten Großer Sprung und Kulturrevolution?",
+     "Welche Reformen leitete Deng Xiaoping ein?",
+     "Was geschah im Juni 1989?",
+     "Wie wurde China zur Wirtschaftsmacht?",
+     "Warum führte wirtschaftliche Öffnung nicht zu politischer Freiheit?"
+    ],
+    "test": [
+     "Wann wurde die Volksrepublik China ausgerufen?",
+     "Von wann bis wann dauerte die Kulturrevolution?",
+     "Ab welchem Jahr leitete Deng Xiaoping Reformen ein?",
+     "Wann wurde die Demokratiebewegung auf dem Tian’anmen-Platz niedergeschlagen?",
+     "Wann trat China der Welthandelsorganisation bei?"
+    ],
+    "steps": [
+     "Ordnen Sie die Phasen seit 1949.",
+     "Erklären Sie die Wirtschaftsreformen.",
+     "Analysieren Sie Zensur und Erinnerung.",
+     "Beurteilen Sie Chinas weltpolitische Rolle.",
+     "Achtung: Marktwirtschaft und Demokratie gehören nicht automatisch zusammen – China verbindet Wirtschaftswachstum mit Einparteienherrschaft."
+    ],
+    "answers": [
+     "Am 1. Oktober 1949.",
+     "Von 1966 bis 1976.",
+     "Ab 1978.",
+     "Am 4. Juni 1989.",
+     "2001."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l29": {
+   "de": {
+    "title": "Dauerkrise im Nahen Osten",
+    "theory": "Im Gebiet Palästinas trafen nach 1917 zionistische Einwanderung und arabischer Nationalismus aufeinander. Die UNO beschloss am 29. November 1947 einen Teilungsplan; am 14. Mai 1948 wurde der Staat Israel gegründet. Im folgenden Krieg flohen oder wurden rund 700.000 Palästinenserinnen und Palästinenser vertrieben (arabisch „Nakba“). Im Sechstagekrieg 1967 besetzte Israel unter anderem das Westjordanland, den Gazastreifen und Ost-Jerusalem. Ägypten schloss 1979 Frieden mit Israel. Die Osloer Abkommen 1993 brachten eine palästinensische Selbstverwaltung, aber keinen dauerhaften Frieden. Nach dem Terrorangriff der Hamas auf Israel am 7. Oktober 2023 mit rund 1.200 Toten folgte ein Krieg im Gazastreifen mit Zehntausenden Toten.",
+    "sample": "Für denselben Tag im Mai 1948 feiern die einen den Unabhängigkeitstag, die anderen gedenken der „Katastrophe“ (eigene Gegenüberstellung).",
+    "worked": "Das Beispiel zeigt, wie dasselbe Ereignis aus verschiedenen Perspektiven völlig unterschiedlich erinnert wird. Wer den Konflikt verstehen will, muss beide Erzählungen kennen, ohne Terror oder Vertreibung zu rechtfertigen. Antisemitismus und antimuslimischer Rassismus sind dabei klar zurückzuweisen.",
+    "exercises": [
+     "Welche Bewegungen trafen in Palästina aufeinander?",
+     "Wie entstand der Staat Israel?",
+     "Was versteht man unter der Nakba?",
+     "Welche Folgen hatte der Sechstagekrieg?",
+     "Warum wird der Mai 1948 so unterschiedlich erinnert?"
+    ],
+    "test": [
+     "Wann beschloss die UNO den Teilungsplan für Palästina?",
+     "An welchem Tag wurde Israel gegründet?",
+     "In welchem Jahr fand der Sechstagekrieg statt?",
+     "Welches Land schloss 1979 Frieden mit Israel?",
+     "Wann wurden die Osloer Abkommen geschlossen?"
+    ],
+    "steps": [
+     "Ordnen Sie die wichtigsten Etappen.",
+     "Unterscheiden Sie Perspektiven.",
+     "Erklären Sie Friedensversuche.",
+     "Beurteilen Sie den Konflikt ohne Feindbilder.",
+     "Achtung: Kritik an der Politik einer Regierung ist legitim – sie darf aber nicht in Antisemitismus gegen Jüdinnen und Juden überall umschlagen."
+    ],
+    "answers": [
+     "Am 29. November 1947.",
+     "Am 14. Mai 1948.",
+     "1967.",
+     "Ägypten.",
+     "1993."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l30": {
+   "de": {
+    "title": "Persischer Golf und arabische Welt: Kriege und Revolutionen",
+    "theory": "In Iran stürzte 1979 eine Revolution den Schah; Ayatollah Khomeini errichtete eine Islamische Republik. Von 1980 bis 1988 führten Irak und Iran einen verlustreichen Krieg. Als der Irak unter Saddam Hussein 1990 Kuwait besetzte, vertrieb ihn eine US-geführte Koalition mit UN-Mandat 1991. 2003 marschierten die USA und Verbündete ohne UN-Mandat im Irak ein; das Land versank in Gewalt, später eroberte die Terrormiliz „Islamischer Staat“ große Gebiete. Ab Dezember 2010 kam es im „Arabischen Frühling“ zu Massenprotesten: In Tunesien und Ägypten stürzten Machthaber, in Libyen, Syrien und im Jemen folgten Bürgerkriege. In Syrien fiel das Assad-Regime im Dezember 2024.",
+    "sample": "Junge Menschen in Kairo organisieren 2011 Demonstrationen über soziale Medien; Jahre später berichten viele, dass sich ihre Hoffnungen auf Freiheit nicht erfüllt haben (eigenes, typisches Beispiel).",
+    "worked": "Der Arabische Frühling zeigt, dass der Sturz eines Diktators noch keine Demokratie schafft. Es braucht Institutionen, Rechtsstaat und Kompromissbereitschaft. Aus den unterschiedlichen Verläufen in Tunesien, Ägypten und Syrien lassen sich Orientierungen für heutige Umbrüche gewinnen.",
+    "exercises": [
+     "Was veränderte die Revolution in Iran 1979?",
+     "Warum kam es 1991 zum Golfkrieg?",
+     "Wodurch unterschied sich der Irakkrieg 2003?",
+     "Wie begann der Arabische Frühling?",
+     "Warum entstand aus dem Sturz von Diktatoren oft keine Demokratie?"
+    ],
+    "test": [
+     "Wer errichtete 1979 die Islamische Republik Iran?",
+     "Wie lange dauerte der Krieg zwischen Irak und Iran?",
+     "Welches Land besetzte der Irak 1990?",
+     "In welchem Land begann der Arabische Frühling?",
+     "Wann fiel das Assad-Regime in Syrien?"
+    ],
+    "steps": [
+     "Ordnen Sie die Kriege am Golf.",
+     "Vergleichen Sie Golfkrieg und Irakkrieg.",
+     "Beschreiben Sie den Arabischen Frühling.",
+     "Gewinnen Sie Orientierung für Gegenwartskonflikte.",
+     "Achtung: „Die arabische Welt“ ist vielfältig – Länder, Religionen und politische Systeme unterscheiden sich stark."
+    ],
+    "answers": [
+     "Ayatollah Khomeini.",
+     "Von 1980 bis 1988.",
+     "Kuwait.",
+     "In Tunesien.",
+     "Im Dezember 2024."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l31": {
+   "de": {
+    "title": "Afghanistan – Spielball der Mächte",
+    "theory": "Im Dezember 1979 marschierte die Sowjetunion in Afghanistan ein, um eine kommunistische Regierung zu stützen. Islamische Kämpfer (Mudschaheddin), unterstützt von den USA, Pakistan und Saudi-Arabien, führten einen Guerillakrieg; 1989 zogen die sowjetischen Truppen ab. Nach einem Bürgerkrieg errichteten die radikal-islamischen Taliban 1996 einen „Gottesstaat“, schlossen Mädchen von Bildung aus und gewährten der Terrororganisation al-Qaida Unterschlupf. Nach den Anschlägen vom 11. September 2001 stürzte eine US-geführte Koalition die Taliban. Trotz zwanzigjährigem internationalem Einsatz gelang kein stabiler Staatsaufbau. Im August 2021 übernahmen die Taliban nach dem Abzug der westlichen Truppen erneut die Macht.",
+    "sample": "Eine afghanische Studentin konnte 2015 in Kabul Medizin studieren; seit Ende 2022 dürfen Frauen in Afghanistan keine Universitäten mehr besuchen (eigenes Beispiel auf Grundlage bekannter Entwicklungen).",
+    "worked": "Das Beispiel zeigt, wie stark politische Machtwechsel das Leben einzelner, besonders von Frauen, prägen. Afghanistan ist ein Fallbeispiel dafür, dass militärische Interventionen ohne gesellschaftlichen Rückhalt kaum dauerhafte Veränderungen bewirken.",
+    "exercises": [
+     "Warum marschierte die Sowjetunion 1979 in Afghanistan ein?",
+     "Wer unterstützte die Mudschaheddin?",
+     "Wie herrschten die Taliban ab 1996?",
+     "Warum griffen die USA 2001 ein?",
+     "Warum scheiterte der internationale Staatsaufbau?"
+    ],
+    "test": [
+     "Wann marschierte die Sowjetunion in Afghanistan ein?",
+     "Wann zogen die sowjetischen Truppen ab?",
+     "In welchem Jahr kamen die Taliban erstmals an die Macht?",
+     "Welcher Terrororganisation gewährten die Taliban Unterschlupf?",
+     "Wann übernahmen die Taliban erneut die Macht?"
+    ],
+    "steps": [
+     "Ordnen Sie die Phasen seit 1979.",
+     "Erklären Sie die Rolle äußerer Mächte.",
+     "Beschreiben Sie die Lage der Frauen.",
+     "Beurteilen Sie militärische Interventionen.",
+     "Achtung: Die USA unterstützten in den 1980er-Jahren islamistische Kämpfer gegen die Sowjetunion – Bündnisse können später unerwartete Folgen haben."
+    ],
+    "answers": [
+     "Im Dezember 1979.",
+     "1989.",
+     "1996.",
+     "Al-Qaida.",
+     "Im August 2021."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l32": {
+   "de": {
+    "title": "Die Entwicklung der Frauenbewegungen und Sexismus im Alltag",
+    "theory": "Die erste Frauenbewegung kämpfte um 1900 vor allem für Wahlrecht und Bildung. Die zweite Frauenbewegung ab den späten 1960er-Jahren thematisierte mit dem Slogan „Das Private ist politisch“ Rollenbilder, Gewalt, Sexualität und Selbstbestimmung. Seit den 1990er-Jahren betonen neuere Strömungen Vielfalt und Mehrfachdiskriminierung, etwa von Frauen mit Migrationsgeschichte. 2011 beschloss der Europarat die Istanbul-Konvention gegen Gewalt an Frauen, die Österreich 2013 ratifizierte. 2017 machte die #MeToo-Bewegung sexuelle Belästigung weltweit sichtbar. Sexismus zeigt sich bis heute in Witzen, Werbung, ungleicher Bezahlung, unbezahlter Sorgearbeit und Gewalt.",
+    "sample": "In einer Werbeanzeige präsentiert ein Mann ein Auto, während eine Frau im Bikini daneben posiert – für ein Produkt, das mit ihrer Person nichts zu tun hat (eigenes Beispiel).",
+    "worked": "Die Anzeige reduziert die Frau auf ein Blickobjekt. Solche Darstellungen festigen Rollenbilder, oft unbemerkt. Wer Sexismus im Alltag erkennt und benennt, kann reagieren – etwa durch Beschwerde beim Werberat oder bewusste Konsumentscheidungen.",
+    "exercises": [
+     "Wofür kämpfte die erste Frauenbewegung?",
+     "Was bedeutete „Das Private ist politisch“?",
+     "Welche Themen betonen neuere Strömungen?",
+     "Was regelt die Istanbul-Konvention?",
+     "Wie zeigt sich Sexismus im Alltag und wie kann man reagieren?"
+    ],
+    "test": [
+     "Mit welchem Slogan wurde die zweite Frauenbewegung bekannt?",
+     "In welchem Jahr beschloss der Europarat die Istanbul-Konvention?",
+     "Wann ratifizierte Österreich die Istanbul-Konvention?",
+     "In welchem Jahr wurde #MeToo weltweit bekannt?",
+     "An welche Stelle kann man sich in Österreich bei sexistischer Werbung wenden?"
+    ],
+    "steps": [
+     "Unterscheiden Sie Phasen der Frauenbewegung.",
+     "Erklären Sie zentrale Forderungen der Frauenbewegungen.",
+     "Erkennen Sie Sexismus in Medien.",
+     "Entwickeln Sie Handlungsmöglichkeiten.",
+     "Achtung: Sexismus betrifft nicht nur Frauen – auch starre Männerrollen schränken ein."
+    ],
+    "answers": [
+     "„Das Private ist politisch.“",
+     "2011.",
+     "2013.",
+     "2017.",
+     "An den Werberat."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l33": {
+   "de": {
+    "title": "Die 1968er-Proteste",
+    "theory": "Um 1968 protestierten in vielen Ländern vor allem Studierende gegen den Vietnamkrieg, autoritäre Strukturen an Universitäten, verdrängte NS-Vergangenheit und traditionelle Moral. In Paris weiteten sich im Mai 1968 Studentenproteste zu einem Generalstreik aus. In West-Berlin wurde der Studentenführer Rudi Dutschke im April 1968 bei einem Attentat schwer verletzt. In den USA verbanden sich Proteste mit der Bürgerrechtsbewegung; Martin Luther King wurde im April 1968 ermordet. In Österreich verliefen die Proteste vergleichsweise ruhig; bekannt wurde die Aktion „Kunst und Revolution“ im Juni 1968 an der Universität Wien. Langfristig veränderten die 68er Erziehung, Geschlechterrollen, politische Kultur und Lebensstile.",
+    "sample": "Ein Plakat aus Paris 1968 zeigt den Spruch „Seid realistisch, fordert das Unmögliche!“ (bekannter Protestspruch, eigene Übersetzung).",
+    "worked": "Der Spruch fasst die Haltung vieler 68er zusammen: Bestehende Ordnung sollte grundsätzlich infrage gestellt werden. Ob 1968 vor allem eine politische Revolte oder eine Kulturrevolution der Lebensstile war, wird bis heute diskutiert. Kritiker verweisen auch auf radikale Gruppen, die später zum Terror griffen.",
+    "exercises": [
+     "Wogegen protestierten die 68er?",
+     "Was geschah im Mai 1968 in Paris?",
+     "Welche Ereignisse prägten 1968 Deutschland und die USA?",
+     "Wie verliefen die Proteste in Österreich?",
+     "Welche langfristigen Folgen hatte die 68er-Bewegung?"
+    ],
+    "test": [
+     "In welchem Monat weiteten sich die Pariser Proteste zum Generalstreik aus?",
+     "Welcher deutsche Studentenführer wurde 1968 bei einem Attentat verletzt?",
+     "Wann wurde Martin Luther King ermordet?",
+     "Wie hieß die Aktion an der Universität Wien im Juni 1968?",
+     "Gegen welchen Krieg richteten sich viele Proteste?"
+    ],
+    "steps": [
+     "Beschreiben Sie Ursachen und Ziele.",
+     "Vergleichen Sie Länder.",
+     "Analysieren Sie Protestsprüche.",
+     "Beurteilen Sie langfristige Wirkungen.",
+     "Achtung: „Die 68er“ waren keine einheitliche Gruppe – Ziele und Methoden reichten von Reform bis zu Gewalt."
+    ],
+    "answers": [
+     "Im Mai 1968.",
+     "Rudi Dutschke.",
+     "Im April 1968.",
+     "„Kunst und Revolution“.",
+     "Gegen den Vietnamkrieg."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l34": {
+   "de": {
+    "title": "Anti-Atom-Protest und Friedensbewegung",
+    "theory": "Die Friedensbewegung entstand nach 1945 aus der Angst vor einem Atomkrieg. Einen Höhepunkt erreichte sie Anfang der 1980er-Jahre, als nach dem NATO-Doppelbeschluss von 1979 neue Mittelstreckenraketen in Europa stationiert werden sollten; Hunderttausende demonstrierten in vielen Städten. Die Anti-Atom-Bewegung richtete sich gegen Kernkraftwerke und gewann nach den Katastrophen von Tschernobyl 1986 und Fukushima 2011 Zulauf. In Österreich verbietet das Atomsperrgesetz von 1978 die Nutzung der Kernenergie zur Stromerzeugung; 1999 wurde ein „atomfreies Österreich“ in Verfassungsrang beschlossen. Österreich war federführend beim Atomwaffenverbotsvertrag, der 2017 von der UNO angenommen wurde.",
+    "sample": "Bei einer Demonstration 1983 tragen Menschen Schilder mit der Aufschrift „Frieden schaffen ohne Waffen“; Befürworter der Nachrüstung argumentieren, nur Abschreckung sichere den Frieden (eigene Gegenüberstellung).",
+    "worked": "Hier stehen zwei Friedenskonzepte gegeneinander: Abrüstung und Gewaltverzicht gegenüber Abschreckung durch militärisches Gleichgewicht. Beide berufen sich auf das Ziel Frieden. Politische Urteilsbildung heißt, die Argumente und Werthaltungen beider Seiten nachzuvollziehen.",
+    "exercises": [
+     "Woraus entstand die Friedensbewegung?",
+     "Was war der NATO-Doppelbeschluss?",
+     "Welche Ereignisse stärkten die Anti-Atom-Bewegung?",
+     "Wie ist Kernenergie in Österreich rechtlich geregelt?",
+     "Welche Friedenskonzepte stehen einander gegenüber?"
+    ],
+    "test": [
+     "In welchem Jahr fasste die NATO den Doppelbeschluss?",
+     "Wann ereignete sich die Reaktorkatastrophe von Fukushima?",
+     "In welchem Jahr wurde das Atomsperrgesetz beschlossen?",
+     "Seit wann steht das atomfreie Österreich im Verfassungsrang?",
+     "Wann nahm die UNO den Atomwaffenverbotsvertrag an?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Friedensbewegung.",
+     "Erklären Sie die Anti-Atom-Bewegung.",
+     "Ordnen Sie Österreichs Position ein.",
+     "Vergleichen Sie Friedenskonzepte.",
+     "Achtung: Die Atommächte sind dem Atomwaffenverbotsvertrag nicht beigetreten – seine Wirkung ist daher vor allem politisch-moralisch."
+    ],
+    "answers": [
+     "1979.",
+     "2011.",
+     "1978.",
+     "Seit 1999.",
+     "2017."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l35": {
+   "de": {
+    "title": "NGOs – Engagement für Menschen und Umwelt",
+    "theory": "Nichtregierungsorganisationen (NGOs) sind gemeinnützige, vom Staat unabhängige Organisationen, die sich für Menschenrechte, Umwelt, Entwicklung oder soziale Anliegen einsetzen. Amnesty International wurde 1961 gegründet und setzt sich für politische Gefangene und gegen Folter ein; 1977 erhielt sie den Friedensnobelpreis. Greenpeace entstand 1971 und wurde mit spektakulären Aktionen bekannt. Ärzte ohne Grenzen, ebenfalls 1971 gegründet, leistet medizinische Nothilfe und erhielt 1999 den Friedensnobelpreis. In Österreich gründete Hermann Gmeiner 1949 in Imst das erste SOS-Kinderdorf. NGOs finanzieren sich über Spenden und Mitgliedsbeiträge; Kritik betrifft fehlende demokratische Legitimation und mangelnde Transparenz einzelner Organisationen.",
+    "sample": "Eine Schülerin möchte für eine Umweltorganisation spenden und prüft, ob diese das österreichische Spendengütesiegel trägt und ihre Jahresberichte veröffentlicht (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt verantwortliches Engagement: Wer spendet oder mitarbeitet, prüft Ziele, Arbeitsweise und Transparenz. NGOs sind wichtige Akteure der Zivilgesellschaft, ersetzen aber nicht die demokratisch legitimierte Politik, sondern ergänzen und kontrollieren sie.",
+    "exercises": [
+     "Was versteht man unter einer NGO?",
+     "Wofür setzt sich Amnesty International ein?",
+     "Wie arbeitet Greenpeace?",
+     "Welche österreichische Organisation gründete Hermann Gmeiner?",
+     "Welche Kritik gibt es an NGOs?"
+    ],
+    "test": [
+     "Wann wurde Amnesty International gegründet?",
+     "Wann erhielt Ärzte ohne Grenzen den Friedensnobelpreis?",
+     "In welchem Jahr wurde Greenpeace gegründet?",
+     "In welchem Ort entstand 1949 das erste SOS-Kinderdorf?",
+     "Welches Siegel kennzeichnet in Österreich geprüfte Spendenorganisationen?"
+    ],
+    "steps": [
+     "Klären Sie den Begriff NGO.",
+     "Stellen Sie Organisationen vor.",
+     "Prüfen Sie Transparenz.",
+     "Beurteilen Sie die Rolle in der Demokratie.",
+     "Achtung: Auch NGOs vertreten Interessen – ihre Aussagen sind wie jede Quelle kritisch zu prüfen."
+    ],
+    "answers": [
+     "1961.",
+     "1999.",
+     "1971.",
+     "In Imst.",
+     "Das Spendengütesiegel."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l36": {
+   "de": {
+    "title": "Herausforderungen der Gegenwart: Fundamentalismus und Terrorismus",
+    "theory": "Fundamentalismus bezeichnet Strömungen, die eine religiöse oder weltanschauliche Lehre wörtlich und absolut setzen und die moderne, pluralistische Gesellschaft ablehnen; es gibt ihn in verschiedenen Religionen. Wird er mit Gewalt verbunden, kann er in Terrorismus münden. Terrorismus will durch Gewalt gegen Zivilisten Angst verbreiten und politische Ziele erzwingen. Die Anschläge von al-Qaida am 11. September 2001 in den USA töteten fast 3.000 Menschen. Auch rechtsextremer Terror forderte Opfer, etwa 2011 in Norwegen mit 77 Toten. In Wien tötete ein islamistischer Attentäter am 2. November 2020 vier Menschen. Demokratien stehen vor der Aufgabe, Sicherheit zu gewährleisten, ohne Grundrechte auszuhöhlen.",
+    "sample": "Nach einem Anschlag fordern manche, alle Mitglieder einer Religion zu überwachen; andere warnen, genau diese Spaltung sei das Ziel der Terroristen (eigene Gegenüberstellung).",
+    "worked": "Terror zielt darauf, Gesellschaften zu spalten und Überreaktionen hervorzurufen. Pauschale Verdächtigungen helfen den Tätern. Eine begründete Haltung unterscheidet zwischen Religion, Fundamentalismus und Gewalt und prüft Sicherheitsmaßnahmen auf Wirksamkeit und Verhältnismäßigkeit.",
+    "exercises": [
+     "Was versteht man unter Fundamentalismus?",
+     "Was ist das Ziel von Terrorismus?",
+     "Welche Formen von Terrorismus gibt es?",
+     "Wie wurde Österreich von Terror betroffen?",
+     "Warum helfen pauschale Verdächtigungen den Terroristen?"
+    ],
+    "test": [
+     "Wie viele Menschen starben bei den Anschlägen vom 11. September 2001 etwa?",
+     "Welche Organisation verübte die Anschläge vom 11. September?",
+     "Wie viele Menschen tötete der rechtsextreme Terror 2011 in Norwegen?",
+     "An welchem Tag kam es zum Terroranschlag in Wien?",
+     "Wie viele Menschen wurden beim Anschlag in Wien getötet?"
+    ],
+    "steps": [
+     "Klären Sie die Begriffe.",
+     "Unterscheiden Sie Formen des Terrorismus.",
+     "Analysieren Sie Reaktionen auf Anschläge.",
+     "Beurteilen Sie Sicherheit und Grundrechte.",
+     "Achtung: Fundamentalismus ist nicht auf eine Religion beschränkt, und die große Mehrheit der Gläubigen lehnt Gewalt ab."
+    ],
+    "answers": [
+     "Fast 3.000.",
+     "Al-Qaida.",
+     "77.",
+     "Am 2. November 2020.",
+     "Vier."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l37": {
+   "de": {
+    "title": "Kompetenztraining: Nationen und ihre Symbole – der Wiener Heldenplatz",
+    "theory": "Der Heldenplatz in Wien ist ein Ort, an dem sich österreichische Geschichte verdichtet. Die Reiterstandbilder von Erzherzog Karl und Prinz Eugen aus dem 19. Jahrhundert feiern militärische Siege der Habsburger. Am 15. März 1938 verkündete Hitler hier vor einer jubelnden Menge den „Anschluss“. 1988 löste Thomas Bernhards Theaterstück „Heldenplatz“ einen Skandal aus, weil es den fortbestehenden Antisemitismus anprangerte. 1993 versammelten sich beim „Lichtermeer“ Hunderttausende gegen Fremdenfeindlichkeit. Seit 2013 findet am 8. Mai das „Fest der Freude“ zur Befreiung von der NS-Herrschaft statt, und in der Neuen Burg eröffnete 2018 das Haus der Geschichte Österreich.",
+    "sample": "Eine Schulklasse fotografiert die Denkmäler auf dem Heldenplatz und legt daneben Fotos von 1938, 1993 und vom Fest der Freude (eigenes Projektbeispiel).",
+    "worked": "Die Fotoreihe zeigt, wie ein Ort mit wechselnden Bedeutungen aufgeladen wird. Symbole und Erinnerungsorte sind nicht fest, sondern werden immer wieder neu gedeutet. Wer sie untersucht, erkennt, wie Nationen ihre Geschichte erzählen und welche Teile sie betonen oder verdrängen.",
+    "exercises": [
+     "Welche Bedeutung haben die Reiterstandbilder auf dem Heldenplatz?",
+     "Was geschah dort am 15. März 1938?",
+     "Warum löste Thomas Bernhards Stück einen Skandal aus?",
+     "Welche Ereignisse gaben dem Platz nach 1945 neue Bedeutungen?",
+     "Wie verändern sich Erinnerungsorte im Laufe der Zeit?"
+    ],
+    "test": [
+     "Welche zwei Feldherren zeigen die Reiterstandbilder?",
+     "In welchem Jahr wurde Bernhards Stück „Heldenplatz“ uraufgeführt?",
+     "Seit wann findet am 8. Mai das Fest der Freude statt?",
+     "Welches Museum eröffnete 2018 in der Neuen Burg?",
+     "Wogegen demonstrierten die Menschen beim Lichtermeer auf dem Heldenplatz?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Ort und seine Denkmäler.",
+     "Ordnen Sie Ereignisse an diesem Ort.",
+     "Analysieren Sie Bedeutungswandel.",
+     "Gestalten Sie eine eigene Dokumentation.",
+     "Achtung: Ein Ort „erinnert“ nicht von selbst – Bedeutungen entstehen durch Menschen, die ihn nutzen und deuten."
+    ],
+    "answers": [
+     "Erzherzog Karl und Prinz Eugen.",
+     "1988.",
+     "Seit 2013.",
+     "Das Haus der Geschichte Österreich.",
+     "Gegen Fremdenfeindlichkeit."
+    ]
+   }
+  }
+ }
+}

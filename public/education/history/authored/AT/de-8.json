@@ -1,0 +1,1561 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "8",
+ "version": "eeef83a416d3fa018d59923202c49db6b88e8f75ac5b5b7ac9a3705331dc26a9",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Pflichtgegenstand Geschichte und Politische Bildung, 4. Klasse (8. Schulstufe): Anwendungsbereiche Demokratie in der Zwischenkriegszeit, Faschismus – Nationalsozialismus – Kommunismus, Holocaust/Shoah und Genozid, Zweite Republik Österreich, soziale Ungleichheiten, Geschichtskulturen – Erinnerungskulturen – Erinnerungspolitik, Aspekte von Globalisierung, Europäisierung, gesellschaftlicher Wandel, politische Mitbestimmung, Medien und politische Kommunikation. Kapitelabfolge nach dem approbierten Schulbuch erleben und gestalten 4, Geschichte und Politische Bildung (öbv, Wien 2026), Schulbuchnummer 225239, approbiert mit Bescheid des BMBWF vom 2. Oktober 2025 (GZ 2024-0.744.984) für die 4. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Politische Bildung · 4. Klasse Mittelschule/AHS (8. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Demokratie in der Zwischenkriegszeit",
+   "keys": [
+    "eu-year-at-lower-8-l01",
+    "eu-year-at-lower-8-l02",
+    "eu-year-at-lower-8-l03"
+   ]
+  },
+  {
+   "title": "Faschismus – Nationalsozialismus – Kommunismus",
+   "keys": [
+    "eu-year-at-lower-8-l04",
+    "eu-year-at-lower-8-l05",
+    "eu-year-at-lower-8-l06",
+    "eu-year-at-lower-8-l07",
+    "eu-year-at-lower-8-l08",
+    "eu-year-at-lower-8-l09"
+   ]
+  },
+  {
+   "title": "Holocaust/Shoah und Genozid",
+   "keys": [
+    "eu-year-at-lower-8-l10",
+    "eu-year-at-lower-8-l11",
+    "eu-year-at-lower-8-l12",
+    "eu-year-at-lower-8-l13",
+    "eu-year-at-lower-8-l14",
+    "eu-year-at-lower-8-l15",
+    "eu-year-at-lower-8-l16"
+   ]
+  },
+  {
+   "title": "Zweite Republik Österreich",
+   "keys": [
+    "eu-year-at-lower-8-l17",
+    "eu-year-at-lower-8-l18",
+    "eu-year-at-lower-8-l19"
+   ]
+  },
+  {
+   "title": "Soziale Ungleichheiten und Strategien zu deren Überwindung",
+   "keys": [
+    "eu-year-at-lower-8-l20",
+    "eu-year-at-lower-8-l21",
+    "eu-year-at-lower-8-l22"
+   ]
+  },
+  {
+   "title": "Geschichtskulturen – Erinnerungskulturen – Erinnerungspolitik",
+   "keys": [
+    "eu-year-at-lower-8-l23",
+    "eu-year-at-lower-8-l24",
+    "eu-year-at-lower-8-l25"
+   ]
+  },
+  {
+   "title": "Aspekte von Globalisierung im 20. und 21. Jahrhundert",
+   "keys": [
+    "eu-year-at-lower-8-l26",
+    "eu-year-at-lower-8-l27",
+    "eu-year-at-lower-8-l28",
+    "eu-year-at-lower-8-l29"
+   ]
+  },
+  {
+   "title": "Europäisierung",
+   "keys": [
+    "eu-year-at-lower-8-l30",
+    "eu-year-at-lower-8-l31",
+    "eu-year-at-lower-8-l32",
+    "eu-year-at-lower-8-l33"
+   ]
+  },
+  {
+   "title": "Gesellschaftlicher Wandel im 20. und 21. Jahrhundert in Österreich",
+   "keys": [
+    "eu-year-at-lower-8-l34",
+    "eu-year-at-lower-8-l35",
+    "eu-year-at-lower-8-l36"
+   ]
+  },
+  {
+   "title": "Politische Mitbestimmung in Gegenwart und Zukunft",
+   "keys": [
+    "eu-year-at-lower-8-l37",
+    "eu-year-at-lower-8-l38"
+   ]
+  },
+  {
+   "title": "Medien und politische Kommunikation",
+   "keys": [
+    "eu-year-at-lower-8-l39",
+    "eu-year-at-lower-8-l40"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-8-l01": {
+   "de": {
+    "title": "Die Erste Republik entsteht: Gründung und Verfassung 1920",
+    "theory": "Am 12. November 1918 rief die Provisorische Nationalversammlung in Wien die Republik „Deutschösterreich“ aus; Kaiser Karl I. hatte am Tag davor auf die Regierungsgeschäfte verzichtet. Das Frauenwahlrecht wurde 1918 beschlossen und bei der Wahl im Februar 1919 erstmals ausgeübt. Der Friedensvertrag von Saint-Germain (September 1919) verbot den Anschluss an Deutschland und legte den Namen „Republik Österreich“ fest. Am 1. Oktober 1920 wurde das Bundes-Verfassungsgesetz beschlossen, an dem der Jurist Hans Kelsen maßgeblich mitarbeitete: Österreich wurde ein demokratischer Bundesstaat mit Verfassungsgerichtshof.",
+    "sample": "Eine Wiener Schülerin erzählt 1919 ihrer Großmutter, dass ihre Mutter zum ersten Mal wählen durfte – die Großmutter hat das nie erlebt (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie neu die Demokratie 1918/19 war: Erstmals durften alle erwachsenen Frauen und Männer gleich wählen. Die Verfassung von 1920 gilt in ihren Grundzügen bis heute; sie wurde 1929 geändert, seither soll der Bundespräsident direkt vom Volk gewählt werden.",
+    "exercises": [
+     "Wann und von wem wurde die Republik ausgerufen?",
+     "Welchen Namen wollte die Nationalversammlung zunächst?",
+     "Was legte der Vertrag von Saint-Germain für Österreich fest?",
+     "Welche Grundsätze hat die Verfassung von 1920?",
+     "Warum war das Frauenwahlrecht ein großer Einschnitt?"
+    ],
+    "test": [
+     "An welchem Tag wurde die Republik 1918 ausgerufen?",
+     "Welcher Jurist arbeitete maßgeblich an der Verfassung mit?",
+     "Wann wurde das Bundes-Verfassungsgesetz beschlossen?",
+     "Was verbot der Vertrag von Saint-Germain der Republik?",
+     "Wann wählten Frauen erstmals bei einer Nationalratswahl?"
+    ],
+    "steps": [
+     "Ordne das Kriegsende und den Zerfall der Monarchie ein.",
+     "Beschreibe die Ausrufung der Republik am 12. November 1918.",
+     "Erkläre die Bestimmungen von Saint-Germain.",
+     "Nenne die Grundsätze der Verfassung von 1920.",
+     "Achtung: Österreich hieß 1918 zuerst „Deutschösterreich“ – erst Saint-Germain erzwang den Namen „Republik Österreich“."
+    ],
+    "answers": [
+     "Am 12. November 1918.",
+     "Hans Kelsen.",
+     "Am 1. Oktober 1920.",
+     "Den Anschluss an Deutschland.",
+     "Im Februar 1919."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l02": {
+   "de": {
+    "title": "Achtstundentag und Gemeindebau: Sozialgesetze und Rotes Wien",
+    "theory": "Nach dem Krieg herrschten Hunger, Wohnungsnot und Arbeitslosigkeit. Sozialminister Ferdinand Hanusch setzte 1918 bis 1920 wichtige Gesetze durch: den Achtstundentag, bezahlten Urlaub, Betriebsräte und die Arbeiterkammern. Die sozialdemokratisch regierte Stadt Wien („Rotes Wien“) baute ab 1923 mit einer eigenen Wohnbausteuer zehntausende Gemeindewohnungen mit Wasser, WC und Licht. Der Karl-Marx-Hof wurde 1930 fertig. Dazu kamen Kindergärten, Bäder und Gesundheitsfürsorge.",
+    "sample": "Eine Familie zieht 1930 aus einer feuchten Zimmer-Küche-Wohnung mit Gang-WC in eine Gemeindewohnung mit eigenem WC und Wasserleitung (eigenes Beispiel).",
+    "worked": "Für die Familie bedeutete der Umzug mehr Gesundheit und Würde. Politisch war das Rote Wien aber umstritten: Die Christlichsozialen und Hausbesitzer lehnten die Wohnbausteuer ab. Sozialpolitik war also auch ein Streitpunkt zwischen den politischen Lagern.",
+    "exercises": [
+     "Welche Notlagen gab es nach dem Ersten Weltkrieg?",
+     "Nenne vier Sozialgesetze von Ferdinand Hanusch.",
+     "Was war das „Rote Wien“?",
+     "Wie wurden die Gemeindebauten finanziert?",
+     "Warum war die Sozialpolitik politisch umstritten?"
+    ],
+    "test": [
+     "Welcher Minister setzte den Achtstundentag durch?",
+     "Wann wurde der Karl-Marx-Hof fertiggestellt?",
+     "Mit welcher Steuer baute Wien Gemeindewohnungen?",
+     "Welche Interessenvertretung der Arbeitnehmer entstand 1920?",
+     "Wie nennt man die sozialdemokratische Stadtpolitik in Wien?"
+    ],
+    "steps": [
+     "Beschreibe die Not nach 1918.",
+     "Nenne die Sozialgesetze und ihre Wirkung.",
+     "Erkläre das Wohnbauprogramm des Roten Wien.",
+     "Stelle Befürworter und Gegner gegenüber.",
+     "Achtung: Viele Sozialgesetze von damals, etwa der Achtstundentag, prägen die Arbeitswelt bis heute – sie sind keine Selbstverständlichkeit."
+    ],
+    "answers": [
+     "Ferdinand Hanusch.",
+     "1930.",
+     "Mit der Wohnbausteuer.",
+     "Die Arbeiterkammer.",
+     "Rotes Wien."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l03": {
+   "de": {
+    "title": "Vom Konflikt zur Gewalt: Der Zerfall der Demokratie",
+    "theory": "Die Parteien standen einander als feindliche Lager gegenüber und hatten bewaffnete Verbände: den sozialdemokratischen Republikanischen Schutzbund und die Heimwehren. Nach Schüssen in Schattendorf (Jänner 1927) wurden die Täter freigesprochen; am 15. Juli 1927 brannte bei Protesten der Justizpalast, die Polizei schoss in die Menge. Die Weltwirtschaftskrise ab 1929 brachte Massenarbeitslosigkeit. Im März 1933 nutzte Bundeskanzler Engelbert Dollfuß eine Geschäftsordnungskrise, um das Parlament auszuschalten. Im Februar 1934 kam es zum Bürgerkrieg.",
+    "sample": "Eine Zeitung des einen Lagers nennt die Toten vom Juli 1927 „Opfer der Polizei“, die Zeitung des anderen Lagers spricht von „Aufrührern“ (Beschreibung eines Quellentyps).",
+    "worked": "Dieselben Ereignisse wurden ganz verschieden erzählt. Wer Quellen vergleicht, erkennt die Perspektive der Verfasser. Gerade die Feindschaft der Lager, die einander kaum mehr zuhörten, schwächte die junge Demokratie.",
+    "exercises": [
+     "Welche bewaffneten Verbände gab es in der Ersten Republik?",
+     "Was geschah im Juli 1927 in Wien?",
+     "Welche Folgen hatte die Weltwirtschaftskrise?",
+     "Wie schaltete Dollfuß 1933 das Parlament aus?",
+     "Warum ist der Vergleich gegensätzlicher Zeitungsberichte aufschlussreich?"
+    ],
+    "test": [
+     "Wann brannte der Justizpalast?",
+     "Wie hieß der sozialdemokratische Wehrverband?",
+     "In welchem Jahr begann die Weltwirtschaftskrise?",
+     "Welcher Bundeskanzler schaltete 1933 das Parlament aus?",
+     "Wann kam es zum Bürgerkrieg in Österreich?"
+    ],
+    "steps": [
+     "Beschreibe die Lager und ihre Wehrverbände.",
+     "Erzähle die Ereignisse 1927 der Reihe nach.",
+     "Erkläre die Wirkung der Wirtschaftskrise.",
+     "Ordne die Ausschaltung des Parlaments 1933 und den Februar 1934 ein.",
+     "Achtung: Das Parlament „schaltete sich nicht selbst aus“ – die Regierung nutzte eine Krise, um es am Wiederzusammentreten zu hindern."
+    ],
+    "answers": [
+     "Am 15. Juli 1927.",
+     "Republikanischer Schutzbund.",
+     "1929.",
+     "Engelbert Dollfuß.",
+     "Im Februar 1934."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l04": {
+   "de": {
+    "title": "Faschismus in Europa: Mussolini und die Merkmale",
+    "theory": "Nach dem Ersten Weltkrieg entstanden in vielen Ländern Bewegungen gegen Demokratie und Liberalismus. In Italien kam Benito Mussolini nach dem „Marsch auf Rom“ im Oktober 1922 an die Macht und errichtete eine Diktatur. Merkmale des Faschismus sind: ein „Führer“, eine einzige Partei, extremer Nationalismus, Verherrlichung von Gewalt und Krieg, Verfolgung von Gegnern, Propaganda und eine uniformierte Massenbewegung. In Spanien siegte General Franco 1939 im Bürgerkrieg.",
+    "sample": "Ein Plakat zeigt einen riesigen Mann mit Stahlhelm, unter ihm marschieren gleich aussehende junge Männer im Gleichschritt (Beschreibung eines Bildtyps).",
+    "worked": "Das Bild drückt typische faschistische Ideen aus: Der Einzelne zählt nichts, die Masse folgt einem Führer, Stärke und Kampf werden verherrlicht. Wer solche Bilder entschlüsselt, erkennt Propaganda an Größenverhältnissen, Uniformität und Symbolen.",
+    "exercises": [
+     "Warum entstanden nach 1918 antidemokratische Bewegungen?",
+     "Wie kam Mussolini an die Macht?",
+     "Nenne fünf Merkmale des Faschismus.",
+     "Welches Land wurde nach einem Bürgerkrieg ebenfalls eine Diktatur?",
+     "Erkläre, wie das beschriebene Plakat faschistische Ideen zeigt."
+    ],
+    "test": [
+     "Wann fand der „Marsch auf Rom“ statt?",
+     "Wer errichtete in Italien eine faschistische Diktatur?",
+     "Wer siegte im Spanischen Bürgerkrieg?",
+     "Wie viele Parteien erlaubt eine faschistische Diktatur?",
+     "Was verherrlicht der Faschismus?"
+    ],
+    "steps": [
+     "Erkläre die Lage nach dem Ersten Weltkrieg.",
+     "Beschreibe Mussolinis Machtübernahme.",
+     "Zähle die Merkmale auf.",
+     "Wende die Merkmale auf ein Bild an.",
+     "Achtung: „Faschismus“ bezeichnet zuerst die Bewegung in Italien; als Sammelbegriff für ähnliche Diktaturen wird er unterschiedlich eng verwendet."
+    ],
+    "answers": [
+     "Im Oktober 1922.",
+     "Benito Mussolini.",
+     "General Franco.",
+     "Nur eine.",
+     "Gewalt und Krieg."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l05": {
+   "de": {
+    "title": "Vom Kommunismus zum Stalinismus",
+    "theory": "In Russland übernahmen 1917 die Bolschewiki unter Lenin in der Oktoberrevolution die Macht und gründeten später die Sowjetunion. Der Kommunismus versprach eine Gesellschaft ohne Klassen und Privateigentum an Fabriken und Land. Nach Lenins Tod 1924 errichtete Josef Stalin eine Gewaltherrschaft: Bauernhöfe wurden zwangsweise zu Kolchosen zusammengelegt, in der Ukraine verhungerten 1932/33 Millionen Menschen (Holodomor). In Schauprozessen wurden angebliche Feinde verurteilt, Millionen mussten in Arbeitslagern (Gulag) leben.",
+    "sample": "Ein Bauer, der seine Kuh nicht an die Kolchose abgeben will, wird als „Kulak“ beschimpft und mit seiner Familie nach Sibirien deportiert (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt den Widerspruch zwischen Versprechen und Wirklichkeit: Die Ideologie sprach von Gleichheit, die Diktatur setzte sie mit Terror durch. Wie der Faschismus duldete der Stalinismus keine Opposition – deshalb vergleicht man beide als totalitäre Systeme.",
+    "exercises": [
+     "Wer übernahm 1917 in Russland die Macht?",
+     "Was versprach der Kommunismus?",
+     "Beschreibe die Zwangskollektivierung.",
+     "Was war der Gulag?",
+     "Vergleiche Stalinismus und Faschismus: Was ist gleich, was verschieden?"
+    ],
+    "test": [
+     "Wer führte die Oktoberrevolution an?",
+     "Wann starb Lenin?",
+     "Wie heißt die Hungersnot in der Ukraine 1932/33?",
+     "Wie hießen die sowjetischen Arbeitslager?",
+     "Wie nannte man zwangsweise zusammengelegte Bauernhöfe?"
+    ],
+    "steps": [
+     "Beschreibe die Revolution von 1917.",
+     "Erkläre die Ideen des Kommunismus.",
+     "Beschreibe die Mittel der stalinistischen Herrschaft.",
+     "Vergleiche mit anderen Diktaturen.",
+     "Achtung: Kommunistische Ideologie und stalinistische Praxis sind nicht dasselbe – die Ideologie versprach Gleichheit, die Praxis brachte Terror."
+    ],
+    "answers": [
+     "Lenin (die Bolschewiki).",
+     "1924.",
+     "Holodomor.",
+     "Gulag.",
+     "Kolchosen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l06": {
+   "de": {
+    "title": "Der autoritäre Ständestaat in Österreich 1934–1938",
+    "theory": "Nach dem Bürgerkrieg im Februar 1934 wurden die Sozialdemokratische Partei und die Gewerkschaften verboten. Am 1. Mai 1934 trat eine neue Verfassung in Kraft: Österreich sollte ein christlicher, „ständisch“ gegliederter Staat sein, mit der Vaterländischen Front als einziger politischer Organisation. Am 25. Juli 1934 ermordeten Nationalsozialisten bei einem Putschversuch Bundeskanzler Dollfuß. Sein Nachfolger Kurt Schuschnigg regierte bis 1938 autoritär. Das Regime wird in der Forschung „Austrofaschismus“, „Ständestaat“ oder „Kanzlerdiktatur“ genannt.",
+    "sample": "Zwei Schulbücher beschreiben dieselbe Zeit: Das eine spricht vom „Ständestaat“, das andere vom „Austrofaschismus“ (Beschreibung zweier Darstellungen).",
+    "worked": "Die Bezeichnung enthält schon eine Deutung: „Ständestaat“ übernimmt die Selbstbezeichnung des Regimes, „Austrofaschismus“ betont die Nähe zu Mussolini. Unbestritten ist, dass Parteien verboten, Wahlen abgeschafft und Gegner eingesperrt wurden.",
+    "exercises": [
+     "Welche Organisationen wurden 1934 verboten?",
+     "Was legte die Verfassung vom Mai 1934 fest?",
+     "Was geschah am 25. Juli 1934?",
+     "Wer folgte Dollfuß als Bundeskanzler?",
+     "Warum gibt es verschiedene Bezeichnungen für dieses Regime?"
+    ],
+    "test": [
+     "Wann trat die Mai-Verfassung in Kraft?",
+     "Wie hieß die einzige erlaubte politische Organisation?",
+     "Wer wurde 1934 bei einem NS-Putschversuch ermordet?",
+     "Wer regierte bis 1938 als Bundeskanzler?",
+     "Nenne eine Bezeichnung für das Regime 1934–1938."
+    ],
+    "steps": [
+     "Nenne die Verbote nach dem Februar 1934.",
+     "Beschreibe den Aufbau des Ständestaates.",
+     "Erkläre den Juliputsch 1934.",
+     "Vergleiche die Bezeichnungen und ihre Deutung.",
+     "Achtung: Das Regime bekämpfte die Nationalsozialisten, war aber selbst keine Demokratie – Gegner des NS-Regimes zu sein machte es nicht demokratisch."
+    ],
+    "answers": [
+     "Am 1. Mai 1934.",
+     "Vaterländische Front.",
+     "Engelbert Dollfuß.",
+     "Kurt Schuschnigg.",
+     "Austrofaschismus (auch Ständestaat oder Kanzlerdiktatur)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l07": {
+   "de": {
+    "title": "Die NS-Diktatur in Deutschland entsteht",
+    "theory": "Am 30. Jänner 1933 wurde Adolf Hitler, Führer der NSDAP, zum Reichskanzler ernannt. Nach dem Reichstagsbrand im Februar 1933 wurden Grundrechte außer Kraft gesetzt. Mit dem Ermächtigungsgesetz vom März 1933 durfte die Regierung Gesetze ohne Parlament erlassen. In der „Gleichschaltung“ wurden andere Parteien und Gewerkschaften verboten, Länder, Presse und Vereine unter NS-Kontrolle gestellt. Gegner kamen in Konzentrationslager. Die NS-Ideologie beruhte auf Rassismus, Antisemitismus, Führerkult und dem Ziel, „Lebensraum im Osten“ zu erobern.",
+    "sample": "Ein Sportverein muss 1933 seinen jüdischen Vorsitzenden absetzen und ein NSDAP-Mitglied an die Spitze stellen (eigenes Beispiel).",
+    "worked": "Gleichschaltung reichte bis in den Alltag: Nicht nur der Staat, auch Vereine, Schulen und Zeitungen wurden nationalsozialistisch ausgerichtet. Jüdische Menschen wurden von Anfang an ausgegrenzt.",
+    "exercises": [
+     "Wann wurde Hitler Reichskanzler?",
+     "Welche Folgen hatte der Reichstagsbrand?",
+     "Was erlaubte das Ermächtigungsgesetz?",
+     "Was bedeutet Gleichschaltung? Nenne drei Beispiele.",
+     "Nenne die Grundgedanken der NS-Ideologie."
+    ],
+    "test": [
+     "Wann wurde Hitler zum Reichskanzler ernannt?",
+     "Welches Gesetz entmachtete 1933 das Parlament?",
+     "Wie hieß die Partei Hitlers?",
+     "Wohin brachte man politische Gegner?",
+     "Welches Eroberungsziel hatte die NS-Ideologie?"
+    ],
+    "steps": [
+     "Beschreibe die Ernennung Hitlers.",
+     "Erkläre die Schritte zur Diktatur.",
+     "Erkläre die Gleichschaltung an Beispielen.",
+     "Fasse die Ideologie zusammen.",
+     "Achtung: Hitler wurde nicht direkt vom Volk gewählt – er wurde ernannt und beseitigte dann die Demokratie Schritt für Schritt."
+    ],
+    "answers": [
+     "Am 30. Jänner 1933.",
+     "Das Ermächtigungsgesetz.",
+     "NSDAP.",
+     "In Konzentrationslager.",
+     "„Lebensraum im Osten“."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l08": {
+   "de": {
+    "title": "„Anschluss“ 1938, Verfolgung und Vertreibung",
+    "theory": "Am 12. März 1938 marschierte die deutsche Wehrmacht in Österreich ein; am 15. März sprach Hitler auf dem Wiener Heldenplatz vor jubelnden Menschen. Sofort begannen Verhaftungen und Demütigungen: Jüdinnen und Juden mussten Gehsteige schrubben, ihre Geschäfte und Wohnungen wurden geraubt („arisiert“). Die „Volksabstimmung“ vom 10. April 1938 war nicht frei; Jüdinnen und Juden und politische Gegner durften nicht abstimmen. Mehr als 100.000 Menschen flüchteten aus Österreich, darunter Kinder mit Kindertransporten nach Großbritannien.",
+    "sample": "Ein zwölfjähriges Mädchen aus Wien verabschiedet sich am Westbahnhof von seinen Eltern und fährt allein mit einem Kindertransport nach England (eigenes Beispiel nach Zeitzeugenberichten).",
+    "worked": "Viele dieser Kinder sahen ihre Eltern nie wieder. Das Beispiel zeigt, dass der „Anschluss“ für einen Teil der Bevölkerung Jubel, für einen anderen sofortige Verfolgung bedeutete. Beide Seiten gehören zur österreichischen Geschichte.",
+    "exercises": [
+     "Was geschah am 12. und 15. März 1938?",
+     "Wie wurden Jüdinnen und Juden unmittelbar nach dem „Anschluss“ verfolgt?",
+     "Was bedeutet „Arisierung“?",
+     "Warum war die Abstimmung vom April 1938 nicht frei?",
+     "Was waren Kindertransporte?"
+    ],
+    "test": [
+     "Wann marschierte die Wehrmacht in Österreich ein?",
+     "Wo sprach Hitler am 15. März 1938?",
+     "Wann fand die „Volksabstimmung“ statt?",
+     "Wohin brachten Kindertransporte viele Kinder?",
+     "Wie viele Menschen flüchteten ungefähr aus Österreich?"
+    ],
+    "steps": [
+     "Erzähle die Ereignisse im März 1938.",
+     "Beschreibe die Verfolgung von Beginn an.",
+     "Erkläre, warum die Abstimmung keine freie Wahl war.",
+     "Beschreibe Flucht und Vertreibung.",
+     "Achtung: „Anschluss“ steht in Anführungszeichen, weil das Wort die gewaltsame Eingliederung beschönigt."
+    ],
+    "answers": [
+     "Am 12. März 1938.",
+     "Auf dem Heldenplatz in Wien.",
+     "Am 10. April 1938.",
+     "Nach Großbritannien.",
+     "Mehr als 100.000."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l09": {
+   "de": {
+    "title": "Alltag und Jugend in der NS-Diktatur",
+    "theory": "Das NS-Regime wollte alle Lebensbereiche erfassen. Kinder und Jugendliche mussten der Hitlerjugend (HJ) beziehungsweise dem Bund Deutscher Mädel (BDM) beitreten; dort wurden sie mit Lagern, Sport und Liedern für die Ideologie gewonnen. Propaganda verbreitete sich über Plakate, Filme und den billigen „Volksempfänger“. Wer zur „Volksgemeinschaft“ gehörte, erhielt Vorteile; wer ausgeschlossen war, wurde verfolgt. Denunziationen durch Nachbarn waren häufig. Das Hören ausländischer Radiosender war verboten.",
+    "sample": "Ein Bub erzählt nach dem Krieg, wie aufregend er die Zeltlager der HJ fand – und wie er erst später verstand, wofür er erzogen wurde (eigenes Beispiel nach Zeitzeugenberichten).",
+    "worked": "Zeitzeugenberichte zeigen, dass das Regime auch mit Gemeinschaftserlebnissen lockte. Man muss solche Erinnerungen ernst nehmen, aber kritisch einordnen: Begeisterung und Verbrechen standen nebeneinander, und die Erinnerung ist oft durch spätere Erfahrungen gefärbt.",
+    "exercises": [
+     "Wie versuchte das Regime, Jugendliche zu gewinnen?",
+     "Welche Medien nutzte die NS-Propaganda?",
+     "Was bedeutete „Volksgemeinschaft“ für Dazugehörige und Ausgeschlossene?",
+     "Warum war Denunziation gefährlich?",
+     "Worauf musst du bei Zeitzeugenberichten achten?"
+    ],
+    "test": [
+     "Wie hieß die NS-Organisation für Buben?",
+     "Wie hieß die NS-Organisation für Mädchen?",
+     "Welches billige Radiogerät diente der Propaganda?",
+     "Was war verboten zu hören?",
+     "Was nennt man das Anzeigen von Nachbarn bei Behörden?"
+    ],
+    "steps": [
+     "Beschreibe die Jugendorganisationen.",
+     "Erkläre die Mittel der Propaganda.",
+     "Zeige Einschluss und Ausschluss in der Volksgemeinschaft.",
+     "Beurteile Zeitzeugenberichte kritisch.",
+     "Achtung: Begeisterte Erinnerungen an Lager und Gemeinschaft verharmlosen nicht automatisch – sie zeigen, wie gut die Verführung funktionierte."
+    ],
+    "answers": [
+     "Hitlerjugend (HJ).",
+     "Bund Deutscher Mädel (BDM).",
+     "Der Volksempfänger.",
+     "Ausländische Radiosender.",
+     "Denunziation."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l10": {
+   "de": {
+    "title": "Rassismus und Antisemitismus: von der Ausgrenzung zum Pogrom",
+    "theory": "Antisemitismus ist Hass auf Jüdinnen und Juden. Die Nationalsozialisten verbanden ihn mit einem pseudowissenschaftlichen Rassismus, der Menschen in „wertvolle“ und „minderwertige Rassen“ einteilte. Die Nürnberger Gesetze von 1935 nahmen Jüdinnen und Juden die Bürgerrechte und verboten Ehen mit „Ariern“. Im Novemberpogrom am 9./10. November 1938 wurden Synagogen in Brand gesteckt, Geschäfte zerstört und tausende Menschen verhaftet; in Wien wurden fast alle Synagogen und Bethäuser verwüstet.",
+    "sample": "Auf einem Foto von 1938 stehen Schaulustige vor einem zerstörten jüdischen Geschäft; einige lachen, andere schauen weg (Beschreibung eines Fototyps).",
+    "worked": "Das Foto zeigt nicht nur Täter, sondern auch Zuschauer. Die Verfolgung geschah öffentlich, vor aller Augen. Daraus ergibt sich die Frage, welche Handlungsspielräume die Menschen damals hatten.",
+    "exercises": [
+     "Was versteht man unter Antisemitismus?",
+     "Wie begründeten die Nationalsozialisten ihren Rassismus?",
+     "Was bestimmten die Nürnberger Gesetze?",
+     "Was geschah im Novemberpogrom 1938?",
+     "Welche Rolle spielten Zuschauerinnen und Zuschauer?"
+    ],
+    "test": [
+     "In welchem Jahr wurden die Nürnberger Gesetze erlassen?",
+     "An welchen Tagen fand der Novemberpogrom statt?",
+     "Was wurde im Novemberpogrom in Brand gesteckt?",
+     "Wie nennt man Hass auf Jüdinnen und Juden?",
+     "Was nahmen die Nürnberger Gesetze den Jüdinnen und Juden?"
+    ],
+    "steps": [
+     "Erkläre die Begriffe Antisemitismus und Rassismus.",
+     "Beschreibe die Nürnberger Gesetze.",
+     "Erzähle die Ereignisse des Novemberpogroms.",
+     "Frage nach Tätern, Zuschauern und Opfern.",
+     "Achtung: Der Begriff „Reichskristallnacht“ verharmlost die Gewalt; man spricht heute vom Novemberpogrom."
+    ],
+    "answers": [
+     "1935.",
+     "Am 9. und 10. November 1938.",
+     "Synagogen.",
+     "Antisemitismus.",
+     "Die Bürgerrechte."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l11": {
+   "de": {
+    "title": "Holocaust und Shoah: der Völkermord an den Jüdinnen und Juden",
+    "theory": "Ab 1939 wurden Jüdinnen und Juden in Ghettos gesperrt, ab 1941 erschossen mobile Einsatzgruppen hinter der Front im Osten hunderttausende Menschen. Auf der Wannseekonferenz am 20. Jänner 1942 koordinierten NS-Behörden die Deportation und Ermordung aller europäischen Jüdinnen und Juden. In Vernichtungslagern wie Auschwitz-Birkenau wurden Menschen in Gaskammern ermordet. Insgesamt wurden rund sechs Millionen Jüdinnen und Juden ermordet, aus Österreich rund 65.000. Im KZ Mauthausen in Oberösterreich starben Häftlinge aus ganz Europa an Zwangsarbeit, Hunger und Mord.",
+    "sample": "Ein Koffer im Museum Auschwitz trägt in weißer Schrift Namen und Wohnort einer Wiener Familie (Beschreibung eines Ausstellungsstücks).",
+    "worked": "Hinter der unvorstellbaren Zahl von sechs Millionen stehen einzelne Menschen mit Namen und Geschichten. Gedenkstätten zeigen deshalb persönliche Gegenstände. „Holocaust“ (griechisch: Brandopfer) und „Shoah“ (hebräisch: Katastrophe) bezeichnen denselben Völkermord.",
+    "exercises": [
+     "Beschreibe die Stufen der Verfolgung ab 1939.",
+     "Was wurde auf der Wannseekonferenz beschlossen?",
+     "Was waren Vernichtungslager?",
+     "Wie viele Jüdinnen und Juden wurden ermordet, wie viele aus Österreich?",
+     "Warum zeigen Gedenkstätten persönliche Gegenstände?"
+    ],
+    "test": [
+     "Wann fand die Wannseekonferenz statt?",
+     "Nenne das größte Vernichtungslager.",
+     "Wo lag das größte Konzentrationslager auf österreichischem Boden?",
+     "Was bedeutet das Wort „Shoah“?",
+     "Wie viele Jüdinnen und Juden wurden insgesamt ermordet?"
+    ],
+    "steps": [
+     "Ordne die Stufen chronologisch: Ghetto, Erschießungen, Vernichtungslager.",
+     "Erkläre die Rolle der Wannseekonferenz.",
+     "Nenne Orte und Zahlen.",
+     "Verbinde Zahlen mit Einzelschicksalen.",
+     "Achtung: Die Wannseekonferenz hat den Völkermord nicht begonnen – die Massenmorde liefen bereits; dort wurde er organisatorisch koordiniert."
+    ],
+    "answers": [
+     "Am 20. Jänner 1942.",
+     "Auschwitz-Birkenau.",
+     "In Mauthausen (Oberösterreich).",
+     "Katastrophe.",
+     "Rund sechs Millionen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l12": {
+   "de": {
+    "title": "Romnja und Roma im Holocaust",
+    "theory": "Auch Roma und Sinti wurden aus rassistischen Gründen verfolgt und ermordet. Im Burgenland lebten vor 1938 viele Roma-Familien. Sie wurden registriert, aus Schulen und Berufen ausgeschlossen und ab 1940 im Lager Lackenbach interniert. Von dort und anderen Orten wurden sie in das Ghetto Litzmannstadt (Łódź) und nach Auschwitz-Birkenau deportiert. Die große Mehrheit der österreichischen Roma und Sinti überlebte die NS-Zeit nicht. Der Völkermord wird auf Romanes Porajmos genannt. Die Überlebenden wurden lange nicht als Opfer anerkannt.",
+    "sample": "Eine Gedenktafel in Lackenbach erinnert an das ehemalige Lager; Schülerinnen legen dort Blumen nieder (eigenes Beispiel).",
+    "worked": "Lange Zeit sprach man in Österreich kaum über diese Opfergruppe. Erst Roma-Vereine und Überlebende wie Ceija Stojka, die ihre Erinnerungen aufschrieb und malte, machten den Völkermord bekannt. Seit 1993 sind die Roma in Österreich als Volksgruppe anerkannt.",
+    "exercises": [
+     "Warum wurden Roma und Sinti verfolgt?",
+     "Was geschah im Lager Lackenbach?",
+     "Wohin wurden österreichische Roma deportiert?",
+     "Warum wurden die Überlebenden lange nicht anerkannt?",
+     "Welche Rolle spielte Ceija Stojka für die Erinnerung?"
+    ],
+    "test": [
+     "In welchem Bundesland lebten viele österreichische Roma?",
+     "Wie hieß das Lager im Burgenland?",
+     "Wie nennt man den Völkermord auf Romanes?",
+     "Welche Überlebende malte und schrieb über ihre Erinnerungen?",
+     "Seit wann sind die Roma in Österreich als Volksgruppe anerkannt?"
+    ],
+    "steps": [
+     "Erkläre die rassistische Begründung.",
+     "Beschreibe die Stufen von Ausgrenzung bis Deportation.",
+     "Nenne die Orte Lackenbach, Łódź und Auschwitz.",
+     "Beschreibe den späten Weg zur Anerkennung.",
+     "Achtung: Die Roma waren keine „Nebenopfer“ – sie wurden wie die Jüdinnen und Juden als ganze Gruppe zur Vernichtung bestimmt."
+    ],
+    "answers": [
+     "Im Burgenland.",
+     "Lackenbach.",
+     "Porajmos.",
+     "Ceija Stojka.",
+     "Seit 1993."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l13": {
+   "de": {
+    "title": "NS-„Euthanasie“ und Widerstand",
+    "theory": "Menschen mit Behinderungen oder psychischen Erkrankungen galten den Nationalsozialisten als „lebensunwert“. Im Schloss Hartheim bei Linz wurden zehntausende Menschen vergast. In der Wiener Kinderklinik „Am Spiegelgrund“ wurden fast 800 Kinder und Jugendliche getötet. Gegen das Regime leisteten Menschen Widerstand: Kommunisten, Sozialisten, Katholiken und Monarchisten, Partisanen unter den Kärntner Slowenen, Einzelne wie der Bauer Franz Jägerstätter, der den Kriegsdienst verweigerte und 1943 hingerichtet wurde, oder in Deutschland die Geschwister Scholl.",
+    "sample": "Eine Krankenschwester versteckt 1941 eine Patientin vor dem Abtransport nach Hartheim in einem Wäscheraum (eigenes Beispiel).",
+    "worked": "Widerstand hatte viele Formen: Flugblätter, Sabotage, Verstecken von Verfolgten, Verweigerung oder bewaffneter Kampf. Jede Form war lebensgefährlich. Das Beispiel zeigt, dass auch kleine Handlungen Leben retten konnten.",
+    "exercises": [
+     "Wen bezeichneten die Nationalsozialisten als „lebensunwert“?",
+     "Was geschah in Hartheim und am Spiegelgrund?",
+     "Welche Gruppen leisteten Widerstand?",
+     "Warum wurde Franz Jägerstätter hingerichtet?",
+     "Nenne vier Formen von Widerstand."
+    ],
+    "test": [
+     "Wo lag eine Tötungsanstalt bei Linz?",
+     "Wie hieß die Wiener Kinderklinik, in der Kinder getötet wurden?",
+     "Welcher österreichische Bauer verweigerte den Kriegsdienst?",
+     "Wann wurde Jägerstätter hingerichtet?",
+     "Welche Geschwister gehörten zur Weißen Rose?"
+    ],
+    "steps": [
+     "Erkläre die NS-Ideologie vom „lebensunwerten Leben“.",
+     "Beschreibe Hartheim und Spiegelgrund.",
+     "Nenne Gruppen und Personen des Widerstands.",
+     "Unterscheide Formen des Widerstands.",
+     "Achtung: „Euthanasie“ heißt eigentlich „schöner Tod“ – das Wort verschleiert Mord und steht daher in Anführungszeichen."
+    ],
+    "answers": [
+     "Im Schloss Hartheim.",
+     "Am Spiegelgrund.",
+     "Franz Jägerstätter.",
+     "1943.",
+     "Sophie und Hans Scholl."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l14": {
+   "de": {
+    "title": "Täter, Mitläufer, Zuschauer: Handlungsspielräume",
+    "theory": "An den NS-Verbrechen waren viele beteiligt: Befehlshaber und SS-Wachen, aber auch Beamte, Eisenbahner, Ärzte und Firmen, die Zwangsarbeiter einsetzten. Unter den Tätern waren überdurchschnittlich viele Österreicher, etwa Adolf Eichmann, der die Deportationen organisierte. Mitläufer profitierten oder schauten weg, zum Beispiel beim Kauf „arisierter“ Wohnungen. Historikerinnen und Historiker fragen nach Handlungsspielräumen: Was konnte jemand tun oder unterlassen, ohne selbst in Lebensgefahr zu geraten?",
+    "sample": "Ein Beamter des Finanzamts erhält 1938 den Auftrag, das Vermögen einer jüdischen Familie zu schätzen; er könnte sich krankmelden, die Arbeit verzögern oder sie genau erledigen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Verbrechen arbeitsteilig organisiert waren. Viele Einzelne trugen mit kleinen Schritten bei. Die Frage nach Handlungsspielräumen verurteilt nicht vorschnell, nimmt aber ernst, dass Menschen Entscheidungen trafen.",
+    "exercises": [
+     "Welche Berufsgruppen waren an NS-Verbrechen beteiligt?",
+     "Welche Rolle spielte Adolf Eichmann?",
+     "Wie unterscheiden sich Täter, Mitläufer und Zuschauer?",
+     "Was bedeutet Handlungsspielraum in der NS-Zeit?",
+     "Welche Möglichkeiten hatte der Beamte im Beispiel?"
+    ],
+    "test": [
+     "Wer organisierte die Deportationen der Jüdinnen und Juden?",
+     "Wie nennt man Menschen, die mitmachten, ohne selbst zu morden?",
+     "Welche Firmen profitierten von NS-Verbrechen?",
+     "Welcher Begriff beschreibt die Wahlmöglichkeiten eines Menschen?",
+     "Was kauften manche billig von Verfolgten?"
+    ],
+    "steps": [
+     "Nenne beteiligte Gruppen.",
+     "Unterscheide Täter, Mitläufer und Zuschauer.",
+     "Erkläre die Arbeitsteilung der Verbrechen.",
+     "Prüfe Handlungsspielräume an einem Beispiel.",
+     "Achtung: Die Ausrede „nur Befehle befolgt“ übersieht, dass Beteiligte oft Spielräume hatten, die sie nicht nutzten."
+    ],
+    "answers": [
+     "Adolf Eichmann.",
+     "Mitläufer.",
+     "Firmen, die Zwangsarbeiter einsetzten.",
+     "Handlungsspielraum.",
+     "„Arisierte“ Wohnungen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l15": {
+   "de": {
+    "title": "Der Zweite Weltkrieg: Beginn, Verlauf und globaler Krieg",
+    "theory": "Nach dem Hitler-Stalin-Pakt überfiel Deutschland am 1. September 1939 Polen; damit begann der Zweite Weltkrieg. 1941 griff Deutschland die Sowjetunion an, Japan griff im Dezember 1941 den US-Stützpunkt Pearl Harbor an – der Krieg wurde global. Nach der Niederlage bei Stalingrad Anfang 1943 wendete sich das Kriegsglück. Am 8. Mai 1945 kapitulierte Deutschland; nach den Atombomben auf Hiroshima und Nagasaki im August 1945 auch Japan. Schätzungen zufolge starben über 60 Millionen Menschen, darunter mehr Zivilisten als Soldaten.",
+    "sample": "Ein Brief eines Wehrmachtssoldaten von 1941 schildert den „schnellen Vormarsch“ im Osten, verschweigt aber die Erschießungen in den Dörfern (Beschreibung eines Quellentyps).",
+    "worked": "Feldpostbriefe sind wertvolle Quellen, aber sie wurden zensiert und von Menschen geschrieben, die ihre Familie schonen oder sich selbst rechtfertigen wollten. Was eine Quelle verschweigt, ist oft so wichtig wie das, was sie sagt.",
+    "exercises": [
+     "Wie begann der Zweite Weltkrieg?",
+     "Warum wurde der Krieg 1941 zum Weltkrieg?",
+     "Welche Bedeutung hatte Stalingrad?",
+     "Wie endete der Krieg in Europa und in Asien?",
+     "Worauf musst du bei Feldpostbriefen als Quelle achten?"
+    ],
+    "test": [
+     "Wann überfiel Deutschland Polen?",
+     "Welchen US-Stützpunkt griff Japan 1941 an?",
+     "Wann kapitulierte Deutschland?",
+     "Auf welche Städte fielen 1945 Atombomben?",
+     "Wie viele Menschen starben nach Schätzungen im Zweiten Weltkrieg?"
+    ],
+    "steps": [
+     "Nenne Vorgeschichte und Kriegsbeginn.",
+     "Beschreibe die Ausweitung zum globalen Krieg.",
+     "Erkläre die Wende ab 1943.",
+     "Beschreibe das Kriegsende 1945.",
+     "Achtung: Der Krieg in Europa endete im Mai 1945, der Zweite Weltkrieg insgesamt erst mit Japans Kapitulation im September 1945."
+    ],
+    "answers": [
+     "Am 1. September 1939.",
+     "Pearl Harbor.",
+     "Am 8. Mai 1945.",
+     "Hiroshima und Nagasaki.",
+     "Über 60 Millionen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l16": {
+   "de": {
+    "title": "Weitere Genozide und die Völkermordkonvention",
+    "theory": "Der Jurist Raphael Lemkin prägte das Wort „Genozid“ für die gezielte Vernichtung einer nationalen, ethnischen, religiösen oder „rassischen“ Gruppe. 1948 beschlossen die Vereinten Nationen die Völkermordkonvention. Es gab weitere Genozide: an den Armenierinnen und Armeniern im Osmanischen Reich 1915/16, in Ruanda 1994, als in etwa hundert Tagen Hunderttausende Tutsi ermordet wurden, und in Srebrenica (Bosnien), wo im Juli 1995 rund 8.000 bosniakische Männer und Buben getötet wurden. Internationale Strafgerichte verurteilten später Verantwortliche.",
+    "sample": "Bei einem Gedenktag hält eine Schülerin ein Schild mit dem Datum des 11. Juli 1995 und dem Wort „Srebrenica“ (eigenes Beispiel).",
+    "worked": "Genozide geschahen auch nach 1945, obwohl die Welt „Nie wieder!“ versprochen hatte. Die Konvention verpflichtet Staaten, Völkermord zu verhindern und zu bestrafen. Vergleichen heißt nicht gleichsetzen: Jeder Genozid hat eigene Ursachen und Abläufe.",
+    "exercises": [
+     "Wer prägte den Begriff Genozid und was bedeutet er?",
+     "Was regelt die Völkermordkonvention?",
+     "Beschreibe den Genozid an den Armeniern.",
+     "Was geschah 1994 in Ruanda und 1995 in Srebrenica?",
+     "Warum heißt Vergleichen nicht Gleichsetzen?"
+    ],
+    "test": [
+     "Wann beschlossen die Vereinten Nationen die Völkermordkonvention?",
+     "In welchem Reich wurden 1915/16 Armenier ermordet?",
+     "In welchem Land geschah 1994 ein Genozid an den Tutsi?",
+     "Wo wurden im Juli 1995 rund 8.000 Bosniaken getötet?",
+     "Wer prägte das Wort Genozid?"
+    ],
+    "steps": [
+     "Erkläre den Begriff Genozid.",
+     "Beschreibe die Konvention von 1948.",
+     "Nenne Beispiele mit Ort und Zeit.",
+     "Vergleiche Ursachen, ohne gleichzusetzen.",
+     "Achtung: Nicht jedes Massaker ist rechtlich ein Genozid – entscheidend ist die Absicht, eine Gruppe als solche zu vernichten."
+    ],
+    "answers": [
+     "1948.",
+     "Im Osmanischen Reich.",
+     "In Ruanda.",
+     "In Srebrenica.",
+     "Raphael Lemkin."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l17": {
+   "de": {
+    "title": "Neuanfang 1945: Unabhängigkeitserklärung und Besatzung",
+    "theory": "Am 27. April 1945 erklärten SPÖ, ÖVP und KPÖ in Wien die Unabhängigkeit Österreichs; Karl Renner wurde Chef einer provisorischen Regierung. Die Alliierten hatten schon in der Moskauer Deklaration 1943 die Wiederherstellung Österreichs angekündigt. Das Land wurde in vier Besatzungszonen geteilt (USA, Sowjetunion, Großbritannien, Frankreich), Wien in vier Sektoren mit einer gemeinsam verwalteten Inneren Stadt. Im November 1945 fand die erste freie Wahl statt. Hunger, zerstörte Häuser und Hunderttausende Flüchtlinge und „Displaced Persons“ prägten die ersten Jahre.",
+    "sample": "Auf einem Foto patrouillieren vier Militärpolizisten aus vier Ländern gemeinsam in einem Jeep durch die Wiener Innenstadt (Beschreibung eines bekannten Bildmotivs).",
+    "worked": "Die „Vier im Jeep“ wurden zum Symbol der Besatzungszeit: Die Alliierten arbeiteten zusammen, misstrauten einander aber im beginnenden Kalten Krieg. Für Österreich bedeutete das zehn Jahre ohne volle Souveränität.",
+    "exercises": [
+     "Was geschah am 27. April 1945?",
+     "Was hatte die Moskauer Deklaration 1943 angekündigt?",
+     "Welche Mächte besetzten Österreich und wie war Wien geteilt?",
+     "Welche Probleme prägten die Nachkriegsjahre?",
+     "Wofür stehen die „Vier im Jeep“?"
+    ],
+    "test": [
+     "An welchem Tag wurde 1945 die Unabhängigkeit erklärt?",
+     "Wer leitete die provisorische Regierung?",
+     "In wie viele Zonen wurde Österreich geteilt?",
+     "Welcher Wiener Bezirk wurde gemeinsam verwaltet?",
+     "Wann fand die erste freie Wahl nach dem Krieg statt?"
+    ],
+    "steps": [
+     "Beschreibe die Unabhängigkeitserklärung.",
+     "Erkläre die Besatzungszonen.",
+     "Schildere die Lage der Bevölkerung.",
+     "Deute das Symbol der „Vier im Jeep“.",
+     "Achtung: 1945 war Österreich wieder ein Staat, aber noch nicht frei von Besatzung – das kam erst 1955."
+    ],
+    "answers": [
+     "Am 27. April 1945.",
+     "Karl Renner.",
+     "In vier Zonen.",
+     "Die Innere Stadt (1. Bezirk).",
+     "Im November 1945."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l18": {
+   "de": {
+    "title": "„Österreich ist frei!“ Staatsvertrag und Neutralität 1955",
+    "theory": "Nach zehn Jahren Verhandlungen unterzeichneten die vier Außenminister und Leopold Figl am 15. Mai 1955 im Schloss Belvedere den Österreichischen Staatsvertrag. Er stellte Österreich als souveränen, demokratischen Staat wieder her und verbot erneut einen Anschluss an Deutschland. Die Sowjetunion stimmte zu, nachdem Österreich zugesagt hatte, neutral zu bleiben. Am 26. Oktober 1955 beschloss der Nationalrat das Neutralitätsgesetz; dieser Tag ist seit 1965 Nationalfeiertag. Im Dezember 1955 wurde Österreich Mitglied der Vereinten Nationen.",
+    "sample": "Eine Karikatur von 1955 zeigt Österreicher, die bei den Verhandlungen in Moskau singen, und Russen, die vor Rührung weinen (Beschreibung eines Karikaturtyps).",
+    "worked": "Die Karikatur macht sich über die Legende lustig, Charme und Wein hätten den Staatsvertrag gebracht. Tatsächlich entschieden Interessen: Die Sowjetunion wollte ein neutrales Österreich zwischen den Blöcken. Karikaturen kommentieren und übertreiben – sie sind keine neutralen Berichte.",
+    "exercises": [
+     "Was regelte der Staatsvertrag?",
+     "Warum stimmte die Sowjetunion 1955 zu?",
+     "Was bedeutet Neutralität für Österreich?",
+     "Warum ist der 26. Oktober Nationalfeiertag?",
+     "Welche Legende verspottet die beschriebene Karikatur?"
+    ],
+    "test": [
+     "Wann wurde der Staatsvertrag unterzeichnet?",
+     "In welchem Schloss wurde er unterzeichnet?",
+     "Wer war österreichischer Außenminister?",
+     "Wann beschloss der Nationalrat die Neutralität?",
+     "Wann wurde Österreich Mitglied der Vereinten Nationen?"
+    ],
+    "steps": [
+     "Nenne die Ausgangslage nach zehn Jahren Besatzung.",
+     "Erkläre den Inhalt des Staatsvertrags.",
+     "Verbinde Staatsvertrag und Neutralität.",
+     "Unterscheide Legende und Interessen.",
+     "Achtung: Die Neutralität steht nicht im Staatsvertrag, sondern in einem eigenen Verfassungsgesetz vom 26. Oktober 1955."
+    ],
+    "answers": [
+     "Am 15. Mai 1955.",
+     "Im Schloss Belvedere.",
+     "Leopold Figl.",
+     "Am 26. Oktober 1955.",
+     "Im Dezember 1955."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l19": {
+   "de": {
+    "title": "Politik und Parteien: Große Koalition, Sozialpartnerschaft, Kreisky",
+    "theory": "Die Erfahrung des Bürgerkriegs von 1934 führte nach 1945 zur Zusammenarbeit: ÖVP und SPÖ regierten bis 1966 in einer Großen Koalition. Die Sozialpartnerschaft – Gewerkschaften, Arbeiterkammer, Wirtschaftskammer und Landwirtschaftskammer – handelte Löhne und Preise aus, statt zu streiken. 1966 folgte eine ÖVP-Alleinregierung unter Josef Klaus, 1970 bis 1983 regierte die SPÖ unter Bruno Kreisky allein und modernisierte Schule, Familienrecht und Strafrecht. 1986 zogen die Grünen in den Nationalrat ein; die FPÖ wurde stärker.",
+    "sample": "In einer Statistik der Streikminuten pro Beschäftigtem liegt Österreich in den 1970er-Jahren weit hinter Italien und Großbritannien (Beschreibung einer Statistik).",
+    "worked": "Die Statistik spiegelt die Sozialpartnerschaft: Konflikte wurden am Verhandlungstisch gelöst. Kritiker meinten, so werde zu viel hinter verschlossenen Türen entschieden. Aus der Konfliktdemokratie der Ersten Republik wurde eine Konsensdemokratie.",
+    "exercises": [
+     "Warum arbeiteten ÖVP und SPÖ nach 1945 zusammen?",
+     "Wer gehört zur Sozialpartnerschaft und was tut sie?",
+     "Welche Reformen setzte die Regierung Kreisky?",
+     "Wie veränderte sich das Parteienspektrum ab 1986?",
+     "Vergleiche Erste und Zweite Republik: Konflikt- und Konsensdemokratie."
+    ],
+    "test": [
+     "Bis wann regierte die erste Große Koalition?",
+     "Wer war von 1970 bis 1983 Bundeskanzler?",
+     "Welche Partei zog 1986 neu in den Nationalrat ein?",
+     "Wer führte 1966 eine ÖVP-Alleinregierung?",
+     "Wie heißt die Zusammenarbeit der Kammern und Gewerkschaften?"
+    ],
+    "steps": [
+     "Erkläre die Lehre aus 1934.",
+     "Beschreibe Große Koalition und Sozialpartnerschaft.",
+     "Nenne Alleinregierungen und ihre Reformen.",
+     "Beschreibe neue Parteien.",
+     "Achtung: Sozialpartnerschaft ist kein Gesetz und keine Regierung, sondern freiwillige Zusammenarbeit der Interessenverbände."
+    ],
+    "answers": [
+     "Bis 1966.",
+     "Bruno Kreisky.",
+     "Die Grünen.",
+     "Josef Klaus.",
+     "Sozialpartnerschaft."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l20": {
+   "de": {
+    "title": "Der Wohlfahrtsstaat entsteht",
+    "theory": "Nach 1945 baute Österreich einen Wohlfahrtsstaat auf: Das Allgemeine Sozialversicherungsgesetz (ASVG, in Kraft ab 1956) sicherte Arbeitnehmerinnen und Arbeitnehmer bei Krankheit, Unfall und im Alter ab. Später kamen Familienbeihilfe, die Schülerfreifahrt (1971) und die Gratisschulbücher (ab 1972) hinzu. Der Staat verteilt über Steuern und Beiträge um, damit Armut verringert und Bildung für alle möglich wird. Trotzdem bestehen Ungleichheiten weiter, etwa zwischen Frauen und Männern beim Einkommen.",
+    "sample": "Eine Schülerin rechnet nach: Ohne Schulbuchaktion müsste ihre Familie für alle Bücher eines Schuljahres selbst bezahlen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie Sozialpolitik im Alltag wirkt, ohne dass man es merkt. Wohlfahrtsstaat bedeutet: Die Gemeinschaft trägt Risiken mit, die Einzelne überfordern würden. Wie viel umverteilt werden soll, ist bis heute politisch umstritten.",
+    "exercises": [
+     "Was regelt das ASVG?",
+     "Nenne drei Leistungen für Familien und Schülerinnen und Schüler.",
+     "Wie finanziert der Staat den Wohlfahrtsstaat?",
+     "Welche Ungleichheiten bestehen weiter?",
+     "Warum ist das Ausmaß der Umverteilung politisch umstritten?"
+    ],
+    "test": [
+     "Seit wann gilt das ASVG?",
+     "Seit wann gibt es die Schülerfreifahrt?",
+     "Ab wann gibt es Gratisschulbücher?",
+     "Wogegen sichert die Sozialversicherung ab?",
+     "Wie heißt ein Staat, der Risiken gemeinsam absichert?"
+    ],
+    "steps": [
+     "Nenne die Grundidee des Wohlfahrtsstaates.",
+     "Beschreibe wichtige Gesetze und Leistungen.",
+     "Erkläre die Umverteilung.",
+     "Zeige bestehende Ungleichheiten.",
+     "Achtung: Sozialleistungen sind keine Geschenke des Staates – sie werden aus Steuern und Beiträgen der Bevölkerung bezahlt."
+    ],
+    "answers": [
+     "Seit 1956.",
+     "Seit 1971.",
+     "Ab 1972.",
+     "Krankheit, Unfall und Alter.",
+     "Wohlfahrtsstaat (Sozialstaat)."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l21": {
+   "de": {
+    "title": "Neue Wertehaltungen: Zwentendorf und Hainburg",
+    "theory": "Ab den 1970er-Jahren wurden Umwelt und Mitbestimmung wichtiger. Das fertig gebaute Atomkraftwerk Zwentendorf ging nie in Betrieb: Bei der Volksabstimmung am 5. November 1978 stimmte eine knappe Mehrheit dagegen; danach verbot ein Gesetz die Nutzung der Atomkraft. Im Dezember 1984 besetzten tausende Menschen die Stopfenreuther Au bei Hainburg, um ein Donaukraftwerk zu verhindern. Die Regierung gab nach; 1996 wurde der Nationalpark Donau-Auen gegründet. Aus diesen Bewegungen gingen die Grünen hervor.",
+    "sample": "Junge Menschen sitzen 1984 bei Minusgraden in Zelten in der Au; Polizisten räumen einen Teil des Geländes (Beschreibung von Pressefotos).",
+    "worked": "Die Au-Besetzung zeigt neue Formen politischer Beteiligung: nicht nur Wahlen, sondern ziviler Ungehorsam und Bürgerinitiativen. Umweltschutz wurde ein politisches Thema, das bis zur heutigen Klimapolitik reicht.",
+    "exercises": [
+     "Warum ging Zwentendorf nie in Betrieb?",
+     "Was geschah im Dezember 1984 bei Hainburg?",
+     "Welche Folgen hatte die Au-Besetzung?",
+     "Welche Partei ging aus der Umweltbewegung hervor?",
+     "Welche neuen Formen politischer Beteiligung zeigen diese Ereignisse?"
+    ],
+    "test": [
+     "Wann fand die Volksabstimmung über Zwentendorf statt?",
+     "Was war Zwentendorf?",
+     "Welche Au wurde 1984 besetzt?",
+     "Wann wurde der Nationalpark Donau-Auen gegründet?",
+     "Wie ging die Zwentendorf-Abstimmung aus?"
+    ],
+    "steps": [
+     "Nenne den Wertewandel ab den 1970er-Jahren.",
+     "Beschreibe die Volksabstimmung 1978.",
+     "Erzähle die Ereignisse in Hainburg.",
+     "Erkläre die Folgen bis heute.",
+     "Achtung: Die Zwentendorf-Abstimmung ging sehr knapp aus – sie war kein klarer Erdrutschsieg der Atomgegner."
+    ],
+    "answers": [
+     "Am 5. November 1978.",
+     "Ein Atomkraftwerk.",
+     "Die Stopfenreuther Au bei Hainburg.",
+     "1996.",
+     "Knapp mit Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l22": {
+   "de": {
+    "title": "Gastarbeit, Migration und Klimaprotest",
+    "theory": "Weil in der Wirtschaft Arbeitskräfte fehlten, schloss Österreich Anwerbeabkommen mit der Türkei (1964) und Jugoslawien (1966). Die „Gastarbeiterinnen und Gastarbeiter“ sollten nur wenige Jahre bleiben; viele holten aber ihre Familien nach und wurden Teil der Gesellschaft. Später kamen Flüchtlinge aus den Jugoslawienkriegen, aus Syrien und Afghanistan und 2022 aus der Ukraine. Seit 2019 demonstrieren Jugendliche bei „Fridays for Future“ für Klimaschutz und verbinden ihn mit Gerechtigkeitsfragen.",
+    "sample": "Ein Großvater erzählt, dass er 1970 mit einem Koffer aus Anatolien nach Wien kam und dachte, er bleibe zwei Jahre (eigenes Beispiel).",
+    "worked": "Die Geschichte zeigt, dass Migration oft anders verläuft als geplant. Aus „Gästen“ wurden Nachbarinnen und Nachbarn. Fragen nach Integration, Rechten und Zugehörigkeit stellen sich deshalb nicht nur für Neuankommende, sondern für die ganze Gesellschaft.",
+    "exercises": [
+     "Warum schloss Österreich Anwerbeabkommen?",
+     "Warum blieben viele Gastarbeiterinnen und Gastarbeiter?",
+     "Nenne drei Fluchtbewegungen nach Österreich seit 1990.",
+     "Wofür setzt sich „Fridays for Future“ ein?",
+     "Warum ist der Begriff „Gastarbeiter“ problematisch?"
+    ],
+    "test": [
+     "Wann wurde das Anwerbeabkommen mit der Türkei geschlossen?",
+     "Wann folgte das Abkommen mit Jugoslawien?",
+     "Seit wann gibt es „Fridays for Future“-Demonstrationen?",
+     "Woher kamen 2022 viele Geflüchtete?",
+     "Wen holten viele Gastarbeiter später nach?"
+    ],
+    "steps": [
+     "Erkläre den Arbeitskräftemangel.",
+     "Beschreibe die Anwerbeabkommen.",
+     "Zeige, wie aus Gästen Einwohner wurden.",
+     "Verbinde mit heutigen Migrations- und Klimafragen.",
+     "Achtung: „Gastarbeiter“ klingt nach kurzem Besuch – viele blieben dauerhaft und prägten Österreich mit."
+    ],
+    "answers": [
+     "1964.",
+     "1966.",
+     "Seit 2019.",
+     "Aus der Ukraine.",
+     "Ihre Familien."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l23": {
+   "de": {
+    "title": "Der Opfermythos und seine Überwindung",
+    "theory": "Nach 1945 sah sich Österreich lange als „erstes Opfer“ des Nationalsozialismus und berief sich auf die Moskauer Deklaration. Die Mitverantwortung vieler Österreicherinnen und Österreicher an NS-Verbrechen wurde verdrängt. Die Debatte um die Kriegsvergangenheit von Präsidentschaftskandidat Kurt Waldheim 1986 brachte eine Wende. 1991 bekannte Bundeskanzler Franz Vranitzky im Nationalrat die Mitverantwortung von Österreichern an den Verbrechen. 1995 wurde der Nationalfonds für Opfer des Nationalsozialismus gegründet.",
+    "sample": "Zwei Aussagen stehen nebeneinander: „Österreich war das erste Opfer Hitlers“ und „Viele Österreicher waren Täter“ (Beschreibung zweier Positionen).",
+    "worked": "Beide Aussagen enthalten Wahres: Österreich verlor 1938 als Staat seine Unabhängigkeit, und gleichzeitig beteiligten sich viele Österreicher begeistert an Verfolgung und Krieg. Der Opfermythos betonte nur die erste Seite. Erinnerungskultur verändert sich, wenn neue Fragen gestellt werden.",
+    "exercises": [
+     "Was versteht man unter dem Opfermythos?",
+     "Worauf berief man sich dabei?",
+     "Welche Rolle spielte die Waldheim-Debatte?",
+     "Was erklärte Franz Vranitzky 1991?",
+     "Warum enthalten beide Aussagen im Beispiel etwas Wahres?"
+    ],
+    "test": [
+     "Wann fand die Waldheim-Debatte statt?",
+     "Welcher Bundeskanzler bekannte 1991 die Mitverantwortung?",
+     "Wann wurde der Nationalfonds gegründet?",
+     "Auf welches Dokument von 1943 berief sich der Opfermythos?",
+     "Wie bezeichnete sich Österreich nach 1945 oft?"
+    ],
+    "steps": [
+     "Erkläre den Opfermythos.",
+     "Nenne seine Grundlage.",
+     "Beschreibe die Wende ab 1986.",
+     "Bewerte beide Positionen.",
+     "Achtung: Die Moskauer Deklaration nannte Österreich zwar Opfer, erinnerte aber zugleich an seine Mitverantwortung – dieser Teil wurde gern vergessen."
+    ],
+    "answers": [
+     "1986.",
+     "Franz Vranitzky.",
+     "1995.",
+     "Auf die Moskauer Deklaration.",
+     "Als „erstes Opfer“."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l24": {
+   "de": {
+    "title": "Orte des Erinnerns: Gedenkstätten und Mahnmale",
+    "theory": "Erinnerungsorte halten Geschichte im öffentlichen Raum wach. Die KZ-Gedenkstätte Mauthausen ist seit 1949 öffentliche Gedenkstätte. In Wien erinnert das Mahnmal am Judenplatz (2000) an die ermordeten österreichischen Jüdinnen und Juden, die Shoah-Namensmauern im Ostarrichi-Park (2021) nennen sie einzeln. Vor Häusern erinnern kleine „Steine der Erinnerung“ oder „Stolpersteine“ an Menschen, die dort wohnten. Denkmäler sagen auch etwas über die Zeit, in der sie errichtet wurden.",
+    "sample": "Vor einem Wohnhaus im 2. Bezirk sind vier kleine Messingtafeln in den Gehsteig eingelassen, mit Namen, Geburtsjahr und „deportiert 1942“ (eigenes Beispiel).",
+    "worked": "Beim Entschlüsseln eines Denkmals fragt man: Woran wird erinnert, wer hat es errichtet, wann und warum? Die Steine im Gehsteig holen die Opfer zurück in ihre Nachbarschaft: Man stolpert im Alltag über Geschichte.",
+    "exercises": [
+     "Wozu dienen Erinnerungsorte?",
+     "Seit wann ist Mauthausen öffentliche Gedenkstätte?",
+     "Woran erinnern das Mahnmal am Judenplatz und die Namensmauern?",
+     "Was sind Steine der Erinnerung?",
+     "Welche Fragen stellst du, um ein Denkmal zu entschlüsseln?"
+    ],
+    "test": [
+     "Wann wurde das Mahnmal am Judenplatz eröffnet?",
+     "Wo stehen die Shoah-Namensmauern?",
+     "Wann wurden die Namensmauern eröffnet?",
+     "Wo sind Steine der Erinnerung eingelassen?",
+     "Wie heißt die Gedenkstätte in Oberösterreich?"
+    ],
+    "steps": [
+     "Beschreibe das Denkmal genau.",
+     "Ermittle Auftraggeber und Entstehungszeit.",
+     "Deute die Absicht der Errichtenden.",
+     "Frage, was über die Entstehungszeit verraten wird.",
+     "Achtung: Ein Denkmal erzählt immer zwei Geschichten – die des Ereignisses und die seiner Errichtung."
+    ],
+    "answers": [
+     "2000.",
+     "Im Ostarrichi-Park in Wien.",
+     "2021.",
+     "Im Gehsteig vor Wohnhäusern.",
+     "KZ-Gedenkstätte Mauthausen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l25": {
+   "de": {
+    "title": "Instrumentalisierung von Geschichte: Mythen, Medien, Werbung",
+    "theory": "Geschichte wird auch benutzt, um Gefühle zu wecken, Waren zu verkaufen oder politische Ziele zu begründen. Der Habsburgermythos zeigt die Monarchie als gemütliche, glanzvolle Zeit; die „Sissi“-Filme der 1950er-Jahre mit Romy Schneider prägten das Bild von Kaiserin Elisabeth bis heute. Tourismus und Werbung verwenden Mozart, Sisi oder Burgen. Politische Gruppen berufen sich auf Schlachten oder „Helden“, um Feindbilder zu erzeugen. Geschichtsbewusstsein heißt, solche Angebote zu erkennen und zu hinterfragen.",
+    "sample": "Eine Pralinenpackung zeigt eine lächelnde Kaiserin im weißen Kleid vor Schloss Schönbrunn, daneben „Kaiserlich genießen“ (eigenes Beispiel).",
+    "worked": "Die Werbung nutzt ein romantisches Bild der Monarchie und verschweigt Schattenseiten wie Armut, Krieg oder die unglückliche Seite von Elisabeths Leben. Wer fragt, wem ein Geschichtsbild nützt, erkennt Instrumentalisierung.",
+    "exercises": [
+     "Was bedeutet Instrumentalisierung von Geschichte?",
+     "Was ist der Habsburgermythos?",
+     "Wie prägten die „Sissi“-Filme das Bild der Kaiserin?",
+     "Wie nutzen politische Gruppen Geschichte?",
+     "Analysiere die beschriebene Pralinenpackung."
+    ],
+    "test": [
+     "In welchem Jahrzehnt entstanden die „Sissi“-Filme?",
+     "Welche Schauspielerin spielte die Kaiserin?",
+     "Welche historische Person wird oft in der Werbung verwendet?",
+     "Wie nennt man das verklärte Bild der Monarchie?",
+     "Welche Frage hilft, Instrumentalisierung zu erkennen?"
+    ],
+    "steps": [
+     "Beschreibe das Geschichtsbild im Beispiel.",
+     "Vergleiche es mit historischen Fakten.",
+     "Frage nach dem Zweck.",
+     "Beurteile die Wirkung.",
+     "Achtung: Ein Spielfilm über Geschichte ist eine Darstellung, keine Quelle für die dargestellte Zeit."
+    ],
+    "answers": [
+     "In den 1950er-Jahren.",
+     "Romy Schneider.",
+     "Kaiserin Elisabeth (Sisi) oder Mozart.",
+     "Habsburgermythos.",
+     "Wem nützt dieses Geschichtsbild?"
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l26": {
+   "de": {
+    "title": "Friedenssicherung nach 1945: die Vereinten Nationen",
+    "theory": "Am 26. Juni 1945 unterzeichneten 50 Staaten in San Francisco die Charta der Vereinten Nationen (UNO). Ziele sind Friedenssicherung, Menschenrechte und Zusammenarbeit. 1948 verabschiedete die Generalversammlung die Allgemeine Erklärung der Menschenrechte. Im Sicherheitsrat haben fünf ständige Mitglieder – USA, Russland, China, Großbritannien und Frankreich – ein Vetorecht, was Beschlüsse oft blockiert. Österreich beteiligt sich seit 1960 an UNO-Friedenseinsätzen; seit 1979 ist Wien mit der UNO-City einer der Amtssitze.",
+    "sample": "Im Sicherheitsrat stimmen 14 Staaten für eine Resolution, ein ständiges Mitglied dagegen – die Resolution ist abgelehnt (eigenes Rechenbeispiel).",
+    "worked": "Das Beispiel zeigt die Macht des Vetos: Ein einziges ständiges Mitglied kann alles blockieren. Deshalb wird über eine Reform des Sicherheitsrats diskutiert. Die UNO kann Frieden nur sichern, wenn die großen Mächte mitmachen.",
+    "exercises": [
+     "Wann und wo wurde die UNO-Charta unterzeichnet?",
+     "Welche Ziele hat die UNO?",
+     "Wie funktioniert das Vetorecht im Sicherheitsrat?",
+     "Wie beteiligt sich Österreich an der UNO?",
+     "Warum wird eine Reform des Sicherheitsrats gefordert?"
+    ],
+    "test": [
+     "Wann wurde die UNO-Charta unterzeichnet?",
+     "Wie viele ständige Mitglieder hat der Sicherheitsrat?",
+     "Seit wann ist die UNO-City in Wien Amtssitz?",
+     "Wann wurde die Allgemeine Erklärung der Menschenrechte verabschiedet?",
+     "Seit wann nimmt Österreich an UNO-Friedenseinsätzen teil?"
+    ],
+    "steps": [
+     "Nenne Gründung und Ziele.",
+     "Beschreibe die Organe.",
+     "Erkläre das Vetorecht.",
+     "Beurteile Stärken und Schwächen.",
+     "Achtung: Die UNO ist keine Weltregierung – sie kann nur so viel, wie ihre Mitgliedstaaten zulassen."
+    ],
+    "answers": [
+     "Am 26. Juni 1945.",
+     "Fünf.",
+     "Seit 1979.",
+     "1948.",
+     "Seit 1960."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l27": {
+   "de": {
+    "title": "Der Ost-West-Konflikt: Kalter Krieg und Eiserner Vorhang",
+    "theory": "Nach 1945 standen sich zwei Machtblöcke gegenüber: der Westen unter Führung der USA (NATO, gegründet 1949) und der Osten unter Führung der Sowjetunion (Warschauer Pakt, 1955). Man spricht vom Kalten Krieg, weil die Supermächte nicht direkt gegeneinander kämpften, aber aufrüsteten und Stellvertreterkriege führten. Europa war durch den „Eisernen Vorhang“ geteilt; 1961 wurde die Berliner Mauer gebaut. In der Kubakrise 1962 drohte ein Atomkrieg. Das neutrale Österreich nahm 1956 rund 180.000 Flüchtlinge aus Ungarn auf.",
+    "sample": "Eine Familie in Niederösterreich kann um 1960 vom Hügel aus die Wachtürme an der tschechoslowakischen Grenze sehen (eigenes Beispiel).",
+    "worked": "Für Österreich lag der Eiserne Vorhang direkt vor der Haustür. Die Neutralität machte das Land zu einem Ort der Begegnung, etwa beim Gipfeltreffen Kennedy–Chruschtschow 1961 in Wien, und zu einem Zufluchtsort für Flüchtlinge aus dem Osten.",
+    "exercises": [
+     "Welche Blöcke standen einander gegenüber?",
+     "Warum spricht man vom „Kalten“ Krieg?",
+     "Was war der Eiserne Vorhang?",
+     "Was geschah in der Kubakrise?",
+     "Welche Rolle spielte das neutrale Österreich?"
+    ],
+    "test": [
+     "Wann wurde die NATO gegründet?",
+     "Wann wurde der Warschauer Pakt gegründet?",
+     "Wann wurde die Berliner Mauer gebaut?",
+     "In welchem Jahr war die Kubakrise?",
+     "Wie viele Flüchtlinge nahm Österreich 1956 aus Ungarn auf?"
+    ],
+    "steps": [
+     "Nenne die beiden Blöcke.",
+     "Erkläre den Begriff Kalter Krieg.",
+     "Nenne Krisen und ihre Folgen.",
+     "Verbinde mit der Lage Österreichs.",
+     "Achtung: „Kalt“ war der Krieg nur zwischen den Supermächten – in Korea, Vietnam und anderswo starben Millionen in Stellvertreterkriegen."
+    ],
+    "answers": [
+     "1949.",
+     "1955 (Warschauer Pakt).",
+     "1961.",
+     "1962.",
+     "Rund 180.000."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l28": {
+   "de": {
+    "title": "Entkolonialisierung und Globaler Süden",
+    "theory": "Nach 1945 erkämpften die Kolonien in Asien und Afrika ihre Unabhängigkeit. Indien wurde 1947 unabhängig; Mahatma Gandhi hatte mit gewaltlosem Widerstand gegen die britische Herrschaft gekämpft. 1960 wurden so viele afrikanische Staaten unabhängig, dass man vom „Afrikanischen Jahr“ spricht. Manche Länder erreichten die Unabhängigkeit friedlich, andere durch Kriege, etwa Algerien. Viele Staaten des Globalen Südens leiden bis heute unter Grenzen aus der Kolonialzeit, wirtschaftlicher Abhängigkeit und Armut.",
+    "sample": "Ein Kakaobauer in Westafrika erhält nur einen kleinen Teil vom Preis einer Tafel Schokolade, die in Österreich verkauft wird (eigene vereinfachte Darstellung).",
+    "worked": "Das Beispiel zeigt, dass politische Unabhängigkeit nicht automatisch wirtschaftliche Gerechtigkeit bringt. Rohstoffe werden oft billig exportiert, die Gewinne entstehen bei Verarbeitung und Handel im Norden. Fairer Handel versucht, das zu ändern.",
+    "exercises": [
+     "Was bedeutet Entkolonialisierung?",
+     "Wie erreichte Indien die Unabhängigkeit?",
+     "Warum spricht man vom „Afrikanischen Jahr“?",
+     "Welche Folgen der Kolonialzeit wirken bis heute?",
+     "Was will fairer Handel erreichen?"
+    ],
+    "test": [
+     "Wann wurde Indien unabhängig?",
+     "Wer führte den gewaltlosen Widerstand in Indien an?",
+     "Welches Jahr nennt man „Afrikanisches Jahr“?",
+     "Welches Land erkämpfte seine Unabhängigkeit in einem Krieg gegen Frankreich?",
+     "Wie nennt man die ärmeren Länder heute oft zusammenfassend?"
+    ],
+    "steps": [
+     "Erkläre den Begriff.",
+     "Nenne Beispiele friedlicher und gewaltsamer Wege.",
+     "Beschreibe Folgen der Kolonialzeit.",
+     "Verbinde mit Welthandel heute.",
+     "Achtung: „Globaler Süden“ ist keine genaue Himmelsrichtung, sondern ein politischer Begriff für benachteiligte Länder."
+    ],
+    "answers": [
+     "1947.",
+     "Mahatma Gandhi.",
+     "1960.",
+     "Algerien.",
+     "Globaler Süden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l29": {
+   "de": {
+    "title": "Weltweite Vernetzung: Internet, Popkultur und Umwelt",
+    "theory": "Im 20. und 21. Jahrhundert wuchs die Welt immer enger zusammen. Jugend- und Popkultur verbreiteten sich über Radio, Fernsehen und Schallplatten weltweit. Am Forschungszentrum CERN entwickelte Tim Berners-Lee 1989 das World Wide Web; seit den 2000er-Jahren verbinden Smartphones und soziale Medien Milliarden Menschen. Gleichzeitig wuchsen Städte rasant, und globale Umweltprobleme wie Klimawandel und Plastikmüll machen nicht an Grenzen halt. Globalisierung bringt Chancen und Abhängigkeiten.",
+    "sample": "Dein T-Shirt wurde in Bangladesch genäht, aus Baumwolle aus Indien, von einer schwedischen Firma verkauft und mit einem Lied aus den USA beworben (eigenes Beispiel).",
+    "worked": "Ein einziges Kleidungsstück verbindet mehrere Kontinente. Das zeigt die Vernetzung von Produktion, Handel und Kultur. Es wirft auch Fragen auf: Unter welchen Bedingungen wird produziert, und wer trägt die Umweltkosten?",
+    "exercises": [
+     "Wie verbreitete sich Popkultur weltweit?",
+     "Wer erfand das World Wide Web und wo?",
+     "Wie veränderten Smartphones und soziale Medien das Leben?",
+     "Nenne zwei globale Umweltprobleme.",
+     "Verfolge den Weg eines Kleidungsstücks und nenne Chancen und Probleme."
+    ],
+    "test": [
+     "Wer entwickelte das World Wide Web?",
+     "An welchem Forschungszentrum entstand es?",
+     "In welchem Jahr wurde das Web entwickelt?",
+     "Nenne ein globales Umweltproblem.",
+     "Wie nennt man das Zusammenwachsen der Welt?"
+    ],
+    "steps": [
+     "Nenne Bereiche der Vernetzung.",
+     "Beschreibe technische Entwicklungen.",
+     "Zeige Chancen der Globalisierung.",
+     "Zeige Abhängigkeiten und Probleme.",
+     "Achtung: Internet und World Wide Web sind nicht dasselbe – das Web ist ein Dienst, der über das ältere Internet läuft."
+    ],
+    "answers": [
+     "Tim Berners-Lee.",
+     "Am CERN.",
+     "1989.",
+     "Klimawandel (oder Plastikmüll).",
+     "Globalisierung."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l30": {
+   "de": {
+    "title": "Friedens- und Wirtschaftsprojekt Europa",
+    "theory": "Nach zwei Weltkriegen wollten westeuropäische Politiker Krieg zwischen ihren Ländern unmöglich machen. Am 9. Mai 1950 schlug der französische Außenminister Robert Schuman vor, Kohle und Stahl gemeinsam zu verwalten; 1951 gründeten sechs Staaten die Europäische Gemeinschaft für Kohle und Stahl. Mit den Römischen Verträgen 1957 entstand die Europäische Wirtschaftsgemeinschaft (EWG). Der Vertrag von Maastricht (in Kraft 1993) schuf die Europäische Union mit Binnenmarkt, gemeinsamer Bürgerschaft und dem Weg zum Euro. Der 9. Mai ist heute Europatag.",
+    "sample": "Wer Kohle und Stahl nicht mehr allein kontrolliert, kann keine Panzer und Kanonen heimlich bauen – so lautete der Grundgedanke von 1950 (eigene Zusammenfassung).",
+    "worked": "Die Idee war, durch wirtschaftliche Verflechtung Frieden zu sichern. Aus sechs Gründungsstaaten wurden bis heute 27 Mitglieder. Die EU erhielt 2012 den Friedensnobelpreis, ist aber auch umstritten, etwa wegen Bürokratie oder ungleicher Wirtschaftskraft.",
+    "exercises": [
+     "Warum wollten Politiker nach 1945 Europa einigen?",
+     "Was schlug Robert Schuman vor?",
+     "Was entstand 1951 und 1957?",
+     "Was brachte der Vertrag von Maastricht?",
+     "Warum gilt die EU als Friedensprojekt, und welche Kritik gibt es?"
+    ],
+    "test": [
+     "An welchem Tag machte Schuman seinen Vorschlag?",
+     "Wie viele Staaten gründeten 1951 die Montanunion?",
+     "Wie heißen die Verträge von 1957?",
+     "Wann trat der Vertrag von Maastricht in Kraft?",
+     "Wie viele Mitgliedstaaten hat die EU heute?"
+    ],
+    "steps": [
+     "Nenne die Ausgangslage nach den Weltkriegen.",
+     "Beschreibe die Gründungsschritte.",
+     "Erkläre die Idee des Friedens durch Verflechtung.",
+     "Wäge Erfolge und Kritik ab.",
+     "Achtung: Die EU ist kein Staat wie Österreich – sie ist ein Staatenverbund, dem die Mitglieder bestimmte Aufgaben übertragen."
+    ],
+    "answers": [
+     "Am 9. Mai 1950.",
+     "Sechs.",
+     "Römische Verträge.",
+     "1993.",
+     "27."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l31": {
+   "de": {
+    "title": "1989: Der Eiserne Vorhang fällt",
+    "theory": "In Osteuropa protestierten 1989 viele Menschen gegen die kommunistischen Regierungen. Am 27. Juni 1989 durchtrennten die Außenminister Alois Mock (Österreich) und Gyula Horn (Ungarn) symbolisch den Grenzzaun. Beim Paneuropäischen Picknick bei Sopron im August 1989 flohen hunderte DDR-Bürgerinnen und -Bürger nach Österreich. Am 9. November 1989 fiel die Berliner Mauer, 1990 wurde Deutschland wiedervereinigt, 1991 zerfiel die Sowjetunion. In Jugoslawien folgten Kriege. 2004 traten zehn Staaten, darunter Nachbarn Österreichs, der EU bei.",
+    "sample": "Ein Foto zeigt zwei Männer in Anzügen mit großen Zangen vor einem Stacheldrahtzaun im Grenzland zwischen Burgenland und Ungarn (Beschreibung eines bekannten Fotos).",
+    "worked": "Das Foto wurde für Fernsehen und Zeitungen gestellt – der Abbau der Grenzanlagen hatte schon begonnen. Trotzdem ging es um die Welt und ermutigte Menschen in der DDR zur Flucht. Auch inszenierte Bilder können Geschichte beeinflussen.",
+    "exercises": [
+     "Was geschah am 27. Juni 1989 an der österreichisch-ungarischen Grenze?",
+     "Was war das Paneuropäische Picknick?",
+     "Wann fiel die Berliner Mauer?",
+     "Welche Veränderungen folgten 1990 und 1991?",
+     "Warum konnte ein gestelltes Foto trotzdem Wirkung haben?"
+    ],
+    "test": [
+     "An welchem Tag fiel die Berliner Mauer?",
+     "Welcher österreichische Außenminister durchtrennte 1989 den Grenzzaun?",
+     "Wann wurde Deutschland wiedervereinigt?",
+     "Wann zerfiel die Sowjetunion?",
+     "Wie viele Staaten traten 2004 der EU bei?"
+    ],
+    "steps": [
+     "Beschreibe die Proteste 1989.",
+     "Erkläre die Rolle der österreichisch-ungarischen Grenze.",
+     "Nenne die Folgen bis 2004.",
+     "Beurteile das Foto als Quelle.",
+     "Achtung: Der Eiserne Vorhang fiel nicht an einem einzigen Tag – es war ein Prozess über Monate in mehreren Ländern."
+    ],
+    "answers": [
+     "Am 9. November 1989.",
+     "Alois Mock.",
+     "1990.",
+     "1991.",
+     "Zehn."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l32": {
+   "de": {
+    "title": "Österreich in der Europäischen Union",
+    "theory": "Bei der Volksabstimmung am 12. Juni 1994 stimmten rund zwei Drittel der Österreicherinnen und Österreicher für den Beitritt zur EU. Am 1. Jänner 1995 wurde Österreich gemeinsam mit Finnland und Schweden Mitglied. Seit dem 1. Jänner 2002 bezahlt man mit Euro-Bargeld; die Schengen-Regeln brachten das Ende der Grenzkontrollen zu den Nachbarn in der EU. Studierende nutzen Erasmus, Bauern erhalten EU-Förderungen, Gesetze werden oft in Brüssel mitbestimmt. Über Neutralität, Transitverkehr und Zuständigkeiten wird weiter diskutiert.",
+    "sample": "Eine Familie fährt 2003 von Salzburg nach Italien in den Urlaub: keine Passkontrolle, kein Geldwechseln, dasselbe Geld beim Eisessen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt Veränderungen der EU im Alltag. Für Österreich gab es Vorteile wie Handel und Reisefreiheit, aber auch Konflikte, etwa um den Lkw-Transit durch Tirol. Wer den EU-Beitritt bewertet, muss mehrere Bereiche betrachten.",
+    "exercises": [
+     "Wie entschied die Bevölkerung 1994 über den Beitritt?",
+     "Mit welchen Ländern trat Österreich 1995 bei?",
+     "Welche Veränderungen brachten Euro und Schengen?",
+     "Nenne drei Bereiche, in denen die EU den Alltag beeinflusst.",
+     "Über welche Fragen wird weiter diskutiert?"
+    ],
+    "test": [
+     "Wann fand die Volksabstimmung über den EU-Beitritt statt?",
+     "Wann trat Österreich der EU bei?",
+     "Seit wann gibt es Euro-Bargeld?",
+     "Welcher Anteil stimmte 1994 ungefähr mit Ja?",
+     "Mit welchen zwei Ländern trat Österreich gemeinsam bei?"
+    ],
+    "steps": [
+     "Beschreibe die Volksabstimmung.",
+     "Nenne Datum und Partner des Beitritts.",
+     "Zeige Veränderungen im Alltag.",
+     "Wäge Vor- und Nachteile ab.",
+     "Achtung: Österreich trat der EU 1995 bei, den Euro als Bargeld gibt es erst seit 2002."
+    ],
+    "answers": [
+     "Am 12. Juni 1994.",
+     "Am 1. Jänner 1995.",
+     "Seit dem 1. Jänner 2002.",
+     "Rund zwei Drittel.",
+     "Finnland und Schweden."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l33": {
+   "de": {
+    "title": "Europa und du: Institutionen und Mitbestimmung in der EU",
+    "theory": "In der EU wirken mehrere Institutionen zusammen: Das Europäische Parlament wird alle fünf Jahre direkt gewählt; in Österreich darf man dabei schon mit 16 Jahren wählen. Der Rat der EU vertritt die Regierungen der Mitgliedstaaten, die Europäische Kommission schlägt Gesetze vor und überwacht ihre Einhaltung, der Europäische Gerichtshof in Luxemburg legt EU-Recht aus. Die Charta der Grundrechte schützt Rechte wie Datenschutz und Gleichbehandlung. Mit einer Europäischen Bürgerinitiative können eine Million Menschen die Kommission auffordern, tätig zu werden.",
+    "sample": "Eine Jugendliche aus Graz will, dass Einwegplastik verboten wird: Sie unterschreibt eine Bürgerinitiative und schreibt einer Abgeordneten des Europäischen Parlaments (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Mitbestimmung in der EU nicht nur über Wahlen läuft. Wer weiß, welche Institution wofür zuständig ist, kann gezielt Einfluss nehmen. Die EU wirkt weit weg, entscheidet aber über viele Alltagsfragen mit.",
+    "exercises": [
+     "Welche Aufgabe hat das Europäische Parlament?",
+     "Was tun der Rat der EU und die Kommission?",
+     "Wo sitzt der Europäische Gerichtshof und was macht er?",
+     "Was schützt die Grundrechtecharta?",
+     "Wie kannst du in der EU mitbestimmen?"
+    ],
+    "test": [
+     "Wie oft wird das Europäische Parlament gewählt?",
+     "Ab welchem Alter darf man in Österreich bei der EU-Wahl wählen?",
+     "Welche Institution schlägt EU-Gesetze vor?",
+     "In welcher Stadt sitzt der Europäische Gerichtshof?",
+     "Wie viele Unterschriften braucht eine Europäische Bürgerinitiative?"
+    ],
+    "steps": [
+     "Nenne die Institutionen.",
+     "Ordne jeder Institution ihre Aufgabe zu.",
+     "Erkläre die Rechte der Bürgerinnen und Bürger.",
+     "Plane eine eigene Form der Mitbestimmung.",
+     "Achtung: Der Rat der EU (Minister) und der Europarat in Straßburg sind verschiedene Einrichtungen – der Europarat gehört nicht zur EU."
+    ],
+    "answers": [
+     "Alle fünf Jahre.",
+     "Ab 16 Jahren.",
+     "Die Europäische Kommission.",
+     "In Luxemburg.",
+     "Eine Million."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l34": {
+   "de": {
+    "title": "Jugendkulturen, 1968 und der Einsatz gegen Rassismus",
+    "theory": "Ab den 1950er-Jahren entwickelten Jugendliche eigene Kulturen mit Rock’n’Roll, Jeans und später Beat- und Popmusik. Um 1968 protestierten Studierende weltweit gegen den Vietnamkrieg, autoritäre Strukturen und für mehr Mitbestimmung. Friedensbewegungen demonstrierten in den 1980er-Jahren gegen atomare Aufrüstung. Am 23. Jänner 1993 bildeten in Wien Hunderttausende mit Kerzen ein „Lichtermeer“ gegen Fremdenfeindlichkeit und für Menschenrechte. Jugendkulturen zeigen, wie junge Menschen sich von Älteren abgrenzen und Gesellschaft verändern.",
+    "sample": "Ein Vater schimpft 1965 über die langen Haare seines Sohnes und die „Lärmmusik“ aus dem Kofferradio (eigenes Beispiel).",
+    "worked": "Konflikte zwischen den Generationen um Kleidung, Musik und Werte sind typisch für Jugendkulturen. Was zuerst schockierte, wurde oft später normal. Proteste wie das Lichtermeer zeigen, dass sich daraus auch politisches Engagement entwickeln kann.",
+    "exercises": [
+     "Woran erkennt man Jugendkulturen der 1950er- und 1960er-Jahre?",
+     "Wogegen protestierten Studierende um 1968?",
+     "Wofür setzten sich Friedensbewegungen ein?",
+     "Was war das Lichtermeer 1993?",
+     "Warum lösen Jugendkulturen oft Konflikte mit Älteren aus?"
+    ],
+    "test": [
+     "Welche Musik prägte die Jugend der 1950er-Jahre?",
+     "Gegen welchen Krieg protestierten Studierende um 1968?",
+     "Wann fand das Lichtermeer in Wien statt?",
+     "Wogegen richtete sich das Lichtermeer?",
+     "Wogegen demonstrierte die Friedensbewegung in den 1980er-Jahren?"
+    ],
+    "steps": [
+     "Beschreibe Merkmale von Jugendkulturen.",
+     "Ordne die Proteste um 1968 ein.",
+     "Nenne spätere Bewegungen.",
+     "Beurteile die Wirkung auf die Gesellschaft.",
+     "Achtung: „1968“ steht für eine ganze Protestbewegung über mehrere Jahre, nicht nur für Ereignisse in einem einzigen Jahr."
+    ],
+    "answers": [
+     "Rock’n’Roll.",
+     "Gegen den Vietnamkrieg.",
+     "Am 23. Jänner 1993.",
+     "Gegen Fremdenfeindlichkeit.",
+     "Gegen atomare Aufrüstung."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l35": {
+   "de": {
+    "title": "Die Neue Frauenbewegung und Gleichberechtigung",
+    "theory": "In den 1970er-Jahren kämpfte die Neue Frauenbewegung für Selbstbestimmung und Gleichberechtigung. Die Familienrechtsreform 1975 schaffte den Mann als „Haupt der Familie“ ab; Ehepartner sind seither gleichberechtigt. Seit 1975 gilt die Fristenlösung. 1979 trat das Gleichbehandlungsgesetz in Kraft. Johanna Dohnal setzte sich als Staatssekretärin und erste Frauenministerin (ab 1990) gegen Gewalt an Frauen und für gleiche Chancen ein. Trotzdem verdienen Frauen im Durchschnitt weniger als Männer und leisten mehr unbezahlte Arbeit.",
+    "sample": "Vor 1975 brauchte eine verheiratete Frau in Österreich formal die Zustimmung ihres Mannes, um arbeiten zu gehen; heute entscheiden beide gleichberechtigt (eigene vereinfachte Gegenüberstellung).",
+    "worked": "Die Gegenüberstellung zeigt, wie stark sich Rechte in wenigen Jahrzehnten verändert haben. Gesetzliche Gleichheit bedeutet aber noch nicht tatsächliche Gleichheit: Der Einkommensunterschied und die ungleiche Verteilung von Haus- und Pflegearbeit bestehen weiter.",
+    "exercises": [
+     "Wofür kämpfte die Neue Frauenbewegung?",
+     "Was änderte die Familienrechtsreform 1975?",
+     "Was regelt das Gleichbehandlungsgesetz?",
+     "Welche Rolle spielte Johanna Dohnal?",
+     "Warum ist rechtliche Gleichheit nicht gleich tatsächliche Gleichheit?"
+    ],
+    "test": [
+     "Wann wurde die Familienrechtsreform beschlossen?",
+     "Wer war Österreichs erste Frauenministerin?",
+     "Wann trat das Gleichbehandlungsgesetz in Kraft?",
+     "Wer galt vor 1975 rechtlich als „Haupt der Familie“?",
+     "Nenne eine Ungleichheit, die bis heute besteht."
+    ],
+    "steps": [
+     "Nenne die Ziele der Frauenbewegung.",
+     "Beschreibe die Reformen der 1970er-Jahre.",
+     "Würdige die Rolle von Johanna Dohnal.",
+     "Zeige bestehende Ungleichheiten.",
+     "Achtung: Frauen dürfen in Österreich seit 1918/19 wählen – die Gleichberechtigung in der Ehe kam erst über 50 Jahre später."
+    ],
+    "answers": [
+     "1975.",
+     "Johanna Dohnal.",
+     "1979.",
+     "Der Ehemann.",
+     "Frauen verdienen im Durchschnitt weniger als Männer."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l36": {
+   "de": {
+    "title": "Extremismus, Populismus und Antisemitismus in der Gegenwart",
+    "theory": "Extremismus lehnt die demokratische Grundordnung ab und kann Gewalt rechtfertigen; es gibt Rechtsextremismus, Linksextremismus und religiös begründeten Extremismus. Populismus stellt ein angeblich einheitliches „Volk“ gegen „die da oben“ und bietet einfache Antworten auf komplexe Fragen. Antisemitismus tritt heute oft in Verschwörungsmythen auf, etwa über eine angebliche geheime Weltherrschaft. In Österreich verbietet das Verbotsgesetz 1947 jede nationalsozialistische Betätigung, auch das Leugnen des Holocaust.",
+    "sample": "In einem Online-Kommentar heißt es: „Geheime Mächte steuern alle Regierungen, nur wir sagen die Wahrheit“ (eigenes Beispiel).",
+    "worked": "Solche Aussagen haben typische Merkmale von Verschwörungsmythen: Sie sind nicht überprüfbar, teilen die Welt in Gut und Böse und erklären alles mit einer geheimen Gruppe. Oft steckt alter Antisemitismus dahinter. Quellen prüfen und nachfragen hilft dagegen.",
+    "exercises": [
+     "Was unterscheidet Extremismus von anderen politischen Meinungen?",
+     "Welche Merkmale hat Populismus?",
+     "Wie tritt Antisemitismus heute auf?",
+     "Was verbietet das Verbotsgesetz?",
+     "Woran erkennst du einen Verschwörungsmythos?"
+    ],
+    "test": [
+     "Welches Gesetz verbietet NS-Betätigung in Österreich?",
+     "Was stellt der Populismus gegen „die da oben“?",
+     "Nenne eine Form von Extremismus.",
+     "Ist das Leugnen des Holocaust in Österreich erlaubt?",
+     "Wie nennt man Erzählungen über angebliche geheime Weltherrschaft?"
+    ],
+    "steps": [
+     "Definiere Extremismus.",
+     "Beschreibe die Merkmale des Populismus.",
+     "Erkenne antisemitische Verschwörungsmythen.",
+     "Nenne rechtliche und persönliche Gegenmittel.",
+     "Achtung: Nicht jede scharfe Kritik an Politikerinnen und Politikern ist populistisch – entscheidend ist die Spaltung in „reines Volk“ und „böse Elite“."
+    ],
+    "answers": [
+     "Das Verbotsgesetz 1947.",
+     "Ein angeblich einheitliches „Volk“.",
+     "Rechtsextremismus (oder Linksextremismus, religiös begründeter Extremismus).",
+     "Nein, es ist verboten.",
+     "Verschwörungsmythen."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l37": {
+   "de": {
+    "title": "Demokratische Werte, Grundrechte und politische Institutionen",
+    "theory": "Grundlage der österreichischen Demokratie sind Grundrechte wie Meinungs-, Versammlungs- und Religionsfreiheit; die Europäische Menschenrechtskonvention hat seit 1964 Verfassungsrang. Die Gewaltenteilung trennt Gesetzgebung (Nationalrat und Bundesrat), Vollziehung (Regierung und Verwaltung) und Gerichtsbarkeit. Der Nationalrat hat 183 Abgeordnete und wird alle fünf Jahre gewählt, der Bundespräsident alle sechs Jahre direkt vom Volk. Nicht alle haben gleich viel Einfluss: Interessenverbände, Lobbys und Medien können Entscheidungen stärker prägen als Einzelne.",
+    "sample": "Ein Gesetzesvorschlag zum Jugendschutz wird im Nationalrat beschlossen, vom Bundesrat nicht beeinsprucht, vom Bundespräsidenten unterzeichnet und dann veröffentlicht (eigenes vereinfachtes Beispiel).",
+    "worked": "Das Beispiel zeigt den Weg eines Gesetzes durch mehrere Institutionen. Gewaltenteilung soll Macht begrenzen und Missbrauch verhindern. Wer die Abläufe kennt, kann besser beurteilen, wo Machtungleichheiten entstehen und wie man Einfluss nehmen kann.",
+    "exercises": [
+     "Nenne vier Grundrechte.",
+     "Was bedeutet Gewaltenteilung?",
+     "Wie setzen sich Nationalrat und Bundespräsidentenamt zusammen?",
+     "Beschreibe den Weg eines Gesetzes.",
+     "Wer hat in der Politik besonders viel Einfluss und warum?"
+    ],
+    "test": [
+     "Wie viele Abgeordnete sitzen im Nationalrat?",
+     "Für wie viele Jahre wird der Bundespräsident gewählt?",
+     "Seit wann hat die EMRK in Österreich Verfassungsrang?",
+     "Welche zwei Kammern bilden die Gesetzgebung des Bundes?",
+     "Wie oft wird der Nationalrat gewählt?"
+    ],
+    "steps": [
+     "Nenne die Grundrechte.",
+     "Erkläre die drei Gewalten.",
+     "Beschreibe die Institutionen.",
+     "Erkenne Machtungleichheiten.",
+     "Achtung: Der Bundespräsident macht keine Gesetze – er beurkundet, dass sie verfassungsmäßig zustande gekommen sind."
+    ],
+    "answers": [
+     "183.",
+     "Für sechs Jahre.",
+     "Seit 1964.",
+     "Nationalrat und Bundesrat.",
+     "Alle fünf Jahre."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l38": {
+   "de": {
+    "title": "Mitbestimmung in Gemeinde, Land und Bund",
+    "theory": "Seit 2007 dürfen Österreicherinnen und Österreicher bei Bundeswahlen ab 16 Jahren wählen. Neben Wahlen gibt es direkte Demokratie: Ein Volksbegehren mit mindestens 100.000 Unterschriften muss im Nationalrat behandelt werden; eine Volksabstimmung ist bindend; eine Volksbefragung holt die Meinung ein, ohne zu binden. In Gemeinden und Ländern kann man sich in Bürgerinitiativen, Jugendgemeinderäten oder Schülervertretungen engagieren. Auch Petitionen, Demonstrationen und Leserbriefe sind Formen politischer Beteiligung.",
+    "sample": "Jugendliche sammeln in ihrer Gemeinde Unterschriften für einen sicheren Radweg zur Schule und präsentieren das Anliegen in der Gemeinderatssitzung (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Mitbestimmung schon vor der Volljährigkeit möglich ist. Auf Gemeindeebene sind Entscheidungen nah am Alltag. Wer weiß, welche Ebene zuständig ist – Gemeinde, Land, Bund oder EU –, kann sein Anliegen an der richtigen Stelle einbringen.",
+    "exercises": [
+     "Ab welchem Alter darf man in Österreich wählen, und seit wann?",
+     "Unterscheide Volksbegehren, Volksabstimmung und Volksbefragung.",
+     "Wie können sich Jugendliche in der Gemeinde beteiligen?",
+     "Nenne drei weitere Formen politischer Beteiligung.",
+     "Welche Ebene wäre für einen Radweg zur Schule zuständig?"
+    ],
+    "test": [
+     "Seit wann gilt das Wahlalter 16 bei Bundeswahlen?",
+     "Wie viele Unterschriften braucht ein Volksbegehren, damit es im Nationalrat behandelt wird?",
+     "Welches Instrument der direkten Demokratie ist bindend?",
+     "Welches Instrument holt nur die Meinung ein?",
+     "Wie nennt man eine schriftliche Bitte mit Unterschriften an eine Behörde oder ein Parlament?"
+    ],
+    "steps": [
+     "Nenne Wahlrecht und Wahlalter.",
+     "Unterscheide die Instrumente der direkten Demokratie.",
+     "Ordne Anliegen der richtigen Ebene zu.",
+     "Plane eine eigene Beteiligung.",
+     "Achtung: Ein erfolgreiches Volksbegehren zwingt den Nationalrat nur zur Behandlung, nicht zur Umsetzung."
+    ],
+    "answers": [
+     "Seit 2007.",
+     "Mindestens 100.000.",
+     "Die Volksabstimmung.",
+     "Die Volksbefragung.",
+     "Petition."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l39": {
+   "de": {
+    "title": "Mediendemokratie: Pressefreiheit und politische Kommunikation",
+    "theory": "In einer Demokratie informieren Medien über Politik, kontrollieren die Mächtigen und ermöglichen öffentliche Diskussion; man nennt sie deshalb auch „vierte Gewalt“. Die Pressefreiheit ist ein Grundrecht. Das erste Volksbegehren Österreichs, das Rundfunkvolksbegehren 1964, forderte einen von Parteien unabhängigen Rundfunk und führte zur ORF-Reform 1967. Politikerinnen und Politiker nutzen Medien für Inszenierungen, Pressekonferenzen und Wahlkampf. Wer Nachrichten liest, sollte zwischen Bericht, Kommentar und Werbung unterscheiden.",
+    "sample": "Zwei Zeitungen berichten über denselben Beschluss: Die eine titelt „Endlich Entlastung für Familien!“, die andere „Teures Wahlzuckerl auf Pump“ (eigenes Beispiel).",
+    "worked": "Die Schlagzeilen zeigen dieselbe Tatsache aus verschiedenen Perspektiven. Erst der Vergleich mehrerer Medien ergibt ein ausgewogenes Bild. Kommentare dürfen wertend sein, Berichte sollten möglichst sachlich informieren.",
+    "exercises": [
+     "Welche Aufgaben haben Medien in der Demokratie?",
+     "Warum nennt man Medien die „vierte Gewalt“?",
+     "Was forderte das Rundfunkvolksbegehren 1964?",
+     "Wie nutzen Politikerinnen und Politiker Medien?",
+     "Vergleiche die beiden Schlagzeilen im Beispiel."
+    ],
+    "test": [
+     "Wann fand das Rundfunkvolksbegehren statt?",
+     "Welche Reform folgte 1967?",
+     "Wie nennt man Medien wegen ihrer Kontrollfunktion?",
+     "Welches Grundrecht schützt die Arbeit von Journalistinnen und Journalisten?",
+     "Welche Textsorte darf offen werten?"
+    ],
+    "steps": [
+     "Nenne die Aufgaben der Medien.",
+     "Erkläre die Kontrollfunktion.",
+     "Unterscheide Bericht, Kommentar und Werbung.",
+     "Vergleiche mehrere Medien zum selben Thema.",
+     "Achtung: Ein Kommentar ist keine falsche Nachricht – er ist eine gekennzeichnete Meinung und muss als solche erkennbar sein."
+    ],
+    "answers": [
+     "1964.",
+     "Die ORF-Reform.",
+     "Vierte Gewalt.",
+     "Die Pressefreiheit.",
+     "Der Kommentar."
+    ]
+   }
+  },
+  "eu-year-at-lower-8-l40": {
+   "de": {
+    "title": "Digitale Medien: Algorithmen, Filterblasen und Falschmeldungen",
+    "theory": "In sozialen Medien entscheiden Algorithmen, welche Beiträge wir sehen; sie zeigen bevorzugt, was Aufmerksamkeit erzeugt. So können Filterblasen entstehen, in denen man nur noch bestätigende Meinungen sieht. Falschmeldungen („Fake News“) und manipulierte Bilder verbreiten sich oft schneller als Richtigstellungen. Gleichzeitig ermöglichen digitale Medien, dass jede und jeder veröffentlichen, sich vernetzen und politisch aktiv werden kann. Wichtig sind Quellenkritik und Faktenchecks: Wer steckt dahinter, welche Belege gibt es, berichten andere seriöse Quellen dasselbe?",
+    "sample": "Ein Video zeigt angeblich eine Demonstration „von gestern“; eine Bildersuche ergibt, dass es vor fünf Jahren in einem anderen Land aufgenommen wurde (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt eine häufige Form der Desinformation: echtes Material in falschem Zusammenhang. Mit Rückwärts-Bildersuche, Datum und Ort prüfen und Vergleich mit seriösen Medien lässt sich das oft aufdecken. Vor dem Teilen prüfen schützt vor Manipulation.",
+    "exercises": [
+     "Was machen Algorithmen in sozialen Medien?",
+     "Was ist eine Filterblase?",
+     "Warum verbreiten sich Falschmeldungen schnell?",
+     "Welche Chancen bieten digitale Medien für politische Beteiligung?",
+     "Beschreibe drei Schritte, um ein Video auf Echtheit zu prüfen."
+    ],
+    "test": [
+     "Was entscheidet, welche Beiträge du in sozialen Medien siehst?",
+     "Wie nennt man einen Raum, in dem man nur bestätigende Meinungen sieht?",
+     "Wie nennt man bewusst verbreitete Falschmeldungen?",
+     "Mit welchem Werkzeug findet man die Herkunft eines Bildes?",
+     "Was solltest du tun, bevor du einen Beitrag teilst?"
+    ],
+    "steps": [
+     "Erkläre, wie Algorithmen auswählen.",
+     "Beschreibe Filterblasen und ihre Folgen.",
+     "Erkenne typische Falschmeldungen.",
+     "Prüfe Quellen Schritt für Schritt.",
+     "Achtung: Ein Beitrag mit vielen Likes ist nicht deshalb wahr – Beliebtheit ist kein Beleg."
+    ],
+    "answers": [
+     "Algorithmen.",
+     "Filterblase.",
+     "Fake News (Desinformation).",
+     "Rückwärts-Bildersuche.",
+     "Die Quelle prüfen."
+    ]
+   }
+  }
+ }
+}

@@ -105,3 +105,74 @@ def uni_germ_meta(n,semesters,modules):
      sourceTitle=UNI_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
       '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
      labels=uni_labels(n))
+
+# Geschichte und Politische Bildung (GPB): MS/AHS-Unterstufe 2.–4. Klasse (6.–8. Schulstufe), Lehrplan 2023
+# (BGBl. II Nr. 185/2012 i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Anwendungsbereiche 1–9 je Klasse.
+GPB_SEK_LP_TITLE=('Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, '
+ 'i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Pflichtgegenstand Geschichte und Politische Bildung, ')
+GPB_SEK_BOOKS={
+ '6':('Zeitbilder 2, Geschichte und Politische Bildung (öbv, Wien), Schulbuchnummer 215667, approbiert mit Bescheid des BMBWF '
+      'vom 27. März 2023 (GZ 2022-0.744.137) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '7':('Bausteine Geschichte 3, Geschichte · Politische Bildung (öbv, Wien 2025), Schulbuchnummer 220358, approbiert mit Bescheid des BMBWF '
+      'vom 30. September 2024 (GZ 2023-0.756.961) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '8':('erleben und gestalten 4, Geschichte und Politische Bildung (öbv, Wien 2026), Schulbuchnummer 225239, approbiert mit Bescheid des BMBWF '
+      'vom 2. Oktober 2025 (GZ 2024-0.744.984) für die 4. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+}
+
+def gpb_sek_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte und Politische Bildung · '+SEK_KLASSE[grade]+'. Klasse Mittelschule/AHS ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.',
+     'Wenn du es nicht verstanden hast: Schritt für Schritt','Lösungen (erst nachschauen, wenn du fertig bist)']
+
+def gpb_sek_meta(grade,focus):
+    return dict(subject='history',country='AT',lang='de',stage='lower',grade=grade,source=SEK_LP,
+     sourceTitle=GPB_SEK_LP_TITLE+SEK_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_SEK_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gpb_sek_labels(grade))
+
+# AHS-Oberstufe Geschichte und Sozialkunde/Politische Bildung, Lehrplan 2016 (BGBl. II Nr. 219/2016, semestriert ab 6. Klasse, aufsteigend ab 2017/18).
+# Der neue AHS-Oberstufenlehrplan (BGBl. II Nr. 323/2026) tritt erst ab 1. 9. 2027 aufsteigend in Kraft.
+GPB_OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), '
+ 'Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, ')
+GPB_OS_BOOKS={
+ '9':('Zeitbilder 5, Geschichte und Sozialkunde/Politische Bildung (Josef Scheipl, Alois Scheucher, Ulrike Ebenhoch; öbv, Wien 2024), Schulbuchnummer 160217, '
+      'approbiert mit Bescheid vom 19. September 2012 (GZ BMUKK-5.018/0096-B/8/2011), aktualisierte Fassung nach Lehrplan 2017 mit Bescheid des BMBWF '
+      'vom 6. Oktober 2023 (GZ 2023-0.450.770) für die 5. Klasse der AHS-Oberstufe'),
+ '10':('Zeitbilder 6, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Ulrike Ebenhoch, Eduard Staudinger, Josef Scheipl; öbv, Wien), Schulbuchnummer 185182, '
+      'approbiert mit Bescheid des BMB vom 16. Oktober 2017 (GZ BMB-5.018/0127-IT/3/2016) gemäß Lehrplan 2017 für die 6. Klasse der AHS-Oberstufe'),
+ '11':('Zeitbilder 7, Geschichte und Sozialkunde/Politische Bildung (Eduard Staudinger, Ulrike Ebenhoch, Alois Scheucher, Josef Scheipl; öbv, Wien 2024), Schulbuchnummer 190257, '
+      'approbiert mit Bescheid des BMBWF vom 16. Oktober 2018 (GZ BMB-5.018/0092-IT/3/2017) gemäß Lehrplan 2017 und erneut mit Bescheid vom 20. April 2021 (GZ 2020-0.673.836) für die 7. Klasse der AHS-Oberstufe'),
+ '12':('Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2020), Schulbuchnummer 195149, '
+      'approbiert mit Bescheid des BMBWF vom 24. Juni 2019 (GZ BMBWF-5.018/0086-Präs/14/2018) gemäß Lehrplan 2017 für die 8. Klasse der AHS-Oberstufe'),
+}
+
+def gpb_os_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte und Sozialkunde/Politische Bildung · '+OS_KLASSE[grade]+'. Klasse AHS-Oberstufe ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def gpb_os_meta(grade,focus):
+    return dict(subject='history',country='AT',lang='de',stage='medium',grade=grade,source=OS_LP,
+     sourceTitle=GPB_OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_OS_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gpb_os_labels(grade))
+
+# Universität Wien, Bachelorstudium Geschichte (UA 033 603), Curriculum Version 2019
+# (MBl. 14.06.2019, 26. Stück, Nr. 188, in Kraft 1.10.2019) + empfohlener Pfad (Anhang).
+UNI_HIST_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geschichte_Vers2019.pdf'
+UNI_HIST_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Geschichte (Studienkennzahl UA 033 603, Version 2019, '
+ 'Mitteilungsblatt vom 14.06.2019, 26. Stück, Nr. 188, in Kraft seit 1. Oktober 2019), empfohlener Pfad durch das Studium (Anhang), ')
+
+def uni_hist_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_hist_meta(n,semesters,modules):
+    return dict(subject='history',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_HIST_SRC,
+     sourceTitle=UNI_HIST_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt, Linz) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_hist_labels(n))

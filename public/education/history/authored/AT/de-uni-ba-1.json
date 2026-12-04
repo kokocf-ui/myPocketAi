@@ -1,0 +1,1018 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "advanced",
+ "grade": "uni-ba-1",
+ "version": "2414059fd2dd2f989c39a3c7c3f437156b363affa13fc1c51c3a3b7b3ee13acc",
+ "source": "https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geschichte_Vers2019.pdf",
+ "sourceTitle": "Universität Wien, Curriculum für das Bachelorstudium Geschichte (Studienkennzahl UA 033 603, Version 2019, Mitteilungsblatt vom 14.06.2019, 26. Stück, Nr. 188, in Kraft seit 1. Oktober 2019), empfohlener Pfad durch das Studium (Anhang), 1. Studienjahr (1.–2. Semester): STEOP 1 (VO Grundlagen historisch-kulturwissenschaftlichen Denkens), STEOP 2 (VU Einführung in die Geschichtswissenschaft, VO Theorien und Geschichte von Quellen und Medien), M 1 Quellen und Methoden (UE Lektüre historiographischer Texte und Historiographiegeschichte, UE Quellengattungen, qualitative und quantitative Methoden), M 2 Wissenschaftliches Denken und Arbeiten (VO Theorien in der Geschichtswissenschaft und Wissenschaftstheorie, UE Recherchetechniken und wissenschaftliches Schreiben), M 3/M 4 zwei Überblicksvorlesungen (z. B. Antike, Österreichische Geschichte 1); andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt, Linz) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte · Bachelor, 1. Studienjahr",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "STEOP 1: Grundlagen historisch-kulturwissenschaftlichen Denkens",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l01",
+    "eu-year-at-advanced-uni-ba-1-l02",
+    "eu-year-at-advanced-uni-ba-1-l03",
+    "eu-year-at-advanced-uni-ba-1-l04"
+   ]
+  },
+  {
+   "title": "STEOP 2: Einführung in das Studium der Geschichtswissenschaft",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l05",
+    "eu-year-at-advanced-uni-ba-1-l06",
+    "eu-year-at-advanced-uni-ba-1-l07",
+    "eu-year-at-advanced-uni-ba-1-l08",
+    "eu-year-at-advanced-uni-ba-1-l09",
+    "eu-year-at-advanced-uni-ba-1-l10"
+   ]
+  },
+  {
+   "title": "M 2: Theorien in der Geschichtswissenschaft und Wissenschaftstheorie",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l11",
+    "eu-year-at-advanced-uni-ba-1-l12",
+    "eu-year-at-advanced-uni-ba-1-l13",
+    "eu-year-at-advanced-uni-ba-1-l14",
+    "eu-year-at-advanced-uni-ba-1-l15"
+   ]
+  },
+  {
+   "title": "M 1: Quellen und Methoden",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l16",
+    "eu-year-at-advanced-uni-ba-1-l17",
+    "eu-year-at-advanced-uni-ba-1-l18",
+    "eu-year-at-advanced-uni-ba-1-l19",
+    "eu-year-at-advanced-uni-ba-1-l20"
+   ]
+  },
+  {
+   "title": "M 2: Recherchetechniken und wissenschaftliches Schreiben",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l21",
+    "eu-year-at-advanced-uni-ba-1-l22",
+    "eu-year-at-advanced-uni-ba-1-l23",
+    "eu-year-at-advanced-uni-ba-1-l24"
+   ]
+  },
+  {
+   "title": "M 3/M 4: Überblicksvorlesungen im ersten Studienjahr",
+   "keys": [
+    "eu-year-at-advanced-uni-ba-1-l25",
+    "eu-year-at-advanced-uni-ba-1-l26"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-advanced-uni-ba-1-l01": {
+   "de": {
+    "title": "Kultur als Bedeutungsgewebe: die kulturwissenschaftliche Perspektive",
+    "theory": "Kulturwissenschaftliches Denken fragt nicht nur, was geschah, sondern welche Bedeutungen Menschen ihren Handlungen, Dingen und Ereignissen gaben. Der Ethnologe Clifford Geertz beschrieb Kultur 1973 als „selbstgesponnenes Bedeutungsgewebe“ und forderte eine „dichte Beschreibung“, die Handlungen in ihrem Bedeutungszusammenhang deutet. Für Historikerinnen und Historiker heißt das: Rituale, Kleidung, Sprache, Bilder oder Feste sind Quellen für Weltdeutungen. Kultur ist dabei kein fester Besitz einer Gruppe, sondern wird ausgehandelt, verändert und angeeignet. Die Perspektive ergänzt politik- und sozialgeschichtliche Zugänge, ersetzt sie aber nicht.",
+    "sample": "Ein Augenzwinkern kann ein Lidreflex, ein Signal unter Verschworenen oder die Parodie eines Signals sein – äußerlich gleich, in der Bedeutung grundverschieden (eigene Zusammenfassung eines Beispiels, das Geertz vom Philosophen Gilbert Ryle übernahm).",
+    "worked": "Das Beispiel zeigt, dass eine „dünne“ Beschreibung (Lid bewegt sich) nicht genügt. Erst der Kontext – wer, für wen, mit welchen Codes – macht das Verhalten verständlich. Übertragen auf Geschichte: Eine Huldigung, ein Kniefall oder ein Fahnenschwenken muss aus dem Zeichensystem ihrer Zeit gedeutet werden.",
+    "exercises": [
+     "Was unterscheidet eine dichte von einer dünnen Beschreibung?",
+     "Warum ist Kultur kein fester Besitz einer Gruppe?",
+     "Nennen Sie drei Quellenarten, die für kulturgeschichtliche Fragen besonders ergiebig sind.",
+     "Wenden Sie die dichte Beschreibung auf ein historisches Ritual Ihrer Wahl an.",
+     "Diskutieren Sie Grenzen der kulturwissenschaftlichen Perspektive."
+    ],
+    "test": [
+     "Wer prägte den Begriff der dichten Beschreibung?",
+     "In welchem Jahr erschien Geertz’ einflussreiche Aufsatzsammlung zur Interpretation von Kulturen?",
+     "Mit welchem Bild beschrieb Geertz Kultur?",
+     "Welches Alltagsbeispiel verwendete Geertz zur Veranschaulichung?",
+     "Welche Zugänge ergänzt die kulturwissenschaftliche Perspektive?"
+    ],
+    "steps": [
+     "Beschreiben Sie das Verhalten zunächst äußerlich.",
+     "Bestimmen Sie Akteure, Publikum und Situation.",
+     "Rekonstruieren Sie die zeitgenössischen Codes.",
+     "Deuten Sie die Bedeutung im Kontext.",
+     "Achtung: Kulturgeschichte ist keine Geschichte der „hohen Kultur“ – auch Alltagspraktiken sind Kultur."
+    ],
+    "answers": [
+     "Clifford Geertz.",
+     "1973.",
+     "Als selbstgesponnenes Bedeutungsgewebe.",
+     "Das Augenzwinkern.",
+     "Politik- und sozialgeschichtliche Zugänge."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l02": {
+   "de": {
+    "title": "Zeit und Zeitlichkeit: Erfahrungsraum und Erwartungshorizont",
+    "theory": "Geschichtswissenschaft arbeitet mit Zeit, doch Zeit ist selbst historisch. Reinhart Koselleck unterschied den „Erfahrungsraum“, die gegenwärtige Vergangenheit, vom „Erwartungshorizont“, der vergegenwärtigten Zukunft. In der Neuzeit, besonders in der von ihm so genannten „Sattelzeit“ (ca. 1750–1850), seien beide auseinandergetreten: Man erwartete Fortschritt und Neues statt Wiederholung. Fernand Braudel unterschied drei Zeitschichten: die fast unbewegliche Zeit der Geographie (longue durée), die mittlere Zeit von Wirtschaft und Gesellschaft (Konjunkturen) und die schnelle Zeit der Ereignisse. Hinzu kommt die Vielfalt der Zeitrechnungen und Kalender.",
+    "sample": "Ein Bauer um 1500 erwartet, dass das Leben seiner Enkel dem eigenen gleicht; eine Fabrikarbeiterin um 1900 hofft, dass ihre Kinder es durch Bildung „besser haben“ werden (eigene Gegenüberstellung).",
+    "worked": "Die Gegenüberstellung veranschaulicht Kosellecks These: Mit beschleunigtem Wandel öffnet sich die Zukunft und wird planbar und gestaltbar. Für die Quellenarbeit bedeutet das, nach Zeitvorstellungen der Akteure zu fragen, statt unsere Fortschrittserwartung in die Vergangenheit zu projizieren.",
+    "exercises": [
+     "Erklären Sie Erfahrungsraum und Erwartungshorizont.",
+     "Was versteht Koselleck unter der Sattelzeit?",
+     "Beschreiben Sie Braudels drei Zeitschichten.",
+     "Ordnen Sie ein historisches Ereignis allen drei Zeitschichten zu.",
+     "Warum ist die Vorstellung linearen Fortschritts selbst historisch?"
+    ],
+    "test": [
+     "Welchen Zeitraum bezeichnet Koselleck als Sattelzeit?",
+     "Wie heißt Braudels Zeitschicht der fast unbeweglichen Geschichte?",
+     "Welche Zeitschicht ist bei Braudel die schnellste?",
+     "Was bezeichnet Koselleck als vergegenwärtigte Zukunft?",
+     "Welcher Historiker prägte das Begriffspaar Erfahrungsraum und Erwartungshorizont?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Zeitvorstellung der Quelle.",
+     "Unterscheiden Sie Erfahrung und Erwartung.",
+     "Ordnen Sie Prozesse den Zeitschichten zu.",
+     "Vermeiden Sie Rückprojektion heutiger Vorstellungen.",
+     "Achtung: Die Sattelzeit ist ein heuristisches Modell, keine scharf abgegrenzte Epoche."
+    ],
+    "answers": [
+     "Etwa 1750 bis 1850.",
+     "Longue durée.",
+     "Die Zeit der Ereignisse.",
+     "Den Erwartungshorizont.",
+     "Reinhart Koselleck."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l03": {
+   "de": {
+    "title": "Gedächtnis und Erinnerung als Forschungsgegenstand",
+    "theory": "Maurice Halbwachs zeigte in den 1920er-Jahren, dass Erinnerung sozial bedingt ist: Individuen erinnern sich in Bezugsrahmen von Gruppen („mémoire collective“). Jan und Aleida Assmann unterschieden das kommunikative Gedächtnis, das mündlich über etwa drei Generationen (80–100 Jahre) weitergegeben wird, vom kulturellen Gedächtnis, das durch Texte, Riten, Denkmäler und Institutionen langfristig gesichert wird. Pierre Nora sammelte in den „Lieux de mémoire“ Erinnerungsorte Frankreichs, die nicht nur Orte, sondern auch Symbole, Texte oder Gedenktage sein können. Geschichtswissenschaft und Erinnerung sind verwandt, aber verschieden: Wissenschaft prüft und kritisiert, Erinnerung stiftet Identität.",
+    "sample": "Wenn die letzten Zeitzeuginnen und Zeitzeugen der NS-Zeit sterben, wechselt die Erinnerung vom kommunikativen ins kulturelle Gedächtnis – in Museen, Gedenkstätten, Schulbücher und digitale Archive (eigene Anwendung).",
+    "worked": "Die Anwendung zeigt, warum der Übergang heute so intensiv diskutiert wird: Wer erzählt künftig, und in welcher Form? Für Historikerinnen und Historiker ist Erinnerungskultur selbst eine Quelle: Man untersucht, wann, warum und von wem etwas erinnert oder vergessen wurde.",
+    "exercises": [
+     "Was meinte Halbwachs mit kollektivem Gedächtnis?",
+     "Unterscheiden Sie kommunikatives und kulturelles Gedächtnis.",
+     "Was sind Erinnerungsorte im Sinne Noras?",
+     "Wie unterscheiden sich Geschichtswissenschaft und Erinnerung?",
+     "Analysieren Sie einen österreichischen Erinnerungsort nach diesen Begriffen."
+    ],
+    "test": [
+     "Welcher Soziologe prägte den Begriff des kollektiven Gedächtnisses?",
+     "Wie viele Jahre umfasst das kommunikative Gedächtnis etwa?",
+     "Wer unterschied kommunikatives und kulturelles Gedächtnis?",
+     "Wer gab das Werk über die Erinnerungsorte Frankreichs heraus?",
+     "Wie lautet der französische Originalbegriff für Erinnerungsorte?"
+    ],
+    "steps": [
+     "Klären Sie, wer erinnert.",
+     "Bestimmen Sie Medien und Träger der Erinnerung.",
+     "Fragen Sie nach Auswahl und Auslassung.",
+     "Vergleichen Sie mit dem Forschungsstand.",
+     "Achtung: Ein Erinnerungsort muss kein geografischer Ort sein – auch ein Lied oder ein Datum kann einer sein."
+    ],
+    "answers": [
+     "Maurice Halbwachs.",
+     "Etwa 80 bis 100 Jahre.",
+     "Jan und Aleida Assmann.",
+     "Pierre Nora.",
+     "Lieux de mémoire."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l04": {
+   "de": {
+    "title": "Repräsentation und Konstruktion: der „linguistic turn“",
+    "theory": "Seit den 1970er-Jahren betonten Theoretiker, dass Geschichte immer sprachlich verfasst ist. Hayden White argumentierte in „Metahistory“ (1973), dass Historiker ihre Darstellungen nach literarischen Mustern gestalten, etwa als Romanze, Tragödie, Komödie oder Satire („emplotment“). Der „linguistic turn“ machte bewusst, dass Quellen Texte mit eigener Rhetorik sind und dass Begriffe Wirklichkeit ordnen. Michel Foucault untersuchte Diskurse, also Regeln des Sagbaren, und ihre Verbindung mit Macht. Kritiker warnten vor Relativismus. Heute gilt weitgehend: Darstellungen sind Konstruktionen, aber sie sind an Quellen gebunden und überprüfbar – nicht jede Erzählung ist gleich gültig.",
+    "sample": "Die Revolution von 1848 lässt sich als Tragödie erzählen (gescheiterte Freiheit) oder als Vorgeschichte späterer Erfolge wie der Grundrechte von 1867 (eigenes Beispiel).",
+    "worked": "Beide Erzählungen stützen sich auf dieselben Tatsachen, ordnen sie aber unterschiedlich. Der Erzählrahmen beeinflusst, was als Höhepunkt oder Ende erscheint. Wer Darstellungen liest, fragt deshalb nach Plot, Anfang, Ende und Bewertung – und prüft, ob die Belege die Deutung tragen.",
+    "exercises": [
+     "Was bedeutet „emplotment“ bei Hayden White?",
+     "Was veränderte der linguistic turn in der Geschichtswissenschaft?",
+     "Was versteht Foucault unter Diskurs?",
+     "Welche Kritik wurde am linguistic turn geübt?",
+     "Erzählen Sie ein Ereignis in zwei unterschiedlichen Plots."
+    ],
+    "test": [
+     "In welchem Jahr erschien Hayden Whites „Metahistory“?",
+     "Welche vier Erzählmuster unterscheidet White?",
+     "Welcher französische Denker untersuchte Diskurse und Macht?",
+     "Wie nennt man die sprachkritische Wende in den Geisteswissenschaften?",
+     "Woran bleibt eine historische Darstellung trotz Konstruktion gebunden?"
+    ],
+    "steps": [
+     "Bestimmen Sie Anfang und Ende der Erzählung.",
+     "Erkennen Sie das Erzählmuster.",
+     "Prüfen Sie Belege für die Deutung.",
+     "Vergleichen Sie alternative Erzählungen.",
+     "Achtung: Konstruktion heißt nicht Erfindung – Darstellungen müssen sich an Quellen messen lassen."
+    ],
+    "answers": [
+     "1973.",
+     "Romanze, Tragödie, Komödie und Satire.",
+     "Michel Foucault.",
+     "Linguistic turn.",
+     "An die Quellen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l05": {
+   "de": {
+    "title": "Was ist Geschichte? Geschehen, Erzählung und Wissenschaft",
+    "theory": "Das Wort Geschichte bezeichnet zweierlei: das vergangene Geschehen (lateinisch res gestae) und die Erzählung darüber (historia rerum gestarum). Vergangenheit ist uns nur über Überreste und Berichte zugänglich; Geschichte als Wissenschaft rekonstruiert sie methodisch kontrolliert. Johann Gustav Droysen beschrieb die Methode als „forschend verstehen“. Das Bachelorstudium Geschichte an der Universität Wien umfasst 180 ECTS, davon 120 in Pflichtmodulen und 60 in Erweiterungscurricula oder Zusätzlichen Wahlmodulen. Es beginnt mit der Studieneingangs- und Orientierungsphase (STEOP) mit 16 ECTS, die Voraussetzung für die Module M 1 bis M 5 ist.",
+    "sample": "Ein Familienfoto von 1955, die Erzählung der Großmutter darüber und ein Aufsatz über Wiederaufbau in Österreich beziehen sich auf dieselbe Zeit, sind aber Überrest, Erinnerung und Darstellung (eigenes Beispiel).",
+    "worked": "Die Unterscheidung zeigt die Ebenen historischer Erkenntnis: Das Foto ist ein Überrest, die Erzählung eine spätere Erinnerung, der Aufsatz eine wissenschaftliche Darstellung. Erst aus der Verbindung kritisch geprüfter Quellen entsteht Geschichte als Wissenschaft.",
+    "exercises": [
+     "Erklären Sie den Doppelsinn des Wortes Geschichte.",
+     "Was meinte Droysen mit „forschend verstehen“?",
+     "Wie ist das Bachelorstudium Geschichte in Wien aufgebaut?",
+     "Ordnen Sie die drei Materialien des Beispiels den Ebenen zu.",
+     "Warum ist Vergangenheit nur indirekt zugänglich?"
+    ],
+    "test": [
+     "Wie lautet der lateinische Ausdruck für das vergangene Geschehen?",
+     "Wer beschrieb die historische Methode als forschend verstehen?",
+     "Wie viele ECTS umfasst das Bachelorstudium Geschichte in Wien?",
+     "Wie viele ECTS hat die STEOP?",
+     "Für welche Module ist die STEOP Voraussetzung?"
+    ],
+    "steps": [
+     "Unterscheiden Sie Geschehen und Erzählung.",
+     "Bestimmen Sie die Art des Materials.",
+     "Prüfen Sie die Quellen kritisch.",
+     "Verbinden Sie Befunde zu einer Darstellung.",
+     "Achtung: Auch Ihre eigene Darstellung ist später eine Quelle für die Wissenschaftsgeschichte."
+    ],
+    "answers": [
+     "Res gestae.",
+     "Johann Gustav Droysen.",
+     "180 ECTS.",
+     "16 ECTS.",
+     "Für M 1 bis M 5."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l06": {
+   "de": {
+    "title": "Quelle und Darstellung: Überrest und Tradition",
+    "theory": "Quellen sind alle Zeugnisse, aus denen Kenntnis über die Vergangenheit gewonnen werden kann: Texte, Bilder, Gegenstände, Bauten, Tonaufnahmen, Daten. Darstellungen sind spätere Deutungen auf Grundlage von Quellen. Droysen unterschied Überreste, die unmittelbar aus dem Geschehen stammen und nicht zur Überlieferung geschaffen wurden (etwa Rechnungen, Werkzeuge, Urkunden), von Traditionen, die absichtlich Nachrichten weitergeben wollen (Chroniken, Memoiren, Denkmäler). Ernst Bernheim systematisierte die Quellenkunde 1889 in seinem „Lehrbuch der historischen Methode“. Die Unterscheidung ist funktional: Dieselbe Quelle kann je nach Frage Überrest oder Tradition sein.",
+    "sample": "Eine Autobiografie eines Politikers ist Tradition, wenn man wissen will, was er über ein Ereignis berichtet; sie ist Überrest, wenn man untersucht, wie Politiker um 1960 sich selbst darstellen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass die Fragestellung die Quellenfunktion bestimmt. Traditionen enthalten eine Absicht, die man kritisch berücksichtigen muss; Überreste sind oft unabsichtlich aufschlussreich. Gute Quellenarbeit nutzt beide Lesarten bewusst.",
+    "exercises": [
+     "Was ist eine historische Quelle?",
+     "Unterscheiden Sie Überrest und Tradition.",
+     "Warum ist die Unterscheidung funktional?",
+     "Ordnen Sie fünf Quellen den beiden Arten zu und begründen Sie.",
+     "Wie verändert die Fragestellung die Lesart einer Autobiografie?"
+    ],
+    "test": [
+     "Wer unterschied Überreste und Traditionen?",
+     "Wer verfasste 1889 ein Lehrbuch der historischen Methode?",
+     "Welche Quellenart will absichtlich Nachrichten überliefern?",
+     "Ist eine mittelalterliche Rechnung meist Überrest oder Tradition?",
+     "Was bestimmt die Funktion einer Quelle?"
+    ],
+    "steps": [
+     "Formulieren Sie Ihre Fragestellung.",
+     "Bestimmen Sie die Entstehungsabsicht.",
+     "Ordnen Sie die Quelle funktional zu.",
+     "Berücksichtigen Sie Absicht oder Unabsichtlichkeit.",
+     "Achtung: Auch Überreste sind nicht „objektiv“ – sie sind ausgewählt, überliefert und manchmal gefälscht."
+    ],
+    "answers": [
+     "Johann Gustav Droysen.",
+     "Ernst Bernheim.",
+     "Die Tradition.",
+     "Überrest.",
+     "Die Fragestellung."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l07": {
+   "de": {
+    "title": "Quellenkritik: äußere und innere Kritik",
+    "theory": "Quellenkritik prüft Echtheit, Herkunft und Aussagewert einer Quelle. Die äußere Kritik fragt nach Material, Schrift, Überlieferung, Datierung und Echtheit; die innere Kritik nach Verfasser, Adressaten, Absicht, Standort, Informationsgrad und Glaubwürdigkeit. Ein klassisches Beispiel ist die „Konstantinische Schenkung“, eine Urkunde, nach der Kaiser Konstantin dem Papst Herrschaft über den Westen übertragen habe. Der Humanist Lorenzo Valla wies um 1440 anhand von Sprache und Anachronismen nach, dass sie eine Fälschung des Frühmittelalters war. Fälschungen sind für Historiker dennoch Quellen – für die Zeit und die Interessen ihrer Fälscher.",
+    "sample": "Ein Brief, angeblich von 1848, verwendet das Wort „Telefon“ und ist mit Kugelschreiber geschrieben (eigenes, konstruiertes Beispiel).",
+    "worked": "Beide Merkmale sind Anachronismen: Das Telefon und der Kugelschreiber gab es 1848 noch nicht. Die äußere Kritik (Schreibmittel) und die innere Kritik (Wortschatz) widerlegen die angebliche Datierung. Danach fragt man, wann, von wem und wozu die Fälschung hergestellt wurde.",
+    "exercises": [
+     "Was prüft die äußere Quellenkritik?",
+     "Was prüft die innere Quellenkritik?",
+     "Wie wies Lorenzo Valla die Fälschung der Konstantinischen Schenkung nach?",
+     "Warum sind Fälschungen dennoch Quellen?",
+     "Entwickeln Sie eine Checkliste für die Kritik eines Zeitungsartikels von 1900."
+    ],
+    "test": [
+     "Welcher Humanist entlarvte die Konstantinische Schenkung?",
+     "Um welches Jahr gelang ihm dieser Nachweis?",
+     "Wem sollte die Konstantinische Schenkung Herrschaft übertragen?",
+     "Wie nennt man ein Element, das nicht in die angebliche Entstehungszeit passt?",
+     "Welche Art der Kritik prüft Schrift und Material?"
+    ],
+    "steps": [
+     "Prüfen Sie Material und Überlieferung.",
+     "Untersuchen Sie Sprache und Anachronismen.",
+     "Bestimmen Sie Verfasser und Absicht.",
+     "Bewerten Sie Glaubwürdigkeit und Aussagewert.",
+     "Achtung: Eine echte Quelle kann trotzdem falsche Aussagen enthalten – Echtheit ist nicht gleich Wahrheit."
+    ],
+    "answers": [
+     "Lorenzo Valla.",
+     "Um 1440.",
+     "Dem Papst.",
+     "Anachronismus.",
+     "Die äußere Kritik."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l08": {
+   "de": {
+    "title": "Historische Hilfswissenschaften",
+    "theory": "Die Historischen Hilfs- oder Grundwissenschaften stellen Werkzeuge zur Erschließung von Quellen bereit. Die Paläographie lehrt das Lesen alter Schriften, die Diplomatik (Urkundenlehre) untersucht Aufbau, Formeln und Echtheit von Urkunden. Die Chronologie erschließt Zeitrechnung und Datierung, etwa nach Heiligenfesten. Die Sphragistik untersucht Siegel, die Heraldik Wappen, die Numismatik Münzen, die Genealogie Abstammung und Verwandtschaft. In Wien hat das 1854 gegründete Institut für Österreichische Geschichtsforschung (IÖG) eine lange Tradition in diesen Fächern; große Editionsunternehmen wie die Monumenta Germaniae Historica (seit 1819) veröffentlichen Quellen kritisch.",
+    "sample": "Eine Urkunde ist datiert „am Montag nach Martini 1350“. Mithilfe eines Kalenderwerks bestimmt man, dass Martini der 11. November ist, und ermittelt den folgenden Montag (eigenes Beispiel).",
+    "worked": "Mittelalterliche Datierungen nach Festtagen waren üblich. Die Chronologie liefert Hilfsmittel wie Festkalender und Tabellen, um sie in moderne Daten umzurechnen. Erst die richtige Datierung erlaubt, eine Urkunde in Ereignisse einzuordnen.",
+    "exercises": [
+     "Was untersucht die Paläographie?",
+     "Wozu dient die Diplomatik?",
+     "Wie hilft die Chronologie bei mittelalterlichen Datierungen?",
+     "Ordnen Sie Siegel, Wappen und Münzen den Hilfswissenschaften zu.",
+     "Welche Bedeutung hat das IÖG für die Hilfswissenschaften in Österreich?"
+    ],
+    "test": [
+     "Welche Hilfswissenschaft untersucht Siegel?",
+     "Welche Hilfswissenschaft untersucht Wappen?",
+     "Wann wurde das Institut für Österreichische Geschichtsforschung gegründet?",
+     "Seit wann gibt es die Monumenta Germaniae Historica?",
+     "Auf welches Datum fällt der Martinstag?"
+    ],
+    "steps": [
+     "Bestimmen Sie den Quellentyp.",
+     "Wählen Sie die passende Hilfswissenschaft.",
+     "Nutzen Sie Hilfsmittel wie Kalender oder Schrifttafeln.",
+     "Verbinden Sie den Befund mit Ihrer Frage.",
+     "Achtung: Ohne Paläographie bleiben viele Archivquellen unlesbar – auch Kurrentschrift des 19. Jahrhunderts muss man lernen."
+    ],
+    "answers": [
+     "Die Sphragistik.",
+     "Die Heraldik.",
+     "1854.",
+     "Seit 1819.",
+     "Auf den 11. November."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l09": {
+   "de": {
+    "title": "Theorien und Geschichte von Quellen und Medien",
+    "theory": "Quellen sind an Medien gebunden, und Medien prägen, was überliefert wird. Um 3200 v. Chr. entstand in Mesopotamien die Keilschrift, etwa zur gleichen Zeit in Ägypten die Hieroglyphen. Papyrus, später Pergament und ab dem Hochmittelalter in Europa zunehmend Papier bestimmten Haltbarkeit und Kosten. Der Buchdruck mit beweglichen Lettern (Gutenberg, um 1450) vervielfältigte Texte. Mit der Fotografie (1839) und dem Film (ab 1895) kamen technische Bildmedien hinzu, im 20. Jahrhundert Radio, Fernsehen und schließlich digitale Medien. Digital entstandene Quellen („born digital“) stellen Archive vor neue Probleme der Speicherung und Auswahl. Medien sind nie neutral: Sie formen Inhalte und Wahrnehmung.",
+    "sample": "Ein Archiv bewahrt Pergamenturkunden aus dem 13. Jahrhundert lesbar auf, kann aber E-Mails einer Behörde von 1998 nicht mehr öffnen, weil Programm und Datenträger veraltet sind (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt das Paradox der Überlieferung: Alte Medien sind oft haltbarer als neue. Digitale Langzeitarchivierung erfordert Migration und Standards. Für die Geschichtswissenschaft der Zukunft entscheidet sich heute, welche digitalen Quellen erhalten bleiben.",
+    "exercises": [
+     "Wann und wo entstand die Keilschrift?",
+     "Welche Beschreibstoffe prägten die Überlieferung?",
+     "Was veränderte der Buchdruck?",
+     "Welche Medien kamen im 19. und 20. Jahrhundert hinzu?",
+     "Welche Probleme bringen „born digital“-Quellen mit sich?"
+    ],
+    "test": [
+     "Um welches Jahr entstand die Keilschrift?",
+     "In welchem Jahr wurde die Fotografie öffentlich vorgestellt?",
+     "Ab welchem Jahr gab es öffentliche Filmvorführungen?",
+     "Wer entwickelte den Buchdruck mit beweglichen Lettern in Europa?",
+     "Wie nennt man Quellen, die digital entstanden sind?"
+    ],
+    "steps": [
+     "Bestimmen Sie das Medium der Quelle.",
+     "Fragen Sie nach Eigenschaften und Grenzen des Mediums.",
+     "Untersuchen Sie Überlieferungschancen.",
+     "Berücksichtigen Sie mediale Prägung der Aussage.",
+     "Achtung: Was nicht überliefert wurde, hat trotzdem existiert – Überlieferungslücken sind kein Beweis für Nichtgeschehen."
+    ],
+    "answers": [
+     "Um 3200 v. Chr.",
+     "1839.",
+     "Ab 1895.",
+     "Johannes Gutenberg.",
+     "Born digital."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l10": {
+   "de": {
+    "title": "Epochen und Periodisierung",
+    "theory": "Epochen sind von Historikern gesetzte Ordnungsbegriffe, keine natürlichen Einheiten. Die Dreiteilung in Antike, Mittelalter und Neuzeit geht auf Humanisten zurück, die zwischen der bewunderten Antike und ihrer eigenen Zeit ein „mittleres Zeitalter“ sahen; der Gelehrte Christoph Cellarius verbreitete sie Ende des 17. Jahrhunderts in Lehrbüchern. Das Wiener Curriculum folgt dieser Gliederung in seinen Epochen-Vorlesungen: Antike, Mittelalter (ca. 400 bis ca. 1500), Neuzeit (ca. 1500 bis ca. 1914) und Zeitgeschichte (20. und 21. Jahrhundert). Periodisierungen sind eurozentrisch und hängen von Kriterien ab: politische, wirtschaftliche oder kulturelle Umbrüche ergeben verschiedene Grenzen.",
+    "sample": "Für die Geschichte Chinas oder Afrikas passt der Begriff „Mittelalter“ kaum, weil die Ereignisse, an denen er in Europa hängt, dort keine Rolle spielten (eigenes Beispiel).",
+    "worked": "Das Beispiel macht den Eurozentrismus der Dreiteilung sichtbar. Globalgeschichte sucht deshalb andere Gliederungen, etwa nach Verflechtungen. Wer eine Epochengrenze verwendet, sollte das Kriterium nennen und sich ihrer Vorläufigkeit bewusst sein.",
+    "exercises": [
+     "Woher stammt die Dreiteilung Antike – Mittelalter – Neuzeit?",
+     "Welche Rolle spielte Christoph Cellarius?",
+     "Welche Epochengrenzen verwendet das Wiener Curriculum?",
+     "Warum ist die Dreiteilung eurozentrisch?",
+     "Begründen Sie eine alternative Epochengrenze nach einem selbst gewählten Kriterium."
+    ],
+    "test": [
+     "Welcher Gelehrte verbreitete die Dreiteilung Ende des 17. Jahrhunderts?",
+     "Welche Gruppe sah zuerst ein mittleres Zeitalter?",
+     "Bis wann reicht das Mittelalter im Wiener Curriculum ungefähr?",
+     "Bis wann reicht die Neuzeit im Wiener Curriculum ungefähr?",
+     "Was bestimmt, wo eine Epochengrenze gezogen wird?"
+    ],
+    "steps": [
+     "Nennen Sie das Kriterium der Grenze.",
+     "Prüfen Sie, für welchen Raum sie gilt.",
+     "Erwägen Sie Alternativen.",
+     "Verwenden Sie Epochen als Werkzeuge.",
+     "Achtung: Epochenjahre wie 476, 1492 oder 1914 sind Symboldaten – Zeitgenossen erlebten keinen „Epochenwechsel“ an einem Tag."
+    ],
+    "answers": [
+     "Christoph Cellarius.",
+     "Die Humanisten.",
+     "Bis ca. 1500.",
+     "Bis ca. 1914.",
+     "Das gewählte Kriterium."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l11": {
+   "de": {
+    "title": "Historismus: Ranke und die Verwissenschaftlichung der Geschichte",
+    "theory": "Im 19. Jahrhundert wurde Geschichte zur Universitätsdisziplin. Leopold von Ranke formulierte 1824 den Anspruch, zu zeigen, „wie es eigentlich gewesen“. Er stützte sich auf Archivquellen, besonders diplomatische Berichte, und führte das Seminar als Lehrform ein. Der Historismus betonte die Individualität jeder Epoche („jede Epoche ist unmittelbar zu Gott“) und das Verstehen aus ihrem eigenen Zusammenhang. Kritik richtete sich später gegen die Konzentration auf Staaten, große Männer und Politik sowie gegen die Nähe vieler Historiker zum Nationalstaat. Dennoch prägen Quellenkritik und Archivarbeit bis heute die Disziplin.",
+    "sample": "Ein Historiker um 1880 schreibt eine Geschichte der Habsburgermonarchie fast ausschließlich aus Gesandtschaftsberichten; Bauern, Frauen und Arbeiter kommen kaum vor (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt Stärke und Grenze des Historismus: genaue Quellenarbeit, aber eine Auswahl, die Perspektiven der Mächtigen bevorzugt. Spätere Ansätze erweiterten Quellen und Fragen, ohne die Grundsätze der Quellenkritik aufzugeben.",
+    "exercises": [
+     "Was meinte Ranke mit „wie es eigentlich gewesen“?",
+     "Welche Quellen bevorzugte er?",
+     "Was betont der Historismus?",
+     "Welche Kritik wurde am Historismus geübt?",
+     "Welche Elemente des Historismus gelten bis heute?"
+    ],
+    "test": [
+     "In welchem Jahr formulierte Ranke seinen berühmten Anspruch?",
+     "Welche Lehrform führte Ranke an der Universität ein?",
+     "Welche Quellen nutzte Ranke besonders?",
+     "Wie heißt Rankes Satz über die Individualität der Epochen?",
+     "Auf welche Akteure konzentrierte sich der Historismus vor allem?"
+    ],
+    "steps": [
+     "Erklären Sie Rankes Anspruch.",
+     "Beschreiben Sie Methode und Quellen.",
+     "Benennen Sie Leerstellen.",
+     "Würdigen Sie das Erbe kritisch.",
+     "Achtung: „Wie es eigentlich gewesen“ meint eher „wie es wesentlich war“ – nicht naive Abbildung."
+    ],
+    "answers": [
+     "1824.",
+     "Das Seminar.",
+     "Diplomatische Berichte aus Archiven.",
+     "„Jede Epoche ist unmittelbar zu Gott.“",
+     "Auf Staaten, Herrscher und Politik."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l12": {
+   "de": {
+    "title": "Die Annales-Schule und die Strukturgeschichte",
+    "theory": "1929 gründeten Marc Bloch und Lucien Febvre in Straßburg die Zeitschrift „Annales d’histoire économique et sociale“. Sie kritisierten eine Geschichte der Ereignisse und Staatsaktionen und forderten eine „histoire totale“, die Wirtschaft, Gesellschaft, Mentalitäten und Raum einbezieht und mit Nachbarwissenschaften wie Geographie, Soziologie und Psychologie arbeitet. Bloch untersuchte etwa den Glauben an die heilende Kraft der Könige. Fernand Braudel schrieb über das Mittelmeer zur Zeit Philipps II. (1949) und entwickelte das Modell der Zeitschichten. Marc Bloch wurde 1944 als Mitglied der Résistance von der Gestapo erschossen.",
+    "sample": "Statt der Schlacht von Lepanto 1571 stellt eine Darstellung Getreidepreise, Schifffahrtswege und Klima des Mittelmeers ins Zentrum (eigenes Beispiel im Stil Braudels).",
+    "worked": "Das Beispiel zeigt die Verschiebung von Ereignissen zu Strukturen: Langfristige Bedingungen erklären oft mehr als einzelne Entscheidungen. Kritiker bemängelten, dass Menschen als Handelnde dabei verschwinden können. Gute Darstellungen verbinden Struktur und Handlung.",
+    "exercises": [
+     "Was kritisierten Bloch und Febvre an der traditionellen Geschichtsschreibung?",
+     "Was bedeutet „histoire totale“?",
+     "Welche Nachbarwissenschaften bezog die Annales-Schule ein?",
+     "Worüber schrieb Braudel sein Hauptwerk?",
+     "Welche Grenzen hat ein strukturgeschichtlicher Zugang?"
+    ],
+    "test": [
+     "In welchem Jahr wurde die Zeitschrift Annales gegründet?",
+     "Welche beiden Historiker gründeten sie?",
+     "In welcher Stadt entstand die Zeitschrift?",
+     "Wann erschien Braudels Werk über das Mittelmeer?",
+     "Wie starb Marc Bloch?"
+    ],
+    "steps": [
+     "Erklären Sie das Programm der Annales.",
+     "Vergleichen Sie Ereignis- und Strukturgeschichte.",
+     "Wenden Sie den Ansatz auf ein Thema an.",
+     "Beurteilen Sie Stärken und Grenzen.",
+     "Achtung: Die Annales-Schule war keine geschlossene Lehre – ihre Generationen setzten sehr unterschiedliche Schwerpunkte."
+    ],
+    "answers": [
+     "1929.",
+     "Marc Bloch und Lucien Febvre.",
+     "In Straßburg.",
+     "1949.",
+     "Er wurde 1944 als Résistance-Mitglied von der Gestapo erschossen."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l13": {
+   "de": {
+    "title": "Gesellschaftsgeschichte, neue Kulturgeschichte und Mikrogeschichte",
+    "theory": "In der Bundesrepublik entwickelte die „Bielefelder Schule“ um Hans-Ulrich Wehler und Jürgen Kocka ab den 1970er-Jahren eine „Historische Sozialwissenschaft“, die mit Theorien und Begriffen der Sozialwissenschaften Strukturen und Prozesse wie Industrialisierung oder Klassenbildung erklären wollte. Ab den 1980er-Jahren wandte sich die neue Kulturgeschichte Wahrnehmungen, Symbolen und Erfahrungen zu. Die italienische Mikrogeschichte untersuchte kleine Einheiten intensiv: Carlo Ginzburg rekonstruierte in „Der Käse und die Würmer“ (1976) das Weltbild des Müllers Menocchio aus Inquisitionsakten. Alltagsgeschichte fragte nach dem Leben „gewöhnlicher“ Menschen. Diese Zugänge ergänzen einander.",
+    "sample": "Eine Studie untersucht die Industrialisierung eines Tals in der Obersteiermark erst mit Lohn- und Produktionsstatistiken, dann mit Tagebüchern einer Arbeiterfamilie (eigenes Beispiel).",
+    "worked": "Das Beispiel verbindet Makro- und Mikroperspektive: Statistiken zeigen Strukturen, Tagebücher Erfahrungen und Deutungen. Die Kombination erlaubt, zu prüfen, ob große Erklärungen im Kleinen zutreffen, und Abweichungen zu entdecken.",
+    "exercises": [
+     "Was wollte die Historische Sozialwissenschaft erreichen?",
+     "Worin unterscheidet sich die neue Kulturgeschichte?",
+     "Was kennzeichnet die Mikrogeschichte?",
+     "Worum geht es in Ginzburgs Studie über Menocchio?",
+     "Wie lassen sich Makro- und Mikroperspektive verbinden?"
+    ],
+    "test": [
+     "Welche Historiker stehen für die Bielefelder Schule?",
+     "Wann erschien Ginzburgs „Der Käse und die Würmer“?",
+     "Welchen Beruf hatte Menocchio?",
+     "Aus welchen Akten rekonstruierte Ginzburg Menocchios Weltbild?",
+     "Aus welchem Land stammt die Mikrogeschichte?"
+    ],
+    "steps": [
+     "Unterscheiden Sie die Ansätze.",
+     "Wählen Sie passende Quellen.",
+     "Verbinden Sie Struktur und Erfahrung.",
+     "Prüfen Sie Verallgemeinerbarkeit.",
+     "Achtung: Mikrogeschichte ist kein „kleines Thema“ – sie stellt große Fragen an einen kleinen Ausschnitt."
+    ],
+    "answers": [
+     "Hans-Ulrich Wehler und Jürgen Kocka.",
+     "1976.",
+     "Müller.",
+     "Aus Inquisitionsakten.",
+     "Aus Italien."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l14": {
+   "de": {
+    "title": "Wissenschaftstheorie: Popper, Kuhn und die Geschichtswissenschaft",
+    "theory": "Wissenschaftstheorie fragt, was wissenschaftliche Erkenntnis auszeichnet. Karl Popper, in Wien geboren, forderte in der „Logik der Forschung“ (1934/35), dass wissenschaftliche Aussagen falsifizierbar sein müssen: Sie müssen an der Erfahrung scheitern können. Thomas S. Kuhn beschrieb 1962 in „Die Struktur wissenschaftlicher Revolutionen“, dass Wissenschaft in Paradigmen arbeitet, die in Krisen durch neue abgelöst werden. Für die Geschichtswissenschaft bedeutet das: Hypothesen müssen an Quellen überprüfbar sein; Forschungsrichtungen ändern sich auch mit neuen Fragen und Werten. Seit Wilhelm Dilthey wird diskutiert, ob Geisteswissenschaften eher „verstehen“ und Naturwissenschaften „erklären“.",
+    "sample": "Hypothese: „Die Pest 1348/49 führte in Ostösterreich zu steigenden Löhnen.“ Diese Aussage lässt sich an Lohnquellen prüfen und könnte widerlegt werden (eigenes Beispiel).",
+    "worked": "Die Hypothese ist falsifizierbar, weil Daten ihr widersprechen könnten. Eine Aussage wie „Die Pest war Gottes Strafe“ ist dagegen historisch-wissenschaftlich nicht prüfbar, wohl aber als zeitgenössische Deutung untersuchbar. So unterscheidet man prüfbare Thesen von Glaubensaussagen.",
+    "exercises": [
+     "Was bedeutet Falsifizierbarkeit?",
+     "Was versteht Kuhn unter einem Paradigma?",
+     "Was folgt daraus für historische Hypothesen?",
+     "Erklären Sie Diltheys Unterscheidung von Verstehen und Erklären.",
+     "Formulieren Sie eine falsifizierbare historische Hypothese."
+    ],
+    "test": [
+     "In welcher Stadt wurde Karl Popper geboren?",
+     "Wie heißt Poppers wissenschaftstheoretisches Hauptwerk?",
+     "In welchem Jahr erschien Kuhns Buch über wissenschaftliche Revolutionen?",
+     "Wie nennt Kuhn ein vorherrschendes wissenschaftliches Denkmodell?",
+     "Welcher Philosoph unterschied Verstehen und Erklären?"
+    ],
+    "steps": [
+     "Formulieren Sie eine klare Hypothese.",
+     "Bestimmen Sie Quellen zur Prüfung.",
+     "Suchen Sie gezielt nach Gegenbelegen.",
+     "Revidieren Sie die Hypothese bei Widerspruch.",
+     "Achtung: In der Geschichte sind Belege oft lückenhaft – Hypothesen werden selten endgültig bewiesen, aber begründet gestützt oder geschwächt."
+    ],
+    "answers": [
+     "In Wien.",
+     "„Logik der Forschung“.",
+     "1962.",
+     "Paradigma.",
+     "Wilhelm Dilthey."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l15": {
+   "de": {
+    "title": "Objektivität, Perspektivität und Standortgebundenheit",
+    "theory": "Schon Johann Martin Chladenius sprach 1752 vom „Sehepunkt“: Jeder Bericht ist von der Position des Beobachters geprägt. Historikerinnen und Historiker sind selbst standortgebunden – durch Zeit, Herkunft, Sprache, Werte und Forschungstradition. Daraus folgt nicht Beliebigkeit, sondern methodische Kontrolle: Offenlegung der Fragestellung, Prüfung an Quellen, Berücksichtigung mehrerer Perspektiven, Diskussion in der Fachgemeinschaft (intersubjektive Überprüfbarkeit). Max Weber forderte Werturteilsfreiheit in der Analyse, räumte aber ein, dass die Wahl der Themen wertgebunden ist. Der Historikerstreit 1986 zeigte, wie umstritten Deutungen der NS-Zeit sein können.",
+    "sample": "Ein österreichischer, ein tschechischer und ein ungarischer Historiker beschreiben den Ausgleich von 1867 mit unterschiedlicher Gewichtung, stützen sich aber auf dieselben Quellen (eigenes Beispiel).",
+    "worked": "Unterschiedliche Perspektiven entstehen aus unterschiedlichen Fragen und Erfahrungsräumen. In der Fachdiskussion werden sie an Quellen geprüft; was belegbar ist, bleibt gemeinsamer Bestand, Deutungen bleiben diskutierbar. Objektivität ist so eher ein regulatives Ziel als ein erreichter Zustand.",
+    "exercises": [
+     "Was meinte Chladenius mit „Sehepunkt“?",
+     "Wodurch sind Historiker standortgebunden?",
+     "Wie kann Standortgebundenheit methodisch kontrolliert werden?",
+     "Was forderte Max Weber zur Werturteilsfreiheit?",
+     "Worum ging es im Historikerstreit 1986?"
+    ],
+    "test": [
+     "In welchem Jahr sprach Chladenius vom Sehepunkt?",
+     "Wie nennt man die Überprüfbarkeit durch andere Forschende?",
+     "Welcher Soziologe forderte Werturteilsfreiheit?",
+     "In welchem Jahr fand der Historikerstreit statt?",
+     "Welche Epoche stand im Zentrum des Historikerstreits?"
+    ],
+    "steps": [
+     "Legen Sie Ihre Fragestellung offen.",
+     "Berücksichtigen Sie mehrere Perspektiven.",
+     "Prüfen Sie Deutungen an Quellen.",
+     "Stellen Sie Ergebnisse der Fachkritik.",
+     "Achtung: Perspektivität heißt nicht, dass alle Deutungen gleich gut sind – manche sind besser belegt als andere."
+    ],
+    "answers": [
+     "1752.",
+     "Intersubjektive Überprüfbarkeit.",
+     "Max Weber.",
+     "1986.",
+     "Die NS-Zeit."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l16": {
+   "de": {
+    "title": "Lektüre historiographischer Texte: Herodot und Thukydides",
+    "theory": "Die europäische Geschichtsschreibung beginnt mit griechischen Autoren des 5. Jahrhunderts v. Chr. Herodot von Halikarnassos wollte in seinen „Historien“ verhindern, dass die Taten der Menschen in Vergessenheit geraten, und berichtete über die Perserkriege, aber auch über Sitten fremder Völker; Cicero nannte ihn „Vater der Geschichtsschreibung“. Thukydides beschrieb den Peloponnesischen Krieg, an dem er als Stratege teilnahm, und betonte Genauigkeit, Prüfung von Augenzeugenberichten und die Erklärung durch Ursachen wie Machtzuwachs und Furcht. Beide fügten Reden ein, die sie nach eigener Aussage sinngemäß gestalteten. Historiographiegeschichte fragt, wie Geschichte jeweils geschrieben wurde und warum.",
+    "sample": "Thukydides unterscheidet zwischen den vorgeschobenen Anlässen des Krieges und der „wahrsten Ursache“, der Furcht Spartas vor der wachsenden Macht Athens (sinngemäße Zusammenfassung).",
+    "worked": "Die Unterscheidung von Anlass und Ursache ist bis heute ein Grundwerkzeug historischer Erklärung. Zugleich muss man Thukydides als Quelle kritisch lesen: Er war Athener, verbannter Feldherr und gestaltete Reden selbst. Historiographische Texte sind Darstellung und Quelle zugleich.",
+    "exercises": [
+     "Welches Ziel nannte Herodot für seine Historien?",
+     "Was unterscheidet die Methode des Thukydides?",
+     "Erklären Sie die Unterscheidung von Anlass und Ursache.",
+     "Wie gingen beide mit Reden um?",
+     "Warum sind historiographische Texte Darstellung und Quelle zugleich?"
+    ],
+    "test": [
+     "Wer nannte Herodot „Vater der Geschichtsschreibung“?",
+     "Über welchen Krieg schrieb Herodot vor allem?",
+     "Über welchen Krieg schrieb Thukydides?",
+     "Aus welcher Stadt stammte Herodot?",
+     "Was war nach Thukydides die wahrste Ursache des Krieges?"
+    ],
+    "steps": [
+     "Bestimmen Sie Autor, Zeit und Absicht.",
+     "Untersuchen Sie Methode und Quellenbasis.",
+     "Erkennen Sie Erklärungsmuster.",
+     "Lesen Sie den Text als Quelle seiner Zeit.",
+     "Achtung: Die Reden bei Thukydides sind keine Wortprotokolle, sondern gestaltete Darstellungen."
+    ],
+    "answers": [
+     "Cicero.",
+     "Über die Perserkriege.",
+     "Über den Peloponnesischen Krieg.",
+     "Aus Halikarnassos.",
+     "Die Furcht Spartas vor der wachsenden Macht Athens."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l17": {
+   "de": {
+    "title": "Historiographiegeschichte: Annalen, Chroniken und Humanismus",
+    "theory": "Im Mittelalter schrieben vor allem Geistliche Geschichte. Annalen verzeichneten Jahr für Jahr knappe Ereignisse, Chroniken erzählten zusammenhängend, oft vom Beginn der Welt an im Rahmen der christlichen Heilsgeschichte. Otto von Freising, Bischof und Babenberger, verfasste im 12. Jahrhundert eine Weltchronik und die Taten Kaiser Friedrichs I. Barbarossa. Im Humanismus ab dem 14. und 15. Jahrhundert wandten sich Gelehrte antiken Vorbildern, Quellenkritik und einer stärker weltlichen Erklärung zu. In der Aufklärung entstanden universalgeschichtliche Entwürfe, im 19. Jahrhundert die Fachwissenschaft. Jede Epoche schrieb Geschichte mit eigenen Fragen, Formen und Zwecken.",
+    "sample": "Ein Annaleneintrag lautet sinngemäß: „Harter Winter. Der König hielt Hof in Regensburg. Ein Komet erschien.“ (eigenes, typisches Beispiel).",
+    "worked": "Der Eintrag reiht Ereignisse ohne erkennbaren Zusammenhang aneinander. Für die Zeitgenossen war die Auswahl aber bedeutsam: Wetter, Herrschaft und Himmelszeichen galten als miteinander verbundene Zeichen göttlichen Wirkens. Die Form verrät das Weltbild.",
+    "exercises": [
+     "Unterscheiden Sie Annalen und Chroniken.",
+     "In welchem Rahmen stand mittelalterliche Geschichtsschreibung?",
+     "Welche Werke verfasste Otto von Freising?",
+     "Was veränderte der Humanismus?",
+     "Was verrät die Form eines Annaleneintrags über das Weltbild?"
+    ],
+    "test": [
+     "Welche Gattung verzeichnet Jahr für Jahr knappe Ereignisse?",
+     "Welcher Babenberger Bischof schrieb eine Weltchronik?",
+     "In welchem Jahrhundert wirkte Otto von Freising?",
+     "Über welchen Kaiser schrieb Otto von Freising?",
+     "Welche Vorbilder suchten Humanisten?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Gattung.",
+     "Klären Sie Verfasser und Ort.",
+     "Rekonstruieren Sie das Weltbild.",
+     "Vergleichen Sie mit späterer Geschichtsschreibung.",
+     "Achtung: Mittelalterliche Chronisten waren nicht „naiv“ – sie folgten anderen Kriterien von Wahrheit und Bedeutung."
+    ],
+    "answers": [
+     "Die Annalen.",
+     "Otto von Freising.",
+     "Im 12. Jahrhundert.",
+     "Über Friedrich I. Barbarossa.",
+     "Antike Vorbilder."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l18": {
+   "de": {
+    "title": "Quellengattungen: Urkunden, Akten und Ego-Dokumente",
+    "theory": "Quellen lassen sich nach Gattungen ordnen, die je eigene Lesetechniken erfordern. Urkunden sind formgebundene Schriftstücke über Rechtsgeschäfte mit festem Aufbau aus Protokoll, Kontext und Eschatokoll. Akten entstehen in Verwaltungen als Geschäftsgang mit Eingängen, Entwürfen und Erledigungen. Ego-Dokumente – der Begriff wurde von Jacques Presser geprägt und von Winfried Schulze erweitert – sind Selbstzeugnisse wie Briefe, Tagebücher und Autobiografien, aber auch Aussagen vor Gericht, in denen Menschen über sich sprechen. Bilder, Karten, Sachquellen und audiovisuelle Medien bilden weitere Gattungen. Die Gattung prägt, was eine Quelle sagen kann und was nicht.",
+    "sample": "Ein Verhörprotokoll von 1650 gibt die Aussage einer Magd wieder; sie spricht über ihre Arbeit und Familie, aber in den Worten des Schreibers und als Antwort auf Fragen des Richters (eigenes Beispiel).",
+    "worked": "Das Protokoll ist ein Ego-Dokument, aber vermittelt: Fragen, Machtverhältnis und Schreiber formen die Aussage. Wer es liest, sucht nach Spuren der eigenen Stimme der Magd und berücksichtigt die Entstehungssituation.",
+    "exercises": [
+     "Wie sind Urkunden aufgebaut?",
+     "Wie entstehen Akten?",
+     "Was sind Ego-Dokumente?",
+     "Warum sind Verhörprotokolle vermittelte Selbstzeugnisse?",
+     "Ordnen Sie zehn Quellen nach Gattungen."
+    ],
+    "test": [
+     "Welcher Historiker prägte den Begriff Ego-Dokument?",
+     "Welcher deutsche Historiker erweiterte ihn?",
+     "Wie heißt der Schlussteil einer Urkunde?",
+     "Wo entstehen Akten?",
+     "Welche Quellengattung umfasst Briefe und Tagebücher?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Gattung.",
+     "Klären Sie gattungstypische Formen.",
+     "Berücksichtigen Sie die Entstehungssituation.",
+     "Lesen Sie zwischen den Zeilen.",
+     "Achtung: Auch Tagebücher sind oft für Leser geschrieben – Selbstdarstellung ist mitzudenken."
+    ],
+    "answers": [
+     "Jacques Presser.",
+     "Winfried Schulze.",
+     "Eschatokoll.",
+     "In Verwaltungen.",
+     "Die Ego-Dokumente."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l19": {
+   "de": {
+    "title": "Qualitative Methoden: Hermeneutik und Diskursanalyse",
+    "theory": "Qualitative Methoden zielen auf das Verstehen von Bedeutungen. Die Hermeneutik, von Friedrich Schleiermacher und Wilhelm Dilthey ausgearbeitet und von Hans-Georg Gadamer weitergeführt, beschreibt Verstehen als Zirkel: Das Ganze wird aus den Teilen verstanden und die Teile aus dem Ganzen; Vorverständnis wird dabei geprüft und korrigiert. Die Diskursanalyse untersucht, wie in einer Gesellschaft über ein Thema gesprochen wird, welche Begriffe, Argumente und Grenzen des Sagbaren gelten und welche Machtverhältnisse sich darin zeigen. Weitere Verfahren sind Bildanalyse nach Erwin Panofsky (vorikonographische Beschreibung, ikonographische Analyse, ikonologische Interpretation) und Inhaltsanalyse.",
+    "sample": "Eine Studie untersucht, wie Wiener Zeitungen zwischen 1880 und 1914 über „die Frauenfrage“ schrieben: Welche Begriffe tauchen auf, wer spricht, was gilt als „natürlich“? (eigenes Beispiel).",
+    "worked": "Die Fragestellung ist diskursanalytisch: Es geht nicht um die Meinung einzelner Autoren, sondern um Muster und Regeln des Redens. Daraus lässt sich zeigen, wie sich Vorstellungen von Geschlecht verschoben und wer sie durchsetzen konnte.",
+    "exercises": [
+     "Was beschreibt der hermeneutische Zirkel?",
+     "Welche Rolle spielt das Vorverständnis?",
+     "Was untersucht die Diskursanalyse?",
+     "Welche drei Stufen umfasst Panofskys Bildanalyse?",
+     "Formulieren Sie eine diskursanalytische Fragestellung zu einem Thema Ihrer Wahl."
+    ],
+    "test": [
+     "Welcher Philosoph führte die Hermeneutik im 20. Jahrhundert weiter?",
+     "Wie nennt man das Wechselspiel von Teil und Ganzem beim Verstehen?",
+     "Welcher Kunsthistoriker entwickelte ein dreistufiges Modell der Bildanalyse?",
+     "Wie heißt die dritte Stufe dieses Modells?",
+     "Was untersucht die Diskursanalyse neben Begriffen und Argumenten?"
+    ],
+    "steps": [
+     "Klären Sie Ihr Vorverständnis.",
+     "Lesen Sie Teile im Licht des Ganzen.",
+     "Suchen Sie Muster über viele Texte.",
+     "Prüfen Sie Ihre Deutung am Material.",
+     "Achtung: Diskursanalyse fragt nach Regeln des Redens, nicht danach, ob einzelne Aussagen „stimmen“."
+    ],
+    "answers": [
+     "Hans-Georg Gadamer.",
+     "Hermeneutischer Zirkel.",
+     "Erwin Panofsky.",
+     "Ikonologische Interpretation.",
+     "Die Grenzen des Sagbaren und Machtverhältnisse."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l20": {
+   "de": {
+    "title": "Quantitative Methoden, serielle Quellen und Digital History",
+    "theory": "Quantitative Methoden werten zählbare Daten aus, um Strukturen und Entwicklungen sichtbar zu machen. Serielle Quellen wie Pfarrmatriken (Tauf-, Heirats- und Sterbebücher), Steuerlisten, Preisreihen oder Volkszählungen erlauben Zeitreihen. Die historische Demographie rekonstruiert so Geburten, Sterblichkeit und Heiratsalter. Grundbegriffe der Statistik sind Mittelwert, Median, Streuung und Korrelation; eine Korrelation beweist aber keine Ursache. Digitale Methoden (Digital History) nutzen Datenbanken, Texterkennung, Netzwerkanalysen und Geoinformationssysteme. Voraussetzung bleibt Quellenkritik: Wie wurden Daten erhoben, was fehlt, welche Kategorien wurden verwendet?",
+    "sample": "In den Sterbebüchern einer Pfarre steigt die Zahl der Todesfälle im Jahr 1679 stark an; eine Kurve zeigt den Gipfel im Spätsommer (eigenes Beispiel zur Pestwelle in Wien).",
+    "worked": "Die Zeitreihe macht eine Mortalitätskrise sichtbar. Um sie zu erklären, verbindet man die Zahlen mit qualitativen Quellen wie Chroniken und Seuchenordnungen. Zugleich prüft man, ob Lücken in den Matriken oder geänderte Aufzeichnungspraxis das Bild verzerren.",
+    "exercises": [
+     "Was sind serielle Quellen?",
+     "Was untersucht die historische Demographie?",
+     "Warum beweist eine Korrelation keine Ursache?",
+     "Welche Verfahren nutzt Digital History?",
+     "Welche quellenkritischen Fragen stellen Sie an Daten?"
+    ],
+    "test": [
+     "Wie heißen die kirchlichen Tauf-, Heirats- und Sterbebücher?",
+     "Welcher Mittelwert ist gegenüber Ausreißern robuster als das arithmetische Mittel?",
+     "Welche Disziplin rekonstruiert Geburten und Sterblichkeit?",
+     "Wie nennt man die Erschließung historischer Daten mit Computerverfahren?",
+     "In welchem Jahr wütete in Wien eine schwere Pestepidemie im 17. Jahrhundert?"
+    ],
+    "steps": [
+     "Prüfen Sie Entstehung und Kategorien der Daten.",
+     "Bereinigen und ordnen Sie die Daten.",
+     "Werten Sie statistisch aus.",
+     "Deuten Sie Ergebnisse mit qualitativen Quellen.",
+     "Achtung: Zahlen wirken objektiv, sind aber Ergebnis von Erhebung, Auswahl und Kategorienbildung."
+    ],
+    "answers": [
+     "Pfarrmatriken.",
+     "Der Median.",
+     "Die historische Demographie.",
+     "Digital History.",
+     "1679."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l21": {
+   "de": {
+    "title": "Recherche: Bibliotheken, Kataloge und Fachdatenbanken",
+    "theory": "Wissenschaftliche Recherche beginnt mit einem Überblick in Handbüchern und Fachlexika und führt zu spezieller Literatur. Die Universitätsbibliothek Wien bietet einen gemeinsamen Suchzugang zu Büchern, Zeitschriften und E-Ressourcen; die Fachbereichsbibliothek Geschichtswissenschaften stellt Spezialliteratur bereit. Die Österreichische Nationalbibliothek verfügt mit ANNO über digitalisierte historische Zeitungen und Zeitschriften. Fachbibliographien und Datenbanken wie die Regesta Imperii erschließen Quellen und Literatur. Im Schneeballsystem wertet man Literaturverzeichnisse aus, systematische Recherche arbeitet mit Schlagwörtern und Suchoperatoren. Recherche sollte dokumentiert werden, um sie nachvollziehbar zu halten.",
+    "sample": "Für eine Arbeit über die Wiener Weltausstellung 1873 sucht eine Studentin zunächst in einem Handbuch, dann in der Bibliothek nach Monographien, dann in ANNO nach zeitgenössischen Zeitungsberichten (eigenes Beispiel).",
+    "worked": "Das Vorgehen geht vom Allgemeinen zum Speziellen und von Darstellungen zu Quellen. So entsteht ein Überblick über den Forschungsstand, bevor man eigene Quellenarbeit beginnt. Die Dokumentation der Suchbegriffe hilft, Lücken zu erkennen.",
+    "exercises": [
+     "Warum beginnt Recherche mit Handbüchern und Lexika?",
+     "Welche Angebote macht die Universitätsbibliothek Wien?",
+     "Was bietet ANNO der Österreichischen Nationalbibliothek?",
+     "Unterscheiden Sie Schneeballsystem und systematische Recherche.",
+     "Warum soll man Recherche dokumentieren?"
+    ],
+    "test": [
+     "Wie heißt das Zeitungsportal der Österreichischen Nationalbibliothek?",
+     "Welche Datenbank erschließt Urkunden der römisch-deutschen Herrscher?",
+     "Wie nennt man die Recherche über Literaturverzeichnisse?",
+     "Womit beginnt eine wissenschaftliche Recherche sinnvollerweise?",
+     "In welchem Jahr fand die Wiener Weltausstellung statt?"
+    ],
+    "steps": [
+     "Verschaffen Sie sich einen Überblick.",
+     "Suchen Sie systematisch mit Schlagwörtern.",
+     "Werten Sie Literaturverzeichnisse aus.",
+     "Dokumentieren Sie Suchwege.",
+     "Achtung: Eine Suchmaschine ersetzt keinen Bibliothekskatalog – viele Fachpublikationen sind nur dort erschlossen."
+    ],
+    "answers": [
+     "ANNO.",
+     "Die Regesta Imperii.",
+     "Schneeballsystem.",
+     "Mit Handbüchern und Fachlexika.",
+     "1873."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l22": {
+   "de": {
+    "title": "Forschungsliteratur verstehen und bewerten",
+    "theory": "Fachliteratur erscheint in verschiedenen Formen: Monographien behandeln ein Thema umfassend, Sammelbände vereinen Beiträge mehrerer Autorinnen und Autoren, Fachzeitschriften veröffentlichen Aufsätze, die meist im Peer-Review-Verfahren von Fachleuten begutachtet werden. Handbücher und Lexika bieten Überblick, Rezensionen bewerten Neuerscheinungen. Bei der Bewertung fragt man: Wer ist Autor oder Autorin, in welchem Verlag oder welcher Zeitschrift erschien der Text, wann, auf welcher Quellenbasis, mit welcher These? Ältere Literatur kann überholt sein, aber auch wertvoll für Wissenschaftsgeschichte. Populärwissenschaftliche Texte und Websites sind für Überblick nützlich, ersetzen aber keine Fachliteratur.",
+    "sample": "Zwei Aufsätze zum Ende der Habsburgermonarchie: einer von 1958 betont den Nationalitätenkonflikt als Hauptursache, einer von 2018 die Kriegsniederlage und Versorgungskrise (eigenes Beispiel).",
+    "worked": "Die beiden Aufsätze spiegeln Forschungsstände ihrer Zeit. Der jüngere kann auf neue Quellen und Ansätze zurückgreifen, der ältere ist zugleich Zeugnis früherer Deutung. Ein Forschungsstand stellt solche Positionen dar und ordnet sie ein.",
+    "exercises": [
+     "Welche Formen von Fachliteratur gibt es?",
+     "Was bedeutet Peer Review?",
+     "Nach welchen Kriterien bewerten Sie einen Fachtext?",
+     "Warum kann ältere Literatur trotzdem wertvoll sein?",
+     "Wie stellen Sie unterschiedliche Positionen in einem Forschungsstand dar?"
+    ],
+    "test": [
+     "Wie nennt man die Begutachtung von Aufsätzen durch Fachleute?",
+     "Welche Publikationsform vereint Beiträge mehrerer Autoren?",
+     "Welche Textsorte bewertet Neuerscheinungen?",
+     "Welche Publikationsform behandelt ein Thema umfassend durch einen Autor?",
+     "Welche Textsorte bietet einen ersten Überblick?"
+    ],
+    "steps": [
+     "Bestimmen Sie Textsorte und Erscheinungsort.",
+     "Prüfen Sie Autor und Datum.",
+     "Erfassen Sie These und Quellenbasis.",
+     "Ordnen Sie den Text in den Forschungsstand ein.",
+     "Achtung: Peer Review garantiert keine Wahrheit, aber eine fachliche Mindestprüfung."
+    ],
+    "answers": [
+     "Peer Review.",
+     "Der Sammelband.",
+     "Die Rezension.",
+     "Die Monographie.",
+     "Handbücher und Lexika."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l23": {
+   "de": {
+    "title": "Zitieren, Belegen und gute wissenschaftliche Praxis",
+    "theory": "Wissenschaftliche Arbeiten müssen nachvollziehbar sein. Jede Übernahme von Gedanken, Daten oder Formulierungen anderer wird belegt – wörtlich als Zitat in Anführungszeichen, sinngemäß als Paraphrase mit Verweis. In der Geschichtswissenschaft sind Fußnoten üblich, in denen Quellen und Literatur genau mit Seitenangabe nachgewiesen werden; am Ende steht ein Quellen- und Literaturverzeichnis. Welche Zitierweise gilt, legen Lehrende oder Zeitschriften fest; wichtig ist Einheitlichkeit. Plagiat, also die Übernahme fremder Leistung ohne Kennzeichnung, ist ein schwerer Verstoß gegen die gute wissenschaftliche Praxis. Auch der Einsatz von KI-Werkzeugen muss nach den Regeln der Lehrveranstaltung offengelegt werden.",
+    "sample": "Eine Studentin paraphrasiert einen Absatz aus einer Monographie, ändert einige Wörter, setzt aber keine Fußnote (eigenes Beispiel).",
+    "worked": "Auch eine umformulierte Übernahme ohne Beleg ist ein Plagiat, weil der Gedanke nicht von ihr stammt. Richtig wäre eine Fußnote mit Autor, Titel, Ort, Jahr und Seite. Belegen schützt nicht nur vor Plagiatsvorwürfen, sondern ermöglicht anderen die Überprüfung.",
+    "exercises": [
+     "Wozu dienen Belege in wissenschaftlichen Arbeiten?",
+     "Unterscheiden Sie Zitat und Paraphrase.",
+     "Wie sind Fußnoten in der Geschichtswissenschaft aufgebaut?",
+     "Was ist ein Plagiat?",
+     "Wie gehen Sie korrekt mit KI-Werkzeugen um?"
+    ],
+    "test": [
+     "Wie nennt man die sinngemäße Wiedergabe fremder Gedanken?",
+     "Wo stehen Belege in historischen Arbeiten meist?",
+     "Wie nennt man die Übernahme fremder Leistung ohne Kennzeichnung?",
+     "Was ist neben der Richtigkeit bei Zitierweisen besonders wichtig?",
+     "Welche Angabe darf bei einem Literaturbeleg nicht fehlen, um die Stelle zu finden?"
+    ],
+    "steps": [
+     "Kennzeichnen Sie jede Übernahme.",
+     "Wählen Sie Zitat oder Paraphrase bewusst.",
+     "Belegen Sie mit vollständiger Angabe.",
+     "Erstellen Sie ein einheitliches Verzeichnis.",
+     "Achtung: Auch eigene frühere Arbeiten müssen zitiert werden, wenn man sie wiederverwendet."
+    ],
+    "answers": [
+     "Paraphrase.",
+     "In Fußnoten.",
+     "Plagiat.",
+     "Einheitlichkeit.",
+     "Die Seitenangabe."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l24": {
+   "de": {
+    "title": "Von der Idee zur Forschungsfrage: Exzerpt und Gliederung",
+    "theory": "Eine wissenschaftliche Arbeit braucht eine klare Forschungsfrage, die aus einem Thema ein lösbares Problem macht. Sie sollte eingegrenzt (Zeit, Raum, Akteure), mit verfügbaren Quellen beantwortbar und für den Forschungsstand relevant sein. Ein Exzerpt hält die wichtigsten Aussagen eines Textes mit Seitenangaben fest und trennt Inhalt von eigener Bewertung. Die Gliederung folgt der Argumentation: Einleitung mit Frage, Forschungsstand, Quellen und Methode; Hauptteil mit Analyse; Schluss mit Ergebnissen und offenen Fragen. Eine Proseminararbeit umfasst meist einige tausend Wörter, eine Bachelorarbeit deutlich mehr – maßgeblich sind die Vorgaben der Lehrveranstaltung.",
+    "sample": "Thema: „Frauen in Wien um 1900“. Forschungsfrage: „Wie argumentierten Wiener Frauenvereine zwischen 1893 und 1911 für den Zugang von Frauen zum Universitätsstudium?“ (eigenes Beispiel).",
+    "worked": "Die Frage grenzt Zeit, Akteure und Gegenstand ein und benennt, was untersucht wird: Argumente. Sie ist mit Vereinsschriften und Zeitungen beantwortbar. Aus einem breiten Thema ist eine bearbeitbare Frage geworden.",
+    "exercises": [
+     "Was unterscheidet ein Thema von einer Forschungsfrage?",
+     "Welche Kriterien muss eine gute Forschungsfrage erfüllen?",
+     "Wie ist ein Exzerpt aufgebaut?",
+     "Wie gliedern Sie eine wissenschaftliche Arbeit?",
+     "Formulieren Sie aus einem breiten Thema eine Forschungsfrage."
+    ],
+    "test": [
+     "In welche drei Richtungen grenzt man eine Forschungsfrage ein?",
+     "Was hält ein Exzerpt neben Aussagen unbedingt fest?",
+     "Was gehört in die Einleitung einer Arbeit?",
+     "Was enthält der Schluss einer Arbeit?",
+     "Wer legt den Umfang einer Proseminararbeit fest?"
+    ],
+    "steps": [
+     "Grenzen Sie das Thema ein.",
+     "Formulieren Sie eine offene Frage.",
+     "Prüfen Sie Quellenlage und Relevanz.",
+     "Entwerfen Sie eine Gliederung.",
+     "Achtung: Eine Forschungsfrage, die man mit Ja oder Nein beantworten kann, ist meist zu eng gestellt."
+    ],
+    "answers": [
+     "Zeit, Raum und Akteure.",
+     "Die Seitenangaben.",
+     "Frage, Forschungsstand, Quellen und Methode.",
+     "Ergebnisse und offene Fragen.",
+     "Die Lehrveranstaltungsleitung."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l25": {
+   "de": {
+    "title": "VO Geschichte der Antike: Quellenlage und Grundstrukturen",
+    "theory": "Die Alte Geschichte umfasst grob den Zeitraum vom 2. Jahrtausend v. Chr. bis in die Spätantike, mit Schwerpunkt auf der griechisch-römischen Mittelmeerwelt. Ihre Quellenlage ist besonders: Literarische Texte sind oft nur in mittelalterlichen Abschriften überliefert; hinzu kommen Inschriften (Epigraphik), Papyri (Papyrologie), Münzen (Numismatik) und archäologische Befunde. Zentrale Themen sind die griechische Polis, die athenische Demokratie, der Hellenismus nach Alexander dem Großen, die römische Republik, der Prinzipat ab Augustus und die Spätantike. Für den österreichischen Raum sind die römischen Provinzen Noricum (etwa mit Virunum) und Pannonien (mit Carnuntum und Vindobona) bedeutsam.",
+    "sample": "Eine Grabinschrift aus Carnuntum nennt Name, Herkunft, Truppeneinheit und Lebensalter eines Soldaten; sie ist eine der wenigen Spuren seines Lebens (eigenes, typisches Beispiel).",
+    "worked": "Inschriften liefern Daten zu Personen, Verwaltung und Militär, die in literarischen Texten fehlen. Viele tausend solcher Zeugnisse erlauben statistische Aussagen über Herkunft und Mobilität. Zugleich sind sie formelhaft und zeigen, wie Menschen erinnert werden wollten.",
+    "exercises": [
+     "Welchen Zeitraum umfasst die Alte Geschichte?",
+     "Welche Quellengattungen nutzt sie neben literarischen Texten?",
+     "Wie sind antike literarische Texte überliefert?",
+     "Welche zentralen Themen behandelt sie?",
+     "Was können Grabinschriften über einzelne Menschen und über Strukturen aussagen?"
+    ],
+    "test": [
+     "Wie heißt die Wissenschaft von den Inschriften?",
+     "Wie heißt die Wissenschaft von den Papyri?",
+     "Mit welchem Herrscher begann der Prinzipat?",
+     "In welcher römischen Provinz lag die Stadt Virunum?",
+     "Welche Legionsstadt lag östlich von Vindobona an der Donau?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Quellengattung.",
+     "Klären Sie Überlieferungsweg.",
+     "Verbinden Sie verschiedene Quellenarten.",
+     "Ordnen Sie Befunde in Strukturen ein.",
+     "Achtung: Die meisten antiken Menschen hinterließen keine eigenen Zeugnisse – die Überlieferung bevorzugt Eliten und Männer."
+    ],
+    "answers": [
+     "Epigraphik.",
+     "Papyrologie.",
+     "Mit Augustus.",
+     "Noricum.",
+     "Carnuntum."
+    ]
+   }
+  },
+  "eu-year-at-advanced-uni-ba-1-l26": {
+   "de": {
+    "title": "VO Österreichische Geschichte 1: von den Anfängen bis ca. 1815",
+    "theory": "Die Vorlesung behandelt den Raum des heutigen Österreich, ohne eine durchgehende „österreichische“ Identität vorauszusetzen. Wichtige Stationen sind die Ostarrichi-Urkunde von 996, das Privilegium minus von 1156, das die Mark zum Herzogtum erhob, und die Herrschaft der Babenberger bis 1246. Ab 1278/1282 setzten sich die Habsburger durch; Rudolf IV. ließ 1358/59 das Privilegium maius fälschen, um seinen Rang zu erhöhen. 1526 kamen Böhmen und Ungarn an die Habsburger, die zusammengesetzte Monarchie entstand. Die Pragmatische Sanktion (1713) regelte die Unteilbarkeit, die Reformen Maria Theresias und Josephs II. schufen einen modernen Staat. 1804 entstand das Kaisertum Österreich, 1806 endete das Heilige Römische Reich.",
+    "sample": "Eine moderne Briefmarke feiert „1000 Jahre Österreich“ unter Berufung auf die Urkunde von 996, in der das Wort „Ostarrichi“ nur für eine kleine Gegend um Neuhofen an der Ybbs steht (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie spätere Zeiten Anfänge konstruieren: Das Jubiläum 1996 machte eine Erwähnung zum Gründungsdatum. Für die Wissenschaft ist wichtig, zwischen Namensgeschichte, Herrschaftsbildung und Identitätsbildung zu unterscheiden.",
+    "exercises": [
+     "Warum setzt die Vorlesung keine durchgehende österreichische Identität voraus?",
+     "Welche Bedeutung hatte das Privilegium minus?",
+     "Warum ließ Rudolf IV. das Privilegium maius fälschen?",
+     "Was veränderte 1526?",
+     "Wie entstand aus dem Jubiläum 1996 ein Gründungsmythos?"
+    ],
+    "test": [
+     "In welchem Jahr wurde das Privilegium minus ausgestellt?",
+     "Bis wann herrschten die Babenberger?",
+     "Welcher Herzog ließ das Privilegium maius fälschen?",
+     "In welchem Jahr kamen Böhmen und Ungarn an die Habsburger?",
+     "Welche Regelung von 1713 sicherte die Unteilbarkeit der habsburgischen Länder?"
+    ],
+    "steps": [
+     "Unterscheiden Sie Raum, Herrschaft und Identität.",
+     "Ordnen Sie zentrale Stationen.",
+     "Prüfen Sie Gründungsdaten kritisch.",
+     "Erklären Sie die zusammengesetzte Monarchie.",
+     "Achtung: Das „Haus Österreich“ meinte in der Frühen Neuzeit die Dynastie und ihre Länder – nicht den heutigen Staat."
+    ],
+    "answers": [
+     "1156.",
+     "Bis 1246.",
+     "Rudolf IV.",
+     "1526.",
+     "Die Pragmatische Sanktion."
+    ]
+   }
+  }
+ }
+}
