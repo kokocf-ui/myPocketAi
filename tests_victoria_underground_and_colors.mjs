@@ -7,7 +7,11 @@ const src=readFileSync(new URL('./index.js',import.meta.url),'utf8');
 const backend=readFileSync(new URL('./backend.js',import.meta.url),'utf8');
 const section=(a,b)=>{const i=src.indexOf(a),j=src.indexOf(b,i+a.length);assert.ok(i>=0&&j>i,'Missing '+a);return src.slice(i,j)};
 const travel=section('function showJourneyMode(choice){','// Shared UI dialog translations.');
-assert.match(travel,/showOneFieldJourney\(choice\)/,'Deplasare spre now opens the single-field search instead of mode cards');
+// 2026-11-30 design (shipped signed APK source): the travel mode cards stay
+// on the mode-selection screen and route each mode into the precise journey
+// flow; the single-field destination search remains scoped to its own
+// assistant handoff and national-transit entry points.
+assert.match(travel,/showPreciseJourney\(\{\.\.\.choice,journeyMode:mode\}\)/,'Travel mode cards route each mode into the precise journey flow');
 assert.match(src,/one_field_journey_ui\.mjs/,'Single-field journey UI is integrated into Maps');
 const transit=section('function renderTransitChoices(options,selectedIndex=null){','async function selectTransitJourney(options,index){');
 assert.equal((transit.match(/refresh\.className='transit-choice-action transit-refresh-action'/g)||[]).length,2,'Refresh button on both transit screens is specifically styled');
