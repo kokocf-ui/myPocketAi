@@ -67,6 +67,18 @@ on:
         default: false
         type: boolean
 
+      live_origin:
+        description: 'Optional live origin override: "lat,lon,country_code,label"'
+        required: false
+        default: ''
+        type: string
+
+      live_destination:
+        description: 'Optional live destination override: "lat,lon,country_code,label"'
+        required: false
+        default: ''
+        type: string
+
       inspect_open_gtfs:
         description: 'Inspect the official open FlixBus/FlixTrain GTFS; no transport API credits or deploy'
         required: false
@@ -223,11 +235,20 @@ jobs:
           JS
       - name: Request one live synthetic UK to Romania mixed journey
         if: github.event_name == 'workflow_dispatch' && inputs.run_live == true
+        env:
+          LIVE_ORIGIN: ${{ inputs.live_origin }}
+          LIVE_DESTINATION: ${{ inputs.live_destination }}
         run: |
           python3 - <<'PY'
-          import json,urllib.request,urllib.error,time
+          import json,urllib.request,urllib.error,time,os
           dest={'latitude':47.0612,'longitude':21.9473,'label':'Strada Nufărului 1, 410100 Oradea, Romania','country_code':'RO'}
           origin={'latitude':51.475,'longitude':0.325,'label':'Grays, England, UK','country_code':'GB'}
+          if os.environ.get('LIVE_ORIGIN','').strip():
+              lat,lon,cc,label=[x.strip() for x in os.environ['LIVE_ORIGIN'].split(',',3)]
+              origin={'latitude':float(lat),'longitude':float(lon),'country_code':cc,'label':label}
+          if os.environ.get('LIVE_DESTINATION','').strip():
+              lat,lon,cc,label=[x.strip() for x in os.environ['LIVE_DESTINATION'].split(',',3)]
+              dest={'latitude':float(lat),'longitude':float(lon),'country_code':cc,'label':label}
           payload={
             'message':'Caută transport mixt către '+dest['label'],
             'language':'ro','history':[],'module':'travel',
