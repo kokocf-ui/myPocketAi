@@ -47,6 +47,33 @@ for(const mode of ['rebus','integrame']){
  assert.ok(shapes.size>=8,'Regenerate must produce new layouts, not cycle through 4 fixed puzzles');
 }
 
+// User report: grids looked the same (always 4 letters | separator | 5 letters on every row).
+{
+ const api2=new Function(FUN_ASTRO_CORE_SCRIPT+FUN_GENERATOR_SCRIPT+'return {funGeneratePuzzle,FUN_HARD_CLUES,FUN_WORDS};')();
+ const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+ const patterns=new Set(),verticalCounts=new Set();let zigzag=0;
+ for(let seed=1;seed<=40;seed++){
+  const p=api2.funGeneratePuzzle('integrame',seed*7919,'dificil');
+  patterns.add(p.layout.splits.join(','));verticalCounts.add(p.layout.verticals.length);
+  if(new Set(p.layout.splits).size>1)zigzag++;
+  assert.equal(p.entries.length,20);
+  for(const e of p.entries){
+   assert.equal(e.clue,api2.FUN_HARD_CLUES[e.word],'Difficult level uses the harder, indirect definitions');
+   assert.ok(!norm(e.clue).split(/[^A-Z]+/).includes(e.word),'A definition must never contain its own answer: '+e.word);
+  }
+ }
+ assert.ok(patterns.size>=35,'Separator positions must change from grid to grid: '+patterns.size);
+ assert.ok(zigzag>=30,'Within one grid the separator must move between rows');
+ assert.deepEqual([...verticalCounts].sort(),[2,4],'Both 2-vertical and 4-vertical structures appear');
+ const medium=api2.funGeneratePuzzle('integrame',11,'mediu');
+ const base=new Map(api2.FUN_WORDS.map(w=>[w[0],w[1]]));
+ for(const e of medium.entries)assert.equal(e.clue,base.get(e.word),'Medium keeps the direct definitions');
+ for(const w of api2.FUN_WORDS)assert.ok(api2.FUN_HARD_CLUES[w[0]],'Every word has a difficult definition: '+w[0]);
+ for(let seed=1;seed<=300;seed++)for(const d of ['dificil','mediu'])api2.funGeneratePuzzle('integrame',seed*104729,d);
+}
+assert.ok(!/repeat\(4,minmax\(0,1fr\)\) 5px/.test(EXTRA_FUN_UI_SCRIPT),'Grid columns follow the puzzle width; separators are no longer a fixed column');
+for(const phrase of ['fără diacritice','Lucrează pe treceri','de exemplu','Mediu: 16 definiții'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete integrame rules: '+phrase);
+for(const phrase of ['exact o singură dată','Tehnica 1','Tehnica 2','Nu trebuie să ghicești','↶ anulează','Joc nou generează'])assert.ok(EXTRA_FUN_UI_SCRIPT.includes(phrase),'Complete Sudoku rules: '+phrase);
 const normalArrow=api.funGeneratePuzzle('integrame',2,'dificil');
 const rotatedArrow=api.funGeneratePuzzle('integrame',3,'dificil');
 assert.notEqual(normalArrow.width,rotatedArrow.width,'Arrowword clues must alternate orientation for visual variety');
@@ -67,14 +94,19 @@ for(let i=0;i<365;i++){
 }
 assert.equal(maxims.size,36,'Vetted finite source-linked collection replaces fabricated combinations');
 assert.equal(jokes.size,30,'Only complete coherent dialogues, not randomized question/punchline combinations');
-const begin=new Date(2026,10,23,12),readings=new Set();
+const begin=new Date(2026,10,23,12),readings=new Set(),sectionTexts=Array.from({length:6},()=>new Set());
 for(let i=0;i<31;i++){
  const d=new Date(begin);d.setDate(d.getDate()+i);
  const response=api.funDailyForecast(4,api.funLocalDateKey(d),false);
- assert.equal(response.length,2);
+ assert.equal(response.length,7,'Every day of a weekly/monthly view carries a full reading, not two vague lines');
+ assert.deepEqual(response.slice(0,6).map(line=>line.split(' — ')[0]),['💼 Muncă și planuri','💰 Bani și resurse','❤️ Dragoste și relații','👥 Familie și prieteni','🌿 Energie și echilibru','🔮 Mesajul zilei'],'Topic labels stay fixed; only the advice rotates');
+ assert.match(response[6],/^(🌿 Odihnă|🤝 Prieteni|📚 Învățare) — /);
+ assert.ok(response.join(' ').length>=600,'Substantive per-day content');
  readings.add(response.join('|'));
+ response.slice(0,6).forEach((line,k)=>sectionTexts[k].add(line));
 }
-assert.ok(readings.size>=26,'Daily/monthly sections must not be identical between dates');
+assert.equal(readings.size,31,'Every date gets its own reading');
+sectionTexts.forEach((set,k)=>assert.ok(set.size>=18,'Section '+k+' must rotate across days, not repeat a constant text: '+set.size));
 assert.match(EXTRA_FUN_UI_SCRIPT,/funGeneratePuzzle\(mode,funPuzzleSeed\(\),difficulty\)/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/funDailyMaxim\(today\)/);
 assert.match(EXTRA_FUN_UI_SCRIPT,/funDailyJoke\(today\)/);
