@@ -1,0 +1,1334 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "beginner",
+ "grade": "4",
+ "version": "f3797569f6fa84d3928971e3de190073e7d2d4455a99830987a241b930f8f62d",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275",
+ "sourceTitle": "Lehrplan der Volksschule (BGBl. Nr. 134/1963 i. d. F. BGBl. II Nr. 1/2023), Deutsch, 4. Schulstufe: (Zu-)Hören und Sprechen, Lesen, Verfassen von Texten, (Recht-)Schreiben und Sprachbetrachtung (Nomen und die vier Fälle, Großschreibung von Nominalisierungen, Zeitformen, Vergleichsformen, Pronomen, Subjekt und Prädikat, Ergänzungen und Angaben, Satzglieder, zweiteiliges Prädikat, wörtliche Rede mit vor- und nachgestelltem Begleitsatz, Wortbildung, s/ss/ß, das/dass, Steckbrief, Schreibkonferenz, Buchvorstellung, spannend erzählen, Meinungen begründen). Kapitelabfolge nach dem approbierten Schulbuch Deutsch Sprachbuch 4 (Josef Freund, Martina Müller; öbv, Wien 2026), Schulbuchnummer 225270, approbiert mit Bescheid des BMB vom 7. August 2025 (GZ 2024-0.735.336) für die 4. Schulstufe, Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 4. Schulstufe (Volksschule)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Ferien und Klassengemeinschaft",
+   "keys": [
+    "eu-year-at-beginner-4-l01",
+    "eu-year-at-beginner-4-l02"
+   ]
+  },
+  {
+   "title": "Medien und die vier Fälle",
+   "keys": [
+    "eu-year-at-beginner-4-l03",
+    "eu-year-at-beginner-4-l04"
+   ]
+  },
+  {
+   "title": "Tiere und Zuhause",
+   "keys": [
+    "eu-year-at-beginner-4-l05",
+    "eu-year-at-beginner-4-l06"
+   ]
+  },
+  {
+   "title": "Kinder und Herbst",
+   "keys": [
+    "eu-year-at-beginner-4-l07",
+    "eu-year-at-beginner-4-l08"
+   ]
+  },
+  {
+   "title": "Orientieren und Sprachspiele",
+   "keys": [
+    "eu-year-at-beginner-4-l09",
+    "eu-year-at-beginner-4-l10"
+   ]
+  },
+  {
+   "title": "Essen und Kleidung",
+   "keys": [
+    "eu-year-at-beginner-4-l11",
+    "eu-year-at-beginner-4-l12"
+   ]
+  },
+  {
+   "title": "Medien und Advent",
+   "keys": [
+    "eu-year-at-beginner-4-l13",
+    "eu-year-at-beginner-4-l14"
+   ]
+  },
+  {
+   "title": "Winter",
+   "keys": [
+    "eu-year-at-beginner-4-l15",
+    "eu-year-at-beginner-4-l16",
+    "eu-year-at-beginner-4-l17"
+   ]
+  },
+  {
+   "title": "Helfen und Lesen",
+   "keys": [
+    "eu-year-at-beginner-4-l18",
+    "eu-year-at-beginner-4-l19"
+   ]
+  },
+  {
+   "title": "Verkehr und Fasching",
+   "keys": [
+    "eu-year-at-beginner-4-l20",
+    "eu-year-at-beginner-4-l21"
+   ]
+  },
+  {
+   "title": "Strom und Lärm",
+   "keys": [
+    "eu-year-at-beginner-4-l22",
+    "eu-year-at-beginner-4-l23"
+   ]
+  },
+  {
+   "title": "Früher und Frühling",
+   "keys": [
+    "eu-year-at-beginner-4-l24",
+    "eu-year-at-beginner-4-l25"
+   ]
+  },
+  {
+   "title": "Zeichen und Sport",
+   "keys": [
+    "eu-year-at-beginner-4-l26",
+    "eu-year-at-beginner-4-l27"
+   ]
+  },
+  {
+   "title": "Landwirtschaft und Natur",
+   "keys": [
+    "eu-year-at-beginner-4-l28",
+    "eu-year-at-beginner-4-l29"
+   ]
+  },
+  {
+   "title": "Umwelt und Wasser",
+   "keys": [
+    "eu-year-at-beginner-4-l30",
+    "eu-year-at-beginner-4-l31"
+   ]
+  },
+  {
+   "title": "Sport, Europa und Abschied",
+   "keys": [
+    "eu-year-at-beginner-4-l32",
+    "eu-year-at-beginner-4-l33",
+    "eu-year-at-beginner-4-l34"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-beginner-4-l01": {
+   "de": {
+    "title": "Abenteuer und Erlebnisse in den Ferien: Nomen erkennen",
+    "theory": "Nomen erkennst du an drei Proben: 1. Ein Artikel passt davor (die Reise). 2. Ein Adjektiv passt dazwischen (die lange Reise). 3. Endbausteine wie -ung, -heit, -keit, -nis, -schaft zeigen ein Nomen. Auch Gefühle und Gedanken sind Nomen: die Angst, der Mut, die Erinnerung.",
+    "sample": "Am Ende der Ferien hatte ich viele Erinnerungen: die Aufregung beim Klettern, die Freude am Meer und den Mut beim Sprung vom Felsen.",
+    "worked": "Ist Mut ein Nomen? Artikelprobe: der Mut – passt. Adjektivprobe: der große Mut – passt. Also Nomen, großschreiben.",
+    "exercises": [
+     "Mache die Artikelprobe: Abenteuer.",
+     "Mache die Adjektivprobe: Wanderung.",
+     "Finde drei Nomen für Gefühle.",
+     "Finde im Beispiel alle Nomen mit Endbaustein.",
+     "Verbessere: Die reise war eine große aufregung."
+    ],
+    "test": [
+     "Welche drei Proben zeigen ein Nomen?",
+     "Ist Angst ein Nomen?",
+     "Welcher Endbaustein steckt in Erinnerung?",
+     "Passt ein Adjektiv zwischen Artikel und Nomen?",
+     "Schreibt man Erlebnis groß?"
+    ],
+    "steps": [
+     "Stelle einen Artikel davor.",
+     "Probiere ein Adjektiv dazwischen.",
+     "Achte auf Endbausteine wie -ung oder -heit.",
+     "Passt eine Probe, schreibe groß.",
+     "Achtung: Nomen für Gefühle kann man nicht anfassen, sie werden trotzdem großgeschrieben."
+    ],
+    "answers": [
+     "Artikelprobe, Adjektivprobe, Endbausteine.",
+     "Ja.",
+     "-ung.",
+     "Ja.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l02": {
+   "de": {
+    "title": "Wir sind eine Klassengemeinschaft: im Klassenrat entscheiden",
+    "theory": "Im Klassenrat besprechen wir Anliegen, sammeln Vorschläge, stimmen ab und halten das Ergebnis schriftlich fest. Es gibt Rollen: Vorsitz, Protokoll, Zeitwächter. Regeln formulieren wir positiv und klar: Wir lassen einander ausreden.",
+    "sample": "Protokoll Klassenrat, 3. Oktober: Anliegen: zu laut in der Garderobe. Vorschläge: leise Musik, Garderobendienst. Beschluss: Garderobendienst, 18 Stimmen dafür.",
+    "worked": "Anliegen: Streit um den Fußball. Vorschläge: Ballplan nach Wochentagen oder Los. Abstimmung: Ballplan gewinnt. Ich schreibe ins Protokoll: Beschluss: Ballplan, gilt ab Montag.",
+    "exercises": [
+     "Formuliere eine Klassenregel positiv.",
+     "Nenne drei Rollen im Klassenrat.",
+     "Schreibe ein kurzes Protokoll zu einem eigenen Anliegen.",
+     "Was ist ein Beschluss?",
+     "Formuliere positiv: Nicht dazwischenreden!"
+    ],
+    "test": [
+     "Wozu dient das Protokoll?",
+     "Was macht der Vorsitz?",
+     "Wie formuliert man Regeln am besten?",
+     "Was passiert nach den Vorschlägen?",
+     "Welches Datum hat das Beispielprotokoll?"
+    ],
+    "steps": [
+     "Nenne das Anliegen klar.",
+     "Sammle Vorschläge, ohne sie gleich zu bewerten.",
+     "Stimmt ab und schreibt den Beschluss auf.",
+     "Achtung: Regeln mit Wir … statt Verboten mit nicht formulieren – sie werden eher eingehalten."
+    ],
+    "answers": [
+     "Das Ergebnis schriftlich festzuhalten.",
+     "Er leitet das Gespräch.",
+     "Positiv und klar.",
+     "Man stimmt ab.",
+     "3. Oktober."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l03": {
+   "de": {
+    "title": "Medien in der Schule: die vier Fälle",
+    "theory": "Ein Nomen kann im Satz verschiedene Formen haben. Diese heißen Fälle. 1. Fall (Werfall): Wer? Der Laptop ist neu. 2. Fall (Wessenfall): Wessen? Der Bildschirm des Laptops ist groß. 3. Fall (Wemfall): Wem? Ich gebe dem Lehrer das Tablet. 4. Fall (Wenfall): Wen oder was? Ich benutze den Laptop.",
+    "sample": "der Laptop (1.) – des Laptops (2.) – dem Laptop (3.) – den Laptop (4.)",
+    "worked": "In welchem Fall steht der Computer in: Wir schalten den Computer ein? Ich frage: Wen oder was schalten wir ein? den Computer – 4. Fall.",
+    "exercises": [
+     "Frage nach dem Fall: Der Drucker druckt.",
+     "Frage nach dem Fall: Ich helfe dem Freund.",
+     "Frage nach dem Fall: Das Kabel des Beamers fehlt.",
+     "Dekliniere: der Lehrer.",
+     "Schreibe vier Sätze mit Bildschirm in allen vier Fällen."
+    ],
+    "test": [
+     "Wie fragst du nach dem 1. Fall?",
+     "Wie fragst du nach dem 3. Fall?",
+     "Wie fragst du nach dem 4. Fall?",
+     "Welcher Artikel gehört im 2. Fall zu der Laptop?",
+     "In welchem Fall steht dem Lehrer?"
+    ],
+    "steps": [
+     "Suche das Nomen im Satz.",
+     "Stelle die Fallfrage mit dem Verb: Wer? Wessen? Wem? Wen?",
+     "Die Frage, auf die das Nomen antwortet, zeigt den Fall.",
+     "Achtung: Frage immer mit dem Verb – Wen sehe ich? nicht nur Wen?"
+    ],
+    "answers": [
+     "Wer oder was?",
+     "Wem?",
+     "Wen oder was?",
+     "des.",
+     "Im 3. Fall."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l04": {
+   "de": {
+    "title": "Wandern im Herbst: Fälle bei weiblichen und sächlichen Nomen",
+    "theory": "Auch weibliche und sächliche Nomen verändern sich in den Fällen. Weiblich: die Hütte, der Hütte, der Hütte, die Hütte. Sächlich: das Tal, des Tales, dem Tal, das Tal. In der Mehrzahl: die Berge, der Berge, den Bergen, die Berge – im 3. Fall Mehrzahl kommt oft -n dazu.",
+    "sample": "Wir wandern zur Hütte. Der Weg des Tales ist steil. Wir danken der Wirtin. Wir sehen die Gipfel.",
+    "worked": "Ich bilde den 3. Fall Mehrzahl von der Baum: Wem? den Bäumen – mit -n am Ende.",
+    "exercises": [
+     "Dekliniere: die Wanderung.",
+     "Dekliniere: das Seil.",
+     "Bilde den 3. Fall Mehrzahl: der Berg.",
+     "In welchem Fall steht: der Hütte in Wir nähern uns der Hütte?",
+     "Bilde den 2. Fall: das Tal."
+    ],
+    "test": [
+     "Wie heißt der 2. Fall von die Wirtin?",
+     "Wie heißt der 3. Fall von das Kind?",
+     "Was kommt im 3. Fall Mehrzahl oft dazu?",
+     "Wie heißt der 4. Fall von die Hütte?",
+     "Wie heißt der 2. Fall von das Tal?"
+    ],
+    "steps": [
+     "Schreibe das Nomen mit Artikel im 1. Fall.",
+     "Setze es in die Fallfragen ein: Wessen? Wem? Wen?",
+     "Achte auf Endungen: des Tales, den Bergen.",
+     "Achtung: Weibliche Nomen verändern sich in der Einzahl selbst nicht – nur der Artikel ändert sich."
+    ],
+    "answers": [
+     "der Wirtin.",
+     "dem Kind.",
+     "-n.",
+     "die Hütte.",
+     "des Tales (des Tals)."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l05": {
+   "de": {
+    "title": "Ein Platz für Tiere: ein Steckbrief",
+    "theory": "Ein Steckbrief gibt kurz und übersichtlich Auskunft. Statt ganzer Sätze schreiben wir Stichwörter nach Merkmalen: Name, Aussehen, Größe, Lebensraum, Nahrung, Besonderheiten. Die Informationen holen wir aus Sachbüchern oder sicheren Internetseiten.",
+    "sample": "Steckbrief Feldhamster: Größe: 20–30 cm. Aussehen: braun, schwarzer Bauch. Lebensraum: Felder in Ostösterreich. Nahrung: Körner, Kräuter. Besonderheit: hält Winterschlaf; ist gefährdet.",
+    "worked": "Ich schreibe einen Steckbrief über den Igel. Ich lese im Sachbuch und notiere nur Stichwörter: Größe 25 cm, Stacheln, frisst Insekten und Schnecken, Winterschlaf.",
+    "exercises": [
+     "Erstelle einen Steckbrief über ein Haustier.",
+     "Welche Merkmale gehören in einen Tiersteckbrief?",
+     "Schreibe den Satz als Stichwort: Der Igel frisst gern Schnecken.",
+     "Woher bekommst du sichere Informationen?",
+     "Lies den Hamster-Steckbrief: Wo lebt er?"
+    ],
+    "test": [
+     "Schreibt man im Steckbrief ganze Sätze?",
+     "Was frisst der Feldhamster?",
+     "Ist der Feldhamster gefährdet?",
+     "Wozu dient ein Steckbrief?",
+     "Wie groß ist ein Feldhamster?"
+    ],
+    "steps": [
+     "Wähle die Merkmale aus.",
+     "Suche Informationen in einem Sachbuch.",
+     "Schreibe zu jedem Merkmal kurze Stichwörter.",
+     "Achtung: Schreibe nichts ab, was du nicht verstehst – frage nach oder formuliere es einfacher."
+    ],
+    "answers": [
+     "Nein, Stichwörter.",
+     "Körner und Kräuter.",
+     "Ja.",
+     "Kurz und übersichtlich zu informieren.",
+     "20 bis 30 cm."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l06": {
+   "de": {
+    "title": "Bei uns daheim: Schreibkonferenz und Feedback",
+    "theory": "In der Schreibkonferenz lesen zwei bis vier Kinder einen Text. Zuerst sagen sie, was gelungen ist, dann geben sie Tipps: Ist der Text verständlich? Ist der Aufbau klar? Sind die Wörter treffend? Stimmen Rechtschreibung und Satzzeichen? Die Autorin entscheidet, was sie verändert.",
+    "sample": "Feedback: Mir gefällt, wie du dein Zimmer beschreibst. Tipp: Im zweiten Absatz beginnen drei Sätze mit Dann. Vielleicht schreibst du Danach oder Später.",
+    "worked": "Ich gebe Feedback zu Leos Text. Zuerst Lob: Die Überschrift macht neugierig. Dann Tipp: Das Wort schön kommt viermal vor – Ersatz: gemütlich, hell, bunt.",
+    "exercises": [
+     "Formuliere ein Lob zu einem Text.",
+     "Formuliere einen freundlichen Tipp.",
+     "Nenne vier Punkte, die in der Schreibkonferenz geprüft werden.",
+     "Ersetze schön durch drei genauere Adjektive.",
+     "Wer entscheidet über die Änderungen?"
+    ],
+    "test": [
+     "Womit beginnt das Feedback?",
+     "Wie viele Kinder sind in einer Schreibkonferenz?",
+     "Was ist ein Tipp?",
+     "Ersetze sagen durch ein genaueres Verb.",
+     "Muss die Autorin alle Tipps annehmen?"
+    ],
+    "steps": [
+     "Lies den Text ganz und genau.",
+     "Sage zuerst, was gelungen ist.",
+     "Gib dann ein bis zwei konkrete Tipps.",
+     "Achtung: Kritik ohne Vorschlag hilft nicht – sage immer, wie es besser ginge."
+    ],
+    "answers": [
+     "Mit einem Lob.",
+     "Zwei bis vier.",
+     "Ein konkreter Verbesserungsvorschlag.",
+     "flüstern (oder rufen, erklären).",
+     "Nein, sie entscheidet selbst."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l07": {
+   "de": {
+    "title": "Wir beobachten Kinder: Großschreibung von Verben und Adjektiven",
+    "theory": "Verben und Adjektive werden zu Nomen und großgeschrieben, wenn ein Signalwort davor steht: ein Artikel (das Laufen), am, beim, zum (beim Spielen, zum Lesen) oder ein Mengenwort (etwas Neues, viel Gutes, nichts Schönes).",
+    "sample": "Beim Klettern ist Lisa mutig. Zum Lesen setzt sich Ali in die Ecke. Das Lachen der Kinder ist laut. Sie erleben etwas Spannendes.",
+    "worked": "Schreibe ich beim spielen oder beim Spielen? beim ist ein Signalwort (bei dem). Also wird spielen zum Nomen: beim Spielen.",
+    "exercises": [
+     "Groß oder klein: Das (s)chwimmen macht Spaß.",
+     "Groß oder klein: Wir (s)chwimmen heute.",
+     "Groß oder klein: Ich wünsche dir viel (g)utes.",
+     "Finde im Beispiel alle Signalwörter.",
+     "Schreibe zwei Sätze mit beim und zum."
+    ],
+    "test": [
+     "Was sind Signalwörter?",
+     "Schreibt man zum Lesen groß?",
+     "Schreibt man etwas Neues groß?",
+     "Ist am ein Signalwort?",
+     "Schreibt man wir lesen groß?"
+    ],
+    "steps": [
+     "Suche vor dem Verb oder Adjektiv ein Signalwort.",
+     "Artikel, am, beim, zum, im oder etwas, viel, nichts?",
+     "Wenn ja: großschreiben.",
+     "Achtung: Ohne Signalwort bleibt das Verb klein – Wir laufen, aber: Das Laufen."
+    ],
+    "answers": [
+     "Wörter, die anzeigen, dass ein Nomen folgt.",
+     "Ja.",
+     "Ja.",
+     "Ja.",
+     "Nein, klein."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l08": {
+   "de": {
+    "title": "Bunter Herbst: Zeitformen",
+    "theory": "Die Zeitform zeigt, wann etwas geschieht. Gegenwart (Präsens): Die Blätter fallen. Mitvergangenheit (Präteritum): Die Blätter fielen. Vergangenheit (Perfekt): Die Blätter sind gefallen. Zukunft (Futur): Die Blätter werden fallen. Mitvergangenheit für geschriebene Erzählungen, Vergangenheit beim mündlichen Erzählen.",
+    "sample": "Heute sammeln wir Kastanien. Gestern bastelten wir Männchen. Letzte Woche haben wir Drachen steigen lassen. Morgen werden wir Laub rechen.",
+    "worked": "Ich bilde alle Zeitformen von sammeln mit wir: wir sammeln, wir sammelten, wir haben gesammelt, wir werden sammeln.",
+    "exercises": [
+     "Bilde alle Zeitformen von fallen mit es.",
+     "Bilde alle Zeitformen von bringen mit ich.",
+     "Bestimme: Der Wind hat geweht.",
+     "Bestimme: Die Sonne wird scheinen.",
+     "Erzähle in drei Sätzen in der Mitvergangenheit vom Herbst."
+    ],
+    "test": [
+     "Wie heißt die Mitvergangenheit von bringen (ich)?",
+     "Welche Zeit ist: wir bastelten?",
+     "Welche Hilfsverben brauchst du für die Vergangenheit?",
+     "Welches Hilfsverb brauchst du für die Zukunft?",
+     "Welche Zeitform verwendest du meist beim schriftlichen Erzählen?"
+    ],
+    "steps": [
+     "Suche das Verb und mögliche Hilfsverben.",
+     "Erkenne die Form: Präsens, Präteritum, Perfekt oder Futur.",
+     "Achte auf unregelmäßige Verben: bringen – brachte – gebracht.",
+     "Achtung: Nicht ich bringte, sondern ich brachte."
+    ],
+    "answers": [
+     "ich brachte.",
+     "Mitvergangenheit.",
+     "haben oder sein.",
+     "werden.",
+     "Die Mitvergangenheit."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l09": {
+   "de": {
+    "title": "Wir orientieren uns: einen Weg genau beschreiben",
+    "theory": "Eine Wegbeschreibung muss genau sein: Startpunkt, Richtung (links, rechts, geradeaus), Orientierungspunkte (Ampel, Kirche, Bäckerei), Entfernungen und Ziel. Wir schreiben in der Reihenfolge des Weges und in der Gegenwart.",
+    "sample": "Von der Schule gehst du nach links bis zur Ampel. Dort überquerst du die Straße. Nach der Apotheke biegst du rechts ab. Das dritte Haus auf der linken Seite ist die Bücherei.",
+    "worked": "Ich beschreibe den Weg zum Spielplatz. Start: Schultor. Dann: geradeaus bis zur Kirche, links in die Lindengasse, nach 100 Metern rechts. Ziel: Spielplatz gegenüber vom Brunnen.",
+    "exercises": [
+     "Beschreibe deinen Schulweg in fünf Sätzen.",
+     "Nenne vier Orientierungspunkte in deinem Ort.",
+     "Welche Richtungswörter brauchst du?",
+     "Lies die Beispielbeschreibung: Wo musst du rechts abbiegen?",
+     "Zeichne einen Plan zu deiner Wegbeschreibung."
+    ],
+    "test": [
+     "Was gehört an den Anfang einer Wegbeschreibung?",
+     "Was sind Orientierungspunkte?",
+     "In welcher Zeitform beschreibt man einen Weg?",
+     "Wo liegt die Bücherei im Beispiel?",
+     "Warum braucht man Entfernungen?"
+    ],
+    "steps": [
+     "Nenne den Startpunkt.",
+     "Beschreibe jeden Abschnitt mit Richtung und Orientierungspunkt.",
+     "Beende die Beschreibung mit dem Ziel.",
+     "Achtung: Links und rechts aus Sicht der Person, die geht – nicht aus deiner Sicht auf die Karte."
+    ],
+    "answers": [
+     "Der Startpunkt.",
+     "Auffällige Gebäude oder Dinge am Weg.",
+     "In der Gegenwart.",
+     "Im dritten Haus links nach der Apotheke.",
+     "Damit man weiß, wie weit man gehen muss."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l10": {
+   "de": {
+    "title": "Spiele mit der Sprache: zusammengesetzte Wörter",
+    "theory": "Wörter kann man zusammensetzen: Nomen + Nomen (der Spielplatz), Adjektiv + Nomen (das Hochhaus), Verb + Nomen (der Schreibtisch). Das letzte Wort ist das Grundwort, es bestimmt Artikel und Wortart. Das erste Wort (Bestimmungswort) sagt genauer, welche Art gemeint ist.",
+    "sample": "Wortkette: Haustür – Türschloss – Schlossgarten – Gartenzaun – Zaunkönig",
+    "worked": "Ich zerlege Schreibtisch: schreiben (Verb) + der Tisch (Nomen). Das Grundwort ist Tisch, darum: der Schreibtisch. Es ist ein Tisch zum Schreiben.",
+    "exercises": [
+     "Setze zusammen: groß + die Stadt.",
+     "Setze zusammen: lesen + die Brille.",
+     "Setze die Wortkette fort: Schulhof – Hof…",
+     "Zerlege: der Kühlschrank.",
+     "Erfinde ein lustiges zusammengesetztes Wort."
+    ],
+    "test": [
+     "Welches Wort bestimmt den Artikel?",
+     "Wie heißt das erste Wort?",
+     "Welcher Artikel passt zu Schreibtisch?",
+     "Zerlege: das Hochhaus.",
+     "Ist Gartenzaun ein Nomen?"
+    ],
+    "steps": [
+     "Zerlege das Wort in seine Teile.",
+     "Das letzte Teil ist das Grundwort – es gibt den Artikel.",
+     "Das erste Teil beschreibt genauer.",
+     "Achtung: Manchmal kommt ein Fugen-s dazu: die Geburtstagsfeier."
+    ],
+    "answers": [
+     "Das Grundwort (das letzte).",
+     "Bestimmungswort.",
+     "der.",
+     "hoch + das Haus.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l11": {
+   "de": {
+    "title": "Essen und Trinken: Nomen groß, Adjektive klein",
+    "theory": "Adjektive beschreiben Nomen und stehen oft davor: der süße Kuchen, das frische Gebäck. Mit Endbausteinen kann man Adjektive bilden: -ig (saftig), -lich (köstlich), -isch (italienisch), -bar (essbar), -los (salzlos). Diese Wörter schreibt man klein.",
+    "sample": "Zum Frühstück gibt es knuspriges Gebäck, saftiges Obst und köstlichen Kakao. Die Pilze sind nicht alle essbar.",
+    "worked": "Groß oder klein: die (k)östliche Suppe? köstlich hat den Endbaustein -lich und beschreibt die Suppe. Also Adjektiv, klein: die köstliche Suppe.",
+    "exercises": [
+     "Bilde Adjektive: der Saft, der Durst.",
+     "Bilde Adjektive: Italien, essen (-bar).",
+     "Groß oder klein: ein (s)üßer (K)uchen.",
+     "Finde im Beispiel alle Adjektive.",
+     "Beschreibe dein Lieblingsessen mit drei Adjektiven."
+    ],
+    "test": [
+     "Welche Wortart sind Wörter mit -lich?",
+     "Wie schreibt man Adjektive?",
+     "Bilde ein Adjektiv aus Salz mit -ig.",
+     "Was bedeutet essbar?",
+     "Ist Gebäck ein Nomen?"
+    ],
+    "steps": [
+     "Frage: Wie ist das Nomen?",
+     "Die Antwort ist ein Adjektiv – schreibe es klein.",
+     "Endbausteine -ig, -lich, -isch, -bar zeigen Adjektive.",
+     "Achtung: Mit Signalwort wird ein Adjektiv groß: etwas Süßes."
+    ],
+    "answers": [
+     "Adjektive.",
+     "Klein.",
+     "salzig.",
+     "Man kann es essen.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l12": {
+   "de": {
+    "title": "Kleidung: Vergleichsformen des Adjektivs",
+    "theory": "Adjektive kann man steigern: Grundstufe (warm), Mehrstufe (wärmer), Meiststufe (am wärmsten). Beim Vergleich mit gleich verwendet man wie (so warm wie), bei Ungleichheit als (wärmer als). Unregelmäßig: gut – besser – am besten, viel – mehr – am meisten.",
+    "sample": "Die Haube ist warm, der Schal ist wärmer, die Daunenjacke ist am wärmsten. Meine Jacke ist so teuer wie deine, aber leichter als seine.",
+    "worked": "Ich vergleiche zwei Hosen: Die Jeans ist länger als die Shorts. Hier ist es ungleich, also verwende ich als – nicht wie.",
+    "exercises": [
+     "Steigere: kalt.",
+     "Steigere: gut.",
+     "Ergänze wie oder als: Der Mantel ist schwerer … die Jacke.",
+     "Ergänze wie oder als: Deine Schuhe sind so groß … meine.",
+     "Vergleiche drei Kleidungsstücke in drei Sätzen."
+    ],
+    "test": [
+     "Wie heißen die drei Vergleichsformen?",
+     "Wie lautet die Mehrstufe von groß?",
+     "Wie lautet die Meiststufe von viel?",
+     "Sagt man größer als oder größer wie?",
+     "Wie lautet die Mehrstufe von gut?"
+    ],
+    "steps": [
+     "Nimm die Grundstufe.",
+     "Hänge -er für die Mehrstufe an, am …-sten für die Meiststufe.",
+     "Achte auf Umlaute: warm – wärmer, groß – größer.",
+     "Achtung: Bei Ungleichheit immer als, nur bei Gleichheit so … wie."
+    ],
+    "answers": [
+     "Grundstufe, Mehrstufe, Meiststufe.",
+     "größer.",
+     "am meisten.",
+     "größer als.",
+     "besser."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l13": {
+   "de": {
+    "title": "Medien in der Freizeit: Comic und Computer",
+    "theory": "Ein Comic erzählt mit Bildern, Sprechblasen und Denkblasen; Geräuschwörter (zack, bumm) machen ihn lebendig. Aus einem Comic kann man eine Geschichte schreiben: Die Sprechblasen werden zu wörtlicher Rede. Am Computer schreiben, korrigieren und gestalten wir Texte und achten auf Bildschirmzeit und Datenschutz.",
+    "sample": "Comic: Bild 1 – Tom am Tablet: „Nur noch ein Level!“ Bild 2 – Mama: „Es ist schon neun Uhr!“ Bild 3 – Tom gähnt, Denkblase: Morgen ist Schularbeit …",
+    "worked": "Ich mache aus Bild 1 einen Satz: Tom saß am Tablet und murmelte: „Nur noch ein Level!“ Die Sprechblase wird zur wörtlichen Rede mit Redezeichen.",
+    "exercises": [
+     "Schreibe Bild 2 des Beispiels als Satz mit wörtlicher Rede.",
+     "Was ist der Unterschied zwischen Sprech- und Denkblase?",
+     "Nenne drei Geräuschwörter.",
+     "Schreibe eine Regel für deine Bildschirmzeit.",
+     "Wie markierst du am Computer einen Fehler zum Korrigieren?"
+    ],
+    "test": [
+     "Woran erkennt man eine Denkblase?",
+     "Was wird aus einer Sprechblase in der Geschichte?",
+     "Was sind Geräuschwörter?",
+     "Warum soll man Passwörter geheim halten?",
+     "Was zeigt Bild 3 im Beispiel?"
+    ],
+    "steps": [
+     "Schau dir jedes Bild genau an.",
+     "Beschreibe, was passiert, in der Mitvergangenheit.",
+     "Mache aus Sprechblasen wörtliche Rede.",
+     "Achtung: Gedanken stehen nicht in Redezeichen, sondern werden erzählt: Tom dachte, dass …"
+    ],
+    "answers": [
+     "An den kleinen Kreisen statt Spitze.",
+     "Wörtliche Rede.",
+     "Wörter, die Geräusche nachahmen.",
+     "Damit niemand Fremder auf meine Daten zugreift.",
+     "Tom ist müde und denkt an die Schularbeit."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l14": {
+   "de": {
+    "title": "Weihnachten kommt bald: Pronomen",
+    "theory": "Pronomen (Fürwörter) stehen für Nomen oder begleiten sie. Persönliche Fürwörter: ich, du, er, sie, es, wir, ihr, sie – auch in den Fällen: mir, mich, dir, dich, ihm, ihn. Besitzanzeigende Fürwörter zeigen, wem etwas gehört: mein, dein, sein, ihr, unser, euer.",
+    "sample": "Ich schenke meiner Schwester ein Buch. Sie freut sich. Unser Opa bekommt einen Schal; er schenkt uns Kekse.",
+    "worked": "Satz: Lena gibt Tim ein Geschenk. Ersetze die Namen: Sie gibt ihm ein Geschenk. Tim steht im 3. Fall (Wem?), darum ihm.",
+    "exercises": [
+     "Ersetze: Mama packt das Geschenk ein.",
+     "Ergänze das besitzanzeigende Fürwort: Das ist … Kerze (ich).",
+     "Ersetze im 4. Fall: Ich besuche Opa.",
+     "Ersetze im 3. Fall: Ich helfe der Oma.",
+     "Finde im Beispiel alle Pronomen."
+    ],
+    "test": [
+     "Welches Pronomen ersetzt dem Vater?",
+     "Welches Pronomen ersetzt den Bruder?",
+     "Ist unser ein besitzanzeigendes Fürwort?",
+     "Wie heißt der 3. Fall von du?",
+     "Wie heißt der 4. Fall von ich?"
+    ],
+    "steps": [
+     "Suche das Nomen, das ersetzt werden soll.",
+     "Bestimme Geschlecht und Fall.",
+     "Wähle das passende Pronomen: er/ihm/ihn, sie/ihr, es/ihm.",
+     "Achtung: mir und mich nicht verwechseln – Wem? mir, Wen? mich."
+    ],
+    "answers": [
+     "ihm.",
+     "ihn.",
+     "Ja.",
+     "dir.",
+     "mich."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l15": {
+   "de": {
+    "title": "Ein neues Jahr hat begonnen: Subjekt und Prädikat",
+    "theory": "Das Prädikat (Satzaussage) sagt, was geschieht – es ist das Verb, im Aussagesatz an zweiter Stelle. Das Subjekt (Satzgegenstand) findest du mit der Frage Wer oder was …? Es steht im 1. Fall. Subjekt und Prädikat passen zusammen: Ich wünsche, wir wünschen.",
+    "sample": "Das neue Jahr beginnt. Um Mitternacht läuten die Glocken. Viele Menschen wünschen einander Glück.",
+    "worked": "Satz: Um Mitternacht läuten die Glocken. Prädikat: läuten. Frage: Wer oder was läutet? die Glocken – Subjekt, obwohl es hinten steht.",
+    "exercises": [
+     "Bestimme Subjekt und Prädikat: Der Schnee glitzert.",
+     "Bestimme Subjekt und Prädikat: Heute feiern wir.",
+     "Ergänze ein passendes Subjekt: … schreibt Vorsätze.",
+     "Ergänze ein passendes Prädikat: Die Kinder …",
+     "Schreibe drei Sätze zum neuen Jahr und markiere Subjekt und Prädikat."
+    ],
+    "test": [
+     "Wie fragst du nach dem Subjekt?",
+     "Welche Wortart ist das Prädikat?",
+     "In welchem Fall steht das Subjekt?",
+     "Was ist das Prädikat in: Das Jahr beginnt?",
+     "Muss das Subjekt am Satzanfang stehen?"
+    ],
+    "steps": [
+     "Suche das Verb – das ist das Prädikat.",
+     "Frage: Wer oder was + Prädikat?",
+     "Die Antwort ist das Subjekt.",
+     "Achtung: Das Subjekt kann auch hinten stehen – frage immer, statt nur den Satzanfang zu nehmen."
+    ],
+    "answers": [
+     "Wer oder was?",
+     "Ein Verb.",
+     "Im 1. Fall.",
+     "beginnt.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l16": {
+   "de": {
+    "title": "Wir betreiben Wintersport: Ergänzungen im 3. und 4. Fall",
+    "theory": "Viele Sätze brauchen außer Subjekt und Prädikat Ergänzungen (Objekte). Die Wen-oder-was-Ergänzung (4. Fall): Lea packt den Rucksack. Die Wem-Ergänzung (3. Fall): Lea hilft dem Skilehrer. Manche Sätze haben beide: Der Lehrer zeigt den Kindern den Schwung.",
+    "sample": "Der Skilehrer erklärt den Kindern den Pflug. Paul leiht seiner Schwester die Brille.",
+    "worked": "Satz: Paul leiht seiner Schwester die Brille. Wem leiht er? seiner Schwester – 3. Fall. Wen oder was leiht er? die Brille – 4. Fall.",
+    "exercises": [
+     "Frage nach der Ergänzung: Ich trage die Skier.",
+     "Frage nach der Ergänzung: Wir winken dem Liftwart.",
+     "Finde beide Ergänzungen: Mama kauft mir eine Haube.",
+     "Ergänze eine Wem-Ergänzung: Ich gebe … den Stock.",
+     "Ergänze eine Wen-Ergänzung: Wir bauen …"
+    ],
+    "test": [
+     "Mit welcher Frage findest du die Ergänzung im 4. Fall?",
+     "Mit welcher Frage findest du die Ergänzung im 3. Fall?",
+     "Welche Ergänzung ist dem Skilehrer?",
+     "Welche Ergänzung ist den Pflug?",
+     "Wie viele Ergänzungen hat: Lea hilft dem Opa?"
+    ],
+    "steps": [
+     "Suche Subjekt und Prädikat.",
+     "Frage mit dem Prädikat: Wem …? Wen oder was …?",
+     "Die Antworten sind die Ergänzungen.",
+     "Achtung: Wem? und Wen? genau unterscheiden – dem/der/den(-n) im 3. Fall, den/die/das im 4. Fall."
+    ],
+    "answers": [
+     "Wen oder was?",
+     "Wem?",
+     "Wem-Ergänzung (3. Fall).",
+     "Wen-Ergänzung (4. Fall).",
+     "Eine."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l17": {
+   "de": {
+    "title": "Lange Winterabende: spannend erzählen",
+    "theory": "Spannend wird eine Geschichte durch einen Höhepunkt, der langsam vorbereitet wird. Hilfen: Gefühle beschreiben (Mein Herz klopfte), wörtliche Rede, Spannungswörter (plötzlich, auf einmal, gerade als), kurze Sätze am Höhepunkt und Geräusche. Die Einleitung bleibt kurz.",
+    "sample": "Es war schon dunkel. Plötzlich hörte ich ein Kratzen an der Tür. Mein Herz klopfte. Ich schlich näher. Kratz. Kratz. „Wer ist da?“, flüsterte ich. Die Tür schwang auf – und Nachbars Katze huschte herein.",
+    "worked": "Mein Satz: Ich ging zur Tür und da war eine Katze. Spannender: Langsam schlich ich zur Tür. Wieder dieses Kratzen! Ich hielt den Atem an …",
+    "exercises": [
+     "Mache spannender: Ich hörte ein Geräusch.",
+     "Nenne fünf Spannungswörter.",
+     "Beschreibe ein Gefühl der Angst mit einem Satz.",
+     "Schreibe einen Höhepunkt mit kurzen Sätzen.",
+     "Finde eine spannende Überschrift für das Beispiel."
+    ],
+    "test": [
+     "Was macht eine Geschichte spannend?",
+     "Wo steht der Höhepunkt?",
+     "Warum verwendet man am Höhepunkt kurze Sätze?",
+     "Welches Wort ist ein Spannungswort: plötzlich oder dann?",
+     "Wie soll die Einleitung sein?"
+    ],
+    "steps": [
+     "Plane den Höhepunkt zuerst.",
+     "Steigere die Spannung langsam mit Gefühlen und Geräuschen.",
+     "Schreibe den Höhepunkt mit kurzen Sätzen und wörtlicher Rede.",
+     "Löse die Spannung im Schluss.",
+     "Achtung: Verrate das Ende nicht schon in der Überschrift oder in der Einleitung."
+    ],
+    "answers": [
+     "Ein langsam vorbereiteter Höhepunkt.",
+     "Im Hauptteil.",
+     "Sie erhöhen das Tempo und die Spannung.",
+     "plötzlich.",
+     "Kurz."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l18": {
+   "de": {
+    "title": "Wir können helfen: Satzglieder erkennen und verschieben",
+    "theory": "Satzglieder sind Wörter oder Wortgruppen, die beim Umstellen zusammenbleiben. Mit der Umstellprobe findest du sie: Wir helfen | am Samstag | der Nachbarin. → Am Samstag | helfen | wir | der Nachbarin. Das Prädikat bleibt an zweiter Stelle.",
+    "sample": "Die Rettung bringt den Verletzten schnell ins Spital. – Schnell bringt die Rettung den Verletzten ins Spital.",
+    "worked": "Ich stelle um: Die Kinder sammeln im Herbst Spenden. → Im Herbst sammeln die Kinder Spenden. → Spenden sammeln die Kinder im Herbst. Satzglieder: die Kinder | sammeln | im Herbst | Spenden – vier.",
+    "exercises": [
+     "Stelle zweimal um: Wir tragen der Oma die Einkäufe.",
+     "Wie viele Satzglieder hat: Lea hilft ihrem Bruder bei der Hausübung?",
+     "Markiere die Satzglieder mit Strichen: Der Hund bellt laut.",
+     "Stelle so um, dass der Satz mit Heute beginnt: Wir helfen heute im Garten.",
+     "Schreibe einen Satz mit fünf Satzgliedern."
+    ],
+    "test": [
+     "Was sind Satzglieder?",
+     "Wie findest du Satzglieder?",
+     "Wo bleibt das Prädikat beim Umstellen?",
+     "Ist im Herbst ein Satzglied?",
+     "Wozu nützt die Umstellprobe beim Schreiben?"
+    ],
+    "steps": [
+     "Schreibe den Satz auf Streifen.",
+     "Schneide ihn an Stellen, die beim Umstellen zusammenbleiben.",
+     "Jeder Teil ist ein Satzglied.",
+     "Achtung: Ein Satzglied kann aus mehreren Wörtern bestehen – ins Spital ist ein Satzglied."
+    ],
+    "answers": [
+     "Wörter oder Wortgruppen, die beim Umstellen zusammenbleiben.",
+     "Mit der Umstellprobe.",
+     "An zweiter Stelle.",
+     "Ja.",
+     "Man kann Satzanfänge abwechseln."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l19": {
+   "de": {
+    "title": "Wir lesen Bücher: ein Buch vorstellen",
+    "theory": "Bei einer Buchvorstellung nennen wir Titel, Autorin oder Autor, Verlag und Erscheinungsjahr, stellen die Hauptfiguren vor, erzählen den Anfang und lesen eine kurze spannende Stelle vor. Am Ende sagen wir unsere begründete Meinung. Das Ende verraten wir nicht.",
+    "sample": "Plakat Buchvorstellung: Titel / Autorin / Hauptfiguren / Worum geht es? / Meine Lieblingsstelle (Seite 34) / Meine Meinung: ★★★★☆, weil …",
+    "worked": "Ich bereite die Vorstellung vor. Ich notiere Titel und Autorin, schreibe zwei Sätze zur Handlung, wähle eine Leseprobe von einer halben Seite und übe sie betont. Meine Meinung begründe ich mit weil.",
+    "exercises": [
+     "Erstelle ein Plakat für eine Buchvorstellung.",
+     "Wähle eine Leseprobe und übe sie betont.",
+     "Schreibe deine Meinung mit Begründung.",
+     "Was gehört zu den Buchangaben?",
+     "Warum verrät man das Ende nicht?"
+    ],
+    "test": [
+     "Was nennst du zuerst?",
+     "Wie lange soll eine Leseprobe ungefähr sein?",
+     "Womit begründest du deine Meinung?",
+     "Was sind Hauptfiguren?",
+     "Was hilft den Zuhörern beim Mitdenken?"
+    ],
+    "steps": [
+     "Sammle die Buchangaben.",
+     "Stelle Figuren und Anfang kurz vor.",
+     "Lies eine spannende Stelle betont vor.",
+     "Sage deine Meinung mit Begründung.",
+     "Achtung: Nicht die ganze Handlung nacherzählen – Neugier wecken ist das Ziel."
+    ],
+    "answers": [
+     "Titel und Autorin/Autor.",
+     "Etwa eine halbe Seite.",
+     "Mit weil oder denn.",
+     "Die wichtigsten Personen der Geschichte.",
+     "Ein Plakat oder Stichwörter."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l20": {
+   "de": {
+    "title": "Verkehr und Verkehrswege: Angaben über Ort und Zeit",
+    "theory": "Sätze werden genauer durch Angaben. Die Ortsangabe antwortet auf Wo? Wohin? Woher? (an der Kreuzung). Die Zeitangabe antwortet auf Wann? Wie lange? Wie oft? (am Morgen, seit einer Stunde). Bei der Radfahrprüfung müssen wir genau wissen, wo und wann wir anhalten.",
+    "sample": "Am Montag üben wir im Schulhof für die Radfahrprüfung. Vor der Kreuzung bremse ich. Seit Wochen trainieren wir täglich.",
+    "worked": "Satz: Vor der Kreuzung bremse ich. Frage: Wo bremse ich? vor der Kreuzung – Ortsangabe.",
+    "exercises": [
+     "Finde die Zeitangabe: Morgen fahren wir mit dem Zug.",
+     "Finde die Ortsangabe: Der Bus hält an der Haltestelle.",
+     "Erweitere um eine Zeitangabe: Wir fahren Rad.",
+     "Erweitere um eine Ortsangabe: Ich warte.",
+     "Finde im Beispiel alle Angaben."
+    ],
+    "test": [
+     "Mit welchen Fragen findest du Ortsangaben?",
+     "Mit welchen Fragen findest du Zeitangaben?",
+     "Was ist im Schulhof?",
+     "Was ist seit Wochen?",
+     "Sind Angaben Satzglieder?"
+    ],
+    "steps": [
+     "Suche Subjekt und Prädikat.",
+     "Frage nach Wo? Wohin? oder Wann? Wie lange?",
+     "Die Antwort ist eine Orts- oder Zeitangabe.",
+     "Achtung: Angaben können wegfallen, ohne dass der Satz falsch wird – Ergänzungen oft nicht."
+    ],
+    "answers": [
+     "Wo? Wohin? Woher?",
+     "Wann? Wie lange? Wie oft?",
+     "Eine Ortsangabe.",
+     "Eine Zeitangabe.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l21": {
+   "de": {
+    "title": "Fasching ist eine lustige Zeit: wörtliche Rede mit nachgestelltem Begleitsatz",
+    "theory": "Der Begleitsatz kann vor oder nach der wörtlichen Rede stehen. Vorangestellt: Lisa ruft: „Ich bin ein Pirat!“ Nachgestellt: „Ich bin ein Pirat!“, ruft Lisa. Beim nachgestellten Begleitsatz folgt nach den schließenden Redezeichen ein Beistrich; ein Punkt am Ende der Rede fällt weg.",
+    "sample": "„Was bist du heuer?“, fragt Ben. „Ein Clown“, antwortet Mia. Ben lacht: „Dann sind wir beide lustig!“",
+    "worked": "Ich stelle um: Mia antwortet: „Ein Clown.“ → „Ein Clown“, antwortet Mia. Der Punkt fällt weg, nach den Redezeichen kommt ein Beistrich, dann der Begleitsatz klein.",
+    "exercises": [
+     "Stelle den Begleitsatz nach: Tim sagt: „Ich habe Krapfen mitgebracht.“",
+     "Setze die Zeichen: Wo ist meine Maske fragt Lena",
+     "Setze die Zeichen: Mama sagt Zieh dich warm an",
+     "Schreibe einen Faschingswitz als kurzen Dialog.",
+     "Unterstreiche im Beispiel die nachgestellten Begleitsätze."
+    ],
+    "test": [
+     "Welches Zeichen steht nach den Redezeichen beim nachgestellten Begleitsatz?",
+     "Fällt ein Fragezeichen beim nachgestellten Begleitsatz weg?",
+     "Fällt ein Punkt weg?",
+     "Wie schreibt man den nachgestellten Begleitsatz: groß oder klein?",
+     "Was heißt heuer?"
+    ],
+    "steps": [
+     "Schreibe die wörtliche Rede in Redezeichen.",
+     "Setze nach „…“ einen Beistrich.",
+     "Schreibe den Begleitsatz klein weiter.",
+     "Achtung: ? und ! bleiben in der Rede stehen, nur der Punkt fällt weg."
+    ],
+    "answers": [
+     "Ein Beistrich.",
+     "Nein, es bleibt.",
+     "Ja.",
+     "Klein.",
+     "In diesem Jahr."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l22": {
+   "de": {
+    "title": "Wir brauchen elektrischen Strom: einen Text aufbauen",
+    "theory": "Ein guter Text hat einen roten Faden: Einleitung, Hauptteil, Schluss, sinnvoll verbundene Sätze und Absätze. Verbindungswörter zeigen Zusammenhänge: weil, deshalb, aber, obwohl, als, nachdem. Absätze beginnen, wenn etwas Neues kommt.",
+    "sample": "Als der Strom ausfiel, war es plötzlich stockdunkel. Deshalb suchten wir die Taschenlampe. Obwohl der Kühlschrank still war, hörten wir ein Summen. Nachdem Papa die Sicherung eingeschaltet hatte, ging das Licht wieder an.",
+    "worked": "Ich verbinde: Der Strom fiel aus. Wir zündeten Kerzen an. Besser: Weil der Strom ausfiel, zündeten wir Kerzen an. Das weil zeigt den Grund.",
+    "exercises": [
+     "Verbinde mit deshalb: Es war dunkel. Wir holten Kerzen.",
+     "Verbinde mit obwohl: Es war kalt. Wir froren nicht.",
+     "Nenne fünf Verbindungswörter.",
+     "Wann beginnt man einen neuen Absatz?",
+     "Schreibe eine Geschichte vom Stromausfall in drei Absätzen."
+    ],
+    "test": [
+     "Was ist der rote Faden?",
+     "Was zeigt weil?",
+     "Was zeigt aber?",
+     "Wo steht das Verb nach weil?",
+     "Wozu dienen Absätze?"
+    ],
+    "steps": [
+     "Plane Einleitung, Hauptteil und Schluss.",
+     "Verbinde Sätze mit passenden Verbindungswörtern.",
+     "Beginne bei einem neuen Gedanken einen Absatz.",
+     "Achtung: Nicht jeden Satz mit und verbinden – wähle Wörter, die den Zusammenhang genau zeigen."
+    ],
+    "answers": [
+     "Ein klarer Zusammenhang durch den ganzen Text.",
+     "Einen Grund.",
+     "Einen Gegensatz.",
+     "Am Ende des Satzteils.",
+     "Sie gliedern den Text in Gedanken."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l23": {
+   "de": {
+    "title": "So ein Lärm! Wortfelder",
+    "theory": "Ein Wortfeld sammelt Wörter mit ähnlicher Bedeutung: Wortfeld laut: lärmen, dröhnen, krachen, brüllen, schreien; Wortfeld leise: flüstern, wispern, säuseln, murmeln. Wer treffende Wörter wählt, schreibt genauer und lebendiger.",
+    "sample": "Der Presslufthammer dröhnte. Die Kinder kreischten. Oma flüsterte: „Wie soll man da schlafen?“ Der Wind säuselte in den Blättern.",
+    "worked": "Mein Satz: Der Donner war laut. Treffender: Der Donner krachte. Das Verb krachen zeigt genau, wie es klingt.",
+    "exercises": [
+     "Sammle sechs Wörter im Wortfeld sagen.",
+     "Ersetze laut sein: Das Flugzeug war laut.",
+     "Ordne zu laut oder leise: brüllen, wispern, dröhnen, murmeln.",
+     "Schreibe eine Lärm-Fantasiegeschichte in fünf Sätzen.",
+     "Finde drei Wörter im Wortfeld gehen."
+    ],
+    "test": [
+     "Was ist ein Wortfeld?",
+     "Gehört flüstern zu laut oder leise?",
+     "Welches Wort ist treffender: der Hund machte oder der Hund bellte?",
+     "Nenne ein Verb im Wortfeld laut.",
+     "Warum benutzt man Wortfelder?"
+    ],
+    "steps": [
+     "Suche ein allgemeines Wort im Text (sagen, gehen, laut).",
+     "Sammle Wörter mit ähnlicher Bedeutung.",
+     "Wähle das Wort, das am genauesten passt.",
+     "Achtung: Nicht jedes Wort passt überall – ein Hund flüstert nicht, er knurrt."
+    ],
+    "answers": [
+     "Wörter mit ähnlicher Bedeutung.",
+     "Zu leise.",
+     "Der Hund bellte.",
+     "dröhnen (oder krachen, brüllen).",
+     "Um genauer und lebendiger zu schreiben."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l24": {
+   "de": {
+    "title": "Früher, heute und morgen: das Prädikat in zwei Teilen",
+    "theory": "Manche Prädikate bestehen aus zwei Teilen. Bei trennbaren Verben steht ein Teil an zweiter Stelle, der andere am Satzende: anrufen – Ich rufe Oma an. Auch bei Vergangenheit und Zukunft gibt es zwei Teile: Opa hat früher Briefe geschrieben. Wir werden morgen fliegen. Das nennt man Satzklammer.",
+    "sample": "Früher stand Oma um fünf Uhr auf. Sie hat das Wasser vom Brunnen geholt. Heute drehen wir den Wasserhahn auf.",
+    "worked": "Satz: Oma stand früh auf. Prädikat: stand … auf – zwei Teile, aus dem Verb aufstehen. Der zweite Teil steht am Satzende.",
+    "exercises": [
+     "Finde das zweiteilige Prädikat: Ich rufe dich morgen an.",
+     "Finde das zweiteilige Prädikat: Opa hat Holz gehackt.",
+     "Bilde einen Satz mit einkaufen.",
+     "Bilde einen Satz mit fernsehen.",
+     "Frage deine Großeltern, wie es früher in der Schule war, und schreibe drei Sätze."
+    ],
+    "test": [
+     "Was ist eine Satzklammer?",
+     "Wo steht der zweite Teil des Prädikats?",
+     "Welches Verb steckt in: Wir sehen fern?",
+     "Ist hat … geschrieben ein zweiteiliges Prädikat?",
+     "Wie heißt das Prädikat in: Oma steht früh auf?"
+    ],
+    "steps": [
+     "Suche das Verb an zweiter Stelle.",
+     "Prüfe, ob am Satzende ein zweiter Teil steht.",
+     "Beide Teile zusammen bilden das Prädikat.",
+     "Achtung: Den zweiten Teil am Satzende übersieht man leicht – lies immer bis zum Punkt."
+    ],
+    "answers": [
+     "Die zwei Teile des Prädikats umschließen den Satz.",
+     "Am Satzende.",
+     "fernsehen.",
+     "Ja.",
+     "steht … auf."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l25": {
+   "de": {
+    "title": "Im Frühling: Wortbausteine ver-, zer-, ent-",
+    "theory": "Vorangestellte Wortbausteine verändern die Bedeutung von Verben: blühen – verblühen, aufblühen; fallen – zerfallen; decken – entdecken. ver- und vor- schreibt man immer mit v, ent- mit t und zer- mit z.",
+    "sample": "Die Schneeglöckchen sind schon verblüht. Wir entdecken die ersten Tulpen. Der alte Schneemann zerfließt in der Sonne.",
+    "worked": "Was bedeutet zerreißen im Vergleich zu reißen? zer- zeigt, dass etwas in Stücke geht: Das Papier zerreißt.",
+    "exercises": [
+     "Bilde Verben mit ver-: blühen, stecken.",
+     "Bilde Verben mit zer-: brechen, schneiden.",
+     "Bilde Verben mit ent-: decken, laufen.",
+     "Schreibe richtig: _ntdecken / _erstecken (ent oder end, ver oder fer).",
+     "Schreibe einen Frühlingssatz mit drei Wortbausteinen."
+    ],
+    "test": [
+     "Mit welchem Buchstaben beginnt ver-?",
+     "Was bedeutet zer- meistens?",
+     "Schreibt man entdecken mit t oder d?",
+     "Bilde ein Verb mit ent- und fliehen.",
+     "Ist verblühen dasselbe wie blühen?"
+    ],
+    "steps": [
+     "Suche das Grundverb.",
+     "Setze den Baustein davor.",
+     "Prüfe die neue Bedeutung.",
+     "Achtung: ent- mit t, nicht end- – das Ende hat nichts damit zu tun."
+    ],
+    "answers": [
+     "Mit v.",
+     "Dass etwas in Stücke geht.",
+     "Mit t.",
+     "entfliehen.",
+     "Nein, es bedeutet das Ende des Blühens."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l26": {
+   "de": {
+    "title": "Die Welt der Zeichen: Alphabete und Sprachen vergleichen",
+    "theory": "Menschen verständigen sich mit vielen Zeichen: Buchstaben, Ziffern, Verkehrszeichen, Piktogramme, Gebärden, Emojis. Es gibt verschiedene Alphabete: lateinisch, griechisch, kyrillisch. In unserer Klasse sprechen viele Kinder mehrere Sprachen – wir vergleichen, wie man Guten Tag sagt.",
+    "sample": "Hallo heißt auf Türkisch Merhaba, auf Kroatisch Bok, auf Englisch Hello, auf Rumänisch Bună. Das kyrillische Alphabet beginnt mit А, Б, В.",
+    "worked": "Ich vergleiche Schule: Englisch school, Rumänisch școală, Türkisch okul. Englisch und Deutsch klingen ähnlich, weil sie verwandt sind.",
+    "exercises": [
+     "Nenne fünf Zeichen, die man ohne Worte versteht.",
+     "Sage Danke in drei Sprachen.",
+     "Zeichne ein Piktogramm für Leise sein.",
+     "Welche Alphabete kennst du?",
+     "Vergleiche ein Wort in zwei Sprachen deiner Klasse."
+    ],
+    "test": [
+     "Was ist ein Piktogramm?",
+     "Welches Alphabet benutzen wir?",
+     "Wie sagt man Hallo auf Türkisch?",
+     "Warum ähneln sich Deutsch und Englisch?",
+     "Nenne ein Zeichen im Straßenverkehr."
+    ],
+    "steps": [
+     "Sammle Zeichen aus deiner Umgebung.",
+     "Überlege, was jedes bedeutet.",
+     "Vergleiche Wörter aus verschiedenen Sprachen.",
+     "Achtung: Jede Sprache ist gleich viel wert – Mehrsprachigkeit ist ein Schatz."
+    ],
+    "answers": [
+     "Ein Bildzeichen.",
+     "Das lateinische Alphabet.",
+     "Merhaba.",
+     "Weil sie verwandte Sprachen sind.",
+     "Stopptafel (oder Zebrastreifen-Zeichen)."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l27": {
+   "de": {
+    "title": "Mit Sport gesund bleiben: tz, ck und doppelte Mitlaute",
+    "theory": "Nach kurzem Selbstlaut stehen zwei Mitlaute. Hört man nur einen, wird er verdoppelt: Ball, Tennis, schwimmen, Mannschaft. Statt kk schreibt man ck (Stück, Rücken), statt zz schreibt man tz (spritzen, Sitz). Nach l, n, r und nach Zwielauten niemals ck oder tz: Schmerz, Bank, Holz, Heizung.",
+    "sample": "Im Turnsaal springen wir über den Bock. Beim Schwimmen spritzt das Wasser. Nach dem Training tut mir der Rücken weh.",
+    "worked": "tz oder z: Hei_ung? Vor z steht ei, ein Zwielaut. Nach Zwielauten nie tz. Also: Heizung.",
+    "exercises": [
+     "ck oder k: Ru_sack?",
+     "ck oder k: Ban_?",
+     "tz oder z: Ka_e?",
+     "tz oder z: Pil_?",
+     "Schreibe fünf Sportwörter mit doppeltem Mitlaut."
+    ],
+    "test": [
+     "Was schreibt man statt kk?",
+     "Steht nach n ein ck?",
+     "Steht nach ei ein tz?",
+     "Schreibt man Katze mit tz?",
+     "Ist das a in Ball kurz oder lang?"
+    ],
+    "steps": [
+     "Höre auf den Selbstlaut: kurz oder lang?",
+     "Kurz und nur ein Mitlaut hörbar: verdoppeln, ck oder tz.",
+     "Nach l, n, r und Zwielauten: nur k oder z.",
+     "Achtung: Das Merkwort heißt: Nach l, n, r – das merke ja – steht nie tz und nie ck."
+    ],
+    "answers": [
+     "ck.",
+     "Nein.",
+     "Nein.",
+     "Ja.",
+     "Kurz."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l28": {
+   "de": {
+    "title": "In der Landwirtschaft gibt es viel Arbeit: Wörter mit -ieren und ai",
+    "theory": "Viele Verben aus anderen Sprachen enden auf -ieren: reparieren, transportieren, kontrollieren, produzieren. Man schreibt -ieren immer mit ie. Einige Wörter schreibt man mit ai statt ei: Mais, Laib, Hai, Saite, Kaiser, Mai – sie sind Merkwörter.",
+    "sample": "Der Bauer repariert den Traktor. Im Mai wird Mais gesät. Die Molkerei kontrolliert die Milch und transportiert sie in die Stadt.",
+    "worked": "Wie schreibe ich produzieren? Das Verb endet auf -ieren, also mit ie: produzieren. Und der Mais? Merkwort mit ai.",
+    "exercises": [
+     "Finde fünf Verben auf -ieren.",
+     "Schreibe richtig: reparihren oder reparieren?",
+     "Nenne vier Wörter mit ai.",
+     "Schreibe einen Satz über den Bauernhof mit einem -ieren-Verb.",
+     "ai oder ei: ein L_b Brot?"
+    ],
+    "test": [
+     "Wie schreibt man die Endung -ieren?",
+     "Schreibt man Mais mit ai?",
+     "Welches -ieren-Verb passt: Der Mechaniker … das Auto.",
+     "Wie heißt der Monat mit ai?",
+     "Woher kommen viele -ieren-Verben?"
+    ],
+    "steps": [
+     "Höre auf die Endung -ieren.",
+     "Schreibe sie immer mit ie.",
+     "Lerne die ai-Wörter als Merkwörter.",
+     "Achtung: Laib (Brot) mit ai, aber Leib (Körper) mit ei – die Bedeutung entscheidet."
+    ],
+    "answers": [
+     "Mit ie.",
+     "Ja.",
+     "repariert.",
+     "Mai.",
+     "Aus anderen Sprachen (z. B. Französisch, Latein)."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l29": {
+   "de": {
+    "title": "Natur erleben – Natur schützen: das oder dass",
+    "theory": "das ist Artikel (das Reh), hinweisendes Fürwort (Das ist schön) oder bezügliches Fürwort (das Reh, das im Wald lebt). Dann kann man es durch dieses, jenes oder welches ersetzen. dass ist ein Bindewort und leitet einen Nebensatz ein: Ich weiß, dass Wälder wichtig sind. Hier ist kein Ersatz möglich.",
+    "sample": "Das Biotop, das wir besucht haben, ist geschützt. Wir wissen, dass Frösche dort laichen. Das finde ich toll.",
+    "worked": "das oder dass: Ich hoffe, da_ es regnet. Ersatzprobe mit dieses oder welches: Ich hoffe, welches es regnet – geht nicht. Also dass.",
+    "exercises": [
+     "das oder dass: Ich glaube, … Bienen wichtig sind.",
+     "das oder dass: … Nest, … wir fanden, war leer.",
+     "Mache die Ersatzprobe: Das Moos, das dort wächst.",
+     "Schreibe einen Satz mit dass zum Naturschutz.",
+     "Unterstreiche im Beispiel alle das und dass."
+    ],
+    "test": [
+     "Welche Wortart ist dass?",
+     "Womit kannst du das ersetzen?",
+     "Steht vor dass meistens ein Beistrich?",
+     "das oder dass: … ist mein Baum.",
+     "das oder dass: Ich weiß, … du kommst."
+    ],
+    "steps": [
+     "Probiere, das durch dieses, jenes oder welches zu ersetzen.",
+     "Passt der Ersatz, schreibe das.",
+     "Passt er nicht, schreibe dass.",
+     "Achtung: Vor dass steht fast immer ein Beistrich."
+    ],
+    "answers": [
+     "Ein Bindewort.",
+     "Mit dieses, jenes oder welches.",
+     "Ja.",
+     "Das.",
+     "dass."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l30": {
+   "de": {
+    "title": "Umweltschutz: Meinungen begründen",
+    "theory": "Wer andere überzeugen will, nennt seine Meinung, begründet sie mit Argumenten und stützt sie mit Beispielen. Behauptung – Begründung – Beispiel: Wir sollten Müll vermeiden (Behauptung), weil er die Natur verschmutzt (Begründung). Im Park liegen oft Plastikflaschen (Beispiel).",
+    "sample": "Ich bin dafür, dass wir mit dem Rad zur Schule fahren, weil das die Luft schont. Zum Beispiel stehen morgens viele Autos vor der Schule.",
+    "worked": "Thema: Jausenbox statt Alufolie. Meinung: dafür. Begründung: weniger Müll. Beispiel: Eine Box hält jahrelang, Folie landet täglich im Müll.",
+    "exercises": [
+     "Formuliere Behauptung, Begründung und Beispiel zum Thema Mülltrennung.",
+     "Finde ein Gegenargument zum Fahrrad-Beispiel.",
+     "Nenne drei Verbindungswörter für Begründungen.",
+     "Schreibe einen kurzen Brief an den Bürgermeister zu einem Umweltthema.",
+     "Was ist der Unterschied zwischen Meinung und Begründung?"
+    ],
+    "test": [
+     "Welche drei Teile hat ein Argument?",
+     "Womit leitest du eine Begründung ein?",
+     "Was stützt eine Begründung?",
+     "Ist Ich mag das nicht eine gute Begründung?",
+     "Was ist ein Gegenargument?"
+    ],
+    "steps": [
+     "Sage klar, was du meinst.",
+     "Begründe mit weil oder denn.",
+     "Gib ein Beispiel aus dem Alltag.",
+     "Achtung: Eine Begründung nennt einen Grund, nicht nur ein Gefühl."
+    ],
+    "answers": [
+     "Behauptung, Begründung, Beispiel.",
+     "Mit weil oder denn.",
+     "Ein Beispiel.",
+     "Nein.",
+     "Ein Argument für die andere Seite."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l31": {
+   "de": {
+    "title": "Vom Wasser: s, ss oder ß",
+    "theory": "Nach kurzem Selbstlaut schreibt man ss: Fluss, essen, wissen. Nach langem Selbstlaut oder Zwielaut schreibt man ß, wenn das s scharf (stimmlos) klingt: Straße, fließen, heiß. Klingt das s weich (stimmhaft), schreibt man s: Wiese, Rose, lesen. Verlängern hilft: Gras – Gräser.",
+    "sample": "Ein reißender Fluss fließt schnell ins Tal. Das Wasser ist nass und an heißen Tagen herrlich. Am Ufer wächst Gras.",
+    "worked": "ss oder ß: flie_en? Das ie ist lang und das s klingt scharf. Also ß: fließen. Aber Fluss: kurzes u, also ss.",
+    "exercises": [
+     "ss oder ß: Stra_e?",
+     "ss oder ß: Schlo_?",
+     "s oder ß: Gra_ (Gräser)?",
+     "ss oder ß: gie_en?",
+     "Schreibe fünf Wörter zum Thema Wasser mit ss oder ß."
+    ],
+    "test": [
+     "Wann schreibt man ss?",
+     "Wann schreibt man ß?",
+     "Schreibt man Fluss mit ss?",
+     "Schreibt man fließen mit ß?",
+     "Wie prüfst du Gras?"
+    ],
+    "steps": [
+     "Sprich das Wort: Ist der Selbstlaut vor dem s kurz oder lang?",
+     "Ist er kurz, schreibe ss.",
+     "Lang oder Zwielaut und scharfes s: ß.",
+     "Weiches s nach langem Selbstlaut: s.",
+     "Achtung: Bei Wortfamilien kann es wechseln: fließen (ß), aber der Fluss (ss)."
+    ],
+    "answers": [
+     "Nach kurzem Selbstlaut.",
+     "Nach langem Selbstlaut oder Zwielaut bei scharfem s.",
+     "Ja.",
+     "Ja.",
+     "Ich verlängere: die Gräser – weiches s, also s."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l32": {
+   "de": {
+    "title": "Auf dem Sportplatz: Wortarten im Überblick",
+    "theory": "Wortarten: Nomen (groß, Artikel), Artikel, Verben (konjugierbar, Zeitformen), Adjektive (steigerbar), Pronomen (stehen für Nomen), dazu Bindewörter (und, weil, dass) und Verhältniswörter (auf, unter, neben). Am Sportplatz: Die schnelle Läuferin rennt auf der Bahn, weil sie gewinnen will.",
+    "sample": "Die (Artikel) schnelle (Adjektiv) Läuferin (Nomen) rennt (Verb) auf (Verhältniswort) der Bahn, weil (Bindewort) sie (Pronomen) gewinnen will.",
+    "worked": "Ich bestimme neben in: Der Ball liegt neben dem Tor. neben zeigt ein Verhältnis zwischen Ball und Tor – Verhältniswort.",
+    "exercises": [
+     "Bestimme die Wortarten: Der Torwart fängt den Ball.",
+     "Finde zwei Verhältniswörter.",
+     "Finde zwei Bindewörter.",
+     "Steigere: schnell.",
+     "Schreibe einen Satz über Sport mit mindestens sechs Wortarten."
+    ],
+    "test": [
+     "Welche Wortart ist unter?",
+     "Welche Wortart ist weil?",
+     "Welche Wortart ist sie?",
+     "Woran erkennt man Adjektive?",
+     "Welche Wortart lässt sich in Zeitformen setzen?"
+    ],
+    "steps": [
+     "Lies das Wort im Satz.",
+     "Mache die passende Probe: Artikel, Steigerung, Zeitform, Ersatz.",
+     "Ordne es der Wortart zu.",
+     "Achtung: Ein Wort kann je nach Satz verschiedene Wortarten sein – das als Artikel oder Pronomen."
+    ],
+    "answers": [
+     "Verhältniswort.",
+     "Bindewort.",
+     "Pronomen.",
+     "Sie lassen sich steigern.",
+     "Das Verb."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l33": {
+   "de": {
+    "title": "Österreich ist ein Teil von Europa: Bundesländer und Eigennamen",
+    "theory": "Österreich hat neun Bundesländer: Wien, Niederösterreich, Oberösterreich, Burgenland, Steiermark, Kärnten, Salzburg, Tirol, Vorarlberg. Seit 1995 ist Österreich Mitglied der Europäischen Union. Eigennamen schreibt man groß. Adjektive auf -isch schreibt man klein (österreichisch), Wörter auf -er von Ortsnamen groß (Wiener Schnitzel, Salzburger Nockerl).",
+    "sample": "Die Hauptstadt der Steiermark ist Graz. Wir essen Salzburger Nockerl. Die österreichische Fahne ist rot-weiß-rot.",
+    "worked": "Groß oder klein: die (t)iroler Berge? Tiroler kommt von Tirol und endet auf -er – groß: die Tiroler Berge. Aber tirolisch endet auf -isch: klein.",
+    "exercises": [
+     "Nenne alle neun Bundesländer.",
+     "Wie heißt die Hauptstadt von Oberösterreich?",
+     "Groß oder klein: die (w)iener Straßenbahn.",
+     "Groß oder klein: die (e)uropäische Union (ein fester Name).",
+     "Nenne drei Nachbarländer Österreichs."
+    ],
+    "test": [
+     "Wie viele Bundesländer hat Österreich?",
+     "Seit wann ist Österreich in der EU?",
+     "Schreibt man österreichisch groß?",
+     "Schreibt man Grazer Uhrturm groß?",
+     "Welches Bundesland liegt ganz im Westen?"
+    ],
+    "steps": [
+     "Prüfe, ob es ein Eigenname ist: groß.",
+     "Endet ein Wort von einem Ortsnamen auf -er: groß.",
+     "Endet es auf -isch: klein, außer in Namen.",
+     "Achtung: In festen Namen wird auch -isch groß: die Europäische Union."
+    ],
+    "answers": [
+     "Neun.",
+     "Seit 1995.",
+     "Nein, klein.",
+     "Ja.",
+     "Vorarlberg."
+    ]
+   }
+  },
+  "eu-year-at-beginner-4-l34": {
+   "de": {
+    "title": "Die Volksschulzeit geht zu Ende: Satzbaumeister",
+    "theory": "Zum Abschluss der Volksschule kannst du Sätze bauen und untersuchen: Satzarten (Aussage-, Frage-, Ausrufe- und Aufforderungssatz), Satzglieder (Subjekt, Prädikat, Ergänzungen, Angaben), Hauptsatz und Nebensatz mit Bindewörtern (weil, dass, wenn). Gut gebaute Sätze machen Texte verständlich.",
+    "sample": "Weil die Volksschulzeit zu Ende geht, feiern wir ein Fest. Unsere Lehrerin bekommt von uns ein Fotobuch. Freust du dich auf die neue Schule?",
+    "worked": "Ich untersuche: Unsere Lehrerin bekommt von uns ein Fotobuch. Subjekt: unsere Lehrerin (Wer?). Prädikat: bekommt. Ergänzung: ein Fotobuch (Wen oder was?). von uns ist ein weiteres Satzglied.",
+    "exercises": [
+     "Bestimme die Satzart: Hilf mir bitte beim Aufräumen!",
+     "Bestimme Subjekt und Prädikat: Im Herbst beginnt die neue Schule.",
+     "Verbinde mit weil: Ich bin aufgeregt. Alles ist neu.",
+     "Finde im Beispiel den Nebensatz.",
+     "Schreibe einen Abschiedsbrief an deine Volksschule mit fünf Sätzen."
+    ],
+    "test": [
+     "Wie viele Satzarten kennst du?",
+     "Welches Bindewort leitet einen Grund ein?",
+     "Wo steht das Verb im Nebensatz?",
+     "Was ist das Subjekt in: Wir feiern ein Fest?",
+     "Welche Satzart ist: Freust du dich?"
+    ],
+    "steps": [
+     "Bestimme zuerst die Satzart am Satzzeichen.",
+     "Suche das Prädikat und frage nach dem Subjekt.",
+     "Frage nach Ergänzungen und Angaben.",
+     "Achtung: Im Nebensatz steht das Verb am Ende: …, weil alles neu ist."
+    ],
+    "answers": [
+     "Vier (Aussage-, Frage-, Ausrufe-, Aufforderungssatz).",
+     "weil.",
+     "Am Ende.",
+     "wir.",
+     "Ein Fragesatz."
+    ]
+   }
+  }
+ }
+}

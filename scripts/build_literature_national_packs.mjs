@@ -152,7 +152,10 @@ const LITERATURE_KNOWN={'RO':{beginner:['1','2','3','4'],lower:['5','6','7','8']
  // Germany (Hessen G9 Deutsch 1-13; Bachelor Germanistik HF, Goethe-Universitaet Frankfurt, years 1..3).
  'DE':{beginner:['1','2','3','4'],lower:['5','6','7','8','9','10'],medium:['11','12','13'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
  // Italy: Italiano P1-P5, M1-M3 (Indicazioni 2012/2025), licei S1-S5 (DM 211/2010), Laurea L-10 Lettere (Sapienza) years 1..3.
- 'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
+ 'IT':{beginner:['P1','P2','P3','P4','P5'],lower:['M1','M2','M3'],medium:['S1','S2','S3','S4','S5'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']},
+ // Austria: Deutsch in every Schulstufe — Volksschule 1-4 (Lehrplan 2023), MS/AHS-Unterstufe 5-8 (Lehrplan 2023),
+ // AHS-Oberstufe 9-12; ids are Schulstufen (13 = BHS only); Bachelor Germanistik years 1..3.
+ 'AT':{beginner:['1','2','3','4'],lower:['5','6','7','8'],medium:['9','10','11','12'],advanced:['uni-ba-1','uni-ba-2','uni-ba-3']}};
 const KNOWN=SUBJECT==='literature'?LITERATURE_KNOWN:SUBJECT_KNOWN[SUBJECT];
 export function displayedYears(country,stage){
  return KNOWN[country]?.[stage]||worldwideSchoolYears(country,stage,SUBJECT==='literature'?'literature':'history').map(x=>String(x.id));

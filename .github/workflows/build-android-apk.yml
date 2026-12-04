@@ -212,6 +212,7 @@ jobs:
           run_checked node tests_assistant_social_turns.mjs
           run_checked node tests_card_group_fill_20261202.mjs
           run_checked node tests_education_teaching_years.mjs
+          run_checked node tests_austria_education.mjs
           run_checked node tests_assistant_preflight.mjs
           run_checked node tests_assistant_table_render.mjs
           run_checked node tests_assistant_vehicle_export_browser.mjs

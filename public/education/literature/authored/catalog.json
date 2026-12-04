@@ -1,6 +1,6 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "94741ce293719ac0f6c5adea04228dc104640133f2fa1fb2d08340f6d8fe602e",
+ "version": "dded8e07c1ec0dbf0a782a21946e683711a3ae1abfcdc86f12c2da679eaafbef",
  "years": [
   {
    "country": "AD",
@@ -38,6 +38,45 @@
      "name": "Deutsch",
      "file": "de-1",
      "version": "a7a6ce2559916a4fc7c535ea800acc32c0c1d6c03bb58896e1f541903d3ea3eb"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-2",
+     "version": "ac001909e00f4804dcd08f5039cd116f293cdc880f06bff842e8901371da37e9"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-3",
+     "version": "71649a8c9573086415a6d56560e142353ce5ec611c23c2131314d034237c84ae"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "beginner",
+   "grade": "4",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-4",
+     "version": "f3797569f6fa84d3928971e3de190073e7d2d4455a99830987a241b930f8f62d"
     }
    ]
   },

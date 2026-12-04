@@ -1,0 +1,63 @@
+# Educație — Austria (AT): audit pe programă + manual (4 dec. 2026)
+
+Cerința utilizatorului: Austria, la nivel de manual, toți anii (primar → universitate) acolo unde materia există anual, toate materiile pe rând.
+Regula aplicației: un an apare doar dacă materia se predă oficial în anul respectiv **și** există lecții scrise după programă + manual aprobat (`education_teaching_years.mjs`).
+
+## Sistemul școlar AT (id = Schulstufe)
+
+| Treaptă | Schulstufe (id) | Denumire afișată |
+|---|---|---|
+| Volksschule | 1–4 | `Volksschule · N. Schulstufe` |
+| Mittelschule / AHS-Unterstufe | 5–8 | `Mittelschule/AHS · 1.–4. Klasse (5.–8. Schulstufe)` |
+| AHS-Oberstufe | 9–12 | `AHS-Oberstufe · 5.–8. Klasse (9.–12. Schulstufe)` |
+| BHS (HTL, HAK, HLW …) | 13 | `BHS · 5. Jahrgang (13. Schulstufe)` |
+
+Sursa: SchOG (RIS, Gesetzesnummer 10009265). Înainte, schema arăta „Klasse 1–13” în stil german, ceea ce era greșit pentru MS/AHS (1. Klasse = 5. Schulstufe).
+
+## Ani oficiali pe materie (Stundentafeln) — `EDUCATION_OFFICIAL_YEARS.AT`
+
+| Materie (app) | Materie AT | Ani oficiali | Sursa |
+|---|---|---|---|
+| Matematică | Mathematik | 1–12 | Lehrplan VS 2023, MS/AHS 2023, AHS-Oberstufe |
+| Limbă și literatură | Deutsch | 1–12 | idem |
+| Istorie | Geschichte und Politische Bildung | 6–12 | MS-Stundentafel BGBl. II 185/2012 i.d.F. 1/2023: –/2/2/2; AHS-Oberstufe 1/2/2/2 |
+| Geografie | Geografie und wirtschaftliche Bildung | 5–12 | 2/1/2/1; Oberstufe 2/1/2/2 |
+| Informatică | Digitale Grundbildung / Informatik | 5–9 | DGB 1 oră în fiecare clasă 5–8; Informatik AHS 5. Klasse |
+| Fizică | Physik | 6–12 | MS –/1/2/2; Oberstufe RG 5.–8., Gymnasium 6.–8. Klasse |
+| Chimie | Chemie | 8, 11, 12 | MS –/–/–/2; Oberstufe 7.–8. Klasse |
+| Biologie | Biologie und Umweltbildung | 5–12 | 2/2/2/2; Oberstufe (RG 5.–8.). Sachunterricht VS integrat, fără manual de biologie |
+| Astronomie | — | niciunul | nu există materie obligatorie; parte din Physik |
+
+Noile Lehrpläne VS/MS/AHS-Unterstufe se aplică din 2023/24 ascendent și **în toate Schulstufen din 2026/27** (pädagogikpaket.at).
+
+Vizibil = oficial ∩ scris. Matematica AT rămâne pe pachetele existente pe țară până la primul an național scris (regula: „Matematica nu e încă filtrată pentru alte țări”).
+
+## Stare lecții (după această etapă)
+
+| Materie | Ani scriși (manual) | Lipsă |
+|---|---|---|
+| Deutsch | **1, 2, 3, 4** (Volksschule completă: 33 + 36 + 34 + 34 lecții) | 5–12, universitate |
+| GPB, GWB, DGB/Informatik, Physik, Chemie, Biologie | — | toți anii oficiali |
+| Mathematik | pachete generice existente (status `general-learning`, manual-placeholder) | rescriere pe manual 1–12 |
+
+### Manualele aprobate folosite (doar date bibliografice; niciun text copiat)
+
+- **Deutsch Sprachbuch 2** (Freund/Müller, öbv 2024), Schulbuchnummer **215757**, Bescheid BMBWF 18.09.2023, GZ 2022-0.901.975 — 36 lecții = capitolele Teil A (Das Sprachbuch kennen lernen … Im Winter ziehen wir uns warm an) + Teil B (So viel Schnee! … Ferienzeit), cu abilitățile din Kompetenzheft (Lernwörter, ABC, Namenwörter/Begleiter, Tunwörter, Wiewörter, Einzahl/Mehrzahl, Satzarten, ie, Doppelmitlaute, au/ei/eu, ä/äu, sp/st, Auslautverhärtung, Bildergeschichte, Nachricht, Buchtipp).
+- **Deutsch Sprachbuch 3** (öbv 2025), Schulbuchnummer **220422**, Bescheid 14.06.2024, GZ 2023-0.747.965 — 34 lecții = capitolele Teil A/B (Hallo, da sind wir wieder! … Ferienzeit – Urlaubszeit) + Kompetenzheft (Ableiten ä/ö/ü, -ung/-heit/-keit, Wortstamm, Mitvergangenheit, Zeitformen, äu/eu, Dehnungs-h, Wortfamilien, Wörterbuch, Umstellprobe, Wortbausteine, Doppelmitlaute/ck/tz, Beistrich, wörtliche Rede, Fürwörter).
+- **Deutsch Sprachbuch 4** (öbv 2026), Schulbuchnummer **225270**, Bescheid BMB 07.08.2025, GZ 2024-0.735.336 — 34 lecții = capitolele Teil A/B (Abenteuer und Erlebnisse in den Ferien … Die Volksschulzeit geht zu Ende) + Arbeitsheft (vier Fälle, Steckbrief, Schreibkonferenz, Nominalisierung, Vergleichsformen, Pronomen, Subjekt/Prädikat, Ergänzungen, Satzglieder, Orts-/Zeitangaben, zweiteiliges Prädikat, nachgestellter Begleitsatz, ver-/zer-/ent-, tz/ck, -ieren/ai, das/dass, s/ss/ß, Bundesländer).
+- Clasa 1 (`AT/de-1.json`, existent): Lehrplan VS 2023, secvența Fibel aprobate.
+
+Terminologie austriacă respectată: Jänner, Mitvergangenheit (Präteritum) / Vergangenheit (Perfekt), Rufzeichen, Beistrich, Topfen, Paradeiser, Marille, Erdäpfel, Sackerl, heuer.
+
+## Fișiere
+
+- `education_worldwide_paths.mjs` — schema AT cu denumirile reale.
+- `education_teaching_years.mjs` — `EDUCATION_OFFICIAL_YEARS.AT`; `EDUCATION_TEACHING_YEARS.AT` = oficial ∩ scris.
+- `scripts/build_literature_national_packs.mjs` — `LITERATURE_KNOWN.AT`.
+- `scripts/national_pack_authoring/au/at_meta.py`, `at_literature_2.py`, `at_literature_3.py`, `at_literature_4.py` — surse (rulare: `python3 scripts/national_pack_authoring/mk.py <fișier>`).
+- `public/education/literature/authored/AT/de-2.json`, `de-3.json`, `de-4.json` + `catalog.json`.
+- `tests_austria_education.mjs` (în `deploy-cloudflare.yml` și `build-android-apk.yml`).
+
+## Ordinea următoare
+
+Deutsch 5–8 (MS/AHS-Unterstufe, manuale din Schulbuchliste) → 9–12 → Germanistik Bachelor (Universität Wien) → GPB 6–12 → GWB 5–12 → DGB 5–8 + Informatik 9 → Mathematik 1–12 (rescriere pe manual) → Physik → Chemie → Biologie. Statut pachete: `partial-original-material-independent-review-pending`.

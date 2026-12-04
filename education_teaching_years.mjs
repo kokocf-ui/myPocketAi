@@ -33,8 +33,7 @@ const span=(a,b)=>Array.from({length:b-a+1},(_,i)=>String(a+i));
 
 export const EDUCATION_TEACHING_SUBJECTS=Object.freeze(['math','literature','history','geography','computing','physics','chemistry','biology','astronomy']);
 
-export const EDUCATION_TEACHING_YEARS=Object.freeze({
- RO:Object.freeze({
+const RO_TEACHING_YEARS=Object.freeze({
   // Planul-cadru primar OMEN 3371/2013 (CP–IV), gimnaziu OMENCS 3590/2016, liceu OMEC 4350/2025.
   math:Object.freeze({school:[...span(1,12),'9-SCI'],source:'Matematică (și explorarea mediului I–II): OMEN 3418/2013, 5003/2014, 3393/2017; liceu M1'}),
   literature:Object.freeze({school:span(1,12),source:'Comunicare în limba română I–II, Limba și literatura română III–XII'}),
@@ -47,6 +46,23 @@ export const EDUCATION_TEACHING_YEARS=Object.freeze({
   // Astronomy is only an optional subject (CDEOȘ) without an approved textbook:
   // „Aventura cunoașterii Universului” (V, VII) and OMEC 4414/2026 (IX–XII).
   astronomy:Object.freeze({school:Object.freeze([]),source:'Doar opțional (CDEOȘ), fără manual: OMEC 4414/2026 pentru IX–XII'})
+});
+
+// Austria: official years per subject from the Stundentafeln (ids = Schulstufe 1..13).
+// Volksschule 1–4 (Lehrplan BGBl. II Nr. 1/2023), Mittelschule/AHS-Unterstufe 5–8 (BGBl. II Nr. 185/2012
+// i. d. F. BGBl. II Nr. 1/2023, in force for all Schulstufen from 2026/27), AHS-Oberstufe 9–12
+// (BGBl. II Nr. 133/2000 i. d. F. 2023). Only years that ALSO have authored lessons become visible.
+export const EDUCATION_OFFICIAL_YEARS=Object.freeze({
+ AT:Object.freeze({
+  math:Object.freeze({school:span(1,12),source:'Mathematik 1.–12. Schulstufe (VS, MS/AHS-Unterstufe, AHS-Oberstufe); BHS 13 hat eigene Lehrpläne'}),
+  literature:Object.freeze({school:span(1,12),source:'Deutsch 1.–12. Schulstufe; approbierte Schulbücher der Schulbuchliste (z. B. Deutsch Sprachbuch 2–4, öbv)'}),
+  history:Object.freeze({school:span(6,12),source:'Geschichte und Politische Bildung: MS/AHS 2.–4. Klasse (6.–8. Schulstufe), AHS-Oberstufe 5.–8. Klasse'}),
+  geography:Object.freeze({school:span(5,12),source:'Geografie und wirtschaftliche Bildung: MS/AHS 1.–4. Klasse, AHS-Oberstufe 5.–8. Klasse'}),
+  computing:Object.freeze({school:span(5,9),source:'Digitale Grundbildung (Pflichtgegenstand) 5.–8. Schulstufe; Informatik AHS 5. Klasse (9. Schulstufe)'}),
+  physics:Object.freeze({school:span(6,12),source:'Physik MS/AHS 2.–4. Klasse; AHS-Oberstufe (Realgymnasium 5.–8., Gymnasium 6.–8. Klasse)'}),
+  chemistry:Object.freeze({school:['8','11','12'],source:'Chemie MS/AHS 4. Klasse; AHS-Oberstufe 7.–8. Klasse'}),
+  biology:Object.freeze({school:span(5,12),source:'Biologie und Umweltbildung MS/AHS 1.–4. Klasse; AHS-Oberstufe (Realgymnasium 5.–8. Klasse); Sachunterricht VS integriert, ohne eigenes Biologiebuch'}),
+  astronomy:Object.freeze({school:Object.freeze([]),source:'Kein eigener Pflichtgegenstand; Astronomie ist Teil von Physik'})
  })
 });
 
@@ -76,6 +92,24 @@ export const EDUCATION_AUTHORED_YEARS=Object.freeze((()=>{
  for(const [country,grades] of Object.entries(EDUCATION_LITERATURE_GRADE_FILES))for(const g of grades)add('literature',country,g);
  for(const [country,lessons] of Object.entries(nationalHistoryGeography))for(const subject of ['history','geography'])
   for(const g of Object.keys(lessons?.[subject]||{}))add(subject,country,g);
+ return out;
+})());
+
+// Verified countries. RO: every official year is authored. Other verified countries:
+// official years ∩ authored years, so a year appears as soon as its lessons exist.
+// Mathematics stays on its per-country packs until the first national math year is authored.
+export const EDUCATION_TEACHING_YEARS=Object.freeze((()=>{
+ const out={RO:RO_TEACHING_YEARS};
+ for(const [country,subjects] of Object.entries(EDUCATION_OFFICIAL_YEARS)){
+  const entry={};
+  for(const [subject,plan] of Object.entries(subjects)){
+   const authored=EDUCATION_AUTHORED_YEARS[subject]?.[country]||[];
+   const school=plan.school.filter(g=>authored.includes(g));
+   if(subject==='math'&&!school.length)continue;
+   entry[subject]=Object.freeze({school:Object.freeze(school),official:plan.school,source:plan.source});
+  }
+  out[country]=Object.freeze(entry);
+ }
  return out;
 })());
 
