@@ -489,3 +489,12 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - Build: deploy Cloudflare [47339295746](https://github.com/kokocf-ui/myPocketAi/actions/runs/47339295746) reușit; release semnat (workflow_dispatch) [47339659576](https://github.com/kokocf-ui/myPocketAi/actions/runs/47339659576) **v1.0.1919, versionCode 501957**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1919/myPocketAI-signed-release.apk
 - Teste locale PASS: tests_austria_education (extins pentru de-5/de-6), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs; build 135 pachete. CI PR: grade-curriculum PASS; school-matrix eșec preexistent.
 - Următorul: Deutsch 7–8 (Vielfach Deutsch 3–4), apoi 9–12 și universitate.
+
+## 2026-12-04 — Educație Austria, etapa 3: Deutsch 7 (MS/AHS 3. Klasse)
+
+- Cerere: „continuăm” (după lămurirea Austria vs. Germania).
+- Ramura `arena/f5521aee-mypocketai`, baza `3132cdd` (+ commit audit `95f2fad`); PR #583 → main `94fee7f`.
+- Livrat: `AT/de-7.json` (36 lecții în 6 unități) după Vielfach Deutsch 3 (öbv 2025, SBNr 220647, Bescheid BMB 13.5.2025, GZ 2024-0.000.484, Lehrplan 2023), în ordinea capitolelor: A Wissen auffrischen; 1 Anliegen äußern; 2 Den Inhalt literarischer Texte wiedergeben; 3 Mit Meinungstexten appellieren; 4 Nach Vorgaben erzählen; 5 Informationen zusammenfassen. Sursă: `au/at_literature_7.py`; AT Deutsch vizibil 1–7.
+- Build: deploy Cloudflare [47343470497](https://github.com/kokocf-ui/myPocketAi/actions/runs/47343470497) reușit; release semnat (workflow_dispatch) [47343480654](https://github.com/kokocf-ui/myPocketAi/actions/runs/47343480654) **v1.0.1920, versionCode 501958**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1920/myPocketAI-signed-release.apk
+- Teste locale PASS: tests_austria_education (extins pentru de-7), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs; build 136 pachete / 3887 lecții. CI PR: grade-curriculum PASS; school-matrix eșec preexistent.
+- Următorul: Deutsch 8 (Vielfach Deutsch 4), apoi 9–12 și universitate.
