@@ -261,8 +261,18 @@ jobs:
               summary={'flight_candidates':len(body.get('flight_candidates') or []),
                        'transit':len(body.get('transit') or []),
                        'status':body.get('status'),'reason':body.get('reason'),
+                       'international_journey':body.get('international_journey'),
+                       'transit_available':body.get('transit_available'),
                        'provider_status':body.get('provider_status'),
                        'flight_search_status':body.get('flight_search_status'),
+                       'flight_provider_queries':body.get('flight_provider_queries'),
+                       'flight_candidates_received':body.get('flight_candidates_received'),
+                       'flight_dates_checked':body.get('flight_dates_checked'),
+                       'operator_discovery_status':body.get('operator_discovery_status'),
+                       'ground_corridor_status':body.get('ground_corridor_status'),
+                       'operator_source_errors':body.get('operator_source_errors'),
+                       'ground_connections':len(body.get('ground_connections') or []),
+                       'scheduled_surface_options':len(body.get('scheduled_surface_options') or []),
                        'reply':str(body.get('reply',''))[:300]}
               print('::notice title=mixed-live-result::'+json.dumps(summary,ensure_ascii=False).replace('%','%25').replace('\r','%0D').replace('\n','%0A'))
           except NameError:
