@@ -143,6 +143,7 @@ jobs:
           node tests_assistant_social_turns.mjs
           node tests_card_group_fill_20261202.mjs
           node tests_education_teaching_years.mjs
+          node tests_austria_education.mjs
           node tests_assistant_preflight.mjs
           node tests_assistant_table_render.mjs
           node tests_eva_history_recall.mjs

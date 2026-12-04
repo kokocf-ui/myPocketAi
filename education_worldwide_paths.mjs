@@ -78,7 +78,16 @@ export const EDUCATION_WORLDWIDE_SCHEMES={
  IT:scheme(seq(1,5,'P','Scuola primaria · anul','Scuola primaria · year'),seq(1,3,'M','Secondaria I · anul','Lower secondary · year'),seq(1,5,'S','Secondaria II · anul','Upper secondary · year'),'În liceu și școli tehnice/profesionale există trasee distincte.','https://www.mim.gov.it/'),
  PT:scheme(grades(1,4,'Ano','Year'),grades(5,9,'Ano','Year'),grades(10,12,'Ano','Year'),'Împărțirea în cicluri școlare portugheze este diferită de nivelurile generale ale meniului.','https://www.dge.mec.pt/'),
  DE:scheme(grades(1,4,'Klasse','Grade'),grades(5,10,'Klasse','Grade'),grades(11,13,'Klasse','Grade'),'Durata Grundschule și clasele secundare diferă între landuri și trasee; configurație orientativă până la alegerea landului.','https://www.kmk.org/'),
- AT:scheme(grades(1,4,'Klasse','Grade'),grades(5,8,'Klasse','Grade'),grades(9,13,'Klasse','Grade'),'Traseele și durata școlarizării diferă între AHS (până în clasa 12) și BHS (până în clasa 13); anul suplimentar nu este obligatoriu tuturor.'),
+ // Austria: Volksschule 1.–4. Schulstufe; Mittelschule/AHS-Unterstufe 1.–4. Klasse = 5.–8. Schulstufe;
+ // AHS-Oberstufe 5.–8. Klasse = 9.–12. Schulstufe; BHS 1.–5. Jahrgang = 9.–13. Schulstufe (SchOG §§ 9, 21b, 35, 65).
+ // Ids stay the Schulstufe number (1..13), so packs and progress keep their keys.
+ AT:scheme(
+  [1,2,3,4].map(n=>({id:String(n),ro:'Volksschule · '+n+'. Schulstufe',en:'Primary school · year '+n})),
+  [5,6,7,8].map(n=>({id:String(n),ro:'Mittelschule/AHS · '+(n-4)+'. Klasse ('+n+'. Schulstufe)',en:'Lower secondary · class '+(n-4)+' (year '+n+')'})),
+  [9,10,11,12,13].map(n=>n===13?{id:'13',ro:'BHS · 5. Jahrgang (13. Schulstufe)',en:'BHS · year 5 (year 13)'}:
+   {id:String(n),ro:'AHS-Oberstufe · '+(n-4)+'. Klasse ('+n+'. Schulstufe)',en:'Upper secondary · class '+(n-4)+' (year '+n+')'}),
+  'Austria: AHS se încheie după 12. Schulstufe (8. Klasse, Matura); doar BHS (HTL, HAK, HLW …) are al 13-lea an. Clasele de gimnaziu se numesc 1.–4. Klasse în Mittelschule/AHS.',
+  'https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265'),
  PL:scheme(names([['I','Klasa I','Grade I'],['II','Klasa II','Grade II'],['III','Klasa III','Grade III'],['IV','Klasa IV','Grade IV']]),names([['V','Klasa V','Grade V'],['VI','Klasa VI','Grade VI'],['VII','Klasa VII','Grade VII'],['VIII','Klasa VIII','Grade VIII']]),seq(1,4,'L','Liceu · anul','Upper secondary · year'),'Clasele 1–8 pot aparține aceleiași școli; separarea în aplicație este didactică.'),
  NL:scheme(seq(1,8,'G','Groep','Group'),seq(1,3,'V','Voortgezet · anul','Secondary · year'),seq(4,6,'V','Voortgezet · anul','Secondary · year'),'Traseele VMBO/HAVO/VWO au durate și programe diferite; anii nu reprezintă un program unic.'),
  BE:scheme(grades(1,6,'Primar · anul','Primary · year'),seq(1,3,'S','Secundar · anul','Secondary · year'),seq(4,6,'S','Secundar · anul','Secondary · year'),'Învățământul este organizat de comunități lingvistice; trebuie aleasă comunitatea pentru programă exactă.'),
