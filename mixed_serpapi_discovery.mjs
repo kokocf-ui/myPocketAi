@@ -286,7 +286,7 @@ export async function discoverMixedFlightCandidates(env,{origin,destination,depa
    }catch{result={status:'provider_unavailable',candidates:[]};}
    lastStatus=result?.status||'provider_unavailable';
    if(result?.cacheReused)cachedProviderResponses++;
-   if(['provider_error','invalid_airport_query'].includes(lastStatus))providerDiagnostic=String(result?.diagnostic||'provider_error').slice(0,120);
+   if(['provider_error','invalid_airport_query','provider_unavailable','quota_check_failed','free_quota_not_confirmed'].includes(lastStatus))providerDiagnostic=String(result?.diagnostic||lastStatus).slice(0,180);
    for(const candidate of result?.candidates||[]){
     if(!departureAt&&candidate.legs?.[0]?.startLocal &&
        candidate.legs[0].startLocal.slice(0,10)<todayAtOrigin)continue;
