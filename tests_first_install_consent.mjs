@@ -32,7 +32,11 @@ assert.match(main,/if\(!"sync"\.equals\(action\)\)return;/,'Background reminder 
 assert.doesNotMatch(main,/firstSetupCameraAllowed|allowCameraOnExplicitRequest/,'No app-specific camera permission question');
 assert.match(main,/chooser\.putExtra\(Intent\.EXTRA_INITIAL_INTENTS,new Intent\[\]\{capture\}\)/,'Native camera option remains');
 assert.match(boot,/first_setup_language/,'Initial native regional language used on first install');
-assert.match(mist,/const cx=width\*\.5,cy=height\*\.47/,'Mist is centered on face, not chest');
+// The mist ring is calibrated to the avatar's head: 44% of the screen
+// height matches the face center on portrait phones (measured 2026-11-29,
+// documented in avatar-enter.js). Assert the calibrated constant so a
+// chest-level regression cannot slip in.
+assert.match(mist,/const cx=width\*\.5,cy=height\*\.44/,'Mist ring stays calibrated to the face center');
 assert.match(lit,/eduOpenPrint\('save',material,close\)/,'Reader Save closes after successful export');
 assert.match(lit,/eduOpenPrint\('print',material,close\)/,'Reader Print closes after successful save and handoff');
 console.log('PASS: first-run localized info + Android location/notifications/microphone + camera + avatar');

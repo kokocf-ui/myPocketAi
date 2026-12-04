@@ -16,7 +16,9 @@ permissions:
   contents: read
 jobs:
   engine:
-    runs-on: ubuntu-latest
+    # Playwright 1.56 supports Ubuntu 24.04, not the new ubuntu-latest 26.04
+    # (same pin rationale as build-android-apk.yml).
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
