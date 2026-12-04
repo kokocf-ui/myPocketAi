@@ -72,6 +72,12 @@ assert.match(g11.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 7.*190257/);a
 assert.deepEqual(g11.units.map(u=>u.title),['Die Zwischenkriegszeit – Umbrüche und Krisen','Österreich I – die Erste Republik','Nationalsozialismus und Zweiter Weltkrieg','Das bipolare Weltsystem und sein Zusammenbruch','Entkolonialisierung und Nord-Süd-Konflikt','Politische und soziale Welten nach 1945']);
 for(const t of ['Marienthal','Brest-Litowsk','Kelsen','Schattendorf','Justizpalast','Sportpalast','Jägerstätter','Srebrenica','Dien Bien Phu','Terms of Trade','Lichtermeer','Dohnal'])assert.match(JSON.stringify(g11.chapters),new RegExp(t),'GSPB 7. Klasse '+t);
 for(const r of Object.values(g11.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+const g12=JSON.parse(readFileSync('public/education/history/authored/AT/de-12.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','12'),true);assert.equal(g12.stage,'medium');
+assert.match(g12.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 8.*195149/);assert.match(g12.labels[0],/8\. Klasse AHS-Oberstufe/);assert.match(g12.labels[7],/Sie/);
+assert.deepEqual(g12.units.map(u=>u.title),['Österreich II – die Zweite Republik','Politische und rechtliche Systeme','Medien und Mediendemokratie','Internationale Politik der Gegenwart','Emanzipatorische Bewegungen und Gegenströmungen nach 1945']);
+for(const t of ['Belvedere','Kreisky','Bierlein','Baugesetze','Sozialpartnerschaft','Rundfunkvolksbegehren','Schwankungsbreite','Römische Statut','Tian’anmen','Nakba','Istanbul-Konvention','Heldenplatz'])assert.match(JSON.stringify(g12.chapters),new RegExp(t),'GSPB 8. Klasse '+t);
+for(const r of Object.values(g12.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.
