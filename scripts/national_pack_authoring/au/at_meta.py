@@ -57,3 +57,32 @@ def sek_deutsch_meta(grade,focus):
       'Sprachbetrachtung und Rechtschreibung ('+focus+'). Kapitelabfolge nach dem approbierten Schulbuch '+SEK_DEUTSCH_BOOKS[grade]+
       '; eigene Materialien, kein Text aus dem Schulbuch',
      labels=sek_labels(grade))
+
+# Sekundarstufe II (AHS-Oberstufe), 5.–8. Klasse = 9.–12. Schulstufe; semestrierter Lehrplan 2018 (Deutsch, Kompetenzbereiche).
+OS_LP='https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568'
+OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016, '
+ 'Lehrplan 2018), Pflichtgegenstand Deutsch, ')
+OS_DEUTSCH_BOOKS={
+ '9':('sprachreif 1, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2021), Schulbuchnummer 205280, '
+      'approbiert mit Bescheid des BMBWF vom 9. August 2021 (GZ 2020-0.673.655) für die 5. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '10':('sprachreif 2, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2022), Schulbuchnummer 210201, '
+      'approbiert mit Bescheid des BMBWF vom 15. Juli 2022 (GZ 2021-0.727.589) für die 6. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '11':('sprachreif 3/4, Deutsch Oberstufe, Teil 7. Klasse (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2024), Schulbuchnummer 215558, '
+      'approbiert mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2022-0.744.306) für die 7.–8. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '12':('sprachreif 3/4, Deutsch Oberstufe, Teil 8. Klasse (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2024), Schulbuchnummer 215558, '
+      'approbiert mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2022-0.744.306) für die 7.–8. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+}
+OS_KLASSE={'9':'5','10':'6','11':'7','12':'8'}
+
+def os_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Deutsch · '+OS_KLASSE[grade]+'. Klasse AHS-Oberstufe ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def os_deutsch_meta(grade,focus):
+    return dict(subject='literature',country='AT',lang='de',stage='medium',grade=grade,source=OS_LP,
+     sourceTitle=OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): Mündliche Kompetenz, Textkompetenz, Schriftliche Kompetenz, '
+      'Literarische Bildung, Mediale Bildung, Sprachreflexion ('+focus+'). Kapitelabfolge nach dem approbierten Schulbuch '+OS_DEUTSCH_BOOKS[grade]+
+      '; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=os_labels(grade))

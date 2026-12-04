@@ -1,0 +1,1386 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "9",
+ "version": "7eaa600417209eb31f57482199954de46933ae4f311e1b4ae7890b4f0d06ece2",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016, Lehrplan 2018), Pflichtgegenstand Deutsch, 5. Klasse (9. Schulstufe): Mündliche Kompetenz, Textkompetenz, Schriftliche Kompetenz, Literarische Bildung, Mediale Bildung, Sprachreflexion (Maturatextsorten der 5. Klasse: Leserbrief, Zusammenfassung, Erörterung; Gattungen, Epik und antikes Drama, Kurzgeschichte, Mythos, Slam Poetry; Gesprächs- und Diskussionsformen, Kommunikationsmodelle, Präsentation; journalistische Darstellungsformen, Tageszeitungen, Werbung, Film; Groß- und Kleinschreibung, Kongruenz und Zeichensetzung, Tempus und Modus, Konnektoren, s-Schreibung, Kasus). Kapitelabfolge nach dem approbierten Schulbuch sprachreif 1, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2021), Schulbuchnummer 205280, approbiert mit Bescheid des BMBWF vom 9. August 2021 (GZ 2020-0.673.655) für die 5. Klasse der AHS-Oberstufe, Lehrplan 2018; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 5. Klasse AHS-Oberstufe (9. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "In die Oberstufe starten",
+   "keys": [
+    "eu-year-at-medium-9-l01",
+    "eu-year-at-medium-9-l02",
+    "eu-year-at-medium-9-l03",
+    "eu-year-at-medium-9-l04",
+    "eu-year-at-medium-9-l05",
+    "eu-year-at-medium-9-l06"
+   ]
+  },
+  {
+   "title": "Verschiedenheit verstehen",
+   "keys": [
+    "eu-year-at-medium-9-l07",
+    "eu-year-at-medium-9-l08",
+    "eu-year-at-medium-9-l09",
+    "eu-year-at-medium-9-l10",
+    "eu-year-at-medium-9-l11",
+    "eu-year-at-medium-9-l12"
+   ]
+  },
+  {
+   "title": "Sagenhaftes erleben",
+   "keys": [
+    "eu-year-at-medium-9-l13",
+    "eu-year-at-medium-9-l14",
+    "eu-year-at-medium-9-l15",
+    "eu-year-at-medium-9-l16",
+    "eu-year-at-medium-9-l17",
+    "eu-year-at-medium-9-l18"
+   ]
+  },
+  {
+   "title": "Haltung zeigen",
+   "keys": [
+    "eu-year-at-medium-9-l19",
+    "eu-year-at-medium-9-l20",
+    "eu-year-at-medium-9-l21",
+    "eu-year-at-medium-9-l22",
+    "eu-year-at-medium-9-l23",
+    "eu-year-at-medium-9-l24"
+   ]
+  },
+  {
+   "title": "„Familie“ neu denken",
+   "keys": [
+    "eu-year-at-medium-9-l25",
+    "eu-year-at-medium-9-l26",
+    "eu-year-at-medium-9-l27",
+    "eu-year-at-medium-9-l28",
+    "eu-year-at-medium-9-l29",
+    "eu-year-at-medium-9-l30"
+   ]
+  },
+  {
+   "title": "Körperkult hinterfragen",
+   "keys": [
+    "eu-year-at-medium-9-l31",
+    "eu-year-at-medium-9-l32",
+    "eu-year-at-medium-9-l33",
+    "eu-year-at-medium-9-l34",
+    "eu-year-at-medium-9-l35",
+    "eu-year-at-medium-9-l36"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-9-l01": {
+   "de": {
+    "title": "Gesprächsregeln und das Kommunikationsquadrat",
+    "theory": "Gelingende Gespräche brauchen Regeln: ausreden lassen, aktiv zuhören, sachlich bleiben, Ich-Botschaften verwenden. Das Kommunikationsquadrat von Friedemann Schulz von Thun erklärt, warum Missverständnisse entstehen: Jede Äußerung hat vier Seiten – Sachinhalt (worüber ich informiere), Selbstoffenbarung (was ich von mir zeige), Beziehung (was ich von dir halte) und Appell (wozu ich dich bewegen will). Empfangende hören oft mit einem „Ohr“ stärker.",
+    "sample": "Eine Mitschülerin sagt: „Das Fenster ist offen.“ Sachinhalt: Das Fenster ist offen. Selbstoffenbarung: Mir ist kalt. Beziehung: Ich traue mich, dich darum zu bitten. Appell: Schließ bitte das Fenster.",
+    "worked": "Die Lehrerin sagt: „Sie sind heute schon zum dritten Mal zu spät.“ Der Schüler hört nur mit dem Beziehungsohr: „Sie mag mich nicht.“ Gemeint war vor allem der Appell: „Kommen Sie pünktlich.“ Das Missverständnis entsteht durch das unterschiedliche „Ohr“.",
+    "exercises": [
+     "Analysieren Sie die vier Seiten: „Die Musik ist ziemlich laut.“",
+     "Formulieren Sie drei Gesprächsregeln für Klassendiskussionen.",
+     "Wandeln Sie in eine Ich-Botschaft um: „Du hörst nie zu!“",
+     "Mit welchem Ohr hört jemand, der auf „Der Müll ist voll“ beleidigt reagiert?",
+     "Beobachten Sie ein Gespräch und notieren Sie ein Missverständnis."
+    ],
+    "test": [
+     "Wer entwickelte das Kommunikationsquadrat?",
+     "Welche vier Seiten hat eine Nachricht?",
+     "Was ist die Selbstoffenbarung?",
+     "Warum entstehen Missverständnisse laut Modell?",
+     "Welcher Appell steckt in „Das Fenster ist offen“?"
+    ],
+    "steps": [
+     "Notieren Sie die Äußerung wörtlich.",
+     "Bestimmen Sie den Sachinhalt.",
+     "Fragen Sie: Was zeigt der Sprecher von sich, was hält er vom Gegenüber?",
+     "Formulieren Sie den Appell.",
+     "Achtung: Dieselbe Äußerung kann je nach Betonung und Situation ganz verschiedene Seiten betonen."
+    ],
+    "answers": [
+     "Friedemann Schulz von Thun.",
+     "Sachinhalt, Selbstoffenbarung, Beziehung, Appell.",
+     "Was der Sprecher von sich selbst zeigt.",
+     "Weil Empfangende mit unterschiedlichen „Ohren“ hören.",
+     "Schließ bitte das Fenster."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l02": {
+   "de": {
+    "title": "Lesestrategien und Arbeitsmethoden zur Texterschließung",
+    "theory": "Je nach Leseziel wählen Sie eine Strategie: orientierendes Lesen (Überblick: Titel, Zwischentitel, Bilder), selektives Lesen (gezielt nach Informationen suchen), intensives Lesen (Wort für Wort, mit Markierungen und Randnotizen). Methoden zur Texterschließung sind die Fünf-Schritt-Lesemethode (Überblick, Fragen, Lesen, Zusammenfassen, Wiederholen), das Markieren mit Farben, Randnotizen (! ? Def.) und das Gliedern in Sinnabschnitte.",
+    "sample": "Leseziel: herausfinden, wann ein Museum geöffnet ist → selektives Lesen. Leseziel: einen Fachartikel für eine Präsentation verstehen → intensives Lesen mit Markierungen.",
+    "worked": "Ich soll einen dreiseitigen Artikel über Mikroplastik für eine Diskussion vorbereiten. Zuerst lese ich orientierend Titel und Zwischentitel, dann stelle ich Fragen (Woher? Folgen? Lösungen?), lese intensiv, markiere Antworten und fasse jeden Abschnitt in einem Satz zusammen.",
+    "exercises": [
+     "Welche Strategie passt: einen Fahrplan nach der nächsten Verbindung durchsuchen?",
+     "Nennen Sie die fünf Schritte der Fünf-Schritt-Lesemethode.",
+     "Entwickeln Sie ein Markierungssystem mit drei Farben.",
+     "Gliedern Sie einen Zeitungsartikel in Sinnabschnitte.",
+     "Schreiben Sie drei Randnotizen zu einem Sachtext."
+    ],
+    "test": [
+     "Was ist orientierendes Lesen?",
+     "Wann lesen Sie selektiv?",
+     "Was gehört zum intensiven Lesen?",
+     "Was bedeutet die Randnotiz „Def.“?",
+     "Welche Fragen stellt man im Beispiel zum Mikroplastik-Artikel?"
+    ],
+    "steps": [
+     "Klären Sie Ihr Leseziel.",
+     "Wählen Sie die passende Lesestrategie.",
+     "Markieren Sie sparsam und systematisch.",
+     "Fassen Sie Sinnabschnitte kurz zusammen.",
+     "Achtung: Wer alles markiert, markiert nichts – höchstens zehn Prozent des Textes."
+    ],
+    "answers": [
+     "Ein Überblick über Titel, Zwischentitel und Bilder.",
+     "Wenn man gezielt eine Information sucht.",
+     "Wort für Wort lesen, markieren, Randnotizen.",
+     "Hier steht eine Definition.",
+     "Woher kommt es, welche Folgen hat es, welche Lösungen gibt es?"
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l03": {
+   "de": {
+    "title": "Maturatextsorten und Schreibhandlungen im Überblick",
+    "theory": "Bei der schriftlichen Reifeprüfung (SRDP) gibt es sieben Textsorten: in der 5. Klasse Leserbrief, Zusammenfassung und Erörterung, in der 6. Klasse der Kommentar, in der 7. Klasse Meinungsrede, Textanalyse und Textinterpretation. Jede Aufgabe verlangt bestimmte Schreibhandlungen: beschreiben, informieren, erklären, argumentieren, appellieren, analysieren und interpretieren, erzählen. Operatoren wie „geben Sie wieder“, „erläutern Sie“, „nehmen Sie Stellung“ zeigen, was zu tun ist.",
+    "sample": "Arbeitsauftrag: „Geben Sie die Kernaussagen wieder“ → informieren. „Erläutern Sie mögliche Ursachen“ → erklären. „Nehmen Sie Stellung“ → argumentieren.",
+    "worked": "Im Auftrag steht: „Bewerten Sie die Maßnahme.“ Ich beschreibe nur die Maßnahme. Das reicht nicht: „Bewerten“ verlangt ein begründetes Urteil. Ich ergänze Vor- und Nachteile und mein Fazit.",
+    "exercises": [
+     "Ordnen Sie die sieben Maturatextsorten den Klassen zu.",
+     "Welche Schreibhandlung verlangt „Fassen Sie zusammen“?",
+     "Welche Schreibhandlung verlangt „Appellieren Sie an …“?",
+     "Unterstreichen Sie die Operatoren in einer Schularbeitsaufgabe.",
+     "Erklären Sie den Unterschied zwischen „beschreiben“ und „bewerten“."
+    ],
+    "test": [
+     "Wie viele Maturatextsorten gibt es?",
+     "Welche drei lernt man in der 5. Klasse?",
+     "Was sind Operatoren?",
+     "Welche Schreibhandlung verlangt „Nehmen Sie Stellung“?",
+     "In welcher Klasse kommt der Kommentar dazu?"
+    ],
+    "steps": [
+     "Lesen Sie den Arbeitsauftrag genau.",
+     "Unterstreichen Sie die Operatoren.",
+     "Bestimmen Sie die geforderte Schreibhandlung.",
+     "Planen Sie für jeden Operator einen Textteil.",
+     "Achtung: Ein übersehener Operator kostet Punkte – jeder Auftrag muss bearbeitet werden."
+    ],
+    "answers": [
+     "Sieben.",
+     "Leserbrief, Zusammenfassung, Erörterung.",
+     "Verben im Arbeitsauftrag, die zeigen, was zu tun ist.",
+     "Argumentieren.",
+     "In der 6. Klasse."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l04": {
+   "de": {
+    "title": "Ein modernes Märchen planen, verfassen und überarbeiten",
+    "theory": "Märchen haben typische Merkmale: unbestimmte Zeit und Orte (Es war einmal …), Gut gegen Böse, magische Zahlen (3, 7, 12), sprechende Tiere und Zauberei, Prüfungen des Helden und ein glückliches Ende. Ein modernes Märchen überträgt diese Merkmale in die Gegenwart: Die Hexe wird zur Influencerin, der Zauberspiegel zum Smartphone. Planen Sie Figuren, Konflikt und Prüfungen, schreiben Sie im Präteritum und überarbeiten Sie Sprache und Spannung.",
+    "sample": "Eigener Anfang: Es war einmal ein Mädchen, das in einem grauen Hochhaus am Stadtrand wohnte. Jeden Abend flüsterte sein Handy ihm drei Wünsche zu – doch jeder Wunsch kostete eine Erinnerung.",
+    "worked": "Mein Märchen endet: „Und dann wachte sie auf, alles war nur ein Traum.“ Das widerspricht dem Märchen, in dem das Wunderbare wirklich geschieht. Ich ändere: „Sie löschte die App, und mit ihr kehrten alle Erinnerungen zurück.“",
+    "exercises": [
+     "Nennen Sie fünf Märchenmerkmale.",
+     "Übertragen Sie drei Märchenmotive in die Gegenwart.",
+     "Planen Sie drei Prüfungen für Ihre Heldin oder Ihren Helden.",
+     "Schreiben Sie einen märchenhaften Anfang ohne „Es war einmal“.",
+     "Überarbeiten Sie Ihr Märchen: Ist die magische Zahl eingebaut?"
+    ],
+    "test": [
+     "Welche Zahlen sind typisch für Märchen?",
+     "Wie sind Zeit und Ort im Märchen?",
+     "Was ist ein modernes Märchen?",
+     "In welcher Zeitform schreibt man Märchen?",
+     "Warum passt das Traum-Ende nicht?"
+    ],
+    "steps": [
+     "Sammeln Sie Märchenmerkmale.",
+     "Übertragen Sie Figuren und Motive in die Gegenwart.",
+     "Planen Sie Konflikt, Prüfungen und Lösung.",
+     "Schreiben Sie im Präteritum.",
+     "Achtung: Im Märchen ist das Wunderbare wirklich – ein „Es war nur ein Traum“ zerstört die Gattung."
+    ],
+    "answers": [
+     "3, 7 und 12.",
+     "Unbestimmt.",
+     "Ein Märchen mit traditionellen Merkmalen in der Gegenwart.",
+     "Im Präteritum.",
+     "Weil im Märchen das Wunderbare wirklich geschieht."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l05": {
+   "de": {
+    "title": "Die drei Gattungen: Lyrik, Epik und Dramatik",
+    "theory": "Literatur wird in drei Gattungen eingeteilt. Epik (erzählende Texte): Ein Erzähler berichtet über Handlung, z. B. Roman, Novelle, Kurzgeschichte, Fabel. Lyrik (Gedichte): verdichtete Sprache, Verse, Strophen, oft Reim und Metrum, ein lyrisches Ich. Dramatik (Theaterstücke): Handlung wird in Dialogen und Monologen auf der Bühne dargestellt, gegliedert in Akte und Szenen, mit Regieanweisungen. Mischformen wie die Ballade verbinden Merkmale.",
+    "sample": "Epik: Thomas Mann, „Der Zauberberg“ (Roman). Lyrik: Goethe, „Willkommen und Abschied“ (Gedicht). Dramatik: Schiller, „Kabale und Liebe“ (bürgerliches Trauerspiel).",
+    "worked": "Ein Text hat Sprecherangaben wie „FERDINAND:“, Regieanweisungen in Klammern und keine Erzählstimme. Diese Merkmale gehören zur Dramatik. Es handelt sich um einen Dramentext, auch wenn er gelesen wird.",
+    "exercises": [
+     "Ordnen Sie zu: Novelle, Sonett, Komödie, Fabel, Tragödie, Elegie.",
+     "Woran erkennen Sie einen Dramentext?",
+     "Was ist das lyrische Ich?",
+     "Warum gilt die Ballade als Mischform?",
+     "Bringen Sie je ein Beispiel aus Ihrer Lektüre für jede Gattung."
+    ],
+    "test": [
+     "Welche drei Gattungen gibt es?",
+     "Wer vermittelt in der Epik die Handlung?",
+     "Wie ist ein Drama gegliedert?",
+     "Was sind Regieanweisungen?",
+     "Zu welcher Gattung gehört „Kabale und Liebe“?"
+    ],
+    "steps": [
+     "Prüfen Sie, ob es einen Erzähler gibt.",
+     "Prüfen Sie Verse, Strophen und lyrisches Ich.",
+     "Prüfen Sie Dialoge, Sprecherangaben und Regieanweisungen.",
+     "Ordnen Sie die Gattung zu.",
+     "Achtung: Das lyrische Ich ist nicht automatisch der Dichter selbst."
+    ],
+    "answers": [
+     "Epik, Lyrik, Dramatik.",
+     "Ein Erzähler.",
+     "In Akte und Szenen.",
+     "Hinweise für Bühne und Spiel, meist in Klammern.",
+     "Zur Dramatik."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l06": {
+   "de": {
+    "title": "Schreibrichtigkeit, Sprachrichtigkeit und Stil unterscheiden",
+    "theory": "Bei der Beurteilung schriftlicher Arbeiten unterscheidet man drei Bereiche der normativen Sprachrichtigkeit: Schreibrichtigkeit (Rechtschreibung und Zeichensetzung), Sprachrichtigkeit (Grammatik: Fälle, Kongruenz, Satzbau, Zeitformen) und Ausdruck/Stil (Wortwahl, Satzvielfalt, Sprachebene, Wiederholungen). Ein eigener Fehlerkatalog zeigt Ihnen, welche Fehler Sie häufig machen, damit Sie gezielt üben können.",
+    "sample": "Schreibrichtigkeit: „Ich hoffe das du kommst“ (Beistrich und dass fehlen). Sprachrichtigkeit: „wegen dem Regen“ (Genitiv). Stil: „Das ist voll arg“ (Umgangssprache in einer Erörterung).",
+    "worked": "Satz: „Die Schüler, der gestern gefehlt hat, muss nachschreiben.“ Kein Rechtschreibfehler, aber die Kongruenz stimmt nicht: Subjekt und Relativpronomen passen nicht zusammen. Richtig: „Der Schüler, der gestern gefehlt hat, muss nachschreiben.“ – ein Sprachrichtigkeitsfehler.",
+    "exercises": [
+     "Ordnen Sie zu: „Standpunckt“, „trotz dem Wetter“, „mega cool“.",
+     "Verbessern Sie: „Ich denke das die Schule wichtig ist, weil es ist wichtig.“",
+     "Legen Sie einen persönlichen Fehlerkatalog mit drei Spalten an.",
+     "Ersetzen Sie die Wiederholung: „Das Thema ist wichtig. Das Thema betrifft alle.“",
+     "Wählen Sie die passende Sprachebene für eine Erörterung: „krass“ oder „bemerkenswert“?"
+    ],
+    "test": [
+     "Was umfasst die Schreibrichtigkeit?",
+     "Was umfasst die Sprachrichtigkeit?",
+     "Was gehört zu Ausdruck und Stil?",
+     "Wozu dient ein Fehlerkatalog?",
+     "Welcher Fehler steckt in „wegen dem Regen“?"
+    ],
+    "steps": [
+     "Lesen Sie Ihren Text dreimal mit je einem Schwerpunkt.",
+     "Prüfen Sie zuerst Rechtschreibung und Zeichensetzung.",
+     "Prüfen Sie dann Grammatik und Kongruenz.",
+     "Prüfen Sie zuletzt Wortwahl und Wiederholungen.",
+     "Achtung: Ein Rechtschreibprogramm findet keine Kongruenz- und Stilfehler."
+    ],
+    "answers": [
+     "Rechtschreibung und Zeichensetzung.",
+     "Grammatik: Fälle, Kongruenz, Satzbau, Zeitformen.",
+     "Wortwahl, Satzvielfalt, Sprachebene.",
+     "Um häufige eigene Fehler gezielt zu üben.",
+     "Ein Sprachrichtigkeitsfehler (Genitiv nach wegen)."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l07": {
+   "de": {
+    "title": "Eine Debatte führen",
+    "theory": "Die Debatte ist ein geregeltes Streitgespräch: Zu einer Entscheidungsfrage (Soll …?) vertreten eine Pro- und eine Kontra-Seite ihre Positionen in festgelegter Reihenfolge und Redezeit. Eine Eröffnungsrede stellt die Position vor, freie Aussprache und Schlussreden folgen. Ziel ist, das Publikum zu überzeugen. Gute Debattierende hören genau zu, greifen Argumente der Gegenseite auf und widerlegen sie sachlich.",
+    "sample": "Streitfrage: Soll an Schulen eine verpflichtende Stunde für Gebärdensprache eingeführt werden? Pro: Inklusion, Verständigung. Kontra: Stundenkontingent, wenige Lehrkräfte.",
+    "worked": "Die Gegenseite sagt: „Dafür fehlen Lehrkräfte.“ Ich antworte nicht „Stimmt nicht!“, sondern: „Sie haben recht, dass es derzeit wenige gibt. Gerade deshalb könnte man mit einem Pilotprojekt und Online-Kursen beginnen.“ So nehme ich das Argument auf und entkräfte es.",
+    "exercises": [
+     "Formulieren Sie eine Entscheidungsfrage für eine Debatte.",
+     "Sammeln Sie je drei Pro- und Kontra-Argumente.",
+     "Schreiben Sie eine einminütige Eröffnungsrede.",
+     "Entkräften Sie ein Gegenargument mit „Zwar …, doch …“.",
+     "Führen Sie eine Debatte mit festgelegter Redezeit durch."
+    ],
+    "test": [
+     "Was ist eine Debatte?",
+     "Wie lautet die Streitfrage meist?",
+     "Wen soll eine Debatte überzeugen?",
+     "Wie geht man mit Gegenargumenten um?",
+     "Welche Teile hat eine Debatte?"
+    ],
+    "steps": [
+     "Formulieren Sie eine Soll-Frage.",
+     "Teilen Sie Pro- und Kontra-Seite ein.",
+     "Halten Sie Eröffnungsreden mit Redezeit.",
+     "Greifen Sie in der Aussprache Gegenargumente auf.",
+     "Achtung: In der Debatte geht es um Argumente, nicht um persönliche Angriffe."
+    ],
+    "answers": [
+     "Ein geregeltes Streitgespräch mit Pro- und Kontra-Seite.",
+     "Als Entscheidungsfrage (Soll …?).",
+     "Das Publikum.",
+     "Man nimmt sie auf und widerlegt sie sachlich.",
+     "Eröffnungsreden, freie Aussprache, Schlussreden."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l08": {
+   "de": {
+    "title": "Journalistische Darstellungsformen unterscheiden",
+    "theory": "Zeitungen unterscheiden tatsachenbetonte und meinungsbetonte Formen. Tatsachenbetont: Meldung (kurz, W-Fragen), Nachricht und Bericht (ausführlicher, sachlich, umgekehrte Pyramide), Reportage (anschaulich, mit Eindrücken vor Ort), Interview. Meinungsbetont: Kommentar (begründete Meinung eines Journalisten), Leitartikel, Glosse (ironisch, pointiert), Kritik/Rezension, Leserbrief. Seriöse Medien trennen Information und Meinung sichtbar.",
+    "sample": "Meldung: „Wien. Am Dienstag wurde die neue Straßenbahnlinie eröffnet.“ Glosse: „Endlich! Nach nur zwölf Jahren Planung dürfen die Wienerinnen und Wiener nun stolze 800 Meter Gleis bestaunen.“",
+    "worked": "Ein Artikel beschreibt Geräusche, Gerüche und Stimmen auf einem Markt, die Journalistin erzählt, was sie erlebt. Es geht nicht um Meinung, sondern um anschauliches Miterleben. Das ist eine Reportage.",
+    "exercises": [
+     "Ordnen Sie zu: Meldung, Glosse, Reportage, Kommentar, Interview.",
+     "Woran erkennen Sie eine Glosse?",
+     "Schreiben Sie eine Meldung mit den wichtigsten W-Fragen.",
+     "Was ist die umgekehrte Pyramide?",
+     "Suchen Sie in einer Tageszeitung je ein Beispiel für eine tatsachen- und eine meinungsbetonte Form."
+    ],
+    "test": [
+     "Was ist eine Meldung?",
+     "Was kennzeichnet eine Reportage?",
+     "Was ist ein Kommentar?",
+     "Wodurch fällt eine Glosse auf?",
+     "Warum trennen seriöse Medien Information und Meinung?"
+    ],
+    "steps": [
+     "Lesen Sie Überschrift und Einstieg.",
+     "Prüfen Sie: Fakten oder Meinung?",
+     "Achten Sie auf Länge, Stil und Ich-Perspektive.",
+     "Ordnen Sie die Darstellungsform zu.",
+     "Achtung: Auch in Berichten kann Meinung durch Wortwahl versteckt sein – lesen Sie kritisch."
+    ],
+    "answers": [
+     "Eine kurze Nachricht mit den wichtigsten W-Fragen.",
+     "Anschauliche Eindrücke vor Ort.",
+     "Eine begründete Meinung eines Journalisten.",
+     "Durch Ironie und Pointen.",
+     "Damit Leser Fakten von Bewertungen unterscheiden können."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l09": {
+   "de": {
+    "title": "Einen Leserbrief planen, verfassen und überarbeiten",
+    "theory": "Der Leserbrief ist eine persönliche, meinungsbetonte Stellungnahme zu einem Artikel oder Ereignis in einem Printmedium. Aufbau: Betreff oder Überschrift, Anrede (Sehr geehrte Redaktion), Einleitung mit Bezug auf den Artikel (Titel, Autor, Medium, Datum) und Anlass, Hauptteil mit Position und Argumenten, Schluss mit Fazit oder Appell, Grußformel, Name und Wohnort. Er ist meist kurz (Matura: 270–330 Wörter) und klar in der Meinung.",
+    "sample": "Einleitung (eigenes Beispiel): Mit großem Interesse habe ich Ihren Artikel „Handyverbot an Schulen?“ vom 12. März gelesen. Als Schülerin einer Wiener AHS möchte ich der Forderung nach einem generellen Verbot widersprechen.",
+    "worked": "Mein Hauptteil besteht nur aus „Ich finde das schlecht.“ Ein Leserbrief braucht aber Argumente. Ich überarbeite: „Ein generelles Verbot verhindert auch sinnvolle Nutzung, etwa für Recherchen im Unterricht. An meiner Schule zeigen Handyregeln im Klassenvertrag, dass Selbstverantwortung funktioniert.“",
+    "exercises": [
+     "Schreiben Sie eine Einleitung mit allen Angaben zum Bezugsartikel.",
+     "Formulieren Sie zwei Argumente mit Beispielen.",
+     "Schreiben Sie einen Schluss mit Appell.",
+     "Überarbeiten Sie: „Der Artikel ist voll schlecht.“",
+     "Verfassen Sie einen vollständigen Leserbrief (270–330 Wörter) zu einem aktuellen Artikel."
+    ],
+    "test": [
+     "Was ist ein Leserbrief?",
+     "Was gehört in die Einleitung eines Leserbriefs?",
+     "Wie lautet eine passende Anrede?",
+     "Wie viele Wörter verlangt die Matura etwa?",
+     "Was steht am Ende nach der Grußformel?"
+    ],
+    "steps": [
+     "Lesen Sie den Bezugsartikel und markieren Sie Kernaussagen.",
+     "Legen Sie Ihre Position fest.",
+     "Planen Sie Einleitung, Argumente und Schluss.",
+     "Schreiben Sie meinungsbetont, aber sachlich.",
+     "Achtung: Ohne genauen Bezug auf den Artikel fehlt dem Leserbrief der Anlass."
+    ],
+    "answers": [
+     "Eine meinungsbetonte Stellungnahme zu einem Artikel oder Ereignis in einem Printmedium.",
+     "Titel, Autor, Medium, Datum und Anlass.",
+     "Sehr geehrte Redaktion.",
+     "Etwa 270 bis 330 Wörter.",
+     "Name und Wohnort."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l10": {
+   "de": {
+    "title": "Sich mit einer Kurzgeschichte über Vorurteile auseinandersetzen",
+    "theory": "Kurzgeschichten eignen sich, um gesellschaftliche Themen wie Vorurteile und Ausgrenzung zu bearbeiten. In Wolfdietrich Schnurres „Jenö war mein Freund“ erzählt ein Ich-Erzähler von seiner Freundschaft mit einem Roma-Buben in der NS-Zeit, der plötzlich verschwindet. Bei der Untersuchung achten Sie auf Erzählperspektive, Leerstellen, Andeutungen und den historischen Hintergrund.",
+    "sample": "Leitfrage: Warum erklärt der Erzähler das Verschwinden seines Freundes nicht ausdrücklich? Deutung: Die Leerstelle zwingt die Lesenden, den historischen Hintergrund der Verfolgung selbst zu erschließen.",
+    "worked": "Ich halte die Geschichte zuerst für eine einfache Kindheitserinnerung. Dann prüfe ich Zeitangaben und Andeutungen: Sie verweisen auf die Verfolgung der Roma im Nationalsozialismus. Die scheinbar naive Erzählweise macht das Unrecht umso deutlicher.",
+    "exercises": [
+     "Bestimmen Sie die Erzählperspektive der Geschichte.",
+     "Nennen Sie zwei Leerstellen.",
+     "Recherchieren Sie den historischen Hintergrund der Roma-Verfolgung.",
+     "Wie wirkt die kindliche Erzählperspektive?",
+     "Schreiben Sie einen Tagebucheintrag des Erzählers als Erwachsener."
+    ],
+    "test": [
+     "Wer schrieb „Jenö war mein Freund“?",
+     "Wovon erzählt die Geschichte?",
+     "Was ist eine Leerstelle in Schnurres Geschichte?",
+     "In welcher Zeit spielt die Geschichte?",
+     "Welche Wirkung hat die kindliche Perspektive?"
+    ],
+    "steps": [
+     "Lesen Sie die Geschichte zweimal.",
+     "Bestimmen Sie Erzählperspektive und Zeit.",
+     "Suchen Sie Andeutungen und Leerstellen.",
+     "Beziehen Sie den historischen Hintergrund ein.",
+     "Achtung: Deutungen müssen am Text belegt sein, auch wenn der Hintergrund bekannt ist."
+    ],
+    "answers": [
+     "Wolfdietrich Schnurre.",
+     "Von der Freundschaft eines Ich-Erzählers mit einem Roma-Buben in der NS-Zeit.",
+     "Der Grund für Jenös Verschwinden, den der Text nicht ausspricht.",
+     "In der Zeit des Nationalsozialismus.",
+     "Sie macht das Unrecht umso deutlicher."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l11": {
+   "de": {
+    "title": "Österreichische Tageszeitungen untersuchen",
+    "theory": "In Österreich gibt es Qualitätszeitungen (z. B. Der Standard, Die Presse, Salzburger Nachrichten), Boulevardzeitungen (z. B. Kronen Zeitung, Heute, oe24) und Regionalzeitungen (z. B. Kleine Zeitung, Oberösterreichische Nachrichten). Unterschiede zeigen sich in Aufmachung (Bildanteil, Schlagzeilengröße), Themenauswahl, Sprache (sachlich oder emotional), Trennung von Nachricht und Meinung. Die Media-Analyse erhebt die Reichweite.",
+    "sample": "Gleiches Ereignis, zwei Schlagzeilen (erfunden): „Nationalrat beschließt Reform des Mietrechts“ – „Miet-Schock! Was jetzt auf Sie zukommt“.",
+    "worked": "Ich vergleiche zwei Titelseiten. Zeitung A: viel Text, drei Themen, sachliche Überschriften. Zeitung B: großes Foto, eine Schlagzeile mit Rufzeichen, emotionale Wörter. A ist eher eine Qualitätszeitung, B eine Boulevardzeitung.",
+    "exercises": [
+     "Nennen Sie je zwei österreichische Qualitäts- und Boulevardzeitungen.",
+     "Vergleichen Sie zwei Titelseiten vom selben Tag.",
+     "Formulieren Sie eine sachliche und eine reißerische Schlagzeile zum selben Ereignis.",
+     "Was misst die Media-Analyse?",
+     "Untersuchen Sie die Sprache eines Boulevardartikels."
+    ],
+    "test": [
+     "Was kennzeichnet Boulevardzeitungen?",
+     "Was kennzeichnet Qualitätszeitungen?",
+     "Nennen Sie eine österreichische Regionalzeitung.",
+     "Woran erkennen Sie Unterschiede auf der Titelseite?",
+     "Was erhebt die Media-Analyse?"
+    ],
+    "steps": [
+     "Wählen Sie zwei Zeitungen vom selben Tag.",
+     "Vergleichen Sie Aufmachung und Themen.",
+     "Untersuchen Sie die Sprache.",
+     "Prüfen Sie die Trennung von Nachricht und Meinung.",
+     "Achtung: Ein einziger Artikel reicht nicht für ein Urteil über eine ganze Zeitung."
+    ],
+    "answers": [
+     "Viele Bilder, große Schlagzeilen, emotionale Sprache.",
+     "Ausführliche, sachliche Berichterstattung, Trennung von Nachricht und Meinung.",
+     "Kleine Zeitung (oder Oberösterreichische Nachrichten).",
+     "An Bildanteil, Schlagzeilen und Themenauswahl.",
+     "Die Reichweite von Medien."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l12": {
+   "de": {
+    "title": "Groß- und Kleinschreibung in anspruchsvollen Fällen",
+    "theory": "In der Oberstufe geht es um Zweifelsfälle: Nominalisierte Adjektive nach Mengenwörtern groß (etwas Neues, alles Gute); Superlative mit „am“ klein (am besten), mit Artikel als Nomen groß (das Beste); feste Verbindungen (im Allgemeinen, des Weiteren, im Übrigen) groß; Pronomen und Zahlwörter meist klein (die beiden, die vielen), die Anrede „Sie“ immer groß, „du“ im Brief wahlweise groß oder klein; Tageszeiten nach heute, gestern, morgen groß (heute Abend).",
+    "sample": "Des Weiteren möchte ich betonen, dass wir am besten gemeinsam handeln. Das Beste wäre, wenn die beiden Parteien heute Abend verhandelten.",
+    "worked": "Groß oder klein: „Wir bitten (s)ie um Antwort“ in einem Brief an die Direktorin? Gemeint ist die Höflichkeitsanrede, nicht „sie“ (mehrere Personen). Die Höflichkeitsanrede schreibt man immer groß: Wir bitten Sie um Antwort.",
+    "exercises": [
+     "Groß oder klein: im (ü)brigen.",
+     "Groß oder klein: am (s)chnellsten.",
+     "Groß oder klein: gestern (n)achmittag.",
+     "Groß oder klein: die (b)eiden.",
+     "Verbessern Sie: Ich wünsche ihnen alles gute und viel erfolg."
+    ],
+    "test": [
+     "Wie schreibt man Superlative mit „am“?",
+     "Wie schreibt man „das Beste“?",
+     "Wie schreibt man die Höflichkeitsanrede „Sie“?",
+     "Wie schreibt man „heute Abend“ in einem Brief an eine Behörde?",
+     "Wie schreibt man „die beiden“?"
+    ],
+    "steps": [
+     "Suchen Sie Signalwörter: Artikel, Mengenwörter, Präpositionen.",
+     "Prüfen Sie Ausnahmen: am + Superlativ, Zahlwörter, Pronomen.",
+     "Prüfen Sie feste Verbindungen im Wörterbuch.",
+     "Achtung: Die Höflichkeitsanrede Sie, Ihnen, Ihr wird immer großgeschrieben."
+    ],
+    "answers": [
+     "Klein (am besten).",
+     "Groß.",
+     "Immer groß.",
+     "Groß (heute Abend).",
+     "Klein."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l13": {
+   "de": {
+    "title": "Symmetrische und asymmetrische Kommunikation",
+    "theory": "In symmetrischer Kommunikation sind die Gesprächspartner gleichberechtigt (z. B. Freunde, Klassenkolleginnen). In asymmetrischer Kommunikation besteht ein Gefälle durch Rolle, Wissen oder Macht (z. B. Lehrerin–Schüler, Ärztin–Patient, Chef–Lehrling). Asymmetrie ist nicht schlecht, verlangt aber passende Sprache: höfliche Formen, klare Fragen, Sie-Anrede. Probleme entstehen, wenn Rollen missachtet oder Machtpositionen ausgenutzt werden.",
+    "sample": "Symmetrisch: Zwei Freundinnen planen ein Wochenende. Asymmetrisch: Ein Schüler fragt die Direktorin nach einer Freistellung.",
+    "worked": "Ein Lehrling schreibt dem Chef: „Hey, kann morgen nicht, lg.“ Das Gespräch ist asymmetrisch, die Sprache aber zu vertraulich. Besser: „Sehr geehrter Herr Huber, leider kann ich morgen wegen eines Arzttermins nicht kommen. Mit freundlichen Grüßen“.",
+    "exercises": [
+     "Symmetrisch oder asymmetrisch: Gespräch beim Arzt.",
+     "Symmetrisch oder asymmetrisch: Chat unter Freunden.",
+     "Formulieren Sie eine passende Bitte an Ihre Klassenvorständin.",
+     "Nennen Sie ein Beispiel, in dem Asymmetrie ausgenutzt wird.",
+     "Spielen Sie ein Gespräch in beiden Formen und vergleichen Sie die Sprache."
+    ],
+    "test": [
+     "Was ist symmetrische Kommunikation?",
+     "Was ist asymmetrische Kommunikation?",
+     "Wodurch entsteht Asymmetrie?",
+     "Welche Sprache passt in asymmetrischen Situationen?",
+     "Warum ist „Hey, kann morgen nicht“ an den Chef unpassend?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Rollen der Gesprächspartner.",
+     "Prüfen Sie, ob ein Gefälle besteht.",
+     "Wählen Sie passende Anrede und Sprachebene.",
+     "Achtung: Asymmetrie ist normal – problematisch wird es erst, wenn Macht ausgenutzt wird."
+    ],
+    "answers": [
+     "Kommunikation zwischen Gleichberechtigten.",
+     "Kommunikation mit einem Gefälle durch Rolle, Wissen oder Macht.",
+     "Durch Rolle, Wissen oder Macht.",
+     "Höfliche Formen, klare Fragen, Sie-Anrede.",
+     "Weil die Sprache für ein asymmetrisches Verhältnis zu vertraulich ist."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l14": {
+   "de": {
+    "title": "Eine Inhaltsangabe zu einer Sage verfassen",
+    "theory": "Die Inhaltsangabe gibt den Inhalt eines literarischen Textes knapp, sachlich und in eigenen Worten wieder. In der Oberstufe beginnt sie mit einem Basissatz: Textsorte, Titel, Autorin oder Autor, Erscheinungsjahr (wenn bekannt) und Kernaussage. Der Hauptteil folgt der Handlung im Präsens, Vorzeitiges im Perfekt, ohne wörtliche Rede, ohne Wertung. Zusammenhänge (weil, deshalb) werden deutlich gemacht.",
+    "sample": "Basissatz (eigenes Beispiel): Die griechische Sage von Orpheus und Eurydike, nacherzählt von Michael Köhlmeier, handelt von einem Sänger, der seine verstorbene Frau aus der Unterwelt zurückholen will und durch einen einzigen Blick zurück alles verliert.",
+    "worked": "Mein Satz lautet: „Plötzlich wurde Eurydike von einer Schlange gebissen und starb!“ Das ist dramatisch und im Präteritum. Für die Inhaltsangabe: „Auf der Flucht vor einem Verfolger wird Eurydike von einer Schlange gebissen und stirbt.“",
+    "exercises": [
+     "Formulieren Sie einen Basissatz zu einer Sage Ihrer Wahl.",
+     "Setzen Sie ins Präsens: Orpheus stieg in die Unterwelt hinab.",
+     "Machen Sie den Zusammenhang deutlich: Orpheus dreht sich um. Eurydike verschwindet.",
+     "Streichen Sie die Wertung: Der arme Orpheus tut mir leid.",
+     "Schreiben Sie eine Inhaltsangabe zur Sage von Prometheus."
+    ],
+    "test": [
+     "Was enthält der Basissatz?",
+     "In welcher Zeitform steht die Inhaltsangabe?",
+     "Wie wird Vorzeitiges ausgedrückt?",
+     "Gehört eine Wertung in die Inhaltsangabe?",
+     "Wodurch verliert Orpheus Eurydike endgültig?"
+    ],
+    "steps": [
+     "Lesen Sie den Text und markieren Sie Schlüsselwörter.",
+     "Formulieren Sie den Basissatz.",
+     "Geben Sie die Handlungsschritte im Präsens wieder.",
+     "Machen Sie Zusammenhänge mit Konjunktionen deutlich.",
+     "Achtung: Keine wörtliche Rede und keine Spannungselemente – sachlich bleiben."
+    ],
+    "answers": [
+     "Textsorte, Titel, Autor, Jahr und Kernaussage.",
+     "Im Präsens.",
+     "Im Perfekt.",
+     "Nein.",
+     "Durch einen Blick zurück."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l15": {
+   "de": {
+    "title": "Epische Texte: Merkmale und Erzählperspektive",
+    "theory": "Epische Texte erzählen eine Geschichte durch eine Erzählinstanz, die nicht mit der Autorin oder dem Autor gleichzusetzen ist. Man unterscheidet Groß- (Roman, Epos) und Kleinformen (Kurzgeschichte, Fabel, Sage, Anekdote). Erzählperspektiven: Ich-Erzähler (erlebend oder erinnernd), personaler Erzähler (Er/Sie, aus Sicht einer Figur, begrenztes Wissen), auktorialer Erzähler (allwissend, kommentiert, blickt in alle Figuren). Auch Erzählzeit und erzählte Zeit sind wichtig.",
+    "sample": "Auktorial: „Unser Held ahnte noch nicht, dass dies sein letzter Sommer in der Stadt sein würde.“ Personal: „Er sah auf die Uhr. Schon wieder zu spät. Warum klingelte das Telefon nicht?“",
+    "worked": "In Pär Lagerkvists „Der Tod eines Helden“ wird distanziert über eine Stadt berichtet, die einen Mann für ein tödliches Spektakel bezahlt. Der Erzähler kommentiert und weiß mehr als die Figuren. Das spricht für eine auktoriale Erzählweise, die die Sensationslust kritisch zeigt.",
+    "exercises": [
+     "Bestimmen Sie die Perspektive: „Ich wusste damals nicht, was ich heute weiß.“",
+     "Nennen Sie je zwei Groß- und Kleinformen der Epik.",
+     "Was unterscheidet Erzählzeit und erzählte Zeit?",
+     "Schreiben Sie einen Absatz einmal personal und einmal auktorial.",
+     "Warum darf man Erzähler und Autor nicht gleichsetzen?"
+    ],
+    "test": [
+     "Was ist ein auktorialer Erzähler?",
+     "Was ist ein personaler Erzähler?",
+     "Welche zwei Formen des Ich-Erzählers gibt es?",
+     "Was ist eine Kleinform der Epik?",
+     "Was kritisiert „Der Tod eines Helden“?"
+    ],
+    "steps": [
+     "Suchen Sie die Erzählinstanz.",
+     "Prüfen Sie Pronomen (ich, er, sie).",
+     "Prüfen Sie das Wissen des Erzählers: begrenzt oder allwissend?",
+     "Achten Sie auf Kommentare und Vorausdeutungen.",
+     "Achtung: Ein Er-Erzähler kann personal oder auktorial sein – entscheidend ist der Blickwinkel."
+    ],
+    "answers": [
+     "Ein allwissender Erzähler, der kommentiert.",
+     "Ein Erzähler aus der Sicht einer Figur mit begrenztem Wissen.",
+     "Erlebender und erinnernder Ich-Erzähler.",
+     "Zum Beispiel Kurzgeschichte, Fabel, Sage.",
+     "Die Sensationslust der Menschen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l16": {
+   "de": {
+    "title": "Mythen der Antike und des Mittelalters: Prometheus und das Nibelungenlied",
+    "theory": "Mythen erklären Ursprünge und Grundfragen des Menschen. Prometheus bringt in der griechischen Mythologie den Menschen gegen den Willen des Zeus das Feuer und wird dafür an einen Felsen geschmiedet. Goethe macht ihn in seiner Hymne „Prometheus“ (Sturm und Drang) zum Symbol des selbstbewussten Menschen, der sich gegen die Götter auflehnt. Das Nibelungenlied (um 1200) ist ein mittelhochdeutsches Heldenepos über Siegfried, Kriemhild und Hagen, Treue und Rache.",
+    "sample": "Motivvergleich: Prometheus (Auflehnung gegen göttliche Macht) und Siegfried (Unverwundbarkeit, aber eine verwundbare Stelle) – beide zeigen Größe und Verletzlichkeit von Helden.",
+    "worked": "Ich soll erklären, warum Goethes Prometheus ein Symbol für den Sturm und Drang ist. Er spricht Zeus direkt und trotzig an und erklärt, er forme Menschen nach seinem Bild. Er stellt den schöpferischen Menschen über die Götter – das passt zum Geniegedanken des Sturm und Drang.",
+    "exercises": [
+     "Fassen Sie den Prometheus-Mythos in drei Sätzen zusammen.",
+     "Wofür steht Prometheus bei Goethe?",
+     "Nennen Sie drei Figuren des Nibelungenlieds.",
+     "Vergleichen Sie Prometheus mit einem modernen Helden aus Film oder Buch.",
+     "Verfassen Sie ein Streitgespräch zwischen Zeus und Prometheus."
+    ],
+    "test": [
+     "Was bringt Prometheus den Menschen?",
+     "Wie wird Prometheus bestraft?",
+     "Wann entstand das Nibelungenlied?",
+     "In welcher Sprache ist das Nibelungenlied verfasst?",
+     "Zu welcher Epoche gehört Goethes Hymne „Prometheus“?"
+    ],
+    "steps": [
+     "Fassen Sie den Mythos zusammen.",
+     "Bestimmen Sie die zentralen Motive.",
+     "Vergleichen Sie die Bearbeitung in verschiedenen Epochen.",
+     "Beziehen Sie den Mythos auf heutige Fragen.",
+     "Achtung: Mythos und historische Wirklichkeit sind nicht dasselbe – Sagen haben höchstens einen wahren Kern."
+    ],
+    "answers": [
+     "Das Feuer.",
+     "Er wird an einen Felsen geschmiedet.",
+     "Um 1200.",
+     "In Mittelhochdeutsch.",
+     "Zum Sturm und Drang."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l17": {
+   "de": {
+    "title": "Filmrezensionen lesen und schreiben",
+    "theory": "Eine Filmrezension (Filmkritik) informiert über einen Film und bewertet ihn. Sie enthält: Titel, Regie, Genre, Hauptdarsteller, Erscheinungsjahr, eine kurze Inhaltsangabe ohne das Ende zu verraten (kein Spoiler), eine Analyse (Schauspiel, Kamera, Musik, Dramaturgie) und eine begründete Bewertung. Bei Literaturverfilmungen wird oft mit der Vorlage verglichen, etwa beim Film „Gut gegen Nordwind“ nach Daniel Glattauers E-Mail-Roman.",
+    "sample": "Eigenes Beispiel: „Die Verfilmung überträgt den E-Mail-Roman in Bilder. Was im Buch der Fantasie überlassen bleibt, wird im Film sichtbar – dadurch verliert die Geschichte einen Teil ihres Reizes, gewinnt aber durch die starken Hauptdarsteller.“",
+    "worked": "Meine Kritik lautet: „Der Film ist schlecht.“ Das ist keine Begründung. Überarbeitet: „Der Film enttäuscht, weil die Spannung des Briefwechsels durch lange Szenen ohne Dialog verloren geht. Die Musik hingegen trägt die Stimmung überzeugend.“",
+    "exercises": [
+     "Nennen Sie die Bestandteile einer Filmrezension.",
+     "Schreiben Sie eine spoilerfreie Inhaltsangabe zu einem Film Ihrer Wahl.",
+     "Begründen Sie eine Bewertung mit zwei filmischen Mitteln.",
+     "Vergleichen Sie eine Literaturverfilmung mit ihrer Vorlage.",
+     "Verfassen Sie eine vollständige Filmrezension."
+    ],
+    "test": [
+     "Was ist eine Filmrezension?",
+     "Was ist ein Spoiler?",
+     "Welche filmischen Mittel analysiert man?",
+     "Was vergleicht man bei Literaturverfilmungen?",
+     "Nach welchem Roman entstand „Gut gegen Nordwind“?"
+    ],
+    "steps": [
+     "Notieren Sie Grunddaten zum Film.",
+     "Schreiben Sie eine kurze Inhaltsangabe ohne Ende.",
+     "Analysieren Sie Schauspiel, Kamera und Musik.",
+     "Begründen Sie Ihre Bewertung.",
+     "Achtung: Wer das Ende verrät, nimmt dem Publikum den Film."
+    ],
+    "answers": [
+     "Ein Text, der über einen Film informiert und ihn bewertet.",
+     "Das Verraten wichtiger Wendungen oder des Endes.",
+     "Schauspiel, Kamera, Musik, Dramaturgie.",
+     "Film und literarische Vorlage.",
+     "Nach Daniel Glattauers E-Mail-Roman."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l18": {
+   "de": {
+    "title": "Kongruenz, Satzbau und Zeichensetzung",
+    "theory": "Kongruenz bedeutet Übereinstimmung: Subjekt und Prädikat stimmen in Person und Zahl überein (Die Gruppe der Schüler diskutiert), Relativpronomen in Geschlecht und Zahl mit dem Bezugswort, Apposition im Fall mit dem Bezugswort (mit Herrn Maier, unserem Lehrer). Beim Satzbau achten Sie auf vollständige Sätze und die Stellung des Prädikats. Die Zeichensetzung folgt dem Satzbau: Gliedsätze, Appositionen und Infinitivgruppen werden abgetrennt.",
+    "sample": "Eine Reihe von Schülerinnen hat protestiert. Ich sprach mit Frau Novak, unserer Direktorin. Das Buch, das du mir geliehen hast, war spannend.",
+    "worked": "Satz: „Ein Großteil der Befragten waren dagegen.“ Subjekt ist „ein Großteil“ (Singular). Das Prädikat muss im Singular stehen: „Ein Großteil der Befragten war dagegen.“",
+    "exercises": [
+     "Verbessern Sie: Die Zahl der Unfälle sind gestiegen.",
+     "Setzen Sie die Apposition in den richtigen Fall: Wir trafen Herrn Berger, (unser Trainer).",
+     "Verbessern Sie: Die Frau, das ich gesehen habe, …",
+     "Setzen Sie die Beistriche: Mein Bruder ein begeisterter Läufer trainiert täglich.",
+     "Bilden Sie einen Satz mit „eine Menge von“ und korrekter Kongruenz."
+    ],
+    "test": [
+     "Was bedeutet Kongruenz?",
+     "Worin stimmen Subjekt und Prädikat überein?",
+     "Worin stimmt das Relativpronomen mit dem Bezugswort überein?",
+     "In welchem Fall steht eine Apposition?",
+     "Wie lautet „Ein Großteil der Befragten waren dagegen“ richtig?"
+    ],
+    "steps": [
+     "Bestimmen Sie das Subjekt genau.",
+     "Prüfen Sie Person und Zahl des Prädikats.",
+     "Prüfen Sie Relativpronomen und Appositionen.",
+     "Setzen Sie die Beistriche nach dem Satzbau.",
+     "Achtung: Bei Mengenangaben wie „ein Teil der …“ richtet sich das Prädikat nach dem Singular."
+    ],
+    "answers": [
+     "Übereinstimmung in grammatischen Merkmalen.",
+     "In Person und Zahl.",
+     "In Geschlecht und Zahl.",
+     "Im selben Fall wie das Bezugswort.",
+     "Ein Großteil der Befragten war dagegen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l19": {
+   "de": {
+    "title": "Eine Präsentation halten und Feedback geben",
+    "theory": "Eine gute Präsentation hat einen klaren Aufbau: Einstieg (Aufmerksamkeit wecken, Thema und Gliederung nennen), Hauptteil (wenige, gut strukturierte Kernpunkte), Schluss (Zusammenfassung, Ausblick, Fragen). Folien unterstützen, ersetzen aber nicht den Vortrag: wenig Text, große Schrift, aussagekräftige Bilder, Quellen angeben. Beim Feedback beschreiben Sie konkret, was gelungen ist und was verbessert werden kann (Ich-Botschaften, Sandwich-Methode).",
+    "sample": "Feedback (Sandwich): „Dein Einstieg mit der Frage hat mich sofort neugierig gemacht. Auf den Folien war für mich zu viel Text. Die Zusammenfassung am Ende war sehr klar.“",
+    "worked": "Meine Folie enthält zwölf Zeilen Text, ich lese sie vor. Das Publikum liest schneller und hört nicht mehr zu. Ich kürze auf drei Stichworte und ein Bild und erkläre frei.",
+    "exercises": [
+     "Planen Sie einen Einstieg für eine Präsentation über Zivilcourage.",
+     "Gestalten Sie eine Folie mit höchstens drei Stichworten.",
+     "Geben Sie Feedback nach der Sandwich-Methode.",
+     "Nennen Sie vier Regeln für Folien.",
+     "Halten Sie eine Fünf-Minuten-Präsentation und holen Sie Feedback ein."
+    ],
+    "test": [
+     "Welche drei Teile hat eine Präsentation?",
+     "Was gehört in den Einstieg?",
+     "Was ist die Sandwich-Methode?",
+     "Wie viel Text sollte auf einer Folie stehen?",
+     "Warum soll man Folien nicht vorlesen?"
+    ],
+    "steps": [
+     "Klären Sie Thema, Ziel und Publikum.",
+     "Gliedern Sie in Einstieg, Hauptteil und Schluss.",
+     "Gestalten Sie sparsame Folien mit Quellen.",
+     "Üben Sie frei mit Stichwortkarten.",
+     "Achtung: Feedback ist konkret und wertschätzend – „war gut“ hilft niemandem."
+    ],
+    "answers": [
+     "Einstieg, Hauptteil, Schluss.",
+     "Aufmerksamkeit wecken, Thema und Gliederung nennen.",
+     "Lob – Verbesserungsvorschlag – Lob.",
+     "Wenig: Stichworte, große Schrift.",
+     "Weil das Publikum schneller liest und nicht mehr zuhört."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l20": {
+   "de": {
+    "title": "Einen Fachartikel kritisch lesen",
+    "theory": "Fachartikel informieren über wissenschaftliche oder gesellschaftliche Themen. Kritisch lesen heißt prüfen: Wer ist die Autorin oder der Autor (Expertise)? In welchem Medium erschien der Artikel, wann? Werden Quellen und Belege genannt? Ist der Text sachlich oder einseitig? Werden Fakten, Meinungen und Vermutungen getrennt? Notieren Sie Kernaussagen, offene Fragen und Ihre Einschätzung der Glaubwürdigkeit.",
+    "sample": "Prüfliste zu einem Artikel über Jugendprotest: Autor Soziologe (Expertise vorhanden) – Medium Wochenzeitung (seriös) – Belege: zwei Studien genannt – Einseitigkeit: Gegenpositionen fehlen weitgehend.",
+    "worked": "Ein Artikel behauptet: „Jugendliche interessieren sich nicht mehr für Politik.“ Ich prüfe: Es wird keine Studie genannt, nur zwei Einzelbeispiele. Andere Erhebungen zeigen Engagement in neuen Formen. Die Behauptung ist zu pauschal und nicht belegt.",
+    "exercises": [
+     "Erstellen Sie eine Prüfliste für Fachartikel.",
+     "Prüfen Sie einen Online-Artikel auf Autor, Datum und Quellen.",
+     "Unterscheiden Sie Fakt, Meinung und Vermutung in drei Sätzen.",
+     "Formulieren Sie zwei kritische Fragen an einen Artikel.",
+     "Bewerten Sie die Glaubwürdigkeit eines Artikels in fünf Sätzen."
+    ],
+    "test": [
+     "Was prüfen Sie beim Autor eines Fachartikels?",
+     "Warum ist das Erscheinungsdatum wichtig?",
+     "Woran erkennen Sie Einseitigkeit?",
+     "Was fehlte bei der Behauptung über Jugendliche?",
+     "Was notieren Sie beim kritischen Lesen?"
+    ],
+    "steps": [
+     "Prüfen Sie Autor, Medium und Datum.",
+     "Markieren Sie Belege und Quellen.",
+     "Trennen Sie Fakten, Meinungen und Vermutungen.",
+     "Suchen Sie fehlende Gegenpositionen.",
+     "Achtung: Ein überzeugender Stil ersetzt keine Belege."
+    ],
+    "answers": [
+     "Die Expertise.",
+     "Weil Informationen veralten können.",
+     "Gegenpositionen fehlen oder werden abgewertet.",
+     "Eine Studie oder ein Beleg.",
+     "Kernaussagen, offene Fragen und die Glaubwürdigkeit."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l21": {
+   "de": {
+    "title": "Eine Zusammenfassung mit Basissatz planen, verfassen und überarbeiten",
+    "theory": "Die Zusammenfassung ist Maturatextsorte: Sie gibt einen (meist nichtliterarischen) Text verdichtet, sachlich und in eigenen Worten wieder, ohne zu verfälschen oder zu kommentieren. Einleitung: Basissatz mit Textsorte, Titel, Autor, Medium, Erscheinungsdatum und Thema. Hauptteil: alle wesentlichen Gedanken in logischer Ordnung, im Präsens, Aussagen des Autors in indirekter Rede mit Verben des Sagens. Kein Schluss mit eigener Meinung. Matura-Umfang: 270–330 Wörter.",
+    "sample": "Basissatz (eigenes Beispiel): Der Essay „Protest im digitalen Zeitalter“ von Lena Gruber, erschienen am 4. Mai 2025 in einer Wochenzeitung, untersucht, wie soziale Medien politische Proteste Jugendlicher verändern.",
+    "worked": "Mein Hauptteil endet: „Ich finde, die Autorin hat völlig recht.“ Das ist Kommentar – in der Zusammenfassung verboten. Ich streiche den Satz und ersetze ihn durch die letzte Kernaussage: „Abschließend betont die Autorin, dass Online-Protest nur dann wirke, wenn er zu Handlungen außerhalb des Netzes führe.“",
+    "exercises": [
+     "Formulieren Sie einen Basissatz zu einem Zeitungsartikel.",
+     "Wandeln Sie in indirekte Rede um: Die Autorin schreibt: „Proteste brauchen Gesichter.“",
+     "Nennen Sie fünf Verben des Sagens.",
+     "Streichen Sie alle Kommentare aus einer Beispiel-Zusammenfassung.",
+     "Verfassen Sie eine Zusammenfassung (270–330 Wörter) zu einem Fachartikel."
+    ],
+    "test": [
+     "Was ist der Basissatz?",
+     "Darf die Zusammenfassung eigene Meinung enthalten?",
+     "Wie werden Aussagen des Autors wiedergegeben?",
+     "In welcher Zeitform schreibt man?",
+     "Wie lang ist eine Matura-Zusammenfassung etwa?"
+    ],
+    "steps": [
+     "Lesen Sie den Text zweimal und markieren Sie Kernaussagen.",
+     "Formulieren Sie den Basissatz.",
+     "Ordnen Sie die Kernaussagen logisch.",
+     "Schreiben Sie im Präsens mit indirekter Rede.",
+     "Achtung: Die Zusammenfassung ist die einzige Maturatextsorte ohne eigene Stellungnahme."
+    ],
+    "answers": [
+     "Die Einleitung mit Textsorte, Titel, Autor, Medium, Datum und Thema.",
+     "Nein.",
+     "In indirekter Rede mit Verben des Sagens.",
+     "Im Präsens.",
+     "270 bis 330 Wörter."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l22": {
+   "de": {
+    "title": "Ein antikes Drama verstehen: Sophokles’ Antigone",
+    "theory": "Die Tragödie „Antigone“ von Sophokles (um 442 v. Chr.) zeigt den Konflikt zwischen göttlichem Gesetz und staatlicher Macht: Antigone bestattet ihren Bruder Polyneikes gegen das Verbot König Kreons und wird dafür zum Tod verurteilt. Merkmale der antiken Tragödie: Chor, Einheit von Ort, Zeit und Handlung, tragischer Konflikt ohne guten Ausweg, Katharsis (Reinigung der Zuschauer durch Mitleid und Furcht).",
+    "sample": "Konfliktformel: Antigone – Pflicht gegenüber Familie und Göttern; Kreon – Pflicht gegenüber Staat und Gesetz. Beide haben aus ihrer Sicht recht, und gerade daraus entsteht die Tragik.",
+    "worked": "Ist Antigone eine Heldin oder eine Gesetzesbrecherin? Ich prüfe beide Sichtweisen: Sie bricht ein staatliches Gesetz, folgt aber einem höheren moralischen Gebot. Heute würde man von zivilem Ungehorsam sprechen. Die Tragödie zeigt, dass Haltung einen Preis haben kann.",
+    "exercises": [
+     "Fassen Sie den Konflikt der Antigone in zwei Sätzen zusammen.",
+     "Nennen Sie drei Merkmale der antiken Tragödie.",
+     "Was ist Katharsis?",
+     "Vergleichen Sie Antigone mit einer heutigen Person, die Widerstand leistet.",
+     "Schreiben Sie einen Dialog zwischen Antigone und Kreon in heutiger Sprache."
+    ],
+    "test": [
+     "Wer schrieb „Antigone“?",
+     "Was tut Antigone gegen das Verbot Kreons?",
+     "Welcher Konflikt steht im Mittelpunkt?",
+     "Welche Funktion hat der Chor?",
+     "Was bedeutet Katharsis?"
+    ],
+    "steps": [
+     "Klären Sie Figuren und Konflikt.",
+     "Bestimmen Sie die Positionen beider Seiten.",
+     "Untersuchen Sie Merkmale der Tragödie.",
+     "Beziehen Sie den Konflikt auf heute.",
+     "Achtung: Tragisch ist ein Konflikt, in dem jede Entscheidung Schuld erzeugt – nicht bloß ein trauriges Ende."
+    ],
+    "answers": [
+     "Sophokles.",
+     "Sie bestattet ihren Bruder Polyneikes.",
+     "Göttliches Gesetz gegen staatliche Macht.",
+     "Er kommentiert das Geschehen und spricht für die Gemeinschaft.",
+     "Reinigung der Zuschauer durch Mitleid und Furcht."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l23": {
+   "de": {
+    "title": "Online und in Lexika recherchieren und Quellen bewerten",
+    "theory": "Gute Recherche beginnt mit präzisen Suchbegriffen und Operatoren (Anführungszeichen für Wortgruppen, Minus zum Ausschließen). Lexika (gedruckt oder online, z. B. Brockhaus) bieten geprüftes Grundwissen; Wikipedia eignet sich zum Einstieg, man sollte aber die angegebenen Quellen prüfen. Bewerten Sie Quellen nach Urheber, Aktualität, Zweck und Belegen. Notieren Sie für jede Quelle Autor, Titel, Datum, URL und Abrufdatum.",
+    "sample": "Suchanfrage: \"ziviler Ungehorsam\" Definition -Film. Quellennotiz: Brockhaus Enzyklopädie online, Artikel „Widerstandsbewegung“, abgerufen am 3. 12. 2026.",
+    "worked": "Ich finde eine Website mit sehr klarer Erklärung, aber ohne Impressum und Datum. Ich kann Urheber und Aktualität nicht prüfen. Ich verwende sie nicht als Beleg, sondern suche dieselbe Information in einem Lexikon oder einer seriösen Quelle.",
+    "exercises": [
+     "Formulieren Sie eine Suchanfrage mit Anführungszeichen und Minus.",
+     "Vergleichen Sie den Wikipedia- und den Lexikoneintrag zu einem Begriff.",
+     "Bewerten Sie eine Website nach vier Kriterien.",
+     "Erstellen Sie eine korrekte Quellenangabe für eine Website.",
+     "Recherchieren Sie drei Quellen zu einer Protestbewegung und bewerten Sie sie."
+    ],
+    "test": [
+     "Wozu dienen Anführungszeichen bei der Suche?",
+     "Was bieten Lexika?",
+     "Wie sollte man Wikipedia nutzen?",
+     "Nach welchen Kriterien bewerten Sie Quellen?",
+     "Was gehört zu einer Quellenangabe aus dem Internet?"
+    ],
+    "steps": [
+     "Formulieren Sie präzise Suchbegriffe.",
+     "Nutzen Sie Lexika für Grundwissen.",
+     "Bewerten Sie jede Quelle nach Urheber, Aktualität, Zweck, Belegen.",
+     "Notieren Sie vollständige Quellenangaben.",
+     "Achtung: Eine Quelle ohne Impressum und Datum ist als Beleg ungeeignet."
+    ],
+    "answers": [
+     "Um nach einer genauen Wortgruppe zu suchen.",
+     "Geprüftes Grundwissen.",
+     "Zum Einstieg und um weiterführende Quellen zu finden.",
+     "Urheber, Aktualität, Zweck, Belege.",
+     "Autor, Titel, Datum, URL und Abrufdatum."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l24": {
+   "de": {
+    "title": "Tempus und Modus sowie Schärfung und Dehnung",
+    "theory": "Tempus: Wählen Sie eine Leitzeit und markieren Sie Vor- und Nachzeitigkeit korrekt (Präsens–Perfekt, Präteritum–Plusquamperfekt). Modus: Indikativ für Tatsachen, Konjunktiv I für indirekte Rede, Konjunktiv II für Irreales und Höflichkeit. Rechtschreibung: Nach kurzem, betontem Vokal folgt meist ein doppelter Konsonant (Schärfung: kommen, Ball, Hütte), tz statt zz, ck statt kk; langer Vokal wird oft durch h, Doppelvokal oder ie gekennzeichnet (Dehnung: Bahn, Meer, Liebe) – vieles ist aber unmarkiert (Tal, Ofen).",
+    "sample": "Die Demonstranten forderten, die Regierung solle handeln. Wenn sie gehört würden, wäre der Protest beendet. Schärfung: Protest – Wette – Stück. Dehnung: Fahne – Moor – Sieg.",
+    "worked": "Ich schreibe „Sie behauptet, sie hat recht gehabt.“ In der indirekten Rede verwende ich den Konjunktiv I: „Sie behauptet, sie habe recht gehabt.“ So zeige ich, dass ich ihre Aussage wiedergebe und nicht selbst behaupte.",
+    "exercises": [
+     "Setzen Sie in den Konjunktiv I: Er sagt: „Ich bin dagegen.“",
+     "Bilden Sie einen irrealen Bedingungssatz zum Thema Widerstand.",
+     "Schärfung oder Dehnung: Fluss, Zahl, Tee, Mitte.",
+     "Schreiben Sie mit ck oder k: Bli_, Hal_, Zwe_.",
+     "Verbessern Sie den Zeitfehler: Nachdem sie protestierte, wurde das Gesetz geändert."
+    ],
+    "test": [
+     "Welchen Modus verlangt die indirekte Rede in einer Zusammenfassung oder einem Bericht?",
+     "Wofür verwendet man den Konjunktiv II?",
+     "Was bedeutet Schärfung?",
+     "Wodurch wird Dehnung oft gekennzeichnet?",
+     "Wie lautet „sie hat“ im Konjunktiv I?"
+    ],
+    "steps": [
+     "Bestimmen Sie die Leitzeit.",
+     "Kennzeichnen Sie Vorzeitigkeit korrekt.",
+     "Wählen Sie den passenden Modus.",
+     "Prüfen Sie Vokallänge für die Rechtschreibung.",
+     "Achtung: Nicht jeder lange Vokal wird markiert – im Zweifel nachschlagen."
+    ],
+    "answers": [
+     "Den Konjunktiv I.",
+     "Für Irreales, Wünsche und Höflichkeit.",
+     "Verdopplung des Konsonanten nach kurzem Vokal.",
+     "Durch h, Doppelvokal oder ie.",
+     "sie habe."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l25": {
+   "de": {
+    "title": "Streitgespräch und Podiumsdiskussion vorbereiten und moderieren",
+    "theory": "Diskussionsformen: Plenardiskussion (Publikum fragt Fachleute), Podiumsdiskussion (Fachleute diskutieren vor Publikum, eine Moderation leitet), Debatte (geregelter Wettstreit Pro–Kontra) und Streitgespräch (zwei Personen mit gegensätzlicher Meinung). Die Moderation eröffnet, stellt Gäste und Thema vor, verteilt das Wort, fasst zusammen, bremst Vielredner, hält die Zeit und schließt mit einem Fazit. Sie bleibt neutral.",
+    "sample": "Moderation: „Herzlich willkommen zu unserer Diskussion über die Väterkarenz. Auf dem Podium begrüße ich … Frau Berger, Sie haben angesprochen, dass … – Herr Kraus, wie sehen Sie das?“",
+    "worked": "Ein Gast redet seit drei Minuten. Als Moderatorin unterbreche ich höflich: „Danke, Herr Kraus, ich halte fest: Sie sehen vor allem finanzielle Hürden. Frau Berger, Ihre Antwort darauf?“ So bleibt die Diskussion ausgewogen.",
+    "exercises": [
+     "Ordnen Sie die vier Diskussionsformen zu.",
+     "Schreiben Sie eine Eröffnung als Moderatorin oder Moderator.",
+     "Formulieren Sie eine höfliche Unterbrechung.",
+     "Bereiten Sie Rollenkarten für eine Podiumsdiskussion zum Thema Familie vor.",
+     "Führen Sie eine Podiumsdiskussion mit Moderation durch."
+    ],
+    "test": [
+     "Was ist eine Podiumsdiskussion?",
+     "Was unterscheidet das Streitgespräch?",
+     "Welche Aufgaben hat die Moderation?",
+     "Darf die Moderation ihre Meinung vertreten?",
+     "Wie geht die Moderation mit Vielrednern um?"
+    ],
+    "steps": [
+     "Legen Sie Thema und Diskussionsform fest.",
+     "Verteilen Sie Rollen und bereiten Sie Argumente vor.",
+     "Eröffnen und leiten Sie die Diskussion neutral.",
+     "Fassen Sie zusammen und schließen Sie mit einem Fazit.",
+     "Achtung: Eine Moderation, die Partei ergreift, verliert das Vertrauen der Gäste."
+    ],
+    "answers": [
+     "Fachleute diskutieren vor Publikum unter Leitung einer Moderation.",
+     "Zwei Personen mit gegensätzlicher Meinung diskutieren.",
+     "Eröffnen, vorstellen, Wort erteilen, zusammenfassen, Zeit halten, schließen.",
+     "Nein, die Moderation einer Podiumsdiskussion bleibt neutral.",
+     "Sie unterbricht höflich und fasst zusammen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l26": {
+   "de": {
+    "title": "Nichtlineare Texte beschreiben und analysieren",
+    "theory": "Nichtlineare (diskontinuierliche) Texte sind Grafiken, Diagramme, Tabellen, Schaubilder und Infografiken. Beschreiben: Titel, Quelle, Zeitraum, Darstellungsform, Einheiten. Analysieren: wichtigste Aussagen, Vergleiche, Trends, Auffälligkeiten; dann Deutung und kritische Prüfung (Stichprobe, Auftraggeber, Darstellung). In Maturaaufgaben werden nichtlineare Texte oft mit linearen Texten verbunden.",
+    "sample": "Infografik (erfundene Werte): Haushaltsformen in Österreich 2025 – Einpersonenhaushalte 38 %, Paare ohne Kinder 26 %, Paare mit Kindern 24 %, Alleinerziehende 7 %, Sonstige 5 %.",
+    "worked": "Ich soll die Hauptaussage formulieren. Auffällig ist, dass Einpersonenhaushalte mit 38 % die größte Gruppe bilden, noch vor Familien mit Kindern. Deutung: Das klassische Familienmodell ist nicht mehr die häufigste Lebensform. Einschränkung: Die Grafik sagt nichts über Gründe aus.",
+    "exercises": [
+     "Beschreiben Sie die Beispiel-Infografik in drei Sätzen.",
+     "Formulieren Sie eine Hauptaussage und einen Vergleich.",
+     "Welche Fragen stellen Sie an die Quelle?",
+     "Verbinden Sie die Grafik mit einem Zeitungsartikel zum Thema Familie.",
+     "Erstellen Sie selbst ein Diagramm aus einer Tabelle."
+    ],
+    "test": [
+     "Was sind nichtlineare Texte?",
+     "Was nennen Sie bei der Beschreibung?",
+     "Was gehört zur Analyse?",
+     "Welche Gruppe ist in der Beispiel-Grafik die größte?",
+     "Was sagt die Grafik nicht aus?"
+    ],
+    "steps": [
+     "Beschreiben Sie Titel, Quelle, Zeitraum und Darstellungsform.",
+     "Formulieren Sie die Hauptaussage.",
+     "Vergleichen Sie Werte und Trends.",
+     "Deuten und prüfen Sie kritisch.",
+     "Achtung: Ein Diagramm zeigt Zusammenhänge, aber keine Ursachen."
+    ],
+    "answers": [
+     "Grafiken, Diagramme, Tabellen, Schaubilder.",
+     "Titel, Quelle, Zeitraum, Darstellungsform, Einheiten.",
+     "Hauptaussagen, Vergleiche, Trends, Deutung, kritische Prüfung.",
+     "Die Einpersonenhaushalte.",
+     "Die Gründe für die Verteilung."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l27": {
+   "de": {
+    "title": "Eine Erörterung zu einem Ausgangstext planen, verfassen und überarbeiten",
+    "theory": "Die textbasierte Erörterung der Matura beginnt mit einem Ausgangstext und drei Arbeitsaufträgen (z. B. Kernaussagen wiedergeben – Vor- und Nachteile diskutieren – Stellung nehmen). Aufbau: Einleitung mit Bezug zum Ausgangstext und Hinführung, Hauptteil mit allen Arbeitsaufträgen in sinnvollen Absätzen, Pro- und Kontra-Argumente mit Belegen, Schluss mit begründeter eigener Position. Umfang: 405–495 Wörter. Sprachwerkzeug: „Es darf nicht übersehen werden, dass …“, „Dem steht entgegen …“.",
+    "sample": "Arbeitsaufträge (eigenes Beispiel): Geben Sie die Kernaussagen des Artikels „Väter in Karenz“ wieder. Diskutieren Sie Vor- und Nachteile der Väterkarenz. Nehmen Sie Stellung zur Forderung nach einem verpflichtenden Papamonat.",
+    "worked": "Meine Erörterung behandelt nur die Vor- und Nachteile, der Auftrag „Kernaussagen wiedergeben“ fehlt. Jeder Arbeitsauftrag ist ein Beurteilungskriterium. Ich ergänze nach der Einleitung einen Absatz mit den Kernaussagen des Ausgangstextes.",
+    "exercises": [
+     "Unterstreichen Sie die Operatoren in den Beispiel-Arbeitsaufträgen.",
+     "Schreiben Sie eine Einleitung mit Bezug zum Ausgangstext.",
+     "Formulieren Sie ein Pro- und ein Kontra-Argument mit Beleg.",
+     "Schreiben Sie einen Schluss mit Sprachwerkzeug.",
+     "Verfassen Sie eine Erörterung (405–495 Wörter) zu einem aktuellen Artikel."
+    ],
+    "test": [
+     "Wie viele Arbeitsaufträge hat eine Matura-Erörterung meist?",
+     "Wie viele Wörter umfasst sie?",
+     "Was steht im Schluss einer Matura-Erörterung?",
+     "Warum muss jeder Arbeitsauftrag bearbeitet werden?",
+     "Was enthält die Einleitung?"
+    ],
+    "steps": [
+     "Lesen Sie Ausgangstext und Arbeitsaufträge genau.",
+     "Planen Sie für jeden Auftrag einen Abschnitt.",
+     "Sammeln und ordnen Sie Argumente mit Belegen.",
+     "Schreiben Sie Einleitung, Hauptteil und Schluss.",
+     "Überarbeiten Sie anhand der Beurteilungskriterien.",
+     "Achtung: Ein fehlender Arbeitsauftrag führt zu Punkteverlust, auch wenn der Text sonst gut ist."
+    ],
+    "answers": [
+     "Drei.",
+     "405 bis 495 Wörter.",
+     "Die begründete eigene Position.",
+     "Weil jeder Auftrag ein Beurteilungskriterium ist.",
+     "Bezug zum Ausgangstext und eine Hinführung zum Thema."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l28": {
+   "de": {
+    "title": "Fiktionale und nichtfiktionale Texte unterscheiden, Kurzgeschichten analysieren",
+    "theory": "Fiktionale Texte erzählen erfundene Welten (Roman, Kurzgeschichte, Gedicht), auch wenn sie realistisch wirken; nichtfiktionale (pragmatische) Texte beziehen sich auf die Wirklichkeit (Bericht, Kommentar, Brief, Sachtext). Zwischenformen sind etwa autobiografische Texte wie Kafkas „Brief an den Vater“. Bei der Analyse einer Kurzgeschichte untersuchen Sie Handlung, Figuren, Erzählweise, Sprache, Wendepunkt und offenes Ende.",
+    "sample": "Fiktional: Siegfried Lenz, „Die Nacht im Hotel“ – ein Vater teilt sich ein Hotelzimmer mit einem Fremden, um seinem Sohn zu helfen. Nichtfiktional: ein Zeitungsbericht über Familienpolitik.",
+    "worked": "Ist Kafkas „Brief an den Vater“ fiktional? Er wurde an den echten Vater geschrieben, also real adressiert. Gleichzeitig ist er literarisch gestaltet und gibt Kafkas Sicht wieder, nicht objektive Fakten. Ich ordne ihn als autobiografischen Text zwischen Fiktion und Nichtfiktion ein.",
+    "exercises": [
+     "Ordnen Sie zu: Leserbrief, Novelle, Reportage, Gedicht, Tagebuch.",
+     "Nennen Sie Merkmale fiktionaler Texte.",
+     "Analysieren Sie den Wendepunkt in „Die Nacht im Hotel“.",
+     "Warum ist ein autobiografischer Text eine Zwischenform?",
+     "Analysieren Sie eine Kurzgeschichte nach fünf Kriterien."
+    ],
+    "test": [
+     "Was sind fiktionale Texte?",
+     "Was sind pragmatische Texte?",
+     "Wovon handelt „Die Nacht im Hotel“?",
+     "Wer schrieb den „Brief an den Vater“?",
+     "Was untersuchen Sie bei einer Kurzgeschichte?"
+    ],
+    "steps": [
+     "Prüfen Sie den Wirklichkeitsbezug des Textes.",
+     "Ordnen Sie fiktional, nichtfiktional oder Zwischenform zu.",
+     "Untersuchen Sie Handlung, Figuren und Erzählweise.",
+     "Bestimmen Sie Wendepunkt und Ende.",
+     "Achtung: Realistische Darstellung bedeutet nicht, dass ein Text nichtfiktional ist."
+    ],
+    "answers": [
+     "Texte, die erfundene Welten erzählen.",
+     "Texte mit Bezug zur Wirklichkeit, z. B. Bericht oder Kommentar.",
+     "Von einem Vater, der sich ein Hotelzimmer mit einem Fremden teilt, um seinem Sohn zu helfen.",
+     "Franz Kafka.",
+     "Handlung, Figuren, Erzählweise, Sprache, Wendepunkt, Ende."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l29": {
+   "de": {
+    "title": "Familie in Gesellschaft und Medien untersuchen",
+    "theory": "Familienbilder verändern sich: Kernfamilie, Patchworkfamilie, Alleinerziehende, Regenbogenfamilie, Mehrgenerationenhaushalt. Medien (Werbung, Serien, Social Media) prägen Vorstellungen davon, wie Familie „sein soll“. Untersuchen Sie: Welche Familienform wird gezeigt? Welche Rollen haben Mütter, Väter, Kinder? Was wird ausgeblendet? Begriffe wie Karenz, Papamonat oder Gender Pay Gap verweisen auf politische Debatten.",
+    "sample": "Werbeanalyse (erfunden): Ein Spot für Frühstücksflocken zeigt Mutter, Vater, zwei Kinder, die Mutter bereitet alles vor. Ausgeblendet: andere Familienformen, Väter in der Betreuung.",
+    "worked": "Ich soll eine Serie analysieren. Die Hauptfamilie ist eine Patchworkfamilie, Konflikte entstehen durch neue Rollen. Die Serie zeigt Vielfalt, aber die Hausarbeit bleibt bei der Mutter. Fazit: modern in der Form, traditionell in der Rollenverteilung.",
+    "exercises": [
+     "Nennen Sie fünf Familienformen.",
+     "Analysieren Sie einen Werbespot auf das gezeigte Familienbild.",
+     "Erklären Sie die Begriffe Karenz und Papamonat.",
+     "Was bedeutet Gender Pay Gap?",
+     "Vergleichen Sie das Familienbild in einer älteren und einer neuen Serie."
+    ],
+    "test": [
+     "Was ist eine Patchworkfamilie?",
+     "Wie prägen Medien Familienbilder?",
+     "Welche Fragen stellen Sie bei einer Medienanalyse?",
+     "Was zeigt der Beispiel-Spot nicht?",
+     "Was ist der Papamonat?"
+    ],
+    "steps": [
+     "Wählen Sie ein Medienbeispiel.",
+     "Bestimmen Sie die gezeigte Familienform.",
+     "Untersuchen Sie Rollenverteilungen.",
+     "Fragen Sie, was ausgeblendet wird.",
+     "Achtung: Medien bilden Wirklichkeit nicht ab, sondern wählen aus und inszenieren."
+    ],
+    "answers": [
+     "Eine Familie, in der Kinder aus früheren Beziehungen zusammenleben.",
+     "Durch wiederholte Darstellungen, die Erwartungen formen.",
+     "Welche Familienform, welche Rollen, was ausgeblendet wird.",
+     "Andere Familienformen und Väter in der Betreuung.",
+     "Eine Freistellung für Väter rund um die Geburt eines Kindes."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l30": {
+   "de": {
+    "title": "Konnektoren, Verweiswörter und die s-Schreibung",
+    "theory": "Konnektoren verknüpfen Gedanken und zeigen logische Beziehungen: Begründung (weil, da, denn), Folge (daher, folglich, sodass), Gegensatz (jedoch, hingegen, obwohl), Ergänzung (außerdem, darüber hinaus), Einschränkung (allerdings, zwar … aber). Verweiswörter (dies, diese Entwicklung, dabei) verbinden Sätze. s-Schreibung: ss nach kurzem Vokal (Fluss, wissen), ß nach langem Vokal oder Diphthong (Straße, heißen), s am Wortende oft bei Verlängerung hörbar (Haus – Häuser).",
+    "sample": "Viele Väter möchten in Karenz gehen. Dies scheitert jedoch häufig an finanziellen Gründen, daher fordern Fachleute höhere Leistungen. Außerdem fehlt oft die Akzeptanz am Arbeitsplatz.",
+    "worked": "Satz: „Viele wollen Karenz, die Firmen unterstützen das nicht.“ Die Beziehung bleibt unklar. Mit Konnektor: „Viele wollen in Karenz gehen; die Firmen unterstützen dies jedoch nicht.“ Jetzt ist der Gegensatz deutlich.",
+    "exercises": [
+     "Verbinden Sie mit einem Konnektor der Folge: Die Mieten steigen. Junge Menschen bleiben länger bei den Eltern.",
+     "Ordnen Sie zu: obwohl, folglich, außerdem, denn.",
+     "s, ss oder ß: Gru_, mü_en, Glä_er, flie_en.",
+     "Ersetzen Sie die Wiederholung durch ein Verweiswort.",
+     "Überarbeiten Sie einen Absatz Ihrer Erörterung mit drei Konnektoren."
+    ],
+    "test": [
+     "Was leisten Konnektoren?",
+     "Nennen Sie zwei Konnektoren des Gegensatzes.",
+     "Warum schreibt man „Fluss“ mit ss?",
+     "Warum schreibt man „Straße“ mit ß?",
+     "Wozu dienen Verweiswörter?"
+    ],
+    "steps": [
+     "Bestimmen Sie die logische Beziehung zwischen zwei Gedanken.",
+     "Wählen Sie den passenden Konnektor.",
+     "Prüfen Sie Wortstellung und Beistrich.",
+     "Prüfen Sie die s-Laute nach Vokallänge.",
+     "Achtung: „denn“ verbindet Hauptsätze (Verb an zweiter Stelle), „weil“ leitet Gliedsätze ein (Verb am Ende)."
+    ],
+    "answers": [
+     "Sie verknüpfen Gedanken und zeigen logische Beziehungen.",
+     "jedoch, hingegen (auch obwohl).",
+     "Nach kurzem Vokal.",
+     "Nach langem Vokal oder Diphthong.",
+     "Sie verbinden Sätze und vermeiden Wiederholungen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l31": {
+   "de": {
+    "title": "Schreibstile österreichischer Autorinnen und Autoren vergleichen",
+    "theory": "Österreichische Literatur zeigt große stilistische Vielfalt. Ingeborg Bachmann schreibt dicht, bildreich und reflektierend; Peter Handke beobachtet genau und distanziert, oft mit kurzen, präzisen Sätzen; Barbara Frischmuth erzählt fantasievoll und sprachspielerisch; Valerie Fritsch verwendet eine poetische, bildgewaltige Sprache. Stil untersuchen Sie an Satzlänge, Wortwahl, Bildern, Erzählperspektive und Rhythmus.",
+    "sample": "Kurze, sachliche Sätze erzeugen Distanz: „Er ging hinaus. Es war kalt. Niemand sah ihn.“ Lange, bildreiche Sätze erzeugen Nähe und Stimmung: „Draußen lag die Kälte wie ein gläsernes Tuch über den Dächern, und er ging hinein in dieses Glänzen, als könnte es ihn halten.“",
+    "worked": "Ich soll zwei Textanfänge vergleichen. Text A hat kurze Hauptsätze ohne Adjektive, Text B lange Satzgefüge mit Metaphern. A wirkt nüchtern-beobachtend, B poetisch-stimmungsvoll. Ich belege das mit je zwei Zitaten und benenne die Wirkung.",
+    "exercises": [
+     "Nennen Sie vier Kriterien für eine Stilanalyse.",
+     "Schreiben Sie denselben Inhalt einmal nüchtern und einmal bildreich.",
+     "Vergleichen Sie zwei Textanfänge österreichischer Autorinnen oder Autoren.",
+     "Recherchieren Sie ein Werk von Ingeborg Bachmann.",
+     "Beschreiben Sie Ihren eigenen Schreibstil."
+    ],
+    "test": [
+     "Woran untersuchen Sie einen Stil?",
+     "Wie wirken kurze, sachliche Sätze?",
+     "Wie wirken lange, bildreiche Sätze?",
+     "Nennen Sie eine österreichische Autorin der Gegenwart.",
+     "Wie sollte man Stilaussagen belegen?"
+    ],
+    "steps": [
+     "Lesen Sie die Texte laut.",
+     "Untersuchen Sie Satzlänge, Wortwahl und Bilder.",
+     "Beschreiben Sie die Wirkung.",
+     "Belegen Sie mit Zitaten.",
+     "Achtung: Stil ist nicht „schön“ oder „hässlich“ – beschreiben Sie Mittel und Wirkung."
+    ],
+    "answers": [
+     "An Satzlänge, Wortwahl, Bildern, Perspektive und Rhythmus.",
+     "Nüchtern und distanziert.",
+     "Poetisch und stimmungsvoll.",
+     "Valerie Fritsch (oder Barbara Frischmuth).",
+     "Mit Zitaten aus dem Text."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l32": {
+   "de": {
+    "title": "Kreative Texte planen, verfassen und überarbeiten",
+    "theory": "Kreatives Schreiben schult Ausdruck und Fantasie. Methoden: Schreiben nach Bildimpulsen, Perspektivwechsel (eine Geschichte aus Sicht einer Nebenfigur), Paralleltexte (ein Gedicht als Vorlage nachgestalten), Elfchen und Haiku, Clustering zur Ideenfindung. Auch kreative Texte werden geplant (Idee, Form, Wirkung), geschrieben und überarbeitet (Wortwahl, Bilder, Rhythmus, Kürzungen).",
+    "sample": "Elfchen (eigenes Beispiel): Spiegel / kalt, glatt / zeigt nie mich / nur was die anderen sehen / Licht.",
+    "worked": "Mein Text über Körperkult ist eine Aufzählung: „Fitness, Diät, Instagram, Filter.“ Er wirkt nicht. Ich wähle eine Perspektive: Der Handyfilter erzählt, wie er jeden Morgen Gesichter „verbessert“. Durch den Perspektivwechsel wird die Kritik anschaulich.",
+    "exercises": [
+     "Schreiben Sie ein Elfchen zum Thema Körperbild.",
+     "Erzählen Sie eine bekannte Geschichte aus Sicht einer Nebenfigur.",
+     "Erstellen Sie einen Cluster zum Wort „Spiegel“.",
+     "Schreiben Sie einen Paralleltext zu einem Gedicht.",
+     "Überarbeiten Sie einen kreativen Text: Streichen Sie fünf überflüssige Wörter."
+    ],
+    "test": [
+     "Was ist ein Perspektivwechsel?",
+     "Wie ist ein Elfchen aufgebaut?",
+     "Was ist ein Paralleltext?",
+     "Wozu dient Clustering?",
+     "Warum werden auch kreative Texte überarbeitet?"
+    ],
+    "steps": [
+     "Sammeln Sie Ideen mit einem Cluster.",
+     "Wählen Sie Form und Perspektive.",
+     "Schreiben Sie einen ersten Entwurf.",
+     "Überarbeiten Sie Wortwahl, Bilder und Rhythmus.",
+     "Achtung: Weniger ist oft mehr – streichen Sie, was die Wirkung schwächt."
+    ],
+    "answers": [
+     "Eine Geschichte aus der Sicht einer anderen Figur erzählen.",
+     "Elf Wörter in fünf Zeilen (1-2-3-4-1).",
+     "Ein eigener Text nach dem Muster einer Vorlage.",
+     "Zur Ideenfindung.",
+     "Um Wortwahl, Bilder und Wirkung zu verbessern."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l33": {
+   "de": {
+    "title": "Slam Poetry und konkrete Poesie untersuchen",
+    "theory": "Slam Poetry sind selbst geschriebene Texte, die bei Poetry Slams in begrenzter Zeit vorgetragen und vom Publikum bewertet werden. Merkmale: Alltagssprache, Wortspiele, Rhythmus, Wiederholungen, direkte Ansprache, Performance. Die österreichische Slammerin Mieze Medusa ist eine bekannte Vertreterin. Konkrete Poesie (z. B. Reinhard Döhls „Apfel“, Ernst Jandl) spielt mit der visuellen und lautlichen Gestalt von Sprache: Das Schriftbild selbst wird zur Aussage.",
+    "sample": "Konkrete Poesie (eigenes Beispiel): Das Wort „Spiegel“ wird so oft geschrieben, dass die Buchstaben einen Spiegelrahmen bilden; in der Mitte steht einmal „ich“.",
+    "worked": "Ich soll erklären, warum ein Gedicht aus dem Wort „Apfel“ in Apfelform, in dem einmal „Wurm“ steht, Lyrik ist. Es hat keine Verse im üblichen Sinn, aber das Schriftbild trägt die Bedeutung: Der Wurm im Apfel zeigt den verborgenen Makel. Form und Inhalt verschmelzen – typisch für konkrete Poesie.",
+    "exercises": [
+     "Nennen Sie vier Merkmale von Slam Poetry.",
+     "Erklären Sie den Begriff „konkrete Poesie“.",
+     "Gestalten Sie ein visuelles Gedicht zu einem Wort Ihrer Wahl.",
+     "Schreiben Sie einen kurzen Slam-Text zum Thema Körperkult.",
+     "Tragen Sie Ihren Slam-Text vor und achten Sie auf Rhythmus."
+    ],
+    "test": [
+     "Was ist ein Poetry Slam?",
+     "Wer bewertet die Texte bei einem Poetry Slam?",
+     "Was kennzeichnet konkrete Poesie?",
+     "Nennen Sie einen Vertreter der konkreten Poesie.",
+     "Wofür steht der Wurm im Apfel-Gedicht?"
+    ],
+    "steps": [
+     "Lesen oder hören Sie den Text mehrmals.",
+     "Achten Sie auf Rhythmus, Wiederholungen und Wortspiele.",
+     "Untersuchen Sie bei konkreter Poesie das Schriftbild.",
+     "Deuten Sie das Zusammenspiel von Form und Inhalt.",
+     "Achtung: Slam-Texte wirken erst im Vortrag ganz – lesen Sie sie laut."
+    ],
+    "answers": [
+     "Ein Wettbewerb, bei dem selbst geschriebene Texte vorgetragen werden.",
+     "Das Publikum.",
+     "Das Spiel mit der visuellen und lautlichen Gestalt der Sprache.",
+     "Ernst Jandl (oder Reinhard Döhl).",
+     "Für den verborgenen Makel."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l34": {
+   "de": {
+    "title": "Sich mit Werbung kritisch auseinandersetzen",
+    "theory": "Werbung will Aufmerksamkeit erregen, Interesse wecken, Wünsche erzeugen und zum Kauf bewegen (AIDA-Formel: Attention, Interest, Desire, Action). Sie nutzt Bild, Slogan, Text und Logo, sprachliche Mittel wie Superlative, Neologismen, Imperative, Wortspiele und Alliterationen, sowie Influencer und Testimonials. Im Bereich Körper und Fitness verspricht sie oft Schönheit, Erfolg und Zugehörigkeit. Kritisch prüfen Sie Versprechen, Zielgruppe und ausgeblendete Informationen.",
+    "sample": "Slogan (erfunden): „Fit. Schön. Du. – SlimShake macht’s möglich!“ Mittel: Dreierfigur, direkte Ansprache, Imperativcharakter, Heilsversprechen.",
+    "worked": "Eine Influencerin bewirbt Nahrungsergänzungsmittel mit Vorher-nachher-Bildern. Ich prüfe: Ist der Beitrag als Werbung gekennzeichnet? Sind Bilder bearbeitet? Gibt es Belege für die Wirkung? Ohne Kennzeichnung und Belege ist die Werbung irreführend.",
+    "exercises": [
+     "Erklären Sie die AIDA-Formel.",
+     "Analysieren Sie einen Slogan auf drei sprachliche Mittel.",
+     "Woran erkennen Sie Werbung bei Influencern?",
+     "Welche Versprechen macht Fitnesswerbung häufig?",
+     "Gestalten Sie eine Gegenwerbung, die ein Schönheitsideal hinterfragt."
+    ],
+    "test": [
+     "Wofür steht AIDA?",
+     "Was ist ein Testimonial?",
+     "Welche sprachlichen Mittel nutzt Werbung?",
+     "Was prüfen Sie bei Influencer-Werbung?",
+     "Was verspricht der Beispiel-Slogan?"
+    ],
+    "steps": [
+     "Bestimmen Sie Produkt und Zielgruppe.",
+     "Analysieren Sie Bild, Slogan und sprachliche Mittel.",
+     "Prüfen Sie Versprechen und Belege.",
+     "Fragen Sie, was ausgeblendet wird.",
+     "Achtung: Bezahlte Beiträge in sozialen Medien müssen als Werbung gekennzeichnet sein."
+    ],
+    "answers": [
+     "Attention, Interest, Desire, Action.",
+     "Eine bekannte oder scheinbar echte Person, die für ein Produkt wirbt.",
+     "Superlative, Neologismen, Imperative, Wortspiele, Alliterationen.",
+     "Kennzeichnung, Bildbearbeitung und Belege.",
+     "Fitness, Schönheit und Selbstverwirklichung."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l35": {
+   "de": {
+    "title": "Das Nomen: Numerus, Genus und Kasus in Zweifelsfällen",
+    "theory": "Nomen haben ein Genus (der, die, das), einen Numerus (Singular, Plural) und stehen in einem Kasus. Zweifelsfälle: Fremdwortplurale (das Praktikum – die Praktika, das Thema – die Themen, der Atlas – die Atlanten/Atlasse), schwache Maskulina mit -en in allen Fällen außer dem Nominativ (der Mensch – des Menschen, dem Menschen; der Kollege – den Kollegen), Genitiv-s bei Eigennamen und Fremdwörtern (des Virus, des Euro/Euros). Im Österreichischen gibt es Genusvarianten (das Cola, das Joghurt).",
+    "sample": "Wir sprachen mit dem Präsidenten über die Themen der Praktika. Österreichisch: das Cola, das Joghurt, das Monat (umgangssprachlich).",
+    "worked": "Satz: „Ich habe den Patient gefragt.“ „Patient“ ist ein schwaches Maskulinum und bekommt außer im Nominativ die Endung -en: „Ich habe den Patienten gefragt.“",
+    "exercises": [
+     "Bilden Sie den Plural: das Museum, das Visum, der Kaktus.",
+     "Setzen Sie richtig ein: Wir halfen dem (Nachbar).",
+     "Wie lautet der Genitiv: der Mensch, der Held?",
+     "Nennen Sie zwei österreichische Genusvarianten.",
+     "Verbessern Sie: Die Meinung des Experte war eindeutig."
+    ],
+    "test": [
+     "Was ist das Genus?",
+     "Was sind schwache Maskulina?",
+     "Wie lautet der Plural von „Praktikum“?",
+     "Welches Genus hat „Cola“ im Österreichischen?",
+     "Wie heißt „den Patient“ richtig?"
+    ],
+    "steps": [
+     "Bestimmen Sie Genus und Kasus.",
+     "Prüfen Sie, ob ein schwaches Maskulinum vorliegt.",
+     "Schlagen Sie Fremdwortplurale im Wörterbuch nach.",
+     "Achtung: Schwache Maskulina wie Kollege, Mensch, Präsident brauchen -en auch im Dativ und Akkusativ."
+    ],
+    "answers": [
+     "Das grammatische Geschlecht.",
+     "Männliche Nomen, die außer im Nominativ auf -en enden.",
+     "die Praktika.",
+     "Sächlich (das Cola).",
+     "den Patienten."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l36": {
+   "de": {
+    "title": "Einen runden Tisch zum Thema Körperbild durchführen",
+    "theory": "Beim runden Tisch sitzen alle Beteiligten gleichberechtigt zusammen, um gemeinsam Lösungen für ein Problem zu finden – anders als bei der Debatte geht es nicht ums Gewinnen. Ablauf: Problem darstellen, Sichtweisen sammeln (Betroffene, Fachleute, Schule), Lösungsideen entwickeln, Vereinbarungen festhalten. Eine Moderation sorgt für Fairness, ein Protokoll für Ergebnisse. Wichtig sind aktives Zuhören und Kompromissbereitschaft.",
+    "sample": "Runder Tisch (Planung): Thema „Wie kann unsere Schule ein gesundes Körperbild fördern?“ – Teilnehmende: Schülervertretung, Sportlehrerin, Schulärztin, Elternvertreter. Ergebnis: Workshop zu Bildbearbeitung, keine Waagen im Turnsaal.",
+    "worked": "Ein Teilnehmer sagt: „Das ist eben so, da kann man nichts machen.“ Als Moderatorin frage ich nach: „Was müsste passieren, damit sich etwas ändert?“ So lenke ich vom Problem zur Lösung.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen rundem Tisch und Debatte.",
+     "Planen Sie Teilnehmende für einen runden Tisch zu einem Schulproblem.",
+     "Formulieren Sie drei lösungsorientierte Fragen.",
+     "Führen Sie einen runden Tisch durch und protokollieren Sie die Vereinbarungen.",
+     "Reflektieren Sie: Was hat zu einer Einigung beigetragen?"
+    ],
+    "test": [
+     "Was ist das Ziel eines runden Tisches?",
+     "Wodurch unterscheidet er sich von einer Debatte?",
+     "Welche Aufgabe hat das Protokoll?",
+     "Was ist im Beispiel ein Ergebnis?",
+     "Wie lenkt die Moderation zur Lösung?"
+    ],
+    "steps": [
+     "Beschreiben Sie das Problem.",
+     "Sammeln Sie alle Sichtweisen.",
+     "Entwickeln Sie gemeinsam Lösungen.",
+     "Halten Sie Vereinbarungen im Protokoll fest.",
+     "Achtung: Wer nur auf seiner Position beharrt, verhindert gemeinsame Lösungen."
+    ],
+    "answers": [
+     "Gemeinsam Lösungen für ein Problem zu finden.",
+     "Es geht nicht ums Gewinnen, sondern um Einigung.",
+     "Es hält Ergebnisse und Vereinbarungen fest.",
+     "Ein Workshop zu Bildbearbeitung (oder keine Waagen im Turnsaal).",
+     "Mit lösungsorientierten Fragen."
+    ]
+   }
+  }
+ }
+}
