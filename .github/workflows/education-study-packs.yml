@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'index.js'
+      - 'exam*.mjs'
+      - 'tests_exam_hub_browser.mjs'
+      - 'public/education/exams/**'
       - 'education_mobile_containment.mjs'
       - 'education_lesson_workspace.mjs'
       - 'tests_education_mobile_containment_browser.mjs'
@@ -84,4 +87,5 @@ jobs:
           node tests_education_study_browser.mjs
           node tests_science_source_browser.mjs
           node tests_education_workspace_browser.mjs
+          node tests_exam_hub_browser.mjs
           node tests_education_input_browser.mjs

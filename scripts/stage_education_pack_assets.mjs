@@ -10,6 +10,7 @@ import {CURRICULUM_REMOTE_PACK_KEYS} from '../curriculum_pack_manifest.mjs';
 import {EDUCATION_EUROPE_COUNTRIES} from '../education_all_country_subject_matrix.mjs';
 import {educationValidateStudyPack} from '../education_study_pack_loader.mjs';
 import {scienceValidateSharedPack} from '../science_shared_pack_loader.mjs';
+import {examEngineValidBank} from '../exam_engine.mjs';
 import {literatureLoadAuthoredYear,literatureLoadNationalYear} from '../literature_authored_pack_loader.mjs';
 import {practicalValidatePack} from '../practical_course_pack_loader.mjs';
 import {foreignValidateResource,foreignResourceKey} from '../foreign_language_resource_loader.mjs';
@@ -25,7 +26,8 @@ const patterns=[
  ...['literature','history','geography','computing','math','physics','chemistry','biology'].map(subject=>({dir:'education/'+subject+'/authored',pattern:/^(?:catalog|[A-Z-]+\/[A-Za-z0-9_-]+)\.json$/,kind:'authored'})),
  {dir:'education/science/review',pattern:/^RO\.json$/,kind:'review'},
  {dir:'education/math/supplements',pattern:/^[A-Z-]+\.json$/,kind:'math'},
- {dir:'education/science/shared-v2',pattern:/^(physics|chemistry|biology|astronomy)\.json$/,kind:'science'}
+ {dir:'education/science/shared-v2',pattern:/^(physics|chemistry|biology|astronomy)\.json$/,kind:'science'},
+ {dir:'education/exams',pattern:/^(?:catalog|[A-Z]{2}\/[a-z0-9]+-[a-z-]+)\.json$/,kind:'exam'}
 ];
 const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const seen=new Set();let files=0,bytes=0;
@@ -91,6 +93,10 @@ for(const {dir,pattern,kind} of patterns){
   else if(kind==='study'){
    const {schema,subject,version,...payload}=data;
    valid=educationValidateStudyPack(data,name)&&version===digest(payload);
+  }
+  else if(kind==='exam'){
+   if(entry==='catalog.json')valid=data.schema==='mypocket-exam-catalog/v1'&&Array.isArray(data.banks)&&data.version===digest(data.banks);
+   else{const {version,...payload}=data;valid=examEngineValidBank(data)&&entry===data.country+'/'+data.exam+'-'+data.subject+'.json'&&version===digest(payload)}
   }
   else if(kind==='science'){
    const {schema,subject,version,...payload}=data;

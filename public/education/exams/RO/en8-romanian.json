@@ -1,0 +1,1958 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "en8",
+ "subject": "romanian",
+ "language": "ro",
+ "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română",
+ "status": "review-pending",
+ "source": "https://www.edu.ro/evaluare-nationala-clasa-a-viii-a",
+ "notice": "Texte și itemi ORIGINALI de antrenament. Structura simulării este orientativă (lectură și limbă 60 p, redactare 30 p, 10 p din oficiu); verifică modelul oficial publicat pentru anul tău.",
+ "simulation": {
+  "minutes": 120,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I",
+    "label": "Partea I · Lectură și limbă · 60 de puncte",
+    "points": 5,
+    "take": 12,
+    "passage": true,
+    "passageItems": 8,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "Partea a II-a · Redactare · 30 de puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "p1": {
+   "title": "Ceasul bunicului (text narativ original)",
+   "text": "Toată vara, ceasul din camera bunicului tăcuse. Andrei îl privea în fiecare dimineață, ca pe un prieten supărat. Într-o seară, bunicul a scos din sertar o cutie de tablă și o lupă cu mânerul ciobit.\n— Azi îl trezim, a spus el, zâmbind pe sub mustață.\nAu lucrat până târziu. Bunicul desfăcea șuruburile mărunte cu degete care tremurau puțin, iar Andrei le așeza în capacul cutiei, ca pe niște boabe de mac. Când rotița cea mai mică i-a scăpat pe podea, băiatul s-a aruncat în genunchi și a căutat-o printre scânduri, cu sufletul la gură.\n— Răbdarea găsește tot, i-a șoptit bunicul.\nAu găsit-o lângă piciorul mesei, strălucind ca o picătură de rouă. După încă o oră, ceasul a tresărit și a început să bată, rar și sigur, ca o inimă care își amintește ce are de făcut. Andrei a înțeles atunci că nu reparaseră doar un mecanism: în casa aceea, timpul se întorsese acasă."
+  },
+  "p2": {
+   "title": "Seară la fereastră (poezie originală)",
+   "text": "Se-așază seara pe pervaz, ușoară,\nCu pași de pisică și ochi de cărbune;\nLumina din geam se retrage și moare,\nCa o poveste ce nu mai are ce spune.\n\nEu număr stelele ca pe nasturi de aur\nCusuți pe haina întunericului mare,\nȘi-n liniștea care ne doarme pe umeri\nAud cum crește-n grădină o floare."
+  },
+  "p3": {
+   "title": "Albinele și orașul (text nonliterar original)",
+   "text": "În ultimii ani, tot mai multe orașe europene instalează stupi pe acoperișurile clădirilor. Ideea pare surprinzătoare, dar are o explicație simplă: în parcuri, pe balcoane și pe marginea străzilor cresc numeroase plante cu flori, iar albinele găsesc hrană variată pe tot parcursul sezonului cald.\nSpecialiștii atrag însă atenția că un stup are nevoie de îngrijire regulată. Apicultorii verifică familia de albine o dată la una-două săptămâni, urmăresc sănătatea reginei și se asigură că există apă în apropiere.\nProiectele urbane au și un rol educativ: elevii pot vizita stupii, învață cum se formează mierea și înțeleg de ce polenizarea este importantă pentru fructele și legumele pe care le consumăm.\nTotuși, numărul stupilor nu trebuie să crească la nesfârșit. Dacă într-o zonă sunt prea multe albine domestice, acestea pot concura cu albinele sălbatice pentru aceleași flori. De aceea, autoritățile recomandă ca stupii să fie însoțiți de plantarea unor noi spații verzi."
+  }
+ },
+ "chapters": [
+  {
+   "id": "reading",
+   "title": "Înțelegerea textului literar și nonliterar",
+   "lesson": {
+    "summary": "Subiectul I începe cu unul sau două texte-suport. Citește tot textul, apoi răspunde pornind de la cerință: informație explicită (o găsești în text) sau interpretare (o deduci și o justifici cu o secvență).",
+    "keyPoints": [
+     "Textul narativ: narator, personaje, acțiune, momentele subiectului.",
+     "Textul liric: eu liric, imagini artistice, figuri de stil, sentimente.",
+     "Textul nonliterar: informații reale, scop practic, fără ficțiune.",
+     "Figuri de stil frecvente: comparația („ca”), personificarea, epitetul, enumerația, repetiția.",
+     "Orice interpretare se justifică printr-un citat scurt între ghilimele."
+    ],
+    "formulas": [
+     "Răspuns complet = idee + citat + explicație",
+     "Mod de expunere: narațiune / descriere / dialog"
+    ],
+    "example": "„strălucind ca o picătură de rouă” → comparație: rotița este asemănată cu o picătură de rouă, ceea ce sugerează bucuria găsirii ei."
+   }
+  },
+  {
+   "id": "vocabulary",
+   "title": "Vocabular și exprimare",
+   "lesson": {
+    "summary": "Vocabularul se verifică prin sens contextual, relații semantice și ortografie.",
+    "keyPoints": [
+     "Sinonime (sens asemănător), antonime (sens opus), omonime (aceeași formă, sens diferit), paronime (formă asemănătoare, sens diferit).",
+     "Sensul figurat apare când cuvântul se îndepărtează de sensul propriu („inimă de aur”).",
+     "Derivare (prefix/sufix) și compunere (două cuvinte).",
+     "Scriere cu cratimă: s-a / sa, i-a / ia, ne-am / neam, l-a / la.",
+     "Diftong (o silabă) vs. hiat (două silabe): sea-ră, i-de-e."
+    ],
+    "formulas": [
+     "s-a = se + a (verb); sa = adjectiv posesiv",
+     "i-a = i (lui) + a; ia = verbul a lua"
+    ],
+    "example": "„El s-a dus” (se + a dus) ≠ „casa sa” (adjectiv posesiv)."
+   }
+  },
+  {
+   "id": "grammar",
+   "title": "Gramatică și construcții sintactice",
+   "lesson": {
+    "summary": "Partea de limbă cere recunoașterea părților de vorbire, a funcțiilor sintactice și a tipurilor de propoziții.",
+    "keyPoints": [
+     "Funcția sintactică se află prin întrebare: cine? (subiect), ce? (complement direct), cui? (complement indirect), unde/când/cum? (circumstanțiale), care? (atribut).",
+     "Predicatul verbal (verb predicativ) vs. predicatul nominal (verb copulativ + nume predicativ).",
+     "Numărul propozițiilor = numărul predicatelor.",
+     "Coordonare: copulativă (și), adversativă (dar), disjunctivă (sau), conclusivă (deci).",
+     "Subordonatele preiau întrebarea funcției sintactice din regentă."
+    ],
+    "formulas": [
+     "Timpuri: prezent, imperfect, perfect compus, perfect simplu, mai-mult-ca-perfect, viitor",
+     "Moduri: indicativ, conjunctiv (să), condițional-optativ (aș), imperativ"
+    ],
+    "example": "„Știu că vei reuși.” — 2 predicate ⇒ 2 propoziții; „că vei reuși” răspunde la „ce știu?” ⇒ completivă directă."
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Redactare și argumentare",
+   "lesson": {
+    "summary": "Compunerea se notează după barem: conținut (cerință, idei, exemple) și redactare (structură, limbă, ortografie, punctuație, minimum de cuvinte).",
+    "keyPoints": [
+     "Rezumat: persoana a III-a, ordinea întâmplărilor, fără dialog și fără opinii.",
+     "Caracterizare: statut, două trăsături, câte o secvență pentru fiecare, mijloace de caracterizare.",
+     "Argumentativ: opinie, două argumente cu exemple, conectori, concluzie.",
+     "Asociere de texte: criteriu, idee + citat din fiecare text, asemănare, deosebire.",
+     "Narativ: momentele subiectului, personaje, dialog sau descriere, titlu."
+    ],
+    "formulas": [
+     "Opinie → Argument 1 + exemplu → Argument 2 + exemplu → Concluzie",
+     "Statut → Trăsătura 1 + secvență → Trăsătura 2 + secvență → Concluzie"
+    ],
+    "example": "„Consider că lectura ne face mai buni. În primul rând, … De exemplu, … În al doilea rând, … Așadar, …”"
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Subiecte integrate și recapitulare",
+   "lesson": {
+    "summary": "Recapitularea amestecă textele-suport, limba și redactarea. Exersează gestionarea timpului: aproximativ 60 de minute pentru Subiectul I și 45 de minute pentru compunere, cu 15 minute de verificare.",
+    "keyPoints": [
+     "Citește întâi toate cerințele, apoi textul.",
+     "Răspunde scurt și exact la itemii de limbă.",
+     "Fă un plan de 3 minute înainte de compunere.",
+     "Numără cuvintele și recitește pentru ortografie."
+    ],
+    "formulas": [],
+    "example": "Strategie: lectură 10 min → itemi 50 min → plan + compunere 45 min → verificare 15 min."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ro-en8-r-p1a",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce obiect încearcă să repare cele două personaje?",
+   "choices": [
+    "ceasul",
+    "o barcă",
+    "o lupă",
+    "o cutie de tablă"
+   ],
+   "correct": 0,
+   "explanation": "Primul enunț și finalul textului numesc ceasul: „ceasul din camera bunicului tăcuse”.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1b",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Expresia „cu sufletul la gură” sugerează, în context:",
+   "choices": [
+    "emoția și neliniștea intensă",
+    "oboseala după muncă",
+    "bucuria liniștită",
+    "indiferența față de pierdere"
+   ],
+   "correct": 0,
+   "explanation": "Andrei caută rotița pierdută; expresia arată teama de a nu o găsi.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1c",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Figura de stil din secvența „strălucind ca o picătură de rouă” este:",
+   "choices": [
+    "comparația",
+    "epitetul",
+    "enumerația",
+    "repetiția"
+   ],
+   "correct": 0,
+   "explanation": "Cuvântul de comparație „ca” leagă rotița de picătura de rouă.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1d",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Modul de expunere din secvența „— Răbdarea găsește tot, i-a șoptit bunicul.” este:",
+   "choices": [
+    "dialogul",
+    "descrierea",
+    "narațiunea pură",
+    "monologul interior"
+   ],
+   "correct": 0,
+   "explanation": "Linia de dialog și verbul „a șoptit” marchează replica unui personaj.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1e",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Textul este o narațiune la persoana:",
+   "choices": [
+    "a III-a",
+    "I",
+    "a II-a",
+    "I, la plural"
+   ],
+   "correct": 0,
+   "explanation": "Naratorul nu participă la acțiune: „Andrei îl privea”, „bunicul a scos”.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1f",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Care secvență conține o personificare?",
+   "choices": [
+    "„ceasul a tresărit și a început să bată”",
+    "„o cutie de tablă”",
+    "„o lupă cu mânerul ciobit”",
+    "„au lucrat până târziu”"
+   ],
+   "correct": 0,
+   "explanation": "Ceasului i se atribuie o reacție omenească: „a tresărit”.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1g",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce semnificație are finalul „timpul se întorsese acasă”?",
+   "choices": [
+    "Reparația readuce în casă viața, amintirile și legătura dintre bunic și nepot.",
+    "Ceasul era foarte scump și trebuia vândut.",
+    "Andrei hotărăște să devină ceasornicar.",
+    "Bunicul pleacă într-o călătorie lungă."
+   ],
+   "correct": 0,
+   "explanation": "Finalul transformă reparația într-un simbol al apropierii dintre generații și al revenirii la viața obișnuită.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p1h",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Replica „Răbdarea găsește tot” ilustrează, la bunic, trăsătura:",
+   "choices": [
+    "calmul și răbdarea",
+    "nervozitatea",
+    "lăcomia",
+    "timiditatea"
+   ],
+   "correct": 0,
+   "explanation": "Bunicul îl liniștește pe nepot și îl învață să nu se grăbească.",
+   "passage": "p1"
+  },
+  {
+   "id": "ro-en8-r-p2a",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Versul „Se-așază seara pe pervaz, ușoară” conține:",
+   "choices": [
+    "o personificare",
+    "o comparație",
+    "o enumerație",
+    "o interogație retorică"
+   ],
+   "correct": 0,
+   "explanation": "Seara „se așază”, ca o ființă: i se atribuie o acțiune omenească.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2b",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Figura de stil din secvența „număr stelele ca pe nasturi de aur” este:",
+   "choices": [
+    "comparația",
+    "personificarea",
+    "antiteza",
+    "hiperbola"
+   ],
+   "correct": 0,
+   "explanation": "Stelele sunt asemănate cu nasturii prin cuvântul „ca”.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2c",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Tema poeziei este:",
+   "choices": [
+    "seara contemplată de la fereastră",
+    "războiul",
+    "viața de elev",
+    "o călătorie pe mare"
+   ],
+   "correct": 0,
+   "explanation": "Titlul și imaginile (pervaz, stele, liniște) construiesc tabloul serii.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2d",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Poezia este alcătuită din:",
+   "choices": [
+    "două strofe",
+    "patru strofe",
+    "o singură strofă",
+    "opt strofe"
+   ],
+   "correct": 0,
+   "explanation": "Textul are opt versuri grupate în două catrene.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2e",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Textul aparține genului liric deoarece:",
+   "choices": [
+    "eul liric își exprimă direct impresiile și sentimentele",
+    "are personaje care dialoghează",
+    "prezintă o știre din actualitate",
+    "acțiunea este împărțită în momente ale subiectului"
+   ],
+   "correct": 0,
+   "explanation": "Genul liric exprimă direct trăirile eului liric, prin imagini artistice.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2f",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Marca lexico-gramaticală a eului liric este:",
+   "choices": [
+    "„Eu număr”",
+    "„Se-așază seara”",
+    "„Lumina din geam”",
+    "„o floare”"
+   ],
+   "correct": 0,
+   "explanation": "Pronumele „eu” și verbul la persoana I arată prezența eului liric.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2g",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Epitetul din primul vers este:",
+   "choices": [
+    "„ușoară”",
+    "„pervaz”",
+    "„seara”",
+    "„se-așază”"
+   ],
+   "correct": 0,
+   "explanation": "Adjectivul „ușoară” determină substantivul „seara” și îl caracterizează expresiv.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p2h",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Starea dominantă transmisă de poezie este:",
+   "choices": [
+    "liniștea contemplativă",
+    "furia",
+    "frica",
+    "grabă și agitație"
+   ],
+   "correct": 0,
+   "explanation": "Imaginile „liniștea care ne doarme pe umeri” și „aud cum crește o floare” sugerează calm și meditație.",
+   "passage": "p2"
+  },
+  {
+   "id": "ro-en8-r-p3a",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Textul „Albinele și orașul” este:",
+   "choices": [
+    "un text nonliterar, informativ",
+    "o poezie",
+    "o fabulă",
+    "un text dramatic"
+   ],
+   "correct": 0,
+   "explanation": "Textul transmite informații reale, fără ficțiune și fără figuri de stil dominante.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3b",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "De ce găsesc albinele hrană în oraș, conform textului?",
+   "choices": [
+    "în parcuri, pe balcoane și pe marginea străzilor cresc multe plante cu flori",
+    "orașele le hrănesc cu zahăr",
+    "albinele nu au nevoie de flori",
+    "stupii au flori artificiale"
+   ],
+   "correct": 0,
+   "explanation": "Informația apare explicit în primul paragraf.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3c",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cât de des verifică apicultorii familia de albine?",
+   "choices": [
+    "o dată la una-două săptămâni",
+    "o dată pe an",
+    "în fiecare oră",
+    "niciodată"
+   ],
+   "correct": 0,
+   "explanation": "Al doilea paragraf: „o dată la una-două săptămâni”.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3d",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Rolul educativ al proiectelor urbane constă în faptul că:",
+   "choices": [
+    "elevii învață cum se formează mierea și de ce este importantă polenizarea",
+    "elevii primesc miere gratuit",
+    "elevii devin apicultori",
+    "școlile se mută pe acoperișuri"
+   ],
+   "correct": 0,
+   "explanation": "Paragraful al treilea prezintă rolul educativ.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3e",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce risc semnalează textul?",
+   "choices": [
+    "albinele domestice prea numeroase pot concura cu albinele sălbatice",
+    "albinele pot distruge clădirile",
+    "mierea din oraș nu este comestibilă",
+    "stupii produc zgomot"
+   ],
+   "correct": 0,
+   "explanation": "Ultimul paragraf: albinele domestice pot concura cu cele sălbatice „pentru aceleași flori”.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3f",
+   "type": "single",
+   "chapter": "reading",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ce recomandă autoritățile?",
+   "choices": [
+    "ca stupii să fie însoțiți de plantarea unor noi spații verzi",
+    "interzicerea stupilor",
+    "mutarea tuturor albinelor la țară",
+    "creșterea nelimitată a stupilor"
+   ],
+   "correct": 0,
+   "explanation": "Recomandarea apare în ultimul enunț.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3g",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul „Totuși” introduce, în text:",
+   "choices": [
+    "o idee opusă celor de dinainte (o restricție)",
+    "o concluzie",
+    "un exemplu",
+    "o enumerare"
+   ],
+   "correct": 0,
+   "explanation": "„Totuși” este un conector de opoziție: după avantaje urmează o limită.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-p3h",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În contextul „îngrijire regulată”, cuvântul „regulată” are sensul de:",
+   "choices": [
+    "făcută constant, la intervale stabile",
+    "obligatorie prin lege",
+    "dreaptă, fără curbe",
+    "rară"
+   ],
+   "correct": 0,
+   "explanation": "Îngrijirea se face periodic, la intervale fixe.",
+   "passage": "p3"
+  },
+  {
+   "id": "ro-en8-r-g01",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Bunicul a desfăcut ATENT șuruburile.”, cuvântul „atent” este:",
+   "choices": [
+    "adverb",
+    "adjectiv",
+    "verb",
+    "substantiv"
+   ],
+   "correct": 0,
+   "explanation": "Determină verbul „a desfăcut” (cum?): adverb de mod."
+  },
+  {
+   "id": "ro-en8-r-g02",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Andrei a găsit rotița MICĂ.”, cuvântul „mică” este:",
+   "choices": [
+    "adjectiv",
+    "adverb",
+    "pronume",
+    "numeral"
+   ],
+   "correct": 0,
+   "explanation": "Determină substantivul „rotița” și se acordă cu el în gen, număr și caz."
+  },
+  {
+   "id": "ro-en8-r-g03",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Ceasul a început să bată.”, cuvântul „ceasul” are funcția sintactică de:",
+   "choices": [
+    "subiect",
+    "complement direct",
+    "atribut",
+    "predicat"
+   ],
+   "correct": 0,
+   "explanation": "Cine a început? — ceasul: subiect."
+  },
+  {
+   "id": "ro-en8-r-g04",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Ea citește o carte.”, cuvântul „carte” are funcția sintactică de:",
+   "choices": [
+    "complement direct",
+    "subiect",
+    "complement indirect",
+    "atribut"
+   ],
+   "correct": 0,
+   "explanation": "Ce citește? — o carte: complement direct, în acuzativ."
+  },
+  {
+   "id": "ro-en8-r-g05",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „I-am dat bunicului cutia.”, cuvântul „bunicului” are funcția sintactică de:",
+   "choices": [
+    "complement indirect",
+    "atribut",
+    "subiect",
+    "complement circumstanțial"
+   ],
+   "correct": 0,
+   "explanation": "Cui i-am dat? — bunicului: complement indirect, în dativ."
+  },
+  {
+   "id": "ro-en8-r-g06",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Ne-am întâlnit în parc.”, grupul „în parc” este:",
+   "choices": [
+    "complement circumstanțial de loc",
+    "complement direct",
+    "atribut",
+    "subiect"
+   ],
+   "correct": 0,
+   "explanation": "Unde ne-am întâlnit? — în parc."
+  },
+  {
+   "id": "ro-en8-r-g07",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Forma verbală „citisem” este la timpul:",
+   "choices": [
+    "mai-mult-ca-perfect",
+    "perfect compus",
+    "imperfect",
+    "perfect simplu"
+   ],
+   "correct": 0,
+   "explanation": "Sufixul -se- și acțiunea încheiată înaintea alteia din trecut indică mai-mult-ca-perfectul."
+  },
+  {
+   "id": "ro-en8-r-g08",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Forma verbală „vom pleca” este la:",
+   "choices": [
+    "viitor",
+    "prezent",
+    "perfect compus",
+    "imperfect"
+   ],
+   "correct": 0,
+   "explanation": "Auxiliarul „vom” + infinitiv formează viitorul."
+  },
+  {
+   "id": "ro-en8-r-g09",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Forma verbală „să citești” este la modul:",
+   "choices": [
+    "conjunctiv",
+    "indicativ",
+    "imperativ",
+    "condițional-optativ"
+   ],
+   "correct": 0,
+   "explanation": "Marca „să” indică modul conjunctiv."
+  },
+  {
+   "id": "ro-en8-r-g10",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Forma verbală „aș merge” este la modul:",
+   "choices": [
+    "condițional-optativ",
+    "conjunctiv",
+    "indicativ",
+    "infinitiv"
+   ],
+   "correct": 0,
+   "explanation": "Auxiliarul „aș” + infinitiv formează condiționalul-optativ."
+  },
+  {
+   "id": "ro-en8-r-g11",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Câte propoziții conține fraza „Când a apus soarele, am aprins lampa și am citit.”?",
+   "choices": [
+    "trei",
+    "două",
+    "patru",
+    "una"
+   ],
+   "correct": 0,
+   "explanation": "Fraza are trei predicate: „a apus”, „am aprins”, „am citit”."
+  },
+  {
+   "id": "ro-en8-r-g12",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În fraza „Știu că vei reuși.”, propoziția subordonată este:",
+   "choices": [
+    "completivă directă",
+    "atributivă",
+    "subiectivă",
+    "circumstanțială de timp"
+   ],
+   "correct": 0,
+   "explanation": "Ce știu? — că vei reuși: răspunde la întrebarea complementului direct."
+  },
+  {
+   "id": "ro-en8-r-g13",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În fraza „Casa unde am copilărit este albă.”, propoziția subordonată este:",
+   "choices": [
+    "atributivă",
+    "circumstanțială de loc",
+    "completivă directă",
+    "predicativă"
+   ],
+   "correct": 0,
+   "explanation": "Determină substantivul „casa” (care casă?): atributivă."
+  },
+  {
+   "id": "ro-en8-r-g14",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În fraza „Plecăm când se termină ora.”, propoziția subordonată este:",
+   "choices": [
+    "circumstanțială de timp",
+    "atributivă",
+    "completivă indirectă",
+    "subiectivă"
+   ],
+   "correct": 0,
+   "explanation": "Când plecăm? — când se termină ora."
+  },
+  {
+   "id": "ro-en8-r-g15",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Propozițiile din fraza „A venit acasă și a mâncat.” sunt în raport de:",
+   "choices": [
+    "coordonare copulativă",
+    "subordonare",
+    "coordonare adversativă",
+    "coordonare disjunctivă"
+   ],
+   "correct": 0,
+   "explanation": "Conjuncția „și” leagă două propoziții independente, adăugând o acțiune."
+  },
+  {
+   "id": "ro-en8-r-g16",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Propozițiile din fraza „Am învățat, deci am promovat.” sunt în raport de:",
+   "choices": [
+    "coordonare conclusivă",
+    "coordonare adversativă",
+    "subordonare cauzală",
+    "coordonare disjunctivă"
+   ],
+   "correct": 0,
+   "explanation": "„Deci” introduce o concluzie."
+  },
+  {
+   "id": "ro-en8-r-g17",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Mi-a spus un secret.”, cuvântul „mi” este:",
+   "choices": [
+    "pronume personal în cazul dativ",
+    "pronume posesiv",
+    "pronume reflexiv în acuzativ",
+    "adjectiv pronominal"
+   ],
+   "correct": 0,
+   "explanation": "„Mi” = mie (cui a spus?): pronume personal, persoana I, dativ."
+  },
+  {
+   "id": "ro-en8-r-g18",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Caietul este al meu.”, grupul „al meu” este:",
+   "choices": [
+    "pronume posesiv",
+    "adjectiv posesiv",
+    "pronume personal",
+    "numeral ordinal"
+   ],
+   "correct": 0,
+   "explanation": "Înlocuiește substantivul („caietul meu”) și stă singur: pronume posesiv."
+  },
+  {
+   "id": "ro-en8-r-g19",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Primul elev a terminat lucrarea.”, cuvântul „primul” este:",
+   "choices": [
+    "numeral ordinal",
+    "numeral cardinal",
+    "adjectiv",
+    "adverb"
+   ],
+   "correct": 0,
+   "explanation": "Arată ordinea: numeral ordinal."
+  },
+  {
+   "id": "ro-en8-r-g20",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Cerul este senin.”, grupul „este senin” este:",
+   "choices": [
+    "predicat nominal",
+    "predicat verbal",
+    "atribut",
+    "complement direct"
+   ],
+   "correct": 0,
+   "explanation": "Verbul copulativ „a fi” + numele predicativ „senin” formează predicatul nominal."
+  },
+  {
+   "id": "ro-en8-r-g21",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În enunțul „Am plecat spre casă.”, cuvântul „spre” este:",
+   "choices": [
+    "prepoziție",
+    "conjuncție",
+    "adverb",
+    "interjecție"
+   ],
+   "correct": 0,
+   "explanation": "Leagă verbul de substantivul „casă”, arătând direcția."
+  },
+  {
+   "id": "ro-en8-r-g22",
+   "type": "single",
+   "chapter": "grammar",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "În fraza „Știu că vei reuși.”, cuvântul „că” este:",
+   "choices": [
+    "conjuncție subordonatoare",
+    "prepoziție",
+    "pronume relativ",
+    "adverb"
+   ],
+   "correct": 0,
+   "explanation": "Introduce o propoziție subordonată completivă directă."
+  },
+  {
+   "id": "ro-en8-r-v01",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Sinonimul potrivit pentru „a tresărit” în „ceasul a tresărit” este:",
+   "choices": [
+    "a avut o mișcare bruscă",
+    "a adormit",
+    "a strigat",
+    "a dispărut"
+   ],
+   "correct": 0,
+   "explanation": "„A tresări” înseamnă a face o mișcare scurtă, neașteptată."
+  },
+  {
+   "id": "ro-en8-r-v02",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Antonimul cuvântului „rar” este:",
+   "choices": [
+    "des",
+    "încet",
+    "sigur",
+    "mic"
+   ],
+   "correct": 0,
+   "explanation": "Rar ↔ des (frecvență)."
+  },
+  {
+   "id": "ro-en8-r-v03",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Alege varianta scrisă corect (s-a / sa):",
+   "choices": [
+    "El s-a dus la bibliotecă.",
+    "El sa dus la bibliotecă.",
+    "El s-au dus la bibliotecă.",
+    "El s a dus la bibliotecă."
+   ],
+   "correct": 0,
+   "explanation": "„S-a” = pronume reflexiv „se” + auxiliarul „a”; „sa” este adjectiv posesiv („casa sa”)."
+  },
+  {
+   "id": "ro-en8-r-v04",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Alege varianta scrisă corect (i-a / ia):",
+   "choices": [
+    "Mama i-a dat o carte.",
+    "Mama ia dat o carte.",
+    "Mama i-au dat o carte.",
+    "Mama ia-dat o carte."
+   ],
+   "correct": 0,
+   "explanation": "„I-a” = pronumele „i” (lui) + auxiliarul „a”; „ia” este verbul „a lua”."
+  },
+  {
+   "id": "ro-en8-r-v05",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Alege varianta scrisă corect (ne-am / neam):",
+   "choices": [
+    "Ne-am întâlnit ieri.",
+    "Neam întâlnit ieri.",
+    "Ne am întâlnit ieri.",
+    "Ne-amîntâlnit ieri."
+   ],
+   "correct": 0,
+   "explanation": "Pronumele „ne” + auxiliarul „am” se scriu cu cratimă; „neam” este substantiv."
+  },
+  {
+   "id": "ro-en8-r-v06",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul format prin derivare este:",
+   "choices": [
+    "neatent",
+    "floarea-soarelui",
+    "bunăvoință",
+    "untdelemn"
+   ],
+   "correct": 0,
+   "explanation": "„Neatent” = prefixul ne- + „atent”; celelalte sunt compuse."
+  },
+  {
+   "id": "ro-en8-r-v07",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul format prin compunere este:",
+   "choices": [
+    "bunăvoință",
+    "frumusețe",
+    "copilăresc",
+    "reciti"
+   ],
+   "correct": 0,
+   "explanation": "„Bunăvoință” = „bună” + „voință”; celelalte sunt derivate."
+  },
+  {
+   "id": "ro-en8-r-v08",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul „aur” are sens figurat în enunțul:",
+   "choices": [
+    "Are o inimă de aur.",
+    "Inelul este de aur.",
+    "Aurul este un metal prețios.",
+    "A cumpărat un lănțișor de aur."
+   ],
+   "correct": 0,
+   "explanation": "„Inimă de aur” = om foarte bun; sensul nu mai este cel de metal."
+  },
+  {
+   "id": "ro-en8-r-v09",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Completează corect: „Bătrânul a ... amintiri din copilărie.”",
+   "choices": [
+    "evocat",
+    "invocat",
+    "revocat",
+    "provocat"
+   ],
+   "correct": 0,
+   "explanation": "„A evoca” = a readuce în memorie; „a invoca” = a aduce ca argument sau a chema. Sunt paronime."
+  },
+  {
+   "id": "ro-en8-r-v10",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul „lac” din „Lacul e adânc.” și din „Am dat cu lac pe masă.” formează:",
+   "choices": [
+    "omonime",
+    "sinonime",
+    "antonime",
+    "paronime"
+   ],
+   "correct": 0,
+   "explanation": "Aceeași formă, sensuri fără legătură: omonime."
+  },
+  {
+   "id": "ro-en8-r-v11",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Pluralul corect al substantivului „muzeu” este:",
+   "choices": [
+    "muzee",
+    "muzeuri",
+    "muzei",
+    "muzeie"
+   ],
+   "correct": 0,
+   "explanation": "Forma literară este „muzee”."
+  },
+  {
+   "id": "ro-en8-r-v12",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Completează corect: „... clasei au câștigat concursul.”",
+   "choices": [
+    "Copiii",
+    "Copii",
+    "Copiiii",
+    "Copi"
+   ],
+   "correct": 0,
+   "explanation": "Forma articulată hotărât de plural are trei i: copiii."
+  },
+  {
+   "id": "ro-en8-r-v13",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Care serie aparține câmpului lexical al școlii?",
+   "choices": [
+    "catalog, bancă, tablă, manual",
+    "râu, munte, deal, câmpie",
+    "pâine, lapte, ouă, brânză",
+    "tren, avion, autobuz, tramvai"
+   ],
+   "correct": 0,
+   "explanation": "Toate cuvintele denumesc realități legate de școală."
+  },
+  {
+   "id": "ro-en8-r-v14",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Expresia „a-și pune pofta în cui” înseamnă:",
+   "choices": [
+    "a renunța la o dorință",
+    "a mânca mult",
+    "a repara ceva",
+    "a se grăbi"
+   ],
+   "correct": 0,
+   "explanation": "Expresia populară arată renunțarea la ceva dorit."
+  },
+  {
+   "id": "ro-en8-r-v15",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cuvântul care conține un diftong este:",
+   "choices": [
+    "seară",
+    "idee",
+    "poezie",
+    "alee"
+   ],
+   "correct": 0,
+   "explanation": "În „sea-ră”, „ea” se pronunță într-o singură silabă: diftong. Celelalte au hiat."
+  },
+  {
+   "id": "ro-en8-r-v16",
+   "type": "single",
+   "chapter": "vocabulary",
+   "part": "I",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Despărțirea corectă în silabe este:",
+   "choices": [
+    "fe-reas-tră",
+    "fer-eas-tră",
+    "fe-rea-stră",
+    "fe-re-as-tră"
+   ],
+   "correct": 0,
+   "explanation": "Între vocale cu trei consoane (s-t-r), prima trece la silaba dinainte: fe-reas-tră."
+  },
+  {
+   "id": "ro-en8-r-r01",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Un rezumat corect se redactează:",
+   "choices": [
+    "la persoana a III-a, fără dialog și fără opinii personale",
+    "la persoana I, cu impresii personale",
+    "în versuri",
+    "numai prin citate din text"
+   ],
+   "correct": 0,
+   "explanation": "Rezumatul reia obiectiv întâmplările, la persoana a III-a, fără dialog, citate sau păreri."
+  },
+  {
+   "id": "ro-en8-r-r02",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Într-un text argumentativ, conectorul potrivit pentru a introduce concluzia este:",
+   "choices": [
+    "așadar",
+    "de exemplu",
+    "în primul rând",
+    "pe de altă parte"
+   ],
+   "correct": 0,
+   "explanation": "„Așadar”, „prin urmare”, „în concluzie” introduc concluzia; „de exemplu” introduce un exemplu."
+  },
+  {
+   "id": "ro-en8-r-r03",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Care element NU face parte dintr-o caracterizare de personaj?",
+   "choices": [
+    "prezentarea opiniei despre o afirmație generală",
+    "statutul personajului",
+    "trăsăturile ilustrate prin secvențe",
+    "mijloacele de caracterizare directă și indirectă"
+   ],
+   "correct": 0,
+   "explanation": "Opinia despre o afirmație generală aparține textului argumentativ."
+  },
+  {
+   "id": "ro-en8-r-r04",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Caracterizarea indirectă a unui personaj reiese din:",
+   "choices": [
+    "faptele, vorbele, gesturile și relațiile lui",
+    "ce afirmă direct naratorul despre el",
+    "titlul textului",
+    "numărul de paragrafe"
+   ],
+   "correct": 0,
+   "explanation": "Caracterizarea directă = ce spun naratorul, alte personaje sau personajul despre sine; indirectă = ce deducem din fapte, vorbe, gesturi."
+  },
+  {
+   "id": "ro-en8-r-r05",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Într-o compunere, ideile se grupează în:",
+   "choices": [
+    "paragrafe, marcate prin alineat",
+    "strofe",
+    "replici",
+    "note de subsol"
+   ],
+   "correct": 0,
+   "explanation": "Fiecare idee nouă începe cu alineat; structura este introducere – cuprins – încheiere."
+  },
+  {
+   "id": "ro-en8-r-r06",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Într-o compunere de asociere a două texte, după ce precizezi criteriul, trebuie:",
+   "choices": [
+    "să prezinți câte o idee din fiecare text, susținută prin citat, apoi o asemănare și o deosebire",
+    "să rezumi doar primul text",
+    "să copiezi integral ambele texte",
+    "să scrii o poezie"
+   ],
+   "correct": 0,
+   "explanation": "Asocierea textelor cere criteriu, argumente din ambele texte, asemănare, deosebire și concluzie."
+  },
+  {
+   "id": "ro-en8-r-r07",
+   "type": "single",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Un exemplu bun într-un text argumentativ este:",
+   "choices": [
+    "o situație concretă din lectură sau din experiența proprie care susține argumentul",
+    "repetarea opiniei",
+    "o întrebare fără răspuns",
+    "un titlu"
+   ],
+   "correct": 0,
+   "explanation": "Exemplul concretizează argumentul și îl face credibil."
+  },
+  {
+   "id": "ro-en8-r-w01",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează o compunere narativă de minimum 150 de cuvinte, în care să relatezi o întâmplare reală sau imaginară petrecută într-o zi de vacanță, care te-a ajutat să descoperi ceva nou despre tine.",
+   "barem": [
+    {
+     "text": "Respectarea temei și a perspectivei narative alese",
+     "points": 4
+    },
+    {
+     "text": "Prezentarea momentelor subiectului (situație inițială, conflict, desfășurare, punct culminant, final)",
+     "points": 6
+    },
+    {
+     "text": "Cel puțin un personaj caracterizat prin fapte și vorbe",
+     "points": 4
+    },
+    {
+     "text": "Folosirea narațiunii și a dialogului sau a descrierii",
+     "points": 4
+    },
+    {
+     "text": "Titlu adecvat conținutului",
+     "points": 2
+    },
+    {
+     "text": "Structura textului: introducere, cuprins, încheiere, paragrafe",
+     "points": 3
+    },
+    {
+     "text": "Vocabular adecvat și variat",
+     "points": 2
+    },
+    {
+     "text": "Ortografie corectă",
+     "points": 2
+    },
+    {
+     "text": "Punctuație corectă",
+     "points": 2
+    },
+    {
+     "text": "Așezare în pagină, lizibilitate, minimum 150 de cuvinte",
+     "points": 1
+    }
+   ],
+   "explanation": "Model de plan: 1. Introducere — când și unde. 2. Cuprins — întâmplarea în ordinea momentelor subiectului, cu un dialog scurt. 3. Încheiere — ce ai descoperit despre tine. Verifică numărul de cuvinte."
+  },
+  {
+   "id": "ro-en8-r-w02",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează o compunere de minimum 150 de cuvinte, în care să prezinți trăsăturile unui personaj dintr-un text narativ studiat sau ale bunicului din textul „Ceasul bunicului”.",
+   "barem": [
+    {
+     "text": "Numirea personajului și a textului",
+     "points": 2
+    },
+    {
+     "text": "Statutul personajului (social, familial, psihologic)",
+     "points": 3
+    },
+    {
+     "text": "Prezentarea a două trăsături morale",
+     "points": 6
+    },
+    {
+     "text": "Ilustrarea fiecărei trăsături prin câte o secvență sau întâmplare",
+     "points": 8
+    },
+    {
+     "text": "Precizarea mijloacelor de caracterizare (directă și indirectă)",
+     "points": 4
+    },
+    {
+     "text": "Structura textului: introducere, cuprins, încheiere, paragrafe",
+     "points": 3
+    },
+    {
+     "text": "Ortografie corectă",
+     "points": 2
+    },
+    {
+     "text": "Punctuație corectă",
+     "points": 2
+    }
+   ],
+   "explanation": "Șablon de caracterizare: statut → trăsătura 1 + secvență → trăsătura 2 + secvență → mijloace de caracterizare (directă: ce spune naratorul; indirectă: fapte, vorbe, gesturi) → concluzie.",
+   "ref": "p1"
+  },
+  {
+   "id": "ro-en8-r-w03",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează un text argumentativ de minimum 150 de cuvinte, în care să îți susții opinia față de afirmația: „Lectura ne face mai buni.”",
+   "barem": [
+    {
+     "text": "Formularea clară a opiniei (ipoteza)",
+     "points": 3
+    },
+    {
+     "text": "Primul argument",
+     "points": 5
+    },
+    {
+     "text": "Exemplu care susține primul argument",
+     "points": 4
+    },
+    {
+     "text": "Al doilea argument",
+     "points": 5
+    },
+    {
+     "text": "Exemplu care susține al doilea argument",
+     "points": 4
+    },
+    {
+     "text": "Conectori argumentativi (în primul rând, de exemplu, prin urmare, așadar)",
+     "points": 3
+    },
+    {
+     "text": "Concluzie care reia opinia",
+     "points": 2
+    },
+    {
+     "text": "Ortografie și punctuație corecte",
+     "points": 4
+    }
+   ],
+   "explanation": "Șablon argumentativ: Opinie („Consider că…”) → Argument 1 („În primul rând…”) + exemplu → Argument 2 („În al doilea rând…”) + exemplu → Concluzie („Așadar…”)."
+  },
+  {
+   "id": "ro-en8-r-w04",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 1,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Rezumă, în 80–120 de cuvinte, textul „Ceasul bunicului”.",
+   "barem": [
+    {
+     "text": "Ceasul din camera bunicului nu mai funcționa",
+     "points": 3
+    },
+    {
+     "text": "Bunicul și Andrei încep reparația",
+     "points": 4
+    },
+    {
+     "text": "Rotița cea mai mică se pierde și este căutată",
+     "points": 4
+    },
+    {
+     "text": "Rotița este găsită",
+     "points": 3
+    },
+    {
+     "text": "Ceasul pornește; semnificația finalului",
+     "points": 4
+    },
+    {
+     "text": "Persoana a III-a, fără dialog și fără citate",
+     "points": 4
+    },
+    {
+     "text": "Succesiune logică și conectori (apoi, după aceea, în final)",
+     "points": 4
+    },
+    {
+     "text": "Limbă, ortografie și punctuație corecte",
+     "points": 4
+    }
+   ],
+   "explanation": "Rezumatul păstrează ordinea întâmplărilor, la persoana a III-a, timpul prezent sau trecut, fără dialog, figuri de stil sau păreri personale.",
+   "ref": "p1"
+  },
+  {
+   "id": "ro-en8-r-w05",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează o descriere de minimum 150 de cuvinte a unui loc care are o semnificație specială pentru tine.",
+   "barem": [
+    {
+     "text": "Titlu și temă respectate",
+     "points": 2
+    },
+    {
+     "text": "Tabloul de ansamblu",
+     "points": 4
+    },
+    {
+     "text": "Cel puțin trei detalii semnificative",
+     "points": 6
+    },
+    {
+     "text": "Cel puțin două figuri de stil (epitet, comparație, personificare)",
+     "points": 4
+    },
+    {
+     "text": "Exprimarea impresiilor și a sentimentelor",
+     "points": 4
+    },
+    {
+     "text": "Structura textului: introducere, cuprins, încheiere",
+     "points": 3
+    },
+    {
+     "text": "Vocabular expresiv",
+     "points": 2
+    },
+    {
+     "text": "Ortografie corectă",
+     "points": 3
+    },
+    {
+     "text": "Punctuație corectă",
+     "points": 2
+    }
+   ],
+   "explanation": "Descrierea merge de la general la particular: tablou de ansamblu → detalii (culori, sunete, mirosuri) → impresia personală."
+  },
+  {
+   "id": "ro-en8-r-w06",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează un text de minimum 150 de cuvinte, în care să compari textul „Ceasul bunicului” cu poezia „Seară la fereastră”, din perspectiva relației dintre om și timp.",
+   "barem": [
+    {
+     "text": "Precizarea elementului de comparat (relația om–timp)",
+     "points": 3
+    },
+    {
+     "text": "Ideea din primul text, susținută cu o secvență",
+     "points": 5
+    },
+    {
+     "text": "Ideea din al doilea text, susținută cu o secvență",
+     "points": 5
+    },
+    {
+     "text": "O asemănare argumentată",
+     "points": 5
+    },
+    {
+     "text": "O deosebire argumentată",
+     "points": 5
+    },
+    {
+     "text": "Structură și conectori de comparație (la fel ca, spre deosebire de)",
+     "points": 3
+    },
+    {
+     "text": "Ortografie și punctuație corecte",
+     "points": 4
+    }
+   ],
+   "explanation": "Asocierea textelor: numești criteriul → ce spune textul 1 (cu citat) → ce spune textul 2 (cu citat) → asemănare → deosebire → concluzie.",
+   "ref": "p1"
+  },
+  {
+   "id": "ro-en8-r-w07",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Redactează un text de opinie de minimum 150 de cuvinte despre instalarea stupilor pe clădirile din orașe, valorificând informațiile din textul „Albinele și orașul”.",
+   "barem": [
+    {
+     "text": "Opinia formulată clar",
+     "points": 3
+    },
+    {
+     "text": "Primul argument, sprijinit pe o informație din text",
+     "points": 6
+    },
+    {
+     "text": "Al doilea argument, sprijinit pe o informație din text",
+     "points": 6
+    },
+    {
+     "text": "Exemplu din experiența proprie sau din cultura generală",
+     "points": 4
+    },
+    {
+     "text": "Conectori argumentativi",
+     "points": 3
+    },
+    {
+     "text": "Concluzie",
+     "points": 2
+    },
+    {
+     "text": "Structură, ortografie și punctuație",
+     "points": 6
+    }
+   ],
+   "explanation": "Folosește informații exacte din text (hrană variată, rol educativ, risc de concurență) și citează-le corect.",
+   "ref": "p3"
+  },
+  {
+   "id": "ro-en8-r-w08",
+   "type": "open",
+   "chapter": "writing",
+   "part": "II",
+   "difficulty": 2,
+   "time": 2400,
+   "points": 30,
+   "prompt": "Imaginează-ți o continuare de minimum 150 de cuvinte a textului „Ceasul bunicului”, în care, după câțiva ani, ceasul se oprește din nou.",
+   "barem": [
+    {
+     "text": "Continuitate cu textul-suport (personaje, atmosferă)",
+     "points": 4
+    },
+    {
+     "text": "Momentele subiectului",
+     "points": 6
+    },
+    {
+     "text": "Personaje caracterizate prin fapte și vorbe",
+     "points": 4
+    },
+    {
+     "text": "Narațiune îmbinată cu dialog sau descriere",
+     "points": 4
+    },
+    {
+     "text": "Titlu adecvat",
+     "points": 2
+    },
+    {
+     "text": "Structura textului: introducere, cuprins, încheiere, paragrafe",
+     "points": 3
+    },
+    {
+     "text": "Vocabular adecvat și variat",
+     "points": 2
+    },
+    {
+     "text": "Ortografie corectă",
+     "points": 2
+    },
+    {
+     "text": "Punctuație corectă",
+     "points": 2
+    },
+    {
+     "text": "Așezare în pagină, lizibilitate, minimum 150 de cuvinte",
+     "points": 1
+    }
+   ],
+   "explanation": "Păstrează personajele (Andrei, bunicul) și tonul textului; finalul poate relua simbolul timpului.",
+   "ref": "p1"
+  },
+  {
+   "id": "ro-en8-r-m01",
+   "type": "match",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază figura de stil cu exemplul potrivit.",
+   "pairs": [
+    [
+     "Comparație",
+     "„alb ca zăpada”"
+    ],
+    [
+     "Personificare",
+     "„vântul plânge la fereastră”"
+    ],
+    [
+     "Epitet",
+     "„liniște adâncă”"
+    ],
+    [
+     "Enumerație",
+     "„mere, pere, prune, nuci”"
+    ],
+    [
+     "Repetiție",
+     "„departe, departe”"
+    ]
+   ],
+   "explanation": "Comparația are „ca”; personificarea dă însușiri omenești; epitetul este o determinare expresivă."
+  },
+  {
+   "id": "ro-en8-r-m02",
+   "type": "match",
+   "chapter": "grammar",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază partea de vorbire cu exemplul.",
+   "pairs": [
+    [
+     "Substantiv",
+     "pădure"
+    ],
+    [
+     "Verb",
+     "aleargă"
+    ],
+    [
+     "Adjectiv",
+     "verde"
+    ],
+    [
+     "Adverb",
+     "repede"
+    ],
+    [
+     "Prepoziție",
+     "lângă"
+    ]
+   ],
+   "explanation": "Părțile de vorbire flexibile (substantiv, verb, adjectiv) își schimbă forma; adverbul și prepoziția nu."
+  },
+  {
+   "id": "ro-en8-r-m03",
+   "type": "match",
+   "chapter": "grammar",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază tipul de propoziție subordonată cu exemplul.",
+   "pairs": [
+    [
+     "Subiectivă",
+     "„Cine se scoală de dimineață departe ajunge.”"
+    ],
+    [
+     "Atributivă",
+     "„Cartea pe care am citit-o e veche.”"
+    ],
+    [
+     "Completivă directă",
+     "„Știu ce ai făcut.”"
+    ],
+    [
+     "Circumstanțială de loc",
+     "„Merg unde mă chemi.”"
+    ],
+    [
+     "Circumstanțială de cauză",
+     "„N-a venit fiindcă a plouat.”"
+    ]
+   ],
+   "explanation": "Pune întrebarea de la regentă: cine? (subiect), care? (atribut), ce? (CD), unde? (loc), de ce? (cauză)."
+  },
+  {
+   "id": "ro-en8-r-m04",
+   "type": "match",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază noțiunea de teorie literară cu definiția.",
+   "pairs": [
+    [
+     "Tema",
+     "subiectul general al textului"
+    ],
+    [
+     "Motivul literar",
+     "imagine sau idee care se repetă"
+    ],
+    [
+     "Eul liric",
+     "vocea care își exprimă sentimentele în poezie"
+    ],
+    [
+     "Naratorul",
+     "vocea care povestește întâmplările"
+    ],
+    [
+     "Personajul",
+     "persoana sau ființa care participă la acțiune"
+    ]
+   ],
+   "explanation": "Noțiuni de bază pentru Subiectul I."
+  },
+  {
+   "id": "ro-en8-r-o01",
+   "type": "order",
+   "chapter": "writing",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ordonează etapele redactării unui rezumat.",
+   "sequence": [
+    "Citești textul integral",
+    "Identifici momentele subiectului",
+    "Formulezi ideile principale",
+    "Redactezi la persoana a III-a, fără dialog",
+    "Verifici ordinea, ortografia și numărul de cuvinte"
+   ],
+   "explanation": "Rezumatul se construiește din ideile principale, în ordinea textului."
+  },
+  {
+   "id": "ro-en8-r-o02",
+   "type": "order",
+   "chapter": "reading",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ordonează momentele subiectului.",
+   "sequence": [
+    "Expozițiunea",
+    "Intriga",
+    "Desfășurarea acțiunii",
+    "Punctul culminant",
+    "Deznodământul"
+   ],
+   "explanation": "Ordinea clasică a momentelor subiectului în textul narativ."
+  }
+ ],
+ "version": "758be1a0f1d3ee735fbd83db627c8c3dcd18ae49c151faee9d8e9bbf42f35f74"
+}

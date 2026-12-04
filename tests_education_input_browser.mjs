@@ -107,7 +107,7 @@ try{
   assert.equal(await page.locator('[data-ink-open],[data-education-ink]').count(),0);
   assert.equal(await page.locator('.science-symbol-toggle').count(),1);
  }
- await page.evaluate(()=>window.__eduTest.exams());await page.locator('#examProblemText + .edu-input-tools').waitFor();await page.locator('#examAnswerText + .edu-input-tools').waitFor();
+ await page.evaluate(()=>window.__eduTest.exams());await page.locator('.exam-hub-card[data-view="ai"]').click();await page.locator('#examProblemText + .edu-input-tools').waitFor();await page.locator('#examAnswerText + .edu-input-tools').waitFor();
  await page.evaluate(()=>window.__eduTest.genericComputing());await page.locator('#computingInput + .edu-input-tools').waitFor({state:'attached'});
  await page.evaluate(()=>window.__eduTest.foreignPlacement());
  const foreign=page.locator('dialog[open]').last();await foreign.locator('textarea + .edu-input-tools').waitFor();await foreign.getByRole('button',{name:'← Revenire',exact:true}).click();

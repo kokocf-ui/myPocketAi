@@ -214,6 +214,8 @@ jobs:
           node tests_computing_curriculum.mjs
           node tests_computing_full_theory.mjs
           node tests_exam_curriculum_europe.mjs
+          node scripts/build_exam_banks.mjs --check
+          node tests_exam_engine.mjs
       - name: UI checks 56-60
         run: |
           node tests_practical_courses.mjs

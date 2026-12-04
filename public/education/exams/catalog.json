@@ -1,0 +1,24 @@
+{
+ "schema": "mypocket-exam-catalog/v1",
+ "banks": [
+  {
+   "country": "RO",
+   "exam": "en8",
+   "subject": "math",
+   "file": "RO/en8-math.json",
+   "version": "20067e22283e2b87e50d5a0162e1d0f2272a859a65f2be6a3494fa04656daddc",
+   "items": 108,
+   "title": "Evaluarea Națională clasa a VIII-a — Matematică"
+  },
+  {
+   "country": "RO",
+   "exam": "en8",
+   "subject": "romanian",
+   "file": "RO/en8-romanian.json",
+   "version": "758be1a0f1d3ee735fbd83db627c8c3dcd18ae49c151faee9d8e9bbf42f35f74",
+   "items": 83,
+   "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
+  }
+ ],
+ "version": "b2a8c72f2170127e0e2436288e24d6831be3ec9004059f775e95438d24080698"
+}

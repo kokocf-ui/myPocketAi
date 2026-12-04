@@ -1,0 +1,135 @@
+// Real mobile Chromium acceptance for the exam hub (EN VIII pilot):
+// plan cards → diagnostic → recapitulare → antrenament → simulare → greșeli.
+// Run against the production dry-run bundle with POCKET_BUNDLE=./.bundle-check/index.check.mjs.
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {readFile,mkdir} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import path from 'node:path';
+import {chromium} from 'playwright-core';
+const {default:frontend}=await import(process.env.POCKET_BUNDLE?pathToFileURL(path.resolve(process.env.POCKET_BUNDLE)).href:'./index.js');
+let html=await(await frontend.fetch(new Request('https://pocket.test/'))).text();
+const hook=String.raw`
+window.__examTest={
+ open(exam,subject,grade){state.language='ro';educationCountrySelection.code='RO';educationCountrySelection.label='România';state.currentModule='learning';showView('module');pocketRevealMainApp();$('view-module').classList.add('learning-active');
+  document.querySelectorAll('dialog[open]').forEach(d=>d.close());Object.assign(examJourney,{country:'RO',exam,subject,grade,topic:null,track:'',practiceVersion:0,view:'hub'});examOpen('workspace')},
+ async session(file,id){const bank=await (await fetch('/education/exams/'+file)).json();const item=bank.items.find(x=>x.id===id);
+  return examHubSession({country:['RO','România'],subject:{id:bank.subject,ro:'Test',en:'Test'},sections:[[item.chapter,'Capitol']],bank,key:'test'},'training',[item])}
+};
+`;
+assert.ok(html.includes('function examOpen(stage){'));
+html=html.replace('function examOpen(stage){',hook+'\nfunction examOpen(stage){');
+const apiCalls=[];
+const server=createServer(async(req,res)=>{
+ if(req.url.startsWith('/education/')){
+  try{const file=path.resolve('public','.'+req.url.split('?')[0]);assert.ok(file.startsWith(path.resolve('public')+path.sep));res.setHeader('Content-Type','application/json');res.end(await readFile(file))}catch{res.writeHead(404);res.end()}
+ }else{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html)}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const shots=process.env.EXAM_SHOTS||'';if(shots)await mkdir(shots,{recursive:true});
+let browser;
+try{
+ let executablePath=process.env.CHROMIUM_PATH;let args=['--no-sandbox'];
+ if(!executablePath){const {default:c}=await import('@sparticuz/chromium');executablePath=await c.executablePath();args=c.args}
+ browser=await chromium.launch({executablePath,args,headless:true});
+ const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('BROWSER',e.message)});
+ page.on('dialog',d=>d.accept());
+ await page.route('**/*',async route=>{
+  const req=route.request();
+  if(req.method()==='POST'){let data={};try{data=req.postDataJSON()}catch{}if(data.module){apiCalls.push(data);return route.fulfill({contentType:'application/json',body:JSON.stringify({status:'success',reply:'Punctul 1: acordat. Punctul 2: neacordat. Punctaj estimat 3 din 5.'})})}}
+  if(!req.url().startsWith('http://127.0.0.1:'))return route.abort();
+  return route.continue();
+ });
+ await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ const shot=async name=>{if(shots)await page.screenshot({path:path.join(shots,name+'.png')})};
+
+ // 1. Plan: six cards in two columns, no horizontal overflow, AI tools not on the main screen.
+ await page.evaluate(()=>window.__examTest.open('en8','math','8'));
+ await page.locator('.exam-hub-card').first().waitFor();
+ assert.equal(await page.locator('.exam-hub-card').count(),6);
+ assert.deepEqual(await page.locator('.exam-hub-card b').allTextContents(),['Diagnostic','Recapitulare','Antrenament','Simulare','Greșeli și progres','Asistent AI']);
+ assert.equal(await page.locator('#examAnswerText').count(),0);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'No horizontal overflow on the plan');
+ await shot('01-plan');
+
+ // 2. Diagnostic → priority list → revision of the weakest chapter.
+ await page.locator('.exam-hub-card[data-view="diagnostic"]').click();
+ await page.getByRole('button',{name:'▶ Începe diagnosticul'}).click();
+ const session=page.locator('dialog.exam-session-dialog[open]');await session.locator('.exam-question').waitFor();
+ const diagCount=await session.locator('.exam-chip').count();assert.ok(diagCount>=8&&diagCount<=12,'about two items per chapter: '+diagCount);
+ assert.equal(await session.getByRole('button',{name:'Verifică',exact:true}).count(),0,'Diagnostic hides answers until the end');
+ await session.locator('.exam-question input[type=radio]').first().check().catch(()=>{});
+ await session.locator('.exam-chip').last().click();await session.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+ await session.getByText('Lista ta de priorități').waitFor();await shot('02-diagnostic-report');
+ await session.getByRole('button',{name:/Începe recapitularea cu:/}).click();
+ await page.getByText('Mini-lecție · ~5 minute').waitFor();
+ assert.ok(await page.locator('.exam-formula-list span').count()>=2,'Formula sheet in the micro-lesson');
+ await shot('03-recapitulare');
+
+ // 3. Quick practice with instant feedback for every item type in the chapter.
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="training"]').click();
+ await page.locator('.exam-quiz-launch').click();await session.locator('.exam-question').waitFor();
+ for(let guard=0;guard<12;guard++){
+  const q=session.locator('.exam-question');
+  if(await q.locator('input[type=radio]').count())await q.locator('input[type=radio]').first().check();
+  else if(await q.locator('.exam-numeric').count())await q.locator('.exam-numeric').fill('1');
+  else if(await q.locator('.exam-match').count()){await q.locator('.exam-match button').nth(0).click();await q.locator('.exam-match button').nth(1).click()}
+  await session.getByRole('button',{name:'Verifică',exact:true}).click();await session.locator('.exam-feedback').first().waitFor();
+  if(guard===0)await shot('04-feedback');
+  const next=session.getByRole('button',{name:'Următor →'});if(await next.count()){await next.click();continue}
+  await session.getByRole('button',{name:'✓ Vezi rezultatul'}).click();break;
+ }
+ await session.getByText(/Punctaj: \d+ \/ \d+/).first().waitFor();
+ await session.getByRole('button',{name:'Înapoi la plan'}).click();
+
+ // 4. Mock exam: official structure 6 + 6 + 6, 120-minute timer, estimated grade, barem self-assessment.
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByText('Subiectul al III-lea · 30 de puncte (rezolvări complete)').waitFor();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
+ assert.equal(await session.locator('.exam-chip').count(),18);
+ assert.match(await session.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
+ assert.equal(await session.getByRole('button',{name:'Verifică',exact:true}).count(),0,'No answers during the mock exam');
+ await shot('05-simulare');
+ await session.locator('.exam-chip').nth(13).click();assert.equal(await session.locator('.exam-open-answer').count(),1,'Subject III asks for a full written solution');
+ await session.locator('.exam-chip').last().click();await session.getByRole('button',{name:'✓ Predă lucrarea'}).click();
+ await session.getByText(/Notă estimată: 1,00/).waitFor();
+ await session.locator('.exam-barem input[type=checkbox]').first().check();
+ await session.getByText(/Notă estimată: 1,[1-9]0/).waitFor();
+ await shot('06-raport-simulare');
+ await session.locator('.exam-ai-check').first().click();await session.getByText(/Scrie sau fotografiază rezolvarea/).first().waitFor();
+ await session.locator('.exam-report-item .exam-open-answer').first().fill('a) E(x)=5');
+ const before=apiCalls.length;await session.locator('.exam-ai-check').first().click();await session.getByText('Verificare AI (orientativă)').first().waitFor();
+ assert.equal(apiCalls.length,before+1);assert.match(apiCalls.at(-1).message,/Barem:/);
+ await session.getByRole('button',{name:'Înapoi la plan'}).click();
+
+ // 5. Mistakes come back through spaced repetition; dashboard shows sessions.
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="progress"]').click();
+ await page.getByText('Tablou de progres').waitFor();
+ const reviewButton=page.getByRole('button',{name:'🔁 Repetă greșelile'});assert.equal(await reviewButton.isEnabled(),true,'Wrong answers are scheduled for review');
+ await shot('07-progres');
+ await reviewButton.click();await session.locator('.exam-question').waitFor();await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+
+ // 6. Romanian: long passages open in a bottom sheet; tap-to-match grading.
+ await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();await session.locator('.exam-question').waitFor();
+ assert.equal(await session.locator('.exam-chip').count(),13);
+ await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
+ assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
+ await sheet.getByRole('button',{name:'Închide'}).click();
+ await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+ await page.evaluate(()=>window.__examTest.session('RO/en8-romanian.json','ro-en8-r-m02'));
+ await session.locator('.exam-match').waitFor();
+ const pairs=await session.locator('.exam-match button[data-right]').count();
+ for(let i=0;i<pairs;i++){await session.locator('.exam-match button:not([data-right])').nth(i).click();await session.locator('.exam-match button[data-right="'+i+'"]').click()}
+ await shot('09-potrivire');
+ await session.getByRole('button',{name:'Verifică',exact:true}).click();await session.getByText(/✓ Corect · 5 \/ 5 p/).waitFor();
+ await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+
+ // 7. Hardware back: from a card view back to the plan, then out of the workspace.
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
+ await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
+ assert.deepEqual(errors,[],'No browser runtime errors');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match');
+}finally{await browser?.close();await new Promise(r=>server.close(r))}

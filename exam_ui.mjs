@@ -1,7 +1,8 @@
 import {EXAM_LESSON_PRACTICE_SCRIPT} from './exam_lesson_practice.mjs';
-export const EXAM_UI_SCRIPT = EXAM_LESSON_PRACTICE_SCRIPT+String.raw`
+import {EXAM_HUB_SCRIPT} from './exam_hub.mjs';
+export const EXAM_UI_SCRIPT = EXAM_LESSON_PRACTICE_SCRIPT+EXAM_HUB_SCRIPT+String.raw`
 // Exam preparation: country -> class -> examination -> subject -> preparation workspace.
-let examJourney={stage:'countries',country:null,grade:'',exam:null,subject:null,topic:null,session:2027,track:'',region:'',board:'',institution:'',programme:'',domain:null,practiceVersion:0,aiQuestions:null,aiContext:'',busy:false,serial:0,controller:null,voice:false};
+let examJourney={stage:'countries',country:null,grade:'',exam:null,subject:null,topic:null,session:2027,track:'',region:'',board:'',institution:'',programme:'',domain:null,practiceVersion:0,aiQuestions:null,aiContext:'',busy:false,serial:0,controller:null,voice:false,view:'hub',ocrTarget:null,aiPrefill:''};
 function examEl(tag,value='',cls=''){const node=document.createElement(tag);node.textContent=value;if(cls)node.className=cls;return node}
 function examBtn(label,click,cls='secondary-btn'){const b=examEl('button',label,cls);b.type='button';b.onclick=click;return b}
 function examLabel(ro,en){return typeof eduUiLabel==='function'?eduUiLabel(ro,en):learningLabel(ro,en)}
@@ -36,7 +37,8 @@ function examRomanianResources(panel,printable){
  const useWork=examBtn(examLabel('Folosește opera pentru o cerință personalizată','Use this work for a custom task'),()=>{
   if(!picker.value)return;
   const w=EXAM_ROMANIAN_WORKS[Number(picker.value)],field=$('examAnswerText');
-  if(!w||!field)return;
+  if(!w)return;
+  if(!field){examJourney.aiPrefill=w[0]+' — '+w[1]+'. '+examLabel('Cerință: rezumat și analiză tematică.','Task: summary and thematic analysis.');examHubOpenView('ai');return}
   field.value=w[0]+' — '+w[1]+'. '+examLabel('Cerință: rezumat și analiză tematică.','Task: summary and thematic analysis.');
   field.dispatchEvent(new Event('input',{bubbles:true}));
   field.scrollIntoView({behavior:'smooth',block:'center'}); // No forced keyboard: focus occurs only after user taps.
@@ -133,7 +135,9 @@ function examDictate(){
  else examStatus(examLabel('Te ascult…','Listening…'));
 }
 function examBack(){
+ const openDialog=document.querySelector('dialog.exam-sheet[open],dialog.exam-session-dialog[open]');if(openDialog){openDialog.close();return}
  examStopRequest();examStopVoice();if(state.speaking)stopSpeech();
+ if(examJourney.stage==='workspace'&&examJourney.view&&examJourney.view!=='hub'){examHubOpenView('hub');return}
  if(examJourney.stage==='grades'||examJourney.stage==='countries')return educationCountryGate('exams',()=>examOpen('grades'));
  const p={workspace:'subjects',subjects:examJourney.exam==='university'?'universityInstitutions':'exams',universityInstitutions:'universityPrograms',universityPrograms:'universityDomains',universityDomains:'grades',exams:'grades',grades:'countries',countries:null};
  if(examJourney.stage==='subjects'&&examJourney.exam==='advisory'){examOpen('grades');return}
@@ -172,8 +176,8 @@ function examList(panel,options,callback,find=true){
  panel.append(container);draw();
 }
 function examOpen(stage){
- examStopRequest();examStopVoice();examJourney.stage=stage;
- document.querySelectorAll('dialog.exam-quiz-dialog').forEach(dialog=>dialog.remove());
+ examStopRequest();examStopVoice();examJourney.stage=stage;if(stage!=='workspace')examJourney.view='hub';
+ document.querySelectorAll('dialog.exam-quiz-dialog,dialog.exam-session-dialog,dialog.exam-sheet').forEach(dialog=>dialog.remove());
  const root=$('view-module'),host=$('moduleContent');if(!root||!host)return;
  root.classList.remove('learning-choose','learning-math','learning-science','learning-languages','learning-hg','learning-literature','learning-computing','science-choice-stage');root.classList.add('learning-active','learning-exams');
  activeLearningSubject=LEARNING_SUBJECTS.find(x=>x[0]==='exams')||null;
@@ -299,7 +303,7 @@ function examOpen(stage){
  if(stage==='workspace')examWorkspace(panel);
 }
 function examReviewPhoto(text){
- const input=$('examAnswerText');if(!input)return;
+ const input=examJourney.ocrTarget?.isConnected?examJourney.ocrTarget:$('examAnswerText');if(!input)return;
  const dialog=examEl('dialog','','edu-print-dialog');dialog.append(examEl('h3',examLabel('Verifică textul recunoscut','Review recognized text')));
  const copy=examEl('textarea');copy.rows=8;copy.value=String(text||'').slice(0,12000);copy.style.cssText='width:100%;max-width:100%;box-sizing:border-box;';dialog.append(copy);
  dialog.append(examEl('p',examLabel('Înainte de folosire, corectează cifrele, diacriticele și semnele matematice.','Correct numbers, accents and math symbols before use.')));
@@ -328,35 +332,26 @@ async function examFreshPractice(country,exam,subject,sections){
 }
 function examWorkspace(panel){
  const country=examCountry(),exam=examSelected(),subject=examSelectedSubject();if(!country||!subject){examOpen('subjects');return}
+ examHubStyles();
+ const view=EXAM_HUB_VIEWS.some(v=>v[0]===examJourney.view)?examJourney.view:'hub';examJourney.view=view;
+ panel.classList.add('exam-hub-root');panel.style.paddingBottom='120px';
  const printable=examEl('article','','exam-printable');printable.style.cssText='display:none;min-width:0;max-width:100%;overflow-wrap:anywhere;';
- const headline=examEl('div','','exam-head');headline.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;';
- panel.style.paddingBottom='160px';
- headline.append(examEl('h3',examLabel(subject.ro,subject.en)));
- const freshHint=examEl('p');freshHint.style.cssText='width:100%;margin:0;font-size:.91rem;';
- const freshButton=examBtn(examLabel('＋ Simulare nouă','＋ New practice'),async()=>{if(state.speaking)stopSpeech();if(examJourney.busy)return;const local=EXAM_PRACTICE_DATA[subject.id]||[];
- if(local.length>5){examJourney.aiQuestions=null;examJourney.practiceVersion=(examJourney.practiceVersion||0)+1;examOpen('workspace');$('examPracticeAnchor')?.scrollIntoView({behavior:'smooth',block:'start'});return}
- freshButton.disabled=true;freshHint.textContent=examLabel('Se creează un set original nou…','Creating a new original set…');
- const generated=await examFreshPractice(country,exam,subject,sections);if(!freshButton.isConnected)return;
- freshButton.disabled=false;if(!generated){freshHint.textContent=examLabel('Nu s-a putut crea un set diferit. Întrebările existente rămân neschimbate; reîncearcă atunci când AI este disponibil.','A different set could not be generated. Existing questions remain unchanged; retry when AI is available.');return}
- examJourney.aiQuestions=generated;examJourney.aiContext=examJourney.country+'|'+examJourney.exam+'|'+examJourney.domain+'|'+subject.id+'|'+examJourney.topic;examJourney.practiceVersion++;
- examOpen('workspace');$('examPracticeAnchor')?.scrollIntoView({behavior:'smooth',block:'start'});
- },'secondary-btn');headline.append(freshButton,freshHint);
+ const headline=examEl('div','','exam-head');headline.style.cssText='display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;';
+ headline.append(examEl('h3',examLabel(subject.ro,subject.en)),examEl('span',[exam?examLabel(exam.ro,exam.en):examLabel('Pregătire orientativă','Advisory preparation'),examJourney.grade].filter(Boolean).join(' · '),'exam-head-meta'));
  panel.append(headline);
  const specialKey=examJourney.country+':'+(exam?.id||'advisory')+':'+subject.id;
  const spec=EXAM_ORDERED_DATA[specialKey]||null;
  const sections=spec||(EXAM_GENERAL_DATA[subject.area]||EXAM_GENERAL_DATA.humanities);
  if(!sections.some(x=>x[0]===examJourney.topic))examJourney.topic=sections[0][0];
  const key=[examJourney.country,exam?.id||'advisory',examJourney.grade,examJourney.session,subject.id,examJourney.domain||'',examJourney.topic||'',examJourney.track,examJourney.institution,examJourney.programme].join('|');
- const topicLabel=examEl('div',examLabel('Capitole de recapitulare — în ordine','Revision topics — in order'),'lit-label');
+ const topicLabel=examEl('div',examLabel('Capitol de recapitulare','Revision chapter'),'lit-label');
  const topicCurrent=sections.findIndex(x=>x[0]===examJourney.topic);
  const topicPicker=examBtn((topicCurrent+1)+'. '+sections[topicCurrent][1]+' ▾',()=>{const show=topicMenu.style.display==='none';topicMenu.style.display=show?'flex':'none';topicPicker.setAttribute('aria-expanded',String(show));if(show)topicMenu.querySelector('button')?.focus({preventScroll:true})},'secondary-btn');
- topicPicker.id='examTopicTap';topicPicker.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-height:48px;text-align:left;white-space:normal;touch-action:manipulation;margin:8px 0;';topicPicker.setAttribute('aria-expanded','false');topicPicker.setAttribute('aria-label',examLabel('Alege capitolul cu o atingere','Choose revision topic with one tap'));
+ topicPicker.id='examTopicTap';topicPicker.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-height:48px;text-align:left;white-space:normal;touch-action:manipulation;margin:6px 0;';topicPicker.setAttribute('aria-expanded','false');topicPicker.setAttribute('aria-label',examLabel('Alege capitolul cu o atingere','Choose revision topic with one tap'));
  const topicMenu=examEl('div','','exam-topic-menu');topicMenu.id='examTopicMenu';topicMenu.style.cssText='display:none;flex-direction:column;gap:6px;max-height:48dvh;overflow-y:auto;padding:8px;border:1px solid #5c96a4;border-radius:10px;margin-bottom:8px;';
+ topicMenu.append(examEl('small',examLabel('Capitole de recapitulare — în ordine','Revision topics — in order')));
  sections.forEach(([topicId,title],index)=>{const b=examBtn((index+1)+'. '+title,()=>{examJourney.topic=topicId;examJourney.practiceVersion=0;examJourney.aiQuestions=null;examOpen('workspace')},'secondary-btn');b.style.cssText='min-height:48px;text-align:left;white-space:normal;touch-action:manipulation;width:100%;';if(topicId===examJourney.topic)b.setAttribute('aria-current','true');topicMenu.append(b)});
- const focus=examEl('p',sections[topicCurrent]?.[2]||'');topicLabel.append(topicPicker,topicMenu);panel.append(topicLabel,focus);
- if(!spec)panel.append(examEl('p',examLabel('Aceasta este o ordine de recapitulare orientativă, nu o programă de examen verificată pentru această probă.','This is an advisory revision order, not a verified official exam syllabus.')));
- examLessonPractice(panel);
- if(subject.id==='biology')examBiologyResources(panel,printable);
+ topicLabel.append(topicPicker,topicMenu);panel.append(topicLabel);
  printable.append(examEl('h4',examLabel(exam?.ro||'Pregătire orientativă',exam?.en||'Advisory preparation')));
  const meta=country[1]+' · '+examJourney.grade+' · '+examJourney.session+' · '+subject.ro;
  printable.append(examEl('p',meta));
@@ -368,98 +363,56 @@ function examWorkspace(panel){
  printable.append(examEl('p',scope));
  printable.append(examEl('p',examLabel('Material de pregătire ORIGINAL, nu subiect oficial; evaluarea automată nu înlocuiește un profesor sau baremul instituției.','ORIGINAL training material, not an official past paper; automatic scoring is not official grading.')));
  if(exam?.source){const link=examEl('a',examLabel('Sursa oficială de referință','Official reference'));link.href=exam.source;link.target='_blank';link.rel='noopener noreferrer';printable.append(link)}
- panel.append(examBtn(examStudyMaterialLabel(),()=>educationOpenPagedLesson(examLabel(subject.ro,subject.en),educationTextFromLesson(printable)),'secondary-btn'),printable);
- let refreshRomanian=null;
- if(subject.id==='romanian')refreshRomanian=examRomanianResources(panel,printable);
- if(subject.id!=='romanian'&&subject.id!=='biology')examUniversalResources(panel,printable,subject,sections);
- if(exam?.universityAdmission)panel.append(examEl('p',examLabel('Pregătire organizată după domeniu. Verifică separat condițiile și bibliografia universității unde candidezi, pentru anul respectiv.','Field-based preparation. Separately verify the target university’s admission rules and reading list for the relevant year.')));
- const bank=EXAM_PRACTICE_DATA[subject.id]||[];
- const topic=examJourney.topic;
- const romanianBank=subject.id==='romanian'&&bank.length>=20?(topic==='reading'||topic==='literary'||topic==='text'?bank.slice(5,10):topic==='writing'?bank.slice(10,15):topic==='vocabulary'?bank.slice(15,20):topic==='revision'?[bank[0],bank[6],bank[11],bank[16],bank[18]]:bank.slice(0,5)):bank;
- const biologyByTopic=id=>bank.filter(q=>Array.isArray(q.topics)&&q.topics.includes(id));
- const mixedBiology=()=>{const c=biologyByTopic('concepts'),m=biologyByTopic('methods'),a=biologyByTopic('applications'),mixed=[];for(let i=0;i<Math.max(c.length,m.length,a.length);i++){if(c[i])mixed.push(c[i]);if(m[i])mixed.push(m[i]);if(a[i])mixed.push(a[i])}return mixed};
- const context=examJourney.country+'|'+examJourney.exam+'|'+examJourney.domain+'|'+subject.id+'|'+topic;
- const aiBank=examJourney.aiContext===context&&Array.isArray(examJourney.aiQuestions)?examJourney.aiQuestions:null;
- const source=aiBank||(subject.id==='biology'?(topic==='revision'?mixedBiology():biologyByTopic(topic)):romanianBank);
- const step=source.length>5?5:1;const start=source.length?((examJourney.practiceVersion||0)*step)%source.length:0;
- const limited=source.length?Array.from({length:Math.min(5,source.length)},(_,i)=>source[(start+i)%source.length]):[];
- const sim=examEl('section','','exam-practice');sim.id='examPracticeAnchor';sim.style.scrollMarginTop='105px';
- sim.append(examEl('h3',examLabel('Test-grilă de diagnostic · noțiuni de bază','Diagnostic multiple-choice test · foundations')));
- sim.append(examEl('p',examLabel('Grila de bază nu este o simulare completă a examenului ales și nu este calibrată pe profil. Pentru nivelul clasei folosește testele cu rezolvare scrisă de mai sus.','This foundation quiz is not a complete mock of your examination and is not calibrated to the track. Use the written tests above for year-specific practice.')));
- sim.append(examEl('p',limited.length?examLabel('Setul ','Practice set ')+(examJourney.practiceVersion+1)+examLabel(': alege răspunsurile, apoi apasă „Verifică”. Punctaj orientativ, neoficial.',': select answers, then press Check. Unofficial practice score.'):examLabel('Nu există încă întrebări locale pentru capitolul ales. Poți genera material original cu AI.','No local practice questions yet for this chapter. You can generate original material with AI.')));
- if(aiBank)sim.append(examEl('p',examLabel('Întrebări noi generate cu AI, nu verificate ca subiecte oficiale. Verifică explicațiile.','New AI-generated practice questions, not verified official papers. Check the explanations.')));
- const form=examEl('div','','exam-questions');
- const selections=Array(limited.length).fill(null);
- const displayedChoices=limited.map(q=>[...q.choices]),displayedExplanations=limited.map(q=>q.explanation);
- const quizRefs=[];
- const score=examEl('p');score.setAttribute('role','status');
- if(limited.length){
-  const passage=limited.find(q=>q.passage)?.passage;let passageNode=null;if(passage){sim.append(examEl('h4',examLabel('Citește fragmentul și răspunde la întrebări','Read the passage and answer the questions')));passageNode=examEl('p',passage);sim.append(passageNode)}
-  limited.forEach((q,qi)=>{
-   const item=examEl('fieldset','','exam-question');item.style.cssText='margin:10px 0;padding:12px;border:1px solid #426f84;border-radius:12px;min-width:0;';
-   const legend=examEl('legend',(qi+1)+'. '+q.prompt);item.append(legend);
-   const choiceTexts=[];
-   if(subject.id==='biology'&&q.diagram){const img=examBioDiagram(q.diagram);if(img)item.append(img)}
-   q.choices.forEach((choice,ci)=>{
-    const label=examEl('label');label.style.cssText='display:flex;gap:8px;align-items:flex-start;padding:7px 0;overflow-wrap:anywhere;';
-    const input=examEl('input');input.type='radio';input.name='exam-item-'+qi;input.value=String(ci);
-    input.onchange=()=>{selections[qi]=ci};const choiceText=document.createTextNode(choice);label.append(input,choiceText);choiceTexts.push(choiceText);item.append(label);
-   });quizRefs.push({legend,choiceTexts});form.append(item);
+ const ctx={country,exam,subject,sections,spec,key,printable,scope,bank:null,aiContext:examJourney.country+'|'+examJourney.exam+'|'+examJourney.domain+'|'+subject.id+'|'+examJourney.topic};
+ const body=examEl('div','','exam-hub-body');panel.append(body);
+ const status=examEl('p');status.id='examStatus';status.setAttribute('role','status');
+ const withBank=(slot,fn)=>{const k=examHubKey();if(Object.prototype.hasOwnProperty.call(EXAM_HUB_BANKS,k)){ctx.bank=EXAM_HUB_BANKS[k];fn();return}
+  const wait=examEl('p',examLabel('Se încarcă banca de itemi…','Loading item bank…'));slot.append(wait);
+  examHubLoadBank().then(bank=>{if(!wait.isConnected)return;ctx.bank=bank;wait.remove();fn()})};
+ if(view==='hub'){
+  const focus=sections[topicCurrent]?.[2];if(focus)body.append(examEl('p',focus,'exam-hub-focus'));
+  if(!spec)body.append(examEl('p',examLabel('Aceasta este o ordine de recapitulare orientativă, nu o programă de examen verificată pentru această probă.','This is an advisory revision order, not a verified official exam syllabus.')));
+  const slot=examEl('div');body.append(slot,printable);withBank(slot,()=>examHubCards(slot,ctx));return;
+ }
+ examHubViewHead(body,view);
+ if(view==='ai'){examAssistantPanel(body,ctx);body.append(printable);return}
+ const slot=examEl('div');body.append(slot);
+ if(view==='diagnostic')withBank(slot,()=>examHubDiagnosticView(slot,ctx));
+ else if(view==='simulation')withBank(slot,()=>examHubSimulationView(slot,ctx));
+ else if(view==='progress')withBank(slot,()=>examHubProgressView(slot,ctx));
+ else if(view==='review'){
+  withBank(slot,()=>{examHubLesson(slot,ctx);slot.append(examBtn(examLabel('⚡ 5 exerciții rapide pe acest capitol','⚡ 5 quick exercises on this chapter'),()=>examHubStartTraining(ctx,5),'primary-btn exam-hub-start'))});
+  if(subject.id==='biology')examBiologyResources(body,printable);
+  else if(subject.id==='romanian')examRomanianResources(body,printable);
+  else examUniversalResources(body,printable,subject,sections);
+  body.append(examBtn(examStudyMaterialLabel(),()=>educationOpenPagedLesson(examLabel(subject.ro,subject.en),educationTextFromLesson(printable)),'secondary-btn'),printable);
+  if(exam?.universityAdmission)body.append(examEl('p',examLabel('Pregătire organizată după domeniu. Verifică separat condițiile și bibliografia universității unde candidezi, pentru anul respectiv.','Field-based preparation. Separately verify the target university’s admission rules and reading list for the relevant year.')));
+ }else if(view==='training'){
+  withBank(slot,()=>{
+   const pool=examHubPool(ctx,examJourney.topic).filter(x=>x.type!=='open');
+   const box=examEl('section','','exam-hub-box');box.append(examEl('h4',examLabel('Antrenament rapid · ','Quick practice · ')+examHubChapterTitle(ctx,examJourney.topic)),examEl('p',examLabel('Feedback imediat după fiecare item, cu explicație și pași. ','Instant feedback after each item, with explanation and steps. ')+pool.length+examLabel(' itemi disponibili.',' items available.')));
+   const quick=examBtn('⚡ '+examLabel('5 itemi','5 items'),()=>examHubStartTraining(ctx,5),'primary-btn exam-quiz-launch exam-hub-start');box.append(quick);
+   if(pool.length>=8)box.append(examBtn('⚡ '+examLabel('10 itemi','10 items'),()=>examHubStartTraining(ctx,10),'secondary-btn exam-hub-start'));
+   if(pool.length<10){
+    const freshHint=examEl('p');freshHint.style.cssText='width:100%;margin:0;font-size:.91rem;';
+    const freshButton=examBtn(examLabel('＋ Set nou generat cu AI','＋ New AI-generated set'),async()=>{if(state.speaking)stopSpeech();if(examJourney.busy)return;
+     freshButton.disabled=true;freshHint.textContent=examLabel('Se creează un set original nou…','Creating a new original set…');
+     const generated=await examFreshPractice(country,exam,subject,sections);if(!freshButton.isConnected)return;
+     freshButton.disabled=false;if(!generated){freshHint.textContent=examLabel('Nu s-a putut crea un set diferit. Întrebările existente rămân neschimbate; reîncearcă atunci când AI este disponibil.','A different set could not be generated. Existing questions remain unchanged; retry when AI is available.');return}
+     freshHint.textContent=examLabel('Întrebări noi generate cu AI, nu verificate ca subiecte oficiale. Verifică explicațiile.','New AI-generated practice questions, not verified official papers. Check the explanations.');
+     examJourney.aiQuestions=generated;examJourney.aiContext=ctx.aiContext;examJourney.practiceVersion=(examJourney.practiceVersion||0)+1;
+     examHubStartTraining(ctx,5);
+    },'secondary-btn');box.append(freshButton,freshHint);
+   }
+   slot.append(box);
   });
-  const check=examBtn(examLabel('✓ Verifică simularea','✓ Check practice'),()=>{
-   if(selections.some(answer=>answer===null)){score.textContent=examLabel('Răspunde la toate întrebările pentru a primi evaluarea.','Answer all questions to see results.');return}
-   const correct=limited.reduce((n,q,i)=>n+(selections[i]===q.correct?1:0),0);
-   const pct=Math.round(100*correct/limited.length);
-   score.textContent=examLabel('Antrenament: ','Practice: ')+correct+'/'+limited.length+' ('+pct+'%). '+examLabel('Corecte: ','Correct: ')+correct+' · '+examLabel('Greșite: ','Incorrect: ')+(limited.length-correct)+'. '+examLabel('Punctaj neoficial.','Unofficial score.');
-   form.querySelectorAll('input').forEach(input=>input.disabled=true);check.disabled=true;
-   const feedback=examEl('div','','exam-feedback');feedback.append(examEl('h4',examLabel('Explicații și răspunsuri','Answers and explanations')));
-   limited.forEach((q,i)=>{const ok=selections[i]===q.correct;const chosen=displayedChoices[i][selections[i]]||examLabel('(fără răspuns)','(no answer)');feedback.append(examEl('p',(i+1)+'. '+(ok?examLabel('✓ Corect','✓ Correct'):examLabel('✗ Greșit','✗ Incorrect'))+' · '+examLabel('Ai ales: ','Your answer: ')+chosen+' · '+examLabel('Corect: ','Correct: ')+displayedChoices[i][q.correct]+' — '+displayedExplanations[i]))});sim.append(feedback);printable.append(feedback.cloneNode(true));
-   examExplainMistakes(limited,selections,feedback);
-   try{const storageKey='mypocketai.exam.results.v1',history=JSON.parse(localStorage.getItem(storageKey)||'{}');history[key]={correct,total:limited.length,percent:pct,timestamp:Date.now(),kind:'practice'};localStorage.setItem(storageKey,JSON.stringify(history))}catch{}
-  },'primary-btn');
-  sim.append(form,check,score);
-  if(!aiBank&&state.language!=='ro'&&typeof eduTranslateMaterial==='function'){
-   const expectedTopic=examJourney.topic,expectedVersion=examJourney.practiceVersion,expectedLanguage=state.language;
-   const notice=examEl('p',examLabel('Se traduce testul…','Translating the test…'));
-   notice.className='exam-translation-status';notice.setAttribute('role','status');sim.append(notice);
-   form.querySelectorAll('input').forEach(input=>input.disabled=true);check.disabled=true;
-   const originals={};
-   if(passage)originals.passage=passage;
-   limited.forEach((q,i)=>{
-    originals['q'+i]=q.prompt;
-    if(q.explanation)originals['e'+i]=q.explanation;
-    q.choices.forEach((choice,j)=>{originals['c'+i+'_'+j]=choice});
-   });
-   Promise.resolve(eduTranslateMaterial(originals,'examQuiz:'+subject.id+':'+topic+':'+expectedVersion)).then(localized=>{
-    if(!sim.isConnected||expectedTopic!==examJourney.topic||expectedVersion!==examJourney.practiceVersion||state.language!==expectedLanguage)return;
-    if(localized){
-     if(passageNode)passageNode.textContent=localized.passage;
-     limited.forEach((q,i)=>{
-      quizRefs[i].legend.textContent=(i+1)+'. '+localized['q'+i];
-      if(q.explanation)displayedExplanations[i]=localized['e'+i];
-      q.choices.forEach((choice,j)=>{
-       displayedChoices[i][j]=localized['c'+i+'_'+j];
-       quizRefs[i].choiceTexts[j].textContent=displayedChoices[i][j];
-      });
-     });
-     notice.textContent='';
-    }else notice.textContent=examLabel('Traducerea nu este disponibilă. Este afișat textul original.','Translation unavailable. The original text is shown.');
-    form.querySelectorAll('input').forEach(input=>input.disabled=false);check.disabled=false;
-   }).catch(()=>{
-    if(!sim.isConnected)return;
-    notice.textContent=examLabel('Traducerea nu este disponibilă. Este afișat textul original.','Translation unavailable. The original text is shown.');
-    form.querySelectorAll('input').forEach(input=>input.disabled=false);check.disabled=false;
-   });
-  }
- }else sim.append(form,score);
- const quizDialog=examEl('dialog','','education-theory-dialog exam-quiz-dialog');
- const quizHead=examEl('div','','education-theory-head');
- quizHead.append(examEl('h2',examLabel('Simulare de antrenament','Practice simulation')),
-  examBtn(examLabel('← Înapoi','← Back'),()=>quizDialog.close()));
- quizDialog.append(quizHead,sim);document.body.append(quizDialog);
- const quizLaunch=examBtn('📝 '+examLabel('Simulare de antrenament','Practice simulation'),()=>quizDialog.showModal(),'secondary-btn exam-quiz-launch');
- quizLaunch.style.cssText='box-sizing:border-box;width:100%;min-width:0;min-height:56px;margin:8px 0;text-align:center;';
- panel.append(quizLaunch);
+  examLessonPractice(body);
+ }
+ body.append(status);
+}
+function examAssistantPanel(panel,ctx){
+ const {country,exam,subject,sections,printable,scope}=ctx;
+ panel.append(examEl('p',examLabel('Asistentul lucrează separat de antrenament: fotografiază sau dictează o cerință, cere o rezolvare pas cu pas sau corectarea răspunsului tău.','The assistant is separate from practice: photograph or dictate a task, ask for a worked solution or for marking of your answer.')));
  const problemLabel=examEl('label',examLabel('Enunțul problemei / cerința de evaluat','Problem statement / task to assess'),'lit-label');
  const problem=examEl('textarea');problem.id='examProblemText';problem.rows=3;problem.maxLength=12000;problem.className='lit-input';problem.style.cssText='width:100%;box-sizing:border-box;font-size:16px;';problemLabel.htmlFor=problem.id;panel.append(problemLabel,problem);
  const writeLabel=examEl('label',examLabel('Răspuns scris, problemă sau subiect scanat','Written answer, question or scanned task'),'lit-label');writeLabel.htmlFor='examAnswerText';panel.append(writeLabel);
@@ -468,11 +421,12 @@ function examWorkspace(panel){
  try{const draft=JSON.parse(localStorage.getItem(draftKey)||'null');if(draft){problem.value=String(draft.problem||'');answer.value=String(draft.answer||'')}}catch{}
  const saveDraft=()=>{try{localStorage.setItem(draftKey,JSON.stringify({problem:problem.value,answer:answer.value}))}catch{}};
  problem.addEventListener('input',saveDraft);answer.addEventListener('input',saveDraft);
+ if(examJourney.aiPrefill){answer.value=examJourney.aiPrefill;examJourney.aiPrefill='';saveDraft()}
  const uploads=examEl('div','','lit-actions');uploads.style.cssText='display:flex;flex-wrap:wrap;gap:8px;';
  const camera=examEl('input'),gallery=examEl('input');for(const input of [camera,gallery]){input.type='file';input.accept='image/*';input.hidden=true}camera.setAttribute('capture','environment');
  camera.onchange=()=>examReadImage(camera.files?.[0]);gallery.onchange=()=>examReadImage(gallery.files?.[0]);
- uploads.append(examBtn(examLabel('📷 Foto','📷 Camera'),()=>window.PocketAndroidOCR?.postMessage?window.PocketAndroidOCR.postMessage('camera'):camera.click()));
- uploads.append(examBtn(examLabel('🖼️ Album','🖼️ Gallery'),()=>window.PocketAndroidOCR?.postMessage?window.PocketAndroidOCR.postMessage('gallery'):gallery.click()));
+ uploads.append(examBtn(examLabel('📷 Foto','📷 Camera'),()=>(examJourney.ocrTarget=null,window.PocketAndroidOCR)?.postMessage?window.PocketAndroidOCR.postMessage('camera'):camera.click()));
+ uploads.append(examBtn(examLabel('🖼️ Album','🖼️ Gallery'),()=>(examJourney.ocrTarget=null,window.PocketAndroidOCR)?.postMessage?window.PocketAndroidOCR.postMessage('gallery'):gallery.click()));
  const dictate=examBtn(examLabel('🎙️ Dictare','🎙️ Dictate'),examDictate);dictate.id='examDictation';dictate.setAttribute('aria-pressed','false');uploads.append(dictate,camera,gallery);panel.append(uploads);
  const output=examEl('div','','exam-output');output.style.cssText='display:none;overflow-wrap:anywhere;white-space:pre-wrap;max-width:100%;min-width:0;';
  const status=examEl('p');status.id='examStatus';status.setAttribute('role','status');
