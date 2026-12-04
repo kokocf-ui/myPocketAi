@@ -1,0 +1,1462 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "11",
+ "version": "d1c7673aba6aa1454d9e77cbb020bca94e69495d54673fe19d79bcebf07489d3",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, 7. Klasse (11. Schulstufe): Kompetenzmodul 5 (5. Semester) und Kompetenzmodul 6 (6. Semester), Themenbereiche Diktaturen und Demokratien im 20. Jahrhundert: Zwischenkriegszeit, Erste Republik, Nationalsozialismus und Holocaust, Erinnerungskulturen, das bipolare Weltsystem 1945–1990; soziale, ökologische und politische Ungleichheiten, Entkolonialisierung und Nord-Süd-Konflikt, Migration, Menschenrechte und Demokratie. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 7, Geschichte und Sozialkunde/Politische Bildung (Eduard Staudinger, Ulrike Ebenhoch, Alois Scheucher, Josef Scheipl; öbv, Wien 2024), Schulbuchnummer 190257, approbiert mit Bescheid des BMBWF vom 16. Oktober 2018 (GZ BMB-5.018/0092-IT/3/2017) gemäß Lehrplan 2017 und erneut mit Bescheid vom 20. April 2021 (GZ 2020-0.673.836) für die 7. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Sozialkunde/Politische Bildung · 7. Klasse AHS-Oberstufe (11. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Die Zwischenkriegszeit – Umbrüche und Krisen",
+   "keys": [
+    "eu-year-at-medium-11-l01",
+    "eu-year-at-medium-11-l02",
+    "eu-year-at-medium-11-l03",
+    "eu-year-at-medium-11-l04",
+    "eu-year-at-medium-11-l05",
+    "eu-year-at-medium-11-l06",
+    "eu-year-at-medium-11-l07",
+    "eu-year-at-medium-11-l08"
+   ]
+  },
+  {
+   "title": "Österreich I – die Erste Republik",
+   "keys": [
+    "eu-year-at-medium-11-l09",
+    "eu-year-at-medium-11-l10",
+    "eu-year-at-medium-11-l11",
+    "eu-year-at-medium-11-l12",
+    "eu-year-at-medium-11-l13",
+    "eu-year-at-medium-11-l14"
+   ]
+  },
+  {
+   "title": "Nationalsozialismus und Zweiter Weltkrieg",
+   "keys": [
+    "eu-year-at-medium-11-l15",
+    "eu-year-at-medium-11-l16",
+    "eu-year-at-medium-11-l17",
+    "eu-year-at-medium-11-l18",
+    "eu-year-at-medium-11-l19",
+    "eu-year-at-medium-11-l20",
+    "eu-year-at-medium-11-l21",
+    "eu-year-at-medium-11-l22",
+    "eu-year-at-medium-11-l23"
+   ]
+  },
+  {
+   "title": "Das bipolare Weltsystem und sein Zusammenbruch",
+   "keys": [
+    "eu-year-at-medium-11-l24",
+    "eu-year-at-medium-11-l25",
+    "eu-year-at-medium-11-l26",
+    "eu-year-at-medium-11-l27",
+    "eu-year-at-medium-11-l28",
+    "eu-year-at-medium-11-l29"
+   ]
+  },
+  {
+   "title": "Entkolonialisierung und Nord-Süd-Konflikt",
+   "keys": [
+    "eu-year-at-medium-11-l30",
+    "eu-year-at-medium-11-l31",
+    "eu-year-at-medium-11-l32",
+    "eu-year-at-medium-11-l33"
+   ]
+  },
+  {
+   "title": "Politische und soziale Welten nach 1945",
+   "keys": [
+    "eu-year-at-medium-11-l34",
+    "eu-year-at-medium-11-l35",
+    "eu-year-at-medium-11-l36",
+    "eu-year-at-medium-11-l37",
+    "eu-year-at-medium-11-l38"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-11-l01": {
+   "de": {
+    "title": "Veränderungen nach dem Ersten Weltkrieg",
+    "theory": "Nach 1918 war Europa ein anderer Kontinent: Vier Kaiserreiche – das russische, das deutsche, das österreichisch-ungarische und das osmanische – waren untergegangen. In Mittel- und Osteuropa entstanden Republiken und neue Staaten wie Polen, die Tschechoslowakei und das Königreich der Serben, Kroaten und Slowenen. 1920 nahm der Völkerbund in Genf seine Arbeit auf, um Kriege durch Verhandlungen zu verhindern; die USA traten ihm nicht bei. In vielen Ländern erhielten Frauen das Wahlrecht. Zugleich hinterließ der Krieg Millionen Kriegsversehrte, Witwen und Waisen, hohe Schulden und eine Verrohung der politischen Kultur, die sich in paramilitärischen Verbänden zeigte.",
+    "sample": "Eine Familie in Czernowitz lebt 1914 in Österreich-Ungarn, 1919 in Rumänien und muss nun eine neue Amtssprache lernen, ohne den Wohnort gewechselt zu haben (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Grenzen über Menschen hinweggezogen wurden. Neue Nationalstaaten erfüllten für die einen das Selbstbestimmungsrecht, für andere bedeuteten sie Minderheitenstatus. Diese Spannungen belasteten die Demokratien der Zwischenkriegszeit von Beginn an.",
+    "exercises": [
+     "Welche Großreiche gingen mit dem Ersten Weltkrieg unter?",
+     "Welche neuen Staaten entstanden in Mittel- und Osteuropa?",
+     "Welche Aufgabe hatte der Völkerbund und wo lag seine Schwäche?",
+     "Welche gesellschaftlichen Folgen hinterließ der Krieg?",
+     "Warum konnten neue Grenzen zugleich Befreiung und Belastung sein?"
+    ],
+    "test": [
+     "Wie viele Kaiserreiche gingen mit dem Ersten Weltkrieg unter?",
+     "In welcher Stadt hatte der Völkerbund seinen Sitz?",
+     "Ab welchem Jahr arbeitete der Völkerbund?",
+     "Welche Großmacht trat dem Völkerbund nicht bei?",
+     "Wie hieß der südslawische Staat ab 1918 zunächst?"
+    ],
+    "steps": [
+     "Nennen Sie die untergegangenen Reiche.",
+     "Ordnen Sie die neuen Staaten auf einer Karte ein.",
+     "Erläutern Sie Ziele und Grenzen des Völkerbunds.",
+     "Beurteilen Sie die Folgen für Minderheiten.",
+     "Achtung: Das Kriegsende 1918 brachte keinen ruhigen Frieden – in Osteuropa wurde teils bis 1921 weitergekämpft."
+    ],
+    "answers": [
+     "Vier.",
+     "In Genf.",
+     "Ab 1920.",
+     "Die USA.",
+     "Königreich der Serben, Kroaten und Slowenen."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l02": {
+   "de": {
+    "title": "Russland: vom Zarenreich zur Sowjetunion",
+    "theory": "Im Februar 1917 (nach westlichem Kalender im März) zwangen Streiks und Meutereien Zar Nikolaus II. zur Abdankung; eine Provisorische Regierung setzte den Krieg fort. In der Oktoberrevolution (nach westlichem Kalender am 7. November 1917) übernahmen die Bolschewiki unter Lenin die Macht. Sie schlossen 1918 den Frieden von Brest-Litowsk, enteigneten Großgrundbesitz und Banken und lösten die gewählte Verfassunggebende Versammlung auf. Im Bürgerkrieg 1918–1921 siegte die Rote Armee gegen die „Weißen“; beide Seiten verübten Terror. Im Dezember 1922 wurde die Union der Sozialistischen Sowjetrepubliken (UdSSR) gegründet. Nach Lenins Tod 1924 setzte sich Josef Stalin durch.",
+    "sample": "Ein Kalenderblatt der Revolution zeigt „25. Oktober 1917“, ein westeuropäisches Lexikon nennt für dasselbe Ereignis den 7. November (eigene Gegenüberstellung).",
+    "worked": "Russland verwendete bis 1918 den julianischen Kalender, der damals 13 Tage hinter dem gregorianischen lag. Beide Daten beschreiben also dasselbe Ereignis. Wer Quellen aus verschiedenen Ländern vergleicht, muss Datierungssysteme beachten.",
+    "exercises": [
+     "Warum dankte der Zar 1917 ab?",
+     "Wie übernahmen die Bolschewiki die Macht?",
+     "Welche Maßnahmen setzten sie 1918 um?",
+     "Wie endete der russische Bürgerkrieg?",
+     "Warum gibt es für die Oktoberrevolution zwei Daten?"
+    ],
+    "test": [
+     "Wie hieß der letzte russische Zar?",
+     "Wer führte die Bolschewiki an?",
+     "Mit welchem Frieden schied Sowjetrussland 1918 aus dem Krieg aus?",
+     "Wann wurde die UdSSR gegründet?",
+     "In welchem Jahr starb der Revolutionsführer Lenin?"
+    ],
+    "steps": [
+     "Unterscheiden Sie Februar- und Oktoberrevolution.",
+     "Beschreiben Sie die Maßnahmen der Bolschewiki.",
+     "Erklären Sie den Bürgerkrieg.",
+     "Prüfen Sie Datierungen in Quellen verschiedener Länder.",
+     "Achtung: Die Oktoberrevolution war eher ein gut organisierter Staatsstreich als ein spontaner Massenaufstand."
+    ],
+    "answers": [
+     "Nikolaus II.",
+     "Lenin.",
+     "Mit dem Frieden von Brest-Litowsk.",
+     "Im Dezember 1922.",
+     "1924."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l03": {
+   "de": {
+    "title": "Kompetenztraining: Wenn Fotos lügen – Bildmanipulation in der Sowjetunion",
+    "theory": "Fotografien gelten als besonders glaubwürdig, weil sie scheinbar „zeigen, was war“. In der Sowjetunion unter Stalin wurden Fotos jedoch systematisch verändert: In Ungnade gefallene Personen wurden aus Bildern entfernt, etwa Leo Trotzki aus Aufnahmen von Lenins Reden oder der Geheimdienstchef Nikolai Jeschow aus einem Foto, das ihn neben Stalin zeigte. Retuscheure arbeiteten mit Pinsel, Schere und Airbrush. Heute ermöglichen digitale Programme und künstliche Intelligenz Fälschungen, die noch schwerer zu erkennen sind. Medial vermittelte Informationen kritisch zu hinterfragen, gehört deshalb zur politikbezogenen Methodenkompetenz.",
+    "sample": "Zwei Fassungen desselben Fotos von 1937: Auf der ersten gehen vier Männer an einem Kanal entlang, auf der späteren sind es drei – an der Stelle des vierten ist nur Wasser zu sehen (Beschreibung eines bekannten Bildpaars).",
+    "worked": "Der Vergleich deckt eine nachträgliche Veränderung auf. Man fragt: Wer wurde entfernt, wann und warum? Die Retusche beweist hier politische Verfolgung – Jeschow wurde 1940 hingerichtet. Ein manipuliertes Bild ist damit zwar keine Quelle für das Ereignis, wohl aber für die Propaganda.",
+    "exercises": [
+     "Warum gelten Fotos als besonders glaubwürdig?",
+     "Wie wurden Fotos in der Stalinzeit verändert?",
+     "Welche Personen wurden aus Bildern entfernt?",
+     "Welche neuen Möglichkeiten der Bildfälschung gibt es heute?",
+     "Wofür ist ein manipuliertes Foto dennoch eine wertvolle Quelle?"
+    ],
+    "test": [
+     "Welcher Revolutionär wurde aus Fotos von Lenins Reden entfernt?",
+     "Welcher Geheimdienstchef verschwand aus einem Foto neben Stalin?",
+     "In welchem Jahr wurde Jeschow hingerichtet?",
+     "Mit welchen Mitteln retuschierte man vor der Digitalisierung?",
+     "Zu welcher Kompetenz gehört das kritische Hinterfragen medialer Bilder?"
+    ],
+    "steps": [
+     "Vergleichen Sie beide Bildfassungen genau.",
+     "Stellen Sie Fragen nach Urheber und Absicht.",
+     "Klären Sie den historischen Zusammenhang.",
+     "Übertragen Sie das Vorgehen auf heutige Bilder.",
+     "Achtung: Auch ein unverändertes Foto kann täuschen – durch Ausschnitt, Inszenierung oder irreführende Bildunterschrift."
+    ],
+    "answers": [
+     "Leo Trotzki.",
+     "Nikolai Jeschow.",
+     "1940.",
+     "Mit Pinsel, Schere und Airbrush.",
+     "Zur politikbezogenen Methodenkompetenz."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l04": {
+   "de": {
+    "title": "„Goldene“ Zwanzigerjahre? Die USA als neue Weltmacht",
+    "theory": "Nach Inflation und Krisen erlebten viele Länder Mitte der 1920er-Jahre eine kurze Stabilisierung. In Großstädten wie Berlin, Wien oder Paris blühten Kino, Jazz, Kabarett und Sport; das Radio wurde zum Massenmedium, in Österreich sendete ab 1924 die RAVAG. Frauen mit Bubikopf und kurzen Röcken wurden zum Symbol eines neuen Selbstbewusstseins. Viele Menschen auf dem Land und in der Arbeiterschaft lebten aber weiter in Armut. Die USA waren nach dem Krieg zur größten Wirtschaftsmacht und zum Gläubiger Europas geworden. Politisch zogen sie sich weitgehend zurück (Isolationismus); im Inneren prägten Massenkonsum, Prohibition (1920–1933) und Einwanderungsbeschränkungen die Zeit.",
+    "sample": "Ein Werbeplakat von 1927 zeigt eine junge Frau mit Bubikopf am Steuer eines Autos; eine Statistik desselben Jahres zeigt, dass nur ein kleiner Teil der Bevölkerung Europas ein Auto besaß (eigene Gegenüberstellung).",
+    "worked": "Das Fragezeichen hinter „golden“ ist berechtigt: Das Bild der Zwanzigerjahre wird von großstädtischen, wohlhabenden Milieus geprägt. Werbung zeigt Wünsche, nicht den Durchschnitt. Erst der Vergleich mit Daten zur Lebenslage zeigt ein differenzierteres Bild.",
+    "exercises": [
+     "Was war an den Zwanzigerjahren neu?",
+     "Welche Medien wurden zu Massenmedien?",
+     "Für wen waren die Zwanzigerjahre nicht golden?",
+     "Welche Stellung hatten die USA nach dem Krieg?",
+     "Warum ist die Bezeichnung „Goldene Zwanziger“ problematisch?"
+    ],
+    "test": [
+     "Ab welchem Jahr sendete in Österreich die RAVAG?",
+     "Welche Frisur wurde zum Symbol der neuen Frau?",
+     "Wie nennt man die außenpolitische Zurückhaltung der USA?",
+     "Von wann bis wann galt in den USA die Prohibition?",
+     "Welche Rolle hatten die USA gegenüber Europas Schulden?"
+    ],
+    "steps": [
+     "Beschreiben Sie Kultur und Alltag in Großstädten.",
+     "Vergleichen Sie Stadt und Land.",
+     "Erläutern Sie die Rolle der USA.",
+     "Prüfen Sie die Epochenbezeichnung kritisch.",
+     "Achtung: Die „Goldenen Zwanziger“ dauerten in Deutschland und Österreich nur wenige Jahre, etwa von 1924 bis 1929."
+    ],
+    "answers": [
+     "Ab 1924.",
+     "Der Bubikopf.",
+     "Isolationismus.",
+     "Von 1920 bis 1933.",
+     "Sie waren Gläubiger Europas."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l05": {
+   "de": {
+    "title": "Die Weltwirtschaftskrise und ihre Auswirkungen",
+    "theory": "Am 24. Oktober 1929, dem „Schwarzen Donnerstag“, begannen an der New Yorker Börse dramatische Kursstürze. Banken brachen zusammen, amerikanische Kredite wurden aus Europa abgezogen, Produktion und Welthandel schrumpften. 1931 brach in Österreich die Creditanstalt, die größte Bank des Landes, zusammen. Im Deutschen Reich waren 1932 rund sechs Millionen Menschen arbeitslos. Viele Staaten reagierten mit Sparpolitik und Schutzzöllen, was die Krise verschärfte. In den USA steuerte Präsident Franklin D. Roosevelt ab 1933 mit dem New Deal und staatlichen Programmen gegen. Die Studie „Die Arbeitslosen von Marienthal“ (1933) untersuchte, wie Langzeitarbeitslosigkeit in einem niederösterreichischen Ort zu Resignation führte.",
+    "sample": "In Marienthal stellten Forschende fest, dass arbeitslose Männer langsamer gingen und öfter stehen blieben als früher – die gewonnene „freie Zeit“ verlor ihre Struktur (sinngemäße Wiedergabe eines Studienergebnisses).",
+    "worked": "Die Studie zeigte, dass Arbeitslosigkeit nicht zu Aufruhr, sondern zu Apathie führte. Sie gilt als Pionierwerk der empirischen Sozialforschung. Für die Politik ist die Erkenntnis wichtig: Wirtschaftliche Not schwächt das Vertrauen in die Demokratie und macht für radikale Versprechen empfänglich.",
+    "exercises": [
+     "Wie begann die Weltwirtschaftskrise?",
+     "Wie griff die Krise auf Europa über?",
+     "Was geschah 1931 in Österreich?",
+     "Wie reagierten Staaten auf die Krise?",
+     "Was zeigte die Marienthal-Studie über Langzeitarbeitslosigkeit?"
+    ],
+    "test": [
+     "An welchem Tag begann der Börsenkrach in New York?",
+     "Welche österreichische Großbank brach 1931 zusammen?",
+     "Wie viele Menschen waren 1932 im Deutschen Reich etwa arbeitslos?",
+     "Wie hieß Roosevelts Reformprogramm?",
+     "In welchem Jahr erschien die Marienthal-Studie?"
+    ],
+    "steps": [
+     "Beschreiben Sie Beginn und Ausbreitung.",
+     "Erklären Sie die Folgen in Österreich.",
+     "Vergleichen Sie Spar- und Investitionspolitik.",
+     "Beurteilen Sie die politischen Folgen.",
+     "Achtung: Der Börsenkrach allein erklärt die Krise nicht – Überproduktion, Kreditblasen und Sparpolitik verstärkten sie."
+    ],
+    "answers": [
+     "Am 24. Oktober 1929.",
+     "Die Creditanstalt.",
+     "Rund sechs Millionen.",
+     "New Deal.",
+     "1933."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l06": {
+   "de": {
+    "title": "Diktaturen in Europa: Faschismus in Italien und der Spanische Bürgerkrieg",
+    "theory": "In Italien nutzte Benito Mussolini Enttäuschung über den Frieden, Streiks und Angst vor dem Kommunismus. Seine faschistischen Schwarzhemden übten Gewalt gegen Linke aus; nach dem „Marsch auf Rom“ im Oktober 1922 ernannte ihn der König zum Ministerpräsidenten. Bis 1926 baute er eine Diktatur mit Führerkult, Einheitspartei, Zensur und Geheimpolizei auf. In Spanien putschten 1936 Generäle unter Francisco Franco gegen die gewählte Republik. Im Bürgerkrieg 1936–1939 unterstützten das Deutsche Reich und Italien Franco, die Sowjetunion die Republik; Freiwillige aus vielen Ländern kämpften in den Internationalen Brigaden. Die deutsche Legion Condor zerstörte im April 1937 die Stadt Guernica. Franco regierte bis 1975.",
+    "sample": "Pablo Picassos Gemälde „Guernica“ (1937) zeigt keine Flugzeuge und keine Ortschaft, sondern schreiende Menschen, ein sterbendes Pferd und eine Mutter mit totem Kind (Bildbeschreibung).",
+    "worked": "Picasso machte aus einem konkreten Angriff ein allgemeines Bild des Leidens im modernen Krieg. Das Bild ist keine Abbildung, sondern eine künstlerische Deutung. Es wurde zu einem Symbol gegen den Bombenkrieg auf Zivilisten.",
+    "exercises": [
+     "Welche Umstände nutzte Mussolini?",
+     "Wie kam er an die Macht?",
+     "Welche Merkmale hatte seine Diktatur?",
+     "Wer unterstützte die Seiten im Spanischen Bürgerkrieg?",
+     "Warum ist Picassos „Guernica“ eine Deutung und keine Abbildung?"
+    ],
+    "test": [
+     "Wann fand der Marsch auf Rom statt?",
+     "Wie nannte man Mussolinis Kampfverbände?",
+     "Wer führte die Putschisten in Spanien an?",
+     "Wann wurde Guernica zerstört?",
+     "Bis wann regierte Franco?"
+    ],
+    "steps": [
+     "Beschreiben Sie Mussolinis Aufstieg.",
+     "Erklären Sie die Merkmale faschistischer Herrschaft.",
+     "Ordnen Sie den Spanischen Bürgerkrieg international ein.",
+     "Analysieren Sie Kunst als Geschichtsdeutung.",
+     "Achtung: Mussolini wurde nicht gewählt, sondern vom König ernannt – die alten Eliten ließen ihn an die Macht."
+    ],
+    "answers": [
+     "Im Oktober 1922.",
+     "Schwarzhemden.",
+     "Francisco Franco.",
+     "Im April 1937.",
+     "Bis 1975."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l07": {
+   "de": {
+    "title": "Stalinismus – Gewaltherrschaft in der Sowjetunion",
+    "theory": "Ab 1928 ließ Stalin die Industrie in Fünfjahresplänen mit äußerster Härte ausbauen. Die Bauern wurden zwangsweise in Kolchosen zusammengeschlossen; wohlhabendere Bauern („Kulaken“) wurden enteignet, deportiert oder getötet. In der Hungersnot 1932/33 starben Millionen Menschen, besonders in der Ukraine, wo man vom Holodomor spricht. Im „Großen Terror“ 1936–1938 ließ Stalin in Schauprozessen alte Revolutionäre, Offiziere und unzählige einfache Menschen verurteilen; Hunderttausende wurden erschossen. Millionen Häftlinge mussten in den Lagern des Gulag Zwangsarbeit leisten. Ein Personenkult stellte Stalin als weisen „Vater der Völker“ dar.",
+    "sample": "Ein Propagandaplakat zeigt Stalin lächelnd mit einem Mädchen auf dem Arm und Blumen; im gleichen Jahrzehnt verschwinden in vielen Familien Väter nachts nach Verhaftungen (eigene Gegenüberstellung).",
+    "worked": "Der Kontrast zwischen Personenkult und Terror ist typisch für den Stalinismus. Die Propaganda sollte Vertrauen und Verehrung erzeugen, während Angst die Gesellschaft lähmte. Die Opfer wurden erst nach 1956 teilweise rehabilitiert, viele Archive öffneten sich erst nach 1991.",
+    "exercises": [
+     "Wie trieb Stalin die Industrialisierung voran?",
+     "Was geschah bei der Kollektivierung der Landwirtschaft?",
+     "Was versteht man unter dem Holodomor?",
+     "Wie lief der Große Terror ab?",
+     "Warum stehen Personenkult und Terror nicht im Widerspruch?"
+    ],
+    "test": [
+     "Ab welchem Jahr gab es Fünfjahrespläne?",
+     "Wie hießen die landwirtschaftlichen Kollektivbetriebe?",
+     "In welchen Jahren herrschte die große Hungersnot?",
+     "Wann fand der Große Terror statt?",
+     "Wie hieß das System der Straflager?"
+    ],
+    "steps": [
+     "Beschreiben Sie Industrialisierung und Kollektivierung.",
+     "Erklären Sie Ursachen der Hungersnot.",
+     "Erläutern Sie den Großen Terror.",
+     "Analysieren Sie Personenkult in Bildquellen.",
+     "Achtung: Die Hungersnot 1932/33 war keine Naturkatastrophe, sondern Folge politischer Entscheidungen."
+    ],
+    "answers": [
+     "Ab 1928.",
+     "Kolchosen.",
+     "1932/33.",
+     "1936–1938.",
+     "Gulag."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l08": {
+   "de": {
+    "title": "Kompetenztraining: die Begriffe Faschismus und Totalitarismus",
+    "theory": "Historische Begriffe werden in Alltags- und Fachsprache unterschiedlich verwendet. „Faschismus“ kommt vom italienischen fascio (Bündel) und bezeichnete zuerst Mussolinis Bewegung; heute wird er als Oberbegriff für extrem nationalistische, antidemokratische Bewegungen mit Führerkult und Gewaltkult verwendet, im Alltag oft als bloßes Schimpfwort. „Totalitarismus“ bezeichnet Systeme, die den ganzen Menschen erfassen wollen: eine Ideologie, eine Massenpartei, Terror, Monopol auf Medien und Waffen. Hannah Arendt (1951) verglich so Nationalsozialismus und Stalinismus. Davon unterscheidet man autoritäre Systeme, die politische Opposition unterdrücken, aber nicht jeden Lebensbereich durchdringen wollen.",
+    "sample": "Ein Kommentar in sozialen Medien nennt eine unbeliebte Verkehrsregel „faschistisch“; ein Fachlexikon definiert Faschismus über Führerprinzip, Massenbewegung, Gewalt und Ablehnung von Demokratie (eigene Gegenüberstellung).",
+    "worked": "Die alltägliche Verwendung entleert den Begriff und erschwert, echte Gefahren zu erkennen. Wer Begriffe sachlich richtig anwendet, prüft Merkmale anhand von Lexika und Fachliteratur. Auch der Totalitarismusbegriff ist umstritten, weil er Unterschiede zwischen Systemen verdecken kann.",
+    "exercises": [
+     "Woher kommt das Wort Faschismus?",
+     "Welche Merkmale kennzeichnen totalitäre Systeme?",
+     "Wodurch unterscheiden sich autoritäre von totalitären Systemen?",
+     "Welche Systeme verglich Hannah Arendt?",
+     "Warum ist der alltägliche Gebrauch von „Faschismus“ problematisch?"
+    ],
+    "test": [
+     "Was bedeutet das italienische Wort fascio?",
+     "In welchem Jahr erschien Arendts Werk über totale Herrschaft?",
+     "Welche zwei Systeme gelten als Hauptbeispiele des Totalitarismus?",
+     "Welche Systemform unterdrückt Opposition, ohne jeden Lebensbereich durchdringen zu wollen?",
+     "Wessen Bewegung trug als erste den Namen Faschismus?"
+    ],
+    "steps": [
+     "Klären Sie die Begriffe mit Lexika.",
+     "Vergleichen Sie die Merkmale.",
+     "Unterscheiden Sie Alltags- und Fachsprache.",
+     "Wenden Sie die Begriffe auf Beispiele an.",
+     "Achtung: Nicht jede Diktatur ist totalitär – die Unterscheidung hilft, Systeme genauer zu beschreiben."
+    ],
+    "answers": [
+     "Bündel.",
+     "1951.",
+     "Nationalsozialismus und Stalinismus.",
+     "Ein autoritäres System.",
+     "Mussolinis Bewegung."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l09": {
+   "de": {
+    "title": "„Rest-Trauma“ und Kampf ums Staatsgebiet",
+    "theory": "Am 12. November 1918 wurde die Republik Deutschösterreich ausgerufen; die meisten Politiker hielten den Kleinstaat für nicht lebensfähig und wollten den Anschluss an Deutschland. Der Vertrag von Saint-Germain (10. September 1919) verbot den Anschluss, schrieb den Namen „Republik Österreich“ vor und sprach Südtirol Italien, die Sudetengebiete der Tschechoslowakei zu. In Kärnten kämpften Abwehrkämpfer gegen jugoslawische Truppen; bei der Volksabstimmung am 10. Oktober 1920 stimmte die Mehrheit im Abstimmungsgebiet für Österreich. Das Burgenland kam 1921 zu Österreich, Ödenburg (Sopron) blieb nach einer umstrittenen Abstimmung bei Ungarn. In Vorarlberg stimmte 1919 eine große Mehrheit für Verhandlungen über einen Anschluss an die Schweiz.",
+    "sample": "Ein Plakat von 1920 ruft Kärntnerinnen und Kärntner slowenischer Sprache auf, für die „ungeteilte Heimat“ zu stimmen; tatsächlich stimmten auch viele Slowenischsprachige für Österreich (eigene Darstellung).",
+    "worked": "Das Ergebnis zeigt, dass nationale Zugehörigkeit nicht nur von der Sprache abhing, sondern auch von wirtschaftlichen Bindungen und regionaler Identität. Die Kärntner Slowenen erlebten später dennoch Diskriminierung. Der 10. Oktober ist heute Kärntner Landesfeiertag.",
+    "exercises": [
+     "Warum glaubten viele 1918 nicht an Österreichs Lebensfähigkeit?",
+     "Welche Bestimmungen enthielt der Vertrag von Saint-Germain?",
+     "Wie wurde in Kärnten über die Grenze entschieden?",
+     "Wie kam das Burgenland zu Österreich?",
+     "Warum stimmten auch viele Slowenischsprachige für Österreich?"
+    ],
+    "test": [
+     "An welchem Tag wurde Deutschösterreich ausgerufen?",
+     "An welchem Tag unterzeichnete die österreichische Delegation den Vertrag von Saint-Germain?",
+     "An welchem Tag fand die Kärntner Volksabstimmung statt?",
+     "Welche Stadt blieb 1921 bei Ungarn?",
+     "An welchen Staat wollte Vorarlberg 1919 Anschluss suchen?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Lage 1918.",
+     "Erläutern Sie den Friedensvertrag.",
+     "Rekonstruieren Sie die Grenzkonflikte.",
+     "Beurteilen Sie Motive der Abstimmenden.",
+     "Achtung: Der Staatsname „Republik Österreich“ war 1919 eine Vorgabe der Siegermächte, kein Wunsch der Nationalversammlung."
+    ],
+    "answers": [
+     "Am 12. November 1918.",
+     "Am 10. September 1919.",
+     "Am 10. Oktober 1920.",
+     "Ödenburg (Sopron).",
+     "An die Schweiz."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l10": {
+   "de": {
+    "title": "Parteien – Verfassung – Sozialgesetzgebung – Wirtschaftskrisen",
+    "theory": "Die Erste Republik wurde von drei Lagern geprägt: Sozialdemokraten, Christlichsozialen und Deutschnationalen. Bis 1920 regierte eine Koalition aus Sozialdemokraten und Christlichsozialen. Sozialminister Ferdinand Hanusch setzte den Achtstundentag, Betriebsräte, bezahlten Urlaub und 1920 die Arbeiterkammern durch. Am 1. Oktober 1920 beschloss die Nationalversammlung das Bundes-Verfassungsgesetz, an dem der Jurist Hans Kelsen maßgeblich mitwirkte; es schuf einen Bundesstaat und einen Verfassungsgerichtshof. Danach regierten bürgerliche Koalitionen, während das „Rote Wien“ mit Gemeindebauten eigene Sozialpolitik betrieb. Die Hyperinflation wurde 1922 mit einer Völkerbundanleihe (Genfer Protokolle) unter Kanzler Ignaz Seipel bekämpft; 1925 kam der Schilling.",
+    "sample": "Eine Arbeiterfamilie zieht 1927 aus einer feuchten Zimmer-Küche-Wohnung mit Gang-WC in einen Gemeindebau mit Wasser, WC, Waschküche und Kindergarten im Hof (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, warum das Rote Wien für viele Menschen eine echte Verbesserung brachte. Finanziert wurde es über Steuern auf Luxus und Wohnraum, was das bürgerliche Lager scharf kritisierte. So spiegelt der Wohnbau zugleich soziale Reform und politische Spaltung.",
+    "exercises": [
+     "Welche politischen Lager prägten die Erste Republik?",
+     "Welche Sozialgesetze setzte Ferdinand Hanusch durch?",
+     "Was regelte das Bundes-Verfassungsgesetz von 1920?",
+     "Wofür stand die Kommunalpolitik des „Roten Wien“?",
+     "Wie wurde die Inflation bekämpft?"
+    ],
+    "test": [
+     "An welchem Tag wurde das Bundes-Verfassungsgesetz beschlossen?",
+     "Welcher Jurist wirkte maßgeblich an der Verfassung mit?",
+     "Welcher Sozialminister setzte den Achtstundentag durch?",
+     "Wann wurde die Völkerbundanleihe vereinbart?",
+     "Ab welchem Jahr gab es den Schilling?"
+    ],
+    "steps": [
+     "Stellen Sie die drei Lager vor.",
+     "Erläutern Sie Sozialgesetze und Verfassung.",
+     "Beschreiben Sie das Rote Wien.",
+     "Beurteilen Sie Gewinne und Konflikte.",
+     "Achtung: Das Bundes-Verfassungsgesetz von 1920 gilt in überarbeiteter Form bis heute."
+    ],
+    "answers": [
+     "Am 1. Oktober 1920.",
+     "Hans Kelsen.",
+     "Ferdinand Hanusch.",
+     "1922.",
+     "Ab 1925."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l11": {
+   "de": {
+    "title": "Kompetenztraining: Wahlplakate der Ersten Republik",
+    "theory": "Wahlplakate sind Quellen, die Interessen und Ideologien sichtbar machen. In der Ersten Republik arbeiteten alle Lager mit starken Bildern: Die Christlichsozialen warnten vor dem „Bolschewismus“ und beschworen Religion und Familie, die Sozialdemokraten zeigten Arbeiter und Kapitalisten als Gegensätze, die Deutschnationalen und später die Nationalsozialisten verbreiteten antisemitische Feindbilder. Bei der Analyse beschreibt man zuerst Bild, Text, Farben und Komposition, dann ordnet man Partei, Wahljahr und Zielgruppe ein und deutet schließlich Botschaft und Feindbild. Abschließend beurteilt man, welche Werthaltungen dahinterstehen und wie das Plakat die politische Kultur prägte.",
+    "sample": "Ein Plakat zeigt einen riesigen roten Arm, der eine Kirche umklammert; darunter steht eine Warnung, wer rot wähle, zerstöre den Glauben (Beschreibung eines typischen Plakatmotivs).",
+    "worked": "Das Plakat arbeitet mit Angst und Übertreibung: Der politische Gegner wird als zerstörerische Macht dargestellt. Es richtet sich an katholische Wählerinnen und Wähler. Solche Feindbilder trugen dazu bei, dass die Lager einander nicht als Konkurrenten, sondern als Feinde sahen.",
+    "exercises": [
+     "Warum sind Wahlplakate wichtige Quellen?",
+     "Welche Themen betonten die einzelnen Lager?",
+     "In welchen Schritten analysieren Sie ein Plakat?",
+     "Welche Mittel nutzt das beschriebene Plakat?",
+     "Vergleichen Sie Plakate der Ersten Republik mit heutiger Wahlwerbung."
+    ],
+    "test": [
+     "Wovor warnten christlichsoziale Plakate häufig?",
+     "Welche Gegensätze stellten sozialdemokratische Plakate dar?",
+     "Welche Feindbilder verbreiteten deutschnationale und NS-Plakate?",
+     "Womit beginnt die Plakatanalyse?",
+     "Womit endet die Plakatanalyse?"
+    ],
+    "steps": [
+     "Beschreiben Sie Bild und Text.",
+     "Ordnen Sie Partei, Jahr und Zielgruppe ein.",
+     "Deuten Sie Botschaft und Feindbild.",
+     "Beurteilen Sie die Werthaltungen.",
+     "Achtung: Wahlplakate zeigen, wie Parteien sich und andere darstellen wollten – nicht, wie die Gegner tatsächlich waren."
+    ],
+    "answers": [
+     "Vor dem Bolschewismus.",
+     "Arbeiter und Kapitalisten.",
+     "Antisemitische Feindbilder.",
+     "Mit der Beschreibung von Bild, Text und Gestaltung.",
+     "Mit einer Beurteilung der Werthaltungen."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l12": {
+   "de": {
+    "title": "Radikalisierung der Innenpolitik und Justizpalastbrand 1927",
+    "theory": "Beide großen Lager stellten bewaffnete Verbände auf: die bürgerlich-konservative Heimwehr und den sozialdemokratischen Republikanischen Schutzbund. Im burgenländischen Schattendorf schossen am 30. Jänner 1927 Frontkämpfer auf einen Schutzbund-Aufmarsch und töteten einen Kriegsinvaliden und ein Kind. Als ein Geschworenengericht die Schützen am 14. Juli freisprach, zogen am 15. Juli 1927 Tausende Arbeiter zum Justizpalast in Wien, der in Brand gesteckt wurde. Die Polizei schoss in die Menge; fast 90 Menschen starben. 1930 bekannte sich die Heimwehr im Korneuburger Eid offen zum Kampf gegen die parlamentarische Demokratie. Das Vertrauen zwischen den Lagern war zerstört.",
+    "sample": "Zwei Zeitungen berichten am 16. Juli 1927 über dieselben Ereignisse: Die eine spricht vom „Aufruhr des Mobs“, die andere vom „Blutbad an Arbeitern“ (eigene Gegenüberstellung).",
+    "worked": "Die Wortwahl zeigt die Perspektive der jeweiligen Zeitung und ihres Lagers. Für eine eigene Darstellung muss man mehrere Quellen vergleichen, Fakten von Deutungen trennen und fragen, wer schrieb und für wen. So entsteht eine begründete historische Erzählung.",
+    "exercises": [
+     "Welche Wehrverbände standen einander ab den 1920er-Jahren gegenüber?",
+     "Was geschah in Schattendorf?",
+     "Wie kam es zum Brand des Justizpalastes?",
+     "Was bedeutete der Korneuburger Eid?",
+     "Wie gehen Sie mit gegensätzlichen Zeitungsberichten um?"
+    ],
+    "test": [
+     "Wann fielen die Schüsse von Schattendorf?",
+     "An welchem Tag brannte der Justizpalast?",
+     "Wie viele Menschen starben am 15. Juli 1927 ungefähr?",
+     "Wie hieß der Wehrverband der Sozialdemokraten?",
+     "In welchem Jahr legte die Heimwehr den Korneuburger Eid ab?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Wehrverbände.",
+     "Rekonstruieren Sie die Ereignisse 1927.",
+     "Vergleichen Sie Zeitungsberichte.",
+     "Erstellen Sie eine eigene Darstellung.",
+     "Achtung: Der Justizpalastbrand war kein geplanter Aufstand – die sozialdemokratische Führung wurde von der Wut der Demonstrierenden überrascht."
+    ],
+    "answers": [
+     "Am 30. Jänner 1927.",
+     "Am 15. Juli 1927.",
+     "Fast 90.",
+     "Republikanischer Schutzbund.",
+     "1930."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l13": {
+   "de": {
+    "title": "Das Ende der Demokratie: von 1933 zum Bürgerkrieg 1934",
+    "theory": "Am 4. März 1933 traten bei einer Abstimmung im Nationalrat alle drei Präsidenten zurück. Bundeskanzler Engelbert Dollfuß nutzte diese Geschäftsordnungskrise, sprach von einer „Selbstausschaltung des Parlaments“ und verhinderte dessen Wiederzusammentreten. Er regierte mit Notverordnungen, verbot den Schutzbund, die Kommunistische Partei und im Juni 1933 die NSDAP, die mit Terroranschlägen gegen Österreich vorging. Im Februar 1934 eskalierte die Lage: Nach einer Waffensuche im Linzer Hotel Schiff kämpften Schutzbündler vom 12. bis 15. Februar in mehreren Städten gegen Bundesheer, Polizei und Heimwehr. Mehrere hundert Menschen starben, Anführer wurden hingerichtet, die Sozialdemokratische Partei verboten.",
+    "sample": "Ein Gemeindebau in Wien zeigt noch heute Einschusslöcher; eine Gedenktafel erinnert an die Kämpfe im Februar 1934 (eigenes Beispiel eines Erinnerungsorts).",
+    "worked": "Gebäude können zu Quellen und Gedenkorten werden. Über die Bewertung der Februarkämpfe wurde in der Zweiten Republik lange gestritten: als Verteidigung der Demokratie oder als Aufstand. Erst im 21. Jahrhundert beschloss der Nationalrat ein Gesetz zur Rehabilitierung der damals Verurteilten.",
+    "exercises": [
+     "Was geschah am 4. März 1933 im Nationalrat?",
+     "Wie nutzte Dollfuß die Krise?",
+     "Welche Organisationen wurden 1933 verboten?",
+     "Wie kam es zum Bürgerkrieg im Februar 1934?",
+     "Warum ist die Bewertung der Februarkämpfe umstritten?"
+    ],
+    "test": [
+     "An welchem Tag traten die drei Nationalratspräsidenten zurück?",
+     "Wie nannte Dollfuß die Krise des Parlaments?",
+     "Wann wurde die NSDAP in Österreich verboten?",
+     "In welcher Stadt begannen die Februarkämpfe?",
+     "In welchem Jahrhundert wurden die Verurteilten von 1934 gesetzlich rehabilitiert?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Geschäftsordnungskrise.",
+     "Erklären Sie den Weg zur Diktatur.",
+     "Rekonstruieren Sie den Februar 1934.",
+     "Beurteilen Sie unterschiedliche Deutungen.",
+     "Achtung: Das Parlament „schaltete sich nicht selbst aus“ – die Regierung verhinderte bewusst seine Wiedereinberufung."
+    ],
+    "answers": [
+     "Am 4. März 1933.",
+     "„Selbstausschaltung des Parlaments“.",
+     "Im Juni 1933.",
+     "In Linz.",
+     "Im 21. Jahrhundert."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l14": {
+   "de": {
+    "title": "Austrofaschistischer Ständestaat und der „Anschluss“ 1938",
+    "theory": "Mit der Verfassung vom 1. Mai 1934 schuf Dollfuß einen autoritären, katholisch geprägten „Ständestaat“ mit der Vaterländischen Front als Einheitsorganisation; Historiker sprechen vom Austrofaschismus oder Kanzlerdiktatur. Beim NS-Putschversuch am 25. Juli 1934 wurde Dollfuß im Kanzleramt ermordet. Sein Nachfolger Kurt Schuschnigg geriet zunehmend unter Druck Hitlers, besonders nachdem Mussolini sich Deutschland annäherte. Nach dem Berchtesgadener Abkommen im Februar 1938 setzte Schuschnigg eine Volksbefragung an; Hitler erzwang ihre Absage. Am 12. März 1938 marschierte die Wehrmacht ein, am 13. März wurde der „Anschluss“ gesetzlich vollzogen. Viele jubelten, gleichzeitig begannen Verhaftungen und Gewalt gegen Juden.",
+    "sample": "Ein Foto vom 15. März 1938 zeigt eine riesige jubelnde Menge auf dem Heldenplatz; Berichte aus denselben Tagen schildern, wie Jüdinnen und Juden gezwungen wurden, Gehsteige zu schrubben (eigene Gegenüberstellung).",
+    "worked": "Beide Bilder gehören zur Geschichte des März 1938. Lange betonte Österreich nur das „erste Opfer“, ausgeblendet wurden Zustimmung und Mitwirkung vieler. Eine angemessene Darstellung zeigt Opfer, Täter, Mitläufer und Widerständige.",
+    "exercises": [
+     "Welche Merkmale hatte der Ständestaat?",
+     "Was geschah beim Juliputsch 1934?",
+     "Warum geriet Schuschnigg unter Druck?",
+     "Wie verliefen die Tage des „Anschlusses“?",
+     "Warum gehören Jubel und Verfolgung zusammen zur Geschichte des März 1938?"
+    ],
+    "test": [
+     "An welchem Tag trat die Maiverfassung in Kraft?",
+     "Wie hieß die Einheitsorganisation des Ständestaats?",
+     "An welchem Tag wurde Dollfuß ermordet?",
+     "Wer übernahm nach dem Juliputsch 1934 das Kanzleramt?",
+     "An welchem Tag marschierte die Wehrmacht in Österreich ein?"
+    ],
+    "steps": [
+     "Beschreiben Sie das Herrschaftssystem.",
+     "Erklären Sie den Druck von außen.",
+     "Ordnen Sie die Märztage 1938.",
+     "Bewerten Sie die Opferthese kritisch.",
+     "Achtung: Der Ständestaat bekämpfte die Nationalsozialisten, war aber selbst eine Diktatur, die Demokratie und Arbeiterbewegung unterdrückte."
+    ],
+    "answers": [
+     "Am 1. Mai 1934.",
+     "Die Vaterländische Front.",
+     "Am 25. Juli 1934.",
+     "Kurt Schuschnigg.",
+     "Am 12. März 1938."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l15": {
+   "de": {
+    "title": "Die Nationalsozialisten errichten eine Diktatur",
+    "theory": "Die NSDAP war bis 1928 eine Splitterpartei. In der Weltwirtschaftskrise wuchs sie rasch und wurde im Juli 1932 stärkste Partei im Reichstag. Am 30. Jänner 1933 ernannte Reichspräsident Hindenburg Adolf Hitler zum Reichskanzler, gedrängt von konservativen Politikern, die ihn „einrahmen“ wollten. Nach dem Reichstagsbrand (27. Februar 1933) setzte eine Notverordnung Grundrechte außer Kraft. Mit dem Ermächtigungsgesetz vom März 1933 konnte die Regierung Gesetze ohne Parlament beschließen. Es folgten die Gleichschaltung von Ländern, Gewerkschaften und Medien, das Verbot aller anderen Parteien und Bücherverbrennungen. Nach Hindenburgs Tod im August 1934 vereinte Hitler die Ämter als „Führer und Reichskanzler“.",
+    "sample": "Eine Zeitleiste zeigt: Jänner 1933 Kanzler, Februar Grundrechte aufgehoben, März Ermächtigungsgesetz, Juli Einparteienstaat (eigene Zeitleiste).",
+    "worked": "Die Zeitleiste macht das Tempo sichtbar: Innerhalb eines halben Jahres wurde eine Republik zur Diktatur. Der Weg führte formal oft über Gesetze und Verordnungen, begleitet von Terror auf der Straße. Man spricht deshalb von „legaler Revolution“ in Anführungszeichen.",
+    "exercises": [
+     "Wie wurde die NSDAP zur Massenpartei?",
+     "Wer verhalf Hitler zur Kanzlerschaft?",
+     "Welche Folgen hatte die Reichstagsbrandverordnung?",
+     "Was ermöglichte das Ermächtigungsgesetz?",
+     "Warum spricht man nur in Anführungszeichen von „legaler Revolution“?"
+    ],
+    "test": [
+     "Wann wurde die NSDAP stärkste Partei im Reichstag?",
+     "An welchem Tag wurde Hitler Reichskanzler?",
+     "Wann brannte der Reichstag?",
+     "In welchem Monat wurde das Ermächtigungsgesetz beschlossen?",
+     "Wann starb Reichspräsident Hindenburg?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Aufstieg der NSDAP.",
+     "Ordnen Sie die Schritte zur Diktatur.",
+     "Erklären Sie die Gleichschaltung.",
+     "Beurteilen Sie die Rolle konservativer Eliten.",
+     "Achtung: Hitler wurde nie von einer Mehrheit gewählt – die NSDAP erreichte in den freien Reichstagswahlen 1932 höchstens rund 37 Prozent."
+    ],
+    "answers": [
+     "Im Juli 1932.",
+     "Am 30. Jänner 1933.",
+     "Am 27. Februar 1933.",
+     "Im März 1933.",
+     "Im August 1934."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l16": {
+   "de": {
+    "title": "Die nationalsozialistische Weltanschauung",
+    "theory": "Im Zentrum der NS-Ideologie stand ein biologischer Rassismus: Menschen wurden in angeblich höher- und minderwertige „Rassen“ eingeteilt, die „arische“ an die Spitze gestellt. Der Antisemitismus erklärte Jüdinnen und Juden zum Feind schlechthin. Der Sozialdarwinismus übertrug den „Kampf ums Dasein“ auf Völker. Die „Volksgemeinschaft“ sollte alle „Volksgenossen“ vereinen und schloss Juden, Roma und Sinti, Behinderte, politische Gegner und andere aus. Nach dem Führerprinzip galt der Wille Hitlers als oberstes Gesetz. Außenpolitisch strebte Hitler nach „Lebensraum im Osten“. Diese Ideen waren pseudowissenschaftlich, aber Grundlage für Krieg und Völkermord.",
+    "sample": "Ein Schulbuch von 1938 rechnet Kindern vor, wie viel die Pflege eines kranken Menschen kostet und wie viele Wohnungen man dafür bauen könne (sinngemäße Beschreibung eines Aufgabentyps).",
+    "worked": "Die Aufgabe zeigt, wie Ideologie in harmlos wirkende Bereiche wie den Mathematikunterricht eindrang. Kranke Menschen wurden als Kostenfaktor dargestellt. Diese Denkweise bereitete die Morde an Kranken und Behinderten (Aktion T4) gedanklich vor.",
+    "exercises": [
+     "Was bedeutet biologischer Rassismus?",
+     "Welche Rolle spielte der Antisemitismus?",
+     "Wen schloss die „Volksgemeinschaft“ aus?",
+     "Was bedeutete das Führerprinzip?",
+     "Wie drang Ideologie in den Schulunterricht ein?"
+    ],
+    "test": [
+     "Wie hieß das außenpolitische Ziel Hitlers im Osten?",
+     "Welche Theorie übertrug den Kampf ums Dasein auf Völker?",
+     "Welcher Begriff bezeichnete die erwünschte Gemeinschaft der „Volksgenossen“?",
+     "Wessen Wille galt nach dem Führerprinzip als oberstes Gesetz?",
+     "Wie hieß die Mordaktion an Kranken und Behinderten?"
+    ],
+    "steps": [
+     "Nennen Sie die Kernelemente.",
+     "Erklären Sie Inklusion und Ausgrenzung.",
+     "Analysieren Sie Ideologie in Alltagsmaterialien.",
+     "Beurteilen Sie den pseudowissenschaftlichen Charakter.",
+     "Achtung: Es gibt keine menschlichen „Rassen“ im biologischen Sinn – die NS-Rassenlehre hatte keine wissenschaftliche Grundlage."
+    ],
+    "answers": [
+     "„Lebensraum im Osten“.",
+     "Sozialdarwinismus.",
+     "Volksgemeinschaft.",
+     "Hitlers Wille.",
+     "Aktion T4."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l17": {
+   "de": {
+    "title": "Die Gesellschaft unter dem Hakenkreuz",
+    "theory": "Das NS-Regime wollte alle Lebensbereiche erfassen. Jugendliche wurden in der Hitlerjugend (HJ) und im Bund Deutscher Mädel (BDM) organisiert; 1936 wurde die HJ zur Staatsjugend erklärt, ab 1939 galt die Jugenddienstpflicht. Die Organisation „Kraft durch Freude“ bot billige Reisen und Freizeit an, der günstige „Volksempfänger“ brachte Propaganda in jede Wohnung. Frauen sollten vor allem Mütter sein; kinderreiche Mütter erhielten das Mutterkreuz. Arbeitsbeschaffung und Rüstung senkten die Arbeitslosigkeit. Wer nicht dazugehören sollte, wurde verfolgt: politische Gegner, Juden, Roma und Sinti, Homosexuelle, Zeugen Jehovas. In der Tötungsanstalt Hartheim bei Linz wurden Tausende kranke und behinderte Menschen ermordet.",
+    "sample": "Eine Zeitzeugin erinnert sich an fröhliche BDM-Lager mit Liedern am Lagerfeuer; ihre jüdische Schulfreundin durfte ab 1938 nicht mehr in dieselbe Schule gehen (eigenes Beispiel).",
+    "worked": "Zustimmung und Ausgrenzung waren zwei Seiten derselben Politik. Viele erlebten Gemeinschaft, Aufstieg und Freizeitangebote und übersahen die Verfolgung oder nahmen sie hin. Erinnerungen von Zeitzeugen sind daher wertvoll, müssen aber mit anderen Quellen verglichen werden.",
+    "exercises": [
+     "Wie erfasste das Regime Jugendliche?",
+     "Welche Freizeit- und Medienangebote gab es?",
+     "Welches Frauenbild vertrat der Nationalsozialismus?",
+     "Welche Gruppen wurden verfolgt?",
+     "Warum erinnern sich Zeitzeugen sehr unterschiedlich an diese Zeit?"
+    ],
+    "test": [
+     "In welcher Organisation wurden Mädchen im NS-Staat erfasst?",
+     "Ab welchem Jahr galt die Jugenddienstpflicht?",
+     "Welche Organisation bot billige Urlaubsreisen an?",
+     "Wie hieß das billige Radiogerät der NS-Zeit?",
+     "Wo lag die Tötungsanstalt Hartheim?"
+    ],
+    "steps": [
+     "Beschreiben Sie Jugend- und Freizeitorganisationen.",
+     "Erklären Sie das Frauenbild.",
+     "Nennen Sie verfolgte Gruppen.",
+     "Vergleichen Sie Zeitzeugenberichte mit anderen Quellen.",
+     "Achtung: Der Rückgang der Arbeitslosigkeit beruhte großteils auf Aufrüstung und Schulden – er war auf Krieg ausgerichtet."
+    ],
+    "answers": [
+     "Bund Deutscher Mädel (BDM).",
+     "Ab 1939.",
+     "„Kraft durch Freude“.",
+     "Volksempfänger.",
+     "Bei Linz."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l18": {
+   "de": {
+    "title": "Kompetenztraining: politische Reden im Nationalsozialismus – die Sportpalastrede",
+    "theory": "Politische Reden sind eine eigene Quellengattung: Sie wurden für ein Publikum und einen Anlass geschrieben, nutzen rhetorische Mittel und entfalten ihre Wirkung durch Vortrag, Inszenierung und Verbreitung. Am 18. Februar 1943, kurz nach der Niederlage der 6. Armee in Stalingrad, hielt Propagandaminister Joseph Goebbels im Berliner Sportpalast eine Rede, in der er fragte: „Wollt ihr den totalen Krieg?“ Das Publikum war sorgfältig ausgewählt, die Zustimmung wurde im Radio und in der Wochenschau verbreitet. Bei der Analyse fragt man nach Redner, Ort, Zeit, Publikum, Aufbau, Wortwahl, Wiederholungen, Feindbildern und beabsichtigter Wirkung.",
+    "sample": "Ein Ausschnitt aus der Wochenschau zeigt jubelnde Menschen, die auf Fragen des Redners im Chor „Ja!“ rufen (Beschreibung einer Filmsequenz).",
+    "worked": "Die Szene wirkt wie spontane Zustimmung, war aber inszeniert: Das Publikum bestand aus ausgewählten Parteimitgliedern, Rednerfragen waren auf Zustimmung angelegt. Berücksichtigt man die Gattung, erkennt man die Rede als Propaganda für Mobilisierung, nicht als Abbild der Stimmung der Bevölkerung.",
+    "exercises": [
+     "Was kennzeichnet politische Reden als Quellengattung?",
+     "In welcher Lage hielt Goebbels die Sportpalastrede?",
+     "Welche Mittel setzte er ein?",
+     "Wie wurde die Rede verbreitet?",
+     "Warum ist der Jubel in der Wochenschau kein Beleg für die Stimmung im Volk?"
+    ],
+    "test": [
+     "An welchem Tag hielt Goebbels die Sportpalastrede?",
+     "Welche Niederlage ging der Rede unmittelbar voraus?",
+     "Welche Frage stellte Goebbels dem Publikum?",
+     "In welcher Stadt stand der Sportpalast?",
+     "In welchem Medium wurde der Jubel im Kino gezeigt?"
+    ],
+    "steps": [
+     "Klären Sie Redner, Anlass und Publikum.",
+     "Untersuchen Sie Aufbau und Rhetorik.",
+     "Erschließen Sie die Inszenierung.",
+     "Beurteilen Sie die beabsichtigte Wirkung.",
+     "Achtung: Eine Rede zeigt, was gesagt werden sollte – über die wirkliche Meinung der Zuhörenden sagt sie wenig aus."
+    ],
+    "answers": [
+     "Am 18. Februar 1943.",
+     "Die Niederlage in Stalingrad.",
+     "„Wollt ihr den totalen Krieg?“",
+     "In Berlin.",
+     "In der Wochenschau."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l19": {
+   "de": {
+    "title": "NS-Ideologie im Spielfilm: Propagandafilm und heutige Darstellung",
+    "theory": "Das NS-Regime setzte Filme gezielt ein: Leni Riefenstahls „Triumph des Willens“ (1935) inszenierte den Reichsparteitag, Spielfilme wie „Jud Süß“ (1940) verbreiteten Antisemitismus unter dem Deckmantel der Unterhaltung. Heutige Spielfilme über die NS-Zeit sind dagegen Darstellungen aus der Rückschau. Der Spielfilm „Napola – Elite für den Führer“ (2004) erzählt von einem Jugendlichen an einer nationalsozialistischen Eliteschule und zeigt Verführung, Drill und Gewalt. Bei der Analyse eines Spielfilms unterscheidet man Quelle (Film aus der Zeit) und Darstellung (späterer Film), fragt nach Absicht, Gestaltung (Kamera, Musik, Figuren) und historischer Genauigkeit.",
+    "sample": "In einer Filmszene erkämpft sich ein Junge durch Boxen den Platz an der Eliteschule; Musik und Zeitlupe lassen den Sieg zunächst glanzvoll wirken, später zeigt der Film die Härte und den Zwang dahinter (beschriebene Szene).",
+    "worked": "Filmische Mittel lenken Gefühle. Ein heutiger Spielfilm kann zeigen, wie anziehend NS-Ideologie für Jugendliche wirkte, und sie zugleich kritisch brechen. Er bleibt aber eine Erzählung mit erfundenen Figuren und ersetzt keine Fachdarstellung.",
+    "exercises": [
+     "Wie nutzte das NS-Regime den Film?",
+     "Was unterscheidet einen NS-Propagandafilm von einem heutigen Spielfilm über die NS-Zeit?",
+     "Worum geht es in „Napola“?",
+     "Welche filmischen Mittel untersuchen Sie?",
+     "Warum ersetzt ein Spielfilm keine Fachdarstellung?"
+    ],
+    "test": [
+     "Welchen Parteitagsfilm drehte Leni Riefenstahl 1935?",
+     "Welcher antisemitische Spielfilm erschien 1940?",
+     "In welchem Jahr erschien der Spielfilm „Napola“?",
+     "Welche Schulform steht im Mittelpunkt von „Napola“?",
+     "Ist ein Film von 2004 über die NS-Zeit eine Quelle oder eine Darstellung?"
+    ],
+    "steps": [
+     "Unterscheiden Sie Quelle und Darstellung.",
+     "Untersuchen Sie Kamera, Musik und Figuren.",
+     "Prüfen Sie historische Genauigkeit.",
+     "Beurteilen Sie Wirkung und Absicht.",
+     "Achtung: Auch kritische Filme können NS-Ästhetik unbeabsichtigt anziehend wirken lassen."
+    ],
+    "answers": [
+     "„Triumph des Willens“.",
+     "„Jud Süß“.",
+     "2004.",
+     "Eine nationalsozialistische Eliteschule.",
+     "Eine Darstellung."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l20": {
+   "de": {
+    "title": "Vorstufen des Zweiten Weltkriegs",
+    "theory": "In den 1930er-Jahren zerbrach die Friedensordnung. Japan besetzte 1931 die Mandschurei und begann 1937 einen Krieg gegen China. Italien eroberte 1935/36 Abessinien (Äthiopien) unter Einsatz von Giftgas. Das Deutsche Reich trat 1933 aus dem Völkerbund aus, führte 1935 die Wehrpflicht ein, besetzte 1936 das entmilitarisierte Rheinland und vollzog 1938 den „Anschluss“ Österreichs. Im Münchner Abkommen (September 1938) stimmten Großbritannien und Frankreich der Abtretung der Sudetengebiete zu – die sogenannte Appeasement-Politik. Im März 1939 besetzte die Wehrmacht die „Rest-Tschechei“. Am 23. August 1939 schlossen Hitler und Stalin einen Nichtangriffspakt mit geheimem Zusatzprotokoll zur Teilung Osteuropas.",
+    "sample": "Der britische Premier Chamberlain hält 1938 bei seiner Rückkehr aus München ein Papier hoch und verkündet „Frieden für unsere Zeit“; ein Jahr später beginnt der Krieg (eigene Darstellung bekannter Ereignisse).",
+    "worked": "Im Rückblick gilt Appeasement oft als naive Schwäche. Zeitgenossen hatten aber Gründe: Erinnerung an den Ersten Weltkrieg, unzureichende Rüstung und Hoffnung auf Verhandlungen. Wer historische Entscheidungen beurteilt, unterscheidet zwischen damaligem Wissen und heutiger Kenntnis der Folgen.",
+    "exercises": [
+     "Wie ging Japan in Ostasien vor?",
+     "Welchen Krieg führte Italien 1935/36?",
+     "Welche Schritte setzte das Deutsche Reich bis 1939?",
+     "Was war die Appeasement-Politik?",
+     "Warum muss man bei der Beurteilung von Appeasement zwischen damaligem und heutigem Wissen unterscheiden?"
+    ],
+    "test": [
+     "Wann besetzte Japan die Mandschurei?",
+     "Welches afrikanische Land eroberte Italien 1935/36?",
+     "Wann besetzte die Wehrmacht das Rheinland?",
+     "Wann wurde das Münchner Abkommen geschlossen?",
+     "An welchem Tag schlossen Hitler und Stalin ihren Pakt?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Expansion Japans und Italiens.",
+     "Ordnen Sie die deutschen Schritte chronologisch.",
+     "Erklären Sie Appeasement.",
+     "Beurteilen Sie Entscheidungen aus damaliger Sicht.",
+     "Achtung: Der Hitler-Stalin-Pakt enthielt ein geheimes Protokoll, das Polen und das Baltikum in Einflusszonen teilte."
+    ],
+    "answers": [
+     "1931.",
+     "Abessinien (Äthiopien).",
+     "1936.",
+     "Im September 1938.",
+     "Am 23. August 1939."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l21": {
+   "de": {
+    "title": "Der Zweite Weltkrieg",
+    "theory": "Mit dem Überfall auf Polen am 1. September 1939 begann der Zweite Weltkrieg in Europa. Die Wehrmacht besetzte 1940 Dänemark, Norwegen, die Benelux-Staaten und Frankreich. Am 22. Juni 1941 griff das Deutsche Reich die Sowjetunion an; der Krieg im Osten wurde als rassistischer Vernichtungskrieg geführt. Nach dem japanischen Angriff auf Pearl Harbor im Dezember 1941 traten die USA in den Krieg ein. Die Niederlage in Stalingrad Anfang 1943 war ein Wendepunkt, im Juni 1944 landeten die Alliierten in der Normandie. Am 8. Mai 1945 trat die bedingungslose Kapitulation Deutschlands in Kraft. Nach den Atombombenabwürfen auf Hiroshima und Nagasaki kapitulierte Japan am 2. September 1945. Insgesamt starben 60 bis 70 Millionen Menschen, die Mehrheit Zivilisten.",
+    "sample": "Eine Geschichtskarte zeigt mit Farben die größte Ausdehnung des deutschen Machtbereichs 1942 und mit Pfeilen die Vorstöße der Alliierten bis 1945 (Beschreibung einer Geschichtskarte).",
+    "worked": "Mit der Karte lässt sich der Kriegsverlauf rekonstruieren: Expansion bis 1942, dann Rückzug an allen Fronten. Karten zeigen aber nicht das Leid der Menschen, die Verbrechen hinter den Fronten oder den Alltag. Sie müssen mit anderen Quellen ergänzt werden.",
+    "exercises": [
+     "Wie begann der Zweite Weltkrieg in Europa?",
+     "Warum spricht man im Osten von einem Vernichtungskrieg?",
+     "Wie wurde der Krieg zum Weltkrieg?",
+     "Welche Wendepunkte gab es?",
+     "Was kann eine Geschichtskarte zum Krieg zeigen und was nicht?"
+    ],
+    "test": [
+     "An welchem Tag überfiel die Wehrmacht Polen?",
+     "An welchem Tag griff das Deutsche Reich die Sowjetunion an?",
+     "Welcher Angriff führte zum Kriegseintritt der USA?",
+     "Wann landeten die Alliierten in der Normandie?",
+     "Wann kapitulierte Japan?"
+    ],
+    "steps": [
+     "Ordnen Sie die Phasen des Krieges.",
+     "Rekonstruieren Sie den Verlauf mit der Karte.",
+     "Erklären Sie den Vernichtungskrieg.",
+     "Ergänzen Sie die Karte durch Quellen zum Alltag.",
+     "Achtung: Der Krieg in Europa endete im Mai 1945, der Weltkrieg aber erst mit der Kapitulation Japans im September."
+    ],
+    "answers": [
+     "Am 1. September 1939.",
+     "Am 22. Juni 1941.",
+     "Der Angriff auf Pearl Harbor.",
+     "Im Juni 1944.",
+     "Am 2. September 1945."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l22": {
+   "de": {
+    "title": "Vom Antisemitismus zum Holocaust",
+    "theory": "Die Verfolgung der Jüdinnen und Juden steigerte sich schrittweise: Boykott jüdischer Geschäfte 1933, Ausschluss aus Beamtenschaft und Berufen, die Nürnberger Gesetze 1935, die sie zu Bürgern minderen Rechts machten. In Wien kam es nach dem „Anschluss“ 1938 zu besonders brutalen Demütigungen und Beraubungen („Arisierung“). Im Novemberpogrom vom 9./10. November 1938 wurden Synagogen zerstört, Tausende verhaftet. Nach Kriegsbeginn folgten Ghettos, Massenerschießungen durch Einsatzgruppen in Osteuropa und ab 1941/42 Vernichtungslager. Auf der Wannsee-Konferenz am 20. Jänner 1942 koordinierten Beamte die Deportationen. Rund sechs Millionen Juden wurden ermordet, darunter rund 65.000 aus Österreich; auch Roma und Sinti wurden Opfer eines Völkermords.",
+    "sample": "Eine Wiener Familie verliert 1938 ihre Wohnung an einen Nachbarn, 1939 flieht die Tochter mit einem Kindertransport nach England, die Eltern werden 1942 deportiert (eigenes, typisches Beispiel).",
+    "worked": "Das Beispiel macht die einzelnen Stufen sichtbar: Beraubung, Vertreibung, Deportation, Mord. Es zeigt auch, dass Nachbarn profitierten. Persönliche Lebensgeschichten machen die abstrakte Zahl von sechs Millionen vorstellbar und verhindern, dass Opfer nur als Masse erscheinen.",
+    "exercises": [
+     "In welchen Stufen steigerte sich die Verfolgung?",
+     "Was regelten die Nürnberger Gesetze?",
+     "Was geschah in Österreich nach dem „Anschluss“?",
+     "Wie wurde der Völkermord organisiert?",
+     "Warum sind einzelne Lebensgeschichten für das Verständnis wichtig?"
+    ],
+    "test": [
+     "In welchem Jahr machten die Nürnberger Gesetze Juden zu Bürgern minderen Rechts?",
+     "In welcher Nacht fand der Novemberpogrom statt?",
+     "An welchem Tag fand die Wannsee-Konferenz statt?",
+     "Wie viele Jüdinnen und Juden aus Österreich wurden etwa ermordet?",
+     "Welche weitere Gruppe wurde Opfer eines Völkermords?"
+    ],
+    "steps": [
+     "Ordnen Sie die Stufen der Verfolgung.",
+     "Beschreiben Sie die Lage in Wien 1938.",
+     "Erklären Sie die Organisation des Mordes.",
+     "Erzählen Sie Geschichte aus Sicht einzelner Opfer.",
+     "Achtung: Der Holocaust war kein plötzlicher Ausbruch, sondern das Ergebnis vieler Entscheidungen und Mitwirkender."
+    ],
+    "answers": [
+     "1935.",
+     "In der Nacht vom 9. auf den 10. November 1938.",
+     "Am 20. Jänner 1942.",
+     "Rund 65.000.",
+     "Roma und Sinti."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l23": {
+   "de": {
+    "title": "Widerstand, Täter und Erinnerungskulturen",
+    "theory": "Widerstand gegen den Nationalsozialismus kam aus verschiedenen Gruppen: Kommunisten und Sozialisten, Katholiken, Monarchisten, Kärntner Slowenen als Partisanen, Einzelne wie der Innviertler Bauer Franz Jägerstätter, der den Wehrdienst verweigerte und 1943 hingerichtet wurde. In Deutschland verteilte die „Weiße Rose“ Flugblätter, am 20. Juli 1944 scheiterte das Attentat Stauffenbergs auf Hitler. Nach 1945 verstand sich Österreich lange als „erstes Opfer“ und berief sich auf die Moskauer Deklaration von 1943. Erst die Waldheim-Debatte 1986 und die Rede von Bundeskanzler Franz Vranitzky 1991 über die Mitverantwortung von Österreichern veränderten die Erinnerungskultur. Seit 1997 ist der 5. Mai Gedenktag gegen Gewalt und Rassismus.",
+    "sample": "Auf dem Wiener Judenplatz steht seit 2000 ein Mahnmal in Form einer Bibliothek mit nach innen gekehrten Büchern, die man nicht öffnen kann (Beschreibung eines Mahnmals).",
+    "worked": "Das Mahnmal stellt den Verlust dar: die ungeschriebenen und ungelesenen Geschichten der ermordeten Menschen. Denkmäler und Gedenktage sind Ausdruck einer bestimmten Erinnerungskultur. Wer sie untersucht, stellt eigene Fragen: Wer wird erinnert, wer nicht, und seit wann?",
+    "exercises": [
+     "Aus welchen Gruppen kam Widerstand?",
+     "Wofür steht Franz Jägerstätter?",
+     "Was besagte die Opferthese?",
+     "Was veränderte die Erinnerungskultur ab 1986?",
+     "Welche Fragen stellen Sie an ein Mahnmal?"
+    ],
+    "test": [
+     "Wann wurde Franz Jägerstätter hingerichtet?",
+     "An welchem Tag scheiterte das Attentat Stauffenbergs?",
+     "Auf welche Erklärung von 1943 berief sich die Opferthese?",
+     "In welchem Jahr sprach Vranitzky über die Mitverantwortung von Österreichern?",
+     "Seit wann ist der 5. Mai Gedenktag gegen Gewalt und Rassismus?"
+    ],
+    "steps": [
+     "Beschreiben Sie Formen des Widerstands.",
+     "Unterscheiden Sie Täter, Mitläufer, Opfer und Widerständige.",
+     "Erklären Sie den Wandel der Erinnerung.",
+     "Formulieren Sie eigene Fragen an Erinnerungsorte.",
+     "Achtung: Die Moskauer Deklaration nannte Österreich zwar Opfer, erinnerte aber auch an seine Mitverantwortung am Krieg."
+    ],
+    "answers": [
+     "1943.",
+     "Am 20. Juli 1944.",
+     "Auf die Moskauer Deklaration.",
+     "1991.",
+     "Seit 1997."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l24": {
+   "de": {
+    "title": "Der Beginn des Kalten Krieges",
+    "theory": "Nach 1945 zerfiel die Anti-Hitler-Koalition. Die USA und die Sowjetunion standen für gegensätzliche Systeme: liberale Demokratie und Marktwirtschaft gegen kommunistische Einparteienherrschaft und Planwirtschaft. Winston Churchill sprach im März 1946 von einem „Eisernen Vorhang“ quer durch Europa. Mit der Truman-Doktrin 1947 versprachen die USA, „freie Völker“ gegen kommunistischen Druck zu unterstützen; der Marshallplan half beim Wiederaufbau Westeuropas, auch Österreichs. Die Sowjetunion blockierte 1948/49 West-Berlin, das die Westmächte über eine Luftbrücke versorgten. 1949 wurden die NATO sowie die Bundesrepublik Deutschland und die DDR gegründet, 1955 der Warschauer Pakt.",
+    "sample": "Ein Berliner Kind winkt 1948 einem tief fliegenden Transportflugzeug zu, aus dem kleine Fallschirme mit Süßigkeiten fallen (eigenes Beispiel zur „Rosinenbomber“-Erinnerung).",
+    "worked": "Die Luftbrücke wurde in Westdeutschland zum Symbol des Zusammenhalts mit den USA. Aus einer Konfrontation ohne direkten Krieg zwischen den Supermächten wurde ein Konflikt, der Politik, Wirtschaft, Kultur und Alltag über vier Jahrzehnte prägte – deshalb „Kalter“ Krieg.",
+    "exercises": [
+     "Warum zerfiel die Anti-Hitler-Koalition?",
+     "Was meinte Churchill mit dem „Eisernen Vorhang“?",
+     "Was versprachen Truman-Doktrin und Marshallplan?",
+     "Wie verlief die Berlin-Blockade?",
+     "Warum spricht man von einem „Kalten“ Krieg?"
+    ],
+    "test": [
+     "Wann sprach Churchill vom Eisernen Vorhang?",
+     "In welchem Jahr wurde die Truman-Doktrin verkündet?",
+     "Wie lange dauerte die Berlin-Blockade?",
+     "In welchem Jahr gründeten westliche Staaten die NATO?",
+     "In welchem Jahr gründeten die Ostblockstaaten ihr Militärbündnis?"
+    ],
+    "steps": [
+     "Vergleichen Sie die beiden Systeme.",
+     "Ordnen Sie die Ereignisse 1946 bis 1955.",
+     "Erklären Sie die Blockbildung.",
+     "Beurteilen Sie den Begriff Kalter Krieg.",
+     "Achtung: „Kalt“ war der Krieg nur in Europa – in Asien, Afrika und Lateinamerika gab es heiße Stellvertreterkriege."
+    ],
+    "answers": [
+     "Im März 1946.",
+     "1947.",
+     "Von 1948 bis 1949.",
+     "1949.",
+     "1955."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l25": {
+   "de": {
+    "title": "Verfestigung, Lockerung und Krisen der Blöcke",
+    "theory": "Die Sowjetunion hielt ihren Machtbereich mit Gewalt zusammen: 1953 schlug sie den Aufstand in der DDR nieder, im Herbst 1956 den ungarischen Volksaufstand, 1968 den „Prager Frühling“ in der Tschechoslowakei. Österreich nahm 1956 rund 180.000 Flüchtlinge aus Ungarn auf, die meisten zogen weiter. Am 13. August 1961 ließ die DDR-Führung die Berliner Mauer errichten. Im Oktober 1962 brachte die Kubakrise die Welt an den Rand eines Atomkriegs. Stellvertreterkriege wurden in Korea (1950–1953) und Vietnam geführt. Ab den späten 1960er-Jahren folgte eine Phase der Entspannung, die 1975 in der KSZE-Schlussakte von Helsinki mündete, in der auch Menschenrechte vereinbart wurden.",
+    "sample": "Ein Grenzsoldat der DDR springt im August 1961 über den noch niedrigen Stacheldraht nach West-Berlin; das Foto geht um die Welt (Beschreibung eines bekannten Fotos).",
+    "worked": "Das Bild zeigt, dass die Mauer vor allem gegen die eigene Bevölkerung gerichtet war, die in großer Zahl in den Westen abwanderte. Die offizielle Bezeichnung „antifaschistischer Schutzwall“ war Propaganda. Bilder wie dieses prägten die westliche Sicht auf den Ostblock.",
+    "exercises": [
+     "Wie hielt die Sowjetunion ihren Machtbereich zusammen?",
+     "Welche Rolle spielte Österreich 1956?",
+     "Warum wurde die Berliner Mauer gebaut?",
+     "Warum war die Kubakrise so gefährlich?",
+     "Was brachte die Entspannungspolitik?"
+    ],
+    "test": [
+     "Wann wurde der ungarische Volksaufstand niedergeschlagen?",
+     "Wie viele Flüchtlinge aus Ungarn nahm Österreich etwa auf?",
+     "An welchem Tag begann der Bau der Berliner Mauer?",
+     "Wann fand die Kubakrise statt?",
+     "In welcher Stadt wurde 1975 die KSZE-Schlussakte unterzeichnet?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Aufstände im Ostblock.",
+     "Erklären Sie Mauerbau und Kubakrise.",
+     "Unterscheiden Sie Konfrontation und Entspannung.",
+     "Beurteilen Sie die Bedeutung der KSZE.",
+     "Achtung: Die KSZE-Schlussakte stärkte Bürgerrechtsgruppen im Osten, weil sie sich auf die unterschriebenen Menschenrechte berufen konnten."
+    ],
+    "answers": [
+     "Im Herbst 1956.",
+     "Rund 180.000.",
+     "Am 13. August 1961.",
+     "Im Oktober 1962.",
+     "In Helsinki."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l26": {
+   "de": {
+    "title": "Von der Sowjetunion zur GUS und das Ende der Volksdemokratien",
+    "theory": "Ab 1985 versuchte Michail Gorbatschow die erstarrte Sowjetunion mit Glasnost (Offenheit) und Perestroika (Umbau) zu reformieren. Er verzichtete darauf, die Herrschaft in Osteuropa mit Gewalt zu sichern. 1989 brachen die kommunistischen Regime in Polen, Ungarn, der DDR, der Tschechoslowakei, Bulgarien und Rumänien zusammen. Am 27. Juni 1989 durchschnitten die Außenminister Alois Mock und Gyula Horn symbolisch den Grenzzaun zwischen Österreich und Ungarn. In Leipzig riefen Demonstrierende „Wir sind das Volk“; am 9. November 1989 fiel die Berliner Mauer, am 3. Oktober 1990 wurde Deutschland vereinigt. Im Dezember 1991 löste sich die Sowjetunion auf; die meisten Nachfolgestaaten bildeten die Gemeinschaft Unabhängiger Staaten (GUS).",
+    "sample": "Eine Leipziger Demonstrantin erzählt später, sie habe im Oktober 1989 Angst gehabt, dass Panzer kommen; doch die Demonstrationen blieben friedlich (eigenes, typisches Beispiel einer Erinnerung).",
+    "worked": "Dass die Umbrüche von 1989 meist gewaltfrei blieben, war nicht selbstverständlich – in Rumänien gab es Hunderte Tote. Der Ruf „Wir sind das Volk“ beanspruchte, was die DDR-Führung immer behauptet hatte, und wurde so zur Waffe gegen sie.",
+    "exercises": [
+     "Was wollte Gorbatschow mit Glasnost und Perestroika?",
+     "Warum konnten die Regime in Osteuropa 1989 stürzen?",
+     "Welche Rolle spielte die österreichisch-ungarische Grenze?",
+     "Was bedeutete der Ruf „Wir sind das Volk“?",
+     "Wie endete die Sowjetunion?"
+    ],
+    "test": [
+     "Ab welchem Jahr führte Gorbatschow die Sowjetunion?",
+     "An welchem Tag durchschnitten Mock und Horn den Grenzzaun?",
+     "An welchem Tag wurde die Mauer in Berlin geöffnet?",
+     "An welchem Tag wurde Deutschland vereinigt?",
+     "Wann löste sich die Sowjetunion auf?"
+    ],
+    "steps": [
+     "Erklären Sie die Reformen Gorbatschows.",
+     "Ordnen Sie die Umbrüche 1989.",
+     "Beschreiben Sie die Rolle Österreichs.",
+     "Beurteilen Sie, warum die Umbrüche meist friedlich blieben.",
+     "Achtung: Der Grenzzaun war zum Zeitpunkt des Fototermins bereits weitgehend abgebaut – das Bild war eine symbolische Inszenierung."
+    ],
+    "answers": [
+     "Ab 1985.",
+     "Am 27. Juni 1989.",
+     "Am 9. November 1989.",
+     "Am 3. Oktober 1990.",
+     "Im Dezember 1991."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l27": {
+   "de": {
+    "title": "Jugoslawien: Zerfall und sieben neue Staaten",
+    "theory": "Unter Josip Broz Tito war Jugoslawien ein sozialistischer, aber blockfreier Bundesstaat aus sechs Republiken. Nach Titos Tod 1980 verschärften Wirtschaftskrise und Nationalismus die Gegensätze. 1991 erklärten Slowenien und Kroatien ihre Unabhängigkeit; es folgten Kriege. Im Bosnienkrieg 1992–1995 kam es zu „ethnischen Säuberungen“, Lagern und Massenvergewaltigungen; im Juli 1995 ermordeten bosnisch-serbische Truppen in Srebrenica rund 8.000 bosniakische Männer und Jungen. Das Abkommen von Dayton beendete 1995 den Krieg. 1999 griff die NATO im Kosovokonflikt ein. Heute gibt es sieben Nachfolgestaaten: Slowenien, Kroatien, Bosnien und Herzegowina, Serbien, Montenegro, Nordmazedonien und Kosovo.",
+    "sample": "In Wien besucht eine Schülerin mit Eltern aus Bosnien den Unterricht; ihre Großeltern kamen 1992 als Kriegsflüchtlinge nach Österreich (eigenes Beispiel).",
+    "worked": "Die Jugoslawienkriege sind auch Teil der österreichischen Gesellschaftsgeschichte: Rund 90.000 Bosnierinnen und Bosnier fanden in Österreich Zuflucht. Familienerinnerungen können Ausgangspunkt für Oral History sein und zeigen, wie internationale Konflikte Lebenswege prägen.",
+    "exercises": [
+     "Wie war Jugoslawien unter Tito aufgebaut?",
+     "Warum zerfiel der Staat nach 1980?",
+     "Was geschah im Bosnienkrieg?",
+     "Warum gilt Srebrenica als Völkermord?",
+     "Welche sieben Staaten entstanden?"
+    ],
+    "test": [
+     "Wann starb Tito?",
+     "Welche zwei Republiken erklärten 1991 als erste ihre Unabhängigkeit?",
+     "Mit welchem Abkommen endete der Bosnienkrieg?",
+     "In welchem Monat und Jahr geschah das Massaker von Srebrenica?",
+     "Wann griff die NATO im Kosovokonflikt ein?"
+    ],
+    "steps": [
+     "Beschreiben Sie Titos Jugoslawien.",
+     "Erklären Sie Ursachen des Zerfalls.",
+     "Ordnen Sie die Kriege 1991 bis 1999.",
+     "Verbinden Sie die Ereignisse mit Österreich.",
+     "Achtung: Die Kriege waren nicht Folge „uralter Hassgefühle“, sondern wurden von Politikern mit nationalistischer Propaganda geschürt."
+    ],
+    "answers": [
+     "1980.",
+     "Slowenien und Kroatien.",
+     "Mit dem Abkommen von Dayton.",
+     "Im Juli 1995.",
+     "1999."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l28": {
+   "de": {
+    "title": "Kompetenztraining: Oral History – Erinnerungen und Erzählungen als Quelle",
+    "theory": "Oral History ist eine Methode, bei der Zeitzeuginnen und Zeitzeugen in Interviews zu ihren Erfahrungen befragt werden. Sie macht Alltagserfahrungen sichtbar, die in Akten kaum vorkommen, etwa das Leben an der Grenze zum Eisernen Vorhang oder die Flucht 1956. Erinnerungen sind aber subjektiv: Sie verändern sich mit der Zeit, werden von späteren Erfahrungen, Medien und Familiengeschichten überformt. Für ein Interview plant man eine Fragestellung, formuliert offene Fragen, holt die Zustimmung ein, zeichnet auf und transkribiert. Bei der Auswertung unterscheidet man Sachaussagen von Bewertungen und vergleicht mit anderen Quellen.",
+    "sample": "Ein Großvater erzählt, im Mühlviertel habe man 1955 beim Abzug der Sowjets „das ganze Dorf gefeiert“; ein Zeitungsbericht von damals erwähnt eine kleine Feier vor dem Gemeindeamt (eigenes Beispiel).",
+    "worked": "Der Vergleich zeigt, wie Erinnerung verdichtet und überhöht. Die Aussage ist trotzdem wertvoll: Sie zeigt, wie bedeutsam das Ereignis für den Erzähler war. Sachaussage („es gab eine Feier“) und Bewertung („das ganze Dorf“) müssen getrennt betrachtet werden.",
+    "exercises": [
+     "Was versteht man unter Oral History?",
+     "Welche Vorteile hat diese Methode?",
+     "Warum sind Erinnerungen keine exakten Abbilder?",
+     "Wie planen Sie ein Zeitzeugeninterview?",
+     "Wie unterscheiden Sie Sachaussagen und Bewertungen?"
+    ],
+    "test": [
+     "Wie nennt man die Methode der Zeitzeugenbefragung?",
+     "Welche Fragen eignen sich besser für Interviews, offene oder geschlossene?",
+     "Was muss vor der Aufnahme eingeholt werden?",
+     "Wie nennt man das Verschriftlichen einer Aufnahme?",
+     "Womit vergleicht man Zeitzeugenaussagen?"
+    ],
+    "steps": [
+     "Formulieren Sie eine Fragestellung.",
+     "Bereiten Sie offene Fragen vor.",
+     "Führen und dokumentieren Sie das Interview.",
+     "Werten Sie kritisch aus und vergleichen Sie.",
+     "Achtung: Zeitzeugen sind keine „Wahrheitszeugen“ – ihr Wert liegt in der persönlichen Perspektive, nicht in Vollständigkeit."
+    ],
+    "answers": [
+     "Oral History.",
+     "Offene Fragen.",
+     "Die Zustimmung der befragten Person.",
+     "Transkribieren.",
+     "Mit anderen Quellen."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l29": {
+   "de": {
+    "title": "Politische Bildung: Zivilcourage und internationale Sicherheitspolitik",
+    "theory": "Zivilcourage bedeutet, im Alltag für Menschenwürde und Rechte anderer einzutreten, auch wenn dies unbequem oder riskant ist – etwa bei Mobbing, rassistischen Beleidigungen oder Gewalt. Hilfreich ist, Aufmerksamkeit zu erzeugen, andere direkt anzusprechen, Hilfe zu holen (Notruf 112 oder 133) und sich selbst nicht in Gefahr zu bringen. Auf internationaler Ebene veränderte sich die Sicherheitspolitik nach 1990: Statt Blockkonfrontation stehen Bürgerkriege, Terrorismus, Cyberangriffe und seit 2022 wieder ein großer zwischenstaatlicher Krieg in Europa im Zentrum. Das neutrale Österreich beteiligt sich an UN-Friedenseinsätzen und an der Gemeinsamen Sicherheits- und Verteidigungspolitik der EU.",
+    "sample": "In der Straßenbahn wird eine Frau wegen ihres Kopftuchs beschimpft; ein Jugendlicher spricht laut einen anderen Fahrgast an: „Sie im blauen Mantel, bitte helfen Sie mir, das geht so nicht“ (eigenes Beispiel).",
+    "worked": "Die direkte Ansprache einer bestimmten Person überwindet den Zuschauereffekt, bei dem jeder hofft, ein anderer werde handeln. Zivilcourage braucht keine Heldentat, sondern überlegtes Handeln. Sie ist eine Lehre aus der NS-Zeit, in der viele weggeschaut haben.",
+    "exercises": [
+     "Was bedeutet Zivilcourage?",
+     "Welche Handlungsmöglichkeiten gibt es bei Übergriffen?",
+     "Was ist der Zuschauereffekt?",
+     "Wie veränderte sich die Sicherheitspolitik nach 1990?",
+     "Wie beteiligt sich das neutrale Österreich an internationaler Sicherheit?"
+    ],
+    "test": [
+     "Wie lautet der europäische Notruf?",
+     "Wie lautet der österreichische Polizeinotruf?",
+     "Wie nennt man das Phänomen, dass viele Zuschauende nicht helfen?",
+     "Seit welchem Jahr gibt es wieder einen großen zwischenstaatlichen Krieg in Europa?",
+     "An welchen Einsätzen der Vereinten Nationen beteiligt sich Österreich?"
+    ],
+    "steps": [
+     "Erkennen Sie Situationen, die Eingreifen erfordern.",
+     "Wählen Sie sichere Handlungsmöglichkeiten.",
+     "Erklären Sie neue sicherheitspolitische Bedrohungen.",
+     "Beurteilen Sie Österreichs Rolle als neutraler Staat.",
+     "Achtung: Zivilcourage heißt nicht, sich selbst in Gefahr zu bringen – Hilfe holen ist oft die wirksamste Handlung."
+    ],
+    "answers": [
+     "112.",
+     "133.",
+     "Zuschauereffekt.",
+     "Seit 2022.",
+     "An UN-Friedenseinsätzen."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l30": {
+   "de": {
+    "title": "Unabhängigkeitsbewegungen in Asien: Indien und Indonesien",
+    "theory": "Nach 1945 waren die europäischen Kolonialmächte geschwächt, und die Menschenrechtsidee stellte Kolonialherrschaft in Frage. In Indien führte Mahatma Gandhi den gewaltlosen Widerstand an, etwa mit dem Salzmarsch 1930. Am 15. August 1947 wurde Britisch-Indien unabhängig, allerdings geteilt in Indien und Pakistan; bei Flucht und Gewalt starben Hunderttausende, Millionen wurden vertrieben. In Indonesien rief Sukarno am 17. August 1945 die Unabhängigkeit aus; die Niederlande erkannten sie nach einem Krieg erst 1949 an. Ost-Timor wurde 1975 von Indonesien besetzt und erst 2002 als Timor-Leste unabhängig. 1955 trafen sich in Bandung asiatische und afrikanische Staaten; daraus entstand die Bewegung der Blockfreien.",
+    "sample": "Gandhi geht 1930 mit Anhängern rund 390 Kilometer zum Meer und hebt eine Handvoll Salz auf – ein Verstoß gegen das britische Salzmonopol (eigene Darstellung).",
+    "worked": "Die symbolische Handlung machte ein alltägliches Gut zum Zeichen des Widerstands und erreichte weltweite Aufmerksamkeit. Gewaltlosigkeit war eine bewusste politische Strategie. Sie wurde später Vorbild für Martin Luther King und andere Bürgerrechtsbewegungen.",
+    "exercises": [
+     "Warum begann nach 1945 die Entkolonialisierung?",
+     "Welche Strategie verfolgte Gandhi?",
+     "Welche Folgen hatte die Teilung Britisch-Indiens?",
+     "Wie verlief die Unabhängigkeit Indonesiens?",
+     "Was war die Bewegung der Blockfreien?"
+    ],
+    "test": [
+     "Wann führte Gandhi den Salzmarsch an?",
+     "An welchem Tag wurde Indien unabhängig?",
+     "Wer rief 1945 die Unabhängigkeit Indonesiens aus?",
+     "In welchem Jahr wurde Timor-Leste unabhängig?",
+     "In welcher Stadt trafen sich 1955 asiatische und afrikanische Staaten?"
+    ],
+    "steps": [
+     "Erklären Sie Ursachen der Entkolonialisierung.",
+     "Beschreiben Sie Gandhis Strategie.",
+     "Vergleichen Sie Indien und Indonesien.",
+     "Beurteilen Sie die Folgen der Teilung.",
+     "Achtung: Die Unabhängigkeit Indiens war kein reiner Erfolg der Gewaltlosigkeit – die Teilung brachte eine der größten Fluchtbewegungen des 20. Jahrhunderts."
+    ],
+    "answers": [
+     "1930.",
+     "Am 15. August 1947.",
+     "Sukarno.",
+     "2002.",
+     "In Bandung."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l31": {
+   "de": {
+    "title": "Fallbeispiel Vietnam: vom Kolonialkrieg zum Stellvertreterkrieg",
+    "theory": "Vietnam war Teil von Französisch-Indochina. Nach 1945 kämpfte die kommunistische Unabhängigkeitsbewegung unter Ho Chi Minh gegen Frankreich und besiegte es 1954 bei Dien Bien Phu. Die Genfer Indochinakonferenz teilte das Land vorläufig in einen kommunistischen Norden und einen westlich orientierten Süden. Die USA unterstützten den Süden aus Furcht, ganz Südostasien könnte kommunistisch werden („Dominotheorie“), und führten ab 1965 einen großen Krieg mit über einer halben Million Soldaten, Flächenbombardements und Entlaubungsmitteln wie Agent Orange. Proteste weltweit und Verluste führten zum Abzug 1973. 1975 eroberte der Norden Saigon, 1976 wurde Vietnam vereinigt.",
+    "sample": "Ein Foto von 1972 zeigt ein schreiendes, nacktes Mädchen, das nach einem Napalmangriff mit anderen Kindern eine Straße entlang flieht (Beschreibung eines weltbekannten Pressefotos).",
+    "worked": "Solche Bilder veränderten die öffentliche Meinung in den USA und weltweit. Der Vietnamkrieg gilt als erster „Fernsehkrieg“. Das Beispiel zeigt die Macht von Medien, aber auch, dass ein Bild allein die komplizierte Geschichte von Kolonialismus, Bürgerkrieg und Kaltem Krieg nicht erklärt.",
+    "exercises": [
+     "Gegen wen kämpfte die vietnamesische Unabhängigkeitsbewegung zuerst?",
+     "Was beschloss die Genfer Konferenz 1954?",
+     "Warum griffen die USA ein?",
+     "Welche Mittel der Kriegführung setzten die USA ein?",
+     "Warum veränderten Pressefotos die Haltung zum Krieg?"
+    ],
+    "test": [
+     "Wer führte die vietnamesische Unabhängigkeitsbewegung an?",
+     "Wo wurde Frankreich 1954 besiegt?",
+     "Wie hieß die Theorie vom Übergreifen des Kommunismus?",
+     "Wann zogen die US-Truppen ab?",
+     "In welchem Jahr wurde Vietnam vereinigt?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Kolonialkrieg.",
+     "Erklären Sie die Dominotheorie.",
+     "Rekonstruieren Sie den Kriegsverlauf.",
+     "Beurteilen Sie die Rolle der Medien.",
+     "Achtung: Vietnam war zuerst ein antikolonialer Krieg – erst später überlagerte ihn der Ost-West-Konflikt."
+    ],
+    "answers": [
+     "Ho Chi Minh.",
+     "Bei Dien Bien Phu.",
+     "Dominotheorie.",
+     "1973.",
+     "1976."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l32": {
+   "de": {
+    "title": "Afrika: späte Unabhängigkeiten und ihre Folgen",
+    "theory": "Ghana wurde 1957 unter Kwame Nkrumah als erste Kolonie südlich der Sahara unabhängig. 1960 gilt als „Afrikanisches Jahr“, weil 17 Staaten ihre Unabhängigkeit erlangten. In Algerien führte Frankreich von 1954 bis 1962 einen blutigen Krieg gegen die Unabhängigkeitsbewegung. Im Kongo wurde Ministerpräsident Patrice Lumumba 1961 ermordet. Die von Kolonialmächten gezogenen Grenzen, auf Rohstoffexporte ausgerichtete Wirtschaften, fehlende Ausbildung und Einflussnahme der Supermächte erschwerten den Aufbau. In Südafrika herrschte bis Anfang der 1990er-Jahre die Apartheid, eine gesetzliche Rassentrennung; Nelson Mandela wurde nach 27 Jahren Haft 1990 freigelassen und 1994 erster schwarzer Präsident.",
+    "sample": "Eine Karte Afrikas zeigt schnurgerade Grenzlinien, die mitten durch Siedlungsgebiete einzelner Völker verlaufen (Beschreibung einer Karte nach der Berliner Kongokonferenz).",
+    "worked": "Die geraden Grenzen verweisen auf Entscheidungen am Verhandlungstisch in Europa. Nach der Unabhängigkeit wurden sie beibehalten, um Kriege um Grenzen zu vermeiden, schufen aber Spannungen. Politische Unabhängigkeit allein genügte nicht, solange wirtschaftliche Abhängigkeit fortbestand.",
+    "exercises": [
+     "Welches Land wurde südlich der Sahara zuerst unabhängig?",
+     "Warum heißt 1960 „Afrikanisches Jahr“?",
+     "Wie verlief die Unabhängigkeit Algeriens?",
+     "Welche kolonialen Hinterlassenschaften erschwerten den Aufbau?",
+     "Was war die Apartheid und wie endete sie?"
+    ],
+    "test": [
+     "Wann wurde Ghana unabhängig?",
+     "Wie viele Staaten wurden 1960 in Afrika unabhängig?",
+     "Wie lange dauerte der Algerienkrieg?",
+     "Wann wurde Nelson Mandela freigelassen?",
+     "Wann wurde Mandela Präsident Südafrikas?"
+    ],
+    "steps": [
+     "Ordnen Sie die Unabhängigkeiten.",
+     "Erklären Sie koloniale Hinterlassenschaften.",
+     "Beschreiben Sie Apartheid und ihr Ende.",
+     "Beurteilen Sie, warum politische Unabhängigkeit nicht genügte.",
+     "Achtung: Afrika ist kein einheitliches Land – die Entwicklungen der über 50 Staaten verliefen sehr unterschiedlich."
+    ],
+    "answers": [
+     "1957.",
+     "17.",
+     "Von 1954 bis 1962.",
+     "1990.",
+     "1994."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l33": {
+   "de": {
+    "title": "Der Nord-Süd-Konflikt und Entwicklungszusammenarbeit",
+    "theory": "Mit Nord-Süd-Konflikt bezeichnet man das Gefälle zwischen reichen Industrieländern und ärmeren Ländern des Globalen Südens. Begriffe wie „Dritte Welt“ oder „Entwicklungsland“ sind unscharf und werden kritisiert, weil sie Länder abwerten und große Unterschiede verdecken. Viele Länder exportieren Rohstoffe und importieren Industriegüter; verschlechtern sich die Austauschverhältnisse („Terms of Trade“), müssen sie mehr exportieren, um gleich viel einzukaufen. Seit 1970 fordern die Vereinten Nationen, dass reiche Staaten 0,7 Prozent ihres Bruttonationaleinkommens für Entwicklungszusammenarbeit aufwenden; Österreich erreicht diesen Wert nicht. Heute betont man Partnerschaft, fairen Handel und lokale Eigenverantwortung.",
+    "sample": "Ein Land muss 1980 für einen Traktor 10 Tonnen Kaffee exportieren, einige Jahre später wegen gefallener Kaffeepreise 20 Tonnen (eigenes vereinfachtes Rechenbeispiel).",
+    "worked": "Das Beispiel veranschaulicht verschlechterte Terms of Trade: Trotz höherer Arbeitsleistung kann das Land nicht mehr kaufen als zuvor. Daraus folgt, dass nicht nur Hilfe, sondern auch Handelsbedingungen, Weiterverarbeitung im eigenen Land und faire Preise wichtig sind.",
+    "exercises": [
+     "Was versteht man unter dem Nord-Süd-Konflikt?",
+     "Warum werden Begriffe wie „Dritte Welt“ kritisiert?",
+     "Was bedeuten verschlechterte Terms of Trade?",
+     "Welches Ziel setzten die Vereinten Nationen 1970?",
+     "Wie sieht moderne Entwicklungszusammenarbeit aus?"
+    ],
+    "test": [
+     "Wie heißen die Austauschverhältnisse im Welthandel auf Englisch?",
+     "Welchen Anteil des Bruttonationaleinkommens fordern die Vereinten Nationen für Entwicklungszusammenarbeit?",
+     "Seit wann gilt dieses Ziel?",
+     "Erreicht Österreich dieses Ziel?",
+     "Welche Handelsform zahlt Produzenten garantierte Mindestpreise?"
+    ],
+    "steps": [
+     "Klären Sie die Begriffe kritisch.",
+     "Erklären Sie die Terms of Trade.",
+     "Diskutieren Sie Ziele der Entwicklungszusammenarbeit.",
+     "Nehmen Sie Kontakt zu einer Organisation auf.",
+     "Achtung: Armut im Globalen Süden hat nicht nur innere Ursachen – auch Handelsregeln und Rohstoffpreise des Nordens spielen mit."
+    ],
+    "answers": [
+     "Terms of Trade.",
+     "0,7 Prozent.",
+     "Seit 1970.",
+     "Nein.",
+     "Der faire Handel."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l34": {
+   "de": {
+    "title": "Frauenemanzipation und Gleichstellungspolitik in Österreich",
+    "theory": "Ab den späten 1960er-Jahren forderte die „zweite“ Frauenbewegung nicht nur rechtliche, sondern tatsächliche Gleichstellung in Familie, Beruf und Körperpolitik. In Österreich wurde 1972 die Aktion Unabhängiger Frauen (AUF) gegründet. 1975 löste ein neues Familienrecht den Mann als „Haupt der Familie“ ab und führte das Partnerschaftsprinzip ein; im selben Jahr trat die Fristenlösung in Kraft. 1979 verankerte das Gleichbehandlungsgesetz gleiche Entlohnung für gleiche Arbeit. Johanna Dohnal wurde 1990 erste Frauenministerin. 1997 unterschrieben fast 650.000 Menschen das Frauenvolksbegehren. Trotz dieser Fortschritte bestehen Unterschiede bei Einkommen, Pensionen und unbezahlter Sorgearbeit fort.",
+    "sample": "Eine Ehefrau braucht 1970 rechtlich noch die Zustimmung ihres Mannes, um einen Beruf aufzunehmen; ihre Tochter kann 1980 frei entscheiden (eigenes Beispiel zur Familienrechtsreform).",
+    "worked": "Das Beispiel zeigt, wie stark Gesetze den Alltag prägten und wie schnell sich die Rechtslage in einem Jahrzehnt änderte. Rechtliche Gleichheit bedeutet aber noch keine tatsächliche Gleichstellung; dafür sind auch Kinderbetreuung, Löhne und Rollenbilder entscheidend.",
+    "exercises": [
+     "Was forderte die zweite Frauenbewegung?",
+     "Was änderte das Familienrecht von 1975?",
+     "Was verankerte das Gleichbehandlungsgesetz von 1979 für den Arbeitsmarkt?",
+     "Wer war Johanna Dohnal?",
+     "Wo bestehen heute noch Ungleichheiten?"
+    ],
+    "test": [
+     "Wann wurde die Aktion Unabhängiger Frauen gegründet?",
+     "In welchem Jahr trat in Österreich die Fristenlösung in Kraft?",
+     "Wann wurde das Gleichbehandlungsgesetz beschlossen?",
+     "Wann wurde Johanna Dohnal Frauenministerin?",
+     "In welchem Jahr fand das erste Frauenvolksbegehren statt?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Ziele der Frauenbewegung.",
+     "Ordnen Sie Reformen chronologisch.",
+     "Unterscheiden Sie rechtliche und tatsächliche Gleichstellung.",
+     "Formulieren Sie ein begründetes Urteil zur Gegenwart.",
+     "Achtung: Die Reformen der 1970er-Jahre wurden gegen erheblichen Widerstand durchgesetzt und waren gesellschaftlich heftig umstritten."
+    ],
+    "answers": [
+     "1972.",
+     "1975.",
+     "1979.",
+     "1990.",
+     "1997."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l35": {
+   "de": {
+    "title": "Umweltbewegungen in Österreich und weltweit",
+    "theory": "Ab den 1970er-Jahren wuchs das Bewusstsein für die Grenzen des Wachstums; der Club of Rome veröffentlichte 1972 eine viel beachtete Studie dazu. Umweltbewegungen umfassen Naturschutzgruppen, Bürgerinitiativen, Protestbewegungen und Grün-Parteien. In Österreich verhinderte eine Volksabstimmung 1978 die Inbetriebnahme des Atomkraftwerks Zwentendorf. Im Dezember 1984 besetzten Tausende die Hainburger Au, um ein Donaukraftwerk zu verhindern; die Au wurde später Teil des Nationalparks Donau-Auen. Die Reaktorkatastrophe von Tschernobyl am 26. April 1986 verstärkte die Anti-Atom-Haltung. 1986 zogen die Grünen erstmals in den Nationalrat ein. Seit 2018 mobilisiert die Klimabewegung „Fridays for Future“ junge Menschen.",
+    "sample": "Ein Foto aus der Hainburger Au im Dezember 1984 zeigt junge Menschen in Winterjacken neben Polizisten im Schnee; Bäume sind teilweise schon gefällt (Beschreibung eines Fotos).",
+    "worked": "Hainburg gilt als Wendepunkt der politischen Kultur: Zivilgesellschaftlicher Protest setzte sich gegen Regierung, Sozialpartner und E-Wirtschaft durch. Daraus lässt sich die Frage ableiten, welche Formen von Protest in einer Demokratie wirksam und legitim sind.",
+    "exercises": [
+     "Was forderte der Club of Rome 1972?",
+     "Welche Gruppen gehören zu Umweltbewegungen?",
+     "Warum gilt Hainburg als Wendepunkt?",
+     "Welche Folgen hatte Tschernobyl?",
+     "Vergleichen Sie Umweltproteste der 1980er-Jahre mit heutigen Klimaprotesten."
+    ],
+    "test": [
+     "In welchem Jahr erschien die Studie des Club of Rome über die Grenzen des Wachstums?",
+     "Welches Kraftwerk sollte in der Hainburger Au entstehen?",
+     "In welchem Nationalpark liegt die Hainburger Au heute?",
+     "An welchem Tag ereignete sich die Katastrophe von Tschernobyl?",
+     "Seit wann mobilisiert „Fridays for Future“?"
+    ],
+    "steps": [
+     "Beschreiben Sie Formen der Umweltbewegung.",
+     "Rekonstruieren Sie die Ereignisse in Hainburg.",
+     "Erklären Sie die Folgen von Tschernobyl.",
+     "Beurteilen Sie Formen legitimen Protests.",
+     "Achtung: Umweltpolitik ist nicht nur Protest – viele Fortschritte entstanden durch Gesetze, Forschung und internationale Abkommen."
+    ],
+    "answers": [
+     "1972.",
+     "Ein Donaukraftwerk.",
+     "Im Nationalpark Donau-Auen.",
+     "Am 26. April 1986.",
+     "Seit 2018."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l36": {
+   "de": {
+    "title": "Globalisierung, Bevölkerung und die UN-Agenda 2030",
+    "theory": "Globalisierung bezeichnet die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Kultur und Kommunikation. Sie trug dazu bei, dass der Anteil extrem armer Menschen weltweit stark sank, vor allem durch Wirtschaftswachstum in China und Indien. Gleichzeitig wuchsen in vielen Ländern die Einkommensunterschiede. Die Weltbevölkerung überschritt 2011 die Grenze von sieben und nach UN-Angaben im November 2022 die von acht Milliarden Menschen. 2015 beschlossen die Vereinten Nationen die Agenda 2030 mit 17 Zielen für nachhaltige Entwicklung (SDGs), etwa Armut beenden, hochwertige Bildung, Geschlechtergleichheit und Klimaschutz. Armut gibt es auch in reichen Ländern wie Österreich, gemessen etwa als Armutsgefährdung.",
+    "sample": "Ein T-Shirt wird aus Baumwolle aus Indien in Bangladesch genäht, in Europa verkauft und landet später als Altkleidung in Ostafrika (eigenes Beispiel einer globalen Warenkette).",
+    "worked": "Die Warenkette zeigt, wie Konsumentscheidungen in Österreich mit Arbeitsbedingungen und Umwelt in anderen Kontinenten verbunden sind. Globalisierung schafft Arbeitsplätze und billige Waren, aber auch Ausbeutung und Abfall. Politisch geht es darum, Regeln für faire Lieferketten durchzusetzen.",
+    "exercises": [
+     "Was versteht man unter Globalisierung?",
+     "Welche Chancen und Risiken brachte sie?",
+     "Wie entwickelt sich die Weltbevölkerung?",
+     "Welche Ziele hat die Agenda 2030?",
+     "Wie hängt Ihr Konsum mit globalen Warenketten zusammen?"
+    ],
+    "test": [
+     "In welchem Jahr überschritt die Weltbevölkerung sieben Milliarden?",
+     "Wann überschritt sie nach UN-Angaben acht Milliarden?",
+     "Wann wurde die Agenda 2030 beschlossen?",
+     "Wie viele Nachhaltigkeitsziele enthält die Agenda 2030?",
+     "Wie lautet die englische Abkürzung der Nachhaltigkeitsziele?"
+    ],
+    "steps": [
+     "Klären Sie den Begriff Globalisierung.",
+     "Verfolgen Sie eine Warenkette.",
+     "Ordnen Sie Ziele der Agenda 2030 zu.",
+     "Entwickeln Sie Handlungsmöglichkeiten gegen Armut.",
+     "Achtung: Weltweit sank extreme Armut stark – das heißt nicht, dass Ungleichheit innerhalb der Länder abnahm."
+    ],
+    "answers": [
+     "2011.",
+     "Im November 2022.",
+     "2015.",
+     "17.",
+     "SDGs."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l37": {
+   "de": {
+    "title": "Migration und Integration: das Beispiel Österreich",
+    "theory": "Österreich ist seit dem 20. Jahrhundert ein Einwanderungsland. Ab 1964 wurden mit Anwerbeabkommen mit der Türkei und 1966 mit Jugoslawien „Gastarbeiter“ geholt, von denen viele blieben und Familien nachholten. Österreich nahm Flüchtlinge aus Ungarn 1956, der Tschechoslowakei 1968, Bosnien in den 1990er-Jahren, Syrien und Afghanistan ab 2015 sowie aus der Ukraine ab 2022 auf. 1993 protestierten Hunderttausende im „Lichtermeer“ gegen ein ausländerfeindliches Volksbegehren. Mit der Rot-Weiß-Rot-Karte wird seit 2011 qualifizierte Zuwanderung gesteuert. Integration betrifft Sprache, Bildung, Arbeit, Rechte und gegenseitige Anerkennung und bleibt politisch umstritten.",
+    "sample": "Ein Mann kommt 1970 aus Anatolien zur Arbeit nach Vorarlberg mit dem Plan, nach drei Jahren zurückzukehren; seine Enkelin studiert heute in Innsbruck Medizin (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass das Konzept „Gastarbeit“ von einem baldigen Rückkehrer ausging, die Wirklichkeit aber dauerhafte Einwanderung war. Integration wurde lange vernachlässigt. Mehrgenerationengeschichten helfen, Migration nicht nur als Problem, sondern als Teil der österreichischen Geschichte zu sehen.",
+    "exercises": [
+     "Warum gilt Österreich als Einwanderungsland?",
+     "Wie entstand die „Gastarbeiter“-Migration?",
+     "Welche Fluchtbewegungen nahm Österreich auf?",
+     "Was war das „Lichtermeer“?",
+     "Was umfasst Integration?"
+    ],
+    "test": [
+     "In welchem Jahr schloss Österreich das Anwerbeabkommen mit der Türkei?",
+     "In welchem Jahr folgte das Anwerbeabkommen mit Jugoslawien?",
+     "In welchem Jahr fand das Lichtermeer statt?",
+     "Seit wann gibt es die Rot-Weiß-Rot-Karte?",
+     "Aus welchem Land kamen 1968 Flüchtlinge nach Österreich?"
+    ],
+    "steps": [
+     "Beschreiben Sie Phasen der Migration.",
+     "Erklären Sie das Konzept Gastarbeit.",
+     "Analysieren Sie Debatten über Integration.",
+     "Beurteilen Sie Migration als Teil der Landesgeschichte.",
+     "Achtung: Flucht und Arbeitsmigration sind rechtlich verschieden – Asyl ist ein Menschenrecht, Arbeitsmigration wird staatlich geregelt."
+    ],
+    "answers": [
+     "1964.",
+     "1966.",
+     "1993.",
+     "Seit 2011.",
+     "Aus der Tschechoslowakei."
+    ]
+   }
+  },
+  "eu-year-at-medium-11-l38": {
+   "de": {
+    "title": "Ohne Menschenrechte keine Demokratie: Menschenrechte, Generationenvertrag und Datenschutz",
+    "theory": "Am 10. Dezember 1948 verabschiedete die UN-Generalversammlung die Allgemeine Erklärung der Menschenrechte. Die Europäische Menschenrechtskonvention (1950) ist einklagbar beim Europäischen Gerichtshof für Menschenrechte in Straßburg; in Österreich steht sie seit 1964 im Verfassungsrang. Man unterscheidet bürgerliche und politische Rechte, wirtschaftliche und soziale Rechte sowie Kollektivrechte wie das Recht auf Entwicklung. Zu den sozialen Rechten gehört soziale Sicherheit: Das österreichische Pensionssystem beruht auf dem Umlageverfahren, bei dem Erwerbstätige die Pensionen der Älteren finanzieren („Generationenvertrag“). Neue Fragen stellt die digitale Welt: Seit 25. Mai 2018 gilt in der EU die Datenschutz-Grundverordnung.",
+    "sample": "Eine App fordert beim Installieren Zugriff auf Kontakte, Standort und Mikrofon, obwohl sie nur eine Taschenlampe ist (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Privatsphäre heute auch im Alltag verteidigt werden muss. Die Datenschutz-Grundverordnung gibt Rechte auf Auskunft und Löschung. Menschenrechte sind kein abgeschlossener Bestand, sondern werden auf neue Lebensbereiche wie Daten und Generationengerechtigkeit angewandt.",
+    "exercises": [
+     "Was ist die Allgemeine Erklärung der Menschenrechte?",
+     "Warum ist die Europäische Menschenrechtskonvention besonders wirksam?",
+     "Welche Arten von Menschenrechten unterscheidet man?",
+     "Wie funktioniert der Generationenvertrag?",
+     "Welche Rechte gibt Ihnen die Datenschutz-Grundverordnung?"
+    ],
+    "test": [
+     "An welchem Tag wurde die Allgemeine Erklärung der Menschenrechte verabschiedet?",
+     "In welcher Stadt sitzt der Europäische Gerichtshof für Menschenrechte?",
+     "Seit wann steht die Europäische Menschenrechtskonvention in Österreich im Verfassungsrang?",
+     "Wie heißt das Finanzierungsprinzip des österreichischen Pensionssystems?",
+     "Seit wann gilt die Datenschutz-Grundverordnung?"
+    ],
+    "steps": [
+     "Ordnen Sie die Entwicklung der Menschenrechte.",
+     "Unterscheiden Sie Arten von Rechten.",
+     "Erklären Sie den Generationenvertrag.",
+     "Wenden Sie Datenschutzrechte im Alltag an.",
+     "Achtung: Die Allgemeine Erklärung der Menschenrechte ist rechtlich nicht verbindlich – einklagbar werden Rechte erst durch Verträge wie die EMRK."
+    ],
+    "answers": [
+     "Am 10. Dezember 1948.",
+     "In Straßburg.",
+     "Seit 1964.",
+     "Umlageverfahren.",
+     "Seit 25. Mai 2018."
+    ]
+   }
+  }
+ }
+}
