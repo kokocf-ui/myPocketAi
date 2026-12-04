@@ -143,7 +143,7 @@ GPB_OS_BOOKS={
       'approbiert mit Bescheid des BMB vom 16. Oktober 2017 (GZ BMB-5.018/0127-IT/3/2016) gemäß Lehrplan 2017 für die 6. Klasse der AHS-Oberstufe'),
  '11':('Zeitbilder 7, Geschichte und Sozialkunde/Politische Bildung (Eduard Staudinger, Ulrike Ebenhoch, Alois Scheucher, Josef Scheipl; öbv, Wien 2024), Schulbuchnummer 190257, '
       'approbiert mit Bescheid des BMBWF vom 16. Oktober 2018 (GZ BMB-5.018/0092-IT/3/2017) gemäß Lehrplan 2017 und erneut mit Bescheid vom 20. April 2021 (GZ 2020-0.673.836) für die 7. Klasse der AHS-Oberstufe'),
- '12':('Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2025), Schulbuchnummer 195149, '
+ '12':('Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2020), Schulbuchnummer 195149, '
       'approbiert mit Bescheid des BMBWF vom 24. Juni 2019 (GZ BMBWF-5.018/0086-Präs/14/2018) gemäß Lehrplan 2017 für die 8. Klasse der AHS-Oberstufe'),
 }
 
@@ -158,3 +158,21 @@ def gpb_os_meta(grade,focus):
      sourceTitle=GPB_OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
       '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_OS_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
      labels=gpb_os_labels(grade))
+
+# Universität Wien, Bachelorstudium Geschichte (UA 033 603), Curriculum Version 2019
+# (MBl. 14.06.2019, 26. Stück, Nr. 188, in Kraft 1.10.2019) + empfohlener Pfad (Anhang).
+UNI_HIST_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_Geschichte_Vers2019.pdf'
+UNI_HIST_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Geschichte (Studienkennzahl UA 033 603, Version 2019, '
+ 'Mitteilungsblatt vom 14.06.2019, 26. Stück, Nr. 188, in Kraft seit 1. Oktober 2019), empfohlener Pfad durch das Studium (Anhang), ')
+
+def uni_hist_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_hist_meta(n,semesters,modules):
+    return dict(subject='history',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_HIST_SRC,
+     sourceTitle=UNI_HIST_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt, Linz) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_hist_labels(n))

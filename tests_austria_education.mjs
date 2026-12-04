@@ -160,6 +160,24 @@ for(const n of [1,2,3]){
  const t=JSON.stringify(u.chapters);
  assert.equal((t.match(/Januar/g)||[]).length,(t.match(/Jänner \(Januar\)/g)||[]).length,'Jänner in uni-ba-'+n);
 }
+// Universität Wien, BA Geschichte (UA 033 603, Curriculum 2019): study years 1–3 follow the recommended path (Anhang).
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.history.AT),['uni-ba-1','uni-ba-2','uni-ba-3']);
+const histUniUnits={1:[/^STEOP 1: /,/^STEOP 2: /,/^M 2: /,/^M 1: /,/^M 2: /,/^M 3\/M 4: /],2:[/^M 3: /,/^M 3: /,/^M 4: /,/^M 4: /,/^M 5: /,/^M 6: /],3:[/^M 3: /,/^M 4: /,/^M 4: /,/^M 4: /,/^M 7: /]};
+for(const n of [1,2,3]){
+ const u=JSON.parse(readFileSync(`public/education/history/authored/AT/de-uni-ba-${n}.json`,'utf8'));
+ assert.equal(u.stage,'advanced');assert.equal(u.grade,'uni-ba-'+n);
+ assert.match(u.labels[0],new RegExp('Geschichte · Bachelor, '+n+'\\. Studienjahr'));
+ assert.match(u.sourceTitle,/UA 033 603/);assert.match(u.sourceTitle,/Version 2019/);assert.match(u.source,/^https:\/\/senat\.univie\.ac\.at\//);
+ assert.equal(u.units.length,histUniUnits[n].length);u.units.forEach((x,i)=>assert.match(x.title,histUniUnits[n][i],'history uni-ba-'+n+' unit '+i));
+ const keys=Object.keys(u.chapters);assert.ok(keys.length>=24&&keys.length<=40);
+ for(const k of keys){const r=u.chapters[k].de;assert.equal(r.test.length,5);assert.match(r.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.theory+r.worked,/\b(du|dein|deine)\b/,'Sie-Form in history uni-ba-'+n);}
+ const t=JSON.stringify(u.chapters);
+ assert.equal((t.match(/Januar/g)||[]).length,0,'Jänner in history uni-ba-'+n);
+}
+const hu=n=>JSON.stringify(JSON.parse(readFileSync(`public/education/history/authored/AT/de-uni-ba-${n}.json`,'utf8')).chapters);
+for(const t of ['Droysen','Quellenkritik','Annales','Hermeneutik','Plagiat','Carnuntum','Privilegium minus'])assert.match(hu(1),new RegExp(t),'history uni-ba-1 '+t);
+for(const t of ['Canossa','Konfessionalisierung','Marienthal','Joan W. Scott','Guided Reading','Proseminar','Staatsarchiv'])assert.match(hu(2),new RegExp(t),'history uni-ba-2 '+t);
+for(const t of ['Rothfels','Hilberg','Vranitzky','Galizien','Pomeranz','Schorske','Bachelorarbeit','Oral History'])assert.match(hu(3),new RegExp(t),'history uni-ba-3 '+t);
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3 + GPB 6–12 + Universität Wien BA Geschichte years 1–3');

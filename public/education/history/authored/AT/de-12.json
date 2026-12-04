@@ -3,9 +3,9 @@
  "country": "AT",
  "stage": "medium",
  "grade": "12",
- "version": "994c92de8195c148cbdc51686c368666e7245149306472e86c792cba933cacfe",
+ "version": "671b91dc75065a31f1987e44a77af5653454775c491b2626643f4efd0dfddfdd",
  "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
- "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, 8. Klasse (12. Schulstufe): Kompetenzmodul 7 (7. und 8. Semester), Themenbereiche Österreich nach 1945, politisches System Österreichs und der EU, Vergleich politischer Systeme, Medien und Mediendemokratie, internationale Organisationen, Akteure und Konflikte der Gegenwart, emanzipatorische Bewegungen und Gegenströmungen nach 1945. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2025), Schulbuchnummer 195149, approbiert mit Bescheid des BMBWF vom 24. Juni 2019 (GZ BMBWF-5.018/0086-Präs/14/2018) gemäß Lehrplan 2017 für die 8. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, 8. Klasse (12. Schulstufe): Kompetenzmodul 7 (7. und 8. Semester), Themenbereiche Österreich nach 1945, politisches System Österreichs und der EU, Vergleich politischer Systeme, Medien und Mediendemokratie, internationale Organisationen, Akteure und Konflikte der Gegenwart, emanzipatorische Bewegungen und Gegenströmungen nach 1945. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 8, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Eduard Staudinger, Josef Scheipl, Ulrike Ebenhoch; öbv, Wien 2020), Schulbuchnummer 195149, approbiert mit Bescheid des BMBWF vom 24. Juni 2019 (GZ BMBWF-5.018/0086-Präs/14/2018) gemäß Lehrplan 2017 für die 8. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
  "status": "partial-original-material-independent-review-pending",
  "sourceLanguage": "de",
  "labels": [
@@ -159,7 +159,7 @@
   "eu-year-at-medium-12-l03": {
    "de": {
     "title": "Alleinregierungen und die Ära Kreisky",
-    "theory": "1966 bildete die ÖVP unter Josef Klaus die erste Alleinregierung der Zweiten Republik. 1970 wurde die SPÖ stärkste Partei, Bruno Kreisky Bundeskanzler; von 1971 bis 1983 regierte die SPÖ mit absoluter Mehrheit. In diese Zeit fielen umfassende Reformen: Gratisschulbuch und Schülerfreifahrt (1972), Abschaffung der Studiengebühren, eine große Strafrechtsreform (1975), die Familienrechtsreform und der Ausbau des Sozialstaats. Außenpolitisch profilierte Kreisky Österreich als Vermittler, etwa im Nahostkonflikt; 1979 wurde die UNO-City in Wien eröffnet. Die Ölkrisen beantwortete die Regierung mit staatlichen Investitionen und Verschuldung („Austrokeynesianismus“). Nach dem Verlust der absoluten Mehrheit trat Kreisky 1983 zurück.",
+    "theory": "1966 bildete die ÖVP unter Josef Klaus die erste Alleinregierung der Zweiten Republik. 1970 wurde die SPÖ stärkste Partei, Bruno Kreisky Bundeskanzler; von 1971 bis 1983 regierte die SPÖ mit absoluter Mehrheit. In diese Zeit fielen umfassende Reformen: Schülerfreifahrt (ab dem Schuljahr 1971/72) und Gratisschulbuch (ab 1972/73), Abschaffung der Studiengebühren, eine große Strafrechtsreform (1975), die Familienrechtsreform und der Ausbau des Sozialstaats. Außenpolitisch profilierte Kreisky Österreich als Vermittler, etwa im Nahostkonflikt; 1979 wurde die UNO-City in Wien eröffnet. Die Ölkrisen beantwortete die Regierung mit staatlichen Investitionen und Verschuldung („Austrokeynesianismus“). Nach dem Verlust der absoluten Mehrheit trat Kreisky 1983 zurück.",
     "sample": "Ein Wahlplakat von 1970 wirbt mit „Für ein modernes Österreich“, ein politischer Gegner kritisiert 1983 den hohen Schuldenstand (eigene Gegenüberstellung).",
     "worked": "Die Bewertung der Ära Kreisky hängt von der Perspektive ab: Modernisierung und soziale Öffnung stehen wachsender Staatsverschuldung gegenüber. Eine historische Darstellung entlang einer Fragestellung wägt beide Seiten mit Belegen ab, statt nur zu loben oder zu verurteilen.",
     "exercises": [
@@ -172,7 +172,7 @@
     "test": [
      "Wer führte die ÖVP-Alleinregierung ab 1966?",
      "Von wann bis wann regierte die SPÖ mit absoluter Mehrheit?",
-     "In welchem Jahr wurden Gratisschulbuch und Schülerfreifahrt eingeführt?",
+     "Ab welchem Jahr gab es das Gratisschulbuch?",
      "Wann wurde die UNO-City eröffnet?",
      "Wann trat Kreisky zurück?"
     ],
@@ -195,7 +195,7 @@
   "eu-year-at-medium-12-l04": {
    "de": {
     "title": "Regierungen seit den 1980er-Jahren und der EU-Beitritt",
-    "theory": "Auf die SPÖ-FPÖ-Koalition (1983–1986) folgte unter Franz Vranitzky ab 1987 wieder eine Große Koalition. Die Waldheim-Debatte 1986 und der Aufstieg der FPÖ unter Jörg Haider veränderten die politische Landschaft; 1986 zogen die Grünen ins Parlament ein. Bei der Volksabstimmung am 12. Juni 1994 stimmten rund zwei Drittel für den EU-Beitritt, der am 1. Jänner 1995 erfolgte; 2002 kam der Euro als Bargeld. Die ÖVP-FPÖ-Regierung unter Wolfgang Schüssel führte 2000 zu Maßnahmen der übrigen EU-Staaten. Nach dem „Ibiza-Video“ 2019 übernahm eine Expertenregierung unter Brigitte Bierlein, der ersten Bundeskanzlerin. 2020 entstand die erste ÖVP-Grüne-Koalition, 2025 erstmals eine Dreierkoalition aus ÖVP, SPÖ und NEOS.",
+    "theory": "Auf die SPÖ-FPÖ-Koalition (1983 bis Jänner 1987) folgte unter Franz Vranitzky ab Jänner 1987 wieder eine Große Koalition. Die Waldheim-Debatte 1986 und der Aufstieg der FPÖ unter Jörg Haider veränderten die politische Landschaft; 1986 zogen die Grünen ins Parlament ein. Bei der Volksabstimmung am 12. Juni 1994 stimmten rund zwei Drittel für den EU-Beitritt, der am 1. Jänner 1995 erfolgte; 2002 kam der Euro als Bargeld. Die ÖVP-FPÖ-Regierung unter Wolfgang Schüssel führte 2000 zu Maßnahmen der übrigen EU-Staaten. Nach dem „Ibiza-Video“ 2019 übernahm eine Expertenregierung unter Brigitte Bierlein, der ersten Bundeskanzlerin. 2020 entstand die erste ÖVP-Grüne-Koalition, 2025 erstmals eine Dreierkoalition aus ÖVP, SPÖ und NEOS.",
     "sample": "Ein Säulendiagramm zeigt die Stimmenanteile von ÖVP und SPÖ: 1975 zusammen über 90 Prozent, 2019 deutlich darunter (Beschreibung eines Diagrammtyps).",
     "worked": "Das Diagramm zeigt die Auflösung der traditionellen Lagerbindungen: Wählerinnen und Wähler wechseln häufiger, neue Parteien entstehen, Koalitionen werden vielfältiger. Für die Analyse prüft man die Quelle der Daten und deutet Veränderungen im Zusammenhang mit gesellschaftlichem Wandel.",
     "exercises": [

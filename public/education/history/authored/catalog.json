@@ -1,7 +1,46 @@
 {
  "schema": "mypocket-literature-authored-catalog/v1",
- "version": "12dd983466b943e93aa6d9805d3d18df4973a6774e096329bbaccd1f55769545",
+ "version": "00423767d099a39a1ad8ebfca35b91d4d654588a8ec50f6f2e06505ec2787741",
  "years": [
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-1",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-1",
+     "version": "2414059fd2dd2f989c39a3c7c3f437156b363affa13fc1c51c3a3b7b3ee13acc"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-2",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-2",
+     "version": "d694a0ea999674c23de52bb9d2e404ac1c5d87fc028747086eed1484bc1d332f"
+    }
+   ]
+  },
+  {
+   "country": "AT",
+   "stage": "advanced",
+   "grade": "uni-ba-3",
+   "languages": [
+    {
+     "lang": "de",
+     "name": "Deutsch",
+     "file": "de-uni-ba-3",
+     "version": "147ca55cf68582c4f61887148fb94cd5278bdda40b4b5c8ce7c48c629f618b79"
+    }
+   ]
+  },
   {
    "country": "AT",
    "stage": "lower",
@@ -89,7 +128,7 @@
      "lang": "de",
      "name": "Deutsch",
      "file": "de-12",
-     "version": "994c92de8195c148cbdc51686c368666e7245149306472e86c792cba933cacfe"
+     "version": "671b91dc75065a31f1987e44a77af5653454775c491b2626643f4efd0dfddfdd"
     }
    ]
   },
