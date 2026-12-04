@@ -48,6 +48,11 @@ assert.equal(g7.units[0].title,'Aufbruch in die Neuzeit');assert.equal(g7.units.
 for(const t of ['Toleranzpatent','Staatsgrundgesetz','Semmeringbahn','Sarajevo','Saint-Germain','Genfer Flüchtlingskonvention','Wahlrechtsgrundsätze'])assert.match(JSON.stringify(g7.chapters),new RegExp(t),'GPB 3. Klasse '+t);
 // Lehrplan 2023 moved the voyages of discovery to the 2. Klasse.
 assert.match(JSON.stringify(g6.chapters),/Kolumbus/);assert.doesNotMatch(JSON.stringify(g7.chapters),/Kolumbus/);
+const g8=JSON.parse(readFileSync('public/education/history/authored/AT/de-8.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','8'),true);assert.match(g8.sourceTitle,/erleben und gestalten 4.*225239/);
+assert.equal(g8.units.length,11);assert.equal(g8.units[0].title,'Demokratie in der Zwischenkriegszeit');assert.equal(g8.units.at(-1).title,'Medien und politische Kommunikation');
+for(const t of ['Saint-Germain','Justizpalast','Lackenbach','Wannseekonferenz','Jägerstätter','Staatsvertrag','Zwentendorf','Vranitzky','Paneuropäische','Volksbegehren','Filterblase'])assert.match(JSON.stringify(g8.chapters),new RegExp(t),'GPB 4. Klasse '+t);
+for(const r of Object.values(g8.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.

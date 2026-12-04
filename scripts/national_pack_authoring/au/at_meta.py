@@ -115,6 +115,8 @@ GPB_SEK_BOOKS={
       'vom 27. März 2023 (GZ 2022-0.744.137) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
  '7':('Bausteine Geschichte 3, Geschichte · Politische Bildung (öbv, Wien 2025), Schulbuchnummer 220358, approbiert mit Bescheid des BMBWF '
       'vom 30. September 2024 (GZ 2023-0.756.961) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '8':('erleben und gestalten 4, Geschichte und Politische Bildung (öbv, Wien 2026), Schulbuchnummer 225239, approbiert mit Bescheid des BMBWF '
+      'vom 2. Oktober 2025 (GZ 2024-0.744.984) für die 4. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
 }
 
 def gpb_sek_labels(grade):
