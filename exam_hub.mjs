@@ -61,7 +61,36 @@ function examHubStyles(){
   '.exam-sheet::backdrop{background:#03111c99}.exam-sheet p{white-space:pre-line;line-height:1.6}',
   '.exam-report-row{display:flex;justify-content:space-between;gap:8px;font-size:.92rem}',
   '.exam-grade{font-size:1.6rem;font-weight:800;margin:4px 0}',
-  '.exam-hub-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}'
+  '.exam-hub-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}',
+  '.exam-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important}',
+  '.exam-hub-root .exam-head{display:flex;flex-direction:column;gap:2px;margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid rgba(111,179,196,.25)}',
+  '.exam-hub-root .exam-head h3{margin:0;font-size:1.2rem;line-height:1.25}.exam-hub-root .exam-head-meta{font-size:.86rem;opacity:.78}',
+  '.exam-hub-root .exam-topic{display:block;margin:0 0 10px}.exam-hub-root .exam-topic-caption{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.7;margin:0 0 4px}',
+  '.exam-hub-root button.exam-topic-pill{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;min-height:46px!important;margin:0!important;padding:8px 12px!important;border:1px solid #3f8fa6!important;border-radius:12px!important;background:rgba(9,45,66,.7)!important;color:inherit!important;font:inherit!important;font-size:.95rem!important;font-weight:600!important;text-align:left!important;white-space:normal!important;box-shadow:none!important;touch-action:manipulation}',
+  '.exam-hub-root .exam-topic-pill>span:first-child{min-width:0;flex:1 1 auto}.exam-hub-root .exam-topic-caret{flex:0 0 auto;opacity:.8}',
+  '.exam-hub-root .exam-hub-viewhead{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;margin:4px 0 10px!important}',
+  '.exam-hub-root .exam-hub-viewhead h3{margin:0!important;font-size:1.15rem!important;line-height:1.25;min-width:0;flex:1 1 auto}',
+  '.exam-hub-root button.exam-hub-back{flex:0 0 auto!important;width:auto!important;min-width:0!important;max-width:none!important;min-height:38px!important;margin:0!important;padding:5px 12px!important;border-radius:19px!important;border:1px solid #4f8799!important;background:rgba(8,40,60,.55)!important;color:inherit!important;font:inherit!important;font-size:.9rem!important;font-weight:600!important;box-shadow:none!important;white-space:nowrap!important}',
+  '.exam-hub-root .exam-micro-lesson{padding:14px!important}.exam-hub-root .exam-micro-lesson h4{margin:2px 0 8px;font-size:1.05rem;line-height:1.3}',
+  '.exam-hub-root .exam-kicker{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#9fe7d8}',
+  '.exam-hub-root .exam-micro-lesson p,.exam-hub-root .exam-micro-lesson li{font-size:.95rem;line-height:1.5;margin:6px 0}',
+  '.exam-hub-root .exam-micro-lesson h5{margin:14px 0 6px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.8}',
+  '.exam-hub-root .exam-formula-list{flex-direction:column}.exam-hub-root .exam-formula-list span{font-family:inherit!important;font-size:.93rem;line-height:1.4;padding:7px 10px}',
+  '.exam-hub-root .exam-formula-list.exam-formula-math span{font-family:"Cambria Math","STIX Two Math","Noto Serif",serif!important;font-size:1rem}',
+  '.exam-hub-root .exam-example{margin:12px 0 0;padding:8px 12px;border-left:3px solid #53c5b5;background:rgba(83,197,181,.08);border-radius:0 10px 10px 0}.exam-hub-root .exam-example h5{margin:2px 0 4px!important}.exam-hub-root .exam-example p{margin:0 0 4px}',
+  '.exam-hub-root .exam-more{margin:14px 0;padding:0 12px;border:1px solid #355f73;border-radius:12px}.exam-hub-root .exam-more>summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600;touch-action:manipulation}',
+  '.exam-hub-root .exam-more>details.exam-study-resources,.exam-hub-root .exam-more>section{border:0!important;padding:0!important;margin:4px 0 8px!important;background:none!important}',
+  '.exam-hub-root .exam-more>details.exam-study-resources>summary{display:none}.exam-hub-root .exam-more>section>h3{font-size:1rem}',
+  '.exam-hub-root .exam-more button.exam-more-open{display:flex!important;width:100%!important;max-width:100%!important;margin:4px 0 12px!important;min-height:46px!important}',
+  // The shared Education rule caps the last panel at the frame height; long exam pages must grow and scroll in #moduleContent.
+  'html body #view-module.pocket-edu-nav.active:not(#pocket-frame-a):not(#pocket-frame-b)>#moduleContent:not(:has(>.education-grid))>.exam-panel.exam-hub-root:last-child,.exam-hub-root.exam-panel{flex:1 0 auto!important;height:auto!important;max-height:none!important;overflow:visible!important}',
+  '.exam-hub-root .exam-hub-box p,.exam-hub-root .exam-hub-box li{font-size:.93rem;line-height:1.5}',
+  '.exam-hub-root .exam-hub-box>:is(h3,h4,p):first-child,.exam-hub-root .exam-written-practice>:is(h3,h4):first-child,.exam-hub-root .exam-more>section>h3:first-child{margin-top:0!important}',
+  '.exam-hub-root .exam-hub-box h4{margin:0 0 6px;font-size:1.02rem;line-height:1.3}',
+  '.exam-hub-root .exam-written-practice p,.exam-hub-root .exam-written-practice label,.exam-hub-root .exam-more p,.exam-hub-root .exam-more label,.exam-hub-root .exam-more li{font-size:.9rem;line-height:1.5}',
+  '.exam-hub-root .exam-written-practice select,.exam-hub-root .exam-more select{width:100%;min-height:44px;border-radius:10px;border:1px solid #3f8fa6;background:#0b2a3f;color:#eef7ff;font-size:.92rem}',
+  '.exam-hub-root .exam-crumb-sep{opacity:.6;font-size:1.1rem;flex:0 0 auto}',
+  '.exam-hub-root .exam-hub-today{gap:8px}.exam-hub-root .exam-chip-stat{padding:5px 10px;border-radius:16px;background:rgba(83,197,181,.12);border:1px solid rgba(83,197,181,.3);font-size:.84rem}'
  ].join('\n');
  document.head.append(s);
 }
@@ -344,7 +373,7 @@ function examHubOpenView(view){examJourney.view=view;examOpen('workspace');reque
 function examHubCards(panel,ctx){
  examHubStyles();const entry=examHubEntry(),meta=examHubMeta(),day=examEngineDayKey(Date.now());
  const today=examEl('div','','exam-hub-today');const done=meta.today.day===day?meta.today.items:0;
- today.append(examEl('span','🎯 '+examLabel('Azi: ','Today: ')+Math.min(done,meta.goal)+' / '+meta.goal+examLabel(' itemi',' items')),examEl('span','🔥 '+examEngineStreak(meta.days)+examLabel(' zile la rând',' day streak')));panel.append(today);
+ today.append(examEl('span','🎯 '+examLabel('Azi: ','Today: ')+Math.min(done,meta.goal)+' / '+meta.goal+examLabel(' itemi',' items'),'exam-chip-stat'),examEl('span','🔥 '+examEngineStreak(meta.days)+examLabel(' zile la rând',' day streak'),'exam-chip-stat'));panel.append(today);
  const grid=examEl('div','','exam-hub-grid');grid.setAttribute('role','list');
  const pr=entry.diagnostic?examEnginePriorities(entry.diagnostic.stats,examHubChapters(ctx)):null;
  const last=[...entry.sessions].reverse().find(s=>s.mode==='simulation');const due=examEngineDue(entry.mistakes).length;
@@ -358,14 +387,17 @@ function examHubCards(panel,ctx){
 }
 function examHubViewHead(panel,view){
  const meta=EXAM_HUB_VIEWS.find(v=>v[0]===view);const head=examEl('div','','exam-hub-viewhead');
- head.append(examBtn(examLabel('← Planul de pregătire','← Preparation plan'),()=>examHubOpenView('hub'),'secondary-btn exam-hub-back'),examEl('h3',(meta?meta[1]+' ':'')+examLabel(meta?.[2]||'',meta?.[3]||'')));panel.append(head);
+ // Breadcrumb, not a second Back: the burgundy top-bar Back already returns to the plan.
+ const crumb=examBtn('🗂 '+examLabel('Plan','Plan'),()=>examHubOpenView('hub'),'exam-hub-back');crumb.setAttribute('aria-label',examLabel('Planul de pregătire','Preparation plan'));
+ head.append(crumb,examEl('span','›','exam-crumb-sep'),examEl('h3',(meta?meta[1]+' ':'')+examLabel(meta?.[2]||'',meta?.[3]||'')));panel.append(head);
 }
 function examHubLesson(panel,ctx){
  const lesson=ctx.bank?.chapters?.find(c=>c.id===examJourney.topic)?.lesson;if(!lesson)return false;
- const box=examEl('section','','exam-hub-box exam-micro-lesson');box.append(examEl('h4',examLabel('Mini-lecție · ~5 minute','Micro-lesson · ~5 minutes')),examEl('p',lesson.summary));
+ const box=examEl('section','','exam-hub-box exam-micro-lesson');box.append(examEl('span',examLabel('Mini-lecție · ~5 minute','Micro-lesson · ~5 minutes'),'exam-kicker'),examEl('h4',examHubChapterTitle(ctx,examJourney.topic)),examEl('p',lesson.summary));
+ const mathLike=['math','sciences','science','stem'].includes(ctx.subject.area)||/math|physics|chem/.test(ctx.subject.id);
  if(lesson.keyPoints?.length){const ul=examEl('ul');lesson.keyPoints.forEach(k=>ul.append(examEl('li',k)));box.append(ul)}
- if(lesson.formulas?.length){box.append(examEl('h4',examLabel('Formular','Formula sheet')));const f=examEl('div','','exam-formula-list');lesson.formulas.forEach(x=>f.append(examEl('span',x)));box.append(f)}
- if(lesson.example)box.append(examEl('p',lesson.example));panel.append(box);return true;
+ if(lesson.formulas?.length){box.append(examEl('h5',mathLike?examLabel('Formular','Formula sheet'):examLabel('De reținut','Key rules')));const f=examEl('div','','exam-formula-list'+(mathLike?' exam-formula-math':''));lesson.formulas.forEach(x=>f.append(examEl('span',x)));box.append(f)}
+ if(lesson.example){const ex=examEl('div','','exam-example');ex.append(examEl('h5',examLabel('Exemplu','Example')),examEl('p',lesson.example));box.append(ex)}panel.append(box);return true;
 }
 function examHubDiagnosticView(panel,ctx){
  const chapters=examHubChapters(ctx).map(x=>x[0]);const items=examEngineDiagnostic(examHubItems(ctx),chapters,2,Date.now()%9973);
