@@ -1,0 +1,1370 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "7",
+ "version": "074de6fab536aa6dff7766ece3d25cb3b71531d407caf7221233d310614a7f01",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023), Pflichtgegenstand Deutsch, 3. Klasse (7. Schulstufe): Zuhören und Sprechen, Lesen, Schreiben, Sprachbetrachtung und Rechtschreibung (Beschwerde und Reklamation, Sage und Ballade, Inhaltsangabe, Meinungstext und freie Rede, Erzählen nach Vorgaben, Zusammenfassung und Medienkritik; Wortbildung, Nominal- und Verbalstil, Bedingungssätze, Infinitivgruppen, Attributsatz, Konjunktiv II und indirekte Rede, Vorzeitigkeit; Beistrich zwischen Haupt- und Gliedsatz und vor aber/sondern, Groß- und Kleinschreibung von Nominalisierungen und Eigennamen). Kapitelabfolge nach dem approbierten Schulbuch Vielfach Deutsch 3, Sprachbuch (Margit Doubek, Karl Schimpl, Regina Schönleitner, Wolfgang Wurzinger, Stefan Ziepl; öbv, Wien 2025), Schulbuchnummer 220647, approbiert mit Bescheid des BMB vom 13. Mai 2025 (GZ 2024-0.000.484) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 3. Klasse Mittelschule/AHS (7. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Wissen auffrischen",
+   "keys": [
+    "eu-year-at-lower-7-l01",
+    "eu-year-at-lower-7-l02",
+    "eu-year-at-lower-7-l03",
+    "eu-year-at-lower-7-l04"
+   ]
+  },
+  {
+   "title": "Anliegen äußern",
+   "keys": [
+    "eu-year-at-lower-7-l05",
+    "eu-year-at-lower-7-l06",
+    "eu-year-at-lower-7-l07",
+    "eu-year-at-lower-7-l08",
+    "eu-year-at-lower-7-l09",
+    "eu-year-at-lower-7-l10",
+    "eu-year-at-lower-7-l11"
+   ]
+  },
+  {
+   "title": "Den Inhalt literarischer Texte wiedergeben",
+   "keys": [
+    "eu-year-at-lower-7-l12",
+    "eu-year-at-lower-7-l13",
+    "eu-year-at-lower-7-l14",
+    "eu-year-at-lower-7-l15",
+    "eu-year-at-lower-7-l16",
+    "eu-year-at-lower-7-l17",
+    "eu-year-at-lower-7-l18"
+   ]
+  },
+  {
+   "title": "Mit Meinungstexten appellieren",
+   "keys": [
+    "eu-year-at-lower-7-l19",
+    "eu-year-at-lower-7-l20",
+    "eu-year-at-lower-7-l21",
+    "eu-year-at-lower-7-l22",
+    "eu-year-at-lower-7-l23",
+    "eu-year-at-lower-7-l24",
+    "eu-year-at-lower-7-l25"
+   ]
+  },
+  {
+   "title": "Nach Vorgaben erzählen",
+   "keys": [
+    "eu-year-at-lower-7-l26",
+    "eu-year-at-lower-7-l27",
+    "eu-year-at-lower-7-l28",
+    "eu-year-at-lower-7-l29",
+    "eu-year-at-lower-7-l30"
+   ]
+  },
+  {
+   "title": "Informationen zusammenfassen",
+   "keys": [
+    "eu-year-at-lower-7-l31",
+    "eu-year-at-lower-7-l32",
+    "eu-year-at-lower-7-l33",
+    "eu-year-at-lower-7-l34",
+    "eu-year-at-lower-7-l35",
+    "eu-year-at-lower-7-l36"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-7-l01": {
+   "de": {
+    "title": "Wortbildung und Wortbausteine",
+    "theory": "Wörter bestehen aus Bausteinen: Wortstamm (fahr), Vorsilbe (ab-, ver-, ent-) und Nachsilbe (-ung, -bar, -lich). Neue Wörter entstehen durch Zusammensetzung (Bahn + Hof = Bahnhof) oder Ableitung (fahren → Fahrer, befahrbar). Bei Zusammensetzungen bestimmt das letzte Wort (Grundwort) die Wortart und den Artikel: das Haus + die Tür = die Haustür. Das Bestimmungswort davor erklärt das Grundwort genauer.",
+    "sample": "ver-kauf-en, Ver-käuf-er-in, kauf-lust-ig; der Schnee + der Mann = der Schneemann; das Wasser + der Fall = der Wasserfall.",
+    "worked": "Welchen Artikel hat „Fensterbank“? Grundwort ist das letzte Wort „Bank“ (die Bank), Bestimmungswort „Fenster“. Das Grundwort bestimmt den Artikel: die Fensterbank.",
+    "exercises": [
+     "Zerlege in Bausteine: Unverständlichkeit.",
+     "Bestimme Grund- und Bestimmungswort: Apfelstrudel.",
+     "Bilde drei Ableitungen mit dem Stamm „spiel“.",
+     "Welchen Artikel hat „Handschuh“? Begründe.",
+     "Bilde ein Adjektiv mit -bar aus „essen“."
+    ],
+    "test": [
+     "Was bestimmt bei einer Zusammensetzung den Artikel?",
+     "Was erklärt das Bestimmungswort?",
+     "Was ist die Vorsilbe in „verkaufen“?",
+     "Welchen Artikel hat „Fensterbank“?",
+     "Wie nennt man Wortbildung mit Vor- und Nachsilben?"
+    ],
+    "steps": [
+     "Suche den Wortstamm.",
+     "Trenne Vorsilben und Nachsilben ab.",
+     "Bei Zusammensetzungen bestimme das letzte Wort als Grundwort.",
+     "Achtung: Der Artikel richtet sich nach dem Grundwort am Ende, nicht nach dem ersten Wort – die Haustür."
+    ],
+    "answers": [
+     "Das Grundwort (das letzte Wort).",
+     "Es bestimmt das Grundwort genauer.",
+     "ver-.",
+     "die.",
+     "Ableitung."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l02": {
+   "de": {
+    "title": "Wortarten, ihre Kennzeichen und Wortformen",
+    "theory": "Wortarten erkennst du an Kennzeichen und Funktion. Nomen haben Artikel und werden dekliniert (Fall, Zahl). Verben werden konjugiert (Person, Zeit, Modus). Adjektive werden dekliniert und gesteigert. Pronomen stehen für Nomen oder begleiten sie. Unveränderlich sind Adverbien, Präpositionen und Konjunktionen. Eine Wortform ist die gebeugte Form im Satz: des Hauses, wir lachten, schöneren.",
+    "sample": "Die (Artikel) mutigen (Adjektiv, dekliniert) Bergsteiger (Nomen, Plural) erreichten (Verb, Präteritum) gestern (Adverb) den (Artikel) Gipfel (Nomen, 4. Fall).",
+    "worked": "Ich bestimme „schöneren“ in „Wir suchen einen schöneren Platz“. Es lässt sich steigern und steht vor einem Nomen: Adjektiv. Die Form zeigt Vergleichsstufe, männlich, Singular, 4. Fall.",
+    "exercises": [
+     "Bestimme Wortart und Form: des Baumes.",
+     "Bestimme Wortart und Form: ihr gingt.",
+     "Welche Wortarten sind unveränderlich?",
+     "Bestimme die Wortart von „obwohl“ und „hinter“.",
+     "Dekliniere „das kleine Kind“ in allen vier Fällen."
+    ],
+    "test": [
+     "Was bedeutet „konjugieren“?",
+     "Was bedeutet „deklinieren“?",
+     "Welche Wortarten werden gesteigert?",
+     "Was ist „gestern“ im Beispielsatz?",
+     "In welchem Fall steht „den Gipfel“?"
+    ],
+    "steps": [
+     "Probiere die Kennzeichen: Artikel, Steigerung, Konjugation.",
+     "Bestimme die Wortart.",
+     "Bestimme die Form: Fall, Zahl, Person oder Zeit.",
+     "Achtung: Ein Wort kann je nach Satz verschiedene Wortarten haben – „das“ als Artikel oder Pronomen."
+    ],
+    "answers": [
+     "Verben nach Person, Zeit und Modus beugen.",
+     "Nomen, Adjektive, Artikel und Pronomen nach Fall und Zahl beugen.",
+     "Adjektive.",
+     "Ein Adverb.",
+     "Im 4. Fall (Akkusativ)."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l03": {
+   "de": {
+    "title": "Die Formen des Verbs: Zeit, Modus und Handlungsrichtung",
+    "theory": "Verben haben verschiedene Formen. Zeit: Präsens bis Futur II. Modus (Aussageweise): Indikativ (Wirklichkeit: er kommt), Konjunktiv (Möglichkeit, indirekte Rede: er käme, er komme) und Imperativ (Aufforderung: komm!). Handlungsrichtung: Aktiv (Wir bauen das Haus) und Passiv (Das Haus wird gebaut). Dazu kommen die infiniten Formen Infinitiv und Partizip.",
+    "sample": "Indikativ: Ich habe Zeit. Konjunktiv II: Ich hätte gern mehr Zeit. Imperativ: Nimm dir Zeit! Passiv: Die Zeit wird genutzt.",
+    "worked": "Ich bestimme „würde helfen“ in „Ich würde dir helfen, wenn ich könnte“. Es drückt eine Möglichkeit aus, nicht die Wirklichkeit. Also Konjunktiv II, gebildet mit „würde“ und Infinitiv.",
+    "exercises": [
+     "Bestimme den Modus: Hilf mir!",
+     "Bestimme den Modus: Wenn ich doch Ferien hätte!",
+     "Aktiv oder Passiv: Die Brücke wurde gesperrt.",
+     "Bilde den Imperativ der ihr-Form von „lesen“.",
+     "Nenne die zwei infiniten Verbformen."
+    ],
+    "test": [
+     "Welche drei Modi gibt es?",
+     "Was drückt der Indikativ aus?",
+     "Welcher Modus drückt Möglichkeiten aus?",
+     "Was unterscheidet Aktiv und Passiv?",
+     "Welche Form ist „würde helfen“?"
+    ],
+    "steps": [
+     "Frage: Wirklichkeit, Möglichkeit oder Aufforderung?",
+     "Bestimme danach den Modus.",
+     "Prüfe, ob jemand handelt (Aktiv) oder etwas geschieht (Passiv).",
+     "Bestimme zuletzt die Zeitform.",
+     "Achtung: „würde“ zeigt meist den Konjunktiv II, „wird“ das Futur oder das Passiv."
+    ],
+    "answers": [
+     "Indikativ, Konjunktiv, Imperativ.",
+     "Die Wirklichkeit.",
+     "Der Konjunktiv.",
+     "Im Aktiv steht der Handelnde im Vordergrund, im Passiv das Geschehen.",
+     "Konjunktiv II."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l04": {
+   "de": {
+    "title": "Satzglieder und zusammengesetzte Sätze",
+    "theory": "Satzglieder bestimmst du mit Verschiebe- und Frageprobe: Prädikat, Subjekt, Objekte (Dativ, Akkusativ, Präpositionalobjekt) und Adverbialbestimmungen. Zusammengesetzte Sätze sind Satzreihen (Hauptsatz + Hauptsatz) oder Satzgefüge (Hauptsatz + Gliedsatz). Gliedsätze können die Rolle eines Satzglieds übernehmen: Weil es regnete (Grund), blieben wir zu Hause.",
+    "sample": "Satzreihe: Es regnete stark, wir blieben drinnen. Satzgefüge: Wir blieben drinnen, weil es stark regnete. Gliedsatz als Subjekt: Wer zu spät kommt, muss warten.",
+    "worked": "Ich bestimme „Wer zu spät kommt, muss warten.“ Prädikat im Hauptsatz: muss warten. Frage: Wer muss warten? – „Wer zu spät kommt“. Der Gliedsatz ist also das Subjekt des Satzes (Subjektsatz).",
+    "exercises": [
+     "Satzreihe oder Satzgefüge: Ich lerne, damit ich die Schularbeit schaffe.",
+     "Bestimme alle Satzglieder: Der Trainer schenkte jedem Spieler eine Kappe.",
+     "Welche Rolle spielt der Gliedsatz: Als es dunkel wurde, gingen wir heim.",
+     "Bilde eine Satzreihe mit „denn“.",
+     "Ersetze die Adverbialbestimmung durch einen Gliedsatz: Wegen des Regens blieben wir drinnen."
+    ],
+    "test": [
+     "Was ist eine Satzreihe?",
+     "Was ist ein Satzgefüge?",
+     "Welche Rolle hat „Wer zu spät kommt“ im Beispiel?",
+     "Welche zwei Proben helfen bei Satzgliedern?",
+     "Was ist „weil es stark regnete“ für ein Gliedsatz?"
+    ],
+    "steps": [
+     "Zähle die Prädikate und trenne die Teilsätze.",
+     "Bestimme, ob Hauptsätze oder Gliedsätze vorliegen.",
+     "Frage, welche Rolle der Gliedsatz im Satz spielt.",
+     "Achtung: Ein Gliedsatz kann ein ganzes Satzglied ersetzen – auch das Subjekt."
+    ],
+    "answers": [
+     "Ein Satz aus zwei oder mehr Hauptsätzen.",
+     "Ein Satz aus Hauptsatz und Gliedsatz.",
+     "Das Subjekt (Subjektsatz).",
+     "Verschiebeprobe und Frageprobe.",
+     "Ein Gliedsatz des Grundes (Kausalsatz)."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l05": {
+   "de": {
+    "title": "Urlaubsangebote lesen und Beschwerdegründe erkennen",
+    "theory": "Werbetexte für Reisen sollen begeistern. Sie verwenden Superlative (traumhaft, einzigartig), vage Angaben (strandnah, ruhige Lage) und schöne Bilder. Bevor du dich beschwerst, vergleichst du genau: Was wurde versprochen, was ist tatsächlich? Ein berechtigter Beschwerdegrund ist eine überprüfbare Abweichung von der Zusage, nicht bloß eine Enttäuschung.",
+    "sample": "Angebot: „Familienhotel mit Hallenbad, 200 m zum Strand, Halbpension.“ Wirklichkeit: Hallenbad geschlossen, Strand 1,5 km entfernt, Abendessen nur kalt.",
+    "worked": "Ist „Das Zimmer war nicht so schön, wie ich dachte“ ein Beschwerdegrund? Es ist ein Gefühl, kein überprüfbarer Mangel. „200 m zum Strand“ versprochen, aber 1,5 km tatsächlich – das ist überprüfbar und daher ein berechtigter Grund.",
+    "exercises": [
+     "Finde zwei Superlative in einem Reiseprospekt deiner Wahl.",
+     "Was kann „strandnah“ alles bedeuten?",
+     "Berechtigt oder nicht: Das Essen war mir zu scharf.",
+     "Berechtigt oder nicht: Statt Meerblick hatte das Zimmer Blick auf den Parkplatz, gebucht war Meerblick.",
+     "Liste die drei Mängel aus dem Beispiel auf."
+    ],
+    "test": [
+     "Wozu dienen Werbetexte für Reisen?",
+     "Was ist eine vage Angabe?",
+     "Was ist ein berechtigter Beschwerdegrund?",
+     "Wie weit war der Strand tatsächlich entfernt?",
+     "Was war mit dem Hallenbad?"
+    ],
+    "steps": [
+     "Lies das Angebot genau und notiere jede Zusage.",
+     "Vergleiche jede Zusage mit der Wirklichkeit.",
+     "Notiere nur überprüfbare Abweichungen als Mängel.",
+     "Achtung: Persönliche Enttäuschung ist kein Beschwerdegrund – nur ein Mangel gegenüber der Zusage."
+    ],
+    "answers": [
+     "Sie sollen begeistern und zum Buchen bewegen.",
+     "Eine ungenaue Angabe wie „strandnah“.",
+     "Eine überprüfbare Abweichung von der Zusage.",
+     "1,5 Kilometer.",
+     "Es war geschlossen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l06": {
+   "de": {
+    "title": "Sich mündlich beschweren: Telefonat und Gespräch",
+    "theory": "Bei einer mündlichen Beschwerde bleibst du höflich und sachlich. Du nennst deinen Namen, den Anlass (Buchung, Kauf, Datum), beschreibst den Mangel genau und sagst, was du dir wünschst (Reparatur, Umtausch, Preisnachlass). Ich-Botschaften wirken besser als Vorwürfe. Am Ende fasst du die Vereinbarung zusammen und notierst Namen und Datum.",
+    "sample": "Guten Tag, mein Name ist Leonie Gruber. Ich habe am 3. März bei Ihnen Kopfhörer gekauft. Seit gestern funktioniert der linke Hörer nicht mehr. Ich hätte gern einen Umtausch.",
+    "worked": "Ich bin verärgert und will sagen: „Ihr verkauft nur Schrott!“ Das führt zu Streit. Sachlich und mit Ich-Botschaft: „Ich bin enttäuscht, weil das Gerät nach einer Woche kaputt ist. Ich bitte Sie um einen Umtausch.“",
+    "exercises": [
+     "Formuliere sachlich: Ihr Hotel ist eine Katastrophe!",
+     "Nenne vier Angaben, die in eine Beschwerde gehören.",
+     "Schreibe eine Ich-Botschaft zu einem verspäteten Paket.",
+     "Wie fasst du am Ende eine Vereinbarung zusammen? Schreibe einen Satz.",
+     "Spiele mit einem Partner ein Beschwerdetelefonat und tauscht danach die Rollen."
+    ],
+    "test": [
+     "Wie trittst du bei einer Beschwerde auf?",
+     "Was nennst du nach deinem Namen?",
+     "Was wünscht sich Leonie?",
+     "Warum wirken Ich-Botschaften besser?",
+     "Was notierst du am Ende des Gesprächs?"
+    ],
+    "steps": [
+     "Bereite Fakten vor: Datum, Produkt, Mangel.",
+     "Stelle dich vor und nenne den Anlass.",
+     "Beschreibe den Mangel genau und sachlich.",
+     "Sage, was du dir wünschst.",
+     "Achtung: Beleidigungen verschlechtern deine Chancen – bleibe höflich, auch wenn du dich ärgerst."
+    ],
+    "answers": [
+     "Höflich und sachlich.",
+     "Den Anlass (Kauf, Buchung, Datum).",
+     "Einen Umtausch.",
+     "Sie greifen niemanden an und vermeiden Streit.",
+     "Die Vereinbarung, den Namen der Ansprechperson und das Datum."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l07": {
+   "de": {
+    "title": "Nominalstil und Verbalstil",
+    "theory": "Im Verbalstil stehen viele Verben, der Text wirkt lebendig und leicht verständlich: Wir haben reklamiert, weil das Zimmer schmutzig war. Im Nominalstil stehen viele Nomen, oft mit -ung, -heit, -keit; er wirkt sachlich und knapp, aber schwerer: Reklamation wegen Verschmutzung des Zimmers. Nominalstil passt zu Betreffzeilen und Überschriften, im Brieftext ist Verbalstil meist besser.",
+    "sample": "Nominalstil: Nach Prüfung Ihrer Beschwerde erfolgt die Rückerstattung. Verbalstil: Nachdem wir Ihre Beschwerde geprüft haben, erstatten wir Ihnen den Betrag zurück.",
+    "worked": "Ich wandle „Bitte um Erstattung des Betrags“ in den Verbalstil um. Aus „Erstattung“ wird das Verb „erstatten“: „Ich bitte Sie, mir den Betrag zu erstatten.“ Der Satz ist persönlicher und klarer.",
+    "exercises": [
+     "Wandle in den Verbalstil um: Bei Nichteinhaltung der Frist erfolgt eine Mahnung.",
+     "Wandle in den Nominalstil um: Wir haben das Gerät repariert.",
+     "Finde die Nomen auf -ung: Die Lieferung erfolgte nach der Bestellung.",
+     "Formuliere einen Betreff im Nominalstil zu einem defekten Fahrrad.",
+     "Wann passt Nominalstil, wann Verbalstil?"
+    ],
+    "test": [
+     "Wie wirkt der Verbalstil?",
+     "Woran erkennst du den Nominalstil?",
+     "Wo passt der Nominalstil gut?",
+     "Welches Verb steckt in „Erstattung“?",
+     "Wie lautet das Verbalstil-Beispiel aus der Erklärung?"
+    ],
+    "steps": [
+     "Suche Nomen mit -ung, -heit, -keit.",
+     "Verwandle sie in Verben.",
+     "Bilde einen Satz mit Subjekt und Verb.",
+     "Achtung: Zu viel Nominalstil macht Texte steif – im Brieftext schreibe lieber mit Verben."
+    ],
+    "answers": [
+     "Lebendig und leicht verständlich.",
+     "An vielen Nomen, oft auf -ung, -heit, -keit.",
+     "In Betreffzeilen und Überschriften.",
+     "erstatten.",
+     "Ich bitte Sie, mir den Betrag zu erstatten."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l08": {
+   "de": {
+    "title": "Verben als Nomen verwenden: Signalwörter erkennen",
+    "theory": "Nominalisierte Verben schreibt man groß. Signalwörter davor sind: Artikel oder Pronomen (das Einkaufen, sein Nachfragen), ein Adjektiv-Attribut (sorgfältiges Vergleichen), eine Präposition mit oder ohne Artikel (durch Öffnen, beim Verlassen) oder mehrere davon (durch kluges Verhandeln). Achtung bei versteckten Artikeln: beim, zum, im, vom.",
+    "sample": "Beim Auspacken bemerkte ich den Kratzer. Durch genaues Prüfen fand ich noch einen zweiten. Zum Umtauschen brauche ich die Rechnung.",
+    "worked": "Groß oder klein: „Nach langem (w)arten kam der Techniker“? Vor „warten“ steht das Adjektiv „langem“ und die Präposition „nach“. Es gibt also Signalwörter: nach langem Warten.",
+    "exercises": [
+     "Groß oder klein: Das (v)ergleichen der Preise lohnt sich.",
+     "Groß oder klein: Wir müssen die Preise (v)ergleichen.",
+     "Groß oder klein: beim (b)ezahlen.",
+     "Groß oder klein: durch lautes (r)ufen.",
+     "Unterstreiche die Signalwörter: Sein ständiges Unterbrechen stört beim Zuhören."
+    ],
+    "test": [
+     "Welche vier Arten von Signalwörtern gibt es?",
+     "Welcher Artikel steckt in „beim“?",
+     "Wie schreibt man „nach langem Warten“?",
+     "Warum bleibt „vergleichen“ in „Wir müssen vergleichen“ klein?",
+     "Was ist das Signalwort in „sorgfältiges Vergleichen“?"
+    ],
+    "steps": [
+     "Suche vor dem Verb nach einem Signalwort.",
+     "Prüfe auch versteckte Artikel in beim, zum, im.",
+     "Mit Signalwort groß, ohne Signalwort klein.",
+     "Achtung: Ein Adjektiv vor dem Verb ist auch ein Signal – lautes Rufen."
+    ],
+    "answers": [
+     "Artikel/Pronomen, Adjektiv, Präposition, Kombinationen davon.",
+     "dem (bei dem).",
+     "Warten groß.",
+     "Weil kein Signalwort davorsteht.",
+     "Das Adjektiv „sorgfältiges“."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l09": {
+   "de": {
+    "title": "Mit Bedingungssätzen Konsequenzen formulieren",
+    "theory": "Bedingungssätze (Konditionalsätze) sind Gliedsätze mit wenn oder falls. Sie nennen eine Bedingung, der Hauptsatz die Folge: Falls Sie den Mangel nicht beheben, verlange ich mein Geld zurück. In Beschwerden drückst du damit freundlich, aber deutlich aus, was passiert, wenn dein Anliegen nicht erfüllt wird. Der Beistrich trennt Bedingung und Folge.",
+    "sample": "Wenn ich bis 15. Mai keine Antwort erhalte, wende ich mich an die Arbeiterkammer. Falls der Umtausch nicht möglich ist, bitte ich um eine Gutschrift.",
+    "worked": "Ich will sagen, dass ich die Reparatur bis Freitag brauche, sonst trete ich vom Kauf zurück. Bedingung: „Sollte die Reparatur bis Freitag nicht erfolgt sein“ oder einfacher „Falls die Reparatur bis Freitag nicht erledigt ist“, Folge: „trete ich vom Kauf zurück.“",
+    "exercises": [
+     "Bilde einen Bedingungssatz mit „falls“ zu einer fehlenden Lieferung.",
+     "Setze den Beistrich: Wenn das Wetter schön ist gehen wir baden.",
+     "Bestimme Bedingung und Folge: Falls du Hilfe brauchst, ruf mich an.",
+     "Stelle um: Ich komme mit, wenn du mich abholst.",
+     "Formuliere eine höfliche Konsequenz für einen Beschwerdebrief."
+    ],
+    "test": [
+     "Mit welchen Wörtern beginnen Bedingungssätze?",
+     "Was steht im Hauptsatz eines Bedingungssatzgefüges?",
+     "Was trennt Bedingung und Folge?",
+     "An wen will man sich im Beispiel wenden?",
+     "Wozu verwendest du Bedingungssätze in Beschwerden?"
+    ],
+    "steps": [
+     "Formuliere die Bedingung mit wenn oder falls.",
+     "Stelle das Verb im Gliedsatz ans Ende.",
+     "Setze einen Beistrich.",
+     "Formuliere die Folge im Hauptsatz.",
+     "Achtung: Drohungen wirken unhöflich – nenne eine realistische, sachliche Konsequenz."
+    ],
+    "answers": [
+     "Mit wenn oder falls.",
+     "Die Folge (Konsequenz).",
+     "Ein Beistrich.",
+     "An die Arbeiterkammer.",
+     "Um deutlich zu machen, was passiert, wenn das Anliegen nicht erfüllt wird."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l10": {
+   "de": {
+    "title": "Beschwerdebriefe planen, schreiben und überarbeiten",
+    "theory": "Ein Beschwerdebrief ist ein offizieller Brief: Absender, Empfänger, Ort und Datum, Betreff, Anrede, Sachverhalt (was, wann, wo gekauft oder gebucht), genaue Beschreibung der Mängel, Forderung mit Frist, mögliche Konsequenz, Grußformel, Unterschrift, eventuell Beilagen (Rechnung, Fotos). Der Ton ist höflich, sachlich und bestimmt.",
+    "sample": "Betreff: Reklamation Buchung Nr. 4471, Hotel Seeblick. Sehr geehrte Damen und Herren, vom 2. bis 9. Juli war ich mit meiner Familie Gast in Ihrem Hotel. Entgegen Ihrem Angebot war das Hallenbad geschlossen … Ich ersuche Sie, mir bis 31. Juli 20 Prozent des Reisepreises zu erstatten.",
+    "worked": "Mein Brief endet mit: „Ich will mein Geld zurück!!!“ Das ist unhöflich und unklar. Ich überarbeite: „Ich ersuche Sie, mir bis 31. Juli einen Preisnachlass von 20 Prozent zu überweisen. Beiliegend finden Sie die Rechnung und Fotos.“",
+    "exercises": [
+     "Schreibe einen Betreff zu einer Reklamation für eine kaputte Jacke.",
+     "Ordne: Forderung – Sachverhalt – Anrede – Betreff – Grußformel.",
+     "Formuliere eine höfliche Forderung mit Frist.",
+     "Welche Beilagen passen zu einer Hotelbeschwerde?",
+     "Überarbeite: Ihr habt mich total abgezockt."
+    ],
+    "test": [
+     "Welche Art von Brief ist ein Beschwerdebrief?",
+     "Was gehört in den Sachverhalt?",
+     "Warum nennt man eine Frist?",
+     "Welche Beilagen erwähnt das Beispiel?",
+     "Wie soll der Ton sein?"
+    ],
+    "steps": [
+     "Sammle Fakten, Belege und deine Forderung.",
+     "Plane die Teile des offiziellen Briefs.",
+     "Beschreibe die Mängel genau und sachlich.",
+     "Formuliere Forderung, Frist und Konsequenz höflich.",
+     "Achtung: Rufzeichen und Großbuchstaben als Ärger-Zeichen wirken unhöflich – formuliere bestimmt, aber ruhig."
+    ],
+    "answers": [
+     "Ein offizieller Brief.",
+     "Was, wann und wo gekauft oder gebucht wurde.",
+     "Damit klar ist, bis wann reagiert werden soll.",
+     "Rechnung und Fotos.",
+     "Höflich, sachlich und bestimmt."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l11": {
+   "de": {
+    "title": "Der Beistrich zwischen Haupt- und Gliedsatz",
+    "theory": "Haupt- und Gliedsatz werden immer durch Beistrich getrennt, egal ob der Gliedsatz vorne, hinten oder in der Mitte steht. Eingeschobene Gliedsätze haben einen Beistrich davor und danach. Gliedsätze erkennst du am Einleitewort (weil, dass, obwohl, wenn, als, nachdem, damit, der, die, das, welcher) und am gebeugten Verb am Ende.",
+    "sample": "Nachdem ich die Rechnung gefunden hatte, rief ich an. Die Verkäuferin, die sehr freundlich war, bot mir einen Umtausch an. Ich hoffe, dass alles klappt.",
+    "worked": "Satz: Das Gerät das ich gekauft habe funktioniert nicht. Gliedsatz: „das ich gekauft habe“ (Relativsatz, Verb am Ende). Er steht in der Mitte, also Beistrich davor und danach: Das Gerät, das ich gekauft habe, funktioniert nicht.",
+    "exercises": [
+     "Setze die Beistriche: Obwohl es regnete gingen wir spazieren.",
+     "Setze die Beistriche: Der Zug mit dem wir fahren wollten fiel aus.",
+     "Setze die Beistriche: Ich weiß nicht ob er kommt.",
+     "Unterstreiche in deinem Satz das gebeugte Verb des Gliedsatzes: Ich gehe heim, weil ich müde bin.",
+     "Schreibe einen Satz mit eingeschobenem Gliedsatz."
+    ],
+    "test": [
+     "Wann steht zwischen Haupt- und Gliedsatz ein Beistrich?",
+     "Wie viele Beistriche braucht ein eingeschobener Gliedsatz?",
+     "Woran erkennst du einen Gliedsatz?",
+     "Was bot die Verkäuferin an?",
+     "Welcher Gliedsatz steht im Beispiel in der Mitte?"
+    ],
+    "steps": [
+     "Finde alle gebeugten Verben.",
+     "Bestimme, welche Teilsätze Gliedsätze sind.",
+     "Setze an jeder Grenze zwischen Haupt- und Gliedsatz einen Beistrich.",
+     "Achtung: Der Beistrich am Ende eines eingeschobenen Gliedsatzes wird oft vergessen."
+    ],
+    "answers": [
+     "Immer.",
+     "Zwei.",
+     "Am Einleitewort und am gebeugten Verb am Ende.",
+     "Einen Umtausch.",
+     "die sehr freundlich war."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l12": {
+   "de": {
+    "title": "Sagen lesen und das Hauptthema erkennen",
+    "theory": "Sagen sind überlieferte Erzählungen mit einem wahren Kern: Sie nennen echte Orte, manchmal historische Personen, und verbinden sie mit Übernatürlichem. Österreich ist reich an Sagen, etwa vom Basilisken in Wien oder vom Lindwurm in Klagenfurt. Das Hauptthema ist der zentrale Gedanke in einem Satz: worum es im Kern geht, nicht jedes Detail.",
+    "sample": "Eigene Kurzfassung: In einem Wiener Brunnen haust ein Ungeheuer, dessen Blick tötet. Ein Bäckergeselle hält ihm einen Spiegel vor, und das Wesen stirbt an seinem eigenen Anblick.",
+    "worked": "Was ist das Hauptthema der Basilisken-Sage? Nicht „Ein Bäckergeselle hat einen Spiegel“, das ist ein Detail. Der Kern: Mut und Klugheit besiegen eine scheinbar übermächtige Gefahr.",
+    "exercises": [
+     "Nenne zwei Merkmale von Sagen.",
+     "Formuliere das Hauptthema der Lindwurm-Sage in einem Satz.",
+     "Unterscheide: Hauptthema oder Detail – Der Brunnen stand in der Schönlaterngasse.",
+     "Nenne eine Sage aus deinem Bundesland.",
+     "Wodurch unterscheidet sich eine Sage von einem Märchen?"
+    ],
+    "test": [
+     "Was ist der wahre Kern einer Sage?",
+     "Was ist das Hauptthema eines Textes?",
+     "Womit besiegt der Bäckergeselle das Ungeheuer?",
+     "Wo spielt die Lindwurm-Sage?",
+     "Ist „Der Geselle hatte einen Spiegel“ das Hauptthema?"
+    ],
+    "steps": [
+     "Lies die Sage ganz und aufmerksam durch.",
+     "Frage: Worum geht es im Kern?",
+     "Formuliere einen Satz ohne Einzelheiten.",
+     "Achtung: Ein Detail aus der Handlung ist noch kein Hauptthema – suche den zentralen Gedanken."
+    ],
+    "answers": [
+     "Echte Orte oder historische Personen.",
+     "Der zentrale Gedanke in einem Satz.",
+     "Mit einem Spiegel.",
+     "In Klagenfurt.",
+     "Nein, das ist ein Detail."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l13": {
+   "de": {
+    "title": "Wortbedeutungen erschließen und nachschlagen",
+    "theory": "In älteren Texten wie Sagen und Balladen findest du veraltete oder unbekannte Wörter. Du kannst ihre Bedeutung erschließen: aus dem Textzusammenhang, aus Wortbausteinen (Edelknabe = edler Knabe) oder durch Vergleich mit verwandten Wörtern. Hilft das nicht, schlägst du im Wörterbuch nach und wählst bei mehreren Bedeutungen die passende.",
+    "sample": "Der Ritter gürtete sein Schwert und bestieg sein Ross. (Ross = Pferd; gürten = mit einem Gürtel befestigen)",
+    "worked": "Was heißt „Gemach“ in „Die Königin zog sich in ihr Gemach zurück“? Zusammenhang: Man zieht sich in einen Raum zurück. Im Wörterbuch steht: Gemach, das – veraltet für Zimmer, Wohnraum. Also bedeutet es „Zimmer“.",
+    "exercises": [
+     "Erschließe aus dem Zusammenhang: Der Knappe sattelte das Ross.",
+     "Was bedeutet „Weib“ in älteren Texten?",
+     "Zerlege in Bausteine und erkläre: Burgfräulein.",
+     "Welche Bedeutung passt: „Bank“ in „Er setzte sich auf die Bank“?",
+     "Schlage ein veraltetes Wort aus einer Ballade nach und erkläre es."
+    ],
+    "test": [
+     "Welche drei Wege helfen beim Erschließen von Wortbedeutungen?",
+     "Was bedeutet „Ross“?",
+     "Was bedeutet „Gemach“?",
+     "Was machst du bei mehreren Bedeutungen im Wörterbuch?",
+     "Was bedeutet „gürten“?"
+    ],
+    "steps": [
+     "Lies den Satz und den Absatz rund um das Wort.",
+     "Zerlege das Wort in Bausteine.",
+     "Vergleiche mit verwandten Wörtern.",
+     "Schlage nach und wähle die passende Bedeutung.",
+     "Achtung: Wörter ändern ihre Bedeutung – „Weib“ war früher neutral für Frau."
+    ],
+    "answers": [
+     "Zusammenhang, Wortbausteine, verwandte Wörter.",
+     "Pferd.",
+     "Zimmer.",
+     "Ich wähle die Bedeutung, die zum Zusammenhang passt.",
+     "Mit einem Gürtel befestigen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l14": {
+   "de": {
+    "title": "Balladen lesen, hören und mit Sagen vergleichen",
+    "theory": "Eine Ballade ist ein erzählendes Gedicht. Sie vereint Merkmale aller drei Gattungen: Sie erzählt eine Handlung (Epik), ist in Strophen mit Reim und Rhythmus gegliedert (Lyrik) und enthält oft Dialoge und einen dramatischen Höhepunkt (Dramatik). Wie die Sage erzählt sie oft von Übernatürlichem oder Gefahr, aber in Versform. Bekannt sind Goethes „Erlkönig“ und „Der Zauberlehrling“.",
+    "sample": "Eigene Kurzfassung von „Der Zauberlehrling“: Ein Lehrling verzaubert einen Besen, damit er Wasser trägt. Er vergisst das Gegenwort, das Wasser steigt, bis der Meister zurückkehrt und den Spuk beendet.",
+    "worked": "Ich vergleiche Sage und Ballade. Beide erzählen spannend von Übernatürlichem. Die Sage ist in Prosa und nennt echte Orte; die Ballade ist ein Gedicht in Strophen mit Reimen und wörtlicher Rede. Die Gattung erkenne ich also an der Form.",
+    "exercises": [
+     "Nenne die drei Gattungen, deren Merkmale eine Ballade vereint.",
+     "Woran erkennst du eine Ballade auf den ersten Blick?",
+     "Was vergisst der Zauberlehrling?",
+     "Nenne einen Unterschied zwischen Sage und Ballade.",
+     "Was ist der Höhepunkt im „Zauberlehrling“?"
+    ],
+    "test": [
+     "Was ist eine Ballade?",
+     "Welche Merkmale der Lyrik hat eine Ballade?",
+     "Was ist an einer Ballade dramatisch?",
+     "Wer hat „Der Zauberlehrling“ geschrieben?",
+     "Wer beendet den Spuk?"
+    ],
+    "steps": [
+     "Prüfe die Form: Strophen, Verse, Reime?",
+     "Prüfe den Inhalt: Wird eine Handlung erzählt?",
+     "Suche Dialoge und den dramatischen Höhepunkt.",
+     "Achtung: Nicht jedes Gedicht ist eine Ballade – sie muss eine Handlung erzählen."
+    ],
+    "answers": [
+     "Ein erzählendes Gedicht.",
+     "Strophen, Reim und Rhythmus.",
+     "Dialoge und ein dramatischer Höhepunkt.",
+     "Johann Wolfgang von Goethe.",
+     "Der Meister."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l15": {
+   "de": {
+    "title": "Balladen vortragen",
+    "theory": "Beim Vortrag einer Ballade setzt du die Stimme gezielt ein: Lautstärke, Tempo, Pausen und Betonung. Verschiedene Sprecher kannst du mit verschiedenen Stimmen darstellen. Vor dem Höhepunkt wird man oft langsamer und leiser, um Spannung zu erzeugen. Markiere dir im Text Betonungen, Pausen und Stimmungswechsel.",
+    "sample": "Vortragsplan „Erlkönig“: Erzähler ruhig und gleichmäßig; Vater beruhigend, tief; Sohn ängstlich, immer schneller; Erlkönig lockend, flüsternd; Schlussvers langsam mit langer Pause vor dem letzten Wort.",
+    "worked": "Ich lese die letzte Strophe gleich schnell wie die erste. So geht die Wirkung verloren. Ich markiere: vor dem Schlussvers eine Pause, dann langsam und leise. Jetzt wirkt das traurige Ende viel stärker.",
+    "exercises": [
+     "Markiere in einer Strophe deiner Wahl drei betonte Wörter.",
+     "Wie stellst du einen ängstlichen Sprecher mit der Stimme dar?",
+     "Wo setzt du eine Pause, um Spannung zu erzeugen?",
+     "Erstelle einen Vortragsplan für zwei Figuren.",
+     "Trage eine Strophe einmal monoton und einmal gestaltet vor und vergleiche."
+    ],
+    "test": [
+     "Welche vier Mittel setzt du beim Vortrag ein?",
+     "Wie stellst du verschiedene Sprecher dar?",
+     "Wie liest man oft vor dem Höhepunkt?",
+     "Wie spricht der Erlkönig im Vortragsplan?",
+     "Was markierst du dir im Text?"
+    ],
+    "steps": [
+     "Lies die Ballade mehrmals und kläre den Inhalt.",
+     "Bestimme die Sprecher und ihre Stimmung.",
+     "Markiere Betonungen, Pausen und Tempowechsel.",
+     "Übe laut und lass dir Rückmeldung geben.",
+     "Achtung: Ein gleichförmiger Vortrag nimmt jeder Ballade die Spannung."
+    ],
+    "answers": [
+     "Lautstärke, Tempo, Pausen, Betonung.",
+     "Mit unterschiedlichen Stimmen.",
+     "Langsamer und leiser.",
+     "Lockend und flüsternd.",
+     "Betonungen, Pausen und Stimmungswechsel."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l16": {
+   "de": {
+    "title": "Inhaltsangaben planen, schreiben und überarbeiten",
+    "theory": "Eine Inhaltsangabe informiert sachlich und knapp über den Inhalt eines Textes. Die Einleitung nennt Textsorte, Titel, Autorin oder Autor und das Hauptthema. Der Hauptteil gibt die wichtigsten Handlungsschritte in der richtigen Reihenfolge wieder. Du schreibst im Präsens, mit eigenen Worten, ohne wörtliche Rede, ohne Spannung und ohne eigene Meinung.",
+    "sample": "In der Ballade „Der Zauberlehrling“ von Johann Wolfgang von Goethe geht es um einen Lehrling, der seine Fähigkeiten überschätzt. Als sein Meister fort ist, verzaubert er einen Besen …",
+    "worked": "Mein Satz: „Plötzlich – oh Schreck! – rief der Lehrling: ‚Hilfe!‘“ Das ist spannend erzählt, mit wörtlicher Rede und im Präteritum. Für die Inhaltsangabe überarbeite ich: „Der Lehrling bekommt Angst und ruft nach seinem Meister.“",
+    "exercises": [
+     "Schreibe einen Einleitungssatz zu einem Märchen deiner Wahl.",
+     "Wandle um: „Ich habe das Wort vergessen!“, rief er.",
+     "Setze ins Präsens: Der Besen holte immer mehr Wasser.",
+     "Streiche, was nicht in eine Inhaltsangabe gehört: Das fand ich voll lustig.",
+     "Notiere fünf Handlungsschritte zu „Der Zauberlehrling“."
+    ],
+    "test": [
+     "Was nennt die Einleitung einer Inhaltsangabe?",
+     "In welcher Zeitform schreibst du eine Inhaltsangabe?",
+     "Darf wörtliche Rede vorkommen?",
+     "Gehört deine Meinung in die Inhaltsangabe?",
+     "Wie gibst du die Handlung wieder?"
+    ],
+    "steps": [
+     "Lies den Text zweimal und kläre unbekannte Wörter.",
+     "Formuliere das Hauptthema.",
+     "Schreibe den Einleitungssatz mit Textsorte, Titel, Autor und Thema.",
+     "Gib die Handlungsschritte knapp im Präsens wieder.",
+     "Achtung: Keine Spannung, keine wörtliche Rede, keine eigene Meinung."
+    ],
+    "answers": [
+     "Textsorte, Titel, Autorin oder Autor und Hauptthema.",
+     "Im Präsens.",
+     "Nein.",
+     "Nein.",
+     "Knapp, sachlich, in der richtigen Reihenfolge, mit eigenen Worten."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l17": {
+   "de": {
+    "title": "Zeitformen beim Wiedergeben: Gleichzeitigkeit und Vorzeitigkeit",
+    "theory": "In der Inhaltsangabe ist das Präsens die Leitzeit. Was vor einer Handlung passiert ist, steht im Perfekt (Vorzeitigkeit zum Präsens): Nachdem der Meister das Haus verlassen hat, probiert der Lehrling den Zauber. In einer Erzählung im Präteritum steht das Vorzeitige im Plusquamperfekt: Nachdem der Meister gegangen war, probierte der Lehrling den Zauber.",
+    "sample": "Präsens + Perfekt: Weil er das Zauberwort vergessen hat, kann er den Besen nicht stoppen. Präteritum + Plusquamperfekt: Weil er das Zauberwort vergessen hatte, konnte er den Besen nicht stoppen.",
+    "worked": "Ich schreibe eine Inhaltsangabe: „Nachdem der Lehrling den Besen verzauberte, holt dieser Wasser.“ Das Verzaubern geschieht vorher, die Leitzeit ist Präsens. Also Perfekt: „Nachdem der Lehrling den Besen verzaubert hat, holt dieser Wasser.“",
+    "exercises": [
+     "Ergänze die Vorzeitigkeit in der Inhaltsangabe: Nachdem der Vater (reiten) ___, erreicht er den Hof.",
+     "Ergänze in der Erzählung: Nachdem wir (essen) ___, gingen wir spazieren.",
+     "Welche Zeitform ist die Leitzeit in der Inhaltsangabe?",
+     "Verbessere: Nachdem sie das Buch las, schreibt sie die Inhaltsangabe.",
+     "Schreibe zwei Sätze mit „nachdem“: einmal im Präsens, einmal im Präteritum."
+    ],
+    "test": [
+     "Was bedeutet Vorzeitigkeit?",
+     "Welche Zeitform drückt Vorzeitigkeit zum Präsens aus?",
+     "Welche Zeitform drückt Vorzeitigkeit zum Präteritum aus?",
+     "Warum kann der Lehrling den Besen nicht stoppen?",
+     "Welche Konjunktion zeigt oft Vorzeitigkeit an?"
+    ],
+    "steps": [
+     "Bestimme die Leitzeit des Textes.",
+     "Frage: Was geschah vorher?",
+     "Zum Präsens: Perfekt. Zum Präteritum: Plusquamperfekt.",
+     "Achtung: Nach „nachdem“ steht nie dieselbe Zeitform wie im Hauptsatz."
+    ],
+    "answers": [
+     "Etwas ist vor einer anderen Handlung geschehen.",
+     "Das Perfekt.",
+     "Das Plusquamperfekt.",
+     "Weil er das Zauberwort vergessen hat.",
+     "nachdem."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l18": {
+   "de": {
+    "title": "Nomen erkennen und großschreiben",
+    "theory": "Großgeschrieben werden Nomen und alle Wörter, die als Nomen gebraucht werden. Zusätzlich zu Artikel- und Adjektivprobe helfen Signalwörter: Präpositionen mit verstecktem Artikel (im Dunkeln, zum Lachen), Mengenwörter (viel Gutes, nichts Neues, alles Liebe) und Pronomen (sein Zögern). Auch Zahlwörter als Nomen schreibt man groß: eine Drei, der Erste.",
+    "sample": "Im Dunkeln hörte der Lehrling etwas Seltsames. Zum Glück kam der Meister als Erster zurück. Er hatte im Zeugnis eine Eins.",
+    "worked": "Groß oder klein: „Er wusste nichts (b)esseres.“? Vor „besseres“ steht das Mengenwort „nichts“. Das Adjektiv ist also nominalisiert: nichts Besseres.",
+    "exercises": [
+     "Groß oder klein: im (f)reien.",
+     "Groß oder klein: etwas (n)eues.",
+     "Groß oder klein: Sie bekam eine (z)wei.",
+     "Groß oder klein: Das ist zum (v)erzweifeln.",
+     "Schreibe drei Sätze mit nominalisierten Wörtern und unterstreiche die Signalwörter."
+    ],
+    "test": [
+     "Welche Mengenwörter sind Signalwörter?",
+     "Welcher Artikel steckt in „im“?",
+     "Wie schreibt man Zahlwörter als Noten?",
+     "Was hörte der Lehrling im Beispiel?",
+     "Wie schreibt man „nichts Besseres“?"
+    ],
+    "steps": [
+     "Probiere Artikel- und Adjektivprobe.",
+     "Suche Signalwörter: im, zum, nichts, viel, alles, sein.",
+     "Mit Signal groß, sonst klein.",
+     "Achtung: Auch Zahlwörter als Nomen schreibt man groß – eine Eins, der Dritte."
+    ],
+    "answers": [
+     "etwas, nichts, viel, wenig, alles.",
+     "dem (in dem).",
+     "Groß (eine Eins, eine Zwei).",
+     "Etwas Seltsames.",
+     "Besseres groß."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l19": {
+   "de": {
+    "title": "Informierende Texte lesen und Informationen vergleichen",
+    "theory": "Bevor du eine Meinung vertrittst, informierst du dich aus mehreren Quellen. Du vergleichst: Stimmen die Zahlen überein? Wer hat den Text verfasst und mit welcher Absicht? Ist er aktuell? Informierende Texte nennen Fakten, appellierende Texte wollen dich zu etwas bewegen. Wichtige Informationen notierst du mit Quellenangabe.",
+    "sample": "Quelle A (Website einer Behörde, mit Datum): Altpapier wird in Österreich getrennt gesammelt und wiederverwertet. Quelle B (Werbebroschüre einer Firma): „Mit unserem Produkt trennen Sie perfekt!“ – A informiert, B wirbt.",
+    "worked": "Zwei Texte nennen unterschiedliche Zahlen zum Plastikmüll. Ich prüfe: Text A stammt von einer Behörde aus 2025, Text B ist ein Blogbeitrag ohne Quelle aus 2018. Ich verwende die aktuelle, überprüfbare Quelle A.",
+    "exercises": [
+     "Nenne drei Fragen, mit denen du eine Quelle prüfst.",
+     "Informierend oder appellierend: Kauft regionales Obst!",
+     "Informierend oder appellierend: In Österreich wachsen Marillen vor allem in der Wachau.",
+     "Warum notierst du die Quelle?",
+     "Vergleiche zwei Websites zu einem Thema und notiere die Unterschiede."
+    ],
+    "test": [
+     "Warum verwendet man mehrere Quellen?",
+     "Was unterscheidet informierende von appellierenden Texten?",
+     "Welche Quelle im Beispiel ist verlässlicher?",
+     "Woran prüfst du die Aktualität?",
+     "Wer hat Quelle B verfasst?"
+    ],
+    "steps": [
+     "Suche mindestens zwei Quellen zum Thema.",
+     "Prüfe Verfasser, Absicht und Datum.",
+     "Vergleiche die Fakten.",
+     "Notiere die wichtigsten Informationen mit Quelle.",
+     "Achtung: Werbung und Meinung sind keine neutralen Fakten."
+    ],
+    "answers": [
+     "Um Informationen zu vergleichen und zu überprüfen.",
+     "Informierende nennen Fakten, appellierende wollen zu etwas bewegen.",
+     "Quelle A (die Behörde).",
+     "Am Erscheinungsdatum.",
+     "Eine Firma (Werbebroschüre)."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l20": {
+   "de": {
+    "title": "Stellungnahmen hören und die eigene Meinung äußern",
+    "theory": "In einer Stellungnahme vertritt jemand begründet seine Position zu einer Frage. Beim Zuhören notierst du die Position und die Argumente. Wenn du selbst Stellung nimmst, nennst du deine Position, begründest sie mit Argumenten und Beispielen, gehst auf ein Gegenargument ein und entkräftest es. Formulierungen: Zwar …, aber … Man könnte einwenden, dass … Dennoch …",
+    "sample": "Ich bin für ein Handyverbot im Unterricht. Zwar kann man mit dem Handy recherchieren, aber dafür gibt es die Schullaptops. Ohne Handy lenken weniger Nachrichten ab.",
+    "worked": "Gegenargument: „Ein Verbot ist unfair, weil man in Notfällen erreichbar sein muss.“ Ich entkräfte es: „Man könnte einwenden, dass man im Notfall erreichbar sein muss. Dafür gibt es aber das Telefon im Sekretariat.“",
+    "exercises": [
+     "Notiere die Position: Ich finde, die Schule sollte erst um neun Uhr beginnen.",
+     "Finde ein Argument für einen späteren Schulbeginn.",
+     "Entkräfte das Gegenargument: Später beginnen heißt später heimkommen.",
+     "Bilde einen Satz mit „Zwar …, aber …“.",
+     "Halte eine einminütige Stellungnahme zu einem Thema deiner Wahl."
+    ],
+    "test": [
+     "Was ist eine Stellungnahme?",
+     "Was notierst du beim Zuhören?",
+     "Wie entkräftest du ein Gegenargument?",
+     "Welches Gegenargument nennt das Handy-Beispiel?",
+     "Wozu dient „Zwar …, aber …“?"
+    ],
+    "steps": [
+     "Nenne deine Position klar.",
+     "Begründe sie mit Argumenten und Beispielen.",
+     "Nenne ein Gegenargument fair.",
+     "Entkräfte es mit einem Gegenbeweis.",
+     "Achtung: Ein Gegenargument zu verschweigen wirkt unglaubwürdig – nimm es ernst und widerlege es."
+    ],
+    "answers": [
+     "Eine begründete Position zu einer Frage.",
+     "Die Position und die Argumente.",
+     "Ich nenne es und widerlege es mit einem Gegenbeweis.",
+     "Man kann mit dem Handy recherchieren.",
+     "Man räumt etwas ein und setzt die eigene Position dagegen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l21": {
+   "de": {
+    "title": "Satzbau variieren: Gliedsatz und Infinitivgruppe",
+    "theory": "Statt eines Gliedsatzes kannst du oft eine Infinitivgruppe verwenden: Ich bitte dich, dass du leise bist → Ich bitte dich, leise zu sein. Infinitivgruppen mit um … zu, ohne … zu, statt … zu, außer … zu trennt man immer mit Beistrich ab: Wir gehen früher los, um den Zug zu erreichen. Das macht Texte abwechslungsreicher und kürzer.",
+    "sample": "Wir fahren mit dem Rad, um die Umwelt zu schonen. Statt Plastikflaschen zu kaufen, nehmen wir Trinkflaschen mit. Er ging, ohne sich zu verabschieden.",
+    "worked": "Ich forme um: „Wir sparen Strom, damit wir das Klima schützen.“ Beide Teilsätze haben dasselbe Subjekt (wir). Also geht eine Infinitivgruppe: „Wir sparen Strom, um das Klima zu schützen.“",
+    "exercises": [
+     "Forme um: Ich hoffe, dass ich gewinne.",
+     "Forme um: Er lernt, damit er die Prüfung besteht.",
+     "Setze den Beistrich: Sie ging aus dem Haus ohne die Tür abzusperren.",
+     "Forme in einen Gliedsatz um: Wir versuchen, weniger Müll zu produzieren.",
+     "Bilde einen Satz mit „statt … zu“."
+    ],
+    "test": [
+     "Wann kann man einen damit-Satz durch „um … zu“ ersetzen?",
+     "Welche Wörter leiten Infinitivgruppen ein, die immer einen Beistrich brauchen?",
+     "Wie lautet „dass du leise bist“ als Infinitivgruppe nach „Ich bitte dich“?",
+     "Wozu fahren wir im Beispiel mit dem Rad?",
+     "Wie machen Infinitivgruppen einen Text?"
+    ],
+    "steps": [
+     "Prüfe, ob Haupt- und Gliedsatz dasselbe Subjekt haben.",
+     "Streiche Einleitewort und Subjekt im Gliedsatz.",
+     "Setze „zu“ vor den Infinitiv am Ende.",
+     "Trenne die Infinitivgruppe mit Beistrich ab.",
+     "Achtung: Bei verschiedenen Subjekten geht keine Infinitivgruppe – „Ich hoffe, dass du gewinnst“ bleibt ein Gliedsatz."
+    ],
+    "answers": [
+     "Wenn beide Teilsätze dasselbe Subjekt haben.",
+     "um, ohne, statt, außer (… zu).",
+     "leise zu sein.",
+     "Um die Umwelt zu schonen.",
+     "Abwechslungsreicher und kürzer."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l22": {
+   "de": {
+    "title": "Meinungstexte planen, schreiben und überarbeiten",
+    "theory": "Ein appellierender Meinungstext will Leserinnen und Leser von einer Position überzeugen und zum Handeln auffordern. Aufbau: Einleitung mit Anlass und Position, Hauptteil mit mindestens drei Argumenten (das stärkste zuletzt), einem entkräfteten Gegenargument, Schluss mit Zusammenfassung und Appell. Sprachliche Mittel: rhetorische Fragen, direkte Anrede, Aufforderungen.",
+    "sample": "Anlass: Auf unserem Schulhof liegt täglich Müll. Position: Wir brauchen mehr Mülleimer und einen Putzdienst. Appell: Macht mit – nur gemeinsam bleibt unser Hof sauber!",
+    "worked": "Mein Schluss lautet: „Das war mein Text.“ Das ist kein Appell. Ich überarbeite: „Wollen wir wirklich zwischen Getränkedosen Pause machen? Tragt euch in die Putzliste ein – ab Montag!“ Jetzt fordere ich die Leserinnen und Leser auf.",
+    "exercises": [
+     "Formuliere eine Position zum Thema Schulbuffet.",
+     "Sammle drei Argumente und ordne sie nach Stärke.",
+     "Schreibe eine rhetorische Frage zum Thema Müll.",
+     "Formuliere einen Appell an deine Mitschülerinnen und Mitschüler.",
+     "Überarbeite: Ich finde Radfahren gut. Das ist so."
+    ],
+    "test": [
+     "Was will ein appellierender Meinungstext?",
+     "Wie viele Argumente sollte der Hauptteil mindestens haben?",
+     "Was steht im Schluss?",
+     "Was ist eine rhetorische Frage?",
+     "Welchen Anlass nennt das Beispiel?"
+    ],
+    "steps": [
+     "Lege deine Position und den Anlass fest.",
+     "Sammle Argumente und ein Gegenargument.",
+     "Ordne die Argumente, das stärkste zuletzt.",
+     "Schließe mit Zusammenfassung und Appell.",
+     "Achtung: Ohne Aufforderung am Schluss fehlt dem Meinungstext der Appell."
+    ],
+    "answers": [
+     "Überzeugen und zum Handeln auffordern.",
+     "Drei.",
+     "Zusammenfassung und Appell.",
+     "Eine Frage, auf die man keine Antwort erwartet.",
+     "Täglich Müll auf dem Schulhof."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l23": {
+   "de": {
+    "title": "In freier Rede argumentieren",
+    "theory": "Eine kurze Rede hältst du frei mit Stichwortkarten. Ein starker Einstieg weckt Aufmerksamkeit: eine Frage, eine überraschende Zahl, eine kleine Geschichte. Danach folgen Position, Argumente und ein Appell. Sprich langsam, laut und deutlich, halte Blickkontakt und setze Gestik bewusst ein. Pausen geben dem Publikum Zeit zum Nachdenken.",
+    "sample": "Einstieg: „Wusstet ihr, dass in Österreich jedes Jahr tonnenweise genießbare Lebensmittel im Müll landen?“ Stichwortkarte 2: Argument Geld – Argument Umwelt – Beispiel Schulbuffet.",
+    "worked": "Auf meiner Karte steht der ganze Text, und ich lese nur ab. Ich kürze auf Stichwörter: „Einstieg Frage – Geld – Umwelt – Buffet – Appell.“ So spreche ich frei und schaue das Publikum an.",
+    "exercises": [
+     "Formuliere einen Einstieg mit einer überraschenden Frage.",
+     "Schreibe eine Stichwortkarte für eine Rede über Schuluniformen.",
+     "Nenne drei Regeln für die Körpersprache beim Reden.",
+     "Wozu dienen Pausen?",
+     "Halte eine Ein-Minuten-Rede und lass dir Rückmeldung zu Blickkontakt und Tempo geben."
+    ],
+    "test": [
+     "Was steht auf Stichwortkarten?",
+     "Womit kannst du einen Einstieg gestalten?",
+     "Womit beginnt der Beispiel-Einstieg?",
+     "Warum sind Pausen wichtig?",
+     "Wie sprichst du bei einer Rede?"
+    ],
+    "steps": [
+     "Plane Einstieg, Position, Argumente und Appell.",
+     "Schreibe nur Stichwörter auf Karten.",
+     "Übe laut, mit Blickkontakt und Pausen.",
+     "Achtung: Wer abliest, verliert den Kontakt zum Publikum."
+    ],
+    "answers": [
+     "Nur Stichwörter.",
+     "Mit einer Frage, einer überraschenden Zahl oder einer kleinen Geschichte.",
+     "Mit einer überraschenden Frage.",
+     "Sie geben dem Publikum Zeit zum Nachdenken.",
+     "Langsam, laut und deutlich."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l24": {
+   "de": {
+    "title": "Der Beistrich vor aber, doch, jedoch, sondern",
+    "theory": "Vor den entgegenstellenden Konjunktionen aber, doch, jedoch und sondern steht ein Beistrich, wenn sie Sätze oder Satzteile verbinden: Er ist klein, aber stark. Wir wollten baden, doch es regnete. Nicht das Handy, sondern das Gespräch ist wichtig. Steht „jedoch“ oder „aber“ mitten im Satz als Adverb, entfällt der Beistrich: Es regnete jedoch.",
+    "sample": "Das Buffet ist teuer, aber gesund. Ich wollte mitkommen, jedoch war ich krank. Wir fahren nicht mit dem Auto, sondern mit dem Zug.",
+    "worked": "Satz: Ich habe kein Fahrrad sondern einen Roller. Vor „sondern“ steht immer ein Beistrich: Ich habe kein Fahrrad, sondern einen Roller.",
+    "exercises": [
+     "Setze den Beistrich: Der Film war lang aber spannend.",
+     "Setze den Beistrich: Nicht Max sondern Anna hat gewonnen.",
+     "Setze den Beistrich: Wir warteten lange doch niemand kam.",
+     "Braucht dieser Satz einen Beistrich: Er kam jedoch zu spät?",
+     "Bilde einen Satz mit „nicht …, sondern …“."
+    ],
+    "test": [
+     "Vor welchen Konjunktionen steht ein Beistrich?",
+     "Steht vor „sondern“ immer ein Beistrich?",
+     "Wann entfällt der Beistrich bei „jedoch“?",
+     "Womit fahren wir im Beispiel?",
+     "Wie lautet „Er ist klein aber stark“ richtig?"
+    ],
+    "steps": [
+     "Finde aber, doch, jedoch oder sondern.",
+     "Prüfe, ob sie zwei Sätze oder Satzteile gegenüberstellen.",
+     "Setze davor einen Beistrich.",
+     "Achtung: Steht „jedoch“ mitten im Satz als Adverb, kommt kein Beistrich."
+    ],
+    "answers": [
+     "aber, doch, jedoch, sondern.",
+     "Ja.",
+     "Wenn es mitten im Satz als Adverb steht.",
+     "Mit dem Zug.",
+     "Er ist klein, aber stark."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l25": {
+   "de": {
+    "title": "Die Möglichkeitsform: Konjunktiv II",
+    "theory": "Der Konjunktiv II drückt Unwirkliches, Wünsche und Höflichkeit aus. Unwirklich: Wenn ich Zeit hätte, käme ich mit. Wunsch: Wäre doch schon Sommer! Höflich: Könnten Sie mir helfen? Er wird vom Präteritum abgeleitet, oft mit Umlaut: hatte – hätte, war – wäre, kam – käme, ging – ginge. Häufig ersetzt man ihn durch „würde“ + Infinitiv: ich würde kommen.",
+    "sample": "Wenn es mehr Radwege gäbe, würden mehr Menschen mit dem Rad fahren. Hätten wir einen Schulgarten, könnten wir selbst Gemüse ernten.",
+    "worked": "Ich bilde den Konjunktiv II von „gehen“ mit „ich“. Präteritum: ich ging. Daraus der Konjunktiv II: ich ginge. Klingt das ungewohnt, verwende ich „würde“: ich würde gehen.",
+    "exercises": [
+     "Bilde den Konjunktiv II: ich habe, du bist, wir kommen.",
+     "Drücke einen Wunsch aus: Ich habe Ferien.",
+     "Formuliere höflich: Gib mir das Salz!",
+     "Bilde einen unwirklichen Bedingungssatz zum Thema Fliegen.",
+     "Ersetze durch „würde“: Wenn er käme, freute ich mich."
+    ],
+    "test": [
+     "Was drückt der Konjunktiv II aus?",
+     "Wovon wird der Konjunktiv II abgeleitet?",
+     "Wie lautet der Konjunktiv II von „sein“ (ich)?",
+     "Wie lautet der Konjunktiv II von „gehen“ (ich)?",
+     "Womit kann man den Konjunktiv II umschreiben?"
+    ],
+    "steps": [
+     "Bilde das Präteritum des Verbs.",
+     "Füge bei starken Verben einen Umlaut und die Endung -e an.",
+     "Klingt die Form ungewohnt, nimm „würde“ + Infinitiv.",
+     "Achtung: Nach „wenn“ nicht zweimal „würde“ – besser „Wenn ich Zeit hätte, würde ich kommen“."
+    ],
+    "answers": [
+     "Unwirkliches, Wünsche und Höflichkeit.",
+     "Vom Präteritum.",
+     "ich wäre.",
+     "ich ginge.",
+     "Mit würde + Infinitiv."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l26": {
+   "de": {
+    "title": "Jugendliteratur lesen und Stilmittel des Erzählens erkennen",
+    "theory": "Autorinnen und Autoren verwenden Stilmittel, um Bilder im Kopf zu erzeugen: Vergleich (stark wie ein Bär), Metapher (ein Meer von Lichtern), Personifikation (der Wind heulte), Übertreibung (tausendmal gesagt). Auch erzählerische Mittel gehören dazu: Rückblende (Erinnerung an Früheres), innerer Monolog (Gedanken der Figur) und Zeitraffung oder Zeitdehnung.",
+    "sample": "Die Stadt schlief noch. Ein Meer von Nebel lag über den Dächern. Lina rannte, als wäre ein Rudel Wölfe hinter ihr her. Warum hatte sie nur den Schlüssel vergessen?",
+    "worked": "Ich bestimme „Die Stadt schlief noch“. Eine Stadt kann nicht schlafen, sie bekommt eine menschliche Eigenschaft. Das ist eine Personifikation. „Ein Meer von Nebel“ ist eine Metapher: Nebel wird ohne „wie“ mit einem Meer gleichgesetzt.",
+    "exercises": [
+     "Bestimme das Stilmittel: Seine Augen waren wie Sterne.",
+     "Bestimme das Stilmittel: Die Sonne lachte vom Himmel.",
+     "Bestimme das Stilmittel: Ich habe dir das schon hundertmal gesagt.",
+     "Schreibe einen eigenen Vergleich über Schnee.",
+     "Finde im Beispiel den inneren Monolog."
+    ],
+    "test": [
+     "Was unterscheidet Vergleich und Metapher?",
+     "Was ist eine Personifikation?",
+     "Was ist eine Rückblende?",
+     "Welches Stilmittel ist „Ein Meer von Nebel“?",
+     "Was ist ein innerer Monolog?"
+    ],
+    "steps": [
+     "Lies die Stelle genau.",
+     "Prüfe: Gibt es ein „wie“ oder „als“? Dann Vergleich.",
+     "Gleichsetzung ohne „wie“: Metapher; Menschliches bei Dingen: Personifikation.",
+     "Achtung: Ein Vergleich braucht „wie“ oder „als“ – ohne diese Wörter ist es eine Metapher."
+    ],
+    "answers": [
+     "Der Vergleich hat „wie“ oder „als“, die Metapher nicht.",
+     "Dinge oder Tiere bekommen menschliche Eigenschaften.",
+     "Die Erzählung springt in die Vergangenheit.",
+     "Eine Metapher.",
+     "Die Gedanken einer Figur, wie sie in ihrem Kopf ablaufen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l27": {
+   "de": {
+    "title": "Verschiedene Erzähleinstiege kennen lernen",
+    "theory": "Der Anfang entscheidet, ob man weiterliest. Möglichkeiten: Einstieg mitten ins Geschehen (Die Tür krachte ins Schloss.), mit wörtlicher Rede („Lauf!“, schrie Jonas.), mit einer Frage (Hast du schon einmal einen Geist gesehen?), mit einer Beschreibung der Stimmung oder des Ortes, oder mit einem Gedanken der Hauptfigur. Langweilige Einstiege wie „Es war einmal an einem Tag“ vermeidest du.",
+    "sample": "Mitten ins Geschehen: Das Eis knackte unter meinen Füßen. Wörtliche Rede: „Bleib stehen!“, flüsterte Mia. Stimmung: Über dem See lag ein bleierner Himmel.",
+    "worked": "Mein Anfang lautet: „Ich will euch etwas erzählen, was mir passiert ist.“ Er ist langweilig. Ich wähle den Einstieg mitten ins Geschehen: „Das Eis knackte, und plötzlich stand ich bis zu den Knien im Wasser.“",
+    "exercises": [
+     "Schreibe einen Einstieg mitten ins Geschehen zum Thema Gewitter.",
+     "Schreibe einen Einstieg mit wörtlicher Rede zum Thema Verlaufen.",
+     "Schreibe einen Einstieg mit einer Frage.",
+     "Beschreibe in einem Satz eine unheimliche Stimmung als Einstieg.",
+     "Verbessere: An einem Tag ging ich in den Wald."
+    ],
+    "test": [
+     "Warum ist der Erzähleinstieg wichtig?",
+     "Was bedeutet „mitten ins Geschehen“?",
+     "Welcher Einstieg beginnt mit einem Ausruf in Anführungszeichen?",
+     "Wie lautet der Stimmungs-Einstieg im Beispiel?",
+     "Welche Einstiege sollte man vermeiden?"
+    ],
+    "steps": [
+     "Überlege, welche Wirkung du willst: Spannung, Neugier, Stimmung.",
+     "Wähle die passende Einstiegsart.",
+     "Schreibe zwei Varianten und wähle die stärkere.",
+     "Achtung: Erkläre am Anfang nicht alles – Neugier entsteht durch offene Fragen."
+    ],
+    "answers": [
+     "Er entscheidet, ob man weiterliest.",
+     "Die Geschichte beginnt bei einer spannenden Handlung.",
+     "Der Einstieg mit wörtlicher Rede.",
+     "Über dem See lag ein bleierner Himmel.",
+     "Langweilige wie „An einem Tag …“."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l28": {
+   "de": {
+    "title": "Dialoge gestalten: die Satzzeichen in wörtlicher Rede",
+    "theory": "In Dialogen beginnt bei jedem Sprecherwechsel eine neue Zeile. Der Begleitsatz kann vor, nach oder in der wörtlichen Rede stehen. Fragezeichen und Rufzeichen gehören zur Rede und stehen vor dem schließenden Anführungszeichen, der Beistrich zum Begleitsatz danach: „Wo bist du?“, rief sie. Treffende Verben im Begleitsatz (zischen, stammeln, keuchen) zeigen, wie gesprochen wird.",
+    "sample": "„Hast du das gehört?“, flüsterte Lina.\n„Das war nur der Wind“, murmelte Ben, „glaub mir.“\nLina schüttelte den Kopf: „Nein, da war jemand.“",
+    "worked": "Ich schreibe: „Komm her“! rief er. Das Rufzeichen gehört aber zur Rede, also vor das Anführungszeichen, danach folgt der Beistrich: „Komm her!“, rief er.",
+    "exercises": [
+     "Setze die Zeichen: Wer ist da fragte Ben leise",
+     "Setze die Zeichen: Ich weiß es nicht stammelte sie vielleicht ein Tier",
+     "Schreibe einen Dialog mit drei Sprecherwechseln.",
+     "Ersetze „sagte“ durch drei treffende Verben.",
+     "Verbessere: „Hilfe“! schrie er."
+    ],
+    "test": [
+     "Wann beginnt in einem Dialog eine neue Zeile?",
+     "Wo steht das Fragezeichen der Rede?",
+     "Was steht nach dem schließenden Anführungszeichen vor dem Begleitsatz?",
+     "Was murmelte Ben?",
+     "Wie zeigen Begleitsätze, wie gesprochen wird?"
+    ],
+    "steps": [
+     "Setze das Gesprochene in Anführungszeichen.",
+     "Frage- und Rufzeichen kommen vor das schließende Anführungszeichen.",
+     "Danach folgt ein Beistrich vor dem Begleitsatz.",
+     "Beginne bei jedem Sprecherwechsel eine neue Zeile.",
+     "Achtung: Das Rufzeichen gehört zur Rede, nicht hinter das Anführungszeichen."
+    ],
+    "answers": [
+     "Bei jedem Sprecherwechsel.",
+     "Vor dem schließenden Anführungszeichen.",
+     "Ein Beistrich.",
+     "„Das war nur der Wind, glaub mir.“",
+     "Durch treffende Verben wie flüstern oder murmeln."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l29": {
+   "de": {
+    "title": "Mit Attribut und Attributsatz bildhaft erzählen",
+    "theory": "Attribute bestimmen Nomen näher: Adjektiv (der alte Leuchtturm), Präpositionalgruppe (der Leuchtturm am Kap), Genitiv (der Leuchtturm des Dorfes). Ein Attributsatz ist ein Gliedsatz, der ein Nomen näher bestimmt, meist ein Relativsatz: der Leuchtturm, der seit Jahren verlassen ist. Relativsätze beginnen mit der, die, das, welcher und werden durch Beistriche abgetrennt.",
+    "sample": "Der Schlüssel, den Lina verloren hatte, lag unter einer rostigen Bank am Ufer des stillen Sees.",
+    "worked": "Ich will „Der Mann trug einen Hut“ bildhafter machen. Attribute: „Der hagere Mann mit dem Mantel trug einen zerknitterten Hut.“ Mit Attributsatz: „Der Mann, der uns schon den ganzen Tag folgte, trug einen zerknitterten Hut.“",
+    "exercises": [
+     "Bestimme die Art des Attributs: das Haus meiner Großeltern.",
+     "Erweitere mit einem Relativsatz: Das Buch ist spannend.",
+     "Setze die Beistriche: Der Hund der bellt gehört dem Nachbarn.",
+     "Wandle das Attribut in einen Attributsatz um: der laut bellende Hund.",
+     "Schreibe einen Satz mit drei verschiedenen Attributen."
+    ],
+    "test": [
+     "Welche Arten von Attributen gibt es?",
+     "Was ist ein Attributsatz?",
+     "Womit beginnen Relativsätze?",
+     "Wo lag der Schlüssel im Beispiel?",
+     "Wie wird ein Relativsatz abgetrennt?"
+    ],
+    "steps": [
+     "Suche das Nomen, das du näher bestimmen willst.",
+     "Wähle ein Attribut: Adjektiv, Präpositionalgruppe, Genitiv oder Relativsatz.",
+     "Setze beim Relativsatz Beistriche davor und danach.",
+     "Achtung: Das Relativpronomen richtet sich in Geschlecht und Zahl nach dem Bezugswort – der Hut, der …; die Tasche, die …"
+    ],
+    "answers": [
+     "Adjektiv, Präpositionalgruppe, Genitiv, Attributsatz.",
+     "Ein Gliedsatz, der ein Nomen näher bestimmt (meist ein Relativsatz).",
+     "Mit der, die, das oder welcher.",
+     "Unter einer rostigen Bank am Ufer des stillen Sees.",
+     "Durch Beistriche."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l30": {
+   "de": {
+    "title": "Erzählende Texte nach Vorgaben planen und schreiben",
+    "theory": "Bei Erzählungen nach Vorgaben bekommst du Reizwörter, einen Erzählkern, einen Anfang oder ein Bild. Alle Vorgaben müssen sinnvoll vorkommen. Du planst Einleitung, Hauptteil mit Spannungsbogen und Höhepunkt und Schluss. Die spannendste Stelle kannst du dehnen und im Präsens erzählen, um sie unmittelbar wirken zu lassen. Stilmittel, Dialoge und Attribute machen die Geschichte lebendig.",
+    "sample": "Reizwörter: Leuchtturm – Gewitter – Taschenlampe. Plan: Ferien am Meer (Einleitung), Gewitter beim Ausflug, Flucht in den Leuchtturm (Hauptteil), Taschenlampe fällt aus, Licht vom Turm rettet ein Boot (Höhepunkt), Heimweg am Morgen (Schluss).",
+    "worked": "Ich habe die Reizwörter nur aufgezählt: „Es gab einen Leuchtturm, ein Gewitter und eine Taschenlampe.“ Sie müssen aber in die Handlung eingebaut sein: „Im Licht meiner Taschenlampe tasteten wir uns die Wendeltreppe des Leuchtturms hinauf, während draußen das Gewitter tobte.“",
+    "exercises": [
+     "Plane eine Geschichte zu den Reizwörtern Schlüssel – Zug – Hund.",
+     "Schreibe einen Einstieg zu einem vorgegebenen Satz: Plötzlich ging das Licht aus.",
+     "Dehne die spannendste Stelle: Die Tür öffnete sich.",
+     "Erzähle den Höhepunkt im Präsens.",
+     "Überprüfe eine eigene Geschichte: Kommen alle Vorgaben vor?"
+    ],
+    "test": [
+     "Welche Arten von Vorgaben gibt es?",
+     "Wie müssen Reizwörter vorkommen?",
+     "Warum erzählt man den Höhepunkt manchmal im Präsens?",
+     "Was rettet das Licht im Beispielplan?",
+     "Was ist ein Erzählkern?"
+    ],
+    "steps": [
+     "Lies die Vorgaben und notiere Ideen dazu.",
+     "Plane Einleitung, Spannungsbogen, Höhepunkt und Schluss.",
+     "Baue alle Vorgaben sinnvoll in die Handlung ein.",
+     "Dehne den Höhepunkt mit Details und Gefühlen.",
+     "Achtung: Reizwörter nur aufzuzählen reicht nicht – sie müssen Teil der Handlung sein."
+    ],
+    "answers": [
+     "Reizwörter, Erzählkern, Anfang oder Bild.",
+     "Sinnvoll in die Handlung eingebaut.",
+     "Damit er unmittelbar und spannend wirkt.",
+     "Ein Boot.",
+     "Eine kurze Vorgabe des Inhalts, die man zu einer Geschichte ausbaut."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l31": {
+   "de": {
+    "title": "Haupt- und Detailinformationen aus Texten entnehmen",
+    "theory": "Beim sinnerfassenden Lesen unterscheidest du Hauptinformationen (was für das Verständnis unbedingt nötig ist) von Detailinformationen (Beispiele, Zahlen, Ausschmückungen). Lesestrategie: Überschrift und Bilder deuten, überfliegen, gründlich lesen, Schlüsselwörter markieren, pro Absatz die Kernaussage notieren, unbekannte Wörter klären und nachschlagen.",
+    "sample": "Absatz: Bienen bestäuben einen großen Teil unserer Nahrungspflanzen. In Österreich gibt es fast 700 Wildbienenarten, etwa die Gehörnte Mauerbiene. Hauptinformation: Bienen sind für unsere Nahrung wichtig. Detail: Zahl und Beispiel der Arten.",
+    "worked": "Ich soll den Absatz in einem Satz zusammenfassen. Die Zahl der Arten und das Beispiel sind Details. Die Kernaussage lautet: „Bienen bestäuben einen großen Teil unserer Nahrungspflanzen.“",
+    "exercises": [
+     "Markiere die Schlüsselwörter: Der Biber war in Österreich fast ausgerottet, heute leben wieder tausende Tiere an unseren Flüssen.",
+     "Formuliere die Kernaussage dieses Satzes.",
+     "Unterscheide Haupt- und Detailinformation in einem Absatz deiner Wahl.",
+     "Nenne die Schritte einer Lesestrategie.",
+     "Kläre ein Fremdwort aus einem Sachtext mit dem Wörterbuch."
+    ],
+    "test": [
+     "Was sind Hauptinformationen?",
+     "Was sind Detailinformationen?",
+     "Welche Kernaussage hat der Bienen-Absatz?",
+     "Wie viele Wildbienenarten gibt es laut Beispiel in Österreich?",
+     "Was notierst du pro Absatz?"
+    ],
+    "steps": [
+     "Überfliege den Text, um das Thema zu erkennen.",
+     "Lies gründlich und markiere Schlüsselwörter.",
+     "Trenne Hauptinformation und Details.",
+     "Formuliere pro Absatz eine Kernaussage.",
+     "Achtung: Zahlen und Beispiele sind meist Details – die Kernaussage kommt ohne sie aus."
+    ],
+    "answers": [
+     "Informationen, die für das Verständnis unbedingt nötig sind.",
+     "Beispiele, Zahlen und Ausschmückungen.",
+     "Bienen sind für unsere Nahrung wichtig.",
+     "Fast 700.",
+     "Die Kernaussage."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l32": {
+   "de": {
+    "title": "Informationen recherchieren und soziale Medien hinterfragen",
+    "theory": "Im Internet und in sozialen Medien findet man viele Informationen, aber nicht alle stimmen. Prüfe: Wer steckt dahinter (Impressum)? Wird eine Quelle genannt? Berichten seriöse Medien dasselbe? Ist das Bild echt oder aus dem Zusammenhang gerissen? Reißerische Überschriften und starke Gefühle sind Warnzeichen für Falschmeldungen. Teile nichts, was du nicht überprüft hast.",
+    "sample": "Beitrag: „SCHOCK! Ab morgen sind alle Schulen geschlossen! Sofort teilen!!!“ – kein Absender, keine Quelle, kein Datum. Auf der Website des Bildungsministeriums steht davon nichts.",
+    "worked": "Ein Freund schickt ein Video mit der Behauptung, im Bodensee lebe ein Riesenkrake. Ich prüfe: Kein seriöses Medium berichtet darüber, die Bildersuche zeigt, dass das Video aus einem Film stammt. Es ist eine Falschmeldung, ich teile sie nicht.",
+    "exercises": [
+     "Nenne drei Fragen, mit denen du einen Beitrag prüfst.",
+     "Welche Warnzeichen hat der Beispielbeitrag?",
+     "Wo findest du heraus, wer hinter einer Website steckt?",
+     "Warum verbreiten sich Falschmeldungen schnell?",
+     "Prüfe eine aktuelle Schlagzeile mit zwei seriösen Quellen."
+    ],
+    "test": [
+     "Was ist ein Impressum?",
+     "Welche Warnzeichen deuten auf eine Falschmeldung?",
+     "Wo hätte man die Schulschließung überprüfen können?",
+     "Woher stammte das Kraken-Video?",
+     "Was solltest du mit ungeprüften Meldungen tun?"
+    ],
+    "steps": [
+     "Prüfe Absender und Impressum.",
+     "Suche nach einer Quelle und einem Datum.",
+     "Vergleiche mit seriösen Medien.",
+     "Prüfe Bilder mit einer Bildersuche.",
+     "Achtung: Teile nichts, nur weil es aufregend klingt – erst prüfen."
+    ],
+    "answers": [
+     "Die Angabe, wer für eine Website verantwortlich ist.",
+     "Reißerische Überschriften, starke Gefühle, fehlende Quelle.",
+     "Auf der Website des Bildungsministeriums.",
+     "Aus einem Film.",
+     "Sie nicht teilen."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l33": {
+   "de": {
+    "title": "Berichte und Infografiken lesen und verstehen",
+    "theory": "Infografiken verbinden Zahlen, Bilder und kurze Texte. Lies zuerst Titel, Legende, Einheiten und Quelle, dann die Werte. Vergleiche die wichtigsten Unterschiede und formuliere eine Aussage in ganzen Sätzen. In Berichten werden Infografiken oft genutzt, um Entwicklungen anschaulich zu machen. Achte darauf, ob Achsen verkürzt sind und Unterschiede größer wirken lassen.",
+    "sample": "Beispiel-Infografik mit erfundenen Zahlen: „Wie kommen Wiener Jugendliche zur Schule?“ (Umfrage 2025, 500 Befragte): Öffis 58 %, zu Fuß 24 %, Rad 10 %, Auto 8 %.",
+    "worked": "Ich formuliere eine Aussage: „Laut einer Umfrage aus 2025 fährt mehr als die Hälfte der Wiener Jugendlichen mit den Öffis zur Schule, nur 8 % werden mit dem Auto gebracht.“ Ich nenne Quelle, Hauptaussage und einen Vergleich.",
+    "exercises": [
+     "Wie viel Prozent gehen laut Beispiel zu Fuß?",
+     "Formuliere einen Vergleich zwischen Rad und Auto.",
+     "Was liest du vor den Werten einer Infografik?",
+     "Wie können verkürzte Achsen täuschen?",
+     "Erstelle eine einfache Infografik zum Schulweg deiner Klasse."
+    ],
+    "test": [
+     "Was verbindet eine Infografik?",
+     "Wie viele Personen wurden im Beispiel befragt?",
+     "Welches Verkehrsmittel nutzen die meisten?",
+     "Wozu nutzen Berichte Infografiken?",
+     "Was nennt eine gute Aussage über eine Infografik?"
+    ],
+    "steps": [
+     "Lies Titel, Legende, Einheit und Quelle.",
+     "Finde den größten und kleinsten Wert.",
+     "Vergleiche die Werte.",
+     "Formuliere eine Aussage mit Quelle und Vergleich.",
+     "Achtung: Prüfe, ob die Achse bei null beginnt – sonst wirken Unterschiede größer."
+    ],
+    "answers": [
+     "Zahlen, Bilder und kurze Texte.",
+     "500.",
+     "Die Öffis.",
+     "Um Entwicklungen anschaulich zu machen.",
+     "Quelle, Hauptaussage und einen Vergleich."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l34": {
+   "de": {
+    "title": "Wörtlich Gesagtes indirekt wiedergeben",
+    "theory": "In Berichten und Zusammenfassungen gibst du Aussagen anderer oft in indirekter Rede wieder. Dafür verwendet man den Konjunktiv I: Der Bürgermeister sagt: „Ich bin zufrieden.“ → Der Bürgermeister sagt, er sei zufrieden. Ist der Konjunktiv I gleich wie der Indikativ, nimmt man den Konjunktiv II: Sie sagen, sie haben → sie hätten. Pronomen und Orts- oder Zeitangaben passt du an.",
+    "sample": "Die Direktorin erklärte, die Schule werde im Sommer renoviert. Sie betonte, es gebe genug Ersatzräume. Die Schüler meinten, sie hätten sich darauf gefreut.",
+    "worked": "Ich wandle um: Der Trainer sagt: „Wir trainieren morgen hier.“ Pronomen: wir → sie. Orts- und Zeitangabe: hier → dort, morgen → am nächsten Tag. Verb im Konjunktiv I: sie trainieren (gleich wie Indikativ), also Konjunktiv II: Der Trainer sagt, sie würden am nächsten Tag dort trainieren.",
+    "exercises": [
+     "Wandle um: Lena sagt: „Ich komme später.“",
+     "Wandle um: Der Arzt meint: „Das Kind hat Fieber.“",
+     "Wandle um: Die Kinder rufen: „Wir haben gewonnen!“",
+     "Bilde den Konjunktiv I von „sein“ in der 3. Person Singular.",
+     "Gib die Aussage eines Mitschülers indirekt wieder."
+    ],
+    "test": [
+     "Welcher Modus steht in der indirekten Rede?",
+     "Wann nimmt man den Konjunktiv II?",
+     "Wie lautet „Ich bin zufrieden“ in indirekter Rede (er)?",
+     "Was passt man außer dem Verb noch an?",
+     "Was erklärte die Direktorin im Beispiel?"
+    ],
+    "steps": [
+     "Leite mit einem Verb des Sagens ein: sagen, erklären, meinen.",
+     "Passe die Pronomen an.",
+     "Setze das Verb in den Konjunktiv I.",
+     "Gleicht er dem Indikativ, nimm den Konjunktiv II.",
+     "Achtung: Auch Orts- und Zeitangaben ändern sich – hier wird zu dort, morgen zu am nächsten Tag."
+    ],
+    "answers": [
+     "Der Konjunktiv I.",
+     "Wenn der Konjunktiv I gleich wie der Indikativ ist.",
+     "Er sagt, er sei zufrieden.",
+     "Pronomen sowie Orts- und Zeitangaben.",
+     "Die Schule werde im Sommer renoviert."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l35": {
+   "de": {
+    "title": "Zusammenfassungen planen und schreiben",
+    "theory": "Eine Zusammenfassung gibt den Inhalt eines Sachtexts oder Berichts sachlich und knapp wieder. Die Einleitung nennt Titel, Quelle, Autorin oder Autor (wenn bekannt) und das Thema. Der Hauptteil fasst die Kernaussagen in eigenen Worten und logischer Reihenfolge zusammen. Du schreibst im Präsens, ohne Beispiele und Details, ohne eigene Meinung; Aussagen anderer gibst du indirekt wieder.",
+    "sample": "Beispiel: Im Artikel „Wildbienen in Gefahr“ aus einer Kinderzeitung vom 3. April 2026 geht es um den Schutz der Wildbienen. Der Text erklärt, dass Bienen viele Pflanzen bestäuben und durch fehlende Blühflächen bedroht sind …",
+    "worked": "Mein Hauptteil zählt alle Zahlen auf: „Es gibt fast 700 Arten, eine davon ist die Gehörnte Mauerbiene, manche fliegen schon im März …“. Das ist zu detailreich. Ich fasse zusammen: „Viele Wildbienenarten in Österreich sind bedroht.“ Die Kernaussage reicht.",
+    "exercises": [
+     "Schreibe einen Einleitungssatz zu einem Zeitungsartikel deiner Wahl.",
+     "Kürze auf die Kernaussage: In Wien, Graz, Linz und Salzburg gab es am Montag Gewitter mit Hagel.",
+     "Wandle in indirekte Rede um: Die Forscherin sagt: „Wir brauchen mehr Blumenwiesen.“",
+     "Streiche die Meinung: Der Artikel zeigt ganz toll, wie wichtig Bienen sind.",
+     "Fasse einen Absatz eines Sachtexts in einem Satz zusammen."
+    ],
+    "test": [
+     "Was nennt die Einleitung einer Zusammenfassung?",
+     "In welcher Zeitform schreibst du eine Zusammenfassung?",
+     "Gehören Beispiele und Details in die Zusammenfassung?",
+     "Worum geht es im Beispielartikel?",
+     "Wie gibst du Aussagen anderer wieder?"
+    ],
+    "steps": [
+     "Lies den Text und markiere Schlüsselwörter.",
+     "Notiere pro Absatz die Kernaussage.",
+     "Schreibe die Einleitung mit Titel, Quelle und Thema.",
+     "Fasse die Kernaussagen im Präsens mit eigenen Worten zusammen.",
+     "Achtung: Eine Zusammenfassung ist kürzer als der Text – lass Beispiele und Zahlen weg."
+    ],
+    "answers": [
+     "Titel, Quelle, Autorin oder Autor und Thema.",
+     "Im Präsens.",
+     "Nein.",
+     "Um den Schutz der Wildbienen.",
+     "In indirekter Rede."
+    ]
+   }
+  },
+  "eu-year-at-lower-7-l36": {
+   "de": {
+    "title": "Groß- und Kleinschreibung sicher anwenden: Eigennamen und Herkunftsbezeichnungen",
+    "theory": "Eigennamen schreibt man groß, auch mehrteilige: die Hohen Tauern, das Rote Kreuz, der Stille Ozean. Herkunftsbezeichnungen auf -er schreibt man immer groß: Wiener Schnitzel, Salzburger Nockerl, Linzer Torte. Adjektive auf -isch schreibt man klein, außer sie sind Teil eines Eigennamens: österreichische Küche, aber die Österreichischen Bundesbahnen.",
+    "sample": "Wir fuhren mit den Österreichischen Bundesbahnen in die Hohen Tauern und aßen dort Tiroler Speckknödel und eine Linzer Torte. Die österreichische Küche ist berühmt.",
+    "worked": "Groß oder klein: „die (s)teirische Landeshauptstadt“? „steirisch“ ist ein Adjektiv auf -isch und kein Teil eines Eigennamens. Also klein: die steirische Landeshauptstadt. Aber: die Österreichische Nationalbibliothek als Name einer Einrichtung.",
+    "exercises": [
+     "Groß oder klein: (w)iener Würstchen.",
+     "Groß oder klein: die (k)ärntner Seen.",
+     "Groß oder klein: die (ö)sterreichische Fahne.",
+     "Groß oder klein: der (s)tille Ozean.",
+     "Schreibe drei Speisen mit Herkunftsbezeichnungen auf -er."
+    ],
+    "test": [
+     "Wie schreibt man Herkunftsbezeichnungen auf -er?",
+     "Wie schreibt man Adjektive auf -isch?",
+     "Wann schreibt man ein Adjektiv auf -isch groß?",
+     "Welche Speisen kommen im Beispiel vor?",
+     "Ist „Hohe Tauern“ ein Eigenname?"
+    ],
+    "steps": [
+     "Prüfe, ob es ein Eigenname ist.",
+     "Herkunft auf -er: immer groß.",
+     "Adjektiv auf -isch: klein, außer im Eigennamen.",
+     "Achtung: In mehrteiligen Eigennamen werden auch die Adjektive großgeschrieben – die Hohen Tauern."
+    ],
+    "answers": [
+     "Immer groß.",
+     "Klein.",
+     "Wenn es Teil eines Eigennamens ist.",
+     "Tiroler Speckknödel und Linzer Torte.",
+     "Ja."
+    ]
+   }
+  }
+ }
+}

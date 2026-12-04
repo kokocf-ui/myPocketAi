@@ -480,3 +480,12 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - Teste locale PASS: tests_austria_education (nou), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs, build_literature_national_packs (133 pachete). CI PR: apk-debug, grade-curriculum PASS; school-matrix eșuează preexistent (coverage report învechit, pe toate ramurile din 2 dec.).
 - Corecție ulterioară (aceeași zi): exercițiul greșit „e oder ä: Gef_hr (die Gefahr)” din Deutsch 3 înlocuit cu „F_lder (das Feld)”; `LIT_NATIONAL_PACK_YEARS` nu trebuie schimbat — pachetele cu `units` din catalog înlocuiesc planul generic în `litProgram`.
 - Rămas pentru AT: Deutsch 5–12 + universitate, GPB, GWB, DGB/Informatik, Mathematik pe manual, Physik, Chemie, Biologie.
+
+## 2026-12-04 — Educație Austria, etapa 2: Deutsch 5–6 (MS/AHS 1.–2. Klasse)
+
+- Cerere: „Ok continuăm” — continuarea Austriei la nivel de manual, an cu an.
+- Ramura `arena/f5521aee-mypocketai`, baza `2e0d90a`; PR #582 → main `3132cdd`.
+- Livrat: `AT/de-5.json` (37 lecții, Vielfach Deutsch 1, öbv, SBNr 210250, Bescheid 3.1.2023) și `AT/de-6.json` (36 lecții, Vielfach Deutsch 2, öbv 2024, SBNr 215254, Bescheid 11.7.2024), în ordinea capitolelor manualelor; meta Sekundarstufe I în `au/at_meta.py`; AT Deutsch vizibil 1–6 (oficial ∩ scris).
+- Build: deploy Cloudflare [47339295746](https://github.com/kokocf-ui/myPocketAi/actions/runs/47339295746) reușit; release semnat (workflow_dispatch) [47339659576](https://github.com/kokocf-ui/myPocketAi/actions/runs/47339659576) **v1.0.1919, versionCode 501957**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1919/myPocketAI-signed-release.apk
+- Teste locale PASS: tests_austria_education (extins pentru de-5/de-6), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs; build 135 pachete. CI PR: grade-curriculum PASS; school-matrix eșec preexistent.
+- Următorul: Deutsch 7–8 (Vielfach Deutsch 3–4), apoi 9–12 și universitate.
