@@ -55,7 +55,7 @@ const RO_TEACHING_YEARS=Object.freeze({
 export const EDUCATION_OFFICIAL_YEARS=Object.freeze({
  AT:Object.freeze({
   math:Object.freeze({school:span(1,12),source:'Mathematik 1.–12. Schulstufe (VS, MS/AHS-Unterstufe, AHS-Oberstufe); BHS 13 hat eigene Lehrpläne'}),
-  literature:Object.freeze({school:span(1,12),source:'Deutsch 1.–12. Schulstufe; approbierte Schulbücher der Schulbuchliste (z. B. Deutsch Sprachbuch 2–4, Vielfach Deutsch 1–3, öbv)'}),
+  literature:Object.freeze({school:span(1,12),source:'Deutsch 1.–12. Schulstufe; approbierte Schulbücher der Schulbuchliste (z. B. Deutsch Sprachbuch 2–4, Vielfach Deutsch 1–4, öbv)'}),
   history:Object.freeze({school:span(6,12),source:'Geschichte und Politische Bildung: MS/AHS 2.–4. Klasse (6.–8. Schulstufe), AHS-Oberstufe 5.–8. Klasse'}),
   geography:Object.freeze({school:span(5,12),source:'Geografie und wirtschaftliche Bildung: MS/AHS 1.–4. Klasse, AHS-Oberstufe 5.–8. Klasse'}),
   computing:Object.freeze({school:span(5,9),source:'Digitale Grundbildung (Pflichtgegenstand) 5.–8. Schulstufe; Informatik AHS 5. Klasse (9. Schulstufe)'}),

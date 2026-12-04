@@ -40,6 +40,8 @@ SEK_DEUTSCH_BOOKS={
       'approbiert mit Bescheid des BMBWF vom 11. Juli 2024 (GZ 2022-0.740.361) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
  '7':('Vielfach Deutsch 3, Sprachbuch (Margit Doubek, Karl Schimpl, Regina Schönleitner, Wolfgang Wurzinger, Stefan Ziepl; öbv, Wien 2025), Schulbuchnummer 220647, '
       'approbiert mit Bescheid des BMB vom 13. Mai 2025 (GZ 2024-0.000.484) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '8':('Vielfach Deutsch 4, Sprachbuch (Margit Doubek, Noah Oberaigner, Karl Schimpl, Regina Schönleitner, Wolfgang Wurzinger; öbv, Wien 2026), Schulbuchnummer 225347, '
+      'approbiert mit Bescheid des BMB vom 17. Februar 2026 (GZ 2024-0.923.490) für die 4. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
 }
 SEK_KLASSE={'5':'1','6':'2','7':'3','8':'4'}
 
