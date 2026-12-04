@@ -81,4 +81,18 @@ for(let seed=1;seed<=5;seed++){const sim=E.examEngineBuildSimulation(bacR,seed*1
  assert.deepEqual([pts('I.A'),pts('I.B'),pts('II'),pts('III')],[30,20,10,30],'BAC Romanian 30/20/10/30');
  assert.equal(new Set(sim.filter(x=>x.simPart.startsWith('I.')).map(x=>x.passage)).size,1,'I.A and I.B share the unseen text')}
 assert.ok(bacR.items.filter(x=>x.part==='III').every(x=>x.barem.filter(b=>b.text.startsWith('Redactare')).reduce((n,b)=>n+b.points,0)===12),'BAC essay: 12 writing points');
+// Per-part point distribution of the RO Bacalaureat banks (official structure of each probă).
+const partPoints={
+ 'bac-physics':{'A.I':15,'A.II':15,'A.III':15,'X.I':15,'X.II':15,'X.III':15},
+ 'bac-chemistry':{'I.A':10,'I.B':10,'I.C':10,'II':30,'III':30},
+ 'bac-biology':{'I.A':4,'I.B':6,'I.C':10,'I.D':10,'II.A':18,'II.B':12,'III.1':14,'III.2':16},
+ 'bac-history':{'I':30,'II':30,'III':30},
+ 'bac-computing':{'I':20,'II.1':28,'II.2':6,'II.3':6,'III.1':10,'III.2':10,'III.3':10}
+};
+for(const [name,want] of Object.entries(partPoints)){
+ const b=JSON.parse(await readFile('public/education/exams/RO/'+name+'.json','utf8'));
+ for(let seed=1;seed<=8;seed++){const sim=E.examEngineBuildSimulation(b,seed*7+3);const got={};for(const x of sim)got[x.simPart]=(got[x.simPart]||0)+E.examEngineItemPoints(x);assert.deepEqual(got,want,name+' part points (seed '+seed+')')}
+}
+{const b=JSON.parse(await readFile('public/education/exams/RO/bac-physics.json','utf8'));const areas=new Set();for(let seed=1;seed<=12;seed++){const sim=E.examEngineBuildSimulation(b,seed);const x=new Set(sim.filter(i=>i.simPart.startsWith('X.')).map(i=>i.passage));assert.equal(x.size,1,'one second area per mock');areas.add([...x][0]);assert.ok(sim.filter(i=>i.simPart.startsWith('A.')).every(i=>i.chapter==='mechanics'))}assert.ok(areas.size>=2,'second area varies between mocks')}
+{const b=JSON.parse(await readFile('public/education/exams/RO/bac-computing.json','utf8'));assert.ok(Object.values(b.passages).every(p=>p.code===true),'pseudocode passages render monospace')}
 console.log('PASS exam engine: 6 item types, barem scoring, grade estimate, priorities, spaced repetition, streaks, '+catalog.banks.length+' banks ('+catalog.banks.map(b=>b.exam+'-'+b.subject+' '+b.items).join(' + ')+' items) with valid 100-point mocks');

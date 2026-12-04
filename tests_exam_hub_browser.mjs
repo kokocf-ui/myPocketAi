@@ -139,9 +139,24 @@ try{
  await session.getByRole('button',{name:'Verifică',exact:true}).click();await session.getByText(/✓ Corect · 5 \/ 5 p/).waitFor();
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
 
+ // 6b. Bacalaureat Informatică: official 7-part mock, 3 hours, shared pseudocode shown monospace.
+ await page.evaluate(()=>window.__examTest.open('bac','computing','12'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByText('Subiectul al II-lea · 1 · 28 de puncte (algoritm în pseudocod)').waitFor();
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),14,'5 + 4 + 1 + 1 + 3 items');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(80:00|79:5\d)/);
+  await sim.locator('.exam-chip').nth(5).click();await sim.locator('.exam-passage-open').click();
+  const code=page.locator('dialog.exam-sheet[open] pre.exam-code');await code.waitFor();
+  assert.match(await code.textContent(),/┌cât timp|┌pentru/);
+  assert.equal(await code.evaluate(n=>getComputedStyle(n).whiteSpace),'pre-wrap');await shot('10-pseudocod');
+  await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

@@ -1,0 +1,1372 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "physics",
+ "language": "ro",
+ "title": "Bacalaureat — Fizică (filiera teoretică, profil real)",
+ "status": "review-pending",
+ "track": "teoretic-real",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Fizică. La examen alegi două arii din patru; simularea fixează Mecanica și alege aleatoriu a doua arie.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": true,
+  "parts": [
+   {
+    "id": "A.I",
+    "label": "A. Mecanică · Subiectul I · 15 puncte",
+    "points": 3,
+    "take": 5,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "A.II",
+    "label": "A. Mecanică · Subiectul al II-lea · 15 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "A.III",
+    "label": "A. Mecanică · Subiectul al III-lea · 15 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "X.I",
+    "label": "A doua arie · Subiectul I · 15 puncte",
+    "points": 3,
+    "take": 5,
+    "passage": true,
+    "passageItems": 5,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "X.II",
+    "label": "A doua arie · Subiectul al II-lea · 15 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "X.III",
+    "label": "A doua arie · Subiectul al III-lea · 15 puncte",
+    "take": 1,
+    "passage": true,
+    "passageItems": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "thermo": {
+   "title": "Aria B · Termodinamică — date",
+   "text": "Se consideră: numărul lui Avogadro N_A = 6,02·10²³ mol⁻¹, constanta gazelor ideale R = 8,31 J/(mol·K), 1 L = 10⁻³ m³.\nÎntre parametrii de stare ai gazului ideal: p·V = ν·R·T.\nGaz monoatomic: C_V = 3R/2, C_p = 5R/2. Relația Robert-Mayer: C_p = C_V + R.\nPrincipiul I: Q = ΔU + L. Randament: η = L/Q_primit; ciclul Carnot: η = 1 − T_rece/T_cald."
+  },
+  "electric": {
+   "title": "Aria C · Curent continuu — date",
+   "text": "Se consideră sarcina electrică elementară e = 1,6·10⁻¹⁹ C.\nLegea lui Ohm: I = U/R; pentru întreg circuitul I = E/(R + r).\nRezistența firului: R = ρ·ℓ/S. Serie: R_s = R₁ + R₂ + …; paralel: 1/R_p = 1/R₁ + 1/R₂ + …\nEnergie: W = U·I·t; putere: P = U·I = I²R = U²/R."
+  },
+  "optics": {
+   "title": "Aria D · Optică — date",
+   "text": "Se consideră viteza luminii în vid c = 3·10⁸ m/s și constanta Planck h = 6,6·10⁻³⁴ J·s; e = 1,6·10⁻¹⁹ C.\nFormula lentilelor subțiri: 1/x₂ − 1/x₁ = 1/f; mărirea β = x₂/x₁; convergența C = 1/f.\nIndicele de refracție n = c/v; unghiul limită: sin ℓ = 1/n.\nEfect fotoelectric: h·ν = L_extr + Ec_max; e·U_stop = Ec_max."
+  }
+ },
+ "chapters": [
+  {
+   "id": "mechanics",
+   "title": "A. Mecanică",
+   "lesson": {
+    "summary": "Aria A acoperă cinematica, principiile dinamicii, forțele (greutate, normală, frecare, elastică, tensiune), lucrul mecanic, puterea, energia și impulsul. Problemele cer desenul forțelor, aplicarea principiului fundamental pe axe și conservarea energiei.",
+    "keyPoints": [
+     "Desenează toate forțele înainte de orice calcul.",
+     "Pe plan înclinat: m·g·sin α în lungul planului, m·g·cos α perpendicular.",
+     "Ff = μ·N; pe orizontală, fără alte forțe verticale, N = m·g.",
+     "Fără frecări, energia mecanică se conservă: Ec + Ep = const.",
+     "Transformă în SI: cm → m, min → s, g → kg."
+    ],
+    "formulas": [
+     "F = m·a",
+     "Ec = m·v²/2, Ep = m·g·h",
+     "L = F·d·cos α, P = L/Δt = F·v",
+     "v² = v₀² + 2a·d"
+    ],
+    "example": "Corp lăsat liber de la 45 m: v = √(2·10·45) = 30 m/s."
+   }
+  },
+  {
+   "id": "thermo",
+   "title": "B. Elemente de termodinamică",
+   "lesson": {
+    "summary": "Aria B studiază gazul ideal (ecuația de stare, transformările simple), principiul I, căldurile molare și motoarele termice. Problemele combină calculul parametrilor de stare cu Q, L și ΔU pe fiecare transformare.",
+    "keyPoints": [
+     "pV = νRT, cu p în Pa, V în m³, T în K.",
+     "Izocor: L = 0; izoterm: ΔU = 0; adiabatic: Q = 0.",
+     "ΔU = ν·C_V·ΔT în orice transformare a gazului ideal.",
+     "Pe un ciclu ΔU = 0, deci L = Q_primit − |Q_cedat|.",
+     "Randamentul real este mai mic decât randamentul Carnot."
+    ],
+    "formulas": [
+     "pV = νRT",
+     "Q = ΔU + L",
+     "C_p = C_V + R",
+     "η = L/Q₁, η_C = 1 − T₂/T₁"
+    ],
+    "example": "2 mol, încălzire izocoră 300 K → 600 K: Q = 2·1,5·8,31·300 ≈ 7479 J."
+   }
+  },
+  {
+   "id": "electric",
+   "title": "C. Producerea și utilizarea curentului continuu",
+   "lesson": {
+    "summary": "Aria C cuprinde intensitatea și tensiunea, legea lui Ohm, rezistența conductoarelor, gruparea rezistorilor și a generatoarelor, legile lui Kirchhoff, energia și puterea electrică.",
+    "keyPoints": [
+     "Serie: aceeași intensitate; paralel: aceeași tensiune.",
+     "Tensiunea la borne: U = E − I·r.",
+     "Scurtcircuit: I = E/r.",
+     "Putere maximă transferată la R = r, cu randament 50 %.",
+     "1 kWh = 3,6·10⁶ J."
+    ],
+    "formulas": [
+     "I = E/(R + r)",
+     "R = ρℓ/S",
+     "P = U·I = I²R"
+    ],
+    "example": "E = 12 V, r = 1 Ω, R = 5 Ω ⇒ I = 2 A, U = 10 V."
+   }
+  },
+  {
+   "id": "optics",
+   "title": "D. Optică",
+   "lesson": {
+    "summary": "Aria D cuprinde reflexia și refracția, lentilele subțiri și sistemele de lentile, interferența (dispozitivul Young) și efectul fotoelectric extern.",
+    "keyPoints": [
+     "Convenția de semne: x₁ < 0 pentru obiect real.",
+     "β < 0 ⇒ imagine răsturnată; |β| > 1 ⇒ mărită.",
+     "Lentile alipite: convergențele se adună.",
+     "Reflexie totală doar de la mediu mai refringent spre mai puțin refringent.",
+     "Energia fotoelectronilor depinde de frecvență, nu de intensitate."
+    ],
+    "formulas": [
+     "1/x₂ − 1/x₁ = 1/f",
+     "n = c/v, sin ℓ = 1/n",
+     "hν = L + Ec_max",
+     "i = λD/(2ℓ)"
+    ],
+    "example": "f = 20 cm, obiect la 30 cm ⇒ imagine reală la 60 cm, β = −2."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Simulări și recapitulare",
+   "lesson": {
+    "summary": "Simularea are 3 ore: aria A (Mecanică) și o a doua arie aleasă aleatoriu dintre B, C și D, fiecare cu Subiectul I (5 grile × 3p), al II-lea (15p) și al III-lea (15p), plus 10 puncte din oficiu.",
+    "keyPoints": [
+     "La examen alegi tu cele două arii; antrenează-te pe ariile pe care le vei alege.",
+     "Rezolvă întâi grilele (aproximativ 25 de minute pe arie).",
+     "Scrie formula, înlocuirea numerică și unitatea de măsură: baremul le punctează separat.",
+     "Verifică ordinele de mărime (o viteză de 3000 m/s pentru un corp căzut de 45 m este o greșeală)."
+    ],
+    "formulas": [],
+    "example": "Nota estimată = (punctaj + 10) / 10."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m01",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Unitatea de măsură în SI a impulsului mecanic este:",
+   "choices": [
+    "J·s",
+    "N/s",
+    "kg·m/s",
+    "kg·m/s²"
+   ],
+   "correct": 2,
+   "explanation": "p = m·v, deci [p] = kg·m/s (echivalent N·s)."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m02",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Lucrul mecanic efectuat de greutate pe un drum închis este:",
+   "choices": [
+    "egal cu energia cinetică finală",
+    "egal cu m·g·h",
+    "nul",
+    "negativ întotdeauna"
+   ],
+   "correct": 2,
+   "explanation": "Greutatea este forță conservativă: lucrul ei mecanic pe orice drum închis este zero."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m03",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa de 2 kg se mișcă cu viteza de 3 m/s. Energia sa cinetică este:",
+   "choices": [
+    "9 J",
+    "3 J",
+    "6 J",
+    "18 J"
+   ],
+   "correct": 0,
+   "explanation": "Ec = m·v²/2 = 2·9/2 = 9 J."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m04",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Un resort cu constanta elastică k = 200 N/m este alungit cu 5 cm. Forța elastică are modulul:",
+   "choices": [
+    "1000 N",
+    "10 N",
+    "40 N",
+    "2,5 N"
+   ],
+   "correct": 1,
+   "explanation": "F = k·Δl = 200 N/m · 0,05 m = 10 N (alungirea se transformă în metri)."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m05",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Mărimea fizică egală cu produsul dintre forța de tracțiune și viteza constantă a corpului (forță paralelă cu viteza) este:",
+   "choices": [
+    "lucrul mecanic",
+    "puterea mecanică",
+    "impulsul",
+    "energia potențială"
+   ],
+   "correct": 1,
+   "explanation": "P = L/Δt = F·d/Δt = F·v."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m06",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Accelerația unui corp care alunecă liber, fără frecare, pe un plan înclinat cu unghiul α este:",
+   "choices": [
+    "g·cos α",
+    "g",
+    "g·sin α",
+    "g·tg α"
+   ],
+   "correct": 2,
+   "explanation": "Componenta greutății paralelă cu planul este m·g·sin α, deci a = g·sin α."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m07",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Teorema variației energiei cinetice afirmă că variația energiei cinetice a unui punct material este egală cu:",
+   "choices": [
+    "lucrul mecanic al rezultantei forțelor",
+    "puterea medie",
+    "impulsul forței",
+    "variația energiei potențiale"
+   ],
+   "correct": 0,
+   "explanation": "ΔEc = L_total: lucrul mecanic efectuat de toate forțele care acționează asupra corpului."
+  },
+  {
+   "part": "A.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-m08",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Unitatea de măsură a constantei elastice a unui resort, în SI, este:",
+   "choices": [
+    "J/m²",
+    "N/m",
+    "N·m",
+    "kg·m"
+   ],
+   "correct": 1,
+   "explanation": "Din F = k·Δl rezultă k = F/Δl, deci N/m."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m09",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa de 4 kg, aflat pe o suprafață orizontală fără frecare, este tras cu o forță orizontală de 20 N. Calculați accelerația corpului, în m/s².",
+   "answer": 5,
+   "explanation": "Principiul fundamental: a = F/m = 20/4 = 5 m/s²."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m10",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un corp este lăsat să cadă liber de la înălțimea h = 20 m. Neglijând frecarea cu aerul, calculați viteza la sol, în m/s.",
+   "answer": 20,
+   "explanation": "Conservarea energiei: v = √(2gh) = √(2·10·20) = √400 = 20 m/s."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m11",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Calculați energia potențială gravitațională a unui corp cu masa de 2 kg aflat la 5 m deasupra nivelului de referință, în J.",
+   "answer": 100,
+   "explanation": "Ep = m·g·h = 2·10·5 = 100 J."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m12",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa de 5 kg alunecă pe o suprafață orizontală; coeficientul de frecare este μ = 0,2. Calculați forța de frecare, în N.",
+   "answer": 10,
+   "explanation": "Pe orizontală N = m·g = 50 N, deci Ff = μ·N = 0,2·50 = 10 N."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m13",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un motor efectuează un lucru mecanic de 600 J în 2 minute. Calculați puterea medie, în W.",
+   "answer": 5,
+   "explanation": "P = L/Δt = 600 J / 120 s = 5 W (minutele se transformă în secunde)."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-m14",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Un automobil pornește din repaus și atinge 20 m/s în 10 s, cu accelerație constantă. Calculați distanța parcursă, în m.",
+   "answer": 100,
+   "explanation": "a = 2 m/s²; d = a·t²/2 = 2·100/2 = 100 m (sau d = v_medie·t = 10·10)."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-f-m15",
+   "type": "order",
+   "chapter": "mechanics",
+   "prompt": "Ordonează pașii de rezolvare a unei probleme de dinamică.",
+   "sequence": [
+    "Desenează forțele care acționează asupra corpului",
+    "Alege axele de coordonate",
+    "Scrie principiul fundamental pe fiecare axă",
+    "Rezolvă sistemul și verifică unitățile de măsură"
+   ],
+   "explanation": "Reprezentarea forțelor și proiecția pe axe preced orice calcul; verificarea unităților previne greșelile frecvente."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-f-m16",
+   "type": "match",
+   "chapter": "mechanics",
+   "prompt": "Asociază fiecare mărime fizică cu unitatea ei în SI.",
+   "pairs": [
+    [
+     "Lucrul mecanic",
+     "J"
+    ],
+    [
+     "Puterea",
+     "W"
+    ],
+    [
+     "Forța",
+     "N"
+    ],
+    [
+     "Impulsul",
+     "N·s"
+    ]
+   ],
+   "explanation": "J = N·m; W = J/s; N = kg·m/s²; N·s = kg·m/s."
+  },
+  {
+   "part": "A.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m17",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa m = 2 kg este tras pe o suprafață orizontală cu o forță orizontală F = 10 N; coeficientul de frecare la alunecare este μ = 0,25, iar corpul pornește din repaus.\na) Reprezentați forțele care acționează asupra corpului.\nb) Calculați forța de frecare.\nc) Calculați accelerația corpului.\nd) Calculați viteza corpului după 4 s.",
+   "barem": [
+    {
+     "text": "a) Desen corect: greutate, reacțiune normală, F, forța de frecare",
+     "points": 3
+    },
+    {
+     "text": "b) Ff = μ·m·g = 0,25·2·10 = 5 N",
+     "points": 4
+    },
+    {
+     "text": "c) a = (F − Ff)/m = (10 − 5)/2 = 2,5 m/s²",
+     "points": 4
+    },
+    {
+     "text": "d) v = a·t = 2,5·4 = 10 m/s",
+     "points": 4
+    }
+   ],
+   "explanation": "Pe verticală N = mg; pe orizontală F − Ff = m·a. Mișcare uniform accelerată din repaus: v = a·t."
+  },
+  {
+   "part": "A.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m18",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa m = 1 kg este lăsat liber pe un plan înclinat fără frecare, cu unghiul α = 30°. Lungimea planului este ℓ = 10 m.\na) Reprezentați forțele care acționează asupra corpului.\nb) Calculați accelerația corpului.\nc) Calculați forța de apăsare normală pe plan.\nd) Calculați viteza corpului la baza planului.",
+   "barem": [
+    {
+     "text": "a) Desen: greutate și reacțiunea normală, cu descompunerea greutății",
+     "points": 3
+    },
+    {
+     "text": "b) a = g·sin α = 10·0,5 = 5 m/s²",
+     "points": 4
+    },
+    {
+     "text": "c) N = m·g·cos α = 10·(√3/2) ≈ 8,66 N",
+     "points": 4
+    },
+    {
+     "text": "d) v = √(2aℓ) = √(2·5·10) = 10 m/s",
+     "points": 4
+    }
+   ],
+   "explanation": "Greutatea se descompune în m·g·sin α (paralel cu planul) și m·g·cos α (perpendicular)."
+  },
+  {
+   "part": "A.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m19",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa m = 0,5 kg este ridicat vertical cu ajutorul unui fir; tensiunea din fir este T = 8 N, iar corpul pornește din repaus.\na) Reprezentați forțele care acționează asupra corpului.\nb) Calculați accelerația corpului.\nc) Calculați viteza după 2 s.\nd) Calculați înălțimea la care ajunge corpul în cele 2 s.",
+   "barem": [
+    {
+     "text": "a) Desen: tensiunea în sus, greutatea în jos",
+     "points": 3
+    },
+    {
+     "text": "b) a = (T − mg)/m = (8 − 5)/0,5 = 6 m/s²",
+     "points": 4
+    },
+    {
+     "text": "c) v = a·t = 12 m/s",
+     "points": 4
+    },
+    {
+     "text": "d) h = a·t²/2 = 6·4/2 = 12 m",
+     "points": 4
+    }
+   ],
+   "explanation": "Rezultanta verticală T − mg produce accelerația în sus; apoi formulele mișcării uniform accelerate."
+  },
+  {
+   "part": "A.III",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m20",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa m = 2 kg este lăsat să cadă liber de la înălțimea h = 45 m; frecarea cu aerul se neglijează, iar nivelul de referință este solul.\na) Calculați energia potențială inițială.\nb) Calculați viteza corpului la sol.\nc) Determinați înălțimea la care energia cinetică este egală cu energia potențială.\nd) Calculați lucrul mecanic efectuat de greutate pe durata căderii.",
+   "barem": [
+    {
+     "text": "a) Ep = m·g·h = 2·10·45 = 900 J",
+     "points": 3
+    },
+    {
+     "text": "b) v = √(2gh) = √900 = 30 m/s",
+     "points": 4
+    },
+    {
+     "text": "c) Ec = Ep ⇒ 2·Ep = 900 J ⇒ h′ = 22,5 m",
+     "points": 4
+    },
+    {
+     "text": "d) L_G = m·g·h = 900 J",
+     "points": 4
+    }
+   ],
+   "explanation": "Energia mecanică se conservă: Ep inițial = Ec + Ep în orice punct."
+  },
+  {
+   "part": "A.III",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m21",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un corp cu masa m = 1 kg este lansat pe o suprafață orizontală cu viteza v₀ = 10 m/s; coeficientul de frecare este μ = 0,5.\na) Calculați energia cinetică inițială.\nb) Calculați lucrul mecanic al forței de frecare până la oprire.\nc) Calculați distanța parcursă până la oprire.\nd) Calculați puterea medie dezvoltată de forța de frecare (în modul).",
+   "barem": [
+    {
+     "text": "a) Ec₀ = m·v₀²/2 = 50 J",
+     "points": 3
+    },
+    {
+     "text": "b) L_f = −Ec₀ = −50 J (teorema variației energiei cinetice)",
+     "points": 4
+    },
+    {
+     "text": "c) d = v₀²/(2μg) = 100/10 = 10 m",
+     "points": 4
+    },
+    {
+     "text": "d) t = v₀/(μg) = 2 s; P = |L_f|/t = 25 W",
+     "points": 4
+    }
+   ],
+   "explanation": "Frecarea este singura forță care efectuează lucru mecanic pe orizontală; ea oprește corpul."
+  },
+  {
+   "part": "A.III",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-m22",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Un resort orizontal cu constanta k = 400 N/m este comprimat cu x = 10 cm și apoi eliberat, lansând un corp cu masa m = 0,1 kg; frecările se neglijează.\na) Calculați energia potențială elastică inițială.\nb) Calculați viteza corpului când părăsește resortul.\nc) Corpul urcă apoi pe o rampă fără frecare. Calculați înălțimea maximă atinsă.\nd) Calculați impulsul corpului la părăsirea resortului.",
+   "barem": [
+    {
+     "text": "a) E = k·x²/2 = 400·0,01/2 = 2 J",
+     "points": 3
+    },
+    {
+     "text": "b) v = √(2E/m) = √40 ≈ 6,32 m/s",
+     "points": 4
+    },
+    {
+     "text": "c) h = E/(m·g) = 2/1 = 2 m",
+     "points": 4
+    },
+    {
+     "text": "d) p = m·v ≈ 0,632 kg·m/s",
+     "points": 4
+    }
+   ],
+   "explanation": "Energia elastică se transformă integral în energie cinetică, apoi în energie potențială gravitațională."
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-t01",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Într-o transformare izotermă a unui gaz ideal:",
+   "choices": [
+    "lucrul mecanic este nul",
+    "variația energiei interne este nulă",
+    "căldura schimbată este nulă",
+    "presiunea rămâne constantă"
+   ],
+   "correct": 1,
+   "explanation": "Energia internă a gazului ideal depinde doar de temperatură; la T constant, ΔU = 0 și Q = L.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-t02",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Unitatea de măsură în SI a căldurii molare este:",
+   "choices": [
+    "J/(mol·K)",
+    "J/mol",
+    "J/K",
+    "J/(kg·K)"
+   ],
+   "correct": 0,
+   "explanation": "C = Q/(ν·ΔT), deci J/(mol·K); J/(kg·K) este unitatea căldurii specifice.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-t03",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Lucrul mecanic schimbat de un gaz ideal într-o transformare izocoră este:",
+   "choices": [
+    "egal cu căldura primită",
+    "nul",
+    "negativ",
+    "egal cu p·V"
+   ],
+   "correct": 1,
+   "explanation": "La volum constant gazul nu se destinde și nu este comprimat: L = p·ΔV = 0.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-t04",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Relația Robert-Mayer pentru gazul ideal este:",
+   "choices": [
+    "C_p·C_V = R",
+    "C_p = C_V + R",
+    "C_p = γ·R",
+    "C_p = C_V − R"
+   ],
+   "correct": 1,
+   "explanation": "Diferența dintre căldurile molare la presiune și la volum constant este constanta gazelor: C_p − C_V = R.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-t05",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Randamentul unui motor Carnot care funcționează între T₁ = 600 K și T₂ = 300 K este:",
+   "choices": [
+    "200 %",
+    "100 %",
+    "25 %",
+    "50 %"
+   ],
+   "correct": 3,
+   "explanation": "η = 1 − T₂/T₁ = 1 − 300/600 = 0,5 = 50 %.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-f-t06",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "Principiul I al termodinamicii se scrie:",
+   "choices": [
+    "L = Q + ΔU",
+    "Q = ΔU + L",
+    "Q = ΔU − L",
+    "ΔU = Q·L"
+   ],
+   "correct": 1,
+   "explanation": "Căldura primită acoperă variația energiei interne și lucrul mecanic efectuat de gaz.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-f-t07",
+   "type": "single",
+   "chapter": "thermo",
+   "prompt": "La destinderea adiabatică a unui gaz ideal, temperatura gazului:",
+   "choices": [
+    "rămâne constantă",
+    "scade",
+    "crește",
+    "se dublează întotdeauna"
+   ],
+   "correct": 1,
+   "explanation": "Q = 0 și L > 0, deci ΔU = −L < 0: energia internă și temperatura scad.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-t08",
+   "type": "numeric",
+   "chapter": "thermo",
+   "prompt": "Calculați numărul de moli din 64 g de oxigen molecular (μ = 32 g/mol).",
+   "answer": 2,
+   "explanation": "ν = m/μ = 64/32 = 2 mol.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-t09",
+   "type": "numeric",
+   "chapter": "thermo",
+   "prompt": "Un gaz se destinde izobar la p = 10⁵ Pa, volumul crescând cu 2 L. Calculați lucrul mecanic efectuat de gaz, în J.",
+   "answer": 200,
+   "explanation": "L = p·ΔV = 10⁵ Pa · 2·10⁻³ m³ = 200 J (1 L = 10⁻³ m³).",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-t10",
+   "type": "numeric",
+   "chapter": "thermo",
+   "prompt": "Un motor termic primește Q₁ = 1000 J și efectuează L = 250 J pe ciclu. Calculați randamentul, în procente.",
+   "answer": 25,
+   "explanation": "η = L/Q₁ = 250/1000 = 0,25 = 25 %.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-t11",
+   "type": "numeric",
+   "chapter": "thermo",
+   "prompt": "Un gaz ideal aflat la p₁ = 200 kPa ocupă 3 L. Este destins izoterm până la 6 L. Calculați presiunea finală, în kPa.",
+   "answer": 100,
+   "explanation": "Legea Boyle-Mariotte: p₁V₁ = p₂V₂ ⇒ p₂ = 200·3/6 = 100 kPa.",
+   "passage": "thermo"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-f-t12",
+   "type": "match",
+   "chapter": "thermo",
+   "prompt": "Asociază fiecare transformare cu mărimea care rămâne constantă.",
+   "pairs": [
+    [
+     "Izotermă",
+     "temperatura"
+    ],
+    [
+     "Izobară",
+     "presiunea"
+    ],
+    [
+     "Izocoră",
+     "volumul"
+    ],
+    [
+     "Adiabatică",
+     "căldura schimbată este zero"
+    ]
+   ],
+   "explanation": "Denumirile vin din greacă: isos (egal) + thermos, baros, chora.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-t13",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Două moli de gaz ideal monoatomic se află în starea 1 la p₁ = 10⁵ Pa și T₁ = 300 K. Gazul este încălzit izocor până la T₂ = 600 K.\na) Calculați volumul ocupat de gaz.\nb) Calculați presiunea în starea 2.\nc) Calculați căldura primită de gaz.\nd) Precizați, justificând, lucrul mecanic schimbat de gaz.",
+   "barem": [
+    {
+     "text": "a) V = νRT₁/p₁ = 2·8,31·300/10⁵ ≈ 0,05 m³ (≈ 49,9 L)",
+     "points": 4
+    },
+    {
+     "text": "b) p₂ = p₁·T₂/T₁ = 2·10⁵ Pa",
+     "points": 4
+    },
+    {
+     "text": "c) Q = ν·C_V·ΔT = 2·(3/2)·8,31·300 ≈ 7479 J",
+     "points": 4
+    },
+    {
+     "text": "d) L = 0, deoarece volumul este constant",
+     "points": 3
+    }
+   ],
+   "explanation": "Ecuația de stare pV = νRT; legea izocoră p/T = const; C_V = 3R/2 pentru gaz monoatomic.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.III",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-t14",
+   "type": "open",
+   "chapter": "thermo",
+   "prompt": "Un motor termic primește pe ciclu căldura Q₁ = 2000 J și cedează sursei reci |Q₂| = 1500 J. Temperaturile extreme atinse în ciclu sunt T₁ = 500 K și T₂ = 300 K.\na) Calculați lucrul mecanic efectuat pe ciclu.\nb) Calculați randamentul motorului.\nc) Calculați randamentul unui motor Carnot care ar funcționa între aceleași temperaturi.\nd) Motorul efectuează 10 cicluri pe secundă. Calculați puterea dezvoltată.",
+   "barem": [
+    {
+     "text": "a) L = Q₁ − |Q₂| = 500 J",
+     "points": 3
+    },
+    {
+     "text": "b) η = L/Q₁ = 25 %",
+     "points": 4
+    },
+    {
+     "text": "c) η_C = 1 − T₂/T₁ = 40 %",
+     "points": 4
+    },
+    {
+     "text": "d) P = 10·L/1 s = 5000 W",
+     "points": 4
+    }
+   ],
+   "explanation": "Pe un ciclu ΔU = 0, deci L = Q₁ − |Q₂|; randamentul Carnot este limita superioară.",
+   "passage": "thermo"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-c01",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Unitatea de măsură în SI a rezistivității electrice este:",
+   "choices": [
+    "S/m²",
+    "Ω·m",
+    "Ω·m²",
+    "Ω/m"
+   ],
+   "correct": 1,
+   "explanation": "R = ρ·ℓ/S ⇒ ρ = R·S/ℓ, deci Ω·m²/m = Ω·m.",
+   "passage": "electric"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-c02",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Rezistența echivalentă a doi rezistori identici de 6 Ω legați în paralel este:",
+   "choices": [
+    "3 Ω",
+    "12 Ω",
+    "6 Ω",
+    "36 Ω"
+   ],
+   "correct": 0,
+   "explanation": "1/R_p = 1/6 + 1/6 = 1/3 ⇒ R_p = 3 Ω.",
+   "passage": "electric"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-c03",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Legea lui Ohm pentru întregul circuit se scrie:",
+   "choices": [
+    "I = E/R − r",
+    "I = (R + r)/E",
+    "I = E/(R + r)",
+    "I = E·(R + r)"
+   ],
+   "correct": 2,
+   "explanation": "Tensiunea electromotoare acoperă căderile de tensiune pe rezistența exterioară și pe cea interioară: E = I(R + r).",
+   "passage": "electric"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-c04",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Un bec de 60 W funcționează 2 ore. Energia electrică consumată este:",
+   "choices": [
+    "1,2 kWh",
+    "30 kWh",
+    "120 kWh",
+    "0,12 kWh"
+   ],
+   "correct": 3,
+   "explanation": "W = P·t = 0,06 kW · 2 h = 0,12 kWh.",
+   "passage": "electric"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-c05",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Intensitatea curentului de scurtcircuit pentru o sursă cu t.e.m. E și rezistența internă r este:",
+   "choices": [
+    "E/r",
+    "r/E",
+    "E·r",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "La scurtcircuit R = 0, deci I_sc = E/r.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-f-c06",
+   "type": "single",
+   "chapter": "electric",
+   "prompt": "Prima lege a lui Kirchhoff exprimă:",
+   "choices": [
+    "efectul termic al curentului",
+    "conservarea energiei pe un ochi de rețea",
+    "conservarea sarcinii electrice într-un nod",
+    "legea lui Ohm pentru un rezistor"
+   ],
+   "correct": 2,
+   "explanation": "Suma intensităților care intră într-un nod este egală cu suma celor care ies.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-c07",
+   "type": "numeric",
+   "chapter": "electric",
+   "prompt": "Calculați rezistența echivalentă a trei rezistori de 2 Ω, 3 Ω și 5 Ω legați în serie, în Ω.",
+   "answer": 10,
+   "explanation": "În serie rezistențele se adună: 2 + 3 + 5 = 10 Ω.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-c08",
+   "type": "numeric",
+   "chapter": "electric",
+   "prompt": "Un rezistor de 4 Ω este conectat la o tensiune de 12 V. Calculați intensitatea curentului, în A.",
+   "answer": 3,
+   "explanation": "I = U/R = 12/4 = 3 A.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-c09",
+   "type": "numeric",
+   "chapter": "electric",
+   "prompt": "Calculați puterea unui rezistor de 484 Ω alimentat la 220 V, în W.",
+   "answer": 100,
+   "explanation": "P = U²/R = 48400/484 = 100 W.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-c10",
+   "type": "numeric",
+   "chapter": "electric",
+   "prompt": "Un curent de 2 A străbate un conductor timp de 10 s. Calculați sarcina electrică transportată, în C.",
+   "answer": 20,
+   "explanation": "Q = I·t = 2·10 = 20 C.",
+   "passage": "electric"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-c11",
+   "type": "numeric",
+   "chapter": "electric",
+   "prompt": "Un fir de cupru (ρ = 1,7·10⁻⁸ Ω·m) are lungimea 100 m și secțiunea 1 mm². Calculați rezistența lui, în Ω.",
+   "answer": 1.7,
+   "explanation": "R = ρℓ/S = 1,7·10⁻⁸·100/10⁻⁶ = 1,7 Ω (1 mm² = 10⁻⁶ m²).",
+   "passage": "electric",
+   "tolerance": 0.01
+  },
+  {
+   "part": "X.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-c12",
+   "type": "open",
+   "chapter": "electric",
+   "prompt": "Un generator cu t.e.m. E = 12 V și rezistența internă r = 1 Ω alimentează un rezistor R = 5 Ω.\na) Calculați intensitatea curentului.\nb) Calculați tensiunea la bornele generatorului.\nc) Calculați intensitatea curentului de scurtcircuit.\nd) Se leagă în paralel cu R un rezistor identic. Calculați noua intensitate prin generator.",
+   "barem": [
+    {
+     "text": "a) I = E/(R + r) = 12/6 = 2 A",
+     "points": 4
+    },
+    {
+     "text": "b) U = I·R = 10 V",
+     "points": 3
+    },
+    {
+     "text": "c) I_sc = E/r = 12 A",
+     "points": 4
+    },
+    {
+     "text": "d) R_p = 2,5 Ω; I = 12/3,5 ≈ 3,43 A",
+     "points": 4
+    }
+   ],
+   "explanation": "Legea lui Ohm pentru întreg circuitul; tensiunea la borne U = E − I·r.",
+   "passage": "electric"
+  },
+  {
+   "part": "X.III",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-c13",
+   "type": "open",
+   "chapter": "electric",
+   "prompt": "O sursă cu E = 24 V și r = 2 Ω alimentează un consumator a cărui rezistență R poate fi aleasă.\na) Precizați valoarea lui R pentru care puterea transferată consumatorului este maximă.\nb) Calculați această putere maximă.\nc) Calculați randamentul circuitului în acest caz.\nd) Calculați energia consumată de rezistor în 10 minute.",
+   "barem": [
+    {
+     "text": "a) R = r = 2 Ω",
+     "points": 3
+    },
+    {
+     "text": "b) P_max = E²/(4r) = 576/8 = 72 W",
+     "points": 4
+    },
+    {
+     "text": "c) η = R/(R + r) = 50 %",
+     "points": 4
+    },
+    {
+     "text": "d) W = P·t = 72·600 = 43 200 J",
+     "points": 4
+    }
+   ],
+   "explanation": "Transferul maxim de putere are loc la R = r; randamentul este atunci doar 50 %.",
+   "passage": "electric"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-o01",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Convergența unei lentile cu distanța focală f = 0,5 m este:",
+   "choices": [
+    "5 dioptrii",
+    "2 dioptrii",
+    "20 dioptrii",
+    "0,5 dioptrii"
+   ],
+   "correct": 1,
+   "explanation": "C = 1/f = 1/0,5 m = 2 m⁻¹ = 2 δ.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-o02",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Viteza luminii într-un mediu este 2·10⁸ m/s. Indicele de refracție al mediului este:",
+   "choices": [
+    "2",
+    "0,67",
+    "6",
+    "1,5"
+   ],
+   "correct": 3,
+   "explanation": "n = c/v = 3·10⁸ / 2·10⁸ = 1,5.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-o03",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "În efectul fotoelectric extern, energia cinetică maximă a fotoelectronilor depinde de:",
+   "choices": [
+    "durata iluminării",
+    "aria suprafeței iluminate",
+    "frecvența radiației incidente",
+    "intensitatea radiației"
+   ],
+   "correct": 2,
+   "explanation": "Ecuația lui Einstein: hν = L_extr + Ec_max; intensitatea modifică doar numărul de electroni.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-o04",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Reflexia totală poate avea loc când lumina trece:",
+   "choices": [
+    "prin orice suprafață oglindă",
+    "perpendicular pe suprafață",
+    "dintr-un mediu mai refringent într-unul mai puțin refringent",
+    "din aer în sticlă"
+   ],
+   "correct": 2,
+   "explanation": "Trebuie n₁ > n₂ și unghiul de incidență mai mare decât unghiul limită.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.I",
+   "difficulty": 1,
+   "time": 120,
+   "points": 3,
+   "id": "ro-bac-f-o05",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "În dispozitivul Young, cu distanța dintre fante 2ℓ și distanța până la ecran D, interfranja este:",
+   "choices": [
+    "i = D/(2ℓλ)",
+    "i = λD/(2ℓ)",
+    "i = λ·2ℓ/D",
+    "i = 2ℓD/λ"
+   ],
+   "correct": 1,
+   "explanation": "Interfranja crește cu λ și cu D și scade cu distanța dintre fante.",
+   "passage": "optics"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-f-o06",
+   "type": "single",
+   "chapter": "optics",
+   "prompt": "Imaginea unui obiect real dată de o lentilă divergentă este întotdeauna:",
+   "choices": [
+    "reală și mărită",
+    "virtuală și răsturnată",
+    "reală și răsturnată",
+    "virtuală, dreaptă și micșorată"
+   ],
+   "correct": 3,
+   "explanation": "Lentila divergentă formează pentru obiecte reale doar imagini virtuale, drepte, mai mici.",
+   "passage": "optics"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-o07",
+   "type": "numeric",
+   "chapter": "optics",
+   "prompt": "O lentilă convergentă are f = 10 cm. Un obiect se află la 30 cm în fața ei. Calculați distanța la care se formează imaginea, în cm.",
+   "answer": 15,
+   "explanation": "1/x₂ − 1/x₁ = 1/f, cu x₁ = −30 cm: 1/x₂ = 1/10 − 1/30 = 1/15 ⇒ x₂ = 15 cm.",
+   "passage": "optics"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-o08",
+   "type": "numeric",
+   "chapter": "optics",
+   "prompt": "Pentru situația cu f = 10 cm și obiectul la 30 cm (imaginea la 15 cm), calculați mărirea liniară transversală β.",
+   "answer": -0.5,
+   "explanation": "β = x₂/x₁ = 15/(−30) = −0,5: imagine răsturnată, de două ori mai mică.",
+   "passage": "optics",
+   "accept": [
+    "-1/2"
+   ]
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-o09",
+   "type": "numeric",
+   "chapter": "optics",
+   "prompt": "Două lentile subțiri alipite au convergențele 2 δ și 3 δ. Calculați convergența sistemului, în dioptrii.",
+   "answer": 5,
+   "explanation": "Pentru lentile alipite convergențele se adună: C = C₁ + C₂ = 5 δ.",
+   "passage": "optics"
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-f-o10",
+   "type": "numeric",
+   "chapter": "optics",
+   "prompt": "Un mediu are indicele de refracție n = 2 față de aer. Calculați unghiul limită, în grade.",
+   "answer": 30,
+   "explanation": "sin ℓ = 1/n = 0,5 ⇒ ℓ = 30°.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-o11",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "O lentilă convergentă are convergența C = 5 δ. Un obiect cu înălțimea de 2 cm este așezat perpendicular pe axa optică, la 30 cm de lentilă.\na) Calculați distanța focală.\nb) Calculați poziția imaginii.\nc) Calculați mărirea și înălțimea imaginii.\nd) Realizați construcția grafică a imaginii.",
+   "barem": [
+    {
+     "text": "a) f = 1/C = 0,2 m = 20 cm",
+     "points": 3
+    },
+    {
+     "text": "b) 1/x₂ = 1/20 − 1/30 = 1/60 ⇒ x₂ = 60 cm",
+     "points": 4
+    },
+    {
+     "text": "c) β = x₂/x₁ = −2; imagine reală, răsturnată, de 4 cm",
+     "points": 4
+    },
+    {
+     "text": "d) Construcție cu două raze principale",
+     "points": 4
+    }
+   ],
+   "explanation": "Formula lentilelor 1/x₂ − 1/x₁ = 1/f, cu x₁ negativ pentru obiect real.",
+   "passage": "optics"
+  },
+  {
+   "part": "X.III",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-f-o12",
+   "type": "open",
+   "chapter": "optics",
+   "prompt": "Lucrul mecanic de extracție al unui metal este L = 3,3·10⁻¹⁹ J. Metalul este iluminat cu radiație de frecvență ν = 10¹⁵ Hz.\na) Calculați energia unui foton incident.\nb) Calculați energia cinetică maximă a fotoelectronilor.\nc) Calculați frecvența de prag.\nd) Calculați tensiunea de stopare.",
+   "barem": [
+    {
+     "text": "a) E = hν = 6,6·10⁻¹⁹ J",
+     "points": 3
+    },
+    {
+     "text": "b) Ec = hν − L = 3,3·10⁻¹⁹ J",
+     "points": 4
+    },
+    {
+     "text": "c) ν₀ = L/h = 5·10¹⁴ Hz",
+     "points": 4
+    },
+    {
+     "text": "d) U = Ec/e ≈ 2,06 V",
+     "points": 4
+    }
+   ],
+   "explanation": "Ecuația lui Einstein hν = L + Ec_max; tensiunea de stopare oprește cei mai rapizi electroni: e·U = Ec_max.",
+   "passage": "optics"
+  }
+ ],
+ "version": "a19bbc66076dced645aa0639758355982845eb21ff06aa53c41cc59453492bfb"
+}

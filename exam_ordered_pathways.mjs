@@ -329,6 +329,181 @@ export const EXAM_ORDERED_PATHWAYS={
       "Treino de prova",
       "Original mixed practice."
     ]
+  ],
+  "RO:bac:physics": [
+    [
+      "mechanics",
+      "A. Mecanică",
+      "Cinematică, dinamică, lucru mecanic, energie, impuls."
+    ],
+    [
+      "thermo",
+      "B. Elemente de termodinamică",
+      "Gazul ideal, transformări, principiul I, motoare termice."
+    ],
+    [
+      "electric",
+      "C. Curent continuu",
+      "Legea lui Ohm, rețele, energie și putere electrică."
+    ],
+    [
+      "optics",
+      "D. Optică",
+      "Lentile, refracție, interferență, efect fotoelectric."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Două arii la alegere, 3 ore, barem."
+    ]
+  ],
+  "RO:bac:chemistry": [
+    [
+      "structure",
+      "Structură și izomerie",
+      "Formule, hibridizare, izomerie de catenă, de funcțiune, optică."
+    ],
+    [
+      "hydrocarbons",
+      "Hidrocarburi",
+      "Alcani, alchene, alchine, arene: reacții caracteristice."
+    ],
+    [
+      "functional",
+      "Compuși cu funcțiuni",
+      "Alcooli, acizi carboxilici, esteri, grăsimi, săpunuri."
+    ],
+    [
+      "biomolecules",
+      "Aminoacizi, proteine, zaharide",
+      "Caracter amfoter, peptide, glucoză, polizaharide."
+    ],
+    [
+      "calculations",
+      "Calcule chimice",
+      "Moli, randament, puritate, formule procentuale."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Structura probei, 3 ore, barem."
+    ]
+  ],
+  "RO:bac:biology": [
+    [
+      "relation",
+      "Funcțiile de relație",
+      "Sistem nervos, analizatori, glande endocrine."
+    ],
+    [
+      "locomotion",
+      "Sistemul locomotor",
+      "Oase, articulații, mușchi, contracția musculară."
+    ],
+    [
+      "digestion",
+      "Digestia și absorbția",
+      "Enzime, sucuri digestive, absorbție."
+    ],
+    [
+      "circulation",
+      "Circulația",
+      "Inima, vase, sânge, grupe sanguine."
+    ],
+    [
+      "respiration",
+      "Respirația și excreția",
+      "Ventilație, volume respiratorii, nefron, urină."
+    ],
+    [
+      "genetics",
+      "Reproducere și genetică umană",
+      "Ereditate, boli genetice, probleme de genetică."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Structura probei, 3 ore, barem."
+    ]
+  ],
+  "RO:bac:history": [
+    [
+      "romanity",
+      "Romanitatea românilor",
+      "Cronicari, Cantemir, Școala Ardeleană, teorii istoriografice."
+    ],
+    [
+      "medieval",
+      "Autonomii și instituții medievale",
+      "Statele medievale, domnia, Sfatul domnesc, Transilvania."
+    ],
+    [
+      "diplomacy",
+      "Între diplomație și conflict",
+      "Politica externă a domnilor români (sec. XIV–XVIII)."
+    ],
+    [
+      "modern",
+      "Statul român modern",
+      "De la proiect politic la România Mare (1821–1920)."
+    ],
+    [
+      "constitutions",
+      "Constituțiile din România",
+      "De la 1866 la 1991."
+    ],
+    [
+      "communism",
+      "România postbelică",
+      "Stalinism, național-comunism, disidență."
+    ],
+    [
+      "democracy",
+      "Democrație și relații internaționale",
+      "După 1989; relațiile externe în secolul XX."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Surse, eseu, 3 ore."
+    ]
+  ],
+  "RO:bac:computing": [
+    [
+      "algorithms",
+      "Algoritmi elementari și pseudocod",
+      "Execuție, date de intrare, program C/C++, echivalență."
+    ],
+    [
+      "arrays",
+      "Tablouri și algoritmi eficienți",
+      "Vectori, matrice, fișiere, vector de frecvență."
+    ],
+    [
+      "strings",
+      "Șiruri de caractere și structuri",
+      "Funcțiile din cstring, struct."
+    ],
+    [
+      "subprograms",
+      "Subprograme și recursivitate",
+      "Antete, parametri, autoapel."
+    ],
+    [
+      "graphs",
+      "Grafuri și arbori",
+      "Grade, conexitate, vector de tați."
+    ],
+    [
+      "backtracking",
+      "Backtracking și combinatorică",
+      "Permutări, aranjamente, combinări, submulțimi."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Structura probei, 3 ore, barem."
+    ]
   ]
 };
 export const EXAM_GENERAL_PATHWAYS={

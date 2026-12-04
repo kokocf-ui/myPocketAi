@@ -58,7 +58,7 @@ function examHubStyles(){
   '.exam-barem{margin:8px 0;padding:10px;border:1px dashed #6fb3c4;border-radius:10px}.exam-barem label{display:flex;gap:10px;align-items:flex-start;padding:7px 0}',
   '.exam-sheet{position:fixed;inset:auto 0 0 0;margin:0;width:100%;max-width:100%;max-height:72dvh;border:1px solid #3fabc2;border-radius:18px 18px 0 0;background:#0b2a3f;color:#eef7ff;overflow-y:auto;padding:14px 16px calc(24px + env(safe-area-inset-bottom));box-sizing:border-box}',
   '.exam-confirm-actions{display:flex;gap:10px;justify-content:flex-end}.exam-confirm-actions button{min-height:48px;flex:1 1 0}',
-  '.exam-sheet::backdrop{background:#03111c99}.exam-sheet p{white-space:pre-line;line-height:1.6}',
+  '.exam-sheet::backdrop{background:#03111c99}.exam-sheet p{white-space:pre-line;line-height:1.6}.exam-sheet pre.exam-code{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5;margin:0;padding:10px;border-radius:10px;background:#06192a;overflow-x:auto}',
   '.exam-report-row{display:flex;justify-content:space-between;gap:8px;font-size:.92rem}',
   '.exam-grade{font-size:1.6rem;font-weight:800;margin:4px 0}',
   '.exam-hub-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}',
@@ -138,10 +138,10 @@ function examHubPool(ctx,topic){
 function examHubChapters(ctx){return ctx.sections.filter(x=>x[0]!=='revision')}
 function examHubChapterTitle(ctx,id){return ctx.sections.find(x=>x[0]===id)?.[1]||ctx.bank?.chapters?.find(c=>c.id===id)?.title||examLabel('General','General')}
 function examHubPassage(ctx,item){if(item.passage&&ctx.bank?.passages?.[item.passage])return ctx.bank.passages[item.passage];if(item.ref&&ctx.bank?.passages?.[item.ref])return ctx.bank.passages[item.ref];if(item.passageText)return {title:examLabel('Textul-suport','Reading passage'),text:item.passageText};return null}
-function examHubSheet(title,text){
+function examHubSheet(title,text,code){
  const sheet=examEl('dialog','','exam-sheet');sheet.setAttribute('aria-label',title);
  const head=examEl('div','','education-theory-head');head.append(examEl('h2',title),examBtn(examLabel('Închide','Close'),()=>sheet.close()));
- sheet.append(head,examEl('p',text));sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
+ sheet.append(head,examEl(code?'pre':'p',text,code?'exam-code':''));sheet.addEventListener('close',()=>sheet.remove());document.body.append(sheet);sheet.showModal();return sheet;
 }
 function examHubConfirm(message,okLabel,onOk){
  const sheet=examEl('dialog','','exam-sheet exam-confirm');sheet.setAttribute('aria-label',message);
@@ -183,7 +183,7 @@ function examHubCorrectText(item){
 function examHubRenderItem(ctx,item,index,saved,onChange){
  const box=examEl('fieldset','','exam-question');const legend=examEl('legend',(index+1)+'. '+item.prompt);box.append(legend);
  const passage=examHubPassage(ctx,item);
- if(passage)box.append(examBtn('📄 '+passage.title,()=>examHubSheet(passage.title,passage.text),'secondary-btn exam-passage-open'));
+ if(passage)box.append(examBtn('📄 '+passage.title,()=>examHubSheet(passage.title,passage.text,passage.code),'secondary-btn exam-passage-open'));
  if(item.diagram&&typeof examBioDiagram==='function'){const img=examBioDiagram(item.diagram);if(img)box.append(img)}
  let value=saved===undefined?null:saved;const inputs=[];
  const set=v=>{value=v;onChange?.(v)};

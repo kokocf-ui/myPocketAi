@@ -92,7 +92,9 @@ export function examEngineBuildSimulation(bank,seed){
  sim.parts.forEach((part,pi)=>{
   let pool=bank.items.filter(x=>x.part===part.id&&!used.has(x.id)&&(!part.types||part.types.includes(x.type)));
   if(part.passage){const linked=pool.filter(x=>x.passage===passage);const rest=pool.filter(x=>!x.passage);pool=[...linked,...rest];
-   const take=[...linked.slice(0,part.passageItems||linked.length)];
+   // A random subset of the linked items, kept in authored order (the tasks of one text stay numbered).
+   const n=Math.min(part.passageItems||linked.length,linked.length),pick=new Set(examEngineShuffle(linked,seed+pi*17).slice(0,n));
+   const take=linked.filter(x=>pick.has(x));
    const extra=examEngineSelect(rest,{count:part.take-take.length,seed:seed+pi*31});
    for(const x of [...take,...extra]){used.add(x.id);out.push({...x,points:part.points??x.points,simPart:part.id})}
    return;

@@ -9,7 +9,7 @@ import {examEngineValidBank} from '../exam_engine.mjs';
 
 // Every authoring module in scripts/exam_authoring/ is one bank (sorted for a stable catalog order).
 const here=path.dirname(new URL(import.meta.url).pathname);
-const SOURCES=(await readdir(path.join(here,'exam_authoring'))).filter(f=>f.endsWith('.mjs')).sort().map(f=>'./exam_authoring/'+f);
+const SOURCES=(await readdir(path.join(here,'exam_authoring'))).filter(f=>f.endsWith('.mjs')&&!f.startsWith('_')).sort().map(f=>'./exam_authoring/'+f);
 const root=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..','public','education','exams');
 const mode=process.argv.includes('--write')?'write':'check';
 const sha=text=>createHash('sha256').update(text).digest('hex');

@@ -1,0 +1,1309 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "chemistry",
+ "language": "ro",
+ "title": "Bacalaureat — Chimie organică",
+ "status": "review-pending",
+ "track": "organic",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Chimie. Mase atomice: H 1, C 12, N 14, O 16, Na 23, Ca 40, Br 80; V = 22,4 L/mol (c.n.). Varianta de chimie anorganică va fi adăugată separat.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I.A",
+    "label": "Subiectul I · A · 10 puncte (afirmații adevărate)",
+    "points": 10,
+    "take": 1,
+    "types": [
+     "multi"
+    ]
+   },
+   {
+    "id": "I.B",
+    "label": "Subiectul I · B · 10 puncte (alegere simplă)",
+    "points": 2,
+    "take": 5,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "I.C",
+    "label": "Subiectul I · C · 10 puncte (asociere)",
+    "points": 10,
+    "take": 1,
+    "types": [
+     "match"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "Subiectul al II-lea · 30 de puncte",
+    "take": 2,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "Subiectul al III-lea · 30 de puncte",
+    "take": 2,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "structure",
+   "title": "Structura compușilor organici și izomerie",
+   "lesson": {
+    "summary": "Compușii organici se descriu prin formule moleculare și de structură. Hibridizarea carbonului (sp³, sp², sp) determină geometria, iar izomerii au aceeași formulă moleculară și structuri diferite: de catenă, de poziție, de funcțiune sau optici.",
+    "keyPoints": [
+     "sp³: tetraedric, 109°28′; sp²: plan, 120°; sp: liniar, 180°.",
+     "Alcani CₙH₂ₙ₊₂, alchene CₙH₂ₙ, alchine CₙH₂ₙ₋₂, arene CₙH₂ₙ₋₆.",
+     "Carbonul asimetric are patru substituenți diferiți.",
+     "Enantiomerii sunt imagini în oglindă nesuperpozabile."
+    ],
+    "formulas": [
+     "NE = (2C + 2 − H)/2"
+    ],
+    "example": "C₄H₁₀ are doi izomeri: n-butan și izobutan."
+   }
+  },
+  {
+   "id": "hydrocarbons",
+   "title": "Hidrocarburi",
+   "lesson": {
+    "summary": "Alcanii dau reacții de substituție și ardere; alchenele și alchinele dau adiții (H₂, X₂, HX, H₂O) și polimerizări; arenele preferă substituția pe nucleu (nitrare, halogenare).",
+    "keyPoints": [
+     "Testul de nesaturare: decolorarea apei de brom.",
+     "Acetilena din carbid: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.",
+     "Clorura de vinil → PVC; etena → polietenă.",
+     "Nitrarea benzenului se face cu HNO₃ + H₂SO₄."
+    ],
+    "formulas": [
+     "CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O"
+    ],
+    "example": "Arderea a 2 mol de propan consumă 10 mol O₂ (224 L)."
+   }
+  },
+  {
+   "id": "functional",
+   "title": "Compuși organici cu funcțiuni",
+   "lesson": {
+    "summary": "Alcoolii (–OH), acizii carboxilici (–COOH), esterii și grăsimile au reacții caracteristice: oxidarea etanolului, esterificarea, reacțiile acidului acetic cu metale, baze și carbonați, saponificarea și hidrogenarea grăsimilor.",
+    "keyPoints": [
+     "Esterificarea este reversibilă.",
+     "Acidul acetic + carbonat → CO₂ (efervescență).",
+     "Saponificare: trigliceridă + 3NaOH → glicerină + 3 săpun.",
+     "Săpunul are o parte hidrofobă (catena) și una hidrofilă."
+    ],
+    "formulas": [
+     "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O"
+    ],
+    "example": "92 g etanol (2 mol) → 120 g acid acetic teoretic; la η = 75 % → 90 g."
+   }
+  },
+  {
+   "id": "biomolecules",
+   "title": "Aminoacizi, proteine, zaharide",
+   "lesson": {
+    "summary": "Aminoacizii sunt amfoteri și formează peptide prin legături peptidice. Zaharidele includ monozaharide (glucoză, fructoză), dizaharide (zaharoză) și polizaharide (amidon, celuloză); glucoza are caracter reducător.",
+    "keyPoints": [
+     "Legătura peptidică: –CO–NH–.",
+     "Glucoza: aldohexoză; fructoza: cetohexoză.",
+     "Tollens → oglindă de argint; Fehling → Cu₂O roșu.",
+     "Amidonul + iod → albastru."
+    ],
+    "formulas": [
+     "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂"
+    ],
+    "example": "Gly–Gly: 2·75 − 18 = 132 g/mol."
+   }
+  },
+  {
+   "id": "calculations",
+   "title": "Calcule chimice",
+   "lesson": {
+    "summary": "Problemele de bacalaureat cer transformarea datelor în moli, folosirea raportului molar din ecuație, apoi a randamentului și purității. Formulele procentuale și determinarea formulei moleculare din masa molară sunt frecvente.",
+    "keyPoints": [
+     "n = m/M = V/22,4 (gaze, c.n.).",
+     "Puritatea: p = m_pur/m_impur · 100.",
+     "Randamentul: η = m_practic/m_teoretic · 100.",
+     "Verifică egalarea ecuației înainte de calcul."
+    ],
+    "formulas": [
+     "n = m/M",
+     "V = n·22,4 L",
+     "η = m_p/m_t · 100"
+    ],
+    "example": "O alchenă cu M = 56 g/mol: 14n = 56 ⇒ C₄H₈."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Simulări și recapitulare",
+   "lesson": {
+    "summary": "Simularea respectă distribuția punctajului: Subiectul I 30 de puncte (afirmații adevărate, alegere simplă, asociere), Subiectele II și III câte 30 de puncte cu probleme, plus 10 puncte din oficiu, în 3 ore.",
+    "keyPoints": [
+     "Scrie ecuațiile complet și egalate: baremul punctează separat formulele și coeficienții.",
+     "Arată calculul pe moli, nu doar rezultatul.",
+     "Folosește masele atomice date în subiect.",
+     "Lasă 15 minute pentru verificarea unităților."
+    ],
+    "formulas": [],
+    "example": "Nota estimată = (punctaj + 10) / 10."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-s01",
+   "type": "single",
+   "chapter": "structure",
+   "prompt": "Atomul de carbon dintr-un alcan are hibridizarea:",
+   "choices": [
+    "dsp²",
+    "sp",
+    "sp²",
+    "sp³"
+   ],
+   "correct": 3,
+   "explanation": "În alcani carbonul formează patru legături σ orientate tetraedric (unghi 109°28′)."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-s02",
+   "type": "single",
+   "chapter": "structure",
+   "prompt": "Numărul izomerilor de catenă cu formula moleculară C₄H₁₀ este:",
+   "choices": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "n-butan și izobutan (2-metilpropan)."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-s03",
+   "type": "single",
+   "chapter": "structure",
+   "prompt": "Un atom de carbon asimetric (chiral) este legat de:",
+   "choices": [
+    "un singur atom de oxigen",
+    "patru substituenți diferiți",
+    "trei atomi de hidrogen",
+    "două legături duble"
+   ],
+   "correct": 1,
+   "explanation": "Carbonul asimetric are patru substituenți diferiți; moleculele cu un astfel de atom au enantiomeri."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-s04",
+   "type": "single",
+   "chapter": "structure",
+   "prompt": "Unghiul dintre legăturile atomului de carbon implicat într-o legătură triplă este:",
+   "choices": [
+    "180°",
+    "120°",
+    "90°",
+    "109°28′"
+   ],
+   "correct": 0,
+   "explanation": "Carbonul hibridizat sp are geometrie liniară."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-s05",
+   "type": "single",
+   "chapter": "structure",
+   "prompt": "Formula generală a alchenelor este:",
+   "choices": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₆"
+   ],
+   "correct": 2,
+   "explanation": "O dublă legătură scade numărul atomilor de H cu 2 față de alcan."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-s06",
+   "type": "numeric",
+   "chapter": "structure",
+   "prompt": "Numărul izomerilor de catenă ai pentanului (C₅H₁₂) este:",
+   "answer": 3,
+   "explanation": "n-pentan, izopentan (2-metilbutan) și neopentan (2,2-dimetilpropan)."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-s07",
+   "type": "numeric",
+   "chapter": "structure",
+   "prompt": "Calculați numărul legăturilor σ din molecula de etenă, C₂H₄.",
+   "answer": 5,
+   "explanation": "4 legături C–H și o legătură σ în dubla legătură C=C: total 5 (plus o legătură π)."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-c-s08",
+   "type": "multi",
+   "chapter": "structure",
+   "prompt": "Alegeți afirmațiile adevărate despre izomerie.",
+   "choices": [
+    "Enantiomerii rotesc planul luminii polarizate în sensuri opuse",
+    "Metanul are izomeri de catenă",
+    "Etanolul și dimetileterul sunt izomeri de funcțiune",
+    "Izomerii au aceeași masă molară",
+    "n-butanul și izobutanul au aceeași formulă moleculară",
+    "Izomerii au întotdeauna aceleași puncte de fierbere"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "explanation": "Izomerii au aceeași formulă moleculară (deci aceeași masă molară) dar structură și proprietăți diferite; C₂H₆O corespunde etanolului și dimetileterului; metanul nu are izomeri."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 2,
+   "time": 180,
+   "points": 10,
+   "id": "ro-bac-c-s09",
+   "type": "match",
+   "chapter": "structure",
+   "prompt": "Asociază fiecare compus cu clasa din care face parte.",
+   "pairs": [
+    [
+     "C₂H₂",
+     "alchină"
+    ],
+    [
+     "C₃H₈",
+     "alcan"
+    ],
+    [
+     "C₆H₆",
+     "arenă"
+    ],
+    [
+     "CH₃–OH",
+     "alcool"
+    ],
+    [
+     "CH₃–COOH",
+     "acid carboxilic"
+    ]
+   ],
+   "explanation": "Clasa se recunoaște după formula generală sau după grupa funcțională."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-h01",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Etena decolorează apa de brom printr-o reacție de:",
+   "choices": [
+    "adiție",
+    "neutralizare",
+    "eliminare",
+    "substituție"
+   ],
+   "correct": 0,
+   "explanation": "Bromul se adiționează la dubla legătură, formând 1,2-dibromoetan."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-h02",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Acetilena se obține în laborator din carbid prin reacția cu:",
+   "choices": [
+    "clorul",
+    "apa",
+    "hidrogenul",
+    "acidul sulfuric concentrat"
+   ],
+   "correct": 1,
+   "explanation": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-h03",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Prin adiția acidului clorhidric la acetilenă (catalizator HgCl₂) se obține:",
+   "choices": [
+    "clorura de vinil (cloroetenă)",
+    "clorometan",
+    "cloroetan",
+    "1,2-dicloroetan"
+   ],
+   "correct": 0,
+   "explanation": "HC≡CH + HCl → CH₂=CHCl; prin polimerizare se obține PVC."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-h04",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Benzenul reacționează cu amestecul nitrant (HNO₃ și H₂SO₄) formând:",
+   "choices": [
+    "anilină",
+    "acid benzoic",
+    "nitrobenzen",
+    "fenol"
+   ],
+   "correct": 2,
+   "explanation": "Nitrarea este o reacție de substituție pe nucleul aromatic: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-h05",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Metanul reacționează cu clorul, la lumină, printr-o reacție de:",
+   "choices": [
+    "adiție",
+    "polimerizare",
+    "hidratare",
+    "substituție"
+   ],
+   "correct": 3,
+   "explanation": "Atomii de H sunt înlocuiți treptat cu Cl: CH₄ + Cl₂ → CH₃Cl + HCl."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-c-h06",
+   "type": "single",
+   "chapter": "hydrocarbons",
+   "prompt": "Polietena se obține prin:",
+   "choices": [
+    "hidrogenarea benzenului",
+    "arderea metanului",
+    "oxidarea etanolului",
+    "polimerizarea etenei"
+   ],
+   "correct": 3,
+   "explanation": "n CH₂=CH₂ → (–CH₂–CH₂–)ₙ."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-c-h07",
+   "type": "multi",
+   "chapter": "hydrocarbons",
+   "prompt": "Alegeți afirmațiile adevărate despre hidrocarburi.",
+   "choices": [
+    "Benzenul are formula moleculară C₆H₆",
+    "Alcanii participă la reacții de substituție",
+    "Alchenele dau reacții de adiție",
+    "Metanul decolorează apa de brom",
+    "Arderea completă a hidrocarburilor formează CO₂ și H₂O",
+    "Acetilena este un alcan"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Acetilena este alchină; metanul, fiind saturat, nu adiționează brom."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 2,
+   "time": 180,
+   "points": 10,
+   "id": "ro-bac-c-h08",
+   "type": "match",
+   "chapter": "hydrocarbons",
+   "prompt": "Asociază fiecare reacție cu produsul organic principal.",
+   "pairs": [
+    [
+     "etenă + H₂O (H₂SO₄)",
+     "etanol"
+    ],
+    [
+     "acetilenă + H₂ (Pd/Pb²⁺)",
+     "etenă"
+    ],
+    [
+     "benzen + Cl₂ (FeCl₃)",
+     "clorobenzen"
+    ],
+    [
+     "metan + Cl₂ (lumină), 1:1",
+     "clorometan"
+    ],
+    [
+     "etenă + Br₂",
+     "1,2-dibromoetan"
+    ]
+   ],
+   "explanation": "Adiția, substituția și hidrogenarea parțială dau produși diferiți în funcție de condiții."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-h09",
+   "type": "numeric",
+   "chapter": "hydrocarbons",
+   "prompt": "Calculați volumul de oxigen (c.n.), în litri, necesar arderii complete a 2 mol de propan (C₃H₈ + 5O₂ → 3CO₂ + 4H₂O).",
+   "answer": 224,
+   "explanation": "2 mol C₃H₈ consumă 10 mol O₂; V = 10 · 22,4 = 224 L."
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-h10",
+   "type": "open",
+   "chapter": "hydrocarbons",
+   "prompt": "Etena este materie primă pentru numeroase produse.\na) Scrieți ecuația reacției etenei cu bromul.\nb) Denumiți produsul de reacție.\nc) Calculați masa de brom, în grame, care reacționează cu 5,6 L de etenă (c.n.).\nd) Scrieți ecuația reacției de polimerizare a etenei și denumiți polimerul.",
+   "barem": [
+    {
+     "text": "a) CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br",
+     "points": 3
+    },
+    {
+     "text": "b) 1,2-dibromoetan",
+     "points": 2
+    },
+    {
+     "text": "c) 5,6/22,4 = 0,25 mol etenă = 0,25 mol Br₂; m = 0,25·160 = 40 g",
+     "points": 5
+    },
+    {
+     "text": "d) n CH₂=CH₂ → (–CH₂–CH₂–)ₙ; polietenă",
+     "points": 5
+    }
+   ],
+   "explanation": "Raportul molar etenă : brom este 1 : 1; M(Br₂) = 160 g/mol."
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-h11",
+   "type": "open",
+   "chapter": "hydrocarbons",
+   "prompt": "Acetilena se obține din carbid.\na) Scrieți ecuația reacției carbidului cu apa.\nb) Calculați volumul de acetilenă (c.n.) obținut din 128 g de carbid pur.\nc) Scrieți ecuația reacției acetilenei cu acidul clorhidric și denumiți produsul.\nd) Precizați o utilizare a produsului de la punctul c).",
+   "barem": [
+    {
+     "text": "a) CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂",
+     "points": 3
+    },
+    {
+     "text": "b) M(CaC₂) = 64 g/mol ⇒ 2 mol ⇒ 2 mol C₂H₂ ⇒ 44,8 L",
+     "points": 4
+    },
+    {
+     "text": "c) HC≡CH + HCl → CH₂=CHCl; cloroetenă (clorură de vinil)",
+     "points": 4
+    },
+    {
+     "text": "d) Obținerea policlorurii de vinil (PVC), prin polimerizare",
+     "points": 4
+    }
+   ],
+   "explanation": "Calculul stoechiometric pornește de la moli: n = m/M, apoi V = n·22,4 L."
+  },
+  {
+   "part": "II",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-h12",
+   "type": "open",
+   "chapter": "hydrocarbons",
+   "prompt": "Alcanii formează o serie omoloagă.\na) Scrieți formula generală a alcanilor și explicați noțiunea de serie omoloagă.\nb) Scrieți formulele de structură ale izomerilor cu formula C₄H₁₀ și denumiți-i.\nc) Scrieți ecuația reacției de ardere a propanului.\nd) Calculați masa de apă formată la arderea a 0,5 mol de propan.",
+   "barem": [
+    {
+     "text": "a) CₙH₂ₙ₊₂; termenii consecutivi diferă printr-o grupă –CH₂–",
+     "points": 3
+    },
+    {
+     "text": "b) CH₃–CH₂–CH₂–CH₃ (n-butan) și CH₃–CH(CH₃)–CH₃ (izobutan)",
+     "points": 4
+    },
+    {
+     "text": "c) C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+     "points": 4
+    },
+    {
+     "text": "d) 0,5 mol propan ⇒ 2 mol H₂O ⇒ 36 g",
+     "points": 4
+    }
+   ],
+   "explanation": "Coeficienții stoechiometrici dau raportul molar dintre reactanți și produși."
+  },
+  {
+   "part": "II",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-h13",
+   "type": "open",
+   "chapter": "hydrocarbons",
+   "prompt": "Benzenul se nitrează cu amestec nitrant.\na) Scrieți ecuația reacției de mononitrare a benzenului.\nb) Precizați tipul reacției.\nc) Calculați masa de nitrobenzen obținută din 156 g de benzen, cu randament de 80 %.\nd) Calculați procentul masic de azot din nitrobenzen.",
+   "barem": [
+    {
+     "text": "a) C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (H₂SO₄)",
+     "points": 4
+    },
+    {
+     "text": "b) Substituție (la nucleul aromatic)",
+     "points": 2
+    },
+    {
+     "text": "c) 156/78 = 2 mol; m = 2·0,8·123 = 196,8 g",
+     "points": 5
+    },
+    {
+     "text": "d) %N = 14/123·100 ≈ 11,38 %",
+     "points": 4
+    }
+   ],
+   "explanation": "M(C₆H₆) = 78 g/mol, M(C₆H₅NO₂) = 123 g/mol; masa practică = masa teoretică · η."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-f01",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Produsul de reacție dintre acidul acetic și etanol (în mediu acid) este:",
+   "choices": [
+    "acetatul de etil",
+    "acetatul de sodiu",
+    "etena",
+    "etanalul"
+   ],
+   "correct": 0,
+   "explanation": "Esterificarea: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-f02",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Grăsimile sunt, din punct de vedere chimic:",
+   "choices": [
+    "hidrocarburi saturate",
+    "aminoacizi",
+    "alcooli monohidroxilici",
+    "esteri ai glicerinei cu acizi grași"
+   ],
+   "correct": 3,
+   "explanation": "Trigliceridele sunt triesteri ai glicerinei (propantriol) cu acizi grași."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-f03",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Prin saponificarea grăsimilor cu hidroxid de sodiu se obțin:",
+   "choices": [
+    "etanol și dioxid de carbon",
+    "glicerină și săpun",
+    "glucoză și fructoză",
+    "acid acetic și apă"
+   ],
+   "correct": 1,
+   "explanation": "Hidroliza bazică a trigliceridelor dă glicerină și sărurile de sodiu ale acizilor grași (săpunuri)."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-f04",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Acidul acetic reacționează cu carbonatul de calciu, cu degajare de:",
+   "choices": [
+    "oxigen",
+    "metan",
+    "dioxid de carbon",
+    "hidrogen"
+   ],
+   "correct": 2,
+   "explanation": "2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂ + H₂O."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-c-f05",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Alcoolul foarte toxic, care poate provoca orbirea, este:",
+   "choices": [
+    "metanolul",
+    "glicerina",
+    "etanolul",
+    "sorbitolul"
+   ],
+   "correct": 0,
+   "explanation": "Metanolul (CH₃OH) este puternic toxic chiar în cantități mici."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-c-f06",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "Hidrogenarea uleiurilor vegetale lichide conduce la:",
+   "choices": [
+    "acizi carboxilici cu catenă scurtă",
+    "săpunuri",
+    "glicerină liberă",
+    "grăsimi solide (de exemplu, margarina)"
+   ],
+   "correct": 3,
+   "explanation": "Adiția hidrogenului la dublele legături ale acizilor grași nesaturați crește punctul de topire."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-c-f07",
+   "type": "multi",
+   "chapter": "functional",
+   "prompt": "Alegeți afirmațiile adevărate despre compușii cu funcțiuni.",
+   "choices": [
+    "Glicerina este un alcool monohidroxilic",
+    "Acidul acetic nu reacționează cu metalele active",
+    "Etanolul conține grupa hidroxil",
+    "Acidul acetic are caracter acid",
+    "Săpunurile au o parte hidrofilă și una hidrofobă",
+    "Esterificarea este o reacție reversibilă"
+   ],
+   "correct": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "explanation": "Glicerina este trihidroxilică; acidul acetic reacționează cu metale active (Mg, Zn) cu degajare de H₂."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 2,
+   "time": 180,
+   "points": 10,
+   "id": "ro-bac-c-f08",
+   "type": "match",
+   "chapter": "functional",
+   "prompt": "Asociază fiecare compus cu grupa lui funcțională.",
+   "pairs": [
+    [
+     "etanol",
+     "–OH"
+    ],
+    [
+     "acid acetic",
+     "–COOH"
+    ],
+    [
+     "acetat de etil",
+     "–COO– (ester)"
+    ],
+    [
+     "metilamină",
+     "–NH₂"
+    ],
+    [
+     "etanal",
+     "–CHO"
+    ]
+   ],
+   "explanation": "Grupa funcțională determină proprietățile chimice caracteristice."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-f09",
+   "type": "numeric",
+   "chapter": "functional",
+   "prompt": "Calculați masa molară a etanolului, C₂H₅OH, în g/mol.",
+   "answer": 46,
+   "explanation": "2·12 + 6·1 + 16 = 46 g/mol."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-f10",
+   "type": "numeric",
+   "chapter": "functional",
+   "prompt": "Câți moli de NaOH sunt necesari pentru saponificarea completă a 2 mol de trigliceridă?",
+   "answer": 6,
+   "explanation": "Fiecare trigliceridă are trei grupe esterice: 2 · 3 = 6 mol NaOH."
+  },
+  {
+   "part": "III",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-f11",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Etanolul se poate transforma în acid acetic, iar acesta în ester.\na) Scrieți ecuația reacției de oxidare (fermentație acetică) a etanolului.\nb) Scrieți ecuația reacției de esterificare a acidului acetic cu etanolul.\nc) Calculați masa de acid acetic obținută din 92 g de etanol, cu randament de 75 %.\nd) Scrieți ecuația reacției acidului acetic cu magneziul.",
+   "barem": [
+    {
+     "text": "a) C₂H₅OH + O₂ → CH₃COOH + H₂O (enzime)",
+     "points": 3
+    },
+    {
+     "text": "b) CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+     "points": 4
+    },
+    {
+     "text": "c) 92/46 = 2 mol; m = 2·0,75·60 = 90 g",
+     "points": 4
+    },
+    {
+     "text": "d) 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂",
+     "points": 4
+    }
+   ],
+   "explanation": "M(CH₃COOH) = 60 g/mol; raport molar etanol : acid = 1 : 1."
+  },
+  {
+   "part": "III",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-f12",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Grăsimile și săpunurile au importanță practică.\na) Definiți grăsimile.\nb) Scrieți ecuația generală a reacției de saponificare a unei trigliceride cu NaOH.\nc) Calculați masa de NaOH necesară saponificării a 2 mol de trigliceridă.\nd) Explicați acțiunea de spălare a săpunului.",
+   "barem": [
+    {
+     "text": "a) Esteri ai glicerinei cu acizi grași (trigliceride)",
+     "points": 3
+    },
+    {
+     "text": "b) Trigliceridă + 3NaOH → glicerină + 3 R–COONa",
+     "points": 4
+    },
+    {
+     "text": "c) 6 mol NaOH · 40 g/mol = 240 g",
+     "points": 4
+    },
+    {
+     "text": "d) Partea hidrofobă (catena) se orientează spre grăsime, partea hidrofilă (–COO⁻Na⁺) spre apă; se formează micele",
+     "points": 4
+    }
+   ],
+   "explanation": "Saponificarea consumă trei moli de bază pentru un mol de trigliceridă."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-b01",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Legătura dintre aminoacizi într-o proteină se numește:",
+   "choices": [
+    "legătură peptidică",
+    "legătură glicozidică",
+    "legătură esterică",
+    "legătură ionică"
+   ],
+   "correct": 0,
+   "explanation": "Grupa –CO–NH– se formează prin condensarea grupei –COOH a unui aminoacid cu –NH₂ a altuia."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-b02",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Glucoza este, din punct de vedere structural, o:",
+   "choices": [
+    "aldopentoză",
+    "cetohexoză",
+    "aldohexoză",
+    "dizaharidă"
+   ],
+   "correct": 2,
+   "explanation": "Glucoza are șase atomi de carbon și o grupă aldehidică."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-b03",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Reactivul Tollens formează oglinda de argint în reacție cu:",
+   "choices": [
+    "celuloza",
+    "zaharoza",
+    "glucoza",
+    "glicerina"
+   ],
+   "correct": 2,
+   "explanation": "Glucoza are caracter reducător (grupa aldehidică); zaharoza este nereducătoare."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-b04",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Caracterul amfoter al aminoacizilor se datorează prezenței grupelor:",
+   "choices": [
+    "–COOH și –COO–",
+    "–NH₂ și –COOH",
+    "–OH și –CHO",
+    "–NH₂ și –OH"
+   ],
+   "correct": 1,
+   "explanation": "Grupa amino are caracter bazic, iar grupa carboxil caracter acid."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-b05",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Formula moleculară a zaharozei este:",
+   "choices": [
+    "C₁₂H₂₂O₁₁",
+    "C₁₂H₂₄O₁₂",
+    "C₆H₁₂O₆",
+    "(C₆H₁₀O₅)ₙ"
+   ],
+   "correct": 0,
+   "explanation": "Zaharoza este o dizaharidă formată din glucoză și fructoză, cu eliminarea unei molecule de apă."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-c-b06",
+   "type": "single",
+   "chapter": "biomolecules",
+   "prompt": "Amidonul și celuloza au formula generală:",
+   "choices": [
+    "C₆H₁₂O₆",
+    "(C₆H₁₀O₅)ₙ",
+    "C₁₂H₂₂O₁₁",
+    "CₙH₂ₙ"
+   ],
+   "correct": 1,
+   "explanation": "Sunt polizaharide formate din resturi de glucoză."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-b07",
+   "type": "numeric",
+   "chapter": "biomolecules",
+   "prompt": "Calculați masa molară a glicinei, H₂N–CH₂–COOH, în g/mol.",
+   "answer": 75,
+   "explanation": "C₂H₅NO₂: 24 + 5 + 14 + 32 = 75 g/mol."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-b08",
+   "type": "numeric",
+   "chapter": "biomolecules",
+   "prompt": "Calculați masa molară a dipeptidei glicil-glicină, în g/mol.",
+   "answer": 132,
+   "explanation": "2 · 75 − 18 = 132 g/mol (se elimină o moleculă de apă)."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-c-b09",
+   "type": "multi",
+   "chapter": "biomolecules",
+   "prompt": "Alegeți afirmațiile adevărate despre biomolecule.",
+   "choices": [
+    "Glucoza reduce reactivul Fehling",
+    "Proteinele se denaturează la încălzire",
+    "Amidonul se colorează în albastru cu iodul",
+    "Zaharoza este o monozaharidă",
+    "Celuloza este o polizaharidă",
+    "Glicina are un atom de carbon asimetric"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Zaharoza este dizaharidă; glicina (H₂N–CH₂–COOH) nu are carbon asimetric."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 2,
+   "time": 180,
+   "points": 10,
+   "id": "ro-bac-c-b10",
+   "type": "match",
+   "chapter": "biomolecules",
+   "prompt": "Asociază fiecare biomoleculă cu o caracteristică.",
+   "pairs": [
+    [
+     "glucoza",
+     "dă oglinda de argint"
+    ],
+    [
+     "amidonul",
+     "colorație albastră cu iod"
+    ],
+    [
+     "proteinele",
+     "conțin legături peptidice"
+    ],
+    [
+     "celuloza",
+     "componentă a pereților celulari vegetali"
+    ],
+    [
+     "zaharoza",
+     "zahărul obișnuit"
+    ]
+   ],
+   "explanation": "Reacțiile de identificare sunt frecvente la Subiectul I."
+  },
+  {
+   "part": "III",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-b11",
+   "type": "open",
+   "chapter": "biomolecules",
+   "prompt": "Glucoza se obține prin fotosinteză și se transformă prin fermentație.\na) Scrieți formula moleculară a glucozei și clasificați-o.\nb) Scrieți ecuația reacției de fermentație alcoolică a glucozei.\nc) Calculați volumul de CO₂ (c.n.) degajat la fermentarea a 360 g de glucoză.\nd) Descrieți o reacție de identificare a glucozei, precizând observația.",
+   "barem": [
+    {
+     "text": "a) C₆H₁₂O₆; monozaharidă, aldohexoză",
+     "points": 3
+    },
+    {
+     "text": "b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (enzime)",
+     "points": 4
+    },
+    {
+     "text": "c) 360/180 = 2 mol ⇒ 4 mol CO₂ ⇒ 89,6 L",
+     "points": 4
+    },
+    {
+     "text": "d) Tollens: oglindă de argint; sau Fehling: precipitat roșu-cărămiziu de Cu₂O",
+     "points": 4
+    }
+   ],
+   "explanation": "M(C₆H₁₂O₆) = 180 g/mol; un mol de glucoză formează doi moli de CO₂."
+  },
+  {
+   "part": "III",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-c-b12",
+   "type": "open",
+   "chapter": "biomolecules",
+   "prompt": "Glicina este cel mai simplu aminoacid.\na) Scrieți formula de structură a glicinei și numiți grupele funcționale.\nb) Scrieți ecuațiile reacțiilor glicinei cu HCl și cu NaOH.\nc) Scrieți ecuația formării dipeptidei glicil-glicină și marcați legătura peptidică.\nd) Calculați masa molară a dipeptidei.",
+   "barem": [
+    {
+     "text": "a) H₂N–CH₂–COOH; grupa amino și grupa carboxil",
+     "points": 3
+    },
+    {
+     "text": "b) Cu HCl: ⁻Cl ⁺H₃N–CH₂–COOH; cu NaOH: H₂N–CH₂–COONa + H₂O",
+     "points": 4
+    },
+    {
+     "text": "c) 2 Gly → H₂N–CH₂–CO–NH–CH₂–COOH + H₂O; legătura –CO–NH–",
+     "points": 4
+    },
+    {
+     "text": "d) 2·75 − 18 = 132 g/mol",
+     "points": 4
+    }
+   ],
+   "explanation": "Reacția cu acizii arată caracterul bazic, iar cea cu bazele caracterul acid: aminoacizii sunt amfoteri."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-k01",
+   "type": "single",
+   "chapter": "calculations",
+   "prompt": "Volumul ocupat de 0,5 mol de gaz în condiții normale este:",
+   "choices": [
+    "5,6 L",
+    "44,8 L",
+    "22,4 L",
+    "11,2 L"
+   ],
+   "correct": 3,
+   "explanation": "V = n · 22,4 L/mol = 0,5 · 22,4 = 11,2 L."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-k02",
+   "type": "single",
+   "chapter": "calculations",
+   "prompt": "Procentul masic de carbon din metan (CH₄) este:",
+   "choices": [
+    "12 %",
+    "75 %",
+    "25 %",
+    "80 %"
+   ],
+   "correct": 1,
+   "explanation": "%C = 12/16 · 100 = 75 %."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-c-k03",
+   "type": "single",
+   "chapter": "calculations",
+   "prompt": "O probă de 80 g de carbid tehnic conține 64 g CaC₂. Puritatea carbidului este:",
+   "choices": [
+    "64 %",
+    "90 %",
+    "80 %",
+    "20 %"
+   ],
+   "correct": 2,
+   "explanation": "p = m_pur/m_impur · 100 = 64/80 · 100 = 80 %."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-k04",
+   "type": "numeric",
+   "chapter": "calculations",
+   "prompt": "Calculați masa de CO₂, în grame, rezultată la arderea completă a 2 mol de metan.",
+   "answer": 88,
+   "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O: 2 mol CH₄ → 2 mol CO₂ → 2 · 44 = 88 g."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-k05",
+   "type": "numeric",
+   "chapter": "calculations",
+   "prompt": "Dintr-o reacție s-ar obține teoretic 120 g de produs; practic s-au obținut 90 g. Calculați randamentul, în procente.",
+   "answer": 75,
+   "explanation": "η = m_practic/m_teoretic · 100 = 90/120 · 100 = 75 %."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-k06",
+   "type": "numeric",
+   "chapter": "calculations",
+   "prompt": "O alchenă are masa molară 56 g/mol. Determinați numărul atomilor de carbon din moleculă.",
+   "answer": 4,
+   "explanation": "CₙH₂ₙ: 14n = 56 ⇒ n = 4 (C₄H₈, butena)."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-c-k07",
+   "type": "numeric",
+   "chapter": "calculations",
+   "prompt": "Calculați numărul de moli din 5,6 L de etenă (c.n.).",
+   "answer": 0.25,
+   "explanation": "n = V/22,4 = 5,6/22,4 = 0,25 mol."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-c-k08",
+   "type": "order",
+   "chapter": "calculations",
+   "prompt": "Ordonează etapele rezolvării unei probleme de stoechiometrie.",
+   "sequence": [
+    "Scrie și egalează ecuația reacției",
+    "Transformă datele în moli",
+    "Folosește raportul molar din ecuație",
+    "Transformă rezultatul în masă/volum și aplică randamentul sau puritatea"
+   ],
+   "explanation": "Moli → raport molar → masă sau volum; randamentul se aplică la final, puritatea la început."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-c-k09",
+   "type": "multi",
+   "chapter": "calculations",
+   "prompt": "Alegeți afirmațiile adevărate despre calculele chimice.",
+   "choices": [
+    "Masa molară se exprimă în g/mol",
+    "Puritatea se aplică substanței impure",
+    "Un mol conține 6,022·10²³ particule",
+    "Randamentul poate depăși 100 %",
+    "Masa practică este mai mică sau egală cu masa teoretică",
+    "1 mol de gaz ocupă 22,4 L în condiții normale"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "explanation": "Randamentul nu poate depăși 100 %."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 2,
+   "time": 180,
+   "points": 10,
+   "id": "ro-bac-c-k10",
+   "type": "match",
+   "chapter": "calculations",
+   "prompt": "Asociază fiecare substanță cu masa ei molară.",
+   "pairs": [
+    [
+     "CH₄",
+     "16 g/mol"
+    ],
+    [
+     "C₂H₂",
+     "26 g/mol"
+    ],
+    [
+     "C₂H₅OH",
+     "46 g/mol"
+    ],
+    [
+     "CH₃COOH",
+     "60 g/mol"
+    ],
+    [
+     "C₆H₁₂O₆",
+     "180 g/mol"
+    ]
+   ],
+   "explanation": "Masa molară este suma maselor atomice din formulă."
+  }
+ ],
+ "version": "5fab4cacb79c1478b086991fa7291208d2a7c6f443624d4c83496719e5116f33"
+}
