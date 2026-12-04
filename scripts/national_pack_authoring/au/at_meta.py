@@ -130,3 +130,25 @@ def gpb_sek_meta(grade,focus):
      sourceTitle=GPB_SEK_LP_TITLE+SEK_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
       '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_SEK_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
      labels=gpb_sek_labels(grade))
+
+# AHS-Oberstufe Geschichte und Sozialkunde/Politische Bildung, Lehrplan 2016 (BGBl. II Nr. 219/2016, semestriert ab 6. Klasse, aufsteigend ab 2017/18).
+# Der neue AHS-Oberstufenlehrplan (BGBl. II Nr. 323/2026) tritt erst ab 1. 9. 2027 aufsteigend in Kraft.
+GPB_OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), '
+ 'Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, ')
+GPB_OS_BOOKS={
+ '9':('Zeitbilder 5, Geschichte und Sozialkunde/Politische Bildung (Josef Scheipl, Alois Scheucher, Ulrike Ebenhoch; öbv, Wien 2024), Schulbuchnummer 160217, '
+      'approbiert mit Bescheid vom 19. September 2012 (GZ BMUKK-5.018/0096-B/8/2011), aktualisierte Fassung nach Lehrplan 2017 mit Bescheid des BMBWF '
+      'vom 6. Oktober 2023 (GZ 2023-0.450.770) für die 5. Klasse der AHS-Oberstufe'),
+}
+
+def gpb_os_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte und Sozialkunde/Politische Bildung · '+OS_KLASSE[grade]+'. Klasse AHS-Oberstufe ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def gpb_os_meta(grade,focus):
+    return dict(subject='history',country='AT',lang='de',stage='medium',grade=grade,source=OS_LP,
+     sourceTitle=GPB_OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_OS_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gpb_os_labels(grade))

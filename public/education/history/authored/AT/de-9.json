@@ -1,0 +1,1304 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "9",
+ "version": "1943691753741b508a72b8720dbd6b513c53b6e58ae7eef82279bfd833cfc8d2",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016 und Nr. 264/2020), Pflichtgegenstand Geschichte und Sozialkunde/Politische Bildung, 5. Klasse (9. Schulstufe): Themenbereiche Von der griechisch-römischen Antike bis zum Ende des Mittelalters: politische Organisation, Gesellschaft, Wirtschaft und Kultur des mediterranen Raumes; Ausbreitung von Kultur, Religion und Herrschaft; Expansion und Migration; politische und rechtliche Strukturen und Geschlechterverhältnisse; Kompetenzen Quellen und Darstellungen, Geschichtskarten, Perspektivität, Belegbarkeit. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 5, Geschichte und Sozialkunde/Politische Bildung (Josef Scheipl, Alois Scheucher, Ulrike Ebenhoch; öbv, Wien 2024), Schulbuchnummer 160217, approbiert mit Bescheid vom 19. September 2012 (GZ BMUKK-5.018/0096-B/8/2011), aktualisierte Fassung nach Lehrplan 2017 mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2023-0.450.770) für die 5. Klasse der AHS-Oberstufe; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Sozialkunde/Politische Bildung · 5. Klasse AHS-Oberstufe (9. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Kompetenztraining: Wie wir Geschichte verstehen können",
+   "keys": [
+    "eu-year-at-medium-9-l01",
+    "eu-year-at-medium-9-l02"
+   ]
+  },
+  {
+   "title": "Die antike Welt – Griechenland und Rom",
+   "keys": [
+    "eu-year-at-medium-9-l03",
+    "eu-year-at-medium-9-l04",
+    "eu-year-at-medium-9-l05",
+    "eu-year-at-medium-9-l06",
+    "eu-year-at-medium-9-l07",
+    "eu-year-at-medium-9-l08",
+    "eu-year-at-medium-9-l09",
+    "eu-year-at-medium-9-l10",
+    "eu-year-at-medium-9-l11",
+    "eu-year-at-medium-9-l12",
+    "eu-year-at-medium-9-l13",
+    "eu-year-at-medium-9-l14",
+    "eu-year-at-medium-9-l15",
+    "eu-year-at-medium-9-l16",
+    "eu-year-at-medium-9-l17",
+    "eu-year-at-medium-9-l18"
+   ]
+  },
+  {
+   "title": "Das Mittelalter – eine 1000-jährige Epoche",
+   "keys": [
+    "eu-year-at-medium-9-l19",
+    "eu-year-at-medium-9-l20",
+    "eu-year-at-medium-9-l21",
+    "eu-year-at-medium-9-l22",
+    "eu-year-at-medium-9-l23",
+    "eu-year-at-medium-9-l24",
+    "eu-year-at-medium-9-l25",
+    "eu-year-at-medium-9-l26",
+    "eu-year-at-medium-9-l27",
+    "eu-year-at-medium-9-l28",
+    "eu-year-at-medium-9-l29",
+    "eu-year-at-medium-9-l30",
+    "eu-year-at-medium-9-l31",
+    "eu-year-at-medium-9-l32"
+   ]
+  },
+  {
+   "title": "Längsschnitte: Stadt und Recht",
+   "keys": [
+    "eu-year-at-medium-9-l33",
+    "eu-year-at-medium-9-l34"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-9-l01": {
+   "de": {
+    "title": "Vergangenheit und Geschichte, Quelle und Darstellung",
+    "theory": "Die Vergangenheit ist alles, was früher geschehen ist; sie ist abgeschlossen und nicht mehr direkt zugänglich. Geschichte ist das, was Menschen später über die Vergangenheit erzählen – eine Rekonstruktion auf Grundlage von Quellen. Quellen sind Zeugnisse aus der untersuchten Zeit: Texte, Bilder, Gegenstände, Bauwerke oder mündliche Überlieferungen. Darstellungen sind spätere Deutungen, etwa Schulbücher, Fachbücher, Dokumentationen oder Spielfilme. Ob etwas Quelle oder Darstellung ist, hängt auch von der Fragestellung ab: Ein Schulbuch von 1950 ist eine Darstellung der Antike, aber eine Quelle für das Geschichtsbild der 1950er-Jahre.",
+    "sample": "Eine römische Münze mit dem Kopf des Augustus ist eine Quelle; ein Fernsehfilm über Augustus aus dem Jahr 2020 ist eine Darstellung (eigenes Beispiel).",
+    "worked": "Die Münze stammt aus der Zeit selbst und zeigt, wie sich der Kaiser darstellen ließ. Der Film deutet die Vergangenheit aus heutiger Sicht, wählt aus und erfindet Dialoge. Beide sind nützlich, aber man muss sie verschieden befragen: die Quelle nach ihrer Absicht, die Darstellung nach ihren Belegen.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Vergangenheit und Geschichte.",
+     "Nennen Sie vier Arten von Quellen.",
+     "Was unterscheidet eine Quelle von einer Darstellung?",
+     "Warum kann ein altes Schulbuch zugleich Darstellung und Quelle sein?",
+     "Ordnen Sie zu: Tagebuch eines Soldaten 1916, Historienroman 2010, Burgruine, Geschichtsdokumentation."
+    ],
+    "test": [
+     "Wie nennt man ein Zeugnis aus der untersuchten Zeit?",
+     "Wie nennt man eine spätere Deutung der Vergangenheit?",
+     "Ist ein Spielfilm über die Antike eine Quelle oder eine Darstellung der Antike?",
+     "Was hängt davon ab, ob etwas Quelle oder Darstellung ist?",
+     "Ist die Vergangenheit direkt zugänglich?"
+    ],
+    "steps": [
+     "Klären Sie die Begriffe Vergangenheit und Geschichte.",
+     "Unterscheiden Sie Quelle und Darstellung an Beispielen.",
+     "Prüfen Sie, aus welcher Zeit ein Material stammt.",
+     "Beziehen Sie die Fragestellung in die Zuordnung ein.",
+     "Achtung: Geschichte ist nicht „die Vergangenheit selbst“, sondern immer eine begründete Erzählung über sie."
+    ],
+    "answers": [
+     "Quelle.",
+     "Darstellung.",
+     "Eine Darstellung.",
+     "Von der Fragestellung.",
+     "Nein, nur über Quellen und Darstellungen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l02": {
+   "de": {
+    "title": "Quellenkritik: Perspektive, Absicht und Belegbarkeit",
+    "theory": "Quellen geben nie ein neutrales Abbild der Vergangenheit. Wer eine Quelle verfasst hat, hatte eine bestimmte Perspektive (Stand, Geschlecht, Herkunft) und oft eine Absicht (informieren, rechtfertigen, verherrlichen). Bei der Quellenkritik fragt man: Wer hat wann, wo, für wen und warum diese Quelle geschaffen? Ist der Verfasser Augenzeuge oder berichtet er vom Hörensagen? Aussagen über die Vergangenheit gelten als belegbar, wenn sie sich auf überprüfbare Quellen stützen. Viele Gruppen – Sklaven, Frauen, einfache Bauern – haben kaum schriftliche Quellen hinterlassen.",
+    "sample": "Ein römischer Feldherr schreibt einen Bericht über seinen Krieg und betont, die Gegner hätten zuerst angegriffen (eigenes Beispiel nach dem Muster antiker Kriegsberichte).",
+    "worked": "Der Feldherr hat ein Interesse daran, sich als Verteidiger darzustellen, denn er braucht Rückhalt in Rom. Eine kritische Leserin sucht deshalb weitere Quellen, etwa archäologische Funde oder Berichte der Gegenseite, sofern vorhanden. Erst durch den Vergleich wird eine Aussage belastbar.",
+    "exercises": [
+     "Welche Fragen stellt man bei der Quellenkritik?",
+     "Was versteht man unter der Perspektive einer Quelle?",
+     "Warum ist der Bericht des Feldherrn mit Vorsicht zu lesen?",
+     "Welche Gruppen sind in schriftlichen Quellen unterrepräsentiert und warum?",
+     "Was macht eine historische Aussage belegbar?"
+    ],
+    "test": [
+     "Nennen Sie eine typische Absicht eines Quellenverfassers.",
+     "Was prüft man mit der Frage „Augenzeuge oder Hörensagen“?",
+     "Wie nennt man die Standortgebundenheit einer Quelle?",
+     "Welche nicht-schriftlichen Quellen können einen Kriegsbericht ergänzen?",
+     "Wann gilt eine Aussage als belegbar?"
+    ],
+    "steps": [
+     "Bestimmen Sie Verfasser, Zeit und Adressaten.",
+     "Erschließen Sie Perspektive und Absicht.",
+     "Vergleichen Sie mit weiteren Quellen.",
+     "Formulieren Sie eine begründete Aussage mit Beleg.",
+     "Achtung: Eine einseitige Quelle ist nicht wertlos – sie verrät viel über die Sichtweise und Interessen ihres Verfassers."
+    ],
+    "answers": [
+     "Rechtfertigen (oder verherrlichen, informieren).",
+     "Die Nähe des Verfassers zum Geschehen.",
+     "Perspektive (Perspektivität).",
+     "Archäologische Funde.",
+     "Wenn sie sich auf überprüfbare Quellen stützt."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l03": {
+   "de": {
+    "title": "Die Mittelmeerwelt – Wiege der Antike",
+    "theory": "Das Mittelmeer verband Europa, Asien und Afrika. Gebirge und Inseln teilten Griechenland in kleine Landschaften, das Meer erleichterte dagegen Handel und Austausch. Die Phönizier aus dem heutigen Libanon gründeten Handelsstädte wie Karthago und verbreiteten eine Buchstabenschrift, die die Griechen übernahmen und um Vokale ergänzten. Zwischen etwa 750 und 550 v. Chr. gründeten griechische Städte Kolonien an den Küsten des Mittelmeers und des Schwarzen Meeres, etwa Massalia (Marseille) oder Neapolis (Neapel). Der Begriff „Antike“ umfasst die griechisch-römische Geschichte bis etwa 500 n. Chr.",
+    "sample": "Ein griechischer Händler aus Korinth tauscht um 600 v. Chr. Olivenöl und bemalte Keramik in einer Kolonie in Süditalien gegen Getreide (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die Bedeutung der Seewege: Griechenland hatte wenig fruchtbares Land, aber Öl, Wein und Handwerksprodukte. Kolonien sicherten Getreide und Rohstoffe und verbreiteten griechische Sprache und Kultur. Der Raum prägte also die wirtschaftliche und politische Entwicklung.",
+    "exercises": [
+     "Warum war das Mittelmeer für die antiken Kulturen so wichtig?",
+     "Wie beeinflusste die Landschaft Griechenlands seine Entwicklung?",
+     "Welche Leistung verdanken die Griechen den Phöniziern?",
+     "Warum gründeten griechische Städte Kolonien?",
+     "Welchen Zeitraum umfasst der Begriff Antike?"
+    ],
+    "test": [
+     "Welches Volk verbreitete eine frühe Buchstabenschrift?",
+     "Welche bekannte Stadt gründeten die Phönizier in Nordafrika?",
+     "In welchem Zeitraum fand die griechische Kolonisation statt?",
+     "Wie hieß Marseille in der Antike?",
+     "Was ergänzten die Griechen am phönizischen Alphabet?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Naturraum.",
+     "Erklären Sie die Bedeutung von Handel und Seewegen.",
+     "Ordnen Sie die Kolonisation zeitlich ein.",
+     "Verbinden Sie Raum und kulturelle Entwicklung.",
+     "Achtung: „Antike“ ist eine spätere Epochenbezeichnung – die Menschen damals nannten ihre Zeit nicht so."
+    ],
+    "answers": [
+     "Die Phönizier.",
+     "Karthago.",
+     "Etwa 750 bis 550 v. Chr.",
+     "Massalia.",
+     "Die Vokale."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l04": {
+   "de": {
+    "title": "Die griechische Polis: Sparta und Athen",
+    "theory": "Griechenland war nie ein einheitlicher Staat, sondern bestand aus Hunderten selbstständigen Stadtstaaten (Poleis). Eine Polis umfasste eine Stadt mit Burgberg (Akropolis), Marktplatz (Agora) und Umland. Gemeinsam waren Sprache, Götter und Feste wie die Olympischen Spiele. Sparta war ein Militärstaat: Eine kleine Schicht von Vollbürgern beherrschte die unfreien Heloten; Buben wurden ab sieben Jahren militärisch erzogen. Athen entwickelte dagegen Handel, Seefahrt und schrittweise eine Beteiligung vieler Bürger an der Politik.",
+    "sample": "Ein spartanischer Bürger darf keinen Handel treiben und isst täglich in einer Gemeinschaftsmahlzeit mit anderen Kriegern; ein Athener Bürger verkauft Keramik auf der Agora und diskutiert dort über Politik (eigene Gegenüberstellung).",
+    "worked": "Die Gegenüberstellung zeigt zwei Modelle derselben Kultur: Sparta setzte auf Disziplin und Kontrolle, um die Heloten niederzuhalten; Athen auf Handel und Teilhabe. Beide beruhten aber auf der Arbeit Unfreier und schlossen Frauen von der Politik aus.",
+    "exercises": [
+     "Was ist eine Polis, und welche Bestandteile hatte sie?",
+     "Was verband die Griechen trotz politischer Zersplitterung?",
+     "Beschreiben Sie die Gesellschaft Spartas.",
+     "Wie unterschied sich Athen von Sparta?",
+     "Was hatten Sparta und Athen trotz aller Unterschiede gemeinsam?"
+    ],
+    "test": [
+     "Wie nennt man den griechischen Stadtstaat?",
+     "Wie hieß der Marktplatz einer Polis?",
+     "Wie hießen die Unfreien in Sparta?",
+     "Ab welchem Alter wurden spartanische Buben militärisch erzogen?",
+     "Wie nennt man den Burgberg einer Polis?"
+    ],
+    "steps": [
+     "Definieren Sie den Begriff Polis.",
+     "Beschreiben Sie Gemeinsamkeiten der Griechen.",
+     "Vergleichen Sie Sparta und Athen nach Kriterien.",
+     "Beurteilen Sie, wer in beiden Poleis ausgeschlossen war.",
+     "Achtung: „Griechenland“ meinte in der Antike eine Kulturgemeinschaft, keinen Staat mit gemeinsamer Regierung."
+    ],
+    "answers": [
+     "Polis (Mehrzahl Poleis).",
+     "Agora.",
+     "Heloten.",
+     "Ab sieben Jahren.",
+     "Akropolis."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l05": {
+   "de": {
+    "title": "Die Entwicklung der attischen Demokratie",
+    "theory": "In Athen herrschte zunächst der Adel. Schuldknechtschaft und Konflikte führten zu Reformen: Solon (594 v. Chr.) hob die Schuldsklaverei auf und teilte die Bürger nach Vermögen in Klassen. Kleisthenes (508/507 v. Chr.) ordnete die Bürgerschaft neu in Phylen und schuf den Rat der 500. Unter Perikles, Mitte des 5. Jahrhunderts v. Chr., erreichte die Demokratie ihre Blüte: Die Volksversammlung entschied über Krieg, Frieden und Gesetze; viele Ämter wurden gelost; Diäten ermöglichten auch Ärmeren die Teilnahme. Mit dem Scherbengericht (Ostrakismos) konnte ein Politiker für zehn Jahre verbannt werden.",
+    "sample": "Bei einem Scherbengericht ritzen Athener Bürger den Namen eines Politikers, den sie für gefährlich halten, in Tonscherben; erreicht ein Name die nötige Mehrheit, muss der Mann für zehn Jahre die Stadt verlassen (vereinfachte Darstellung).",
+    "worked": "Der Ostrakismos sollte verhindern, dass ein Einzelner zu mächtig wird und eine Tyrannis errichtet. Er zeigt das Misstrauen der Athener gegen Machtkonzentration. Zugleich konnte er missbraucht werden, um politische Gegner loszuwerden.",
+    "exercises": [
+     "Welche Probleme führten zu den Reformen Solons?",
+     "Was veränderte Kleisthenes?",
+     "Welche Befugnisse hatte die Volksversammlung?",
+     "Warum wurden Ämter gelost und Diäten bezahlt?",
+     "Welchem Zweck diente das Scherbengericht, und wo lag seine Gefahr?"
+    ],
+    "test": [
+     "Wann führte Solon seine Reformen durch?",
+     "Welchen Rat schuf Kleisthenes?",
+     "Unter welchem Politiker erreichte die Demokratie ihre Blüte?",
+     "Für wie viele Jahre wurde man beim Scherbengericht verbannt?",
+     "Was hob Solon auf?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Ausgangslage unter Adelsherrschaft.",
+     "Ordnen Sie die Reformen Solons und des Kleisthenes zeitlich ein.",
+     "Erklären Sie die Institutionen unter Perikles.",
+     "Beurteilen Sie Schutzmechanismen gegen Machtmissbrauch.",
+     "Achtung: „Demokratie“ heißt „Herrschaft des Volkes“ – das „Volk“ waren in Athen aber nur die erwachsenen männlichen Bürger."
+    ],
+    "answers": [
+     "594 v. Chr.",
+     "Den Rat der 500.",
+     "Perikles.",
+     "Für zehn Jahre.",
+     "Die Schuldsklaverei."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l06": {
+   "de": {
+    "title": "Kompetenztraining: Attische Demokratie und Demokratie in Österreich heute",
+    "theory": "Die attische Demokratie war eine direkte Demokratie: Die Bürger stimmten selbst in der Volksversammlung ab. Österreich ist eine repräsentative Demokratie: Die Bürgerinnen und Bürger wählen Abgeordnete in den Nationalrat, die Gesetze beschließen; dazu kommen direktdemokratische Instrumente wie Volksbegehren und Volksabstimmung. In Athen waren Frauen, Metöken (ansässige Fremde) und Sklaven ausgeschlossen; in Österreich haben alle Staatsbürgerinnen und Staatsbürger ab 16 Jahren das Wahlrecht. Gewaltenteilung, Grundrechte und Minderheitenschutz kannte Athen nicht im heutigen Sinn.",
+    "sample": "Ein Vergleichsraster hat die Spalten „Athen um 430 v. Chr.“ und „Österreich heute“ und die Zeilen „Wer darf mitentscheiden?“, „Wie wird entschieden?“, „Wer ist ausgeschlossen?“ (eigenes Beispiel).",
+    "worked": "Ein Raster mit gleichen Kriterien verhindert, dass man nur Unterschiede oder nur Gemeinsamkeiten sieht. Es zeigt, dass Athen eine sehr intensive Beteiligung, aber einen engen Kreis von Berechtigten hatte. Heute ist der Kreis viel weiter, die direkte Beteiligung geringer.",
+    "exercises": [
+     "Unterscheiden Sie direkte und repräsentative Demokratie.",
+     "Welche direktdemokratischen Instrumente gibt es in Österreich?",
+     "Wer war in Athen von der Politik ausgeschlossen?",
+     "Welche Prinzipien heutiger Demokratien fehlten in Athen?",
+     "Erstellen Sie ein Vergleichsraster mit mindestens vier Kriterien."
+    ],
+    "test": [
+     "Welche Form der Demokratie herrschte in Athen?",
+     "Welche Form der Demokratie hat Österreich?",
+     "Wie nannte man ansässige Fremde in Athen?",
+     "Ab welchem Alter haben österreichische Staatsbürgerinnen und Staatsbürger heute das Wahlrecht?",
+     "Nennen Sie ein direktdemokratisches Instrument in Österreich."
+    ],
+    "steps": [
+     "Legen Sie gleiche Vergleichskriterien fest.",
+     "Tragen Sie die Merkmale für Athen ein.",
+     "Tragen Sie die Merkmale für Österreich ein.",
+     "Ziehen Sie ein begründetes Fazit.",
+     "Achtung: Ein Vergleich über 2.400 Jahre muss die unterschiedlichen Rahmenbedingungen beachten – Athen war ein Stadtstaat, kein Flächenstaat mit Millionen Menschen."
+    ],
+    "answers": [
+     "Eine direkte Demokratie.",
+     "Eine repräsentative Demokratie.",
+     "Metöken.",
+     "Ab 16 Jahren.",
+     "Volksbegehren (oder Volksabstimmung, Volksbefragung)."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l07": {
+   "de": {
+    "title": "Gesellschaft und Recht in der attischen Polis",
+    "theory": "Die athenische Gesellschaft war in Bürger, Metöken und Sklaven gegliedert. Grundeinheit war der Oikos, der Haushalt mit Familie, Sklaven und Besitz, geleitet vom Hausherrn. Bürgerinnen hatten keine politischen Rechte, durften nicht ohne Vormund Geschäfte abschließen und lebten vorwiegend im Haus; nur bei religiösen Festen traten sie öffentlich auf. Metöken trieben Handel und Handwerk, zahlten Steuern und dienten im Heer, besaßen aber kein Bürgerrecht. Sklaven arbeiteten in Haushalten, Werkstätten und in den Silberminen von Laureion. Recht wurde vor großen Geschworenengerichten gesprochen, deren Mitglieder ausgelost wurden.",
+    "sample": "Eine Metökenfamilie lebt seit drei Generationen in Athen und betreibt eine Waffenwerkstatt, darf aber weder Land besitzen noch in der Volksversammlung abstimmen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass Zugehörigkeit nicht vom Wohnort, sondern von der Abstammung abhing. Seit Perikles musste ein Bürger athenische Eltern auf beiden Seiten haben. Ähnliche Fragen der Staatsbürgerschaft werden auch heute diskutiert.",
+    "exercises": [
+     "Welche Gruppen bildeten die athenische Gesellschaft?",
+     "Was war der Oikos?",
+     "Beschreiben Sie die rechtliche Stellung von Bürgerinnen.",
+     "Welche Pflichten und Rechte hatten Metöken?",
+     "Wie wurde in Athen Recht gesprochen?"
+    ],
+    "test": [
+     "Wie hieß der griechische Haushalt?",
+     "Wo arbeiteten viele Sklaven unter besonders harten Bedingungen?",
+     "Durften Bürgerinnen in der Volksversammlung abstimmen?",
+     "Wie wurden die Geschworenen ausgewählt?",
+     "Was brauchte man seit Perikles für das Bürgerrecht?"
+    ],
+    "steps": [
+     "Gliedern Sie die Gesellschaft nach Rechten.",
+     "Beschreiben Sie den Oikos und die Rolle der Frauen.",
+     "Erklären Sie die Stellung der Metöken und Sklaven.",
+     "Vergleichen Sie Zugehörigkeitsregeln damals und heute.",
+     "Achtung: Wir kennen das Leben athenischer Frauen fast nur aus Texten von Männern – die Quellenlage ist einseitig."
+    ],
+    "answers": [
+     "Oikos.",
+     "In den Silberminen von Laureion.",
+     "Nein.",
+     "Durch das Los.",
+     "Athenische Eltern auf beiden Seiten."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l08": {
+   "de": {
+    "title": "Alexander und der Hellenismus – antike Globalisierung",
+    "theory": "Der makedonische König Alexander (336–323 v. Chr.) eroberte das Perserreich und zog bis nach Ägypten und Indien. Er gründete zahlreiche Städte, darunter Alexandria in Ägypten, das mit seiner Bibliothek und dem Museion zu einem Zentrum der Wissenschaft wurde. Nach seinem Tod in Babylon teilten seine Feldherren das Reich in Nachfolgestaaten. In der Epoche des Hellenismus verbreiteten sich griechische Sprache (Koine), Kunst und Lebensweise im östlichen Mittelmeerraum und im Orient; zugleich vermischten sie sich mit orientalischen Traditionen.",
+    "sample": "Auf einer Geschichtskarte ist Alexanders Feldzug mit roten Pfeilen von Makedonien über Kleinasien, Ägypten und Persien bis zum Indus eingezeichnet; die Legende nennt Schlachtorte und Stadtgründungen (Beschreibung eines Kartentyps).",
+    "worked": "Eine Geschichtskarte ist eine Darstellung, keine Quelle: Sie wurde heute gezeichnet und wählt aus. Pfeile vermitteln Bewegung und Erfolg, verschweigen aber Opfer und Widerstand. Beim Lesen prüft man Titel, Zeitraum, Legende und Maßstab und fragt, was die Karte nicht zeigt.",
+    "exercises": [
+     "Welche Gebiete eroberte Alexander?",
+     "Warum wurde Alexandria bedeutend?",
+     "Was geschah mit dem Reich nach Alexanders Tod?",
+     "Was versteht man unter Hellenismus?",
+     "Worauf achten Sie beim Lesen einer Geschichtskarte?"
+    ],
+    "test": [
+     "Von wann bis wann regierte Alexander?",
+     "Wo starb Alexander?",
+     "Wie heißt die gemeinsame griechische Sprache des Hellenismus?",
+     "Welche berühmte Einrichtung besaß Alexandria?",
+     "Welches Großreich eroberte Alexander?"
+    ],
+    "steps": [
+     "Prüfen Sie Titel, Zeitraum und Legende der Karte.",
+     "Beschreiben Sie den dargestellten Verlauf.",
+     "Erklären Sie die Folgen der Eroberungen.",
+     "Fragen Sie, was die Karte auslässt.",
+     "Achtung: Der Beiname „der Große“ ist eine Wertung späterer Zeiten – für die Eroberten war Alexander ein Angreifer."
+    ],
+    "answers": [
+     "336–323 v. Chr.",
+     "In Babylon.",
+     "Koine.",
+     "Die Bibliothek (und das Museion).",
+     "Das Perserreich."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l09": {
+   "de": {
+    "title": "Götter, Spiele, Philosophie und Kunst der Griechen",
+    "theory": "Die Griechen verehrten viele Götter, die menschliche Gestalt und Eigenschaften hatten, etwa Zeus, Athene oder Apollon. Zu Ehren des Zeus fanden in Olympia ab 776 v. Chr. (traditionelles Datum) alle vier Jahre Wettkämpfe statt, während derer Waffenruhe herrschte. Philosophen suchten nach vernünftigen Erklärungen der Welt: Sokrates fragte nach dem guten Leben, Platon entwarf einen Idealstaat, Aristoteles ordnete das Wissen seiner Zeit. Hippokrates gilt als Begründer einer beobachtenden Medizin. Im Theater entstanden Tragödie und Komödie; Tempel wie der Parthenon prägten die Baukunst bis heute.",
+    "sample": "Ein Arzt legt heute bei seinem Berufsantritt ein Gelöbnis ab, das sich auf den sogenannten hippokratischen Eid beruft, nicht zu schaden und die Schweigepflicht zu achten (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, wie antike Ideen weiterwirken. Mit der Philosophie begann der Versuch, Natur und Gesellschaft ohne Mythos zu erklären. Mythos und Vernunft bestanden aber lange nebeneinander – auch Philosophen opferten den Göttern.",
+    "exercises": [
+     "Beschreiben Sie die Götterwelt der Griechen.",
+     "Was war das Besondere an den Spielen von Olympia?",
+     "Welche Fragen stellten Sokrates, Platon und Aristoteles?",
+     "Warum gilt Hippokrates als wichtig für die Medizin?",
+     "Nennen Sie drei antike Kulturleistungen, die bis heute wirken."
+    ],
+    "test": [
+     "Zu Ehren welches Gottes fanden die Spiele in Olympia statt?",
+     "Welches traditionelle Datum gilt für die ersten Spiele?",
+     "Welcher Philosoph entwarf einen Idealstaat?",
+     "Welcher Tempel steht auf der Akropolis von Athen?",
+     "Welche zwei Gattungen entstanden im griechischen Theater?"
+    ],
+    "steps": [
+     "Beschreiben Sie Religion und Feste.",
+     "Stellen Sie Philosophen und ihre Fragen vor.",
+     "Nennen Sie Leistungen in Medizin, Theater und Kunst.",
+     "Zeigen Sie das Weiterwirken bis heute.",
+     "Achtung: Die antiken Olympischen Spiele waren ein religiöses Fest nur für freie griechische Männer – nicht mit heutigen Spielen gleichzusetzen."
+    ],
+    "answers": [
+     "Zeus.",
+     "776 v. Chr.",
+     "Platon.",
+     "Der Parthenon.",
+     "Tragödie und Komödie."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l10": {
+   "de": {
+    "title": "Die römische Republik",
+    "theory": "Der Sage nach wurde Rom 753 v. Chr. gegründet. Um 509 v. Chr. vertrieben die Römer ihren letzten König und errichteten eine Republik („öffentliche Sache“). An der Spitze standen zwei Konsuln, die jeweils für ein Jahr gewählt wurden und einander kontrollierten. Der Senat aus ehemaligen Amtsträgern beriet und hatte großen Einfluss. In den Ständekämpfen erkämpften die Plebejer gegen die Patrizier Rechte: Volkstribunen konnten Beschlüsse durch ihr Veto stoppen, und um 450 v. Chr. wurde das Zwölftafelgesetz als erstes schriftliches Recht öffentlich aufgestellt. In Notlagen konnte ein Diktator für höchstens sechs Monate ernannt werden.",
+    "sample": "Ein Konsul will ein Gesetz durchsetzen, sein Amtskollege legt Einspruch ein, und ein Volkstribun ruft „Veto!“ – das Vorhaben ist gestoppt (vereinfachte Darstellung).",
+    "worked": "Das Beispiel zeigt die Grundprinzipien der Republik: Annuität (ein Jahr Amtszeit), Kollegialität (mindestens zwei Amtsträger) und gegenseitige Kontrolle. So sollte nie wieder ein Einzelner wie ein König herrschen. Ähnliche Ideen der Machtbegrenzung finden sich in modernen Verfassungen.",
+    "exercises": [
+     "Wie entstand die römische Republik?",
+     "Erklären Sie die Prinzipien Annuität und Kollegialität.",
+     "Welche Rolle spielte der Senat?",
+     "Was erreichten die Plebejer in den Ständekämpfen?",
+     "Welche Bedeutung hatte das Zwölftafelgesetz?"
+    ],
+    "test": [
+     "Welches Gründungsjahr Roms überliefert die Sage?",
+     "Wie viele Konsuln standen an der Spitze der Republik?",
+     "Wie lange durfte ein Diktator höchstens amtieren?",
+     "Welches Amt konnte durch Veto Beschlüsse stoppen?",
+     "Wann entstand das Zwölftafelgesetz?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Übergang vom Königtum zur Republik.",
+     "Erklären Sie Ämter und Senat.",
+     "Erläutern Sie die Ständekämpfe.",
+     "Verbinden Sie die Prinzipien mit heutigen Verfassungen.",
+     "Achtung: Die römische Republik war keine Demokratie – reiche Familien und der Senat hatten das politische Übergewicht."
+    ],
+    "answers": [
+     "753 v. Chr.",
+     "Zwei.",
+     "Sechs Monate.",
+     "Der Volkstribun.",
+     "Um 450 v. Chr."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l11": {
+   "de": {
+    "title": "Rom – vom Dorf zum Weltreich",
+    "theory": "Bis 272 v. Chr. unterwarf Rom ganz Italien und band die Besiegten durch Bündnisse und Bürgerrecht an sich. In den drei Punischen Kriegen (264–146 v. Chr.) kämpfte Rom gegen Karthago um die Vorherrschaft im westlichen Mittelmeer; der karthagische Feldherr Hannibal zog 218 v. Chr. mit Elefanten über die Alpen. 146 v. Chr. wurde Karthago zerstört. Eroberte Gebiete wurden als Provinzen verwaltet und mussten Abgaben zahlen. Kriegsbeute und Sklaven strömten nach Rom; reiche Familien legten große Landgüter an, viele Kleinbauern verarmten.",
+    "sample": "Ein antiker Geschichtsschreiber erklärt Roms Aufstieg mit der Tugend seiner Bürger und der guten Verfassung; ein heutiger Historiker betont zusätzlich Bündnispolitik und wirtschaftliche Interessen (eigene Gegenüberstellung zweier Deutungen).",
+    "worked": "Bei schriftlichen Quellen fragt man, wer schreibt und mit welcher Absicht: Ein antiker Autor, der Rom bewundert, erklärt den Erfolg moralisch. Heutige Darstellungen ziehen mehr Faktoren heran. Der Vergleich zeigt, dass Erklärungen von Perspektive und Fragestellung abhängen.",
+    "exercises": [
+     "Wie brachte Rom Italien unter seine Kontrolle?",
+     "Worum ging es in den Punischen Kriegen?",
+     "Wie wurden eroberte Gebiete verwaltet?",
+     "Welche sozialen Folgen hatte die Expansion in Italien?",
+     "Vergleichen Sie die beiden Deutungen von Roms Aufstieg."
+    ],
+    "test": [
+     "Gegen welche Stadt führte Rom die Punischen Kriege?",
+     "Wann zog Hannibal über die Alpen?",
+     "Wann wurde Karthago zerstört?",
+     "Wie nannte man eroberte und verwaltete Gebiete außerhalb Italiens?",
+     "Welche Gruppe verarmte durch die Expansion?"
+    ],
+    "steps": [
+     "Gliedern Sie die Expansion in Phasen.",
+     "Beschreiben Sie die Punischen Kriege.",
+     "Erklären Sie die Provinzverwaltung und ihre Folgen.",
+     "Vergleichen Sie antike und moderne Deutungen.",
+     "Achtung: Die Bezeichnung „Weltreich“ meint die damals bekannte Mittelmeerwelt – große Teile der Erde blieben Rom unbekannt."
+    ],
+    "answers": [
+     "Gegen Karthago.",
+     "218 v. Chr.",
+     "146 v. Chr.",
+     "Provinzen.",
+     "Die Kleinbauern."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l12": {
+   "de": {
+    "title": "Der Untergang der Republik",
+    "theory": "Die Verarmung der Kleinbauern und der Reichtum weniger führten zu Krisen. Die Brüder Tiberius und Gaius Gracchus wollten ab 133 v. Chr. Land an arme Bürger verteilen und wurden mit ihren Anhängern getötet. Feldherren stützten sich nun auf Berufsheere, deren Soldaten ihnen persönlich ergeben waren. In Bürgerkriegen kämpften Marius und Sulla, später Pompeius und Caesar um die Macht. Caesar eroberte Gallien, überschritt 49 v. Chr. den Rubikon und ließ sich zum Diktator auf Lebenszeit ernennen. Am 15. März 44 v. Chr. wurde er von Senatoren ermordet, die die Republik retten wollten.",
+    "sample": "Ein Legionär dient zwanzig Jahre unter demselben Feldherrn und erwartet bei seiner Entlassung ein Stück Land – vom Feldherrn, nicht vom Senat (eigenes Beispiel).",
+    "worked": "Das Beispiel erklärt, warum Feldherren so mächtig wurden: Die Soldaten waren ihnen und nicht der Republik treu. Die Mörder Caesars konnten die Republik nicht retten, weil ihre Ursachen – soziale Not und Heeresloyalität – bestehen blieben.",
+    "exercises": [
+     "Welche sozialen Probleme belasteten die späte Republik?",
+     "Was wollten die Gracchen erreichen?",
+     "Warum wurden Feldherren durch die Heeresreform so mächtig?",
+     "Wie stieg Caesar zur Alleinherrschaft auf?",
+     "Warum konnte der Mord an Caesar die Republik nicht retten?"
+    ],
+    "test": [
+     "Ab wann versuchten die Gracchen ihre Landreform?",
+     "Welchen Fluss überschritt Caesar 49 v. Chr.?",
+     "An welchem Tag wurde Caesar ermordet?",
+     "Welches Gebiet eroberte Caesar?",
+     "Wem waren die Soldaten der Berufsheere vor allem treu?"
+    ],
+    "steps": [
+     "Nennen Sie die sozialen Ursachen der Krise.",
+     "Beschreiben Sie Reformversuche und ihr Scheitern.",
+     "Erklären Sie die Rolle der Berufsheere.",
+     "Bewerten Sie Caesars Aufstieg und Ende.",
+     "Achtung: Caesar war nie Kaiser – er war Diktator auf Lebenszeit; erst sein Adoptivsohn Augustus begründete das Kaisertum."
+    ],
+    "answers": [
+     "Ab 133 v. Chr.",
+     "Den Rubikon.",
+     "Am 15. März 44 v. Chr.",
+     "Gallien.",
+     "Ihrem Feldherrn."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l13": {
+   "de": {
+    "title": "Prinzipat – Augustus und die Kaiserherrschaft",
+    "theory": "Caesars Adoptivsohn Octavian besiegte 31 v. Chr. bei Actium Marcus Antonius und Kleopatra. 27 v. Chr. gab er dem Senat scheinbar die Macht zurück und erhielt den Ehrennamen Augustus („der Erhabene“). Er nannte sich Princeps („erster Bürger“), behielt aber den Oberbefehl über das Heer, die wichtigsten Provinzen und die Kontrolle über Ämter. Die republikanischen Einrichtungen bestanden äußerlich weiter. Diese Herrschaftsform nennt man Prinzipat. Augustus ließ sich auf Münzen, Statuen und Bauten als Friedensbringer darstellen.",
+    "sample": "Eine Statue zeigt Augustus als jungen Feldherrn mit erhobenem Arm, auf dem Brustpanzer sind Siege und Götter abgebildet, obwohl er bei Errichtung schon älter war (Beschreibung eines Bildtyps).",
+    "worked": "Herrscherbilder sind Propaganda: Augustus ließ sich zeitlos jung, siegreich und göttlich begünstigt zeigen. Wer solche Quellen deutet, fragt nach Auftraggeber, Botschaft und Zielpublikum. Daraus lässt sich die Fragestellung ableiten: Wie sicherte Augustus seine Macht, ohne König zu heißen?",
+    "exercises": [
+     "Wie kam Octavian an die Alleinherrschaft?",
+     "Was bedeuten die Titel Augustus und Princeps?",
+     "Warum spricht man von einer „Fassade“ der Republik?",
+     "Wie nutzte Augustus Bilder und Bauten?",
+     "Formulieren Sie zwei eigene Fragen an das Prinzipat."
+    ],
+    "test": [
+     "Wo besiegte Octavian 31 v. Chr. seine Gegner?",
+     "Wann erhielt Octavian den Namen Augustus?",
+     "Was bedeutet Princeps?",
+     "Wie heißt die von Augustus begründete Herrschaftsform?",
+     "Wen besiegte Octavian bei Actium?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Weg zur Macht.",
+     "Erklären Sie die Machtgrundlagen des Princeps.",
+     "Deuten Sie Herrscherbilder als Propaganda.",
+     "Formulieren Sie eigene historische Fragen.",
+     "Achtung: Augustus nannte sich nicht „Kaiser“ – das Wort leitet sich erst später vom Namen Caesar ab."
+    ],
+    "answers": [
+     "Bei Actium.",
+     "27 v. Chr.",
+     "Erster Bürger.",
+     "Prinzipat.",
+     "Marcus Antonius und Kleopatra."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l14": {
+   "de": {
+    "title": "„Pax Romana“ – Reichsverwaltung, Romanisierung und Noricum",
+    "theory": "In den ersten beiden Jahrhunderten n. Chr. herrschte im Inneren des Reiches weitgehend Frieden (Pax Romana). Ein Straßennetz, eine gemeinsame Währung, Latein als Verwaltungssprache und das römische Recht verbanden die Provinzen. Die Grenzen sicherte der Limes, an der Donau mit Legionslagern wie Carnuntum, Vindobona und Lauriacum. Das keltische Königreich Noricum kam um 15 v. Chr. unter römische Herrschaft und wurde unter Kaiser Claudius Provinz; Städte wie Virunum, Iuvavum (Salzburg) oder Flavia Solva entstanden. Die Übernahme römischer Lebensweise nennt man Romanisierung. Der Frieden beruhte aber auf militärischer Stärke und harter Unterdrückung von Aufständen.",
+    "sample": "Ein keltischer Händler aus Noricum lernt Latein, trägt eine Toga, verehrt neben keltischen Göttern Jupiter und lässt seinem Sohn ein römisches Bürgerrecht verschaffen (eigenes Beispiel).",
+    "worked": "Romanisierung war meist kein Zwang, sondern bot Vorteile wie Handel, Aufstieg und Rechtssicherheit. Einheimische Traditionen verschwanden dabei nicht völlig, sondern verbanden sich mit römischen. Für die Bezeichnung „Pax Romana“ gilt: Sie spiegelt die Sicht der Sieger.",
+    "exercises": [
+     "Was versteht man unter Pax Romana?",
+     "Was verband die Provinzen des Reiches?",
+     "Wie war die Donaugrenze gesichert?",
+     "Beschreiben Sie die Geschichte von Noricum.",
+     "Warum ist „Pax Romana“ eine Bezeichnung aus Sicht der Sieger?"
+    ],
+    "test": [
+     "Wie hieß die befestigte Grenze des Römischen Reiches?",
+     "Wie hieß das Legionslager auf dem Gebiet des heutigen Wien?",
+     "Wann kam Noricum unter römische Herrschaft?",
+     "Wie hieß Salzburg in römischer Zeit?",
+     "Wie nennt man die Übernahme römischer Lebensweise?"
+    ],
+    "steps": [
+     "Erklären Sie den Begriff Pax Romana.",
+     "Nennen Sie verbindende Elemente des Reiches.",
+     "Ordnen Sie Orte im heutigen Österreich ein.",
+     "Hinterfragen Sie die Perspektive des Begriffs.",
+     "Achtung: Die Pax Romana war kein Frieden ohne Gewalt – Aufstände etwa in Judäa oder Britannien wurden blutig niedergeschlagen."
+    ],
+    "answers": [
+     "Limes.",
+     "Vindobona.",
+     "Um 15 v. Chr.",
+     "Iuvavum.",
+     "Romanisierung."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l15": {
+   "de": {
+    "title": "Dominat und Spätantike: Krise, Christentum, Reichsteilung",
+    "theory": "Im 3. Jahrhundert geriet das Reich in eine Krise: Grenzkriege, rasch wechselnde Soldatenkaiser und Geldentwertung. Diokletian (284–305) stabilisierte es durch eine Viererherrschaft (Tetrarchie), eine neue Verwaltung und strenge Steuerpflichten; der Kaiser verlangte nun kultische Verehrung als „Herr“ (Dominus). Christen wurden zeitweise blutig verfolgt. Konstantin gewährte mit der Mailänder Vereinbarung 313 Religionsfreiheit und gründete Konstantinopel. Unter Theodosius wurde das Christentum zur Staatsreligion (380), heidnische Kulte wurden verboten. 395 wurde das Reich endgültig in West und Ost geteilt.",
+    "sample": "Ein Bauer der Spätantike darf sein Land nicht verlassen, weil der Staat feste Steuerleistungen braucht; auch sein Sohn muss Bauer bleiben (vereinfachtes Beispiel für die Bindung an Beruf und Boden).",
+    "worked": "Das Beispiel zeigt, wie der Staat in der Krise seine Einnahmen sichern wollte: Menschen wurden an Beruf und Boden gebunden. Diese Entwicklung gilt als eine Wurzel späterer mittelalterlicher Abhängigkeit.",
+    "exercises": [
+     "Welche Probleme kennzeichneten die Krise des 3. Jahrhunderts?",
+     "Welche Reformen setzte Diokletian?",
+     "Was bedeutet der Begriff Dominat?",
+     "Wie veränderte sich die Stellung des Christentums von Diokletian bis Theodosius?",
+     "Warum wurden Menschen an Beruf und Boden gebunden?"
+    ],
+    "test": [
+     "Wann regierte Diokletian?",
+     "Wie heißt die Viererherrschaft Diokletians?",
+     "Welches Abkommen gewährte 313 Religionsfreiheit?",
+     "Wann wurde das Christentum Staatsreligion?",
+     "Wann wurde das Reich endgültig geteilt?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Krisenmerkmale.",
+     "Erklären Sie Diokletians Reformen.",
+     "Ordnen Sie die Stationen der Christianisierung.",
+     "Erläutern Sie die Reichsteilung.",
+     "Achtung: Konstantin machte das Christentum nicht zur Staatsreligion – er erlaubte und förderte es; Staatsreligion wurde es unter Theodosius."
+    ],
+    "answers": [
+     "284–305.",
+     "Tetrarchie.",
+     "Die Mailänder Vereinbarung.",
+     "380.",
+     "395."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l16": {
+   "de": {
+    "title": "Gesellschaft und Geschlechterrollen in Rom",
+    "theory": "An der Spitze der römischen Familie stand der pater familias, der rechtlich über Frau, Kinder und Sklaven bestimmte (patria potestas). Die Gesellschaft war in Senatoren, Ritter (wohlhabende Geschäftsleute), einfache Bürger, Freigelassene und Sklaven gegliedert. Zwischen reichen Patronen und abhängigen Klienten bestanden Treueverhältnisse. Frauen hatten kein Wahlrecht und keine Ämter, konnten aber als Matronen großen Einfluss im Haus haben, Besitz verwalten und in der Kaiserzeit mehr rechtliche Selbstständigkeit gewinnen. Priesterinnen wie die Vestalinnen hatten eine angesehene Sonderstellung.",
+    "sample": "Eine Grabinschrift lobt eine verstorbene Römerin: Sie habe Wolle gesponnen, das Haus gehütet und ihrem Mann treu gedient (eigenes Beispiel nach einem verbreiteten Inschriftentyp).",
+    "worked": "Die Inschrift zeigt das Ideal einer Frau aus männlicher Sicht, nicht unbedingt die Wirklichkeit. Andere Quellen berichten von Frauen, die Geschäfte führten oder politisch hinter den Kulissen wirkten. Geschlechterrollen waren also Normen, die nicht alle erfüllten.",
+    "exercises": [
+     "Welche Rechte hatte der pater familias?",
+     "Wie war die römische Gesellschaft gegliedert?",
+     "Was verband Patrone und Klienten?",
+     "Welche Möglichkeiten und Grenzen hatten römische Frauen?",
+     "Warum spiegelt die Grabinschrift eher ein Ideal als die Wirklichkeit?"
+    ],
+    "test": [
+     "Wie hieß das Familienoberhaupt in Rom?",
+     "Wie nennt man seine rechtliche Gewalt?",
+     "Wie nannte man wohlhabende Geschäftsleute unterhalb der Senatoren?",
+     "Welche Priesterinnen hatten eine Sonderstellung?",
+     "Hatten römische Frauen das Wahlrecht?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Aufbau der Familie.",
+     "Gliedern Sie die Gesellschaft.",
+     "Erklären Sie Normen für Frauen und Männer.",
+     "Vergleichen Sie Norm und Wirklichkeit anhand von Quellen.",
+     "Achtung: Wer nur Grabinschriften liest, sieht Ideale – für die Wirklichkeit braucht man weitere Quellenarten."
+    ],
+    "answers": [
+     "Pater familias.",
+     "Patria potestas.",
+     "Ritter.",
+     "Die Vestalinnen.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l17": {
+   "de": {
+    "title": "Das kulturelle Erbe der Antike",
+    "theory": "Viele Grundlagen Europas stammen aus der Antike. Das römische Recht wurde unter dem oströmischen Kaiser Justinian (Corpus iuris civilis, 529–534) gesammelt und prägt Gesetzbücher bis heute, auch das österreichische ABGB von 1811. Latein blieb bis in die Neuzeit Sprache der Kirche und der Wissenschaft; viele Fremdwörter haben lateinische oder griechische Wurzeln. Der von Caesar eingeführte julianische Kalender ist die Grundlage unseres Kalenders. Bauformen wie Säulen, Kuppeln und Bögen, Thermen, Amphitheater und Aquädukte wurden immer wieder nachgeahmt, etwa im Parlamentsgebäude in Wien.",
+    "sample": "Das Wort „Demokratie“ kommt aus dem Griechischen, „Republik“ und „Senat“ aus dem Lateinischen; vor dem Wiener Parlament steht eine Statue der Göttin Athene (eigene Zusammenstellung).",
+    "worked": "Das Beispiel zeigt, wie bewusst sich spätere Zeiten auf die Antike beriefen: Das Parlament wurde im 19. Jahrhundert im griechischen Stil errichtet, um an die Wiege der Demokratie zu erinnern. Solche Rückgriffe sind auch Orientierungsangebote, die man hinterfragen kann.",
+    "exercises": [
+     "Wie wirkt das römische Recht bis heute?",
+     "Welche Rolle spielte Latein nach dem Ende der Antike?",
+     "Woher stammt unser Kalender?",
+     "Nennen Sie vier antike Bauformen, die nachgeahmt wurden.",
+     "Warum wurde das Wiener Parlament im griechischen Stil erbaut?"
+    ],
+    "test": [
+     "Unter welchem Kaiser wurde das römische Recht gesammelt?",
+     "Wann trat das ABGB in Kraft?",
+     "Welcher Kalender geht auf Caesar zurück?",
+     "Welche Göttin steht vor dem Wiener Parlament?",
+     "Aus welcher Sprache stammt das Wort Demokratie?"
+    ],
+    "steps": [
+     "Nennen Sie Bereiche des antiken Erbes.",
+     "Belegen Sie das Weiterwirken mit Beispielen.",
+     "Erklären Sie bewusste Rückgriffe späterer Zeiten.",
+     "Hinterfragen Sie das damit verbundene Orientierungsangebot.",
+     "Achtung: Das Corpus iuris civilis entstand in Konstantinopel, als das Westreich schon untergegangen war."
+    ],
+    "answers": [
+     "Unter Justinian.",
+     "1811.",
+     "Der julianische Kalender.",
+     "Athene.",
+     "Aus dem Griechischen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l18": {
+   "de": {
+    "title": "Längsschnitt: Sklaverei – Unmenschlichkeit seit Jahrtausenden",
+    "theory": "In der Antike war Sklaverei selbstverständlich: Kriegsgefangene, verschuldete Menschen und Kinder von Sklavinnen wurden als Besitz behandelt. Der Sklavenaufstand unter Spartacus (73–71 v. Chr.) wurde blutig niedergeschlagen. Vom 16. bis 19. Jahrhundert verschleppten Europäer mehr als zwölf Millionen Afrikanerinnen und Afrikaner über den Atlantik nach Amerika (transatlantischer Sklavenhandel). Großbritannien schaffte die Sklaverei 1833 in seinem Reich ab, die USA 1865. Heute ist Sklaverei weltweit verboten, doch nach Schätzungen der Internationalen Arbeitsorganisation lebten 2021 rund 50 Millionen Menschen in Zwangsarbeit oder Zwangsehe.",
+    "sample": "Ein Zeitstrahl beginnt bei der antiken Schuldsklaverei, führt über den Dreieckshandel zwischen Europa, Afrika und Amerika bis zur heutigen Zwangsarbeit auf Fischerbooten oder in Textilfabriken (eigenes Beispiel).",
+    "worked": "Ein Längsschnitt verfolgt ein Thema über lange Zeiträume. Er zeigt Kontinuitäten – Menschen werden zur Ware gemacht – und Wandel: Begründungen, Rechtslage und Widerstand veränderten sich. Der Blick auf die Gegenwart macht deutlich, dass das Thema nicht abgeschlossen ist.",
+    "exercises": [
+     "Wie wurden Menschen in der Antike zu Sklaven?",
+     "Was geschah beim Aufstand des Spartacus?",
+     "Beschreiben Sie den transatlantischen Sklavenhandel.",
+     "Wann wurde die Sklaverei in Großbritannien und den USA abgeschafft?",
+     "Welche Formen moderner Sklaverei gibt es heute?"
+    ],
+    "test": [
+     "Wann fand der Aufstand des Spartacus statt?",
+     "Wie viele Afrikanerinnen und Afrikaner verschleppten Europäer vom 16. bis 19. Jahrhundert über den Atlantik?",
+     "Wann schaffte Großbritannien die Sklaverei in seinem Reich ab?",
+     "In welchem Jahr beendete ein Verfassungszusatz die Sklaverei in den USA?",
+     "Wie viele Menschen lebten 2021 nach Schätzungen in moderner Sklaverei?"
+    ],
+    "steps": [
+     "Erklären Sie, was ein Längsschnitt ist.",
+     "Beschreiben Sie Sklaverei in der Antike.",
+     "Beschreiben Sie den transatlantischen Sklavenhandel.",
+     "Verbinden Sie mit heutigen Formen und ziehen Sie Schlüsse.",
+     "Achtung: Sklaverei ist kein abgeschlossenes Kapitel der Vergangenheit – sie besteht in neuen Formen weiter, obwohl sie überall verboten ist."
+    ],
+    "answers": [
+     "73–71 v. Chr.",
+     "Mehr als zwölf Millionen.",
+     "1833.",
+     "1865.",
+     "Rund 50 Millionen."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l19": {
+   "de": {
+    "title": "Die Umgestaltung der antiken Welt: Völkerwanderung und Ende Westroms",
+    "theory": "Ab 375 drangen die Hunnen aus Zentralasien nach Westen vor und lösten Wanderungen germanischer Völker wie Goten, Vandalen und Langobarden aus. Viele Gruppen wurden als Verbündete im Reich angesiedelt, andere plünderten; 410 eroberten Westgoten Rom. 476 setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab. In Noricum wirkte der Mönch Severin; nach seinem Tod zog ein Teil der romanischen Bevölkerung 488 nach Italien ab. Vieles blieb: Städte im Süden, das Christentum, das Latein, das Recht und die Kirche als Organisation.",
+    "sample": "In einer römischen Stadt an der Donau verlassen um 480 viele Familien ihre Häuser, andere bleiben, mischen sich mit Zuwanderern und bewahren Kirche und Weinbau (eigenes Beispiel).",
+    "worked": "Der Übergang von der Antike zum Mittelalter war kein plötzlicher Bruch, sondern ein langer Wandel mit Abbrüchen und Kontinuitäten. Das Jahr 476 ist ein symbolisches Datum, das Historiker gesetzt haben; die Zeitgenossen erlebten es kaum als Weltende.",
+    "exercises": [
+     "Was löste die Völkerwanderung aus?",
+     "Welche germanischen Völker wanderten?",
+     "Was geschah 410 und 476?",
+     "Welche Rolle spielte Severin in Noricum?",
+     "Was blieb von der antiken Welt erhalten?"
+    ],
+    "test": [
+     "Wann drangen die Hunnen nach Westen vor?",
+     "Wer eroberte 410 Rom?",
+     "Wer setzte 476 den letzten weströmischen Kaiser ab?",
+     "Wie hieß der letzte weströmische Kaiser?",
+     "In welchem Jahr zog ein Teil der Romanen aus Noricum ab?"
+    ],
+    "steps": [
+     "Beschreiben Sie Auslöser und Verlauf der Wanderungen.",
+     "Erklären Sie das Ende Westroms.",
+     "Unterscheiden Sie Brüche und Kontinuitäten.",
+     "Reflektieren Sie Epochengrenzen als Setzungen.",
+     "Achtung: „Völkerwanderung“ klingt nach geschlossenen Völkern – tatsächlich wanderten gemischte Gruppen, die sich unterwegs veränderten."
+    ],
+    "answers": [
+     "Ab 375.",
+     "Die Westgoten.",
+     "Odoaker.",
+     "Romulus Augustulus.",
+     "488."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l20": {
+   "de": {
+    "title": "Migration bis heute – das „Eigene“ und das „Andere“",
+    "theory": "Migration gehört zu allen Epochen: von der Völkerwanderung über die Auswanderung nach Amerika im 19. Jahrhundert bis zu Arbeitsmigration und Flucht heute. Man unterscheidet Ursachen, die Menschen wegtreiben (Push-Faktoren wie Krieg, Armut, Verfolgung), und solche, die anziehen (Pull-Faktoren wie Sicherheit, Arbeit, Familie). Begegnungen mit Zugewanderten lösen oft Abgrenzung aus: Die Römer nannten Fremde „Barbaren“. Stereotype vereinfachen Gruppen, Vorurteile bewerten sie ohne Prüfung. Politische Bildung fragt, wie „Wir“ und „die Anderen“ sprachlich hergestellt werden und welche Folgen das hat.",
+    "sample": "Ein römischer Text beschreibt Germanen als wild, ungewaschen und kriegslustig; eine heutige Schlagzeile spricht von einer „Flut“ von Migranten (eigene Gegenüberstellung zweier Sprachbilder).",
+    "worked": "Beide Beispiele arbeiten mit Bildern, die Menschen entindividualisieren: „Barbaren“ als Gegenbild zur eigenen Kultur, „Flut“ als Naturkatastrophe. Solche Sprache erzeugt Angst und rechtfertigt Abwehr. Wer sie erkennt, kann Urteile begründeter fällen.",
+    "exercises": [
+     "Nennen Sie Beispiele für Migration in verschiedenen Epochen.",
+     "Unterscheiden Sie Push- und Pull-Faktoren.",
+     "Was bedeutete das Wort „Barbar“ für die Römer?",
+     "Unterscheiden Sie Stereotyp und Vorurteil.",
+     "Analysieren Sie die Wirkung der Sprachbilder im Beispiel."
+    ],
+    "test": [
+     "Wie nennt man Ursachen, die Menschen zum Verlassen ihrer Heimat drängen?",
+     "Wie nennt man Ursachen, die Menschen anziehen?",
+     "Wie nannten Römer Fremde abwertend?",
+     "Was ist eine vereinfachende Vorstellung von einer Gruppe?",
+     "Welches Sprachbild stellt Migration als Naturkatastrophe dar?"
+    ],
+    "steps": [
+     "Sammeln Sie Beispiele für Migration.",
+     "Ordnen Sie Ursachen nach Push und Pull.",
+     "Analysieren Sie Sprache und Bilder über „die Anderen“.",
+     "Formulieren Sie ein begründetes eigenes Urteil.",
+     "Achtung: Ein Stereotyp kann auch „positiv“ klingen – es bleibt eine Verallgemeinerung, die Einzelnen nicht gerecht wird."
+    ],
+    "answers": [
+     "Push-Faktoren.",
+     "Pull-Faktoren.",
+     "Barbaren.",
+     "Ein Stereotyp.",
+     "Die „Flut“."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l21": {
+   "de": {
+    "title": "Erben der Antike: Byzanz und das Reich der Araber",
+    "theory": "Das Oströmische (Byzantinische) Reich mit der Hauptstadt Konstantinopel bestand bis 1453. Kaiser Justinian (527–565) eroberte Teile des Westens zurück, ließ das Recht sammeln und die Hagia Sophia erbauen. Byzanz bewahrte griechische Sprache und Bildung und missionierte die Slawen. Auf der Arabischen Halbinsel verkündete Mohammed den Islam; mit der Auswanderung nach Medina 622 (Hidschra) beginnt die islamische Zeitrechnung. Innerhalb eines Jahrhunderts entstand ein Reich von Spanien (ab 711) bis Indien. In Bagdad und Córdoba wurden antike Schriften übersetzt; Mathematik, Medizin und Astronomie blühten, und die indischen Ziffern gelangten über die Araber nach Europa.",
+    "sample": "Eine Ärztin im 21. Jahrhundert liest in einer Geschichte der Medizin, dass das „Buch der Heilkunst“ des Ibn Sina (Avicenna) in Europa jahrhundertelang als Lehrbuch diente (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, dass antikes Wissen nicht nur im Westen, sondern über die arabische Welt weitergegeben und erweitert wurde. Das Bild vom „finsteren Mittelalter“ übersieht diese Wissenschaftszentren und den Austausch zwischen den Kulturen.",
+    "exercises": [
+     "Was waren die Leistungen Justinians?",
+     "Welche Rolle spielte Byzanz für Bildung und Mission?",
+     "Was bedeutet die Hidschra?",
+     "Wie weit dehnte sich das arabische Reich aus?",
+     "Welche Wissenschaften verdankt Europa der arabischen Welt?"
+    ],
+    "test": [
+     "Wann fiel Konstantinopel?",
+     "Welche berühmte Kirche ließ Justinian bauen?",
+     "In welchem Jahr fand die Hidschra statt?",
+     "Ab wann eroberten Araber Spanien?",
+     "Welche Ziffern gelangten über die Araber nach Europa?"
+    ],
+    "steps": [
+     "Beschreiben Sie Byzanz als Erbe Roms.",
+     "Erklären Sie die Entstehung des Islam.",
+     "Beschreiben Sie die arabische Expansion.",
+     "Zeigen Sie Wissenstransfer nach Europa.",
+     "Achtung: Die „arabischen“ Ziffern stammen ursprünglich aus Indien – die Araber vermittelten sie nach Europa."
+    ],
+    "answers": [
+     "1453.",
+     "Die Hagia Sophia.",
+     "622.",
+     "Ab 711.",
+     "Die indischen (sogenannten arabischen) Ziffern."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l22": {
+   "de": {
+    "title": "Die Franken gestalten Europa: Karl der Große",
+    "theory": "Unter den germanischen Reichen wurde das Frankenreich am mächtigsten. König Chlodwig ließ sich um 500 katholisch taufen und verband so Franken und römische Kirche. Karl der Große (768–814) dehnte das Reich auf weite Teile West- und Mitteleuropas aus, auch gegen die Awaren im heutigen Österreich. Am 25. Dezember 800 krönte ihn Papst Leo III. in Rom zum Kaiser. Karl regierte ohne feste Hauptstadt von Pfalzen aus, setzte Grafen als Verwalter ein und förderte Bildung und Schrift (karolingische Minuskel). Im Vertrag von Verdun 843 wurde das Reich unter seinen Enkeln geteilt.",
+    "sample": "Ein Geschichtsfilm zeigt Karl als weisen „Vater Europas“, eine andere Darstellung betont seine brutalen Sachsenkriege mit Massenhinrichtungen und Zwangstaufen (eigene Gegenüberstellung).",
+    "worked": "Beide Bilder enthalten Belegbares, setzen aber andere Schwerpunkte. Die Bezeichnung „Vater Europas“ ist ein Orientierungsangebot, das heute etwa mit dem Karlspreis für europäische Einigung verbunden wird. Es lohnt sich zu fragen, welche Seiten einer Person dabei ausgeblendet werden.",
+    "exercises": [
+     "Warum war die Taufe Chlodwigs bedeutend?",
+     "Welche Gebiete eroberte Karl der Große?",
+     "Was bedeutete die Kaiserkrönung im Jahr 800?",
+     "Wie regierte und verwaltete Karl sein Reich?",
+     "Vergleichen Sie die beiden Darstellungen Karls."
+    ],
+    "test": [
+     "An welchem Tag wurde Karl zum Kaiser gekrönt?",
+     "Welcher Papst krönte Karl?",
+     "Wann wurde das Frankenreich im Vertrag von Verdun geteilt?",
+     "Von wo aus regierte Karl, da er keine feste Hauptstadt hatte?",
+     "Gegen welches Volk kämpfte Karl im heutigen Österreich?"
+    ],
+    "steps": [
+     "Beschreiben Sie den Aufstieg der Franken.",
+     "Erklären Sie Karls Herrschaft und Kaiserkrönung.",
+     "Nennen Sie Verwaltung und Kulturförderung.",
+     "Hinterfragen Sie das Bild vom „Vater Europas“.",
+     "Achtung: Karls „Europa“ war nicht das heutige Europa – England, Skandinavien, Osteuropa und Spanien gehörten großteils nicht dazu."
+    ],
+    "answers": [
+     "Am 25. Dezember 800.",
+     "Leo III.",
+     "843.",
+     "Von Pfalzen.",
+     "Gegen die Awaren."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l23": {
+   "de": {
+    "title": "Das 10. Jahrhundert: Europas „Staatenwelt“ entsteht",
+    "theory": "Nach dem Zerfall des Frankenreichs bedrohten Wikinger, Sarazenen und Ungarn Europa. 955 besiegte König Otto I. die Ungarn auf dem Lechfeld bei Augsburg; 962 wurde er in Rom zum Kaiser gekrönt. Damit begann das später „Heiliges Römisches Reich“ genannte Kaiserreich. Im Osten des Reiches entstand eine Mark, die 976 an die Babenberger kam – ein Kern des späteren Österreich. Zur selben Zeit wurden Polen, Böhmen und Ungarn christlich: Stephan I. wurde um das Jahr 1000 König von Ungarn. Viele heutige Staaten Europas haben in dieser Zeit ihre Wurzeln.",
+    "sample": "Eine Karte von Europa um 1000 zeigt das Reich Ottos, Frankreich, Ungarn, Polen und Böhmen; heutige Staatsgrenzen sind gestrichelt darübergelegt (Beschreibung eines Kartentyps).",
+    "worked": "Die Überlagerung macht Kontinuitäten sichtbar, birgt aber eine Gefahr: Sie legt nahe, die heutigen Staaten hätten schon damals „bestanden“. Herrschaft im Mittelalter beruhte auf persönlichen Bindungen, nicht auf festen Grenzen und Nationen.",
+    "exercises": [
+     "Welche Gruppen bedrohten Europa im 9. und 10. Jahrhundert?",
+     "Welche Bedeutung hatte die Schlacht auf dem Lechfeld?",
+     "Was begann mit der Kaiserkrönung Ottos I.?",
+     "Wie entstand der Kern des späteren Österreich?",
+     "Warum ist eine Karte mit heutigen Grenzen über dem Jahr 1000 problematisch?"
+    ],
+    "test": [
+     "Wann siegte Otto I. auf dem Lechfeld?",
+     "Wann wurde Otto I. zum Kaiser gekrönt?",
+     "Welches Geschlecht erhielt 976 die Mark im Osten?",
+     "Wer wurde um 1000 König von Ungarn?",
+     "Wie wird das Kaiserreich später genannt?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Bedrohungen.",
+     "Ordnen Sie Lechfeld und Kaiserkrönung ein.",
+     "Erklären Sie die Entstehung neuer Herrschaften.",
+     "Hinterfragen Sie die Konstruktion der Karte.",
+     "Achtung: Mittelalterliche Reiche hatten keine festen Grenzen wie heutige Staaten – Herrschaft beruhte auf Personen und Treueverhältnissen."
+    ],
+    "answers": [
+     "955.",
+     "962.",
+     "Die Babenberger.",
+     "Stephan I.",
+     "Heiliges Römisches Reich."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l24": {
+   "de": {
+    "title": "Lehnswesen und Grundherrschaft: die Ordnung des Hochmittelalters",
+    "theory": "Die mittelalterliche Gesellschaft verstand sich als gottgewollte Ordnung aus drei Ständen: Betende (Geistliche), Kämpfende (Adel) und Arbeitende (Bauern). Im Lehnswesen verlieh der König Land und Rechte (ein Lehen) an Adelige, die ihm dafür Treue, Rat und Kriegsdienst schuldeten; diese Vasallen gaben wiederum Teile an Untervasallen weiter. In der Grundherrschaft bewirtschafteten abhängige Bauern das Land eines Grundherrn und leisteten Abgaben und Frondienste; dafür erhielten sie Schutz. Viele Bauern waren unfrei und durften den Hof nicht ohne Erlaubnis verlassen. Diese Ordnung nennt man Feudalismus.",
+    "sample": "Ein Schaubild zeigt eine Pyramide: oben der König, darunter Herzöge und Bischöfe, darunter Ritter, ganz unten die Bauern (Beschreibung eines verbreiteten Schaubilds).",
+    "worked": "Solche Pyramiden sind vereinfachte Darstellungen. Sie suggerieren eine klare, überall gleiche Hierarchie; tatsächlich gab es regionale Unterschiede, Mehrfachbindungen und viele freie Bauern. Wer das Schaubild kritisch liest, fragt nach Quellenbezügen und Auslassungen.",
+    "exercises": [
+     "Welche drei Stände unterschied die mittelalterliche Gesellschaftslehre?",
+     "Erklären Sie das Lehnswesen mit den Begriffen Lehen und Vasall.",
+     "Was ist Grundherrschaft?",
+     "Welche Rechte und Pflichten hatten Bauern?",
+     "Warum ist die Lehnspyramide eine Vereinfachung?"
+    ],
+    "test": [
+     "Wie nennt man das verliehene Land im Lehnswesen?",
+     "Wie nennt man den Empfänger eines Lehens?",
+     "Wie heißen die Arbeitsleistungen von Bauern für ihren Herrn?",
+     "Welcher Stand galt als „die Kämpfenden“?",
+     "Wie nennt man die mittelalterliche Ordnung aus Lehnswesen und Grundherrschaft?"
+    ],
+    "steps": [
+     "Erklären Sie die Ständelehre.",
+     "Beschreiben Sie das Lehnswesen.",
+     "Beschreiben Sie die Grundherrschaft.",
+     "Prüfen Sie Schaubilder kritisch.",
+     "Achtung: Die Dreiständelehre beschreibt ein Ideal der Geistlichen, keine exakte Abbildung der Gesellschaft."
+    ],
+    "answers": [
+     "Ein Lehen.",
+     "Vasall.",
+     "Frondienste.",
+     "Der Adel.",
+     "Feudalismus."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l25": {
+   "de": {
+    "title": "Adel und Klerus: Burgen, Rittertum und Klöster",
+    "theory": "Der Adel lebte auf Burgen, die Schutz boten und Herrschaft sichtbar machten. Ritter waren schwer bewaffnete Reiterkrieger; das Rittertum entwickelte ein Ideal von Tapferkeit, Treue, Schutz der Schwachen und höfischem Benehmen, das in Epen und im Minnesang gefeiert wurde. Die Kirche war die einzige Organisation, die ganz Europa umfasste. Mönche und Nonnen lebten nach Regeln wie der Benediktsregel („Bete und arbeite“); Klöster waren Zentren von Bildung, Landwirtschaft und Krankenpflege. Von Cluny (gegründet 910) ging eine Reformbewegung aus, die die Unabhängigkeit der Kirche stärken wollte.",
+    "sample": "In einem Kloster schreibt ein Mönch im Skriptorium ein Buch ab; für eine einzige Bibel werden die Häute von Hunderten Tieren zu Pergament verarbeitet (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt, warum Bücher kostbar und Klöster so wichtig für die Überlieferung waren: Ohne die Abschriften wären viele antike Texte verloren. Bildung war damit an die Kirche gebunden und blieb einer kleinen Schicht vorbehalten.",
+    "exercises": [
+     "Welche Funktionen hatten Burgen?",
+     "Beschreiben Sie das Ideal des Rittertums.",
+     "Wie lebten Mönche nach der Benediktsregel?",
+     "Welche Aufgaben erfüllten Klöster für die Gesellschaft?",
+     "Welche Ziele verfolgte die Reformbewegung von Cluny?"
+    ],
+    "test": [
+     "Wie lautet der Grundsatz der Benediktsregel?",
+     "Wann wurde das Kloster Cluny gegründet?",
+     "Wo schrieben Mönche Bücher ab?",
+     "Auf welchem Material wurden mittelalterliche Bücher geschrieben?",
+     "Wie nennt man die höfische Liebesdichtung?"
+    ],
+    "steps": [
+     "Beschreiben Sie Lebenswelt und Ideal des Adels.",
+     "Beschreiben Sie das Klosterleben.",
+     "Erklären Sie die Bedeutung der Klöster für Bildung.",
+     "Vergleichen Sie Ideal und Wirklichkeit des Rittertums.",
+     "Achtung: Das höfische Ritterideal stammt aus Dichtung – im Krieg und bei Fehden verhielten sich Ritter oft brutal."
+    ],
+    "answers": [
+     "„Bete und arbeite“.",
+     "910.",
+     "Im Skriptorium.",
+     "Auf Pergament.",
+     "Minnesang."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l26": {
+   "de": {
+    "title": "Kirche und Kaisertum: der Investiturstreit",
+    "theory": "Kaiser und Papst beanspruchten beide die höchste Autorität in der Christenheit. Strittig war, wer Bischöfe einsetzen durfte (Investitur), denn Bischöfe waren zugleich geistliche Hirten und weltliche Fürsten. Papst Gregor VII. verbot die Einsetzung durch Laien und bannte König Heinrich IV. Um den Bann zu lösen, zog Heinrich 1077 im Büßergewand nach Canossa. Das Wormser Konkordat 1122 brachte einen Kompromiss: Der Papst verlieh die geistlichen Zeichen (Ring und Stab), der Kaiser die weltlichen Rechte (Zepter). Der Kampf um die Vorherrschaft ging unter den Staufern weiter; um 1200 stand das Papsttum unter Innozenz III. auf dem Höhepunkt seiner Macht.",
+    "sample": "Eine Buchmalerei zeigt den Kaiser kniend vor dem thronenden Papst, über beiden die Hand Gottes (Beschreibung eines Bildtyps).",
+    "worked": "Bei bildlichen Quellen fragt man nach Auftraggeber und Aussageabsicht. Ein solches Bild stammt wahrscheinlich aus kirchlichem Umfeld und betont den Vorrang des Papstes; ein kaiserlicher Auftraggeber hätte den Herrscher anders dargestellt. Das Bild ist Teil des Streits, nicht neutraler Bericht.",
+    "exercises": [
+     "Worum ging es im Investiturstreit?",
+     "Warum waren Bischöfe für Könige so wichtig?",
+     "Was geschah 1077 in Canossa?",
+     "Welchen Kompromiss brachte das Wormser Konkordat?",
+     "Deuten Sie die beschriebene Buchmalerei als Quelle."
+    ],
+    "test": [
+     "Wann ging Heinrich IV. nach Canossa?",
+     "Welcher Papst bannte Heinrich IV.?",
+     "Wann wurde das Wormser Konkordat geschlossen?",
+     "Welche Zeichen verlieh der Papst nach 1122?",
+     "Unter welchem Papst erreichte das Papsttum um 1200 den Höhepunkt seiner Macht?"
+    ],
+    "steps": [
+     "Klären Sie den Begriff Investitur.",
+     "Beschreiben Sie den Konflikt bis Canossa.",
+     "Erklären Sie den Kompromiss von Worms.",
+     "Deuten Sie Bildquellen nach Auftraggeber und Absicht.",
+     "Achtung: „Nach Canossa gehen“ steht heute für Demütigung – Heinrich erreichte dort aber politisch, was er wollte: die Lösung vom Bann."
+    ],
+    "answers": [
+     "1077.",
+     "Gregor VII.",
+     "1122.",
+     "Ring und Stab.",
+     "Innozenz III."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l27": {
+   "de": {
+    "title": "Politische Gebilde in Europa: Vorläufer der modernen Staatenwelt?",
+    "theory": "Im Spätmittelalter entwickelten sich die Herrschaften in Europa unterschiedlich. In England zwangen die Barone 1215 König Johann zur Magna Carta, die Willkür begrenzte; später entstand ein Parlament mit Vertretern von Adel, Geistlichkeit und Städten. In Frankreich bauten die Könige eine zentrale Verwaltung auf. Im Heiligen Römischen Reich blieb die Macht zersplittert: Der König wurde gewählt, die Goldene Bulle von 1356 legte sieben Kurfürsten als Wähler fest, und die Landesfürsten – darunter ab 1282 die Habsburger in Österreich – bauten eigene Territorien aus.",
+    "sample": "Ein englischer Lehrbuchtext nennt die Magna Carta eine „Geburtsurkunde der Freiheit“, ein Fachtext betont, dass sie vor allem Rechte der Barone sicherte (eigene Gegenüberstellung).",
+    "worked": "Die Magna Carta war ursprünglich ein Vertrag zwischen König und Adel, nicht ein Dokument für alle Menschen. Erst spätere Generationen deuteten sie als Grundlage von Freiheitsrechten. Das zeigt, wie Darstellungen der Vergangenheit Orientierung für die Gegenwart stiften.",
+    "exercises": [
+     "Was regelte die Magna Carta?",
+     "Wie entwickelte sich die Herrschaft in Frankreich?",
+     "Warum blieb das Heilige Römische Reich zersplittert?",
+     "Was legte die Goldene Bulle fest?",
+     "Warum wird die Magna Carta unterschiedlich gedeutet?"
+    ],
+    "test": [
+     "Wann wurde die Magna Carta erlassen?",
+     "Wie viele Kurfürsten legte die Goldene Bulle fest?",
+     "In welchem Jahr wurde die Goldene Bulle erlassen?",
+     "Seit wann herrschten die Habsburger in Österreich?",
+     "Welcher englische König musste die Magna Carta anerkennen?"
+    ],
+    "steps": [
+     "Vergleichen Sie England, Frankreich und das Reich.",
+     "Erklären Sie Magna Carta und Goldene Bulle.",
+     "Ordnen Sie die Habsburger ein.",
+     "Prüfen Sie spätere Deutungen kritisch.",
+     "Achtung: Die Magna Carta schützte zunächst Adelige vor dem König, nicht einfache Menschen vor jeder Obrigkeit."
+    ],
+    "answers": [
+     "1215.",
+     "Sieben.",
+     "1356.",
+     "Seit 1282.",
+     "Johann (Johann Ohneland)."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l28": {
+   "de": {
+    "title": "Orient und Okzident: Kreuzzüge, Mongolen und Begegnungen",
+    "theory": "1095 rief Papst Urban II. in Clermont zur Befreiung Jerusalems auf. Im Ersten Kreuzzug eroberten Kreuzfahrer 1099 Jerusalem und richteten ein Massaker an Muslimen und Juden an; es entstanden Kreuzfahrerstaaten, die 1291 mit dem Fall von Akkon endeten. Im 13. Jahrhundert schufen die Mongolen unter Dschingis Khan und seinen Nachfolgern ein Riesenreich von China bis Osteuropa. Neben Krieg gab es Austausch: In Spanien und Sizilien lebten Christen, Muslime und Juden nebeneinander; in Toledo wurden arabische und antike Schriften ins Lateinische übersetzt. Zugleich entfremdeten sich West- und Ostkirche; 1054 kam es zum Schisma.",
+    "sample": "Ein arabischer Chronist schildert die Eroberung Jerusalems 1099 als Barbarei der „Franken“, ein christlicher Chronist als gottgewollten Sieg (eigene Gegenüberstellung zweier Perspektiven).",
+    "worked": "Dasselbe Ereignis erscheint je nach Perspektive als Befreiung oder Verbrechen. Für eine ausgewogene Darstellung braucht man Quellen beider Seiten. Bis heute werden die Kreuzzüge politisch instrumentalisiert, was eine kritische Prüfung solcher Bezüge erfordert.",
+    "exercises": [
+     "Wozu rief Urban II. 1095 auf?",
+     "Was geschah 1099 in Jerusalem?",
+     "Wie weit reichte das Mongolenreich?",
+     "Wo und wie kam es zu friedlichem Austausch zwischen den Kulturen?",
+     "Was bedeutet das Schisma von 1054?"
+    ],
+    "test": [
+     "Wann rief Urban II. zum Kreuzzug auf?",
+     "Wann eroberten Kreuzfahrer Jerusalem?",
+     "Mit dem Fall welcher Stadt endeten 1291 die Kreuzfahrerstaaten?",
+     "In welcher spanischen Stadt wurden Schriften übersetzt?",
+     "Wann kam es zur Spaltung von West- und Ostkirche?"
+    ],
+    "steps": [
+     "Beschreiben Sie Ursachen und Verlauf der Kreuzzüge.",
+     "Erklären Sie die Rolle der Mongolen.",
+     "Zeigen Sie Orte der Begegnung und des Austauschs.",
+     "Vergleichen Sie christliche und muslimische Perspektiven.",
+     "Achtung: Die Kreuzzüge waren nicht nur Religionskriege – auch Macht, Abenteuer und Handelsinteressen spielten eine Rolle."
+    ],
+    "answers": [
+     "1095.",
+     "1099.",
+     "Akkon.",
+     "Toledo.",
+     "1054."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l29": {
+   "de": {
+    "title": "Juden und Muslime im mittelalterlichen Europa",
+    "theory": "Jüdische Gemeinden lebten seit der Römerzeit in Europa, besonders in Städten am Rhein, in Spanien und später auch in Wien. Sie unterstanden dem Schutz von Herrschern, mussten dafür Abgaben zahlen und wurden aus vielen Berufen ausgeschlossen. Beim Ersten Kreuzzug 1096 wurden Gemeinden in Speyer, Worms und Mainz ermordet. Das Vierte Laterankonzil 1215 schrieb Juden eine kennzeichnende Kleidung vor. In Wien wurde die jüdische Gemeinde 1420/21 vernichtet (Wiener Gesera). Im muslimischen Spanien lebten die Religionen lange nebeneinander; mit dem Abschluss der Reconquista 1492 wurden Juden und später Muslime vertrieben oder zwangsbekehrt.",
+    "sample": "In Wien erinnern das Mahnmal am Judenplatz und die Ausgrabungen der mittelalterlichen Synagoge darunter an die Gemeinde, die 1420/21 vernichtet wurde (eigenes Beispiel).",
+    "worked": "An diesem Ort überlagern sich Mittelalter und 20. Jahrhundert: Christlicher Judenhass hat eine lange Geschichte, an die der moderne Antisemitismus anknüpfte. Erinnerungsorte machen solche Kontinuitäten sichtbar.",
+    "exercises": [
+     "Unter welchen Bedingungen lebten Juden im mittelalterlichen Europa?",
+     "Was geschah 1096 im Rheinland?",
+     "Was schrieb das Vierte Laterankonzil 1215 vor?",
+     "Was war die Wiener Gesera?",
+     "Wie veränderte sich die Lage von Juden und Muslimen in Spanien bis 1492?"
+    ],
+    "test": [
+     "In welchen Städten wurden 1096 jüdische Gemeinden ermordet?",
+     "Wann schrieb ein Konzil Juden kennzeichnende Kleidung vor?",
+     "Wann wurde die Wiener jüdische Gemeinde vernichtet?",
+     "Wie heißt die Vernichtung der Wiener Gemeinde?",
+     "Wann endete die Reconquista?"
+    ],
+    "steps": [
+     "Beschreiben Sie die rechtliche Lage von Juden.",
+     "Nennen Sie Verfolgungen mit Ort und Zeit.",
+     "Beschreiben Sie das Zusammenleben in Spanien und sein Ende.",
+     "Verbinden Sie mit Erinnerungsorten heute.",
+     "Achtung: Das Zusammenleben im muslimischen Spanien war nicht konfliktfrei – Juden und Christen hatten geringere Rechte als Muslime."
+    ],
+    "answers": [
+     "In Speyer, Worms und Mainz.",
+     "1215.",
+     "1420/21.",
+     "Wiener Gesera.",
+     "1492."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l30": {
+   "de": {
+    "title": "Politische Bildung: die Beeinflussung von Massen",
+    "theory": "Schon im Mittelalter wurden Menschen in großer Zahl politisch und religiös mobilisiert, etwa durch Kreuzzugspredigten, die Heil und Vergebung versprachen und Feindbilder zeichneten. Typische Mittel der Massenbeeinflussung sind bis heute: starke Gefühle (Angst, Wut, Hoffnung), einfache Feindbilder, Wiederholung, Gruppendruck und eine autoritative Quelle. Heute verbreiten sich Botschaften über Massenmedien und soziale Netzwerke in Sekunden. Politische Bildung soll helfen, solche Techniken zu erkennen und eigenständige, begründete Urteile zu fällen, statt Vorurteilen und Vorausurteilen zu folgen.",
+    "sample": "Ein Kurzvideo zeigt dramatische Musik, schnell geschnittene Bilder brennender Autos und den Satz: „Sie wollen uns alles nehmen – teile, wenn du es auch so siehst!“ (eigenes Beispiel).",
+    "worked": "Das Video nutzt Angst, ein unbestimmtes Feindbild („sie“), Bilder ohne Ort und Datum und Gruppendruck. Dieselben Mechanismen finden sich in einer Kreuzzugspredigt, nur mit anderen Mitteln. Wer nach Belegen, Absender und Absicht fragt, durchschaut die Technik.",
+    "exercises": [
+     "Wie wurden Menschen durch Kreuzzugspredigten mobilisiert?",
+     "Nennen Sie fünf Mittel der Massenbeeinflussung.",
+     "Wie verbreiten sich Botschaften heute?",
+     "Analysieren Sie das Video im Beispiel.",
+     "Wie unterscheiden sich Vorurteil und begründetes Urteil?"
+    ],
+    "test": [
+     "Was versprachen Kreuzzugspredigten den Teilnehmern?",
+     "Welche Gefühle nutzt Massenbeeinflussung häufig?",
+     "Wie nennt man ein vereinfachtes Bild eines Gegners?",
+     "Was fehlt den Bildern im Beispielvideo?",
+     "Was ist ein Urteil ohne ausreichende Prüfung?"
+    ],
+    "steps": [
+     "Sammeln Sie Merkmale der Botschaft.",
+     "Ordnen Sie sie Techniken der Beeinflussung zu.",
+     "Fragen Sie nach Absender, Belegen und Absicht.",
+     "Formulieren Sie ein eigenes begründetes Urteil.",
+     "Achtung: Gefühle in einer Botschaft sind nicht automatisch Manipulation – problematisch wird es, wenn sie Prüfung und Argumente ersetzen."
+    ],
+    "answers": [
+     "Heil und Vergebung der Sünden.",
+     "Angst, Wut und Hoffnung.",
+     "Feindbild.",
+     "Ort und Datum.",
+     "Ein Vorurteil."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l31": {
+   "de": {
+    "title": "Schulen, Universitäten und Wissenschaft",
+    "theory": "Im Hochmittelalter entstanden neben Kloster- und Domschulen die ersten Universitäten: Bologna (traditionell 1088) war für Recht berühmt, Paris für Theologie. Universitäten waren Gemeinschaften von Lehrenden und Studierenden mit eigenen Rechten. Nach einem Grundstudium in den „sieben freien Künsten“ konnte man Theologie, Recht oder Medizin studieren. 1348 wurde in Prag die erste Universität Mitteleuropas gegründet, 1365 von Herzog Rudolf IV. die Universität Wien. Die Scholastik versuchte, Glauben und Vernunft zu verbinden; Thomas von Aquin nutzte dafür die Schriften des Aristoteles, die über arabische Übersetzungen bekannt geworden waren.",
+    "sample": "Ein Student um 1400 hört eine Vorlesung auf Latein, in der der Lehrer einen Text vorliest und erklärt, und muss danach in einer Disputation Argumente für und gegen eine These vortragen (eigenes Beispiel).",
+    "worked": "Die Disputation war eine Form des Lernens durch Argumentieren – ein Erbe, das in Seminaren und wissenschaftlichen Debatten bis heute weiterlebt. Frauen waren von den Universitäten allerdings ausgeschlossen; in Österreich wurden sie erst 1897 zum Studium zugelassen.",
+    "exercises": [
+     "Welche Schulen gab es im frühen Mittelalter?",
+     "Was unterschied eine Universität von einer Klosterschule?",
+     "Welche Fächer konnte man studieren?",
+     "Wann und von wem wurde die Universität Wien gegründet?",
+     "Was wollte die Scholastik erreichen?"
+    ],
+    "test": [
+     "Welche Universität gilt traditionell als älteste Europas?",
+     "Wann wurde die Universität Prag gegründet?",
+     "Wer gründete 1365 die Universität Wien?",
+     "Welcher Gelehrte verband Glauben und die Philosophie des Aristoteles?",
+     "Seit wann dürfen Frauen in Österreich an Universitäten studieren?"
+    ],
+    "steps": [
+     "Beschreiben Sie das Bildungswesen vor den Universitäten.",
+     "Erklären Sie Aufbau und Fächer der Universität.",
+     "Nennen Sie Gründungen in Mitteleuropa.",
+     "Bewerten Sie Zugänge und Ausschlüsse.",
+     "Achtung: Mittelalterliche Gelehrte hielten die Erde nicht für eine Scheibe – ihre Kugelgestalt war unter Gebildeten bekannt."
+    ],
+    "answers": [
+     "Bologna.",
+     "1348.",
+     "Herzog Rudolf IV.",
+     "Thomas von Aquin.",
+     "Seit 1897."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l32": {
+   "de": {
+    "title": "Gesellschaft und Wirtschaft im Spätmittelalter: Pest und Krise",
+    "theory": "Bis um 1300 verdoppelte sich die Bevölkerung Europas, neues Land wurde gerodet, Städte wuchsen. Danach folgten Missernten und Hungersnöte. Von 1347 bis 1351 verbreitete sich die Pest über Handelswege von Asien nach Europa und tötete schätzungsweise ein Drittel der Bevölkerung. Manche deuteten sie als Strafe Gottes, Geißler zogen durch die Länder, und Juden wurden fälschlich der Brunnenvergiftung beschuldigt und ermordet. Weil Arbeitskräfte fehlten, verlangten Bauern bessere Bedingungen; Aufstände wie in Frankreich (1358) und England (1381) wurden niedergeschlagen. Städte erholten sich jedoch oft schneller und gewannen an Bedeutung.",
+    "sample": "Ein Vergleich: Bei der Pest suchte man Sündenböcke; während der Corona-Pandemie 2020 verbreiteten sich ebenfalls Verschwörungserzählungen und Schuldzuweisungen an bestimmte Gruppen (eigener Gegenwartsbezug).",
+    "worked": "Der Vergleich zeigt eine Kontinuität: In Krisen suchen Menschen einfache Erklärungen und Schuldige. Zugleich gibt es große Unterschiede, etwa medizinisches Wissen und Rechtsstaat. Historische Vergleiche helfen beim Verstehen, ersetzen aber nicht die Analyse der jeweiligen Zeit.",
+    "exercises": [
+     "Wie entwickelte sich die Bevölkerung bis 1300?",
+     "Wie verbreitete sich die Pest und welche Folgen hatte sie?",
+     "Wie reagierten Menschen auf die Pest?",
+     "Warum kam es danach zu Bauernaufständen?",
+     "Wo liegen Gemeinsamkeiten und Unterschiede zwischen Pest und Corona-Pandemie?"
+    ],
+    "test": [
+     "In welchen Jahren wütete die große Pest in Europa?",
+     "Welcher Anteil der Bevölkerung starb schätzungsweise?",
+     "Welcher Gruppe warf man fälschlich Brunnenvergiftung vor?",
+     "Wann fand der große Bauernaufstand in England statt?",
+     "Wer zog zur Buße durch die Länder?"
+    ],
+    "steps": [
+     "Beschreiben Sie Wachstum und Krise.",
+     "Erklären Sie Ausbreitung und Folgen der Pest.",
+     "Analysieren Sie Reaktionen und Sündenbocksuche.",
+     "Vergleichen Sie vorsichtig mit der Gegenwart.",
+     "Achtung: Historische Vergleiche zeigen Muster, setzen aber nicht gleich – die Bedingungen von 1348 und 2020 unterscheiden sich grundlegend."
+    ],
+    "answers": [
+     "1347–1351.",
+     "Etwa ein Drittel.",
+     "Den Juden.",
+     "1381.",
+     "Die Geißler."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l33": {
+   "de": {
+    "title": "Längsschnitt: Die Stadt – Entwicklung und Perioden ihrer Blüte",
+    "theory": "Städte gab es schon in den frühen Hochkulturen und in der Antike. Im Mittelalter entstanden viele neue Städte an Handelswegen, bei Burgen oder Klöstern. Ein Stadtrecht gab ihnen Selbstverwaltung, Markt- und Befestigungsrecht; Enns erhielt 1212 das älteste erhaltene Stadtrecht Österreichs, Wien 1221. „Stadtluft macht frei“: Unfreie Bauern, die ein Jahr und einen Tag in einer Stadt lebten, konnten frei werden. Bürger organisierten sich in Zünften und Gilden, regiert wurde durch einen Rat. In der Industrialisierung wuchsen Städte rasant; heute lebt mehr als die Hälfte der Menschheit in Städten.",
+    "sample": "Ein Stadtplan von Wien zeigt den mittelalterlichen Kern, die Ringstraße an der Stelle der alten Stadtmauer und die Vorstädte, die im 19. Jahrhundert eingemeindet wurden (Beschreibung eines Stadtplans).",
+    "worked": "Der Stadtplan ist eine Zeitschicht über der anderen: Die Ringstraße folgt der abgerissenen Befestigung, Straßennamen erinnern an Märkte und Handwerke. Wer den Plan „liest“, erkennt Kontinuität und Wandel einer Stadt über Jahrhunderte.",
+    "exercises": [
+     "Wo entstanden Städte im Mittelalter?",
+     "Welche Rechte gab ein Stadtrecht?",
+     "Was bedeutet der Rechtsgrundsatz „Stadtluft macht frei“, und unter welcher Bedingung galt er?",
+     "Wie waren Bürger organisiert und wer regierte die Stadt?",
+     "Wie veränderten sich Städte in der Industrialisierung und heute?"
+    ],
+    "test": [
+     "Welche Stadt erhielt das älteste erhaltene Stadtrecht Österreichs?",
+     "In welchem Jahr erhielt Wien von Herzog Leopold VI. ein Stadtrecht?",
+     "Nach welcher Frist konnten Unfreie in der Stadt frei werden?",
+     "Wie nennt man die Vereinigungen der Handwerker?",
+     "An der Stelle welcher Anlage verläuft die Wiener Ringstraße?"
+    ],
+    "steps": [
+     "Verfolgen Sie die Stadt durch mehrere Epochen.",
+     "Erklären Sie Stadtrecht und Bürgerfreiheit.",
+     "Lesen Sie Zeitschichten in einem Stadtplan.",
+     "Verbinden Sie mit Fragen heutiger Städte.",
+     "Achtung: „Stadtluft macht frei“ galt nicht automatisch und überall – es war eine Rechtsregel mit Bedingungen."
+    ],
+    "answers": [
+     "Enns.",
+     "1221.",
+     "Nach einem Jahr und einem Tag.",
+     "Zünfte.",
+     "An der Stelle der alten Stadtmauer."
+    ]
+   }
+  },
+  "eu-year-at-medium-9-l34": {
+   "de": {
+    "title": "Längsschnitt: Alles, was Recht ist!",
+    "theory": "Recht regelt das Zusammenleben und begrenzt Gewalt. Der Codex Hammurapi (um 1750 v. Chr.) war eine der ältesten Gesetzessammlungen und kannte das Vergeltungsprinzip. Die Römer entwickelten ein ausgefeiltes Privatrecht. Im Mittelalter galt oft Gewohnheitsrecht, aufgezeichnet etwa im Sachsenspiegel (um 1220/1235); Gottesurteile sollten Schuld oder Unschuld beweisen, die Folter wurde zum Mittel, Geständnisse zu erzwingen. In Österreich schaffte Maria Theresia 1776 die Folter ab. Heute gelten Rechtsstaat, Gewaltenteilung, Unschuldsvermutung und Menschenrechte, etwa nach der Europäischen Menschenrechtskonvention von 1950.",
+    "sample": "Im Mittelalter muss ein Angeklagter ein glühendes Eisen tragen; heilt die Wunde gut, gilt er als unschuldig. Heute muss das Gericht die Schuld beweisen, sonst wird freigesprochen (eigene Gegenüberstellung).",
+    "worked": "Die Gegenüberstellung zeigt den Wandel vom Gottesurteil zur Beweisführung und Unschuldsvermutung. Dieser Wandel war kein gerader Fortschritt: Folter und Willkür gab es auch in späteren Jahrhunderten. Rechtsstaatliche Grundsätze müssen immer wieder verteidigt werden.",
+    "exercises": [
+     "Was war das Besondere am Codex Hammurapi?",
+     "Wie wurde im Mittelalter Recht gesprochen?",
+     "Was waren Gottesurteile?",
+     "Wann wurde die Folter in Österreich abgeschafft?",
+     "Welche Grundsätze kennzeichnen den heutigen Rechtsstaat?"
+    ],
+    "test": [
+     "Wann entstand der Codex Hammurapi ungefähr?",
+     "Wie heißt eine bekannte mittelalterliche Rechtsaufzeichnung?",
+     "Wer schaffte in Österreich 1776 die Folter ab?",
+     "Welcher Grundsatz besagt, dass eine Person bis zum Beweis der Schuld als unschuldig gilt?",
+     "Wann wurde die Europäische Menschenrechtskonvention beschlossen?"
+    ],
+    "steps": [
+     "Verfolgen Sie das Recht durch mehrere Epochen.",
+     "Vergleichen Sie Beweisformen damals und heute.",
+     "Nennen Sie Grundsätze des Rechtsstaats.",
+     "Beurteilen Sie, ob es einen geraden Fortschritt gab.",
+     "Achtung: „Auge um Auge“ sollte ursprünglich die Rache begrenzen, nicht steigern – Strafe durfte den Schaden nicht übersteigen."
+    ],
+    "answers": [
+     "Um 1750 v. Chr.",
+     "Der Sachsenspiegel.",
+     "Maria Theresia.",
+     "Unschuldsvermutung.",
+     "1950."
+    ]
+   }
+  }
+ }
+}

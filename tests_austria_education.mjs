@@ -53,6 +53,13 @@ assert.equal(educationSubjectYearVisible('AT','history','8'),true);assert.match(
 assert.equal(g8.units.length,11);assert.equal(g8.units[0].title,'Demokratie in der Zwischenkriegszeit');assert.equal(g8.units.at(-1).title,'Medien und politische Kommunikation');
 for(const t of ['Saint-Germain','Justizpalast','Lackenbach','Wannseekonferenz','Jägerstätter','Staatsvertrag','Zwentendorf','Vranitzky','Paneuropäische','Volksbegehren','Filterblase'])assert.match(JSON.stringify(g8.chapters),new RegExp(t),'GPB 4. Klasse '+t);
 for(const r of Object.values(g8.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
+// AHS-Oberstufe GSPB still follows Lehrplan 2016 until the 2026 Lehrplan starts in 2027/28; Oberstufe packs address students with "Sie".
+const g9=JSON.parse(readFileSync('public/education/history/authored/AT/de-9.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','9'),true);assert.equal(g9.stage,'medium');
+assert.match(g9.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 5.*160217/);assert.match(g9.labels[0],/5\. Klasse AHS-Oberstufe/);assert.match(g9.labels[7],/Sie/);
+assert.deepEqual(g9.units.map(u=>u.title),['Kompetenztraining: Wie wir Geschichte verstehen können','Die antike Welt – Griechenland und Rom','Das Mittelalter – eine 1000-jährige Epoche','Längsschnitte: Stadt und Recht']);
+for(const t of ['Kleisthenes','Ostrakismos','Noricum','Tetrarchie','Canossa','Goldene Bulle','Wiener Gesera','Rudolf IV','Hammurapi'])assert.match(JSON.stringify(g9.chapters),new RegExp(t),'GSPB 5. Klasse '+t);
+for(const r of Object.values(g9.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.
