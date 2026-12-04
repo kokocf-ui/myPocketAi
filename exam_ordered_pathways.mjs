@@ -504,6 +504,92 @@ export const EXAM_ORDERED_PATHWAYS={
       "Simulări și recapitulare",
       "Structura probei, 3 ore, barem."
     ]
+  ],
+  "RO:bac:geography": [
+    [
+      "europe-nature",
+      "Europa: cadrul natural",
+      "Relief, climă, ape, peninsule."
+    ],
+    [
+      "europe-human",
+      "Europa: populație și economie",
+      "State, capitale, demografie, industrie, porturi."
+    ],
+    [
+      "eu",
+      "Uniunea Europeană",
+      "Tratate, instituții, extindere, Schengen."
+    ],
+    [
+      "romania-nature",
+      "România: cadrul natural",
+      "Carpați, trepte de relief, climă, Dunărea, lacuri."
+    ],
+    [
+      "romania-human",
+      "România: populație și economie",
+      "Populație, orașe, resurse, energie, transporturi."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Structura probei, 3 ore, barem."
+    ]
+  ],
+  "RO:bac:philosophy": [
+    [
+      "human",
+      "Omul",
+      "Natura umană, condiția umană, libertate, sens."
+    ],
+    [
+      "morals",
+      "Morala",
+      "Etica virtuții, datoria, utilitarismul, relativism."
+    ],
+    [
+      "politics",
+      "Politica",
+      "Contract social, libertate, dreptate, stat."
+    ],
+    [
+      "knowledge",
+      "Cunoașterea",
+      "Raționalism, empirism, Kant, adevăr, știință."
+    ],
+    [
+      "revision",
+      "Simulări și recapitulare",
+      "Text filosofic, eseu argumentativ, 3 ore."
+    ]
+  ],
+  "RO:bac:foreign": [
+    [
+      "reading",
+      "Reading — citire",
+      "Înțelegerea textului: informații, idee principală, sens în context."
+    ],
+    [
+      "grammar",
+      "Use of English — gramatică",
+      "Timpuri, condiționale, pasiv, vorbire indirectă, modale."
+    ],
+    [
+      "vocabulary",
+      "Use of English — vocabular",
+      "Colocații, verbe frazale, prepoziții, familii de cuvinte."
+    ],
+    [
+      "writing",
+      "Writing — scriere",
+      "Email, eseu de opinie, articol, recenzie."
+    ],
+    [
+      "revision",
+      "Simulare și niveluri CEFR",
+      "Structura simulării și nivelurile A1–B2."
+    ]
   ]
 };
 export const EXAM_GENERAL_PATHWAYS={

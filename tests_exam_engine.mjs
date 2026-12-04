@@ -87,7 +87,10 @@ const partPoints={
  'bac-chemistry':{'I.A':10,'I.B':10,'I.C':10,'II':30,'III':30},
  'bac-biology':{'I.A':4,'I.B':6,'I.C':10,'I.D':10,'II.A':18,'II.B':12,'III.1':14,'III.2':16},
  'bac-history':{'I':30,'II':30,'III':30},
- 'bac-computing':{'I':20,'II.1':28,'II.2':6,'II.3':6,'III.1':10,'III.2':10,'III.3':10}
+ 'bac-computing':{'I':20,'II.1':28,'II.2':6,'II.3':6,'III.1':10,'III.2':10,'III.3':10},
+ 'bac-geography':{'I':30,'II.A':10,'II.B':20,'III':30},
+ 'bac-philosophy':{'I':30,'II':30,'III':30},
+ 'bac-foreign':{'R':40,'UE':30,'W':20}
 };
 for(const [name,want] of Object.entries(partPoints)){
  const b=JSON.parse(await readFile('public/education/exams/RO/'+name+'.json','utf8'));

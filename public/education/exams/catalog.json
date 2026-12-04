@@ -31,6 +31,24 @@
   {
    "country": "RO",
    "exam": "bac",
+   "subject": "foreign",
+   "file": "RO/bac-foreign.json",
+   "version": "930a39a20876ad6afc52f89495b8f02800835532c8b2e6599c48c7278b027f47",
+   "items": 59,
+   "title": "Bacalaureat — Proba C: limba engleză (B1–B2, citire și scriere)"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "geography",
+   "file": "RO/bac-geography.json",
+   "version": "6b302b10b3fcef5f0fadb4aee4f78b67362cdfb9a5ea0f5751f500fd3b2a9edc",
+   "items": 59,
+   "title": "Bacalaureat — Geografie: Europa, România, Uniunea Europeană"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
    "subject": "history",
    "file": "RO/bac-history.json",
    "version": "7cfc994275610775e960effaf2ba1899a9c73f5b1c99e287c56b94f75fb1ed4b",
@@ -45,6 +63,15 @@
    "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c",
    "items": 114,
    "title": "Bacalaureat — Matematică M_mate-info"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "philosophy",
+   "file": "RO/bac-philosophy.json",
+   "version": "b3bbec65299f4d8d4b8bd5238eae87ffc52279116e73f6453167583718d9409c",
+   "items": 58,
+   "title": "Bacalaureat — Filosofie (profil umanist)"
   },
   {
    "country": "RO",
@@ -83,5 +110,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "b2a6a5d3f485187cb1f5f5dc236727b109b019f5a2bd57b403466f37885220ff"
+ "version": "f255eda4238bb1690633062f591753cb71326163a28c96fa3dcf258228ff0387"
 }
