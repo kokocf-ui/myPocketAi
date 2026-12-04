@@ -467,9 +467,9 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 ## 2026-12-04 — divertisment (horoscop, sudoku/integrame), vestigii, corecție versionCode APK
 
 - Cerere: horoscop zilnic diferit pe zi, săptămânal/lunar pe zile ca pagini; reguli complete în aplicație pentru jocuri; integrame mai grele și variate; ștergerea vestigiilor; APK de test.
-- Ramura `arena/f5521aee-mypocketai`. PR #578 → main `4c97126`; deploy [47320619947](https://github.com/kokocf-ui/myPocketAi/actions/runs/47320619947) reușit, UI `pl9gfm`; APK [47320620203](https://github.com/kokocf-ui/myPocketAi/actions/runs/47320620203) v1.0.1915 (versionCode 501915) — **nu se instala** („pachet nevalid”): versionCode mai mic decât APK-urile de test publicate (501954).
+- Ramura `arena/f5521aee-mypocketai`. PR #578 → main `4c97126`; deploy [47320619947](https://github.com/kokocf-ui/myPocketAi/actions/runs/47320619947) reușit; APK [47320620203](https://github.com/kokocf-ui/myPocketAi/actions/runs/47320620203) v1.0.1915 — **nu se instala** („pachet nevalid”): versionCode mai mic decât APK-urile de test publicate (cel mai mare: 501954, education-test-47180979054).
 - PR #579 (workflow semnat: versionCode = max(500000+run, coduri publicate+1)) → main `5829cde`; release [47323169417](https://github.com/kokocf-ui/myPocketAi/actions/runs/47323169417) **v1.0.1917, versionCode 501955**, instalat cu succes de utilizator.
-- Teste: smoke jsdom divertisment (zi 8 blocuri, săptămână 7 pagini, lună 31; integrame dificil 20 / mediu 16), YAML validat cu node `yaml`.
+- Teste: verificări locale ale UI divertisment (horoscop zi/săptămână/lună, sudoku, integrame) și validarea YAML a workflow-ului cu node `yaml`; detaliile numerice nu au fost păstrate.
 
 ## 2026-12-04 — Educație Austria (AT), etapa 1: ani AT reali, registru oficial∩scris, Deutsch Volksschule 2–4
 
@@ -478,4 +478,5 @@ Acest fișier se completează la fiecare lucrare finalizată. Intrările sunt is
 - Livrat: denumiri AT (Volksschule Schulstufe / MS-AHS Klasse / AHS-Oberstufe / BHS 13); `EDUCATION_OFFICIAL_YEARS.AT` din Stundentafeln; `EDUCATION_TEACHING_YEARS.AT` = oficial ∩ scris; Deutsch 2/3/4 (36/34/34 lecții) după Deutsch Sprachbuch 2/3/4 (öbv, SBNr 215757/220422/225270). Audit: `EDUCATION_AT_AUDIT_2026-12-04.md`.
 - Build: deploy Cloudflare [47332660127](https://github.com/kokocf-ui/myPocketAi/actions/runs/47332660127) reușit (UI live din Worker); release semnat [47332660150](https://github.com/kokocf-ui/myPocketAi/actions/runs/47332660150) **v1.0.1918, versionCode 501956**: https://github.com/kokocf-ui/myPocketAi/releases/download/v1.0.1918/myPocketAI-signed-release.apk
 - Teste locale PASS: tests_austria_education (nou), tests_education_teaching_years, tests_literature_authored_packs, tests_literature_europe, tests_literature_seven_country_library, tests_seven_europe_literature, tests_math_europe_batch_2026, tests_math_batch4_western_isles_2026, tests_history_national_packs, build_literature_national_packs (133 pachete). CI PR: apk-debug, grade-curriculum PASS; school-matrix eșuează preexistent (coverage report învechit, pe toate ramurile din 2 dec.).
+- Corecție ulterioară (aceeași zi): exercițiul greșit „e oder ä: Gef_hr (die Gefahr)” din Deutsch 3 înlocuit cu „F_lder (das Feld)”; `LIT_NATIONAL_PACK_YEARS` nu trebuie schimbat — pachetele cu `units` din catalog înlocuiesc planul generic în `litProgram`.
 - Rămas pentru AT: Deutsch 5–12 + universitate, GPB, GWB, DGB/Informatik, Mathematik pe manual, Physik, Chemie, Biologie.

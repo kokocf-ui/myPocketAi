@@ -3,7 +3,7 @@
  "country": "AT",
  "stage": "beginner",
  "grade": "3",
- "version": "71649a8c9573086415a6d56560e142353ce5ec611c23c2131314d034237c84ae",
+ "version": "3ce6357dd811870b7e04777d901c778b21802907f20e6748b6af6a6b5b13439f",
  "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275",
  "sourceTitle": "Lehrplan der Volksschule (BGBl. Nr. 134/1963 i. d. F. BGBl. II Nr. 1/2023), Deutsch, 3. Schulstufe: (Zu-)Hören und Sprechen, Lesen, Verfassen von Texten, (Recht-)Schreiben und Sprachbetrachtung (Nomen mit Einzahl/Mehrzahl, Ableiten ä/ö/ü und äu, Nachsilben, Wortstamm, Personalformen, Zeitformen (Gegenwart, Mitvergangenheit, Vergangenheit, Zukunft), Dehnungs-h, Wortfamilien, Wörterbuch, Umstellprobe, Vorsilben, Doppelmitlaute, Beistrich, wörtliche Rede, Fürwörter, Erzählen, Überarbeiten, Anleitungen, Sachtexte, betontes Vorlesen). Kapitelabfolge nach dem approbierten Schulbuch Deutsch Sprachbuch 3 (Josef Freund, Martina Müller; öbv, Wien 2025), Schulbuchnummer 220422, approbiert mit Bescheid des BMBWF vom 14. Juni 2024 (GZ 2023-0.747.965) für die 3. Schulstufe, Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
  "status": "partial-original-material-independent-review-pending",
@@ -240,7 +240,7 @@
     "exercises": [
      "Leite ab: der Wolf – die …",
      "Leite ab: das Huhn – die …",
-     "e oder ä: Gef_hr (die Gefahr)?",
+     "e oder ä: F_lder (das Feld)?",
      "e oder ä: Schn_cke?",
      "Schreibe die Mehrzahl von Maus und Laus."
     ],
