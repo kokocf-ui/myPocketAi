@@ -4,11 +4,56 @@
   {
    "country": "RO",
    "exam": "bac",
+   "subject": "biology",
+   "file": "RO/bac-biology.json",
+   "version": "819d190c3e5457b9a3d37f6a3b3f0ab6ba3574843bbe4802fe9d645d088385c8",
+   "items": 68,
+   "title": "Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "chemistry",
+   "file": "RO/bac-chemistry.json",
+   "version": "5fab4cacb79c1478b086991fa7291208d2a7c6f443624d4c83496719e5116f33",
+   "items": 56,
+   "title": "Bacalaureat — Chimie organică"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "computing",
+   "file": "RO/bac-computing.json",
+   "version": "fcbb456f8a308796fb7d6ad7ae73f5651fa3b18518cb5d447b8e7a51b86d1447",
+   "items": 58,
+   "title": "Bacalaureat — Informatică C/C++ (matematică-informatică)"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "history",
+   "file": "RO/bac-history.json",
+   "version": "7cfc994275610775e960effaf2ba1899a9c73f5b1c99e287c56b94f75fb1ed4b",
+   "items": 81,
+   "title": "Bacalaureat — Istorie (profil umanist / pedagogic)"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
    "subject": "math",
    "file": "RO/bac-math.json",
    "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c",
    "items": 114,
    "title": "Bacalaureat — Matematică M_mate-info"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "physics",
+   "file": "RO/bac-physics.json",
+   "version": "a19bbc66076dced645aa0639758355982845eb21ff06aa53c41cc59453492bfb",
+   "items": 61,
+   "title": "Bacalaureat — Fizică (filiera teoretică, profil real)"
   },
   {
    "country": "RO",
@@ -38,5 +83,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "c5b00357b73d25c20c7f86a5daa1b34dd23fc88e1b2d63db92e867297c73e5e2"
+ "version": "b2a6a5d3f485187cb1f5f5dc236727b109b019f5a2bd57b403466f37885220ff"
 }

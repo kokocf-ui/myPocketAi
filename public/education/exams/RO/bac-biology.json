@@ -1,0 +1,1601 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "biology",
+ "language": "ro",
+ "title": "Bacalaureat — Biologie: Anatomie și fiziologie umană, genetică și ecologie umană",
+ "status": "review-pending",
+ "track": "anatomie-XI-XII",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Itemi ORIGINALI de antrenament după structura publică a probei E. d) Biologie. Varianta Biologie vegetală și animală (IX–X) va fi adăugată separat.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I.A",
+    "label": "Subiectul I · A · 4 puncte (completare)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I.B",
+    "label": "Subiectul I · B · 6 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "I.C",
+    "label": "Subiectul I · C · 10 puncte (alegere simplă)",
+    "points": 2,
+    "take": 5,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "I.D",
+    "label": "Subiectul I · D · 10 puncte (afirmații adevărate)",
+    "points": 10,
+    "take": 1,
+    "types": [
+     "multi"
+    ]
+   },
+   {
+    "id": "II.A",
+    "label": "Subiectul al II-lea · A · 18 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II.B",
+    "label": "Subiectul al II-lea · B · 12 puncte (genetică)",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III.1",
+    "label": "Subiectul al III-lea · 1 · 14 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III.2",
+    "label": "Subiectul al III-lea · 2 · 16 puncte",
+    "take": 1,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "relation",
+   "title": "Funcțiile de relație: sistemul nervos, analizatori, glande endocrine",
+   "lesson": {
+    "summary": "Sistemul nervos primește informații prin analizatori și comandă răspunsul prin reflexe. Măduva spinării și encefalul (trunchi cerebral, cerebel, diencefal, emisfere) au roluri distincte; glandele endocrine reglează funcțiile prin hormoni.",
+    "keyPoints": [
+     "Arc reflex: receptor → cale aferentă → centru → cale eferentă → efector.",
+     "Bulbul: centri respiratori, cardiaci, vasomotori; cerebelul: echilibru.",
+     "Conuri — culori; bastonașe — vedere nocturnă.",
+     "Miopie — lentile divergente; hipermetropie — convergente.",
+     "Insulina scade glicemia; tiroxina crește metabolismul."
+    ],
+    "formulas": [],
+    "example": "Lipsa insulinei ⇒ diabet zaharat."
+   }
+  },
+  {
+   "id": "locomotion",
+   "title": "Sistemul locomotor",
+   "lesson": {
+    "summary": "Oasele, articulațiile și mușchii asigură susținerea și mișcarea. Contracția fibrei musculare se bazează pe actină și miozină și consumă ATP; în efort intens apare acidul lactic.",
+    "keyPoints": [
+     "Osul lung: diafiză + două epifize; măduva roșie produce celulele sângelui.",
+     "Ligamentele leagă oase; tendoanele leagă mușchi de oase.",
+     "Biceps — flexor; triceps — extensor.",
+     "Rahitism: deficit de vitamina D."
+    ],
+    "formulas": [],
+    "example": "Entorsa = întinderea ligamentelor; luxația = deplasarea capetelor articulare."
+   }
+  },
+  {
+   "id": "digestion",
+   "title": "Digestia și absorbția",
+   "lesson": {
+    "summary": "Digestia transformă alimentele în nutrimente absorbabile: amilazele scindează amidonul, proteazele (pepsina, tripsina) proteinele, lipazele grăsimile. Absorbția are loc în intestinul subțire, prin vilozități.",
+    "keyPoints": [
+     "Saliva: amilaza salivară; stomac: pepsina + HCl.",
+     "Bila (din ficat) emulsionează lipidele, fără enzime.",
+     "Sucul pancreatic: tripsină, lipază, amilază.",
+     "Glucoza și aminoacizii → sânge; acizii grași → în principal limfă."
+    ],
+    "formulas": [],
+    "example": "Amidon → maltoză → glucoză."
+   }
+  },
+  {
+   "id": "circulation",
+   "title": "Circulația",
+   "lesson": {
+    "summary": "Inima pompează sângele prin marea și mica circulație. Sângele conține plasmă și elemente figurate; grupele sanguine ABO și Rh determină compatibilitatea transfuziilor.",
+    "keyPoints": [
+     "Mica circulație: VD → artera pulmonară → plămâni → venele pulmonare → AS.",
+     "Revoluția cardiacă: 0,8 s la 75 de bătăi/minut.",
+     "O(I) — donator universal; AB(IV) — primitor universal.",
+     "Debit cardiac = volum sistolic × frecvență."
+    ],
+    "formulas": [
+     "Q = VS · f"
+    ],
+    "example": "70 mL · 75 = 5,25 L/min."
+   }
+  },
+  {
+   "id": "respiration",
+   "title": "Respirația și excreția",
+   "lesson": {
+    "summary": "Ventilația pulmonară reînnoiește aerul alveolar; schimburile de gaze se fac prin difuziune. Rinichii formează urina prin filtrare, reabsorbție și secreție, menținând echilibrul mediului intern.",
+    "keyPoints": [
+     "CV = VC + VIR + VER; CPT = CV + VR.",
+     "Inspirația — activă; expirația de repaus — pasivă.",
+     "Nefron: glomerul, capsula Bowman, tubi.",
+     "Glucoza se reabsoarbe complet în tubul proximal."
+    ],
+    "formulas": [
+     "CV = VC + VIR + VER",
+     "Debit ventilator = VC · frecvență"
+    ],
+    "example": "500 + 1500 + 1500 = 3500 mL."
+   }
+  },
+  {
+   "id": "genetics",
+   "title": "Reproducere, genetică și ecologie umană",
+   "lesson": {
+    "summary": "Omul are 46 de cromozomi; bolile ereditare pot fi autozomale (albinism) sau legate de X (daltonism, hemofilie), iar anomaliile numerice produc sindroame (Down, Turner, Klinefelter). Problemele de genetică cer genotipuri, gameți, descendenți și probabilități.",
+    "keyPoints": [
+     "Grupele ABO: Lᴬ și Lᴮ codominante, i recesivă.",
+     "Tatăl dă X fiicelor și Y fiilor.",
+     "Down 47,+21; Klinefelter 47,XXY; Turner 45,X0.",
+     "Fecundația are loc în trompa uterină."
+    ],
+    "formulas": [
+     "Aa × Aa → 1 AA : 2 Aa : 1 aa"
+    ],
+    "example": "Lᴬi × Lᴮi ⇒ AB, A, B, O câte 25 %."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Simulări și recapitulare",
+   "lesson": {
+    "summary": "Simularea respectă distribuția punctajului: Subiectul I (4 + 6 + 10 + 10), Subiectul al II-lea (18 + 12), Subiectul al III-lea (14 + 16), plus 10 puncte din oficiu, în 3 ore.",
+    "keyPoints": [
+     "La problema de genetică scrie genotipuri, gameți și descendenți.",
+     "La calcule (volume respiratorii, debit cardiac) scrie formula și unitatea.",
+     "Minieseurile cer noțiunile date, folosite corect științific.",
+     "Programa diferă pentru Biologie vegetală și animală (IX–X)."
+    ],
+    "formulas": [],
+    "example": "Nota estimată = (punctaj + 10) / 10."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r01",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Centrii respiratori și cardiaci se află în:",
+   "choices": [
+    "talamus",
+    "cerebel",
+    "scoarța cerebrală",
+    "bulbul rahidian"
+   ],
+   "correct": 3,
+   "explanation": "Bulbul conține centrii vitali: respiratori, cardiaci, vasomotori."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r02",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Cerebelul are rol în:",
+   "choices": [
+    "menținerea echilibrului și coordonarea mișcărilor",
+    "vederea colorată",
+    "secreția de insulină",
+    "formarea urinei"
+   ],
+   "correct": 0,
+   "explanation": "Leziunile cerebelului produc tulburări de echilibru și de coordonare."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r03",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Celulele cu conuri din retină asigură:",
+   "choices": [
+    "echilibrul",
+    "vederea diurnă, colorată",
+    "auzul",
+    "vederea nocturnă"
+   ],
+   "correct": 1,
+   "explanation": "Bastonașele (cu rodopsină) funcționează la lumină slabă; conurile percep culorile."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r04",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Miopia se corectează cu lentile:",
+   "choices": [
+    "cilindrice obligatoriu",
+    "divergente",
+    "convergente",
+    "bifocale obligatoriu"
+   ],
+   "correct": 1,
+   "explanation": "În miopie imaginea se formează înaintea retinei; lentila divergentă o mută pe retină."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r05",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Hormonul care scade glicemia este:",
+   "choices": [
+    "insulina",
+    "glucagonul",
+    "tiroxina",
+    "adrenalina"
+   ],
+   "correct": 0,
+   "explanation": "Insulina, secretată de celulele β ale insulelor Langerhans, favorizează intrarea glucozei în celule."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-r06",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Hiposecreția de STH în copilărie determină:",
+   "choices": [
+    "boala Addison",
+    "nanismul hipofizar",
+    "gușa endemică",
+    "gigantismul"
+   ],
+   "correct": 1,
+   "explanation": "Hormonul de creștere (STH) insuficient în copilărie oprește creșterea, cu proporții corporale păstrate."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-r07",
+   "type": "single",
+   "chapter": "relation",
+   "prompt": "Receptorii auditivi se află în:",
+   "choices": [
+    "organul Corti din melc",
+    "vestibul",
+    "trompa lui Eustachio",
+    "timpan"
+   ],
+   "correct": 0,
+   "explanation": "Organul Corti, din urechea internă (cohlee), conține celulele senzoriale auditive."
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-r08",
+   "type": "multi",
+   "chapter": "relation",
+   "prompt": "Alegeți afirmațiile adevărate despre sistemul nervos.",
+   "choices": [
+    "Parasimpaticul accelerează ritmul cardiac",
+    "Substanța cenușie a măduvei spinării este situată central",
+    "Arcul reflex începe cu receptorul",
+    "Cerebelul secretă hormoni",
+    "Talamusul face parte din diencefal",
+    "Simpaticul produce midriază"
+   ],
+   "correct": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "explanation": "Parasimpaticul încetinește inima (bradicardie); cerebelul nu este glandă endocrină."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-r09",
+   "type": "match",
+   "chapter": "relation",
+   "prompt": "Asociază fiecare glandă endocrină cu un hormon secretat.",
+   "pairs": [
+    [
+     "Tiroida",
+     "tiroxina"
+    ],
+    [
+     "Pancreasul endocrin",
+     "insulina"
+    ],
+    [
+     "Medulosuprarenala",
+     "adrenalina"
+    ],
+    [
+     "Hipofiza",
+     "STH"
+    ]
+   ],
+   "explanation": "Fiecare glandă are hormoni caracteristici și boli specifice prin hipo- sau hipersecreție."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-r10",
+   "type": "open",
+   "chapter": "relation",
+   "prompt": "Completați spațiile libere: Hormonul secretat de pancreasul endocrin care scade glicemia se numește …; lipsa acestui hormon determină boala numită … .",
+   "barem": [
+    {
+     "text": "insulina",
+     "points": 2
+    },
+    {
+     "text": "diabet zaharat",
+     "points": 2
+    }
+   ],
+   "explanation": "Insulina este singurul hormon hipoglicemiant; deficitul ei produce diabetul zaharat."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-r11",
+   "type": "open",
+   "chapter": "relation",
+   "prompt": "Dați două exemple de componente ale encefalului; precizați câte o funcție pentru fiecare dintre componentele numite.",
+   "barem": [
+    {
+     "text": "Două componente corecte (de exemplu: bulbul, cerebelul)",
+     "points": 2
+    },
+    {
+     "text": "Câte o funcție corectă pentru fiecare (de exemplu: centri respiratori; echilibru)",
+     "points": 4
+    }
+   ],
+   "explanation": "Exemple: bulb — centri vitali; cerebel — echilibru și coordonare; hipotalamus — termoreglare; emisfere — activitate nervoasă superioară."
+  },
+  {
+   "part": "II.A",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-r12",
+   "type": "open",
+   "chapter": "relation",
+   "prompt": "Ochiul este componenta periferică a analizatorului vizual.\na) Numiți cele trei tunici ale globului ocular. (3p)\nb) Precizați rolul cristalinului. (2p)\nc) Explicați deosebirea dintre celulele cu conuri și cu bastonașe. (4p)\nd) Precizați cauza miopiei și modul de corectare. (4p)\ne) Alcătuiți un text de 4–6 enunțuri despre igiena analizatorului vizual, folosind corect noțiunile: retină, cristalin, acomodare. (5p)",
+   "barem": [
+    {
+     "text": "a) Sclerotica (cu cornee), coroida (cu iris și corp ciliar), retina",
+     "points": 3
+    },
+    {
+     "text": "b) Lentilă biconvexă care se acomodează pentru focalizarea imaginii pe retină",
+     "points": 2
+    },
+    {
+     "text": "c) Conuri: lumină intensă, culori; bastonașe: lumină slabă, alb-negru",
+     "points": 4
+    },
+    {
+     "text": "d) Glob ocular alungit/cristalin prea convergent; imagine înaintea retinei; lentile divergente",
+     "points": 4
+    },
+    {
+     "text": "e) Text corect științific, coerent, cu cele trei noțiuni",
+     "points": 5
+    }
+   ],
+   "explanation": "Acomodarea modifică curbura cristalinului; retina conține fotoreceptorii."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-l01",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Măduva roșie hematogenă se găsește în:",
+   "choices": [
+    "epifizele oaselor lungi și oasele late",
+    "diafiza oaselor la adult, exclusiv",
+    "tendoane",
+    "cartilajele articulare"
+   ],
+   "correct": 0,
+   "explanation": "Măduva roșie produce elementele figurate ale sângelui; la adult, în diafize se află măduva galbenă."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-l02",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Proteinele contractile ale fibrei musculare sunt:",
+   "choices": [
+    "keratina și albumina",
+    "colagenul și elastina",
+    "hemoglobina și mioglobina",
+    "actina și miozina"
+   ],
+   "correct": 3,
+   "explanation": "Alunecarea filamentelor de actină printre cele de miozină scurtează sarcomerul."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-l03",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Bicepsul brahial este, în raport cu antebrațul, un mușchi:",
+   "choices": [
+    "adductor al coapsei",
+    "respirator",
+    "extensor",
+    "flexor"
+   ],
+   "correct": 3,
+   "explanation": "Bicepsul flexează antebrațul pe braț; tricepsul îl extinde."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-l04",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Rahitismul este determinat de deficitul de vitamina:",
+   "choices": [
+    "D",
+    "C",
+    "K",
+    "A"
+   ],
+   "correct": 0,
+   "explanation": "Vitamina D este necesară absorbției calciului și mineralizării oaselor."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-l05",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Acumularea acidului lactic în mușchi este asociată cu:",
+   "choices": [
+    "digestia lipidelor",
+    "creșterea oaselor în lungime",
+    "coagularea sângelui",
+    "oboseala musculară"
+   ],
+   "correct": 3,
+   "explanation": "În efort intens, glicoliza anaerobă produce acid lactic."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-l06",
+   "type": "single",
+   "chapter": "locomotion",
+   "prompt": "Curbura exagerată a coloanei în regiunea toracală, cu concavitatea înainte, se numește:",
+   "choices": [
+    "scolioză",
+    "cifoză",
+    "entorsă",
+    "lordoză"
+   ],
+   "correct": 1,
+   "explanation": "Cifoza afectează regiunea toracală; lordoza — lombară; scolioza este o deviere laterală."
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-l07",
+   "type": "multi",
+   "chapter": "locomotion",
+   "prompt": "Alegeți afirmațiile adevărate despre sistemul locomotor.",
+   "choices": [
+    "Creșterea în lungime a oaselor se face la nivelul cartilajelor de creștere",
+    "Contracția musculară necesită ATP",
+    "Osul lung are o diafiză și două epifize",
+    "Mușchii scheletici sunt striați",
+    "Entorsa este o fractură completă",
+    "Tendoanele leagă oasele între ele"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "Ligamentele leagă oasele; tendoanele leagă mușchii de oase; entorsa este o întindere de ligamente."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-l08",
+   "type": "match",
+   "chapter": "locomotion",
+   "prompt": "Asociază fiecare afecțiune cu descrierea ei.",
+   "pairs": [
+    [
+     "Fractura",
+     "ruperea unui os"
+    ],
+    [
+     "Luxația",
+     "deplasarea suprafețelor articulare"
+    ],
+    [
+     "Entorsa",
+     "întinderea ligamentelor"
+    ],
+    [
+     "Scolioza",
+     "deviere laterală a coloanei"
+    ]
+   ],
+   "explanation": "Prim-ajutorul diferă: imobilizare pentru fracturi, reducere doar de către medic pentru luxații."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-l09",
+   "type": "open",
+   "chapter": "locomotion",
+   "prompt": "Completați spațiile libere: Mușchiul care flexează antebrațul pe braț este …, iar mușchiul antagonist, care extinde antebrațul, este … .",
+   "barem": [
+    {
+     "text": "bicepsul brahial",
+     "points": 2
+    },
+    {
+     "text": "tricepsul brahial",
+     "points": 2
+    }
+   ],
+   "explanation": "Mișcările se fac prin acțiunea mușchilor antagoniști."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-l10",
+   "type": "open",
+   "chapter": "locomotion",
+   "prompt": "Dați două exemple de afecțiuni ale sistemului locomotor; precizați pentru fiecare câte o manifestare sau o cauză.",
+   "barem": [
+    {
+     "text": "Două afecțiuni corecte (fractură, entorsă, luxație, scolioză, rahitism…)",
+     "points": 2
+    },
+    {
+     "text": "Câte o manifestare/cauză corectă pentru fiecare",
+     "points": 4
+    }
+   ],
+   "explanation": "De exemplu: rahitism — deficit de vitamina D; entorsă — întinderea ligamentelor după o mișcare bruscă."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-d01",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Amilaza salivară transformă:",
+   "choices": [
+    "proteinele în aminoacizi",
+    "lipidele în acizi grași",
+    "amidonul în maltoză",
+    "zaharoza în glucoză și fructoză"
+   ],
+   "correct": 2,
+   "explanation": "Amilaza salivară (ptialina) începe digestia amidonului în cavitatea bucală."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-d02",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Pepsina acționează asupra:",
+   "choices": [
+    "lipidelor, în intestin",
+    "amidonului, în gură",
+    "celulozei, în colon",
+    "proteinelor, în stomac"
+   ],
+   "correct": 3,
+   "explanation": "Pepsina, activată de HCl, scindează proteinele în peptide."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-d03",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Bila are rol în:",
+   "choices": [
+    "absorbția apei în colon",
+    "emulsionarea lipidelor",
+    "digestia proteinelor prin enzime proprii",
+    "producerea insulinei"
+   ],
+   "correct": 1,
+   "explanation": "Bila nu conține enzime; sărurile biliare emulsionează grăsimile și ușurează acțiunea lipazei."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-d04",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Bila este produsă de:",
+   "choices": [
+    "ficat",
+    "pancreas",
+    "stomac",
+    "vezica biliară"
+   ],
+   "correct": 0,
+   "explanation": "Ficatul produce bila; vezica biliară doar o depozitează și o concentrează."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-d05",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Absorbția majorității nutrimentelor are loc în:",
+   "choices": [
+    "stomac",
+    "intestinul gros",
+    "esofag",
+    "intestinul subțire"
+   ],
+   "correct": 3,
+   "explanation": "Vilozitățile intestinale măresc mult suprafața de absorbție."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-d06",
+   "type": "single",
+   "chapter": "digestion",
+   "prompt": "Tripsina este o enzimă a sucului:",
+   "choices": [
+    "biliar",
+    "salivar",
+    "gastric",
+    "pancreatic"
+   ],
+   "correct": 3,
+   "explanation": "Tripsina, din sucul pancreatic, continuă digestia proteinelor în intestinul subțire."
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-d07",
+   "type": "multi",
+   "chapter": "digestion",
+   "prompt": "Alegeți afirmațiile adevărate despre digestie.",
+   "choices": [
+    "Majoritatea acizilor grași ajung inițial în limfă",
+    "Digestia amidonului începe în stomac",
+    "Pepsina acționează în mediu acid",
+    "Glucoza se absoarbe în sânge",
+    "Bila conține amilază",
+    "Lipaza pancreatică scindează trigliceridele"
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "explanation": "Bila nu are enzime; digestia amidonului începe în cavitatea bucală."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-d08",
+   "type": "order",
+   "chapter": "digestion",
+   "prompt": "Ordonează segmentele tubului digestiv pe care le străbate bolul alimentar.",
+   "sequence": [
+    "Cavitatea bucală",
+    "Faringe",
+    "Esofag",
+    "Stomac",
+    "Intestin subțire",
+    "Intestin gros"
+   ],
+   "explanation": "Tubul digestiv începe cu cavitatea bucală și se termină cu intestinul gros (rect, anus)."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-d09",
+   "type": "open",
+   "chapter": "digestion",
+   "prompt": "Completați spațiile libere: Enzima din salivă care acționează asupra amidonului este …, iar produsul final al digestiei amidonului, absorbit în sânge, este … .",
+   "barem": [
+    {
+     "text": "amilaza salivară (ptialina)",
+     "points": 2
+    },
+    {
+     "text": "glucoza",
+     "points": 2
+    }
+   ],
+   "explanation": "Amidonul → maltoză (amilaze) → glucoză (maltaza intestinală)."
+  },
+  {
+   "part": "III.2",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-d10",
+   "type": "open",
+   "chapter": "digestion",
+   "prompt": "Digestia transformă alimentele în nutrimente.\na) Numiți trei sucuri digestive și precizați locul de acțiune al fiecăruia. (6p)\nb) Explicați rolul vilozităților intestinale. (3p)\nc) Precizați două boli ale sistemului digestiv și câte o măsură de prevenire. (4p)\nd) Construiți un minieseu de 4–6 enunțuri intitulat „Digestia proteinelor”, folosind noțiunile: pepsină, tripsină, aminoacizi. (3p)",
+   "barem": [
+    {
+     "text": "a) Trei sucuri cu locul corect (salivă — gură; suc gastric — stomac; suc pancreatic/intestinal, bilă — duoden)",
+     "points": 6
+    },
+    {
+     "text": "b) Măresc suprafața de absorbție; conțin capilare sanguine și limfatice",
+     "points": 3
+    },
+    {
+     "text": "c) Două boli (ulcer, hepatită, ciroză, toxiinfecție) cu prevenire corectă",
+     "points": 4
+    },
+    {
+     "text": "d) Minieseu corect științific, coerent, cu noțiunile cerute",
+     "points": 3
+    }
+   ],
+   "explanation": "Proteinele: pepsina (stomac) → peptide; tripsina și peptidazele (intestin) → aminoacizi, absorbiți în sânge."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-c01",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "Sângele oxigenat ajunge din plămâni în inimă prin:",
+   "choices": [
+    "venele cave, în atriul drept",
+    "venele pulmonare, în atriul stâng",
+    "artera pulmonară, în ventriculul drept",
+    "aortă, în ventriculul stâng"
+   ],
+   "correct": 1,
+   "explanation": "Mica circulație: VD → artera pulmonară → plămâni → venele pulmonare → AS."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-c02",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "Valva dintre atriul stâng și ventriculul stâng este:",
+   "choices": [
+    "valva semilunară aortică",
+    "valva bicuspidă (mitrală)",
+    "valva semilunară pulmonară",
+    "valva tricuspidă"
+   ],
+   "correct": 1,
+   "explanation": "Tricuspida se află în inima dreaptă; valvele semilunare la baza arterelor mari."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-c03",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "Hematiile au rol principal în:",
+   "choices": [
+    "transportul gazelor respiratorii",
+    "producerea anticorpilor",
+    "coagularea sângelui",
+    "fagocitoză"
+   ],
+   "correct": 0,
+   "explanation": "Hemoglobina din hematii leagă oxigenul și o parte din CO₂."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-c04",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "O persoană cu grupa sanguină O(I) are în plasmă:",
+   "choices": [
+    "nicio aglutinină",
+    "doar aglutinina α",
+    "doar aglutinina β",
+    "aglutininele α și β"
+   ],
+   "correct": 3,
+   "explanation": "Grupa O nu are aglutinogene pe hematii, dar are ambele aglutinine în plasmă; este donator universal."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-c05",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "Durata unei revoluții cardiace la o frecvență de 75 de bătăi/minut este:",
+   "choices": [
+    "75 s",
+    "1,2 s",
+    "0,4 s",
+    "0,8 s"
+   ],
+   "correct": 3,
+   "explanation": "60 s / 75 = 0,8 s: sistola atrială 0,1 s, sistola ventriculară 0,3 s, diastola generală 0,4 s."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-c06",
+   "type": "single",
+   "chapter": "circulation",
+   "prompt": "Primitorul universal este persoana cu grupa sanguină:",
+   "choices": [
+    "A(II)",
+    "AB(IV)",
+    "O(I)",
+    "B(III)"
+   ],
+   "correct": 1,
+   "explanation": "Grupa AB nu are aglutinine în plasmă, deci nu aglutinează hematiile primite."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-b-c07",
+   "type": "numeric",
+   "chapter": "circulation",
+   "prompt": "Calculați debitul cardiac, în litri pe minut, știind că volumul sistolic este 70 mL și frecvența cardiacă este 75 de bătăi/minut.",
+   "answer": 5.25,
+   "explanation": "Debit = 70 mL · 75 = 5250 mL/min = 5,25 L/min.",
+   "tolerance": 0.01
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-c08",
+   "type": "multi",
+   "chapter": "circulation",
+   "prompt": "Alegeți afirmațiile adevărate despre sistemul circulator.",
+   "choices": [
+    "Trombocitele participă la coagulare",
+    "Plasma reprezintă aproximativ 55 % din volumul sângelui",
+    "Aorta pleacă din ventriculul stâng",
+    "Leucocitele au rol de apărare",
+    "Diastola ventriculară este faza de ejecție",
+    "Artera pulmonară transportă sânge oxigenat"
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "Artera pulmonară transportă sânge neoxigenat; ejecția are loc în sistola ventriculară."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-c09",
+   "type": "match",
+   "chapter": "circulation",
+   "prompt": "Asociază fiecare element figurat cu rolul lui.",
+   "pairs": [
+    [
+     "Hematii",
+     "transportul oxigenului"
+    ],
+    [
+     "Leucocite",
+     "apărarea organismului"
+    ],
+    [
+     "Trombocite",
+     "coagularea sângelui"
+    ]
+   ],
+   "explanation": "Toate se formează în măduva roșie hematogenă."
+  },
+  {
+   "part": "I.B",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-c10",
+   "type": "open",
+   "chapter": "circulation",
+   "prompt": "Dați două exemple de boli ale sistemului circulator; precizați pentru fiecare câte o cauză sau o manifestare.",
+   "barem": [
+    {
+     "text": "Două boli corecte (infarct, ateroscleroză, hipertensiune, varice, anemie, leucemie…)",
+     "points": 2
+    },
+    {
+     "text": "Câte o cauză/manifestare corectă pentru fiecare",
+     "points": 4
+    }
+   ],
+   "explanation": "De exemplu: ateroscleroză — depuneri de colesterol în pereții arteriali; anemie — scăderea hemoglobinei."
+  },
+  {
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-c11",
+   "type": "open",
+   "chapter": "circulation",
+   "prompt": "Inima este organul central al sistemului circulator.\na) Precizați camerele inimii și tipul de sânge din fiecare jumătate. (4p)\nb) Descrieți traseul micii circulații. (4p)\nc) Calculați debitul cardiac al unei persoane cu volum sistolic de 80 mL și frecvență de 70 de bătăi/minut; scrieți etapele calculului. (3p)\nd) Explicați de ce persoana cu grupa O(I) este donator universal. (3p)",
+   "barem": [
+    {
+     "text": "a) Două atrii și două ventricule; dreapta — sânge neoxigenat, stânga — sânge oxigenat",
+     "points": 4
+    },
+    {
+     "text": "b) VD → artera pulmonară → capilarele pulmonare → venele pulmonare → AS",
+     "points": 4
+    },
+    {
+     "text": "c) 80 mL · 70 = 5600 mL/min = 5,6 L/min",
+     "points": 3
+    },
+    {
+     "text": "d) Hematiile nu au aglutinogene A și B, deci nu sunt aglutinate de plasma primitorului",
+     "points": 3
+    }
+   ],
+   "explanation": "Debitul cardiac = volum sistolic × frecvență cardiacă."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-x01",
+   "type": "single",
+   "chapter": "respiration",
+   "prompt": "Capacitatea vitală este suma dintre:",
+   "choices": [
+    "volumul curent, volumul inspirator de rezervă și volumul expirator de rezervă",
+    "volumul rezidual și volumul expirator de rezervă",
+    "capacitatea pulmonară totală și volumul curent",
+    "volumul curent și volumul rezidual"
+   ],
+   "correct": 0,
+   "explanation": "CV = VC + VIR + VER (în medie 500 + 1500 + 1500 = 3500 mL)."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-x02",
+   "type": "single",
+   "chapter": "respiration",
+   "prompt": "Schimburile de gaze din plămâni au loc la nivelul:",
+   "choices": [
+    "alveolelor pulmonare",
+    "traheei",
+    "laringelui",
+    "bronhiilor principale"
+   ],
+   "correct": 0,
+   "explanation": "Membrana alveolo-capilară, foarte subțire, permite difuziunea O₂ și CO₂."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-x03",
+   "type": "single",
+   "chapter": "respiration",
+   "prompt": "Unitatea structurală și funcțională a rinichiului este:",
+   "choices": [
+    "nefronul",
+    "sarcomerul",
+    "neuronul",
+    "alveola"
+   ],
+   "correct": 0,
+   "explanation": "Nefronul cuprinde corpusculul renal (glomerul + capsula Bowman) și tubii uriniferi."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-x04",
+   "type": "single",
+   "chapter": "respiration",
+   "prompt": "Glucoza din urina primară este reabsorbită, în mod normal, în:",
+   "choices": [
+    "glomerul",
+    "uretră",
+    "vezica urinară",
+    "tubul contort proximal"
+   ],
+   "correct": 3,
+   "explanation": "La o glicemie normală, toată glucoza filtrată se reabsoarbe în tubul proximal."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-x05",
+   "type": "single",
+   "chapter": "respiration",
+   "prompt": "În inspirația de repaus, diafragmul:",
+   "choices": [
+    "nu își modifică poziția",
+    "se contractă și coboară",
+    "se contractă și urcă",
+    "se relaxează și urcă"
+   ],
+   "correct": 1,
+   "explanation": "Contracția diafragmului mărește volumul toracic; expirația de repaus este pasivă."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-b-x06",
+   "type": "numeric",
+   "chapter": "respiration",
+   "prompt": "Calculați capacitatea vitală, în mL, pentru: volum curent 500 mL, volum inspirator de rezervă 1500 mL, volum expirator de rezervă 1500 mL.",
+   "answer": 3500,
+   "explanation": "CV = 500 + 1500 + 1500 = 3500 mL."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-b-x07",
+   "type": "numeric",
+   "chapter": "respiration",
+   "prompt": "Calculați debitul ventilator, în litri pe minut, pentru un volum curent de 500 mL și 16 respirații pe minut.",
+   "answer": 8,
+   "explanation": "Debit = 500 mL · 16 = 8000 mL/min = 8 L/min."
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-x08",
+   "type": "multi",
+   "chapter": "respiration",
+   "prompt": "Alegeți afirmațiile adevărate despre respirație și excreție.",
+   "choices": [
+    "Urina finală conține în mod normal glucoză",
+    "Rinichii participă la menținerea echilibrului hidric",
+    "Volumul rezidual nu poate fi expirat",
+    "Expirația de repaus este un proces activ",
+    "Urina primară se formează prin filtrare glomerulară",
+    "Hemoglobina transportă oxigenul"
+   ],
+   "correct": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "explanation": "Expirația de repaus este pasivă; urina normală nu conține glucoză."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-x09",
+   "type": "order",
+   "chapter": "respiration",
+   "prompt": "Ordonează etapele formării urinei.",
+   "sequence": [
+    "Filtrarea glomerulară",
+    "Reabsorbția tubulară",
+    "Secreția tubulară",
+    "Colectarea urinei finale în bazinet"
+   ],
+   "explanation": "Din aproximativ 180 L de urină primară pe zi rezultă circa 1,5 L de urină finală."
+  },
+  {
+   "part": "I.A",
+   "difficulty": 1,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-x10",
+   "type": "open",
+   "chapter": "respiration",
+   "prompt": "Completați spațiile libere: Unitatea structurală și funcțională a rinichiului se numește …; filtrarea sângelui are loc la nivelul … .",
+   "barem": [
+    {
+     "text": "nefron",
+     "points": 2
+    },
+    {
+     "text": "glomerulului (corpusculului renal)",
+     "points": 2
+    }
+   ],
+   "explanation": "Filtratul glomerular trece în capsula Bowman."
+  },
+  {
+   "part": "II.A",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-x11",
+   "type": "open",
+   "chapter": "respiration",
+   "prompt": "Volumele respiratorii ale unei persoane sunt: volum curent 500 mL, volum inspirator de rezervă 1800 mL, volum expirator de rezervă 1200 mL, volum rezidual 1500 mL.\na) Calculați capacitatea vitală. (4p)\nb) Calculați capacitatea pulmonară totală. (4p)\nc) Precizați rolul diafragmului în inspirație. (4p)\nd) Explicați cum se realizează schimbul de gaze la nivel alveolar. (6p)",
+   "barem": [
+    {
+     "text": "a) CV = 500 + 1800 + 1200 = 3500 mL",
+     "points": 4
+    },
+    {
+     "text": "b) CPT = CV + VR = 5000 mL",
+     "points": 4
+    },
+    {
+     "text": "c) Se contractă și coboară, mărind volumul cutiei toracice",
+     "points": 4
+    },
+    {
+     "text": "d) Difuziune pe baza diferenței de presiune parțială: O₂ din alveole în sânge, CO₂ din sânge în alveole",
+     "points": 6
+    }
+   ],
+   "explanation": "Capacitatea pulmonară totală include și volumul rezidual."
+  },
+  {
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-x12",
+   "type": "open",
+   "chapter": "respiration",
+   "prompt": "Sistemul excretor menține echilibrul mediului intern.\na) Numiți componentele unui nefron. (4p)\nb) Precizați trei etape ale formării urinei. (3p)\nc) Explicați de ce în urina finală a unei persoane sănătoase nu există glucoză. (4p)\nd) Precizați două boli ale sistemului excretor și câte o măsură de prevenire. (3p)",
+   "barem": [
+    {
+     "text": "a) Glomerul, capsula Bowman, tub contort proximal, ansa Henle, tub contort distal",
+     "points": 4
+    },
+    {
+     "text": "b) Filtrare glomerulară, reabsorbție tubulară, secreție tubulară",
+     "points": 3
+    },
+    {
+     "text": "c) Glucoza filtrată este reabsorbită complet în tubul proximal la glicemie normală",
+     "points": 4
+    },
+    {
+     "text": "d) Două boli (litiază renală, insuficiență renală, cistită…) cu prevenire corectă",
+     "points": 3
+    }
+   ],
+   "explanation": "Pragul renal al glucozei este depășit doar în hiperglicemie (de exemplu, în diabet)."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-g01",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Numărul de cromozomi din celulele somatice umane este:",
+   "choices": [
+    "48",
+    "44",
+    "46",
+    "23"
+   ],
+   "correct": 2,
+   "explanation": "23 de perechi: 22 de perechi de autozomi și o pereche de heterozomi (XX sau XY)."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-g02",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Sindromul Down este determinat de:",
+   "choices": [
+    "trisomia XXY",
+    "monosomia X",
+    "o mutație a cromozomului Y",
+    "trisomia cromozomului 21"
+   ],
+   "correct": 3,
+   "explanation": "Persoanele afectate au 47 de cromozomi, cu trei cromozomi 21."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-g03",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Daltonismul este o boală ereditară:",
+   "choices": [
+    "recesivă, legată de cromozomul X",
+    "legată de cromozomul Y",
+    "determinată de trisomie",
+    "dominantă, autozomală"
+   ],
+   "correct": 0,
+   "explanation": "Gena este pe cromozomul X; bărbații, cu un singur X, sunt mai des afectați."
+  },
+  {
+   "part": "I.C",
+   "difficulty": 1,
+   "time": 120,
+   "points": 2,
+   "id": "ro-bac-b-g04",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Cariotipul 45, X0 corespunde sindromului:",
+   "choices": [
+    "Klinefelter",
+    "Turner",
+    "Down",
+    "Edwards"
+   ],
+   "correct": 1,
+   "explanation": "Sindromul Turner apare la femei cu un singur cromozom X."
+  },
+  {
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-g05",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Fecundația are loc, în mod normal, în:",
+   "choices": [
+    "ovar",
+    "trompa uterină",
+    "vagin",
+    "uter"
+   ],
+   "correct": 1,
+   "explanation": "Zigotul se formează în treimea externă a trompei, apoi migrează spre uter."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "ro-bac-b-g06",
+   "type": "single",
+   "chapter": "genetics",
+   "prompt": "Alela pentru grupa sanguină O (i) este, față de alelele Lᴬ și Lᴮ:",
+   "choices": [
+    "dominantă",
+    "letală",
+    "codominantă",
+    "recesivă"
+   ],
+   "correct": 3,
+   "explanation": "Lᴬ și Lᴮ sunt codominante între ele și dominante față de i."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-b-g07",
+   "type": "numeric",
+   "chapter": "genetics",
+   "prompt": "Doi părinți sănătoși, heterozigoți pentru albinism (Aa), au un copil. Calculați probabilitatea, în procente, ca acesta să fie albinos.",
+   "answer": 25,
+   "explanation": "Aa × Aa → AA : 2Aa : aa; aa = 1/4 = 25 %."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "ro-bac-b-g08",
+   "type": "numeric",
+   "chapter": "genetics",
+   "prompt": "O mamă purtătoare de daltonism (XᴰXᵈ) și un tată cu vedere normală (XᴰY) au un băiat. Calculați probabilitatea, în procente, ca băiatul să fie daltonist.",
+   "answer": 50,
+   "explanation": "Băiatul primește Y de la tată și unul dintre cei doi X ai mamei: Xᵈ cu probabilitatea 1/2."
+  },
+  {
+   "part": "I.D",
+   "difficulty": 2,
+   "time": 240,
+   "points": 10,
+   "id": "ro-bac-b-g09",
+   "type": "multi",
+   "chapter": "genetics",
+   "prompt": "Alegeți afirmațiile adevărate despre genetica umană.",
+   "choices": [
+    "Grupa AB are genotipul LᴬLᴮ",
+    "Hemofilia este legată de cromozomul X",
+    "Sindromul Down afectează doar băieții",
+    "Bărbații au doi cromozomi X",
+    "Mutațiile pot fi provocate de radiații",
+    "Sindromul Klinefelter are cariotipul 47, XXY"
+   ],
+   "correct": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "explanation": "Bărbații au XY; sindromul Down afectează ambele sexe."
+  },
+  {
+   "part": null,
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "id": "ro-bac-b-g10",
+   "type": "match",
+   "chapter": "genetics",
+   "prompt": "Asociază fiecare sindrom cu cariotipul lui.",
+   "pairs": [
+    [
+     "Down",
+     "47, +21"
+    ],
+    [
+     "Klinefelter",
+     "47, XXY"
+    ],
+    [
+     "Turner",
+     "45, X0"
+    ]
+   ],
+   "explanation": "Anomaliile numerice apar prin nedisjuncția cromozomilor în meioză."
+  },
+  {
+   "part": "II.B",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-g11",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "O femeie cu grupa sanguină A, heterozigotă, se căsătorește cu un bărbat cu grupa B, heterozigot.\na) Scrieți genotipurile părinților. (2p)\nb) Scrieți tipurile de gameți formați de fiecare părinte. (2p)\nc) Precizați genotipurile și fenotipurile posibile ale copiilor. (4p)\nd) Calculați probabilitatea ca un copil să aibă grupa O(I). (2p)\ne) Precizați grupa sanguină compatibilă pentru transfuzie la un copil cu grupa AB, în afara grupei proprii. (2p)",
+   "barem": [
+    {
+     "text": "a) Mama Lᴬi, tatăl Lᴮi",
+     "points": 2
+    },
+    {
+     "text": "b) Mama: Lᴬ și i; tatăl: Lᴮ și i",
+     "points": 2
+    },
+    {
+     "text": "c) LᴬLᴮ (AB), Lᴬi (A), Lᴮi (B), ii (O)",
+     "points": 4
+    },
+    {
+     "text": "d) 1/4 = 25 %",
+     "points": 2
+    },
+    {
+     "text": "e) O(I), A(II) sau B(III) — primitor universal (în practică se preferă grupa identică)",
+     "points": 2
+    }
+   ],
+   "explanation": "Alelele Lᴬ și Lᴮ sunt codominante; i este recesivă."
+  },
+  {
+   "part": "II.B",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-g12",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Daltonismul este determinat de o genă recesivă (d) localizată pe cromozomul X. O femeie cu vedere normală, al cărei tată era daltonist, se căsătorește cu un bărbat cu vedere normală.\na) Scrieți genotipurile celor doi soți. (2p)\nb) Scrieți tipurile de gameți. (2p)\nc) Precizați probabilitatea ca un fiu să fie daltonist. (3p)\nd) Precizați probabilitatea ca o fiică să fie daltonistă și explicați. (3p)\ne) Numiți o altă boală ereditară legată de cromozomul X. (2p)",
+   "barem": [
+    {
+     "text": "a) Femeia XᴰXᵈ (a primit Xᵈ de la tată), bărbatul XᴰY",
+     "points": 2
+    },
+    {
+     "text": "b) Femeia: Xᴰ, Xᵈ; bărbatul: Xᴰ, Y",
+     "points": 2
+    },
+    {
+     "text": "c) 50 %",
+     "points": 3
+    },
+    {
+     "text": "d) 0 %: fiicele primesc Xᴰ de la tată (50 % sunt purtătoare)",
+     "points": 3
+    },
+    {
+     "text": "e) Hemofilia",
+     "points": 2
+    }
+   ],
+   "explanation": "Tatăl transmite cromozomul X tuturor fiicelor și cromozomul Y tuturor fiilor."
+  },
+  {
+   "part": "III.2",
+   "difficulty": 2,
+   "time": 900,
+   "points": 5,
+   "id": "ro-bac-b-g13",
+   "type": "open",
+   "chapter": "genetics",
+   "prompt": "Reproducerea și ereditatea asigură continuitatea speciei.\na) Precizați gonadele umane și câte un hormon secretat de fiecare. (4p)\nb) Precizați momentul ovulației într-un ciclu ovarian de 28 de zile. (2p)\nc) Explicați apariția sindromului Down, precizând cariotipul. (4p)\nd) Precizați două infecții cu transmitere sexuală și o măsură de prevenire. (4p)\ne) Alcătuiți un text de 4–6 enunțuri despre sfatul genetic, folosind noțiunile: cariotip, mutație, risc. (2p)",
+   "barem": [
+    {
+     "text": "a) Testicule — testosteron; ovare — estrogeni/progesteron",
+     "points": 4
+    },
+    {
+     "text": "b) În jurul zilei a 14-a",
+     "points": 2
+    },
+    {
+     "text": "c) Nedisjuncția perechii 21 în meioză; 47, +21",
+     "points": 4
+    },
+    {
+     "text": "d) Sifilis, gonoree, infecția HIV…; prevenire: protecție, control medical",
+     "points": 4
+    },
+    {
+     "text": "e) Text corect, coerent, cu noțiunile cerute",
+     "points": 2
+    }
+   ],
+   "explanation": "Riscul de nedisjuncție crește cu vârsta mamei."
+  }
+ ],
+ "version": "819d190c3e5457b9a3d37f6a3b3f0ab6ba3574843bbe4802fe9d645d088385c8"
+}
