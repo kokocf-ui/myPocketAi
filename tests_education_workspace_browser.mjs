@@ -147,7 +147,8 @@ try{
  await page.locator('.exam-quiz-launch').click();
  const session=page.locator('dialog.exam-session-dialog[open]');await session.locator('.exam-question').waitFor();
  for(let guard=0;guard<12;guard++){
-  await session.locator('.exam-question input').first().check();
+  const choice=session.locator('.exam-question input[type="radio"], .exam-question input[type="checkbox"]');
+  if(await choice.count())await choice.first().check();else await session.locator('.exam-question input.exam-numeric').first().fill('0');
   await session.getByRole('button',{name:'Verifică',exact:true}).click();await session.locator('.exam-feedback').waitFor();
   const next=session.getByRole('button',{name:'Următor →'});if(await next.count()){await next.click();continue}
   await session.getByRole('button',{name:'✓ Vezi rezultatul'}).click();break;

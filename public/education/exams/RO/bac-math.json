@@ -1,0 +1,2462 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "bac",
+ "subject": "math",
+ "language": "ro",
+ "title": "Bacalaureat — Matematică M_mate-info",
+ "status": "review-pending",
+ "track": "M_mate-info",
+ "source": "https://www.edu.ro/bacalaureat",
+ "notice": "Itemi ORIGINALI de antrenament, construiți după modelul public 2026 al probei E. c) M_mate-info. Nu sunt subiecte oficiale; pentru M_științe-ale-naturii, M_tehnologic și M_pedagogic programa este mai restrânsă — verifică programa profilului tău.",
+ "simulation": {
+  "minutes": 180,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I",
+    "label": "Subiectul I · 30 de puncte",
+    "points": 5,
+    "take": 6,
+    "types": [
+     "numeric",
+     "single"
+    ]
+   },
+   {
+    "id": "II.1",
+    "label": "Subiectul al II-lea · problema 1 (matrice, sisteme) · 15 puncte",
+    "take": 3,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "II.2",
+    "label": "Subiectul al II-lea · problema 2 (legi de compoziție, polinoame) · 15 puncte",
+    "take": 3,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III.1",
+    "label": "Subiectul al III-lea · problema 1 (derivate, studiul funcțiilor) · 15 puncte",
+    "take": 3,
+    "types": [
+     "open"
+    ]
+   },
+   {
+    "id": "III.2",
+    "label": "Subiectul al III-lea · problema 2 (primitive, integrale) · 15 puncte",
+    "take": 3,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "numbers",
+   "title": "Numere, progresii, ecuații, combinatorică",
+   "lesson": {
+    "summary": "Subiectul I începe aproape mereu cu calcule rapide: numere complexe, progresii, logaritmi, ecuații exponențiale, numărare și probabilități. Fiecare cerință valorează 5 puncte și se rezolvă în câteva rânduri, dar se punctează doar dacă scrii pașii.",
+    "keyPoints": [
+     "Progresie aritmetică: aₙ = a₁ + (n − 1)r; trei termeni consecutivi: 2b = a + c.",
+     "Progresie geometrică: bₙ = b₁ · qⁿ⁻¹; trei termeni consecutivi: b² = ac.",
+     "Numere complexe: i² = −1, |a + bi| = √(a² + b²), z · z̄ = |z|².",
+     "Logaritmi: condițiile de existență se scriu ÎNAINTE de rezolvare.",
+     "Probabilitate = cazuri favorabile / cazuri posibile."
+    ],
+    "formulas": [
+     "Sₙ = n(a₁ + aₙ)/2",
+     "Sₙ = b₁(qⁿ − 1)/(q − 1), q ≠ 1",
+     "log_a x = y ⇔ aʸ = x",
+     "Pₙ = n!, Aₙᵏ = n!/(n − k)!, Cₙᵏ = n!/(k!(n − k)!)",
+     "Tₖ₊₁ = Cₙᵏ aⁿ⁻ᵏ bᵏ"
+    ],
+    "example": "log₃(x + 1) = 2: condiția x > −1, apoi x + 1 = 9, x = 8 ∈ (−1, +∞)."
+   }
+  },
+  {
+   "id": "functions",
+   "title": "Funcții și grafice",
+   "lesson": {
+    "summary": "Funcția de gradul I și funcția de gradul al II-lea apar în fiecare variantă: valori, intersecții cu axele, vârful parabolei, compunere, inversă.",
+    "keyPoints": [
+     "f(x) = ax + b: crescătoare pentru a > 0, descrescătoare pentru a < 0.",
+     "Parabola y = ax² + bx + c are vârful V(−b/(2a), −Δ/(4a)).",
+     "Graficul intersectează Ox în soluțiile ecuației f(x) = 0; tangent la Ox ⇔ Δ = 0.",
+     "(f ∘ g)(x) = f(g(x)) — întâi se aplică g.",
+     "f⁻¹(b) = a ⇔ f(a) = b."
+    ],
+    "formulas": [
+     "Δ = b² − 4ac",
+     "x₁ + x₂ = −b/a, x₁x₂ = c/a",
+     "x_V = −b/(2a), y_V = −Δ/(4a)"
+    ],
+    "example": "f(x) = x² − 6x + 10: a = 1 > 0, minimul este y_V = −(36 − 40)/4 = 1, atins în x = 3."
+   }
+  },
+  {
+   "id": "geometry",
+   "title": "Geometrie analitică, vectori, trigonometrie",
+   "lesson": {
+    "summary": "Ultimele cerințe de la Subiectul I sunt de geometrie: distanțe și drepte în reperul cartezian, vectori și rezolvarea triunghiului cu sinus și cosinus.",
+    "keyPoints": [
+     "Distanța AB = √((x_B − x_A)² + (y_B − y_A)²); mijlocul are coordonatele mediile coordonatelor.",
+     "Panta m = (y_B − y_A)/(x_B − x_A); paralele: pante egale; perpendiculare: m₁m₂ = −1.",
+     "Vectori: u · v = x₁x₂ + y₁y₂; coliniari ⇔ x₁/x₂ = y₁/y₂.",
+     "sin²x + cos²x = 1; semnul se alege după cadran.",
+     "Teorema cosinusului și aria cu sinus rezolvă triunghiurile oarecare."
+    ],
+    "formulas": [
+     "y − y₀ = m(x − x₀)",
+     "a² = b² + c² − 2bc cos A",
+     "A = (1/2) · b · c · sin A",
+     "a / sin A = 2R"
+    ],
+    "example": "AB = 3, AC = 5, A = 60°: BC² = 9 + 25 − 2 · 3 · 5 · 1/2 = 19, deci BC = √19."
+   }
+  },
+  {
+   "id": "algebra",
+   "title": "Matrice, determinanți, sisteme",
+   "lesson": {
+    "summary": "Prima problemă de la Subiectul al II-lea lucrează cu o matrice care depinde de un parametru: calculezi un determinant (a), demonstrezi o relație (b) și determini parametrul sau rezolvi un sistem (c).",
+    "keyPoints": [
+     "Produsul matricelor se face „linie pe coloană”; în general AB ≠ BA.",
+     "det(AB) = det A · det B; det(kA) = kⁿ det A pentru ordinul n.",
+     "A este inversabilă ⇔ det A ≠ 0; A⁻¹ = (1/det A) · A*.",
+     "Sistem pătratic cu det ≠ 0: compatibil determinat (Cramer).",
+     "La (c), refolosește rezultatele de la (a) și (b)."
+    ],
+    "formulas": [
+     "det (a b; c d) = ad − bc",
+     "Sarrus pentru ordinul 3",
+     "(a b; c d)⁻¹ = (1/(ad − bc)) · (d −b; −c a)",
+     "x = Δx/Δ, y = Δy/Δ, z = Δz/Δ"
+    ],
+    "example": "det (1 1 1; 1 2 3; 1 a 9) = 10 − 2a, deci sistemul are soluție unică pentru a ≠ 5."
+   }
+  },
+  {
+   "id": "structures",
+   "title": "Legi de compoziție și polinoame",
+   "lesson": {
+    "summary": "A doua problemă de la Subiectul al II-lea este fie o lege de compoziție (calcul, element neutru, ecuații), fie un polinom (valori, rest, rădăcini, Viète).",
+    "keyPoints": [
+     "Încearcă să scrii legea sub formă factorizată, de exemplu x ∗ y = (x − 2)(y − 2) + 2.",
+     "Elementul neutru e verifică x ∗ e = e ∗ x = x pentru orice x.",
+     "Pentru o lege asociativă, x ∗ x ∗ x se calculează pas cu pas.",
+     "Teorema restului: restul împărțirii lui f la X − a este f(a).",
+     "Viète: pentru aX³ + bX² + cX + d, S₁ = −b/a, S₂ = c/a, S₃ = −d/a."
+    ],
+    "formulas": [
+     "f = (X − a)q + f(a)",
+     "x₁ + x₂ + x₃ = −b/a",
+     "x₁x₂ + x₁x₃ + x₂x₃ = c/a",
+     "x₁x₂x₃ = −d/a"
+    ],
+    "example": "f = X³ − 4X² + 5X − 2: f(1) = 0, f = (X − 1)²(X − 2), rădăcinile sunt 1 (dublă) și 2."
+   }
+  },
+  {
+   "id": "analysis",
+   "title": "Analiză matematică: limite, derivate, studiul funcțiilor",
+   "lesson": {
+    "summary": "Prima problemă de la Subiectul al III-lea cere de obicei derivata (a), o tangentă, o limită sau o asimptotă (b) și o inegalitate sau un număr de soluții, obținute din monotonie (c).",
+    "keyPoints": [
+     "Ecuația tangentei în x₀: y − f(x₀) = f′(x₀)(x − x₀).",
+     "Semnul lui f′ dă monotonia; schimbarea semnului dă punctele de extrem.",
+     "Asimptotă oblică: m = lim f(x)/x, n = lim (f(x) − mx).",
+     "Inegalitățile de tipul f(x) ≥ k se demonstrează cu minimul global.",
+     "L’Hospital se aplică doar în cazurile 0/0 sau ∞/∞."
+    ],
+    "formulas": [
+     "(uv)′ = u′v + uv′",
+     "(u/v)′ = (u′v − uv′)/v²",
+     "(eˣ)′ = eˣ, (ln x)′ = 1/x",
+     "(sin x)′ = cos x, (cos x)′ = −sin x",
+     "lim sin x / x = 1 pentru x → 0"
+    ],
+    "example": "f(x) = x − ln x: f′(x) = (x − 1)/x, minim în x = 1, deci x − ln x ≥ 1 pentru orice x > 0."
+   }
+  },
+  {
+   "id": "integrals",
+   "title": "Primitive și integrale",
+   "lesson": {
+    "summary": "A doua problemă de la Subiectul al III-lea cere o integrală definită (a), o primitivă verificată prin derivare sau o integrală mai complexă (b) și o arie sau o limită (c).",
+    "keyPoints": [
+     "F este primitivă a lui f ⇔ F′ = f; verificarea se face prin derivare.",
+     "Formula Leibniz–Newton: ∫ₐᵇ f(x) dx = F(b) − F(a).",
+     "Integrarea prin părți: ∫ f g′ = f g − ∫ f′ g.",
+     "Aria sub grafic: ∫ₐᵇ |f(x)| dx; verifică semnul funcției pe interval.",
+     "Pentru x/(x² + 1) folosește primitiva (1/2) ln(x² + 1)."
+    ],
+    "formulas": [
+     "∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C",
+     "∫ (1/x) dx = ln|x| + C",
+     "∫ eˣ dx = eˣ + C",
+     "∫ sin x dx = −cos x + C",
+     "∫ 1/(1 + x²) dx = arctg x + C"
+    ],
+    "example": "∫₀¹ x eˣ dx = (x − 1)eˣ |₀¹ = 0 − (−1) = 1."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Simulări și recapitulare",
+   "lesson": {
+    "summary": "Simularea are structura probei M_mate-info: 6 cerințe la Subiectul I, câte 6 cerințe la Subiectele al II-lea și al III-lea, fiecare de 5 puncte, plus 10 puncte din oficiu, în 3 ore.",
+    "keyPoints": [
+     "Rezervă aproximativ 40 de minute pentru Subiectul I, 60 pentru al II-lea și 70 pentru al III-lea.",
+     "La Subiectele II și III, cerința (c) folosește aproape mereu rezultatul de la (a) sau (b).",
+     "Orice rezolvare corectă, chiar diferită de barem, primește punctajul.",
+     "Nu se acordă fracțiuni de punct, dar se dau punctaje parțiale pe pași.",
+     "Lasă 10 minute la final pentru verificarea calculelor."
+    ],
+    "example": "Nota estimată = (punctaj + 10) / 10; de exemplu 72 de puncte din 90 ⇒ nota 8,20."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ro-bac-m-n01",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real x pentru care numerele x, 6 și 2x + 3 sunt, în această ordine, termeni consecutivi ai unei progresii aritmetice.",
+   "answer": 3,
+   "accept": [],
+   "explanation": "Termenul din mijloc este media aritmetică a vecinilor: 2 · 6 = x + 2x + 3, deci 3x = 9 și x = 3.",
+   "steps": [
+    "Condiția: 2b = a + c.",
+    "12 = 3x + 3.",
+    "x = 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n02",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Într-o progresie geometrică (bₙ) cu b₁ = 3 și rația q = 2, calculați b₅.",
+   "answer": 48,
+   "accept": [],
+   "explanation": "bₙ = b₁ · qⁿ⁻¹, deci b₅ = 3 · 2⁴ = 48.",
+   "steps": [
+    "Formula termenului general: bₙ = b₁ · qⁿ⁻¹.",
+    "b₅ = 3 · 16 = 48."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n03",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați suma primilor 10 termeni ai progresiei aritmetice (aₙ) cu a₁ = 2 și rația r = 3.",
+   "answer": 155,
+   "accept": [],
+   "explanation": "Sₙ = n(2a₁ + (n − 1)r)/2 = 10 · (4 + 27)/2 = 155.",
+   "steps": [
+    "Sₙ = n(2a₁ + (n − 1)r)/2.",
+    "S₁₀ = 10 · 31 / 2 = 155."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n04",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați modulul numărului complex z = 3 − 4i.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "|a + bi| = √(a² + b²) = √(9 + 16) = 5.",
+   "steps": [
+    "|z| = √(3² + (−4)²).",
+    "√25 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n05",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră numărul complex z = 2 + i. Calculați z · z̄, unde z̄ este conjugatul lui z.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "z · z̄ = |z|² = 2² + 1² = 5.",
+   "steps": [
+    "z̄ = 2 − i.",
+    "(2 + i)(2 − i) = 4 − i² = 4 + 1 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n06",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați partea imaginară a numărului complex (1 + i)².",
+   "answer": 2,
+   "accept": [],
+   "explanation": "(1 + i)² = 1 + 2i + i² = 2i, deci partea imaginară este 2.",
+   "steps": [
+    "Dezvoltă pătratul: 1 + 2i + i².",
+    "i² = −1 ⇒ (1 + i)² = 2i.",
+    "Im = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n07",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați log₂ 8 + log₃ 9.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "log₂ 8 = 3, pentru că 2³ = 8; log₃ 9 = 2, pentru că 3² = 9. Suma este 5.",
+   "steps": [
+    "log₂ 8 = 3.",
+    "log₃ 9 = 2.",
+    "3 + 2 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n08",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Rezolvați în mulțimea numerelor reale ecuația 2ˣ⁺¹ = 16.",
+   "answer": 3,
+   "accept": [],
+   "explanation": "16 = 2⁴, deci x + 1 = 4 și x = 3 (funcția exponențială este injectivă).",
+   "steps": [
+    "Scrie 16 ca putere a lui 2: 2⁴.",
+    "Egalează exponenții: x + 1 = 4.",
+    "x = 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n09",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Rezolvați în mulțimea numerelor reale ecuația log₃(x + 1) = 2.",
+   "answer": 8,
+   "accept": [],
+   "explanation": "Condiția de existență: x > −1. Din definiția logaritmului, x + 1 = 3² = 9, deci x = 8, care verifică condiția.",
+   "steps": [
+    "Condiție: x + 1 > 0.",
+    "x + 1 = 3² = 9.",
+    "x = 8 ∈ (−1, +∞)."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n10",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul submulțimilor cu 2 elemente ale unei mulțimi cu 5 elemente.",
+   "answer": 10,
+   "accept": [],
+   "explanation": "C₅² = 5 · 4 / 2 = 10.",
+   "steps": [
+    "Submulțimile neordonate se numără cu combinări.",
+    "C₅² = 5!/(2! · 3!) = 10."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n11",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "În câte moduri pot fi aleși un președinte și un secretar dintr-un grup de 6 persoane?",
+   "answer": 30,
+   "accept": [],
+   "explanation": "Contează ordinea (funcții diferite), deci aranjamente: A₆² = 6 · 5 = 30.",
+   "steps": [
+    "Ordinea contează ⇒ aranjamente.",
+    "A₆² = 6 · 5 = 30."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n12",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați probabilitatea ca, alegând un număr din mulțimea {1, 2, 3, …, 20}, acesta să fie multiplu de 4.",
+   "answer": "1/4",
+   "accept": [
+    "0,25",
+    "0.25"
+   ],
+   "explanation": "Multiplii de 4 sunt 4, 8, 12, 16, 20 — 5 cazuri favorabile din 20 posibile: 5/20 = 1/4.",
+   "steps": [
+    "Cazuri posibile: 20.",
+    "Cazuri favorabile: 4, 8, 12, 16, 20 ⇒ 5.",
+    "p = 5/20 = 1/4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n13",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați ∛64 − √9.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "∛64 = 4 și √9 = 3, deci diferența este 1.",
+   "steps": [
+    "∛64 = 4, pentru că 4³ = 64.",
+    "√9 = 3.",
+    "4 − 3 = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n14",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 3,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați termenul care nu îl conține pe x din dezvoltarea binomului (x + 1/x)⁴.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "Tₖ₊₁ = C₄ᵏ · x⁴⁻ᵏ · x⁻ᵏ = C₄ᵏ · x⁴⁻²ᵏ; exponentul este 0 pentru k = 2, deci termenul este C₄² = 6.",
+   "steps": [
+    "Termenul general: C₄ᵏ x⁴⁻²ᵏ.",
+    "4 − 2k = 0 ⇒ k = 2.",
+    "C₄² = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-n15",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Numărul permutărilor unei mulțimi cu 4 elemente este:",
+   "choices": [
+    "4",
+    "12",
+    "24",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "Pₙ = n!, deci P₄ = 4! = 24.",
+   "steps": [
+    "Pₙ = n!.",
+    "4! = 1 · 2 · 3 · 4 = 24."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f01",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = 2x − 3. Determinați numărul real a pentru care f(a) = 5.",
+   "answer": 4,
+   "accept": [],
+   "explanation": "2a − 3 = 5 ⇒ 2a = 8 ⇒ a = 4.",
+   "steps": [
+    "Scrie f(a) = 2a − 3.",
+    "2a − 3 = 5.",
+    "a = 4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f02",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați abscisa vârfului parabolei asociate funcției f : ℝ → ℝ, f(x) = x² − 4x + 3.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "x_V = −b/(2a) = 4/2 = 2.",
+   "steps": [
+    "x_V = −b / (2a).",
+    "a = 1, b = −4 ⇒ x_V = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f03",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați valoarea minimă a funcției f : ℝ → ℝ, f(x) = x² − 6x + 10.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "a > 0, deci minimul se atinge în x_V = 3: f(3) = 9 − 18 + 10 = 1 (sau y_V = −Δ/(4a) = −(36 − 40)/4 = 1).",
+   "steps": [
+    "x_V = 3.",
+    "f(3) = 1.",
+    "Alternativ: −Δ/(4a) = 4/4 = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f04",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real pozitiv m pentru care ecuația x² − mx + 4 = 0 are două soluții reale egale.",
+   "answer": 4,
+   "accept": [],
+   "explanation": "Soluții egale ⇔ Δ = 0: m² − 16 = 0, deci m = ±4; valoarea pozitivă este m = 4.",
+   "steps": [
+    "Δ = m² − 16.",
+    "Δ = 0 ⇒ m = ±4.",
+    "m > 0 ⇒ m = 4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f05",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră funcțiile f, g : ℝ → ℝ, f(x) = 3x + 1 și g(x) = x − 2. Calculați (f ∘ g)(3).",
+   "answer": 4,
+   "accept": [],
+   "explanation": "(f ∘ g)(3) = f(g(3)) = f(1) = 4.",
+   "steps": [
+    "g(3) = 1.",
+    "f(1) = 3 · 1 + 1 = 4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f06",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Funcția f : ℝ → ℝ, f(x) = 2x + 4 este bijectivă. Calculați f⁻¹(10).",
+   "answer": 3,
+   "accept": [],
+   "explanation": "f⁻¹(10) = a ⇔ f(a) = 10 ⇔ 2a + 4 = 10 ⇔ a = 3.",
+   "steps": [
+    "f⁻¹(10) este numărul a cu f(a) = 10.",
+    "2a + 4 = 10 ⇒ a = 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f07",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați suma absciselor punctelor de intersecție a graficului funcției f(x) = x² − 5x + 6 cu axa Ox.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "Abscisele sunt rădăcinile ecuației x² − 5x + 6 = 0, adică 2 și 3; suma lor este 5 (relațiile lui Viète: S = −b/a).",
+   "steps": [
+    "Intersecția cu Ox: f(x) = 0.",
+    "x₁ + x₂ = −b/a = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f08",
+   "type": "single",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Funcția f : ℝ → ℝ, f(x) = −2x + 5 este:",
+   "choices": [
+    "pară",
+    "constantă",
+    "strict descrescătoare",
+    "strict crescătoare"
+   ],
+   "correct": 2,
+   "explanation": "Coeficientul lui x este −2 < 0, deci funcția de gradul I este strict descrescătoare.",
+   "steps": [
+    "Funcția de gradul I f(x) = ax + b este crescătoare pentru a > 0 și descrescătoare pentru a < 0.",
+    "a = −2 < 0."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f09",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real m pentru care graficul funcției f(x) = x² + 2x + m este tangent axei Ox.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "Tangent la Ox ⇔ Δ = 0: 4 − 4m = 0 ⇒ m = 1.",
+   "steps": [
+    "Tangență la Ox ⇔ Δ = 0.",
+    "Δ = 4 − 4m.",
+    "m = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-f10",
+   "type": "numeric",
+   "chapter": "functions",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = 2ˣ. Calculați f(3) − f(1).",
+   "answer": 6,
+   "accept": [],
+   "explanation": "f(3) = 8, f(1) = 2, diferența este 6.",
+   "steps": [
+    "f(3) = 2³ = 8.",
+    "f(1) = 2.",
+    "8 − 2 = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g01",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "În reperul cartezian xOy se consideră punctele A(1, 2) și B(4, 6). Calculați lungimea segmentului AB.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "AB = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = 5.",
+   "steps": [
+    "AB = √((x_B − x_A)² + (y_B − y_A)²).",
+    "√25 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g02",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră punctele A(2, −1) și B(6, 5). Determinați abscisa mijlocului segmentului AB.",
+   "answer": 4,
+   "accept": [],
+   "explanation": "x_M = (2 + 6)/2 = 4 (mijlocul este M(4, 2)).",
+   "steps": [
+    "x_M = (x_A + x_B)/2.",
+    "(2 + 6)/2 = 4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g03",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați panta dreptei care trece prin punctele A(1, 1) și B(3, 7).",
+   "answer": 3,
+   "accept": [],
+   "explanation": "m = (7 − 1)/(3 − 1) = 6/2 = 3.",
+   "steps": [
+    "m = (y_B − y_A)/(x_B − x_A).",
+    "6/2 = 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g04",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real m pentru care dreptele d₁: y = 2x + 1 și d₂: y = mx − 3 sunt paralele.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "Drepte paralele (distincte) au aceeași pantă: m = 2; ordonatele la origine 1 și −3 diferă, deci dreptele nu coincid.",
+   "steps": [
+    "Paralelism: pante egale.",
+    "m = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g05",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real m pentru care dreptele d₁: y = 2x + 1 și d₂: y = mx + 5 sunt perpendiculare.",
+   "answer": "-1/2",
+   "accept": [
+    "−1/2",
+    "-0,5",
+    "−0,5",
+    "-0.5"
+   ],
+   "explanation": "Perpendicularitate: m₁ · m₂ = −1, deci 2m = −1 și m = −1/2.",
+   "steps": [
+    "Condiția: m₁ · m₂ = −1.",
+    "2 · m = −1 ⇒ m = −1/2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g06",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Știind că sin x = 3/5 și x ∈ (0, π/2), calculați cos x.",
+   "answer": "4/5",
+   "accept": [
+    "0,8",
+    "0.8"
+   ],
+   "explanation": "sin²x + cos²x = 1 ⇒ cos²x = 16/25; în cadranul I cosinusul este pozitiv, deci cos x = 4/5.",
+   "steps": [
+    "cos²x = 1 − 9/25 = 16/25.",
+    "x ∈ (0, π/2) ⇒ cos x > 0.",
+    "cos x = 4/5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g07",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați sin 30° + cos 60°.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "sin 30° = 1/2 și cos 60° = 1/2, deci suma este 1.",
+   "steps": [
+    "sin 30° = 1/2.",
+    "cos 60° = 1/2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g08",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Triunghiul ABC este dreptunghic în A, cu AB = 6 și AC = 8. Calculați lungimea laturii BC.",
+   "answer": 10,
+   "accept": [],
+   "explanation": "Teorema lui Pitagora: BC² = 36 + 64 = 100, deci BC = 10.",
+   "steps": [
+    "BC² = AB² + AC².",
+    "BC = √100 = 10."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g09",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați aria triunghiului ABC în care AB = 4, AC = 6 și m(∢A) = 30°.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "A = AB · AC · sin A / 2 = 4 · 6 · (1/2) / 2 = 6.",
+   "steps": [
+    "A = (1/2) · AB · AC · sin A.",
+    "sin 30° = 1/2.",
+    "A = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g10",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "În triunghiul ABC, AB = 3, AC = 5 și m(∢A) = 60°. Calculați BC².",
+   "answer": 19,
+   "accept": [],
+   "explanation": "Teorema cosinusului: BC² = 9 + 25 − 2 · 3 · 5 · cos 60° = 34 − 15 = 19.",
+   "steps": [
+    "BC² = AB² + AC² − 2 · AB · AC · cos A.",
+    "cos 60° = 1/2.",
+    "BC² = 19."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g11",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Se consideră vectorii u = 2i + 3j și v = i − j. Calculați produsul scalar u · v.",
+   "answer": -1,
+   "accept": [
+    "−1"
+   ],
+   "explanation": "u · v = 2 · 1 + 3 · (−1) = −1.",
+   "steps": [
+    "u · v = x₁x₂ + y₁y₂.",
+    "2 − 3 = −1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g12",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Determinați numărul real m pentru care vectorii u = m·i + 2j și v = 3i + 6j sunt coliniari.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "Coliniari ⇔ m/3 = 2/6 ⇔ m = 1.",
+   "steps": [
+    "Condiția de coliniaritate: x₁/x₂ = y₁/y₂.",
+    "m/3 = 1/3 ⇒ m = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g13",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați raza cercului circumscris unui triunghi dreptunghic cu catetele de 6 și 8.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "În triunghiul dreptunghic, ipotenuza este diametru al cercului circumscris: ipotenuza = 10, deci R = 5.",
+   "steps": [
+    "Ipotenuza: √(36 + 64) = 10.",
+    "R = ipotenuza / 2 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-g14",
+   "type": "numeric",
+   "chapter": "geometry",
+   "part": "I",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "prompt": "Calculați tg 45° + ctg 45°.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "tg 45° = ctg 45° = 1.",
+   "steps": [
+    "tg 45° = 1.",
+    "ctg 45° = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a01",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați determinantul matricei A = (2 3; 1 4) (liniile sunt separate prin „;”).",
+   "answer": 5,
+   "accept": [],
+   "explanation": "det A = 2 · 4 − 3 · 1 = 5.",
+   "steps": [
+    "det (a b; c d) = ad − bc.",
+    "8 − 3 = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a02",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pentru A = (1 1; 0 1), determinați elementul de pe linia 1, coloana 2 a matricei A².",
+   "answer": 2,
+   "accept": [],
+   "explanation": "A² = (1 2; 0 1): elementul a₁₂ = 1 · 1 + 1 · 1 = 2.",
+   "steps": [
+    "A² = A · A.",
+    "a₁₂ = 1·1 + 1·1 = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a03",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați determinantul matricei (1 0 2; 0 1 0; 3 0 1).",
+   "answer": -5,
+   "accept": [
+    "−5"
+   ],
+   "explanation": "Dezvoltând după linia a doua: det = 1 · (1 · 1 − 2 · 3) = 1 − 6 = −5.",
+   "steps": [
+    "Linia a doua are un singur element nenul.",
+    "Minorul: 1 · 1 − 2 · 3 = −5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a04",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați numărul real a pentru care matricea (a 2; 3 1) nu este inversabilă.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "O matrice pătratică nu este inversabilă ⇔ determinantul ei este 0: a − 6 = 0 ⇒ a = 6.",
+   "steps": [
+    "Inversabilă ⇔ det ≠ 0.",
+    "det = a − 6.",
+    "a = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a05",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați valoarea lui x din soluția sistemului 2x + y = 5, x − y = 1.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "Adunând ecuațiile: 3x = 6, deci x = 2 (și y = 1).",
+   "steps": [
+    "Adună ecuațiile: 3x = 6.",
+    "x = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a06",
+   "type": "single",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Un sistem liniar de n ecuații cu n necunoscute, cu determinantul matricei sistemului nenul, este:",
+   "choices": [
+    "compatibil nedeterminat",
+    "fără soluții reale",
+    "incompatibil",
+    "compatibil determinat"
+   ],
+   "correct": 3,
+   "explanation": "Dacă det A ≠ 0, regula lui Cramer dă soluție unică: sistemul este compatibil determinat.",
+   "steps": [
+    "det ≠ 0 ⇒ soluție unică (Cramer)."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a07",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Știind că A este o matrice de ordinul 2 cu det A = 3, calculați det(2A).",
+   "answer": 12,
+   "accept": [],
+   "explanation": "Pentru o matrice de ordinul n, det(kA) = kⁿ det A; aici 2² · 3 = 12.",
+   "steps": [
+    "det(kA) = kⁿ · det A.",
+    "n = 2 ⇒ 4 · 3 = 12."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a08",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 3,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați elementul de pe linia 1, coloana 2 a inversei matricei A = (2 1; 1 1).",
+   "answer": -1,
+   "accept": [
+    "−1"
+   ],
+   "explanation": "det A = 1; A⁻¹ = (1/det A) · (d −b; −c a) = (1 −1; −1 2), deci elementul cerut este −1.",
+   "steps": [
+    "det A = 2 − 1 = 1.",
+    "A⁻¹ = (1 −1; −1 2)."
+   ]
+  },
+  {
+   "id": "ro-bac-m-a11",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea M(x) = (1 x; 0 1), unde x este număr real. Arătați că det(M(2)) = 1.",
+   "barem": [
+    {
+     "text": "Scrierea determinantului: det M(2) = 1 · 1 − 2 · 0",
+     "points": 3
+    },
+    {
+     "text": "Finalizare: det M(2) = 1",
+     "points": 2
+    }
+   ],
+   "explanation": "M(2) = (1 2; 0 1), det = 1 · 1 − 2 · 0 = 1."
+  },
+  {
+   "id": "ro-bac-m-a12",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea M(x) = (1 x; 0 1), x ∈ ℝ. Arătați că M(x) · M(y) = M(x + y), pentru orice numere reale x și y.",
+   "barem": [
+    {
+     "text": "Calculul produsului: M(x)M(y) = (1 x + y; 0 1)",
+     "points": 3
+    },
+    {
+     "text": "Identificarea cu M(x + y)",
+     "points": 2
+    }
+   ],
+   "explanation": "M(x)M(y) = (1·1 + x·0  1·y + x·1; 0  1) = (1 x + y; 0 1) = M(x + y)."
+  },
+  {
+   "id": "ro-bac-m-a13",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea M(x) = (1 x; 0 1), x ∈ ℝ, pentru care M(x)M(y) = M(x + y). Determinați numărul real x pentru care M(x) · M(x) · M(x) = M(12).",
+   "barem": [
+    {
+     "text": "M(x)M(x)M(x) = M(3x)",
+     "points": 3
+    },
+    {
+     "text": "3x = 12 ⇒ x = 4",
+     "points": 2
+    }
+   ],
+   "explanation": "Aplicând relația de două ori: M(x)M(x)M(x) = M(2x)M(x) = M(3x). Din M(3x) = M(12) rezultă 3x = 12, x = 4."
+  },
+  {
+   "id": "ro-bac-m-a14",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A = (2 1; 1 2). Arătați că det A = 3.",
+   "barem": [
+    {
+     "text": "det A = 2 · 2 − 1 · 1",
+     "points": 3
+    },
+    {
+     "text": "= 3",
+     "points": 2
+    }
+   ],
+   "explanation": "det A = 4 − 1 = 3."
+  },
+  {
+   "id": "ro-bac-m-a15",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A = (2 1; 1 2) și I₂ matricea unitate. Arătați că A² − 4A + 3I₂ = O₂.",
+   "barem": [
+    {
+     "text": "Calculul A² = (5 4; 4 5)",
+     "points": 2
+    },
+    {
+     "text": "Calculul −4A + 3I₂ = (−5 −4; −4 −5)",
+     "points": 2
+    },
+    {
+     "text": "Finalizare: suma este O₂",
+     "points": 1
+    }
+   ],
+   "explanation": "A² = (5 4; 4 5); −4A = (−8 −4; −4 −8); 3I₂ = (3 0; 0 3). Suma: (5 − 8 + 3  4 − 4; 4 − 4  5 − 8 + 3) = O₂."
+  },
+  {
+   "id": "ro-bac-m-a16",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A = (2 1; 1 2). Determinați inversa matricei A.",
+   "barem": [
+    {
+     "text": "det A = 3 ≠ 0, deci A este inversabilă",
+     "points": 1
+    },
+    {
+     "text": "Adjuncta: A* = (2 −1; −1 2)",
+     "points": 2
+    },
+    {
+     "text": "A⁻¹ = (1/3)(2 −1; −1 2), cu verificare A·A⁻¹ = I₂",
+     "points": 2
+    }
+   ],
+   "explanation": "det A = 3. A⁻¹ = (1/det A) · A* = (2/3 −1/3; −1/3 2/3). Verificare: A · A⁻¹ = I₂. Alternativ, din A² − 4A + 3I₂ = O₂: A(4I₂ − A) = 3I₂, deci A⁻¹ = (4I₂ − A)/3."
+  },
+  {
+   "id": "ro-bac-m-a17",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A(a) = (1 1 1; 1 2 3; 1 a 9), a ∈ ℝ. Arătați că det(A(3)) = 4.",
+   "barem": [
+    {
+     "text": "Dezvoltarea corectă a determinantului",
+     "points": 3
+    },
+    {
+     "text": "Rezultatul 4",
+     "points": 2
+    }
+   ],
+   "explanation": "det A(3) = 1(18 − 9) − 1(9 − 3) + 1(3 − 2) = 9 − 6 + 1 = 4. (În general det A(a) = 10 − 2a.)"
+  },
+  {
+   "id": "ro-bac-m-a18",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră sistemul x + y + z = 3, x + 2y + 3z = 6, x + ay + 9z = 13, cu a ∈ ℝ, și matricea lui A(a) = (1 1 1; 1 2 3; 1 a 9). Determinați valorile lui a pentru care sistemul este compatibil determinat.",
+   "barem": [
+    {
+     "text": "det A(a) = 10 − 2a",
+     "points": 3
+    },
+    {
+     "text": "Compatibil determinat ⇔ det ≠ 0 ⇔ a ≠ 5",
+     "points": 2
+    }
+   ],
+   "explanation": "det A(a) = 1(18 − 3a) − 1(9 − 3) + 1(a − 2) = 10 − 2a. Sistemul are soluție unică ⇔ 10 − 2a ≠ 0 ⇔ a ∈ ℝ \\ {5}."
+  },
+  {
+   "id": "ro-bac-m-a19",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Rezolvați sistemul de ecuații x + y + z = 3, x + 2y + 3z = 6, x + 3y + 9z = 13.",
+   "barem": [
+    {
+     "text": "Eliminare: y + 2z = 3 și y + 6z = 7",
+     "points": 2
+    },
+    {
+     "text": "z = 1, y = 1",
+     "points": 2
+    },
+    {
+     "text": "x = 1; soluția (1, 1, 1)",
+     "points": 1
+    }
+   ],
+   "explanation": "Scăzând ecuațiile consecutive: y + 2z = 3 și y + 6z = 7, deci 4z = 4, z = 1, y = 1, x = 3 − 1 − 1 = 1. Verificare în ecuația a treia: 1 + 3 + 9 = 13."
+  },
+  {
+   "id": "ro-bac-m-a20",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A(a) = (a 1; 1 a), a ∈ ℝ. Arătați că det(A(a)) = a² − 1, pentru orice număr real a.",
+   "barem": [
+    {
+     "text": "det A(a) = a · a − 1 · 1",
+     "points": 3
+    },
+    {
+     "text": "= a² − 1",
+     "points": 2
+    }
+   ],
+   "explanation": "det A(a) = a² − 1."
+  },
+  {
+   "id": "ro-bac-m-a21",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A(a) = (a 1; 1 a), a ∈ ℝ. Determinați numerele reale a pentru care matricea A(a) este inversabilă.",
+   "barem": [
+    {
+     "text": "Inversabilă ⇔ det A(a) ≠ 0",
+     "points": 2
+    },
+    {
+     "text": "a² − 1 ≠ 0 ⇔ a ∈ ℝ \\ {−1, 1}",
+     "points": 3
+    }
+   ],
+   "explanation": "det A(a) = a² − 1 ≠ 0 ⇔ a ≠ −1 și a ≠ 1."
+  },
+  {
+   "id": "ro-bac-m-a22",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "II.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră matricea A(2) = (2 1; 1 2) și I₂ matricea unitate. Arătați că A(2) · A(2) = 4A(2) − 3I₂.",
+   "barem": [
+    {
+     "text": "A(2)² = (5 4; 4 5)",
+     "points": 2
+    },
+    {
+     "text": "4A(2) − 3I₂ = (5 4; 4 5)",
+     "points": 2
+    },
+    {
+     "text": "Concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "A(2)² = (5 4; 4 5); 4A(2) − 3I₂ = (8 − 3  4; 4  8 − 3) = (5 4; 4 5)."
+  },
+  {
+   "id": "ro-bac-m-s01",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = x + y − 3. Determinați elementul neutru.",
+   "answer": 3,
+   "accept": [],
+   "explanation": "x ∗ e = x ⇔ x + e − 3 = x ⇔ e = 3 (legea este comutativă).",
+   "steps": [
+    "Condiția: x ∗ e = e ∗ x = x.",
+    "e − 3 = 0 ⇒ e = 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s02",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = xy − 2x − 2y + 6. Calculați 4 ∗ 5.",
+   "answer": 8,
+   "accept": [],
+   "explanation": "4 ∗ 5 = 20 − 8 − 10 + 6 = 8 (sau (4 − 2)(5 − 2) + 2 = 8).",
+   "steps": [
+    "Înlocuiește x = 4, y = 5.",
+    "20 − 8 − 10 + 6 = 8."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s03",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Se consideră polinomul f = X³ − 2X² + X − 3. Calculați f(2).",
+   "answer": -1,
+   "accept": [
+    "−1"
+   ],
+   "explanation": "f(2) = 8 − 8 + 2 − 3 = −1.",
+   "steps": [
+    "Înlocuiește X = 2.",
+    "8 − 8 + 2 − 3 = −1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s04",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați restul împărțirii polinomului f = X³ + X + 2 la X − 1.",
+   "answer": 4,
+   "accept": [],
+   "explanation": "Teorema restului: restul împărțirii la X − a este f(a) = f(1) = 1 + 1 + 2 = 4.",
+   "steps": [
+    "Teorema restului: r = f(a).",
+    "f(1) = 4."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s05",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați suma rădăcinilor polinomului f = X³ − 6X² + 11X − 6.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "Relațiile lui Viète: x₁ + x₂ + x₃ = −b/a = 6.",
+   "steps": [
+    "Viète pentru gradul 3: S₁ = −b/a.",
+    "S₁ = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s06",
+   "type": "single",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Legea x ∗ y = x + y − 3, definită pe ℝ, este comutativă deoarece:",
+   "choices": [
+    "3 ∗ 3 = 3",
+    "x ∗ 0 = x − 3",
+    "are element neutru",
+    "x + y − 3 = y + x − 3, pentru orice x, y reale"
+   ],
+   "correct": 3,
+   "explanation": "Comutativitatea cere x ∗ y = y ∗ x pentru TOATE perechile; adunarea numerelor reale este comutativă.",
+   "steps": [
+    "Definiția: x ∗ y = y ∗ x, ∀x, y."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s07",
+   "type": "numeric",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați produsul rădăcinilor polinomului f = X³ − 6X² + 11X − 6.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "Viète: x₁x₂x₃ = −d/a = 6. (Rădăcinile sunt 1, 2 și 3.)",
+   "steps": [
+    "S₃ = −d/a.",
+    "−(−6)/1 = 6."
+   ]
+  },
+  {
+   "id": "ro-bac-m-s08",
+   "type": "match",
+   "chapter": "structures",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare proprietate a legii ∗ cu condiția ei.",
+   "pairs": [
+    [
+     "Comutativitate",
+     "x ∗ y = y ∗ x"
+    ],
+    [
+     "Asociativitate",
+     "(x ∗ y) ∗ z = x ∗ (y ∗ z)"
+    ],
+    [
+     "Element neutru e",
+     "x ∗ e = e ∗ x = x"
+    ],
+    [
+     "Element simetrizabil x",
+     "x ∗ x′ = x′ ∗ x = e"
+    ]
+   ],
+   "explanation": "Toate proprietățile se cer „pentru orice” elemente din mulțime; simetricul se definește doar după ce există elementul neutru."
+  },
+  {
+   "id": "ro-bac-m-s11",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = xy − 2x − 2y + 6. Arătați că 2 ∗ x = 2, pentru orice număr real x.",
+   "barem": [
+    {
+     "text": "2 ∗ x = 2x − 4 − 2x + 6",
+     "points": 3
+    },
+    {
+     "text": "= 2",
+     "points": 2
+    }
+   ],
+   "explanation": "2 ∗ x = 2x − 4 − 2x + 6 = 2."
+  },
+  {
+   "id": "ro-bac-m-s12",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = xy − 2x − 2y + 6. Arătați că x ∗ y = (x − 2)(y − 2) + 2, pentru orice numere reale x și y.",
+   "barem": [
+    {
+     "text": "Dezvoltarea (x − 2)(y − 2) = xy − 2x − 2y + 4",
+     "points": 3
+    },
+    {
+     "text": "Adăugarea lui 2 și identificarea",
+     "points": 2
+    }
+   ],
+   "explanation": "(x − 2)(y − 2) + 2 = xy − 2x − 2y + 4 + 2 = xy − 2x − 2y + 6 = x ∗ y."
+  },
+  {
+   "id": "ro-bac-m-s13",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = (x − 2)(y − 2) + 2. Determinați numerele reale x pentru care x ∗ x = 11.",
+   "barem": [
+    {
+     "text": "(x − 2)² + 2 = 11 ⇒ (x − 2)² = 9",
+     "points": 3
+    },
+    {
+     "text": "x − 2 = ±3 ⇒ x ∈ {−1, 5}",
+     "points": 2
+    }
+   ],
+   "explanation": "(x − 2)² = 9, deci x − 2 = 3 sau x − 2 = −3: x = 5 sau x = −1."
+  },
+  {
+   "id": "ro-bac-m-s14",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = x + y + 4. Arătați că e = −4 este elementul neutru al legii.",
+   "barem": [
+    {
+     "text": "x ∗ (−4) = x + (−4) + 4 = x",
+     "points": 2
+    },
+    {
+     "text": "(−4) ∗ x = x (sau comutativitatea)",
+     "points": 2
+    },
+    {
+     "text": "Concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "x ∗ (−4) = x − 4 + 4 = x și (−4) ∗ x = x, pentru orice x real."
+  },
+  {
+   "id": "ro-bac-m-s15",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea x ∗ y = x + y + 4. Arătați că legea este asociativă.",
+   "barem": [
+    {
+     "text": "(x ∗ y) ∗ z = x + y + z + 8",
+     "points": 2
+    },
+    {
+     "text": "x ∗ (y ∗ z) = x + y + z + 8",
+     "points": 2
+    },
+    {
+     "text": "Concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "(x ∗ y) ∗ z = (x + y + 4) + z + 4 = x + y + z + 8; x ∗ (y ∗ z) = x + (y + z + 4) + 4 = x + y + z + 8."
+  },
+  {
+   "id": "ro-bac-m-s16",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Pe ℝ se definește legea asociativă x ∗ y = x + y + 4. Determinați numărul real x pentru care x ∗ x ∗ x = 10.",
+   "barem": [
+    {
+     "text": "x ∗ x ∗ x = 3x + 8",
+     "points": 3
+    },
+    {
+     "text": "3x + 8 = 10 ⇒ x = 2/3",
+     "points": 2
+    }
+   ],
+   "explanation": "x ∗ x = 2x + 4; (x ∗ x) ∗ x = 2x + 4 + x + 4 = 3x + 8 = 10, deci x = 2/3."
+  },
+  {
+   "id": "ro-bac-m-s17",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră polinomul f = X³ − 4X² + 5X − 2. Arătați că f(1) = 0.",
+   "barem": [
+    {
+     "text": "f(1) = 1 − 4 + 5 − 2",
+     "points": 3
+    },
+    {
+     "text": "= 0",
+     "points": 2
+    }
+   ],
+   "explanation": "f(1) = 1 − 4 + 5 − 2 = 0, deci X − 1 divide f."
+  },
+  {
+   "id": "ro-bac-m-s18",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră polinomul f = X³ − 4X² + 5X − 2. Determinați restul împărțirii lui f la X − 3.",
+   "barem": [
+    {
+     "text": "Teorema restului: r = f(3)",
+     "points": 2
+    },
+    {
+     "text": "f(3) = 27 − 36 + 15 − 2 = 4",
+     "points": 3
+    }
+   ],
+   "explanation": "Restul este f(3) = 4."
+  },
+  {
+   "id": "ro-bac-m-s19",
+   "type": "open",
+   "chapter": "structures",
+   "part": "II.2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră polinomul f = X³ − 4X² + 5X − 2. Determinați rădăcinile polinomului f.",
+   "barem": [
+    {
+     "text": "Împărțirea la X − 1: f = (X − 1)(X² − 3X + 2)",
+     "points": 2
+    },
+    {
+     "text": "X² − 3X + 2 = (X − 1)(X − 2)",
+     "points": 2
+    },
+    {
+     "text": "Rădăcinile: 1 (dublă) și 2",
+     "points": 1
+    }
+   ],
+   "explanation": "f = (X − 1)²(X − 2): rădăcinile sunt x₁ = x₂ = 1 și x₃ = 2. Verificare Viète: 1 + 1 + 2 = 4 = −b/a."
+  },
+  {
+   "id": "ro-bac-m-l01",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați lim (x → 2) (x² − 4)/(x − 2).",
+   "answer": 4,
+   "accept": [],
+   "explanation": "(x² − 4)/(x − 2) = x + 2 pentru x ≠ 2, deci limita este 4.",
+   "steps": [
+    "Factorizează: x² − 4 = (x − 2)(x + 2).",
+    "Simplifică și înlocuiește x = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l02",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați lim (x → +∞) (3x² + 1)/(x² + 5).",
+   "answer": 3,
+   "accept": [],
+   "explanation": "Polinoame de același grad: limita este raportul coeficienților dominanți, 3/1 = 3.",
+   "steps": [
+    "Grad egal ⇒ raportul coeficienților dominanți."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l03",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pentru f(x) = x³, calculați f′(2).",
+   "answer": 12,
+   "accept": [],
+   "explanation": "f′(x) = 3x², deci f′(2) = 12.",
+   "steps": [
+    "(xⁿ)′ = n·xⁿ⁻¹.",
+    "3 · 4 = 12."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l04",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pentru f : (0, +∞) → ℝ, f(x) = x ln x, calculați f′(1).",
+   "answer": 1,
+   "accept": [],
+   "explanation": "f′(x) = ln x + 1 (regula produsului), deci f′(1) = 0 + 1 = 1.",
+   "steps": [
+    "(uv)′ = u′v + uv′.",
+    "f′(x) = ln x + 1.",
+    "f′(1) = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l05",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Pentru f(x) = eˣ + x², calculați f′(0).",
+   "answer": 1,
+   "accept": [],
+   "explanation": "f′(x) = eˣ + 2x, deci f′(0) = 1.",
+   "steps": [
+    "(eˣ)′ = eˣ, (x²)′ = 2x.",
+    "f′(0) = 1 + 0."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l06",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați panta tangentei la graficul funcției f(x) = x² + 3x în punctul de abscisă x = 1.",
+   "answer": 5,
+   "accept": [],
+   "explanation": "Panta tangentei este f′(1); f′(x) = 2x + 3, deci f′(1) = 5.",
+   "steps": [
+    "Panta = f′(x₀).",
+    "f′(1) = 5."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l07",
+   "type": "single",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Dacă f′(x) > 0 pentru orice x dintr-un interval I, atunci pe I funcția f este:",
+   "choices": [
+    "convexă",
+    "strict crescătoare",
+    "constantă",
+    "strict descrescătoare"
+   ],
+   "correct": 1,
+   "explanation": "Semnul derivatei întâi dă monotonia: f′ > 0 ⇒ f strict crescătoare.",
+   "steps": [
+    "f′ > 0 ⇒ crescătoare; f′ < 0 ⇒ descrescătoare."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l08",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați lim (x → 0) sin(3x)/x.",
+   "answer": 3,
+   "accept": [],
+   "explanation": "sin(3x)/x = 3 · sin(3x)/(3x) → 3 · 1 = 3.",
+   "steps": [
+    "Limita fundamentală: sin t / t → 1.",
+    "Înmulțește și împarte cu 3."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l09",
+   "type": "numeric",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Determinați ecuația asimptotei orizontale spre +∞ a graficului funcției f(x) = (2x + 1)/(x − 3); scrieți valoarea lui k din y = k.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "lim (x → +∞) f(x) = 2, deci y = 2 este asimptotă orizontală.",
+   "steps": [
+    "Asimptotă orizontală: y = lim f(x).",
+    "Raportul coeficienților: 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-l10",
+   "type": "order",
+   "chapter": "analysis",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Ordonează etapele studiului monotoniei unei funcții derivabile.",
+   "sequence": [
+    "Calculează f′(x)",
+    "Rezolvă ecuația f′(x) = 0",
+    "Stabilește semnul lui f′ pe intervale",
+    "Scrie intervalele de monotonie și punctele de extrem"
+   ],
+   "explanation": "Monotonia rezultă din semnul derivatei întâi; punctele de extrem sunt cele în care derivata își schimbă semnul."
+  },
+  {
+   "id": "ro-bac-m-l11",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : (0, +∞) → ℝ, f(x) = x − ln x. Arătați că f′(x) = (x − 1)/x, pentru orice x ∈ (0, +∞).",
+   "barem": [
+    {
+     "text": "f′(x) = 1 − 1/x",
+     "points": 3
+    },
+    {
+     "text": "= (x − 1)/x",
+     "points": 2
+    }
+   ],
+   "explanation": "f′(x) = (x)′ − (ln x)′ = 1 − 1/x = (x − 1)/x."
+  },
+  {
+   "id": "ro-bac-m-l12",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : (0, +∞) → ℝ, f(x) = x − ln x, cu f′(x) = (x − 1)/x. Determinați intervalele de monotonie ale funcției f.",
+   "barem": [
+    {
+     "text": "f′(x) = 0 ⇔ x = 1; semnul lui f′",
+     "points": 3
+    },
+    {
+     "text": "f descrescătoare pe (0, 1], crescătoare pe [1, +∞)",
+     "points": 2
+    }
+   ],
+   "explanation": "Pentru x ∈ (0, 1), f′(x) < 0; pentru x > 1, f′(x) > 0. Deci f este strict descrescătoare pe (0, 1] și strict crescătoare pe [1, +∞)."
+  },
+  {
+   "id": "ro-bac-m-l13",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : (0, +∞) → ℝ, f(x) = x − ln x. Demonstrați că x − ln x ≥ 1, pentru orice x ∈ (0, +∞).",
+   "barem": [
+    {
+     "text": "x = 1 este punct de minim global (din monotonie)",
+     "points": 3
+    },
+    {
+     "text": "f(x) ≥ f(1) = 1",
+     "points": 2
+    }
+   ],
+   "explanation": "f descrește pe (0, 1] și crește pe [1, +∞), deci f(x) ≥ f(1) = 1 − 0 = 1 pentru orice x > 0."
+  },
+  {
+   "id": "ro-bac-m-l14",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x³ − 3x + 2. Arătați că f′(x) = 3(x − 1)(x + 1), pentru orice x real.",
+   "barem": [
+    {
+     "text": "f′(x) = 3x² − 3",
+     "points": 3
+    },
+    {
+     "text": "= 3(x − 1)(x + 1)",
+     "points": 2
+    }
+   ],
+   "explanation": "f′(x) = 3x² − 3 = 3(x² − 1) = 3(x − 1)(x + 1)."
+  },
+  {
+   "id": "ro-bac-m-l15",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x³ − 3x + 2. Determinați ecuația tangentei la graficul funcției f în punctul de abscisă x = 0.",
+   "barem": [
+    {
+     "text": "f(0) = 2 și f′(0) = −3",
+     "points": 3
+    },
+    {
+     "text": "y − f(0) = f′(0)(x − 0) ⇒ y = −3x + 2",
+     "points": 2
+    }
+   ],
+   "explanation": "Ecuația tangentei: y − f(x₀) = f′(x₀)(x − x₀) ⇒ y = −3x + 2."
+  },
+  {
+   "id": "ro-bac-m-l16",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x³ − 3x + 2. Demonstrați că f(x) ≥ 0, pentru orice x ∈ [−2, +∞).",
+   "barem": [
+    {
+     "text": "Factorizarea f(x) = (x − 1)²(x + 2) sau tabelul de variație",
+     "points": 3
+    },
+    {
+     "text": "(x − 1)² ≥ 0 și x + 2 ≥ 0 pe [−2, +∞) ⇒ f(x) ≥ 0",
+     "points": 2
+    }
+   ],
+   "explanation": "f(x) = (x − 1)²(x + 2). Pe [−2, +∞) ambii factori sunt nenegativi. (Alternativ: f are minim local f(1) = 0 și f(−2) = 0, iar pe [−2, −1] f crește.)"
+  },
+  {
+   "id": "ro-bac-m-l17",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = eˣ − x − 1. Arătați că f′(x) = eˣ − 1, pentru orice x real.",
+   "barem": [
+    {
+     "text": "Derivarea termen cu termen",
+     "points": 3
+    },
+    {
+     "text": "Rezultatul eˣ − 1",
+     "points": 2
+    }
+   ],
+   "explanation": "f′(x) = eˣ − 1 − 0 = eˣ − 1."
+  },
+  {
+   "id": "ro-bac-m-l18",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = eˣ − x − 1. Calculați lim (x → 0) f(x)/x².",
+   "barem": [
+    {
+     "text": "Caz 0/0; regula lui l’Hospital: (eˣ − 1)/(2x)",
+     "points": 3
+    },
+    {
+     "text": "Din nou 0/0: eˣ/2 → 1/2",
+     "points": 2
+    }
+   ],
+   "explanation": "lim f(x)/x² = lim (eˣ − 1)/(2x) = lim eˣ/2 = 1/2."
+  },
+  {
+   "id": "ro-bac-m-l19",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = eˣ − x − 1. Demonstrați că eˣ ≥ x + 1, pentru orice număr real x.",
+   "barem": [
+    {
+     "text": "f′(x) = eˣ − 1: f descrescătoare pe (−∞, 0], crescătoare pe [0, +∞)",
+     "points": 3
+    },
+    {
+     "text": "f(x) ≥ f(0) = 0 ⇒ eˣ ≥ x + 1",
+     "points": 2
+    }
+   ],
+   "explanation": "f′ < 0 pe (−∞, 0) și f′ > 0 pe (0, +∞), deci x = 0 este punct de minim global: f(x) ≥ f(0) = 0."
+  },
+  {
+   "id": "ro-bac-m-l20",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ \\ {1} → ℝ, f(x) = (x² + 3)/(x − 1). Arătați că f′(x) = (x − 3)(x + 1)/(x − 1)², pentru orice x ≠ 1.",
+   "barem": [
+    {
+     "text": "Regula câtului: f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)²",
+     "points": 3
+    },
+    {
+     "text": "Numărătorul x² − 2x − 3 = (x − 3)(x + 1)",
+     "points": 2
+    }
+   ],
+   "explanation": "f′(x) = (2x² − 2x − x² − 3)/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)²."
+  },
+  {
+   "id": "ro-bac-m-l21",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ \\ {1} → ℝ, f(x) = (x² + 3)/(x − 1). Arătați că dreapta de ecuație y = x + 1 este asimptotă oblică spre +∞ la graficul funcției f.",
+   "barem": [
+    {
+     "text": "m = lim f(x)/x = 1",
+     "points": 2
+    },
+    {
+     "text": "n = lim (f(x) − x) = lim (x + 3)/(x − 1) = 1",
+     "points": 2
+    },
+    {
+     "text": "Concluzia y = x + 1",
+     "points": 1
+    }
+   ],
+   "explanation": "m = lim (x² + 3)/(x² − x) = 1; n = lim ((x² + 3)/(x − 1) − x) = lim (x + 3)/(x − 1) = 1. Deci y = x + 1 este asimptotă oblică spre +∞."
+  },
+  {
+   "id": "ro-bac-m-l22",
+   "type": "open",
+   "chapter": "analysis",
+   "part": "III.1",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ \\ {1} → ℝ, f(x) = (x² + 3)/(x − 1). Demonstrați că f(x) ≥ 6, pentru orice x ∈ (1, +∞).",
+   "barem": [
+    {
+     "text": "Pe (1, +∞): f′ < 0 pe (1, 3), f′ > 0 pe (3, +∞), deci x = 3 punct de minim",
+     "points": 3
+    },
+    {
+     "text": "f(3) = 12/2 = 6 ⇒ f(x) ≥ 6",
+     "points": 2
+    }
+   ],
+   "explanation": "Din f′(x) = (x − 3)(x + 1)/(x − 1)², pe (1, +∞) semnul lui f′ este semnul lui x − 3. Minimul pe (1, +∞) este f(3) = 6."
+  },
+  {
+   "id": "ro-bac-m-i01",
+   "type": "numeric",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați ∫₀¹ 2x dx.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "∫₀¹ 2x dx = x² |₀¹ = 1.",
+   "steps": [
+    "O primitivă a lui 2x este x².",
+    "1² − 0² = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i02",
+   "type": "numeric",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați ∫₀² (3x² + 1) dx.",
+   "answer": 10,
+   "accept": [],
+   "explanation": "O primitivă este x³ + x: (8 + 2) − 0 = 10.",
+   "steps": [
+    "Primitivă: x³ + x.",
+    "Leibniz–Newton: F(2) − F(0) = 10."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i03",
+   "type": "numeric",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați ∫₁ᵉ (1/x) dx.",
+   "answer": 1,
+   "accept": [],
+   "explanation": "ln x |₁ᵉ = ln e − ln 1 = 1.",
+   "steps": [
+    "O primitivă a lui 1/x pe (0, +∞) este ln x.",
+    "1 − 0 = 1."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i04",
+   "type": "single",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "O primitivă a funcției f : ℝ → ℝ, f(x) = cos x este:",
+   "choices": [
+    "F(x) = −cos x",
+    "F(x) = −sin x",
+    "F(x) = sin x",
+    "F(x) = tg x"
+   ],
+   "correct": 2,
+   "explanation": "(sin x)′ = cos x, deci sin x (plus orice constantă) este primitivă a lui cos x.",
+   "steps": [
+    "Verifică prin derivare: F′ = f."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i05",
+   "type": "numeric",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați ∫₀^π sin x dx.",
+   "answer": 2,
+   "accept": [],
+   "explanation": "−cos x |₀^π = −cos π + cos 0 = 1 + 1 = 2.",
+   "steps": [
+    "Primitivă: −cos x.",
+    "−(−1) + 1 = 2."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i06",
+   "type": "numeric",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Calculați aria suprafeței delimitate de graficul funcției f(x) = x², axa Ox și dreptele x = 0, x = 3.",
+   "answer": 9,
+   "accept": [],
+   "explanation": "Aria = ∫₀³ x² dx = x³/3 |₀³ = 9 (f ≥ 0 pe interval).",
+   "steps": [
+    "f ≥ 0 ⇒ aria este integrala.",
+    "27/3 = 9."
+   ]
+  },
+  {
+   "id": "ro-bac-m-i07",
+   "type": "match",
+   "chapter": "integrals",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Asociază fiecare funcție cu o primitivă a ei.",
+   "pairs": [
+    [
+     "f(x) = eˣ",
+     "F(x) = eˣ"
+    ],
+    [
+     "f(x) = 1/x, x > 0",
+     "F(x) = ln x"
+    ],
+    [
+     "f(x) = sin x",
+     "F(x) = −cos x"
+    ],
+    [
+     "f(x) = 1/(1 + x²)",
+     "F(x) = arctg x"
+    ]
+   ],
+   "explanation": "Verificarea se face întotdeauna prin derivare: F′(x) = f(x)."
+  },
+  {
+   "id": "ro-bac-m-i11",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x² + 2x. Arătați că ∫₀¹ f(x) dx = 4/3.",
+   "barem": [
+    {
+     "text": "Primitiva x³/3 + x²",
+     "points": 3
+    },
+    {
+     "text": "Calculul 1/3 + 1 = 4/3",
+     "points": 2
+    }
+   ],
+   "explanation": "∫₀¹ (x² + 2x) dx = (x³/3 + x²) |₀¹ = 1/3 + 1 = 4/3."
+  },
+  {
+   "id": "ro-bac-m-i12",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x² + 2x. Arătați că funcția F : ℝ → ℝ, F(x) = x³/3 + x² + 5 este o primitivă a funcției f.",
+   "barem": [
+    {
+     "text": "F este derivabilă și F′(x) = x² + 2x",
+     "points": 4
+    },
+    {
+     "text": "F′ = f ⇒ concluzia",
+     "points": 1
+    }
+   ],
+   "explanation": "F′(x) = 3x²/3 + 2x + 0 = x² + 2x = f(x), pentru orice x real."
+  },
+  {
+   "id": "ro-bac-m-i13",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x² + 2x. Calculați aria suprafeței plane delimitate de graficul funcției f, axa Ox și dreptele x = 1 și x = 2.",
+   "barem": [
+    {
+     "text": "f(x) ≥ 0 pe [1, 2], aria = ∫₁² f(x) dx",
+     "points": 2
+    },
+    {
+     "text": "Calculul (8/3 + 4) − (1/3 + 1)",
+     "points": 2
+    },
+    {
+     "text": "Aria = 16/3",
+     "points": 1
+    }
+   ],
+   "explanation": "Pe [1, 2], f(x) > 0. Aria = (x³/3 + x²) |₁² = 20/3 − 4/3 = 16/3."
+  },
+  {
+   "id": "ro-bac-m-i14",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x eˣ. Arătați că F(x) = (x − 1)eˣ este o primitivă a funcției f.",
+   "barem": [
+    {
+     "text": "F′(x) = eˣ + (x − 1)eˣ",
+     "points": 3
+    },
+    {
+     "text": "= x eˣ = f(x)",
+     "points": 2
+    }
+   ],
+   "explanation": "F′(x) = 1 · eˣ + (x − 1)eˣ = x eˣ."
+  },
+  {
+   "id": "ro-bac-m-i15",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x eˣ. Calculați ∫₀¹ f(x) dx.",
+   "barem": [
+    {
+     "text": "Folosirea primitivei (x − 1)eˣ sau integrarea prin părți",
+     "points": 3
+    },
+    {
+     "text": "0 − (−1) = 1",
+     "points": 2
+    }
+   ],
+   "explanation": "∫₀¹ x eˣ dx = (x − 1)eˣ |₀¹ = 0 − (−1) = 1."
+  },
+  {
+   "id": "ro-bac-m-i16",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : ℝ → ℝ, f(x) = x eˣ. Arătați că ∫₁² f(x) dx = e².",
+   "barem": [
+    {
+     "text": "(x − 1)eˣ |₁²",
+     "points": 3
+    },
+    {
+     "text": "= e² − 0 = e²",
+     "points": 2
+    }
+   ],
+   "explanation": "∫₁² x eˣ dx = (x − 1)eˣ |₁² = 1 · e² − 0 · e = e²."
+  },
+  {
+   "id": "ro-bac-m-i17",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : [0, +∞) → ℝ, f(x) = 1/(x + 1). Arătați că ∫₀¹ f(x) dx = ln 2.",
+   "barem": [
+    {
+     "text": "Primitiva ln(x + 1)",
+     "points": 3
+    },
+    {
+     "text": "ln 2 − ln 1 = ln 2",
+     "points": 2
+    }
+   ],
+   "explanation": "∫₀¹ dx/(x + 1) = ln(x + 1) |₀¹ = ln 2."
+  },
+  {
+   "id": "ro-bac-m-i18",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : [0, +∞) → ℝ, f(x) = 1/(x + 1). Arătați că ∫₀¹ x · f(x) dx = 1 − ln 2.",
+   "barem": [
+    {
+     "text": "x/(x + 1) = 1 − 1/(x + 1)",
+     "points": 2
+    },
+    {
+     "text": "(x − ln(x + 1)) |₀¹",
+     "points": 2
+    },
+    {
+     "text": "= 1 − ln 2",
+     "points": 1
+    }
+   ],
+   "explanation": "∫₀¹ x/(x + 1) dx = ∫₀¹ (1 − 1/(x + 1)) dx = (x − ln(x + 1)) |₀¹ = 1 − ln 2."
+  },
+  {
+   "id": "ro-bac-m-i19",
+   "type": "open",
+   "chapter": "integrals",
+   "part": "III.2",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f : [0, +∞) → ℝ, f(x) = 1/(x + 1). Arătați că ∫₀¹ x · f(x²) dx = (ln 2)/2.",
+   "barem": [
+    {
+     "text": "x · f(x²) = x/(x² + 1); schimbarea de variabilă t = x² + 1 sau primitiva (1/2)ln(x² + 1)",
+     "points": 3
+    },
+    {
+     "text": "(1/2)(ln 2 − ln 1) = (ln 2)/2",
+     "points": 2
+    }
+   ],
+   "explanation": "∫₀¹ x/(x² + 1) dx = (1/2) ln(x² + 1) |₀¹ = (ln 2)/2."
+  }
+ ],
+ "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c"
+}

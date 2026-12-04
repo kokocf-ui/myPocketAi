@@ -348,8 +348,11 @@ function examHubReport(ctx,mode,items,answers,seconds,body,nav,options,dialog){
   review.append(row);
  });
  body.append(review);
- const wrongSingles=items.map((q,i)=>[q,answers[i]]).filter(([q,a],i)=>q.type==='single'&&!grades[i].ok&&a!==null);
- if(wrongSingles.length&&typeof examExplainMistakes==='function'&&mode!=='diagnostic')examExplainMistakes(wrongSingles.map(x=>x[0]),wrongSingles.map(x=>x[1]),review);
+ // Wrong auto-graded answers go to the assistant: single keeps its choices; numeric/multi are mapped to
+ // a two-option form (student answer vs. reference) so examExplainMistakes can explain the method.
+ const wrongAuto=items.map((q,i)=>[q,answers[i],i]).filter(([q,a,i])=>['single','numeric','multi'].includes(q.type)&&!grades[i].ok&&a!==null&&a!==undefined&&a!=='');
+ const asChoice=([q,a])=>q.type==='single'?[q,a]:[{prompt:q.prompt,choices:[examHubAnswerText(q,a),examHubCorrectText(q)],correct:1,explanation:q.explanation||''},0];
+ if(wrongAuto.length&&typeof examExplainMistakes==='function'&&mode!=='diagnostic'){const mapped=wrongAuto.map(asChoice);examExplainMistakes(mapped.map(x=>x[0]),mapped.map(x=>x[1]),review)}
  const due=examEngineDue(examHubEntry().mistakes).length;
  if(due)nav.append(examBtn(examLabel('🔁 Repetă greșelile (','🔁 Review mistakes (')+due+')',()=>{dialog.close();examHubStartReview(ctx)},'secondary-btn'));
  nav.append(examBtn(examLabel('Înapoi la plan','Back to plan'),()=>{dialog.close()},'primary-btn'));

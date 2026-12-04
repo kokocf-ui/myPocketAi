@@ -3,10 +3,28 @@
  "banks": [
   {
    "country": "RO",
+   "exam": "bac",
+   "subject": "math",
+   "file": "RO/bac-math.json",
+   "version": "46b32ec96f35bb12190410e4a3be5c7c9ff27ee76eb8701f97c3519001d50c8c",
+   "items": 114,
+   "title": "Bacalaureat — Matematică M_mate-info"
+  },
+  {
+   "country": "RO",
+   "exam": "bac",
+   "subject": "romanian",
+   "file": "RO/bac-romanian.json",
+   "version": "169adad3057fe5da0e7bb2f25e1c9edad8b2bc2b11486e5e9e717c28189c9e14",
+   "items": 124,
+   "title": "Bacalaureat — Limba și literatura română (profil real / tehnologic)"
+  },
+  {
+   "country": "RO",
    "exam": "en8",
    "subject": "math",
    "file": "RO/en8-math.json",
-   "version": "20067e22283e2b87e50d5a0162e1d0f2272a859a65f2be6a3494fa04656daddc",
+   "version": "abb04183b65d7e8ffaef0c98060be5b13ba80cf8d8b3ef6d8b42ccdac083e220",
    "items": 108,
    "title": "Evaluarea Națională clasa a VIII-a — Matematică"
   },
@@ -15,10 +33,10 @@
    "exam": "en8",
    "subject": "romanian",
    "file": "RO/en8-romanian.json",
-   "version": "758be1a0f1d3ee735fbd83db627c8c3dcd18ae49c151faee9d8e9bbf42f35f74",
+   "version": "b75aee76466f581f46a853bb86fe8e0c9850453a2670297da4fc8ae3ecb1bf59",
    "items": 83,
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "b2a8c72f2170127e0e2436288e24d6831be3ec9004059f775e95438d24080698"
+ "version": "c5b00357b73d25c20c7f86a5daa1b34dd23fc88e1b2d63db92e867297c73e5e2"
 }
