@@ -186,7 +186,7 @@ function examOpen(stage){
  const panel=examEl('div','','math-choice-panel science-choice-panel lit-panel exam-panel');
  panel.style.cssText='width:100%;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;';
  const titles={countries:['Alege țara / sistemul școlar','Choose country / education system'],grades:['Alege nivelul școlar sau Universitate','Choose school level or university'],universityDomains:['Alege domeniul universitar','Choose university field'],universityPrograms:['Alege specializarea / programul','Choose the degree programme'],universityInstitutions:['Alege universitatea / facultatea','Choose university / faculty'],exams:['Alege examenul','Choose examination'],subjects:['Alege materia probei','Choose examination subject'],workspace:['Pregătire pentru examen','Exam preparation workspace']};
- const heading=examEl('h2',examLabel(...titles[stage]));panel.append(heading);host.append(panel);
+ const heading=examEl('h2',examLabel(...titles[stage]));if(stage==='workspace')heading.className='exam-visually-hidden';panel.append(heading);host.append(panel);
  if(stage==='countries'){
   examList(panel,HG_COUNTRY_PICKER_DATA.filter(x=>x.id!=='OTHER').map(x=>({id:x.id,ro:x.ro,en:x.en})),c=>{
    examJourney.country=c.id;examJourney.grade='';examJourney.exam=null;examJourney.subject=null;examJourney.board='';examJourney.region='';examJourney.track='';examJourney.institution='';examJourney.programme='';examJourney.domain=null;examJourney.practiceVersion=0;examOpen('grades');
@@ -336,22 +336,24 @@ function examWorkspace(panel){
  const view=EXAM_HUB_VIEWS.some(v=>v[0]===examJourney.view)?examJourney.view:'hub';examJourney.view=view;
  panel.classList.add('exam-hub-root');panel.style.paddingBottom='120px';
  const printable=examEl('article','','exam-printable');printable.style.cssText='display:none;min-width:0;max-width:100%;overflow-wrap:anywhere;';
- const headline=examEl('div','','exam-head');headline.style.cssText='display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;';
- headline.append(examEl('h3',examLabel(subject.ro,subject.en)),examEl('span',[exam?examLabel(exam.ro,exam.en):examLabel('Pregătire orientativă','Advisory preparation'),examJourney.grade].filter(Boolean).join(' · '),'exam-head-meta'));
+ const headline=examEl('div','','exam-head');
+ headline.append(examEl('h3',examLabel(subject.ro,subject.en)),examEl('span',exam?examLabel(exam.ro,exam.en):[examLabel('Pregătire orientativă','Advisory preparation'),examJourney.grade].filter(Boolean).join(' · '),'exam-head-meta'));
  panel.append(headline);
  const specialKey=examJourney.country+':'+(exam?.id||'advisory')+':'+subject.id;
  const spec=EXAM_ORDERED_DATA[specialKey]||null;
  const sections=spec||(EXAM_GENERAL_DATA[subject.area]||EXAM_GENERAL_DATA.humanities);
  if(!sections.some(x=>x[0]===examJourney.topic))examJourney.topic=sections[0][0];
  const key=[examJourney.country,exam?.id||'advisory',examJourney.grade,examJourney.session,subject.id,examJourney.domain||'',examJourney.topic||'',examJourney.track,examJourney.institution,examJourney.programme].join('|');
- const topicLabel=examEl('div',examLabel('Capitol de recapitulare','Revision chapter'),'lit-label');
+ const topicLabel=examEl('div','','exam-topic');topicLabel.append(examEl('span',examLabel('Capitol de recapitulare','Revision chapter'),'exam-topic-caption'));
  const topicCurrent=sections.findIndex(x=>x[0]===examJourney.topic);
- const topicPicker=examBtn((topicCurrent+1)+'. '+sections[topicCurrent][1]+' ▾',()=>{const show=topicMenu.style.display==='none';topicMenu.style.display=show?'flex':'none';topicPicker.setAttribute('aria-expanded',String(show));if(show)topicMenu.querySelector('button')?.focus({preventScroll:true})},'secondary-btn');
- topicPicker.id='examTopicTap';topicPicker.style.cssText='display:block;box-sizing:border-box;width:100%;max-width:100%;min-height:48px;text-align:left;white-space:normal;touch-action:manipulation;margin:6px 0;';topicPicker.setAttribute('aria-expanded','false');topicPicker.setAttribute('aria-label',examLabel('Alege capitolul cu o atingere','Choose revision topic with one tap'));
+ const topicPicker=examBtn('',()=>{const show=topicMenu.style.display==='none';topicMenu.style.display=show?'flex':'none';topicPicker.setAttribute('aria-expanded',String(show));if(show)topicMenu.querySelector('button')?.focus({preventScroll:true})},'exam-topic-pill');
+ topicPicker.append(examEl('span',(topicCurrent+1)+'. '+sections[topicCurrent][1]),examEl('span','▾','exam-topic-caret'));
+ topicPicker.id='examTopicTap';topicPicker.setAttribute('aria-expanded','false');topicPicker.setAttribute('aria-label',examLabel('Alege capitolul cu o atingere','Choose revision topic with one tap'));
  const topicMenu=examEl('div','','exam-topic-menu');topicMenu.id='examTopicMenu';topicMenu.style.cssText='display:none;flex-direction:column;gap:6px;max-height:48dvh;overflow-y:auto;padding:8px;border:1px solid #5c96a4;border-radius:10px;margin-bottom:8px;';
  topicMenu.append(examEl('small',examLabel('Capitole de recapitulare — în ordine','Revision topics — in order')));
  sections.forEach(([topicId,title],index)=>{const b=examBtn((index+1)+'. '+title,()=>{examJourney.topic=topicId;examJourney.practiceVersion=0;examJourney.aiQuestions=null;examOpen('workspace')},'secondary-btn');b.style.cssText='min-height:48px;text-align:left;white-space:normal;touch-action:manipulation;width:100%;';if(topicId===examJourney.topic)b.setAttribute('aria-current','true');topicMenu.append(b)});
- topicLabel.append(topicPicker,topicMenu);panel.append(topicLabel);
+ topicLabel.append(topicPicker,topicMenu);
+
  printable.append(examEl('h4',examLabel(exam?.ro||'Pregătire orientativă',exam?.en||'Advisory preparation')));
  const meta=country[1]+' · '+examJourney.grade+' · '+examJourney.session+' · '+subject.ro;
  printable.append(examEl('p',meta));
@@ -370,11 +372,11 @@ function examWorkspace(panel){
   const wait=examEl('p',examLabel('Se încarcă banca de itemi…','Loading item bank…'));slot.append(wait);
   examHubLoadBank().then(bank=>{if(!wait.isConnected)return;ctx.bank=bank;wait.remove();fn()})};
  if(view==='hub'){
-  const focus=sections[topicCurrent]?.[2];if(focus)body.append(examEl('p',focus,'exam-hub-focus'));
   if(!spec)body.append(examEl('p',examLabel('Aceasta este o ordine de recapitulare orientativă, nu o programă de examen verificată pentru această probă.','This is an advisory revision order, not a verified official exam syllabus.')));
   const slot=examEl('div');body.append(slot,printable);withBank(slot,()=>examHubCards(slot,ctx));return;
  }
  examHubViewHead(body,view);
+ if(['review','training'].includes(view))body.append(topicLabel);
  if(view==='ai'){examAssistantPanel(body,ctx);body.append(printable);return}
  const slot=examEl('div');body.append(slot);
  if(view==='diagnostic')withBank(slot,()=>examHubDiagnosticView(slot,ctx));
@@ -382,10 +384,13 @@ function examWorkspace(panel){
  else if(view==='progress')withBank(slot,()=>examHubProgressView(slot,ctx));
  else if(view==='review'){
   withBank(slot,()=>{examHubLesson(slot,ctx);slot.append(examBtn(examLabel('⚡ 5 exerciții rapide pe acest capitol','⚡ 5 quick exercises on this chapter'),()=>examHubStartTraining(ctx,5),'primary-btn exam-hub-start'))});
-  if(subject.id==='biology')examBiologyResources(body,printable);
-  else if(subject.id==='romanian')examRomanianResources(body,printable);
-  else examUniversalResources(body,printable,subject,sections);
-  body.append(examBtn(examStudyMaterialLabel(),()=>educationOpenPagedLesson(examLabel(subject.ro,subject.en),educationTextFromLesson(printable)),'secondary-btn'),printable);
+  const more=examEl('details','','exam-more');more.append(examEl('summary',examLabel('📎 Materiale suplimentare','📎 Extra study material')));
+  if(subject.id==='biology')examBiologyResources(more,printable);
+  else if(subject.id==='romanian')examRomanianResources(more,printable);
+  else examUniversalResources(more,printable,subject,sections);
+  more.querySelectorAll(':scope>details.exam-study-resources').forEach(d=>{d.open=true});
+  more.append(examBtn(examStudyMaterialLabel(),()=>educationOpenPagedLesson(examLabel(subject.ro,subject.en),educationTextFromLesson(printable)),'secondary-btn exam-more-open'));
+  body.append(more,printable);
   if(exam?.universityAdmission)body.append(examEl('p',examLabel('Pregătire organizată după domeniu. Verifică separat condițiile și bibliografia universității unde candidezi, pentru anul respectiv.','Field-based preparation. Separately verify the target university’s admission rules and reading list for the relevant year.')));
  }else if(view==='training'){
   withBank(slot,()=>{

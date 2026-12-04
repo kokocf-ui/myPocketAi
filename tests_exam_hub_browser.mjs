@@ -69,6 +69,15 @@ try{
  await page.getByText('Mini-lecție · ~5 minute').waitFor();
  assert.ok(await page.locator('.exam-formula-list span').count()>=2,'Formula sheet in the micro-lesson');
  await shot('03-recapitulare');
+ // Layout: one compact header, breadcrumb instead of a second burgundy Back, the card contains its content.
+ const layout=await page.evaluate(()=>{const root=document.querySelector('.exam-hub-root'),more=document.querySelector('.exam-more'),crumb=document.querySelector('.exam-hub-back');
+  return {contained:root.getBoundingClientRect().bottom>=more.getBoundingClientRect().bottom,crumbReturn:crumb.classList.contains('pocket-nav-return'),
+   visibleH2:[...root.querySelectorAll('h2')].filter(h=>h.getBoundingClientRect().height>2).length,topicAfterHead:!!document.querySelector('.exam-hub-viewhead ~ .exam-topic')}});
+ assert.equal(layout.contained,true,'The exam card grows with its content instead of being cut at the frame height');
+ assert.equal(layout.crumbReturn,false,'Plan breadcrumb is not styled as a second Back button');
+ assert.equal(layout.visibleH2,0,'No duplicate module title inside the exam card');
+ assert.equal(layout.topicAfterHead,true,'Chapter picker sits under the view title');
+ assert.equal(await page.locator('.exam-more').evaluate(d=>d.open),false,'Extra material starts collapsed');
 
  // 3. Quick practice with instant feedback for every item type in the chapter.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="training"]').click();

@@ -115,7 +115,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Mock exam",
 "Ieși": "Leave",
 "Predă": "Submit",
-"Itemi fără răspuns. Predai oricum?": "Unanswered items. Submit anyway?"
+"Itemi fără răspuns. Predai oricum?": "Unanswered items. Submit anyway?",
+"Plan": "Plan",
+"Planul de pregătire": "Preparation plan",
+"📎 Materiale suplimentare": "📎 Extra study material",
+"De reținut": "Key rules",
+"Exemplu": "Example"
 },
 "fr": {
 "General": "Général",
@@ -232,7 +237,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Examen blanc",
 "Ieși": "Quitter",
 "Predă": "Rendre",
-"Itemi fără răspuns. Predai oricum?": "Items sans réponse. Rendre quand même ?"
+"Itemi fără răspuns. Predai oricum?": "Items sans réponse. Rendre quand même ?",
+"Plan": "Plan",
+"Planul de pregătire": "Plan de préparation",
+"📎 Materiale suplimentare": "📎 Ressources complémentaires",
+"De reținut": "À retenir",
+"Exemplu": "Exemple"
 },
 "de": {
 "General": "Allgemein",
@@ -349,7 +359,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Probeprüfung",
 "Ieși": "Verlassen",
 "Predă": "Abgeben",
-"Itemi fără răspuns. Predai oricum?": "Unbeantwortete Aufgaben. Trotzdem abgeben?"
+"Itemi fără răspuns. Predai oricum?": "Unbeantwortete Aufgaben. Trotzdem abgeben?",
+"Plan": "Plan",
+"Planul de pregătire": "Vorbereitungsplan",
+"📎 Materiale suplimentare": "📎 Zusätzliches Lernmaterial",
+"De reținut": "Merke dir",
+"Exemplu": "Beispiel"
 },
 "it": {
 "General": "Generale",
@@ -466,7 +481,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Simulazione d’esame",
 "Ieși": "Esci",
 "Predă": "Consegna",
-"Itemi fără răspuns. Predai oricum?": "Item senza risposta. Consegnare comunque?"
+"Itemi fără răspuns. Predai oricum?": "Item senza risposta. Consegnare comunque?",
+"Plan": "Piano",
+"Planul de pregătire": "Piano di preparazione",
+"📎 Materiale suplimentare": "📎 Materiali aggiuntivi",
+"De reținut": "Da ricordare",
+"Exemplu": "Esempio"
 },
 "es": {
 "General": "General",
@@ -583,7 +603,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Simulacro de examen",
 "Ieși": "Salir",
 "Predă": "Entregar",
-"Itemi fără răspuns. Predai oricum?": "Ítems sin respuesta. ¿Entregar de todos modos?"
+"Itemi fără răspuns. Predai oricum?": "Ítems sin respuesta. ¿Entregar de todos modos?",
+"Plan": "Plan",
+"Planul de pregătire": "Plan de preparación",
+"📎 Materiale suplimentare": "📎 Material adicional",
+"De reținut": "Para recordar",
+"Exemplu": "Ejemplo"
 },
 "pt": {
 "General": "Geral",
@@ -700,7 +725,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Simulado de exame",
 "Ieși": "Sair",
 "Predă": "Entregar",
-"Itemi fără răspuns. Predai oricum?": "Itens sem resposta. Entregar mesmo assim?"
+"Itemi fără răspuns. Predai oricum?": "Itens sem resposta. Entregar mesmo assim?",
+"Plan": "Plano",
+"Planul de pregătire": "Plano de preparação",
+"📎 Materiale suplimentare": "📎 Materiais adicionais",
+"De reținut": "A reter",
+"Exemplu": "Exemplo"
 },
 "nl": {
 "General": "Algemeen",
@@ -817,7 +847,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Proefexamen",
 "Ieși": "Verlaten",
 "Predă": "Inleveren",
-"Itemi fără răspuns. Predai oricum?": "Onbeantwoorde items. Toch inleveren?"
+"Itemi fără răspuns. Predai oricum?": "Onbeantwoorde items. Toch inleveren?",
+"Plan": "Plan",
+"Planul de pregătire": "Voorbereidingsplan",
+"📎 Materiale suplimentare": "📎 Extra studiemateriaal",
+"De reținut": "Om te onthouden",
+"Exemplu": "Voorbeeld"
 },
 "ru": {
 "General": "Общее",
@@ -934,7 +969,12 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Пробный экзамен",
 "Ieși": "Выйти",
 "Predă": "Сдать",
-"Itemi fără răspuns. Predai oricum?": "Есть задания без ответа. Всё равно сдать?"
+"Itemi fără răspuns. Predai oricum?": "Есть задания без ответа. Всё равно сдать?",
+"Plan": "План",
+"Planul de pregătire": "План подготовки",
+"📎 Materiale suplimentare": "📎 Дополнительные материалы",
+"De reținut": "Запомни",
+"Exemplu": "Пример"
 },
 "pl": {
 "General": "Ogólne",
@@ -1051,6 +1091,11 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Simulare de examen": "Próbny egzamin",
 "Ieși": "Wyjdź",
 "Predă": "Oddaj",
-"Itemi fără răspuns. Predai oricum?": "Zadania bez odpowiedzi. Oddać mimo to?"
+"Itemi fără răspuns. Predai oricum?": "Zadania bez odpowiedzi. Oddać mimo to?",
+"Plan": "Plan",
+"Planul de pregătire": "Plan przygotowań",
+"📎 Materiale suplimentare": "📎 Materiały dodatkowe",
+"De reținut": "Do zapamiętania",
+"Exemplu": "Przykład"
 }
 };
