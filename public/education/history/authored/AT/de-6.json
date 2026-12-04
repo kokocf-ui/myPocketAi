@@ -1,0 +1,1499 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "lower",
+ "grade": "6",
+ "version": "41ef02630cb8fd171aab829fc154436df265d24879a930403f11816528f7b908",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850",
+ "sourceTitle": "Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Pflichtgegenstand Geschichte und Politische Bildung, 2. Klasse (6. Schulstufe): Anwendungsbereiche Lebensweltliche Erfahrungen mit Geschichte und Vergangenheit, Alte Kulturen, Welt- und Vernetzungsgeschichte zur Zeit der europäischen Antike, Vergangene und gegenwärtige Herrschafts- und Staatsformen, Mittelalterliche Lebensformen, Begegnungen zwischen dem Eigenen und dem Fremden in der Frühen Neuzeit, Ausbeutung und Menschenrechte, Möglichkeiten für politisches Handeln, Gesetze, Regeln und Werte; Historische Methoden-, Frage-, Orientierungs- und Sachkompetenz, Politische Urteils-, Handlungs- und Methodenkompetenz. Kapitelabfolge nach dem approbierten Schulbuch Zeitbilder 2, Geschichte und Politische Bildung (öbv, Wien), Schulbuchnummer 215667, approbiert mit Bescheid des BMBWF vom 27. März 2023 (GZ 2022-0.744.137) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Geschichte und Politische Bildung · 2. Klasse Mittelschule/AHS (6. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.",
+  "Wenn du es nicht verstanden hast: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn du fertig bist)"
+ ],
+ "units": [
+  {
+   "title": "Die Anfänge der Menschheit",
+   "keys": [
+    "eu-year-at-lower-6-l01",
+    "eu-year-at-lower-6-l02",
+    "eu-year-at-lower-6-l03",
+    "eu-year-at-lower-6-l04",
+    "eu-year-at-lower-6-l05"
+   ]
+  },
+  {
+   "title": "Alte Kulturen weltweit",
+   "keys": [
+    "eu-year-at-lower-6-l06",
+    "eu-year-at-lower-6-l07",
+    "eu-year-at-lower-6-l08",
+    "eu-year-at-lower-6-l09",
+    "eu-year-at-lower-6-l10",
+    "eu-year-at-lower-6-l11",
+    "eu-year-at-lower-6-l12",
+    "eu-year-at-lower-6-l13",
+    "eu-year-at-lower-6-l14",
+    "eu-year-at-lower-6-l15"
+   ]
+  },
+  {
+   "title": "Mittelalterliche Lebensformen",
+   "keys": [
+    "eu-year-at-lower-6-l16",
+    "eu-year-at-lower-6-l17",
+    "eu-year-at-lower-6-l18",
+    "eu-year-at-lower-6-l19",
+    "eu-year-at-lower-6-l20",
+    "eu-year-at-lower-6-l21",
+    "eu-year-at-lower-6-l22",
+    "eu-year-at-lower-6-l23",
+    "eu-year-at-lower-6-l24",
+    "eu-year-at-lower-6-l25"
+   ]
+  },
+  {
+   "title": "Herrschaft und Macht",
+   "keys": [
+    "eu-year-at-lower-6-l26",
+    "eu-year-at-lower-6-l27",
+    "eu-year-at-lower-6-l28",
+    "eu-year-at-lower-6-l29",
+    "eu-year-at-lower-6-l30"
+   ]
+  },
+  {
+   "title": "Alle Menschen werden Brüder? Begegnungen, Ausbeutung und Menschenrechte",
+   "keys": [
+    "eu-year-at-lower-6-l31",
+    "eu-year-at-lower-6-l32",
+    "eu-year-at-lower-6-l33",
+    "eu-year-at-lower-6-l34",
+    "eu-year-at-lower-6-l35"
+   ]
+  },
+  {
+   "title": "Politik geht uns alle an!",
+   "keys": [
+    "eu-year-at-lower-6-l36",
+    "eu-year-at-lower-6-l37",
+    "eu-year-at-lower-6-l38",
+    "eu-year-at-lower-6-l39"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-lower-6-l01": {
+   "de": {
+    "title": "Vergangenheit wird zu Geschichte",
+    "theory": "Vergangenheit ist alles, was früher wirklich geschehen ist – sie ist vorbei und lässt sich nicht mehr beobachten. Geschichte entsteht erst, wenn Menschen Fragen an die Vergangenheit stellen, Spuren (Quellen) untersuchen und daraus eine Erzählung bauen. Darum kann es zur selben Vergangenheit verschiedene Geschichten geben.",
+    "sample": "Deine Oma erzählt vom Schulweg im Winter 1968: zwei Kilometer zu Fuß durch den Schnee, mit Holzscheiten für den Klassenofen im Rucksack (eigenes Beispiel).",
+    "worked": "Der Schulweg selbst ist Vergangenheit. Die Erzählung der Oma ist schon Geschichte: Sie wählt aus, was ihr wichtig war, und erinnert sich aus heutiger Sicht. Ein Foto oder ein altes Zeugnis könnte ihre Erzählung bestätigen oder ergänzen.",
+    "exercises": [
+     "Erkläre in zwei Sätzen den Unterschied zwischen Vergangenheit und Geschichte.",
+     "Nenne drei Spuren der Vergangenheit, die es in deiner Familie gibt.",
+     "Formuliere zwei Fragen, die du der Oma zu ihrem Schulweg stellen würdest.",
+     "Warum erzählen zwei Geschwister denselben Familienurlaub oft verschieden?",
+     "Schreibe eine kurze Geschichte über einen Gegenstand, der älter ist als du."
+    ],
+    "test": [
+     "Kann man die Vergangenheit heute noch beobachten?",
+     "Wodurch entsteht aus Vergangenheit Geschichte?",
+     "Ist die Erzählung der Oma Vergangenheit oder Geschichte?",
+     "Womit kann man eine Erzählung über früher überprüfen?",
+     "Kann es zur gleichen Vergangenheit mehrere Geschichten geben?"
+    ],
+    "steps": [
+     "Stell eine Frage an die Vergangenheit.",
+     "Suche Spuren, die zu deiner Frage passen.",
+     "Prüfe die Spuren und vergleiche sie miteinander.",
+     "Erzähle das Ergebnis so, dass man es nachprüfen kann.",
+     "Achtung: Geschichte ist nicht die Vergangenheit selbst, sondern immer eine Erzählung darüber."
+    ],
+    "answers": [
+     "Nein, sie ist vorbei.",
+     "Durch Fragen, Quellenarbeit und eine Erzählung.",
+     "Geschichte.",
+     "Mit Quellen wie Fotos, Zeugnissen oder Briefen.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l02": {
+   "de": {
+    "title": "Was ist Zeit? Zeitleiste, Jahrhunderte und Epochen",
+    "theory": "In Europa zählen wir die Jahre ab Christi Geburt: vor Christus (v. Chr.) wird rückwärts, nach Christus (n. Chr.) vorwärts gezählt; ein Jahr 0 gibt es nicht. Ein Jahrhundert umfasst 100 Jahre: Das 15. Jahrhundert reicht von 1401 bis 1500. Historikerinnen und Historiker teilen die Zeit in Epochen: Urgeschichte, Antike, Mittelalter, Neuzeit. Solche Grenzen sind nachträglich gesetzt.",
+    "sample": "Zeitleiste: 3300 v. Chr. Ötzi stirbt in den Alpen – 15 v. Chr. Römer im Alpenraum – 996 n. Chr. erste Nennung von „Ostarrîchi“ – 1918 Gründung der Republik.",
+    "worked": "Zwischen 15 v. Chr. und 996 n. Chr. liegen 15 + 996 − 1 = 1010 Jahre, weil es kein Jahr 0 gibt. Das Jahr 996 gehört ins 10. Jahrhundert (901–1000), das Jahr 1918 ins 20. Jahrhundert.",
+    "exercises": [
+     "Zeichne eine Zeitleiste mit vier Ereignissen aus deinem Leben.",
+     "In welches Jahrhundert gehört das Jahr 1683?",
+     "Wie viele Jahre liegen zwischen 500 v. Chr. und 500 n. Chr.?",
+     "Ordne die Epochen Antike, Neuzeit, Urgeschichte und Mittelalter zeitlich.",
+     "Warum sind Epochengrenzen nicht „naturgegeben“?"
+    ],
+    "test": [
+     "Ab welchem Ereignis zählen wir die Jahre?",
+     "Gibt es ein Jahr 0?",
+     "Welche Jahre umfasst das 15. Jahrhundert?",
+     "Welche Epoche kommt nach der Antike?",
+     "In welches Jahrhundert gehört das Jahr 996?"
+    ],
+    "steps": [
+     "Zeichne eine Linie und markiere Christi Geburt.",
+     "Trage v.-Chr.-Jahre links, n.-Chr.-Jahre rechts ein.",
+     "Rechne bei Zeitspannen über die Zeitenwende ein Jahr ab.",
+     "Bestimme das Jahrhundert: Hunderterstelle plus eins.",
+     "Achtung: Das Jahr 1500 gehört noch zum 15. Jahrhundert, nicht zum 16."
+    ],
+    "answers": [
+     "Ab Christi Geburt.",
+     "Nein.",
+     "1401 bis 1500.",
+     "Das Mittelalter.",
+     "Ins 10. Jahrhundert."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l03": {
+   "de": {
+    "title": "Die Altsteinzeit: Jäger und Sammlerinnen",
+    "theory": "Die längste Zeit ihrer Geschichte lebten Menschen als Jäger und Sammlerinnen. In der Altsteinzeit (bis etwa 10 000 v. Chr.) zogen kleine Gruppen den Tieren und Pflanzen nach, wohnten in Zelten oder unter Felsdächern und stellten Werkzeuge aus Stein, Knochen und Holz her. Das Feuer schützte, wärmte und machte Nahrung bekömmlicher. Höhlenmalereien zeigen, dass schon damals Kunst entstand.",
+    "sample": "Eine Gruppe von 25 Menschen schlägt im Frühling ihr Lager an einem Fluss auf: Die einen jagen Rentiere, andere sammeln Beeren und Wurzeln, ein Mann schlägt aus Feuerstein Klingen (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt Arbeitsteilung und Abhängigkeit von der Natur: Die Gruppe bleibt nur, solange es genug Nahrung gibt. Feuerstein ist hart und splittert scharfkantig, darum war er das wichtigste Material für Klingen und Schaber.",
+    "exercises": [
+     "Beschreibe einen Tag im Leben einer Gruppe in der Altsteinzeit.",
+     "Warum zogen die Menschen der Altsteinzeit immer wieder weiter?",
+     "Nenne drei Werkzeuge der Altsteinzeit und ihr Material.",
+     "Welche Bedeutung hatte das Feuer? Nenne drei Gründe.",
+     "Was verraten uns Höhlenmalereien über die Menschen?"
+    ],
+    "test": [
+     "Wie lebten die Menschen in der Altsteinzeit?",
+     "Bis wann dauerte die Altsteinzeit ungefähr?",
+     "Welches Gestein eignete sich besonders für Klingen?",
+     "Wozu diente das Feuer?",
+     "Was zeigen Höhlenmalereien?"
+    ],
+    "steps": [
+     "Kläre den Zeitraum der Altsteinzeit.",
+     "Beschreibe, wie die Menschen Nahrung bekamen.",
+     "Beschreibe Wohnen, Werkzeuge und Feuer.",
+     "Ziehe einen Schluss über das Verhältnis Mensch und Natur.",
+     "Achtung: Die Menschen der Altsteinzeit waren nicht „dumm“ – ihr Wissen über Tiere und Pflanzen war sehr groß."
+    ],
+    "answers": [
+     "Als umherziehende Jäger und Sammlerinnen.",
+     "Bis etwa 10 000 v. Chr.",
+     "Feuerstein.",
+     "Zum Wärmen, Schützen und Kochen.",
+     "Dass es schon Kunst und Vorstellungen über die Welt gab."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l04": {
+   "de": {
+    "title": "Die Jungsteinzeit: Sesshaftigkeit, neue Berufe und Erfindungen",
+    "theory": "Ab etwa 10 000 v. Chr. begannen Menschen im Vorderen Orient, später auch in Europa, Getreide anzubauen und Tiere zu halten. Sie wurden sesshaft und bauten Häuser und Dörfer. Diese große Veränderung nennt man Neolithische Revolution. Neue Erfindungen waren Tongefäße, geschliffene Steinbeile, Webstühle und später das Rad. Weil nicht mehr alle für Nahrung sorgen mussten, entstanden Berufe wie Töpferin oder Händler.",
+    "sample": "Ein Dorf mit fünf Langhäusern an der Donau um 5000 v. Chr.: Felder mit Emmer und Gerste, Ziegen und Rinder, eine Frau formt Vorratsgefäße aus Ton (eigenes Beispiel).",
+    "worked": "Sesshaftigkeit brachte Vorräte, aber auch neue Sorgen: Missernten, Streit um Felder und Krankheiten in engen Dörfern. Die Vorratsgefäße zeigen, dass man Nahrung für den Winter aufbewahren konnte – ein großer Unterschied zur Altsteinzeit.",
+    "exercises": [
+     "Erkläre den Begriff „Neolithische Revolution“.",
+     "Vergleiche Altsteinzeit und Jungsteinzeit in einer Tabelle (Nahrung, Wohnen, Werkzeuge).",
+     "Warum konnten in der Jungsteinzeit neue Berufe entstehen?",
+     "Nenne zwei Nachteile der Sesshaftigkeit.",
+     "Wozu brauchte man in einem Bauerndorf Tongefäße?"
+    ],
+    "test": [
+     "Wo begann der Ackerbau zuerst?",
+     "Wie nennt man den Übergang zur Sesshaftigkeit?",
+     "Welche Erfindungen gehören zur Jungsteinzeit?",
+     "Warum gab es plötzlich Töpferinnen und Händler?",
+     "Was bewahrte man in Tongefäßen auf?"
+    ],
+    "steps": [
+     "Nenne den Zeitpunkt und den Ort des Wandels.",
+     "Beschreibe Ackerbau und Viehzucht.",
+     "Erkläre die Folgen: Vorräte, Dörfer, Berufe.",
+     "Wäge Vorteile und Nachteile ab.",
+     "Achtung: Die „Revolution“ dauerte Jahrtausende – sie war kein plötzliches Ereignis."
+    ],
+    "answers": [
+     "Im Vorderen Orient.",
+     "Neolithische Revolution.",
+     "Tongefäße, geschliffene Beile, Webstuhl, später das Rad.",
+     "Weil nicht mehr alle Nahrung beschaffen mussten.",
+     "Vorräte wie Getreide."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l05": {
+   "de": {
+    "title": "Urzeitliche Fundstücke aus Österreich und Rekonstruktionsbilder",
+    "theory": "Funde aus Österreich erzählen von der Urgeschichte: Die Venus von Willendorf aus der Wachau (gefunden 1908) ist etwa 29 500 Jahre alt. Der „Mann aus dem Eis“ (Ötzi), 1991 in den Ötztaler Alpen entdeckt, lebte um 3300 v. Chr. und trug ein Kupferbeil. In Hallstatt wurde schon vor 3000 Jahren Salz abgebaut. Rekonstruktionsbilder zeigen, wie es gewesen sein könnte – sie sind Darstellungen, keine Fotos der Vergangenheit.",
+    "sample": "Ein Museumsplakat zeigt Ötzi mit Fellmütze, Bogen und Rückentrage vor einer Gletscherlandschaft im Sonnenschein (eigenes Beispiel).",
+    "worked": "Mütze, Bogen und Trage wurden tatsächlich gefunden, sie sind belegt. Gesichtszüge, Wetter und Körperhaltung hat die Zeichnerin aber ergänzt. Bei Rekonstruktionen fragt man daher: Was ist durch Funde belegt, was ist Vermutung?",
+    "exercises": [
+     "Wo und wann wurde die Venus von Willendorf gefunden?",
+     "Was wurde bei Ötzi gefunden? Nenne vier Gegenstände.",
+     "Warum war Salz für die Menschen in Hallstatt so wertvoll?",
+     "Suche ein Rekonstruktionsbild und unterscheide Belegtes von Vermutetem.",
+     "Warum ist ein Rekonstruktionsbild keine Quelle aus der Urzeit?"
+    ],
+    "test": [
+     "Wie alt ist die Venus von Willendorf ungefähr?",
+     "Wann lebte Ötzi?",
+     "Welcher Rohstoff wurde in Hallstatt abgebaut?",
+     "Ist ein Rekonstruktionsbild eine Quelle oder eine Darstellung?",
+     "Welche Frage stellt man an ein Rekonstruktionsbild?"
+    ],
+    "steps": [
+     "Betrachte das Bild genau und beschreibe, was du siehst.",
+     "Prüfe, welche Teile durch Funde belegt sind.",
+     "Markiere, was die Zeichnerin vermutet oder ergänzt hat.",
+     "Beurteile, wie glaubwürdig die Rekonstruktion ist.",
+     "Achtung: Ein Rekonstruktionsbild ist eine heutige Darstellung, auch wenn es sehr echt aussieht."
+    ],
+    "answers": [
+     "Etwa 29 500 Jahre.",
+     "Um 3300 v. Chr.",
+     "Salz.",
+     "Eine Darstellung.",
+     "Was ist belegt, was ist vermutet?"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l06": {
+   "de": {
+    "title": "Entstehung und Merkmale von Hochkulturen",
+    "theory": "Hochkulturen entstanden ab etwa 3500 v. Chr. an großen Flüssen: in Mesopotamien an Euphrat und Tigris, in Ägypten am Nil, im Industal und in China am Gelben Fluss (Huang He). Typische Merkmale sind Städte, Bewässerung, Arbeitsteilung, eine Herrscherin oder ein Herrscher mit Verwaltung, eine Religion mit Priestern, Gesetze und vor allem die Schrift.",
+    "sample": "Merkmal-Check für Mesopotamien: Städte wie Uruk – ja; Keilschrift – ja; Bewässerungskanäle – ja; König und Beamte – ja; Gesetzessammlung des Hammurabi – ja (eigene Übersicht).",
+    "worked": "Alle Merkmale treffen zu, also ist Mesopotamien eine Hochkultur. Der Fluss lieferte Wasser und fruchtbaren Schlamm; damit die Kanäle funktionierten, brauchte es Planung, Arbeitsteilung und Aufzeichnungen – so entstand die Schrift zuerst für Listen und Abgaben.",
+    "exercises": [
+     "Nenne vier Flüsse, an denen frühe Hochkulturen entstanden.",
+     "Zähle sechs Merkmale einer Hochkultur auf.",
+     "Warum entstanden Hochkulturen gerade an Flüssen?",
+     "Wofür wurde die Schrift zuerst verwendet?",
+     "Prüfe mit dem Merkmal-Check, ob ein Bauerndorf der Jungsteinzeit eine Hochkultur ist."
+    ],
+    "test": [
+     "An welchen Flüssen lag Mesopotamien?",
+     "An welchem Fluss entstand die chinesische Hochkultur?",
+     "Welches Merkmal gilt als besonders wichtig für Hochkulturen?",
+     "Welche Schrift entstand in Mesopotamien?",
+     "Wofür brauchte man Bewässerung und Planung?"
+    ],
+    "steps": [
+     "Suche den Fluss, an dem die Kultur entstand.",
+     "Prüfe die Merkmale der Reihe nach.",
+     "Erkläre, wie die Merkmale zusammenhängen.",
+     "Entscheide begründet, ob eine Hochkultur vorliegt.",
+     "Achtung: „Hochkultur“ ist ein Fachbegriff – er bedeutet nicht, dass andere Kulturen weniger wert waren."
+    ],
+    "answers": [
+     "An Euphrat und Tigris.",
+     "Am Gelben Fluss (Huang He).",
+     "Die Schrift.",
+     "Die Keilschrift.",
+     "Für Felder und Ernten – damit alle versorgt waren."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l07": {
+   "de": {
+    "title": "Leben am Nil: Nilschwemme, Pyramiden und Hieroglyphen",
+    "theory": "Ägypten war ein „Geschenk des Nils“: Jedes Jahr trat der Fluss über die Ufer und hinterließ fruchtbaren Schlamm. Die Ägypterinnen und Ägypter beobachteten den Himmel, entwickelten einen Kalender mit 365 Tagen und vermaßen nach jeder Überschwemmung die Felder neu. Sie schrieben in Hieroglyphen, einer Bilderschrift, auf Papyrus und Stein. Die großen Pyramiden von Giseh entstanden vor rund 4500 Jahren als Gräber von Königen.",
+    "sample": "Ein Bauer am Nil: Juli bis Oktober Überschwemmung, Arbeit an einer Großbaustelle des Königs; danach Aussaat von Weizen und Flachs; im Frühjahr Ernte und Abgabe eines Teils an die Beamten (eigenes Beispiel).",
+    "worked": "Der Jahreslauf hing ganz vom Nil ab. Während der Überschwemmung konnten die Bauern nicht auf den Feldern arbeiten – ein Teil von ihnen arbeitete dann auf Baustellen. Abgaben und Vermessung wurden aufgeschrieben: Schrift, Mathematik und Kalender gehörten zum Leben am Fluss.",
+    "exercises": [
+     "Erkläre, warum Ägypten „Geschenk des Nils“ genannt wurde.",
+     "Beschreibe den Jahreslauf eines Bauern am Nil.",
+     "Wozu brauchten die Ägypter Kalender und Vermessung?",
+     "Was sind Hieroglyphen und worauf schrieb man sie?",
+     "Warum ließen Könige Pyramiden bauen?"
+    ],
+    "test": [
+     "Was hinterließ die Nilschwemme?",
+     "Wie viele Tage hatte der ägyptische Kalender?",
+     "Wie heißt die ägyptische Bilderschrift?",
+     "Wofür wurden die Pyramiden von Giseh gebaut?",
+     "Wie alt sind die großen Pyramiden ungefähr?"
+    ],
+    "steps": [
+     "Beginne beim Fluss und seinem Jahresrhythmus.",
+     "Zeige die Folgen für die Landwirtschaft.",
+     "Verbinde Landwirtschaft mit Kalender, Vermessung und Schrift.",
+     "Erkläre die Pyramiden als Teil von Religion und Herrschaft.",
+     "Achtung: Die Pyramiden wurden nach heutigem Wissen nicht von Sklaven, sondern vor allem von bezahlten und versorgten Arbeitern gebaut."
+    ],
+    "answers": [
+     "Fruchtbaren Schlamm.",
+     "365 Tage.",
+     "Hieroglyphen.",
+     "Als Gräber für Könige.",
+     "Rund 4500 Jahre."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l08": {
+   "de": {
+    "title": "Pharao, Gesellschaft und Gottheiten in Ägypten",
+    "theory": "An der Spitze Ägyptens stand der Pharao. Er galt als Sohn des Sonnengottes Re und als Garant der Weltordnung (Maat). Unter ihm standen Wesir, Beamte und Priester, dann Schreiber, Handwerkerinnen und Händler; die meisten Menschen waren Bauern. Die Ägypter verehrten viele Gottheiten, oft mit Tierköpfen, etwa Horus (Falke) oder Anubis (Schakal). Sie glaubten an ein Leben nach dem Tod und mumifizierten ihre Verstorbenen.",
+    "sample": "Gesellschaftspyramide (eigenes Schaubild): Pharao – Wesir und hohe Beamte – Priester – Schreiber – Handwerker und Händler – Bauern – Unfreie.",
+    "worked": "Die Pyramidenform zeigt: wenige oben mit viel Macht, viele unten mit wenig Macht. Schreiber standen weit oben, weil Lesen und Schreiben selten war. Ein solches Schaubild ist eine vereinfachte Darstellung – es gab auch Aufstieg und Abstieg.",
+    "exercises": [
+     "Zeichne die ägyptische Gesellschaftspyramide und beschrifte sie.",
+     "Warum hatten Schreiber ein hohes Ansehen?",
+     "Nenne drei ägyptische Gottheiten und ihre Tiergestalt.",
+     "Warum mumifizierten die Ägypter ihre Toten?",
+     "Was ist an einer Gesellschaftspyramide vereinfacht?"
+    ],
+    "test": [
+     "Als wessen Sohn galt der Pharao?",
+     "Wie heißt die ägyptische Weltordnung?",
+     "Welche Gruppe war am größten?",
+     "Welche Gestalt hat Anubis?",
+     "Woran glaubten die Ägypter beim Tod?"
+    ],
+    "steps": [
+     "Lies das Schaubild von oben nach unten.",
+     "Ordne jeder Gruppe Aufgaben und Macht zu.",
+     "Verbinde die Ordnung mit der Religion des Pharaos.",
+     "Prüfe, was das Schaubild weglässt.",
+     "Achtung: Ein Schaubild ist eine Darstellung von heute, keine Quelle aus dem alten Ägypten."
+    ],
+    "answers": [
+     "Als Sohn des Sonnengottes Re.",
+     "Maat.",
+     "Die Bauern.",
+     "Die eines Schakals.",
+     "An ein Leben nach dem Tod."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l09": {
+   "de": {
+    "title": "Die griechischen Stadtstaaten",
+    "theory": "Im gebirgigen Griechenland entstand kein großes Reich, sondern viele unabhängige Stadtstaaten (Polis, Mehrzahl Poleis), etwa Athen, Sparta oder Korinth. Weil das Land knapp war, gründeten Griechen ab dem 8. Jahrhundert v. Chr. Kolonien rund ums Mittelmeer und am Schwarzen Meer. Gemeinsam waren ihnen Sprache, Götter und Feste wie die Olympischen Spiele, die der Überlieferung nach 776 v. Chr. zuerst stattfanden.",
+    "sample": "Athen und Sparta im Vergleich (eigene Tabelle): Athen – Hafenstadt, Handel, Volksversammlung; Sparta – Landmacht, strenge Erziehung zum Krieger, zwei Könige.",
+    "worked": "Obwohl beide Poleis griechisch waren, lebten die Menschen sehr verschieden. Der Vergleich zeigt, dass Gebirge und Meer eine Rolle spielten: Athen lag am Meer und lebte vom Handel, Sparta setzte auf Landwirtschaft und Militär.",
+    "exercises": [
+     "Erkläre den Begriff „Polis“.",
+     "Warum entstand in Griechenland kein großes Reich?",
+     "Warum gründeten Griechen Kolonien? Nenne zwei Gründe.",
+     "Vergleiche Athen und Sparta in drei Punkten.",
+     "Was verband die Griechen trotz der vielen Stadtstaaten?"
+    ],
+    "test": [
+     "Wie heißt ein griechischer Stadtstaat?",
+     "Ab welchem Jahrhundert gründeten Griechen Kolonien?",
+     "Wann fanden der Überlieferung nach die ersten Olympischen Spiele statt?",
+     "Welche Polis war eine Landmacht?",
+     "Wovon lebte Athen vor allem?"
+    ],
+    "steps": [
+     "Betrachte zuerst die Landschaft Griechenlands.",
+     "Erkläre, warum eigenständige Städte entstanden.",
+     "Vergleiche zwei Poleis nach festen Kriterien.",
+     "Nenne, was alle Griechen gemeinsam hatten.",
+     "Achtung: „Griechenland“ war damals kein einheitlicher Staat, sondern eine Welt vieler Poleis."
+    ],
+    "answers": [
+     "Polis.",
+     "Ab dem 8. Jahrhundert v. Chr.",
+     "776 v. Chr.",
+     "Sparta.",
+     "Vom Handel über das Meer."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l10": {
+   "de": {
+    "title": "Alltag, Kunst und Wissenschaft in Athen",
+    "theory": "In Athen hatten nur erwachsene männliche Bürger politische Rechte. Frauen führten meist den Haushalt und waren rechtlich von Männern abhängig; Fremde (Metöken) durften Handel treiben, aber nicht mitbestimmen; Sklavinnen und Sklaven arbeiteten im Haus, in Werkstätten und in Bergwerken. Zugleich blühten Theater, Bildhauerei und Philosophie: Sokrates, Platon und Aristoteles fragten nach Wahrheit und Gerechtigkeit.",
+    "sample": "Ein Tag in Athen um 430 v. Chr.: Der Töpfer Nikias bemalt Vasen, seine Frau verwaltet Vorräte und Webarbeit, ein Sklave holt Wasser, abends besucht Nikias eine Komödie im Theater (eigenes Beispiel).",
+    "worked": "Das Beispiel zeigt die ungleichen Handlungsspielräume: Nikias darf ins Theater und in die Volksversammlung, seine Frau bleibt meist im Haus, der Sklave hat keine Rechte. „Athen“ bedeutet also für verschiedene Menschen sehr verschiedene Lebenswelten.",
+    "exercises": [
+     "Welche Gruppen lebten in Athen und welche Rechte hatten sie?",
+     "Beschreibe den Alltag einer Athenerin.",
+     "Nenne drei griechische Philosophen.",
+     "Welche Theaterformen erfanden die Griechen?",
+     "Was erben wir heute aus der griechischen Kunst und Wissenschaft?"
+    ],
+    "test": [
+     "Wer hatte in Athen politische Rechte?",
+     "Wie nannte man Fremde in Athen?",
+     "Wo arbeiteten Sklaven in Athen?",
+     "Wer war der Lehrer Platons?",
+     "Welche Kunstform wurde im Theater gespielt?"
+    ],
+    "steps": [
+     "Nenne alle Gruppen der Bevölkerung.",
+     "Ordne jeder Gruppe Rechte und Arbeit zu.",
+     "Beschreibe einen Alltag aus ihrer Sicht.",
+     "Verbinde Alltag und Kultur Athens.",
+     "Achtung: Die Athener Demokratie schloss die Mehrheit der Bewohner aus."
+    ],
+    "answers": [
+     "Nur erwachsene männliche Bürger.",
+     "Metöken.",
+     "Im Haus, in Werkstätten und in Bergwerken.",
+     "Sokrates.",
+     "Tragödien und Komödien."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l11": {
+   "de": {
+    "title": "Quelle und Darstellung: Herakles in Sage und Literatur",
+    "theory": "Quellen stammen aus der Zeit, die man untersucht (zum Beispiel eine bemalte Vase von 520 v. Chr.). Darstellungen werden später über diese Zeit verfasst (ein Schulbuchtext, ein Jugendbuch, ein Film). Sagen über den Helden Herakles mit seinen zwölf Aufgaben wurden über Jahrhunderte erzählt und immer wieder neu gestaltet. Wer mit Texten arbeitet, fragt: Wer schrieb wann, für wen und mit welcher Absicht?",
+    "sample": "Material A: eine Vase aus Athen um 520 v. Chr. zeigt Herakles mit dem Löwenfell. Material B: ein Jugendbuch aus 2015 erzählt, wie Herakles den Löwen besiegt (eigenes Beispiel).",
+    "worked": "A ist eine Quelle: Sie stammt aus der Antike und zeigt, wie Athener sich Herakles vorstellten. B ist eine Darstellung: Sie entstand viel später und wählt aus, schmückt aus und richtet sich an heutige Leser. Für die Antike ist A aussagekräftiger.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Quelle und Darstellung.",
+     "Nenne zwei Quellen und zwei Darstellungen zur griechischen Antike.",
+     "Warum veränderten sich Sagen beim Weitererzählen?",
+     "Welche Fragen stellst du an einen Text über Herakles?",
+     "Ist ein Film über Herakles eine Quelle für die Antike? Begründe."
+    ],
+    "test": [
+     "Was ist eine Quelle?",
+     "Was ist eine Darstellung?",
+     "Wie viele Aufgaben musste Herakles in der Sage lösen?",
+     "Ist eine Vase aus 520 v. Chr. Quelle oder Darstellung?",
+     "Welche vier W-Fragen stellt man an einen Text?"
+    ],
+    "steps": [
+     "Kläre, wann das Material entstanden ist.",
+     "Vergleiche mit der Zeit, über die es berichtet.",
+     "Ordne es als Quelle oder Darstellung ein.",
+     "Frage nach Autor, Publikum und Absicht.",
+     "Achtung: Ein Text ist nicht schon deshalb eine Quelle, weil er alt ist – entscheidend ist der Abstand zum Ereignis."
+    ],
+    "answers": [
+     "Ein Überrest oder Bericht aus der untersuchten Zeit.",
+     "Ein späterer Text oder ein Bild über die Vergangenheit.",
+     "Zwölf.",
+     "Eine Quelle.",
+     "Wer, wann, für wen, mit welcher Absicht?"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l12": {
+   "de": {
+    "title": "Rom: von der Stadt zum Weltreich",
+    "theory": "Der Sage nach wurde Rom 753 v. Chr. von Romulus gegründet. Ab etwa 509 v. Chr. war Rom eine Republik, regiert von zwei jährlich gewählten Konsuln und dem Senat. Durch Kriege und Bündnisse beherrschte Rom bald ganz Italien und das Mittelmeer. Nach Bürgerkriegen wurde Augustus 27 v. Chr. der erste Kaiser. Das Weströmische Reich endete 476 n. Chr., das Oströmische (Byzantinische) bestand bis 1453.",
+    "sample": "Zeitleiste Rom (eigene Übersicht): 753 v. Chr. Gründungssage – 509 v. Chr. Republik – 44 v. Chr. Ermordung Caesars – 27 v. Chr. Augustus erster Kaiser – 476 n. Chr. Ende Westroms.",
+    "worked": "Die Zeitleiste zeigt drei Phasen: Königszeit, Republik, Kaiserzeit. Das Jahr 753 ist eine Sage, kein belegtes Datum – Archäologen finden Siedlungsspuren schon früher. Auch Augustus nannte sich nicht „König“, sondern „Erster Bürger“ (princeps), obwohl er die Macht allein besaß.",
+    "exercises": [
+     "Ordne die Phasen Königszeit, Kaiserzeit und Republik in die richtige Reihenfolge.",
+     "Wer regierte in der römischen Republik?",
+     "Warum gilt 753 v. Chr. nicht als gesichertes Datum?",
+     "Wie lange bestand die Republik ungefähr?",
+     "Erkläre, warum Augustus sich „princeps“ nannte."
+    ],
+    "test": [
+     "Wann wurde Rom der Sage nach gegründet?",
+     "Wie viele Konsuln gab es jedes Jahr?",
+     "Wer war der erste römische Kaiser?",
+     "Wann endete das Weströmische Reich?",
+     "Bis wann bestand das Oströmische Reich?"
+    ],
+    "steps": [
+     "Lege eine Zeitleiste mit den drei Phasen an.",
+     "Ordne jeder Phase die Herrschaftsform zu.",
+     "Unterscheide Sage und belegte Daten.",
+     "Erkläre Ursachen für den Aufstieg Roms.",
+     "Achtung: Mit „Rom“ ist je nach Zusammenhang die Stadt oder das ganze Reich gemeint."
+    ],
+    "answers": [
+     "753 v. Chr.",
+     "Zwei.",
+     "Augustus.",
+     "476 n. Chr.",
+     "Bis 1453."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l13": {
+   "de": {
+    "title": "Austria Romana: Noricum, Carnuntum und Vindobona",
+    "theory": "Um 15 v. Chr. kamen die Römer in den Alpenraum. Das keltische Königreich Noricum wurde zur römischen Provinz; der Osten Österreichs gehörte zu Pannonien. Die Donau bildete die Grenze (Limes) mit Legionslagern wie Vindobona (Wien) und Carnuntum, das auch Hauptstadt der Provinz Oberpannonien war. Die Römer brachten Straßen, Städte, Thermen, das lateinische Schreiben, Weinbau und das römische Recht.",
+    "sample": "Ein Grabstein aus Carnuntum nennt einen Soldaten der 14. Legion, der 20 Jahre diente, und seine Frau, die ihn setzen ließ (eigenes Beispiel nach dem Typ solcher Inschriften).",
+    "worked": "Ein solcher Grabstein ist eine Quelle: Er verrät Namen, Herkunft, Dienstzeit und Familie. Weil Soldaten aus dem ganzen Reich an die Donau kamen, zeigt er auch, wie gemischt die Bevölkerung im römischen Österreich war.",
+    "exercises": [
+     "Welche römischen Provinzen lagen auf dem Gebiet des heutigen Österreich?",
+     "Was war der Limes und wo verlief er in Österreich?",
+     "Nenne drei römische Orte in Österreich.",
+     "Was brachten die Römer in den Alpen- und Donauraum? Nenne fünf Dinge.",
+     "Was kann man aus einem römischen Grabstein erfahren?"
+    ],
+    "test": [
+     "Wann kamen die Römer in den Alpenraum?",
+     "Wie hieß das keltische Königreich im Alpenraum?",
+     "Welcher Fluss bildete die Grenze?",
+     "Wie hieß Wien in römischer Zeit?",
+     "Welcher Ort war Hauptstadt Oberpannoniens?"
+    ],
+    "steps": [
+     "Suche die Orte auf einer Karte.",
+     "Ordne sie den Provinzen zu.",
+     "Erkläre die Rolle der Donaugrenze.",
+     "Nenne römische Spuren, die man heute noch sieht.",
+     "Achtung: Österreich als Staat gab es damals nicht – man spricht vom Gebiet des heutigen Österreich."
+    ],
+    "answers": [
+     "Um 15 v. Chr.",
+     "Noricum.",
+     "Die Donau.",
+     "Vindobona.",
+     "Carnuntum."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l14": {
+   "de": {
+    "title": "Vernetzte Antike: von Athen und Alexander bis zur Seidenstraße",
+    "theory": "Schon in der Antike war die Welt vernetzt. Athen handelte mit Olivenöl, Wein und Keramik im ganzen Mittelmeerraum. Alexander der Große (356–323 v. Chr.) eroberte ein Reich bis nach Indien; griechische Sprache und Kultur verbreiteten sich weit (Hellenismus). Später verbanden Handelswege, die man heute Seidenstraße nennt, das Römische Reich mit dem chinesischen Han-Reich: Seide kam nach Westen, Glas, Silber und Wolle nach Osten.",
+    "sample": "Eine Seidenbahn reist von Chang’an (heute Xi’an) über Zentralasien und Persien nach Antiochia und schließlich zu einer Römerin – sie wechselt dabei viele Male den Besitzer (eigenes Beispiel).",
+    "worked": "Kaum ein Händler reiste den ganzen Weg. Waren wanderten von Markt zu Markt, und mit ihnen Ideen, Religionen und Krankheiten. Rom und China wussten voneinander, hatten aber kaum direkten Kontakt – die Vernetzung lief über Zwischenhändler.",
+    "exercises": [
+     "Mit welchen Waren handelte Athen?",
+     "Wie weit reichte das Reich Alexanders?",
+     "Erkläre den Begriff „Hellenismus“.",
+     "Welche Waren gingen auf der Seidenstraße nach Westen und nach Osten?",
+     "Warum reisten kaum Händler den ganzen Weg von China nach Rom?"
+    ],
+    "test": [
+     "Wann lebte Alexander der Große?",
+     "Wie nennt man die Ausbreitung griechischer Kultur nach Alexander?",
+     "Welches chinesische Reich war mit Rom verbunden?",
+     "Welche Ware kam aus China nach Rom?",
+     "Was wanderte neben Waren über die Handelswege?"
+    ],
+    "steps": [
+     "Suche die Handelsräume auf einer Geschichtskarte.",
+     "Nenne die gehandelten Waren.",
+     "Verfolge den Weg der Waren über Zwischenstationen.",
+     "Erkläre, was außer Waren ausgetauscht wurde.",
+     "Achtung: „Seidenstraße“ ist ein Begriff aus dem 19. Jahrhundert – es war ein Netz vieler Wege, keine einzelne Straße."
+    ],
+    "answers": [
+     "Von 356 bis 323 v. Chr.",
+     "Hellenismus.",
+     "Das Han-Reich.",
+     "Seide.",
+     "Ideen, Religionen und Krankheiten."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l15": {
+   "de": {
+    "title": "Was uns die Römer vererbten – Götterwelt und Kulturerbe",
+    "theory": "Griechen und Römer verehrten viele Gottheiten; die Römer übernahmen griechische Götter mit neuen Namen: Zeus wurde Jupiter, Aphrodite Venus, Ares Mars. Das Christentum wurde im 4. Jahrhundert erlaubt und schließlich Staatsreligion. Vom Römischen Reich blieben uns die lateinische Sprache und Schrift, viele Lehnwörter (Fenster, Mauer, Keller), das römische Recht, der Kalender mit Monatsnamen, Straßen, Brücken und Städte.",
+    "sample": "Wortdetektiv: „Wein“ von vinum, „Straße“ von via strata, „Ziegel“ von tegula, „Juli“ nach Julius Caesar (eigene Sammlung).",
+    "worked": "Viele Alltagswörter stammen aus dem Lateinischen, weil Römerinnen und Römer neue Dinge mitbrachten – gemauerte Häuser, gepflasterte Straßen, Weinbau. Wo die Sache neu war, kam oft auch das Wort mit.",
+    "exercises": [
+     "Nenne die römischen Namen von Zeus, Aphrodite und Ares.",
+     "Nenne fünf deutsche Wörter, die aus dem Lateinischen stammen.",
+     "Welche Monatsnamen erinnern an Römer?",
+     "Wann wurde das Christentum im Römischen Reich erlaubt?",
+     "Welches römische Erbe siehst du in deiner Umgebung?"
+    ],
+    "test": [
+     "Wie hieß Zeus bei den Römern?",
+     "Welche Sprache sprachen die Römer?",
+     "Aus welchem lateinischen Wort stammt „Wein“?",
+     "Nach wem ist der Juli benannt?",
+     "In welchem Jahrhundert wurde das Christentum erlaubt?"
+    ],
+    "steps": [
+     "Sammle Beispiele für römisches Erbe.",
+     "Ordne sie nach Sprache, Recht, Technik und Religion.",
+     "Erkläre, warum gerade diese Dinge übernommen wurden.",
+     "Suche Spuren in deinem eigenen Ort.",
+     "Achtung: Nicht jedes ähnliche Wort ist lateinisch – prüfe die Herkunft im Wörterbuch."
+    ],
+    "answers": [
+     "Jupiter.",
+     "Latein.",
+     "Von vinum.",
+     "Nach Julius Caesar.",
+     "Im 4. Jahrhundert."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l16": {
+   "de": {
+    "title": "Das Frankenreich und Karl der Große",
+    "theory": "Nach dem Ende Westroms wurde das Frankenreich zur stärksten Macht in Europa. Karl der Große (König ab 768) dehnte es durch Kriege bis nach Italien, Spanien und an die Donau aus. Am 25. Dezember 800 krönte ihn Papst Leo III. in Rom zum Kaiser. Karl regierte ohne feste Hauptstadt und reiste von Pfalz zu Pfalz; Grafen verwalteten die Gaue, Königsboten kontrollierten sie. Er förderte Klosterschulen und die Abschrift antiker Texte.",
+    "sample": "Ein Königsbote kommt im Frühling in eine Grafschaft an der Donau, hört Klagen von Bauern über den Grafen an und berichtet Karl davon (eigenes Beispiel).",
+    "worked": "Weil das Reich riesig war und es keine schnellen Verbindungen gab, brauchte Karl Vertraute vor Ort. Die Königsboten sollten verhindern, dass Grafen ihre Macht missbrauchten. Das Beispiel zeigt, wie schwierig Herrschaft über große Räume im Mittelalter war.",
+    "exercises": [
+     "Wann und von wem wurde Karl zum Kaiser gekrönt?",
+     "Warum reiste Karl von Pfalz zu Pfalz?",
+     "Erkläre die Aufgaben von Grafen und Königsboten.",
+     "Warum förderte Karl Klosterschulen?",
+     "Zeige auf einer Karte, wie weit das Frankenreich reichte."
+    ],
+    "test": [
+     "Wer krönte Karl den Großen zum Kaiser?",
+     "In welchem Jahr wurde Karl Kaiser?",
+     "Was ist eine Pfalz?",
+     "Wer verwaltete die Gaue?",
+     "Wer kontrollierte die Grafen?"
+    ],
+    "steps": [
+     "Nenne die wichtigsten Daten zu Karl.",
+     "Beschreibe die Ausdehnung des Reiches.",
+     "Erkläre, wie Karl das Reich verwaltete.",
+     "Beurteile seine Bedeutung für Bildung und Kultur.",
+     "Achtung: Karl der Große war kein „deutscher“ oder „französischer“ König – diese Staaten gab es noch nicht."
+    ],
+    "answers": [
+     "Papst Leo III.",
+     "800.",
+     "Ein Königshof, an dem der reisende König wohnte.",
+     "Grafen.",
+     "Die Königsboten."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l17": {
+   "de": {
+    "title": "Ostarrîchi: Österreich zur Zeit der Babenberger",
+    "theory": "Ab 976 verwalteten die Babenberger als Markgrafen ein Grenzgebiet an der Donau, die Mark im Osten. In einer Urkunde Kaiser Ottos III. vom 1. November 996 wird diese Gegend erstmals „Ostarrîchi“ genannt. 1156 erhob Kaiser Friedrich Barbarossa Österreich mit dem Privilegium minus zum Herzogtum. Die Babenberger gründeten Klöster wie Klosterneuburg und Heiligenkreuz und machten Wien zu ihrer Residenz. 1246 starb der letzte Babenberger, Friedrich II., in einer Schlacht.",
+    "sample": "Die Urkunde von 996 schenkt dem Bischof von Freising Land „in der Gegend, die im Volksmund Ostarrîchi heißt“, bei Neuhofen an der Ybbs (sinngemäß zusammengefasst).",
+    "worked": "Die Urkunde will eigentlich nur eine Schenkung festhalten. Für uns ist sie wertvoll, weil der Name nebenbei vorkommt. Daran sieht man: Quellen beantworten oft Fragen, für die sie gar nicht geschrieben wurden.",
+    "exercises": [
+     "Wann wird der Name „Ostarrîchi“ zum ersten Mal erwähnt?",
+     "Was regelte das Privilegium minus?",
+     "Nenne zwei Klöster, die von Babenbergern gegründet wurden.",
+     "Warum ist eine Schenkungsurkunde eine wichtige Quelle für den Namen Österreich?",
+     "Lege eine Zeitleiste der Babenberger von 976 bis 1246 an."
+    ],
+    "test": [
+     "Ab welchem Jahr regierten die Babenberger?",
+     "Welcher Kaiser stellte die Ostarrîchi-Urkunde aus?",
+     "In welchem Jahr wurde Österreich Herzogtum?",
+     "Wie heißt die Urkunde von 1156?",
+     "Wann starb der letzte Babenberger?"
+    ],
+    "steps": [
+     "Lies, wer die Urkunde ausstellte und an wen.",
+     "Kläre, was eigentlich geregelt wird.",
+     "Suche, welche Information wir heute daraus gewinnen.",
+     "Ordne die Urkunde in die Babenbergerzeit ein.",
+     "Achtung: 996 wurde nicht der Staat Österreich gegründet – es ist nur die erste schriftliche Nennung des Namens."
+    ],
+    "answers": [
+     "Ab 976.",
+     "Otto III.",
+     "1156.",
+     "Privilegium minus.",
+     "1246."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l18": {
+   "de": {
+    "title": "Der Aufstieg der Habsburger im Mittelalter",
+    "theory": "Nach dem Aussterben der Babenberger herrschte der böhmische König Ottokar II. Přemysl über Österreich. 1273 wählten die Kurfürsten Rudolf von Habsburg, einen Grafen mit Besitz im heutigen Schweizer Raum und Elsass, zum römisch-deutschen König. 1278 besiegte Rudolf Ottokar in der Schlacht auf dem Marchfeld bei Dürnkrut und Jedenspeigen. 1282 belehnte er seine Söhne mit Österreich und der Steiermark. Damit begann die Herrschaft der Habsburger, die bis 1918 dauerte.",
+    "sample": "Familienkarte (eigene Übersicht): Stammburg Habsburg im Aargau – 1273 Königswahl – 1278 Marchfeld – 1282 Österreich und Steiermark – ab 1335 Kärnten und Krain – 1363 Tirol.",
+    "worked": "Die Übersicht zeigt, wie die Habsburger Länder Schritt für Schritt sammelten – durch Krieg, Belehnung, Erbe und Verträge. Der Schwerpunkt der Familie wanderte vom Südwesten nach Osten an die Donau.",
+    "exercises": [
+     "Wer herrschte nach den Babenbergern über Österreich?",
+     "Warum wählten die Kurfürsten 1273 einen eher kleinen Grafen?",
+     "Was geschah 1278 auf dem Marchfeld?",
+     "Wie lange herrschten die Habsburger in Österreich?",
+     "Erkläre, auf welchen Wegen die Habsburger Länder erwarben."
+    ],
+    "test": [
+     "Wann wurde Rudolf von Habsburg König?",
+     "Gegen wen kämpfte Rudolf 1278?",
+     "Wo fand die Schlacht von 1278 statt?",
+     "Mit welchen Ländern belehnte Rudolf 1282 seine Söhne?",
+     "Bis wann herrschten die Habsburger in Österreich?"
+    ],
+    "steps": [
+     "Kläre die Lage nach 1246.",
+     "Erkläre die Königswahl von 1273.",
+     "Beschreibe den Kampf um Österreich bis 1278.",
+     "Zeige, wie die Herrschaft 1282 an die Familie kam.",
+     "Achtung: Die Stammburg Habsburg liegt nicht in Österreich, sondern im heutigen Kanton Aargau in der Schweiz."
+    ],
+    "answers": [
+     "1273.",
+     "Gegen Ottokar II. Přemysl.",
+     "Auf dem Marchfeld bei Dürnkrut und Jedenspeigen.",
+     "Mit Österreich und der Steiermark.",
+     "Bis 1918."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l19": {
+   "de": {
+    "title": "Geschichtskarten und historische Karten",
+    "theory": "Eine historische Karte stammt aus der Zeit selbst, etwa eine mittelalterliche Weltkarte mit Jerusalem in der Mitte – sie ist eine Quelle. Eine Geschichtskarte wird heute gezeichnet und zeigt einen vergangenen Zustand, etwa die Länder der Habsburger um 1400 – sie ist eine Darstellung. Beim Lesen einer Geschichtskarte prüft man Titel, Zeitpunkt, Legende, Maßstab und was dargestellt bzw. weggelassen wird.",
+    "sample": "Eine Geschichtskarte im Schulatlas trägt den Titel „Habsburgische Länder um 1400“; die Legende zeigt Farben für Erbland, Lehen und Nachbarreiche, Städte sind als Punkte eingezeichnet (eigenes Beispiel).",
+    "worked": "Titel und Jahr sagen, welcher Zeitpunkt gezeigt wird. Die Legende erklärt die Farben. Klare Grenzen sind eine Vereinfachung: Im Mittelalter waren Herrschaftsrechte oft verstreut und Grenzen unscharf.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen einer historischen Karte und einer Geschichtskarte.",
+     "Welche fünf Elemente prüfst du bei einer Geschichtskarte?",
+     "Warum sind klare Grenzlinien für das Mittelalter oft eine Vereinfachung?",
+     "Beschreibe eine Geschichtskarte aus deinem Atlas mit Hilfe der Legende.",
+     "Was verrät eine mittelalterliche Weltkarte über das Weltbild der Menschen?"
+    ],
+    "test": [
+     "Ist eine mittelalterliche Weltkarte eine Quelle oder eine Darstellung?",
+     "Was erklärt die Legende?",
+     "Was zeigt der Titel einer Geschichtskarte?",
+     "Welche Stadt lag auf vielen mittelalterlichen Weltkarten in der Mitte?",
+     "Ist eine Karte im Schulatlas eine Quelle?"
+    ],
+    "steps": [
+     "Lies Titel und Zeitpunkt der Karte.",
+     "Erkläre die Legende und den Maßstab.",
+     "Beschreibe, was die Karte zeigt.",
+     "Frage, was vereinfacht oder weggelassen wurde.",
+     "Achtung: Eine Geschichtskarte ist eine Darstellung von heute, auch wenn sie alte Grenzen zeigt."
+    ],
+    "answers": [
+     "Eine Quelle.",
+     "Die Bedeutung von Farben und Zeichen.",
+     "Welcher Raum zu welcher Zeit gezeigt wird.",
+     "Jerusalem.",
+     "Nein, eine Darstellung."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l20": {
+   "de": {
+    "title": "Ritter, Burgen und ritterliche Familien",
+    "theory": "Ritter waren schwer bewaffnete Reiterkrieger, die einem Herrn dienten und dafür Land erhielten. Ein Junge wurde ab etwa sieben Jahren Page, mit vierzehn Knappe und mit etwa 21 Jahren durch die Schwertleite zum Ritter. Auf Burgen lebten Ritterfamilien, Knechte und Mägde; die Burgherrin führte den Haushalt, verwaltete Vorräte und vertrat ihren Mann, wenn er fort war. Turniere, höfische Feste und Minnesang gehörten zur ritterlichen Kultur.",
+    "sample": "Die Burgherrin Kunigunde verwaltet im Herbst die Abgaben der Bauern, lässt Getreide einlagern und schlichtet einen Streit zwischen zwei Mägden, während ihr Mann beim Herzog ist (eigenes Beispiel).",
+    "worked": "Das Bild der Burgherrin, die nur am Fenster wartet, stimmt nicht. Frauen adeliger Familien trugen viel Verantwortung. Gleichzeitig hatten sie weniger Rechte als Männer und wurden oft aus politischen Gründen verheiratet.",
+    "exercises": [
+     "Beschreibe die Ausbildung eines Ritters in drei Stufen.",
+     "Welche Aufgaben hatte eine Burgherrin?",
+     "Wer lebte außer der Ritterfamilie noch auf einer Burg?",
+     "Was gehörte zur höfischen Kultur?",
+     "Vergleiche das Leben auf einer Burg mit Filmbildern von Rittern."
+    ],
+    "test": [
+     "Wofür erhielten Ritter Land?",
+     "Wie hieß ein Ritterjunge mit etwa vierzehn Jahren?",
+     "Wie nennt man die Feier, mit der man Ritter wurde?",
+     "Wer führte den Haushalt der Burg?",
+     "Wie heißt die Liebeslyrik der Ritterzeit?"
+    ],
+    "steps": [
+     "Kläre, wer Ritter werden konnte.",
+     "Beschreibe die Stufen der Ausbildung.",
+     "Beschreibe das Leben aller Menschen auf der Burg.",
+     "Vergleiche mit heutigen Bildern vom Rittertum.",
+     "Achtung: Burgen waren meist eng, kalt und dunkel – nicht so prächtig wie im Film."
+    ],
+    "answers": [
+     "Für ihren Kriegsdienst für einen Herrn.",
+     "Knappe.",
+     "Schwertleite.",
+     "Die Burgherrin.",
+     "Minnesang."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l21": {
+   "de": {
+    "title": "Grundherrschaft: wie Bauern und Bäuerinnen lebten und arbeiteten",
+    "theory": "Im Mittelalter lebten etwa neun von zehn Menschen auf dem Land. Der Boden gehörte meist einem Grundherrn – einem Adeligen, einem Kloster oder dem Landesfürsten. Die Bauern bewirtschafteten das Land und mussten dafür Abgaben (den Zehent und Naturalien) und Arbeit (Robot) leisten. Die Dreifelderwirtschaft (Wintergetreide, Sommergetreide, Brache) und der schwere Pflug steigerten die Ernten. Der Alltag war hart: Missernten bedeuteten Hunger.",
+    "sample": "Ein Hof mit 12 Joch Land: Ein Drittel trägt Roggen, ein Drittel Hafer, ein Drittel bleibt brach; die Familie liefert dem Kloster jährlich Getreide, zwei Hühner, Eier und leistet drei Wochen Robot (eigenes Beispiel).",
+    "worked": "Durch den Wechsel der Felder konnte sich der Boden erholen, und es war jedes Jahr etwas zu ernten. Die Abgaben zeigen die Abhängigkeit vom Grundherrn; dafür bot er Schutz und Rechtsprechung. „Robot“ ist in Österreich der Fachbegriff für unbezahlte Arbeit für den Grundherrn.",
+    "exercises": [
+     "Erkläre den Begriff „Grundherrschaft“.",
+     "Wie funktionierte die Dreifelderwirtschaft?",
+     "Welche Leistungen mussten Bauern erbringen?",
+     "Was bot der Grundherr im Gegenzug?",
+     "Beschreibe einen Arbeitstag einer Bäuerin im Sommer."
+    ],
+    "test": [
+     "Wie viele Menschen lebten im Mittelalter auf dem Land?",
+     "Wem gehörte der Boden meistens?",
+     "Was ist die Robot?",
+     "Welche drei Teile hatte die Dreifelderwirtschaft?",
+     "Was bedeutete eine Missernte?"
+    ],
+    "steps": [
+     "Kläre, wem das Land gehörte.",
+     "Beschreibe, wer es bewirtschaftete.",
+     "Liste Abgaben und Dienste auf.",
+     "Erkläre Gegenleistungen und Abhängigkeit.",
+     "Achtung: Nicht alle Bauern waren gleich arm – es gab reichere Bauern mit großen Höfen und landlose Knechte."
+    ],
+    "answers": [
+     "Etwa neun von zehn.",
+     "Einem Grundherrn.",
+     "Unbezahlte Arbeit für den Grundherrn.",
+     "Wintergetreide, Sommergetreide und Brache.",
+     "Hunger."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l22": {
+   "de": {
+    "title": "Städte im Mittelalter",
+    "theory": "Ab dem 11. und 12. Jahrhundert wuchsen in Europa viele Städte – an Flüssen, Kreuzungen von Handelswegen oder bei Burgen und Klöstern. Ein Stadtrecht gab ihnen eigene Gerichte, Märkte und Selbstverwaltung; Wien erhielt 1221 ein Stadtrecht. Handwerker schlossen sich in Zünften zusammen, Kaufleute in Gilden. Stadtmauern schützten die Bewohner. Wer als Unfreier ein Jahr und einen Tag in der Stadt lebte, konnte frei werden: „Stadtluft macht frei“.",
+    "sample": "In einer Stadt um 1300: Am Markt bieten Bäcker, Fleischhauer und Tuchhändler Waren an, Marktrichter prüfen Maße und Gewichte, am Abend werden die Stadttore geschlossen (eigenes Beispiel).",
+    "worked": "Märkte und Maße waren genau geregelt, damit niemand betrogen wurde. Die Zünfte legten Preise, Qualität und Ausbildung fest. Die Tore zeigen, dass Freiheit und Schutz in der Stadt eng mit der Mauer verbunden waren.",
+    "exercises": [
+     "Warum entstanden Städte oft an Flüssen und Handelswegen?",
+     "Was regelte ein Stadtrecht?",
+     "Erkläre die Aufgaben einer Zunft.",
+     "Was bedeutet „Stadtluft macht frei“?",
+     "Welche Probleme gab es in mittelalterlichen Städten (Hygiene, Feuer, Enge)?"
+    ],
+    "test": [
+     "Wann erhielt Wien sein Stadtrecht?",
+     "Wie hießen die Zusammenschlüsse der Handwerker?",
+     "Wie hießen Zusammenschlüsse von Kaufleuten?",
+     "Wovor schützte die Stadtmauer?",
+     "Nach welcher Frist wurde ein Unfreier in der Stadt frei?"
+    ],
+    "steps": [
+     "Nenne Gründe für die Lage einer Stadt.",
+     "Erkläre die Rechte der Stadt.",
+     "Beschreibe Wirtschaft und Zünfte.",
+     "Beschreibe das Leben der verschiedenen Bewohner.",
+     "Achtung: Nicht alle Stadtbewohner waren Bürger – Mägde, Tagelöhner und Juden hatten weniger Rechte."
+    ],
+    "answers": [
+     "1221.",
+     "Zünfte.",
+     "Gilden.",
+     "Vor Angriffen und Plünderung.",
+     "Ein Jahr und einen Tag."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l23": {
+   "de": {
+    "title": "Handel im Mittelalter: von Venedig bis Timbuktu",
+    "theory": "Im Mittelalter entstanden Fernhandelsnetze. Venedig und Genua handelten mit Gewürzen, Seide und Baumwolle aus dem östlichen Mittelmeer, die Hanse im Nord- und Ostseeraum mit Pelzen, Getreide und Hering. Über die Sahara zogen Karawanen mit Salz nach Süden und mit Gold nach Norden. Das Königreich Mali wurde reich; sein Herrscher Mansa Musa pilgerte 1324 mit so viel Gold nach Mekka, dass in Kairo der Goldpreis sank. In Österreich lagen wichtige Handelswege an der Donau und über die Alpenpässe.",
+    "sample": "Ein Kaufmann aus Wien kauft 1350 in Venedig Pfeffer, der über Alexandria aus Indien kam, und verkauft ihn in Wien mit großem Gewinn (eigenes Beispiel).",
+    "worked": "Der Pfeffer ging durch viele Hände – jeder Händler schlug etwas auf. So wurde er in Wien sehr teuer. Das Beispiel zeigt, dass Europa schon im Mittelalter mit Asien und Afrika verbunden war, nicht erst seit den Entdeckungsfahrten.",
+    "exercises": [
+     "Mit welchen Waren handelten Venedig und die Hanse?",
+     "Welche Waren wurden durch die Sahara gehandelt?",
+     "Wer war Mansa Musa und warum ist er bekannt?",
+     "Warum war Pfeffer in Wien so teuer?",
+     "Zeichne eine Karte mit drei mittelalterlichen Handelsräumen."
+    ],
+    "test": [
+     "Welche Stadt war ein Zentrum des Mittelmeerhandels?",
+     "Wie hieß der Städtebund an Nord- und Ostsee?",
+     "Welche Ware brachten Karawanen nach Süden?",
+     "Wann pilgerte Mansa Musa nach Mekka?",
+     "Welcher Fluss war für den Handel in Österreich wichtig?"
+    ],
+    "steps": [
+     "Nenne die Handelsräume.",
+     "Ordne ihnen Waren zu.",
+     "Verfolge einen Handelsweg mit Zwischenstationen.",
+     "Erkläre, wer am Handel verdiente.",
+     "Achtung: Afrika war im Mittelalter keine „geschichtslose“ Gegend – Mali und Timbuktu waren reiche Zentren von Handel und Gelehrsamkeit."
+    ],
+    "answers": [
+     "Venedig.",
+     "Die Hanse.",
+     "Salz.",
+     "1324.",
+     "Die Donau."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l24": {
+   "de": {
+    "title": "Romanik und Gotik: die zwei Baustile des Mittelalters",
+    "theory": "Die Romanik (etwa 1000–1250) baute mit dicken Mauern, kleinen Fenstern und Rundbögen – Kirchen wirkten wie Gottesburgen; ein Beispiel ist der Dom zu Gurk in Kärnten. Die Gotik (etwa 1150 bis 1500) erfand Spitzbogen, Strebepfeiler und Kreuzrippengewölbe. Dadurch konnten Mauern dünner, Kirchen höher und Fenster größer werden; buntes Glas ließ Licht ein. Der Stephansdom in Wien ist ein Hauptwerk der Gotik, sein Südturm wurde 1433 vollendet.",
+    "sample": "Eine Kirche hat dicke Mauern, kleine Rundbogenfenster und ein schweres, dunkles Inneres; ihr Chor wurde später mit hohen Spitzbogenfenstern erweitert (eigenes Beispiel).",
+    "worked": "Die Kirche ist ursprünglich romanisch (Rundbögen, dicke Mauern) und wurde gotisch umgebaut (Spitzbögen, große Fenster). Viele Kirchen in Österreich vereinen so mehrere Baustile, weil über Jahrhunderte daran gebaut wurde.",
+    "exercises": [
+     "Nenne drei Merkmale der Romanik.",
+     "Nenne drei Merkmale der Gotik.",
+     "Warum konnten gotische Kirchen höher sein?",
+     "Nenne je ein Bauwerk der Romanik und der Gotik in Österreich.",
+     "Bestimme den Baustil einer Kirche in deiner Umgebung."
+    ],
+    "test": [
+     "Welche Bogenform ist typisch für die Romanik?",
+     "Welche Bogenform ist typisch für die Gotik?",
+     "Wann wurde der Südturm des Stephansdoms vollendet?",
+     "In welchem Bundesland steht der Dom zu Gurk?",
+     "Was ließen die großen gotischen Fenster herein?"
+    ],
+    "steps": [
+     "Betrachte Fenster und Bögen.",
+     "Prüfe Mauerdicke und Höhe.",
+     "Achte auf Gewölbe und Strebepfeiler.",
+     "Bestimme den Baustil oder die Bauphasen.",
+     "Achtung: Ein einziger Spitzbogen macht noch keine gotische Kirche – betrachte das ganze Bauwerk."
+    ],
+    "answers": [
+     "Der Rundbogen.",
+     "Der Spitzbogen.",
+     "1433.",
+     "In Kärnten.",
+     "Licht."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l25": {
+   "de": {
+    "title": "Christentum, Judentum und Islam im Mittelalter und die Kreuzzüge",
+    "theory": "Im mittelalterlichen Europa prägte die christliche Kirche das Leben. In vielen Städten lebten auch jüdische Gemeinden – in Wien gab es eine große jüdische Gemeinde am heutigen Judenplatz. Im Nahen Osten, in Nordafrika und Spanien herrschten islamische Reiche. Von 1096 bis 1291 zogen Kreuzfahrer ins Heilige Land; 1099 eroberten sie Jerusalem. Die Kreuzzüge brachten Gewalt gegen Musliminnen, Juden und Ostchristen, aber auch Handel und Austausch von Wissen.",
+    "sample": "Der englische König Richard Löwenherz wurde auf der Rückkehr vom Kreuzzug 1192 bei Wien gefangen genommen und auf der Burg Dürnstein festgehalten; mit dem Lösegeld wurden unter anderem Wiens Stadtmauer und Wiener Neustadt finanziert.",
+    "worked": "Das Beispiel verbindet die Kreuzzüge mit Österreich: Herzog Leopold V. nutzte den Streit mit Richard, um viel Geld zu gewinnen. Es zeigt, dass es bei den Kreuzzügen nicht nur um Religion, sondern auch um Macht, Ehre und Geld ging.",
+    "exercises": [
+     "Wo lebten im Mittelalter Christen, Juden und Muslime?",
+     "Wann fanden die Kreuzzüge statt?",
+     "Nenne drei Gründe, warum Menschen auf Kreuzzug gingen.",
+     "Welche Folgen hatten die Kreuzzüge für Juden in Europa?",
+     "Warum wurde Richard Löwenherz in Österreich gefangen gehalten?"
+    ],
+    "test": [
+     "In welchem Jahr eroberten Kreuzfahrer Jerusalem?",
+     "Wann endete die Zeit der Kreuzzüge?",
+     "Wo wurde Richard Löwenherz festgehalten?",
+     "Wo lag in Wien das jüdische Viertel?",
+     "Was wurde mit dem Lösegeld für Richard finanziert?"
+    ],
+    "steps": [
+     "Beschreibe die drei Religionen und ihre Gebiete.",
+     "Nenne Zeitraum und Ziele der Kreuzzüge.",
+     "Untersuche die Gründe der Teilnehmer.",
+     "Bewerte Folgen: Gewalt, Handel, Wissen.",
+     "Achtung: Die Kreuzzüge werden aus christlicher, jüdischer und muslimischer Sicht sehr unterschiedlich erzählt – vergleiche Perspektiven."
+    ],
+    "answers": [
+     "1099.",
+     "1291.",
+     "Auf der Burg Dürnstein.",
+     "Am heutigen Judenplatz.",
+     "Wiens Stadtmauer und Wiener Neustadt."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l26": {
+   "de": {
+    "title": "Monarchie, Aristokratie, Demokratie: Herrschaftsformen in Griechenland",
+    "theory": "Die Griechen unterschieden Herrschaftsformen danach, wer regiert: einer (Monarchie, entartet: Tyrannis), wenige Vornehme (Aristokratie, entartet: Oligarchie) oder das Volk (Demokratie). In Athen führte Kleisthenes 508/507 v. Chr. Reformen ein, die als Beginn der Demokratie gelten. Die Volksversammlung beschloss Gesetze, Ämter wurden oft durch das Los vergeben, und mit dem Scherbengericht konnte man einen zu mächtigen Politiker für zehn Jahre verbannen.",
+    "sample": "Auf einer Tonscherbe aus Athen ist der Name „Themistokles“ eingeritzt – eine Stimme für seine Verbannung beim Scherbengericht (Beispiel nach erhaltenen Funden).",
+    "worked": "Die Scherbe ist eine Quelle für eine besondere demokratische Einrichtung: Bürger konnten verhindern, dass einer zu viel Macht bekam. Gleichzeitig zeigt sie, dass auch verdiente Politiker verbannt werden konnten – Demokratie konnte hart sein.",
+    "exercises": [
+     "Erkläre Monarchie, Aristokratie und Demokratie mit je einem Satz.",
+     "Was ist der Unterschied zwischen Monarchie und Tyrannis?",
+     "Welche Reformen gelten als Beginn der Athener Demokratie?",
+     "Wie funktionierte das Scherbengericht?",
+     "Vergleiche die Athener Demokratie mit der Demokratie in Österreich heute."
+    ],
+    "test": [
+     "Wer regiert in einer Monarchie?",
+     "Was bedeutet „Demokratie“ wörtlich?",
+     "Wer führte 508/507 v. Chr. Reformen in Athen durch?",
+     "Für wie lange wurde man beim Scherbengericht verbannt?",
+     "Wie wurden in Athen viele Ämter vergeben?"
+    ],
+    "steps": [
+     "Frage: Wer hat die Macht – einer, wenige oder viele?",
+     "Ordne die Herrschaftsform zu.",
+     "Beschreibe die Einrichtungen, mit denen regiert wird.",
+     "Prüfe, wer mitbestimmen darf und wer ausgeschlossen ist.",
+     "Achtung: Die Athener Demokratie war eine direkte Demokratie nur für männliche Bürger – keine Demokratie für alle."
+    ],
+    "answers": [
+     "Eine einzelne Person.",
+     "Herrschaft des Volkes.",
+     "Kleisthenes.",
+     "Für zehn Jahre.",
+     "Durch das Los."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l27": {
+   "de": {
+    "title": "Staatsform Republik – Herrschaftsform Demokratie",
+    "theory": "Die Staatsform sagt, wer an der Spitze des Staates steht: In einer Monarchie ist es eine Königin oder ein König durch Erbfolge, in einer Republik ein gewähltes Staatsoberhaupt auf Zeit. Die Herrschaftsform sagt, wie Macht ausgeübt wird: demokratisch (Wahlen, Gewaltenteilung, Grundrechte) oder diktatorisch. Österreich ist eine demokratische Republik und ein Bundesstaat; das Staatsoberhaupt ist die Bundespräsidentin oder der Bundespräsident, für sechs Jahre vom Volk gewählt.",
+    "sample": "Vergleich (eigene Tabelle): Österreich – Republik, Demokratie; Schweden – Monarchie, Demokratie; ein Staat mit gewähltem Präsidenten, aber ohne freie Wahlen und Pressefreiheit – Republik, Diktatur.",
+    "worked": "Die Tabelle zeigt: Staatsform und Herrschaftsform sind zwei verschiedene Fragen. Ein Königreich kann demokratisch sein, und eine Republik kann eine Diktatur sein. Entscheidend für Demokratie sind freie Wahlen, unabhängige Gerichte und Grundrechte.",
+    "exercises": [
+     "Erkläre den Unterschied zwischen Staatsform und Herrschaftsform.",
+     "Nenne drei Merkmale einer Demokratie.",
+     "Warum kann eine Monarchie demokratisch sein?",
+     "Wie wird das österreichische Staatsoberhaupt bestimmt?",
+     "Woran erkennst du, dass eine Republik eine Diktatur ist?"
+    ],
+    "test": [
+     "Was sagt die Staatsform aus?",
+     "Was sagt die Herrschaftsform aus?",
+     "Welche Staatsform hat Österreich?",
+     "Für wie viele Jahre wird die Bundespräsidentin gewählt?",
+     "Kann eine Republik eine Diktatur sein?"
+    ],
+    "steps": [
+     "Frage zuerst nach dem Staatsoberhaupt.",
+     "Bestimme so die Staatsform.",
+     "Frage dann nach Wahlen, Gerichten und Grundrechten.",
+     "Bestimme so die Herrschaftsform.",
+     "Achtung: Republik heißt nicht automatisch Demokratie – prüfe beide Fragen getrennt."
+    ],
+    "answers": [
+     "Wer an der Spitze des Staates steht.",
+     "Wie die Macht ausgeübt wird.",
+     "Eine Republik (demokratisch, Bundesstaat).",
+     "Sechs Jahre.",
+     "Ja."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l28": {
+   "de": {
+    "title": "Die Ordnung der Gesellschaft im Mittelalter",
+    "theory": "Im Mittelalter stellte man sich die Gesellschaft als gottgewollte Ordnung von Ständen vor: Geistliche beten (Lehrstand), Adelige kämpfen und schützen (Wehrstand), Bauern arbeiten und ernähren alle (Nährstand). Der Bischof Adalbero von Laon beschrieb um 1025 diese Dreiteilung. Durch das Lehenswesen waren Menschen miteinander verbunden: Ein Herr gab Land (Lehen), der Vasall schuldete Treue und Kriegsdienst.",
+    "sample": "Lehenspyramide (eigenes Schaubild): König – Herzöge und Bischöfe (Kronvasallen) – Grafen und Ritter (Untervasallen) – abhängige Bauern.",
+    "worked": "Die Pyramide zeigt Treue- und Abhängigkeitsverhältnisse. Sie stellt aber ein Ideal dar: In Wirklichkeit gab es Bürger in Städten, die in diese Ordnung nicht passten, und Konflikte zwischen König und mächtigen Fürsten.",
+    "exercises": [
+     "Nenne die drei Stände und ihre Aufgaben.",
+     "Erkläre den Begriff „Lehen“.",
+     "Was schuldete ein Vasall seinem Herrn?",
+     "Welche Gruppen passten nicht in die Dreiteilung?",
+     "Warum stellte man die Ordnung als gottgewollt dar?"
+    ],
+    "test": [
+     "Welcher Stand sollte beten?",
+     "Wie nennt man den Stand der Bauern?",
+     "Wer beschrieb um 1025 die Dreiteilung?",
+     "Was gab der Herr dem Vasallen?",
+     "Was schuldete der Vasall?"
+    ],
+    "steps": [
+     "Nenne die drei Stände der Ordnung.",
+     "Ordne ihnen Aufgaben zu.",
+     "Erkläre das Lehenswesen.",
+     "Prüfe, wer in der Ordnung fehlt.",
+     "Achtung: Die Ständeordnung beschreibt, wie Mächtige die Gesellschaft sehen wollten, nicht die ganze Wirklichkeit."
+    ],
+    "answers": [
+     "Der Lehrstand (Geistliche).",
+     "Nährstand.",
+     "Adalbero von Laon.",
+     "Ein Lehen (meist Land).",
+     "Treue und Kriegsdienst."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l29": {
+   "de": {
+    "title": "Frauen an der Macht",
+    "theory": "Obwohl Herrschaft meist Männern vorbehalten war, übten Frauen immer wieder Macht aus. Hatschepsut regierte im 15. Jahrhundert v. Chr. als Pharaonin Ägyptens und ließ sich mit Königsbart darstellen. Die byzantinische Prinzessin Theophanu regierte 985–991 für ihren unmündigen Sohn Otto III. das Reich. Äbtissinnen leiteten große Klöster mit Besitz und Gerichtsrechten. Frauen kamen oft als Witwen, Regentinnen oder Erbinnen an die Macht.",
+    "sample": "Eine Statue zeigt Hatschepsut mit Königskopftuch und künstlichem Bart wie einen männlichen Pharao (Beschreibung eines Statuentyps).",
+    "worked": "Um als Herrscherin anerkannt zu werden, nutzte Hatschepsut die Zeichen männlicher Herrschaft. Nach ihrem Tod ließ man viele ihrer Bilder zerstören. Quellen über mächtige Frauen sind daher oft lückenhaft – auch das ist eine Frage der Perspektive.",
+    "exercises": [
+     "Nenne drei Wege, auf denen Frauen im Mittelalter an die Macht kamen.",
+     "Warum ließ sich Hatschepsut mit Bart darstellen?",
+     "Für wen regierte Theophanu?",
+     "Welche Macht hatten Äbtissinnen?",
+     "Warum sind Quellen über mächtige Frauen oft lückenhaft?"
+    ],
+    "test": [
+     "Wann regierte Hatschepsut?",
+     "Woher stammte Theophanu?",
+     "In welchen Jahren regierte Theophanu?",
+     "Wer leitete ein Frauenkloster?",
+     "Was geschah nach Hatschepsuts Tod mit vielen ihrer Bilder?"
+    ],
+    "steps": [
+     "Nenne die Herrscherin und ihre Zeit.",
+     "Erkläre, wie sie an die Macht kam.",
+     "Untersuche, wie sie sich darstellen ließ.",
+     "Frage, wer über sie berichtet hat.",
+     "Achtung: Wenige Quellen über Frauen bedeuten nicht, dass Frauen keine Rolle spielten."
+    ],
+    "answers": [
+     "Im 15. Jahrhundert v. Chr.",
+     "Aus Byzanz.",
+     "985–991.",
+     "Eine Äbtissin.",
+     "Sie wurden zerstört."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l30": {
+   "de": {
+    "title": "Die Antike in Film und Comic",
+    "theory": "Filme, Comics und Computerspiele über die Antike sind geschichtskulturelle Produkte: Sie stellen Vergangenheit dar, um zu unterhalten, und verbinden Fakten mit Erfindungen. Der Comic „Asterix“ (seit 1959) spielt um 50 v. Chr. in einem gallischen Dorf; vieles ist bewusst witzig übertrieben. Bei solchen Produkten fragt man: Was stimmt mit Quellen überein? Was ist erfunden? Welche Absicht hat das Werk?",
+    "sample": "Eine Filmszene zeigt Gladiatoren, die in einer Arena fast immer bis zum Tod kämpfen, während der Kaiser mit dem Daumen über ihr Schicksal entscheidet (eigenes Beispiel).",
+    "worked": "Der Daumen nach unten ist nicht eindeutig belegt, und Gladiatoren waren teuer – viele Kämpfe endeten nicht tödlich. Die Szene ist also teils Erfindung, die Spannung erzeugen soll. Ein Vergleich mit Quellen hilft, Fakten und Fiktion zu trennen.",
+    "exercises": [
+     "Was ist ein geschichtskulturelles Produkt? Nenne drei Beispiele.",
+     "Welche Absicht haben Filme über die Antike meistens?",
+     "Untersuche eine Asterix-Seite: Was ist historisch, was ist erfunden?",
+     "Warum endeten nicht alle Gladiatorenkämpfe tödlich?",
+     "Welche Fragen stellst du an einen Film über die Antike?"
+    ],
+    "test": [
+     "Seit wann gibt es den Comic Asterix?",
+     "Um welches Jahr spielt Asterix?",
+     "Ist ein Spielfilm eine Quelle für die Antike?",
+     "Ist der „Daumen nach unten“ sicher belegt?",
+     "Was wollen geschichtskulturelle Produkte meistens?"
+    ],
+    "steps": [
+     "Beschreibe die Szene genau.",
+     "Vergleiche sie mit Wissen aus Quellen.",
+     "Trenne Fakten, Vermutungen und Erfindungen.",
+     "Erkläre die Absicht der Macher.",
+     "Achtung: Ein Film kann viel richtig zeigen und trotzdem ein falsches Gesamtbild vermitteln."
+    ],
+    "answers": [
+     "Seit 1959.",
+     "Um 50 v. Chr.",
+     "Nein, eine Darstellung.",
+     "Nein.",
+     "Unterhalten."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l31": {
+   "de": {
+    "title": "Die Europäer entdecken die Welt",
+    "theory": "Im 15. Jahrhundert suchten Portugal und Spanien einen Seeweg nach Indien, um Gewürze ohne Zwischenhändler zu kaufen. Neue Schiffe (Karavellen), Kompass und bessere Karten machten lange Fahrten möglich. 1492 erreichte Christoph Kolumbus im Auftrag Spaniens die Karibik, hielt sie aber für Indien. 1498 kam Vasco da Gama um Afrika herum nach Indien. 1519–1522 umrundete die Flotte Magellans erstmals die Erde.",
+    "sample": "Aus der Sicht einer Taíno-Frau auf einer Karibikinsel im Oktober 1492: Fremde Männer mit Bärten und Eisenwaffen kommen an Land und fragen nach Gold (eigenes Beispiel).",
+    "worked": "„Entdeckung“ ist eine europäische Sicht: Die Inseln waren längst bewohnt. Aus der Sicht der Taíno war es eine Begegnung mit Fremden, die für sie bald Gewalt, Zwangsarbeit und Krankheiten brachte. Wer erzählt, bestimmt die Wörter.",
+    "exercises": [
+     "Warum suchten Portugal und Spanien einen Seeweg nach Indien?",
+     "Welche Erfindungen ermöglichten die Fahrten?",
+     "Warum nannte Kolumbus die Bewohner „Indios“?",
+     "Warum ist das Wort „Entdeckung“ problematisch?",
+     "Lege eine Zeitleiste der Entdeckungsfahrten von 1492 bis 1522 an."
+    ],
+    "test": [
+     "Wann erreichte Kolumbus Amerika?",
+     "Für welches Land segelte Kolumbus?",
+     "Wer erreichte 1498 Indien auf dem Seeweg?",
+     "Wann wurde die Erde erstmals umrundet?",
+     "Welchen Schiffstyp nutzten die Seefahrer?"
+    ],
+    "steps": [
+     "Nenne die Gründe für die Fahrten.",
+     "Beschreibe die technischen Voraussetzungen.",
+     "Ordne die Fahrten zeitlich.",
+     "Wechsle die Perspektive zu den Bewohnern.",
+     "Achtung: Amerika war vor 1492 kein leeres Land – dort lebten Millionen Menschen in vielen Kulturen."
+    ],
+    "answers": [
+     "1492.",
+     "Für Spanien.",
+     "Vasco da Gama.",
+     "1519–1522.",
+     "Karavellen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l32": {
+   "de": {
+    "title": "Die Eroberung Mittel- und Südamerikas – auch aus Sicht der Indigenen",
+    "theory": "Spanische Eroberer (Konquistadoren) zerstörten große Reiche: Hernán Cortés eroberte 1519–1521 das Aztekenreich mit der Hauptstadt Tenochtitlan, Francisco Pizarro ab 1532 das Inkareich. Sie nutzten Pferde, Eisenwaffen, Verbündete unter unterdrückten Völkern und die eingeschleppten Pocken, an denen Millionen starben. Die Überlebenden mussten Zwangsarbeit leisten. Der Mönch Bartolomé de las Casas klagte diese Gewalt öffentlich an.",
+    "sample": "Ein aztekischer Bericht, später in Bildern und Nahuatl aufgeschrieben, schildert, wie in Tenochtitlan während der Belagerung Hunger und eine unbekannte Krankheit die Menschen töteten (zusammengefasst).",
+    "worked": "Solche Berichte erzählen die Eroberung aus der Sicht der Besiegten. Sie wurden allerdings erst Jahre später unter spanischer Herrschaft aufgeschrieben – man muss also fragen, wer mitgeschrieben hat. Der Vergleich mit spanischen Berichten zeigt verschiedene Perspektiven.",
+    "exercises": [
+     "Welche Reiche wurden von Cortés und Pizarro erobert?",
+     "Nenne vier Gründe, warum wenige Spanier große Reiche besiegen konnten.",
+     "Welche Rolle spielten Krankheiten?",
+     "Wer war Bartolomé de las Casas?",
+     "Vergleiche einen spanischen und einen aztekischen Bericht: Was ist anders?"
+    ],
+    "test": [
+     "Wann eroberte Cortés das Aztekenreich?",
+     "Wie hieß die Hauptstadt der Azteken?",
+     "Wer eroberte das Inkareich?",
+     "Welche Krankheit tötete Millionen?",
+     "Wer klagte die Gewalt der Spanier an?"
+    ],
+    "steps": [
+     "Nenne Ereignis, Zeit und Beteiligte.",
+     "Erkläre die Gründe für den Sieg der Spanier.",
+     "Beschreibe die Folgen für die Bevölkerung.",
+     "Vergleiche die Sicht von Siegern und Besiegten.",
+     "Achtung: Die Spanier siegten nicht allein – ohne indigene Verbündete und Krankheiten wäre die Eroberung so nicht möglich gewesen."
+    ],
+    "answers": [
+     "1519–1521.",
+     "Tenochtitlan.",
+     "Francisco Pizarro.",
+     "Die Pocken.",
+     "Bartolomé de las Casas."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l33": {
+   "de": {
+    "title": "Sklaverei und Unfreiheit in Antike und Mittelalter",
+    "theory": "Sklaverei bedeutet, dass ein Mensch als Eigentum eines anderen gilt und gekauft, verkauft und vererbt werden kann. In Athen und Rom arbeiteten Sklavinnen und Sklaven in Haushalten, auf Gütern, in Bergwerken und als Lehrer; man wurde etwa durch Krieg, Schulden oder Geburt versklavt. Manche wurden freigelassen. Im Mittelalter gab es in Europa weniger Sklaverei, aber viele Unfreie (Leibeigene), die an Grund und Herrn gebunden waren.",
+    "sample": "Ein Kaufvertrag aus der römischen Kaiserzeit nennt Name, Alter, Herkunft und Preis eines Mädchens und garantiert, dass es „gesund und nicht entlaufen“ sei (Beispiel nach dem Typ erhaltener Verträge).",
+    "worked": "Der Vertrag behandelt einen Menschen wie eine Ware – mit Garantie wie bei einem Tier. Die Quelle zeigt die Sicht der Käufer; die Gefühle des Mädchens kommen darin nicht vor. Historiker suchen daher auch nach Grabinschriften oder Berichten von Freigelassenen.",
+    "exercises": [
+     "Erkläre den Begriff „Sklaverei“.",
+     "Wie wurde man in der Antike zum Sklaven? Nenne drei Wege.",
+     "Welche Arbeiten mussten Sklaven in Rom verrichten?",
+     "Was unterscheidet Leibeigene von Sklaven?",
+     "Welche Perspektive fehlt in einem antiken Kaufvertrag?"
+    ],
+    "test": [
+     "Als was galt ein versklavter Mensch?",
+     "Konnten Sklaven in Rom freigelassen werden?",
+     "Wie nennt man an den Herrn gebundene Unfreie im Mittelalter?",
+     "Wessen Sicht zeigt ein Kaufvertrag?",
+     "Wie wurde man durch Geburt versklavt?"
+    ],
+    "steps": [
+     "Kläre den Begriff genau.",
+     "Beschreibe Wege in die Sklaverei.",
+     "Beschreibe Arbeit und Lebensbedingungen.",
+     "Vergleiche mit anderen Formen der Unfreiheit.",
+     "Achtung: Leibeigene konnten nicht einzeln verkauft werden wie Sklaven – verwechsle die Begriffe nicht."
+    ],
+    "answers": [
+     "Als Eigentum eines anderen Menschen.",
+     "Ja.",
+     "Leibeigene.",
+     "Die Sicht der Käufer und Verkäufer.",
+     "Als Kind einer versklavten Mutter."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l34": {
+   "de": {
+    "title": "Atlantischer Sklavenhandel und Sklaverei heute",
+    "theory": "Vom 16. bis ins 19. Jahrhundert verschleppten Europäer rund 12 Millionen Afrikanerinnen und Afrikaner über den Atlantik nach Amerika. Im Dreieckshandel brachten Schiffe Waffen und Stoffe nach Westafrika, Menschen nach Amerika und Zucker, Baumwolle und Tabak nach Europa. Viele starben auf der Überfahrt. Großbritannien verbot die Sklaverei in seinem Reich 1833, die USA 1865. Doch auch heute leben laut internationalen Schätzungen Millionen Menschen in Zwangsarbeit oder Zwangsehe.",
+    "sample": "Schaubild Dreieckshandel (eigene Skizze): Europa → Westafrika (Waffen, Stoffe, Alkohol) → Amerika (versklavte Menschen) → Europa (Zucker, Baumwolle, Tabak).",
+    "worked": "Auf jeder Seite des Dreiecks verdienten Händler. Die Waren in Europa – Zucker im Tee, Baumwolle in Kleidern – hingen direkt mit der Sklaverei zusammen. Auch heute fragt man, unter welchen Bedingungen Produkte wie Kakao oder Kleidung hergestellt werden.",
+    "exercises": [
+     "Beschreibe den Dreieckshandel mit Hilfe einer Skizze.",
+     "Wie viele Menschen wurden über den Atlantik verschleppt?",
+     "Wann wurde die Sklaverei in Großbritannien und den USA verboten?",
+     "Was versteht man unter moderner Sklaverei?",
+     "Wie kannst du beim Einkaufen auf faire Herstellung achten?"
+    ],
+    "test": [
+     "Was brachten Schiffe von Europa nach Westafrika?",
+     "Welche Waren kamen aus Amerika nach Europa?",
+     "Wann verbot Großbritannien die Sklaverei in seinem Reich?",
+     "Wann wurde die Sklaverei in den USA abgeschafft?",
+     "Gibt es heute noch Zwangsarbeit?"
+    ],
+    "steps": [
+     "Zeichne die drei Stationen des Handels.",
+     "Ordne jeder Strecke die Waren zu.",
+     "Erkläre, wer daran verdiente und wer litt.",
+     "Verbinde die Geschichte mit heutigen Formen der Ausbeutung.",
+     "Achtung: Versklavte Menschen waren keine „Ware“ – sie leisteten Widerstand, flohen und kämpften um ihre Freiheit."
+    ],
+    "answers": [
+     "Waffen, Stoffe und Alkohol.",
+     "Zucker, Baumwolle und Tabak.",
+     "1833.",
+     "1865.",
+     "Ja, Millionen Menschen sind betroffen."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l35": {
+   "de": {
+    "title": "Die Entwicklung der Menschenrechte und Internetrecherche",
+    "theory": "Menschenrechte stehen jedem Menschen zu, weil er Mensch ist – unabhängig von Herkunft, Geschlecht oder Religion. Wichtige Stationen sind die Erklärung der Menschen- und Bürgerrechte in Frankreich 1789 und die Allgemeine Erklärung der Menschenrechte der Vereinten Nationen vom 10. Dezember 1948. In Österreich gilt die Europäische Menschenrechtskonvention im Verfassungsrang. Wer im Internet dazu recherchiert, prüft Herkunft, Datum und Absicht einer Seite.",
+    "sample": "Zwei Suchtreffer zu „Menschenrechte 1948“: eine Seite der Vereinten Nationen mit dem Originaltext und ein anonymer Blog mit falschem Datum und ohne Quellenangabe (eigenes Beispiel).",
+    "worked": "Die UN-Seite ist vertrauenswürdig: bekannter Herausgeber, Originaltext, Impressum. Der Blog nennt keinen Autor und keine Quellen – darauf sollte man sich nicht verlassen. Gute Recherche vergleicht immer mehrere Seiten.",
+    "exercises": [
+     "Erkläre, was Menschenrechte sind.",
+     "Nenne zwei wichtige Erklärungen der Menschenrechte mit Jahr.",
+     "Nenne fünf Menschenrechte aus der Erklärung von 1948.",
+     "Wie prüfst du, ob eine Internetseite vertrauenswürdig ist?",
+     "Recherchiere: Welche Organisation setzt sich in Österreich für Menschenrechte ein?"
+    ],
+    "test": [
+     "Wem stehen Menschenrechte zu?",
+     "Wann wurde die Allgemeine Erklärung der Menschenrechte beschlossen?",
+     "Welche Organisation beschloss sie?",
+     "Welche Konvention gilt in Österreich im Verfassungsrang?",
+     "Worauf achtest du bei einer Internetquelle?"
+    ],
+    "steps": [
+     "Kläre den Begriff Menschenrechte.",
+     "Ordne wichtige Erklärungen zeitlich.",
+     "Suche im Internet nach verlässlichen Seiten.",
+     "Prüfe Herausgeber, Datum, Quellen und Absicht.",
+     "Achtung: Ein Suchergebnis ganz oben ist nicht automatisch richtig – vergleiche mehrere Quellen."
+    ],
+    "answers": [
+     "Jedem Menschen.",
+     "Am 10. Dezember 1948.",
+     "Die Vereinten Nationen.",
+     "Die Europäische Menschenrechtskonvention.",
+     "Herausgeber, Datum, Quellen und Absicht."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l36": {
+   "de": {
+    "title": "Teilnehmen, sich einmischen, mitentscheiden",
+    "theory": "Politik betrifft alle: Busfahrpläne, Spielplätze, Schulgesetze. Mitbestimmen kann man auf vielen Ebenen – in der Schule (Klassensprecherin, Schulgemeinschaftsausschuss bzw. Schulforum), in der Gemeinde, im Bundesland, im Bund und in der EU. In Österreich darf man seit 2007 ab 16 Jahren wählen. Neben Wahlen gibt es Petitionen, Bürgerinitiativen, Demonstrationen, Leserbriefe oder Jugendgemeinderäte.",
+    "sample": "Die Klasse 2b möchte einen sicheren Radweg zur Schule. Sie sammelt Unterschriften, schreibt einen Brief an den Bürgermeister und lädt eine Gemeinderätin in die Schule ein (eigenes Beispiel).",
+    "worked": "Der Radweg ist Sache der Gemeinde, daher wendet sich die Klasse an Bürgermeister und Gemeinderat. Unterschriften zeigen, dass viele das Anliegen teilen. Wer die zuständige Ebene kennt, kann wirksamer mitreden.",
+    "exercises": [
+     "Nenne fünf Möglichkeiten, politisch mitzubestimmen.",
+     "Ab welchem Alter darf man in Österreich wählen?",
+     "Welche Ebenen der Politik gibt es?",
+     "Wer ist für einen Radweg zuständig, wer für Schulgesetze?",
+     "Plane eine Aktion für ein Anliegen in deiner Schule."
+    ],
+    "test": [
+     "Seit wann darf man in Österreich ab 16 wählen?",
+     "Wer vertritt die Klasse gegenüber der Schulleitung?",
+     "Welche Ebene ist für Gemeindestraßen zuständig?",
+     "Was ist eine Petition?",
+     "Nenne eine unkonventionelle Form der Beteiligung."
+    ],
+    "steps": [
+     "Beschreibe dein Anliegen genau.",
+     "Kläre, welche Ebene zuständig ist.",
+     "Wähle passende Mittel der Beteiligung.",
+     "Plane die Schritte und suche Unterstützung.",
+     "Achtung: Politik findet nicht nur im Parlament statt – auch Klassenrat und Gemeinde sind Politik."
+    ],
+    "answers": [
+     "Seit 2007.",
+     "Die Klassensprecherin oder der Klassensprecher.",
+     "Die Gemeinde.",
+     "Eine schriftliche Bitte oder Forderung mit Unterschriften.",
+     "Eine Demonstration."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l37": {
+   "de": {
+    "title": "Ungleiche Handlungsspielräume der Geschlechter",
+    "theory": "Handlungsspielraum bedeutet, welche Möglichkeiten ein Mensch hat, sein Leben zu gestalten. Lange hatten Frauen weniger Rechte als Männer: In Österreich dürfen Frauen erst seit 1918 wählen; bis 1975 brauchte eine Ehefrau rechtlich die Zustimmung des Mannes, um berufstätig zu sein. Heute sind Frauen und Männer gleichberechtigt, doch es gibt weiter Unterschiede, etwa bei Einkommen, Pflegearbeit oder in Führungspositionen.",
+    "sample": "Ein Balkendiagramm (eigenes Beispiel mit erfundenen Zahlen) zeigt, wie viele Stunden pro Woche Mütter und Väter in einer Gemeinde für Hausarbeit und Kinderbetreuung aufwenden: Mütter 30 Stunden, Väter 14 Stunden.",
+    "worked": "Beim Lesen eines Diagramms prüft man Titel, Achsen, Einheiten und Quelle. Das Diagramm zeigt einen großen Unterschied bei unbezahlter Arbeit. Weil die Zahlen erfunden sind, darf man daraus keine Aussagen über ganz Österreich machen – dafür braucht es amtliche Daten.",
+    "exercises": [
+     "Erkläre den Begriff „Handlungsspielraum“.",
+     "Seit wann dürfen Frauen in Österreich wählen?",
+     "Welche Ungleichheiten zwischen Frauen und Männern gibt es heute noch?",
+     "Welche vier Dinge prüfst du bei einem Diagramm?",
+     "Diskutiert: Wie könnte man Hausarbeit gerechter verteilen?"
+    ],
+    "test": [
+     "Was bedeutet Handlungsspielraum?",
+     "In welchem Jahr erhielten Frauen in Österreich das Wahlrecht?",
+     "Bis wann brauchte eine Ehefrau die Zustimmung des Mannes zur Berufstätigkeit?",
+     "Was zeigt das Beispieldiagramm?",
+     "Darf man aus erfundenen Zahlen Aussagen über Österreich ableiten?"
+    ],
+    "steps": [
+     "Lies Titel, Achsen und Einheiten.",
+     "Beschreibe, was das Diagramm zeigt.",
+     "Prüfe die Quelle der Zahlen.",
+     "Erkläre den Unterschied und mögliche Ursachen.",
+     "Achtung: Gleiche Rechte auf dem Papier bedeuten nicht automatisch gleiche Chancen im Alltag."
+    ],
+    "answers": [
+     "Die Möglichkeiten, sein Leben zu gestalten.",
+     "1918.",
+     "Bis 1975.",
+     "Unterschiede bei unbezahlter Arbeit.",
+     "Nein."
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l38": {
+   "de": {
+    "title": "Gesetze und Regeln gestalten unser Leben",
+    "theory": "Regeln ordnen das Zusammenleben: die Hausordnung der Schule, die Spielregeln im Verein, die Gesetze des Staates. Gesetze gelten für alle und werden in Österreich vom Nationalrat (183 Abgeordnete) gemeinsam mit dem Bundesrat beschlossen, Landesgesetze von den Landtagen. Gerichte und Polizei sorgen dafür, dass Gesetze eingehalten werden. Gute Regeln schützen Schwächere; schlechte Regeln können Macht missbrauchen – darum können Gesetze geändert werden.",
+    "sample": "Neue Regel in der Klasse: „Handys bleiben während des Unterrichts im Spind.“ Die Klasse diskutiert, wer die Regel macht, wofür sie gut ist und was bei einem Verstoß passiert (eigenes Beispiel).",
+    "worked": "Wer eine Regel beurteilt, fragt: Wer hat sie gemacht? Welches Ziel hat sie? Ist sie gerecht und für alle gleich? Gibt es Möglichkeiten, sie zu ändern? So wird aus einer Meinung ein begründetes politisches Urteil.",
+    "exercises": [
+     "Nenne je eine Regel aus Familie, Schule, Verein und Staat.",
+     "Wer beschließt in Österreich Bundesgesetze?",
+     "Wer sorgt dafür, dass Gesetze eingehalten werden?",
+     "Beurteile eine Regel deiner Schule mit vier Fragen.",
+     "Warum müssen Gesetze geändert werden können?"
+    ],
+    "test": [
+     "Wie viele Abgeordnete hat der Nationalrat?",
+     "Wer beschließt Landesgesetze?",
+     "Welche Kammer beschließt mit dem Nationalrat Bundesgesetze?",
+     "Für wen gelten Gesetze?",
+     "Welche Frage gehört zu einem begründeten Urteil über eine Regel?"
+    ],
+    "steps": [
+     "Kläre, wer die Regel gemacht hat.",
+     "Nenne das Ziel der Regel.",
+     "Prüfe, ob sie gerecht und für alle gleich ist.",
+     "Formuliere ein begründetes Urteil.",
+     "Achtung: Eine Meinung („Ich finde das blöd“) ist noch kein Urteil – es braucht Gründe."
+    ],
+    "answers": [
+     "183.",
+     "Die Landtage.",
+     "Der Bundesrat.",
+     "Für alle.",
+     "Zum Beispiel: Ist die Regel gerecht?"
+    ]
+   }
+  },
+  "eu-year-at-lower-6-l39": {
+   "de": {
+    "title": "Kinderrechte schützen Kinder",
+    "theory": "Die UN-Kinderrechtskonvention wurde am 20. November 1989 beschlossen; Österreich trat ihr 1992 bei. Sie gilt für alle unter 18 Jahren und enthält Rechte auf Schutz (vor Gewalt und Ausbeutung), Förderung (Bildung, Gesundheit, Spiel) und Beteiligung (Meinung äußern, gehört werden). Seit 2011 stehen wichtige Kinderrechte in Österreich im Verfassungsrang. Hilfe bei Verletzungen bieten etwa die Kinder- und Jugendanwaltschaften und die Notrufnummer „Rat auf Draht“ (147).",
+    "sample": "Lena, 12, darf beim Umbau des Spielplatzes ihrer Gemeinde nicht mitreden, obwohl sie den Platz täglich nutzt (eigenes Beispiel).",
+    "worked": "Hier geht es um das Recht auf Beteiligung: Kinder sollen bei Entscheidungen, die sie betreffen, gehört werden. Lena könnte sich an den Jugendgemeinderat oder die Kinder- und Jugendanwaltschaft wenden. Das Beispiel zeigt, dass Kinderrechte im Alltag wichtig sind.",
+    "exercises": [
+     "Wann wurde die UN-Kinderrechtskonvention beschlossen?",
+     "Nenne je zwei Rechte auf Schutz, Förderung und Beteiligung.",
+     "Für wen gilt die Konvention?",
+     "Welches Kinderrecht ist im Spielplatz-Beispiel betroffen?",
+     "Wo finden Kinder in Österreich Hilfe, wenn ihre Rechte verletzt werden?"
+    ],
+    "test": [
+     "Wann trat Österreich der Kinderrechtskonvention bei?",
+     "Bis zu welchem Alter gilt die Konvention?",
+     "Seit wann stehen Kinderrechte in Österreich im Verfassungsrang?",
+     "Welche Nummer hat „Rat auf Draht“?",
+     "Zu welcher Gruppe gehört das Recht auf Bildung?"
+    ],
+    "steps": [
+     "Beschreibe die Situation.",
+     "Suche das passende Kinderrecht.",
+     "Prüfe, ob es verletzt wird.",
+     "Überlege, wer helfen kann.",
+     "Achtung: Kinderrechte sind keine „Wünsche“, sondern Rechte, zu deren Schutz der Staat verpflichtet ist."
+    ],
+    "answers": [
+     "1992.",
+     "Bis 18 Jahre.",
+     "Seit 2011.",
+     "147.",
+     "Zu den Förderrechten."
+    ]
+   }
+  }
+ }
+}

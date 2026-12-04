@@ -105,3 +105,24 @@ def uni_germ_meta(n,semesters,modules):
      sourceTitle=UNI_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
       '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
      labels=uni_labels(n))
+
+# Geschichte und Politische Bildung (GPB): MS/AHS-Unterstufe 2.–4. Klasse (6.–8. Schulstufe), Lehrplan 2023
+# (BGBl. II Nr. 185/2012 i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Anwendungsbereiche 1–9 je Klasse.
+GPB_SEK_LP_TITLE=('Lehrplan der Mittelschulen und der AHS-Unterstufe (BGBl. II Nr. 185/2012 bzw. Nr. 88/1985, '
+ 'i. d. F. BGBl. II Nr. 1/2023 und Nr. 239/2023), Pflichtgegenstand Geschichte und Politische Bildung, ')
+GPB_SEK_BOOKS={
+ '6':('Zeitbilder 2, Geschichte und Politische Bildung (öbv, Wien), Schulbuchnummer 215667, approbiert mit Bescheid des BMBWF '
+      'vom 27. März 2023 (GZ 2022-0.744.137) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+}
+
+def gpb_sek_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Geschichte und Politische Bildung · '+SEK_KLASSE[grade]+'. Klasse Mittelschule/AHS ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, kein offizieller Test und kein Text aus dem Schulbuch.',
+     'Wenn du es nicht verstanden hast: Schritt für Schritt','Lösungen (erst nachschauen, wenn du fertig bist)']
+
+def gpb_sek_meta(grade,focus):
+    return dict(subject='history',country='AT',lang='de',stage='lower',grade=grade,source=SEK_LP,
+     sourceTitle=GPB_SEK_LP_TITLE+SEK_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): '+focus+
+      '. Kapitelabfolge nach dem approbierten Schulbuch '+GPB_SEK_BOOKS[grade]+'; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=gpb_sek_labels(grade))

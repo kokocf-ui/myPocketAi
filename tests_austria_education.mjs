@@ -35,6 +35,13 @@ assert.equal(educationSubjectYearVisible('AT','literature','13'),false,'BHS 13 n
 for(const s of ['history','geography','computing','physics','chemistry','biology','astronomy'])
  for(const g of ['1','5','9'])if(!(EDUCATION_TEACHING_YEARS.AT[s].school.includes(g)))assert.equal(educationSubjectYearVisible('AT',s,g),false,s+' '+g);
 assert.equal(educationSubjectYearVisible('AT','history','4'),false,'no GPB in Volksschule');
+// GPB (Lehrplan 2023, Anwendungsbereiche) in the sequence of the approved textbook Zeitbilder (öbv).
+assert.equal(educationSubjectYearVisible('AT','history','6'),true,'GPB 2. Klasse authored');
+const g6=JSON.parse(readFileSync('public/education/history/authored/AT/de-6.json','utf8'));
+assert.equal(g6.stage,'lower');assert.match(g6.sourceTitle,/Zeitbilder 2.*215667/);assert.match(g6.labels[0],/Geschichte und Politische Bildung · 2\. Klasse/);
+assert.deepEqual(g6.units.map(u=>u.title).slice(0,3),['Die Anfänge der Menschheit','Alte Kulturen weltweit','Mittelalterliche Lebensformen']);
+for(const t of ['Ostarrîchi','Carnuntum','Kinderrechtskonvention','Habsburg','Robot'])assert.match(JSON.stringify(g6.chapters),new RegExp(t),'GPB 2. Klasse '+t);
+for(const r of Object.values(g6.chapters))assert.match(r.de.steps.at(-1),/^Achtung:/);
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.
