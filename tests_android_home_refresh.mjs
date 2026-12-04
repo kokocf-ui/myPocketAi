@@ -23,8 +23,21 @@ for(let attempt=0;attempt<3;attempt++){
   error=Error('UI hash mismatch: expected '+expected+' got '+actual);
  }catch(e){error=e}
 }
-const livePage=await fetch('https://lifewise-ai-v2.kokocf.workers.dev/?nativeLaunch=1&inspect='+Date.now(),
- {headers:{'Cache-Control':'no-cache'},signal:AbortSignal.timeout(15000)});
+const livePage=await (async()=>{
+ // This check races the deploy-cloudflare run triggered by the same push:
+ // during redeployment the Worker can briefly error or stall, so give the
+ // live homepage fetch the same 3-attempt tolerance as the version probe.
+ let lastError;
+ for(let attempt=0;attempt<3;attempt++){
+  try{
+   const reply=await fetch('https://lifewise-ai-v2.kokocf.workers.dev/?nativeLaunch=1&inspect='+Date.now(),
+    {headers:{'Cache-Control':'no-cache'},signal:AbortSignal.timeout(15000)});
+   if(!reply.ok)throw Error('HTTP '+reply.status);
+   return reply;
+  }catch(e){lastError=e}
+ }
+ throw lastError;
+})();
 const liveText=await livePage.text();
 const localCards=[...html.matchAll(/data-module="(assistant|learning|travel|organize|maps|tools)"/g)].slice(0,6).map(x=>x[1]);
 const remoteCards=[...liveText.matchAll(/data-module="(assistant|learning|travel|organize|maps|tools)"/g)].slice(0,6).map(x=>x[1]);
