@@ -27,9 +27,9 @@ assert.ok(off.literature.school.length===12&&!off.literature.school.includes('13
 // 3) Visible years = official ∩ authored. Deutsch Volksschule 1–4 is authored.
 const catalog=JSON.parse(readFileSync('public/education/literature/authored/catalog.json','utf8'));
 const atLit=catalog.years.filter(y=>y.country==='AT'&&y.stage!=='advanced').map(y=>y.grade);
-for(const g of ['1','2','3','4','5','6','7','8','9','10'])assert.ok(atLit.includes(g),'AT Deutsch '+g+' authored');
+for(const g of ['1','2','3','4','5','6','7','8','9','10','11'])assert.ok(atLit.includes(g),'AT Deutsch '+g+' authored');
 assert.deepEqual([...EDUCATION_TEACHING_YEARS.AT.literature.school],atLit.filter(g=>off.literature.school.includes(g)));
-for(const g of ['1','2','3','4','5','6','7','8','9','10'])assert.equal(educationSubjectYearVisible('AT','literature',g),true);
+for(const g of ['1','2','3','4','5','6','7','8','9','10','11'])assert.equal(educationSubjectYearVisible('AT','literature',g),true);
 assert.equal(educationSubjectYearVisible('AT','literature','13'),false,'BHS 13 not authored');
 // Subjects without authored AT years show no school years (no invented lessons).
 for(const s of ['history','geography','computing','physics','chemistry','biology','astronomy'])
@@ -45,7 +45,7 @@ assert.deepEqual(JSON.parse(scriptAt[1]),[...EDUCATION_TEACHING_YEARS.AT.literat
 
 // 4) Packs follow the approved textbooks (bibliographic data only) in tutor format:
 // VS 2–4 Deutsch Sprachbuch (öbv); 1.–4. Klasse MS/AHS Vielfach Deutsch 1–4 (öbv); AHS-Oberstufe sprachreif (öbv, Lehrplan 2018).
-const books={'2':['215757','beginner'],'3':['220422','beginner'],'4':['225270','beginner'],'5':['210250','lower'],'6':['215254','lower'],'7':['220647','lower'],'8':['225347','lower'],'9':['205280','medium'],'10':['210201','medium']};
+const books={'2':['215757','beginner'],'3':['220422','beginner'],'4':['225270','beginner'],'5':['210250','lower'],'6':['215254','lower'],'7':['220647','lower'],'8':['225347','lower'],'9':['205280','medium'],'10':['210201','medium'],'11':['215558','medium']};
 for(const [g,[sbnr,stage]] of Object.entries(books)){
  const pack=JSON.parse(readFileSync(`public/education/literature/authored/AT/de-${g}.json`,'utf8'));
  assert.equal(pack.stage,stage);assert.equal(pack.grade,g);assert.equal(pack.sourceLanguage,'de');
@@ -93,6 +93,11 @@ assert.equal(p10.units.length,6);
 const p10s=JSON.stringify(p10.chapters);
 for(const t of ['Kommentar','Minnesang','Reformation','Humanismus','Barock','Aufklärung','Sturm und Drang','Empfehlung','offene Brief|offenen Brief'])assert.match(p10s,new RegExp(t),'sprachreif 2 topic '+t);
 assert.ok(p10s.indexOf('Minnesang')<p10s.indexOf('Sturm und Drang (ca.'),'epochs in chronological book order');
+const p11=JSON.parse(readFileSync('public/education/literature/authored/AT/de-11.json','utf8'));
+assert.match(p11.labels[0],/7\. Klasse AHS-Oberstufe \(11\. Schulstufe\)/);
+assert.match(p11.sourceTitle,/Teil 7\. Klasse/);
+assert.deepEqual(p11.units.map(u=>u.title).filter(t=>!/Biedermeier/.test(t)),['Lass die Gedanken frei!','Carpe noctem – Nutze die Nacht!','Ist alles echt?','Ist die Kunst frei?'],'chapter order of sprachreif 3/4 (7. Klasse half)');
+for(const t of ['Meinungsrede','Textanalyse','Textinterpretation'])assert.match(JSON.stringify(p11.chapters),new RegExp(t),'7. Klasse Maturatextsorte '+t);
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–6. Klasse after approved textbooks');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–7. Klasse after approved textbooks');
