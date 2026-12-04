@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
-import {EDUCATION_OFFICIAL_YEARS,EDUCATION_TEACHING_YEARS,educationSubjectYearVisible,EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
+import {EDUCATION_OFFICIAL_YEARS,EDUCATION_TEACHING_YEARS,educationSubjectYearVisible,EDUCATION_TEACHING_YEARS_SCRIPT,EDUCATION_AUTHORED_UNI_YEARS} from './education_teaching_years.mjs';
 
 // 1) Austrian year names: Volksschule Schulstufe, MS/AHS Klasse, AHS-Oberstufe, BHS 13.
 const at=st=>worldwideSchoolYears('AT',st,'literature');
@@ -103,6 +103,20 @@ assert.match(p12.labels[0],/8\. Klasse AHS-Oberstufe \(12\. Schulstufe\)/);
 assert.match(p12.sourceTitle,/Teil 8\. Klasse/);
 assert.deepEqual(p12.units.slice(0,2).map(u=>u.title),['Nie wieder Krieg!','Nicht nur Geld!'],'second half of sprachreif 3/4 starts after Semestercheck 2');
 for(const t of ['Kommentar','Zusammenfassung','Erörterung','Exil','Reifeprüfung'])assert.match(JSON.stringify(p12.chapters),new RegExp(t),'8. Klasse topic '+t);
+// Universität Wien, BA Deutsche Philologie (UA 033 617, Curriculum 2011 i. d. F. 2023): study years 1–3 follow the module sequence.
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.literature.AT),['uni-ba-1','uni-ba-2','uni-ba-3']);
+const uniUnits={1:[/^M-01,1 /,/^M-01,2 /,/^M-01,2 /,/^M-02,1 /,/^M-02,2 /],2:[/^M-03,1 /,/^M-03,1 /,/^M-03,2 /,/^M-03,2 /,/^M-03,3 /,/^M-03,4 /],3:[/^M-05,5 /,/^M-05,6 /,/^M-05,7 /,/^M-04 /,/^M-04 /]};
+for(const n of [1,2,3]){
+ const u=JSON.parse(readFileSync(`public/education/literature/authored/AT/de-uni-ba-${n}.json`,'utf8'));
+ assert.equal(u.stage,'advanced');assert.equal(u.grade,'uni-ba-'+n);
+ assert.match(u.labels[0],new RegExp('Deutsche Philologie · Bachelor, '+n+'\\. Studienjahr'));
+ assert.match(u.sourceTitle,/UA 033 617/);assert.match(u.source,/^https:\/\/senat\.univie\.ac\.at\//);
+ assert.equal(u.units.length,uniUnits[n].length);u.units.forEach((x,i)=>assert.match(x.title,uniUnits[n][i],'uni-ba-'+n+' unit '+i));
+ const keys=Object.keys(u.chapters);assert.ok(keys.length>=30&&keys.length<=40);
+ for(const k of keys){const r=u.chapters[k].de;assert.equal(r.test.length,5);assert.match(r.steps.at(-1),/^Achtung:/);}
+ const t=JSON.stringify(u.chapters);
+ assert.equal((t.match(/Januar/g)||[]).length,(t.match(/Jänner \(Januar\)/g)||[]).length,'Jänner in uni-ba-'+n);
+}
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3');

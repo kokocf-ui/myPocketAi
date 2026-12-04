@@ -86,3 +86,22 @@ def os_deutsch_meta(grade,focus):
       'Literarische Bildung, Mediale Bildung, Sprachreflexion ('+focus+'). Kapitelabfolge nach dem approbierten Schulbuch '+OS_DEUTSCH_BOOKS[grade]+
       '; eigene Materialien, kein Text aus dem Schulbuch',
      labels=os_labels(grade))
+
+# Universität Wien, Bachelorstudium Deutsche Philologie (UA 033 617), Curriculum Version 2011
+# (MBl. 17.06.2011, 23. Stück, Nr. 151; Änderungen 30.06.2014 Nr. 240 und 26.06.2023 Nr. 132) + empfohlener Studienpfad der SPL 10.
+UNI_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_DeutschePhilologie_Version2011.pdf'
+UNI_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Deutsche Philologie (Studienkennzahl UA 033 617, Version 2011, '
+ 'Mitteilungsblatt vom 17.06.2011, 23. Stück, Nr. 151, i. d. F. der Änderungen vom 30.06.2014, Nr. 240, und vom 26.06.2023, Nr. 132), '
+ 'empfohlener Studienpfad der Studienprogrammleitung 10, ')
+
+def uni_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Deutsche Philologie · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_germ_meta(n,semesters,modules):
+    return dict(subject='literature',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_SRC,
+     sourceTitle=UNI_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_labels(n))
