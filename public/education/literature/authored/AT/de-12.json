@@ -1,0 +1,1188 @@
+{
+ "schema": "mypocket-literature-authored/v2",
+ "country": "AT",
+ "stage": "medium",
+ "grade": "12",
+ "version": "93d6a63fdb07fe6b5dd609912ea6057141f9bada660e56ee3426b2e733377bfe",
+ "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568",
+ "sourceTitle": "Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016, Lehrplan 2018), Pflichtgegenstand Deutsch, 8. Klasse (12. Schulstufe): Mündliche Kompetenz, Textkompetenz, Schriftliche Kompetenz, Literarische Bildung, Mediale Bildung, Sprachreflexion (8. Klasse und Reifeprüfung: alle Maturatextsorten wiederholen (Kommentar, Zusammenfassung, Erörterung), Essay, Aufbau von SRDP und mündlicher Reifeprüfung; Literatur zu Krieg und Frieden (Suttner, Kraus, Zwischenkriegszeit), Exilliteratur, österreichische Literatur nach 1945 und der 1960er–80er Jahre, Gegenwartsliteratur; gewaltfreie Kommunikation, Präsentation; Kriegsberichterstattung, verantwortungsvolle Mediennutzung; Textfunktionen, Humansprache, Sprache und Denken, politisch korrekte und geschlechtergerechte Sprache, Stereotype; Satzzeichen, Stil von Zusammenfassung und Erörterung). Kapitelabfolge nach dem approbierten Schulbuch sprachreif 3/4, Deutsch Oberstufe, Teil 8. Klasse (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2024), Schulbuchnummer 215558, approbiert mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2022-0.744.306) für die 7.–8. Klasse der AHS-Oberstufe, Lehrplan 2018; eigene Materialien, kein Text aus dem Schulbuch",
+ "status": "partial-original-material-independent-review-pending",
+ "sourceLanguage": "de",
+ "labels": [
+  "Eigene Übungsaktivität · Österreich · Deutsch · 8. Klasse AHS-Oberstufe (12. Schulstufe)",
+  "Wir lernen",
+  "Eigenes Beispiel",
+  "Erklärung",
+  "Übungen",
+  "Teste dich",
+  "Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.",
+  "Wenn Sie es nicht verstanden haben: Schritt für Schritt",
+  "Lösungen (erst nachschauen, wenn Sie fertig sind)"
+ ],
+ "units": [
+  {
+   "title": "Nie wieder Krieg!",
+   "keys": [
+    "eu-year-at-medium-12-l01",
+    "eu-year-at-medium-12-l02",
+    "eu-year-at-medium-12-l03",
+    "eu-year-at-medium-12-l04",
+    "eu-year-at-medium-12-l05",
+    "eu-year-at-medium-12-l06",
+    "eu-year-at-medium-12-l07",
+    "eu-year-at-medium-12-l08",
+    "eu-year-at-medium-12-l09",
+    "eu-year-at-medium-12-l10",
+    "eu-year-at-medium-12-l11"
+   ]
+  },
+  {
+   "title": "Nicht nur Geld!",
+   "keys": [
+    "eu-year-at-medium-12-l12",
+    "eu-year-at-medium-12-l13",
+    "eu-year-at-medium-12-l14",
+    "eu-year-at-medium-12-l15",
+    "eu-year-at-medium-12-l16",
+    "eu-year-at-medium-12-l17",
+    "eu-year-at-medium-12-l18",
+    "eu-year-at-medium-12-l19",
+    "eu-year-at-medium-12-l20",
+    "eu-year-at-medium-12-l21"
+   ]
+  },
+  {
+   "title": "Sprache, Geschlecht und Stereotype",
+   "keys": [
+    "eu-year-at-medium-12-l22",
+    "eu-year-at-medium-12-l23",
+    "eu-year-at-medium-12-l24",
+    "eu-year-at-medium-12-l25",
+    "eu-year-at-medium-12-l26",
+    "eu-year-at-medium-12-l27",
+    "eu-year-at-medium-12-l28",
+    "eu-year-at-medium-12-l29",
+    "eu-year-at-medium-12-l30",
+    "eu-year-at-medium-12-l31"
+   ]
+  }
+ ],
+ "chapters": {
+  "eu-year-at-medium-12-l01": {
+   "de": {
+    "title": "Gewaltfrei kommunizieren",
+    "theory": "Die Gewaltfreie Kommunikation nach Marshall B. Rosenberg hilft, Konflikte ohne Vorwürfe zu lösen. Sie hat vier Schritte: Beobachtung (was konkret geschehen ist, ohne Bewertung), Gefühl (wie es mir damit geht), Bedürfnis (was mir wichtig ist) und Bitte (eine konkrete, erfüllbare Handlung). Statt „Du bist rücksichtslos!“ heißt es dann: „Als du die Musik um Mitternacht laut gestellt hast, war ich verärgert, weil ich Schlaf brauche. Kannst du ab 22 Uhr Kopfhörer verwenden?“",
+    "sample": "Vier Schritte (eigenes Beispiel): Beobachtung – „In der Gruppenarbeit hast du zweimal meine Idee unterbrochen.“ Gefühl – „Ich war frustriert.“ Bedürfnis – „Mir ist wichtig, gehört zu werden.“ Bitte – „Lässt du mich beim nächsten Mal ausreden?“",
+    "worked": "Ich formuliere: „Ich fühle, dass du mich nie ernst nimmst.“ Das ist kein Gefühl, sondern eine Bewertung des anderen. Ich ändere: „Als meine Nachricht zwei Tage unbeantwortet blieb, war ich enttäuscht, weil mir Verlässlichkeit wichtig ist.“",
+    "exercises": [
+     "Nennen Sie die vier Schritte der Gewaltfreien Kommunikation.",
+     "Formulieren Sie einen Vorwurf in die vier Schritte um.",
+     "Unterscheiden Sie Beobachtung und Bewertung an drei Beispielen.",
+     "Erstellen Sie eine Liste mit zehn Gefühlswörtern.",
+     "Spielen Sie ein Konfliktgespräch nach dem Modell durch."
+    ],
+    "test": [
+     "Wer entwickelte die Gewaltfreie Kommunikation?",
+     "Welcher Schritt steht am Anfang?",
+     "Warum ist „Ich fühle, dass du mich nie ernst nimmst“ kein Gefühl?",
+     "Wie soll die Bitte formuliert sein?",
+     "Was unterscheidet eine Bitte von einer Forderung?"
+    ],
+    "steps": [
+     "Beschreiben Sie die Situation ohne Bewertung.",
+     "Benennen Sie Ihr Gefühl.",
+     "Nennen Sie das dahinterliegende Bedürfnis.",
+     "Formulieren Sie eine konkrete Bitte.",
+     "Achtung: Wörter wie „immer“ und „nie“ machen aus einer Beobachtung einen Vorwurf."
+    ],
+    "answers": [
+     "Marshall B. Rosenberg.",
+     "Die Beobachtung.",
+     "Weil es eine Bewertung des anderen enthält.",
+     "Konkret und erfüllbar.",
+     "Eine Bitte darf abgelehnt werden, eine Forderung nicht."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l02": {
+   "de": {
+    "title": "Präsentationen mit Zoom- und Mindmap-Struktur gestalten und Feedback geben",
+    "theory": "Neben Folienpräsentationen gibt es nichtlineare Präsentationsformen: Zoom-Präsentationen (z. B. mit Prezi) ordnen Inhalte auf einer großen Fläche an, zoomen in Details und wieder heraus und zeigen so Zusammenhänge. Eine Mindmap-Struktur eignet sich für Themen mit vielen Verzweigungen. Wichtig: ein roter Faden (Pfad), sparsame Bewegungen, gut lesbare Texte. Feedback nach einer Präsentation bezieht sich auf Inhalt, Struktur, Gestaltung und Vortrag.",
+    "sample": "Aufbau (eigenes Beispiel) zum Thema „Friedensbewegungen“: in der Mitte das Wort Frieden; vier Äste – Suttner, Völkerbund, Ostermärsche, heutige Initiativen; der Pfad führt im Uhrzeigersinn, am Ende Zoom auf das Gesamtbild.",
+    "worked": "Meine Zoom-Präsentation dreht und springt bei jedem Schritt. Mehrere Zuhörer klagen über Schwindel und verlieren den Überblick. Ich reduziere die Bewegungen, ordne die Inhalte logisch an und zoome am Ende einmal auf das Gesamtbild – jetzt unterstützt die Form den Inhalt.",
+    "exercises": [
+     "Vergleichen Sie Folien- und Zoom-Präsentation nach Vor- und Nachteilen.",
+     "Entwerfen Sie die Mindmap-Struktur für eine Präsentation über Bertha von Suttner.",
+     "Legen Sie einen logischen Pfad durch Ihre Mindmap fest.",
+     "Geben Sie Feedback zu einer Präsentation nach vier Kriterien.",
+     "Halten Sie eine Präsentation mit nichtlinearer Struktur."
+    ],
+    "test": [
+     "Was ist eine Zoom-Präsentation?",
+     "Wann eignet sich eine Mindmap-Struktur?",
+     "Was ist der Pfad einer Zoom-Präsentation?",
+     "Warum sollte man Bewegungen sparsam einsetzen?",
+     "Auf welche Bereiche bezieht sich Feedback zu einer Präsentation?"
+    ],
+    "steps": [
+     "Sammeln Sie Inhalte und ihre Beziehungen.",
+     "Ordnen Sie sie auf einer Fläche an.",
+     "Legen Sie einen klaren Pfad fest.",
+     "Setzen Sie Zoom und Bewegung sparsam ein.",
+     "Achtung: Effekte lenken ab, wenn sie keinen inhaltlichen Zusammenhang zeigen."
+    ],
+    "answers": [
+     "Eine Präsentation auf einer großen Fläche, die in Details zoomt.",
+     "Bei Themen mit vielen Verzweigungen.",
+     "Die festgelegte Reihenfolge der Stationen.",
+     "Weil zu viele Bewegungen ablenken und Schwindel erzeugen.",
+     "Inhalt, Struktur, Gestaltung, Vortrag."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l03": {
+   "de": {
+    "title": "Einen Essay lesen und untersuchen",
+    "theory": "Der Essay (französisch „Versuch“) ist ein kürzerer, gedanklich offener Text, in dem eine Autorin oder ein Autor ein Thema subjektiv und oft spielerisch umkreist. Merkmale: persönliche Perspektive, Gedankenexperimente, Abschweifungen, Fragen statt fertiger Antworten, anspruchsvoller, oft bildreicher Stil, kein streng logischer Aufbau. Als Begründer gilt Michel de Montaigne (16. Jahrhundert). Kurt Tucholsky verspottete in „Die Essayisten“ jene, die bloß geistreich klingen wollen.",
+    "sample": "Essayanfang (eigenes Beispiel): „Frieden – ein Wort, das wir so oft sagen, dass wir es kaum noch hören. Was wäre, wenn wir es eine Woche lang nicht verwenden dürften? Würden wir merken, was uns fehlt?“",
+    "worked": "Ich soll einen Text als Essay oder Kommentar einordnen. Der Text beginnt mit einer persönlichen Erinnerung, stellt Fragen, wägt ab und endet offen ohne Forderung. Ein Kommentar würde klar Position beziehen und zuspitzen. Ich ordne den Text als Essay ein.",
+    "exercises": [
+     "Nennen Sie fünf Merkmale des Essays.",
+     "Unterscheiden Sie Essay und Kommentar in einer Tabelle.",
+     "Untersuchen Sie einen Essay auf Gedankenexperimente und offene Fragen.",
+     "Was kritisiert Tucholsky an manchen „Essayisten“?",
+     "Schreiben Sie den Anfang eines Essays über das Thema Frieden."
+    ],
+    "test": [
+     "Was bedeutet das Wort Essay?",
+     "Wer gilt als Begründer des Essays?",
+     "Wie endet ein Essay häufig?",
+     "Wodurch unterscheidet sich der Essay vom Kommentar?",
+     "Welche Haltung verspottet Tucholsky in „Die Essayisten“?"
+    ],
+    "steps": [
+     "Lesen Sie den Text und markieren Sie persönliche Stellen.",
+     "Suchen Sie Fragen und Gedankenexperimente.",
+     "Untersuchen Sie Aufbau und Stil.",
+     "Bestimmen Sie die Haltung zum Thema.",
+     "Achtung: Ein Essay ist subjektiv, aber nicht beliebig – auch er braucht gedankliche Tiefe."
+    ],
+    "answers": [
+     "Versuch.",
+     "Michel de Montaigne.",
+     "Offen, ohne fertige Antwort.",
+     "Er umkreist das Thema offen, statt zugespitzt Position zu beziehen.",
+     "Das bloß geistreich klingende Schreiben ohne Substanz."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l04": {
+   "de": {
+    "title": "Einen Kommentar mit Ausgangstext im Maturaformat schreiben",
+    "theory": "In der schriftlichen Reifeprüfung beruht der Kommentar meist auf einem Ausgangstext und drei Arbeitsaufträgen, etwa: Bezug nehmen auf eine Aussage des Textes (wiedergeben), Hintergründe erläutern (erklären), Position beziehen und begründen (bewerten). Der Bezug zum Ausgangstext muss erkennbar sein, darf aber nicht zur Zusammenfassung werden. Die eigene Position ist von Anfang an klar und wird bis zum pointierten Schluss durchgehalten.",
+    "sample": "Arbeitsaufträge (eigenes Beispiel) zum Artikel „Soll Österreich mehr für Verteidigung ausgeben?“: Geben Sie die Hauptforderung des Artikels wieder. Erläutern Sie die Rolle der Neutralität. Beziehen Sie Stellung zu höheren Verteidigungsausgaben.",
+    "worked": "Mein Kommentar fasst zuerst den Ausgangstext auf einer halben Seite zusammen, bevor die eigene Meinung kommt. Für den Kommentar ist das zu viel Wiedergabe. Ich beginne mit einer pointierten These und baue die Aussage des Artikels nur als Bezugspunkt ein: „Wenn der Autor fordert, …, übersieht er …“",
+    "exercises": [
+     "Unterstreichen Sie die Operatoren in den Kommentar-Aufträgen zur Verteidigung.",
+     "Bauen Sie eine Aussage des Ausgangstextes in einen Kommentarsatz ein.",
+     "Formulieren Sie eine pointierte Einstiegsthese.",
+     "Erläutern Sie einen Hintergrund in drei Sätzen.",
+     "Verfassen Sie einen Kommentar zu einem aktuellen Friedensthema im Maturaformat."
+    ],
+    "test": [
+     "Worauf beruht der Kommentar in der Reifeprüfung meist?",
+     "Welche Schreibhandlungen verlangen die Arbeitsaufträge häufig?",
+     "Wie bezieht man den Ausgangstext ein?",
+     "Wann muss die eigene Position im Kommentar klar sein?",
+     "Was war am Beispiel mit der langen Zusammenfassung falsch?"
+    ],
+    "steps": [
+     "Lesen Sie Ausgangstext und Aufträge genau.",
+     "Legen Sie Ihre Position zum Ausgangstext fest.",
+     "Beziehen Sie den Ausgangstext gezielt ein.",
+     "Bearbeiten Sie jeden Auftrag erkennbar.",
+     "Achtung: Wiedergabe ist nur ein Teil des Kommentars – Ihre begründete Position trägt den Text."
+    ],
+    "answers": [
+     "Auf einem Ausgangstext mit drei Arbeitsaufträgen.",
+     "Wiedergeben, erklären, bewerten.",
+     "Gezielt als Bezugspunkt, nicht als lange Zusammenfassung.",
+     "Von Anfang an.",
+     "Sie nahm zu viel Raum ein und verzögerte die eigene Position."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l05": {
+   "de": {
+    "title": "Formulieren im Kommentar: Wertungen, Ironie und Pointen",
+    "theory": "Ein Kommentar lebt von treffenden Formulierungen. Wertende Wörter (bedenklich, überfällig, mutig) zeigen die Haltung; Ironie (das Gegenteil sagen und meinen, dass der Leser es erkennt) und Zuspitzung schärfen die Kritik; Wortspiele in Überschrift und Schluss machen neugierig. Zugleich gilt: sachlich begründen, nicht beleidigen, Ironie so dosieren, dass sie verstanden wird. Gute Kommentare verbinden klare Sprache mit einem eigenen Ton.",
+    "sample": "Ironische Zuspitzung (eigenes Beispiel): „Wieder ein Gipfel, wieder ein gemeinsames Foto, wieder warme Worte. Die Waffen wird das sicher sehr beeindrucken.“",
+    "worked": "Mein Kommentar enthält den Satz „Die Regierung ist völlig unfähig.“ Das ist eine Pauschalwertung ohne Begründung. Ich überarbeite: „Dass die Regierung seit drei Jahren keinen Plan vorlegt, ist ein Versäumnis, das man nicht länger schönreden kann.“ Die Wertung bleibt deutlich, ist aber begründet.",
+    "exercises": [
+     "Sammeln Sie zehn wertende Adjektive für Kommentare.",
+     "Formulieren Sie einen ironischen Satz zu einem Schulthema.",
+     "Überarbeiten Sie eine Pauschalwertung zu einer begründeten Wertung.",
+     "Erfinden Sie drei Überschriften mit Wortspiel.",
+     "Schreiben Sie einen pointierten Schlusssatz für einen Kommentar."
+    ],
+    "test": [
+     "Wozu dienen wertende Wörter im Kommentar?",
+     "Was ist Ironie?",
+     "Welche Gefahr birgt Ironie?",
+     "Wo eignen sich Wortspiele besonders?",
+     "Was war an „Die Regierung ist völlig unfähig“ problematisch?"
+    ],
+    "steps": [
+     "Wählen Sie wertende Wörter bewusst.",
+     "Begründen Sie jede Wertung.",
+     "Dosieren Sie Ironie verständlich.",
+     "Formulieren Sie Überschrift und Schluss pointiert.",
+     "Achtung: Ein beleidigender Ton schwächt die Glaubwürdigkeit des Kommentars."
+    ],
+    "answers": [
+     "Sie zeigen die Haltung des Verfassers.",
+     "Das Gegenteil sagen und meinen, dass der Leser es erkennt.",
+     "Dass sie missverstanden wird.",
+     "In Überschrift und Schluss.",
+     "Es war eine unbegründete Pauschalwertung."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l06": {
+   "de": {
+    "title": "Bertha von Suttner: Die Waffen nieder!",
+    "theory": "Die Österreicherin Bertha von Suttner (1843–1914) veröffentlichte 1889 den Roman „Die Waffen nieder!“. Die Ich-Erzählerin Martha verliert in mehreren Kriegen geliebte Menschen und wird zur überzeugten Kriegsgegnerin. Der Roman schildert die Grausamkeit des Krieges ohne Heldenpathos und wurde ein Welterfolg. Suttner gründete 1891 die Österreichische Gesellschaft der Friedensfreunde und erhielt 1905 als erste Frau den Friedensnobelpreis. Sie starb wenige Wochen vor Beginn des Ersten Weltkriegs.",
+    "sample": "Wirkung in eigenen Worten: Der Roman wollte nicht nur erzählen, sondern überzeugen – Leserinnen und Leser sollten den Krieg nicht mehr als Ruhmestat, sondern als Leid sehen.",
+    "worked": "Ich soll erklären, warum Suttner eine Ich-Erzählerin wählt. Durch die persönliche Perspektive erleben die Lesenden den Verlust unmittelbar mit. Statt abstrakter Argumente stehen Gefühle und konkrete Schicksale im Zentrum. So wird die Friedensbotschaft emotional nachvollziehbar.",
+    "exercises": [
+     "Fassen Sie die Handlung von „Die Waffen nieder!“ in drei Sätzen zusammen.",
+     "Erklären Sie die Wirkung der Ich-Perspektive.",
+     "Recherchieren Sie Suttners Rolle bei der Stiftung des Friedensnobelpreises.",
+     "Vergleichen Sie Suttners Ziel mit dem heutiger Friedensinitiativen.",
+     "Schreiben Sie einen Brief Marthas an eine heutige Jugendliche."
+    ],
+    "test": [
+     "Wann erschien „Die Waffen nieder!“?",
+     "Wie heißt die Ich-Erzählerin?",
+     "Welche Organisation gründete Suttner?",
+     "Wofür erhielt sie 1905 eine Auszeichnung?",
+     "Wann starb Bertha von Suttner?"
+    ],
+    "steps": [
+     "Ordnen Sie Autorin und Werk historisch ein.",
+     "Bestimmen Sie Erzählperspektive und Wirkung.",
+     "Untersuchen Sie die Darstellung des Krieges.",
+     "Beziehen Sie die Absicht der Autorin ein.",
+     "Achtung: Ein Tendenzroman will überzeugen – analysieren Sie Mittel und Absicht."
+    ],
+    "answers": [
+     "1889.",
+     "Martha.",
+     "Die Österreichische Gesellschaft der Friedensfreunde (1891).",
+     "Als erste Frau erhielt sie den Friedensnobelpreis.",
+     "1914, wenige Wochen vor dem Ersten Weltkrieg."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l07": {
+   "de": {
+    "title": "Karl Kraus: Die letzten Tage der Menschheit",
+    "theory": "Karl Kraus (1874–1936), Herausgeber der Wiener Zeitschrift „Die Fackel“, schrieb von 1915 bis 1922 die Tragödie „Die letzten Tage der Menschheit“ über den Ersten Weltkrieg. Das Drama hat über 200 Szenen und Hunderte Figuren; Kraus selbst meinte, es sei für ein „Marstheater“ bestimmt, also kaum aufführbar. Viele Dialoge sind montierte Originalzitate aus Zeitungen und Reden. So entlarvt Kraus die Phrasen der Kriegspropaganda und die Mitschuld der Presse.",
+    "sample": "Prinzip der Montage (eigene Erklärung): Kraus muss nichts erfinden – er stellt echte Zeitungssätze nebeneinander, bis ihre Unmenschlichkeit von selbst sichtbar wird.",
+    "worked": "Ich soll erklären, warum Kraus die Presse für mitschuldig hielt. Zeitungen verbreiteten begeisterte Kriegsberichte und verharmlosende Phrasen. Für Kraus war die verdorbene Sprache Ausdruck einer verdorbenen Moral: Wer gedankenlos von „Heldentod“ schreibt, macht das Sterben erträglich. Sprachkritik wird so zur Gesellschaftskritik.",
+    "exercises": [
+     "Erklären Sie, warum das Drama als kaum aufführbar gilt.",
+     "Was bedeutet Montage in Kraus’ Werk?",
+     "Untersuchen Sie eine Kriegsphrase auf ihre verharmlosende Wirkung.",
+     "Recherchieren Sie die Zeitschrift „Die Fackel“.",
+     "Diskutieren Sie, ob Sprachkritik auch heute Gesellschaftskritik sein kann."
+    ],
+    "test": [
+     "Welche Zeitschrift gab Karl Kraus heraus?",
+     "In welchem Zeitraum schrieb er „Die letzten Tage der Menschheit“?",
+     "Für welches Theater sei das Stück laut Kraus bestimmt?",
+     "Woraus bestehen viele Dialoge?",
+     "Wem gibt Kraus Mitschuld am Krieg?"
+    ],
+    "steps": [
+     "Ordnen Sie das Werk historisch ein.",
+     "Erkennen Sie montierte Zitate.",
+     "Untersuchen Sie Sprache und Phrasen.",
+     "Deuten Sie die Sprachkritik als Gesellschaftskritik.",
+     "Achtung: Die Satire entsteht oft gerade dadurch, dass Kraus Originalzitate unverändert übernimmt."
+    ],
+    "answers": [
+     "„Die Fackel“.",
+     "Von 1915 bis 1922.",
+     "Für ein „Marstheater“.",
+     "Aus montierten Originalzitaten aus Zeitungen und Reden.",
+     "Der Presse und ihrer Kriegspropaganda."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l08": {
+   "de": {
+    "title": "Das Thema Krieg in der Literatur der Zwischenkriegszeit",
+    "theory": "Nach dem Ersten Weltkrieg verarbeiteten viele Autorinnen und Autoren die Kriegserfahrung. Erich Maria Remarque zeigte in „Im Westen nichts Neues“ (1929) das sinnlose Sterben junger Soldaten aus der Sicht eines Frontsoldaten. Erich Kästner parodierte in „Kennst du das Land, wo die Kanonen blühn?“ (1928) Goethes Mignon-Lied („Kennst du das Land, wo die Zitronen blühn?“) und kritisierte den Militarismus. Kurt Tucholsky warnte in Satiren vor neuem Nationalismus. Viele dieser Bücher wurden 1933 von den Nationalsozialisten verbrannt.",
+    "sample": "Parodie (eigene Erklärung): Kästner übernimmt Form und Anfang eines berühmten Sehnsuchtsgedichts, ersetzt aber die Zitronen durch Kanonen. Der Kontrast zwischen schöner Form und hartem Inhalt macht die Kritik scharf.",
+    "worked": "Ich soll deuten, warum Remarques Titel ironisch ist. „Im Westen nichts Neues“ war eine Formel der Heeresberichte für ruhige Tage. Am Ende stirbt die Hauptfigur an einem solchen Tag. Der Titel zeigt, wie ein einzelner Tod in der Sprache der Bürokratie verschwindet.",
+    "exercises": [
+     "Fassen Sie den Inhalt von „Im Westen nichts Neues“ zusammen.",
+     "Vergleichen Sie Kästners Gedicht mit Goethes Vorlage.",
+     "Erklären Sie den Begriff Parodie.",
+     "Deuten Sie den Titel „Im Westen nichts Neues“.",
+     "Recherchieren Sie die Bücherverbrennungen von 1933."
+    ],
+    "test": [
+     "Wann erschien „Im Westen nichts Neues“?",
+     "Welches Gedicht parodiert Kästner?",
+     "Was ersetzt Kästner im Vergleich zur Vorlage?",
+     "Was bedeutete die Formel „Im Westen nichts Neues“ in den Heeresberichten?",
+     "Was geschah 1933 mit vielen dieser Bücher?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text in die Zwischenkriegszeit ein.",
+     "Bestimmen Sie Perspektive und Haltung zum Krieg.",
+     "Untersuchen Sie Ironie und Parodie.",
+     "Beziehen Sie die politische Entwicklung ein.",
+     "Achtung: Eine Parodie erkennt nur, wer die Vorlage kennt – lesen Sie beide Texte."
+    ],
+    "answers": [
+     "1929.",
+     "Goethes Mignon-Lied „Kennst du das Land, wo die Zitronen blühn?“.",
+     "Die Zitronen durch Kanonen.",
+     "Dass es an der Front ruhig war.",
+     "Sie wurden von den Nationalsozialisten verbrannt."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l09": {
+   "de": {
+    "title": "Warum Krieg? Einstein, Freud und das Nachdenken über Frieden",
+    "theory": "Im Jahr 1932 fragte Albert Einstein im Auftrag des Völkerbunds den Psychoanalytiker Sigmund Freud: „Gibt es einen Weg, die Menschen von dem Verhängnis des Krieges zu befreien?“ Der Briefwechsel erschien 1933 unter dem Titel „Warum Krieg?“. Einstein schlug eine übernationale Instanz vor, die Konflikte schlichtet; Freud verwies auf den Aggressionstrieb, sah aber Hoffnung in Kultur und Gefühlsbindungen zwischen Menschen. Einstein vertrat seine pazifistische Haltung auch in Essays.",
+    "sample": "Positionen in eigenen Worten: Einstein – Frieden braucht Recht und eine Instanz über den Staaten. Freud – Aggression gehört zum Menschen, doch Kultur und Verbundenheit können sie zähmen.",
+    "worked": "Ich soll beurteilen, ob Einsteins Vorschlag heute verwirklicht ist. Die Vereinten Nationen und internationale Gerichte sind solche Instanzen. Sie können Kriege aber nicht immer verhindern, weil mächtige Staaten sich ihren Entscheidungen entziehen. Der Vorschlag ist teilweise umgesetzt, seine Grenzen bleiben sichtbar.",
+    "exercises": [
+     "Fassen Sie Einsteins Frage und Vorschlag zusammen.",
+     "Erklären Sie Freuds Antwort in eigenen Worten.",
+     "Vergleichen Sie die beiden Positionen.",
+     "Prüfen Sie, ob Einsteins Vorschlag heute verwirklicht ist.",
+     "Schreiben Sie eine eigene Antwort auf die Frage „Warum Krieg?“."
+    ],
+    "test": [
+     "Wann fand der Briefwechsel zwischen Einstein und Freud statt?",
+     "In wessen Auftrag schrieb Einstein?",
+     "Was schlug Einstein vor?",
+     "Worauf verwies Freud?",
+     "Worin sah Freud Hoffnung?"
+    ],
+    "steps": [
+     "Klären Sie Anlass und Beteiligte.",
+     "Fassen Sie beide Positionen zusammen.",
+     "Vergleichen Sie Begründungen.",
+     "Beziehen Sie die Gegenwart ein.",
+     "Achtung: Freuds Hinweis auf den Aggressionstrieb ist keine Rechtfertigung von Krieg, sondern eine Erklärung."
+    ],
+    "answers": [
+     "1932.",
+     "Im Auftrag des Völkerbunds.",
+     "Eine übernationale Instanz zur Schlichtung von Konflikten.",
+     "Auf den Aggressionstrieb des Menschen.",
+     "In Kultur und Gefühlsbindungen zwischen Menschen."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l10": {
+   "de": {
+    "title": "Das Thema Krieg in den Medien",
+    "theory": "Kriegsberichterstattung steht vor besonderen Problemen: Kriegsparteien betreiben Propaganda, Journalisten haben oft keinen freien Zugang, Bilder können gestellt, aus dem Zusammenhang gerissen oder digital gefälscht sein (Deepfakes). „Eingebettete“ Journalisten begleiten Truppen und sehen nur einen Ausschnitt. Seriöse Medien kennzeichnen unbestätigte Angaben („laut Angaben der Armee, unabhängig nicht überprüfbar“), zeigen mehrere Perspektiven und wägen ab, welche Bilder sie zeigen.",
+    "sample": "Formulierung (eigenes Beispiel): „Nach Angaben des Verteidigungsministeriums wurden 40 Ziele getroffen; diese Zahl lässt sich derzeit nicht unabhängig überprüfen.“",
+    "worked": "Ein Video zeigt angeblich einen aktuellen Angriff. Ich prüfe: Wann und wo wurde es zuerst hochgeladen? Passen Wetter, Schilder und Sprache? Berichten seriöse Medien darüber? Es stellt sich heraus, dass es aus einem Computerspiel stammt. Ich teile es nicht und melde es.",
+    "exercises": [
+     "Erklären Sie, warum Kriegsberichterstattung besonders schwierig ist.",
+     "Was sind eingebettete Journalisten?",
+     "Formulieren Sie eine unbestätigte Angabe korrekt gekennzeichnet.",
+     "Prüfen Sie ein virales Kriegsvideo nach drei Kriterien.",
+     "Diskutieren Sie, ob Medien grausame Bilder zeigen sollen."
+    ],
+    "test": [
+     "Welche Probleme hat Kriegsberichterstattung?",
+     "Was ist Propaganda?",
+     "Was sind Deepfakes?",
+     "Wie kennzeichnen seriöse Medien unbestätigte Angaben?",
+     "Woher stammte das angebliche Angriffsvideo im Beispiel?"
+    ],
+    "steps": [
+     "Prüfen Sie die Quelle.",
+     "Achten Sie auf Kennzeichnung unbestätigter Angaben.",
+     "Überprüfen Sie Bilder und Videos.",
+     "Vergleichen Sie mehrere Perspektiven.",
+     "Achtung: Im Krieg ist die Wahrheit oft das erste Opfer – seien Sie besonders vorsichtig mit schnellen Meldungen."
+    ],
+    "answers": [
+     "Propaganda, eingeschränkter Zugang, gefälschte oder falsch zugeordnete Bilder.",
+     "Gezielte Beeinflussung der öffentlichen Meinung.",
+     "Digital gefälschte Bilder oder Videos.",
+     "Mit Hinweisen wie „unabhängig nicht überprüfbar“.",
+     "Aus einem Computerspiel."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l11": {
+   "de": {
+    "title": "Strichpunkt, Doppelpunkt, Gedankenstrich und Schrägstrich richtig setzen",
+    "theory": "Der Strichpunkt (Semikolon) trennt stärker als ein Beistrich, aber schwächer als ein Punkt; er verbindet eng zusammengehörende Hauptsätze („Der Krieg war vorbei; der Frieden musste erst wachsen.“). Der Doppelpunkt kündigt an: Aufzählungen, Erklärungen, Zusammenfassungen und direkte Rede. Nach dem Doppelpunkt schreibt man groß, wenn ein vollständiger Satz folgt. Der Gedankenstrich markiert Einschübe oder eine Pause vor etwas Überraschendem. Der Schrägstrich verbindet Alternativen (und/oder, Schüler/-innen).",
+    "sample": "Beispiele (eigene Sätze): „Sie hatte nur einen Wunsch: Frieden.“ „Die Verhandlungen – so hieß es – seien kurz vor dem Abschluss.“ „Bitte bringen Sie Bleistift und/oder Kugelschreiber mit.“",
+    "worked": "Satz: „Ich habe drei Bücher gelesen; Suttner, Remarque und Zweig.“ Hier wird eine Aufzählung angekündigt, kein zweiter Hauptsatz verbunden. Richtig ist der Doppelpunkt: „Ich habe drei Bücher gelesen: Suttner, Remarque und Zweig.“",
+    "exercises": [
+     "Setzen Sie einen Strichpunkt: Die Glocken läuteten die Menschen jubelten.",
+     "Setzen Sie einen Doppelpunkt und entscheiden Sie über Groß- oder Kleinschreibung.",
+     "Bauen Sie einen Einschub mit Gedankenstrichen in einen Satz ein.",
+     "Erklären Sie den Unterschied zwischen Strichpunkt und Beistrich.",
+     "Korrigieren Sie die Satzzeichen in einem eigenen Kommentar."
+    ],
+    "test": [
+     "Wie stark trennt der Strichpunkt?",
+     "Wozu dient der Doppelpunkt?",
+     "Wann schreibt man nach dem Doppelpunkt groß?",
+     "Wozu dient der Gedankenstrich?",
+     "Was war im Beispiel mit den drei Büchern falsch?"
+    ],
+    "steps": [
+     "Prüfen Sie, ob Hauptsätze verbunden oder etwas angekündigt wird.",
+     "Wählen Sie Strichpunkt oder Doppelpunkt.",
+     "Prüfen Sie Groß- oder Kleinschreibung nach dem Doppelpunkt.",
+     "Setzen Sie Gedankenstriche paarweise bei Einschüben.",
+     "Achtung: Gedankenstriche bei Einschüben stehen immer paarweise, wenn der Satz danach weitergeht."
+    ],
+    "answers": [
+     "Stärker als ein Beistrich, schwächer als ein Punkt.",
+     "Er kündigt Aufzählungen, Erklärungen, Zusammenfassungen und direkte Rede an.",
+     "Wenn ein vollständiger Satz folgt.",
+     "Zur Markierung von Einschüben oder einer Pause.",
+     "Statt des Strichpunkts gehört ein Doppelpunkt vor die Aufzählung."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l12": {
+   "de": {
+    "title": "Neue Formen der Epik: Autofiktion am Beispiel Blutbuch",
+    "theory": "Die Gegenwartsliteratur erprobt neue Erzählformen. Autofiktion verbindet Autobiografie und Fiktion: Die Erzählinstanz trägt Züge der realen Autorperson, doch das Erzählte ist literarisch gestaltet. Kim de l’Horizon erhielt 2022 für den Roman „Blutbuch“ den Deutschen Buchpreis. Eine nichtbinäre Erzählfigur erforscht darin Herkunft, Körper und Familiengeschichte; der Text wechselt zwischen Sprachen (auch Berndeutsch und Englisch), Formen und Schreibweisen.",
+    "sample": "Merkmale (eigene Zusammenstellung): Mischung von Lebenserzählung, Essay und Fiktion; Sprachwechsel; offene Form; Reflexion über das eigene Schreiben.",
+    "worked": "Ich soll erklären, warum „Blutbuch“ nicht einfach eine Autobiografie ist. Zwar gibt es Parallelen zur Autorperson, aber der Text gestaltet, erfindet und spielt mit Formen und Sprachen. Es geht nicht um überprüfbare Fakten, sondern um die literarische Suche nach Identität. Deshalb spricht man von Autofiktion.",
+    "exercises": [
+     "Erklären Sie den Begriff Autofiktion.",
+     "Unterscheiden Sie Autobiografie und Autofiktion.",
+     "Recherchieren Sie, welche Werke den Deutschen Buchpreis gewonnen haben.",
+     "Untersuchen Sie einen Auszug aus einem Gegenwartsroman auf neue Erzählformen.",
+     "Schreiben Sie einen kurzen autofiktionalen Text über Ihre Herkunft."
+    ],
+    "test": [
+     "Was ist Autofiktion?",
+     "Wer schrieb „Blutbuch“?",
+     "Welchen Preis erhielt der Roman 2022?",
+     "Welche Sprachen kommen im Roman vor?",
+     "Warum ist „Blutbuch“ keine reine Autobiografie?"
+    ],
+    "steps": [
+     "Klären Sie das Verhältnis von Autorperson und Erzählinstanz.",
+     "Untersuchen Sie Form und Sprachwechsel.",
+     "Fragen Sie nach Themen wie Herkunft und Identität.",
+     "Ordnen Sie den Text in die Gegenwartsliteratur ein.",
+     "Achtung: Auch in autofiktionalen Texten dürfen Sie Erzählinstanz und reale Person nicht einfach gleichsetzen."
+    ],
+    "answers": [
+     "Eine Verbindung von Autobiografie und Fiktion.",
+     "Kim de l’Horizon.",
+     "Den Deutschen Buchpreis.",
+     "Deutsch, Berndeutsch und Englisch.",
+     "Weil der Text gestaltet, erfindet und mit Formen spielt."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l13": {
+   "de": {
+    "title": "Die Intention nichtliterarischer Texte analysieren",
+    "theory": "Nichtliterarische Texte erfüllen eine Hauptfunktion: Information (Nachricht, Bericht, Lexikon), Appell (Werbung, Kommentar, Aufruf), Obligation (Vertrag, Versprechen, Garantie), Kontakt (Glückwunsch, Beileidsschreiben) oder Deklaration (Urkunde, Testament, Ernennung). Die Intention erschließen Sie aus Textsorte, Absender, Adressaten, Sprache (sachlich, wertend, auffordernd) und Kontext. Oft mischen sich Funktionen, etwa wenn ein Bericht über Geld zugleich zum Sparen auffordert.",
+    "sample": "Zuordnung (eigene Beispiele): Kreditvertrag – Obligation; Spendenaufruf – Appell; Wirtschaftsnachricht – Information; Gratulation zur Matura – Kontakt; Maturazeugnis – Deklaration.",
+    "worked": "Ein Bankprospekt informiert über Zinsen und Laufzeiten. Doch die Überschrift „Lassen Sie Ihr Geld für sich arbeiten!“ und Bilder glücklicher Familien zeigen: Hauptfunktion ist der Appell, Informationen dienen der Überzeugung. Ich bestimme die Intention als werbend.",
+    "exercises": [
+     "Ordnen Sie fünf Alltagstexte einer Textfunktion zu.",
+     "Bestimmen Sie Absender, Adressaten und Intention eines Bankprospekts.",
+     "Untersuchen Sie, wie Sprache die Intention verrät.",
+     "Finden Sie einen Text mit gemischten Funktionen.",
+     "Schreiben Sie eine kurze Analyse der Intention eines Werbebriefs."
+    ],
+    "test": [
+     "Welche fünf Textfunktionen unterscheidet man?",
+     "Welche Funktion hat ein Vertrag?",
+     "Welche Funktion hat ein Glückwunschschreiben?",
+     "Woran erkennt man die Intention eines Textes?",
+     "Was war die Hauptfunktion des Bankprospekts?"
+    ],
+    "steps": [
+     "Bestimmen Sie Textsorte, Absender und Adressaten.",
+     "Untersuchen Sie, ob die Sprache sachlich, wertend oder auffordernd ist.",
+     "Beziehen Sie den Kontext ein.",
+     "Bestimmen Sie die Hauptfunktion.",
+     "Achtung: Informierende Teile können einer appellativen Absicht dienen – fragen Sie nach dem Gesamtziel."
+    ],
+    "answers": [
+     "Information, Appell, Obligation, Kontakt, Deklaration.",
+     "Obligation.",
+     "Kontakt.",
+     "An Textsorte, Absender, Adressaten, Sprache und Kontext.",
+     "Der Appell."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l14": {
+   "de": {
+    "title": "Eine Zusammenfassung zu einem Wirtschaftstext planen und verfassen",
+    "theory": "Zur Maturavorbereitung wiederholen Sie die Zusammenfassung an anspruchsvollen Sachtexten, etwa zu Geld, Konsum oder Arbeit. Weil die Zusammenfassung stark von der Textvorlage abhängt, ist die Planung besonders gründlich: Fachbegriffe klären (Inflation, Kaufkraft, Teuerung), Kernaussagen pro Sinnabschnitt notieren, Zusammenhänge (Ursache, Folge, Gegensatz) markieren, Beispiele weglassen, Basissatz formulieren. Beim Schreiben: Präsens, indirekte Rede, eigene Worte, keine Wertung.",
+    "sample": "Kernaussagen-Liste (eigenes Beispiel) zu einem Artikel über Teuerung: Abschnitt 1 – Preise stiegen stark; Abschnitt 2 – Ursache Energiekosten; Abschnitt 3 – Folge: weniger Kaufkraft für Haushalte mit geringem Einkommen; Abschnitt 4 – Forderung nach gezielter Unterstützung.",
+    "worked": "Ich übernehme den Satz „Die Inflation frisst die Ersparnisse auf“ wörtlich. Das ist eine bildhafte Formulierung des Autors. Ich gebe sie in eigenen Worten und indirekt wieder: „Der Autor betont, dass die Teuerung den Wert von Ersparnissen deutlich verringere.“",
+    "exercises": [
+     "Klären Sie fünf Fachbegriffe aus einem Wirtschaftsartikel.",
+     "Notieren Sie für jeden Sinnabschnitt eine Kernaussage.",
+     "Markieren Sie Ursache-Folge-Beziehungen.",
+     "Geben Sie eine bildhafte Formulierung sachlich und indirekt wieder.",
+     "Verfassen Sie eine Zusammenfassung zu einem Artikel über Geld und Werte."
+    ],
+    "test": [
+     "Warum ist die Planung bei der Zusammenfassung besonders gründlich?",
+     "Was gehört zur Planung einer Zusammenfassung eines Wirtschaftstextes?",
+     "Was lässt man bei der Zusammenfassung weg?",
+     "Wie geht man mit bildhaften Formulierungen des Autors um?",
+     "Was bedeutet Kaufkraft?"
+    ],
+    "steps": [
+     "Klären Sie Fachbegriffe.",
+     "Notieren Sie Kernaussagen je Abschnitt.",
+     "Markieren Sie Zusammenhänge.",
+     "Formulieren Sie Basissatz und Hauptteil.",
+     "Achtung: Wörtliche Übernahmen ohne Kennzeichnung sind in der Zusammenfassung ein Fehler."
+    ],
+    "answers": [
+     "Weil sie stark von der Textvorlage abhängt.",
+     "Fachbegriffe klären, Kernaussagen notieren, Zusammenhänge markieren, Basissatz.",
+     "Beispiele und Nebensächliches.",
+     "Man gibt sie sachlich in eigenen Worten wieder.",
+     "Wie viel man sich für sein Geld kaufen kann."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l15": {
+   "de": {
+    "title": "Zusammenfassungen stilistisch verbessern",
+    "theory": "Eine gute Zusammenfassung ist sachlich und abwechslungsreich zugleich. Variieren Sie die Redeeinleitungen (der Autor betont, erläutert, kritisiert, fordert, räumt ein, gibt zu bedenken) und vermeiden Sie ständiges „er sagt“. Verwenden Sie Konnektoren für logische Bezüge (daher, dennoch, zudem). Wechseln Sie zwischen Konjunktiv-Sätzen und Formulierungen wie „Laut dem Autor …“ oder „Dem Artikel zufolge …“. Vermeiden Sie wertende Verben wie „behauptet“, wenn Sie neutral bleiben wollen.",
+    "sample": "Vorher: „Der Autor sagt, dass … Er sagt auch, dass … Dann sagt er, dass …“ Nachher: „Der Autor betont, … Zudem erläutert er, … Abschließend fordert er, …“",
+    "worked": "Ich schreibe: „Der Autor behauptet, Bargeld sei wichtig für die Freiheit.“ Das Verb „behauptet“ deutet Zweifel an und ist damit wertend. In der Zusammenfassung wähle ich das neutrale „vertritt die Ansicht“ oder „ist der Meinung“.",
+    "exercises": [
+     "Sammeln Sie fünfzehn neutrale Redeeinleitungen.",
+     "Überarbeiten Sie einen Absatz mit dreimal „sagt“.",
+     "Ersetzen Sie wertende Redeeinleitungen durch neutrale.",
+     "Verbinden Sie drei Kernaussagen mit passenden Konnektoren.",
+     "Überarbeiten Sie eine eigene Zusammenfassung stilistisch."
+    ],
+    "test": [
+     "Warum sollte man Redeeinleitungen variieren?",
+     "Nennen Sie drei neutrale Redeeinleitungen.",
+     "Warum ist „behauptet“ problematisch?",
+     "Welche Alternativen zum Konjunktiv-Satz gibt es?",
+     "Wozu dienen Konnektoren in der Zusammenfassung?"
+    ],
+    "steps": [
+     "Markieren Sie alle Redeeinleitungen.",
+     "Ersetzen Sie Wiederholungen durch passende Verben.",
+     "Prüfen Sie, ob die Verben neutral sind.",
+     "Ergänzen Sie Konnektoren für logische Bezüge.",
+     "Achtung: Jede Redeeinleitung muss zur tatsächlichen Sprechhandlung des Autors passen – „fordert“ nur bei einer Forderung."
+    ],
+    "answers": [
+     "Damit der Text abwechslungsreich und genau wirkt.",
+     "betont, erläutert, vertritt die Ansicht.",
+     "Weil es Zweifel andeutet und damit wertet.",
+     "„Laut dem Autor …“ oder „Dem Artikel zufolge …“.",
+     "Sie machen logische Bezüge deutlich."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l16": {
+   "de": {
+    "title": "Exilliteratur: Stefan Zweig und Die Welt von Gestern",
+    "theory": "Nach 1933 und besonders nach dem „Anschluss“ Österreichs 1938 flohen viele Autorinnen und Autoren vor dem Nationalsozialismus ins Exil. Exilliteratur handelt von Heimatverlust, Sprachverlust, Erinnerung und Widerstand. Der Wiener Stefan Zweig (1881–1942) emigrierte 1934 nach England und später nach Brasilien. Seine Erinnerungen „Die Welt von Gestern“ beschreiben das untergegangene Europa vor 1914; sie erschienen 1942 nach seinem Freitod in Petrópolis. Im selben Jahr erschien die „Schachnovelle“.",
+    "sample": "Motive der Exilliteratur (eigene Zusammenstellung): verlorene Heimat, fremde Sprache, Rückblick auf eine untergegangene Welt, Schuld des Überlebens, Warnung vor Diktatur.",
+    "worked": "Ich soll erklären, warum „Die Welt von Gestern“ nostalgisch und zugleich politisch ist. Zweig schildert das Wien der Jahrhundertwende als Welt der Sicherheit und Kultur. Indem er ihren Untergang zeigt, warnt er vor Nationalismus und Hass. Die Erinnerung wird zum Vermächtnis eines Europäers.",
+    "exercises": [
+     "Erklären Sie den Begriff Exilliteratur.",
+     "Nennen Sie vier Motive der Exilliteratur.",
+     "Fassen Sie den Inhalt der „Schachnovelle“ zusammen.",
+     "Warum nennt Zweig seine Erinnerungen „Die Welt von Gestern“?",
+     "Recherchieren Sie eine weitere österreichische Exilautorin oder einen Exilautor."
+    ],
+    "test": [
+     "Wann flohen viele österreichische Autoren ins Exil?",
+     "Wohin emigrierte Stefan Zweig zuerst?",
+     "Was beschreibt „Die Welt von Gestern“?",
+     "Wann erschien das Werk?",
+     "Welche Novelle erschien im selben Jahr?"
+    ],
+    "steps": [
+     "Klären Sie die historische Situation.",
+     "Bestimmen Sie Motive wie Heimatverlust.",
+     "Untersuchen Sie Erinnerung und Gegenwart im Text.",
+     "Deuten Sie die Botschaft.",
+     "Achtung: Exilliteratur ist keine einheitliche Stilrichtung, sondern durch die Lebenssituation der Autoren verbunden."
+    ],
+    "answers": [
+     "Nach 1933 und besonders nach dem „Anschluss“ 1938.",
+     "Nach England.",
+     "Das untergegangene Europa vor 1914.",
+     "1942.",
+     "Die „Schachnovelle“."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l17": {
+   "de": {
+    "title": "Österreichische Literatur nach 1945: Bachmann, Celan, Aichinger",
+    "theory": "Nach 1945 suchten Autorinnen und Autoren eine neue Sprache für das Unsagbare. Paul Celan, Überlebender aus der Bukowina, der kurz in Wien lebte, schrieb mit der „Todesfuge“ („Schwarze Milch der Frühe“) ein berühmtes Gedicht über die Shoah. Ilse Aichinger erzählte in der „Spiegelgeschichte“ ein Leben rückwärts, vom Begräbnis bis zur Geburt. Ingeborg Bachmann wurde mit dem Gedichtband „Die gestundete Zeit“ (1953) bekannt; sie und Aichinger erhielten den Preis der Gruppe 47.",
+    "sample": "Paradoxe Metapher (eigene Erklärung): „schwarze Milch“ verbindet Nahrung und Leben (Milch) mit Tod und Trauer (schwarz) – das Lebensspendende wird zum Gift.",
+    "worked": "Ich soll deuten, warum Aichinger ihre „Spiegelgeschichte“ rückwärts erzählt. Die umgekehrte Chronologie zeigt das Leben einer jungen Frau aus der Perspektive des Todes. Jeder Schritt zurück wird bedeutungsvoll, weil das Ende bekannt ist. Die Form spiegelt den Titel und verändert den Blick auf das Leben.",
+    "exercises": [
+     "Untersuchen Sie die paradoxe Metapher „schwarze Milch“.",
+     "Erklären Sie die Erzählweise der „Spiegelgeschichte“.",
+     "Recherchieren Sie die Gruppe 47.",
+     "Deuten Sie den Titel „Die gestundete Zeit“.",
+     "Vergleichen Sie die Sprache eines Nachkriegsgedichts mit einem Gedicht der Romantik."
+    ],
+    "test": [
+     "Worüber schrieb Paul Celan die „Todesfuge“?",
+     "Wie wird die „Spiegelgeschichte“ erzählt?",
+     "Mit welchem Gedichtband wurde Bachmann bekannt?",
+     "Welchen Preis erhielten Bachmann und Aichinger?",
+     "Was ist eine paradoxe Metapher?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text in die Nachkriegszeit ein.",
+     "Untersuchen Sie Sprache und Bilder.",
+     "Achten Sie auf Form und Erzählweise.",
+     "Beziehen Sie die Erfahrung von Krieg und Shoah ein.",
+     "Achtung: Nachkriegsliteratur spricht oft indirekt – deuten Sie Bilder und Leerstellen sorgfältig."
+    ],
+    "answers": [
+     "Über die Shoah.",
+     "Rückwärts, vom Begräbnis bis zur Geburt.",
+     "„Die gestundete Zeit“.",
+     "Den Preis der Gruppe 47.",
+     "Eine Metapher, die Widersprüchliches verbindet."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l18": {
+   "de": {
+    "title": "Die Wiener Gruppe und Ernst Jandl: Sprache als Material",
+    "theory": "In den 1950er-Jahren experimentierte die Wiener Gruppe (H. C. Artmann, Gerhard Rühm, Friedrich Achleitner, Konrad Bayer, Oswald Wiener) mit Sprache als Material: Dialektgedichte, Montagen, Lautgedichte und Aktionen sollten festgefahrene Denk- und Sprachmuster aufbrechen. Ernst Jandl verband in seinen Gedichten Witz und Ernst; in „lichtung“ (1966) vertauscht er l und r („manche meinen / lechts und rinks / kann man nicht / velwechsern“) und zeigt so, wie leicht politische Richtungen verwechselt werden.",
+    "sample": "Experiment (eigenes Beispiel): Das Wort „Grenze“ wird so lange wiederholt und zerlegt (Gren-ze, renze, enze …), bis es fremd klingt – die Sprache selbst wird zum Thema.",
+    "worked": "Ich soll erklären, warum „lichtung“ mehr als ein Sprachspiel ist. Die Vertauschung von l und r wirkt zunächst komisch. Inhaltlich geht es aber um „links“ und „rechts“ – und um die Behauptung, man könne sie nicht verwechseln. Das Gedicht widerlegt sich selbst und regt zum Nachdenken über politische Begriffe an.",
+    "exercises": [
+     "Nennen Sie drei Mitglieder der Wiener Gruppe.",
+     "Erklären Sie, was „Sprache als Material“ bedeutet.",
+     "Deuten Sie Jandls „lichtung“.",
+     "Schreiben Sie ein eigenes Lautgedicht.",
+     "Vergleichen Sie experimentelle Lyrik mit Slam Poetry."
+    ],
+    "test": [
+     "In welchem Jahrzehnt war die Wiener Gruppe aktiv?",
+     "Was wollte die Wiener Gruppe aufbrechen?",
+     "Welche Laute vertauscht Jandl in „lichtung“?",
+     "Welche Begriffe stecken hinter „lechts und rinks“?",
+     "Wann erschien „lichtung“?"
+    ],
+    "steps": [
+     "Lesen Sie das experimentelle Gedicht laut vor.",
+     "Beschreiben Sie das sprachliche Experiment.",
+     "Fragen Sie nach der Bedeutung hinter dem Spiel.",
+     "Ordnen Sie den Text in die Nachkriegsavantgarde ein.",
+     "Achtung: Experimentelle Gedichte sind nicht sinnlos – das Spiel mit Sprache trägt die Aussage."
+    ],
+    "answers": [
+     "In den 1950er-Jahren.",
+     "Festgefahrene Denk- und Sprachmuster.",
+     "l und r.",
+     "Links und rechts.",
+     "1966."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l19": {
+   "de": {
+    "title": "Österreichische Literatur der 1960er bis 1980er Jahre",
+    "theory": "Ab den 1960er-Jahren setzten sich österreichische Autorinnen und Autoren kritisch mit Heimat, Vergangenheit und Gesellschaft auseinander. Peter Handke provozierte 1966 mit dem Stück „Publikumsbeschimpfung“; er erhielt 2019 den Literaturnobelpreis. Thomas Bernhard rechnete in Romanen und Stücken mit Österreich ab; „Heldenplatz“ löste 1988 einen Skandal aus. Elfriede Jelinek („Die Klavierspielerin“, 1983) analysiert Macht und Gewalt in der Sprache; sie erhielt 2004 den Nobelpreis. Die Anti-Heimatliteratur (z. B. Franz Innerhofer, „Schöne Tage“, 1974) zeigt das Landleben als hart und gewaltvoll.",
+    "sample": "Gegenüberstellung (eigene Zusammenfassung): Heimatroman – idyllisches Dorf, heile Familie, Tradition; Anti-Heimatroman – Ausbeutung, Gewalt, Enge, Schweigen über die Vergangenheit.",
+    "worked": "Ich soll erklären, warum „Heldenplatz“ 1988 so viel Aufsehen erregte. Das Stück spielt fünfzig Jahre nach dem „Anschluss“ und lässt Figuren sagen, der Antisemitismus sei in Österreich nicht verschwunden. 1988 war zugleich das Gedenkjahr. Die Kritik traf einen wunden Punkt der Vergangenheitsbewältigung.",
+    "exercises": [
+     "Nennen Sie die beiden österreichischen Literaturnobelpreisträger der jüngeren Vergangenheit und das Jahr der Auszeichnung.",
+     "Erklären Sie den Begriff Anti-Heimatliteratur.",
+     "Recherchieren Sie den Skandal um „Heldenplatz“.",
+     "Was ist an der „Publikumsbeschimpfung“ ungewöhnlich?",
+     "Vergleichen Sie einen Heimat- und einen Anti-Heimattext."
+    ],
+    "test": [
+     "Wann wurde die „Publikumsbeschimpfung“ uraufgeführt?",
+     "Welches Stück von Thomas Bernhard löste 1988 einen Skandal aus?",
+     "Wann erhielt Elfriede Jelinek den Nobelpreis?",
+     "Wer schrieb „Schöne Tage“?",
+     "Wie zeigt die Anti-Heimatliteratur das Landleben?"
+    ],
+    "steps": [
+     "Ordnen Sie den Text in die österreichische Nachkriegsgeschichte ein.",
+     "Untersuchen Sie die Kritik an Gesellschaft und Vergangenheit.",
+     "Achten Sie auf Sprache und Provokation.",
+     "Beziehen Sie die öffentliche Reaktion ein.",
+     "Achtung: Provokation ist bei diesen Autoren ein bewusstes Mittel der Kritik, kein Selbstzweck."
+    ],
+    "answers": [
+     "1966.",
+     "„Heldenplatz“.",
+     "2004.",
+     "Franz Innerhofer.",
+     "Als hart und gewaltvoll."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l20": {
+   "de": {
+    "title": "Mit modernen Medien verantwortungsvoll umgehen",
+    "theory": "Verantwortungsvolle Mediennutzung umfasst: Datenschutz (sparsame Weitergabe persönlicher Daten, sichere Passwörter), Urheberrecht (Bilder, Musik und Texte nur mit Erlaubnis oder Lizenz nutzen, Quellen angeben), Persönlichkeitsrechte (keine Fotos anderer ohne Zustimmung veröffentlichen), respektvolle Kommunikation statt Cybermobbing und einen transparenten Umgang mit KI-Werkzeugen: KI-generierte Texte und Bilder prüfen, kennzeichnen und nicht als eigene Leistung ausgeben.",
+    "sample": "Regel für die vorwissenschaftliche Arbeit (eigenes Beispiel): „Wenn ich ein KI-Werkzeug zur Ideenfindung nutze, gebe ich das an und überprüfe alle Fakten in seriösen Quellen.“",
+    "worked": "Eine Mitschülerin postet ein Partyfoto, auf dem ich peinlich wirke, ohne mich zu fragen. Ich spreche sie zuerst direkt an und bitte, das Foto zu löschen. Ich weiß: Das Recht am eigenen Bild schützt mich; wenn sie nicht reagiert, kann ich den Beitrag bei der Plattform melden.",
+    "exercises": [
+     "Erstellen Sie fünf Regeln für sichere Passwörter.",
+     "Prüfen Sie, unter welcher Lizenz ein Bild aus dem Internet steht.",
+     "Erklären Sie das Recht am eigenen Bild.",
+     "Formulieren Sie Regeln für den Einsatz von KI in Schularbeiten und Projekten.",
+     "Entwickeln Sie einen Leitfaden gegen Cybermobbing für Ihre Klasse."
+    ],
+    "test": [
+     "Was gehört zu verantwortungsvoller Mediennutzung?",
+     "Was schützt das Urheberrecht?",
+     "Was ist das Recht am eigenen Bild?",
+     "Wie geht man transparent mit KI-Werkzeugen um?",
+     "Was tun Sie, wenn jemand ein Foto von Ihnen ohne Erlaubnis postet?"
+    ],
+    "steps": [
+     "Schützen Sie Ihre Daten.",
+     "Beachten Sie Urheber- und Persönlichkeitsrechte.",
+     "Kommunizieren Sie respektvoll.",
+     "Kennzeichnen und prüfen Sie KI-Inhalte.",
+     "Achtung: Was einmal im Netz ist, lässt sich kaum vollständig löschen."
+    ],
+    "answers": [
+     "Datenschutz, Urheberrecht, Persönlichkeitsrechte, respektvolle Kommunikation, transparenter KI-Einsatz.",
+     "Werke wie Bilder, Musik und Texte ihrer Urheber.",
+     "Das Recht, über die Veröffentlichung von Fotos der eigenen Person mitzubestimmen.",
+     "KI-Inhalte prüfen, kennzeichnen und nicht als eigene Leistung ausgeben.",
+     "Die Person ansprechen und um Löschung bitten, sonst melden."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l21": {
+   "de": {
+    "title": "Politisch korrekte und diskriminierungsfreie Sprache",
+    "theory": "Diskriminierungsfreie Sprache vermeidet Ausdrücke, die Menschen wegen Herkunft, Geschlecht, Behinderung, Religion oder sexueller Orientierung abwerten. Statt Fremdbezeichnungen verwendet man Selbstbezeichnungen der Gruppen; man stellt den Menschen vor das Merkmal („Menschen mit Behinderung“). Kritiker sprechen von „Sprachpolizei“ und warnen vor Einschränkungen; Befürworter betonen, dass Sprache Wirklichkeit prägt. Die „Euphemismus-Tretmühle“ beschreibt, dass auch neue Begriffe mit der Zeit abwertend werden können, wenn sich Haltungen nicht ändern.",
+    "sample": "Formulierung (eigenes Beispiel): statt „der Behinderte“ – „ein Mensch mit Behinderung“; statt einer abwertenden Fremdbezeichnung – die Selbstbezeichnung der Gruppe.",
+    "worked": "In einer Diskussion sagt jemand: „Man darf ja gar nichts mehr sagen!“ Ich antworte sachlich: Man darf fast alles sagen, muss aber mit Widerspruch rechnen, wenn Worte andere verletzen. Es geht nicht um Verbote, sondern um Respekt und Verantwortung für Wirkungen.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Fremd- und Selbstbezeichnung.",
+     "Formulieren Sie drei Sätze diskriminierungsfrei um.",
+     "Sammeln Sie Argumente für und gegen „politisch korrekte“ Sprache.",
+     "Erklären Sie die Euphemismus-Tretmühle an einem Beispiel.",
+     "Schreiben Sie eine Stellungnahme zu „Man darf ja nichts mehr sagen“."
+    ],
+    "test": [
+     "Was vermeidet diskriminierungsfreie Sprache?",
+     "Was ist eine Selbstbezeichnung?",
+     "Was bedeutet „den Menschen vor das Merkmal stellen“?",
+     "Was ist die Euphemismus-Tretmühle?",
+     "Welches Argument bringen Befürworter vor?"
+    ],
+    "steps": [
+     "Prüfen Sie, wie ein Ausdruck auf Betroffene wirkt.",
+     "Bevorzugen Sie Selbstbezeichnungen.",
+     "Formulieren Sie respektvoll und genau.",
+     "Wägen Sie Argumente der Debatte ab.",
+     "Achtung: Neue Wörter allein ändern keine Haltungen – Sprache und Handeln gehören zusammen."
+    ],
+    "answers": [
+     "Abwertende Ausdrücke wegen Herkunft, Geschlecht, Behinderung, Religion oder Orientierung.",
+     "Die Bezeichnung, die eine Gruppe für sich selbst wählt.",
+     "Zuerst die Person nennen, dann das Merkmal, z. B. Menschen mit Behinderung.",
+     "Dass auch neue Begriffe mit der Zeit abwertend werden können.",
+     "Dass Sprache Wirklichkeit prägt."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l22": {
+   "de": {
+    "title": "Was menschliche Sprache auszeichnet",
+    "theory": "Menschliche Sprache unterscheidet sich von Tierkommunikation durch Merkmale, die der Linguist Charles F. Hockett beschrieb: Arbitrarität (das Zeichen ist willkürlich mit der Bedeutung verbunden – „Baum“ sieht nicht aus wie ein Baum), Produktivität (aus wenigen Elementen unendlich viele neue Sätze), Displacement (man kann über Abwesendes, Vergangenes und Erfundenes sprechen), doppelte Gliederung (bedeutungslose Laute bilden bedeutungstragende Wörter) und kulturelle Weitergabe (Sprache wird gelernt).",
+    "sample": "Displacement (eigenes Beispiel): „Morgen fahren wir vielleicht zu einem See, den keiner von uns je gesehen hat.“ – über Zukunft, Möglichkeit und Unbekanntes zu sprechen, kann keine Bienensprache.",
+    "worked": "Ich soll prüfen, ob der Tanz der Honigbienen eine Sprache im menschlichen Sinn ist. Bienen teilen Richtung und Entfernung von Futter mit – das ist ein Stück Displacement. Sie können aber keine neuen Themen erfinden und nicht über Vergangenes oder Erfundenes sprechen. Es fehlt die Produktivität; daher ist es Kommunikation, aber keine Sprache im menschlichen Sinn.",
+    "exercises": [
+     "Erklären Sie Arbitrarität an drei Wörtern verschiedener Sprachen.",
+     "Bilden Sie einen Satz, den vermutlich noch niemand gesagt hat (Produktivität).",
+     "Was bedeutet doppelte Gliederung?",
+     "Vergleichen Sie Tierkommunikation und menschliche Sprache in einer Tabelle.",
+     "Diskutieren Sie, ob Sprachassistenten Sprache „haben“."
+    ],
+    "test": [
+     "Wer beschrieb die Merkmale menschlicher Sprache?",
+     "Was bedeutet Arbitrarität?",
+     "Was ist Produktivität?",
+     "Was bedeutet Displacement?",
+     "Warum ist der Bienentanz keine Sprache im menschlichen Sinn?"
+    ],
+    "steps": [
+     "Nennen Sie das Merkmal.",
+     "Erklären Sie es mit einem eigenen Beispiel.",
+     "Prüfen Sie, ob Tierkommunikation es erfüllt.",
+     "Ziehen Sie eine Schlussfolgerung.",
+     "Achtung: Lautmalerische Wörter wie „Kuckuck“ sind Ausnahmen von der Arbitrarität, nicht die Regel."
+    ],
+    "answers": [
+     "Charles F. Hockett.",
+     "Das Zeichen ist willkürlich mit der Bedeutung verbunden.",
+     "Aus wenigen Elementen unendlich viele neue Sätze bilden.",
+     "Über Abwesendes, Vergangenes und Erfundenes sprechen können.",
+     "Weil ihm Produktivität fehlt."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l23": {
+   "de": {
+    "title": "Sprache und Denken: die Sapir-Whorf-Hypothese",
+    "theory": "Die Sapir-Whorf-Hypothese (nach Edward Sapir und Benjamin Lee Whorf) fragt, ob Sprache das Denken beeinflusst. Die starke Version (sprachlicher Determinismus) behauptet, Sprache bestimme das Denken – sie gilt heute als widerlegt. Die schwache Version (sprachliche Relativität) besagt, Sprache lenke Wahrnehmung und Aufmerksamkeit; dafür gibt es Belege, etwa bei Farbwörtern oder Raumangaben. In der Genderdebatte wird gefragt, ob das generische Maskulinum Frauen gedanklich unsichtbar macht.",
+    "sample": "Beispiel (eigene Erklärung): Manche Sprachen beschreiben Richtungen nur mit Himmelsrichtungen („die Tasse steht nördlich vom Teller“). Sprecher solcher Sprachen orientieren sich im Alltag oft sicherer – Sprache lenkt Aufmerksamkeit.",
+    "worked": "Ich soll eine These prüfen: „Wer kein Wort für etwas hat, kann es nicht denken.“ Das entspricht der starken Version. Dagegen spricht: Wir können neue Dinge erfassen und umschreiben, bevor es ein Wort gibt. Die These ist zu stark; plausibel ist, dass Sprache das Denken beeinflusst, aber nicht festlegt.",
+    "exercises": [
+     "Unterscheiden Sie starke und schwache Version der Hypothese.",
+     "Nennen Sie ein Beispiel für sprachliche Relativität.",
+     "Prüfen Sie die These „Ohne Wort kein Gedanke“.",
+     "Erklären Sie den Bezug zur Genderdebatte.",
+     "Recherchieren Sie ein Experiment zur Wirkung des generischen Maskulinums."
+    ],
+    "test": [
+     "Nach wem ist die Hypothese benannt?",
+     "Was behauptet die starke Version?",
+     "Was besagt die schwache Version?",
+     "Welche Version gilt als widerlegt?",
+     "Welche Frage stellt die Genderdebatte im Zusammenhang mit der Hypothese?"
+    ],
+    "steps": [
+     "Formulieren Sie die These genau.",
+     "Ordnen Sie sie der starken oder schwachen Version zu.",
+     "Suchen Sie Belege und Gegenbeispiele.",
+     "Ziehen Sie ein abgewogenes Fazit.",
+     "Achtung: „Beeinflussen“ und „bestimmen“ sind nicht dasselbe – genau das unterscheidet die beiden Versionen."
+    ],
+    "answers": [
+     "Nach Edward Sapir und Benjamin Lee Whorf.",
+     "Sprache bestimme das Denken.",
+     "Sprache lenke Wahrnehmung und Aufmerksamkeit.",
+     "Die starke Version.",
+     "Ob das generische Maskulinum Frauen gedanklich unsichtbar macht."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l24": {
+   "de": {
+    "title": "Eine Erörterung mit Operatoren der drei Anforderungsbereiche schreiben",
+    "theory": "Maturaaufgaben enthalten Operatoren aus drei Anforderungsbereichen: Reproduktion (wiedergeben, zusammenfassen, beschreiben), Reorganisation und Transfer (erklären, erläutern, vergleichen, analysieren) und Reflexion und Problemlösung (bewerten, beurteilen, Stellung nehmen, diskutieren). Eine Erörterung bearbeitet meist alle drei Bereiche. Planen Sie für jeden Operator einen Abschnitt und achten Sie darauf, dass die Anforderung steigt: von der Wiedergabe über die Erklärung zur begründeten Bewertung.",
+    "sample": "Arbeitsaufträge (eigenes Beispiel) zum Thema Gleichstellung: Geben Sie die Ergebnisse der Studie wieder (Reproduktion). Erläutern Sie Ursachen ungleicher Bezahlung (Transfer). Beurteilen Sie Maßnahmen zur Lohntransparenz (Reflexion).",
+    "worked": "Ich bearbeite „Erläutern Sie Ursachen“ nur mit einer Aufzählung: „Teilzeit, Branchen, Karenz.“ Das ist Reproduktion, nicht Erläuterung. Ich ergänze Zusammenhänge: „Weil Frauen häufiger Betreuungsarbeit übernehmen, arbeiten sie öfter in Teilzeit, was Aufstiegschancen und Einkommen verringert.“",
+    "exercises": [
+     "Ordnen Sie zehn Operatoren den drei Anforderungsbereichen zu.",
+     "Formulieren Sie zu einem Thema je einen Auftrag pro Bereich.",
+     "Überarbeiten Sie eine Aufzählung zu einer Erläuterung.",
+     "Planen Sie eine Erörterung mit einem Abschnitt pro Operator.",
+     "Verfassen Sie eine Erörterung zum Thema Gleichstellung im Beruf."
+    ],
+    "test": [
+     "Welche drei Anforderungsbereiche gibt es?",
+     "Zu welchem Bereich gehört „erläutern“?",
+     "Zu welchem Bereich gehört „beurteilen“?",
+     "Warum war die Aufzählung keine Erläuterung?",
+     "Wie sollte die Anforderung in einer Erörterung verlaufen?"
+    ],
+    "steps": [
+     "Unterstreichen Sie alle Operatoren.",
+     "Ordnen Sie sie den Anforderungsbereichen zu.",
+     "Planen Sie für jeden einen Abschnitt.",
+     "Steigern Sie von Wiedergabe zu Bewertung.",
+     "Achtung: Wer einen Reflexionsauftrag nur beschreibend bearbeitet, erfüllt die Aufgabe nicht."
+    ],
+    "answers": [
+     "Reproduktion, Reorganisation/Transfer, Reflexion/Problemlösung.",
+     "Zu Reorganisation und Transfer.",
+     "Zu Reflexion und Problemlösung.",
+     "Weil die Zusammenhänge und Begründungen fehlten.",
+     "Von der Wiedergabe über die Erklärung zur Bewertung."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l25": {
+   "de": {
+    "title": "Erörterungen stilistisch perfektionieren",
+    "theory": "Für die Matura lohnt sich der Feinschliff: abwechslungsreiche Satzanfänge, präzise Verben statt „machen“ und „geben“, Konnektoren für logische Bezüge, ein angemessenes Register ohne Umgangssprache, Vermeidung von Floskeln („In der heutigen Zeit …“) und Pauschalurteilen („alle“, „niemand“). Argumente gewinnen durch Konkretisierung (Beispiel, Zahl, Erfahrung) und durch vorsichtige Formulierungen, wo Sicherheit fehlt („Es ist anzunehmen, dass …“).",
+    "sample": "Vorher: „In der heutigen Zeit ist Gleichberechtigung sehr wichtig und alle wollen sie.“ Nachher: „Gleichberechtigung gilt in Österreich als Verfassungsgrundsatz, ihre Umsetzung im Berufsleben bleibt jedoch umstritten.“",
+    "worked": "Mein Einleitungssatz lautet: „Seit Anbeginn der Menschheit gibt es Ungerechtigkeit.“ Das ist eine Floskel ohne Bezug zum Thema. Ich ersetze sie durch einen konkreten Einstieg: „Laut dem vorliegenden Artikel verdienen Frauen in Österreich weiterhin deutlich weniger als Männer.“",
+    "exercises": [
+     "Ersetzen Sie fünf Floskeln durch konkrete Formulierungen.",
+     "Ersetzen Sie „machen“ und „geben“ durch präzise Verben.",
+     "Formulieren Sie eine Pauschalaussage vorsichtig um.",
+     "Konkretisieren Sie ein Argument mit Beispiel und Zahl.",
+     "Überarbeiten Sie eine eigene Erörterung stilistisch."
+    ],
+    "test": [
+     "Was gehört zum stilistischen Feinschliff einer Erörterung?",
+     "Warum sind Floskeln problematisch?",
+     "Wie vermeidet man Pauschalurteile?",
+     "Wodurch gewinnen Argumente an Überzeugungskraft?",
+     "Was war an „Seit Anbeginn der Menschheit …“ falsch?"
+    ],
+    "steps": [
+     "Lesen Sie Ihren Text mit Blick auf Stil.",
+     "Streichen Sie Floskeln und Pauschalurteile.",
+     "Präzisieren Sie Verben und Wortwahl.",
+     "Konkretisieren Sie Argumente.",
+     "Achtung: Stilistische Eleganz darf nie die Klarheit der Argumentation verdecken."
+    ],
+    "answers": [
+     "Abwechslungsreiche Satzanfänge, präzise Verben, Konnektoren, passendes Register, keine Floskeln.",
+     "Weil sie inhaltsleer sind und keinen Bezug zum Thema haben.",
+     "Durch vorsichtige, differenzierte Formulierungen.",
+     "Durch Konkretisierung mit Beispiel, Zahl oder Erfahrung.",
+     "Es war eine Floskel ohne Bezug zum Thema."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l26": {
+   "de": {
+    "title": "Die sogenannte „Frauenliteratur“ kritisch betrachten",
+    "theory": "Der Begriff „Frauenliteratur“ ist mehrdeutig: Er kann Literatur von Frauen, für Frauen oder über Frauen meinen und wird oft abwertend oder als Marketingetikett verwendet (pastellfarbene Cover, Liebesgeschichten). Historisch publizierten Autorinnen oft unter Pseudonym, um ernst genommen zu werden, und sind im Kanon unterrepräsentiert. Werke wie Marlen Haushofers Roman „Die Wand“ (1963), in dem eine Frau allein hinter einer unsichtbaren Wand überlebt, zeigen, dass solche Etiketten literarischer Vielfalt nicht gerecht werden.",
+    "sample": "Leitfragen (eigene Zusammenstellung): Wer verwendet den Begriff? Würde man „Männerliteratur“ ebenso sagen? Wie beeinflusst die Covergestaltung, wer ein Buch kauft?",
+    "worked": "Ich soll beurteilen, ob „Die Wand“ Frauenliteratur ist. Die Autorin ist eine Frau, die Hauptfigur ebenfalls. Doch das Thema – Überleben, Einsamkeit, Verhältnis zur Natur – betrifft alle Menschen. Das Etikett würde das Werk unnötig einengen; ich spreche lieber von einem Roman einer österreichischen Autorin.",
+    "exercises": [
+     "Erklären Sie die Mehrdeutigkeit des Begriffs „Frauenliteratur“.",
+     "Untersuchen Sie Buchcover auf geschlechtsspezifische Gestaltung.",
+     "Recherchieren Sie eine Autorin, die unter männlichem Pseudonym schrieb.",
+     "Fassen Sie den Inhalt von Haushofers „Die Wand“ zusammen.",
+     "Diskutieren Sie, ob der Literaturkanon geschlechtergerecht ist."
+    ],
+    "test": [
+     "Was kann „Frauenliteratur“ bedeuten?",
+     "Warum publizierten Autorinnen früher oft unter Pseudonym?",
+     "Wann erschien „Die Wand“?",
+     "Wovon handelt „Die Wand“?",
+     "Warum engt das Etikett den Roman ein?"
+    ],
+    "steps": [
+     "Klären Sie, wie der Begriff verwendet wird.",
+     "Fragen Sie nach Wertungen und Marketing.",
+     "Untersuchen Sie Werk und Thema unabhängig vom Etikett.",
+     "Beziehen Sie den Kanon ein.",
+     "Achtung: Das Geschlecht der Autorin sagt nichts über Thema oder Qualität eines Werkes aus."
+    ],
+    "answers": [
+     "Literatur von, für oder über Frauen.",
+     "Um ernst genommen zu werden.",
+     "1963.",
+     "Von einer Frau, die allein hinter einer unsichtbaren Wand überlebt.",
+     "Weil das Thema alle Menschen betrifft."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l27": {
+   "de": {
+    "title": "Stereotype erkennen und hinterfragen",
+    "theory": "Stereotype sind vereinfachte, verallgemeinernde Vorstellungen über Gruppen („Mädchen können nicht rechnen“, „Österreicher sind gemütlich“). Sie helfen dem Gehirn, die Welt zu ordnen, verzerren aber die Wahrnehmung. Ein Vorurteil kommt hinzu, wenn das Stereotyp mit einer Bewertung verbunden und gegen Erfahrung verteidigt wird; Diskriminierung, wenn danach gehandelt wird. Die Stereotypbedrohung beschreibt, dass Menschen schlechter abschneiden, wenn sie befürchten, ein negatives Stereotyp zu bestätigen.",
+    "sample": "Stufen (eigene Erklärung): Stereotyp – „Burschen interessieren sich nicht für Literatur.“ Vorurteil – „Deshalb sind Burschen im Deutschunterricht weniger wert.“ Diskriminierung – Burschen werden für den Literaturkreis gar nicht gefragt.",
+    "worked": "Ich lese eine Schlagzeile: „Typisch Frau: Sie fährt in die Garage.“ Ich erkenne: Ein Einzelfall wird einer ganzen Gruppe zugeschrieben. Ich prüfe Daten: Unfallstatistiken zeigen kein solches Muster. Die Schlagzeile bedient ein Stereotyp und verstärkt es.",
+    "exercises": [
+     "Erklären Sie den Unterschied zwischen Stereotyp, Vorurteil und Diskriminierung.",
+     "Sammeln Sie Stereotype über Jugendliche und prüfen Sie sie.",
+     "Untersuchen Sie Werbung auf Geschlechterstereotype.",
+     "Erklären Sie die Stereotypbedrohung.",
+     "Formulieren Sie eine stereotype Schlagzeile neutral um."
+    ],
+    "test": [
+     "Was ist ein Stereotyp?",
+     "Welche Funktion haben Stereotype?",
+     "Wann wird aus einem Stereotyp ein Vorurteil?",
+     "Was ist Diskriminierung?",
+     "Was beschreibt die Stereotypbedrohung?"
+    ],
+    "steps": [
+     "Erkennen Sie die Verallgemeinerung.",
+     "Prüfen Sie, ob eine Bewertung hinzukommt.",
+     "Suchen Sie Daten und Gegenbeispiele.",
+     "Formulieren Sie differenziert um.",
+     "Achtung: Auch „positive“ Stereotype engen Menschen ein."
+    ],
+    "answers": [
+     "Eine vereinfachte, verallgemeinernde Vorstellung über eine Gruppe.",
+     "Sie helfen, die Welt zu ordnen.",
+     "Wenn es mit einer Bewertung verbunden und gegen Erfahrung verteidigt wird.",
+     "Benachteiligendes Handeln aufgrund von Stereotypen oder Vorurteilen.",
+     "Schlechtere Leistung aus Angst, ein negatives Stereotyp zu bestätigen."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l28": {
+   "de": {
+    "title": "Die Feminisierung digitaler Sprachassistenzen untersuchen",
+    "theory": "Viele digitale Sprachassistenzen hatten lange standardmäßig weibliche Stimmen und Namen. Ein UNESCO-Bericht (2019) mit dem Titel „I’d blush if I could“ (nach einer Antwort eines Assistenten auf eine Beleidigung) kritisierte, dass so das Bild der dienstbaren, stets freundlichen Frau verstärkt werde. Inzwischen bieten Hersteller mehrere Stimmen und neutralere Antworten an. Die Debatte zeigt, wie Technik gesellschaftliche Rollenbilder übernehmen und weitergeben kann.",
+    "sample": "Analysefragen (eigene Zusammenstellung): Welche Stimme ist voreingestellt? Wie reagiert der Assistent auf Beleidigungen? Welche Aufgaben übernimmt er (dienen, erinnern, organisieren)? Welche Rollenbilder entstehen dadurch?",
+    "worked": "Ich soll erklären, warum eine voreingestellte Frauenstimme problematisch sein kann. Wenn Millionen Menschen täglich einer weiblichen Stimme Befehle geben, verbindet sich Weiblichkeit mit Dienen. Das wirkt unbewusst und verstärkt Stereotype. Eine Lösung ist, die Stimme bei der Einrichtung bewusst wählen zu lassen.",
+    "exercises": [
+     "Untersuchen Sie einen Sprachassistenten nach den Analysefragen.",
+     "Erklären Sie den Titel des UNESCO-Berichts.",
+     "Diskutieren Sie, ob Sprachassistenten eine geschlechtsneutrale Stimme haben sollten.",
+     "Vergleichen Sie Namen und Stimmen verschiedener Assistenten.",
+     "Schreiben Sie einen Leserbrief zur Gestaltung digitaler Assistenzen."
+    ],
+    "test": [
+     "Welche Stimmen hatten viele Sprachassistenzen lange standardmäßig?",
+     "Wann erschien der UNESCO-Bericht „I’d blush if I could“?",
+     "Was kritisierte der Bericht?",
+     "Wie haben Hersteller reagiert?",
+     "Was zeigt die Debatte über Technik?"
+    ],
+    "steps": [
+     "Beschreiben Sie Stimme, Name und Verhalten des Assistenten.",
+     "Fragen Sie nach den damit verbundenen Rollenbildern.",
+     "Prüfen Sie Gegenmaßnahmen.",
+     "Beurteilen Sie die gesellschaftliche Wirkung.",
+     "Achtung: Technik ist nicht neutral – sie spiegelt Entscheidungen von Menschen."
+    ],
+    "answers": [
+     "Weibliche Stimmen.",
+     "2019.",
+     "Dass das Bild der dienstbaren, stets freundlichen Frau verstärkt werde.",
+     "Mit mehreren Stimmen und neutraleren Antworten.",
+     "Dass Technik gesellschaftliche Rollenbilder übernehmen und weitergeben kann."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l29": {
+   "de": {
+    "title": "Sprachrichtigkeit und geschlechtergerechte Sprache",
+    "theory": "Für geschlechtergerechte Sprache gibt es mehrere Formen: Paarform (Schülerinnen und Schüler), Schrägstrich (Schüler/-innen), Binnen-I (SchülerInnen, in Österreich verbreitet), neutrale Formen (Lehrende, Studierende), Genderstern oder Doppelpunkt (Schüler*innen, Schüler:innen). Der Rat für deutsche Rechtschreibung hält Sonderzeichen im Wortinneren nicht für Teil des Kernbestands der Orthografie. Wichtig in jedem Fall: grammatische Korrektheit (Artikel und Pronomen passen), Lesbarkeit und Einheitlichkeit im Text.",
+    "sample": "Korrekte Varianten (eigene Beispiele): „Jede Schülerin und jeder Schüler bringt ihr bzw. sein Buch mit.“ – „Alle Lernenden bringen ihr Buch mit.“",
+    "worked": "Ich schreibe: „Jede*r Schüler*in soll seine Unterlagen mitbringen.“ Das Pronomen „seine“ passt nicht zur gegenderten Form. Ich formuliere neutral um: „Alle Schülerinnen und Schüler sollen ihre Unterlagen mitbringen.“ So ist der Satz grammatisch stimmig und gut lesbar.",
+    "exercises": [
+     "Formulieren Sie einen Satz in vier geschlechtergerechten Varianten.",
+     "Formulieren Sie mit Partizipien neutral: die Studenten, die Lehrer.",
+     "Korrigieren Sie Pronomen-Fehler in gegenderten Sätzen.",
+     "Erklären Sie die Position des Rats für deutsche Rechtschreibung.",
+     "Diskutieren Sie Vor- und Nachteile verschiedener Formen."
+    ],
+    "test": [
+     "Was ist die Paarform?",
+     "Was ist das Binnen-I?",
+     "Welche neutralen Formen gibt es?",
+     "Wie bewertet der Rat für deutsche Rechtschreibung Sonderzeichen im Wortinneren?",
+     "Was ist in jedem Fall wichtig?"
+    ],
+    "steps": [
+     "Wählen Sie eine Form und bleiben Sie einheitlich.",
+     "Prüfen Sie Artikel und Pronomen.",
+     "Achten Sie auf Lesbarkeit.",
+     "Nutzen Sie neutrale Formen, wo es passt.",
+     "Achtung: Halten Sie sich in Schularbeiten an die Vorgaben Ihrer Schule und bleiben Sie im ganzen Text einheitlich."
+    ],
+    "answers": [
+     "Die Nennung beider Formen, z. B. Schülerinnen und Schüler.",
+     "Ein großes I im Wortinneren, z. B. SchülerInnen.",
+     "Partizipien und neutrale Wörter wie Lehrende, Studierende.",
+     "Nicht als Teil des Kernbestands der Orthografie.",
+     "Grammatische Korrektheit, Lesbarkeit und Einheitlichkeit."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l30": {
+   "de": {
+    "title": "Die schriftliche Reifeprüfung im Überblick",
+    "theory": "Die standardisierte schriftliche Reifeprüfung (SRDP) in Deutsch dauert 300 Minuten. In der Regel stehen drei Themenpakete zur Wahl, jedes mit zwei Aufgaben zu einem gemeinsamen Thema; Sie wählen ein Paket und bearbeiten beide Aufgaben. Mögliche Textsorten sind Leserbrief, Zusammenfassung, Erörterung, Kommentar, Meinungsrede, Textanalyse und Textinterpretation. Jede Aufgabe enthält Situation, Ausgangstext(e), Arbeitsaufträge und Wortanzahl. Beurteilt werden Inhalt, Textstruktur, Stil und Ausdruck sowie normative Sprachrichtigkeit.",
+    "sample": "Zeitplan (eigener Vorschlag): 20 Minuten Themenwahl und Lesen – je 20 Minuten Planung pro Aufgabe – Schreiben – 30 Minuten Überarbeitung und Korrekturlesen.",
+    "worked": "Ich wähle das Themenpaket, dessen Thema mich am meisten interessiert, und merke zu spät, dass die zweite Aufgabe eine Textinterpretation ist, die mir schwerfällt. Besser: Ich lese zuerst alle Aufgaben aller Pakete und wähle nach Thema und Textsorten.",
+    "exercises": [
+     "Erstellen Sie einen eigenen Zeitplan für die 300 Minuten.",
+     "Ordnen Sie die sieben Textsorten nach Ihrer Sicherheit.",
+     "Analysieren Sie eine frühere Maturaaufgabe nach Situation, Aufträgen und Wortanzahl.",
+     "Nennen Sie die vier Beurteilungskriterien der SRDP Deutsch.",
+     "Schreiben Sie unter Zeitdruck eine vollständige Aufgabe zur Probe."
+    ],
+    "test": [
+     "Wie lange dauert die schriftliche Reifeprüfung Deutsch?",
+     "Wie viele Themenpakete stehen in der Regel zur Wahl?",
+     "Wie viele Aufgaben bearbeiten Sie?",
+     "Welche sieben Textsorten sind möglich?",
+     "Was war beim Beispiel mit der Paketwahl der Fehler?"
+    ],
+    "steps": [
+     "Lesen Sie alle Aufgaben aller Pakete.",
+     "Wählen Sie nach Thema und Textsorten.",
+     "Planen Sie jede Aufgabe vor dem Schreiben.",
+     "Reservieren Sie Zeit für die Überarbeitung.",
+     "Achtung: Wer die Überarbeitung auslässt, verschenkt Punkte in der Sprachrichtigkeit."
+    ],
+    "answers": [
+     "300 Minuten.",
+     "Drei.",
+     "Zwei Aufgaben eines Themenpakets.",
+     "Leserbrief, Zusammenfassung, Erörterung, Kommentar, Meinungsrede, Textanalyse, Textinterpretation.",
+     "Die Wahl nur nach Thema, ohne die Textsorten zu prüfen."
+    ]
+   }
+  },
+  "eu-year-at-medium-12-l31": {
+   "de": {
+    "title": "Die mündliche Reifeprüfung vorbereiten",
+    "theory": "Bei der mündlichen Reifeprüfung in Deutsch zieht man aus dem Themenpool der Schule zwei Themenbereiche und wählt einen davon. Dazu erhält man eine Aufgabenstellung, die meist aus einem Präsentationsteil (z. B. Text- oder Bildmaterial erschließen und vorstellen) und einem Gesprächsteil besteht. Nach der Vorbereitungszeit folgt das Prüfungsgespräch. Gefragt sind Fachwissen, Vernetzung (Epochen, Werke, Sprache, Medien), klare Struktur und sicheres Sprechen.",
+    "sample": "Lernkarte (eigenes Beispiel) zum Themenbereich „Krieg und Frieden“: Werke – Suttner, Kraus, Remarque, Kästner; Begriffe – Pazifismus, Propaganda, Montage; Medien – Kriegsberichterstattung, Deepfakes; Vernetzung – Erster Weltkrieg, Zwischenkriegszeit, heute.",
+    "worked": "In der Probeprüfung zähle ich nur Fakten über Suttner auf und verstumme bei der Frage nach Bezügen zur Gegenwart. Ich übe nun für jeden Themenbereich eine Vernetzungsfrage: „Was verbindet das Werk mit heute?“ So kann ich im Gespräch weiterdenken statt nur aufzuzählen.",
+    "exercises": [
+     "Erstellen Sie für einen Themenbereich eine Lernkarte mit Werken, Begriffen und Bezügen.",
+     "Formulieren Sie drei mögliche Gesprächsfragen zu einem Themenbereich.",
+     "Üben Sie einen fünfminütigen Präsentationsteil mit Stoppuhr.",
+     "Führen Sie eine Probeprüfung zu zweit durch.",
+     "Notieren Sie für jeden Themenbereich eine Vernetzungsfrage."
+    ],
+    "test": [
+     "Wie viele Themenbereiche zieht man?",
+     "Wie viele davon wählt man?",
+     "Aus welchen Teilen besteht die Aufgabenstellung meist?",
+     "Was ist im Prüfungsgespräch besonders gefragt?",
+     "Was half im Beispiel gegen das Verstummen?"
+    ],
+    "steps": [
+     "Erstellen Sie Lernkarten für alle Themenbereiche.",
+     "Vernetzen Sie Werke, Epochen und Gegenwart.",
+     "Üben Sie Präsentation und Gespräch laut.",
+     "Simulieren Sie die Prüfung mit Zeitvorgabe.",
+     "Achtung: Auswendig gelernte Texte helfen wenig – die Prüfung verlangt Verstehen und Vernetzen."
+    ],
+    "answers": [
+     "Zwei.",
+     "Einen.",
+     "Aus einem Präsentationsteil und einem Gesprächsteil.",
+     "Fachwissen, Vernetzung, Struktur und sicheres Sprechen.",
+     "Das Üben von Vernetzungsfragen."
+    ]
+   }
+  }
+ }
+}

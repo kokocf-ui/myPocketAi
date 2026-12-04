@@ -40,6 +40,8 @@ SEK_DEUTSCH_BOOKS={
       'approbiert mit Bescheid des BMBWF vom 11. Juli 2024 (GZ 2022-0.740.361) für die 2. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
  '7':('Vielfach Deutsch 3, Sprachbuch (Margit Doubek, Karl Schimpl, Regina Schönleitner, Wolfgang Wurzinger, Stefan Ziepl; öbv, Wien 2025), Schulbuchnummer 220647, '
       'approbiert mit Bescheid des BMB vom 13. Mai 2025 (GZ 2024-0.000.484) für die 3. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
+ '8':('Vielfach Deutsch 4, Sprachbuch (Margit Doubek, Noah Oberaigner, Karl Schimpl, Regina Schönleitner, Wolfgang Wurzinger; öbv, Wien 2026), Schulbuchnummer 225347, '
+      'approbiert mit Bescheid des BMB vom 17. Februar 2026 (GZ 2024-0.923.490) für die 4. Klasse an Mittelschulen und AHS (Unterstufe), Lehrplan 2023'),
 }
 SEK_KLASSE={'5':'1','6':'2','7':'3','8':'4'}
 
@@ -55,3 +57,51 @@ def sek_deutsch_meta(grade,focus):
       'Sprachbetrachtung und Rechtschreibung ('+focus+'). Kapitelabfolge nach dem approbierten Schulbuch '+SEK_DEUTSCH_BOOKS[grade]+
       '; eigene Materialien, kein Text aus dem Schulbuch',
      labels=sek_labels(grade))
+
+# Sekundarstufe II (AHS-Oberstufe), 5.–8. Klasse = 9.–12. Schulstufe; semestrierter Lehrplan 2018 (Deutsch, Kompetenzbereiche).
+OS_LP='https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568'
+OS_LP_TITLE=('Lehrplan der allgemeinbildenden höheren Schulen, Oberstufe (BGBl. Nr. 88/1985 i. d. F. BGBl. II Nr. 219/2016, '
+ 'Lehrplan 2018), Pflichtgegenstand Deutsch, ')
+OS_DEUTSCH_BOOKS={
+ '9':('sprachreif 1, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2021), Schulbuchnummer 205280, '
+      'approbiert mit Bescheid des BMBWF vom 9. August 2021 (GZ 2020-0.673.655) für die 5. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '10':('sprachreif 2, Deutsch Oberstufe (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2022), Schulbuchnummer 210201, '
+      'approbiert mit Bescheid des BMBWF vom 15. Juli 2022 (GZ 2021-0.727.589) für die 6. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '11':('sprachreif 3/4, Deutsch Oberstufe, Teil 7. Klasse (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2024), Schulbuchnummer 215558, '
+      'approbiert mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2022-0.744.306) für die 7.–8. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+ '12':('sprachreif 3/4, Deutsch Oberstufe, Teil 8. Klasse (Katrin Hörbinger, Florian Moser, Kathrin Schragl-Fouchal, Birgit Walthall; öbv, Wien 2024), Schulbuchnummer 215558, '
+      'approbiert mit Bescheid des BMBWF vom 6. Oktober 2023 (GZ 2022-0.744.306) für die 7.–8. Klasse der AHS-Oberstufe, Lehrplan 2018'),
+}
+OS_KLASSE={'9':'5','10':'6','11':'7','12':'8'}
+
+def os_labels(grade):
+    return ['Eigene Übungsaktivität · Österreich · Deutsch · '+OS_KLASSE[grade]+'. Klasse AHS-Oberstufe ('+grade+'. Schulstufe)',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach Lehrplan und Schulbuch-Abfolge, keine offizielle Reifeprüfungsaufgabe und kein Text aus dem Schulbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def os_deutsch_meta(grade,focus):
+    return dict(subject='literature',country='AT',lang='de',stage='medium',grade=grade,source=OS_LP,
+     sourceTitle=OS_LP_TITLE+OS_KLASSE[grade]+'. Klasse ('+grade+'. Schulstufe): Mündliche Kompetenz, Textkompetenz, Schriftliche Kompetenz, '
+      'Literarische Bildung, Mediale Bildung, Sprachreflexion ('+focus+'). Kapitelabfolge nach dem approbierten Schulbuch '+OS_DEUTSCH_BOOKS[grade]+
+      '; eigene Materialien, kein Text aus dem Schulbuch',
+     labels=os_labels(grade))
+
+# Universität Wien, Bachelorstudium Deutsche Philologie (UA 033 617), Curriculum Version 2011
+# (MBl. 17.06.2011, 23. Stück, Nr. 151; Änderungen 30.06.2014 Nr. 240 und 26.06.2023 Nr. 132) + empfohlener Studienpfad der SPL 10.
+UNI_SRC='https://senat.univie.ac.at/fileadmin/user_upload/s_senat/konsolidierte_Bachelorcurricula/BA_DeutschePhilologie_Version2011.pdf'
+UNI_SRC_TITLE=('Universität Wien, Curriculum für das Bachelorstudium Deutsche Philologie (Studienkennzahl UA 033 617, Version 2011, '
+ 'Mitteilungsblatt vom 17.06.2011, 23. Stück, Nr. 151, i. d. F. der Änderungen vom 30.06.2014, Nr. 240, und vom 26.06.2023, Nr. 132), '
+ 'empfohlener Studienpfad der Studienprogrammleitung 10, ')
+
+def uni_labels(n):
+    return ['Eigene Übungsaktivität · Österreich · Deutsche Philologie · Bachelor, '+str(n)+'. Studienjahr',
+     'Wir lernen','Eigenes Beispiel','Erklärung','Übungen','Teste dich',
+     'Eigene Übungen nach dem Curriculum, keine offizielle Modulprüfung und kein Text aus einer Lehrveranstaltung oder einem Lehrbuch.',
+     'Wenn Sie es nicht verstanden haben: Schritt für Schritt','Lösungen (erst nachschauen, wenn Sie fertig sind)']
+
+def uni_germ_meta(n,semesters,modules):
+    return dict(subject='literature',country='AT',lang='de',stage='advanced',grade='uni-ba-'+str(n),source=UNI_SRC,
+     sourceTitle=UNI_SRC_TITLE+str(n)+'. Studienjahr ('+semesters+'): '+modules+
+      '; andere österreichische Universitäten (Graz, Innsbruck, Salzburg, Klagenfurt) haben eigene Curricula; eigene Materialien, kein Text aus einer Lehrveranstaltung',
+     labels=uni_labels(n))

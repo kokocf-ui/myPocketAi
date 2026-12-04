@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {worldwideSchoolYears} from './education_worldwide_paths.mjs';
-import {EDUCATION_OFFICIAL_YEARS,EDUCATION_TEACHING_YEARS,educationSubjectYearVisible,EDUCATION_TEACHING_YEARS_SCRIPT} from './education_teaching_years.mjs';
+import {EDUCATION_OFFICIAL_YEARS,EDUCATION_TEACHING_YEARS,educationSubjectYearVisible,EDUCATION_TEACHING_YEARS_SCRIPT,EDUCATION_AUTHORED_UNI_YEARS} from './education_teaching_years.mjs';
 
 // 1) Austrian year names: Volksschule Schulstufe, MS/AHS Klasse, AHS-Oberstufe, BHS 13.
 const at=st=>worldwideSchoolYears('AT',st,'literature');
@@ -27,9 +27,9 @@ assert.ok(off.literature.school.length===12&&!off.literature.school.includes('13
 // 3) Visible years = official ∩ authored. Deutsch Volksschule 1–4 is authored.
 const catalog=JSON.parse(readFileSync('public/education/literature/authored/catalog.json','utf8'));
 const atLit=catalog.years.filter(y=>y.country==='AT'&&y.stage!=='advanced').map(y=>y.grade);
-for(const g of ['1','2','3','4','5','6','7'])assert.ok(atLit.includes(g),'AT Deutsch '+g+' authored');
+for(const g of ['1','2','3','4','5','6','7','8','9','10','11','12'])assert.ok(atLit.includes(g),'AT Deutsch '+g+' authored');
 assert.deepEqual([...EDUCATION_TEACHING_YEARS.AT.literature.school],atLit.filter(g=>off.literature.school.includes(g)));
-for(const g of ['1','2','3','4','5','6','7'])assert.equal(educationSubjectYearVisible('AT','literature',g),true);
+for(const g of ['1','2','3','4','5','6','7','8','9','10','11','12'])assert.equal(educationSubjectYearVisible('AT','literature',g),true);
 assert.equal(educationSubjectYearVisible('AT','literature','13'),false,'BHS 13 not authored');
 // Subjects without authored AT years show no school years (no invented lessons).
 for(const s of ['history','geography','computing','physics','chemistry','biology','astronomy'])
@@ -44,13 +44,13 @@ assert.ok(scriptAt,'browser registry carries AT literature');
 assert.deepEqual(JSON.parse(scriptAt[1]),[...EDUCATION_TEACHING_YEARS.AT.literature.school]);
 
 // 4) Packs follow the approved textbooks (bibliographic data only) in tutor format:
-// VS 2–4 Deutsch Sprachbuch (öbv); 1.–3. Klasse MS/AHS Vielfach Deutsch 1–3 (öbv).
-const books={'2':['215757','beginner'],'3':['220422','beginner'],'4':['225270','beginner'],'5':['210250','lower'],'6':['215254','lower'],'7':['220647','lower']};
+// VS 2–4 Deutsch Sprachbuch (öbv); 1.–4. Klasse MS/AHS Vielfach Deutsch 1–4 (öbv); AHS-Oberstufe sprachreif (öbv, Lehrplan 2018).
+const books={'2':['215757','beginner'],'3':['220422','beginner'],'4':['225270','beginner'],'5':['210250','lower'],'6':['215254','lower'],'7':['220647','lower'],'8':['225347','lower'],'9':['205280','medium'],'10':['210201','medium'],'11':['215558','medium'],'12':['215558','medium']};
 for(const [g,[sbnr,stage]] of Object.entries(books)){
  const pack=JSON.parse(readFileSync(`public/education/literature/authored/AT/de-${g}.json`,'utf8'));
  assert.equal(pack.stage,stage);assert.equal(pack.grade,g);assert.equal(pack.sourceLanguage,'de');
  assert.match(pack.sourceTitle,new RegExp('Schulbuchnummer '+sbnr));
- assert.match(pack.sourceTitle,/Lehrplan 2023/);
+ assert.match(pack.sourceTitle,stage==='medium'?/Lehrplan 2018/:/Lehrplan 2023/);
  assert.match(pack.source,/ris\.bka\.gv\.at/);
  assert.equal(pack.labels.length,9);
  const keys=Object.keys(pack.chapters);
@@ -79,6 +79,44 @@ const p7=JSON.parse(readFileSync('public/education/literature/authored/AT/de-7.j
 assert.match(p7.labels[0],/3\. Klasse Mittelschule\/AHS \(7\. Schulstufe\)/);
 assert.deepEqual(p7.units.map(u=>u.title),['Wissen auffrischen','Anliegen äußern','Den Inhalt literarischer Texte wiedergeben','Mit Meinungstexten appellieren','Nach Vorgaben erzählen','Informationen zusammenfassen'],'chapter order of Vielfach Deutsch 3');
 assert.match(JSON.stringify(p7.chapters),/Konjunktiv II/,'Konjunktiv II in Vielfach Deutsch 3');
+const p8=JSON.parse(readFileSync('public/education/literature/authored/AT/de-8.json','utf8'));
+assert.match(p8.labels[0],/4\. Klasse Mittelschule\/AHS \(8\. Schulstufe\)/);
+assert.deepEqual(p8.units.map(u=>u.title),['Wissen auffrischen','Sich bewerben und vorstellen','Diagramme beschreiben und erklären','Inhaltsangabe und Interpretation','Argumentieren und Position beziehen','Informationen zusammenfassen'],'chapter order of Vielfach Deutsch 4');
+assert.match(JSON.stringify(p8.chapters),/Erörterung/,'Erörterung in Vielfach Deutsch 4');
+const p9=JSON.parse(readFileSync('public/education/literature/authored/AT/de-9.json','utf8'));
+assert.match(p9.labels[0],/5\. Klasse AHS-Oberstufe \(9\. Schulstufe\)/);
+assert.deepEqual(p9.units.map(u=>u.title),['In die Oberstufe starten','Verschiedenheit verstehen','Sagenhaftes erleben','Haltung zeigen','„Familie“ neu denken','Körperkult hinterfragen'],'chapter order of sprachreif 1');
+for(const t of ['Leserbrief','Zusammenfassung','Erörterung'])assert.match(JSON.stringify(p9.chapters),new RegExp(t),'5. Klasse Maturatextsorte '+t);
+const p10=JSON.parse(readFileSync('public/education/literature/authored/AT/de-10.json','utf8'));
+assert.match(p10.labels[0],/6\. Klasse AHS-Oberstufe \(10\. Schulstufe\)/);
+assert.equal(p10.units.length,6);
+const p10s=JSON.stringify(p10.chapters);
+for(const t of ['Kommentar','Minnesang','Reformation','Humanismus','Barock','Aufklärung','Sturm und Drang','Empfehlung','offene Brief|offenen Brief'])assert.match(p10s,new RegExp(t),'sprachreif 2 topic '+t);
+assert.ok(p10s.indexOf('Minnesang')<p10s.indexOf('Sturm und Drang (ca.'),'epochs in chronological book order');
+const p11=JSON.parse(readFileSync('public/education/literature/authored/AT/de-11.json','utf8'));
+assert.match(p11.labels[0],/7\. Klasse AHS-Oberstufe \(11\. Schulstufe\)/);
+assert.match(p11.sourceTitle,/Teil 7\. Klasse/);
+assert.deepEqual(p11.units.map(u=>u.title).filter(t=>!/Biedermeier/.test(t)),['Lass die Gedanken frei!','Carpe noctem – Nutze die Nacht!','Ist alles echt?','Ist die Kunst frei?'],'chapter order of sprachreif 3/4 (7. Klasse half)');
+for(const t of ['Meinungsrede','Textanalyse','Textinterpretation'])assert.match(JSON.stringify(p11.chapters),new RegExp(t),'7. Klasse Maturatextsorte '+t);
+const p12=JSON.parse(readFileSync('public/education/literature/authored/AT/de-12.json','utf8'));
+assert.match(p12.labels[0],/8\. Klasse AHS-Oberstufe \(12\. Schulstufe\)/);
+assert.match(p12.sourceTitle,/Teil 8\. Klasse/);
+assert.deepEqual(p12.units.slice(0,2).map(u=>u.title),['Nie wieder Krieg!','Nicht nur Geld!'],'second half of sprachreif 3/4 starts after Semestercheck 2');
+for(const t of ['Kommentar','Zusammenfassung','Erörterung','Exil','Reifeprüfung'])assert.match(JSON.stringify(p12.chapters),new RegExp(t),'8. Klasse topic '+t);
+// Universität Wien, BA Deutsche Philologie (UA 033 617, Curriculum 2011 i. d. F. 2023): study years 1–3 follow the module sequence.
+assert.deepEqual(Array.from(EDUCATION_AUTHORED_UNI_YEARS.literature.AT),['uni-ba-1','uni-ba-2','uni-ba-3']);
+const uniUnits={1:[/^M-01,1 /,/^M-01,2 /,/^M-01,2 /,/^M-02,1 /,/^M-02,2 /],2:[/^M-03,1 /,/^M-03,1 /,/^M-03,2 /,/^M-03,2 /,/^M-03,3 /,/^M-03,4 /],3:[/^M-05,5 /,/^M-05,6 /,/^M-05,7 /,/^M-04 /,/^M-04 /]};
+for(const n of [1,2,3]){
+ const u=JSON.parse(readFileSync(`public/education/literature/authored/AT/de-uni-ba-${n}.json`,'utf8'));
+ assert.equal(u.stage,'advanced');assert.equal(u.grade,'uni-ba-'+n);
+ assert.match(u.labels[0],new RegExp('Deutsche Philologie · Bachelor, '+n+'\\. Studienjahr'));
+ assert.match(u.sourceTitle,/UA 033 617/);assert.match(u.source,/^https:\/\/senat\.univie\.ac\.at\//);
+ assert.equal(u.units.length,uniUnits[n].length);u.units.forEach((x,i)=>assert.match(x.title,uniUnits[n][i],'uni-ba-'+n+' unit '+i));
+ const keys=Object.keys(u.chapters);assert.ok(keys.length>=30&&keys.length<=40);
+ for(const k of keys){const r=u.chapters[k].de;assert.equal(r.test.length,5);assert.match(r.steps.at(-1),/^Achtung:/);}
+ const t=JSON.stringify(u.chapters);
+ assert.equal((t.match(/Januar/g)||[]).length,(t.match(/Jänner \(Januar\)/g)||[]).length,'Jänner in uni-ba-'+n);
+}
 const p3=JSON.stringify(JSON.parse(readFileSync('public/education/literature/authored/AT/de-3.json','utf8')).chapters);
 assert.match(p3,/Mitvergangenheit/,'Austrian tense name for the Präteritum');
-console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–3. Klasse after approved textbooks');
+console.log('PASS tests_austria_education: AT school years, official ∩ authored registry, Deutsch VS 1–4 + MS/AHS 1.–4. Klasse + AHS-Oberstufe 5.–8. Klasse after approved textbooks + Universität Wien BA Deutsche Philologie years 1–3');
