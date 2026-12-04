@@ -188,6 +188,10 @@ on:
       - 'tests_education_country_first.mjs'
       - 'tests_practical_courses.mjs'
       - 'tests_exam_curriculum_europe.mjs'
+      - 'exam_engine.mjs'
+      - 'exam_hub.mjs'
+      - 'tests_exam_engine.mjs'
+      - 'public/education/exams/**'
       - 'university_admissions_verified.mjs'
       - 'tests_university_admissions.mjs'
       - 'tests_frontend_boot_syntax.mjs'
@@ -373,6 +377,8 @@ jobs:
           node tests_home_einstein_layout.mjs
           node tests_android_home_refresh.mjs
           node tests_exam_curriculum_europe.mjs
+          node scripts/build_exam_banks.mjs --check
+          node tests_exam_engine.mjs
           node tests_university_admissions.mjs
           node tests_computing_curriculum.mjs
           node tests_computing_free_chat.mjs

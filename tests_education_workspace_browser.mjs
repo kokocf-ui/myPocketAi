@@ -129,20 +129,32 @@ try{
  assert.equal(cards.filter(t=>/Examene universitare/.test(t)).length,3);
  // Bac writing practice comes from authored high-school lessons, not the foundation quiz.
  await page.evaluate(()=>window.__eduTest.exams());
+ // The workspace opens as a compact plan: six cards, no long scroll of tools.
+ await page.locator('.exam-hub-card').first().waitFor();assert.equal(await page.locator('.exam-hub-card').count(),6);
+ assert.equal(await page.locator('#examAnswerText').count(),0,'AI tools live in their own card');
+ await page.locator('.exam-hub-card[data-view="training"]').click();
  const lessons=page.getByRole('combobox',{name:'Lecția testului scris'});await lessons.waitFor();assert.ok(await lessons.locator('option').count()>5);
  await lessons.selectOption('0');assert.equal(await page.locator('#moduleContent .edu-lesson-workspace').count(),0);await page.locator('.edu-workspace-open').click();await page.locator('.edu-lesson-workspace').waitFor();await page.locator('.edu-workspace-dialog .education-theory-head button').click();
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="ai"]').click();
  await page.getByRole('textbox',{name:'Enunțul problemei / cerința de evaluat',exact:true}).fill('3x+5=20. Determină x.');
  await page.locator('#examAnswerText').fill('x=4');
  await page.getByRole('button',{name:'Corectează răspunsul',exact:false}).click();await page.getByText(/Răspuns în/).waitFor();
  assert.equal(apiCalls.at(-1).module,'education_study');assert.equal(apiCalls.at(-1).education_activity,'correction');
  assert.match(apiCalls.at(-1).message,/Enunț separat.*3x\+5=20/);assert.match(apiCalls.at(-1).message,/first incorrect or missing step/);
  await page.evaluate(()=>document.getElementById('educationPagedLessonDialog')?.close());
- // Wrong multiple-choice answer triggers an assistant explanation, score stays deterministic.
+ // Quick practice: instant feedback per item; wrong answers trigger an assistant explanation.
+ await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="training"]').click();
  await page.locator('.exam-quiz-launch').click();
- for(const group of await page.locator('.exam-question').all())await group.locator('input').first().check();
- await page.getByRole('button',{name:'Verifică simularea'}).click();
+ const session=page.locator('dialog.exam-session-dialog[open]');await session.locator('.exam-question').waitFor();
+ for(let guard=0;guard<12;guard++){
+  await session.locator('.exam-question input').first().check();
+  await session.getByRole('button',{name:'Verifică',exact:true}).click();await session.locator('.exam-feedback').waitFor();
+  const next=session.getByRole('button',{name:'Următor →'});if(await next.count()){await next.click();continue}
+  await session.getByRole('button',{name:'✓ Vezi rezultatul'}).click();break;
+ }
+ await session.getByText(/Punctaj: \d+ \/ \d+/).first().waitFor();
  await page.getByText(/Metodă și rezolvare explicată \(asistent/).waitFor();
- await page.getByRole('button',{name:'← Înapoi',exact:true}).last().click();
+ await session.getByRole('button',{name:'Înapoi la plan'}).click();
  await page.locator('#examTopicTap').click();
  await page.locator('#examTopicMenu button').filter({hasText:'Analiză matematică'}).click();
  await page.getByRole('combobox',{name:'Lecția testului scris'}).waitFor();

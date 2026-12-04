@@ -150,15 +150,16 @@ assert.match(EXAM_UI_SCRIPT,/📖 Rezumat după cerință/,'Custom Romanian summ
 assert.match(EXAM_UI_SCRIPT,/🔎 Analiză pe text/,'Custom text analysis');
 assert.match(EXAM_UI_SCRIPT,/Ai ales: /,'Per-question chosen answer');
 assert.match(EXAM_UI_SCRIPT,/Greșite: /,'Wrong answer count');
-assert.match(EXAM_UI_SCRIPT,/bank\.slice\(15,20\)/,'Chapter-dependent vocabulary quiz');
+assert.match(EXAM_UI_SCRIPT,/i<5\?'grammar':i<10\?'reading':i<15\?'writing':'vocabulary'/,'Chapter-dependent Romanian foundation items (vocabulary = items 15–20)');
 assert.match(EXAM_UI_SCRIPT,/function examBioDiagram/,'Draw original biology diagrams');
 assert.match(EXAM_UI_SCRIPT,/function examBiologyResources/,'Render substantial offline biology lessons');
 assert.match(EXAM_UI_SCRIPT,/Materie pentru recapitulare|Materia pentru recapitulare/,'Explicitly show the learning material');
 assert.match(EXAM_UI_SCRIPT,/examTopicTap/,'Use tap-friendly chapter selector');
 assert.match(EXAM_UI_SCRIPT,/examTopicMenu/,'In-page chapter menu');
 assert.match(EXAM_UI_SCRIPT,/practiceVersion=/,'Rotate practice variants, not just reopen the same five questions');
-assert.match(EXAM_UI_SCRIPT,/q\.diagram/,'Attach relevant figures to the question they explain');
-assert.match(EXAM_UI_SCRIPT,/examPracticeAnchor/,'Scroll to the new simulation');
+assert.match(EXAM_UI_SCRIPT,/item\.diagram&&typeof examBioDiagram/,'Attach relevant figures to the question they explain');
+assert.match(EXAM_UI_SCRIPT,/function examHubOpenView\(view\)/,'Each plan card opens its own view');
+assert.match(EXAM_UI_SCRIPT,/exam-session-dialog/,'Practice, diagnostic and mock exams run in a full-screen session');
 assert.match(EXAM_UI_SCRIPT,/printableGuide\.querySelectorAll/,'Include all study notes in printable PDF');
 assert.match(EXAM_UI_SCRIPT,/printPart\.hidden=true/,'Romanian print-only notes must not duplicate the visible study window');
 assert.match(EXAM_UI_SCRIPT,/printableGuide\.hidden=true/,'Biology print-only duplicate is hidden from user');
@@ -191,9 +192,9 @@ assert.doesNotMatch(EXAM_UI_SCRIPT,/language:state\.language==='ro'\?'ro-RO':'en
 
 // Local practice may be translated without changing original grading metadata.
 assert.match(EXAM_UI_SCRIPT,/eduTranslateMaterial\(originals,'examQuiz:'\+subject\.id/,'Exam local quiz translation is connected');
-assert.match(EXAM_UI_SCRIPT,/displayedChoices\[i\]\[q\.correct\]/,'Exam grading explanation uses translated choice labels');
-assert.match(EXAM_UI_SCRIPT,/selections\[i\]===q\.correct/,'Exam scoring still uses original answer indices');
-assert.match(EXAM_UI_SCRIPT,/form\.querySelectorAll\('input'\)\.forEach\(input=>input\.disabled=true\)/,'Exam answers are held while translation loads');
-assert.match(EXAM_UI_SCRIPT,/if\(!aiBank&&state\.language!=='ro'/,'AI-generated questions are not incorrectly retranslated');
+assert.match(EXAM_UI_SCRIPT,/choices:q\.choices\?q\.choices\.map\(\(c,j\)=>localized\['c'\+i\+'_'\+j\]\|\|c\)/,'Exam grading explanation uses translated choice labels');
+assert.match(EXAM_UI_SCRIPT,/if\(item\.type==='single'\)\{const ok=Number\(answer\)===item\.correct/,'Exam scoring still uses original answer indices');
+assert.match(EXAM_UI_SCRIPT,/items=await examHubLocalize\(ctx,rawItems\);if\(!dialog\.isConnected\)return;/,'Exam items are shown only after translation loads');
+assert.match(EXAM_UI_SCRIPT,/if\(aiOnly\|\|state\.language==='ro'/,'AI-generated questions are not incorrectly retranslated');
 
 console.log('PASS European exam pathways, 26 exam records, original local questions, session warnings, PDF, camera, Android voice and script boot');

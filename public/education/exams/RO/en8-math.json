@@ -1,0 +1,2502 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "RO",
+ "exam": "en8",
+ "subject": "math",
+ "language": "ro",
+ "title": "Evaluarea Națională clasa a VIII-a — Matematică",
+ "status": "review-pending",
+ "source": "https://www.edu.ro/evaluare-nationala-clasa-a-viii-a",
+ "notice": "Itemi ORIGINALI de antrenament, construiți după structura publică a probei. Nu sunt subiecte oficiale; punctajul și nota sunt estimări.",
+ "simulation": {
+  "minutes": 120,
+  "office": 10,
+  "formulaSheet": false,
+  "parts": [
+   {
+    "id": "I",
+    "label": "Subiectul I · 30 de puncte",
+    "points": 5,
+    "take": 6,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "II",
+    "label": "Subiectul al II-lea · 30 de puncte",
+    "points": 5,
+    "take": 6,
+    "types": [
+     "single"
+    ]
+   },
+   {
+    "id": "III",
+    "label": "Subiectul al III-lea · 30 de puncte (rezolvări complete)",
+    "take": 6,
+    "types": [
+     "open"
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "numbers",
+   "title": "Numere, rapoarte și proporții",
+   "lesson": {
+    "summary": "La Subiectul I, calculele cu numere reale cer ordinea corectă a operațiilor, lucrul cu fracții, radicali, procente și proporții. Aproape fiecare greșeală vine dintr-un pas sărit: scrie fiecare transformare.",
+    "keyPoints": [
+     "Ordinea operațiilor: paranteze, puteri, înmulțiri și împărțiri, apoi adunări și scăderi.",
+     "Procente: p% din N = p · N / 100; o creștere urmată de o scădere cu același procent NU revine la valoarea inițială.",
+     "Proporții: produsul mezilor = produsul extremilor; mărimi direct proporționale: a/x = b/y = k.",
+     "Radicali: √(ab) = √a · √b, dar √(a + b) ≠ √a + √b; raționalizarea înmulțește cu radicalul de la numitor.",
+     "Divizibilitate: cu 2 (ultima cifră pară), cu 3 și 9 (suma cifrelor), cu 5 (0 sau 5), cu 10 (0)."
+    ],
+    "formulas": [
+     "p% din N = p · N / 100",
+     "a/b = c/d ⇔ a · d = b · c",
+     "√a · √b = √(ab)",
+     "a/√b = a√b / b",
+     "mg = √(a · b)"
+    ],
+    "example": "Exemplu: 15% din 80 = 15 · 80 / 100 = 12, deci după ieftinire prețul este 80 − 12 = 68 de lei."
+   }
+  },
+  {
+   "id": "algebra",
+   "title": "Algebră, ecuații și funcții",
+   "lesson": {
+    "summary": "Ecuațiile, inecuațiile, calculul algebric și funcția liniară apar la toate cele trei subiecte. Verifică întotdeauna soluția prin înlocuire.",
+    "keyPoints": [
+     "Ecuația ax + b = 0 are soluția x = −b/a (a ≠ 0).",
+     "La inecuații, împărțirea la un număr negativ schimbă sensul semnului.",
+     "|x| ≤ a ⇔ −a ≤ x ≤ a.",
+     "Un punct M(a; b) aparține graficului lui f dacă f(a) = b.",
+     "Intersecția cu Ox: f(x) = 0; intersecția cu Oy: punctul (0; f(0))."
+    ],
+    "formulas": [
+     "(a + b)² = a² + 2ab + b²",
+     "(a − b)² = a² − 2ab + b²",
+     "a² − b² = (a − b)(a + b)",
+     "f(x) = ax + b: graficul este o dreaptă"
+    ],
+    "example": "Exemplu: 3x − 5 = 16 ⇒ 3x = 21 ⇒ x = 7. Verificare: 3 · 7 − 5 = 16."
+   }
+  },
+  {
+   "id": "geometry2d",
+   "title": "Geometrie plană",
+   "lesson": {
+    "summary": "La geometria plană contează figura corectă și teoremele potrivite: Pitagora, linia mijlocie, unghiurile, ariile.",
+    "keyPoints": [
+     "Suma unghiurilor unui triunghi este 180°, a unui patrulater convex 360°.",
+     "Teorema lui Pitagora: în triunghiul dreptunghic, i² = c₁² + c₂².",
+     "Înălțimea pe ipotenuză: h = c₁ · c₂ / i.",
+     "Linia mijlocie este paralelă cu a treia latură și are jumătate din lungimea ei.",
+     "Cateta opusă unghiului de 30° este jumătate din ipotenuză."
+    ],
+    "formulas": [
+     "A pătrat = l²; d = l√2",
+     "A triunghi = b · h / 2",
+     "A echilateral = l²√3 / 4; h = l√3 / 2",
+     "A trapez = (B + b) · h / 2",
+     "A romb = d₁ · d₂ / 2",
+     "L cerc = 2πr; A disc = πr²"
+    ],
+    "example": "Exemplu: catete 9 și 12 ⇒ ipotenuza 15; înălțimea pe ipotenuză = 9 · 12 / 15 = 7,2 cm."
+   }
+  },
+  {
+   "id": "geometry3d",
+   "title": "Geometrie în spațiu",
+   "lesson": {
+    "summary": "Corpurile geometrice cer recunoașterea triunghiurilor dreptunghice ascunse în corp (înălțime, apotemă, diagonală) și formulele de arie și volum.",
+    "keyPoints": [
+     "Diagonala cubului d = l√3; a paralelipipedului d = √(L² + l² + h²).",
+     "Piramida regulată: ap² = h² + apb², unde apb este apotema bazei.",
+     "Conul: G² = R² + h².",
+     "Volumul piramidei și al conului are factorul 1/3.",
+     "1 L = 1 dm³ = 1000 cm³."
+    ],
+    "formulas": [
+     "Cub: At = 6l², V = l³",
+     "Paralelipiped: V = L · l · h",
+     "Piramidă: Al = Pb · ap / 2, V = Ab · h / 3",
+     "Cilindru: V = πR²h",
+     "Con: V = πR²h / 3",
+     "Sferă: V = 4πR³ / 3"
+    ],
+    "example": "Exemplu: piramidă patrulateră regulată cu latura 12 și înălțimea 8 ⇒ apb = 6, ap = 10, Al = 48 · 10 / 2 = 240 cm²."
+   }
+  },
+  {
+   "id": "data",
+   "title": "Organizarea datelor și probleme",
+   "lesson": {
+    "summary": "Media, probabilitatea și problemele cu text verifică dacă poți transforma enunțul în calcul.",
+    "keyPoints": [
+     "Media aritmetică = suma valorilor / numărul lor.",
+     "Probabilitatea = cazuri favorabile / cazuri posibile, între 0 și 1.",
+     "La problemele cu procente, notează întregul cu N și scrie fiecare parte ca fracție din N.",
+     "Verifică rezultatul în enunț înainte de a scrie răspunsul."
+    ],
+    "formulas": [
+     "ma = (a₁ + … + aₙ) / n",
+     "P = favorabile / posibile"
+    ],
+    "example": "Exemplu: 4 bile albe și 6 negre ⇒ P(albă) = 4/10 = 2/5."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Recapitulare și simulare",
+   "lesson": {
+    "summary": "Recapitularea amestecă toate capitolele. Lucrează în ritmul examenului: aproximativ 3 minute pentru un item de la Subiectul I, 4 minute la Subiectul II și 8–10 minute pentru o problemă de la Subiectul III.",
+    "keyPoints": [
+     "Începe cu itemii siguri; revino la cei grei.",
+     "La Subiectul III scrie toate etapele: baremul punctează pașii, nu doar rezultatul.",
+     "Rezervă ultimele 10 minute pentru verificare."
+    ],
+    "formulas": [],
+    "example": "Strategie: Subiectul I în 20 de minute, Subiectul II în 25, Subiectul III în 60, verificare 15."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ro-en8-m-i01",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Rezultatul calculului 24 − 6 · 3 este:",
+   "choices": [
+    "54",
+    "6",
+    "18",
+    "12"
+   ],
+   "correct": 1,
+   "explanation": "Înmulțirea se face înaintea scăderii: 6 · 3 = 18, apoi 24 − 18 = 6.",
+   "steps": [
+    "Identifică ordinea operațiilor: întâi înmulțirea.",
+    "6 · 3 = 18.",
+    "24 − 18 = 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i02",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Media aritmetică a numerelor 7, 11 și 15 este:",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "33"
+   ],
+   "correct": 1,
+   "explanation": "(7 + 11 + 15) : 3 = 33 : 3 = 11.",
+   "steps": [
+    "Adună numerele: 33.",
+    "Împarte la numărul lor: 33 : 3 = 11."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i03",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Dacă a/6 = 5/3, atunci numărul a este:",
+   "choices": [
+    "10",
+    "15",
+    "8",
+    "2,5"
+   ],
+   "correct": 0,
+   "explanation": "Produsul mezilor este egal cu produsul extremilor: 3a = 30, deci a = 10.",
+   "steps": [
+    "Scrie proporția: a · 3 = 6 · 5.",
+    "3a = 30.",
+    "a = 10."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i04",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "20% din 350 este:",
+   "choices": [
+    "70",
+    "35",
+    "7",
+    "17,5"
+   ],
+   "correct": 0,
+   "explanation": "20/100 · 350 = 7000/100 = 70.",
+   "steps": [
+    "Transformă procentul în fracție: 20/100.",
+    "Înmulțește: 20 · 350 = 7000.",
+    "Împarte la 100: 70."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i05",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Cel mai mic număr natural de forma 2a7 (a este cifră) divizibil cu 3 este:",
+   "choices": [
+    "207",
+    "217",
+    "237",
+    "227"
+   ],
+   "correct": 0,
+   "explanation": "Suma cifrelor 2 + a + 7 = 9 + a trebuie să fie multiplu de 3; cea mai mică cifră este a = 0, deci 207.",
+   "steps": [
+    "Criteriul de divizibilitate cu 3: suma cifrelor.",
+    "9 + a divizibil cu 3 ⇒ a ∈ {0, 3, 6, 9}.",
+    "Cea mai mică valoare: a = 0 ⇒ 207."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i06",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Numărul √49 + √16 este egal cu:",
+   "choices": [
+    "11",
+    "√65",
+    "9",
+    "7"
+   ],
+   "correct": 0,
+   "explanation": "√49 = 7 și √16 = 4, deci suma este 11. Radicalii nu se adună sub același radical.",
+   "steps": [
+    "√49 = 7.",
+    "√16 = 4.",
+    "7 + 4 = 11."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i07",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Cel mai mare divizor comun al numerelor 18 și 24 este:",
+   "choices": [
+    "6",
+    "72",
+    "3",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "18 = 2 · 3², 24 = 2³ · 3; factorii comuni la puterea cea mai mică: 2 · 3 = 6.",
+   "steps": [
+    "Descompune: 18 = 2 · 3², 24 = 2³ · 3.",
+    "Ia factorii comuni cu exponentul cel mai mic.",
+    "(18, 24) = 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i08",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Cel mai mic multiplu comun al numerelor 6 și 8 este:",
+   "choices": [
+    "24",
+    "48",
+    "14",
+    "2"
+   ],
+   "correct": 0,
+   "explanation": "6 = 2 · 3, 8 = 2³; toți factorii la puterea cea mai mare: 2³ · 3 = 24.",
+   "steps": [
+    "Descompune: 6 = 2 · 3, 8 = 2³.",
+    "Ia toți factorii cu exponentul cel mai mare.",
+    "[6, 8] = 24."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i09",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Soluția ecuației 3x − 5 = 16 este:",
+   "choices": [
+    "7",
+    "11/3",
+    "3",
+    "21"
+   ],
+   "correct": 0,
+   "explanation": "3x = 21, deci x = 7. Verificare: 3 · 7 − 5 = 16.",
+   "steps": [
+    "Adună 5 în ambii membri: 3x = 21.",
+    "Împarte la 3: x = 7.",
+    "Verifică: 21 − 5 = 16."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i10",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Mulțimea A = {x ∈ ℝ | −2 ≤ x < 5} scrisă ca interval este:",
+   "choices": [
+    "[−2; 5)",
+    "(−2; 5]",
+    "(−2; 5)",
+    "[−2; 5]"
+   ],
+   "correct": 0,
+   "explanation": "„≤” înseamnă capăt inclus (paranteză dreaptă), „<” înseamnă capăt exclus (paranteză rotundă).",
+   "steps": [
+    "−2 este inclus: [−2.",
+    "5 este exclus: 5)."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i11",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Numărul elementelor mulțimii {x ∈ ℕ | 3 < x ≤ 9} este:",
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "9"
+   ],
+   "correct": 0,
+   "explanation": "Elementele sunt 4, 5, 6, 7, 8, 9: șase numere.",
+   "steps": [
+    "3 nu este inclus, 9 este inclus.",
+    "Listează: 4, 5, 6, 7, 8, 9.",
+    "Numără: 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i12",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Valoarea expresiei (−3)² − 2³ este:",
+   "choices": [
+    "1",
+    "−17",
+    "17",
+    "−1"
+   ],
+   "correct": 0,
+   "explanation": "(−3)² = 9 (exponent par), 2³ = 8, iar 9 − 8 = 1.",
+   "steps": [
+    "(−3)² = 9.",
+    "2³ = 8.",
+    "9 − 8 = 1."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i13",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Dacă x + y = 12 și x − y = 4, atunci x este egal cu:",
+   "choices": [
+    "8",
+    "4",
+    "6",
+    "16"
+   ],
+   "correct": 0,
+   "explanation": "Adunând relațiile: 2x = 16, deci x = 8 (și y = 4).",
+   "steps": [
+    "Adună ecuațiile: 2x = 16.",
+    "x = 8.",
+    "Verifică: 8 + 4 = 12, 8 − 4 = 4."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i14",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Un produs costă 80 de lei. După o ieftinire cu 15%, produsul costă:",
+   "choices": [
+    "68 de lei",
+    "65 de lei",
+    "72 de lei",
+    "12 lei"
+   ],
+   "correct": 0,
+   "explanation": "15% din 80 = 12 lei; 80 − 12 = 68 de lei.",
+   "steps": [
+    "Calculează reducerea: 15/100 · 80 = 12.",
+    "Scade: 80 − 12 = 68."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i15",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Rezultatul calculului 2⁵ : 2³ este:",
+   "choices": [
+    "4",
+    "2",
+    "8",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "La împărțirea puterilor cu aceeași bază se scad exponenții: 2⁵⁻³ = 2² = 4.",
+   "steps": [
+    "Aceeași bază: scazi exponenții.",
+    "2² = 4."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i16",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Inversul numărului 0,25 este:",
+   "choices": [
+    "4",
+    "−0,25",
+    "2,5",
+    "1/4"
+   ],
+   "correct": 0,
+   "explanation": "0,25 = 1/4, iar inversul lui 1/4 este 4 (produsul lor este 1).",
+   "steps": [
+    "Scrie 0,25 = 1/4.",
+    "Inversul: 4/1 = 4."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i17",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Raportul dintre 45 de minute și 2 ore, scris ca fracție ireductibilă, este:",
+   "choices": [
+    "3/8",
+    "45/2",
+    "3/4",
+    "8/3"
+   ],
+   "correct": 0,
+   "explanation": "Aceeași unitate: 2 ore = 120 min. 45/120 = 3/8.",
+   "steps": [
+    "Transformă în minute: 2 h = 120 min.",
+    "45/120, simplifică prin 15: 3/8."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i18",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Numerele a și b sunt direct proporționale cu 2 și 3, iar a + b = 35. Numărul b este:",
+   "choices": [
+    "21",
+    "14",
+    "7",
+    "15"
+   ],
+   "correct": 0,
+   "explanation": "a/2 = b/3 = k ⇒ 5k = 35, k = 7, b = 21.",
+   "steps": [
+    "Notează a = 2k, b = 3k.",
+    "5k = 35 ⇒ k = 7.",
+    "b = 3 · 7 = 21."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i19",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Modulul numărului −7,5 este:",
+   "choices": [
+    "7,5",
+    "−7,5",
+    "0",
+    "75"
+   ],
+   "correct": 0,
+   "explanation": "Modulul este distanța până la 0, deci este nenegativ: |−7,5| = 7,5.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i20",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Media geometrică a numerelor 4 și 9 este:",
+   "choices": [
+    "6",
+    "6,5",
+    "13",
+    "36"
+   ],
+   "correct": 0,
+   "explanation": "mg = √(4 · 9) = √36 = 6.",
+   "steps": [
+    "Produsul: 36.",
+    "Radicalul: √36 = 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i21",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Dacă 5 caiete costă 35 de lei, atunci 8 caiete de același fel costă:",
+   "choices": [
+    "56 de lei",
+    "40 de lei",
+    "48 de lei",
+    "63 de lei"
+   ],
+   "correct": 0,
+   "explanation": "Un caiet costă 35 : 5 = 7 lei; 8 caiete costă 56 de lei.",
+   "steps": [
+    "Preț unitar: 7 lei.",
+    "8 · 7 = 56."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i22",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Se aruncă un zar. Probabilitatea de a obține un număr par este:",
+   "choices": [
+    "1/2",
+    "1/3",
+    "1/6",
+    "2/3"
+   ],
+   "correct": 0,
+   "explanation": "Cazuri favorabile: 2, 4, 6 (trei); cazuri posibile: șase. P = 3/6 = 1/2.",
+   "steps": [
+    "Cazuri posibile: 6.",
+    "Cazuri favorabile: 3.",
+    "P = 3/6 = 1/2."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i23",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Într-o urnă sunt 4 bile albe și 6 bile negre. Probabilitatea de a extrage o bilă albă este:",
+   "choices": [
+    "2/5",
+    "2/3",
+    "3/5",
+    "1/4"
+   ],
+   "correct": 0,
+   "explanation": "P = 4/10 = 2/5.",
+   "steps": [
+    "Total bile: 10.",
+    "Favorabile: 4.",
+    "4/10 = 2/5."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i24",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Expresia (x + 3)² este egală cu:",
+   "choices": [
+    "x² + 6x + 9",
+    "x² + 9",
+    "x² + 3x + 9",
+    "x² + 6x + 6"
+   ],
+   "correct": 0,
+   "explanation": "(a + b)² = a² + 2ab + b², deci x² + 2 · 3 · x + 9 = x² + 6x + 9.",
+   "steps": [
+    "Aplică formula pătratului sumei.",
+    "2 · x · 3 = 6x."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i25",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Rezultatul calculului √12 · √3 este:",
+   "choices": [
+    "6",
+    "√15",
+    "36",
+    "3√2"
+   ],
+   "correct": 0,
+   "explanation": "√12 · √3 = √36 = 6.",
+   "steps": [
+    "√a · √b = √(ab).",
+    "√36 = 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i26",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Se consideră funcția f: ℝ → ℝ, f(x) = 2x − 1. Valoarea f(3) este:",
+   "choices": [
+    "5",
+    "7",
+    "6",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "f(3) = 2 · 3 − 1 = 5.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i27",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Care punct aparține graficului funcției f: ℝ → ℝ, f(x) = 2x − 1?",
+   "choices": [
+    "A(1; 1)",
+    "B(0; 1)",
+    "C(2; 2)",
+    "D(−1; 1)"
+   ],
+   "correct": 0,
+   "explanation": "f(1) = 1, deci A(1; 1) ∈ Gf. Pentru celelalte: f(0) = −1, f(2) = 3, f(−1) = −3.",
+   "steps": [
+    "Un punct M(a; b) ∈ Gf dacă f(a) = b.",
+    "Verifică pe rând: f(1) = 1."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i28",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Numărul de 3 ori mai mare decât 1,5 este:",
+   "choices": [
+    "4,5",
+    "0,5",
+    "1,8",
+    "4,15"
+   ],
+   "correct": 0,
+   "explanation": "„De 3 ori mai mare” înseamnă înmulțire: 1,5 · 3 = 4,5.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i29",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Mulțimea soluțiilor naturale ale inecuației 2x + 1 < 7 este:",
+   "choices": [
+    "{0, 1, 2}",
+    "{1, 2}",
+    "{0, 1, 2, 3}",
+    "{3}"
+   ],
+   "correct": 0,
+   "explanation": "2x < 6 ⇒ x < 3; numerele naturale mai mici decât 3 sunt 0, 1, 2.",
+   "steps": [
+    "2x < 6.",
+    "x < 3.",
+    "x ∈ ℕ ⇒ {0, 1, 2}."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i30",
+   "type": "single",
+   "chapter": "algebra",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Descompunerea în factori a expresiei x² − 9 este:",
+   "choices": [
+    "(x − 3)(x + 3)",
+    "(x − 9)(x + 1)",
+    "(x − 3)²",
+    "x(x − 9)"
+   ],
+   "correct": 0,
+   "explanation": "Diferența de pătrate: a² − b² = (a − b)(a + b), cu b = 3.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i31",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Forma raționalizată a numărului 6/√3 este:",
+   "choices": [
+    "2√3",
+    "√3",
+    "3√2",
+    "6√3"
+   ],
+   "correct": 0,
+   "explanation": "6/√3 = 6√3/3 = 2√3.",
+   "steps": [
+    "Amplifică cu √3: 6√3/3.",
+    "Simplifică: 2√3."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i32",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Media aritmetică a două numere este 15. Dacă unul dintre numere este 12, celălalt este:",
+   "choices": [
+    "18",
+    "3",
+    "15",
+    "27"
+   ],
+   "correct": 0,
+   "explanation": "Suma numerelor este 2 · 15 = 30, deci celălalt este 30 − 12 = 18.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i33",
+   "type": "single",
+   "chapter": "numbers",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Rezultatul calculului 1/2 + 1/3 este:",
+   "choices": [
+    "5/6",
+    "2/5",
+    "1/6",
+    "2/6"
+   ],
+   "correct": 0,
+   "explanation": "Numitor comun 6: 3/6 + 2/6 = 5/6. Nu se adună numitorii.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-i34",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Într-o clasă sunt 12 fete și 18 băieți. Procentul fetelor din clasă este:",
+   "choices": [
+    "40%",
+    "12%",
+    "60%",
+    "66%"
+   ],
+   "correct": 0,
+   "explanation": "12/30 = 0,4 = 40%.",
+   "steps": [
+    "Total elevi: 30.",
+    "12/30 = 2/5 = 40%."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i35",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Media aritmetică a notelor 6, 7, 7, 9 și 10 este:",
+   "choices": [
+    "7,8",
+    "7",
+    "8",
+    "39"
+   ],
+   "correct": 0,
+   "explanation": "Suma notelor este 39, iar 39 : 5 = 7,8.",
+   "steps": [
+    "Adună notele: 39.",
+    "Împarte la 5: 7,8."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i36",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 2,
+   "time": 180,
+   "points": 5,
+   "prompt": "Într-o cutie sunt 3 bile roșii, 5 bile albe și 2 bile verzi. Probabilitatea de a extrage o bilă care NU este albă este:",
+   "choices": [
+    "1/2",
+    "1/5",
+    "3/10",
+    "7/10"
+   ],
+   "correct": 0,
+   "explanation": "Bile care nu sunt albe: 3 + 2 = 5 din 10, deci P = 5/10 = 1/2.",
+   "steps": [
+    "Total: 10 bile.",
+    "Favorabile: roșii + verzi = 5.",
+    "P = 5/10 = 1/2."
+   ]
+  },
+  {
+   "id": "ro-en8-m-i37",
+   "type": "single",
+   "chapter": "data",
+   "part": "I",
+   "difficulty": 1,
+   "time": 180,
+   "points": 5,
+   "prompt": "Un elev a citit 12 pagini luni, 18 pagini marți și 15 pagini miercuri. În medie, elevul a citit pe zi:",
+   "choices": [
+    "15 pagini",
+    "45 de pagini",
+    "14 pagini",
+    "16 pagini"
+   ],
+   "correct": 0,
+   "explanation": "(12 + 18 + 15) : 3 = 45 : 3 = 15 pagini.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii01",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Complementul unghiului cu măsura de 35° are măsura:",
+   "choices": [
+    "55°",
+    "145°",
+    "65°",
+    "35°"
+   ],
+   "correct": 0,
+   "explanation": "Unghiurile complementare au suma 90°: 90° − 35° = 55°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii02",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Suplementul unghiului cu măsura de 120° are măsura:",
+   "choices": [
+    "60°",
+    "30°",
+    "240°",
+    "120°"
+   ],
+   "correct": 0,
+   "explanation": "Unghiurile suplementare au suma 180°: 180° − 120° = 60°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii03",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "În triunghiul ABC, m(∢A) = 50° și m(∢B) = 60°. Măsura unghiului C este:",
+   "choices": [
+    "70°",
+    "80°",
+    "110°",
+    "90°"
+   ],
+   "correct": 0,
+   "explanation": "Suma unghiurilor unui triunghi este 180°: 180° − 110° = 70°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii04",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Ipotenuza are lungimea:",
+   "choices": [
+    "10 cm",
+    "14 cm",
+    "7 cm",
+    "12 cm"
+   ],
+   "correct": 0,
+   "explanation": "Teorema lui Pitagora: i² = 36 + 64 = 100, i = 10 cm.",
+   "steps": [
+    "i² = c₁² + c₂².",
+    "i² = 100.",
+    "i = 10 cm."
+   ]
+  },
+  {
+   "id": "ro-en8-m-ii05",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Aria unui triunghi dreptunghic cu catetele de 6 cm și 8 cm este:",
+   "choices": [
+    "24 cm²",
+    "48 cm²",
+    "14 cm²",
+    "10 cm²"
+   ],
+   "correct": 0,
+   "explanation": "A = c₁ · c₂ / 2 = 48 / 2 = 24 cm².",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii06",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Perimetrul unui pătrat cu latura de 7 cm este:",
+   "choices": [
+    "28 cm",
+    "49 cm",
+    "14 cm",
+    "21 cm"
+   ],
+   "correct": 0,
+   "explanation": "P = 4l = 28 cm (49 cm² ar fi aria).",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii07",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Aria unui dreptunghi cu dimensiunile de 9 cm și 4 cm este:",
+   "choices": [
+    "36 cm²",
+    "26 cm²",
+    "13 cm²",
+    "18 cm²"
+   ],
+   "correct": 0,
+   "explanation": "A = L · l = 36 cm² (26 cm este perimetrul).",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii08",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Diagonala unui pătrat cu latura de 5 cm are lungimea:",
+   "choices": [
+    "5√2 cm",
+    "10 cm",
+    "25 cm",
+    "5 cm"
+   ],
+   "correct": 0,
+   "explanation": "d = l√2 = 5√2 cm (Pitagora în triunghiul isoscel dreptunghic).",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii09",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Aria unui disc cu raza de 3 cm este:",
+   "choices": [
+    "9π cm²",
+    "6π cm²",
+    "3π cm²",
+    "9 cm²"
+   ],
+   "correct": 0,
+   "explanation": "A = πr² = 9π cm²; 6π cm ar fi lungimea cercului.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii10",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Lungimea unui cerc cu raza de 4 cm este:",
+   "choices": [
+    "8π cm",
+    "16π cm",
+    "4π cm",
+    "8 cm"
+   ],
+   "correct": 0,
+   "explanation": "L = 2πr = 8π cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii11",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Aria unui triunghi echilateral cu latura de 6 cm este:",
+   "choices": [
+    "9√3 cm²",
+    "18 cm²",
+    "36√3 cm²",
+    "6√3 cm²"
+   ],
+   "correct": 0,
+   "explanation": "A = l²√3/4 = 36√3/4 = 9√3 cm².",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii12",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Înălțimea unui triunghi echilateral cu latura de 6 cm are lungimea:",
+   "choices": [
+    "3√3 cm",
+    "6√3 cm",
+    "3 cm",
+    "√3 cm"
+   ],
+   "correct": 0,
+   "explanation": "h = l√3/2 = 3√3 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii13",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un trapez are bazele de 10 cm și 6 cm și înălțimea de 4 cm. Aria trapezului este:",
+   "choices": [
+    "32 cm²",
+    "64 cm²",
+    "40 cm²",
+    "20 cm²"
+   ],
+   "correct": 0,
+   "explanation": "A = (B + b) · h / 2 = 16 · 4 / 2 = 32 cm².",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii14",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un romb are diagonalele de 6 cm și 8 cm. Latura rombului are lungimea:",
+   "choices": [
+    "5 cm",
+    "7 cm",
+    "10 cm",
+    "14 cm"
+   ],
+   "correct": 0,
+   "explanation": "Diagonalele rombului sunt perpendiculare și se înjumătățesc: l² = 3² + 4² = 25, l = 5 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii15",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Volumul unui cub cu muchia de 3 cm este:",
+   "choices": [
+    "27 cm³",
+    "9 cm³",
+    "54 cm³",
+    "18 cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = l³ = 27 cm³.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii16",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Aria totală a unui cub cu muchia de 4 cm este:",
+   "choices": [
+    "96 cm²",
+    "64 cm²",
+    "16 cm²",
+    "48 cm²"
+   ],
+   "correct": 0,
+   "explanation": "At = 6l² = 6 · 16 = 96 cm².",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii17",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Volumul unui paralelipiped dreptunghic cu dimensiunile 2 cm, 3 cm și 4 cm este:",
+   "choices": [
+    "24 cm³",
+    "9 cm³",
+    "52 cm³",
+    "26 cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = L · l · h = 24 cm³ (52 cm² este aria totală).",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii18",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Diagonala unui cub cu muchia de 2 cm are lungimea:",
+   "choices": [
+    "2√3 cm",
+    "2√2 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "correct": 0,
+   "explanation": "d = l√3 = 2√3 cm (2√2 cm este diagonala unei fețe).",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii19",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un paralelipiped dreptunghic are dimensiunile 3 cm, 4 cm și 12 cm. Diagonala lui are lungimea:",
+   "choices": [
+    "13 cm",
+    "19 cm",
+    "12 cm",
+    "169 cm"
+   ],
+   "correct": 0,
+   "explanation": "d = √(9 + 16 + 144) = √169 = 13 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii20",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Volumul unui cilindru circular drept cu raza de 2 cm și înălțimea de 5 cm este:",
+   "choices": [
+    "20π cm³",
+    "10π cm³",
+    "40π cm³",
+    "20 cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = πR²h = π · 4 · 5 = 20π cm³.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii21",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un con circular drept are raza de 3 cm și înălțimea de 4 cm. Generatoarea conului are lungimea:",
+   "choices": [
+    "5 cm",
+    "7 cm",
+    "25 cm",
+    "√7 cm"
+   ],
+   "correct": 0,
+   "explanation": "G² = R² + h² = 9 + 16 = 25, G = 5 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii22",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Volumul unui con circular drept cu raza de 3 cm și înălțimea de 4 cm este:",
+   "choices": [
+    "12π cm³",
+    "36π cm³",
+    "15π cm³",
+    "24π cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = πR²h/3 = π · 9 · 4 / 3 = 12π cm³.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii23",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Volumul unei sfere cu raza de 3 cm este:",
+   "choices": [
+    "36π cm³",
+    "12π cm³",
+    "27π cm³",
+    "108π cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = 4πR³/3 = 4π · 27 / 3 = 36π cm³.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii24",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "O piramidă patrulateră regulată are latura bazei de 6 cm și înălțimea de 4 cm. Volumul piramidei este:",
+   "choices": [
+    "48 cm³",
+    "144 cm³",
+    "72 cm³",
+    "24 cm³"
+   ],
+   "correct": 0,
+   "explanation": "V = Ab · h / 3 = 36 · 4 / 3 = 48 cm³.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii25",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 3,
+   "time": 240,
+   "points": 5,
+   "prompt": "O piramidă patrulateră regulată are latura bazei de 6 cm și înălțimea de 4 cm. Apotema piramidei are lungimea:",
+   "choices": [
+    "5 cm",
+    "7 cm",
+    "4 cm",
+    "√52 cm"
+   ],
+   "correct": 0,
+   "explanation": "Apotema bazei este 3 cm; ap² = 4² + 3² = 25, ap = 5 cm.",
+   "steps": [
+    "Apotema bazei = l/2 = 3 cm.",
+    "Triunghi dreptunghic: înălțime, apotema bazei, apotema piramidei.",
+    "ap = √(16 + 9) = 5 cm."
+   ]
+  },
+  {
+   "id": "ro-en8-m-ii26",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Numărul muchiilor unui cub este:",
+   "choices": [
+    "12",
+    "8",
+    "6",
+    "24"
+   ],
+   "correct": 0,
+   "explanation": "Cubul are 8 vârfuri, 6 fețe și 12 muchii.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii27",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "O prismă triunghiulară are numărul fețelor egal cu:",
+   "choices": [
+    "5",
+    "6",
+    "9",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "Două baze triunghiulare și trei fețe laterale: 5 fețe.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii28",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "În triunghiul ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = 14 cm. Lungimea segmentului MN este:",
+   "choices": [
+    "7 cm",
+    "14 cm",
+    "28 cm",
+    "3,5 cm"
+   ],
+   "correct": 0,
+   "explanation": "Linia mijlocie este jumătate din latura paralelă cu ea: MN = BC/2 = 7 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii29",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Un unghi înscris într-un semicerc are măsura:",
+   "choices": [
+    "90°",
+    "180°",
+    "45°",
+    "60°"
+   ],
+   "correct": 0,
+   "explanation": "Unghiul înscris are jumătate din măsura arcului cuprins: 180°/2 = 90°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii30",
+   "type": "single",
+   "chapter": "geometry3d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Două drepte perpendiculare pe același plan sunt:",
+   "choices": [
+    "paralele",
+    "perpendiculare",
+    "concurente",
+    "necoplanare"
+   ],
+   "correct": 0,
+   "explanation": "Teoremă: două drepte perpendiculare pe același plan sunt paralele.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii31",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 1,
+   "time": 240,
+   "points": 5,
+   "prompt": "Valoarea lui sin 30° este:",
+   "choices": [
+    "1/2",
+    "√3/2",
+    "√2/2",
+    "1"
+   ],
+   "correct": 0,
+   "explanation": "sin 30° = 1/2; √3/2 este sin 60°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-ii32",
+   "type": "single",
+   "chapter": "geometry2d",
+   "part": "II",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "prompt": "Într-un triunghi dreptunghic, un unghi ascuțit are 30°, iar ipotenuza are 12 cm. Cateta opusă unghiului de 30° are lungimea:",
+   "choices": [
+    "6 cm",
+    "12 cm",
+    "6√3 cm",
+    "4 cm"
+   ],
+   "correct": 0,
+   "explanation": "Teorema unghiului de 30°: cateta opusă este jumătate din ipotenuză, 6 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-iii01",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră expresia E(x) = (x + 2)² − (x − 1)(x + 1) − 4x, unde x este număr real.\na) Arată că E(x) = 5 pentru orice număr real x.\nb) Calculează E(2026).",
+   "barem": [
+    {
+     "text": "a) (x + 2)² = x² + 4x + 4",
+     "points": 1
+    },
+    {
+     "text": "a) (x − 1)(x + 1) = x² − 1",
+     "points": 1
+    },
+    {
+     "text": "a) Reducerea termenilor asemenea: E(x) = 5",
+     "points": 1
+    },
+    {
+     "text": "b) E(2026) = 5, deoarece expresia nu depinde de x",
+     "points": 2
+    }
+   ],
+   "explanation": "a) E(x) = x² + 4x + 4 − x² + 1 − 4x = 5. b) E(2026) = 5."
+  },
+  {
+   "id": "ro-en8-m-iii02",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f: ℝ → ℝ, f(x) = x − 3.\na) Arată că punctul A(5; 2) aparține graficului funcției f.\nb) Calculează aria triunghiului determinat de graficul funcției f și axele de coordonate.",
+   "barem": [
+    {
+     "text": "a) f(5) = 5 − 3 = 2, deci A ∈ Gf",
+     "points": 2
+    },
+    {
+     "text": "b) Gf ∩ Ox: f(x) = 0 ⇒ punctul (3; 0)",
+     "points": 1
+    },
+    {
+     "text": "b) Gf ∩ Oy: f(0) = −3 ⇒ punctul (0; −3)",
+     "points": 1
+    },
+    {
+     "text": "b) Aria = 3 · 3 / 2 = 4,5 unități de arie",
+     "points": 1
+    }
+   ],
+   "explanation": "Triunghiul are catetele de lungimi 3 și 3 pe axe, deci aria este 9/2 = 4,5."
+  },
+  {
+   "id": "ro-en8-m-iii03",
+   "type": "open",
+   "chapter": "numbers",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Un elev a citit o carte în trei zile. În prima zi a citit 30% din numărul paginilor, a doua zi 40% din paginile rămase, iar a treia zi ultimele 84 de pagini.\na) Este posibil ca această carte să aibă 100 de pagini? Justifică.\nb) Determină numărul paginilor cărții.",
+   "barem": [
+    {
+     "text": "a) Pentru 100 de pagini: 30 în prima zi, 28 a doua zi, rămân 42 ≠ 84",
+     "points": 2
+    },
+    {
+     "text": "b) După prima zi rămân 70% din pagini; a doua zi se citesc 28% din total",
+     "points": 1
+    },
+    {
+     "text": "b) A treia zi: 42% din numărul paginilor = 84",
+     "points": 1
+    },
+    {
+     "text": "b) Cartea are 200 de pagini",
+     "points": 1
+    }
+   ],
+   "explanation": "0,7N − 0,28N = 0,42N = 84 ⇒ N = 200. Verificare: 60 + 56 + 84 = 200."
+  },
+  {
+   "id": "ro-en8-m-iii04",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "III",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Suma a două numere naturale este 48, iar unul dintre ele este de trei ori mai mare decât celălalt.\na) Poate unul dintre numere să fie 15? Justifică.\nb) Determină cele două numere.",
+   "barem": [
+    {
+     "text": "a) Dacă 15 este numărul mic, suma ar fi 60; dacă 15 este numărul mare, celălalt este 5 și suma este 20; în ambele cazuri suma ≠ 48, deci nu",
+     "points": 2
+    },
+    {
+     "text": "b) Notație corectă și ecuația x + 3x = 48",
+     "points": 1
+    },
+    {
+     "text": "b) x = 12",
+     "points": 1
+    },
+    {
+     "text": "b) Numerele sunt 12 și 36",
+     "points": 1
+    }
+   ],
+   "explanation": "4x = 48 ⇒ x = 12, iar celălalt număr este 36."
+  },
+  {
+   "id": "ro-en8-m-iii05",
+   "type": "open",
+   "chapter": "numbers",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră numerele a = √18 − √8 și b = √50 − 3√2.\na) Arată că a = √2.\nb) Calculează (a + b)².",
+   "barem": [
+    {
+     "text": "a) √18 = 3√2 și √8 = 2√2",
+     "points": 1
+    },
+    {
+     "text": "a) a = 3√2 − 2√2 = √2",
+     "points": 1
+    },
+    {
+     "text": "b) b = 5√2 − 3√2 = 2√2",
+     "points": 1
+    },
+    {
+     "text": "b) a + b = 3√2",
+     "points": 1
+    },
+    {
+     "text": "b) (a + b)² = 18",
+     "points": 1
+    }
+   ],
+   "explanation": "Scoaterea factorilor de sub radical: √18 = 3√2, √8 = 2√2, √50 = 5√2. (3√2)² = 9 · 2 = 18."
+  },
+  {
+   "id": "ro-en8-m-iii06",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "III",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră mulțimea A = {x ∈ ℝ | |2x − 1| ≤ 5}.\na) Arată că 3 ∈ A.\nb) Determină mulțimea A ∩ ℤ.",
+   "barem": [
+    {
+     "text": "a) |2 · 3 − 1| = 5 ≤ 5, deci 3 ∈ A",
+     "points": 1
+    },
+    {
+     "text": "b) −5 ≤ 2x − 1 ≤ 5",
+     "points": 1
+    },
+    {
+     "text": "b) −2 ≤ x ≤ 3, adică A = [−2; 3]",
+     "points": 2
+    },
+    {
+     "text": "b) A ∩ ℤ = {−2, −1, 0, 1, 2, 3}",
+     "points": 1
+    }
+   ],
+   "explanation": "Inegalitatea cu modul se scrie dublă: −5 ≤ 2x − 1 ≤ 5 ⇒ −4 ≤ 2x ≤ 6 ⇒ −2 ≤ x ≤ 3."
+  },
+  {
+   "id": "ro-en8-m-iii07",
+   "type": "open",
+   "chapter": "geometry2d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Triunghiul ABC este dreptunghic în A, cu AB = 9 cm și AC = 12 cm. Fie AD ⊥ BC, D ∈ BC.\na) Arată că BC = 15 cm.\nb) Calculează lungimea segmentului AD.",
+   "barem": [
+    {
+     "text": "a) Teorema lui Pitagora: BC² = 81 + 144 = 225, BC = 15 cm",
+     "points": 2
+    },
+    {
+     "text": "b) AD = AB · AC / BC (sau din arie)",
+     "points": 2
+    },
+    {
+     "text": "b) AD = 108/15 = 7,2 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Aria triunghiului: AB · AC / 2 = BC · AD / 2 ⇒ AD = 9 · 12 / 15 = 7,2 cm."
+  },
+  {
+   "id": "ro-en8-m-iii08",
+   "type": "open",
+   "chapter": "geometry2d",
+   "part": "III",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "prompt": "Dreptunghiul ABCD are AB = 16 cm și BC = 12 cm. Punctul M este mijlocul laturii CD.\na) Calculează aria triunghiului ABM.\nb) Arată că AM = BM și calculează lungimea segmentului AM.",
+   "barem": [
+    {
+     "text": "a) Înălțimea din M pe AB are 12 cm",
+     "points": 1
+    },
+    {
+     "text": "a) Aria ABM = 16 · 12 / 2 = 96 cm²",
+     "points": 1
+    },
+    {
+     "text": "b) Triunghiurile ADM și BCM sunt congruente (C.C.), deci AM = BM",
+     "points": 1
+    },
+    {
+     "text": "b) AM² = AD² + DM² = 144 + 64 = 208",
+     "points": 1
+    },
+    {
+     "text": "b) AM = 4√13 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "DM = CD/2 = 8 cm; √208 = √(16 · 13) = 4√13."
+  },
+  {
+   "id": "ro-en8-m-iii09",
+   "type": "open",
+   "chapter": "geometry2d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Trapezul isoscel ABCD are bazele AB = 20 cm și CD = 8 cm, iar laturile neparalele au 10 cm.\na) Calculează înălțimea trapezului.\nb) Calculează aria trapezului.",
+   "barem": [
+    {
+     "text": "a) Proiecția laturii neparalele pe baza mare: (20 − 8)/2 = 6 cm",
+     "points": 1
+    },
+    {
+     "text": "a) Înălțimea: h² = 100 − 36, h = 8 cm",
+     "points": 2
+    },
+    {
+     "text": "b) A = (20 + 8) · 8 / 2",
+     "points": 1
+    },
+    {
+     "text": "b) A = 112 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "Se coboară înălțimile din D și C; triunghiurile dreptunghice formate au cateta de 6 cm și ipotenuza de 10 cm."
+  },
+  {
+   "id": "ro-en8-m-iii10",
+   "type": "open",
+   "chapter": "geometry2d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Cercul de centru O are raza de 10 cm, iar AB este o coardă cu lungimea de 16 cm.\na) Calculează distanța de la punctul O la dreapta AB.\nb) Calculează aria triunghiului AOB.",
+   "barem": [
+    {
+     "text": "a) Perpendiculara din O pe coardă o împarte în două: AM = 8 cm",
+     "points": 1
+    },
+    {
+     "text": "a) OM² = 100 − 64, OM = 6 cm",
+     "points": 2
+    },
+    {
+     "text": "b) Aria AOB = AB · OM / 2",
+     "points": 1
+    },
+    {
+     "text": "b) Aria = 48 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "Triunghiul AOM este dreptunghic în M, cu OA = 10 cm și AM = 8 cm."
+  },
+  {
+   "id": "ro-en8-m-iii11",
+   "type": "open",
+   "chapter": "geometry3d",
+   "part": "III",
+   "difficulty": 1,
+   "time": 600,
+   "points": 5,
+   "prompt": "Cubul ABCDA′B′C′D′ are muchia de 6 cm.\na) Calculează aria totală a cubului.\nb) Calculează lungimea diagonalei AC′.",
+   "barem": [
+    {
+     "text": "a) At = 6 · 6²",
+     "points": 1
+    },
+    {
+     "text": "a) At = 216 cm²",
+     "points": 1
+    },
+    {
+     "text": "b) AC = 6√2 cm (diagonala bazei)",
+     "points": 1
+    },
+    {
+     "text": "b) AC′² = AC² + CC′² = 72 + 36 = 108",
+     "points": 1
+    },
+    {
+     "text": "b) AC′ = 6√3 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Diagonala cubului este l√3."
+  },
+  {
+   "id": "ro-en8-m-iii12",
+   "type": "open",
+   "chapter": "geometry3d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Piramida patrulateră regulată VABCD are latura bazei de 12 cm și înălțimea VO = 8 cm.\na) Calculează apotema piramidei.\nb) Calculează aria laterală a piramidei.",
+   "barem": [
+    {
+     "text": "a) Apotema bazei OM = 6 cm",
+     "points": 1
+    },
+    {
+     "text": "a) ap² = 8² + 6², ap = 10 cm",
+     "points": 2
+    },
+    {
+     "text": "b) Al = Pb · ap / 2",
+     "points": 1
+    },
+    {
+     "text": "b) Al = 48 · 10 / 2 = 240 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "În triunghiul VOM, dreptunghic în O: VM = √(64 + 36) = 10 cm."
+  },
+  {
+   "id": "ro-en8-m-iii13",
+   "type": "open",
+   "chapter": "geometry3d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Un acvariu în formă de paralelipiped dreptunghic are lungimea de 50 cm, lățimea de 30 cm și înălțimea de 40 cm.\na) Câți litri de apă încap în acvariu?\nb) În acvariul gol se toarnă 45 de litri de apă. La ce înălțime ajunge apa?",
+   "barem": [
+    {
+     "text": "a) V = 50 · 30 · 40 = 60 000 cm³",
+     "points": 1
+    },
+    {
+     "text": "a) 60 000 cm³ = 60 L (1 L = 1 dm³ = 1000 cm³)",
+     "points": 1
+    },
+    {
+     "text": "b) 45 L = 45 000 cm³",
+     "points": 1
+    },
+    {
+     "text": "b) Aria bazei = 1500 cm²; h = 45 000 : 1500",
+     "points": 1
+    },
+    {
+     "text": "b) h = 30 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Volumul apei este aria bazei înmulțită cu înălțimea apei."
+  },
+  {
+   "id": "ro-en8-m-iii14",
+   "type": "open",
+   "chapter": "geometry3d",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Un con circular drept are raza bazei de 6 cm și generatoarea de 10 cm.\na) Calculează înălțimea conului.\nb) Calculează volumul conului.",
+   "barem": [
+    {
+     "text": "a) h² = G² − R²",
+     "points": 1
+    },
+    {
+     "text": "a) h = 8 cm",
+     "points": 1
+    },
+    {
+     "text": "b) V = πR²h/3",
+     "points": 1
+    },
+    {
+     "text": "b) V = 96π cm³",
+     "points": 2
+    }
+   ],
+   "explanation": "h = √(100 − 36) = 8 cm; V = π · 36 · 8 / 3 = 96π cm³."
+  },
+  {
+   "id": "ro-en8-m-iii15",
+   "type": "open",
+   "chapter": "numbers",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Prețul unui telefon s-a mărit cu 10%, apoi noul preț s-a micșorat cu 10%.\na) Arată că prețul final este mai mic decât prețul inițial.\nb) Dacă prețul inițial a fost 1500 de lei, calculează prețul final.",
+   "barem": [
+    {
+     "text": "a) Prețul final = p · 1,1 · 0,9 = 0,99p",
+     "points": 2
+    },
+    {
+     "text": "a) 0,99p < p",
+     "points": 1
+    },
+    {
+     "text": "b) Prețul final = 1485 de lei",
+     "points": 2
+    }
+   ],
+   "explanation": "Scumpirea și ieftinirea cu același procent nu se anulează: a doua se aplică unui preț mai mare."
+  },
+  {
+   "id": "ro-en8-m-iii16",
+   "type": "open",
+   "chapter": "algebra",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "Se consideră funcția f: ℝ → ℝ, f(x) = 2x + b, unde b este număr real, și f(1) = 5.\na) Arată că b = 3.\nb) Determină punctul de pe graficul funcției f care are abscisa egală cu ordonata.",
+   "barem": [
+    {
+     "text": "a) f(1) = 2 + b = 5",
+     "points": 1
+    },
+    {
+     "text": "a) b = 3",
+     "points": 1
+    },
+    {
+     "text": "b) Condiția f(x) = x ⇒ 2x + 3 = x",
+     "points": 2
+    },
+    {
+     "text": "b) x = −3, punctul P(−3; −3)",
+     "points": 1
+    }
+   ],
+   "explanation": "Un punct cu abscisa egală cu ordonata are forma (x; x)."
+  },
+  {
+   "id": "ro-en8-m-iii17",
+   "type": "open",
+   "chapter": "data",
+   "part": "III",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "prompt": "La un test, cei 25 de elevi ai unei clase au obținut: 4 elevi nota 6, 6 elevi nota 7, 8 elevi nota 8, 5 elevi nota 9 și 2 elevi nota 10.\na) Câți elevi au obținut cel puțin nota 8?\nb) Calculează media notelor clasei.",
+   "barem": [
+    {
+     "text": "a) 8 + 5 + 2 = 15 elevi",
+     "points": 2
+    },
+    {
+     "text": "b) Suma notelor: 24 + 42 + 64 + 45 + 20 = 195",
+     "points": 1
+    },
+    {
+     "text": "b) Media = 195 : 25",
+     "points": 1
+    },
+    {
+     "text": "b) Media = 7,8",
+     "points": 1
+    }
+   ],
+   "explanation": "„Cel puțin 8” înseamnă notele 8, 9 și 10. Media ponderată: suma produselor nota × număr de elevi, împărțită la 25."
+  },
+  {
+   "id": "ro-en8-m-n01",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează 3/4 din 120.",
+   "answer": 90,
+   "accept": [],
+   "explanation": "3/4 · 120 = 360/4 = 90.",
+   "steps": [
+    "Împarte 120 la 4: 30.",
+    "Înmulțește cu 3: 90."
+   ]
+  },
+  {
+   "id": "ro-en8-m-n02",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Rezolvă ecuația 5x + 2 = 3x + 14. Scrie valoarea lui x.",
+   "answer": 6,
+   "accept": [],
+   "explanation": "2x = 12 ⇒ x = 6. Verificare: 32 = 32.",
+   "steps": [
+    "Trece termenii cu x în stânga: 2x.",
+    "Trece numerele în dreapta: 12.",
+    "x = 6."
+   ]
+  },
+  {
+   "id": "ro-en8-m-n03",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează (2³ + 1) · 4 − 6.",
+   "answer": 30,
+   "accept": [],
+   "explanation": "(8 + 1) · 4 − 6 = 36 − 6 = 30.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n04",
+   "type": "numeric",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează aria (în cm²) unui pătrat cu diagonala de 10 cm.",
+   "answer": 50,
+   "accept": [],
+   "explanation": "A = d²/2 = 100/2 = 50 cm².",
+   "steps": [
+    "Pentru pătrat, A = d²/2.",
+    "100 : 2 = 50."
+   ]
+  },
+  {
+   "id": "ro-en8-m-n05",
+   "type": "numeric",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează ipotenuza (în cm) unui triunghi dreptunghic cu catetele de 5 cm și 12 cm.",
+   "answer": 13,
+   "accept": [],
+   "explanation": "i² = 25 + 144 = 169, i = 13 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n06",
+   "type": "numeric",
+   "chapter": "geometry3d",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Un cub are aria totală de 54 cm². Calculează volumul lui (în cm³).",
+   "answer": 27,
+   "accept": [],
+   "explanation": "6l² = 54 ⇒ l² = 9 ⇒ l = 3 cm ⇒ V = 27 cm³.",
+   "steps": [
+    "Aria unei fețe: 54 : 6 = 9.",
+    "Muchia: 3 cm.",
+    "V = 3³ = 27."
+   ]
+  },
+  {
+   "id": "ro-en8-m-n07",
+   "type": "numeric",
+   "chapter": "data",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Un elev are la matematică notele 8, 8, 8 și 10. Calculează media lor.",
+   "answer": 8.5,
+   "accept": [
+    "8,5"
+   ],
+   "explanation": "(8 + 8 + 8 + 10) : 4 = 34 : 4 = 8,5.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n08",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Câte numere naturale de două cifre sunt divizibile cu 5?",
+   "answer": 18,
+   "accept": [],
+   "explanation": "Numerele sunt 10, 15, …, 95: (95 − 10)/5 + 1 = 18.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n09",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Se consideră f: ℝ → ℝ, f(x) = −3x + 4. Calculează f(−2).",
+   "answer": 10,
+   "accept": [],
+   "explanation": "f(−2) = −3 · (−2) + 4 = 6 + 4 = 10.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n10",
+   "type": "numeric",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează diagonala (în cm) unui dreptunghi cu dimensiunile de 6 cm și 8 cm.",
+   "answer": 10,
+   "accept": [],
+   "explanation": "d² = 36 + 64 = 100, d = 10 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n11",
+   "type": "numeric",
+   "chapter": "data",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Se alege la întâmplare un număr din mulțimea {1, 2, …, 20}. Scrie probabilitatea ca numărul să fie prim (fracție sau zecimal).",
+   "answer": 0.4,
+   "accept": [
+    "2/5",
+    "0,4",
+    "40%"
+   ],
+   "explanation": "Numerele prime sunt 2, 3, 5, 7, 11, 13, 17, 19 (opt); P = 8/20 = 2/5 = 0,4.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n12",
+   "type": "numeric",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Care este suma măsurilor unghiurilor unui patrulater convex (în grade)?",
+   "answer": 360,
+   "accept": [],
+   "explanation": "Diagonala împarte patrulaterul în două triunghiuri: 2 · 180° = 360°.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n13",
+   "type": "numeric",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Un cerc are lungimea de 18π cm. Calculează raza lui (în cm).",
+   "answer": 9,
+   "accept": [],
+   "explanation": "2πr = 18π ⇒ r = 9 cm.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n14",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Calculează √0,36.",
+   "answer": 0.6,
+   "accept": [
+    "0,6"
+   ],
+   "explanation": "0,6 · 0,6 = 0,36, deci √0,36 = 0,6.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n15",
+   "type": "numeric",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 150,
+   "points": 5,
+   "prompt": "Determină numărul natural x pentru care x² = 49.",
+   "answer": 7,
+   "accept": [],
+   "explanation": "7² = 49; valoarea −7 nu este număr natural.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-n16",
+   "type": "numeric",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "prompt": "Cât la sută din 250 reprezintă 40?",
+   "answer": 16,
+   "accept": [
+    "16%"
+   ],
+   "explanation": "40/250 = 0,16 = 16%.",
+   "steps": []
+  },
+  {
+   "id": "ro-en8-m-m01",
+   "type": "match",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "prompt": "Asociază fiecare figură plană cu formula ariei ei.",
+   "pairs": [
+    [
+     "Pătrat",
+     "l²"
+    ],
+    [
+     "Dreptunghi",
+     "L · l"
+    ],
+    [
+     "Triunghi",
+     "b · h / 2"
+    ],
+    [
+     "Disc (cerc)",
+     "πr²"
+    ],
+    [
+     "Trapez",
+     "(B + b) · h / 2"
+    ]
+   ],
+   "explanation": "Formulele de arie din geometria plană (formular de clasa a VIII-a)."
+  },
+  {
+   "id": "ro-en8-m-m02",
+   "type": "match",
+   "chapter": "geometry3d",
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "prompt": "Asociază fiecare corp cu formula volumului.",
+   "pairs": [
+    [
+     "Cub",
+     "l³"
+    ],
+    [
+     "Paralelipiped dreptunghic",
+     "L · l · h"
+    ],
+    [
+     "Cilindru",
+     "πR²h"
+    ],
+    [
+     "Con",
+     "πR²h / 3"
+    ],
+    [
+     "Sferă",
+     "4πR³ / 3"
+    ]
+   ],
+   "explanation": "Piramida și conul au „/3” față de prisma, respectiv cilindrul, cu aceeași bază și înălțime."
+  },
+  {
+   "id": "ro-en8-m-m03",
+   "type": "match",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "prompt": "Asociază formula de calcul prescurtat cu rezultatul ei.",
+   "pairs": [
+    [
+     "(a + b)²",
+     "a² + 2ab + b²"
+    ],
+    [
+     "(a − b)²",
+     "a² − 2ab + b²"
+    ],
+    [
+     "(a − b)(a + b)",
+     "a² − b²"
+    ],
+    [
+     "(a + b + c)²",
+     "a² + b² + c² + 2ab + 2bc + 2ac"
+    ]
+   ],
+   "explanation": "Formulele de calcul prescurtat se folosesc în ambele sensuri: dezvoltare și descompunere."
+  },
+  {
+   "id": "ro-en8-m-m04",
+   "type": "match",
+   "chapter": "geometry2d",
+   "part": null,
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "prompt": "Asociază fiecare situație cu măsura unghiului.",
+   "pairs": [
+    [
+     "Complementul unui unghi de 40°",
+     "50°"
+    ],
+    [
+     "Suplementul unui unghi de 40°",
+     "140°"
+    ],
+    [
+     "Unghiul unui triunghi echilateral",
+     "60°"
+    ],
+    [
+     "Unghiul înscris într-un semicerc",
+     "90°"
+    ]
+   ],
+   "explanation": "Complementare: suma 90°; suplementare: suma 180°."
+  },
+  {
+   "id": "ro-en8-m-o01",
+   "type": "order",
+   "chapter": "numbers",
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "prompt": "Ordonează crescător numerele.",
+   "sequence": [
+    "3",
+    "√10",
+    "10/3",
+    "3,5"
+   ],
+   "explanation": "√10 ≈ 3,16 și 10/3 ≈ 3,33, deci 3 < √10 < 10/3 < 3,5."
+  },
+  {
+   "id": "ro-en8-m-o02",
+   "type": "order",
+   "chapter": "algebra",
+   "part": null,
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "prompt": "Ordonează pașii rezolvării ecuației 2(x − 3) = x + 4.",
+   "sequence": [
+    "Desfaci paranteza: 2x − 6 = x + 4",
+    "Separi termenii: 2x − x = 4 + 6",
+    "Reduci: x = 10",
+    "Verifici: 2 · 7 = 14 = 10 + 4"
+   ],
+   "explanation": "Rezolvarea standard: desfacerea parantezelor, separarea termenilor, reducerea, verificarea."
+  }
+ ],
+ "version": "20067e22283e2b87e50d5a0162e1d0f2272a859a65f2be6a3494fa04656daddc"
+}

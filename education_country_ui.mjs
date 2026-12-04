@@ -1,3 +1,4 @@
+import {EXAM_HUB_UI_TRANSLATIONS} from './exam_hub_locales.mjs';
 import {EDUCATION_EUROPE_COUNTRIES,EDUCATION_SCHOOL_STAGES,
  educationCountrySchoolYears,educationSubjectSchoolPlan} from './education_all_country_subject_matrix.mjs';
 import {physicsCountryGradePlan} from './physics_europe_frameworks.mjs';
@@ -380,6 +381,7 @@ function eduUiLabel(ro,en){
 }
 `+
  '(()=>{const __ks='+JSON.stringify(EDU_I18N_44_KEYS)+',__rs='+JSON.stringify(EDU_I18N_44_ROWS)+';for(const [__l,__vs] of Object.entries(__rs)){const __m=EDUCATION_UI_TRANSLATIONS[__l]||(EDUCATION_UI_TRANSLATIONS[__l]={});for(let __i=0;__i<__ks.length;__i++)if(__vs[__i])__m[__ks[__i]]=__vs[__i];}})();\n'+
+ '(()=>{const __x='+JSON.stringify(EXAM_HUB_UI_TRANSLATIONS)+';for(const [__l,__d] of Object.entries(__x)){const __m=EDUCATION_UI_TRANSLATIONS[__l]||(EDUCATION_UI_TRANSLATIONS[__l]={});for(const __k in __d)if(!__m[__k])__m[__k]=__d[__k];}})();\n'+
  'const EDU_NATIVE_STAGE_LABELS='+JSON.stringify(EDU_NATIVE_STAGE_LABELS)+';\n'+
  String.raw`
 function eduFormatCountryStageLabel(countryCode,stageId,fallbackRo,fallbackEn){
