@@ -60,6 +60,12 @@ assert.match(g9.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 5.*160217/);as
 assert.deepEqual(g9.units.map(u=>u.title),['Kompetenztraining: Wie wir Geschichte verstehen können','Die antike Welt – Griechenland und Rom','Das Mittelalter – eine 1000-jährige Epoche','Längsschnitte: Stadt und Recht']);
 for(const t of ['Kleisthenes','Ostrakismos','Noricum','Tetrarchie','Canossa','Goldene Bulle','Wiener Gesera','Rudolf IV','Hammurapi'])assert.match(JSON.stringify(g9.chapters),new RegExp(t),'GSPB 5. Klasse '+t);
 for(const r of Object.values(g9.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
+const g10=JSON.parse(readFileSync('public/education/history/authored/AT/de-10.json','utf8'));
+assert.equal(educationSubjectYearVisible('AT','history','10'),true);assert.equal(g10.stage,'medium');
+assert.match(g10.sourceTitle,/BGBl\. II Nr\. 219\/2016.*Zeitbilder 6.*185182/);assert.match(g10.labels[0],/6\. Klasse AHS-Oberstufe/);assert.match(g10.labels[7],/Sie/);
+assert.deepEqual(g10.units.map(u=>u.title),['Die frühe Neuzeit – Europa im Wandel','Expansion – vom Kolonialismus zum Imperialismus','Von der Aufklärung bis zum Ersten Weltkrieg','Österreich vom Aufgeklärten Absolutismus bis zum Ende der Monarchie']);
+for(const t of ['Tordesillas','Kongokonferenz','Herero','Pragmatische Sanktion','Glorious','Gouges','Kudlich','Toleranzpatent','Badeni','Suttner','Villa Giusti','Mercator'])assert.match(JSON.stringify(g10.chapters),new RegExp(t),'GSPB 6. Klasse '+t);
+for(const r of Object.values(g10.chapters)){assert.match(r.de.steps.at(-1),/^Achtung:/);assert.doesNotMatch(r.de.exercises.join(' '),/\b(Nenne|Erkläre|Beschreibe) /);}
 // Mathematics keeps its per-country packs until a national AT math year is authored.
 if(!EDUCATION_TEACHING_YEARS.AT.math)assert.equal(educationSubjectYearVisible('AT','math','7'),true);
 // Browser registry carries AT too.

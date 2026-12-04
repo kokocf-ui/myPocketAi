@@ -139,6 +139,8 @@ GPB_OS_BOOKS={
  '9':('Zeitbilder 5, Geschichte und Sozialkunde/Politische Bildung (Josef Scheipl, Alois Scheucher, Ulrike Ebenhoch; öbv, Wien 2024), Schulbuchnummer 160217, '
       'approbiert mit Bescheid vom 19. September 2012 (GZ BMUKK-5.018/0096-B/8/2011), aktualisierte Fassung nach Lehrplan 2017 mit Bescheid des BMBWF '
       'vom 6. Oktober 2023 (GZ 2023-0.450.770) für die 5. Klasse der AHS-Oberstufe'),
+ '10':('Zeitbilder 6, Geschichte und Sozialkunde/Politische Bildung (Alois Scheucher, Ulrike Ebenhoch, Eduard Staudinger, Josef Scheipl; öbv, Wien), Schulbuchnummer 185182, '
+      'approbiert mit Bescheid des BMB vom 16. Oktober 2017 (GZ BMB-5.018/0127-IT/3/2016) gemäß Lehrplan 2017 für die 6. Klasse der AHS-Oberstufe'),
 }
 
 def gpb_os_labels(grade):
