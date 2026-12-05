@@ -505,6 +505,53 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks: 70-mark papers in 1 hour 15 minutes, with orientative double-award grades."
     ]
   ],
+  "GB-ENG:alevel:math": [
+    [
+      "algebra",
+      "Pure · Proof, algebra, functions, coordinate geometry and vectors",
+      "Proof, algebra and functions, coordinate geometry and vectors."
+    ],
+    [
+      "sequences",
+      "Pure · Sequences, series and the binomial expansion",
+      "Arithmetic and geometric series, sigma notation, recurrence relations, binomial expansion."
+    ],
+    [
+      "trigonometry",
+      "Pure · Trigonometry",
+      "Radians, identities, compound and double angles, R cos(x ± α), equations."
+    ],
+    [
+      "exponentials",
+      "Pure · Exponentials and logarithms",
+      "Exponentials and logarithms, modelling, log graphs."
+    ],
+    [
+      "differentiation",
+      "Pure · Differentiation",
+      "Rules of differentiation, parametric and implicit, stationary points, optimisation."
+    ],
+    [
+      "integration",
+      "Pure · Integration and numerical methods",
+      "Integration techniques, areas, differential equations and numerical methods."
+    ],
+    [
+      "mechanics",
+      "Paper 2B · Mechanics",
+      "Paper 2 Section B: kinematics, forces, Newton's laws, friction, projectiles and moments."
+    ],
+    [
+      "statistics",
+      "Paper 3B · Statistics",
+      "Paper 3 Section B: sampling, probability, binomial and normal distributions, hypothesis tests."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks: three 2-hour papers of 100 marks, with orientative grades."
+    ]
+  ],
   "FR:dnb:french": [
     [
       "comprehension",
