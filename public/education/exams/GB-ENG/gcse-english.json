@@ -1,0 +1,2582 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "english",
+ "language": "en",
+ "title": "GCSE English Language (AQA 8700 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/english/gcse/english-language-8700",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8700 specification",
+   "url": "https://www.aqa.org.uk/subjects/english/gcse/english-language-8700"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  },
+  {
+   "type": "page",
+   "label": "DfE GCSE English language subject content",
+   "url": "https://www.gov.uk/government/publications/gcse-english-language-and-gcse-english-literature-new-content"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE English Language 8700 (two papers of 80 marks, 1 hour 45 minutes each). Reading sources are public-domain extracts quoted verbatim (W. W. Jacobs, Jack London, Arthur Conan Doyle, Mary Kingsley, Ernest Shackleton, Nellie Bly). Open answers are self-marked with a checklist based on the published assessment objectives. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Explorations in creative reading and writing · 80 marks",
+    "minutes": 105,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      18,
+      2
+     ],
+     [
+      27,
+      3
+     ],
+     [
+      35,
+      4
+     ],
+     [
+      42,
+      5
+     ],
+     [
+      48,
+      6
+     ],
+     [
+      53,
+      7
+     ],
+     [
+      58,
+      8
+     ],
+     [
+      63,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "L1",
+      "label": "Section A · Reading · one fiction extract · Q1–Q4 · 40 marks",
+      "take": 4,
+      "passage": true,
+      "passages": [
+       "paw",
+       "whitefang",
+       "hound"
+      ],
+      "passageItems": 4
+     },
+     {
+      "id": "W1",
+      "label": "Section B · Writing · Q5 description or story · 40 marks",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Writers' viewpoints and perspectives · 80 marks",
+    "minutes": 105,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      18,
+      2
+     ],
+     [
+      27,
+      3
+     ],
+     [
+      35,
+      4
+     ],
+     [
+      42,
+      5
+     ],
+     [
+      48,
+      6
+     ],
+     [
+      53,
+      7
+     ],
+     [
+      58,
+      8
+     ],
+     [
+      63,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "N1",
+      "label": "Section A · Reading · two non-fiction sources · Q1–Q4 · 40 marks",
+      "take": 7,
+      "passage": true,
+      "passages": [
+       "travel",
+       "undercover"
+      ],
+      "passageItems": 7
+     },
+     {
+      "id": "W2",
+      "label": "Section B · Writing · Q5 viewpoint · 40 marks",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "paw": {
+   "title": "W. W. Jacobs, “The Monkey’s Paw” (1902), part I (extract)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=The+Monkey%27s+Paw",
+   "text": "Without, the night was cold and wet, but in the small parlour of Laburnam Villa the blinds were drawn and the fire burned brightly. Father and son were at chess, the former, who possessed ideas about the game involving radical changes, putting his king into such sharp and unnecessary perils that it even provoked comment from the white-haired old lady knitting placidly by the fire.\n\"Hark at the wind,\" said Mr. White, who, having seen a fatal mistake after it was too late, was amiably desirous of preventing his son from seeing it.\n\"I'm listening,\" said the latter, grimly surveying the board as he stretched out his hand. \"Check.\"\n\"I should hardly think that he'd come to-night,\" said his father, with his hand poised over the board.\n\"Mate,\" replied the son.\n\"That's the worst of living so far out,\" bawled Mr. White, with sudden and unlooked-for violence; \"of all the beastly, slushy, out-of-the-way places to live in, this is the worst. Pathway's a bog, and the road's a torrent. I don't know what people are thinking about. I suppose because only two houses in the road are let, they think it doesn't matter.\"\n\"Never mind, dear,\" said his wife, soothingly; \"perhaps you'll win the next one.\"\nMr. White looked up sharply, just in time to intercept a knowing glance between mother and son. The words died away on his lips, and he hid a guilty grin in his thin grey beard.\n\"There he is,\" said Herbert White, as the gate banged to loudly and heavy footsteps came toward the door.\nThe old man rose with hospitable haste, and opening the door, was heard condoling with the new arrival. The new arrival also condoled with himself, so that Mrs. White said, \"Tut, tut!\" and coughed gently as her husband entered the room, followed by a tall, burly man, beady of eye and rubicund of visage.\n\"Sergeant-Major Morris,\" he said, introducing him.\nThe sergeant-major shook hands, and taking the proffered seat by the fire, watched contentedly while his host got out whiskey and tumblers and stood a small copper kettle on the fire.\nAt the third glass his eyes got brighter, and he began to talk, the little family circle regarding with eager interest this visitor from distant parts, as he squared his broad shoulders in the chair and spoke of wild scenes and doughty deeds; of wars and plagues and strange peoples."
+  },
+  "whitefang": {
+   "title": "Jack London, White Fang (1906), part I, chapter I “The Trail of the Meat” (extract)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=White+Fang",
+   "text": "Dark spruce forest frowned on either side the frozen waterway. The trees had been stripped by a recent wind of their white covering of frost, and they seemed to lean towards each other, black and ominous, in the fading light. A vast silence reigned over the land. The land itself was a desolation, lifeless, without movement, so lone and cold that the spirit of it was not even that of sadness. There was a hint in it of laughter, but of a laughter more terrible than any sadness--a laughter that was mirthless as the smile of the sphinx, a laughter cold as the frost and partaking of the grimness of infallibility. It was the masterful and incommunicable wisdom of eternity laughing at the futility of life and the effort of life. It was the Wild, the savage, frozen-hearted Northland Wild.\nBut there was life, abroad in the land and defiant. Down the frozen waterway toiled a string of wolfish dogs. Their bristly fur was rimed with frost. Their breath froze in the air as it left their mouths, spouting forth in spumes of vapour that settled upon the hair of their bodies and formed into crystals of frost. Leather harness was on the dogs, and leather traces attached them to a sled which dragged along behind. The sled was without runners. It was made of stout birch-bark, and its full surface rested on the snow. The front end of the sled was turned up, like a scroll, in order to force down and under the bore of soft snow that surged like a wave before it. On the sled, securely lashed, was a long and narrow oblong box. There were other things on the sled--blankets, an axe, and a coffee-pot and frying-pan; but prominent, occupying most of the space, was the long and narrow oblong box.\nIn advance of the dogs, on wide snowshoes, toiled a man. At the rear of the sled toiled a second man. On the sled, in the box, lay a third man whose toil was over,--a man whom the Wild had conquered and beaten down until he would never move nor struggle again. It is not the way of the Wild to like movement. Life is an offence to it, for life is movement; and the Wild aims always to destroy movement. It freezes the water to prevent it running to the sea; it drives the sap out of the trees till they are frozen to their mighty hearts; and most ferociously and terribly of all does the Wild harry and crush into submission man--man who is the most restless of life, ever in revolt against the dictum that all movement must in the end come to the cessation of movement."
+  },
+  "hound": {
+   "title": "Arthur Conan Doyle, The Hound of the Baskervilles (1902), chapter 14 (extract)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=The+Hound+of+the+Baskervilles",
+   "text": "I have said that over the great Grimpen Mire there hung a dense, white fog. It was drifting slowly in our direction and banked itself up like a wall on that side of us, low but thick and well defined. The moon shone on it, and it looked like a great shimmering ice-field, with the heads of the distant tors as rocks borne upon its surface. Holmes's face was turned towards it, and he muttered impatiently as he watched its sluggish drift.\n\"It's moving towards us, Watson.\"\n\"Is that serious?\"\n\"Very serious, indeed--the one thing upon earth which could have disarranged my plans. He can't be very long, now. It is already ten o'clock. Our success and even his life may depend upon his coming out before the fog is over the path.\"\nThe night was clear and fine above us. The stars shone cold and bright, while a half-moon bathed the whole scene in a soft, uncertain light. Before us lay the dark bulk of the house, its serrated roof and bristling chimneys hard outlined against the silver-spangled sky. Broad bars of golden light from the lower windows stretched across the orchard and the moor. One of them was suddenly shut off. The servants had left the kitchen. There only remained the lamp in the dining-room where the two men, the murderous host and the unconscious guest, still chatted over their cigars.\nEvery minute that white woolly plain which covered one-half of the moor was drifting closer and closer to the house. Already the first thin wisps of it were curling across the golden square of the lighted window. The farther wall of the orchard was already invisible, and the trees were standing out of a swirl of white vapour. As we watched it the fog-wreaths came crawling round both corners of the house and rolled slowly into one dense bank on which the upper floor and the roof floated like a strange ship upon a shadowy sea. Holmes struck his hand passionately upon the rock in front of us and stamped his feet in his impatience.\n\"If he isn't out in a quarter of an hour the path will be covered. In half an hour we won't be able to see our hands in front of us.\"\n\"Shall we move farther back upon higher ground?\"\n\"Yes, I think it would be as well.\"\nSo as the fog-bank flowed onward we fell back before it until we were half a mile from the house, and still that dense white sea, with the moon silvering its upper edge, swept slowly and inexorably on."
+  },
+  "travel": {
+   "title": "Source A: Mary Kingsley, Travels in West Africa (1897), chapter III (extract) · Source B: Ernest Shackleton, South (1919), chapter IX “The Boat Journey” (extract)",
+   "kind": "mixed",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=Travels+in+West+Africa",
+   "text": "SOURCE A — Mary Kingsley, Travels in West Africa (1897). Kingsley describes exploring the mangrove swamps of West Africa by canoe.\nThis is a fascinating pursuit. But it is a pleasure to be indulged in with caution; for one thing, you are certain to come across crocodiles. Now a crocodile drifting down in deep water, or lying asleep with its jaws open on a sand-bank in the sun, is a picturesque adornment to the landscape when you are on the deck of a steamer, and you can write home about it and frighten your relations on your behalf; but when you are away among the swamps in a small dug-out canoe, and that crocodile and his relations are awake - a thing he makes a point of being at flood tide because of fish coming along - and when he has got his foot upon his native heath - that is to say, his tail within holding reach of his native mud - he is highly interesting, and you may not be able to write home about him - and you get frightened on your own behalf; for crocodiles can, and often do, in such places, grab at people in small canoes. [...]\nIn addition to this unpleasantness you are liable - until you realise the danger from experience, or have native advice on the point - to get tide-trapped away in the swamps, the water falling round you when you are away in some deep pool or lagoon, and you find you cannot get back to the main river. Of course if you really want a truly safe investment in Fame, and really care about Posterity, and Posterity's Science, you will jump over into the black batter-like, stinking slime, cheered by the thought of the terrific sensation you will produce 20,000 years hence, and the care you will be taken of then by your fellow-creatures, in a museum. But if you are a mere ordinary person of a retiring nature, like me, you stop in your lagoon until the tide rises again; most of your attention is directed to dealing with an \"at home\" to crocodiles and mangrove flies, and with the fearful stench of the slime round you. What little time you have over you will employ in wondering why you came to West Africa, and why, after having reached this point of folly, you need have gone and painted the lily and adorned the rose, by being such a colossal ass as to come fooling about in mangrove swamps.\n\nSOURCE B — Ernest Shackleton, South (1919). In 1916, after their ship was crushed by ice, Shackleton and five men sailed a small open boat, the James Caird, about 800 miles across the Southern Ocean to fetch help.\nThe tale of the next sixteen days is one of supreme strife amid heaving waters. The sub-Antarctic Ocean lived up to its evil winter reputation. I decided to run north for at least two days while the wind held and so get into warmer weather before turning to the east and laying a course for South Georgia. We took two-hourly spells at the tiller. The men who were not on watch crawled into the sodden sleeping-bags and tried to forget their troubles for a period; but there was no comfort in the boat. The bags and cases seemed to be alive in the unfailing knack of presenting their most uncomfortable angles to our rest-seeking bodies. A man might imagine for a moment that he had found a position of ease, but always discovered quickly that some unyielding point was impinging on muscle or bone. The first night aboard the boat was one of acute discomfort for us all, and we were heartily glad when the dawn came and we could set about the preparation of a hot breakfast.\n[...]\nCramped in our narrow quarters and continually wet by the spray, we suffered severely from cold throughout the journey. We fought the seas and the winds and at the same time had a daily struggle to keep ourselves alive. At times we were in dire peril. Generally we were upheld by the knowledge that we were making progress towards the land where we would be, but there were days and nights when we lay hove to, drifting across the storm-whitened seas and watching with eyes interested rather than apprehensive the uprearing masses of water, flung to and fro by Nature in the pride of her strength. Deep seemed the valleys when we lay between the reeling seas. High were the hills when we perched momentarily on the tops of giant combers. Nearly always there were gales. So small was our boat and so great were the seas that often our sail flapped idly in the calm between the crests of two waves. Then we would climb the next slope and catch the full fury of the gale where the wool-like whiteness of the breaking water surged around us."
+  },
+  "undercover": {
+   "title": "Source A: Nellie Bly, Ten Days in a Mad-House (1887), chapter I “A Delicate Mission” (extract) · Source B: Jack London, The Road (1907), “Confession” (extract)",
+   "kind": "mixed",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=Ten+Days+in+a+Mad-House",
+   "text": "SOURCE A — Nellie Bly, Ten Days in a Mad-House (1887). Bly, a New York newspaper reporter, explains how she came to pretend to be insane so that she could report on conditions inside an asylum.\nOn the 22d of September I was asked by the World if I could have myself committed to one of the asylums for the insane in New York, with a view to writing a plain and unvarnished narrative of the treatment of the patients therein and the methods of management, etc. Did I think I had the courage to go through such an ordeal as the mission would demand? Could I assume the characteristics of insanity to such a degree that I could pass the doctors, live for a week among the insane without the authorities there finding out that I was only a \"chiel amang 'em takin' notes?\" I said I believed I could. I had some faith in my own ability as an actress and thought I could assume insanity long enough to accomplish any mission intrusted to me. Could I pass a week in the insane ward at Blackwell's Island? I said I could and I would. And I did.\n[...]\nI shuddered to think how completely the insane were in the power of their keepers, and how one could weep and plead for release, and all of no avail, if the keepers were so minded. Eagerly I accepted the mission to learn the inside workings of the Blackwell Island Insane Asylum.\n\nSOURCE B — Jack London, The Road (1907). London looks back on 1892, when as a teenager he travelled across America as a tramp (“hobo”), riding freight trains and begging for food.\nThere is a woman in the state of Nevada to whom I once lied continuously, consistently, and shamelessly, for the matter of a couple of hours. I don't want to apologize to her. Far be it from me. But I do want to explain. Unfortunately, I do not know her name, much less her present address. If her eyes should chance upon these lines, I hope she will write to me.\n[...]\nBut to return to the woman to whom I so shamelessly lied. It was in the evening of my last day in Reno. I had been out to the race-track watching the ponies run, and had missed my dinner (i.e. the mid-day meal). I was hungry, and, furthermore, a committee of public safety had just been organized to rid the town of just such hungry mortals as I. Already a lot of my brother hoboes had been gathered in by John Law, and I could hear the sunny valleys of California calling to me over the cold crests of the Sierras. Two acts remained for me to perform before I shook the dust of Reno from my feet. One was to catch the blind baggage on the westbound overland that night. The other was first to get something to eat. Even youth will hesitate at an all-night ride, on an empty stomach, outside a train that is tearing the atmosphere through the snow-sheds, tunnels, and eternal snows of heaven-aspiring mountains."
+  }
+ },
+ "chapters": [
+  {
+   "id": "fiction",
+   "title": "Paper 1 · Reading fiction",
+   "lesson": {
+    "summary": "Paper 1 Section A gives you one literary extract. Question 1 (4 marks) is retrieval; Question 2 (8) analyses language; Question 3 (8) analyses structure; Question 4 (20) evaluates a statement about the text.",
+    "keyPoints": [
+     "Q1: four short, accurate points from the named lines only.",
+     "Q2: zoom in on words and phrases; explain their effect; use terminology only when it helps.",
+     "Q3: write about the order of the text — opening, shifts in focus, ending.",
+     "Q4: say how far you agree and keep analysing the writer's methods."
+    ],
+    "formulas": [
+     "Q1 ≈ 5 min · Q2 ≈ 10 min · Q3 ≈ 10 min · Q4 ≈ 20 min"
+    ],
+    "example": "\"Dark spruce forest frowned\" — personification makes the landscape seem hostile, as if it disapproves of the travellers."
+   }
+  },
+  {
+   "id": "nonfiction",
+   "title": "Paper 2 · Reading non-fiction",
+   "lesson": {
+    "summary": "Paper 2 Section A pairs a 19th-century source with a 20th- or 21st-century source. Question 1 (4) picks true statements; Question 2 (8) summarises differences; Question 3 (12) analyses language in one source; Question 4 (16) compares perspectives.",
+    "keyPoints": [
+     "Q1: only shade statements that are true for the named lines.",
+     "Q2: summary of differences — infer and use \"whereas\", \"in contrast\".",
+     "Q3: one source only, a range of language features and effects.",
+     "Q4: compare attitudes AND methods across both sources."
+    ],
+    "formulas": [
+     "Q2 ≈ 8 min · Q3 ≈ 12 min · Q4 ≈ 20 min"
+    ],
+    "example": "Kingsley mocks herself (\"a colossal ass\"), whereas Shackleton records the danger with grave understatement."
+   }
+  },
+  {
+   "id": "language",
+   "title": "Language and structure terminology",
+   "lesson": {
+    "summary": "Terminology helps you explain HOW writers create effects in Questions 2, 3 and 4 — but marks come from explaining the effect, not from naming techniques.",
+    "keyPoints": [
+     "Language: simile, metaphor, personification, sibilance, hyperbole, semantic field, oxymoron.",
+     "Structure: opening, shift in focus, narrowing/widening, flashback, foreshadowing, cyclical ending.",
+     "Persuasion: rhetorical question, direct address, imperative, anecdote, rule of three.",
+     "Always link the effect back to the question."
+    ],
+    "formulas": [],
+    "example": "\"fog-wreaths came crawling\" — the verb \"crawling\" personifies the fog as a slow, creeping creature."
+   }
+  },
+  {
+   "id": "writing",
+   "title": "Writing (Question 5)",
+   "lesson": {
+    "summary": "Question 5 on each paper is worth 40 marks: 24 for content and organisation and 16 for technical accuracy. Paper 1 asks for descriptive or narrative writing; Paper 2 asks you to give a viewpoint in a set form (article, letter, speech, essay).",
+    "keyPoints": [
+     "Plan for 5 minutes, write for 35–40, check for 5.",
+     "Match register and tone to the audience and purpose.",
+     "Craft structure deliberately: a strong opening, varied paragraphs, a purposeful ending.",
+     "Vary sentences and punctuation; avoid comma splices; check spelling."
+    ],
+    "formulas": [
+     "24 (AO5 content + organisation) + 16 (AO6 technical accuracy) = 40"
+    ],
+    "example": "Opening a description with a single-sentence paragraph (\"The storm was coming.\") creates immediate tension."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Each paper lasts 1 hour 45 minutes and is worth 80 marks: about 1 hour on Section A (reading) and 45 minutes on Section B (writing). Answers here are self-marked against a mark-scheme checklist; the AI assistant can give a second opinion.",
+    "keyPoints": [
+     "Spend about one minute per mark.",
+     "Read the questions before the source.",
+     "Leave time to proofread Question 5."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an estimate from orientative boundaries — real grade boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "L1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-e-paw1",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 1 · Read again the first paragraph of the source. List four things about the scene inside Laburnam Villa.",
+   "barem": [
+    {
+     "text": "First valid point taken from the named part of the text, e.g. the blinds were drawn",
+     "points": 1
+    },
+    {
+     "text": "Second valid point, e.g. the fire burned brightly",
+     "points": 1
+    },
+    {
+     "text": "Third valid point, e.g. father and son were playing chess",
+     "points": 1
+    },
+    {
+     "text": "Fourth valid point, e.g. the old lady was knitting by the fire",
+     "points": 1
+    }
+   ],
+   "explanation": "Paper 1 Question 1 rewards four simple, accurate retrievals from the named lines only; quotations or paraphrases are both fine.",
+   "passage": "paw"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-paw2",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 2 · Look in detail at the paragraph beginning \"That's the worst of living so far out\". How does the writer use language here to describe Mr White's reaction?",
+   "barem": [
+    {
+     "text": "Identifies relevant language, e.g. \"bawled\", \"sudden and unlooked-for violence\"",
+     "points": 2
+    },
+    {
+     "text": "Analyses the effect of words and phrases, e.g. the list of insults \"beastly, slushy, out-of-the-way\"",
+     "points": 2
+    },
+    {
+     "text": "Uses subject terminology accurately, e.g. hyperbole in \"the road's a torrent\", the superlative \"the worst\"",
+     "points": 2
+    },
+    {
+     "text": "Explains perceptively what the outburst reveals: his anger at losing the game is turned on the house — a comic touch before the tension",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 2 (AO2): select precise words, name techniques only when you explain their effect, and link back to the question focus.",
+   "passage": "paw"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-paw3",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 3 · You now need to think about the whole of the source. How has the writer structured the text to interest you as a reader?",
+   "barem": [
+    {
+     "text": "Comments on the opening: the contrast between the cold, wet night outside and the warm parlour",
+     "points": 2
+    },
+    {
+     "text": "Comments on shifts in focus: the chess game → Mr White's complaint → the \"knowing glance\" → the arrival",
+     "points": 2
+    },
+    {
+     "text": "Comments on how anticipation of the visitor is built (\"I should hardly think that he'd come to-night\", the gate banging, heavy footsteps)",
+     "points": 2
+    },
+    {
+     "text": "Comments on the ending focusing on Morris's tales of \"wars and plagues and strange peoples\" — foreshadowing — using structural terminology",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 3 (AO2, structure): write about the order of the text — beginning, shifts, end — not about individual words.",
+   "passage": "paw"
+  },
+  {
+   "part": "L1",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-e-paw4",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 4 · A student said: \"In this part of the story, the writer makes the White family's home seem safe and cosy, but there are hints that something unsettling is coming.\" To what extent do you agree?",
+   "barem": [
+    {
+     "text": "Evaluates the cosy setting with evidence, e.g. \"the fire burned brightly\", the old lady \"knitting placidly\"",
+     "points": 5
+    },
+    {
+     "text": "Evaluates the hints of unease, e.g. the wild weather, the isolation (\"only two houses in the road are let\"), \"sharp and unnecessary perils\"",
+     "points": 5
+    },
+    {
+     "text": "Analyses the writer's methods (contrast, foreshadowing, the stranger \"from distant parts\") with apt terminology",
+     "points": 5
+    },
+    {
+     "text": "Gives a clear, developed judgement on the statement, supported by a judicious range of references",
+     "points": 5
+    }
+   ],
+   "explanation": "Question 4 (AO4): evaluate — agree or partly agree, and keep showing HOW the writer creates the effect.",
+   "passage": "paw"
+  },
+  {
+   "part": "L1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-e-wf1",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 1 · Read again the first paragraph of the source. List four things about the land.",
+   "barem": [
+    {
+     "text": "First valid point taken from the named part of the text, e.g. there is dark spruce forest on either side",
+     "points": 1
+    },
+    {
+     "text": "Second valid point, e.g. the waterway is frozen",
+     "points": 1
+    },
+    {
+     "text": "Third valid point, e.g. a vast silence reigned",
+     "points": 1
+    },
+    {
+     "text": "Fourth valid point, e.g. the land is lifeless / a desolation",
+     "points": 1
+    }
+   ],
+   "explanation": "Paper 1 Question 1: four accurate points from the first paragraph only.",
+   "passage": "whitefang"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-wf2",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 2 · Look in detail at the first paragraph. How does the writer use language to describe the Wild?",
+   "barem": [
+    {
+     "text": "Identifies relevant language, e.g. \"Dark spruce forest frowned\", \"black and ominous\"",
+     "points": 2
+    },
+    {
+     "text": "Analyses personification, e.g. the trees \"seemed to lean towards each other\", the land's \"laughter\"",
+     "points": 2
+    },
+    {
+     "text": "Analyses imagery and terminology, e.g. the simile \"mirthless as the smile of the sphinx\", the triplet \"savage, frozen-hearted Northland Wild\"",
+     "points": 2
+    },
+    {
+     "text": "Explains the overall effect: the Wild seems hostile, mocking and indifferent to \"the futility of life\"",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 2: language that makes nature seem alive and threatening is the key focus.",
+   "passage": "whitefang"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-wf3",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 3 · You now need to think about the whole of the source. How has the writer structured the text to interest you as a reader?",
+   "barem": [
+    {
+     "text": "Comments on the wide opening focus on the vast, lifeless landscape",
+     "points": 2
+    },
+    {
+     "text": "Comments on the shift signalled by \"But there was life\" to the dogs and the sled",
+     "points": 2
+    },
+    {
+     "text": "Comments on the narrowing focus on the repeated \"long and narrow oblong box\" and the delayed revelation of the dead third man",
+     "points": 2
+    },
+    {
+     "text": "Comments on the ending returning to the idea of the Wild destroying movement (a cyclical structure), using terminology",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 3: think \"camera\" — where does the focus start, move and end, and why?",
+   "passage": "whitefang"
+  },
+  {
+   "part": "L1",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-e-wf4",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 4 · A student said: \"The writer makes the Wild seem like a cruel enemy that the men cannot defeat.\" To what extent do you agree?",
+   "barem": [
+    {
+     "text": "Evaluates the Wild as an enemy with evidence, e.g. \"harry and crush into submission man\", \"Life is an offence to it\"",
+     "points": 5
+    },
+    {
+     "text": "Evaluates the men's struggle, e.g. the repeated \"toiled\", the third man \"whom the Wild had conquered\"",
+     "points": 5
+    },
+    {
+     "text": "Analyses methods (personification, repetition, the dead man as symbol) with terminology",
+     "points": 5
+    },
+    {
+     "text": "Reaches a developed judgement, e.g. the men are \"defiant\" and still moving — the outcome is not yet decided",
+     "points": 5
+    }
+   ],
+   "explanation": "Question 4: a strong answer weighs the statement — the men are losing, but \"there was life, abroad in the land and defiant\".",
+   "passage": "whitefang"
+  },
+  {
+   "part": "L1",
+   "difficulty": 1,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-e-hb1",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 1 · Read again the paragraph beginning \"The night was clear and fine above us\". List four things you see from this paragraph.",
+   "barem": [
+    {
+     "text": "First valid point taken from the named part of the text, e.g. the stars shone cold and bright",
+     "points": 1
+    },
+    {
+     "text": "Second valid point, e.g. there was a half-moon",
+     "points": 1
+    },
+    {
+     "text": "Third valid point, e.g. the house had a serrated roof and bristling chimneys",
+     "points": 1
+    },
+    {
+     "text": "Fourth valid point, e.g. golden light came from the lower windows",
+     "points": 1
+    }
+   ],
+   "explanation": "Paper 1 Question 1: retrieve from the named paragraph only.",
+   "passage": "hound"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-hb2",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 2 · Look in detail at the paragraph beginning \"Every minute that white woolly plain\". How does the writer use language here to describe the fog?",
+   "barem": [
+    {
+     "text": "Identifies relevant language, e.g. the metaphor \"white woolly plain\", \"first thin wisps\"",
+     "points": 2
+    },
+    {
+     "text": "Analyses personification, e.g. the \"fog-wreaths came crawling round both corners of the house\"",
+     "points": 2
+    },
+    {
+     "text": "Analyses the simile \"like a strange ship upon a shadowy sea\", including the sibilance",
+     "points": 2
+    },
+    {
+     "text": "Explains the effect: the fog creeps like a living threat and swallows the house, making it seem unreal and cut off",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 2: the fog is described as alive and sinister — explain how specific words do that.",
+   "passage": "hound"
+  },
+  {
+   "part": "L1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-hb3",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 3 · You now need to think about the whole of the source. How has the writer structured the text to interest you as a reader?",
+   "barem": [
+    {
+     "text": "Comments on the opening focus on the fog as the threat",
+     "points": 2
+    },
+    {
+     "text": "Comments on the dialogue and time references (\"ten o'clock\", \"a quarter of an hour\", \"half an hour\") creating a countdown",
+     "points": 2
+    },
+    {
+     "text": "Comments on the shift to the lit house and the \"murderous host and the unconscious guest\"",
+     "points": 2
+    },
+    {
+     "text": "Comments on the ending: the watchers retreat while the fog sweeps \"inexorably on\" — suspense left unresolved",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 3: time pressure and the narrowing gap between fog and house drive the structure.",
+   "passage": "hound"
+  },
+  {
+   "part": "L1",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-e-hb4",
+   "type": "open",
+   "chapter": "fiction",
+   "prompt": "Question 4 · A student said: \"In this extract, the writer makes the fog seem more threatening than any human villain.\" To what extent do you agree?",
+   "barem": [
+    {
+     "text": "Evaluates the fog as a threat with evidence, e.g. it could \"disarrange\" Holmes's plans, the path \"will be covered\"",
+     "points": 5
+    },
+    {
+     "text": "Evaluates the human threat, e.g. \"the murderous host\", the danger to the guest's \"life\"",
+     "points": 5
+    },
+    {
+     "text": "Analyses methods (personification, contrast of light and fog, Holmes's impatience) with terminology",
+     "points": 5
+    },
+    {
+     "text": "Gives a developed judgement — e.g. the fog matters because it helps the human villain",
+     "points": 5
+    }
+   ],
+   "explanation": "Question 4: consider how the natural and human threats work together.",
+   "passage": "hound"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr1a",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (i) · Source A, about crocodiles: which statement is TRUE?",
+   "choices": [
+    "Crocodiles only live in deep water.",
+    "Crocodiles can grab at people in small canoes.",
+    "Crocodiles never come near canoes.",
+    "Crocodiles are asleep at flood tide."
+   ],
+   "correct": 1,
+   "explanation": "\"crocodiles can, and often do, in such places, grab at people in small canoes\" — and they are awake at flood tide.",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr1b",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (ii) · Source A, about the tide: which statement is TRUE?",
+   "choices": [
+    "Kingsley was never caught by the tide.",
+    "The tide never changes in the lagoons.",
+    "You can be trapped in the swamps when the water falls.",
+    "The falling tide makes it easy to return to the river."
+   ],
+   "correct": 2,
+   "explanation": "She warns you can \"get tide-trapped away in the swamps, the water falling round you\".",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr1c",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (iii) · Source A, about Kingsley herself: which statement is TRUE?",
+   "choices": [
+    "She says she jumped into the slime to become famous.",
+    "She calls herself a fearless hero.",
+    "She says she never wondered why she came.",
+    "She calls herself an ordinary person of a retiring nature."
+   ],
+   "correct": 3,
+   "explanation": "\"if you are a mere ordinary person of a retiring nature, like me, you stop in your lagoon\".",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr1d",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (iv) · Source A, about the swamps: which statement is TRUE?",
+   "choices": [
+    "The mud is clean and firm.",
+    "The slime round the canoe has a fearful stench.",
+    "The swamps smell pleasant at high tide.",
+    "There are no flies in the swamps."
+   ],
+   "correct": 1,
+   "explanation": "She deals with \"the fearful stench of the slime round you\" and with \"mangrove flies\".",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-tr2",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 2 · You need to refer to Source A and Source B. Use details from both sources to write a summary of the differences between the dangers Kingsley and Shackleton faced.",
+   "barem": [
+    {
+     "text": "Identifies a clear difference with evidence: crocodiles, tide and slime in a swamp (A) vs gales, huge seas and cold (B)",
+     "points": 2
+    },
+    {
+     "text": "Makes an inference: Kingsley chose a risky \"pursuit\"; Shackleton was fighting \"to keep ourselves alive\"",
+     "points": 2
+    },
+    {
+     "text": "Synthesises both sources with apt quotations from each",
+     "points": 2
+    },
+    {
+     "text": "Perceptive interpretation, e.g. Kingsley's danger is brief and told comically; Shackleton's lasts \"sixteen days\"",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 2 (AO1): summary of DIFFERENCES — use connectives such as \"whereas\" and \"in contrast\", and infer, don't just list.",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-e-tr3",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 3 · You now need to refer only to Source B. How does Shackleton use language to describe the sea and the journey?",
+   "barem": [
+    {
+     "text": "Identifies relevant language, e.g. \"supreme strife amid heaving waters\", \"evil winter reputation\"",
+     "points": 3
+    },
+    {
+     "text": "Analyses personification of nature, e.g. the seas \"flung to and fro by Nature in the pride of her strength\"",
+     "points": 3
+    },
+    {
+     "text": "Analyses imagery and word order, e.g. the inversion \"Deep seemed the valleys… High were the hills\", \"giant combers\"",
+     "points": 3
+    },
+    {
+     "text": "Explains effects on the reader with accurate terminology — scale, danger and the men's endurance (understatement \"no comfort in the boat\")",
+     "points": 3
+    }
+   ],
+   "explanation": "Question 3 (AO2) on Paper 2 is worth 12 marks: analyse a range of language features in Source B only.",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 3,
+   "time": 960,
+   "points": 5,
+   "id": "gb-gcse-e-tr4",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 4 · For this question, you need to refer to the whole of Source A, together with the whole of Source B. Compare how the writers convey their different perspectives and feelings about danger.",
+   "barem": [
+    {
+     "text": "Compares perspectives: Kingsley is self-mocking and humorous (\"a colossal ass\"); Shackleton is serious and determined",
+     "points": 4
+    },
+    {
+     "text": "Compares methods: Kingsley's long, rambling sentences with dashes and irony vs Shackleton's vivid imagery and short sentences (\"Nearly always there were gales.\")",
+     "points": 4
+    },
+    {
+     "text": "Supports the comparison with apt quotations from both sources",
+     "points": 4
+    },
+    {
+     "text": "Perceptive comparison of purpose and context: entertaining Victorian travel writing vs a record of survival",
+     "points": 4
+    }
+   ],
+   "explanation": "Question 4 (AO3): compare WHAT each writer feels and HOW they show it, throughout.",
+   "passage": "travel"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc1a",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (i) · Source A, about the mission: which statement is TRUE?",
+   "choices": [
+    "Bly was a doctor at the asylum.",
+    "The World asked Bly to have herself committed to an asylum.",
+    "Bly was asked on the 22nd of October.",
+    "Bly was asked to report on a prison."
+   ],
+   "correct": 1,
+   "explanation": "\"On the 22d of September I was asked by the World if I could have myself committed to one of the asylums\".",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc1b",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (ii) · Source A, about Bly's confidence: which statement is TRUE?",
+   "choices": [
+    "She hoped the doctors would find her out quickly.",
+    "She planned to stay for a month.",
+    "She refused the mission at first.",
+    "She had some faith in her ability as an actress."
+   ],
+   "correct": 3,
+   "explanation": "\"I had some faith in my own ability as an actress\" — she was to stay a week.",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc1c",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (iii) · Source A, about the place: which statement is TRUE?",
+   "choices": [
+    "The asylum was on Blackwell's Island.",
+    "The asylum was in Boston.",
+    "The asylum was on a ship.",
+    "The asylum was in Reno."
+   ],
+   "correct": 0,
+   "explanation": "\"Could I pass a week in the insane ward at Blackwell's Island?\"",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc1d",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Question 1 (iv) · Source A, about the patients: which statement is TRUE?",
+   "choices": [
+    "Bly was disturbed by how much power the keepers had.",
+    "Bly trusted the keepers completely.",
+    "Bly thought patients could leave whenever they wished.",
+    "Bly thought the mission was unimportant."
+   ],
+   "correct": 0,
+   "explanation": "\"I shuddered to think how completely the insane were in the power of their keepers\".",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-e-uc2",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 2 · You need to refer to Source A and Source B. Use details from both sources to write a summary of the differences between why Bly and London deceived other people.",
+   "barem": [
+    {
+     "text": "Identifies a clear difference with evidence: Bly deceives for journalism (a \"plain and unvarnished narrative\") vs London lies to get food",
+     "points": 2
+    },
+    {
+     "text": "Makes an inference: Bly acts from a sense of duty to the patients; London from hunger and the need to escape Reno",
+     "points": 2
+    },
+    {
+     "text": "Synthesises both sources with apt quotations from each",
+     "points": 2
+    },
+    {
+     "text": "Perceptive interpretation, e.g. Bly's deception is planned and public; London's is spontaneous and \"shameless\"",
+     "points": 2
+    }
+   ],
+   "explanation": "Question 2: focus on the reasons for the deception and infer what they show about each writer.",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-e-uc3",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 3 · You now need to refer only to Source B. How does London use language to present himself and his situation?",
+   "barem": [
+    {
+     "text": "Identifies relevant language, e.g. \"lied continuously, consistently, and shamelessly\"",
+     "points": 3
+    },
+    {
+     "text": "Analyses the triplet and alliteration of the confession and its humorous, unapologetic tone (\"Far be it from me\")",
+     "points": 3
+    },
+    {
+     "text": "Analyses imagery and slang, e.g. \"John Law\", \"the sunny valleys of California calling to me over the cold crests\"",
+     "points": 3
+    },
+    {
+     "text": "Explains effects with terminology, e.g. the hyperbole \"heaven-aspiring mountains\" makes the hungry ride seem epic",
+     "points": 3
+    }
+   ],
+   "explanation": "Question 3: Source B only — explore how word choices create London's voice.",
+   "passage": "undercover"
+  },
+  {
+   "part": "N1",
+   "difficulty": 3,
+   "time": 960,
+   "points": 5,
+   "id": "gb-gcse-e-uc4",
+   "type": "open",
+   "chapter": "nonfiction",
+   "prompt": "Question 4 · For this question, you need to refer to the whole of Source A, together with the whole of Source B. Compare how the writers convey their different attitudes to deceiving others.",
+   "barem": [
+    {
+     "text": "Compares attitudes: Bly is purposeful and brave; London is unapologetic but wants \"to explain\"",
+     "points": 4
+    },
+    {
+     "text": "Compares methods: Bly's series of questions then short, confident sentences (\"And I did.\") vs London's humour, slang and direct address",
+     "points": 4
+    },
+    {
+     "text": "Supports the comparison with apt quotations from both sources",
+     "points": 4
+    },
+    {
+     "text": "Perceptive comparison of purpose and context: investigative journalism vs a memoir of life as a tramp",
+     "points": 4
+    }
+   ],
+   "explanation": "Question 4: compare attitudes AND methods, with evidence from both texts.",
+   "passage": "undercover"
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-d1",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write a description of a storm approaching a lonely house at night.",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Descriptive writing: use the senses, zoom in and out, and shape the piece (e.g. calm → storm → aftermath)."
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-d2",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write a description of a frozen landscape at dawn.",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "A description needs no plot: build atmosphere through precise detail and a clear structure."
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-d3",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write a description of a town disappearing into thick fog.",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Track the fog's movement as a structural thread; vary sentence length to control pace."
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-n1",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write a story that begins: \"The parcel had no name on it.\"",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Narrative: one main event, few characters, a strong ending — quality matters more than length."
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-n2",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write a story about a stranger who arrives with a mysterious object.",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Use foreshadowing and a turning point; end with resolution or a deliberate twist."
+  },
+  {
+   "part": "W1",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-n3",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 1 Question 5 · Write the opening part of a story about a journey that goes wrong.",
+   "barem": [
+    {
+     "text": "Content: compelling ideas; tone and style match the purpose (to describe or narrate) and engage the reader",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (imagery, the senses, symbolism, varied pace)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: deliberate structure — e.g. a strong opening, shifts in focus, a cyclical or surprising ending",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "An opening can end on a cliffhanger; establish setting and character quickly."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v1",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Adventure and risk are good for young people.\" Write a speech for a school assembly in which you argue for or against this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Viewpoint writing: address the audience directly, use evidence and anecdote, and answer the opposing view."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v2",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Undercover reporting is never justified.\" Write a letter to a newspaper in which you give your views on this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "A formal letter: \"Dear Sir or Madam … Yours faithfully\"; a clear viewpoint from the first paragraph."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v3",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Tourism is destroying the world's wild places.\" Write an article for a broadsheet newspaper in which you explain your point of view on this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "A broadsheet article: headline, formal register, balanced evidence leading to a firm conclusion."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v4",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Schools should ban mobile phones completely.\" Write an article for your school website in which you argue for or against this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "Adapt the register to students and parents; use facts, rhetorical questions and a call to action."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v5",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Every town should do more to help people who have nowhere to live.\" Write an essay in which you explain your point of view on this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "An essay: introduction, developed paragraphs with discourse markers, conclusion that returns to the statement."
+  },
+  {
+   "part": "W2",
+   "difficulty": 3,
+   "time": 2700,
+   "points": 5,
+   "id": "gb-gcse-e-v6",
+   "type": "open",
+   "chapter": "writing",
+   "prompt": "Paper 2 Question 5 · \"Young people today have too little freedom to explore on their own.\" Write a magazine article in which you argue for or against this statement.",
+   "barem": [
+    {
+     "text": "Content: clear, persuasive viewpoint; register and tone match the form, purpose and audience",
+     "points": 6
+    },
+    {
+     "text": "Content: ambitious, precise vocabulary and deliberately crafted devices (rhetorical questions, evidence, anecdote, counter-argument)",
+     "points": 6
+    },
+    {
+     "text": "Organisation: a convincing line of argument with an effective introduction and conclusion",
+     "points": 6
+    },
+    {
+     "text": "Organisation: fluently linked paragraphs, varied discourse markers and cohesive devices",
+     "points": 6
+    },
+    {
+     "text": "Technical accuracy: sentence demarcation is consistently secure (no comma splices)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a wide range of punctuation used accurately (; : – ? ! and speech marks)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: a full range of sentence forms used for effect (simple, compound, complex, minor)",
+     "points": 4
+    },
+    {
+     "text": "Technical accuracy: Standard English throughout; spelling accurate, including complex and irregular words",
+     "points": 4
+    }
+   ],
+   "explanation": "A magazine article can be lively and personal, but still needs a structured argument."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p1",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What game are father and son playing at the start?",
+   "choices": [
+    "chess",
+    "cards",
+    "draughts",
+    "dominoes"
+   ],
+   "correct": 0,
+   "explanation": "\"Father and son were at chess\" — the game is used to show Mr White's character.",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p2",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "\"Without, the night was cold and wet\" — what does \"Without\" mean here?",
+   "choices": [
+    "missing",
+    "outside",
+    "never",
+    "lacking anything"
+   ],
+   "correct": 1,
+   "explanation": "An old-fashioned meaning: \"without\" = outside, contrasted with the warm parlour.",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p3",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "Why does Mr White say \"Hark at the wind\"?",
+   "choices": [
+    "because he wants to stop playing",
+    "because he hears the visitor",
+    "because he is frightened of the storm",
+    "to stop his son noticing a fatal mistake in the game"
+   ],
+   "correct": 3,
+   "explanation": "He had \"seen a fatal mistake after it was too late\" and wanted to prevent his son \"from seeing it\".",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p4",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What does the \"knowing glance between mother and son\" suggest?",
+   "choices": [
+    "They realise his outburst is really about losing the game.",
+    "They are planning to leave the house.",
+    "They are frightened of the weather.",
+    "They dislike the visitor."
+   ],
+   "correct": 0,
+   "explanation": "Mrs White's \"perhaps you'll win the next one\" shows they see through his complaint.",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p5",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What does \"rubicund of visage\" tell you about the sergeant-major?",
+   "choices": [
+    "He has a pale face.",
+    "He has a red face.",
+    "He has a bearded face.",
+    "He has a scarred face."
+   ],
+   "correct": 1,
+   "explanation": "\"Rubicund\" = red, ruddy; \"visage\" = face.",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-paw-p6",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "When does the sergeant-major begin to talk about \"wild scenes and doughty deeds\"?",
+   "choices": [
+    "as soon as he arrives",
+    "after his third glass of whiskey",
+    "when Herbert asks him",
+    "after the chess game ends again"
+   ],
+   "correct": 1,
+   "explanation": "\"At the third glass his eyes got brighter, and he began to talk\".",
+   "passage": "paw"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p1",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What is inside the long and narrow oblong box?",
+   "choices": [
+    "food for the dogs",
+    "the body of a dead man",
+    "spare snowshoes",
+    "gold from the north"
+   ],
+   "correct": 1,
+   "explanation": "\"On the sled, in the box, lay a third man whose toil was over\" — the box is a coffin.",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p2",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "According to the writer, what does the Wild always aim to do?",
+   "choices": [
+    "protect travellers",
+    "destroy movement",
+    "make men rich",
+    "create new life"
+   ],
+   "correct": 1,
+   "explanation": "\"the Wild aims always to destroy movement\".",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p3",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "\"Dark spruce forest frowned\" — which technique is this?",
+   "choices": [
+    "onomatopoeia",
+    "simile",
+    "personification",
+    "alliteration"
+   ],
+   "correct": 2,
+   "explanation": "A forest cannot frown; giving it a human expression is personification.",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p4",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "Why is the front end of the sled turned up \"like a scroll\"?",
+   "choices": [
+    "for decoration",
+    "to carry more blankets",
+    "to force the soft snow down and under it",
+    "to help the dogs steer"
+   ],
+   "correct": 2,
+   "explanation": "\"in order to force down and under the bore of soft snow that surged like a wave before it\".",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p5",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "Which word best describes the mood of the first paragraph?",
+   "choices": [
+    "peaceful",
+    "bleak",
+    "joyful",
+    "comic"
+   ],
+   "correct": 1,
+   "explanation": "\"desolation, lifeless, without movement, so lone and cold\" creates a bleak mood.",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-wf-p6",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What is the effect of repeating the verb \"toiled\"?",
+   "choices": [
+    "It shows the men are enjoying the journey.",
+    "It shows the journey is almost over.",
+    "It makes the dogs seem lazy.",
+    "It stresses how exhausting and slow the journey is."
+   ],
+   "correct": 3,
+   "explanation": "\"toiled a string of wolfish dogs… toiled a man… toiled a second man… whose toil was over\".",
+   "passage": "whitefang"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p1",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "What time is it, according to Holmes?",
+   "choices": [
+    "half past nine",
+    "eleven o'clock",
+    "ten o'clock",
+    "midnight"
+   ],
+   "correct": 2,
+   "explanation": "\"It is already ten o'clock.\"",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p2",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "Why is Holmes worried about the fog?",
+   "choices": [
+    "It will make Watson ill.",
+    "It could cover the path before the man leaves the house.",
+    "It means rain is coming.",
+    "It will put out the lamps."
+   ],
+   "correct": 1,
+   "explanation": "\"Our success and even his life may depend upon his coming out before the fog is over the path.\"",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p3",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "\"the murderous host and the unconscious guest\" — what does \"unconscious\" mean here?",
+   "choices": [
+    "unaware of the danger",
+    "drunk",
+    "fainted",
+    "asleep"
+   ],
+   "correct": 0,
+   "explanation": "The guest is chatting over cigars — he is simply unaware of the host's plans.",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p4",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "Where are Holmes and Watson at the end of the extract?",
+   "choices": [
+    "on the path across the mire",
+    "in the orchard",
+    "about half a mile from the house",
+    "inside the dining-room"
+   ],
+   "correct": 2,
+   "explanation": "\"we fell back before it until we were half a mile from the house\".",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p5",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "\"like a strange ship upon a shadowy sea\" — which techniques are used?",
+   "choices": [
+    "hyperbole and alliteration of \"p\"",
+    "metaphor and onomatopoeia",
+    "personification and rhyme",
+    "simile and sibilance"
+   ],
+   "correct": 3,
+   "explanation": "\"like\" makes it a simile; the repeated \"s/sh\" sounds are sibilance.",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-hb-p6",
+   "type": "single",
+   "chapter": "fiction",
+   "prompt": "How does Holmes show his impatience?",
+   "choices": [
+    "He lights his pipe.",
+    "He strikes his hand on the rock and stamps his feet.",
+    "He shouts at Watson.",
+    "He runs towards the house."
+   ],
+   "correct": 1,
+   "explanation": "\"Holmes struck his hand passionately upon the rock… and stamped his feet in his impatience.\"",
+   "passage": "hound"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr-p1",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "What tone does Kingsley mainly use in Source A?",
+   "choices": [
+    "angry",
+    "formal and scientific",
+    "sorrowful",
+    "humorous and self-mocking"
+   ],
+   "correct": 3,
+   "explanation": "She calls herself \"a colossal ass\" and jokes about writing home — a self-mocking, comic tone.",
+   "passage": "travel"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr-p2",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "What is Kingsley joking about with \"a truly safe investment in Fame… in a museum\"?",
+   "choices": [
+    "Crocodiles are kept in museums.",
+    "She wants to work in a museum.",
+    "She has sold her canoe to a museum.",
+    "If you died in the slime, your remains might be displayed thousands of years later."
+   ],
+   "correct": 3,
+   "explanation": "\"the terrific sensation you will produce 20,000 years hence… in a museum\" — dark, ironic humour.",
+   "passage": "travel"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr-p3",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source B, how long did the boat journey take?",
+   "choices": [
+    "sixteen days",
+    "two days",
+    "six weeks",
+    "eight hundred days"
+   ],
+   "correct": 0,
+   "explanation": "\"The tale of the next sixteen days is one of supreme strife\".",
+   "passage": "travel"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr-p4",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source B, why did Shackleton first run north?",
+   "choices": [
+    "to avoid South Georgia",
+    "to find his ship",
+    "to reach warmer weather before turning east",
+    "because the wind forced him back"
+   ],
+   "correct": 2,
+   "explanation": "\"so get into warmer weather before turning to the east and laying a course for South Georgia\".",
+   "passage": "travel"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-tr-p5",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "\"Deep seemed the valleys when we lay between the reeling seas.\" Which technique is used?",
+   "choices": [
+    "onomatopoeia",
+    "inversion (unusual word order) with a metaphor",
+    "a rhetorical question",
+    "direct address"
+   ],
+   "correct": 1,
+   "explanation": "The adjective comes first (\"Deep seemed…\") and the waves are described as valleys and hills.",
+   "passage": "travel"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc-p1",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source A, what does \"a plain and unvarnished narrative\" suggest about Bly's purpose?",
+   "choices": [
+    "She will paint the asylum.",
+    "She will write a decorated, exciting story.",
+    "She will write a short poem.",
+    "She will write an honest account without exaggeration."
+   ],
+   "correct": 3,
+   "explanation": "\"Unvarnished\" = without decoration — a truthful report.",
+   "passage": "undercover"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc-p2",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "Why does Bly use a series of questions in the first paragraph?",
+   "choices": [
+    "to show the doubts she weighed before accepting",
+    "to ask the reader for advice",
+    "to show she was confused about the date",
+    "to criticise the newspaper"
+   ],
+   "correct": 0,
+   "explanation": "Each question tests her courage; the answers end in confident short sentences.",
+   "passage": "undercover"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc-p3",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source B, what does \"John Law\" refer to?",
+   "choices": [
+    "a judge named John",
+    "a friend of London",
+    "a train driver",
+    "the police"
+   ],
+   "correct": 3,
+   "explanation": "Tramps' slang personifying the law: his \"brother hoboes had been gathered in by John Law\".",
+   "passage": "undercover"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc-p4",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source B, why did London need to leave Reno?",
+   "choices": [
+    "The woman had asked him to leave.",
+    "A committee had been formed to rid the town of tramps.",
+    "He had found a job in Nevada.",
+    "The race-track had closed."
+   ],
+   "correct": 1,
+   "explanation": "\"a committee of public safety had just been organized to rid the town of just such hungry mortals as I\".",
+   "passage": "undercover"
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-uc-p5",
+   "type": "single",
+   "chapter": "nonfiction",
+   "prompt": "In Source B, what does \"shook the dust of Reno from my feet\" mean?",
+   "choices": [
+    "left Reno for good",
+    "walked around Reno",
+    "arrived in Reno",
+    "cleaned his boots"
+   ],
+   "correct": 0,
+   "explanation": "An idiom for leaving a place behind.",
+   "passage": "undercover"
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t01",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"The wind howled like a wounded animal.\" Which technique is this?",
+   "choices": [
+    "metaphor",
+    "oxymoron",
+    "simile",
+    "anecdote"
+   ],
+   "correct": 2,
+   "explanation": "A comparison using \"like\" or \"as\" is a simile."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t02",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"The classroom was a zoo.\" Which technique is this?",
+   "choices": [
+    "onomatopoeia",
+    "metaphor",
+    "simile",
+    "alliteration"
+   ],
+   "correct": 1,
+   "explanation": "A metaphor says one thing IS another, without \"like\" or \"as\"."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t03",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "A dark, stormy sky appears just as a character feels hopeless. What is this called?",
+   "choices": [
+    "pathetic fallacy",
+    "juxtaposition",
+    "hyperbole",
+    "flashback"
+   ],
+   "correct": 0,
+   "explanation": "Pathetic fallacy: weather or setting reflects a character's feelings."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t04",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"The silent snake slid slowly past.\" Which technique is most prominent?",
+   "choices": [
+    "rhetorical question",
+    "sibilance",
+    "plosive alliteration",
+    "onomatopoeia"
+   ],
+   "correct": 1,
+   "explanation": "Repeated \"s\" sounds create sibilance — often soft or sinister."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t05",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "A writer places a lavish banquet next to a starving beggar. What is this technique?",
+   "choices": [
+    "repetition",
+    "juxtaposition",
+    "personification",
+    "imperative"
+   ],
+   "correct": 1,
+   "explanation": "Juxtaposition places contrasting ideas side by side for effect."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t06",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "A story ends in the same place, or with the same image, as it began. What is this structure called?",
+   "choices": [
+    "in medias res",
+    "foreshadowing",
+    "chronological structure",
+    "cyclical structure"
+   ],
+   "correct": 3,
+   "explanation": "A cyclical structure returns to its opening."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t07",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "An early hint about something that will happen later in a text is called…",
+   "choices": [
+    "a cliffhanger",
+    "foreshadowing",
+    "a semantic field",
+    "a flashback"
+   ],
+   "correct": 1,
+   "explanation": "Foreshadowing builds anticipation by hinting at later events."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t08",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"Gloom, darkness, shadow, black, night\" all appear in one paragraph. This group of words forms a…",
+   "choices": [
+    "triplet",
+    "tricolon of imperatives",
+    "metaphor",
+    "semantic field"
+   ],
+   "correct": 3,
+   "explanation": "A semantic field is a group of words linked by meaning."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t09",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"I've told you a million times!\" Which technique is this?",
+   "choices": [
+    "juxtaposition",
+    "simile",
+    "hyperbole",
+    "understatement"
+   ],
+   "correct": 2,
+   "explanation": "Deliberate exaggeration is hyperbole."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t10",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"Don't just stand there — act now!\" The verb \"act\" is an example of…",
+   "choices": [
+    "an anecdote",
+    "an imperative",
+    "a modal verb",
+    "a rhetorical question"
+   ],
+   "correct": 1,
+   "explanation": "Imperatives are commands; they are common in persuasive writing."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t11",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"Do we really want our children to grow up without nature?\" Which technique is this?",
+   "choices": [
+    "rhetorical question",
+    "direct speech",
+    "oxymoron",
+    "flashback"
+   ],
+   "correct": 0,
+   "explanation": "A rhetorical question is asked for effect, not to get an answer."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t12",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "A writer tells a short personal story to support an argument. This is called…",
+   "choices": [
+    "a soliloquy",
+    "an anecdote",
+    "a statistic",
+    "an allegory"
+   ],
+   "correct": 1,
+   "explanation": "Anecdotes make arguments personal and memorable."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t13",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"Deafening silence\" is an example of…",
+   "choices": [
+    "a simile",
+    "sibilance",
+    "an oxymoron",
+    "a pun"
+   ],
+   "correct": 2,
+   "explanation": "An oxymoron puts two contradictory words together."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t14",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "In a structure question, \"the focus shifts from the wide landscape to a single figure\" describes…",
+   "choices": [
+    "narrowing (zooming in) of focus",
+    "a rhetorical question",
+    "a change of narrator",
+    "a flashback"
+   ],
+   "correct": 0,
+   "explanation": "Moving from wide to close detail is a narrowing of focus — a structural feature."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-t15",
+   "type": "single",
+   "chapter": "language",
+   "prompt": "\"Fresh, fragrant, fabulous\" — three adjectives grouped together — is a…",
+   "choices": [
+    "rhetorical question",
+    "metaphor",
+    "juxtaposition",
+    "triplet (rule of three) with alliteration"
+   ],
+   "correct": 3,
+   "explanation": "Groups of three are memorable; here they also alliterate on \"f\"."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-gcse-e-t16",
+   "type": "match",
+   "chapter": "language",
+   "prompt": "Match each term to its definition.",
+   "pairs": [
+    [
+     "personification",
+     "giving human qualities to something non-human"
+    ],
+    [
+     "onomatopoeia",
+     "a word that imitates a sound"
+    ],
+    [
+     "direct address",
+     "speaking to the reader as \"you\""
+    ],
+    [
+     "short sentence",
+     "a brief sentence used for impact or tension"
+    ]
+   ],
+   "explanation": "These terms are useful in Questions 2 and 3 of both papers — but always explain the effect."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 180,
+   "points": 1,
+   "id": "gb-gcse-e-t17",
+   "type": "order",
+   "chapter": "language",
+   "prompt": "Put the steps of a strong Paper 1 Question 2 paragraph in order.",
+   "sequence": [
+    "Make a point that answers the question.",
+    "Embed a short, precise quotation.",
+    "Name the technique if it helps.",
+    "Explain the effect of specific words on the reader."
+   ],
+   "explanation": "Point → evidence → technique → effect (zoom in on individual words)."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s01",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence uses a semicolon correctly?",
+   "choices": [
+    "The storm grew louder and; the windows rattled.",
+    "The storm; grew louder and the windows rattled.",
+    "The storm grew louder; the windows rattled in their frames.",
+    "The; storm grew louder, the windows rattled."
+   ],
+   "correct": 2,
+   "explanation": "A semicolon joins two closely related main clauses."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s02",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence is a comma splice (and so loses technical-accuracy marks)?",
+   "choices": [
+    "The fog rolled in, we could not see the path.",
+    "The fog rolled in, so we could not see the path.",
+    "As the fog rolled in, we could not see the path.",
+    "The fog rolled in; we could not see the path."
+   ],
+   "correct": 0,
+   "explanation": "Two main clauses joined only by a comma form a comma splice."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s03",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence uses \"its\" correctly?",
+   "choices": [
+    "The dog wagged its' tail.",
+    "The dog wagged their's tail.",
+    "The dog wagged it's tail.",
+    "The dog wagged its tail."
+   ],
+   "correct": 3,
+   "explanation": "\"Its\" (no apostrophe) is possessive; \"it's\" means \"it is\" or \"it has\"."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s04",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence uses they're, their and there correctly?",
+   "choices": [
+    "Their leaving they're bags over there.",
+    "There leaving their bags over they're.",
+    "They're leaving their bags over there.",
+    "They're leaving there bags over their."
+   ],
+   "correct": 2,
+   "explanation": "they're = they are; their = belonging to them; there = place."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s05",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which spelling is correct?",
+   "choices": [
+    "definitley",
+    "definately",
+    "defiantly",
+    "definitely"
+   ],
+   "correct": 3,
+   "explanation": "\"definitely\" — remember \"finite\" in the middle."
+  },
+  {
+   "part": "PR",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s06",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which discourse marker introduces a contrasting point?",
+   "choices": [
+    "Similarly,",
+    "However,",
+    "As a result,",
+    "Furthermore,"
+   ],
+   "correct": 1,
+   "explanation": "\"However\" signals contrast; \"furthermore\" adds; \"as a result\" shows consequence."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s07",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "When should you start a new paragraph in narrative writing?",
+   "choices": [
+    "only when a character speaks for the first time",
+    "after exactly five sentences",
+    "never — one paragraph is best",
+    "when the time, place, topic or person speaking changes"
+   ],
+   "correct": 3,
+   "explanation": "TiPToP: Time, Place, Topic, Person."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s08",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "\"Silence.\" In a story, this one-word sentence is an example of…",
+   "choices": [
+    "a minor sentence used for effect",
+    "a compound sentence",
+    "a rhetorical question",
+    "a comma splice"
+   ],
+   "correct": 0,
+   "explanation": "Minor sentences are allowed in creative writing when used deliberately."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s09",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "How should a formal letter that begins \"Dear Sir or Madam\" end?",
+   "choices": [
+    "Yours sincerely",
+    "Love from",
+    "Yours faithfully",
+    "Cheers"
+   ],
+   "correct": 2,
+   "explanation": "\"Dear Sir or Madam\" → \"Yours faithfully\"; \"Dear Mr Patel\" → \"Yours sincerely\"."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s10",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "In AQA Paper 1 and Paper 2, Question 5 is out of 40 marks. How many are for technical accuracy (spelling, punctuation, grammar, sentences)?",
+   "choices": [
+    "16",
+    "10",
+    "40",
+    "24"
+   ],
+   "correct": 0,
+   "explanation": "24 marks for content and organisation (AO5) + 16 for technical accuracy (AO6)."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s11",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which opening best suits a broadsheet newspaper article?",
+   "choices": [
+    "A striking statistic followed by a clear statement of the writer's view",
+    "\"Hi guys! Today I'm going to talk about…\"",
+    "\"In this essay I will write about…\"",
+    "A list of bullet points"
+   ],
+   "correct": 0,
+   "explanation": "Broadsheet articles use a formal register and hook the reader quickly."
+  },
+  {
+   "part": "PR",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-e-s12",
+   "type": "single",
+   "chapter": "writing",
+   "prompt": "Which sentence uses a colon correctly?",
+   "choices": [
+    "She packed only three things: a torch, a map and a knife.",
+    "She: packed only three things, a torch, a map and a knife.",
+    "She packed: only three things a torch, a map and a knife.",
+    "She packed only three things a torch: a map and a knife."
+   ],
+   "correct": 0,
+   "explanation": "A colon introduces a list or explanation after a complete clause."
+  }
+ ],
+ "version": "3ee34b4288a01fa99eb04b2d5ffa68d9b8e6df6951361af183c53ac149ca95ff"
+}
