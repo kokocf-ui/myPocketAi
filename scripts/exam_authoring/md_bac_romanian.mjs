@@ -100,6 +100,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'MD',exam:'bac12',subject:'romanian',language:'ro',
  title:'Bacalaureat — Limba și literatura română (profil real)',status:'review-pending',
  source:'https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf',
+ official:[{type:'test',url:'https://ance.gov.md/sites/default/files/12_llro_test_r_sb25.pdf'},{type:'barem',url:'https://ance.gov.md/sites/default/files/12_llro_barem_r_sb25.pdf'}],
  notice:'Texte-suport și itemi ORIGINALI după structura testului ANCE, profil real (12 itemi + redactare = 100 de puncte). Răspunsurile deschise se autoevaluează pe barem. Nota se estimează cu un barem de convertire orientativ.',
  simulation:{minutes:180,office:0,total:100,formulaSheet:false,
   gradeScale:[[0,1],[1,2],[9,3],[17,4],[25,5],[42,6],[58,7],[74,8],[87,9],[96,10]],

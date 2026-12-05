@@ -8,7 +8,13 @@
  "status": "review-pending",
  "track": "umanist",
  "source": "https://www.edu.ro/bacalaureat",
- "notice": "Surse și cerințe ORIGINALE de antrenament, construite după structura publică a probei E. c) Istorie. Sursele sunt texte de sinteză, nu citate din documente istorice.",
+ "notice": "Cerințe ORIGINALE de antrenament, construite după structura publică a probei E. c) Istorie. La Subiectul I, sursele sunt FRAGMENTE AUTENTICE din documente (Proclamația din 1861, legile din 1864, actele Unirii din 1918, Constituțiile din 1866 și 1923, scrisoarea lui Ștefan cel Mare), citate textual; la Subiectul al II-lea, sursele sunt sinteze de antrenament, marcate ca atare. La examen, sursele sunt fragmente din lucrări de specialitate.",
+ "official": [
+  {
+   "type": "page",
+   "url": "https://subiecte.edu.ro/"
+  }
+ ],
  "simulation": {
   "minutes": 180,
   "office": 10,
@@ -44,20 +50,24 @@
  },
  "passages": {
   "p1": {
-   "title": "Unirea Principatelor și reformele lui Cuza (surse de sinteză)",
-   "text": "A. „În ianuarie 1859, adunările elective de la Iași și de la București l-au ales domn pe colonelul Alexandru Ioan Cuza: la 5 ianuarie în Moldova, la 24 ianuarie în Țara Românească. Convenția de la Paris, semnată de marile puteri în 1858, nu interzisese explicit alegerea aceleiași persoane în ambele principate. Prin această dublă alegere, unioniștii au pus Europa în fața unui fapt împlinit, iar în ianuarie 1862 s-au constituit un guvern și o adunare unică, cu capitala la București.”\n\nB. „Domnia lui Cuza a fost o epocă de reforme profunde. În 1863, legea secularizării averilor mănăstirești a trecut în proprietatea statului întinse suprafețe de pământ. În 1864, legea rurală i-a împroprietărit pe țărani și a desființat obligațiile feudale, iar legea instrucțiunii publice a declarat învățământul primar obligatoriu și gratuit. Opoziția reformelor, unită în așa-numita «monstruoasă coaliție», l-a obligat pe domnitor să abdice în februarie 1866.”"
+   "kind": "authentic",
+   "title": "Unirea Principatelor și reformele lui Cuza (fragmente din documente)",
+   "text": "A. Din Proclamația domnitorului Alexandru Ioan Cuza, Iași, 11 decembrie 1861 (document):\n„Românilor, Unirea este îndeplinită! Naționalitatea Română este întemeiată! Acest fapt măreț, dorit la generațiunile trecute, aclamat de Corpurile Legiuitoare, chemat cu căldură de noi, s-a recunoscut de Înalta Poartă, de Puterile Garante și s-a înscris în datinile Națiilor. […] În zilele de 5 și 24 Ianuarie ați depus toată a voastră încredere în Alesul Nației, ați întrunit speranțele voastre într-un singur Domn. Alesul vostru vă dă astăzi o singură Românie. Vă iubiți Patria, veți ști dar a o întări. Să trăiască România!”\n\nB. Din Legea rurală promulgată la 14/26 august 1864 (document):\nArt. 1: „Sătenii clăcași (pontași) sunt și rămân deplini proprietari pe locurile supuse posesiunii (stăpânirii) lor, în întinderea ce se hotărăște prin legile în ființă.”\nArt. X: „Se desființează odată pentru totdeauna și în toată întinderea României, claca (boerescul), dijma, podvezile, zilele de meremet, carele de lemne și alte asemenea sarcini, datorite stăpânilor de moșii sau în natură sau în bani.”\nDin Legea instrucțiunii publice (25 noiembrie 1864): „instrucțiunea primară este obligatorie și gratuită”."
   },
   "p2": {
-   "title": "Marea Unire din 1918 (surse de sinteză)",
-   "text": "A. „Prăbușirea imperiilor țarist și austro-ungar a deschis calea autodeterminării. La 27 martie 1918, Sfatul Țării de la Chișinău a votat unirea Basarabiei cu România. În noiembrie același an, Congresul General al Bucovinei, reunit la Cernăuți, a hotărât unirea necondiționată a Bucovinei cu Regatul României.”\n\nB. „La 1 decembrie 1918, la Alba Iulia, Marea Adunare Națională a românilor din Transilvania, Banat, Crișana și Maramureș a adoptat Rezoluția de unire cu România. Documentul prevedea, între altele, libertatea națională deplină pentru toate popoarele conlocuitoare și o reformă agrară radicală. Până la integrarea deplină, provincia a fost administrată de Consiliul Dirigent. Unirea a fost recunoscută internațional prin tratatele Conferinței de Pace de la Paris, între care Tratatul de la Trianon (1920).”"
+   "kind": "authentic",
+   "title": "Marea Unire din 1918 (fragmente din documente)",
+   "text": "A. Din Declarația de Unire votată de Sfatul Țării, Chișinău, 27 martie 1918 (document):\n„Republica Democratică Moldovenească (Basarabia), în hotarele ei dintre Prut, Nistru, Marea Neagră și vechile granițe cu Austria, ruptă de Rusia acum o sută și mai bine de ani din trupul vechii Moldove, în puterea dreptului istoric și dreptului de neam, pe baza principiului că noroadele singure să-și hotărască soarta lor, de azi înainte și pentru totdeauna se unește cu mamă-sa România.”\nDin hotărârea Congresului General al Bucovinei, Cernăuți, 15/28 noiembrie 1918 (document):\n„…noi, Congresul General al Bucovinei, întrupând suprema putere a Țării și fiind învestit singur cu puterea legiuitoare, în numele suveranității naționale, hotărâm: unirea necondiționată și pentru vecie a Bucovinei în vechile ei hotare, până la Ceremuș, Colacin și Nistru, cu Regatul României.”\n\nB. Din Rezoluția Adunării Naționale de la Alba Iulia, 1 decembrie 1918 (document):\n„I. Adunarea Națională a tuturor Românilor din Transilvania, Banat și Țara Ungurească, adunați prin reprezentanții lor îndreptățiți la Alba-Iulia în ziua de 18 Noiembrie v. 1 Decembrie 1918 n., decretează unirea acelor români și a tuturor teritoriilor locuite de dînșii cu România.\nAdunarea Națională proclamă în deosebi dreptul inalienabil al națiunii române la întreg Banatul cuprins între rîurile Mureș, Tisa și Dunăre.\nII. Adunarea Națională rezervă teritoriilor sus indicate autonomie provizorie pînă la întrunirea Constituantei aleasă pe baza votului universal.\nIII. […] 1. Deplină libertate națională pentru toate popoarele conlocuitoare. […]”"
   },
   "p3": {
-   "title": "Constituțiile României moderne (surse de sinteză)",
-   "text": "A. „Constituția adoptată în iulie 1866, inspirată de constituția belgiană din 1831, a stabilit monarhia constituțională ereditară și principiul separării puterilor în stat. Ea proclama că «toate puterile statului emană de la națiune», garanta drepturile și libertățile cetățenești, dar menținea votul cenzitar, care acorda dreptul de vot în funcție de avere.”\n\nB. „După Marea Unire, statul întregit avea nevoie de o nouă lege fundamentală. Constituția din martie 1923 a păstrat structura celei din 1866, dar a consacrat votul universal pentru bărbați, introdus încă din 1918, a declarat bogățiile subsolului proprietate a statului și a definit România drept stat național unitar și indivizibil. Ea a fost suspendată în 1938, când regele Carol al II-lea a instaurat un regim autoritar.”"
+   "kind": "authentic",
+   "title": "Constituțiile din 1866 și 1923 (fragmente din documente)",
+   "text": "A. Din Constituția României, 1 iulie 1866 (document):\nArt. 31: „Toate puterile Statului emană de la națiune, care nu le poate exercita decât numai prin delegație și după principiile și regulile așezate în Constituția de față.”\nArt. 82: „Puterile constituționale ale Regelui sunt ereditare în linie coborâtoare directă și legitimă a Majestății Sale Regelui Carol I de Hohenzollern Sigmaringen, din bărbat în bărbat prin ordinul de primogenitură și cu excluderea perpetuă a femeilor și coborâtorilor lor.”\n\nB. Din Constituția României, 28 martie 1923 (document):\nArt. 1: „Regatul României este un Stat național unitar și indivizibil.”\nArt. 19: „Zăcămintele miniere precum și bogățiile de orice natură ale subsolului sunt proprietatea Statului.”\nArt. 64: „Adunarea Deputaților se compune din deputați aleși de cetățenii români majori, prin vot universal, egal, direct, obligator și secret pe baza reprezentării minorității.”"
   },
   "p4": {
-   "title": "Ștefan cel Mare și Mihai Viteazul între diplomație și conflict (surse de sinteză)",
-   "text": "A. „Ștefan cel Mare (1457–1504) a refuzat să mai plătească tributul cerut de Imperiul Otoman. În ianuarie 1475, la Vaslui (Podul Înalt), oastea Moldovei a învins o armată otomană mult mai numeroasă. Victoria a fost anunțată principilor creștini printr-o scrisoare în care domnul cerea sprijin, numind Moldova «poarta creștinătății». Lipsit de ajutor, Ștefan a îmbinat lupta cu diplomația, căutând alianțe cu Ungaria și Polonia.”\n\nB. „Mihai Viteazul a intrat în 1594 în coaliția antiotomană a Ligii Sfinte. În 1595, prin tratatul de la Alba Iulia încheiat cu principele Transilvaniei, Sigismund Báthory, a obținut sprijin militar, iar în august același an a înfruntat oastea otomană la Călugăreni. În 1599, după bătălia de la Șelimbăr, a intrat în Alba Iulia, iar în 1600 a stăpânit, pentru scurt timp, Țara Românească, Transilvania și Moldova.”"
+   "kind": "authentic",
+   "title": "Ștefan cel Mare și Mihai Viteazul (fragmente din documente)",
+   "text": "A. Din scrisoarea lui Ștefan cel Mare către principii creștini, Suceava, 25 ianuarie 1475 (document; traducere românească după copiile italiene):\n„Noi, Ștefan voievod, din mila lui Dumnezeu domn al Țării Moldovei, […] facem cunoscut Domniilor Voastre că, pe la Boboteaza trecută, mai sus-numitul turc a trimis în țara noastră și împotriva noastră o mare oștire, în număr de 120.000 de oameni […]. Auzind și văzând noi acestea, am luat sabia în mână și, cu ajutorul Domnului Dumnezeului nostru Atotputernic, am mers împotriva dușmanilor creștinătății, i-am biruit și i-am călcat în picioare […]. Auzind despre aceasta, păgânul împărat al turcilor își puse în gând să se răzbune și să vie, în luna lui mai, cu capul său și cu toată puterea sa împotriva noastră și să supună țara noastră, care e poarta creștinătății […]. De aceea, ne rugăm de Domniile Voastre să ne trimiteți pe căpitanii voștri într-ajutor împotriva dușmanilor creștinătății, până mai este vreme […].”\n\nB. Titlul lui Mihai Viteazul într-un act dat la Alba Iulia, 6 iulie 1600 (document):\n„Io Mihai Voievod, din mila lui Dumnezeu, Domn al Țării Românești și al Ardealului și a toată Țara Moldovei”."
   }
  },
  "chapters": [
@@ -199,10 +209,10 @@
    "id": "ro-bac-h-p1-1",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Numiți instituția din Moldova care l-a ales domn pe Alexandru Ioan Cuza, precizată în sursa A.",
+   "prompt": "Numiți instituția care a aclamat Unirea, precizată în sursa A.",
    "barem": [
     {
-     "text": "Adunarea electivă (de la Iași)",
+     "text": "Corpurile Legiuitoare",
      "points": 1
     },
     {
@@ -210,7 +220,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa A: „adunările elective de la Iași și de la București”.",
+   "explanation": "Sursa A: faptul „aclamat de Corpurile Legiuitoare”.",
    "passage": "p1"
   },
   {
@@ -221,7 +231,7 @@
    "id": "ro-bac-h-p1-2",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Precizați anul în care a fost adoptată legea rurală, conform sursei B.",
+   "prompt": "Precizați anul promulgării legii rurale, conform sursei B.",
    "barem": [
     {
      "text": "1864",
@@ -232,7 +242,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa B: „În 1864, legea rurală i-a împroprietărit pe țărani”.",
+   "explanation": "Sursa B: Legea rurală promulgată la 14/26 august 1864.",
    "passage": "p1"
   },
   {
@@ -243,18 +253,18 @@
    "id": "ro-bac-h-p1-3",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Menționați, din sursa A, două informații referitoare la dubla alegere a lui Cuza.",
+   "prompt": "Menționați, din sursa A, două informații referitoare la recunoașterea Unirii.",
    "barem": [
     {
-     "text": "Prima informație (de exemplu: 5 ianuarie în Moldova)",
+     "text": "Prima informație (de exemplu: s-a recunoscut de Înalta Poartă)",
      "points": 3
     },
     {
-     "text": "A doua informație (de exemplu: 24 ianuarie în Țara Românească / fapt împlinit)",
+     "text": "A doua informație (de exemplu: s-a recunoscut de Puterile Garante / alegerea din 5 și 24 ianuarie / „o singură Românie”)",
      "points": 3
     }
    ],
-   "explanation": "Datele, Convenția de la Paris și „faptul împlinit” sunt informații explicite din sursa A.",
+   "explanation": "Sursa A precizează cine a recunoscut Unirea și amintește dubla alegere din 5 și 24 ianuarie.",
    "passage": "p1"
   },
   {
@@ -265,18 +275,18 @@
    "id": "ro-bac-h-p1-4",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Menționați, din sursa B, două reforme ale domniei lui Cuza.",
+   "prompt": "Menționați, din sursa B, două prevederi ale legilor din 1864.",
    "barem": [
     {
-     "text": "Prima reformă (secularizarea averilor mănăstirești)",
+     "text": "Prima prevedere (sătenii clăcași devin deplini proprietari)",
      "points": 3
     },
     {
-     "text": "A doua reformă (legea rurală / legea instrucțiunii publice)",
+     "text": "A doua prevedere (desființarea clăcii, a dijmei și a altor sarcini / instrucțiunea primară obligatorie și gratuită)",
      "points": 3
     }
    ],
-   "explanation": "Sursa B enumeră secularizarea (1863), legea rurală și legea instrucțiunii (1864).",
+   "explanation": "Sursa B citează articolele 1 și X ale legii rurale și principiul legii instrucțiunii.",
    "passage": "p1"
   },
   {
@@ -290,15 +300,15 @@
    "prompt": "Scrieți, pe baza surselor date, o relație cauză-efect între două informații, precizând rolul de cauză, respectiv de efect.",
    "barem": [
     {
-     "text": "Precizarea cauzei (de exemplu: opoziția «monstruoasei coaliții»)",
+     "text": "Precizarea cauzei (de exemplu: Unirea s-a recunoscut de Înalta Poartă și de Puterile Garante)",
      "points": 2
     },
     {
-     "text": "Precizarea efectului (de exemplu: abdicarea lui Cuza în 1866)",
+     "text": "Precizarea efectului (de exemplu: «Naționalitatea Română este întemeiată» / «o singură Românie»)",
      "points": 2
     }
    ],
-   "explanation": "Cauza și efectul trebuie să fie informații din surse, legate logic.",
+   "explanation": "Cauza și efectul trebuie să fie informații din surse, legate logic (se acceptă și: desființarea clăcii → sătenii devin proprietari).",
    "passage": "p1"
   },
   {
@@ -320,7 +330,7 @@
      "points": 3
     }
    ],
-   "explanation": "De exemplu: adoptarea Statutului dezvoltător al Convenției de la Paris prin plebiscit (1864); Codul civil (1864); înființarea universităților din Iași (1860) și București (1864).",
+   "explanation": "De exemplu: secularizarea averilor mănăstirești (1863); adoptarea Statutului dezvoltător al Convenției de la Paris prin plebiscit (1864); Codul civil (1864); înființarea universităților din Iași (1860) și București (1864).",
    "passage": "p1"
   },
   {
@@ -342,7 +352,7 @@
      "points": 2
     }
    ],
-   "explanation": "De exemplu: legea instrucțiunii publice a făcut învățământul primar obligatoriu și gratuit, ceea ce a extins accesul la educație — un criteriu al modernizării.",
+   "explanation": "De exemplu: legea instrucțiunii a făcut învățământul primar obligatoriu și gratuit; legea rurală a desființat claca și i-a făcut pe săteni proprietari — criterii ale modernizării.",
    "passage": "p1"
   },
   {
@@ -364,7 +374,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa A: „Sfatul Țării de la Chișinău”.",
+   "explanation": "Sursa A: Declarația de Unire votată de Sfatul Țării, Chișinău, 27 martie 1918.",
    "passage": "p2"
   },
   {
@@ -375,10 +385,10 @@
    "id": "ro-bac-h-p2-2",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Precizați data adoptării Rezoluției de la Alba Iulia, precizată în sursa B.",
+   "prompt": "Precizați data adoptării Rezoluției de la Alba Iulia, conform sursei B.",
    "barem": [
     {
-     "text": "1 decembrie 1918",
+     "text": "1 decembrie 1918 (18 noiembrie stil vechi)",
      "points": 1
     },
     {
@@ -386,7 +396,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa B: „La 1 decembrie 1918, la Alba Iulia”.",
+   "explanation": "Sursa B: „în ziua de 18 Noiembrie v. 1 Decembrie 1918 n.”.",
    "passage": "p2"
   },
   {
@@ -400,15 +410,15 @@
    "prompt": "Menționați, din sursa A, două informații referitoare la unirea Bucovinei.",
    "barem": [
     {
-     "text": "Prima informație (Congresul General al Bucovinei)",
+     "text": "Prima informație (hotărâtă de Congresul General al Bucovinei / în numele suveranității naționale)",
      "points": 3
     },
     {
-     "text": "A doua informație (reunit la Cernăuți, unire necondiționată, noiembrie 1918)",
+     "text": "A doua informație (unire necondiționată și pentru vecie / în vechile hotare, până la Ceremuș, Colacin și Nistru)",
      "points": 3
     }
    ],
-   "explanation": "Sursa A precizează instituția, locul, momentul și caracterul necondiționat al unirii.",
+   "explanation": "Sursa A citează hotărârea Congresului General al Bucovinei.",
    "passage": "p2"
   },
   {
@@ -422,15 +432,15 @@
    "prompt": "Menționați, din sursa B, două prevederi ale Rezoluției de la Alba Iulia.",
    "barem": [
     {
-     "text": "Libertatea națională deplină pentru popoarele conlocuitoare",
+     "text": "Unirea românilor și a teritoriilor locuite de ei cu România / autonomie provizorie",
      "points": 3
     },
     {
-     "text": "O reformă agrară radicală",
+     "text": "Deplină libertate națională pentru toate popoarele conlocuitoare / dreptul la întreg Banatul",
      "points": 3
     }
    ],
-   "explanation": "Rezoluția conținea principii democratice pentru noul stat.",
+   "explanation": "Rezoluția conținea și principii democratice pentru noul stat.",
    "passage": "p2"
   },
   {
@@ -441,18 +451,18 @@
    "id": "ro-bac-h-p2-5",
    "type": "open",
    "chapter": "modern",
-   "prompt": "Precizați, din sursa B, instituția care a administrat provizoriu provincia și tratatul care a recunoscut unirea Transilvaniei.",
+   "prompt": "Scrieți, pe baza surselor, o asemănare între actele de unire din sursele A și B.",
    "barem": [
     {
-     "text": "Consiliul Dirigent",
+     "text": "Precizarea asemănării (de exemplu: unirea cu România a fost hotărâtă de adunări reprezentative / invocarea dreptului popoarelor de a decide)",
      "points": 2
     },
     {
-     "text": "Tratatul de la Trianon (1920)",
+     "text": "Raportarea la ambele surse (Sfatul Țării sau Congresul — sursa A; Adunarea Națională — sursa B)",
      "points": 2
     }
    ],
-   "explanation": "Consiliul Dirigent a funcționat până la integrarea administrativă deplină.",
+   "explanation": "Sfatul Țării invocă principiul ca „noroadele singure să-și hotărască soarta”, iar Adunarea de la Alba Iulia decide „prin reprezentanții lor îndreptățiți”.",
    "passage": "p2"
   },
   {
@@ -474,7 +484,7 @@
      "points": 3
     }
    ],
-   "explanation": "De exemplu: intrarea României în război (august 1916); bătăliile de la Mărăști, Mărășești și Oituz (1917); încoronarea de la Alba Iulia a regelui Ferdinand și a reginei Maria (1922).",
+   "explanation": "De exemplu: intrarea României în război (august 1916); bătăliile de la Mărăști, Mărășești și Oituz (1917); Tratatul de la Trianon (1920); încoronarea de la Alba Iulia a regelui Ferdinand și a reginei Maria (1922).",
    "passage": "p2"
   },
   {
@@ -496,7 +506,7 @@
      "points": 2
     }
    ],
-   "explanation": "De exemplu: Rezoluția a fost adoptată de Marea Adunare Națională a românilor din Transilvania, Banat, Crișana și Maramureș.",
+   "explanation": "De exemplu: românii din Transilvania, Banat și Țara Ungurească au decretat unirea „prin reprezentanții lor îndreptățiți” (sursa B); Sfatul Țării invocă dreptul ca „noroadele singure să-și hotărască soarta” (sursa A).",
    "passage": "p2"
   },
   {
@@ -507,10 +517,10 @@
    "id": "ro-bac-h-p3-1",
    "type": "open",
    "chapter": "constitutions",
-   "prompt": "Numiți țara a cărei constituție a inspirat Constituția din 1866, precizată în sursa A.",
+   "prompt": "Numiți regele precizat în sursa A.",
    "barem": [
     {
-     "text": "Belgia",
+     "text": "Carol I (de Hohenzollern-Sigmaringen)",
      "points": 1
     },
     {
@@ -518,7 +528,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa A: „inspirată de constituția belgiană din 1831”.",
+   "explanation": "Sursa A, art. 82: „Majestății Sale Regelui Carol I de Hohenzollern Sigmaringen”.",
    "passage": "p3"
   },
   {
@@ -529,7 +539,7 @@
    "id": "ro-bac-h-p3-2",
    "type": "open",
    "chapter": "constitutions",
-   "prompt": "Precizați anul adoptării celei de-a doua constituții la care se referă sursa B.",
+   "prompt": "Precizați anul adoptării constituției la care se referă sursa B.",
    "barem": [
     {
      "text": "1923",
@@ -540,7 +550,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa B: „Constituția din martie 1923”.",
+   "explanation": "Sursa B: Constituția României, 28 martie 1923.",
    "passage": "p3"
   },
   {
@@ -554,15 +564,15 @@
    "prompt": "Menționați, din sursa A, două principii ale Constituției din 1866.",
    "barem": [
     {
-     "text": "Monarhia constituțională ereditară / separarea puterilor",
+     "text": "Suveranitatea națională: puterile statului emană de la națiune / exercitarea puterilor prin delegație",
      "points": 3
     },
     {
-     "text": "Suveranitatea națională / garantarea drepturilor",
+     "text": "Monarhia ereditară (succesiune în linie bărbătească, prin primogenitură)",
      "points": 3
     }
    ],
-   "explanation": "Principiile sunt enunțate explicit în sursa A.",
+   "explanation": "Principiile reies din articolele 31 și 82 citate în sursa A.",
    "passage": "p3"
   },
   {
@@ -576,15 +586,15 @@
    "prompt": "Menționați, din sursa B, două prevederi ale Constituției din 1923.",
    "barem": [
     {
-     "text": "Votul universal pentru bărbați",
+     "text": "România — stat național unitar și indivizibil / bogățiile subsolului sunt proprietatea statului",
      "points": 3
     },
     {
-     "text": "Bogățiile subsolului proprietate de stat / stat național unitar și indivizibil",
+     "text": "Deputații aleși prin vot universal, egal, direct, obligator și secret",
      "points": 3
     }
    ],
-   "explanation": "Sursa B arată elementele noi față de 1866.",
+   "explanation": "Sursa B citează articolele 1, 19 și 64.",
    "passage": "p3"
   },
   {
@@ -595,18 +605,18 @@
    "id": "ro-bac-h-p3-5",
    "type": "open",
    "chapter": "constitutions",
-   "prompt": "Scrieți, pe baza surselor, o asemănare între constituțiile din 1866 și 1923.",
+   "prompt": "Comparați modul în care sursele A și B definesc statul român, precizând câte o caracteristică din fiecare sursă.",
    "barem": [
     {
-     "text": "Precizarea asemănării (de exemplu: monarhia constituțională, separarea puterilor)",
+     "text": "Caracteristica din sursa A (de exemplu: monarhie constituțională ereditară / suveranitatea națiunii)",
      "points": 2
     },
     {
-     "text": "Raportarea la ambele surse",
+     "text": "Caracteristica din sursa B (de exemplu: stat național unitar și indivizibil)",
      "points": 2
     }
    ],
-   "explanation": "Sursa B afirmă că legea din 1923 „a păstrat structura celei din 1866”.",
+   "explanation": "Constituția din 1923 a păstrat monarhia constituțională din 1866 și a adăugat caracterul național unitar al statului întregit.",
    "passage": "p3"
   },
   {
@@ -650,7 +660,7 @@
      "points": 2
     }
    ],
-   "explanation": "Votul universal pentru bărbați a înlocuit votul cenzitar din 1866, care condiționa dreptul de vot de avere.",
+   "explanation": "Art. 64: deputații erau aleși prin vot universal, egal, direct, obligator și secret — votul universal a înlocuit votul cenzitar din perioada Constituției din 1866 (cunoștințe).",
    "passage": "p3"
   },
   {
@@ -672,7 +682,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa A tratează domnia lui Ștefan cel Mare (1457–1504).",
+   "explanation": "Sursa A: „Noi, Ștefan voievod, din mila lui Dumnezeu domn al Țării Moldovei”.",
    "passage": "p4"
   },
   {
@@ -683,10 +693,10 @@
    "id": "ro-bac-h-p4-2",
    "type": "open",
    "chapter": "diplomacy",
-   "prompt": "Precizați anul încheierii tratatului de la Alba Iulia, conform sursei B.",
+   "prompt": "Precizați anul actului din sursa B.",
    "barem": [
     {
-     "text": "1595",
+     "text": "1600",
      "points": 1
     },
     {
@@ -694,7 +704,7 @@
      "points": 1
     }
    ],
-   "explanation": "Sursa B: „În 1595, prin tratatul de la Alba Iulia…”.",
+   "explanation": "Sursa B: act dat la Alba Iulia, 6 iulie 1600.",
    "passage": "p4"
   },
   {
@@ -705,18 +715,18 @@
    "id": "ro-bac-h-p4-3",
    "type": "open",
    "chapter": "diplomacy",
-   "prompt": "Menționați, din sursa A, două informații referitoare la bătălia de la Vaslui.",
+   "prompt": "Menționați, din sursa A, două informații referitoare la conflictul cu Imperiul Otoman.",
    "barem": [
     {
-     "text": "Prima informație (ianuarie 1475 / Podul Înalt)",
+     "text": "Prima informație (oștire otomană de 120.000 de oameni / pe la Boboteaza trecută)",
      "points": 3
     },
     {
-     "text": "A doua informație (victorie împotriva unei armate otomane mai numeroase)",
+     "text": "A doua informație (oastea Moldovei a biruit / sultanul pregătea răzbunarea în luna mai)",
      "points": 3
     }
    ],
-   "explanation": "Sursa A precizează data, locul și rezultatul.",
+   "explanation": "Sursa A relatează atacul otoman, victoria și amenințarea unei noi campanii.",
    "passage": "p4"
   },
   {
@@ -727,18 +737,18 @@
    "id": "ro-bac-h-p4-4",
    "type": "open",
    "chapter": "diplomacy",
-   "prompt": "Menționați, din sursa B, două acțiuni ale lui Mihai Viteazul.",
+   "prompt": "Menționați, din sursa B, două țări stăpânite de Mihai Viteazul.",
    "barem": [
     {
-     "text": "Prima acțiune (aderarea la Liga Sfântă / tratatul de la Alba Iulia)",
+     "text": "Prima țară (Țara Românească)",
      "points": 3
     },
     {
-     "text": "A doua acțiune (lupta de la Călugăreni / Șelimbăr / stăpânirea celor trei țări în 1600)",
+     "text": "A doua țară (Ardealul / Țara Moldovei)",
      "points": 3
     }
    ],
-   "explanation": "Sursa B enumeră acțiuni diplomatice și militare.",
+   "explanation": "Titlul din 1600 numește cele trei țări.",
    "passage": "p4"
   },
   {
@@ -749,10 +759,10 @@
    "id": "ro-bac-h-p4-5",
    "type": "open",
    "chapter": "diplomacy",
-   "prompt": "Scrieți, pe baza surselor, o asemănare între politica externă a celor doi domni.",
+   "prompt": "Scrieți, pe baza surselor, o asemănare între modul în care cei doi domni își prezintă autoritatea.",
    "barem": [
     {
-     "text": "Precizarea asemănării (lupta antiotomană / căutarea de aliați creștini)",
+     "text": "Precizarea asemănării (ambii se intitulează „voievod” și domn „din mila lui Dumnezeu”)",
      "points": 2
     },
     {
@@ -760,7 +770,7 @@
      "points": 2
     }
    ],
-   "explanation": "Ambii au îmbinat acțiunile militare cu alianțele.",
+   "explanation": "Titlul domnesc legitima puterea prin voința divină, în ambele documente.",
    "passage": "p4"
   },
   {
@@ -804,7 +814,7 @@
      "points": 2
     }
    ],
-   "explanation": "De exemplu: tratatul de la Alba Iulia (1595) i-a adus lui Mihai Viteazul sprijin militar înaintea bătăliei de la Călugăreni.",
+   "explanation": "De exemplu: după victorie, Ștefan cere principilor creștini să-și trimită „căpitanii… într-ajutor” (sursa A) — acțiune diplomatică pentru a face față noii campanii otomane.",
    "passage": "p4"
   },
   {
@@ -815,7 +825,7 @@
    "id": "ro-bac-h-s2-romanity",
    "type": "open",
    "chapter": "romanity",
-   "prompt": "Citiți sursa de mai jos și rezolvați cerințele.\n„În secolul al XVII-lea, cronicarii moldoveni Grigore Ureche și Miron Costin au afirmat originea romană a poporului și a limbii române. În secolul următor, Dimitrie Cantemir a susținut, în «Hronicul vechimei a romano-moldo-vlahilor», continuitatea neîntreruptă a romanității, iar reprezentanții Școlii Ardelene — Samuil Micu, Gheorghe Șincai, Petru Maior — au folosit argumentul latinității în lupta pentru drepturile românilor din Transilvania, exprimată în memoriul «Supplex Libellus Valachorum» (1791).”\n1. Numiți un cronicar moldovean precizat în sursă. (2p)\n2. Precizați secolul în care a fost redactat «Supplex Libellus Valachorum». (2p)\n3. Menționați doi reprezentanți ai Școlii Ardelene, precizați în sursă. (6p)\n4. Menționați o lucrare a lui Dimitrie Cantemir și ideea susținută, conform sursei. (6p)\n5. Prezentați o teorie istoriografică care a contestat continuitatea românilor la nord de Dunăre și un răspuns al istoricilor români. (10p)\n6. Formulați un punct de vedere despre rolul argumentului latinității, susținându-l cu un argument istoric. (4p)",
+   "prompt": "Citiți sursa de mai jos (sinteză de antrenament, nu este un citat) și rezolvați cerințele.\nSursa: În secolul al XVII-lea, cronicarii moldoveni Grigore Ureche și Miron Costin au afirmat originea romană a poporului și a limbii române. În secolul următor, Dimitrie Cantemir a susținut, în «Hronicul vechimei a romano-moldo-vlahilor», continuitatea neîntreruptă a romanității, iar reprezentanții Școlii Ardelene — Samuil Micu, Gheorghe Șincai, Petru Maior — au folosit argumentul latinității în lupta pentru drepturile românilor din Transilvania, exprimată în memoriul «Supplex Libellus Valachorum» (1791).\n1. Numiți un cronicar moldovean precizat în sursă. (2p)\n2. Precizați secolul în care a fost redactat «Supplex Libellus Valachorum». (2p)\n3. Menționați doi reprezentanți ai Școlii Ardelene, precizați în sursă. (6p)\n4. Menționați o lucrare a lui Dimitrie Cantemir și ideea susținută, conform sursei. (6p)\n5. Prezentați o teorie istoriografică care a contestat continuitatea românilor la nord de Dunăre și un răspuns al istoricilor români. (10p)\n6. Formulați un punct de vedere despre rolul argumentului latinității, susținându-l cu un argument istoric. (4p)",
    "barem": [
     {
      "text": "1. Grigore Ureche sau Miron Costin",
@@ -852,7 +862,7 @@
    "id": "ro-bac-h-s2-medieval",
    "type": "open",
    "chapter": "medieval",
-   "prompt": "Citiți sursa de mai jos și rezolvați cerințele.\n„În secolul al XIV-lea s-au constituit statele medievale Țara Românească și Moldova. În 1330, la Posada, Basarab I a învins oastea regelui Ungariei, consolidând independența Țării Românești. În Moldova, Bogdan I a înlăturat dependența față de Ungaria. Domnul conducea țara ajutat de Sfatul domnesc, alcătuit din mari boieri cu dregătorii, iar Biserica legitima puterea domnească. Transilvania a rămas voievodat autonom în cadrul Regatului Ungariei, iar după 1541 a devenit principat autonom sub suzeranitate otomană.”\n1. Numiți domnul Țării Românești precizat în sursă. (2p)\n2. Precizați anul bătăliei de la Posada. (2p)\n3. Menționați două instituții centrale precizate în sursă. (6p)\n4. Menționați statutul Transilvaniei înainte și după 1541, conform sursei. (6p)\n5. Prezentați două caracteristici ale domniei ca instituție în spațiul românesc medieval. (6p)\n6. Prezentați o acțiune diplomatică sau militară a unui domn român din secolul al XV-lea și argumentați că a servit apărării autonomiei. (8p)",
+   "prompt": "Citiți sursa de mai jos (sinteză de antrenament, nu este un citat) și rezolvați cerințele.\nSursa: În secolul al XIV-lea s-au constituit statele medievale Țara Românească și Moldova. În 1330, la Posada, Basarab I a învins oastea regelui Ungariei, consolidând independența Țării Românești. În Moldova, Bogdan I a înlăturat dependența față de Ungaria. Domnul conducea țara ajutat de Sfatul domnesc, alcătuit din mari boieri cu dregătorii, iar Biserica legitima puterea domnească. Transilvania a rămas voievodat autonom în cadrul Regatului Ungariei, iar după 1541 a devenit principat autonom sub suzeranitate otomană.\n1. Numiți domnul Țării Românești precizat în sursă. (2p)\n2. Precizați anul bătăliei de la Posada. (2p)\n3. Menționați două instituții centrale precizate în sursă. (6p)\n4. Menționați statutul Transilvaniei înainte și după 1541, conform sursei. (6p)\n5. Prezentați două caracteristici ale domniei ca instituție în spațiul românesc medieval. (6p)\n6. Prezentați o acțiune diplomatică sau militară a unui domn român din secolul al XV-lea și argumentați că a servit apărării autonomiei. (8p)",
    "barem": [
     {
      "text": "1. Basarab I",
@@ -889,7 +899,7 @@
    "id": "ro-bac-h-s2-communism",
    "type": "open",
    "chapter": "communism",
-   "prompt": "Citiți sursa de mai jos și rezolvați cerințele.\n„La 6 martie 1945, sub presiune sovietică, s-a instalat guvernul condus de Petru Groza. După abdicarea forțată a regelui Mihai I, la 30 decembrie 1947, a fost proclamată Republica Populară Română. Naționalizarea principalelor întreprinderi (iunie 1948) și colectivizarea agriculturii (1949–1962) au distrus proprietatea privată. După retragerea trupelor sovietice în 1958, regimul lui Gheorghe Gheorghiu-Dej s-a distanțat de Moscova, iar Nicolae Ceaușescu a condamnat, în august 1968, invadarea Cehoslovaciei.”\n1. Numiți conducătorul guvernului instalat la 6 martie 1945. (2p)\n2. Precizați data proclamării Republicii Populare Române. (2p)\n3. Menționați două măsuri economice ale regimului comunist precizate în sursă. (6p)\n4. Menționați două acțiuni de distanțare față de Moscova precizate în sursă. (6p)\n5. Prezentați două forme de rezistență sau disidență anticomunistă din România. (8p)\n6. Prezentați o caracteristică a național-comunismului din timpul lui Nicolae Ceaușescu. (6p)",
+   "prompt": "Citiți sursa de mai jos (sinteză de antrenament, nu este un citat) și rezolvați cerințele.\nSursa: La 6 martie 1945, sub presiune sovietică, s-a instalat guvernul condus de Petru Groza. După abdicarea forțată a regelui Mihai I, la 30 decembrie 1947, a fost proclamată Republica Populară Română. Naționalizarea principalelor întreprinderi (iunie 1948) și colectivizarea agriculturii (1949–1962) au distrus proprietatea privată. După retragerea trupelor sovietice în 1958, regimul lui Gheorghe Gheorghiu-Dej s-a distanțat de Moscova, iar Nicolae Ceaușescu a condamnat, în august 1968, invadarea Cehoslovaciei.\n1. Numiți conducătorul guvernului instalat la 6 martie 1945. (2p)\n2. Precizați data proclamării Republicii Populare Române. (2p)\n3. Menționați două măsuri economice ale regimului comunist precizate în sursă. (6p)\n4. Menționați două acțiuni de distanțare față de Moscova precizate în sursă. (6p)\n5. Prezentați două forme de rezistență sau disidență anticomunistă din România. (8p)\n6. Prezentați o caracteristică a național-comunismului din timpul lui Nicolae Ceaușescu. (6p)",
    "barem": [
     {
      "text": "1. Petru Groza",
@@ -926,7 +936,7 @@
    "id": "ro-bac-h-s2-democracy",
    "type": "open",
    "chapter": "democracy",
-   "prompt": "Citiți sursa de mai jos și rezolvați cerințele.\n„După Revoluția din decembrie 1989, la 20 mai 1990 au avut loc primele alegeri libere. Constituția adoptată prin referendum în decembrie 1991 a definit România ca stat de drept, democratic și social. Prima alternanță pașnică la guvernare a avut loc în 1996. Politica externă a urmărit integrarea euro-atlantică: România a devenit membră NATO în 2004 și membră a Uniunii Europene la 1 ianuarie 2007.”\n1. Numiți documentul adoptat prin referendum în 1991. (2p)\n2. Precizați anul aderării României la NATO. (2p)\n3. Menționați două caracteristici ale statului român conform Constituției din 1991. (6p)\n4. Menționați două etape ale construcției democrației precizate în sursă. (6p)\n5. Prezentați un fapt istoric referitor la relațiile României cu alte state în perioada interbelică. (6p)\n6. Formulați un punct de vedere despre importanța integrării euro-atlantice, susținându-l cu un argument istoric. (8p)",
+   "prompt": "Citiți sursa de mai jos (sinteză de antrenament, nu este un citat) și rezolvați cerințele.\nSursa: După Revoluția din decembrie 1989, la 20 mai 1990 au avut loc primele alegeri libere. Constituția adoptată prin referendum în decembrie 1991 a definit România ca stat de drept, democratic și social. Prima alternanță pașnică la guvernare a avut loc în 1996. Politica externă a urmărit integrarea euro-atlantică: România a devenit membră NATO în 2004 și membră a Uniunii Europene la 1 ianuarie 2007.\n1. Numiți documentul adoptat prin referendum în 1991. (2p)\n2. Precizați anul aderării României la NATO. (2p)\n3. Menționați două caracteristici ale statului român conform Constituției din 1991. (6p)\n4. Menționați două etape ale construcției democrației precizate în sursă. (6p)\n5. Prezentați un fapt istoric referitor la relațiile României cu alte state în perioada interbelică. (6p)\n6. Formulați un punct de vedere despre importanța integrării euro-atlantice, susținându-l cu un argument istoric. (8p)",
    "barem": [
     {
      "text": "1. Constituția (din 1991)",
@@ -1955,5 +1965,5 @@
    "explanation": "1990, 1991, 2004, 2007."
   }
  ],
- "version": "7cfc994275610775e960effaf2ba1899a9c73f5b1c99e287c56b94f75fb1ed4b"
+ "version": "b4328da8fc5696232694085dc31edcd394f89b06debc161f299fdaac2af4c467"
 }

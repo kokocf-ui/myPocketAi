@@ -8,6 +8,16 @@
  "status": "review-pending",
  "track": "english",
  "source": "https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_len_test_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf"
+  }
+ ],
  "notice": "Itemi și texte ORIGINALE după structura testului ANCE la limba engleză (Reading 30, Writing 40, Culture 30). Compunerile se autoevaluează după barem (opțional cu verificare AI). Nota se estimează cu un barem de convertire orientativ. Franceza, germana și celelalte limbi vor fi adăugate separat.",
  "simulation": {
   "minutes": 180,
@@ -1649,5 +1659,5 @@
    "explanation": "Trinity College Dublin houses the Old Library and the Book of Kells."
   }
  ],
- "version": "76717fe359377304c82d84bae744fbb7b459bd6166db47dea93557ec4ebe0499"
+ "version": "84225864ec87f4fbba5eeee3807bc504f79d6d2552557a0f3c9a1b69eb55d4f2"
 }

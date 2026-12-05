@@ -81,6 +81,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'MD',exam:'en9',subject:'math',language:'ro',
  title:'Examen de absolvire a gimnaziului — Matematică',status:'review-pending',
  source:'https://ance.gov.md/',
+ official:[{type:'test',url:'https://ance.gov.md/sites/default/files/09_mat_test_ro_sb25.pdf'}],
  notice:'Itemi ORIGINALI de antrenament după structura testelor ANCE (12 itemi, 50 de puncte). Nota se estimează cu un barem de convertire orientativ; ANCE stabilește baremul exact pentru fiecare sesiune.',
  simulation:{minutes:120,office:0,total:50,formulaSheet:false,
   gradeScale:[[0,1],[1,2],[5,3],[9,4],[13,5],[21,6],[29,7],[37,8],[44,9],[48,10]],

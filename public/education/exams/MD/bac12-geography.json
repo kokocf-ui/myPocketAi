@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Geografia",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_geo_barem_ro_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_geo_test_ro_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_geo_barem_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la geografie (15 itemi, 100 de puncte). Hărțile, graficele și climogramele sunt descrise în text; se acceptă și alte formulări corecte. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -2165,5 +2175,5 @@
    "explanation": "Rusia are peste 17 milioane km²."
   }
  ],
- "version": "ffc4f1cf9b1e149f914a2f70f054bdc62a90121030e022da25fba2289ad4dea1"
+ "version": "dfed1c9bcf533c8a3d02d6cffd5f012e9f42a6f962d30d99894e2b88fd0cd9e9"
 }

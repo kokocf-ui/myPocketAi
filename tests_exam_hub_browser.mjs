@@ -129,6 +129,9 @@ try{
  assert.equal(await session.locator('.exam-chip').count(),13);
  await session.locator('.exam-passage-open').click();const sheet=page.locator('dialog.exam-sheet[open]');await sheet.waitFor();
  assert.ok((await sheet.textContent()).length>300);await shot('08-text-suport');
+ assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Text de antrenament','Original passages carry a visible practice-text tag');
+ await sheet.locator('.exam-passage-note').getByText(/^Text de antrenament \(original\)/).waitFor();
+ assert.equal(await sheet.locator('.exam-official-links a').first().getAttribute('href'),'https://www.edu.ro/evaluare-nationala-clasa-a-viii-a','Practice texts link to the official tests');
  await sheet.getByRole('button',{name:'Închide'}).click();
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
  await page.evaluate(()=>window.__examTest.session('RO/en8-romanian.json','ro-en8-r-m02'));
@@ -178,12 +181,29 @@ try{
   await sim.locator('.exam-passage-open').click();
   await page.locator('dialog.exam-sheet[open]').getByText(/Reading · (The return of the paper book|The village that powers itself|A library of things)/).waitFor();
   await shot('12-md-bac-engleza');
+  assert.deepEqual(await page.locator('dialog.exam-sheet[open] .exam-official-links a').evaluateAll(a=>a.map(x=>[x.textContent,x.getAttribute('href'),x.target,x.rel])),[['Test oficial (PDF)','https://ance.gov.md/sites/default/files/12_len_test_sb25.pdf','_blank','noopener noreferrer'],['Barem oficial (PDF)','https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf','_blank','noopener noreferrer']]);
   await page.locator('dialog.exam-sheet[open]').getByRole('button',{name:'Închide'}).click();
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6e. Moldova BAC istorie: authentic source extracts are labelled as such; links to the official ANCE test and barem.
+ await page.evaluate(()=>window.__examTest.open('bac12','history','12','MD','Republica Moldova'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.locator('.exam-official-links a',{hasText:'Test oficial (PDF)'}).waitFor();
+ assert.equal(await page.locator('.exam-official-links a',{hasText:'Barem oficial (PDF)'}).getAttribute('href'),'https://ance.gov.md/sites/default/files/12_ist_barem_u_ro_sb25.pdf');
+ await page.getByRole('button',{name:'▶ Începe simularea'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),14,'MD BAC history: 14 items');
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Izvoare autentice + note de antrenament');
+  await sim.locator('.exam-passage-open').first().click();const hs=page.locator('dialog.exam-sheet[open]');await hs.waitFor();
+  assert.match(await hs.textContent(),/Noi, Ștefan voievod|Io Mihai Voievod|După vechiul obicei moldovenesc/,'Verbatim source extracts');
+  assert.doesNotMatch(await hs.textContent(),/surse originale de sinteză/);
+  await hs.locator('.exam-passage-note').getByText(/^Fragmente autentice citate textual/).waitFor();
+  await shot('13-md-bac-istorie-izvoare');
+  await hs.getByRole('button',{name:'Închide'}).click();
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, practice-text tags, authentic-source labels and official test links');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

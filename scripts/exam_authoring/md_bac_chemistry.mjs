@@ -99,6 +99,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'MD',exam:'bac12',subject:'chemistry',language:'ro',
  title:'Bacalaureat — Chimia (profil real)',status:'review-pending',
  source:'https://ance.gov.md/sites/default/files/12_chi_barem_r_ro_sb25.pdf',
+ official:[{type:'test',url:'https://ance.gov.md/sites/default/files/12_chi_test_r_ro_sb25.pdf'},{type:'barem',url:'https://ance.gov.md/sites/default/files/12_chi_barem_r_ro_sb25.pdf'}],
  notice:'Itemi ORIGINALI după structura testului ANCE la chimie, profil real (12 itemi, 100 de puncte). Orice metodă corectă de rezolvare se punctează integral. Nota se estimează cu un barem de convertire orientativ.',
  simulation:{minutes:180,office:0,total:100,formulaSheet:false,
   gradeScale:[[0,1],[1,2],[9,3],[17,4],[25,5],[42,6],[58,7],[74,8],[87,9],[96,10]],

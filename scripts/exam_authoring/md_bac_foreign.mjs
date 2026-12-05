@@ -103,6 +103,7 @@ export default {
  schema:'mypocket-exam-bank/v1',country:'MD',exam:'bac12',subject:'foreign',language:'en',
  title:'Bacalaureat — Limba engleză',status:'review-pending',track:'english',
  source:'https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf',
+ official:[{type:'test',url:'https://ance.gov.md/sites/default/files/12_len_test_sb25.pdf'},{type:'barem',url:'https://ance.gov.md/sites/default/files/12_len_barem_sb25.pdf'}],
  notice:'Itemi și texte ORIGINALE după structura testului ANCE la limba engleză (Reading 30, Writing 40, Culture 30). Compunerile se autoevaluează după barem (opțional cu verificare AI). Nota se estimează cu un barem de convertire orientativ. Franceza, germana și celelalte limbi vor fi adăugate separat.',
  simulation:{minutes:180,office:0,total:100,formulaSheet:false,
   gradeScale:[[0,1],[1,2],[9,3],[17,4],[25,5],[42,6],[58,7],[74,8],[87,9],[96,10]],

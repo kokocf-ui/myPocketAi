@@ -7,6 +7,16 @@
  "title": "Bacalaureat — Chimia (profil real)",
  "status": "review-pending",
  "source": "https://ance.gov.md/sites/default/files/12_chi_barem_r_ro_sb25.pdf",
+ "official": [
+  {
+   "type": "test",
+   "url": "https://ance.gov.md/sites/default/files/12_chi_test_r_ro_sb25.pdf"
+  },
+  {
+   "type": "barem",
+   "url": "https://ance.gov.md/sites/default/files/12_chi_barem_r_ro_sb25.pdf"
+  }
+ ],
  "notice": "Itemi ORIGINALI după structura testului ANCE la chimie, profil real (12 itemi, 100 de puncte). Orice metodă corectă de rezolvare se punctează integral. Nota se estimează cu un barem de convertire orientativ.",
  "simulation": {
   "minutes": 180,
@@ -2043,5 +2053,5 @@
    "explanation": "V = ν · 22,4 = 0,5 · 22,4 = 11,2 L."
   }
  ],
- "version": "a96caa45f4feaffc09ea8fa50ab8d2377e7a64013835d0d25c13512cb3e02621"
+ "version": "846e6d3ed3bfc4af0fe40dd3ca1378638d8496544f06949f8f0746aa9825e83c"
 }
