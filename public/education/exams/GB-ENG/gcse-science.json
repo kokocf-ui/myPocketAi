@@ -19,7 +19,7 @@
    "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
   }
  ],
- "notice": "Original questions modelled on AQA GCSE Combined Science: Trilogy 8464 (six papers of 70 marks, 1 hour 15 minutes each). This version covers Biology Papers 1 and 2, including the required practicals; Chemistry and Physics papers will be added. Grades are orientative double-award estimates (Higher tier).",
+ "notice": "Original questions modelled on AQA GCSE Combined Science: Trilogy 8464 (six papers of 70 marks, 1 hour 15 minutes each). All six papers are modelled — Biology, Chemistry and Physics 1 and 2 — including the required practicals (g = 9.8 N/kg). In the real exam, Physics equations not on the equation sheet must be recalled. Grades are orientative double-award estimates (Higher tier).",
  "simulation": {
   "formulaSheet": false,
   "office": 0,
@@ -199,6 +199,358 @@
       "take": 2
      }
     ]
+   },
+   {
+    "id": "chem1",
+    "label": "Chemistry Paper 1 · atoms, bonding, quantitative, chemical and energy changes · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "C1a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "C1b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "C1c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "C1d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "C1e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "chem2",
+    "label": "Chemistry Paper 2 · rates, organic, analysis, atmosphere, resources · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "C2a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "C2b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "C2c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "C2d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "C2e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "phys1",
+    "label": "Physics Paper 1 · energy, electricity, particle model, radioactivity · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "P1a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "P1b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "P1c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "P1d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "P1e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
+   },
+   {
+    "id": "phys2",
+    "label": "Physics Paper 2 · forces, waves, magnetism · 70 marks",
+    "minutes": 75,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      10,
+      "4-3"
+     ],
+     [
+      13,
+      "4-4"
+     ],
+     [
+      17,
+      "5-4"
+     ],
+     [
+      21,
+      "5-5"
+     ],
+     [
+      25,
+      "6-5"
+     ],
+     [
+      29,
+      "6-6"
+     ],
+     [
+      33,
+      "7-6"
+     ],
+     [
+      37,
+      "7-7"
+     ],
+     [
+      41,
+      "8-7"
+     ],
+     [
+      45,
+      "8-8"
+     ],
+     [
+      49,
+      "9-8"
+     ],
+     [
+      53,
+      "9-9"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "P2a",
+      "label": "10 questions · 1 mark each",
+      "take": 10
+     },
+     {
+      "id": "P2b",
+      "label": "9 questions · 2 marks each",
+      "take": 9
+     },
+     {
+      "id": "P2c",
+      "label": "6 questions · 3 marks each",
+      "take": 6
+     },
+     {
+      "id": "P2d",
+      "label": "3 questions · 4 marks each",
+      "take": 3
+     },
+     {
+      "id": "P2e",
+      "label": "2 extended responses · 6 marks each",
+      "take": 2
+     }
+    ]
    }
   ]
  },
@@ -317,6 +669,298 @@
      "population ≈ mean per m² × area"
     ],
     "example": "A mean of 24 daisies per m² in a 400 m² field → about 9,600 daisies."
+   }
+  },
+  {
+   "id": "periodic",
+   "title": "Chemistry · Atomic structure and the periodic table (5.1)",
+   "lesson": {
+    "summary": "Atoms have a tiny nucleus of protons and neutrons surrounded by electrons in shells. The periodic table arranges elements by atomic number; elements in a group have similar reactions.",
+    "keyPoints": [
+     "Relative charges: proton +1, neutron 0, electron −1; mass number = protons + neutrons.",
+     "Isotopes: same number of protons, different numbers of neutrons.",
+     "Electronic structure fills shells 2, 8, 8…; the group number = outer electrons.",
+     "Group 1 gets more reactive down the group; Group 7 less reactive; Group 0 unreactive."
+    ],
+    "formulas": [
+     "neutrons = mass number − atomic number",
+     "Ar = Σ(% × mass) ÷ 100"
+    ],
+    "example": "75 % Cl-35 and 25 % Cl-37 → Ar = 35.5."
+   }
+  },
+  {
+   "id": "bonding",
+   "title": "Chemistry · Bonding, structure and properties (5.2)",
+   "lesson": {
+    "summary": "Ionic bonding (metal + non-metal) transfers electrons; covalent bonding (non-metals) shares pairs of electrons; metallic bonding has delocalised electrons. Structure explains properties.",
+    "keyPoints": [
+     "Giant ionic lattices: high melting points; conduct when molten or dissolved.",
+     "Simple molecules: weak intermolecular forces, low boiling points, do not conduct.",
+     "Giant covalent (diamond, graphite, silicon dioxide): very high melting points.",
+     "Metals: delocalised electrons conduct electricity and heat; layers slide, so metals are malleable."
+    ],
+    "formulas": [],
+    "example": "Graphite conducts because each carbon has one delocalised electron; diamond has none."
+   }
+  },
+  {
+   "id": "quantitative",
+   "title": "Chemistry · Quantitative chemistry (5.3)",
+   "lesson": {
+    "summary": "Mass is conserved in reactions. Relative formula mass, percentage by mass, concentration and (Higher tier) moles let you calculate amounts.",
+    "keyPoints": [
+     "Mr = sum of Ar values in the formula.",
+     "Concentration (g/dm³) = mass ÷ volume.",
+     "An apparent change in mass usually means a gas escaped or was gained.",
+     "Higher: moles = mass ÷ Mr; use the balanced equation ratio."
+    ],
+    "formulas": [
+     "moles = mass ÷ Mr",
+     "concentration = mass ÷ volume"
+    ],
+    "example": "4 g of H₂ = 2 mol → 2 mol H₂O = 36 g."
+   }
+  },
+  {
+   "id": "changes",
+   "title": "Chemistry · Chemical changes (5.4)",
+   "lesson": {
+    "summary": "Metals react with oxygen, water and acids according to the reactivity series. Acids react with metals, bases and carbonates to form salts. Electrolysis uses electricity to split ionic compounds.",
+    "keyPoints": [
+     "Metals less reactive than carbon are extracted by reduction with carbon; more reactive ones by electrolysis.",
+     "acid + metal → salt + hydrogen; acid + carbonate → salt + water + carbon dioxide.",
+     "pH < 7 acidic, 7 neutral, > 7 alkaline; H⁺ ions make solutions acidic.",
+     "Electrolysis: positive ions go to the cathode, negative ions to the anode."
+    ],
+    "formulas": [
+     "acid + base → salt + water"
+    ],
+    "example": "Electrolysis of molten lead bromide → lead (cathode) + bromine (anode)."
+   }
+  },
+  {
+   "id": "energetics",
+   "title": "Chemistry · Energy changes (5.5)",
+   "lesson": {
+    "summary": "Exothermic reactions transfer energy to the surroundings (temperature rises); endothermic reactions take energy in (temperature falls). Reaction profiles show activation energy.",
+    "keyPoints": [
+     "Exothermic: combustion, neutralisation, many oxidations.",
+     "Endothermic: thermal decomposition, citric acid + sodium hydrogencarbonate.",
+     "Activation energy = minimum energy needed for particles to react.",
+     "Higher: energy change = bonds broken − bonds made."
+    ],
+    "formulas": [
+     "ΔH = Σ(bonds broken) − Σ(bonds made)"
+    ],
+    "example": "H₂ + Cl₂ → 2HCl: 679 − 864 = −185 kJ/mol (exothermic)."
+   }
+  },
+  {
+   "id": "rates",
+   "title": "Chemistry · Rate and extent of chemical change (5.6)",
+   "lesson": {
+    "summary": "The rate of reaction depends on concentration (or pressure), temperature, surface area and catalysts — explained by collision theory. Reversible reactions can reach equilibrium.",
+    "keyPoints": [
+     "mean rate = quantity of product ÷ time.",
+     "More frequent, more energetic collisions → faster reaction.",
+     "Catalysts lower the activation energy and are not used up.",
+     "Higher: Le Chatelier — the equilibrium shifts to oppose a change."
+    ],
+    "formulas": [
+     "mean rate = quantity ÷ time"
+    ],
+    "example": "60 cm³ of gas in 30 s → 2 cm³/s."
+   }
+  },
+  {
+   "id": "organic",
+   "title": "Chemistry · Organic chemistry (5.7)",
+   "lesson": {
+    "summary": "Crude oil is a finite mixture of hydrocarbons, mostly alkanes. Fractional distillation separates it; cracking makes smaller, more useful molecules.",
+    "keyPoints": [
+     "Alkanes: CₙH₂ₙ₊₂ (methane, ethane, propane, butane).",
+     "Longer chains: higher boiling point and viscosity, lower flammability.",
+     "Complete combustion → carbon dioxide + water.",
+     "Cracking produces alkenes, which decolourise bromine water."
+    ],
+    "formulas": [
+     "CₙH₂ₙ₊₂"
+    ],
+    "example": "Pentane has 5 carbons → C₅H₁₂."
+   }
+  },
+  {
+   "id": "analysis",
+   "title": "Chemistry · Chemical analysis (5.8)",
+   "lesson": {
+    "summary": "Pure substances have fixed melting and boiling points; formulations are designed mixtures. Chromatography separates mixtures; simple tests identify common gases.",
+    "keyPoints": [
+     "Rf = distance moved by substance ÷ distance moved by solvent.",
+     "Hydrogen: squeaky pop; oxygen: relights a glowing splint.",
+     "Carbon dioxide: limewater turns milky; chlorine: bleaches damp litmus paper.",
+     "Use a pencil start line above the solvent level."
+    ],
+    "formulas": [
+     "Rf = substance distance ÷ solvent distance"
+    ],
+    "example": "3.0 cm ÷ 7.5 cm → Rf = 0.4."
+   }
+  },
+  {
+   "id": "atmosphere",
+   "title": "Chemistry · Chemistry of the atmosphere (5.9)",
+   "lesson": {
+    "summary": "The early atmosphere was mainly carbon dioxide; photosynthesis and the oceans changed it to today's ~80 % nitrogen and ~20 % oxygen. Human activities add greenhouse gases and pollutants.",
+    "keyPoints": [
+     "Greenhouse gases: carbon dioxide, methane, water vapour.",
+     "Carbon footprint: total greenhouse gases emitted over a life cycle.",
+     "Carbon monoxide (incomplete combustion), sulfur dioxide and nitrogen oxides (acid rain), particulates.",
+     "Climate change effects: sea-level rise, extreme weather, changes to ecosystems."
+    ],
+    "formulas": [],
+    "example": "Burning sulfur impurities in fuels → sulfur dioxide → acid rain."
+   }
+  },
+  {
+   "id": "resources",
+   "title": "Chemistry · Using resources (5.10)",
+   "lesson": {
+    "summary": "Humans use Earth's resources for food, warmth, shelter and transport. Chemistry provides potable water, treats waste water and assesses environmental impact.",
+    "keyPoints": [
+     "Potable water: filtration then sterilisation (chlorine, ozone, UV); desalination for sea water.",
+     "Waste water: screening, sedimentation, anaerobic digestion of sludge, aerobic treatment of effluent.",
+     "Life cycle assessment: raw materials, manufacture, use, disposal.",
+     "Higher: phytomining and bioleaching extract metals from low-grade ores."
+    ],
+    "formulas": [],
+    "example": "Plastic vs paper bags — compare every stage of the LCA."
+   }
+  },
+  {
+   "id": "energy",
+   "title": "Physics · Energy (6.1)",
+   "lesson": {
+    "summary": "Energy is stored and transferred, never created or destroyed. Calculations use kinetic, gravitational and elastic energy, specific heat capacity, power and efficiency.",
+    "keyPoints": [
+     "Ek = ½mv²; Ep = mgh (g = 9.8 N/kg); Ee = ½ke².",
+     "ΔE = mcΔθ (specific heat capacity).",
+     "Power = energy ÷ time = work done ÷ time.",
+     "efficiency = useful output ÷ total input."
+    ],
+    "formulas": [
+     "Ek = ½ m v²",
+     "Ep = m g h",
+     "ΔE = m c Δθ",
+     "P = E ÷ t"
+    ],
+    "example": "2 kg of water heated by 10 °C needs 2 × 4,200 × 10 = 84,000 J."
+   }
+  },
+  {
+   "id": "electricity",
+   "title": "Physics · Electricity (6.2)",
+   "lesson": {
+    "summary": "Current is the rate of flow of charge; potential difference pushes it; resistance opposes it. Series and parallel circuits follow different rules. Mains electricity is a.c. at 230 V, 50 Hz.",
+    "keyPoints": [
+     "Q = It; V = IR; P = VI = I²R; E = Pt = QV.",
+     "Series: same current, resistances add, p.d. is shared.",
+     "Parallel: same p.d. across each branch; currents add.",
+     "Thermistor: resistance falls as temperature rises; LDR: falls as light increases."
+    ],
+    "formulas": [
+     "V = I R",
+     "P = V I",
+     "Q = I t"
+    ],
+    "example": "4 Ω + 8 Ω in series on 6 V → I = 6 ÷ 12 = 0.5 A."
+   }
+  },
+  {
+   "id": "particles",
+   "title": "Physics · Particle model of matter (6.3)",
+   "lesson": {
+    "summary": "The particle model explains density, changes of state, internal energy and gas pressure.",
+    "keyPoints": [
+     "density ρ = m ÷ V.",
+     "During a change of state, temperature stays constant; energy changes the internal (potential) energy.",
+     "E = mL (specific latent heat of fusion or vaporisation).",
+     "Heating a gas at constant volume increases its pressure."
+    ],
+    "formulas": [
+     "ρ = m ÷ V",
+     "E = m L"
+    ],
+    "example": "540 g ÷ 200 cm³ = 2.7 g/cm³."
+   }
+  },
+  {
+   "id": "radioactivity",
+   "title": "Physics · Atomic structure and radioactivity (6.4)",
+   "lesson": {
+    "summary": "Unstable nuclei decay randomly, emitting alpha, beta or gamma radiation. Half-life describes how quickly a sample decays.",
+    "keyPoints": [
+     "Alpha: helium nucleus, most ionising, stopped by paper.",
+     "Beta: fast electron, stopped by a few mm of aluminium.",
+     "Gamma: electromagnetic wave, reduced by thick lead or concrete.",
+     "Half-life: time for the number of nuclei (or activity) to halve."
+    ],
+    "formulas": [],
+    "example": "800 Bq with a half-life of 2 h → after 6 h: 100 Bq."
+   }
+  },
+  {
+   "id": "forces",
+   "title": "Physics · Forces (6.5)",
+   "lesson": {
+    "summary": "Forces change the motion or shape of objects. Newton's laws link force, mass and acceleration; motion graphs and equations describe journeys.",
+    "keyPoints": [
+     "W = mg; W = Fs; F = ke.",
+     "speed = distance ÷ time; a = Δv ÷ t; v² − u² = 2as.",
+     "F = ma (Newton's second law); third-law pairs act on different objects.",
+     "Stopping distance = thinking + braking distance."
+    ],
+    "formulas": [
+     "F = m a",
+     "a = Δv ÷ t",
+     "v² − u² = 2 a s",
+     "p = m v"
+    ],
+    "example": "0 → 20 m/s in 8 s → a = 2.5 m/s²."
+   }
+  },
+  {
+   "id": "waves",
+   "title": "Physics · Waves (6.6)",
+   "lesson": {
+    "summary": "Waves transfer energy without transferring matter. Electromagnetic waves form a spectrum with many uses and some dangers.",
+    "keyPoints": [
+     "Transverse vs longitudinal waves.",
+     "v = fλ; period T = 1 ÷ f.",
+     "EM spectrum: radio, microwaves, infrared, visible, UV, X-rays, gamma.",
+     "UV, X-rays and gamma are ionising and can cause cancer."
+    ],
+    "formulas": [
+     "v = f λ"
+    ],
+    "example": "50 Hz × 0.2 m = 10 m/s."
+   }
+  },
+  {
+   "id": "magnetism",
+   "title": "Physics · Magnetism and electromagnetism (6.7)",
+   "lesson": {
+    "summary": "Magnets have fields; like poles repel. A current produces a magnetic field; electromagnets and the motor effect use this.",
+    "keyPoints": [
+     "Field lines run from north to south; plot them with a compass.",
+     "Magnetic materials: iron, steel, nickel, cobalt.",
+     "Electromagnet strength: current, number of turns, iron core.",
+     "Higher: F = BIl; Fleming's left-hand rule gives the direction."
+    ],
+    "formulas": [
+     "F = B I l"
+    ],
+    "example": "0.5 T × 2 A × 0.3 m = 0.3 N."
    }
   },
   {
@@ -2122,7 +2766,3816 @@
    ],
    "explanation": "Balance the benefits for biodiversity against economic and social costs.",
    "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a01",
+   "type": "single",
+   "chapter": "periodic",
+   "prompt": "Which sub-atomic particle has a negative charge?",
+   "choices": [
+    "neutron",
+    "nucleus",
+    "proton",
+    "electron"
+   ],
+   "correct": 3,
+   "explanation": "Protons +1, neutrons 0, electrons −1 (relative charges).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-s-c1a02",
+   "type": "numeric",
+   "chapter": "periodic",
+   "prompt": "An atom of sodium has atomic number 11 and mass number 23. How many neutrons does it have?",
+   "answer": 12,
+   "explanation": "neutrons = mass number − atomic number = 23 − 11 = 12.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a03",
+   "type": "single",
+   "chapter": "periodic",
+   "prompt": "Elements in the same group of the periodic table have the same number of…",
+   "choices": [
+    "neutrons",
+    "electrons in their outer shell",
+    "electron shells",
+    "protons"
+   ],
+   "correct": 1,
+   "explanation": "The group number (1–7) equals the number of outer-shell electrons, which gives similar reactions.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a04",
+   "type": "single",
+   "chapter": "periodic",
+   "prompt": "What is the electronic structure of magnesium (atomic number 12)?",
+   "choices": [
+    "2,2,8",
+    "2,8,8,2",
+    "2,10",
+    "2,8,2"
+   ],
+   "correct": 3,
+   "explanation": "First shell holds 2, second 8, then the remaining 2 go in the third shell.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a05",
+   "type": "single",
+   "chapter": "periodic",
+   "prompt": "Which group of the periodic table contains the noble gases?",
+   "choices": [
+    "Group 0",
+    "Group 7",
+    "Group 2",
+    "Group 1"
+   ],
+   "correct": 0,
+   "explanation": "Group 0 (helium, neon, argon…) have full outer shells and are unreactive.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a06",
+   "type": "single",
+   "chapter": "periodic",
+   "prompt": "Whose alpha-particle scattering experiment led to the nuclear model of the atom?",
+   "choices": [
+    "Dalton",
+    "Rutherford (with Geiger and Marsden)",
+    "Thomson",
+    "Mendeleev"
+   ],
+   "correct": 1,
+   "explanation": "Thomson proposed the plum pudding model; the scattering experiment replaced it with a nuclear model.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a07",
+   "type": "single",
+   "chapter": "bonding",
+   "prompt": "What type of bonding is found in sodium chloride?",
+   "choices": [
+    "giant covalent",
+    "ionic",
+    "metallic",
+    "covalent"
+   ],
+   "correct": 1,
+   "explanation": "A metal and a non-metal: electrons are transferred, forming Na⁺ and Cl⁻ ions.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a08",
+   "type": "single",
+   "chapter": "bonding",
+   "prompt": "Which of these substances conducts electricity?",
+   "choices": [
+    "diamond",
+    "graphite",
+    "poly(ethene)",
+    "methane"
+   ],
+   "correct": 1,
+   "explanation": "Graphite has one delocalised electron per carbon atom that can move through the structure.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-s-c1a09",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "Calculate the relative formula mass (Mr) of carbon dioxide, CO₂. (Ar: C = 12, O = 16)",
+   "answer": 44,
+   "explanation": "12 + (2 × 16) = 44.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a10",
+   "type": "single",
+   "chapter": "changes",
+   "prompt": "Which gas is produced when a metal reacts with a dilute acid?",
+   "choices": [
+    "chlorine",
+    "hydrogen",
+    "carbon dioxide",
+    "oxygen"
+   ],
+   "correct": 1,
+   "explanation": "metal + acid → salt + hydrogen.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a11",
+   "type": "single",
+   "chapter": "changes",
+   "prompt": "A solution has a pH of 3. What does this show?",
+   "choices": [
+    "It is strongly alkaline.",
+    "It is neutral.",
+    "It is acidic.",
+    "It is weakly alkaline."
+   ],
+   "correct": 2,
+   "explanation": "pH below 7 is acidic; 7 is neutral; above 7 is alkaline.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a12",
+   "type": "single",
+   "chapter": "changes",
+   "prompt": "Which metal must be extracted by electrolysis rather than by reduction with carbon?",
+   "choices": [
+    "iron",
+    "copper",
+    "zinc",
+    "aluminium"
+   ],
+   "correct": 3,
+   "explanation": "Aluminium is more reactive than carbon, so carbon cannot remove the oxygen from its oxide.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a13",
+   "type": "single",
+   "chapter": "energetics",
+   "prompt": "During an exothermic reaction, the temperature of the surroundings…",
+   "choices": [
+    "decreases",
+    "increases",
+    "falls and then rises",
+    "stays the same"
+   ],
+   "correct": 1,
+   "explanation": "Exothermic reactions transfer energy to the surroundings.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a14",
+   "type": "single",
+   "chapter": "energetics",
+   "prompt": "Which of these reactions is endothermic?",
+   "choices": [
+    "respiration",
+    "thermal decomposition",
+    "combustion",
+    "neutralisation"
+   ],
+   "correct": 1,
+   "explanation": "Thermal decomposition takes in energy from the surroundings; the others release energy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a15",
+   "type": "single",
+   "chapter": "bonding",
+   "prompt": "Which statement best describes metallic bonding?",
+   "choices": [
+    "weak forces between separate molecules",
+    "a shared pair of electrons between two atoms",
+    "transfer of electrons from a metal to a non-metal",
+    "attraction between positive metal ions and delocalised electrons"
+   ],
+   "correct": 3,
+   "explanation": "Metals form giant structures of positive ions in a \"sea\" of delocalised electrons.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a16",
+   "type": "single",
+   "chapter": "quantitative",
+   "prompt": "Magnesium carbonate is heated in an open crucible and the mass goes down. Why?",
+   "choices": [
+    "A gas (carbon dioxide) was produced and escaped.",
+    "Mass was destroyed in the reaction.",
+    "Atoms were turned into energy.",
+    "A heavier solid was made."
+   ],
+   "correct": 0,
+   "explanation": "Mass is conserved; the \"missing\" mass left as a gas.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-s-c1a17",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "Calculate the relative formula mass (Mr) of water, H₂O. (Ar: H = 1, O = 16)",
+   "answer": 18,
+   "explanation": "(2 × 1) + 16 = 18.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a18",
+   "type": "single",
+   "chapter": "energetics",
+   "prompt": "On a reaction profile, what is the activation energy?",
+   "choices": [
+    "the overall energy released",
+    "the energy stored in a catalyst",
+    "the minimum energy particles need to react",
+    "the energy of the products"
+   ],
+   "correct": 2,
+   "explanation": "Activation energy is the energy barrier between reactants and the peak of the profile.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c1a19",
+   "type": "single",
+   "chapter": "energetics",
+   "prompt": "Which of these is an exothermic reaction?",
+   "choices": [
+    "photosynthesis",
+    "burning a fuel",
+    "dissolving ammonium nitrate in a cold pack",
+    "thermal decomposition of calcium carbonate"
+   ],
+   "correct": 1,
+   "explanation": "Combustion releases energy; the other three take energy in.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b01",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "Calculate the relative formula mass (Mr) of calcium carbonate, CaCO₃. (Ar: Ca = 40, C = 12, O = 16)",
+   "answer": 100,
+   "explanation": "40 + 12 + (3 × 16) = 100.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b02",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "A student dissolves 25 g of salt in water to make 0.5 dm³ of solution. Calculate the concentration in g/dm³.",
+   "answer": 50,
+   "explanation": "concentration = mass ÷ volume = 25 ÷ 0.5 = 50 g/dm³.",
+   "accept": [
+    "50 g/dm³",
+    "50 g/dm3"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b03",
+   "type": "multi",
+   "chapter": "periodic",
+   "prompt": "Tick two correct statements about isotopes of the same element.",
+   "choices": [
+    "They have different numbers of neutrons.",
+    "They have different chemical reactions.",
+    "They have the same number of protons.",
+    "They have different numbers of protons."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explanation": "Isotopes have the same atomic number but different mass numbers; their chemistry is the same.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b04",
+   "type": "numeric",
+   "chapter": "periodic",
+   "prompt": "Chlorine is 75 % chlorine-35 and 25 % chlorine-37. Calculate the relative atomic mass of chlorine.",
+   "answer": 35.5,
+   "explanation": "(75 × 35 + 25 × 37) ÷ 100 = (2,625 + 925) ÷ 100 = 35.5.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-c1b05",
+   "type": "open",
+   "chapter": "bonding",
+   "prompt": "Explain why sodium chloride has a high melting point.",
+   "barem": [
+    {
+     "text": "It has a giant ionic lattice with strong electrostatic forces between oppositely charged ions",
+     "points": 1
+    },
+    {
+     "text": "A lot of energy is needed to overcome these forces",
+     "points": 1
+    }
+   ],
+   "explanation": "Name the structure and the forces, then link to energy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b06",
+   "type": "multi",
+   "chapter": "bonding",
+   "prompt": "Tick two properties of metals that are explained by their delocalised electrons.",
+   "choices": [
+    "They conduct electricity.",
+    "They have low melting points.",
+    "They conduct thermal energy.",
+    "They are brittle."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explanation": "Delocalised electrons carry charge and energy through the metal; metals are malleable, not brittle.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c1b07",
+   "type": "open",
+   "chapter": "changes",
+   "prompt": "Describe two things you would observe when magnesium ribbon is added to dilute hydrochloric acid.",
+   "barem": [
+    {
+     "text": "Bubbles / fizzing (hydrogen gas)",
+     "points": 1
+    },
+    {
+     "text": "The magnesium gets smaller and disappears / the mixture gets warmer",
+     "points": 1
+    }
+   ],
+   "explanation": "Observations are what you see or feel, not the names of products.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b08",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "2Mg + O₂ → 2MgO. In an experiment, 4.8 g of magnesium reacts completely with 3.2 g of oxygen. What mass of magnesium oxide is formed, in grams?",
+   "answer": 8,
+   "explanation": "Conservation of mass: 4.8 + 3.2 = 8.0 g.",
+   "accept": [
+    "8.0",
+    "8 g",
+    "8.0 g"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b09",
+   "type": "multi",
+   "chapter": "changes",
+   "prompt": "Tick two products of the reaction between calcium carbonate and hydrochloric acid.",
+   "choices": [
+    "calcium hydroxide",
+    "carbon dioxide",
+    "calcium chloride",
+    "hydrogen"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "carbonate + acid → salt + water + carbon dioxide.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-c1b10",
+   "type": "open",
+   "chapter": "energetics",
+   "prompt": "Explain, in terms of bond breaking and bond making, why a reaction is exothermic. (Higher tier)",
+   "barem": [
+    {
+     "text": "Energy is released when new bonds form in the products",
+     "points": 1
+    },
+    {
+     "text": "More energy is released forming bonds than is needed to break the bonds in the reactants",
+     "points": 1
+    }
+   ],
+   "explanation": "Breaking bonds is endothermic; making bonds is exothermic.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c1b11",
+   "type": "numeric",
+   "chapter": "energetics",
+   "prompt": "In a neutralisation experiment the starting temperature was 21.5 °C and the highest temperature was 28.0 °C. Calculate the temperature change in °C.",
+   "answer": 6.5,
+   "explanation": "28.0 − 21.5 = 6.5 °C (a rise, so the reaction is exothermic).",
+   "accept": [
+    "6.5 °C",
+    "+6.5"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-c1b12",
+   "type": "open",
+   "chapter": "periodic",
+   "prompt": "Explain why Group 1 metals become more reactive further down the group.",
+   "barem": [
+    {
+     "text": "The outer electron is further from the nucleus (more shells)",
+     "points": 1
+    },
+    {
+     "text": "so it is less strongly attracted and is lost more easily",
+     "points": 1
+    }
+   ],
+   "explanation": "Reactivity in Group 1 depends on how easily the single outer electron is lost.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-c1c01",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "Calculate the percentage by mass of oxygen in magnesium oxide, MgO. (Ar: Mg = 24, O = 16)",
+   "answer": 40,
+   "explanation": "Mr = 24 + 16 = 40; 16 ÷ 40 × 100 = 40 %.",
+   "accept": [
+    "40%",
+    "40 %"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c1c02",
+   "type": "open",
+   "chapter": "changes",
+   "prompt": "Describe how to make pure, dry crystals of copper sulfate from copper oxide and dilute sulfuric acid.",
+   "barem": [
+    {
+     "text": "Add copper oxide to warm acid until no more dissolves (excess)",
+     "points": 1
+    },
+    {
+     "text": "Filter to remove the excess copper oxide",
+     "points": 1
+    },
+    {
+     "text": "Heat the solution to evaporate some water, leave to crystallise, then pat the crystals dry",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: making salts.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c1c03",
+   "type": "open",
+   "chapter": "changes",
+   "prompt": "Molten lead bromide is electrolysed. Name the product at each electrode and explain why it forms there.",
+   "barem": [
+    {
+     "text": "Lead forms at the cathode (negative electrode)",
+     "points": 1
+    },
+    {
+     "text": "Bromine forms at the anode (positive electrode)",
+     "points": 1
+    },
+    {
+     "text": "Positive lead ions are attracted to the negative electrode; negative bromide ions to the positive electrode",
+     "points": 1
+    }
+   ],
+   "explanation": "In molten ionic compounds, the ions are free to move to the electrodes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c1c04",
+   "type": "open",
+   "chapter": "bonding",
+   "prompt": "Explain why graphite conducts electricity but diamond does not.",
+   "barem": [
+    {
+     "text": "In graphite each carbon atom forms three covalent bonds",
+     "points": 1
+    },
+    {
+     "text": "so one electron from each atom is delocalised and can move through the structure",
+     "points": 1
+    },
+    {
+     "text": "In diamond each carbon forms four covalent bonds, so there are no free electrons",
+     "points": 1
+    }
+   ],
+   "explanation": "Structure explains properties: count the bonds per carbon atom.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c1c05",
+   "type": "open",
+   "chapter": "periodic",
+   "prompt": "Describe how the plum pudding model of the atom was replaced by the nuclear model.",
+   "barem": [
+    {
+     "text": "The plum pudding model: a ball of positive charge with electrons embedded in it",
+     "points": 1
+    },
+    {
+     "text": "In the alpha-scattering experiment most particles passed straight through, but a few were deflected",
+     "points": 1
+    },
+    {
+     "text": "Conclusion: the mass is concentrated in a tiny positive nucleus, and most of the atom is empty space",
+     "points": 1
+    }
+   ],
+   "explanation": "New evidence led scientists to change the model.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 3,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-c1c06",
+   "type": "numeric",
+   "chapter": "energetics",
+   "prompt": "(Higher tier) H₂ + Cl₂ → 2HCl. Bond energies: H–H 436 kJ/mol, Cl–Cl 243 kJ/mol, H–Cl 432 kJ/mol. Calculate the overall energy change in kJ/mol.",
+   "answer": -185,
+   "explanation": "Bonds broken = 436 + 243 = 679; bonds made = 2 × 432 = 864; 679 − 864 = −185 kJ/mol (exothermic).",
+   "accept": [
+    "−185",
+    "-185 kJ/mol",
+    "−185 kJ/mol"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c1c07",
+   "type": "open",
+   "chapter": "periodic",
+   "prompt": "Describe and explain the trend in reactivity of the Group 7 elements (halogens).",
+   "barem": [
+    {
+     "text": "Melting and boiling points increase down the group",
+     "points": 1
+    },
+    {
+     "text": "Reactivity decreases down the group",
+     "points": 1
+    },
+    {
+     "text": "The outer shell is further from the nucleus, so it is harder to gain an electron",
+     "points": 1
+    }
+   ],
+   "explanation": "Halogens react by gaining one electron — the opposite of Group 1.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c1d01",
+   "type": "open",
+   "chapter": "energetics",
+   "prompt": "Describe a method to investigate how the volume of sodium hydroxide added affects the temperature change when it reacts with hydrochloric acid.",
+   "barem": [
+    {
+     "text": "Measure 30 cm³ of acid into a polystyrene cup in a beaker",
+     "points": 1
+    },
+    {
+     "text": "Record the starting temperature with a thermometer",
+     "points": 1
+    },
+    {
+     "text": "Add 5 cm³ of sodium hydroxide, stir and record the highest temperature; repeat up to about 40 cm³",
+     "points": 1
+    },
+    {
+     "text": "Use the same concentrations, a lid to reduce energy loss, and repeat to check results",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: temperature changes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c1d02",
+   "type": "open",
+   "chapter": "changes",
+   "prompt": "Explain how iron is extracted from iron oxide, and why aluminium cannot be extracted in the same way.",
+   "barem": [
+    {
+     "text": "Iron is less reactive than carbon",
+     "points": 1
+    },
+    {
+     "text": "so carbon reduces iron oxide (removes the oxygen), forming iron and carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "Aluminium is more reactive than carbon",
+     "points": 1
+    },
+    {
+     "text": "so it must be extracted by electrolysis, which uses a lot of energy",
+     "points": 1
+    }
+   ],
+   "explanation": "The reactivity series decides the extraction method.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1d",
+   "difficulty": 3,
+   "time": 240,
+   "points": 4,
+   "id": "gb-gcse-s-c1d03",
+   "type": "numeric",
+   "chapter": "quantitative",
+   "prompt": "(Higher tier) 2H₂ + O₂ → 2H₂O. Calculate the mass of water formed when 4 g of hydrogen burns completely. (Ar: H = 1, O = 16)",
+   "answer": 36,
+   "explanation": "moles H₂ = 4 ÷ 2 = 2; ratio 2 : 2, so 2 mol H₂O; mass = 2 × 18 = 36 g.",
+   "accept": [
+    "36 g"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c1d04",
+   "type": "open",
+   "chapter": "bonding",
+   "prompt": "Explain why methane has a low boiling point and does not conduct electricity.",
+   "barem": [
+    {
+     "text": "The covalent bonds within each molecule are strong",
+     "points": 1
+    },
+    {
+     "text": "but the intermolecular forces between molecules are weak",
+     "points": 1
+    },
+    {
+     "text": "so little energy is needed to overcome them",
+     "points": 1
+    },
+    {
+     "text": "Methane molecules have no overall charge and there are no delocalised electrons or ions",
+     "points": 1
+    }
+   ],
+   "explanation": "It is the intermolecular forces, not the covalent bonds, that break when a simple molecular substance boils.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c1e01",
+   "type": "open",
+   "chapter": "changes",
+   "prompt": "Describe how to investigate what is produced at each electrode when aqueous solutions are electrolysed.",
+   "barem": [
+    {
+     "text": "Use inert (graphite) electrodes in the solution, connected to a low-voltage d.c. supply",
+     "points": 1
+    },
+    {
+     "text": "At the cathode, a metal is deposited if it is less reactive than hydrogen (e.g. copper)",
+     "points": 1
+    },
+    {
+     "text": "otherwise hydrogen is produced — test: squeaky pop with a lit splint",
+     "points": 1
+    },
+    {
+     "text": "At the anode, chlorine is produced from chloride solutions — test: bleaches damp litmus paper",
+     "points": 1
+    },
+    {
+     "text": "otherwise oxygen is produced — test: relights a glowing splint",
+     "points": 1
+    },
+    {
+     "text": "Safety: chlorine is toxic, so work in a well-ventilated room; observe and test each product",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: electrolysis.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c1e02",
+   "type": "open",
+   "chapter": "bonding",
+   "prompt": "Compare the structure and properties of sodium chloride, methane and diamond.",
+   "barem": [
+    {
+     "text": "Sodium chloride: giant ionic lattice with strong forces between ions",
+     "points": 1
+    },
+    {
+     "text": "high melting point; conducts only when molten or dissolved",
+     "points": 1
+    },
+    {
+     "text": "Methane: small covalent molecules with weak intermolecular forces",
+     "points": 1
+    },
+    {
+     "text": "low boiling point (gas at room temperature); does not conduct",
+     "points": 1
+    },
+    {
+     "text": "Diamond: giant covalent structure, each carbon bonded to four others",
+     "points": 1
+    },
+    {
+     "text": "very high melting point, very hard, does not conduct",
+     "points": 1
+    }
+   ],
+   "explanation": "Link each property to the structure and bonding.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c1e03",
+   "type": "open",
+   "chapter": "periodic",
+   "prompt": "Describe how Mendeleev developed the periodic table and why it came to be accepted.",
+   "barem": [
+    {
+     "text": "Early tables ordered elements by atomic weight; they were incomplete and some elements were in the wrong groups",
+     "points": 1
+    },
+    {
+     "text": "Mendeleev ordered by atomic weight but changed the order where needed to fit the pattern of properties",
+     "points": 1
+    },
+    {
+     "text": "He left gaps for elements not yet discovered",
+     "points": 1
+    },
+    {
+     "text": "He predicted the properties of the missing elements",
+     "points": 1
+    },
+    {
+     "text": "Elements discovered later (e.g. germanium) matched his predictions",
+     "points": 1
+    },
+    {
+     "text": "The discovery of isotopes explained the changes in order; the modern table is ordered by atomic number",
+     "points": 1
+    }
+   ],
+   "explanation": "A classic 6-mark \"history of science\" question.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a01",
+   "type": "single",
+   "chapter": "rates",
+   "prompt": "Which change will increase the rate of a reaction?",
+   "choices": [
+    "removing the catalyst",
+    "increasing the temperature",
+    "lowering the concentration",
+    "using larger lumps of solid"
+   ],
+   "correct": 1,
+   "explanation": "Higher temperature: particles move faster, collide more often and with more energy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a02",
+   "type": "single",
+   "chapter": "rates",
+   "prompt": "What does a catalyst do?",
+   "choices": [
+    "increases the activation energy",
+    "is used up in the reaction",
+    "changes the products formed",
+    "speeds up a reaction without being used up"
+   ],
+   "correct": 3,
+   "explanation": "A catalyst provides a pathway with a lower activation energy and is not used up.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a03",
+   "type": "single",
+   "chapter": "rates",
+   "prompt": "What does the symbol ⇌ show in a chemical equation?",
+   "choices": [
+    "a catalyst is used",
+    "an exothermic reaction",
+    "a reversible reaction",
+    "a very fast reaction"
+   ],
+   "correct": 2,
+   "explanation": "Products can react to re-form the reactants.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a04",
+   "type": "single",
+   "chapter": "organic",
+   "prompt": "Crude oil is mainly a mixture of…",
+   "choices": [
+    "alcohols",
+    "carbohydrates",
+    "hydrocarbons",
+    "salts"
+   ],
+   "correct": 2,
+   "explanation": "Hydrocarbons are compounds of hydrogen and carbon only; most in crude oil are alkanes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a05",
+   "type": "single",
+   "chapter": "organic",
+   "prompt": "What is the general formula of the alkanes?",
+   "choices": [
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₊₂"
+   ],
+   "correct": 3,
+   "explanation": "e.g. methane CH₄, ethane C₂H₆, propane C₃H₈.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a06",
+   "type": "single",
+   "chapter": "organic",
+   "prompt": "Which test shows that a hydrocarbon is an alkene?",
+   "choices": [
+    "a glowing splint relights",
+    "a lit splint gives a squeaky pop",
+    "bromine water turns from orange to colourless",
+    "limewater turns milky"
+   ],
+   "correct": 2,
+   "explanation": "Alkenes have a C=C double bond that reacts with bromine.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a07",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "What is the test for hydrogen gas?",
+   "choices": [
+    "limewater turns milky",
+    "a glowing splint relights",
+    "damp litmus paper is bleached",
+    "a lit splint gives a squeaky pop"
+   ],
+   "correct": 3,
+   "explanation": "Glowing splint → oxygen; limewater → CO₂; bleached litmus → chlorine.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a08",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "What is the test for carbon dioxide?",
+   "choices": [
+    "a lit splint gives a squeaky pop",
+    "a glowing splint relights",
+    "limewater turns milky (cloudy)",
+    "damp litmus paper is bleached"
+   ],
+   "correct": 2,
+   "explanation": "CO₂ reacts with limewater (calcium hydroxide solution) to form a white precipitate.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a09",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "In chemistry, what is a pure substance?",
+   "choices": [
+    "any substance with no water in it",
+    "a mixture without additives",
+    "anything that is natural",
+    "a single element or compound, not mixed with anything else"
+   ],
+   "correct": 3,
+   "explanation": "Pure substances melt and boil at fixed temperatures; mixtures melt over a range.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a10",
+   "type": "single",
+   "chapter": "atmosphere",
+   "prompt": "About what proportion of the Earth's atmosphere today is nitrogen?",
+   "choices": [
+    "about 1 %",
+    "about one-fifth (20 %)",
+    "about 0.04 %",
+    "about four-fifths (80 %)"
+   ],
+   "correct": 3,
+   "explanation": "About 80 % nitrogen, 20 % oxygen, small amounts of CO₂, water vapour and noble gases.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a11",
+   "type": "single",
+   "chapter": "atmosphere",
+   "prompt": "Which toxic gas is produced by the incomplete combustion of fuels?",
+   "choices": [
+    "argon",
+    "nitrogen",
+    "sulfur dioxide",
+    "carbon monoxide"
+   ],
+   "correct": 3,
+   "explanation": "Carbon monoxide is colourless and odourless; it reduces the blood's capacity to carry oxygen.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a12",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "What is potable water?",
+   "choices": [
+    "rainwater",
+    "water that is safe to drink",
+    "pure water with nothing dissolved in it",
+    "sea water"
+   ],
+   "correct": 1,
+   "explanation": "Potable water is not pure in the chemical sense — it contains dissolved substances in safe amounts.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a13",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "Which process can be used to make sea water potable?",
+   "choices": [
+    "sedimentation",
+    "distillation",
+    "chlorination only",
+    "filtration only"
+   ],
+   "correct": 1,
+   "explanation": "Desalination by distillation or reverse osmosis removes dissolved salts; it needs a lot of energy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a14",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "What does \"LCA\" stand for when assessing the environmental impact of a product?",
+   "choices": [
+    "low carbon analysis",
+    "land cost assessment",
+    "life cycle assessment",
+    "limited chemical application"
+   ],
+   "correct": 2,
+   "explanation": "An LCA looks at raw materials, manufacture, use and disposal.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a15",
+   "type": "single",
+   "chapter": "atmosphere",
+   "prompt": "Which process increased the amount of oxygen in the Earth's early atmosphere?",
+   "choices": [
+    "combustion of fuels",
+    "volcanic activity",
+    "photosynthesis by algae and plants",
+    "respiration"
+   ],
+   "correct": 2,
+   "explanation": "Algae produced oxygen about 2.7 billion years ago; later plants added more.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a16",
+   "type": "single",
+   "chapter": "analysis",
+   "prompt": "What is a formulation?",
+   "choices": [
+    "a mixture designed as a useful product, with measured amounts of each part",
+    "a chemical formula",
+    "a pure compound",
+    "any mixture of two gases"
+   ],
+   "correct": 0,
+   "explanation": "Fuels, paints, medicines and fertilisers are formulations.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a17",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "(Higher tier) What is phytomining?",
+   "choices": [
+    "using plants to absorb metal compounds from the soil",
+    "extracting metals by electrolysis",
+    "mining with explosives",
+    "using bacteria to extract metals"
+   ],
+   "correct": 0,
+   "explanation": "Plants are harvested and burned; the ash contains metal compounds. Bioleaching uses bacteria.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-c2a18",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "Which of these is a finite (non-renewable) resource?",
+   "choices": [
+    "wood",
+    "cotton",
+    "crude oil",
+    "wind"
+   ],
+   "correct": 2,
+   "explanation": "Finite resources will run out; wood and cotton can be regrown.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b01",
+   "type": "numeric",
+   "chapter": "rates",
+   "prompt": "A reaction produced 60 cm³ of gas in 30 seconds. Calculate the mean rate of reaction in cm³/s.",
+   "answer": 2,
+   "explanation": "mean rate = quantity of product ÷ time = 60 ÷ 30 = 2 cm³/s.",
+   "accept": [
+    "2 cm³/s",
+    "2 cm3/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c2b02",
+   "type": "open",
+   "chapter": "rates",
+   "prompt": "Explain, in terms of particles, why increasing the concentration of an acid increases the rate of its reaction with a metal.",
+   "barem": [
+    {
+     "text": "There are more acid particles in the same volume",
+     "points": 1
+    },
+    {
+     "text": "so collisions happen more frequently",
+     "points": 1
+    }
+   ],
+   "explanation": "Collision theory: rate depends on the frequency of successful collisions.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b03",
+   "type": "multi",
+   "chapter": "rates",
+   "prompt": "Tick two changes that would increase the rate of reaction between marble chips and hydrochloric acid.",
+   "choices": [
+    "warm the acid",
+    "use more dilute acid",
+    "use larger marble chips",
+    "use marble powder instead of chips"
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explanation": "Powder has a larger surface area; warming increases particle energy.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c2b04",
+   "type": "open",
+   "chapter": "organic",
+   "prompt": "Explain how fractional distillation separates crude oil into fractions.",
+   "barem": [
+    {
+     "text": "The hydrocarbons have different boiling points",
+     "points": 1
+    },
+    {
+     "text": "They evaporate and then condense at different temperatures (heights) in the column",
+     "points": 1
+    }
+   ],
+   "explanation": "The column is hottest at the bottom and coolest at the top.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b05",
+   "type": "multi",
+   "chapter": "organic",
+   "prompt": "Tick two properties that increase as the chain length of a hydrocarbon increases.",
+   "choices": [
+    "volatility",
+    "viscosity",
+    "boiling point",
+    "flammability"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "Longer chains: higher boiling point and viscosity; less flammable and less volatile.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b06",
+   "type": "numeric",
+   "chapter": "organic",
+   "prompt": "An alkane has 5 carbon atoms. How many hydrogen atoms does it have?",
+   "answer": 12,
+   "explanation": "CₙH₂ₙ₊₂: 2 × 5 + 2 = 12 (pentane, C₅H₁₂).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b07",
+   "type": "numeric",
+   "chapter": "analysis",
+   "prompt": "In a chromatogram, a spot moved 3.0 cm and the solvent front moved 7.5 cm. Calculate the Rf value.",
+   "answer": 0.4,
+   "explanation": "Rf = distance moved by substance ÷ distance moved by solvent = 3.0 ÷ 7.5 = 0.4.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c2b08",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Describe the test for chlorine gas and the positive result.",
+   "barem": [
+    {
+     "text": "Hold damp litmus paper in the gas",
+     "points": 1
+    },
+    {
+     "text": "The litmus paper is bleached (turns white)",
+     "points": 1
+    }
+   ],
+   "explanation": "Chlorine is toxic — use a fume cupboard.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-c2b09",
+   "type": "multi",
+   "chapter": "atmosphere",
+   "prompt": "Tick two greenhouse gases.",
+   "choices": [
+    "oxygen",
+    "nitrogen",
+    "methane",
+    "carbon dioxide"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explanation": "Water vapour, carbon dioxide and methane are greenhouse gases.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c2b10",
+   "type": "open",
+   "chapter": "atmosphere",
+   "prompt": "Explain how the oceans helped to reduce the amount of carbon dioxide in the Earth's early atmosphere.",
+   "barem": [
+    {
+     "text": "Carbon dioxide dissolved in the oceans",
+     "points": 1
+    },
+    {
+     "text": "and formed carbonate compounds that were precipitated as sediments (sedimentary rocks)",
+     "points": 1
+    }
+   ],
+   "explanation": "CO₂ was also locked into fossil fuels and absorbed by photosynthesis.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 2,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-c2b11",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Describe two stages used to produce potable water from fresh water in the UK.",
+   "barem": [
+    {
+     "text": "Filtration through filter beds",
+     "points": 1
+    },
+    {
+     "text": "Sterilisation with chlorine, ozone or ultraviolet light",
+     "points": 1
+    }
+   ],
+   "explanation": "The source is chosen first (groundwater or surface water).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2b",
+   "difficulty": 1,
+   "time": 90,
+   "points": 5,
+   "id": "gb-gcse-s-c2b12",
+   "type": "open",
+   "chapter": "organic",
+   "prompt": "Name the two products of the complete combustion of a hydrocarbon.",
+   "barem": [
+    {
+     "text": "carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "water",
+     "points": 1
+    }
+   ],
+   "explanation": "Complete combustion needs plenty of oxygen; the carbon and hydrogen are oxidised.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c01",
+   "type": "open",
+   "chapter": "rates",
+   "prompt": "Explain how a catalyst increases the rate of a reaction.",
+   "barem": [
+    {
+     "text": "It provides a different reaction pathway",
+     "points": 1
+    },
+    {
+     "text": "with a lower activation energy",
+     "points": 1
+    },
+    {
+     "text": "so more particles have enough energy to react, giving more successful collisions per second",
+     "points": 1
+    }
+   ],
+   "explanation": "Draw the reaction profile if it helps: the peak is lower with a catalyst.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c02",
+   "type": "open",
+   "chapter": "rates",
+   "prompt": "Describe how the \"disappearing cross\" method is used to investigate the effect of concentration on the rate of reaction between sodium thiosulfate and hydrochloric acid.",
+   "barem": [
+    {
+     "text": "Mix the solutions in a flask placed on paper marked with a cross",
+     "points": 1
+    },
+    {
+     "text": "Time how long it takes until the cross can no longer be seen (sulfur precipitate)",
+     "points": 1
+    },
+    {
+     "text": "Repeat with different concentrations of thiosulfate, keeping the volumes and temperature the same",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: rates of reaction.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c03",
+   "type": "open",
+   "chapter": "organic",
+   "prompt": "Describe what cracking is and explain why it is needed.",
+   "barem": [
+    {
+     "text": "Cracking breaks long-chain hydrocarbons into shorter, more useful molecules (including alkenes)",
+     "points": 1
+    },
+    {
+     "text": "Catalytic cracking: vapour passed over a hot catalyst; or steam cracking at a high temperature",
+     "points": 1
+    },
+    {
+     "text": "Demand for short-chain fuels such as petrol is greater than the supply; alkenes are used to make polymers",
+     "points": 1
+    }
+   ],
+   "explanation": "Cracking is a thermal decomposition reaction.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c04",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Describe how paper chromatography can be used to find out which dyes are in a sample of ink.",
+   "barem": [
+    {
+     "text": "Draw a pencil start line, put a spot of ink on it and stand the paper in solvent below the line",
+     "points": 1
+    },
+    {
+     "text": "The solvent moves up the paper and separates the dyes",
+     "points": 1
+    },
+    {
+     "text": "Compare the positions or Rf values of the spots with those of known dyes",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: chromatography.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c05",
+   "type": "open",
+   "chapter": "atmosphere",
+   "prompt": "Describe how sulfur dioxide and oxides of nitrogen are formed and the problems they cause.",
+   "barem": [
+    {
+     "text": "Sulfur dioxide forms from sulfur impurities in fuels when they burn",
+     "points": 1
+    },
+    {
+     "text": "Oxides of nitrogen form when nitrogen and oxygen from the air react at high temperatures in engines",
+     "points": 1
+    },
+    {
+     "text": "Both cause respiratory problems and acid rain",
+     "points": 1
+    }
+   ],
+   "explanation": "Particulates cause global dimming and health problems too.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c06",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Describe how sewage (waste water) is treated.",
+   "barem": [
+    {
+     "text": "Screening and removal of grit",
+     "points": 1
+    },
+    {
+     "text": "Sedimentation to produce sewage sludge and effluent",
+     "points": 1
+    },
+    {
+     "text": "Anaerobic digestion of the sludge and aerobic biological treatment of the effluent",
+     "points": 1
+    }
+   ],
+   "explanation": "Treated water can then be released safely into rivers.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-c2c07",
+   "type": "numeric",
+   "chapter": "rates",
+   "prompt": "A reaction flask lost 2.4 g of mass in 4 minutes as gas escaped. Calculate the mean rate of reaction in g/s.",
+   "answer": 0.01,
+   "explanation": "4 min = 240 s; 2.4 ÷ 240 = 0.01 g/s.",
+   "accept": [
+    "0.010",
+    "0.01 g/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-c2c08",
+   "type": "open",
+   "chapter": "atmosphere",
+   "prompt": "Describe three ways in which the carbon footprint of a product or activity could be reduced.",
+   "barem": [
+    {
+     "text": "Using renewable energy sources instead of fossil fuels",
+     "points": 1
+    },
+    {
+     "text": "Energy conservation / greater efficiency",
+     "points": 1
+    },
+    {
+     "text": "Carbon capture and storage, carbon taxes or offsetting (e.g. planting trees)",
+     "points": 1
+    }
+   ],
+   "explanation": "There are problems: cost, lack of public information and reluctance to change lifestyles.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2d",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c2d01",
+   "type": "open",
+   "chapter": "rates",
+   "prompt": "(Higher tier) N₂ + 3H₂ ⇌ 2NH₃. The forward reaction is exothermic. Explain the effect on the equilibrium yield of ammonia of increasing the pressure and of increasing the temperature.",
+   "barem": [
+    {
+     "text": "Increasing pressure shifts the equilibrium towards the side with fewer gas molecules",
+     "points": 1
+    },
+    {
+     "text": "That is to the right (4 molecules → 2), so the yield of ammonia increases",
+     "points": 1
+    },
+    {
+     "text": "Increasing temperature shifts the equilibrium in the endothermic direction",
+     "points": 1
+    },
+    {
+     "text": "That is to the left, so the yield of ammonia decreases",
+     "points": 1
+    }
+   ],
+   "explanation": "Le Chatelier's principle: the system counteracts the change.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c2d02",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Compare the life cycle assessments of plastic and paper shopping bags.",
+   "barem": [
+    {
+     "text": "Recognises the LCA stages: raw materials, manufacture, use and disposal",
+     "points": 1
+    },
+    {
+     "text": "Plastic bags are made from crude oil (finite); paper bags from trees (renewable)",
+     "points": 1
+    },
+    {
+     "text": "Plastic bags can be reused many times but decompose very slowly; paper bags are usually used once but biodegrade or are recycled",
+     "points": 1
+    },
+    {
+     "text": "Notes that some LCA values involve judgements, so conclusions can be biased",
+     "points": 1
+    }
+   ],
+   "explanation": "LCAs compare environmental impacts at every stage.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c2d03",
+   "type": "open",
+   "chapter": "analysis",
+   "prompt": "Describe how to analyse a sample of water and then purify it by distillation.",
+   "barem": [
+    {
+     "text": "Measure the pH with universal indicator or a pH meter",
+     "points": 1
+    },
+    {
+     "text": "Evaporate a known volume and weigh the residue to find the mass of dissolved solids",
+     "points": 1
+    },
+    {
+     "text": "Distil: heat the water, the steam condenses in a condenser and is collected",
+     "points": 1
+    },
+    {
+     "text": "Check that the thermometer reads 100 °C and test the distilled water again",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: analysis and purification of water samples.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-c2d04",
+   "type": "open",
+   "chapter": "atmosphere",
+   "prompt": "Describe how the Earth's atmosphere has changed since it first formed.",
+   "barem": [
+    {
+     "text": "Early volcanoes released mainly carbon dioxide and water vapour, with little or no oxygen",
+     "points": 1
+    },
+    {
+     "text": "The water vapour condensed to form the oceans",
+     "points": 1
+    },
+    {
+     "text": "Algae and plants photosynthesised, reducing carbon dioxide and increasing oxygen",
+     "points": 1
+    },
+    {
+     "text": "Carbon dioxide dissolved in oceans and was locked into sedimentary rocks and fossil fuels",
+     "points": 1
+    }
+   ],
+   "explanation": "Evidence is limited because the time scale is 4.6 billion years.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c2e01",
+   "type": "open",
+   "chapter": "rates",
+   "prompt": "Describe a method to investigate how the concentration of hydrochloric acid affects the rate of its reaction with magnesium, by measuring the volume of gas produced.",
+   "barem": [
+    {
+     "text": "Measure a fixed volume of acid into a conical flask",
+     "points": 1
+    },
+    {
+     "text": "Add a fixed length of magnesium ribbon and connect a gas syringe (or measuring cylinder over water)",
+     "points": 1
+    },
+    {
+     "text": "Start the stopwatch and record the volume of gas at regular intervals",
+     "points": 1
+    },
+    {
+     "text": "Repeat with different concentrations of acid",
+     "points": 1
+    },
+    {
+     "text": "Keep the temperature, volume of acid and mass of magnesium the same",
+     "points": 1
+    },
+    {
+     "text": "Plot volume against time; compare the gradients (rates) and repeat to check results",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: rates of reaction (gas collection).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c2e02",
+   "type": "open",
+   "chapter": "organic",
+   "prompt": "Describe how crude oil is turned into useful fuels and other products.",
+   "barem": [
+    {
+     "text": "Crude oil is a finite resource formed from the remains of plankton; it is a mixture of hydrocarbons",
+     "points": 1
+    },
+    {
+     "text": "It is heated and vaporised, then fed into a fractionating column",
+     "points": 1
+    },
+    {
+     "text": "The column is hot at the bottom and cooler at the top",
+     "points": 1
+    },
+    {
+     "text": "Fractions condense at different heights according to their boiling points",
+     "points": 1
+    },
+    {
+     "text": "Fractions are used as fuels (LPG, petrol, kerosene, diesel, heavy fuel oil) and feedstock",
+     "points": 1
+    },
+    {
+     "text": "Long-chain fractions are cracked into shorter fuels and alkenes used to make polymers",
+     "points": 1
+    }
+   ],
+   "explanation": "Organise the answer as a logical sequence.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "C2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-c2e03",
+   "type": "open",
+   "chapter": "atmosphere",
+   "prompt": "Evaluate the evidence that human activities are causing global climate change, and describe its possible effects.",
+   "barem": [
+    {
+     "text": "Burning fossil fuels, deforestation and farming increase carbon dioxide and methane levels",
+     "points": 1
+    },
+    {
+     "text": "Greenhouse gases absorb long-wavelength radiation emitted by the Earth, warming the atmosphere",
+     "points": 1
+    },
+    {
+     "text": "Most peer-reviewed scientists agree that rising greenhouse gases are linked to rising temperatures",
+     "points": 1
+    },
+    {
+     "text": "Uncertainty: the climate is complex, models are simplified and some media reports are speculative",
+     "points": 1
+    },
+    {
+     "text": "Effects: sea-level rise, flooding, more extreme weather, changes in species distribution and food production",
+     "points": 1
+    },
+    {
+     "text": "A justified conclusion",
+     "points": 1
+    }
+   ],
+   "explanation": "Evaluate = weigh evidence and uncertainty, then conclude.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a01",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "What is the unit of energy?",
+   "choices": [
+    "volt (V)",
+    "watt (W)",
+    "newton (N)",
+    "joule (J)"
+   ],
+   "correct": 3,
+   "explanation": "Energy is measured in joules; power (energy per second) in watts.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a02",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Which of these is a renewable energy resource?",
+   "choices": [
+    "natural gas",
+    "nuclear fuel",
+    "wind",
+    "coal"
+   ],
+   "correct": 2,
+   "explanation": "Renewable resources are replenished as they are used: wind, solar, tidal, hydro, geothermal, bio-fuel, waves.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-s-p1a03",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "A device wastes 25 % of the energy supplied to it. What is its efficiency, as a percentage?",
+   "answer": 75,
+   "explanation": "Useful output = 100 % − 25 % = 75 % (0.75).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a04",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "What is the unit of electrical resistance?",
+   "choices": [
+    "ampere (A)",
+    "volt (V)",
+    "coulomb (C)",
+    "ohm (Ω)"
+   ],
+   "correct": 3,
+   "explanation": "Resistance is measured in ohms; current in amperes; potential difference in volts; charge in coulombs.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a05",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "What is the frequency of the UK mains electricity supply?",
+   "choices": [
+    "230 Hz",
+    "60 Hz",
+    "13 Hz",
+    "50 Hz"
+   ],
+   "correct": 3,
+   "explanation": "UK mains: alternating current at 50 Hz and about 230 V.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a06",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "Which wire in a three-core cable is green and yellow?",
+   "choices": [
+    "earth",
+    "neutral",
+    "fuse",
+    "live"
+   ],
+   "correct": 0,
+   "explanation": "Live is brown, neutral blue, earth green and yellow stripes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a07",
+   "type": "single",
+   "chapter": "electricity",
+   "prompt": "In a series circuit, the current…",
+   "choices": [
+    "is zero after the last component",
+    "doubles at each component",
+    "splits between the components",
+    "is the same through each component"
+   ],
+   "correct": 3,
+   "explanation": "There is only one path in a series circuit, so the current is the same everywhere.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a08",
+   "type": "single",
+   "chapter": "particles",
+   "prompt": "In which state of matter are the particles in a regular arrangement, vibrating about fixed positions?",
+   "choices": [
+    "liquid",
+    "solid",
+    "gas",
+    "all three states"
+   ],
+   "correct": 1,
+   "explanation": "Solids: regular, touching, vibrating. Liquids: touching, random, moving past each other. Gases: far apart, random, fast.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a09",
+   "type": "single",
+   "chapter": "particles",
+   "prompt": "What is the change of state from gas to liquid called?",
+   "choices": [
+    "melting",
+    "sublimation",
+    "evaporation",
+    "condensation"
+   ],
+   "correct": 3,
+   "explanation": "Condensing releases energy; evaporating and boiling take energy in.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a10",
+   "type": "single",
+   "chapter": "radioactivity",
+   "prompt": "Which type of nuclear radiation is the most ionising?",
+   "choices": [
+    "radio waves",
+    "alpha",
+    "gamma",
+    "beta"
+   ],
+   "correct": 1,
+   "explanation": "Alpha particles are the most ionising but the least penetrating.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a11",
+   "type": "single",
+   "chapter": "radioactivity",
+   "prompt": "What is the half-life of a radioactive isotope?",
+   "choices": [
+    "the time for the number of unstable nuclei in a sample to halve",
+    "the time for the mass number to halve",
+    "half the time it takes to become safe",
+    "the time for all the nuclei to decay"
+   ],
+   "correct": 0,
+   "explanation": "Half-life can also be defined as the time for the count rate (activity) to fall to half.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a12",
+   "type": "single",
+   "chapter": "radioactivity",
+   "prompt": "What is emitted from the nucleus in beta decay?",
+   "choices": [
+    "a neutron",
+    "a high-speed electron",
+    "a helium nucleus",
+    "a proton"
+   ],
+   "correct": 1,
+   "explanation": "A neutron turns into a proton and an electron; the electron is emitted as a beta particle.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a13",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "A book is lifted onto a high shelf. Which energy store of the book increases?",
+   "choices": [
+    "elastic potential",
+    "gravitational potential",
+    "thermal",
+    "kinetic"
+   ],
+   "correct": 1,
+   "explanation": "Raising an object increases its gravitational potential energy store (Ep = mgh).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a14",
+   "type": "single",
+   "chapter": "particles",
+   "prompt": "What is a unit of density?",
+   "choices": [
+    "kg/m²",
+    "N/m",
+    "kg/m³",
+    "J/kg"
+   ],
+   "correct": 2,
+   "explanation": "density = mass ÷ volume, so kg/m³ (or g/cm³).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p1a15",
+   "type": "single",
+   "chapter": "radioactivity",
+   "prompt": "Isotopes of the same element have different numbers of…",
+   "choices": [
+    "neutrons",
+    "elements",
+    "protons",
+    "electrons in neutral atoms"
+   ],
+   "correct": 0,
+   "explanation": "Same number of protons (same element), different number of neutrons.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b01",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "Calculate the kinetic energy of a 2 kg ball moving at 3 m/s.",
+   "answer": 9,
+   "explanation": "Ek = ½ m v² = ½ × 2 × 3² = 9 J.",
+   "accept": [
+    "9 J"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b02",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "A 5 kg box is lifted through a height of 2 m. Calculate the gain in gravitational potential energy. (g = 9.8 N/kg)",
+   "answer": 98,
+   "explanation": "Ep = m g h = 5 × 9.8 × 2 = 98 J.",
+   "accept": [
+    "98 J"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b03",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "A motor transfers 600 J of energy in 20 s. Calculate its power in watts.",
+   "answer": 30,
+   "explanation": "P = E ÷ t = 600 ÷ 20 = 30 W.",
+   "accept": [
+    "30 W"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b04",
+   "type": "numeric",
+   "chapter": "electricity",
+   "prompt": "A current of 0.5 A flows through a 12 Ω resistor. Calculate the potential difference across it.",
+   "answer": 6,
+   "explanation": "V = I R = 0.5 × 12 = 6 V.",
+   "accept": [
+    "6 V"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b05",
+   "type": "numeric",
+   "chapter": "electricity",
+   "prompt": "A current of 2 A flows for 30 s. Calculate the charge that flows, in coulombs.",
+   "answer": 60,
+   "explanation": "Q = I t = 2 × 30 = 60 C.",
+   "accept": [
+    "60 C"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b06",
+   "type": "multi",
+   "chapter": "electricity",
+   "prompt": "Tick two components whose resistance changes with the surrounding conditions.",
+   "choices": [
+    "thermistor",
+    "light-dependent resistor (LDR)",
+    "fixed resistor",
+    "ammeter"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explanation": "A thermistor's resistance falls as temperature rises; an LDR's falls as light intensity rises.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b07",
+   "type": "numeric",
+   "chapter": "electricity",
+   "prompt": "A kettle is connected to the 230 V mains and draws a current of 5 A. Calculate its power.",
+   "answer": 1150,
+   "explanation": "P = V I = 230 × 5 = 1,150 W.",
+   "accept": [
+    "1,150",
+    "1150 W",
+    "1.15 kW"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b08",
+   "type": "numeric",
+   "chapter": "particles",
+   "prompt": "A metal block has a mass of 540 g and a volume of 200 cm³. Calculate its density in g/cm³.",
+   "answer": 2.7,
+   "explanation": "ρ = m ÷ V = 540 ÷ 200 = 2.7 g/cm³ (aluminium).",
+   "accept": [
+    "2.7 g/cm³"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-p1b09",
+   "type": "open",
+   "chapter": "particles",
+   "prompt": "Explain why the temperature of ice stays at 0 °C while it is melting, even though it is being heated.",
+   "barem": [
+    {
+     "text": "The energy supplied breaks the bonds between particles, increasing the internal (potential) energy",
+     "points": 1
+    },
+    {
+     "text": "It does not increase the kinetic energy of the particles, so the temperature does not rise",
+     "points": 1
+    }
+   ],
+   "explanation": "Energy for a change of state is latent heat.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p1b10",
+   "type": "numeric",
+   "chapter": "radioactivity",
+   "prompt": "A radioactive source has an activity of 800 Bq and a half-life of 2 hours. What will its activity be after 6 hours, in Bq?",
+   "answer": 100,
+   "explanation": "6 hours = 3 half-lives: 800 → 400 → 200 → 100 Bq.",
+   "accept": [
+    "100 Bq"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-p1b11",
+   "type": "open",
+   "chapter": "radioactivity",
+   "prompt": "Explain the difference between radioactive contamination and irradiation.",
+   "barem": [
+    {
+     "text": "Contamination is the unwanted presence of radioactive atoms on or in other materials",
+     "points": 1
+    },
+    {
+     "text": "Irradiation is exposure to radiation; the irradiated object does not become radioactive",
+     "points": 1
+    }
+   ],
+   "explanation": "Contamination is more dangerous because the source stays with you.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1b",
+   "difficulty": 1,
+   "time": 120,
+   "points": 5,
+   "id": "gb-gcse-s-p1b12",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Give two ways of reducing unwanted energy transfers from a house.",
+   "barem": [
+    {
+     "text": "One method, e.g. loft insulation / cavity wall insulation / double glazing",
+     "points": 1
+    },
+    {
+     "text": "A second method, e.g. walls with lower thermal conductivity / draught excluders / thicker walls",
+     "points": 1
+    }
+   ],
+   "explanation": "Lower thermal conductivity and thicker walls reduce the rate of energy transfer.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p1c01",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "Calculate the energy needed to heat 2 kg of water from 20 °C to 30 °C. (Specific heat capacity of water = 4,200 J/kg °C)",
+   "answer": 84000,
+   "explanation": "ΔE = m c Δθ = 2 × 4,200 × 10 = 84,000 J.",
+   "accept": [
+    "84,000",
+    "84000 J",
+    "84,000 J"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p1c02",
+   "type": "numeric",
+   "chapter": "electricity",
+   "prompt": "A 4 Ω resistor and an 8 Ω resistor are connected in series to a 6 V battery. Calculate the current in the circuit.",
+   "answer": 0.5,
+   "explanation": "Total resistance = 4 + 8 = 12 Ω; I = V ÷ R = 6 ÷ 12 = 0.5 A.",
+   "accept": [
+    "0.5 A"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p1c03",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Explain how the National Grid transmits electricity efficiently.",
+   "barem": [
+    {
+     "text": "Step-up transformers increase the potential difference for transmission",
+     "points": 1
+    },
+    {
+     "text": "This reduces the current in the cables, so less energy is lost by heating",
+     "points": 1
+    },
+    {
+     "text": "Step-down transformers reduce the potential difference to a safe value for homes",
+     "points": 1
+    }
+   ],
+   "explanation": "P = I²R: halving the current quarters the power lost.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p1c04",
+   "type": "numeric",
+   "chapter": "particles",
+   "prompt": "Calculate the energy needed to melt 0.5 kg of ice at 0 °C. (Specific latent heat of fusion of ice = 334,000 J/kg)",
+   "answer": 167000,
+   "explanation": "E = m L = 0.5 × 334,000 = 167,000 J.",
+   "accept": [
+    "167,000",
+    "167000 J",
+    "167,000 J"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p1c05",
+   "type": "open",
+   "chapter": "radioactivity",
+   "prompt": "Describe what happens to a nucleus when it emits an alpha particle.",
+   "barem": [
+    {
+     "text": "An alpha particle is two protons and two neutrons (a helium nucleus)",
+     "points": 1
+    },
+    {
+     "text": "The mass number decreases by 4",
+     "points": 1
+    },
+    {
+     "text": "The atomic number decreases by 2, so a new element is formed",
+     "points": 1
+    }
+   ],
+   "explanation": "Nuclear equations must balance mass numbers and atomic numbers.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p1c06",
+   "type": "open",
+   "chapter": "particles",
+   "prompt": "Use the particle model to explain why the pressure of a gas in a sealed container increases when it is heated.",
+   "barem": [
+    {
+     "text": "The particles gain kinetic energy and move faster",
+     "points": 1
+    },
+    {
+     "text": "They collide with the walls more often",
+     "points": 1
+    },
+    {
+     "text": "and with greater force, so the pressure increases",
+     "points": 1
+    }
+   ],
+   "explanation": "At constant volume, pressure increases with temperature.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p1c07",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "An electric motor is supplied with 500 J of energy and transfers 350 J usefully. Calculate its efficiency as a decimal.",
+   "answer": 0.7,
+   "explanation": "efficiency = useful output ÷ total input = 350 ÷ 500 = 0.7 (70 %).",
+   "accept": [
+    "70%",
+    "70 %",
+    "0.70"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p1c08",
+   "type": "open",
+   "chapter": "radioactivity",
+   "prompt": "Compare how penetrating alpha, beta and gamma radiation are.",
+   "barem": [
+    {
+     "text": "Alpha is stopped by a sheet of paper or a few centimetres of air",
+     "points": 1
+    },
+    {
+     "text": "Beta is stopped by a few millimetres of aluminium",
+     "points": 1
+    },
+    {
+     "text": "Gamma is only reduced by thick lead or concrete",
+     "points": 1
+    }
+   ],
+   "explanation": "Penetration increases as ionising power decreases.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p1d01",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Describe a method to determine the specific heat capacity of a metal block.",
+   "barem": [
+    {
+     "text": "Measure the mass of the block; insert a heater and thermometer and wrap it in insulation",
+     "points": 1
+    },
+    {
+     "text": "Record the starting temperature, switch on and measure the energy supplied with a joulemeter (or V, I and time)",
+     "points": 1
+    },
+    {
+     "text": "Record the temperature rise after a set time",
+     "points": 1
+    },
+    {
+     "text": "Calculate c = ΔE ÷ (m Δθ); insulation reduces energy loss to the surroundings",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: specific heat capacity.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p1d02",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Describe how to find the I–V characteristic of a filament lamp, and describe the shape of the graph.",
+   "barem": [
+    {
+     "text": "Connect the lamp in series with an ammeter and a variable resistor; connect a voltmeter in parallel with the lamp",
+     "points": 1
+    },
+    {
+     "text": "Change the variable resistor to vary the potential difference; record current and potential difference each time",
+     "points": 1
+    },
+    {
+     "text": "Reverse the connections to obtain negative values",
+     "points": 1
+    },
+    {
+     "text": "The graph is a curve: resistance increases as the filament gets hotter",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: I–V characteristics.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p1d03",
+   "type": "open",
+   "chapter": "particles",
+   "prompt": "Describe how to measure the density of an irregularly shaped stone.",
+   "barem": [
+    {
+     "text": "Measure its mass with a balance",
+     "points": 1
+    },
+    {
+     "text": "Lower it into a full displacement (eureka) can and collect the displaced water in a measuring cylinder",
+     "points": 1
+    },
+    {
+     "text": "The volume of water displaced equals the volume of the stone",
+     "points": 1
+    },
+    {
+     "text": "Density = mass ÷ volume",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: density.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1d",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-s-p1d04",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Evaluate the use of wind turbines compared with gas-fired power stations for generating electricity.",
+   "barem": [
+    {
+     "text": "Wind is renewable and produces no carbon dioxide while operating",
+     "points": 1
+    },
+    {
+     "text": "Wind is unreliable — no electricity when there is no wind; turbines can be noisy and visually intrusive",
+     "points": 1
+    },
+    {
+     "text": "Gas is reliable and can be started quickly to meet demand",
+     "points": 1
+    },
+    {
+     "text": "Gas is non-renewable and releases carbon dioxide; a justified conclusion",
+     "points": 1
+    }
+   ],
+   "explanation": "Evaluate = advantages and disadvantages of both, then a judgement.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p1e01",
+   "type": "open",
+   "chapter": "electricity",
+   "prompt": "Describe a method to investigate how the length of a wire affects its resistance.",
+   "barem": [
+    {
+     "text": "Attach the wire along a metre ruler, connected in series with an ammeter and a power supply; voltmeter across the length being tested",
+     "points": 1
+    },
+    {
+     "text": "Use crocodile clips to select a length, e.g. starting at 10 cm",
+     "points": 1
+    },
+    {
+     "text": "Record the current and potential difference",
+     "points": 1
+    },
+    {
+     "text": "Calculate resistance R = V ÷ I",
+     "points": 1
+    },
+    {
+     "text": "Repeat for different lengths (e.g. every 10 cm), keeping the current low so the wire does not heat up",
+     "points": 1
+    },
+    {
+     "text": "Plot resistance against length: a straight line through the origin shows resistance is proportional to length",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: resistance.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p1e02",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Compare the use of renewable and non-renewable energy resources for generating electricity.",
+   "barem": [
+    {
+     "text": "Non-renewable: fossil fuels and nuclear fuel will run out",
+     "points": 1
+    },
+    {
+     "text": "Fossil fuels are reliable and can respond quickly to demand",
+     "points": 1
+    },
+    {
+     "text": "Burning fossil fuels releases carbon dioxide (global warming) and other pollutants",
+     "points": 1
+    },
+    {
+     "text": "Renewables (wind, solar, hydro, tidal) will not run out and release no CO₂ when operating",
+     "points": 1
+    },
+    {
+     "text": "Some renewables are unreliable (wind, solar) and may affect habitats or landscapes",
+     "points": 1
+    },
+    {
+     "text": "A reasoned conclusion, e.g. a mix of resources is needed",
+     "points": 1
+    }
+   ],
+   "explanation": "Use comparative language throughout.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p1e03",
+   "type": "open",
+   "chapter": "radioactivity",
+   "prompt": "Explain the dangers of radioactive contamination and irradiation, and describe precautions taken by people who work with radioactive sources.",
+   "barem": [
+    {
+     "text": "Ionising radiation can damage cells and cause mutations, which may lead to cancer",
+     "points": 1
+    },
+    {
+     "text": "Contamination is dangerous because the radioactive material stays on or in the body",
+     "points": 1
+    },
+    {
+     "text": "Alpha sources are most dangerous inside the body; beta and gamma from outside",
+     "points": 1
+    },
+    {
+     "text": "Precautions: keep sources in lead-lined containers and handle them with tongs at arm's length",
+     "points": 1
+    },
+    {
+     "text": "Minimise time of exposure and maximise distance; wear protective clothing",
+     "points": 1
+    },
+    {
+     "text": "Monitor exposure with dosimeters (film badges)",
+     "points": 1
+    }
+   ],
+   "explanation": "Link each precaution to reducing exposure or contamination.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a01",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "Which of these is a vector quantity?",
+   "choices": [
+    "mass",
+    "energy",
+    "speed",
+    "velocity"
+   ],
+   "correct": 3,
+   "explanation": "Vectors have magnitude and direction: velocity, force, displacement, acceleration, momentum.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a02",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "What is the unit of force?",
+   "choices": [
+    "watt (W)",
+    "newton (N)",
+    "kilogram (kg)",
+    "joule (J)"
+   ],
+   "correct": 1,
+   "explanation": "Force is measured in newtons.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a03",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "What is weight?",
+   "choices": [
+    "the energy stored by an object",
+    "the amount of matter in an object",
+    "the same as mass",
+    "the force acting on an object due to gravity"
+   ],
+   "correct": 3,
+   "explanation": "W = m g; mass is measured in kg, weight in N.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-s-p2a04",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "Calculate the weight of a 50 kg person on Earth. (g = 9.8 N/kg)",
+   "answer": 490,
+   "explanation": "W = m g = 50 × 9.8 = 490 N.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a05",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "A moving object has a resultant force of zero acting on it. What happens?",
+   "choices": [
+    "It speeds up.",
+    "It continues at the same speed in the same direction.",
+    "It changes direction.",
+    "It slows down and stops."
+   ],
+   "correct": 1,
+   "explanation": "Newton's first law.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a06",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "Which of these increases a driver's thinking distance?",
+   "choices": [
+    "an icy road",
+    "tiredness",
+    "worn tyres",
+    "worn brakes"
+   ],
+   "correct": 1,
+   "explanation": "Thinking distance depends on reaction time (tiredness, drugs, alcohol, distractions) and speed.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a07",
+   "type": "single",
+   "chapter": "waves",
+   "prompt": "What type of wave is a sound wave in air?",
+   "choices": [
+    "electromagnetic",
+    "longitudinal",
+    "a stationary wave",
+    "transverse"
+   ],
+   "correct": 1,
+   "explanation": "In sound waves the air particles vibrate parallel to the direction of energy transfer.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a08",
+   "type": "single",
+   "chapter": "waves",
+   "prompt": "Which electromagnetic waves have the shortest wavelength?",
+   "choices": [
+    "radio waves",
+    "gamma rays",
+    "visible light",
+    "microwaves"
+   ],
+   "correct": 1,
+   "explanation": "Order of increasing wavelength: gamma, X-rays, UV, visible, infrared, microwaves, radio.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a09",
+   "type": "single",
+   "chapter": "waves",
+   "prompt": "Which electromagnetic waves are used for satellite communications?",
+   "choices": [
+    "microwaves",
+    "gamma rays",
+    "ultraviolet",
+    "X-rays"
+   ],
+   "correct": 0,
+   "explanation": "Microwaves pass through the atmosphere and are used for satellite communications and cooking.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a10",
+   "type": "single",
+   "chapter": "waves",
+   "prompt": "Which electromagnetic radiation can cause skin to age prematurely and increase the risk of skin cancer?",
+   "choices": [
+    "ultraviolet",
+    "microwaves",
+    "visible light",
+    "radio waves"
+   ],
+   "correct": 0,
+   "explanation": "UV, X-rays and gamma rays can damage cells.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a11",
+   "type": "single",
+   "chapter": "magnetism",
+   "prompt": "What happens when two north poles of magnets are brought close together?",
+   "choices": [
+    "They repel.",
+    "They become south poles.",
+    "They attract.",
+    "There is no force."
+   ],
+   "correct": 0,
+   "explanation": "Like poles repel; unlike poles attract.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a12",
+   "type": "single",
+   "chapter": "magnetism",
+   "prompt": "Which of these metals is magnetic?",
+   "choices": [
+    "aluminium",
+    "iron",
+    "copper",
+    "brass"
+   ],
+   "correct": 1,
+   "explanation": "Iron, steel, nickel and cobalt are magnetic materials.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a13",
+   "type": "single",
+   "chapter": "magnetism",
+   "prompt": "How can an electromagnet be made stronger?",
+   "choices": [
+    "use a copper core",
+    "reduce the current",
+    "add more turns to the coil",
+    "remove the iron core"
+   ],
+   "correct": 2,
+   "explanation": "More turns, a larger current or an iron core increase the strength.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a14",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "What does the gradient of a distance–time graph represent?",
+   "choices": [
+    "acceleration",
+    "speed",
+    "time taken",
+    "distance travelled"
+   ],
+   "correct": 1,
+   "explanation": "Gradient = distance ÷ time = speed.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a15",
+   "type": "single",
+   "chapter": "waves",
+   "prompt": "In which unit is the frequency of a wave measured?",
+   "choices": [
+    "hertz (Hz)",
+    "seconds (s)",
+    "metres per second (m/s)",
+    "metres (m)"
+   ],
+   "correct": 0,
+   "explanation": "1 Hz = one wave per second.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2a",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-s-p2a16",
+   "type": "single",
+   "chapter": "forces",
+   "prompt": "What does the area under a velocity–time graph represent?",
+   "choices": [
+    "the distance travelled",
+    "the force",
+    "the speed",
+    "the acceleration"
+   ],
+   "correct": 0,
+   "explanation": "Area = velocity × time = distance.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b01",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A runner covers 100 m in 12.5 s. Calculate her average speed in m/s.",
+   "answer": 8,
+   "explanation": "speed = distance ÷ time = 100 ÷ 12.5 = 8 m/s.",
+   "accept": [
+    "8 m/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b02",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A car accelerates from rest to 20 m/s in 8 s. Calculate its acceleration in m/s².",
+   "answer": 2.5,
+   "explanation": "a = Δv ÷ t = 20 ÷ 8 = 2.5 m/s².",
+   "accept": [
+    "2.5 m/s²"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b03",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A car of mass 1,200 kg accelerates at 2 m/s². Calculate the resultant force on the car.",
+   "answer": 2400,
+   "explanation": "F = m a = 1,200 × 2 = 2,400 N.",
+   "accept": [
+    "2,400",
+    "2400 N",
+    "2,400 N"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b04",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A force of 50 N pushes a box 4 m across the floor. Calculate the work done.",
+   "answer": 200,
+   "explanation": "W = F s = 50 × 4 = 200 J.",
+   "accept": [
+    "200 J"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b05",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A spring has a spring constant of 40 N/m and is stretched by 0.15 m. Calculate the force applied.",
+   "answer": 6,
+   "explanation": "F = k e = 40 × 0.15 = 6 N.",
+   "accept": [
+    "6 N"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b06",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A cyclist is pushed forward with a force of 30 N; air resistance and friction total 12 N. Calculate the resultant force.",
+   "answer": 18,
+   "explanation": "Forces in opposite directions: 30 − 12 = 18 N forwards.",
+   "accept": [
+    "18 N"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b07",
+   "type": "numeric",
+   "chapter": "waves",
+   "prompt": "A wave has a frequency of 50 Hz and a wavelength of 0.2 m. Calculate its speed.",
+   "answer": 10,
+   "explanation": "v = f λ = 50 × 0.2 = 10 m/s.",
+   "accept": [
+    "10 m/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b08",
+   "type": "multi",
+   "chapter": "waves",
+   "prompt": "Tick two uses of infrared radiation.",
+   "choices": [
+    "electric heaters",
+    "thermal imaging cameras",
+    "medical images of bones",
+    "sterilising water"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explanation": "X-rays image bones; ultraviolet and gamma are used for sterilising.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-p2b09",
+   "type": "open",
+   "chapter": "magnetism",
+   "prompt": "Describe how to plot the magnetic field pattern around a bar magnet using a small compass.",
+   "barem": [
+    {
+     "text": "Place the compass near the magnet and mark the direction the needle points",
+     "points": 1
+    },
+    {
+     "text": "Move the compass to the end of the mark, repeat, and join the points to form field lines from north to south",
+     "points": 1
+    }
+   ],
+   "explanation": "Field lines run from the north pole to the south pole.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-p2b10",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Explain why a falling skydiver reaches a terminal velocity.",
+   "barem": [
+    {
+     "text": "Air resistance increases as the skydiver's speed increases",
+     "points": 1
+    },
+    {
+     "text": "until it equals the weight; the resultant force is zero, so the speed is constant",
+     "points": 1
+    }
+   ],
+   "explanation": "Terminal velocity = maximum constant speed.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-s-p2b11",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "(Higher tier) Calculate the momentum of a 60 kg runner moving at 5 m/s, in kg m/s.",
+   "answer": 300,
+   "explanation": "p = m v = 60 × 5 = 300 kg m/s.",
+   "accept": [
+    "300 kg m/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2b",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-s-p2b12",
+   "type": "open",
+   "chapter": "waves",
+   "prompt": "Describe the difference between transverse and longitudinal waves.",
+   "barem": [
+    {
+     "text": "Transverse: the oscillations are perpendicular to the direction of energy transfer (e.g. water ripples, light)",
+     "points": 1
+    },
+    {
+     "text": "Longitudinal: the oscillations are parallel to the direction of energy transfer, with compressions and rarefactions (e.g. sound)",
+     "points": 1
+    }
+   ],
+   "explanation": "Both transfer energy without transferring matter.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p2c01",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A car starts from rest and accelerates at 2 m/s² over a distance of 100 m. Calculate its final velocity. (Use v² − u² = 2as)",
+   "answer": 20,
+   "explanation": "v² = 0 + 2 × 2 × 100 = 400; v = √400 = 20 m/s.",
+   "accept": [
+    "20 m/s"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p2c02",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Describe the factors that affect the stopping distance of a car.",
+   "barem": [
+    {
+     "text": "Stopping distance = thinking distance + braking distance (both increase with speed)",
+     "points": 1
+    },
+    {
+     "text": "Thinking distance increases with tiredness, alcohol, drugs or distractions",
+     "points": 1
+    },
+    {
+     "text": "Braking distance increases on wet or icy roads, or with worn tyres or brakes",
+     "points": 1
+    }
+   ],
+   "explanation": "Separate the two parts clearly.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p2c03",
+   "type": "open",
+   "chapter": "waves",
+   "prompt": "Describe how to measure the speed of water waves in a ripple tank.",
+   "barem": [
+    {
+     "text": "Measure the wavelength: measure across several waves with a ruler (e.g. using the shadow pattern) and divide",
+     "points": 1
+    },
+    {
+     "text": "Measure the frequency: count the waves passing a point in 10 seconds and divide by 10",
+     "points": 1
+    },
+    {
+     "text": "Calculate speed using v = f λ",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: waves.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 3,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p2c04",
+   "type": "open",
+   "chapter": "magnetism",
+   "prompt": "(Higher tier) Explain why a current-carrying wire placed between the poles of a magnet experiences a force.",
+   "barem": [
+    {
+     "text": "The current produces a magnetic field around the wire",
+     "points": 1
+    },
+    {
+     "text": "This field interacts with the field of the permanent magnet, producing a force (the motor effect)",
+     "points": 1
+    },
+    {
+     "text": "The direction is given by Fleming's left-hand rule; reversing the current reverses the force",
+     "points": 1
+    }
+   ],
+   "explanation": "The force is greatest when the wire is at right angles to the field.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 3,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p2c05",
+   "type": "numeric",
+   "chapter": "magnetism",
+   "prompt": "(Higher tier) A wire 0.3 m long carries a current of 2 A at right angles to a magnetic field of flux density 0.5 T. Calculate the force on the wire.",
+   "answer": 0.3,
+   "explanation": "F = B I l = 0.5 × 2 × 0.3 = 0.3 N.",
+   "accept": [
+    "0.3 N"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p2c06",
+   "type": "open",
+   "chapter": "waves",
+   "prompt": "Explain why X-rays and gamma rays are dangerous to people.",
+   "barem": [
+    {
+     "text": "They are ionising radiation",
+     "points": 1
+    },
+    {
+     "text": "They can damage cells and cause mutations of genes",
+     "points": 1
+    },
+    {
+     "text": "which can lead to cancer; the risk depends on the dose (measured in sieverts)",
+     "points": 1
+    }
+   ],
+   "explanation": "Ultraviolet can also damage skin cells.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-s-p2c07",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Use Newton's third law to explain how a swimmer moves forward.",
+   "barem": [
+    {
+     "text": "The swimmer pushes the water backwards",
+     "points": 1
+    },
+    {
+     "text": "The water pushes the swimmer forwards",
+     "points": 1
+    },
+    {
+     "text": "The two forces are equal in size, opposite in direction and act on different objects",
+     "points": 1
+    }
+   ],
+   "explanation": "Third-law pairs always act on different objects.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2c",
+   "difficulty": 2,
+   "time": 240,
+   "points": 3,
+   "id": "gb-gcse-s-p2c08",
+   "type": "numeric",
+   "chapter": "forces",
+   "prompt": "A car accelerates uniformly from rest to 12 m/s in 6 s. Use the area under the velocity–time graph to calculate the distance travelled.",
+   "answer": 36,
+   "explanation": "Area of the triangle = ½ × 6 × 12 = 36 m.",
+   "accept": [
+    "36 m"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p2d01",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Describe how to investigate the relationship between force and extension for a spring.",
+   "barem": [
+    {
+     "text": "Hang the spring from a clamp stand with a ruler beside it; measure its original length",
+     "points": 1
+    },
+    {
+     "text": "Add masses one at a time (e.g. 100 g = 0.98 N) and measure the new length each time",
+     "points": 1
+    },
+    {
+     "text": "Extension = new length − original length",
+     "points": 1
+    },
+    {
+     "text": "Plot force against extension: a straight line through the origin shows they are proportional (up to the limit of proportionality)",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: force and extension.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p2d02",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Describe how to investigate the effect of force on the acceleration of a trolley.",
+   "barem": [
+    {
+     "text": "Attach the trolley by a string over a pulley to a hanging mass that provides the accelerating force",
+     "points": 1
+    },
+    {
+     "text": "Measure the acceleration using light gates (or timing the trolley over marked distances)",
+     "points": 1
+    },
+    {
+     "text": "Move masses from the trolley to the hanger to change the force while keeping the total mass constant",
+     "points": 1
+    },
+    {
+     "text": "Plot acceleration against force: acceleration is proportional to force",
+     "points": 1
+    }
+   ],
+   "explanation": "Required practical: acceleration.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2d",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p2d03",
+   "type": "open",
+   "chapter": "waves",
+   "prompt": "(Higher tier) Explain what happens to a light wave when it passes at an angle from air into glass.",
+   "barem": [
+    {
+     "text": "The wave slows down in glass",
+     "points": 1
+    },
+    {
+     "text": "The frequency stays the same, so the wavelength decreases",
+     "points": 1
+    },
+    {
+     "text": "The wave changes direction, bending towards the normal (refraction)",
+     "points": 1
+    },
+    {
+     "text": "because one side of the wavefront enters the glass and slows down first",
+     "points": 1
+    }
+   ],
+   "explanation": "Wavefront diagrams explain refraction.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2d",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-s-p2d04",
+   "type": "open",
+   "chapter": "magnetism",
+   "prompt": "Describe how to make a simple electromagnet and how to test the effect of the number of turns on its strength.",
+   "barem": [
+    {
+     "text": "Wrap insulated wire around an iron nail and connect it to a low-voltage supply",
+     "points": 1
+    },
+    {
+     "text": "Count how many paper clips it can pick up",
+     "points": 1
+    },
+    {
+     "text": "Repeat with different numbers of turns",
+     "points": 1
+    },
+    {
+     "text": "Keep the current and the core the same; repeat each test and calculate a mean",
+     "points": 1
+    }
+   ],
+   "explanation": "An electromagnet is a solenoid with an iron core.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p2e01",
+   "type": "open",
+   "chapter": "forces",
+   "prompt": "Describe and explain the motion of a skydiver from jumping out of a plane to landing.",
+   "barem": [
+    {
+     "text": "At first the weight is greater than air resistance, so the skydiver accelerates downwards",
+     "points": 1
+    },
+    {
+     "text": "As speed increases, air resistance increases, so the resultant force and acceleration decrease",
+     "points": 1
+    },
+    {
+     "text": "When air resistance equals weight, the resultant force is zero: terminal velocity",
+     "points": 1
+    },
+    {
+     "text": "Opening the parachute greatly increases air resistance, so the resultant force is upwards and the skydiver decelerates",
+     "points": 1
+    },
+    {
+     "text": "As speed falls, air resistance decreases until it equals weight again",
+     "points": 1
+    },
+    {
+     "text": "A new, lower terminal velocity is reached, which is safe for landing",
+     "points": 1
+    }
+   ],
+   "explanation": "Describe forces AND motion at each stage.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p2e02",
+   "type": "open",
+   "chapter": "waves",
+   "prompt": "Describe the properties of electromagnetic waves and give uses of different parts of the spectrum.",
+   "barem": [
+    {
+     "text": "All electromagnetic waves are transverse and travel at the same speed in a vacuum",
+     "points": 1
+    },
+    {
+     "text": "They form a continuous spectrum from long-wavelength radio waves to short-wavelength gamma rays",
+     "points": 1
+    },
+    {
+     "text": "Radio waves: television and radio; microwaves: satellite communications and cooking",
+     "points": 1
+    },
+    {
+     "text": "Infrared: heaters, cooking, infrared cameras; visible light: fibre-optic communications",
+     "points": 1
+    },
+    {
+     "text": "Ultraviolet: energy-efficient lamps and sun tanning; X-rays and gamma rays: medical imaging and treatments",
+     "points": 1
+    },
+    {
+     "text": "Higher-frequency radiation (UV, X-rays, gamma) is ionising and can be harmful",
+     "points": 1
+    }
+   ],
+   "explanation": "Link each use to the property that makes it suitable.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P2e",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-s-p2e03",
+   "type": "open",
+   "chapter": "magnetism",
+   "prompt": "Explain how an electromagnet works and how it can be used, for example in a scrapyard crane.",
+   "barem": [
+    {
+     "text": "A current in a wire produces a magnetic field around it",
+     "points": 1
+    },
+    {
+     "text": "Coiling the wire into a solenoid makes the field stronger and similar to that of a bar magnet",
+     "points": 1
+    },
+    {
+     "text": "An iron core inside the solenoid increases the strength",
+     "points": 1
+    },
+    {
+     "text": "Increasing the current or the number of turns makes it stronger",
+     "points": 1
+    },
+    {
+     "text": "The crane switches the current on to pick up iron and steel",
+     "points": 1
+    },
+    {
+     "text": "and switches it off to release the load — an advantage over a permanent magnet",
+     "points": 1
+    }
+   ],
+   "explanation": "An electromagnet can be switched on and off.",
+   "numberFormat": "en"
   }
  ],
- "version": "9ce6c592e3832d50b62bcb3ff3c9f8a2abaf1a842a09c1007c0d45513e551813"
+ "version": "88561f4461e63d57bd1e22a14ba50efa17bca5a5088aedfa63a4761eca072497"
 }

@@ -261,37 +261,122 @@ export const EXAM_ORDERED_PATHWAYS={
     [
       "cells",
       "Biology · Cell biology (4.1)",
-      "Paper 1: cell structure, microscopy, mitosis, stem cells, diffusion, osmosis and active transport."
+      "Biology Paper 1: cell structure, microscopy, mitosis, stem cells, diffusion, osmosis and active transport."
     ],
     [
       "organisation",
       "Biology · Organisation (4.2)",
-      "Paper 1: digestion and enzymes, the heart and blood, non-communicable disease, plant tissues and transport."
+      "Biology Paper 1: digestion and enzymes, the heart and blood, non-communicable disease, plant tissues and transport."
     ],
     [
       "infection",
       "Biology · Infection and response (4.3)",
-      "Paper 1: pathogens, defences, vaccination, antibiotics and drug development."
+      "Biology Paper 1: pathogens, defences, vaccination, antibiotics and drug development."
     ],
     [
       "bioenergetics",
       "Biology · Bioenergetics (4.4)",
-      "Paper 1: photosynthesis, limiting factors, aerobic and anaerobic respiration, metabolism."
+      "Biology Paper 1: photosynthesis, limiting factors, aerobic and anaerobic respiration, metabolism."
     ],
     [
       "homeostasis",
       "Biology · Homeostasis and response (4.5)",
-      "Paper 2: nervous system, reflexes, hormones, blood glucose, diabetes, reproduction and contraception."
+      "Biology Paper 2: nervous system, reflexes, hormones, blood glucose, diabetes, reproduction and contraception."
     ],
     [
       "inheritance",
       "Biology · Inheritance, variation and evolution (4.6)",
-      "Paper 2: meiosis, DNA, genetic crosses, inherited disorders, evolution, breeding and classification."
+      "Biology Paper 2: meiosis, DNA, genetic crosses, inherited disorders, evolution, breeding and classification."
     ],
     [
       "ecology",
       "Biology · Ecology (4.7)",
-      "Paper 2: ecosystems, adaptations, sampling, material cycles, biodiversity and human impact."
+      "Biology Paper 2: ecosystems, adaptations, sampling, material cycles, biodiversity and human impact."
+    ],
+    [
+      "periodic",
+      "Chemistry · Atomic structure and the periodic table (5.1)",
+      "Chemistry Paper 1: atomic models, sub-atomic particles, isotopes, electronic structure, Groups 0, 1 and 7."
+    ],
+    [
+      "bonding",
+      "Chemistry · Bonding, structure and properties (5.2)",
+      "Chemistry Paper 1: ionic, covalent and metallic bonding; structure and properties; forms of carbon."
+    ],
+    [
+      "quantitative",
+      "Chemistry · Quantitative chemistry (5.3)",
+      "Chemistry Paper 1: conservation of mass, Mr, percentage by mass, concentration and (Higher) moles."
+    ],
+    [
+      "changes",
+      "Chemistry · Chemical changes (5.4)",
+      "Chemistry Paper 1: reactivity series, metal extraction, acids and salts, pH, electrolysis."
+    ],
+    [
+      "energetics",
+      "Chemistry · Energy changes (5.5)",
+      "Chemistry Paper 1: exothermic and endothermic reactions, reaction profiles, bond energies (Higher)."
+    ],
+    [
+      "rates",
+      "Chemistry · Rate and extent of chemical change (5.6)",
+      "Chemistry Paper 2: rate calculations, collision theory, catalysts, reversible reactions and equilibrium."
+    ],
+    [
+      "organic",
+      "Chemistry · Organic chemistry (5.7)",
+      "Chemistry Paper 2: crude oil, alkanes, fractional distillation, combustion, cracking and alkenes."
+    ],
+    [
+      "analysis",
+      "Chemistry · Chemical analysis (5.8)",
+      "Chemistry Paper 2: purity, formulations, chromatography and gas tests."
+    ],
+    [
+      "atmosphere",
+      "Chemistry · Chemistry of the atmosphere (5.9)",
+      "Chemistry Paper 2: evolution of the atmosphere, greenhouse gases, climate change and pollutants."
+    ],
+    [
+      "resources",
+      "Chemistry · Using resources (5.10)",
+      "Chemistry Paper 2: potable water, waste water, life cycle assessment, (Higher) phytomining and bioleaching."
+    ],
+    [
+      "energy",
+      "Physics · Energy (6.1)",
+      "Physics Paper 1: energy stores, kinetic and potential energy, specific heat capacity, power, efficiency, energy resources."
+    ],
+    [
+      "electricity",
+      "Physics · Electricity (6.2)",
+      "Physics Paper 1: current, potential difference, resistance, series and parallel circuits, mains electricity, power, the National Grid."
+    ],
+    [
+      "particles",
+      "Physics · Particle model of matter (6.3)",
+      "Physics Paper 1: density, changes of state, internal energy, specific latent heat, gas pressure."
+    ],
+    [
+      "radioactivity",
+      "Physics · Atomic structure and radioactivity (6.4)",
+      "Physics Paper 1: atomic structure, alpha, beta and gamma decay, nuclear equations, half-life, contamination and irradiation."
+    ],
+    [
+      "forces",
+      "Physics · Forces (6.5)",
+      "Physics Paper 2: forces and motion, Newton's laws, motion graphs, stopping distances, springs and (Higher) momentum."
+    ],
+    [
+      "waves",
+      "Physics · Waves (6.6)",
+      "Physics Paper 2: transverse and longitudinal waves, wave speed, the electromagnetic spectrum, uses and dangers."
+    ],
+    [
+      "magnetism",
+      "Physics · Magnetism and electromagnetism (6.7)",
+      "Physics Paper 2: magnetic fields, electromagnets and (Higher) the motor effect."
     ],
     [
       "revision",
