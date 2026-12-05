@@ -304,10 +304,21 @@ try{
   await sim.locator('.exam-chip').nth(23).click();assert.match(await sim.locator('.exam-question legend').first().textContent(),/g = 9\.8/);
   await shot('21-gb-alevel-math');
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6m. England A-level Physics Paper 3: practical skills Section A + Astrophysics option Section B = 26 questions, 80 marks in 2 hours.
+ await page.evaluate(()=>window.__examTest.open('alevel','physics','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ assert.equal(await page.getByRole('button',{name:/▶ Start: Paper/}).count(),3,'A-level Physics: three papers');
+ await page.getByRole('button',{name:/▶ Start: Paper 3/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),26,'A-level Physics Paper 3: 26 questions');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(20:00|19:5\d)/);
+  await sim.locator('.exam-chip').nth(25).click();assert.match(await sim.locator('.exam-question legend').first().textContent(),/star|CCD|Hertzsprung|exoplanet|universe/);
+  await shot('22-gb-alevel-physics');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, GCSE English Paper 2 with paired sources, GCSE History with verbatim sources, GCSE Geography Paper 3 with a practice booklet, GCSE Computer Science with Python code, A-level Maths with three papers, practice-text tags, authentic-source labels and official test links');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, GCSE English Paper 2 with paired sources, A-level Physics Paper 3 with the Astrophysics option, GCSE History with verbatim sources, GCSE Geography Paper 3 with a practice booklet, GCSE Computer Science with Python code, A-level Maths with three papers, practice-text tags, authentic-source labels and official test links');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
