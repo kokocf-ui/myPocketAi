@@ -1,0 +1,3507 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "biology",
+ "language": "en",
+ "title": "A-level Biology (AQA 7402 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/biology/a-level/biology-7402",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7402 specification",
+   "url": "https://www.aqa.org.uk/subjects/biology/a-level/biology-7402"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA A-level Biology 7402 (Paper 1 and 2: 91 marks; Paper 3: 78 marks). Comprehension and data passages are practice texts written for this app. Every numeric answer was recomputed. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Topics 1–4 · 91 marks",
+    "minutes": 120,
+    "marks": 91,
+    "total": 91,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      19,
+      "E"
+     ],
+     [
+      28,
+      "D"
+     ],
+     [
+      38,
+      "C"
+     ],
+     [
+      48,
+      "B"
+     ],
+     [
+      57,
+      "A"
+     ],
+     [
+      66,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B1M",
+      "label": "Short questions · 20 marks",
+      "take": 20,
+      "points": 1
+     },
+     {
+      "id": "B1N",
+      "label": "Calculations · 16 marks",
+      "take": 8,
+      "points": 2
+     },
+     {
+      "id": "B1O3",
+      "label": "3-mark questions · 18 marks",
+      "take": 6
+     },
+     {
+      "id": "B1O4",
+      "label": "4-mark questions · 12 marks",
+      "take": 3
+     },
+     {
+      "id": "B1O5",
+      "label": "5-mark questions · 10 marks",
+      "take": 2
+     },
+     {
+      "id": "B1E",
+      "label": "Extended response · 15 marks",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Topics 5–8 · 91 marks",
+    "minutes": 120,
+    "marks": 91,
+    "total": 91,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      19,
+      "E"
+     ],
+     [
+      28,
+      "D"
+     ],
+     [
+      38,
+      "C"
+     ],
+     [
+      48,
+      "B"
+     ],
+     [
+      57,
+      "A"
+     ],
+     [
+      66,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B2M",
+      "label": "Short questions · 20 marks",
+      "take": 20,
+      "points": 1
+     },
+     {
+      "id": "B2N",
+      "label": "Calculations · 16 marks",
+      "take": 8,
+      "points": 2
+     },
+     {
+      "id": "B2O3",
+      "label": "3-mark questions · 18 marks",
+      "take": 6
+     },
+     {
+      "id": "B2O4",
+      "label": "4-mark questions · 12 marks",
+      "take": 3
+     },
+     {
+      "id": "B2O5",
+      "label": "5-mark questions · 10 marks",
+      "take": 2
+     },
+     {
+      "id": "B2C",
+      "label": "Comprehension · 15 marks",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper3",
+    "label": "Paper 3 · All topics, practical skills and essay · 78 marks",
+    "minutes": 120,
+    "marks": 78,
+    "total": 78,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      16,
+      "E"
+     ],
+     [
+      24,
+      "D"
+     ],
+     [
+      33,
+      "C"
+     ],
+     [
+      41,
+      "B"
+     ],
+     [
+      49,
+      "A"
+     ],
+     [
+      57,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "B3M",
+      "label": "Practical short questions · 10 marks",
+      "take": 10,
+      "points": 1
+     },
+     {
+      "id": "B3N",
+      "label": "Data calculations · 12 marks",
+      "take": 6,
+      "points": 2
+     },
+     {
+      "id": "B3O4",
+      "label": "Practical techniques · 16 marks",
+      "take": 4
+     },
+     {
+      "id": "B3D",
+      "label": "Critical analysis of experimental data · 15 marks",
+      "take": 1
+     },
+     {
+      "id": "B3E",
+      "label": "Essay · 25 marks",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "molecules",
+   "title": "Biological molecules",
+   "lesson": {
+    "summary": "Topic 1: carbohydrates, lipids, proteins, enzymes, nucleic acids, ATP, water and inorganic ions.",
+    "keyPoints": [
+     "Condensation forms glycosidic, ester and peptide bonds; hydrolysis breaks them.",
+     "Starch, glycogen and cellulose structures match their functions.",
+     "Enzymes: induced fit, effects of temperature, pH, concentration and inhibitors.",
+     "DNA replication is semi-conservative; ATP is the immediate energy source."
+    ],
+    "formulas": [
+     "Rf = distance moved by spot ÷ distance moved by solvent"
+    ],
+    "example": "Learn the food tests: Benedict's, iodine, biuret, emulsion."
+   }
+  },
+  {
+   "id": "cells",
+   "title": "Cells and the immune system",
+   "lesson": {
+    "summary": "Topic 2: cell structure, microscopy, cell division, membranes and transport, and the immune system.",
+    "keyPoints": [
+     "Eukaryotic and prokaryotic cells; viruses.",
+     "Magnification = image size ÷ actual size; resolution.",
+     "Mitosis, the cell cycle and cancer; binary fission.",
+     "Diffusion, osmosis, active transport, co-transport; antigens, phagocytes, T and B cells, vaccines, HIV, monoclonal antibodies."
+    ],
+    "formulas": [
+     "magnification = image ÷ actual",
+     "mitotic index = cells in mitosis ÷ total cells"
+    ],
+    "example": "Convert units carefully: 1 mm = 1000 µm."
+   }
+  },
+  {
+   "id": "exchange",
+   "title": "Exchange and transport",
+   "lesson": {
+    "summary": "Topic 3: surface area to volume ratio, gas exchange, digestion and absorption, haemoglobin, circulation and transport in plants.",
+    "keyPoints": [
+     "Gas exchange in insects, fish, leaves and lungs.",
+     "Digestion and absorption of carbohydrates, proteins and lipids.",
+     "Haemoglobin, the dissociation curve and the Bohr effect.",
+     "The heart, cardiac cycle, tissue fluid; xylem (cohesion–tension) and phloem (mass flow)."
+    ],
+    "formulas": [
+     "cardiac output = stroke volume × heart rate",
+     "pulmonary ventilation = tidal volume × breathing rate"
+    ],
+    "example": "Describe adaptations by linking them to function."
+   }
+  },
+  {
+   "id": "genetic",
+   "title": "Genetic information and variation",
+   "lesson": {
+    "summary": "Topic 4: DNA, genes and chromosomes, protein synthesis, mutations, meiosis, genetic diversity, adaptation, classification and biodiversity.",
+    "keyPoints": [
+     "Genetic code: triplet, degenerate, non-overlapping, universal.",
+     "Transcription, splicing and translation.",
+     "Meiosis: crossing over and independent segregation.",
+     "Natural selection; species and taxonomy; Simpson's index of diversity."
+    ],
+    "formulas": [
+     "d = 1 − Σn(n − 1) ÷ N(N − 1)"
+    ],
+    "example": "Mutations: substitution, deletion and frame shift."
+   }
+  },
+  {
+   "id": "energy",
+   "title": "Energy transfers",
+   "lesson": {
+    "summary": "Topic 5: photosynthesis, respiration, energy and ecosystems, and nutrient cycles.",
+    "keyPoints": [
+     "Light-dependent reaction (photolysis, ATP, reduced NADP) and Calvin cycle.",
+     "Glycolysis, link reaction, Krebs cycle, oxidative phosphorylation; anaerobic respiration.",
+     "GPP, NPP and the efficiency of energy transfer.",
+     "Nitrogen and phosphorus cycles; fertilisers and eutrophication."
+    ],
+    "formulas": [
+     "NPP = GPP − R",
+     "efficiency = energy transferred ÷ energy available × 100"
+    ],
+    "example": "Use the right location for each stage of photosynthesis and respiration."
+   }
+  },
+  {
+   "id": "responses",
+   "title": "Responding to changes",
+   "lesson": {
+    "summary": "Topic 6: stimuli and responses, nervous coordination, muscle contraction, homeostasis.",
+    "keyPoints": [
+     "Taxes, kineses, tropisms (IAA); receptors and the control of heart rate.",
+     "Resting and action potentials; synapses.",
+     "Sliding filament theory.",
+     "Blood glucose control (insulin, glucagon, adrenaline), osmoregulation (kidneys, ADH)."
+    ],
+    "formulas": [
+     "resting potential ≈ −70 mV"
+    ],
+    "example": "Negative feedback returns conditions to normal."
+   }
+  },
+  {
+   "id": "populations",
+   "title": "Genetics, populations, evolution and ecosystems",
+   "lesson": {
+    "summary": "Topic 7: inheritance, populations, evolution and speciation, and ecosystems.",
+    "keyPoints": [
+     "Monohybrid, dihybrid, sex-linkage, autosomal linkage, epistasis; chi-squared test.",
+     "Hardy–Weinberg principle.",
+     "Selection, genetic drift, speciation.",
+     "Populations, succession, conservation and sampling."
+    ],
+    "formulas": [
+     "p + q = 1",
+     "p² + 2pq + q² = 1",
+     "χ² = Σ(O − E)² ÷ E"
+    ],
+    "example": "Compare χ² to the critical value at p = 0.05."
+   }
+  },
+  {
+   "id": "expression",
+   "title": "The control of gene expression",
+   "lesson": {
+    "summary": "Topic 8: mutations, stem cells, transcription factors, epigenetics, cancer, genome projects and gene technologies.",
+    "keyPoints": [
+     "Totipotent, pluripotent, multipotent and unipotent stem cells.",
+     "Transcription factors, oestrogen, siRNA; epigenetics (methylation, acetylation).",
+     "Oncogenes and tumour suppressor genes.",
+     "Recombinant DNA, PCR, DNA probes, genetic fingerprinting."
+    ],
+    "formulas": [],
+    "example": "PCR temperatures: 95, 55, 72 °C."
+   }
+  },
+  {
+   "id": "practical",
+   "title": "Practical skills and data analysis",
+   "lesson": {
+    "summary": "The 12 required practicals, statistics and experimental design for Paper 3.",
+    "keyPoints": [
+     "Variables: independent, dependent, controlled; controls.",
+     "Statistics: t-test, chi-squared, Spearman's rank; p = 0.05.",
+     "Calibration curves, serial dilutions, percentage change.",
+     "Evaluate reliability, validity and ethics."
+    ],
+    "formulas": [
+     "% change = (final − initial) ÷ initial × 100"
+    ],
+    "example": "Paper 3 also includes a 25-mark essay."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "AQA A-level Biology has three 2-hour papers: Paper 1 (91 marks), Paper 2 (91 marks) and Paper 3 (78 marks with a 25-mark essay).",
+    "keyPoints": [
+     "About 1.3 minutes per mark.",
+     "Use precise terminology.",
+     "Essays need breadth across several topics."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a1",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which bond joins two α-glucose molecules in maltose?",
+   "choices": [
+    "a peptide bond",
+    "a phosphodiester bond",
+    "an α-1,4 glycosidic bond",
+    "an ester bond"
+   ],
+   "correct": 2,
+   "explanation": "A condensation reaction between two α-glucose molecules forms an α-1,4 glycosidic bond and releases water."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a2",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which polysaccharide has α-1,6 glycosidic bonds that make it highly branched?",
+   "choices": [
+    "cellulose",
+    "amylose",
+    "glycogen",
+    "chitin"
+   ],
+   "correct": 2,
+   "explanation": "Glycogen is highly branched, giving many ends for rapid hydrolysis to glucose in animals."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a3",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which reagent gives a positive result with a non-reducing sugar only after heating with dilute acid and neutralising?",
+   "choices": [
+    "biuret reagent",
+    "Benedict's reagent",
+    "iodine in potassium iodide",
+    "ethanol"
+   ],
+   "correct": 1,
+   "explanation": "Acid hydrolyses sucrose into reducing sugars, which then give a red precipitate with Benedict's reagent."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a4",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "A triglyceride is formed from glycerol and three fatty acids. Which bonds are formed?",
+   "choices": [
+    "glycosidic bonds",
+    "hydrogen bonds only",
+    "peptide bonds",
+    "ester bonds"
+   ],
+   "correct": 3,
+   "explanation": "Three condensation reactions form three ester bonds, releasing three molecules of water."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a5",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which level of protein structure is held together by hydrogen bonds between the C=O and N–H groups of the backbone, forming α-helices and β-pleated sheets?",
+   "choices": [
+    "primary structure",
+    "tertiary structure",
+    "secondary structure",
+    "quaternary structure"
+   ],
+   "correct": 2,
+   "explanation": "Tertiary structure involves R-group interactions: ionic, disulfide and hydrogen bonds."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a6",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "A non-competitive inhibitor reduces the rate of an enzyme-controlled reaction. How does it act?",
+   "choices": [
+    "it breaks the peptide bonds of the enzyme",
+    "it binds away from the active site and changes the shape of the active site",
+    "it has a similar shape to the substrate and binds to the active site",
+    "it increases the activation energy by heating the enzyme"
+   ],
+   "correct": 1,
+   "explanation": "Increasing substrate concentration does not overcome non-competitive inhibition."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a7",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which base is found in RNA but not in DNA?",
+   "choices": [
+    "guanine",
+    "uracil",
+    "adenine",
+    "thymine"
+   ],
+   "correct": 1,
+   "explanation": "In RNA, uracil pairs with adenine in place of thymine."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a8",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Why is DNA replication described as semi-conservative?",
+   "choices": [
+    "the new molecules contain no original DNA",
+    "both original strands stay together",
+    "only half the genes are copied",
+    "each new DNA molecule contains one original strand and one new strand"
+   ],
+   "correct": 3,
+   "explanation": "Meselson and Stahl's nitrogen-isotope experiment provided evidence for this."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a9",
+   "type": "single",
+   "chapter": "molecules",
+   "prompt": "Which property of water makes it a good coolant through evaporation of sweat?",
+   "choices": [
+    "its low density as ice",
+    "its ability to act as a metabolite",
+    "its low viscosity",
+    "its large latent heat of vaporisation"
+   ],
+   "correct": 3,
+   "explanation": "A lot of energy is needed to break the hydrogen bonds, so evaporation transfers much heat away."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a10",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which organelle is the site of aerobic respiration?",
+   "choices": [
+    "mitochondrion",
+    "lysosome",
+    "Golgi apparatus",
+    "ribosome"
+   ],
+   "correct": 0,
+   "explanation": "The link reaction, Krebs cycle and oxidative phosphorylation take place in mitochondria."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a11",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which structure is found in prokaryotic cells but not in eukaryotic cells?",
+   "choices": [
+    "80S ribosomes",
+    "a nucleus",
+    "a plasmid",
+    "mitochondria"
+   ],
+   "correct": 2,
+   "explanation": "Prokaryotes also have 70S ribosomes, a murein cell wall and circular DNA not associated with histones."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a12",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Why does a transmission electron microscope have a higher resolution than a light microscope?",
+   "choices": [
+    "specimens can be alive",
+    "electrons are larger than photons",
+    "electrons have a much shorter wavelength than light",
+    "it uses coloured stains"
+   ],
+   "correct": 2,
+   "explanation": "Shorter wavelength means points closer together can be distinguished."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a13",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "During which stage of mitosis do sister chromatids separate and move to opposite poles?",
+   "choices": [
+    "prophase",
+    "metaphase",
+    "telophase",
+    "anaphase"
+   ],
+   "correct": 3,
+   "explanation": "Spindle fibres shorten and the centromeres divide."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a14",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which process moves molecules against their concentration gradient using ATP?",
+   "choices": [
+    "simple diffusion",
+    "active transport",
+    "facilitated diffusion",
+    "osmosis"
+   ],
+   "correct": 1,
+   "explanation": "Carrier proteins change shape when ATP is hydrolysed."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a15",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which cells produce antibodies?",
+   "choices": [
+    "red blood cells",
+    "T helper cells",
+    "plasma cells derived from B lymphocytes",
+    "phagocytes"
+   ],
+   "correct": 2,
+   "explanation": "Plasma cells secrete antibodies specific to one antigen."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a16",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Why does HIV cause AIDS?",
+   "choices": [
+    "it destroys red blood cells",
+    "it infects B cells only",
+    "it destroys T helper cells, weakening the immune response",
+    "it produces toxins that kill neurones"
+   ],
+   "correct": 2,
+   "explanation": "With few T helper cells, B cells are not stimulated and opportunistic infections develop."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a17",
+   "type": "single",
+   "chapter": "cells",
+   "prompt": "Which describes passive immunity?",
+   "choices": [
+    "memory cells are produced after vaccination",
+    "the body makes antibodies after infection",
+    "phagocytes engulf pathogens",
+    "antibodies are received from another source, so no memory cells form"
+   ],
+   "correct": 3,
+   "explanation": "For example, antibodies cross the placenta or are given by injection; protection is short-lived."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a18",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "Why do large organisms need specialised exchange surfaces?",
+   "choices": [
+    "their cells do not need oxygen",
+    "they have a small surface area to volume ratio",
+    "diffusion is faster over long distances",
+    "they have a large surface area to volume ratio"
+   ],
+   "correct": 1,
+   "explanation": "Diffusion across the body surface would be too slow to supply all their cells."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a19",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "Countercurrent flow in fish gills means that:",
+   "choices": [
+    "blood and water flow in opposite directions, keeping a concentration gradient along the whole lamella",
+    "blood and water flow in the same direction",
+    "oxygen moves from blood into water",
+    "water flows only when the fish swims"
+   ],
+   "correct": 0,
+   "explanation": "Equilibrium is never reached, so more oxygen diffuses into the blood."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a20",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "What is the role of bile salts in lipid digestion?",
+   "choices": [
+    "emulsifying lipids into small droplets, increasing the surface area for lipase",
+    "digesting proteins",
+    "hydrolysing ester bonds",
+    "absorbing fatty acids into the blood"
+   ],
+   "correct": 0,
+   "explanation": "Micelles then carry monoglycerides and fatty acids to the epithelium."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a21",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "Which change shifts the oxyhaemoglobin dissociation curve to the right?",
+   "choices": [
+    "a lower temperature",
+    "a lower concentration of carbon dioxide",
+    "a higher concentration of carbon dioxide",
+    "a higher pH"
+   ],
+   "correct": 2,
+   "explanation": "The Bohr effect: haemoglobin releases oxygen more readily in respiring tissues."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a22",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "Which theory explains the movement of water up the xylem?",
+   "choices": [
+    "root pressure only",
+    "mass flow from source to sink",
+    "cohesion–tension",
+    "active transport of water"
+   ],
+   "correct": 2,
+   "explanation": "Transpiration pulls a continuous column of water held together by hydrogen bonds."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a23",
+   "type": "single",
+   "chapter": "exchange",
+   "prompt": "Which vessel carries blood from the lungs to the heart?",
+   "choices": [
+    "the vena cava",
+    "the aorta",
+    "the pulmonary vein",
+    "the pulmonary artery"
+   ],
+   "correct": 2,
+   "explanation": "It carries oxygenated blood to the left atrium."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a24",
+   "type": "single",
+   "chapter": "genetic",
+   "prompt": "What is meant by the genetic code being degenerate?",
+   "choices": [
+    "the code is different in different species",
+    "most amino acids are coded for by more than one triplet",
+    "codons overlap",
+    "each base is read in more than one codon"
+   ],
+   "correct": 1,
+   "explanation": "So some substitution mutations do not change the amino acid."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a25",
+   "type": "single",
+   "chapter": "genetic",
+   "prompt": "Where does transcription take place in a eukaryotic cell?",
+   "choices": [
+    "at the ribosomes",
+    "in the cytoplasm",
+    "in the nucleus",
+    "in the Golgi apparatus"
+   ],
+   "correct": 2,
+   "explanation": "Pre-mRNA is spliced to remove introns before leaving the nucleus."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a26",
+   "type": "single",
+   "chapter": "genetic",
+   "prompt": "How does crossing over increase genetic variation?",
+   "choices": [
+    "mutations are repaired",
+    "the chromosome number doubles",
+    "homologous chromosomes exchange sections of chromatids, producing new combinations of alleles",
+    "sister chromatids separate in meiosis II"
+   ],
+   "correct": 2,
+   "explanation": "Crossing over happens in prophase I of meiosis, together with independent segregation."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a27",
+   "type": "single",
+   "chapter": "genetic",
+   "prompt": "What is a species?",
+   "choices": [
+    "organisms with the same phenotype",
+    "organisms living in the same habitat",
+    "a group of similar organisms that can interbreed to produce fertile offspring",
+    "all organisms in one genus"
+   ],
+   "correct": 2,
+   "explanation": "Species are named using the binomial system: genus and species."
+  },
+  {
+   "part": "B1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-a28",
+   "type": "single",
+   "chapter": "genetic",
+   "prompt": "Which mutation is most likely to change many amino acids in a polypeptide?",
+   "choices": [
+    "a deletion of one base",
+    "a deletion of three bases",
+    "a silent mutation",
+    "a substitution of one base"
+   ],
+   "correct": 0,
+   "explanation": "A deletion of one base causes a frame shift, changing every codon after it."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn1",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "A cell 50 µm long appears 25 mm long in a photograph. Calculate the magnification.",
+   "answer": 500,
+   "explanation": "25 mm = 25,000 µm; magnification = image ÷ actual = 25,000 ÷ 50 = ×500."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn2",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "A mitochondrion is 36 mm long in an electron micrograph at a magnification of ×12,000. Find its actual length in µm.",
+   "answer": 3,
+   "explanation": "36 mm = 36,000 µm; actual = 36,000 ÷ 12,000 = 3 µm."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn3",
+   "type": "numeric",
+   "chapter": "molecules",
+   "prompt": "In a sample of double-stranded DNA, 22% of the bases are adenine. What percentage are cytosine?",
+   "answer": 28,
+   "explanation": "A = T = 22%, so G + C = 56% and C = 28%."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn4",
+   "type": "numeric",
+   "chapter": "molecules",
+   "prompt": "In chromatography, a pigment moved 3.6 cm and the solvent front moved 8.0 cm. Calculate the Rf value.",
+   "answer": 0.45,
+   "explanation": "Rf = distance moved by spot ÷ distance moved by solvent = 3.6 ÷ 8.0 = 0.45.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn5",
+   "type": "numeric",
+   "chapter": "exchange",
+   "prompt": "Calculate the surface area to volume ratio of a cube with sides of 2 cm. Give the first number of the ratio n : 1.",
+   "answer": 3,
+   "explanation": "Surface area = 6 × 4 = 24 cm²; volume = 8 cm³; ratio = 3 : 1."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn6",
+   "type": "numeric",
+   "chapter": "exchange",
+   "prompt": "A person's stroke volume is 70 cm³ and heart rate 72 beats per minute. Calculate the cardiac output in dm³ per minute.",
+   "answer": 5.04,
+   "explanation": "Cardiac output = stroke volume × heart rate = 5040 cm³ per minute = 5.04 dm³ per minute.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "B1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn7",
+   "type": "numeric",
+   "chapter": "cells",
+   "prompt": "In a root tip squash, 18 of 240 cells were in mitosis. Calculate the mitotic index as a percentage.",
+   "answer": 7.5,
+   "explanation": "18 ÷ 240 = 0.075 = 7.5%."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn8",
+   "type": "numeric",
+   "chapter": "genetic",
+   "prompt": "A sample contains 10 individuals of species A, 6 of species B and 4 of species C. Calculate Simpson's index of diversity, d = 1 − Σn(n − 1) ÷ N(N − 1), to 3 significant figures.",
+   "answer": 0.653,
+   "explanation": "Σn(n − 1) = 90 + 30 + 12 = 132; N(N − 1) = 20 × 19 = 380; d = 1 − 132 ÷ 380 = 0.653.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "B1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn9",
+   "type": "numeric",
+   "chapter": "genetic",
+   "prompt": "A cell has a diploid number of 8. How many different combinations of chromosomes can its gametes have through independent segregation alone?",
+   "answer": 16,
+   "explanation": "2ⁿ, where n is the haploid number 4: 2⁴ = 16."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn10",
+   "type": "numeric",
+   "chapter": "molecules",
+   "prompt": "An enzyme produces 24 cm³ of oxygen in the first 40 seconds. Calculate the initial rate in cm³ per second.",
+   "answer": 0.6,
+   "explanation": "Rate = 24 ÷ 40 = 0.6 cm³ per second.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn11",
+   "type": "numeric",
+   "chapter": "exchange",
+   "prompt": "A person has a tidal volume of 0.5 dm³ and breathes 15 times per minute. Calculate the pulmonary ventilation rate in dm³ per minute.",
+   "answer": 7.5,
+   "explanation": "Pulmonary ventilation = tidal volume × breathing rate = 7.5 dm³ per minute."
+  },
+  {
+   "part": "B1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-bn12",
+   "type": "numeric",
+   "chapter": "genetic",
+   "prompt": "A polypeptide has 150 amino acids. What is the minimum number of bases in the mRNA coding for it, excluding the stop codon?",
+   "answer": 450,
+   "explanation": "Each amino acid is coded for by a triplet of three bases: 150 × 3 = 450."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a31",
+   "type": "open",
+   "chapter": "molecules",
+   "prompt": "Explain how the structure of cellulose is related to its function in plant cell walls.",
+   "barem": [
+    {
+     "text": "β-glucose molecules join, with alternate molecules rotated, to form long straight chains",
+     "points": 1
+    },
+    {
+     "text": "Many hydrogen bonds form between parallel chains, making microfibrils",
+     "points": 1
+    },
+    {
+     "text": "This gives strength and rigidity, so the cell wall resists bursting when turgid",
+     "points": 1
+    }
+   ],
+   "explanation": "Compare with starch, which is coiled and compact for storage."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a32",
+   "type": "open",
+   "chapter": "molecules",
+   "prompt": "Explain how a competitive inhibitor reduces the rate of an enzyme-controlled reaction, and why adding more substrate reduces its effect.",
+   "barem": [
+    {
+     "text": "The inhibitor has a similar shape to the substrate and binds to the active site",
+     "points": 1
+    },
+    {
+     "text": "Fewer enzyme–substrate complexes form",
+     "points": 1
+    },
+    {
+     "text": "At high substrate concentration, substrate molecules out-compete the inhibitor for active sites",
+     "points": 1
+    }
+   ],
+   "explanation": "Vmax can still be reached with competitive inhibition."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a33",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe how a phagocyte destroys a pathogen.",
+   "barem": [
+    {
+     "text": "The phagocyte recognises and binds to foreign antigens and engulfs the pathogen into a phagosome",
+     "points": 1
+    },
+    {
+     "text": "Lysosomes fuse with the phagosome",
+     "points": 1
+    },
+    {
+     "text": "Lysozymes hydrolyse the pathogen; antigens are then presented on the cell surface",
+     "points": 1
+    }
+   ],
+   "explanation": "Antigen presentation activates T helper cells."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a34",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Explain how the fluid mosaic model describes the cell-surface membrane.",
+   "barem": [
+    {
+     "text": "A phospholipid bilayer with hydrophilic heads facing outwards and hydrophobic tails inwards",
+     "points": 1
+    },
+    {
+     "text": "Proteins (channel and carrier) are scattered through it like a mosaic",
+     "points": 1
+    },
+    {
+     "text": "Molecules can move sideways, so it is fluid; cholesterol and glycoproteins are also present",
+     "points": 1
+    }
+   ],
+   "explanation": "Cholesterol restricts movement and reduces permeability."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a35",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Explain how the alveoli are adapted for efficient gas exchange.",
+   "barem": [
+    {
+     "text": "A very large surface area from millions of alveoli",
+     "points": 1
+    },
+    {
+     "text": "A thin exchange surface (one cell thick epithelium and capillary walls), giving a short diffusion pathway",
+     "points": 1
+    },
+    {
+     "text": "Ventilation and blood flow maintain a steep concentration gradient",
+     "points": 1
+    }
+   ],
+   "explanation": "Fick's law: rate is proportional to surface area × concentration difference ÷ thickness."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a36",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Explain how tissue fluid is formed at the arteriole end of a capillary and returned at the venule end.",
+   "barem": [
+    {
+     "text": "High hydrostatic pressure at the arteriole end forces water and small molecules out",
+     "points": 1
+    },
+    {
+     "text": "Water potential is lower in the capillary at the venule end because plasma proteins remain",
+     "points": 1
+    },
+    {
+     "text": "Water returns by osmosis; excess tissue fluid drains into the lymph",
+     "points": 1
+    }
+   ],
+   "explanation": "Large proteins and cells stay in the blood."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a37",
+   "type": "open",
+   "chapter": "genetic",
+   "prompt": "Explain why a substitution mutation may not change the structure of a protein.",
+   "barem": [
+    {
+     "text": "The genetic code is degenerate",
+     "points": 1
+    },
+    {
+     "text": "The new triplet may code for the same amino acid",
+     "points": 1
+    },
+    {
+     "text": "Or the mutation may be in an intron (non-coding DNA), which is removed",
+     "points": 1
+    }
+   ],
+   "explanation": "A change in an amino acid away from the active site may also have little effect."
+  },
+  {
+   "part": "B1O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-a38",
+   "type": "open",
+   "chapter": "genetic",
+   "prompt": "Describe how meiosis produces genetically different gametes.",
+   "barem": [
+    {
+     "text": "Crossing over between homologous chromosomes in prophase I",
+     "points": 1
+    },
+    {
+     "text": "Independent segregation of homologous chromosomes in metaphase I and anaphase I",
+     "points": 1
+    },
+    {
+     "text": "Producing four haploid cells with new combinations of alleles",
+     "points": 1
+    }
+   ],
+   "explanation": "Random fertilisation adds further variation."
+  },
+  {
+   "part": "B1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-a41",
+   "type": "open",
+   "chapter": "molecules",
+   "prompt": "Describe how you would test a food sample for the presence of protein and lipid.",
+   "barem": [
+    {
+     "text": "Protein: add biuret reagent",
+     "points": 1
+    },
+    {
+     "text": "A purple colour shows protein is present (blue if absent)",
+     "points": 1
+    },
+    {
+     "text": "Lipid: shake with ethanol, then add water",
+     "points": 1
+    },
+    {
+     "text": "A milky white emulsion shows lipid is present",
+     "points": 1
+    }
+   ],
+   "explanation": "These are qualitative tests."
+  },
+  {
+   "part": "B1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-a42",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe how a vaccine leads to long-term immunity.",
+   "barem": [
+    {
+     "text": "The vaccine contains antigens from a dead or weakened pathogen",
+     "points": 1
+    },
+    {
+     "text": "T helper cells activate B cells specific to the antigen (clonal selection)",
+     "points": 1
+    },
+    {
+     "text": "B cells divide into plasma cells that secrete antibodies",
+     "points": 1
+    },
+    {
+     "text": "Memory cells remain, giving a faster, stronger secondary response",
+     "points": 1
+    }
+   ],
+   "explanation": "Herd immunity protects people who cannot be vaccinated."
+  },
+  {
+   "part": "B1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-a43",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Describe the role of the heart valves during the cardiac cycle.",
+   "barem": [
+    {
+     "text": "Atrioventricular valves open when atrial pressure is higher than ventricular pressure, letting blood into the ventricles",
+     "points": 1
+    },
+    {
+     "text": "They close when ventricles contract, preventing backflow into the atria",
+     "points": 1
+    },
+    {
+     "text": "Semilunar valves open when ventricular pressure exceeds pressure in the arteries",
+     "points": 1
+    },
+    {
+     "text": "They close as ventricles relax, preventing backflow from the arteries",
+     "points": 1
+    }
+   ],
+   "explanation": "Valves open and close because of pressure differences."
+  },
+  {
+   "part": "B1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-a44",
+   "type": "open",
+   "chapter": "genetic",
+   "prompt": "Describe how a polypeptide is produced during translation.",
+   "barem": [
+    {
+     "text": "mRNA attaches to a ribosome",
+     "points": 1
+    },
+    {
+     "text": "tRNA molecules with complementary anticodons bring specific amino acids to the codons",
+     "points": 1
+    },
+    {
+     "text": "Peptide bonds form between adjacent amino acids, using ATP",
+     "points": 1
+    },
+    {
+     "text": "The ribosome moves along until a stop codon is reached",
+     "points": 1
+    }
+   ],
+   "explanation": "Several ribosomes may translate one mRNA at once."
+  },
+  {
+   "part": "B1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-a45",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Explain how the structure of xylem vessels is related to their function.",
+   "barem": [
+    {
+     "text": "Long continuous tubes with no end walls, allowing a continuous column of water",
+     "points": 1
+    },
+    {
+     "text": "Dead cells with no cytoplasm, so there is no obstruction to flow",
+     "points": 1
+    },
+    {
+     "text": "Walls thickened with lignin, preventing collapse under tension",
+     "points": 1
+    },
+    {
+     "text": "Pits allow water to move sideways between vessels",
+     "points": 1
+    }
+   ],
+   "explanation": "Phloem, by contrast, is made of living sieve tube elements."
+  },
+  {
+   "part": "B1O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-a51",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "Describe how a sample of chloroplasts can be isolated from leaf tissue by cell fractionation and ultracentrifugation.",
+   "barem": [
+    {
+     "text": "Homogenise leaves in a cold, isotonic, buffered solution",
+     "points": 1
+    },
+    {
+     "text": "Cold reduces enzyme activity; isotonic prevents organelles bursting or shrinking; buffer keeps the pH constant",
+     "points": 1
+    },
+    {
+     "text": "Filter to remove debris",
+     "points": 1
+    },
+    {
+     "text": "Centrifuge at low speed to remove nuclei, then at higher speed",
+     "points": 1
+    },
+    {
+     "text": "The chloroplasts form the pellet at the appropriate speed",
+     "points": 1
+    }
+   ],
+   "explanation": "Heavier organelles form pellets at lower speeds."
+  },
+  {
+   "part": "B1O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-a52",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Explain how insects are adapted for gas exchange while limiting water loss.",
+   "barem": [
+    {
+     "text": "Air enters through spiracles into tracheae and tracheoles",
+     "points": 1
+    },
+    {
+     "text": "Tracheoles reach directly into tissues, giving a short diffusion pathway",
+     "points": 1
+    },
+    {
+     "text": "Rhythmic abdominal pumping ventilates the system; fluid at the ends of tracheoles is drawn into muscles during activity",
+     "points": 1
+    },
+    {
+     "text": "Spiracles can close to reduce water loss",
+     "points": 1
+    },
+    {
+     "text": "A waterproof waxy exoskeleton and small surface area to volume ratio reduce evaporation",
+     "points": 1
+    }
+   ],
+   "explanation": "Gas exchange and water conservation conflict."
+  },
+  {
+   "part": "B1O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-a53",
+   "type": "open",
+   "chapter": "genetic",
+   "prompt": "Explain how antibiotic resistance spreads in a population of bacteria.",
+   "barem": [
+    {
+     "text": "A random mutation produces an allele for resistance",
+     "points": 1
+    },
+    {
+     "text": "When the antibiotic is used, non-resistant bacteria are killed",
+     "points": 1
+    },
+    {
+     "text": "Resistant bacteria survive and reproduce (selection pressure)",
+     "points": 1
+    },
+    {
+     "text": "They pass on the allele, which increases in frequency",
+     "points": 1
+    },
+    {
+     "text": "Plasmids can transfer the allele to other bacteria by conjugation",
+     "points": 1
+    }
+   ],
+   "explanation": "This is an example of directional selection."
+  },
+  {
+   "part": "B1O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-a54",
+   "type": "open",
+   "chapter": "molecules",
+   "prompt": "Explain how the structure of ATP is related to its role as the immediate energy source in cells.",
+   "barem": [
+    {
+     "text": "ATP is a nucleotide: adenine, ribose and three phosphate groups",
+     "points": 1
+    },
+    {
+     "text": "Hydrolysis by ATP hydrolase releases a small, manageable amount of energy",
+     "points": 1
+    },
+    {
+     "text": "It is hydrolysed in a single step, so energy is released quickly",
+     "points": 1
+    },
+    {
+     "text": "It can phosphorylate other molecules, making them more reactive",
+     "points": 1
+    },
+    {
+     "text": "It is rapidly re-formed from ADP and Pi by ATP synthase",
+     "points": 1
+    }
+   ],
+   "explanation": "ATP is not a long-term store."
+  },
+  {
+   "part": "B1E",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-a91",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "(a) Describe how haemoglobin's structure lets it transport oxygen. (b) Explain why the oxyhaemoglobin dissociation curve is S-shaped. (c) Explain how the curve of a llama living at high altitude differs from a human's, and why.",
+   "barem": [
+    {
+     "text": "(a) Quaternary structure: four polypeptides, each with a haem group containing iron",
+     "points": 2
+    },
+    {
+     "text": "(a) Each molecule binds up to four oxygen molecules, loading in the lungs where partial pressure is high",
+     "points": 2
+    },
+    {
+     "text": "(b) The first oxygen binds with difficulty, then changes the shape of haemoglobin (cooperative binding)",
+     "points": 2
+    },
+    {
+     "text": "(b) So the second and third bind more easily; the last binds with difficulty because sites are almost full",
+     "points": 2
+    },
+    {
+     "text": "(c) The llama's curve is to the left: higher affinity for oxygen",
+     "points": 3
+    },
+    {
+     "text": "(c) So haemoglobin loads enough oxygen where partial pressure in the air is low",
+     "points": 2
+    },
+    {
+     "text": "Clear, logically ordered extended answer using correct terminology",
+     "points": 2
+    }
+   ],
+   "explanation": "Extended response: the quality of reasoning is credited."
+  },
+  {
+   "part": "B1E",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-a92",
+   "type": "open",
+   "chapter": "cells",
+   "prompt": "(a) Describe the structure of an antibody. (b) Explain how antibodies lead to the destruction of pathogens. (c) Explain how monoclonal antibodies are used in an ELISA test to detect a disease.",
+   "barem": [
+    {
+     "text": "(a) Four polypeptide chains: two heavy and two light, joined by disulfide bridges",
+     "points": 2
+    },
+    {
+     "text": "(a) The variable region has a specific shape complementary to one antigen; the constant region is the same",
+     "points": 2
+    },
+    {
+     "text": "(b) Antibodies bind to antigens, forming antigen–antibody complexes",
+     "points": 2
+    },
+    {
+     "text": "(b) Agglutination clumps pathogens together, making phagocytosis easier",
+     "points": 2
+    },
+    {
+     "text": "(c) Antigen from the sample is bound to a well; a specific antibody linked to an enzyme is added",
+     "points": 3
+    },
+    {
+     "text": "(c) Washing removes unbound antibody; a substrate is added and a colour change shows a positive result",
+     "points": 2
+    },
+    {
+     "text": "Clear, logically ordered extended answer using correct terminology",
+     "points": 2
+    }
+   ],
+   "explanation": "Washing is essential to avoid false positives."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c1",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Where do the light-dependent reactions of photosynthesis take place?",
+   "choices": [
+    "in the mitochondrial matrix",
+    "in the cytoplasm",
+    "in the stroma",
+    "on the thylakoid membranes"
+   ],
+   "correct": 3,
+   "explanation": "The light-independent reactions (Calvin cycle) take place in the stroma."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c2",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Which products of the light-dependent reaction are used in the Calvin cycle?",
+   "choices": [
+    "ADP and NADP",
+    "glucose and carbon dioxide",
+    "ATP and reduced NADP",
+    "oxygen and water"
+   ],
+   "correct": 2,
+   "explanation": "They reduce glycerate 3-phosphate to triose phosphate."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c3",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Which enzyme fixes carbon dioxide in the Calvin cycle?",
+   "choices": [
+    "pyruvate dehydrogenase",
+    "rubisco",
+    "DNA polymerase",
+    "ATP synthase"
+   ],
+   "correct": 1,
+   "explanation": "Rubisco combines CO₂ with ribulose bisphosphate to form two molecules of GP."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c4",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Where does glycolysis take place?",
+   "choices": [
+    "in the cytoplasm",
+    "in the mitochondrial matrix",
+    "on the inner mitochondrial membrane",
+    "in the stroma"
+   ],
+   "correct": 0,
+   "explanation": "Glucose is converted to two pyruvate, with a net gain of 2 ATP."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c5",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "What is the final electron acceptor in oxidative phosphorylation?",
+   "choices": [
+    "carbon dioxide",
+    "NAD",
+    "pyruvate",
+    "oxygen"
+   ],
+   "correct": 3,
+   "explanation": "Oxygen combines with electrons and protons to form water."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c6",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "In anaerobic respiration in mammals, pyruvate is converted to lactate. Why is this important?",
+   "choices": [
+    "it regenerates NAD so glycolysis can continue",
+    "it produces large amounts of ATP",
+    "it releases carbon dioxide",
+    "it produces oxygen"
+   ],
+   "correct": 0,
+   "explanation": "Only 2 ATP per glucose are produced, from glycolysis."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c7",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "Which describes net primary production?",
+   "choices": [
+    "the total energy fixed by photosynthesis",
+    "the energy in faeces",
+    "the energy lost as heat",
+    "the chemical energy stored in plant biomass after respiratory losses"
+   ],
+   "correct": 3,
+   "explanation": "NPP = GPP − R, where R is respiratory loss."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c8",
+   "type": "single",
+   "chapter": "energy",
+   "prompt": "How do nitrifying bacteria contribute to the nitrogen cycle?",
+   "choices": [
+    "they decompose proteins into amino acids",
+    "they convert nitrates to nitrogen gas",
+    "they oxidise ammonium ions to nitrites and then nitrates",
+    "they fix nitrogen gas into ammonia"
+   ],
+   "correct": 2,
+   "explanation": "Denitrifying bacteria convert nitrates to nitrogen gas in anaerobic conditions."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c9",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "What is the resting potential of a neurone, approximately?",
+   "choices": [
+    "0 mV",
+    "−70 mV",
+    "−10 mV",
+    "+40 mV"
+   ],
+   "correct": 1,
+   "explanation": "It is maintained by the sodium–potassium pump and potassium leaking out."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c10",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "What happens during depolarisation of an axon membrane?",
+   "choices": [
+    "potassium ions diffuse out",
+    "voltage-gated sodium ion channels open and sodium ions diffuse in",
+    "the sodium–potassium pump stops",
+    "chloride ions diffuse in"
+   ],
+   "correct": 1,
+   "explanation": "The inside becomes positive, reaching about +40 mV."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c11",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Why does myelination increase the speed of nerve impulses?",
+   "choices": [
+    "it increases the diameter of the axon",
+    "impulses jump between nodes of Ranvier (saltatory conduction)",
+    "myelin conducts electricity",
+    "it makes more synapses"
+   ],
+   "correct": 1,
+   "explanation": "Depolarisation can only happen at the nodes."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c12",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Why is transmission at a cholinergic synapse unidirectional?",
+   "choices": [
+    "impulses travel only towards the brain",
+    "acetylcholine is never broken down",
+    "the synaptic cleft is too wide",
+    "only the presynaptic neurone releases acetylcholine, and only the postsynaptic membrane has receptors"
+   ],
+   "correct": 3,
+   "explanation": "Acetylcholinesterase hydrolyses acetylcholine in the cleft."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c13",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "During muscle contraction, which ion binds to troponin?",
+   "choices": [
+    "calcium ions",
+    "chloride ions",
+    "potassium ions",
+    "sodium ions"
+   ],
+   "correct": 0,
+   "explanation": "Tropomyosin then moves, exposing binding sites on actin for myosin heads."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c14",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Which hormone lowers blood glucose concentration?",
+   "choices": [
+    "glucagon",
+    "adrenaline",
+    "insulin",
+    "ADH"
+   ],
+   "correct": 2,
+   "explanation": "Insulin increases glucose uptake by cells and its conversion to glycogen."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c15",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Where is ADH produced and where does it act?",
+   "choices": [
+    "produced in the kidney; acts on the liver",
+    "produced in the hypothalamus; acts on the distal convoluted tubule and collecting duct",
+    "produced in the pancreas; acts on muscle",
+    "produced in the adrenal glands; acts on the heart"
+   ],
+   "correct": 1,
+   "explanation": "ADH is released from the posterior pituitary and increases water reabsorption."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c16",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Which part of the nephron carries out selective reabsorption of glucose?",
+   "choices": [
+    "the glomerulus",
+    "the loop of Henle",
+    "the proximal convoluted tubule",
+    "the collecting duct"
+   ],
+   "correct": 2,
+   "explanation": "Co-transport with sodium ions reabsorbs all the glucose."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c17",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "What is the plant response in which shoots grow towards light?",
+   "choices": [
+    "positive phototropism",
+    "geotropism of roots",
+    "negative gravitropism",
+    "positive gravitropism"
+   ],
+   "correct": 0,
+   "explanation": "IAA moves to the shaded side and causes cell elongation there."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c18",
+   "type": "single",
+   "chapter": "responses",
+   "prompt": "Which node initiates the heartbeat?",
+   "choices": [
+    "the Purkyne fibres",
+    "the bundle of His",
+    "the sinoatrial node",
+    "the atrioventricular node"
+   ],
+   "correct": 2,
+   "explanation": "The SAN is the pacemaker."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c19",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "An allele is only expressed in the phenotype when two copies are present. What is it called?",
+   "choices": [
+    "recessive",
+    "dominant",
+    "codominant",
+    "sex-linked"
+   ],
+   "correct": 0,
+   "explanation": "Codominant alleles are both expressed in heterozygotes."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c20",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "Why are sex-linked recessive conditions more common in males?",
+   "choices": [
+    "males have two X chromosomes",
+    "females cannot inherit them",
+    "males have only one X chromosome, so one recessive allele is expressed",
+    "the Y chromosome carries more genes"
+   ],
+   "correct": 2,
+   "explanation": "Females need two copies of the recessive allele."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c21",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "Which is a condition for the Hardy–Weinberg principle to apply?",
+   "choices": [
+    "migration into the population",
+    "strong natural selection",
+    "a small population",
+    "no mutations and random mating"
+   ],
+   "correct": 3,
+   "explanation": "Also no migration, a large population and no selection."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c22",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "Which type of selection favours individuals with phenotypes close to the mean?",
+   "choices": [
+    "directional selection",
+    "disruptive selection",
+    "artificial selection",
+    "stabilising selection"
+   ],
+   "correct": 3,
+   "explanation": "Human birth weight is a classic example."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c23",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "Which describes allopatric speciation?",
+   "choices": [
+    "a mutation produces a new species in one generation",
+    "new species form in the same area",
+    "individuals interbreed freely",
+    "a population is geographically separated and becomes reproductively isolated"
+   ],
+   "correct": 3,
+   "explanation": "Sympatric speciation happens without geographical isolation."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c24",
+   "type": "single",
+   "chapter": "populations",
+   "prompt": "Which is an example of succession?",
+   "choices": [
+    "a predator hunts its prey",
+    "a population of rabbits grows",
+    "a fish migrates upstream",
+    "bare rock is colonised by lichens, then mosses, grasses and shrubs"
+   ],
+   "correct": 3,
+   "explanation": "Each stage changes the abiotic conditions, making them suitable for the next."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c25",
+   "type": "single",
+   "chapter": "expression",
+   "prompt": "What are totipotent cells?",
+   "choices": [
+    "cells that can divide and differentiate into any type of cell",
+    "fully specialised cells",
+    "cells that can only become blood cells",
+    "cells that cannot divide"
+   ],
+   "correct": 0,
+   "explanation": "Totipotent cells occur only for a limited time in early mammalian embryos."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c26",
+   "type": "single",
+   "chapter": "expression",
+   "prompt": "How does oestrogen stimulate transcription of a target gene?",
+   "choices": [
+    "it digests mRNA",
+    "it inhibits RNA polymerase",
+    "it diffuses into the cell and binds to a receptor on a transcription factor, letting it bind to DNA",
+    "it binds to a receptor on the cell-surface membrane only"
+   ],
+   "correct": 2,
+   "explanation": "Oestrogen is lipid-soluble, so it crosses the membrane."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c27",
+   "type": "single",
+   "chapter": "expression",
+   "prompt": "What does siRNA do?",
+   "choices": [
+    "it codes for a protein",
+    "it increases transcription",
+    "it adds methyl groups to DNA",
+    "it binds to complementary mRNA, which is then cut, preventing translation"
+   ],
+   "correct": 3,
+   "explanation": "This is RNA interference."
+  },
+  {
+   "part": "B2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-c28",
+   "type": "single",
+   "chapter": "expression",
+   "prompt": "Which enzyme makes DNA from an mRNA template?",
+   "choices": [
+    "restriction endonuclease",
+    "DNA ligase",
+    "RNA polymerase",
+    "reverse transcriptase"
+   ],
+   "correct": 3,
+   "explanation": "It produces cDNA, which has no introns."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn1",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "In a population, 16% of individuals show a recessive phenotype. Use the Hardy–Weinberg equation to find the proportion of heterozygotes.",
+   "answer": 0.48,
+   "explanation": "q² = 0.16, so q = 0.4 and p = 0.6; 2pq = 2 × 0.6 × 0.4 = 0.48.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "B2N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn2",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "A recessive condition affects 1 in 2500 people. Find the percentage of the population who are carriers, to 3 significant figures.",
+   "answer": 3.92,
+   "explanation": "q² = 1/2500, q = 0.02, p = 0.98; 2pq = 0.0392 = 3.92%.",
+   "tolerance": 0.003
+  },
+  {
+   "part": "B2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn3",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "Gross primary production is 20,000 kJ/m²/year and respiratory losses are 12,500 kJ/m²/year. Calculate the net primary production in kJ/m²/year.",
+   "answer": 7500,
+   "explanation": "NPP = GPP − R = 20,000 − 12,500 = 7500 kJ/m²/year.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "B2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn4",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "Primary consumers receive 15,000 kJ/m²/year and secondary consumers receive 1500 kJ/m²/year. Calculate the percentage efficiency of energy transfer.",
+   "answer": 10,
+   "explanation": "1500 ÷ 15,000 × 100 = 10%."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn5",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "40 snails were marked and released. Later, 50 snails were caught, of which 8 were marked. Estimate the population size.",
+   "answer": 250,
+   "explanation": "Lincoln index: (40 × 50) ÷ 8 = 250."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn6",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "A cross gave 84 tall and 36 short plants; a 3 : 1 ratio was expected. Calculate the chi-squared value, χ² = Σ(O − E)² ÷ E.",
+   "answer": 1.6,
+   "explanation": "Expected: 90 and 30. χ² = 36 ÷ 90 + 36 ÷ 30 = 0.4 + 1.2 = 1.6."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn7",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "Two double heterozygotes (AaBb × AaBb) produce 160 offspring. How many are expected to show both recessive characteristics?",
+   "answer": 10,
+   "explanation": "The expected ratio is 9 : 3 : 3 : 1, so 1/16 of 160 = 10."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn8",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "An organism produces 5.6 cm³ of carbon dioxide while using 8.0 cm³ of oxygen. Calculate the respiratory quotient.",
+   "answer": 0.7,
+   "explanation": "RQ = CO₂ produced ÷ O₂ used = 0.7, which suggests lipids are being respired.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "B2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn9",
+   "type": "numeric",
+   "chapter": "responses",
+   "prompt": "Blood glucose rose from 5.0 to 7.5 mmol/dm³ after a meal. Calculate the percentage increase.",
+   "answer": 50,
+   "explanation": "(7.5 − 5.0) ÷ 5.0 × 100 = 50%."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn10",
+   "type": "numeric",
+   "chapter": "populations",
+   "prompt": "Two parents are both carriers of a recessive condition. What is the probability that their child is affected?",
+   "answer": 0.25,
+   "explanation": "Aa × Aa gives AA : Aa : aa in the ratio 1 : 2 : 1, so the probability of aa is ¼.",
+   "accept": [
+    "1/4",
+    "25%"
+   ],
+   "tolerance": 0.001
+  },
+  {
+   "part": "B2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn11",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "A bacterium divides every 20 minutes. Starting with one cell, how many cells are there after 2 hours, assuming no deaths?",
+   "answer": 64,
+   "explanation": "2 hours = 6 generations: 2⁶ = 64."
+  },
+  {
+   "part": "B2N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-cn12",
+   "type": "numeric",
+   "chapter": "energy",
+   "prompt": "In a respirometer, a liquid moves 12 mm in 5 minutes along a capillary tube of radius 0.5 mm. Calculate the rate of oxygen uptake in mm³ per minute, to 3 significant figures.",
+   "answer": 1.88,
+   "explanation": "Volume = πr²l = π × 0.25 × 12 = 9.42 mm³; ÷ 5 = 1.88 mm³ per minute.",
+   "tolerance": 0.003
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c31",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Explain how ATP is produced by chemiosmosis in mitochondria.",
+   "barem": [
+    {
+     "text": "Electrons move along the electron transfer chain, releasing energy",
+     "points": 1
+    },
+    {
+     "text": "The energy is used to pump protons into the intermembrane space, forming a gradient",
+     "points": 1
+    },
+    {
+     "text": "Protons diffuse back through ATP synthase, which produces ATP from ADP and Pi",
+     "points": 1
+    }
+   ],
+   "explanation": "Oxygen is the final electron acceptor."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c32",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Explain why only a small proportion of light energy is converted into plant biomass.",
+   "barem": [
+    {
+     "text": "Some light is reflected, or passes through the leaf, or is the wrong wavelength",
+     "points": 1
+    },
+    {
+     "text": "Some light misses chlorophyll",
+     "points": 1
+    },
+    {
+     "text": "Other factors limit photosynthesis, and energy is lost in respiration",
+     "points": 1
+    }
+   ],
+   "explanation": "Typically only 1–3% of light energy is converted."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c33",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Explain how an action potential is passed along a non-myelinated axon.",
+   "barem": [
+    {
+     "text": "Sodium ions diffuse into the axon, depolarising the membrane",
+     "points": 1
+    },
+    {
+     "text": "Local currents cause sodium ion channels further along to open",
+     "points": 1
+    },
+    {
+     "text": "Behind the action potential the membrane is repolarised and refractory, so the impulse moves one way",
+     "points": 1
+    }
+   ],
+   "explanation": "Wave of depolarisation."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c34",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Explain how glucagon raises blood glucose concentration.",
+   "barem": [
+    {
+     "text": "It binds to receptors on liver cells",
+     "points": 1
+    },
+    {
+     "text": "This activates adenylate cyclase, forming cAMP, which activates protein kinase (second messenger model)",
+     "points": 1
+    },
+    {
+     "text": "Glycogenolysis and gluconeogenesis increase, releasing glucose into the blood",
+     "points": 1
+    }
+   ],
+   "explanation": "Glucagon is secreted by α cells of the islets of Langerhans."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c35",
+   "type": "open",
+   "chapter": "populations",
+   "prompt": "Explain why genetic diversity in a small isolated population may decrease.",
+   "barem": [
+    {
+     "text": "Genetic drift: alleles may be lost by chance",
+     "points": 1
+    },
+    {
+     "text": "Inbreeding increases",
+     "points": 1
+    },
+    {
+     "text": "A small founder population carries only a small sample of alleles (founder effect or bottleneck)",
+     "points": 1
+    }
+   ],
+   "explanation": "Low diversity reduces the ability to adapt."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c36",
+   "type": "open",
+   "chapter": "expression",
+   "prompt": "Explain how a mutation in a tumour suppressor gene can lead to cancer.",
+   "barem": [
+    {
+     "text": "Tumour suppressor genes normally slow cell division or cause apoptosis",
+     "points": 1
+    },
+    {
+     "text": "A mutation inactivates the gene, so the protein is not produced",
+     "points": 1
+    },
+    {
+     "text": "Cell division becomes uncontrolled, forming a tumour",
+     "points": 1
+    }
+   ],
+   "explanation": "Hypermethylation can also inactivate them."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c37",
+   "type": "open",
+   "chapter": "expression",
+   "prompt": "Explain how DNA probes can be used to screen for a mutated allele.",
+   "barem": [
+    {
+     "text": "A probe is a short single-stranded DNA with a base sequence complementary to the mutated allele",
+     "points": 1
+    },
+    {
+     "text": "It is labelled with a radioactive or fluorescent marker",
+     "points": 1
+    },
+    {
+     "text": "It hybridises with the allele if present, which is detected by the label",
+     "points": 1
+    }
+   ],
+   "explanation": "Used in genetic screening and counselling."
+  },
+  {
+   "part": "B2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-alevel-bio-c38",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Explain how the loop of Henle allows the production of concentrated urine.",
+   "barem": [
+    {
+     "text": "Sodium and chloride ions are actively transported out of the ascending limb",
+     "points": 1
+    },
+    {
+     "text": "This lowers the water potential of the medulla",
+     "points": 1
+    },
+    {
+     "text": "Water leaves the descending limb and collecting duct by osmosis",
+     "points": 1
+    }
+   ],
+   "explanation": "Longer loops produce more concentrated urine."
+  },
+  {
+   "part": "B2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-c41",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Describe the Calvin cycle.",
+   "barem": [
+    {
+     "text": "CO₂ combines with ribulose bisphosphate, catalysed by rubisco",
+     "points": 1
+    },
+    {
+     "text": "Forming two molecules of glycerate 3-phosphate (GP)",
+     "points": 1
+    },
+    {
+     "text": "GP is reduced to triose phosphate using ATP and reduced NADP",
+     "points": 1
+    },
+    {
+     "text": "Most triose phosphate regenerates RuBP using ATP; some forms glucose and other substances",
+     "points": 1
+    }
+   ],
+   "explanation": "Five out of six TP molecules regenerate RuBP."
+  },
+  {
+   "part": "B2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-c42",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Describe the sliding filament theory of muscle contraction.",
+   "barem": [
+    {
+     "text": "Calcium ions bind to troponin, moving tropomyosin and exposing binding sites on actin",
+     "points": 1
+    },
+    {
+     "text": "Myosin heads bind to actin, forming cross-bridges",
+     "points": 1
+    },
+    {
+     "text": "The myosin head pivots (power stroke), pulling actin towards the centre of the sarcomere",
+     "points": 1
+    },
+    {
+     "text": "ATP is hydrolysed to detach the myosin head, which returns to its original position",
+     "points": 1
+    }
+   ],
+   "explanation": "The H zone and I band shorten."
+  },
+  {
+   "part": "B2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-c43",
+   "type": "open",
+   "chapter": "populations",
+   "prompt": "Explain how natural selection leads to evolution.",
+   "barem": [
+    {
+     "text": "Mutation creates genetic variation",
+     "points": 1
+    },
+    {
+     "text": "Some alleles give a selective advantage in a particular environment",
+     "points": 1
+    },
+    {
+     "text": "Those individuals survive and reproduce more",
+     "points": 1
+    },
+    {
+     "text": "They pass on the advantageous alleles, which increase in frequency over generations",
+     "points": 1
+    }
+   ],
+   "explanation": "Evolution is a change in allele frequency."
+  },
+  {
+   "part": "B2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-c44",
+   "type": "open",
+   "chapter": "expression",
+   "prompt": "Describe how a gene can be cloned in vitro using the polymerase chain reaction.",
+   "barem": [
+    {
+     "text": "Heat to about 95 °C to separate DNA strands",
+     "points": 1
+    },
+    {
+     "text": "Cool to about 55 °C so primers anneal",
+     "points": 1
+    },
+    {
+     "text": "Heat to about 72 °C; DNA polymerase adds nucleotides",
+     "points": 1
+    },
+    {
+     "text": "Repeat the cycle; the amount of DNA doubles each cycle",
+     "points": 1
+    }
+   ],
+   "explanation": "Taq polymerase is heat stable."
+  },
+  {
+   "part": "B2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-c45",
+   "type": "open",
+   "chapter": "energy",
+   "prompt": "Explain how farming practices increase productivity.",
+   "barem": [
+    {
+     "text": "Fertilisers replace minerals, such as nitrates, removed by crops",
+     "points": 1
+    },
+    {
+     "text": "Pesticides reduce competition and energy loss to pests",
+     "points": 1
+    },
+    {
+     "text": "Animals kept in warm, restricted spaces lose less energy as heat and movement",
+     "points": 1
+    },
+    {
+     "text": "So more energy is transferred to biomass",
+     "points": 1
+    }
+   ],
+   "explanation": "Discuss ethical considerations for intensive rearing."
+  },
+  {
+   "part": "B2O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-c51",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Describe how blood glucose concentration is controlled by negative feedback after a meal.",
+   "barem": [
+    {
+     "text": "β cells in the islets of Langerhans detect the rise in glucose",
+     "points": 1
+    },
+    {
+     "text": "They secrete insulin",
+     "points": 1
+    },
+    {
+     "text": "Insulin binds to receptors and increases the number of glucose transporter channel proteins in membranes",
+     "points": 1
+    },
+    {
+     "text": "It activates enzymes that convert glucose to glycogen (glycogenesis)",
+     "points": 1
+    },
+    {
+     "text": "Glucose falls back towards normal, and insulin secretion falls",
+     "points": 1
+    }
+   ],
+   "explanation": "Type 1 diabetes: insulin is not produced."
+  },
+  {
+   "part": "B2O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-c52",
+   "type": "open",
+   "chapter": "expression",
+   "prompt": "Describe how recombinant DNA technology can be used to make a human protein in bacteria.",
+   "barem": [
+    {
+     "text": "Isolate the gene, e.g. using reverse transcriptase on mRNA or restriction enzymes",
+     "points": 1
+    },
+    {
+     "text": "Cut a plasmid with the same restriction enzyme to give complementary sticky ends",
+     "points": 1
+    },
+    {
+     "text": "Join the gene into the plasmid using DNA ligase",
+     "points": 1
+    },
+    {
+     "text": "Transform bacteria, e.g. by heat shock with calcium ions",
+     "points": 1
+    },
+    {
+     "text": "Identify transformed bacteria with marker genes and culture them",
+     "points": 1
+    }
+   ],
+   "explanation": "Insulin is produced in this way."
+  },
+  {
+   "part": "B2O5",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-bio-c53",
+   "type": "open",
+   "chapter": "populations",
+   "prompt": "Explain how the carbon cycle depends on microorganisms.",
+   "barem": [
+    {
+     "text": "Saprobionts decompose dead organisms and waste",
+     "points": 1
+    },
+    {
+     "text": "They secrete enzymes and digest extracellularly",
+     "points": 1
+    },
+    {
+     "text": "They respire, releasing CO₂ into the atmosphere",
+     "points": 1
+    },
+    {
+     "text": "CO₂ is absorbed by plants for photosynthesis",
+     "points": 1
+    },
+    {
+     "text": "Mycorrhizae also help plants absorb water and minerals",
+     "points": 1
+    }
+   ],
+   "explanation": "Without decomposition, nutrients would remain locked in dead matter."
+  },
+  {
+   "part": "B2C",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-c91",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Read the practice text, then answer.\n\nPRACTICE TEXT: Some desert rodents survive without drinking. Their kidneys have very long loops of Henle, and they produce urine up to five times more concentrated than human urine. They are active at night and spend the day in cool, humid burrows. Most of their water comes from the respiration of the seeds they eat.\n\n(a) Explain why long loops of Henle allow very concentrated urine. (b) Explain how respiration provides water. (c) Explain how night-time activity and burrows reduce water loss. (d) Suggest one way to test whether the rodents' kidneys differ from those of related species living in wet habitats.",
+   "barem": [
+    {
+     "text": "(a) Longer ascending limbs pump more sodium and chloride ions into the medulla",
+     "points": 2
+    },
+    {
+     "text": "(a) This gives a very low water potential in the medulla, so more water is reabsorbed by osmosis from the collecting duct",
+     "points": 2
+    },
+    {
+     "text": "(b) Oxygen is the final electron acceptor and combines with protons to form water (metabolic water)",
+     "points": 3
+    },
+    {
+     "text": "(c) Cooler, humid conditions reduce evaporation and the water potential gradient for water loss from lungs and skin",
+     "points": 3
+    },
+    {
+     "text": "(d) Compare the relative medulla thickness or the loop length in kidney sections, with many individuals and a statistical test",
+     "points": 3
+    },
+    {
+     "text": "Answers use evidence from the text",
+     "points": 2
+    }
+   ],
+   "explanation": "Comprehension: link the text to your biological knowledge."
+  },
+  {
+   "part": "B2C",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-c92",
+   "type": "open",
+   "chapter": "expression",
+   "prompt": "Read the practice text, then answer.\n\nPRACTICE TEXT: Honeybee larvae fed on royal jelly develop into queens; the others become workers, although their DNA is the same. Researchers found that reducing the activity of DNA methyltransferase in larvae made many of them develop into queen-like adults. Royal jelly appears to reduce DNA methylation of certain genes.\n\n(a) Explain how methylation affects transcription. (b) Explain why the results suggest that the queen and worker forms result from epigenetic changes. (c) Explain how histone acetylation could also affect these genes. (d) Suggest why the experiment should include a control group.",
+   "barem": [
+    {
+     "text": "(a) Methyl groups attach to cytosine bases, preventing transcription factors binding",
+     "points": 2
+    },
+    {
+     "text": "(a) So the gene is not transcribed (switched off)",
+     "points": 2
+    },
+    {
+     "text": "(b) Their DNA base sequence is the same; the phenotypic difference is caused by changes in gene expression in response to diet",
+     "points": 3
+    },
+    {
+     "text": "(c) Acetylation makes chromatin less condensed, so transcription factors can access DNA and genes are transcribed",
+     "points": 3
+    },
+    {
+     "text": "(d) Larvae treated in the same way without reducing methyltransferase activity show the effect is due to the treatment",
+     "points": 3
+    },
+    {
+     "text": "Answers use evidence from the text",
+     "points": 2
+    }
+   ],
+   "explanation": "Epigenetics: heritable changes in gene function without changing the base sequence."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d1",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "In an investigation into the effect of temperature on enzyme activity, which variable must be controlled?",
+   "choices": [
+    "time taken for colour change",
+    "pH",
+    "temperature",
+    "rate of reaction"
+   ],
+   "correct": 1,
+   "explanation": "Temperature is independent; rate is dependent; pH, concentrations and volumes must be kept constant."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d2",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Which statistical test compares the means of two sets of data?",
+   "choices": [
+    "Student's t-test",
+    "chi-squared test",
+    "Spearman's rank correlation",
+    "Simpson's index"
+   ],
+   "correct": 0,
+   "explanation": "Chi-squared compares observed and expected frequencies; Spearman's tests correlation."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d3",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "A p value of less than 0.05 means that:",
+   "choices": [
+    "there is less than a 5% probability that the difference is due to chance, so the null hypothesis is rejected",
+    "the data are anomalous",
+    "the result is definitely correct",
+    "the null hypothesis is accepted"
+   ],
+   "correct": 0,
+   "explanation": "0.05 is the usual critical probability in biology."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d4",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Why is a calibration curve used to measure glucose concentration with Benedict's reagent and a colorimeter?",
+   "choices": [
+    "it changes the colour of the precipitate",
+    "it removes the need for a control",
+    "readings from known concentrations allow unknown concentrations to be determined",
+    "it makes the reaction faster"
+   ],
+   "correct": 2,
+   "explanation": "Plot absorbance or transmission against known concentrations."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d5",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Why is aseptic technique used when culturing bacteria?",
+   "choices": [
+    "to kill the bacteria being cultured",
+    "to make bacteria resistant to antibiotics",
+    "to prevent contamination of cultures and the escape of microorganisms",
+    "to speed up bacterial growth"
+   ],
+   "correct": 2,
+   "explanation": "For example, flame the inoculating loop and work near a Bunsen flame."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d6",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "When measuring the water potential of potato tissue, why is the percentage change in mass calculated?",
+   "choices": [
+    "to measure the volume of water",
+    "the pieces have different starting masses",
+    "to find the starch content",
+    "to remove the effect of temperature"
+   ],
+   "correct": 1,
+   "explanation": "The concentration giving 0% change has the same water potential as the tissue."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d7",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Which technique separates photosynthetic pigments?",
+   "choices": [
+    "centrifugation",
+    "electrophoresis",
+    "dialysis",
+    "chromatography"
+   ],
+   "correct": 3,
+   "explanation": "Calculate Rf values to identify pigments."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d8",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "What is the purpose of a stain such as toluidine blue in a root tip squash?",
+   "choices": [
+    "to kill the cells",
+    "to separate the cells",
+    "to stop mitosis",
+    "to make chromosomes visible"
+   ],
+   "correct": 3,
+   "explanation": "Hydrochloric acid separates the cells and breaks down cell walls."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d9",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Why should a quadrat be placed at random coordinates?",
+   "choices": [
+    "to make counting faster",
+    "to find the rarest species",
+    "to measure abiotic factors",
+    "to avoid sampling bias"
+   ],
+   "correct": 3,
+   "explanation": "Use a random number generator to choose coordinates."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d10",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "In a choice chamber experiment, what is a taxis?",
+   "choices": [
+    "a reflex involving the brain",
+    "a plant growth response",
+    "a non-directional change in movement speed",
+    "a directional movement towards or away from a stimulus"
+   ],
+   "correct": 3,
+   "explanation": "A kinesis is non-directional."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d11",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Which is the most appropriate way to show the relationship between two continuous variables?",
+   "choices": [
+    "a histogram of one variable",
+    "a bar chart",
+    "a pie chart",
+    "a scatter graph or line graph"
+   ],
+   "correct": 3,
+   "explanation": "Use a line of best fit when appropriate."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d12",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Why is a respirometer kept in a water bath?",
+   "choices": [
+    "to remove carbon dioxide",
+    "to keep the temperature constant, because temperature affects gas volume and respiration rate",
+    "to keep the organisms wet",
+    "to supply oxygen"
+   ],
+   "correct": 1,
+   "explanation": "A control tube without organisms compensates for pressure changes."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d13",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Standard deviation describes:",
+   "choices": [
+    "the probability that results are due to chance",
+    "the median value",
+    "the difference between two means",
+    "the spread of data around the mean"
+   ],
+   "correct": 3,
+   "explanation": "Overlapping standard deviations suggest a difference may not be significant."
+  },
+  {
+   "part": "B3M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-alevel-bio-d14",
+   "type": "single",
+   "chapter": "practical",
+   "prompt": "Which is an ethical consideration when investigating the effect of exercise on heart rate?",
+   "choices": [
+    "the room temperature should be constant",
+    "participants give informed consent and can withdraw",
+    "readings should be repeated",
+    "the stopwatch should be digital"
+   ],
+   "correct": 1,
+   "explanation": "Participants with health conditions should not take part."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn1",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "Five repeat readings were 4.2, 3.8, 4.6, 4.1 and 4.3 cm³. Calculate the mean, in cm³.",
+   "answer": 4.2,
+   "explanation": "(4.2 + 3.8 + 4.6 + 4.1 + 4.3) ÷ 5 = 21.0 ÷ 5 = 4.2 cm³."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn2",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "What volume of 1.0 mol/dm³ sucrose solution is needed to make 20 cm³ of 0.4 mol/dm³ solution? Give your answer in cm³.",
+   "answer": 8,
+   "explanation": "Volume of stock = 20 × 0.4 ÷ 1.0 = 8 cm³, made up to 20 cm³ with 12 cm³ of water."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn3",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "0.1 cm³ of a 10^−4 dilution of a bacterial culture produced 45 colonies. Estimate the number of bacteria per cm³ of the original culture, in millions.",
+   "answer": 4.5,
+   "explanation": "45 ÷ 0.1 = 450 per cm³ of the dilution; × 10,000 = 4,500,000 per cm³."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn4",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "A reaction took 25 seconds to reach the end point. Calculate the rate as 1/time, in s^−1.",
+   "answer": 0.04,
+   "explanation": "Rate = 1 ÷ 25 = 0.04 per second.",
+   "tolerance": 0.0005
+  },
+  {
+   "part": "B3N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn5",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "A plant grew from 12.0 cm to 15.6 cm. Calculate the percentage increase.",
+   "answer": 30,
+   "explanation": "(15.6 − 12.0) ÷ 12.0 × 100 = 30%."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn6",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "A potato cylinder's mass changed from 3.5 g to 2.8 g. Calculate the percentage change in mass, including the sign.",
+   "answer": -20,
+   "explanation": "(2.8 − 3.5) ÷ 3.5 × 100 = −20%; it lost water by osmosis."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn7",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "An eyepiece graticule has 100 divisions. At a certain magnification, 100 divisions match 0.25 mm on a stage micrometer. A cell is 24 divisions long. Find its length in µm.",
+   "answer": 60,
+   "explanation": "One division = 250 µm ÷ 100 = 2.5 µm; 24 × 2.5 = 60 µm."
+  },
+  {
+   "part": "B3N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-alevel-bio-dn8",
+   "type": "numeric",
+   "chapter": "practical",
+   "prompt": "A sample of 30 data values has a standard deviation of 0.6. Using the 95% confidence rule mean ± 2 SD, how wide is the interval around the mean?",
+   "answer": 2.4,
+   "explanation": "From mean − 1.2 to mean + 1.2, a width of 2.4."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d41",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to investigate the effect of temperature on the permeability of beetroot cell membranes.",
+   "barem": [
+    {
+     "text": "Cut equal-sized pieces of beetroot and wash them to remove pigment from damaged cells",
+     "points": 1
+    },
+    {
+     "text": "Place them in equal volumes of water in water baths at a range of temperatures for the same time",
+     "points": 1
+    },
+    {
+     "text": "Measure the absorbance of the solution with a colorimeter",
+     "points": 1
+    },
+    {
+     "text": "Higher absorbance means more pigment leaked, so membranes are more permeable",
+     "points": 1
+    }
+   ],
+   "explanation": "Higher temperatures denature membrane proteins."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d42",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to determine the effect of an antibiotic on bacterial growth.",
+   "barem": [
+    {
+     "text": "Spread bacteria evenly on an agar plate using aseptic technique",
+     "points": 1
+    },
+    {
+     "text": "Place discs soaked in different antibiotic concentrations and a control disc with sterile water",
+     "points": 1
+    },
+    {
+     "text": "Incubate at 25 °C, taping the lid without fully sealing it",
+     "points": 1
+    },
+    {
+     "text": "Measure the diameter of clear zones and calculate their areas",
+     "points": 1
+    }
+   ],
+   "explanation": "Do not incubate at 37 °C in schools, to avoid growing human pathogens."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d43",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to find the water potential of potato tissue.",
+   "barem": [
+    {
+     "text": "Use a range of sucrose concentrations; place potato cylinders of the same size in each",
+     "points": 1
+    },
+    {
+     "text": "Measure the mass before and after a fixed time, blotting dry",
+     "points": 1
+    },
+    {
+     "text": "Calculate the percentage change in mass and plot it against concentration",
+     "points": 1
+    },
+    {
+     "text": "Find the concentration where the line crosses 0%; use a table to convert this to water potential",
+     "points": 1
+    }
+   ],
+   "explanation": "Repeat at each concentration and calculate means."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d44",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to prepare and examine a root tip squash to observe mitosis.",
+   "barem": [
+    {
+     "text": "Cut the root tip (1–2 cm) and place it in hydrochloric acid",
+     "points": 1
+    },
+    {
+     "text": "Rinse, then stain with toluidine blue",
+     "points": 1
+    },
+    {
+     "text": "Squash gently under a coverslip, avoiding lateral movement",
+     "points": 1
+    },
+    {
+     "text": "Observe at high power and count cells in each stage to find the mitotic index",
+     "points": 1
+    }
+   ],
+   "explanation": "The tip is where cells divide."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d45",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to investigate the effect of light intensity on the rate of the light-dependent reaction using DCPIP.",
+   "barem": [
+    {
+     "text": "Isolate chloroplasts in cold isotonic buffered solution",
+     "points": 1
+    },
+    {
+     "text": "Add DCPIP to chloroplast suspension at different distances from a lamp",
+     "points": 1
+    },
+    {
+     "text": "Measure the time taken for DCPIP to change from blue to colourless, or use a colorimeter",
+     "points": 1
+    },
+    {
+     "text": "Include a control in the dark or with boiled chloroplasts",
+     "points": 1
+    }
+   ],
+   "explanation": "DCPIP accepts electrons in place of NADP."
+  },
+  {
+   "part": "B3O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-alevel-bio-d46",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "Describe how to estimate the population size of a sessile species in a field.",
+   "barem": [
+    {
+     "text": "Divide the field into a grid and choose coordinates using random numbers",
+     "points": 1
+    },
+    {
+     "text": "Place quadrats at the coordinates and count individuals or use percentage cover",
+     "points": 1
+    },
+    {
+     "text": "Sample a large number of quadrats",
+     "points": 1
+    },
+    {
+     "text": "Calculate the mean per quadrat and multiply by the total area ÷ quadrat area",
+     "points": 1
+    }
+   ],
+   "explanation": "For mobile species, use mark–release–recapture."
+  },
+  {
+   "part": "B3D",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-d91",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "PRACTICE DATA: A student tested whether caffeine affects heart rate in Daphnia. Mean heart rate (beats per minute) at caffeine concentrations of 0, 0.5, 1.0, 1.5 and 2.0 mg/cm³ was 220, 238, 255, 270 and 283. Each mean came from 3 Daphnia; standard deviations were about 15 beats per minute.\n\n(a) Describe the trend and calculate the percentage increase from 0 to 2.0 mg/cm³. (b) Evaluate the reliability of the data. (c) Suggest which statistical test should be used and why. (d) Discuss whether the conclusion can be applied to humans.",
+   "barem": [
+    {
+     "text": "(a) Heart rate increases with caffeine concentration, but by smaller amounts at higher concentrations",
+     "points": 2
+    },
+    {
+     "text": "(a) (283 − 220) ÷ 220 × 100 = 28.6%",
+     "points": 2
+    },
+    {
+     "text": "(b) Only 3 Daphnia per concentration; standard deviations are large and overlap between adjacent concentrations",
+     "points": 3
+    },
+    {
+     "text": "(c) Spearman's rank correlation, to test the correlation between concentration and heart rate",
+     "points": 2
+    },
+    {
+     "text": "(d) Daphnia are invertebrates; physiology differs; dose and delivery differ; ethics",
+     "points": 3
+    },
+    {
+     "text": "(b) Uncontrolled variables such as temperature or Daphnia size may affect the results",
+     "points": 3
+    }
+   ],
+   "explanation": "Critical analysis: evaluate data, don't just describe it."
+  },
+  {
+   "part": "B3D",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-bio-d92",
+   "type": "open",
+   "chapter": "practical",
+   "prompt": "PRACTICE DATA: Students measured the rate of oxygen production by pondweed at lamp distances of 10, 20, 30, 40 and 50 cm. Bubbles per minute were 48, 30, 14, 8 and 6. The lamp was an incandescent bulb and no heat filter was used.\n\n(a) Calculate light intensity at 20 cm relative to 10 cm, using the inverse-square law. (b) Explain why the rate decreases with distance. (c) Identify two limitations of the method and suggest improvements. (d) Explain why the rate levels off at greater distances.",
+   "barem": [
+    {
+     "text": "(a) Intensity is proportional to 1/d², so at 20 cm it is ¼ of the intensity at 10 cm",
+     "points": 2
+    },
+    {
+     "text": "(b) Light intensity is the limiting factor; less ATP and reduced NADP are produced",
+     "points": 3
+    },
+    {
+     "text": "(c) Counting bubbles is inaccurate as bubble size varies — measure volume with a photosynthometer",
+     "points": 2
+    },
+    {
+     "text": "(c) The lamp heats the water — use an LED or a heat filter, and monitor temperature",
+     "points": 2
+    },
+    {
+     "text": "(d) At low light, the rate of photosynthesis approaches the rate of respiration, so little net oxygen is released",
+     "points": 3
+    },
+    {
+     "text": "Uses data from the table to support the points",
+     "points": 3
+    }
+   ],
+   "explanation": "Critical analysis: evaluate methods and data."
+  },
+  {
+   "part": "B3E",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-bio-d93",
+   "type": "open",
+   "chapter": "genetic",
+   "prompt": "Essay: The importance of hydrogen bonds in living organisms.",
+   "barem": [
+    {
+     "text": "Water: hydrogen bonds give cohesion (transpiration), high specific heat capacity and latent heat (temperature regulation)",
+     "points": 5
+    },
+    {
+     "text": "Proteins: secondary and tertiary structure; enzyme active sites and specificity",
+     "points": 5
+    },
+    {
+     "text": "DNA: complementary base pairing; replication and transcription depend on breaking and re-forming hydrogen bonds",
+     "points": 5
+    },
+    {
+     "text": "Polysaccharides: cellulose microfibrils strengthen cell walls",
+     "points": 4
+    },
+    {
+     "text": "Breadth: topics from at least four different areas of the specification",
+     "points": 3
+    },
+    {
+     "text": "Scientific depth, accuracy and use of correct terminology",
+     "points": 3
+    }
+   ],
+   "explanation": "AQA essays credit breadth across several topics and scientific depth."
+  },
+  {
+   "part": "B3E",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-bio-d94",
+   "type": "open",
+   "chapter": "exchange",
+   "prompt": "Essay: The importance of diffusion in organisms.",
+   "barem": [
+    {
+     "text": "Gas exchange in lungs, gills, leaves and insects, with adaptations (surface area, short diffusion pathway, gradient)",
+     "points": 5
+    },
+    {
+     "text": "Absorption in the ileum: facilitated diffusion and co-transport",
+     "points": 5
+    },
+    {
+     "text": "Synapses and nerve impulses: diffusion of neurotransmitters and ions",
+     "points": 5
+    },
+    {
+     "text": "Plants: CO₂ into leaves through stomata; water vapour out in transpiration",
+     "points": 4
+    },
+    {
+     "text": "Breadth: topics from at least four different areas of the specification",
+     "points": 3
+    },
+    {
+     "text": "Scientific depth, accuracy and use of correct terminology",
+     "points": 3
+    }
+   ],
+   "explanation": "Link structure to function with specific examples."
+  },
+  {
+   "part": "B3E",
+   "difficulty": 3,
+   "time": 2400,
+   "points": 5,
+   "id": "gb-alevel-bio-d95",
+   "type": "open",
+   "chapter": "responses",
+   "prompt": "Essay: The importance of receptors in organisms.",
+   "barem": [
+    {
+     "text": "Sensory receptors: Pacinian corpuscles and rods and cones generate generator potentials",
+     "points": 5
+    },
+    {
+     "text": "Hormone receptors: insulin, glucagon and ADH; second messengers",
+     "points": 5
+    },
+    {
+     "text": "Synaptic receptors: acetylcholine receptors on postsynaptic membranes",
+     "points": 5
+    },
+    {
+     "text": "Immune system: T and B cell receptors recognising antigens; HIV binding to CD4",
+     "points": 4
+    },
+    {
+     "text": "Breadth: topics from at least four different areas of the specification",
+     "points": 3
+    },
+    {
+     "text": "Scientific depth, accuracy and use of correct terminology",
+     "points": 3
+    }
+   ],
+   "explanation": "Receptors are specific because of their complementary shapes."
+  }
+ ],
+ "version": "6dcd48de37edb770e574889589881e976e00a3cb1d84a9de46478e9ab7f6a342"
+}

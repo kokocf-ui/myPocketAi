@@ -614,6 +614,58 @@ export const EXAM_ORDERED_PATHWAYS={
       "Timed papers: Paper 1, Paper 2 and Paper 3 (practical skills + Astrophysics)."
     ]
   ],
+  "GB-ENG:alevel:biology": [
+    [
+      "molecules",
+      "Biological molecules",
+      "Carbohydrates, lipids, proteins, enzymes, nucleic acids, ATP, water and inorganic ions."
+    ],
+    [
+      "cells",
+      "Cells and the immune system",
+      "Cell structure, microscopy, mitosis, membranes and transport, the immune system."
+    ],
+    [
+      "exchange",
+      "Exchange and transport",
+      "Gas exchange, digestion and absorption, haemoglobin, the heart and circulation, xylem and phloem."
+    ],
+    [
+      "genetic",
+      "Genetic information and variation",
+      "DNA, protein synthesis, mutations, meiosis, diversity, classification and biodiversity."
+    ],
+    [
+      "energy",
+      "Energy transfers",
+      "Photosynthesis, respiration, energy in ecosystems and nutrient cycles."
+    ],
+    [
+      "responses",
+      "Responding to changes",
+      "Nervous coordination, synapses, muscle contraction, homeostasis and the kidney."
+    ],
+    [
+      "populations",
+      "Genetics, populations, evolution and ecosystems",
+      "Inheritance, Hardy–Weinberg, selection, speciation, populations and ecosystems."
+    ],
+    [
+      "expression",
+      "The control of gene expression",
+      "Stem cells, transcription factors, epigenetics, cancer and gene technologies."
+    ],
+    [
+      "practical",
+      "Practical skills and data analysis",
+      "Required practicals, statistics and data analysis (Paper 3)."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed papers: Paper 1, Paper 2 (with comprehension) and Paper 3 (with essay)."
+    ]
+  ],
   "FR:dnb:french": [
     [
       "comprehension",
