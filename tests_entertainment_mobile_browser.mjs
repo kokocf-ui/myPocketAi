@@ -40,7 +40,7 @@ try{
   await tap(page.getByRole('button',{name:'Verifică',exact:true}));await page.getByText(/Corect până acum/).waitFor();await bounded();
   await page.screenshot({path:'.bundle-check/entertainment/sudoku-'+viewport.width+'.png'});
   await back();await tap(page.getByRole('button',{name:'Integrame',exact:true}));
-  const clues=page.locator('.extra-fun-in-grid-clue');assert.equal(await clues.count(),20);
+  const clues=page.locator('.extra-fun-in-grid-clue');assert.equal(await clues.count(),20);await page.screenshot({path:'.bundle-check/entertainment/integrame-'+viewport.width+'.png',fullPage:true});
   for(const dir of ['→','↓']){
    const clue=clues.filter({hasText:dir}).first();await tap(clue);await pop.locator('.extra-fun-word-answer').waitFor();
    const field=pop.getByLabel('Răspuns întreg'),length=Number(await field.getAttribute('maxlength'));

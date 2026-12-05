@@ -63,6 +63,9 @@ const FUN_LONG_WORDS=[
 for(const [word,clue] of FUN_LONG_WORDS)FUN_WORDS.push([word,clue]);
 for(const [word,,hard] of FUN_LONG_WORDS)FUN_HARD_CLUES[word]=hard;
 FUN_HARD_CLUES.MIERE='Aurul lichid al stupului';FUN_HARD_CLUES.PLAJA='Țărm cu nisip';FUN_HARD_CLUES.MAMA='Cea care te-a născut';
+// Lattice crossword: odd rows are word rows, even rows hold definitions and the vertical
+// words passing through them. EVERY horizontal and vertical run of 2+ letters is a real
+// dictionary word with its own definition; letters are never stacked without forming a word.
 let FUN_WORDS_BY_LENGTH=null;
 function funWordsByLength(){
  if(FUN_WORDS_BY_LENGTH)return FUN_WORDS_BY_LENGTH;
@@ -70,105 +73,99 @@ function funWordsByLength(){
  for(const w of FUN_WORDS)(FUN_WORDS_BY_LENGTH[w[0].length]||=[]).push(w);
  return FUN_WORDS_BY_LENGTH;
 }
-// Distinct-word assignment for constrained slots (fewest options first, bounded search).
-function funMatchSlots(slots,rng,used){
- const ordered=slots.map((s,i)=>({i,values:funShuffle(s.slice(),rng)})).sort((a,b)=>a.values.length-b.values.length);
- const result=Array(slots.length);let budget=4000;
- function rec(k){
-  if(k===ordered.length)return true;
-  if(--budget<0)return false;
-  for(const w of ordered[k].values)if(!used.has(w[0])){
-   used.add(w[0]);result[ordered[k].i]=w;
-   if(rec(k+1))return true;
-   used.delete(w[0]);
+function funLatticeLayout(R,W,target,rng){
+ const vert=[],passes=new Set(),nv=target-R*2,chosen=[];
+ for(const c of funShuffle(Array.from({length:W-1},(_,i)=>i+1),rng))if(!chosen.some(x=>Math.abs(x-c)<2))chosen.push(c);
+ for(const c of chosen.slice(0,2+Math.floor(rng()*3))){
+  let s=Math.floor(rng()*2);
+  while(s<R-1&&vert.length<nv){
+   const e=Math.min(R-1,s+1+Math.floor(rng()*Math.min(4,R-1-s)));
+   vert.push({col:c,row:2*s+1,len:2*(e-s)+1});
+   for(let r=2*s+1;r<=2*e+1;r++)passes.add(r+','+c);
+   s=e+1+(rng()<.4?1:0);
   }
-  return false;
  }
- return rec(0)?result:null;
+ if(vert.length!==nv)return null;
+ const across=[];
+ for(let k=0;k<R;k++){
+  const row=2*k+1,free=[];
+  for(let c=4;c<=W-4;c++)if(!passes.has(row+','+c))free.push(c);
+  if(!free.length)return null;
+  const sep=free[Math.floor(rng()*free.length)];
+  across.push({row,col:1,len:sep-1,dir:'across'},{row,col:sep+1,len:W-1-sep,dir:'across'});
+ }
+ return {H:2*R,W,slots:across.concat(vert.map(v=>({...v,dir:'down'})))};
 }
-// One layout attempt: every row gets its own split (left word 3–6 letters), so the
-// separators zig-zag; 2 full-height verticals or 4 verticals of different lengths.
-function funVariedLayout(medium,rng){
- const byLen=funWordsByLength(),four=rng()<0.5;
- const rows=four?(medium?6:8):(medium?7:9);
- const lo=3+Math.floor(rng()*2),hi=Math.min(6,lo+1+Math.floor(rng()*2));
- const splits=Array.from({length:rows},()=>lo+Math.floor(rng()*(hi-lo+1)));
- const minL=Math.min(...splits),maxL=Math.max(...splits);
- const verticals=[],taken=new Set();
- const slotSpecs=[];
- for(let r=0;r<rows;r++){const L=splits[r];slotSpecs.push({r,start:0,len:L},{r,start:L+1,len:9-L})}
- const candidatesFor=(spec,list)=>{
-  const need=[];
-  for(const v of list)if(spec.r<v.len&&v.col>=spec.start&&v.col<spec.start+spec.len)need.push([v.col-spec.start,v.word[0][spec.r]]);
-  return (byLen[spec.len]||[]).filter(w=>!taken.has(w[0])&&need.every(([i,ch])=>w[0][i]===ch));
- };
- // A vertical is accepted only if every row word it crosses still has at least one fitting word.
- const add=(col,len)=>{
-  const pool=funShuffle((byLen[len]||[]).filter(w=>!taken.has(w[0])),rng);
-  for(const word of pool){
-   const trial=verticals.concat({col,len,word});
-   taken.add(word[0]);
-   if(slotSpecs.every(spec=>candidatesFor(spec,trial).length)){verticals.push({col,len,word});return true}
-   taken.delete(word[0]);
+// Bounded backtracking, most-constrained slot first; every word is used once.
+function funLatticeFill(layout,rng){
+ const {W,slots}=layout,cells=[],used=new Set(),words=[];let budget=5000;
+ for(const s of slots)s.cells=Array.from({length:s.len},(_,i)=>(s.row+(s.dir==='down'?i:0))*W+s.col+(s.dir==='across'?i:0));
+ const fits=s=>(funWordsByLength()[s.len]||[]).filter(w=>!used.has(w[0])&&s.cells.every((k,i)=>!cells[k]||cells[k]===w[0][i]));
+ function rec(){
+  if(--budget<0)return false;
+  let best=-1,list=null;
+  for(let i=0;i<slots.length;i++)if(!words[i]){
+   const f=fits(slots[i]);
+   if(!f.length)return false;
+   if(!list||f.length<list.length){best=i;list=f}
+  }
+  if(best<0)return true;
+  const s=slots[best];
+  for(const w of funShuffle(list,rng).slice(0,12)){
+   const prev=s.cells.map(k=>cells[k]);
+   s.cells.forEach((k,i)=>cells[k]=w[0][i]);used.add(w[0]);words[best]=w;
+   if(rec())return true;
+   s.cells.forEach((k,i)=>cells[k]=prev[i]);used.delete(w[0]);words[best]=null;
   }
   return false;
- };
- if(!add(Math.floor(rng()*minL),rows))return null;
- if(!add(maxL+1+Math.floor(rng()*(9-maxL)),rows))return null;
- if(four)for(let j=0;j<2;j++){
-  // Shorter extra verticals hang from the top row; try every free column/length pair.
-  const combos=[];
-  for(let len=3;len<rows;len++)for(let c=0;c<10;c++)
-   if(!verticals.some(v=>v.col===c)&&splits.slice(0,len).every(L=>L!==c))combos.push([c,len]);
-  if(!funShuffle(combos,rng).some(([c,len])=>add(c,len)))return null;
  }
- const slots=slotSpecs.map(spec=>candidatesFor(spec,verticals));
- if(slots.some(s=>!s.length))return null;
- const words=funMatchSlots(slots,rng,new Set(taken));
- return words?{rows,splits,verticals,words}:null;
+ return rec()?words:null;
 }
 function funGeneratePuzzle(mode='rebus',seed=funPuzzleSeed(),difficulty='dificil'){
  const arrow=mode==='integrame',medium=difficulty==='mediu',rng=funRng(seed>>>0);
- let layout=null;
- for(let attempt=0;attempt<600&&!layout;attempt++)layout=funVariedLayout(medium,rng);
- if(!layout)throw Error('Varied puzzle generation failed');
+ const R=medium?5:6,target=medium?16:20,W=10;
+ // Several valid fills are built; the densest (fewest dark squares) is kept.
+ let best=null;
+ for(let attempt=0,found=0;attempt<900&&found<5;attempt++){
+  const layout=funLatticeLayout(R,W,target,rng);
+  const words=layout&&funLatticeFill(layout,rng);
+  if(!words)continue;found++;
+  const letters=new Set(layout.slots.flatMap(s=>s.cells)).size;
+  if(!best||letters>best.letters)best={layout,words,letters};
+ }
+ if(!best)throw Error('Crossword generation failed');
  const clueOf=w=>(!medium&&FUN_HARD_CLUES[w[0]])||w[1];
- const {rows,splits,verticals,words}=layout;
- const first=arrow?1:0,off=arrow?1:0,R=rows+first,C=arrow?11:10;
- const grid=Array.from({length:R*C},()=>({letter:'',hint:null}));
- const at=(r,c)=>grid[r*C+c];
- if(arrow)for(let c=0;c<C;c++)at(0,c).header=true;
- const entries=[];
- function add(w,row,col,dir,hintRow,hintCol){
-  const word=w[0],clue=clueOf(w),ent={word,clue,row,col,dir,number:0};
-  if(arrow){ent.hintRow=hintRow;ent.hintCol=hintCol;at(hintRow,hintCol).header=false;at(hintRow,hintCol).hint={clue,dir}}
-  for(let i=0;i<word.length;i++){
-   const cell=at(row+(dir==='down'?i:0),col+(dir==='across'?i:0));
-   if(cell.letter&&cell.letter!==word[i])throw Error('Generator crossing mismatch');
-   cell.letter=word[i];
-  }
-  entries.push(ent);
- }
- for(let r=0;r<rows;r++){
-  const row=r+first,L=splits[r];
-  if(!arrow)at(row,L).bar=true;
-  add(words[r*2],row,off,'across',row,0);
-  add(words[r*2+1],row,off+L+1,'across',row,off+L);
- }
- for(const v of verticals)add(v.word,first,off+v.col,'down',0,off+v.col);
+ const {layout,words}=best,H=layout.H,grid=Array.from({length:H*W},()=>({letter:'',hint:null}));
+ const entries=layout.slots.map((s,i)=>{
+  const w=words[i],ent={word:w[0],clue:clueOf(w),row:s.row,col:s.col,dir:s.dir,number:0};
+  s.cells.forEach((k,j)=>grid[k].letter=w[0][j]);
+  const hr=s.dir==='down'?s.row-1:s.row,hc=s.dir==='down'?s.col:s.col-1;
+  if(arrow){ent.hintRow=hr;ent.hintCol=hc;grid[hr*W+hc].hint={clue:ent.clue,dir:s.dir}}
+  return ent;
+ });
+ for(const cell of grid)if(!cell.letter&&!cell.hint)cell.block=true;
  const numbered=new Map();
  entries.slice().sort((x,y)=>x.row-y.row||x.col-y.col||(x.dir==='across'?-1:1)).forEach(e=>{
   const k=e.row+','+e.col;
   if(!numbered.has(k))numbered.set(k,numbered.size+1);
   e.number=numbered.get(k);
  });
- const inVertical=(r,c)=>verticals.some(v=>off+v.col===c&&r-first>=0&&r-first<v.len);
- for(let r=first;r<R-1;r++)for(let c=0;c<C;c++){
-  if(at(r,c).letter&&!(inVertical(r,c)&&inVertical(r+1,c)))at(r,c).barBottom=true;
+ const filled=grid.filter(cell=>cell.letter||cell.hint).length;
+ const board={mode,seed,difficulty,width:W,height:H,grid,entries,density:filled/grid.length,style:'lattice',
+  layout:{rows:R,separators:layout.slots.filter(s=>s.dir==='across'&&s.col>1).map(s=>s.col-1),verticals:layout.slots.filter(s=>s.dir==='down').map(s=>({col:s.col,row:s.row,length:s.len}))}};
+ // Medium boards are square, so half of them are turned: word columns instead of word rows.
+ return arrow&&H<=W&&funModulo(seed,2)===1?funTransposePuzzle(board):board;
+}
+// Every maximal run of 2+ letters (both directions) must be exactly one entry.
+function funPuzzleRuns(p){
+ const runs=[],at=(r,c)=>r>=0&&c>=0&&r<p.height&&c<p.width&&p.grid[r*p.width+c].letter;
+ for(const dir of ['across','down'])for(let r=0;r<p.height;r++)for(let c=0;c<p.width;c++){
+  const dr=dir==='down'?1:0,dc=1-dr;
+  if(!at(r,c)||at(r-dr,c-dc))continue;
+  let word='';for(let i=0;at(r+dr*i,c+dc*i);i++)word+=at(r+dr*i,c+dc*i);
+  if(word.length>1)runs.push({row:r,col:c,dir,word});
  }
- const answered=grid.filter(cell=>cell.letter).length;
- const board={mode,seed,difficulty,width:C,height:R,grid,entries,density:answered/grid.length,style:'varied-barred',layout:{splits,verticals:verticals.map(v=>({col:v.col,length:v.len}))}};
- return arrow&&funModulo(seed,2)===1?funTransposePuzzle(board):board;
+ return runs;
 }
 function funDailyMaximEntry(dateKey){return FUN_QUOTES[funModulo(funDayNumber(dateKey),FUN_QUOTES.length)]}
 function funDailyMaxim(dateKey){return funDailyMaximEntry(dateKey).text}

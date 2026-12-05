@@ -9,7 +9,13 @@ function dependent(s){
  if(!t||t.split(/\s+/).length>19||polite.test(t)||/^(?:nu[,! ]+|no[,! ]+)?(?:ma refeream|i meant|nu asta|not that)\b/.test(t))return false;
  if(/^(?:dar\s+|but\s+)?(?:cine a |who (?:invented|founded|created)|ce este |what is |poti sa |can you ).{15,}/.test(t))return false;
  if(/^(?:este|e|sunt|is|are)\s+[A-ZĂÂÎȘȚ][\p{L}\p{M}]{2,}/iu.test(String(s).trim())&&!back.test(t))return false;
- return start.test(t)||back.test(t)||/^(?:de ce|why|cum asa|how so)$/.test(t);
+ if(start.test(t)||back.test(t)||/^(?:de ce|why|cum asa|how so)$/.test(t))return true;
+ // "Ok, dar vreau detalii din dosar", "mai multe detalii", "tell me more": a request to deepen the
+ // current subject. Without a new proper-name subject it continues the previous topic.
+ const core=t.replace(/^(?:(?:ok(?:ay)?|bine|da|deci|well|so|alright)[,! ]+)?(?:(?:dar|si|iar|but|and)\s+)?/,"");
+ const deepen=/\b(?:detali\w*|amanunt\w*|mai mult\w*|mai departe|continua\w*|dezvolta\w*|aprofund\w*|elaboreaz\w*|more details?|in detail|tell me more|more about|go on|continue|elaborate|expand)\b/.test(core);
+ const newSubject=/\s[A-ZĂÂÎȘȚ][\p{L}\p{M}'-]{2,}/u.test(" "+String(s).trim().replace(/^\S+\s*/,""));
+ return deepen&&core.split(/\s+/).length<=10&&!newSubject;
 }
 export function contextualResearchQuery(message,history){
  const current=String(message||"").trim(),unchanged={query:current,context_applied:false,reason:"standalone"};

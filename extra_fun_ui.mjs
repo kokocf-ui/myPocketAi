@@ -361,7 +361,7 @@ function extraFunWordGame(root,mode,difficulty='dificil'){
   const pop=extraFunPopup('Cum se joacă '+(arrow?'integrama':'rebusul')+'?');
   const rules=arrow?
    ['Integrama este un careu în care definițiile stau chiar în căsuțele colorate. Săgeata arată unde se scrie răspunsul: → spre dreapta, începând cu căsuța imediat următoare; ↓ în jos, începând cu căsuța de sub definiție.',
-   'Un rând (sau o coloană) poate conține două cuvinte: căsuța colorată din interiorul lui închide primul cuvânt și conține definiția celui de-al doilea. Locul ei se schimbă de la un rând la altul, deci și lungimile cuvintelor diferă.',
+   'Orice șir de cel puțin două litere, pe orizontală și pe verticală, este un cuvânt real cu definiția lui. Rândurile de cuvinte alternează cu rânduri de definiții prin care trec cuvintele verticale, așa că nicio literă nu stă lipită de alta fără să formeze un cuvânt.',
    'Atinge o definiție: se deschide o fereastră cu textul complet, numărul de litere și modelul cu literele deja cunoscute (· = literă încă necunoscută). Scrie cuvântul întreg și apasă Aplică în careu.',
    'Se scrie fără diacritice: Ă și Â devin A, Î devine I, Ș devine S, Ț devine T. Poți tasta și cu diacritice; aplicația le transformă automat.',
    'Definițiile sunt de cultură generală și pot fi indirecte, mai ales la Dificil: un sinonim, o descriere, o aluzie sau un exemplu. Când definiția se termină cu „de exemplu”, răspunsul este categoria (Bran, de exemplu → CASTEL); un simbol chimic (Fe, Ag) cere numele elementului.',
@@ -369,7 +369,7 @@ function extraFunWordGame(root,mode,difficulty='dificil'){
    'Lucrează pe treceri: citește întâi toate definițiile, completează ce știi sigur, apoi folosește literele obținute pentru definițiile grele. Dacă un cuvânt nu se potrivește cu literele încrucișate, unul dintre cele două este greșit.',
    'Căsuțele întunecate nu se completează. Verifică colorează în roșu literele greșite, Șterge golește careul, Generează alt careu aduce altă structură. Mediu: 16 definiții mai directe; Dificil: 20 de definiții mai indirecte.']:
    ['Rebusul are definițiile sub careu, împărțite în Orizontal și Vertical. Numărul mic din careu arată unde începe cuvântul, iar numărul din paranteză de la finalul definiției arată câte litere are.',
-   'Căsuțele negre separă cele două cuvinte de pe același rând; poziția lor se schimbă de la un rând la altul. Linia groasă de sub o literă arată că acolo nu continuă niciun cuvânt vertical.',
+   'Căsuțele negre separă cuvintele. Orice șir de două sau mai multe litere, pe orizontală sau pe verticală, este un cuvânt cu definiție în listă.',
    'Atinge o căsuță sau o definiție, scrie cuvântul întreg și apasă Aplică în careu. Se scrie fără diacritice (Ș → S, Ț → T, Ă/Â → A, Î → I).',
    'Cuvintele se întretaie, deci literele comune trebuie să coincidă. Începe cu definițiile sigure și folosește literele obținute pentru cele grele.',
    'Verifică colorează în roșu literele greșite; Generează alt careu aduce altă structură.'];
@@ -421,8 +421,6 @@ function extraFunWordGame(root,mode,difficulty='dificil'){
    wrap.append(b);grid.append(wrap);continue;
   }
   if(!cell.letter){wrap.classList.add(cell.bar?'extra-fun-bar-cell':cell.header?'extra-fun-empty-header':'extra-fun-block');grid.append(wrap);continue}
-  if(cell.barBottom)wrap.classList.add('extra-fun-bar-bottom');
-  if(cell.barRight)wrap.classList.add('extra-fun-bar-right');
   if(!arrow&&ordinal.has(key))wrap.append(extraFunNode('span','extra-fun-index',String(ordinal.get(key))));
   const input=extraFunNode('input','extra-fun-cell');
   input.type='text';input.readOnly=true;input.tabIndex=-1;
