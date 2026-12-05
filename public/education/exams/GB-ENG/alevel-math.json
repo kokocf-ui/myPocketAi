@@ -1,0 +1,2683 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "math",
+ "language": "en",
+ "title": "A-level Mathematics (AQA 7357 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7357 specification",
+   "url": "https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA A-level Mathematics 7357 (three 2-hour, 100-mark papers). Every answer was recomputed independently. The large data set used in AQA statistics questions is not included. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Pure mathematics · 100 marks",
+    "minutes": 120,
+    "marks": 100,
+    "total": 100,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      11,
+      "E"
+     ],
+     [
+      21,
+      "D"
+     ],
+     [
+      33,
+      "C"
+     ],
+     [
+      44,
+      "B"
+     ],
+     [
+      56,
+      "A"
+     ],
+     [
+      71,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "P1M",
+      "label": "Multiple choice · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "P1N",
+      "label": "Short questions · 30 marks",
+      "take": 10,
+      "points": 3
+     },
+     {
+      "id": "P1O4",
+      "label": "Proof and technique · 4-mark questions · 16 marks",
+      "take": 4
+     },
+     {
+      "id": "P1O6",
+      "label": "6-mark questions · 24 marks",
+      "take": 4
+     },
+     {
+      "id": "P1O8",
+      "label": "8-mark questions · 16 marks",
+      "take": 2
+     },
+     {
+      "id": "P1O11",
+      "label": "Problem solving · 11 marks",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Pure and mechanics · 100 marks",
+    "minutes": 120,
+    "marks": 100,
+    "total": 100,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      11,
+      "E"
+     ],
+     [
+      21,
+      "D"
+     ],
+     [
+      33,
+      "C"
+     ],
+     [
+      44,
+      "B"
+     ],
+     [
+      56,
+      "A"
+     ],
+     [
+      71,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "AM",
+      "label": "Section A · Pure · multiple choice · 2 marks",
+      "take": 2,
+      "points": 1
+     },
+     {
+      "id": "AN",
+      "label": "Section A · Pure · short questions · 18 marks",
+      "take": 6,
+      "points": 3
+     },
+     {
+      "id": "A6",
+      "label": "Section A · Pure · 6-mark questions · 18 marks",
+      "take": 3
+     },
+     {
+      "id": "A12",
+      "label": "Section A · Pure · 12-mark question",
+      "take": 1
+     },
+     {
+      "id": "MM",
+      "label": "Section B · Mechanics · multiple choice · 2 marks",
+      "take": 2,
+      "points": 1
+     },
+     {
+      "id": "MN",
+      "label": "Section B · Mechanics · short questions · 18 marks",
+      "take": 6,
+      "points": 3
+     },
+     {
+      "id": "M6",
+      "label": "Section B · Mechanics · 6-mark questions · 18 marks",
+      "take": 3
+     },
+     {
+      "id": "M12",
+      "label": "Section B · Mechanics · 12-mark question",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper3",
+    "label": "Paper 3 · Pure and statistics · 100 marks",
+    "minutes": 120,
+    "marks": 100,
+    "total": 100,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      11,
+      "E"
+     ],
+     [
+      21,
+      "D"
+     ],
+     [
+      33,
+      "C"
+     ],
+     [
+      44,
+      "B"
+     ],
+     [
+      56,
+      "A"
+     ],
+     [
+      71,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "AM",
+      "label": "Section A · Pure · multiple choice · 2 marks",
+      "take": 2,
+      "points": 1
+     },
+     {
+      "id": "AN",
+      "label": "Section A · Pure · short questions · 18 marks",
+      "take": 6,
+      "points": 3
+     },
+     {
+      "id": "A6",
+      "label": "Section A · Pure · 6-mark questions · 18 marks",
+      "take": 3
+     },
+     {
+      "id": "A12",
+      "label": "Section A · Pure · 12-mark question",
+      "take": 1
+     },
+     {
+      "id": "SM",
+      "label": "Section B · Statistics · multiple choice · 2 marks",
+      "take": 2,
+      "points": 1
+     },
+     {
+      "id": "SN",
+      "label": "Section B · Statistics · short questions · 18 marks",
+      "take": 6,
+      "points": 3
+     },
+     {
+      "id": "S6",
+      "label": "Section B · Statistics · 6-mark questions · 18 marks",
+      "take": 3
+     },
+     {
+      "id": "S12",
+      "label": "Section B · Statistics · 12-mark question",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "algebra",
+   "title": "Pure · Proof, algebra, functions, coordinate geometry and vectors",
+   "lesson": {
+    "summary": "The foundations of A-level pure mathematics: proof, algebraic manipulation, functions and their graphs, coordinate geometry (lines and circles) and vectors.",
+    "keyPoints": [
+     "Proof: deduction, exhaustion, counter-example, contradiction.",
+     "Factor and remainder theorems; partial fractions; composite and inverse functions; modulus; transformations.",
+     "Circles: (x − a)² + (y − b)² = r²; discriminant b² − 4ac.",
+     "Vectors in 2D and 3D: magnitude, unit vectors, position vectors."
+    ],
+    "formulas": [
+     "b² − 4ac > 0 two roots · = 0 one · < 0 none",
+     "|a| = √(x² + y² + z²)"
+    ],
+    "example": "Always finish a proof with a concluding statement."
+   }
+  },
+  {
+   "id": "sequences",
+   "title": "Pure · Sequences, series and the binomial expansion",
+   "lesson": {
+    "summary": "Arithmetic and geometric sequences and series, sigma notation, recurrence relations and binomial expansions for any rational power.",
+    "keyPoints": [
+     "Arithmetic: uₙ = a + (n − 1)d, Sₙ = n/2[2a + (n − 1)d].",
+     "Geometric: uₙ = ar^(n − 1), Sₙ = a(1 − rⁿ)/(1 − r), S∞ = a/(1 − r) for |r| < 1.",
+     "Binomial: (a + b)ⁿ with ⁿCᵣ; (1 + x)ⁿ for rational n is valid for |x| < 1.",
+     "Recurrence relations: increasing, decreasing, periodic sequences."
+    ],
+    "formulas": [
+     "ⁿCᵣ = n! ÷ (r!(n − r)!)"
+    ],
+    "example": "Check the validity condition whenever n is negative or a fraction."
+   }
+  },
+  {
+   "id": "trigonometry",
+   "title": "Pure · Trigonometry",
+   "lesson": {
+    "summary": "Radians, arc length and sector area, identities, compound and double angles, R cos(x ± α), and solving trigonometric equations.",
+    "keyPoints": [
+     "Arc length rθ, sector area ½r²θ (θ in radians).",
+     "sin²θ + cos²θ ≡ 1; 1 + tan²θ ≡ sec²θ; 1 + cot²θ ≡ cosec²θ.",
+     "sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A.",
+     "a cos x + b sin x = R cos(x − α), with R = √(a² + b²)."
+    ],
+    "formulas": [
+     "sin(A ± B) = sin A cos B ± cos A sin B",
+     "cos(A ± B) = cos A cos B ∓ sin A sin B"
+    ],
+    "example": "Adjust the interval when solving for multiple angles like 2x or 3θ."
+   }
+  },
+  {
+   "id": "exponentials",
+   "title": "Pure · Exponentials and logarithms",
+   "lesson": {
+    "summary": "Exponential functions, natural logarithms, the laws of logs, solving equations, modelling growth and decay, and using log graphs to estimate parameters.",
+    "keyPoints": [
+     "log a + log b = log ab; log a − log b = log (a/b); n log a = log aⁿ.",
+     "eˣ and ln x are inverse functions.",
+     "Growth and decay models: N = N₀e^(kt).",
+     "y = axⁿ gives log y = log a + n log x; y = abˣ gives log y = log a + x log b."
+    ],
+    "formulas": [
+     "aˣ = b ⟹ x = ln b ÷ ln a"
+    ],
+    "example": "Reject solutions that make a logarithm of a negative number."
+   }
+  },
+  {
+   "id": "differentiation",
+   "title": "Pure · Differentiation",
+   "lesson": {
+    "summary": "Differentiation from first principles, standard derivatives, the chain, product and quotient rules, implicit and parametric differentiation, and applications to tangents, normals, stationary points and optimisation.",
+    "keyPoints": [
+     "d/dx xⁿ = nx^(n − 1); eᵏˣ → keᵏˣ; ln x → 1/x; sin kx → k cos kx; cos kx → −k sin kx.",
+     "Chain, product and quotient rules.",
+     "Parametric: dy/dx = (dy/dt) ÷ (dx/dt); implicit: differentiate y terms with dy/dx.",
+     "Stationary points: dy/dx = 0; second derivative test; points of inflection."
+    ],
+    "formulas": [
+     "Product rule: (uv)′ = u′v + uv′",
+     "Quotient rule: (u/v)′ = (u′v − uv′)/v²"
+    ],
+    "example": "Normal gradient = −1 ÷ tangent gradient."
+   }
+  },
+  {
+   "id": "integration",
+   "title": "Pure · Integration and numerical methods",
+   "lesson": {
+    "summary": "Integration as the reverse of differentiation, definite integrals and areas, substitution and integration by parts, differential equations, and numerical methods.",
+    "keyPoints": [
+     "∫xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1); ∫1/x dx = ln|x| + c.",
+     "Substitution and integration by parts.",
+     "Separable differential equations, with modelling contexts.",
+     "Numerical methods: sign change, iteration, Newton–Raphson, the trapezium rule."
+    ],
+    "formulas": [
+     "∫u dv = uv − ∫v du",
+     "Newton–Raphson: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)"
+    ],
+    "example": "Areas below the x-axis come out negative — split the integral."
+   }
+  },
+  {
+   "id": "mechanics",
+   "title": "Paper 2B · Mechanics",
+   "lesson": {
+    "summary": "Kinematics, forces and Newton's laws, connected particles, friction, projectiles and moments. Use g = 9.8 m/s² unless told otherwise.",
+    "keyPoints": [
+     "suvat equations for constant acceleration; calculus for variable acceleration.",
+     "Newton's second law F = ma; resolving forces; equilibrium.",
+     "Friction F ≤ μR; connected particles over pulleys.",
+     "Projectiles: horizontal and vertical motion are independent; moments about a point."
+    ],
+    "formulas": [
+     "v = u + at · s = ut + ½at² · v² = u² + 2as · s = ½(u + v)t"
+    ],
+    "example": "Draw a force diagram first."
+   }
+  },
+  {
+   "id": "statistics",
+   "title": "Paper 3B · Statistics",
+   "lesson": {
+    "summary": "Sampling, data presentation, probability, the binomial and normal distributions, and hypothesis testing (binomial proportion, normal mean, correlation).",
+    "keyPoints": [
+     "Sampling methods: simple random, systematic, stratified, quota, opportunity.",
+     "Probability: P(A ∪ B) = P(A) + P(B) − P(A ∩ B); independence; conditional probability.",
+     "Binomial B(n, p): mean np, variance np(1 − p). Normal N(μ, σ²): z = (x − μ)/σ.",
+     "Hypothesis tests: H₀, H₁, significance level, critical region, conclusion in context."
+    ],
+    "formulas": [
+     "P(B | A) = P(A ∩ B) ÷ P(A)",
+     "X̄ ~ N(μ, σ²/n)"
+    ],
+    "example": "Conclusions: ‘there is (in)sufficient evidence that…’, in context."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "AQA A-level Mathematics has three papers, each 2 hours and 100 marks: Paper 1 pure; Paper 2 pure and mechanics; Paper 3 pure and statistics. Numeric answers are checked instantly; longer answers are self-marked with method and accuracy checklists.",
+    "keyPoints": [
+     "About 1.2 minutes per mark.",
+     "Show full working — method marks are awarded even if the final answer is wrong.",
+     "Give answers to 3 significant figures unless told otherwise."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of the three papers and change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m1",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "What is the range of f(x) = x² + 3, x ∈ ℝ?",
+   "choices": [
+    "f(x) > 3",
+    "f(x) ≥ 0",
+    "f(x) ∈ ℝ",
+    "f(x) ≥ 3"
+   ],
+   "correct": 3,
+   "explanation": "x² ≥ 0 for all real x, so x² + 3 ≥ 3, with equality at x = 0."
+  },
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m2",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "The graph of y = f(x) is transformed to y = f(x − 2). Which describes the transformation?",
+   "choices": [
+    "a translation by the vector (2, 0)",
+    "a stretch, scale factor 2, parallel to the x-axis",
+    "a translation by the vector (0, 2)",
+    "a translation by the vector (−2, 0)"
+   ],
+   "correct": 0,
+   "explanation": "Replacing x by x − a translates the graph a units in the positive x-direction."
+  },
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m3",
+   "type": "single",
+   "chapter": "trigonometry",
+   "prompt": "What is the period of y = tan 2x, where x is in degrees?",
+   "choices": [
+    "180°",
+    "45°",
+    "90°",
+    "360°"
+   ],
+   "correct": 2,
+   "explanation": "tan x has period 180°; tan 2x repeats twice as often, so its period is 90°."
+  },
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m4",
+   "type": "single",
+   "chapter": "exponentials",
+   "prompt": "Which expression is equal to log a + log b − log c?",
+   "choices": [
+    "(log a)(log b) ÷ log c",
+    "log (ab/c)",
+    "log (a + b − c)",
+    "log (ab) ÷ log c"
+   ],
+   "correct": 1,
+   "explanation": "Adding logs multiplies, subtracting divides: log a + log b − log c = log (ab/c)."
+  },
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m5",
+   "type": "single",
+   "chapter": "differentiation",
+   "prompt": "What is the derivative of e^(3x)?",
+   "choices": [
+    "3x e^(3x − 1)",
+    "e^(3x)",
+    "e^(3x) ÷ 3",
+    "3e^(3x)"
+   ],
+   "correct": 3,
+   "explanation": "Chain rule: d/dx e^(kx) = k e^(kx)."
+  },
+  {
+   "part": "AM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m6",
+   "type": "single",
+   "chapter": "integration",
+   "prompt": "Which of these is ∫ cos 2x dx?",
+   "choices": [
+    "−½ sin 2x + c",
+    "2 sin 2x + c",
+    "½ sin 2x + c",
+    "sin 2x + c"
+   ],
+   "correct": 2,
+   "explanation": "Differentiate ½ sin 2x to check: ½ × 2 cos 2x = cos 2x."
+  },
+  {
+   "part": "AM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m7",
+   "type": "single",
+   "chapter": "sequences",
+   "prompt": "For which values of x is the binomial expansion of (1 − 2x)^(−1) valid?",
+   "choices": [
+    "|x| < ½",
+    "|x| < 1",
+    "|x| < 2",
+    "all real x"
+   ],
+   "correct": 0,
+   "explanation": "The expansion of (1 + y)ⁿ for non-integer or negative n is valid for |y| < 1; here |2x| < 1."
+  },
+  {
+   "part": "AM",
+   "difficulty": 2,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m8",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Which value of n is a counter-example to the statement “n² + n + 41 is prime for every positive integer n”?",
+   "choices": [
+    "n = 1",
+    "n = 39",
+    "n = 10",
+    "n = 40"
+   ],
+   "correct": 3,
+   "explanation": "40² + 40 + 41 = 1681 = 41², which is not prime. The other values give 43, 151 and 1601, which are prime."
+  },
+  {
+   "part": "AM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m9",
+   "type": "single",
+   "chapter": "differentiation",
+   "prompt": "At a stationary point of a curve, d²y/dx² > 0. What type of stationary point is it?",
+   "choices": [
+    "a minimum",
+    "a maximum",
+    "a point of inflection",
+    "it cannot be a stationary point"
+   ],
+   "correct": 0,
+   "explanation": "A positive second derivative means the gradient is increasing, so the curve is concave up: a minimum."
+  },
+  {
+   "part": "P1M",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-m10",
+   "type": "single",
+   "chapter": "trigonometry",
+   "prompt": "Which expression is identical to sec²θ?",
+   "choices": [
+    "tan²θ − 1",
+    "1 + cot²θ",
+    "1 + tan²θ",
+    "1 − tan²θ"
+   ],
+   "correct": 2,
+   "explanation": "Divide sin²θ + cos²θ ≡ 1 by cos²θ."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a1",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Find the remainder when f(x) = 2x³ − 3x² + 4x − 5 is divided by (x − 2).",
+   "answer": 7,
+   "explanation": "Remainder theorem: f(2) = 16 − 12 + 8 − 5 = 7."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a2",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "The circle C has equation x² + y² − 6x + 8y − 11 = 0. Find the radius of C.",
+   "answer": 6,
+   "explanation": "Complete the square: (x − 3)² + (y + 4)² = 11 + 9 + 16 = 36, so r = 6."
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a3",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "f(x) = 3x − 1 and g(x) = x² + 2. Find fg(2).",
+   "answer": 17,
+   "explanation": "g(2) = 6, then f(6) = 17. fg means apply g first."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a4",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "The equation x² + kx + 9 = 0 has equal roots, and k > 0. Find k.",
+   "answer": 6,
+   "explanation": "Equal roots: b² − 4ac = 0, so k² = 36 and k = 6."
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a5",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "The straight line through A(1, 3) and B(5, 11) crosses the y-axis at P. Find the y-coordinate of P.",
+   "answer": 1,
+   "explanation": "Gradient = 8 ÷ 4 = 2; y − 3 = 2(x − 1) gives y = 2x + 1, so P = (0, 1)."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a6",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "a = 3i − 4j + 12k. Find |a|.",
+   "answer": 13,
+   "explanation": "|a| = √(9 + 16 + 144) = √169 = 13."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a7",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "f(x) = (2x + 5)/(x − 1), x ≠ 1. Find f^(−1)(3).",
+   "answer": 8,
+   "explanation": "Solve f(y) = 3: 2y + 5 = 3y − 3, so y = 8. Check: f(8) = 21 ÷ 7 = 3."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-a8",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "(x + 7)/((x − 1)(x + 2)) ≡ A/(x − 1) + B/(x + 2). Find the value of A.",
+   "answer": "8/3",
+   "explanation": "Cover-up: put x = 1, A = 8 ÷ 3 = 8/3 (and B = −5/3).",
+   "accept": [
+    2.6666666666666665
+   ],
+   "tolerance": 0.005
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s1",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "An arithmetic series has first term 7 and common difference 4. Find the sum of the first 20 terms.",
+   "answer": 900,
+   "explanation": "S₂₀ = 20/2 × (2 × 7 + 19 × 4) = 10 × 90 = 900."
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s2",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "A geometric series has first term 48 and common ratio 0.75. Find its sum to infinity.",
+   "answer": 192,
+   "explanation": "S∞ = a ÷ (1 − r) = 48 ÷ 0.25 = 192."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s3",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "Find the coefficient of x³ in the expansion of (2 + x)⁷.",
+   "answer": 560,
+   "explanation": "⁷C₃ × 2⁴ = 35 × 16 = 560."
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s4",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "A sequence is defined by u₁ = 2 and uₙ₊₁ = 3uₙ − 1. Find u₄.",
+   "answer": 41,
+   "explanation": "u₂ = 5, u₃ = 14, u₄ = 41."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s5",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "Evaluate the sum of (3r + 2) for r = 1 to 30.",
+   "answer": 1455,
+   "explanation": "3 × (30 × 31 ÷ 2) + 30 × 2 = 1395 + 60 = 1455.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1N",
+   "difficulty": 3,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-s6",
+   "type": "numeric",
+   "chapter": "sequences",
+   "prompt": "Find the coefficient of x² in the binomial expansion of (1 + 4x)^½.",
+   "answer": -2,
+   "explanation": "(½)(−½) ÷ 2! × (4x)² = −⅛ × 16x² = −2x²."
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t1",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "A sector of a circle of radius 8 cm has an angle of 1.2 radians. Find its area in cm².",
+   "answer": 38.4,
+   "explanation": "Area = ½r²θ = ½ × 64 × 1.2 = 38.4 cm²."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t2",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "Find the arc length of a sector with radius 5 cm and angle 0.8 radians.",
+   "answer": 4,
+   "explanation": "Arc length = rθ = 5 × 0.8 = 4 cm."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t3",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "Given that sin θ = 3/5 and θ is acute, find the exact value of tan θ.",
+   "answer": "3/4",
+   "explanation": "Using a 3-4-5 triangle, cos θ = 4/5, so tan θ = 3/4.",
+   "accept": [
+    0.75
+   ]
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t4",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "3 sin x + 4 cos x is written in the form R sin(x + α), where R > 0. Find R.",
+   "answer": 5,
+   "explanation": "R = √(3² + 4²) = 5."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t5",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "Solve sin 2x = 0.5 for 0° < x < 90°. Give the larger solution in degrees.",
+   "answer": 75,
+   "explanation": "2x = 30° or 150°, so x = 15° or 75°."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-t6",
+   "type": "numeric",
+   "chapter": "trigonometry",
+   "prompt": "Given that cos θ = 1/3, find the exact value of cos 2θ.",
+   "answer": "-7/9",
+   "explanation": "cos 2θ = 2cos²θ − 1 = 2/9 − 1 = −7/9.",
+   "accept": [
+    -0.7777777777777778
+   ],
+   "tolerance": 0.005
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e1",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "Solve 3ˣ = 20, giving x to 3 significant figures.",
+   "answer": 2.73,
+   "explanation": "x = ln 20 ÷ ln 3 = 2.7268… ≈ 2.73.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e2",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "Solve log₂ x + log₂ (x − 2) = 3.",
+   "answer": 4,
+   "explanation": "log₂ [x(x − 2)] = 3, so x² − 2x − 8 = 0, x = 4 or −2; reject −2 because log₂ of a negative number is undefined."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e3",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "A population of bacteria is modelled by P = 500e^(0.3t), where t is in hours. Find the time when P = 2000, to 3 significant figures.",
+   "answer": 4.62,
+   "explanation": "e^(0.3t) = 4, so t = ln 4 ÷ 0.3 = 4.62 hours.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e4",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "Find the exact value of log₃ 81 + log₅ (1/25).",
+   "answer": 2,
+   "explanation": "log₃ 81 = 4 and log₅ (1/25) = −2."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 3,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e5",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "Solve e^(2x) − 5eˣ + 6 = 0. Give the larger solution to 3 significant figures.",
+   "answer": 1.1,
+   "explanation": "(eˣ − 2)(eˣ − 3) = 0, so x = ln 2 or ln 3; ln 3 = 1.0986… ≈ 1.10.",
+   "accept": [
+    "1.10"
+   ],
+   "tolerance": 0.002
+  },
+  {
+   "part": "AN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-e6",
+   "type": "numeric",
+   "chapter": "exponentials",
+   "prompt": "The value of a car after t years is modelled by V = 12000 × 0.85ᵗ pounds. Find V when t = 3.",
+   "answer": 7369.5,
+   "explanation": "12,000 × 0.85³ = 12,000 × 0.614125 = £7,369.50.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d1",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "y = x³ − 6x² + 9x + 2. Find the gradient of the curve when x = 4.",
+   "answer": 9,
+   "explanation": "dy/dx = 3x² − 12x + 9 = 48 − 48 + 9 = 9."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d2",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "Find the x-coordinate of the minimum point of y = x³ − 6x² + 9x + 2.",
+   "answer": 3,
+   "explanation": "dy/dx = 3(x − 1)(x − 3) = 0; d²y/dx² = 6x − 12 is positive at x = 3, so x = 3 is the minimum."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d3",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "y = x²eˣ. Find dy/dx when x = 1, to 3 significant figures.",
+   "answer": 8.15,
+   "explanation": "Product rule: dy/dx = 2xeˣ + x²eˣ = 3e ≈ 8.15 at x = 1.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d4",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "y = ln(3x² + 1). Find dy/dx when x = 1.",
+   "answer": 1.5,
+   "explanation": "dy/dx = 6x ÷ (3x² + 1) = 6 ÷ 4 = 1.5."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d5",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "y = sin 2x. Find dy/dx when x = π/6.",
+   "answer": 1,
+   "explanation": "dy/dx = 2 cos 2x = 2 cos (π/3) = 2 × ½ = 1."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d6",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "A curve has parametric equations x = t², y = 2t³. Find dy/dx when t = 2.",
+   "answer": 6,
+   "explanation": "dy/dx = (dy/dt) ÷ (dx/dt) = 6t² ÷ 2t = 3t = 6."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 3,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-d7",
+   "type": "numeric",
+   "chapter": "differentiation",
+   "prompt": "A curve has equation x² + 3xy + y² = 11. Find dy/dx at the point (1, 2).",
+   "answer": "-8/7",
+   "explanation": "2x + 3y + 3x(dy/dx) + 2y(dy/dx) = 0, so 8 + 7(dy/dx) = 0 and dy/dx = −8/7.",
+   "accept": [
+    -1.1428571428571428
+   ],
+   "tolerance": 0.005
+  },
+  {
+   "part": "P1N",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i1",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Evaluate the integral of (3x² − 2x) from x = 1 to x = 3.",
+   "answer": 18,
+   "explanation": "[x³ − x²] from 1 to 3 = (27 − 9) − (1 − 1) = 18."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i2",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Evaluate the integral of e^(2x) from x = 0 to x = 2, giving your answer to 3 significant figures.",
+   "answer": 26.8,
+   "explanation": "[½e^(2x)] from 0 to 2 = ½(e⁴ − 1) = 26.799… ≈ 26.8.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i3",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Evaluate the integral of 1/√x from x = 1 to x = 4.",
+   "answer": 2,
+   "explanation": "[2√x] from 1 to 4 = 4 − 2 = 2."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i4",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Find the exact area of the region enclosed by the curve y = x(4 − x) and the x-axis.",
+   "answer": "32/3",
+   "explanation": "The curve meets the axis at 0 and 4: ∫₀⁴ (4x − x²) dx = 32 − 64/3 = 32/3.",
+   "accept": [
+    10.666666666666666
+   ],
+   "tolerance": 0.005
+  },
+  {
+   "part": "P1N",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i5",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Use the trapezium rule with 4 strips to estimate the integral of √(1 + x²) from x = 0 to x = 2. Give your answer to 3 significant figures.",
+   "answer": 2.98,
+   "explanation": "h = 0.5; ½ × 0.5 × [1 + √5 + 2(√1.25 + √2 + √3.25)] = 2.9765… ≈ 2.98 (an overestimate; the exact value is 2.958…).",
+   "tolerance": 0.002
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i6",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "f(x) = x³ − 2x − 5. Use one iteration of the Newton–Raphson method with x₀ = 2 to find x₁.",
+   "answer": 2.1,
+   "explanation": "f(2) = −1, f′(x) = 3x² − 2 so f′(2) = 10; x₁ = 2 − (−1)/10 = 2.1."
+  },
+  {
+   "part": "P1N",
+   "difficulty": 3,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i7",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "Use integration by parts to evaluate the integral of xeˣ from x = 0 to x = 1.",
+   "answer": 1,
+   "explanation": "∫xeˣ dx = xeˣ − eˣ; [xeˣ − eˣ] from 0 to 1 = 0 − (−1) = 1."
+  },
+  {
+   "part": "AN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-i8",
+   "type": "numeric",
+   "chapter": "integration",
+   "prompt": "dy/dx = 2y and y = 3 when x = 0. Find y when x = 1, to 3 significant figures.",
+   "answer": 22.2,
+   "explanation": "Separating variables gives y = 3e^(2x), so y(1) = 3e² = 22.17… ≈ 22.2.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o41",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Prove that (n + 1)² − (n − 1)² is a multiple of 4 for all integers n.",
+   "barem": [
+    {
+     "text": "M1 A1: expands correctly, n² + 2n + 1 − (n² − 2n + 1)",
+     "points": 2
+    },
+    {
+     "text": "A1 A1: simplifies to 4n and concludes that 4n is a multiple of 4 for all integers n",
+     "points": 2
+    }
+   ],
+   "explanation": "A proof needs a clear concluding statement."
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o42",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Prove by contradiction that √2 is irrational.",
+   "barem": [
+    {
+     "text": "Assumes √2 = a/b, where a and b are integers with no common factor",
+     "points": 1
+    },
+    {
+     "text": "Deduces a² = 2b², so a² and therefore a is even",
+     "points": 1
+    },
+    {
+     "text": "Writes a = 2k, giving b² = 2k², so b is also even",
+     "points": 1
+    },
+    {
+     "text": "States the contradiction (a and b share the factor 2) and concludes that √2 is irrational",
+     "points": 1
+    }
+   ],
+   "explanation": "Proof by contradiction starts by assuming the opposite."
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o43",
+   "type": "open",
+   "chapter": "sequences",
+   "prompt": "Prove that the sum of the first n terms of an arithmetic series is Sₙ = n/2 [2a + (n − 1)d].",
+   "barem": [
+    {
+     "text": "Writes Sₙ forwards, a + (a + d) + … + [a + (n − 1)d], and backwards",
+     "points": 2
+    },
+    {
+     "text": "Adds the two to get 2Sₙ = n[2a + (n − 1)d] and divides by 2",
+     "points": 2
+    }
+   ],
+   "explanation": "This proof is on the specification."
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o44",
+   "type": "open",
+   "chapter": "differentiation",
+   "prompt": "Prove from first principles that the derivative of x² is 2x.",
+   "barem": [
+    {
+     "text": "Writes the gradient of a chord: [(x + h)² − x²] ÷ h",
+     "points": 1
+    },
+    {
+     "text": "Simplifies to (2xh + h²) ÷ h = 2x + h",
+     "points": 2
+    },
+    {
+     "text": "Lets h → 0 to obtain 2x, with correct limit notation",
+     "points": 1
+    }
+   ],
+   "explanation": "Differentiation from first principles uses the limit of a chord gradient."
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o45",
+   "type": "open",
+   "chapter": "trigonometry",
+   "prompt": "Prove the identity (1 − cos 2θ) ÷ sin 2θ ≡ tan θ.",
+   "barem": [
+    {
+     "text": "Uses cos 2θ = 1 − 2sin²θ",
+     "points": 1
+    },
+    {
+     "text": "Uses sin 2θ = 2 sin θ cos θ",
+     "points": 1
+    },
+    {
+     "text": "Obtains 2sin²θ ÷ (2 sin θ cos θ)",
+     "points": 1
+    },
+    {
+     "text": "Simplifies to sin θ ÷ cos θ = tan θ, completing the proof",
+     "points": 1
+    }
+   ],
+   "explanation": "Work on one side only."
+  },
+  {
+   "part": "P1O4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-alevel-math-o46",
+   "type": "open",
+   "chapter": "integration",
+   "prompt": "Find ∫ x cos x dx.",
+   "barem": [
+    {
+     "text": "Chooses u = x and dv/dx = cos x, so v = sin x",
+     "points": 1
+    },
+    {
+     "text": "Applies the formula: x sin x − ∫ sin x dx",
+     "points": 1
+    },
+    {
+     "text": "Correct result: x sin x + cos x",
+     "points": 1
+    },
+    {
+     "text": "Includes + c",
+     "points": 1
+    }
+   ],
+   "explanation": "Integration by parts: ∫u dv = uv − ∫v du."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o61",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve the simultaneous equations y = 2x − 1 and x² + y² = 13.",
+   "barem": [
+    {
+     "text": "M1 A1: substitutes to obtain 5x² − 4x − 12 = 0",
+     "points": 2
+    },
+    {
+     "text": "M1 A1: solves to get x = 2 or x = −6/5",
+     "points": 2
+    },
+    {
+     "text": "A1 A1: corresponding y values, y = 3 and y = −17/5",
+     "points": 2
+    }
+   ],
+   "explanation": "The line meets the circle at (2, 3) and (−1.2, −3.4)."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o62",
+   "type": "open",
+   "chapter": "exponentials",
+   "prompt": "The temperature of a cup of tea t minutes after it is made is modelled by T = 20 + 70e^(−0.05t) °C. (a) Find the initial temperature. (b) Find the time taken for the tea to cool to 50 °C. (c) State the long-term temperature predicted by the model and give one limitation of the model.",
+   "barem": [
+    {
+     "text": "(a) 90 °C",
+     "points": 1
+    },
+    {
+     "text": "(b) M1 A1: 70e^(−0.05t) = 30, taking logs: t = 20 ln(7/3)",
+     "points": 2
+    },
+    {
+     "text": "(b) A1: t ≈ 16.9 minutes",
+     "points": 1
+    },
+    {
+     "text": "(c) 20 °C, the room temperature",
+     "points": 1
+    },
+    {
+     "text": "(c) A limitation, e.g. the room temperature may change, or the tea is drunk or reheated",
+     "points": 1
+    }
+   ],
+   "explanation": "t = 20 ln(7/3) = 16.95 minutes."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o63",
+   "type": "open",
+   "chapter": "trigonometry",
+   "prompt": "Solve 2sin²x + 3cos x − 3 = 0 for 0° ≤ x < 360°.",
+   "barem": [
+    {
+     "text": "M1 A1: uses sin²x = 1 − cos²x to get 2cos²x − 3cos x + 1 = 0",
+     "points": 2
+    },
+    {
+     "text": "M1 A1: solves: cos x = 1 or cos x = ½",
+     "points": 2
+    },
+    {
+     "text": "A1 A1: x = 0°, 60°, 300°",
+     "points": 2
+    }
+   ],
+   "explanation": "Don't forget x = 0° from cos x = 1."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o64",
+   "type": "open",
+   "chapter": "differentiation",
+   "prompt": "A closed cylinder has volume 500 cm³ and radius r cm. (a) Show that its surface area is A = 2πr² + 1000/r. (b) Find the minimum value of A, justifying that it is a minimum.",
+   "barem": [
+    {
+     "text": "(a) Uses h = 500 ÷ (πr²) and substitutes into A = 2πr² + 2πrh",
+     "points": 2
+    },
+    {
+     "text": "(b) dA/dr = 4πr − 1000/r² = 0, giving r = ∛(250/π) ≈ 4.30",
+     "points": 2
+    },
+    {
+     "text": "(b) A ≈ 349 cm², with d²A/dr² = 4π + 2000/r³ > 0, so a minimum",
+     "points": 2
+    }
+   ],
+   "explanation": "A = 348.7 cm² when r = 4.30 cm."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o65",
+   "type": "open",
+   "chapter": "integration",
+   "prompt": "Find the area of the finite region enclosed by the curve y = x² and the line y = x + 2.",
+   "barem": [
+    {
+     "text": "M1 A1: finds the intersections x = −1 and x = 2",
+     "points": 2
+    },
+    {
+     "text": "M1: sets up the integral of (x + 2 − x²) from −1 to 2",
+     "points": 2
+    },
+    {
+     "text": "A1 A1: correct integration and area = 9/2",
+     "points": 2
+    }
+   ],
+   "explanation": "[x²/2 + 2x − x³/3] from −1 to 2 = 10/3 − (−7/6) = 9/2."
+  },
+  {
+   "part": "P1O6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-o66",
+   "type": "open",
+   "chapter": "sequences",
+   "prompt": "The second term of a geometric series is 12 and the fifth term is 40.5. Find (a) the common ratio, (b) the first term, (c) the sum of the first 10 terms, to 3 significant figures.",
+   "barem": [
+    {
+     "text": "(a) M1 A1: r³ = 40.5 ÷ 12 = 3.375, so r = 1.5",
+     "points": 2
+    },
+    {
+     "text": "(b) a = 12 ÷ 1.5 = 8",
+     "points": 2
+    },
+    {
+     "text": "(c) M1 A1: S₁₀ = 8(1.5¹⁰ − 1) ÷ 0.5 ≈ 907",
+     "points": 2
+    }
+   ],
+   "explanation": "S₁₀ = 906.64…, which rounds to 907."
+  },
+  {
+   "part": "P1O8",
+   "difficulty": 3,
+   "time": 840,
+   "points": 5,
+   "id": "gb-alevel-math-o81",
+   "type": "open",
+   "chapter": "differentiation",
+   "prompt": "The curve C has equation y = x³ − 3x² − 9x + 5. (a) Find the coordinates of the stationary points of C and determine their nature. (b) Find the equation of the tangent to C at the point where x = 1.",
+   "barem": [
+    {
+     "text": "(a) dy/dx = 3x² − 6x − 9 = 3(x − 3)(x + 1) = 0, so x = −1 or x = 3",
+     "points": 2
+    },
+    {
+     "text": "(a) Points (−1, 10) and (3, −22)",
+     "points": 2
+    },
+    {
+     "text": "(a) d²y/dx² = 6x − 6: negative at x = −1 (maximum), positive at x = 3 (minimum)",
+     "points": 2
+    },
+    {
+     "text": "(b) At x = 1, y = −6 and gradient −12, so the tangent is y = −12x + 6",
+     "points": 2
+    }
+   ],
+   "explanation": "Check the nature with the second derivative or the gradient either side."
+  },
+  {
+   "part": "P1O8",
+   "difficulty": 3,
+   "time": 840,
+   "points": 5,
+   "id": "gb-alevel-math-o82",
+   "type": "open",
+   "chapter": "trigonometry",
+   "prompt": "(a) Express 5 cos x − 12 sin x in the form R cos(x + α), where R > 0 and 0° < α < 90°. (b) Hence solve 5 cos x − 12 sin x = 6.5 for 0° ≤ x < 360°.",
+   "barem": [
+    {
+     "text": "(a) R = 13",
+     "points": 2
+    },
+    {
+     "text": "(a) tan α = 12/5, α = 67.4°",
+     "points": 2
+    },
+    {
+     "text": "(b) cos(x + 67.4°) = 0.5, so x + 67.4° = 60°, 300°, 420°",
+     "points": 2
+    },
+    {
+     "text": "(b) x = 232.6°, 352.6°",
+     "points": 2
+    }
+   ],
+   "explanation": "x + α must lie between 67.4° and 427.4°."
+  },
+  {
+   "part": "P1O8",
+   "difficulty": 3,
+   "time": 840,
+   "points": 5,
+   "id": "gb-alevel-math-o83",
+   "type": "open",
+   "chapter": "integration",
+   "prompt": "Use the substitution u = 1 + x² to evaluate the integral of x(1 + x²)³ from x = 0 to x = 2.",
+   "barem": [
+    {
+     "text": "du = 2x dx, so x dx = ½ du",
+     "points": 2
+    },
+    {
+     "text": "Changes the limits to u = 1 and u = 5",
+     "points": 2
+    },
+    {
+     "text": "Integrates: ½ × [u⁴/4] = u⁴/8",
+     "points": 2
+    },
+    {
+     "text": "Evaluates (625 − 1) ÷ 8 = 78",
+     "points": 2
+    }
+   ],
+   "explanation": "Remember to change the limits, or substitute back."
+  },
+  {
+   "part": "P1O11",
+   "difficulty": 3,
+   "time": 1080,
+   "points": 5,
+   "id": "gb-alevel-math-o111",
+   "type": "open",
+   "chapter": "integration",
+   "prompt": "Water leaks from a tank. The rate of decrease of the volume V litres is proportional to √V. Initially V = 900, and after 10 minutes V = 400. (a) Form a differential equation and solve it to show that V = (30 − t)². (b) Find the volume after 20 minutes. (c) Find when the tank is empty, and comment on the model.",
+   "barem": [
+    {
+     "text": "(a) Forms dV/dt = −k√V",
+     "points": 2
+    },
+    {
+     "text": "(a) Separates and integrates: 2√V = −kt + c",
+     "points": 3
+    },
+    {
+     "text": "(a) Uses the conditions: c = 60, k = 2, so √V = 30 − t",
+     "points": 2
+    },
+    {
+     "text": "(a) V = (30 − t)², and (b) V = 100 litres after 20 minutes",
+     "points": 2
+    },
+    {
+     "text": "(c) Empty after 30 minutes; comment, e.g. the model is not valid for t > 30",
+     "points": 2
+    }
+   ],
+   "explanation": "With √V = 30 − t, V(20) = 10² = 100."
+  },
+  {
+   "part": "P1O11",
+   "difficulty": 3,
+   "time": 1080,
+   "points": 5,
+   "id": "gb-alevel-math-o112",
+   "type": "open",
+   "chapter": "differentiation",
+   "prompt": "The curve C has parametric equations x = 3t², y = 6t. (a) Find a Cartesian equation for C. (b) Find the equation of the normal to C at the point where t = 2. (c) The normal meets C again at Q. Find the coordinates of Q.",
+   "barem": [
+    {
+     "text": "(a) y² = 12x",
+     "points": 2
+    },
+    {
+     "text": "(b) dy/dx = 6 ÷ 6t = 1/t = ½ at t = 2; point (12, 12)",
+     "points": 2
+    },
+    {
+     "text": "(b) Normal gradient −2: y = −2x + 36",
+     "points": 2
+    },
+    {
+     "text": "(c) Substitutes: 6t = −6t² + 36, so t² + t − 6 = 0, t = −3 or t = 2",
+     "points": 3
+    },
+    {
+     "text": "(c) Q = (27, −18)",
+     "points": 2
+    }
+   ],
+   "explanation": "Substitute the parametric form into the line to find the second intersection."
+  },
+  {
+   "part": "A6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-a61",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "f(x) = x³ + 2x² − 5x − 6. (a) Use the factor theorem to show that (x + 1) is a factor of f(x). (b) Factorise f(x) completely. (c) Hence solve f(x) > 0.",
+   "barem": [
+    {
+     "text": "(a) f(−1) = −1 + 2 + 5 − 6 = 0, so (x + 1) is a factor",
+     "points": 2
+    },
+    {
+     "text": "(b) f(x) = (x + 1)(x + 3)(x − 2)",
+     "points": 2
+    },
+    {
+     "text": "(c) −3 < x < −1 or x > 2",
+     "points": 2
+    }
+   ],
+   "explanation": "A sketch of the cubic helps with the inequality (roots −3, −1, 2)."
+  },
+  {
+   "part": "A6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-a62",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "A has position vector 2i − j + 3k and B has position vector 5i + 3j + 3k. (a) Find the vector AB. (b) Find |AB|. (c) Find a unit vector in the direction of AB.",
+   "barem": [
+    {
+     "text": "(a) AB = 3i + 4j + 0k",
+     "points": 2
+    },
+    {
+     "text": "(b) |AB| = 5",
+     "points": 2
+    },
+    {
+     "text": "(c) (3/5)i + (4/5)j",
+     "points": 2
+    }
+   ],
+   "explanation": "The vector AB = b − a (position vectors)."
+  },
+  {
+   "part": "A6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-a63",
+   "type": "open",
+   "chapter": "exponentials",
+   "prompt": "The value V of an antique is modelled by V = Abᵗ. A graph of ln V against t is a straight line passing through (0, 9.9) and (5, 9.1). Find A and b.",
+   "barem": [
+    {
+     "text": "States ln V = ln A + t ln b",
+     "points": 2
+    },
+    {
+     "text": "ln A = 9.9, so A = e^9.9 ≈ 19,900",
+     "points": 2
+    },
+    {
+     "text": "ln b = gradient = −0.16, so b = e^(−0.16) ≈ 0.852",
+     "points": 2
+    }
+   ],
+   "explanation": "Taking logs turns an exponential model into a straight line."
+  },
+  {
+   "part": "A6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-a64",
+   "type": "open",
+   "chapter": "integration",
+   "prompt": "f(x) = x³ − 4x + 1. (a) Show that f(x) = 0 has a root between x = 1.8 and x = 1.9. (b) Using x₀ = 1.9, apply the Newton–Raphson method once to find x₁ to 4 decimal places.",
+   "barem": [
+    {
+     "text": "(a) f(1.8) = −0.368 and f(1.9) = 0.259; sign change and f is continuous, so there is a root",
+     "points": 2
+    },
+    {
+     "text": "(b) f′(x) = 3x² − 4, f′(1.9) = 6.83",
+     "points": 2
+    },
+    {
+     "text": "(b) x₁ = 1.9 − 0.259 ÷ 6.83 = 1.8621",
+     "points": 2
+    }
+   ],
+   "explanation": "Always state the continuity and the sign change."
+  },
+  {
+   "part": "A6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-a65",
+   "type": "open",
+   "chapter": "exponentials",
+   "prompt": "£5000 is invested at 3% compound interest per year. Find the first whole number of years after which the investment exceeds £8000.",
+   "barem": [
+    {
+     "text": "Forms 5000 × 1.03ⁿ > 8000",
+     "points": 2
+    },
+    {
+     "text": "Uses logs: n > ln 1.6 ÷ ln 1.03 = 15.9",
+     "points": 2
+    },
+    {
+     "text": "n = 16 years",
+     "points": 2
+    }
+   ],
+   "explanation": "Round up: after 15 years it is not yet enough."
+  },
+  {
+   "part": "A12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-a121",
+   "type": "open",
+   "chapter": "differentiation",
+   "prompt": "The curve C has equation y = (x − 1)e^(−x). (a) Find the coordinates of the stationary point of C. (b) Determine its nature. (c) Find the exact area of the region bounded by C, the x-axis and the line x = 3.",
+   "barem": [
+    {
+     "text": "(a) Product rule: dy/dx = e^(−x) − (x − 1)e^(−x) = (2 − x)e^(−x)",
+     "points": 2
+    },
+    {
+     "text": "(a) Stationary point (2, e^(−2))",
+     "points": 2
+    },
+    {
+     "text": "(b) d²y/dx² = (x − 3)e^(−x), negative at x = 2, so a maximum",
+     "points": 2
+    },
+    {
+     "text": "(c) Sets up the integral of (x − 1)e^(−x) from 1 to 3, using integration by parts",
+     "points": 2
+    },
+    {
+     "text": "(c) Antiderivative −xe^(−x)",
+     "points": 2
+    },
+    {
+     "text": "(c) Area = e^(−1) − 3e^(−3) ≈ 0.219",
+     "points": 2
+    }
+   ],
+   "explanation": "C crosses the x-axis at x = 1, which gives the lower limit."
+  },
+  {
+   "part": "A12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-a122",
+   "type": "open",
+   "chapter": "trigonometry",
+   "prompt": "(a) Show that cos 3θ ≡ 4cos³θ − 3cos θ. (b) Hence solve 8cos³θ − 6cos θ = 1 for 0° ≤ θ ≤ 180°.",
+   "barem": [
+    {
+     "text": "(a) Writes cos 3θ = cos(2θ + θ) = cos 2θ cos θ − sin 2θ sin θ",
+     "points": 2
+    },
+    {
+     "text": "(a) Uses the double-angle identities and sin²θ = 1 − cos²θ",
+     "points": 2
+    },
+    {
+     "text": "(a) Simplifies to 4cos³θ − 3cos θ",
+     "points": 2
+    },
+    {
+     "text": "(b) Recognises 2cos 3θ = 1, so cos 3θ = ½",
+     "points": 2
+    },
+    {
+     "text": "(b) 3θ = 60°, 300°, 420°",
+     "points": 2
+    },
+    {
+     "text": "(b) θ = 20°, 100°, 140°",
+     "points": 2
+    }
+   ],
+   "explanation": "3θ ranges from 0° to 540°."
+  },
+  {
+   "part": "MM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-mm1",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "Which of these quantities is a vector?",
+   "choices": [
+    "time",
+    "velocity",
+    "mass",
+    "speed"
+   ],
+   "correct": 1,
+   "explanation": "Velocity has magnitude and direction; the others are scalars."
+  },
+  {
+   "part": "MM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-mm2",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "A particle is in equilibrium. Which statement must be true?",
+   "choices": [
+    "no forces act on it",
+    "its acceleration is 9.8 m/s²",
+    "the resultant force on it is zero",
+    "it is at rest"
+   ],
+   "correct": 2,
+   "explanation": "Equilibrium means zero resultant force: at rest or moving at constant velocity."
+  },
+  {
+   "part": "MM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-mm3",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "What does the gradient of a velocity–time graph represent?",
+   "choices": [
+    "acceleration",
+    "force",
+    "displacement",
+    "speed"
+   ],
+   "correct": 0,
+   "explanation": "The area under a velocity–time graph gives displacement."
+  },
+  {
+   "part": "MM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-mm4",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "In a mechanics model, what does “light inextensible string” mean?",
+   "choices": [
+    "the string has no mass and does not stretch",
+    "the string stretches but has no mass",
+    "the string has mass but no tension",
+    "the string is very short"
+   ],
+   "correct": 0,
+   "explanation": "So the tension is the same throughout, and connected particles share the same acceleration."
+  },
+  {
+   "part": "MM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-mm5",
+   "type": "single",
+   "chapter": "mechanics",
+   "prompt": "A ball is thrown vertically upwards. Ignoring air resistance, what is true at its highest point?",
+   "choices": [
+    "its velocity is g",
+    "its acceleration is zero",
+    "its velocity and acceleration are both zero",
+    "its velocity is zero and its acceleration is g downwards"
+   ],
+   "correct": 3,
+   "explanation": "Gravity still acts at the top, so the acceleration is g downwards."
+  },
+  {
+   "part": "MN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn1",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A car accelerates uniformly from 4 m/s to 20 m/s in 8 s. Find the distance it travels in metres.",
+   "answer": 96,
+   "explanation": "s = ½(u + v)t = ½ × 24 × 8 = 96 m."
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn2",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A stone is dropped from rest from a height of 40 m. Find its speed, in m/s, when it hits the ground. (g = 9.8 m/s²)",
+   "answer": 28,
+   "explanation": "v² = 2gs = 2 × 9.8 × 40 = 784, so v = 28 m/s.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn3",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A particle of mass 3 kg is acted on by the forces (4i + 2j) N and (2i − 10j) N. Find the magnitude of its acceleration in m/s², to 3 significant figures.",
+   "answer": 3.33,
+   "explanation": "Resultant (6i − 8j) N has magnitude 10 N; a = 10 ÷ 3 = 3.33 m/s².",
+   "accept": [
+    "10/3"
+   ],
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn4",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A box of mass 5 kg is pulled across rough horizontal ground by a horizontal force of 30 N. The coefficient of friction is 0.4. Find its acceleration in m/s², to 3 significant figures. (g = 9.8 m/s²)",
+   "answer": 2.08,
+   "explanation": "Friction = 0.4 × 5 × 9.8 = 19.6 N; a = (30 − 19.6) ÷ 5 = 2.08 m/s².",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn5",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A uniform rod AB, of length 4 m and mass 10 kg, rests horizontally on supports at A and at C, where AC = 3 m. Find the reaction at C in newtons, to 3 significant figures. (g = 9.8 m/s²)",
+   "answer": 65.3,
+   "explanation": "Moments about A: 3R = 98 × 2, so R = 65.3 N.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn6",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A particle moves in a straight line with velocity v = 3t² − 12t + 5 m/s. Find its acceleration in m/s² when t = 4.",
+   "answer": 12,
+   "explanation": "a = dv/dt = 6t − 12 = 12 m/s²."
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn7",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A particle moves with velocity v = 6t − 3t² m/s. Find its displacement in metres between t = 0 and t = 2.",
+   "answer": 4,
+   "explanation": "s = ∫(6t − 3t²) dt = [3t² − t³] from 0 to 2 = 12 − 8 = 4 m."
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn8",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A ball is projected from level ground at 20 m/s at 30° above the horizontal. Find its time of flight in seconds, to 3 significant figures. (g = 9.8 m/s²)",
+   "answer": 2.04,
+   "explanation": "Vertical component 10 m/s; time = 2 × 10 ÷ 9.8 = 2.04 s.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn9",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A ball is projected from level ground at 20 m/s at 30° above the horizontal. Find its horizontal range in metres, to 3 significant figures. (g = 9.8 m/s²)",
+   "answer": 35.3,
+   "explanation": "Range = 20 cos 30° × 2.0408 = 35.3 m.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn10",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Particles A (2 kg) and B (3 kg) hang at the ends of a light inextensible string passing over a smooth pulley. Find the magnitude of their acceleration in m/s². (g = 9.8 m/s²)",
+   "answer": 1.96,
+   "explanation": "(3 − 2)g = 5a, so a = 9.8 ÷ 5 = 1.96 m/s².",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn11",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "Particles A (2 kg) and B (3 kg) hang at the ends of a light inextensible string passing over a smooth pulley. Find the tension in the string in newtons, to 3 significant figures. (g = 9.8 m/s²)",
+   "answer": 23.5,
+   "explanation": "a = 1.96 m/s²; for A: T − 2g = 2a, so T = 2(9.8 + 1.96) = 23.5 N.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "MN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-mn12",
+   "type": "numeric",
+   "chapter": "mechanics",
+   "prompt": "A particle slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration in m/s². (g = 9.8 m/s²)",
+   "answer": 4.9,
+   "explanation": "a = g sin 30° = 4.9 m/s²."
+  },
+  {
+   "part": "M6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-m61",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A car moves with constant acceleration along a straight road. It passes point A at 8 m/s and point B, 120 m further on, at 22 m/s. Find (a) its acceleration, (b) the time taken from A to B, (c) its speed at the midpoint of AB.",
+   "barem": [
+    {
+     "text": "(a) 22² = 8² + 2a × 120, so a = 1.75 m/s²",
+     "points": 2
+    },
+    {
+     "text": "(b) t = (22 − 8) ÷ 1.75 = 8 s",
+     "points": 2
+    },
+    {
+     "text": "(c) v² = 8² + 2 × 1.75 × 60 = 274, so v ≈ 16.6 m/s",
+     "points": 2
+    }
+   ],
+   "explanation": "Choose the suvat equation that avoids the unknown you don't need."
+  },
+  {
+   "part": "M6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-m62",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A particle of mass 2 kg is released from rest on a rough plane inclined at 25° to the horizontal. The coefficient of friction is 0.3. Find its acceleration down the plane and its speed after 3 s. (g = 9.8 m/s²)",
+   "barem": [
+    {
+     "text": "Resolves perpendicular to the plane: R = 2g cos 25°",
+     "points": 2
+    },
+    {
+     "text": "Uses F = μR and Newton's second law along the plane: 2g sin 25° − 0.3R = 2a",
+     "points": 2
+    },
+    {
+     "text": "a ≈ 1.48 m/s² and v = 3a ≈ 4.43 m/s",
+     "points": 2
+    }
+   ],
+   "explanation": "The mass cancels: a = g(sin 25° − 0.3 cos 25°)."
+  },
+  {
+   "part": "M6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-m63",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A ball is kicked from level ground with speed 15 m/s at an angle θ above the horizontal, where tan θ = 3/4. Find (a) the greatest height reached, (b) the horizontal distance travelled before it lands. (g = 9.8 m/s²)",
+   "barem": [
+    {
+     "text": "Components: 12 m/s horizontally and 9 m/s vertically",
+     "points": 2
+    },
+    {
+     "text": "(a) 0 = 9² − 2 × 9.8 × h, so h ≈ 4.13 m",
+     "points": 2
+    },
+    {
+     "text": "(b) Time of flight 18 ÷ 9.8 s, range = 12 × 18 ÷ 9.8 ≈ 22.0 m",
+     "points": 2
+    }
+   ],
+   "explanation": "sin θ = 0.6 and cos θ = 0.8."
+  },
+  {
+   "part": "M6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-m64",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A uniform plank AB, of length 6 m and mass 20 kg, rests on two supports: C, 1 m from A, and D, 2 m from B. A man of mass 80 kg walks from D towards B. How far from A is he when the plank is about to tip?",
+   "barem": [
+    {
+     "text": "About to tip about D, so the reaction at C is zero",
+     "points": 2
+    },
+    {
+     "text": "Takes moments about D: 20g × 1 = 80g × x",
+     "points": 2
+    },
+    {
+     "text": "x = 0.25 m beyond D, so 4.25 m from A",
+     "points": 2
+    }
+   ],
+   "explanation": "The plank's weight acts at its midpoint, 3 m from A."
+  },
+  {
+   "part": "M6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-m65",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A particle moves in a straight line with velocity v = t² − 6t + 8 m/s. (a) Find the times when it is at rest. (b) Find the total distance travelled in the first 4 seconds.",
+   "barem": [
+    {
+     "text": "(a) (t − 2)(t − 4) = 0, so t = 2 s and t = 4 s",
+     "points": 2
+    },
+    {
+     "text": "(b) Integrates: s = t³/3 − 3t² + 8t; displacement 20/3 m for 0–2 s and −4/3 m for 2–4 s",
+     "points": 2
+    },
+    {
+     "text": "(b) Total distance = 20/3 + 4/3 = 8 m",
+     "points": 2
+    }
+   ],
+   "explanation": "The particle reverses at t = 2, so split the integral."
+  },
+  {
+   "part": "M12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-m121",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "Particle A, of mass 4 kg, lies on a rough horizontal table (coefficient of friction 0.25). It is connected by a light inextensible string passing over a smooth pulley at the edge of the table to particle B, of mass 2 kg, which hangs freely 1.5 m above the floor. The system is released from rest. Find (a) the acceleration, (b) the tension, (c) the speed of B as it hits the floor, (d) how much further A slides after B hits the floor, assuming A does not reach the pulley. (g = 9.8 m/s²)",
+   "barem": [
+    {
+     "text": "Equations of motion: 2g − T = 2a and T − 0.25 × 4g = 4a",
+     "points": 2
+    },
+    {
+     "text": "(a) a ≈ 1.63 m/s²",
+     "points": 2
+    },
+    {
+     "text": "(b) T ≈ 16.3 N",
+     "points": 2
+    },
+    {
+     "text": "(c) v² = 2 × 1.633 × 1.5 = 4.9, so v ≈ 2.21 m/s",
+     "points": 2
+    },
+    {
+     "text": "(d) Deceleration of A = 0.25g = 2.45 m/s²",
+     "points": 2
+    },
+    {
+     "text": "(d) Distance = 4.9 ÷ (2 × 2.45) = 1 m",
+     "points": 2
+    }
+   ],
+   "explanation": "After B lands the string goes slack, and only friction acts on A."
+  },
+  {
+   "part": "M12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-m122",
+   "type": "open",
+   "chapter": "mechanics",
+   "prompt": "A ball is thrown from the top of a vertical cliff, 30 m above the sea, with speed 14 m/s at 30° above the horizontal. Find (a) the time taken to reach the sea, (b) the horizontal distance travelled, (c) the speed of the ball as it hits the sea. (g = 9.8 m/s²)",
+   "barem": [
+    {
+     "text": "Components: 14 cos 30° ≈ 12.1 m/s horizontally and 7 m/s vertically",
+     "points": 2
+    },
+    {
+     "text": "(a) −30 = 7t − 4.9t²",
+     "points": 2
+    },
+    {
+     "text": "(a) t ≈ 3.29 s",
+     "points": 2
+    },
+    {
+     "text": "(b) Distance ≈ 12.12 × 3.29 ≈ 39.9 m",
+     "points": 2
+    },
+    {
+     "text": "(c) Vertical velocity 7 − 9.8 × 3.29 ≈ −25.2 m/s",
+     "points": 2
+    },
+    {
+     "text": "(c) Speed = √(12.12² + 25.24²) = 28 m/s",
+     "points": 2
+    }
+   ],
+   "explanation": "Check with energy: v² = 14² + 2 × 9.8 × 30 = 784, so v = 28 m/s."
+  },
+  {
+   "part": "SM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-sm1",
+   "type": "single",
+   "chapter": "statistics",
+   "prompt": "Which sampling method chooses every 10th item from a list after a random start?",
+   "choices": [
+    "simple random sampling",
+    "quota sampling",
+    "opportunity sampling",
+    "systematic sampling"
+   ],
+   "correct": 3,
+   "explanation": "Systematic sampling uses a regular interval after a random start."
+  },
+  {
+   "part": "SM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-sm2",
+   "type": "single",
+   "chapter": "statistics",
+   "prompt": "Events A and B are independent, with P(A) = 0.3 and P(B) = 0.5. What is P(A ∩ B)?",
+   "choices": [
+    "0.65",
+    "0.2",
+    "0.8",
+    "0.15"
+   ],
+   "correct": 3,
+   "explanation": "For independent events, P(A ∩ B) = P(A) × P(B)."
+  },
+  {
+   "part": "SM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-sm3",
+   "type": "single",
+   "chapter": "statistics",
+   "prompt": "Which is a condition for modelling a situation with a binomial distribution?",
+   "choices": [
+    "the mean equals the variance",
+    "the data are normally distributed",
+    "a fixed number of independent trials, each with the same probability of success",
+    "the variable is continuous"
+   ],
+   "correct": 2,
+   "explanation": "B(n, p) needs a fixed n, independent trials, two outcomes and a constant p."
+  },
+  {
+   "part": "SM",
+   "difficulty": 1,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-sm4",
+   "type": "single",
+   "chapter": "statistics",
+   "prompt": "About which value is the normal distribution N(μ, σ²) symmetrical?",
+   "choices": [
+    "zero",
+    "the mean, μ",
+    "σ",
+    "μ + σ"
+   ],
+   "correct": 1,
+   "explanation": "The mean, median and mode of a normal distribution are equal."
+  },
+  {
+   "part": "SM",
+   "difficulty": 2,
+   "time": 90,
+   "points": 1,
+   "id": "gb-alevel-math-sm5",
+   "type": "single",
+   "chapter": "statistics",
+   "prompt": "In a hypothesis test, what is the significance level?",
+   "choices": [
+    "the critical value",
+    "the probability that H₁ is true",
+    "the probability of rejecting H₀ when it is true",
+    "the probability that H₀ is true"
+   ],
+   "correct": 2,
+   "explanation": "It is the probability of incorrectly rejecting the null hypothesis."
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn1",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ B(10, 0.3). Find P(X = 3), to 3 significant figures.",
+   "answer": 0.267,
+   "explanation": "¹⁰C₃ × 0.3³ × 0.7⁷ = 0.2668… ≈ 0.267.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn2",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ B(20, 0.4). Find Var(X).",
+   "answer": 4.8,
+   "explanation": "Var(X) = np(1 − p) = 20 × 0.4 × 0.6 = 4.8."
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn3",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ N(50, 16). Find P(X < 56), to 3 significant figures.",
+   "answer": 0.933,
+   "explanation": "σ = 4, z = 1.5, P(Z < 1.5) = 0.9332.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn4",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ N(100, 15²). Find P(85 < X < 130), to 3 significant figures.",
+   "answer": 0.819,
+   "explanation": "z from −1 to 2: 0.97725 − 0.15866 = 0.8186.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn5",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "For 24 values, Σx = 360 and Σx² = 5640. Using σ² = Σx²/n − x̄², find the standard deviation, to 3 significant figures.",
+   "answer": 3.16,
+   "explanation": "x̄ = 15; σ² = 235 − 225 = 10, so σ = √10 ≈ 3.16.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn6",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "P(A) = 0.6, P(B) = 0.5 and P(A ∪ B) = 0.8. Find P(A ∩ B).",
+   "answer": 0.3,
+   "explanation": "P(A ∩ B) = P(A) + P(B) − P(A ∪ B) = 0.3."
+  },
+  {
+   "part": "SN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn7",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "P(A) = 0.4 and P(B | A) = 0.25. Find P(A ∩ B).",
+   "answer": 0.1,
+   "explanation": "P(A ∩ B) = P(A) × P(B | A) = 0.1."
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn8",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "A discrete random variable X has P(X = x) = kx for x = 1, 2, 3, 4. Find k.",
+   "answer": 0.1,
+   "explanation": "k(1 + 2 + 3 + 4) = 1, so k = 1/10.",
+   "accept": [
+    "1/10"
+   ]
+  },
+  {
+   "part": "SN",
+   "difficulty": 1,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn9",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "The regression line of y on x is y = 2.4 + 0.8x. Estimate y when x = 15.",
+   "answer": 14.4,
+   "explanation": "2.4 + 0.8 × 15 = 14.4 (reliable only if x = 15 lies within the data range)."
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn10",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ B(12, 0.25). Find P(X ≤ 1), to 3 significant figures.",
+   "answer": 0.158,
+   "explanation": "0.75¹² + 12 × 0.25 × 0.75¹¹ = 0.0317 + 0.1267 = 0.158.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn11",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ N(μ, 4²) and P(X > 30) = 0.0228. Find μ.",
+   "answer": 22,
+   "explanation": "P(Z > 2) = 0.0228, so (30 − μ) ÷ 4 = 2 and μ = 22.",
+   "tolerance": 0.002
+  },
+  {
+   "part": "SN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 3,
+   "id": "gb-alevel-math-sn12",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "X ~ B(20, 0.3). Find P(X ≥ 10), to 3 significant figures.",
+   "answer": 0.048,
+   "explanation": "P(X ≥ 10) = 1 − P(X ≤ 9) = 0.0480.",
+   "accept": [
+    "0.0480"
+   ],
+   "tolerance": 0.002
+  },
+  {
+   "part": "S6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-s61",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A coin is thought to be biased towards heads. It is thrown 20 times and lands on heads 15 times. Test, at the 5% significance level, whether the coin is biased towards heads.",
+   "barem": [
+    {
+     "text": "H₀: p = 0.5, H₁: p > 0.5, with X ~ B(20, 0.5)",
+     "points": 2
+    },
+    {
+     "text": "P(X ≥ 15) = 0.0207",
+     "points": 2
+    },
+    {
+     "text": "0.0207 < 0.05, so reject H₀: there is evidence that the coin is biased towards heads",
+     "points": 2
+    }
+   ],
+   "explanation": "Conclusions must be in context and non-definitive (‘evidence that…’)."
+  },
+  {
+   "part": "S6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-s62",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "The masses of apples are normally distributed with mean 150 g and standard deviation 20 g. (a) Find the probability that an apple weighs more than 180 g. (b) Find the mass m exceeded by 10% of apples.",
+   "barem": [
+    {
+     "text": "(a) z = 1.5, P = 0.0668",
+     "points": 2
+    },
+    {
+     "text": "(b) z = 1.2816 for the top 10%",
+     "points": 2
+    },
+    {
+     "text": "(b) m = 150 + 1.2816 × 20 ≈ 176 g",
+     "points": 2
+    }
+   ],
+   "explanation": "m = 150 + 25.6 = 175.6 g."
+  },
+  {
+   "part": "S6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-s63",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "For 12 pairs of data, the product moment correlation coefficient is r = 0.62. Test, at the 5% level, whether there is positive correlation in the population. The critical value is 0.4973.",
+   "barem": [
+    {
+     "text": "H₀: ρ = 0, H₁: ρ > 0",
+     "points": 2
+    },
+    {
+     "text": "Compares: 0.62 > 0.4973",
+     "points": 2
+    },
+    {
+     "text": "Rejects H₀: there is evidence of positive correlation between the two variables",
+     "points": 2
+    }
+   ],
+   "explanation": "ρ is the population correlation coefficient."
+  },
+  {
+   "part": "S6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-s64",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "In a sixth form, 60% of students study French, 40% study Spanish and 25% study both. (a) Find the probability that a student studies neither. (b) Find P(Spanish | French). (c) Determine whether studying French and studying Spanish are independent.",
+   "barem": [
+    {
+     "text": "(a) 1 − (0.6 + 0.4 − 0.25) = 0.25",
+     "points": 2
+    },
+    {
+     "text": "(b) 0.25 ÷ 0.6 = 5/12 ≈ 0.417",
+     "points": 2
+    },
+    {
+     "text": "(c) 0.6 × 0.4 = 0.24 ≠ 0.25, so not independent",
+     "points": 2
+    }
+   ],
+   "explanation": "A Venn diagram with the four regions helps."
+  },
+  {
+   "part": "S6",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-alevel-math-s65",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A school has 520 Year 12 students and 480 Year 13 students. Describe how to take a stratified sample of 50 students, and give one advantage of this method.",
+   "barem": [
+    {
+     "text": "Sample sizes: 26 from Year 12 and 24 from Year 13",
+     "points": 2
+    },
+    {
+     "text": "Selects randomly within each year group, e.g. numbering the students and using a random number generator",
+     "points": 2
+    },
+    {
+     "text": "Advantage, e.g. the sample reflects the population's structure",
+     "points": 2
+    }
+   ],
+   "explanation": "Proportional allocation: 520/1000 × 50 = 26."
+  },
+  {
+   "part": "S12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-s121",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "The lengths of bolts are normally distributed with standard deviation 0.5 mm. The mean should be 20 mm. A random sample of 25 bolts has mean length 20.21 mm. Test, at the 5% significance level, whether the mean length has changed.",
+   "barem": [
+    {
+     "text": "H₀: μ = 20, H₁: μ ≠ 20",
+     "points": 2
+    },
+    {
+     "text": "Under H₀, X̄ ~ N(20, 0.5²/25)",
+     "points": 2
+    },
+    {
+     "text": "Test statistic z = 0.21 ÷ 0.1 = 2.1, or P(X̄ ≥ 20.21) = 0.0179",
+     "points": 2
+    },
+    {
+     "text": "Compares with 1.96 (or 0.0179 < 0.025, for a two-tailed test)",
+     "points": 2
+    },
+    {
+     "text": "Rejects H₀",
+     "points": 2
+    },
+    {
+     "text": "Conclusion in context: there is evidence that the mean length has changed",
+     "points": 2
+    }
+   ],
+   "explanation": "Two-tailed test: compare with 2.5% in each tail."
+  },
+  {
+   "part": "S12",
+   "difficulty": 3,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-alevel-math-s122",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "In a café, 30% of customers buy coffee. A random sample of 25 customers is taken. (a) Find the probability that exactly 10 buy coffee. (b) Find the probability that at most 5 buy coffee. (c) The owner thinks the proportion has fallen. Find the critical region for a test at the 5% level, and the actual significance level.",
+   "barem": [
+    {
+     "text": "(a) X ~ B(25, 0.3); P(X = 10) = 0.0916",
+     "points": 2
+    },
+    {
+     "text": "(b) P(X ≤ 5) = 0.193",
+     "points": 2
+    },
+    {
+     "text": "(c) H₀: p = 0.3, H₁: p < 0.3",
+     "points": 2
+    },
+    {
+     "text": "(c) P(X ≤ 3) = 0.0332 and P(X ≤ 4) = 0.0905",
+     "points": 2
+    },
+    {
+     "text": "(c) Critical region X ≤ 3",
+     "points": 2
+    },
+    {
+     "text": "(c) Actual significance level 3.32%",
+     "points": 2
+    }
+   ],
+   "explanation": "The critical region is the largest tail with probability below 5%."
+  }
+ ],
+ "version": "16b71bcbc680b76d155c6ef76e1e8d1f258bc712eeed43514f11fb024a97f1ce"
+}
