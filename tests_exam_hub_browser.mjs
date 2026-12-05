@@ -246,10 +246,23 @@ try{
   assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Practice text');
   await shot('16-gb-ks2-reading');
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6h. England GCSE English Language: Paper 2 pairs two public-domain non-fiction sources; 7 reading questions + 1 writing task = 80 marks.
+ await page.evaluate(()=>window.__examTest.open('gcse','english','11','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.locator('.exam-paper').first().waitFor();
+ assert.equal(await page.locator('.exam-paper').count(),2,'GCSE English: Paper 1 + Paper 2');
+ await page.getByRole('button',{name:/▶ Start: Paper 2/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),8,'GCSE Paper 2: Q1 (4 × 1) + Q2–Q4 + Q5');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ 1(05:00|04:5\d)/);
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Authentic sources + practice notes');
+  await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
+   assert.match(await ps.textContent(),/SOURCE A — (Mary Kingsley|Nellie Bly)[\s\S]*SOURCE B — (Ernest Shackleton|Jack London)/);await shot('17-gb-gcse-sources');await ps.getByRole('button',{name:/Close|Închide/}).click();}
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, practice-text tags, authentic-source labels and official test links');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, GCSE English Paper 2 with paired sources, practice-text tags, authentic-source labels and official test links');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

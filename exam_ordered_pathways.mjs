@@ -198,6 +198,33 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks: Paper 1 arithmetic, Papers 2 and 3 reasoning, with an orientative scaled score."
     ]
   ],
+  "GB-ENG:gcse:english": [
+    [
+      "fiction",
+      "Paper 1 · Reading fiction",
+      "Paper 1 Section A: one literary fiction extract — retrieval, language, structure and evaluation (40 marks)."
+    ],
+    [
+      "nonfiction",
+      "Paper 2 · Reading non-fiction",
+      "Paper 2 Section A: two non-fiction sources from different centuries — true statements, summary, language, comparison (40 marks)."
+    ],
+    [
+      "language",
+      "Language and structure terminology",
+      "Terminology for language, structure and persuasive techniques, always linked to effect."
+    ],
+    [
+      "writing",
+      "Writing (Question 5)",
+      "Question 5 on each paper: descriptive/narrative and viewpoint writing — 24 content and organisation + 16 technical accuracy."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks of Paper 1 and Paper 2: 80 marks in 1 hour 45 minutes each, with orientative grades."
+    ]
+  ],
   "GB-ENG:gcse:math": [
     [
       "number",
