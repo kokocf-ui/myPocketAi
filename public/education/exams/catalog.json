@@ -13,6 +13,15 @@
   {
    "country": "GB-ENG",
    "exam": "gcse",
+   "subject": "geography",
+   "file": "GB-ENG/gcse-geography.json",
+   "version": "b9b6a38e1860f002e9eb83dc1209772fe745375a55cad21ae5497e27ca6c7433",
+   "items": 147,
+   "title": "GCSE Geography (AQA 8035 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "gcse",
    "subject": "history",
    "file": "GB-ENG/gcse-history.json",
    "version": "4ea89c55807f9807776515ff9092dce5a7f311bac2c448a973a112079cde31bc",
@@ -290,5 +299,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "4184c7b6103d300912033df6fab132b9d1c1c93f6a27884565185ede0036f40a"
+ "version": "ffcd8f8f3007c19a6ce7d696ec1c4e3963820b61513f5afd67e96066d0c5b42b"
 }
