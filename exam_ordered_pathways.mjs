@@ -225,6 +225,53 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks of Paper 1 and Paper 2: 80 marks in 1 hour 45 minutes each, with orientative grades."
     ]
   ],
+  "GB-ENG:gcse:geography": [
+    [
+      "hazards",
+      "Paper 1A · The challenge of natural hazards",
+      "Paper 1 Section A: plate tectonics, tropical storms, UK extreme weather and climate change, with contrasting named examples."
+    ],
+    [
+      "living",
+      "Paper 1B · The living world",
+      "Paper 1 Section B: ecosystems, tropical rainforests, hot deserts and cold environments — adaptations, development and sustainable management."
+    ],
+    [
+      "coasts",
+      "Paper 1C · Coastal landscapes in the UK",
+      "Paper 1 Section C: coastal processes, erosional and depositional landforms and coastal management in the UK."
+    ],
+    [
+      "rivers",
+      "Paper 1C · River landscapes in the UK",
+      "Paper 1 Section C: river processes, landforms from source to mouth, hydrographs and flood management in the UK."
+    ],
+    [
+      "urban",
+      "Paper 2A · Urban issues and challenges",
+      "Paper 2 Section A: urbanisation, a city in an LIC or NEE, a UK city and sustainable urban living."
+    ],
+    [
+      "economic",
+      "Paper 2B · The changing economic world",
+      "Paper 2 Section B: measuring development, reducing the development gap, a newly emerging economy and the UK economy."
+    ],
+    [
+      "resources",
+      "Paper 2C · The challenge of resource management",
+      "Paper 2 Section C: food, water and energy in the UK and the global water challenge."
+    ],
+    [
+      "applications",
+      "Paper 3 · Issue evaluation and fieldwork",
+      "Paper 3: issue evaluation with a resource booklet, fieldwork skills and your own enquiries."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks: Papers 1 and 2 (88 marks, 1 h 30) and Paper 3 (76 marks, 1 h 15), with orientative grades."
+    ]
+  ],
   "GB-ENG:gcse:history": [
     [
       "germany",

@@ -1,0 +1,3653 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "geography",
+ "language": "en",
+ "title": "GCSE Geography (AQA 8035 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/geography/gcse/geography-8035",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8035 specification",
+   "url": "https://www.aqa.org.uk/subjects/geography/gcse/geography-8035"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE Geography 8035. Paper 1 covers coasts and rivers (glacial landscapes are not included); Paper 2 covers the water option. The Paper 3 resource booklets (Easthaven, Wellmoor) are fictional practice cases written for this course — AQA publishes the real booklet 12 weeks before the exam. Case-study facts are given as commonly taught; check your school's chosen examples. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Living with the physical environment · 88 marks",
+    "minutes": 90,
+    "marks": 88,
+    "total": 88,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      25,
+      3
+     ],
+     [
+      33,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      47,
+      6
+     ],
+     [
+      53,
+      7
+     ],
+     [
+      60,
+      8
+     ],
+     [
+      67,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "HZ1",
+      "label": "Section A · Natural hazards · multiple choice and skills · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "HZ2",
+      "label": "Section A · 2-mark questions · 4 marks",
+      "take": 2
+     },
+     {
+      "id": "HZ4",
+      "label": "Section A · 4-mark questions · 8 marks",
+      "take": 2
+     },
+     {
+      "id": "HZ6",
+      "label": "Section A · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "HZ9",
+      "label": "Section A · 9-mark question + 3 SPaG",
+      "take": 1
+     },
+     {
+      "id": "LW1",
+      "label": "Section B · The living world · multiple choice and skills · 4 marks",
+      "take": 4,
+      "points": 1
+     },
+     {
+      "id": "LW2",
+      "label": "Section B · 2-mark question",
+      "take": 1
+     },
+     {
+      "id": "LW4",
+      "label": "Section B · 4-mark question",
+      "take": 1
+     },
+     {
+      "id": "LW6",
+      "label": "Section B · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "LW9",
+      "label": "Section B · 9-mark question",
+      "take": 1
+     },
+     {
+      "id": "CO1",
+      "label": "Section C · Coasts · multiple choice · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "CO2",
+      "label": "Section C · Coasts · 2-mark question",
+      "take": 1
+     },
+     {
+      "id": "CO4",
+      "label": "Section C · Coasts · 4-mark question",
+      "take": 1
+     },
+     {
+      "id": "CO6",
+      "label": "Section C · Coasts · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "RV1",
+      "label": "Section C · Rivers · multiple choice and skills · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "RV2",
+      "label": "Section C · Rivers · 2-mark question",
+      "take": 1
+     },
+     {
+      "id": "RV4",
+      "label": "Section C · Rivers · 4-mark question",
+      "take": 1
+     },
+     {
+      "id": "RV6",
+      "label": "Section C · Rivers · 6-mark question",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Challenges in the human environment · 88 marks",
+    "minutes": 90,
+    "marks": 88,
+    "total": 88,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      25,
+      3
+     ],
+     [
+      33,
+      4
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      47,
+      6
+     ],
+     [
+      53,
+      7
+     ],
+     [
+      60,
+      8
+     ],
+     [
+      67,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "UR1",
+      "label": "Section A · Urban issues · multiple choice and skills · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "UR2",
+      "label": "Section A · 2-mark questions · 4 marks",
+      "take": 2
+     },
+     {
+      "id": "UR4",
+      "label": "Section A · 4-mark questions · 8 marks",
+      "take": 2
+     },
+     {
+      "id": "UR6",
+      "label": "Section A · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "UR9",
+      "label": "Section A · 9-mark question + 3 SPaG",
+      "take": 1
+     },
+     {
+      "id": "EC1",
+      "label": "Section B · The changing economic world · multiple choice and skills · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "EC2",
+      "label": "Section B · 2-mark questions · 4 marks",
+      "take": 2
+     },
+     {
+      "id": "EC4",
+      "label": "Section B · 4-mark questions · 8 marks",
+      "take": 2
+     },
+     {
+      "id": "EC6",
+      "label": "Section B · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "EC9",
+      "label": "Section B · 9-mark question",
+      "take": 1
+     },
+     {
+      "id": "RM1",
+      "label": "Section C · Resource management · multiple choice and skills · 4 marks",
+      "take": 4,
+      "points": 1
+     },
+     {
+      "id": "RM2",
+      "label": "Section C · 2-mark question",
+      "take": 1
+     },
+     {
+      "id": "RM4",
+      "label": "Section C · 4-mark question",
+      "take": 1
+     },
+     {
+      "id": "RM6",
+      "label": "Section C · 6-mark question",
+      "take": 1
+     },
+     {
+      "id": "RM9",
+      "label": "Section C · 9-mark question (water)",
+      "take": 1
+     }
+    ]
+   },
+   {
+    "id": "paper3",
+    "label": "Paper 3 · Geographical applications · 76 marks",
+    "minutes": 75,
+    "marks": 76,
+    "total": 76,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      14,
+      2
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      29,
+      4
+     ],
+     [
+      35,
+      5
+     ],
+     [
+      40,
+      6
+     ],
+     [
+      46,
+      7
+     ],
+     [
+      52,
+      8
+     ],
+     [
+      58,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "IE",
+      "label": "Section A · Issue evaluation (practice resource booklet) · 37 marks incl. 3 SPaG",
+      "take": 7,
+      "passage": true,
+      "passages": [
+       "easthaven",
+       "wellmoor"
+      ],
+      "passageItems": 7
+     },
+     {
+      "id": "FW1",
+      "label": "Section B · Fieldwork skills · 3 marks",
+      "take": 3,
+      "points": 1
+     },
+     {
+      "id": "FW2",
+      "label": "Section B · 2-mark questions · 4 marks",
+      "take": 2
+     },
+     {
+      "id": "FW4",
+      "label": "Section B · 4-mark questions · 8 marks",
+      "take": 2
+     },
+     {
+      "id": "FW6",
+      "label": "Section B · 6-mark questions · 12 marks",
+      "take": 2
+     },
+     {
+      "id": "FW9",
+      "label": "Section B · 9-mark question + 3 SPaG",
+      "take": 1
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "easthaven": {
+   "kind": "training",
+   "title": "Practice resource booklet · Easthaven coastal erosion (a fictional place, written for this course)",
+   "text": "PRACTICE RESOURCE BOOKLET — an original, fictional case written for this course. Easthaven and Southby are not real places.\n\nFigure 1 · The setting\nEasthaven is a seaside town of 8,500 people on the east coast of England. North of the town the cliffs are made of soft boulder clay, 15–20 m high. Longshore drift moves sediment from north to south along the coast.\n\nFigure 2 · Average rate of cliff retreat north of the town\n1990–1999: 1.4 m per year\n2000–2009: 1.7 m per year\n2010–2019: 2.1 m per year\n2020–2025: 2.6 m per year\n\nFigure 3 · Property at risk within 50 years\n64 homes; a caravan park with 300 pitches that employs 45 people in summer; the only coast road linking Easthaven with Southby, a village 3 km to the south.\n\nFigure 4 · Three options\nOption 1 — Hold the line: a 1.2 km concrete sea wall with rock armour in front of the town and the caravan park. Cost £18 million; expected to last about 50 years. Engineers warn it would reduce the sediment reaching the beaches at Southby.\nOption 2 — Managed retreat: no new defences north of the town. The caravan park moves inland, homes are bought and demolished as they become unsafe, and the coast road is re-routed. Cost £6 million over 20 years. A new saltmarsh would form, creating a habitat for wading birds.\nOption 3 — Beach nourishment and groynes: pump 400,000 m³ of sand onto the beach and build six timber groynes. Cost £4 million, then £0.5 million every five years to top up the sand.\n\nFigure 5 · Views\nCaravan park owner: “Without the sea wall my business will be in the sea within ten years.”\nResident of Southby: “If Easthaven builds a wall, our beach will disappear and we will be next.”\nEnvironment Agency officer: “Every pound must be spent where it protects the most property for the longest time.”\nLocal wildlife trust: “Saltmarsh absorbs wave energy and stores carbon. Let nature do the work.”\n\nFigure 6 · The future\nSea level on this coast is projected to rise by about 0.3 m by 2070, and winter storms are expected to become more frequent."
+  },
+  "wellmoor": {
+   "kind": "training",
+   "title": "Practice resource booklet · New homes for Wellmoor (a fictional place, written for this course)",
+   "text": "PRACTICE RESOURCE BOOKLET — an original, fictional case written for this course. Wellmoor is not a real place.\n\nFigure 1 · The issue\nWellmoor is a market town of 32,000 people in northern England, 15 km from a large city. Since 2011 its population has grown by 9 %, as families move out of the city for cheaper homes. House prices have risen faster than wages, and 1,100 households are on the council's housing waiting list. The council must find space for 600 new homes.\n\nFigure 2 · How working residents travel to work\nCar 62 % · Train 18 % · Walk or cycle 12 % · Bus 8 %\n\nFigure 3 · The two sites\nSite A — Greenfield, Hollins Farm: 24 hectares of farmland on the edge of the town, 2 km from the railway station. A developer would build 600 homes, mostly detached and semi-detached houses, with 20 % affordable housing, a primary school and a new access road. The developer pays all the costs, and building could start within a year.\nSite B — Brownfield, the former Albion textile mill: 9 hectares beside the river in the town centre, empty since 2003, 400 m from the station. The 600 homes would be flats and terraced houses, with 35 % affordable housing; the listed mill building would be converted into apartments, shops and a health centre. The ground is contaminated with dyes and oils, and cleaning it would cost £7 million. Part of the site lies in a high flood-risk zone.\n\nFigure 4 · Views\nYoung couple: “We both work in the city. A flat near the station would be perfect — we can't afford a car each.”\nTown-centre shopkeeper: “The mill has been an eyesore for twenty years. People living in the centre would bring the high street back to life.”\nHollins Farm residents' group: “Walkers use these fields, and skylarks and hedgehogs live here. Once they are built on, they are gone for ever.”\nDeveloper: “Greenfield sites are quicker and cheaper to build on, so we can deliver homes now.”\nEnvironment Agency: “Any homes on the mill site must be raised above flood level, with defences along the river.”"
+  }
+ },
+ "chapters": [
+  {
+   "id": "hazards",
+   "title": "Paper 1A · The challenge of natural hazards",
+   "lesson": {
+    "summary": "Natural hazards put people and property at risk. You study tectonic hazards, weather hazards (tropical storms and UK extreme weather) and climate change, with named examples.",
+    "keyPoints": [
+     "Plate margins: destructive (volcanoes and earthquakes), constructive, conservative (earthquakes only).",
+     "Contrasting tectonic examples: Chile 2010 (higher income) and Nepal 2015 (low income).",
+     "Global atmospheric circulation; tropical storms form over oceans of at least 27 °C between 5° and 30°.",
+     "Climate change: evidence (ice cores, temperature records), natural and human causes, mitigation and adaptation."
+    ],
+    "formulas": [
+     "Monitoring · prediction · protection · planning"
+    ],
+    "example": "A 9-mark question needs knowledge, application and a supported judgement; one Section A question also earns 3 SPaG marks."
+   }
+  },
+  {
+   "id": "living",
+   "title": "Paper 1B · The living world",
+   "lesson": {
+    "summary": "Ecosystems, tropical rainforests, and either hot deserts or cold environments: their characteristics, adaptations, opportunities for development and sustainable management.",
+    "keyPoints": [
+     "Ecosystems: producers, consumers, decomposers, food webs and nutrient cycling.",
+     "Rainforests: layers, adaptations, infertile soils; deforestation in Malaysia and its management.",
+     "Hot deserts: under 250 mm of rain; plant and animal adaptations; the Thar Desert; desertification.",
+     "Cold environments: permafrost; Alaska and the Trans-Alaska Pipeline."
+    ],
+    "formulas": [],
+    "example": "Use named examples for every 6- and 9-mark answer."
+   }
+  },
+  {
+   "id": "coasts",
+   "title": "Paper 1C · Coastal landscapes in the UK",
+   "lesson": {
+    "summary": "Waves, weathering, mass movement, erosion, transport and deposition shape the coast. Landforms and the management of coasts are tested with UK examples.",
+    "keyPoints": [
+     "Constructive and destructive waves; hydraulic action, abrasion, attrition, solution; longshore drift.",
+     "Erosional landforms: headlands and bays, cave → arch → stack → stump, wave-cut platforms.",
+     "Depositional landforms: beaches, sand dunes, spits (Spurn Head) and bars.",
+     "Management: hard (sea walls, groynes, rock armour), soft (beach nourishment, dunes), managed retreat; Mappleton on the Holderness coast."
+    ],
+    "formulas": [],
+    "example": "For processes, explain the sequence step by step."
+   }
+  },
+  {
+   "id": "rivers",
+   "title": "Paper 1C · River landscapes in the UK",
+   "lesson": {
+    "summary": "Rivers erode, transport and deposit material, creating landforms from source to mouth. Flood risk depends on physical and human factors and can be managed.",
+    "keyPoints": [
+     "Long and cross profiles; vertical and lateral erosion; traction, saltation, suspension, solution.",
+     "Landforms: interlocking spurs, waterfalls and gorges (High Force), meanders, oxbow lakes, levees, floodplains, estuaries.",
+     "Hydrographs: lag time and peak discharge; urbanisation shortens lag time.",
+     "Management: dams, embankments, relief channels (the Jubilee River) versus warnings, zoning and restoration."
+    ],
+    "formulas": [
+     "Discharge = cross-sectional area × velocity"
+    ],
+    "example": "Waterfall questions: hard rock over soft rock, undercutting, overhang collapses, retreat forms a gorge."
+   }
+  },
+  {
+   "id": "urban",
+   "title": "Paper 2A · Urban issues and challenges",
+   "lesson": {
+    "summary": "Urbanisation is fastest in LICs and NEEs. You study a city in an LIC or NEE, a UK city, and urban sustainability.",
+    "keyPoints": [
+     "Urban growth: rural–urban migration, natural increase, megacities.",
+     "NEE city (e.g. Rio de Janeiro): opportunities, challenges, the Favela Bairro Project.",
+     "UK city (e.g. Bristol): opportunities, challenges, regeneration, brownfield and greenfield sites.",
+     "Sustainable cities: water and energy conservation, waste recycling, green space, integrated transport (Freiburg)."
+    ],
+    "formulas": [],
+    "example": "The 9-mark Section A question also earns 3 SPaG marks."
+   }
+  },
+  {
+   "id": "economic",
+   "title": "Paper 2B · The changing economic world",
+   "lesson": {
+    "summary": "Development is uneven across the world. Strategies can reduce the gap, NEEs are changing rapidly, and the UK economy has become post-industrial.",
+    "keyPoints": [
+     "Measuring development: GNI per head, HDI, birth and death rates; the Demographic Transition Model.",
+     "Causes of uneven development: physical, economic and historical (colonialism).",
+     "Reducing the gap: aid, fair trade, debt relief, microfinance, tourism (Jamaica), investment.",
+     "NEE (e.g. Nigeria): TNCs such as Shell, aid; UK: deindustrialisation, science parks, the north–south divide."
+    ],
+    "formulas": [],
+    "example": "Evaluate strategies — who benefits, and what are the limits?"
+   }
+  },
+  {
+   "id": "resources",
+   "title": "Paper 2C · The challenge of resource management",
+   "lesson": {
+    "summary": "Food, water and energy are unevenly distributed. You study the UK resource picture and one option in depth — here water.",
+    "keyPoints": [
+     "UK: food miles and imports; water surplus in the north and west, deficit in the south-east; the changing energy mix (last coal power station closed in 2024).",
+     "Water insecurity: causes and effects worldwide.",
+     "Increasing supply: dams, transfers (Lesotho Highlands Water Project), desalination.",
+     "Sustainable supply: conservation, groundwater management, recycling; local schemes such as the Wakel river basin."
+    ],
+    "formulas": [],
+    "example": "Learn one large-scale and one local scheme with facts."
+   }
+  },
+  {
+   "id": "applications",
+   "title": "Paper 3 · Issue evaluation and fieldwork",
+   "lesson": {
+    "summary": "Paper 3 applies your knowledge to a pre-release resource booklet (Section A) and to fieldwork, both unfamiliar and your own enquiries (Section B).",
+    "keyPoints": [
+     "Read every figure: trends need the pattern plus data.",
+     "Decision questions: choose an option, use evidence, explain why others were rejected, consider stakeholders and sustainability.",
+     "Fieldwork skills: sampling, risk assessment, mean, median, range, percentages, choosing graphs.",
+     "Your own enquiries: question, methods, presentation, analysis, conclusions, evaluation."
+    ],
+    "formulas": [
+     "Mean = total ÷ number of values",
+     "Range = highest − lowest",
+     "Percentage = part ÷ whole × 100"
+    ],
+    "example": "The two booklets here are fictional practice cases — the real booklet is published by AQA 12 weeks before the exam."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "AQA GCSE Geography has three papers: Paper 1 and Paper 2 last 1 hour 30 minutes (88 marks each), Paper 3 lasts 1 hour 15 minutes (76 marks). Open answers are self-marked with checklists based on the levels in AQA mark schemes.",
+    "keyPoints": [
+     "Spend about one minute per mark.",
+     "Use named examples and data in every longer answer.",
+     "Leave time for the 9-mark questions, which also carry SPaG marks."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries are set on the total of all three papers and change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h1",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "Which type of plate margin is found where an oceanic plate is subducted beneath a continental plate?",
+   "choices": [
+    "destructive",
+    "conservative",
+    "constructive",
+    "hotspot"
+   ],
+   "correct": 0,
+   "explanation": "At a destructive margin the denser oceanic plate sinks (subduction), causing earthquakes and explosive volcanoes, e.g. the Andes."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h2",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "Which type of plate margin produces earthquakes but not volcanoes?",
+   "choices": [
+    "hotspot",
+    "constructive",
+    "destructive",
+    "conservative"
+   ],
+   "correct": 3,
+   "explanation": "At a conservative margin plates slide past each other (e.g. the San Andreas Fault); no magma is produced, so there are no volcanoes."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h3",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "Between which latitudes do most tropical storms form?",
+   "choices": [
+    "between 30° and 60° north and south of the Equator",
+    "between 5° and 30° north and south of the Equator",
+    "between 60° north and the North Pole",
+    "between 0° and 5° north and south of the Equator"
+   ],
+   "correct": 1,
+   "explanation": "Storms need warm oceans and enough Coriolis effect to spin; the Coriolis effect is too weak right at the Equator."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h4",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "What is the minimum sea surface temperature usually needed for a tropical storm to form?",
+   "choices": [
+    "7 °C",
+    "37 °C",
+    "27 °C",
+    "17 °C"
+   ],
+   "correct": 2,
+   "explanation": "Warm water of at least about 27 °C provides the heat and moisture that power the storm."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h5",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "In the global atmospheric circulation model, what is found at about 30° north and south of the Equator?",
+   "choices": [
+    "low pressure, with rising air",
+    "low pressure, with sinking air",
+    "high pressure, with rising air",
+    "high pressure, with sinking air"
+   ],
+   "correct": 3,
+   "explanation": "Air sinks where the Hadley and Ferrel cells meet, creating high pressure, clear skies and the world's hot deserts."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h6",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "Which of these is a natural cause of climate change?",
+   "choices": [
+    "burning fossil fuels",
+    "methane from cattle farming",
+    "changes in the Earth's orbit (Milankovitch cycles)",
+    "deforestation"
+   ],
+   "correct": 2,
+   "explanation": "Orbital changes, solar output and volcanic eruptions are natural causes; the others are human causes."
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h7",
+   "type": "numeric",
+   "chapter": "hazards",
+   "prompt": "An earthquake in Chile in 2010 killed about 500 people, and an earthquake in Nepal in 2015 killed about 9,000 people. How many times more deaths were there in Nepal?",
+   "answer": 18,
+   "explanation": "9,000 ÷ 500 = 18. Better buildings and emergency services in Chile help to explain the difference.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "HZ1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-h8",
+   "type": "single",
+   "chapter": "hazards",
+   "prompt": "Which evidence shows how the climate has changed over the last 800,000 years?",
+   "choices": [
+    "ice cores from Antarctica",
+    "paintings of frost fairs on the River Thames",
+    "satellite images taken since the 1970s",
+    "temperature records kept since the 1850s"
+   ],
+   "correct": 0,
+   "explanation": "Air bubbles trapped in Antarctic ice record carbon dioxide levels and temperatures going back about 800,000 years."
+  },
+  {
+   "part": "HZ2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-h21",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Give two reasons why people continue to live in areas at risk from volcanic eruptions.",
+   "barem": [
+    {
+     "text": "A first valid reason, e.g. fertile volcanic soils for farming",
+     "points": 1
+    },
+    {
+     "text": "A second valid reason, e.g. tourism, geothermal energy, jobs, family ties or confidence in monitoring",
+     "points": 1
+    }
+   ],
+   "explanation": "Two separate, correct reasons earn one mark each."
+  },
+  {
+   "part": "HZ2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-h22",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Outline two ways in which a tropical storm loses its energy.",
+   "barem": [
+    {
+     "text": "It moves over land, cutting off its supply of warm, moist air",
+     "points": 1
+    },
+    {
+     "text": "It moves over cooler water, or friction with the land surface slows the winds",
+     "points": 1
+    }
+   ],
+   "explanation": "Storms depend on warm ocean water for energy."
+  },
+  {
+   "part": "HZ2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-h23",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Give two pieces of evidence that weather in the UK is becoming more extreme.",
+   "barem": [
+    {
+     "text": "Record temperatures, e.g. over 40 °C was recorded for the first time in July 2022",
+     "points": 1
+    },
+    {
+     "text": "More intense rainfall and flooding, e.g. the winter floods of 2013–14 on the Somerset Levels",
+     "points": 1
+    }
+   ],
+   "explanation": "Use specific, dated evidence where you can."
+  },
+  {
+   "part": "HZ4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-h41",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Explain how plate movement at a destructive plate margin causes earthquakes and volcanoes.",
+   "barem": [
+    {
+     "text": "The denser oceanic plate is subducted beneath the continental plate; friction makes pressure build up until it is released as an earthquake",
+     "points": 2
+    },
+    {
+     "text": "The sinking plate melts in the mantle; the magma rises through cracks in the crust to form explosive volcanoes",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain both hazards and the process that links them."
+  },
+  {
+   "part": "HZ4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-h42",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Explain how the global atmospheric circulation leads to a hot desert climate at about 30° north and south of the Equator.",
+   "barem": [
+    {
+     "text": "Air rising at the Equator cools and moves towards the poles; at about 30° it sinks (the Hadley cell)",
+     "points": 2
+    },
+    {
+     "text": "Sinking air creates high pressure and warms as it sinks, so clouds cannot form and rainfall is very low",
+     "points": 2
+    }
+   ],
+   "explanation": "Link the pressure belt to the weather it produces."
+  },
+  {
+   "part": "HZ4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-h43",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Explain one way in which monitoring and one way in which planning can reduce the effects of a tectonic hazard.",
+   "barem": [
+    {
+     "text": "Monitoring: e.g. seismometers, tiltmeters or gas sensors detect warning signs, so people can be evacuated in time",
+     "points": 2
+    },
+    {
+     "text": "Planning: e.g. hazard maps, earthquake drills, building codes or emergency supplies reduce casualties and damage",
+     "points": 2
+    }
+   ],
+   "explanation": "Each strategy needs an explanation of HOW it reduces the effects."
+  },
+  {
+   "part": "HZ6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-h61",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Using a named example, explain the primary and secondary effects of a tropical storm.",
+   "barem": [
+    {
+     "text": "Names a storm and place, e.g. Typhoon Haiyan, the Philippines, November 2013",
+     "points": 2
+    },
+    {
+     "text": "Explains primary effects, e.g. a storm surge of about 5 m flooded the city of Tacloban; about 6,000 people died; homes were destroyed",
+     "points": 2
+    },
+    {
+     "text": "Explains secondary effects, e.g. shortages of food and clean water, looting, disease and the loss of fishing and farming livelihoods",
+     "points": 2
+    }
+   ],
+   "explanation": "Primary effects are caused directly by the storm; secondary effects follow later."
+  },
+  {
+   "part": "HZ6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-h62",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Using named examples, explain how the effects of tectonic hazards vary between areas with contrasting levels of wealth.",
+   "barem": [
+    {
+     "text": "Names contrasting examples, e.g. Chile 2010 (higher income) and Nepal 2015 (low income)",
+     "points": 2
+    },
+    {
+     "text": "Explains the difference in effects, e.g. about 500 deaths in Chile against about 9,000 in Nepal, linked to building codes and preparation",
+     "points": 2
+    },
+    {
+     "text": "Explains the difference in responses, e.g. Chile responded quickly with its own resources; Nepal relied on international aid, and landslides cut off remote villages",
+     "points": 2
+    }
+   ],
+   "explanation": "Compare effects AND responses, with reasons."
+  },
+  {
+   "part": "HZ6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-h63",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "Using a named example, explain the effects of an extreme weather event in the UK.",
+   "barem": [
+    {
+     "text": "Names an event, e.g. the Somerset Levels floods, winter 2013–14",
+     "points": 2
+    },
+    {
+     "text": "Explains social and economic effects, e.g. about 600 homes flooded, villages such as Muchelney cut off, farmland under water for weeks",
+     "points": 2
+    },
+    {
+     "text": "Explains environmental effects or the management response, e.g. contaminated floodwater and debris; dredging of the Rivers Parrett and Tone",
+     "points": 2
+    }
+   ],
+   "explanation": "Use specific detail from your case study."
+  },
+  {
+   "part": "HZ9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-h91",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "“The effects of climate change are best managed by mitigation rather than adaptation.” Do you agree? Justify your decision. (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Knowledge of mitigation: alternative energy, carbon capture, planting trees, international agreements such as the Paris Agreement (2015)",
+     "points": 3
+    },
+    {
+     "text": "Knowledge of adaptation: changing farming systems, managing water supply, reducing the risk from rising sea levels",
+     "points": 3
+    },
+    {
+     "text": "A justified decision weighing both, e.g. mitigation tackles the cause but needs global cooperation; adaptation protects people now",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "9-mark questions need knowledge, application and a supported judgement."
+  },
+  {
+   "part": "HZ9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-h92",
+   "type": "open",
+   "chapter": "hazards",
+   "prompt": "“Tectonic hazards have greater effects on people in lower-income countries.” Using named examples, to what extent do you agree? (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Uses named examples from contrasting countries, e.g. Chile 2010 and Nepal 2015",
+     "points": 3
+    },
+    {
+     "text": "Analyses why effects differ: building quality, preparation, healthcare, emergency services, the role of aid",
+     "points": 3
+    },
+    {
+     "text": "A supported judgement, e.g. magnitude, depth, time of day and population density also matter",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "Weigh wealth against other factors before deciding."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l1",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "In an ecosystem, which organisms break down dead plant and animal matter and return nutrients to the soil?",
+   "choices": [
+    "primary consumers",
+    "decomposers",
+    "top predators",
+    "producers"
+   ],
+   "correct": 1,
+   "explanation": "Decomposers such as bacteria and fungi recycle nutrients."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l2",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Which layer of the tropical rainforest forms an almost continuous roof of trees about 30 metres above the ground?",
+   "choices": [
+    "the forest floor",
+    "the emergent layer",
+    "the canopy",
+    "the shrub layer"
+   ],
+   "correct": 2,
+   "explanation": "The canopy absorbs most of the sunlight; emergents grow above it."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l3",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Why are tropical rainforest soils usually infertile?",
+   "choices": [
+    "there is too little rain to break down leaf litter",
+    "heavy rain leaches nutrients, and most nutrients are stored in the vegetation",
+    "the soil is frozen for most of the year",
+    "farmers have added too much fertiliser"
+   ],
+   "correct": 1,
+   "explanation": "Nutrients are recycled quickly into plants; once trees are cleared the soil is soon exhausted."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l4",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Which adaptation helps a rainforest leaf shed heavy rainfall?",
+   "choices": [
+    "a drip tip",
+    "a swollen stem that stores water",
+    "spines instead of leaves",
+    "needle-shaped leaves"
+   ],
+   "correct": 0,
+   "explanation": "Drip tips let water run off quickly, so the leaf is not damaged and fungi cannot grow."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l5",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Hot deserts are usually defined as receiving less than how much rain a year?",
+   "choices": [
+    "5,000 mm",
+    "2,000 mm",
+    "250 mm",
+    "1,000 mm"
+   ],
+   "correct": 2,
+   "explanation": "Hot deserts get under 250 mm of rain a year and have a large daily temperature range."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l6",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Which of these is a cause of desertification?",
+   "choices": [
+    "planting trees as windbreaks",
+    "using solar cookers instead of firewood",
+    "building lines of stones (bunds) to trap water",
+    "overgrazing by too many animals"
+   ],
+   "correct": 3,
+   "explanation": "Overgrazing removes vegetation, exposing soil to erosion; the other options are strategies to reduce desertification."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l7",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "Which of these has been a major cause of deforestation in Malaysia?",
+   "choices": [
+    "volcanic eruptions",
+    "acid rain",
+    "clearing land for palm oil plantations",
+    "tourism"
+   ],
+   "correct": 2,
+   "explanation": "Malaysia is one of the world's largest producers of palm oil; logging, mining, roads and HEP have also cleared forest."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l8",
+   "type": "single",
+   "chapter": "living",
+   "prompt": "What is permafrost?",
+   "choices": [
+    "snow that falls during the polar summer",
+    "a glacier that flows into the sea",
+    "ground that stays frozen for at least two years in a row",
+    "the frozen surface of the sea"
+   ],
+   "correct": 2,
+   "explanation": "Permafrost is ground at or below 0 °C for two or more consecutive years; building on it can make it thaw."
+  },
+  {
+   "part": "LW1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-l9",
+   "type": "numeric",
+   "chapter": "living",
+   "prompt": "A country had 50,000 km² of rainforest in 2000 and 42,000 km² in 2020. Calculate the percentage decrease.",
+   "answer": 16,
+   "explanation": "Decrease = 8,000 km²; 8,000 ÷ 50,000 × 100 = 16 %.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "LW2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-l21",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Give two ways in which camels are adapted to hot desert conditions.",
+   "barem": [
+    {
+     "text": "Humps store fat that can be used for energy when food is scarce",
+     "points": 1
+    },
+    {
+     "text": "Long eyelashes and closable nostrils keep out sand / wide feet spread weight on sand / they can go days without drinking",
+     "points": 1
+    }
+   ],
+   "explanation": "Each adaptation must suit desert conditions."
+  },
+  {
+   "part": "LW2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-l22",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Describe two characteristics of a tropical rainforest climate.",
+   "barem": [
+    {
+     "text": "High temperatures all year, about 27 °C, with a small annual range",
+     "points": 1
+    },
+    {
+     "text": "High rainfall, often over 2,000 mm a year, with daily convectional storms",
+     "points": 1
+    }
+   ],
+   "explanation": "Describe temperature AND rainfall."
+  },
+  {
+   "part": "LW4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-l41",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Explain how a change to one component of an ecosystem can affect other components.",
+   "barem": [
+    {
+     "text": "Identifies a change and its first effect, e.g. removing trees reduces leaf litter and shade",
+     "points": 2
+    },
+    {
+     "text": "Develops the chain of effects, e.g. the soil loses nutrients and is eroded; animals lose food and habitat, so consumers higher up the food web decline",
+     "points": 2
+    }
+   ],
+   "explanation": "Show the knock-on effects through the ecosystem."
+  },
+  {
+   "part": "LW4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-l42",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Explain how plants are adapted to the physical conditions of a hot desert.",
+   "barem": [
+    {
+     "text": "Storing water or reducing water loss, e.g. cacti store water in swollen stems; spines reduce transpiration",
+     "points": 2
+    },
+    {
+     "text": "Gathering water, e.g. long tap roots reach groundwater; wide shallow roots absorb rain quickly; seeds germinate only after rain",
+     "points": 2
+    }
+   ],
+   "explanation": "Link each adaptation to the condition it overcomes."
+  },
+  {
+   "part": "LW6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-l61",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Using a named example, explain the opportunities and challenges of developing a hot desert.",
+   "barem": [
+    {
+     "text": "Names a desert, e.g. the Thar Desert (India and Pakistan)",
+     "points": 2
+    },
+    {
+     "text": "Explains opportunities, e.g. irrigated farming with the Indira Gandhi Canal, minerals such as gypsum and limestone, solar and wind energy, tourism",
+     "points": 2
+    },
+    {
+     "text": "Explains challenges, e.g. extreme temperatures of up to 50 °C, a shortage of water, poor roads and inaccessibility",
+     "points": 2
+    }
+   ],
+   "explanation": "Cover both opportunities and challenges with specific detail."
+  },
+  {
+   "part": "LW6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-l62",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "Using a named example, explain how a tropical rainforest can be managed sustainably.",
+   "barem": [
+    {
+     "text": "Names an example, e.g. Malaysia or the Amazon",
+     "points": 2
+    },
+    {
+     "text": "Explains strategies, e.g. selective logging and replanting, conservation and education, ecotourism, international agreements, debt reduction",
+     "points": 2
+    },
+    {
+     "text": "Explains why they are sustainable: they meet people's needs today while conserving the forest for the future",
+     "points": 2
+    }
+   ],
+   "explanation": "Sustainability means balancing needs now and in the future."
+  },
+  {
+   "part": "LW9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-l91",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "“The benefits of deforestation in a tropical rainforest outweigh the costs.” Using a named example, do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Benefits from a named example, e.g. Malaysia: jobs and export income from logging and palm oil, new roads, hydroelectric power",
+     "points": 3
+    },
+    {
+     "text": "Costs: soil erosion, loss of biodiversity, climate change from released carbon, impacts on indigenous people",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement weighing economic benefits against environmental and social costs, in the short and long term",
+     "points": 3
+    }
+   ],
+   "explanation": "Judge for whom, and over what timescale, the benefits outweigh the costs."
+  },
+  {
+   "part": "LW9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-l92",
+   "type": "open",
+   "chapter": "living",
+   "prompt": "“Cold environments are too fragile to be developed.” Using a named example, to what extent do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Named example of development, e.g. Alaska: oil and the Trans-Alaska Pipeline, fishing, mining, tourism",
+     "points": 3
+    },
+    {
+     "text": "Explains fragility: slow plant growth, thawing permafrost, the risk of oil spills, disturbance to wildlife",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement, e.g. careful management can reduce damage — the pipeline is raised on supports so that it does not thaw the permafrost",
+     "points": 3
+    }
+   ],
+   "explanation": "Use your cold-environment case study to support the judgement."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c1",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "Which type of wave has a strong swash and builds up beaches?",
+   "choices": [
+    "a constructive wave",
+    "a destructive wave",
+    "a tsunami",
+    "a storm surge"
+   ],
+   "correct": 0,
+   "explanation": "Constructive waves are low and long, with a swash stronger than the backwash."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c2",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "Which process of erosion happens when waves throw sand and pebbles against a cliff?",
+   "choices": [
+    "solution",
+    "abrasion",
+    "hydraulic action",
+    "attrition"
+   ],
+   "correct": 1,
+   "explanation": "Abrasion wears the cliff away like sandpaper; attrition is when pebbles hit each other."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c3",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "In which order do these landforms develop as a headland is eroded?",
+   "choices": [
+    "stump, stack, arch, cave",
+    "arch, cave, stump, stack",
+    "stack, arch, cave, stump",
+    "cave, arch, stack, stump"
+   ],
+   "correct": 3,
+   "explanation": "A crack becomes a cave, the cave breaks through to form an arch, the arch collapses to leave a stack, which is eroded to a stump."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c4",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "What is longshore drift?",
+   "choices": [
+    "the sinking of coastal land",
+    "the movement of material along a coast by waves that approach at an angle",
+    "the movement of material up and down a beach by waves that approach head-on",
+    "the loss of sand from a beach through wind action"
+   ],
+   "correct": 1,
+   "explanation": "The swash moves material up the beach at an angle and the backwash pulls it straight back down, so it zigzags along the coast."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c5",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "Which of these is a soft engineering strategy for coastal management?",
+   "choices": [
+    "groynes",
+    "a sea wall",
+    "rock armour",
+    "beach nourishment"
+   ],
+   "correct": 3,
+   "explanation": "Soft engineering works with natural processes, e.g. adding sand to beaches."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c6",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "How does a spit form?",
+   "choices": [
+    "a fall in sea level exposes a wave-cut platform",
+    "waves erode a crack in a headland",
+    "a river deposits sediment at its mouth",
+    "longshore drift carries material past a bend in the coastline, where it is deposited"
+   ],
+   "correct": 3,
+   "explanation": "Spurn Head on the Holderness coast is a well-known example of a spit."
+  },
+  {
+   "part": "CO1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-c7",
+   "type": "single",
+   "chapter": "coasts",
+   "prompt": "Freeze–thaw on a cliff face is an example of which process?",
+   "choices": [
+    "mechanical weathering",
+    "biological weathering",
+    "chemical weathering",
+    "mass movement"
+   ],
+   "correct": 0,
+   "explanation": "Water freezes in cracks, expands and breaks off pieces of rock."
+  },
+  {
+   "part": "CO2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-c21",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Give two reasons why the Holderness coast is eroding rapidly.",
+   "barem": [
+    {
+     "text": "The cliffs are made of soft boulder clay, which is easily eroded",
+     "points": 1
+    },
+    {
+     "text": "Powerful waves from the North Sea / narrow beaches give the cliffs little protection",
+     "points": 1
+    }
+   ],
+   "explanation": "The Holderness coast is one of the fastest-eroding coastlines in Europe."
+  },
+  {
+   "part": "CO2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-c22",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Describe two features of a wave-cut platform.",
+   "barem": [
+    {
+     "text": "A flat, rocky area at the foot of a cliff",
+     "points": 1
+    },
+    {
+     "text": "Exposed at low tide; it may have rock pools and slopes gently towards the sea",
+     "points": 1
+    }
+   ],
+   "explanation": "Describe what it looks like."
+  },
+  {
+   "part": "CO4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-c41",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Explain how a stack is formed.",
+   "barem": [
+    {
+     "text": "Hydraulic action and abrasion widen a crack in a headland to form a cave, which breaks through to form an arch",
+     "points": 2
+    },
+    {
+     "text": "The roof of the arch is weakened by erosion and weathering and collapses, leaving an isolated stack",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain the sequence of processes."
+  },
+  {
+   "part": "CO4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-c42",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Explain one advantage and one disadvantage of groynes as a method of coastal management.",
+   "barem": [
+    {
+     "text": "Advantage: they trap sediment moved by longshore drift, building a wider beach that absorbs wave energy",
+     "points": 2
+    },
+    {
+     "text": "Disadvantage: they starve beaches further along the coast of sediment, increasing erosion there (e.g. south of Mappleton)",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain why each point is an advantage or disadvantage."
+  },
+  {
+   "part": "CO6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-c61",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Using a named example of a UK coastal management scheme, explain why it was needed and what its effects have been.",
+   "barem": [
+    {
+     "text": "Names a scheme, e.g. Mappleton on the Holderness coast, Lyme Regis, or the Medmerry managed realignment",
+     "points": 2
+    },
+    {
+     "text": "Explains the reasons, e.g. rapid erosion threatening homes and the main coast road",
+     "points": 2
+    },
+    {
+     "text": "Explains the effects, e.g. rock groynes and a revetment protected Mappleton but increased erosion further south",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your case study."
+  },
+  {
+   "part": "CO6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-c62",
+   "type": "open",
+   "chapter": "coasts",
+   "prompt": "Explain how headlands and bays are formed.",
+   "barem": [
+    {
+     "text": "Alternating bands of resistant and less resistant rock meet the coast (a discordant coastline)",
+     "points": 2
+    },
+    {
+     "text": "The less resistant rock, e.g. clay, is eroded faster to form bays, where beaches may form in sheltered water",
+     "points": 2
+    },
+    {
+     "text": "The resistant rock, e.g. chalk, is left sticking out as headlands, which are then exposed to stronger wave attack",
+     "points": 2
+    }
+   ],
+   "explanation": "Rock type controls the shape of the coast."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r1",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "In which part of a river's course are waterfalls and gorges usually found?",
+   "choices": [
+    "the upper course",
+    "the floodplain",
+    "the estuary",
+    "the lower course"
+   ],
+   "correct": 0,
+   "explanation": "Vertical erosion is dominant in the upper course."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r2",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "Which landform is created when a meander is cut off from the river?",
+   "choices": [
+    "a levee",
+    "an oxbow lake",
+    "a gorge",
+    "an interlocking spur"
+   ],
+   "correct": 1,
+   "explanation": "Erosion narrows the meander neck until the river cuts through it during a flood."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r3",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "What is lag time on a flood hydrograph?",
+   "choices": [
+    "the time between two floods",
+    "the total length of a storm",
+    "the time the river takes to return to base flow",
+    "the time between peak rainfall and peak discharge"
+   ],
+   "correct": 3,
+   "explanation": "A short lag time means a higher flood risk."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r4",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "Which of these would make the lag time of a river shorter?",
+   "choices": [
+    "gentle slopes",
+    "afforestation (planting trees)",
+    "permeable rock in the drainage basin",
+    "urbanisation with impermeable surfaces"
+   ],
+   "correct": 3,
+   "explanation": "Tarmac and drains carry water quickly to the river."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r5",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "Which transport process moves small pebbles by bouncing them along the river bed?",
+   "choices": [
+    "solution",
+    "suspension",
+    "saltation",
+    "traction"
+   ],
+   "correct": 2,
+   "explanation": "Traction is rolling large boulders; suspension carries fine particles in the water."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r6",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "Which of these is a hard engineering flood defence?",
+   "choices": [
+    "a flood relief channel",
+    "planting trees in the drainage basin",
+    "a flood warning system",
+    "floodplain zoning"
+   ],
+   "correct": 0,
+   "explanation": "Hard engineering uses artificial structures to control the river."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r7",
+   "type": "single",
+   "chapter": "rivers",
+   "prompt": "Where on a meander is a river cliff found?",
+   "choices": [
+    "where two rivers meet",
+    "on the outside of the bend, where the current is fastest",
+    "in the middle of the channel",
+    "on the inside of the bend, where the current is slowest"
+   ],
+   "correct": 1,
+   "explanation": "Lateral erosion on the outside bend forms a river cliff; deposition on the inside forms a slip-off slope."
+  },
+  {
+   "part": "RV1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-r8",
+   "type": "numeric",
+   "chapter": "rivers",
+   "prompt": "A river has a discharge of 12 cumecs and a channel cross-sectional area of 8 m². Calculate its mean velocity in metres per second.",
+   "answer": 1.5,
+   "explanation": "Discharge = area × velocity, so velocity = 12 ÷ 8 = 1.5 m/s."
+  },
+  {
+   "part": "RV2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-r21",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Give two features of the upper course of a river.",
+   "barem": [
+    {
+     "text": "A steep gradient / a V-shaped valley",
+     "points": 1
+    },
+    {
+     "text": "Interlocking spurs / waterfalls / a narrow, shallow channel with large boulders",
+     "points": 1
+    }
+   ],
+   "explanation": "Give two distinct features."
+  },
+  {
+   "part": "RV2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-r22",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Give two physical factors that increase the risk of flooding.",
+   "barem": [
+    {
+     "text": "Heavy or prolonged rainfall / ground already saturated",
+     "points": 1
+    },
+    {
+     "text": "Steep slopes / impermeable rock such as clay / frozen ground",
+     "points": 1
+    }
+   ],
+   "explanation": "Physical factors are natural, not human."
+  },
+  {
+   "part": "RV4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-r41",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Explain how a waterfall is formed.",
+   "barem": [
+    {
+     "text": "Resistant rock lies over less resistant rock; the soft rock is eroded faster by hydraulic action and abrasion, undercutting the hard rock and forming a plunge pool",
+     "points": 2
+    },
+    {
+     "text": "The overhang collapses and the waterfall retreats upstream, leaving a steep-sided gorge (e.g. High Force on the River Tees)",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain the processes and the sequence."
+  },
+  {
+   "part": "RV4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-r42",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Explain how levees are formed.",
+   "barem": [
+    {
+     "text": "When the river floods it loses energy as it spreads over the floodplain and deposits sediment",
+     "points": 2
+    },
+    {
+     "text": "The largest, heaviest material is dropped first, next to the channel; repeated floods build up raised banks (levees)",
+     "points": 2
+    }
+   ],
+   "explanation": "Deposition and sorting explain levees."
+  },
+  {
+   "part": "RV6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-r61",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Using a named example, explain why a flood management scheme was needed in the UK and the issues it raised.",
+   "barem": [
+    {
+     "text": "Names a scheme, e.g. the Jubilee River flood relief channel near Maidenhead (opened 2002) or the Banbury flood storage area",
+     "points": 2
+    },
+    {
+     "text": "Explains why it was needed, e.g. repeated flooding of homes, roads and businesses",
+     "points": 2
+    },
+    {
+     "text": "Explains social, economic and environmental issues, e.g. cost, homes protected, new wildlife habitats, effects downstream",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your case study."
+  },
+  {
+   "part": "RV6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-r62",
+   "type": "open",
+   "chapter": "rivers",
+   "prompt": "Explain the costs and benefits of hard and soft engineering for managing river floods.",
+   "barem": [
+    {
+     "text": "Hard engineering explained, e.g. dams, embankments and straightening — effective but expensive and can increase flooding downstream",
+     "points": 2
+    },
+    {
+     "text": "Soft engineering explained, e.g. flood warnings, floodplain zoning, river restoration — cheaper and more natural, but may not stop flooding",
+     "points": 2
+    },
+    {
+     "text": "Compares the two approaches with a supported conclusion",
+     "points": 2
+    }
+   ],
+   "explanation": "Cover both approaches and compare."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u1",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "What is a megacity?",
+   "choices": [
+    "any city in a high-income country",
+    "a city with more than 10 million people",
+    "a city with more than 1 million people",
+    "the capital city of a country"
+   ],
+   "correct": 1,
+   "explanation": "Most new megacities are in lower-income countries and newly emerging economies."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u2",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "Where is the rate of urbanisation fastest today?",
+   "choices": [
+    "in high-income countries",
+    "in the world's least populated countries",
+    "in lower-income countries and newly emerging economies",
+    "in countries with falling populations"
+   ],
+   "correct": 2,
+   "explanation": "Rural–urban migration and natural increase drive fast urban growth in LICs and NEEs."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u3",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "Which of these is a pull factor for rural–urban migration?",
+   "choices": [
+    "a shortage of land to farm",
+    "drought on rural farmland",
+    "better-paid jobs in the city",
+    "conflict in the countryside"
+   ],
+   "correct": 2,
+   "explanation": "Pull factors attract people to the city; the others push people out of rural areas."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u4",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "What are the favelas of Rio de Janeiro?",
+   "choices": [
+    "industrial zones near the port",
+    "gated communities for wealthy families",
+    "beach resorts for tourists",
+    "informal settlements, often built on land the residents do not own"
+   ],
+   "correct": 3,
+   "explanation": "Many favelas grew on steep hillsides; Rocinha is one of the largest."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u5",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "What is a brownfield site?",
+   "choices": [
+    "land around a city where building is restricted",
+    "a protected green space in a city",
+    "farmland on the edge of a city",
+    "land that has been built on before and is available for redevelopment"
+   ],
+   "correct": 3,
+   "explanation": "Brownfield sites are often old factories or railway land."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u6",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "Which of these is a feature of a sustainable city?",
+   "choices": [
+    "new housing built mainly on greenfield sites",
+    "an integrated public transport system",
+    "large out-of-town car parks",
+    "sending most waste to landfill"
+   ],
+   "correct": 1,
+   "explanation": "Integrated transport reduces car use, congestion and emissions."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u7",
+   "type": "numeric",
+   "chapter": "urban",
+   "prompt": "A city grew from 2.5 million people in 2000 to 4.0 million in 2025. Calculate the percentage increase.",
+   "answer": 60,
+   "explanation": "Increase = 1.5 million; 1.5 ÷ 2.5 × 100 = 60 %."
+  },
+  {
+   "part": "UR1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-u8",
+   "type": "single",
+   "chapter": "urban",
+   "prompt": "Which district of Freiburg, Germany, is known as a low-car, solar-powered eco-neighbourhood?",
+   "choices": [
+    "Schwabing",
+    "Vauban",
+    "Altona",
+    "Kreuzberg"
+   ],
+   "correct": 1,
+   "explanation": "Vauban has solar homes, trams and car-free streets; the other districts are in Berlin, Hamburg and Munich."
+  },
+  {
+   "part": "UR2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-u21",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Give two challenges faced by people living in favelas.",
+   "barem": [
+    {
+     "text": "A lack of clean water, sanitation or electricity",
+     "points": 1
+    },
+    {
+     "text": "Crime, poor health, unemployment, or the risk of landslides on steep slopes",
+     "points": 1
+    }
+   ],
+   "explanation": "Two different challenges."
+  },
+  {
+   "part": "UR2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-u22",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Give two ways in which urban greening improves a city's environment.",
+   "barem": [
+    {
+     "text": "Trees and parks absorb air pollution and carbon dioxide",
+     "points": 1
+    },
+    {
+     "text": "They reduce flooding by intercepting rain / provide habitats / cool the city in summer",
+     "points": 1
+    }
+   ],
+   "explanation": "Two distinct environmental benefits."
+  },
+  {
+   "part": "UR2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-u23",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Outline two ways of reducing traffic congestion in UK cities.",
+   "barem": [
+    {
+     "text": "Congestion charging, e.g. in central London since 2003",
+     "points": 1
+    },
+    {
+     "text": "Park-and-ride schemes, bus lanes, trams or cycle lanes",
+     "points": 1
+    }
+   ],
+   "explanation": "Two different strategies."
+  },
+  {
+   "part": "UR4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-u41",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Using a named UK city, explain how urban change has created social and economic opportunities.",
+   "barem": [
+    {
+     "text": "Names a city with a social opportunity, e.g. Bristol: cultural mix, entertainment and recreation at Harbourside",
+     "points": 2
+    },
+    {
+     "text": "Explains economic opportunities, e.g. new high-tech jobs, regeneration attracting investment, integrated transport such as MetroBus",
+     "points": 2
+    }
+   ],
+   "explanation": "Use your UK city case study."
+  },
+  {
+   "part": "UR4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-u42",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Explain how the Favela Bairro Project aimed to improve life in Rio de Janeiro.",
+   "barem": [
+    {
+     "text": "Explains improvements, e.g. paved roads, water and sewage pipes, health and education facilities, legal ownership of homes",
+     "points": 2
+    },
+    {
+     "text": "Explains effects or limits, e.g. better health and access to services; but rents rose and not every favela was included",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain both what was done and what difference it made."
+  },
+  {
+   "part": "UR4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-u43",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Explain why brownfield sites are often preferred for new housing in UK cities.",
+   "barem": [
+    {
+     "text": "Building on them protects the countryside; services such as roads and power are already in place",
+     "points": 2
+    },
+    {
+     "text": "They are close to jobs and transport and help regenerate run-down areas — although clean-up can be costly",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain the reasons, not just list them."
+  },
+  {
+   "part": "UR6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-u61",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Using a named example of a city in an LIC or NEE, explain how urban growth has created challenges.",
+   "barem": [
+    {
+     "text": "Names a city, e.g. Rio de Janeiro (Brazil)",
+     "points": 2
+    },
+    {
+     "text": "Explains social challenges, e.g. poor access to services in favelas, crime, unemployment",
+     "points": 2
+    },
+    {
+     "text": "Explains environmental challenges, e.g. water pollution in Guanabara Bay, traffic congestion and air pollution, waste disposal",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your case study."
+  },
+  {
+   "part": "UR6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-u62",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "Using a named example, explain how an urban regeneration project has improved an area of a UK city.",
+   "barem": [
+    {
+     "text": "Names a project, e.g. Temple Quarter (Bristol), London Docklands or the Olympic Park at Stratford",
+     "points": 2
+    },
+    {
+     "text": "Explains why regeneration was needed: decline, derelict land, unemployment",
+     "points": 2
+    },
+    {
+     "text": "Explains the main features and effects: new homes, jobs, transport links, green spaces",
+     "points": 2
+    }
+   ],
+   "explanation": "Show how the area changed."
+  },
+  {
+   "part": "UR9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-u91",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "“Making a city sustainable depends mainly on reducing car use.” Using a named example, to what extent do you agree? (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Knowledge of transport strategies, e.g. Freiburg's trams, cycle paths and the low-car Vauban district; congestion charging",
+     "points": 3
+    },
+    {
+     "text": "Other parts of sustainability: water and energy conservation, recycling waste, creating green space",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement on how important transport is compared with the other strategies",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "Weigh transport against the other strategies before deciding."
+  },
+  {
+   "part": "UR9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-u92",
+   "type": "open",
+   "chapter": "urban",
+   "prompt": "“Urban growth creates more opportunities than challenges for people in LICs and NEEs.” Using a named example, do you agree? (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Opportunities in a named city, e.g. Rio: jobs, access to services and education, industry",
+     "points": 3
+    },
+    {
+     "text": "Challenges in the same city: favelas, unemployment, crime, pollution, informal work",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement weighing opportunities against challenges, e.g. for whom, and over what time",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "Balance both sides, then decide."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e1",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "Which three measures are combined to calculate the Human Development Index (HDI)?",
+   "choices": [
+    "life expectancy, education and income per head",
+    "literacy, access to safe water and GNI",
+    "birth rate, death rate and infant mortality",
+    "population, area and population density"
+   ],
+   "correct": 0,
+   "explanation": "The HDI combines health, education and wealth into a score from 0 to 1."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e2",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "In which stage of the Demographic Transition Model are birth rates high and death rates falling rapidly?",
+   "choices": [
+    "stage 1",
+    "stage 5",
+    "stage 2",
+    "stage 4"
+   ],
+   "correct": 2,
+   "explanation": "In stage 2, better healthcare and food supply cut death rates, so the population grows rapidly."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e3",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "What is the quaternary sector of the economy?",
+   "choices": [
+    "information and research services, e.g. scientific research",
+    "extracting raw materials, e.g. mining",
+    "selling goods and services, e.g. retail",
+    "manufacturing goods, e.g. car production"
+   ],
+   "correct": 0,
+   "explanation": "Primary extracts, secondary manufactures, tertiary provides services, quaternary carries out research and information work."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e4",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "Which of these is a historical cause of uneven development?",
+   "choices": [
+    "frequent natural hazards",
+    "a climate with pests and diseases",
+    "being landlocked",
+    "colonialism"
+   ],
+   "correct": 3,
+   "explanation": "Colonial powers took raw materials and wealth; the other options are physical causes."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e5",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "What is microfinance?",
+   "choices": [
+    "large loans from the World Bank to governments",
+    "aid in the form of food",
+    "very small loans to people who cannot borrow from banks",
+    "a tax on international trade"
+   ],
+   "correct": 2,
+   "explanation": "Microfinance helps people start small businesses."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e6",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "Which country became Africa's largest economy after recalculating its GDP in 2014?",
+   "choices": [
+    "Kenya",
+    "Nigeria",
+    "Egypt",
+    "South Africa"
+   ],
+   "correct": 1,
+   "explanation": "Nigeria is an NEE whose economy is based on oil, services and manufacturing."
+  },
+  {
+   "part": "EC1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e7",
+   "type": "numeric",
+   "chapter": "economic",
+   "prompt": "A country's GNI per head rose from $1,600 to $2,000. Calculate the percentage increase.",
+   "answer": 25,
+   "explanation": "Increase = $400; 400 ÷ 1,600 × 100 = 25 %.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "EC1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-e8",
+   "type": "single",
+   "chapter": "economic",
+   "prompt": "What is deindustrialisation?",
+   "choices": [
+    "the decline of manufacturing industry",
+    "the government taking control of industry",
+    "the growth of research and development",
+    "moving factories to rural areas"
+   ],
+   "correct": 0,
+   "explanation": "In the UK, mines, shipyards and factories closed from the 1970s onwards."
+  },
+  {
+   "part": "EC2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-e21",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Give two ways in which fair trade helps producers in lower-income countries.",
+   "barem": [
+    {
+     "text": "Farmers receive a guaranteed minimum price",
+     "points": 1
+    },
+    {
+     "text": "A social premium pays for community projects, e.g. schools or clean water",
+     "points": 1
+    }
+   ],
+   "explanation": "Two different benefits."
+  },
+  {
+   "part": "EC2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-e22",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Give two reasons why the UK has become a post-industrial economy.",
+   "barem": [
+    {
+     "text": "Manufacturing moved abroad to cheaper locations (globalisation)",
+     "points": 1
+    },
+    {
+     "text": "Growth of services and research, e.g. finance, IT and science; government policies such as privatisation",
+     "points": 1
+    }
+   ],
+   "explanation": "Give two different reasons."
+  },
+  {
+   "part": "EC2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-e23",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Give two disadvantages of transnational corporations (TNCs) for a host country such as Nigeria.",
+   "barem": [
+    {
+     "text": "Profits go back to the country where the TNC is based",
+     "points": 1
+    },
+    {
+     "text": "Environmental damage, e.g. oil spills in the Niger Delta / low wages / jobs can be withdrawn",
+     "points": 1
+    }
+   ],
+   "explanation": "Two different disadvantages."
+  },
+  {
+   "part": "EC4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-e41",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Explain how the Demographic Transition Model shows population change as a country develops.",
+   "barem": [
+    {
+     "text": "Stages 1–2: birth rates stay high while death rates fall with better healthcare and food supply, so population grows rapidly",
+     "points": 2
+    },
+    {
+     "text": "Stages 3–5: birth rates fall (contraception, education for women, urbanisation), so growth slows, stops or reverses",
+     "points": 2
+    }
+   ],
+   "explanation": "Link changes in rates to development."
+  },
+  {
+   "part": "EC4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-e42",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Explain how tourism can help to reduce the development gap.",
+   "barem": [
+    {
+     "text": "Tourism brings income and foreign currency and creates jobs, e.g. in hotels and transport",
+     "points": 2
+    },
+    {
+     "text": "The multiplier effect funds infrastructure and services, e.g. in Jamaica — but profits leaking to foreign companies limit the benefits",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain the chain of benefits and a limitation."
+  },
+  {
+   "part": "EC4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-e43",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Explain how science parks have contributed to the growth of the UK economy.",
+   "barem": [
+    {
+     "text": "Science parks link firms with universities, e.g. Cambridge Science Park, encouraging research and high-tech jobs",
+     "points": 2
+    },
+    {
+     "text": "They attract investment and skilled workers, often in attractive edge-of-city locations with good road access",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain why they help the economy grow."
+  },
+  {
+   "part": "EC6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-e61",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Using a named example of an NEE, explain how international aid has affected its development.",
+   "barem": [
+    {
+     "text": "Names an NEE, e.g. Nigeria",
+     "points": 2
+    },
+    {
+     "text": "Explains types of aid, e.g. international and charity aid for healthcare, such as programmes against malaria and HIV/AIDS",
+     "points": 2
+    },
+    {
+     "text": "Explains the effects and limits, e.g. better healthcare; corruption may stop aid reaching those in need",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your NEE case study."
+  },
+  {
+   "part": "EC6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-e62",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "Explain how changes in the UK economy have affected the north–south divide.",
+   "barem": [
+    {
+     "text": "Describes the divide: higher wages, faster growth and longer life expectancy in the south-east",
+     "points": 2
+    },
+    {
+     "text": "Explains causes: decline of heavy industry in the north; growth of finance and services in London",
+     "points": 2
+    },
+    {
+     "text": "Explains strategies to reduce it, e.g. the Northern Powerhouse, transport investment, enterprise zones",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain causes and responses."
+  },
+  {
+   "part": "EC9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-e91",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "“TNCs bring more benefits than problems to NEEs.” Using a named example, do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Benefits with detail, e.g. Shell in Nigeria: jobs, tax revenue, skills and infrastructure",
+     "points": 3
+    },
+    {
+     "text": "Problems with detail, e.g. oil spills in the Niger Delta, profits leaving the country, conflict with local communities",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement weighing benefits against problems",
+     "points": 3
+    }
+   ],
+   "explanation": "Use evidence from your NEE case study."
+  },
+  {
+   "part": "EC9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-e92",
+   "type": "open",
+   "chapter": "economic",
+   "prompt": "“Aid is the most effective strategy for reducing the global development gap.” Do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Evaluates aid: short-term emergency aid against long-term development aid; risks of dependency and corruption",
+     "points": 3
+    },
+    {
+     "text": "Evaluates other strategies: fair trade, debt relief, microfinance, investment, industrial development, tourism, intermediate technology",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement on which strategy works best and why",
+     "points": 3
+    }
+   ],
+   "explanation": "Compare aid with at least two other strategies."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m1",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "Which part of the UK has a water deficit, where demand is greater than supply?",
+   "choices": [
+    "the Lake District",
+    "south-east England",
+    "north-west Scotland",
+    "Wales"
+   ],
+   "correct": 1,
+   "explanation": "The south-east has high population and low rainfall; the north and west have high rainfall."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m2",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "What are “food miles”?",
+   "choices": [
+    "the number of calories in a meal",
+    "the amount of food wasted by supermarkets",
+    "the distance food travels from where it is produced to where it is eaten",
+    "the area of farmland needed to feed one person"
+   ],
+   "correct": 2,
+   "explanation": "High food miles add to carbon emissions; buying local food reduces them."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m3",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "Which of these increases water supply, rather than reducing demand?",
+   "choices": [
+    "fitting dual-flush toilets",
+    "desalination of seawater",
+    "installing water meters",
+    "taking shorter showers"
+   ],
+   "correct": 1,
+   "explanation": "Desalination removes salt from seawater to create new supply; the others reduce demand."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m4",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "What is water security?",
+   "choices": [
+    "having a reliable supply of enough safe water for everyone's needs",
+    "guarding reservoirs against attack",
+    "having more water than any other country",
+    "storing water in underground tanks"
+   ],
+   "correct": 0,
+   "explanation": "Water insecurity occurs when demand exceeds a reliable, safe supply."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m5",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "In which year did the UK's last coal-fired power station close?",
+   "choices": [
+    "2030",
+    "2010",
+    "2015",
+    "2024"
+   ],
+   "correct": 3,
+   "explanation": "Ratcliffe-on-Soar power station closed in September 2024; renewables now provide a large share of UK electricity."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m6",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "What is the Lesotho Highlands Water Project designed to do?",
+   "choices": [
+    "pipe water from Saharan aquifers to Libya's coast",
+    "transfer water from Lesotho to the Gauteng region of South Africa",
+    "provide desalinated water to Cape Town",
+    "supply irrigation water to the Nile valley"
+   ],
+   "correct": 1,
+   "explanation": "Dams such as Katse store water that is transferred to South Africa; Lesotho earns income and hydroelectricity."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m7",
+   "type": "single",
+   "chapter": "resources",
+   "prompt": "Which is an example of a local, sustainable water scheme in an LIC or NEE?",
+   "choices": [
+    "the South–North Water Transfer Project in China",
+    "rainwater harvesting with check dams in the Wakel river basin, Rajasthan",
+    "the Three Gorges Dam in China",
+    "the Aswan High Dam in Egypt"
+   ],
+   "correct": 1,
+   "explanation": "Small-scale, community-run schemes recharge groundwater at low cost."
+  },
+  {
+   "part": "RM1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-m8",
+   "type": "numeric",
+   "chapter": "resources",
+   "prompt": "A region needs 900 million litres of water a day but receives 750 million litres a day. Calculate the shortfall as a percentage of demand, to 1 decimal place.",
+   "answer": 16.7,
+   "explanation": "Shortfall = 150 million litres; 150 ÷ 900 × 100 = 16.666… ≈ 16.7 %."
+  },
+  {
+   "part": "RM2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-m21",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Give two reasons why the demand for water in the UK is increasing.",
+   "barem": [
+    {
+     "text": "Population growth, especially in south-east England",
+     "points": 1
+    },
+    {
+     "text": "More water-using appliances such as dishwashers and power showers / demand from industry and farming",
+     "points": 1
+    }
+   ],
+   "explanation": "Give two different reasons."
+  },
+  {
+   "part": "RM2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-m22",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Give two reasons why the UK's energy mix has changed since the 1970s.",
+   "barem": [
+    {
+     "text": "Coal and North Sea reserves have declined and coal mines closed / concern about carbon emissions",
+     "points": 1
+    },
+    {
+     "text": "Growth of renewables such as wind and solar / imports of gas / net zero targets",
+     "points": 1
+    }
+   ],
+   "explanation": "Give two different reasons."
+  },
+  {
+   "part": "RM4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-m41",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Explain how water transfer schemes can help to balance supply and demand in the UK.",
+   "barem": [
+    {
+     "text": "Water is moved from areas of surplus (the wetter north and west) to areas of deficit (the densely populated south-east)",
+     "points": 2
+    },
+    {
+     "text": "Explains issues, e.g. high cost and effects on river ecosystems; e.g. Kielder Water transfers water to rivers in north-east England",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain how the transfer works and a related issue."
+  },
+  {
+   "part": "RM4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-m42",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Explain why the use of groundwater must be managed if water supply is to be sustainable.",
+   "barem": [
+    {
+     "text": "Over-abstraction lowers the water table faster than it is recharged, so wells dry up",
+     "points": 2
+    },
+    {
+     "text": "Pollution from farming and industry contaminates aquifers; monitoring and legal limits are needed",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain two threats and how management helps."
+  },
+  {
+   "part": "RM6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-m61",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Using a named example, explain the advantages and disadvantages of a large-scale water transfer scheme.",
+   "barem": [
+    {
+     "text": "Names a scheme, e.g. the Lesotho Highlands Water Project",
+     "points": 2
+    },
+    {
+     "text": "Explains advantages, e.g. water for Gauteng, income for Lesotho from water sales, hydroelectricity",
+     "points": 2
+    },
+    {
+     "text": "Explains disadvantages, e.g. thousands of people relocated, loss of farmland, high cost, benefits not shared by local people",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your case study."
+  },
+  {
+   "part": "RM6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-m62",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "Using a named example, explain how a local scheme in an LIC or NEE has increased the sustainable supply of water.",
+   "barem": [
+    {
+     "text": "Names a scheme, e.g. the Wakel river basin, Rajasthan, India",
+     "points": 2
+    },
+    {
+     "text": "Explains strategies, e.g. rainwater harvesting, check dams (johads), drip irrigation",
+     "points": 2
+    },
+    {
+     "text": "Explains why it is sustainable: low cost, run by local communities, recharges groundwater",
+     "points": 2
+    }
+   ],
+   "explanation": "Use detail from your case study."
+  },
+  {
+   "part": "RM9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-m91",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "“Increasing supply is a better way to achieve water security than reducing demand.” Do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Supply strategies: dams and reservoirs, water transfers, desalination — with examples and drawbacks",
+     "points": 3
+    },
+    {
+     "text": "Demand strategies: water conservation, meters, recycling grey water, groundwater management",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement on which approach is better, for whom and where",
+     "points": 3
+    }
+   ],
+   "explanation": "Evaluate both approaches with examples."
+  },
+  {
+   "part": "RM9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-m92",
+   "type": "open",
+   "chapter": "resources",
+   "prompt": "“The UK can only meet its future energy needs by building more nuclear power stations.” To what extent do you agree? (9 marks)",
+   "barem": [
+    {
+     "text": "Evaluates nuclear power: low-carbon, reliable output; but high cost, long build times and radioactive waste (e.g. Hinkley Point C)",
+     "points": 3
+    },
+    {
+     "text": "Evaluates alternatives: wind, solar, tidal, gas with carbon capture, energy efficiency",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement on the best energy mix for the future",
+     "points": 3
+    }
+   ],
+   "explanation": "Compare nuclear power with the alternatives."
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-ie1",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Using Figure 2, describe the trend in the rate of cliff retreat north of Easthaven. Use data in your answer.",
+   "barem": [
+    {
+     "text": "Identifies the trend: the rate of retreat is increasing",
+     "points": 1
+    },
+    {
+     "text": "Uses data, e.g. from 1.4 m per year in 1990–1999 to 2.6 m per year in 2020–2025",
+     "points": 1
+    }
+   ],
+   "explanation": "A trend description needs the overall pattern plus figures.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-g-ie2",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Using Figure 1, suggest why the cliffs north of Easthaven are eroding rapidly.",
+   "barem": [
+    {
+     "text": "Soft boulder clay is easily eroded by hydraulic action and abrasion",
+     "points": 1
+    },
+    {
+     "text": "Clay slumps when it is saturated by rain (mass movement)",
+     "points": 1
+    },
+    {
+     "text": "Longshore drift removes sediment, so beaches give the cliffs little protection",
+     "points": 1
+    }
+   ],
+   "explanation": "Link rock type and processes to the speed of erosion.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-ie3",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Using Figure 4, calculate the total cost of Option 3 over 50 years, assuming the sand is topped up nine times. Compare it with the cost of Option 1. Show your working.",
+   "barem": [
+    {
+     "text": "Correct working: £4 million + 9 × £0.5 million",
+     "points": 2
+    },
+    {
+     "text": "Correct total of £8.5 million and a comparison: less than half the £18 million cost of Option 1",
+     "points": 2
+    }
+   ],
+   "explanation": "9 × 0.5 = 4.5; 4 + 4.5 = £8.5 million.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-ie4",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain how the sea wall in Option 1 could affect the coastline south of Easthaven.",
+   "barem": [
+    {
+     "text": "The wall stops cliff erosion, cutting off the supply of sediment to the beaches",
+     "points": 2
+    },
+    {
+     "text": "Longshore drift still moves sand south but it is not replaced, so the beaches at Southby become narrower",
+     "points": 2
+    },
+    {
+     "text": "Narrower beaches absorb less wave energy, so cliff erosion at Southby speeds up",
+     "points": 2
+    }
+   ],
+   "explanation": "Think about the sediment system along the whole coast.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-ie5",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain the social and economic issues that coastal erosion causes for people in and around Easthaven.",
+   "barem": [
+    {
+     "text": "Social: loss of homes and stress; houses become impossible to sell or insure",
+     "points": 2
+    },
+    {
+     "text": "Economic: the caravan park and its 45 summer jobs are threatened; less tourist spending in the town",
+     "points": 2
+    },
+    {
+     "text": "Access: the coast road may close, lengthening journeys and isolating Southby",
+     "points": 2
+    }
+   ],
+   "explanation": "Use the booklet's evidence for each issue.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-ie6",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Suggest how climate change might affect the choice of a coastal management option at Easthaven.",
+   "barem": [
+    {
+     "text": "Rising sea level and stormier winters will speed up erosion, so defences must be higher and cost more, or may fail sooner",
+     "points": 2
+    },
+    {
+     "text": "This may favour managed retreat as the more sustainable long-term option, or mean that Options 1 and 3 need upgrading later",
+     "points": 2
+    }
+   ],
+   "explanation": "Use the projections in Figure 6.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-ie7",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Which option do you think would be the best for Easthaven? Justify your decision using evidence from the resource booklet and your own understanding. (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Chooses an option and explains its advantages using evidence from the booklet (costs, people and property protected, lifespan)",
+     "points": 3
+    },
+    {
+     "text": "Explains the drawbacks of the chosen option and why the other options were rejected",
+     "points": 3
+    },
+    {
+     "text": "Considers sustainability and the views of different stakeholders, reaching a well-justified conclusion",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "There is no single right answer — the marks are for the justification.",
+   "passage": "easthaven"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-iw1",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Using Figure 1, give two reasons why Wellmoor needs more homes.",
+   "barem": [
+    {
+     "text": "Population growth of 9 % since 2011, as families move out of the city",
+     "points": 1
+    },
+    {
+     "text": "House prices rising faster than wages / 1,100 households on the waiting list",
+     "points": 1
+    }
+   ],
+   "explanation": "Take both reasons from the booklet.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-g-iw2",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Using Figure 2, calculate the percentage of journeys to work made by public transport, and suggest why this matters when choosing a site.",
+   "barem": [
+    {
+     "text": "Correct calculation: train 18 % + bus 8 % = 26 %",
+     "points": 1
+    },
+    {
+     "text": "Recognises that most residents (62 %) drive to work",
+     "points": 1
+    },
+    {
+     "text": "Suggests that a site close to the station (Site B, 400 m) could encourage more people to use public transport",
+     "points": 1
+    }
+   ],
+   "explanation": "Public transport here means train and bus.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-iw3",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain why building on brownfield sites is often more expensive than building on greenfield sites.",
+   "barem": [
+    {
+     "text": "Contaminated ground must be cleaned up, e.g. £7 million at the Albion mill",
+     "points": 2
+    },
+    {
+     "text": "Old buildings must be demolished or carefully restored (listed buildings), and sites may need flood defences or new services",
+     "points": 2
+    }
+   ],
+   "explanation": "Use evidence from Site B.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-iw4",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain the environmental advantages and disadvantages of building on Site A, Hollins Farm.",
+   "barem": [
+    {
+     "text": "Disadvantage: loss of farmland and wildlife habitat (skylarks, hedgehogs); urban sprawl",
+     "points": 2
+    },
+    {
+     "text": "Disadvantage: more car journeys, as the site is 2 km from the station, adding traffic and emissions",
+     "points": 2
+    },
+    {
+     "text": "Advantage: no contamination or flood risk; gardens and new green spaces can be created",
+     "points": 2
+    }
+   ],
+   "explanation": "Cover both sides.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-iw5",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain how building on Site B could help to regenerate Wellmoor town centre.",
+   "barem": [
+    {
+     "text": "More people living in the centre spend money in local shops and services (the multiplier effect)",
+     "points": 2
+    },
+    {
+     "text": "It re-uses a derelict eyesore, and converting the listed mill keeps the town's heritage",
+     "points": 2
+    },
+    {
+     "text": "The health centre, shops and 35 % affordable homes improve services and quality of life",
+     "points": 2
+    }
+   ],
+   "explanation": "Regeneration is social, economic and environmental.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-iw6",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Suggest how the flood risk at Site B could be managed.",
+   "barem": [
+    {
+     "text": "Raise homes above flood level, e.g. parking on the ground floor, flood-resilient design",
+     "points": 2
+    },
+    {
+     "text": "Build flood walls or embankments along the river, or leave the highest-risk land as green space that can flood safely",
+     "points": 2
+    }
+   ],
+   "explanation": "Use the Environment Agency view in Figure 4.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "IE",
+   "difficulty": 2,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-iw7",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Which site should the council choose for the 600 new homes? Justify your decision using evidence from the resource booklet and your own understanding. (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Chooses a site and explains its advantages using evidence from the booklet (cost, affordable homes, transport, regeneration)",
+     "points": 3
+    },
+    {
+     "text": "Explains the drawbacks of the chosen site and why the other site was rejected",
+     "points": 3
+    },
+    {
+     "text": "Considers sustainability and the views of different stakeholders, reaching a well-justified conclusion",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "There is no single right answer — the marks are for the justification.",
+   "passage": "wellmoor"
+  },
+  {
+   "part": "FW1",
+   "difficulty": 2,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f1",
+   "type": "numeric",
+   "chapter": "applications",
+   "prompt": "Students measured the depth of a river at five points across the channel: 0.12 m, 0.30 m, 0.46 m, 0.38 m and 0.14 m. Calculate the mean depth in metres.",
+   "answer": 0.28,
+   "explanation": "Total = 1.40 m; 1.40 ÷ 5 = 0.28 m."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f2",
+   "type": "numeric",
+   "chapter": "applications",
+   "prompt": "Pedestrian counts at seven sites were 14, 52, 38, 9, 61, 27 and 45. What is the median?",
+   "answer": 38,
+   "explanation": "In order: 9, 14, 27, 38, 45, 52, 61 — the middle (4th) value is 38."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f3",
+   "type": "numeric",
+   "chapter": "applications",
+   "prompt": "Pedestrian counts at seven sites were 14, 52, 38, 9, 61, 27 and 45. Calculate the range.",
+   "answer": 52,
+   "explanation": "Range = highest − lowest = 61 − 9 = 52."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f4",
+   "type": "single",
+   "chapter": "applications",
+   "prompt": "Which sampling method selects sites at equal intervals, such as every 50 metres along a transect?",
+   "choices": [
+    "stratified sampling",
+    "random sampling",
+    "systematic sampling",
+    "opportunistic sampling"
+   ],
+   "correct": 2,
+   "explanation": "Systematic sampling uses a regular interval; stratified sampling divides the area into groups first."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f5",
+   "type": "single",
+   "chapter": "applications",
+   "prompt": "Which equipment would you use to measure the gradient of a beach?",
+   "choices": [
+    "a flow meter",
+    "an anemometer",
+    "a quadrat",
+    "a clinometer and ranging poles"
+   ],
+   "correct": 3,
+   "explanation": "The clinometer measures the angle between two ranging poles placed along the beach profile."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f6",
+   "type": "single",
+   "chapter": "applications",
+   "prompt": "Which graph is most suitable for showing how pebble size changes with distance downstream?",
+   "choices": [
+    "a rose diagram",
+    "a pie chart",
+    "a scatter graph",
+    "a population pyramid"
+   ],
+   "correct": 2,
+   "explanation": "A scatter graph shows the relationship between two variables and can include a line of best fit."
+  },
+  {
+   "part": "FW1",
+   "difficulty": 1,
+   "time": 60,
+   "points": 1,
+   "id": "gb-gcse-g-f7",
+   "type": "numeric",
+   "chapter": "applications",
+   "prompt": "A survey of 250 shoppers found that 85 had travelled by bus. What percentage of the shoppers is this?",
+   "answer": 34,
+   "explanation": "85 ÷ 250 × 100 = 34 %."
+  },
+  {
+   "part": "FW2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-f21",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Give two risks of collecting data in a river, and how each could be reduced.",
+   "barem": [
+    {
+     "text": "A risk with a precaution, e.g. slipping or strong currents — wear boots, test the depth with a pole, stay out of deep or fast water",
+     "points": 1
+    },
+    {
+     "text": "A second risk with a precaution, e.g. polluted water — cover cuts, wear gloves, wash hands; work in groups",
+     "points": 1
+    }
+   ],
+   "explanation": "Each mark needs the risk AND how it is reduced."
+  },
+  {
+   "part": "FW2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-f22",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Suggest two reasons why a student's pedestrian counts might be unreliable.",
+   "barem": [
+    {
+     "text": "Counts taken only once, at one time of day or on one day of the week",
+     "points": 1
+    },
+    {
+     "text": "Different sites counted at different times / very short counting periods / human error",
+     "points": 1
+    }
+   ],
+   "explanation": "Reliability is about whether results would be the same if repeated."
+  },
+  {
+   "part": "FW2",
+   "difficulty": 2,
+   "time": 150,
+   "points": 5,
+   "id": "gb-gcse-g-f23",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Outline one advantage and one disadvantage of using a questionnaire in a human geography enquiry.",
+   "barem": [
+    {
+     "text": "Advantage: it collects people's opinions (qualitative data) directly",
+     "points": 1
+    },
+    {
+     "text": "Disadvantage: a small or biased sample; people may refuse or not answer honestly",
+     "points": 1
+    }
+   ],
+   "explanation": "One advantage and one disadvantage."
+  },
+  {
+   "part": "FW4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-f41",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain why it is important to choose a suitable location for collecting fieldwork data.",
+   "barem": [
+    {
+     "text": "The location must allow the enquiry question to be investigated, e.g. a river that can be reached at several points along its course",
+     "points": 2
+    },
+    {
+     "text": "It must be safe and accessible, with permission and enough sites to compare, so the results are valid and representative",
+     "points": 2
+    }
+   ],
+   "explanation": "Link location to the quality of the results."
+  },
+  {
+   "part": "FW4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-f42",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "A student found that average pebble size fell from 18 cm near the source to 4 cm further downstream. Explain this pattern.",
+   "barem": [
+    {
+     "text": "Attrition: pebbles knock against each other and break into smaller, rounder pieces as they are transported",
+     "points": 2
+    },
+    {
+     "text": "Sorting: larger material is deposited first when the river's energy falls, so finer material travels further downstream",
+     "points": 2
+    }
+   ],
+   "explanation": "Use river processes to explain the data."
+  },
+  {
+   "part": "FW4",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-g-f43",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "Explain how a student could improve the accuracy of an environmental quality survey.",
+   "barem": [
+    {
+     "text": "Use a clear scoring system with defined criteria, and have several people score each site and average the results",
+     "points": 2
+    },
+    {
+     "text": "Survey more sites, repeat at different times, and use photographs as evidence",
+     "points": 2
+    }
+   ],
+   "explanation": "Explain why each improvement makes results more accurate."
+  },
+  {
+   "part": "FW6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-f61",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "For one of your fieldwork enquiries, explain how you presented your data and why the method was appropriate.",
+   "barem": [
+    {
+     "text": "Names the enquiry and the data presented, e.g. river velocity at six sites",
+     "points": 2
+    },
+    {
+     "text": "Describes the presentation method precisely, e.g. a line graph or a map with proportional symbols",
+     "points": 2
+    },
+    {
+     "text": "Justifies its suitability, e.g. it shows the trend or pattern clearly and allows sites to be compared",
+     "points": 2
+    }
+   ],
+   "explanation": "Refer to YOUR enquiry."
+  },
+  {
+   "part": "FW6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-f62",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "For your human geography enquiry, evaluate the reliability of your conclusions.",
+   "barem": [
+    {
+     "text": "States the main conclusion of the enquiry",
+     "points": 2
+    },
+    {
+     "text": "Explains limitations of the data that affect reliability, e.g. a small sample, one day of data, the weather",
+     "points": 2
+    },
+    {
+     "text": "Judges how far the conclusions can be trusted and suggests improvements",
+     "points": 2
+    }
+   ],
+   "explanation": "Evaluate, don't just describe."
+  },
+  {
+   "part": "FW6",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-g-f63",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "For one of your enquiries, explain how primary data was used to investigate the question.",
+   "barem": [
+    {
+     "text": "Identifies the enquiry question and the geographical theory behind it",
+     "points": 2
+    },
+    {
+     "text": "Describes the primary data methods, including the sampling strategy",
+     "points": 2
+    },
+    {
+     "text": "Explains why these methods were suitable for answering the question",
+     "points": 2
+    }
+   ],
+   "explanation": "Refer to YOUR enquiry."
+  },
+  {
+   "part": "FW9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-f91",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "“My fieldwork enquiry fully answered my original question.” For one of your enquiries, to what extent do you agree? (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Summarises the findings and how they relate to the question",
+     "points": 3
+    },
+    {
+     "text": "Evaluates the methods and data, including limitations and anomalies",
+     "points": 3
+    },
+    {
+     "text": "A justified judgement on how far the question was answered",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "A balanced evaluation earns the top level."
+  },
+  {
+   "part": "FW9",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-gcse-g-f92",
+   "type": "open",
+   "chapter": "applications",
+   "prompt": "For one of your enquiries, evaluate how effective your data collection methods were. (9 marks + 3 SPaG)",
+   "barem": [
+    {
+     "text": "Describes the methods and sampling used",
+     "points": 3
+    },
+    {
+     "text": "Explains strengths and weaknesses of the methods, with reasons",
+     "points": 3
+    },
+    {
+     "text": "A justified overall evaluation, with suggested improvements",
+     "points": 3
+    },
+    {
+     "text": "SPaG: spelling and punctuation are consistently accurate",
+     "points": 1
+    },
+    {
+     "text": "SPaG: grammar is controlled and the meaning is always clear",
+     "points": 1
+    },
+    {
+     "text": "SPaG: a wide range of specialist geographical terms is used precisely",
+     "points": 1
+    }
+   ],
+   "explanation": "Strengths, weaknesses and a judgement."
+  }
+ ],
+ "version": "b9b6a38e1860f002e9eb83dc1209772fe745375a55cad21ae5497e27ca6c7433"
+}
