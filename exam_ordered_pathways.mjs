@@ -198,6 +198,53 @@ export const EXAM_ORDERED_PATHWAYS={
       "Full mocks: Paper 1 arithmetic, Papers 2 and 3 reasoning, with an orientative scaled score."
     ]
   ],
+  "GB-ENG:gcse:computing": [
+    [
+      "algorithms",
+      "Paper 1 · Fundamentals of algorithms",
+      "Paper 1: decomposition, abstraction, searching and sorting algorithms, trace tables."
+    ],
+    [
+      "programming",
+      "Paper 1 · Programming (Python)",
+      "Paper 1: writing, tracing and correcting Python programs — data types, selection, iteration, lists, subroutines, files and robust code."
+    ],
+    [
+      "data",
+      "Paper 2 · Data representation",
+      "Paper 2: binary, hexadecimal, units, characters, images, sound and compression."
+    ],
+    [
+      "systems",
+      "Paper 2 · Computer systems",
+      "Paper 2: Boolean logic, software, languages and translators, CPU, memory and storage."
+    ],
+    [
+      "networks",
+      "Paper 2 · Computer networks",
+      "Paper 2: network types and topologies, wired and wireless, protocols and the TCP/IP model."
+    ],
+    [
+      "security",
+      "Paper 2 · Cyber security",
+      "Paper 2: social engineering, malware, SQL injection and protection methods."
+    ],
+    [
+      "databases",
+      "Paper 2 · Relational databases and SQL",
+      "Paper 2: relational databases, keys and SQL queries."
+    ],
+    [
+      "impacts",
+      "Paper 2 · Ethical, legal and environmental impacts",
+      "Paper 2: ethical, legal and environmental impacts of digital technology."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Full mocks: Paper 1 (2 hours) and Paper 2 (1 h 45), 90 marks each, with orientative grades."
+    ]
+  ],
   "GB-ENG:gcse:english": [
     [
       "fiction",
