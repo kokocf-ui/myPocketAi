@@ -90,7 +90,9 @@ const partPoints={
  'bac-computing':{'I':20,'II.1':28,'II.2':6,'II.3':6,'III.1':10,'III.2':10,'III.3':10},
  'bac-geography':{'I':30,'II.A':10,'II.B':20,'III':30},
  'bac-philosophy':{'I':30,'II':30,'III':30},
- 'bac-foreign':{'R':40,'UE':30,'W':20}
+ 'bac-foreign':{'R':40,'UE':30,'W':20},
+ 'bac-native':{'I':30,'II':30,'III':30},
+ 'en8-native':{'I.A':30,'I.B':30,'II':30}
 };
 for(const [name,want] of Object.entries(partPoints)){
  const b=JSON.parse(await readFile('public/education/exams/RO/'+name+'.json','utf8'));

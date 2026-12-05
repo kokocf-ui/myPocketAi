@@ -590,6 +590,60 @@ export const EXAM_ORDERED_PATHWAYS={
       "Simulare și niveluri CEFR",
       "Structura simulării și nivelurile A1–B2."
     ]
+  ],
+  "RO:bac:native": [
+    [
+      "lyric",
+      "Líra és verselemzés",
+      "Cím, téma, vershelyzet, műfaj, költői képek, rímképlet, hangulat."
+    ],
+    [
+      "reading",
+      "Nem irodalmi szövegek értése",
+      "Kulcsszavak, időrend, érvek, explicit és implicit információk."
+    ],
+    [
+      "language",
+      "Nyelvhasználat és stilisztika",
+      "Kommunikáció, nyelvi funkciók, nyelvváltozatok, helyesírás."
+    ],
+    [
+      "literature",
+      "Irodalomtörténet és értekezés",
+      "Szerzők, művek, értekezés egy választott mű alapján."
+    ],
+    [
+      "revision",
+      "Szimuláció és ismétlés",
+      "Három tétel, 3 óra, javítókulcs."
+    ]
+  ],
+  "RO:en8:native": [
+    [
+      "reading",
+      "Nem irodalmi szövegek értése",
+      "Információk kikeresése, társítás, szóértelmezés, vélemény."
+    ],
+    [
+      "grammar",
+      "Nyelvtan",
+      "Szófajok, mondatrészek, összetett mondatok, igemódok, helyesírás."
+    ],
+    [
+      "literary",
+      "Irodalmi szövegek értése",
+      "Időrend, részlet értelmezése, szereplők viszonya."
+    ],
+    [
+      "writing",
+      "Szövegalkotás",
+      "Elbeszélés nézőpontváltással, levél, leírás."
+    ],
+    [
+      "revision",
+      "Szimuláció és ismétlés",
+      "Két tétel, 2 óra, javítókulcs."
+    ]
   ]
 };
 export const EXAM_GENERAL_PATHWAYS={
