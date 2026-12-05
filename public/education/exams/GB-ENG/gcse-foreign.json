@@ -1,0 +1,1576 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "foreign",
+ "language": "en",
+ "track": "french",
+ "title": "GCSE French (AQA 8652 model, Higher tier)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/french/gcse/french-8652/specification/specification-at-a-glance",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8652 specification at a glance",
+   "url": "https://www.aqa.org.uk/subjects/french/gcse/french-8652/specification/specification-at-a-glance"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA GCSE French 8652 (Higher tier). The reading texts are original training texts. Listening (Paper 1) and speaking (Paper 2) are not simulated. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "reading",
+    "label": "Paper 3 · Reading · 50 marks",
+    "minutes": 60,
+    "marks": 50,
+    "total": 50,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      18,
+      4
+     ],
+     [
+      23,
+      5
+     ],
+     [
+      28,
+      6
+     ],
+     [
+      33,
+      7
+     ],
+     [
+      38,
+      8
+     ],
+     [
+      43,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "GR1",
+      "label": "Section A · people and lifestyle text · 16 marks",
+      "take": 8,
+      "points": 2,
+      "passage": true,
+      "passages": [
+       "famille",
+       "sante"
+      ],
+      "passageItems": 8,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "GR2",
+      "label": "Section A · culture or travel text · 16 marks",
+      "take": 8,
+      "points": 2,
+      "passage": true,
+      "passages": [
+       "fete",
+       "vacances"
+      ],
+      "passageItems": 8,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "GV",
+      "label": "Section A · words and grammar in context · 8 marks",
+      "take": 8,
+      "points": 1,
+      "types": [
+       "single"
+      ]
+     },
+     {
+      "id": "GTE",
+      "label": "Section B · translation into English · 10 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "label": "Paper 4 · Writing · 50 marks",
+    "minutes": 75,
+    "marks": 50,
+    "total": 50,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      18,
+      4
+     ],
+     [
+      23,
+      5
+     ],
+     [
+      28,
+      6
+     ],
+     [
+      33,
+      7
+     ],
+     [
+      38,
+      8
+     ],
+     [
+      43,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "GTF",
+      "label": "Question 1 · translation into French · 10 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     },
+     {
+      "id": "GW90",
+      "label": "Question 2 · about 90 words · 15 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     },
+     {
+      "id": "GW150",
+      "label": "Question 3 · about 150 words · 25 marks",
+      "take": 1,
+      "types": [
+       "open"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "famille": {
+   "title": "Lecture · Ma famille et moi (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Je m'appelle Lucas et j'habite à Nantes avec ma mère, mon beau-père et ma demi-sœur, Chloé. Mes parents sont divorcés depuis cinq ans. Je vois mon père un week-end sur deux ; il habite à la campagne, à une heure de chez nous.\nJe m'entends bien avec ma mère parce qu'elle est patiente et drôle. Par contre, je me dispute parfois avec Chloé : elle a douze ans et elle entre dans ma chambre sans frapper ! Mon beau-père est assez strict, mais il m'aide toujours avec mes devoirs de maths.\nLe week-end dernier, nous avons fêté l'anniversaire de ma grand-mère. Toute la famille est venue et nous avons mangé un énorme gâteau au chocolat. Plus tard, j'aimerais avoir des enfants, mais je ne veux pas me marier avant trente ans."
+  },
+  "sante": {
+   "title": "Lecture · Mieux vivre au lycée (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Dans mon lycée, à Bordeaux, la cantine a changé ses menus cette année. Maintenant, il y a des légumes à chaque repas et un plat végétarien deux fois par semaine. Au début, beaucoup d'élèves n'étaient pas contents, mais aujourd'hui la plupart trouvent que c'est meilleur.\nMoi, j'essaie de manger équilibré, mais ce n'est pas toujours facile : le soir, je grignote souvent devant mon ordinateur. Je fais du sport trois fois par semaine — de la natation le mardi et du basket le jeudi et le samedi.\nLe plus difficile pour moi, c'est le sommeil. Je me couche trop tard parce que je regarde des vidéos sur mon portable. Mon médecin m'a conseillé d'éteindre mon téléphone une heure avant de dormir. Depuis deux semaines, je suis ce conseil et je me sens déjà moins fatigué le matin."
+  },
+  "fete": {
+   "title": "Lecture · La fête de la Musique (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Chaque année, le 21 juin, la France célèbre la fête de la Musique. Ce jour-là, des musiciens amateurs et professionnels jouent gratuitement dans les rues, sur les places et dans les parcs. La fête a été créée en 1982 et elle existe maintenant dans plus de cent pays.\nL'année dernière, je suis allée à Lyon avec mes amies. Nous avons écouté un groupe de rock devant la cathédrale, puis une chorale d'enfants dans un petit jardin. Le soir, il y avait tellement de monde dans les rues qu'on ne pouvait presque pas marcher !\nCe que j'aime le plus, c'est que tout le monde peut participer, même si on ne joue pas très bien. Mon frère, qui apprend la guitare depuis seulement un an, a joué avec ses copains devant la boulangerie du quartier. Cette année, j'espère chanter avec lui."
+  },
+  "vacances": {
+   "title": "Lecture · Des vacances écologiques (texte d'entraînement original)",
+   "kind": "training",
+   "text": "Cet été, ma famille a décidé de partir en vacances sans prendre l'avion. Nous avons pris le train de Lille jusqu'à Marseille, puis nous avons loué des vélos pour visiter la côte. Le voyage en train a duré cinq heures, mais c'était agréable : j'ai lu, j'ai joué aux cartes avec mon petit frère et j'ai regardé le paysage.\nNous avons dormi dans un camping près de la mer. Il n'y avait pas de piscine, mais la plage était à cinq minutes à pied. Le seul problème, c'était la chaleur : il faisait plus de trente-cinq degrés certains jours.\nÀ mon avis, il est important de voyager de façon plus responsable, parce que l'avion pollue beaucoup. L'année prochaine, je voudrais faire du camping en Bretagne avec mes amis. Ce sera moins cher et meilleur pour la planète."
+  }
+ },
+ "chapters": [
+  {
+   "id": "people",
+   "title": "Theme 1 · People and lifestyle",
+   "lesson": {
+    "summary": "Identity and relationships with others, healthy living and lifestyle, and education and work.",
+    "keyPoints": [
+     "Family, friends, relationships; describing people.",
+     "Healthy living: food, sport, sleep, wellbeing.",
+     "School, work experience, future plans and careers."
+    ],
+    "formulas": [],
+    "example": "Je m'entends bien avec ma mère parce qu'elle est patiente."
+   }
+  },
+  {
+   "id": "culture",
+   "title": "Theme 2 · Popular culture",
+   "lesson": {
+    "summary": "Free-time activities, customs, festivals and celebrations, and celebrity culture in French-speaking countries.",
+    "keyPoints": [
+     "Hobbies, music, cinema, sport.",
+     "Festivals: la fête de la Musique, le 14 juillet, Noël.",
+     "Celebrities and role models."
+    ],
+    "formulas": [],
+    "example": "Le 21 juin, on célèbre la fête de la Musique."
+   }
+  },
+  {
+   "id": "world",
+   "title": "Theme 3 · Communication and the world around us",
+   "lesson": {
+    "summary": "Travel and tourism, media and technology, and the environment and where people live.",
+    "keyPoints": [
+     "Holidays, transport, accommodation.",
+     "Mobile phones, social media, the internet.",
+     "Town and countryside; environmental problems and solutions."
+    ],
+    "formulas": [],
+    "example": "Il faut recycler pour protéger la planète."
+   }
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar for GCSE French (Higher)",
+   "lesson": {
+    "summary": "The key tenses and structures expected at Higher tier, from the AQA defined grammar list.",
+    "keyPoints": [
+     "Present, perfect (avoir/être), imperfect, near future, future, conditional.",
+     "Pronouns: direct and indirect object, y and en.",
+     "Higher: subjunctive after il faut que; si + imparfait + conditionnel."
+    ],
+    "formulas": [],
+    "example": "Hier, elle est allée en ville."
+   }
+  },
+  {
+   "id": "translation",
+   "title": "Translation and writing",
+   "lesson": {
+    "summary": "Paper 3 Section B: translation into English (10 marks). Paper 4: translation into French (10), a 90-word task (15) and a 150-word task (25).",
+    "keyPoints": [
+     "Translate every idea; check tenses.",
+     "Cover every bullet point in writing tasks.",
+     "Show a range of tenses, opinions and complex structures."
+    ],
+    "formulas": [],
+    "example": "Plan your 150-word answer: introduction, two developed points, conclusion."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Paper 3 Reading (1 hour, 50 marks) and Paper 4 Writing (1 hour 15 minutes, 50 marks) at Higher tier.",
+    "keyPoints": [
+     "Read questions before the text.",
+     "Answer in English in Section A.",
+     "Listening and speaking are not simulated here."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "GR1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille1",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "Who does Lucas live with?",
+   "choices": [
+    "his father and grandmother",
+    "his father and stepmother",
+    "his mother and two brothers",
+    "his mother, stepfather and half-sister"
+   ],
+   "correct": 3,
+   "explanation": "\"J'habite… avec ma mère, mon beau-père et ma demi-sœur.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille2",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "How often does Lucas see his father?",
+   "choices": [
+    "during the holidays only",
+    "once a month",
+    "every other weekend",
+    "every weekend"
+   ],
+   "correct": 2,
+   "explanation": "\"Un week-end sur deux\" = every other weekend.",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille3",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "Why does Lucas get on well with his mother?",
+   "choices": [
+    "she is strict",
+    "she lives in the countryside",
+    "she is patient and funny",
+    "she helps him with maths"
+   ],
+   "correct": 2,
+   "explanation": "\"Elle est patiente et drôle.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille4",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "Why does he sometimes argue with Chloé?",
+   "choices": [
+    "she borrows his clothes",
+    "she comes into his room without knocking",
+    "she is older than him",
+    "she plays loud music"
+   ],
+   "correct": 1,
+   "explanation": "\"Elle entre dans ma chambre sans frapper.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille5",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What does his stepfather do for him?",
+   "choices": [
+    "he cooks his favourite meals",
+    "he drives him to school",
+    "he gives him pocket money",
+    "he always helps with his maths homework"
+   ],
+   "correct": 3,
+   "explanation": "\"Il m'aide toujours avec mes devoirs de maths.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille6",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What did the family celebrate last weekend?",
+   "choices": [
+    "Lucas's birthday",
+    "Christmas",
+    "his grandmother's birthday",
+    "a wedding"
+   ],
+   "correct": 2,
+   "explanation": "\"Nous avons fêté l'anniversaire de ma grand-mère.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille7",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What are Lucas's plans for the future?",
+   "choices": [
+    "he does not want children",
+    "he never wants to marry",
+    "he wants to marry very young",
+    "he wants children but not to marry before thirty"
+   ],
+   "correct": 3,
+   "explanation": "\"J'aimerais avoir des enfants, mais je ne veux pas me marier avant trente ans.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-famille8",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "Where does Lucas's father live?",
+   "choices": [
+    "in Nantes",
+    "in the countryside, an hour away",
+    "abroad",
+    "in the same street"
+   ],
+   "correct": 1,
+   "explanation": "\"Il habite à la campagne, à une heure de chez nous.\"",
+   "passage": "famille"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante1",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What has changed at the school canteen?",
+   "choices": [
+    "only fast food is served",
+    "meals are now free",
+    "the canteen has closed",
+    "there are vegetables at every meal and a vegetarian dish twice a week"
+   ],
+   "correct": 3,
+   "explanation": "Vegetables at each meal and a vegetarian dish twice a week.",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante2",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What do most students think now?",
+   "choices": [
+    "there is not enough food",
+    "the food is better",
+    "the food is too expensive",
+    "they prefer the old menus"
+   ],
+   "correct": 1,
+   "explanation": "\"La plupart trouvent que c'est meilleur.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante3",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What unhealthy habit does the writer have?",
+   "choices": [
+    "skipping breakfast",
+    "eating sweets at school",
+    "drinking fizzy drinks",
+    "snacking in the evening in front of the computer"
+   ],
+   "correct": 3,
+   "explanation": "\"Le soir, je grignote souvent devant mon ordinateur.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante4",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "How many times a week does the writer do sport?",
+   "choices": [
+    "three times",
+    "twice",
+    "every day",
+    "once"
+   ],
+   "correct": 0,
+   "explanation": "\"Je fais du sport trois fois par semaine.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante5",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "On which day does the writer go swimming?",
+   "choices": [
+    "Saturday",
+    "Sunday",
+    "Thursday",
+    "Tuesday"
+   ],
+   "correct": 3,
+   "explanation": "\"De la natation le mardi.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante6",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What is the writer's biggest difficulty?",
+   "choices": [
+    "sport",
+    "sleep",
+    "homework",
+    "food"
+   ],
+   "correct": 1,
+   "explanation": "\"Le plus difficile pour moi, c'est le sommeil.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante7",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What did the doctor advise?",
+   "choices": [
+    "eating less in the evening",
+    "going to bed after midnight",
+    "doing more sport",
+    "switching off the phone an hour before sleeping"
+   ],
+   "correct": 3,
+   "explanation": "\"Éteindre mon téléphone une heure avant de dormir.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR1",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-sante8",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What has been the result so far?",
+   "choices": [
+    "the writer already feels less tired in the morning",
+    "nothing has changed",
+    "the writer sleeps less",
+    "the writer has stopped doing sport"
+   ],
+   "correct": 0,
+   "explanation": "\"Je me sens déjà moins fatigué le matin.\"",
+   "passage": "sante"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete1",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "When does the fête de la Musique take place?",
+   "choices": [
+    "on 21 June every year",
+    "on the first Sunday of June",
+    "in December",
+    "on 14 July"
+   ],
+   "correct": 0,
+   "explanation": "\"Chaque année, le 21 juin.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete2",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Who plays at the festival?",
+   "choices": [
+    "amateur and professional musicians",
+    "only foreign bands",
+    "only children",
+    "only professional musicians"
+   ],
+   "correct": 0,
+   "explanation": "\"Des musiciens amateurs et professionnels jouent gratuitement.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete3",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "When was the festival created?",
+   "choices": [
+    "1992",
+    "1928",
+    "2012",
+    "1982"
+   ],
+   "correct": 3,
+   "explanation": "\"La fête a été créée en 1982.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete4",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "In how many countries does it exist now?",
+   "choices": [
+    "only in France",
+    "about twenty",
+    "more than one hundred",
+    "exactly fifty"
+   ],
+   "correct": 2,
+   "explanation": "\"Elle existe maintenant dans plus de cent pays.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete5",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Where did the writer hear a rock band?",
+   "choices": [
+    "at the train station",
+    "in a park",
+    "in front of the cathedral",
+    "in a school"
+   ],
+   "correct": 2,
+   "explanation": "\"Un groupe de rock devant la cathédrale.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete6",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What happened in the evening?",
+   "choices": [
+    "it rained",
+    "there were so many people that you could hardly walk",
+    "the concerts stopped early",
+    "the streets were empty"
+   ],
+   "correct": 1,
+   "explanation": "\"Il y avait tellement de monde… qu'on ne pouvait presque pas marcher.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete7",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What does the writer like most about the festival?",
+   "choices": [
+    "the food stalls",
+    "the famous singers",
+    "everyone can take part, even if they do not play well",
+    "the concerts are free"
+   ],
+   "correct": 2,
+   "explanation": "\"Ce que j'aime le plus, c'est que tout le monde peut participer.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-fete8",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "How long has her brother been learning the guitar?",
+   "choices": [
+    "a few weeks",
+    "five years",
+    "only one year",
+    "since he was a child"
+   ],
+   "correct": 2,
+   "explanation": "\"Qui apprend la guitare depuis seulement un an.\"",
+   "passage": "fete"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 1,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances1",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "How did the family travel to Marseille?",
+   "choices": [
+    "by car",
+    "by plane",
+    "by train",
+    "by coach"
+   ],
+   "correct": 2,
+   "explanation": "\"Nous avons pris le train de Lille jusqu'à Marseille.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances2",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "How did they visit the coast?",
+   "choices": [
+    "by bus",
+    "on foot",
+    "on hired bikes",
+    "by boat"
+   ],
+   "correct": 2,
+   "explanation": "\"Nous avons loué des vélos pour visiter la côte.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances3",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "How long did the train journey last?",
+   "choices": [
+    "ten hours",
+    "three hours",
+    "one day",
+    "five hours"
+   ],
+   "correct": 3,
+   "explanation": "\"Le voyage en train a duré cinq heures.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances4",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "What did the writer do on the train?",
+   "choices": [
+    "slept the whole time",
+    "watched films",
+    "read, played cards and looked at the scenery",
+    "did homework"
+   ],
+   "correct": 2,
+   "explanation": "Reading, cards with his little brother and looking at the landscape.",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances5",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "Where did they stay?",
+   "choices": [
+    "at a campsite near the sea",
+    "in a hotel",
+    "in a flat in the city centre",
+    "with friends"
+   ],
+   "correct": 0,
+   "explanation": "\"Nous avons dormi dans un camping près de la mer.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 2,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances6",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "What was the only problem?",
+   "choices": [
+    "the rain",
+    "the heat",
+    "the food",
+    "the noise"
+   ],
+   "correct": 1,
+   "explanation": "\"Le seul problème, c'était la chaleur.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances7",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "Why does the writer think travelling responsibly is important?",
+   "choices": [
+    "trains are faster",
+    "planes pollute a lot",
+    "hotels are too expensive",
+    "camping is more fun"
+   ],
+   "correct": 1,
+   "explanation": "\"Parce que l'avion pollue beaucoup.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GR2",
+   "difficulty": 3,
+   "time": 90,
+   "points": 2,
+   "id": "gb-gcse-fr-vacances8",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "What does the writer plan for next year?",
+   "choices": [
+    "staying at home",
+    "a cruise",
+    "camping in Brittany with friends",
+    "flying to Spain"
+   ],
+   "correct": 2,
+   "explanation": "\"Je voudrais faire du camping en Bretagne avec mes amis.\"",
+   "passage": "vacances"
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v1",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What does « le chômage » mean?",
+   "choices": [
+    "a job",
+    "a salary",
+    "a holiday",
+    "unemployment"
+   ],
+   "correct": 3,
+   "explanation": "Un chômeur = an unemployed person."
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v2",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "What does « je m'entends bien avec » mean?",
+   "choices": [
+    "I wait for",
+    "I agree to",
+    "I listen well to",
+    "I get on well with"
+   ],
+   "correct": 3,
+   "explanation": "S'entendre bien avec quelqu'un."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v3",
+   "type": "single",
+   "chapter": "people",
+   "prompt": "In « J'aimerais devenir infirmière », what does the student want to be?",
+   "choices": [
+    "a lawyer",
+    "a teacher",
+    "a doctor",
+    "a nurse"
+   ],
+   "correct": 3,
+   "explanation": "Infirmière = nurse; médecin = doctor."
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v4",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "What does « une vedette » mean in « une vedette de cinéma »?",
+   "choices": [
+    "a screen",
+    "a cinema",
+    "a star",
+    "a ticket"
+   ],
+   "correct": 2,
+   "explanation": "Une vedette = a celebrity or star."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v5",
+   "type": "single",
+   "chapter": "culture",
+   "prompt": "Infer the meaning: « Le jour de Noël, nous ouvrons nos cadeaux. »",
+   "choices": [
+    "windows",
+    "cards",
+    "cakes",
+    "presents"
+   ],
+   "correct": 3,
+   "explanation": "Un cadeau = a present."
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v6",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "What does « la pollution de l'air » refer to?",
+   "choices": [
+    "noise",
+    "rubbish",
+    "air pollution",
+    "water pollution"
+   ],
+   "correct": 2,
+   "explanation": "L'air = the air."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v7",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "What does « il faut recycler » mean?",
+   "choices": [
+    "we can recycle",
+    "we must recycle",
+    "we recycled",
+    "we never recycle"
+   ],
+   "correct": 1,
+   "explanation": "Il faut + infinitive = it is necessary to."
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v8",
+   "type": "single",
+   "chapter": "world",
+   "prompt": "Which word means \"the countryside\"?",
+   "choices": [
+    "la campagne",
+    "la banlieue",
+    "la ville",
+    "la mer"
+   ],
+   "correct": 0,
+   "explanation": "La banlieue = the suburbs."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v9",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Demain, nous ___ au cinéma. »",
+   "choices": [
+    "sommes allés",
+    "allions",
+    "irons",
+    "allons allé"
+   ],
+   "correct": 2,
+   "explanation": "Future tense of aller: nous irons."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v10",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Hier, elle ___ en ville. »",
+   "choices": [
+    "est allée",
+    "va",
+    "est allé",
+    "a allé"
+   ],
+   "correct": 0,
+   "explanation": "Aller takes être; the participle agrees with elle."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v11",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Quand j'étais petit, je ___ au foot tous les jours. »",
+   "choices": [
+    "ai joué",
+    "joue",
+    "jouerai",
+    "jouais"
+   ],
+   "correct": 3,
+   "explanation": "The imperfect describes repeated actions in the past."
+  },
+  {
+   "part": "GV",
+   "difficulty": 3,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v12",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Si j'étais riche, je ___ le monde. »",
+   "choices": [
+    "visiterai",
+    "visiterais",
+    "visite",
+    "visitais"
+   ],
+   "correct": 1,
+   "explanation": "Si + imparfait → conditionnel."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v13",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Il faut que tu ___ tes devoirs. »",
+   "choices": [
+    "feras",
+    "fasses",
+    "fais",
+    "faisais"
+   ],
+   "correct": 1,
+   "explanation": "Il faut que + subjunctive (Higher grammar)."
+  },
+  {
+   "part": "GV",
+   "difficulty": 1,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v14",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Je ___ du sport trois fois par semaine. »",
+   "choices": [
+    "font",
+    "fait",
+    "fais",
+    "faites"
+   ],
+   "correct": 2,
+   "explanation": "Faire: je fais."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v15",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct pronoun: « Tu aimes les fraises ? — Oui, je ___ adore. »",
+   "choices": [
+    "leur",
+    "les",
+    "lui",
+    "en"
+   ],
+   "correct": 1,
+   "explanation": "Les replaces les fraises; je les adore."
+  },
+  {
+   "part": "GV",
+   "difficulty": 2,
+   "time": 45,
+   "points": 1,
+   "id": "gb-gcse-fr-v16",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Choose the correct form: « Je joue au tennis ___ trois ans. »",
+   "choices": [
+    "pendant",
+    "il y a",
+    "depuis",
+    "pour"
+   ],
+   "correct": 2,
+   "explanation": "Depuis + present = have been doing for."
+  },
+  {
+   "part": "GTE",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "gb-gcse-fr-te1",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Le week-end, j'aime sortir avec mes amis en ville. Samedi dernier, nous sommes allés au cinéma, puis nous avons mangé une pizza. La semaine prochaine, je vais rester à la maison parce que j'ai un examen. »",
+   "barem": [
+    {
+     "text": "First sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Second sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Correct tenses",
+     "points": 2
+    },
+    {
+     "text": "Natural English, nothing omitted",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"At the weekend I like going out with my friends in town. Last Saturday we went to the cinema, then we ate a pizza. Next week I am going to stay at home because I have an exam.\""
+  },
+  {
+   "part": "GTE",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "gb-gcse-fr-te2",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Ma ville est assez grande et il y a beaucoup de choses à faire. Cependant, il y a trop de circulation et l'air est pollué. À l'avenir, je voudrais habiter à la campagne. »",
+   "barem": [
+    {
+     "text": "First sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Second sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Correct tenses",
+     "points": 2
+    },
+    {
+     "text": "Natural English, nothing omitted",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"My town is quite big and there are lots of things to do. However, there is too much traffic and the air is polluted. In the future I would like to live in the countryside.\""
+  },
+  {
+   "part": "GTE",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "gb-gcse-fr-te3",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Au collège, ma matière préférée est l'histoire parce que le prof est passionnant. L'année dernière, j'ai fait un stage dans une école primaire. Plus tard, j'aimerais devenir professeur. »",
+   "barem": [
+    {
+     "text": "First sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Second sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Correct tenses",
+     "points": 2
+    },
+    {
+     "text": "Natural English, nothing omitted",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"At school my favourite subject is history because the teacher is fascinating. Last year I did work experience in a primary school. Later I would like to become a teacher.\""
+  },
+  {
+   "part": "GTE",
+   "difficulty": 2,
+   "time": 540,
+   "points": 5,
+   "id": "gb-gcse-fr-te4",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into English:\n« Mon frère passe trop de temps sur son portable. Il envoie des messages à ses amis même pendant les repas. Mes parents pensent que c'est mauvais pour sa santé. »",
+   "barem": [
+    {
+     "text": "First sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Second sentence: meaning conveyed accurately",
+     "points": 3
+    },
+    {
+     "text": "Correct tenses",
+     "points": 2
+    },
+    {
+     "text": "Natural English, nothing omitted",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: \"My brother spends too much time on his mobile. He sends messages to his friends even during meals. My parents think it is bad for his health.\""
+  },
+  {
+   "part": "GTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-fr-tf1",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"I live in a small house with my family. Last summer we went to Spain by car. It was very hot. Next year I would like to visit Italy with my friends.\"",
+   "barem": [
+    {
+     "text": "Key messages conveyed (all ideas present and understandable)",
+     "points": 5
+    },
+    {
+     "text": "Application of grammar: verb forms, tenses, agreements",
+     "points": 3
+    },
+    {
+     "text": "Vocabulary and spelling",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: « J'habite dans une petite maison avec ma famille. L'été dernier, nous sommes allés en Espagne en voiture. Il faisait très chaud. L'année prochaine, je voudrais visiter l'Italie avec mes amis. »"
+  },
+  {
+   "part": "GTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-fr-tf2",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"My sister is older than me. We get on well because she is kind. Yesterday she helped me with my homework. Tomorrow we are going to play tennis together.\"",
+   "barem": [
+    {
+     "text": "Key messages conveyed (all ideas present and understandable)",
+     "points": 5
+    },
+    {
+     "text": "Application of grammar: verb forms, tenses, agreements",
+     "points": 3
+    },
+    {
+     "text": "Vocabulary and spelling",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: « Ma sœur est plus âgée que moi. Nous nous entendons bien parce qu'elle est gentille. Hier, elle m'a aidé avec mes devoirs. Demain, nous allons jouer au tennis ensemble. »"
+  },
+  {
+   "part": "GTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-fr-tf3",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"To protect the environment, I always recycle paper. I go to school by bike. When I was young, I did not think about the planet. We must do more.\"",
+   "barem": [
+    {
+     "text": "Key messages conveyed (all ideas present and understandable)",
+     "points": 5
+    },
+    {
+     "text": "Application of grammar: verb forms, tenses, agreements",
+     "points": 3
+    },
+    {
+     "text": "Vocabulary and spelling",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: « Pour protéger l'environnement, je recycle toujours le papier. Je vais au collège à vélo. Quand j'étais jeune, je ne pensais pas à la planète. Il faut faire plus. »"
+  },
+  {
+   "part": "GTF",
+   "difficulty": 3,
+   "time": 900,
+   "points": 5,
+   "id": "gb-gcse-fr-tf4",
+   "type": "open",
+   "chapter": "translation",
+   "prompt": "Translate into French:\n\"On Saturdays I work in a café in town. I earn ten euros an hour. Last week I bought a new phone. In the future I would like to work abroad.\"",
+   "barem": [
+    {
+     "text": "Key messages conveyed (all ideas present and understandable)",
+     "points": 5
+    },
+    {
+     "text": "Application of grammar: verb forms, tenses, agreements",
+     "points": 3
+    },
+    {
+     "text": "Vocabulary and spelling",
+     "points": 2
+    }
+   ],
+   "explanation": "Model: « Le samedi, je travaille dans un café en ville. Je gagne dix euros de l'heure. La semaine dernière, j'ai acheté un nouveau portable. À l'avenir, je voudrais travailler à l'étranger. »"
+  },
+  {
+   "part": "GW90",
+   "difficulty": 2,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-fr-w91",
+   "type": "open",
+   "chapter": "people",
+   "prompt": "You are writing an article about your school. Write about: · what you like about your school · a recent school event · your plans for next year. Write approximately 90 words in French.",
+   "barem": [
+    {
+     "text": "Content: all three bullet points addressed with relevant information",
+     "points": 5
+    },
+    {
+     "text": "Content: opinions and reasons; past, present and future references",
+     "points": 5
+    },
+    {
+     "text": "Quality of language: range of vocabulary and structures",
+     "points": 3
+    },
+    {
+     "text": "Quality of language: accuracy",
+     "points": 2
+    }
+   ],
+   "explanation": "Use opinions (j'adore, je trouve que…), the perfect tense (nous avons organisé) and the future (je vais / j'aimerais)."
+  },
+  {
+   "part": "GW90",
+   "difficulty": 2,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-fr-w92",
+   "type": "open",
+   "chapter": "culture",
+   "prompt": "You are writing to your French friend about your free time. Write about: · your favourite hobbies · what you did last weekend · what you will do during the holidays. Write approximately 90 words in French.",
+   "barem": [
+    {
+     "text": "Content: all three bullet points addressed with relevant information",
+     "points": 5
+    },
+    {
+     "text": "Content: opinions and reasons; past, present and future references",
+     "points": 5
+    },
+    {
+     "text": "Quality of language: range of vocabulary and structures",
+     "points": 3
+    },
+    {
+     "text": "Quality of language: accuracy",
+     "points": 2
+    }
+   ],
+   "explanation": "Mix tenses: je joue / j'ai joué / je vais jouer."
+  },
+  {
+   "part": "GW90",
+   "difficulty": 2,
+   "time": 1200,
+   "points": 5,
+   "id": "gb-gcse-fr-w93",
+   "type": "open",
+   "chapter": "world",
+   "prompt": "You are writing a blog about your town. Write about: · what there is to do · a problem in your town · how you would improve it. Write approximately 90 words in French.",
+   "barem": [
+    {
+     "text": "Content: all three bullet points addressed with relevant information",
+     "points": 5
+    },
+    {
+     "text": "Content: opinions and reasons; past, present and future references",
+     "points": 5
+    },
+    {
+     "text": "Quality of language: range of vocabulary and structures",
+     "points": 3
+    },
+    {
+     "text": "Quality of language: accuracy",
+     "points": 2
+    }
+   ],
+   "explanation": "Use il y a, il n'y a pas de, and the conditional: je construirais…"
+  },
+  {
+   "part": "GW150",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-gcse-fr-w151",
+   "type": "open",
+   "chapter": "people",
+   "prompt": "You are writing an article about healthy living for a French magazine. Write about: · what you do to stay healthy and why · how you plan to change your lifestyle in the future. Write approximately 150 words in French.",
+   "barem": [
+    {
+     "text": "Content: both bullet points fully developed with ideas and justified opinions",
+     "points": 8
+    },
+    {
+     "text": "Content: references to past, present and future; coherent structure",
+     "points": 7
+    },
+    {
+     "text": "Range of language: varied vocabulary, complex structures (subjunctive, conditional, relative pronouns)",
+     "points": 6
+    },
+    {
+     "text": "Accuracy of language",
+     "points": 4
+    }
+   ],
+   "explanation": "Include complex structures: bien que + subjonctif, si + imparfait + conditionnel, après avoir + participle."
+  },
+  {
+   "part": "GW150",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-gcse-fr-w152",
+   "type": "open",
+   "chapter": "culture",
+   "prompt": "You are writing an article about festivals and celebrations. Write about: · a festival you celebrated recently and what you did · whether traditions are important for young people. Write approximately 150 words in French.",
+   "barem": [
+    {
+     "text": "Content: both bullet points fully developed with ideas and justified opinions",
+     "points": 8
+    },
+    {
+     "text": "Content: references to past, present and future; coherent structure",
+     "points": 7
+    },
+    {
+     "text": "Range of language: varied vocabulary, complex structures (subjunctive, conditional, relative pronouns)",
+     "points": 6
+    },
+    {
+     "text": "Accuracy of language",
+     "points": 4
+    }
+   ],
+   "explanation": "Develop opinions with reasons and examples; use connectives such as cependant, d'ailleurs, par contre."
+  },
+  {
+   "part": "GW150",
+   "difficulty": 3,
+   "time": 1800,
+   "points": 5,
+   "id": "gb-gcse-fr-w153",
+   "type": "open",
+   "chapter": "world",
+   "prompt": "You are writing an article about technology. Write about: · the advantages and disadvantages of social media · how technology will change our lives in the future. Write approximately 150 words in French.",
+   "barem": [
+    {
+     "text": "Content: both bullet points fully developed with ideas and justified opinions",
+     "points": 8
+    },
+    {
+     "text": "Content: references to past, present and future; coherent structure",
+     "points": 7
+    },
+    {
+     "text": "Range of language: varied vocabulary, complex structures (subjunctive, conditional, relative pronouns)",
+     "points": 6
+    },
+    {
+     "text": "Accuracy of language",
+     "points": 4
+    }
+   ],
+   "explanation": "Use the future tense and a range of opinions: à mon avis, il me semble que…"
+  }
+ ],
+ "version": "ff81de36e30adb146115a1300473840818285ede0453345114910bad995002af"
+}

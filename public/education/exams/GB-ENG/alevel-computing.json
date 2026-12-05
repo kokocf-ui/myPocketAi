@@ -1,0 +1,2077 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "alevel",
+ "subject": "computing",
+ "language": "en",
+ "title": "A-level Computer Science (AQA 7517 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/computer-science-and-it/a-level/computer-science-7517",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 7517 specification",
+   "url": "https://www.aqa.org.uk/subjects/computer-science-and-it/a-level/computer-science-7517"
+  },
+  {
+   "type": "page",
+   "label": "AQA past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  }
+ ],
+ "notice": "Original questions modelled on AQA A-level Computer Science 7517. The Paper 1 skeleton program is replaced by pseudo-code tasks; the NEA is not simulated. Every numeric answer was recomputed. Grades are orientative estimates.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "paper1",
+    "label": "Paper 1 · Programming, algorithms and theory · 100 marks",
+    "minutes": 150,
+    "marks": 100,
+    "total": 100,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      20,
+      "E"
+     ],
+     [
+      30,
+      "D"
+     ],
+     [
+      40,
+      "C"
+     ],
+     [
+      50,
+      "B"
+     ],
+     [
+      60,
+      "A"
+     ],
+     [
+      71,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "K1M",
+      "label": "Short questions · 10 marks",
+      "take": 10,
+      "points": 1
+     },
+     {
+      "id": "K1N",
+      "label": "Traces and calculations · 20 marks",
+      "take": 10,
+      "points": 2
+     },
+     {
+      "id": "K1O4",
+      "label": "4-mark questions · 20 marks",
+      "take": 5
+     },
+     {
+      "id": "K1O6",
+      "label": "6-mark questions · 18 marks",
+      "take": 3
+     },
+     {
+      "id": "K1O8",
+      "label": "Programming and design tasks · 32 marks",
+      "take": 4
+     }
+    ]
+   },
+   {
+    "id": "paper2",
+    "label": "Paper 2 · Systems, data and networking · 100 marks",
+    "minutes": 150,
+    "marks": 100,
+    "total": 100,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      20,
+      "E"
+     ],
+     [
+      30,
+      "D"
+     ],
+     [
+      40,
+      "C"
+     ],
+     [
+      50,
+      "B"
+     ],
+     [
+      60,
+      "A"
+     ],
+     [
+      71,
+      "A*"
+     ]
+    ],
+    "parts": [
+     {
+      "id": "K2M",
+      "label": "Short questions · 10 marks",
+      "take": 10,
+      "points": 1
+     },
+     {
+      "id": "K2N",
+      "label": "Calculations · 20 marks",
+      "take": 10,
+      "points": 2
+     },
+     {
+      "id": "K2O3",
+      "label": "3-mark questions · 18 marks",
+      "take": 6
+     },
+     {
+      "id": "K2O4",
+      "label": "4-mark questions · 12 marks",
+      "take": 3
+     },
+     {
+      "id": "K2O8",
+      "label": "Extended answers · 40 marks",
+      "take": 5
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "programming",
+   "title": "Paper 1 · Programming and OOP",
+   "lesson": {
+    "summary": "Programming fundamentals, subroutines, recursion and object-oriented programming in AQA pseudo-code.",
+    "keyPoints": [
+     "Selection, iteration, subroutines, parameters, local and global variables.",
+     "Recursion: base case and general case.",
+     "OOP: classes, objects, encapsulation, inheritance, polymorphism, aggregation, composition."
+    ],
+    "formulas": [],
+    "example": "Trace code with a table of variable values."
+   }
+  },
+  {
+   "id": "datastructures",
+   "title": "Paper 1 · Data structures",
+   "lesson": {
+    "summary": "Arrays, records, stacks, queues, graphs, trees, hash tables, dictionaries and vectors.",
+    "keyPoints": [
+     "Stacks are LIFO; queues are FIFO (linear, circular, priority).",
+     "Graphs: adjacency matrix vs list; trees and binary search trees.",
+     "Hash tables: hashing, collisions and rehashing."
+    ],
+    "formulas": [],
+    "example": "Draw the structure after each operation."
+   }
+  },
+  {
+   "id": "algorithms",
+   "title": "Paper 1 · Algorithms and theory of computation",
+   "lesson": {
+    "summary": "Searching, sorting, graph traversal, optimisation, Big-O, finite state machines, regular expressions and Turing machines.",
+    "keyPoints": [
+     "Linear O(n) and binary O(log n) search; bubble O(n²) and merge O(n log n) sort.",
+     "Depth-first and breadth-first traversal; Dijkstra.",
+     "FSMs, regular languages, the halting problem, Turing machines."
+    ],
+    "formulas": [],
+    "example": "Learn the complexity of each standard algorithm."
+   }
+  },
+  {
+   "id": "representation",
+   "title": "Paper 2 · Data representation",
+   "lesson": {
+    "summary": "Number systems, binary arithmetic, fixed and floating point, characters, images, sound, compression and encryption.",
+    "keyPoints": [
+     "Unsigned binary, two's complement, hexadecimal.",
+     "Fixed and floating point; normalisation; errors.",
+     "Bitmaps, vectors, sampling, compression."
+    ],
+    "formulas": [
+     "bitmap size = width × height × colour depth",
+     "sound size = rate × resolution × seconds × channels"
+    ],
+    "example": "Check units: bits vs bytes."
+   }
+  },
+  {
+   "id": "architecture",
+   "title": "Paper 2 · Computer systems and architecture",
+   "lesson": {
+    "summary": "Hardware and software, Boolean logic, the processor, the fetch–execute cycle, registers and performance.",
+    "keyPoints": [
+     "Logic gates and Boolean algebra; De Morgan's laws.",
+     "Von Neumann and Harvard architecture; registers PC, MAR, MBR, CIR, ACC.",
+     "Operating systems, translators, RISC vs CISC."
+    ],
+    "formulas": [],
+    "example": "Learn the register transfers for each stage."
+   }
+  },
+  {
+   "id": "networking",
+   "title": "Paper 2 · Communication and networking",
+   "lesson": {
+    "summary": "Communication methods, networks, the Internet, TCP/IP, security and encryption.",
+    "keyPoints": [
+     "Serial/parallel, bit rate, latency, protocols.",
+     "Packet switching, routers, IP addressing, subnets, DNS.",
+     "Firewalls, encryption, digital certificates and signatures."
+    ],
+    "formulas": [],
+    "example": "Know the four TCP/IP layers."
+   }
+  },
+  {
+   "id": "databases",
+   "title": "Paper 2 · Databases and SQL",
+   "lesson": {
+    "summary": "Relational databases, entity relationships, normalisation, SQL and concurrent access.",
+    "keyPoints": [
+     "Primary, foreign and composite keys.",
+     "1NF, 2NF and 3NF.",
+     "SELECT, FROM, WHERE, ORDER BY, JOIN, INSERT, UPDATE, DELETE."
+    ],
+    "formulas": [],
+    "example": "Resolve many-to-many relationships with a link table."
+   }
+  },
+  {
+   "id": "functional",
+   "title": "Paper 2 · Functional programming, big data and consequences",
+   "lesson": {
+    "summary": "Functional programming concepts, big data and the moral, ethical, legal and cultural issues of computing.",
+    "keyPoints": [
+     "First-class functions, higher-order functions, map, filter, fold.",
+     "Big data: volume, velocity, variety; distributed processing.",
+     "Legal and ethical issues: data protection, AI, surveillance."
+    ],
+    "formulas": [],
+    "example": "Use concrete examples in extended answers."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Paper 1 (on-screen) and Paper 2 (written) are each 2 hours 30 minutes and 100 marks.",
+    "keyPoints": [
+     "About 1.5 minutes per mark.",
+     "Write pseudo-code clearly with ENDIF/ENDWHILE.",
+     "Use technical vocabulary in extended answers."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an orientative estimate — real boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a1",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which programming paradigm organises code into classes and objects?",
+   "choices": [
+    "declarative logic",
+    "object-oriented",
+    "functional",
+    "procedural only"
+   ],
+   "correct": 1,
+   "explanation": "OOP uses encapsulation, inheritance and polymorphism."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a2",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What is encapsulation?",
+   "choices": [
+    "bundling data with the methods that act on it and restricting direct access",
+    "running code in parallel",
+    "redefining a method in a subclass",
+    "creating a subclass from a superclass"
+   ],
+   "correct": 0,
+   "explanation": "Attributes are usually private, accessed through public methods."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a3",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What does polymorphism allow?",
+   "choices": [
+    "objects of different classes to respond to the same method call in their own way",
+    "a class to have only one instance",
+    "code to run without compiling",
+    "variables to change type"
+   ],
+   "correct": 0,
+   "explanation": "Overriding a method in a subclass is an example."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a4",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "Which describes a recursive subroutine?",
+   "choices": [
+    "a subroutine that calls itself, with a base case that stops the recursion",
+    "a function that returns nothing",
+    "a loop inside a function",
+    "a subroutine with no parameters"
+   ],
+   "correct": 0,
+   "explanation": "Without a base case, a stack overflow occurs."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a5",
+   "type": "single",
+   "chapter": "programming",
+   "prompt": "What is the scope of a local variable?",
+   "choices": [
+    "the whole program",
+    "all subroutines of the same module",
+    "only the subroutine in which it is declared",
+    "only the main program"
+   ],
+   "correct": 2,
+   "explanation": "Local variables reduce unintended side effects."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a6",
+   "type": "single",
+   "chapter": "datastructures",
+   "prompt": "Which data structure is first in, first out?",
+   "choices": [
+    "queue",
+    "binary tree",
+    "hash table",
+    "stack"
+   ],
+   "correct": 0,
+   "explanation": "A stack is last in, first out."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a7",
+   "type": "single",
+   "chapter": "datastructures",
+   "prompt": "What is a collision in a hash table?",
+   "choices": [
+    "a key that cannot be hashed",
+    "a table that is full",
+    "an index out of range",
+    "two keys hash to the same location"
+   ],
+   "correct": 3,
+   "explanation": "Handled by open addressing (rehashing) or chaining."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a8",
+   "type": "single",
+   "chapter": "datastructures",
+   "prompt": "Which traversal of a binary search tree outputs values in ascending order?",
+   "choices": [
+    "post-order",
+    "pre-order",
+    "in-order",
+    "breadth-first"
+   ],
+   "correct": 2,
+   "explanation": "Left subtree, root, right subtree."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a9",
+   "type": "single",
+   "chapter": "datastructures",
+   "prompt": "Which representation of a graph is most memory-efficient for a sparse graph?",
+   "choices": [
+    "a two-dimensional array of all pairs",
+    "a stack",
+    "an adjacency list",
+    "an adjacency matrix"
+   ],
+   "correct": 2,
+   "explanation": "A matrix stores an entry for every possible edge."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a10",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What is the time complexity of binary search?",
+   "choices": [
+    "O(n²)",
+    "O(log n)",
+    "O(1)",
+    "O(n)"
+   ],
+   "correct": 1,
+   "explanation": "The search space halves at each step; the list must be sorted."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a11",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What is the worst-case time complexity of bubble sort?",
+   "choices": [
+    "O(log n)",
+    "O(n²)",
+    "O(n)",
+    "O(n log n)"
+   ],
+   "correct": 1,
+   "explanation": "Merge sort is O(n log n)."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a12",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Which algorithm finds the shortest path from one node to all others in a weighted graph with non-negative weights?",
+   "choices": [
+    "binary search",
+    "bubble sort",
+    "Dijkstra's algorithm",
+    "depth-first search"
+   ],
+   "correct": 2,
+   "explanation": "Breadth-first search finds shortest paths only in unweighted graphs."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a13",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "What does the halting problem show?",
+   "choices": [
+    "computers can solve any problem given enough time",
+    "all programs eventually halt",
+    "every problem has an algorithm",
+    "some problems cannot be solved by any algorithm"
+   ],
+   "correct": 3,
+   "explanation": "Turing proved no general algorithm can decide whether any program halts."
+  },
+  {
+   "part": "K1M",
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-a14",
+   "type": "single",
+   "chapter": "algorithms",
+   "prompt": "Which regular expression matches strings of one or more a's followed by a single b?",
+   "choices": [
+    "a+b",
+    "a?b",
+    "(ab)*",
+    "a*b"
+   ],
+   "correct": 0,
+   "explanation": "+ means one or more; * means zero or more; ? means zero or one."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn1",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "What is the maximum number of comparisons a binary search needs to find an item in a sorted list of 1000 items?",
+   "answer": 10,
+   "explanation": "2^10 = 1024 ≥ 1000, so at most 10 comparisons."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn2",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "How many comparisons does the first pass of a bubble sort make on a list of 8 items?",
+   "answer": 7,
+   "explanation": "Adjacent pairs: n − 1 = 7."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn3",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "total ← 0 · FOR i ← 1 TO 5 · total ← total + i * i · ENDFOR · OUTPUT total. What is output?",
+   "answer": 55,
+   "explanation": "1 + 4 + 9 + 16 + 25 = 55."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn4",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "SUBROUTINE f(n) · IF n = 0 THEN RETURN 1 · ELSE RETURN n * f(n − 1) · ENDIF · ENDSUBROUTINE. What does f(5) return?",
+   "answer": 120,
+   "explanation": "5 × 4 × 3 × 2 × 1 × 1 = 120 (factorial)."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn5",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "SUBROUTINE fib(n) · IF n ≤ 2 THEN RETURN 1 · ELSE RETURN fib(n − 1) + fib(n − 2) · ENDIF · ENDSUBROUTINE. What does fib(7) return?",
+   "answer": 13,
+   "explanation": "1, 1, 2, 3, 5, 8, 13."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn6",
+   "type": "numeric",
+   "chapter": "datastructures",
+   "prompt": "An empty stack has these operations: push 5, push 8, pop, push 3, push 9, pop, pop. What value is now at the top of the stack?",
+   "answer": 5,
+   "explanation": "[5, 8] → [5] → [5, 3] → [5, 3, 9] → [5, 3] → [5]."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn7",
+   "type": "numeric",
+   "chapter": "datastructures",
+   "prompt": "A hash function is key MOD 11. At which index is the key 47 stored (assuming no collision)?",
+   "answer": 3,
+   "explanation": "47 = 4 × 11 + 3."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn8",
+   "type": "numeric",
+   "chapter": "datastructures",
+   "prompt": "How many edges does a complete undirected graph with 5 vertices have?",
+   "answer": 10,
+   "explanation": "n(n − 1)/2 = 5 × 4 ÷ 2 = 10."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn9",
+   "type": "numeric",
+   "chapter": "programming",
+   "prompt": "What is the value of 17 MOD 5 + 17 DIV 5?",
+   "answer": 5,
+   "explanation": "17 MOD 5 = 2 and 17 DIV 5 = 3."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn10",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "Weighted edges: A–B 4, A–C 2, C–B 1, B–D 5, C–D 8. What is the length of the shortest path from A to D?",
+   "answer": 8,
+   "explanation": "A → C → B → D = 2 + 1 + 5 = 8 (A → B → D = 9; A → C → D = 10)."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn11",
+   "type": "numeric",
+   "chapter": "datastructures",
+   "prompt": "How many nodes are in a complete (perfect) binary tree with 4 levels?",
+   "answer": 15,
+   "explanation": "1 + 2 + 4 + 8 = 2^4 − 1 = 15."
+  },
+  {
+   "part": "K1N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-bn12",
+   "type": "numeric",
+   "chapter": "algorithms",
+   "prompt": "How many different strings of length 3 can be formed from the alphabet {a, b}?",
+   "answer": 8,
+   "explanation": "Each of 3 positions has 2 choices: 2^3 = 8."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a41",
+   "type": "open",
+   "chapter": "datastructures",
+   "prompt": "Explain how a circular queue is implemented using an array and two pointers.",
+   "barem": [
+    {
+     "text": "Front pointer indicates the next item to remove; rear pointer the last item added",
+     "points": 1
+    },
+    {
+     "text": "Enqueue: check not full, increment rear using MOD the array size, store the item",
+     "points": 1
+    },
+    {
+     "text": "Dequeue: check not empty, take the item at front, increment front MOD size",
+     "points": 1
+    },
+    {
+     "text": "Reuses freed spaces at the start of the array, unlike a linear queue",
+     "points": 1
+    }
+   ],
+   "explanation": "A counter of items can be used to detect full and empty states."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a42",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Compare merge sort and bubble sort.",
+   "barem": [
+    {
+     "text": "Merge sort: divide and conquer — split into halves recursively, then merge sorted sublists",
+     "points": 1
+    },
+    {
+     "text": "Merge sort is O(n log n); bubble sort is O(n²)",
+     "points": 1
+    },
+    {
+     "text": "Bubble sort repeatedly swaps adjacent items, stopping early if a pass makes no swaps",
+     "points": 1
+    },
+    {
+     "text": "Merge sort needs extra memory; bubble sort sorts in place",
+     "points": 1
+    }
+   ],
+   "explanation": "Merge sort is better for large lists."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a43",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain the difference between depth-first and breadth-first traversal of a graph.",
+   "barem": [
+    {
+     "text": "Depth-first follows a path as far as possible before backtracking",
+     "points": 1
+    },
+    {
+     "text": "It uses a stack (or recursion)",
+     "points": 1
+    },
+    {
+     "text": "Breadth-first visits all neighbours of a node before moving further away",
+     "points": 1
+    },
+    {
+     "text": "It uses a queue, and finds shortest paths in unweighted graphs",
+     "points": 1
+    }
+   ],
+   "explanation": "Both mark visited nodes to avoid loops."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a44",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain the difference between tractable and intractable problems, with an example.",
+   "barem": [
+    {
+     "text": "Tractable: solvable in polynomial time or better",
+     "points": 1
+    },
+    {
+     "text": "Intractable: solvable in theory but only in worse than polynomial time (e.g. exponential)",
+     "points": 1
+    },
+    {
+     "text": "Example: the travelling salesman problem (brute force is O(n!))",
+     "points": 1
+    },
+    {
+     "text": "Heuristic methods give approximate solutions in reasonable time",
+     "points": 1
+    }
+   ],
+   "explanation": "Polynomial time: O(n^k)."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a45",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain the benefits of using subroutines with parameters and local variables.",
+   "barem": [
+    {
+     "text": "Code is reused, so programs are shorter and easier to maintain",
+     "points": 1
+    },
+    {
+     "text": "Each subroutine can be tested independently",
+     "points": 1
+    },
+    {
+     "text": "Parameters make subroutines general-purpose",
+     "points": 1
+    },
+    {
+     "text": "Local variables avoid side effects and name clashes",
+     "points": 1
+    }
+   ],
+   "explanation": "This supports structured programming."
+  },
+  {
+   "part": "K1O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-a46",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Describe what a finite state machine is and how it can be represented.",
+   "barem": [
+    {
+     "text": "A model with a finite number of states, transitions triggered by inputs",
+     "points": 1
+    },
+    {
+     "text": "One start state and, for acceptors, one or more accepting states",
+     "points": 1
+    },
+    {
+     "text": "Represented by a state transition diagram",
+     "points": 1
+    },
+    {
+     "text": "Or a state transition table listing current state, input and next state",
+     "points": 1
+    }
+   ],
+   "explanation": "Mealy machines produce output on transitions."
+  },
+  {
+   "part": "K1O6",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "gb-al-cs-a61",
+   "type": "open",
+   "chapter": "datastructures",
+   "prompt": "Describe how a value is inserted into a binary search tree and how the tree is searched.",
+   "barem": [
+    {
+     "text": "Start at the root; compare the value with the current node",
+     "points": 2
+    },
+    {
+     "text": "Go left if smaller, right if larger, until an empty position is reached, and insert there",
+     "points": 2
+    },
+    {
+     "text": "Searching follows the same path; it fails when an empty subtree is reached; balanced trees give O(log n)",
+     "points": 2
+    }
+   ],
+   "explanation": "An unbalanced tree degrades to O(n)."
+  },
+  {
+   "part": "K1O6",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "gb-al-cs-a62",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Explain inheritance, aggregation and composition in object-oriented programming, with examples.",
+   "barem": [
+    {
+     "text": "Inheritance: a subclass 'is a' superclass and inherits its attributes and methods, e.g. Car inherits from Vehicle",
+     "points": 2
+    },
+    {
+     "text": "Aggregation: 'has a' relationship where the contained object can exist independently, e.g. a Team and its Players",
+     "points": 2
+    },
+    {
+     "text": "Composition: a stronger 'has a' where contained objects are destroyed with the container, e.g. a House and its Rooms",
+     "points": 2
+    }
+   ],
+   "explanation": "Shown in class diagrams with different arrows and diamonds."
+  },
+  {
+   "part": "K1O6",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "gb-al-cs-a63",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Describe a Turing machine and explain why it is important.",
+   "barem": [
+    {
+     "text": "A finite set of states, an alphabet, an infinite tape divided into cells and a read/write head",
+     "points": 2
+    },
+    {
+     "text": "A transition function: given the state and symbol read, it writes a symbol, moves left or right and changes state",
+     "points": 2
+    },
+    {
+     "text": "It defines what is computable; a universal Turing machine can simulate any other, the basis of stored-program computers",
+     "points": 2
+    }
+   ],
+   "explanation": "Anything computable can be computed by a Turing machine."
+  },
+  {
+   "part": "K1O6",
+   "difficulty": 3,
+   "time": 540,
+   "points": 5,
+   "id": "gb-al-cs-a64",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain how Dijkstra's algorithm finds the shortest path between two nodes.",
+   "barem": [
+    {
+     "text": "Set the start distance to 0 and all others to infinity; all nodes are unvisited",
+     "points": 2
+    },
+    {
+     "text": "Repeatedly choose the unvisited node with the smallest distance; update neighbours' distances if a shorter route is found through it",
+     "points": 2
+    },
+    {
+     "text": "Mark it visited; continue until the target is visited; follow previous-node links to recover the path",
+     "points": 2
+    }
+   ],
+   "explanation": "Often implemented with a priority queue."
+  },
+  {
+   "part": "K1O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-a81",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Write an algorithm in pseudo-code that reads integers until the user enters 0, then outputs the number of values entered, their mean and the largest value. Explain how you would test it.",
+   "barem": [
+    {
+     "text": "Initialise count, total and largest correctly (largest from the first value or a very small number)",
+     "points": 1
+    },
+    {
+     "text": "A loop that ends when 0 is entered, not counting the 0",
+     "points": 2
+    },
+    {
+     "text": "Updates count and total; updates largest with a comparison",
+     "points": 2
+    },
+    {
+     "text": "Outputs the mean, avoiding division by zero if no values were entered",
+     "points": 1
+    },
+    {
+     "text": "Testing: normal data, boundary (single value, negative numbers) and erroneous data such as text",
+     "points": 2
+    }
+   ],
+   "explanation": "Use a WHILE loop with the read before the loop and at the end of the loop body."
+  },
+  {
+   "part": "K1O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-a82",
+   "type": "open",
+   "chapter": "datastructures",
+   "prompt": "Explain how a stack is used to evaluate the Reverse Polish expression 3 4 + 5 ×, and give the result. Explain why Reverse Polish notation is used.",
+   "barem": [
+    {
+     "text": "Operands are pushed onto the stack",
+     "points": 1
+    },
+    {
+     "text": "When an operator is read, two values are popped, the operation applied and the result pushed",
+     "points": 2
+    },
+    {
+     "text": "3 and 4 pushed; + gives 7; 5 pushed; × gives 35",
+     "points": 2
+    },
+    {
+     "text": "Final result 35",
+     "points": 1
+    },
+    {
+     "text": "RPN needs no brackets and suits stack-based evaluation in interpreters and calculators",
+     "points": 2
+    }
+   ],
+   "explanation": "Infix: (3 + 4) × 5."
+  },
+  {
+   "part": "K1O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-a83",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Write a recursive algorithm in pseudo-code for binary search on a sorted array, and explain its time complexity.",
+   "barem": [
+    {
+     "text": "Parameters: array, target, low and high indexes",
+     "points": 1
+    },
+    {
+     "text": "Base case: low > high returns not found",
+     "points": 1
+    },
+    {
+     "text": "Calculates mid = (low + high) DIV 2 and compares with the target",
+     "points": 2
+    },
+    {
+     "text": "Recursive calls on the correct half",
+     "points": 2
+    },
+    {
+     "text": "O(log n), because the search space halves each call",
+     "points": 2
+    }
+   ],
+   "explanation": "An iterative version uses less stack memory."
+  },
+  {
+   "part": "K1O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-a84",
+   "type": "open",
+   "chapter": "programming",
+   "prompt": "Design a class Account with private attributes, a constructor and methods to deposit and withdraw. Explain how a SavingsAccount subclass could override a method.",
+   "barem": [
+    {
+     "text": "Private attributes such as accountNumber and balance",
+     "points": 1
+    },
+    {
+     "text": "Constructor initialising the attributes",
+     "points": 1
+    },
+    {
+     "text": "Deposit method validates a positive amount and adds it",
+     "points": 1
+    },
+    {
+     "text": "Withdraw method validates sufficient funds; returns success or failure",
+     "points": 2
+    },
+    {
+     "text": "SavingsAccount inherits from Account and overrides withdraw, e.g. limiting withdrawals or adding interest",
+     "points": 2
+    },
+    {
+     "text": "Explanation of encapsulation using getters",
+     "points": 1
+    }
+   ],
+   "explanation": "Use class diagram notation: − for private, + for public."
+  },
+  {
+   "part": "K1O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-a85",
+   "type": "open",
+   "chapter": "algorithms",
+   "prompt": "Explain what is meant by a regular language. Draw or describe a finite state machine that accepts binary strings containing an even number of 1s, and give the equivalent regular expression idea.",
+   "barem": [
+    {
+     "text": "A regular language can be described by a regular expression or accepted by an FSM",
+     "points": 2
+    },
+    {
+     "text": "Two states: Even (start and accepting) and Odd",
+     "points": 2
+    },
+    {
+     "text": "Reading 1 switches between states; reading 0 stays in the same state",
+     "points": 2
+    },
+    {
+     "text": "Correct description of acceptance: the string is accepted if it ends in Even",
+     "points": 2
+    }
+   ],
+   "explanation": "Regular expression: 0*(10*10*)*."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c1",
+   "type": "single",
+   "chapter": "representation",
+   "prompt": "How many different values can be represented with 8 bits?",
+   "choices": [
+    "255",
+    "8",
+    "128",
+    "256"
+   ],
+   "correct": 3,
+   "explanation": "Each bit doubles the count: 2^8 = 256."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c2",
+   "type": "single",
+   "chapter": "representation",
+   "prompt": "What is the purpose of Unicode?",
+   "choices": [
+    "to compress images",
+    "to detect errors",
+    "to encrypt data",
+    "to represent characters from all writing systems"
+   ],
+   "correct": 3,
+   "explanation": "ASCII uses 7 bits and only 128 characters."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c3",
+   "type": "single",
+   "chapter": "representation",
+   "prompt": "Which compression method is lossless?",
+   "choices": [
+    "JPEG",
+    "reducing the sample rate",
+    "run-length encoding",
+    "MP3"
+   ],
+   "correct": 2,
+   "explanation": "Dictionary-based methods like LZW are also lossless."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c4",
+   "type": "single",
+   "chapter": "architecture",
+   "prompt": "Which register holds the address of the next instruction to be fetched?",
+   "choices": [
+    "the accumulator",
+    "the current instruction register",
+    "the memory buffer register",
+    "the program counter"
+   ],
+   "correct": 3,
+   "explanation": "The MAR holds the address currently being accessed."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c5",
+   "type": "single",
+   "chapter": "architecture",
+   "prompt": "What does the Harvard architecture do differently from the von Neumann architecture?",
+   "choices": [
+    "it uses separate memories and buses for instructions and data",
+    "it uses a single shared memory",
+    "it has no registers",
+    "it cannot run programs"
+   ],
+   "correct": 0,
+   "explanation": "Common in embedded systems and DSPs."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c6",
+   "type": "single",
+   "chapter": "architecture",
+   "prompt": "Which type of software translates a whole high-level program into machine code before it is run?",
+   "choices": [
+    "a linker",
+    "a compiler",
+    "an interpreter",
+    "an assembler"
+   ],
+   "correct": 1,
+   "explanation": "An interpreter translates and runs line by line."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c7",
+   "type": "single",
+   "chapter": "architecture",
+   "prompt": "Which Boolean identity is De Morgan's law?",
+   "choices": [
+    "A AND 1 = A",
+    "NOT(A AND B) = NOT A OR NOT B",
+    "A AND A = A",
+    "A OR NOT A = 1"
+   ],
+   "correct": 1,
+   "explanation": "Also NOT(A OR B) = NOT A AND NOT B."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c8",
+   "type": "single",
+   "chapter": "networking",
+   "prompt": "Which protocol is used to send email between servers?",
+   "choices": [
+    "POP3",
+    "SMTP",
+    "FTP",
+    "HTTP"
+   ],
+   "correct": 1,
+   "explanation": "POP3 and IMAP retrieve email from a server."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c9",
+   "type": "single",
+   "chapter": "networking",
+   "prompt": "Which layer of the TCP/IP model is responsible for routing packets between networks?",
+   "choices": [
+    "transport layer",
+    "internet (network) layer",
+    "application layer",
+    "link layer"
+   ],
+   "correct": 1,
+   "explanation": "IP operates at the internet layer."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c10",
+   "type": "single",
+   "chapter": "networking",
+   "prompt": "In asymmetric encryption, which key encrypts a message to be read only by the recipient?",
+   "choices": [
+    "the recipient's public key",
+    "the sender's private key",
+    "the recipient's private key",
+    "a shared secret key"
+   ],
+   "correct": 0,
+   "explanation": "Only the recipient's private key can decrypt it."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c11",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "What is a foreign key?",
+   "choices": [
+    "an encrypted field",
+    "an attribute that uniquely identifies each record",
+    "an attribute in one table that is the primary key of another table",
+    "an index for searching"
+   ],
+   "correct": 2,
+   "explanation": "Foreign keys create relationships between tables."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 2,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c12",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "A table is in third normal form when it is in 2NF and:",
+   "choices": [
+    "it has repeating groups",
+    "every field is a foreign key",
+    "it has no non-key dependencies (no transitive dependencies)",
+    "it has no primary key"
+   ],
+   "correct": 2,
+   "explanation": "Every non-key attribute depends on the key, the whole key and nothing but the key."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c15",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "Which SQL clause is used to choose which records are returned?",
+   "choices": [
+    "ORDER BY",
+    "FROM",
+    "SELECT",
+    "WHERE"
+   ],
+   "correct": 3,
+   "explanation": "WHERE filters rows by a condition; SELECT chooses the columns."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c16",
+   "type": "single",
+   "chapter": "databases",
+   "prompt": "Which relationship requires a link (junction) table in a relational database?",
+   "choices": [
+    "many-to-many",
+    "a recursive one-to-one",
+    "one-to-one",
+    "one-to-many"
+   ],
+   "correct": 0,
+   "explanation": "The link table holds the primary keys of both entities as foreign keys."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn15",
+   "type": "numeric",
+   "chapter": "databases",
+   "prompt": "SELECT COUNT(*) FROM Enrolment WHERE Grade = 'A'. The table has 12 rows, 5 with grade A and 7 with other grades. What value is returned?",
+   "answer": 5,
+   "explanation": "COUNT(*) counts the rows that satisfy the WHERE condition."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c13",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "In functional programming, what is a higher-order function?",
+   "choices": [
+    "a function with many parameters",
+    "a recursive function",
+    "a function that takes a function as an argument or returns a function",
+    "a function stored in a variable"
+   ],
+   "correct": 2,
+   "explanation": "map, filter and fold are higher-order functions."
+  },
+  {
+   "part": "K2M",
+   "difficulty": 1,
+   "time": 75,
+   "points": 1,
+   "id": "gb-al-cs-c14",
+   "type": "single",
+   "chapter": "functional",
+   "prompt": "What is immutability?",
+   "choices": [
+    "variables can change type",
+    "functions can be called many times",
+    "data is stored in a database",
+    "values cannot be changed after they are created"
+   ],
+   "correct": 3,
+   "explanation": "Avoiding side effects makes parallel processing easier."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn1",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "Convert the unsigned binary number 1011 0110 to denary.",
+   "answer": 182,
+   "explanation": "128 + 32 + 16 + 4 + 2 = 182."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn2",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "What denary value does the 8-bit two's complement number 1110 1100 represent?",
+   "answer": -20,
+   "explanation": "−128 + 64 + 32 + 8 + 4 = −20."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn3",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "Convert the hexadecimal number 3F to denary.",
+   "answer": 63,
+   "explanation": "3 × 16 + 15 = 63."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn4",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "What is the denary value of the unsigned fixed-point binary number 0101.1100?",
+   "answer": 5.75,
+   "explanation": "4 + 1 + 0.5 + 0.25 = 5.75."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 3,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn5",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "A floating-point number has an 8-bit two's complement mantissa 0.1100000 and a 4-bit two's complement exponent 0011. What is its denary value?",
+   "answer": 6,
+   "explanation": "Mantissa = 0.75; exponent = 3; 0.75 × 2³ = 6."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn6",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "What is the most negative number that can be represented in 8-bit two's complement?",
+   "answer": -128,
+   "explanation": "The range is −128 to +127."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn7",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "A 10-second stereo sound clip is sampled at 44,100 Hz with 16-bit resolution. Calculate the file size in megabytes (1 MB = 1,000,000 bytes).",
+   "answer": 1.764,
+   "explanation": "44,100 × 16 × 2 × 10 = 14,112,000 bits = 1,764,000 bytes.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn8",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "An 800 × 600 bitmap uses 24-bit colour. Calculate its size in megabytes (1 MB = 1,000,000 bytes), ignoring metadata.",
+   "answer": 1.44,
+   "explanation": "800 × 600 × 3 bytes = 1,440,000 bytes.",
+   "tolerance": 0.001
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn9",
+   "type": "numeric",
+   "chapter": "networking",
+   "prompt": "How long does it take to transmit a 20 MB file at 8 Mbit/s? Give your answer in seconds (1 byte = 8 bits; ignore overheads).",
+   "answer": 20,
+   "explanation": "20 MB = 160 Mbit; 160 ÷ 8 = 20 s."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn10",
+   "type": "numeric",
+   "chapter": "networking",
+   "prompt": "How many usable host addresses are there in an IPv4 subnet with the mask /24?",
+   "answer": 254,
+   "explanation": "2^8 − 2 = 254 (network and broadcast addresses excluded)."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn11",
+   "type": "numeric",
+   "chapter": "functional",
+   "prompt": "What is the result of fold (+) 0 [1, 2, 3, 4]?",
+   "answer": 10,
+   "explanation": "0 + 1 + 2 + 3 + 4 = 10."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn12",
+   "type": "numeric",
+   "chapter": "functional",
+   "prompt": "What is the result of sum (map (*2) [1, 2, 3, 4])?",
+   "answer": 20,
+   "explanation": "map gives [2, 4, 6, 8], which sums to 20."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn13",
+   "type": "numeric",
+   "chapter": "representation",
+   "prompt": "The ASCII code for 'A' is 65. What is the ASCII code for 'E'?",
+   "answer": 69,
+   "explanation": "Letters are consecutive: A 65, B 66, C 67, D 68, E 69."
+  },
+  {
+   "part": "K2N",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-al-cs-dn14",
+   "type": "numeric",
+   "chapter": "networking",
+   "prompt": "How many bits are in an IPv6 address?",
+   "answer": 128,
+   "explanation": "IPv6 uses 128 bits; IPv4 addresses have 32 bits."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c31",
+   "type": "open",
+   "chapter": "architecture",
+   "prompt": "Describe the fetch stage of the fetch–execute cycle.",
+   "barem": [
+    {
+     "text": "The address in the PC is copied to the MAR",
+     "points": 1
+    },
+    {
+     "text": "The instruction at that address is copied into the MBR; the PC is incremented",
+     "points": 1
+    },
+    {
+     "text": "The instruction is copied from the MBR to the CIR",
+     "points": 1
+    }
+   ],
+   "explanation": "The control unit then decodes it."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c32",
+   "type": "open",
+   "chapter": "architecture",
+   "prompt": "Explain three factors that affect processor performance.",
+   "barem": [
+    {
+     "text": "Clock speed: more cycles per second",
+     "points": 1
+    },
+    {
+     "text": "Number of cores: more instructions processed in parallel",
+     "points": 1
+    },
+    {
+     "text": "Cache size, word length or bus width",
+     "points": 1
+    }
+   ],
+   "explanation": "Software must be written to use multiple cores."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c33",
+   "type": "open",
+   "chapter": "networking",
+   "prompt": "Explain how packet switching works.",
+   "barem": [
+    {
+     "text": "Data is split into packets with headers containing source, destination and sequence number",
+     "points": 1
+    },
+    {
+     "text": "Packets travel independently by the best available route through routers",
+     "points": 1
+    },
+    {
+     "text": "They are reassembled in order at the destination; missing packets are re-requested",
+     "points": 1
+    }
+   ],
+   "explanation": "Circuit switching reserves a dedicated path."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c34",
+   "type": "open",
+   "chapter": "networking",
+   "prompt": "Explain the purpose of a firewall.",
+   "barem": [
+    {
+     "text": "Monitors incoming and outgoing traffic",
+     "points": 1
+    },
+    {
+     "text": "Packet filtering blocks traffic by IP address, port or protocol",
+     "points": 1
+    },
+    {
+     "text": "Stateful inspection or a proxy server adds protection",
+     "points": 1
+    }
+   ],
+   "explanation": "Firewalls can be hardware or software."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c35",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Explain why databases are normalised.",
+   "barem": [
+    {
+     "text": "Reduces data redundancy",
+     "points": 1
+    },
+    {
+     "text": "Avoids update, insertion and deletion anomalies",
+     "points": 1
+    },
+    {
+     "text": "Improves data integrity and consistency",
+     "points": 1
+    }
+   ],
+   "explanation": "Tables are linked using keys."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c36",
+   "type": "open",
+   "chapter": "representation",
+   "prompt": "Explain the difference between lossy and lossless compression, with an example of each.",
+   "barem": [
+    {
+     "text": "Lossless: original data can be perfectly reconstructed, e.g. run-length encoding or LZW",
+     "points": 1
+    },
+    {
+     "text": "Lossy: some data is permanently removed, e.g. JPEG or MP3",
+     "points": 1
+    },
+    {
+     "text": "Lossy gives smaller files but is unsuitable for text and programs",
+     "points": 1
+    }
+   ],
+   "explanation": "Lossy methods remove detail that humans hardly notice."
+  },
+  {
+   "part": "K2O3",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-al-cs-c37",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Explain one legal and one ethical issue raised by the collection of personal data by technology companies.",
+   "barem": [
+    {
+     "text": "Legal: data protection law (e.g. the Data Protection Act / UK GDPR) requires consent, security and limited use",
+     "points": 1
+    },
+    {
+     "text": "Ethical: privacy and surveillance; individuals may not understand how data is used",
+     "points": 1
+    },
+    {
+     "text": "Discussion of who benefits and who is harmed",
+     "points": 1
+    }
+   ],
+   "explanation": "Consider individuals, companies and society."
+  },
+  {
+   "part": "K2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-c41",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "Explain how two-phase commit or record locking prevents problems with concurrent access to a database.",
+   "barem": [
+    {
+     "text": "Concurrent transactions can cause lost updates",
+     "points": 1
+    },
+    {
+     "text": "Record locking: a record being updated is locked until the transaction is complete",
+     "points": 1
+    },
+    {
+     "text": "Serialisation or timestamp ordering ensures transactions do not interfere",
+     "points": 1
+    },
+    {
+     "text": "Deadlock can occur and must be detected and resolved",
+     "points": 1
+    }
+   ],
+   "explanation": "Commitment ordering is another technique."
+  },
+  {
+   "part": "K2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-c42",
+   "type": "open",
+   "chapter": "networking",
+   "prompt": "Describe the stages of a TCP/IP stack when a web page is requested.",
+   "barem": [
+    {
+     "text": "Application layer: HTTP request created",
+     "points": 1
+    },
+    {
+     "text": "Transport layer: TCP splits data into segments and adds port numbers",
+     "points": 1
+    },
+    {
+     "text": "Internet layer: IP adds source and destination IP addresses; packets are routed",
+     "points": 1
+    },
+    {
+     "text": "Link layer: adds MAC addresses and sends frames over the physical network",
+     "points": 1
+    }
+   ],
+   "explanation": "The receiver reverses the process."
+  },
+  {
+   "part": "K2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-c43",
+   "type": "open",
+   "chapter": "architecture",
+   "prompt": "Compare RISC and CISC processors.",
+   "barem": [
+    {
+     "text": "RISC: a small set of simple instructions, each taking one clock cycle",
+     "points": 1
+    },
+    {
+     "text": "CISC: many complex instructions, some taking several cycles",
+     "points": 1
+    },
+    {
+     "text": "RISC needs more RAM for programs but pipelines easily and uses less power",
+     "points": 1
+    },
+    {
+     "text": "CISC gives shorter programs and simpler compilers",
+     "points": 1
+    }
+   ],
+   "explanation": "Smartphones mainly use RISC (ARM) processors."
+  },
+  {
+   "part": "K2O4",
+   "difficulty": 2,
+   "time": 330,
+   "points": 5,
+   "id": "gb-al-cs-c44",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Explain the features of big data and why functional programming is suited to processing it.",
+   "barem": [
+    {
+     "text": "Volume, velocity and variety",
+     "points": 1
+    },
+    {
+     "text": "Data too large for one server, so it is distributed across many machines",
+     "points": 1
+    },
+    {
+     "text": "Functional programs have no side effects and immutable data",
+     "points": 1
+    },
+    {
+     "text": "So they can be split and run in parallel safely, e.g. map–reduce",
+     "points": 1
+    }
+   ],
+   "explanation": "Graph schemas are often used to model big data."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c81",
+   "type": "open",
+   "chapter": "databases",
+   "prompt": "A school database stores Student(StudentID, Name, FormGroup), Course(CourseID, Title, TeacherID) and Enrolment(StudentID, CourseID, Grade). (a) Identify the primary and foreign keys in Enrolment. (b) Write an SQL query that lists the names of students enrolled on the course with CourseID 'CS1', in alphabetical order. (c) Explain why Enrolment is needed.",
+   "barem": [
+    {
+     "text": "(a) Composite primary key (StudentID, CourseID)",
+     "points": 1
+    },
+    {
+     "text": "(a) StudentID and CourseID are foreign keys",
+     "points": 1
+    },
+    {
+     "text": "(b) SELECT Student.Name FROM Student, Enrolment",
+     "points": 1
+    },
+    {
+     "text": "(b) WHERE Student.StudentID = Enrolment.StudentID AND Enrolment.CourseID = 'CS1'",
+     "points": 2
+    },
+    {
+     "text": "(b) ORDER BY Student.Name",
+     "points": 1
+    },
+    {
+     "text": "(c) It resolves the many-to-many relationship between Student and Course",
+     "points": 2
+    }
+   ],
+   "explanation": "An INNER JOIN syntax is also acceptable."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c82",
+   "type": "open",
+   "chapter": "networking",
+   "prompt": "Explain how a secure connection to an online shop is established using digital certificates and encryption.",
+   "barem": [
+    {
+     "text": "The browser requests a secure connection (TLS); the server sends its digital certificate",
+     "points": 2
+    },
+    {
+     "text": "The certificate is signed by a certificate authority; the browser verifies the signature with the CA's public key",
+     "points": 2
+    },
+    {
+     "text": "Asymmetric encryption with the server's public key is used to agree a symmetric session key",
+     "points": 2
+    },
+    {
+     "text": "The session data is then encrypted with symmetric encryption, which is faster",
+     "points": 2
+    }
+   ],
+   "explanation": "Digital signatures use hashing and the sender's private key."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c83",
+   "type": "open",
+   "chapter": "architecture",
+   "prompt": "Describe the role of the operating system in managing a computer's resources.",
+   "barem": [
+    {
+     "text": "Memory management: paging, segmentation, virtual memory",
+     "points": 2
+    },
+    {
+     "text": "Processor scheduling: round robin, priority, shortest job first; interrupts",
+     "points": 2
+    },
+    {
+     "text": "Managing input/output devices through drivers; file management",
+     "points": 2
+    },
+    {
+     "text": "Providing a user interface and security, e.g. user accounts",
+     "points": 2
+    }
+   ],
+   "explanation": "The OS hides the complexity of the hardware."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c84",
+   "type": "open",
+   "chapter": "representation",
+   "prompt": "Explain how sound is converted to digital data, and the effect of sample rate and resolution on quality and file size. State the Nyquist theorem.",
+   "barem": [
+    {
+     "text": "An analogue signal is sampled at regular intervals by an ADC",
+     "points": 2
+    },
+    {
+     "text": "Higher sample rate and resolution give a more accurate representation",
+     "points": 2
+    },
+    {
+     "text": "But a larger file size: size = rate × resolution × duration × channels",
+     "points": 2
+    },
+    {
+     "text": "Nyquist: sample at least twice the highest frequency to be recorded",
+     "points": 2
+    }
+   ],
+   "explanation": "MIDI stores instructions rather than samples."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c85",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Explain what is meant by a function being a first-class object and a pure function. Describe what map, filter and fold do, using the list [1, 2, 3, 4, 5].",
+   "barem": [
+    {
+     "text": "First-class object: can be passed as an argument, returned and stored",
+     "points": 1
+    },
+    {
+     "text": "Pure function: same output for the same input, with no side effects",
+     "points": 1
+    },
+    {
+     "text": "map applies a function to every element, e.g. map (*2) gives [2, 4, 6, 8, 10]",
+     "points": 2
+    },
+    {
+     "text": "filter keeps elements satisfying a predicate, e.g. filter even gives [2, 4]",
+     "points": 2
+    },
+    {
+     "text": "fold reduces the list to one value, e.g. fold (+) 0 gives 15",
+     "points": 2
+    }
+   ],
+   "explanation": "Partial application and composition are other features."
+  },
+  {
+   "part": "K2O8",
+   "difficulty": 3,
+   "time": 720,
+   "points": 5,
+   "id": "gb-al-cs-c86",
+   "type": "open",
+   "chapter": "functional",
+   "prompt": "Discuss the moral, ethical, legal and cultural issues raised by the use of artificial intelligence for automated decision-making.",
+   "barem": [
+    {
+     "text": "Bias in training data can produce unfair outcomes",
+     "points": 2
+    },
+    {
+     "text": "Accountability: who is responsible for errors",
+     "points": 2
+    },
+    {
+     "text": "Legal: data protection rights, including explanations of automated decisions",
+     "points": 2
+    },
+    {
+     "text": "Cultural and economic: changes to employment; balanced judgement",
+     "points": 2
+    }
+   ],
+   "explanation": "Use specific examples and weigh benefits and risks."
+  }
+ ],
+ "version": "ae83a87da51516330bd1401c60b53ee3d7f1f0fd3f8b0973833358ff3da75ae3"
+}

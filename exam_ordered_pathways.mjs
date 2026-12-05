@@ -666,6 +666,312 @@ export const EXAM_ORDERED_PATHWAYS={
       "Timed papers: Paper 1, Paper 2 (with comprehension) and Paper 3 (with essay)."
     ]
   ],
+  "GB-ENG:alevel:chemistry": [
+    [
+      "atomic",
+      "Atomic structure, amount of substance and bonding",
+      "Atomic structure, mass spectrometry, electron configurations, ionisation energy, moles, bonding and shapes."
+    ],
+    [
+      "energetics",
+      "Energetics and thermodynamics",
+      "Enthalpy changes, calorimetry, Hess's law, bond enthalpies, Born–Haber cycles, entropy and Gibbs free energy."
+    ],
+    [
+      "kinetics",
+      "Kinetics and rate equations",
+      "Collision theory, Maxwell–Boltzmann, catalysts, rate equations and Arrhenius."
+    ],
+    [
+      "equilibria",
+      "Equilibria, Kc and Kp",
+      "Dynamic equilibrium, Le Chatelier's principle, the equilibrium constants Kc and Kp, and industrial compromises."
+    ],
+    [
+      "acids",
+      "Acids, bases and buffers",
+      "Brønsted–Lowry acids and bases, pH, Kw, Ka, titration curves, indicators and buffers."
+    ],
+    [
+      "redox",
+      "Redox and electrode potentials",
+      "Oxidation states, half-equations, redox titrations, electrode potentials and electrochemical cells."
+    ],
+    [
+      "inorganic",
+      "Inorganic chemistry",
+      "Periodicity, Group 2, Group 7, Period 3, transition metals and reactions of ions in aqueous solution."
+    ],
+    [
+      "organic",
+      "Organic chemistry",
+      "Alkenes, alcohols, carbonyls, acids, aromatics, amines, polymers, synthesis."
+    ],
+    [
+      "analysis",
+      "Analytical techniques",
+      "Mass spectrometry, infrared spectroscopy, NMR spectroscopy and chromatography."
+    ],
+    [
+      "practical",
+      "Practical skills (Paper 3)",
+      "Required practicals, uncertainties and data analysis (Paper 3)."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed papers: Paper 1, Paper 2 and Paper 3."
+    ]
+  ],
+  "GB-ENG:alevel:english": [
+    [
+      "shakespeare",
+      "Paper 1A · Shakespeare: Othello",
+      "Othello: extract question and the whole play."
+    ],
+    [
+      "poetry",
+      "Paper 1B · Unseen love poetry",
+      "Comparing unseen love poems (Hardy, Rossetti)."
+    ],
+    [
+      "prose",
+      "Paper 1C · Comparing prose and poetry",
+      "Novel and poetry comparison (Austen's Persuasion)."
+    ],
+    [
+      "ww1",
+      "Paper 2A · WW1 and its aftermath",
+      "WW1 texts: set text, unseen extract, comparison (Owen, Brooke)."
+    ],
+    [
+      "methods",
+      "Literary methods and assessment objectives",
+      "The terminology and assessment objectives used in every A-level Literature answer."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Paper 1 and Paper 2A."
+    ]
+  ],
+  "GB-ENG:alevel:history": [
+    [
+      "tudors1",
+      "Component 1C · Henry VII and Henry VIII, 1485–1547",
+      "Henry VII, Henry VIII, Wolsey, Cromwell and the break with Rome."
+    ],
+    [
+      "tudors2",
+      "Component 1C · Mid-Tudor crisis and Elizabeth I, 1547–1603",
+      "Edward VI, Mary I and Elizabeth I's reign."
+    ],
+    [
+      "weimar",
+      "Component 2O · The Weimar Republic, 1918–1933",
+      "The establishment of the Republic, crises of 1919–23, the Stresemann years and the collapse of democracy."
+    ],
+    [
+      "nazi",
+      "Component 2O · Nazi Germany, 1933–1945",
+      "The consolidation of Nazi power, the economy, society, terror and propaganda, and the Holocaust."
+    ],
+    [
+      "skills",
+      "Historical skills: interpretations, sources and essays",
+      "Interpretations, sources and essays."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Component 1 and Component 2."
+    ]
+  ],
+  "GB-ENG:alevel:computing": [
+    [
+      "programming",
+      "Paper 1 · Programming and OOP",
+      "Programming fundamentals, subroutines, recursion and object-oriented programming in AQA pseudo-code."
+    ],
+    [
+      "datastructures",
+      "Paper 1 · Data structures",
+      "Arrays, records, stacks, queues, graphs, trees, hash tables, dictionaries and vectors."
+    ],
+    [
+      "algorithms",
+      "Paper 1 · Algorithms and theory of computation",
+      "Searching, sorting, graphs, Big-O, FSMs, regular expressions, Turing machines."
+    ],
+    [
+      "representation",
+      "Paper 2 · Data representation",
+      "Binary, hex, two's complement, floating point, images, sound, compression."
+    ],
+    [
+      "architecture",
+      "Paper 2 · Computer systems and architecture",
+      "Hardware and software, Boolean logic, the processor, the fetch–execute cycle, registers and performance."
+    ],
+    [
+      "networking",
+      "Paper 2 · Communication and networking",
+      "Communication methods, networks, the Internet, TCP/IP, security and encryption."
+    ],
+    [
+      "databases",
+      "Paper 2 · Databases and SQL",
+      "Relational databases, entity relationships, normalisation, SQL and concurrent access."
+    ],
+    [
+      "functional",
+      "Paper 2 · Functional programming, big data and consequences",
+      "Functional programming concepts, big data and the moral, ethical, legal and cultural issues of computing."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Paper 1 and Paper 2."
+    ]
+  ],
+  "GB-ENG:alevel:geography": [
+    [
+      "water",
+      "Paper 1 · Water and carbon cycles",
+      "Water and carbon cycles, drainage basins, hydrographs, climate change."
+    ],
+    [
+      "coasts",
+      "Paper 1 · Coastal systems and landscapes",
+      "Coastal processes, landforms and management, including sea-level change and named case studies."
+    ],
+    [
+      "hazards",
+      "Paper 1 · Hazards",
+      "Plate tectonics, volcanic and seismic hazards, storms and wildfires, and how risk is managed."
+    ],
+    [
+      "global",
+      "Paper 2 · Global systems and governance",
+      "Globalisation, trade, TNCs, international organisations and the global commons such as Antarctica."
+    ],
+    [
+      "places",
+      "Paper 2 · Changing places",
+      "Place meaning, perspectives, representation and rebranding."
+    ],
+    [
+      "urban",
+      "Paper 2 · Contemporary urban environments",
+      "Urbanisation processes, urban forms, environments, social issues and sustainability."
+    ],
+    [
+      "skills",
+      "Fieldwork and quantitative skills",
+      "Sampling, data presentation and statistical techniques used in the NEA and in exam questions."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Paper 1 and Paper 2."
+    ]
+  ],
+  "GB-ENG:alevel:foreign": [
+    [
+      "society",
+      "Aspects of French-speaking society",
+      "Theme 1: the changing nature of family, the cyber-society and the place of voluntary work."
+    ],
+    [
+      "culture",
+      "Artistic culture in the French-speaking world",
+      "Theme 2: heritage, francophone contemporary music and cinema as the seventh art."
+    ],
+    [
+      "politics",
+      "Multiculturalism and political life",
+      "Immigration, integration, racism; young people and political life."
+    ],
+    [
+      "grammar",
+      "Grammar for A-level French",
+      "Subjunctive, conditional, past tenses, pronouns, passive."
+    ],
+    [
+      "translation",
+      "Translation into English and into French",
+      "Translation into English and into French."
+    ],
+    [
+      "literature",
+      "Works and films (Paper 2)",
+      "Two 40-mark essays on a text and a film."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Paper 1 (no listening) and Paper 2."
+    ]
+  ],
+  "GB-ENG:gcse:foreign": [
+    [
+      "people",
+      "Theme 1 · People and lifestyle",
+      "Identity and relationships with others, healthy living and lifestyle, and education and work."
+    ],
+    [
+      "culture",
+      "Theme 2 · Popular culture",
+      "Free time, festivals and celebrity culture."
+    ],
+    [
+      "world",
+      "Theme 3 · Communication and the world around us",
+      "Travel and tourism, media and technology, and the environment and where people live."
+    ],
+    [
+      "grammar",
+      "Grammar for GCSE French (Higher)",
+      "The key tenses and structures expected at Higher tier, from the AQA defined grammar list."
+    ],
+    [
+      "translation",
+      "Translation and writing",
+      "Translations and the 90- and 150-word tasks."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Timed Paper 3 Reading and Paper 4 Writing."
+    ]
+  ],
+  "GB-ENG:gcse:art": [
+    [
+      "elements",
+      "Visual elements and colour",
+      "The formal elements: line, tone, colour, shape, form, texture, pattern, space and composition."
+    ],
+    [
+      "media",
+      "Media, materials and techniques",
+      "Drawing, painting, printmaking, ceramics, sculpture, collage, photography and digital media."
+    ],
+    [
+      "history",
+      "Artists and movements",
+      "Key artists and movements to research."
+    ],
+    [
+      "process",
+      "The creative process (AO1–AO4)",
+      "AO1–AO4: develop, refine, record, present."
+    ],
+    [
+      "revision",
+      "Practice check",
+      "Practice check (GCSE Art has no written exam)."
+    ]
+  ],
   "FR:dnb:french": [
     [
       "comprehension",

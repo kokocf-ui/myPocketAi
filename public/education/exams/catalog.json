@@ -13,6 +13,60 @@
   {
    "country": "GB-ENG",
    "exam": "alevel",
+   "subject": "chemistry",
+   "file": "GB-ENG/alevel-chemistry.json",
+   "version": "6b6815b133b82ea064e3f5afe80e034af7ac551721ee09e20bbbf6a8bb4ed3f2",
+   "items": 152,
+   "title": "A-level Chemistry (AQA 7405 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
+   "subject": "computing",
+   "file": "GB-ENG/alevel-computing.json",
+   "version": "ae83a87da51516330bd1401c60b53ee3d7f1f0fd3f8b0973833358ff3da75ae3",
+   "items": 89,
+   "title": "A-level Computer Science (AQA 7517 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
+   "subject": "english",
+   "file": "GB-ENG/alevel-english.json",
+   "version": "64be75747d325192f3648c65b54fada8055fe7b250addd8047a10ba3eef4bc8a",
+   "items": 58,
+   "title": "A-level English Literature (AQA 7712 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
+   "subject": "foreign",
+   "file": "GB-ENG/alevel-foreign.json",
+   "version": "b808b6e82b8f23a17ca58ce1f4b8653ce5536fbc82ac9dccfa767c95adf0bfea",
+   "items": 70,
+   "title": "A-level French (AQA 7652 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
+   "subject": "geography",
+   "file": "GB-ENG/alevel-geography.json",
+   "version": "279e474453e586d1537c5a26d0d40ea8aec9bff45600fa2c4511cba92ab3540b",
+   "items": 85,
+   "title": "A-level Geography (AQA 7037 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
+   "subject": "history",
+   "file": "GB-ENG/alevel-history.json",
+   "version": "110ae1fb319acd325f08f71f2b11ea025f2b93f88a77e6c67224a345e3db0956",
+   "items": 52,
+   "title": "A-level History (AQA 7042 model · 1C Tudors and 2O Germany)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "alevel",
    "subject": "math",
    "file": "GB-ENG/alevel-math.json",
    "version": "16b71bcbc680b76d155c6ef76e1e8d1f258bc712eeed43514f11fb024a97f1ce",
@@ -31,6 +85,15 @@
   {
    "country": "GB-ENG",
    "exam": "gcse",
+   "subject": "art",
+   "file": "GB-ENG/gcse-art.json",
+   "version": "20d22dc4246083a49008bd045882fa6d864eec07a317c5f74b4201fccd582b61",
+   "items": 46,
+   "title": "GCSE Art and Design (AQA 8201 · knowledge and planning)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "gcse",
    "subject": "computing",
    "file": "GB-ENG/gcse-computing.json",
    "version": "5cc3141deffd14a86ce50d3177478b227c5ad8536df4eccd5a68086baadee894",
@@ -45,6 +108,15 @@
    "version": "3ee34b4288a01fa99eb04b2d5ffa68d9b8e6df6951361af183c53ac149ca95ff",
    "items": 95,
    "title": "GCSE English Language (AQA 8700 model)"
+  },
+  {
+   "country": "GB-ENG",
+   "exam": "gcse",
+   "subject": "foreign",
+   "file": "GB-ENG/gcse-foreign.json",
+   "version": "ff81de36e30adb146115a1300473840818285ede0453345114910bad995002af",
+   "items": 62,
+   "title": "GCSE French (AQA 8652 model, Higher tier)"
   },
   {
    "country": "GB-ENG",
@@ -335,5 +407,5 @@
    "title": "Evaluarea Națională clasa a VIII-a — Limba și literatura română"
   }
  ],
- "version": "31d9527a92ccaab9057ec74fcb888500f1d31a7e29d9d5f614ed7440f168b467"
+ "version": "9d62f87e91b353c1efbbad2004dcbbc63c0297272f304c95a7d11eb996133957"
 }

@@ -326,6 +326,77 @@ try{
   await sim.locator('.exam-chip').nth(21).click();assert.match(await sim.locator('.exam-question legend').first().textContent(),/Essay: The importance of/);
   await shot('23-gb-alevel-biology');
   await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6o. England A-level Chemistry: three papers; Paper 3 = practical questions + 30 multiple-choice = 47 questions, 90 marks.
+ await page.evaluate(()=>window.__examTest.open('alevel','chemistry','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ assert.equal(await page.getByRole('button',{name:/▶ Start: Paper/}).count(),3,'A-level Chemistry: three papers');
+ await page.getByRole('button',{name:/▶ Start: Paper 3/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),47,'A-level Chemistry Paper 3: 47 questions');
+  await shot('24-gb-alevel-chemistry');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6p. England A-level English Literature Paper 1: three 25-mark essays; Othello extracts are verbatim public-domain text.
+ await page.evaluate(()=>window.__examTest.open('alevel','english','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 1/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),3,'A-level English Literature Paper 1: 3 essays');
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Excerpt from the work');
+  await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
+   assert.match(await ps.textContent(),/Othello/);await shot('25-gb-alevel-english');await ps.getByRole('button',{name:/Close|Închide/}).click();}
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6q. England A-level History Component 2: authentic sources (Wilson, Article 231, Keynes) + two essays = 3 questions.
+ await page.evaluate(()=>window.__examTest.open('alevel','history','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Component 2/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),3,'A-level History Component 2: 3 questions');
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Authentic source');
+  await shot('26-gb-alevel-history');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6r. England A-level Computer Science Paper 2: 34 questions, 100 marks.
+ await page.evaluate(()=>window.__examTest.open('alevel','computing','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 2/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),34,'A-level Computer Science Paper 2: 34 questions');
+  await shot('27-gb-alevel-computing');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6s. England A-level Geography Paper 1: 3 sections = 13 questions, 120 marks.
+ await page.evaluate(()=>window.__examTest.open('alevel','geography','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 1/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),13,'A-level Geography Paper 1: 13 questions');
+  await shot('28-gb-alevel-geography');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6t. England A-level French Paper 1: two original reading texts + grammar + two translations = 36 questions, 70 marks.
+ await page.evaluate(()=>window.__examTest.open('alevel','foreign','13','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 1/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),36,'A-level French Paper 1: 36 questions');
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Practice text');
+  await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
+   assert.match(await ps.textContent(),/Lecture · (Le bénévolat chez les jeunes|Une semaine sans smartphone)/);await shot('29-gb-alevel-french');await ps.getByRole('button',{name:/Close|Închide/}).click();}
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6u. England GCSE French Paper 3 Reading (Higher): 25 questions, 50 marks, 60 minutes.
+ await page.evaluate(()=>window.__examTest.open('gcse','foreign','11','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Paper 3/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),25,'GCSE French Reading: 25 questions');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ (60:00|59:5\d)/);
+  await shot('30-gb-gcse-french');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ // 6v. England GCSE Art: no written exam — a labelled practice check (20 knowledge + 3 planning tasks).
+ await page.evaluate(()=>window.__examTest.open('gcse','art','11','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.getByRole('button',{name:/▶ Start: Practice check/}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),23,'GCSE Art practice check: 23 questions');
+  await shot('31-gb-gcse-art');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();

@@ -1,0 +1,120 @@
+// England · GCSE French — modelled on AQA 8652 (first exams June 2026), Higher tier.
+// Real exam: Paper 1 Listening (45 min, 50 marks) · Paper 2 Speaking (NEA, 50 marks) ·
+// Paper 3 Reading (1 h, 50 marks: Section A comprehension in English 40, Section B translation into English 10) ·
+// Paper 4 Writing (1 h 15, 50 marks: Q1 translation into French 10, Q2 ~90 words 15, Q3 ~150 words 25).
+// Here: Papers 3 and 4 are simulated; listening and speaking are not. The reading texts are ORIGINAL training texts.
+import {bankKit,lesson} from './_kit.mjs';
+const {items,S,O}=bankKit('gb-gcse-fr-');
+
+const passages={
+ famille:{title:'Lecture · Ma famille et moi (texte d\'entraînement original)',kind:'training',text:'Je m\'appelle Lucas et j\'habite à Nantes avec ma mère, mon beau-père et ma demi-sœur, Chloé. Mes parents sont divorcés depuis cinq ans. Je vois mon père un week-end sur deux ; il habite à la campagne, à une heure de chez nous.\nJe m\'entends bien avec ma mère parce qu\'elle est patiente et drôle. Par contre, je me dispute parfois avec Chloé : elle a douze ans et elle entre dans ma chambre sans frapper ! Mon beau-père est assez strict, mais il m\'aide toujours avec mes devoirs de maths.\nLe week-end dernier, nous avons fêté l\'anniversaire de ma grand-mère. Toute la famille est venue et nous avons mangé un énorme gâteau au chocolat. Plus tard, j\'aimerais avoir des enfants, mais je ne veux pas me marier avant trente ans.'},
+ sante:{title:'Lecture · Mieux vivre au lycée (texte d\'entraînement original)',kind:'training',text:'Dans mon lycée, à Bordeaux, la cantine a changé ses menus cette année. Maintenant, il y a des légumes à chaque repas et un plat végétarien deux fois par semaine. Au début, beaucoup d\'élèves n\'étaient pas contents, mais aujourd\'hui la plupart trouvent que c\'est meilleur.\nMoi, j\'essaie de manger équilibré, mais ce n\'est pas toujours facile : le soir, je grignote souvent devant mon ordinateur. Je fais du sport trois fois par semaine — de la natation le mardi et du basket le jeudi et le samedi.\nLe plus difficile pour moi, c\'est le sommeil. Je me couche trop tard parce que je regarde des vidéos sur mon portable. Mon médecin m\'a conseillé d\'éteindre mon téléphone une heure avant de dormir. Depuis deux semaines, je suis ce conseil et je me sens déjà moins fatigué le matin.'},
+ fete:{title:'Lecture · La fête de la Musique (texte d\'entraînement original)',kind:'training',text:'Chaque année, le 21 juin, la France célèbre la fête de la Musique. Ce jour-là, des musiciens amateurs et professionnels jouent gratuitement dans les rues, sur les places et dans les parcs. La fête a été créée en 1982 et elle existe maintenant dans plus de cent pays.\nL\'année dernière, je suis allée à Lyon avec mes amies. Nous avons écouté un groupe de rock devant la cathédrale, puis une chorale d\'enfants dans un petit jardin. Le soir, il y avait tellement de monde dans les rues qu\'on ne pouvait presque pas marcher !\nCe que j\'aime le plus, c\'est que tout le monde peut participer, même si on ne joue pas très bien. Mon frère, qui apprend la guitare depuis seulement un an, a joué avec ses copains devant la boulangerie du quartier. Cette année, j\'espère chanter avec lui.'},
+ vacances:{title:'Lecture · Des vacances écologiques (texte d\'entraînement original)',kind:'training',text:'Cet été, ma famille a décidé de partir en vacances sans prendre l\'avion. Nous avons pris le train de Lille jusqu\'à Marseille, puis nous avons loué des vélos pour visiter la côte. Le voyage en train a duré cinq heures, mais c\'était agréable : j\'ai lu, j\'ai joué aux cartes avec mon petit frère et j\'ai regardé le paysage.\nNous avons dormi dans un camping près de la mer. Il n\'y avait pas de piscine, mais la plage était à cinq minutes à pied. Le seul problème, c\'était la chaleur : il faisait plus de trente-cinq degrés certains jours.\nÀ mon avis, il est important de voyager de façon plus responsable, parce que l\'avion pollue beaucoup. L\'année prochaine, je voudrais faire du camping en Bretagne avec mes amis. Ce sera moins cher et meilleur pour la planète.'}
+};
+const R=(p,part,n,d,prompt,choices,expl)=>S(p+n,p==='famille'||p==='sante'?'people':p==='fete'?'culture':'world',prompt,choices,0,expl,{part,passage:p,points:2,difficulty:d,time:90});
+
+R('famille','GR1','1',1,'Who does Lucas live with?',['his mother, stepfather and half-sister','his father and grandmother','his mother and two brothers','his father and stepmother'],'"J\'habite… avec ma mère, mon beau-père et ma demi-sœur."');
+R('famille','GR1','2',1,'How often does Lucas see his father?',['every other weekend','every weekend','once a month','during the holidays only'],'"Un week-end sur deux" = every other weekend.');
+R('famille','GR1','3',2,'Why does Lucas get on well with his mother?',['she is patient and funny','she is strict','she helps him with maths','she lives in the countryside'],'"Elle est patiente et drôle."');
+R('famille','GR1','4',2,'Why does he sometimes argue with Chloé?',['she comes into his room without knocking','she borrows his clothes','she is older than him','she plays loud music'],'"Elle entre dans ma chambre sans frapper."');
+R('famille','GR1','5',2,'What does his stepfather do for him?',['he always helps with his maths homework','he drives him to school','he gives him pocket money','he cooks his favourite meals'],'"Il m\'aide toujours avec mes devoirs de maths."');
+R('famille','GR1','6',2,'What did the family celebrate last weekend?',['his grandmother\'s birthday','a wedding','Lucas\'s birthday','Christmas'],'"Nous avons fêté l\'anniversaire de ma grand-mère."');
+R('famille','GR1','7',3,'What are Lucas\'s plans for the future?',['he wants children but not to marry before thirty','he never wants to marry','he wants to marry very young','he does not want children'],'"J\'aimerais avoir des enfants, mais je ne veux pas me marier avant trente ans."');
+R('famille','GR1','8',1,'Where does Lucas\'s father live?',['in the countryside, an hour away','in Nantes','abroad','in the same street'],'"Il habite à la campagne, à une heure de chez nous."');
+R('sante','GR1','1',1,'What has changed at the school canteen?',['there are vegetables at every meal and a vegetarian dish twice a week','the canteen has closed','meals are now free','only fast food is served'],'Vegetables at each meal and a vegetarian dish twice a week.');
+R('sante','GR1','2',2,'What do most students think now?',['the food is better','the food is too expensive','they prefer the old menus','there is not enough food'],'"La plupart trouvent que c\'est meilleur."');
+R('sante','GR1','3',2,'What unhealthy habit does the writer have?',['snacking in the evening in front of the computer','skipping breakfast','drinking fizzy drinks','eating sweets at school'],'"Le soir, je grignote souvent devant mon ordinateur."');
+R('sante','GR1','4',1,'How many times a week does the writer do sport?',['three times','twice','once','every day'],'"Je fais du sport trois fois par semaine."');
+R('sante','GR1','5',2,'On which day does the writer go swimming?',['Tuesday','Thursday','Saturday','Sunday'],'"De la natation le mardi."');
+R('sante','GR1','6',2,'What is the writer\'s biggest difficulty?',['sleep','homework','food','sport'],'"Le plus difficile pour moi, c\'est le sommeil."');
+R('sante','GR1','7',3,'What did the doctor advise?',['switching off the phone an hour before sleeping','doing more sport','eating less in the evening','going to bed after midnight'],'"Éteindre mon téléphone une heure avant de dormir."');
+R('sante','GR1','8',3,'What has been the result so far?',['the writer already feels less tired in the morning','nothing has changed','the writer sleeps less','the writer has stopped doing sport'],'"Je me sens déjà moins fatigué le matin."');
+R('fete','GR2','1',1,'When does the fête de la Musique take place?',['on 21 June every year','on 14 July','in December','on the first Sunday of June'],'"Chaque année, le 21 juin."');
+R('fete','GR2','2',2,'Who plays at the festival?',['amateur and professional musicians','only professional musicians','only children','only foreign bands'],'"Des musiciens amateurs et professionnels jouent gratuitement."');
+R('fete','GR2','3',2,'When was the festival created?',['1982','1928','1992','2012'],'"La fête a été créée en 1982."');
+R('fete','GR2','4',2,'In how many countries does it exist now?',['more than one hundred','about twenty','only in France','exactly fifty'],'"Elle existe maintenant dans plus de cent pays."');
+R('fete','GR2','5',2,'Where did the writer hear a rock band?',['in front of the cathedral','in a park','in a school','at the train station'],'"Un groupe de rock devant la cathédrale."');
+R('fete','GR2','6',3,'What happened in the evening?',['there were so many people that you could hardly walk','it rained','the concerts stopped early','the streets were empty'],'"Il y avait tellement de monde… qu\'on ne pouvait presque pas marcher."');
+R('fete','GR2','7',3,'What does the writer like most about the festival?',['everyone can take part, even if they do not play well','the concerts are free','the famous singers','the food stalls'],'"Ce que j\'aime le plus, c\'est que tout le monde peut participer."');
+R('fete','GR2','8',3,'How long has her brother been learning the guitar?',['only one year','five years','a few weeks','since he was a child'],'"Qui apprend la guitare depuis seulement un an."');
+R('vacances','GR2','1',1,'How did the family travel to Marseille?',['by train','by plane','by car','by coach'],'"Nous avons pris le train de Lille jusqu\'à Marseille."');
+R('vacances','GR2','2',2,'How did they visit the coast?',['on hired bikes','on foot','by boat','by bus'],'"Nous avons loué des vélos pour visiter la côte."');
+R('vacances','GR2','3',2,'How long did the train journey last?',['five hours','three hours','one day','ten hours'],'"Le voyage en train a duré cinq heures."');
+R('vacances','GR2','4',2,'What did the writer do on the train?',['read, played cards and looked at the scenery','slept the whole time','watched films','did homework'],'Reading, cards with his little brother and looking at the landscape.');
+R('vacances','GR2','5',2,'Where did they stay?',['at a campsite near the sea','in a hotel','with friends','in a flat in the city centre'],'"Nous avons dormi dans un camping près de la mer."');
+R('vacances','GR2','6',2,'What was the only problem?',['the heat','the noise','the rain','the food'],'"Le seul problème, c\'était la chaleur."');
+R('vacances','GR2','7',3,'Why does the writer think travelling responsibly is important?',['planes pollute a lot','trains are faster','camping is more fun','hotels are too expensive'],'"Parce que l\'avion pollue beaucoup."');
+R('vacances','GR2','8',3,'What does the writer plan for next year?',['camping in Brittany with friends','flying to Spain','staying at home','a cruise'],'"Je voudrais faire du camping en Bretagne avec mes amis."');
+
+// ════ Vocabulary and grammar in context (Section A · 1 mark) ════
+const V=(id,ch,d,prompt,choices,expl)=>S(id,ch,prompt,choices,0,expl,{part:'GV',points:1,difficulty:d,time:45});
+V('v1','people',1,'What does « le chômage » mean?',['unemployment','a job','a salary','a holiday'],'Un chômeur = an unemployed person.');
+V('v2','people',1,'What does « je m\'entends bien avec » mean?',['I get on well with','I listen well to','I wait for','I agree to'],'S\'entendre bien avec quelqu\'un.');
+V('v3','people',2,'In « J\'aimerais devenir infirmière », what does the student want to be?',['a nurse','a teacher','a doctor','a lawyer'],'Infirmière = nurse; médecin = doctor.');
+V('v4','culture',1,'What does « une vedette » mean in « une vedette de cinéma »?',['a star','a ticket','a cinema','a screen'],'Une vedette = a celebrity or star.');
+V('v5','culture',2,'Infer the meaning: « Le jour de Noël, nous ouvrons nos cadeaux. »',['presents','cards','windows','cakes'],'Un cadeau = a present.');
+V('v6','world',1,'What does « la pollution de l\'air » refer to?',['air pollution','water pollution','noise','rubbish'],'L\'air = the air.');
+V('v7','world',2,'What does « il faut recycler » mean?',['we must recycle','we can recycle','we never recycle','we recycled'],'Il faut + infinitive = it is necessary to.');
+V('v8','world',1,'Which word means "the countryside"?',['la campagne','la ville','la banlieue','la mer'],'La banlieue = the suburbs.');
+V('v9','grammar',2,'Choose the correct form: « Demain, nous ___ au cinéma. »',['irons','allons allé','sommes allés','allions'],'Future tense of aller: nous irons.');
+V('v10','grammar',2,'Choose the correct form: « Hier, elle ___ en ville. »',['est allée','a allé','est allé','va'],'Aller takes être; the participle agrees with elle.');
+V('v11','grammar',2,'Choose the correct form: « Quand j\'étais petit, je ___ au foot tous les jours. »',['jouais','ai joué','jouerai','joue'],'The imperfect describes repeated actions in the past.');
+V('v12','grammar',3,'Choose the correct form: « Si j\'étais riche, je ___ le monde. »',['visiterais','visiterai','visite','visitais'],'Si + imparfait → conditionnel.');
+V('v13','grammar',2,'Choose the correct form: « Il faut que tu ___ tes devoirs. »',['fasses','fais','feras','faisais'],'Il faut que + subjunctive (Higher grammar).');
+V('v14','grammar',1,'Choose the correct form: « Je ___ du sport trois fois par semaine. »',['fais','fait','faites','font'],'Faire: je fais.');
+V('v15','grammar',2,'Choose the correct pronoun: « Tu aimes les fraises ? — Oui, je ___ adore. »',['les','leur','lui','en'],'Les replaces les fraises; je les adore.');
+V('v16','grammar',2,'Choose the correct form: « Je joue au tennis ___ trois ans. »',['depuis','pendant','il y a','pour'],'Depuis + present = have been doing for.');
+
+// ════ Translation into English (Section B · 10 marks) ════
+const tE=(id,fr,expl)=>O(id,'translation','Translate into English:\n« '+fr+' »',[['First sentence: meaning conveyed accurately',3],['Second sentence: meaning conveyed accurately',3],['Correct tenses',2],['Natural English, nothing omitted',2]],expl,{part:'GTE',time:540,difficulty:2});
+tE('te1','Le week-end, j\'aime sortir avec mes amis en ville. Samedi dernier, nous sommes allés au cinéma, puis nous avons mangé une pizza. La semaine prochaine, je vais rester à la maison parce que j\'ai un examen.','Model: "At the weekend I like going out with my friends in town. Last Saturday we went to the cinema, then we ate a pizza. Next week I am going to stay at home because I have an exam."');
+tE('te2','Ma ville est assez grande et il y a beaucoup de choses à faire. Cependant, il y a trop de circulation et l\'air est pollué. À l\'avenir, je voudrais habiter à la campagne.','Model: "My town is quite big and there are lots of things to do. However, there is too much traffic and the air is polluted. In the future I would like to live in the countryside."');
+tE('te3','Au collège, ma matière préférée est l\'histoire parce que le prof est passionnant. L\'année dernière, j\'ai fait un stage dans une école primaire. Plus tard, j\'aimerais devenir professeur.','Model: "At school my favourite subject is history because the teacher is fascinating. Last year I did work experience in a primary school. Later I would like to become a teacher."');
+tE('te4','Mon frère passe trop de temps sur son portable. Il envoie des messages à ses amis même pendant les repas. Mes parents pensent que c\'est mauvais pour sa santé.','Model: "My brother spends too much time on his mobile. He sends messages to his friends even during meals. My parents think it is bad for his health."');
+
+// ════ Writing (Paper 4) ════
+const tF=(id,en,expl)=>O(id,'translation','Translate into French:\n"'+en+'"',[['Key messages conveyed (all ideas present and understandable)',5],['Application of grammar: verb forms, tenses, agreements',3],['Vocabulary and spelling',2]],expl,{part:'GTF',time:900,difficulty:3});
+tF('tf1','I live in a small house with my family. Last summer we went to Spain by car. It was very hot. Next year I would like to visit Italy with my friends.','Model: « J\'habite dans une petite maison avec ma famille. L\'été dernier, nous sommes allés en Espagne en voiture. Il faisait très chaud. L\'année prochaine, je voudrais visiter l\'Italie avec mes amis. »');
+tF('tf2','My sister is older than me. We get on well because she is kind. Yesterday she helped me with my homework. Tomorrow we are going to play tennis together.','Model: « Ma sœur est plus âgée que moi. Nous nous entendons bien parce qu\'elle est gentille. Hier, elle m\'a aidé avec mes devoirs. Demain, nous allons jouer au tennis ensemble. »');
+tF('tf3','To protect the environment, I always recycle paper. I go to school by bike. When I was young, I did not think about the planet. We must do more.','Model: « Pour protéger l\'environnement, je recycle toujours le papier. Je vais au collège à vélo. Quand j\'étais jeune, je ne pensais pas à la planète. Il faut faire plus. »');
+tF('tf4','On Saturdays I work in a café in town. I earn ten euros an hour. Last week I bought a new phone. In the future I would like to work abroad.','Model: « Le samedi, je travaille dans un café en ville. Je gagne dix euros de l\'heure. La semaine dernière, j\'ai acheté un nouveau portable. À l\'avenir, je voudrais travailler à l\'étranger. »');
+const W90=[['Content: all three bullet points addressed with relevant information',5],['Content: opinions and reasons; past, present and future references',5],['Quality of language: range of vocabulary and structures',3],['Quality of language: accuracy',2]];
+const w9=(id,ch,prompt,expl)=>O(id,ch,prompt+' Write approximately 90 words in French.',W90,expl,{part:'GW90',time:1200,difficulty:2});
+w9('w91','people','You are writing an article about your school. Write about: · what you like about your school · a recent school event · your plans for next year.','Use opinions (j\'adore, je trouve que…), the perfect tense (nous avons organisé) and the future (je vais / j\'aimerais).');
+w9('w92','culture','You are writing to your French friend about your free time. Write about: · your favourite hobbies · what you did last weekend · what you will do during the holidays.','Mix tenses: je joue / j\'ai joué / je vais jouer.');
+w9('w93','world','You are writing a blog about your town. Write about: · what there is to do · a problem in your town · how you would improve it.','Use il y a, il n\'y a pas de, and the conditional: je construirais…');
+const W150=[['Content: both bullet points fully developed with ideas and justified opinions',8],['Content: references to past, present and future; coherent structure',7],['Range of language: varied vocabulary, complex structures (subjunctive, conditional, relative pronouns)',6],['Accuracy of language',4]];
+const w15=(id,ch,prompt,expl)=>O(id,ch,prompt+' Write approximately 150 words in French.',W150,expl,{part:'GW150',time:1800,difficulty:3});
+w15('w151','people','You are writing an article about healthy living for a French magazine. Write about: · what you do to stay healthy and why · how you plan to change your lifestyle in the future.','Include complex structures: bien que + subjonctif, si + imparfait + conditionnel, après avoir + participle.');
+w15('w152','culture','You are writing an article about festivals and celebrations. Write about: · a festival you celebrated recently and what you did · whether traditions are important for young people.','Develop opinions with reasons and examples; use connectives such as cependant, d\'ailleurs, par contre.');
+w15('w153','world','You are writing an article about technology. Write about: · the advantages and disadvantages of social media · how technology will change our lives in the future.','Use the future tense and a range of opinions: à mon avis, il me semble que…');
+
+const chapters=[
+ {id:'people',title:'Theme 1 · People and lifestyle',lesson:lesson('Identity and relationships with others, healthy living and lifestyle, and education and work.',['Family, friends, relationships; describing people.','Healthy living: food, sport, sleep, wellbeing.','School, work experience, future plans and careers.'],[],'Je m\'entends bien avec ma mère parce qu\'elle est patiente.')},
+ {id:'culture',title:'Theme 2 · Popular culture',lesson:lesson('Free-time activities, customs, festivals and celebrations, and celebrity culture in French-speaking countries.',['Hobbies, music, cinema, sport.','Festivals: la fête de la Musique, le 14 juillet, Noël.','Celebrities and role models.'],[],'Le 21 juin, on célèbre la fête de la Musique.')},
+ {id:'world',title:'Theme 3 · Communication and the world around us',lesson:lesson('Travel and tourism, media and technology, and the environment and where people live.',['Holidays, transport, accommodation.','Mobile phones, social media, the internet.','Town and countryside; environmental problems and solutions.'],[],'Il faut recycler pour protéger la planète.')},
+ {id:'grammar',title:'Grammar for GCSE French (Higher)',lesson:lesson('The key tenses and structures expected at Higher tier, from the AQA defined grammar list.',['Present, perfect (avoir/être), imperfect, near future, future, conditional.','Pronouns: direct and indirect object, y and en.','Higher: subjunctive after il faut que; si + imparfait + conditionnel.'],[],'Hier, elle est allée en ville.')},
+ {id:'translation',title:'Translation and writing',lesson:lesson('Paper 3 Section B: translation into English (10 marks). Paper 4: translation into French (10), a 90-word task (15) and a 150-word task (25).',['Translate every idea; check tenses.','Cover every bullet point in writing tasks.','Show a range of tenses, opinions and complex structures.'],[],'Plan your 150-word answer: introduction, two developed points, conclusion.')},
+ {id:'revision',title:'Practice papers',lesson:lesson('Paper 3 Reading (1 hour, 50 marks) and Paper 4 Writing (1 hour 15 minutes, 50 marks) at Higher tier.',['Read questions before the text.','Answer in English in Section A.','Listening and speaking are not simulated here.'],[],'The grade shown is an orientative estimate — real boundaries change every year.')}
+];
+const scale50=[[0,'U'],[18,4],[23,5],[28,6],[33,7],[38,8],[43,9]];
+export default {
+ schema:'mypocket-exam-bank/v1',country:'GB-ENG',exam:'gcse',subject:'foreign',language:'en',track:'french',
+ title:'GCSE French (AQA 8652 model, Higher tier)',status:'review-pending',
+ source:'https://www.aqa.org.uk/subjects/french/gcse/french-8652/specification/specification-at-a-glance',
+ official:[{type:'page',label:'AQA 8652 specification at a glance',url:'https://www.aqa.org.uk/subjects/french/gcse/french-8652/specification/specification-at-a-glance'},{type:'page',label:'AQA past papers and mark schemes',url:'https://www.aqa.org.uk/find-past-papers-and-mark-schemes'}],
+ notice:'Original questions modelled on AQA GCSE French 8652 (Higher tier). The reading texts are original training texts. Listening (Paper 1) and speaking (Paper 2) are not simulated. Grades are orientative estimates.',
+ simulation:{formulaSheet:false,office:0,papers:[
+  {id:'reading',label:'Paper 3 · Reading · 50 marks',minutes:60,marks:50,total:50,gradeScale:scale50,parts:[
+   {id:'GR1',label:'Section A · people and lifestyle text · 16 marks',take:8,points:2,passage:true,passages:['famille','sante'],passageItems:8,types:['single']},
+   {id:'GR2',label:'Section A · culture or travel text · 16 marks',take:8,points:2,passage:true,passages:['fete','vacances'],passageItems:8,types:['single']},
+   {id:'GV',label:'Section A · words and grammar in context · 8 marks',take:8,points:1,types:['single']},
+   {id:'GTE',label:'Section B · translation into English · 10 marks',take:1,types:['open']}]},
+  {id:'writing',label:'Paper 4 · Writing · 50 marks',minutes:75,marks:50,total:50,gradeScale:scale50,parts:[
+   {id:'GTF',label:'Question 1 · translation into French · 10 marks',take:1,types:['open']},
+   {id:'GW90',label:'Question 2 · about 90 words · 15 marks',take:1,types:['open']},
+   {id:'GW150',label:'Question 3 · about 150 words · 25 marks',take:1,types:['open']}]}
+ ]},
+ passages,chapters,items
+};
