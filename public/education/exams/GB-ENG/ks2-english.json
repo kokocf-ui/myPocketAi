@@ -1,0 +1,3417 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "ks2",
+ "subject": "english",
+ "language": "en",
+ "title": "Key Stage 2 tests — English reading; grammar, punctuation and spelling",
+ "status": "review-pending",
+ "source": "https://www.gov.uk/government/collections/national-curriculum-assessments-practice-materials",
+ "official": [
+  {
+   "type": "page",
+   "label": "STA past papers and mark schemes (gov.uk)",
+   "url": "https://www.gov.uk/government/collections/national-curriculum-assessments-practice-materials"
+  },
+  {
+   "type": "page",
+   "label": "KS2 English reading test framework (gov.uk)",
+   "url": "https://www.gov.uk/government/publications/key-stage-2-english-reading-test-framework"
+  },
+  {
+   "type": "page",
+   "label": "KS2 grammar, punctuation and spelling test framework (gov.uk)",
+   "url": "https://www.gov.uk/government/publications/key-stage-2-english-grammar-punctuation-and-spelling-test-framework"
+  }
+ ],
+ "notice": "Practice questions modelled on the KS2 English test frameworks. Reading texts: public-domain extracts quoted verbatim (Kenneth Grahame, E. Nesbit, Robert Louis Stevenson) and two original practice texts, marked as such. The spelling test is dictated in the real exam; here you choose the correct spelling. Scaled scores are estimates from orientative tables; the Standards and Testing Agency publishes the real tables each year.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "reading",
+    "label": "English reading · 50 marks · three texts",
+    "minutes": 60,
+    "marks": 50,
+    "total": 50,
+    "gradeScale": [
+     [
+      0,
+      80
+     ],
+     [
+      3,
+      82
+     ],
+     [
+      8,
+      86
+     ],
+     [
+      14,
+      91
+     ],
+     [
+      19,
+      96
+     ],
+     [
+      23,
+      100
+     ],
+     [
+      28,
+      103
+     ],
+     [
+      33,
+      106
+     ],
+     [
+      38,
+      109
+     ],
+     [
+      43,
+      113
+     ],
+     [
+      47,
+      116
+     ],
+     [
+      50,
+      120
+     ]
+    ],
+    "parts": [
+     {
+      "id": "RF",
+      "label": "Text 1 · fiction · 17 marks",
+      "take": 13,
+      "passage": true,
+      "passages": [
+       "willows",
+       "railway"
+      ],
+      "passageItems": 13
+     },
+     {
+      "id": "RP",
+      "label": "Text 2 · poetry · 15 marks",
+      "take": 11,
+      "passage": true,
+      "passages": [
+       "carriage",
+       "windy"
+      ],
+      "passageItems": 11
+     },
+     {
+      "id": "RN",
+      "label": "Text 3 · non-fiction · 18 marks",
+      "take": 13,
+      "passage": true,
+      "passages": [
+       "hedgehogs",
+       "lighthouse"
+      ],
+      "passageItems": 13
+     }
+    ]
+   },
+   {
+    "id": "gps",
+    "label": "Grammar, punctuation and spelling · Papers 1 and 2 · 70 marks",
+    "minutes": 60,
+    "marks": 70,
+    "total": 70,
+    "gradeScale": [
+     [
+      0,
+      80
+     ],
+     [
+      5,
+      82
+     ],
+     [
+      12,
+      86
+     ],
+     [
+      22,
+      91
+     ],
+     [
+      30,
+      95
+     ],
+     [
+      36,
+      100
+     ],
+     [
+      44,
+      102
+     ],
+     [
+      52,
+      105
+     ],
+     [
+      58,
+      108
+     ],
+     [
+      63,
+      111
+     ],
+     [
+      66,
+      114
+     ],
+     [
+      69,
+      117
+     ],
+     [
+      70,
+      120
+     ]
+    ],
+    "parts": [
+     {
+      "id": "GP",
+      "label": "Paper 1 · questions · 50 marks (45 minutes)",
+      "take": 50
+     },
+     {
+      "id": "SP",
+      "label": "Paper 2 · spelling · 20 marks (15 minutes)",
+      "take": 20
+     }
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "willows": {
+   "title": "Kenneth Grahame, The Wind in the Willows (1908), chapter I “The River Bank” (extract)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=The+Wind+in+the+Willows",
+   "text": "The Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms. Spring was moving in the air above and in the earth below and around him, penetrating even his dark and lowly little house with its spirit of divine discontent and longing. It was small wonder, then, that he suddenly flung down his brush on the floor, said 'Bother!' and 'O blow!' and also 'Hang spring-cleaning!' and bolted out of the house without even waiting to put on his coat. Something up above was calling him imperiously, and he made for the steep little tunnel which answered in his case to the gavelled carriage-drive owned by animals whose residences are nearer to the sun and air. So he scraped and scratched and scrabbled and scrooged and then he scrooged again and scrabbled and scratched and scraped, working busily with his little paws and muttering to himself, 'Up we go! Up we go!' till at last, pop! his snout came out into the sunlight, and he found himself rolling in the warm grass of a great meadow.\n'This is fine!' he said to himself. 'This is better than whitewashing!' The sunshine struck hot on his fur, soft breezes caressed his heated brow, and after the seclusion of the cellarage he had lived in so long the carol of happy birds fell on his dulled hearing almost like a shout. Jumping off all his four legs at once, in the joy of living and the delight of spring without its cleaning, he pursued his way across the meadow till he reached the hedge on the further side.\n'Hold up!' said an elderly rabbit at the gap. 'Sixpence for the privilege of passing by the private road!' He was bowled over in an instant by the impatient and contemptuous Mole, who trotted along the side of the hedge chaffing the other rabbits as they peeped hurriedly from their holes to see what the row was about. 'Onion-sauce! Onion-sauce!' he remarked jeeringly, and was gone before they could think of a thoroughly satisfactory reply. Then they all started grumbling at each other. 'How STUPID you are! Why didn't you tell him----' 'Well, why didn't YOU say----' 'You might have reminded him----' and so on, in the usual way; but, of course, it was then much too late, as is always the case."
+  },
+  "railway": {
+   "title": "E. Nesbit, The Railway Children (1906), chapter VI “Saviours of the Train” (extract)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=The+Railway+Children",
+   "text": "They got down the steep stairs. Bobbie was pale and shivering. Peter's face looked thinner than usual. Phyllis was red-faced and damp with anxiety.\n\"Oh, how hot I am!\" she said; \"and I thought it was going to be cold; I wish we hadn't put on our--\" she stopped short, and then ended in quite a different tone--\"our flannel petticoats.\"\nBobbie turned at the bottom of the stairs.\n\"Oh, yes,\" she cried; \"THEY'RE red! Let's take them off.\"\nThey did, and with the petticoats rolled up under their arms, ran along the railway, skirting the newly fallen mound of stones and rock and earth, and bent, crushed, twisted trees. They ran at their best pace. Peter led, but the girls were not far behind. They reached the corner that hid the mound from the straight line of railway that ran half a mile without curve or corner.\n\"Now,\" said Peter, taking hold of the largest flannel petticoat.\n\"You're not\"--Phyllis faltered--\"you're not going to TEAR them?\"\n\"Shut up,\" said Peter, with brief sternness.\n\"Oh, yes,\" said Bobbie, \"tear them into little bits if you like. Don't you see, Phil, if we can't stop the train, there'll be a real live accident, with people KILLED. Oh, horrible! Here, Peter, you'll never tear it through the band!\"\nShe took the red flannel petticoat from him and tore it off an inch from the band. Then she tore the other in the same way.\n\"There!\" said Peter, tearing in his turn. He divided each petticoat into three pieces. \"Now, we've got six flags.\" He looked at the watch again. \"And we've got seven minutes. We must have flagstaffs.\"\nThe knives given to boys are, for some odd reason, seldom of the kind of steel that keeps sharp. The young saplings had to be broken off. Two came up by the roots. The leaves were stripped from them.\n\"We must cut holes in the flags, and run the sticks through the holes,\" said Peter. And the holes were cut. The knife was sharp enough to cut flannel with. Two of the flags were set up in heaps of loose stones between the sleepers of the down line. Then Phyllis and Roberta took each a flag, and stood ready to wave it as soon as the train came in sight.\n\"I shall have the other two myself,\" said Peter, \"because it was my idea to wave something red.\"\n\"They're our petticoats, though,\" Phyllis was beginning, but Bobbie interrupted--\n\"Oh, what does it matter who waves what, if we can only save the train?\""
+  },
+  "carriage": {
+   "title": "Robert Louis Stevenson, “From a Railway Carriage”, A Child’s Garden of Verses (1885)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=A+Child%27s+Garden+of+Verses",
+   "text": "Faster than fairies, faster than witches,\nBridges and houses, hedges and ditches;\nAnd charging along like troops in a battle,\nAll through the meadows the horses and cattle:\nAll of the sights of the hill and the plain\nFly as thick as driving rain;\nAnd ever again in the wink of an eye,\nPainted stations whistle by.\n\nHere is a child who clambers and scrambles,\nAll by himself and gathering brambles;\nHere is a tramp who stands and gazes;\nAnd there is the green for stringing the daisies!\nHere is a cart run away in the road\nLumping along with man and load;\nAnd here is a mill and there is a river,\nEach a glimpse and gone forever!",
+   "poem": true
+  },
+  "windy": {
+   "title": "Robert Louis Stevenson, “Windy Nights”, A Child’s Garden of Verses (1885)",
+   "kind": "literary",
+   "source": "https://www.gutenberg.org/ebooks/search/?query=A+Child%27s+Garden+of+Verses",
+   "text": "Whenever the moon and stars are set,\nWhenever the wind is high,\nAll night long in the dark and wet,\nA man goes riding by.\nLate in the night when the fires are out,\nWhy does he gallop and gallop about?\n\nWhenever the trees are crying aloud,\nAnd ships are tossed at sea,\nBy, on the highway, low and loud,\nBy at the gallop goes he.\nBy at the gallop he goes, and then\nBy he comes back at the gallop again.",
+   "poem": true
+  },
+  "hedgehogs": {
+   "kind": "training",
+   "title": "Practice text · “Hedgehogs: The Night-Time Gardeners” (original text)",
+   "text": "Hedgehogs: The Night-Time Gardeners\nIf you have ever heard snuffling and rustling under a hedge after dark, you may have been listening to one of Britain's best-loved wild animals: the hedgehog.\nWhat is a hedgehog?\nHedgehogs are small mammals covered in thousands of sharp spines. Each spine is a hollow hair made stiff with keratin, the same material as your fingernails. When a hedgehog is frightened, it tucks in its head and legs and rolls into a tight, prickly ball. Few predators are willing to try to unroll it!\nA night-time life\nHedgehogs are nocturnal, which means they sleep during the day and come out at night to feed. In a single night, a hedgehog may travel a kilometre or more, snuffling through gardens, parks and hedgerows in search of food. Its favourite meals are beetles, caterpillars, earthworms and slugs, which is why gardeners often think of hedgehogs as helpers.\nThe long sleep\nWhen the weather turns cold and food becomes hard to find, hedgehogs build a cosy nest of leaves and grass and hibernate, usually from about November until March. During hibernation, a hedgehog's heartbeat and breathing slow right down, and it lives on the fat it stored in the autumn. A hedgehog that has not eaten enough before winter may not survive until spring.\nHow you can help\nSadly, there are far fewer hedgehogs in Britain than there used to be. Fences and walls stop them from travelling between gardens, and many are hurt by traffic. Here are three simple ways to help:\n• Make a \"hedgehog highway\": cut a hole about 13 centimetres square at the bottom of your fence so that hedgehogs can pass through.\n• Leave a wild corner in your garden, with a pile of logs or leaves where they can shelter.\n• Put out a shallow dish of fresh water. Never give hedgehogs milk or bread, which can make them ill.\nWith a little help from us, these prickly night-time gardeners can keep snuffling under our hedges for many years to come."
+  },
+  "lighthouse": {
+   "kind": "training",
+   "title": "Practice text · “Keepers of the Light” (original text)",
+   "text": "Keepers of the Light\nFor hundreds of years, sailors approaching the coast at night have watched for one thing above all: the beam of a lighthouse.\nWhy are lighthouses needed?\nThe sea near the shore can be the most dangerous place for a ship. Hidden rocks, sandbanks and cliffs have wrecked countless vessels. A lighthouse warns sailors of danger and helps them to work out exactly where they are.\nA light with a personality\nAt night, every lighthouse can be recognised by its own pattern of flashes, known as its \"character\". One might flash white twice every ten seconds; another might show a steady red light. By timing the flashes and checking them against a chart, a ship's navigator can tell which lighthouse is which – even on the darkest night.\nLife as a keeper\nIn the past, every lighthouse needed keepers. They climbed the spiral stairs many times each night to trim the wick, polish the huge glass lenses and wind the machinery that turned the light. On rock lighthouses far out at sea, keepers lived in tiny curved rooms for weeks at a time, cut off by the waves. Storms could shake the tower so hard that cups slid across the table.\nAutomatic lights\nDuring the twentieth century, electric lamps and automatic machinery gradually replaced the keepers. In 1998, the last keepers in England and Wales left North Foreland Lighthouse in Kent, and since then the lights have been watched over from a control centre on land.\nStill shining\nToday, ships have satellite navigation, so are lighthouses still necessary? Most sailors say yes. Electronic equipment can fail, but a light on a headland is simple, reliable and visible from many miles away. As one old saying puts it: \"A lighthouse doesn't save ships by talking – it just stands there and shines.\""
+  }
+ },
+ "chapters": [
+  {
+   "id": "reading",
+   "title": "Reading comprehension",
+   "lesson": {
+    "summary": "The reading paper has three texts (usually fiction, poetry and non-fiction) and 50 marks in 60 minutes. Questions test vocabulary, retrieval, summarising, inference, prediction, structure, language choices and comparison (content domains 2a–2h).",
+    "keyPoints": [
+     "Read the question first, then find the right part of the text.",
+     "\"Find and copy\" means copy exactly — do not change the words.",
+     "For 2- and 3-mark questions, make a point, give evidence (a quotation) and explain it.",
+     "Watch the marks: a 3-mark question needs a fuller answer."
+    ],
+    "formulas": [
+     "Point → Evidence → Explanation"
+    ],
+    "example": "\"How does the writer show Mole is joyful?\" → actions (\"Jumping off all his four legs at once\") + explanation."
+   }
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar and vocabulary",
+   "lesson": {
+    "summary": "Paper 1 asks about word classes, sentence types, clauses, tenses, active and passive, the subjunctive, Standard English and formality, and word building with prefixes, suffixes and roots.",
+    "keyPoints": [
+     "Word classes depend on how a word is used in the sentence.",
+     "Main clause = makes sense alone; subordinate clause = depends on the main clause.",
+     "Present perfect: has/have + past participle; past progressive: was/were + -ing.",
+     "Passive: the object becomes the subject (The window was broken by…)."
+    ],
+    "formulas": [
+     "subject + verb + object"
+    ],
+    "example": "\"If I were taller…\" is the subjunctive."
+   }
+  },
+  {
+   "id": "punctuation",
+   "title": "Punctuation",
+   "lesson": {
+    "summary": "Punctuation questions cover capital letters, end punctuation, commas, apostrophes, inverted commas, colons, semi-colons, dashes, brackets, hyphens and bullet points.",
+    "keyPoints": [
+     "Apostrophes show omission (don't) or possession (the dog's bowl, the girls' room).",
+     "Commas after fronted adverbials and around parenthesis.",
+     "A semi-colon joins two related main clauses; a colon can introduce a list.",
+     "Inverted commas go around the words actually spoken."
+    ],
+    "formulas": [],
+    "example": "\"Can we go now?\" asked Ben."
+   }
+  },
+  {
+   "id": "spelling",
+   "title": "Spelling",
+   "lesson": {
+    "summary": "Paper 2 is a dictated spelling test of 20 words in sentences (20 marks). Words come from the national curriculum spelling rules and statutory word lists for Years 3–6.",
+    "keyPoints": [
+     "Learn tricky letter strings: -cious/-tious, -cial/-tial, -ant/-ent, -able/-ible.",
+     "Double consonants: accommodate, embarrass, committee, necessary.",
+     "Say the word in syllables to spell it: tem-per-a-ture.",
+     "In the real test the word is read aloud; this app shows four spellings instead."
+    ],
+    "formulas": [],
+    "example": "accommodate: double c, double m."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "The mock papers follow the published structure: Reading (50 marks, 60 minutes, three texts), Grammar and punctuation Paper 1 (50 marks, 45 minutes) and Spelling Paper 2 (20 marks). The scaled score is an estimate only.",
+    "keyPoints": [
+     "Reading: spend about 20 minutes on each text.",
+     "Paper 1: answer every question — there is no penalty for guessing.",
+     "Spelling: check the tricky part of each word."
+    ],
+    "formulas": [],
+    "example": "Expected standard: scaled score 100."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "At the start of the extract, what was Mole doing?",
+   "choices": [
+    "spring-cleaning his home",
+    "digging a new tunnel",
+    "looking for food",
+    "painting a picture"
+   ],
+   "correct": 0,
+   "explanation": "The first sentence says Mole \"had been working very hard all the morning, spring-cleaning his little home\".",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-w02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy one word from the first paragraph which shows that Mole left his house very quickly.",
+   "answer": "bolted",
+   "explanation": "\"bolted out of the house without even waiting to put on his coat\" — \"bolted\" means ran off suddenly and fast.",
+   "passage": "willows",
+   "accept": [
+    "flung"
+   ]
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w03",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"…penetrating even his dark and lowly little house with its spirit of divine discontent and longing.\" What does this tell you about how Mole felt?",
+   "choices": [
+    "He felt restless and wanted something more than his work.",
+    "He felt proud of his clean house.",
+    "He felt frightened of the outside world.",
+    "He felt sleepy after his work."
+   ],
+   "correct": 0,
+   "explanation": "Discontent and longing are feelings of wanting something different — spring makes Mole restless.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-w04",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two things Mole used for his spring-cleaning.",
+   "choices": [
+    "brooms",
+    "a hosepipe",
+    "dusters",
+    "a mop"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explanation": "\"First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash\".",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w05",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"So he scraped and scratched and scrabbled and scrooged and then he scrooged again…\" Why has the writer repeated these words?",
+   "choices": [
+    "to show that Mole was lost",
+    "to show that Mole was tired and slow",
+    "to show how hard and busily Mole dug his way up",
+    "to show that Mole was angry with the rabbits"
+   ],
+   "correct": 2,
+   "explanation": "The list of similar sounds, repeated in reverse, imitates the busy, effortful digging.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-w06",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "What did the elderly rabbit ask Mole to pay?",
+   "answer": "sixpence",
+   "explanation": "\"Sixpence for the privilege of passing by the private road!\"",
+   "passage": "willows",
+   "accept": [
+    "six pence",
+    "6d",
+    "sixpence for the privilege of passing by the private road"
+   ]
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w07",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How did Mole deal with the elderly rabbit?",
+   "choices": [
+    "He knocked him over and trotted on.",
+    "He paid him and walked through.",
+    "He turned back home.",
+    "He asked him to come with him."
+   ],
+   "correct": 0,
+   "explanation": "\"He was bowled over in an instant by the impatient and contemptuous Mole\".",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-w08",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Look at the paragraph beginning 'Hold up!'. How do the rabbits behave after Mole has gone? Give two points, using evidence from the text.",
+   "barem": [
+    {
+     "text": "One point with evidence, e.g. they grumble/argue with each other — \"they all started grumbling at each other\"",
+     "points": 1
+    },
+    {
+     "text": "A second point with evidence, e.g. they blame each other for not stopping Mole — \"Why didn't you tell him\" / they think of a reply too late — \"it was then much too late\"",
+     "points": 1
+    }
+   ],
+   "explanation": "Award 1 mark for each point supported by evidence (up to 2 marks).",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 180,
+   "points": 1,
+   "id": "gb-ks2-e-w09",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put these events in the order they happen in the extract.",
+   "sequence": [
+    "Mole flings down his brush.",
+    "Mole digs up into the meadow.",
+    "The elderly rabbit asks for sixpence.",
+    "The rabbits start grumbling at each other."
+   ],
+   "explanation": "Brush → tunnel → meadow and hedge → rabbits.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-w10",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does the writer show that Mole is full of joy when he reaches the meadow? Explain fully, referring to the text.",
+   "barem": [
+    {
+     "text": "A point about his actions with evidence, e.g. \"Jumping off all his four legs at once\"",
+     "points": 1
+    },
+    {
+     "text": "A point about his senses or feelings with evidence, e.g. \"The sunshine struck hot on his fur\" / \"the carol of happy birds\" / \"the joy of living\"",
+     "points": 1
+    },
+    {
+     "text": "An explanation of the effect, e.g. the exclamation \"This is fine!\" shows his excitement; outside is contrasted with the dark cellar",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks: 2 marks for two points with evidence, 3 marks with explanation.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-w11",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each word from the text to its meaning.",
+   "pairs": [
+    [
+     "imperiously",
+     "in a commanding way"
+    ],
+    [
+     "jeeringly",
+     "in a mocking way"
+    ],
+    [
+     "seclusion",
+     "being hidden away from others"
+    ]
+   ],
+   "explanation": "\"Something up above was calling him imperiously\"; \"he remarked jeeringly\"; \"the seclusion of the cellarage\".",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w12",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which word best describes Mole in this extract?",
+   "choices": [
+    "patient",
+    "timid",
+    "greedy",
+    "impulsive"
+   ],
+   "correct": 3,
+   "explanation": "He suddenly throws down his brush and rushes outside without his coat — he acts on impulse.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-w13",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"How STUPID you are!\" Why is the word STUPID written in capital letters?",
+   "choices": [
+    "to show that it is said with strong emphasis",
+    "to show that it is whispered",
+    "because it is a name",
+    "because it starts a sentence"
+   ],
+   "correct": 0,
+   "explanation": "Capital letters inside a sentence show the word is stressed — the rabbits are cross.",
+   "passage": "willows"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-t01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why did the children need something red?",
+   "choices": [
+    "to decorate the railway",
+    "to warn the train about the danger ahead",
+    "to signal to their mother",
+    "to play a game"
+   ],
+   "correct": 1,
+   "explanation": "They wanted to wave something red to stop the train before it reached the fallen mound of earth and rocks.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-t02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy one word that shows how Bobbie looked at the bottom of the steep stairs.",
+   "answer": "pale",
+   "explanation": "\"Bobbie was pale and shivering.\"",
+   "passage": "railway",
+   "accept": [
+    "shivering"
+   ]
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-t03",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why did Phyllis wish they hadn't put on their flannel petticoats?",
+   "choices": [
+    "They were too short.",
+    "They were dirty.",
+    "She was very hot.",
+    "They were her best clothes."
+   ],
+   "correct": 2,
+   "explanation": "\"Oh, how hot I am!… I wish we hadn't put on our—… our flannel petticoats.\"",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-t04",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"'Shut up,' said Peter, with brief sternness.\" What does \"brief sternness\" mean here?",
+   "choices": [
+    "He spoke kindly and gently.",
+    "He spoke for a long time.",
+    "He spoke in a whisper.",
+    "He spoke shortly and firmly."
+   ],
+   "correct": 3,
+   "explanation": "Brief = short; sternness = seriousness or strictness.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-t05",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "How many flags did the children make?",
+   "answer": 6,
+   "explanation": "\"He divided each petticoat into three pieces. 'Now, we've got six flags.'\"",
+   "passage": "railway",
+   "accept": [
+    "six"
+   ]
+  },
+  {
+   "part": "RF",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-t06",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "According to Peter, how many minutes did they have before the train came?",
+   "answer": 7,
+   "explanation": "\"'And we've got seven minutes.'\"",
+   "passage": "railway",
+   "accept": [
+    "seven"
+   ]
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-t07",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two statements that are true.",
+   "choices": [
+    "The children cut the saplings with a sharp knife.",
+    "Two of the flags were set up in heaps of loose stones.",
+    "Peter divided each petticoat into three pieces.",
+    "The train arrived straight away."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explanation": "The saplings \"had to be broken off\" because boys' knives are seldom sharp; the waiting \"seemed a very long time\".",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-t08",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"You're not\"—Phyllis faltered—\"you're not going to TEAR them?\" How is Phyllis feeling?",
+   "choices": [
+    "shocked and worried",
+    "bored",
+    "angry with Bobbie",
+    "delighted"
+   ],
+   "correct": 0,
+   "explanation": "She hesitates (falters) and stresses TEAR — she is shocked at the idea of ruining the petticoats.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-t09",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does Bobbie show that she is sensible and brave? Give two points with evidence from the text.",
+   "barem": [
+    {
+     "text": "One point with evidence, e.g. she thinks of using the petticoats — \"THEY'RE red! Let's take them off.\"",
+     "points": 1
+    },
+    {
+     "text": "A second point with evidence, e.g. she tears the petticoat herself / she puts saving lives first — \"what does it matter who waves what, if we can only save the train?\"",
+     "points": 1
+    }
+   ],
+   "explanation": "Award 1 mark for each supported point, up to 2 marks.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-t10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"I shall have the other two myself,\" said Peter, \"because it was my idea to wave something red.\" What does this show about Peter?",
+   "choices": [
+    "He wants to be in charge and to get the credit.",
+    "He does not care about the train.",
+    "He is frightened of the train.",
+    "He wants to give the flags away."
+   ],
+   "correct": 0,
+   "explanation": "He claims the extra flags because the idea was his.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 180,
+   "points": 1,
+   "id": "gb-ks2-e-t11",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put these events in the order they happen.",
+   "sequence": [
+    "The children take off their petticoats.",
+    "They run along the railway to the corner.",
+    "They tear the petticoats into flags.",
+    "They set two flags in heaps of stones."
+   ],
+   "explanation": "The petticoats come off first, then the run to the corner, then the tearing, then the flags are set up.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-t12",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "The children are very anxious. How does the writer show this? Explain fully, referring to the text.",
+   "barem": [
+    {
+     "text": "A point about how they look with evidence, e.g. \"Bobbie was pale and shivering\" / \"Phyllis was red-faced and damp with anxiety\"",
+     "points": 1
+    },
+    {
+     "text": "A point about what they say or do with evidence, e.g. \"They ran at their best pace\" / \"there'll be a real live accident\"",
+     "points": 1
+    },
+    {
+     "text": "An explanation, e.g. the short sentences and time pressure (\"seven minutes\") build tension",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks: two supported points and an explanation of the effect.",
+   "passage": "railway"
+  },
+  {
+   "part": "RF",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-t13",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each word from the text to its meaning.",
+   "pairs": [
+    [
+     "faltered",
+     "spoke hesitantly"
+    ],
+    [
+     "skirting",
+     "going round the edge of"
+    ],
+    [
+     "sternness",
+     "strictness"
+    ]
+   ],
+   "explanation": "\"Phyllis faltered\"; \"skirting the newly fallen mound\"; \"with brief sternness\".",
+   "passage": "railway"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-c01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Where is the speaker of the poem?",
+   "choices": [
+    "on a moving train",
+    "on a ship",
+    "in a house",
+    "in a field"
+   ],
+   "correct": 0,
+   "explanation": "The title and the rushing sights (\"Painted stations whistle by\") show the speaker is on a train.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-c02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy one word from the first verse that names a building.",
+   "answer": "houses",
+   "explanation": "\"Bridges and houses, hedges and ditches\" / \"Painted stations whistle by\".",
+   "passage": "carriage",
+   "accept": [
+    "stations"
+   ]
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-c03",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"Faster than fairies, faster than witches\" — what does this line suggest?",
+   "choices": [
+    "The train is slow and gentle.",
+    "The speaker is reading a fairy tale.",
+    "The train is moving extremely fast, like something magical.",
+    "The speaker is scared of witches."
+   ],
+   "correct": 2,
+   "explanation": "The comparison to magical creatures and the repeated \"faster\" stress the speed.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-c04",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"All of the sights of the hill and the plain / Fly as thick as driving rain\" — what does this simile suggest?",
+   "choices": [
+    "It is raining heavily.",
+    "The sights are dull and grey.",
+    "The sights rush past quickly and in great numbers.",
+    "The train has stopped."
+   ],
+   "correct": 2,
+   "explanation": "Driving rain falls fast and thick — so do the sights seen from the window.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-c05",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two people the speaker sees.",
+   "choices": [
+    "a farmer milking a cow",
+    "a tramp who stands and gazes",
+    "a guard waving a flag",
+    "a child gathering brambles"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explanation": "\"Here is a child who clambers and scrambles… gathering brambles; / Here is a tramp who stands and gazes\".",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-c06",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"Each a glimpse and gone forever!\" What does this line mean?",
+   "choices": [
+    "The speaker forgets the journey.",
+    "Each sight is seen for a moment and then it is gone.",
+    "Everything is destroyed by the train.",
+    "The speaker will never travel again."
+   ],
+   "correct": 1,
+   "explanation": "A glimpse is a very quick look; the train moves on before the speaker can look again.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-c07",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "The rhythm of the poem is quick and regular. What might it remind the reader of?",
+   "choices": [
+    "footsteps in snow",
+    "the sound of train wheels on the track",
+    "a ticking clock in a quiet room",
+    "a slow lullaby"
+   ],
+   "correct": 1,
+   "explanation": "The galloping beat (da-da-DUM) echoes the rattle of a train.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-c08",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each word to the word it rhymes with in the poem.",
+   "pairs": [
+    [
+     "witches",
+     "ditches"
+    ],
+    [
+     "battle",
+     "cattle"
+    ],
+    [
+     "scrambles",
+     "brambles"
+    ]
+   ],
+   "explanation": "The poem is written in rhyming couplets.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-c09",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does the poet create a sense of speed? Explain fully, referring to the poem.",
+   "barem": [
+    {
+     "text": "A point about language with evidence, e.g. the comparisons \"Faster than fairies\" / \"as thick as driving rain\"",
+     "points": 1
+    },
+    {
+     "text": "A point about the list of sights with evidence, e.g. \"Bridges and houses, hedges and ditches\" — many things flash past",
+     "points": 1
+    },
+    {
+     "text": "An explanation of rhythm, rhyme or the ending, e.g. the quick couplets and \"gone forever!\" show that nothing stays",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks for supported, explained points.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-c10",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Would you like to make this train journey? Explain your opinion using evidence from the poem.",
+   "barem": [
+    {
+     "text": "A clear opinion with a reason",
+     "points": 1
+    },
+    {
+     "text": "Evidence from the poem supporting the reason, e.g. \"Painted stations whistle by\"",
+     "points": 1
+    }
+   ],
+   "explanation": "Either opinion is accepted if it is supported by the poem.",
+   "passage": "carriage"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-c11",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy two words from the second verse that tell you the cart is out of control.",
+   "answer": "run away",
+   "explanation": "\"Here is a cart run away in the road\".",
+   "passage": "carriage",
+   "accept": [
+    "runaway",
+    "run-away"
+   ]
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-n01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "When does the man in the poem go riding by?",
+   "choices": [
+    "early in the morning",
+    "on sunny afternoons",
+    "at night, when the wind is high",
+    "only at Christmas"
+   ],
+   "correct": 2,
+   "explanation": "\"Whenever the moon and stars are set, / Whenever the wind is high, / All night long in the dark and wet\".",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-n02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy one word that tells you the man's horse moves very fast.",
+   "answer": "gallop",
+   "explanation": "\"Why does he gallop and gallop about?\"",
+   "passage": "windy",
+   "accept": [
+    "galloping"
+   ]
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-n03",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"Whenever the trees are crying aloud\" — what technique is used here?",
+   "choices": [
+    "alliteration on the letter c",
+    "a simile with \"like\"",
+    "a question",
+    "personification: the trees are given a human action"
+   ],
+   "correct": 3,
+   "explanation": "Trees cannot cry; giving them a human action makes the wind sound wild and sad.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-n04",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why does the speaker ask \"Why does he gallop and gallop about?\"",
+   "choices": [
+    "The speaker is puzzled because nobody knows who the rider is.",
+    "The speaker knows the answer.",
+    "The speaker wants to ride the horse.",
+    "The speaker is angry with the rider."
+   ],
+   "correct": 0,
+   "explanation": "The question is never answered, which adds to the mystery.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-n05",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two phrases that describe the weather.",
+   "choices": [
+    "the wind is high",
+    "in the dark and wet",
+    "the snow is deep",
+    "the sun is bright"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explanation": "\"Whenever the wind is high, / All night long in the dark and wet\".",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-n06",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Which word best describes the mood of the poem?",
+   "choices": [
+    "mysterious",
+    "cheerful",
+    "silly",
+    "peaceful"
+   ],
+   "correct": 0,
+   "explanation": "An unknown rider passing at night in a storm creates a mysterious, slightly spooky mood.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-n07",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"By at the gallop he goes, and then / By he comes back at the gallop again.\" What effect do these lines create?",
+   "choices": [
+    "The rider stops and gets off his horse.",
+    "The rider passes and returns, like a sound coming and going.",
+    "The rider falls asleep.",
+    "The rider rides away for ever."
+   ],
+   "correct": 1,
+   "explanation": "The repeated \"By… by\" and \"gallop\" imitate the hoofbeats passing and returning.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 1,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-n08",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each word to the word it rhymes with in the poem.",
+   "pairs": [
+    [
+     "set",
+     "wet"
+    ],
+    [
+     "high",
+     "by"
+    ],
+    [
+     "aloud",
+     "loud"
+    ]
+   ],
+   "explanation": "Alternate lines rhyme: set/wet, high/by, aloud/loud.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-n09",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does the poet make the night seem mysterious and exciting? Explain fully, referring to the poem.",
+   "barem": [
+    {
+     "text": "A point about the setting with evidence, e.g. \"the moon and stars are set\" / \"the dark and wet\"",
+     "points": 1
+    },
+    {
+     "text": "A point about the rider with evidence, e.g. he is never named; the unanswered question \"Why does he gallop…?\"",
+     "points": 1
+    },
+    {
+     "text": "An explanation of sound or rhythm, e.g. the galloping rhythm and repetition of \"gallop\" make it exciting",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks for supported, explained points.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-n10",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Who do you think the rider might be? Explain your idea using evidence from the poem.",
+   "barem": [
+    {
+     "text": "A sensible idea (e.g. a highwayman, a ghost, a messenger, the wind itself)",
+     "points": 1
+    },
+    {
+     "text": "Evidence from the poem supporting the idea, e.g. \"By, on the highway, low and loud\"",
+     "points": 1
+    }
+   ],
+   "explanation": "Any reasonable idea is accepted if it is supported by the poem.",
+   "passage": "windy"
+  },
+  {
+   "part": "RP",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-n11",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy one word from the first verse that shows it is very late at night.",
+   "answer": "late",
+   "explanation": "\"Late in the night when the fires are out\".",
+   "passage": "windy",
+   "accept": [
+    "out"
+   ]
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-h01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What does \"nocturnal\" mean, according to the text?",
+   "choices": [
+    "eating insects",
+    "living in hedges",
+    "sleeping all winter",
+    "sleeping in the day and active at night"
+   ],
+   "correct": 3,
+   "explanation": "\"Hedgehogs are nocturnal, which means they sleep during the day and come out at night to feed.\"",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-h02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy the name of the material that makes a hedgehog's spines stiff.",
+   "answer": "keratin",
+   "explanation": "\"Each spine is a hollow hair made stiff with keratin\".",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-h03",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "What does a hedgehog do when it is frightened?",
+   "choices": [
+    "It hides underwater.",
+    "It rolls into a tight, prickly ball.",
+    "It runs up a tree.",
+    "It makes a loud noise."
+   ],
+   "correct": 1,
+   "explanation": "\"it tucks in its head and legs and rolls into a tight, prickly ball\".",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-h04",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two foods that hedgehogs like to eat.",
+   "choices": [
+    "earthworms",
+    "milk",
+    "beetles",
+    "bread"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explanation": "Their favourite meals are \"beetles, caterpillars, earthworms and slugs\"; milk and bread can make them ill.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-h05",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why do gardeners often think of hedgehogs as helpers?",
+   "choices": [
+    "because they scare away birds",
+    "because they dig the soil",
+    "because they plant seeds",
+    "because they eat garden pests such as slugs and caterpillars"
+   ],
+   "correct": 3,
+   "explanation": "They eat beetles, caterpillars and slugs, which can damage plants.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-h06",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Roughly how long does hibernation usually last? Give the two months mentioned in the text.",
+   "answer": "November to March",
+   "explanation": "\"usually from about November until March\".",
+   "passage": "hedgehogs",
+   "accept": [
+    "november until march",
+    "november-march",
+    "from november to march",
+    "november and march"
+   ]
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-h07",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why might a hedgehog that has not eaten enough before winter not survive?",
+   "choices": [
+    "It lives on stored fat during hibernation.",
+    "It forgets where it lives.",
+    "Its spines fall out.",
+    "It cannot find a nest."
+   ],
+   "correct": 0,
+   "explanation": "\"it lives on the fat it stored in the autumn\".",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 180,
+   "points": 1,
+   "id": "gb-ks2-e-h08",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put these sections of the text in the order they appear.",
+   "sequence": [
+    "What is a hedgehog?",
+    "A night-time life",
+    "The long sleep",
+    "How you can help"
+   ],
+   "explanation": "The subheadings appear in this order.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-ks2-e-h09",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Give two reasons from the text why there are fewer hedgehogs in Britain than there used to be.",
+   "barem": [
+    {
+     "text": "Fences and walls stop them travelling between gardens",
+     "points": 1
+    },
+    {
+     "text": "Many are hurt by traffic",
+     "points": 1
+    }
+   ],
+   "explanation": "Both reasons are in the section \"How you can help\".",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-h10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why is a \"hedgehog highway\" a hole about 13 centimetres square?",
+   "choices": [
+    "to store food for winter",
+    "to let cats into the garden",
+    "to let water drain away",
+    "big enough for a hedgehog to pass through between gardens"
+   ],
+   "correct": 3,
+   "explanation": "It lets hedgehogs travel between gardens despite fences.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-h11",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does the writer try to persuade readers to help hedgehogs? Explain fully, referring to the text.",
+   "barem": [
+    {
+     "text": "A point about the bulleted instructions with evidence, e.g. \"three simple ways to help\" makes helping seem easy",
+     "points": 1
+    },
+    {
+     "text": "A point about emotive language with evidence, e.g. \"Sadly, there are far fewer hedgehogs\" / \"Britain's best-loved wild animals\"",
+     "points": 1
+    },
+    {
+     "text": "An explanation of the ending, e.g. \"these prickly night-time gardeners can keep snuffling… for many years to come\" leaves the reader hopeful",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks for supported, explained points.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-h12",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each section to its main idea.",
+   "pairs": [
+    [
+     "A night-time life",
+     "how hedgehogs find food"
+    ],
+    [
+     "The long sleep",
+     "hibernation"
+    ],
+    [
+     "How you can help",
+     "what readers can do"
+    ]
+   ],
+   "explanation": "Subheadings summarise each section.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-h13",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "The writer calls hedgehogs \"night-time gardeners\". Explain why this is a good title, using two pieces of information from the text.",
+   "barem": [
+    {
+     "text": "They are active at night — \"nocturnal\" / \"come out at night to feed\"",
+     "points": 1
+    },
+    {
+     "text": "They help gardens — they eat slugs/caterpillars/beetles; \"gardeners often think of hedgehogs as helpers\"",
+     "points": 1
+    }
+   ],
+   "explanation": "1 mark for each idea supported by the text.",
+   "passage": "hedgehogs"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-l01",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "According to the text, what is the main job of a lighthouse?",
+   "choices": [
+    "to warn sailors of danger and help them find their position",
+    "to light up the beach for visitors",
+    "to send radio messages",
+    "to guide aeroplanes"
+   ],
+   "correct": 0,
+   "explanation": "\"A lighthouse warns sailors of danger and helps them to work out exactly where they are.\"",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-l02",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "Find and copy the word used for a lighthouse's own pattern of flashes.",
+   "answer": "character",
+   "explanation": "\"its own pattern of flashes, known as its 'character'\".",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-l03",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two dangers near the shore that are named in the text.",
+   "choices": [
+    "icebergs",
+    "whirlpools",
+    "sandbanks",
+    "hidden rocks"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explanation": "\"Hidden rocks, sandbanks and cliffs have wrecked countless vessels.\"",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-l04",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "How can a navigator tell which lighthouse is which?",
+   "choices": [
+    "by timing the flashes and checking them against a chart",
+    "by calling the keeper",
+    "by measuring the height of the light",
+    "by the colour of the tower"
+   ],
+   "correct": 0,
+   "explanation": "\"By timing the flashes and checking them against a chart…\"",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-l05",
+   "type": "multi",
+   "chapter": "reading",
+   "prompt": "Tick two jobs that keepers did each night.",
+   "choices": [
+    "repair ships",
+    "steer boats into harbour",
+    "wind the machinery that turned the light",
+    "polish the glass lenses"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explanation": "\"to trim the wick, polish the huge glass lenses and wind the machinery\".",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-l06",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "\"Storms could shake the tower so hard that cups slid across the table.\" Why has the writer included this detail?",
+   "choices": [
+    "to show that keepers were clumsy",
+    "to help the reader imagine how dangerous life on a rock lighthouse was",
+    "to explain how to wash up",
+    "to describe the furniture"
+   ],
+   "correct": 1,
+   "explanation": "A vivid detail makes the power of the storms real for the reader.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-l07",
+   "type": "numeric",
+   "chapter": "reading",
+   "prompt": "In which year did the last keepers in England and Wales leave their lighthouse?",
+   "answer": 1998,
+   "explanation": "\"In 1998, the last keepers in England and Wales left North Foreland Lighthouse in Kent\".",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 180,
+   "points": 1,
+   "id": "gb-ks2-e-l08",
+   "type": "order",
+   "chapter": "reading",
+   "prompt": "Put these events in the order they are described in the text.",
+   "sequence": [
+    "Keepers climbed the stairs to trim the wick.",
+    "Electric lamps and automatic machinery replaced keepers.",
+    "The last keepers left North Foreland.",
+    "Lights were watched from a control centre on land."
+   ],
+   "explanation": "The text moves from the past to the present.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-ks2-e-l09",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Give two reasons from the text why most sailors think lighthouses are still necessary.",
+   "barem": [
+    {
+     "text": "Electronic equipment can fail",
+     "points": 1
+    },
+    {
+     "text": "A light is simple, reliable and visible from many miles away",
+     "points": 1
+    }
+   ],
+   "explanation": "Both reasons are in the section \"Still shining\".",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-l10",
+   "type": "single",
+   "chapter": "reading",
+   "prompt": "Why does the writer ask a question in the last section (\"so are lighthouses still necessary?\")?",
+   "choices": [
+    "to change the subject",
+    "to end the text",
+    "to make the reader think before giving the answer",
+    "because the writer does not know"
+   ],
+   "correct": 2,
+   "explanation": "A rhetorical question engages the reader before the writer gives an answer.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-ks2-e-l11",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "How does the writer show that being a lighthouse keeper was a hard life? Explain fully, referring to the text.",
+   "barem": [
+    {
+     "text": "A point about the work with evidence, e.g. \"climbed the spiral stairs many times each night\"",
+     "points": 1
+    },
+    {
+     "text": "A point about isolation with evidence, e.g. \"lived in tiny curved rooms for weeks at a time, cut off by the waves\"",
+     "points": 1
+    },
+    {
+     "text": "An explanation, e.g. the storm detail (\"cups slid across the table\") shows danger as well as discomfort",
+     "points": 1
+    }
+   ],
+   "explanation": "Up to 3 marks for supported, explained points.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 180,
+   "points": 2,
+   "id": "gb-ks2-e-l12",
+   "type": "match",
+   "chapter": "reading",
+   "prompt": "Match each section heading to its main idea.",
+   "pairs": [
+    [
+     "A light with a personality",
+     "each lighthouse has its own flash pattern"
+    ],
+    [
+     "Life as a keeper",
+     "the work and life of keepers"
+    ],
+    [
+     "Automatic lights",
+     "machines replacing keepers"
+    ]
+   ],
+   "explanation": "Each subheading sums up its section.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "RN",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-ks2-e-l13",
+   "type": "open",
+   "chapter": "reading",
+   "prompt": "Explain what the saying at the end means: \"A lighthouse doesn't save ships by talking – it just stands there and shines.\" Use the text to support your answer.",
+   "barem": [
+    {
+     "text": "It helps quietly and reliably, simply by being there",
+     "points": 1
+    },
+    {
+     "text": "Link to the text, e.g. \"simple, reliable and visible from many miles away\"",
+     "points": 1
+    }
+   ],
+   "explanation": "1 mark for the meaning, 1 for a supporting reference.",
+   "passage": "lighthouse"
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g01",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word in this sentence is an adverb?\nThe fox crept silently through the garden.",
+   "choices": [
+    "fox",
+    "silently",
+    "crept",
+    "through"
+   ],
+   "correct": 1,
+   "explanation": "\"Silently\" tells us how the fox crept — it modifies the verb."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g02",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is a command?",
+   "choices": [
+    "Is the door closed?",
+    "What a heavy door that is!",
+    "Close the door quietly.",
+    "The door is closed."
+   ],
+   "correct": 2,
+   "explanation": "A command tells someone to do something and usually starts with an imperative verb."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g03",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is written in the present perfect?",
+   "choices": [
+    "She finished her homework.",
+    "She will finish her homework.",
+    "She is finishing her homework.",
+    "She has finished her homework."
+   ],
+   "correct": 3,
+   "explanation": "Present perfect = has/have + past participle."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g04",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is in the passive voice?",
+   "choices": [
+    "The ball is breaking the window.",
+    "The ball will break the window.",
+    "The ball broke the window.",
+    "The window was broken by the ball."
+   ],
+   "correct": 3,
+   "explanation": "In the passive, the object of the action becomes the subject: \"The window was broken (by…)\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g05",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is a preposition in this sentence?\nWe waited under the bridge until the rain stopped.",
+   "choices": [
+    "until",
+    "stopped",
+    "waited",
+    "under"
+   ],
+   "correct": 3,
+   "explanation": "\"Under\" shows the position of the noun phrase \"the bridge\". (\"Until\" here introduces a clause, so it is a conjunction.)"
+  },
+  {
+   "part": "GP",
+   "difficulty": 3,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g06",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence uses the subjunctive form?",
+   "choices": [
+    "If I were taller, I could reach the shelf.",
+    "If I am taller, I can reach the shelf.",
+    "If I was taller, I could reach the shelf.",
+    "When I was taller, I reached the shelf."
+   ],
+   "correct": 0,
+   "explanation": "\"If I were…\" is the subjunctive, used for hypothetical situations in formal writing."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g07",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is a determiner in this sentence?\nThose children are painting a mural.",
+   "choices": [
+    "painting",
+    "mural",
+    "Those",
+    "children"
+   ],
+   "correct": 2,
+   "explanation": "\"Those\" comes before the noun and specifies which children."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g08",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence contains a relative clause?",
+   "choices": [
+    "The girl won the race easily.",
+    "Because she trained, the girl won.",
+    "The girl ran quickly and won.",
+    "The girl who won the race is my cousin."
+   ],
+   "correct": 3,
+   "explanation": "\"who won the race\" is a relative clause, introduced by the relative pronoun \"who\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g09",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is written in Standard English?",
+   "choices": [
+    "We were going to the park.",
+    "We is going to the park.",
+    "Us were going to the park.",
+    "We was going to the park."
+   ],
+   "correct": 0,
+   "explanation": "\"We were\" is the Standard English past form of \"be\" with \"we\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g10",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is a subordinating conjunction?\nAlthough it was late, we kept playing.",
+   "choices": [
+    "Although",
+    "late",
+    "playing",
+    "kept"
+   ],
+   "correct": 0,
+   "explanation": "\"Although\" introduces the subordinate clause \"Although it was late\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g11",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which modal verb shows the greatest certainty?",
+   "choices": [
+    "will",
+    "may",
+    "could",
+    "might"
+   ],
+   "correct": 0,
+   "explanation": "\"Will\" expresses certainty; might, could and may express possibility."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g12",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which pair of words are antonyms?",
+   "choices": [
+    "quick – fast",
+    "generous – mean",
+    "big – large",
+    "begin – start"
+   ],
+   "correct": 1,
+   "explanation": "Antonyms have opposite meanings."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g13",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is in the past progressive?",
+   "choices": [
+    "The dog barked all night.",
+    "The dog has barked all night.",
+    "The dog was barking all night.",
+    "The dog barks all night."
+   ],
+   "correct": 2,
+   "explanation": "Past progressive = was/were + -ing verb."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g14",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "What is the main clause in this sentence?\nWhen the bell rang, the pupils lined up.",
+   "choices": [
+    "When the bell",
+    "When the bell rang",
+    "the pupils lined up",
+    "rang, the pupils"
+   ],
+   "correct": 2,
+   "explanation": "The main clause makes sense on its own: \"the pupils lined up\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g15",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which prefix makes the word \"possible\" mean \"not possible\"?",
+   "choices": [
+    "im-",
+    "dis-",
+    "un-",
+    "mis-"
+   ],
+   "correct": 0,
+   "explanation": "Before p, the prefix in- becomes im-: impossible."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g16",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which suffix turns the verb \"enjoy\" into a noun?",
+   "choices": [
+    "-ful",
+    "-ous",
+    "-ment",
+    "-ly"
+   ],
+   "correct": 2,
+   "explanation": "enjoy + ment = enjoyment (a noun)."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g17",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is a question?",
+   "choices": [
+    "What a lovely coat",
+    "My coat is on the hook",
+    "Have you seen my coat",
+    "Look at my coat"
+   ],
+   "correct": 2,
+   "explanation": "\"Have you seen my coat\" is a question, so it needs a question mark."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g18",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is a pronoun in this sentence?\nMaya lent the bike to Tom because he had a puncture.",
+   "choices": [
+    "bike",
+    "he",
+    "because",
+    "puncture"
+   ],
+   "correct": 1,
+   "explanation": "\"He\" replaces the noun \"Tom\", so the name is not repeated."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g19",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is an adjective in this sentence?\nThe ancient castle stood on the hill.",
+   "choices": [
+    "ancient",
+    "hill",
+    "castle",
+    "stood"
+   ],
+   "correct": 0,
+   "explanation": "\"Ancient\" describes the noun \"castle\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g20",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence uses a fronted adverbial?",
+   "choices": [
+    "We set off.",
+    "We set off, and it was early.",
+    "Early the next morning, we set off.",
+    "We set off early the next morning."
+   ],
+   "correct": 2,
+   "explanation": "A fronted adverbial comes before the main clause and is followed by a comma."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g21",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word means the same as \"reluctant\"?",
+   "choices": [
+    "tired",
+    "unwilling",
+    "eager",
+    "careful"
+   ],
+   "correct": 1,
+   "explanation": "Reluctant = unwilling."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g22",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is in the future tense?",
+   "choices": [
+    "We are going to visit Granny tomorrow.",
+    "We visited Granny yesterday.",
+    "We have visited Granny.",
+    "We were visiting Granny."
+   ],
+   "correct": 0,
+   "explanation": "\"are going to\" + verb refers to the future."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g23",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word class is \"quickly\" in \"She answered quickly\"?",
+   "choices": [
+    "adverb",
+    "verb",
+    "noun",
+    "adjective"
+   ],
+   "correct": 0,
+   "explanation": "It describes how she answered."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g24",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence contains an expanded noun phrase?",
+   "choices": [
+    "She sang loudly.",
+    "The tall girl with red hair sang.",
+    "The girl sang.",
+    "Singing is fun."
+   ],
+   "correct": 1,
+   "explanation": "\"The tall girl with red hair\" expands the noun \"girl\" with an adjective and a prepositional phrase."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-g25",
+   "type": "numeric",
+   "chapter": "grammar",
+   "prompt": "Rewrite the verb in brackets in the simple past tense.\nYesterday we (catch) the early bus.",
+   "answer": "caught",
+   "explanation": "The past tense of the irregular verb \"catch\" is \"caught\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-ks2-e-g26",
+   "type": "numeric",
+   "chapter": "grammar",
+   "prompt": "Write the word that completes the sentence in Standard English.\nI did my homework and then I ___ to bed. (go)",
+   "answer": "went",
+   "explanation": "The past tense of \"go\" is \"went\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g27",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word in the sentence is a co-ordinating conjunction?\nI wanted to go out, but it was raining.",
+   "choices": [
+    "wanted",
+    "but",
+    "out",
+    "raining"
+   ],
+   "correct": 1,
+   "explanation": "\"But\" joins two main clauses of equal status."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g28",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word has the same root as \"sign\"?",
+   "choices": [
+    "signature",
+    "sight",
+    "sing",
+    "single"
+   ],
+   "correct": 0,
+   "explanation": "signature, signal and design share the root \"sign\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g29",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence uses \"their\" correctly?",
+   "choices": [
+    "The children packed their bags.",
+    "Put it over their, please.",
+    "Their is a cat on the wall.",
+    "They're bags are packed."
+   ],
+   "correct": 0,
+   "explanation": "\"Their\" is the possessive determiner."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g30",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which is the subject of this sentence?\nAfter lunch, the hungry puppy chewed a slipper.",
+   "choices": [
+    "chewed",
+    "a slipper",
+    "After lunch",
+    "the hungry puppy"
+   ],
+   "correct": 3,
+   "explanation": "The subject does the action: \"the hungry puppy\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g31",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is in the active voice?",
+   "choices": [
+    "The meal is being cooked.",
+    "The chef cooked the meal.",
+    "The meal had been cooked.",
+    "The meal was cooked by the chef."
+   ],
+   "correct": 1,
+   "explanation": "In the active voice the subject (the chef) performs the action."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g32",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is the most formal?",
+   "choices": [
+    "Pupils are requested to arrive punctually.",
+    "Kids, get here on time!",
+    "Don't be late, guys.",
+    "Make sure you're not late, OK?"
+   ],
+   "correct": 0,
+   "explanation": "Formal language avoids contractions and slang and uses the passive \"are requested\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p01",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence is punctuated correctly?",
+   "choices": [
+    "Can we go now? \"asked Ben.\"",
+    "\"Can we go now?\" asked Ben?",
+    "\"Can we go now?\" asked Ben.",
+    "\"Can we go now\" asked Ben?"
+   ],
+   "correct": 2,
+   "explanation": "The question mark goes inside the inverted commas; the sentence ends with a full stop."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p02",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses an apostrophe correctly to show possession?",
+   "choices": [
+    "The dog's were barking.",
+    "The dogs bowl's was empty.",
+    "The dogs' bowl's was empty.",
+    "The dog's bowl was empty."
+   ],
+   "correct": 3,
+   "explanation": "One dog owns the bowl: dog's."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p03",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence shows the plural possessive correctly?",
+   "choices": [
+    "The girls' changing room was locked.",
+    "The girl's changing rooms' was locked.",
+    "The girl's' changing room was locked.",
+    "The girls changing room's was locked."
+   ],
+   "correct": 0,
+   "explanation": "For a plural noun ending in -s, the apostrophe goes after the s: girls'."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p04",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses a colon correctly?",
+   "choices": [
+    "You will need three things a pencil: a ruler and a rubber.",
+    "You will: need three things.",
+    "You will need: three things a pencil, a ruler and a rubber.",
+    "You will need three things: a pencil, a ruler and a rubber."
+   ],
+   "correct": 3,
+   "explanation": "A colon can introduce a list after a main clause."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p05",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses a semi-colon correctly?",
+   "choices": [
+    "It was raining heavily; the match was cancelled.",
+    "It was raining heavily the; match was cancelled.",
+    "It was; raining heavily the match was cancelled.",
+    "It was raining; heavily the match was cancelled."
+   ],
+   "correct": 0,
+   "explanation": "A semi-colon joins two closely related main clauses."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p06",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Where should the comma go?\nAs soon as the film ended we went home.",
+   "choices": [
+    "after \"film\"",
+    "after \"ended\"",
+    "after \"went\"",
+    "after \"soon\""
+   ],
+   "correct": 1,
+   "explanation": "The comma marks the end of the fronted subordinate clause \"As soon as the film ended\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p07",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses brackets correctly?",
+   "choices": [
+    "Mount Everest (the highest mountain in the world) is in the Himalayas.",
+    "Mount Everest the highest mountain in the world is (in the Himalayas.)",
+    "Mount Everest the highest (mountain in the world) is in the Himalayas.",
+    "(Mount Everest) the highest mountain in the world is in the Himalayas."
+   ],
+   "correct": 0,
+   "explanation": "Brackets enclose extra information (parenthesis); the sentence still makes sense without it."
+  },
+  {
+   "part": "GP",
+   "difficulty": 3,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p08",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence needs a hyphen to make its meaning clear?",
+   "choices": [
+    "The man was eating.",
+    "I saw a man eating a sandwich.",
+    "I saw a shark.",
+    "I saw a man eating shark."
+   ],
+   "correct": 3,
+   "explanation": "\"man-eating shark\" — without the hyphen it could mean a man eating a shark."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p09",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which is the correct contraction of \"they are\"?",
+   "choices": [
+    "theyr'e",
+    "their",
+    "they're",
+    "there"
+   ],
+   "correct": 2,
+   "explanation": "The apostrophe replaces the missing letter \"a\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p10",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses dashes correctly?",
+   "choices": [
+    "My aunt – who lives in Wales – is visiting us.",
+    "My – aunt who lives in Wales is visiting – us.",
+    "My aunt who – lives in Wales is – visiting us.",
+    "My aunt who lives – in Wales is visiting us –."
+   ],
+   "correct": 0,
+   "explanation": "A pair of dashes can mark parenthesis, like brackets or commas."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p11",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses commas correctly in a list?",
+   "choices": [
+    "We bought apples pears plums, and, grapes.",
+    "We bought, apples pears plums, and grapes.",
+    "We bought apples, pears, plums and grapes.",
+    "We, bought apples pears, plums and grapes."
+   ],
+   "correct": 2,
+   "explanation": "Commas separate items in a list; no comma is needed before \"and\" in this style."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p12",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence should end with an exclamation mark?",
+   "choices": [
+    "What an amazing goal that was",
+    "Pass me the ball",
+    "Where is the ball",
+    "The ball is red"
+   ],
+   "correct": 0,
+   "explanation": "An exclamation starting with \"What\" or \"How\" ends with an exclamation mark."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p13",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Why is a comma used in this sentence?\nLet's eat, Grandma!",
+   "choices": [
+    "to separate the person being spoken to",
+    "to join two main clauses",
+    "to mark a relative clause",
+    "to show a list"
+   ],
+   "correct": 0,
+   "explanation": "Without the comma, the sentence suggests eating Grandma — the comma marks direct address."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p14",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses inverted commas correctly?",
+   "choices": [
+    "\"I'm ready\" said Ali \"so let's go.\"",
+    "\"I'm ready,\" said Ali, \"so let's go.\"",
+    "I'm ready, \"said Ali,\" so let's go.",
+    "\"I'm ready, said Ali, so let's go.\""
+   ],
+   "correct": 1,
+   "explanation": "Each part of the spoken words is inside inverted commas, with commas separating the reporting clause."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p15",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses a bullet-point list correctly after a colon?",
+   "choices": [
+    "• Bring a coat: a packed lunch: a drink",
+    "Bring a coat • a packed lunch, • a drink:",
+    "Bring: • a coat • a packed lunch • a drink",
+    "Bring • a coat: • a packed lunch • a drink"
+   ],
+   "correct": 2,
+   "explanation": "A colon introduces the list, and each item has its own bullet point."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p16",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which word should have a capital letter?\non monday we went to the zoo.",
+   "choices": [
+    "to",
+    "went",
+    "zoo",
+    "monday"
+   ],
+   "correct": 3,
+   "explanation": "Days of the week are proper nouns (as is the first word of the sentence, \"on\")."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p17",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses commas to mark parenthesis correctly?",
+   "choices": [
+    "My brother who, is fourteen plays the drums.",
+    "My, brother who is fourteen, plays the drums.",
+    "My brother who is fourteen plays, the drums.",
+    "My brother, who is fourteen, plays the drums."
+   ],
+   "correct": 3,
+   "explanation": "The commas enclose the extra information \"who is fourteen\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p18",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which is the correct way to write the contraction of \"will not\"?",
+   "choices": [
+    "wont'",
+    "wo'nt",
+    "willn't",
+    "won't"
+   ],
+   "correct": 3,
+   "explanation": "\"will not\" contracts irregularly to \"won't\"."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g33",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence contains a subordinate clause?",
+   "choices": [
+    "We stayed inside and played cards.",
+    "We stayed inside because it was snowing.",
+    "Stay inside!",
+    "We stayed inside."
+   ],
+   "correct": 1,
+   "explanation": "\"because it was snowing\" depends on the main clause and cannot stand alone."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g34",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word is a noun in this sentence?\nHer kindness surprised everyone.",
+   "choices": [
+    "everyone",
+    "kindness",
+    "surprised",
+    "Her"
+   ],
+   "correct": 1,
+   "explanation": "\"Kindness\" is an abstract noun formed from the adjective \"kind\" with the suffix -ness."
+  },
+  {
+   "part": "GP",
+   "difficulty": 3,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g35",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence uses the correct form of the verb?",
+   "choices": [
+    "Neither of the boys was late.",
+    "Neither of the boys is been late.",
+    "Neither of the boys be late.",
+    "Neither of the boys were late."
+   ],
+   "correct": 0,
+   "explanation": "In formal Standard English, \"neither\" takes a singular verb: was."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g36",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which word can be used as both a noun and a verb?",
+   "choices": [
+    "happy",
+    "under",
+    "fish",
+    "quickly"
+   ],
+   "correct": 2,
+   "explanation": "\"I caught a fish\" (noun) / \"We fish in the river\" (verb)."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g37",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence is an exclamation?",
+   "choices": [
+    "Be brave.",
+    "You were brave.",
+    "Were you brave?",
+    "How brave you were!"
+   ],
+   "correct": 3,
+   "explanation": "In the national curriculum, an exclamation starts with \"What\" or \"How\" and contains a verb."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g38",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which pair of words are synonyms?",
+   "choices": [
+    "tiny – heavy",
+    "huge – weak",
+    "enormous – tiny",
+    "enormous – huge"
+   ],
+   "correct": 3,
+   "explanation": "Synonyms have the same or nearly the same meaning."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-g39",
+   "type": "single",
+   "chapter": "grammar",
+   "prompt": "Which sentence uses a modal verb to show possibility?",
+   "choices": [
+    "It rains every day.",
+    "It might rain later.",
+    "It is raining.",
+    "It rained later."
+   ],
+   "correct": 1,
+   "explanation": "\"Might\" is a modal verb expressing possibility."
+  },
+  {
+   "part": "GP",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p19",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses an apostrophe for omission correctly?",
+   "choices": [
+    "I couldn't find my keys.",
+    "I couldnt' find my keys.",
+    "I could'nt find my keys.",
+    "I coul'dnt find my keys."
+   ],
+   "correct": 0,
+   "explanation": "The apostrophe replaces the missing \"o\" of \"not\": couldn't."
+  },
+  {
+   "part": "GP",
+   "difficulty": 3,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p20",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence uses a colon correctly between two main clauses?",
+   "choices": [
+    "The result was: clear we had won.",
+    "The result: was clear we had won.",
+    "The result was clear: we had won.",
+    "The: result was clear we had won."
+   ],
+   "correct": 2,
+   "explanation": "A colon can introduce a clause that explains the one before it."
+  },
+  {
+   "part": "GP",
+   "difficulty": 3,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p21",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which sentence has the correct punctuation at the end?",
+   "choices": [
+    "I wonder what time it is,",
+    "I wonder what time it is.",
+    "I wonder what time it is!?",
+    "I wonder what time it is?"
+   ],
+   "correct": 1,
+   "explanation": "It is a statement about wondering, not a direct question, so it ends with a full stop."
+  },
+  {
+   "part": "GP",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-ks2-e-p22",
+   "type": "single",
+   "chapter": "punctuation",
+   "prompt": "Which hyphenated word is written correctly in this sentence?\nWe watched a ___ film last night.",
+   "choices": [
+    "wellmade-",
+    "-wellmade",
+    "well-made",
+    "well made-"
+   ],
+   "correct": 2,
+   "explanation": "A compound adjective before a noun is often hyphenated: a well-made film."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s01",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe hotel can ___ forty guests.",
+   "choices": [
+    "acommodate",
+    "accommodate",
+    "accomodate",
+    "accommodat"
+   ],
+   "correct": 1,
+   "explanation": "\"accommodate\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s02",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nShe worked hard to ___ her goals.",
+   "choices": [
+    "acheive",
+    "achieve",
+    "achive",
+    "acheeve"
+   ],
+   "correct": 1,
+   "explanation": "\"achieve\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s03",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe ___ ruins were thousands of years old.",
+   "choices": [
+    "ancient",
+    "ancent",
+    "anceint",
+    "anshent"
+   ],
+   "correct": 0,
+   "explanation": "\"ancient\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s04",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThere was an ___ silence after the joke.",
+   "choices": [
+    "awkard",
+    "akward",
+    "awkwerd",
+    "awkward"
+   ],
+   "correct": 3,
+   "explanation": "\"awkward\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s05",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe football club formed a new ___.",
+   "choices": [
+    "committee",
+    "commitee",
+    "comittee",
+    "committe"
+   ],
+   "correct": 0,
+   "explanation": "\"committee\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s06",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nMy ___ is to become a vet.",
+   "choices": [
+    "embition",
+    "ambitian",
+    "ambition",
+    "ambishun"
+   ],
+   "correct": 2,
+   "explanation": "\"ambition\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s07",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nI am ___ that I locked the door.",
+   "choices": [
+    "definite",
+    "definate",
+    "definit",
+    "defenite"
+   ],
+   "correct": 0,
+   "explanation": "\"definite\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s08",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe flood was a ___ event for the village.",
+   "choices": [
+    "disastreous",
+    "disastrous",
+    "disastrus",
+    "disasterous"
+   ],
+   "correct": 1,
+   "explanation": "\"disastrous\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s09",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nPlease don't ___ me in front of my friends!",
+   "choices": [
+    "embarrass",
+    "embarras",
+    "embarass",
+    "embaress"
+   ],
+   "correct": 0,
+   "explanation": "\"embarrass\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s10",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nWe must protect the ___ for future generations.",
+   "choices": [
+    "environment",
+    "enviroment",
+    "environmant",
+    "envirnment"
+   ],
+   "correct": 0,
+   "explanation": "\"environment\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s11",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nIt is rude to ___ when someone is speaking.",
+   "choices": [
+    "interrupt",
+    "interrupte",
+    "interupt",
+    "intterupt"
+   ],
+   "correct": 0,
+   "explanation": "\"interrupt\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s12",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe flash of ___ lit up the sky.",
+   "choices": [
+    "lightnin",
+    "lightening",
+    "lightning",
+    "litening"
+   ],
+   "correct": 2,
+   "explanation": "\"lightning\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s13",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe ___ puppy chewed my slipper.",
+   "choices": [
+    "mischevous",
+    "mischivous",
+    "mischievious",
+    "mischievous"
+   ],
+   "correct": 3,
+   "explanation": "\"mischievous\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s14",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nIs it ___ to bring a packed lunch?",
+   "choices": [
+    "necessary",
+    "neccessary",
+    "necessery",
+    "necesary"
+   ],
+   "correct": 0,
+   "explanation": "\"necessary\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s15",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nOur ___ has a very noisy dog.",
+   "choices": [
+    "neighbur",
+    "neighbour",
+    "naybour",
+    "nieghbour"
+   ],
+   "correct": 1,
+   "explanation": "\"neighbour\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s16",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe wasp was a real ___ at the picnic.",
+   "choices": [
+    "nuisence",
+    "nuisance",
+    "newsance",
+    "nusance"
+   ],
+   "correct": 1,
+   "explanation": "\"nuisance\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s17",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThis is a great ___ to learn something new.",
+   "choices": [
+    "opportunity",
+    "oportunity",
+    "oppertunity",
+    "opportunaty"
+   ],
+   "correct": 0,
+   "explanation": "\"opportunity\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s18",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nCan you ___ your mum to let you come?",
+   "choices": [
+    "persaude",
+    "persuade",
+    "perswade",
+    "pursuade"
+   ],
+   "correct": 1,
+   "explanation": "\"persuade\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s19",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nWe joined the long ___ for tickets.",
+   "choices": [
+    "queu",
+    "cue",
+    "queue",
+    "que"
+   ],
+   "correct": 2,
+   "explanation": "\"queue\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s20",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nI didn't ___ him with his new haircut.",
+   "choices": [
+    "recogneise",
+    "reconise",
+    "recognise",
+    "recognice"
+   ],
+   "correct": 2,
+   "explanation": "\"recognise\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s21",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe poem has a strong ___ when you read it aloud.",
+   "choices": [
+    "rhythem",
+    "rhythm",
+    "rythm",
+    "rhytm"
+   ],
+   "correct": 1,
+   "explanation": "\"rhythm\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s22",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe waiter showed us to our table in the ___.",
+   "choices": [
+    "resturant",
+    "restaraunt",
+    "restarant",
+    "restaurant"
+   ],
+   "correct": 3,
+   "explanation": "\"restaurant\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s24",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nIs there ___ food for everyone?",
+   "choices": [
+    "sufficent",
+    "sufficiant",
+    "suficient",
+    "sufficient"
+   ],
+   "correct": 3,
+   "explanation": "\"sufficient\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s25",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe ___ outside was below zero.",
+   "choices": [
+    "temperature",
+    "temperture",
+    "temprature",
+    "tempreture"
+   ],
+   "correct": 0,
+   "explanation": "\"temperature\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s26",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nWe grew a ___ in the school garden.",
+   "choices": [
+    "vejetable",
+    "vegetable",
+    "vegetible",
+    "vegtable"
+   ],
+   "correct": 1,
+   "explanation": "\"vegetable\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s27",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nThe ___ sailed across the bay.",
+   "choices": [
+    "yacht",
+    "yaht",
+    "yatch",
+    "yot"
+   ],
+   "correct": 0,
+   "explanation": "\"yacht\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s28",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nIt was the ___ day of Christmas.",
+   "choices": [
+    "twelvth",
+    "twelfth",
+    "twelfeth",
+    "twelth"
+   ],
+   "correct": 1,
+   "explanation": "\"twelfth\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s29",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nShe signed her ___ at the bottom of the letter.",
+   "choices": [
+    "signature",
+    "sigature",
+    "signeture",
+    "signiture"
+   ],
+   "correct": 0,
+   "explanation": "\"signature\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  },
+  {
+   "part": "SP",
+   "difficulty": 2,
+   "time": 40,
+   "points": 1,
+   "id": "gb-ks2-e-s30",
+   "type": "single",
+   "chapter": "spelling",
+   "prompt": "Choose the correct spelling to complete the sentence.\nMy ___ ached after carrying the heavy bag.",
+   "choices": [
+    "shoulda",
+    "shouldder",
+    "shoulder",
+    "sholder"
+   ],
+   "correct": 2,
+   "explanation": "\"shoulder\" is on the Years 5–6 statutory spelling list (or follows its patterns). Learn the tricky part of the word."
+  }
+ ],
+ "version": "365ce5d56d14fd607a339acd7699c655b265dbdda4c10e1588fe86d29a6995dc"
+}

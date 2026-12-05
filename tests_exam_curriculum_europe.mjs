@@ -195,6 +195,6 @@ assert.match(EXAM_UI_SCRIPT,/eduTranslateMaterial\(originals,'examQuiz:'\+subjec
 assert.match(EXAM_UI_SCRIPT,/choices:q\.choices\?q\.choices\.map\(\(c,j\)=>localized\['c'\+i\+'_'\+j\]\|\|c\)/,'Exam grading explanation uses translated choice labels');
 assert.match(EXAM_UI_SCRIPT,/if\(item\.type==='single'\)\{const ok=Number\(answer\)===item\.correct/,'Exam scoring still uses original answer indices');
 assert.match(EXAM_UI_SCRIPT,/items=await examHubLocalize\(ctx,rawItems\);if\(!dialog\.isConnected\)return;/,'Exam items are shown only after translation loads');
-assert.match(EXAM_UI_SCRIPT,/if\(aiOnly\|\|state\.language==='ro'/,'AI-generated questions are not incorrectly retranslated');
+assert.match(EXAM_UI_SCRIPT,/if\(aiOnly\|\|state\.language===source/,'AI-generated questions are not incorrectly retranslated; bank language is the source');
 
 console.log('PASS European exam pathways, 26 exam records, original local questions, session warnings, PDF, camera, Android voice and script boot');

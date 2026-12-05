@@ -22,7 +22,7 @@ export function examEngineNormalizeText(value){
 // Accepts 12, -3,5, 3.5, −2, 3/4, -1 1/2 and a trailing unit (cm, m², %, lei…).
 export function examEngineParseNumber(value){
  let s=String(value??'').trim().replace(/[−–]/g,'-').replace(/\s+/g,' ');
- s=s.replace(/\s*(cm|dm|mm|km|m|kg|g|l|ml|lei|grade|°|%|ani|ore|min)([²³23])?\s*$/i,'').trim();
+ s=s.replace(/^([£$€])\s*/,'').replace(/\s*(cm|dm|mm|km|m|kg|g|l|ml|lei|grade|°c?|%|ani|ore|min|p|h|s|cl|litres?|metres?|grams?|minutes?|hours?|seconds?|degrees?|days?|years?)([²³23])?\s*$/i,'').trim();
  const mixed=s.match(/^(-?)(\d+) (\d+)\/(\d+)$/);
  if(mixed){const v=Number(mixed[2])+Number(mixed[3])/Number(mixed[4]);return mixed[1]?-v:v}
  const frac=s.replace(/\s/g,'').match(/^(-?\d+(?:[.,]\d+)?)\/(-?\d+(?:[.,]\d+)?)$/);
@@ -49,6 +49,8 @@ export function examEngineGrade(item,answer){
  }
  if(item.type==='numeric'){
   const accepted=[item.answer,...(item.accept||[])];
+  // English-format items: commas group thousands (1,250) and the decimal mark is a point.
+  if(item.numberFormat==='en')answer=String(answer).replace(/(\d),(?=\d{3}(?!\d))/g,'$1');
   const n=examEngineParseNumber(answer),tol=Number(item.tolerance)||1e-9;
   let ok=Number.isFinite(n)&&accepted.some(a=>{const v=typeof a==='number'?a:examEngineParseNumber(a);return Number.isFinite(v)&&Math.abs(v-n)<=tol*Math.max(1,Math.abs(v))});
   if(!ok){const t=examEngineNormalizeText(answer).replace(/\s/g,'');ok=accepted.some(a=>examEngineNormalizeText(a).replace(/\s/g,'')===t)}
@@ -84,14 +86,16 @@ export function examEngineSelect(pool,options={}){
 
 // Official-structure mock: each part draws its own items. Parts can require a
 // shared reading passage (Romanian) through part.passage=true.
-export function examEngineBuildSimulation(bank,seed){
- const sim=bank?.simulation;if(!sim||!Array.isArray(sim.parts))return [];
+// `paper` (optional) is one entry of bank.simulation.papers, for exams sat as separate papers.
+// A part may restrict its text to `part.passages` (keys) — e.g. one fiction, one poem, one non-fiction text.
+export function examEngineBuildSimulation(bank,seed,paper){
+ const sim=paper||bank?.simulation;if(!sim||!Array.isArray(sim.parts))return [];
  const used=new Set(),out=[];
  const passages=Object.keys(bank.passages||{});
  const passage=passages.length?examEngineShuffle(passages,seed)[0]:null;
  sim.parts.forEach((part,pi)=>{
   let pool=bank.items.filter(x=>x.part===part.id&&!used.has(x.id)&&(!part.types||part.types.includes(x.type)));
-  if(part.passage){const linked=pool.filter(x=>x.passage===passage);const rest=pool.filter(x=>!x.passage);pool=[...linked,...rest];
+  if(part.passage){const own=Array.isArray(part.passages)&&part.passages.length?examEngineShuffle(part.passages.filter(k=>bank.passages?.[k]),seed+pi*7)[0]:passage;const linked=pool.filter(x=>x.passage===own);const rest=pool.filter(x=>!x.passage);pool=[...linked,...rest];
    // A random subset of the linked items, kept in authored order (the tasks of one text stay numbered).
    const n=Math.min(part.passageItems||linked.length,linked.length),pick=new Set(examEngineShuffle(linked,seed+pi*17).slice(0,n));
    const take=linked.filter(x=>pick.has(x));

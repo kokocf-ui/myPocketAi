@@ -11,7 +11,7 @@ const {default:frontend}=await import(process.env.POCKET_BUNDLE?pathToFileURL(pa
 let html=await(await frontend.fetch(new Request('https://pocket.test/'))).text();
 const hook=String.raw`
 window.__examTest={
- open(exam,subject,grade,country='RO',label='România'){state.language='ro';educationCountrySelection.code=country;educationCountrySelection.label=label;state.currentModule='learning';showView('module');pocketRevealMainApp();$('view-module').classList.add('learning-active');
+ open(exam,subject,grade,country='RO',label='România',lang='ro'){state.language=lang;educationCountrySelection.code=country;educationCountrySelection.label=label;state.currentModule='learning';showView('module');pocketRevealMainApp();$('view-module').classList.add('learning-active');
   document.querySelectorAll('dialog[open]').forEach(d=>d.close());Object.assign(examJourney,{country,exam,subject,grade,topic:null,track:'',practiceVersion:0,view:'hub'});examOpen('workspace')},
  async session(file,id){const bank=await (await fetch('/education/exams/'+file)).json();const item=bank.items.find(x=>x.id===id);
   return examHubSession({country:['RO','România'],subject:{id:bank.subject,ro:'Test',en:'Test'},sections:[[item.chapter,'Capitol']],bank,key:'test'},'training',[item])}
@@ -217,10 +217,39 @@ try{
  await session.locator('.exam-question').waitFor();
  assert.equal(await session.locator('.exam-passage-kind').first().textContent(),'Text de antrenament');
  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();
+ // 6g. England KS2 (English UI): exams sat as separate papers — one mock per paper, scaled-score estimate, three reading texts.
+ await page.evaluate(()=>window.__examTest.open('ks2','math','6','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.locator('.exam-paper').first().waitFor();
+ assert.equal(await page.locator('.exam-paper').count(),3,'KS2 maths: three papers');
+ await page.getByRole('button',{name:'▶ Start: Paper 1 · Arithmetic · 40 marks'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),36,'KS2 Paper 1: 36 calculations');
+  assert.match(await sim.locator('.exam-timer').textContent(),/⏱ (30:00|29:5\d)/);
+  await sim.locator('input').first().fill('1,000');
+  await sim.locator('.exam-chip').last().click();await sim.getByRole('button',{name:'✓ Submit'}).click();
+  await sim.getByText(/Score: \d+ \/ 40/).waitFor();
+  await sim.getByText(/Estimated grade: (8\d|9\d) \(orientative conversion table\)/).waitFor();
+  await shot('15-gb-ks2-paper1');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
+ await page.evaluate(()=>window.__examTest.open('ks2','english','6','GB-ENG','England','en'));
+ await page.locator('.exam-hub-card[data-view="simulation"]').click();
+ await page.locator('.exam-paper').first().waitFor();
+ assert.equal(await page.locator('.exam-paper').count(),2,'KS2 English: reading + GPS');
+ await page.getByRole('button',{name:'▶ Start: English reading · 50 marks · three texts'}).click();
+ {const sim=page.locator('dialog.exam-session-dialog[open]');await sim.locator('.exam-question').waitFor();
+  assert.equal(await sim.locator('.exam-chip').count(),37,'KS2 reading: 13 + 11 + 13 questions');
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Excerpt from the work');
+  await sim.locator('.exam-passage-open').first().click();{const ps=page.locator('dialog.exam-sheet[open]');await ps.waitFor();
+   assert.match(await ps.textContent(),/Kenneth Grahame|E\. Nesbit/);await ps.getByRole('button',{name:/Close|Închide/}).click();}
+  await sim.locator('.exam-chip').last().click();
+  assert.equal(await sim.locator('.exam-passage-kind').first().textContent(),'Practice text');
+  await shot('16-gb-ks2-reading');
+  await page.locator('dialog.exam-session-dialog[open] .education-theory-head button').click();}
  await page.evaluate(()=>window.__examTest.open('en8','romanian','8'));await page.locator('.exam-hub-card[data-view="simulation"]').click();
  // 7. Hardware back: from a card view back to the plan, then out of the workspace.
  await page.locator('.exam-hub-back').click();await page.locator('.exam-hub-card[data-view="review"]').click();await page.locator('.exam-hub-back').waitFor();
  await page.evaluate(()=>window.pocketAndroidBack());await page.locator('.exam-hub-card').first().waitFor();
  assert.deepEqual(errors,[],'No browser runtime errors');
- console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, practice-text tags, authentic-source labels and official test links');
+ console.log('PASS exam hub on mobile Chromium: 6-card plan, diagnostic priorities, micro-lesson, instant feedback, 18-item timed mock with barem grade, AI barem check, spaced repetition, Romanian bottom sheet and tap-to-match, Bacalaureat 7-part mock with monospace pseudocode, Moldova EN9 mock with points→grade conversion, Moldova BAC English mock on a shared text, England KS2 per-paper mocks with scaled scores and three reading texts, practice-text tags, authentic-source labels and official test links');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

@@ -132,45 +132,102 @@ export const EXAM_ORDERED_PATHWAYS={
   "GB-ENG:ks2:english": [
     [
       "reading",
-      "English reading comprehension",
-      "Read original passages and infer meaning."
+      "Reading comprehension",
+      "Paper: one reading booklet, three texts (fiction, poetry, non-fiction); retrieve, infer, explain word choice — 50 marks in 1 hour."
     ],
     [
       "grammar",
-      "Grammar and punctuation",
-      "Sentence structure and punctuation practice."
+      "Grammar and vocabulary",
+      "GPS Paper 1: word classes, clauses, tenses, Standard English and terminology."
+    ],
+    [
+      "punctuation",
+      "Punctuation",
+      "GPS Paper 1: commas, apostrophes, inverted commas, colons, semi-colons, dashes, brackets and hyphens."
     ],
     [
       "spelling",
       "Spelling",
-      "Spelling conventions and vocabulary."
+      "GPS Paper 2: 20 dictated spellings from the Year 3–6 word lists and spelling rules."
     ],
     [
       "revision",
-      "Practice tests",
-      "Original reading, grammar and spelling practice."
+      "Practice papers",
+      "Full mocks: reading (50 marks, 60 min) and GPS (70 marks, 60 min) with orientative scaled scores."
     ]
   ],
   "GB-ENG:ks2:math": [
     [
       "arithmetic",
-      "Arithmetic",
-      "Number, calculation and numerical fluency."
+      "Arithmetic: written methods",
+      "Paper 1: written and mental calculation with whole numbers and decimals — 40 marks in 30 minutes."
     ],
     [
-      "reasoning",
-      "Reasoning and word problems",
-      "Written and numerical reasoning; explain steps."
+      "fractions",
+      "Fractions, decimals and percentages",
+      "Fractions, decimals and percentages: equivalence, the four operations and conversions."
+    ],
+    [
+      "number",
+      "Number and place value",
+      "Place value, rounding, negative numbers, factors, multiples, primes, squares and cubes."
+    ],
+    [
+      "ratio",
+      "Ratio, proportion and algebra",
+      "Ratio, proportion, scale factors, simple formulae, sequences and missing-number problems."
+    ],
+    [
+      "measures",
+      "Measurement",
+      "Converting units, money, time, perimeter, area and volume."
     ],
     [
       "geometry",
-      "Measures and geometry",
-      "Length, shape, perimeter and area."
+      "Geometry: shape, position and direction",
+      "2-D and 3-D shapes, angles, coordinates, translation and reflection."
+    ],
+    [
+      "statistics",
+      "Statistics",
+      "Tables, bar charts, line graphs, pie charts and the mean."
     ],
     [
       "revision",
-      "Practice tests",
-      "Original arithmetic and reasoning questions."
+      "Practice papers",
+      "Full mocks: Paper 1 arithmetic, Papers 2 and 3 reasoning, with an orientative scaled score."
+    ]
+  ],
+  "GB-ENG:gcse:math": [
+    [
+      "number",
+      "Number",
+      "Fractions, percentages, powers and roots, standard form, surds, bounds and estimation."
+    ],
+    [
+      "algebra",
+      "Algebra",
+      "Expressions, equations, inequalities, sequences, graphs, functions and proof."
+    ],
+    [
+      "ratio",
+      "Ratio, proportion and rates of change",
+      "Ratio, percentage change, compound measures, proportion, growth and decay."
+    ],
+    [
+      "geometry",
+      "Geometry and measures",
+      "Angles, area and volume, Pythagoras, trigonometry, circle theorems, similarity and vectors."
+    ],
+    [
+      "statistics",
+      "Probability and statistics",
+      "Probability (trees, without replacement) and statistics (averages, grouped data)."
+    ],
+    [
+      "revision",
+      "Practice papers",
+      "Paper 1 (non-calculator) mocks: Foundation and Higher tier, 80 marks in 1 hour 30 minutes."
     ]
   ],
   "FR:dnb:french": [

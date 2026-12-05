@@ -56,15 +56,19 @@ for(const entry of catalog.banks){
  for(const c of bank.chapters)assert.ok(ids.has(c.id)&&c.lesson.summary.length>60&&c.lesson.keyPoints.length>=3,c.id+' micro-lesson');
  for(const id of ids)if(id!=='revision')assert.ok(bank.items.filter(x=>x.chapter===id).length>=8,'chapter depth '+id);
  if(bank.simulation.gradeScale){const sc=bank.simulation.gradeScale;assert.ok(bank.simulation.total>0&&sc[0][0]===0&&sc.at(-1)[1]===10&&sc.every((r,i)=>!i||(r[0]>sc[i-1][0]&&r[1]>sc[i-1][1]))&&sc.at(-1)[0]<=bank.simulation.total,entry.file+' conversion table')}
- // Five different mocks must all follow the official structure.
- const max=bank.simulation.parts.reduce((n,p)=>n+p.take*(p.points||0),0);
- for(let seed=1;seed<=5;seed++){
-  const sim=E.examEngineBuildSimulation(bank,seed);
-  assert.equal(sim.length,bank.simulation.parts.reduce((n,p)=>n+p.take,0));
-  assert.equal(new Set(sim.map(x=>x.id)).size,sim.length);
-  const total=sim.reduce((n,x)=>n+E.examEngineItemPoints(x),0);assert.equal(total,bank.simulation.total??90,entry.file+' mock total');
-  for(const p of bank.simulation.parts)assert.ok(sim.filter(x=>x.simPart===p.id).every(x=>p.types.includes(x.type)));
-  if(bank.passages){const linked=[...new Set(sim.filter(x=>x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one reading passage per mock')}
+ // Five different mocks must all follow the official structure (exams sat as separate papers: every paper).
+ const papers=Array.isArray(bank.simulation.papers)?bank.simulation.papers:null;
+ for(const cfg of papers||[bank.simulation]){
+  if(papers){const sc=cfg.gradeScale;assert.ok(cfg.minutes>0&&cfg.marks>0&&cfg.total>=cfg.marks&&Array.isArray(sc)&&sc[0][0]===0&&sc.every((r,i)=>!i||r[0]>sc[i-1][0])&&sc.at(-1)[0]<=cfg.total,entry.file+' paper '+cfg.id)}
+  for(let seed=1;seed<=5;seed++){
+   const sim=E.examEngineBuildSimulation(bank,seed,papers?cfg:undefined);
+   assert.equal(sim.length,cfg.parts.reduce((n,p)=>n+p.take,0),entry.file+' mock size '+(cfg.id||''));
+   assert.equal(new Set(sim.map(x=>x.id)).size,sim.length);
+   const total=sim.reduce((n,x)=>n+E.examEngineItemPoints(x),0);assert.equal(total,papers?cfg.marks:(bank.simulation.total??90),entry.file+' mock total '+(cfg.id||''));
+   for(const p of cfg.parts)assert.ok(sim.filter(x=>x.simPart===p.id).every(x=>!p.types||p.types.includes(x.type)));
+   if(papers){for(const p of cfg.parts.filter(p=>p.passage)){const linked=[...new Set(sim.filter(x=>x.simPart===p.id&&x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one text per reading part '+p.id);assert.ok(!p.passages||p.passages.includes(linked[0]))}}
+   else if(bank.passages){const linked=[...new Set(sim.filter(x=>x.passage).map(x=>x.passage))];assert.equal(linked.length,1,'one reading passage per mock')}
+  }
  }
  const diag=E.examEngineDiagnostic(bank.items,[...ids].filter(x=>x!=='revision'),2,3);assert.ok(diag.length>=8&&diag.every(x=>x.type!=='open'));
 }
