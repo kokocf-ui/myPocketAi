@@ -1,6 +1,8 @@
 // Interface labels for the exam hub (10 languages). Merged into EDUCATION_UI_TRANSLATIONS.
 export const EXAM_HUB_UI_TRANSLATIONS={
 "en": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "This exam is sat as separate papers. Choose the paper to sit:",
+"▶ Începe: ": "▶ Start: ",
 "Text de antrenament": "Practice text",
 "Izvor autentic": "Authentic source",
 "Fragment din operă": "Excerpt from the work",
@@ -136,6 +138,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Example"
 },
 "fr": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Cet examen comporte plusieurs épreuves distinctes. Choisis l’épreuve à simuler :",
+"▶ Începe: ": "▶ Commencer : ",
 "Text de antrenament": "Texte d'entraînement",
 "Izvor autentic": "Source authentique",
 "Fragment din operă": "Extrait de l'œuvre",
@@ -271,6 +275,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Exemple"
 },
 "de": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Diese Prüfung besteht aus mehreren getrennten Teilprüfungen. Wähle die Arbeit, die du simulierst:",
+"▶ Începe: ": "▶ Starten: ",
 "Text de antrenament": "Übungstext",
 "Izvor autentic": "Authentische Quelle",
 "Fragment din operă": "Auszug aus dem Werk",
@@ -406,6 +412,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Beispiel"
 },
 "it": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "L’esame si svolge in più prove separate. Scegli la prova da simulare:",
+"▶ Începe: ": "▶ Inizia: ",
 "Text de antrenament": "Testo di esercitazione",
 "Izvor autentic": "Fonte autentica",
 "Fragment din operă": "Brano dall'opera",
@@ -541,6 +549,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Esempio"
 },
 "es": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Este examen consta de varias pruebas separadas. Elige la prueba que quieres simular:",
+"▶ Începe: ": "▶ Empezar: ",
 "Text de antrenament": "Texto de práctica",
 "Izvor autentic": "Fuente auténtica",
 "Fragment din operă": "Fragmento de la obra",
@@ -676,6 +686,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Ejemplo"
 },
 "pt": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Este exame tem várias provas separadas. Escolhe a prova que queres simular:",
+"▶ Începe: ": "▶ Começar: ",
 "Text de antrenament": "Texto de treino",
 "Izvor autentic": "Fonte autêntica",
 "Fragment din operă": "Excerto da obra",
@@ -811,6 +823,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Exemplo"
 },
 "nl": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Dit examen bestaat uit afzonderlijke papers. Kies het paper dat je wilt oefenen:",
+"▶ Începe: ": "▶ Start: ",
 "Text de antrenament": "Oefentekst",
 "Izvor autentic": "Authentieke bron",
 "Fragment din operă": "Fragment uit het werk",
@@ -946,6 +960,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Voorbeeld"
 },
 "ru": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Экзамен состоит из нескольких отдельных работ. Выбери работу для пробного экзамена:",
+"▶ Începe: ": "▶ Начать: ",
 "Text de antrenament": "Тренировочный текст",
 "Izvor autentic": "Подлинный источник",
 "Fragment din operă": "Фрагмент произведения",
@@ -1081,6 +1097,8 @@ export const EXAM_HUB_UI_TRANSLATIONS={
 "Exemplu": "Пример"
 },
 "pl": {
+"Examenul are mai multe lucrări separate. Alege lucrarea pe care o simulezi:": "Ten egzamin składa się z kilku osobnych arkuszy. Wybierz arkusz do symulacji:",
+"▶ Începe: ": "▶ Rozpocznij: ",
 "Text de antrenament": "Tekst ćwiczeniowy",
 "Izvor autentic": "Autentyczne źródło",
 "Fragment din operă": "Fragment utworu",

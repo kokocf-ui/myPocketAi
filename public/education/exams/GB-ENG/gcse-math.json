@@ -1,0 +1,2370 @@
+{
+ "schema": "mypocket-exam-bank/v1",
+ "country": "GB-ENG",
+ "exam": "gcse",
+ "subject": "math",
+ "language": "en",
+ "title": "GCSE Mathematics (AQA 8300 model)",
+ "status": "review-pending",
+ "source": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300",
+ "official": [
+  {
+   "type": "page",
+   "label": "AQA 8300 past papers and mark schemes",
+   "url": "https://www.aqa.org.uk/find-past-papers-and-mark-schemes"
+  },
+  {
+   "type": "page",
+   "label": "DfE GCSE mathematics subject content",
+   "url": "https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives"
+  }
+ ],
+ "notice": "Original practice questions modelled on AQA GCSE Mathematics 8300 (each paper 80 marks, 1 hour 30 minutes). The mocks reproduce Paper 1 (non-calculator) for the Foundation and Higher tiers; calculator papers use the same content. Grades are estimated from orientative boundaries — check your own exam board and tier.",
+ "simulation": {
+  "formulaSheet": false,
+  "office": 0,
+  "papers": [
+   {
+    "id": "foundation",
+    "label": "Foundation tier · Paper 1 (non-calculator) · 80 marks",
+    "minutes": 90,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      25,
+      2
+     ],
+     [
+      38,
+      3
+     ],
+     [
+      51,
+      4
+     ],
+     [
+      63,
+      5
+     ]
+    ],
+    "parts": [
+     {
+      "id": "F1",
+      "label": "8 questions · 1 mark each",
+      "take": 8
+     },
+     {
+      "id": "F2",
+      "label": "10 questions · 2 marks each",
+      "take": 10
+     },
+     {
+      "id": "F3",
+      "label": "8 questions · 3 marks each",
+      "take": 8
+     },
+     {
+      "id": "F4",
+      "label": "7 questions · 4 marks each",
+      "take": 7
+     }
+    ]
+   },
+   {
+    "id": "higher",
+    "label": "Higher tier · Paper 1 (non-calculator) · 80 marks",
+    "minutes": 90,
+    "marks": 80,
+    "total": 80,
+    "gradeScale": [
+     [
+      0,
+      "U"
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      27,
+      5
+     ],
+     [
+      38,
+      6
+     ],
+     [
+      49,
+      7
+     ],
+     [
+      60,
+      8
+     ],
+     [
+      70,
+      9
+     ]
+    ],
+    "parts": [
+     {
+      "id": "H1",
+      "label": "4 questions · 1 mark each",
+      "take": 4
+     },
+     {
+      "id": "H2",
+      "label": "8 questions · 2 marks each",
+      "take": 8
+     },
+     {
+      "id": "H3",
+      "label": "8 questions · 3 marks each",
+      "take": 8
+     },
+     {
+      "id": "H4",
+      "label": "4 questions · 4 marks each",
+      "take": 4
+     },
+     {
+      "id": "H5",
+      "label": "4 questions · 5 marks each",
+      "take": 4
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "number",
+   "title": "Number",
+   "lesson": {
+    "summary": "Fractions, decimals, percentages, powers and roots, standard form, surds, bounds and estimation. Paper 1 is non-calculator, so written methods matter.",
+    "keyPoints": [
+     "Standard form: A × 10ⁿ with 1 ≤ A < 10.",
+     "Index laws: aᵐ × aⁿ = aᵐ⁺ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a.",
+     "Surds: √ab = √a√b; rationalise by multiplying by √a/√a.",
+     "Bounds: ± half the unit of accuracy."
+    ],
+    "formulas": [
+     "aᵐ × aⁿ = aᵐ⁺ⁿ",
+     "a^(m/n) = (ⁿ√a)ᵐ"
+    ],
+    "example": "27^(2/3) = 3² = 9."
+   }
+  },
+  {
+   "id": "algebra",
+   "title": "Algebra",
+   "lesson": {
+    "summary": "Expressions, equations, inequalities, sequences, graphs, functions and proof. Higher papers carry about 30% algebra.",
+    "keyPoints": [
+     "Expand, then collect like terms; factorise by taking out the HCF.",
+     "Quadratics: factorise, complete the square or use the formula.",
+     "Simultaneous equations: eliminate or substitute.",
+     "Proof: start from general expressions (n, 2n, 2n + 1)."
+    ],
+    "formulas": [
+     "x = (−b ± √(b² − 4ac)) / 2a",
+     "(x + a)² + b"
+    ],
+    "example": "x² + 6x + 2 = (x + 3)² − 7."
+   }
+  },
+  {
+   "id": "ratio",
+   "title": "Ratio, proportion and rates of change",
+   "lesson": {
+    "summary": "Ratio, percentages, compound measures (speed, density, pressure), direct and inverse proportion and growth and decay.",
+    "keyPoints": [
+     "Share in a ratio: total parts, one part, then multiply.",
+     "Percentage change = change ÷ original × 100.",
+     "Compound interest: amount × (multiplier)ⁿ.",
+     "Direct proportion y = kx; inverse proportion y = k/x."
+    ],
+    "formulas": [
+     "speed = distance ÷ time",
+     "A = P(1 + r/100)ⁿ"
+    ],
+    "example": "£2 000 at 3% for 2 years → £2 121.80."
+   }
+  },
+  {
+   "id": "geometry",
+   "title": "Geometry and measures",
+   "lesson": {
+    "summary": "Angles, polygons, area and volume, Pythagoras, trigonometry, circle theorems, similarity and vectors.",
+    "keyPoints": [
+     "Interior angle sum = (n − 2) × 180°.",
+     "Pythagoras: a² + b² = c²; trig: SOH CAH TOA.",
+     "Area of a triangle = ½ab sin C; cosine rule a² = b² + c² − 2bc cos A.",
+     "Similar shapes: area factor k², volume factor k³."
+    ],
+    "formulas": [
+     "a² + b² = c²",
+     "½ab sin C",
+     "V = ⅓πr²h"
+    ],
+    "example": "Angle at the centre = 2 × angle at the circumference."
+   }
+  },
+  {
+   "id": "statistics",
+   "title": "Probability and statistics",
+   "lesson": {
+    "summary": "Probability (including trees, without replacement) and statistics (averages, grouped data, charts).",
+    "keyPoints": [
+     "P(not A) = 1 − P(A).",
+     "AND → multiply; OR (mutually exclusive) → add.",
+     "Without replacement: the second probability changes.",
+     "Mean from grouped data uses midpoints (an estimate)."
+    ],
+    "formulas": [
+     "mean = Σfx ÷ Σf"
+    ],
+    "example": "5 red, 3 blue, two without replacement: P(same) = 13/28."
+   }
+  },
+  {
+   "id": "revision",
+   "title": "Practice papers",
+   "lesson": {
+    "summary": "Each GCSE paper is 1 hour 30 minutes and 80 marks. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator. Choose your tier: Foundation (grades 1–5) or Higher (grades 4–9).",
+    "keyPoints": [
+     "Show your working: method marks are available even if the answer is wrong.",
+     "Use about a minute per mark.",
+     "Check that your answer is sensible and has units."
+    ],
+    "formulas": [],
+    "example": "The grade shown is an estimate from an orientative table — real grade boundaries change every year."
+   }
+  }
+ ],
+ "items": [
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-f01",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Which fraction is equal to 0.7?",
+   "choices": [
+    "1/7",
+    "70/10",
+    "7/10",
+    "7/100"
+   ],
+   "correct": 2,
+   "explanation": "0.7 = seven tenths = 7/10.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f02",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Write 3/5 as a percentage.",
+   "answer": "60%",
+   "explanation": "3/5 = 6/10 = 60/100 = 60%.",
+   "accept": [
+    "60"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f03",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Round 6.473 to 1 decimal place.",
+   "answer": 6.5,
+   "explanation": "Look at the second decimal place (7): round the 4 up to 5.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f04",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Simplify 4a + 3b − a + 2b",
+   "answer": "3a + 5b",
+   "explanation": "Collect like terms: 4a − a = 3a; 3b + 2b = 5b.",
+   "accept": [
+    "3a+5b",
+    "5b+3a"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-f05",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Which of these numbers is a factor of 36?",
+   "choices": [
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "correct": 3,
+   "explanation": "36 ÷ 9 = 4 exactly; 8, 5 and 7 do not divide 36.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f06",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Work out 2³ + 3²",
+   "answer": 17,
+   "explanation": "2³ = 8 and 3² = 9; 8 + 9 = 17.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-f07",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Write 4 500 000 in standard form.",
+   "choices": [
+    "4.5 × 10⁶",
+    "45 × 10⁵",
+    "4.5 × 10⁵",
+    "0.45 × 10⁷"
+   ],
+   "correct": 0,
+   "explanation": "Standard form is A × 10ⁿ with 1 ≤ A < 10: 4.5 × 1 000 000.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f08",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "What is the order of rotational symmetry of a square?",
+   "answer": 4,
+   "explanation": "A square looks the same 4 times in a full turn.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f09",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "A fair six-sided dice is rolled. What is the probability of rolling a 4?",
+   "answer": "1/6",
+   "explanation": "One favourable outcome out of six equally likely outcomes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f10",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "Find the mode of 3, 7, 7, 2, 9, 7, 4",
+   "answer": 7,
+   "explanation": "7 appears most often (three times).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f11",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "Convert 3.2 km to metres.",
+   "answer": 3200,
+   "explanation": "1 km = 1 000 m, so 3.2 km = 3 200 m.",
+   "accept": [
+    "3,200"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f12",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Solve x/4 = 3",
+   "answer": 12,
+   "explanation": "Multiply both sides by 4: x = 12.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f13",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "What is the size of each angle in an equilateral triangle, in degrees?",
+   "answer": 60,
+   "explanation": "The three equal angles share 180°: 180 ÷ 3 = 60.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F1",
+   "difficulty": 1,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-f14",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Expand 3(x + 5)",
+   "answer": "3x + 15",
+   "explanation": "Multiply each term in the bracket by 3.",
+   "accept": [
+    "3x+15",
+    "15+3x"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f20",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "Work out 35% of £240.",
+   "answer": 84,
+   "explanation": "10% = £24, 30% = £72, 5% = £12; 35% = £84.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f21",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Solve 5x − 7 = 18",
+   "answer": 5,
+   "explanation": "Add 7: 5x = 25; divide by 5: x = 5.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f22",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "£72 is shared between Ali and Bea in the ratio 5 : 3. How much does Ali get, in pounds?",
+   "answer": 45,
+   "explanation": "8 parts = £72, so 1 part = £9; Ali gets 5 × £9 = £45.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f23",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "A triangle has base 12 cm and perpendicular height 7 cm. Work out its area, in cm².",
+   "answer": 42,
+   "explanation": "Area = ½ × 12 × 7 = 42 cm².",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f24",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "Find the median of 4, 9, 2, 7, 5, 11",
+   "answer": 6,
+   "explanation": "In order: 2, 4, 5, 7, 9, 11. The middle two are 5 and 7, so the median is 6.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f25",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Work out 3/4 + 2/5. Give your answer as a mixed number.",
+   "answer": "1 3/20",
+   "explanation": "Common denominator 20: 15/20 + 8/20 = 23/20 = 1 3/20.",
+   "accept": [
+    "23/20"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f26",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Work out 2.4 × 0.3",
+   "answer": 0.72,
+   "explanation": "24 × 3 = 72; two decimal places: 0.72.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f27",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Write an expression for the nth term of the sequence 5, 9, 13, 17, …",
+   "answer": "4n + 1",
+   "explanation": "The difference is 4, so 4n; 4 × 1 = 4 and the first term is 5, so add 1.",
+   "accept": [
+    "4n+1",
+    "1+4n"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f28",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "A car travels 150 km in 2.5 hours. Work out its average speed in km/h.",
+   "answer": 60,
+   "explanation": "Speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f29",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Work out the sum of the interior angles of a pentagon, in degrees.",
+   "answer": 540,
+   "explanation": "(n − 2) × 180 = 3 × 180 = 540°.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f30",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Factorise fully 6x + 9",
+   "answer": "3(2x + 3)",
+   "explanation": "The highest common factor of 6x and 9 is 3.",
+   "accept": [
+    "3(2x+3)",
+    "3(3+2x)"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f31",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "Increase £80 by 15%. Give your answer in pounds.",
+   "answer": 92,
+   "explanation": "15% of £80 = £12; £80 + £12 = £92.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f32",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "By rounding each number to 1 significant figure, estimate (49.8 × 3.1) ÷ 0.52",
+   "answer": 300,
+   "explanation": "50 × 3 ÷ 0.5 = 150 ÷ 0.5 = 300.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f33",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Write 84 as a product of its prime factors (use index form).",
+   "answer": "2² × 3 × 7",
+   "explanation": "84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7 = 2² × 3 × 7.",
+   "accept": [
+    "2^2×3×7",
+    "2^2x3x7",
+    "2×2×3×7",
+    "2x2x3x7",
+    "2²x3x7",
+    "2^2*3*7"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "F2",
+   "difficulty": 1,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-f34",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "The probability that a spinner lands on red is 0.35. What is the probability that it does not land on red?",
+   "answer": 0.65,
+   "explanation": "Probabilities of an event and its complement add up to 1: 1 − 0.35 = 0.65.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f40",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "Cola is sold in packs of 6 cans for £3.30 or packs of 10 cans for £5.20. Which pack is better value? Show your working.",
+   "barem": [
+    {
+     "text": "Cost per can for one pack, e.g. £3.30 ÷ 6 = 55p",
+     "points": 1
+    },
+    {
+     "text": "Cost per can for the other pack, e.g. £5.20 ÷ 10 = 52p",
+     "points": 1
+    },
+    {
+     "text": "Correct conclusion: the pack of 10 is better value, with comparable values",
+     "points": 1
+    }
+   ],
+   "explanation": "Any valid comparison (cost per can, cans per pound, or cost of 30 cans) earns full marks.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f41",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A rectangle has an area of 48 cm² and a length of 8 cm. Work out its perimeter.",
+   "barem": [
+    {
+     "text": "Width = 48 ÷ 8 = 6 cm",
+     "points": 1
+    },
+    {
+     "text": "Method for perimeter: 2 × (8 + 6)",
+     "points": 1
+    },
+    {
+     "text": "Perimeter = 28 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Width from area, then perimeter.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f42",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A football team played 10 matches. They scored 0 goals in 3 matches, 1 goal in 5 matches and 2 goals in 2 matches. Work out the mean number of goals per match.",
+   "barem": [
+    {
+     "text": "Total goals: 0 × 3 + 1 × 5 + 2 × 2 = 9",
+     "points": 1
+    },
+    {
+     "text": "Divide by the number of matches: 9 ÷ 10",
+     "points": 1
+    },
+    {
+     "text": "Mean = 0.9 goals",
+     "points": 1
+    }
+   ],
+   "explanation": "Mean from a frequency table = Σ(value × frequency) ÷ Σfrequency.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f43",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A right-angled triangle has shorter sides of 6 cm and 8 cm. Work out the length of the hypotenuse.",
+   "barem": [
+    {
+     "text": "Pythagoras: 6² + 8² = 36 + 64",
+     "points": 1
+    },
+    {
+     "text": "= 100",
+     "points": 1
+    },
+    {
+     "text": "Hypotenuse = √100 = 10 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "Pythagoras: c² = a² + b² for the hypotenuse c.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f44",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve 2(x + 3) = 5x − 9",
+   "barem": [
+    {
+     "text": "Expand: 2x + 6 = 5x − 9",
+     "points": 1
+    },
+    {
+     "text": "Collect terms: 15 = 3x (or −3x = −15)",
+     "points": 1
+    },
+    {
+     "text": "x = 5",
+     "points": 1
+    }
+   ],
+   "explanation": "Check: 2(8) = 16 and 25 − 9 = 16.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-f45",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A jacket costs €87 in Paris and £72 in London. The exchange rate is £1 = €1.16. In which city is the jacket cheaper, and by how much? Show your working.",
+   "barem": [
+    {
+     "text": "Convert one price, e.g. €87 ÷ 1.16 = £75 (or £72 × 1.16 = €83.52)",
+     "points": 1
+    },
+    {
+     "text": "Compare the prices in the same currency",
+     "points": 1
+    },
+    {
+     "text": "Correct conclusion: cheaper in London by £3 (or €3.48)",
+     "points": 1
+    }
+   ],
+   "explanation": "Convert to one currency before comparing.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f46",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "Ann and Ben share some money in the ratio 2 : 3. Ben gets £12 more than Ann. How much money do they share altogether?",
+   "barem": [
+    {
+     "text": "One part = £12 (the difference of 1 part)",
+     "points": 1
+    },
+    {
+     "text": "Total parts = 5",
+     "points": 1
+    },
+    {
+     "text": "Total = £60",
+     "points": 1
+    }
+   ],
+   "explanation": "3 − 2 = 1 part = £12, so 5 parts = £60.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f47",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A semicircle has radius 6 cm. Work out its area. Give your answer in terms of π.",
+   "barem": [
+    {
+     "text": "Area of the full circle: π × 6² = 36π",
+     "points": 1
+    },
+    {
+     "text": "Halve it",
+     "points": 1
+    },
+    {
+     "text": "18π cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "Area of a circle = πr².",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f48",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Triangle ABC is isosceles with AB = AC. Angle BAC = 40°. Work out the size of angle ABC, giving reasons.",
+   "barem": [
+    {
+     "text": "180 − 40 = 140 (angles in a triangle add up to 180°)",
+     "points": 1
+    },
+    {
+     "text": "140 ÷ 2 (base angles of an isosceles triangle are equal)",
+     "points": 1
+    },
+    {
+     "text": "Angle ABC = 70°",
+     "points": 1
+    }
+   ],
+   "explanation": "Reasons must be given for full marks.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f49",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "The price of a ticket rises from £40 to £46. Work out the percentage increase.",
+   "barem": [
+    {
+     "text": "Increase = £6",
+     "points": 1
+    },
+    {
+     "text": "6 ÷ 40 × 100",
+     "points": 1
+    },
+    {
+     "text": "15%",
+     "points": 1
+    }
+   ],
+   "explanation": "Percentage change = change ÷ original × 100.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f50",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A fish tank is a cuboid 50 cm long, 40 cm wide and 30 cm high. How many litres of water does it hold when full? (1 litre = 1 000 cm³)",
+   "barem": [
+    {
+     "text": "Volume = 50 × 40 × 30",
+     "points": 1
+    },
+    {
+     "text": "= 60 000 cm³",
+     "points": 1
+    },
+    {
+     "text": "= 60 litres",
+     "points": 1
+    }
+   ],
+   "explanation": "Volume of a cuboid = l × w × h.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-f60",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve 3x − 4 < 11 and list the integers that satisfy both 3x − 4 < 11 and x > −2.",
+   "barem": [
+    {
+     "text": "3x < 15",
+     "points": 1
+    },
+    {
+     "text": "x < 5",
+     "points": 1
+    },
+    {
+     "text": "−1, 0, 1, 2, 3, 4",
+     "points": 1
+    }
+   ],
+   "explanation": "Treat the inequality like an equation, keeping the sign.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f55",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A garden is a trapezium with parallel sides of 8 m and 12 m and a perpendicular height of 5 m. One box of grass seed covers 20 m² and costs £4.50. How much will it cost to seed the whole garden?",
+   "barem": [
+    {
+     "text": "Area = ½ × (8 + 12) × 5",
+     "points": 1
+    },
+    {
+     "text": "= 50 m²",
+     "points": 1
+    },
+    {
+     "text": "Number of boxes: 50 ÷ 20 = 2.5, so 3 boxes",
+     "points": 1
+    },
+    {
+     "text": "Cost = 3 × £4.50 = £13.50",
+     "points": 1
+    }
+   ],
+   "explanation": "Part boxes cannot be bought, so round up.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f56",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A bag contains red, blue and green counters in the ratio 3 : 4 : 5. There are 20 blue counters. a) How many counters are there altogether? b) A counter is taken at random. What is the probability that it is green?",
+   "barem": [
+    {
+     "text": "One part = 20 ÷ 4 = 5",
+     "points": 1
+    },
+    {
+     "text": "Total = 12 × 5 = 60 counters",
+     "points": 1
+    },
+    {
+     "text": "Green counters = 25",
+     "points": 1
+    },
+    {
+     "text": "P(green) = 25/60 = 5/12",
+     "points": 1
+    }
+   ],
+   "explanation": "Find one part from the blue counters.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-f57",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A printer prints 15 pages per minute. How long will it take to print 30 copies of a 24-page booklet? Give your answer in minutes.",
+   "barem": [
+    {
+     "text": "Total pages: 30 × 24 = 720",
+     "points": 1
+    },
+    {
+     "text": "720 ÷ 15",
+     "points": 1
+    },
+    {
+     "text": "= 48",
+     "points": 1
+    },
+    {
+     "text": "48 minutes (with units)",
+     "points": 1
+    }
+   ],
+   "explanation": "Rate × time = amount.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f58",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "£2 000 is invested at 3% compound interest per year. Work out the value of the investment after 2 years.",
+   "barem": [
+    {
+     "text": "After 1 year: 2 000 × 1.03 (or + £60)",
+     "points": 1
+    },
+    {
+     "text": "= £2 060",
+     "points": 1
+    },
+    {
+     "text": "After 2 years: 2 060 × 1.03 (or + £61.80)",
+     "points": 1
+    },
+    {
+     "text": "= £2 121.80",
+     "points": 1
+    }
+   ],
+   "explanation": "Compound interest adds interest on the interest.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f59",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "a) Work out the size of each interior angle of a regular octagon. b) Explain why three regular octagons cannot fit together around a point without a gap or overlap.",
+   "barem": [
+    {
+     "text": "Exterior angle 360 ÷ 8 = 45°, or sum of interior angles 6 × 180 = 1 080°",
+     "points": 1
+    },
+    {
+     "text": "Interior angle = 135°",
+     "points": 1
+    },
+    {
+     "text": "3 × 135 = 405°",
+     "points": 1
+    },
+    {
+     "text": "405° is not 360° (it is more), so they overlap",
+     "points": 1
+    }
+   ],
+   "explanation": "Angles around a point add up to 360°.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f61",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "Sam walks 6 km at 4 km/h, then cycles 15 km at 20 km/h. How long does the whole journey take? Give your answer in hours and minutes.",
+   "barem": [
+    {
+     "text": "Walking time: 6 ÷ 4 = 1.5 hours",
+     "points": 1
+    },
+    {
+     "text": "Cycling time: 15 ÷ 20 = 0.75 hours",
+     "points": 1
+    },
+    {
+     "text": "Total = 2.25 hours",
+     "points": 1
+    },
+    {
+     "text": "= 2 hours 15 minutes",
+     "points": 1
+    }
+   ],
+   "explanation": "Time = distance ÷ speed.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f62",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A pancake recipe for 8 people uses 200 g flour, 2 eggs and 500 ml milk. Jo has 450 g flour, 5 eggs and 1 litre of milk. What is the greatest number of people she can make pancakes for?",
+   "barem": [
+    {
+     "text": "Flour: 450 ÷ 25 = 18 people (25 g per person)",
+     "points": 1
+    },
+    {
+     "text": "Eggs: 5 × 4 = 20 people",
+     "points": 1
+    },
+    {
+     "text": "Milk: 1 000 ÷ 62.5 = 16 people",
+     "points": 1
+    },
+    {
+     "text": "Greatest number = 16 (milk runs out first)",
+     "points": 1
+    }
+   ],
+   "explanation": "The ingredient that runs out first limits the answer.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f63",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A map has a scale of 1 : 25 000. Two villages are 6 cm apart on the map. Lisa walks between them at 5 km/h. How many minutes does it take her?",
+   "barem": [
+    {
+     "text": "6 × 25 000 = 150 000 cm",
+     "points": 1
+    },
+    {
+     "text": "= 1.5 km",
+     "points": 1
+    },
+    {
+     "text": "Time = 1.5 ÷ 5 = 0.3 hours",
+     "points": 1
+    },
+    {
+     "text": "= 18 minutes",
+     "points": 1
+    }
+   ],
+   "explanation": "Convert map distance to km, then use time = distance ÷ speed.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f64",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A ladder 5 m long leans against a vertical wall. The foot of the ladder is 1.4 m from the wall. For safety, the top must be at least 4.5 m up the wall. Is the ladder safe? Show your working.",
+   "barem": [
+    {
+     "text": "5² − 1.4² = 25 − 1.96",
+     "points": 1
+    },
+    {
+     "text": "= 23.04",
+     "points": 1
+    },
+    {
+     "text": "Height = √23.04 = 4.8 m",
+     "points": 1
+    },
+    {
+     "text": "4.8 m ≥ 4.5 m, so it is safe",
+     "points": 1
+    }
+   ],
+   "explanation": "Use Pythagoras to find a shorter side: subtract the squares.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "F4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-f65",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "A rectangle has length (3x + 2) cm and width x cm. Its perimeter is 52 cm. Work out its area.",
+   "barem": [
+    {
+     "text": "2(3x + 2) + 2x = 52, i.e. 8x + 4 = 52",
+     "points": 1
+    },
+    {
+     "text": "x = 6",
+     "points": 1
+    },
+    {
+     "text": "Length = 20 cm, width = 6 cm",
+     "points": 1
+    },
+    {
+     "text": "Area = 120 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "Form an equation from the perimeter first.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-h01",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Write 0.000 56 in standard form.",
+   "choices": [
+    "5.6 × 10⁻⁴",
+    "56 × 10⁻⁵",
+    "5.6 × 10⁻³",
+    "5.6 × 10⁴"
+   ],
+   "correct": 0,
+   "explanation": "Move the decimal point 4 places to the right: 5.6 × 10⁻⁴.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-h02",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Work out the value of 27^(2/3)",
+   "answer": 9,
+   "explanation": "27^(1/3) = 3, and 3² = 9.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 1,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-h03",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Simplify (x³)⁴",
+   "choices": [
+    "x⁸¹",
+    "x⁷",
+    "4x³",
+    "x¹²"
+   ],
+   "correct": 3,
+   "explanation": "Power of a power: multiply the indices.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-h04",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Which of these numbers is irrational?",
+   "choices": [
+    "√9",
+    "0.3̇",
+    "22/7",
+    "√2"
+   ],
+   "correct": 3,
+   "explanation": "√9 = 3; 0.3̇ = 1/3; 22/7 is a fraction. √2 cannot be written as a fraction.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-h05",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "What is the gradient of the line y = 3 − 2x?",
+   "answer": -2,
+   "explanation": "Write it as y = −2x + 3; the gradient is the coefficient of x.",
+   "accept": [
+    "−2"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 120,
+   "points": 1,
+   "id": "gb-gcse-m-h06",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Write 1/8 as a power of 2.",
+   "choices": [
+    "2⁻³",
+    "2^(1/3)",
+    "2³",
+    "2⁻⁸"
+   ],
+   "correct": 0,
+   "explanation": "8 = 2³, so 1/8 = 2⁻³.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-h07",
+   "type": "numeric",
+   "chapter": "geometry",
+   "prompt": "Write down the exact value of sin 30°.",
+   "answer": "1/2",
+   "explanation": "sin 30° = 1/2 (from the half-equilateral triangle).",
+   "accept": [
+    "0.5"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "H1",
+   "difficulty": 2,
+   "time": 240,
+   "points": 1,
+   "id": "gb-gcse-m-h08",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "A length is 7.4 cm, correct to 1 decimal place. What is its upper bound, in cm?",
+   "answer": 7.45,
+   "explanation": "Half of 0.1 is 0.05, so the bounds are 7.35 ≤ L < 7.45.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-h10",
+   "type": "numeric",
+   "chapter": "algebra",
+   "prompt": "Expand and simplify (x + 4)(x − 7)",
+   "answer": "x² − 3x − 28",
+   "explanation": "x² − 7x + 4x − 28 = x² − 3x − 28.",
+   "accept": [
+    "x^2-3x-28",
+    "x²-3x-28",
+    "x2-3x-28"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 5,
+   "id": "gb-gcse-m-h11",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve x² − 5x + 6 = 0",
+   "barem": [
+    {
+     "text": "Factorise: (x − 2)(x − 3) = 0",
+     "points": 1
+    },
+    {
+     "text": "x = 2 or x = 3",
+     "points": 1
+    }
+   ],
+   "explanation": "Two numbers that multiply to 6 and add to −5: −2 and −3.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h12",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Work out (2.4 × 10⁵) × (3 × 10⁻²). Give your answer in standard form.",
+   "choices": [
+    "72 × 10³",
+    "7.2 × 10³",
+    "7.2 × 10⁷",
+    "7.2 × 10⁻¹⁰"
+   ],
+   "correct": 1,
+   "explanation": "2.4 × 3 = 7.2 and 10⁵ × 10⁻² = 10³.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h13",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Make x the subject of y = (x + 3)/5",
+   "choices": [
+    "x = 5y − 3",
+    "x = (y − 3)/5",
+    "x = 5y + 3",
+    "x = y/5 − 3"
+   ],
+   "correct": 0,
+   "explanation": "Multiply by 5: 5y = x + 3; subtract 3.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h14",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Find the equation of the line that passes through (0, −1) and is parallel to y = 4x + 2.",
+   "choices": [
+    "y = 4x + 1",
+    "y = −4x − 1",
+    "y = −¼x − 1",
+    "y = 4x − 1"
+   ],
+   "correct": 3,
+   "explanation": "Parallel lines have the same gradient (4); the y-intercept is −1.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h15",
+   "type": "single",
+   "chapter": "number",
+   "prompt": "Simplify √50 + √18",
+   "choices": [
+    "8√2",
+    "√68",
+    "2√17",
+    "34"
+   ],
+   "correct": 0,
+   "explanation": "√50 = 5√2 and √18 = 3√2; 5√2 + 3√2 = 8√2.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 3,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h16",
+   "type": "single",
+   "chapter": "algebra",
+   "prompt": "Find the nth term of the quadratic sequence 3, 9, 19, 33, …",
+   "choices": [
+    "3n²",
+    "2n² + n",
+    "2n² + 1",
+    "n² + 2"
+   ],
+   "correct": 2,
+   "explanation": "Second difference is 4, so 2n²; 3 − 2 = 1, 9 − 8 = 1… so add 1.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-h17",
+   "type": "numeric",
+   "chapter": "statistics",
+   "prompt": "Two fair coins are thrown. Work out the probability of getting at least one head.",
+   "answer": "3/4",
+   "explanation": "Outcomes HH, HT, TH, TT: three include a head. Or 1 − P(TT) = 1 − 1/4.",
+   "accept": [
+    "0.75"
+   ],
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-h18",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "In a sale, prices are reduced by 20%. A coat costs £64 in the sale. What was the original price, in pounds?",
+   "answer": 80,
+   "explanation": "£64 is 80% of the original: 64 ÷ 0.8 = £80.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-h19",
+   "type": "numeric",
+   "chapter": "ratio",
+   "prompt": "y is directly proportional to x². When x = 2, y = 12. Work out y when x = 5.",
+   "answer": 75,
+   "explanation": "y = kx²: 12 = 4k, k = 3; y = 3 × 25 = 75.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 120,
+   "points": 2,
+   "id": "gb-gcse-m-h20",
+   "type": "single",
+   "chapter": "geometry",
+   "prompt": "A cone has base radius 3 cm and perpendicular height 4 cm. What is its volume?",
+   "choices": [
+    "4π cm³",
+    "12π cm³",
+    "36π cm³",
+    "15π cm³"
+   ],
+   "correct": 1,
+   "explanation": "V = ⅓πr²h = ⅓ × π × 9 × 4 = 12π.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H2",
+   "difficulty": 2,
+   "time": 240,
+   "points": 2,
+   "id": "gb-gcse-m-h21",
+   "type": "numeric",
+   "chapter": "number",
+   "prompt": "Write the recurring decimal 0.363636… as a fraction in its simplest form.",
+   "answer": "4/11",
+   "explanation": "Let x = 0.3636…; 100x = 36.3636…; 99x = 36; x = 36/99 = 4/11.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h30",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve the simultaneous equations 3x + 2y = 16 and 2x − y = 6.",
+   "barem": [
+    {
+     "text": "Eliminate or substitute correctly, e.g. y = 2x − 6 so 3x + 4x − 12 = 16",
+     "points": 1
+    },
+    {
+     "text": "x = 4",
+     "points": 1
+    },
+    {
+     "text": "y = 2",
+     "points": 1
+    }
+   ],
+   "explanation": "Check: 12 + 4 = 16 and 8 − 2 = 6.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h31",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Write x² + 6x + 2 in the form (x + a)² + b. Hence write down the coordinates of the turning point of y = x² + 6x + 2.",
+   "barem": [
+    {
+     "text": "(x + 3)²",
+     "points": 1
+    },
+    {
+     "text": "(x + 3)² − 7",
+     "points": 1
+    },
+    {
+     "text": "Turning point (−3, −7)",
+     "points": 1
+    }
+   ],
+   "explanation": "(x + 3)² = x² + 6x + 9, so subtract 7.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-h32",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A, B and C are points on a circle with centre O. Angle ACB = 38°. Work out angle AOB, giving a reason.",
+   "barem": [
+    {
+     "text": "Angle AOB = 2 × 38°",
+     "points": 1
+    },
+    {
+     "text": "= 76°",
+     "points": 1
+    },
+    {
+     "text": "Reason: the angle at the centre is twice the angle at the circumference",
+     "points": 1
+    }
+   ],
+   "explanation": "Circle theorem — state it in words.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-h34",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "4 workers can build a wall in 15 days. How long would it take 6 workers, working at the same rate?",
+   "barem": [
+    {
+     "text": "Total work = 4 × 15 = 60 worker-days",
+     "points": 1
+    },
+    {
+     "text": "60 ÷ 6",
+     "points": 1
+    },
+    {
+     "text": "10 days",
+     "points": 1
+    }
+   ],
+   "explanation": "Inverse proportion: more workers, fewer days.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h35",
+   "type": "open",
+   "chapter": "number",
+   "prompt": "A rectangle measures 6.2 cm by 4.5 cm, each to 1 decimal place. Work out the upper bound for its area.",
+   "barem": [
+    {
+     "text": "Upper bound of length 6.25",
+     "points": 1
+    },
+    {
+     "text": "Upper bound of width 4.55",
+     "points": 1
+    },
+    {
+     "text": "Area upper bound = 6.25 × 4.55 = 28.4375 cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "For a maximum product use both upper bounds.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h36",
+   "type": "open",
+   "chapter": "number",
+   "prompt": "a) Rationalise the denominator of 6/√3, giving your answer in its simplest form. b) Work out (3 + √2)(3 − √2).",
+   "barem": [
+    {
+     "text": "6√3/3",
+     "points": 1
+    },
+    {
+     "text": "= 2√3",
+     "points": 1
+    },
+    {
+     "text": "(3 + √2)(3 − √2) = 9 − 2 = 7",
+     "points": 1
+    }
+   ],
+   "explanation": "Multiply top and bottom by √3; difference of two squares.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h37",
+   "type": "open",
+   "chapter": "number",
+   "prompt": "Solve a) 2^(x + 1) = 32 b) 9^x = 27",
+   "barem": [
+    {
+     "text": "32 = 2⁵, so x + 1 = 5",
+     "points": 1
+    },
+    {
+     "text": "x = 4",
+     "points": 1
+    },
+    {
+     "text": "3^(2x) = 3³, so x = 1.5",
+     "points": 1
+    }
+   ],
+   "explanation": "Write both sides as powers of the same base.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h38",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "The table shows the times, t minutes, that 20 students took to finish a puzzle: 0 < t ≤ 10: 4 students; 10 < t ≤ 20: 10 students; 20 < t ≤ 30: 6 students. Work out an estimate for the mean time.",
+   "barem": [
+    {
+     "text": "Midpoints 5, 15, 25",
+     "points": 1
+    },
+    {
+     "text": "Σfx = 20 + 150 + 150 = 320",
+     "points": 1
+    },
+    {
+     "text": "Mean ≈ 320 ÷ 20 = 16 minutes",
+     "points": 1
+    }
+   ],
+   "explanation": "Grouped data: use midpoints, so the mean is an estimate.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h39",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "OA = a and OB = b. M is the midpoint of AB. Find OM in terms of a and b, in its simplest form.",
+   "barem": [
+    {
+     "text": "AB = b − a",
+     "points": 1
+    },
+    {
+     "text": "AM = ½(b − a)",
+     "points": 1
+    },
+    {
+     "text": "OM = a + ½(b − a) = ½a + ½b",
+     "points": 1
+    }
+   ],
+   "explanation": "Route O → A → M.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 3,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h40",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "Two cylinders are mathematically similar. Their heights are 6 cm and 9 cm. The volume of the smaller cylinder is 160 cm³. Work out the volume of the larger cylinder.",
+   "barem": [
+    {
+     "text": "Length scale factor 9 ÷ 6 = 1.5",
+     "points": 1
+    },
+    {
+     "text": "Volume scale factor 1.5³ = 3.375",
+     "points": 1
+    },
+    {
+     "text": "160 × 3.375 = 540 cm³",
+     "points": 1
+    }
+   ],
+   "explanation": "Volumes scale by the cube of the length scale factor.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 360,
+   "points": 5,
+   "id": "gb-gcse-m-h41",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "f(x) = 2x + 1 and g(x) = x². a) Work out fg(3). b) Find f⁻¹(x).",
+   "barem": [
+    {
+     "text": "g(3) = 9",
+     "points": 1
+    },
+    {
+     "text": "fg(3) = f(9) = 19",
+     "points": 1
+    },
+    {
+     "text": "f⁻¹(x) = (x − 1)/2",
+     "points": 1
+    }
+   ],
+   "explanation": "fg(x) means do g first, then f.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H3",
+   "difficulty": 2,
+   "time": 300,
+   "points": 5,
+   "id": "gb-gcse-m-h51",
+   "type": "open",
+   "chapter": "number",
+   "prompt": "Prove algebraically that the recurring decimal 0.4̇5̇ = 5/11.",
+   "barem": [
+    {
+     "text": "Let x = 0.4545…, 100x = 45.4545…",
+     "points": 1
+    },
+    {
+     "text": "99x = 45",
+     "points": 1
+    },
+    {
+     "text": "x = 45/99 = 5/11",
+     "points": 1
+    }
+   ],
+   "explanation": "Subtracting removes the recurring part.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-h33",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A bag contains 5 red and 3 blue counters. Two counters are taken at random without replacement. Work out the probability that both counters are the same colour.",
+   "barem": [
+    {
+     "text": "P(red, red) = 5/8 × 4/7 = 20/56",
+     "points": 1
+    },
+    {
+     "text": "P(blue, blue) = 3/8 × 2/7 = 6/56",
+     "points": 1
+    },
+    {
+     "text": "Add the two probabilities",
+     "points": 1
+    },
+    {
+     "text": "26/56 = 13/28",
+     "points": 1
+    }
+   ],
+   "explanation": "Without replacement, the second fraction changes.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-h45",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve the inequality x² − x − 12 < 0",
+   "barem": [
+    {
+     "text": "Factorise: (x − 4)(x + 3)",
+     "points": 1
+    },
+    {
+     "text": "Critical values 4 and −3",
+     "points": 1
+    },
+    {
+     "text": "Identify the region between the roots (the graph is below the x-axis)",
+     "points": 1
+    },
+    {
+     "text": "−3 < x < 4",
+     "points": 1
+    }
+   ],
+   "explanation": "A positive quadratic is negative between its roots.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-m-h46",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "In triangle ABC, AB = 8 cm, AC = 10 cm and angle BAC = 60°. a) Work out the area of the triangle. b) Work out the exact length of BC.",
+   "barem": [
+    {
+     "text": "Area = ½ × 8 × 10 × sin 60° = 40 × (√3/2)",
+     "points": 1
+    },
+    {
+     "text": "Area = 20√3 cm²",
+     "points": 1
+    },
+    {
+     "text": "BC² = 8² + 10² − 2 × 8 × 10 × cos 60° = 64 + 100 − 80",
+     "points": 1
+    },
+    {
+     "text": "BC = √84 = 2√21 cm",
+     "points": 1
+    }
+   ],
+   "explanation": "sin 60° = √3/2 and cos 60° = 1/2.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 3,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-h47",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Prove that (2n + 1)² − (2n − 1)² is a multiple of 8 for all positive integers n.",
+   "barem": [
+    {
+     "text": "Expand (2n + 1)² = 4n² + 4n + 1",
+     "points": 1
+    },
+    {
+     "text": "Expand (2n − 1)² = 4n² − 4n + 1",
+     "points": 1
+    },
+    {
+     "text": "Subtract to get 8n",
+     "points": 1
+    },
+    {
+     "text": "Conclude: 8n = 8 × n, so it is a multiple of 8",
+     "points": 1
+    }
+   ],
+   "explanation": "An algebraic proof must work for every n.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-h48",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Simplify fully (x² − 9)/(x² + 5x + 6)",
+   "barem": [
+    {
+     "text": "Numerator = (x − 3)(x + 3)",
+     "points": 1
+    },
+    {
+     "text": "Denominator = (x + 2)(x + 3)",
+     "points": 1
+    },
+    {
+     "text": "Cancel the common factor (x + 3)",
+     "points": 1
+    },
+    {
+     "text": "(x − 3)/(x + 2)",
+     "points": 1
+    }
+   ],
+   "explanation": "Factorise first, then cancel factors (not terms).",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 3,
+   "time": 480,
+   "points": 5,
+   "id": "gb-gcse-m-h49",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "The point P(3, 4) lies on the circle x² + y² = 25. Find the equation of the tangent to the circle at P.",
+   "barem": [
+    {
+     "text": "Gradient of radius OP = 4/3",
+     "points": 1
+    },
+    {
+     "text": "Gradient of tangent = −3/4",
+     "points": 1
+    },
+    {
+     "text": "y − 4 = −¾(x − 3)",
+     "points": 1
+    },
+    {
+     "text": "y = −¾x + 25/4 (or 3x + 4y = 25)",
+     "points": 1
+    }
+   ],
+   "explanation": "The tangent is perpendicular to the radius.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H4",
+   "difficulty": 2,
+   "time": 420,
+   "points": 5,
+   "id": "gb-gcse-m-h50",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A town has a population of 2 000. It increases by 10% each year. Work out the population after 3 years.",
+   "barem": [
+    {
+     "text": "Multiplier 1.1",
+     "points": 1
+    },
+    {
+     "text": "2 000 × 1.1³",
+     "points": 1
+    },
+    {
+     "text": "1.1³ = 1.331",
+     "points": 1
+    },
+    {
+     "text": "2 662",
+     "points": 1
+    }
+   ],
+   "explanation": "Repeated percentage change: use a multiplier to a power.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h55",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "Solve the simultaneous equations y = x + 1 and x² + y² = 13.",
+   "barem": [
+    {
+     "text": "Substitute: x² + (x + 1)² = 13",
+     "points": 1
+    },
+    {
+     "text": "2x² + 2x − 12 = 0, so x² + x − 6 = 0",
+     "points": 1
+    },
+    {
+     "text": "(x + 3)(x − 2) = 0",
+     "points": 1
+    },
+    {
+     "text": "x = 2, y = 3",
+     "points": 1
+    },
+    {
+     "text": "x = −3, y = −2",
+     "points": 1
+    }
+   ],
+   "explanation": "Substitute the linear equation into the quadratic.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h56",
+   "type": "open",
+   "chapter": "geometry",
+   "prompt": "A solid metal sphere of radius 3 cm is melted down and recast as a solid cylinder of radius 2 cm. a) Work out the height of the cylinder. b) Work out the total surface area of the cylinder, in terms of π.",
+   "barem": [
+    {
+     "text": "Volume of sphere = 4/3 × π × 27 = 36π",
+     "points": 1
+    },
+    {
+     "text": "π × 2² × h = 36π",
+     "points": 1
+    },
+    {
+     "text": "h = 9 cm",
+     "points": 1
+    },
+    {
+     "text": "Surface area = 2π(2²) + 2π(2)(9)",
+     "points": 1
+    },
+    {
+     "text": "= 8π + 36π = 44π cm²",
+     "points": 1
+    }
+   ],
+   "explanation": "Volume is conserved when the metal is recast.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h57",
+   "type": "open",
+   "chapter": "statistics",
+   "prompt": "A bag contains n sweets. 6 of them are orange. Two sweets are taken at random without replacement. The probability that both are orange is 1/3. Work out n.",
+   "barem": [
+    {
+     "text": "6/n × 5/(n − 1) = 1/3",
+     "points": 1
+    },
+    {
+     "text": "30/(n(n − 1)) = 1/3, so n(n − 1) = 90",
+     "points": 1
+    },
+    {
+     "text": "n² − n − 90 = 0",
+     "points": 1
+    },
+    {
+     "text": "(n − 10)(n + 9) = 0",
+     "points": 1
+    },
+    {
+     "text": "n = 10",
+     "points": 1
+    }
+   ],
+   "explanation": "n must be a positive integer, so reject −9.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h58",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "A car starts from rest and accelerates uniformly to 20 m/s in 8 seconds. It travels at 20 m/s for 12 seconds, then decelerates uniformly to rest in 5 seconds. a) Work out the acceleration in the first 8 seconds. b) Work out the total distance travelled.",
+   "barem": [
+    {
+     "text": "Acceleration = 20 ÷ 8 = 2.5 m/s²",
+     "points": 1
+    },
+    {
+     "text": "Distance while accelerating: ½ × 8 × 20 = 80 m",
+     "points": 1
+    },
+    {
+     "text": "Distance at constant speed: 12 × 20 = 240 m",
+     "points": 1
+    },
+    {
+     "text": "Distance while decelerating: ½ × 5 × 20 = 50 m",
+     "points": 1
+    },
+    {
+     "text": "Total = 370 m",
+     "points": 1
+    }
+   ],
+   "explanation": "Distance = area under the velocity–time graph.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 2,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h59",
+   "type": "open",
+   "chapter": "algebra",
+   "prompt": "For the curve y = x² − 4x − 5, find a) the roots, b) the coordinates of the turning point, c) the y-intercept.",
+   "barem": [
+    {
+     "text": "Factorise: (x − 5)(x + 1)",
+     "points": 1
+    },
+    {
+     "text": "Roots x = 5 and x = −1",
+     "points": 1
+    },
+    {
+     "text": "Turning point x = 2 (midway between roots or by completing the square)",
+     "points": 1
+    },
+    {
+     "text": "Turning point (2, −9)",
+     "points": 1
+    },
+    {
+     "text": "y-intercept (0, −5)",
+     "points": 1
+    }
+   ],
+   "explanation": "Completing the square: (x − 2)² − 9.",
+   "numberFormat": "en"
+  },
+  {
+   "part": "H5",
+   "difficulty": 3,
+   "time": 600,
+   "points": 5,
+   "id": "gb-gcse-m-h60",
+   "type": "open",
+   "chapter": "ratio",
+   "prompt": "In a club, the ratio of boys to girls is 4 : 5. Then 6 boys leave and 3 girls join. The ratio of boys to girls is now 2 : 3. How many members did the club have at first?",
+   "barem": [
+    {
+     "text": "Boys 4x, girls 5x",
+     "points": 1
+    },
+    {
+     "text": "(4x − 6)/(5x + 3) = 2/3",
+     "points": 1
+    },
+    {
+     "text": "3(4x − 6) = 2(5x + 3), so 12x − 18 = 10x + 6",
+     "points": 1
+    },
+    {
+     "text": "x = 12",
+     "points": 1
+    },
+    {
+     "text": "48 + 60 = 108 members",
+     "points": 1
+    }
+   ],
+   "explanation": "Set up the ratio as an equation.",
+   "numberFormat": "en"
+  }
+ ],
+ "version": "db1ee8a78848ca86e43f5680dbfa07dd74781be9db8e3d364e7ad3e3b07619ba"
+}
